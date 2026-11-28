@@ -5,6 +5,7 @@ from zoneinfo import ZoneInfo
 import base64
 import gzip
 import hashlib
+import importlib.util
 import json
 import re
 import unittest
@@ -52,14 +53,47 @@ class PublicSpreadTotalsReview(unittest.TestCase):
     def test_current_failure_replaces_only_execution_status(self):
         r = self.data['owner_return']
         self.assertEqual(r['status'], 'FAILED_PARTIAL_WORK_PRESERVED')
-        self.assertEqual(r['sha256'], '987b853e807a598dd53a7472f72f647953d9abf381b6ea67b519c17fc087e9fc')
+        self.assertEqual(r['sha256'], '069e0bbdfbf1b06d6ab2bb16201dab20be117137912d3ae8bc94edea430a7936')
         self.assertEqual(r['new_owner_fits'], 0)
         self.assertEqual(r['previously_completed_stages_reused'], 4)
-        self.assertEqual(r['new_science_stages_completed'], 0)
-        self.assertEqual(r['failure']['message'], 'COMPATIBLE_COORDINATOR_LOCK_TIMEOUT')
-        self.assertEqual(self.data['previous_verified_return']['sha256'], '5ddcffad4e92a6ddea183c3e6e339ca9820d5ca9a84cb290e4bc7b34d9b6f9b7')
-        self.assertNotIn('No R52 owner research run has launched', self.html)
-        self.assertNotIn('newer failure is awaiting', self.html)
+        self.assertEqual(r['new_science_stages_completed'], 4)
+        self.assertEqual(r['science_stages_completed'], 8)
+        self.assertEqual(r['science_stages_registered'], 21)
+        self.assertEqual(r['failure']['message'], 'B107_SOURCE_RECORDS_REQUIRED')
+        self.assertEqual(r['independent_payloads_verified'], 4611)
+        self.assertEqual(self.data['previous_verified_return']['sha256'], '987b853e807a598dd53a7472f72f647953d9abf381b6ea67b519c17fc087e9fc')
+        self.assertEqual(r['started_at'], '2026-11-28T18:55:20.065165+00:00')
+        self.assertEqual(r['completed_at'], '2026-11-28T22:07:42.223066+00:00')
+        self.assertLess(r['elapsed_seconds'], 4 * 3600)
+        self.assertEqual(r['run_id'], '20261127T214538Z_31c556fa')
+        self.assertIsNone(r['historical_distinct_fit_count'])
+        self.assertTrue(all(value == 0 for value in r['other_fit_types'].values()))
+        self.assertTrue(r['typed_fit_ledger']['classification_complete'])
+        self.assertEqual(r['typed_fit_ledger']['pending_publication_classifications'], 0)
+        self.assertEqual(r['typed_fit_ledger']['sha256'], 'b024afca22008247d5a51e879eb6caf12f2abe64e73d9971b9b34f91729ea992')
+        self.assertEqual(r['qualification_readiness']['status'], 'BLOCKED_NO_PINNED_QUALIFICATION_INPUTS')
+        self.assertTrue(r['qualification_readiness']['test_already_exposed'])
+
+    def test_accessible_fallback_uses_current_verified_status(self):
+        fallback = re.search(r'<noscript>(.*?)</noscript>', self.html, re.S).group(1)
+        self.assertIn('Latest verified return: R53, failed partial work preserved.', fallback)
+        self.assertIn('8 of 21 workflow stages completed (4 new, 4 reused)', fallback)
+        self.assertIn(self.data['engineering_preparation']['status'], fallback)
+        self.assertNotIn('Last verified return: R52', fallback)
+        self.assertNotIn('R53 launch pending', fallback)
+
+    def test_status_updater_cannot_change_science_or_publish_private_sources(self):
+        spec = importlib.util.spec_from_file_location('public_status', Path(__file__).with_name('update_spread_totals_status.py'))
+        updater = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(updater)
+        for change in ({'games': []}, {'scientific_state': {'target_achieved': True}},
+                       {'release': 's3://private-owner/raw'},
+                       {'owner_return': {'sha256': '0' * 64, 'retained_return_integrity_verified': False}}):
+            with self.assertRaises(ValueError):
+                updater.apply_status(self.data, change)
+        result = updater.apply_status(self.data, {'release': 'Status-only review'})
+        self.assertEqual(result['games'], self.data['games'])
+        self.assertEqual(result['scientific_state'], self.data['scientific_state'])
 
     def test_summary_roundtrip_and_private_boundary(self):
         self.assertEqual(self.summary['public_projection_sha256'], hashlib.sha256(self.payload).hexdigest())
