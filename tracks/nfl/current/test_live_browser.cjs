@@ -345,7 +345,8 @@ function verifyHostedHtml(observed, source, context) {
       assert.match(await mia.innerText(),/inconsistent with a valid team-score pair/);
       await mia.locator(".venue-weather summary").click();
       await count('article[data-game-id="2026_12_NYJ_MIA"] [data-weather-offset]',3);
-      assert.match(await mia.locator(".weather-context").innerText(),/canopy/);
+      assert.match(await mia.locator(".venue-weather summary").innerText(),/Open-air stadium forecast/);
+      assert.match(await mia.locator(".weather-context").innerText(),/outdoor stadium-grid forecast, not on-field measurements/);
       const weather=await (await page.request.get(new URL("weather.json",currentUrl).href)).json();
       assert.equal(weather.games.length,11);
       assert.equal(weather.model_application,"ROLE_SPECIFIC_AS_ISSUED_NO_DISPLAY_ADJUSTMENT");
@@ -355,6 +356,10 @@ function verifyHostedHtml(observed, source, context) {
         assert.deepEqual(w.samples.map(s=>s.offset_hours),[0,1,2,3,4]);
       }
       await page.locator("#search").fill("");await page.locator('[data-filter="all"]').click();
+      const canopy=page.locator('article[data-game-id="2026_12_NE_LAC"] .venue-weather');
+      assert.match(await canopy.locator("summary").innerText(),/Open-air canopy/);
+      await canopy.locator("summary").click();
+      assert.match(await canopy.locator(".weather-context").innerText(),/no wind attenuation inside the bowl is assumed/);
       await page.locator('[data-source="kalshi"]').click();assert.equal(await text("#market-count"),"40 of 128 observed options");
       await count("#market-body tr",25);await page.locator("#market-next").click();await count("#market-body tr",15);
       await page.locator("#market-game").selectOption("2026_12_NYJ_MIA");
