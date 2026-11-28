@@ -1,77 +1,176 @@
 {
   "all_3910_game_rows_unchanged": true,
-  "all_payload_size_sha256_pins_verified": true,
-  "base_main": "e64001a73c46e2380199e6d2317e5bc5ca514c5a",
-  "browser_verification": "NOT_RUN_MANAGED_PREVIEW_ALREADY_OWNED_BY_ANOTHER_TASK",
-  "current_physical_fit_reuses": 0,
-  "engineering_checks": {
-    "passed": 5,
-    "scope": "Full dated population preservation, Pacific date-window semantics, null forecast handling, failure ledger and private boundary",
-    "unittest_cases": 5
+  "base_main": "5d78a5f0221ab8e84713d3f02e1f830246101912",
+  "browser_verification": {
+    "both_filter_rows": 735,
+    "evidence_and_market_tabs": "PASS",
+    "later_text_only_changes": "Complete typed-fit ledger and regenerated noscript; sealed source and registered study identities; verified native source installation and resource-deferred attempt before fixture tests. No native PASS or R54 owner result claimed.",
+    "men_filter_rows": 363,
+    "method": "Managed Sites preview in cloud browser; phone layout in a 390 × 844 CSS-pixel iframe, not physical iPhone or Safari emulation",
+    "phone_document_client_width": 375,
+    "phone_document_scroll_width": 375,
+    "preview_shutdown": "After successful checks, the managed preview stopped; navigating back returned ERR_CONNECTION_REFUSED. No workaround or browser/SageMaker state change was made.",
+    "rendered_projection_sha256": "b5bf7b118393e31cb4d772f376c7983e336fd78c856c459ab966c13a4d57b07f",
+    "screenshot_artifacts": {
+      "desktop_board.jpg": {
+        "bytes": 133005,
+        "sha256": "35e9cc9b7fdaff32abbd5a56043c2bf1ad4500f92df81c9a7fb5ef9e1a5b6651"
+      },
+      "desktop_evidence.jpg": {
+        "bytes": 345279,
+        "sha256": "6bdbe129c706200c224b4c34cad4eb1978da0df23044052467f7ba27c93e98be"
+      },
+      "phone_evidence.jpg": {
+        "bytes": 83100,
+        "sha256": "6a69cb939123903a1f6ea468dffa96961383646e94d7c8a081e5424466aafba2"
+      },
+      "phone_filters.jpg": {
+        "bytes": 68506,
+        "sha256": "9aba701c4bd44cd30a4f8db7a82d8dac51bd22fbb1dbcc3d86f2c3e8da5e03c5"
+      },
+      "phone_top.jpg": {
+        "bytes": 76682,
+        "sha256": "2231a27477364289db29c644752af184b79a3c891875b084f4b9db2cffaa9a95"
+      }
+    },
+    "search_Davidson_rows": 5,
+    "source_and_scope_status_visible": true,
+    "source_identity_disclosure": "PASS",
+    "status": "PASS_INTERACTIVE_DESKTOP_AND_PHONE_CSS_LAYOUT",
+    "women_filter_rows": 372,
+    "women_total_native_event_rows": 152
   },
+  "current_forecasts_verified": 0,
+  "engineering_checks": {
+    "failed": 0,
+    "git_diff_check": "PASS",
+    "javascript_syntax": "PASS",
+    "passed": 7,
+    "scope": "Full dated population and clocks, Pacific week, unavailable forecasts, verified failure and typed fit ledger, accessible fallback, protected status updater and private boundary",
+    "skipped": 0,
+    "unittest_cases": 7
+  },
+  "game_rows_sha256": "93517097ba01cc9956b77d2e133f3e445ac3c05be8d50ae0846fa5a2c7c5ca50",
   "graphics": {
     "artifacts": {
       "spread_totals_desktop.png": {
-        "bytes": 134002,
-        "sha256": "508d147c322f638526928a2a9c1b7ccaf0c7c2849acf2aa8f21a815dccbbf285"
+        "bytes": 137836,
+        "sha256": "7591716b4c4aa1f1fe9fd5e215abb5910fe186f8741a366cdb999e065f4500bc"
       },
       "spread_totals_phone.png": {
-        "bytes": 180311,
-        "sha256": "a2b248177dd5549a5ee992094ed934df577c98096e399e187866d5e76a940a7d"
+        "bytes": 180849,
+        "sha256": "9e5a7fdbf5a471a569c67133b03fce4b68a665fcecb6f3d5c236c21e59cb078c"
       }
     },
-    "method": "Pillow deterministic data infographic; not a browser screenshot",
+    "method": "Deterministic authored data infographic; not a browser screenshot",
     "visual_review": "PASS_PHONE_AND_DESKTOP_INDEPENDENTLY_VIEWED"
   },
   "historical_champions_preserved": true,
-  "historical_results_recovered_or_reused_at_stage_level": 108,
-  "hosting_verification": "SEPARATE_PUBLICATION_RECEIPT",
-  "independent_archive_member_crc_count": 427,
-  "independent_archive_verified_at": "2026-11-27T19:18:46.217923+00:00",
-  "independent_full_integrity_verified_at": "2026-11-27T19:22:40.308973+00:00",
-  "independent_payloads_verified": 427,
-  "invented_forecasts": 0,
+  "hosting_verification": "SEPARATE_EXACT_SOURCE_DEPLOYMENT_RECEIPT_REQUIRED",
   "last_verified_public_deployment": {
-    "completed_at": "2026-11-27T19:39:22.674534+00:00",
-    "deployment_id": "appgdep_6b09dc6143288191ae8a25f63f5b72b9",
-    "scope": "Previously published R52 status review; this preparation revision requires its own publication receipt",
-    "source_commit_sha": "cac86593aa8206c869862d1859549a8b7e97adc1",
+    "completed_at": "2026-11-27T20:21:50.532261+00:00",
+    "deployment_id": "appgdep_6b09e6552ea8819182f17b897ad5432c",
+    "scope": "PR461 prior publication. This revised status is not covered by that receipt.",
+    "source_commit_sha": "41894494ab7df27d6b59aad84731e61ecde485d1",
     "status": "succeeded",
     "url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
-    "version_number": 55
+    "version_number": 56
   },
-  "latest_local_and_s3_controls_agree": true,
-  "latest_owner_return_sha256": "987b853e807a598dd53a7472f72f647953d9abf381b6ea67b519c17fc087e9fc",
-  "live_owner_evidence_observed_at": "2026-11-27T19:16:32.116554+00:00",
-  "new_fits_by_this_review": 0,
-  "newer_failure_basis": "LIVE_OWNER_METADATA_AND_ROOT_REVIEW",
-  "prior_owner_return_preserved_and_market_snapshot_unchanged": true,
+  "latest_ncaa_source_checked": "94086bf1ca17d6ed51ec8e5d13fe81f7d9f6d8e8",
+  "latest_remote_main_checked": "3d6bbb7aca2eabedb1286afc151453654430437a",
+  "new_model_fits_by_this_review": 0,
+  "new_source_retrievals_by_this_review": 0,
+  "next_release_preparation": {
+    "engineering_cases_verified": null,
+    "graphic_note": "Source installed; native qualification pending",
+    "graphic_title": "Waiting for safe resources",
+    "latest_native_attempt": {
+      "finished_at": "2026-11-28T22:59:37.817945+00:00",
+      "fixture_tests_launched": 0,
+      "last_wait_observed_at": "2026-11-28T22:59:37.293425+00:00",
+      "other_projects_modified": false,
+      "owner_runs_launched": 0,
+      "preflight_at": "2026-11-28T22:57:36.990402+00:00",
+      "required_cores": 4,
+      "required_memory_gib": 8,
+      "scientific_fits": 0,
+      "status": "RESOURCE_DEFERRED_BEFORE_FIXTURE_TESTS",
+      "wait_seconds": 120.88539425699855
+    },
+    "main_owner_run_launched": false,
+    "native_acceptance_report_sha256": null,
+    "native_qualification_completed_at": null,
+    "native_qualification_started_at": null,
+    "native_qualification_status": "RESOURCE_DEFERRED_BEFORE_FIXTURE_TESTS",
+    "public_detail": "The first native qualification attempt waited 120.885 seconds for its required safe resources, then deferred before fixture tests started. This attempt did not start the owner campaign. Native acceptance remains pending. The source installation and sealed study registration are verified independently; engineering checks, workflow stages, physical model fits and forecast quality are separate measures.",
+    "public_summary": "The sealed replacement source is installed and its full readback verified. Native qualification is waiting for safe compute capacity; no fixture tests or R54 owner research ran in the deferred attempt.",
+    "release": "B063R54",
+    "source_bytes": 79596270,
+    "source_identity_verified_at_utc": "2026-11-28T22:55:18.482968+00:00",
+    "source_local_sha256_verified": true,
+    "source_native_installation_receipt_bytes": 1358,
+    "source_native_installation_receipt_sha256": "ff9cf313799c0963edec17a32aaba52994bde26376b5cf47a4106a2ab53ba615",
+    "source_native_installation_verified": true,
+    "source_sha256": "cdc43921f3390d9e441773a046bac860fc862bd69c5b902632463ad23073d151",
+    "status": "R54 source installed; native qualification deferred"
+  },
+  "owner_return": {
+    "bytes": 582703181,
+    "completed_at": "2026-11-28T22:07:42.223066+00:00",
+    "elapsed_seconds": 11542.157595825003,
+    "independent_full_integrity_verified_at": "2026-11-28T22:17:16.046091+00:00",
+    "independent_payloads_verified": 4611,
+    "release": "B063R53",
+    "scientific_completeness": "FAILED_RESUMABLE",
+    "sha256": "069e0bbdfbf1b06d6ab2bb16201dab20be117137912d3ae8bc94edea430a7936",
+    "started_at": "2026-11-28T18:55:20.065165+00:00",
+    "status": "FAILED_PARTIAL_WORK_PRESERVED",
+    "transport_part_count": 2,
+    "typed_fit_ledger": {
+      "basis": "EXACT_PHYSICAL_COMMITS_MINUS_VERIFIED_REUSED_WORKER_RESULT_PUBLICATIONS",
+      "bytes": 943,
+      "classification_complete": true,
+      "new_empirical_residual_fits": 0,
+      "new_scalar_calibration_fits": 0,
+      "new_target_estimator_fits": 0,
+      "pending_publication_classifications": 0,
+      "sha256": "b024afca22008247d5a51e879eb6caf12f2abe64e73d9971b9b34f91729ea992",
+      "source_report": "V112_FIT_CREDIT_ACCOUNTING.json",
+      "unclassified_committed_model_artifacts": 0,
+      "verified_reused_target_fits": 0
+    }
+  },
+  "prior_verification_report_sha256": "5b6bf43131dda4f40505bac48e97e242849c26b3d7e801e3b9e24f71eb8d7096",
   "private_credentials_raw_provider_arrays_or_model_bodies_included": false,
-  "public_projection_sha256": "e4b1e37233ad3d5cdc326f3697bb8b8474fd365b1b56c1e8eb7fc4b3c3117d9e",
-  "r53_engineering_case_counts": {
-    "distinct": 393,
-    "passed": 393,
-    "separate_witnesses": 5,
-    "startup": 388,
-    "warm_promotion_new_cases": 0
+  "public_projection_sha256": "b14fca9f5a63fbebc0a0d14d562c298bf31c0c6777c60a27ed7b6b8c861045f9",
+  "registered_opponent_studies": {
+    "registration_bound_to_source_sha256": "cdc43921f3390d9e441773a046bac860fc862bd69c5b902632463ad23073d151",
+    "registration_bytes": 3967,
+    "registration_sha256": "af61086def0baaa62faf4cdac66f89b33a0659bc95bc17512cdc49b45b9ccb82",
+    "status": "PREREGISTERED_EVALUATION_PENDING"
   },
-  "r53_engineering_qualification_claimed": true,
-  "r53_engineering_report_bytes": 147769,
-  "r53_engineering_report_full_bytes_verified": true,
-  "r53_engineering_report_observed_sha256": "e34d9aa72566b36f6527190ac3c2ff8c365fb132a23cd6d0c3fb7c4620a5cbfa",
-  "r53_native_reports_completed_at": {
-    "startup": "2026-11-27T19:59:29Z",
-    "witness": "2026-11-27T20:00:10Z"
+  "remote_status_checked_at_utc": "2026-11-28T22:55:00Z",
+  "reviewed_at_utc": "2026-11-28T23:04:07.285420+00:00",
+  "schema": "sel.ncaa.v13.public_review_verification.v2",
+  "source_observation_clocks_unchanged": true,
+  "source_refresh_status": {
+    "calendar_times_present_in_quarantined_public_rows": true,
+    "completed_at": "2026-11-28T20:34:29.204028+00:00",
+    "current_source_quarantined_games": 1632,
+    "date_scope_men_rows": 818,
+    "date_scope_women_rows": 814,
+    "evidence_sha256": "2dfd971f849f12b40bdddc062ee1a70a3d72feefcdc2a684df955d948b54d9dc",
+    "new_native_contract_observations": 0,
+    "new_scoreboard_http_dispatches": 0,
+    "prior_source_clock_preserved": true,
+    "public_summary": "The November 28 refresh reused 26 dated scoreboard captures and made no new scoreboard requests. All 1,632 games in its current market scope remained quarantined, so no new market observations were added. The retained schedule below keeps its original observation clocks.",
+    "reported_native_status": "OBSERVED_WITH_EXPLICIT_GAPS",
+    "reused_scoreboard_request_units": 26,
+    "selected_current_games": 0,
+    "status": "CURRENT_GAME_INVENTORY_UNAVAILABLE"
   },
-  "r53_owner_execution_credit": 0,
-  "r53_preparation_source_sha256": "9e6f06324e44fa36bc0de0ca6171324a19aa47e2de4ba103bb1359213faa1c83",
-  "r53_preparation_status": "R53 engineering verified; owner launch pending",
-  "r53_production_cpu_acceptance_credit": 0,
-  "review_updated_at": "2026-11-27T20:04:29.097901+00:00",
-  "reviewed_at_utc": "2026-11-27T19:21:31.710081+00:00",
-  "schema": "sel.ncaa.v13.public_review_verification.v1",
-  "source_pr_head": "e9bb6ebff05e27060f713f74c861c42e3ff7e9aa",
-  "source_retrievals_by_this_review": 0,
+  "status": "SOURCE_VERIFIED_EXACT_PUBLICATION_RECEIPT_SEPARATE",
+  "this_revision_published": null,
   "week_counts": {
     "week_captured_men_rows": 363,
     "week_captured_rows": 735,
