@@ -1,0 +1,467 @@
+{
+  "schema": "fbs.spread-totals.release-phone-cards.v1",
+  "release": "V121",
+  "status_sha256": "3873ac9c41c88389b6d7d7693aa6f53a2b6c76cf1ae7b5690fccf62135d7ee99",
+  "pages": [
+    {
+      "file": "graphics/fbs_v121_release_status.png",
+      "kind": "status",
+      "title": "V121 preparation",
+      "alt": "V121 release preparation facts; no new game prediction or market quote.",
+      "caption": "Native qualified; main result pending. Existing forecast cutoff retained.",
+      "bytes": 195527,
+      "sha256": "4cd5968bde31a8c60f771734610efd78d065ad4f1bac4a3a0c2a611833bdaca1",
+      "width": 1290,
+      "height": 2796,
+      "text_runs": [
+        {
+          "text": "SPORTS EDGE LAB \u00b7 FBS",
+          "font_pixels": 43,
+          "box": [
+            52,
+            55,
+            635,
+            87
+          ]
+        },
+        {
+          "text": "Spread & Totals",
+          "font_pixels": 94,
+          "box": [
+            48,
+            130,
+            884,
+            221
+          ]
+        },
+        {
+          "text": "V121 \u00b7 prepared and verified",
+          "font_pixels": 48,
+          "box": [
+            52,
+            260,
+            830,
+            306
+          ]
+        },
+        {
+          "text": "MAIN RESEARCH RESULT PENDING",
+          "font_pixels": 42,
+          "box": [
+            52,
+            345,
+            860,
+            377
+          ]
+        },
+        {
+          "text": "Ready for the owner run",
+          "font_pixels": 63,
+          "box": [
+            52,
+            485,
+            920,
+            547
+          ]
+        },
+        {
+          "text": "Native startup, recovery boundaries and actual",
+          "font_pixels": 47,
+          "box": [
+            52,
+            590,
+            1164,
+            636
+          ]
+        },
+        {
+          "text": "feature catalogs qualified.",
+          "font_pixels": 47,
+          "box": [
+            52,
+            645,
+            667,
+            691
+          ]
+        },
+        {
+          "text": "120",
+          "font_pixels": 140,
+          "box": [
+            82,
+            875,
+            374,
+            981
+          ]
+        },
+        {
+          "text": "maximum registered new base fits",
+          "font_pixels": 43,
+          "box": [
+            82,
+            1050,
+            830,
+            1092
+          ]
+        },
+        {
+          "text": "72 opponent + 48 weather / venue",
+          "font_pixels": 52,
+          "box": [
+            52,
+            1280,
+            1068,
+            1331
+          ]
+        },
+        {
+          "text": "A fit budget is not a completed result. New",
+          "font_pixels": 47,
+          "box": [
+            52,
+            1455,
+            1061,
+            1501
+          ]
+        },
+        {
+          "text": "champions, updated forecasts and actual fit",
+          "font_pixels": 47,
+          "box": [
+            52,
+            1510,
+            1089,
+            1556
+          ]
+        },
+        {
+          "text": "counts await a verified owner return.",
+          "font_pixels": 47,
+          "box": [
+            52,
+            1565,
+            921,
+            1602
+          ]
+        },
+        {
+          "text": "Weather and roof context",
+          "font_pixels": 55,
+          "box": [
+            52,
+            1815,
+            850,
+            1858
+          ]
+        },
+        {
+          "text": "Forecast weather stays separate from stadium",
+          "font_pixels": 46,
+          "box": [
+            52,
+            1920,
+            1126,
+            1965
+          ]
+        },
+        {
+          "text": "structure and actual roof position. Unknown inputs",
+          "font_pixels": 46,
+          "box": [
+            52,
+            1974,
+            1220,
+            2019
+          ]
+        },
+        {
+          "text": "remain visible.",
+          "font_pixels": 46,
+          "box": [
+            52,
+            2028,
+            389,
+            2063
+          ]
+        },
+        {
+          "text": "No forecast or price refresh claimed.",
+          "font_pixels": 43,
+          "box": [
+            52,
+            2240,
+            944,
+            2282
+          ]
+        },
+        {
+          "text": "Displayed forecasts: Nov 25 \u00b7 3:30 PM PT",
+          "font_pixels": 40,
+          "box": [
+            52,
+            2500,
+            874,
+            2538
+          ]
+        },
+        {
+          "text": "Prepared Nov 28 \u00b7 2:45 PM PT",
+          "font_pixels": 38,
+          "box": [
+            52,
+            2610,
+            617,
+            2647
+          ]
+        },
+        {
+          "text": "Public release update \u00b7 result pending",
+          "font_pixels": 38,
+          "box": [
+            52,
+            2690,
+            771,
+            2727
+          ]
+        }
+      ]
+    },
+    {
+      "file": "graphics/fbs_v121_release_research.png",
+      "kind": "research",
+      "title": "V121 opponent research",
+      "alt": "V121 release preparation facts; no new game prediction or market quote.",
+      "caption": "Native qualified; main result pending. Existing forecast cutoff retained.",
+      "bytes": 207257,
+      "sha256": "8bef055aba7eb434a55c532837e0bbf73756d7aef1c8022f784226dc49c1e8f9",
+      "width": 1290,
+      "height": 2796,
+      "text_runs": [
+        {
+          "text": "SPORTS EDGE LAB \u00b7 FBS",
+          "font_pixels": 43,
+          "box": [
+            52,
+            55,
+            635,
+            87
+          ]
+        },
+        {
+          "text": "Spread & Totals",
+          "font_pixels": 94,
+          "box": [
+            48,
+            130,
+            884,
+            221
+          ]
+        },
+        {
+          "text": "V121 \u00b7 prepared and verified",
+          "font_pixels": 48,
+          "box": [
+            52,
+            260,
+            830,
+            306
+          ]
+        },
+        {
+          "text": "MAIN RESEARCH RESULT PENDING",
+          "font_pixels": 42,
+          "box": [
+            52,
+            345,
+            860,
+            377
+          ]
+        },
+        {
+          "text": "Opponent-aware research",
+          "font_pixels": 63,
+          "box": [
+            52,
+            485,
+            976,
+            546
+          ]
+        },
+        {
+          "text": "2,676",
+          "font_pixels": 145,
+          "box": [
+            52,
+            610,
+            511,
+            739
+          ]
+        },
+        {
+          "text": "new columns per target",
+          "font_pixels": 54,
+          "box": [
+            52,
+            800,
+            778,
+            853
+          ]
+        },
+        {
+          "text": "372 primitive summaries + 2,304 derived terms;",
+          "font_pixels": 46,
+          "box": [
+            52,
+            900,
+            1180,
+            945
+          ]
+        },
+        {
+          "text": "both native target catalogs verified.",
+          "font_pixels": 46,
+          "box": [
+            52,
+            954,
+            881,
+            999
+          ]
+        },
+        {
+          "text": "Adjusted performance",
+          "font_pixels": 54,
+          "box": [
+            52,
+            1140,
+            730,
+            1193
+          ]
+        },
+        {
+          "text": "Team, offense and defense strength.",
+          "font_pixels": 44,
+          "box": [
+            51,
+            1225,
+            858,
+            1267
+          ]
+        },
+        {
+          "text": "Shared opponents",
+          "font_pixels": 54,
+          "box": [
+            52,
+            1380,
+            609,
+            1432
+          ]
+        },
+        {
+          "text": "Common-opponent and short-path comparisons.",
+          "font_pixels": 44,
+          "box": [
+            52,
+            1465,
+            1124,
+            1507
+          ]
+        },
+        {
+          "text": "Schedule strength",
+          "font_pixels": 54,
+          "box": [
+            52,
+            1620,
+            612,
+            1673
+          ]
+        },
+        {
+          "text": "Opponent difficulty, support and missing history.",
+          "font_pixels": 44,
+          "box": [
+            52,
+            1705,
+            1124,
+            1747
+          ]
+        },
+        {
+          "text": "Train: 2024 / 2025",
+          "font_pixels": 48,
+          "box": [
+            52,
+            1930,
+            540,
+            1970
+          ]
+        },
+        {
+          "text": "Select: exposed 2026 validation",
+          "font_pixels": 48,
+          "box": [
+            52,
+            2010,
+            919,
+            2056
+          ]
+        },
+        {
+          "text": "Derived features are hypotheses. More columns",
+          "font_pixels": 46,
+          "box": [
+            52,
+            2120,
+            1157,
+            2165
+          ]
+        },
+        {
+          "text": "do not prove higher accuracy or profit.",
+          "font_pixels": 46,
+          "box": [
+            52,
+            2174,
+            942,
+            2219
+          ]
+        },
+        {
+          "text": "Displayed forecasts: Nov 25 \u00b7 3:30 PM PT",
+          "font_pixels": 40,
+          "box": [
+            52,
+            2500,
+            874,
+            2538
+          ]
+        },
+        {
+          "text": "Prepared Nov 28 \u00b7 2:45 PM PT",
+          "font_pixels": 38,
+          "box": [
+            52,
+            2610,
+            617,
+            2647
+          ]
+        },
+        {
+          "text": "Public release update \u00b7 result pending",
+          "font_pixels": 38,
+          "box": [
+            52,
+            2690,
+            771,
+            2727
+          ]
+        }
+      ]
+    }
+  ],
+  "scientific_board_changed": false,
+  "new_model_fits": 0,
+  "new_probabilities": 0,
+  "text_bounds_checked": true
+}
