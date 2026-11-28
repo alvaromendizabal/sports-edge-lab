@@ -1,5 +1,17 @@
 # NFL game day and research dashboard
 
+## N215 completed — fresh Saturday forecasts, recovered fits and explicit model limits
+
+**[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n215/).** Eleven remaining games use the actual November 28, 12:25 p.m. Pacific issue. All sixteen game cards include their saved winner, margin, total and objective-specific picks; five completed games retain their original issues and separately labeled replays. Four phone graphics open directly in the browser. DraftKings, Kalshi and Polymarket comparisons retain their observed prices and clocks. [Sanitized execution status](n215-execution-status.json).
+
+N215 completed all ten registered stages and exited 0 at 12:39 p.m. Pacific after about 59 minutes 32 seconds. It recovered all 66 N214 fitted units and scored 528 additional candidates, bringing the full comparison to 11,876. This invocation made **zero new optimizer fits**. Its whole-instance compute estimate was **$2.54941**, not an AWS invoice.
+
+On the full 168-game exposed-2026 comparison, inherited most-wins leaders remain **100–64–4 spreads** and **101–67 totals**. The source-qualified challengers reached **89–75–4** and **88–80**; they did not improve most-wins performance. Lower-Brier alternatives and point-accuracy roles remain separate. The inherited candidates have not been recertified under the newer source requirements. None of these retrospective selection results establishes prospective accuracy or a 70% future win rate.
+
+All eleven inherited spread forecasts have declared score-boundary instability flags; the Seattle–San Francisco total also has a flag. The board preserves selected sides but labels those estimates **Estimate unstable**, keeps raw probabilities in details, and shows the probability-accuracy alternative. Three raw most-wins point pairs are infeasible. Displayed winner and point projections use the separately declared point-accuracy layer; this does not repair or recalibrate the inherited most-wins probability. The output is not silently capped or relabeled as a certified edge.
+
+Pregame source snapshots cover all eleven remaining venues through kickoff plus four hours, with stadium structure and roof uncertainty preserved. Weather, availability and quote clocks precede the issue and target kickoffs. Outdoor grid forecasts are distinct from indoor playing conditions. Model-specific source use is recorded; the dashboard applies no manual weather adjustment. Full V13 acceptance and strict V13/Circa selection remain separate from this ordinary-spread/total lane. The notices below preserve earlier execution stages and are historical.
+
 <!-- N214_EXECUTION_STATUS_BEGIN -->
 ## N214: 66 new fitting units saved; comparison and forecasts remain pending
 
