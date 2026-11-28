@@ -2,6 +2,21 @@
 
 [Open the board](index.html) · [Complete public dataset](board.json) · [69-game table](weekly_games.md) · [Games CSV](weekly_games.csv) · [Exact primary-contract baselines CSV](weekly_contract_point_baselines.csv) · [Phone graphic index](graphics/graphics_index.json) · [Earlier FBS evidence](../README.md)
 
+## V121 preparation verified — research result pending
+
+The November 28 preparation passed native runtime parent/child startup, recovery-boundary and actual-catalog qualification. Native installation and complete archive read-back were verified at **22:45 UTC**. The main research result is pending; this public update launches no owner run.
+
+The bounded next campaign registers **72 opponent-model base fits plus 48 weather-and-venue base fits**. Both target catalogs contain **372 primitive opponent summaries and 2,304 derived terms, or 2,676 new columns per target**. These are registered hypotheses, not independent discoveries or demonstrated accuracy gains. Opponent-adjusted performance, common opponents, short schedule paths and strength of schedule have group and market-free controls. Weather forecasts, stadium structure and actual roof position retain distinct meanings and missingness.
+
+Training uses 2024/2025 with chronological held-out calibration; the new branch treats **2026 as exposed validation**. No prospective accuracy or profit is claimed. Existing completed work is recovered; the default campaign does not restart the full legacy search. New fits, reuse, calibration, scoring and failures require the next verified return before being reported as results.
+
+**Every scientific value in `board.json` and its embedded HTML snapshot remains unchanged.** Displayed forecasts and market observations keep their November 25 cutoff. This commit adds release information and two code-rendered phone cards only. GitHub publication, hosted deployment and scientific refresh remain separate events.
+
+[Public preparation record](release-preparation-v121.json) · [Status phone card](graphics/fbs_v121_release_status.png) · [Research phone card](graphics/fbs_v121_release_research.png) · [Card verification index](graphics/v121_release_graphics.json)
+
+## Historical V120 preparation notice · November 27
+
+
 This **V120 preparation/status edition is verified and has not been executed**. Native executable integrity and archive read-back were verified on **November 27, 2026 at 19:48:17 UTC**. Preparation ran engineering checks, including 74 passing tests, with **zero V120 owner research executions, model fits or calibrations**. A prepared executable is not a completed scientific result.
 
 The latest observed **V119 Spread & Totals branch reports 1,176 completed qualified jobs**, including **808 new base-model fits and 1,616 new calibrations**. Its report preserves source-blocked work and a runtime acceptance failure. At the November 27 diagnostic cutoff, the overall owner execution was still performing legacy frontier validation and recovery work without a reliable remaining-time estimate. Branch completion did not finish the owner return. The preceding V118 saved-work audit and V117 verified partial-return counters remain preserved as separate historical records in the public dataset.

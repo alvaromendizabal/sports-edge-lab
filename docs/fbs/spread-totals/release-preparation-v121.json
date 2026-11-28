@@ -1,0 +1,53 @@
+{
+  "schema": "fbs.spread-totals.release-preparation.v1",
+  "owner": "FBS",
+  "product": "Spread & Totals",
+  "release": "V121",
+  "status": "NATIVE_QUALIFIED_MAIN_RESULT_PENDING",
+  "prepared_at_utc": "2026-11-28T22:45:27.336362Z",
+  "qualification": "Exact runtime parent/child startup, frozen numerical source integrity, actual native catalogs and recovery boundaries passed preparation qualification. Native installation and complete archive read-back were verified.",
+  "owner_research_result_verified": false,
+  "owner_research_launched_by_preparation": false,
+  "owner_fit_results": "Pending a verified V121 owner return; registered work is not completed work.",
+  "forecast_as_of": "2026-11-25T23:30:00.818383Z",
+  "market_as_of": "2026-11-25T23:05:33.334126Z",
+  "forecast_snapshot_replaced": false,
+  "source_data_status": "Displayed forecasts and market observations retain the November 25 snapshot. This release update does not refresh predictions or prices.",
+  "new_opponent_features_per_target": {
+    "primitive_columns": 372,
+    "algebra_columns": 2304,
+    "total_columns": 2676,
+    "qualification": "Actual native margin and total catalogs verified. Derived columns are registered hypotheses, not independent discoveries or demonstrated improvement."
+  },
+  "registered_base_fit_budget": {
+    "opponent": 72,
+    "weather_and_venue": 48,
+    "total": 120,
+    "completed_new_fits": null
+  },
+  "feature_families": [
+    "Opponent-adjusted team, offense and defense strength",
+    "Common-opponent comparisons and short schedule paths",
+    "Strength-of-schedule distributions and support indicators",
+    "Weather forecasts, stadium structure and roof uncertainty",
+    "Missing-source, no-market and feature-group comparisons"
+  ],
+  "science_protocol": {
+    "training_seasons": [
+      2024,
+      2025
+    ],
+    "calibration": "Chronological held-out late-2025 calibration",
+    "selection": "2026 exposed validation for the new Spread & Totals branch",
+    "prior_test_exposure_disclosed": true,
+    "future_performance_or_profit_guaranteed": false,
+    "original_registry_replaced": false
+  },
+  "runtime": "Finite resumable campaign; reuse authenticated completed work. Up to 42 workers, bounded native threads, progress heartbeats and a USD 200 compute guard. No full legacy campaign restart.",
+  "publication": {
+    "github_status": "Versioned source update; commit and pull request record publication",
+    "website_status": "Website edition: V121 preparation notice and phone cards. The hosting receipt records deployment separately.",
+    "site_url": "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site"
+  },
+  "privacy": "Public release aggregates only; private execution packages, paths, feature transforms, source credentials and feed payloads are excluded."
+}
