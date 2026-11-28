@@ -45,8 +45,8 @@
   },
   "runtime": "Finite resumable campaign; reuse authenticated completed work. Up to 42 workers, bounded native threads, progress heartbeats and a USD 200 compute guard. No full legacy campaign restart.",
   "publication": {
-    "github_status": "Prepared source update; merge receipt governs publication",
-    "website_status": "Prepared page and phone cards; site deployment requires a separate verified receipt",
+    "github_status": "Versioned source update; commit and pull request record publication",
+    "website_status": "Website edition: V121 preparation notice and phone cards. The hosting receipt records deployment separately.",
     "site_url": "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site"
   },
   "privacy": "Public release aggregates only; private execution packages, paths, feature transforms, source credentials and feed payloads are excluded."

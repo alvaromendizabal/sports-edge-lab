@@ -1,7 +1,7 @@
 {
   "schema": "fbs.spread-totals.release-phone-cards.v1",
   "release": "V121",
-  "status_sha256": "3873ac9c41c88389b6d7d7693aa6f53a2b6c76cf1ae7b5690fccf62135d7ee99",
+  "status_sha256": "c0221a5d2599773cacd0cf0185d48ff6a114a48265eabdb0e697c55a9701b999",
   "pages": [
     {
       "file": "graphics/fbs_v121_release_status.png",
@@ -10,7 +10,7 @@
       "alt": "V121 release preparation facts; no new game prediction or market quote.",
       "caption": "Native qualified; main result pending. Existing forecast cutoff retained.",
       "bytes": 195527,
-      "sha256": "4cd5968bde31a8c60f771734610efd78d065ad4f1bac4a3a0c2a611833bdaca1",
+      "sha256": "f58aa0859a66997196be33112f2519c1ba774412c94d04f7472cc451bfa4bc78",
       "width": 1290,
       "height": 2796,
       "text_runs": [
@@ -233,7 +233,7 @@
       "alt": "V121 release preparation facts; no new game prediction or market quote.",
       "caption": "Native qualified; main result pending. Existing forecast cutoff retained.",
       "bytes": 207257,
-      "sha256": "8bef055aba7eb434a55c532837e0bbf73756d7aef1c8022f784226dc49c1e8f9",
+      "sha256": "2f7935db52238da84c84b181bd11d7d6bd7bcf81427061b7bc57f4bf89d88d10",
       "width": 1290,
       "height": 2796,
       "text_runs": [
