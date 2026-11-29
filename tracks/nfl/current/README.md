@@ -1,5 +1,21 @@
 # NFL game day and research dashboard
 
+## N217 saved forecasts and completed fitting evidence
+
+The prepared [Week 12 board](week-12-field-notes/n217/) includes all sixteen games: eleven remaining-game issues from November 28 at **8:53:55 p.m. Pacific**, plus five completed games with unchanged original issues and separately labeled replays. N217 alternatives were issued at **8:55:17 p.m.** Four phone graphics, all three selected model objectives, the Sunday filter, and 128 saved DraftKings/Kalshi/Polymarket comparisons remain available. These are dated research observations, not live prices or fills. Website deployment is recorded separately in the publication receipt.
+
+N217 completed **33/33 fitting units**, **132 estimators** and **396 calibrators**, totaling **528 optimizer completions**, with zero N217 fitting failures. Its full 32-part return was integrity-verified. The optimizer occupancy gate was **below threshold**, the owner return remains **partial and resumable**, and V13 acceptance remains **incomplete**. [Sanitized execution evidence](n217-execution-status.json).
+
+On the unchanged 168-game population, retained most-wins leaders remain **100–64–4 spreads** and **101–67 totals**. N217's new leaders reached **85–79–4** and **90–78**. The new models did not replace any of the six global objective leaders. These are exposed-2026 selection results, not prospective accuracy. Training through 2025 in this lane remains separate from strict V13/Circa policy.
+
+The inherited spread head concentrates excessive probability at the ends of its score range. Every affected card says **Confidence under review** and shows a separate probability-accuracy model; detailed diagnostics preserve the raw estimate. No arbitrary cap or manual weather adjustment is applied. Winner and point centers come from a separate feasible point layer whose publication adjustment has not been independently backtested.
+
+Venue forecasts cover all eleven remaining games from kickoff through four hours later. The snapshot was saved at **8:36 p.m. Pacific**, with source issue/capture clocks, stadium structure, unknown retractable-roof states and outdoor-versus-indoor distinctions preserved. New source-qualified alternatives are separate from inherited model context. Original Circa picks and alternatives remain unchanged.
+
+The N218 successor is being qualified separately; this report credits **zero N218 owner fits, forecast issues or improvements**. Its final executable identity and qualification receipt will only be reported after verification. No private executable, active recipe/configuration, model weight, provider response archive or cloud path is published here.
+
+Local preparation passed 304 source/numerical/privacy checks. Public deterministic report checks and the N217 desktop/mobile interaction contract are included below; hosted exact-head CI and native website publication remain separate evidence.
+
 ## N216 saved forecasts — retained leaders, new-model comparisons and pregame weather
 
 **[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n216/).** All sixteen Week 12 game cards are present. Eleven remaining games use retained-model forecasts issued November 28 at 3:04:49 p.m. Pacific; N216 new-model alternatives were issued at 3:05:13 p.m. Five completed cards show the current 168-game leaders’ explicitly retrospective picks, while preserving original issues, earlier replays and saved point projections. Four phone graphics open directly in the browser. Observed DraftKings, Kalshi and Polymarket prices retain their timestamps and are not live offers. [Sanitized execution status](n216-execution-status.json).
@@ -319,6 +335,7 @@ python3 tracks/nfl/current/validate_snapshot.py
 The snapshot validator checks unique game identities, finite nullable values, probability bounds, cover/push conservation, half-point push rules, expected-point arithmetic, issue-before-kickoff ordering, linked local assets, document controls and private-path exclusions. `--allow-empty` is available only while preparing a placeholder; a populated publication uses the normal command.
 
 Browser checks on the live Site are separate from this structural/data validation. Source publication, deployment and research refresh are different events.
+
 
 
 

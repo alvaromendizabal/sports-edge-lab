@@ -226,6 +226,8 @@ def validate(root: Path, allow_empty=False):
     for marker in private_markers:
         if marker in current_html:
             errors.append(f"Week 12 contains an internal marker {marker}")
+    from verify_n217 import verify
+    errors.extend(verify(root))
     return {"status": "FAIL" if errors else "PASS", "current_games": len(current.games),
             "contest_games": len(current.ranks), "objective_weights": len(current.weights),
             "games": len(games), "performance_rows": len(performance), "placeholder_allowed": allow_empty, "errors": errors}
@@ -238,3 +240,4 @@ if __name__ == "__main__":
     result = validate(Path(__file__).resolve().parent, args.allow_empty)
     print(json.dumps(result, indent=2))
     raise SystemExit(bool(result["errors"]))
+
