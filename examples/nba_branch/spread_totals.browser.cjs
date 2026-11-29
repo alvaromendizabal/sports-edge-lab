@@ -34,7 +34,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     assert.match(await page.locator("#owner-manifest-summary").innerText(), /15,476.*10,572.*4,904.*1,226/);
     assert.match(await page.locator("#owner-observation").innerText(), /B120 R4, partial and resumable/);
     assert.match(await page.locator("#owner-run-clocks").innerText(), /Science finished.*Verified return published/);
-    assert.equal(await page.locator("#release-badge").innerText(), `${board.next_release_preparation.release_label} · ${board.next_release_preparation.status_label}`);
+    assert.equal(await page.locator("#release-badge").innerText(), `${board.next_release_preparation.release_label} · ${board.next_release_preparation.status_label}`.toUpperCase());
     await page.locator("#execution").scrollIntoViewIfNeeded();
     await page.screenshot({ path: path.join(output, "nba-spread-totals-owner-status-desktop.png") });
     checks.push("R4_partial_fit_categories_current_missing_denominator_and_separate_R5_preparation");
