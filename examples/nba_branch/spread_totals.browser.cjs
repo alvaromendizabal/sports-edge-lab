@@ -27,6 +27,17 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     const page = await context.newPage();
     page.on("pageerror", error => errors.push(error.message));
     await page.goto(url);
+    const ownerRun = board.r4_owner_execution;
+    assert.match(await page.locator("#execution-title").innerText(), /R4 completed new fits/);
+    assert.equal(await page.locator("#owner-new-fit-counts").innerText(), `${ownerRun.new_estimator_fits} new estimators · ${ownerRun.new_calibration_fits} calibrations · ${ownerRun.new_residual_distribution_fits} residual fits`);
+    assert.match(await page.locator("#owner-current-coverage").innerText(), /^0 \/ 4,904 current V10 rows available$/);
+    assert.match(await page.locator("#owner-manifest-summary").innerText(), /15,476.*10,572.*4,904.*1,226/);
+    assert.match(await page.locator("#owner-observation").innerText(), /B120 R4, partial and resumable/);
+    assert.match(await page.locator("#owner-run-clocks").innerText(), /Science finished.*Verified return published/);
+    assert.equal(await page.locator("#release-badge").innerText(), `${board.next_release_preparation.release_label} · ${board.next_release_preparation.status_label}`);
+    await page.locator("#execution").scrollIntoViewIfNeeded();
+    await page.screenshot({ path: path.join(output, "nba-spread-totals-owner-status-desktop.png") });
+    checks.push("R4_partial_fit_categories_current_missing_denominator_and_separate_R5_preparation");
     assert.equal(await page.locator("#games .game").count(), upcoming.length);
     assert.equal(await page.locator("#stat-contracts").innerText(), String(observations.length));
     assert.equal(await page.locator(".contract-observations").count(), new Set(observations.map(row => row.game_id)).size);
@@ -86,6 +97,9 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto(url);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    await page.locator("#execution").scrollIntoViewIfNeeded();
+    assert.ok(await page.locator("#owner-run-clocks").evaluate(element => parseFloat(getComputedStyle(element).fontSize) >= 14));
+    await page.screenshot({ path: path.join(output, "nba-spread-totals-owner-status-mobile.png") });
     const mobileDisclosure = page.locator(`[data-game-id="${quoteGame.game_id}"] .contract-observations`);
     await mobileDisclosure.locator(":scope > summary").click();
     await mobileDisclosure.locator(".contract-content > details > summary").first().click();
@@ -101,7 +115,8 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
       displayed_upcoming_games: upcoming.length, full_week_games: week.length,
       full_observed_season_games: board.games.length, captured_contracts: observations.length,
       remote_page_requests: remoteRequests, new_model_fits: 0,
-      screenshots: ["nba-spread-totals-desktop.png", "nba-spread-totals-mobile-contract.png"] };
+      screenshots: ["nba-spread-totals-desktop.png", "nba-spread-totals-mobile-contract.png",
+        "nba-spread-totals-owner-status-desktop.png", "nba-spread-totals-owner-status-mobile.png"] };
     fs.writeFileSync(path.join(output, "nba-spread-totals-browser-result.json"), JSON.stringify(result, null, 2) + "\n");
     console.log(JSON.stringify(result, null, 2));
     await context.close();
