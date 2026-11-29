@@ -358,7 +358,7 @@ function verifyHostedHtml(observed, source, context) {
       assert.match(await rams.innerText(),/LAR -2\.5/);
       assert.match(await rams.innerText(),/Under 43\.5/);
       assert.match(await rams.innerText(),/retrospective, not a pregame recommendation/);
-      await rams.locator(".original-issue > summary").click();
+      await rams.getByText("Original issues and earlier replay models",{exact:true}).click();
       assert.match(await rams.innerText(),/Original issues and earlier replay models/);
       await page.locator('[data-filter="sunday"]').click();
       await count("article[data-game-id]:visible",10);
