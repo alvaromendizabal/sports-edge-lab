@@ -1,6 +1,6 @@
 {
   "schema": "public.nba.phone_graphics.v1",
-  "source_projection_sha256": "582fb8a8c91e8f8b8df96790affea12d646fc9ff1b271fa02def556a565ffeda",
+  "source_projection_sha256": "2086e0901568489a9e57b1b89c9f0d442207315998e6caafb297bd5b76e102f7",
   "games": 48,
   "images": [
     {
@@ -8,7 +8,7 @@
       "game_ids": [],
       "width": 1080,
       "height": 1920,
-      "sha256": "56bc6dfca84cf72706648ec37503a752f84ae1c5f29866f13e2cc8f2e1554017"
+      "sha256": "5127d78f09097b37f59ff94aa75798a2084b73e7264b6950c04d31dfa15a9b36"
     },
     {
       "file": "nba_2026-11-23_page_01.png",
@@ -21,7 +21,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "9e2d9b901c217c0ae0f8a60d47b0481e733ed8cb3307f6d0a8b196084c30c1ce"
+      "sha256": "b826c1a0bae7e9d104f4e98699dc94cf645b2d14bbf147d0e64fe49d2c68c715"
     },
     {
       "file": "nba_2026-11-23_page_02.png",
@@ -34,7 +34,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "5d5c96744de0a582ae5a4c005cacd6788f6e242a23cd4ed0327400ee68bed82b"
+      "sha256": "6491e522e1ae400dc1f13f42973653dd7a0812ccc0b803751b89c4957552fd0c"
     },
     {
       "file": "nba_2026-11-24_page_01.png",
@@ -45,7 +45,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "61a4ec7323cbc8c0635cbf42aee92cfbac69cce5e35d9efacb3be11ecf71eaba"
+      "sha256": "620132e14a393a3e273d33734d38887e54392ffc7433591d990c1194f60e44e0"
     },
     {
       "file": "nba_2026-11-25_page_01.png",
@@ -58,7 +58,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "9982f75022592214c5fed1988e1303ba7d6ef8203b8d71a752a0355b84ea3b51"
+      "sha256": "d25c77ead1f8991a8648e314de7d4847ddb8958c68b7fc08065c7e5af1bf01ae"
     },
     {
       "file": "nba_2026-11-25_page_02.png",
@@ -70,7 +70,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "0cf04fa2a15d45f930ae3862c73259e4d58a09830187dde75e50cc7edd0d1a58"
+      "sha256": "ba88cde265264eae767d2bc53fa6d8254fe85875d81fb508a737179eea6e53b2"
     },
     {
       "file": "nba_2026-11-27_page_01.png",
@@ -83,7 +83,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "7d1e6e98c519636353f7d8b397c8f53258155fa315e874031c7424a4aef8c3fc"
+      "sha256": "22e1a6f3eb6dd4798436f9be7c82de34cbde00af78e3622cd314c837ca1a8fca"
     },
     {
       "file": "nba_2026-11-27_page_02.png",
@@ -96,7 +96,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "9c1ec861723eaa65c43e389ac76997f6a7db934e220cb1ba2f15846b96f43e04"
+      "sha256": "10632ea603740e65212e35d8370921e3af4b87337c69f5eb74ff0a836afabf98"
     },
     {
       "file": "nba_2026-11-27_page_03.png",
@@ -105,7 +105,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "235bb9461f24d3300a6158885cf8fbe773ae74ca8fd6349a81b8e027ce066c89"
+      "sha256": "8c13e6fdb58573cdb5233d25e4bc671cd01d52826c38d47ff7c3dd913bcd9415"
     },
     {
       "file": "nba_2026-11-28_page_01.png",
@@ -118,7 +118,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "09cdc352da2d077c25849eae74a31f6b4f72c86d06371acabc78f56371a8b86b"
+      "sha256": "255551344ae669c911f69c0e76688fa48cac174bfadd0fe5352781d54ecbfebe"
     },
     {
       "file": "nba_2026-11-29_page_01.png",
@@ -131,7 +131,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "215a171c39541107c5011e6a3543f137c6b1c82a49fee56036d35f70e731c228"
+      "sha256": "13ad003fc2d6722ac434ae3e80134628157815ce52170cc1c26152a3dc6e644f"
     },
     {
       "file": "nba_2026-11-29_page_02.png",
@@ -144,37 +144,83 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "53c337b998a94b48a568bc1cdb543cf2828a62b6d9a5c43c27cb0f74b5a39386"
+      "sha256": "b9aafed6195e27484afccf69a88c9f35aa66f2d51019a2a25580a33a01c08061"
     }
   ],
-  "snapshot_label": "B119 stale saved outlooks \u00b7 B120 R3 \u00b7 ready for owner launch",
-  "owner_status_asof_utc": "2026-11-26T21:42:11.563504Z",
-  "owner_status": "R1 partial after all 2,140 saved publication tasks recovered",
+  "snapshot_label": "B119 stale saved outlooks \u00b7 B120 R5 \u00b7 ready for owner launch",
+  "owner_status_asof_utc": "2026-11-29T01:32:55.819599Z",
+  "owner_status": "R4 verified partial; four current V10 banks failed",
   "owner_control_observation": {
-    "observed_at_utc": "2026-11-27T19:10:22.466535+00:00",
-    "latest_verified_owner_run": "B120 R1",
+    "observed_at_utc": "2026-11-29T01:42:51.417475+00:00",
+    "latest_verified_owner_run": "B120 R4",
     "latest_verified_owner_status": "PARTIAL_RESUMABLE",
-    "newer_owner_execution_verified": false,
-    "scope": "Saved owner controls and launch evidence; observation only",
-    "new_fits": 0,
+    "latest_observed_owner_execution": "User-launched B120 R4",
+    "latest_observed_owner_execution_status": "RESEARCH_FINISHED_PARTIAL_CURRENT_FORECAST_BANKS_FAILED",
+    "newer_owner_execution_verified": true,
+    "newer_scientific_return_verified": true,
+    "new_estimator_fits": 593,
+    "new_calibration_fits": 439,
+    "new_residual_distribution_fits": 327,
+    "scope": "Verified R4 owner return; the displayed forecasts remain the separate saved B119 snapshot",
     "main_owner_research_launched_by_observer": false
   },
   "prepared_execution_status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
-  "prepared_execution_status_asof_utc": "2026-11-27T20:02:28.248617+00:00",
+  "prepared_execution_status_asof_utc": "2026-11-29T05:30:45.462075+00:00",
   "next_release_preparation": {
-    "release_label": "B120 R3",
+    "release_label": "B120 R5",
     "status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
-    "owner_launch_ready": true,
     "status_label": "Ready for owner launch",
-    "verified_at_utc": "2026-11-27T20:02:28.248617+00:00",
-    "summary": "B120 R3 preparation and its exact prepare-only launcher were verified November 27 at 12:02 PM Pacific. All 1,298 native engineering tests passed. The launcher rehearsal exited 0 in 77.49 seconds, left all seven owner controls unchanged, and made zero new fits or owner research launches. Frozen-state restoration and physical delivery of the authenticated partial return also passed. The user launches the main campaign; no new model forecasts or promotion are claimed.",
-    "new_forecasts_published": false
+    "owner_launch_ready": true,
+    "owner_launch_state": "USER_LAUNCH_REQUIRED",
+    "verified_at_utc": "2026-11-29T05:30:45.462075+00:00",
+    "new_forecasts_published": false,
+    "summary": "R5 is verified and delivered for the user to launch. All four current native qualification stages passed, including 1,455 engineering tests. The exact prepare-only command exited 0 after 86.84 seconds and preserved all seven controls. Final delivery verified the full preparation archive and all 97 members, then published the prepared release with one guarded update and full readback; all six scientific controls stayed unchanged. The qualification, rehearsal and delivery made zero new scientific fits or forecasts. Earlier training-only diagnostics separately created two optimizer continuation states in 15.235 seconds without calibration fitting, validation/test metric selection or champion changes. The latest verified owner result remains the separate R4 partial return."
   },
   "R1_owner_results_included": false,
   "R1_operational_status_included": true,
   "R1_new_forecasts_included": false,
   "prior_publication_tasks_recovered": 2140,
-  "new_owner_campaign_fits": 0,
+  "new_owner_campaign_fits": 593,
+  "new_fits_by_graphics_generation": 0,
+  "r4_owner_execution": {
+    "schema": "public.nba.verified_partial_execution.v1",
+    "status": "PARTIAL_RESUMABLE",
+    "user_launched": true,
+    "science_started_at_utc": "2026-11-28T20:31:24.363901Z",
+    "science_finished_at_utc": "2026-11-28T23:19:41.504314Z",
+    "verified_return_published_at_utc": "2026-11-29T01:32:55.819599Z",
+    "new_estimator_fits": 593,
+    "new_calibration_fits": 439,
+    "new_residual_distribution_fits": 327,
+    "reused_estimator_fits": 37,
+    "reused_calibration_fits": 31,
+    "reused_residual_distribution_fits": 31,
+    "failed_current_feature_bank_tasks": 4,
+    "failure_class": "EXACT_PROVIDER_NAME_MISMATCH_WITH_FROZEN_SOURCE_SCHEMA",
+    "failure_explanation": "Official Kalshi observations used a different provider spelling from the fixed feature schema; current-season bank construction stopped before V10 forecasting.",
+    "execution_accounting_correction_required": "The stage report records four failures; the top-level zero-failure summary does not include them correctly.",
+    "v10_completed_validation_model_tasks": 120,
+    "v10_completed_final_pretest_model_tasks": 16,
+    "v10_full_manifest_game_horizon_rows": 15476,
+    "v10_available_validation_game_horizon_rows": 10572,
+    "v10_current_manifest_games": 1226,
+    "v10_current_horizons_minutes": [
+      60,
+      120,
+      1440,
+      4320
+    ],
+    "v10_current_required_game_horizon_rows": 4904,
+    "v10_current_available_game_horizon_rows": 0,
+    "v10_current_unavailable_game_horizon_rows": 4904,
+    "available_validation_rows_are_current_forecasts": false,
+    "new_current_v10_forecasts_published": 0,
+    "production_model_promotion": "NOT_PERFORMED",
+    "main_owner_run_launched_by_observer": false,
+    "terminal_exit_code": null,
+    "terminal_exit_verified": false,
+    "numerical_convergence_warning_review": "SEPARATE_TRAINING_ONLY_DIAGNOSTICS_NOT_PROMOTED"
+  },
   "new_provider_requests_by_graphics_generation": 0,
   "calendar_provider_requests": 7,
   "r2_preparation": {
@@ -208,7 +254,7 @@
   },
   "forecast_freshness": {
     "schema": "public.nba.saved_forecast_freshness.v1",
-    "reviewed_at_utc": "2026-11-27T19:20:53.067315+00:00",
+    "reviewed_at_utc": "2026-11-28T18:58:42.200403+00:00",
     "status": "STALE_SAVED_OUTLOOKS",
     "reason": "Scheduled-game values are retained B119 issues. A later model-input refresh and new issue have not been verified.",
     "age_is_descriptive_only": true,
@@ -272,7 +318,7 @@
     "SCHEDULED": 26
   },
   "full_season_census_refreshed": false,
-  "publication_status": "Public snapshot published \u00b7 hosting verified November 27, 12:14 PM Pacific (20:14:17 UTC)",
+  "publication_status": "Public snapshot \u00b7 last independently verified hosting November 28, 11:58 AM Pacific; source publication and research clocks are separate",
   "public_site_url": "https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site",
   "public_graphics_url": "https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/graphics/index.html",
   "initial_hosting_verification": {

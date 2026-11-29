@@ -108,6 +108,46 @@ class PublicBoardBoundaryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "freshness cannot claim a new model issue"):
             validate(data)
 
+    def test_partial_owner_result_keeps_full_current_denominator_and_fit_categories(self):
+        data = validate(self.data)
+        run = data["r4_owner_execution"]
+        self.assertEqual((run["new_estimator_fits"], run["new_calibration_fits"],
+                          run["new_residual_distribution_fits"]), (593, 439, 327))
+        self.assertEqual((run["v10_full_manifest_game_horizon_rows"],
+                          run["v10_available_validation_game_horizon_rows"],
+                          run["v10_current_unavailable_game_horizon_rows"]), (15476, 10572, 4904))
+        self.assertEqual(run["v10_current_manifest_games"], 1226)
+        self.assertEqual(run["new_current_v10_forecasts_published"], 0)
+
+    def test_partial_owner_result_cannot_turn_validation_rows_into_current_forecasts(self):
+        data = copy.deepcopy(self.data)
+        run = data["r4_owner_execution"]
+        run["v10_current_available_game_horizon_rows"] = 1
+        run["v10_current_unavailable_game_horizon_rows"] -= 1
+        run["new_current_v10_forecasts_published"] = 1
+        with self.assertRaisesRegex(ValueError, "cannot establish new current forecasts"):
+            validate(data)
+
+    def test_partial_owner_missing_rows_and_nested_failures_cannot_be_hidden(self):
+        for field, replacement, message in (
+                ("v10_current_unavailable_game_horizon_rows", 4903, "denominator"),
+                ("failed_current_feature_bank_tasks", 0, "nested current bank failures")):
+            with self.subTest(field=field):
+                data = copy.deepcopy(self.data)
+                data["r4_owner_execution"][field] = replacement
+                with self.assertRaisesRegex(ValueError, message):
+                    validate(data)
+
+    def test_return_publication_and_observation_clocks_stay_separate_from_science(self):
+        data = copy.deepcopy(self.data)
+        data["r4_owner_execution"]["verified_return_published_at_utc"] = "2026-11-28T20:00:00Z"
+        with self.assertRaisesRegex(ValueError, "clocks must remain separate and ordered"):
+            validate(data)
+        data = copy.deepcopy(self.data)
+        data["owner_control_observation"]["observed_at_utc"] = "2026-11-29T01:00:00Z"
+        with self.assertRaisesRegex(ValueError, "clocks must remain separate and ordered"):
+            validate(data)
+
     def test_observed_contracts_keep_alternatives_and_no_model_probability(self):
         self.assertEqual(len(validate(self.data)["observed_contracts"]), 682)
         data = copy.deepcopy(self.data)

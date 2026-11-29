@@ -152,6 +152,50 @@ def validate_observed_contracts(data):
             raise ValueError("observed ask quantity availability differs")
 
 
+def validate_owner_execution(data):
+    """A partial owner result cannot be presented as newly issued forecasts."""
+    run = data.get("r4_owner_execution")
+    if run is None:
+        return
+    if (run.get("schema") != "public.nba.verified_partial_execution.v1"
+            or run.get("status") != "PARTIAL_RESUMABLE"
+            or run.get("production_model_promotion") != "NOT_PERFORMED"
+            or run.get("main_owner_run_launched_by_observer") is not False):
+        raise ValueError("verified partial execution scope required")
+    count_keys = ("new_estimator_fits", "new_calibration_fits", "new_residual_distribution_fits",
+                  "reused_estimator_fits", "reused_calibration_fits", "reused_residual_distribution_fits",
+                  "failed_current_feature_bank_tasks", "v10_current_manifest_games",
+                  "v10_full_manifest_game_horizon_rows", "v10_available_validation_game_horizon_rows",
+                  "v10_current_required_game_horizon_rows", "v10_current_available_game_horizon_rows",
+                  "v10_current_unavailable_game_horizon_rows", "new_current_v10_forecasts_published")
+    if any(type(run.get(key)) is not int or run[key] < 0 for key in count_keys):
+        raise ValueError("owner fit and coverage counts must be explicit nonnegative integers")
+    if (run["v10_current_available_game_horizon_rows"] != 0
+            or run["new_current_v10_forecasts_published"] != 0
+            or run.get("available_validation_rows_are_current_forecasts") is not False):
+        raise ValueError("failed current banks cannot establish new current forecasts")
+    horizons = run.get("v10_current_horizons_minutes")
+    if (horizons != [60, 120, 1440, 4320]
+            or run["v10_current_required_game_horizon_rows"] != run["v10_current_manifest_games"] * len(horizons)
+            or run["v10_current_available_game_horizon_rows"] + run["v10_current_unavailable_game_horizon_rows"] != run["v10_current_required_game_horizon_rows"]
+            or run["v10_full_manifest_game_horizon_rows"] != run["v10_available_validation_game_horizon_rows"] + run["v10_current_required_game_horizon_rows"]):
+        raise ValueError("owner full-manifest denominator and missing rows must remain complete")
+    if run["failed_current_feature_bank_tasks"] != len(horizons):
+        raise ValueError("nested current bank failures must remain visible")
+    observation = data.get("owner_control_observation", {})
+    if (observation.get("latest_verified_owner_run") != "B120 R4"
+            or observation.get("latest_verified_owner_status") != "PARTIAL_RESUMABLE"
+            or any(observation.get(key) != run[key] for key in count_keys[:3])):
+        raise ValueError("owner observation must retain separate actual fit categories")
+    clocks = [parse_time(run[key]) for key in
+              ("science_started_at_utc", "science_finished_at_utc", "verified_return_published_at_utc")]
+    clocks.append(parse_time(observation["observed_at_utc"]))
+    if any(clock.tzinfo is None for clock in clocks) or clocks != sorted(clocks):
+        raise ValueError("science, return publication and observation clocks must remain separate and ordered")
+    if parse_time(data["owner_execution_status_asof_utc"]) != clocks[2]:
+        raise ValueError("owner result as-of must retain the verified return publication clock")
+
+
 def validate(data):
     if data.get("schema") != "public.nba.spread_totals.v1":
         raise ValueError("sanitized NBA board schema required")
@@ -161,6 +205,7 @@ def validate(data):
         raise ValueError("publishing cannot claim a source refresh")
     if data.get("production_model_deployment") != "NOT_PERFORMED":
         raise ValueError("this renderer cannot establish production model deployment")
+    validate_owner_execution(data)
     freshness = data.get("forecast_freshness")
     if freshness is not None:
         if (freshness.get("schema") != "public.nba.saved_forecast_freshness.v1"
