@@ -110,12 +110,13 @@ const server=http.createServer((req,res)=>{
       await page.goto(origin.url,{waitUntil:'domcontentloaded'});
       assert.equal(await page.title(),'Week 12 · JMac’s Model Picks | Sports Edge Lab');
       const currentReader=load('publication.json');
-      const currentLink=page.locator('#n214-reader-update > a[href="week-12-field-notes/n216/"]');
+      const currentLink=page.locator('#n214-reader-update > a');
+      const currentEdition=load(new URL(currentReader.field_notes_url).pathname.slice(1)+'week-12-picks.json').edition;
       assert.equal(await currentLink.count(),1);
       assert.equal(new URL(await currentLink.getAttribute('href'),page.url()).pathname,new URL(currentReader.field_notes_url).pathname);
       assert.match(await page.locator('#n214-reader-update').innerText(),/Exposed 2026 selection/);
-      assert.match(await page.locator('meta[property="og:title"]').getAttribute('content'),/N216/);
-      assert.match(await page.locator('meta[property="og:image"]').getAttribute('content'),/\/n216\/week-12-picks-2\.png$/);
+      assert((await page.locator('meta[property="og:title"]').getAttribute('content')).includes(currentEdition));
+      assert.equal(new URL(await page.locator('meta[property="og:image"]').getAttribute('content')).pathname,new URL('week-12-picks-2.png',currentReader.field_notes_url).pathname);
       const originalN211=page.locator('#n214-reader-update nav a[href="week-12-field-notes/n211/"]');
       assert.equal(await originalN211.count(),1);
       assert.equal(await originalN211.innerText(),'Original N211');
@@ -131,5 +132,6 @@ const server=http.createServer((req,res)=>{
     console.log('PASS N211 data invariants, original preservation, options filters, pagination and desktop/mobile browser checks');
   }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);server.close();process.exitCode=1;});
+
 
 

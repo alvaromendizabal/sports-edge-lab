@@ -1,0 +1,20 @@
+{
+  "edition": "N217",
+  "run_id": "20261129T030537Z-ff952ddd9958",
+  "scientific_status": "PARTIAL_RESUMABLE",
+  "v13_status": "INCOMPLETE",
+  "remote_return_status": "VERIFIED",
+  "remote_return_verified_utc": "2026-11-29T05:14:54+00:00",
+  "return_parts": 32,
+  "return_bytes": 16957101476,
+  "completed_units": 33,
+  "failed_units": 0,
+  "estimator_fits": 132,
+  "calibrator_fits": 396,
+  "optimizer_completions": 528,
+  "occupancy_gate": "BELOW_THRESHOLD",
+  "current_slate_games": 11,
+  "current_slate_selected_target_forecasts": 22,
+  "main_publication_fit_count": 0,
+  "retained_champions_replaced": 0
+}
