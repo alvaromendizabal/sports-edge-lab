@@ -2,7 +2,29 @@
 
 [Open the board](index.html) · [Complete public dataset](board.json) · [69-game table](weekly_games.md) · [Games CSV](weekly_games.csv) · [Exact primary-contract baselines CSV](weekly_contract_point_baselines.csv) · [Phone graphic index](graphics/graphics_index.json) · [Earlier FBS evidence](../README.md)
 
-## V121 preparation verified — research result pending
+## V122 prepared: six-hour total default, verified result pending
+
+Engineering qualification finished on **November 29, 2026 at 18:30:29 UTC** in the exact owned runtime. Installation and complete archive read-back were verified separately. **Owner execution has not been observed; the next verified V122 return is pending.** Preparation performed zero scientific model or calibration fits.
+
+V122 defaults to **360 minutes total**, covering startup, recovery, preparation, fitting, scoring, finalization and shutdown. It rejects zero as an unlimited wall duration and rejects totals above **1,380 minutes (23 hours)**. The independent guardian can stop this invocation when its budgets or completion-progress limits are reached. The **42-worker hard ceiling**, bounded native threads and **USD 200 estimated compute-cost guard** remain independent constraints. These controls do not promise that every registered branch finishes; partial work stays resumable. Stopping the run does not by itself stop infrastructure billing.
+
+The observed preceding V121 attempt lasted approximately **18 hours 51 minutes** and recorded **zero new model or calibration fits**. Its new opponent tasks were held in input recovery that recursively traversed unrelated historical metadata. V122 authenticates the exact typed task inputs and retains valid completed-state reuse. Feature preparation, input verification and engineering tests are not counted as scientific fits.
+
+The finite campaign retains **72 opponent-model jobs plus up to 48 weather-and-venue jobs**, subject to authentic source coverage, saved completed work and resource limits. It carries forward opponent-adjusted performance, common-opponent comparisons and strength of schedule. Weather forecasts, structural dome/open-stadium information and actual game-specific roof position retain distinct meanings. Training uses 2024/2025 with chronological late-2025 calibration; the new branch treats 2026 as **exposed selection**, with no future accuracy or profit claim.
+
+As observed on November 29 at 18:30 UTC, the latest verified scientific return remains **V117 · `SAFE_PARTIAL_FAILURE_V13`**. The November 28 provisional output is not promoted by this public update. **The scientific `board.json` remains byte-identical** at SHA-256 `9ef268bb2e494cc0d025df7e2eed21fdc53b4579c49c1a2a15db5e7dc32c1575`.
+
+The public board still covers **69 saved November 23–29 Pacific games** at the **November 25, 23:30:00.818383 UTC forecast cutoff**. It has **zero qualified primary spread-probability ranks and zero qualified primary total-probability ranks**. Its 66 spread and 66 total point-estimate selections remain unranked baselines. Existing game values, source clocks, model aliases, metrics and phone cards retain their original snapshot.
+
+This change adds a current status notice, an explicitly historical V121 notice and two deterministic **1290 × 2796** status/coverage cards. The exact GitHub commit and pull request establish source publication. The separate hosting receipt establishes deployment; neither publishes a new scientific forecast issue or promotes a model.
+
+[V122 public status record](release-preparation-v122.json) · [Bounded-run phone card](graphics/fbs_v122_release_status.png) · [Coverage phone card](graphics/fbs_v122_release_coverage.png) · [Card verification index](graphics/v122_release_graphics.json)
+
+```sh
+python examples/fbs_contracts/spread_totals/render_v122_release_cards.py --status docs/fbs/spread-totals/release-preparation-v122.json --output docs/fbs/spread-totals/graphics
+```
+
+## Historical V121 preparation verified — November 28
 
 The November 28 preparation passed native runtime parent/child startup, recovery-boundary and actual-catalog qualification. Native installation and complete archive read-back were verified at **22:45 UTC**. The main research result is pending; this public update launches no owner run.
 

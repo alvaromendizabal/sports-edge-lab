@@ -1,0 +1,86 @@
+{
+  "schema": "fbs.spread-totals.release-preparation.v2",
+  "owner": "FBS",
+  "product": "Spread & Totals",
+  "release": "V122",
+  "status": "NATIVE_QUALIFIED_AWAITING_VERIFIED_OWNER_RETURN",
+  "qualified_at_utc": "2026-11-29T18:30:29.857696Z",
+  "qualification": "Exact owned runtime, independent process deadlines, bounded typed input recovery, partial-return custody and installation passed engineering qualification. The installed executable and private archive were verified separately.",
+  "owner_execution_status": "Owner execution not observed; awaiting a verified V122 return.",
+  "owner_research_launched_by_preparation": false,
+  "owner_research_result_verified": false,
+  "new_model_fits_from_preparation": 0,
+  "new_calibration_fits_from_preparation": 0,
+  "latest_verified_scientific_return": {
+    "release": "V117",
+    "status": "SAFE_PARTIAL_FAILURE_V13",
+    "observed_as_of_utc": "2026-11-29T18:30:00Z",
+    "complete_campaign_claimed": false
+  },
+  "previous_owner_attempt": {
+    "release": "V121",
+    "status": "STOPPED_WITHOUT_A_NEW_VERIFIED_PUBLIC_SCIENTIFIC_RETURN",
+    "elapsed_description": "Approximately 18 hours 51 minutes",
+    "bottleneck": "Opponent-task input recovery recursively traversed unrelated historical metadata before dispatching the new opponent fits.",
+    "new_model_fits_observed": 0,
+    "new_calibration_fits_observed": 0,
+    "new_opponent_fit_jobs_completed": 0,
+    "qualification": "Feature preparation and metadata traversal are not model fitting. Saved provisional output is not promoted to the public board."
+  },
+  "execution_limits": {
+    "default_total_minutes": 360,
+    "maximum_total_minutes": 1380,
+    "zero_wall_limit_allowed": false,
+    "total_scope": "Startup, recovery, preparation, fitting, scoring, finalization and shutdown",
+    "max_workers": 42,
+    "native_threads_per_scientific_worker": 1,
+    "max_estimated_compute_cost_usd": 200,
+    "cost_guard_independent_of_wall_limit": true,
+    "automatic_restart": false,
+    "unfinished_work": "Preserve authenticated completed work and produce a verified partial return when possible; resume only on the next explicit owner launch.",
+    "qualification": "Limits bound the registered execution; they do not promise completion of every research branch. Infrastructure billing is separate from the run estimate."
+  },
+  "registered_base_fit_budget": {
+    "opponent": 72,
+    "weather_and_venue_maximum": 48,
+    "total_maximum": 120,
+    "qualification": "Up to 120 registered base fits, subject to authentic source coverage, prior completed work, shared resources and run limits. Registered work is not completed work."
+  },
+  "retained_research": [
+    "Opponent-adjusted performance, common opponents and strength of schedule",
+    "Weather forecasts, stadium structure and game-specific roof uncertainty",
+    "No-market, missing-source and feature-group comparisons"
+  ],
+  "science_protocol": {
+    "training_seasons": [2024, 2025],
+    "calibration": "Chronological held-out late-2025 calibration",
+    "selection": "2026 exposed validation for the new Spread & Totals branch",
+    "prior_test_exposure_disclosed": true,
+    "original_registry_replaced": false,
+    "future_accuracy_or_profit_claimed": false
+  },
+  "public_snapshot": {
+    "forecast_as_of": "2026-11-25T23:30:00.818383Z",
+    "native_contract_capture_as_of": "2026-11-25T23:05:33.334126Z",
+    "week_label": "November 23–29, 2026 · Pacific",
+    "weekly_games": 69,
+    "season_games": 895,
+    "qualified_primary_spread_probability_ranks": 0,
+    "qualified_primary_total_probability_ranks": 0,
+    "unranked_spread_point_baselines": 66,
+    "unranked_total_point_baselines": 66,
+    "forecast_snapshot_replaced": false,
+    "forecast_refresh_claimed": false,
+    "executable_price_refresh_claimed": false,
+    "board_json_sha256": "9ef268bb2e494cc0d025df7e2eed21fdc53b4579c49c1a2a15db5e7dc32c1575",
+    "qualification": "Saved early previews and completed-game reconstructions. November 28 provisional research output has not replaced this verified public snapshot."
+  },
+  "publication": {
+    "website_edition": "V122 bounded-run readiness and dated public coverage",
+    "source_status": "The exact GitHub commit and pull request record source publication.",
+    "deployment_status": "The hosting receipt records actual deployment separately; this file does not assert a deployment version.",
+    "site_url": "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site",
+    "scientific_production_promotion": "Not claimed"
+  },
+  "privacy": "Sanitized release aggregates only. Private execution packages, infrastructure identifiers, paths, active transforms, model states, feed payloads and credentials are excluded."
+}
