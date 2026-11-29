@@ -1,7 +1,7 @@
 {
   "edition": "N217",
   "forecast_issued_utc": "2026-11-29T04:53:55.956057+00:00",
-  "rendered_utc": "2026-11-29T05:37:51.327040+00:00",
+  "rendered_utc": "2026-11-29T05:43:39.620408+00:00",
   "forecast_scope": "Eleven saved Saturday evening forecasts. Five completed games retain original issues and separately labeled historical replays.",
   "selection": "Exposed 2026 selection; pre-2026 history including 2024 and 2025 trains this lane. V13 and Circa remain separate.",
   "games": [
@@ -5418,7 +5418,7 @@
   },
   "research_option_rows": 2340,
   "quote_status": "SAVED_OBSERVED_PREGAME_NOT_LIVE",
-  "publication_status": "PREPARED_NOT_DEPLOYED",
+  "publication_status": "PUBLICATION_REQUESTED",
   "reader_update": "Refreshed retained champions after N217 completed all 33 fitting units. New N217 candidates did not replace the overall leaders. All 22 current target rows are present.",
   "source_qualified_champions": [
     {

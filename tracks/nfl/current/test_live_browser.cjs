@@ -313,7 +313,7 @@ function verifyHostedHtml(observed, source, context) {
     const count = (selector, expected) => page.locator(selector).count().then(actual => assert.equal(actual, expected, selector));
     const noOverflow = async () => { const layout = await page.evaluate(() => ({ width: window.innerWidth, scroll: document.documentElement.scrollWidth, outside: [...document.querySelectorAll("main *, header *")].filter(e => e.getBoundingClientRect().right > innerWidth + 1 && !e.closest(".scroll, .table-scroll")).slice(0, 8).map(e => [e.tagName, e.id, e.className, e.getBoundingClientRect().right]) })); assert(layout.scroll <= layout.width + 1, JSON.stringify(layout)); };
 
-    await check(`${width}px: N217 saved issues, confidence review, Sunday filter and venue clocks`, async () => {
+    await check(`${width}px: N217 saved issues, failed confidence checks, Sunday filter and venue clocks`, async () => {
       const url=new URL("week-12-field-notes/n217/",base);
       const current=await (await page.request.get(new URL("week-12-picks.json",url).href)).json();
       const prior=await (await page.request.get(new URL("week-12-field-notes/n216/week-12-picks.json",base).href)).json();
@@ -343,7 +343,7 @@ function verifyHostedHtml(observed, source, context) {
       await count("article[data-game-id]:visible",10);
       await page.locator("#search").fill("NYJ");
       const mia=page.locator('article[data-game-id="2026_12_NYJ_MIA"]');
-      assert.match(await mia.innerText(),/Confidence under review/);
+      assert.match(await mia.innerText(),/Confidence unavailable/);
       assert.match(await mia.innerText(),/Probability-accuracy model/);
       await mia.locator("details").first().locator("summary").click();
       assert.match(await mia.innerText(),/N217 new models · most wins/);
@@ -367,7 +367,7 @@ function verifyHostedHtml(observed, source, context) {
       await page.locator('[data-source="kalshi"]').click();
       assert.equal(await text("#market-count"),"40 of 128 observed options");
       await page.locator("#market-game").selectOption("2026_12_NYJ_MIA");
-      assert.match(await text("#market-body"),/Confidence under review/);
+      assert.match(await text("#market-body"),/Confidence unavailable/);
       await count('#phone .gallery a[href$=".png"]',4);
       for(const image of await page.locator('#phone img').all()){
         await image.scrollIntoViewIfNeeded();

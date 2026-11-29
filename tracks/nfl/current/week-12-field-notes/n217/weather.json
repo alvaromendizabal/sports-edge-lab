@@ -1,7 +1,7 @@
 {
   "schema": "nfl.public.venue-context/4",
   "captured_utc": "2026-11-29T04:36:51.464844Z",
-  "assembled_utc": "2026-11-29T05:37:51.327040+00:00",
+  "assembled_utc": "2026-11-29T05:43:39.620408+00:00",
   "model_application": "ROLE_SPECIFIC_AS_ISSUED_NO_DISPLAY_ADJUSTMENT",
   "units": {
     "temperature_c": "degrees_C",

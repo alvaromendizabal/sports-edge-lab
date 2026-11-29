@@ -60,7 +60,7 @@ def verify(root):
         check(clock(game['forecast_issued_utc'])<=clock(game['captured_utc'])<=clock(weather['captured_utc'])<clock(data['forecast_issued_utc']),game['game_id']+': weather clocks invalid')
         check([r['offset_hours'] for r in game['samples']]==[0,1,2,3,4],game['game_id']+': incomplete weather horizon')
     markup=(board/'index.html').read_text()
-    check('Confidence under review' in markup and 'Probability-accuracy model' in markup,'confidence distinction missing')
+    check('Confidence unavailable' in markup and 'Probability-accuracy model' in markup,'confidence distinction missing')
     for number in range(1,5):
         raw=(board/f'week-12-picks-{number}.png').read_bytes()
         check(raw[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',raw[16:24])==(1170,2500),'invalid phone image')
