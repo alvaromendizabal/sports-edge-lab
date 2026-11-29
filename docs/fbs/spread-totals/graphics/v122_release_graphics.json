@@ -1,0 +1,477 @@
+{
+  "schema": "fbs.spread-totals.release-phone-cards.v1",
+  "release": "V122",
+  "status_sha256": "f7071d1a87ca720a7a0b09671c84df055eb2e4948e09803437c8d83f628ae745",
+  "pages": [
+    {
+      "file": "graphics/fbs_v122_release_status.png",
+      "kind": "status",
+      "title": "V122 bounded run",
+      "alt": "V122 release readiness and dated public coverage; no new forecast or executable price.",
+      "caption": "Six-hour total default. Verified research return pending. November 25 forecasts retained.",
+      "bytes": 207688,
+      "sha256": "e8698efd39004a23ed674bc5a7218100287d48001c1b6a6dd7047d1602e2b4c9",
+      "width": 1290,
+      "height": 2796,
+      "text_runs": [
+        {
+          "text": "SPORTS EDGE LAB \u00b7 FBS",
+          "font_pixels": 43,
+          "box": [
+            52,
+            55,
+            635,
+            87
+          ]
+        },
+        {
+          "text": "Spread & Totals",
+          "font_pixels": 94,
+          "box": [
+            48,
+            130,
+            884,
+            221
+          ]
+        },
+        {
+          "text": "V122 \u00b7 bounded next execution",
+          "font_pixels": 48,
+          "box": [
+            52,
+            265,
+            897,
+            302
+          ]
+        },
+        {
+          "text": "VERIFIED RESEARCH RETURN PENDING",
+          "font_pixels": 40,
+          "box": [
+            52,
+            345,
+            926,
+            375
+          ]
+        },
+        {
+          "text": "6 hours",
+          "font_pixels": 140,
+          "box": [
+            52,
+            490,
+            646,
+            598
+          ]
+        },
+        {
+          "text": "Default total run limit",
+          "font_pixels": 59,
+          "box": [
+            52,
+            685,
+            779,
+            731
+          ]
+        },
+        {
+          "text": "Includes startup, recovery, fits, scoring,",
+          "font_pixels": 47,
+          "box": [
+            52,
+            805,
+            985,
+            851
+          ]
+        },
+        {
+          "text": "finalization and shutdown.",
+          "font_pixels": 47,
+          "box": [
+            52,
+            860,
+            672,
+            897
+          ]
+        },
+        {
+          "text": "42 workers \u00b7 $200",
+          "font_pixels": 70,
+          "box": [
+            82,
+            1090,
+            790,
+            1153
+          ]
+        },
+        {
+          "text": "Hard worker ceiling and an independent",
+          "font_pixels": 44,
+          "box": [
+            82,
+            1220,
+            967,
+            1262
+          ]
+        },
+        {
+          "text": "estimated compute-cost guard.",
+          "font_pixels": 44,
+          "box": [
+            82,
+            1272,
+            775,
+            1314
+          ]
+        },
+        {
+          "text": "23-hour maximum \u00b7 zero rejected",
+          "font_pixels": 48,
+          "box": [
+            52,
+            1470,
+            954,
+            1516
+          ]
+        },
+        {
+          "text": "Stop, preserve and resume",
+          "font_pixels": 57,
+          "box": [
+            52,
+            1620,
+            925,
+            1675
+          ]
+        },
+        {
+          "text": "Completed work stays reusable. A limit can leave",
+          "font_pixels": 46,
+          "box": [
+            52,
+            1735,
+            1190,
+            1780
+          ]
+        },
+        {
+          "text": "a partial return. No automatic restart; no promise",
+          "font_pixels": 46,
+          "box": [
+            52,
+            1789,
+            1192,
+            1834
+          ]
+        },
+        {
+          "text": "that every branch finishes.",
+          "font_pixels": 46,
+          "box": [
+            52,
+            1843,
+            670,
+            1888
+          ]
+        },
+        {
+          "text": "Up to 120 registered base fits",
+          "font_pixels": 49,
+          "box": [
+            52,
+            2080,
+            879,
+            2128
+          ]
+        },
+        {
+          "text": "72 opponent + up to 48 weather / venue; authentic",
+          "font_pixels": 44,
+          "box": [
+            52,
+            2215,
+            1191,
+            2257
+          ]
+        },
+        {
+          "text": "coverage required.",
+          "font_pixels": 44,
+          "box": [
+            52,
+            2267,
+            469,
+            2309
+          ]
+        },
+        {
+          "text": "Forecast cutoff: Nov 25 \u00b7 3:30 PM PT",
+          "font_pixels": 40,
+          "box": [
+            52,
+            2500,
+            778,
+            2530
+          ]
+        },
+        {
+          "text": "Qualified Nov 29 \u00b7 10:30 AM PT",
+          "font_pixels": 38,
+          "box": [
+            52,
+            2610,
+            644,
+            2644
+          ]
+        },
+        {
+          "text": "Public status update \u00b7 science not refreshed",
+          "font_pixels": 35,
+          "box": [
+            52,
+            2690,
+            820,
+            2724
+          ]
+        }
+      ]
+    },
+    {
+      "file": "graphics/fbs_v122_release_coverage.png",
+      "kind": "coverage",
+      "title": "V122 dated public coverage",
+      "alt": "V122 release readiness and dated public coverage; no new forecast or executable price.",
+      "caption": "Six-hour total default. Verified research return pending. November 25 forecasts retained.",
+      "bytes": 207072,
+      "sha256": "183e874c291f91cd974901dd79c51203402939eb5be2bee3aeb29f1eda4f970e",
+      "width": 1290,
+      "height": 2796,
+      "text_runs": [
+        {
+          "text": "SPORTS EDGE LAB \u00b7 FBS",
+          "font_pixels": 43,
+          "box": [
+            52,
+            55,
+            635,
+            87
+          ]
+        },
+        {
+          "text": "Spread & Totals",
+          "font_pixels": 94,
+          "box": [
+            48,
+            130,
+            884,
+            221
+          ]
+        },
+        {
+          "text": "V122 \u00b7 bounded next execution",
+          "font_pixels": 48,
+          "box": [
+            52,
+            265,
+            897,
+            302
+          ]
+        },
+        {
+          "text": "VERIFIED RESEARCH RETURN PENDING",
+          "font_pixels": 40,
+          "box": [
+            52,
+            345,
+            926,
+            375
+          ]
+        },
+        {
+          "text": "69 saved weekly games",
+          "font_pixels": 70,
+          "box": [
+            52,
+            485,
+            990,
+            553
+          ]
+        },
+        {
+          "text": "November 23\u201329, 2026 \u00b7 Pacific",
+          "font_pixels": 43,
+          "box": [
+            52,
+            620,
+            735,
+            658
+          ]
+        },
+        {
+          "text": "0 qualified primary ranks",
+          "font_pixels": 65,
+          "box": [
+            82,
+            815,
+            1006,
+            878
+          ]
+        },
+        {
+          "text": "Calibrated spread and total probability rankings",
+          "font_pixels": 44,
+          "box": [
+            82,
+            1000,
+            1137,
+            1042
+          ]
+        },
+        {
+          "text": "remain unavailable.",
+          "font_pixels": 44,
+          "box": [
+            82,
+            1052,
+            519,
+            1085
+          ]
+        },
+        {
+          "text": "132 unranked point baselines",
+          "font_pixels": 56,
+          "box": [
+            52,
+            1260,
+            989,
+            1315
+          ]
+        },
+        {
+          "text": "66 spread + 66 total choices. A point-estimate",
+          "font_pixels": 46,
+          "box": [
+            52,
+            1435,
+            1127,
+            1480
+          ]
+        },
+        {
+          "text": "rule does not supply a calibrated YES/NO",
+          "font_pixels": 46,
+          "box": [
+            52,
+            1489,
+            997,
+            1534
+          ]
+        },
+        {
+          "text": "probability.",
+          "font_pixels": 46,
+          "box": [
+            52,
+            1543,
+            305,
+            1588
+          ]
+        },
+        {
+          "text": "Weather and opponents retained",
+          "font_pixels": 54,
+          "box": [
+            52,
+            1740,
+            1061,
+            1792
+          ]
+        },
+        {
+          "text": "Weather forecasts, dome / open structure and actual",
+          "font_pixels": 44,
+          "box": [
+            52,
+            1880,
+            1217,
+            1922
+          ]
+        },
+        {
+          "text": "roof state stay distinct. Opponent strength and",
+          "font_pixels": 44,
+          "box": [
+            52,
+            1932,
+            1089,
+            1974
+          ]
+        },
+        {
+          "text": "common-opponent comparisons remain registered",
+          "font_pixels": 44,
+          "box": [
+            52,
+            1984,
+            1170,
+            2026
+          ]
+        },
+        {
+          "text": "work.",
+          "font_pixels": 44,
+          "box": [
+            52,
+            2036,
+            172,
+            2069
+          ]
+        },
+        {
+          "text": "No fresh forecast or price claimed.",
+          "font_pixels": 45,
+          "box": [
+            52,
+            2210,
+            933,
+            2253
+          ]
+        },
+        {
+          "text": "Forecast cutoff: Nov 25 \u00b7 3:30 PM PT",
+          "font_pixels": 40,
+          "box": [
+            52,
+            2500,
+            778,
+            2530
+          ]
+        },
+        {
+          "text": "Qualified Nov 29 \u00b7 10:30 AM PT",
+          "font_pixels": 38,
+          "box": [
+            52,
+            2610,
+            644,
+            2644
+          ]
+        },
+        {
+          "text": "Public status update \u00b7 science not refreshed",
+          "font_pixels": 35,
+          "box": [
+            52,
+            2690,
+            820,
+            2724
+          ]
+        }
+      ]
+    }
+  ],
+  "scientific_board_changed": false,
+  "new_model_fits": 0,
+  "new_probabilities": 0,
+  "text_bounds_checked": true
+}
