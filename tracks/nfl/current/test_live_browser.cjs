@@ -313,6 +313,103 @@ function verifyHostedHtml(observed, source, context) {
     const count = (selector, expected) => page.locator(selector).count().then(actual => assert.equal(actual, expected, selector));
     const noOverflow = async () => { const layout = await page.evaluate(() => ({ width: window.innerWidth, scroll: document.documentElement.scrollWidth, outside: [...document.querySelectorAll("main *, header *")].filter(e => e.getBoundingClientRect().right > innerWidth + 1 && !e.closest(".scroll, .table-scroll")).slice(0, 8).map(e => [e.tagName, e.id, e.className, e.getBoundingClientRect().right]) })); assert(layout.scroll <= layout.width + 1, JSON.stringify(layout)); };
 
+    await check(`${width}px: N216 saved forecasts, current-leader replays and separate source clocks`, async () => {
+      const currentUrl=new URL("week-12-field-notes/n216/",base);
+      const current=await (await page.request.get(new URL("week-12-picks.json",currentUrl).href)).json();
+      const previous=await (await page.request.get(new URL("week-12-field-notes/n215/week-12-picks.json",base).href)).json();
+      const status=await (await page.request.get(new URL("n216-execution-status.json",base).href)).json();
+      assert.equal(current.edition,"N216");
+      assert.equal(current.forecast_issued_utc,"2026-11-28T23:04:48.999872+00:00");
+      assert.equal(current.reader_update.new_n216_issued_utc,"2026-11-28T23:05:13.725911+00:00");
+      assert.equal(current.games.length,16);
+      assert.equal(current.games.filter(g=>g.state==="upcoming").length,11);
+      assert.equal(current.execution.new_optimizer_calls_for_this_publication,0);
+      assert.equal(current.execution.new_optimizer_calls_this_invocation,352);
+      assert.equal(current.execution.owner_status,"PARTIAL_RESUMABLE");
+      assert.equal(status.n217_campaign_results_included,false);
+      assert.equal(status.current_invocation.new_fit_units,22);
+      assert.equal(status.current_invocation.failed_fit_units,6);
+      assert.equal(current.reader_update.unlaunched_n217_results_used,false);
+      for(const g of current.games){
+        if(g.state==="final"){
+          const {current_selected_replay,...preserved}=g;
+          assert.deepEqual(preserved,previous.games.find(p=>p.id===g.id));
+          assert.equal(current_selected_replay.issued_before_game,false);
+          assert.equal(current_selected_replay.population,168);
+          assert.equal(current_selected_replay.kind,"HISTORICAL_REPLAY_EXPOSED_2026_SELECTION");
+          assert.deepEqual(Object.keys(current_selected_replay.picks.wins),["margin","total"]);
+        } else {
+          assert(Date.parse(g.issue)<Date.parse(g.kickoff_utc));
+          assert.deepEqual(Object.keys(g.picks),["wins","probability","points"]);
+          assert.deepEqual(Object.keys(g.source_qualified_alternatives),["source_wins","source_probability"]);
+          assert.deepEqual(Object.keys(g.new_n216_alternatives),["wins","probability","logloss"]);
+        }
+      }
+      assert.deepEqual(current.champions.filter(x=>x.objective==="strict_wins").map(x=>[x.wins,x.losses,x.settlement_pushes,x.completed_population]),[[100,64,4,168],[101,67,0,168]]);
+      assert.deepEqual(current.new_n216_champions.filter(x=>x.objective==="strict_wins").map(x=>[x.wins,x.losses,x.settlement_pushes,x.completed_population]),[[87,77,4,168],[88,80,0,168]]);
+      await page.goto(currentUrl.href,{waitUntil:"domcontentloaded"});
+      await page.waitForFunction(()=>document.documentElement.dataset.weatherLoaded==="true");
+      await count("article[data-game-id]",16);
+      await count('[data-current-leader-replay="true"]',5);
+      await count(".venue-weather",11);
+      await count(".unstable-estimate",12);
+      const rams=page.locator('article[data-game-id="2026_12_GB_LA"]');
+      assert.match(await rams.innerText(),/Current best models · historical replay/);
+      assert.match(await rams.innerText(),/LAR -2\.5/);
+      assert.match(await rams.innerText(),/Under 43\.5/);
+      assert.match(await rams.innerText(),/retrospective, not a pregame recommendation/);
+      await rams.locator(".original-issue > summary").click();
+      assert.match(await rams.innerText(),/Original issues and earlier replay models/);
+      await page.locator('[data-filter="sunday"]').click();
+      await count("article[data-game-id]:visible",10);
+      await page.locator("#search").fill("NYJ");
+      const mia=page.locator('article[data-game-id="2026_12_NYJ_MIA"]');
+      assert.match(await mia.innerText(),/See model detail/);
+      assert.doesNotMatch(await mia.innerText(),/Estimate unstable/);
+      assert.match(await mia.innerText(),/Probability-accuracy model/);
+      await mia.locator("details").first().locator("summary").click();
+      assert.match(await mia.innerText(),/N216 new models · most wins/);
+      assert.match(await mia.innerText(),/New sources · probability accuracy/);
+      await mia.locator(".venue-weather summary").click();
+      await count('article[data-game-id="2026_12_NYJ_MIA"] [data-weather-offset]',3);
+      assert.match(await mia.locator(".weather-clock").innerText(),/Snapshot saved Nov 28, 2:47 PM PT · source retrieved/);
+      const weather=await (await page.request.get(new URL("weather.json",currentUrl).href)).json();
+      assert.equal(weather.games.length,11);
+      assert.equal(weather.captured_utc,"2026-11-28T22:47:58.821475Z");
+      assert.equal(weather.model_application,"ROLE_SPECIFIC_AS_ISSUED_NO_DISPLAY_ADJUSTMENT");
+      for(const w of weather.games){
+        assert(Date.parse(w.forecast_issued_utc)<=Date.parse(w.captured_utc));
+        assert(Date.parse(w.captured_utc)<=Date.parse(weather.captured_utc));
+        assert(Date.parse(weather.captured_utc)<Date.parse(current.forecast_issued_utc));
+        assert.deepEqual(w.samples.map(s=>s.offset_hours),[0,1,2,3,4]);
+      }
+      await page.locator("#search").fill("");
+      await page.locator('[data-filter="all"]').click();
+      for(const id of ["2026_12_BAL_HOU","2026_12_NYG_IND","2026_12_WAS_ARI"]){
+        const panel=page.locator(`article[data-game-id="${id}"] .venue-weather`);
+        assert.match(await panel.locator("summary").innerText(),/Retractable roof · unknown · outdoor forecast/);
+      }
+      const enclosed=page.locator('article[data-game-id="2026_12_ATL_MIN"] .venue-weather');
+      assert.match(await enclosed.locator("summary").innerText(),/Enclosed stadium · outdoor forecast/);
+      await enclosed.locator("summary").click();
+      assert.match(await enclosed.locator(".weather-context").innerText(),/not indoor playing conditions/);
+      await page.locator('[data-source="kalshi"]').click();
+      assert.equal(await text("#market-count"),"40 of 128 observed options");
+      await count("#market-body tr",25);
+      await page.locator("#market-next").click();
+      await count("#market-body tr",15);
+      await page.locator("#market-game").selectOption("2026_12_NYJ_MIA");
+      assert.match(await text("#market-body"),/See model detail/);
+      await page.locator("#market-game").selectOption("");
+      await page.locator('[data-source="draftkings"]').click();
+      await count('#phone .gallery a[href$=".png"]',4);
+      for(const image of await page.locator('#phone img').all()){
+        await image.scrollIntoViewIfNeeded();
+        assert.deepEqual(await image.evaluate(async e=>{await e.decode();return[e.naturalWidth,e.naturalHeight];}),[1170,2500]);
+      }
+      await noOverflow();
+      await page.screenshot({path:path.join(output,`n216-reader-${width}.png`),fullPage:true});
+    });
     await check(`${width}px: N215 fresh issue, honest instability flags, source alternatives and venue clocks`, async () => {
       const currentUrl=new URL("week-12-field-notes/n215/",base);
       const current=await (await page.request.get(new URL("week-12-picks.json",currentUrl).href)).json();

@@ -1,5 +1,15 @@
 # NFL game day and research dashboard
 
+## N216 saved forecasts — retained leaders, new-model comparisons and pregame weather
+
+**[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n216/).** All sixteen Week 12 game cards are present. Eleven remaining games use retained-model forecasts issued November 28 at 3:04:49 p.m. Pacific; N216 new-model alternatives were issued at 3:05:13 p.m. Five completed cards show the current 168-game leaders’ explicitly retrospective picks, while preserving original issues, earlier replays and saved point projections. Four phone graphics open directly in the browser. Observed DraftKings, Kalshi and Polymarket prices retain their timestamps and are not live offers. [Sanitized execution status](n216-execution-status.json).
+
+N216 completed **22 of 28** new fitting units, with **88 probability-estimator fits and 264 calibrations**. Six logistic units failed convergence; the owner return is **partial and resumable**, and its cross-lane routing gate stopped final reporting. The saved forecasts and completed candidates survived. This publication performs no optimizer fits and includes no N217 campaign results.
+
+On the same 168 completed games, retained most-wins leaders remain **100–64–4 spreads** and **101–67 totals**. N216 new-model leaders reached **87–77–4** and **88–80**. These are exposed-2026 selection results, not prospective accuracy or evidence of a 70% future win rate. Probability-accuracy, most-wins and feasible-score projections retain separate model identities; no probability is inferred from a point center. Flagged raw confidence remains in model details, while the selected side and the probability-accuracy alternative remain visible. No arbitrary cap, side replacement or manual weather adjustment is applied.
+
+The authenticated normalized weather snapshot was captured before the saved issue and covers all eleven remaining venues through kickoff plus four hours. The board retains stadium structure, actual forecast issue/capture clocks and unknown retractable-roof status. Outdoor forecasts are not represented as indoor field conditions. Full V13 acceptance remains incomplete, and the original Circa policy, five picks and alternatives remain archived unchanged. Earlier notices below are historical.
+
 ## N215 completed — fresh Saturday forecasts, recovered fits and explicit model limits
 
 **[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n215/).** Eleven remaining games use the actual November 28, 12:25 p.m. Pacific issue. All sixteen game cards include their saved winner, margin, total and objective-specific picks; five completed games retain their original issues and separately labeled replays. Four phone graphics open directly in the browser. DraftKings, Kalshi and Polymarket comparisons retain their observed prices and clocks. [Sanitized execution status](n215-execution-status.json).

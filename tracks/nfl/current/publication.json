@@ -1,36 +1,37 @@
 {
-  "version": "NFL_N215_COMPLETED_ISSUED_FORECAST_READER",
+  "version": "NFL_N216_SAVED_ISSUE_RETAINED_LEADERS_READER",
   "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
   "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
-  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n215/",
-  "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n215/#games",
-  "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n215/#circa",
-  "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n215/#phone",
-  "deployed_at": "2026-11-28T22:07:34.428273+00:00",
-  "site_version": 81,
-  "site_source_commit": "6e4951e294988b47d8ae644e63544d35f4d78c9e",
-  "archive_sha256": "c86e8f78d170319ca95fd4cf73ba964f0192fac18869ce9b3b96cdf66cf537c8",
-  "provider_saved_tar_sha256": "sha256:c86e8f78d170319ca95fd4cf73ba964f0192fac18869ce9b3b96cdf66cf537c8",
+  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n216/",
+  "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n216/#games",
+  "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n216/#circa",
+  "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n216/#phone",
+  "deployed_at": "2026-11-29T02:56:49.048732+00:00",
+  "site_version": 82,
+  "site_source_commit": "bf0a7f7b18523ac571741f6e67ab3ed0f35ccd33",
+  "archive_sha256": "ec9ee14091fe630a54bcab1aa0339c385ec2b7ea4cf12c55ad4e6f37a3b09e57",
+  "provider_saved_tar_sha256": "sha256:ec9ee14091fe630a54bcab1aa0339c385ec2b7ea4cf12c55ad4e6f37a3b09e57",
   "audience": "public",
-  "native_publication_receipt": "publication-n215-v81.json",
-  "prior_publication_receipt": "publication-n214-v80.json",
-  "github_source_provenance": "This NFL-only reader mirrors deployed Site version 81 and the saved N215 forecast issue. N215 completed all ten registered stages by reusing 66 source-qualified fits; it performed zero new optimizer fits. The 168-game comparison uses exposed 2026 selection, not prospective accuracy. Inherited most-wins comparators were not recertified under the new source contract. Flagged estimates are labeled unstable with probability-accuracy alternatives. Exact-head Actions verifies every declared live asset and retained desktop/mobile interactions.",
+  "native_publication_receipt": "publication-n216-v82.json",
+  "prior_publication_receipt": "publication-n215-v81.json",
+  "github_source_provenance": "This NFL-only reader mirrors deployed Site version 82 and the saved N216 forecasts. Retained models remain the objective-specific leaders on the same 168 completed games. Five completed games show explicitly post-selection current-leader replays; original issues remain preserved. N216 completed 22 of 28 new fitting units with 352 optimizer calls; the owner return is partial and resumable. Exposed 2026 selection is not prospective accuracy. No N217 campaign results are included. This publication performs no optimizer fitting. Exact-head Actions verifies every declared live asset and retained desktop/mobile interactions.",
   "scientific_scope": {
-    "release": "N215",
-    "forecast_issued_utc": "2026-11-28T20:25:32.795095+00:00",
+    "release": "N216",
+    "forecast_issued_utc": "2026-11-28T23:04:48.999872+00:00",
+    "new_n216_models_issued_utc": "2026-11-28T23:05:13.725911+00:00",
     "completed_population": 168,
-    "candidate_comparisons": 11876,
-    "additional_candidates_scored": 528,
     "weekly_games": 16,
     "issued_games": 11,
     "preserved_original_games": 5,
-    "new_derived_columns_in_source_recipe": 23280,
-    "new_fit_units_this_invocation": 0,
-    "new_optimizer_calls_this_invocation": 0,
-    "reused_fit_units": 66,
-    "reused_original_optimizer_calls": 1056,
+    "current_leader_post_selection_replays": 5,
+    "new_fit_units_this_invocation": 22,
+    "failed_fit_units_this_invocation": 6,
+    "new_optimizer_calls_this_invocation": 352,
+    "new_optimizer_calls_for_publication": 0,
+    "new_n216_candidates": 156,
     "scope": "Exposed 2026 selection; pre-2026 history including 2024 and 2025 trains this lane. V13 and Circa remain separate.",
     "v13": "INCOMPLETE",
+    "owner_status": "PARTIAL_RESUMABLE",
     "strict_wins": {
       "margin": {
         "wins": 100,
@@ -42,6 +43,22 @@
       "total": {
         "wins": 101,
         "losses": 67,
+        "pushes": 0,
+        "games": 168,
+        "decisive": 168
+      }
+    },
+    "new_n216_strict_wins": {
+      "margin": {
+        "wins": 87,
+        "losses": 77,
+        "pushes": 4,
+        "games": 168,
+        "decisive": 164
+      },
+      "total": {
+        "wins": 88,
+        "losses": 80,
         "pushes": 0,
         "games": 168,
         "decisive": 168
@@ -69,7 +86,7 @@
     "flagged_primary_total_probabilities": 1,
     "arbitrary_probability_cap_applied": false,
     "public_option_rows": 128,
-    "research_option_rows": 2342,
+    "research_option_rows": 2338,
     "public_sources": [
       "draftkings",
       "kalshi",
@@ -77,11 +94,9 @@
     ],
     "prices_are_live": false,
     "venue_weather": {
-      "captured_utc": "2026-11-28T20:21:33.715787Z",
+      "captured_utc": "2026-11-28T22:47:58.821475Z",
       "games": 11,
       "available": 11,
-      "source_failed": 0,
-      "failed_games": [],
       "model_application": "ROLE_SPECIFIC_AS_ISSUED_NO_DISPLAY_ADJUSTMENT",
       "forecast_offsets_hours": [
         0,
@@ -91,8 +106,9 @@
         4
       ],
       "source_type": "Timestamped pregame stadium-area forecasts; not observed target-game weather",
-      "public_file": "week-12-field-notes/n215/weather.json"
+      "public_file": "week-12-field-notes/n216/weather.json"
     },
+    "n217_campaign_results_included": false,
     "production_promotion": false
   },
   "verification": {
@@ -1061,8 +1077,8 @@
       },
       {
         "path": "index.html",
-        "bytes": 572168,
-        "sha256": "6f47488746a98e3e4780c899a59461973caa7421261151f4411d7a8da9d4894c",
+        "bytes": 572249,
+        "sha256": "e70c44a2c635243c987853aaafc096bc0ef8cbd05618e588c1ca8a89f844c912",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -1087,6 +1103,12 @@
         "path": "n215-execution-status.json",
         "bytes": 7071,
         "sha256": "28c72292c5b9d6a02b4b1c15a49337f1cd6c97ec074b22aa900972fa4f80f820",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "n216-execution-status.json",
+        "bytes": 10350,
+        "sha256": "da204aac5010f1cf385b7b3efd15bf875b2b27ae50cd12db20bdd911fb4b2ba9",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -1955,8 +1977,8 @@
       },
       {
         "path": "week-12-field-notes/index.html",
-        "bytes": 114926,
-        "sha256": "dec06f693dbec2ad39c5656357257787eb12911a0db32db0ee94099be0f8cc9c",
+        "bytes": 114932,
+        "sha256": "4591ee6d4d806ad834abe0b198cebac657a3a2a9a6582bc887167c1d230b646e",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2615,8 +2637,8 @@
       },
       {
         "path": "week-12-field-notes/n208/index.html",
-        "bytes": 122724,
-        "sha256": "b76cdc0213722e19bc5d8e03050f9498ca4cf286771ccb094eac14713ab63a07",
+        "bytes": 122730,
+        "sha256": "16b516a0c36f70df7353e7b18fb36a5f707ab4826f18798cb8a48db26f8bed1e",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2944,6 +2966,60 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
+        "path": "week-12-field-notes/n216/all-book-options.json",
+        "bytes": 65145,
+        "sha256": "0c50448dc4c3b38bac8e4b0c2b5bc60589194aabfb8b5a00f5d5f3294a721d87",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n216/index.html",
+        "bytes": 151782,
+        "sha256": "457ea7760da9010c7ee96216f88833ad51bc0d0387e6c2b235c220e6f2cc12ae",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n216/weather-context.js",
+        "bytes": 8611,
+        "sha256": "9afd20444640b4c4fd6cc8b0816a65e39590b8cf3b20bd6d21219083bc9f7e54",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n216/weather.json",
+        "bytes": 37168,
+        "sha256": "13301d235449dc1479c54e6b5ba5d7183f0322762fa24e8919f3859b957409aa",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n216/week-12-picks-1.png",
+        "bytes": 279206,
+        "sha256": "d3a8a020b8f3145fa7592f2ceec1c816641a9ba07dcee988d2d6a6773657a7d6",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n216/week-12-picks-2.png",
+        "bytes": 282027,
+        "sha256": "57aa5720bf38229bc29b05142d33d3f6d4a37bad7f5d093e59ccd81ec9f8dbbf",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n216/week-12-picks-3.png",
+        "bytes": 285358,
+        "sha256": "aebc7158c68d72dcde7ad9c233d3ebcfb5f741b5fc9e73449f3f2a5bc0901cc4",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n216/week-12-picks-4.png",
+        "bytes": 286862,
+        "sha256": "5262d079bdbdb171f5484782a66d0b3813026ad879690bb9ca78865305fda4d4",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n216/week-12-picks.json",
+        "bytes": 158113,
+        "sha256": "23fad8c2f1988d872672b7c109a5b39085a4bae4724968fc993922fe05b864d1",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
         "path": "weeks/12/index.html",
         "bytes": 124467,
         "sha256": "4d56d5d2b6a731e5477d5a7635bbb39ae421aab838e1c0de067f2a3bf2348eaa",
@@ -2986,16 +3062,16 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       }
     ],
-    "method": "Declared source SHA-256 manifest matched against the native deployed bundle. Anonymous HTTP comparison is performed by exact-head CI.",
-    "browser_status": "Managed Site desktop preview inspected successfully; exact-head hosted desktop/mobile and live asset checks pending.",
-    "local_controls": "PASS_733_SOURCE_CLOCK_DIAGNOSTIC_ARCHIVE_CHECKS_AND_75_PUBLIC_PATCH_CHECKS",
+    "method": "Native Site deployment succeeded. Exact-head CI independently compares all declared anonymous live asset bytes with committed sources.",
+    "browser_status": "Managed Site preview controls verified; exact-head hosted desktop/mobile and live asset checks pending.",
+    "local_controls": "PASS_1127_DATA_CLOCK_PRESERVATION_PRIVACY_AND_SYNTAX_CHECKS",
     "viewports_required": [
       1440,
       390
     ],
     "guest_utc": null,
     "actual_counts": {
-      "PENDING": 481
+      "PENDING": 491
     },
     "browser_render_verified": false,
     "managed_preview_desktop_observed": true,
@@ -3004,8 +3080,8 @@
   "standing_results_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n207/standing-results/",
   "postseason_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n209/postseason/",
   "historical_archive_preservation": {
-    "prior_declared_asset_count": 471,
-    "unchanged_declared_assets": 468,
+    "prior_declared_asset_count": 481,
+    "unchanged_declared_assets": 478,
     "modified_existing_paths": [
       "index.html",
       "week-12-field-notes/index.html",
@@ -3013,37 +3089,36 @@
     ],
     "new_public_asset_count": 10,
     "n211_issue_assets_unchanged": true,
-    "n214_route_assets_unchanged": true,
-    "five_completed_card_objects_and_html_unchanged": true,
+    "n215_route_assets_unchanged": true,
+    "original_completed_game_objects_preserved": true,
+    "completed_current_leader_replay_fields_added": 5,
     "circa_five_picks_and_all_32_alternatives_unchanged": true,
-    "prior_receipt": "publication-n214-v80.json"
+    "prior_receipt": "publication-n215-v81.json"
   },
   "native_bundle": {
-    "file_count": 493,
-    "archive_bytes": 78479360,
-    "declared_current_assets": 481,
+    "file_count": 503,
+    "archive_bytes": 80046080,
+    "declared_current_assets": 491,
     "other_preserved_archive_files": 12
   },
   "reader_scope": {
-    "reader_edition": "N215",
-    "model_edition": "N215_ISSUED_WITH_INHERITED_AND_SOURCE_QUALIFIED_ROLES",
+    "reader_edition": "N216",
+    "model_edition": "RETAINED_LEADERS_WITH_N216_SOURCE_QUALIFIED_ALTERNATIVES",
     "weekly_games": 16,
     "refreshed_upcoming_games": 11,
     "completed_games_preserved": 5,
-    "retrospective_selected_model_replay_games": 4,
+    "retrospective_selected_model_replay_games": 5,
     "replays_received_original_issue_credit": false,
     "historical_model_population": 168,
-    "prior_n211_issue_population": 167,
     "manual_weather_probability_adjustment": false,
     "venue_forecast_games": 11,
-    "source_weather_file": "week-12-field-notes/n215/weather.json",
-    "owner_run_observed": "COMPLETE_REGISTERED_STAGES_EXIT_0",
-    "registered_stages_completed": 10,
-    "new_fit_units_this_invocation": 0,
-    "reused_fit_units": 66,
+    "source_weather_file": "week-12-field-notes/n216/weather.json",
+    "owner_run_observed": "PARTIAL_RESUMABLE",
+    "new_fit_units_this_invocation": 22,
+    "failed_fit_units_this_invocation": 6,
     "new_source_candidate_comparison_completed": true,
-    "new_forecast_issue_created": true,
     "inherited_comparison_label": "EXPOSED_2026_RECONSTRUCTION_SELECTION",
-    "execution_status_file": "n215-execution-status.json"
+    "execution_status_file": "n216-execution-status.json",
+    "n217_campaign_results_included": false
   }
 }
