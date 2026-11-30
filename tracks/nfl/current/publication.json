@@ -1,67 +1,39 @@
 {
-  "version": "NFL_N218_SAVED_ISSUES_N218R1_ADAPTIVE_RUNTIME",
+  "version": "NFL_N219_VERIFIED_WEEK12_RESULT_REFRESH",
   "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
   "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
-  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/",
-  "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/#games",
-  "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/#circa",
-  "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/#phone",
-  "deployed_at": "2026-11-30T00:53:42.942002+00:00",
-  "site_version": 87,
-  "site_source_commit": "8be96b5d5b5fc13ad2de6bbcdea1b8601593fac6",
-  "archive_sha256": "bae40d74673f86a0be41ef67f3693e58ae416d465a4f97d0930c36c0d5675d30",
-  "archive_bytes": 48325827,
+  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n219/",
+  "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n219/#games",
+  "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n219/#circa",
+  "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n219/#phone",
+  "deployed_at": "2026-11-30T02:52:25.046993+00:00",
+  "site_version": 90,
+  "site_source_commit": "b79de90de6cebf90f1d5ab9d22cb5711c450774d",
+  "archive_sha256": "a1b6a0837453f1fa5f88c9da48ff7fd3562c3b35376a5decd4451bab16b8a7f1",
+  "archive_bytes": 84367360,
   "audience": "public",
-  "native_publication_receipt": "publication-n218r1-v87.json",
-  "prior_publication_receipt": "publication-n218r1-v86.json",
-  "github_pull_request": 477,
-  "github_source_provenance": "NFL-only mirror of Site version 87. Exact-head CI independently checks all declared anonymous assets and desktop/mobile controls. Source publication and scientific runs remain distinct.",
+  "native_publication_receipt": "publication-n219-v90.json",
+  "prior_publication_receipt": "publication-n219-v89.json",
+  "github_pull_request": 479,
+  "github_source_provenance": "Scoped NFL mirror of Site version 90. Exact-head CI independently checks declared anonymous assets. Source publication and scientific research remain distinct.",
   "scientific_scope": {
-    "release": "N218",
-    "runtime": "N218R1",
-    "forecast_issued_utc": "2026-11-29T20:29:51.061477+00:00",
-    "completed_population": 168,
-    "weekly_games": 16,
-    "refreshed_games": 5,
-    "preserved_game_records": 11,
-    "new_fit_units": 0,
-    "reused_fit_units": 98,
-    "completed_n218_units": 32,
-    "optimizer_calls_for_publication": 0,
-    "strict_wins": {
-      "margin": [
-        100,
-        64,
-        4
-      ],
-      "total": [
-        101,
-        67,
-        0
-      ]
-    },
-    "retained_objective_leaders_replaced": 0,
-    "scope": "Exposed 2026 selection; pre-2026 history including 2024 and 2025 trains this lane. V13 and Circa remain separate.",
+    "release": "N219 result reporting",
+    "registered_games": 272,
+    "completed_games": 177,
+    "new_completed_games": 9,
+    "week_games": 16,
+    "week_final_games": 14,
+    "week_started_at_capture": 1,
+    "week_upcoming_at_capture": 1,
+    "new_research_fits_by_publication": 0,
+    "forecast_values_changed": 0,
+    "main_research_results": "PENDING",
+    "native_qualification": "PASS",
     "v13": "INCOMPLETE",
-    "owner_status": "PARTIAL_RESUMABLE",
-    "inherited_occupancy_gate": "BELOW_THRESHOLD",
-    "inherited_convergence_failures": 6,
-    "source_snapshots_refreshed_by_publication": false,
-    "legacy_comparators_recertified": false,
-    "point_publication_adjustment_backtested": false,
+    "season_champions_rescored_on_177": false,
+    "as_issued_and_replay_combined": false,
+    "manual_weather_probability_adjustment": false,
     "prices_are_live": false,
-    "public_option_rows": 128,
-    "public_sources": [
-      "draftkings",
-      "kalshi",
-      "polymarket"
-    ],
-    "venue_weather": {
-      "captured_utc": "2026-11-29T04:36:51.464844Z",
-      "games": 11,
-      "public_file": "week-12-field-notes/n218r1/weather.json",
-      "refreshed_by_publication": false
-    },
     "production_promotion": false
   },
   "verification": {
@@ -87,15 +59,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "archive/n186/assets/barlow-bold.ttf",
-        "bytes": 109912,
-        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "archive/n186/assets/Barlow-LICENSE.txt",
         "bytes": 4377,
         "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "archive/n186/assets/barlow-bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -159,15 +131,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "archive/n187/assets/barlow-bold.ttf",
-        "bytes": 109912,
-        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "archive/n187/assets/Barlow-LICENSE.txt",
         "bytes": 4377,
         "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "archive/n187/assets/barlow-bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -237,15 +209,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "archive/n188/assets/barlow-bold.ttf",
-        "bytes": 109912,
-        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "archive/n188/assets/Barlow-LICENSE.txt",
         "bytes": 4377,
         "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "archive/n188/assets/barlow-bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -333,15 +305,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "archive/n189/assets/barlow-bold.ttf",
-        "bytes": 109912,
-        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "archive/n189/assets/Barlow-LICENSE.txt",
         "bytes": 4377,
         "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "archive/n189/assets/barlow-bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -417,15 +389,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "archive/n190/assets/barlow-bold.ttf",
-        "bytes": 109912,
-        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "archive/n190/assets/Barlow-LICENSE.txt",
         "bytes": 4377,
         "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "archive/n190/assets/barlow-bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -525,15 +497,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "archive/n191/assets/barlow-bold.ttf",
-        "bytes": 109912,
-        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "archive/n191/assets/Barlow-LICENSE.txt",
         "bytes": 4377,
         "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "archive/n191/assets/barlow-bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -633,15 +605,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "archive/n192/assets/barlow-bold.ttf",
-        "bytes": 109912,
-        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "archive/n192/assets/Barlow-LICENSE.txt",
         "bytes": 4377,
         "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "archive/n192/assets/barlow-bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -741,15 +713,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "archive/n193/assets/barlow-bold.ttf",
-        "bytes": 109912,
-        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "archive/n193/assets/Barlow-LICENSE.txt",
         "bytes": 4377,
         "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "archive/n193/assets/barlow-bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -855,15 +827,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "archive/n194/assets/barlow-bold.ttf",
-        "bytes": 109912,
-        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "archive/n194/assets/Barlow-LICENSE.txt",
         "bytes": 4377,
         "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "archive/n194/assets/barlow-bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -963,21 +935,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "assets/barlow-bold.ttf",
-        "bytes": 109912,
-        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "assets/Barlow-LICENSE.txt",
         "bytes": 4377,
         "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "circa_evidence.json",
-        "bytes": 29196,
-        "sha256": "c289471d8d45bde905b2c037bd314f93368f8595ba361c1e933067ccaaf702dc",
+        "path": "assets/barlow-bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -990,6 +956,12 @@
         "path": "circa/index.html",
         "bytes": 118908,
         "sha256": "1bffc79e6d8a43eb12a5645e5eb96f70c02ecca70257a08661e1f29ddf29e577",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "circa_evidence.json",
+        "bytes": 29196,
+        "sha256": "c289471d8d45bde905b2c037bd314f93368f8595ba361c1e933067ccaaf702dc",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -1030,8 +1002,8 @@
       },
       {
         "path": "index.html",
-        "bytes": 572294,
-        "sha256": "cc360ab66dade7a0f19d2cc21c13ee71ccf0dd415337c78e0b66a0e92bc31131",
+        "bytes": 571899,
+        "sha256": "24be3a25ef5b105eb2eb61882617ecd64eee4c3213e90c07d61128d2f0a9ab9c",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -1653,54 +1625,6 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/board.css",
-        "bytes": 6591,
-        "sha256": "427e6fab4a5b18ed9df70cf837e48bc40f37bd4f1d02082d23c579b931bf8089",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/board.js",
-        "bytes": 637,
-        "sha256": "625236e76a2d1ce212964d6d4dd3ddf7d97b330b217fea7182c302463f4a2321",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/index.html",
-        "bytes": 114973,
-        "sha256": "6571463f0e28da2400e5eaed89f504fbddc17263bc3363b3eeaaddac062f33e6",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n196.html",
-        "bytes": 43079,
-        "sha256": "fa30648adcff1d18dcd1debba0add692b5536911988ce903e51acdc3a83f3ca2",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n197-1512.html",
-        "bytes": 65884,
-        "sha256": "f65f318941f63264f1ed7690630f37efba505b2c8c7c0072535287b824a4c07b",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n198-1533.html",
-        "bytes": 90026,
-        "sha256": "02054a7d8a67e188d32aad223827e920a14a26ae99dcf4120def61c34abd3ef0",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n198-1545.html",
-        "bytes": 91418,
-        "sha256": "a72645f5a71b5de7ed0882d4e41e123ee64011bb0e54ebb35204357615029af9",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n198-1554.html",
-        "bytes": 92985,
-        "sha256": "7e70e1d128a8712a03a32e8ee7436ee963cdc0f1b83f4a3c83e514569b9f68e8",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "week-12-field-notes/N198-public-Circa-five.png",
         "bytes": 168932,
         "sha256": "405eb0a7922a6ca86e57d6a3e3cee7495a659dc39341080f6c4e2a24f31a5666",
@@ -1740,12 +1664,6 @@
         "path": "week-12-field-notes/N198-public-forecast-4.png",
         "bytes": 183171,
         "sha256": "6c3c5200c032dbbdd7aed120a0a67ff99b164534ac1936ffaa44130ae25e5905",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n199-1557.html",
-        "bytes": 93016,
-        "sha256": "20e2d83ca465ebef81d4f18a40fdceea59a85710bfa5fe61faf87f9070b7c60f",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -1791,30 +1709,6 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n199-weekly/index.html",
-        "bytes": 12416,
-        "sha256": "c7ba55eb7e427ed8ffdd0116057215a597d2b5e39aa25a018daf53972291866b",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n199-weekly/manifest.json",
-        "bytes": 232,
-        "sha256": "b6896d213fd31383550492393760bf2d5ef710a3d0b91bc2155cc66630af55cc",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n199-weekly/weekly.json",
-        "bytes": 32386,
-        "sha256": "ff7bb48a00d167b675807b12edb75970e13c03ff1493038fd1e81821abf9c82c",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n200-1618.html",
-        "bytes": 94940,
-        "sha256": "aa32977748b9fc08f85545d2823bd0a7b14a5749bcbbc92058e87f6dc3eb018f",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "week-12-field-notes/N200-public-Circa-five.png",
         "bytes": 157952,
         "sha256": "6863159f91ef18662de81384708480ea6212809d3cc932f455dbfc780db40a55",
@@ -1857,30 +1751,6 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n200-weekly/index.html",
-        "bytes": 12435,
-        "sha256": "d9ac5fc0e59130e8bdfbd0716a4828fe0b88de5a734e31fb06fdf2ccd0ad5138",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n200-weekly/manifest.json",
-        "bytes": 232,
-        "sha256": "50a8b68ac3446dbf975efff0d70fd8c129df7c12f57555fc1349f579ac4ffb53",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n200-weekly/weekly.json",
-        "bytes": 32354,
-        "sha256": "14bf937d8691e386a85e35e73d20369c4df7eb1626144d41aa02b1fc3a89c030",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n201-1636.html",
-        "bytes": 95202,
-        "sha256": "c0c007d3f8b21eca2714dd1f4891010c76c526e91c92420c5c4ac7cf71841c03",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "week-12-field-notes/N201-public-Circa-five.png",
         "bytes": 167965,
         "sha256": "56cc1dcab5a509141c8e16646d97deddd40d3799708ea00707bc44576c5cd640",
@@ -1920,30 +1790,6 @@
         "path": "week-12-field-notes/N201-public-forecast-4.png",
         "bytes": 185220,
         "sha256": "557958da4f4050a7be80d53acc234b4e084323940121ca8c10b6540a6118ac98",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n201-weekly/index.html",
-        "bytes": 12436,
-        "sha256": "4b3b724791052c110addb884df0ffc51790503f69dd3555b6e45b84763c2281c",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n201-weekly/manifest.json",
-        "bytes": 232,
-        "sha256": "a6118ec1e0cf640f1a601090918a124904b877ef635ba4c280c7772bb88ede78",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n201-weekly/weekly.json",
-        "bytes": 32517,
-        "sha256": "b37df53bde08ef2520fe1d3658fccb7b767a777a59f18d7066a87d317c5316a5",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n202-incomplete-population-20261125-1704.html",
-        "bytes": 112619,
-        "sha256": "53e2e908267abc36e4a69c2e22081841b42375a390c7b4d939109ebc66ce41f6",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2013,6 +1859,174 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
+        "path": "week-12-field-notes/NFL-W12-Circa-all-1.png",
+        "bytes": 153109,
+        "sha256": "3ab52ff6a4e4ecbdd6bd8c13d0fa10f8149d0380089239f38e180dab266af082",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/NFL-W12-Circa-all-2.png",
+        "bytes": 154966,
+        "sha256": "f6527fb953186440db38469404380a3668aaacf6e12f192e4db9ad188381794f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/NFL-W12-Circa-five.png",
+        "bytes": 162339,
+        "sha256": "2777e29f8e3743d1c959a2b3394d13f0ef97acc2bc5c1e6a436415b99567ca12",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/NFL-W12-games-1.png",
+        "bytes": 155824,
+        "sha256": "eebc9d86ce8b12c6202268895899679050a9578749fca3af007be0751b994479",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/NFL-W12-games-2.png",
+        "bytes": 163948,
+        "sha256": "578cf0c06be9318b4b368dfa754cdc6f2cbb865719618cd7cda3005344347baf",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/NFL-W12-games-3.png",
+        "bytes": 157116,
+        "sha256": "a60399219d97a76e209b2a7631811bb2ab424a77cb223bbae06ce634d5b75847",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/NFL-W12-games-4.png",
+        "bytes": 157917,
+        "sha256": "fc72121463ae4de0d0064c59cb6c81324401d1707ede2179e63ba4c2b4003beb",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/board.css",
+        "bytes": 6591,
+        "sha256": "427e6fab4a5b18ed9df70cf837e48bc40f37bd4f1d02082d23c579b931bf8089",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/board.js",
+        "bytes": 637,
+        "sha256": "625236e76a2d1ce212964d6d4dd3ddf7d97b330b217fea7182c302463f4a2321",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/index.html",
+        "bytes": 115008,
+        "sha256": "745800f0294d2ec291d0268ca9a4ad2d3020a5987a0a23e86ccf95de600fd4ea",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n196.html",
+        "bytes": 43079,
+        "sha256": "fa30648adcff1d18dcd1debba0add692b5536911988ce903e51acdc3a83f3ca2",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n197-1512.html",
+        "bytes": 65884,
+        "sha256": "f65f318941f63264f1ed7690630f37efba505b2c8c7c0072535287b824a4c07b",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n198-1533.html",
+        "bytes": 90026,
+        "sha256": "02054a7d8a67e188d32aad223827e920a14a26ae99dcf4120def61c34abd3ef0",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n198-1545.html",
+        "bytes": 91418,
+        "sha256": "a72645f5a71b5de7ed0882d4e41e123ee64011bb0e54ebb35204357615029af9",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n198-1554.html",
+        "bytes": 92985,
+        "sha256": "7e70e1d128a8712a03a32e8ee7436ee963cdc0f1b83f4a3c83e514569b9f68e8",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n199-1557.html",
+        "bytes": 93016,
+        "sha256": "20e2d83ca465ebef81d4f18a40fdceea59a85710bfa5fe61faf87f9070b7c60f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n199-weekly/index.html",
+        "bytes": 12416,
+        "sha256": "c7ba55eb7e427ed8ffdd0116057215a597d2b5e39aa25a018daf53972291866b",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n199-weekly/manifest.json",
+        "bytes": 232,
+        "sha256": "b6896d213fd31383550492393760bf2d5ef710a3d0b91bc2155cc66630af55cc",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n199-weekly/weekly.json",
+        "bytes": 32386,
+        "sha256": "ff7bb48a00d167b675807b12edb75970e13c03ff1493038fd1e81821abf9c82c",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n200-1618.html",
+        "bytes": 94940,
+        "sha256": "aa32977748b9fc08f85545d2823bd0a7b14a5749bcbbc92058e87f6dc3eb018f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n200-weekly/index.html",
+        "bytes": 12435,
+        "sha256": "d9ac5fc0e59130e8bdfbd0716a4828fe0b88de5a734e31fb06fdf2ccd0ad5138",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n200-weekly/manifest.json",
+        "bytes": 232,
+        "sha256": "50a8b68ac3446dbf975efff0d70fd8c129df7c12f57555fc1349f579ac4ffb53",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n200-weekly/weekly.json",
+        "bytes": 32354,
+        "sha256": "14bf937d8691e386a85e35e73d20369c4df7eb1626144d41aa02b1fc3a89c030",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n201-1636.html",
+        "bytes": 95202,
+        "sha256": "c0c007d3f8b21eca2714dd1f4891010c76c526e91c92420c5c4ac7cf71841c03",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n201-weekly/index.html",
+        "bytes": 12436,
+        "sha256": "4b3b724791052c110addb884df0ffc51790503f69dd3555b6e45b84763c2281c",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n201-weekly/manifest.json",
+        "bytes": 232,
+        "sha256": "a6118ec1e0cf640f1a601090918a124904b877ef635ba4c280c7772bb88ede78",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n201-weekly/weekly.json",
+        "bytes": 32517,
+        "sha256": "b37df53bde08ef2520fe1d3658fccb7b767a777a59f18d7066a87d317c5316a5",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n202-incomplete-population-20261125-1704.html",
+        "bytes": 112619,
+        "sha256": "53e2e908267abc36e4a69c2e22081841b42375a390c7b4d939109ebc66ce41f6",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
         "path": "week-12-field-notes/n202-weekly/index.html",
         "bytes": 656,
         "sha256": "4426de4c9b557667bc2413e403eda4ad474bee2e94af7629fd7180e7649ba32e",
@@ -2034,24 +2048,6 @@
         "path": "week-12-field-notes/n202-weekly/weekly.json",
         "bytes": 34453,
         "sha256": "4c15ac17aac837aa4d7131913cf7345401d8a23fa410a71b4763c8e59ac8bad1",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n202/board.css",
-        "bytes": 10431,
-        "sha256": "2fb08699d5c99d188a516229b1e6c8504bb9c37d19c2c4b84c8857797611798d",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n202/board.js",
-        "bytes": 12664,
-        "sha256": "c08d2d69cdc846226d301eb91f5a8087e4525f934d572d814335c9d4410b573d",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n202/index.html",
-        "bytes": 10644,
-        "sha256": "cc7de812289d022d2c79108225a9255a90eb67677004ec0b44fadeeb9d327715",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2097,33 +2093,33 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n202/snapshot.json",
-        "bytes": 150754,
-        "sha256": "951100a8f72c22210e1c10d75d166211443976960ff992d434f30e825b052ebd",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "week-12-field-notes/n202/VERIFICATION.json",
         "bytes": 2824,
         "sha256": "17a13732e13d5d693f0ab3ba3d9b75c34a2a14497307f3e6fdab374f15d3fb82",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n203/board.css",
-        "bytes": 11351,
-        "sha256": "38fc441e96c36e820bfefd05cec6005b80652ca6e0d07b48b6e5b8c2116db9c6",
+        "path": "week-12-field-notes/n202/board.css",
+        "bytes": 10431,
+        "sha256": "2fb08699d5c99d188a516229b1e6c8504bb9c37d19c2c4b84c8857797611798d",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n203/board.js",
-        "bytes": 20112,
-        "sha256": "0f44caf1da8e28d02c2dc3886517422230937694881fd55fb18c68471ee11b29",
+        "path": "week-12-field-notes/n202/board.js",
+        "bytes": 12664,
+        "sha256": "c08d2d69cdc846226d301eb91f5a8087e4525f934d572d814335c9d4410b573d",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n203/index.html",
-        "bytes": 12434,
-        "sha256": "a72ea69dc64823e871c3b560f144da77573c86634956f1b33a2c9490cbc05427",
+        "path": "week-12-field-notes/n202/index.html",
+        "bytes": 10644,
+        "sha256": "cc7de812289d022d2c79108225a9255a90eb67677004ec0b44fadeeb9d327715",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n202/snapshot.json",
+        "bytes": 150754,
+        "sha256": "951100a8f72c22210e1c10d75d166211443976960ff992d434f30e825b052ebd",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2169,39 +2165,33 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n203/snapshot.json",
-        "bytes": 3002981,
-        "sha256": "5fcd468baff6f6d98a5d77eedab6a03144fe7cab96f3e3cde6640991790ad62e",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "week-12-field-notes/n203/VERIFICATION.json",
         "bytes": 2338,
         "sha256": "45bf9754bb751e9e484dbd5c65f9efde7a158821436274dd14a60e65b3cebc91",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n204/audit.json",
-        "bytes": 1062,
-        "sha256": "2782ce09e2be00e03f8a230c5ccbf1afac6d91249f0574b31addaf0c212bbc30",
+        "path": "week-12-field-notes/n203/board.css",
+        "bytes": 11351,
+        "sha256": "38fc441e96c36e820bfefd05cec6005b80652ca6e0d07b48b6e5b8c2116db9c6",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n204/board.css",
-        "bytes": 11786,
-        "sha256": "9219d3fcdbf2f8f7f5444babc3e150d5564ccb6abbab9c9ee514d233f915cea6",
+        "path": "week-12-field-notes/n203/board.js",
+        "bytes": 20112,
+        "sha256": "0f44caf1da8e28d02c2dc3886517422230937694881fd55fb18c68471ee11b29",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n204/board.js",
-        "bytes": 23966,
-        "sha256": "57447e5fb211c69d8659a5973145f7d27405c598ccddc8026fdaf9da1df6bb5d",
+        "path": "week-12-field-notes/n203/index.html",
+        "bytes": 12434,
+        "sha256": "a72ea69dc64823e871c3b560f144da77573c86634956f1b33a2c9490cbc05427",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n204/index.html",
-        "bytes": 14234,
-        "sha256": "c4e159298a728cca7b1964a907a37e7b393f03734ead51b967d3a9f2d2b0dcfd",
+        "path": "week-12-field-notes/n203/snapshot.json",
+        "bytes": 3002981,
+        "sha256": "5fcd468baff6f6d98a5d77eedab6a03144fe7cab96f3e3cde6640991790ad62e",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2229,6 +2219,30 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
+        "path": "week-12-field-notes/n204/audit.json",
+        "bytes": 1062,
+        "sha256": "2782ce09e2be00e03f8a230c5ccbf1afac6d91249f0574b31addaf0c212bbc30",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n204/board.css",
+        "bytes": 11786,
+        "sha256": "9219d3fcdbf2f8f7f5444babc3e150d5564ccb6abbab9c9ee514d233f915cea6",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n204/board.js",
+        "bytes": 23966,
+        "sha256": "57447e5fb211c69d8659a5973145f7d27405c598ccddc8026fdaf9da1df6bb5d",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n204/index.html",
+        "bytes": 14234,
+        "sha256": "c4e159298a728cca7b1964a907a37e7b393f03734ead51b967d3a9f2d2b0dcfd",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
         "path": "week-12-field-notes/n204/snapshot.json",
         "bytes": 3366449,
         "sha256": "506418f629ddb5b8e0ac664d5233e3c2307020a51ea78b8dd832f51e380ea094",
@@ -2238,30 +2252,6 @@
         "path": "week-12-field-notes/n204/verification.json",
         "bytes": 613,
         "sha256": "6db15f778790b64507fca10f9fa845a8ca3492f92b16359d21786ae0ac3ffcf3",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n205/audit.json",
-        "bytes": 989,
-        "sha256": "823599c6d0449412a327f0a44dad0aa72e377c1c4ae6e44ccb21232f6faedb85",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n205/board.css",
-        "bytes": 13189,
-        "sha256": "5a1b7fcc0946676c313f50b4b89e1e26a5602394fb27d9e02c174cfa86eb0562",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n205/board.js",
-        "bytes": 30056,
-        "sha256": "8bdf1d215e03170209c95d277f9d13f84f635c4571f083137fdc1f9e0e9b9100",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n205/index.html",
-        "bytes": 14921,
-        "sha256": "897b66b4bf5cd4ff5d7cffda014f0b23e1fbf51a1aaa9d80802add3b88da44e7",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2289,6 +2279,30 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
+        "path": "week-12-field-notes/n205/audit.json",
+        "bytes": 989,
+        "sha256": "823599c6d0449412a327f0a44dad0aa72e377c1c4ae6e44ccb21232f6faedb85",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n205/board.css",
+        "bytes": 13189,
+        "sha256": "5a1b7fcc0946676c313f50b4b89e1e26a5602394fb27d9e02c174cfa86eb0562",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n205/board.js",
+        "bytes": 30056,
+        "sha256": "8bdf1d215e03170209c95d277f9d13f84f635c4571f083137fdc1f9e0e9b9100",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n205/index.html",
+        "bytes": 14921,
+        "sha256": "897b66b4bf5cd4ff5d7cffda014f0b23e1fbf51a1aaa9d80802add3b88da44e7",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
         "path": "week-12-field-notes/n205/snapshot.json",
         "bytes": 4149006,
         "sha256": "899bef112b2d5ba24a4ea7df42abbd7eb81e88bd67fff5f7fe1807cd6a64d7bf",
@@ -2298,6 +2312,30 @@
         "path": "week-12-field-notes/n205/verification.json",
         "bytes": 699,
         "sha256": "451e2e667c03097759c526dbbe25dae0eb9ba29c01b84760ed9dd1bd72da1776",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n206/N206-games-1.png",
+        "bytes": 294497,
+        "sha256": "d9fa05e86c657a6c03a69e93f39f0c11582d6c83f6e299df7571fcf56e8a38fb",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n206/N206-games-2.png",
+        "bytes": 321350,
+        "sha256": "b94b1fa4d8ea42cade639c4f60838bdbb542f9d2cb2a7bc5753fbeb0568a8100",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n206/N206-games-3.png",
+        "bytes": 323552,
+        "sha256": "b2faf350f9aef7121420f0a8972484f41394334ab7b235f7f3938b8e45e86326",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n206/N206-games-4.png",
+        "bytes": 325466,
+        "sha256": "f92cc5865fdef451ba2cc12da6d7f6e974afbb6a997114607eb3735381d5d1eb",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2316,12 +2354,6 @@
         "path": "week-12-field-notes/n206/board.js",
         "bytes": 32894,
         "sha256": "308f483866a5c310171edd6b9e9969a07aa8f4ce27e85c12397557168acefdd5",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n206/field-notes/index.html",
-        "bytes": 15945,
-        "sha256": "25f48ce965aa4132db70456a87a323a0a59f773351ac4c2ab0751605eba06c23",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2367,33 +2399,15 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
+        "path": "week-12-field-notes/n206/field-notes/index.html",
+        "bytes": 15945,
+        "sha256": "25f48ce965aa4132db70456a87a323a0a59f773351ac4c2ab0751605eba06c23",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
         "path": "week-12-field-notes/n206/index.html",
         "bytes": 15195,
         "sha256": "231b198b3f316b85fa5f4db8a7a025eab7cc8f9172a39782d0ff9a5913d450cd",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n206/N206-games-1.png",
-        "bytes": 294497,
-        "sha256": "d9fa05e86c657a6c03a69e93f39f0c11582d6c83f6e299df7571fcf56e8a38fb",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n206/N206-games-2.png",
-        "bytes": 321350,
-        "sha256": "b94b1fa4d8ea42cade639c4f60838bdbb542f9d2cb2a7bc5753fbeb0568a8100",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n206/N206-games-3.png",
-        "bytes": 323552,
-        "sha256": "b2faf350f9aef7121420f0a8972484f41394334ab7b235f7f3938b8e45e86326",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n206/N206-games-4.png",
-        "bytes": 325466,
-        "sha256": "f92cc5865fdef451ba2cc12da6d7f6e974afbb6a997114607eb3735381d5d1eb",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2560,8 +2574,8 @@
       },
       {
         "path": "week-12-field-notes/n208/index.html",
-        "bytes": 122772,
-        "sha256": "f3c10cd66b94005fd64de3a16f9bc8b343b2edddec4d39d69a12c7f88005b2fa",
+        "bytes": 122825,
+        "sha256": "cae3eb9313746e4fbcc8e2f9b25861aa8fee5f3f47e0d487e9cd79328d5c1344",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3057,45 +3071,81 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/NFL-W12-Circa-all-1.png",
-        "bytes": 153109,
-        "sha256": "3ab52ff6a4e4ecbdd6bd8c13d0fa10f8149d0380089239f38e180dab266af082",
+        "path": "week-12-field-notes/n219/all-book-options.json",
+        "bytes": 76781,
+        "sha256": "e2e603a29e2bf024ede36eae5e587f147ba7d4e5055a36c047fb10ba9a0cbf89",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/NFL-W12-Circa-all-2.png",
-        "bytes": 154966,
-        "sha256": "f6527fb953186440db38469404380a3668aaacf6e12f192e4db9ad188381794f",
+        "path": "week-12-field-notes/n219/circa-result-refresh.json",
+        "bytes": 9294,
+        "sha256": "5da0b9b50b3bef620c6e2ee83e564e6954621d8d724d425a470c92b0f8a2c33b",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/NFL-W12-Circa-five.png",
-        "bytes": 162339,
-        "sha256": "2777e29f8e3743d1c959a2b3394d13f0ef97acc2bc5c1e6a436415b99567ca12",
+        "path": "week-12-field-notes/n219/index.html",
+        "bytes": 167055,
+        "sha256": "0a0ccddb4f69cf4328bb3b2bc829929c3c3604dfa4e92655e2b133741114aa8a",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/NFL-W12-games-1.png",
-        "bytes": 155824,
-        "sha256": "eebc9d86ce8b12c6202268895899679050a9578749fca3af007be0751b994479",
+        "path": "week-12-field-notes/n219/monday-current-context.json",
+        "bytes": 1633,
+        "sha256": "9ab72c098463cf22b95e35a2f67f3b2f9cafbf16081ab2e6b83b1ddc60405b82",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/NFL-W12-games-2.png",
-        "bytes": 163948,
-        "sha256": "578cf0c06be9318b4b368dfa754cdc6f2cbb865719618cd7cda3005344347baf",
+        "path": "week-12-field-notes/n219/result-refresh.json",
+        "bytes": 3335,
+        "sha256": "2b085acb901ac73202012e68cb461f2ca6d956bc5426b4dce9b019b8cb9a7168",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/NFL-W12-games-3.png",
-        "bytes": 157116,
-        "sha256": "a60399219d97a76e209b2a7631811bb2ab424a77cb223bbae06ce634d5b75847",
+        "path": "week-12-field-notes/n219/sunday-midday-issues.json",
+        "bytes": 13891,
+        "sha256": "c989b2b4c451e0bbd73f008c66f0c854de725dbe7efd76e07f85aad97e7192e3",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/NFL-W12-games-4.png",
-        "bytes": 157917,
-        "sha256": "fc72121463ae4de0d0064c59cb6c81324401d1707ede2179e63ba4c2b4003beb",
+        "path": "week-12-field-notes/n219/weather-context.js",
+        "bytes": 8611,
+        "sha256": "84f101fa4f044718212b48641bf81d40d43e2481f997848fa486fac2b90aebe5",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n219/weather.json",
+        "bytes": 38603,
+        "sha256": "2ecab6d723f913c04a4937256625a86aff0cb8b22bd90bbd2593090a3bfa86fa",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n219/week-12-picks-1.png",
+        "bytes": 220341,
+        "sha256": "dad93bcc85e19bc429db93e4c311623de60c5b8054c5ab20b50ddbf67ce9142b",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n219/week-12-picks-2.png",
+        "bytes": 227992,
+        "sha256": "fde877ba5355f77263687abc2c1ba52bc080506109cca02aa8f6398ae78345b5",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n219/week-12-picks-3.png",
+        "bytes": 232257,
+        "sha256": "1a5341e9b73340aedc1db0162fa09d56f22d16937f145cf5ce7a6140e5575305",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n219/week-12-picks-4.png",
+        "bytes": 234745,
+        "sha256": "b3bba86f1e0260632cc043927f7244df6b577124bb8c4ff1ca30dfe35621d704",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n219/week-12-picks.json",
+        "bytes": 279365,
+        "sha256": "de97801ac28c4e74882ff5f856c9e24e9b2a8d8e6f0a85f6194d95a88cfc62a1",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3141,22 +3191,22 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       }
     ],
-    "method": "Native deployment and source packaging verified; exact-head CI checks every declared anonymous asset against committed bytes.",
-    "browser_status": "Managed preview and hosted controls observed. Exact-head desktop/mobile asset checks pending.",
-    "local_controls": "PASS: 16 IDs, eleven preserved records, five pregame source/issue clock checks, objective roles and status.",
+    "method": "Native deployment and source archive verified; exact-head CI checks each declared anonymous asset against committed bytes.",
+    "browser_status": "Prepared page desktop and interaction checks passed; deployed browser review is separate.",
+    "local_controls": "12 public issue, grade, source-clock, status, privacy and asset contracts passed.",
     "viewports_required": [
       1440,
       390
     ],
     "actual_counts": {
-      "PENDING": 512
+      "PENDING": 525
     },
     "browser_render_verified": false,
     "managed_preview_desktop_observed": true,
     "hosted_mobile_verified": false,
     "manifest_coverage": {
-      "declared_assets": 512,
-      "total_dist_files": 523,
+      "declared_assets": 525,
+      "total_dist_files": 536,
       "explicitly_excluded_preserved_archive_files": [
         "dashboard_n088/.nojekyll",
         "dashboard_n088/historical.json",
@@ -3170,50 +3220,21 @@
         "n127r18/status.json",
         "n127r18/test_review.py"
       ],
-      "coverage_statement": "512 of 523 saved site files; eleven named legacy exclusions preserved."
+      "coverage_statement": "525 of 536 site files declared for hosted hash checks; eleven named legacy exclusions remain unchanged."
     }
   },
-  "historical_archive_preservation": {
-    "prior_declared_asset_count": 501,
-    "unchanged_declared_assets": 498,
-    "modified_existing_paths": [
-      "index.html",
-      "week-12-field-notes/index.html",
-      "week-12-field-notes/n208/index.html"
-    ],
-    "new_public_asset_count": 11,
-    "all_prior_route_assets_unchanged": false,
-    "eleven_game_records_unchanged": true,
-    "five_earlier_issues_preserved": true,
-    "circa_five_picks_and_all_32_alternatives_unchanged": true,
-    "prior_receipt": "publication-n217-v83.json",
-    "prior_route_forecast_data_unchanged": true,
-    "navigation_only_changes": "Root and two earlier edition links point to N218R1; prior forecast, price, weather and grade data are unchanged."
-  },
   "native_bundle": {
-    "site_file_count": 523,
-    "archive_file_count": 524,
+    "site_file_count": 536,
+    "archive_file_count": 537,
     "additional_provider_metadata_files": 1,
-    "archive_bytes": 48325827,
-    "declared_current_assets": 512,
+    "archive_bytes": 84367360,
+    "declared_current_assets": 525,
     "preserved_archive_files_outside_http_manifest": 11
   },
   "archive_source_verification": {
     "status": "PASS",
-    "scope": "Helper-bound exact pushed source and archive; not the pending live HTTP audit",
-    "archive_sha256": "bae40d74673f86a0be41ef67f3693e58ae416d465a4f97d0930c36c0d5675d30",
-    "matched_files": 523
+    "scope": "Exact pushed source archive, distinct from pending HTTP hash check",
+    "matched_files": 536
   },
-  "reader_scope": {
-    "reader_edition": "N218",
-    "runtime_edition": "N218R1",
-    "weekly_games": 16,
-    "refreshed_upcoming_games": 5,
-    "preserved_game_records": 11,
-    "replays_received_original_issue_credit": false,
-    "manual_weather_probability_adjustment": false,
-    "inherited_comparison_label": "EXPOSED_2026_RECONSTRUCTION_SELECTION",
-    "execution_status_file": "n218r1-execution-status.json"
-  },
-  "entry_description": "N218 Week 12: five Sunday midday updates and eleven preserved game records. Objective comparisons, pregame venue forecasts and phone cards."
+  "entry_description": "Week 12: all sixteen saved game cards, fourteen final results, objective comparisons, Monday context and phone graphics."
 }
