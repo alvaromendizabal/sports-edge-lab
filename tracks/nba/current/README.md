@@ -1,4 +1,22 @@
-# NBA Spread & Totals — R4 partial return and stale saved outlooks
+# NBA Spread & Totals — R5 launch failed; R6 native qualification pending
+
+**The user-launched R5 child exited 2 at its runtime cost identity check. The supervision began November 29 at 5:37 PM Pacific (November 30, 01:37:43 UTC); that is the supervision-start clock, not a separately measured exception time. No new fits or forecasts are evidenced by this failed launch. R6 is locally tested and still awaits native qualification.**
+
+The terminal records `CostEvidenceError: ACTUAL_APP_INSTANCE_OR_REGION_MISMATCH`. Source review and the restored AWS control-plane connection confirmed the mismatch: the authorized app record identifies `ml.c7i.4xlarge`, while the inherited guard expected `ml.c7i.12xlarge`. Current-process metadata and the official hourly price still require native verification. The USD 200 cost guard remains in force.
+
+The abnormal-exit diagnostic archive then failed because its storage client was not passed through. An isolated local regression reproduced that failure and a second B120 archive-name mismatch, then verified the corrected supervisor-to-partial-archive path. Its full-body integrity, exact physical filename, conflict preservation and unchanged scientific controls passed in protocol fixtures. The invocation receipt has now passed authenticated full-body readback. It records a 0.146-second startup phase with zero fits, scoring and scientific dispatches. Overall fit counters remain unavailable; no scientific run identity had been selected.
+
+**R6 is not ready for owner launch.** All 138 distinct focused local cost and return-path tests passed, including a repeat against the extracted candidate archive. The native-runtime requirement was explicitly mocked in isolated local protocol coverage; those are not native checks. AWS control-plane access is restored. Current-process identity and pricing, complete current-source native qualification, an exact launch rehearsal and native delivery are pending. Local test results do not replace those gates. No owner run was started or stopped by this publication, and no new main execution command is authorized by the public board.
+
+The verified-return pointer still identifies the dated **R4 partial and resumable return**, with **593 new estimators, 439 calibrations and 327 residual-distribution fits**. Its four current V10 bank failures left **0 of 4,904 current game/horizon rows available**. These totals belong only to that dated R4 return and are not new R5/R6 work. A later R4 metadata-resume invocation began November 28 at 7:11 PM Pacific and has a checkpoint dated 8:10 PM Pacific (November 29, 03:11:04.692391 and 04:10:51.956214 UTC). Its verified current-invocation counters are zero new estimators, calibrations or residual fits, and zero fit-reuse credit. Saved feature preparation is RUNNING and its frontier is PENDING; a partial physical return is still pending. Selected reconciliation verified 33 logical fields across 24 unique segments, not the full 175-field envelope or present process liveness. No new current forecasts are established. Every saved B119 game value, model role, issue time and missing-input reason below is unchanged. Calendar and market observations remain dated November 27; publication does not make them current.
+
+The existing public Site's official deployment metadata still identifies **version 8**, successfully deployed at **2026-11-29 05:53:58.482088 UTC** (November 28, **9:53 PM Pacific**). The R6 incident correction has separate GitHub and hosting receipts after publication. No fresh rendered-page readback or new deployment is claimed by this draft.
+
+## Dated R5 preparation and R4 partial-result publication — preserved history
+
+The prior report below remains unchanged as a dated record. Its R5 readiness statements describe preparation before the failed user launch above; they are not current authorization for the unqualified R6 replacement.
+
+### Earlier R4 partial return and stale saved outlooks
 
 **The latest verified NBA execution is B120 R4, partial and resumable: 593 new estimator fits, 439 calibrations and 327 residual-distribution fits. Four current-season V10 feature banks failed, so there are no new current V10 forecasts. R5 is now verified and delivered for the user to launch; no newer main execution or current forecast is established by this publication.**
 

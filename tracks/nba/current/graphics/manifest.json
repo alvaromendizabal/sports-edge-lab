@@ -1,6 +1,6 @@
 {
   "schema": "public.nba.phone_graphics.v1",
-  "source_projection_sha256": "2086e0901568489a9e57b1b89c9f0d442207315998e6caafb297bd5b76e102f7",
+  "source_projection_sha256": "7bc91fed3becab43392905667bf88d6f22ce6313777680149bb1609ef305756c",
   "games": 48,
   "images": [
     {
@@ -8,7 +8,7 @@
       "game_ids": [],
       "width": 1080,
       "height": 1920,
-      "sha256": "5127d78f09097b37f59ff94aa75798a2084b73e7264b6950c04d31dfa15a9b36"
+      "sha256": "ec8b21402d4cb11e9ea2fabccd23f25cf4d04d2df65e361aa69c25df1443498a"
     },
     {
       "file": "nba_2026-11-23_page_01.png",
@@ -21,7 +21,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "b826c1a0bae7e9d104f4e98699dc94cf645b2d14bbf147d0e64fe49d2c68c715"
+      "sha256": "39d3da5ed10ee675f957b193f4e5afdeb2b15caa6a83d3f71660abf27481648f"
     },
     {
       "file": "nba_2026-11-23_page_02.png",
@@ -34,7 +34,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "6491e522e1ae400dc1f13f42973653dd7a0812ccc0b803751b89c4957552fd0c"
+      "sha256": "9a639650c1327a36a191552709b0c22c20dd4baba3a1673e8d28d1056893dfa2"
     },
     {
       "file": "nba_2026-11-24_page_01.png",
@@ -45,7 +45,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "620132e14a393a3e273d33734d38887e54392ffc7433591d990c1194f60e44e0"
+      "sha256": "f1c62fc5ecedf5daf6b30faec06a88e0bc6afd5cf10c9c729da65f9e20260b12"
     },
     {
       "file": "nba_2026-11-25_page_01.png",
@@ -58,7 +58,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "d25c77ead1f8991a8648e314de7d4847ddb8958c68b7fc08065c7e5af1bf01ae"
+      "sha256": "f4553bfbaee085d4ed8bc177dfb5c373b71bc1f20642e1f31fc89aa1ad1f8ec2"
     },
     {
       "file": "nba_2026-11-25_page_02.png",
@@ -70,7 +70,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "ba88cde265264eae767d2bc53fa6d8254fe85875d81fb508a737179eea6e53b2"
+      "sha256": "bca78565e4f2250c5992e6d676daefc9f16373021ddc79970fc2b27d9b4fc009"
     },
     {
       "file": "nba_2026-11-27_page_01.png",
@@ -83,7 +83,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "22e1a6f3eb6dd4798436f9be7c82de34cbde00af78e3622cd314c837ca1a8fca"
+      "sha256": "8f56cd874495ffbd69253d6fae3ef0de9b83e7a58602439c7fd7444864a0e854"
     },
     {
       "file": "nba_2026-11-27_page_02.png",
@@ -96,7 +96,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "10632ea603740e65212e35d8370921e3af4b87337c69f5eb74ff0a836afabf98"
+      "sha256": "baad280cbb82bc786038148cf9b0928f811c594feccfffb2fb28ca7c600e559c"
     },
     {
       "file": "nba_2026-11-27_page_03.png",
@@ -105,7 +105,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "8c13e6fdb58573cdb5233d25e4bc671cd01d52826c38d47ff7c3dd913bcd9415"
+      "sha256": "0930f8867f7cb5c474167492e3e8c3144a072711919de8ac7c5ed36daaec4442"
     },
     {
       "file": "nba_2026-11-28_page_01.png",
@@ -118,7 +118,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "255551344ae669c911f69c0e76688fa48cac174bfadd0fe5352781d54ecbfebe"
+      "sha256": "d3019a77e7618e0bd8e446bfdae9005c42ec02bf443023dd9318672afddd4509"
     },
     {
       "file": "nba_2026-11-29_page_01.png",
@@ -131,7 +131,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "13ad003fc2d6722ac434ae3e80134628157815ce52170cc1c26152a3dc6e644f"
+      "sha256": "99ccef34ed977b2bd1bb5907dbbb7b9a285e6385f041426ec7e44990545bc8ba"
     },
     {
       "file": "nba_2026-11-29_page_02.png",
@@ -144,12 +144,99 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "b9aafed6195e27484afccf69a88c9f35aa66f2d51019a2a25580a33a01c08061"
+      "sha256": "40331547662b9caa3e88684bf8204aff6b59687238c925b43d97ce4ff5987d32"
     }
   ],
-  "snapshot_label": "B119 stale saved outlooks \u00b7 B120 R5 \u00b7 ready for owner launch",
+  "snapshot_label": "B119 stale saved outlooks \u00b7 B120 R6 \u00b7 native qualification pending",
   "owner_status_asof_utc": "2026-11-29T01:32:55.819599Z",
-  "owner_status": "R4 verified partial; four current V10 banks failed",
+  "owner_status": "R5 launch failed; R4 remains the verified partial scientific result",
+  "r5_operational_execution": {
+    "schema": "public.nba.failed_launch.v1",
+    "release": "B120 R5",
+    "status": "FAILED_AT_RUNTIME_COST_IDENTITY_CHECK",
+    "supervisor_started_at_utc": "2026-11-30T01:37:43+00:00",
+    "event_clock_scope": "SUPERVISOR_START_NOT_EXACT_EXCEPTION_TIME",
+    "failure_evidence_scope": "ATTACHED_TERMINAL_EXACT_RELEASE_SOURCE_AND_AUTHENTICATED_INVOCATION_READBACK",
+    "child_exit_code": 2,
+    "error_class": "CostEvidenceError",
+    "error_reason": "ACTUAL_APP_INSTANCE_OR_REGION_MISMATCH",
+    "diagnostic_publication_status": "FAILED",
+    "diagnostic_publication_error": "B106_COMPACT_RETURN_B116_REMOTE_S3_CLIENT_REQUIRED",
+    "invocation_receipt_full_readback_reported": true,
+    "new_scientific_fit_count": null,
+    "new_scientific_fits_evidenced": false,
+    "new_forecasts_evidenced": false,
+    "main_owner_run_launched_by_observer": false,
+    "latest_verified_scientific_result_superseded": false,
+    "summary": "The user-launched R5 child exited 2 at the runtime cost identity check. Its abnormal-exit diagnostic archive publication also failed. The invocation receipt has now passed authenticated full readback. Its 0.146-second startup phase records zero fits, scoring and scientific dispatches; overall fit counters remain unavailable and no scientific run identity was selected.",
+    "independent_invocation_receipt_readback_performed": true,
+    "invocation_started_at_utc": "2026-11-30T01:37:44.686206Z",
+    "invocation_finished_at_utc": "2026-11-30T01:37:46.078555Z",
+    "global_fit_counts_complete": false,
+    "scientific_run_identity_selected": false,
+    "startup_phase": {
+      "status": "STARTUP_STOPPED_CHECKPOINTS_PRESERVED",
+      "elapsed_seconds": 0.14599325899962423,
+      "new_fits": 0,
+      "new_scoring": 0,
+      "scientific_dispatches": 0,
+      "owner_run_identity_not_yet_selected": true
+    }
+  },
+  "r6_preparation": {
+    "schema": "public.nba.local_repair_preparation.v1",
+    "status": "NATIVE_QUALIFICATION_PENDING",
+    "local_protocol_scope": "COST_IDENTITY_AND_ABNORMAL_EXIT_RETURN_PATH",
+    "native_qualification_status": "PENDING",
+    "actual_native_instance_verified": false,
+    "actual_native_hourly_price_verified": false,
+    "main_owner_run_launched_by_preparer": false,
+    "new_forecasts_issued": 0,
+    "scientific_control_writes": 0,
+    "distinct_focused_local_tests_passed": 138,
+    "archive_extracted_local_protocol_tests_passed": 138,
+    "native_runtime_check_mocked_in_local_protocol": true,
+    "native_access_status": "AWS_CONTROL_PLANE_ACCESS_RESTORED_NATIVE_CHECKS_PENDING",
+    "native_diagnostic_only_command_prepared": true,
+    "main_execution_command_ready": false,
+    "control_plane_instance_type": "ml.c7i.4xlarge",
+    "inherited_expected_instance_type": "ml.c7i.12xlarge",
+    "current_process_metadata_verified": false,
+    "control_plane_observed_at_utc": "2026-11-30T02:04:46Z",
+    "control_plane_region": "us-west-2"
+  },
+  "r4_newer_checkpoint": {
+    "started_at_utc": "2026-11-29T03:11:04.692391Z",
+    "new_estimator_fits": 0,
+    "new_calibration_fits": 0,
+    "new_residual_distribution_fits": 0,
+    "reused_estimator_fits": 0,
+    "reused_calibration_fits": 0,
+    "reused_residual_distribution_fits": 0,
+    "fit_counts_complete": true,
+    "fit_count_status": "VERIFIED_ZERO_CURRENT_FITS_OR_FIT_REUSE_CREDIT_FROM_METADATA_RESUME",
+    "fit_counter_scope": "THIS_OWNER_INVOCATION; PREVIOUS_COMPLETE_CAMPAIGN_COUNTERS_ARE_HISTORICAL",
+    "scientific_status": "PARTIAL_RESUMABLE",
+    "execution_complete": false,
+    "full_v13_complete": false,
+    "current_forecast_counts_scope": "HISTORICAL_FROZEN_CAMPAIGN; NO_CURRENT_APPLICATION_CREDIT",
+    "schema": "public.nba.selected_checkpoint_reconciliation.v1",
+    "status": "PINNED_SELECTED_FIELDS_RECONCILED_NOT_FULL_RETURN_RECONSTRUCTION",
+    "checkpoint_updated_at_utc": "2026-11-29T04:10:51.956214Z",
+    "physical_return_status": "SCIENCE_CHECKPOINT_VERIFIED_PHYSICAL_RETURN_PENDING",
+    "physical_return_integrity_verified": false,
+    "frontier_status": "PENDING",
+    "feature_preparation_status": "RUNNING",
+    "verified_logical_fields": 33,
+    "verified_unique_segments": 24,
+    "envelope_logical_fields": 175,
+    "all_segments_expanded": false,
+    "present_process_liveness_established": false,
+    "terminal_cause_established": false,
+    "new_current_forecasts_established": false,
+    "earlier_fit_counts_are_historical": true,
+    "provider_request_counters_not_recounted": true
+  },
   "owner_control_observation": {
     "observed_at_utc": "2026-11-29T01:42:51.417475+00:00",
     "latest_verified_owner_run": "B120 R4",
@@ -164,17 +251,19 @@
     "scope": "Verified R4 owner return; the displayed forecasts remain the separate saved B119 snapshot",
     "main_owner_research_launched_by_observer": false
   },
-  "prepared_execution_status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
-  "prepared_execution_status_asof_utc": "2026-11-29T05:30:45.462075+00:00",
+  "prepared_execution_status": "NATIVE_QUALIFICATION_PENDING",
+  "prepared_execution_status_asof_utc": "2026-11-30T02:17:16.151730+00:00",
   "next_release_preparation": {
-    "release_label": "B120 R5",
-    "status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
-    "status_label": "Ready for owner launch",
-    "owner_launch_ready": true,
-    "owner_launch_state": "USER_LAUNCH_REQUIRED",
-    "verified_at_utc": "2026-11-29T05:30:45.462075+00:00",
+    "release_label": "B120 R6",
+    "status": "NATIVE_QUALIFICATION_PENDING",
+    "status_label": "Native qualification pending",
+    "owner_launch_ready": false,
+    "owner_launch_state": "NATIVE_QUALIFICATION_REQUIRED",
+    "reviewed_at_utc": "2026-11-30T02:17:16.151730+00:00",
+    "verified_at_utc": null,
+    "native_qualification_status": "PENDING",
     "new_forecasts_published": false,
-    "summary": "R5 is verified and delivered for the user to launch. All four current native qualification stages passed, including 1,455 engineering tests. The exact prepare-only command exited 0 after 86.84 seconds and preserved all seven controls. Final delivery verified the full preparation archive and all 97 members, then published the prepared release with one guarded update and full readback; all six scientific controls stayed unchanged. The qualification, rehearsal and delivery made zero new scientific fits or forecasts. Earlier training-only diagnostics separately created two optimizer continuation states in 15.235 seconds without calibration fitting, validation/test metric selection or champion changes. The latest verified owner result remains the separate R4 partial return."
+    "summary": "R6 addresses the actual-app cost identity check and abnormal-exit diagnostic publication. All 138 distinct focused local protocol checks passed; the native-runtime requirement was explicitly mocked in isolated local coverage. AWS control-plane access is restored: the authorized app record identifies ml.c7i.4xlarge, while the inherited guard expected ml.c7i.12xlarge. Current-process metadata, official pricing, complete native qualification, exact launch rehearsal and native delivery remain pending. R6 is not ready for owner launch. No new scientific fit, forecast or champion promotion is established by this repair preparation."
   },
   "R1_owner_results_included": false,
   "R1_operational_status_included": true,
@@ -318,7 +407,7 @@
     "SCHEDULED": 26
   },
   "full_season_census_refreshed": false,
-  "publication_status": "Public snapshot \u00b7 last independently verified hosting November 28, 11:58 AM Pacific; source publication and research clocks are separate",
+  "publication_status": "Dated hosting receipt: Site version 8, November 28 at 9:53 PM Pacific. New status source publication and deployment are recorded separately; forecast clocks are unchanged.",
   "public_site_url": "https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site",
   "public_graphics_url": "https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/graphics/index.html",
   "initial_hosting_verification": {

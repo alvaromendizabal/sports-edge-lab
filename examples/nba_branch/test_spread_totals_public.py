@@ -165,6 +165,57 @@ class PublicBoardBoundaryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "quantity availability differs"):
             validate(data)
 
+    def test_failed_launch_stays_separate_from_verified_r4_and_native_readiness(self):
+        data = validate(self.data)
+        self.assertEqual(data["r5_operational_execution"]["child_exit_code"], 2)
+        self.assertIsNone(data["r5_operational_execution"]["new_scientific_fit_count"])
+        self.assertEqual(data["owner_control_observation"]["latest_verified_owner_run"], "B120 R4")
+        self.assertFalse(data["next_release_preparation"]["owner_launch_ready"])
+
+    def test_local_repair_tests_cannot_become_native_launch_authority(self):
+        for key, value in (("owner_launch_ready", True), ("native_qualification_status", "PASS"),
+                           ("verified_at_utc", "2026-11-30T01:50:00Z"), ("new_forecasts_published", True)):
+            with self.subTest(key=key):
+                data = copy.deepcopy(self.data)
+                data["next_release_preparation"][key] = value
+                with self.assertRaisesRegex(ValueError, "cannot authorize native"):
+                    validate(data)
+
+    def test_failed_invocation_cannot_invent_fits_or_erase_readback(self):
+        for key, value, message in (("new_scientific_fit_count", 0, "cannot invent fit"),
+                                    ("new_forecasts_evidenced", True, "cannot invent fit"),
+                                    ("independent_invocation_receipt_readback_performed", False, "readback and failed diagnostic")):
+            with self.subTest(key=key):
+                data = copy.deepcopy(self.data)
+                data["r5_operational_execution"][key] = value
+                with self.assertRaisesRegex(ValueError, message):
+                    validate(data)
+
+
+    def test_startup_phase_zero_counters_do_not_fill_unknown_owner_counters(self):
+        data = copy.deepcopy(self.data)
+        self.assertEqual(data["r5_operational_execution"]["startup_phase"]["scientific_dispatches"], 0)
+        data["r5_operational_execution"]["global_fit_counts_complete"] = True
+        with self.assertRaisesRegex(ValueError, "complete owner fit accounting"):
+            validate(data)
+
+    def test_retained_prior_fits_cannot_be_recounted_in_later_metadata_resume(self):
+        data = copy.deepcopy(self.data)
+        self.assertEqual(data["r4_owner_execution"]["new_estimator_fits"], 593)
+        self.assertEqual(data["r4_newer_checkpoint"]["new_estimator_fits"], 0)
+        data["r4_newer_checkpoint"]["new_estimator_fits"] = 593
+        with self.assertRaisesRegex(ValueError, "historical fits cannot"):
+            validate(data)
+
+    def test_selected_checkpoint_cannot_claim_physical_return_or_live_process(self):
+        for key in ("physical_return_integrity_verified", "all_segments_expanded",
+                    "present_process_liveness_established", "new_current_forecasts_established"):
+            with self.subTest(key=key):
+                data = copy.deepcopy(self.data)
+                data["r4_newer_checkpoint"][key] = True
+                with self.assertRaisesRegex(ValueError, "cannot establish a full return"):
+                    validate(data)
+
 
 if __name__ == "__main__":
     unittest.main()
