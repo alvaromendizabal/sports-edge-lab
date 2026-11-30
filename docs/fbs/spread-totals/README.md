@@ -1,3 +1,15 @@
+# V124 · verified preparation and current-week source readiness
+
+The [public board](index.html#v124-preparation) now begins with V124 operational evidence and a complete [November 30–December 6 source-readiness table](index.html#current-week-source-readiness). All ten games remain visible. Eligible early market pairs cover nine; Indiana–UCLA has an ordered-team conflict. Four games have pending availability notices, six have missing reports, and no current-week weather forecast is qualified. Fresh forecasts await the next authenticated owner return.
+
+The canonical executable is installed and native qualified: nine checks, 123 tests, zero skips and thirteen process-guardian cases. The delivered owner command has a six-hour total limit and independent USD 200 compute guard; all four c7i sizes are supported. Preparation produced zero owner fits, calibrations or forecasts. The preceding V123 attempt completed 70 base fits and 140 calibrations before interruption and failed return finalization; valid native checkpoints remain preserved.
+
+The [V124 status record](release-preparation-v124.json) separates those facts from saved exposed-2026 sportsbook metrics, historical weather reconstructions, native Kalshi performance gaps and publication status. No raw source feeds, private recipes or cloud addresses are published. The complete November 25 board and earlier release records remain unchanged as dated history. Source publication does not itself establish a hosted deployment or refresh predictions.
+
+---
+
+## Preserved earlier publication record
+
 # FBS Spread & Totals
 
 [Open the board](index.html) · [Complete public dataset](board.json) · [69-game table](weekly_games.md) · [Games CSV](weekly_games.csv) · [Exact primary-contract baselines CSV](weekly_contract_point_baselines.csv) · [Phone graphic index](graphics/graphics_index.json) · [Earlier FBS evidence](../README.md)

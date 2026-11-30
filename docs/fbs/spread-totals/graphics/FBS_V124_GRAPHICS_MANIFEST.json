@@ -1,0 +1,127 @@
+{
+  "schema": "fbs.v124.public-phone-graphics.v1",
+  "owner": "FBS",
+  "product": "Spread & Totals",
+  "canonical_executable_sha256": "91fbe4e71b03690e05f45b05a8b35336f042638393b7a500c330a139aa76bc55",
+  "publication_status": "PREPARED_NOT_YET_PUBLISHED",
+  "evidence_date_utc": "2026-11-30",
+  "owner_run_pending_at_preparation": true,
+  "as_of_clocks": {
+    "native_qualification_finished_utc": "2026-11-30T21:15:59.872926+00:00",
+    "champion_scoring_cutoff_utc": "2026-11-30T20:04:02.328403Z",
+    "source_diagnostic_finished_utc": "2026-11-30T21:17:46.502838Z",
+    "source_availability_as_of_utc": "2026-11-30T21:14:56.790331Z",
+    "source_weather_as_of_utc": "2026-11-30T21:15:31.648485Z",
+    "source_market_as_of_utc": "2026-11-30T21:17:46.258121Z",
+    "card_display_timezone": "America/Los_Angeles",
+    "card_display_utc_offset": "-08:00"
+  },
+  "graphics_are_live_status_feed": false,
+  "assets": [
+    {
+      "name": "FBS_V124_01_EXECUTION_READINESS.png",
+      "sha256": "d421405f95a0c10e4ef11734ecab05575b4ea6b4660f2e58465433af6d31fbab",
+      "bytes": 282572,
+      "width_pixels": 1170,
+      "height_pixels": 2532,
+      "alt_text": "FBS Spread & Totals V124 is ready for owner launch. Six-hour total limit and $200 compute guard. Four c7i sizes support up to 8, 16, 32, or 42 workers, subject to CPU affinity and memory. All 123 native tests passed with zero skips. No new owner model fits were run during release preparation.",
+      "title": "FBS V124 — execution readiness"
+    },
+    {
+      "name": "FBS_V124_01_EXECUTION_READINESS.svg",
+      "sha256": "69a39bdb4331aefd9c8c6d552a2f515e806274e246559c377db400a864c20d6b",
+      "bytes": 13400,
+      "width_pixels": 1170,
+      "height_pixels": 2532,
+      "alt_text": "FBS Spread & Totals V124 is ready for owner launch. Six-hour total limit and $200 compute guard. Four c7i sizes support up to 8, 16, 32, or 42 workers, subject to CPU affinity and memory. All 123 native tests passed with zero skips. No new owner model fits were run during release preparation.",
+      "title": "FBS V124 — execution readiness"
+    },
+    {
+      "name": "FBS_V124_02_MEASURED_CHAMPIONS.png",
+      "sha256": "5f5fc6ec45638390004e55cfa8a82e464eb8246351d42c2a50ad05daf3a62234",
+      "bytes": 333015,
+      "width_pixels": 1170,
+      "height_pixels": 2532,
+      "alt_text": "Preserved FBS native scorecards: spread side probability 338 correct of 601 settled, 56.24%, with nine pushes; totals 307 of 610, 50.33%. Separate point models have margin MAE 12.50 and total MAE 12.61 on 891 games. These are exposed 2026 selection results on an observed sportsbook cohort whose latest stored quote is November 5. Historical native Kalshi accuracy is not supported; 70% is a research target. V124 results are pending.",
+      "title": "FBS V124 — measured champion evidence"
+    },
+    {
+      "name": "FBS_V124_02_MEASURED_CHAMPIONS.svg",
+      "sha256": "b6d4cf14d9f18b5bfde0eb0d27c8f792771644530e72092c23e608eb678c99ed",
+      "bytes": 11075,
+      "width_pixels": 1170,
+      "height_pixels": 2532,
+      "alt_text": "Preserved FBS native scorecards: spread side probability 338 correct of 601 settled, 56.24%, with nine pushes; totals 307 of 610, 50.33%. Separate point models have margin MAE 12.50 and total MAE 12.61 on 891 games. These are exposed 2026 selection results on an observed sportsbook cohort whose latest stored quote is November 5. Historical native Kalshi accuracy is not supported; 70% is a research target. V124 results are pending.",
+      "title": "FBS V124 — measured champion evidence"
+    },
+    {
+      "name": "FBS_V124_03_SOURCE_RESEARCH_STATUS.png",
+      "sha256": "217d5447fdecac4b311cb0180e8a07b1141651b5dd057ae6e47c51bdf6b3a3fd",
+      "bytes": 325707,
+      "width_pixels": 1170,
+      "height_pixels": 2532,
+      "alt_text": "FBS next-run research has 2,676 opponent features and 70 preserved prior fits, with exact compatibility rechecked on launch. Registered maximum: 72 opponent plus 72 weather base fits. The November 30 source-only diagnostic has weather forecasts for 168 of 920 games in 2024, 159 of 934 in 2025, and 174 of 902 in 2026; none of 11 upcoming games currently qualify. No eligible published player availability reports were found; eight fetched reports are pending. Current sportsbook quotes cover nine of ten games this week, with Indiana–UCLA blocked by an orientation conflict. These are source and registration counts, not new V124 model results.",
+      "title": "FBS V124 — source coverage and finite research"
+    },
+    {
+      "name": "FBS_V124_03_SOURCE_RESEARCH_STATUS.svg",
+      "sha256": "d8ac88ba93b87678738b1b14ba4ee6221d256e1d0e5d32ad06a11ec31ee729d3",
+      "bytes": 11936,
+      "width_pixels": 1170,
+      "height_pixels": 2532,
+      "alt_text": "FBS next-run research has 2,676 opponent features and 70 preserved prior fits, with exact compatibility rechecked on launch. Registered maximum: 72 opponent plus 72 weather base fits. The November 30 source-only diagnostic has weather forecasts for 168 of 920 games in 2024, 159 of 934 in 2025, and 174 of 902 in 2026; none of 11 upcoming games currently qualify. No eligible published player availability reports were found; eight fetched reports are pending. Current sportsbook quotes cover nine of ten games this week, with Indiana–UCLA blocked by an orientation conflict. These are source and registration counts, not new V124 model results.",
+      "title": "FBS V124 — source coverage and finite research"
+    }
+  ],
+  "evidence_sources": [
+    {
+      "evidence_file": "FBS_CURRENT_CHAMPION_METRICS_AND_COVERAGE_V124.json",
+      "sha256": "35e36e9db50d72c065b6a0dd808acf7ce2afd0d0f0df4051f0bdbeefc997f4e4",
+      "bytes": 134736
+    },
+    {
+      "evidence_file": "FBS_V124_LIVE_SOURCE_READINESS_ANALYSIS.json",
+      "sha256": "19c0afa46c4d4bab0e623aa055a80680807d3a7c385ad27eeea4f66ba1ce4ee0",
+      "bytes": 26203
+    },
+    {
+      "evidence_file": "FBS_V124_NATIVE_QUALIFICATION.json",
+      "sha256": "ec8468a1809f4e083aac41315bc4e4d403bf63c5556a57dc81f8a03c44edd5f7",
+      "bytes": 14102
+    },
+    {
+      "evidence_file": "LIVE_SOURCE_QUALIFICATION_V124.json",
+      "sha256": "6449a247ea6be239a8456528fa653763e8f0ee1d8b9bef491cf64780b8b47551",
+      "bytes": 296039
+    },
+    {
+      "evidence_file": "SCIENCE_AUDIT_V123.json",
+      "sha256": "52ae2e51a151686f982318e05719bb5792cdd3bbf87fe708cb6f77d07a13ac01",
+      "bytes": 46833
+    },
+    {
+      "evidence_file": "LIVE_EXECUTION.log",
+      "sha256": "faab2df484b65bc44cebf02b616a02ba45a597b4c9490c63744f4e1e8364644c",
+      "bytes": 50139
+    }
+  ],
+  "claims": {
+    "new_owner_model_fits_in_release_preparation": 0,
+    "native_tests_passed": 123,
+    "native_tests_skipped": 0,
+    "source_diagnostic_performed_model_fitting": false,
+    "2026_is_pristine_test": false,
+    "historical_native_kalshi_result_claimed": false,
+    "profit_or_future_accuracy_claimed": false,
+    "safety_limits": {
+      "total_seconds": 21600,
+      "compute_guard_usd": 200,
+      "max_workers": 42
+    },
+    "registered_base_fit_ceiling": {
+      "opponent": 72,
+      "weather": 72,
+      "total": 144
+    }
+  }
+}

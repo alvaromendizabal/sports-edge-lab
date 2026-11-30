@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1170px" height="2532px" viewBox="0 0 842.4 1823.04" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>FBS V124 — execution readiness</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>FBS V124 — execution readiness</dc:title>
+    <dc:date>2026-11-30</dc:date>
+    <dc:description>FBS Spread &amp; Totals V124 is ready for owner launch. Six-hour total limit and $200 compute guard. Four c7i sizes support up to 8, 16, 32, or 42 workers, subject to CPU affinity and memory. All 123 native tests passed with zero skips. No new owner model fits were run during release preparation.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Sports Edge Lab — exact-data rendering</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1823.04 
+L 842.4 1823.04 
+L 842.4 0 
+L 0 0 
+z
+" style="fill: #08151e"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 50.4 48.96 
+L 51.12 48.96 
+Q 55.44 48.96 55.44 53.28 
+L 55.44 79.92 
+Q 55.44 84.24 51.12 84.24 
+L 50.4 84.24 
+Q 46.08 84.24 46.08 79.92 
+L 46.08 53.28 
+Q 46.08 48.96 50.4 48.96 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #7fe0c4; stroke: #7fe0c4; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 61.92 253.44 
+L 780.48 253.44 
+Q 796.32 253.44 796.32 269.28 
+L 796.32 306.72 
+Q 796.32 322.56 780.48 322.56 
+L 61.92 322.56 
+Q 46.08 322.56 46.08 306.72 
+L 46.08 269.28 
+Q 46.08 253.44 61.92 253.44 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #7fe0c4; stroke: #7fe0c4; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 63.36 401.76 
+L 393.12 401.76 
+Q 410.4 401.76 410.4 419.04 
+L 410.4 596.16 
+Q 410.4 613.44 393.12 613.44 
+L 63.36 613.44 
+Q 46.08 613.44 46.08 596.16 
+L 46.08 419.04 
+Q 46.08 401.76 63.36 401.76 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #122632; stroke: #122632; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 449.28 401.76 
+L 779.04 401.76 
+Q 796.32 401.76 796.32 419.04 
+L 796.32 596.16 
+Q 796.32 613.44 779.04 613.44 
+L 449.28 613.44 
+Q 432 613.44 432 596.16 
+L 432 419.04 
+Q 432 401.76 449.28 401.76 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #122632; stroke: #122632; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 63.36 766.08 
+L 779.04 766.08 
+Q 796.32 766.08 796.32 783.36 
+L 796.32 1131.84 
+Q 796.32 1149.12 779.04 1149.12 
+L 63.36 1149.12 
+Q 46.08 1149.12 46.08 1131.84 
+L 46.08 783.36 
+Q 46.08 766.08 63.36 766.08 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #182f3d; stroke: #182f3d; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 63.36 1270.08 
+L 779.04 1270.08 
+Q 796.32 1270.08 796.32 1287.36 
+L 796.32 1463.04 
+Q 796.32 1480.32 779.04 1480.32 
+L 63.36 1480.32 
+Q 46.08 1480.32 46.08 1463.04 
+L 46.08 1287.36 
+Q 46.08 1270.08 63.36 1270.08 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #122632; stroke: #122632; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 63.36 1526.4 
+L 779.04 1526.4 
+Q 796.32 1526.4 796.32 1543.68 
+L 796.32 1661.04 
+Q 796.32 1678.32 779.04 1678.32 
+L 63.36 1678.32 
+Q 46.08 1678.32 46.08 1661.04 
+L 46.08 1543.68 
+Q 46.08 1526.4 63.36 1526.4 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #2a2c26; stroke: #75653c; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 72 900.72 
+L 770.4 900.72 
+" clip-path="url(#p85f2b3f454)" style="fill: none; stroke: #34505e; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 72 972 
+L 770.4 972 
+" clip-path="url(#p85f2b3f454)" style="fill: none; stroke: #34505e; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 72 1043.28 
+L 770.4 1043.28 
+" clip-path="url(#p85f2b3f454)" style="fill: none; stroke: #34505e; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 46.08 1724.4 
+L 796.32 1724.4 
+" clip-path="url(#p85f2b3f454)" style="fill: none; stroke: #34505e; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7fe0c4" x="70.56" y="70.239712" transform="rotate(-0 70.56 70.239712)">SPORTS EDGE LAB  /  FBS  /  V124</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 59.76px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="46.08" y="153.408263" transform="rotate(-0 46.08 153.408263)">Spread &amp; Totals</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 27.36px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="213.749325" transform="rotate(-0 46.08 213.749325)">Verified for your next owner launch</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 26.64px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #08151e" x="421.2" y="293.122238" transform="rotate(-0 421.2 293.122238)">EXECUTABLE READY</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 23.76px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="366.533887" transform="rotate(-0 46.08 366.533887)">Qualified Nov 30, 2026 · 1:15 PM PST</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 80.64px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="73.44" y="483.9138" transform="rotate(-0 73.44 483.9138)">6 h</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7fe0c4" x="73.44" y="555.145538" transform="rotate(-0 73.44 555.145538)">TOTAL LAUNCH LIMIT</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 80.64px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="459.36" y="483.9138" transform="rotate(-0 459.36 483.9138)">$200</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7fe0c4" x="459.36" y="555.145538" transform="rotate(-0 459.36 555.145538)">COMPUTE COST GUARD</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 23.76px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="659.573887" transform="rotate(-0 46.08 659.573887)">Includes startup, finalization and process shutdown.</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 35.28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="46.08" y="735.287288" transform="rotate(-0 46.08 735.287288)">All four instance sizes</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 21.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7fe0c4" x="72" y="804.812625" transform="rotate(-0 72 804.812625)">SageMaker instance</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 21.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #7fe0c4" x="561.6" y="804.812625" transform="rotate(-0 561.6 804.812625)">vCPU</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 21.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #7fe0c4" x="723.6" y="804.812625" transform="rotate(-0 723.6 804.812625)">Worker cap*</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 28.08px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="72" y="865.176412" transform="rotate(-0 72 865.176412)">ml.c7i.2xlarge</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 30.24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f4f3e8" x="561.6" y="866.817675" transform="rotate(-0 561.6 866.817675)">8</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 30.24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #7fe0c4" x="723.6" y="866.817675" transform="rotate(-0 723.6 866.817675)">8</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 28.08px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="72" y="936.456413" transform="rotate(-0 72 936.456413)">ml.c7i.4xlarge</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 30.24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f4f3e8" x="561.6" y="938.097675" transform="rotate(-0 561.6 938.097675)">16</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 30.24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #7fe0c4" x="723.6" y="938.097675" transform="rotate(-0 723.6 938.097675)">16</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 28.08px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="72" y="1007.736413" transform="rotate(-0 72 1007.736413)">ml.c7i.8xlarge</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 30.24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f4f3e8" x="561.6" y="1009.377675" transform="rotate(-0 561.6 1009.377675)">32</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 30.24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #7fe0c4" x="723.6" y="1009.377675" transform="rotate(-0 723.6 1009.377675)">32</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 28.08px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="72" y="1079.016413" transform="rotate(-0 72 1079.016413)">ml.c7i.12xlarge</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 30.24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f4f3e8" x="561.6" y="1080.657675" transform="rotate(-0 561.6 1080.657675)">48</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 30.24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #7fe0c4" x="723.6" y="1080.657675" transform="rotate(-0 723.6 1080.657675)">42</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="1194.159713" transform="rotate(-0 46.08 1194.159713)">*Actual workers follow CPU affinity and safe memory.</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="1227.999712" transform="rotate(-0 46.08 1227.999712)">42 remains the explicit hard ceiling.</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 76.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7fe0c4" x="73.44" y="1357.591275" transform="rotate(-0 73.44 1357.591275)">123</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 29.52px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="270" y="1330.670588" transform="rotate(-0 270 1330.670588)">native tests passed</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 23.04px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="270" y="1371.1068" transform="rotate(-0 270 1371.1068)">0 skipped · 9 qualification checks</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 23.76px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="73.44" y="1448.693887" transform="rotate(-0 73.44 1448.693887)">13 real-process deadline cases also passed.</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 68.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3cd83" x="73.44" y="1600.693313" transform="rotate(-0 73.44 1600.693313)">0</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 28.08px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="156.96" y="1576.536413" transform="rotate(-0 156.96 1576.536413)">owner fits in release preparation</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 23.76px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="156.96" y="1627.253888" transform="rotate(-0 156.96 1627.253888)">Next owner-run results are pending.</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="1762.75845" transform="rotate(-0 46.08 1762.75845)">Evidence · native qualification + verified release audit</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 18.72px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="1792.624275" transform="rotate(-0 46.08 1792.624275)">Nov 30, 2026 snapshot · executable installed · owner run pending</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p85f2b3f454">
+   <rect x="0" y="0" width="842.4" height="1823.04"/>
+  </clipPath>
+ </defs>
+</svg>
