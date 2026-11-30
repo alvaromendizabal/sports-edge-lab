@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1170px" height="2532px" viewBox="0 0 842.4 1823.04" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>FBS V124 — measured champion evidence</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>FBS V124 — measured champion evidence</dc:title>
+    <dc:date>2026-11-30</dc:date>
+    <dc:description>Preserved FBS native scorecards: spread side probability 338 correct of 601 settled, 56.24%, with nine pushes; totals 307 of 610, 50.33%. Separate point models have margin MAE 12.50 and total MAE 12.61 on 891 games. These are exposed 2026 selection results on an observed sportsbook cohort whose latest stored quote is November 5. Historical native Kalshi accuracy is not supported; 70% is a research target. V124 results are pending.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Sports Edge Lab — exact-data rendering</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1823.04 
+L 842.4 1823.04 
+L 842.4 0 
+L 0 0 
+z
+" style="fill: #08151e"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 50.4 48.96 
+L 51.12 48.96 
+Q 55.44 48.96 55.44 53.28 
+L 55.44 79.92 
+Q 55.44 84.24 51.12 84.24 
+L 50.4 84.24 
+Q 46.08 84.24 46.08 79.92 
+L 46.08 53.28 
+Q 46.08 48.96 50.4 48.96 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #7fe0c4; stroke: #7fe0c4; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 61.92 253.44 
+L 780.48 253.44 
+Q 796.32 253.44 796.32 269.28 
+L 796.32 306.72 
+Q 796.32 322.56 780.48 322.56 
+L 61.92 322.56 
+Q 46.08 322.56 46.08 306.72 
+L 46.08 269.28 
+Q 46.08 253.44 61.92 253.44 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #f3cd83; stroke: #f3cd83; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 63.36 401.76 
+L 779.04 401.76 
+Q 796.32 401.76 796.32 419.04 
+L 796.32 640.08 
+Q 796.32 657.36 779.04 657.36 
+L 63.36 657.36 
+Q 46.08 657.36 46.08 640.08 
+L 46.08 419.04 
+Q 46.08 401.76 63.36 401.76 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #122632; stroke: #122632; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 63.36 684.72 
+L 779.04 684.72 
+Q 796.32 684.72 796.32 702 
+L 796.32 923.04 
+Q 796.32 940.32 779.04 940.32 
+L 63.36 940.32 
+Q 46.08 940.32 46.08 923.04 
+L 46.08 702 
+Q 46.08 684.72 63.36 684.72 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #122632; stroke: #122632; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 63.36 967.68 
+L 779.04 967.68 
+Q 796.32 967.68 796.32 984.96 
+L 796.32 1153.44 
+Q 796.32 1170.72 779.04 1170.72 
+L 63.36 1170.72 
+Q 46.08 1170.72 46.08 1153.44 
+L 46.08 984.96 
+Q 46.08 967.68 63.36 967.68 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #182f3d; stroke: #182f3d; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 63.36 1304.64 
+L 779.04 1304.64 
+Q 796.32 1304.64 796.32 1321.92 
+L 796.32 1630.08 
+Q 796.32 1647.36 779.04 1647.36 
+L 63.36 1647.36 
+Q 46.08 1647.36 46.08 1630.08 
+L 46.08 1321.92 
+Q 46.08 1304.64 63.36 1304.64 
+z
+" clip-path="url(#p85f2b3f454)" style="fill: #2a2c26; stroke: #75653c; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 46.08 1724.4 
+L 796.32 1724.4 
+" clip-path="url(#p85f2b3f454)" style="fill: none; stroke: #34505e; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7fe0c4" x="70.56" y="70.239712" transform="rotate(-0 70.56 70.239712)">SPORTS EDGE LAB  /  FBS  /  V124</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 59.76px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="46.08" y="153.408263" transform="rotate(-0 46.08 153.408263)">Spread &amp; Totals</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 27.36px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="213.749325" transform="rotate(-0 46.08 213.749325)">Measured champions · prior native evidence</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 26.64px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #08151e" x="421.2" y="293.122238" transform="rotate(-0 421.2 293.122238)">2026 EXPOSED SELECTION</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 23.76px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="366.533887" transform="rotate(-0 46.08 366.533887)">Scored Nov 30, 2026 · 12:04 PM PST</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7fe0c4" x="73.44" y="441.039712" transform="rotate(-0 73.44 441.039712)">SPREAD SIDE PROBABILITY</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 79.92px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="70.56" y="523.686713" transform="rotate(-0 70.56 523.686713)">56.24%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 29.52px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="73.44" y="594.110587" transform="rotate(-0 73.44 594.110587)">338 correct / 601 settled</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="73.44" y="634.719713" transform="rotate(-0 73.44 634.719713)">9 pushes in 610 observed sportsbook games</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7fe0c4" x="73.44" y="723.999712" transform="rotate(-0 73.44 723.999712)">TOTALS SIDE PROBABILITY</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 79.92px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="70.56" y="806.646713" transform="rotate(-0 70.56 806.646713)">50.33%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 29.52px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="73.44" y="877.070587" transform="rotate(-0 73.44 877.070587)">307 correct / 610 settled</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="73.44" y="917.679712" transform="rotate(-0 73.44 917.679712)">0 pushes · same 610-game sportsbook cohort</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7fe0c4" x="73.44" y="1005.145537" transform="rotate(-0 73.44 1005.145537)">POINT ESTIMATE MODELS · 891 COMPLETED GAMES</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 57.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="73.44" y="1074.807" transform="rotate(-0 73.44 1074.807)">12.50</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="73.44" y="1136.559712" transform="rotate(-0 73.44 1136.559712)">Margin MAE · points</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 57.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="453.6" y="1074.807" transform="rotate(-0 453.6 1074.807)">12.61</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="453.6" y="1136.559712" transform="rotate(-0 453.6 1136.559712)">Total MAE · points</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 23.76px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="1220.453887" transform="rotate(-0 46.08 1220.453887)">Point estimates and side probabilities use</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 23.76px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="1256.453887" transform="rotate(-0 46.08 1256.453887)">different objective-specific champions.</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 22.32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3cd83" x="73.44" y="1346.079712" transform="rotate(-0 73.44 1346.079712)">HOW TO READ THESE RESULTS</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 25.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="73.44" y="1397.228062" transform="rotate(-0 73.44 1397.228062)">2026 helped select these models.</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 25.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="73.44" y="1444.748062" transform="rotate(-0 73.44 1444.748062)">Observed sportsbook quotes end Nov 5.</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 25.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="73.44" y="1492.268062" transform="rotate(-0 73.44 1492.268062)">Accuracy covers 610 games, not all 891.</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 25.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="73.44" y="1539.788062" transform="rotate(-0 73.44 1539.788062)">No historical native Kalshi result.</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 25.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f3e8" x="73.44" y="1587.308062" transform="rotate(-0 73.44 1587.308062)">70% remains a research target.</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 23.04px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="1687.9068" transform="rotate(-0 46.08 1687.9068)">V124 forecasts and new research results are pending.</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="1762.75845" transform="rotate(-0 46.08 1762.75845)">Evidence · preserved native scorecards + objective registry</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 18.72px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b4c7ce" x="46.08" y="1792.624275" transform="rotate(-0 46.08 1792.624275)">Nov 30, 2026 snapshot · historical sportsbook grading · no return claim</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p85f2b3f454">
+   <rect x="0" y="0" width="842.4" height="1823.04"/>
+  </clipPath>
+ </defs>
+</svg>

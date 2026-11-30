@@ -448,6 +448,29 @@ class ExactStaticExportTests(unittest.TestCase):
             self._export()
         self.assertFalse(self.output.exists())
 
+    def test_reviewed_release_graphics_alt_text_is_preserved_exactly(self):
+        name = "docs/fbs/spread-totals/graphics/FBS_V124_GRAPHICS_ALT_TEXT.txt"
+        raw = (ROOT / name).read_bytes()
+        (self.repo / name).write_bytes(raw)
+        self.commit = self._commit()
+        self._export()
+        self.assertEqual((self.output / name.removeprefix("docs/fbs/")).read_bytes(), raw)
+
+    def test_reviewed_release_graphics_alt_text_rejects_changed_bytes(self):
+        name = "docs/fbs/spread-totals/graphics/FBS_V124_GRAPHICS_ALT_TEXT.txt"
+        (self.repo / name).write_bytes((ROOT / name).read_bytes() + b"Unreviewed change\n")
+        self.commit = self._commit()
+        with self.assertRaisesRegex(ValueError, "reviewed public text bytes changed"):
+            self._export()
+        self.assertFalse(self.output.exists())
+
+    def test_unregistered_text_asset_still_blocks_export(self):
+        (self.canonical / "graphics/unreviewed.txt").write_text("Unreviewed fixture\n")
+        self.commit = self._commit()
+        with self.assertRaisesRegex(ValueError, "unreviewed public file type"):
+            self._export()
+        self.assertFalse(self.output.exists())
+
     def test_canonical_graphic_pin_still_rejects_changed_committed_bytes(self):
         graphic = self.canonical / "graphics/invented_phone.png"
         graphic.write_bytes(graphic.read_bytes() + b"changed fixture bytes")
@@ -539,6 +562,80 @@ class V123ReleaseStatusTests(unittest.TestCase):
             with Image.open(self.PUBLIC / record["file"]) as img:
                 self.assertEqual(img.size, (1170, 2532))
             self.assertIn(record["file"], notice)
+
+
+class V124ReleaseStatusTests(unittest.TestCase):
+    """Current source readiness must not create a forecast or rewrite history."""
+    PUBLIC = ROOT / "docs/fbs/spread-totals"
+
+    def status(self):
+        return json.loads((self.PUBLIC / "release-preparation-v124.json").read_text())
+
+    def test_preparation_is_separate_from_retained_science_and_configurable_limits(self):
+        d = self.status()
+        self.assertFalse(d["owner_research_launched_by_preparation"])
+        self.assertFalse(d["owner_research_result_verified"])
+        for name in ("new_model_fits_from_preparation", "new_calibration_fits_from_preparation", "new_forecasts_from_preparation"):
+            self.assertEqual(d[name], 0)
+        previous = d["previous_owner_attempt"]
+        self.assertEqual((previous["new_base_model_fits"], previous["new_calibration_fits"]), (70, 140))
+        self.assertTrue(previous["native_completed_checkpoints_preserved"])
+        limits = d["execution_limits"]
+        self.assertEqual(limits["issued_owner_command_total_minutes"], 360)
+        self.assertEqual(limits["default_total_minutes"], 360)
+        self.assertEqual(limits["maximum_configurable_total_minutes"], 1380)
+        self.assertFalse(limits["zero_wall_limit_allowed"])
+        self.assertEqual(limits["max_estimated_compute_cost_usd"], 200)
+        self.assertEqual(len(limits["supported_instance_types"]), 4)
+        self.assertIn(limits["native_verified_instance_type"], limits["supported_instance_types"])
+        q = d["native_engineering_qualification"]
+        self.assertEqual(q["checks_passed"], len(q["checks"]))
+        self.assertTrue(all(c["status"] == "PASS" for c in q["checks"]))
+        self.assertEqual((q["tests_passed"], q["tests_skipped"], q["guardian_process_cases"]), (123, 0, 13))
+        self.assertFalse(q["scientific_cpu_acceptance_claimed"])
+
+    def test_current_week_preserves_missing_games_without_forecasts_or_quotes(self):
+        d = self.status()["current_week_source_readiness"]
+        self.assertFalse(d["new_forecast_board"])
+        games = d["games"]
+        self.assertEqual(len(games), d["full_game_denominator"])
+        self.assertEqual(len({g["game_id"] for g in games}), 10)
+        self.assertEqual(sum(g["market_input_status"] == "AUTHENTIC_EARLY_SNAPSHOT_PAIR_AVAILABLE" for g in games), 9)
+        self.assertEqual(sum(g["availability_status"] == "REPORT_PENDING" for g in games), 4)
+        self.assertEqual(sum(g["availability_status"] == "MISSING_REPORT" for g in games), 6)
+        self.assertTrue(all(g["forecast_status"] == "AWAITING_VERIFIED_V124_OWNER_RETURN" for g in games))
+        self.assertTrue(all(g["weather_status"] == "NO_QUALIFIED_CURRENT_FORECAST" for g in games))
+        permitted = {"game_id", "away_team", "home_team", "kickoff_utc", "market_input_status", "availability_status", "weather_status", "forecast_status"}
+        self.assertTrue(all(set(g) == permitted for g in games))
+        page = (self.PUBLIC / "index.html").read_text()
+        rendered_ids = re.findall(r'<tr data-source-game-id="([^"]+)"', page)
+        self.assertEqual(set(rendered_ids), {g["game_id"] for g in games})
+        self.assertEqual(len(rendered_ids), 10)
+        self.assertLess(page.index('id="current-week-source-readiness"'), page.index('id="board-snapshot"'))
+        conflicted = next(g for g in games if g["game_id"] == "401869534")
+        self.assertEqual(conflicted["market_input_status"], "ORDERED_TEAM_ORIENTATION_CONFLICT")
+
+    def test_unchanged_historical_bytes_and_sanitized_new_status(self):
+        d = self.status()
+        self.assertEqual(hashlib.sha256((self.PUBLIC / "board.json").read_bytes()).hexdigest(),
+                         d["published_scientific_snapshot"]["board_json_sha256"])
+        template = (MODULE / "board.html.in").read_text()
+        start = template.index("<!-- FBS_V123_RELEASE_NOTICE_START -->")
+        stop = template.index("<!-- FBS_V123_RELEASE_NOTICE_END -->") + len("<!-- FBS_V123_RELEASE_NOTICE_END -->")
+        self.assertEqual(hashlib.sha256(template[start:stop].encode()).hexdigest(),
+                         "a8af5e4db78c453422505445d8f83418bce1ffb84d43c8ce18f758d708f2ba1f")
+        self.assertLess(template.index('data-v124-history="v123"'), start)
+        self.assertLess(template.index('id="v124-preparation"'), start)
+        new_notice = template.split("<!-- FBS_V124_RELEASE_NOTICE_START -->", 1)[1].split("<!-- FBS_V124_RELEASE_NOTICE_END -->", 1)[0]
+        public_text = json.dumps(d) + new_notice
+        self.assertNotRegex(public_text, r"s3://|arn:aws:|/home/|/workspace/|AKIA[A-Z0-9]{16}|(?i:secret_access_key|access_token|api[_-]?key|authorization:)")
+        self.assertNotIn("fit_identity", public_text)
+        self.assertNotIn("model_state_sha256", public_text)
+        self.assertFalse(d["science_protocol"]["is_pristine_test"])
+        self.assertIsNone(d["previous_selected_models"]["historical_native_kalshi_accuracy"])
+        self.assertIsNone(d["previous_selected_models"]["fee_adjusted_returns"])
+        self.assertEqual(d["previous_selected_models"]["sportsbook_cohort_games"], 610)
+        self.assertEqual(d["previous_selected_models"]["point_forecast_games"], 891)
 
 
 if __name__ == "__main__":

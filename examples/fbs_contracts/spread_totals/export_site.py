@@ -20,6 +20,10 @@ ROOT = Path(__file__).resolve().parents[3]
 HERE = Path(__file__).resolve().parent
 REPO = "https://github.com/alvaromendizabal/sports-edge-lab"
 ALLOWED = {".html", ".css", ".js", ".json", ".csv", ".md", ".gz", ".svg", ".png", ".jpg", ".webp"}
+REVIEWED_TEXT_ASSETS = {
+    "docs/fbs/spread-totals/graphics/FBS_V124_GRAPHICS_ALT_TEXT.txt":
+        "9510f5a85de0cfa2d48af3d88f698e684eb47f423fb40f01ce9abe317210d5dd",
+}
 BOARD = "docs/fbs/spread-totals/"
 HOME_TARGET = "spread-totals/"
 
@@ -83,7 +87,11 @@ def export(commit, output):
                     "phone graphic dimensions changed")
     names = subprocess.check_output(["git", "ls-tree", "-r", "--name-only", commit, "docs/fbs"], cwd=ROOT, text=True).splitlines()
     require(names and all(n.startswith("docs/fbs/") for n in names), "FBS public tree missing")
-    require(all(Path(n).suffix in ALLOWED or Path(n).name == ".nojekyll" for n in names), "unreviewed public file type")
+    require(all(Path(n).suffix in ALLOWED or Path(n).name == ".nojekyll" or n in REVIEWED_TEXT_ASSETS
+                for n in names), "unreviewed public file type")
+    for name in set(names).intersection(REVIEWED_TEXT_ASSETS):
+        require(hashlib.sha256(committed(commit, name)).hexdigest() == REVIEWED_TEXT_ASSETS[name],
+                "reviewed public text bytes changed: " + name)
     sources = set(names)
 
     def link(target, source):

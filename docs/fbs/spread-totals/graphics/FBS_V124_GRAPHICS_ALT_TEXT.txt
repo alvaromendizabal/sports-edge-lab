@@ -1,0 +1,8 @@
+FBS_V124_01_EXECUTION_READINESS
+FBS Spread & Totals V124 is ready for owner launch. Six-hour total limit and $200 compute guard. Four c7i sizes support up to 8, 16, 32, or 42 workers, subject to CPU affinity and memory. All 123 native tests passed with zero skips. No new owner model fits were run during release preparation.
+
+FBS_V124_02_MEASURED_CHAMPIONS
+Preserved FBS native scorecards: spread side probability 338 correct of 601 settled, 56.24%, with nine pushes; totals 307 of 610, 50.33%. Separate point models have margin MAE 12.50 and total MAE 12.61 on 891 games. These are exposed 2026 selection results on an observed sportsbook cohort whose latest stored quote is November 5. Historical native Kalshi accuracy is not supported; 70% is a research target. V124 results are pending.
+
+FBS_V124_03_SOURCE_RESEARCH_STATUS
+FBS next-run research has 2,676 opponent features and 70 preserved prior fits, with exact compatibility rechecked on launch. Registered maximum: 72 opponent plus 72 weather base fits. The November 30 source-only diagnostic has weather forecasts for 168 of 920 games in 2024, 159 of 934 in 2025, and 174 of 902 in 2026; none of 11 upcoming games currently qualify. No eligible published player availability reports were found; eight fetched reports are pending. Current sportsbook quotes cover nine of ten games this week, with Indiana–UCLA blocked by an orientation conflict. These are source and registration counts, not new V124 model results.
