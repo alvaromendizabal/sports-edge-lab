@@ -1,0 +1,412 @@
+[
+  {
+    "id": "2026_12_NE_LAC",
+    "away": "NE",
+    "home": "LAC",
+    "kickoff_utc": "2026-11-29T21:05:00+00:00",
+    "issue": "2026-11-29T20:29:51.061477+00:00",
+    "winner": "NE",
+    "win_probability": 0.618137,
+    "tie_probability": 0.020557,
+    "margin": 5.0,
+    "total": 43.8,
+    "picks": {
+      "wins": {
+        "margin": {
+          "side": "NE",
+          "line": -3.0,
+          "probability": 0.693423,
+          "p_push": 0.03947,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "ESTIMATE_UNSTABLE"
+        },
+        "total": {
+          "side": "Over",
+          "line": 36.5,
+          "probability": 0.540847,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      },
+      "probability": {
+        "margin": {
+          "side": "LAC",
+          "line": 3.0,
+          "probability": 0.675408,
+          "p_push": 0.019209,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        },
+        "total": {
+          "side": "Over",
+          "line": 36.5,
+          "probability": 0.614572,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      },
+      "points": {
+        "margin": {
+          "side": "NE",
+          "line": -3.0,
+          "probability": 0.604599,
+          "p_push": 0.031085,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        },
+        "total": {
+          "side": "Over",
+          "line": 36.5,
+          "probability": 0.629734,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      }
+    },
+    "provenance_note": "Saved Sunday pregame issue. Winner and point centers use the separately declared point-accuracy layer. Most-wins spread confidence remains under review; the selected side is preserved.",
+    "availability_clock": "2026-11-29T20:26:19.011660+00:00"
+  },
+  {
+    "id": "2026_12_SEA_SF",
+    "away": "SEA",
+    "home": "SF",
+    "kickoff_utc": "2026-11-29T21:25:00+00:00",
+    "issue": "2026-11-29T20:29:51.061477+00:00",
+    "winner": "SF",
+    "win_probability": 0.56386,
+    "tie_probability": 0.014292,
+    "margin": -3.4,
+    "total": 49.05,
+    "picks": {
+      "wins": {
+        "margin": {
+          "side": "SF",
+          "line": 1.5,
+          "probability": 0.684977,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "ESTIMATE_UNSTABLE"
+        },
+        "total": {
+          "side": "Over",
+          "line": 40.5,
+          "probability": 0.673413,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "ESTIMATE_UNSTABLE"
+        }
+      },
+      "probability": {
+        "margin": {
+          "side": "SEA",
+          "line": -1.5,
+          "probability": 0.533243,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        },
+        "total": {
+          "side": "Over",
+          "line": 40.5,
+          "probability": 0.594573,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      },
+      "points": {
+        "margin": {
+          "side": "SF",
+          "line": 1.5,
+          "probability": 0.586066,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        },
+        "total": {
+          "side": "Over",
+          "line": 40.5,
+          "probability": 0.652739,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      }
+    },
+    "provenance_note": "Saved Sunday pregame issue. Winner and point centers use the separately declared point-accuracy layer. Most-wins spread confidence remains under review; the selected side is preserved.",
+    "availability_clock": "2026-11-29T20:26:19.011660+00:00"
+  },
+  {
+    "id": "2026_12_WAS_ARI",
+    "away": "WAS",
+    "home": "ARI",
+    "kickoff_utc": "2026-11-29T21:25:00+00:00",
+    "issue": "2026-11-29T20:29:51.061477+00:00",
+    "winner": "WAS",
+    "win_probability": 0.673015,
+    "tie_probability": 0.020468,
+    "margin": 7.39,
+    "total": 46.96,
+    "picks": {
+      "wins": {
+        "margin": {
+          "side": "WAS",
+          "line": -6.0,
+          "probability": 0.680275,
+          "p_push": 0.025734,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "ESTIMATE_UNSTABLE"
+        },
+        "total": {
+          "side": "Over",
+          "line": 42.5,
+          "probability": 0.533338,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      },
+      "probability": {
+        "margin": {
+          "side": "ARI",
+          "line": 6.0,
+          "probability": 0.577549,
+          "p_push": 0.039019,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        },
+        "total": {
+          "side": "Over",
+          "line": 42.5,
+          "probability": 0.607875,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      },
+      "points": {
+        "margin": {
+          "side": "WAS",
+          "line": -6.0,
+          "probability": 0.560691,
+          "p_push": 0.033011,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        },
+        "total": {
+          "side": "Over",
+          "line": 42.5,
+          "probability": 0.562452,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      }
+    },
+    "provenance_note": "Saved Sunday pregame issue. Winner and point centers use the separately declared point-accuracy layer. Most-wins spread confidence remains under review; the selected side is preserved.",
+    "availability_clock": "2026-11-29T20:26:19.011660+00:00"
+  },
+  {
+    "id": "2026_12_LV_CLE",
+    "away": "LV",
+    "home": "CLE",
+    "kickoff_utc": "2026-11-30T01:20:00+00:00",
+    "issue": "2026-11-29T20:29:51.061477+00:00",
+    "winner": "CLE",
+    "win_probability": 0.605109,
+    "tie_probability": 0.013219,
+    "margin": -5.18,
+    "total": 44.97,
+    "picks": {
+      "wins": {
+        "margin": {
+          "side": "CLE",
+          "line": -6.0,
+          "probability": 0.676025,
+          "p_push": 0.027516,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "ESTIMATE_UNSTABLE"
+        },
+        "total": {
+          "side": "Over",
+          "line": 37.5,
+          "probability": 0.553336,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      },
+      "probability": {
+        "margin": {
+          "side": "CLE",
+          "line": -6.0,
+          "probability": 0.609263,
+          "p_push": 0.026375,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        },
+        "total": {
+          "side": "Over",
+          "line": 37.5,
+          "probability": 0.554789,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      },
+      "points": {
+        "margin": {
+          "side": "CLE",
+          "line": -6.0,
+          "probability": 0.505799,
+          "p_push": 0.005173,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        },
+        "total": {
+          "side": "Over",
+          "line": 37.5,
+          "probability": 0.638587,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      }
+    },
+    "provenance_note": "Saved Sunday pregame issue. Winner and point centers use the separately declared point-accuracy layer. Most-wins spread confidence remains under review; the selected side is preserved.",
+    "availability_clock": "2026-11-29T20:26:19.011660+00:00"
+  },
+  {
+    "id": "2026_12_CAR_TB",
+    "away": "CAR",
+    "home": "TB",
+    "kickoff_utc": "2026-12-01T01:15:00+00:00",
+    "issue": "2026-11-29T20:29:51.061477+00:00",
+    "winner": "TB",
+    "win_probability": 0.557466,
+    "tie_probability": 0.012903,
+    "margin": -2.29,
+    "total": 49.78,
+    "picks": {
+      "wins": {
+        "margin": {
+          "side": "CAR",
+          "line": 3.0,
+          "probability": 0.71384,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "ESTIMATE_UNSTABLE"
+        },
+        "total": {
+          "side": "Over",
+          "line": 43.5,
+          "probability": 0.521417,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      },
+      "probability": {
+        "margin": {
+          "side": "CAR",
+          "line": 3.0,
+          "probability": 0.689116,
+          "p_push": 0.039337,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        },
+        "total": {
+          "side": "Under",
+          "line": 43.5,
+          "probability": 0.54978,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      },
+      "points": {
+        "margin": {
+          "side": "CAR",
+          "line": 3.0,
+          "probability": 0.502843,
+          "p_push": 0.041941,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        },
+        "total": {
+          "side": "Over",
+          "line": 43.5,
+          "probability": 0.584524,
+          "p_push": 0.0,
+          "issued_utc": "2026-11-29T20:29:51.061477+00:00",
+          "quote_utc": "2026-11-29T20:28:33.334276+00:00",
+          "result": "Saved pregame",
+          "probability_display_status": "AS_ISSUED"
+        }
+      }
+    },
+    "provenance_note": "Saved Sunday pregame issue. Winner and point centers use the separately declared point-accuracy layer. Most-wins spread confidence remains under review; the selected side is preserved.",
+    "availability_clock": "2026-11-29T20:26:19.011660+00:00"
+  }
+]

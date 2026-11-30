@@ -1,0 +1,23 @@
+{
+  "schema": "nfl.public.recovery-status/2",
+  "release": "N220",
+  "qualification_status": "NATIVE_PASS",
+  "main_research_launched": false,
+  "new_model_fits": 0,
+  "new_model_fits_scope": "This results-only publication; native qualification is distinct from owner research.",
+  "latest_owner_execution": {
+    "release": "N219",
+    "status": "PARTIAL_RESUMABLE",
+    "failed_stage": 3,
+    "new_model_fits": 0,
+    "new_selected_models": 0,
+    "ended_utc": "2026-11-30T04:17:54.969832+00:00",
+    "reason": "Preserved baseline census integrity conflict stopped replay before new fitting."
+  },
+  "instance_admission": "Measured CPU affinity/quota and available memory; no 12xlarge-only restriction",
+  "scientific_acceptance": "V13_INCOMPLETE",
+  "publication_is_not_execution": true,
+  "main_research_results": "NOT_LAUNCHED_AT_PUBLICATION",
+  "forecast_values_changed": 0,
+  "season_champions_rescored_on_178": false
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "nfl.public.source-review/2",
+  "source_only": true,
+  "website_deployment_claimed": false,
+  "based_on_github_main": "66a6bdcd7c621218c5d02efa08606c7bcccba060",
+  "original_issue_source": "week-12-field-notes/n219/week-12-picks.json",
+  "new_scientific_fits": 0,
+  "forecast_values_changed": 0,
+  "later_pregame_reference_line_rows": 4,
+  "current_snapshot_not_live_feed": true,
+  "completed_population": 178,
+  "previous_completed_population": 177,
+  "new_final_game": "2026_12_LV_CLE",
+  "files": {
+    "week-12-field-notes/n220/all-book-options.json": {
+      "bytes": 76781,
+      "sha256": "e2e603a29e2bf024ede36eae5e587f147ba7d4e5055a36c047fb10ba9a0cbf89"
+    },
+    "week-12-field-notes/n220/circa-result-refresh.json": {
+      "bytes": 9283,
+      "sha256": "13ad433a0357b7de67219f57f74073aa3045bae48d5917fb074b51ab73e73cf3"
+    },
+    "week-12-field-notes/n220/index.html": {
+      "bytes": 166620,
+      "sha256": "eb0468057b3a295c748a392902852a2868b3a26fb1d9a1ad28fde81cc4fdaaa4"
+    },
+    "week-12-field-notes/n220/monday-current-context.json": {
+      "bytes": 1633,
+      "sha256": "9ab72c098463cf22b95e35a2f67f3b2f9cafbf16081ab2e6b83b1ddc60405b82"
+    },
+    "week-12-field-notes/n220/result-refresh.json": {
+      "bytes": 4286,
+      "sha256": "162a4d5dbeeada22029ade08e87f5d4e78668a990ccf52b1706f8cf554d833e6"
+    },
+    "week-12-field-notes/n220/sunday-midday-issues.json": {
+      "bytes": 13891,
+      "sha256": "c989b2b4c451e0bbd73f008c66f0c854de725dbe7efd76e07f85aad97e7192e3"
+    },
+    "week-12-field-notes/n220/weather-context.js": {
+      "bytes": 8611,
+      "sha256": "84f101fa4f044718212b48641bf81d40d43e2481f997848fa486fac2b90aebe5"
+    },
+    "week-12-field-notes/n220/weather.json": {
+      "bytes": 38603,
+      "sha256": "2ecab6d723f913c04a4937256625a86aff0cb8b22bd90bbd2593090a3bfa86fa"
+    },
+    "week-12-field-notes/n220/week-12-picks-1.png": {
+      "bytes": 220519,
+      "sha256": "e69e5543a8089dcf075b63cb7e0713584a5874e188b2951918185c0233388095"
+    },
+    "week-12-field-notes/n220/week-12-picks-2.png": {
+      "bytes": 228164,
+      "sha256": "809e56b217a89573a99413d47795619e33df5579c698fd38546c7bc45debec49"
+    },
+    "week-12-field-notes/n220/week-12-picks-3.png": {
+      "bytes": 232387,
+      "sha256": "a37d9d378455ddc474a0c5d13cef0cb168fceef3bb960c00e17988fbe776d056"
+    },
+    "week-12-field-notes/n220/week-12-picks-4.png": {
+      "bytes": 231930,
+      "sha256": "87dba9d5c73cd564e1cae541b48503c2019bf4d7e0d6a3015450224ed2723057"
+    },
+    "week-12-field-notes/n220/week-12-picks.json": {
+      "bytes": 281155,
+      "sha256": "aae27e49e085742faec85be54d8d7be36c74bd4f882d19408148d6ac6e1ff0f3"
+    }
+  }
+}
