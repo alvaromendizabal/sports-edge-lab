@@ -20,6 +20,22 @@ N209 completed all 304 registered fit units, with 1,216 new estimators, 2,736 ca
 
 ---
 
+<!-- NCAA_R57_CURRENT_STATUS_START -->
+## NCAA Spread & Totals · November 30, 2026
+
+[Current NCAA repository board](docs/ncaa/spread_totals.html) · [Public status and coverage](docs/ncaa/spread_totals_latest.json) · [Phone graphic](docs/ncaa/spread_totals_phone.png) · [Men](tracks/ncaam/README.md) · [Women](tracks/ncaaw/README.md)
+
+**R56 failed during source refresh; completed historical work remains preserved.** The verified November 30 return records zero new committed target fits, scalar calibrations or residual fits; 108 earlier historical fits were adopted in a reused stage. Four of 21 stages were reused and zero new stages completed. A temporary resource admission deferral surfaced as a verification error. All 1,263 return payloads passed integrity verification.
+
+**November 30–December 6 Pacific: 706 dated captured rows, including 361 men’s and 345 women’s games.** The retained source cutoff remains November 24 at 8:21 p.m. Pacific. Current game status, injury availability, full-week completeness and postseason coverage remain unverified. All 3,910 previously published schedule rows remain available, with **zero verified current model forecasts**. Missing model inputs remain explicit.
+
+**R57 preparation:** R57 passed 583 native engineering cases and its exact prepare-only launch check. The owner launches the main research run. The exact package passed **583 engineering cases**. Preparation and engineering checks do not establish new champion performance or complete V13 acceptance. The 33 causal opponent features are implemented for a registered paired validation comparison; no predictive gain is claimed. Availability refresh retains the true acquisition clock, and missing reports remain unknown. Current availability is not a direct input of the main core or graph models; a separate injury challenger study remains to be qualified.
+
+Repository source and the [hosted NCAA board](https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site) have separate publication status. The [publication record](docs/ncaa/publication.json) describes artifact preparation and explicitly historical receipts; the live page identifies its actual serving context, while finalized deployment receipts are recorded separately. Earlier dated NCAA evidence follows unchanged.
+<!-- NCAA_R57_CURRENT_STATUS_END -->
+
+---
+
 ## NCAA Spread & Totals · November 27, 2026
 
 [Current NCAA repository board](docs/ncaa/spread_totals.html) · [Verified R52 failure and scope](docs/ncaa/STATUS_REVIEW_2026-11-27.md) · [Men](tracks/ncaam/README.md) · [Women](tracks/ncaaw/README.md)

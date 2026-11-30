@@ -5,6 +5,7 @@ from zoneinfo import ZoneInfo
 import base64
 import gzip
 import hashlib
+import html as html_escape
 import importlib.util
 import json
 import re
@@ -54,30 +55,31 @@ class PublicSpreadTotalsReview(unittest.TestCase):
     def test_current_failure_replaces_only_execution_status(self):
         r = self.data['owner_return']
         self.assertEqual(r['status'], 'FAILED_PARTIAL_WORK_PRESERVED')
-        self.assertEqual(r['release'], 'B063R55')
-        self.assertEqual(r['sha256'], 'c3253b2b21171501c96ac828d7bbec9c1b63040c368f83de2571b2ec91444952')
+        self.assertEqual(r['release'], 'B063R56')
+        self.assertEqual(r['sha256'], '54eda9f036be9b8fe415b1d8540b2061883c8880e62172e147727117620fcfa7')
         self.assertEqual(r['new_owner_fits'], 0)
-        self.assertEqual(r['previously_completed_stages_reused'], 3)
-        self.assertEqual(r['new_science_stages_completed'], 1)
+        self.assertEqual(r['previously_completed_stages_reused'], 4)
+        self.assertEqual(r['new_science_stages_completed'], 0)
         self.assertEqual(r['science_stages_completed'], 4)
         self.assertEqual(r['science_stages_registered'], 21)
-        self.assertEqual(r['failure']['message'], 'MISSING_LOCAL_PINNED_R34_SURVIVOR_MANIFEST_IN_SOURCE_RECOVERY')
-        self.assertEqual(r['independent_payloads_verified'], 394)
-        self.assertEqual(self.data['previous_verified_return']['sha256'], 'a0679de2401c288dc2f08556cd82f6900b368ce3f357667055bda0f0726db766')
-        self.assertEqual(r['started_at'], '2026-11-30T01:37:28.241466+00:00')
-        self.assertEqual(r['completed_at'], '2026-11-30T01:46:09.356476+00:00')
-        self.assertEqual(r['observer_terminal_at'], '2026-11-30T01:46:12.350340+00:00')
-        self.assertEqual(r['owner_exit_code'], 2)
-        self.assertLess(r['elapsed_seconds'], 9 * 60)
-        self.assertEqual(r['run_id'], '20261130T013723Z_e9beb2cd')
+        self.assertEqual(r['failure']['message'], 'B032_OBSERVATION_JOURNAL_VERIFICATION:AdmissionDeferred')
+        self.assertEqual(r['independent_payloads_verified'], 1263)
+        self.assertEqual(self.data['previous_verified_return']['sha256'], 'c3253b2b21171501c96ac828d7bbec9c1b63040c368f83de2571b2ec91444952')
+        self.assertEqual(r['started_at'], '2026-11-30T19:30:52.301048+00:00')
+        self.assertEqual(r['completed_at'], '2026-11-30T19:50:59.980163+00:00')
+        self.assertNotIn('observer_terminal_at', r)
+        self.assertGreater(r['elapsed_seconds'], 20 * 60)
+        self.assertLess(r['elapsed_seconds'], 21 * 60)
+        self.assertEqual(r['run_id'], '20261130T193045Z_a67cbbfb')
         self.assertIsNone(r['historical_distinct_fit_count'])
         self.assertEqual(r['historical_stage03_fits_adopted'], 108)
         self.assertTrue(all(value == 0 for value in r['other_fit_types'].values()))
         self.assertEqual(r['other_fit_types_scope'], 'VERIFIED_COMMITTED_WORK_ONLY')
         self.assertTrue(r['typed_fit_ledger']['committed_count_tracking_complete'])
-        self.assertTrue(r['typed_fit_ledger']['classification_complete'])
-        self.assertEqual(r['typed_fit_ledger']['pending_publication_classifications'], 0)
-        self.assertEqual(r['typed_fit_ledger']['verified_reused_target_fits'], 0)
+        self.assertEqual(r['typed_fit_ledger']['new_target_estimator_fits'], 0)
+        self.assertEqual(r['typed_fit_ledger']['new_scalar_calibration_fits'], 0)
+        self.assertEqual(r['typed_fit_ledger']['new_empirical_residual_fits'], 0)
+        self.assertEqual(r['current_physical_fit_reuses'], 0)
         self.assertEqual(r['typed_fit_ledger']['uncommitted_estimation'], 'UNKNOWN_NOT_ASSERTED_ZERO')
         self.assertIn('unknown', r['fit_count_public_note'])
         self.assertEqual(r['new_owner_fit_display_label'], 'verified new fit commits')
@@ -85,37 +87,71 @@ class PublicSpreadTotalsReview(unittest.TestCase):
         self.assertEqual(r['qualified_input_readiness']['status'], 'BLOCKED_NO_PINNED_QUALIFICATION_INPUTS')
         self.assertEqual(r['qualified_input_readiness']['contexts'], 0)
         refresh = self.data['source_refresh_status']
-        self.assertEqual(refresh['registered_provider_date_tasks'], 24)
-        self.assertEqual(refresh['completed_provider_date_tasks'], 0)
-        self.assertEqual(refresh['retained_source_newer_observation_rows'], 0)
+        self.assertEqual(refresh['normalized_source_task_receipts'], 443)
+        self.assertEqual(refresh['normalized_box_task_receipts'], 407)
+        self.assertEqual(refresh['normalized_scoreboard_task_receipts'], 36)
+        self.assertEqual(refresh['normalized_receipts_reported_new_HTTP_dispatch_credit'], 0)
         self.assertFalse(refresh['current_refresh_verified'])
         self.assertEqual(self.data['schedule_snapshot']['newest_row_observation'], '2026-11-25T04:21:26.822412+00:00')
 
     def test_preparation_is_separate_from_the_failed_owner_run(self):
         prep = self.data['engineering_preparation']
+        self.assertEqual(prep['release'], 'B063R57')
         self.assertTrue(prep['prior_verified_preparation']['historical_preparation_snapshot'])
-        self.assertEqual(prep['source_sha256'], '0fd1509cf5b4e4c8aaf11555755c09815c51826d9b07eb29e014d41748e6447e')
-        self.assertEqual(prep['engineering_cases_verified'], 519)
-        self.assertEqual(prep['native_acceptance_report_sha256'], 'ceedb89a12b85c254b10d11910d2abbd62c3374eb39cfa9d47b975a80d7edbbc')
-        self.assertEqual(prep['final_launch_prepare_status'], 'PASS')
-        self.assertTrue(prep['qualified_owner_command_available'])
-        self.assertEqual(prep['final_launch_prepare_report_sha256'], '36d66647df0ddcc7ac2159eaf54ad7ba8b861771dfb0c73e9997db01a1752f69')
+        prior = prep['prior_verified_preparation']
+        self.assertEqual(prior['source_sha256'], '0fd1509cf5b4e4c8aaf11555755c09815c51826d9b07eb29e014d41748e6447e')
+        self.assertEqual(prior['engineering_cases_verified'], 519)
+        self.assertEqual(prior['actual_production_diagnostic']['target_fits'], 2)
+        self.assertTrue(prior['superseded_by_subsequent_owner_execution'])
         self.assertFalse(prep['main_owner_run_launched_by_this_preparation'])
-        self.assertEqual(prep['new_scientific_fits_by_this_preparation'], 2)
-        self.assertEqual(prep['actual_production_diagnostic']['status'], 'PASS_CLOSED')
-        self.assertEqual(prep['actual_production_diagnostic']['target_fits'], 2)
-        self.assertEqual(prep['actual_production_diagnostic']['owner_campaigns'], 0)
-        self.assertTrue(prep['actual_production_diagnostic']['source_observation_clocks_unchanged'])
-        self.assertTrue(prep['latest_native_attempt']['native_resource_guard_closed'])
+        self.assertEqual(prep['new_scientific_fits_by_this_preparation'], 0)
+        if prep['status'] == 'CURRENTLY_IN_QUALIFICATION':
+            self.assertIsNone(prep['source_sha256'])
+            self.assertIsNone(prep['engineering_cases_verified'])
+            self.assertFalse(prep['owner_command_available'])
+        else:
+            self.assertRegex(prep['source_sha256'], r'^[0-9a-f]{64}$')
+            self.assertGreater(prep['source_bytes'], 0)
+            self.assertGreater(prep['engineering_cases_verified'], 0)
+        verification = json.loads((PAGE.parent / 'spread_totals_verification.json').read_text())
+        self.assertEqual(verification['engineering']['source_sha256'], prep['source_sha256'])
+        self.assertEqual(verification['engineering']['cases_verified'], prep['engineering_cases_verified'])
+        self.assertFalse(self.data['availability_program']['active_champion_injury_adjustment_proved'])
+        self.assertEqual(self.data['research_program']['graph_columns'], 33)
+        self.assertEqual(self.data['research_program']['maximum_graph_contexts'], 120)
+        self.assertEqual(self.data['research_program']['new_validation_context_budget'], 384)
 
     def test_accessible_fallback_uses_current_verified_status(self):
         fallback = re.search(r'<noscript>(.*?)</noscript>', self.html, re.S).group(1)
-        self.assertIn('Latest verified return: R55, failed partial work preserved.', fallback)
-        self.assertIn('4 of 21 workflow stages completed (1 new, 3 reused)', fallback)
-        self.assertIn('0 verified new fit commits', fallback)
-        self.assertIn(self.data['engineering_preparation']['status'], fallback)
+        self.assertIn('Latest verified return: R56, failed with partial work preserved.', fallback)
+        self.assertIn('Four of 21 workflow stages were reused; zero new stages completed.', fallback)
+        self.assertIn('Zero new fit commits; 108 historical fits were adopted.', fallback)
+        self.assertIn(self.data['engineering_preparation']['public_summary'], html_escape.unescape(fallback))
         self.assertNotIn('Last verified return: R52', fallback)
         self.assertNotIn('R55 engineering verified; owner command ready', fallback)
+
+    def test_prepared_artifact_does_not_mislabel_a_live_deployment(self):
+        publication = json.loads((PAGE.parent / 'publication.json').read_text())
+        self.assertIsNone(self.data['deployed'])
+        self.assertNotEqual(self.data['deployment_status'], 'UPDATED_SOURCE_NOT_YET_PUBLISHED')
+        self.assertEqual(publication['current_publication'], self.data['current_publication'])
+        self.assertEqual(publication['current_publication']['current_release_publication_receipt_scope'],
+                         'EXTERNAL_TO_PREPARED_ARTIFACT')
+        self.assertNotIn('source_commit_sha', publication)
+        self.assertNotIn('deployment_receipt', publication)
+        self.assertTrue(all(r['historical_only'] for r in publication['current_publication']['historical_verified_deployments']))
+        self.assertNotIn('last_verified_deployment', publication['current_publication'])
+        self.assertIn('id="strip-publication"', self.html)
+        self.assertIn("'Live public board'", self.html)
+        self.assertIn("'Preview / copy'", self.html)
+        for name, expected in publication['current_assets'].items():
+            path = PAGE.parent / name
+            # index.html is a Sites route; GitHub retains its older review page.
+            if name == 'index.html':
+                continue
+            raw = path.read_bytes()
+            self.assertEqual(len(raw), expected['bytes'], name)
+            self.assertEqual(hashlib.sha256(raw).hexdigest(), expected['sha256'], name)
 
     def test_status_updater_cannot_change_science_or_publish_private_sources(self):
         spec = importlib.util.spec_from_file_location('public_status', Path(__file__).with_name('update_spread_totals_status.py'))
