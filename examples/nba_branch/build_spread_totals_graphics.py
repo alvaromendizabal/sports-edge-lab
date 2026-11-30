@@ -165,7 +165,8 @@ def main():
     paragraph(d,(60,1070),"Equal annual weights select the displayed log-loss winner and RMSE point roles. Calibration is incomplete. Previously inspected 2026–27 results are report-only; no promotion is claimed.",960,29,MUTED,43)
     text(d,(60,1275),"Stale saved model outlooks",35,INK,True)
     paragraph(d,(60,1330),"Upcoming winner and margin issues were saved Nov 25 at 11:40 AM PST. These T−120 pages retain Nov 19, 2:10 PM PST totals. Miami at Cleveland on Nov 29 has no matching saved total issue.",960,29,MUTED,43)
-    text(d,(60,1512),"R5 launch stopped at the cost check",36,INK,True)
+    preparation_title = "R6 prepared · user launches main" if data["next_release_preparation"]["owner_launch_ready"] else "R6 verified · owner launch pending"
+    text(d,(60,1512),preparation_title,34,INK,True)
     text(d,(60,1558),"R4 evidence checked: " + clock(data["owner_control_observation"]["observed_at_utc"]),25,MUTED)
     text(d,(60,1595),fit_count_note(data),28,TEAL,True)
     paragraph(d,(60,1640),"Newer R4 checkpoint: 0 new/reused fits; physical return pending. R5 startup: 0 fits; overall counts unavailable. Prior R4: 0/4,904 current V10 rows.",960,25,MUTED,33)
