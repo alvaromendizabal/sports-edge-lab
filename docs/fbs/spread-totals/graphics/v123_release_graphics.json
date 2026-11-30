@@ -1,0 +1,29 @@
+{
+  "schema": "fbs.spread-totals.release-graphics.v3",
+  "release": "V123",
+  "qualified_at_pacific": "November 29, 2026 at 18:34 PST",
+  "status_record": "release-preparation-v123.json",
+  "status_record_sha256": "4f7b189c2259c684473505decfc45d9a5094267696fee0532f6b6018da2e2389",
+  "public_forecast_snapshot_unchanged": true,
+  "new_owner_model_fits": 0,
+  "pages": [
+    {
+      "file": "graphics/fbs_v123_execution_readiness.png",
+      "kind": "execution_readiness",
+      "width": 1170,
+      "height": 2532,
+      "bytes": 292087,
+      "sha256": "f077792a08fa730d9f889d01a3cb8fa56b26960e544968a0a671c320f80aec46",
+      "scientific_forecast_refresh_claimed": false
+    },
+    {
+      "file": "graphics/fbs_v123_causal_opponent_features.png",
+      "kind": "causal_opponent_features",
+      "width": 1170,
+      "height": 2532,
+      "bytes": 334468,
+      "sha256": "6eb4cc8727304a2e0bcc46c69a53ca75f02c6aa6ef9395e7170e83087e9b2b2d",
+      "scientific_forecast_refresh_claimed": false
+    }
+  ]
+}

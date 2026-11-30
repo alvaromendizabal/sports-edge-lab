@@ -1,0 +1,172 @@
+{
+  "schema": "fbs.spread-totals.release-preparation.v3",
+  "owner": "FBS",
+  "product": "Spread & Totals",
+  "release": "V123",
+  "status": "PREPARED_INSTALLED_NATIVE_QUALIFIED_READY_FOR_OWNER_LAUNCH",
+  "qualified_at_utc": "2026-11-30T02:34:14.096897+00:00",
+  "qualified_at_pacific": "November 29, 2026 at 18:34 PST",
+  "qualification": "Installed release passed six bounded engineering checks in the exact owned runtime. This preparation did not launch owner research.",
+  "owner_execution_status": "Ready for explicit owner launch; V123 owner research has not been launched by this preparation.",
+  "owner_research_launched_by_preparation": false,
+  "owner_research_result_verified": false,
+  "new_model_fits_from_preparation": 0,
+  "new_calibration_fits_from_preparation": 0,
+  "new_forecasts_from_preparation": 0,
+  "latest_verified_scientific_return": {
+    "release": "V117",
+    "status": "SAFE_PARTIAL_FAILURE_V13",
+    "observed_as_of_utc": "2026-11-30T02:34:14.096897+00:00",
+    "complete_campaign_claimed": false,
+    "newer_native_completed_work_preserved": true,
+    "newest_authenticated_checkpoint_resolved_again_at_owner_launch": true
+  },
+  "previous_owner_attempt": {
+    "release": "V122",
+    "status": "STARTUP_PRICE_ADMISSION_REFUSED",
+    "bottleneck": "The prior preparation was bound to a different machine size; the instance-change price guard refused admission before owner research started.",
+    "new_model_fits_observed": 0,
+    "new_calibration_fits_observed": 0,
+    "qualification": "The refusal is distinct from the earlier V121 recovery stall."
+  },
+  "historical_v121_attempt": {
+    "release": "V121",
+    "status": "STOPPED_WITHOUT_A_NEW_VERIFIED_PUBLIC_SCIENTIFIC_RETURN",
+    "elapsed_description": "Approximately 18 hours 51 minutes",
+    "bottleneck": "Opponent-task input recovery recursively traversed unrelated historical metadata before dispatching the new opponent fits.",
+    "new_model_fits_observed": 0,
+    "new_calibration_fits_observed": 0,
+    "new_opponent_fit_jobs_completed": 0,
+    "qualification": "Feature preparation and metadata traversal are not model fitting. Saved provisional output is not promoted to the public board."
+  },
+  "repairs": [
+    "Authenticate the actual current machine and its fresh official compute price instead of requiring the previous prepared machine size.",
+    "Bound observation after early cancellation; an unconfirmed process exit remains explicitly unconfirmed.",
+    "Close only confirmed-dead descendant process descriptors after discovery and orphan adoption, preserving exit evidence."
+  ],
+  "execution_limits": {
+    "default_total_minutes": 360,
+    "maximum_total_minutes": 1380,
+    "zero_wall_limit_allowed": false,
+    "total_scope": "Startup, recovery, preparation, fitting, scoring, finalization and shutdown",
+    "max_workers": 42,
+    "native_threads_per_scientific_worker": 1,
+    "max_estimated_compute_cost_usd": 200,
+    "cost_guard_independent_of_wall_limit": true,
+    "automatic_restart": false,
+    "unfinished_work": "Preserve authenticated completed work and produce a verified partial return when possible; resume only on the next explicit owner launch.",
+    "qualification": "The six-hour total includes all phases. The observed full-host compute rate is an invocation estimate, not a complete cloud bill. Full research completion within the budget is not guaranteed; incomplete work remains resumable.",
+    "current_verified_instance_type": "ml.c7i.4xlarge",
+    "current_logical_cpus": 16,
+    "current_hourly_full_host_compute_usd": 0.857,
+    "six_hour_full_host_compute_estimate_usd": 5.142,
+    "price_authority": "AWS official public price list",
+    "price_rechecked_at_owner_launch": true,
+    "worker_admission": "The 42-worker ceiling does not override the actual 16-CPU machine or shared-resource admission."
+  },
+  "native_engineering_qualification": {
+    "status": "PASS",
+    "checks_passed": 6,
+    "total_seconds": 62.51,
+    "checks": [
+      {
+        "name": "archive_self_test",
+        "status": "PASS"
+      },
+      {
+        "name": "runtime_parent_child",
+        "status": "PASS"
+      },
+      {
+        "name": "targeted_regressions",
+        "status": "PASS"
+      },
+      {
+        "name": "native_process_guardian",
+        "status": "PASS"
+      },
+      {
+        "name": "actual_current_price_admission",
+        "status": "PASS"
+      },
+      {
+        "name": "actual_finite_custody",
+        "status": "PASS"
+      }
+    ],
+    "finite_opponent_input_custody": {
+      "status": "PASS_ACTUAL_FINITE_OPPONENT_INPUT_CUSTODY",
+      "registered_jobs_checked": 4,
+      "physical_files_checked": 17,
+      "physical_bytes_checked": 246284757,
+      "elapsed_seconds": 2.9597,
+      "driver_elapsed_seconds": 3.0678,
+      "numeric_input_hashes_recomputed": true,
+      "historical_metadata_expansion": false,
+      "model_fits": 0,
+      "weather_native_inputs_qualified": false,
+      "qualification": "Read-only checks of four retained opponent prepared-input identities. No owner campaign, scientific occupancy, model fit or new scientific return is proved."
+    },
+    "full_six_hour_campaign_executed": false,
+    "scientific_cpu_acceptance_claimed": false,
+    "weather_native_input_status": "NOT_RUN; no authenticated native weather registration in the selected evidence"
+  },
+  "registered_base_fit_budget": {
+    "opponent": 72,
+    "weather_and_venue_maximum": 48,
+    "total_maximum": 120,
+    "qualification": "Up to 120 registered base fits, subject to authentic source coverage, prior completed work, shared resources and run limits. Registered work is not completed work."
+  },
+  "retained_research": [
+    "Opponent-adjusted performance, common opponents and strength of schedule",
+    "Weather forecasts, stadium structure and game-specific roof uncertainty",
+    "No-market, missing-source and feature-group comparisons"
+  ],
+  "opponent_input_catalog": {
+    "primitive_summaries_per_target": 372,
+    "derived_terms_per_target": 2304,
+    "new_opponent_columns_per_target": 2676,
+    "prepared_target_matrix_columns": 3059,
+    "qualification": "Retained catalog reverified during preparation. Column counts are not completed fits, independent discoveries or demonstrated accuracy gains. Historical availability reconstructions retain their qualifications."
+  },
+  "science_protocol": {
+    "training_seasons": [
+      2024,
+      2025
+    ],
+    "calibration": "Chronological held-out late-2025 calibration",
+    "selection": "2026 exposed validation for the new Spread & Totals branch",
+    "prior_test_exposure_disclosed": true,
+    "original_registry_replaced": false,
+    "future_accuracy_or_profit_claimed": false
+  },
+  "public_snapshot": {
+    "forecast_as_of": "2026-11-25T23:30:00.818383Z",
+    "native_contract_capture_as_of": "2026-11-25T23:05:33.334126Z",
+    "week_label": "November 23–29, 2026 · Pacific",
+    "weekly_games": 69,
+    "season_games": 895,
+    "qualified_primary_spread_probability_ranks": 0,
+    "qualified_primary_total_probability_ranks": 0,
+    "unranked_spread_point_baselines": 66,
+    "unranked_total_point_baselines": 66,
+    "forecast_snapshot_replaced": false,
+    "forecast_refresh_claimed": false,
+    "executable_price_refresh_claimed": false,
+    "board_json_sha256": "9ef268bb2e494cc0d025df7e2eed21fdc53b4579c49c1a2a15db5e7dc32c1575",
+    "qualification": "The saved November 25 forecasts, model identities, game values, performance, contract observations and all earlier phone cards are unchanged. This release update does not turn those records into current forecasts or prices."
+  },
+  "publication": {
+    "website_edition": "V123 ready for owner launch; November 25 public forecast snapshot retained",
+    "source_status": "The exact GitHub commit and pull request record source publication.",
+    "deployment_status": "The hosting receipt records actual deployment separately; this file does not assert a deployment version.",
+    "site_url": "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site",
+    "scientific_production_promotion": "Not claimed"
+  },
+  "graphics": {
+    "index": "graphics/v123_release_graphics.json",
+    "execution_readiness": "graphics/fbs_v123_execution_readiness.png",
+    "causal_opponent_features": "graphics/fbs_v123_causal_opponent_features.png"
+  },
+  "privacy": "Sanitized release aggregates only. No private account identifiers, storage addresses, execution paths, owner packages, active transforms, model bodies, feed payloads or credentials are published."
+}

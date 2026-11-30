@@ -457,5 +457,89 @@ class ExactStaticExportTests(unittest.TestCase):
         self.assertFalse(self.output.exists())
 
 
+class V123ReleaseStatusTests(unittest.TestCase):
+    """Protect the approved preparation-only claims and dated science boundary."""
+    PUBLIC = ROOT / "docs/fbs/spread-totals"
+
+    def status(self):
+        return json.loads((self.PUBLIC / "release-preparation-v123.json").read_text())
+
+    def test_readiness_cannot_credit_an_owner_run_or_weather_qualification(self):
+        d = self.status()
+        self.assertEqual(d["release"], "V123")
+        self.assertEqual(d["status"], "PREPARED_INSTALLED_NATIVE_QUALIFIED_READY_FOR_OWNER_LAUNCH")
+        self.assertFalse(d["owner_research_launched_by_preparation"])
+        self.assertFalse(d["owner_research_result_verified"])
+        for field in ("new_model_fits_from_preparation", "new_calibration_fits_from_preparation", "new_forecasts_from_preparation"):
+            self.assertEqual(d[field], 0)
+        q = d["native_engineering_qualification"]
+        self.assertEqual(q["checks_passed"], 6)
+        self.assertEqual(q["total_seconds"], 62.51)
+        self.assertTrue(all(c["status"] == "PASS" for c in q["checks"]))
+        self.assertFalse(q["full_six_hour_campaign_executed"])
+        self.assertFalse(q["scientific_cpu_acceptance_claimed"])
+        custody = q["finite_opponent_input_custody"]
+        self.assertEqual((custody["registered_jobs_checked"], custody["physical_files_checked"], custody["physical_bytes_checked"]), (4, 17, 246284757))
+        self.assertFalse(custody["historical_metadata_expansion"])
+        self.assertFalse(custody["weather_native_inputs_qualified"])
+        self.assertEqual(custody["model_fits"], 0)
+        self.assertEqual(d["previous_owner_attempt"]["status"], "STARTUP_PRICE_ADMISSION_REFUSED")
+
+    def test_limits_and_machine_price_do_not_reuse_the_previous_size(self):
+        d = self.status()
+        limits = d["execution_limits"]
+        self.assertEqual((limits["default_total_minutes"], limits["maximum_total_minutes"]), (360, 1380))
+        self.assertFalse(limits["zero_wall_limit_allowed"])
+        self.assertEqual(limits["max_estimated_compute_cost_usd"], 200)
+        self.assertEqual(limits["current_verified_instance_type"], "ml.c7i.4xlarge")
+        self.assertEqual(limits["current_logical_cpus"], 16)
+        self.assertEqual(limits["current_hourly_full_host_compute_usd"], .857)
+        self.assertAlmostEqual(limits["six_hour_full_host_compute_estimate_usd"], 6 * .857)
+        self.assertTrue(limits["price_rechecked_at_owner_launch"])
+        self.assertFalse(limits["automatic_restart"])
+        self.assertEqual(d["registered_base_fit_budget"]["total_maximum"], 120)
+        self.assertTrue(d["science_protocol"]["prior_test_exposure_disclosed"])
+        self.assertFalse(d["science_protocol"]["original_registry_replaced"])
+
+    def test_dated_science_and_historical_notice_remain_exact(self):
+        board = (self.PUBLIC / "board.json").read_bytes()
+        expected = "9ef268bb2e494cc0d025df7e2eed21fdc53b4579c49c1a2a15db5e7dc32c1575"
+        self.assertEqual(hashlib.sha256(board).hexdigest(), expected)
+        d = json.loads(board)
+        self.assertEqual(d["clocks"]["forecast_as_of"], "2026-11-25T23:30:00.818383Z")
+        self.assertEqual(len(d["games"]), 895)
+        self.assertEqual(sum(g["is_current_week"] for g in d["games"]), 69)
+        template = (MODULE / "board.html.in").read_text()
+        page = (self.PUBLIC / "index.html").read_text()
+        self.assertEqual(build(d), page)
+        self.assertLess(template.index('id="v123-preparation"'), template.index('id="v122-preparation"'))
+        history = template.index('data-v123-history="v122"')
+        start = template.index('<section id="v122-preparation"')
+        end = template.index('</section>', start) + len('</section>')
+        self.assertLess(history, start)
+        self.assertIn("A later V122 launch was refused at startup", template[history:start])
+        self.assertEqual(hashlib.sha256(template[start:end].encode()).hexdigest(),
+                         "b87154eb256a509ee95fdd237415f55d0d3d502563de9079d2be49bfe4a308a0")
+
+    def test_new_phone_cards_and_public_status_have_exact_sanitized_pins(self):
+        status = (self.PUBLIC / "release-preparation-v123.json").read_bytes()
+        index = json.loads((self.PUBLIC / "graphics/v123_release_graphics.json").read_text())
+        self.assertEqual(index["status_record_sha256"], hashlib.sha256(status).hexdigest())
+        self.assertTrue(index["public_forecast_snapshot_unchanged"])
+        self.assertEqual(index["new_owner_model_fits"], 0)
+        self.assertEqual(len(index["pages"]), 2)
+        template = (MODULE / "board.html.in").read_text()
+        notice = template.split("<!-- FBS_V123_RELEASE_NOTICE_START -->", 1)[1].split("<!-- FBS_V123_RELEASE_NOTICE_END -->", 1)[0]
+        public_text = status.decode() + notice + json.dumps(index)
+        self.assertNotRegex(public_text, r"s3://|arn:aws:|/home/|/workspace/|AKIA[A-Z0-9]{16}|(?i:secret_access_key|access_token|api[_-]?key|authorization:)")
+        for record in index["pages"]:
+            raw = (self.PUBLIC / record["file"]).read_bytes()
+            self.assertEqual(len(raw), record["bytes"])
+            self.assertEqual(hashlib.sha256(raw).hexdigest(), record["sha256"])
+            with Image.open(self.PUBLIC / record["file"]) as img:
+                self.assertEqual(img.size, (1170, 2532))
+            self.assertIn(record["file"], notice)
+
+
 if __name__ == "__main__":
     unittest.main()
