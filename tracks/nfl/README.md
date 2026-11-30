@@ -1,3 +1,13 @@
+# NFL N221 preparation status · November 30, 2026
+
+N221 is prepared and its exact executable passed **1,086 local package tests**, with no failures, errors or skipped tests. **Native qualification, installation and the owner research run remain unverified.** These local checks do not establish new NFL model performance or a 70% success rate.
+
+[Sanitized preparation status](n221-preparation-status.json) · [Preserved N220 result and forecast publication](current/README.md)
+
+This technical status update changes no saved forecast, game result, model selection or source clock and performs no provider refresh or website deployment. The N220 publication and all earlier dated evidence remain preserved. Full V13 acceptance remains incomplete.
+
+## Earlier dated NFL evidence
+
 # NFL Week 12 · Sports Edge Lab V13
 
 **[Open the N210 Week 12 board](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n210/)** · [Four phone cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n210/#phone) · [Model results](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n210/#research)

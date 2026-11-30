@@ -1,0 +1,40 @@
+{
+  "schema": "nfl.n221.public-preparation/1",
+  "release": "N221",
+  "status": "PREPARED_LOCAL_VERIFIED_NATIVE_UNVERIFIED",
+  "recorded_date_utc": "2026-11-30",
+  "executable_sha256": "be7e227a85849bb0ea4533b2ad3ed22ec861ff28894e5b46723124093abb9ff1",
+  "local_verification": {
+    "scope": "EXACT_PACKAGED_FIXTURE_AND_NUMERICAL_REGRESSION_TESTS",
+    "status": "PASS",
+    "tests_passed": 1086,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "native_football_qualification": false
+  },
+  "native_qualification": "NOT_RUN",
+  "native_installation": "NOT_VERIFIED",
+  "owner_research": {
+    "status": "NOT_VERIFIED",
+    "research_launches_by_this_preparation": 0,
+    "completed_new_fits": null,
+    "performance_improvement_established": false
+  },
+  "publication": {
+    "scope": "TECHNICAL_PREPARATION_STATUS_ONLY",
+    "saved_forecasts_changed": false,
+    "game_results_changed": false,
+    "model_selection_changed": false,
+    "source_clocks_changed": false,
+    "provider_refresh_performed": false,
+    "website_deployment_performed": false
+  },
+  "preserved_publication": {
+    "release": "N220",
+    "commit": "e19dc48470da1bc42d73b6bebbf79639f0e56675",
+    "receipt": "current/publication-n220-v91.json"
+  },
+  "v13_acceptance": "INCOMPLETE",
+  "seventy_percent_future_accuracy_established": false
+}
