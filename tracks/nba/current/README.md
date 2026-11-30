@@ -1,4 +1,4 @@
-# NBA Spread & Totals — R6 interrupted; R7 in preparation
+# NBA Spread & Totals — R7 ready; November 30–December 6 schedule
 
 The user-launched **B120 R6 process was killed with signal 9, exit 137**, during `B110_MARKET_FEATURE_SHARDS` on **November 30 at 12:46 PM Pacific**. The compact diagnostic return was preserved with local and remote verification. The scientific campaign remains partial and resumable.
 
@@ -15,13 +15,17 @@ The supervisor recorded **one additional cgroup OOM kill during its interval** o
 
 The denominators count both teams at T−60 and T−120. Named player statuses establish neither complete team injury lists nor historical possession before tip. Missing reports never imply a healthy team; unresolved player identity and actual model-input application remain separate qualifications.
 
-**R7 is in preparation.** Native qualification and final delivery must pass before the main owner launch. The user launches main, which must resolve the newest durable checkpoint and reuse valid completed work.
+**R7 is verified and delivered for the user to launch.** The source-bound native qualification passed 411 distinct engineering tests, including the 138 targeted cases, and the exact prepare-only rehearsal passed. Canonical delivery and the guarded prepared-release update passed at **2026-11-30 22:32:46.546545 UTC**, with all six scientific controls unchanged. User launch was pending as of that preparation receipt; preparation did not launch main or make new scientific fits. At actual user launch, main must resolve the newest durable checkpoint and reuse valid completed work within the resource-admitted 4–36 core range, USD 200 guard and no overall wall limit.
 
 ## Forecast and publication clocks
 
-The retained public forecast week is **November 23–29**, with 48 saved games. **New-week forecasts for November 30–December 6 are not verified here.** Saved model values and issue times, the November 27 official calendar check, the November 27 Kalshi capture, every contract alternative and the historical role metrics remain unchanged. A current incident review does not refresh those forecasts or establish right-before-game market coverage.
+The separate current-week panel covers **November 30–December 6**. Seven official NBA date collections verified **40 scheduled games** at **2026-11-30 22:34:04.971600 UTC**, using seven official requests and no fits, selections or inference calls. Daily counts are 7, 8, 11, 3, 2, 2 and 7. All 40 games remain visible, with **zero current qualified forecasts** and named missing model, availability and exact-horizon market inputs.
 
-The last verified hosted status is **Site version 10**, deployed November 29 at **7:05 PM Pacific**, from source `f995a0bcc97df9156a56a7c7a691dda98727a6a8`; its GitHub publication was [PR 481](https://github.com/alvaromendizabal/sports-edge-lab/pull/481). This new source revision has separate publication evidence. No current research completion or new forecasts are claimed.
+The retained public forecast week remains **November 23–29**, with 48 saved games. Saved model values and issue times, the November 27 official calendar check, the November 27 Kalshi capture, every contract alternative and the historical role metrics remain unchanged. The new schedule does not reissue those forecasts or establish right-before-game market coverage.
+
+The current [live NBA board](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site) was published as **Site version 12** at **2026-11-30 22:42:26.980519 UTC**, from Site source `919d87f97ccd5d354642a0a44d988fa34e3ba173`. Its phone view shows all 40 current-week cards, and the shorter “Win chance” label avoids the observed narrow-screen wrap. The 12 dated phone graphics retain their saved-week game membership. Hosting publication establishes neither research completion nor new forecasts.
+
+The prior **Site version 10** receipt remains historical: it deployed November 29 at **7:05 PM Pacific**, from source `f995a0bcc97df9156a56a7c7a691dda98727a6a8`; its GitHub publication was [PR 481](https://github.com/alvaromendizabal/sports-edge-lab/pull/481). This earlier receipt is preserved separately from the current R7 hosting result.
 
 ---
 
