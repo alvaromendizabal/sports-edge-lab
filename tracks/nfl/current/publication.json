@@ -6,16 +6,16 @@
   "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/#games",
   "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/#circa",
   "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/#phone",
-  "deployed_at": "2026-11-30T00:39:31.684076+00:00",
-  "site_version": 85,
-  "site_source_commit": "fee9004b1fbb7ef9340dd70486359cc27b7e83ad",
-  "archive_sha256": "0b7300771a81643805d3e258c3399dcbc995a853a52ad9491e3669e6fd4b5da9",
-  "archive_bytes": 48326754,
+  "deployed_at": "2026-11-30T00:49:44.993211+00:00",
+  "site_version": 86,
+  "site_source_commit": "d3471df32d5a2edccd2e0e27071e081eceebe3ac",
+  "archive_sha256": "d19796bb675844fcb59148a3aa640ef15af11472b34768e184e17a7743e3994b",
+  "archive_bytes": 48326910,
   "audience": "public",
-  "native_publication_receipt": "publication-n218r1-v85.json",
-  "prior_publication_receipt": "publication-n217-v83.json",
+  "native_publication_receipt": "publication-n218r1-v86.json",
+  "prior_publication_receipt": "publication-n218r1-v85.json",
   "github_pull_request": 477,
-  "github_source_provenance": "NFL-only mirror of Site version 85. Exact-head CI independently checks all declared anonymous assets and desktop/mobile controls. Source publication and scientific runs remain distinct.",
+  "github_source_provenance": "NFL-only mirror of Site version 86. Exact-head CI independently checks all declared anonymous assets and desktop/mobile controls. Source publication and scientific runs remain distinct.",
   "scientific_scope": {
     "release": "N218",
     "runtime": "N218R1",
@@ -1666,8 +1666,8 @@
       },
       {
         "path": "week-12-field-notes/index.html",
-        "bytes": 114940,
-        "sha256": "18dbd7c4f16fa46e016fd0d8dc8bea7c6dd71a1fa680677af8b8e63b1b39e7fc",
+        "bytes": 114973,
+        "sha256": "6571463f0e28da2400e5eaed89f504fbddc17263bc3363b3eeaaddac062f33e6",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2560,8 +2560,8 @@
       },
       {
         "path": "week-12-field-notes/n208/index.html",
-        "bytes": 122738,
-        "sha256": "26d1ceb353b63282e70e994b76612f7ea479edb108b65b537548fd3605f4d986",
+        "bytes": 122772,
+        "sha256": "f3c10cd66b94005fd64de3a16f9bc8b343b2edddec4d39d69a12c7f88005b2fa",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3175,29 +3175,33 @@
   },
   "historical_archive_preservation": {
     "prior_declared_asset_count": 501,
-    "unchanged_declared_assets": 500,
+    "unchanged_declared_assets": 498,
     "modified_existing_paths": [
-      "index.html"
+      "index.html",
+      "week-12-field-notes/index.html",
+      "week-12-field-notes/n208/index.html"
     ],
     "new_public_asset_count": 11,
-    "all_prior_route_assets_unchanged": true,
+    "all_prior_route_assets_unchanged": false,
     "eleven_game_records_unchanged": true,
     "five_earlier_issues_preserved": true,
     "circa_five_picks_and_all_32_alternatives_unchanged": true,
-    "prior_receipt": "publication-n217-v83.json"
+    "prior_receipt": "publication-n217-v83.json",
+    "prior_route_forecast_data_unchanged": true,
+    "navigation_only_changes": "Root and two earlier edition links point to N218R1; prior forecast, price, weather and grade data are unchanged."
   },
   "native_bundle": {
     "site_file_count": 523,
     "archive_file_count": 524,
     "additional_provider_metadata_files": 1,
-    "archive_bytes": 48326754,
+    "archive_bytes": 48326910,
     "declared_current_assets": 512,
     "preserved_archive_files_outside_http_manifest": 11
   },
   "archive_source_verification": {
     "status": "PASS",
     "scope": "Helper-bound exact pushed source and archive; not the pending live HTTP audit",
-    "archive_sha256": "0b7300771a81643805d3e258c3399dcbc995a853a52ad9491e3669e6fd4b5da9",
+    "archive_sha256": "d19796bb675844fcb59148a3aa640ef15af11472b34768e184e17a7743e3994b",
     "matched_files": 523
   },
   "reader_scope": {
