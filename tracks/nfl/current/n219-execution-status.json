@@ -1,0 +1,30 @@
+{
+  "schema": "nfl.public.recovery-status/1",
+  "release": "N219",
+  "qualification_status": "NATIVE_PASS",
+  "main_research_launched": false,
+  "new_model_fits": 0,
+  "failure_evidence": [
+    {
+      "release": "N218R1",
+      "reason": "No space left on device before invocation directory creation",
+      "new_model_fits": 0
+    },
+    {
+      "release": "recovery preflight",
+      "reason": "Two extra cache files rejected before model fitting",
+      "new_model_fits": 0
+    }
+  ],
+  "storage_recovery": {
+    "available_gb_approximate": 112,
+    "claimed_as_permanent_capacity": false
+  },
+  "instance_admission": "Measured CPU affinity/quota and available memory; no 12xlarge-only restriction",
+  "scientific_acceptance": "V13_INCOMPLETE",
+  "publication_is_not_execution": true,
+  "native_qualification_tests_passed": 899,
+  "main_research_results": "PENDING",
+  "main_research_launch_scope": "No assistant launch; this publication is not evidence of a user-run completion.",
+  "new_model_fits_scope": "This publication only; diagnostic qualification is separate from the owner research campaign."
+}
