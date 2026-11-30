@@ -1,3 +1,27 @@
+# FBS Spread & Totals · verified November 30 return
+
+[Open the latest analytical board](latest.html) · [Sanitized snapshot](verified-return-v124.json) · [All 11 upcoming games](verified-v124-upcoming.csv) · [iPhone graphics](latest.html#graphics)
+
+The latest V124 owner return is integrity verified and scientifically **partial**. It completed **2 new base fits and 4 calibration components**, reused **77 fit states**, and preserved valid work. The registered weather branch dispatched **0 of 72 jobs** before a stale source-admission guard stopped it. Stage numbers are branch identifiers: stages 14–51 were deferred by the priority route, not silently completed. A new executable being prepared is not a new fit result.
+
+The current exposed-2026 comparison covers **782 primary sportsbook games**. Spread has **431/772 correct (55.83%)**, with **10 pushes separate**. Totals has **416/782 correct (53.20%)**. The totals accuracy challenger gains four correct decisions over 412/782 on identical games, quotes and outcomes; its conditional 95% difference interval is **−6.02 to +7.45 percentage points**. Intervals resample 14 week clusters, are conditional on already selected models, and do not correct for the 261-candidate search. Historical Kalshi returns and 70% accuracy are not established.
+
+The new view retains **902 observed 2026 games**, including 891 completed reconstructions and all 11 upcoming snapshots (10 this week). All **495 terms-verified Kalshi alternatives** remain visible. Point forecasts are preserved, while current winner and spread probabilities are withheld as described below. All current forecast horizons are unvalidated. Prices are dated observations, not a live feed; fee-qualified net returns are unavailable.
+
+**Current forecast audit, November 30 at 3:23 p.m. PST (23:23 UTC):** all ten saved nonfallback margin distributions were reproduced exactly from their fitted state. Fresh quote timing is far outside the archived cadence used during training. An age-only diagnostic moved raw margins by **10.1–21.9 points**; those diagnostic values are not replacement forecasts or selection evidence. **274 spread alternatives and all nine previously qualified primary spreads are withheld from probability rankings.** Indiana–UCLA already had 31 unqualified spread alternatives because of its missing-market prior fallback. **Zero primary spreads now qualify for ranking.** The remaining 190 structurally checked probabilities are totals; their early horizon is still unvalidated. All current winner probabilities are withheld. Original saved numbers remain explicitly labeled research diagnostics, and the original owner artifacts are unchanged. This audit produced zero fits, calibrations or published scientific predictions; historical spread accuracy remains **431/772 (55.83%)**.
+
+Selected models have **zero weather-value and zero player-availability inputs**. Reconstructed historical weather covers **923/2,756 games**; actual pregame possession is unproved. Current/historical clock-qualified player-availability rows are zero in this verified return. The board shows coarse feature descriptors and exact aggregate column counts; active recipes, full feature lists, raw feeds, weights, provider identifiers and private cloud paths remain private.
+
+**Later source preparation, November 30 at 3:04 p.m. PST (23:04 UTC):** a bounded source-only diagnostic expanded reconstructed weather to **2,698/2,756 games (97.90%)**: 897/920 in 2024, 912/934 in 2025 and 889/902 in 2026. Ten of eleven upcoming games have extended weather advisories, which are not fitted T60 inputs. Dated official availability reports qualify 39 games at T60 in 2025 (36 both sides), but zero games in 2026; that selection cohort remains blocked. The diagnostic performed **zero fits, calibrations, scoring or model selection** and does not rewrite the earlier model results. All original retrieval clocks and reconstruction labels remain intact.
+
+Source publication, hosted deployment, source refresh and scientific execution remain separate. The V125 replacement is installed and its owner launch command has been delivered. Seven native qualification groups passed: 105 new checks, 41 retained checks and 13 guardian cases in 58.147 seconds. These are engineering results; no V125 owner research run was launched by preparation or publication. The source update is prepared for GitHub review; its new hosted deployment remains pending. The page records its current publication state. Render the new view with `build_verified_return_board.py`, phone graphics with `render_verified_phone_cards.py`, and an exact-commit static projection with `export_verified_site.py`. Legacy builders retain their original scientific policy and dated artifacts.
+
+## Earlier dated publication records
+
+The following records describe earlier states and are preserved as history. The current report is linked above.
+
+---
+
 # V124 · verified preparation and current-week source readiness
 
 The [public board](index.html#v124-preparation) now begins with V124 operational evidence and a complete [November 30–December 6 source-readiness table](index.html#current-week-source-readiness). All ten games remain visible. Eligible early market pairs cover nine; Indiana–UCLA has an ordered-team conflict. Four games have pending availability notices, six have missing reports, and no current-week weather forecast is qualified. Fresh forecasts await the next authenticated owner return.

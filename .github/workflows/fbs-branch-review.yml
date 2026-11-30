@@ -51,6 +51,8 @@ jobs:
           python tests/test_fbs_v116_public.py
           python examples/fbs_contracts/spread_totals/build_board.py --data docs/fbs/spread-totals/board.json --check
           python tests/test_fbs_spread_totals_public.py
+          python examples/fbs_contracts/spread_totals/build_verified_return_board.py --data docs/fbs/spread-totals/verified-return-v124.json --check
+          python tests/test_fbs_verified_return_public.py
           python examples/fbs_contracts/spread_totals/export_week.py --data docs/fbs/spread-totals/board.json --output docs/fbs/spread-totals --check
           node tests/fbs_v079_logic.test.cjs
           node tests/fbs_v090_logic.test.cjs
@@ -66,7 +68,7 @@ jobs:
           node --test examples/fbs_contracts/tests/test_source_progress.cjs
           node --test examples/fbs_contracts/tests/test_latest_available_logic.cjs
           python -m examples.fbs_contracts.export_site --commit "$(git rev-parse HEAD)" --output "${RUNNER_TEMP}/fbs-static-projection"
-          python -m examples.fbs_contracts.spread_totals.export_site --commit "$(git rev-parse HEAD)" --output "${RUNNER_TEMP}/fbs-spread-totals-projection"
+          python -m examples.fbs_contracts.spread_totals.export_verified_site --commit "$(git rev-parse HEAD)" --output "${RUNNER_TEMP}/fbs-spread-totals-projection"
           python -m examples.fbs_contracts.certified_resume
       - name: Preserve the exact public static projection
         if: matrix.python-version == '3.12'

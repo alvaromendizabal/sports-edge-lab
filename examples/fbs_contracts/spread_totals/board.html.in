@@ -9,6 +9,9 @@
 </style>
 </head>
 <body>
+<aside style="max-width:1220px;margin:20px auto;padding:20px;border:2px solid #a1ebcb;border-radius:14px;background:#111e30;color:#f1f6fb;font:16px/1.55 system-ui,sans-serif" aria-label="Dated historical board">
+<strong>Historical board retained.</strong> This page contains earlier preparation and the November 25 snapshot. <a href="latest.html" style="color:#a1ebcb;font-weight:700">Open the latest verified November 30 FBS return</a> for the 782-game sportsbook cohort, 11 upcoming forecasts, current source gaps and the partial V124 result.
+</aside>
 <div class="wrap">
 <!-- FBS_V124_RELEASE_NOTICE_START -->
 <section id="v124-preparation" class="current-release" aria-labelledby="v124-heading">
