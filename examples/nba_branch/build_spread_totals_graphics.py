@@ -69,7 +69,7 @@ def preparation_note(data):
 
 def fit_count_note(data):
     run = data["r4_owner_execution"]
-    return (f"R4: {run['new_estimator_fits']} estimators · {run['new_calibration_fits']} calibrations"
+    return (f"Prior R4: {run['new_estimator_fits']} estimators · {run['new_calibration_fits']} calibrations"
             f" · {run['new_residual_distribution_fits']} residual fits")
 
 
@@ -165,10 +165,10 @@ def main():
     paragraph(d,(60,1070),"Equal annual weights select the displayed log-loss winner and RMSE point roles. Calibration is incomplete. Previously inspected 2026–27 results are report-only; no promotion is claimed.",960,29,MUTED,43)
     text(d,(60,1275),"Stale saved model outlooks",35,INK,True)
     paragraph(d,(60,1330),"Upcoming winner and margin issues were saved Nov 25 at 11:40 AM PST. These T−120 pages retain Nov 19, 2:10 PM PST totals. Miami at Cleveland on Nov 29 has no matching saved total issue.",960,29,MUTED,43)
-    text(d,(60,1555),"R5 launch stopped at the cost check",36,INK,True)
-    text(d,(60,1602),"R4 evidence checked: " + clock(data["owner_control_observation"]["observed_at_utc"]),25,MUTED)
-    text(d,(60,1642),fit_count_note(data),29,TEAL,True)
-    paragraph(d,(60,1688),"R5 Nov 29, 5:37 PM PST: no new fits evidenced. R4 remains partial: 0 of 4,904 current V10 rows available.",960,25,MUTED,33)
+    text(d,(60,1512),"R5 launch stopped at the cost check",36,INK,True)
+    text(d,(60,1558),"R4 evidence checked: " + clock(data["owner_control_observation"]["observed_at_utc"]),25,MUTED)
+    text(d,(60,1595),fit_count_note(data),28,TEAL,True)
+    paragraph(d,(60,1640),"Newer R4 checkpoint: 0 new/reused fits; physical return pending. R5 startup: 0 fits; overall counts unavailable. Prior R4: 0/4,904 current V10 rows.",960,25,MUTED,33)
     text(d,(60,1762),"Forecast census: " + clock(data["source_observed_at_utc"]),22,MUTED)
     text(d,(60,1795),"Weekly calendar: " + clock(data["latest_week_calendar"]["checked_at_utc"]),22,MUTED)
     text(d,(60,1830),"Kalshi capture: " + clock(market["captured_at_utc"]),23,MUTED)
@@ -176,7 +176,7 @@ def main():
     p=OUT/'nba_2026-11-23_week_overview.png';img.save(p,optimize=True)
     outputs.insert(0,{"file":p.name,"game_ids":[],"width":1080,"height":1920,"sha256":hashlib.sha256(p.read_bytes()).hexdigest()})
     assert sorted(gid for r in outputs for gid in r["game_ids"]) == sorted(g["game_id"] for g in week)
-    manifest = {"schema":"public.nba.phone_graphics.v1","source_projection_sha256":hashlib.sha256(DATA.read_bytes()).hexdigest(),"games":len(week),"images":outputs,"snapshot_label":"B119 stale saved outlooks · " + preparation_note(data),"owner_status_asof_utc":data["owner_execution_status_asof_utc"],"owner_status":"R5 launch failed; R4 remains the verified partial scientific result","r5_operational_execution":data["r5_operational_execution"],"r6_preparation":data["r6_preparation"],"owner_control_observation":data["owner_control_observation"],"prepared_execution_status":data["prepared_execution_status"],"prepared_execution_status_asof_utc":data["prepared_execution_status_asof_utc"],"next_release_preparation":data["next_release_preparation"],"R1_owner_results_included":False,"R1_operational_status_included":True,"R1_new_forecasts_included":False,"prior_publication_tasks_recovered":2140,"new_owner_campaign_fits":data["r4_owner_execution"]["new_estimator_fits"],"new_fits_by_graphics_generation":0,"r4_owner_execution":data["r4_owner_execution"],"new_provider_requests_by_graphics_generation":0,"calendar_provider_requests":calendar["official_requests"],"r2_preparation":data["r2_preparation"],"forecast_freshness":data["forecast_freshness"],"observed_contract_snapshot":market,"forecasts_changed_by_graphics_generation":False,"calendar_checked_at_utc":calendar["checked_at_utc"],"calendar_final_games":calendar["final_games"],"calendar_scheduled_games":calendar["scheduled_games"],"calendar_status_counts":calendar.get("status_counts",{}),"full_season_census_refreshed":False,"publication_status":data["publication_status"],"public_site_url":data["public_site_url"],"public_graphics_url":data["public_graphics_url"],"initial_hosting_verification":data["initial_hosting_verification"]}
+    manifest = {"schema":"public.nba.phone_graphics.v1","source_projection_sha256":hashlib.sha256(DATA.read_bytes()).hexdigest(),"games":len(week),"images":outputs,"snapshot_label":"B119 stale saved outlooks · " + preparation_note(data),"owner_status_asof_utc":data["owner_execution_status_asof_utc"],"owner_status":"R5 launch failed; R4 remains the verified partial scientific result","r5_operational_execution":data["r5_operational_execution"],"r6_preparation":data["r6_preparation"],"r4_newer_checkpoint":data["r4_newer_checkpoint"],"owner_control_observation":data["owner_control_observation"],"prepared_execution_status":data["prepared_execution_status"],"prepared_execution_status_asof_utc":data["prepared_execution_status_asof_utc"],"next_release_preparation":data["next_release_preparation"],"R1_owner_results_included":False,"R1_operational_status_included":True,"R1_new_forecasts_included":False,"prior_publication_tasks_recovered":2140,"new_owner_campaign_fits":data["r4_owner_execution"]["new_estimator_fits"],"new_fits_by_graphics_generation":0,"r4_owner_execution":data["r4_owner_execution"],"new_provider_requests_by_graphics_generation":0,"calendar_provider_requests":calendar["official_requests"],"r2_preparation":data["r2_preparation"],"forecast_freshness":data["forecast_freshness"],"observed_contract_snapshot":market,"forecasts_changed_by_graphics_generation":False,"calendar_checked_at_utc":calendar["checked_at_utc"],"calendar_final_games":calendar["final_games"],"calendar_scheduled_games":calendar["scheduled_games"],"calendar_status_counts":calendar.get("status_counts",{}),"full_season_census_refreshed":False,"publication_status":data["publication_status"],"public_site_url":data["public_site_url"],"public_graphics_url":data["public_graphics_url"],"initial_hosting_verification":data["initial_hosting_verification"]}
     (OUT/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     print(json.dumps({"images":len(outputs),"covered_games":len(week),"bytes":sum(p.stat().st_size for p in OUT.glob('*.png'))}))
 

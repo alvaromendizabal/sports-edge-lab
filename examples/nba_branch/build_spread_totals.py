@@ -217,18 +217,51 @@ def validate_failed_launch(data):
             or incident.get("new_scientific_fits_evidenced") is not False
             or incident.get("new_forecasts_evidenced") is not False):
         raise ValueError("terminal failure cannot invent fit counts or fresh forecasts")
-    if (incident.get("independent_native_readback_performed") is not False
+    if (incident.get("independent_invocation_receipt_readback_performed") is not True
             or incident.get("diagnostic_publication_status") != "FAILED"):
-        raise ValueError("terminal record cannot become an independently verified diagnostic return")
+        raise ValueError("invocation readback and failed diagnostic archive must remain separate")
+    phase = incident.get("startup_phase", {})
+    if (any(phase.get(key) != 0 for key in ("new_fits", "new_scoring", "scientific_dispatches"))
+            or incident.get("global_fit_counts_complete") is not False
+            or incident.get("scientific_run_identity_selected") is not False):
+        raise ValueError("startup phase zeros cannot become complete owner fit accounting")
     next_release = data["next_release_preparation"]
     if (next_release.get("release_label") != "B120 R6"
-            or next_release.get("status") != "AUTH_BLOCKED_NATIVE_PENDING"
+            or next_release.get("status") != "NATIVE_QUALIFICATION_PENDING"
             or next_release.get("owner_launch_ready") is not False
             or next_release.get("native_qualification_status") != "PENDING"
             or next_release.get("verified_at_utc") is not None
             or next_release.get("new_forecasts_published") is not False
             or data.get("prepared_execution_status") != next_release["status"]):
         raise ValueError("local repair tests cannot authorize native owner launch")
+
+
+def validate_newer_checkpoint(data):
+    checkpoint = data.get("r4_newer_checkpoint")
+    if checkpoint is None:
+        return
+    if (checkpoint.get("schema") != "public.nba.selected_checkpoint_reconciliation.v1"
+            or checkpoint.get("status") != "PINNED_SELECTED_FIELDS_RECONCILED_NOT_FULL_RETURN_RECONSTRUCTION"
+            or checkpoint.get("fit_counts_complete") is not True
+            or checkpoint.get("earlier_fit_counts_are_historical") is not True):
+        raise ValueError("selected newer checkpoint requires its separate current-invocation scope")
+    if any(checkpoint.get(key) != 0 for key in (
+            "new_estimator_fits", "new_calibration_fits", "new_residual_distribution_fits",
+            "reused_estimator_fits", "reused_calibration_fits", "reused_residual_distribution_fits")):
+        raise ValueError("historical fits cannot become current checkpoint fit credit")
+    if (any(checkpoint.get(key) is not False for key in (
+            "execution_complete", "full_v13_complete", "physical_return_integrity_verified",
+            "all_segments_expanded", "present_process_liveness_established",
+            "terminal_cause_established", "new_current_forecasts_established"))
+            or checkpoint.get("physical_return_status") != "SCIENCE_CHECKPOINT_VERIFIED_PHYSICAL_RETURN_PENDING"
+            or checkpoint.get("frontier_status") != "PENDING"
+            or checkpoint.get("feature_preparation_status") != "RUNNING"):
+        raise ValueError("selected checkpoint cannot establish a full return or current process completion")
+    dates = [parse_time(data["r4_owner_execution"]["verified_return_published_at_utc"]),
+             parse_time(checkpoint["started_at_utc"]), parse_time(checkpoint["checkpoint_updated_at_utc"]),
+             parse_time(data["r5_operational_execution"]["supervisor_started_at_utc"])]
+    if dates != sorted(dates):
+        raise ValueError("verified return, newer checkpoint and failed R5 clocks must remain ordered")
 
 
 def validate(data):
@@ -242,6 +275,7 @@ def validate(data):
         raise ValueError("this renderer cannot establish production model deployment")
     validate_owner_execution(data)
     validate_failed_launch(data)
+    validate_newer_checkpoint(data)
     freshness = data.get("forecast_freshness")
     if freshness is not None:
         if (freshness.get("schema") != "public.nba.saved_forecast_freshness.v1"

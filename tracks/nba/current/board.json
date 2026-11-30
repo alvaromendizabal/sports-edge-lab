@@ -155794,7 +155794,7 @@
   "b119_durable_publication_failed_tasks": 2140,
   "b120_owner_execution": "R4_PARTIAL_RESUMABLE_FOUR_CURRENT_BANK_FAILURES",
   "owner_execution_status_asof_utc": "2026-11-29T01:32:55.819599Z",
-  "prepared_execution_status": "AUTH_BLOCKED_NATIVE_PENDING",
+  "prepared_execution_status": "NATIVE_QUALIFICATION_PENDING",
   "b119_frontier_publication_failed_tasks": 1200,
   "b119_legacy_publication_failed_tasks": 940,
   "b119_legacy_failure_branches": {
@@ -155803,8 +155803,8 @@
     "stacks": 540
   },
   "branch_failure_summary_is_not_additional_tasks": true,
-  "prepared_execution_status_asof_utc": "2026-11-30T01:56:40.928229+00:00",
-  "prepared_execution_scope": "R6 repairs have passed focused local protocol tests. Native actual-app identity and pricing, complete current-source native qualification, exact command rehearsal and delivery remain pending. No replacement owner command is qualified by this publication. The failed user-launched R5 attempt does not establish new fits or current forecasts.",
+  "prepared_execution_status_asof_utc": "2026-11-30T02:17:16.151730+00:00",
+  "prepared_execution_scope": "AWS control-plane access has been restored and the authorized app record confirms the instance mismatch. R6 repairs passed focused local protocol tests. Current-process metadata and official pricing, complete current-source native qualification, exact command rehearsal and delivery remain pending. No replacement owner command is qualified by this publication.",
   "r1_owner_results_included": false,
   "r1_operational_status_included": true,
   "r1_new_forecasts_included": false,
@@ -156107,15 +156107,15 @@
   },
   "next_release_preparation": {
     "release_label": "B120 R6",
-    "status": "AUTH_BLOCKED_NATIVE_PENDING",
+    "status": "NATIVE_QUALIFICATION_PENDING",
     "status_label": "Native qualification pending",
     "owner_launch_ready": false,
-    "owner_launch_state": "AUTHENTICATED_NATIVE_QUALIFICATION_REQUIRED",
-    "reviewed_at_utc": "2026-11-30T01:56:40.928229+00:00",
+    "owner_launch_state": "NATIVE_QUALIFICATION_REQUIRED",
+    "reviewed_at_utc": "2026-11-30T02:17:16.151730+00:00",
     "verified_at_utc": null,
     "native_qualification_status": "PENDING",
     "new_forecasts_published": false,
-    "summary": "R6 addresses the actual-app cost identity check and abnormal-exit diagnostic publication. All 138 distinct focused local protocol checks passed, including the actual supervisor failure-to-archive path. The native-runtime requirement was explicitly mocked in isolated local coverage; these results are not native qualification. Authenticated native identity and official pricing, complete current-source native checks, exact launch rehearsal and native delivery remain pending. R6 is not ready for owner launch. No new scientific fit, forecast or champion promotion is established by this repair preparation."
+    "summary": "R6 addresses the actual-app cost identity check and abnormal-exit diagnostic publication. All 138 distinct focused local protocol checks passed; the native-runtime requirement was explicitly mocked in isolated local coverage. AWS control-plane access is restored: the authorized app record identifies ml.c7i.4xlarge, while the inherited guard expected ml.c7i.12xlarge. Current-process metadata, official pricing, complete native qualification, exact launch rehearsal and native delivery remain pending. R6 is not ready for owner launch. No new scientific fit, forecast or champion promotion is established by this repair preparation."
   },
   "observed_contracts": [
     {
@@ -181006,32 +181006,45 @@
     "status": "FAILED_AT_RUNTIME_COST_IDENTITY_CHECK",
     "supervisor_started_at_utc": "2026-11-30T01:37:43+00:00",
     "event_clock_scope": "SUPERVISOR_START_NOT_EXACT_EXCEPTION_TIME",
-    "failure_evidence_scope": "USER_SUPPLIED_TERMINAL_RECORD_AND_EXACT_RELEASE_SOURCE_REVIEW",
+    "failure_evidence_scope": "ATTACHED_TERMINAL_EXACT_RELEASE_SOURCE_AND_AUTHENTICATED_INVOCATION_READBACK",
     "child_exit_code": 2,
     "error_class": "CostEvidenceError",
     "error_reason": "ACTUAL_APP_INSTANCE_OR_REGION_MISMATCH",
     "diagnostic_publication_status": "FAILED",
     "diagnostic_publication_error": "B106_COMPACT_RETURN_B116_REMOTE_S3_CLIENT_REQUIRED",
     "invocation_receipt_full_readback_reported": true,
-    "independent_native_readback_performed": false,
     "new_scientific_fit_count": null,
     "new_scientific_fits_evidenced": false,
     "new_forecasts_evidenced": false,
     "main_owner_run_launched_by_observer": false,
     "latest_verified_scientific_result_superseded": false,
-    "summary": "The user-launched R5 child exited 2 at the runtime cost identity check. Its abnormal-exit diagnostic archive publication also failed because the storage client was not passed through. The terminal separately reported a verified invocation receipt. No new fits or forecasts are evidenced; a fresh native scientific return has not been authenticated."
+    "summary": "The user-launched R5 child exited 2 at the runtime cost identity check. Its abnormal-exit diagnostic archive publication also failed. The invocation receipt has now passed authenticated full readback. Its 0.146-second startup phase records zero fits, scoring and scientific dispatches; overall fit counters remain unavailable and no scientific run identity was selected.",
+    "independent_invocation_receipt_readback_performed": true,
+    "invocation_started_at_utc": "2026-11-30T01:37:44.686206Z",
+    "invocation_finished_at_utc": "2026-11-30T01:37:46.078555Z",
+    "global_fit_counts_complete": false,
+    "scientific_run_identity_selected": false,
+    "startup_phase": {
+      "status": "STARTUP_STOPPED_CHECKPOINTS_PRESERVED",
+      "elapsed_seconds": 0.14599325899962423,
+      "new_fits": 0,
+      "new_scoring": 0,
+      "scientific_dispatches": 0,
+      "owner_run_identity_not_yet_selected": true
+    }
   },
   "current_operational_observation": {
-    "reviewed_at_utc": "2026-11-30T01:56:40.928229+00:00",
-    "scope": "TERMINAL_AND_SEALED_SOURCE_REVIEW; NOT_NEW_NATIVE_CONTROL_CENSUS",
+    "reviewed_at_utc": "2026-11-30T02:17:16.151730+00:00",
+    "scope": "AUTHENTICATED_APP_INVOCATION_AND_SELECTED_CHECKPOINT_FIELDS; NOT_FULL_RETURN_RECONSTRUCTION",
     "latest_attempt": "B120 R5",
     "latest_attempt_status": "FAILED_AT_RUNTIME_COST_IDENTITY_CHECK",
-    "latest_verified_scientific_return": "B120 R4 PARTIAL_RESUMABLE",
-    "fresh_native_qualification": "PENDING"
+    "fresh_native_qualification": "PENDING",
+    "latest_verified_return": "DATED_B120_R4_PARTIAL_RETURN",
+    "newer_scientific_checkpoint_status": "SELECTED_FIELDS_VERIFIED_ZERO_CURRENT_FITS_PHYSICAL_RETURN_PENDING"
   },
   "r6_preparation": {
     "schema": "public.nba.local_repair_preparation.v1",
-    "status": "AUTH_BLOCKED_NATIVE_PENDING",
+    "status": "NATIVE_QUALIFICATION_PENDING",
     "local_protocol_scope": "COST_IDENTITY_AND_ABNORMAL_EXIT_RETURN_PATH",
     "native_qualification_status": "PENDING",
     "actual_native_instance_verified": false,
@@ -181042,9 +181055,14 @@
     "distinct_focused_local_tests_passed": 138,
     "archive_extracted_local_protocol_tests_passed": 138,
     "native_runtime_check_mocked_in_local_protocol": true,
-    "native_access_status": "AUTHENTICATION_BLOCKED",
+    "native_access_status": "AWS_CONTROL_PLANE_ACCESS_RESTORED_NATIVE_CHECKS_PENDING",
     "native_diagnostic_only_command_prepared": true,
-    "main_execution_command_ready": false
+    "main_execution_command_ready": false,
+    "control_plane_instance_type": "ml.c7i.4xlarge",
+    "inherited_expected_instance_type": "ml.c7i.12xlarge",
+    "current_process_metadata_verified": false,
+    "control_plane_observed_at_utc": "2026-11-30T02:04:46Z",
+    "control_plane_region": "us-west-2"
   },
   "previous_observed_hosting_verification_r6_review": {
     "status": "PUBLISHED",
@@ -181055,5 +181073,37 @@
     "source_refresh_performed_by_deployment": false,
     "new_scientific_fits": 0,
     "main_owner_run_launched": false
+  },
+  "r4_newer_checkpoint": {
+    "started_at_utc": "2026-11-29T03:11:04.692391Z",
+    "new_estimator_fits": 0,
+    "new_calibration_fits": 0,
+    "new_residual_distribution_fits": 0,
+    "reused_estimator_fits": 0,
+    "reused_calibration_fits": 0,
+    "reused_residual_distribution_fits": 0,
+    "fit_counts_complete": true,
+    "fit_count_status": "VERIFIED_ZERO_CURRENT_FITS_OR_FIT_REUSE_CREDIT_FROM_METADATA_RESUME",
+    "fit_counter_scope": "THIS_OWNER_INVOCATION; PREVIOUS_COMPLETE_CAMPAIGN_COUNTERS_ARE_HISTORICAL",
+    "scientific_status": "PARTIAL_RESUMABLE",
+    "execution_complete": false,
+    "full_v13_complete": false,
+    "current_forecast_counts_scope": "HISTORICAL_FROZEN_CAMPAIGN; NO_CURRENT_APPLICATION_CREDIT",
+    "schema": "public.nba.selected_checkpoint_reconciliation.v1",
+    "status": "PINNED_SELECTED_FIELDS_RECONCILED_NOT_FULL_RETURN_RECONSTRUCTION",
+    "checkpoint_updated_at_utc": "2026-11-29T04:10:51.956214Z",
+    "physical_return_status": "SCIENCE_CHECKPOINT_VERIFIED_PHYSICAL_RETURN_PENDING",
+    "physical_return_integrity_verified": false,
+    "frontier_status": "PENDING",
+    "feature_preparation_status": "RUNNING",
+    "verified_logical_fields": 33,
+    "verified_unique_segments": 24,
+    "envelope_logical_fields": 175,
+    "all_segments_expanded": false,
+    "present_process_liveness_established": false,
+    "terminal_cause_established": false,
+    "new_current_forecasts_established": false,
+    "earlier_fit_counts_are_historical": true,
+    "provider_request_counters_not_recounted": true
   }
 }

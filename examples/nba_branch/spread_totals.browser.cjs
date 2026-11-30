@@ -28,6 +28,8 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     page.on("pageerror", error => errors.push(error.message));
     await page.goto(url);
     const ownerRun = board.r4_owner_execution;
+    assert.match(await page.locator("#checkpoint-fit-counts").innerText(), /0 new fits.*0 fit-reuse credit/);
+    assert.match(await page.locator("#checkpoint-return-status").innerText(), /Physical return pending/);
     assert.match(await page.locator("#incident-title").innerText(), /R5 stopped at the runtime cost check/);
     assert.match(await page.locator("#incident-readiness").innerText(), /R6 is not ready for owner launch/);
     assert.match(await page.locator("#incident-summary").innerText(), /No new fits or forecasts are evidenced/);

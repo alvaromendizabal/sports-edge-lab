@@ -181,14 +181,39 @@ class PublicBoardBoundaryTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "cannot authorize native"):
                     validate(data)
 
-    def test_failed_terminal_record_cannot_invent_fits_or_independent_readback(self):
+    def test_failed_invocation_cannot_invent_fits_or_erase_readback(self):
         for key, value, message in (("new_scientific_fit_count", 0, "cannot invent fit"),
                                     ("new_forecasts_evidenced", True, "cannot invent fit"),
-                                    ("independent_native_readback_performed", True, "independently verified")):
+                                    ("independent_invocation_receipt_readback_performed", False, "readback and failed diagnostic")):
             with self.subTest(key=key):
                 data = copy.deepcopy(self.data)
                 data["r5_operational_execution"][key] = value
                 with self.assertRaisesRegex(ValueError, message):
+                    validate(data)
+
+
+    def test_startup_phase_zero_counters_do_not_fill_unknown_owner_counters(self):
+        data = copy.deepcopy(self.data)
+        self.assertEqual(data["r5_operational_execution"]["startup_phase"]["scientific_dispatches"], 0)
+        data["r5_operational_execution"]["global_fit_counts_complete"] = True
+        with self.assertRaisesRegex(ValueError, "complete owner fit accounting"):
+            validate(data)
+
+    def test_retained_prior_fits_cannot_be_recounted_in_later_metadata_resume(self):
+        data = copy.deepcopy(self.data)
+        self.assertEqual(data["r4_owner_execution"]["new_estimator_fits"], 593)
+        self.assertEqual(data["r4_newer_checkpoint"]["new_estimator_fits"], 0)
+        data["r4_newer_checkpoint"]["new_estimator_fits"] = 593
+        with self.assertRaisesRegex(ValueError, "historical fits cannot"):
+            validate(data)
+
+    def test_selected_checkpoint_cannot_claim_physical_return_or_live_process(self):
+        for key in ("physical_return_integrity_verified", "all_segments_expanded",
+                    "present_process_liveness_established", "new_current_forecasts_established"):
+            with self.subTest(key=key):
+                data = copy.deepcopy(self.data)
+                data["r4_newer_checkpoint"][key] = True
+                with self.assertRaisesRegex(ValueError, "cannot establish a full return"):
                     validate(data)
 
 
