@@ -12,6 +12,30 @@ class PublicBoardBoundaryTests(unittest.TestCase):
     def setUpClass(cls):
         cls.data = json.loads(DATA.read_text())
 
+    def test_shared_oom_event_cannot_be_promoted_to_exact_child_kill_cause(self):
+        data = copy.deepcopy(self.data)
+        data["latest_operational_update"]["memory_evidence"]["exact_child_termination_cause_established"] = True
+        with self.assertRaisesRegex(ValueError, "shared cgroup OOM"):
+            validate(data)
+
+    def test_replacement_cannot_be_ready_without_native_and_delivery_evidence(self):
+        data = copy.deepcopy(self.data)
+        data["latest_operational_update"]["replacement"]["owner_launch_ready"] = True
+        with self.assertRaisesRegex(ValueError, "replacement readiness"):
+            validate(data)
+
+    def test_injury_missing_rows_cannot_disappear_from_denominator(self):
+        data = copy.deepcopy(self.data)
+        data["latest_operational_update"]["injury_source_coverage"]["current"]["missing_report_rows"] -= 1
+        with self.assertRaisesRegex(ValueError, "injury coverage"):
+            validate(data)
+
+    def test_saved_checkpoint_zero_is_not_final_owner_fit_count(self):
+        data = copy.deepcopy(self.data)
+        data["latest_operational_update"]["checkpoint"]["final_post_checkpoint_global_fit_counts"] = 0
+        with self.assertRaisesRegex(ValueError, "final global fit"):
+            validate(data)
+
     def test_observed_manifest_and_week_are_preserved(self):
         data = validate(self.data)
         self.assertEqual(len(data["games"]), 1200)

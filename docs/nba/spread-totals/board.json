@@ -1,10 +1,10 @@
 {
   "schema": "public.nba.spread_totals.v1",
   "owner": "NBA",
-  "release": "B120 R6 ready for user launch · R5 failure retained · B119 stale saved outlooks",
+  "release": "B120 R6 interrupted · R7 in preparation · B119 stale saved outlooks",
   "source_observed_at_utc": "2026-11-25T19:34:47.323874+00:00",
   "market_comparison_asof_utc": "2026-11-25T19:33:33.256583Z",
-  "publication_status": "Public status snapshot published on Site version 9, November 29 at 6:29 PM Pacific. R6 preparation and delivery are now verified; the next source/hosting publication has a separate receipt. Forecast and source clocks remain unchanged.",
+  "publication_status": "NBA incident and source-coverage status reviewed November 30 at 1:09 PM Pacific. The last verified hosted snapshot is Site version 10 from November 29 at 7:05 PM Pacific; publication of this revision has a separate receipt. Forecast, calendar and quote clocks remain unchanged.",
   "research_status": "PARTIAL_RESUMABLE",
   "production_model_deployment": "NOT_PERFORMED",
   "selection_uses_test_labels": false,
@@ -181220,5 +181220,85 @@
     "new_current_forecasts_established": false,
     "earlier_fit_counts_are_historical": true,
     "provider_request_counters_not_recounted": true
+  },
+  "latest_operational_update": {
+    "schema": "public.nba.operational_checkpoint.v1",
+    "reviewed_at_utc": "2026-11-30T21:09:30.414915+00:00",
+    "release": "B120 R6",
+    "status": "SIGKILL_PARTIAL_RESUMABLE",
+    "last_stage": "B110_MARKET_FEATURE_SHARDS",
+    "last_stage_label": "Market feature preparation",
+    "supervision_started_at_utc": "2026-11-30T19:31:22.570463Z",
+    "exit_observed_at_utc": "2026-11-30T20:46:12.027656Z",
+    "child_returncode": -9,
+    "exit_code": 137,
+    "diagnostic_return_status": "COMPACT_DIAGNOSTIC_LOCAL_AND_REMOTE_VERIFIED",
+    "scientific_campaign_complete": false,
+    "new_current_forecasts_established": false,
+    "checkpoint": {
+      "updated_at_utc": "2026-11-30T20:41:29.342205Z",
+      "new_estimator_fits": 0,
+      "new_calibration_fits": 0,
+      "new_residual_distribution_fits": 0,
+      "reused_estimator_fits": 0,
+      "reused_calibration_fits": 0,
+      "reused_residual_distribution_fits": 0,
+      "fit_counts_complete_for_checkpoint": true,
+      "scope": "LATEST_DURABLE_CHECKPOINT_CURRENT_INVOCATION_ONLY",
+      "final_post_checkpoint_global_fit_counts": null,
+      "earlier_completed_fits_preserved": true
+    },
+    "memory_evidence": {
+      "observed_cpu_identities": 16,
+      "instance_memory_class_gib": 32,
+      "cgroup_peak_bytes": 31585574912,
+      "cgroup_oom_kill_delta_during_supervision": 1,
+      "exact_child_termination_cause_established": false,
+      "scope": "SHARED_CGROUP_NOT_EXACT_KILLED_PID_ATTRIBUTION"
+    },
+    "injury_source_coverage": {
+      "current": {
+        "observed_at_utc": "2026-11-30T19:59:10.595284+00:00",
+        "population_games": 1226,
+        "team_horizon_rows": 4904,
+        "named_status_rows": 202,
+        "pending_report_rows": 32,
+        "missing_report_rows": 4670,
+        "complete_team_injury_lists_proved": false,
+        "historical_possession_proved_by_named_status_count": false,
+        "missing_means_healthy": false
+      },
+      "historical": {
+        "observed_at_utc": "2026-11-24T23:21:50.220160+00:00",
+        "population_games": 3889,
+        "team_horizon_rows": 15556,
+        "named_status_rows": 312,
+        "pending_report_rows": 376,
+        "missing_report_rows": 14868,
+        "complete_team_injury_lists_proved": false,
+        "historical_possession_proved_by_named_status_count": false,
+        "missing_means_healthy": false
+      }
+    },
+    "replacement": {
+      "release_label": "B120 R7",
+      "status": "IN_PREPARATION",
+      "status_label": "In preparation",
+      "owner_launch_ready": false,
+      "native_qualification_status": "NOT_COMPLETE",
+      "canonical_delivery_status": "NOT_COMPLETE",
+      "verified_at_utc": null,
+      "main_owner_run_launched_by_preparer": false,
+      "new_forecasts_issued": 0,
+      "summary": "R7 is being prepared to resume valid completed work with memory-aware execution across the listed instance sizes. Native qualification and final delivery must pass before owner launch. The user launches the main run. No new model forecasts are established by preparation."
+    },
+    "saved_forecasts_reissued_by_publication": false,
+    "provider_quotes_refreshed_by_publication": false,
+    "saved_forecast_week": {
+      "start_pacific": "2026-11-23",
+      "end_pacific": "2026-11-29",
+      "new_week_forecasts_verified": false
+    },
+    "summary": "The user-launched R6 process was killed with signal 9 (exit 137) during market feature preparation on November 30. A compact diagnostic return is preserved and verified; the scientific campaign remains incomplete. The newest saved checkpoint records zero new estimator, calibration or residual fits in that invocation. Earlier completed fitted work remains preserved."
   }
 }

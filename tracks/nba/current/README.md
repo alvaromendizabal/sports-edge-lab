@@ -1,4 +1,31 @@
-# NBA Spread & Totals — R6 ready for user launch
+# NBA Spread & Totals — R6 interrupted; R7 in preparation
+
+The user-launched **B120 R6 process was killed with signal 9, exit 137**, during `B110_MARKET_FEATURE_SHARDS` on **November 30 at 12:46 PM Pacific**. The compact diagnostic return was preserved with local and remote verification. The scientific campaign remains partial and resumable.
+
+The latest durable checkpoint, **November 30 at 12:41 PM Pacific**, records **zero new estimator, calibration or residual-distribution fits**, and zero fit-reuse credit, in that invocation. Those counts are scoped to the saved checkpoint. The supervisor's final post-checkpoint global fit counters remain unavailable. Earlier completed model artifacts and the historical R4 fit totals remain preserved; none becomes new R6 work.
+
+The supervisor recorded **one additional cgroup OOM kill during its interval** on the observed **16-CPU, 32-GiB instance**, with a cgroup memory peak of **31,585,574,912 bytes (29.42 GiB)**. The shared cgroup counter does not identify the killed PID. Signal 9 and exit 137 are separately verified; exact kernel attribution remains unavailable.
+
+## Injury coverage is incomplete
+
+| Source receipt | Named-status team/horizon rows | Report pending | No authenticated pregame rows | Full row denominator |
+|---|---:|---:|---:|---:|
+| Current application, November 30 at 11:59 AM Pacific | 202 | 32 | 4,670 | 4,904 |
+| Historical research, November 24 at 3:21 PM Pacific | 312 | 376 | 14,868 | 15,556 |
+
+The denominators count both teams at T−60 and T−120. Named player statuses establish neither complete team injury lists nor historical possession before tip. Missing reports never imply a healthy team; unresolved player identity and actual model-input application remain separate qualifications.
+
+**R7 is in preparation.** Native qualification and final delivery must pass before the main owner launch. The user launches main, which must resolve the newest durable checkpoint and reuse valid completed work.
+
+## Forecast and publication clocks
+
+The retained public forecast week is **November 23–29**, with 48 saved games. **New-week forecasts for November 30–December 6 are not verified here.** Saved model values and issue times, the November 27 official calendar check, the November 27 Kalshi capture, every contract alternative and the historical role metrics remain unchanged. A current incident review does not refresh those forecasts or establish right-before-game market coverage.
+
+The last verified hosted status is **Site version 10**, deployed November 29 at **7:05 PM Pacific**, from source `f995a0bcc97df9156a56a7c7a691dda98727a6a8`; its GitHub publication was [PR 481](https://github.com/alvaromendizabal/sports-edge-lab/pull/481). This new source revision has separate publication evidence. No current research completion or new forecasts are claimed.
+
+---
+
+# Dated R6 preparation before the November 30 owner failure
 
 **R6 is verified and delivered for the user to launch. All four native stages passed, including 321 engineering tests, and the exact prepare-only command passed. Final delivery verified installed files, the complete preparation archive and one guarded prepared-release update at 2026-11-30 03:00:32 UTC. All six scientific controls were unchanged. The guarded command has been delivered; the assistant did not launch main. Main must resolve the newest durable checkpoint and satisfy scientific work/occupancy gates when the user starts it. No new current-game forecasts are established; saved values retain their original clocks.**
 
