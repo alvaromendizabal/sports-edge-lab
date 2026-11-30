@@ -321,6 +321,69 @@ def validate_newer_checkpoint(data):
         raise ValueError("verified return, newer checkpoint and failed R5 clocks must remain ordered")
 
 
+def validate_latest_operational_update(data):
+    """Separate a killed owner, saved checkpoint, source gaps and preparation."""
+    latest = data.get("latest_operational_update")
+    if latest is None:
+        return
+    if (latest.get("schema") != "public.nba.operational_checkpoint.v1"
+            or latest.get("release") != "B120 R6"
+            or latest.get("status") != "SIGKILL_PARTIAL_RESUMABLE"
+            or latest.get("child_returncode") != -9 or latest.get("exit_code") != 137
+            or latest.get("last_stage") != "B110_MARKET_FEATURE_SHARDS"):
+        raise ValueError("latest owner must preserve its observed signal and stage")
+    for key in ("scientific_campaign_complete", "new_current_forecasts_established",
+                "saved_forecasts_reissued_by_publication", "provider_quotes_refreshed_by_publication"):
+        if latest.get(key) is not False:
+            raise ValueError("incident publication cannot complete research or refresh forecasts")
+    checkpoint = latest["checkpoint"]
+    if (checkpoint.get("scope") != "LATEST_DURABLE_CHECKPOINT_CURRENT_INVOCATION_ONLY"
+            or checkpoint.get("fit_counts_complete_for_checkpoint") is not True
+            or checkpoint.get("final_post_checkpoint_global_fit_counts") is not None
+            or checkpoint.get("earlier_completed_fits_preserved") is not True):
+        raise ValueError("checkpoint counters cannot become final global fit accounting")
+    for key in ("new_estimator_fits", "new_calibration_fits", "new_residual_distribution_fits",
+                "reused_estimator_fits", "reused_calibration_fits", "reused_residual_distribution_fits"):
+        if checkpoint.get(key) != 0:
+            raise ValueError("latest checkpoint cannot claim historical fits as new work")
+    clocks = [parse_time(latest["supervision_started_at_utc"]), parse_time(checkpoint["updated_at_utc"]),
+              parse_time(latest["exit_observed_at_utc"]), parse_time(latest["reviewed_at_utc"])]
+    if any(value.tzinfo is None for value in clocks) or clocks != sorted(clocks):
+        raise ValueError("latest execution and checkpoint clocks must stay ordered")
+    memory = latest["memory_evidence"]
+    if (memory.get("cgroup_oom_kill_delta_during_supervision") != 1
+            or memory.get("exact_child_termination_cause_established") is not False
+            or memory.get("scope") != "SHARED_CGROUP_NOT_EXACT_KILLED_PID_ATTRIBUTION"):
+        raise ValueError("shared cgroup OOM evidence cannot identify the killed process")
+    for coverage in latest["injury_source_coverage"].values():
+        counts = [coverage.get(key) for key in ("named_status_rows", "pending_report_rows", "missing_report_rows")]
+        if (any(type(count) is not int or count < 0 for count in counts)
+                or sum(counts) != coverage.get("team_horizon_rows")
+                or coverage["team_horizon_rows"] != coverage["population_games"] * 2 * 2):
+            raise ValueError("injury coverage must retain every team and horizon including gaps")
+        if any(coverage.get(key) is not False for key in ("complete_team_injury_lists_proved",
+                "historical_possession_proved_by_named_status_count", "missing_means_healthy")):
+            raise ValueError("named injury rows cannot establish complete or historical availability")
+    replacement = latest["replacement"]
+    if (replacement.get("main_owner_run_launched_by_preparer") is not False
+            or replacement.get("new_forecasts_issued") != 0):
+        raise ValueError("replacement preparation cannot claim main research or new forecasts")
+    if replacement.get("owner_launch_ready"):
+        if (replacement.get("status") != "PREPARED_AND_VERIFIED_USER_LAUNCH_READY"
+                or replacement.get("native_qualification_status") != "PASS"
+                or replacement.get("canonical_delivery_status") != "PASS"
+                or not replacement.get("verified_at_utc")
+                or len(replacement.get("canonical_executable_sha256", "")) != 64):
+            raise ValueError("replacement readiness needs native qualification and exact verified delivery")
+    elif replacement.get("status") != "IN_PREPARATION" or replacement.get("verified_at_utc") is not None:
+        raise ValueError("unfinished replacement must remain in preparation")
+
+
+try:
+    from .current_week_schedule import validate_current_week_schedule
+except ImportError:
+    from current_week_schedule import validate_current_week_schedule
+
 def validate(data):
     if data.get("schema") != "public.nba.spread_totals.v1":
         raise ValueError("sanitized NBA board schema required")
@@ -333,6 +396,7 @@ def validate(data):
     validate_owner_execution(data)
     validate_failed_launch(data)
     validate_newer_checkpoint(data)
+    validate_latest_operational_update(data)
     freshness = data.get("forecast_freshness")
     if freshness is not None:
         if (freshness.get("schema") != "public.nba.saved_forecast_freshness.v1"
@@ -378,6 +442,7 @@ def validate(data):
     if sum(r["completed"] for r in games) != data["completed_games"]:
         raise ValueError("completed game denominator differs")
     validate_week_calendar(data)
+    validate_current_week_schedule(data)
     validate_observed_contracts(data)
     for game in games:
         if game["season"] != "2026-27":

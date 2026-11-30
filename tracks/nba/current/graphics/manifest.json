@@ -1,6 +1,6 @@
 {
   "schema": "public.nba.phone_graphics.v1",
-  "source_projection_sha256": "05daaee6922deda90e6996bf77d2a36bad0cba706c457f09581e582ae921b9d8",
+  "source_projection_sha256": "b813f195436d786ccdcef805823d4f75087c0d406c281ec939625c241e0101b8",
   "games": 48,
   "images": [
     {
@@ -8,7 +8,7 @@
       "game_ids": [],
       "width": 1080,
       "height": 1920,
-      "sha256": "8f22d63a4dc5aec8a19109e6ac9e5b40f6659b379f8b64815857e682a419c836"
+      "sha256": "e1c35bd849047a0f44b873f5792e0e14ba12aa52903c342dccdf70544c5090af"
     },
     {
       "file": "nba_2026-11-23_page_01.png",
@@ -21,7 +21,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "ee03c95d55f5958ced5833d44d83d396aa18eb4873b6670842c6560172242086"
+      "sha256": "cd763da3046011d9dc55eab4c844aee4b8b88d62e3191a059a799a1d6dbd7b61"
     },
     {
       "file": "nba_2026-11-23_page_02.png",
@@ -34,7 +34,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "a468449f80221b9c018e1139587be10a44f922a54e30af7878bb42e48e2d2a03"
+      "sha256": "f0ef3a306b05f5a29fffd474d4cfcd390d834b6f7196b133c091782fd93acef3"
     },
     {
       "file": "nba_2026-11-24_page_01.png",
@@ -45,7 +45,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "123e00b2996ad09a74cbeef9efa24a1e4b443af32a4ea08ed6869bf3dd67ed8e"
+      "sha256": "5b5c1c917e4d91412f71e983aa10f161dc1f30e17cb8ff7db9fd0a30aa103cd0"
     },
     {
       "file": "nba_2026-11-25_page_01.png",
@@ -58,7 +58,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "c0ee6617789753e35a1c0f6f404114f0e97f34ac209b3657652259d17e7e76ff"
+      "sha256": "78f7c54c232edc1eccad7591ae2e57edd9706c5b8de17ad19478233b71c38a71"
     },
     {
       "file": "nba_2026-11-25_page_02.png",
@@ -70,7 +70,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "540a86b193e2267787fafd1c1c27bcb8265234af14fdc2a521f20ca9a3a8175d"
+      "sha256": "5bed88471566c54d5a9213f15615bf17038802c1143298dc0269c05de8b4946d"
     },
     {
       "file": "nba_2026-11-27_page_01.png",
@@ -83,7 +83,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "75693584a68c9e59a8b08656eeeeac7c48307a3bd85df24d8938b17bd35398ef"
+      "sha256": "3a10de844d953fcfafa98c12955f660d3f8f1eed3088b2df445d32cf4dde3069"
     },
     {
       "file": "nba_2026-11-27_page_02.png",
@@ -96,7 +96,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "947874de3d4fb7305e973c12dd2f3e87586ed43a6afda16fe49dc89172e319f0"
+      "sha256": "6cb24acfed0f2c38913b1da5e241dbe77c10a827777150111707c8de0455ed43"
     },
     {
       "file": "nba_2026-11-27_page_03.png",
@@ -105,7 +105,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "05a3ed8b1169f50f6b49ad2dc5f49f34c6506d0f428aa7674d534c3706099168"
+      "sha256": "76ba815ff7ba84310ac6e93da36d3cb7a23cb26b0f97f511fcf124a710dbafb1"
     },
     {
       "file": "nba_2026-11-28_page_01.png",
@@ -118,7 +118,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "55f4bb6fb6010a3bd2410be469dcd52ce003d4973ad42a9a245f6ca161a3653c"
+      "sha256": "a985c1c76218b3a01b4eb4532b8383f00b783de3020a424b143518430e5dc969"
     },
     {
       "file": "nba_2026-11-29_page_01.png",
@@ -131,7 +131,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "e9ecce1d36f1bdc4aebe34ecf45602fc8bf97d37165f33b9e9c879a0c21e3711"
+      "sha256": "cbb3f85b6ac981dcdfe8476a0659459cf2b05d81a3d7f8626011d85bb0d8705a"
     },
     {
       "file": "nba_2026-11-29_page_02.png",
@@ -144,12 +144,12 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "99d71a94f45ddb42697d544a64b77fed52051d8d0cb8aacb65c6a40de241bd3e"
+      "sha256": "2e9feef729187b29860a91b7c16fb4e65a0ba401faefb115654cca5f3f9ea3c5"
     }
   ],
-  "snapshot_label": "B119 stale saved outlooks \u00b7 B120 R6 \u00b7 ready for user launch",
-  "owner_status_asof_utc": "2026-11-29T01:32:55.819599Z",
-  "owner_status": "R5 launch failed; R4 remains the verified partial scientific result",
+  "snapshot_label": "B119 stale saved outlooks \u00b7 B120 R7 \u00b7 ready for user launch",
+  "owner_status_asof_utc": "2026-11-30T21:09:30.414915+00:00",
+  "owner_status": "R6 interrupted during market preparation; latest checkpoint records zero new fits",
   "r5_operational_execution": {
     "schema": "public.nba.failed_launch.v1",
     "release": "B120 R5",
@@ -363,25 +363,28 @@
     "scope": "Verified R4 owner return; the displayed forecasts remain the separate saved B119 snapshot",
     "main_owner_research_launched_by_observer": false
   },
-  "prepared_execution_status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
+  "prepared_execution_status": "PREPARED_AND_VERIFIED_USER_LAUNCH_READY",
   "prepared_execution_status_asof_utc": "2026-11-30T03:00:32.102418+00:00",
   "next_release_preparation": {
-    "release_label": "B120 R6",
-    "status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
+    "release_label": "B120 R7",
+    "status": "PREPARED_AND_VERIFIED_USER_LAUNCH_READY",
     "status_label": "Ready for user launch",
     "owner_launch_ready": true,
-    "owner_launch_state": "USER_LAUNCH_REQUIRED",
-    "reviewed_at_utc": "2026-11-30T03:02:32.012243+00:00",
-    "verified_at_utc": "2026-11-30T03:00:32.102418+00:00",
     "native_qualification_status": "PASS",
-    "new_forecasts_published": false,
-    "summary": "R6 is verified and delivered for the user to launch. All four native stages passed, including 321 engineering tests, and the exact prepare-only command passed. Final delivery verified installed files, the complete preparation archive and one guarded prepared-release update at 2026-11-30 03:00:32 UTC. All six scientific controls were unchanged. The guarded command has been delivered; the assistant did not launch main. Main must resolve the newest durable checkpoint and satisfy scientific work/occupancy gates when the user starts it. No new current-game forecasts are established; saved values retain their original clocks."
+    "canonical_delivery_status": "PASS",
+    "verified_at_utc": "2026-11-30T22:32:46.546545+00:00",
+    "canonical_executable_sha256": "cb87067e4ab0c38263e73a7f7a65f8dffb60b0a2b822932e01e0304123558b78",
+    "owner_command_sha256": "0065fa94949528dc3af5d8dd8ad2a934c2d8c2e51fc0c35969cf31e5cbea1c2f",
+    "native_engineering_checks_passed": 411,
+    "main_owner_run_launched_by_preparer": false,
+    "new_forecasts_issued": 0,
+    "summary": "R7 is verified and delivered for the user to launch. Native qualification passed 411 engineering checks; exact canonical delivery and the prepared-release update passed. The launcher resolves the newest durable checkpoint again and resumes compatible completed work. Worker admission uses available CPU and memory within the 4\u201336 owner ceiling. The complete research campaign on the 16-GiB instance has not been established by preparation. The user launches the main run. Current model forecasts remain the saved issues until a new owner return establishes newer forecasts."
   },
   "R1_owner_results_included": false,
   "R1_operational_status_included": true,
   "R1_new_forecasts_included": false,
   "prior_publication_tasks_recovered": 2140,
-  "new_owner_campaign_fits": 593,
+  "new_owner_campaign_fits": 0,
   "new_fits_by_graphics_generation": 0,
   "r4_owner_execution": {
     "schema": "public.nba.verified_partial_execution.v1",
@@ -519,7 +522,7 @@
     "SCHEDULED": 26
   },
   "full_season_census_refreshed": false,
-  "publication_status": "Public status snapshot published on Site version 9, November 29 at 6:29 PM Pacific. R6 preparation and delivery are now verified; the next source/hosting publication has a separate receipt. Forecast and source clocks remain unchanged.",
+  "publication_status": "R7 owner preparation and delivery verified 2026-11-30T22:32:46.546545+00:00. Historical hosting observation: prior Site version 10 succeeded 2026-11-30T03:05:57.472007+00:00. That prior deployment is not evidence of this R7 revision being published; the R7 publication result is recorded separately. Forecast, calendar and quote clocks retain their original values.",
   "public_site_url": "https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site",
   "public_graphics_url": "https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/graphics/index.html",
   "initial_hosting_verification": {
@@ -528,5 +531,89 @@
     "initial_site_version": 1,
     "initial_site_source_commit": "e5d3c979b62881348eadce8d794ccced4a6ab0de",
     "scope": "INITIAL_PUBLIC_SNAPSHOT_DEPLOYMENT; NO_RESEARCH_OR_SOURCE_REFRESH"
-  }
+  },
+  "latest_operational_update": {
+    "schema": "public.nba.operational_checkpoint.v1",
+    "reviewed_at_utc": "2026-11-30T21:09:30.414915+00:00",
+    "release": "B120 R6",
+    "status": "SIGKILL_PARTIAL_RESUMABLE",
+    "last_stage": "B110_MARKET_FEATURE_SHARDS",
+    "last_stage_label": "Market feature preparation",
+    "supervision_started_at_utc": "2026-11-30T19:31:22.570463Z",
+    "exit_observed_at_utc": "2026-11-30T20:46:12.027656Z",
+    "child_returncode": -9,
+    "exit_code": 137,
+    "diagnostic_return_status": "COMPACT_DIAGNOSTIC_LOCAL_AND_REMOTE_VERIFIED",
+    "scientific_campaign_complete": false,
+    "new_current_forecasts_established": false,
+    "checkpoint": {
+      "updated_at_utc": "2026-11-30T20:41:29.342205Z",
+      "new_estimator_fits": 0,
+      "new_calibration_fits": 0,
+      "new_residual_distribution_fits": 0,
+      "reused_estimator_fits": 0,
+      "reused_calibration_fits": 0,
+      "reused_residual_distribution_fits": 0,
+      "fit_counts_complete_for_checkpoint": true,
+      "scope": "LATEST_DURABLE_CHECKPOINT_CURRENT_INVOCATION_ONLY",
+      "final_post_checkpoint_global_fit_counts": null,
+      "earlier_completed_fits_preserved": true
+    },
+    "memory_evidence": {
+      "observed_cpu_identities": 16,
+      "instance_memory_class_gib": 32,
+      "cgroup_peak_bytes": 31585574912,
+      "cgroup_oom_kill_delta_during_supervision": 1,
+      "exact_child_termination_cause_established": false,
+      "scope": "SHARED_CGROUP_NOT_EXACT_KILLED_PID_ATTRIBUTION"
+    },
+    "injury_source_coverage": {
+      "current": {
+        "observed_at_utc": "2026-11-30T19:59:10.595284+00:00",
+        "population_games": 1226,
+        "team_horizon_rows": 4904,
+        "named_status_rows": 202,
+        "pending_report_rows": 32,
+        "missing_report_rows": 4670,
+        "complete_team_injury_lists_proved": false,
+        "historical_possession_proved_by_named_status_count": false,
+        "missing_means_healthy": false
+      },
+      "historical": {
+        "observed_at_utc": "2026-11-24T23:21:50.220160+00:00",
+        "population_games": 3889,
+        "team_horizon_rows": 15556,
+        "named_status_rows": 312,
+        "pending_report_rows": 376,
+        "missing_report_rows": 14868,
+        "complete_team_injury_lists_proved": false,
+        "historical_possession_proved_by_named_status_count": false,
+        "missing_means_healthy": false
+      }
+    },
+    "replacement": {
+      "release_label": "B120 R7",
+      "status": "PREPARED_AND_VERIFIED_USER_LAUNCH_READY",
+      "status_label": "Ready for user launch",
+      "owner_launch_ready": true,
+      "native_qualification_status": "PASS",
+      "canonical_delivery_status": "PASS",
+      "verified_at_utc": "2026-11-30T22:32:46.546545+00:00",
+      "canonical_executable_sha256": "cb87067e4ab0c38263e73a7f7a65f8dffb60b0a2b822932e01e0304123558b78",
+      "owner_command_sha256": "0065fa94949528dc3af5d8dd8ad2a934c2d8c2e51fc0c35969cf31e5cbea1c2f",
+      "native_engineering_checks_passed": 411,
+      "main_owner_run_launched_by_preparer": false,
+      "new_forecasts_issued": 0,
+      "summary": "R7 is verified and delivered for the user to launch. Native qualification passed 411 engineering checks; exact canonical delivery and the prepared-release update passed. The launcher resolves the newest durable checkpoint again and resumes compatible completed work. Worker admission uses available CPU and memory within the 4\u201336 owner ceiling. The complete research campaign on the 16-GiB instance has not been established by preparation. The user launches the main run. Current model forecasts remain the saved issues until a new owner return establishes newer forecasts."
+    },
+    "saved_forecasts_reissued_by_publication": false,
+    "provider_quotes_refreshed_by_publication": false,
+    "saved_forecast_week": {
+      "start_pacific": "2026-11-23",
+      "end_pacific": "2026-11-29",
+      "new_week_forecasts_verified": false
+    },
+    "summary": "The user-launched R6 process was killed with signal 9 (exit 137) during market feature preparation on November 30. A compact diagnostic return is preserved and verified; the scientific campaign remains incomplete. The newest saved checkpoint records zero new estimator, calibration or residual fits in that invocation. Earlier completed fitted work remains preserved."
+  },
+  "new_owner_campaign_fit_count_scope": "LATEST_R6_DURABLE_CHECKPOINT_ONLY; FINAL_POST_CHECKPOINT_TOTALS_UNAVAILABLE"
 }

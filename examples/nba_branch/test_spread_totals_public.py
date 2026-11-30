@@ -12,6 +12,44 @@ class PublicBoardBoundaryTests(unittest.TestCase):
     def setUpClass(cls):
         cls.data = json.loads(DATA.read_text())
 
+    def test_shared_oom_event_cannot_be_promoted_to_exact_child_kill_cause(self):
+        data = copy.deepcopy(self.data)
+        data["latest_operational_update"]["memory_evidence"]["exact_child_termination_cause_established"] = True
+        with self.assertRaisesRegex(ValueError, "shared cgroup OOM"):
+            validate(data)
+
+    def test_replacement_cannot_be_ready_without_native_and_delivery_evidence(self):
+        # An invented logical fixture checks each readiness gate independently.
+        # This does not establish or publish an actual delivery receipt.
+        ready = copy.deepcopy(self.data)
+        ready["latest_operational_update"]["replacement"].update(
+            status="PREPARED_AND_VERIFIED_USER_LAUNCH_READY", owner_launch_ready=True,
+            native_qualification_status="PASS", canonical_delivery_status="PASS",
+            verified_at_utc=self.data["latest_operational_update"]["reviewed_at_utc"],
+            canonical_executable_sha256="a" * 64)
+        validate(ready)
+        for key, value in (("status", "IN_PREPARATION"),
+                ("native_qualification_status", "NOT_COMPLETE"),
+                ("canonical_delivery_status", "NOT_COMPLETE"),
+                ("verified_at_utc", None), ("canonical_executable_sha256", "")):
+            with self.subTest(missing_evidence=key):
+                data = copy.deepcopy(ready)
+                data["latest_operational_update"]["replacement"][key] = value
+                with self.assertRaisesRegex(ValueError, "replacement readiness"):
+                    validate(data)
+
+    def test_injury_missing_rows_cannot_disappear_from_denominator(self):
+        data = copy.deepcopy(self.data)
+        data["latest_operational_update"]["injury_source_coverage"]["current"]["missing_report_rows"] -= 1
+        with self.assertRaisesRegex(ValueError, "injury coverage"):
+            validate(data)
+
+    def test_saved_checkpoint_zero_is_not_final_owner_fit_count(self):
+        data = copy.deepcopy(self.data)
+        data["latest_operational_update"]["checkpoint"]["final_post_checkpoint_global_fit_counts"] = 0
+        with self.assertRaisesRegex(ValueError, "final global fit"):
+            validate(data)
+
     def test_observed_manifest_and_week_are_preserved(self):
         data = validate(self.data)
         self.assertEqual(len(data["games"]), 1200)
@@ -242,6 +280,42 @@ class PublicBoardBoundaryTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "cannot establish a full return"):
                     validate(data)
 
+
+
+class CurrentWeekScheduleBoundaryTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(DATA.read_text())
+
+    def test_separate_current_week_keeps_all_visible_games_and_missing_forecasts(self):
+        data = validate(self.data)
+        schedule = data["current_week_schedule"]
+        self.assertEqual(schedule["visible_games"], len(schedule["games"]))
+        self.assertGreaterEqual(schedule["visible_games"], schedule["retained_week_games"])
+        self.assertEqual(len(schedule["date_source_ledger"]), 7)
+        self.assertEqual(data["latest_week_calendar"]["week_start_pacific"], "2026-11-23")
+        self.assertEqual(schedule["week_start_pacific"], "2026-11-30")
+        self.assertTrue(all(row["current_qualified_forecast_status"] == "MISSING" for row in schedule["games"]))
+
+    def test_current_source_capture_cannot_invent_a_forecast(self):
+        data = copy.deepcopy(self.data)
+        data["current_week_schedule"]["games"][0]["win_probability"] = 0.7
+        with self.assertRaisesRegex(ValueError, "source-only row cannot invent"):
+            validate(data)
+
+    def test_current_week_cannot_drop_a_game_or_a_date(self):
+        for key in ("games", "date_source_ledger"):
+            with self.subTest(omitted=key):
+                data = copy.deepcopy(self.data)
+                data["current_week_schedule"][key].pop()
+                with self.assertRaisesRegex(ValueError, "current-week schedule"):
+                    validate(data)
+
+    def test_current_week_requires_separate_timezone_aware_source_clock(self):
+        data = copy.deepcopy(self.data)
+        data["current_week_schedule"]["checked_at_utc"] = "2026-11-30T22:00:00"
+        with self.assertRaisesRegex(ValueError, "timezone-aware source clock"):
+            validate(data)
 
 if __name__ == "__main__":
     unittest.main()
