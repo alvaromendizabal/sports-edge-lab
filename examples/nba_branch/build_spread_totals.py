@@ -379,6 +379,11 @@ def validate_latest_operational_update(data):
         raise ValueError("unfinished replacement must remain in preparation")
 
 
+try:
+    from .current_week_schedule import validate_current_week_schedule
+except ImportError:
+    from current_week_schedule import validate_current_week_schedule
+
 def validate(data):
     if data.get("schema") != "public.nba.spread_totals.v1":
         raise ValueError("sanitized NBA board schema required")
@@ -437,6 +442,7 @@ def validate(data):
     if sum(r["completed"] for r in games) != data["completed_games"]:
         raise ValueError("completed game denominator differs")
     validate_week_calendar(data)
+    validate_current_week_schedule(data)
     validate_observed_contracts(data)
     for game in games:
         if game["season"] != "2026-27":

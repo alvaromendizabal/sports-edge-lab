@@ -27,6 +27,16 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     const page = await context.newPage();
     page.on("pageerror", error => errors.push(error.message));
     await page.goto(url);
+    const currentWeek = board.current_week_schedule;
+    assert.ok(currentWeek, "A separate current-week calendar must remain visible");
+    assert.deepEqual((await page.locator("[data-current-game-id]").evaluateAll(nodes => nodes.map(node => node.dataset.currentGameId))).sort(), currentWeek.game_ids);
+    assert.equal(await page.locator("#current-week-games .forecast .empty").count(), currentWeek.visible_games * 3);
+    assert.match(await page.locator("#current-week-summary").innerText(), /0 current qualified forecasts/);
+    assert.match(await page.locator("#slate-title").innerText(), /Saved outlooks.*November 23–29/);
+    assert.match(await page.locator("#live-board-status").innerText(), /Public board preview/);
+    await page.locator("#current-week").scrollIntoViewIfNeeded();
+    await page.screenshot({ path: path.join(output, "nba-spread-totals-current-week-desktop.png") });
+    checks.push("current_week_all_games_separate_null_forecasts_source_clocks_and_preview_host_status");
     const ownerRun = board.r4_owner_execution;
     assert.match(await page.locator("#checkpoint-fit-counts").innerText(), /0 new fits.*0 fit-reuse credit/);
     assert.match(await page.locator("#checkpoint-return-status").innerText(), /Physical return pending/);
@@ -113,6 +123,9 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto(url);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    assert.equal(await page.locator("[data-current-game-id]").count(), currentWeek.visible_games);
+    await page.locator("#current-week").scrollIntoViewIfNeeded();
+    await page.screenshot({ path: path.join(output, "nba-spread-totals-current-week-mobile.png") });
     await page.locator("#execution").scrollIntoViewIfNeeded();
     assert.ok(await page.locator("#owner-run-clocks").evaluate(element => parseFloat(getComputedStyle(element).fontSize) >= 14));
     await page.screenshot({ path: path.join(output, "nba-spread-totals-owner-status-mobile.png") });
@@ -130,8 +143,9 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     const result = { status: "PASS", browser_version: await browser.version(), checks,
       displayed_upcoming_games: upcoming.length, full_week_games: week.length,
       full_observed_season_games: board.games.length, captured_contracts: observations.length,
+      current_week_visible_games: currentWeek.visible_games, current_week_qualified_forecasts: 0,
       remote_page_requests: remoteRequests, new_model_fits: 0,
-      screenshots: ["nba-spread-totals-desktop.png", "nba-spread-totals-mobile-contract.png",
+      screenshots: ["nba-spread-totals-current-week-desktop.png", "nba-spread-totals-current-week-mobile.png", "nba-spread-totals-desktop.png", "nba-spread-totals-mobile-contract.png",
         "nba-spread-totals-owner-status-desktop.png", "nba-spread-totals-owner-status-mobile.png"] };
     fs.writeFileSync(path.join(output, "nba-spread-totals-browser-result.json"), JSON.stringify(result, null, 2) + "\n");
     console.log(JSON.stringify(result, null, 2));
