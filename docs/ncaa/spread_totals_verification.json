@@ -1,403 +1,128 @@
 {
-  "all_3910_game_rows_unchanged": true,
-  "base_main": "554ce1bfdbfadda169fe068ddfe109c92062c3f3",
-  "browser_verification": {
-    "current_interactive_browser_pass_claimed": false,
-    "existing_preview_preserved": true,
-    "other_owner_changed": false,
-    "public_host_browser_verification_recorded_separately_after_actual_deployment": true,
-    "status": "DEFERRED_EXISTING_MANAGED_PREVIEW_BELONGS_TO_ACTIVE_NFL_PROJECT"
-  },
+  "schema": "sel.ncaa.r57.public_projection_verification.v1",
+  "status": "SEMANTIC_PROJECTION_AND_VISUAL_BROWSER_CHECKS_VERIFIED",
+  "reviewed_at": "2026-11-30T22:03:01.501437+00:00",
+  "previous_site_version": 60,
   "current_forecasts_verified": 0,
-  "diagnostic_fit_credit_scope": "Two historical diagnostic fits belong to the R56 preparation; this public rendering performs zero fits and grants no current forecast or main-campaign fit credit.",
-  "engineering_checks": {
-    "failed": 0,
-    "git_diff_check": "PASS_SCOPED_NO_INDEX_DIFF_CHECK",
-    "javascript_syntax": "PASS",
-    "passed": 8,
-    "scope": "Exact3910-row preservation, declared Pacific week, unavailable forecasts, R55 failed-return and typed fit scope, separate R56 source519 native checks plus actual installed-launch PASS and two historical diagnostic fits with zero main-owner credit, accessible fallback, source-clock distinction and privacy.",
-    "skipped": 0,
-    "unittest_cases": 8
+  "all_3910_game_rows_unchanged": true,
+  "game_rows_sha256": "acf8b1b879793e5b59df1198507695174fce8b78e3ca45f4f8fea22289a26bda",
+  "week": {
+    "week_start_pacific": "2026-11-30",
+    "week_end_pacific": "2026-12-06",
+    "week_captured_rows": 706,
+    "week_captured_men_rows": 361,
+    "week_captured_women_rows": 345,
+    "week_official_completeness": false
   },
-  "exact_head_ci": "RECORDED_SEPARATELY_AFTER_ACTUAL_PR_HEAD_CHECKS",
-  "existing_pinned_schedule_S3_gets": 5,
-  "existing_pinned_schedule_full_logical_hash_verified": true,
-  "game_rows_sha256": "93517097ba01cc9956b77d2e133f3e445ac3c05be8d50ae0846fa5a2c7c5ca50",
-  "graphics": {
-    "artifacts": {
-      "spread_totals_desktop.png": {
-        "bytes": 138101,
-        "sha256": "8fc10c8a765245014441982d753b1b3006c6d9adb1636664048d3305888d21c6"
+  "source_cutoff_unchanged": "2026-11-25T04:21:26.822412+00:00",
+  "source_requests": 0,
+  "model_fits": 0,
+  "new_forecasts": 0,
+  "candidate_predictions_added": 0,
+  "publication_performed_by_builder": false,
+  "privacy": {
+    "native_contract_rows_public": 0,
+    "native_quote_arrays_public": false,
+    "credentials_public": false
+  },
+  "browser_verification": {
+    "schema": "sel.ncaa.r57.browser_observation.v1",
+    "status": "VISUAL_RESPONSIVE_BROWSER_CHECKS_VERIFIED",
+    "current_interactive_browser_pass_claimed": true,
+    "observer": "root agent via live cloud browser preview",
+    "scope": "Root visually reviewed exact final HTML SHA aebc2d86c5883da98bfad784b3884ab4f6d1be46a40902ad13988cf003642b4c in390 and700 CSS-pixel viewports. Both rendered cleanly with Prepared for your launch,583 native engineering cases,the November24 8:21 p.m.Pacific source cutoff,and Preview / copy. Women returned345 in both frames and Both706. Evidence & gaps correctly showed a separate injury challenger and no current qualified forecasts. No visible overlap was observed. Earlier desktop layout review remains separately recorded.",
+    "viewports_css_pixels": [
+      390,
+      700
+    ],
+    "actual_iPhone_device_test": false,
+    "automated_overflow_measurement": false,
+    "filter_counts": {
+      "women": 345,
+      "both": 706
+    },
+    "observed_artifact_pins": {
+      "index.html": {
+        "bytes": 279790,
+        "sha256": "aebc2d86c5883da98bfad784b3884ab4f6d1be46a40902ad13988cf003642b4c"
+      },
+      "spread_totals.html": {
+        "bytes": 279790,
+        "sha256": "aebc2d86c5883da98bfad784b3884ab4f6d1be46a40902ad13988cf003642b4c"
       },
       "spread_totals_phone.png": {
-        "bytes": 179987,
-        "sha256": "4be4801b2c3e2f3c3d622aefbed691f95980faf51e54e1981543ec233ea6027b"
+        "bytes": 734343,
+        "sha256": "d48a76951da96b367ee1118e5ff0a6e1faef4fb23acbb7e3950d9258fa4c6f4a"
+      },
+      "spread_totals_desktop.png": {
+        "bytes": 197234,
+        "sha256": "afe8174b49db76cacf49e3a6d9144eaced5f7a1799ef82d1bc3c7b45731eccfd"
       }
     },
-    "method": "Deterministic authored data infographic; not a browser screenshot",
-    "visual_review": "PASS_LOCAL_PHONE_AND_DESKTOP_LAYOUT_REVIEW"
+    "post_observation_minor_edits": "QA and publication sidecar metadata may be refreshed with the frozen preparation time; exact reviewed HTML and PNG bytes remain unchanged.",
+    "final_release_status_rerender_review_required": false,
+    "final_observation_recorded_at_utc": "2026-11-30T22:05:41.153471+00:00"
   },
-  "historical_champions_preserved": true,
-  "hosting_verification": "BUILD_TIME_STATE; CURRENT_DEPLOYMENT_REQUIRES_SEPARATE_TERMINAL_PROVIDER_RECEIPT",
-  "last_verified_public_deployment": {
-    "completed_at": "2026-11-29T06:38:53.053945+00:00",
-    "deployment_id": "appgdep_6b0bc874283c819186e3c540e41958fa",
-    "scope": "Prior Site59 publication; this verified local source needs a separate terminal deployment receipt.",
-    "source_commit_sha": "8c35fb695acd95048494dcbdf70c6182e10ce124",
-    "status": "succeeded",
-    "url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
-    "version_number": 59
-  },
-  "latest_ncaa_source_checked": "e751ce9a81413f9cc26cb49d4459f66a7d92367a",
-  "latest_remote_main_checked": "554ce1bfdbfadda169fe068ddfe109c92062c3f3",
-  "new_model_fits_by_this_review": 0,
-  "new_provider_source_retrievals_by_this_review": 0,
-  "next_release_preparation": {
-    "actual_production_diagnostic": {
-      "calibration_fits": 0,
-      "official_champion_changes": 0,
-      "owner_campaigns": 0,
-      "scope": "TWO_HISTORICAL_2024_25_BASELINE_CELLS; NO_GRAPH_LIFT_OR_CURRENT_FORECAST_CREDIT",
-      "source_observation_clocks_unchanged": true,
-      "status": "PASS_CLOSED",
-      "target_fits": 2
-    },
-    "engineering_cases_verified": 519,
-    "final_launch_prepare_report_bytes": 107383,
-    "final_launch_prepare_report_sha256": "36d66647df0ddcc7ac2159eaf54ad7ba8b861771dfb0c73e9997db01a1752f69",
-    "final_launch_prepare_status": "PASS",
-    "graphic_note": "519 native checks \u00b7 2 diagnostic fits",
-    "graphic_title": "Owner command ready",
-    "latest_native_attempt": {
-      "activity_scope": "SOURCE_ENGINEERING_QUALIFICATION_ONLY",
-      "completed_at": "2026-11-30T02:33:25Z",
-      "control_pointer_mutations": 0,
-      "engineering_cases_verified": 519,
-      "native_artifacts_read_back": 27,
-      "native_resource_guard_closed": true,
-      "owner_runs_launched": 0,
-      "scientific_fits": 0,
-      "status": "PASS_ACTUAL_SOURCE_ENGINEERING_ONLY",
-      "warm_probe_new_fixture_cases": 0,
-      "warm_probe_reused_cases": 514
-    },
-    "main_owner_run_launched_by_this_preparation": false,
-    "native_acceptance_report_bytes": 187131,
-    "native_acceptance_report_sha256": "ceedb89a12b85c254b10d11910d2abbd62c3374eb39cfa9d47b975a80d7edbbc",
-    "native_qualification_completed_at": "2026-11-30T02:33:25Z",
-    "native_qualification_status": "PASS_ACTUAL_SOURCE_ENGINEERING_ONLY",
-    "new_scientific_fits_by_this_preparation": 2,
-    "owner_command_made_available_at": "2026-11-30T03:36:24+00:00",
-    "owner_execution_scope": "ENGINEERING_AND_TWO_BOUNDED_PRETEST_DIAGNOSTIC_FITS; MAIN_OWNER_CAMPAIGN_SEPARATE",
-    "prior_verified_preparation": {
-      "engineering_cases_verified": 500,
-      "final_launch_prepare": {
-        "activity_scope": "THIS_PREPARE_ONLY_CHECK",
-        "all_captured_payloads_full_SHA_verified": 12,
-        "completed_at": "2026-11-29T06:14:45.160123+00:00",
-        "full_invocation_wall_seconds": 96.52630318299634,
-        "guard_wall_seconds": 96.49896668599104,
-        "new_fixture_cases": 0,
-        "owner_executions": 0,
-        "protected_latest_return_bytes_and_identity_unchanged": true,
-        "resources_closed": true,
-        "scientific_fits": 0,
-        "source_exact": true,
-        "started_at": "2026-11-29T06:13:08.653138+00:00",
-        "status": "PASS"
-      },
-      "final_launch_prepare_report_bytes": 107605,
-      "final_launch_prepare_report_sha256": "3108d26c4c55d7490fb98311de74a3b10d37e24b496c251080c70ec48e93f17a",
-      "final_launch_prepare_status": "PASS",
-      "graphic_note": "500 native checks + final prepare verified",
-      "graphic_title": "Owner command ready",
-      "historical_preparation_snapshot": true,
-      "latest_native_attempt": {
-        "activity_scope": "THIS_VERIFIED_PREPARATION_ONLY",
-        "actual_captured_metadata_payloads_verified": 29,
-        "completed_at": "2026-11-29T06:03:03Z",
-        "control_pointer_mutations": 0,
-        "engineering_cases_verified": 500,
-        "native_artifacts_read_back": 27,
-        "native_resource_guard_closed": true,
-        "owner_runs_launched": 0,
-        "scientific_fits": 0,
-        "status": "PASS_ACTUAL_SOURCE_ENGINEERING_ONLY",
-        "warm_probe_new_fixture_cases": 0,
-        "warm_probe_reused_cases": 495
-      },
-      "launcher_bytes": 357198,
-      "launcher_sha256": "d3d7f278a851b067624152c2219fe9523b05136b81e6a0b429fac0bc985647b7",
-      "main_owner_run_launched_by_this_preparation": false,
-      "native_acceptance_report_bytes": 180780,
-      "native_acceptance_report_sha256": "c22d8dcd3cececf5a266ec2a3215d9d63817493902cc9ed56386b14c8e3c2c13",
-      "native_qualification_completed_at": "2026-11-29T06:03:03Z",
-      "native_qualification_status": "PASS_ACTUAL_SOURCE_ENGINEERING_ONLY",
-      "new_scientific_fits_by_this_preparation": 0,
-      "owner_command_bytes": 1488,
-      "owner_command_sha256": "72bf473ed86dd1870da6731d1f6973b64b08936d313c043db773638bbbf64483",
-      "owner_execution_scope": "THIS_VERIFIED_PREPARATION_ONLY; USER_OWNER_EXECUTION_OBSERVED_SEPARATELY",
-      "prior_verified_preparation": {
-        "engineering_cases_verified": 465,
-        "final_launch_prepare": {
-          "all_captured_payloads_full_SHA_verified": 12,
-          "completed_at": "2026-11-29T02:07:19.193258+00:00",
-          "full_invocation_wall_seconds": 126.10138338297838,
-          "guard_wall_seconds": 126.07308662097785,
-          "new_fixture_cases": 0,
-          "owner_executions": 0,
-          "protected_latest_return_bytes_and_identity_unchanged": true,
-          "resources_closed": true,
-          "scientific_fits": 0,
-          "source_exact": true,
-          "started_at": "2026-11-29T02:05:13.110554+00:00",
-          "status": "PASS"
+  "graphics": {
+    "format": "SVG_AND_PNG",
+    "raster_graphics_from_prior_publication_preserved": true,
+    "current_raster_claimed": true,
+    "export": {
+      "schema": "sel.ncaa.r57.graphics_export.v1",
+      "status": "EXACT_SVG_RENDERED_TO_PNG",
+      "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+      "generated_image_model_used": false,
+      "raster_photo_editing_used": false,
+      "prior_raster_preserved_at": "publication-history/v60-20261130/",
+      "current_pngs": {
+        "spread_totals_phone.png": {
+          "source_svg": "spread_totals_phone.svg",
+          "source_sha256": "6a08dee800ad13fca5cb327bf82e21eb5eff711beb5f8b4e0fcd8d3bd2070479",
+          "bytes": 734343,
+          "sha256": "d48a76951da96b367ee1118e5ff0a6e1faef4fb23acbb7e3950d9258fa4c6f4a",
+          "width": 1080,
+          "height": 1920
         },
-        "final_launch_prepare_report_bytes": 107598,
-        "final_launch_prepare_report_sha256": "5ae8c32bb431f3a493a2af762856e373d059e37b348e1bec276c66fef1b0a194",
-        "final_launch_prepare_status": "PASS",
-        "graphic_note": "465 native checks + final prepare verified",
-        "graphic_title": "Ready for owner launch",
-        "historical_preparation_snapshot": true,
-        "latest_native_attempt": {
-          "actual_captured_metadata_payloads_verified": 29,
-          "completed_at": "2026-11-29T01:58:32Z",
-          "control_pointer_mutations": 0,
-          "engineering_cases_verified": 465,
-          "native_artifacts_read_back": 27,
-          "native_resource_guard_closed": true,
-          "owner_runs_launched": 0,
-          "scientific_fits": 0,
-          "started_at": "2026-11-29T01:55:07Z",
-          "status": "PASS_ACTUAL_SOURCE_ENGINEERING_ONLY",
-          "warm_probe_new_fixture_cases": 0
-        },
-        "main_owner_run_launched": false,
-        "native_acceptance_report_sha256": "4e8ebf97e1d4a9b963dbee4af01327c468409316ab525e54960554f69994c47e",
-        "native_qualification_completed_at": "2026-11-29T01:58:32Z",
-        "native_qualification_started_at": "2026-11-29T01:55:07Z",
-        "native_qualification_status": "PASS_ACTUAL_SOURCE_ENGINEERING_ONLY",
-        "prior_native_attempts": [
-          {
-            "finished_at": "2026-11-28T22:59:37.817945+00:00",
-            "fixture_tests_launched": 0,
-            "last_wait_observed_at": "2026-11-28T22:59:37.293425+00:00",
-            "other_projects_modified": false,
-            "owner_runs_launched": 0,
-            "preflight_at": "2026-11-28T22:57:36.990402+00:00",
-            "required_cores": 4,
-            "required_memory_gib": 8,
-            "scientific_fits": 0,
-            "status": "RESOURCE_DEFERRED_BEFORE_FIXTURE_TESTS",
-            "wait_seconds": 120.88539425699855
-          },
-          {
-            "cause": "Retained acquisition-isolation fixture did not dispatch B063R54 to the strict source-authentication bridge.",
-            "class_setup_errors": 1,
-            "completed_at": "2026-11-29T01:44:24Z",
-            "owner_executions": 0,
-            "passed_isolated_cases": 1,
-            "passed_parent_cases": 445,
-            "passed_total": 446,
-            "planned_cases_not_executed": 14,
-            "planned_total": 460,
-            "scientific_fits": 0,
-            "source": {
-              "bytes": 79596270,
-              "sha256": "cdc43921f3390d9e441773a046bac860fc862bd69c5b902632463ad23073d151"
-            },
-            "started_at": "2026-11-29T01:42:02Z",
-            "status": "FAIL"
-          }
-        ],
-        "public_detail": "The earlier prepared source stopped in a retained test class setup after 446 passed cases; 14 planned cases did not run. The repaired source preserves those assertions and passed its own 465-case native qualification. Its source-bound warm startup reused 460 cases with zero new fixture cases, and its exact launcher passed the final prepare-only check. The user launches the research campaign to refresh current sources and resume compatible work. Engineering readiness does not establish model accuracy or fresh predictions.",
-        "public_summary": "The repaired R54 executable passed 465 distinct native engineering checks, and its exact launcher passed the guarded prepare-only check. The owner launch command is ready. These checks produced no owner research fits or current game forecasts.",
-        "qualified_owner_command_available": true,
-        "release": "B063R54",
-        "snapshot_precedes_subsequent_owner_execution": true,
-        "source_bytes": 79602267,
-        "source_identity_verified_at_utc": "2026-11-29T02:00:06.256337+00:00",
-        "source_local_sha256_verified": true,
-        "source_native_installation_receipt_bytes": 1358,
-        "source_native_installation_receipt_sha256": "90747008d833ac6fdc1bc79e88434e9510f2acfeb6818a05c3c6e4519eacc1d7",
-        "source_native_installation_verified": true,
-        "source_native_installation_verified_at": "2026-11-29T01:55:04Z",
-        "source_sha256": "a9716635ccb4f1187547b374b028902c82e8c6077285a19675ffea490dab92ca",
-        "status": "R54 engineering verified; owner launch pending",
-        "subsequent_owner_execution_run_id": "20261129T050743Z_d33f4a5e",
-        "subsequent_owner_execution_status": "FAILED_PARTIAL_WORK_PRESERVED"
+        "spread_totals_desktop.png": {
+          "source_svg": "spread_totals_desktop.svg",
+          "source_sha256": "8258846a9efc423dee3efaec550aba1929716071a56e99fef1eceb0845720977",
+          "bytes": 197234,
+          "sha256": "afe8174b49db76cacf49e3a6d9144eaced5f7a1799ef82d1bc3c7b45731eccfd",
+          "width": 1600,
+          "height": 900
+        }
       },
-      "public_detail": "The repair authenticates the newest source observations, their collection-plan lineage and the retained historical-input bridge. The current source passed 500 distinct native engineering checks; its warm startup reused 495 cases with zero new fixture cases. Its exact launcher passed the final prepare-only check. The user launches the research campaign to refresh current sources and resume compatible work. Engineering readiness does not establish model accuracy or fresh predictions.",
-      "public_summary": "R55 passed 500 distinct native engineering checks, and its exact launcher passed the guarded prepare-only check. The owner command is ready. These preparation checks produced no owner research fits or current game forecasts.",
-      "qualified_owner_command_available": true,
-      "release": "B063R55",
-      "snapshot_precedes_subsequent_owner_execution": true,
-      "source_bytes": 80571772,
-      "source_identity_verified_at_utc": "2026-11-29T06:06:29.584710+00:00",
-      "source_local_sha256_verified": true,
-      "source_native_installation_receipt_bytes": 1358,
-      "source_native_installation_receipt_sha256": "008f6c911a3154f4229d1607c0e219f995f1a6d6b6d87d1b4ea6c6d6707c8301",
-      "source_native_installation_verified": true,
-      "source_native_installation_verified_at": "2026-11-29T05:58:34Z",
-      "source_sha256": "96852d1259551aea785b9f6543e6e7b8a098ecc0e8fcc9f0c3213d55de02a096",
-      "status": "R55 engineering verified; owner command ready",
-      "subsequent_owner_execution_run_id": "20261130T013723Z_e9beb2cd",
-      "subsequent_owner_execution_status": "FAILED_PARTIAL_WORK_PRESERVED"
+      "visual_review_matches_current_bytes": true,
+      "visual_review_scope": "Exact final R57 static PNG exports visually inspected at1080\u00d71920 phone and1600\u00d7900 desktop: Prepared for your launch text,706 total/361 men/345 women,0 forecasts,Nov24 cutoff,R56 failed execution,spacing and legibility. No clipping or overlap was visible. This is not a physical device test or an interactive browser overflow audit."
     },
-    "public_detail": "The repair restores the exact archived source-response container when its local manifest is absent. The actual request/recovery, feature, matrix and fit paths were checked on historical men\u2019s and women\u2019s data, including two baseline diagnostic fits. These checks did not run the main campaign, promote a champion or refresh current game observations. The verified owner command is available for the user to launch.",
-    "public_summary": "R56 passed 519 distinct native engineering checks and the exact installed launcher check. Two historical diagnostic fits verified the recovery-to-fit path. Current forecasts remain unavailable.",
-    "qualified_owner_command_available": true,
-    "release": "B063R56",
-    "source_bytes": 81526997,
-    "source_local_sha256_verified": true,
-    "source_native_installation_receipt_bytes": 1358,
-    "source_native_installation_receipt_sha256": "7ea8c5870f7830bd59357111ac4af59689ad07a4c34a068d9f75ea68ee4f8bc0",
-    "source_native_installation_verified": true,
-    "source_native_installation_verified_at": "2026-11-30T02:29:00Z",
-    "source_sha256": "0fd1509cf5b4e4c8aaf11555755c09815c51826d9b07eb29e014d41748e6447e",
-    "status": "R56 engineering verified; owner command ready"
+    "artifacts": {
+      "spread_totals_phone.svg": {
+        "bytes": 3929,
+        "sha256": "6a08dee800ad13fca5cb327bf82e21eb5eff711beb5f8b4e0fcd8d3bd2070479"
+      },
+      "spread_totals_desktop.svg": {
+        "bytes": 3768,
+        "sha256": "8258846a9efc423dee3efaec550aba1929716071a56e99fef1eceb0845720977"
+      },
+      "spread_totals_phone.png": {
+        "bytes": 734343,
+        "sha256": "d48a76951da96b367ee1118e5ff0a6e1faef4fb23acbb7e3950d9258fa4c6f4a"
+      },
+      "spread_totals_desktop.png": {
+        "bytes": 197234,
+        "sha256": "afe8174b49db76cacf49e3a6d9144eaced5f7a1799ef82d1bc3c7b45731eccfd"
+      }
+    }
   },
   "owner_return": {
-    "archive_members_crc_verified": 394,
-    "bytes": 17592665,
-    "completed_at": "2026-11-30T01:46:09.356476+00:00",
-    "current_physical_fit_reuses": 0,
-    "elapsed_seconds": 521.11501,
-    "evidence_sha256": {
-      "LATEST_RETURN.json": "4e3ee31becb2e18af0033a6537bb4d70e26b39708b30fb2de6d13796fe8dd761",
-      "R55_LATEST_ATTEMPT.json": "966995fa1c28fb9715136f479a5366d719834d8855ddc5010955cf848a6d1f07",
-      "R55_LATEST_STATUS.json": "6238a46889956d41634a35a2c3237bc042098160fce6843b2f51e5d38bfe1873",
-      "R56_LATEST_OWNER_RETURN_FULL_VERIFICATION.json": "69d2520df75bee42c29c7063f8f903b9607c5a7275abdf66c33fc5c267f2bd08"
-    },
-    "failed_stage": "04b_incremental_model_source_refresh",
-    "failure": {
-      "message": "MISSING_LOCAL_PINNED_R34_SURVIVOR_MANIFEST_IN_SOURCE_RECOVERY",
-      "public_summary": "Stopped while recovering a pinned historical source-response container before incremental requests could begin. The planned 24 provider/date tasks completed zero new collections.",
-      "type": "ValueError"
-    },
-    "fit_count_public_note": "The verified commit ledger records 0 new target-estimator fits, 0 scalar calibrations and 0 empirical-residual fits, with 0 current verified fit reuses. Separately, stage 03 adopted 108 historical fit results. Those adoptions are neither new optimizer work nor current physical fit reuse. Uncommitted or unconfirmed attempts remain unknown.",
-    "historical_count_scope": "108_HISTORICAL_STAGE03_ADOPTIONS; NOT_CURRENT_PHYSICAL_FIT_REUSE_OR_NEW_FITS",
-    "historical_distinct_fit_count": null,
-    "historical_stage03_fits_adopted": 108,
-    "independent_full_integrity_observed_at": "2026-11-30T02:38:39.293229+00:00",
-    "independent_payloads_verified": 394,
-    "invocation_clock_is_separate_from_run_id": true,
-    "maximum_part_bytes": 536870912,
-    "new_owner_fit_display_label": "verified new fit commits",
-    "new_owner_fits": 0,
-    "new_owner_fits_scope": "VERIFIED_COMMITTED_WORK_ONLY",
-    "new_qualified_current_forecasts_in_this_review": 0,
-    "new_science_stages_completed": 1,
-    "observer_terminal_at": "2026-11-30T01:46:12.350340+00:00",
-    "other_fit_types": {
-      "new_residual_calibration_fits": 0,
-      "new_scalar_calibration_fits": 0,
-      "new_target_fits": 0
-    },
-    "other_fit_types_scope": "VERIFIED_COMMITTED_WORK_ONLY",
-    "owner_exit_code": 2,
-    "previously_completed_stages_reused": 3,
-    "qualified_input_readiness": {
-      "bytes": 463,
-      "contexts": 0,
-      "forecast_origin": "REPLAY_RECONSTRUCTION_NOT_ISSUED",
-      "official_scopes": 0,
-      "sha256": "98bdb04b262db90fae9652ea5bd9f9bbda911a1a8f5e8c1f31a0d363240720d6",
-      "status": "BLOCKED_NO_PINNED_QUALIFICATION_INPUTS",
-      "test_already_exposed": true
-    },
-    "release": "B063R55",
-    "retained_return_integrity_verified": true,
-    "return_verified_at": "2026-11-30T01:46:08.332543Z",
-    "run_id": "20261130T013723Z_e9beb2cd",
-    "science_stages_completed": 4,
-    "science_stages_registered": 21,
-    "scientific_completeness": "FAILED_RESUMABLE",
-    "sha256": "c3253b2b21171501c96ac828d7bbec9c1b63040c368f83de2571b2ec91444952",
-    "source_sha256": "96852d1259551aea785b9f6543e6e7b8a098ecc0e8fcc9f0c3213d55de02a096",
-    "stage_count_scope": "CURRENT_INVOCATION_ONLY; PRIOR_VALID_WORK_REMAINS_PRESERVED",
-    "started_at": "2026-11-30T01:37:28.241466+00:00",
-    "status": "FAILED_PARTIAL_WORK_PRESERVED",
-    "transport_part_count": 1,
-    "typed_fit_ledger": {
-      "bytes": 943,
-      "classification_complete": true,
-      "committed_count_tracking_complete": true,
-      "new_empirical_residual_fits": 0,
-      "new_scalar_calibration_fits": 0,
-      "new_target_estimator_fits": 0,
-      "pending_publication_classifications": 0,
-      "sha256": "b024afca22008247d5a51e879eb6caf12f2abe64e73d9971b9b34f91729ea992",
-      "source_report": "V112_FIT_CREDIT_ACCOUNTING.json",
-      "unclassified_committed_model_artifacts": 0,
-      "uncommitted_estimation": "UNKNOWN_NOT_ASSERTED_ZERO",
-      "verified_reused_target_fits": 0
-    },
-    "verification_scope": "VERIFIED_ARCHIVE_SHA256_ALL_394_PAYLOAD_HASHES_AND_ZIP_CRCS",
-    "workflow_stage_counts_are_not_fit_counts": true
+    "run_id": "20261130T193045Z_a67cbbfb",
+    "release": "B063R56",
+    "sha256": "54eda9f036be9b8fe415b1d8540b2061883c8880e62172e147727117620fcfa7",
+    "payloads_verified": 1263
   },
-  "prior_verification_report_sha256": "d0b113e11d51fbce5fa0df753ac260c247e7d4cf9c78a225a967b6c51465f8b5",
-  "private_credentials_raw_provider_arrays_or_model_bodies_included": false,
-  "public_projection_sha256": "784a1bf9193a4dbd05537ff78f35f79e8ce2f37631e6e4df6bae67168086416d",
-  "registered_opponent_studies": {
-    "families": [
-      {
-        "public_description": "Compare teams through opponents both have already faced.",
-        "title": "Common opponents"
-      },
-      {
-        "public_description": "Study how opponent quality changes the interpretation of a team\u2019s earlier results.",
-        "title": "Schedule strength"
-      },
-      {
-        "public_description": "Test whether indirect opponent relationships add information beyond the existing baselines.",
-        "title": "Opponent networks"
-      }
-    ],
-    "public_rules": "Men and women will be evaluated separately. Every study needs chronological pregame features and validation on 2024\u201325 and 2025\u201326. The 2026\u201327 test outcomes cannot choose features, models, calibrators or champions.",
-    "public_status": "Registered studies \u00b7 evaluation pending. No gain in predictive accuracy is claimed.",
-    "registration_bound_to_source_sha256": "a9716635ccb4f1187547b374b028902c82e8c6077285a19675ffea490dab92ca",
-    "registration_bytes": 3967,
-    "registration_sha256": "af61086def0baaa62faf4cdac66f89b33a0659bc95bc17512cdc49b45b9ccb82",
-    "status": "PREREGISTERED_EVALUATION_PENDING"
-  },
-  "reviewed_at_utc": "2026-11-30T03:39:13.835818+00:00",
-  "schema": "sel.ncaa.public_spread_totals_review.v3",
-  "source_observation_clocks_unchanged": true,
-  "source_refresh_status": {
-    "completed_provider_date_tasks": 0,
-    "current_refresh_verified": false,
-    "failed_stage": "04b_incremental_model_source_refresh",
-    "latest_owner_run_id": "20261130T013723Z_e9beb2cd",
-    "previous_observed_refresh": {
-      "calendar_times_present_in_quarantined_public_rows": true,
-      "completed_at": "2026-11-28T20:34:29.204028+00:00",
-      "current_source_quarantined_games": 1632,
-      "evidence_sha256": "2dfd971f849f12b40bdddc062ee1a70a3d72feefcdc2a684df955d948b54d9dc",
-      "new_native_contract_observations": 0,
-      "new_scoreboard_http_dispatches": 0,
-      "prior_source_clock_preserved": true,
-      "public_summary": "The November 28 refresh reused 26 dated scoreboard captures and made no new scoreboard requests. All 1,632 games in its current market scope remained quarantined, so no new market observations were added. The retained schedule below keeps its original observation clocks.",
-      "reported_native_status": "OBSERVED_WITH_EXPLICIT_GAPS",
-      "reused_scoreboard_request_units": 26,
-      "selected_current_games": 0,
-      "status": "CURRENT_GAME_INVENTORY_UNAVAILABLE"
-    },
-    "prior_source_clock_preserved": true,
-    "public_summary": "The latest R55 invocation stopped during source-response recovery before its 24 planned provider/date tasks could collect new data. All 3,910 retained schedule rows were rechecked against exact source bytes and remain unchanged. Their newest observation is November 25 UTC (November 24 Pacific); later report completion or restoration is not a fresh capture.",
-    "registered_provider_date_tasks": 24,
-    "retained_source_full_reverified_at": "2026-11-30T02:35:56.929767+00:00",
-    "retained_source_logical_sha256": "8f9097708c6311ec1fab5975b09cc51a1b1f9142fd15e22491c2abc857f49c38",
-    "retained_source_newer_observation_rows": 0,
-    "retained_source_rows": 3910,
-    "status": "LATEST_INCREMENTAL_REFRESH_FAILED_BEFORE_PROVIDER_REQUESTS"
-  },
-  "status": "VERIFIED_LOCAL_R55_FAILED_RETURN_R56_COMMAND_READY",
-  "this_revision_published": false,
-  "week_counts": {
-    "captured": 735,
-    "ncaam": 363,
-    "ncaaw": 372,
-    "official_completeness": false
+  "engineering": {
+    "status": "PREPARED_FOR_OWNER_LAUNCH",
+    "source_sha256": "31efff3a099ad30fa72311f90eef991371f3b70648c12c198a93161e0e356927",
+    "cases_verified": 583
   }
 }
