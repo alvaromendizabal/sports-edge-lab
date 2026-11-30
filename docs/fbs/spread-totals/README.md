@@ -2,7 +2,27 @@
 
 [Open the board](index.html) · [Complete public dataset](board.json) · [69-game table](weekly_games.md) · [Games CSV](weekly_games.csv) · [Exact primary-contract baselines CSV](weekly_contract_point_baselines.csv) · [Phone graphic index](graphics/graphics_index.json) · [Earlier FBS evidence](../README.md)
 
-## V122 prepared: six-hour total default, verified result pending
+## V123 ready for owner launch — November 29, 2026
+
+**V123 is installed and ready for an explicit owner launch.** Six bounded native engineering checks passed in **62.51 seconds**, completing on **November 29 at 18:34 PST** (November 30 at 02:34 UTC). Preparation launched **zero owner research runs** and produced **zero new owner model fits, calibrations or forecasts**. A completed owner campaign remains pending.
+
+The default total invocation limit is **six hours**, including startup, recovery, preparation, fitting, scoring, finalization and shutdown. The maximum is **23 hours**; zero is rejected. The **USD 200 estimated compute guard** is independent. The verified current machine is **ml.c7i.4xlarge with 16 logical CPUs**, at an observed official full-host compute rate of **USD 0.857 per hour** (about USD 5.14 for six hours). Price and machine identity are rechecked at owner launch. The 42-worker ceiling remains subject to actual shared resource availability; it is not a claim that this machine has 42 CPUs. The invocation estimate is not the complete cloud bill, and stopping this run does not itself stop infrastructure billing.
+
+V122 was refused at startup because its preparation was bound to a different machine size; owner research did not start. V123 authenticates the actual current machine and price, bounds exit observation after early cancellation, and releases confirmed-dead process descriptors while preserving exit evidence. Unconfirmed kernel/process exit remains explicit. The earlier V121 recovery stall remains a separate dated incident. Completed selected states and the latest authenticated checkpoint remain usable; the default path does not restart the full historical search.
+
+The repaired finite-input path authenticated **four retained opponent jobs, 17 files and 246,284,757 bytes** in **2.96 seconds** (3.07 seconds including the qualification driver), recomputing numeric identities without traversing historical metadata. This read-only check proves no new fit, owner campaign or scientific CPU acceptance. **Weather native input qualification was not run** because the selected evidence contained no authenticated weather registration.
+
+The finite program retains **72 opponent-model jobs plus up to 48 source-qualified weather-and-venue jobs**. These are registered ceilings, not completed work. Opponent-adjusted performance, common opponents, strength of schedule and their controls remain research hypotheses. The retained catalog has 2,676 opponent columns within a 3,059-column prepared matrix per target; these counts do not establish independent discoveries or accuracy gains. Weather forecasts, stadium structure and actual game-specific roof position keep their separate clocks and missingness. The new branch uses **2024/2025 training and chronological calibration with exposed 2026 validation/selection**. The original frozen registry is preserved.
+
+**The public forecast snapshot remains November 25 at 23:30:00.818383 UTC.** All 895 season games, 69 saved November 23–29 Pacific games, earlier model identities, metrics, contract observations and prior phone cards are unchanged. Qualified primary spread and total probability ranks remain zero; the 66 spread and 66 total point-estimate baselines remain unranked. The latest verified scientific return remains the V117 partial return. This update creates no current forecast, executable price, model promotion or future accuracy claim.
+
+[V123 public status record](release-preparation-v123.json) · [Readiness phone card](graphics/fbs_v123_execution_readiness.png) · [Opponent research phone card](graphics/fbs_v123_causal_opponent_features.png) · [Card verification index](graphics/v123_release_graphics.json)
+
+The exact GitHub commit establishes source publication. A separate hosting receipt establishes deployment. Both new cards are 1170 × 2532 pixels and report release preparation; their publication does not change the saved scientific board.
+
+## Historical V122 preparation notice — November 29
+
+> This is the earlier preparation notice, preserved with its original evidence cutoff. A later V122 launch was refused at startup by the instance-change price guard before owner research began. The V123 section above gives the current state.
 
 Engineering qualification finished on **November 29, 2026 at 18:30:29 UTC** in the exact owned runtime. Installation and complete archive read-back were verified separately. **Owner execution has not been observed; the next verified V122 return is pending.** Preparation performed zero scientific model or calibration fits.
 
