@@ -448,6 +448,29 @@ class ExactStaticExportTests(unittest.TestCase):
             self._export()
         self.assertFalse(self.output.exists())
 
+    def test_reviewed_release_graphics_alt_text_is_preserved_exactly(self):
+        name = "docs/fbs/spread-totals/graphics/FBS_V124_GRAPHICS_ALT_TEXT.txt"
+        raw = (ROOT / name).read_bytes()
+        (self.repo / name).write_bytes(raw)
+        self.commit = self._commit()
+        self._export()
+        self.assertEqual((self.output / name.removeprefix("docs/fbs/")).read_bytes(), raw)
+
+    def test_reviewed_release_graphics_alt_text_rejects_changed_bytes(self):
+        name = "docs/fbs/spread-totals/graphics/FBS_V124_GRAPHICS_ALT_TEXT.txt"
+        (self.repo / name).write_bytes((ROOT / name).read_bytes() + b"Unreviewed change\n")
+        self.commit = self._commit()
+        with self.assertRaisesRegex(ValueError, "reviewed public text bytes changed"):
+            self._export()
+        self.assertFalse(self.output.exists())
+
+    def test_unregistered_text_asset_still_blocks_export(self):
+        (self.canonical / "graphics/unreviewed.txt").write_text("Unreviewed fixture\n")
+        self.commit = self._commit()
+        with self.assertRaisesRegex(ValueError, "unreviewed public file type"):
+            self._export()
+        self.assertFalse(self.output.exists())
+
     def test_canonical_graphic_pin_still_rejects_changed_committed_bytes(self):
         graphic = self.canonical / "graphics/invented_phone.png"
         graphic.write_bytes(graphic.read_bytes() + b"changed fixture bytes")
