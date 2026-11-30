@@ -107,6 +107,26 @@ const server=http.createServer((req,res)=>{
       }
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
       await page.screenshot({path:path.join(output,`n211-board-${origin.label}-${width}.png`),fullPage:true});
+      // Current reader is checked separately from the immutable N211 issue above.
+      const currentData=load('week-12-field-notes/n218r1/week-12-picks.json');
+      await page.goto(new URL('week-12-field-notes/n218r1/',origin.url).href);
+      assert.equal(await page.locator('article[data-game]:visible').count(),16);
+      for(const g of currentData.games.filter(g=>g.edition==='N218 saved issue')){
+        await page.getByRole('textbox',{name:'Search teams'}).fill(g.away);
+        const card=page.locator('article[data-game]:visible');
+        assert.equal(await card.count(),1);
+        assert.match(await card.innerText(),/Issued Nov 29 · 12:29 PM PT/);
+        assert.match(await card.innerText(),/Confidence unavailable/);
+        await card.getByText('Compare model objectives and issue times',{exact:true}).click();
+        assert.match(await card.innerText(),/Chance excludes a push/);
+      }
+      await page.getByRole('textbox',{name:'Search teams'}).fill('');
+      for(const image of await page.locator('#phone img').all()){
+        await image.scrollIntoViewIfNeeded();
+        assert.deepEqual(await image.evaluate(async e=>{await e.decode();return[e.naturalWidth,e.naturalHeight];}),[1170,2500]);
+      }
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+      await page.screenshot({path:path.join(output,`n218r1-board-${origin.label}-${width}.png`),fullPage:true});
       await page.goto(origin.url,{waitUntil:'domcontentloaded'});
       assert.equal(await page.title(),'Week 12 · JMac’s Model Picks | Sports Edge Lab');
       const currentReader=load('publication.json');
@@ -120,7 +140,7 @@ const server=http.createServer((req,res)=>{
       const originalN211=page.locator('#n214-reader-update nav a[href="week-12-field-notes/n211/"]');
       assert.equal(await originalN211.count(),1);
       assert.equal(await originalN211.innerText(),'Original N211');
-      assert.match(await page.locator('meta[name="description"]').getAttribute('content'),/eleven refreshed Saturday forecasts and five preserved/i);
+      assert.equal(await page.locator('meta[name="description"]').getAttribute('content'),currentReader.entry_description);
       assert.match(await page.locator('#n206-complete-population-notice').innerText(),/N206 completed/);
       assert.equal(await page.locator('#n206-complete-population-notice a[href="week-12-field-notes/n206/"]').count(),1);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));

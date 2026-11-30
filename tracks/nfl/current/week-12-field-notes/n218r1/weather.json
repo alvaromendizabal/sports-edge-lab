@@ -1,0 +1,1226 @@
+{
+  "schema": "nfl.public.venue-context/4",
+  "captured_utc": "2026-11-29T04:36:51.464844Z",
+  "assembled_utc": "2026-11-29T05:43:39.620408+00:00",
+  "model_application": "ROLE_SPECIFIC_AS_ISSUED_NO_DISPLAY_ADJUSTMENT",
+  "units": {
+    "temperature_c": "degrees_C",
+    "wind_mps": "metres_per_second",
+    "gust_mps": "metres_per_second",
+    "precip_probability": "probability_0_to_1",
+    "precip_mm": "millimetres_in_forecast_hour",
+    "snow_mm": "millimetres_in_forecast_hour"
+  },
+  "games": [
+    {
+      "game_id": "2026_12_ATL_MIN",
+      "venue": {
+        "name": "U.S. Bank Stadium",
+        "structural_roof": "fixed_closed",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://www.usbankstadium.com/about-the-stadium/a-z-guide",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-11-29T18:00:00+00:00",
+          "temperature_c": 2.777778,
+          "wind_mps": 5.144444,
+          "gust_mps": 8.231111,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-11-29T19:00:00+00:00",
+          "temperature_c": 3.333333,
+          "wind_mps": 5.144444,
+          "gust_mps": 8.231111,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-11-29T20:00:00+00:00",
+          "temperature_c": 3.333333,
+          "wind_mps": 5.144444,
+          "gust_mps": 8.231111,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-11-29T21:00:00+00:00",
+          "temperature_c": 3.333333,
+          "wind_mps": 5.144444,
+          "gust_mps": 8.231111,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-11-29T22:00:00+00:00",
+          "temperature_c": 3.333333,
+          "wind_mps": 4.63,
+          "gust_mps": 7.716667,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-29T02:07:27Z",
+      "captured_utc": "2026-11-29T04:36:49.400893Z",
+      "source_url": "https://api.weather.gov/gridpoints/MPX/109,72",
+      "source_sha256": "e69811ca725998f26fba6415092bf87c839ce91fe51870da8dac52ed3d35cff5"
+    },
+    {
+      "game_id": "2026_12_BAL_HOU",
+      "venue": {
+        "name": "Reliant Stadium",
+        "structural_roof": "retractable",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://www.reliantpark.com/reliant-stadium/",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-11-29T18:00:00+00:00",
+          "temperature_c": 19.444444,
+          "wind_mps": 8.745556,
+          "gust_mps": 14.918889,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-11-29T19:00:00+00:00",
+          "temperature_c": 18.888889,
+          "wind_mps": 9.26,
+          "gust_mps": 15.433333,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-11-29T20:00:00+00:00",
+          "temperature_c": 18.888889,
+          "wind_mps": 9.26,
+          "gust_mps": 15.433333,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-11-29T21:00:00+00:00",
+          "temperature_c": 18.888889,
+          "wind_mps": 8.745556,
+          "gust_mps": 15.433333,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-11-29T22:00:00+00:00",
+          "temperature_c": 17.777778,
+          "wind_mps": 8.231111,
+          "gust_mps": 15.433333,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-29T04:31:21Z",
+      "captured_utc": "2026-11-29T04:36:49.733102Z",
+      "source_url": "https://api.weather.gov/gridpoints/HGX/61,91",
+      "source_sha256": "f4888a7e15d1f97aa0843b8b7241f6350d2409e3f58807fb7dc48b4341fb8a4a"
+    },
+    {
+      "game_id": "2026_12_NO_CIN",
+      "venue": {
+        "name": "Paycor Stadium",
+        "structural_roof": "fixed_open",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://www.bengals.com/news/hobson-s-choice-super-slight-725725",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-11-29T18:00:00+00:00",
+          "temperature_c": 11.111111,
+          "wind_mps": 4.63,
+          "gust_mps": 12.346667,
+          "precip_probability": 0.9,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-11-29T19:00:00+00:00",
+          "temperature_c": 11.111111,
+          "wind_mps": 4.63,
+          "gust_mps": 13.375556,
+          "precip_probability": 0.9,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-11-29T20:00:00+00:00",
+          "temperature_c": 11.666667,
+          "wind_mps": 5.144444,
+          "gust_mps": 13.89,
+          "precip_probability": 0.95,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-11-29T21:00:00+00:00",
+          "temperature_c": 12.222222,
+          "wind_mps": 5.144444,
+          "gust_mps": 13.89,
+          "precip_probability": 0.88,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-11-29T22:00:00+00:00",
+          "temperature_c": 11.666667,
+          "wind_mps": 5.658889,
+          "gust_mps": 13.375556,
+          "precip_probability": 0.98,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-28T21:00:36Z",
+      "captured_utc": "2026-11-29T04:36:50.411976Z",
+      "source_url": "https://api.weather.gov/gridpoints/ILN/35,38",
+      "source_sha256": "94719071083c26730e160bcdf664636ff31e54f8103f51826bd3eb36c5c17493"
+    },
+    {
+      "game_id": "2026_12_NYG_IND",
+      "venue": {
+        "name": "Lucas Oil Stadium",
+        "structural_roof": "retractable",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://www.lucasoilstadium.com/tours-stadium-info/background-history/",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-11-29T18:00:00+00:00",
+          "temperature_c": 8.888889,
+          "wind_mps": 4.63,
+          "gust_mps": 10.288889,
+          "precip_probability": 0.75,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-11-29T19:00:00+00:00",
+          "temperature_c": 9.444444,
+          "wind_mps": 4.63,
+          "gust_mps": 10.803333,
+          "precip_probability": 0.85,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-11-29T20:00:00+00:00",
+          "temperature_c": 10.0,
+          "wind_mps": 4.115556,
+          "gust_mps": 9.774444,
+          "precip_probability": 0.94,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-11-29T21:00:00+00:00",
+          "temperature_c": 10.0,
+          "wind_mps": 3.086667,
+          "gust_mps": 8.231111,
+          "precip_probability": 0.94,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-11-29T22:00:00+00:00",
+          "temperature_c": 10.0,
+          "wind_mps": 2.057778,
+          "gust_mps": 6.687778,
+          "precip_probability": 0.94,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-29T04:15:18Z",
+      "captured_utc": "2026-11-29T04:36:50.736592Z",
+      "source_url": "https://api.weather.gov/gridpoints/IND/58,69",
+      "source_sha256": "20fc9bb9d3bd7c0d9a8e7055dd12ca8f2078f40ff99f37761c4db744dfb6ecda"
+    },
+    {
+      "game_id": "2026_12_NYJ_MIA",
+      "venue": {
+        "name": "Hard Rock Stadium",
+        "structural_roof": "fixed_open",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://www.hok.com/projects/view/miami-dolphins-hard-rock-stadium/",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-11-29T18:00:00+00:00",
+          "temperature_c": 26.111111,
+          "wind_mps": 3.601111,
+          "gust_mps": 7.202222,
+          "precip_probability": 0.05,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-11-29T19:00:00+00:00",
+          "temperature_c": 26.666667,
+          "wind_mps": 3.601111,
+          "gust_mps": 6.687778,
+          "precip_probability": 0.05,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-11-29T20:00:00+00:00",
+          "temperature_c": 26.666667,
+          "wind_mps": 3.086667,
+          "gust_mps": 6.173333,
+          "precip_probability": 0.06,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-11-29T21:00:00+00:00",
+          "temperature_c": 26.666667,
+          "wind_mps": 3.086667,
+          "gust_mps": 5.144444,
+          "precip_probability": 0.06,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-11-29T22:00:00+00:00",
+          "temperature_c": 26.111111,
+          "wind_mps": 2.057778,
+          "gust_mps": 4.115556,
+          "precip_probability": 0.01,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-28T19:46:46Z",
+      "captured_utc": "2026-11-29T04:36:50.958547Z",
+      "source_url": "https://api.weather.gov/gridpoints/MFL/107,58",
+      "source_sha256": "d62e607d3d548f8cf75c8652edb327ea9d66bab3d5ad2e51007e32f7e43eeb23"
+    },
+    {
+      "game_id": "2026_12_TEN_JAX",
+      "venue": {
+        "name": "EverBank Stadium",
+        "structural_roof": "fixed_open",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://www.jaguars.com/stadiumofthefuture/faqs",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-11-29T18:00:00+00:00",
+          "temperature_c": 18.333333,
+          "wind_mps": 4.115556,
+          "gust_mps": 4.63,
+          "precip_probability": 0.03,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-11-29T19:00:00+00:00",
+          "temperature_c": 18.888889,
+          "wind_mps": 4.115556,
+          "gust_mps": 4.63,
+          "precip_probability": 0.05,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-11-29T20:00:00+00:00",
+          "temperature_c": 19.444444,
+          "wind_mps": 3.601111,
+          "gust_mps": 4.63,
+          "precip_probability": 0.06,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-11-29T21:00:00+00:00",
+          "temperature_c": 19.444444,
+          "wind_mps": 3.601111,
+          "gust_mps": 4.63,
+          "precip_probability": 0.07,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-11-29T22:00:00+00:00",
+          "temperature_c": 19.444444,
+          "wind_mps": 3.601111,
+          "gust_mps": 4.63,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-28T22:55:58Z",
+      "captured_utc": "2026-11-29T04:36:51.248529Z",
+      "source_url": "https://api.weather.gov/gridpoints/JAX/66,64",
+      "source_sha256": "e445d1b653363cf096426306ce524860c2d0be275adf58d3fae194ea1fba92f7"
+    },
+    {
+      "game_id": "2026_12_NE_LAC",
+      "venue": {
+        "name": "SoFi Stadium",
+        "structural_roof": "open_air_canopy",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://www.sofistadium.com/stadium",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-11-29T21:05:00+00:00",
+          "temperature_c": 23.888889,
+          "wind_mps": 4.115556,
+          "gust_mps": 5.144444,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-11-29T22:05:00+00:00",
+          "temperature_c": 23.333333,
+          "wind_mps": 4.115556,
+          "gust_mps": 5.144444,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-11-29T23:05:00+00:00",
+          "temperature_c": 22.777778,
+          "wind_mps": 4.115556,
+          "gust_mps": 5.144444,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-11-30T00:05:00+00:00",
+          "temperature_c": 21.666667,
+          "wind_mps": 4.115556,
+          "gust_mps": 5.144444,
+          "precip_probability": 0.04,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-11-30T01:05:00+00:00",
+          "temperature_c": 20.555556,
+          "wind_mps": 4.115556,
+          "gust_mps": 5.144444,
+          "precip_probability": 0.04,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-28T20:51:49Z",
+      "captured_utc": "2026-11-29T04:36:50.234949Z",
+      "source_url": "https://api.weather.gov/gridpoints/LOX/151,41",
+      "source_sha256": "d408ac143687e940519bf46674778009717e75735c330cc55c2cf4e2cc0ab548"
+    },
+    {
+      "game_id": "2026_12_SEA_SF",
+      "venue": {
+        "name": "Levi's Stadium",
+        "structural_roof": "fixed_open",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://levisstadium.com/seats/",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-11-29T21:25:00+00:00",
+          "temperature_c": 18.888889,
+          "wind_mps": 7.716667,
+          "gust_mps": 13.89,
+          "precip_probability": 0.33,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-11-29T22:25:00+00:00",
+          "temperature_c": 18.333333,
+          "wind_mps": 7.716667,
+          "gust_mps": 14.404444,
+          "precip_probability": 0.52,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-11-29T23:25:00+00:00",
+          "temperature_c": 18.333333,
+          "wind_mps": 7.716667,
+          "gust_mps": 13.89,
+          "precip_probability": 0.53,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-11-30T00:25:00+00:00",
+          "temperature_c": 17.777778,
+          "wind_mps": 7.202222,
+          "gust_mps": 12.861111,
+          "precip_probability": 0.88,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-11-30T01:25:00+00:00",
+          "temperature_c": 17.222222,
+          "wind_mps": 6.687778,
+          "gust_mps": 12.861111,
+          "precip_probability": 0.91,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-29T03:57:20Z",
+      "captured_utc": "2026-11-29T04:36:51.100026Z",
+      "source_url": "https://api.weather.gov/gridpoints/MTR/97,86",
+      "source_sha256": "da4fc66dfb9e4409dbe995b612f866a1b4a1acbedea9f2140709115043a5e552"
+    },
+    {
+      "game_id": "2026_12_WAS_ARI",
+      "venue": {
+        "name": "State Farm Stadium",
+        "structural_roof": "retractable",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://www.statefarmstadium.com/plan-your-visit/a-z-guide",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-11-29T21:25:00+00:00",
+          "temperature_c": 24.444444,
+          "wind_mps": 2.572222,
+          "gust_mps": 5.144444,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-11-29T22:25:00+00:00",
+          "temperature_c": 25.555556,
+          "wind_mps": 2.057778,
+          "gust_mps": 4.63,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-11-29T23:25:00+00:00",
+          "temperature_c": 24.444444,
+          "wind_mps": 1.543333,
+          "gust_mps": 3.601111,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-11-30T00:25:00+00:00",
+          "temperature_c": 23.888889,
+          "wind_mps": 1.028889,
+          "gust_mps": 1.543333,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-11-30T01:25:00+00:00",
+          "temperature_c": 21.666667,
+          "wind_mps": 1.028889,
+          "gust_mps": 1.543333,
+          "precip_probability": 0.0,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-28T22:36:17Z",
+      "captured_utc": "2026-11-29T04:36:51.459529Z",
+      "source_url": "https://api.weather.gov/gridpoints/PSR/152,62",
+      "source_sha256": "85c2787327d2e8e4765b119f70cef04aa9681285b941120006b6411495a2616b"
+    },
+    {
+      "game_id": "2026_12_LV_CLE",
+      "venue": {
+        "name": "Huntington Bank Field",
+        "structural_roof": "fixed_open",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://www.clevelandbrowns.com/news/rclco-conducts-study-on-stadium-anchored-mixed-use-development-in-brook-park",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-11-30T01:20:00+00:00",
+          "temperature_c": 8.888889,
+          "wind_mps": 4.115556,
+          "gust_mps": 7.716667,
+          "precip_probability": 0.99,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-11-30T02:20:00+00:00",
+          "temperature_c": 8.888889,
+          "wind_mps": 4.115556,
+          "gust_mps": 7.716667,
+          "precip_probability": 0.98,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-11-30T03:20:00+00:00",
+          "temperature_c": 8.888889,
+          "wind_mps": 3.601111,
+          "gust_mps": 6.687778,
+          "precip_probability": 0.67,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-11-30T04:20:00+00:00",
+          "temperature_c": 8.888889,
+          "wind_mps": 3.601111,
+          "gust_mps": 6.687778,
+          "precip_probability": 0.66,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-11-30T05:20:00+00:00",
+          "temperature_c": 8.333333,
+          "wind_mps": 4.115556,
+          "gust_mps": 7.716667,
+          "precip_probability": 0.91,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-28T20:16:29Z",
+      "captured_utc": "2026-11-29T04:36:50.084256Z",
+      "source_url": "https://api.weather.gov/gridpoints/CLE/83,65",
+      "source_sha256": "001add07e39bdbd2f966ba86d05706e4082c49b713e33c32fecc951edb491eb5"
+    },
+    {
+      "game_id": "2026_12_CAR_TB",
+      "venue": {
+        "name": "Raymond James Stadium",
+        "structural_roof": "fixed_open",
+        "roof_status": {
+          "status": "unknown"
+        }
+      },
+      "venue_source_url": "https://raymondjamesstadium.com/hostyourevent",
+      "status": "AVAILABLE",
+      "samples": [
+        {
+          "offset_hours": 0,
+          "valid_utc": "2026-12-01T01:15:00+00:00",
+          "temperature_c": 20.0,
+          "wind_mps": 1.028889,
+          "gust_mps": 3.086667,
+          "precip_probability": 0.2,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 1,
+          "valid_utc": "2026-12-01T02:15:00+00:00",
+          "temperature_c": 20.0,
+          "wind_mps": 1.028889,
+          "gust_mps": 3.086667,
+          "precip_probability": 0.2,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 2,
+          "valid_utc": "2026-12-01T03:15:00+00:00",
+          "temperature_c": 19.444444,
+          "wind_mps": 1.028889,
+          "gust_mps": 3.086667,
+          "precip_probability": 0.2,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 3,
+          "valid_utc": "2026-12-01T04:15:00+00:00",
+          "temperature_c": 18.888889,
+          "wind_mps": 1.028889,
+          "gust_mps": 3.086667,
+          "precip_probability": 0.2,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        },
+        {
+          "offset_hours": 4,
+          "valid_utc": "2026-12-01T05:15:00+00:00",
+          "temperature_c": 18.888889,
+          "wind_mps": 1.028889,
+          "gust_mps": 3.086667,
+          "precip_probability": 0.2,
+          "precip_mm": null,
+          "snow_mm": null,
+          "missing_fields": [
+            "precip_mm",
+            "snow_mm"
+          ]
+        }
+      ],
+      "field_weather_note": "Outdoor stadium-grid forecast; no manual probability adjustment.",
+      "primary_pick_weather_use": "INHERITED_COMPARATOR_NOT_RECERTIFIED_NO_NEW_WEATHER_ADJUSTMENT",
+      "source_qualified_role_usage": {
+        "margin": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": false,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        },
+        "total": {
+          "primary_pick_lane": "LEGACY_COMPARATOR_NOT_RECERTIFIED",
+          "point_layer_environment": {
+            "venue": true,
+            "weather": true
+          },
+          "point_layer_weather_role": "MODEL_INPUT",
+          "source_context_observed_utc": "2026-11-29T04:36:44.657973+00:00"
+        }
+      },
+      "forecast_issued_utc": "2026-11-28T19:52:14Z",
+      "captured_utc": "2026-11-29T04:36:49.889925Z",
+      "source_url": "https://api.weather.gov/gridpoints/TBW/69,99",
+      "source_sha256": "842db88850f1eb027dca031eaeaa8fea007806fcc624ac200d32effef9804888"
+    }
+  ]
+}
