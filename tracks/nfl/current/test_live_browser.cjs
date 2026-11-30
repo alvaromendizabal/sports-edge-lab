@@ -1545,6 +1545,59 @@ function verifyHostedHtml(observed, source, context) {
     });
     await context.close();
   }
+  // Additive N220 contract: original forecast clocks stay immutable while final grades refresh.
+  const n220 = JSON.parse(fs.readFileSync(path.join(root, "week-12-field-notes/n220/week-12-picks.json"), "utf8"));
+  for (const width of report.viewports) {
+    const context = await browser.newContext({ viewport: { width, height: 900 }, timezoneId: "America/Los_Angeles" });
+    const page = await context.newPage();
+    page.setDefaultTimeout(15000);
+    page.on("pageerror", error => report.page_errors.push({ width, edition: "N220", message: error.message }));
+    // Reproduce the displayed source capture; later kickoffs must not change this fixture's clock.
+    await page.clock.install({ time: new Date(n220.result_refresh.captured_utc) });
+    await page.goto(new URL("week-12-field-notes/n220/", base).href, { waitUntil: "networkidle" });
+    const noOverflow = async () => assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), `${width}px N220 overflow`);
+    await check(`${width}px: N220 complete slate, final result and captured denominators`, async () => {
+      assert.equal(await page.locator("article[data-game-id]").count(), 16);
+      assert.equal(await page.locator("article[data-game-id]:visible").count(), 16);
+      assert((await page.locator('#saved-results').innerText()).includes('15 / 16'));
+      assert.equal(n220.result_refresh.completed_population, 178);
+      const snf = page.locator('[data-game-id="2026_12_LV_CLE"]');
+      assert((await snf.innerText()).includes('Final · LV 16 — CLE 13'));
+      assert.equal(await snf.getAttribute('data-state'), 'final');
+      await noOverflow();
+      await page.screenshot({ path: path.join(output, `n220-${width}-slate.png`), fullPage: false });
+    });
+    await check(`${width}px: N220 final and upcoming filters preserve all source-clock rows`, async () => {
+      await page.locator('[data-filter="final"]').click();
+      assert.equal(await page.locator('article[data-game-id]:visible').count(), 15);
+      await page.locator('[data-filter="upcoming"]').click();
+      assert.equal(await page.locator('article[data-game-id]:visible').count(), 1);
+      const monday = page.locator('[data-game-id="2026_12_CAR_TB"]');
+      assert(await monday.isVisible());
+      assert((await monday.innerText()).includes('New context only.'));
+      await noOverflow();
+      await page.screenshot({ path: path.join(output, `n220-${width}-monday.png`), fullPage: false });
+      await page.locator('[data-filter="all"]').click();
+    });
+    await check(`${width}px: N220 search, retained alternatives, source controls and phone cards`, async () => {
+      await page.locator('#search').fill('CLE');
+      assert.equal(await page.locator('article[data-game-id]:visible').count(), 1);
+      const detail = page.locator('[data-game-id="2026_12_LV_CLE"] details').first();
+      await detail.locator('summary').click();
+      assert.equal(await detail.getAttribute('open'), '');
+      await page.locator('#search').fill('');
+      for (const source of ['draftkings', 'kalshi', 'polymarket']) {
+        await page.locator(`[data-source="${source}"]`).click();
+        assert.equal(await page.locator('#market-source').inputValue(), source);
+        assert((await page.locator('#market-body tr').count()) > 0);
+      }
+      assert.equal(await page.locator('#phone a[href$=".png"]').count(), 4);
+      assert((await page.locator('#circa').innerText()).includes('3 wins'));
+      await noOverflow();
+    });
+    await context.close();
+  }
+
   assert.deepEqual(report.page_errors, [], "Uncaught page errors on the published dashboard");
   assert(!report.console_errors.some(e => e.text.includes("NFL dashboard:")), "The published data loader failed");
   report.status = "PASS";
@@ -1558,6 +1611,7 @@ function verifyHostedHtml(observed, source, context) {
   save();
   console.log(JSON.stringify(report));
 });
+
 
 
 

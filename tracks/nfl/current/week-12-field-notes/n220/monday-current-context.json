@@ -1,0 +1,39 @@
+{
+  "game_id": "2026_12_CAR_TB",
+  "role": "NEW_CONTEXT_ONLY_NOT_APPLIED_TO_SAVED_FORECASTS",
+  "weather_captured_utc": "2026-11-30T01:33:31.670313+00:00",
+  "weather_issued_utc": "2026-11-29T18:57:06Z",
+  "weather_source_url": "https://api.weather.gov/gridpoints/TBW/69,99",
+  "weather_source_sha256": "362da9957b9c1b5ec42ec80a75a90872b2bffe90df559ad9688ec23ba0602825",
+  "valid_game_hours": 5,
+  "venue_type": "Outdoor stadium",
+  "roof_status": "Fixed open",
+  "temperature_first_f": 66.0,
+  "temperature_last_f": 64.0,
+  "wind_first_mph": 3.4523383441409994,
+  "wind_last_mph": 3.4523383441409994,
+  "gust_max_mph": 9.206235584376,
+  "hourly_precip_probability_min": 0.01,
+  "hourly_precip_probability_max": 0.09,
+  "clinical": {
+    "CAR": {
+      "out": 2,
+      "doubtful": 0,
+      "questionable": 3,
+      "clinical_source_url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+      "clinical_source_sha256": "84a15466f2f5da5cca9df89d0b266f87a05b1aa9a909db12727ba4df44b2ff24",
+      "clinical_source_observed_utc": "2026-11-30T01:22:02.270400+00:00",
+      "clinical_source_publication_utc": "2026-11-28T22:11:24.387000+00:00"
+    },
+    "TB": {
+      "out": 3,
+      "doubtful": 0,
+      "questionable": 4,
+      "clinical_source_url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+      "clinical_source_sha256": "84a15466f2f5da5cca9df89d0b266f87a05b1aa9a909db12727ba4df44b2ff24",
+      "clinical_source_observed_utc": "2026-11-30T01:22:02.270400+00:00",
+      "clinical_source_publication_utc": "2026-11-28T22:11:24.387000+00:00"
+    }
+  },
+  "model_probabilities_adjusted": false
+}

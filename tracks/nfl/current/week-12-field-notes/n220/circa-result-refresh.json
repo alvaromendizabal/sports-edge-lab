@@ -1,0 +1,383 @@
+{
+  "captured_utc": "2026-11-30T04:54:34.960784+00:00",
+  "original_policy_selection_seasons": [
+    2024,
+    2025
+  ],
+  "original_five": [
+    {
+      "game_id": "2026_12_NE_LAC",
+      "side": "NE",
+      "offer": "Patriots PK",
+      "line": 0.0,
+      "cover_probability": 0.574,
+      "push_probability": 0.03,
+      "expected_points": 0.5891,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_LV_CLE",
+      "side": "LV",
+      "offer": "Raiders +4.5",
+      "line": 4.5,
+      "cover_probability": 0.584,
+      "push_probability": 0.0,
+      "expected_points": 0.5842,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_GB_LA",
+      "side": "LAR",
+      "offer": "Rams \u22122.5",
+      "line": -2.5,
+      "cover_probability": 0.561,
+      "push_probability": 0.0,
+      "expected_points": 0.5609,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_WAS_ARI",
+      "side": "ARI",
+      "offer": "Cardinals +7",
+      "line": 7.0,
+      "cover_probability": 0.541,
+      "push_probability": 0.035,
+      "expected_points": 0.5589,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_NO_CIN",
+      "side": "CIN",
+      "offer": "Bengals \u221210",
+      "line": -10.0,
+      "cover_probability": 0.532,
+      "push_probability": 0.031,
+      "expected_points": 0.5481,
+      "result": "Push"
+    }
+  ],
+  "all_sides": [
+    {
+      "game_id": "2026_12_NE_LAC",
+      "side": "NE",
+      "offer": "Patriots PK",
+      "line": 0.0,
+      "cover_probability": 0.574,
+      "push_probability": 0.03,
+      "expected_points": 0.5891,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_LV_CLE",
+      "side": "LV",
+      "offer": "Raiders +4.5",
+      "line": 4.5,
+      "cover_probability": 0.584,
+      "push_probability": 0.0,
+      "expected_points": 0.5842,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_GB_LA",
+      "side": "LAR",
+      "offer": "Rams \u22122.5",
+      "line": -2.5,
+      "cover_probability": 0.561,
+      "push_probability": 0.0,
+      "expected_points": 0.5609,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_WAS_ARI",
+      "side": "ARI",
+      "offer": "Cardinals +7",
+      "line": 7.0,
+      "cover_probability": 0.541,
+      "push_probability": 0.035,
+      "expected_points": 0.5589,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_NO_CIN",
+      "side": "CIN",
+      "offer": "Bengals \u221210",
+      "line": -10.0,
+      "cover_probability": 0.532,
+      "push_probability": 0.031,
+      "expected_points": 0.5481,
+      "result": "Push"
+    },
+    {
+      "game_id": "2026_12_DEN_PIT",
+      "side": "PIT",
+      "offer": "Steelers +3.5",
+      "line": 3.5,
+      "cover_probability": 0.547,
+      "push_probability": 0.0,
+      "expected_points": 0.5469,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_PHI_DAL",
+      "side": "PHI",
+      "offer": "Eagles +8.5",
+      "line": 8.5,
+      "cover_probability": 0.545,
+      "push_probability": 0.0,
+      "expected_points": 0.5445,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_TEN_JAX",
+      "side": "JAX",
+      "offer": "Jaguars \u221214.5",
+      "line": -14.5,
+      "cover_probability": 0.539,
+      "push_probability": 0.0,
+      "expected_points": 0.5389,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_KC_BUF",
+      "side": "BUF",
+      "offer": "Bills \u22122.5",
+      "line": -2.5,
+      "cover_probability": 0.536,
+      "push_probability": 0.0,
+      "expected_points": 0.5356,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_NYJ_MIA",
+      "side": "MIA",
+      "offer": "Dolphins +3.5",
+      "line": 3.5,
+      "cover_probability": 0.534,
+      "push_probability": 0.0,
+      "expected_points": 0.534,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_CHI_DET",
+      "side": "DET",
+      "offer": "Lions PK",
+      "line": 0.0,
+      "cover_probability": 0.515,
+      "push_probability": 0.033,
+      "expected_points": 0.5319,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_BAL_HOU",
+      "side": "BAL",
+      "offer": "Ravens +6.5",
+      "line": 6.5,
+      "cover_probability": 0.525,
+      "push_probability": 0.0,
+      "expected_points": 0.5246,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_SEA_SF",
+      "side": "SF",
+      "offer": "49ers \u22123",
+      "line": -3.0,
+      "cover_probability": 0.494,
+      "push_probability": 0.048,
+      "expected_points": 0.5178,
+      "result": "Push"
+    },
+    {
+      "game_id": "2026_12_NYG_IND",
+      "side": "IND",
+      "offer": "Colts +6.5",
+      "line": 6.5,
+      "cover_probability": 0.515,
+      "push_probability": 0.0,
+      "expected_points": 0.5153,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_CAR_TB",
+      "side": "CAR",
+      "offer": "Panthers +3",
+      "line": 3.0,
+      "cover_probability": 0.485,
+      "push_probability": 0.053,
+      "expected_points": 0.5119,
+      "result": "Pending"
+    },
+    {
+      "game_id": "2026_12_ATL_MIN",
+      "side": "ATL",
+      "offer": "Falcons +7",
+      "line": 7.0,
+      "cover_probability": 0.489,
+      "push_probability": 0.034,
+      "expected_points": 0.506,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_ATL_MIN",
+      "side": "MIN",
+      "offer": "Vikings \u22127",
+      "line": -7.0,
+      "cover_probability": 0.47700000000000004,
+      "push_probability": 0.034,
+      "expected_points": 0.494,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_CAR_TB",
+      "side": "TB",
+      "offer": "Buccaneers \u22123",
+      "line": -3.0,
+      "cover_probability": 0.461,
+      "push_probability": 0.053,
+      "expected_points": 0.4881,
+      "result": "Pending"
+    },
+    {
+      "game_id": "2026_12_NYG_IND",
+      "side": "NYG",
+      "offer": "Giants \u22126.5",
+      "line": -6.5,
+      "cover_probability": 0.485,
+      "push_probability": 0.0,
+      "expected_points": 0.4847,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_SEA_SF",
+      "side": "SEA",
+      "offer": "Seahawks +3",
+      "line": 3.0,
+      "cover_probability": 0.45799999999999996,
+      "push_probability": 0.048,
+      "expected_points": 0.4822,
+      "result": "Push"
+    },
+    {
+      "game_id": "2026_12_BAL_HOU",
+      "side": "HOU",
+      "offer": "Texans \u22126.5",
+      "line": -6.5,
+      "cover_probability": 0.475,
+      "push_probability": 0.0,
+      "expected_points": 0.4754,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_CHI_DET",
+      "side": "CHI",
+      "offer": "Bears PK",
+      "line": 0.0,
+      "cover_probability": 0.452,
+      "push_probability": 0.033,
+      "expected_points": 0.4681,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_NYJ_MIA",
+      "side": "NYJ",
+      "offer": "Jets \u22123.5",
+      "line": -3.5,
+      "cover_probability": 0.466,
+      "push_probability": 0.0,
+      "expected_points": 0.466,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_KC_BUF",
+      "side": "KC",
+      "offer": "Chiefs +2.5",
+      "line": 2.5,
+      "cover_probability": 0.46399999999999997,
+      "push_probability": 0.0,
+      "expected_points": 0.4644,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_TEN_JAX",
+      "side": "TEN",
+      "offer": "Titans +14.5",
+      "line": 14.5,
+      "cover_probability": 0.461,
+      "push_probability": 0.0,
+      "expected_points": 0.4611,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_PHI_DAL",
+      "side": "DAL",
+      "offer": "Cowboys \u22128.5",
+      "line": -8.5,
+      "cover_probability": 0.455,
+      "push_probability": 0.0,
+      "expected_points": 0.4555,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_DEN_PIT",
+      "side": "DEN",
+      "offer": "Broncos \u22123.5",
+      "line": -3.5,
+      "cover_probability": 0.45299999999999996,
+      "push_probability": 0.0,
+      "expected_points": 0.4531,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_NO_CIN",
+      "side": "NO",
+      "offer": "Saints +10",
+      "line": 10.0,
+      "cover_probability": 0.436,
+      "push_probability": 0.031,
+      "expected_points": 0.4519,
+      "result": "Push"
+    },
+    {
+      "game_id": "2026_12_WAS_ARI",
+      "side": "WAS",
+      "offer": "Commanders \u22127",
+      "line": -7.0,
+      "cover_probability": 0.423,
+      "push_probability": 0.035,
+      "expected_points": 0.4411,
+      "result": "Won"
+    },
+    {
+      "game_id": "2026_12_GB_LA",
+      "side": "GB",
+      "offer": "Packers +2.5",
+      "line": 2.5,
+      "cover_probability": 0.439,
+      "push_probability": 0.0,
+      "expected_points": 0.4391,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_LV_CLE",
+      "side": "CLE",
+      "offer": "Browns \u22124.5",
+      "line": -4.5,
+      "cover_probability": 0.41600000000000004,
+      "push_probability": 0.0,
+      "expected_points": 0.4158,
+      "result": "Lost"
+    },
+    {
+      "game_id": "2026_12_NE_LAC",
+      "side": "LAC",
+      "offer": "Chargers PK",
+      "line": 0.0,
+      "cover_probability": 0.396,
+      "push_probability": 0.03,
+      "expected_points": 0.4109,
+      "result": "Lost"
+    }
+  ],
+  "lines_and_probabilities_changed": false,
+  "contest_entry_verified": false
+}

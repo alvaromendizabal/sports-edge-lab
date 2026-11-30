@@ -1,3 +1,19 @@
+# NFL Week 12 — Sunday night final, original picks preserved
+
+[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/) · [Result and source clocks](week-12-field-notes/n220/result-refresh.json) · [Execution status](n220-execution-status.json)
+
+The authenticated November 30, **04:54:34 UTC** source capture records **Las Vegas 16–Cleveland 13 final**. The completed-game census is now **178 of 272**, with **15 of 16** Week 12 games final and Carolina–Tampa Bay remaining. This is a dated result capture, not a live feed.
+
+All sixteen games preserve their forecast values, lines, model identities and issue clocks. Across the fourteen completed games with saved most-wins selections, spread reference-line grades are **8–5–1** and totals **8–6**. The saved Cleveland spread and over picks both lost. Rams–Packers remains excluded from this count; its later reference-line qualifications and separate reconstructed best-model rows remain visible. The unchanged original five Circa picks are **3 wins, 1 loss and 1 push**, without a verified contest-entry claim.
+
+The latest user-launched **N219** execution returned **partial and resumable after stage 3 failed**, before new model fitting or champion selection. The **N220 native qualification passed**; its main research had not been launched at this publication. This results-only update performs **zero new fits** and does not claim a new champion, prospective accuracy or a 70% success rate. Earlier 168-game exposed-2026 selection metrics remain dated and have not been rescored over the enlarged census. Strict V13 remains incomplete.
+
+Monday weather and injury information retains its own publication and capture clocks, and is context only; it does not recalculate saved picks. Four updated phone graphics preserve original-versus-replay labels and show the verified final scores. Earlier market snapshots retain their dated prices and clocks.
+
+**Publication status:** Site version 91 deployed successfully at 2026-11-30T05:04:13.992950+00:00. [Deployment and asset receipt](publication-n220-v91.json). Exact hosted-byte and desktop/mobile interaction checks run independently in GitHub CI. Native website deployment does not establish owner research completion or a source merge.
+
+## Earlier published evidence
+
 # NFL Week 12 — verified result refresh
 
 [Prepared Week 12 dashboard source](week-12-field-notes/n219/index.html) · [Result and source clocks](week-12-field-notes/n219/result-refresh.json) · [Monday weather and injury context](week-12-field-notes/n219/monday-current-context.json)
@@ -369,6 +385,7 @@ python3 tracks/nfl/current/validate_snapshot.py
 The snapshot validator checks unique game identities, finite nullable values, probability bounds, cover/push conservation, half-point push rules, expected-point arithmetic, issue-before-kickoff ordering, linked local assets, document controls and private-path exclusions. `--allow-empty` is available only while preparing a placeholder; a populated publication uses the normal command.
 
 Browser checks on the live Site are separate from this structural/data validation. Source publication, deployment and research refresh are different events.
+
 
 
 

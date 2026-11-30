@@ -1,36 +1,39 @@
 {
-  "version": "NFL_N219_VERIFIED_WEEK12_RESULT_REFRESH",
+  "version": "NFL_N220_VERIFIED_WEEK12_RESULT_REFRESH",
   "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
   "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
-  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n219/",
-  "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n219/#games",
-  "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n219/#circa",
-  "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n219/#phone",
-  "deployed_at": "2026-11-30T02:52:25.046993+00:00",
-  "site_version": 90,
-  "site_source_commit": "b79de90de6cebf90f1d5ab9d22cb5711c450774d",
-  "archive_sha256": "a1b6a0837453f1fa5f88c9da48ff7fd3562c3b35376a5decd4451bab16b8a7f1",
-  "archive_bytes": 84367360,
+  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/",
+  "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#games",
+  "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#circa",
+  "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#phone",
+  "deployed_at": "2026-11-30T05:04:13.992950+00:00",
+  "site_version": 91,
+  "site_source_commit": "70cb9ce4fc0fe8b40116c427fcbb76ccd1026fae",
+  "archive_sha256": "5a026c8e8dfa166bfcbcd094b4ccc1b0a0d1f6a32d32784201fb74470ed9514f",
+  "archive_bytes": 85882880,
   "audience": "public",
-  "native_publication_receipt": "publication-n219-v90.json",
-  "prior_publication_receipt": "publication-n219-v89.json",
-  "github_pull_request": 479,
-  "github_source_provenance": "Scoped NFL mirror of Site version 90. Exact-head CI independently checks declared anonymous assets. Source publication and scientific research remain distinct.",
+  "native_publication_receipt": "publication-n220-v91.json",
+  "prior_publication_receipt": "publication-n219-v90.json",
+  "github_pull_request": null,
+  "github_source_provenance": "Scoped NFL mirror of Site version 91. Exact-head CI independently checks declared anonymous assets. Source publication and scientific research remain distinct.",
   "scientific_scope": {
-    "release": "N219 result reporting",
+    "release": "N220 result reporting",
     "registered_games": 272,
-    "completed_games": 177,
-    "new_completed_games": 9,
+    "completed_games": 178,
+    "new_completed_games": 1,
     "week_games": 16,
-    "week_final_games": 14,
-    "week_started_at_capture": 1,
+    "week_final_games": 15,
+    "week_started_at_capture": 0,
     "week_upcoming_at_capture": 1,
     "new_research_fits_by_publication": 0,
     "forecast_values_changed": 0,
-    "main_research_results": "PENDING",
-    "native_qualification": "PASS",
+    "latest_owner_research": "N219_PARTIAL_RESUMABLE_STAGE_3_FAILED",
+    "latest_owner_new_model_fits": 0,
+    "latest_owner_new_selected_models": 0,
+    "successor_native_qualification": "N220_PASS",
+    "successor_main_research": "NOT_LAUNCHED_AT_PUBLICATION",
     "v13": "INCOMPLETE",
-    "season_champions_rescored_on_177": false,
+    "season_champions_rescored_on_178": false,
     "as_issued_and_replay_combined": false,
     "manual_weather_probability_adjustment": false,
     "prices_are_live": false,
@@ -1002,8 +1005,8 @@
       },
       {
         "path": "index.html",
-        "bytes": 571899,
-        "sha256": "24be3a25ef5b105eb2eb61882617ecd64eee4c3213e90c07d61128d2f0a9ab9c",
+        "bytes": 572041,
+        "sha256": "4522b01fd0295f40ddda7a4bb3aa23411db3d2e23beaaa11d4ff270526963d2f",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -1915,7 +1918,7 @@
       {
         "path": "week-12-field-notes/index.html",
         "bytes": 115008,
-        "sha256": "745800f0294d2ec291d0268ca9a4ad2d3020a5987a0a23e86ccf95de600fd4ea",
+        "sha256": "01feac421740cdbe0cb6238866f0365b1ec667d81f1c32522820de25596f12bb",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2575,7 +2578,7 @@
       {
         "path": "week-12-field-notes/n208/index.html",
         "bytes": 122825,
-        "sha256": "cae3eb9313746e4fbcc8e2f9b25861aa8fee5f3f47e0d487e9cd79328d5c1344",
+        "sha256": "c548e2914df7cb83c0dab7db2608b917d47c121d1d80d7ec96758ba15b805d8c",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3149,6 +3152,84 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
+        "path": "week-12-field-notes/n220/all-book-options.json",
+        "bytes": 76781,
+        "sha256": "e2e603a29e2bf024ede36eae5e587f147ba7d4e5055a36c047fb10ba9a0cbf89",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/circa-result-refresh.json",
+        "bytes": 9283,
+        "sha256": "13ad433a0357b7de67219f57f74073aa3045bae48d5917fb074b51ab73e73cf3",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/index.html",
+        "bytes": 166620,
+        "sha256": "eb0468057b3a295c748a392902852a2868b3a26fb1d9a1ad28fde81cc4fdaaa4",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/monday-current-context.json",
+        "bytes": 1633,
+        "sha256": "9ab72c098463cf22b95e35a2f67f3b2f9cafbf16081ab2e6b83b1ddc60405b82",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/result-refresh.json",
+        "bytes": 4286,
+        "sha256": "162a4d5dbeeada22029ade08e87f5d4e78668a990ccf52b1706f8cf554d833e6",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/sunday-midday-issues.json",
+        "bytes": 13891,
+        "sha256": "c989b2b4c451e0bbd73f008c66f0c854de725dbe7efd76e07f85aad97e7192e3",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/weather-context.js",
+        "bytes": 8611,
+        "sha256": "84f101fa4f044718212b48641bf81d40d43e2481f997848fa486fac2b90aebe5",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/weather.json",
+        "bytes": 38603,
+        "sha256": "2ecab6d723f913c04a4937256625a86aff0cb8b22bd90bbd2593090a3bfa86fa",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/week-12-picks-1.png",
+        "bytes": 220519,
+        "sha256": "e69e5543a8089dcf075b63cb7e0713584a5874e188b2951918185c0233388095",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/week-12-picks-2.png",
+        "bytes": 228164,
+        "sha256": "809e56b217a89573a99413d47795619e33df5579c698fd38546c7bc45debec49",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/week-12-picks-3.png",
+        "bytes": 232387,
+        "sha256": "a37d9d378455ddc474a0c5d13cef0cb168fceef3bb960c00e17988fbe776d056",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/week-12-picks-4.png",
+        "bytes": 231930,
+        "sha256": "87dba9d5c73cd564e1cae541b48503c2019bf4d7e0d6a3015450224ed2723057",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n220/week-12-picks.json",
+        "bytes": 281155,
+        "sha256": "aae27e49e085742faec85be54d8d7be36c74bd4f882d19408148d6ac6e1ff0f3",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
         "path": "weeks/12/index.html",
         "bytes": 124467,
         "sha256": "4d56d5d2b6a731e5477d5a7635bbb39ae421aab838e1c0de067f2a3bf2348eaa",
@@ -3192,21 +3273,21 @@
       }
     ],
     "method": "Native deployment and source archive verified; exact-head CI checks each declared anonymous asset against committed bytes.",
-    "browser_status": "Prepared page desktop and interaction checks passed; deployed browser review is separate.",
-    "local_controls": "12 public issue, grade, source-clock, status, privacy and asset contracts passed.",
+    "browser_status": "Deployed desktop and mobile interaction checks are pending exact-head CI.",
+    "local_controls": "14 public issue, grade, source-clock, status, privacy and asset contracts passed.",
     "viewports_required": [
       1440,
       390
     ],
     "actual_counts": {
-      "PENDING": 525
+      "PENDING": 538
     },
     "browser_render_verified": false,
     "managed_preview_desktop_observed": true,
     "hosted_mobile_verified": false,
     "manifest_coverage": {
-      "declared_assets": 525,
-      "total_dist_files": 536,
+      "declared_assets": 538,
+      "total_dist_files": 549,
       "explicitly_excluded_preserved_archive_files": [
         "dashboard_n088/.nojekyll",
         "dashboard_n088/historical.json",
@@ -3220,21 +3301,21 @@
         "n127r18/status.json",
         "n127r18/test_review.py"
       ],
-      "coverage_statement": "525 of 536 site files declared for hosted hash checks; eleven named legacy exclusions remain unchanged."
+      "coverage_statement": "538 of 549 site files declared for hosted hash checks; eleven named legacy exclusions remain unchanged."
     }
   },
   "native_bundle": {
-    "site_file_count": 536,
-    "archive_file_count": 537,
+    "site_file_count": 549,
+    "archive_file_count": 550,
     "additional_provider_metadata_files": 1,
-    "archive_bytes": 84367360,
-    "declared_current_assets": 525,
+    "archive_bytes": 85882880,
+    "declared_current_assets": 538,
     "preserved_archive_files_outside_http_manifest": 11
   },
   "archive_source_verification": {
     "status": "PASS",
     "scope": "Exact pushed source archive, distinct from pending HTTP hash check",
-    "matched_files": 536
+    "matched_files": 549
   },
-  "entry_description": "Week 12: all sixteen saved game cards, fourteen final results, objective comparisons, Monday context and phone graphics."
+  "entry_description": "All 16 Week 12 saved forecasts, 15 verified finals, original issue times, objective comparisons, Monday context and phone graphics. No new model selection."
 }
