@@ -6,16 +6,16 @@
   "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/#games",
   "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/#circa",
   "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/#phone",
-  "deployed_at": "2026-11-30T00:49:44.993211+00:00",
-  "site_version": 86,
-  "site_source_commit": "d3471df32d5a2edccd2e0e27071e081eceebe3ac",
-  "archive_sha256": "d19796bb675844fcb59148a3aa640ef15af11472b34768e184e17a7743e3994b",
-  "archive_bytes": 48326910,
+  "deployed_at": "2026-11-30T00:53:42.942002+00:00",
+  "site_version": 87,
+  "site_source_commit": "8be96b5d5b5fc13ad2de6bbcdea1b8601593fac6",
+  "archive_sha256": "bae40d74673f86a0be41ef67f3693e58ae416d465a4f97d0930c36c0d5675d30",
+  "archive_bytes": 48325827,
   "audience": "public",
-  "native_publication_receipt": "publication-n218r1-v86.json",
-  "prior_publication_receipt": "publication-n218r1-v85.json",
+  "native_publication_receipt": "publication-n218r1-v87.json",
+  "prior_publication_receipt": "publication-n218r1-v86.json",
   "github_pull_request": 477,
-  "github_source_provenance": "NFL-only mirror of Site version 86. Exact-head CI independently checks all declared anonymous assets and desktop/mobile controls. Source publication and scientific runs remain distinct.",
+  "github_source_provenance": "NFL-only mirror of Site version 87. Exact-head CI independently checks all declared anonymous assets and desktop/mobile controls. Source publication and scientific runs remain distinct.",
   "scientific_scope": {
     "release": "N218",
     "runtime": "N218R1",
@@ -3004,8 +3004,8 @@
       },
       {
         "path": "week-12-field-notes/n218r1/index.html",
-        "bytes": 188361,
-        "sha256": "5dc29d36a61900e33e5ac6155b37552776324b221ead59ccc6755b9c1e498528",
+        "bytes": 188372,
+        "sha256": "614dcac8456ef22e37baf880157679a5c184be979c950c275e90800ef378d6f1",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3194,14 +3194,14 @@
     "site_file_count": 523,
     "archive_file_count": 524,
     "additional_provider_metadata_files": 1,
-    "archive_bytes": 48326910,
+    "archive_bytes": 48325827,
     "declared_current_assets": 512,
     "preserved_archive_files_outside_http_manifest": 11
   },
   "archive_source_verification": {
     "status": "PASS",
     "scope": "Helper-bound exact pushed source and archive; not the pending live HTTP audit",
-    "archive_sha256": "d19796bb675844fcb59148a3aa640ef15af11472b34768e184e17a7743e3994b",
+    "archive_sha256": "bae40d74673f86a0be41ef67f3693e58ae416d465a4f97d0930c36c0d5675d30",
     "matched_files": 523
   },
   "reader_scope": {

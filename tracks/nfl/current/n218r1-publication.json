@@ -1,8 +1,8 @@
 {
   "project": "Sports Edge Lab NFL",
-  "site_version": 86,
-  "commit_sha": "d3471df32d5a2edccd2e0e27071e081eceebe3ac",
-  "deployed_at_utc": "2026-11-30T00:49:44.993211+00:00",
+  "site_version": 87,
+  "commit_sha": "8be96b5d5b5fc13ad2de6bbcdea1b8601593fac6",
+  "deployed_at_utc": "2026-11-30T00:53:42.942002+00:00",
   "url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/",
   "status": "succeeded",
   "forecast_refresh_by_publication": false,
