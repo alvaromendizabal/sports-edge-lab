@@ -40,6 +40,25 @@ class VerifiedReturnPublicTests(unittest.TestCase):
             path=Path(temporary)/"board.js";path.write_text(script)
             subprocess.run(["node","--check",str(path)],check=True,capture_output=True,text=True)
 
+    def test_serving_status_requires_exact_canonical_https_origin(self):
+        template=(MODULE/"verified_return_board.html.in").read_text()
+        function=re.search(r"function servingOriginLabel\(protocol,hostname\)\{[^}]+\}",template).group(0)
+        cases=[
+            ("https:","sports-edge-lab-fbs.alv-mendizabal.chatgpt.site","Served from public FBS hosted board"),
+            ("http:","sports-edge-lab-fbs.alv-mendizabal.chatgpt.site","Local/export preview"),
+            ("https:","sports-edge-lab-fbs.alv-mendizabal.chatgpt.site.example.com","Local/export preview"),
+            ("https:","other.chatgpt.site","Local/export preview"),
+            ("http:","127.0.0.1","Local/export preview"),
+            ("file:","","Local/export preview"),
+        ]
+        script=function+"\nconst assert=require('node:assert/strict'); for(const [protocol,host,expected] of "+json.dumps(cases)+") assert.equal(servingOriginLabel(protocol,host),expected);"
+        subprocess.run(["node","-e",script],check=True,capture_output=True,text=True)
+        line=next(line for line in template.splitlines() if line.startswith("$('publication-line')"))
+        self.assertNotIn("D.publication.hosted_state",line)
+        self.assertNotIn("D.publication.source_state",line)
+        self.assertIn("Source PR #488",line)
+        self.assertIn("build-publication-line",template)
+
     def test_denominator_shrink_and_apparent_gain_rejected(self):
         self.change_rejected(lambda d:d["games"].pop(),"full game manifest")
         self.change_rejected(lambda d:d["comparison"].update(identical_settled_rows=610),"paired cohorts")
