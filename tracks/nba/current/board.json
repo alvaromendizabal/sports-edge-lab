@@ -1,10 +1,10 @@
 {
   "schema": "public.nba.spread_totals.v1",
   "owner": "NBA",
-  "release": "B120 R5 launch failed · R6 native qualification pending · B119 stale saved outlooks",
+  "release": "B120 R6 ready for user launch · R5 failure retained · B119 stale saved outlooks",
   "source_observed_at_utc": "2026-11-25T19:34:47.323874+00:00",
   "market_comparison_asof_utc": "2026-11-25T19:33:33.256583Z",
-  "publication_status": "Dated hosting receipt: Site version 8, November 28 at 9:53 PM Pacific. New status source publication and deployment are recorded separately; forecast clocks are unchanged.",
+  "publication_status": "Public status snapshot published on Site version 9, November 29 at 6:29 PM Pacific. R6 preparation and delivery are now verified; the next source/hosting publication has a separate receipt. Forecast and source clocks remain unchanged.",
   "research_status": "PARTIAL_RESUMABLE",
   "production_model_deployment": "NOT_PERFORMED",
   "selection_uses_test_labels": false,
@@ -155794,7 +155794,7 @@
   "b119_durable_publication_failed_tasks": 2140,
   "b120_owner_execution": "R4_PARTIAL_RESUMABLE_FOUR_CURRENT_BANK_FAILURES",
   "owner_execution_status_asof_utc": "2026-11-29T01:32:55.819599Z",
-  "prepared_execution_status": "NATIVE_QUALIFICATION_PENDING",
+  "prepared_execution_status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
   "b119_frontier_publication_failed_tasks": 1200,
   "b119_legacy_publication_failed_tasks": 940,
   "b119_legacy_failure_branches": {
@@ -155803,8 +155803,8 @@
     "stacks": 540
   },
   "branch_failure_summary_is_not_additional_tasks": true,
-  "prepared_execution_status_asof_utc": "2026-11-30T02:17:16.151730+00:00",
-  "prepared_execution_scope": "AWS control-plane access has been restored and the authorized app record confirms the instance mismatch. R6 repairs passed focused local protocol tests. Current-process metadata and official pricing, complete current-source native qualification, exact command rehearsal and delivery remain pending. No replacement owner command is qualified by this publication.",
+  "prepared_execution_status_asof_utc": "2026-11-30T03:00:32.102418+00:00",
+  "prepared_execution_scope": "R6 is verified and delivered for the user to launch. All four native stages passed, including 321 engineering tests, and the exact prepare-only command passed. Final delivery verified installed files, the complete preparation archive and one guarded prepared-release update at 2026-11-30 03:00:32 UTC. All six scientific controls were unchanged. The guarded command has been delivered; the assistant did not launch main. Main must resolve the newest durable checkpoint and satisfy scientific work/occupancy gates when the user starts it. No new current-game forecasts are established; saved values retain their original clocks.",
   "r1_owner_results_included": false,
   "r1_operational_status_included": true,
   "r1_new_forecasts_included": false,
@@ -156107,15 +156107,15 @@
   },
   "next_release_preparation": {
     "release_label": "B120 R6",
-    "status": "NATIVE_QUALIFICATION_PENDING",
-    "status_label": "Native qualification pending",
-    "owner_launch_ready": false,
-    "owner_launch_state": "NATIVE_QUALIFICATION_REQUIRED",
-    "reviewed_at_utc": "2026-11-30T02:17:16.151730+00:00",
-    "verified_at_utc": null,
-    "native_qualification_status": "PENDING",
+    "status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
+    "status_label": "Ready for user launch",
+    "owner_launch_ready": true,
+    "owner_launch_state": "USER_LAUNCH_REQUIRED",
+    "reviewed_at_utc": "2026-11-30T03:02:32.012243+00:00",
+    "verified_at_utc": "2026-11-30T03:00:32.102418+00:00",
+    "native_qualification_status": "PASS",
     "new_forecasts_published": false,
-    "summary": "R6 addresses the actual-app cost identity check and abnormal-exit diagnostic publication. All 138 distinct focused local protocol checks passed; the native-runtime requirement was explicitly mocked in isolated local coverage. AWS control-plane access is restored: the authorized app record identifies ml.c7i.4xlarge, while the inherited guard expected ml.c7i.12xlarge. Current-process metadata, official pricing, complete native qualification, exact launch rehearsal and native delivery remain pending. R6 is not ready for owner launch. No new scientific fit, forecast or champion promotion is established by this repair preparation."
+    "summary": "R6 is verified and delivered for the user to launch. All four native stages passed, including 321 engineering tests, and the exact prepare-only command passed. Final delivery verified installed files, the complete preparation archive and one guarded prepared-release update at 2026-11-30 03:00:32 UTC. All six scientific controls were unchanged. The guarded command has been delivered; the assistant did not launch main. Main must resolve the newest durable checkpoint and satisfy scientific work/occupancy gates when the user starts it. No new current-game forecasts are established; saved values retain their original clocks."
   },
   "observed_contracts": [
     {
@@ -180782,13 +180782,14 @@
   },
   "latest_observed_hosting_verification": {
     "status": "PUBLISHED",
-    "verified_at_utc": "2026-11-29T05:53:58.482088+00:00",
-    "site_version": 8,
-    "site_source_commit": "0c61094e8c5b7d6a2f2bca8d81707c690538a71a",
-    "scope": "LAST_EXISTING_PUBLIC_R5_READY_SNAPSHOT; NEW_R6_STATUS_DEPLOYMENT_TRACKED_SEPARATELY",
+    "verified_at_utc": "2026-11-30T02:29:59.466980+00:00",
+    "site_version": 9,
+    "site_source_commit": "95d7ca78322b4ac653026fa67c5e77800c5121c2",
+    "scope": "OBSERVED_R5_FAILURE_AND_R6_PENDING_STATUS_SNAPSHOT; NEXT_STATUS_DEPLOYMENT_TRACKED_SEPARATELY",
     "source_refresh_performed_by_deployment": false,
     "new_scientific_fits": 0,
-    "main_owner_run_launched": false
+    "main_owner_run_launched": false,
+    "live_board_and_graphics_readback_verified": true
   },
   "previous_owner_control_observation": {
     "observed_at_utc": "2026-11-27T19:10:22.466535+00:00",
@@ -181034,35 +181035,149 @@
     }
   },
   "current_operational_observation": {
-    "reviewed_at_utc": "2026-11-30T02:17:16.151730+00:00",
+    "reviewed_at_utc": "2026-11-30T03:02:32.012243+00:00",
     "scope": "AUTHENTICATED_APP_INVOCATION_AND_SELECTED_CHECKPOINT_FIELDS; NOT_FULL_RETURN_RECONSTRUCTION",
     "latest_attempt": "B120 R5",
     "latest_attempt_status": "FAILED_AT_RUNTIME_COST_IDENTITY_CHECK",
-    "fresh_native_qualification": "PENDING",
+    "fresh_native_qualification": "PASS_FOUR_STAGES_EXACT_REHEARSAL_AND_VERIFIED_DELIVERY",
     "latest_verified_return": "DATED_B120_R4_PARTIAL_RETURN",
-    "newer_scientific_checkpoint_status": "SELECTED_FIELDS_VERIFIED_ZERO_CURRENT_FITS_PHYSICAL_RETURN_PENDING"
+    "newer_scientific_checkpoint_status": "SELECTED_FIELDS_VERIFIED_ZERO_CURRENT_FITS_PHYSICAL_RETURN_PENDING",
+    "replacement_owner_launch_state": "USER_LAUNCH_REQUIRED_AT_DELIVERY_SNAPSHOT",
+    "subsequent_user_run_observed_by_publication": false
   },
   "r6_preparation": {
-    "schema": "public.nba.local_repair_preparation.v1",
-    "status": "NATIVE_QUALIFICATION_PENDING",
+    "schema": "public.nba.release_preparation.v2",
+    "status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
     "local_protocol_scope": "COST_IDENTITY_AND_ABNORMAL_EXIT_RETURN_PATH",
-    "native_qualification_status": "PENDING",
-    "actual_native_instance_verified": false,
-    "actual_native_hourly_price_verified": false,
+    "native_qualification_status": "PASS",
+    "actual_native_instance_verified": true,
+    "actual_native_hourly_price_verified": true,
     "main_owner_run_launched_by_preparer": false,
     "new_forecasts_issued": 0,
     "scientific_control_writes": 0,
     "distinct_focused_local_tests_passed": 138,
     "archive_extracted_local_protocol_tests_passed": 138,
     "native_runtime_check_mocked_in_local_protocol": true,
-    "native_access_status": "AWS_CONTROL_PLANE_ACCESS_RESTORED_NATIVE_CHECKS_PENDING",
+    "native_access_status": "NATIVE_APP_PROCESS_AND_OFFICIAL_PRICE_VERIFIED",
     "native_diagnostic_only_command_prepared": true,
-    "main_execution_command_ready": false,
+    "main_execution_command_ready": true,
     "control_plane_instance_type": "ml.c7i.4xlarge",
     "inherited_expected_instance_type": "ml.c7i.12xlarge",
-    "current_process_metadata_verified": false,
+    "current_process_metadata_verified": true,
     "control_plane_observed_at_utc": "2026-11-30T02:04:46Z",
-    "control_plane_region": "us-west-2"
+    "control_plane_region": "us-west-2",
+    "actual_native_environment": {
+      "instance_type": "ml.c7i.4xlarge",
+      "region": "us-west-2",
+      "observed_cpu_count": 16,
+      "owner_requested_worker_ceiling": 36,
+      "actual_workers_bound_by_available_resources": true,
+      "hourly_compute_rate_usd": "0.8570000000",
+      "rate_basis": "public_on_demand_hourly_compute",
+      "price_source": "AWS_official_regional_price_list_csv",
+      "verified_at_utc": "2026-11-30T02:25:08.454578Z",
+      "max_owner_compute_cost_usd": 200,
+      "rate_is_not_an_invoice": true,
+      "main_wall_limit_minutes": 0
+    },
+    "native_qualification": {
+      "status": "PASS",
+      "verified_at_utc": "2026-11-30T02:34:07.173676+00:00",
+      "distinct_engineering_tests_passed": 321,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "all_four_stages_passed": true,
+      "current_source_and_runtime_verified": true,
+      "stages": [
+        {
+          "name": "engineering",
+          "status": "PASS",
+          "elapsed_seconds": 55.60054340200077
+        },
+        {
+          "name": "launch_chain",
+          "status": "PASS",
+          "elapsed_seconds": 1.002038522001385
+        },
+        {
+          "name": "prepared_continuity",
+          "status": "PASS",
+          "elapsed_seconds": 28.059209233999354
+        },
+        {
+          "name": "prepared_v6",
+          "status": "PASS",
+          "elapsed_seconds": 17.539072050998584
+        }
+      ],
+      "retained_v6_consumers_verified": 24,
+      "all_seven_owner_controls_unchanged": true,
+      "elapsed_seconds": 108.61641740999949,
+      "waited_diagnostic_child_cpu_seconds": 139.643835,
+      "driver_cpu_seconds": 2.13993747,
+      "cpu_scope": "DIAGNOSTIC_AND_RESTORED_CONSUMER_CPU_NOT_NEW_SCIENTIFIC_FIT_CPU",
+      "diagnostic_core_ceiling": 4,
+      "new_estimator_fits": 0,
+      "new_calibration_fits": 0,
+      "new_residual_distribution_fits": 0,
+      "new_provider_requests": 0,
+      "main_owner_run_launched": false,
+      "newest_science_checkpoint_resolved": false,
+      "scientific_occupancy_qualified": false
+    },
+    "targeted_native_diagnostic": {
+      "status": "PASS",
+      "distinct_tests_passed": 138,
+      "verified_at_utc": "2026-11-30T02:25:19.505428Z",
+      "independent_of_local_mocked_protocol_receipt": true
+    },
+    "exact_command_rehearsal": {
+      "status": "PASS",
+      "verified_at_utc": "2026-11-30T02:46:25.684649+00:00",
+      "started_at_utc": "2026-11-30T02:45:03.555275+00:00",
+      "exit_code": 0,
+      "elapsed_seconds": 82.12955657600105,
+      "same_qualified_archive_verified": true,
+      "all_seven_owner_controls_unchanged": true,
+      "all_input_files_unchanged": true,
+      "newest_science_checkpoint_resolved": false,
+      "main_owner_run_launched": false,
+      "new_scientific_fits": 0,
+      "waited_diagnostic_child_cpu_seconds": 20.886481999999997,
+      "driver_cpu_seconds": 1.1252559999999998,
+      "prior_staging_attempt": {
+        "status": "FAILED_OR_BLOCKED_PREPARE_ONLY_REHEARSAL",
+        "started_at_utc": "2026-11-30T02:42:47.578545+00:00",
+        "finished_at_utc": "2026-11-30T02:42:49.126520+00:00",
+        "elapsed_seconds": 1.5481036820001464,
+        "exit_code": 2,
+        "cause": "STAGED_HARDLINK_REJECTED_BY_EXISTING_SINGLE_LINK_LINEAGE_GUARD",
+        "remedy": "INDEPENDENT_FILE_COPY_WITH_IDENTICAL_CANONICAL_BYTES",
+        "canonical_source_changed": false,
+        "main_owner_run_launched": false,
+        "after_control_comparison": null
+      }
+    },
+    "canonical_delivery": {
+      "status": "PASS",
+      "verified_at_utc": "2026-11-30T03:00:32.102418+00:00",
+      "home_and_remote_bytes_verified": true,
+      "archive_members_and_reconstruction_verified": true,
+      "prepared_pointer_guarded_update_verified": true,
+      "guarded_prepared_pointer_updates": 1,
+      "all_six_science_controls_unchanged": true,
+      "main_owner_run_launched": false,
+      "new_scientific_fits": 0,
+      "scientific_control_writes": 0,
+      "subprocesses_started": 0,
+      "flat_owner_home_files_verified": 10,
+      "preparation_zip_members_verified": 130,
+      "preparation_archive_bytes": 173578289,
+      "elapsed_seconds": 6.056833324000763,
+      "diagnostic_cpu_seconds": 1.998134124,
+      "newest_checkpoint_resolved_by_preparation": false
+    }
   },
   "previous_observed_hosting_verification_r6_review": {
     "status": "PUBLISHED",

@@ -197,7 +197,7 @@ def validate_owner_execution(data):
 
 
 def validate_failed_launch(data):
-    """A terminal failure and local tests cannot establish native readiness."""
+    """A failed launch stays historical; readiness needs separate completed gates."""
     incident = data.get("r5_operational_execution")
     if incident is None:
         return
@@ -225,15 +225,72 @@ def validate_failed_launch(data):
             or incident.get("global_fit_counts_complete") is not False
             or incident.get("scientific_run_identity_selected") is not False):
         raise ValueError("startup phase zeros cannot become complete owner fit accounting")
+    validate_r6_preparation(data)
+
+
+def validate_r6_preparation(data):
+    """Require distinct native, rehearsal and delivery evidence for readiness."""
     next_release = data["next_release_preparation"]
+    preparation = data["r6_preparation"]
+    native = preparation.get("native_qualification", {})
+    rehearsal = preparation.get("exact_command_rehearsal", {})
+    delivery = preparation.get("canonical_delivery", {})
     if (next_release.get("release_label") != "B120 R6"
-            or next_release.get("status") != "NATIVE_QUALIFICATION_PENDING"
-            or next_release.get("owner_launch_ready") is not False
-            or next_release.get("native_qualification_status") != "PENDING"
-            or next_release.get("verified_at_utc") is not None
             or next_release.get("new_forecasts_published") is not False
-            or data.get("prepared_execution_status") != next_release["status"]):
-        raise ValueError("local repair tests cannot authorize native owner launch")
+            or data.get("prepared_execution_status") != next_release.get("status")
+            or preparation.get("status") != next_release.get("status")
+            or preparation.get("main_owner_run_launched_by_preparer") is not False
+            or preparation.get("new_forecasts_issued") != 0
+            or preparation.get("scientific_control_writes") != 0):
+        raise ValueError("preparation cannot issue forecasts or promote owner science")
+    if native.get("status") != "PASS":
+        if (next_release.get("status") != "NATIVE_QUALIFICATION_PENDING"
+                or next_release.get("owner_launch_ready") is not False
+                or next_release.get("native_qualification_status") != "PENDING"
+                or next_release.get("verified_at_utc") is not None):
+            raise ValueError("local repair tests cannot authorize native owner launch")
+        return
+    if (native.get("distinct_engineering_tests_passed") != 321
+            or any(native.get(key) != 0 for key in ("failures", "errors", "skips", "new_estimator_fits", "new_calibration_fits", "new_residual_distribution_fits"))
+            or native.get("all_four_stages_passed") is not True
+            or native.get("current_source_and_runtime_verified") is not True
+            or native.get("all_seven_owner_controls_unchanged") is not True
+            or native.get("scientific_occupancy_qualified") is not False
+            or native.get("newest_science_checkpoint_resolved") is not False
+            or next_release.get("native_qualification_status") != "PASS"):
+        raise ValueError("native qualification must retain exact engineering and no-science scope")
+    if rehearsal.get("status") != "PASS":
+        expected_status = "NATIVE_QUALIFIED_REHEARSAL_PENDING"
+    elif delivery.get("status") != "PASS":
+        expected_status = "NATIVE_QUALIFIED_DELIVERY_PENDING"
+    else:
+        expected_status = "PREPARED_AND_REHEARSED_USER_LAUNCH_READY"
+    ready = expected_status == "PREPARED_AND_REHEARSED_USER_LAUNCH_READY"
+    if (next_release.get("status") != expected_status
+            or next_release.get("owner_launch_ready") is not ready
+            or preparation.get("main_execution_command_ready") is not ready):
+        raise ValueError("native qualification cannot authorize launch before rehearsal and delivery")
+    if rehearsal.get("status") == "PASS":
+        if (rehearsal.get("exit_code") != 0
+                or rehearsal.get("same_qualified_archive_verified") is not True
+                or rehearsal.get("all_seven_owner_controls_unchanged") is not True
+                or rehearsal.get("newest_science_checkpoint_resolved") is not False
+                or rehearsal.get("main_owner_run_launched") is not False):
+            raise ValueError("rehearsal cannot claim checkpoint resolution or owner research")
+    if ready:
+        if (delivery.get("home_and_remote_bytes_verified") is not True
+                or delivery.get("archive_members_and_reconstruction_verified") is not True
+                or delivery.get("prepared_pointer_guarded_update_verified") is not True
+                or delivery.get("all_six_science_controls_unchanged") is not True
+                or delivery.get("main_owner_run_launched") is not False
+                or next_release.get("owner_launch_state") != "USER_LAUNCH_REQUIRED"
+                or next_release.get("verified_at_utc") != delivery.get("verified_at_utc")):
+            raise ValueError("owner readiness requires actual delivery and unchanged science controls")
+        clocks = [parse_time(gate["verified_at_utc"]) for gate in (native, rehearsal, delivery)]
+        if any(clock.tzinfo is None for clock in clocks) or clocks != sorted(clocks):
+            raise ValueError("native qualification, rehearsal and delivery clocks must remain ordered")
+    elif next_release.get("verified_at_utc") is not None:
+        raise ValueError("pending delivery cannot acquire a ready verification clock")
 
 
 def validate_newer_checkpoint(data):

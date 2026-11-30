@@ -170,15 +170,41 @@ class PublicBoardBoundaryTests(unittest.TestCase):
         self.assertEqual(data["r5_operational_execution"]["child_exit_code"], 2)
         self.assertIsNone(data["r5_operational_execution"]["new_scientific_fit_count"])
         self.assertEqual(data["owner_control_observation"]["latest_verified_owner_run"], "B120 R4")
-        self.assertFalse(data["next_release_preparation"]["owner_launch_ready"])
+        self.assertFalse(data["r6_preparation"]["main_owner_run_launched_by_preparer"])
 
     def test_local_repair_tests_cannot_become_native_launch_authority(self):
         for key, value in (("owner_launch_ready", True), ("native_qualification_status", "PASS"),
                            ("verified_at_utc", "2026-11-30T01:50:00Z"), ("new_forecasts_published", True)):
             with self.subTest(key=key):
                 data = copy.deepcopy(self.data)
+                data["r6_preparation"]["native_qualification"] = {"status": "PENDING"}
+                data["r6_preparation"]["status"] = "NATIVE_QUALIFICATION_PENDING"
+                data["prepared_execution_status"] = "NATIVE_QUALIFICATION_PENDING"
+                data["next_release_preparation"].update(status="NATIVE_QUALIFICATION_PENDING",
+                    owner_launch_ready=False, native_qualification_status="PENDING", verified_at_utc=None)
                 data["next_release_preparation"][key] = value
-                with self.assertRaisesRegex(ValueError, "cannot authorize native"):
+                with self.assertRaisesRegex(ValueError, "cannot"):
+                    validate(data)
+
+    def test_native_pass_cannot_replace_rehearsal_or_delivery(self):
+        for missing_gate in ("exact_command_rehearsal", "canonical_delivery"):
+            with self.subTest(missing_gate=missing_gate):
+                data = copy.deepcopy(self.data)
+                data["r6_preparation"][missing_gate] = {"status": "PENDING"}
+                data["r6_preparation"]["status"] = "PREPARED_AND_REHEARSED_USER_LAUNCH_READY"
+                data["r6_preparation"]["main_execution_command_ready"] = True
+                data["prepared_execution_status"] = "PREPARED_AND_REHEARSED_USER_LAUNCH_READY"
+                data["next_release_preparation"].update(
+                    status="PREPARED_AND_REHEARSED_USER_LAUNCH_READY", owner_launch_ready=True)
+                with self.assertRaisesRegex(ValueError, "cannot authorize launch"):
+                    validate(data)
+
+    def test_native_diagnostics_cannot_be_scientific_occupancy_or_checkpoint_resolution(self):
+        for key in ("scientific_occupancy_qualified", "newest_science_checkpoint_resolved"):
+            with self.subTest(key=key):
+                data = copy.deepcopy(self.data)
+                data["r6_preparation"]["native_qualification"][key] = True
+                with self.assertRaisesRegex(ValueError, "no-science scope"):
                     validate(data)
 
     def test_failed_invocation_cannot_invent_fits_or_erase_readback(self):
