@@ -10,7 +10,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageDraw, ImageFont
-from update_spread_totals_status import PAGE, read_projection
+from update_spread_totals_status import PAGE, read_projection, week_label
 
 
 BG, CARD, BORDER = '#112d39', '#1d3d4b', '#476371'
@@ -71,7 +71,7 @@ def phone(data):
     image = Image.new('RGB', (1170, 2532), BG); draw = ImageDraw.Draw(image)
     lines(draw, 'SPORTS EDGE LAB / NCAA', 80, 62, 1010, 34, GREEN, True)
     lines(draw, 'Spread &\nTotals', 80, 140, 1010, 108, WHITE, True)
-    lines(draw, 'November 23–29, 2026', 80, 432, 1010, 45, WHITE, True)
+    lines(draw, week_label(week, long_month=True, include_year=True), 80, 432, 1010, 45, WHITE, True)
     lines(draw, 'Pacific time · Dated source snapshot', 80, 495, 1010, 31)
     box(draw, (64, 568, 1106, 842))
     lines(draw, count(week['week_captured_rows']), 102, 597, 340, 112, GREEN, True)
@@ -87,7 +87,8 @@ def phone(data):
     lines(draw, f"{f['release']} · LATEST VERIFIED RETURN", 104, 1228, 960, 30, AMBER, True)
     lines(draw, 'Failed; partial work\npreserved', 104, 1285, 960, 56, WHITE, True)
     lines(draw, f"{r['science_stages_completed']} / {r['science_stages_registered']} workflow stages complete", 104, 1455, 960, 36)
-    lines(draw, f"{r['new_science_stages_completed']} new stages · {r['previously_completed_stages_reused']} reused", 104, 1511, 960, 34)
+    stage_word = 'stage' if r['new_science_stages_completed'] == 1 else 'stages'
+    lines(draw, f"{r['new_science_stages_completed']} new {stage_word} · {r['previously_completed_stages_reused']} reused", 104, 1511, 960, 34)
     lines(draw, f"{count(r['new_owner_fits'])} {r.get('new_owner_fit_display_label', 'new owner fits recorded')}", 104, 1570, 960, 36, AMBER)
     box(draw, (64, 1705, 1106, 1973))
     lines(draw, f"{f['preparation_release']} · NEXT PREPARATION", 104, 1742, 960, 30, GREEN, True)
@@ -110,7 +111,7 @@ def desktop(data):
     image = Image.new('RGB', (1920, 1200), BG); draw = ImageDraw.Draw(image)
     lines(draw, 'SPORTS EDGE LAB / NCAA BASKETBALL', 72, 54, 1776, 28, GREEN, True)
     lines(draw, 'Spread & Totals', 72, 123, 1776, 92, WHITE, True)
-    lines(draw, 'November 23–29, 2026 · Pacific time · Separate men’s and women’s research', 72, 254, 1776, 30)
+    lines(draw, week_label(week, long_month=True, include_year=True) + ' · Pacific time · Separate men’s and women’s research', 72, 254, 1776, 30)
     for x in (72, 673, 1274):
         box(draw, (x, 340, x + 574, 841))
     lines(draw, 'DATED SCHEDULE', 108, 378, 500, 27, GREEN, True)

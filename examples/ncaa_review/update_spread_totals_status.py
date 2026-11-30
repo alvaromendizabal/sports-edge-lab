@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import base64
 import copy
+from datetime import date
 import gzip
 import hashlib
 from html import escape
@@ -44,6 +45,20 @@ def canonical(value):
 
 def digest(value):
     return hashlib.sha256(canonical(value)).hexdigest()
+
+
+def week_label(review: dict, *, long_month=False, include_year=False) -> str:
+    """Render the declared review interval, independently of source clocks."""
+    start = date.fromisoformat(review['week_start_pacific'])
+    end = date.fromisoformat(review['week_end_pacific'])
+    if (end - start).days != 6:
+        raise ValueError('Review week must be seven declared Pacific dates')
+    month = '%B' if long_month else '%b'
+    if start.year != end.year:
+        return f'{start.strftime(month)} {start.day}, {start.year}–{end.strftime(month)} {end.day}, {end.year}'
+    label = (f'{start.strftime(month)} {start.day}–{end.day}' if start.month == end.month else
+             f'{start.strftime(month)} {start.day}–{end.strftime(month)} {end.day}')
+    return label + (f', {start.year}' if include_year else '')
 
 
 def read_projection(page: Path):
@@ -105,7 +120,7 @@ def render_noscript(data: dict) -> str:
     count = lambda value: "unknown" if value is None else f"{value:,}"
     text = (
         f"The retained schedule contains {len(data['games']):,} dated rows; "
-        f"{count(week['week_captured_rows'])} fall in Nov 23–29 Pacific "
+        f"{count(week['week_captured_rows'])} fall in {week_label(week)} Pacific "
         f"({count(week['week_captured_men_rows'])} men, "
         f"{count(week['week_captured_women_rows'])} women). "
         "Current model forecasts are unavailable. "
