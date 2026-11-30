@@ -1,0 +1,25 @@
+{
+  "project": "Sports Edge Lab NFL",
+  "site_version": 84,
+  "commit_sha": "c5400f3bd225af5b7dcca3440357bec56556e58d",
+  "deployed_at_utc": "2026-11-30T00:28:43.561078+00:00",
+  "url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/",
+  "status": "succeeded",
+  "forecast_refresh_by_publication": false,
+  "forecast_issue_utc": "2026-11-29T20:29:51.061477+00:00",
+  "updated_game_count": 5,
+  "preserved_game_count": 11,
+  "phone_pages": 4,
+  "qualification": {
+    "native": 844,
+    "main_runs_launched": 0
+  },
+  "checks": {
+    "all_games": 16,
+    "original_issue_preservation": true,
+    "source_clocks_before_issue": true,
+    "issues_before_kickoff": true,
+    "earlier_weather_and_market_snapshots_preserved": true
+  },
+  "site_source_publication_separate_from_github": true
+}

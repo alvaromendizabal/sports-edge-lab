@@ -1,0 +1,58 @@
+{
+  "owner": "NFL",
+  "release": "N218R1",
+  "qualified_utc": "2026-11-30T00:11:28.390601+00:00",
+  "native_tests_passed": 844,
+  "native_instance": "ml.c7i.4xlarge",
+  "supported_instance_sizes": [
+    "ml.c7i.2xlarge",
+    "ml.c7i.4xlarge",
+    "ml.c7i.8xlarge",
+    "ml.c7i.12xlarge"
+  ],
+  "other_sizes_test_method": "simulated capacity and price contracts",
+  "science_minutes": 360,
+  "finalization_minutes": 30,
+  "termination_grace_seconds": 60,
+  "max_workers": 42,
+  "budget_usd": 200,
+  "main_owner_launched_by_assistant": false,
+  "previous_run": {
+    "release": "N218",
+    "status": "PARTIAL_RESUMABLE",
+    "v13_status": "INCOMPLETE",
+    "new_fits": 0,
+    "reused_units": 98,
+    "reused_n218_units": 32,
+    "exception": null,
+    "estimated_compute_usd": 7.99,
+    "elapsed_minutes_approx": 186,
+    "current_week_forecast_rows": 10,
+    "current_week_expected_rows": 10
+  },
+  "selection": {
+    "role": "EXPOSED_2026_SELECTION",
+    "games": 168,
+    "spread": {
+      "wins": 100,
+      "losses": 64,
+      "pushes": 4,
+      "decisive_accuracy": 0.6097560975609756
+    },
+    "total": {
+      "wins": 101,
+      "losses": 67,
+      "pushes": 0,
+      "accuracy": 0.6011904761904762
+    },
+    "new_n218_replaces_leaders": false
+  },
+  "limitations": [
+    "Six retained N216 convergence failures",
+    "Inherited occupancy gate below threshold",
+    "Full V13 acceptance incomplete",
+    "No 70% prospective accuracy claim"
+  ],
+  "weather_snapshot_changed_by_this_publication": false,
+  "research_run_started_by_publication": false
+}

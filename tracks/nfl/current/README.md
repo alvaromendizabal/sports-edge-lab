@@ -1,3 +1,21 @@
+# NFL current research — N218R1 execution readiness
+
+[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/) · [Runtime status](n218r1-execution-status.json) · [Five recovered Sunday issues](n218-sunday-midday-issues.json) · [Hosting receipt](n218r1-publication.json)
+
+N218R1 removes the 12xlarge-only assumption. CPU admission follows measured affinity and quotas; available RAM bounds concurrent work. The four c7i sizes (2xlarge, 4xlarge, 8xlarge, 12xlarge) passed resource and pricing contract tests. All 844 qualification tests also passed natively on 4xlarge. Preparation launched no main research run and performed zero new optimizer fits. Completed model states and forecasts remain reusable.
+
+The supplied launch allows six hours of science, up to 30 minutes of finalization and a 60-second termination grace. This is a bound, not a completion-time prediction. The 42-worker ceiling and $200 estimated compute guard remain independent; RAM may admit fewer workers. Stopping the invocation does not stop infrastructure billing.
+
+The November 29 N218 invocation lasted approximately 3 hours 6 minutes and returned **PARTIAL_RESUMABLE; V13 incomplete**, without a recorded exception. It reused 98 fitting units, including all 32 N218 units, and performed zero new fits. Its five then-upcoming games had ten of ten margin/total outputs. New N218 candidates did not replace the retained leaders. Six earlier convergence failures and an inherited occupancy-gate failure remain unresolved.
+
+The separately authorized spread/total branch trains on pre-2026 history including 2024 and 2025, and uses **exposed 2026 selection**. Retained most-wins records are spreads **100–64–4** (100/164 decisive, 60.98%) and totals **101–67** (101/168, 60.12%). These are selection-set records, not prospective betting accuracy. Strict V13 and Circa evaluation protocols remain separate.
+
+The board preserves all 16 games. Five cards display the saved November 29, 12:29 p.m. Pacific issue; eleven retain earlier records. Four phone graphics show the saved choices. Winner and point centers use the declared point-accuracy layer. Most-wins directions remain visible when confidence fails a model diagnostic, but failed confidence estimates are withheld. Earlier weather panels and 128 market alternatives retain Saturday snapshot clocks. Publication performs no fitting, source refresh, wager or contest submission.
+
+Opponent-adjusted performance, common opponents, schedule strength, weather trajectories, venue structure and availability already have registered branches and ablations. Their existence does not establish improvement: newer candidates have not displaced the retained leaders. Prior-game in-play history stays distinct from target-game post-kickoff data, which is excluded from pregame inputs.
+
+## Earlier published NFL evidence
+
 # NFL game day and research dashboard
 
 ## N217 saved forecasts and completed fitting evidence
