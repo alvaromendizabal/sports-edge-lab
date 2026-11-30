@@ -1,6 +1,6 @@
 {
   "schema": "public.nba.phone_graphics.v1",
-  "source_projection_sha256": "2086e0901568489a9e57b1b89c9f0d442207315998e6caafb297bd5b76e102f7",
+  "source_projection_sha256": "83ac70d2588077efb97f20fc36b455f02913d819dfb07d52065d9d194a76a25e",
   "games": 48,
   "images": [
     {
@@ -8,7 +8,7 @@
       "game_ids": [],
       "width": 1080,
       "height": 1920,
-      "sha256": "5127d78f09097b37f59ff94aa75798a2084b73e7264b6950c04d31dfa15a9b36"
+      "sha256": "59fb019f2e242b3ebaaf5904f2aed81b1b69854d35ccead26e04613e1f1cf9f0"
     },
     {
       "file": "nba_2026-11-23_page_01.png",
@@ -21,7 +21,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "b826c1a0bae7e9d104f4e98699dc94cf645b2d14bbf147d0e64fe49d2c68c715"
+      "sha256": "89c52864a0bb5169bd5fc3dddb7b1f471c246af93dca59f90161352e7ff8a99f"
     },
     {
       "file": "nba_2026-11-23_page_02.png",
@@ -34,7 +34,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "6491e522e1ae400dc1f13f42973653dd7a0812ccc0b803751b89c4957552fd0c"
+      "sha256": "03f377eb1581744a7f2f76479ff0ff2fe45d9a8227a8562144fb9170a7ae0dd1"
     },
     {
       "file": "nba_2026-11-24_page_01.png",
@@ -45,7 +45,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "620132e14a393a3e273d33734d38887e54392ffc7433591d990c1194f60e44e0"
+      "sha256": "646c33f5e75095d6457d1fc34b7b5be66b1ad4bc03eafbfc35c9767f68495433"
     },
     {
       "file": "nba_2026-11-25_page_01.png",
@@ -58,7 +58,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "d25c77ead1f8991a8648e314de7d4847ddb8958c68b7fc08065c7e5af1bf01ae"
+      "sha256": "e69147e3997277982af26646bbfcc867fb4494c0051e0cb94c3b6112523620da"
     },
     {
       "file": "nba_2026-11-25_page_02.png",
@@ -70,7 +70,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "ba88cde265264eae767d2bc53fa6d8254fe85875d81fb508a737179eea6e53b2"
+      "sha256": "45b9fea92b28d43c507717a150bb62a390d3d5278d4fe33fddce501625c4b414"
     },
     {
       "file": "nba_2026-11-27_page_01.png",
@@ -83,7 +83,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "22e1a6f3eb6dd4798436f9be7c82de34cbde00af78e3622cd314c837ca1a8fca"
+      "sha256": "2df9d14efd68a537577537f9f50001c0cd7d09fb8d1708e7b7145938fedf3168"
     },
     {
       "file": "nba_2026-11-27_page_02.png",
@@ -96,7 +96,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "10632ea603740e65212e35d8370921e3af4b87337c69f5eb74ff0a836afabf98"
+      "sha256": "ba5954077497dd36f27e8e9b8a6a99504aff9c695ca6bb978686ef8e644bf5de"
     },
     {
       "file": "nba_2026-11-27_page_03.png",
@@ -105,7 +105,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "8c13e6fdb58573cdb5233d25e4bc671cd01d52826c38d47ff7c3dd913bcd9415"
+      "sha256": "a1613401802b008eff5295aa6ab74b2b0a9e67d6927faee6ea0b74c8192b70d6"
     },
     {
       "file": "nba_2026-11-28_page_01.png",
@@ -118,7 +118,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "255551344ae669c911f69c0e76688fa48cac174bfadd0fe5352781d54ecbfebe"
+      "sha256": "24ed6515d76cb7fb14f60d525cc6e610fd0a402d63d03243d24e86fe89265394"
     },
     {
       "file": "nba_2026-11-29_page_01.png",
@@ -131,7 +131,7 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "13ad003fc2d6722ac434ae3e80134628157815ce52170cc1c26152a3dc6e644f"
+      "sha256": "e82720bbea86874e4973061a5fbc0390a84552338145caf77dc343883ddbd7a2"
     },
     {
       "file": "nba_2026-11-29_page_02.png",
@@ -144,12 +144,50 @@
       ],
       "width": 1080,
       "height": 1920,
-      "sha256": "b9aafed6195e27484afccf69a88c9f35aa66f2d51019a2a25580a33a01c08061"
+      "sha256": "42033dae1953edf9391be10cc5afd514ebc455546684869a0d2eaff8b49ac8a6"
     }
   ],
-  "snapshot_label": "B119 stale saved outlooks \u00b7 B120 R5 \u00b7 ready for owner launch",
+  "snapshot_label": "B119 stale saved outlooks \u00b7 B120 R6 \u00b7 native qualification pending",
   "owner_status_asof_utc": "2026-11-29T01:32:55.819599Z",
-  "owner_status": "R4 verified partial; four current V10 banks failed",
+  "owner_status": "R5 launch failed; R4 remains the verified partial scientific result",
+  "r5_operational_execution": {
+    "schema": "public.nba.failed_launch.v1",
+    "release": "B120 R5",
+    "status": "FAILED_AT_RUNTIME_COST_IDENTITY_CHECK",
+    "supervisor_started_at_utc": "2026-11-30T01:37:43+00:00",
+    "event_clock_scope": "SUPERVISOR_START_NOT_EXACT_EXCEPTION_TIME",
+    "failure_evidence_scope": "USER_SUPPLIED_TERMINAL_RECORD_AND_EXACT_RELEASE_SOURCE_REVIEW",
+    "child_exit_code": 2,
+    "error_class": "CostEvidenceError",
+    "error_reason": "ACTUAL_APP_INSTANCE_OR_REGION_MISMATCH",
+    "diagnostic_publication_status": "FAILED",
+    "diagnostic_publication_error": "B106_COMPACT_RETURN_B116_REMOTE_S3_CLIENT_REQUIRED",
+    "invocation_receipt_full_readback_reported": true,
+    "independent_native_readback_performed": false,
+    "new_scientific_fit_count": null,
+    "new_scientific_fits_evidenced": false,
+    "new_forecasts_evidenced": false,
+    "main_owner_run_launched_by_observer": false,
+    "latest_verified_scientific_result_superseded": false,
+    "summary": "The user-launched R5 child exited 2 at the runtime cost identity check. Its abnormal-exit diagnostic archive publication also failed because the storage client was not passed through. The terminal separately reported a verified invocation receipt. No new fits or forecasts are evidenced; a fresh native scientific return has not been authenticated."
+  },
+  "r6_preparation": {
+    "schema": "public.nba.local_repair_preparation.v1",
+    "status": "AUTH_BLOCKED_NATIVE_PENDING",
+    "local_protocol_scope": "COST_IDENTITY_AND_ABNORMAL_EXIT_RETURN_PATH",
+    "native_qualification_status": "PENDING",
+    "actual_native_instance_verified": false,
+    "actual_native_hourly_price_verified": false,
+    "main_owner_run_launched_by_preparer": false,
+    "new_forecasts_issued": 0,
+    "scientific_control_writes": 0,
+    "distinct_focused_local_tests_passed": 138,
+    "archive_extracted_local_protocol_tests_passed": 138,
+    "native_runtime_check_mocked_in_local_protocol": true,
+    "native_access_status": "AUTHENTICATION_BLOCKED",
+    "native_diagnostic_only_command_prepared": true,
+    "main_execution_command_ready": false
+  },
   "owner_control_observation": {
     "observed_at_utc": "2026-11-29T01:42:51.417475+00:00",
     "latest_verified_owner_run": "B120 R4",
@@ -164,17 +202,19 @@
     "scope": "Verified R4 owner return; the displayed forecasts remain the separate saved B119 snapshot",
     "main_owner_research_launched_by_observer": false
   },
-  "prepared_execution_status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
-  "prepared_execution_status_asof_utc": "2026-11-29T05:30:45.462075+00:00",
+  "prepared_execution_status": "AUTH_BLOCKED_NATIVE_PENDING",
+  "prepared_execution_status_asof_utc": "2026-11-30T01:56:40.928229+00:00",
   "next_release_preparation": {
-    "release_label": "B120 R5",
-    "status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
-    "status_label": "Ready for owner launch",
-    "owner_launch_ready": true,
-    "owner_launch_state": "USER_LAUNCH_REQUIRED",
-    "verified_at_utc": "2026-11-29T05:30:45.462075+00:00",
+    "release_label": "B120 R6",
+    "status": "AUTH_BLOCKED_NATIVE_PENDING",
+    "status_label": "Native qualification pending",
+    "owner_launch_ready": false,
+    "owner_launch_state": "AUTHENTICATED_NATIVE_QUALIFICATION_REQUIRED",
+    "reviewed_at_utc": "2026-11-30T01:56:40.928229+00:00",
+    "verified_at_utc": null,
+    "native_qualification_status": "PENDING",
     "new_forecasts_published": false,
-    "summary": "R5 is verified and delivered for the user to launch. All four current native qualification stages passed, including 1,455 engineering tests. The exact prepare-only command exited 0 after 86.84 seconds and preserved all seven controls. Final delivery verified the full preparation archive and all 97 members, then published the prepared release with one guarded update and full readback; all six scientific controls stayed unchanged. The qualification, rehearsal and delivery made zero new scientific fits or forecasts. Earlier training-only diagnostics separately created two optimizer continuation states in 15.235 seconds without calibration fitting, validation/test metric selection or champion changes. The latest verified owner result remains the separate R4 partial return."
+    "summary": "R6 addresses the actual-app cost identity check and abnormal-exit diagnostic publication. All 138 distinct focused local protocol checks passed, including the actual supervisor failure-to-archive path. The native-runtime requirement was explicitly mocked in isolated local coverage; these results are not native qualification. Authenticated native identity and official pricing, complete current-source native checks, exact launch rehearsal and native delivery remain pending. R6 is not ready for owner launch. No new scientific fit, forecast or champion promotion is established by this repair preparation."
   },
   "R1_owner_results_included": false,
   "R1_operational_status_included": true,
@@ -318,7 +358,7 @@
     "SCHEDULED": 26
   },
   "full_season_census_refreshed": false,
-  "publication_status": "Public snapshot \u00b7 last independently verified hosting November 28, 11:58 AM Pacific; source publication and research clocks are separate",
+  "publication_status": "Dated hosting receipt: Site version 8, November 28 at 9:53 PM Pacific. New status source publication and deployment are recorded separately; forecast clocks are unchanged.",
   "public_site_url": "https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site",
   "public_graphics_url": "https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/graphics/index.html",
   "initial_hosting_verification": {

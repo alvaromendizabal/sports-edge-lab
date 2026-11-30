@@ -1,10 +1,10 @@
 {
   "schema": "public.nba.spread_totals.v1",
   "owner": "NBA",
-  "release": "B120 R5 ready for owner launch · R4 verified partial · B119 stale saved outlooks",
+  "release": "B120 R5 launch failed · R6 native qualification pending · B119 stale saved outlooks",
   "source_observed_at_utc": "2026-11-25T19:34:47.323874+00:00",
   "market_comparison_asof_utc": "2026-11-25T19:33:33.256583Z",
-  "publication_status": "Public snapshot · last independently verified hosting November 28, 11:58 AM Pacific; source publication and research clocks are separate",
+  "publication_status": "Dated hosting receipt: Site version 8, November 28 at 9:53 PM Pacific. New status source publication and deployment are recorded separately; forecast clocks are unchanged.",
   "research_status": "PARTIAL_RESUMABLE",
   "production_model_deployment": "NOT_PERFORMED",
   "selection_uses_test_labels": false,
@@ -155794,7 +155794,7 @@
   "b119_durable_publication_failed_tasks": 2140,
   "b120_owner_execution": "R4_PARTIAL_RESUMABLE_FOUR_CURRENT_BANK_FAILURES",
   "owner_execution_status_asof_utc": "2026-11-29T01:32:55.819599Z",
-  "prepared_execution_status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
+  "prepared_execution_status": "AUTH_BLOCKED_NATIVE_PENDING",
   "b119_frontier_publication_failed_tasks": 1200,
   "b119_legacy_publication_failed_tasks": 940,
   "b119_legacy_failure_branches": {
@@ -155803,8 +155803,8 @@
     "stacks": 540
   },
   "branch_failure_summary_is_not_additional_tasks": true,
-  "prepared_execution_status_asof_utc": "2026-11-29T05:30:45.462075+00:00",
-  "prepared_execution_scope": "R5 passed current native qualification, exact prepare-only rehearsal and verified final delivery. The user launches main, which resolves the newest durable checkpoint again. These checks did not establish a newer owner result or new current forecast. Earlier training-only optimizer diagnostics are counted separately.",
+  "prepared_execution_status_asof_utc": "2026-11-30T01:56:40.928229+00:00",
+  "prepared_execution_scope": "R6 repairs have passed focused local protocol tests. Native actual-app identity and pricing, complete current-source native qualification, exact command rehearsal and delivery remain pending. No replacement owner command is qualified by this publication. The failed user-launched R5 attempt does not establish new fits or current forecasts.",
   "r1_owner_results_included": false,
   "r1_operational_status_included": true,
   "r1_new_forecasts_included": false,
@@ -156106,14 +156106,16 @@
     "new_forecasts_issued": 0
   },
   "next_release_preparation": {
-    "release_label": "B120 R5",
-    "status": "PREPARED_AND_REHEARSED_USER_LAUNCH_READY",
-    "status_label": "Ready for owner launch",
-    "owner_launch_ready": true,
-    "owner_launch_state": "USER_LAUNCH_REQUIRED",
-    "verified_at_utc": "2026-11-29T05:30:45.462075+00:00",
+    "release_label": "B120 R6",
+    "status": "AUTH_BLOCKED_NATIVE_PENDING",
+    "status_label": "Native qualification pending",
+    "owner_launch_ready": false,
+    "owner_launch_state": "AUTHENTICATED_NATIVE_QUALIFICATION_REQUIRED",
+    "reviewed_at_utc": "2026-11-30T01:56:40.928229+00:00",
+    "verified_at_utc": null,
+    "native_qualification_status": "PENDING",
     "new_forecasts_published": false,
-    "summary": "R5 is verified and delivered for the user to launch. All four current native qualification stages passed, including 1,455 engineering tests. The exact prepare-only command exited 0 after 86.84 seconds and preserved all seven controls. Final delivery verified the full preparation archive and all 97 members, then published the prepared release with one guarded update and full readback; all six scientific controls stayed unchanged. The qualification, rehearsal and delivery made zero new scientific fits or forecasts. Earlier training-only diagnostics separately created two optimizer continuation states in 15.235 seconds without calibration fitting, validation/test metric selection or champion changes. The latest verified owner result remains the separate R4 partial return."
+    "summary": "R6 addresses the actual-app cost identity check and abnormal-exit diagnostic publication. All 138 distinct focused local protocol checks passed, including the actual supervisor failure-to-archive path. The native-runtime requirement was explicitly mocked in isolated local coverage; these results are not native qualification. Authenticated native identity and official pricing, complete current-source native checks, exact launch rehearsal and native delivery remain pending. R6 is not ready for owner launch. No new scientific fit, forecast or champion promotion is established by this repair preparation."
   },
   "observed_contracts": [
     {
@@ -180780,10 +180782,10 @@
   },
   "latest_observed_hosting_verification": {
     "status": "PUBLISHED",
-    "verified_at_utc": "2026-11-28T19:24:17.002425+00:00",
-    "site_version": 5,
-    "site_source_commit": "0cc91e14273b9422f8c42f0b1e75c56e2b968204",
-    "scope": "PUBLISHED_OBSERVED_R3_STARTUP_INCIDENT_AND_R4_PENDING_STATUS; NO_NEW_SCIENTIFIC_RESULT",
+    "verified_at_utc": "2026-11-29T05:53:58.482088+00:00",
+    "site_version": 8,
+    "site_source_commit": "0c61094e8c5b7d6a2f2bca8d81707c690538a71a",
+    "scope": "LAST_EXISTING_PUBLIC_R5_READY_SNAPSHOT; NEW_R6_STATUS_DEPLOYMENT_TRACKED_SEPARATELY",
     "source_refresh_performed_by_deployment": false,
     "new_scientific_fits": 0,
     "main_owner_run_launched": false
@@ -180997,5 +180999,61 @@
     "verified_at_utc": "2026-11-29T05:30:45.462075+00:00",
     "newest_durable_checkpoint_must_resolve_again_at_owner_launch": true,
     "scientific_occupancy_qualified_by_preparation": false
+  },
+  "r5_operational_execution": {
+    "schema": "public.nba.failed_launch.v1",
+    "release": "B120 R5",
+    "status": "FAILED_AT_RUNTIME_COST_IDENTITY_CHECK",
+    "supervisor_started_at_utc": "2026-11-30T01:37:43+00:00",
+    "event_clock_scope": "SUPERVISOR_START_NOT_EXACT_EXCEPTION_TIME",
+    "failure_evidence_scope": "USER_SUPPLIED_TERMINAL_RECORD_AND_EXACT_RELEASE_SOURCE_REVIEW",
+    "child_exit_code": 2,
+    "error_class": "CostEvidenceError",
+    "error_reason": "ACTUAL_APP_INSTANCE_OR_REGION_MISMATCH",
+    "diagnostic_publication_status": "FAILED",
+    "diagnostic_publication_error": "B106_COMPACT_RETURN_B116_REMOTE_S3_CLIENT_REQUIRED",
+    "invocation_receipt_full_readback_reported": true,
+    "independent_native_readback_performed": false,
+    "new_scientific_fit_count": null,
+    "new_scientific_fits_evidenced": false,
+    "new_forecasts_evidenced": false,
+    "main_owner_run_launched_by_observer": false,
+    "latest_verified_scientific_result_superseded": false,
+    "summary": "The user-launched R5 child exited 2 at the runtime cost identity check. Its abnormal-exit diagnostic archive publication also failed because the storage client was not passed through. The terminal separately reported a verified invocation receipt. No new fits or forecasts are evidenced; a fresh native scientific return has not been authenticated."
+  },
+  "current_operational_observation": {
+    "reviewed_at_utc": "2026-11-30T01:56:40.928229+00:00",
+    "scope": "TERMINAL_AND_SEALED_SOURCE_REVIEW; NOT_NEW_NATIVE_CONTROL_CENSUS",
+    "latest_attempt": "B120 R5",
+    "latest_attempt_status": "FAILED_AT_RUNTIME_COST_IDENTITY_CHECK",
+    "latest_verified_scientific_return": "B120 R4 PARTIAL_RESUMABLE",
+    "fresh_native_qualification": "PENDING"
+  },
+  "r6_preparation": {
+    "schema": "public.nba.local_repair_preparation.v1",
+    "status": "AUTH_BLOCKED_NATIVE_PENDING",
+    "local_protocol_scope": "COST_IDENTITY_AND_ABNORMAL_EXIT_RETURN_PATH",
+    "native_qualification_status": "PENDING",
+    "actual_native_instance_verified": false,
+    "actual_native_hourly_price_verified": false,
+    "main_owner_run_launched_by_preparer": false,
+    "new_forecasts_issued": 0,
+    "scientific_control_writes": 0,
+    "distinct_focused_local_tests_passed": 138,
+    "archive_extracted_local_protocol_tests_passed": 138,
+    "native_runtime_check_mocked_in_local_protocol": true,
+    "native_access_status": "AUTHENTICATION_BLOCKED",
+    "native_diagnostic_only_command_prepared": true,
+    "main_execution_command_ready": false
+  },
+  "previous_observed_hosting_verification_r6_review": {
+    "status": "PUBLISHED",
+    "verified_at_utc": "2026-11-28T19:24:17.002425+00:00",
+    "site_version": 5,
+    "site_source_commit": "0cc91e14273b9422f8c42f0b1e75c56e2b968204",
+    "scope": "PUBLISHED_OBSERVED_R3_STARTUP_INCIDENT_AND_R4_PENDING_STATUS; NO_NEW_SCIENTIFIC_RESULT",
+    "source_refresh_performed_by_deployment": false,
+    "new_scientific_fits": 0,
+    "main_owner_run_launched": false
   }
 }

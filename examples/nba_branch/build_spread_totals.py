@@ -196,6 +196,41 @@ def validate_owner_execution(data):
         raise ValueError("owner result as-of must retain the verified return publication clock")
 
 
+def validate_failed_launch(data):
+    """A terminal failure and local tests cannot establish native readiness."""
+    incident = data.get("r5_operational_execution")
+    if incident is None:
+        return
+    if (incident.get("schema") != "public.nba.failed_launch.v1"
+            or incident.get("release") != "B120 R5"
+            or incident.get("status") != "FAILED_AT_RUNTIME_COST_IDENTITY_CHECK"
+            or incident.get("child_exit_code") != 2
+            or incident.get("event_clock_scope") != "SUPERVISOR_START_NOT_EXACT_EXCEPTION_TIME"
+            or incident.get("latest_verified_scientific_result_superseded") is not False
+            or incident.get("main_owner_run_launched_by_observer") is not False):
+        raise ValueError("failed launch must retain its actual scope and separate verified result")
+    started = parse_time(incident["supervisor_started_at_utc"])
+    delivered = parse_time(data["r5_preparation"]["canonical_delivery"]["verified_at_utc"])
+    if started.tzinfo is None or started <= delivered:
+        raise ValueError("failed user launch must retain its clock after prior preparation")
+    if (incident.get("new_scientific_fit_count") is not None
+            or incident.get("new_scientific_fits_evidenced") is not False
+            or incident.get("new_forecasts_evidenced") is not False):
+        raise ValueError("terminal failure cannot invent fit counts or fresh forecasts")
+    if (incident.get("independent_native_readback_performed") is not False
+            or incident.get("diagnostic_publication_status") != "FAILED"):
+        raise ValueError("terminal record cannot become an independently verified diagnostic return")
+    next_release = data["next_release_preparation"]
+    if (next_release.get("release_label") != "B120 R6"
+            or next_release.get("status") != "AUTH_BLOCKED_NATIVE_PENDING"
+            or next_release.get("owner_launch_ready") is not False
+            or next_release.get("native_qualification_status") != "PENDING"
+            or next_release.get("verified_at_utc") is not None
+            or next_release.get("new_forecasts_published") is not False
+            or data.get("prepared_execution_status") != next_release["status"]):
+        raise ValueError("local repair tests cannot authorize native owner launch")
+
+
 def validate(data):
     if data.get("schema") != "public.nba.spread_totals.v1":
         raise ValueError("sanitized NBA board schema required")
@@ -206,6 +241,7 @@ def validate(data):
     if data.get("production_model_deployment") != "NOT_PERFORMED":
         raise ValueError("this renderer cannot establish production model deployment")
     validate_owner_execution(data)
+    validate_failed_launch(data)
     freshness = data.get("forecast_freshness")
     if freshness is not None:
         if (freshness.get("schema") != "public.nba.saved_forecast_freshness.v1"
