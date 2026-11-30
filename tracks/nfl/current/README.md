@@ -10,7 +10,7 @@ The Monday panel adds an official pregame NWS forecast and league injury-report 
 
 No research run, new model fitting, or champion selection is performed by this publication. The previously completed **168-game** exposed-2026 selection metrics remain dated; champions have not been rescored on the enlarged 177-game census. Strict V13 and Circa protocols remain separate. Native qualification passed; main research results are pending. The assistant has not launched the main research run.
 
-**Publication status:** Site version 89 deployed successfully at 2026-11-30T02:42:29.238522+00:00. [Open the Week 12 dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n219/) · [Deployment and asset receipt](publication-n219-v89.json). Exact hosted-byte checks and source merge remain separate from native deployment. Existing dated research and publication receipts below remain unchanged.
+**Publication status:** Site version 90 deployed successfully at 2026-11-30T02:52:25.046993+00:00. [Open the Week 12 dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n219/) · [Deployment and asset receipt](publication-n219-v90.json). Exact hosted-byte checks and source merge remain separate from native deployment. Existing dated research and publication receipts below remain unchanged.
 
 ## Earlier published evidence
 
