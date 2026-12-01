@@ -5,6 +5,7 @@ import json
 import unittest
 
 from update_pending_preparation import STATE, validate_observed_prepare
+from update_verified_capture import STATE as QUALIFIED_STATE
 
 
 class PendingPreparation(unittest.TestCase):
@@ -27,23 +28,29 @@ class PendingPreparation(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validate_observed_prepare(altered)
 
-    def test_published_progress_has_no_prepare_pass_receipt_or_ready_command(self):
+    def test_verified_preparation_preserves_prior_failure_without_claiming_owner_science(self):
         root = Path(__file__).resolve().parents[2] / 'docs/ncaa'
         data = json.loads((root / 'spread_totals_latest.json').read_text())
         prep = data['engineering_preparation']
-        self.assertEqual(prep['status'], STATE)
+        self.assertEqual(prep['status'], QUALIFIED_STATE)
         self.assertEqual(prep['engineering_cases_verified'], 773)
         self.assertEqual(prep['native_qualification_status'], 'PASS')
-        self.assertIsNone(prep['actual_prepare_only_receipt'])
+        self.assertEqual(prep['actual_prepare_only_receipt']['sha256'], 'ac2a75d1bd8af99ccd46143ff3f809389a1b0dfd65fb8c872ef0f82cfc41b6ef')
         self.assertFalse(prep['owner_command_available'])
         self.assertFalse(prep['main_owner_run_launched_by_this_preparation'])
-        self.assertFalse(prep['observed_prepare_check']['authenticated_completion_receipt_available'])
-        self.assertIsNone(prep['observed_prepare_check']['cause'])
+        self.assertTrue(prep['observed_prepare_check']['authenticated_completion_receipt_available'])
+        self.assertEqual(prep['observed_prepare_check']['attempt'], 6)
+        self.assertEqual(prep['observed_prepare_check']['exit_code'], 0)
+        self.assertEqual(prep['observed_prepare_check']['new_scientific_fits'], 0)
+        self.assertFalse(prep['observed_prepare_check']['production_worker_occupancy_certified'])
+        prior = prep['prior_observed_prepare_checks'][-1]
+        self.assertFalse(prior['authenticated_completion_receipt_available'])
+        self.assertIsNone(prior['cause'])
         self.assertEqual(data['owner_return']['release'], 'B063R56')
         self.assertEqual(data['latest_observed_attempt']['release'], 'B063R57')
         cards = json.loads((root / 'jmac_latest.json').read_text())
-        self.assertEqual(cards['source_projection']['release_label'], 'R58 · launch check incomplete')
-        self.assertEqual(cards['source_projection']['capture_completed_at'], '2026-12-01T00:32:22.094621Z')
+        self.assertEqual(cards['source_projection']['release_label'], 'R58 · launch preparation verified')
+        self.assertEqual(cards['source_projection']['capture_completed_at'], '2026-12-01T19:15:30.818881Z')
         self.assertEqual(cards['new_forecasts_created'], 0)
 
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title description">
   <title id="title">Spread &amp; Totals — NCAA, November 30–December 6</title>
-  <desc id="description">709 source-union matchups: 361 men and 348 women. Zero qualified current forecasts. Latest partial capture November 30 at 4:32 p.m. Pacific: four of 74 responses, with 70 gaps. Individual source clocks remain preserved. R57 failed before fitting; R56 verified work is retained. R58 passed 773 native engineering checks and the actual return-packaging check. Its exact command-preparation check stopped before research and did not establish launch readiness. The owner command remains unavailable; current model forecasts remain unavailable.</desc>
+  <desc id="description">R58 passed 773 native engineering checks, return-packaging verification and the exact guarded launch-preparation check. Final owner-delivery publication is pending; the user launches the main research campaign. The December 1 source-only capture completed all 74 planned date/league requests. There are zero new research fits and zero qualified current forecasts. 712 visible week matchups: 709 normalized and 3 unresolved. Official completeness remains unverified.</desc>
   <defs><linearGradient id="navy" x2="1" y2="1"><stop stop-color="#102b38"/><stop offset="1" stop-color="#173e4f"/></linearGradient></defs>
   <rect width="1080" height="1920" fill="#f5f6f2"/>
   <rect width="1080" height="705" fill="url(#navy)"/>
@@ -10,10 +10,10 @@
     <text x="72" y="316" fill="#fff" font-size="92" font-weight="700" letter-spacing="-4">Totals</text>
     <text x="72" y="389" fill="#d6e2e7" font-size="34">NOV 30–DEC 6, 2026 · PACIFIC</text>
     <path d="M72 437H1008" stroke="#476373"/>
-    <text x="72" y="600" fill="#d8efb0" font-size="166" font-weight="650" letter-spacing="-8">709</text>
+    <text x="72" y="600" fill="#d8efb0" font-size="166" font-weight="650" letter-spacing="-8">712</text>
     <text x="440" y="540" fill="#fff" font-size="37" font-weight="600">captured</text>
     <text x="440" y="587" fill="#fff" font-size="37" font-weight="600">matchups</text>
-    <text x="72" y="661" fill="#cbdce3" font-size="32">361 men · 348 women · completeness unverified</text>
+    <text x="72" y="661" fill="#cbdce3" font-size="32">364 men · 348 women · 3 unresolved TBD</text>
 
     <rect x="72" y="753" width="936" height="216" rx="22" fill="#fff" stroke="#dce4e7"/>
     <text x="112" y="811" fill="#5b6b77" font-size="24" font-weight="700" letter-spacing="2">CURRENT MODEL FORECASTS</text>
@@ -23,18 +23,18 @@
 
     <rect x="72" y="1000" width="936" height="191" rx="22" fill="#eee6d6"/>
     <text x="112" y="1058" fill="#7c5c2b" font-size="24" font-weight="700" letter-spacing="2">DATED SOURCE COVERAGE</text>
-    <text x="112" y="1112" fill="#513e23" font-size="34" font-weight="600">Latest capture Nov 30 · 4:32 p.m. PT</text>
-    <text x="112" y="1159" fill="#6c593b" font-size="29">4/74 captures · 70 gaps · older clocks retained.</text>
+    <text x="112" y="1112" fill="#513e23" font-size="34" font-weight="600">Latest capture Dec 1 · 11:15 a.m. PT</text>
+    <text x="112" y="1159" fill="#6c593b" font-size="29">74/74 captures · 709 normalized week games.</text>
 
     <text x="72" y="1283" fill="#5b6b77" font-size="24" font-weight="700" letter-spacing="2">LATEST OBSERVED RUN / R57</text>
     <text x="72" y="1344" fill="#142431" font-size="42" font-weight="650">Recovery stopped before fitting.</text>
     <text x="72" y="1396" fill="#526773" font-size="32">0 new fits · R56 verified work retained</text>
     <path d="M72 1438H1008" stroke="#cfdade"/>
     <text x="72" y="1511" fill="#5b6b77" font-size="24" font-weight="700" letter-spacing="2">NEXT RELEASE / R58</text>
-    <text x="72" y="1573" fill="#142431" font-size="42" font-weight="650">Launch check incomplete</text>
-    <text x="72" y="1626" fill="#526773" font-size="32">773 checks + packaging verified.</text>
+    <text x="72" y="1573" fill="#142431" font-size="42" font-weight="650">Launch preparation verified</text>
+    <text x="72" y="1626" fill="#526773" font-size="32">Final delivery publication pending.</text>
     <text x="72" y="1707" fill="#526773" font-size="29">Opponent quality + availability registered.</text>
-    <text x="72" y="1752" fill="#526773" font-size="29">Owner command remains unavailable.</text>
+    <text x="72" y="1752" fill="#526773" font-size="29">The user launches the main research run.</text>
     <path d="M72 1803H1008" stroke="#cfdade"/>
     <text x="72" y="1859" fill="#5b6b77" font-size="25">Men and women evaluated separately.</text>
     <text x="72" y="1896" fill="#5b6b77" font-size="25">Dated review · no accuracy improvement claimed</text>
