@@ -1,3 +1,15 @@
+<!-- FBS_V128_SPREAD_TOTALS_START -->
+## November 30 Pacific — V127 memory failure; V128 installed
+
+[Open the current Spread & Totals board](spread-totals/latest.html) · [Latest execution evidence](spread-totals/README.md) · [Operational phone card](spread-totals/graphics/fbs_v128_execution_status.png)
+
+The inspected V127 attempt completed **zero new fits, zero calibrations and seven selected-state reuses** before memory admission stopped it. V128 passed **six native qualification groups and 112 regression tests**, and installation was read back. Its 14 tiny invented-data engineering fits are separate from owner research; preparation launched no owner campaign. The prior V126 partial work remains at known lower bounds of 103 base fits and 206 calibration components, with one unresolved optimizer and incomplete combined selection.
+
+The current board retains its dated **902 observed games, 891 completed and 11 upcoming (10 in the saved week)**. The six original phone cards cover every upcoming game and keep the November 30 forecast and market clocks. The new operational card adds no predictions or executable prices. The weather-inclusive winner's 690/891 result is straight-up exposed-season accuracy; the 70% spread/totals target remains unmet. Follow the latest execution evidence above for memory repair, all four c7i instance sizes, six-hour default wall limit and independent USD 200 guard. Source publication, hosted deployment and a successful scientific execution remain distinct.
+
+Earlier dated FBS records are preserved below.
+<!-- FBS_V128_SPREAD_TOTALS_END -->
+
 <!-- FBS_V120_SPREAD_TOTALS_START -->
 ## November 27 — V120 prepared; weather research pending
 

@@ -1,14 +1,17 @@
 """Validate and render the sanitized, dated V126 FBS replay projection."""
 from __future__ import annotations
 import argparse
+import hashlib
 import json
 import math
 from pathlib import Path
 import re
 if __package__:
     from . import owner_status_v127
+    from . import owner_status_v128
 else:
     import owner_status_v127
+    import owner_status_v128
 
 HERE=Path(__file__).resolve().parent
 ROOT_KEYS=set('schema product owner release snapshot_utc forecast_input_cutoff_utc market_capture_utc population science preparation coverage notes weather_comparisons publication current_roles models objectives uncertainty games contracts graphics'.split())
@@ -81,13 +84,17 @@ def validate(d):
 def build(data, status=None):
     validate(data)
     if status is None:
-        status = json.loads((HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v127.json').read_text())
-    owner_status_v127.validate(status)
+        status = json.loads((HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v128.json').read_text())
+    status_renderer = owner_status_v128 if status.get('schema') == 'fbs.v128.failure-and-preparation-public-status.v1' else owner_status_v127
+    status_renderer.validate(status)
     require(status['displayed_snapshot']['forecast_input_cutoff_utc'] == data['forecast_input_cutoff_utc']
         and status['displayed_snapshot']['market_capture_utc'] == data['market_capture_utc']
         and status['displayed_snapshot']['replay_generated_at_utc'] == data['snapshot_utc'], 'owner status cannot refresh snapshot clocks')
     raw=json.dumps(data,ensure_ascii=False,separators=(',',':'),sort_keys=True).replace('<','\\u003c')
-    return (HERE/'v126_replay_board.html.in').read_text().replace('%%PUBLIC_JSON%%',raw).replace('%%OWNER_STATUS%%',owner_status_v127.render(status))
+    require(hashlib.sha256((json.dumps(data,ensure_ascii=False,separators=(',',':'),sort_keys=True)+'\n').encode()).hexdigest()
+        == status['displayed_snapshot']['data_sha256'], 'owner status cannot change saved forecast bytes')
+    operational_graphics = owner_status_v128.graphics(status) if status_renderer is owner_status_v128 else ''
+    return (HERE/'v126_replay_board.html.in').read_text().replace('%%PUBLIC_JSON%%',raw).replace('%%OWNER_STATUS%%',status_renderer.render(status)).replace('%%OPERATIONAL_GRAPHICS%%',operational_graphics)
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--data',type=Path,required=True);p.add_argument('--output',type=Path);p.add_argument('--check',action='store_true');a=p.parse_args()

@@ -16,11 +16,16 @@ MODULE=ROOT/'examples/fbs_contracts/spread_totals'
 sys.path.insert(0,str(MODULE))
 from build_v126_replay_board import build,validate
 import owner_status_v127
+import owner_status_v128
 
 class V126PublicReplayTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.folder=ROOT/'docs/fbs/spread-totals';cls.data=json.loads((cls.folder/'verified-replay-v126.json').read_text())
+        # Historical V127 status pins the original, incorrectly cross-family comparison.
+        # Reconstruct only that single derived field to retain exact historical render tests.
+        cls.prior_data=deepcopy(cls.data)
+        cls.prior_data['weather_comparisons']['spread_matched_control_correct']=418
     def reject(self,change,message):
         d=deepcopy(self.data);change(d)
         with self.assertRaisesRegex(ValueError,message):validate(d)
@@ -104,10 +109,10 @@ class V126PublicReplayTests(unittest.TestCase):
         attempt=status['owner_attempt']
         self.assertEqual((attempt['known_base_fits_lower_bound'],attempt['known_calibrations_lower_bound'],attempt['prior_unresolved_jobs']),(103,206,1))
         self.assertIs(attempt['counts_complete'],False)
-        self.assertEqual(status['displayed_snapshot']['data_sha256'],hashlib.sha256((self.folder/'verified-replay-v126.json').read_bytes()).hexdigest())
-        self.assertIn('The combined weather/frontier selection did not finish',build(self.data,status))
-        self.assertIn('complete return and dependency verification remains unfinished',build(self.data,status))
-        self.assertIn('V127 preparation does not promote that return',build(self.data,status))
+        self.assertEqual(status['displayed_snapshot']['data_sha256'],hashlib.sha256((json.dumps(self.prior_data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n').encode()).hexdigest())
+        self.assertIn('The combined weather/frontier selection did not finish',build(self.prior_data,status))
+        self.assertIn('complete return and dependency verification remains unfinished',build(self.prior_data,status))
+        self.assertIn('V127 preparation does not promote that return',build(self.prior_data,status))
 
     def test_latest_attempt_cannot_promote_partial_science_or_retry_old_unknown(self):
         base=json.loads((self.folder/'owner-status-v127.json').read_text())
@@ -120,7 +125,7 @@ class V126PublicReplayTests(unittest.TestCase):
     def test_latest_attempt_cannot_redate_old_forecasts(self):
         status=json.loads((self.folder/'owner-status-v127.json').read_text())
         status['displayed_snapshot']['forecast_input_cutoff_utc']='2026-12-01T02:40:10Z'
-        with self.assertRaisesRegex(ValueError,'cannot refresh snapshot clocks'):build(self.data,status)
+        with self.assertRaisesRegex(ValueError,'cannot refresh snapshot clocks'):build(self.prior_data,status)
 
     def test_qualification_receipts_do_not_claim_a_later_owner_run_state(self):
         status=json.loads((self.folder/'owner-status-v127.json').read_text())
@@ -132,5 +137,92 @@ class V126PublicReplayTests(unittest.TestCase):
             self.assertNotIn('owner launch pending',html)
             changed=deepcopy(status);changed['preparation']['installation_verified_at_utc']=None
             with self.assertRaisesRegex(ValueError,'native qualification evidence'):owner_status_v127.validate(changed)
+
+    def test_v128_status_distinguishes_failed_attempt_prior_work_and_engineering(self):
+        status=owner_status_v128.validate(json.loads((self.folder/'owner-status-v128.json').read_text()))
+        attempt,prior,prep=(status[key] for key in ('owner_attempt','prior_work','preparation'))
+        self.assertEqual((attempt['new_model_fits'],attempt['new_calibrator_fits'],attempt['reused_snapshot_fit_states']),(0,0,7))
+        self.assertIs(attempt['fit_counts_complete'],True)
+        self.assertEqual((prior['known_base_fits_lower_bound'],prior['known_calibrations_lower_bound']),(103,206))
+        self.assertIs(prior['counts_complete'],False)
+        self.assertEqual((prep['qualification_groups'],prep['regression_tests'],prep['engineering_base_fits']),(6,112,14))
+        self.assertEqual(prep['new_regression_tests']+prep['retained_regression_tests'],prep['regression_tests'])
+        self.assertEqual((prep['owner_research_executions_by_preparation'],prep['new_owner_model_fits']),(0,0))
+        html=build(self.data,status)
+        self.assertIn('0 new model fits',html);self.assertIn('7 selected states reused',html)
+        self.assertIn('invented-data test',html);self.assertIn('preparation only',html)
+        self.assertIn('do not track a later owner-started run',html)
+        self.assertIn('V128 preparation does not promote that return',html)
+        self.assertEqual(status['displayed_snapshot']['data_sha256'],hashlib.sha256((self.folder/'verified-replay-v126.json').read_bytes()).hexdigest())
+
+    def test_v128_cannot_promote_fixtures_or_partial_work_or_relax_guards(self):
+        base=json.loads((self.folder/'owner-status-v128.json').read_text())
+        for part,key,value in [
+            ('owner_attempt','new_model_fits',14),('owner_attempt','verified_return_pointer_advanced',True),
+            ('preparation','new_owner_model_fits',14),('preparation','qualification_groups',5),
+            ('preparation','engineering_base_fits',15),('preparation','completed_branch_receipts_reused',3),
+            ('preparation','full_campaign_completion_guaranteed',True),('preparation','maximum_workers',48),
+            ('preparation','default_wall_minutes',0),('preparation','maximum_wall_minutes',1440),
+            ('preparation','compute_budget_usd',201),('prior_work','counts_complete',True),
+            ('prior_work','partial_selection_promoted',True),('prior_work','spread_totals_70_percent_established',True),
+            ('displayed_snapshot','quotes_executable',True)]:
+            with self.subTest(part=part,key=key):
+                status=deepcopy(base);status[part][key]=value
+                with self.assertRaises(ValueError):owner_status_v128.validate(status)
+        status=deepcopy(base);status['preparation']['supported_instances'].pop()
+        with self.assertRaisesRegex(ValueError,'four supported'):owner_status_v128.validate(status)
+
+    def test_v128_cannot_redate_or_replace_saved_forecasts(self):
+        base=json.loads((self.folder/'owner-status-v128.json').read_text())
+        for key in ('forecast_input_cutoff_utc','market_capture_utc','replay_generated_at_utc'):
+            status=deepcopy(base);status['displayed_snapshot'][key]='2026-12-01T07:04:13Z'
+            with self.assertRaisesRegex(ValueError,'cannot refresh snapshot clocks'):build(self.data,status)
+        changed=deepcopy(self.data);changed['games'][0]['total']+=.1
+        with self.assertRaisesRegex(ValueError,'saved forecast bytes'):build(changed,base)
+
+    def test_v128_public_status_rejects_private_fields_and_material(self):
+        status=json.loads((self.folder/'owner-status-v128.json').read_text())
+        status['owner_attempt']['owner_relative_path']='private'
+        with self.assertRaisesRegex(ValueError,'private V128'):owner_status_v128.validate(status)
+        status=json.loads((self.folder/'owner-status-v128.json').read_text())
+        status['graphics'][0]['alt']='s3://private-bucket/return'
+        with self.assertRaisesRegex(ValueError,'private V128'):owner_status_v128.validate(status)
+
+    def test_v128_operational_card_is_separate_from_six_saved_cards(self):
+        status=json.loads((self.folder/'owner-status-v128.json').read_text())
+        self.assertEqual(len(status['graphics']),1)
+        item=status['graphics'][0];raw=(self.folder/item['file']).read_bytes()
+        self.assertEqual((len(raw),hashlib.sha256(raw).hexdigest()),(item['bytes'],item['sha256']))
+        self.assertEqual(struct.unpack('>II',raw[16:24]),(1290,2796))
+        self.assertNotIn(item['file'],[x['file'] for x in self.data['graphics']])
+        html=build(self.data,status)
+        self.assertIn('Current execution update',html);self.assertIn('Preserved phone cards',html)
+
+    def test_phone_game_pages_cover_every_upcoming_game_and_missing_contract(self):
+        games=sorted((g for g in self.data['games'] if not g['completed']),key=lambda g:(g['kickoff_utc'],g['id']))
+        self.assertEqual(len(games),11);self.assertEqual(sum(g['current_week'] for g in games),10)
+        cards={x['file']:x for x in self.data['graphics'] if '/fbs_v126_games_' in x['file']}
+        self.assertEqual(len(cards),4)
+        covered=[]
+        for offset in range(0,len(games),3):
+            card=cards[f'graphics/fbs_v126_games_{offset//3+1:02}.png']
+            for g in games[offset:offset+3]:
+                self.assertIn(g['away']+' at '+g['home'],card['alt']);covered.append(g['id'])
+                self.assertIsNotNone(g['winner_probability']);self.assertIsNotNone(g['home_minus_away']);self.assertIsNotNone(g['total'])
+                primary=[c for c in self.data['contracts'] if c['game_id']==g['id'] and c['primary']]
+                if g['current_week']:
+                    self.assertEqual({c['market'] for c in primary},{'spread','total'})
+                    self.assertTrue(all(c['side'] in ('YES','NO') and not c['executable'] for c in primary))
+                else:self.assertEqual(primary,[])
+        self.assertEqual(covered,[g['id'] for g in games])
+
+    def test_weather_comparison_correction_preserves_all_other_snapshot_fields(self):
+        pair=self.data['weather_comparisons']
+        self.assertEqual((pair['spread_matched_control_correct'],pair['spread_with_weather_correct'],pair['spread_games']),(421,453,854))
+        self.assertEqual(pair['spread_with_weather_correct']-pair['spread_matched_control_correct'],32)
+        self.assertEqual(next(m for m in self.data['models'] if m['alias']=='M01')['metrics']['correct'],418)
+        original=(json.dumps(self.prior_data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n').encode()
+        self.assertEqual(hashlib.sha256(original).hexdigest(),'7e73b7377bb8ca11edbdbd042f130741ee10c3be2b51cb299f96502b3f8b0653')
+        self.assertIn('matched LightGBM control (+32 correct)',build(self.data))
 
 if __name__=='__main__':unittest.main()

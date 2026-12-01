@@ -1,0 +1,99 @@
+{
+  "displayed_snapshot": {
+    "data_sha256": "65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22",
+    "forecast_input_cutoff_utc": "2026-12-01T00:05:46.282722Z",
+    "forecasts_preserved": true,
+    "market_capture_utc": "2026-12-01T00:35:23.678455Z",
+    "phone_cards_preserved": true,
+    "quotes_executable": false,
+    "replay_generated_at_utc": "2026-12-01T01:31:42.361522Z"
+  },
+  "evidence": {
+    "installation_receipt_sha256": "afff4cc6171b7080c8dd557dfac39eacffdd5a77d7f7cfd85e7165737ffa5639",
+    "native_capture_manifest_sha256": "cb0873ffc1f090d2ff5afb88ad4a8676ec92a09f8d2525dac4eec0dceaec5571",
+    "observed_attempt_sha256": "4a8065a2294e492f2d2815710657e3814cb3ee996db6cb34cdabbff759a9d2d0",
+    "prior_partial_return_sha256": "8c0e6f12aed6323a578368f43e2f97e904780145e29e1c1b57228f19dc167166",
+    "qualification_report_sha256": "6ba1930ef15541daabe45071ca9d36fd2415e634302dd8c9f7ff0973b46d00a8",
+    "weather_matched_comparison_source_sha256": "86e3390d3d36960c198d0b364dd8b2eb79b04a90a2f1f7c15423418c715dc98d"
+  },
+  "graphics": [
+    {
+      "alt": "Operational update dated November 30 Pacific. V127 stopped on memory admission with zero new fits, zero calibrations and seven selected states reused. V128 passed six native groups and 112 regression tests; 14 invented-data fits are engineering work, not owner research. Prior V126 work remains partial. Saved forecasts and stale price clocks are unchanged.",
+      "bytes": 283105,
+      "file": "graphics/fbs_v128_execution_status.png",
+      "height": 2796,
+      "sha256": "0ab597f0a7a1a6d023ba3ee4f3d054a8c3d22d70716c40560ca21da7ba48fc1e",
+      "title": "V128 installed; V127 memory failure preserved",
+      "width": 1290
+    }
+  ],
+  "observed_at_utc": "2026-12-01T07:04:13.022120+00:00",
+  "owner": "FBS",
+  "owner_attempt": {
+    "available_after_reserve_bytes": 875483136,
+    "child_exit_code": 2,
+    "elapsed_seconds": 1664.4087620200007,
+    "finished_at_utc": "2026-12-01T04:46:22.258658Z",
+    "fit_counts_complete": true,
+    "new_calibrator_fits": 0,
+    "new_model_fits": 0,
+    "new_scientific_improvement_established": false,
+    "primary_failure": "MEMORY_RESERVATION_AT_PROCESS_POOL_BOUNDARY",
+    "release": "V127",
+    "requested_metadata_memory_bytes": 4294967296,
+    "return_failure": "METADATA_MEMORY_RESERVATION",
+    "reused_snapshot_fit_states": 7,
+    "run_id": "20261201T041839Z-3ab4987416-fbs127",
+    "secondary_failures": [
+      "WEATHER_MISSING_LEASE",
+      "FRONTIER_MISSING_LEASE"
+    ],
+    "started_at_utc": "2026-12-01T04:18:39Z",
+    "status": "BLOCKED_RESOURCE_RESUMABLE",
+    "verified_return_pointer_advanced": false
+  },
+  "preparation": {
+    "actual_scientific_throughput_proved": false,
+    "completed_branch_receipts_reused": 4,
+    "compute_budget_usd": 200,
+    "default_wall_minutes": 360,
+    "engineering_base_fits": 14,
+    "engineering_calibration_components": 28,
+    "full_campaign_completion_guaranteed": false,
+    "installation_verified_at_utc": "2026-12-01T07:04:13.022120+00:00",
+    "maximum_wall_minutes": 1380,
+    "maximum_workers": 42,
+    "new_owner_calibrator_fits": 0,
+    "new_owner_model_fits": 0,
+    "new_regression_tests": 71,
+    "original_driver_reused_jobs": 14,
+    "owner_research_executions_by_preparation": 0,
+    "qualification_completed_at_utc": "2026-12-01T07:01:13.307618+00:00",
+    "qualification_groups": 6,
+    "qualification_status": "PASS",
+    "regression_tests": 112,
+    "release": "V128",
+    "retained_regression_tests": 41,
+    "supported_instances": [
+      "ml.c7i.2xlarge",
+      "ml.c7i.4xlarge",
+      "ml.c7i.8xlarge",
+      "ml.c7i.12xlarge"
+    ]
+  },
+  "prior_work": {
+    "combined_selection_complete": false,
+    "counts_complete": false,
+    "exposed_2026_selection": true,
+    "known_base_fits_lower_bound": 103,
+    "known_calibrations_lower_bound": 206,
+    "native_kalshi_historical_accuracy_available": false,
+    "partial_selection_promoted": false,
+    "prior_unresolved_jobs": 1,
+    "release": "V126",
+    "spread_totals_70_percent_established": false,
+    "weather_winner_correct": 690,
+    "weather_winner_games": 891
+  },
+  "schema": "fbs.v128.failure-and-preparation-public-status.v1"
+}
