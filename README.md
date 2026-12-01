@@ -20,6 +20,22 @@ N209 completed all 304 registered fit units, with 1,216 new estimators, 2,736 ca
 
 ---
 
+<!-- NCAA_R58_CURRENT_STATUS_START -->
+## NCAA Spread & Totals · November 30, 2026 — R58
+
+[All-game JMac cards](docs/ncaa/jmac.html) · [Execution and research status](docs/ncaa/spread_totals.html) · [Phone card](docs/ncaa/jmac_sample.png) · [Men](tracks/ncaam/README.md) · [Women](tracks/ncaaw/README.md)
+
+**R57 stopped before scientific fitting; R56 remains the latest verified partial return.** The current repair addresses the authenticated predecessor-route failure and the separate emergency-delivery schema failure. It also keeps pending owner operations waiting safely through measured temporary resource pressure under the original compute budget. R57 recorded zero new committed scientific fits. R56 preserves 108 historical fit adoptions and 1,263 verified return payloads.
+
+**The refreshed source union retains 3,913 known games and 709 in November 30–December 6 Pacific.** Each card preserves its source clock. The ESPN group 50 observation scope does not certify the official NCAA census or postseason completeness. The latest diagnostic captured 4 of 74 planned date/league responses; 70 remain explicitly uncaptured. The source union preserves older observations for those dates, with their original clocks. All earlier 3,910 public games remain in the union and in immutable observation history. **Zero qualified current model forecasts are claimed by this preparation.** Unsupported winner, spread, total, native-contract and price fields remain unavailable.
+
+**R58 preparation:** The current R58 source is sealed. Native qualification and the exact prepare-only launch check must pass before it is ready for the owner. New binary side grading uses integer correct/settled with deterministic side choices; no native push selection or half credit is offered. Causal opponent-quality and direct availability challengers are implemented for separate men’s/women’s validation. No new champion performance, predictive gain or current injury completeness is established by engineering checks. The owner launches the main research run.
+
+The [hosted NCAA board](https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site/jmac.html) and GitHub have separate publication receipts. Current pages identify their serving context. Earlier dated NCAA evidence follows unchanged.
+<!-- NCAA_R58_CURRENT_STATUS_END -->
+
+---
+
 <!-- NCAA_R57_CURRENT_STATUS_START -->
 ## NCAA Spread & Totals · November 30, 2026
 

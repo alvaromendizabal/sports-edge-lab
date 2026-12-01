@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
   <title id="title">NCAA Spread &amp; Totals — November 30–December 6, 2026</title>
-  <desc id="description">A dated review of 706 captured matchups, with 361 men's and 345 women's games. No verified current forecasts. R56 failed in source refresh; R57 preparation: R57 passed 583 native engineering cases and its exact prepare-only launch check. The owner launches the main research run. The complete current schedule and lineups remain unverified.</desc>
+  <desc id="description">A dated review of 706 captured matchups, with 361 men's and 345 women's games. No verified current forecasts. R56 failed in source refresh; R58 preparation: The current R58 source is sealed. Native qualification and the exact prepare-only launch check must pass before it is ready for the owner. The complete current schedule and lineups remain unverified.</desc>
   <rect width="1600" height="900" fill="#f5f6f2"/>
   <rect width="1600" height="323" fill="#102b38"/>
   <g font-family="Inter,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
@@ -9,8 +9,8 @@
     <text x="70" y="220" fill="#cbdce3" font-size="26">NOV 30–DEC 6, 2026 · PACIFIC</text>
     <text x="70" y="274" fill="#cbdce3" font-size="24">Dated captured schedule · complete current coverage remains unverified</text>
     <rect x="1148" y="79" width="380" height="155" rx="16" fill="#254654"/>
-    <text x="1175" y="119" fill="#d8efb0" font-size="20" font-weight="700">NEXT RELEASE / R57</text>
-    <text x="1175" y="162" fill="#fff" font-size="26" font-weight="600">Prepared for your launch</text>
+    <text x="1175" y="119" fill="#d8efb0" font-size="20" font-weight="700">NEXT RELEASE / R58</text>
+    <text x="1175" y="162" fill="#fff" font-size="26" font-weight="600">Native check pending</text>
     <text x="1175" y="203" fill="#cbdce3" font-size="20">Owner launches main research.</text>
 
     <rect x="68" y="365" width="1464" height="195" rx="18" fill="#fff" stroke="#dce4e7"/>
@@ -30,10 +30,10 @@
     <text x="99" y="733" fill="#6c593b" font-size="23">Current status, lineups and full-week coverage</text>
     <text x="99" y="765" fill="#6c593b" font-size="23">are unverified. All 3,910 archived rows remain.</text>
     <rect x="811" y="596" width="721" height="194" rx="16" fill="#e7eeec"/>
-    <text x="843" y="642" fill="#405c5e" font-size="18" font-weight="700" letter-spacing="2">LATEST VERIFIED EXECUTION / R56</text>
-    <text x="843" y="688" fill="#142431" font-size="30" font-weight="600">Failed during source refresh</text>
-    <text x="843" y="733" fill="#526773" font-size="23">0 new fits · 108 historical fits adopted</text>
-    <text x="843" y="765" fill="#526773" font-size="23">33 opponent features await paired validation.</text>
+    <text x="843" y="642" fill="#405c5e" font-size="18" font-weight="700" letter-spacing="2">LATEST OBSERVED EXECUTION / R57</text>
+    <text x="843" y="688" fill="#142431" font-size="30" font-weight="600">Recovery stopped before fitting</text>
+    <text x="843" y="733" fill="#526773" font-size="23">0 new fits · R56 verified work retained</text>
+    <text x="843" y="765" fill="#526773" font-size="23">Opponent quality + availability registered.</text>
     <text x="68" y="852" fill="#5b6b77" font-size="21">Men and women evaluated separately · No new champion or predictive improvement claimed</text>
     <text x="1240" y="852" fill="#5b6b77" font-size="19">November 30 review</text>
   </g>
