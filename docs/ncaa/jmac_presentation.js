@@ -62,6 +62,45 @@
   function evaluationLabel(card, payload) {
     return card?.evaluation_role === 'CURRENT_PREGAME' ? gameState(card, payload).label : label(card?.evaluation_role);
   }
+  function observedFinal(card, payload) {
+    if (card?.completed !== true) return null;
+    const unavailable = reason => ({status: 'UNAVAILABLE', reason});
+    // B171 and the source-only refresh share this schema: actual margin is
+    // home minus away, and actual win is 1 for a home win and 0 for an away win.
+    if (payload?.schema !== 'sel.ncaa.r58.all_game_cards.v1' || !['ncaam', 'ncaaw'].includes(card.league))
+      return unavailable('Saved result orientation is not established');
+    if (card.source_status !== 'completed') return unavailable('Completed source status is not established');
+    if (![card.home_team, card.away_team].every(v => typeof v === 'string' && v.trim()) || card.home_team === card.away_team)
+      return unavailable('Distinct team identities are unavailable');
+    const clock = value => typeof value === 'string' && /(?:Z|[+-]\d{2}:\d{2})$/i.test(value) && Number.isFinite(Date.parse(value));
+    const event = card.event_time || card.event_time_pacific, observed = card.source_observed_at;
+    if (!clock(event) || !clock(observed) || Date.parse(observed) < Date.parse(event) ||
+        typeof card.source_sha256 !== 'string' || !/^[0-9a-f]{64}$/.test(card.source_sha256))
+      return unavailable('Result source clock or source identity is unavailable');
+    const {margin, total, win} = card.actual_outcomes || {};
+    if (!Number.isSafeInteger(margin) || !Number.isSafeInteger(total) || total < 0 || margin === 0 ||
+        Math.abs(margin) > total || (win !== 0 && win !== 1) || (margin > 0) !== (win === 1))
+      return unavailable('Saved margin, total and winner are inconsistent');
+    const homeTwice = total + margin, awayTwice = total - margin;
+    if (!Number.isSafeInteger(homeTwice) || !Number.isSafeInteger(awayTwice) || homeTwice % 2 || awayTwice % 2)
+      return unavailable('Saved outcomes do not yield integer scores');
+    const homeScore = homeTwice / 2, awayScore = awayTwice / 2;
+    if (homeScore < 0 || awayScore < 0 || homeScore === awayScore)
+      return unavailable('A normal completed result is unavailable');
+    return {status: 'CONSISTENT_SAVED_RESULT', homeScore, awayScore,
+      winner: win === 1 ? card.home_team : card.away_team, winnerSide: win === 1 ? 'HOME' : 'AWAY',
+      sourceObservedAt: observed, sourceSha256: card.source_sha256};
+  }
+  function observedResultHtml(card, payload) {
+    const result = observedFinal(card, payload);
+    if (!result) return '';
+    if (result.status !== 'CONSISTENT_SAVED_RESULT') return '<div class="observed-result"><span class="label">Observed final result</span>' +
+      '<span class="missing">Unavailable · ' + esc(result.reason) + '</span></div>';
+    return '<div class="observed-result"><span class="label">Observed final score</span>' +
+      '<div class="result-line"><span>' + esc(card.away_team) + '</span><strong>' + result.awayScore + '</strong></div>' +
+      '<div class="result-line"><span>' + esc(card.home_team) + '</span><strong>' + result.homeScore + '</strong></div>' +
+      '<div class="fine">Observed winner: ' + esc(result.winner) + '</div></div>';
+  }
   function quoteClock(position) {
     for (const value of [position?.market_quote_time, position?.priced_at]) {
       if (typeof value === 'string' && value && Number.isFinite(Date.parse(value))) return value;
@@ -249,6 +288,7 @@
   }
   function cardSvg(card, payload) {
     const state = gameState(card, payload);
+    const finalResult = observedFinal(card, payload), finalAvailable = finalResult?.status === 'CONSISTENT_SAVED_RESULT';
     const lines = ['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title description">',
       '<title id="title">' + esc(card.away_team + ' at ' + card.home_team) + ' · Spread &amp; Totals</title>',
       '<desc id="description">Most likely sides and best expected returns at recorded prices are separate. Unsupported inputs remain unavailable.</desc>',
@@ -257,6 +297,7 @@
         presentation_review_prepared_at: payload.presentation_review_prepared_at,
         release_source_sha256: payload.release_source_sha256, display_status_at_review: state.code,
         source_status_as_captured: card.source_status, evaluation_role_as_saved: card.evaluation_role,
+        ...(finalResult ? {observed_final_result: finalResult} : {}),
         spread_quote_time: quoteClock(card.preferred_spread), total_quote_time: quoteClock(card.preferred_total),
         contracts: ['spread', 'total'].map(target => {
           const p = card['preferred_' + target];
@@ -283,8 +324,15 @@
       wrap(value, max).slice(0, 2).forEach((s, i) => text(y + i * 29, s, size, color));
     };
     text(95, 'SPREAD & TOTALS · JMAC', 25, '#5be4c3', 700);
-    wrapped(154, card.away_team, 43, 36, '#ffffff');
-    wrapped(245, 'at ' + card.home_team, 43, 36, '#ffffff');
+    if (finalResult) text(120, finalAvailable ? 'OBSERVED FINAL SCORE' : 'Observed final result unavailable', 17, finalAvailable ? '#5be4c3' : '#efbd77');
+    wrapped(154, card.away_team, finalAvailable ? 36 : 43, 36, '#ffffff');
+    wrapped(245, 'at ' + card.home_team, finalAvailable ? 36 : 43, 36, '#ffffff');
+    if (finalAvailable) {
+      for (const [side, y, score] of [['AWAY', 154, finalResult.awayScore], ['HOME', 245, finalResult.homeScore]]) {
+        lines.push('<text x="998" y="' + y + '" text-anchor="end" fill="#5be4c3" font-size="40" font-weight="700">' + score + '</text>');
+        if (side === finalResult.winnerSide) lines.push('<text x="998" y="' + (y + 37) + '" text-anchor="end" fill="#5be4c3" font-size="17">OBSERVED WINNER</text>');
+      }
+    }
     text(332, eventTime(card.event_time_pacific) + ' · ' + (card.league === 'ncaam' ? 'NCAA men' : 'NCAA women'), 22, '#8da3c9');
     text(360, state.label + ' · ' + state.detail, 20, '#efbd77');
     text(388, 'PREDICTED WINNER', 22, '#8da3c9');
@@ -326,5 +374,5 @@
     text(1855, 'Full contract alternatives and source evidence are on the board.', 21, '#8da3c9');
     return lines.join('') + '</g></svg>';
   }
-  return Object.freeze({label, gameState, evaluationLabel, forecastHorizon, mostLikely, bestReturn, contractTermsHtml, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg, eventTime, pacificDate, pacificClock});
+  return Object.freeze({label, gameState, evaluationLabel, observedFinal, observedResultHtml, forecastHorizon, mostLikely, bestReturn, contractTermsHtml, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg, eventTime, pacificDate, pacificClock});
 });

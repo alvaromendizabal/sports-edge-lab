@@ -1,4 +1,5 @@
-/* Invented probability/price fixtures; no provider observations or forecasts. */
+/* Invented probability/price fixtures and the explicitly published source
+ * projection. No new provider retrievals or model forecasts. */
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -288,4 +289,77 @@ test('exact served script keeps all current rows visible and empty return sortin
   context.location.pathname = '/index.html';
   vm.runInContext(scripts[scripts.length - 1], context);
   assert.equal(nodes.get('serving-context').textContent, 'Live public board');
+});
+
+test('completed cards and phone exports match every saved source score without creating predictions', () => {
+  const fs = require('node:fs'), path = require('node:path'), zlib = require('node:zlib'), vm = require('node:vm');
+  const folder = path.join(__dirname, '../../docs/ncaa');
+  const data = JSON.parse(fs.readFileSync(path.join(folder, 'jmac_latest.json'), 'utf8'));
+  const saved = JSON.stringify(data);
+  const observations = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(folder,
+    'history/jmac_calendar_observations_bb35b9a61d504642d16c.json.gz')))).rows;
+  const source = new Map(observations.map(row => [row.league + ':espn:event:' + row.event_id, row]));
+  let checked = 0;
+  for (const game of data.games) {
+    const result = P.observedFinal(game, data);
+    if (!game.completed) { assert.equal(result, null); continue; }
+    const observed = source.get(game.event_id);
+    assert.ok(observed, game.event_id);
+    assert.equal(result.status, 'CONSISTENT_SAVED_RESULT');
+    assert.equal(result.homeScore, observed.home_score);
+    assert.equal(result.awayScore, observed.away_score);
+    assert.equal(result.winner, observed.home_score > observed.away_score ? observed.home_team : observed.away_team);
+    assert.equal(result.sourceObservedAt, observed.observed_at_utc);
+    assert.equal(result.sourceSha256, observed.source_sha256);
+    assert.equal(game.winner, null);
+    assert.equal(game.expected_total, null);
+    assert.equal(game.expected_home_minus_away_margin, null);
+    checked++;
+  }
+  assert.equal(checked, data.completed_games);
+  assert.equal(checked, 3274);
+  const sample = data.games.find(game => game.completed && game.actual_outcomes.win === 0);
+  const score = source.get(sample.event_id);
+  const html = fs.readFileSync(path.join(folder, 'jmac.html'), 'utf8');
+  const scripts = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(match => match[1]).filter(Boolean);
+  const nodes = new Map(), initial = {league: 'all', view: 'completed', search: '', sort: 'time'};
+  const document = {getElementById(id) {
+    if (!nodes.has(id)) nodes.set(id, {value: initial[id] || '', innerHTML: '', textContent: '',
+      addEventListener() {}, option: {}, querySelector() { return this.option; }});
+    return nodes.get(id);
+  }};
+  const context = vm.createContext({globalThis: {NCAAJmacPresentation: P}, document, URL, setTimeout,
+    sample, location: {origin: 'https://example.invalid', pathname: '/jmac.html'}});
+  for (const script of scripts) vm.runInContext(script, context);
+  assert.equal(Number(nodes.get('count').textContent.split(' ')[0]), checked);
+  const cardHtml = vm.runInContext('card(sample)', context), svg = P.cardSvg(sample, data);
+  assert.match(cardHtml, /Observed final score/);
+  assert.ok(cardHtml.includes('Observed winner: ' + score.away_team));
+  assert.ok(cardHtml.includes('<strong>' + score.home_score + '</strong>'));
+  assert.ok(cardHtml.includes('<strong>' + score.away_score + '</strong>'));
+  assert.match(cardHtml, /Predicted winner/);
+  assert.match(svg, /OBSERVED FINAL SCORE/);
+  assert.match(svg, /OBSERVED WINNER/);
+  assert.match(svg, /PREDICTED WINNER/);
+  assert.match(svg, /Unavailable · qualified model input missing/);
+  const bad = [
+    {actual_outcomes: {...sample.actual_outcomes, margin: -sample.actual_outcomes.margin}},
+    {actual_outcomes: {margin: 10, total: 151, win: 1}},
+    {actual_outcomes: {margin: 20, total: 10, win: 1}},
+    {actual_outcomes: {margin: 0, total: 150, win: 0}},
+    {actual_outcomes: {margin: 1.5, total: 151, win: 1}},
+    {actual_outcomes: {margin: 1, total: Number.MAX_SAFE_INTEGER, win: 1}},
+    {actual_outcomes: {...sample.actual_outcomes, win: true}},
+    {source_status: 'postponed'}, {source_observed_at: 'invalid'},
+    {source_observed_at: '2020-01-01T00:00:00Z'}, {source_sha256: null}, {home_team: sample.away_team}
+  ];
+  for (const patch of bad) {
+    const invalid = {...sample, ...patch};
+    assert.equal(P.observedFinal(invalid, data).status, 'UNAVAILABLE');
+    assert.match(P.observedResultHtml(invalid, data), /Unavailable/);
+    assert.doesNotMatch(P.cardSvg(invalid, data), /OBSERVED WINNER/);
+  }
+  assert.equal(P.observedFinal(sample, {...data, schema: 'unknown'}).status, 'UNAVAILABLE');
+  assert.equal(P.observedFinal({...sample, completed: false}, data), null);
+  assert.equal(JSON.stringify(data), saved);
 });

@@ -31945,16 +31945,16 @@
       "sha256": "c7c9bdf6faea71eb6fe4cd9cd5267a4ee2ee5929ddc95b9c9dc16176ca4f38e9"
     },
     "jmac.html": {
-      "bytes": 8298882,
-      "sha256": "544daf8f15e675e172bb26bd576deafd1e13f34172610ce84750e6ced6c8fb5b"
+      "bytes": 8299174,
+      "sha256": "1e29b140270edf39600fb457a929f4e7ed1db47d03da062889b470e1237877fc"
     },
     "jmac_latest.json": {
       "bytes": 8274648,
       "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
     },
     "jmac_presentation.js": {
-      "bytes": 25724,
-      "sha256": "26b112018f16329f98197cc4219019cf269388565a01a5e29c0320debefddf5d"
+      "bytes": 29714,
+      "sha256": "347ca43b85b3742cf6d4f0203cc479ce67241b895f4d51790c9437fd9fa03e1a"
     },
     "jmac_sample.png": {
       "bytes": 307312,
@@ -32047,18 +32047,84 @@
     "fixtures": "examples/ncaa_review/test_jmac_presentation.cjs",
     "fixtures_are_published_model_forecasts": false,
     "interactive_phone_card_export": "PNG_AND_SVG_FROM_THE_SAME_SAVED_CARD",
-    "invented_fixture_cases_and_served_script_cases_passed": 18,
+    "invented_fixture_cases_and_served_script_cases_passed": 19,
     "known_games_retained": 3990,
     "missing_executable_price_fee_or_quote_time": "UNAVAILABLE",
     "module": "jmac_presentation.js",
     "module_pin": {
-      "bytes": 25724,
-      "sha256": "26b112018f16329f98197cc4219019cf269388565a01a5e29c0320debefddf5d"
+      "bytes": 29714,
+      "sha256": "347ca43b85b3742cf6d4f0203cc479ce67241b895f4d51790c9437fd9fa03e1a"
     },
     "narrow_phone_point_projection_layout": "STACKED_AT_480PX_OR_LESS",
     "negative_best_return_disclosed": true,
     "new_scientific_fits": 0,
     "no_new_probabilities_prices_fees_or_rankings_created": true,
+    "observed_final_results": {
+      "completed_games_matched_to_saved_source_scores": 3274,
+      "data_clock_changes": 0,
+      "extra_test_cases_added": 1,
+      "guards": [
+        "known_public_projection_schema",
+        "NCAA_league",
+        "completed_source_status",
+        "distinct_team_names",
+        "source_hash_and_post_event_observation_clock",
+        "safe_integer_margin_and_total",
+        "nonnegative_integer_scores",
+        "matching_score_parity",
+        "winner_sign_consistency",
+        "no_tied_normal_result"
+      ],
+      "hosted_deployment_performed": false,
+      "integration_scope": "ACTUAL_PUBLISHED_SOURCE_SCORES_ALL3274_AND_SERVED_NODE_VM_AND_PHONE_SVG_WITH_INVALID_INPUT_REFUSAL",
+      "league_counts": {
+        "ncaam": 1647,
+        "ncaaw": 1627
+      },
+      "new_forecasts": 0,
+      "new_model_fits": 0,
+      "new_source_requests": 0,
+      "observed_results_are_not_model_forecasts": true,
+      "orientation": "HOME_MINUS_AWAY_MARGIN_AND_HOME_WIN_INDICATOR_FROM_PINNED_B171_SCHEMA",
+      "owner_status_changes": 0,
+      "owner_status_pin": {
+        "bytes": 5258,
+        "sha256": "549cfa4037e31781966d14bd98eed627727f95319a3ff476ef7df23d50aeab2c"
+      },
+      "presentation_test_cases_passed": 19,
+      "saved_data_pin": {
+        "bytes": 8274648,
+        "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
+      },
+      "schema": "sel.ncaa.observed_final_score_presentation.v1",
+      "scientific_results_or_prices_regraded": false,
+      "source_capture_completed_at": "2026-12-01T19:15:30.818881Z",
+      "static_phone_render": {
+        "away_score": 65,
+        "away_team": "Hampton Lady Pirates",
+        "event_id": "ncaaw:espn:event:401909675",
+        "home_score": 45,
+        "home_team": "Winthrop Eagles",
+        "live_browser_render_performed": false,
+        "method": "INKSCAPE_SVG_TO_PNG_AND_VISUAL_INSPECTION",
+        "png_pin": {
+          "bytes": 320410,
+          "sha256": "53c1c7f13e1f4fd9e087963c5cbec151b6235fa725643e32e79b17d1d3cb2942"
+        },
+        "resolution": [
+          1080,
+          1920
+        ],
+        "source_observed_at": "2026-12-01T19:15:28.618296Z",
+        "svg_pin": {
+          "bytes": 6638,
+          "sha256": "596135b910e30d20f9484c73aea6a303c84d6a81afcbf59bf47c264511918bbb"
+        },
+        "winner": "Hampton Lady Pirates"
+      },
+      "status": "ACTUAL_SOURCE_INTEGRATION_AND_STATIC_PHONE_RENDER_VERIFIED",
+      "unavailable_completed_results_remain_visible": true
+    },
     "png_export": {
       "actual_browser_download_review": "PENDING",
       "external_image_requests": 0,
@@ -32191,7 +32257,7 @@
     "prior_public_board_games": 3913,
     "provider_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
     "publication_receipts": "Recorded separately after actual publication",
-    "release_label": "R58 · launch preparation verified",
+    "release_label": "R58 \u00b7 launch preparation verified",
     "release_note": "R58 passed 773 native engineering checks, return-packaging verification and the exact guarded launch-preparation check. Final owner-delivery publication is pending; the user launches the main research campaign. The December 1 source-only capture completed all 74 planned date/league requests. There are zero new research fits and zero qualified current forecasts.",
     "retained_public_games": 3910,
     "sample_card": {

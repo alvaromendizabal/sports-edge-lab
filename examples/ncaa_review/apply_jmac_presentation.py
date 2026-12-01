@@ -160,10 +160,28 @@ def refresh_png_exports(html):
     return html
 
 
+def refresh_observed_results(html):
+    """Display only internally consistent completed observations; keep data exact."""
+    marker = '<!-- NCAA_JMAC_OBSERVED_FINAL_V1 -->'
+    if marker in html:
+        return html
+    saved_data = encoded_data(html)
+    boundary = "esc(display.detail)+'</div><div class=\"label\">'"
+    if html.count(boundary) != 1:
+        raise ValueError('Expected source-status card boundary is absent or ambiguous')
+    html = html.replace(boundary, "esc(display.detail)+'</div>'+P.observedResultHtml(c,D)+'<div class=\"label\">'", 1)
+    html = html.replace(MARKER, MARKER + '\n' + marker, 1)
+    css = '.observed-result{margin:14px 0;padding:12px;border:1px solid #395375;border-radius:10px}.result-line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;margin:6px 0}.result-line strong{font-size:21px;color:#5be4c3}'
+    html = html.replace('</style>', css + '</style>', 1)
+    if encoded_data(html) != saved_data:
+        raise ValueError('Saved outcomes changed while adding final-score display')
+    return html
+
+
 def apply_adapter(original):
     data = encoded_data(original)
     if MARKER in original:
-        return refresh_png_exports(refresh_source_status(refresh_readable_clocks(original)))
+        return refresh_observed_results(refresh_png_exports(refresh_source_status(refresh_readable_clocks(original))))
     html = original.replace('</style>', CSS + '</style>', 1)
     html = html.replace("script-src 'unsafe-inline'", "script-src 'self' 'unsafe-inline'", 1)
     html, boundary_count = re.subn(r'<script>\s*const D=', MARKER + '\n<script src="jmac_presentation.js"></script>\n<script>const D=', html, count=1)
@@ -190,7 +208,7 @@ def apply_adapter(original):
             raise ValueError('Missing presentation integration: ' + required)
     if "script-src 'self' 'unsafe-inline'" not in html:
         raise ValueError('The same-origin public presentation module is blocked by the page policy')
-    return refresh_png_exports(refresh_source_status(refresh_readable_clocks(html)))
+    return refresh_observed_results(refresh_png_exports(refresh_source_status(refresh_readable_clocks(html))))
 
 
 def main():
