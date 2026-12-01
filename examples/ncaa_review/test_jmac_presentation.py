@@ -27,7 +27,11 @@ class JMacPresentation(unittest.TestCase):
         self.assertIn("script-src 'self' 'unsafe-inline'", html)
         self.assertIn('P.positionHtml(p,title)', html)
         self.assertIn('P.returnBoard(D,{league,query})', html)
-        self.assertIn('P.cardSvg(c,D)', html)
+        # The compiled export test checks current failure text and exact saved
+        # observations; implementation call spelling is not a contract.
+        current_status, _ = json.JSONDecoder().raw_decode(html.split('const OWNER_STATUS=', 1)[1])
+        self.assertEqual(current_status, json.loads((folder / 'owner_status_latest.json').read_text()))
+        self.assertFalse(current_status['owner_command_available'])
         self.assertIn('P.evaluationLabel(c,D)', html)
         self.assertIn('P.gameState(c,D)', html)
         self.assertIn('data-export-format="png"', html)

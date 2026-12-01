@@ -1,5 +1,18 @@
 {
   "browser_visual_review_performed": false,
+  "current_owner_status": {
+    "capsule_pin": {
+      "bytes": 5258,
+      "sha256": "549cfa4037e31781966d14bd98eed627727f95319a3ff476ef7df23d50aeab2c"
+    },
+    "new_fits": 0,
+    "new_forecasts": 0,
+    "new_source_requests": 0,
+    "saved_game_json_and_embedded_data_unchanged": true,
+    "source_cutoff_unchanged": true,
+    "status": "FAILED_RESUMABLE_SUCCESSOR_QUALIFICATION_PENDING",
+    "website_deployment_performed": false
+  },
   "current_week_games": 712,
   "decisions": [
     {
@@ -31930,8 +31943,8 @@
       "sha256": "c7c9bdf6faea71eb6fe4cd9cd5267a4ee2ee5929ddc95b9c9dc16176ca4f38e9"
     },
     "jmac.html": {
-      "bytes": 8292422,
-      "sha256": "d92ce6ce8af3c669e6d26eae10c14eb1e4fe96c85686604840c72f92eaacca0a"
+      "bytes": 8298816,
+      "sha256": "7bc85a7c332be6f130c6f5409deee9b0f0e013b72cac066a3e37da2099599605"
     },
     "jmac_latest.json": {
       "bytes": 8274648,
@@ -31948,6 +31961,10 @@
     "jmac_sample.svg": {
       "bytes": 5843,
       "sha256": "9b65ea5f4f27bb7dba3516d6b0309a1ad5a2ecb3776e3200fa1639831275146c"
+    },
+    "owner_status_latest.json": {
+      "bytes": 5258,
+      "sha256": "549cfa4037e31781966d14bd98eed627727f95319a3ff476ef7df23d50aeab2c"
     }
   },
   "inference_calls": 0,

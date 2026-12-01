@@ -53,6 +53,19 @@ const status = {textContent: ''}, button = {disabled: false, textContent: 'Downl
   assert.match(svg, /La Salle Explorers/); assert.match(svg, /at TBD/);
   assert.match(svg, /width="1080" height="1920"/);
   assert.match(svg, /Unavailable/); assert.match(status.textContent, /SVG prepared/);
+  assert.match(svg, /R58 · main run failed/);
+  assert.equal(vm.runInContext('JSON.stringify(D)', context), currentData);
+  const display = JSON.parse(vm.runInContext('JSON.stringify(currentCardDisplay())', context));
+  const saved = JSON.parse(currentData);
+  assert.equal(display.source_projection.release_label, 'R58 · main run failed');
+  display.source_projection.release_label = saved.source_projection.release_label;
+  assert.deepEqual(display, saved);
+  const metadata = JSON.parse(svg.match(/<metadata(?:\s[^>]*)?>([\s\S]*?)<\/metadata>/)[1]
+    .replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'));
+  const expected = saved.games.find(c => c.event_id === button.dataset.downloadCard);
+  assert.equal(metadata.event_time, expected.event_time);
+  assert.equal(metadata.source_observed_at, expected.source_observed_at);
+  assert.equal(metadata.forecast_data_asof_utc, saved.asof_utc);
   assert.equal(button.disabled, false);
   console.log(JSON.stringify({status: 'PASS_ACTUAL_COMPILED_SCRIPT_AND_SVG_DOWNLOAD',
     visible: 3990, week: 712, completed: 3274, menWeek: 364, womenWeek: 348,
