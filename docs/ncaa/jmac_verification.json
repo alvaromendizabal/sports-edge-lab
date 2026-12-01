@@ -31953,8 +31953,8 @@
       "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
     },
     "jmac_presentation.js": {
-      "bytes": 20207,
-      "sha256": "818ec1d23e1d7701ed4c1d37896a1bb2538a03c8e0a7e052b3158ed7e956bdac"
+      "bytes": 25724,
+      "sha256": "26b112018f16329f98197cc4219019cf269388565a01a5e29c0320debefddf5d"
     },
     "jmac_sample.png": {
       "bytes": 307312,
@@ -32031,18 +32031,29 @@
   "presentation_adapter": {
     "browser_review_status": "PENDING_TARGETED_PAST_START_PHONE_REVIEW",
     "browser_visual_review_performed": false,
+    "contract_terms_publication": {
+      "ambiguous_or_unverified_terms": "UNAVAILABLE",
+      "current_qualified_contract_positions": 0,
+      "exact_same_clock_identity_required": true,
+      "frozen_owner_source_modified": false,
+      "new_fits": 0,
+      "new_forecasts": 0,
+      "raw_native_responses_and_private_paths_exported": false,
+      "real_populated_card_join_performed": false,
+      "status": "IMPLEMENTED_WITH_INVENTED_MATCHING_AND_RENDER_FIXTURES"
+    },
     "current_week_games_retained": 712,
     "embedded_saved_data_bytes_unchanged": true,
     "fixtures": "examples/ncaa_review/test_jmac_presentation.cjs",
     "fixtures_are_published_model_forecasts": false,
     "interactive_phone_card_export": "PNG_AND_SVG_FROM_THE_SAME_SAVED_CARD",
-    "invented_fixture_cases_and_served_script_cases_passed": 16,
+    "invented_fixture_cases_and_served_script_cases_passed": 18,
     "known_games_retained": 3990,
     "missing_executable_price_fee_or_quote_time": "UNAVAILABLE",
     "module": "jmac_presentation.js",
     "module_pin": {
-      "bytes": 20207,
-      "sha256": "818ec1d23e1d7701ed4c1d37896a1bb2538a03c8e0a7e052b3158ed7e956bdac"
+      "bytes": 25724,
+      "sha256": "26b112018f16329f98197cc4219019cf269388565a01a5e29c0320debefddf5d"
     },
     "narrow_phone_point_projection_layout": "STACKED_AT_480PX_OR_LESS",
     "negative_best_return_disclosed": true,
@@ -32059,6 +32070,10 @@
       "uses_same_saved_values_and_fixed_review_clock": true
     },
     "post_render_adapter": "examples/ncaa_review/apply_jmac_presentation.py",
+    "previous_module_pin": {
+      "bytes": 20207,
+      "sha256": "818ec1d23e1d7701ed4c1d37896a1bb2538a03c8e0a7e052b3158ed7e956bdac"
+    },
     "publication_performed": false,
     "readable_pacific_clocks_and_root_aliases_checked": true,
     "saved_contract_metadata_display": {

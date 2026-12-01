@@ -98,6 +98,57 @@
     if (!quoteClock(position)) return 'Unavailable — recorded quote time, executable price or fee evidence missing';
     return 'Unavailable — executable price and explicit fee evidence are required';
   }
+  function verifiedContractTerms(position) {
+    const t = position?.contract_terms, sha = value => typeof value === 'string' && /^[0-9a-f]{64}$/.test(value);
+    const urls = {margin: 'https://assets.kalshi.com/contract_terms/BASKETBALLSPREADS.pdf',
+      total: 'https://assets.kalshi.com/contract_terms/BASKETBALLTOTALS.pdf'};
+    return t?.status === 'VERIFIED_EXACT_REVIEWED_JOIN' && t.period === 'full_game' && t.includes_overtime === true &&
+      ['gt', 'ge', 'lt', 'le'].includes(position.operator) &&
+      ({margin: ['home_minus_away', 'away_minus_home'], total: ['total']}[position.target] || []).includes(position.coordinate) &&
+      typeof t.postponement_rule === 'string' && t.postponement_rule.length > 0 &&
+      typeof t.void_rule === 'string' && t.void_rule.length > 0 && t.source?.provider === 'Kalshi' &&
+      typeof t.settlement_scope_id === 'string' && t.settlement_scope_id.length > 0 &&
+      typeof t.source.metadata_observed_at === 'string' && Number.isFinite(Date.parse(t.source.metadata_observed_at)) &&
+      Date.parse(t.source.metadata_observed_at) === Date.parse(position.metadata_observed_at) &&
+      sha(t.source.metadata_sha256) && sha(t.source.contract_sha256) && sha(t.reviewed_terms?.sha256) &&
+      Number.isInteger(t.reviewed_terms.bytes) && t.reviewed_terms.bytes > 0 &&
+      sha(t.review?.ledger_sha256) && sha(t.review?.record_sha256) && sha(t.official_terms?.sha256) &&
+      typeof t.review.parser_version === 'string' && t.review.parser_version.length > 0 &&
+      t.official_terms?.url === urls[position.target] &&
+      Number.isInteger(t.official_terms.bytes) && t.official_terms.bytes > 0 &&
+      typeof t.official_terms.retrieved_at_utc === 'string' && Number.isFinite(Date.parse(t.official_terms.retrieved_at_utc)) &&
+      t.hints?.normal_resolution_only === true && t.hints?.fair_price_is_not_binary_no === true &&
+      typeof t.hints.period_basis === 'string' && t.hints.period_basis.length > 0 &&
+      t.hints?.historical_asof_or_rights_qualification_inferred === false;
+  }
+  function contractTermsHtml(position) {
+    if (!position) return '';
+    const t = position.contract_terms;
+    if (!verifiedContractTerms(position)) {
+      const reason = t?.status === 'UNAVAILABLE' && /^[A-Z0-9_]+$/.test(t.reason || '') ? ' · ' + label(t.reason) : '';
+      return '<div class="fine">Settlement details unavailable — an exact verified terms join is required' + esc(reason) + '.</div>';
+    }
+    const threshold = {gt: 'Strictly greater than', ge: 'Greater than or equal to', lt: 'Strictly less than', le: 'Less than or equal to'}[position.operator];
+    const coordinate = {home_minus_away: 'home minus away', away_minus_home: 'away minus home', total: 'combined total'}[position.coordinate];
+    return '<details class="release-details contract-terms"><summary>Settlement rules and exact source evidence</summary><dl>' +
+      '<dt>YES threshold</dt><dd>' + esc(threshold || 'Operator unavailable') + ' ' + esc(position.strike) +
+      ' · ' + esc(coordinate || 'Orientation unavailable') + '</dd>' +
+      '<dt>Period and overtime</dt><dd>Full game · overtime included</dd>' +
+      '<dt>Postponement</dt><dd>' + esc(t.postponement_rule) + '</dd>' +
+      '<dt>Void and exceptional settlement</dt><dd>' + esc(t.void_rule) + '</dd>' +
+      '<dt>Settlement scope</dt><dd>' + esc(t.settlement_scope_id) + '</dd>' +
+      '<dt>Source observation</dt><dd>Kalshi · ' + esc(t.source.metadata_observed_at) + '</dd>' +
+      '<dt>Native metadata SHA-256</dt><dd>' + esc(t.source.metadata_sha256) + '</dd>' +
+      '<dt>Exact contract SHA-256</dt><dd>' + esc(t.source.contract_sha256) + '</dd>' +
+      '<dt>Reviewed terms SHA-256</dt><dd>' + esc(t.reviewed_terms.sha256) + '</dd>' +
+      '<dt>Official terms</dt><dd><a href="' + esc(t.official_terms.url) + '" target="_blank" rel="noopener noreferrer">Observed Kalshi terms PDF</a>' +
+      '<br>SHA-256 ' + esc(t.official_terms.sha256) + '<br>Retrieved ' + esc(t.official_terms.retrieved_at_utc) + '</dd>' +
+      '<dt>Review evidence</dt><dd>' + esc(t.review.parser_version) + '<br>Ledger SHA-256 ' + esc(t.review.ledger_sha256) +
+      '<br>Record SHA-256 ' + esc(t.review.record_sha256) + '</dd>' +
+      '<dt>Qualification</dt><dd>' + esc(t.hints.period_basis) +
+      '<br>Two binary outcomes apply to normal resolution. A fair-price exception is not a resolved NO.' +
+      '<br>This join does not establish historical availability or source rights. A native source URL is unavailable; exact metadata hashes are retained.</dd></dl></details>';
+  }
   function positionHtml(position, title) {
     const most = mostLikely(position), best = bestReturn(position);
     const mostText = most ? esc(most.side) + ' · ' + pct(most.probability) : 'Unavailable — exact market or model input missing';
@@ -124,7 +175,7 @@
       '<br>Feature cutoff ' + esc(position.feature_cutoff || 'Unavailable') +
       ' · forecast issued ' + esc(position.forecast_issued_at || 'Unavailable') +
       '<br>Quote observed ' + esc(quoteClock(position) || 'Unavailable') + '</div>';
-    return output + '</div>';
+    return output + contractTermsHtml(position) + '</div>';
   }
   function returnBoard(payload, options) {
     const league = options?.league || 'all', query = (options?.query || '').toLowerCase();
@@ -212,7 +263,17 @@
           return {target, contract_id: p?.contract_id ?? null, strike: p?.strike ?? null,
             operator: p?.operator ?? null, model_id: p?.model_id ?? null,
             saved_horizon: forecastHorizon(p), feature_cutoff: p?.feature_cutoff ?? null,
-            forecast_issued_at: p?.forecast_issued_at ?? null};
+            forecast_issued_at: p?.forecast_issued_at ?? null,
+            ...(verifiedContractTerms(p) ? {contract_terms: {
+              period: p.contract_terms.period, includes_overtime: p.contract_terms.includes_overtime,
+              settlement_scope_id: p.contract_terms.settlement_scope_id,
+              metadata_sha256: p.contract_terms.source.metadata_sha256,
+              contract_sha256: p.contract_terms.source.contract_sha256,
+              reviewed_terms_sha256: p.contract_terms.reviewed_terms.sha256,
+              official_terms_url: p.contract_terms.official_terms.url,
+              official_terms_sha256: p.contract_terms.official_terms.sha256,
+              metadata_observed_at: p.contract_terms.source.metadata_observed_at
+            }} : {})};
         })})) + '</metadata>',
       '<rect width="1080" height="1920" rx="42" fill="#091326"/><rect x="32" y="32" width="1016" height="1856" rx="30" fill="#111f37" stroke="#294261"/>',
       '<g font-family="Arial,Helvetica,sans-serif">'];
@@ -248,6 +309,7 @@
         (position.operator || 'Operator unavailable') + ' ' + position.strike;
       text(y + 278, 'Strike: ' + savedStrike + ' · Saved horizon: ' + forecastHorizon(position), 19, '#8da3c9');
       text(y + 303, 'Quote observed: ' + (quoteClock(position) ? pacificClock(quoteClock(position)) : 'Unavailable'), 19, '#8da3c9');
+      if (position) text(y + 327, verifiedContractTerms(position) ? 'Full game · overtime included · exact rules on board' : 'Settlement details unavailable · see board', 18, '#8da3c9');
     }
     text(1505, evaluationLabel(card, payload), 23, '#efbd77');
     text(1550, 'Source observed: ' + (card.source_observed_at ? pacificClock(card.source_observed_at) : 'Unavailable'), 21, '#8da3c9');
@@ -264,5 +326,5 @@
     text(1855, 'Full contract alternatives and source evidence are on the board.', 21, '#8da3c9');
     return lines.join('') + '</g></svg>';
   }
-  return Object.freeze({label, gameState, evaluationLabel, forecastHorizon, mostLikely, bestReturn, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg, eventTime, pacificDate, pacificClock});
+  return Object.freeze({label, gameState, evaluationLabel, forecastHorizon, mostLikely, bestReturn, contractTermsHtml, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg, eventTime, pacificDate, pacificClock});
 });
