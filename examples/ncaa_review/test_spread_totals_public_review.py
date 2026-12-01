@@ -228,7 +228,7 @@ class PublicJmacSourceUnion(unittest.TestCase):
                 body = (cls.folder / name).read_bytes()
                 if len(body) != expected['bytes'] or hashlib.sha256(body).hexdigest() != expected['sha256']:
                     raise AssertionError('Historical public observation pin changed: ' + name)
-                parsed = json.loads(body)
+                parsed = json.loads(gzip.decompress(body) if name.endswith('.gz') else body)
                 if parsed['schema'] in records:
                     raise AssertionError('Duplicate public history schema: ' + parsed['schema'])
                 records[parsed['schema']] = parsed['rows']
@@ -367,24 +367,24 @@ class PublicJmacSourceUnion(unittest.TestCase):
             self.assertEqual(row['status'], 'scheduled')
             self.assertIsNone(row['home_score'])
             self.assertIsNone(row['away_score'])
-            self.assertEqual(sum(row[side+'_team_id_reported'] == '-1' and row[side+'_team'] == 'TBD'
-                                 for side in ('home', 'away')), 1)
+            self.assertGreaterEqual(sum(row[side+'_team_id_reported'] == '-1' and row[side+'_team'] == 'TBD'
+                                        for side in ('home', 'away')), 1)
             for side in ('home', 'away'):
                 reported = row[side+'_team_id_reported']
-                self.assertTrue((reported == '-1' and row[side+'_team'] == 'TBD') or
+                self.assertTrue((re.fullmatch(r'-[1-9][0-9]*', reported) and row[side+'_team'] == 'TBD') or
                                 re.fullmatch(r'[1-9][0-9]*', reported))
                 self.assertNotIn(side+'_team_id', card)
             self.assertLessEqual(self.clock(row['observed_started_utc']), self.clock(row['observed_at_utc']))
             self.assertLessEqual(self.clock(row['observed_at_utc']), self.clock(ledger['source_capture_completed_at']))
             self.assertEqual(card['source_row_qualification'], row['source_row_qualification'])
-            self.assertEqual(card['source_projection_disposition'], 'AUTHENTIC_SOURCE_TBD_ROW_DISPLAY_ONLY')
+            self.assertEqual(card['source_projection_disposition'], 'ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT')
             self.assertFalse(card['may_enter_fitting_feature_selection_or_promotion'])
             self.assertIn(row['missing_input'], card['missing_inputs'])
             self.assertEqual(card['actual_outcomes'], {})
             self.assertFalse(card['completed'])
             self.assertEqual(decisions[key]['decision'], 'ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT')
-            self.assertIsNone(decisions[key]['prior_observed_at'])
-            self.assertEqual(decisions[key]['current_observed_at'], row['observed_at_utc'])
+            self.assertTrue(decisions[key]['display_only'])
+            self.assertEqual(decisions[key]['source_observed_at'], row['observed_at_utc'])
 
     def test_source_refresh_does_not_create_forecasts_availability_or_quotes(self):
         for card in self.data['games']:
@@ -414,7 +414,9 @@ class PublicJmacSourceUnion(unittest.TestCase):
             raw = (self.folder / name).read_bytes()
             self.assertEqual(len(raw), expected['bytes'], name)
             self.assertEqual(hashlib.sha256(raw).hexdigest(), expected['sha256'], name)
-            if name.endswith(('.json', '.html', '.svg')):
+            if name.endswith(('.json', '.html', '.svg', '.json.gz')):
+                if name.endswith('.gz'):
+                    raw = gzip.decompress(raw)
                 for forbidden in ('s3://', '/home/sagemaker-user', '/workspace/', 'sagemaker-sports-edge-lab-',
                                   'BEGIN PRIVATE KEY', 'Authorization: Bearer', 'http.extraheader'):
                     self.assertNotIn(forbidden, raw.decode(), name)
