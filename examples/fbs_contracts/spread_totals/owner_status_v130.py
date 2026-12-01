@@ -24,7 +24,7 @@ SCHEMA = 'fbs.v130.preparation-and-preserved-replay-public.v1'
 RELEASE_SHA256 = '611a217dc6cc53b2d2e9e05cce12de588ec5ee54dd29cae34c1d074728161dcd'
 DATA_SHA256 = '65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22'
 PHONE_MANIFEST_SHA256 = '00958aa04b8c5866bb95d7ed5e85ef5a80458cff4f1d8e33134393ba72d02394'
-ROOT_KEYS = set('schema owner observed_at_utc preparation training execution_policy scientific_status observed_schedule displayed_snapshot evidence accounting graphics phone_cards'.split())
+ROOT_KEYS = set('schema owner observed_at_utc preparation training execution_policy scientific_status observed_schedule displayed_snapshot evidence accounting graphics phone_cards launch_repair'.split())
 PREPARATION_KEYS = set('release status release_sha256 private_delivery_status software_tests_passed native_runtime_qualification owner_research_executions_by_preparation new_owner_model_fits new_owner_calibrator_fits maximum_new_base_fits maximum_new_calibration_components'.split())
 TRAINING_KEYS = set('seasons rows_by_season prepared_optimizer_rows calibration_rows calibration_season calibration_begins_utc selection_season selection_status 2026_optimizer_labels_hidden season_training_weights_used actual_preparation_source_as_of'.split())
 SCIENCE_KEYS = set('latest_verified_scientific_return latest_verified_attempt later_v129_owner_result new_v130_results_available native_kalshi_historical_accuracy_available 70_percent_spread_total_accuracy_established'.split())
@@ -166,6 +166,15 @@ def validate(status):
             ('scientific_status', SCIENCE_KEYS), ('observed_schedule', SCHEDULE_KEYS),
             ('evidence', EVIDENCE_KEYS), ('phone_cards', PHONE_KEYS)]:
         require(set(status[key]) == allowed, 'V130 nested public allowlist: ' + key)
+    require(status['launch_repair'] == {
+        'reported_failure':'VIRTUALENV_SYMLINK_REJECTED_AFTER_RUNTIME_HASH_PASSED',
+        'evidence_source':'OWNER_REPORTED_TERMINAL_TRACEBACK',
+        'failed_phase':'BEFORE_NATIVE_QUALIFICATION_AND_RESEARCH',
+        'status':'INTERPRETER_SYMLINK_HANDLING_REPAIRED',
+        'runtime_target_sha256_required':True, 'original_virtualenv_invocation_preserved':True,
+        'canonical_research_executable_changed':False, 'native_qualification_observed':False,
+        'new_owner_fits':0, 'forecast_or_price_refresh':False},
+        'V130 launch repair cannot promote native qualification or research')
     p, t, science = (status[k] for k in ('preparation', 'training', 'scientific_status'))
     require(p['release'] == 'V130' and p['status'] == 'READY_FOR_OWNER_LAUNCH'
         and p['release_sha256'] == RELEASE_SHA256 and p['software_tests_passed'] == 146
@@ -218,10 +227,14 @@ def validate(status):
 def render(status):
     validate(status)
     return ('<section id="v130-execution-status" class="status" aria-labelledby="v130-status-heading">'
-        '<h3 id="v130-status-heading">V130 ready · awaiting a verified return</h3>'
+        '<h3 id="v130-status-heading">V130 launch repaired · awaiting a verified return</h3>'
         '<p><strong>146 software tests passed. The private release is uploaded and hash verified.</strong> '
         'Native runtime qualification runs at owner launch. V130 results are not yet incorporated in this board; '
         'the later V129 owner result remains unverified.</p>'
+        '<p><strong>The owner-reported launch stopped before native qualification or research.</strong> '
+        'The wrapper rejected the virtualenv Python symlink after its runtime hash passed. '
+        'The repaired wrapper verifies the resolved interpreter bytes and preserves the original virtualenv invocation. '
+        'The research executable is unchanged; native qualification and the owner result are still pending.</p>'
         '<p><strong>Prepared training: 4,774 games from 2020–2025, plus 342 late-2025 calibration games.</strong> '
         'The registered campaign permits up to 168 new base fits and 336 calibration components. '
         'Those are budgets, not completed fits. Model selection uses exposed 2026 development results; '

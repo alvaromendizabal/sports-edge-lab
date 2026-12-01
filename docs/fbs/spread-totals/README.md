@@ -1,9 +1,11 @@
 <!-- FBS_V130_CURRENT_STATUS_BEGIN -->
-# December 1 — V130 delivered; verified results awaited
+# December 1 — V130 launch repaired; verified results awaited
 
 [Open Spread & Totals](latest.html#v130-execution-status) · [V130 preparation evidence](owner-status-v130.json) · [Every game’s status](all-game-accounting-v130.json) · [All 11 individual phone cards](phone-cards-v130/index.html)
 
 **V130 is ready for owner launch. New V130 results are not yet incorporated in this board.** The private release was uploaded and fully read back by SHA-256. All **146 local software tests passed**. Native runtime qualification is checked at owner launch; the later V129 owner result remains unverified. These preparation receipts do not establish whether a later owner-started execution is running or completed.
+
+**Launch-wrapper repair:** the owner-reported terminal attempt stopped before native qualification or research because a virtualenv Python symlink was rejected after its runtime hash had passed. The repaired wrapper verifies the resolved interpreter bytes while preserving the original virtualenv invocation. The canonical research executable, training population, saved forecasts and phone cards are unchanged. Native qualification and a verified owner result are still pending.
 
 The expanded context contains **4,774 optimizer rows from 2020–2025**, with **342 separate late-2025 calibration rows**. The annual training counts are 570, 887, 896, 910, 919 and 592. The finite new campaign allows at most **168 base fits and 336 calibration components**. Those figures are registered budgets, not new completed work. Selection uses **exposed 2026 development results**; 2026 outcomes remain hidden from the optimizer and calibration contexts. The 70% spread/totals target remains unestablished.
 
