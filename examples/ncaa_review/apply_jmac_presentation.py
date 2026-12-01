@@ -22,6 +22,7 @@ CSS = """
 button[data-download-card]{margin-top:16px;max-width:100%;cursor:pointer}.contract,.card{overflow-wrap:anywhere}
 .release-details{max-width:100%;margin:12px 0}.release-details dt{margin-top:10px;font-weight:700}.release-details dd{margin:4px 0;overflow-wrap:anywhere;font-size:14px}
 @media(max-width:700px){.return-row{grid-template-columns:1fr;gap:8px}.return-board{padding:14px}}
+@media(max-width:480px){.models{grid-template-columns:1fr}.model.winner{grid-column:1/-1}}
 """
 RENDER = """function render(){
   let query=$('search').value.toLowerCase(),view=$('view').value,sort=$('sort').value,league=$('league').value;
@@ -61,6 +62,9 @@ def refresh_readable_clocks(html):
     mobile_stats = '@media(max-width:720px){.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.stats>div{min-width:0}}'
     if mobile_stats not in html:
         html = html.replace('</style>', mobile_stats + '</style>', 1)
+    phone_models = '@media(max-width:480px){.models{grid-template-columns:1fr}.model.winner{grid-column:1/-1}}'
+    if phone_models not in html:
+        html = html.replace('</style>', phone_models + '</style>', 1)
     marker = '<!-- NCAA_JMAC_READABLE_CLOCKS_V1 -->'
     if marker in html:
         return html

@@ -3,12 +3,12 @@
   "audience": "PUBLIC_UNCHANGED",
   "current_assets": {
     "index.html": {
-      "bytes": 7903308,
-      "sha256": "0a78ca94cbf307ec18cb986521aa04ec1266c1527c4e0f550ff1eee8e2b0e3df"
+      "bytes": 7903398,
+      "sha256": "93da17858791fa21235e6a5b3da79b4727b379598d375c18a75d8abf6e9e231e"
     },
     "jmac.html": {
-      "bytes": 7903308,
-      "sha256": "0a78ca94cbf307ec18cb986521aa04ec1266c1527c4e0f550ff1eee8e2b0e3df"
+      "bytes": 7903398,
+      "sha256": "93da17858791fa21235e6a5b3da79b4727b379598d375c18a75d8abf6e9e231e"
     },
     "jmac_latest.json": {
       "bytes": 7882483,
@@ -27,8 +27,8 @@
       "sha256": "a3c7b711ba8fca3db71bc184dec677e8174a83be0d38244053c96652b283ea9c"
     },
     "jmac_verification.json": {
-      "bytes": 60600,
-      "sha256": "7e4861c540e5dab62ade6f9b8a7df53ea33eaa75583798b63c8a7712ed888722"
+      "bytes": 60698,
+      "sha256": "2b87016d79a7351d3b3e9a241aab37be408883ba5c7292d1e1a9519209cecf85"
     },
     "spread_totals.html": {
       "bytes": 283040,
