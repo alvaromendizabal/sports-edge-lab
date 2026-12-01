@@ -1,3 +1,15 @@
+<!-- FBS_V129_CURRENT_STATUS_BEGIN -->
+## December 1 — V128 failed before fitting; V129 qualified and installed
+
+[Current Spread & Totals board](spread-totals/latest.html) · [Observed failure and planned continuation](spread-totals/README.md) · [Operational phone card](spread-totals/graphics/fbs_v129_execution_status.png)
+
+The latest V128 owner execution ended after **8 minutes 4 seconds**, with observed exit 2, **zero new model fits, zero calibrations and zero new forecast rows**. A metadata container-count limit stopped scientific dispatch and final return creation. The latest verified scientific return remains V125. V129 repairs that traversal failure and finalization/progress handling, supports unlimited wall time under the USD 200 guard, and registers up to 28 separately identified interaction fits. Native qualification passed 154 regression tests plus archive/runtime checks; installation was verified December 1 at 11:51:34 a.m. Pacific. Six invented-data model fits and 12 calibration components belong to engineering qualification. Preparation produced zero new owner research fits.
+
+The current board preserves **902 saved games, 495 native-contract alternatives and all six original phone cards**, with their November 30 forecast and market clocks. Native sides remain YES or NO. This execution-status update does not refresh forecasts or prices. Earlier FBS records below retain their original dates and scopes.
+<!-- FBS_V129_CURRENT_STATUS_END -->
+
+---
+
 <!-- FBS_V120_SPREAD_TOTALS_START -->
 ## November 27 — V120 prepared; weather research pending
 

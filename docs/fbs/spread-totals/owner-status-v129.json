@@ -1,0 +1,109 @@
+{
+  "displayed_snapshot": {
+    "data_sha256": "65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22",
+    "forecast_input_cutoff_utc": "2026-12-01T00:05:46.282722Z",
+    "forecasts_preserved": true,
+    "market_capture_utc": "2026-12-01T00:35:23.678455Z",
+    "phone_cards_preserved": true,
+    "quotes_executable": false,
+    "replay_generated_at_utc": "2026-12-01T01:31:42.361522Z"
+  },
+  "evidence": {
+    "delivery_failure_sha256": "57ad34cfacd1e9b06205b09ba76d407adce035003f90ce85ab922b225c35c896",
+    "diagnostic_copy_is_native_byte_receipt": false,
+    "diagnostic_copy_sha256": "2e5945a2e1bc9e617464bb0b08247dbf5dcccf10f98cbd0e28122310088f1fb6",
+    "observed_exit_sha256": "48fc0804e5ea01697a4466fa2c2d9f08be4f5d8c7f2150e12b84affb4b67107f",
+    "qualification_report_sha256": "a33d1990586d775d4e019c67a3014e80bcfae4e190b14d700f4d92ee9931c6e1"
+  },
+  "graphics": [
+    {
+      "alt": "December 1 Pacific operational update. V128 exited 2 after eight minutes and four seconds, with zero new fits or calibrations. A metadata container limit blocked research and final return creation. V129 is qualified and installed. The next branch plans up to 14 weather-by-opponent and 14 source-qualified availability fits. No wall-time limit; the USD 200 compute guard remains. V125 remains the latest verified scientific return. Saved game predictions and source clocks are unchanged.",
+      "bytes": 296571,
+      "file": "graphics/fbs_v129_execution_status.png",
+      "height": 2796,
+      "sha256": "084a148d63977de5e1d37ea06d3725091e0f62c4d1b2b31aa798ebd2773fe4e1",
+      "title": "V129 qualified + installed; saved forecasts retained",
+      "width": 1290
+    }
+  ],
+  "observed_at_utc": "2026-12-01T19:51:34.794149+00:00",
+  "owner": "FBS",
+  "owner_attempt": {
+    "child_exit_code": 2,
+    "elapsed_seconds": 484.08475045399996,
+    "finished_at_utc": "2026-12-01T19:14:00.437041Z",
+    "fit_counts_complete": true,
+    "latest_verified_scientific_release": "V125",
+    "new_calibrator_fits": 0,
+    "new_forecast_rows": 0,
+    "new_model_fits": 0,
+    "portable_return_verified": false,
+    "primary_failure": "SELECTED_INPUT_CONTROL_CONTAINER_BOUND_EXCEEDED",
+    "release": "V128",
+    "reused_fit_states": 0,
+    "run_id": "20261201T190558Z-d35f0fc145-fbs128",
+    "source_calls": 2,
+    "started_at_utc": "2026-12-01T19:05:56.739754Z",
+    "status": "RETURN_CREATION_FAILED_NATIVE_CHECKPOINTS_ONLY",
+    "verified_return_pointer_advanced": false
+  },
+  "planned_research": {
+    "availability_missing_is_unknown": true,
+    "completed_comparison_required": true,
+    "conditional_availability_maximum_base_fits": 14,
+    "maximum_new_base_fits": 28,
+    "selection_status": "EXPOSED_2026_DEVELOPMENT",
+    "selection_year": 2026,
+    "separate_checkpoint_namespace": true,
+    "status": "REGISTERED_FOR_OWNER_RUN",
+    "training_years": [
+      2024,
+      2025
+    ],
+    "weather_opponent_maximum_base_fits": 14
+  },
+  "preparation": {
+    "full_campaign_completion_guaranteed": false,
+    "installation_receipt_sha256": "9c1c62868f3b9d793a000107b0733097b01acd7b203b080f988adc34c9373dfa",
+    "installation_verified_at_utc": "2026-12-01T19:51:34.794149+00:00",
+    "new_owner_calibrator_fits": 0,
+    "new_owner_model_fits": 0,
+    "owner_research_executions_by_preparation": 0,
+    "qualification_completed_at_utc": "2026-12-01T19:51:25.278173+00:00",
+    "qualification_status": "PASS",
+    "qualification_summary": "154 native regression tests passed (33 new and 121 changed or retained), alongside the archive self-test and exact-runtime parent/child check. The invented-data checks fitted 6 tiny models and 12 calibration components; these are engineering work, with zero new owner research fits. Physical qualification used c7i.4xlarge. All four size cases passed fixtures; physical execution on all four sizes and sustained scientific occupancy are not claimed.",
+    "release": "V129",
+    "release_sha256": "a6f219a46c558fc3a30edc15b5fb641ef454a07d661b62db271111e9a613f8ae",
+    "status": "QUALIFIED_AND_INSTALLED"
+  },
+  "prior_work": {
+    "combined_selection_complete": false,
+    "counts_complete": false,
+    "exposed_2026_selection": true,
+    "known_base_fits_lower_bound": 103,
+    "known_calibrations_lower_bound": 206,
+    "native_kalshi_historical_accuracy_available": false,
+    "partial_selection_promoted": false,
+    "prior_unresolved_jobs": 1,
+    "release": "V126",
+    "spread_totals_70_percent_established": false,
+    "weather_winner_correct": 690,
+    "weather_winner_games": 891
+  },
+  "requested_policy": {
+    "cancellation_preserved": true,
+    "compute_budget_usd": 200,
+    "default_wall_minutes": 0,
+    "maximum_wall_minutes": null,
+    "maximum_workers": 42,
+    "safe_admission_required": true,
+    "stall_guard_preserved": true,
+    "supported_instances": [
+      "ml.c7i.2xlarge",
+      "ml.c7i.4xlarge",
+      "ml.c7i.8xlarge",
+      "ml.c7i.12xlarge"
+    ]
+  },
+  "schema": "fbs.v129.failure-and-preparation-public-status.v1"
+}

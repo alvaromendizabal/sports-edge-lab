@@ -9,9 +9,11 @@ import re
 if __package__:
     from . import owner_status_v127
     from . import owner_status_v128
+    from . import owner_status_v129
 else:
     import owner_status_v127
     import owner_status_v128
+    import owner_status_v129
 
 HERE=Path(__file__).resolve().parent
 ROOT_KEYS=set('schema product owner release snapshot_utc forecast_input_cutoff_utc market_capture_utc population science preparation coverage notes weather_comparisons publication current_roles models objectives uncertainty games contracts graphics'.split())
@@ -84,8 +86,12 @@ def validate(d):
 def build(data, status=None):
     validate(data)
     if status is None:
-        status = json.loads((HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v128.json').read_text())
-    status_renderer = owner_status_v128 if status.get('schema') == 'fbs.v128.failure-and-preparation-public-status.v1' else owner_status_v127
+        status = json.loads((HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v129.json').read_text())
+    status_renderers = {
+        'fbs.v129.failure-and-preparation-public-status.v1': owner_status_v129,
+        'fbs.v128.failure-and-preparation-public-status.v1': owner_status_v128,
+    }
+    status_renderer = status_renderers.get(status.get('schema'), owner_status_v127)
     status_renderer.validate(status)
     require(status['displayed_snapshot']['forecast_input_cutoff_utc'] == data['forecast_input_cutoff_utc']
         and status['displayed_snapshot']['market_capture_utc'] == data['market_capture_utc']
@@ -93,7 +99,7 @@ def build(data, status=None):
     raw=json.dumps(data,ensure_ascii=False,separators=(',',':'),sort_keys=True).replace('<','\\u003c')
     require(hashlib.sha256((json.dumps(data,ensure_ascii=False,separators=(',',':'),sort_keys=True)+'\n').encode()).hexdigest()
         == status['displayed_snapshot']['data_sha256'], 'owner status cannot change saved forecast bytes')
-    operational_graphics = owner_status_v128.graphics(status) if status_renderer is owner_status_v128 else ''
+    operational_graphics = status_renderer.graphics(status) if hasattr(status_renderer, 'graphics') else ''
     return (HERE/'v126_replay_board.html.in').read_text().replace('%%PUBLIC_JSON%%',raw).replace('%%OWNER_STATUS%%',status_renderer.render(status)).replace('%%OPERATIONAL_GRAPHICS%%',operational_graphics)
 
 if __name__=='__main__':
