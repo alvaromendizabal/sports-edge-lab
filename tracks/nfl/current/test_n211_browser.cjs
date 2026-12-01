@@ -133,8 +133,8 @@ const server=http.createServer((req,res)=>{
       const currentLink=page.locator('#n214-reader-update > a');
       const currentEdition=load(new URL(currentReader.field_notes_url).pathname.slice(1)+'week-12-picks.json').edition;
       assert.equal(await currentLink.count(),1);
-      assert.equal(new URL(await currentLink.getAttribute('href'),page.url()).pathname,new URL(currentReader.field_notes_url).pathname);
-      assert.match(await page.locator('#n214-reader-update').innerText(),/Exposed 2026 selection/);
+      assert.equal(new URL(await currentLink.getAttribute('href'),page.url()).pathname,new URL(currentReader.current_research_url || currentReader.field_notes_url).pathname);
+      assert.match(await page.locator('#n214-reader-update').innerText(),/Exposed 2026 selection/i);
       assert((await page.locator('meta[property="og:title"]').getAttribute('content')).includes(currentEdition));
       assert.equal(new URL(await page.locator('meta[property="og:image"]').getAttribute('content')).pathname,new URL('week-12-picks-2.png',currentReader.field_notes_url).pathname);
       const originalN211=page.locator('#n214-reader-update nav a[href="week-12-field-notes/n211/"]');
@@ -145,6 +145,18 @@ const server=http.createServer((req,res)=>{
       assert.equal(await page.locator('#n206-complete-population-notice a[href="week-12-field-notes/n206/"]').count(),1);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
       await page.screenshot({path:path.join(output,`n211-entry-${origin.label}-${width}.png`),fullPage:false});
+      await currentLink.click();
+      assert.equal(await page.title(),'NFL Research · Sports Edge Lab');
+      assert.equal(await page.locator('#modelRows tr').count(),6);
+      assert.equal(await page.locator('#annualRows tr').count(),12);
+      await page.getByLabel('Target',{exact:true}).selectOption('total');
+      await page.getByLabel('Objective',{exact:true}).selectOption('strict_wins');
+      assert.equal(await page.locator('#modelRows tr').count(),1);
+      assert.equal(await page.locator('#annualRows tr').count(),2);
+      assert.match(await page.locator('#modelRows').innerText(),/108\/179 decisive/);
+      assert.match(await page.locator('main').innerText(),/No current winner, spread, total, or Kalshi position is issued/);
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+      await page.screenshot({path:path.join(output,`n222r3-review-${origin.label}-${width}.png`),fullPage:true});
       await page.close();
     }
     assert.deepEqual(errors,[]);
