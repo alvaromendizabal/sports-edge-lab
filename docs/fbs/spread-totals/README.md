@@ -1,7 +1,9 @@
 <!-- FBS_V127_CURRENT_STATUS_BEGIN -->
-# Latest verified FBS owner attempt: partial work preserved
+# Latest inspected FBS owner attempt: partial work preserved
 
 The V126 attempt beginning **December 1, 2026 at 01:46 UTC** produced known committed lower bounds of **103 base fits and 206 calibration components**: 56/112 from opponent-quality research and 47/94 from the matched frontier. One prior optimizer has unresolved counts; 92 frontier jobs were undispatched. The combined weather/frontier selection did not finish. **The overall fit counts and research campaign remain incomplete.**
+
+V126 partial work is authenticated, but complete return and dependency verification remains unfinished; V127 preparation does not promote that return.
 
 **V127 passed native qualification and its canonical executable was installed and read back.** Qualification completed at **2026-12-01T04:16:29.558998+00:00** and installation was verified at **2026-12-01T04:17:24.634169+00:00**. Preparation launched no owner research; these dated receipts do not track a later owner-started run. The continuation preserves the unresolved prior intent without automatic retry, authenticates compatible completed work again, and retains the six-hour default wall budget, USD 200 compute guard and support for c7i.2xlarge, 4xlarge, 8xlarge and 12xlarge.
 

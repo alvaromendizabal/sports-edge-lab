@@ -106,6 +106,8 @@ class V126PublicReplayTests(unittest.TestCase):
         self.assertIs(attempt['counts_complete'],False)
         self.assertEqual(status['displayed_snapshot']['data_sha256'],hashlib.sha256((self.folder/'verified-replay-v126.json').read_bytes()).hexdigest())
         self.assertIn('The combined weather/frontier selection did not finish',build(self.data,status))
+        self.assertIn('complete return and dependency verification remains unfinished',build(self.data,status))
+        self.assertIn('V127 preparation does not promote that return',build(self.data,status))
 
     def test_latest_attempt_cannot_promote_partial_science_or_retry_old_unknown(self):
         base=json.loads((self.folder/'owner-status-v127.json').read_text())

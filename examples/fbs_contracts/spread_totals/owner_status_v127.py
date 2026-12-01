@@ -60,7 +60,7 @@ def render(status):
         '. These receipts cover preparation only and do not track a later owner-started run.</p>')
     return (
         '<section id="owner-attempt-status" class="status" aria-labelledby="owner-status-heading">'
-        '<h3 id="owner-status-heading">Latest verified owner attempt: incomplete</h3>'
+        '<h3 id="owner-status-heading">Latest inspected owner attempt: incomplete</h3>'
         '<p class="tiny">Status checked '+escape(clock(status["observed_at_utc"]))+' · V126 return recorded '+escape(clock(attempt["return_created_at_utc"]))+'</p>'
         '<p><strong>103 committed base fits · 206 calibration components · 1 unresolved optimizer.</strong> '
         'These are known lower bounds. The combined weather/frontier selection did not finish.</p>'
@@ -69,6 +69,8 @@ def render(status):
         '<p class="tiny">The forecasts and phone cards below retain their earlier snapshot and source clocks. '
         'This status update adds no forecasts; quoted prices remain stale and nonexecutable.</p>'
         '<details><summary>Completed work, recovery and stage numbers</summary>'
+        '<p>V126 partial work is authenticated, but complete return and dependency verification remains unfinished; '
+        'V127 preparation does not promote that return.</p>'
         '<p>The attempt completed 56 opponent-quality fits and 112 calibrations, plus 47 frontier fits and 94 calibrations. '
         'It reused 72 opponent and 72 weather states. Of 140 registered frontier jobs, 92 were undispatched and one prior optimizer remains unresolved. '
         'Its intent is preserved without automatic retry; compatible completed work is authenticated again at launch.</p>'
