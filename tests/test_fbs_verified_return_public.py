@@ -27,7 +27,7 @@ class VerifiedReturnPublicTests(unittest.TestCase):
 
     def test_exact_render_and_preserved_populations(self):
         validate(self.data)
-        self.assertEqual(build(self.data),(self.folder/"latest.html").read_text())
+        self.assertEqual(build(self.data),(self.folder/"verified-v124.html").read_text())
         self.assertEqual(len(self.data["games"]),902)
         self.assertEqual(sum(g["current_week"] for g in self.data["games"]),10)
         self.assertEqual(sum(not g["completed"] for g in self.data["games"]),11)
