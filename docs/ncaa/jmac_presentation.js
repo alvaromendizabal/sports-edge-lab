@@ -68,6 +68,11 @@
     }
     return null;
   }
+  function forecastHorizon(position) {
+    if (typeof position?.forecast_horizon === 'string' && position.forecast_horizon.trim()) return position.forecast_horizon;
+    return Number.isInteger(position?.horizon_minutes) && position.horizon_minutes >= 0
+      ? 'T−' + position.horizon_minutes + ' min (nominal)' : 'Unavailable';
+  }
   function mostLikely(position) {
     if (!position || !SIDES.has(position.selected_side) || !probability(position.selected_side_probability) || position.selected_side_probability < 0.5) return null;
     const declared = position.price_comparison?.most_probable_side;
@@ -115,7 +120,10 @@
     if (position) output += '<p>' + esc(position.proposition) + '</p><span class="badge">' +
       esc(position.qualified_binary_champion ? 'Binary validation champion' : label(position.candidate_status)) +
       '</span><div class="fine">' + esc(position.contract_id) + ' · strike ' + esc(position.strike) + ' · ' + esc(position.operator) +
-      '<br>Model ' + esc(position.model_id) + ' · quote observed ' + esc(quoteClock(position) || 'Unavailable') + '</div>';
+      '<br>Model ' + esc(position.model_id) + ' · saved horizon ' + esc(forecastHorizon(position)) +
+      '<br>Feature cutoff ' + esc(position.feature_cutoff || 'Unavailable') +
+      ' · forecast issued ' + esc(position.forecast_issued_at || 'Unavailable') +
+      '<br>Quote observed ' + esc(quoteClock(position) || 'Unavailable') + '</div>';
     return output + '</div>';
   }
   function returnBoard(payload, options) {
@@ -198,7 +206,14 @@
         presentation_review_prepared_at: payload.presentation_review_prepared_at,
         release_source_sha256: payload.release_source_sha256, display_status_at_review: state.code,
         source_status_as_captured: card.source_status, evaluation_role_as_saved: card.evaluation_role,
-        spread_quote_time: quoteClock(card.preferred_spread), total_quote_time: quoteClock(card.preferred_total)})) + '</metadata>',
+        spread_quote_time: quoteClock(card.preferred_spread), total_quote_time: quoteClock(card.preferred_total),
+        contracts: ['spread', 'total'].map(target => {
+          const p = card['preferred_' + target];
+          return {target, contract_id: p?.contract_id ?? null, strike: p?.strike ?? null,
+            operator: p?.operator ?? null, model_id: p?.model_id ?? null,
+            saved_horizon: forecastHorizon(p), feature_cutoff: p?.feature_cutoff ?? null,
+            forecast_issued_at: p?.forecast_issued_at ?? null};
+        })})) + '</metadata>',
       '<rect width="1080" height="1920" rx="42" fill="#091326"/><rect x="32" y="32" width="1016" height="1856" rx="30" fill="#111f37" stroke="#294261"/>',
       '<g font-family="Arial,Helvetica,sans-serif">'];
     const text = (y, value, size = 25, color = '#e4eaf8', weight = 400) =>
@@ -229,16 +244,25 @@
         if (best.net < 0) text(y + 190, 'Negative expected return', 21, '#efbd77');
       } else wrapped(y + 124, 'Executable price, quote time and fee evidence are required.', 66, 21, '#efbd77');
       wrapped(y + 229, position?.proposition || 'Exact contract and qualified model inputs unavailable', 65, 22);
+      const savedStrike = position?.strike == null ? 'Unavailable' :
+        (position.operator || 'Operator unavailable') + ' ' + position.strike;
+      text(y + 278, 'Strike: ' + savedStrike + ' · Saved horizon: ' + forecastHorizon(position), 19, '#8da3c9');
       text(y + 303, 'Quote observed: ' + (quoteClock(position) ? pacificClock(quoteClock(position)) : 'Unavailable'), 19, '#8da3c9');
     }
     text(1505, evaluationLabel(card, payload), 23, '#efbd77');
     text(1550, 'Source observed: ' + (card.source_observed_at ? pacificClock(card.source_observed_at) : 'Unavailable'), 21, '#8da3c9');
-    wrapped(1590, 'Winner model: ' + (card.winner?.model_id || 'Unavailable'), 74, 21, '#8da3c9');
-    text(1665, 'Release: ' + (payload.source_projection?.release_label || 'Unavailable'), 22, '#8da3c9');
-    text(1710, 'Exact YES / NO choices · integer correct / settled', 24, '#c0cde5');
-    wrapped(1754, 'Expected return uses saved probabilities, observed asks and supplied fees. Current prices may differ.', 72, 21, '#8da3c9');
+    const modelLine = (name, id) => {
+      const value = name + ' model: ' + (id || 'Unavailable');
+      return value.length > 84 ? value.slice(0, 81) + '…' : value;
+    };
+    text(1590, modelLine('Winner', card.winner?.model_id), 21, '#8da3c9');
+    text(1622, modelLine('Spread', card.preferred_spread?.model_id), 21, '#8da3c9');
+    text(1654, modelLine('Total', card.preferred_total?.model_id), 21, '#8da3c9');
+    text(1695, 'Release: ' + (payload.source_projection?.release_label || 'Unavailable'), 22, '#8da3c9');
+    text(1740, 'Exact YES / NO choices · integer correct / settled', 24, '#c0cde5');
+    wrapped(1784, 'Expected return uses saved probabilities, observed asks and supplied fees. Current prices may differ.', 72, 21, '#8da3c9');
     text(1855, 'Full contract alternatives and source evidence are on the board.', 21, '#8da3c9');
     return lines.join('') + '</g></svg>';
   }
-  return Object.freeze({label, gameState, evaluationLabel, mostLikely, bestReturn, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg, eventTime, pacificDate, pacificClock});
+  return Object.freeze({label, gameState, evaluationLabel, forecastHorizon, mostLikely, bestReturn, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg, eventTime, pacificDate, pacificClock});
 });

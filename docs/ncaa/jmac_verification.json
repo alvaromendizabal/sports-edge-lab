@@ -894,16 +894,16 @@
       "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
     },
     "jmac_presentation.js": {
-      "bytes": 18615,
-      "sha256": "fbae084eeaa25c1e3fff0d652bbfa9b4f6bc004078b58c1dca7ad220a8b77adb"
+      "bytes": 20207,
+      "sha256": "818ec1d23e1d7701ed4c1d37896a1bb2538a03c8e0a7e052b3158ed7e956bdac"
     },
     "jmac_sample.png": {
-      "bytes": 280074,
-      "sha256": "8cbed630c19c4b42b4ec71f52b7de75598d6436323bf006bb153a671c1717e94"
+      "bytes": 307337,
+      "sha256": "2c8d8aa6b98e9bbd3efd926ae8dafb758a275d3d08468ae745da9245c3fe637f"
     },
     "jmac_sample.svg": {
-      "bytes": 4828,
-      "sha256": "1e84edb29b14ae061c63038e50219096094c336565374c38f28376beccc5cd51"
+      "bytes": 5832,
+      "sha256": "688b609021cc6e60321472d329d40e1af42afa925edbe07b0aa7807a4a4933b3"
     }
   },
   "inference_calls": 0,
@@ -973,13 +973,13 @@
     "fixtures": "examples/ncaa_review/test_jmac_presentation.cjs",
     "fixtures_are_published_model_forecasts": false,
     "interactive_phone_card_export": "PNG_AND_SVG_FROM_THE_SAME_SAVED_CARD",
-    "invented_fixture_cases_and_served_script_cases_passed": 15,
+    "invented_fixture_cases_and_served_script_cases_passed": 16,
     "known_games_retained": 3913,
     "missing_executable_price_fee_or_quote_time": "UNAVAILABLE",
     "module": "jmac_presentation.js",
     "module_pin": {
-      "bytes": 18615,
-      "sha256": "fbae084eeaa25c1e3fff0d652bbfa9b4f6bc004078b58c1dca7ad220a8b77adb"
+      "bytes": 20207,
+      "sha256": "818ec1d23e1d7701ed4c1d37896a1bb2538a03c8e0a7e052b3158ed7e956bdac"
     },
     "narrow_phone_point_projection_layout": "STACKED_AT_480PX_OR_LESS",
     "negative_best_return_disclosed": true,
@@ -998,6 +998,13 @@
     "post_render_adapter": "examples/ncaa_review/apply_jmac_presentation.py",
     "publication_performed": false,
     "readable_pacific_clocks_and_root_aliases_checked": true,
+    "saved_contract_metadata_display": {
+      "forecast_horizon": "SAVED_LABEL_OR_NOMINAL_T_MINUS_MINUTES_OR_UNAVAILABLE",
+      "full_contract_model_ids_retained_in_svg_metadata": true,
+      "phone_card_strike_operator_and_spread_total_model_ids_visible": true,
+      "preferred_contract_feature_cutoff_and_issue_clock_visible": true,
+      "saved_data_bytes_unchanged": true
+    },
     "saved_data_bytes_unchanged": true,
     "saved_data_bytes_unchanged_scope": "PRESENTATION_ADAPTER_ONLY; PREPARATION_METADATA_UPDATE_RECORDED_SEPARATELY",
     "saved_data_pin": {
@@ -1039,8 +1046,8 @@
         1920
       ],
       "sample_image_pin": {
-        "bytes": 280074,
-        "sha256": "8cbed630c19c4b42b4ec71f52b7de75598d6436323bf006bb153a671c1717e94"
+        "bytes": 307337,
+        "sha256": "2c8d8aa6b98e9bbd3efd926ae8dafb758a275d3d08468ae745da9245c3fe637f"
       },
       "source_aware_status_label_reviewed": true,
       "status": "PASS",
