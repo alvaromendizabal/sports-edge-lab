@@ -1,0 +1,17 @@
+{
+  "schema": "public.nba.lossless_board_asset.v1",
+  "name": "board.json",
+  "gzip_name": "board.json.gz",
+  "original_pin": {
+    "bytes": 34843247,
+    "sha256": "51afa6daf6fdbf6479910af7d1a4708ee7f377491bcf0a2297facfa4cbc35d67"
+  },
+  "gzip_pin": {
+    "bytes": 907084,
+    "sha256": "a85164d40c16a54157a792c91d68ce22786ed1922f347cc418da89c9789a4508"
+  },
+  "lossy_projection": false,
+  "new_fits": 0,
+  "new_inference_calls": 0,
+  "new_provider_requests": 0
+}

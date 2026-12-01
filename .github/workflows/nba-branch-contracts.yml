@@ -34,7 +34,9 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Restore exact full JSON from pinned lossless repository assets
-        run: python tracks/nba/reports/restore_snapshot_assets.py
+        run: |
+          python tracks/nba/reports/restore_snapshot_assets.py
+          python tracks/nba/current/restore_board_asset.py
       - name: Test NBA scope, chronology, factorial cohorts and exact checkpoint reuse
         run: python -m unittest discover -s examples/nba_branch/tests -v
       - name: Execute invented contracts with zero real fits or provider requests
@@ -45,6 +47,11 @@ jobs:
         run: |
           python -m examples.nba_branch.build_spread_totals --check
           python -m unittest examples.nba_branch.test_spread_totals_public -v
+          python -m unittest examples.nba_branch.test_frozen_forecast_board examples.nba_branch.test_saved_market_overlay -v
+          python -m unittest examples.nba_branch.test_public_board_transport -v
+          python -m unittest examples.nba_branch.test_latest_calendar_overlay -v
+          python -m examples.nba_branch.build_frozen_forecast_graphics --check
+          python -m examples.nba_branch.package_frozen_phone_cards --check
       - name: Test NBA evidence admission and partial-owner boundaries
         run: python -m unittest discover -s tracks/nba/public_monitor/tests -v
       - name: Execute the invented NBA monitor walkthrough
@@ -141,7 +148,9 @@ jobs:
         env:
           PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nba-current-browser/node_modules/playwright
           NBA_MONITOR_SCREENSHOTS: ${{ runner.temp }}/nba-current-status-screenshots
-        run: node examples/nba_branch/spread_totals.browser.cjs
+        run: |
+          python tracks/nba/current/restore_board_asset.py
+          node examples/nba_branch/spread_totals.browser.cjs
       - name: Preserve current NBA desktop and mobile evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

@@ -6,7 +6,9 @@ change source/issue clocks. Public role aliases are the only model identifiers.
 from __future__ import annotations
 
 import argparse
+import base64
 from collections import Counter
+import gzip
 import hashlib
 import json
 import math
@@ -385,6 +387,9 @@ except ImportError:
     from current_week_schedule import validate_current_week_schedule
 
 def validate(data):
+    from .frozen_forecast_board import validate_frozen_forecast_board, validate_current_owner_execution
+    from .saved_market_overlay import validate_market_overlay
+    from .latest_calendar_overlay import validate_latest_calendar, latest_performance
     if data.get("schema") != "public.nba.spread_totals.v1":
         raise ValueError("sanitized NBA board schema required")
     if data.get("owner") != "NBA" or data.get("selection_uses_test_labels") is not False:
@@ -397,6 +402,12 @@ def validate(data):
     validate_failed_launch(data)
     validate_newer_checkpoint(data)
     validate_latest_operational_update(data)
+    validate_frozen_forecast_board(data)
+    validate_market_overlay(data)
+    validate_latest_calendar(data)
+    if data.get("latest_calendar_observation") and data.get("latest_observed_performance")!=latest_performance(data):
+        raise ValueError("later observed performance must score unchanged saved forecasts only")
+    validate_current_owner_execution(data)
     freshness = data.get("forecast_freshness")
     if freshness is not None:
         if (freshness.get("schema") != "public.nba.saved_forecast_freshness.v1"
@@ -496,9 +507,14 @@ def render(data):
     # The source template and generated page live at different depths. Keep
     # both real download links valid without changing the evidence contents.
     template = TEMPLATE.read_text().replace(
-        'href="../../tracks/nba/current/board.json"', 'href="board.json"'
+        'href="../../tracks/nba/current/board.json"', 'href="board.json.gz"'
     )
-    return template.replace("__BOARD_JSON__", compact)
+    frozen_script = Path(__file__).with_name("frozen_forecast_board.js").read_text()
+    full=template.replace("__BOARD_JSON__", compact).replace("__FROZEN_SCRIPT__", frozen_script)
+    packed=base64.b64encode(gzip.compress(full.encode(),compresslevel=9,mtime=0)).decode()
+    # The complete saved HTML remains embedded and works without a network.
+    # Lossless gzip avoids repeating long immutable contract terms in transport.
+    return '''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NBA Spread &amp; Totals · Sports Edge Lab</title><style>body{font:18px/1.6 system-ui;background:#101f31;color:white;margin:0;padding:40px}a{color:#9cd7c8}main{max-width:760px;margin:10vh auto}</style><main><h1>NBA Spread &amp; Totals</h1><p id="loading-state">Opening the saved NBA board…</p><p><a href="board.json.gz" download>Download the complete public JSON snapshot</a></p><noscript>Enable JavaScript to use the game filters. The complete data remains available in the download.</noscript></main><script>(async()=>{try{const encoded="'''+packed+'''";const bytes=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));const text=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();document.open();document.write(text);document.close();}catch(error){document.getElementById("loading-state").textContent="This browser could not open the compressed board. Use an up-to-date browser or download the complete snapshot.";console.error(error);}})();</script></html>\n'''
 
 
 def main(argv=None):
@@ -509,18 +525,23 @@ def main(argv=None):
     args = parser.parse_args(argv)
     data = json.loads(args.data.read_text())
     html = render(data)
-    public_json = json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
-    expected = {"index.html": html, "board.json": public_json}
+    # Preserve every value while avoiding duplicated indentation in the web
+    # download. The canonical research copy remains readable JSON.
+    public_json = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False) + "\n"
+    expected = {"index.html": html.encode(), "board.json.gz": gzip.compress(public_json.encode(),compresslevel=9,mtime=0)}
     if args.check:
         for name, content in expected.items():
-            if not (args.output / name).is_file() or (args.output / name).read_text() != content:
+            if not (args.output / name).is_file() or (args.output / name).read_bytes() != content:
                 raise SystemExit(f"public NBA board differs: {name}")
         print("NBA board matches sanitized evidence; issue, denominator and privacy checks passed.")
     else:
         args.output.mkdir(parents=True, exist_ok=True)
         for name, content in expected.items():
-            (args.output / name).write_text(content)
-        print(json.dumps({"games": len(data["games"]), "sha256": hashlib.sha256(html.encode()).hexdigest()}))
+            (args.output / name).write_bytes(content)
+        current=data.get("frozen_forecast_board")
+        print(json.dumps({"games":current["declared_games"] if current else len(data["games"]),
+            "retained_historical_games":len(data["games"]),
+            "sha256":hashlib.sha256(html.encode()).hexdigest()}))
 
 
 if __name__ == "__main__":
