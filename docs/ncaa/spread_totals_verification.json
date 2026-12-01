@@ -1,128 +1,62 @@
 {
-  "schema": "sel.ncaa.r57.public_projection_verification.v1",
-  "status": "SEMANTIC_PROJECTION_AND_VISUAL_BROWSER_CHECKS_VERIFIED",
-  "reviewed_at": "2026-11-30T22:03:01.501437+00:00",
-  "previous_site_version": 60,
-  "current_forecasts_verified": 0,
-  "all_3910_game_rows_unchanged": true,
-  "game_rows_sha256": "acf8b1b879793e5b59df1198507695174fce8b78e3ca45f4f8fea22289a26bda",
-  "week": {
-    "week_start_pacific": "2026-11-30",
-    "week_end_pacific": "2026-12-06",
-    "week_captured_rows": 706,
-    "week_captured_men_rows": 361,
-    "week_captured_women_rows": 345,
-    "week_official_completeness": false
-  },
-  "source_cutoff_unchanged": "2026-11-25T04:21:26.822412+00:00",
-  "source_requests": 0,
-  "model_fits": 0,
-  "new_forecasts": 0,
-  "candidate_predictions_added": 0,
-  "publication_performed_by_builder": false,
-  "privacy": {
-    "native_contract_rows_public": 0,
-    "native_quote_arrays_public": false,
-    "credentials_public": false
-  },
-  "browser_verification": {
-    "schema": "sel.ncaa.r57.browser_observation.v1",
-    "status": "VISUAL_RESPONSIVE_BROWSER_CHECKS_VERIFIED",
-    "current_interactive_browser_pass_claimed": true,
-    "observer": "root agent via live cloud browser preview",
-    "scope": "Root visually reviewed exact final HTML SHA aebc2d86c5883da98bfad784b3884ab4f6d1be46a40902ad13988cf003642b4c in390 and700 CSS-pixel viewports. Both rendered cleanly with Prepared for your launch,583 native engineering cases,the November24 8:21 p.m.Pacific source cutoff,and Preview / copy. Women returned345 in both frames and Both706. Evidence & gaps correctly showed a separate injury challenger and no current qualified forecasts. No visible overlap was observed. Earlier desktop layout review remains separately recorded.",
-    "viewports_css_pixels": [
-      390,
-      700
-    ],
-    "actual_iPhone_device_test": false,
-    "automated_overflow_measurement": false,
-    "filter_counts": {
-      "women": 345,
-      "both": 706
-    },
-    "observed_artifact_pins": {
-      "index.html": {
-        "bytes": 279790,
-        "sha256": "aebc2d86c5883da98bfad784b3884ab4f6d1be46a40902ad13988cf003642b4c"
-      },
-      "spread_totals.html": {
-        "bytes": 279790,
-        "sha256": "aebc2d86c5883da98bfad784b3884ab4f6d1be46a40902ad13988cf003642b4c"
-      },
-      "spread_totals_phone.png": {
-        "bytes": 734343,
-        "sha256": "d48a76951da96b367ee1118e5ff0a6e1faef4fb23acbb7e3950d9258fa4c6f4a"
-      },
-      "spread_totals_desktop.png": {
-        "bytes": 197234,
-        "sha256": "afe8174b49db76cacf49e3a6d9144eaced5f7a1799ef82d1bc3c7b45731eccfd"
-      }
-    },
-    "post_observation_minor_edits": "QA and publication sidecar metadata may be refreshed with the frozen preparation time; exact reviewed HTML and PNG bytes remain unchanged.",
-    "final_release_status_rerender_review_required": false,
-    "final_observation_recorded_at_utc": "2026-11-30T22:05:41.153471+00:00"
-  },
-  "graphics": {
-    "format": "SVG_AND_PNG",
-    "raster_graphics_from_prior_publication_preserved": true,
-    "current_raster_claimed": true,
-    "export": {
-      "schema": "sel.ncaa.r57.graphics_export.v1",
-      "status": "EXACT_SVG_RENDERED_TO_PNG",
-      "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
-      "generated_image_model_used": false,
-      "raster_photo_editing_used": false,
-      "prior_raster_preserved_at": "publication-history/v60-20261130/",
-      "current_pngs": {
-        "spread_totals_phone.png": {
-          "source_svg": "spread_totals_phone.svg",
-          "source_sha256": "6a08dee800ad13fca5cb327bf82e21eb5eff711beb5f8b4e0fcd8d3bd2070479",
-          "bytes": 734343,
-          "sha256": "d48a76951da96b367ee1118e5ff0a6e1faef4fb23acbb7e3950d9258fa4c6f4a",
-          "width": 1080,
-          "height": 1920
-        },
-        "spread_totals_desktop.png": {
-          "source_svg": "spread_totals_desktop.svg",
-          "source_sha256": "8258846a9efc423dee3efaec550aba1929716071a56e99fef1eceb0845720977",
-          "bytes": 197234,
-          "sha256": "afe8174b49db76cacf49e3a6d9144eaced5f7a1799ef82d1bc3c7b45731eccfd",
-          "width": 1600,
-          "height": 900
-        }
-      },
-      "visual_review_matches_current_bytes": true,
-      "visual_review_scope": "Exact final R57 static PNG exports visually inspected at1080\u00d71920 phone and1600\u00d7900 desktop: Prepared for your launch text,706 total/361 men/345 women,0 forecasts,Nov24 cutoff,R56 failed execution,spacing and legibility. No clipping or overlap was visible. This is not a physical device test or an interactive browser overflow audit."
-    },
-    "artifacts": {
-      "spread_totals_phone.svg": {
-        "bytes": 3929,
-        "sha256": "6a08dee800ad13fca5cb327bf82e21eb5eff711beb5f8b4e0fcd8d3bd2070479"
-      },
-      "spread_totals_desktop.svg": {
-        "bytes": 3768,
-        "sha256": "8258846a9efc423dee3efaec550aba1929716071a56e99fef1eceb0845720977"
-      },
-      "spread_totals_phone.png": {
-        "bytes": 734343,
-        "sha256": "d48a76951da96b367ee1118e5ff0a6e1faef4fb23acbb7e3950d9258fa4c6f4a"
-      },
-      "spread_totals_desktop.png": {
-        "bytes": 197234,
-        "sha256": "afe8174b49db76cacf49e3a6d9144eaced5f7a1799ef82d1bc3c7b45731eccfd"
-      }
-    }
-  },
-  "owner_return": {
-    "run_id": "20261130T193045Z_a67cbbfb",
-    "release": "B063R56",
-    "sha256": "54eda9f036be9b8fe415b1d8540b2061883c8880e62172e147727117620fcfa7",
-    "payloads_verified": 1263
-  },
+  "current_browser_qa": "PENDING",
   "engineering": {
-    "status": "PREPARED_FOR_OWNER_LAUNCH",
-    "source_sha256": "31efff3a099ad30fa72311f90eef991371f3b70648c12c198a93161e0e356927",
-    "cases_verified": 583
-  }
+    "actual_packaging_gate_receipt": {
+      "bytes": 8308,
+      "sha256": "329ca4e68ad4195105c5e45cc9533308c9f1cf500325f2fffe711564862d13e9"
+    },
+    "cases_verified": 773,
+    "exact_command_prepare": "OBSERVED_FAILED_OR_DEFERRED_NO_AUTHENTICATED_COMPLETION_RECEIPT",
+    "native_receipt": {
+      "bytes": 511009,
+      "sha256": "b6900aed57e47e20c883322e02ec7c86f2e2ad1550d5270205bba87417f0a81a"
+    },
+    "owner_command_available": false,
+    "source_sha256": "5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28"
+  },
+  "fresh_game_cards": {
+    "capture_label_pacific": "Nov 30 \u00b7 4:32 p.m. PT",
+    "current_week_games": 709,
+    "full_official_census_verified": false,
+    "known_games": 3913,
+    "model_forecasts": 0,
+    "source_capture_completed_at": "2026-12-01T00:32:22.094621Z",
+    "source_request_coverage": {
+      "captured_source_dates": 4,
+      "planned_source_dates": 74,
+      "status": "PARTIAL_SOURCE_CAPTURE",
+      "uncaptured_source_dates": 70
+    },
+    "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
+    "summary_pin": {
+      "bytes": 7882483,
+      "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
+    },
+    "url": "jmac.html"
+  },
+  "new_fits": 0,
+  "new_forecasts": 0,
+  "owner_return_replaced_with_failed_attempt": false,
+  "prepared_at": "2026-12-01T07:49:55Z",
+  "prior_publication_preserved": "publication-history/v61-20261130/",
+  "raw_private_source_included": false,
+  "retained_game_rows_sha256": "acf8b1b879793e5b59df1198507695174fce8b78e3ca45f4f8fea22289a26bda",
+  "retained_game_rows_unchanged": true,
+  "schema": "sel.ncaa.r58.public_projection_verification.v1",
+  "static_graphics_visual_review": {
+    "current_week_source_union": 709,
+    "desktop": {
+      "bytes": 199951,
+      "sha256": "b46b0925238c652656000a5c89e6a58b13677b3cfb34ae3be2e3102e36925e87"
+    },
+    "does_not_establish_interactive_browser_or_deployment": true,
+    "method": "INKSCAPE_PNG_RENDER_AND_VISUAL_INSPECTION",
+    "phone": {
+      "bytes": 738455,
+      "sha256": "a4aea01a619d176c39a113a8a3eb18c8a4d5888f90dba98817f9647831eef01a"
+    },
+    "readiness_label": "Launch check incomplete",
+    "status": "PASS"
+  },
+  "status": "SEMANTIC_PROJECTION_VERIFIED_BROWSER_PENDING"
 }

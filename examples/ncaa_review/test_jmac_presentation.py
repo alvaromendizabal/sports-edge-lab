@@ -1,0 +1,42 @@
+"""Run the nonempty public presentation fixtures in the existing NCAA CI job."""
+from pathlib import Path
+import json
+import shutil
+import subprocess
+import unittest
+
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+class JMacPresentation(unittest.TestCase):
+    def test_invented_probability_and_price_fixtures(self):
+        node = shutil.which('node')
+        self.assertIsNotNone(node, 'Node is required for the public card presentation fixtures')
+        result = subprocess.run([node, '--test', str(Path(__file__).with_suffix('.cjs'))],
+                                cwd=ROOT, capture_output=True, text=True, timeout=30)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_served_page_uses_adapter_and_preserves_saved_data(self):
+        folder = ROOT / 'docs/ncaa'
+        html = (folder / 'jmac.html').read_text()
+        saved = json.loads((folder / 'jmac_latest.json').read_text())
+        rendered, _ = json.JSONDecoder().raw_decode(html.split('const D=', 1)[1])
+        self.assertEqual(rendered, saved)
+        self.assertIn('<script src="jmac_presentation.js"></script>', html)
+        self.assertIn("script-src 'self' 'unsafe-inline'", html)
+        self.assertIn('P.positionHtml(p,title)', html)
+        self.assertIn('P.returnBoard(D,{league,query})', html)
+        self.assertIn('P.cardSvg(c,D)', html)
+        self.assertIn('P.evaluationLabel(c,D)', html)
+        self.assertIn('P.gameState(c,D)', html)
+        self.assertIn('data-export-format="png"', html)
+        self.assertIn('Download iPhone PNG', html)
+        self.assertIn("'data:image/svg+xml;charset=utf-8,'", html)
+        self.assertIn("canvas.toBlob", html)
+        self.assertIn('value="net_return"', html)
+        self.assertNotIn('function position(p,title){if(!p)', html)
+
+
+if __name__ == '__main__':
+    unittest.main()
