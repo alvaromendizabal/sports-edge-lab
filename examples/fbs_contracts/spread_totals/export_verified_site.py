@@ -27,13 +27,16 @@ def require(value, message):
 
 def export(commit, output):
     output = Path(output).resolve()
-    for name in ("build_v126_replay_board.py", "v126_replay_board.html.in", "render_v126_phone_cards.py", "export_verified_site.py"):
+    for name in ("build_v126_replay_board.py", "v126_replay_board.html.in", "owner_status_v127.py", "render_v126_phone_cards.py", "export_verified_site.py"):
         rel = "examples/fbs_contracts/spread_totals/" + name
         require(legacy.committed(commit, rel) == (ROOT / rel).read_bytes(), "current helper differs from exact commit")
     raw = legacy.committed(commit, BOARD + "verified-replay-v126.json")
     data = current.validate(json.loads(raw))
+    status_raw = legacy.committed(commit, BOARD + "owner-status-v127.json")
+    status = current.owner_status_v127.validate(json.loads(status_raw))
+    require(status["displayed_snapshot"]["data_sha256"] == hashlib.sha256(raw).hexdigest(), "owner status refers to another forecast snapshot")
     page = legacy.committed(commit, BOARD + "latest.html")
-    require(current.build(data).encode() == page, "current page differs from reviewed snapshot")
+    require(current.build(data, status).encode() == page, "current page differs from reviewed snapshot")
     for item in data["graphics"]:
         image = legacy.committed(commit, BOARD + item["file"])
         require(len(image) == item["bytes"] and hashlib.sha256(image).hexdigest() == item["sha256"], "current image bytes changed")
@@ -44,14 +47,22 @@ def export(commit, output):
     receipt_path = output / "published-snapshot.json"
     receipt = json.loads(receipt_path.read_text())
     receipt["prior_dashboard_snapshot"] = {key: receipt[key] for key in ("source_json_sha256","science_sha256","release","clocks","population")}
-    receipt.update(schema="fbs.spread-totals.verified-replay-static-export.v126",
+    receipt.update(schema="fbs.spread-totals.verified-replay-static-export.v127",
                    primary_dashboard_source=BOARD+"latest.html", canonical_dashboard_path="spread-totals/latest.html",
                    root_redirect_target="spread-totals/latest.html", source_json_sha256=hashlib.sha256(raw).hexdigest(),
                    science_sha256=hashlib.sha256(json.dumps({k:v for k,v in data.items() if k not in {"graphics","publication"}},sort_keys=True,separators=(",",":")).encode()).hexdigest(),
                    release=data["release"], clocks={k:data[k] for k in ("snapshot_utc","forecast_input_cutoff_utc","market_capture_utc")},
                    population=data["population"], scientific_status=data["science"]["status"],
-                   saved_owner_release="V125", preparation_release="V126", new_v126_owner_fits=0)
+                   saved_owner_release="V125", displayed_snapshot_preparation_release="V126",
+                   preparation_release="V127", displayed_snapshot_replay_new_fits=0)
     receipt["source_preparation"]={"availability_2026_games_restored":29,"used_by_displayed_models":False}
+    receipt["latest_owner_attempt_status"] = {"source_path": BOARD + "owner-status-v127.json",
+        "sha256": hashlib.sha256(status_raw).hexdigest(), "bytes": len(status_raw),
+        "known_base_fits_lower_bound": status["owner_attempt"]["known_base_fits_lower_bound"],
+        "known_calibrations_lower_bound": status["owner_attempt"]["known_calibrations_lower_bound"],
+        "counts_complete": False, "preparation_release": "V127",
+        "qualification_status": status["preparation"]["qualification_status"],
+        "published_forecasts_refreshed": False}
     receipt["current_forecast_qualification"]={
         "audit_as_of":data["snapshot_utc"],
         "status":"CURRENT_ELIGIBLE_REPLAY_WITH_EARLY_HORIZON_AND_STALE_PRICE_QUALIFICATIONS",
