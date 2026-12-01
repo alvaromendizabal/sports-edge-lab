@@ -2,7 +2,7 @@
 
 The [verified N222R3 aggregate review](research/n222r3/index.html) records the latest recovered model results and source gaps. Current-week selected forecasts remain incomplete: 28 missing spread/total rows across 14 games, zero qualified current Kalshi contracts, and clinical availability for 0/28 team games. Retained forecast identities conflict with the current manifest. No new current-week picks are published.
 
-The historical dashboard below remains a dated Week 12 record. The new HTML source is available here; production publication of the N222R3 page has not yet been verified.
+[Open the shareable N222R3 review](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r3/). Production publication succeeded December 1, 2026 at 19:36:04 UTC as version 92, site source commit `5fe460ebbe0b05b53559a758f0c7b57582efb07b`. Publication does not refresh data or fit models. The historical dashboard below remains a dated Week 12 record.
 
 ---
 
