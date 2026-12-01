@@ -15,8 +15,8 @@
       "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
     },
     "jmac_presentation.js": {
-      "bytes": 20207,
-      "sha256": "818ec1d23e1d7701ed4c1d37896a1bb2538a03c8e0a7e052b3158ed7e956bdac"
+      "bytes": 25724,
+      "sha256": "26b112018f16329f98197cc4219019cf269388565a01a5e29c0320debefddf5d"
     },
     "jmac_sample.png": {
       "bytes": 307312,
@@ -27,8 +27,8 @@
       "sha256": "6c5a501e2e43ccf6c36f5103e3cc8a01f6ebc6b2507fb1ef53e9691c915126a7"
     },
     "jmac_verification.json": {
-      "bytes": 1449182,
-      "sha256": "08dbf61ba00e3c5194a3cc19ddda74020417a6c312637184e4fd0c9b5fe0911f"
+      "bytes": 1449799,
+      "sha256": "ae3c77f28873de898086a14f60e0887d5aa20e4ba88f8476e64204db33b3e372"
     },
     "owner_status_latest.json": {
       "bytes": 5258,

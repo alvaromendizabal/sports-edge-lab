@@ -85,6 +85,52 @@ test('most likely YES and best quoted return NO remain separate', () => {
   assert.match(html, /Observed ask \$0\.2000 · fee \$0\.0100 per contract/);
   assert.match(html, /Quote observed 2026-11-30T19:00:00Z/);
 });
+function reviewedTerms() {
+  return {status: 'VERIFIED_EXACT_REVIEWED_JOIN', period: 'full_game', includes_overtime: true,
+    postponement_rule: 'Invented postponement <rule>', void_rule: 'Invented exceptional settlement',
+    settlement_scope_id: 'invented-scope', source: {provider: 'Kalshi', metadata_observed_at: '2026-11-30T18:59:00Z',
+      metadata_sha256: 'a'.repeat(64), contract_sha256: 'b'.repeat(64)},
+    reviewed_terms: {bytes: 100, sha256: 'c'.repeat(64)},
+    official_terms: {url: 'https://assets.kalshi.com/contract_terms/BASKETBALLSPREADS.pdf', bytes: 100,
+      sha256: 'd'.repeat(64), retrieved_at_utc: '2026-11-01T00:00:00Z'},
+    review: {parser_version: 'invented-parser', ledger_sha256: 'e'.repeat(64), record_sha256: 'f'.repeat(64)},
+    hints: {period_basis: 'Invented period proof', normal_resolution_only: true, fair_price_is_not_binary_no: true,
+      historical_asof_or_rights_qualification_inferred: false}, private_extra: 'PRIVATE-DO-NOT-EXPORT'};
+}
+test('verified exact rules are visible while original sides, prices and clocks remain unchanged', () => {
+  const p = position(); p.operator = 'gt'; p.coordinate = 'home_minus_away';
+  p.metadata_observed_at = '2026-11-30T18:59:00Z'; p.contract_terms = reviewedTerms();
+  const saved = JSON.stringify(p), html = P.positionHtml(p, 'Spread');
+  assert.match(html, /Strictly greater than 7 · home minus away/);
+  assert.match(html, /Full game · overtime included/);
+  assert.match(html, /Invented postponement &lt;rule&gt;/);
+  assert.match(html, /fair-price exception is not a resolved NO/);
+  assert.match(html, /href="https:\/\/assets\.kalshi\.com\/contract_terms\/BASKETBALLSPREADS.pdf"/);
+  assert.match(html, /Native metadata SHA-256/);
+  assert.match(html, /Quote observed 2026-11-30T19:00:00Z/);
+  assert.doesNotMatch(html, /PRIVATE-DO-NOT-EXPORT/);
+  const svg = P.cardSvg(card(p), payload(card(p)));
+  assert.match(svg, /Full game · overtime included · exact rules on board/);
+  assert.match(svg, /reviewed_terms_sha256/);
+  assert.doesNotMatch(svg, /PRIVATE-DO-NOT-EXPORT/);
+  assert.equal(JSON.stringify(p), saved);
+});
+test('missing or unverified terms stay unavailable and unsafe links are never rendered', () => {
+  const p = position(); p.operator = 'gt'; p.coordinate = 'home_minus_away'; p.metadata_observed_at = '2026-11-30T18:59:00Z';
+  assert.match(P.positionHtml(p, 'Spread'), /Settlement details unavailable/);
+  for (const change of [t => { t.official_terms.url = 'javascript:alert(1)'; },
+    t => { t.source.metadata_observed_at = '2026-11-30T18:58:00Z'; },
+    t => { t.includes_overtime = null; }, t => { t.reviewed_terms.sha256 = null; },
+    t => { t.settlement_scope_id = null; }]) {
+    p.contract_terms = reviewedTerms(); change(p.contract_terms);
+    const html = P.positionHtml(p, 'Spread');
+    assert.match(html, /Settlement details unavailable/);
+    assert.doesNotMatch(html, /<a href=|Full game · overtime included/);
+    assert.doesNotMatch(P.cardSvg(card(p), payload(card(p))), /official_terms_url/);
+  }
+  p.contract_terms = {status: 'UNAVAILABLE', reason: 'AMBIGUOUS_SAME_CLOCK_REVIEW_WITNESSES'};
+  assert.match(P.positionHtml(p, 'Spread'), /Ambiguous same clock review witnesses/i);
+});
 test('missing fee evidence never becomes zero fee or displayed net', () => {
   const p = position(); p.price_comparison.sides.NO.fee_per_unit = null;
   assert.equal(P.bestReturn(p), null);

@@ -1,4 +1,4 @@
-## December 1, 2026: verified source refresh and downloaded review
+## December 1, 2026: R58 main failed; source review remains available
 
 The current [JMac board](../../docs/ncaa/jmac.html) contains 3,990 observed games,
 3,274 completed games, and 712 matchups in November 30–December 6 Pacific.
@@ -15,9 +15,24 @@ board and adapter into a downloaded HTML with filters and PNG/SVG card controls;
 it does not retrieve new data or establish hosted deployment. The owner’s native
 post-render bridge remains available in `render_owner_jmac.py`.
 
-The exact R58 launch preparation passed with zero new owner executions or fits;
-final owner-delivery publication remains pending in this saved review. The earlier
-failed R57 execution and R56 partial scientific return retain their original status.
+R58 passed its earlier launch preparation, then the actual owner run failed
+before scientific work: 0 of 21 planned jobs completed and no new qualified
+forecast was produced. A legacy isolation check rejected the new availability
+module. The partial return was preserved and verified. A repair candidate has
+been built; actual recovery, engineering and exact-command qualification remain
+pending. The earlier preparation pass is not proof of main-run success. Earlier
+failed attempts and the partial scientific return retain their dated status.
+
+### Exact contract terms on future populated cards
+
+The separate [contract-terms publication step](CONTRACT_TERMS_PUBLICATION.md)
+joins an existing B171 public projection to its exact B153 native review ledger,
+then verifies the referenced terms JSON and official PDF bytes. It displays
+period, overtime, postponement, exceptional settlement and source evidence only
+after an unambiguous match. All saved probabilities, YES/NO choices, ranks and
+forecasts remain unchanged. Missing or ambiguous evidence remains visible.
+The current board has zero qualified contract positions; this code change does
+not create any or change the frozen research executable.
 
 ---
 
