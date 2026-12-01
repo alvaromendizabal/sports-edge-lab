@@ -1,12 +1,15 @@
 <!-- NCAA_SPREAD_TOTALS_CURRENT_START -->
-## Spread & Totals · current review, November 27, 2026
+## Spread & Totals · November 30, 2026 · R58 preparation
 
-[Current NCAA repository board](../../docs/ncaa/spread_totals.html) · [Existing hosted NCAA site](https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site) · [Verified R52 failure and current limits](../../docs/ncaa/STATUS_REVIEW_2026-11-27.md)
+[All-game JMac cards](../../docs/ncaa/jmac.html) · [Execution and research status](../../docs/ncaa/spread_totals.html) · [Current preparation evidence](../../docs/ncaa/spread_totals_latest.json) · [Hosted NCAA site](https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site)
 
-R52 failed during source refresh with a coordinator-lock timeout. Four prior stages were reused; no new stage completed and zero new verified fits are recorded. The board preserves 3,910 dated source rows across separate men's and women's research. The November 23–29 Pacific view contains 735 captured rows (363 men, 372 women); this is not a proven complete official week. The newest retained schedule observation is November 24 at 8:21 p.m. Pacific. Current model forecasts remain unavailable. Publication is separate from a source refresh, successful model run, or deployment verification.
+**R57 stopped before scientific fitting; R56 remains the latest verified partial return.** R57 encountered a predecessor-recovery failure followed by an emergency-packaging failure and recorded zero new committed scientific fits. R56 preserves 108 historical fit adoptions and 1,263 verified return payloads; those adoptions are separate from new fitting.
 
-**R53 engineering verified; owner launch pending.** All 393 distinct native engineering cases passed; canonical warm reuse executed no additional cases. The next research run remains for the user to launch; current forecasts remain unavailable. The prior public review is deployed as Site version 55; this follow-up source revision requires its own publication receipt.
+**R58 source is sealed; native qualification and the exact prepare-only launch check remain pending.** The owner launches the main research run after readiness is verified. R58 implements binary side grading, separate winner accuracy, causal opponent-quality challengers and direct availability challengers. Their predictive gains and inclusion in a champion remain unproved. Men's and women's evaluations and champion registries stay separate.
 
+**The JMac source union contains 3,913 known games across both leagues, including 709 in November 30–December 6 Pacific.** All 3,910 earlier public games and their observation history remain preserved. The latest diagnostic captured four of 74 planned date/league responses; 70 remain uncaptured and use the retained observations where available. Each card keeps its actual source clock. This partial ESPN group 50 inventory does not establish the complete official NCAA or postseason census.
+
+**There are zero qualified current model forecasts.** Missing winner, spread, total, contract and price inputs remain explicit. Current binary selections are YES or NO, with integer correct/settled grading under the actual contract terms. Source publication, website deployment, source capture and model execution have separate evidence. The dated reports below retain their original scope and grading.
 <!-- NCAA_SPREAD_TOTALS_CURRENT_END -->
 
 ## Women’s NCAA basketball: B060 actual / B061 prepared — November 11, 2026 UTC
