@@ -1,1 +1,1473 @@
-{"browser_visual_review_performed":false,"current_week_games":709,"decisions":[{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401906776","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401921822","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401921881","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401915770","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401917190","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918256","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401923487","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401909732","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401912217","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401918078","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401920282","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401920749","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401921194","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401923396","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401924766","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401906969","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913769","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913781","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913854","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913924","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401915599","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401916168","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401916199","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918701","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919093","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919412","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919470","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919705","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401920020","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401923121","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401911257","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401911340","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401919009","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401920240","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401920417","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401921144","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401922294","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401924846","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401924860","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401924878","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401925776","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401925823","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401906098","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401906990","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401912959","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913682","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913721","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913731","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913751","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913827","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913880","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913891","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401914497","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401915789","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401916192","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918042","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918257","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918258","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918802","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918835","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919090","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919091","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919092","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919327","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919901","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401921852","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401923116","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401926097","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401927025","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401927943","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401927961","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401929299","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401930163","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401906897","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401902284","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401928860","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401929382","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401911761","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401912973","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401912998","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918470","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918523","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918651","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918708","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919686","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401919697","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401920272","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401920503","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401923015","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401926082","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401927936","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401928000","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401911315","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401917561","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401920311","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401920800","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401920812","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401922050","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401925833","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401926785","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401929364","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401906085","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401907095","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401916088","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401917743","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918937","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401921853","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401909791","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401929037","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401917744","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918007","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401920470","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401917907","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401911498","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401913741","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401918860","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401921854","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401906855","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401925868","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaaw:espn:event:401906112","league":"ncaaw","prior_observed_at":"2026-11-25T04:21:19.982212+00:00"},{"current_observed_at":"2026-12-01T00:32:20.800946Z","decision":"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY","event_id":"ncaam:espn:event:401918059","league":"ncaam","prior_observed_at":"2026-11-25T04:21:19.681840+00:00"},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT","event_id":"ncaaw:espn:event:401930981","league":"ncaaw","prior_observed_at":null},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT","event_id":"ncaaw:espn:event:401930983","league":"ncaaw","prior_observed_at":null},{"current_observed_at":"2026-12-01T00:32:22.094621Z","decision":"ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT","event_id":"ncaaw:espn:event:401930982","league":"ncaaw","prior_observed_at":null}],"external_publications":0,"files":{"history/jmac_calendar_observations_71afa4ca666770e6c638.json":{"bytes":190736,"sha256":"fe6c95dc172592bf7a01d53b53d7717d56c4deb6d6d196bbaf7e2fc5822a38a5"},"history/jmac_retained_observations_5792897df200e7a29e75.json":{"bytes":4548930,"sha256":"71bd4f3f841c99a4559586339795f8311ad4531bf0d906fccf1786fb23d9e23a"},"history/jmac_source_gap_observations_42a0818f15b9f16074c6.json":{"bytes":14335,"sha256":"42a0818f15b9f16074c6d10c8ca07132d563b7fe347fe5478593ae2aa4c5dfa7"},"jmac.html":{"bytes":7901274,"sha256":"baa9c2bbdd30d515733daa2b3f0d1282f02ccab98378059f457ce2efbd61fd0e"},"jmac_latest.json":{"bytes":7882271,"sha256":"3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"},"jmac_sample.svg":{"bytes":2353,"sha256":"fcd0adf179a2564c3a511304602b4bd050ad380840eeb3fbf49dae8452907cc1"}},"inference_calls":0,"inputs":{"b171_builder":{"bytes":36926,"sha256":"791c6a3d1952b4eb5650e5cc8a4ec63e30b496f633d033c506f9b0324550e298"},"calendar_public_json":{"bytes":201576,"sha256":"40e9d0750de7cb1eaf9f5c926b146f61028288349abc5de7e0a3a32de61d2d4d"},"retained_public_html":{"bytes":279790,"sha256":"aebc2d86c5883da98bfad784b3884ab4f6d1be46a40902ad13988cf003642b4c"},"source_archive_sha256":"5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28","unqualified_source_gap_ledger":{"bytes":14335,"sha256":"42a0818f15b9f16074c6d10c8ca07132d563b7fe347fe5478593ae2aa4c5dfa7"}},"known_games":3913,"model_forecasts":0,"official_full_census_verified":false,"private_content_included":false,"provider_requests":0,"schema":"sel.ncaa.r58.public_jmac_adapter.v1.verification","scientific_fits":0,"source_projection":{"all_previous_public_games_retained":true,"canonical_public_url":"https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site/jmac.html","capture_completed_at":"2026-12-01T00:32:22.094621Z","current_availability_inferred":false,"decision_counts":{"ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT":3,"NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY":121},"deployment_performed_by_builder":false,"diagnostic_observed_games":121,"individual_source_clocks_preserved":true,"known_source_union_games":3913,"main_owner_research_launched_by_builder":false,"official_census_constructed_from_source_union":false,"provider_scope":"ESPN group50 observed rows; official NCAA and postseason completeness unproved","publication_receipts":"Recorded separately after actual publication","release_label":"R58 · native checks pending","release_note":"The current R58 source is sealed; native engineering checks and the exact prepare-only launch check are not yet verified. The main research run remains user-launched. This partial source capture preserves 4 of 74 date/league responses, 70 gaps, and zero qualified current forecasts.","retained_public_games":3910,"sample_card":{"event_id":"ncaaw:espn:event:401915770","event_time":"2026-12-06T17:00:00+00:00","league":"ncaaw","selection_rule":"UPCOMING_THIS_WEEK_NEWEST_ACTUAL_SOURCE_THEN_EARLIEST_GAME","source_observed_at":"2026-12-01T00:32:22.094621Z"},"schema":"sel.ncaa.r58.public_jmac_adapter.v1","source_only_diagnostic_is_new_scientific_evidence":false,"source_request_coverage":{"captured_requests":[{"league":"ncaam","observed_at":"2026-12-01T00:32:18.808883Z","query_date":"2026-12-07","request_id":"r58_calendar_ncaam_20261207"},{"league":"ncaaw","observed_at":"2026-12-01T00:32:19.877860Z","query_date":"2026-12-07","request_id":"r58_calendar_ncaaw_20261207"},{"league":"ncaam","observed_at":"2026-12-01T00:32:20.800946Z","query_date":"2026-12-06","request_id":"r58_calendar_ncaam_20261206"},{"league":"ncaaw","observed_at":"2026-12-01T00:32:22.094621Z","query_date":"2026-12-06","request_id":"r58_calendar_ncaaw_20261206"}],"captured_source_dates":4,"display_timezone":"America/Los_Angeles","missing_requests":[{"league":"ncaam","query_date":"2026-12-05","request_id":"r58_calendar_ncaam_20261205","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-12-05","request_id":"r58_calendar_ncaaw_20261205","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-12-04","request_id":"r58_calendar_ncaam_20261204","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-12-04","request_id":"r58_calendar_ncaaw_20261204","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-12-03","request_id":"r58_calendar_ncaam_20261203","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-12-03","request_id":"r58_calendar_ncaaw_20261203","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-12-02","request_id":"r58_calendar_ncaam_20261202","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-12-02","request_id":"r58_calendar_ncaaw_20261202","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-12-01","request_id":"r58_calendar_ncaam_20261201","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-12-01","request_id":"r58_calendar_ncaaw_20261201","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-30","request_id":"r58_calendar_ncaam_20261130","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-30","request_id":"r58_calendar_ncaaw_20261130","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-29","request_id":"r58_calendar_ncaam_20261129","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-29","request_id":"r58_calendar_ncaaw_20261129","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-28","request_id":"r58_calendar_ncaam_20261128","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-28","request_id":"r58_calendar_ncaaw_20261128","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-27","request_id":"r58_calendar_ncaam_20261127","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-27","request_id":"r58_calendar_ncaaw_20261127","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-26","request_id":"r58_calendar_ncaam_20261126","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-26","request_id":"r58_calendar_ncaaw_20261126","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-25","request_id":"r58_calendar_ncaam_20261125","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-25","request_id":"r58_calendar_ncaaw_20261125","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-24","request_id":"r58_calendar_ncaam_20261124","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-24","request_id":"r58_calendar_ncaaw_20261124","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-23","request_id":"r58_calendar_ncaam_20261123","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-23","request_id":"r58_calendar_ncaaw_20261123","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-22","request_id":"r58_calendar_ncaam_20261122","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-22","request_id":"r58_calendar_ncaaw_20261122","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-21","request_id":"r58_calendar_ncaam_20261121","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-21","request_id":"r58_calendar_ncaaw_20261121","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-20","request_id":"r58_calendar_ncaam_20261120","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-20","request_id":"r58_calendar_ncaaw_20261120","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-19","request_id":"r58_calendar_ncaam_20261119","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-19","request_id":"r58_calendar_ncaaw_20261119","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-18","request_id":"r58_calendar_ncaam_20261118","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-18","request_id":"r58_calendar_ncaaw_20261118","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-17","request_id":"r58_calendar_ncaam_20261117","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-17","request_id":"r58_calendar_ncaaw_20261117","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-16","request_id":"r58_calendar_ncaam_20261116","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-16","request_id":"r58_calendar_ncaaw_20261116","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-15","request_id":"r58_calendar_ncaam_20261115","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-15","request_id":"r58_calendar_ncaaw_20261115","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-14","request_id":"r58_calendar_ncaam_20261114","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-14","request_id":"r58_calendar_ncaaw_20261114","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-13","request_id":"r58_calendar_ncaam_20261113","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-13","request_id":"r58_calendar_ncaaw_20261113","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-12","request_id":"r58_calendar_ncaam_20261112","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-12","request_id":"r58_calendar_ncaaw_20261112","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-11","request_id":"r58_calendar_ncaam_20261111","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-11","request_id":"r58_calendar_ncaaw_20261111","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-10","request_id":"r58_calendar_ncaam_20261110","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-10","request_id":"r58_calendar_ncaaw_20261110","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-09","request_id":"r58_calendar_ncaam_20261109","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-09","request_id":"r58_calendar_ncaaw_20261109","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-08","request_id":"r58_calendar_ncaam_20261108","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-08","request_id":"r58_calendar_ncaaw_20261108","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-07","request_id":"r58_calendar_ncaam_20261107","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-07","request_id":"r58_calendar_ncaaw_20261107","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-06","request_id":"r58_calendar_ncaam_20261106","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-06","request_id":"r58_calendar_ncaaw_20261106","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-05","request_id":"r58_calendar_ncaam_20261105","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-05","request_id":"r58_calendar_ncaaw_20261105","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-04","request_id":"r58_calendar_ncaam_20261104","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-04","request_id":"r58_calendar_ncaaw_20261104","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-03","request_id":"r58_calendar_ncaam_20261103","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-03","request_id":"r58_calendar_ncaaw_20261103","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-02","request_id":"r58_calendar_ncaam_20261102","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-02","request_id":"r58_calendar_ncaaw_20261102","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaam","query_date":"2026-11-01","request_id":"r58_calendar_ncaam_20261101","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"},{"league":"ncaaw","query_date":"2026-11-01","request_id":"r58_calendar_ncaaw_20261101","status":"NOT_CAPTURED_RESOURCE_INTERRUPTION"}],"official_NCAA_census_complete":false,"planned_source_dates":74,"source_date_timezone":"America/New_York","status":"PARTIAL_SOURCE_CAPTURE","uncaptured_source_dates":70},"source_union_population_sha256":"931aff70896b8a9486d60661289b355ed199f4cf80f5155469fa661a421a2b61","unqualified_source_display_games":3},"status":"LOCAL_SEMANTIC_PROJECTION_VERIFIED_BROWSER_REVIEW_PENDING"}
+{
+  "browser_visual_review_performed": false,
+  "current_week_games": 709,
+  "decisions": [
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401906776",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401921822",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401921881",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401915770",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401917190",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918256",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401923487",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401909732",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401912217",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401918078",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401920282",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401920749",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401921194",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401923396",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401924766",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401906969",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913769",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913781",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913854",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913924",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401915599",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401916168",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401916199",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918701",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919093",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919412",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919470",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919705",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401920020",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401923121",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401911257",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401911340",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401919009",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401920240",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401920417",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401921144",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401922294",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401924846",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401924860",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401924878",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401925776",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401925823",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401906098",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401906990",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401912959",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913682",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913721",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913731",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913751",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913827",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913880",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913891",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401914497",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401915789",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401916192",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918042",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918257",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918258",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918802",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918835",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919090",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919091",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919092",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919327",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919901",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401921852",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401923116",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401926097",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401927025",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401927943",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401927961",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401929299",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401930163",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401906897",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401902284",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401928860",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401929382",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401911761",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401912973",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401912998",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918470",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918523",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918651",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918708",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919686",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401919697",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401920272",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401920503",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401923015",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401926082",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401927936",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401928000",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401911315",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401917561",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401920311",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401920800",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401920812",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401922050",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401925833",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401926785",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401929364",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401906085",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401907095",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401916088",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401917743",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918937",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401921853",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401909791",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401929037",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401917744",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918007",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401920470",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401917907",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401911498",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401913741",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401918860",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401921854",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401906855",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401925868",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaaw:espn:event:401906112",
+      "league": "ncaaw",
+      "prior_observed_at": "2026-11-25T04:21:19.982212+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:20.800946Z",
+      "decision": "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY",
+      "event_id": "ncaam:espn:event:401918059",
+      "league": "ncaam",
+      "prior_observed_at": "2026-11-25T04:21:19.681840+00:00"
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT",
+      "event_id": "ncaaw:espn:event:401930981",
+      "league": "ncaaw",
+      "prior_observed_at": null
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT",
+      "event_id": "ncaaw:espn:event:401930983",
+      "league": "ncaaw",
+      "prior_observed_at": null
+    },
+    {
+      "current_observed_at": "2026-12-01T00:32:22.094621Z",
+      "decision": "ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT",
+      "event_id": "ncaaw:espn:event:401930982",
+      "league": "ncaaw",
+      "prior_observed_at": null
+    }
+  ],
+  "external_publications": 0,
+  "files": {
+    "history/jmac_calendar_observations_71afa4ca666770e6c638.json": {
+      "bytes": 190736,
+      "sha256": "fe6c95dc172592bf7a01d53b53d7717d56c4deb6d6d196bbaf7e2fc5822a38a5"
+    },
+    "history/jmac_retained_observations_5792897df200e7a29e75.json": {
+      "bytes": 4548930,
+      "sha256": "71bd4f3f841c99a4559586339795f8311ad4531bf0d906fccf1786fb23d9e23a"
+    },
+    "history/jmac_source_gap_observations_42a0818f15b9f16074c6.json": {
+      "bytes": 14335,
+      "sha256": "42a0818f15b9f16074c6d10c8ca07132d563b7fe347fe5478593ae2aa4c5dfa7"
+    },
+    "jmac.html": {
+      "bytes": 7902635,
+      "sha256": "25f296c9853eec41978f7e5e33de4e87ab33601f57ab173bc414064e7375c95a"
+    },
+    "jmac_latest.json": {
+      "bytes": 7882271,
+      "sha256": "3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"
+    },
+    "jmac_presentation.js": {
+      "bytes": 15365,
+      "sha256": "4a3b122cfaf7189e45becfe1c278330ce3b5efe12846eb93a641cd6f81bd19e3"
+    },
+    "jmac_sample.png": {
+      "bytes": 271950,
+      "sha256": "a39244616b91a1f98952024c2d9ebe21c661f844eb0f9c395f783ab937fd4350"
+    },
+    "jmac_sample.svg": {
+      "bytes": 3988,
+      "sha256": "2d9a30809c3ad72255112850e91f70020c352e565ab3e015529cd51604211f32"
+    }
+  },
+  "inference_calls": 0,
+  "inputs": {
+    "b171_builder": {
+      "bytes": 36926,
+      "sha256": "791c6a3d1952b4eb5650e5cc8a4ec63e30b496f633d033c506f9b0324550e298"
+    },
+    "calendar_public_json": {
+      "bytes": 201576,
+      "sha256": "40e9d0750de7cb1eaf9f5c926b146f61028288349abc5de7e0a3a32de61d2d4d"
+    },
+    "retained_public_html": {
+      "bytes": 279790,
+      "sha256": "aebc2d86c5883da98bfad784b3884ab4f6d1be46a40902ad13988cf003642b4c"
+    },
+    "source_archive_sha256": "5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28",
+    "unqualified_source_gap_ledger": {
+      "bytes": 14335,
+      "sha256": "42a0818f15b9f16074c6d10c8ca07132d563b7fe347fe5478593ae2aa4c5dfa7"
+    }
+  },
+  "known_games": 3913,
+  "model_forecasts": 0,
+  "official_full_census_verified": false,
+  "presentation_adapter": {
+    "browser_review_status": "PENDING",
+    "browser_visual_review_performed": false,
+    "current_week_games_retained": 709,
+    "embedded_saved_data_bytes_unchanged": true,
+    "fixtures": "examples/ncaa_review/test_jmac_presentation.cjs",
+    "fixtures_are_published_model_forecasts": false,
+    "interactive_phone_card_export": "SVG_FROM_SAVED_CARD",
+    "invented_fixture_cases_and_served_script_cases_passed": 12,
+    "known_games_retained": 3913,
+    "missing_executable_price_fee_or_quote_time": "UNAVAILABLE",
+    "module": "jmac_presentation.js",
+    "module_pin": {
+      "bytes": 15365,
+      "sha256": "4a3b122cfaf7189e45becfe1c278330ce3b5efe12846eb93a641cd6f81bd19e3"
+    },
+    "negative_best_return_disclosed": true,
+    "new_scientific_fits": 0,
+    "no_new_probabilities_prices_fees_or_rankings_created": true,
+    "post_render_adapter": "examples/ncaa_review/apply_jmac_presentation.py",
+    "publication_performed": false,
+    "saved_data_bytes_unchanged": true,
+    "saved_data_pin": {
+      "bytes": 7882271,
+      "sha256": "3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"
+    },
+    "saved_net_return_ranks_kept_separate_by_league": true,
+    "schema": "sel.ncaa.public_jmac_presentation.v1",
+    "scope": "PUBLIC_PRESENTATION_ONLY_SAVED_SCIENCE_AND_SOURCE_ROWS_UNCHANGED",
+    "separate_most_likely_and_best_quoted_return": true,
+    "served_script_executed_in_node_vm": true,
+    "source_retrievals": 0,
+    "static_phone_image_visual_review": {
+      "does_not_establish_browser_layout_or_interaction": true,
+      "invented_fixture_published": false,
+      "invented_populated_fixture_reviewed": true,
+      "method": "INKSCAPE_PNG_RENDER_AND_VISUAL_INSPECTION",
+      "public_sample_event_id": "ncaaw:espn:event:401915770",
+      "public_sample_is_unpriced_and_unforecast": true,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "status": "PASS"
+    },
+    "status": "SEMANTIC_FIXTURES_AND_SERVED_SCRIPT_PASS_STATIC_CARD_REVIEWED_BROWSER_PENDING"
+  },
+  "private_content_included": false,
+  "provider_requests": 0,
+  "schema": "sel.ncaa.r58.public_jmac_adapter.v1.verification",
+  "scientific_fits": 0,
+  "source_projection": {
+    "all_previous_public_games_retained": true,
+    "canonical_public_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site/jmac.html",
+    "capture_completed_at": "2026-12-01T00:32:22.094621Z",
+    "current_availability_inferred": false,
+    "decision_counts": {
+      "ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT": 3,
+      "NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY": 121
+    },
+    "deployment_performed_by_builder": false,
+    "diagnostic_observed_games": 121,
+    "individual_source_clocks_preserved": true,
+    "known_source_union_games": 3913,
+    "main_owner_research_launched_by_builder": false,
+    "official_census_constructed_from_source_union": false,
+    "provider_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
+    "publication_receipts": "Recorded separately after actual publication",
+    "release_label": "R58 \u00b7 native checks pending",
+    "release_note": "The current R58 source is sealed; native engineering checks and the exact prepare-only launch check are not yet verified. The main research run remains user-launched. This partial source capture preserves 4 of 74 date/league responses, 70 gaps, and zero qualified current forecasts.",
+    "retained_public_games": 3910,
+    "sample_card": {
+      "event_id": "ncaaw:espn:event:401915770",
+      "event_time": "2026-12-06T17:00:00+00:00",
+      "league": "ncaaw",
+      "selection_rule": "UPCOMING_THIS_WEEK_NEWEST_ACTUAL_SOURCE_THEN_EARLIEST_GAME",
+      "source_observed_at": "2026-12-01T00:32:22.094621Z"
+    },
+    "schema": "sel.ncaa.r58.public_jmac_adapter.v1",
+    "source_only_diagnostic_is_new_scientific_evidence": false,
+    "source_request_coverage": {
+      "captured_requests": [
+        {
+          "league": "ncaam",
+          "observed_at": "2026-12-01T00:32:18.808883Z",
+          "query_date": "2026-12-07",
+          "request_id": "r58_calendar_ncaam_20261207"
+        },
+        {
+          "league": "ncaaw",
+          "observed_at": "2026-12-01T00:32:19.877860Z",
+          "query_date": "2026-12-07",
+          "request_id": "r58_calendar_ncaaw_20261207"
+        },
+        {
+          "league": "ncaam",
+          "observed_at": "2026-12-01T00:32:20.800946Z",
+          "query_date": "2026-12-06",
+          "request_id": "r58_calendar_ncaam_20261206"
+        },
+        {
+          "league": "ncaaw",
+          "observed_at": "2026-12-01T00:32:22.094621Z",
+          "query_date": "2026-12-06",
+          "request_id": "r58_calendar_ncaaw_20261206"
+        }
+      ],
+      "captured_source_dates": 4,
+      "display_timezone": "America/Los_Angeles",
+      "missing_requests": [
+        {
+          "league": "ncaam",
+          "query_date": "2026-12-05",
+          "request_id": "r58_calendar_ncaam_20261205",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-12-05",
+          "request_id": "r58_calendar_ncaaw_20261205",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-12-04",
+          "request_id": "r58_calendar_ncaam_20261204",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-12-04",
+          "request_id": "r58_calendar_ncaaw_20261204",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-12-03",
+          "request_id": "r58_calendar_ncaam_20261203",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-12-03",
+          "request_id": "r58_calendar_ncaaw_20261203",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-12-02",
+          "request_id": "r58_calendar_ncaam_20261202",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-12-02",
+          "request_id": "r58_calendar_ncaaw_20261202",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-12-01",
+          "request_id": "r58_calendar_ncaam_20261201",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-12-01",
+          "request_id": "r58_calendar_ncaaw_20261201",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-30",
+          "request_id": "r58_calendar_ncaam_20261130",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-30",
+          "request_id": "r58_calendar_ncaaw_20261130",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-29",
+          "request_id": "r58_calendar_ncaam_20261129",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-29",
+          "request_id": "r58_calendar_ncaaw_20261129",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-28",
+          "request_id": "r58_calendar_ncaam_20261128",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-28",
+          "request_id": "r58_calendar_ncaaw_20261128",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-27",
+          "request_id": "r58_calendar_ncaam_20261127",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-27",
+          "request_id": "r58_calendar_ncaaw_20261127",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-26",
+          "request_id": "r58_calendar_ncaam_20261126",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-26",
+          "request_id": "r58_calendar_ncaaw_20261126",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-25",
+          "request_id": "r58_calendar_ncaam_20261125",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-25",
+          "request_id": "r58_calendar_ncaaw_20261125",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-24",
+          "request_id": "r58_calendar_ncaam_20261124",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-24",
+          "request_id": "r58_calendar_ncaaw_20261124",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-23",
+          "request_id": "r58_calendar_ncaam_20261123",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-23",
+          "request_id": "r58_calendar_ncaaw_20261123",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-22",
+          "request_id": "r58_calendar_ncaam_20261122",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-22",
+          "request_id": "r58_calendar_ncaaw_20261122",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-21",
+          "request_id": "r58_calendar_ncaam_20261121",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-21",
+          "request_id": "r58_calendar_ncaaw_20261121",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-20",
+          "request_id": "r58_calendar_ncaam_20261120",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-20",
+          "request_id": "r58_calendar_ncaaw_20261120",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-19",
+          "request_id": "r58_calendar_ncaam_20261119",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-19",
+          "request_id": "r58_calendar_ncaaw_20261119",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-18",
+          "request_id": "r58_calendar_ncaam_20261118",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-18",
+          "request_id": "r58_calendar_ncaaw_20261118",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-17",
+          "request_id": "r58_calendar_ncaam_20261117",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-17",
+          "request_id": "r58_calendar_ncaaw_20261117",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-16",
+          "request_id": "r58_calendar_ncaam_20261116",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-16",
+          "request_id": "r58_calendar_ncaaw_20261116",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-15",
+          "request_id": "r58_calendar_ncaam_20261115",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-15",
+          "request_id": "r58_calendar_ncaaw_20261115",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-14",
+          "request_id": "r58_calendar_ncaam_20261114",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-14",
+          "request_id": "r58_calendar_ncaaw_20261114",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-13",
+          "request_id": "r58_calendar_ncaam_20261113",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-13",
+          "request_id": "r58_calendar_ncaaw_20261113",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-12",
+          "request_id": "r58_calendar_ncaam_20261112",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-12",
+          "request_id": "r58_calendar_ncaaw_20261112",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-11",
+          "request_id": "r58_calendar_ncaam_20261111",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-11",
+          "request_id": "r58_calendar_ncaaw_20261111",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-10",
+          "request_id": "r58_calendar_ncaam_20261110",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-10",
+          "request_id": "r58_calendar_ncaaw_20261110",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-09",
+          "request_id": "r58_calendar_ncaam_20261109",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-09",
+          "request_id": "r58_calendar_ncaaw_20261109",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-08",
+          "request_id": "r58_calendar_ncaam_20261108",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-08",
+          "request_id": "r58_calendar_ncaaw_20261108",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-07",
+          "request_id": "r58_calendar_ncaam_20261107",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-07",
+          "request_id": "r58_calendar_ncaaw_20261107",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-06",
+          "request_id": "r58_calendar_ncaam_20261106",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-06",
+          "request_id": "r58_calendar_ncaaw_20261106",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-05",
+          "request_id": "r58_calendar_ncaam_20261105",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-05",
+          "request_id": "r58_calendar_ncaaw_20261105",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-04",
+          "request_id": "r58_calendar_ncaam_20261104",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-04",
+          "request_id": "r58_calendar_ncaaw_20261104",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-03",
+          "request_id": "r58_calendar_ncaam_20261103",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-03",
+          "request_id": "r58_calendar_ncaaw_20261103",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-02",
+          "request_id": "r58_calendar_ncaam_20261102",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-02",
+          "request_id": "r58_calendar_ncaaw_20261102",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaam",
+          "query_date": "2026-11-01",
+          "request_id": "r58_calendar_ncaam_20261101",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        },
+        {
+          "league": "ncaaw",
+          "query_date": "2026-11-01",
+          "request_id": "r58_calendar_ncaaw_20261101",
+          "status": "NOT_CAPTURED_RESOURCE_INTERRUPTION"
+        }
+      ],
+      "official_NCAA_census_complete": false,
+      "planned_source_dates": 74,
+      "source_date_timezone": "America/New_York",
+      "status": "PARTIAL_SOURCE_CAPTURE",
+      "uncaptured_source_dates": 70
+    },
+    "source_union_population_sha256": "931aff70896b8a9486d60661289b355ed199f4cf80f5155469fa661a421a2b61",
+    "unqualified_source_display_games": 3
+  },
+  "status": "LOCAL_SEMANTIC_PROJECTION_VERIFIED_BROWSER_REVIEW_PENDING"
+}

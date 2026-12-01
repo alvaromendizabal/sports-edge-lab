@@ -1,58 +1,64 @@
 {
-  "schema": "sel.ncaa.r58.publication_status.v1",
-  "status": "PREPARED_ARTIFACT_WITH_RUNTIME_SERVING_CONTEXT_AND_EXTERNAL_RECEIPTS",
-  "audience": "PUBLIC_UNCHANGED",
-  "product": "Spread & Totals",
   "artifact_prepared_at": "2026-12-01T04:30:15.740198+00:00",
-  "current_publication": {
-    "artifact_preparation_status": "PREPARED_STATIC_PUBLIC_ARTIFACT",
-    "artifact_prepared_at": "2026-12-01T04:30:15.740198+00:00",
-    "canonical_current_routes": [
-      "/",
-      "/index.html",
-      "/spread_totals.html"
-    ],
-    "canonical_public_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
-    "current_release_publication_receipt_note": "Actual source commit, deployment ID/version, readback and publication time are recorded after publication in separate release evidence. The prepared artifact does not assert a not-published state or embed its future commit/deployment identity.",
-    "current_release_publication_receipt_scope": "EXTERNAL_TO_PREPARED_ARTIFACT",
-    "historical_ncaa_source_checked": "66a6bdcd7c621218c5d02efa08606c7bcccba060",
-    "historical_source_receipts": [
-      {
-        "check_evidence_scope": "PR 475 historical exact-head receipt; not rerun by this review",
-        "merge_commit_sha": "e751ce9a81413f9cc26cb49d4459f66a7d92367a",
-        "pull_request": "https://github.com/alvaromendizabal/sports-edge-lab/pull/475",
-        "reviewed_head_sha": "77a40f7bef7eb74cec9e4331428bdf86de97c057",
-        "successful_checks": 23
-      }
-    ],
-    "historical_verified_deployments": [
-      {
-        "completed_at": "2026-11-30T03:46:18.676535+00:00",
-        "deployment_id": "appgdep_6b0cf18204d08191a70359e4db824385",
-        "historical_only": true,
-        "scope": "Verified earlier R56-preparation publication. This is a historical receipt, not the deployment identity or current publication state of the R57 artifact.",
-        "source_commit_sha": "d6e55ed48e36ac20325228bea7b4f0d2c4ad0650",
-        "status": "succeeded",
-        "url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
-        "version_number": 60
-      },
-      {
-        "version_number": 61,
-        "status": "succeeded",
-        "deployment_id": "appgdep_6b0df43408e88191a30d5a7b81255fa8",
-        "source_commit_sha": "1e9c4ea9cc958dbacaa19dc65ce6eb5375b7448b",
-        "historical_only": true,
-        "scope": "Earlier R57 preparation publication, before the later R57 owner failure."
-      }
-    ],
-    "remote_main_checked": "d7cd304d028b5bdcdda9af051ba5846f972ffe5b",
-    "remote_state_checked_at_utc": "2026-11-30T21:29:51.797207+00:00",
-    "schema": "sel.ncaa.r58.prepared_artifact_publication.v1",
-    "scientific_completion_claimed": false,
-    "serving_context_policy": "Observe HTTPS canonical origin and current route in the browser. Other origins or routes are preview/repository copies; this does not assert that the canonical release is unpublished.",
-    "source_history_url": "https://github.com/alvaromendizabal/sports-edge-lab/commits/main/docs/ncaa/spread_totals.html"
+  "audience": "PUBLIC_UNCHANGED",
+  "current_assets": {
+    "index.html": {
+      "bytes": 282244,
+      "sha256": "389fbc153e08b433537fb883fac6ce0eaa7b8286cca219fdbc410ec2ef7704c1"
+    },
+    "jmac.html": {
+      "bytes": 7902635,
+      "sha256": "25f296c9853eec41978f7e5e33de4e87ab33601f57ab173bc414064e7375c95a"
+    },
+    "jmac_latest.json": {
+      "bytes": 7882271,
+      "sha256": "3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"
+    },
+    "jmac_presentation.js": {
+      "bytes": 15365,
+      "sha256": "4a3b122cfaf7189e45becfe1c278330ce3b5efe12846eb93a641cd6f81bd19e3"
+    },
+    "jmac_sample.png": {
+      "bytes": 271950,
+      "sha256": "a39244616b91a1f98952024c2d9ebe21c661f844eb0f9c395f783ab937fd4350"
+    },
+    "jmac_sample.svg": {
+      "bytes": 3988,
+      "sha256": "2d9a30809c3ad72255112850e91f70020c352e565ab3e015529cd51604211f32"
+    },
+    "jmac_verification.json": {
+      "bytes": 58617,
+      "sha256": "b1cff367ac6f7d946ea05815f8438217539d05b8e6eb3dd606fc05bb7e0b7ebe"
+    },
+    "spread_totals.html": {
+      "bytes": 282244,
+      "sha256": "389fbc153e08b433537fb883fac6ce0eaa7b8286cca219fdbc410ec2ef7704c1"
+    },
+    "spread_totals_desktop.png": {
+      "bytes": 199797,
+      "sha256": "7f14f3ba3fcb2a4a4a8477617c7bf674ef8a302623e7144686c22930df26b27a"
+    },
+    "spread_totals_desktop.svg": {
+      "bytes": 3780,
+      "sha256": "c9ff55e03c0c7e2aff3680dbef869759be89e73a588e31a433a16b7a10913a8d"
+    },
+    "spread_totals_latest.json": {
+      "bytes": 61527,
+      "sha256": "69ea800a8dadf193d7dec5e0cc580e4cec35141bac07f032c85d55df2d0b11c8"
+    },
+    "spread_totals_phone.png": {
+      "bytes": 739288,
+      "sha256": "f699e4cb3de04656d4f43fdadb77c5ceb1bc2cad6f43293fb6887ca8ed2505c6"
+    },
+    "spread_totals_phone.svg": {
+      "bytes": 3955,
+      "sha256": "0a3c78ed0ca41fa6480b9697abdefb908abee075a38e797ab4ea2c37e6dedfa6"
+    },
+    "spread_totals_verification.json": {
+      "bytes": 1421,
+      "sha256": "4e0a7262d265f656fb663a769c086a24ed659bfa6a0f114b0360a34c1a803905"
+    }
   },
-  "release": "V13 NCAA Spread & Totals \u00b7 R57 failed execution / R58 in qualification",
   "current_model_forecasts": 0,
   "current_owner_return": {
     "archive_members_crc_verified": 1263,
@@ -124,96 +130,104 @@
     "verification_scope": "VERIFIED_ARCHIVE_SHA256_ALL_1263_PAYLOAD_HASHES_AND_ZIP_CRCS",
     "workflow_stage_counts_are_not_fit_counts": true
   },
-  "latest_observed_attempt": {
-    "release": "B063R57",
-    "run_id": "20261130T225542Z_28f74380",
-    "source_sha256": "31efff3a099ad30fa72311f90eef991371f3b70648c12c198a93161e0e356927",
-    "started_at": "2026-11-30T22:55:47.400824+00:00",
-    "observed_at": "2026-11-30T23:00:03.640650+00:00",
-    "status": "RETURN_PACKAGING_FAILED_RESUMABLE",
-    "owner_exit_code": 2,
-    "new_committed_scientific_fits": 0,
-    "scientific_work_launched": false,
-    "verified_return_authority": false,
-    "public_summary": "R57 stopped before scientific fitting. Predecessor recovery rejected a missing manifest route; emergency packaging then rejected the verified delivery schema.",
-    "last_verified_return_preserved": "B063R56",
-    "evidence_sha256": "18d4f0f05342a0daf2ee3119675201d0e167b3311e1cba5a020dda70a34358e1"
+  "current_publication": {
+    "artifact_preparation_status": "PREPARED_STATIC_PUBLIC_ARTIFACT",
+    "artifact_prepared_at": "2026-12-01T04:30:15.740198+00:00",
+    "canonical_current_routes": [
+      "/",
+      "/index.html",
+      "/spread_totals.html"
+    ],
+    "canonical_public_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
+    "current_release_publication_receipt_note": "Actual source commit, deployment ID/version, readback and publication time are recorded after publication in separate release evidence. The prepared artifact does not assert a not-published state or embed its future commit/deployment identity.",
+    "current_release_publication_receipt_scope": "EXTERNAL_TO_PREPARED_ARTIFACT",
+    "historical_ncaa_source_checked": "66a6bdcd7c621218c5d02efa08606c7bcccba060",
+    "historical_source_receipts": [
+      {
+        "check_evidence_scope": "PR 475 historical exact-head receipt; not rerun by this review",
+        "merge_commit_sha": "e751ce9a81413f9cc26cb49d4459f66a7d92367a",
+        "pull_request": "https://github.com/alvaromendizabal/sports-edge-lab/pull/475",
+        "reviewed_head_sha": "77a40f7bef7eb74cec9e4331428bdf86de97c057",
+        "successful_checks": 23
+      }
+    ],
+    "historical_verified_deployments": [
+      {
+        "completed_at": "2026-11-30T03:46:18.676535+00:00",
+        "deployment_id": "appgdep_6b0cf18204d08191a70359e4db824385",
+        "historical_only": true,
+        "scope": "Verified earlier R56-preparation publication. This is a historical receipt, not the deployment identity or current publication state of the R57 artifact.",
+        "source_commit_sha": "d6e55ed48e36ac20325228bea7b4f0d2c4ad0650",
+        "status": "succeeded",
+        "url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
+        "version_number": 60
+      },
+      {
+        "deployment_id": "appgdep_6b0df43408e88191a30d5a7b81255fa8",
+        "historical_only": true,
+        "scope": "Earlier R57 preparation publication, before the later R57 owner failure.",
+        "source_commit_sha": "1e9c4ea9cc958dbacaa19dc65ce6eb5375b7448b",
+        "status": "succeeded",
+        "version_number": 61
+      }
+    ],
+    "remote_main_checked": "d7cd304d028b5bdcdda9af051ba5846f972ffe5b",
+    "remote_state_checked_at_utc": "2026-11-30T21:29:51.797207+00:00",
+    "schema": "sel.ncaa.r58.prepared_artifact_publication.v1",
+    "scientific_completion_claimed": false,
+    "serving_context_policy": "Observe HTTPS canonical origin and current route in the browser. Other origins or routes are preview/repository copies; this does not assert that the canonical release is unpublished.",
+    "source_history_url": "https://github.com/alvaromendizabal/sports-edge-lab/commits/main/docs/ncaa/spread_totals.html"
   },
-  "main_owner_research_launched": false,
-  "fresh_source_capture_claimed": true,
   "fresh_game_cards": {
-    "url": "jmac.html",
-    "known_games": 3913,
-    "current_week_games": 709,
-    "source_capture_completed_at": "2026-12-01T00:32:22.094621Z",
     "capture_label_pacific": "Nov 30 \u00b7 4:32 p.m. PT",
-    "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
+    "current_week_games": 709,
     "full_official_census_verified": false,
+    "known_games": 3913,
     "model_forecasts": 0,
+    "source_capture_completed_at": "2026-12-01T00:32:22.094621Z",
+    "source_request_coverage": {
+      "captured_source_dates": 4,
+      "planned_source_dates": 74,
+      "status": "PARTIAL_SOURCE_CAPTURE",
+      "uncaptured_source_dates": 70
+    },
+    "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
     "summary_pin": {
       "bytes": 7882271,
       "sha256": "3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"
     },
-    "source_request_coverage": {
-      "status": "PARTIAL_SOURCE_CAPTURE",
-      "planned_source_dates": 74,
-      "captured_source_dates": 4,
-      "uncaptured_source_dates": 70
-    }
+    "url": "jmac.html"
   },
+  "fresh_source_capture_claimed": true,
   "history_preserved_at": "publication-history/v61-20261130/",
-  "current_assets": {
-    "index.html": {
-      "bytes": 282244,
-      "sha256": "389fbc153e08b433537fb883fac6ce0eaa7b8286cca219fdbc410ec2ef7704c1"
-    },
-    "spread_totals.html": {
-      "bytes": 282244,
-      "sha256": "389fbc153e08b433537fb883fac6ce0eaa7b8286cca219fdbc410ec2ef7704c1"
-    },
-    "spread_totals_latest.json": {
-      "bytes": 61527,
-      "sha256": "69ea800a8dadf193d7dec5e0cc580e4cec35141bac07f032c85d55df2d0b11c8"
-    },
-    "spread_totals_verification.json": {
-      "bytes": 1421,
-      "sha256": "4e0a7262d265f656fb663a769c086a24ed659bfa6a0f114b0360a34c1a803905"
-    },
-    "spread_totals_phone.svg": {
-      "bytes": 3955,
-      "sha256": "0a3c78ed0ca41fa6480b9697abdefb908abee075a38e797ab4ea2c37e6dedfa6"
-    },
-    "spread_totals_desktop.svg": {
-      "bytes": 3780,
-      "sha256": "c9ff55e03c0c7e2aff3680dbef869759be89e73a588e31a433a16b7a10913a8d"
-    },
-    "spread_totals_phone.png": {
-      "bytes": 739288,
-      "sha256": "f699e4cb3de04656d4f43fdadb77c5ceb1bc2cad6f43293fb6887ca8ed2505c6"
-    },
-    "spread_totals_desktop.png": {
-      "bytes": 199797,
-      "sha256": "7f14f3ba3fcb2a4a4a8477617c7bf674ef8a302623e7144686c22930df26b27a"
-    },
-    "jmac.html": {
-      "bytes": 7901274,
-      "sha256": "baa9c2bbdd30d515733daa2b3f0d1282f02ccab98378059f457ce2efbd61fd0e"
-    },
-    "jmac_latest.json": {
-      "bytes": 7882271,
-      "sha256": "3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"
-    },
-    "jmac_verification.json": {
-      "bytes": 44565,
-      "sha256": "56360b025036df23802ffd704702c5e2a6b91e34335f679fff901432ef7b6167"
-    },
-    "jmac_sample.svg": {
-      "bytes": 2353,
-      "sha256": "fcd0adf179a2564c3a511304602b4bd050ad380840eeb3fbf49dae8452907cc1"
-    },
-    "jmac_sample.png": {
-      "bytes": 174815,
-      "sha256": "8c765c79c1402a0a016d277f2d7cfbd47e294be1a9b6ac910511ac4e5ed42193"
-    }
-  }
+  "latest_observed_attempt": {
+    "evidence_sha256": "18d4f0f05342a0daf2ee3119675201d0e167b3311e1cba5a020dda70a34358e1",
+    "last_verified_return_preserved": "B063R56",
+    "new_committed_scientific_fits": 0,
+    "observed_at": "2026-11-30T23:00:03.640650+00:00",
+    "owner_exit_code": 2,
+    "public_summary": "R57 stopped before scientific fitting. Predecessor recovery rejected a missing manifest route; emergency packaging then rejected the verified delivery schema.",
+    "release": "B063R57",
+    "run_id": "20261130T225542Z_28f74380",
+    "scientific_work_launched": false,
+    "source_sha256": "31efff3a099ad30fa72311f90eef991371f3b70648c12c198a93161e0e356927",
+    "started_at": "2026-11-30T22:55:47.400824+00:00",
+    "status": "RETURN_PACKAGING_FAILED_RESUMABLE",
+    "verified_return_authority": false
+  },
+  "main_owner_research_launched": false,
+  "product": "Spread & Totals",
+  "public_card_presentation": {
+    "browser_visual_review_performed": false,
+    "current_release_publication_receipt_scope": "EXTERNAL_TO_PREPARED_ARTIFACT",
+    "execution_readiness_changed_by_adapter": false,
+    "fixtures_passed": 12,
+    "known_source_rows_and_clocks_unchanged": true,
+    "module": "jmac_presentation.js",
+    "semantics": "MOST_LIKELY_SIDE_SEPARATE_FROM_SAVED_BEST_RETURN_AT_OBSERVED_PRICES",
+    "static_phone_card_reviewed": true
+  },
+  "release": "V13 NCAA Spread & Totals \u00b7 R57 failed execution / R58 in qualification",
+  "schema": "sel.ncaa.r58.publication_status.v1",
+  "status": "PREPARED_ARTIFACT_WITH_RUNTIME_SERVING_CONTEXT_AND_EXTERNAL_RECEIPTS"
 }

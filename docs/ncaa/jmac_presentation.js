@@ -1,0 +1,206 @@
+/* Public presentation only. Consumes saved probabilities, quotes and fees;
+ * performs no fitting, selection, source retrieval or trade execution. */
+(function (root, factory) {
+  'use strict';
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  if (root) root.NCAAJmacPresentation = api;
+})(typeof globalThis === 'object' ? globalThis : this, function () {
+  'use strict';
+  const SIDES = new Set(['YES', 'NO']);
+  const finite = v => typeof v === 'number' && Number.isFinite(v);
+  const probability = v => finite(v) && v >= 0 && v <= 1;
+  const esc = v => String(v ?? 'Unavailable').replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
+  const pct = v => probability(v) ? (100 * v).toFixed(1) + '%' : 'Unavailable';
+  const usd = v => finite(v) ? '$' + v.toFixed(4) : 'Unavailable';
+  const signedUsd = v => finite(v) ? (v < 0 ? '−' : '+') + '$' + Math.abs(v).toFixed(4) : 'Unavailable';
+  const labels = Object.freeze({
+    EXPOSED_TEST_EVALUATION: 'Previously inspected test season',
+    VALIDATION_SELECTION: 'Historical validation',
+    HISTORICAL_OTHER: 'Other historical comparison',
+    SAVED_ROLE_UNCLASSIFIED: 'Saved forecast · provenance unclassified',
+    REPLAY_RECONSTRUCTION_NOT_ISSUED: 'Reconstruction · not originally issued',
+    REPLAY_RECONSTRUCTION: 'Historical reconstruction',
+    ORIGINAL_AS_ISSUED: 'Original issued forecast',
+    AS_ISSUED: 'As issued',
+    FROZEN_ORIGINAL: 'Frozen original forecast',
+    RETAINED_PREVIOUS_PUBLIC_OBSERVATION: 'Earlier captured observation',
+    NEWER_EXACT_ESPN_EVENT_OBSERVATION_DISPLAYED_PRIOR_RETAINED_IN_HISTORY: 'Updated source observation · earlier capture preserved',
+    ADDED_AUTHENTIC_TBD_EVENT_DISPLAY_ONLY_NOT_SCIENTIFIC_INPUT: 'Unnamed opponent · display only',
+    UNKNOWN_NOT_INFERRED_FROM_SOURCE_SCOREBOARD: 'Availability unknown',
+    POINT_SIDE_BASELINE: 'Point-estimate side baseline'
+  });
+  function label(value) {
+    if (typeof value !== 'string' || !value) return 'Unavailable';
+    if (Object.prototype.hasOwnProperty.call(labels, value)) return labels[value];
+    if (/^[A-Z][A-Z0-9_]+$/.test(value)) {
+      const words = value.toLowerCase().replace(/_/g, ' ');
+      return words[0].toUpperCase() + words.slice(1);
+    }
+    return value;
+  }
+  function quoteClock(position) {
+    for (const value of [position?.market_quote_time, position?.priced_at]) {
+      if (typeof value === 'string' && value && Number.isFinite(Date.parse(value))) return value;
+    }
+    return null;
+  }
+  function mostLikely(position) {
+    if (!position || !SIDES.has(position.selected_side) || !probability(position.selected_side_probability) || position.selected_side_probability < 0.5) return null;
+    const declared = position.price_comparison?.most_probable_side;
+    if (declared != null && declared !== position.selected_side) return null;
+    return {side: position.selected_side, probability: position.selected_side_probability};
+  }
+  function bestReturn(position) {
+    const comparison = position?.price_comparison;
+    const side = comparison?.best_net_return_side;
+    const saved = comparison?.sides?.[side];
+    const clock = quoteClock(position);
+    if (comparison?.net_return_qualification !== 'OBSERVED_PRICE_AND_EXPLICIT_FEE' ||
+        !SIDES.has(side) || !saved || saved.executable_unit_at_observation !== true ||
+        !probability(saved.probability) || !finite(saved.observed_ask) || saved.observed_ask <= 0 || saved.observed_ask >= 1 ||
+        !finite(saved.fee_per_unit) || saved.fee_per_unit < 0 || !finite(saved.expected_net_per_unit) || !clock) return null;
+    // Display the saved value only when the supplied price/fee arithmetic agrees.
+    if (Math.abs(saved.expected_net_per_unit - (saved.probability - saved.observed_ask - saved.fee_per_unit)) > 1e-9) return null;
+    return {side, probability: saved.probability, ask: saved.observed_ask,
+      fee: saved.fee_per_unit, net: saved.expected_net_per_unit, quoteTime: clock};
+  }
+  function returnUnavailable(position) {
+    if (!position) return 'Unavailable — exact market or model input missing';
+    if (!quoteClock(position)) return 'Unavailable — recorded quote time, executable price or fee evidence missing';
+    return 'Unavailable — executable price and explicit fee evidence are required';
+  }
+  function positionHtml(position, title) {
+    const most = mostLikely(position), best = bestReturn(position);
+    const mostText = most ? esc(most.side) + ' · ' + pct(most.probability) : 'Unavailable — exact market or model input missing';
+    const result = position?.selection_correct === true ? ' · Correct' : position?.selection_correct === false ? ' · Incorrect' : position?.status === 'pending' ? ' · Pending' : '';
+    const mostQuote = most && position.price_comparison?.sides?.[most.side];
+    const mostAsk = mostQuote?.executable_unit_at_observation === true && finite(mostQuote.observed_ask) && mostQuote.observed_ask > 0 && mostQuote.observed_ask < 1 && quoteClock(position)
+      ? 'Observed ask ' + usd(mostQuote.observed_ask) : 'Unpriced at the recorded observation';
+    let output = '<div class="contract"><span class="label">' + esc(title) +
+      (position?.week_probability_rank ? ' · probability rank #' + esc(position.week_probability_rank) : '') + '</span>' +
+      '<div class="side-choice"><span class="label">Most likely side</span><strong>' + mostText + '</strong>' +
+      (most ? '<div class="fine">' + esc(mostAsk + result) + '</div>' : '') + '</div>' +
+      '<div class="side-choice return-choice"><span class="label">Best return at quoted prices</span>';
+    if (best) {
+      output += '<strong>' + esc(best.side) + ' · ' + pct(best.probability) + '</strong>' +
+        '<div class="expected-net' + (best.net < 0 ? ' negative-net' : '') + '">' + signedUsd(best.net) +
+        ' expected net per contract after fees' + (best.net < 0 ? ' · negative expected return' : '') + '</div>' +
+        '<div class="fine">Observed ask ' + usd(best.ask) + ' · fee ' + usd(best.fee) + ' per contract<br>Quote observed ' + esc(best.quoteTime) + '</div>';
+    } else output += '<span class="status">' + esc(returnUnavailable(position)) + '</span>';
+    output += '</div>';
+    if (position) output += '<p>' + esc(position.proposition) + '</p><span class="badge">' +
+      esc(position.qualified_binary_champion ? 'Binary validation champion' : label(position.candidate_status)) +
+      '</span><div class="fine">' + esc(position.contract_id) + ' · strike ' + esc(position.strike) + ' · ' + esc(position.operator) +
+      '<br>Model ' + esc(position.model_id) + ' · quote observed ' + esc(quoteClock(position) || 'Unavailable') + '</div>';
+    return output + '</div>';
+  }
+  function returnBoard(payload, options) {
+    const league = options?.league || 'all', query = (options?.query || '').toLowerCase();
+    const games = new Map((payload.games || []).map(card => [card.league + ':' + card.event_id, card]));
+    const rows = [], seen = new Set();
+    let unsupportedRows = 0;
+    for (const name of ['ncaam', 'ncaaw']) {
+      if (league !== 'all' && league !== name) continue;
+      for (const saved of payload.rankings?.[name]?.net_return || []) {
+        const card = games.get(name + ':' + saved.event_id);
+        if (card && query && !(card.home_team + ' ' + card.away_team + ' ' + card.event_id).toLowerCase().includes(query)) continue;
+        const position = saved.target === 'margin' ? card?.preferred_spread : saved.target === 'total' ? card?.preferred_total : null;
+        const best = bestReturn(position);
+        const key = name + ':' + saved.event_id + ':' + saved.contract_id;
+        if (!card || !card.this_week_pacific || card.completed || position?.primary_strike !== true || position?.horizon_minutes !== 60 ||
+            !best || position.contract_id !== saved.contract_id || best.side !== saved.side ||
+            !finite(saved.expected_net_per_unit) || Math.abs(best.net - saved.expected_net_per_unit) > 1e-9 ||
+            !Number.isInteger(saved.rank) || saved.rank < 1 || seen.has(key)) { unsupportedRows++; continue; }
+        seen.add(key);
+        rows.push({league: name, rank: saved.rank, eventId: card.event_id, contractId: position.contract_id,
+          target: saved.target === 'margin' ? 'Spread' : 'Total', game: card.away_team + ' at ' + card.home_team,
+          most: mostLikely(position), best});
+      }
+    }
+    rows.sort((a, b) => a.league.localeCompare(b.league) || a.rank - b.rank || a.contractId.localeCompare(b.contractId));
+    return {rows, unsupportedRows};
+  }
+  function returnBoardHtml(board) {
+    let html = '<p class="fine">Upcoming primary T−60 contracts this week. Men and women retain their separate saved ranks. ' +
+      'Net estimates include the supplied fee at the recorded ask; a best-ranked estimate can still be negative.</p>';
+    if (!board.rows.length) html += '<p class="empty">Unavailable — no qualified quoted-price and fee comparisons for this selection.</p>';
+    for (const row of board.rows) html += '<article class="return-row"><div><span class="label">' +
+      (row.league === 'ncaam' ? 'NCAA men' : 'NCAA women') + ' · saved rank #' + row.rank + ' · ' + row.target +
+      '</span><strong>' + esc(row.game) + '</strong><div class="fine">' + esc(row.contractId) + '</div></div><div>' +
+      '<span class="label">Most likely side</span>' + (row.most ? esc(row.most.side) + ' · ' + pct(row.most.probability) : 'Unavailable') +
+      '<span class="label">Best return at quoted prices</span><strong>' + esc(row.best.side) + ' · ' + signedUsd(row.best.net) +
+      ' expected net / contract</strong>' + (row.best.net < 0 ? '<div class="negative-net">Negative expected return</div>' : '') +
+      '</div><div class="fine">Observed ask ' + usd(row.best.ask) + ' · fee ' + usd(row.best.fee) +
+      '<br>Quote observed ' + esc(row.best.quoteTime) + '</div></article>';
+    if (board.unsupportedRows) html += '<p class="missing">' + board.unsupportedRows +
+      ' saved ranking rows lack matching qualified price/fee evidence and are unavailable here. Their game cards remain visible.</p>';
+    return html;
+  }
+  function gameNetIndex(board) {
+    const index = new Map();
+    for (const row of board.rows) index.set(row.league + ':' + row.eventId,
+      Math.max(index.get(row.league + ':' + row.eventId) ?? -Infinity, row.best.net));
+    return index;
+  }
+  function wrap(value, maxChars) {
+    const lines = [];
+    for (const word of String(value ?? 'Unavailable').split(/\s+/)) {
+      if (!lines.length || (lines[lines.length - 1].length + word.length + 1) > maxChars) lines.push(word);
+      else lines[lines.length - 1] += ' ' + word;
+    }
+    return lines;
+  }
+  function eventTime(value) {
+    if (typeof value !== 'string' || !Number.isFinite(Date.parse(value))) return 'Time unavailable';
+    return new Intl.DateTimeFormat('en-US', {timeZone: 'America/Los_Angeles', weekday: 'short', month: 'short', day: 'numeric'}).format(new Date(value)) +
+      ' · ' + new Intl.DateTimeFormat('en-US', {timeZone: 'America/Los_Angeles', hour: 'numeric', minute: '2-digit'}).format(new Date(value)) + ' PT';
+  }
+  function cardSvg(card, payload) {
+    const lines = ['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title description">',
+      '<title id="title">' + esc(card.away_team + ' at ' + card.home_team) + ' · Spread &amp; Totals</title>',
+      '<desc id="description">Most likely sides and best expected returns at recorded prices are separate. Unsupported inputs remain unavailable.</desc>',
+      '<rect width="1080" height="1920" rx="42" fill="#091326"/><rect x="32" y="32" width="1016" height="1856" rx="30" fill="#111f37" stroke="#294261"/>',
+      '<g font-family="Arial,Helvetica,sans-serif">'];
+    const text = (y, value, size = 25, color = '#e4eaf8', weight = 400) =>
+      lines.push('<text x="64" y="' + y + '" fill="' + color + '" font-size="' + size + '" font-weight="' + weight + '">' + esc(value) + '</text>');
+    const wrapped = (y, value, max = 64, size = 23, color = '#c0cde5') => {
+      wrap(value, max).slice(0, 2).forEach((s, i) => text(y + i * 29, s, size, color));
+    };
+    text(95, 'SPREAD & TOTALS · JMAC', 25, '#5be4c3', 700);
+    wrapped(154, card.away_team, 43, 36, '#ffffff');
+    wrapped(245, 'at ' + card.home_team, 43, 36, '#ffffff');
+    text(332, eventTime(card.event_time_pacific) + ' · ' + (card.league === 'ncaam' ? 'NCAA men' : 'NCAA women'), 22, '#8da3c9');
+    text(388, 'PREDICTED WINNER', 22, '#8da3c9');
+    wrapped(433, card.winner ? card.winner.team + ' · ' + pct(card.winner.side_probability) : 'Unavailable · qualified model input missing', 50, 29);
+    text(507, 'Validation winner accuracy · 50/50: ' + pct(card.winner?.validation_accuracy_50_50), 22, '#8da3c9');
+    text(552, 'EXPECTED HOME − AWAY MARGIN', 22, '#8da3c9');
+    wrapped(594, finite(card.expected_home_minus_away_margin) ? card.expected_home_minus_away_margin.toFixed(2) + ' · ' + (card.margin_named_favorite || 'Favorite unavailable') : 'Unavailable', 55, 27);
+    text(662, 'EXPECTED COMBINED TOTAL', 22, '#8da3c9');
+    text(703, finite(card.expected_total) ? card.expected_total.toFixed(2) : 'Unavailable', 29);
+    for (const [target, y] of [['spread', 768], ['total', 1123]]) {
+      const position = card['preferred_' + target], most = mostLikely(position), best = bestReturn(position);
+      text(y, 'KALSHI ' + target.toUpperCase(), 25, '#5be4c3', 700);
+      text(y + 42, 'Most likely side: ' + (most ? most.side + ' · ' + pct(most.probability) : 'Unavailable'), 27);
+      text(y + 86, 'Best return at quoted prices: ' + (best ? best.side : 'Unavailable'), 25);
+      if (best) {
+        text(y + 124, signedUsd(best.net) + ' expected net / contract after fees', 25, best.net < 0 ? '#efbd77' : '#5be4c3');
+        text(y + 158, 'Observed ask ' + usd(best.ask) + ' · fee ' + usd(best.fee) + ' · probability ' + pct(best.probability), 22, '#c0cde5');
+        if (best.net < 0) text(y + 190, 'Negative expected return', 21, '#efbd77');
+      } else wrapped(y + 124, 'Executable price, quote time and fee evidence are required.', 66, 21, '#efbd77');
+      wrapped(y + 229, position?.proposition || 'Exact contract and qualified model inputs unavailable', 65, 22);
+      text(y + 303, 'Quote observed: ' + (quoteClock(position) || 'Unavailable'), 19, '#8da3c9');
+    }
+    text(1505, label(card.evaluation_role), 23, '#efbd77');
+    text(1550, 'Source observed: ' + (card.source_observed_at || 'Unavailable'), 21, '#8da3c9');
+    wrapped(1590, 'Winner model: ' + (card.winner?.model_id || 'Unavailable'), 74, 21, '#8da3c9');
+    text(1665, 'Release: ' + (payload.source_projection?.release_label || 'Unavailable'), 22, '#8da3c9');
+    text(1710, 'Exact YES / NO choices · integer correct / settled', 24, '#c0cde5');
+    wrapped(1754, 'Expected return uses saved probabilities, observed asks and supplied fees. Current prices may differ.', 72, 21, '#8da3c9');
+    text(1855, 'Full contract alternatives and source evidence are on the board.', 21, '#8da3c9');
+    return lines.join('') + '</g></svg>';
+  }
+  return Object.freeze({label, mostLikely, bestReturn, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg});
+});
