@@ -11,6 +11,8 @@
 
 **There are zero qualified current model forecasts or observed native spread/total positions on this board.** Missing winner, expected margin, expected total, contract, price and availability inputs remain explicit. The implemented Kalshi presentation accepts YES or NO, with integer correct/settled grading under the actual strict or inclusive contract terms; it offers no push selection or half credit. Causal opponent-quality and direct availability challengers are implemented, but their predictive gains and champion inclusion remain unproved.
 
+**Training spans more than the two validation seasons.** Retained base-model fits use expanding 2015–16 through 2023–24 history (nine seasons) before 2024–25 validation, and through 2024–25 (ten seasons) before 2025–26 validation. 2026–27 is the test season; its outcomes cannot select or optimize the models. A final base-model fit through 2025–26 is not implemented in the current board path, and complete source/feature continuity from January 1, 2020 remains unproved. The [dated training-history review](../../docs/ncaa/TRAINING_HISTORY_20261201.md) records aggregate counts and evidence; this clarification adds no fits or forecasts.
+
 The current GitHub cards and phone proof reflect the failed R58 run. The hosted site remains at its earlier verified version 63; its refresh is blocked and this update claims no new deployment. The dated reports below retain their original scope and grading.
 <!-- NCAA_SPREAD_TOTALS_CURRENT_END -->
 

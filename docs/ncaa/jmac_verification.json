@@ -31932,6 +31932,10 @@
   ],
   "external_publications": 0,
   "files": {
+    "TRAINING_HISTORY_20261201.md": {
+      "bytes": 4132,
+      "sha256": "14b068467dc47695ae9156e08277eece732e12cffb9b13433e35175e877a1ee9"
+    },
     "history/jmac_calendar_observations_bb35b9a61d504642d16c.json.gz": {
       "bytes": 222808,
       "sha256": "7d6d5df45398a32f64cc92ce053b5914ae059480b815dc8d7edbce80354a3518"
@@ -31945,8 +31949,8 @@
       "sha256": "c7c9bdf6faea71eb6fe4cd9cd5267a4ee2ee5929ddc95b9c9dc16176ca4f38e9"
     },
     "jmac.html": {
-      "bytes": 8299174,
-      "sha256": "1e29b140270edf39600fb457a929f4e7ed1db47d03da062889b470e1237877fc"
+      "bytes": 8301372,
+      "sha256": "1fc25d9f055a55432f8fc20a586d044e736bcb966aa83e4d4355705acbf490ab"
     },
     "jmac_latest.json": {
       "bytes": 8274648,
@@ -32199,7 +32203,34 @@
       "updated_release_label_and_pacific_source_clock_reviewed": true,
       "updated_sample_is_unpriced_and_unforecast": true
     },
-    "status": "SEMANTIC_FIXTURES_AND_SERVED_SCRIPT_PASS_STATIC_CARD_REVIEWED_BROWSER_PENDING"
+    "status": "SEMANTIC_FIXTURES_AND_SERVED_SCRIPT_PASS_STATIC_CARD_REVIEWED_BROWSER_PENDING",
+    "training_history_review": {
+      "complete_feature_continuity_from_2020_01_01_proven": false,
+      "evidence_date": "2026-12-01",
+      "final_fit_through_2025_26_implemented": false,
+      "new_fits": 0,
+      "new_forecasts": 0,
+      "report": {
+        "bytes": 4132,
+        "path": "TRAINING_HISTORY_20261201.md",
+        "sha256": "14b068467dc47695ae9156e08277eece732e12cffb9b13433e35175e877a1ee9"
+      },
+      "source_data_and_owner_status_unchanged": true,
+      "status": "RETAINED_HISTORY_CLARIFIED_NO_NEW_SCIENCE",
+      "test_season": "2026\u201327",
+      "training_season_counts": [
+        9,
+        10
+      ],
+      "training_season_ranges": [
+        "2015\u201316 through 2023\u201324",
+        "2015\u201316 through 2024\u201325"
+      ],
+      "validation_seasons": [
+        "2024\u201325",
+        "2025\u201326"
+      ]
+    }
   },
   "previous_source_updates": {
     "file": "history/jmac_previous_source_updates_bb35b9a61d504642d16c.json.gz",
