@@ -1,43 +1,37 @@
 {
-  "version": "NFL_N220_VERIFIED_WEEK12_RESULT_REFRESH",
+  "version": "NFL_N222R3_VERIFIED_RESEARCH_REVIEW",
   "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
   "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
   "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/",
   "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#games",
   "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#circa",
   "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#phone",
-  "deployed_at": "2026-11-30T05:04:13.992950+00:00",
-  "site_version": 91,
-  "site_source_commit": "70cb9ce4fc0fe8b40116c427fcbb76ccd1026fae",
-  "archive_sha256": "5a026c8e8dfa166bfcbcd094b4ccc1b0a0d1f6a32d32784201fb74470ed9514f",
-  "archive_bytes": 85882880,
+  "deployed_at": "2026-12-01T19:41:16Z",
+  "site_version": 93,
+  "site_source_commit": "a0e3972875036f0353c58b2374b77d26e6494116",
+  "archive_sha256": "9cb3d7ea16dc493df42928911a9c085d78203c24ffaec4b1c8e1474a0cb66d81",
+  "archive_bytes": 50134368,
   "audience": "public",
-  "native_publication_receipt": "publication-n220-v91.json",
-  "prior_publication_receipt": "publication-n219-v90.json",
-  "github_pull_request": null,
-  "github_source_provenance": "Scoped NFL mirror of Site version 91. Exact-head CI independently checks declared anonymous assets. Source publication and scientific research remain distinct.",
+  "native_publication_receipt": "publication-n222r3-v93.json",
+  "prior_publication_receipt": "publication-n220-v91.json",
+  "github_pull_request": "https://github.com/alvaromendizabal/sports-edge-lab/pull/494",
+  "github_source_provenance": "Scoped NFL mirror of Site version 93. Exact-head CI checks declared anonymous assets and responsive research filters; historical game-card routes and sources are preserved.",
   "scientific_scope": {
-    "release": "N220 result reporting",
-    "registered_games": 272,
-    "completed_games": 178,
-    "new_completed_games": 1,
-    "week_games": 16,
-    "week_final_games": 15,
-    "week_started_at_capture": 0,
-    "week_upcoming_at_capture": 1,
-    "new_research_fits_by_publication": 0,
+    "release": "Recovered N222R3 aggregate review",
+    "completed_population": 179,
+    "evaluation": "EXPOSED_2026_SELECTION_NOT_UNTOUCHED_TEST",
+    "full_current_season_coverage_claimed": false,
+    "current_game_targets_missing": 28,
+    "current_games_missing": 14,
+    "qualified_current_kalshi_contracts": 0,
+    "current_clinical_team_games": 0,
+    "eligible_current_team_games": 28,
+    "new_fits_in_recovered_owner_return": 8,
+    "new_fits_by_publication": 0,
     "forecast_values_changed": 0,
-    "latest_owner_research": "N219_PARTIAL_RESUMABLE_STAGE_3_FAILED",
-    "latest_owner_new_model_fits": 0,
-    "latest_owner_new_selected_models": 0,
-    "successor_native_qualification": "N220_PASS",
-    "successor_main_research": "NOT_LAUNCHED_AT_PUBLICATION",
-    "v13": "INCOMPLETE",
-    "season_champions_rescored_on_178": false,
-    "as_issued_and_replay_combined": false,
-    "manual_weather_probability_adjustment": false,
+    "production_promotion": false,
     "prices_are_live": false,
-    "production_promotion": false
+    "v13": "INCOMPLETE"
   },
   "verification": {
     "base_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
@@ -1005,8 +999,8 @@
       },
       {
         "path": "index.html",
-        "bytes": 572041,
-        "sha256": "4522b01fd0295f40ddda7a4bb3aa23411db3d2e23beaaa11d4ff270526963d2f",
+        "bytes": 572235,
+        "sha256": "fcb369f29755d9fac2fb9dac143c792de698a1284620a61c25764940fcbf5378",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3270,24 +3264,36 @@
         "bytes": 103435,
         "sha256": "6de87da2fb775f0026118916c3e3c001c9c5e267a458a1e483d2d1d3894a8676",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r3/index.html",
+        "bytes": 19704,
+        "sha256": "4144c1fd27991c8e2883f11f9598b3b65878975b39710b05496af750c6434e68",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r3/evidence.json",
+        "bytes": 8070,
+        "sha256": "b0bebef8dbd32c825eb02d823fa90db89f866e324edea595bc4a11cd9cf8d8ba",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       }
     ],
     "method": "Native deployment and source archive verified; exact-head CI checks each declared anonymous asset against committed bytes.",
-    "browser_status": "Deployed desktop and mobile interaction checks are pending exact-head CI.",
-    "local_controls": "14 public issue, grade, source-clock, status, privacy and asset contracts passed.",
+    "browser_status": "Hosted report visually reviewed and Total/Hit rate exercised; independent desktop/mobile exact-head CI pending.",
+    "local_controls": "Public payload parity, 18 metric row denominator checks, privacy scan, JavaScript syntax, and all 12 target/objective filter combinations passed.",
     "viewports_required": [
       1440,
       390
     ],
     "actual_counts": {
-      "PENDING": 538
+      "PENDING": 540
     },
     "browser_render_verified": false,
     "managed_preview_desktop_observed": true,
     "hosted_mobile_verified": false,
     "manifest_coverage": {
-      "declared_assets": 538,
-      "total_dist_files": 549,
+      "declared_assets": 540,
+      "total_dist_files": 551,
       "explicitly_excluded_preserved_archive_files": [
         "dashboard_n088/.nojekyll",
         "dashboard_n088/historical.json",
@@ -3301,21 +3307,51 @@
         "n127r18/status.json",
         "n127r18/test_review.py"
       ],
-      "coverage_statement": "538 of 549 site files declared for hosted hash checks; eleven named legacy exclusions remain unchanged."
+      "coverage_statement": "540 of 551 site files declared for hosted hash checks; eleven named legacy exclusions remain unchanged."
     }
   },
   "native_bundle": {
-    "site_file_count": 549,
-    "archive_file_count": 550,
+    "site_file_count": 551,
+    "archive_file_count": 552,
     "additional_provider_metadata_files": 1,
-    "archive_bytes": 85882880,
-    "declared_current_assets": 538,
+    "archive_bytes": 50134368,
+    "declared_current_assets": 540,
     "preserved_archive_files_outside_http_manifest": 11
   },
   "archive_source_verification": {
     "status": "PASS",
     "scope": "Exact pushed source archive, distinct from pending HTTP hash check",
-    "matched_files": 549
+    "matched_files": 551
   },
-  "entry_description": "All 16 Week 12 saved forecasts, 15 verified finals, original issue times, objective comparisons, Monday context and phone graphics. No new model selection."
+  "entry_description": "All 16 Week 12 saved forecasts, 15 verified finals, original issue times, objective comparisons, Monday context and phone graphics. No new model selection.",
+  "current_research_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r3/",
+  "archived_week12_scope": {
+    "release": "N220 result reporting",
+    "registered_games": 272,
+    "completed_games": 178,
+    "new_completed_games": 1,
+    "week_games": 16,
+    "week_final_games": 15,
+    "week_started_at_capture": 0,
+    "week_upcoming_at_capture": 1,
+    "new_research_fits_by_publication": 0,
+    "forecast_values_changed": 0,
+    "latest_owner_research": "N219_PARTIAL_RESUMABLE_STAGE_3_FAILED",
+    "latest_owner_new_model_fits": 0,
+    "latest_owner_new_selected_models": 0,
+    "successor_native_qualification": "N220_PASS",
+    "successor_main_research": "NOT_LAUNCHED_AT_PUBLICATION",
+    "v13": "INCOMPLETE",
+    "season_champions_rescored_on_178": false,
+    "as_issued_and_replay_combined": false,
+    "manual_weather_probability_adjustment": false,
+    "prices_are_live": false,
+    "production_promotion": false
+  },
+  "archived_week12_urls": [
+    "field_notes_url",
+    "all_games_url",
+    "dedicated_circa_url",
+    "phone_cards_url"
+  ]
 }
