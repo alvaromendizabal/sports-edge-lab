@@ -1,3 +1,62 @@
+# NBA Spread & Totals — R8 forecasts restored for November 30–December 6
+
+**The user-launched B120 R8 run completed new fits and all 1,200 current application tasks. Its verified physical return is partial and resumable.** It records **2 new estimators, 2 calibrators and 2 residual-distribution fits**, with **320 estimators, 320 calibrations and 208 residual fits reused**. Three campaign failures and unresolved acceptance gates prevent a full V13 completion claim. Publication starts no research execution.
+
+The canonical current board now adds the saved R8 projection above the retained R7 history. The selected winner, signed expected away-minus-home margin, named margin favorite and expected combined total are visible for **all 40 games in November 30–December 6**. The full observed 2026–27 manifest retains **1,226 games**, including **302 completed at the R8 model-input cutoff**. Missing contracts do not remove a game or its point forecast.
+
+## Current source and evidence clocks
+
+| Evidence | UTC time or count | Meaning |
+|---|---|---|
+| R8 model-input cutoff | 2026-12-01 06:40:44.835205 UTC | November 30, 10:40 PM Pacific; statuses and model inputs keep this cutoff |
+| R8 science summary finished | 2026-12-01 07:28:03.133230 UTC | Separate from the later return publication |
+| Verified physical return | 2026-12-01 09:49:22.740847 UTC | Partial and resumable; actual durable application tasks completed |
+| Public projection | 2026-12-01 19:14:15.075151 UTC | Saved-value projection; zero fits, inference calls or provider requests |
+| Nominal horizons retained | T−60, T−120, T−1440 and T−4320 | Nominal model horizon is separate from actual forecast issue time |
+
+The primary display uses T−60 and falls back to T−120 only when the primary point forecast is unavailable. It never selects a horizon by confidence. Spread and total use the existing preregistered observed canonical-median strike; all other observed strikes remain inspectable. The page preserves replay, saved issue and frozen early-outlook labels, the coarse model family, selected-role identity, exact contract wording, operator, strike and individual observation clock. Its two normal Kalshi outcomes are YES and NO; equality follows the actual operator and receives no half credit. Captured prices never become a claim of a current executable quote. Fee-qualified net-return recommendations remain unavailable when the saved source does not support them.
+
+## Later observed Kalshi positions and 40 phone cards
+
+A separate authenticated Kalshi capture at **2026-12-01 19:25:31 UTC (11:25 AM Pacific)** adds spread and total observations for **10 of the 40 week games** and winner propositions for **33 of the 40 week games**. The wider winner capture covers 37 season-manifest games; four are outside this week. Each side uses the unchanged saved distribution or calibrated winner probability. The source-only operation made six spread/total requests, three winner requests and one official schedule request, with **zero new fits, calibrations or model inference calls**.
+
+The three November 30 games with earlier spread/total observations remain separately dated, so the combined primary view has **13 of 40 games with a retained spread and total position**, while the newest capture covers ten. The other games keep their point forecasts and explicit missing contract inputs. Current executable price and exact fee qualification remain unavailable; dated captured asks are displayed as observations.
+
+The initial full-schedule request returned **no bound current-season object and zero matched game identities**. Its zero row count does not overwrite the R8 302-completed census. A later two-request official NBA date check at **2026-12-01 19:40:45 UTC (11:40 AM Pacific)** matched all 15 game identities for November 30 and December 1. It confirms New Orleans 113–105 Sacramento, adding one final to the bound original census: **303 known completed games**. This is a dated supplement, not a new whole-season calendar refresh. The original 302-game census and all forecast values remain unchanged. The current public projection has no saved normally resolved spread/total primary contracts; its pending and unavailable settlement ledger stays separate from winner accuracy.
+
+[All 40 individual iPhone game cards](graphics/frozen_2026-11-30_8a55f31fbbdf/index.html) include winner probability, named margin favorite, expected total, exact Kalshi winner/spread/total positions where observed, public model identities and separate forecast/quote clocks. Each PNG is 1080 × 1920. [Download the complete 40-card PNG archive](graphics/frozen_2026-11-30_8a55f31fbbdf/nba_40_game_cards.zip). The original 12 saved-week graphics are retained without redrawing.
+
+## What the saved winner evidence supports
+
+With the later official result included, T−60 locked winner forecasts, **including retrospective replay**, are **198 correct / 303 settled: 65.3%**. The separately recomputed report uses 40 Pacific-date slates and a 400-replicate, seed-1202026 cluster bootstrap: **60.1%–71.1%**. Brier is **0.2270**, log loss **0.6460**, margin MAE **11.63**, and total MAE **15.51**. The additional result is a loss for the unchanged saved Sacramento winner forecast; no model, feature, calibration or threshold is updated. The as-issued-only lane remains **0 / 303**.
+
+At the original cutoff, the preserved T−60 locked 2026–27 winner forecasts, **including retrospective replay**, are **198 correct / 302 settled: 65.6%**. The saved 95% slate-cluster interval is **60.6%–70.2%** across 41 slates. Brier is **0.2268**, log loss **0.6456**, margin MAE **11.64 points**, and total MAE **15.53 points**, with the full 302-game denominator retained. The saved-as-issued-only lane has **0 settled / 302 completed**; it is not combined with replay. Winner accuracy is separate from spread-side and total-side accuracy. These values do not establish the 70% spread/totals target or a profitable trading policy. Previously inspected test outcomes remain exposed, and publication makes no model, feature, threshold or strike selection.
+
+[Current NBA board](../../../docs/nba/spread-totals/index.html) · [Canonical public data](board.json.gz) · [Live NBA site](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site)
+
+The complete current public JSON is stored losslessly as `board.json.gz`, with original and compressed SHA-256 pins in `board_asset_manifest.json`. Run `python tracks/nba/current/restore_board_asset.py` before local board checks or regeneration; exact existing JSON is reused. The standalone page embeds a lossless copy of its complete HTML and expands it locally, without fetching a provider or changing any value. All 40 previously rendered PNGs remain byte-identical.
+
+### Reading the complete JSON export
+
+The download is an additive evidence archive. Its original top-level fields, including `games`, `completed_games`, week dates and earlier release/status records, retain the dated legacy snapshot; **they are not the current R8 view**. Use the following groups for the board shown first on the website:
+
+| JSON group | Current view and its time boundary |
+|---|---|
+| `current_owner_execution` | Actual B120 R8 fit counts, completed application tasks and verified partial return |
+| `frozen_forecast_board` | All 1,226 manifest games, all 40 November 30–December 6 forecasts, original 302 completed games, model identities, forecast clocks and original performance |
+| `current_market_overlay` | Later exact Kalshi winner/spread/total contracts and captured prices; original forecast values remain unchanged |
+| `latest_calendar_observation` | The later official date supplement: 15 matched identities and one additional final, making 303 known completed games |
+| `latest_observed_performance` | Separate 303-game report from unchanged saved forecasts, including the explicitly labeled replay lane |
+| `frozen_phone_graphics` | The 40 current game cards, their hashes and the complete PNG archive |
+
+`current_week_schedule` is retained as the earlier source-only November 30–December 6 calendar, with its own observation clock. Current model outputs come from `frozen_forecast_board`; a newer market or calendar observation never changes their issue time. Keeping the earlier envelope prevents publication from overwriting historical evidence.
+
+GitHub source publication and live-site deployment receive separate verification. The live board identifies its release, model-input cutoff, retained quote times and whether it is running on the official public host. The preceding R7 hosting receipt below remains a dated record until the R8 deployment receipt is recorded separately.
+
+---
+
+## Previous R7 preparation and publication — retained dated history
+
 # NBA Spread & Totals — R7 ready; November 30–December 6 schedule
 
 The user-launched **B120 R6 process was killed with signal 9, exit 137**, during `B110_MARKET_FEATURE_SHARDS` on **November 30 at 12:46 PM Pacific**. The compact diagnostic return was preserved with local and remote verification. The scientific campaign remains partial and resumable.
@@ -131,7 +190,7 @@ All 48 week games remain visible. Eleven of the 26 scheduled games have observat
 
 ## Earlier published snapshot — B120 R2 preparation
 
-[Open the published board](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site) · [Versioned source](../../../docs/nba/spread-totals/index.html) · [Public data](board.json) · [iPhone graphics](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/graphics/index.html)
+[Open the published board](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site) · [Versioned source](../../../docs/nba/spread-totals/index.html) · [Public data](board.json.gz) · [iPhone graphics](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/graphics/index.html)
 
 The latest observed **B120 R1 owner run ended in a resumable partial report on November 26, 2026 at 21:42:11 UTC** after 53 minutes 21 seconds. It **recovered all 2,140 saved publication tasks**: 1,200 frontier, 240 box, 160 original-model, and 540 stack tasks. This recovery reused saved outputs with **zero inference calls and zero new prediction ledgers**. The run then stopped during continuation because an authenticated saved frontier-input reference was missing. It reported **zero new estimator, residual-distribution, calibration, or meta-model fits and zero provider requests**. The terminal exit code remains unverified. Checkpoints were preserved. **B120 R2 preparation is now verified; the main replacement owner run has not been observed.**
 

@@ -27,6 +27,61 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     const page = await context.newPage();
     page.on("pageerror", error => errors.push(error.message));
     await page.goto(url);
+    await page.waitForSelector("#current-frozen:not([hidden])");
+    const frozen = board.frozen_forecast_board;
+    if (frozen) {
+      const currentGames = frozen.games.filter(game => game.in_current_week);
+      assert.equal(await page.locator("[data-frozen-game-id]").count(), currentGames.length);
+      assert.equal(await page.locator("#retained-history").getAttribute("open"), null);
+      if(board.current_market_overlay){
+        const later=board.current_market_overlay,currentIds=new Set(currentGames.map(g=>g.game_id));
+        const winnerGames=new Set(later.winner_rows.filter(r=>currentIds.has(r.game_id)&&r.horizon_minutes===60).map(r=>r.game_id));
+        assert.equal(await page.locator(".frozen-winner-position .frozen-choice").count(),winnerGames.size);
+        assert.match(await page.locator("#frozen-source-gaps").innerText(),board.latest_calendar_observation?/Later official NBA date observations/:/no bound 2026–27 season object/);
+        assert.match(await page.locator("#calendar-clock").innerText(),new RegExp(String(frozen.completed_games)));
+        const currentQuote=later.spread_total_rows.find(r=>currentIds.has(r.game_id)&&r.horizon_minutes===60);
+        const card=page.locator(`[data-frozen-game-id="${currentQuote.game_id}"]`);
+        const primary=currentQuote.contracts.find(c=>c.primary_strike&&c.variable!=="total");
+        assert.ok((await card.locator(".frozen-sides").innerText()).includes(primary.proposition));
+        assert.ok((await card.locator(".frozen-sides").innerText()).includes((primary.chosen_side_probability*100).toFixed(1)+"%"));
+        assert.ok((await card.locator(".frozen-winner-position").innerText()).includes("Kalshi winner position"));
+        const details=card.locator(".frozen-alternatives");await details.locator(":scope > summary").click();
+        await page.waitForFunction(id => document.querySelector(`[data-frozen-contract-game="${id}"]`).dataset.loaded === "true", currentQuote.game_id);
+        assert.equal(await details.locator(".frozen-alternative").count(),currentQuote.contracts.length);
+        checks.push("fresh_source_capture_preserves_frozen_points_exact_winner_position_and_calendar_gap");
+      }
+      for (const game of currentGames) {
+        const row = ["60", "120"].map(h => game.horizons[h]).find(row => row && ["win_probability", "expected_away_minus_home_margin", "expected_total"].every(key => Number.isFinite(row[key])));
+        if (!row) continue;
+        const card = page.locator(`[data-frozen-game-id="${game.game_id}"]`);
+        assert.match(await card.locator(".frozen-points").innerText(), new RegExp(row.predicted_winner.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")));
+        assert.ok((await card.locator(".frozen-points").innerText()).includes((row.win_probability * 100).toFixed(1) + "%"));
+        assert.ok((await card.locator(".frozen-points").innerText()).includes(row.expected_total.toFixed(1)));
+      }
+      const marketGame = currentGames.find(game => game.horizons["60"]?.contracts.length);
+      if (marketGame) {
+        const detail = page.locator(`[data-frozen-contract-game="${marketGame.game_id}"]`);
+        await detail.locator(":scope > summary").click();
+        await page.waitForFunction(id => document.querySelector(`[data-frozen-contract-game="${id}"]`).dataset.loaded === "true", marketGame.game_id);
+        assert.equal(await detail.locator(".frozen-alternative").count(), marketGame.horizons["60"].contracts.length);
+        assert.equal(await detail.locator(".frozen-alternative h4").first().innerText(), marketGame.horizons["60"].contracts[0].proposition);
+      }
+      await page.selectOption("#frozen-window", "completed");
+      assert.equal(await page.locator("[data-frozen-game-id]").count(), frozen.completed_games+(board.latest_calendar_observation?.newly_observed_finals.length||0));
+      await page.selectOption("#frozen-window", "completed-at-cutoff");
+      assert.equal(await page.locator("[data-frozen-game-id]").count(), frozen.completed_games);
+      await page.selectOption("#frozen-window", "all");
+      assert.equal(await page.locator("[data-frozen-game-id]").count(), frozen.declared_games);
+      await page.selectOption("#frozen-window", "week");
+      await page.selectOption("#frozen-horizon", "120");
+      assert.equal(await page.locator("[data-frozen-game-id]").count(), currentGames.length);
+      await page.selectOption("#frozen-horizon", "primary");
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+      await page.locator("#current-frozen").scrollIntoViewIfNeeded();
+      await page.screenshot({path:path.join(output,"nba-frozen-current-desktop.png")});
+      checks.push("latest_saved_forecasts_all_week_all_completed_full_manifest_and_exact_alternatives");
+      await page.locator("#retained-history > summary").click();
+    }
     const currentWeek = board.current_week_schedule;
     assert.ok(currentWeek, "A separate current-week calendar must remain visible");
     assert.deepEqual((await page.locator("[data-current-game-id]").evaluateAll(nodes => nodes.map(node => node.dataset.currentGameId))).sort(), currentWeek.game_ids);
@@ -54,7 +109,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     assert.match(await page.locator("#owner-observation").innerText(), /B120 R4, partial and resumable/);
     assert.match(await page.locator("#owner-run-clocks").innerText(), /Science finished.*Verified return published/);
     const replacement = board.latest_operational_update?.replacement || board.next_release_preparation;
-    assert.equal(await page.locator("#release-badge").innerText(), `${replacement.release_label} · ${replacement.status_label}`.toUpperCase());
+    assert.equal(await page.locator("#release-badge").innerText(), (board.current_owner_execution ? `${board.current_owner_execution.release} · Verified partial` : `${replacement.release_label} · ${replacement.status_label}`).toUpperCase());
     assert.match(await page.locator("#latest-incident-summary").innerText(), /signal 9.*exit 137/);
     assert.match(await page.locator("#latest-injury-current").innerText(), /202 \/ 4,904/);
     assert.match(await page.locator("#latest-injury-historical").innerText(), /312 \/ 15,556/);
@@ -122,6 +177,16 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     await page.screenshot({ path: path.join(output, "nba-spread-totals-desktop.png") });
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto(url);
+    await page.waitForSelector("#current-frozen:not([hidden])");
+    if (frozen) {
+      assert.equal(await page.locator("[data-frozen-game-id]").count(), frozen.current_week_games);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+      assert.ok(await page.locator(".frozen-side p").first().evaluate(element => parseFloat(getComputedStyle(element).fontSize) >= 14));
+      await page.locator("#current-frozen").scrollIntoViewIfNeeded();
+      await page.screenshot({path:path.join(output,"nba-frozen-current-mobile.png")});
+      await page.locator("#retained-history > summary").click();
+      checks.push("current_week_phone_layout_and_visible_proposition_text");
+    }
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     assert.equal(await page.locator("[data-current-game-id]").count(), currentWeek.visible_games);
     await page.locator("#current-week").scrollIntoViewIfNeeded();
