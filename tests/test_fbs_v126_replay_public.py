@@ -17,6 +17,7 @@ sys.path.insert(0,str(MODULE))
 from build_v126_replay_board import build,validate
 import owner_status_v127
 import owner_status_v128
+import owner_status_v129
 
 class V126PublicReplayTests(unittest.TestCase):
     @classmethod
@@ -224,5 +225,64 @@ class V126PublicReplayTests(unittest.TestCase):
         original=(json.dumps(self.prior_data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n').encode()
         self.assertEqual(hashlib.sha256(original).hexdigest(),'7e73b7377bb8ca11edbdbd042f130741ee10c3be2b51cb299f96502b3f8b0653')
         self.assertIn('matched LightGBM control (+32 correct)',build(self.data))
+
+    def test_v129_actual_failure_and_next_preparation_remain_separate(self):
+        status=owner_status_v129.validate(json.loads((self.folder/'owner-status-v129.json').read_text()))
+        attempt,prep=status['owner_attempt'],status['preparation']
+        self.assertEqual((attempt['child_exit_code'],attempt['new_model_fits'],attempt['new_calibrator_fits'],attempt['reused_fit_states']),(2,0,0,0))
+        self.assertEqual(attempt['latest_verified_scientific_release'],'V125')
+        self.assertFalse(attempt['portable_return_verified'])
+        self.assertFalse(attempt['verified_return_pointer_advanced'])
+        html=build(self.data,status)
+        self.assertIn('V128: 0 new model fits',html)
+        self.assertIn('Metadata traversal hit its container limit',html)
+        self.assertIn('no wall-time limit, USD 200 compute guard',html)
+        self.assertIn('prices remain stale and nonexecutable',html.lower())
+        self.assertEqual(prep['new_owner_model_fits'],0)
+        if prep['status']=='IN_PREPARATION':
+            self.assertIn('Native qualification, installation and the owner launch command are not established',html)
+        else:
+            self.assertIn('do not track a later owner-started run',html)
+
+    def test_v129_missing_receipts_cannot_be_reported_as_installed(self):
+        base=json.loads((self.folder/'owner-status-v129.json').read_text())
+        base['preparation'].update(status='IN_PREPARATION',qualification_status='PENDING',qualification_completed_at_utc=None,
+            installation_verified_at_utc=None,qualification_summary=None,release_sha256=None,installation_receipt_sha256=None)
+        base['planned_research']['status']='PLANNED'
+        base['evidence']['qualification_report_sha256']=None
+        owner_status_v129.validate(base)
+        for field,value in [('qualification_summary','Synthetic check passed'),('installation_verified_at_utc','2026-12-01T19:27:10Z'),('release_sha256','a'*64)]:
+            status=deepcopy(base);status['preparation'][field]=value
+            with self.subTest(field=field),self.assertRaisesRegex(ValueError,'no invented qualification or installation'):
+                owner_status_v129.validate(status)
+        base['preparation'].update(status='QUALIFIED_AND_INSTALLED',qualification_status='PASS')
+        with self.assertRaisesRegex(ValueError,'requires receipt evidence'):owner_status_v129.validate(base)
+
+    def test_v129_no_wall_limit_does_not_remove_cost_or_resource_guards(self):
+        base=json.loads((self.folder/'owner-status-v129.json').read_text())
+        for key,value in [('default_wall_minutes',360),('maximum_wall_minutes',1380),('maximum_workers',48),('compute_budget_usd',201),('stall_guard_preserved',False),('safe_admission_required',False),('cancellation_preserved',False)]:
+            status=deepcopy(base);status['requested_policy'][key]=value
+            with self.subTest(key=key),self.assertRaises(ValueError):owner_status_v129.validate(status)
+
+    def test_v129_preserves_forecasts_and_cannot_promote_incomplete_science(self):
+        base=json.loads((self.folder/'owner-status-v129.json').read_text())
+        self.assertEqual(base['displayed_snapshot']['data_sha256'],hashlib.sha256((self.folder/'verified-replay-v126.json').read_bytes()).hexdigest())
+        for part,key,value in [('owner_attempt','new_model_fits',28),('owner_attempt','verified_return_pointer_advanced',True),('preparation','new_owner_model_fits',28),('planned_research','completed_comparison_required',False),('planned_research','availability_missing_is_unknown',False),('prior_work','partial_selection_promoted',True)]:
+            status=deepcopy(base);status[part][key]=value
+            with self.subTest(part=part,key=key),self.assertRaises(ValueError):owner_status_v129.validate(status)
+        status=deepcopy(base);status['displayed_snapshot']['forecast_input_cutoff_utc']='2026-12-01T19:27:10Z'
+        with self.assertRaisesRegex(ValueError,'cannot refresh snapshot clocks'):build(self.data,status)
+        changed=deepcopy(self.data);changed['games'][0]['total']+=.1
+        with self.assertRaisesRegex(ValueError,'saved forecast bytes'):build(changed,base)
+
+    def test_v129_public_status_and_operational_graphic_are_sanitized_and_pinned(self):
+        status=json.loads((self.folder/'owner-status-v129.json').read_text())
+        self.assertEqual(len(status['graphics']),1)
+        image=status['graphics'][0];raw=(self.folder/image['file']).read_bytes()
+        self.assertEqual((len(raw),hashlib.sha256(raw).hexdigest()),(image['bytes'],image['sha256']))
+        self.assertEqual(struct.unpack('>II',raw[16:24]),(1290,2796))
+        self.assertNotIn(image['file'],[g['file'] for g in self.data['graphics']])
+        status['graphics'][0]['alt']='s3://private-bucket/return'
+        with self.assertRaisesRegex(ValueError,'private V129'):owner_status_v129.validate(status)
 
 if __name__=='__main__':unittest.main()

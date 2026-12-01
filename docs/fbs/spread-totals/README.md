@@ -1,3 +1,23 @@
+<!-- FBS_V129_CURRENT_STATUS_BEGIN -->
+# December 1 — V128 metadata failure; V129 qualified and installed
+
+[Open Spread & Totals](latest.html#owner-attempt-status) · [Sanitized execution evidence](owner-status-v129.json) · [Operational phone card](graphics/fbs_v129_execution_status.png)
+
+**V128 ran and failed before fitting.** The native supervisor observed exit 2 at **December 1, 2026, 11:14 a.m. Pacific**, after **8 minutes 4 seconds**. It recorded **zero new base fits, zero calibrations, zero reused fit states and zero new forecast rows**. Two source calls completed. Traversal of selected-input metadata exceeded a fixed container-count bound, and final return creation encountered the same bound. **The latest verified scientific return remains V125.** The native exit and delivery-failure digests are retained in the sanitized status file.
+
+**V129 is qualified and installed.** Native qualification completed December 1 at **11:51 a.m. Pacific**, followed by verified installation at **11:51:34 a.m. Pacific**. All **154 native regression tests** passed (33 new and 121 changed or retained), alongside the archive self-test and exact-runtime parent/child check. The engineering fixture fitted six tiny models and 12 calibration components; preparation launched zero owner research runs and produced zero new owner fits. Physical qualification used c7i.4xlarge, with fixture coverage for all four configured sizes. Sustained scientific occupancy remains unproved. The repair addresses large metadata traversals, measured parent finalization, completed-artifact verification and progress reporting for the interaction branch. The requested policy is **no wall-time limit**, with the **USD 200 compute guard**, stall detection, cancellation and safe CPU/memory admission retained. Supported c7i sizes remain 2xlarge, 4xlarge, 8xlarge and 12xlarge, with a hard ceiling of 42 workers.
+
+The registered additional research branch contains **at most 28 base fits**: 14 weather-by-opponent challengers and up to 14 availability challengers, conditional on adequate authentic source support. It keeps a separate checkpoint namespace and requires a completed comparison before replacing an incumbent. Missing availability reports remain unknown. Training uses 2024–2025; 2026 is explicitly **exposed development selection** for this spread/totals branch. No new gain or 70% result is claimed.
+
+The incomplete V126 work remains preserved at known lower bounds of **103 base fits and 206 calibration components**, with one unresolved optimizer. The combined weather/frontier selection did not finish. The saved weather-inclusive CatBoost winner remains **690/891 (77.44%)**; the same-family weather spread comparison remains **453/854 versus 421/854**. Those are earlier exposed-season results, not results from V128 or the next V129 owner run.
+
+**All 902 saved games, 495 qualified native-contract alternatives, and six original phone cards retain their exact earlier bytes and source clocks.** Forecast inputs remain November 30 at 4:05 p.m. Pacific, and the market capture remains 4:35 p.m. Pacific. Quotes remain stale and nonexecutable. The new phone card reports execution status only. Native Kalshi positions remain YES or NO under exact threshold terms; historical sportsbook refunds keep their separate grading.
+
+Source publication, hosted deployment, owner execution and scientific acceptance remain separate. All earlier dated evidence follows unchanged.
+<!-- FBS_V129_CURRENT_STATUS_END -->
+
+---
+
 <!-- FBS_V128_CURRENT_STATUS_BEGIN -->
 # Latest inspected execution: V127 blocked on memory; V128 installed
 
