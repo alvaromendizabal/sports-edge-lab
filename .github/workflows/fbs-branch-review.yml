@@ -53,6 +53,8 @@ jobs:
           python tests/test_fbs_spread_totals_public.py
           python examples/fbs_contracts/spread_totals/build_verified_return_board.py --data docs/fbs/spread-totals/verified-return-v124.json --check
           python tests/test_fbs_verified_return_public.py
+          python examples/fbs_contracts/spread_totals/build_v126_replay_board.py --data docs/fbs/spread-totals/verified-replay-v126.json --check
+          python tests/test_fbs_v126_replay_public.py
           python examples/fbs_contracts/spread_totals/export_week.py --data docs/fbs/spread-totals/board.json --output docs/fbs/spread-totals --check
           node tests/fbs_v079_logic.test.cjs
           node tests/fbs_v090_logic.test.cjs
@@ -127,6 +129,7 @@ jobs:
           node tests/fbs_v101_browser.test.cjs
           node tests/fbs_v116_browser.test.cjs
           node tests/fbs_spread_totals_browser.test.cjs
+          node tests/fbs_v126_replay_browser.test.cjs
           node examples/fbs_contracts/tests/test_dashboard_browser.cjs
           node examples/fbs_contracts/tests/test_recovery_browser.cjs
           node examples/fbs_contracts/tests/test_season_browser.cjs
@@ -211,6 +214,7 @@ jobs:
             ${{ runner.temp }}/fbs-screenshots/FBS_V116_BROWSER_RECEIPT.json
             ${{ runner.temp }}/fbs-screenshots/FBS_SPREAD_TOTALS_*.png
             ${{ runner.temp }}/fbs-screenshots/FBS_SPREAD_TOTALS_BROWSER_RECEIPT.json
+            ${{ runner.temp }}/fbs-screenshots/FBS_SPREAD_TOTALS_V126_BROWSER_RECEIPT.json
           if-no-files-found: error
           retention-days: 14
       - name: Preserve historical desktop and mobile evidence views

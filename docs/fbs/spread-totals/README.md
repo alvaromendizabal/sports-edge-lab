@@ -1,3 +1,31 @@
+# FBS Spread & Totals · verified November 30 Pacific replay
+
+[Open the current analytical board](latest.html) · [Public snapshot](verified-replay-v126.json) · [All 902 games (CSV)](verified-v126-all-games.csv) · [Preserved V124 board](verified-v124.html)
+
+The V126 executable is installed and qualified. This page is a **zero-fit replay of the saved V125 research**, using forecast inputs through **November 30, 2026 at 4:05:46 p.m. PST**, the **4:35:23 p.m. PST** market capture, and a **5:31:42 p.m. PST** replay (December 1 at 00:05:46, 00:35:23 and 01:31:42 UTC, respectively). Publication has not refreshed those sources or launched the new owner campaign. All **902 observed games**, including **891 completed** and **11 upcoming** (**10 this week**), remain visible.
+
+The selected straight-up winner is a weather-interaction CatBoost distribution: **690/891 correct, 77.44%**. Its matched control scored 665/891. Winner probabilities are derived from margin distributions; separate winner-target calibration is unverified. The historical spread accuracy leader is **461/854, 53.98%**, with 13 sportsbook refunds separate; its TensorFlow state remains held for current inference after quote-timing sensitivity. The current eligible spread distribution is ExtraTrees, **418/854, 48.95%**. The totals accuracy leader is opponent-adjusted linear, **455/867, 52.48%**; the probability-quality total role is a different ExtraTrees model. All objective leaders, model-family descriptions and aggregate input counts appear on the board.
+
+These are **exposed-2026 selection results**, using 2024/2025 training and calibration. The historical contract comparisons use sportsbook terms and do not establish native Kalshi accuracy or realized returns. The one-correct-game total improvement over 454/867 has a conditional week-clustered 95% interval of approximately **−5.73 to +6.21 percentage points**. That interval does not adjust for model selection. The **70% spread/total target remains unmet**.
+
+The public contract view retains **495 qualified native Kalshi alternatives**, with **10 primary spread and 10 primary total YES/NO positions**; 216 other observed game bindings remain unqualified. Source prices are stale and none is presented as executable. Fees and net-return rankings remain unavailable. Upcoming forecasts are several days early, outside a separately validated T60 issue horizon. Army–Navy remains visible without a qualified observed spread or total contract. Point and winner models may disagree because their objectives are selected independently.
+
+Historical reconstructed weather covers **2,698/2,756 games (97.90%)**. Later archive retrieval does not establish original pregame possession. Upcoming fitted T60 weather is **0/11**; 10 extended advisories are descriptive, not replacements for fitted features. Authentic pregame availability captures for **29 completed 2026 games, both teams**, were restored from an omitted source index. This source preparation is **not** evidence of player-availability inputs in the displayed saved models. The gated new availability arm belongs to the next owner run.
+
+The saved V125 execution completed **72 new weather fits and 144 calibration components**, reusing **72 opponent fits**. Stages 14–51 were explicitly deferred by the finite plan; stage numbers are workflow IDs, not percentages. Finalization proceeded at stages 52–53 while recorded failures remained visible. V126 repaired the custody and output adapters, but preparation is not completion of that deferred science.
+
+The next installed execution supports **c7i.2xlarge, 4xlarge, 8xlarge and 12xlarge**, memory/CPU-bounded workers up to 42, a **six-hour default wall limit** and **USD 200 compute guard**. Its registered frontier allows at most 140 base fits, including the conditional availability arm, within the full campaign ceiling of 340; those are ceilings, not completed-fit counts. The main run is launched by the owner.
+
+Six new deterministic **1290 × 2796 phone PNGs** cover evidence, source/run status and all 11 upcoming games. They contain selected rounded outputs, exact YES/NO positions and explicit clocks. Private recipes, full feature lists, source payloads, cloud paths and model states remain excluded. Earlier dated files and routes are preserved. Source publication, exact-source hosting and scientific execution remain distinct.
+
+Reproduce this public projection with `build_v126_replay_board.py`, `render_v126_phone_cards.py` and the exact-commit `export_verified_site.py`. The prior builder now renders the byte-preserved `verified-v124.html` snapshot.
+
+## Preserved November 30 publication record
+
+The following text describes its original dated state. Its historical statements are not the current V126 replay status.
+
+---
+
 # FBS Spread & Totals · verified November 30 return
 
 [Open the latest analytical board](latest.html) · [Sanitized snapshot](verified-return-v124.json) · [All 11 upcoming games](verified-v124-upcoming.csv) · [iPhone graphics](latest.html#graphics)

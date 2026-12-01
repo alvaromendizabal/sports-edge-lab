@@ -12,10 +12,10 @@ from pathlib import Path
 import struct
 
 if __package__:
-    from . import build_verified_return_board as current
+    from . import build_v126_replay_board as current
     from . import export_site as legacy
 else:
-    import build_verified_return_board as current
+    import build_v126_replay_board as current
     import export_site as legacy
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -27,10 +27,10 @@ def require(value, message):
 
 def export(commit, output):
     output = Path(output).resolve()
-    for name in ("build_verified_return_board.py", "verified_return_board.html.in", "render_verified_phone_cards.py", "export_verified_site.py"):
+    for name in ("build_v126_replay_board.py", "v126_replay_board.html.in", "render_v126_phone_cards.py", "export_verified_site.py"):
         rel = "examples/fbs_contracts/spread_totals/" + name
         require(legacy.committed(commit, rel) == (ROOT / rel).read_bytes(), "current helper differs from exact commit")
-    raw = legacy.committed(commit, BOARD + "verified-return-v124.json")
+    raw = legacy.committed(commit, BOARD + "verified-replay-v126.json")
     data = current.validate(json.loads(raw))
     page = legacy.committed(commit, BOARD + "latest.html")
     require(current.build(data).encode() == page, "current page differs from reviewed snapshot")
@@ -44,19 +44,19 @@ def export(commit, output):
     receipt_path = output / "published-snapshot.json"
     receipt = json.loads(receipt_path.read_text())
     receipt["prior_dashboard_snapshot"] = {key: receipt[key] for key in ("source_json_sha256","science_sha256","release","clocks","population")}
-    receipt.update(schema="fbs.spread-totals.verified-return-static-export.v1",
+    receipt.update(schema="fbs.spread-totals.verified-replay-static-export.v126",
                    primary_dashboard_source=BOARD+"latest.html", canonical_dashboard_path="spread-totals/latest.html",
                    root_redirect_target="spread-totals/latest.html", source_json_sha256=hashlib.sha256(raw).hexdigest(),
                    science_sha256=hashlib.sha256(json.dumps({k:v for k,v in data.items() if k not in {"graphics","publication"}},sort_keys=True,separators=(",",":")).encode()).hexdigest(),
                    release=data["release"], clocks={k:data[k] for k in ("snapshot_utc","forecast_input_cutoff_utc","market_capture_utc")},
                    population=data["population"], scientific_status=data["science"]["status"],
-                   verified_owner_return_sha256=data["provenance"]["return_sha256"])
-    receipt["source_preparation_as_of"]=data["source_preparation"]["as_of"]
+                   saved_owner_release="V125", preparation_release="V126", new_v126_owner_fits=0)
+    receipt["source_preparation"]={"availability_2026_games_restored":29,"used_by_displayed_models":False}
     receipt["current_forecast_qualification"]={
-        "audit_as_of":data["forecast_audit"]["as_of"],
-        "status":data["forecast_audit"]["status"],
-        "current_spread_primary_rank_eligible":data["coverage"]["current_spread_primary_rank_eligible"],
-        "withheld_spread_alternatives":data["coverage"]["kalshi_withheld_quote_timing"],
+        "audit_as_of":data["snapshot_utc"],
+        "status":"CURRENT_ELIGIBLE_REPLAY_WITH_EARLY_HORIZON_AND_STALE_PRICE_QUALIFICATIONS",
+        "current_spread_primary_rank_eligible":data["coverage"]["primary_spreads"],
+        "current_roles":data["current_roles"],
         "remaining_structural_probability_contracts":data["coverage"]["kalshi_probability_qualified"],
         "current_horizon_validated":False,
         "historical_spread_result_changed":False,

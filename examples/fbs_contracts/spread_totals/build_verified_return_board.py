@@ -138,7 +138,7 @@ def main():
     parser.add_argument("--output", type=Path)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    output = args.output or args.data.with_name("latest.html")
+    output = args.output or args.data.with_name("verified-v124.html")
     result = build(json.loads(args.data.read_text()))
     if args.check:
         require(output.read_text() == result, "rendered page differs from dated public snapshot")
