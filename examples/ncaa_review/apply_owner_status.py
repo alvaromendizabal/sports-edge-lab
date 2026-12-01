@@ -67,7 +67,7 @@ def notice(capsule, *, retained=False):
         '<p>Execution ended December 1 at 12:28 p.m. Pacific. The next executable remains unqualified. '
         'Game observations remain at December 1, 11:15 a.m. Pacific: <strong>3,990 visible games; '
         '712 this week.</strong> This status correction creates no forecasts or new source observations.</p>' + \
-        historical + '</section>' + END)
+        historical + '</section>' + END).replace('<p>', '<p style="color:inherit">')
 
 
 def apply(folder, capsule, expected_publication_sha256):

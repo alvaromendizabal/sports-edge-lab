@@ -8,8 +8,10 @@
     "new_fits": 0,
     "new_forecasts": 0,
     "new_source_requests": 0,
+    "phone_preview_status": "R58_MAIN_FAILED_REPAIR_PENDING",
     "saved_game_json_and_embedded_data_unchanged": true,
     "source_cutoff_unchanged": true,
+    "static_phone_render": "ACTUAL_SAVED_DATA_SVG_RENDERED_BY_INKSCAPE_AND_VISUALLY_REVIEWED",
     "status": "FAILED_RESUMABLE_SUCCESSOR_QUALIFICATION_PENDING",
     "website_deployment_performed": false
   },
@@ -31943,8 +31945,8 @@
       "sha256": "c7c9bdf6faea71eb6fe4cd9cd5267a4ee2ee5929ddc95b9c9dc16176ca4f38e9"
     },
     "jmac.html": {
-      "bytes": 8298816,
-      "sha256": "7bc85a7c332be6f130c6f5409deee9b0f0e013b72cac066a3e37da2099599605"
+      "bytes": 8298882,
+      "sha256": "544daf8f15e675e172bb26bd576deafd1e13f34172610ce84750e6ced6c8fb5b"
     },
     "jmac_latest.json": {
       "bytes": 8274648,
@@ -31955,12 +31957,12 @@
       "sha256": "818ec1d23e1d7701ed4c1d37896a1bb2538a03c8e0a7e052b3158ed7e956bdac"
     },
     "jmac_sample.png": {
-      "bytes": 307092,
-      "sha256": "4178964e2b1fdf945a970c3df46790168df1da9278aac3fd8dfa3ca889d1dcde"
+      "bytes": 307312,
+      "sha256": "2d2ca5458dc0e14e71cd7a79d3fd32cc48fec19cafa8f472420a770e19d643f8"
     },
     "jmac_sample.svg": {
-      "bytes": 5843,
-      "sha256": "9b65ea5f4f27bb7dba3516d6b0309a1ad5a2ecb3776e3200fa1639831275146c"
+      "bytes": 5849,
+      "sha256": "6c5a501e2e43ccf6c36f5103e3cc8a01f6ebc6b2507fb1ef53e9691c915126a7"
     },
     "owner_status_latest.json": {
       "bytes": 5258,
