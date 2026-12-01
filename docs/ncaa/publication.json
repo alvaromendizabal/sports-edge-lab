@@ -15,20 +15,20 @@
       "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
     },
     "jmac_presentation.js": {
-      "bytes": 18615,
-      "sha256": "fbae084eeaa25c1e3fff0d652bbfa9b4f6bc004078b58c1dca7ad220a8b77adb"
+      "bytes": 20207,
+      "sha256": "818ec1d23e1d7701ed4c1d37896a1bb2538a03c8e0a7e052b3158ed7e956bdac"
     },
     "jmac_sample.png": {
-      "bytes": 280074,
-      "sha256": "8cbed630c19c4b42b4ec71f52b7de75598d6436323bf006bb153a671c1717e94"
+      "bytes": 307337,
+      "sha256": "2c8d8aa6b98e9bbd3efd926ae8dafb758a275d3d08468ae745da9245c3fe637f"
     },
     "jmac_sample.svg": {
-      "bytes": 4828,
-      "sha256": "1e84edb29b14ae061c63038e50219096094c336565374c38f28376beccc5cd51"
+      "bytes": 5832,
+      "sha256": "688b609021cc6e60321472d329d40e1af42afa925edbe07b0aa7807a4a4933b3"
     },
     "jmac_verification.json": {
-      "bytes": 61773,
-      "sha256": "4ed45133eee87feb50e62d262e2f19fb7a3f4ef7cb4e64fea0154e89f7ddcbe5"
+      "bytes": 62159,
+      "sha256": "6d05a1a05f6a9aa25030055d1292cc84cb0793ea9e51d3b813832c9ab24bc837"
     },
     "spread_totals.html": {
       "bytes": 283040,
@@ -232,15 +232,27 @@
     "current_release_publication_receipt_scope": "EXTERNAL_TO_PREPARED_ARTIFACT",
     "execution_readiness_changed_by_adapter": false,
     "fixed_review_source_status_labels": true,
-    "fixtures_passed": 15,
+    "fixtures_passed": 16,
     "known_source_rows_and_clocks_unchanged": true,
     "module": "jmac_presentation.js",
     "png_and_svg_downloads": true,
     "preparation_metadata_changed_without_science": true,
+    "saved_contract_horizon_cutoff_issue_time_and_model_metadata_visible": true,
     "semantics": "MOST_LIKELY_SIDE_SEPARATE_FROM_SAVED_BEST_RETURN_AT_OBSERVED_PRICES",
     "static_phone_card_reviewed": true
   },
   "release": "V13 NCAA Spread & Totals \u00b7 R57 failed execution / R58 in qualification",
+  "repository_entry": {
+    "bytes": 4905215,
+    "current_execution_status": "spread_totals.html",
+    "current_game_board": "jmac.html",
+    "current_navigation_wrapper_only": true,
+    "historical_content_unchanged_by_navigation_update": true,
+    "path": "docs/ncaa/index.html",
+    "role": "HISTORICAL_RESEARCH_WITH_CURRENT_BOARD_LINKS",
+    "sha256": "97425d236c27c23598f0bdf486c5824131096eef0ad2de9d3a8049efba228f83",
+    "sites_root_alias_is_separate": true
+  },
   "schema": "sel.ncaa.r58.publication_status.v1",
   "status": "PREPARED_ARTIFACT_WITH_RUNTIME_SERVING_CONTEXT_AND_EXTERNAL_RECEIPTS"
 }

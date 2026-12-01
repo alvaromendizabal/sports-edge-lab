@@ -172,6 +172,25 @@ test('phone SVG preserves the two decisions, net, fee, source and quote clock', 
   assert.match(svg, /Source observed: Nov 30, 2026 · 10:00 a\.m\. PT/);
   assert.match(svg, /width="1080" height="1920"/);
 });
+test('preferred contracts retain saved horizons, cutoffs, strike and model identities in HTML and phone exports', () => {
+  const p = position();
+  p.forecast_horizon = 'Recorded early issue';
+  p.feature_cutoff = '2026-11-30T18:45:00Z';
+  p.forecast_issued_at = '2026-11-30T18:50:00Z';
+  const data = payload(card(p)), before = JSON.stringify(data);
+  const html = P.positionHtml(p, 'Spread'), svg = P.cardSvg(data.games[0], data);
+  assert.match(html, /saved horizon Recorded early issue/);
+  assert.match(html, /Feature cutoff 2026-11-30T18:45:00Z/);
+  assert.match(html, /forecast issued 2026-11-30T18:50:00Z/);
+  assert.match(svg, /Strike: &gt; 7 · Saved horizon: Recorded early issue/);
+  assert.match(svg, /Spread model: invented-model/);
+  assert.match(svg, /invented-spread/);
+  assert.equal(JSON.stringify(data), before);
+  delete p.forecast_horizon;
+  assert.equal(P.forecastHorizon(p), 'T−60 min (nominal)');
+  p.horizon_minutes = null;
+  assert.equal(P.forecastHorizon(p), 'Unavailable');
+});
 test('untrusted labels and propositions are escaped as text', () => {
   const p = position(); p.proposition = '<script>invented</script>';
   p.model_id = '<img src=x onerror=alert(1)>';
