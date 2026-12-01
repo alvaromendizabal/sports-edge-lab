@@ -5,8 +5,16 @@
       "bytes": 8308,
       "sha256": "329ca4e68ad4195105c5e45cc9533308c9f1cf500325f2fffe711564862d13e9"
     },
+    "actual_prepare_envelope_receipt": {
+      "bytes": 8327,
+      "sha256": "e78c41d997acbfeea54a4b3a20fa7601e5d92914d7b237797f20abd24f23f909"
+    },
+    "actual_prepare_only_receipt": {
+      "bytes": 6566,
+      "sha256": "ac2a75d1bd8af99ccd46143ff3f809389a1b0dfd65fb8c872ef0f82cfc41b6ef"
+    },
     "cases_verified": 773,
-    "exact_command_prepare": "OBSERVED_FAILED_OR_DEFERRED_NO_AUTHENTICATED_COMPLETION_RECEIPT",
+    "exact_command_prepare": "PASS_PREPARATION_ONLY",
     "native_receipt": {
       "bytes": 511009,
       "sha256": "b6900aed57e47e20c883322e02ec7c86f2e2ad1550d5270205bba87417f0a81a"
@@ -15,29 +23,31 @@
     "source_sha256": "5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28"
   },
   "fresh_game_cards": {
-    "capture_label_pacific": "Nov 30 \u00b7 4:32 p.m. PT",
-    "current_week_games": 709,
+    "capture_label_pacific": "Dec 1 · 11:15 a.m. PT",
+    "current_week_games": 712,
     "full_official_census_verified": false,
-    "known_games": 3913,
+    "known_games": 3990,
     "model_forecasts": 0,
-    "source_capture_completed_at": "2026-12-01T00:32:22.094621Z",
+    "normalized_current_week_games": 709,
+    "source_capture_completed_at": "2026-12-01T19:15:30.818881Z",
     "source_request_coverage": {
-      "captured_source_dates": 4,
+      "captured_source_dates": 74,
       "planned_source_dates": 74,
-      "status": "PARTIAL_SOURCE_CAPTURE",
-      "uncaptured_source_dates": 70
+      "status": "PLANNED_SOURCE_CAPTURE_COMPLETE_OFFICIAL_CENSUS_UNVERIFIED",
+      "uncaptured_source_dates": 0
     },
     "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
     "summary_pin": {
-      "bytes": 7882483,
-      "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
+      "bytes": 8274648,
+      "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
     },
+    "unqualified_current_week_games": 3,
     "url": "jmac.html"
   },
   "new_fits": 0,
   "new_forecasts": 0,
   "owner_return_replaced_with_failed_attempt": false,
-  "prepared_at": "2026-12-01T07:49:55Z",
+  "prepared_at": "2026-12-01T19:34:32.637098+00:00",
   "prior_publication_preserved": "publication-history/v61-20261130/",
   "raw_private_source_included": false,
   "retained_game_rows_sha256": "acf8b1b879793e5b59df1198507695174fce8b78e3ca45f4f8fea22289a26bda",

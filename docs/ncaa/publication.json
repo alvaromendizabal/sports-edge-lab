@@ -1,62 +1,62 @@
 {
-  "artifact_prepared_at": "2026-12-01T04:30:15.740198+00:00",
+  "artifact_prepared_at": "2026-12-01T19:34:32.637098+00:00",
   "audience": "PUBLIC_UNCHANGED",
   "current_assets": {
     "index.html": {
-      "bytes": 7905390,
-      "sha256": "f3f7e17294bbdddb1093759af65e86e52c9faf07265698455f1339afebc83f9a"
+      "bytes": 8292422,
+      "sha256": "d92ce6ce8af3c669e6d26eae10c14eb1e4fe96c85686604840c72f92eaacca0a"
     },
     "jmac.html": {
-      "bytes": 7905390,
-      "sha256": "f3f7e17294bbdddb1093759af65e86e52c9faf07265698455f1339afebc83f9a"
+      "bytes": 8292422,
+      "sha256": "d92ce6ce8af3c669e6d26eae10c14eb1e4fe96c85686604840c72f92eaacca0a"
     },
     "jmac_latest.json": {
-      "bytes": 7882483,
-      "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
+      "bytes": 8274648,
+      "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
     },
     "jmac_presentation.js": {
       "bytes": 20207,
       "sha256": "818ec1d23e1d7701ed4c1d37896a1bb2538a03c8e0a7e052b3158ed7e956bdac"
     },
     "jmac_sample.png": {
-      "bytes": 307337,
-      "sha256": "2c8d8aa6b98e9bbd3efd926ae8dafb758a275d3d08468ae745da9245c3fe637f"
+      "bytes": 307092,
+      "sha256": "4178964e2b1fdf945a970c3df46790168df1da9278aac3fd8dfa3ca889d1dcde"
     },
     "jmac_sample.svg": {
-      "bytes": 5832,
-      "sha256": "688b609021cc6e60321472d329d40e1af42afa925edbe07b0aa7807a4a4933b3"
+      "bytes": 5843,
+      "sha256": "9b65ea5f4f27bb7dba3516d6b0309a1ad5a2ecb3776e3200fa1639831275146c"
     },
     "jmac_verification.json": {
-      "bytes": 62159,
-      "sha256": "6d05a1a05f6a9aa25030055d1292cc84cb0793ea9e51d3b813832c9ab24bc837"
+      "bytes": 1448440,
+      "sha256": "59f8b5f2e29c98ab02e93a7f8a9642c5fc3856cd2845cccf2d0bbccd1c44d8be"
     },
     "spread_totals.html": {
-      "bytes": 283040,
-      "sha256": "4a5b6fbde3e2a6a6ab4c4f3f00db823c336ac2b1bbc3c9f7151517d2da12f6c0"
+      "bytes": 283997,
+      "sha256": "288144d2753403b93c0be11c0b390936dc5087e606c1a9a6e40543cbfddeb88c"
     },
     "spread_totals_desktop.png": {
-      "bytes": 199951,
-      "sha256": "b46b0925238c652656000a5c89e6a58b13677b3cfb34ae3be2e3102e36925e87"
+      "bytes": 194872,
+      "sha256": "3153da9694e78cc57c75eee7fd9752958b57499232012ea19edad8f0dfe7dac1"
     },
     "spread_totals_desktop.svg": {
-      "bytes": 3956,
-      "sha256": "79dea641bac4fa0347eb4f2e8e02bda79d030e3bfa395d731d9d813a6b3eb9c4"
+      "bytes": 3876,
+      "sha256": "34e30802d50f14c6f857160568494dc30e7d4e6ffd6089df9a1fcc8ab48acc47"
     },
     "spread_totals_latest.json": {
-      "bytes": 63025,
-      "sha256": "36cba212c48443f9a429d02991d5961afa27472533809e299ac0a4fb6bacbe50"
+      "bytes": 64969,
+      "sha256": "38321d413d09742a3b1040dfdd2cb21d68a91aa9178564a4406a3bece90dd48b"
     },
     "spread_totals_phone.png": {
-      "bytes": 738455,
-      "sha256": "a4aea01a619d176c39a113a8a3eb18c8a4d5888f90dba98817f9647831eef01a"
+      "bytes": 735506,
+      "sha256": "225f1470986dd71ee72f6b906185b19e37271621b206fd4b932902844e94ec03"
     },
     "spread_totals_phone.svg": {
-      "bytes": 4096,
-      "sha256": "4491a82a6640485403b10a32106b60fa252a60332bd467bece60cd598b49d95a"
+      "bytes": 4021,
+      "sha256": "6e0fdaa7cc32667fea4875498cadf589dae6c5eb10f6829affaa4da8e1babf7d"
     },
     "spread_totals_verification.json": {
-      "bytes": 2363,
-      "sha256": "0e5dbb79ed24d01d4305cdc8e6556effefe7cb9b7d5a8d575390d8f117758a8e"
+      "bytes": 2748,
+      "sha256": "9cfb3a8d4e473e12715c0a14f412329326ca3ea3fa663a7925437ab001a54d2f"
     }
   },
   "current_model_forecasts": 0,
@@ -132,7 +132,7 @@
   },
   "current_publication": {
     "artifact_preparation_status": "PREPARED_STATIC_PUBLIC_ARTIFACT",
-    "artifact_prepared_at": "2026-12-01T07:49:55Z",
+    "artifact_prepared_at": "2026-12-01T19:34:32.637098+00:00",
     "canonical_current_routes": [
       "/",
       "/index.html",
@@ -181,25 +181,27 @@
     "serving_context_policy": "Observe HTTPS canonical origin and current route in the browser. Other origins or routes are preview/repository copies; this does not assert that the canonical release is unpublished.",
     "source_history_url": "https://github.com/alvaromendizabal/sports-edge-lab/commits/main/docs/ncaa/spread_totals.html"
   },
-  "engineering_preparation_status": "NATIVE_AND_PACKAGING_VERIFIED_LAUNCH_UNQUALIFIED",
+  "engineering_preparation_status": "PREPARE_QUALIFIED_DELIVERY_PUBLICATION_PENDING",
   "fresh_game_cards": {
-    "capture_label_pacific": "Nov 30 \u00b7 4:32 p.m. PT",
-    "current_week_games": 709,
+    "capture_label_pacific": "Dec 1 · 11:15 a.m. PT",
+    "current_week_games": 712,
     "full_official_census_verified": false,
-    "known_games": 3913,
+    "known_games": 3990,
     "model_forecasts": 0,
-    "source_capture_completed_at": "2026-12-01T00:32:22.094621Z",
+    "normalized_current_week_games": 709,
+    "source_capture_completed_at": "2026-12-01T19:15:30.818881Z",
     "source_request_coverage": {
-      "captured_source_dates": 4,
+      "captured_source_dates": 74,
       "planned_source_dates": 74,
-      "status": "PARTIAL_SOURCE_CAPTURE",
-      "uncaptured_source_dates": 70
+      "status": "PLANNED_SOURCE_CAPTURE_COMPLETE_OFFICIAL_CENSUS_UNVERIFIED",
+      "uncaptured_source_dates": 0
     },
     "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
     "summary_pin": {
-      "bytes": 7882483,
-      "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
+      "bytes": 8274648,
+      "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
     },
+    "unqualified_current_week_games": 3,
     "url": "jmac.html"
   },
   "fresh_source_capture_claimed": true,
@@ -233,15 +235,16 @@
     "execution_readiness_changed_by_adapter": false,
     "fixed_review_source_status_labels": true,
     "fixtures_passed": 16,
-    "known_source_rows_and_clocks_unchanged": true,
+    "known_source_rows_and_clocks_unchanged": false,
     "module": "jmac_presentation.js",
     "png_and_svg_downloads": true,
     "preparation_metadata_changed_without_science": true,
     "saved_contract_horizon_cutoff_issue_time_and_model_metadata_visible": true,
     "semantics": "MOST_LIKELY_SIDE_SEPARATE_FROM_SAVED_BEST_RETURN_AT_OBSERVED_PRICES",
-    "static_phone_card_reviewed": true
+    "static_phone_card_reviewed": true,
+    "verified_source_refresh_preserves_prior_history": true
   },
-  "release": "V13 NCAA Spread & Totals \u00b7 R57 failed execution / R58 in qualification",
+  "release": "V13 NCAA Spread & Totals · R57 failed execution / R58 in qualification",
   "repository_entry": {
     "bytes": 4905215,
     "current_execution_status": "spread_totals.html",

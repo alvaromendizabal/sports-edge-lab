@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
   <title id="title">NCAA Spread &amp; Totals — November 30–December 6, 2026</title>
-  <desc id="description">709 source-union matchups: 361 men and 348 women. Zero qualified current forecasts. Latest partial capture November 30 at 4:32 p.m. Pacific: four of 74 responses, with 70 gaps. Individual source clocks remain preserved. R57 failed before fitting; R56 verified work is retained. R58 passed 773 native engineering checks and the actual return-packaging check. Its exact command-preparation check stopped before research and did not establish launch readiness. The owner command remains unavailable; current model forecasts remain unavailable.</desc>
+  <desc id="description">R58 passed 773 native engineering checks, return-packaging verification and the exact guarded launch-preparation check. Final owner-delivery publication is pending; the user launches the main research campaign. The December 1 source-only capture completed all 74 planned date/league requests. There are zero new research fits and zero qualified current forecasts. 712 visible week matchups: 709 normalized and 3 unresolved. Official completeness remains unverified.</desc>
   <rect width="1600" height="900" fill="#f5f6f2"/>
   <rect width="1600" height="323" fill="#102b38"/>
   <g font-family="Inter,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
@@ -10,14 +10,14 @@
     <text x="70" y="274" fill="#cbdce3" font-size="24">Dated captured schedule · complete current coverage remains unverified</text>
     <rect x="1148" y="79" width="380" height="155" rx="16" fill="#254654"/>
     <text x="1175" y="119" fill="#d8efb0" font-size="20" font-weight="700">NEXT RELEASE / R58</text>
-    <text x="1175" y="162" fill="#fff" font-size="26" font-weight="600">Launch check incomplete</text>
-    <text x="1175" y="203" fill="#cbdce3" font-size="20">773 checks + packaging verified</text>
+    <text x="1175" y="162" fill="#fff" font-size="23" font-weight="600">Launch preparation verified</text>
+    <text x="1175" y="203" fill="#cbdce3" font-size="20">Delivery publication pending</text>
 
     <rect x="68" y="365" width="1464" height="195" rx="18" fill="#fff" stroke="#dce4e7"/>
     <path d="M434 396V528M800 396V528M1166 396V528" stroke="#dce4e7"/>
-    <text x="101" y="472" fill="#142431" font-size="85" font-weight="650">709</text>
+    <text x="101" y="472" fill="#142431" font-size="85" font-weight="650">712</text>
     <text x="101" y="520" fill="#5b6b77" font-size="23">Captured matchups</text>
-    <text x="467" y="472" fill="#142431" font-size="85" font-weight="650">361</text>
+    <text x="467" y="472" fill="#142431" font-size="85" font-weight="650">364</text>
     <text x="467" y="520" fill="#5b6b77" font-size="23">Men · dated rows</text>
     <text x="833" y="472" fill="#142431" font-size="85" font-weight="650">348</text>
     <text x="833" y="520" fill="#5b6b77" font-size="23">Women · dated rows</text>
@@ -26,15 +26,15 @@
 
     <rect x="68" y="596" width="711" height="194" rx="16" fill="#eee6d6"/>
     <text x="99" y="642" fill="#7c5c2b" font-size="18" font-weight="700" letter-spacing="2">SOURCE CUTOFF</text>
-    <text x="99" y="688" fill="#513e23" font-size="30" font-weight="600">Nov 30, 2026 · 4:32 p.m. Pacific</text>
-    <text x="99" y="733" fill="#6c593b" font-size="23">Partial capture: 4 of 74 source responses.</text>
-    <text x="99" y="765" fill="#6c593b" font-size="23">70 gaps · 3,913 known games retained.</text>
+    <text x="99" y="688" fill="#513e23" font-size="30" font-weight="600">Dec 1, 2026 · 11:15 a.m. Pacific</text>
+    <text x="99" y="733" fill="#6c593b" font-size="23">74 of 74 source responses captured.</text>
+    <text x="99" y="765" fill="#6c593b" font-size="23">3,990 visible games · 3 unresolved TBD.</text>
     <rect x="811" y="596" width="721" height="194" rx="16" fill="#e7eeec"/>
     <text x="843" y="642" fill="#405c5e" font-size="18" font-weight="700" letter-spacing="2">LATEST OBSERVED EXECUTION / R57</text>
     <text x="843" y="688" fill="#142431" font-size="30" font-weight="600">Recovery stopped before fitting</text>
     <text x="843" y="733" fill="#526773" font-size="23">0 new fits · R56 verified work retained</text>
     <text x="843" y="765" fill="#526773" font-size="23">Opponent quality + availability registered.</text>
     <text x="68" y="852" fill="#5b6b77" font-size="21">Men and women evaluated separately · No new champion or predictive improvement claimed</text>
-    <text x="1240" y="852" fill="#5b6b77" font-size="19">November 30 review</text>
+    <text x="1240" y="852" fill="#5b6b77" font-size="19">December 1 review</text>
   </g>
 </svg>

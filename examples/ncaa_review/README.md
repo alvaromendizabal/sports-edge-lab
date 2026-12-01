@@ -1,3 +1,26 @@
+## December 1, 2026: verified source refresh and downloaded review
+
+The current [JMac board](../../docs/ncaa/jmac.html) contains 3,990 observed games,
+3,274 completed games, and 712 matchups in November 30–December 6 Pacific.
+The 74 planned source-date/league captures completed. Of the week cards, 709 are
+strictly normalized source games and three retain authentic unresolved team
+identities. Official NCAA completeness and current model forecasts remain unproved.
+
+`refresh_observed_source.py` updates exact league/native-event observations while
+preserving prior source history and every saved forecast, contract and ranking.
+`update_verified_capture.py` verifies pinned source/prepare receipts and emits
+only the sanitized public projection. It cannot run the owner campaign.
+`export_standalone_jmac.py --output /chosen/path/review.html` compiles the saved
+board and adapter into a downloaded HTML with filters and PNG/SVG card controls;
+it does not retrieve new data or establish hosted deployment. The owner’s native
+post-render bridge remains available in `render_owner_jmac.py`.
+
+The exact R58 launch preparation passed with zero new owner executions or fits;
+final owner-delivery publication remains pending in this saved review. The earlier
+failed R57 execution and R56 partial scientific return retain their original status.
+
+---
+
 ## Complete shared status transport (November 16)
 
 `python3 -m examples.ncaa_review.public_shared_status` reconstructs both dated

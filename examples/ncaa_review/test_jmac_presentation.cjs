@@ -221,8 +221,8 @@ test('exact served script keeps all current rows visible and empty return sortin
   assert.match(nodes.get('net-return-board').innerHTML, /no qualified quoted-price and fee comparisons/);
   assert.equal(nodes.get('sort').option.disabled, true);
   assert.match(nodes.get('cards').innerHTML, /data-download-card/);
-  assert.match(nodes.get('cards').innerHTML, /Result not refreshed/);
-  assert.match(nodes.get('cards').innerHTML, /At last capture: scheduled/);
+  assert.match(nodes.get('cards').innerHTML, /Completed|Result not refreshed|Upcoming at review/);
+  assert.match(nodes.get('cards').innerHTML, /At last capture: (scheduled|completed)/);
   assert.doesNotMatch(nodes.get('cards').innerHTML, /Current pregame/);
   nodes.get('league').value = 'ncaaw'; vm.runInContext('render()', context);
   assert.equal(count(), data.games.filter(c => c.this_week_pacific && c.league === 'ncaaw').length);
@@ -231,7 +231,7 @@ test('exact served script keeps all current rows visible and empty return sortin
   assert.match(nodes.get('release').textContent, /^R58/);
   assert.doesNotMatch(nodes.get('release').textContent, /[0-9a-f]{64}|STATIC_PROJECTION/);
   assert.match(nodes.get('subtitle').textContent, /Review prepared.*PT/);
-  assert.match(nodes.get('source-last-observation').textContent, /Nov 30, 2026.*4:32 p\.m\. PT/);
+  assert.match(nodes.get('source-last-observation').textContent, /Dec 1, 2026.*11:15 a\.m\. PT/);
   assert.match(nodes.get('release-evidence').innerHTML, /Release source SHA-256/);
   assert.match(nodes.get('release-evidence').innerHTML, new RegExp(data.release_source_sha256));
   context.location.origin = new URL(data.source_projection.canonical_public_url).origin;
