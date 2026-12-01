@@ -886,24 +886,24 @@
       "sha256": "42a0818f15b9f16074c6d10c8ca07132d563b7fe347fe5478593ae2aa4c5dfa7"
     },
     "jmac.html": {
-      "bytes": 7902635,
-      "sha256": "25f296c9853eec41978f7e5e33de4e87ab33601f57ab173bc414064e7375c95a"
+      "bytes": 7903308,
+      "sha256": "0a78ca94cbf307ec18cb986521aa04ec1266c1527c4e0f550ff1eee8e2b0e3df"
     },
     "jmac_latest.json": {
-      "bytes": 7882271,
-      "sha256": "3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"
+      "bytes": 7882483,
+      "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
     },
     "jmac_presentation.js": {
-      "bytes": 15365,
-      "sha256": "4a3b122cfaf7189e45becfe1c278330ce3b5efe12846eb93a641cd6f81bd19e3"
+      "bytes": 16621,
+      "sha256": "a20a5edb19f96f652368e05fe3e86477e386e9b5330a15e003d0647cff61e818"
     },
     "jmac_sample.png": {
-      "bytes": 271950,
-      "sha256": "a39244616b91a1f98952024c2d9ebe21c661f844eb0f9c395f783ab937fd4350"
+      "bytes": 270155,
+      "sha256": "36ad3c07ea6bf0a0cf4b6b12e227dec235dd982d3bd4d365c4f4453fd990ad54"
     },
     "jmac_sample.svg": {
-      "bytes": 3988,
-      "sha256": "2d9a30809c3ad72255112850e91f70020c352e565ab3e015529cd51604211f32"
+      "bytes": 4508,
+      "sha256": "a3c7b711ba8fca3db71bc184dec677e8174a83be0d38244053c96652b283ea9c"
     }
   },
   "inference_calls": 0,
@@ -929,6 +929,42 @@
   "known_games": 3913,
   "model_forecasts": 0,
   "official_full_census_verified": false,
+  "pending_preparation_update": {
+    "all_game_rows_source_clocks_coverage_rankings_unchanged": true,
+    "current_public_data_pin": {
+      "bytes": 7882483,
+      "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
+    },
+    "native_receipt": {
+      "bytes": 511009,
+      "sha256": "b6900aed57e47e20c883322e02ec7c86f2e2ad1550d5270205bba87417f0a81a"
+    },
+    "new_owner_runs": 0,
+    "new_scientific_fits": 0,
+    "observed_prepare_check": {
+      "access_issue_is_proved_failure_cause": false,
+      "attempt": 5,
+      "authenticated_completion_receipt_available": false,
+      "cause": null,
+      "evidence_kind": "TOOL_OBSERVED_NOT_AN_AUTHENTICATED_COMPLETION_RECEIPT",
+      "exit_code": 1,
+      "follow_up_detail_retrieval_status": "ACCESS_BLOCKED",
+      "owner_launched": false,
+      "status": "STAGE_FAILED_OR_DEFERRED_NO_AUTOMATIC_RETRY",
+      "wall_seconds": 50.67939295100223
+    },
+    "owner_command_available": false,
+    "packaging_gate_receipt": {
+      "bytes": 8308,
+      "sha256": "329ca4e68ad4195105c5e45cc9533308c9f1cf500325f2fffe711564862d13e9"
+    },
+    "previous_public_data_pin": {
+      "bytes": 7882271,
+      "sha256": "3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"
+    },
+    "reviewed_at": "2026-12-01T07:49:55Z",
+    "status": "NATIVE_AND_PACKAGING_VERIFIED_LAUNCH_UNQUALIFIED"
+  },
   "presentation_adapter": {
     "browser_review_status": "PENDING",
     "browser_visual_review_performed": false,
@@ -942,18 +978,20 @@
     "missing_executable_price_fee_or_quote_time": "UNAVAILABLE",
     "module": "jmac_presentation.js",
     "module_pin": {
-      "bytes": 15365,
-      "sha256": "4a3b122cfaf7189e45becfe1c278330ce3b5efe12846eb93a641cd6f81bd19e3"
+      "bytes": 16621,
+      "sha256": "a20a5edb19f96f652368e05fe3e86477e386e9b5330a15e003d0647cff61e818"
     },
     "negative_best_return_disclosed": true,
     "new_scientific_fits": 0,
     "no_new_probabilities_prices_fees_or_rankings_created": true,
     "post_render_adapter": "examples/ncaa_review/apply_jmac_presentation.py",
     "publication_performed": false,
+    "readable_pacific_clocks_and_root_aliases_checked": true,
     "saved_data_bytes_unchanged": true,
+    "saved_data_bytes_unchanged_scope": "PRESENTATION_ADAPTER_ONLY; PREPARATION_METADATA_UPDATE_RECORDED_SEPARATELY",
     "saved_data_pin": {
-      "bytes": 7882271,
-      "sha256": "3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"
+      "bytes": 7882483,
+      "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
     },
     "saved_net_return_ranks_kept_separate_by_league": true,
     "schema": "sel.ncaa.public_jmac_presentation.v1",
@@ -972,7 +1010,13 @@
         1080,
         1920
       ],
-      "status": "PASS"
+      "sample_image_pin": {
+        "bytes": 270155,
+        "sha256": "36ad3c07ea6bf0a0cf4b6b12e227dec235dd982d3bd4d365c4f4453fd990ad54"
+      },
+      "status": "PASS",
+      "updated_release_label_and_pacific_source_clock_reviewed": true,
+      "updated_sample_is_unpriced_and_unforecast": true
     },
     "status": "SEMANTIC_FIXTURES_AND_SERVED_SCRIPT_PASS_STATIC_CARD_REVIEWED_BROWSER_PENDING"
   },
@@ -997,8 +1041,8 @@
     "official_census_constructed_from_source_union": false,
     "provider_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
     "publication_receipts": "Recorded separately after actual publication",
-    "release_label": "R58 \u00b7 native checks pending",
-    "release_note": "The current R58 source is sealed; native engineering checks and the exact prepare-only launch check are not yet verified. The main research run remains user-launched. This partial source capture preserves 4 of 74 date/league responses, 70 gaps, and zero qualified current forecasts.",
+    "release_label": "R58 \u00b7 launch check incomplete",
+    "release_note": "R58 passed 773 native engineering checks and the actual return-packaging check. Its exact command-preparation check stopped before research and did not establish launch readiness. The owner command remains unavailable; current model forecasts remain unavailable. The latest partial source capture still contains four of 74 date/league responses, 70 gaps, and zero qualified current forecasts. Each game retains its actual source clock.",
     "retained_public_games": 3910,
     "sample_card": {
       "event_id": "ncaaw:espn:event:401915770",

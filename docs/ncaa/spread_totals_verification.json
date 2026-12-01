@@ -1,37 +1,62 @@
 {
-  "schema": "sel.ncaa.r58.public_projection_verification.v1",
-  "status": "SEMANTIC_PROJECTION_VERIFIED_BROWSER_PENDING",
-  "prepared_at": "2026-12-01T04:30:15.740198+00:00",
-  "retained_game_rows_unchanged": true,
-  "retained_game_rows_sha256": "acf8b1b879793e5b59df1198507695174fce8b78e3ca45f4f8fea22289a26bda",
-  "new_forecasts": 0,
-  "new_fits": 0,
-  "raw_private_source_included": false,
-  "owner_return_replaced_with_failed_attempt": false,
-  "engineering": {
-    "source_sha256": "5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28",
-    "cases_verified": null
-  },
-  "prior_publication_preserved": "publication-history/v61-20261130/",
   "current_browser_qa": "PENDING",
-  "fresh_game_cards": {
-    "url": "jmac.html",
-    "known_games": 3913,
-    "current_week_games": 709,
-    "source_capture_completed_at": "2026-12-01T00:32:22.094621Z",
-    "capture_label_pacific": "Nov 30 \u00b7 4:32 p.m. PT",
-    "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
-    "full_official_census_verified": false,
-    "model_forecasts": 0,
-    "summary_pin": {
-      "bytes": 7882271,
-      "sha256": "3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"
+  "engineering": {
+    "actual_packaging_gate_receipt": {
+      "bytes": 8308,
+      "sha256": "329ca4e68ad4195105c5e45cc9533308c9f1cf500325f2fffe711564862d13e9"
     },
+    "cases_verified": 773,
+    "exact_command_prepare": "OBSERVED_FAILED_OR_DEFERRED_NO_AUTHENTICATED_COMPLETION_RECEIPT",
+    "native_receipt": {
+      "bytes": 511009,
+      "sha256": "b6900aed57e47e20c883322e02ec7c86f2e2ad1550d5270205bba87417f0a81a"
+    },
+    "owner_command_available": false,
+    "source_sha256": "5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28"
+  },
+  "fresh_game_cards": {
+    "capture_label_pacific": "Nov 30 \u00b7 4:32 p.m. PT",
+    "current_week_games": 709,
+    "full_official_census_verified": false,
+    "known_games": 3913,
+    "model_forecasts": 0,
+    "source_capture_completed_at": "2026-12-01T00:32:22.094621Z",
     "source_request_coverage": {
-      "status": "PARTIAL_SOURCE_CAPTURE",
-      "planned_source_dates": 74,
       "captured_source_dates": 4,
+      "planned_source_dates": 74,
+      "status": "PARTIAL_SOURCE_CAPTURE",
       "uncaptured_source_dates": 70
-    }
-  }
+    },
+    "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
+    "summary_pin": {
+      "bytes": 7882483,
+      "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
+    },
+    "url": "jmac.html"
+  },
+  "new_fits": 0,
+  "new_forecasts": 0,
+  "owner_return_replaced_with_failed_attempt": false,
+  "prepared_at": "2026-12-01T07:49:55Z",
+  "prior_publication_preserved": "publication-history/v61-20261130/",
+  "raw_private_source_included": false,
+  "retained_game_rows_sha256": "acf8b1b879793e5b59df1198507695174fce8b78e3ca45f4f8fea22289a26bda",
+  "retained_game_rows_unchanged": true,
+  "schema": "sel.ncaa.r58.public_projection_verification.v1",
+  "static_graphics_visual_review": {
+    "current_week_source_union": 709,
+    "desktop": {
+      "bytes": 199951,
+      "sha256": "b46b0925238c652656000a5c89e6a58b13677b3cfb34ae3be2e3102e36925e87"
+    },
+    "does_not_establish_interactive_browser_or_deployment": true,
+    "method": "INKSCAPE_PNG_RENDER_AND_VISUAL_INSPECTION",
+    "phone": {
+      "bytes": 738455,
+      "sha256": "a4aea01a619d176c39a113a8a3eb18c8a4d5888f90dba98817f9647831eef01a"
+    },
+    "readiness_label": "Launch check incomplete",
+    "status": "PASS"
+  },
+  "status": "SEMANTIC_PROJECTION_VERIFIED_BROWSER_PENDING"
 }

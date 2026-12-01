@@ -5,7 +5,7 @@
 
 **R57 stopped before scientific fitting; R56 remains the latest verified partial return.** R57 encountered a predecessor-recovery failure followed by an emergency-packaging failure and recorded zero new committed scientific fits. R56 preserves 108 historical fit adoptions and 1,263 verified return payloads; those adoptions are separate from new fitting.
 
-**R58 source is sealed; native qualification and the exact prepare-only launch check remain pending.** The owner launches the main research run after readiness is verified. R58 implements binary side grading, separate winner accuracy, causal opponent-quality challengers and direct availability challengers. Their predictive gains and inclusion in a champion remain unproved. Men's and women's evaluations and champion registries stay separate.
+**R58 passed 773 native engineering checks and the actual return-packaging check.** The exact command-preparation check was observed failed or deferred before research; its cause remains unverified. **The owner command remains unavailable.** No new owner campaign or current forecasts were produced. R58 implements binary side grading, separate winner accuracy, causal opponent-quality challengers and direct availability challengers. Their predictive gains and inclusion in a champion remain unproved. Men's and women's evaluations and champion registries stay separate.
 
 **The JMac source union contains 3,913 known games across both leagues, including 709 in November 30–December 6 Pacific.** All 3,910 earlier public games and their observation history remain preserved. The latest diagnostic captured four of 74 planned date/league responses; 70 remain uncaptured and use the retained observations where available. Each card keeps its actual source clock. This partial ESPN group 50 inventory does not establish the complete official NCAA or postseason census.
 
@@ -845,4 +845,5 @@ The prior B033 study remains in the attempt history with 108 committed target fi
 </details>
 
 </details>
+
 

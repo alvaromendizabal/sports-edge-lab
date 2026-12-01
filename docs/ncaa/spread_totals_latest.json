@@ -1,12 +1,27 @@
 {
   "availability_program": {
-    "status": "DIRECT_MAIN_CHALLENGERS_IMPLEMENTED_VALIDATION_PENDING",
-    "public_summary": "Each owner invocation attempts a fresh availability capture and records unavailable sources. Upcoming forecasts use the newly captured snapshot with its true observation time. Historical forecasts retain their original information cutoff.",
-    "public_limit": "Direct status and prior-role/replacement challengers are now in the main research campaign. Historical lift needs authenticated reports captured before each game; retrieving an old article today does not create historical availability evidence. Missing reports and player packets stay explicit.",
-    "direct_main_challengers_implemented": true,
-    "direct_columns": 74,
     "active_champion_injury_adjustment_proved": false,
-    "historical_pre2025_capture_coverage_proved": false
+    "direct_columns": 74,
+    "direct_main_challengers_implemented": true,
+    "historical_pre2025_capture_coverage_proved": false,
+    "public_limit": "Direct status and prior-role/replacement challengers are now in the main research campaign. Historical lift needs authenticated reports captured before each game; retrieving an old article today does not create historical availability evidence. Missing reports and player packets stay explicit.",
+    "public_summary": "Each owner invocation attempts a fresh availability capture and records unavailable sources. Upcoming forecasts use the newly captured snapshot with its true observation time. Historical forecasts retain their original information cutoff.",
+    "status": "DIRECT_MAIN_CHALLENGERS_IMPLEMENTED_VALIDATION_PENDING"
+  },
+  "binary_scoring": {
+    "accuracy_counts": "INTEGER_CORRECT_OVER_NORMALLY_SETTLED",
+    "direct_binary_specialist_status": "REGISTERED_DEFERRED_THIS_WAVE",
+    "exact_terms_control_equality": true,
+    "half_credit": false,
+    "kalshi_choice_at_probability_half": "YES",
+    "new_binary_champions_verified": false,
+    "offered_sides": [
+      "YES",
+      "NO"
+    ],
+    "point_side_baseline_is_calibrated_probability": false,
+    "push_selection": false,
+    "winner_choice_at_probability_half": "HOME"
   },
   "browser_render_status": "CURRENT_BYTES_PENDING_VISUAL_REVIEW",
   "captured_native_contract_count_retained_privately": 10347,
@@ -24,10 +39,11 @@
   },
   "current_publication": {
     "artifact_preparation_status": "PREPARED_STATIC_PUBLIC_ARTIFACT",
-    "artifact_prepared_at": "2026-12-01T04:30:15.740198+00:00",
+    "artifact_prepared_at": "2026-12-01T07:49:55Z",
     "canonical_current_routes": [
       "/",
       "/index.html",
+      "/jmac.html",
       "/spread_totals.html"
     ],
     "canonical_public_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
@@ -55,34 +71,36 @@
         "version_number": 60
       },
       {
-        "version_number": 61,
-        "status": "succeeded",
         "deployment_id": "appgdep_6b0df43408e88191a30d5a7b81255fa8",
-        "source_commit_sha": "1e9c4ea9cc958dbacaa19dc65ce6eb5375b7448b",
         "historical_only": true,
-        "scope": "Earlier R57 preparation publication, before the later R57 owner failure."
+        "scope": "Earlier R57 preparation publication, before the later R57 owner failure.",
+        "source_commit_sha": "1e9c4ea9cc958dbacaa19dc65ce6eb5375b7448b",
+        "status": "succeeded",
+        "version_number": 61
       }
     ],
+    "primary_game_board_route": "/jmac.html",
     "remote_main_checked": "d7cd304d028b5bdcdda9af051ba5846f972ffe5b",
     "remote_state_checked_at_utc": "2026-11-30T21:29:51.797207+00:00",
+    "retained_research_board_route": "/spread_totals.html",
     "schema": "sel.ncaa.r58.prepared_artifact_publication.v1",
     "scientific_completion_claimed": false,
     "serving_context_policy": "Observe HTTPS canonical origin and current route in the browser. Other origins or routes are preview/repository copies; this does not assert that the canonical release is unpublished.",
     "source_history_url": "https://github.com/alvaromendizabal/sports-edge-lab/commits/main/docs/ncaa/spread_totals.html"
   },
   "current_review": {
-    "current_AWS_state": "R57_FAILED_BEFORE_SCIENCE; R56_VERIFIED_RETURN_PRESERVED; R58_SOURCE_SEALED_NATIVE_QUALIFICATION_PENDING",
+    "current_AWS_state": "R57_FAILED_BEFORE_SCIENCE; R56_VERIFIED_RETURN_PRESERVED; R58_NATIVE_AND_PACKAGING_PASS_COMMAND_UNQUALIFIED",
     "latest_fully_verified_owner_return": "R56",
     "live_owner_observed_at": "2026-11-30T23:00:03.640650+00:00",
     "newer_failure_cause": "R57 stopped before scientific fitting. Predecessor recovery rejected a missing manifest route; emergency packaging then rejected the verified delivery schema.",
     "no_new_source_retrieval_or_model_fitting_by_this_review": true,
     "prepared_executable_release": "B063R58",
-    "prepared_executable_state": "SOURCE_SEALED_NATIVE_QUALIFICATION_PENDING",
+    "prepared_executable_state": "NATIVE_AND_PACKAGING_VERIFIED_LAUNCH_UNQUALIFIED",
     "prior_qualification_asof": "2026-11-26T03:25:46.951523+00:00",
     "reported_execution": "B063R57_RETURN_PACKAGING_FAILED_RESUMABLE",
     "reported_execution_date_pacific": "2026-11-30",
     "reported_execution_release": "B063R57",
-    "reviewed_at_utc": "2026-12-01T04:30:15.740198+00:00",
+    "reviewed_at_utc": "2026-12-01T07:49:55Z",
     "week_captured_men_rows": 361,
     "week_captured_rows": 706,
     "week_captured_women_rows": 345,
@@ -97,26 +115,43 @@
   "deployment_performed_by_reporting_builder": false,
   "deployment_status": "SERVING_CONTEXT_OBSERVED_AT_VIEW_TIME_EXTERNAL_RECEIPTS",
   "engineering_preparation": {
-    "release": "B063R58",
-    "status": "SOURCE_SEALED_NATIVE_QUALIFICATION_PENDING",
-    "source_sha256": "5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28",
-    "source_bytes": 84492356,
-    "engineering_cases_verified": null,
-    "owner_command_available": false,
-    "native_qualification_status": "NOT_YET_VERIFIED",
-    "native_qualification_completed_at": null,
-    "actual_recovery_gate_status": "NATIVE_QUALIFICATION_PENDING",
-    "actual_final_delivery_gate_status": "ACTUAL_PREPARE_ONLY_PENDING",
-    "new_scientific_fits_by_this_preparation": 0,
+    "actual_final_delivery_gate_status": "PASS_ENGINEERING_DIAGNOSTIC_ONLY",
+    "actual_packaging_gate_receipt": {
+      "bytes": 8308,
+      "sha256": "329ca4e68ad4195105c5e45cc9533308c9f1cf500325f2fffe711564862d13e9"
+    },
+    "actual_prepare_only_receipt": null,
+    "actual_prepare_only_status": "OBSERVED_FAILED_OR_DEFERRED",
+    "actual_recovery_gate_status": "PASS_NATIVE_ENGINEERING_ONLY",
+    "engineering_cases_verified": 773,
+    "graphic_note": "773 checks + packaging verified",
+    "graphic_title": "Launch check incomplete",
     "main_owner_run_launched_by_this_preparation": false,
-    "graphic_title": "Native check pending",
-    "graphic_note": "Main research launch remains with the owner",
-    "public_summary": "The current R58 source is sealed. Native qualification and the exact prepare-only launch check must pass before it is ready for the owner.",
-    "public_detail": "R58 adds binary side scoring, separate winner accuracy, causal opponent quality and direct availability challengers. The source adapts to available CPU and memory with a hard 42-core ceiling. New science results require the owner execution.",
+    "native_qualification_completed_at": "2026-12-01T07:20:41.924684+00:00",
+    "native_qualification_receipt": {
+      "bytes": 511009,
+      "sha256": "b6900aed57e47e20c883322e02ec7c86f2e2ad1550d5270205bba87417f0a81a"
+    },
+    "native_qualification_status": "PASS",
+    "new_scientific_fits_by_this_preparation": 0,
+    "observed_prepare_check": {
+      "access_issue_is_proved_failure_cause": false,
+      "attempt": 5,
+      "authenticated_completion_receipt_available": false,
+      "cause": null,
+      "evidence_kind": "TOOL_OBSERVED_NOT_AN_AUTHENTICATED_COMPLETION_RECEIPT",
+      "exit_code": 1,
+      "follow_up_detail_retrieval_status": "ACCESS_BLOCKED",
+      "owner_launched": false,
+      "status": "STAGE_FAILED_OR_DEFERRED_NO_AUTOMATIC_RETRY",
+      "wall_seconds": 50.67939295100223
+    },
+    "owner_command_available": false,
     "prior_verified_preparation": {
       "engineering_cases_verified": 583,
-      "graphic_note": "R57 \u00b7 The owner launches the main research run",
+      "graphic_note": "R57 · The owner launches the main research run",
       "graphic_title": "Prepared for your launch",
+      "historical_preparation_snapshot": true,
       "main_owner_run_launched_by_this_preparation": false,
       "native_qualification_attempts": [
         {
@@ -173,7 +208,7 @@
         "final_launch_prepare_report_bytes": 107383,
         "final_launch_prepare_report_sha256": "36d66647df0ddcc7ac2159eaf54ad7ba8b861771dfb0c73e9997db01a1752f69",
         "final_launch_prepare_status": "PASS",
-        "graphic_note": "519 native checks \u00b7 2 diagnostic fits",
+        "graphic_note": "519 native checks · 2 diagnostic fits",
         "graphic_title": "Owner command ready",
         "historical_preparation_snapshot": true,
         "latest_native_attempt": {
@@ -352,7 +387,7 @@
           "subsequent_owner_execution_run_id": "20261130T013723Z_e9beb2cd",
           "subsequent_owner_execution_status": "FAILED_PARTIAL_WORK_PRESERVED"
         },
-        "public_detail": "The repair restores the exact archived source-response container when its local manifest is absent. The actual request/recovery, feature, matrix and fit paths were checked on historical men\u2019s and women\u2019s data, including two baseline diagnostic fits. These checks did not run the main campaign, promote a champion or refresh current game observations. The verified owner command is available for the user to launch.",
+        "public_detail": "The repair restores the exact archived source-response container when its local manifest is absent. The actual request/recovery, feature, matrix and fit paths were checked on historical men’s and women’s data, including two baseline diagnostic fits. These checks did not run the main campaign, promote a champion or refresh current game observations. The verified owner command is available for the user to launch.",
         "public_summary": "R56 passed 519 distinct native engineering checks and the exact installed launcher check. Two historical diagnostic fits verified the recovery-to-fit path. Current forecasts remain unavailable.",
         "qualified_owner_command_available": true,
         "release": "B063R56",
@@ -374,9 +409,54 @@
       "source_installation_verified_at": "2026-11-30T20:34:20.047349Z",
       "source_sha256": "31efff3a099ad30fa72311f90eef991371f3b70648c12c198a93161e0e356927",
       "status": "PREPARED_FOR_OWNER_LAUNCH",
-      "historical_preparation_snapshot": true,
       "superseded_by_subsequent_owner_execution": true
-    }
+    },
+    "public_detail": "The preparation check was observed failed or deferred with exit 1, before the owner campaign. Follow-up authenticated receipt retrieval is currently blocked. That access issue does not establish why the check stopped; the cause remains unverified. R58 includes binary grading, separate winner accuracy, causal opponent-quality and availability challengers. Engineering checks do not establish predictive gains.",
+    "public_summary": "R58 passed 773 native engineering checks and the actual return-packaging check. Its exact command-preparation check stopped before research and did not establish launch readiness. The owner command remains unavailable; current model forecasts remain unavailable.",
+    "release": "B063R58",
+    "source_bytes": 84492356,
+    "source_sha256": "5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28",
+    "status": "NATIVE_AND_PACKAGING_VERIFIED_LAUNCH_UNQUALIFIED",
+    "verified_delivery_receipt": {
+      "bytes": 88536,
+      "sha256": "11d12b9a55f14177fa277a36b7c26e967404fd4cb5cea1c6940ee65dbd458ca2"
+    },
+    "verified_delivery_recorded_at": "2026-12-01T07:32:24.879716+00:00"
+  },
+  "fresh_public_game_cards": {
+    "capture_label_pacific": "Nov 30 · 4:32 p.m. PT",
+    "current_week_games": 709,
+    "full_official_census_verified": false,
+    "known_games": 3913,
+    "model_forecasts": 0,
+    "source_capture_completed_at": "2026-12-01T00:32:22.094621Z",
+    "source_request_coverage": {
+      "captured_source_dates": 4,
+      "planned_source_dates": 74,
+      "status": "PARTIAL_SOURCE_CAPTURE",
+      "uncaptured_source_dates": 70
+    },
+    "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
+    "summary_pin": {
+      "bytes": 7882483,
+      "sha256": "3d298045d74978d5d8625b7648622c1a7eaa1e7011c9c8b5167ce9227fa01f3c"
+    },
+    "url": "jmac.html"
+  },
+  "latest_observed_attempt": {
+    "evidence_sha256": "18d4f0f05342a0daf2ee3119675201d0e167b3311e1cba5a020dda70a34358e1",
+    "last_verified_return_preserved": "B063R56",
+    "new_committed_scientific_fits": 0,
+    "observed_at": "2026-11-30T23:00:03.640650+00:00",
+    "owner_exit_code": 2,
+    "public_summary": "R57 stopped before scientific fitting. Predecessor recovery rejected a missing manifest route; emergency packaging then rejected the verified delivery schema.",
+    "release": "B063R57",
+    "run_id": "20261130T225542Z_28f74380",
+    "scientific_work_launched": false,
+    "source_sha256": "31efff3a099ad30fa72311f90eef991371f3b70648c12c198a93161e0e356927",
+    "started_at": "2026-11-30T22:55:47.400824+00:00",
+    "status": "RETURN_PACKAGING_FAILED_RESUMABLE",
+    "verified_return_authority": false
   },
   "market_snapshot": {
     "contracts": 10347,
@@ -589,7 +669,7 @@
         "public_summary": "Stopped during validation feature preparation with B107_SOURCE_RECORDS_REQUIRED.",
         "type": "V12Error"
       },
-      "fit_count_public_note": "The fully verified physical-fit ledger records 0 new target-estimator fits, 0 scalar-calibration fits, 0 empirical-residual fits, and 0 verified reused target fits. Classification is complete, with no unclassified committed model artifacts or pending classifications. The monitor\u2019s 108 retained historical entries are a separate recovery count; they do not represent 108 new models.",
+      "fit_count_public_note": "The fully verified physical-fit ledger records 0 new target-estimator fits, 0 scalar-calibration fits, 0 empirical-residual fits, and 0 verified reused target fits. Classification is complete, with no unclassified committed model artifacts or pending classifications. The monitor’s 108 retained historical entries are a separate recovery count; they do not represent 108 new models.",
       "historical_count_scope": "RETAINED_HISTORICAL_ENTRIES; SEPARATE_FROM_COMPLETE_CURRENT_INVOCATION_FIT_LEDGER",
       "historical_distinct_fit_count": null,
       "historical_retained_entries_as_reported": 108,
@@ -898,6 +978,7 @@
   "product": "Spread & Totals",
   "public_native_contract_rows": 0,
   "public_projection": true,
+  "public_projection_sha256": "896585ea2d84be41d34065b0469ff19a27f32e1653bddb28f5a4c169f150820e",
   "publication_boundary": "NCAA selected all-game research outputs; no raw native quotes, provider arrays or candidate grids",
   "publication_history": [
     {
@@ -1033,17 +1114,18 @@
     "status": "R53 engineering qualification preceded the failed owner execution",
     "superseded_by_subsequent_owner_execution": true
   },
-  "release": "V13 NCAA Spread & Totals \u00b7 R57 failed execution / R58 in qualification",
+  "release": "V13 NCAA Spread & Totals · R58 engineering verified / launch check incomplete",
   "render_kind": "CURRENT_REVIEW_PENDING_RENDER",
   "rendered": true,
   "research_program": {
+    "cohort_columns": 56,
     "families": [
       {
         "public_description": "Compare teams through opponents both have already faced.",
         "title": "Common opponents"
       },
       {
-        "public_description": "Study how opponent quality changes the interpretation of a team\u2019s earlier results.",
+        "public_description": "Study how opponent quality changes the interpretation of a team’s earlier results.",
         "title": "Schedule strength"
       },
       {
@@ -1053,18 +1135,17 @@
     ],
     "graph_columns": 33,
     "maximum_graph_contexts": 120,
+    "maximum_new_main_feature_contexts": 120,
     "new_validation_context_budget": 384,
-    "public_rules": "Opponent quality is computed before each target game, with separate beaten and lost-to cohorts and focal-team games removed. New challenger views are tested against the same eligible baseline rows; men and women remain separate. Validation uses 2024\u201325 and 2025\u201326 with 50/50 primary scoring. Other annual ratios reuse predictions. No 2026\u201327 outcomes select models.",
+    "public_rules": "Opponent quality is computed before each target game, with separate beaten and lost-to cohorts and focal-team games removed. New challenger views are tested against the same eligible baseline rows; men and women remain separate. Validation uses 2024–25 and 2025–26 with 50/50 primary scoring. Other annual ratios reuse predictions. No 2026–27 outcomes select models.",
     "public_status": "New opponent-quality and availability challengers are implemented. Validation gains and new champions are not yet established.",
     "registration_bound_to_source_sha256": "a9716635ccb4f1187547b374b028902c82e8c6077285a19675ffea490dab92ca",
     "registration_bytes": 3967,
     "registration_sha256": "af61086def0baaa62faf4cdac66f89b33a0659bc95bc17512cdc49b45b9ccb82",
-    "status": "IMPLEMENTED_REGISTERED_VALIDATION_PENDING",
-    "cohort_columns": 56,
-    "maximum_new_main_feature_contexts": 120
+    "status": "IMPLEMENTED_REGISTERED_VALIDATION_PENDING"
   },
   "responsive_browser_qa_verified": false,
-  "review_updated_at": "2026-12-01T04:30:15.740198+00:00",
+  "review_updated_at": "2026-12-01T07:49:55Z",
   "schedule_snapshot": {
     "all_available_source_rows_preserved": true,
     "date_max": "2026-12-08T03:30:00Z",
@@ -1142,56 +1223,5 @@
     "retained_source_rows": 3910,
     "status": "LATEST_INCREMENTAL_REFRESH_FAILED_PARTIAL_WORK_PRESERVED"
   },
-  "static_rendered": true,
-  "latest_observed_attempt": {
-    "release": "B063R57",
-    "run_id": "20261130T225542Z_28f74380",
-    "source_sha256": "31efff3a099ad30fa72311f90eef991371f3b70648c12c198a93161e0e356927",
-    "started_at": "2026-11-30T22:55:47.400824+00:00",
-    "observed_at": "2026-11-30T23:00:03.640650+00:00",
-    "status": "RETURN_PACKAGING_FAILED_RESUMABLE",
-    "owner_exit_code": 2,
-    "new_committed_scientific_fits": 0,
-    "scientific_work_launched": false,
-    "verified_return_authority": false,
-    "public_summary": "R57 stopped before scientific fitting. Predecessor recovery rejected a missing manifest route; emergency packaging then rejected the verified delivery schema.",
-    "last_verified_return_preserved": "B063R56",
-    "evidence_sha256": "18d4f0f05342a0daf2ee3119675201d0e167b3311e1cba5a020dda70a34358e1"
-  },
-  "binary_scoring": {
-    "winner_choice_at_probability_half": "HOME",
-    "kalshi_choice_at_probability_half": "YES",
-    "offered_sides": [
-      "YES",
-      "NO"
-    ],
-    "half_credit": false,
-    "push_selection": false,
-    "exact_terms_control_equality": true,
-    "accuracy_counts": "INTEGER_CORRECT_OVER_NORMALLY_SETTLED",
-    "point_side_baseline_is_calibrated_probability": false,
-    "direct_binary_specialist_status": "REGISTERED_DEFERRED_THIS_WAVE",
-    "new_binary_champions_verified": false
-  },
-  "fresh_public_game_cards": {
-    "url": "jmac.html",
-    "known_games": 3913,
-    "current_week_games": 709,
-    "source_capture_completed_at": "2026-12-01T00:32:22.094621Z",
-    "capture_label_pacific": "Nov 30 \u00b7 4:32 p.m. PT",
-    "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
-    "full_official_census_verified": false,
-    "model_forecasts": 0,
-    "summary_pin": {
-      "bytes": 7882271,
-      "sha256": "3e04fea4ff655a07f21407a625f7e313542e405c1474fcd2f15cbf8fbf4ee105"
-    },
-    "source_request_coverage": {
-      "status": "PARTIAL_SOURCE_CAPTURE",
-      "planned_source_dates": 74,
-      "captured_source_dates": 4,
-      "uncaptured_source_dates": 70
-    }
-  },
-  "public_projection_sha256": "69976cba3a5f04cacbd34c2c2c0e66d5187b2fe47144d03572e5312a9a153d84"
+  "static_rendered": true
 }

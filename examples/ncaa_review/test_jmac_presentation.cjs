@@ -132,6 +132,8 @@ test('phone SVG preserves the two decisions, net, fee, source and quote clock', 
   assert.match(svg, /fee \$0\.0100/);
   assert.match(svg, /2026-11-30T19:00:00Z/);
   assert.match(svg, /2026-11-30T18:00:00Z/);
+  assert.match(svg, /saved-clock-evidence/);
+  assert.match(svg, /Source observed: Nov 30, 2026 · 10:00 a\.m\. PT/);
   assert.match(svg, /width="1080" height="1920"/);
 });
 test('untrusted labels and propositions are escaped as text', () => {
@@ -165,4 +167,17 @@ test('exact served script keeps all current rows visible and empty return sortin
   assert.equal(count(), data.games.filter(c => c.this_week_pacific && c.league === 'ncaaw').length);
   nodes.get('league').value = 'all'; nodes.get('view').value = 'all'; vm.runInContext('render()', context);
   assert.equal(count(), data.games.length);
+  assert.match(nodes.get('release').textContent, /^R58/);
+  assert.doesNotMatch(nodes.get('release').textContent, /[0-9a-f]{64}|STATIC_PROJECTION/);
+  assert.match(nodes.get('subtitle').textContent, /Review prepared.*PT/);
+  assert.match(nodes.get('source-last-observation').textContent, /Nov 30, 2026.*4:32 p\.m\. PT/);
+  assert.match(nodes.get('release-evidence').innerHTML, /Release source SHA-256/);
+  assert.match(nodes.get('release-evidence').innerHTML, new RegExp(data.release_source_sha256));
+  context.location.origin = new URL(data.source_projection.canonical_public_url).origin;
+  context.location.pathname = '/';
+  vm.runInContext(scripts[scripts.length - 1], context);
+  assert.equal(nodes.get('serving-context').textContent, 'Live public board');
+  context.location.pathname = '/index.html';
+  vm.runInContext(scripts[scripts.length - 1], context);
+  assert.equal(nodes.get('serving-context').textContent, 'Live public board');
 });

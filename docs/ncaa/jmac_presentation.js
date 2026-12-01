@@ -158,10 +158,24 @@
     return new Intl.DateTimeFormat('en-US', {timeZone: 'America/Los_Angeles', weekday: 'short', month: 'short', day: 'numeric'}).format(new Date(value)) +
       ' · ' + new Intl.DateTimeFormat('en-US', {timeZone: 'America/Los_Angeles', hour: 'numeric', minute: '2-digit'}).format(new Date(value)) + ' PT';
   }
+  function pacificDate(value) {
+    if (typeof value !== 'string' || !Number.isFinite(Date.parse(value))) return 'Date unavailable';
+    return new Intl.DateTimeFormat('en-US', {timeZone: 'America/Los_Angeles', month: 'short', day: 'numeric', year: 'numeric'}).format(new Date(value));
+  }
+  function pacificClock(value) {
+    if (typeof value !== 'string' || !Number.isFinite(Date.parse(value))) return 'Time unavailable';
+    const clock = new Intl.DateTimeFormat('en-US', {timeZone: 'America/Los_Angeles', hour: 'numeric', minute: '2-digit'}).format(new Date(value));
+    return pacificDate(value) + ' · ' + clock.replace('AM', 'a.m.').replace('PM', 'p.m.') + ' PT';
+  }
   function cardSvg(card, payload) {
     const lines = ['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title description">',
       '<title id="title">' + esc(card.away_team + ' at ' + card.home_team) + ' · Spread &amp; Totals</title>',
       '<desc id="description">Most likely sides and best expected returns at recorded prices are separate. Unsupported inputs remain unavailable.</desc>',
+      '<metadata id="saved-clock-evidence">' + esc(JSON.stringify({event_time: card.event_time,
+        source_observed_at: card.source_observed_at, forecast_data_asof_utc: payload.asof_utc,
+        presentation_review_prepared_at: payload.presentation_review_prepared_at,
+        release_source_sha256: payload.release_source_sha256,
+        spread_quote_time: quoteClock(card.preferred_spread), total_quote_time: quoteClock(card.preferred_total)})) + '</metadata>',
       '<rect width="1080" height="1920" rx="42" fill="#091326"/><rect x="32" y="32" width="1016" height="1856" rx="30" fill="#111f37" stroke="#294261"/>',
       '<g font-family="Arial,Helvetica,sans-serif">'];
     const text = (y, value, size = 25, color = '#e4eaf8', weight = 400) =>
@@ -191,10 +205,10 @@
         if (best.net < 0) text(y + 190, 'Negative expected return', 21, '#efbd77');
       } else wrapped(y + 124, 'Executable price, quote time and fee evidence are required.', 66, 21, '#efbd77');
       wrapped(y + 229, position?.proposition || 'Exact contract and qualified model inputs unavailable', 65, 22);
-      text(y + 303, 'Quote observed: ' + (quoteClock(position) || 'Unavailable'), 19, '#8da3c9');
+      text(y + 303, 'Quote observed: ' + (quoteClock(position) ? pacificClock(quoteClock(position)) : 'Unavailable'), 19, '#8da3c9');
     }
     text(1505, label(card.evaluation_role), 23, '#efbd77');
-    text(1550, 'Source observed: ' + (card.source_observed_at || 'Unavailable'), 21, '#8da3c9');
+    text(1550, 'Source observed: ' + (card.source_observed_at ? pacificClock(card.source_observed_at) : 'Unavailable'), 21, '#8da3c9');
     wrapped(1590, 'Winner model: ' + (card.winner?.model_id || 'Unavailable'), 74, 21, '#8da3c9');
     text(1665, 'Release: ' + (payload.source_projection?.release_label || 'Unavailable'), 22, '#8da3c9');
     text(1710, 'Exact YES / NO choices · integer correct / settled', 24, '#c0cde5');
@@ -202,5 +216,5 @@
     text(1855, 'Full contract alternatives and source evidence are on the board.', 21, '#8da3c9');
     return lines.join('') + '</g></svg>';
   }
-  return Object.freeze({label, mostLikely, bestReturn, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg});
+  return Object.freeze({label, mostLikely, bestReturn, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg, eventTime, pacificDate, pacificClock});
 });

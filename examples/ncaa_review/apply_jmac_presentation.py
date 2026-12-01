@@ -20,6 +20,7 @@ CSS = """
 .return-board summary{font-size:1.15rem;font-weight:700;cursor:pointer}.return-row{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:18px;border-top:1px solid #294261;padding:18px 0}
 .return-row strong,.return-row .label{display:block}.return-row .label{margin-top:8px}.return-row>*{min-width:0;overflow-wrap:anywhere}
 button[data-download-card]{margin-top:16px;max-width:100%;cursor:pointer}.contract,.card{overflow-wrap:anywhere}
+.release-details{max-width:100%;margin:12px 0}.release-details dt{margin-top:10px;font-weight:700}.release-details dd{margin:4px 0;overflow-wrap:anywhere;font-size:14px}
 @media(max-width:700px){.return-row{grid-template-columns:1fr;gap:8px}.return-board{padding:14px}}
 """
 RENDER = """function render(){
@@ -55,10 +56,41 @@ def encoded_data(html):
     return tail[:consumed]
 
 
+def refresh_readable_clocks(html):
+    """Format public clocks without changing any saved clock or game data."""
+    mobile_stats = '@media(max-width:720px){.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.stats>div{min-width:0}}'
+    if mobile_stats not in html:
+        html = html.replace('</style>', mobile_stats + '</style>', 1)
+    marker = '<!-- NCAA_JMAC_READABLE_CLOCKS_V1 -->'
+    if marker in html:
+        return html
+    saved_data = encoded_data(html)
+    if '.release-details{' not in html:
+        html = html.replace('</style>', '.release-details{max-width:100%;margin:12px 0}.release-details dt{margin-top:10px;font-weight:700}.release-details dd{margin:4px 0;overflow-wrap:anywhere;font-size:14px}</style>', 1)
+    evidence = marker + '<details class="release-details"><summary>Release and exact source clocks</summary><dl id="release-evidence"></dl></details>'
+    html = html.replace('<p class="fine" id="release"></p>', '<p class="fine" id="release"></p>' + evidence, 1)
+    html = html.replace('<span>LATEST ACTUAL SOURCE OBSERVATION</span><strong>', '<span>LATEST ACTUAL SOURCE OBSERVATION</span><strong id="source-last-observation">', 1)
+    html = re.sub(r"^\$\('subtitle'\)\.textContent=.*$", "$('subtitle').textContent=P.pacificDate(D.week.start_utc)+' through '+P.pacificDate(new Date(new Date(D.week.end_exclusive).getTime()-1000).toISOString())+' · Pacific · Review prepared '+P.pacificClock(D.presentation_review_prepared_at||D.asof_utc);", html, count=1, flags=re.M)
+    release = """$('release').textContent=D.source_projection?.release_label||'Release unavailable';
+$('source-last-observation').textContent=P.pacificClock(D.source_projection?.capture_completed_at);
+$('release-evidence').innerHTML='<dt>Release source SHA-256</dt><dd>'+esc(D.release_source_sha256)+'</dd><dt>Review prepared · UTC</dt><dd>'+esc(D.presentation_review_prepared_at||D.asof_utc)+'</dd><dt>Game-board assembly cutoff · UTC</dt><dd>'+esc(D.asof_utc)+'</dd><dt>Latest partial source capture · UTC</dt><dd>'+esc(D.source_projection?.capture_completed_at)+'</dd><dt>Publication evidence</dt><dd>Serving context is shown above. Publication receipts are recorded separately.</dd>';"""
+    html = re.sub(r"^\$\('release'\)\.textContent=.*$", lambda _: release, html, count=1, flags=re.M)
+    html = html.replace("esc(c.event_time_pacific||'Time unavailable')", "esc(P.eventTime(c.event_time_pacific||c.event_time))", 1)
+    html = html.replace("esc(c.source_observed_at||'unavailable')", "esc(P.pacificClock(c.source_observed_at))", 1)
+    html = html.replace("esc(w?.feature_cutoff||'unavailable')", "esc(P.pacificClock(w?.feature_cutoff))", 1)
+    html = html.replace("location.origin===u.origin&&location.pathname===u.pathname", "location.origin===u.origin&&['/','/index.html',u.pathname].includes(location.pathname)", 1)
+    if encoded_data(html) != saved_data:
+        raise ValueError('Unexpected saved data change while formatting clocks')
+    for required in ('release-evidence', 'P.pacificClock', "['/','/index.html',u.pathname]"):
+        if required not in html:
+            raise ValueError('Missing clock or canonical-route integration: ' + required)
+    return html
+
+
 def apply_adapter(original):
     data = encoded_data(original)
     if MARKER in original:
-        return original
+        return refresh_readable_clocks(original)
     html = original.replace('</style>', CSS + '</style>', 1)
     html = html.replace("script-src 'unsafe-inline'", "script-src 'self' 'unsafe-inline'", 1)
     html, boundary_count = re.subn(r'<script>\s*const D=', MARKER + '\n<script src="jmac_presentation.js"></script>\n<script>const D=', html, count=1)
@@ -85,7 +117,7 @@ def apply_adapter(original):
             raise ValueError('Missing presentation integration: ' + required)
     if "script-src 'self' 'unsafe-inline'" not in html:
         raise ValueError('The same-origin public presentation module is blocked by the page policy')
-    return html
+    return refresh_readable_clocks(html)
 
 
 def main():
