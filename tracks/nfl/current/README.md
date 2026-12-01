@@ -1,3 +1,11 @@
+# NFL current research status — December 1, 2026
+
+The [verified N222R3 aggregate review](research/n222r3/index.html) records the latest recovered model results and source gaps. Current-week selected forecasts remain incomplete: 28 missing spread/total rows across 14 games, zero qualified current Kalshi contracts, and clinical availability for 0/28 team games. Retained forecast identities conflict with the current manifest. No new current-week picks are published.
+
+The historical dashboard below remains a dated Week 12 record. The new HTML source is available here; production publication of the N222R3 page has not yet been verified.
+
+---
+
 # NFL Week 12 — Sunday night final, original picks preserved
 
 [Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/) · [Result and source clocks](week-12-field-notes/n220/result-refresh.json) · [Execution status](n220-execution-status.json)
