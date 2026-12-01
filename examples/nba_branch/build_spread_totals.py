@@ -389,7 +389,7 @@ except ImportError:
 def validate(data):
     from .frozen_forecast_board import validate_frozen_forecast_board, validate_current_owner_execution
     from .saved_market_overlay import validate_market_overlay
-    from .latest_calendar_overlay import validate_latest_calendar, latest_performance
+    from .latest_calendar_overlay import validate_latest_calendar, latest_performance, performance_matches_saved
     if data.get("schema") != "public.nba.spread_totals.v1":
         raise ValueError("sanitized NBA board schema required")
     if data.get("owner") != "NBA" or data.get("selection_uses_test_labels") is not False:
@@ -405,7 +405,7 @@ def validate(data):
     validate_frozen_forecast_board(data)
     validate_market_overlay(data)
     validate_latest_calendar(data)
-    if data.get("latest_calendar_observation") and data.get("latest_observed_performance")!=latest_performance(data):
+    if data.get("latest_calendar_observation") and not performance_matches_saved(data.get("latest_observed_performance"), latest_performance(data)):
         raise ValueError("later observed performance must score unchanged saved forecasts only")
     validate_current_owner_execution(data)
     freshness = data.get("forecast_freshness")
@@ -507,7 +507,7 @@ def render(data):
     # The source template and generated page live at different depths. Keep
     # both real download links valid without changing the evidence contents.
     template = TEMPLATE.read_text().replace(
-        'href="../../tracks/nba/current/board.json"', 'href="board.json.gz"'
+        'href="../../tracks/nba/current/board.json.gz"', 'href="board.json.gz"'
     )
     frozen_script = Path(__file__).with_name("frozen_forecast_board.js").read_text()
     full=template.replace("__BOARD_JSON__", compact).replace("__FROZEN_SCRIPT__", frozen_script)

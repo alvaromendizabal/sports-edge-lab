@@ -46,6 +46,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
         assert.ok((await card.locator(".frozen-sides").innerText()).includes((primary.chosen_side_probability*100).toFixed(1)+"%"));
         assert.ok((await card.locator(".frozen-winner-position").innerText()).includes("Kalshi winner position"));
         const details=card.locator(".frozen-alternatives");await details.locator(":scope > summary").click();
+        await page.waitForFunction(id => document.querySelector(`[data-frozen-contract-game="${id}"]`).dataset.loaded === "true", currentQuote.game_id);
         assert.equal(await details.locator(".frozen-alternative").count(),currentQuote.contracts.length);
         checks.push("fresh_source_capture_preserves_frozen_points_exact_winner_position_and_calendar_gap");
       }
@@ -61,6 +62,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
       if (marketGame) {
         const detail = page.locator(`[data-frozen-contract-game="${marketGame.game_id}"]`);
         await detail.locator(":scope > summary").click();
+        await page.waitForFunction(id => document.querySelector(`[data-frozen-contract-game="${id}"]`).dataset.loaded === "true", marketGame.game_id);
         assert.equal(await detail.locator(".frozen-alternative").count(), marketGame.horizons["60"].contracts.length);
         assert.equal(await detail.locator(".frozen-alternative h4").first().innerText(), marketGame.horizons["60"].contracts[0].proposition);
       }

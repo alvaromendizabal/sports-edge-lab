@@ -6,6 +6,26 @@ import random
 from .frozen_forecast_board import finite, moment
 
 
+def performance_matches_saved(actual, expected):
+    """Keep counts and provenance exact; allow only float reduction roundoff.
+
+    Python 3.12 changed float sum accumulation. The same frozen predictions
+    can therefore differ by a few final bits from Python 3.11 aggregates.
+    This tolerance cannot conceal a changed outcome or a displayed metric.
+    """
+    if isinstance(expected, dict):
+        return (isinstance(actual, dict) and actual.keys() == expected.keys()
+                and all(performance_matches_saved(actual[key], value)
+                        for key, value in expected.items()))
+    if isinstance(expected, list):
+        return (isinstance(actual, list) and len(actual) == len(expected)
+                and all(performance_matches_saved(a, e) for a, e in zip(actual, expected)))
+    if isinstance(expected, float):
+        return (isinstance(actual, float) and finite(actual) and finite(expected)
+                and math.isclose(actual, expected, rel_tol=1e-13, abs_tol=1e-14))
+    return type(actual) is type(expected) and actual == expected
+
+
 def validate_latest_calendar(data):
     calendar=data.get("latest_calendar_observation")
     if not calendar:return
