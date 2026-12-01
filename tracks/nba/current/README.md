@@ -36,6 +36,21 @@ At the original cutoff, the preserved T−60 locked 2026–27 winner forecasts, 
 
 The complete current public JSON is stored losslessly as `board.json.gz`, with original and compressed SHA-256 pins in `board_asset_manifest.json`. Run `python tracks/nba/current/restore_board_asset.py` before local board checks or regeneration; exact existing JSON is reused. The standalone page embeds a lossless copy of its complete HTML and expands it locally, without fetching a provider or changing any value. All 40 previously rendered PNGs remain byte-identical.
 
+### Reading the complete JSON export
+
+The download is an additive evidence archive. Its original top-level fields, including `games`, `completed_games`, week dates and earlier release/status records, retain the dated legacy snapshot; **they are not the current R8 view**. Use the following groups for the board shown first on the website:
+
+| JSON group | Current view and its time boundary |
+|---|---|
+| `current_owner_execution` | Actual B120 R8 fit counts, completed application tasks and verified partial return |
+| `frozen_forecast_board` | All 1,226 manifest games, all 40 November 30–December 6 forecasts, original 302 completed games, model identities, forecast clocks and original performance |
+| `current_market_overlay` | Later exact Kalshi winner/spread/total contracts and captured prices; original forecast values remain unchanged |
+| `latest_calendar_observation` | The later official date supplement: 15 matched identities and one additional final, making 303 known completed games |
+| `latest_observed_performance` | Separate 303-game report from unchanged saved forecasts, including the explicitly labeled replay lane |
+| `frozen_phone_graphics` | The 40 current game cards, their hashes and the complete PNG archive |
+
+`current_week_schedule` is retained as the earlier source-only November 30–December 6 calendar, with its own observation clock. Current model outputs come from `frozen_forecast_board`; a newer market or calendar observation never changes their issue time. Keeping the earlier envelope prevents publication from overwriting historical evidence.
+
 GitHub source publication and live-site deployment receive separate verification. The live board identifies its release, model-input cutoff, retained quote times and whether it is running on the official public host. The preceding R7 hosting receipt below remains a dated record until the R8 deployment receipt is recorded separately.
 
 ---
