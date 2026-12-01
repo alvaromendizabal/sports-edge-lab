@@ -28,7 +28,12 @@ class JMacPresentation(unittest.TestCase):
         self.assertIn('P.positionHtml(p,title)', html)
         self.assertIn('P.returnBoard(D,{league,query})', html)
         self.assertIn('P.cardSvg(c,D)', html)
-        self.assertIn('P.label(c.evaluation_role)', html)
+        self.assertIn('P.evaluationLabel(c,D)', html)
+        self.assertIn('P.gameState(c,D)', html)
+        self.assertIn('data-export-format="png"', html)
+        self.assertIn('Download iPhone PNG', html)
+        self.assertIn("'data:image/svg+xml;charset=utf-8,'", html)
+        self.assertIn("canvas.toBlob", html)
         self.assertIn('value="net_return"', html)
         self.assertNotIn('function position(p,title){if(!p)', html)
 

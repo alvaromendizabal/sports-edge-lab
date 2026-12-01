@@ -49,6 +49,35 @@ $('cards').addEventListener('click',event=>{
   anchor.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 """
+PNG_DOWNLOAD = """
+$('cards').addEventListener('click',async event=>{
+  const button=event.target.closest('button[data-download-card]');if(!button||button.disabled)return;
+  const c=D.games.find(game=>game.event_id===button.dataset.downloadCard);if(!c)return;
+  const format=button.dataset.exportFormat==='svg'?'svg':'png';
+  const status=button.closest('.card').querySelector('[data-export-status]');
+  const previousLabel=button.textContent;button.disabled=true;button.textContent='Preparing '+format.toUpperCase()+'…';
+  if(status)status.textContent='Preparing the saved card…';
+  try{
+    const svg=P.cardSvg(c,D);let blob;
+    if(format==='svg')blob=new Blob([svg],{type:'image/svg+xml;charset=utf-8'});
+    else{
+      const bitmap=new Image();
+      const loaded=new Promise((resolve,reject)=>{bitmap.onload=resolve;bitmap.onerror=()=>reject(new Error('Image render unavailable'))});
+      bitmap.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);await loaded;
+      const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1920;
+      const context=canvas.getContext('2d');if(!context)throw new Error('Image export unavailable');
+      context.drawImage(bitmap,0,0,1080,1920);
+      blob=await new Promise((resolve,reject)=>canvas.toBlob(value=>value?resolve(value):reject(new Error('PNG export unavailable')),'image/png'));
+    }
+    const url=URL.createObjectURL(blob),anchor=document.createElement('a');
+    anchor.href=url;anchor.download='ncaa-'+c.event_id.replace(/[^a-zA-Z0-9_-]/g,'_')+'.'+format;
+    anchor.style.display='none';document.body.append(anchor);anchor.click();anchor.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    if(status)status.textContent=format.toUpperCase()+' prepared · 1080 × 1920.';
+  }catch(error){if(status)status.textContent=format.toUpperCase()+' export could not be prepared. Try the other format.';}
+  finally{button.disabled=false;button.textContent=previousLabel;}
+});
+"""
 
 
 def encoded_data(html):
@@ -91,10 +120,50 @@ $('release-evidence').innerHTML='<dt>Release source SHA-256</dt><dd>'+esc(D.rele
     return html
 
 
+def refresh_source_status(html):
+    """Distinguish an old scheduled observation from current pregame status."""
+    marker = '<!-- NCAA_JMAC_SOURCE_STATUS_V1 -->'
+    if marker in html:
+        return html
+    saved_data = encoded_data(html)
+    html = html.replace(MARKER, MARKER + '\n' + marker, 1)
+    html = html.replace('function card(c){let w=c.winner;', 'function card(c){let w=c.winner;const display=P.gameState(c,D);', 1)
+    html = html.replace("esc(c.completed?'Completed · '+outcome:c.source_status)", "esc(display.label+(c.completed?' · '+outcome:''))", 1)
+    html = html.replace("+'</span><div class=\"label\">'+esc(P.label(c.evaluation_role))", "+'</span><div class=\"fine\">'+esc(display.detail)+'</div><div class=\"label\">'+esc(P.evaluationLabel(c,D))", 1)
+    if encoded_data(html) != saved_data:
+        raise ValueError('Saved observations changed while adding display status')
+    for required in ('P.gameState(c,D)', 'esc(display.detail)', 'P.evaluationLabel(c,D)'):
+        if required not in html:
+            raise ValueError('Missing source-aware status integration: ' + required)
+    return html
+
+
+def refresh_png_exports(html):
+    """Offer phone-ready PNG from the same SVG; no external image requests."""
+    marker = '<!-- NCAA_JMAC_PNG_EXPORT_V1 -->'
+    if marker in html:
+        return html
+    saved_data = encoded_data(html)
+    html = html.replace(MARKER, MARKER + '\n' + marker, 1)
+    old = "<button type=\"button\" data-download-card=\"'+esc(c.event_id)+'\">Download iPhone card</button>"
+    new = "<div class=\"card-downloads\"><button type=\"button\" data-export-format=\"png\" data-download-card=\"'+esc(c.event_id)+'\">Download iPhone PNG</button><button type=\"button\" data-export-format=\"svg\" data-download-card=\"'+esc(c.event_id)+'\">Download SVG</button></div><p class=\"fine\" role=\"status\" data-export-status aria-live=\"polite\"></p>"
+    if old not in html:
+        raise ValueError('Expected card export button is absent')
+    html = html.replace(old, new, 1)
+    html, count = re.subn(r"\$\('cards'\)\.addEventListener\('click',event=>\{.*?\n\}\);\n", lambda _: PNG_DOWNLOAD, html, count=1, flags=re.S)
+    if count != 1:
+        raise ValueError('Expected original card export handler is absent')
+    html = html.replace('<a href="jmac_sample.svg" download>Download example iPhone card</a>', '<a href="jmac_sample.png" download>Download example iPhone PNG</a> · <a href="jmac_sample.svg" download>SVG version</a>', 1)
+    html = html.replace('</style>', '.card-downloads{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.card-downloads button[data-download-card]{margin-top:0}</style>', 1)
+    if encoded_data(html) != saved_data:
+        raise ValueError('Saved values changed while adding PNG export')
+    return html
+
+
 def apply_adapter(original):
     data = encoded_data(original)
     if MARKER in original:
-        return refresh_readable_clocks(original)
+        return refresh_png_exports(refresh_source_status(refresh_readable_clocks(original)))
     html = original.replace('</style>', CSS + '</style>', 1)
     html = html.replace("script-src 'unsafe-inline'", "script-src 'self' 'unsafe-inline'", 1)
     html, boundary_count = re.subn(r'<script>\s*const D=', MARKER + '\n<script src="jmac_presentation.js"></script>\n<script>const D=', html, count=1)
@@ -121,7 +190,7 @@ def apply_adapter(original):
             raise ValueError('Missing presentation integration: ' + required)
     if "script-src 'self' 'unsafe-inline'" not in html:
         raise ValueError('The same-origin public presentation module is blocked by the page policy')
-    return refresh_readable_clocks(html)
+    return refresh_png_exports(refresh_source_status(refresh_readable_clocks(html)))
 
 
 def main():

@@ -41,6 +41,27 @@
     }
     return value;
   }
+  function gameState(card, payload) {
+    const raw = card?.source_status;
+    const captured = ({scheduled: 'scheduled', in_progress: 'in progress',
+      source_status_unqualified: 'unqualified status'})[raw] || (raw ? label(raw).toLowerCase() : 'unavailable');
+    const detail = 'At last capture: ' + captured;
+    if (card?.completed === true) return {code: 'COMPLETED', label: 'Completed', detail};
+    if (['canceled', 'cancelled', 'postponed', 'void'].includes(raw)) {
+      return {code: 'NON_NORMAL_SOURCE_STATUS', label: label(raw[0].toUpperCase() + raw.slice(1)) + ' at last capture', detail};
+    }
+    const start = card?.event_time || card?.event_time_pacific;
+    const review = payload?.presentation_review_prepared_at ?? payload?.asof_utc;
+    const validClock = value => typeof value === 'string' && /(?:Z|[+-]\d{2}:\d{2})$/i.test(value) && Number.isFinite(Date.parse(value));
+    if (!validClock(start)) return {code: 'GAME_TIME_UNAVAILABLE', label: 'Game time unavailable', detail};
+    if (!validClock(review)) return {code: 'REVIEW_TIME_UNAVAILABLE', label: 'Review time unavailable', detail};
+    if (Date.parse(start) <= Date.parse(review)) return {code: 'RESULT_NOT_REFRESHED', label: 'Result not refreshed', detail};
+    if (raw !== 'scheduled') return {code: 'SOURCE_STATUS_UNVERIFIED', label: 'Game status unverified', detail};
+    return {code: 'UPCOMING_AT_REVIEW', label: 'Upcoming at review', detail};
+  }
+  function evaluationLabel(card, payload) {
+    return card?.evaluation_role === 'CURRENT_PREGAME' ? gameState(card, payload).label : label(card?.evaluation_role);
+  }
   function quoteClock(position) {
     for (const value of [position?.market_quote_time, position?.priced_at]) {
       if (typeof value === 'string' && value && Number.isFinite(Date.parse(value))) return value;
@@ -110,7 +131,7 @@
         const position = saved.target === 'margin' ? card?.preferred_spread : saved.target === 'total' ? card?.preferred_total : null;
         const best = bestReturn(position);
         const key = name + ':' + saved.event_id + ':' + saved.contract_id;
-        if (!card || !card.this_week_pacific || card.completed || position?.primary_strike !== true || position?.horizon_minutes !== 60 ||
+        if (!card || !card.this_week_pacific || gameState(card, payload).code !== 'UPCOMING_AT_REVIEW' || position?.primary_strike !== true || position?.horizon_minutes !== 60 ||
             !best || position.contract_id !== saved.contract_id || best.side !== saved.side ||
             !finite(saved.expected_net_per_unit) || Math.abs(best.net - saved.expected_net_per_unit) > 1e-9 ||
             !Number.isInteger(saved.rank) || saved.rank < 1 || seen.has(key)) { unsupportedRows++; continue; }
@@ -124,7 +145,7 @@
     return {rows, unsupportedRows};
   }
   function returnBoardHtml(board) {
-    let html = '<p class="fine">Upcoming primary T−60 contracts this week. Men and women retain their separate saved ranks. ' +
+    let html = '<p class="fine">Primary T−60 contracts still upcoming at the fixed review cutoff this week. Men and women retain their separate saved ranks. ' +
       'Net estimates include the supplied fee at the recorded ask; a best-ranked estimate can still be negative.</p>';
     if (!board.rows.length) html += '<p class="empty">Unavailable — no qualified quoted-price and fee comparisons for this selection.</p>';
     for (const row of board.rows) html += '<article class="return-row"><div><span class="label">' +
@@ -136,7 +157,7 @@
       '</div><div class="fine">Observed ask ' + usd(row.best.ask) + ' · fee ' + usd(row.best.fee) +
       '<br>Quote observed ' + esc(row.best.quoteTime) + '</div></article>';
     if (board.unsupportedRows) html += '<p class="missing">' + board.unsupportedRows +
-      ' saved ranking rows lack matching qualified price/fee evidence and are unavailable here. Their game cards remain visible.</p>';
+      ' saved ranking rows are outside the upcoming board at this review cutoff or lack matching qualified price/fee evidence. Their game cards remain visible.</p>';
     return html;
   }
   function gameNetIndex(board) {
@@ -168,13 +189,15 @@
     return pacificDate(value) + ' · ' + clock.replace('AM', 'a.m.').replace('PM', 'p.m.') + ' PT';
   }
   function cardSvg(card, payload) {
+    const state = gameState(card, payload);
     const lines = ['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title description">',
       '<title id="title">' + esc(card.away_team + ' at ' + card.home_team) + ' · Spread &amp; Totals</title>',
       '<desc id="description">Most likely sides and best expected returns at recorded prices are separate. Unsupported inputs remain unavailable.</desc>',
       '<metadata id="saved-clock-evidence">' + esc(JSON.stringify({event_time: card.event_time,
         source_observed_at: card.source_observed_at, forecast_data_asof_utc: payload.asof_utc,
         presentation_review_prepared_at: payload.presentation_review_prepared_at,
-        release_source_sha256: payload.release_source_sha256,
+        release_source_sha256: payload.release_source_sha256, display_status_at_review: state.code,
+        source_status_as_captured: card.source_status, evaluation_role_as_saved: card.evaluation_role,
         spread_quote_time: quoteClock(card.preferred_spread), total_quote_time: quoteClock(card.preferred_total)})) + '</metadata>',
       '<rect width="1080" height="1920" rx="42" fill="#091326"/><rect x="32" y="32" width="1016" height="1856" rx="30" fill="#111f37" stroke="#294261"/>',
       '<g font-family="Arial,Helvetica,sans-serif">'];
@@ -187,6 +210,7 @@
     wrapped(154, card.away_team, 43, 36, '#ffffff');
     wrapped(245, 'at ' + card.home_team, 43, 36, '#ffffff');
     text(332, eventTime(card.event_time_pacific) + ' · ' + (card.league === 'ncaam' ? 'NCAA men' : 'NCAA women'), 22, '#8da3c9');
+    text(360, state.label + ' · ' + state.detail, 20, '#efbd77');
     text(388, 'PREDICTED WINNER', 22, '#8da3c9');
     wrapped(433, card.winner ? card.winner.team + ' · ' + pct(card.winner.side_probability) : 'Unavailable · qualified model input missing', 50, 29);
     text(507, 'Validation winner accuracy · 50/50: ' + pct(card.winner?.validation_accuracy_50_50), 22, '#8da3c9');
@@ -207,7 +231,7 @@
       wrapped(y + 229, position?.proposition || 'Exact contract and qualified model inputs unavailable', 65, 22);
       text(y + 303, 'Quote observed: ' + (quoteClock(position) ? pacificClock(quoteClock(position)) : 'Unavailable'), 19, '#8da3c9');
     }
-    text(1505, label(card.evaluation_role), 23, '#efbd77');
+    text(1505, evaluationLabel(card, payload), 23, '#efbd77');
     text(1550, 'Source observed: ' + (card.source_observed_at ? pacificClock(card.source_observed_at) : 'Unavailable'), 21, '#8da3c9');
     wrapped(1590, 'Winner model: ' + (card.winner?.model_id || 'Unavailable'), 74, 21, '#8da3c9');
     text(1665, 'Release: ' + (payload.source_projection?.release_label || 'Unavailable'), 22, '#8da3c9');
@@ -216,5 +240,5 @@
     text(1855, 'Full contract alternatives and source evidence are on the board.', 21, '#8da3c9');
     return lines.join('') + '</g></svg>';
   }
-  return Object.freeze({label, mostLikely, bestReturn, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg, eventTime, pacificDate, pacificClock});
+  return Object.freeze({label, gameState, evaluationLabel, mostLikely, bestReturn, positionHtml, returnBoard, returnBoardHtml, gameNetIndex, cardSvg, eventTime, pacificDate, pacificClock});
 });

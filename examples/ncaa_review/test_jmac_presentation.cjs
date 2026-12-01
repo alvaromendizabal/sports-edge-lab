@@ -25,17 +25,53 @@ function position() {
 }
 function card(p = position()) {
   return {league: 'ncaam', event_id: 'invented-event', home_team: 'Invented Home', away_team: 'Invented Away',
-    completed: false, this_week_pacific: true, preferred_spread: p, preferred_total: null, winner: null,
+    completed: false, source_status: 'scheduled', this_week_pacific: true, preferred_spread: p, preferred_total: null, winner: null,
     expected_total: null, expected_home_minus_away_margin: null, kalshi_positions: p ? [p] : [],
     event_time_pacific: '2026-11-30T12:30:00-08:00', source_observed_at: '2026-11-30T18:00:00Z',
     evaluation_role: 'EXPOSED_TEST_EVALUATION'};
 }
 function payload(c = card()) {
-  return {games: [c], rankings: {ncaam: {net_return: c.preferred_spread ? [{rank: 1, event_id: c.event_id,
+  return {asof_utc: '2026-11-30T19:30:00Z', games: [c], rankings: {ncaam: {net_return: c.preferred_spread ? [{rank: 1, event_id: c.event_id,
     contract_id: c.preferred_spread.contract_id, target: 'margin', side: 'NO',
     expected_net_per_unit: c.preferred_spread.price_comparison.sides.NO.expected_net_per_unit}] : []},
     ncaaw: {net_return: []}}, source_projection: {release_label: 'Invented renderer fixture'}};
 }
+
+test('source status uses the fixed review cutoff for future, reached and past starts', () => {
+  const data = payload(), c = data.games[0]; c.evaluation_role = 'CURRENT_PREGAME';
+  const original = JSON.stringify(c);
+  assert.equal(P.gameState(c, data).label, 'Upcoming at review');
+  assert.equal(P.gameState(c, data).detail, 'At last capture: scheduled');
+  data.presentation_review_prepared_at = '2026-11-30T20:30:00Z';
+  assert.equal(P.gameState(c, data).label, 'Result not refreshed');
+  data.presentation_review_prepared_at = '2026-12-01T07:49:55Z';
+  assert.equal(P.gameState(c, data).label, 'Result not refreshed');
+  assert.equal(P.evaluationLabel(c, data), 'Result not refreshed');
+  assert.equal(JSON.stringify(c), original);
+  assert.doesNotMatch(P.gameState.toString(), /Date\.now/);
+});
+test('completed games and missing clocks have explicit non-inferred display status', () => {
+  const c = card(), data = payload(c);
+  assert.equal(P.gameState(c, {}).label, 'Review time unavailable');
+  assert.equal(P.gameState(c, {...data, presentation_review_prepared_at: 'invalid'}).label, 'Review time unavailable');
+  c.event_time_pacific = null;
+  assert.equal(P.gameState(c, data).label, 'Game time unavailable');
+  c.completed = true;
+  assert.equal(P.gameState(c, {}).label, 'Completed');
+});
+test('past-start cards retain observations but do not appear as upcoming returns or pregame exports', () => {
+  const data = payload(), c = data.games[0]; c.evaluation_role = 'CURRENT_PREGAME';
+  data.presentation_review_prepared_at = '2026-12-01T07:49:55Z';
+  const original = JSON.stringify(data);
+  const board = P.returnBoard(data);
+  assert.equal(board.rows.length, 0);
+  assert.equal(board.unsupportedRows, 1);
+  const svg = P.cardSvg(c, data);
+  assert.match(svg, /Result not refreshed/);
+  assert.match(svg, /At last capture: scheduled/);
+  assert.doesNotMatch(svg, /Current pregame/);
+  assert.equal(JSON.stringify(data), original);
+});
 
 test('most likely YES and best quoted return NO remain separate', () => {
   const p = position();
@@ -142,6 +178,9 @@ test('untrusted labels and propositions are escaped as text', () => {
   const html = P.positionHtml(p, '<b>Spread</b>');
   assert.doesNotMatch(html, /<script>|<img |<b>Spread/);
   assert.match(html, /&lt;script&gt;invented&lt;\/script&gt;/);
+  const data = payload(card(p)), svg = P.cardSvg(data.games[0], data);
+  assert.doesNotMatch(svg, /<script>|<img |<image |<foreignObject/);
+  assert.match(svg, /&lt;script&gt;invented&lt;\/script&gt;/);
 });
 test('exact served script keeps all current rows visible and empty return sorting unavailable', () => {
   const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
@@ -163,6 +202,9 @@ test('exact served script keeps all current rows visible and empty return sortin
   assert.match(nodes.get('net-return-board').innerHTML, /no qualified quoted-price and fee comparisons/);
   assert.equal(nodes.get('sort').option.disabled, true);
   assert.match(nodes.get('cards').innerHTML, /data-download-card/);
+  assert.match(nodes.get('cards').innerHTML, /Result not refreshed/);
+  assert.match(nodes.get('cards').innerHTML, /At last capture: scheduled/);
+  assert.doesNotMatch(nodes.get('cards').innerHTML, /Current pregame/);
   nodes.get('league').value = 'ncaaw'; vm.runInContext('render()', context);
   assert.equal(count(), data.games.filter(c => c.this_week_pacific && c.league === 'ncaaw').length);
   nodes.get('league').value = 'all'; nodes.get('view').value = 'all'; vm.runInContext('render()', context);
