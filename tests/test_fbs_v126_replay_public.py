@@ -303,6 +303,15 @@ class V130PublicAccountingTests(unittest.TestCase):
             changed=deepcopy(status);changed['preparation'][field]=value
             with self.subTest(field=field),self.assertRaises(ValueError):owner_status_v130.validate(changed)
 
+    def test_launch_wrapper_repair_cannot_claim_science_or_native_qualification(self):
+        repair=self.status['launch_repair']
+        self.assertEqual(repair['failed_phase'],'BEFORE_NATIVE_QUALIFICATION_AND_RESEARCH')
+        self.assertTrue(repair['original_virtualenv_invocation_preserved'])
+        for field,value in [('native_qualification_observed',True),('new_owner_fits',1),('canonical_research_executable_changed',True),('forecast_or_price_refresh',True)]:
+            changed=deepcopy(self.status);changed['launch_repair'][field]=value
+            with self.subTest(field=field),self.assertRaises(ValueError):owner_status_v130.validate(changed)
+        self.assertIn('V130 launch repaired',build(self.data))
+
     def test_exact_training_population_and_exposed_selection(self):
         training=self.status['training']
         self.assertEqual(sum(training['rows_by_season'].values()),4774)

@@ -42,7 +42,19 @@
       "width": 1290
     }
   ],
-  "observed_at_utc": "2026-12-01T22:43:56.932534+00:00",
+  "launch_repair": {
+    "canonical_research_executable_changed": false,
+    "evidence_source": "OWNER_REPORTED_TERMINAL_TRACEBACK",
+    "failed_phase": "BEFORE_NATIVE_QUALIFICATION_AND_RESEARCH",
+    "forecast_or_price_refresh": false,
+    "native_qualification_observed": false,
+    "new_owner_fits": 0,
+    "original_virtualenv_invocation_preserved": true,
+    "reported_failure": "VIRTUALENV_SYMLINK_REJECTED_AFTER_RUNTIME_HASH_PASSED",
+    "runtime_target_sha256_required": true,
+    "status": "INTERPRETER_SYMLINK_HANDLING_REPAIRED"
+  },
+  "observed_at_utc": "2026-12-01T23:33:18.244316+00:00",
   "observed_schedule": {
     "captured_at_utc": "2026-12-01T20:26:12Z",
     "completed": 891,
