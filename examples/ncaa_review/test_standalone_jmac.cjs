@@ -53,6 +53,7 @@ const status = {textContent: ''}, button = {disabled: false, textContent: 'Downl
   assert.match(svg, /La Salle Explorers/); assert.match(svg, /at TBD/);
   assert.match(svg, /width="1080" height="1920"/);
   assert.match(svg, /Unavailable/); assert.match(status.textContent, /SVG prepared/);
+  assert.match(svg, /R58 · main run failed/);
   assert.equal(button.disabled, false);
   console.log(JSON.stringify({status: 'PASS_ACTUAL_COMPILED_SCRIPT_AND_SVG_DOWNLOAD',
     visible: 3990, week: 712, completed: 3274, menWeek: 364, womenWeek: 348,

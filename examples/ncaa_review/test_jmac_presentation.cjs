@@ -229,6 +229,7 @@ test('exact served script keeps all current rows visible and empty return sortin
   nodes.get('league').value = 'all'; nodes.get('view').value = 'all'; vm.runInContext('render()', context);
   assert.equal(count(), data.games.length);
   assert.match(nodes.get('release').textContent, /^R58/);
+  assert.match(nodes.get('release').textContent, /main run failed/);
   assert.doesNotMatch(nodes.get('release').textContent, /[0-9a-f]{64}|STATIC_PROJECTION/);
   assert.match(nodes.get('subtitle').textContent, /Review prepared.*PT/);
   assert.match(nodes.get('source-last-observation').textContent, /Dec 1, 2026.*11:15 a\.m\. PT/);

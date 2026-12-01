@@ -468,6 +468,17 @@ class PublicJmacSourceUnion(unittest.TestCase):
         self.assertEqual(verification['fresh_game_cards'], fresh)
         self.assertEqual(publication['fresh_game_cards'], fresh)
         self.assertTrue(publication['fresh_source_capture_claimed'])
+        current_status = json.loads((self.folder / 'owner_status_latest.json').read_bytes())
+        self.assertEqual(current_status['status'], 'FAILED_RESUMABLE_SUCCESSOR_QUALIFICATION_PENDING')
+        self.assertEqual(current_status['source_display']['saved_card_data_pin'], fresh['summary_pin'])
+        self.assertEqual(current_status['owner_run']['verified_partial_return']['sha256'],
+                         '5d3e04a78085ab80f569a72d3e897114f2afc39d98c971b5684b49fa4e3dfdc6')
+        self.assertEqual(current_status['owner_run']['scientific_stages_completed'], 0)
+        self.assertFalse(current_status['owner_command_available'])
+        self.assertEqual(publication['current_owner_return'], current_status['owner_run']['verified_partial_return'])
+        self.assertEqual(publication['status'], current_status['status'])
+        self.assertIn('R58 main run failed · successor qualification pending', main_html)
+        self.assertIn('Retained research snapshot below.', main_html)
 
 
 
