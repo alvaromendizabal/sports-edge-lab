@@ -18,6 +18,7 @@ from build_v126_replay_board import build,validate
 import owner_status_v127
 import owner_status_v128
 import owner_status_v129
+import owner_status_v130
 
 class V126PublicReplayTests(unittest.TestCase):
     @classmethod
@@ -284,5 +285,126 @@ class V126PublicReplayTests(unittest.TestCase):
         self.assertNotIn(image['file'],[g['file'] for g in self.data['graphics']])
         status['graphics'][0]['alt']='s3://private-bucket/return'
         with self.assertRaisesRegex(ValueError,'private V129'):owner_status_v129.validate(status)
+
+class V130PublicAccountingTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.folder=ROOT/'docs/fbs/spread-totals'
+        cls.data=json.loads((cls.folder/'verified-replay-v126.json').read_text())
+        cls.status=json.loads((cls.folder/'owner-status-v130.json').read_text())
+
+    def test_prepared_release_is_not_an_owner_result(self):
+        status=owner_status_v130.validate(self.status)
+        self.assertEqual(status['preparation']['release_sha256'],owner_status_v130.RELEASE_SHA256)
+        self.assertEqual(status['preparation']['software_tests_passed'],146)
+        self.assertEqual(status['preparation']['native_runtime_qualification'],'PENDING_AT_OWNER_LAUNCH')
+        self.assertEqual(status['scientific_status']['later_v129_owner_result'],'UNVERIFIED')
+        for field,value in [('new_owner_model_fits',168),('new_owner_calibrator_fits',336),('native_runtime_qualification','PASS')]:
+            changed=deepcopy(status);changed['preparation'][field]=value
+            with self.subTest(field=field),self.assertRaises(ValueError):owner_status_v130.validate(changed)
+
+    def test_exact_training_population_and_exposed_selection(self):
+        training=self.status['training']
+        self.assertEqual(sum(training['rows_by_season'].values()),4774)
+        self.assertEqual(training['seasons'],list(range(2020,2026)))
+        self.assertEqual(training['calibration_rows'],342)
+        for field,value in [('selection_status','PRISTINE_HOLDOUT'),('2026_optimizer_labels_hidden',False),('prepared_optimizer_rows',1511)]:
+            changed=deepcopy(self.status);changed['training'][field]=value
+            with self.subTest(field=field),self.assertRaises(ValueError):owner_status_v130.validate(changed)
+
+    def test_saved_forecast_bytes_and_clocks_are_unchanged(self):
+        raw=(self.folder/'verified-replay-v126.json').read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(),owner_status_v130.DATA_SHA256)
+        changed=deepcopy(self.status);changed['displayed_snapshot']['forecast_input_cutoff_utc']=self.status['observed_schedule']['captured_at_utc']
+        with self.assertRaisesRegex(ValueError,'cannot refresh snapshot clocks'):build(self.data,changed)
+        page=build(self.data)
+        self.assertIn('V130 results are not yet incorporated',page)
+        self.assertIn('Preserved V128 / V129 execution record',page)
+
+    def test_complete_ledger_recomputes_without_changing_predictions(self):
+        spec=self.status['accounting'];raw=(self.folder/spec['file']).read_bytes()
+        self.assertEqual((len(raw),hashlib.sha256(raw).hexdigest()),(spec['bytes'],spec['sha256']))
+        ledger=json.loads(raw)
+        self.assertEqual(ledger,owner_status_v130.accounting(self.data))
+        self.assertEqual(len(ledger['rows']),902)
+        self.assertEqual({r['game_id'] for r in ledger['rows']},{g['id'] for g in self.data['games']})
+        for target,summary in ledger['targets'].items():
+            self.assertEqual(summary['full_manifest_games'],902)
+            self.assertEqual(sum(summary['status_buckets'].values()),902)
+        self.assertEqual((ledger['targets']['winner']['correct'],ledger['targets']['winner']['settled_games']),(690,891))
+        for target in ('spread','total'):
+            self.assertEqual(ledger['targets'][target]['settled_games'],0)
+            self.assertIsNone(ledger['targets'][target]['accuracy'])
+            self.assertEqual(ledger['targets'][target]['status_buckets'],{
+                'NO_QUALIFIED_NATIVE_PAIR_IN_SAVED_PROJECTION':892,'PENDING_NORMAL_SETTLEMENT':10})
+
+    def test_native_sides_and_missing_games_never_become_pushes(self):
+        ledger=owner_status_v130.accounting(self.data)
+        for row in ledger['rows']:
+            for target in ('spread','total'):
+                self.assertIn(row[target]['selection'],('YES','NO',None))
+        army=next(r for r in ledger['rows'] if r['game_id']=='401862844')
+        self.assertIsNotNone(army['winner']['selection'])
+        self.assertIsNone(army['spread']['selection']);self.assertIsNone(army['total']['selection'])
+        self.assertFalse(ledger['kalshi_half_credit'])
+        self.assertEqual(ledger['sportsbook_comparison']['spread_refund_games'],13)
+
+    def test_accounting_rejects_row_shrinkage_and_duplicate_primary(self):
+        changed=deepcopy(self.data);changed['games'].pop()
+        with self.assertRaisesRegex(ValueError,'full manifest'):owner_status_v130.accounting(changed)
+        changed=deepcopy(self.data);changed['contracts'].append(next(c for c in changed['contracts'] if c['primary']))
+        with self.assertRaisesRegex(ValueError,'unique binary primary'):owner_status_v130.accounting(changed)
+        changed=deepcopy(self.data);next(c for c in changed['contracts'] if c['primary'])['status']='YES'
+        with self.assertRaisesRegex(ValueError,'settlement cannot be invented'):owner_status_v130.accounting(changed)
+
+    def test_policy_and_current_schedule_do_not_refresh_forecasts(self):
+        self.assertFalse(self.status['observed_schedule']['forecast_values_refreshed'])
+        self.assertEqual(self.status['execution_policy']['default_wall_minutes'],0)
+        for part,key,value in [('execution_policy','compute_budget_usd',None),('execution_policy','maximum_workers',48),
+                ('observed_schedule','forecast_values_refreshed',True),('scientific_status','new_v130_results_available',True)]:
+            changed=deepcopy(self.status);changed[part][key]=value
+            with self.subTest(part=part,key=key),self.assertRaises(ValueError):owner_status_v130.validate(changed)
+
+    def test_operational_graphic_and_prior_evidence_have_exact_pins(self):
+        for image in self.status['graphics']:
+            raw=(self.folder/image['file']).read_bytes()
+            self.assertEqual((len(raw),hashlib.sha256(raw).hexdigest()),(image['bytes'],image['sha256']))
+            self.assertEqual(struct.unpack('>II',raw[16:24]),(1290,2796))
+        self.assertEqual(hashlib.sha256((self.folder/'owner-status-v129.json').read_bytes()).hexdigest(),
+            self.status['evidence']['prior_public_status_sha256'])
+        changed=deepcopy(self.status);changed['graphics'][0]['alt']='s3://private/owner'
+        with self.assertRaisesRegex(ValueError,'private V130'):owner_status_v130.validate(changed)
+
+    def test_all_phone_cards_bind_exact_saved_games_contracts_and_clocks(self):
+        folder=self.folder/'phone-cards-v130'
+        manifest=owner_status_v130.validate_phone_cards(self.data,(folder/'manifest.json').read_bytes(),
+            lambda name:(folder/name).read_bytes())
+        self.assertEqual(self.status['phone_cards']['status'],'SAVED_REPLAY_CARDS_READY')
+        self.assertEqual({c['game_id'] for c in manifest['cards']},{g['id'] for g in self.data['games'] if not g['completed']})
+        self.assertEqual(manifest['missing_primary_contract_games'],['401862844'])
+        self.assertEqual((manifest['games_current_week'],manifest['games_next_week']),(10,1))
+        self.assertEqual(len(list(folder.iterdir())),25)
+
+    def test_phone_source_rejects_probability_clock_or_side_changes(self):
+        folder=self.folder/'phone-cards-v130';manifest_raw=(folder/'manifest.json').read_bytes()
+        original=json.loads((folder/'cards-source.json').read_text())
+        for section,key,value in [('games','winner_probability',0.99),('games','input_as_of','2026-12-01T20:26:12Z'),
+                ('contracts','side','push'),('contracts','executable',True)]:
+            changed=deepcopy(original);changed[section][0][key]=value
+            def read(name):
+                return json.dumps(changed).encode() if name=='cards-source.json' else (folder/name).read_bytes()
+            with self.subTest(section=section,key=key),self.assertRaisesRegex(ValueError,'exact saved values'):
+                owner_status_v130.validate_phone_cards(self.data,manifest_raw,read)
+
+    def test_phone_assets_and_manifest_reject_tampering(self):
+        folder=self.folder/'phone-cards-v130';manifest_raw=(folder/'manifest.json').read_bytes()
+        changed=json.loads(manifest_raw);changed['new_forecasts']=11
+        with self.assertRaisesRegex(ValueError,'phone manifest changed'):
+            owner_status_v130.validate_phone_cards(self.data,json.dumps(changed).encode(),lambda name:(folder/name).read_bytes())
+        def corrupted(name):
+            return b'changed' if name.endswith('.png') else (folder/name).read_bytes()
+        with self.assertRaisesRegex(ValueError,'phone asset integrity'):
+            owner_status_v130.validate_phone_cards(self.data,manifest_raw,corrupted)
+
 
 if __name__=='__main__':unittest.main()

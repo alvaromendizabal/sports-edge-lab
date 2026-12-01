@@ -1,0 +1,113 @@
+{
+  "accounting": {
+    "bytes": 439179,
+    "file": "all-game-accounting-v130.json",
+    "full_manifest_games": 902,
+    "new_predictions": 0,
+    "sha256": "b2f1a9268ef1bb666e758d23eb9ec9a7503146986b88650914cf750480c3d0b1"
+  },
+  "displayed_snapshot": {
+    "data_sha256": "65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22",
+    "forecast_input_cutoff_utc": "2026-12-01T00:05:46.282722Z",
+    "forecasts_preserved": true,
+    "market_capture_utc": "2026-12-01T00:35:23.678455Z",
+    "phone_cards_preserved": true,
+    "quotes_executable": false,
+    "replay_generated_at_utc": "2026-12-01T01:31:42.361522Z"
+  },
+  "evidence": {
+    "independent_review_sha256": "df83b3b3134c2cfeac1b914ca2894351ae86afea7aa74700d25d974878c15708",
+    "local_qualification_sha256": "622275d96b63ecbb1e84fa85314a302f36751f61f93a6be13af60155557c0697",
+    "prior_public_status_sha256": "e74280083a2a216cda2051011b22ade2e7830bd5f16fd4865a850d16f689d918",
+    "private_delivery_readback_sha256": "e99b273b49d9ee74fbca38bd5bbce68e4d4b2229edb8951e4cc7e49edde7cdb7"
+  },
+  "execution_policy": {
+    "cancellation_preserved": true,
+    "compute_budget_usd": 200,
+    "default_wall_minutes": 0,
+    "maximum_wall_minutes": null,
+    "maximum_workers": 42,
+    "minimum_available_cores": 4,
+    "safe_cpu_memory_admission": true,
+    "stall_guard_preserved": true
+  },
+  "graphics": [
+    {
+      "alt": "December 1 Pacific operational status. V130 private delivery is hash verified and 146 software checks passed. Native runtime qualification runs at owner launch. Prepared training contains 4,774 games from 2020\u20132025 plus 342 late 2025 calibration games. The planned ceiling is 168 new base fits and 336 calibration components, not completed work. All 902 saved games remain visible: 891 completed and 11 upcoming. New V130 results are not incorporated. Saved forecasts retain November 30 input clocks and no executable price.",
+      "bytes": 326890,
+      "file": "graphics/fbs_v130_execution_status.png",
+      "height": 2796,
+      "sha256": "eea3a40cbf20b0c0665c8b2509db56ffd28ffa48f0ed74a59c86d983b481647a",
+      "title": "V130 ready; verified results still awaited",
+      "width": 1290
+    }
+  ],
+  "observed_at_utc": "2026-12-01T22:43:56.932534+00:00",
+  "observed_schedule": {
+    "captured_at_utc": "2026-12-01T20:26:12Z",
+    "completed": 891,
+    "current_week": 10,
+    "forecast_values_refreshed": false,
+    "observed": 902,
+    "source": "CFBD_OFFICIAL_SCHEDULE",
+    "upcoming": 11
+  },
+  "owner": "FBS",
+  "phone_cards": {
+    "games": 11,
+    "index_path": "phone-cards-v130/index.html",
+    "manifest_path": "phone-cards-v130/manifest.json",
+    "new_forecasts": 0,
+    "snapshot_sha256": "65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22",
+    "status": "SAVED_REPLAY_CARDS_READY"
+  },
+  "preparation": {
+    "maximum_new_base_fits": 168,
+    "maximum_new_calibration_components": 336,
+    "native_runtime_qualification": "PENDING_AT_OWNER_LAUNCH",
+    "new_owner_calibrator_fits": 0,
+    "new_owner_model_fits": 0,
+    "owner_research_executions_by_preparation": 0,
+    "private_delivery_status": "UPLOADED_AND_READBACK_VERIFIED",
+    "release": "V130",
+    "release_sha256": "611a217dc6cc53b2d2e9e05cce12de588ec5ee54dd29cae34c1d074728161dcd",
+    "software_tests_passed": 146,
+    "status": "READY_FOR_OWNER_LAUNCH"
+  },
+  "schema": "fbs.v130.preparation-and-preserved-replay-public.v1",
+  "scientific_status": {
+    "70_percent_spread_total_accuracy_established": false,
+    "later_v129_owner_result": "UNVERIFIED",
+    "latest_verified_attempt": "V128_FAILED_BEFORE_FITTING",
+    "latest_verified_scientific_return": "V125",
+    "native_kalshi_historical_accuracy_available": false,
+    "new_v130_results_available": false
+  },
+  "training": {
+    "2026_optimizer_labels_hidden": true,
+    "actual_preparation_source_as_of": "2026-12-01T00:05:46.282722Z",
+    "calibration_begins_utc": "2025-11-01T00:00:00Z",
+    "calibration_rows": 342,
+    "calibration_season": 2025,
+    "prepared_optimizer_rows": 4774,
+    "rows_by_season": {
+      "2020": 570,
+      "2021": 887,
+      "2022": 896,
+      "2023": 910,
+      "2024": 919,
+      "2025": 592
+    },
+    "season_training_weights_used": false,
+    "seasons": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "selection_season": 2026,
+    "selection_status": "EXPOSED_2026_DEVELOPMENT"
+  }
+}

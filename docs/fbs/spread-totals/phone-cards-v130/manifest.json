@@ -1,0 +1,524 @@
+{
+  "schema": "fbs.v130.saved-replay-phone-cards.v1",
+  "owner": "FBS",
+  "product": "Spread & Totals",
+  "source_sha256": "65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22",
+  "cards": [
+    {
+      "game_id": "401869535",
+      "title": "Jacksonville State vs Liberty — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner Liberty 74.1%; point favorite Liberty by 13.89, total 53.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401869535.png",
+      "svg": "fbs_v130_saved_401869535.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401869535.png",
+          "bytes": 156426,
+          "sha256": "ee93a188d9386341adbf3545e0c0a59992e6dcf84fcf7e687bb8cbfca21ea9fc",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401869535.svg",
+          "bytes": 15713,
+          "sha256": "b539086d666b5807f50fb308699cbe640de395cfaa819f3089f9f13239331a6c",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    },
+    {
+      "game_id": "401869546",
+      "title": "Louisiana Tech vs Georgia Southern — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner Georgia Southern 57.6%; point favorite Louisiana Tech by 2.11, total 51.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401869546.png",
+      "svg": "fbs_v130_saved_401869546.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401869546.png",
+          "bytes": 161075,
+          "sha256": "a7283834652c68b915d970c4a3d2c7cd3b3dbbb9f0c929115ca82cc7a59a85e4",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401869546.svg",
+          "bytes": 15781,
+          "sha256": "0b28937f1a4bd334de5402981703d98cf159d60fb7344a9ee1c59a4b7a7af9ab",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    },
+    {
+      "game_id": "401869533",
+      "title": "Texas Tech vs Utah — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner Utah 54.2%; point favorite Texas Tech by 0.11, total 61.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401869533.png",
+      "svg": "fbs_v130_saved_401869533.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401869533.png",
+          "bytes": 152946,
+          "sha256": "a4fccf04facb2214abd36874b3ad27dee2f5888861f661b5be54c8f0bf0417bd",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401869533.svg",
+          "bytes": 15648,
+          "sha256": "2451aad57779c3fcc85e34887e46ec98633e471f723f84ed220adc0885489172",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    },
+    {
+      "game_id": "401869542",
+      "title": "San Diego State vs Boise State — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner Boise State 75.1%; point favorite Boise State by 17.89, total 57.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401869542.png",
+      "svg": "fbs_v130_saved_401869542.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401869542.png",
+          "bytes": 159780,
+          "sha256": "1ef9b7fa2ab8e2387fb4d1c2d0abcc64d6765a5d7b0911cc50006e1be917e6ac",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401869542.svg",
+          "bytes": 15732,
+          "sha256": "d13a560aa75bfebac155216b38d3bd53ae1cd013140f9a48518b51d118000675",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    },
+    {
+      "game_id": "401874049",
+      "title": "North Dakota State vs New Mexico — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner New Mexico 71.6%; point favorite New Mexico by 11.89, total 43.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401874049.png",
+      "svg": "fbs_v130_saved_401874049.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401874049.png",
+          "bytes": 162554,
+          "sha256": "f13abdbd5831b4846aeec7c7fa595a92a20aac9aaecf336e550ede1d60f3f7ee",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401874049.svg",
+          "bytes": 15746,
+          "sha256": "1b38efc79b7ff9ef122dd414f2b08c95e265011a40bc728f727ae24d9a3ac5e6",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    },
+    {
+      "game_id": "401858318",
+      "title": "Wake Forest vs Miami — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner Miami 57.8%; point favorite Wake Forest by 2.11, total 52.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401858318.png",
+      "svg": "fbs_v130_saved_401858318.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401858318.png",
+          "bytes": 156896,
+          "sha256": "fb584b85671e26476c4bf264280b24f58b09dc93cbea139acba0cbb7c52ff1ee",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401858318.svg",
+          "bytes": 15685,
+          "sha256": "d0f436e05f24ca589f7763148afe52a99c2a1cd05a08697d96be9328df6c4e22",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    },
+    {
+      "game_id": "401869536",
+      "title": "Toledo vs Buffalo — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner Buffalo 52.1%; point favorite Toledo by 7.11, total 50.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401869536.png",
+      "svg": "fbs_v130_saved_401869536.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401869536.png",
+          "bytes": 151911,
+          "sha256": "c6d3862737079b260d8f52bd45c66f2f5186a067befa14fd4960cc78f9ca4240",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401869536.svg",
+          "bytes": 15649,
+          "sha256": "a1e2857615faa33ec0a864ead965c4e7fdb1018579ea9af43786e7ae926cad1d",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    },
+    {
+      "game_id": "401869545",
+      "title": "Texas vs Georgia — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner Georgia 73.4%; point favorite Georgia by 19.89, total 45.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401869545.png",
+      "svg": "fbs_v130_saved_401869545.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401869545.png",
+          "bytes": 156452,
+          "sha256": "3c7376f1dbb39774cd05db69df3ced8520b4358bad1ca48ef58646afb2267736",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401869545.svg",
+          "bytes": 15653,
+          "sha256": "569d04fd38932b0987aeda6a9d172252241fee1ad5af246f41d74c21a8162099",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    },
+    {
+      "game_id": "401869532",
+      "title": "North Texas vs UTSA — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner UTSA 67.8%; point favorite UTSA by 9.89, total 53.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401869532.png",
+      "svg": "fbs_v130_saved_401869532.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401869532.png",
+          "bytes": 154404,
+          "sha256": "a3107c0bdc17e29e3050bcc799f6deeee9e305111f90a545e126f43e25bdbd47",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401869532.svg",
+          "bytes": 15645,
+          "sha256": "a0f655022427b26e240dc67a1d63160137cfe59c9a257f0cf045107c560ee8a1",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    },
+    {
+      "game_id": "401869534",
+      "title": "Indiana vs UCLA — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner UCLA 60.2%; point favorite UCLA by 0.89, total 52.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401869534.png",
+      "svg": "fbs_v130_saved_401869534.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401869534.png",
+          "bytes": 153246,
+          "sha256": "da22bc6f4fba2830ff17b7f74b719bba7a4fda74097013c9b2cf830b9dbc04ca",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401869534.svg",
+          "bytes": 15625,
+          "sha256": "25cb6f6c92fadb0a605dfb017b9feb4836f34f970639ef902d4819fcd7d82672",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    },
+    {
+      "game_id": "401862844",
+      "title": "Navy vs Army — saved FBS forecast",
+      "alt": "Saved replay, not a newly fitted V130 forecast. Winner Army 57.3%; point favorite Navy by 0.11, total 47.23. Winner calibration unverified. Model-horizon weather unavailable and player availability absent from saved models. Stale observed asks are not executable.",
+      "png": "fbs_v130_saved_401862844.png",
+      "svg": "fbs_v130_saved_401862844.svg",
+      "saved_model_aliases": [
+        "W01",
+        "M01",
+        "M04",
+        "M02"
+      ],
+      "winner_calibration_verified": false,
+      "replay_only": true,
+      "new_v130_forecast": false,
+      "assets": [
+        {
+          "file": "fbs_v130_saved_401862844.png",
+          "bytes": 132271,
+          "sha256": "69eabb3a7017d26940ed0da211eaa106b707a7ce98734685c62497bfaf5cb963",
+          "width": 1290,
+          "height": 2796,
+          "format": "png"
+        },
+        {
+          "file": "fbs_v130_saved_401862844.svg",
+          "bytes": 13067,
+          "sha256": "c6b2f102e0f4b770b7a2b6d03159f66f7b43ba77877cfae7c52635a1f3f3c03b",
+          "width": 1290,
+          "height": 2796,
+          "format": "svg"
+        }
+      ]
+    }
+  ],
+  "card_count": 11,
+  "games_current_week": 10,
+  "games_next_week": 1,
+  "primary_contracts": 20,
+  "missing_primary_contract_games": [
+    "401862844"
+  ],
+  "new_forecasts": 0,
+  "new_owner_fits_by_renderer": 0,
+  "provider_calls": 0,
+  "executable_quotes": 0,
+  "winner_separate_calibration_verified": false,
+  "early_horizon_validated": false,
+  "forecast_input_cutoff_utc": "2026-12-01T00:05:46.282722Z",
+  "market_capture_utc": "2026-12-01T00:35:23.678455Z",
+  "replay_generated_at_utc": "2026-12-01T01:31:42.361522Z",
+  "V130_results_status": "AWAITING_VERIFIED_RETURN",
+  "text_bounds_checked": true,
+  "private_material_scan_passed": true,
+  "total_payload_bytes_excluding_manifest": 1927610,
+  "files": [
+    {
+      "file": "cards-source.json",
+      "bytes": 35976,
+      "sha256": "0ed41f5b96a703ed7836a5a8133c178b2515ebccb540f1f06fb414d55979a28d"
+    },
+    {
+      "file": "fbs_v130_saved_401858318.png",
+      "bytes": 156896,
+      "sha256": "fb584b85671e26476c4bf264280b24f58b09dc93cbea139acba0cbb7c52ff1ee"
+    },
+    {
+      "file": "fbs_v130_saved_401858318.svg",
+      "bytes": 15685,
+      "sha256": "d0f436e05f24ca589f7763148afe52a99c2a1cd05a08697d96be9328df6c4e22"
+    },
+    {
+      "file": "fbs_v130_saved_401862844.png",
+      "bytes": 132271,
+      "sha256": "69eabb3a7017d26940ed0da211eaa106b707a7ce98734685c62497bfaf5cb963"
+    },
+    {
+      "file": "fbs_v130_saved_401862844.svg",
+      "bytes": 13067,
+      "sha256": "c6b2f102e0f4b770b7a2b6d03159f66f7b43ba77877cfae7c52635a1f3f3c03b"
+    },
+    {
+      "file": "fbs_v130_saved_401869532.png",
+      "bytes": 154404,
+      "sha256": "a3107c0bdc17e29e3050bcc799f6deeee9e305111f90a545e126f43e25bdbd47"
+    },
+    {
+      "file": "fbs_v130_saved_401869532.svg",
+      "bytes": 15645,
+      "sha256": "a0f655022427b26e240dc67a1d63160137cfe59c9a257f0cf045107c560ee8a1"
+    },
+    {
+      "file": "fbs_v130_saved_401869533.png",
+      "bytes": 152946,
+      "sha256": "a4fccf04facb2214abd36874b3ad27dee2f5888861f661b5be54c8f0bf0417bd"
+    },
+    {
+      "file": "fbs_v130_saved_401869533.svg",
+      "bytes": 15648,
+      "sha256": "2451aad57779c3fcc85e34887e46ec98633e471f723f84ed220adc0885489172"
+    },
+    {
+      "file": "fbs_v130_saved_401869534.png",
+      "bytes": 153246,
+      "sha256": "da22bc6f4fba2830ff17b7f74b719bba7a4fda74097013c9b2cf830b9dbc04ca"
+    },
+    {
+      "file": "fbs_v130_saved_401869534.svg",
+      "bytes": 15625,
+      "sha256": "25cb6f6c92fadb0a605dfb017b9feb4836f34f970639ef902d4819fcd7d82672"
+    },
+    {
+      "file": "fbs_v130_saved_401869535.png",
+      "bytes": 156426,
+      "sha256": "ee93a188d9386341adbf3545e0c0a59992e6dcf84fcf7e687bb8cbfca21ea9fc"
+    },
+    {
+      "file": "fbs_v130_saved_401869535.svg",
+      "bytes": 15713,
+      "sha256": "b539086d666b5807f50fb308699cbe640de395cfaa819f3089f9f13239331a6c"
+    },
+    {
+      "file": "fbs_v130_saved_401869536.png",
+      "bytes": 151911,
+      "sha256": "c6d3862737079b260d8f52bd45c66f2f5186a067befa14fd4960cc78f9ca4240"
+    },
+    {
+      "file": "fbs_v130_saved_401869536.svg",
+      "bytes": 15649,
+      "sha256": "a1e2857615faa33ec0a864ead965c4e7fdb1018579ea9af43786e7ae926cad1d"
+    },
+    {
+      "file": "fbs_v130_saved_401869542.png",
+      "bytes": 159780,
+      "sha256": "1ef9b7fa2ab8e2387fb4d1c2d0abcc64d6765a5d7b0911cc50006e1be917e6ac"
+    },
+    {
+      "file": "fbs_v130_saved_401869542.svg",
+      "bytes": 15732,
+      "sha256": "d13a560aa75bfebac155216b38d3bd53ae1cd013140f9a48518b51d118000675"
+    },
+    {
+      "file": "fbs_v130_saved_401869545.png",
+      "bytes": 156452,
+      "sha256": "3c7376f1dbb39774cd05db69df3ced8520b4358bad1ca48ef58646afb2267736"
+    },
+    {
+      "file": "fbs_v130_saved_401869545.svg",
+      "bytes": 15653,
+      "sha256": "569d04fd38932b0987aeda6a9d172252241fee1ad5af246f41d74c21a8162099"
+    },
+    {
+      "file": "fbs_v130_saved_401869546.png",
+      "bytes": 161075,
+      "sha256": "a7283834652c68b915d970c4a3d2c7cd3b3dbbb9f0c929115ca82cc7a59a85e4"
+    },
+    {
+      "file": "fbs_v130_saved_401869546.svg",
+      "bytes": 15781,
+      "sha256": "0b28937f1a4bd334de5402981703d98cf159d60fb7344a9ee1c59a4b7a7af9ab"
+    },
+    {
+      "file": "fbs_v130_saved_401874049.png",
+      "bytes": 162554,
+      "sha256": "f13abdbd5831b4846aeec7c7fa595a92a20aac9aaecf336e550ede1d60f3f7ee"
+    },
+    {
+      "file": "fbs_v130_saved_401874049.svg",
+      "bytes": 15746,
+      "sha256": "1b38efc79b7ff9ef122dd414f2b08c95e265011a40bc728f727ae24d9a3ac5e6"
+    },
+    {
+      "file": "index.html",
+      "bytes": 23729,
+      "sha256": "f24aef36247908847234c4c95afacfb6b4d2d61c58dc5f7a0092ca6e7b9cf149"
+    }
+  ]
+}

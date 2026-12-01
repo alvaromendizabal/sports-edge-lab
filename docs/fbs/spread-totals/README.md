@@ -1,3 +1,26 @@
+<!-- FBS_V130_CURRENT_STATUS_BEGIN -->
+# December 1 — V130 delivered; verified results awaited
+
+[Open Spread & Totals](latest.html#v130-execution-status) · [V130 preparation evidence](owner-status-v130.json) · [Every game’s status](all-game-accounting-v130.json) · [All 11 individual phone cards](phone-cards-v130/index.html)
+
+**V130 is ready for owner launch. New V130 results are not yet incorporated in this board.** The private release was uploaded and fully read back by SHA-256. All **146 local software tests passed**. Native runtime qualification is checked at owner launch; the later V129 owner result remains unverified. These preparation receipts do not establish whether a later owner-started execution is running or completed.
+
+The expanded context contains **4,774 optimizer rows from 2020–2025**, with **342 separate late-2025 calibration rows**. The annual training counts are 570, 887, 896, 910, 919 and 592. The finite new campaign allows at most **168 base fits and 336 calibration components**. Those figures are registered budgets, not new completed work. Selection uses **exposed 2026 development results**; 2026 outcomes remain hidden from the optimizer and calibration contexts. The 70% spread/totals target remains unestablished.
+
+The execution policy uses **4–42 safely available cores**, a **42-worker hard ceiling**, **no wall-time limit**, and a **USD 200 compute guard**. Memory admission, genuine completion progress, stall detection, cancellation and newest-checkpoint recovery remain in force.
+
+The latest inspected official schedule capture, **December 1 at 20:26:12 UTC**, retains **902 games: 891 completed and 11 upcoming**. The displayed forecasts retain the earlier **December 1 at 00:05:46.282722 UTC / November 30 Pacific** input cutoff, the original market capture, model roles and exposed replay labels. The individual phone cards reformat those saved outputs; they do not refit or refresh them. All original research and phone cards remain preserved.
+
+**Coverage is distinct from accuracy.** The public projection has a winner forecast for all 902 games. Its 495 qualified observed Kalshi alternatives cover 10 upcoming games, with 10 primary spread sides and 10 primary total sides. All are YES or NO and pending; Army–Navy retains its winner and point forecasts with both contract gaps visible. Historical native accuracy is unavailable in this saved projection. Its separate sportsbook comparison retains 867 observed threshold games, 24 missing threshold games and 13 spread refunds, giving 854 settled spreads and 867 settled totals. No sportsbook refund becomes a Kalshi push or half-win.
+
+Executable prices and fee-supported returns remain unavailable. The cards show their actual saved quote timestamps and explicit stale-price qualifications. Source publication, hosted deployment and a verified scientific return are separate events; the hosted snapshot receipt records the exact public source commit.
+
+Release SHA-256: `611a217dc6cc53b2d2e9e05cce12de588ec5ee54dd29cae34c1d074728161dcd`.
+
+<!-- FBS_V130_CURRENT_STATUS_END -->
+
+## Preserved earlier execution records
+
 <!-- FBS_V129_CURRENT_STATUS_BEGIN -->
 # December 1 — V128 metadata failure; V129 qualified and installed
 

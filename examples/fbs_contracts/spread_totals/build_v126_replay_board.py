@@ -10,10 +10,12 @@ if __package__:
     from . import owner_status_v127
     from . import owner_status_v128
     from . import owner_status_v129
+    from . import owner_status_v130
 else:
     import owner_status_v127
     import owner_status_v128
     import owner_status_v129
+    import owner_status_v130
 
 HERE=Path(__file__).resolve().parent
 ROOT_KEYS=set('schema product owner release snapshot_utc forecast_input_cutoff_utc market_capture_utc population science preparation coverage notes weather_comparisons publication current_roles models objectives uncertainty games contracts graphics'.split())
@@ -86,8 +88,9 @@ def validate(d):
 def build(data, status=None):
     validate(data)
     if status is None:
-        status = json.loads((HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v129.json').read_text())
+        status = json.loads((HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v130.json').read_text())
     status_renderers = {
+        owner_status_v130.SCHEMA: owner_status_v130,
         'fbs.v129.failure-and-preparation-public-status.v1': owner_status_v129,
         'fbs.v128.failure-and-preparation-public-status.v1': owner_status_v128,
     }
@@ -100,7 +103,14 @@ def build(data, status=None):
     require(hashlib.sha256((json.dumps(data,ensure_ascii=False,separators=(',',':'),sort_keys=True)+'\n').encode()).hexdigest()
         == status['displayed_snapshot']['data_sha256'], 'owner status cannot change saved forecast bytes')
     operational_graphics = status_renderer.graphics(status) if hasattr(status_renderer, 'graphics') else ''
-    return (HERE/'v126_replay_board.html.in').read_text().replace('%%PUBLIC_JSON%%',raw).replace('%%OWNER_STATUS%%',status_renderer.render(status)).replace('%%OPERATIONAL_GRAPHICS%%',operational_graphics)
+    owner_html = status_renderer.render(status)
+    if status_renderer is owner_status_v130:
+        prior_path = HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v129.json'
+        prior_raw = prior_path.read_bytes()
+        require(hashlib.sha256(prior_raw).hexdigest() == status['evidence']['prior_public_status_sha256'], 'V130 prior status bytes changed')
+        owner_html += '<details id="prior-execution-record"><summary>Preserved V128 / V129 execution record</summary>'+owner_status_v129.render(json.loads(prior_raw))+'</details>'
+        owner_html += owner_status_v130.accounting_html(data)
+    return (HERE/'v126_replay_board.html.in').read_text().replace('%%PUBLIC_JSON%%',raw).replace('%%OWNER_STATUS%%',owner_html).replace('%%OPERATIONAL_GRAPHICS%%',operational_graphics)
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--data',type=Path,required=True);p.add_argument('--output',type=Path);p.add_argument('--check',action='store_true');a=p.parse_args()
