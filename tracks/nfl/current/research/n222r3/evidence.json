@@ -2,7 +2,7 @@
   "schema": "nfl.public.n222r3.aggregate.v1",
   "review_date": "2026-12-01",
   "source_return_sha256": "5d67c7fd19449d5145ab7d08aca66d54bad38ee4c31955acb811452f2ae54da5",
-  "evaluation": "Exposed 2026 selection; not an untouched test",
+  "evaluation": "Legacy sportsbook exposed 2026 selection; not an admitted full-game binary evaluation",
   "completed_population": 179,
   "selected": [
     {
@@ -306,5 +306,15 @@
   "missing_selected_game_targets": 28,
   "current_game_count": 14,
   "legacy_forecast_identity_conflict": true,
-  "coverage_note": "179 is the recovered frozen evaluation population, not a claim that every game through December 1 is included."
+  "coverage_note": "179 is the recovered frozen evaluation population, not a claim that every game through December 1 is included.",
+  "primary_evaluation": {
+    "status": "PENDING_MATCHED_FULL_GAME_BINARY_EVALUATION",
+    "frozen_manifest_games": 179,
+    "denominator": 179,
+    "binary_wins": null,
+    "binary_losses": null,
+    "binary_accuracy": null,
+    "legacy_records_are_binary_records": false,
+    "missing_labels_are_not_losses": true
+  }
 }

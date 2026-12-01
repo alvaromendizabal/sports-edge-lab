@@ -1,13 +1,13 @@
-# NFL recovered N222R3 research review — December 1, 2026
+# NFL full-game binary evaluation status — December 1, 2026
 
-Sanitized aggregate report for the verified N222R3 return. The page distinguishes exposed 2026 model selection from untouched testing and 2024/25 training-internal chronological diagnostics. It retains all denominators, the five legacy sportsbook spread pushes, missing current source coverage, and failed/incomplete status.
+The primary dashboard reports **binary 2026 evaluation pending** on the full frozen 179-game manifest. No complete binary winner/spread/total rate is admitted. Legacy sportsbook wins and integer-line pushes cannot become binary wins or losses without authentic half-point settlement labels, and missing labels cannot shrink the denominator.
 
-- Spread hit-rate leader: PyTorch, 107/174 decisive games (67 losses, 5 legacy pushes, 179 eligible).
-- Total hit-rate leader: eight-model blend, 108/179 (71 losses, no pushes).
-- Latest invocation: 8 new real fits, 138 reused fitted units, 128 optimizer calls, 1,268 reported native tests. These are owner-return counts, not tests run by this documentation update.
-- Current-week publication remains blocked: 28 missing selected game-target rows across 14 games; retained forecast identities conflict with the current manifest.
-- No qualified current Kalshi contracts; clinical availability covers 0/28 eligible team games. No current positions or winner probabilities are synthesized.
+[Open the shareable status report](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r3/).
 
-The 179-game evaluation is frozen; it does not claim coverage of every game through the review date. No 70% performance, prospective profit, new model promotion, current-price refresh or completed V13 acceptance is asserted. Circa remains separate and unchanged. Static publication does not refresh data or fit models.
+Recovered legacy selections and 2024/25 internal diagnostics remain behind closed audit panels, explicitly labeled as nonbinary historical provenance. The primary page makes no legacy decisive-rate headline or 70% claim.
 
-The [HTML report](index.html) and [aggregate evidence](evidence.json) omit exact private recipe identifiers, feature transforms, weights, raw feeds and owner execution artifacts. Source return SHA-256: `5d67c7fd19449d5145ab7d08aca66d54bad38ee4c31955acb811452f2ae54da5`.
+Current publication remains incomplete: 28 missing selected game-target rows across 14 games, inconsistent retained forecast identities, zero qualified current Kalshi contracts, and clinical coverage for 0/28 team games. No substitute picks or current prices are invented. The frozen 179-game manifest does not establish coverage of every game played through December 1.
+
+The source return recorded 8 new real fits, 138 reused fitted units and 128 optimizer calls; publication performs no fitting or model promotion. V13 completion is not asserted. Circa is separate and unchanged.
+
+[Public HTML](index.html) and [aggregate evidence](evidence.json) omit private recipes, transforms, weights, raw feeds and execution packages. Verified return SHA-256: `5d67c7fd19449d5145ab7d08aca66d54bad38ee4c31955acb811452f2ae54da5`.

@@ -1,23 +1,23 @@
 {
-  "version": "NFL_N222R3_VERIFIED_RESEARCH_REVIEW",
+  "version": "NFL_N222R3_BINARY_EVALUATION_PENDING",
   "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
   "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
   "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/",
   "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#games",
   "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#circa",
   "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#phone",
-  "deployed_at": "2026-12-01T19:41:16Z",
-  "site_version": 93,
-  "site_source_commit": "a0e3972875036f0353c58b2374b77d26e6494116",
-  "archive_sha256": "9cb3d7ea16dc493df42928911a9c085d78203c24ffaec4b1c8e1474a0cb66d81",
-  "archive_bytes": 50134368,
+  "deployed_at": "2026-12-01T19:56:59Z",
+  "site_version": 94,
+  "site_source_commit": "94d57137a49ed3bcad0393611849fb0c2d16b9ea",
+  "archive_sha256": "618c1fcf3bbb98ad4443720472ea9a5d6c9b945721dd66965e779a25702109c4",
+  "archive_bytes": 50135716,
   "audience": "public",
-  "native_publication_receipt": "publication-n222r3-v93.json",
-  "prior_publication_receipt": "publication-n220-v91.json",
+  "native_publication_receipt": "publication-n222r3-v94.json",
+  "prior_publication_receipt": "publication-n222r3-v93.json",
   "github_pull_request": "https://github.com/alvaromendizabal/sports-edge-lab/pull/494",
-  "github_source_provenance": "Scoped NFL mirror of Site version 93. Exact-head CI checks declared anonymous assets and responsive research filters; historical game-card routes and sources are preserved.",
+  "github_source_provenance": "Scoped NFL mirror of Site version94. Primary full-manifest binary evaluation remains pending; legacy records are closed audit-only panels. Exact-head CI checks bytes, routing and responsive interactions.",
   "scientific_scope": {
-    "release": "Recovered N222R3 aggregate review",
+    "release": "Recovered N222R3 status; binary evaluation pending",
     "completed_population": 179,
     "evaluation": "EXPOSED_2026_SELECTION_NOT_UNTOUCHED_TEST",
     "full_current_season_coverage_claimed": false,
@@ -31,7 +31,14 @@
     "forecast_values_changed": 0,
     "production_promotion": false,
     "prices_are_live": false,
-    "v13": "INCOMPLETE"
+    "v13": "INCOMPLETE",
+    "primary_evaluation": "PENDING_MATCHED_FULL_GAME_BINARY_EVALUATION",
+    "frozen_manifest_games": 179,
+    "binary_wins": null,
+    "binary_losses": null,
+    "binary_accuracy": null,
+    "legacy_records_are_binary_records": false,
+    "missing_labels_are_not_losses": true
   },
   "verification": {
     "base_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
@@ -999,8 +1006,8 @@
       },
       {
         "path": "index.html",
-        "bytes": 572235,
-        "sha256": "fcb369f29755d9fac2fb9dac143c792de698a1284620a61c25764940fcbf5378",
+        "bytes": 572358,
+        "sha256": "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3267,20 +3274,20 @@
       },
       {
         "path": "research/n222r3/index.html",
-        "bytes": 19704,
-        "sha256": "4144c1fd27991c8e2883f11f9598b3b65878975b39710b05496af750c6434e68",
+        "bytes": 20494,
+        "sha256": "5f15b1f3cfdb3bad9b69994aa188b3c24cdb44950399b519fc21d32327e318ed",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "research/n222r3/evidence.json",
-        "bytes": 8070,
-        "sha256": "b0bebef8dbd32c825eb02d823fa90db89f866e324edea595bc4a11cd9cf8d8ba",
+        "bytes": 8431,
+        "sha256": "6367417dab2b6d5912ff5add5ebad0fff996e8f31ef716c51f799dbec0d14bb2",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       }
     ],
     "method": "Native deployment and source archive verified; exact-head CI checks each declared anonymous asset against committed bytes.",
-    "browser_status": "Hosted report visually reviewed and Total/Hit rate exercised; independent desktop/mobile exact-head CI pending.",
-    "local_controls": "Public payload parity, 18 metric row denominator checks, privacy scan, JavaScript syntax, and all 12 target/objective filter combinations passed.",
+    "browser_status": "Version94 binary-primary desktop/mobile checks pending exact-head CI; earlier v93 interaction review preserved.",
+    "local_controls": "Primary headline excludes legacy accuracy;179-game denominator and null binary results verified. Public payload parity, metric denominator audit, privacy scan, JS syntax and12 filter combinations passed.",
     "viewports_required": [
       1440,
       390
@@ -3314,7 +3321,7 @@
     "site_file_count": 551,
     "archive_file_count": 552,
     "additional_provider_metadata_files": 1,
-    "archive_bytes": 50134368,
+    "archive_bytes": 50135716,
     "declared_current_assets": 540,
     "preserved_archive_files_outside_http_manifest": 11
   },

@@ -147,6 +147,11 @@ const server=http.createServer((req,res)=>{
       await page.screenshot({path:path.join(output,`n211-entry-${origin.label}-${width}.png`),fullPage:false});
       await currentLink.click();
       assert.equal(await page.title(),'NFL Research · Sports Edge Lab');
+      assert.match(await page.locator('h1').innerText(),/Binary 2026 evaluation/);
+      assert.equal(await page.locator('#legacy-audit').getAttribute('open'),null);
+      assert.doesNotMatch(await page.locator('.grid').innerText(),/107|174|61\.5|60\.3/);
+      await page.locator('#legacy-audit > summary').click();
+      await page.locator('#annual-audit > summary').click();
       assert.equal(await page.locator('#modelRows tr').count(),6);
       assert.equal(await page.locator('#annualRows tr').count(),12);
       await page.getByLabel('Target',{exact:true}).selectOption('total');
