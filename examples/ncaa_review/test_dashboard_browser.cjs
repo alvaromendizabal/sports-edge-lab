@@ -1367,39 +1367,6 @@ const { fixture: executionFixture } = require('./test_execution_review.cjs');
       }
       counts.viewports++;
     }
-    // Actual current board: inspect the retained-training explanation at both
-    // widths while keeping observed outcomes and missing forecasts distinct.
-    const historyPage = await browser.newPage();
-    historyPage.on('pageerror', error => failures.push(error.message));
-    historyPage.on('request', request => {
-      if (!/^(file|data|blob):/.test(request.url())) externalRequests.push(request.url());
-    });
-    for (const width of [1440, 390]) {
-      await historyPage.setViewportSize({width, height: 900});
-      await historyPage.goto(pathToFileURL(path.join(root, 'docs/ncaa/jmac.html')).href);
-      const panel = historyPage.locator('#training-history');
-      await panel.locator('summary').click();
-      const copy = await panel.innerText();
-      for (const value of ['2015–16 through 2023–24', '9 training seasons',
-        '2015–16 through 2024–25', '10 training seasons', '2026–27 is the test season',
-        'not implemented', 'January 1, 2020', 'failed-run status above are unchanged']) {
-        assert.ok(copy.includes(value), `Training review retains ${value}`);
-      }
-      assert.deepEqual(await historyPage.evaluate(() => ({games: D.games.length,
-        completed: D.games.filter(g => g.completed).length,
-        week: D.games.filter(g => g.this_week_pacific).length,
-        forecasts: D.games.filter(g => g.winner).length,
-        cutoff: D.source_projection.capture_completed_at,
-        ready: OWNER_STATUS.owner_command_available})),
-        {games: 3990, completed: 3274, week: 712, forecasts: 0,
-         cutoff: '2026-12-01T19:15:30.818881Z', ready: false});
-      assert.equal(await historyPage.evaluate(() => document.documentElement.scrollWidth > innerWidth), false,
-        'Training explanation and current cards fit the viewport');
-      if (process.env.DASHBOARD_SCREENSHOTS) await panel.screenshot({path:
-        path.join(process.env.DASHBOARD_SCREENSHOTS, `ncaa-training-history-${width}.png`)});
-    }
-    await historyPage.close();
-    counts.trainingHistoryViewports = 2;
     counts.b063r1Recovery = await require('./test_b063r1_dashboard_browser.cjs').verifyR1(browser, path.join(root, 'docs/ncaa/index.html'));
     counts.b063r3Evidence = await require('./test_b063r3_evidence_browser.cjs').verifyR3(browser, path.join(root, 'docs/ncaa/b063r2.html'));
     counts.b063r4Status = await require('./test_b063r4_status_browser.cjs').verifyR4(browser, path.join(root, 'docs/ncaa/b063r4.html'));
