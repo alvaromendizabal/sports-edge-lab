@@ -1,3 +1,21 @@
+<!-- FBS_V127_CURRENT_STATUS_BEGIN -->
+# Latest verified FBS owner attempt: partial work preserved
+
+The V126 attempt beginning **December 1, 2026 at 01:46 UTC** produced known committed lower bounds of **103 base fits and 206 calibration components**: 56/112 from opponent-quality research and 47/94 from the matched frontier. One prior optimizer has unresolved counts; 92 frontier jobs were undispatched. The combined weather/frontier selection did not finish. **The overall fit counts and research campaign remain incomplete.**
+
+**V127 passed native qualification and its canonical executable was installed and read back.** Qualification completed at **2026-12-01T04:16:29.558998+00:00** and installation was verified at **2026-12-01T04:17:24.634169+00:00**. Preparation launched no owner research; these dated receipts do not track a later owner-started run. The continuation preserves the unresolved prior intent without automatic retry, authenticates compatible completed work again, and retains the six-hour default wall budget, USD 200 compute guard and support for c7i.2xlarge, 4xlarge, 8xlarge and 12xlarge.
+
+[Open the board and current status](latest.html#owner-attempt-status) · [Sanitized run-status evidence](owner-status-v127.json)
+
+The board's forecast JSON, CSV, phone cards and existing model selections retain their earlier authenticated snapshot. The partial after-opponents leaders are not promoted into that combined board. Forecast inputs remain **November 30 at 16:05 PST**, with the **16:35 PST** market capture. Quotes remain stale and nonexecutable. Exposed-2026 selection does not establish prospective 70% spread/totals accuracy or native Kalshi historical returns.
+
+Stage numbers are stable workflow identifiers. Stage 53 collects checkpoint dependencies; moving there from stage 13 does not certify the intervening research. In the latest failed attempt those later prerequisites were blocked. Explicitly deferred legacy research and authenticated reuse remain distinct.
+
+The following complete publication record is preserved as dated history. Its preparation-only statements describe that earlier snapshot.
+<!-- FBS_V127_CURRENT_STATUS_END -->
+
+---
+
 # FBS Spread & Totals · verified November 30 Pacific replay
 
 [Open the current analytical board](latest.html) · [Public snapshot](verified-replay-v126.json) · [All 902 games (CSV)](verified-v126-all-games.csv) · [Preserved V124 board](verified-v124.html)

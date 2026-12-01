@@ -15,6 +15,7 @@ ROOT=Path(__file__).resolve().parents[1]
 MODULE=ROOT/'examples/fbs_contracts/spread_totals'
 sys.path.insert(0,str(MODULE))
 from build_v126_replay_board import build,validate
+import owner_status_v127
 
 class V126PublicReplayTests(unittest.TestCase):
     @classmethod
@@ -97,5 +98,37 @@ class V126PublicReplayTests(unittest.TestCase):
         from build_verified_return_board import build as old_build
         old=json.loads((self.folder/'verified-return-v124.json').read_text())
         self.assertEqual((self.folder/'verified-v124.html').read_text(),old_build(old))
+
+    def test_latest_attempt_notice_keeps_forecast_snapshot_and_unknown_counts(self):
+        status=owner_status_v127.validate(json.loads((self.folder/'owner-status-v127.json').read_text()))
+        attempt=status['owner_attempt']
+        self.assertEqual((attempt['known_base_fits_lower_bound'],attempt['known_calibrations_lower_bound'],attempt['prior_unresolved_jobs']),(103,206,1))
+        self.assertIs(attempt['counts_complete'],False)
+        self.assertEqual(status['displayed_snapshot']['data_sha256'],hashlib.sha256((self.folder/'verified-replay-v126.json').read_bytes()).hexdigest())
+        self.assertIn('The combined weather/frontier selection did not finish',build(self.data,status))
+
+    def test_latest_attempt_cannot_promote_partial_science_or_retry_old_unknown(self):
+        base=json.loads((self.folder/'owner-status-v127.json').read_text())
+        for part,key,value in [('owner_attempt','counts_complete',True),('owner_attempt','partial_selection_promoted',True),('owner_attempt','spread_totals_70_percent_established',True),('preparation','owner_research_launched_by_preparation',True),('preparation','automatic_retry_prior_unresolved',True)]:
+            status=deepcopy(base);status[part][key]=value
+            with self.assertRaises(ValueError):owner_status_v127.validate(status)
+        status=deepcopy(base);status['preparation'].update(qualification_status='PENDING',qualification_completed_at_utc=None,engineering_base_fits=14,engineering_calibration_components=None,original_driver_reused_jobs=None)
+        with self.assertRaisesRegex(ValueError,'pending qualification'):owner_status_v127.validate(status)
+
+    def test_latest_attempt_cannot_redate_old_forecasts(self):
+        status=json.loads((self.folder/'owner-status-v127.json').read_text())
+        status['displayed_snapshot']['forecast_input_cutoff_utc']='2026-12-01T02:40:10Z'
+        with self.assertRaisesRegex(ValueError,'cannot refresh snapshot clocks'):build(self.data,status)
+
+    def test_qualification_receipts_do_not_claim_a_later_owner_run_state(self):
+        status=json.loads((self.folder/'owner-status-v127.json').read_text())
+        html=owner_status_v127.render(status)
+        self.assertIs(status['preparation']['owner_research_launched_by_preparation'],False)
+        if status['preparation']['qualification_status']=='PASS':
+            self.assertIn('do not track a later owner-started run',html)
+            self.assertIn('installation verified',html)
+            self.assertNotIn('owner launch pending',html)
+            changed=deepcopy(status);changed['preparation']['installation_verified_at_utc']=None
+            with self.assertRaisesRegex(ValueError,'native qualification evidence'):owner_status_v127.validate(changed)
 
 if __name__=='__main__':unittest.main()

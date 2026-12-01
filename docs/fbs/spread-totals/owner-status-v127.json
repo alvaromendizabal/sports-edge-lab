@@ -1,0 +1,58 @@
+{
+  "displayed_snapshot": {
+    "data_sha256": "7e73b7377bb8ca11edbdbd042f130741ee10c3be2b51cb299f96502b3f8b0653",
+    "forecast_input_cutoff_utc": "2026-12-01T00:05:46.282722Z",
+    "forecasts_preserved": true,
+    "market_capture_utc": "2026-12-01T00:35:23.678455Z",
+    "phone_cards_preserved": true,
+    "quotes_executable": false,
+    "replay_generated_at_utc": "2026-12-01T01:31:42.361522Z"
+  },
+  "observed_at_utc": "2026-12-01T04:19:23Z",
+  "owner": "FBS",
+  "owner_attempt": {
+    "combined_selection_complete": false,
+    "counts_complete": false,
+    "exposed_2026_selection": true,
+    "frontier_base_fits": 47,
+    "frontier_calibrations": 94,
+    "frontier_registered_jobs": 140,
+    "frontier_undispatched_jobs": 92,
+    "known_base_fits_lower_bound": 103,
+    "known_calibrations_lower_bound": 206,
+    "native_kalshi_historical_accuracy_available": false,
+    "partial_selection_promoted": false,
+    "prior_unresolved_jobs": 1,
+    "quality_base_fits": 56,
+    "quality_calibrations": 112,
+    "release": "V126",
+    "return_created_at_utc": "2026-12-01T02:40:10.561711Z",
+    "reused_opponent_fit_states": 72,
+    "reused_weather_fit_states": 72,
+    "spread_totals_70_percent_established": false,
+    "started_at_utc": "2026-12-01T01:46:11Z",
+    "status": "SAFE_PARTIAL_FAILURE_V13"
+  },
+  "preparation": {
+    "automatic_retry_prior_unresolved": false,
+    "compute_budget_usd": 200,
+    "default_wall_minutes": 360,
+    "engineering_base_fits": 14,
+    "engineering_calibration_components": 28,
+    "installation_verified_at_utc": "2026-12-01T04:17:24.634169+00:00",
+    "maximum_workers": 42,
+    "original_driver_reused_jobs": 14,
+    "owner_research_launched_by_preparation": false,
+    "qualification_completed_at_utc": "2026-12-01T04:16:29.558998+00:00",
+    "qualification_status": "PASS",
+    "release": "V127",
+    "supported_instances": [
+      "ml.c7i.2xlarge",
+      "ml.c7i.4xlarge",
+      "ml.c7i.8xlarge",
+      "ml.c7i.12xlarge"
+    ]
+  },
+  "schema": "fbs.v127.owner-attempt-public-status.v1",
+  "source_return_sha256": "8c0e6f12aed6323a578368f43e2f97e904780145e29e1c1b57228f19dc167166"
+}
