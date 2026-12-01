@@ -1,3 +1,27 @@
+<!-- FBS_V128_CURRENT_STATUS_BEGIN -->
+# Latest inspected execution: V127 blocked on memory; V128 installed
+
+The V127 owner attempt beginning **December 1, 2026 at 04:18:39 UTC** ended at **04:46:22 UTC**, after about 27 minutes 44 seconds. It completed **zero new model fits, zero new calibrations and seven selected snapshot-state reuses**. Scientific memory admission exhausted its wait budget; later weather/frontier errors followed the released lease. Final return metadata then requested 4 GiB when only about 835 MiB remained above the existing reserve. **No verified scientific return or improvement was promoted.** This was a resource-admission failure on the current smaller instance, not a model comparison demonstrating that weather or availability lacked value.
+
+**V128 passed six native qualification groups and was installed and read back at 2026-12-01T07:04:13.022120+00:00.** The checks include **112 regression tests (71 new and 41 retained)**, reuse of four actual completed branch receipts, and a separate invented-data test with 14 tiny model fits and 28 calibration components, followed by reuse of those 14 states. Preparation launched **zero owner research runs and produced zero new owner fits**. These dated engineering receipts do not track a subsequent owner-started execution or prove full scientific throughput.
+
+V128 checks completed receipts before requesting scientific workers, measures metadata separately, releases only verified idle transient contexts and stops later dispatch after a resource refusal. It supports **c7i.2xlarge, 4xlarge, 8xlarge and 12xlarge**, with CPU/memory admission, a hard ceiling of **42 workers**, a **six-hour default total invocation limit**, an absolute maximum of **23 hours** and the independent **USD 200 compute guard**. Safe capacity and full campaign completion are not guaranteed by qualification.
+
+[Open the board and current status](latest.html#owner-attempt-status) · [Sanitized V128 status evidence](owner-status-v128.json) · [Operational phone card](graphics/fbs_v128_execution_status.png)
+
+The prior V126 attempt's **103 committed base fits / 206 calibration components remain lower bounds**, with one unresolved optimizer. Its combined weather/frontier selection and full return/dependency verification remain incomplete. The earlier weather-inclusive CatBoost winner remains **690/891 (77.44%)** on exposed-season replay; that contender was absent from the later partial comparison. The 70% spread/totals target and native Kalshi historical edge remain unestablished.
+
+**Every saved game forecast, contract, model selection and source cutoff is retained.** The original six phone cards cover evidence, sources and all eleven upcoming games, including all ten in the saved weekly slate. Navy–Army remains visible with explicit missing native spread/total contracts. The new seventh card reports operations only. Forecast inputs remain **November 30 at 16:05 PST**, with the **16:35 PST** market capture; quotes remain stale and nonexecutable. This status update is not a pregame data refresh.
+
+**Derived-comparison correction:** the weather LightGBM spread model scored **453/854 versus its matched LightGBM control's 421/854 (+32 correct)**. The earlier 418 comparison incorrectly used the separate ExtraTrees reference. Its genuine 418/854 current-role metric remains unchanged. The corrected comparison changes the public JSON digest, with no change to forecasts, quotes, model selections, source clocks, original phone cards or completed-fit counts. This exposed-season comparison has no separately established pair-specific confidence interval.
+
+Stage numbers are stable workflow identifiers: 13 is the weather board; 14–51 are the 38 default-deferred legacy branches; 52 is the dashboard; 53 collects checkpoint dependencies and 54 verifies them. A jump does not certify intervening work or reuse. The V127 attempt failed metadata admission before stage 53 began.
+
+Source publication, hosted deployment and scientific execution remain separate. All following publication records are preserved with their original dates and qualifications.
+<!-- FBS_V128_CURRENT_STATUS_END -->
+
+---
+
 <!-- FBS_V127_CURRENT_STATUS_BEGIN -->
 # Latest inspected FBS owner attempt: partial work preserved
 
