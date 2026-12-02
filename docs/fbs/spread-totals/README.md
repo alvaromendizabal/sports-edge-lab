@@ -1,3 +1,23 @@
+# December 2 — V134 verified; December 2 saved board accounted for
+
+[Open the December 2 Spread & Totals report](v134/index.html) · [Derived public data](v134/board.json) · [All 11 phone-card files](v134/cards/manifest.json) · [Preserved November 30 board](latest.html)
+
+**V134 is prepared and verified for owner launch. This report contains zero new V134 research fits.** The latest verified V133 attempt stopped at memory admission before new fitting. Source publication, Site deployment, a new owner execution, and scientific selection remain separate events. V134 passed 74 local engineering tests plus the native self-test, startup and runtime-launch checks. A V135 future-fixture correction passed 89 local engineering tests; its native qualification and an authenticated corrected UCLA forecast remain pending.
+
+The new dated report retains the **December 2, 2026, 8:58 a.m. Pacific board capture** and market observation, with model-input clocks and the **November 26 selection lock** shown separately. Its full manifest contains **902 games: 891 completed and 11 upcoming**, including ten in the weekly slate. Margin and total forecasts cover **901/902**. UCLA at Indiana remains visible with its current missing forecast; no forecast from the earlier reversed fixture is substituted.
+
+All **711 observed Kalshi contract records** are retained, including **266 unbound** records. Exact proposition wording accounts for these as **216 records across nine other fixtures outside the current FBS game manifest and 50 records for the unresolved UCLA–Indiana ordered binding**. This classification does not promote or bind any unavailable contract. **171 contract probabilities are qualified** in the saved total-model role. The current spread probability role is held for quote-timing requalification, so the report shows nine authenticated primary spread **point-baseline YES/NO** choices without claiming qualified side probabilities. Nine total primaries retain their saved probability-qualified sides. Army–Navy and UCLA–Indiana remain visible with native-contract gaps. Exact equality follows the authenticated strict or inclusive predicate; no Kalshi push, half-credit, fabricated strike, or inferred historical settlement is introduced.
+
+The ten upcoming winner probabilities derived from the held margin model are **withheld**. Their independent MAE point favorites remain visible as **deterministic winner baselines**, with no invented winner probabilities, alongside expected margins and totals. The four current displayed models have zero weather and zero player-availability features; the report does not carry older weather-model claims into this snapshot. The historical objective metrics retain their **824-game selection cohort**, with **601 settled sportsbook spread comparisons and 610 totals**; those are separate from the current 891 completed-game manifest and from native Kalshi accuracy.
+
+The source supplement accounts for **11/11 upcoming games with forecast or advisory evidence**: **four qualified MOS forecasts, six MEX advisory-only games, and one NBX advisory-only game**. The later Army–Navy NBX information clock is **December 2, 10:39 a.m. Pacific**, and is shown separately from the saved prediction capture. Extended advisories do not become fitted input features or new forecasts. Historical source status now reconciles **6,019 games = 6,007 completed + 11 upcoming + one canceled**: Liberty at App State on September 28, 2024, as documented by both schools. The immutable source row and all earlier dated publications are preserved.
+
+A later guarded V134 cached comparison produced a separate board report with **445 qualified contract probabilities**, using a December 2, 8:57 a.m. Pacific selection cutoff. The report was rendered at 11:03 a.m. Pacific. Its final per-game display export remains unverified, so its numerical game outputs are not substituted into the older fully exported snapshot above. The comparison used zero new fits, calibrations or model inferences.
+
+All eleven phone cards are rendered from this exact public projection. Prices remain saved observations with **current executability and fee-supported returns unverified**. The 70% research target is not established by the evidence in this report.
+
+---
+
 # December 2 — V133 delivered; saved all-game forecasts preserved
 
 [Open Spread & Totals](latest.html#v133-current-status) · [Verified execution and coverage status](owner-status-v133.json) · [All 11 saved game cards](phone-cards-v133/index.html) · [Every game's status](all-game-accounting-v130.json)
