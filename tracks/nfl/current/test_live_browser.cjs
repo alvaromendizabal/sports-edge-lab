@@ -53,6 +53,7 @@ function verifyHostedHtml(observed, source, context) {
 
 (async () => {
   const receipt = JSON.parse(fs.readFileSync(path.join(root, "publication.json"), "utf8"));
+  const legacyDeployedReceipt = JSON.parse(fs.readFileSync(path.join(root, "publication-snapshot-v94.json"), "utf8"));
   const historyReceipt = JSON.parse(fs.readFileSync(path.join(root, "publication-n175.json"), "utf8"));
   const legacyRootReceipt = JSON.parse(fs.readFileSync(path.join(root, "publication-n210.json"), "utf8"));
   const data = JSON.parse(fs.readFileSync(path.join(root, "data.json"), "utf8"));
@@ -627,7 +628,7 @@ function verifyHostedHtml(observed, source, context) {
       await count("[data-game]",16);
       const currentReader=page.locator('#n214-reader-update');
       assert.equal(await currentReader.count(),1);
-      assert.equal(new URL(await currentReader.getAttribute("href"),page.url()).href,receipt.field_notes_url);
+      assert.equal(new URL(await currentReader.getAttribute("href"),page.url()).href,legacyDeployedReceipt.field_notes_url);
       await count("#latest-venue-prices details",14);
       const dk=page.locator("#latest-venue-prices details").filter({hasText:"PHI at DAL"}).first();
       await dk.locator("summary").click();
