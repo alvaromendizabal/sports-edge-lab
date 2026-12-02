@@ -8,7 +8,7 @@ The real R7 invocation reached all stages without an exception: **4 new fitted u
 
 Seven [phone sheets](research/n222r7/#phone) preserve all games, actual kickoff times, source clocks and explicit branch roles. The board and its [selected output CSV](research/n222r7/selected-upcoming.csv) contain only public-safe rounded selected output. Team scores combine separate margin and total means. New issue times do not imply refresh of older history inputs.
 
-**Publication status:** prepared source, not a deployment receipt. The last observed live version is **94**. Preserve its verification receipt until a new native deployment and hosted-byte verification. The older R6/R3 sections below are dated archives.
+**Publication status:** Site **version 95 deployed successfully December 2 at 2:22:26 p.m. Pacific**. The current root renders the R7 board, and the byte-exact prior home remains at `saved-site-version-94.html`. Native deployment and parent browser inspection passed; the full declared HTTP audit is separate and runs in exact-head CI. The new V95 receipt and explicit deployed-source mapping preserve older receipts unchanged. The older R6/R3 sections below are dated source archives.
 
 ---
 

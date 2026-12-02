@@ -2,7 +2,7 @@
   "schema": "nfl.public.source-only-update/1",
   "owner": "NFL",
   "release": "N222R7",
-  "status": "PREPARED_SOURCE_NOT_DEPLOYED",
+  "status": "DEPLOYED_VERSION95_NATIVE_VERIFIED_HTTP_AUDIT_PENDING",
   "scope": "14 saved games scheduled December 3\u20137, 2026; 19 selected native game\u2013target cases and 23 missing cases",
   "deployed_site_version_last_observed": 94,
   "prior_deployment_receipt": "publication-n222r3-v94.json",
@@ -19,5 +19,10 @@
     "new_real_nfl_research_fits": 0,
     "main_research_launched": false,
     "forecast_evidence_remains": "N222R7_DATED_SNAPSHOT"
-  }
+  },
+  "deployed_site_version": 95,
+  "native_publication_receipt": "publication-n222r7-v95.json",
+  "deployed_source_mapping": "publication-source-map-v95.json",
+  "native_deployment_succeeded": true,
+  "scientific_refresh_by_publication": false
 }

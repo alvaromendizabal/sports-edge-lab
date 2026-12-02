@@ -2,14 +2,14 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {pathToFileURL}=require('node:url');
-async function verify({browser,output}){
- const root=__dirname,destination=path.join(output,'n222r7-source');fs.mkdirSync(destination,{recursive:true});
- const report={status:'RUNNING',kind:'LOCAL_COMMITTED_SOURCE_BROWSER',viewports:[1440,390],checks:[],errors:[]};
+async function verify({browser,output,url=null,reportLabel="n222r7-source"}){
+ const root=__dirname,destination=path.join(output,reportLabel);fs.mkdirSync(destination,{recursive:true});
+ const report={status:'RUNNING',kind:url?'ANONYMOUS_DEPLOYED_VERSION95':'LOCAL_COMMITTED_SOURCE_BROWSER',viewports:[1440,390],checks:[],errors:[]};
  try{
   for(const width of report.viewports){
    const context=await browser.newContext({viewport:{width,height:900},timezoneId:'America/Los_Angeles'});
    const page=await context.newPage();page.on('pageerror',e=>report.errors.push(String(e)));
-   await page.goto(pathToFileURL(path.join(root,'index.html')).href,{waitUntil:'load'});
+   await page.goto(url || pathToFileURL(path.join(root,'index.html')).href,{waitUntil:'load'});
    const noOverflow=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`${width}: horizontal overflow`);
    assert.equal(await page.locator('.game:visible').count(),14);assert.equal(await page.locator('.game:visible .contract:not(.missing)').count(),0);
    assert.match(await page.locator('[aria-label="Next execution readiness"]').innerText(),/1,788.*nine diagnostic.*zero new real NFL/s);
@@ -28,7 +28,7 @@ async function verify({browser,output}){
    report.checks.push(`${width}: fourteen games, branch separation, nineteen contracts, source clocks, source-only readiness, search, 14px critical text, no overflow, seven phone sheets`);
    await context.close();
   }
-  const context=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false});const page=await context.newPage();await page.goto(pathToFileURL(path.join(root,'index.html')).href);assert.equal(await page.locator('.game:visible').count(),14);await context.close();
+  const context=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false});const page=await context.newPage();await page.goto(url || pathToFileURL(path.join(root,'index.html')).href);assert.equal(await page.locator('.game:visible').count(),14);await context.close();
   assert.deepEqual(report.errors,[]);report.checks.push('Script-free initial clinical view retains all14games');report.status='PASS';return report;
  }catch(error){report.status='FAIL';report.error=String(error.stack||error);throw error;}finally{fs.writeFileSync(path.join(destination,'browser-checks.json'),JSON.stringify(report,null,2)+'\n');}
 }

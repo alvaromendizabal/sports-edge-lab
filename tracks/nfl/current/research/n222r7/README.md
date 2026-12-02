@@ -26,4 +26,4 @@ The deterministic phone renderer uses Pillow, NumPy and Open Sans fonts. All sev
 
 ## Publication status
 
-These files are a prepared source artifact, not a deployment receipt. The previously observed public Site remains version 94 until an actual successful deployment and anonymous hosted-byte verification are recorded. Preserve the version-94 receipt and the existing source correction mapping until that explicit reconciliation. Existing R3/R6 research remains dated archival evidence.
+Site version 95 deployed successfully on December 2, 2026 at 2:22:26 p.m. Pacific. The current home renders this R7 board; the prior version-94 home remains available at `saved-site-version-94.html`. Native deployment and the parent browser inspection succeeded; the full declared HTTP asset audit is tracked separately by exact-head CI. `publication-n222r7-v95.json` and `publication-source-map-v95.json` document the actual deployment and source mapping. Older receipts remain immutable. Existing R3/R6 source research retains its dated scope.
