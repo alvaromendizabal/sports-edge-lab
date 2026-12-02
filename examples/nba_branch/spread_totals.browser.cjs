@@ -125,7 +125,13 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     assert.match(await page.locator("#owner-observation").innerText(), /B120 R4, partial and resumable/);
     assert.match(await page.locator("#owner-run-clocks").innerText(), /Science finished.*Verified return published/);
     const replacement = board.latest_operational_update?.replacement || board.next_release_preparation;
-    assert.equal(await page.locator("#release-badge").innerText(), (board.latest_execution_observation ? `${board.latest_execution_observation.latest_execution_release} interrupted · R11 preparation` : board.current_owner_execution ? `${board.current_owner_execution.release} · Verified partial` : `${replacement.release_label} · ${replacement.status_label}`).toUpperCase());
+    const recovery = board.latest_execution_observation;
+    const ready = recovery?.next_release_status === "PREPARED_AND_VERIFIED_USER_LAUNCH_READY";
+    assert.equal(await page.locator("#release-badge").innerText(), (ready ? `${recovery.next_release} · Ready for user launch` : recovery ? `${recovery.latest_execution_release} interrupted · R11 preparation` : board.current_owner_execution ? `${board.current_owner_execution.release} · Verified partial` : `${replacement.release_label} · ${replacement.status_label}`).toUpperCase());
+    if (ready) {
+      assert.match(await page.locator("#current-run-summary").innerText(), /Native delivery verified.*zero main research runs.*no R11 model result/s);
+      assert.equal(recovery.next_release_verification.research_result_verified, false);
+    }
     assert.match(await page.locator("#latest-incident-summary").innerText(), /signal 9.*exit 137/);
     assert.match(await page.locator("#latest-injury-current").innerText(), /202 \/ 4,904/);
     assert.match(await page.locator("#latest-injury-historical").innerText(), /312 \/ 15,556/);

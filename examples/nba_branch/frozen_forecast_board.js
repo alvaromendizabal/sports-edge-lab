@@ -123,7 +123,9 @@
   const recovery=BOARD.latest_execution_observation;
   if(recovery){
     $("current-run-summary").innerHTML+=`<p><strong>${e(recovery.latest_execution_release)} · ${e(recovery.latest_execution_status.replaceAll("_"," ").toLowerCase())}.</strong> ${e(recovery.summary)} Latest observation ${e(clock(recovery.observed_at_utc))}. R8 remains the verified return behind these saved forecasts.</p>`;
-    $("release-badge").textContent=`${recovery.latest_execution_release} interrupted · R11 preparation`;
+    const ready=recovery.next_release_status==="PREPARED_AND_VERIFIED_USER_LAUNCH_READY";
+    $("release-badge").textContent=ready?`${recovery.next_release} · Ready for user launch`:`${recovery.latest_execution_release} interrupted · R11 preparation`;
+    if(ready){$("current-run-summary").innerHTML+=`<p><strong>${e(recovery.next_release)} · preparation verified.</strong> Native delivery verified ${e(clock(recovery.next_release_verification.verified_at_utc))}. The command was ready for user launch at that observation. Preparation launched zero main research runs and establishes no R11 model result.</p>`;}
     document.querySelector(".notice > .wrap").textContent=recovery.summary;
   }
   $("source-clock").textContent=`Current model inputs ${clock(b.source_as_of_at_utc)}`;
