@@ -1,0 +1,13 @@
+{
+  "schema": "nfl.public.native-publication.v1",
+  "site_version": 93,
+  "site_source_commit": "a0e3972875036f0353c58b2374b77d26e6494116",
+  "deployed_at": "2026-12-01T19:41:16Z",
+  "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
+  "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r3/",
+  "archive_sha256": "9cb3d7ea16dc493df42928911a9c085d78203c24ffaec4b1c8e1474a0cb66d81",
+  "archive_bytes": 50134368,
+  "scientific_refresh_by_publication": false,
+  "source_return_sha256": "5d67c7fd19449d5145ab7d08aca66d54bad38ee4c31955acb811452f2ae54da5",
+  "prior_receipt": "publication-n220-v91.json"
+}

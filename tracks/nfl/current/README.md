@@ -1,3 +1,11 @@
+# NFL current research status — December 1, 2026
+
+The [N222R3 status report](research/n222r3/index.html) now makes **full-game binary 2026 evaluation pending** the primary result. The frozen manifest contains 179 games; no legacy decisive-rate denominator or inferred binary result is presented as current performance. Recovered sportsbook records remain in collapsed legacy audit panels. Current-week selected forecasts remain incomplete: 28 missing spread/total rows across 14 games, zero qualified current Kalshi contracts, and clinical availability for 0/28 team games. Retained forecast identities conflict with the current manifest. No new current-week picks are published.
+
+[Open the shareable N222R3 review](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r3/). The binary-primary status correction was published December 1, 2026 at19:56:59 UTC as version94, site source commit `94d57137a49ed3bcad0393611849fb0c2d16b9ea`. Publication does not refresh data or fit models. The historical dashboard below remains a dated Week 12 record.
+
+---
+
 # NFL Week 12 — Sunday night final, original picks preserved
 
 [Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/) · [Result and source clocks](week-12-field-notes/n220/result-refresh.json) · [Execution status](n220-execution-status.json)
