@@ -1,3 +1,19 @@
+# December 2 — V133 delivered; saved all-game forecasts preserved
+
+[Open Spread & Totals](latest.html#v133-current-status) · [Verified execution and coverage status](owner-status-v133.json) · [All 11 saved game cards](phone-cards-v133/index.html) · [Every game's status](all-game-accounting-v130.json)
+
+The **V133 executable and SHA-256-guarded owner command have been delivered**. This publication adds no owner fits or refreshed forecasts. The latest verified owner attempt is V131, which paused at source memory admission before new fitting. A later owner execution was reported, but its return has not been verified here.
+
+The displayed saved models trained on **2024–2025**. The five fitted states behind M01–M06 record **1,511 optimizer rows and 342 disjoint calibration rows**; W01 verifies those training seasons but did not export row counts. The **2020–2025 expansion remains prepared work**, with 4,774 optimizer rows and 342 separate calibration rows. Selection on 2026 is exposed development selection. The 70% spread/totals target is unestablished.
+
+The board now foregrounds the common **902-game manifest: 891 completed and 11 upcoming**. Winner forecasts cover 902/902. Native Kalshi spread and total pairs each cover 10/902, all pending; settled native accuracy is unavailable. Every observed contract chooses YES or NO under its own threshold terms. Missing contracts remain explicit rather than becoming invented lines, pushes, losses, or half-wins. The separate sportsbook comparison retains its own 854 spread and 867 total settled denominators.
+
+The latest prepared weather-source census is **6,007/6,007 completed games across 2020–2026**. The older **2,698/2,756** figure belongs to the saved fitted study. Availability remains **29/902 both-team T60 reports**, and the displayed saved champions retain zero player-availability inputs. Source recovery is distinct from a new fit.
+
+All 11 phone cards preserve the **November 30, 2026, 4:05 p.m. PST** forecast inputs and **4:35 p.m. PST** market capture. W01 winner, M01 spread, and M02 total probabilities come from independent model roles, not one joint distribution. Quotes are nonexecutable; calibrated winner probabilities, T60 performance at the early forecast horizons, and fee-supported returns remain unverified. The original forecast JSON is unchanged. Earlier dated execution records remain below.
+
+---
+
 <!-- FBS_V130_CURRENT_STATUS_BEGIN -->
 # December 1 — V130 launch repaired; verified results awaited
 
