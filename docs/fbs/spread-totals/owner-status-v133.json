@@ -1,0 +1,166 @@
+{
+  "all_game_accounting": {
+    "completed": 891,
+    "equal_strike_uses_actual_contract_predicate": true,
+    "full_manifest_games": 902,
+    "kalshi_half_credit": false,
+    "manifest_sha256": "8e927a3842149fb7dd6e8ab4a7a67f32a6c878985af64e99f0d6f00c4273b5c9",
+    "native_contract_selections": [
+      "YES",
+      "NO"
+    ],
+    "new_predictions": 0,
+    "owner": "FBS",
+    "schema": "fbs.v130.public-full-manifest-accounting.v1",
+    "scope": "SAVED_PUBLIC_PROJECTION; NOT_ALL_PROVIDER_HOLDINGS",
+    "source_snapshot_sha256": "65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22",
+    "sportsbook_comparison": {
+      "completed_manifest": 891,
+      "grading": "PRESERVED_SPORTSBOOK_TERMS; NOT_KALSHI_ACCURACY",
+      "missing_threshold_games": 24,
+      "observed_threshold_games": 867,
+      "spread_refund_games": 13,
+      "spread_settled_games": 854,
+      "total_settled_games": 867
+    },
+    "targets": {
+      "spread": {
+        "accuracy": null,
+        "accuracy_basis": "UNAVAILABLE_NATIVE_HISTORY",
+        "correct": null,
+        "coverage": 0.011086474501108648,
+        "forecast_or_native_pair_games": 10,
+        "full_manifest_games": 902,
+        "settled_games": 0,
+        "status_buckets": {
+          "NO_QUALIFIED_NATIVE_PAIR_IN_SAVED_PROJECTION": 892,
+          "PENDING_NORMAL_SETTLEMENT": 10
+        },
+        "unavailable_is_not_a_loss_or_a_push": true
+      },
+      "total": {
+        "accuracy": null,
+        "accuracy_basis": "UNAVAILABLE_NATIVE_HISTORY",
+        "correct": null,
+        "coverage": 0.011086474501108648,
+        "forecast_or_native_pair_games": 10,
+        "full_manifest_games": 902,
+        "settled_games": 0,
+        "status_buckets": {
+          "NO_QUALIFIED_NATIVE_PAIR_IN_SAVED_PROJECTION": 892,
+          "PENDING_NORMAL_SETTLEMENT": 10
+        },
+        "unavailable_is_not_a_loss_or_a_push": true
+      },
+      "winner": {
+        "accuracy": 0.7744107744107744,
+        "accuracy_basis": "EXPOSED_SAVED_WINNER_REPLAY",
+        "correct": 690,
+        "coverage": 1.0,
+        "forecast_or_native_pair_games": 902,
+        "full_manifest_games": 902,
+        "settled_games": 891,
+        "status_buckets": {
+          "PENDING": 11,
+          "SETTLED_REPLAY": 891
+        },
+        "unavailable_is_not_a_loss_or_a_push": true
+      }
+    },
+    "upcoming": 11
+  },
+  "base_github_commit": "ffbfcb088464ee1e9d453937124115cd08f2e26f",
+  "displayed_snapshot": {
+    "data_sha256": "65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22",
+    "forecast_input_cutoff_utc": "2026-12-01T00:05:46.282722Z",
+    "forecasts_preserved": true,
+    "market_capture_utc": "2026-12-01T00:35:23.678455Z",
+    "quotes_executable": false,
+    "replay_generated_at_utc": "2026-12-01T01:31:42.361522Z"
+  },
+  "forecast_role_note": "The historical TensorFlow spread leader remains in the research record but is held for current inference after quote-timing sensitivity. Current spread probabilities use the eligible ExtraTrees state. This does not improve its historical accuracy.",
+  "latest_verified_owner_attempt": {
+    "new_calibration_components": 0,
+    "new_model_fits": 0,
+    "reason": "SOURCE_PROCESS_POOL_MEMORY_ADMISSION",
+    "release": "V131",
+    "scientific_complete": false,
+    "status": "BLOCKED_RESOURCE_RESUMABLE"
+  },
+  "newer_owner_execution": {
+    "reported_by_owner": true,
+    "verified_return_available_to_this_update": false
+  },
+  "observed_at_utc": "2026-12-02T15:49:18Z",
+  "owner": "FBS",
+  "preparation": {
+    "V132": "LOCALLY_QUALIFIED_AND_DELIVERED; NATIVE_OWNER_RESULT_NOT_VERIFIED",
+    "V133": "VERIFIED_EXECUTABLE_AND_OWNER_COMMAND_DELIVERED; OWNER_RESULT_NOT_VERIFIED",
+    "new_fits_or_forecasts_claimed": 0
+  },
+  "product": "Spread & Totals",
+  "publication": {
+    "forecast_inputs_refreshed": false,
+    "github_source_committed": false,
+    "hosted_deployment_verified": false
+  },
+  "saved_selected_model_training": {
+    "M01_to_M06": {
+      "disjoint_calibration_rows": 342,
+      "optimizer_rows": 1511
+    },
+    "W01": {
+      "row_counts_exported": false
+    },
+    "seasons": [
+      2024,
+      2025
+    ],
+    "selection_regime": "2026_EXPOSED_SELECTION_REPLAY",
+    "six_season_fits_verified": false
+  },
+  "schema": "fbs.v133.reporting-preparation-public.v1",
+  "source_coverage": {
+    "additional_global_field_source_prepared": true,
+    "availability_six_year_complete": false,
+    "completed_games": 6007,
+    "completed_weather_source_missing": 0,
+    "completed_weather_source_qualified": 6007,
+    "current_season_availability_both_sides_t60": 29,
+    "current_season_completed": 891,
+    "current_season_manifest": 902,
+    "full_context_games": 6019,
+    "native_outcome_evaluation_pending_owner_execution": true,
+    "observed_at_utc": "2026-12-02T01:09:17.759826+00:00",
+    "prior_remaining_physical_field_gap_games": 10,
+    "qualified_weather_by_season": {
+      "2020": 570,
+      "2021": 887,
+      "2022": 896,
+      "2023": 910,
+      "2024": 919,
+      "2025": 934,
+      "2026": 891
+    },
+    "source_preparation_is_fitted_feature_use": false,
+    "upcoming_extended_advisories": 10,
+    "upcoming_games": 11,
+    "upcoming_qualified_mos_forecasts": 0
+  },
+  "training_preparation": {
+    "disjoint_late_2025_calibration_rows": 342,
+    "prepared_optimizer_rows": 4774,
+    "season_training_reweighting": false,
+    "seasons": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "selection_labels_used_in_optimizer_or_calibrator": false,
+    "selection_season": 2026,
+    "selection_status": "EXPOSED_2026_DEVELOPMENT"
+  }
+}

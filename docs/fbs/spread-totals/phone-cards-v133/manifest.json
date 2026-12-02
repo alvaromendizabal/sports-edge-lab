@@ -1,0 +1,177 @@
+{
+  "cards": [
+    {
+      "away": "Jacksonville State",
+      "bytes": 262783,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401869535.png",
+      "game_id": "401869535",
+      "home": "Liberty",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "d7a742b55e22f480a7c94c2a5571efc566024af3e762599d3ba021bdb72bbc21"
+    },
+    {
+      "away": "Louisiana Tech",
+      "bytes": 276171,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401869546.png",
+      "game_id": "401869546",
+      "home": "Georgia Southern",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "04f12d7aa137c70426c56bb911b0b974804db6dd631e5d1c7d757f2ff784d7e0"
+    },
+    {
+      "away": "Texas Tech",
+      "bytes": 256129,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401869533.png",
+      "game_id": "401869533",
+      "home": "Utah",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "c5a89e58fc219274b9a9c6c77f78f30be641436a90efd3cdc384002eda8237d4"
+    },
+    {
+      "away": "San Diego State",
+      "bytes": 267480,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401869542.png",
+      "game_id": "401869542",
+      "home": "Boise State",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "821517c462c7f123a4a5568b700702c18e2ca11d0e6211fff910f919f4861a01"
+    },
+    {
+      "away": "North Dakota State",
+      "bytes": 278188,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401874049.png",
+      "game_id": "401874049",
+      "home": "New Mexico",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "673cc332a0dc02e28023202cce7c590cde99d3816d0b09c5184a23b91e42b96d"
+    },
+    {
+      "away": "Wake Forest",
+      "bytes": 271009,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401858318.png",
+      "game_id": "401858318",
+      "home": "Miami",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "0755bf363eec04b7c672dca3cb2c2368a9cfa873db3b60ae8ac83b7df7bde97e"
+    },
+    {
+      "away": "Toledo",
+      "bytes": 255420,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401869536.png",
+      "game_id": "401869536",
+      "home": "Buffalo",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "a3dffad52045f1015dcc4842ec4035a2d01f25bed73dc0e1b6dcd22aca24fc28"
+    },
+    {
+      "away": "Texas",
+      "bytes": 258233,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401869545.png",
+      "game_id": "401869545",
+      "home": "Georgia",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "e2503528c7d5b3ede8972f03ca8ad9c863ef5d9dba92a533e985e8a6959db813"
+    },
+    {
+      "away": "North Texas",
+      "bytes": 259684,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401869532.png",
+      "game_id": "401869532",
+      "home": "UTSA",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "e4cfeba2aa4eaed2609f2df6539e8de6e283dd2173c250c42239e35ca0076d5e"
+    },
+    {
+      "away": "Indiana",
+      "bytes": 253216,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401869534.png",
+      "game_id": "401869534",
+      "home": "UCLA",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "c3acfc6c5a9f5b941e9daaa975d56fe5ec798b53355cfc33df62be2b3c2eb83a"
+    },
+    {
+      "away": "Navy",
+      "bytes": 211035,
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "file": "fbs_saved_401862844.png",
+      "game_id": "401862844",
+      "home": "Army",
+      "input_as_of": "2026-12-01T00:05:46.282722+00:00",
+      "last_content_y": 2372,
+      "new_forecast": false,
+      "sha256": "48e4d5f803b57745d78735bd8d7664f668b6598372ae5ce5812fc738f5c70e09"
+    }
+  ],
+  "forecast_input_cutoff_utc": "2026-12-01T00:05:46.282722Z",
+  "games": 11,
+  "market_capture_utc": "2026-12-01T00:35:23.678455Z",
+  "new_forecasts": 0,
+  "new_model_fits": 0,
+  "quotes_executable": false,
+  "schema": "fbs.v133.saved-analytical-phone-cards.v1",
+  "source_sha256": "65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22"
+}
