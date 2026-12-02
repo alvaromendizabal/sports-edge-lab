@@ -3,6 +3,7 @@ import copy
 import json
 from pathlib import Path
 import unittest
+from .saved_public_fixtures import public_board
 
 from .last_observed_market import validate_last_observed_market, validate_latest_execution_observation, validate_public_evidence_status
 from .saved_market_overlay import overlay_row
@@ -11,7 +12,7 @@ from .saved_market_overlay import overlay_row
 class LastObservedMarketTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data = json.loads((Path(__file__).resolve().parents[2] / "tracks/nba/current/board.json").read_text())
+        cls.data = public_board(earlier=True)
 
     def changed(self):
         return {**self.data, "last_observed_pregame_market": copy.deepcopy(self.data["last_observed_pregame_market"])}
@@ -83,7 +84,7 @@ class LastObservedMarketTests(unittest.TestCase):
 class PreparedDeliveryStatusTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data = json.loads((Path(__file__).resolve().parents[2] / "tracks/nba/current/board.json").read_text())
+        cls.data = public_board(earlier=True)
         # Retain the actual earlier ready-release receipt and its negative gates.
         cls.data["latest_execution_observation"] = next(row for row in cls.data["earlier_execution_observations"]
             if row.get("latest_execution_release") == "B120 R10" and row.get("next_release") == "B120 R11"

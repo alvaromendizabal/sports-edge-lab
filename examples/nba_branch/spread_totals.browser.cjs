@@ -37,9 +37,10 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
         const later=board.current_market_overlay,currentIds=new Set(currentGames.map(g=>g.game_id));
         const winnerGames=new Set(later.winner_rows.filter(r=>currentIds.has(r.game_id)&&r.horizon_minutes===60).map(r=>r.game_id));
         assert.equal(await page.locator(".frozen-winner-position .frozen-choice").count(),winnerGames.size);
-        assert.match(await page.locator("#frozen-source-gaps").innerText(),board.latest_calendar_observation?/Later official NBA date observations/:/no bound 2026–27 season object/);
+        assert.match(await page.locator("#frozen-source-gaps").innerText(),frozen.full_completed_census_qualified?/completed-game census is verified/:board.latest_calendar_observation?/Later official NBA date observations/:/no bound 2026–27 season object/);
         assert.match(await page.locator("#calendar-clock").innerText(),new RegExp(String(frozen.completed_games)));
-        const currentQuote=later.spread_total_rows.find(r=>currentIds.has(r.game_id)&&r.horizon_minutes===60);
+        const baseMarket=currentGames.find(g=>g.horizons["60"]?.contracts.some(c=>c.primary_strike&&c.variable!=="total"));
+        const currentQuote=later.spread_total_rows.find(r=>currentIds.has(r.game_id)&&r.horizon_minutes===60)||{game_id:baseMarket.game_id,contracts:baseMarket.horizons["60"].contracts};
         const card=page.locator(`[data-frozen-game-id="${currentQuote.game_id}"]`);
         const primary=currentQuote.contracts.find(c=>c.primary_strike&&c.variable!=="total");
         assert.ok((await card.locator(".frozen-sides").innerText()).includes(primary.proposition));
@@ -77,7 +78,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
       const marketGame = currentGames.find(game => game.horizons["60"]?.contracts.length);
       if (marketGame) {
         const detail = page.locator(`[data-frozen-contract-game="${marketGame.game_id}"]`);
-        await detail.locator(":scope > summary").click();
+        if(await detail.getAttribute("open")===null)await detail.locator(":scope > summary").click();
         await page.waitForFunction(id => document.querySelector(`[data-frozen-contract-game="${id}"]`).dataset.loaded === "true", marketGame.game_id);
         assert.equal(await detail.locator(".frozen-alternative").count(), marketGame.horizons["60"].contracts.length);
         assert.equal(await detail.locator(".frozen-alternative h4").first().innerText(), marketGame.horizons["60"].contracts[0].proposition);
@@ -134,12 +135,14 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     }
     if (board.public_evidence_status) {
       const summary = await page.locator("#current-evidence").innerText();
-      assert.match(summary, /65\.35%.*198 \/ 303 correct.*retrospective replay/s);
-      assert.match(summary, /As-issued settled coverage: 0 \/ 303/);
-      assert.match(summary, /Spread.*Unavailable.*0 verified settlements.*330 distinct/s);
-      assert.match(summary, /Total.*Unavailable.*0 verified settlements.*290 distinct/s);
-      assert.match(summary, /303 known finals \/ 1,226 observed manifest games/);
-      assert.match(summary, /current complete schedule and completed-game census remain unverified/);
+      assert.match(summary, /64\.95%.*202 \/ 311 correct.*retrospective replay/s);
+      assert.match(summary, /As-issued settled coverage: 0 \/ 311/);
+      assert.match(summary, /Spread.*42\.86%.*3 \/ 7 correct.*Coverage 7 \/ 311 completed games; 304 ungraded/s);
+      assert.match(summary, /Total.*Unavailable.*0 verified settlements.*Coverage 0 \/ 311/s);
+      assert.match(summary, /311 known finals \/ 1,226 observed manifest games/);
+      assert.match(summary, /completed-game census is verified.*future and postseason schedule completeness remains unverified/s);
+      assert.match(summary, /15 completed and 25 future games/);
+      assert.match(await page.locator("#current-run-summary").innerText(), /R11.*recovered saved forecast application.*18,390.*prediction values/s);
       assert.match(await page.locator("#current-run-summary").innerText(), /native qualification is in progress/i);
       checks.push("three_targets_replay_settlement_denominators_and_pending_native_qualification");
     }

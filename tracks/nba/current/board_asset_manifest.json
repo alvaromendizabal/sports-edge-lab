@@ -3,12 +3,12 @@
   "name": "board.json",
   "gzip_name": "board.json.gz",
   "original_pin": {
-    "bytes": 40248596,
-    "sha256": "13bcfdaa8aaf92010e6dbb07c4b50b0ee45829a6d6b55d9af985b88ab34155b1"
+    "bytes": 39781234,
+    "sha256": "0b29a416ed922234fc4f43673fe79a9b763f2a23181eb66b2d0fe350c4e710fe"
   },
   "gzip_pin": {
-    "bytes": 1053312,
-    "sha256": "a3578c5753d3cde5c06c82b4a32254252e6d32e782507297f655ce8977bb8fc1"
+    "bytes": 1114306,
+    "sha256": "267127275dc6a16849a31807eeff834abe5cc32a4ea74c3e31379949036fe29c"
   },
   "lossy_projection": false,
   "new_fits": 0,
