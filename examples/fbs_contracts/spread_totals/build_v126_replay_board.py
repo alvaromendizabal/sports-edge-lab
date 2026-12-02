@@ -12,12 +12,14 @@ if __package__:
     from . import owner_status_v129
     from . import owner_status_v130
     from . import owner_status_v131
+    from . import owner_status_v133
 else:
     import owner_status_v127
     import owner_status_v128
     import owner_status_v129
     import owner_status_v130
     import owner_status_v131
+    import owner_status_v133
 
 HERE=Path(__file__).resolve().parent
 ROOT_KEYS=set('schema product owner release snapshot_utc forecast_input_cutoff_utc market_capture_utc population science preparation coverage notes weather_comparisons publication current_roles models objectives uncertainty games contracts graphics'.split())
@@ -123,7 +125,8 @@ def build(data, status=None):
         require(hashlib.sha256(prior_raw).hexdigest() == status['evidence']['prior_public_status_sha256'], 'V130 prior status bytes changed')
         owner_html += '<details id="prior-execution-record"><summary>Preserved V128 / V129 execution record</summary>'+owner_status_v129.render(json.loads(prior_raw))+'</details>'
         owner_html += owner_status_v130.accounting_html(data)
-    return (HERE/'v126_replay_board.html.in').read_text().replace('%%PUBLIC_JSON%%',raw).replace('%%OWNER_STATUS%%',owner_html).replace('%%OPERATIONAL_GRAPHICS%%',operational_graphics)
+    page = (HERE/'v126_replay_board.html.in').read_text().replace('%%PUBLIC_JSON%%',raw).replace('%%OWNER_STATUS%%',owner_html).replace('%%OPERATIONAL_GRAPHICS%%',operational_graphics)
+    return owner_status_v133.apply_page(page, data) if status_renderer is owner_status_v131 else page
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--data',type=Path,required=True);p.add_argument('--output',type=Path);p.add_argument('--check',action='store_true');a=p.parse_args()

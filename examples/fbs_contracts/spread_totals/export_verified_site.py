@@ -27,7 +27,7 @@ def require(value, message):
 
 def verify_snapshot(commit):
     """Verify exact committed source, status, replay and card closure without copying the site."""
-    for name in ("build_v126_replay_board.py", "v126_replay_board.html.in", "owner_status_v127.py", "owner_status_v128.py", "owner_status_v129.py", "owner_status_v130.py", "owner_status_v131.py", "render_v126_phone_cards.py", "render_v128_status_card.py", "render_v129_status_card.py", "render_v130_status_card.py", "render_v130_saved_cards.py", "export_verified_site.py"):
+    for name in ("build_v126_replay_board.py", "v126_replay_board.html.in", "owner_status_v127.py", "owner_status_v128.py", "owner_status_v129.py", "owner_status_v130.py", "owner_status_v131.py", "owner_status_v133.py", "render_v133_saved_cards.py", "render_v126_phone_cards.py", "render_v128_status_card.py", "render_v129_status_card.py", "render_v130_status_card.py", "render_v130_saved_cards.py", "export_verified_site.py"):
         rel = "examples/fbs_contracts/spread_totals/" + name
         require(legacy.committed(commit, rel) == (ROOT / rel).read_bytes(), "current helper differs from exact commit")
     raw = legacy.committed(commit, BOARD + "verified-replay-v126.json")
@@ -41,6 +41,12 @@ def verify_snapshot(commit):
     require(hashlib.sha256(prior_raw).hexdigest() == status["evidence"]["prior_public_status_sha256"], "V131 prior source mismatch")
     require(hashlib.sha256(older_raw).hexdigest() == prior_status["evidence"]["prior_public_status_sha256"], "V130 prior source mismatch")
     require(status["displayed_snapshot"]["data_sha256"] == hashlib.sha256(raw).hexdigest(), "owner status refers to another forecast snapshot")
+    reporting_raw = legacy.committed(commit, BOARD + "owner-status-v133.json")
+    require(reporting_raw == (ROOT / (BOARD + "owner-status-v133.json")).read_bytes(), "current reporting status differs from exact commit")
+    reporting_status = current.owner_status_v133.validate(json.loads(reporting_raw), data)
+    new_phone_manifest = legacy.committed(commit, BOARD + "phone-cards-v133/manifest.json")
+    current.owner_status_v133.validate_saved_cards(data, new_phone_manifest,
+        lambda name: legacy.committed(commit, BOARD + "phone-cards-v133/" + name))
     page = legacy.committed(commit, BOARD + "latest.html")
     require(current.build(data, status).encode() == page, "current page differs from reviewed snapshot")
     require(status["graphics"] == [], "no new unverified V131 raster graphic")
@@ -137,6 +143,19 @@ def export(commit, output):
         "current_horizon_validated":False,
         "historical_spread_result_changed":False,
     }
+    reporting_raw = legacy.committed(commit, BOARD + "owner-status-v133.json")
+    reporting = current.owner_status_v133.validate(json.loads(reporting_raw), data)
+    receipt["preserved_v131_public_status"] = receipt["latest_owner_attempt_status"]
+    receipt["latest_owner_attempt_status"] = {"source_path": BOARD + "owner-status-v133.json",
+        "sha256": hashlib.sha256(reporting_raw).hexdigest(), "bytes": len(reporting_raw),
+        **reporting["latest_verified_owner_attempt"], "newer_owner_execution": reporting["newer_owner_execution"],
+        "published_forecasts_refreshed": False}
+    receipt["reporting_preparation"] = reporting["preparation"]
+    receipt["reporting_update_release"] = "V133"
+    receipt["preserved_individual_phone_cards"] = receipt["individual_phone_cards"]
+    receipt["individual_phone_cards"] = {"index_path": "phone-cards-v133/index.html",
+        "manifest_path": "phone-cards-v133/manifest.json", "games": 11,
+        "new_forecasts": 0, "new_model_fits": 0, "source_cutoff_unchanged": True}
     root_record = next(r for r in receipt["public_files"] if r["name"] == "index.html")
     root_record.update(bytes=len(root),sha256=hashlib.sha256(root).hexdigest(),source_path="examples/fbs_contracts/spread_totals/export_verified_site.py")
     receipt_path.write_text(json.dumps(receipt,indent=2,sort_keys=True)+"\n")
