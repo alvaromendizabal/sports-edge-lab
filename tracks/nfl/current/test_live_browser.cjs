@@ -27,9 +27,20 @@ function verifyHostedHtml(observed, source, context) {
     return record;
   }
   const text = observed.toString("utf8");
-  // The two byte-pinned documents without an explicit body tag receive this script after EOF.
-  // The captured response must still recover every original source byte.
-  const appendedAtEnd = ["current-archive-n186-research-history.html",
+  // Preserve the known legacy EOF placement. The two R7 documents have no
+  // explicit body closing tag; the captured version95 root is byte-exact source
+  // followed by one 1114-byte Cloudflare challenge script. Pin their source
+  // hashes so this exception cannot apply to an arbitrary future document.
+  const bodylessR7 = {
+    "current-index.html": "88a2992a0f163bb6ef040a57a9e63a021634697e82e0f0090fd17dbbf4a41fc1",
+    "current-research-n222r7-index.html": "930d3ed82d3dcbab49cbb42609beea6be4ef119255b796d24af2ec96619d0eb8"
+  };
+  const pinnedBodylessR7 = Object.hasOwn(bodylessR7, context);
+  if (pinnedBodylessR7) {
+    assert.equal(digest(source), bodylessR7[context], "Version95 bodyless source pin changed");
+    assert(!/<\/body>/i.test(source.toString("utf8")), "EOF exception requires the pinned bodyless document");
+  }
+  const appendedAtEnd = pinnedBodylessR7 || ["current-archive-n186-research-history.html",
     "current-week-12-field-notes-n199-weekly-index.html"].includes(context);
   const change = appendedAtEnd
     ? /<script>\(function\(\)\{function c\(\)\{var b=a\.contentDocument[\s\S]*?<\/script>$/g
@@ -37,6 +48,8 @@ function verifyHostedHtml(observed, source, context) {
   const matches = [...text.matchAll(change)];
   assert.equal(matches.length, 1, `${context}: unexpected hosted HTML change; raw response retained`);
   const added = matches[0][0];
+  assert.equal((added.match(/<script>/g) || []).length, 1, `${context}: multiple hosting scripts`);
+  assert.equal((added.match(/<\/script>/g) || []).length, 1, `${context}: multiple hosting script endings`);
   record.fragment_file = `${context}-hosting-fragment.txt`;
   fs.writeFileSync(path.join(output, record.fragment_file), added);
   assert(added.length < 4096 && added.includes("/cdn-cgi/challenge-platform/scripts/jsd/main.js") && added.includes("window.__CF$cv$params"), `${context}: unknown host script`);
