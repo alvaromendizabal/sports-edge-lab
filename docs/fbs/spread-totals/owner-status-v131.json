@@ -1,0 +1,106 @@
+{
+  "displayed_snapshot": {
+    "data_sha256": "65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22",
+    "forecast_input_cutoff_utc": "2026-12-01T00:05:46.282722Z",
+    "forecasts_preserved": true,
+    "market_capture_utc": "2026-12-01T00:35:23.678455Z",
+    "quotes_executable": false,
+    "replay_generated_at_utc": "2026-12-01T01:31:42.361522Z"
+  },
+  "evidence": {
+    "prior_public_status_sha256": "808f423f9eda1de37dd2e13f24c7c1d48b2f0f1541d2cba995cbadbc572d2e8e",
+    "source_coverage_summary_sha256": "f6e8109af33031ca13b9be5ca1ad8796bae67d8ed5a832f95b52a6e0a293f3a4"
+  },
+  "graphics": [],
+  "observed_at_utc": "2026-12-02T01:40:34.140633+00:00",
+  "owner": "FBS",
+  "owner_attempt": {
+    "new_calibration_components": 0,
+    "new_model_fits": 0,
+    "reason": "OWNER_GUARDIAN_STOPPED_STALLED_SCOPE",
+    "release": "V130",
+    "research_complete": false,
+    "source_work_preserved": true,
+    "status": "INTERRUPTED_BEFORE_MODEL_FITTING",
+    "verified_scientific_return": "V125"
+  },
+  "phone_cards": {
+    "footer": "Saved V125/V126 replay; original November 30 Pacific input cutoff. V130 interrupted before fitting. V131 ready; no new verified research return. No new forecast or executable price.",
+    "games": 11,
+    "index_path": "phone-cards-v131/index.html",
+    "new_forecasts": 0,
+    "original_v130_assets_preserved": true,
+    "source_snapshot_sha256": "65bfa2aa4a11f721a21d2097a3b37d9dd4cb8c5218c6d84c0f8905a60e57fd22",
+    "status": "SAVED_REPLAY_GALLERY_WITH_CURRENT_STATUS"
+  },
+  "preparation": {
+    "compute_guard_usd": 200,
+    "cores_max": 42,
+    "cores_min": 4,
+    "maximum_combined_base_fits": 280,
+    "maximum_combined_calibration_components": 560,
+    "maximum_new_source_control_base_fits": 112,
+    "maximum_new_source_control_calibration_components": 224,
+    "maximum_retained_base_fits": 168,
+    "maximum_retained_calibration_components": 336,
+    "new_owner_fits": 0,
+    "owner_run_observed": false,
+    "private_delivery_status": "UPLOADED_AND_READBACK_VERIFIED",
+    "release": "V131",
+    "release_sha256": "163d49b6f75b48fc9c357945230fa8303dd6d2017cbffe55ecda4b22ed5082bf",
+    "scientific_improvement_established": false,
+    "status": "VERIFIED_PREPARED_NO_NEW_VERIFIED_RETURN",
+    "verified_preparation_at_utc": "2026-12-02T01:40:34.140633+00:00",
+    "wall_minutes": 0
+  },
+  "product": "Spread & Totals",
+  "publication": {
+    "public_source_is_forecast_refresh": false,
+    "source_status": "VERIFIED_FBS_SOURCE_PREPARED",
+    "website_deployment": "NOT_VERIFIED_FOR_THIS_UPDATE"
+  },
+  "schema": "fbs.v131.source-progress-and-preserved-replay-public.v1",
+  "source_coverage": {
+    "additional_global_field_source_prepared": true,
+    "availability_six_year_complete": false,
+    "completed_games": 6007,
+    "completed_weather_source_missing": 0,
+    "completed_weather_source_qualified": 6007,
+    "current_season_availability_both_sides_t60": 29,
+    "current_season_completed": 891,
+    "current_season_manifest": 902,
+    "full_context_games": 6019,
+    "native_outcome_evaluation_pending_owner_execution": true,
+    "observed_at_utc": "2026-12-02T01:09:17.759826+00:00",
+    "prior_remaining_physical_field_gap_games": 10,
+    "qualified_weather_by_season": {
+      "2020": 570,
+      "2021": 887,
+      "2022": 896,
+      "2023": 910,
+      "2024": 919,
+      "2025": 934,
+      "2026": 891
+    },
+    "source_preparation_is_fitted_feature_use": false,
+    "upcoming_extended_advisories": 10,
+    "upcoming_games": 11,
+    "upcoming_qualified_mos_forecasts": 0
+  },
+  "training": {
+    "disjoint_late_2025_calibration_rows": 342,
+    "prepared_optimizer_rows": 4774,
+    "season_training_reweighting": false,
+    "seasons": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "selection_labels_used_in_optimizer_or_calibrator": false,
+    "selection_season": 2026,
+    "selection_status": "EXPOSED_2026_DEVELOPMENT"
+  }
+}

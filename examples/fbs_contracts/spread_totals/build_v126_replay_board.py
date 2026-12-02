@@ -11,11 +11,13 @@ if __package__:
     from . import owner_status_v128
     from . import owner_status_v129
     from . import owner_status_v130
+    from . import owner_status_v131
 else:
     import owner_status_v127
     import owner_status_v128
     import owner_status_v129
     import owner_status_v130
+    import owner_status_v131
 
 HERE=Path(__file__).resolve().parent
 ROOT_KEYS=set('schema product owner release snapshot_utc forecast_input_cutoff_utc market_capture_utc population science preparation coverage notes weather_comparisons publication current_roles models objectives uncertainty games contracts graphics'.split())
@@ -88,8 +90,9 @@ def validate(d):
 def build(data, status=None):
     validate(data)
     if status is None:
-        status = json.loads((HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v130.json').read_text())
+        status = json.loads((HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v131.json').read_text())
     status_renderers = {
+        owner_status_v131.SCHEMA: owner_status_v131,
         owner_status_v130.SCHEMA: owner_status_v130,
         'fbs.v129.failure-and-preparation-public-status.v1': owner_status_v129,
         'fbs.v128.failure-and-preparation-public-status.v1': owner_status_v128,
@@ -104,7 +107,17 @@ def build(data, status=None):
         == status['displayed_snapshot']['data_sha256'], 'owner status cannot change saved forecast bytes')
     operational_graphics = status_renderer.graphics(status) if hasattr(status_renderer, 'graphics') else ''
     owner_html = status_renderer.render(status)
-    if status_renderer is owner_status_v130:
+    if status_renderer is owner_status_v131:
+        prior_path = HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v130.json'
+        prior_raw = prior_path.read_bytes()
+        require(hashlib.sha256(prior_raw).hexdigest() == status['evidence']['prior_public_status_sha256'], 'V131 prior status bytes changed')
+        prior_status = owner_status_v130.validate(json.loads(prior_raw))
+        older_raw = (HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v129.json').read_bytes()
+        require(hashlib.sha256(older_raw).hexdigest() == prior_status['evidence']['prior_public_status_sha256'], 'V130 prior status bytes changed')
+        owner_html += '<details id="prior-execution-record"><summary>Archived V130 launch-repair preparation record</summary>'+owner_status_v130.render(prior_status)
+        owner_html += '<details id="older-execution-record"><summary>Preserved V128 / V129 execution record</summary>'+owner_status_v129.render(json.loads(older_raw))+'</details></details>'
+        owner_html += owner_status_v130.accounting_html(data)
+    elif status_renderer is owner_status_v130:
         prior_path = HERE.parents[2]/'docs/fbs/spread-totals/owner-status-v129.json'
         prior_raw = prior_path.read_bytes()
         require(hashlib.sha256(prior_raw).hexdigest() == status['evidence']['prior_public_status_sha256'], 'V130 prior status bytes changed')
