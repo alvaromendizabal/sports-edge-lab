@@ -1,0 +1,227 @@
+{
+  "campaign": {
+    "absolute_worker_ceiling": 42,
+    "base_estimator_fit_budget": 558,
+    "blocked_branches_retained": true,
+    "budget_is_completed_work": false,
+    "calibrator_component_budget": 1044,
+    "completed_research_jobs": 0,
+    "compute_guard_usd": 200,
+    "minimum_target_cores_when_safely_available": 4,
+    "native_threads_per_worker": 1,
+    "policy_job_budget": 522,
+    "specific_instance_size_required": false,
+    "wall_limit_minutes": 0
+  },
+  "evidence": [
+    {
+      "label": "Exact canonical local qualification summary",
+      "sha256": "ff5fab2142b723f475b1bed4d884a702b6eeb6bf76ee1b2e71cd18043c539c0a"
+    },
+    {
+      "label": "Retained public forecast projection",
+      "sha256": "490d69643eaa4a7d969c44ea10d75bc6c20f1315a8fc88190c1a7549a57298ac"
+    }
+  ],
+  "features": {
+    "actual_champion_inputs_status": "PENDING_OWNER_RETURN",
+    "interaction_candidate_ceiling": 5248,
+    "new_opponent_columns": 5792,
+    "opponent_support_columns": 2032,
+    "registered_columns_are_selected_model_inputs": false,
+    "substantive_opponent_columns": 3760,
+    "training_history_start_season": 2016
+  },
+  "launch": {
+    "command_delivered": true,
+    "native_qualification": "PENDING",
+    "new_owner_fits": 0,
+    "new_owner_forecasts": 0,
+    "owner_run_observed": false,
+    "status": "PREPARED; NATIVE_CHECKS_AND_OWNER_EXECUTION_PENDING",
+    "verified_installation_and_remote_backup": "PENDING"
+  },
+  "owner": "FBS",
+  "product": "Spread & Totals",
+  "publication": {
+    "credentials_or_private_runtime_published": false,
+    "new_model_fits": 0,
+    "new_predictions": 0,
+    "prior_site_url": "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/spread-totals/v134/",
+    "prior_site_version": 64,
+    "scope": "FBS_STATUS_AND_PRESENTATION_ONLY",
+    "source_commit_and_site_deployment_are_separate": true
+  },
+  "qualification": {
+    "failed_tests": 0,
+    "fixture_base_fits": 25,
+    "fixture_calibrator_fits": 16,
+    "fixtures_are_owner_research": false,
+    "independent_tests_passed": 46,
+    "local_self_test": "PASS",
+    "native_sagemaker_qualification_claimed": false,
+    "production_occupancy_claimed": false,
+    "registered_core_base_fits": 12,
+    "registered_core_calibrator_fits": 16,
+    "registered_core_fixture_policy_jobs": 8,
+    "registered_core_optimizer_cpu_seconds": 1.3136474730000014,
+    "skipped_tests": 0
+  },
+  "release": {
+    "canonical_bytes": 403469864,
+    "canonical_sha256": "c40ca40bb25c343091574028f254e9a37ae875198f296ee29ad2624faa0803ea",
+    "name": "V136",
+    "private_executable_published": false
+  },
+  "retained_snapshot": {
+    "as_of_utc": "2026-12-02T16:58:36.216288Z",
+    "later_cached_report_only_qualified_contracts": 445,
+    "later_detailed_export_verified": false,
+    "population": {
+      "all_games": 902,
+      "completed": 891,
+      "current_week": 10,
+      "held_upcoming_winner_outputs": 10,
+      "margin_forecasts": 901,
+      "total_forecasts": 901,
+      "upcoming": 11,
+      "winner_forecasts": 891
+    },
+    "public_data_sha256": "490d69643eaa4a7d969c44ea10d75bc6c20f1315a8fc88190c1a7549a57298ac",
+    "public_source_commit": "aa700489a97d83c9490d946cbfffa7510decde9f",
+    "rows_or_predictions_changed": false,
+    "selection_regime": "2026_EXPOSED_VALIDATION"
+  },
+  "schema": "fbs.spread-totals.execution-readiness-public.v136",
+  "source_status": {
+    "availability": {
+      "both_team_games": 0,
+      "manifest_games": 902,
+      "note": "The December 2 saved board attaches no timestamp-qualified availability row for either team. Its four displayed models have zero availability inputs. This is board attachment coverage, not a claim that no reports exist in provider holdings.",
+      "source_as_of": "2026-12-02T16:58:36.216288Z"
+    },
+    "new_v136_model_feature_use": "PENDING_OWNER_RETURN",
+    "new_v136_observed_coverage": "PENDING_OWNER_RETURN",
+    "weather": {
+      "advisories_used_by_fitted_model": false,
+      "any_forecast_or_advisory_games": 11,
+      "by_season": [
+        {
+          "completed": 570,
+          "manifest": 570,
+          "not_completed": 0,
+          "qualified_weather": 570,
+          "season": 2020
+        },
+        {
+          "completed": 887,
+          "manifest": 887,
+          "not_completed": 0,
+          "qualified_weather": 887,
+          "season": 2021
+        },
+        {
+          "completed": 896,
+          "manifest": 896,
+          "not_completed": 0,
+          "qualified_weather": 896,
+          "season": 2022
+        },
+        {
+          "completed": 910,
+          "manifest": 910,
+          "not_completed": 0,
+          "qualified_weather": 910,
+          "season": 2023
+        },
+        {
+          "completed": 919,
+          "manifest": 920,
+          "not_completed": 1,
+          "qualified_weather": 920,
+          "season": 2024
+        },
+        {
+          "completed": 934,
+          "manifest": 934,
+          "not_completed": 0,
+          "qualified_weather": 934,
+          "season": 2025
+        },
+        {
+          "completed": 891,
+          "manifest": 902,
+          "not_completed": 11,
+          "qualified_weather": 895,
+          "season": 2026
+        }
+      ],
+      "completed_manifest": 6007,
+      "completed_qualified": 6007,
+      "extended_advisory_games": 11,
+      "historical_status_reconciliation": {
+        "canceled_prior_season": 1,
+        "completed": 6007,
+        "current_season_upcoming": 11,
+        "game": "Liberty at App State · September 28, 2024",
+        "native_immutable_row_changed": false,
+        "native_kalshi_settlement_inferred": false,
+        "reason": "Hurricane Helene",
+        "source_urls": [
+          "https://appstatesports.com/news/2024/9/27/app-state-liberty-football-game-canceled.aspx",
+          "https://libertyflames.com/news/2024/9/27/football-liberty-vs-appalachian-state-game-canceled"
+        ],
+        "status": "CANCELED",
+        "total_source_games": 6019
+      },
+      "mex_only_games": 6,
+      "nbx_information_as_of": "2026-12-02T18:39:36.203062Z",
+      "nbx_only_games": 1,
+      "note": "Four upcoming games have qualified MOS sources; six have only MEX extended advisories; Army–Navy has a later NBX advisory. All four displayed models have zero weather-feature inputs. No source supplement refits or changes the saved predictions.",
+      "qualified_forecast_games": 4,
+      "qualified_mos_games": 4,
+      "release_clock_note": "Historical replay uses a disclosed six-hour forecast-release assumption; later archive retrieval is not original historical custody.",
+      "source_as_of": "2026-12-02T16:37:23.441912Z",
+      "upcoming_manifest": 11
+    }
+  },
+  "status_as_of_utc": "2026-12-02T23:51:39.140694Z",
+  "tracks": {
+    "A": {
+      "fitted_components_frozen_before_test_scoring": true,
+      "primary_weights": [
+        0.5,
+        0.5
+      ],
+      "prior_test_exposure_disclosed": true,
+      "selection_seasons": [
+        2024,
+        2025
+      ],
+      "sensitivity_weights": [
+        [
+          0.4,
+          0.6
+        ],
+        [
+          0.3,
+          0.7
+        ],
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.1,
+          0.9
+        ]
+      ],
+      "test_season": 2026
+    },
+    "B": {
+      "selection_season": 2026,
+      "status": "EXPLICIT_EXPOSED_EXPLORATION; SEPARATE_REGISTRY",
+      "test_is_independent": false
+    }
+  }
+}
