@@ -294,7 +294,7 @@ function verifyHostedHtml(observed, source, context) {
     assert.equal(sourceMap.site_version, 95);
     assert.equal(receipt.site_version, 95);
     assert.equal(receipt.native_publication_receipt, sourceMap.native_publication_receipt);
-    assert.equal(sourceMap.assets["index.html"].source_path, "hosted-root-n222r7.html");
+    assert.equal(sourceMap.assets["index.html"].source_path, "hosted-root-n222r7.html.txt");
     assert.equal(digest(fs.readFileSync(path.join(root,"saved-site-version-94.html"))), "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372", "Preserved version94 root bytes changed");
     for (const asset of assets) {
       const mapping = sourceMap.assets[asset.path];

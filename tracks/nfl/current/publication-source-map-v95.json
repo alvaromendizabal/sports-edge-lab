@@ -8,7 +8,7 @@
   "assets": {
     "index.html": {
       "kind": "COMMITTED_LOCAL_FILE",
-      "source_path": "hosted-root-n222r7.html",
+      "source_path": "hosted-root-n222r7.html.txt",
       "reason": "Version95 root renders the R7 board with root-relative base and preserved-history navigation."
     },
     "research/n222r3/index.html": {
