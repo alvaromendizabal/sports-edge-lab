@@ -284,8 +284,26 @@ function verifyHostedHtml(observed, source, context) {
     const assets = receipt.verification.assets;
     assert(assets.some(a => a.path === "index.html"));
     assert(assets.filter(a => a.path.endsWith(".png")).length >= 4);
+    const sourceCorrection = JSON.parse(fs.readFileSync(path.join(root, "n222r3-source-correction.json"), "utf8"));
+    assert.equal(sourceCorrection.owner, "NFL");
+    assert.equal(sourceCorrection.status, "SOURCE_UPDATE_HOSTED_DEPLOYMENT_BLOCKED");
+    const pinnedPreviousCommit = "3d9a09a2dcd54ed4fd6a47854859931458c2a183";
+    assert.equal(sourceCorrection.preserved_deployed_github_commit, pinnedPreviousCommit);
+    assert.deepEqual(sourceCorrection.preserved_deployed_paths.slice().sort(), ["index.html", "research/n222r3/evidence.json", "research/n222r3/index.html"]);
     for (const asset of assets) {
-      const local = fs.readFileSync(path.join(root, asset.path));
+      let local = fs.readFileSync(path.join(root, asset.path));
+      let sourceRole = "CURRENT_COMMITTED_SOURCE";
+      // Source preparation is independent of deployment. Preserve the old asset
+      // hash gate while the public host still serves the previous release.
+      if (receipt.native_publication_receipt === sourceCorrection.deployed_publication_receipt && sourceCorrection.preserved_deployed_paths.includes(asset.path)) {
+        assert.equal(sourceCorrection.deployed_site_version, 94);
+        const priorUrl = `https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/${pinnedPreviousCommit}/tracks/nfl/current/${asset.path}`;
+        const priorResponse = await assetContext.request.get(priorUrl, {timeout:30000});
+        assert.equal(priorResponse.status(), 200, "Preserved deployed source must be accessible");
+        assert.equal(new URL(priorResponse.url()).origin, "https://raw.githubusercontent.com");
+        local = await priorResponse.body();
+        sourceRole = "PRESERVED_DEPLOYED_VERSION_94_SOURCE";
+      }
       assert.equal(digest(local), asset.sha256);
       assert.equal(local.length, asset.bytes);
       const response = await assetContext.request.get(new URL(asset.path, base).href, { timeout: 30000 });
@@ -297,7 +315,7 @@ function verifyHostedHtml(observed, source, context) {
       } else {
         assert(bytes.equals(local), asset.path);
       }
-      report.current_assets.push({path:asset.path, url:response.url(), status:response.status(), sha256:digest(local), bytes:local.length, received_sha256:digest(bytes), received_bytes:bytes.length, matches_pushed_source:true, verification:bytes.equals(local)?"EXACT_ORIGINAL_BYTES":"EXACT_SOURCE_AFTER_IDENTIFIED_EDGE_SCRIPT"});
+      report.current_assets.push({path:asset.path, url:response.url(), status:response.status(), sha256:digest(local), bytes:local.length, received_sha256:digest(bytes), received_bytes:bytes.length, matches_declared_deployed_source:true, source_role:sourceRole, verification:bytes.equals(local)?"EXACT_ORIGINAL_BYTES":"EXACT_SOURCE_AFTER_IDENTIFIED_EDGE_SCRIPT"});
     }
     console.log("Verified public asset manifest", JSON.stringify(report.current_assets));
   });
@@ -1611,6 +1629,7 @@ function verifyHostedHtml(observed, source, context) {
   save();
   console.log(JSON.stringify(report));
 });
+
 
 
 
