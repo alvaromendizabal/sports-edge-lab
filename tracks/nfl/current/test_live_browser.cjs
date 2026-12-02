@@ -1257,7 +1257,7 @@ function verifyHostedHtml(observed, source, context) {
         scheduled += fixtures;
       }
       assert.equal(scheduled, 109);
-      await page.goto(new URL("#current-objectives", base).href);
+      await page.goto(new URL("saved-site-version-94.html#current-objectives", base).href);
       await count("[data-current-ratio] tbody tr", 15);
       await count("#aux-replays tbody tr", 163);
       await count("#cards a.gallery-card", 18);
