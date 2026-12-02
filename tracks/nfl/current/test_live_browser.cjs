@@ -287,6 +287,8 @@ function verifyHostedHtml(observed, source, context) {
     const sourceCorrection = JSON.parse(fs.readFileSync(path.join(root, "n222r3-source-correction.json"), "utf8"));
     assert.equal(sourceCorrection.owner, "NFL");
     assert.equal(sourceCorrection.status, "SOURCE_UPDATE_HOSTED_DEPLOYMENT_BLOCKED");
+    assert.equal(sourceCorrection.deployed_publication_receipt, "publication-n222r3-v94.json");
+    assert.equal(receipt.native_publication_receipt, sourceCorrection.deployed_publication_receipt, "Deployment receipt advanced; reconcile the dated source-only correction before verifying the new release");
     const pinnedPreviousCommit = "3d9a09a2dcd54ed4fd6a47854859931458c2a183";
     assert.equal(sourceCorrection.preserved_deployed_github_commit, pinnedPreviousCommit);
     assert.deepEqual(sourceCorrection.preserved_deployed_paths.slice().sort(), ["index.html", "research/n222r3/evidence.json", "research/n222r3/index.html"]);
@@ -304,7 +306,7 @@ function verifyHostedHtml(observed, source, context) {
         local = await priorResponse.body();
         sourceRole = "PRESERVED_DEPLOYED_VERSION_94_SOURCE";
       }
-      assert.equal(digest(local), asset.sha256);
+      assert.equal(digest(local), asset.sha256, `${asset.path}: declared deployed-source hash differs; receipt or pinned source changed`);
       assert.equal(local.length, asset.bytes);
       const response = await assetContext.request.get(new URL(asset.path, base).href, { timeout: 30000 });
       assert.equal(response.status(), 200, asset.path);

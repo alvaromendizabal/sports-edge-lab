@@ -12,5 +12,5 @@
     "research/n222r3/index.html"
   ],
   "new_source_entry": "research/n222r3/week13.html",
-  "meaning": "The source correction is tested locally; anonymous hosted bytes must still match the unchanged version-94 publication receipt. Fetch the exact prior committed public source for these three changed paths until the deployment receipt advances. Never update a deployed hash merely because source changed."
+  "meaning": "The source correction is tested locally; anonymous hosted bytes must still match the unchanged version-94 publication receipt. Fetch the exact prior committed public source for these three changed paths while the version-94 receipt remains current. A changed receipt must fail clearly until this dated mapping is deliberately reconciled. Never update a deployed hash merely because source changed."
 }
