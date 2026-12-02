@@ -1,0 +1,1089 @@
+{
+  "all_legacy_inputs_fresh": false,
+  "count_basis": "LATEST_INVOCATION_EVENTS_ONLY",
+  "current_champion_claim": false,
+  "current_native_kalshi_positions": 0,
+  "evidence_review_date": "2026-12-02",
+  "forecast_issue_utc": "2026-12-02T07:50:20.183238+00:00",
+  "games": [
+    {
+      "away": "KC",
+      "home": "LA",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 32.0,
+            "equal_score_percent": 2.8,
+            "expected_favorite": "LA",
+            "home_win_percent": 65.2,
+            "mean": -5.5,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -23.0,
+            "q50": -5.0,
+            "q90": 12.0,
+            "team_win_marginal": {
+              "percent": 65.2,
+              "team": "LA"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-03T01:15:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 46.0,
+            "model_role": "CL24-T",
+            "q10": 27.0,
+            "q50": 45.0,
+            "q90": 64.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 32.5,
+            "equal_score_percent": 2.9,
+            "expected_favorite": "LA",
+            "home_win_percent": 64.6,
+            "mean": -5.2,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -22.0,
+            "q50": -5.0,
+            "q90": 12.0,
+            "team_win_marginal": {
+              "percent": 64.6,
+              "team": "LA"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-03T23:45:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 47.3,
+            "model_role": "CL90-T",
+            "q10": 30.0,
+            "q50": 47.0,
+            "q90": 65.0
+          }
+        }
+      },
+      "id": "2026_13_KC_LA",
+      "kickoff_utc": "2026-12-04T01:15:00+00:00"
+    },
+    {
+      "away": "CIN",
+      "home": "CLE",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 71.3,
+            "equal_score_percent": 2.5,
+            "expected_favorite": "CIN",
+            "home_win_percent": 26.2,
+            "mean": 7.7,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -10.0,
+            "q50": 8.0,
+            "q90": 25.0,
+            "team_win_marginal": {
+              "percent": 71.3,
+              "team": "CIN"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T18:00:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 45.3,
+            "model_role": "CL24-T",
+            "q10": 27.0,
+            "q50": 44.0,
+            "q90": 64.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 71.4,
+            "equal_score_percent": 2.6,
+            "expected_favorite": "CIN",
+            "home_win_percent": 26.1,
+            "mean": 7.6,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -9.0,
+            "q50": 8.0,
+            "q90": 25.0,
+            "team_win_marginal": {
+              "percent": 71.4,
+              "team": "CIN"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T16:30:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 44.5,
+            "model_role": "CL90-T",
+            "q10": 27.0,
+            "q50": 44.0,
+            "q90": 62.0
+          }
+        }
+      },
+      "id": "2026_13_CIN_CLE",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "away": "DET",
+      "home": "ATL",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 72.0,
+            "equal_score_percent": 2.5,
+            "expected_favorite": "DET",
+            "home_win_percent": 25.5,
+            "mean": 8.0,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -9.0,
+            "q50": 8.0,
+            "q90": 25.0,
+            "team_win_marginal": {
+              "percent": 72.0,
+              "team": "DET"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T18:00:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 46.6,
+            "model_role": "CL24-T",
+            "q10": 28.0,
+            "q50": 46.0,
+            "q90": 65.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 70.8,
+            "equal_score_percent": 2.6,
+            "expected_favorite": "DET",
+            "home_win_percent": 26.7,
+            "mean": 7.4,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -10.0,
+            "q50": 7.0,
+            "q90": 24.0,
+            "team_win_marginal": {
+              "percent": 70.8,
+              "team": "DET"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T16:30:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 46.1,
+            "model_role": "CL90-T",
+            "q10": 28.0,
+            "q50": 46.0,
+            "q90": 64.0
+          }
+        }
+      },
+      "id": "2026_13_DET_ATL",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "away": "GB",
+      "home": "NO",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 52.1,
+            "equal_score_percent": 3.1,
+            "expected_favorite": "GB",
+            "home_win_percent": 44.8,
+            "mean": 1.2,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -16.0,
+            "q50": 1.0,
+            "q90": 19.0,
+            "team_win_marginal": {
+              "percent": 52.1,
+              "team": "GB"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T18:00:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 45.9,
+            "model_role": "CL24-T",
+            "q10": 27.0,
+            "q50": 45.0,
+            "q90": 64.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 50.9,
+            "equal_score_percent": 3.2,
+            "expected_favorite": "GB",
+            "home_win_percent": 45.9,
+            "mean": 0.8,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -16.0,
+            "q50": 1.0,
+            "q90": 18.0,
+            "team_win_marginal": {
+              "percent": 50.9,
+              "team": "GB"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T16:30:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 46.2,
+            "model_role": "CL90-T",
+            "q10": 29.0,
+            "q50": 46.0,
+            "q90": 64.0
+          }
+        }
+      },
+      "id": "2026_13_GB_NO",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "away": "JAX",
+      "home": "CHI",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 47.3,
+            "equal_score_percent": 3.2,
+            "expected_favorite": "CHI",
+            "home_win_percent": 49.5,
+            "mean": -0.3,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -18.0,
+            "q50": 0.0,
+            "q90": 17.0,
+            "team_win_marginal": {
+              "percent": 49.5,
+              "team": "CHI"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T18:00:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 45.7,
+            "model_role": "CL24-T",
+            "q10": 27.0,
+            "q50": 45.0,
+            "q90": 64.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 52.1,
+            "equal_score_percent": 3.2,
+            "expected_favorite": "JAX",
+            "home_win_percent": 44.7,
+            "mean": 1.1,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -16.0,
+            "q50": 1.0,
+            "q90": 18.0,
+            "team_win_marginal": {
+              "percent": 52.1,
+              "team": "JAX"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T16:30:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 46.2,
+            "model_role": "CL90-T",
+            "q10": 29.0,
+            "q50": 46.0,
+            "q90": 64.0
+          }
+        }
+      },
+      "id": "2026_13_JAX_CHI",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "away": "LAC",
+      "home": "TB",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 29.3,
+            "equal_score_percent": 2.7,
+            "expected_favorite": "TB",
+            "home_win_percent": 68.1,
+            "mean": -6.5,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -24.0,
+            "q50": -6.0,
+            "q90": 11.0,
+            "team_win_marginal": {
+              "percent": 68.1,
+              "team": "TB"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T18:00:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 46.5,
+            "model_role": "CL24-T",
+            "q10": 28.0,
+            "q50": 46.0,
+            "q90": 65.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 27.1,
+            "equal_score_percent": 2.6,
+            "expected_favorite": "TB",
+            "home_win_percent": 70.3,
+            "mean": -7.2,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -24.0,
+            "q50": -7.0,
+            "q90": 10.0,
+            "team_win_marginal": {
+              "percent": 70.3,
+              "team": "TB"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T16:30:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 48.0,
+            "model_role": "CL90-T",
+            "q10": 30.0,
+            "q50": 48.0,
+            "q90": 66.0
+          }
+        }
+      },
+      "id": "2026_13_LAC_TB",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "away": "SF",
+      "home": "NYG",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 58.1,
+            "equal_score_percent": 3.0,
+            "expected_favorite": "SF",
+            "home_win_percent": 38.8,
+            "mean": 3.1,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -14.0,
+            "q50": 3.0,
+            "q90": 20.0,
+            "team_win_marginal": {
+              "percent": 58.1,
+              "team": "SF"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T18:00:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 46.4,
+            "model_role": "CL24-T",
+            "q10": 28.0,
+            "q50": 46.0,
+            "q90": 65.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 61.4,
+            "equal_score_percent": 3.0,
+            "expected_favorite": "SF",
+            "home_win_percent": 35.6,
+            "mean": 4.1,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -13.0,
+            "q50": 4.0,
+            "q90": 21.0,
+            "team_win_marginal": {
+              "percent": 61.4,
+              "team": "SF"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T16:30:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 47.5,
+            "model_role": "CL90-T",
+            "q10": 30.0,
+            "q50": 48.0,
+            "q90": 65.0
+          }
+        }
+      },
+      "id": "2026_13_SF_NYG",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "away": "WAS",
+      "home": "TEN",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 62.3,
+            "equal_score_percent": 2.9,
+            "expected_favorite": "WAS",
+            "home_win_percent": 34.7,
+            "mean": 4.5,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -13.0,
+            "q50": 4.0,
+            "q90": 22.0,
+            "team_win_marginal": {
+              "percent": 62.3,
+              "team": "WAS"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T18:00:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 45.6,
+            "model_role": "CL24-T",
+            "q10": 27.0,
+            "q50": 45.0,
+            "q90": 64.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 65.3,
+            "equal_score_percent": 2.9,
+            "expected_favorite": "WAS",
+            "home_win_percent": 31.8,
+            "mean": 5.4,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -12.0,
+            "q50": 5.0,
+            "q90": 22.0,
+            "team_win_marginal": {
+              "percent": 65.3,
+              "team": "WAS"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T16:30:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 44.3,
+            "model_role": "CL90-T",
+            "q10": 27.0,
+            "q50": 44.0,
+            "q90": 62.0
+          }
+        }
+      },
+      "id": "2026_13_WAS_TEN",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "away": "MIA",
+      "home": "DEN",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 17.3,
+            "equal_score_percent": 1.9,
+            "expected_favorite": "DEN",
+            "home_win_percent": 80.8,
+            "mean": -11.9,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -29.0,
+            "q50": -12.0,
+            "q90": 6.0,
+            "team_win_marginal": {
+              "percent": 80.8,
+              "team": "DEN"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T21:05:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 46.7,
+            "model_role": "CL24-T",
+            "q10": 28.0,
+            "q50": 46.0,
+            "q90": 65.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 17.8,
+            "equal_score_percent": 2.0,
+            "expected_favorite": "DEN",
+            "home_win_percent": 80.3,
+            "mean": -11.4,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -28.0,
+            "q50": -11.0,
+            "q90": 6.0,
+            "team_win_marginal": {
+              "percent": 80.3,
+              "team": "DEN"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T19:35:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 47.7,
+            "model_role": "CL90-T",
+            "q10": 30.0,
+            "q50": 48.0,
+            "q90": 65.0
+          }
+        }
+      },
+      "id": "2026_13_MIA_DEN",
+      "kickoff_utc": "2026-12-06T21:05:00+00:00"
+    },
+    {
+      "away": "PHI",
+      "home": "ARI",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 58.8,
+            "equal_score_percent": 3.0,
+            "expected_favorite": "PHI",
+            "home_win_percent": 38.2,
+            "mean": 3.3,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -14.0,
+            "q50": 3.0,
+            "q90": 21.0,
+            "team_win_marginal": {
+              "percent": 58.8,
+              "team": "PHI"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T21:05:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 44.9,
+            "model_role": "CL24-T",
+            "q10": 27.0,
+            "q50": 44.0,
+            "q90": 63.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 59.5,
+            "equal_score_percent": 3.1,
+            "expected_favorite": "PHI",
+            "home_win_percent": 37.4,
+            "mean": 3.5,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -14.0,
+            "q50": 3.0,
+            "q90": 21.0,
+            "team_win_marginal": {
+              "percent": 59.5,
+              "team": "PHI"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T19:35:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 42.9,
+            "model_role": "CL90-T",
+            "q10": 25.0,
+            "q50": 43.0,
+            "q90": 61.0
+          }
+        }
+      },
+      "id": "2026_13_PHI_ARI",
+      "kickoff_utc": "2026-12-06T21:05:00+00:00"
+    },
+    {
+      "away": "BUF",
+      "home": "NE",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 70.1,
+            "equal_score_percent": 2.6,
+            "expected_favorite": "BUF",
+            "home_win_percent": 27.3,
+            "mean": 7.2,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -10.0,
+            "q50": 7.0,
+            "q90": 25.0,
+            "team_win_marginal": {
+              "percent": 70.1,
+              "team": "BUF"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T21:25:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 44.7,
+            "model_role": "CL24-T",
+            "q10": 27.0,
+            "q50": 44.0,
+            "q90": 63.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 69.0,
+            "equal_score_percent": 2.7,
+            "expected_favorite": "BUF",
+            "home_win_percent": 28.3,
+            "mean": 6.7,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -10.0,
+            "q50": 7.0,
+            "q90": 24.0,
+            "team_win_marginal": {
+              "percent": 69.0,
+              "team": "BUF"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T19:55:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 44.4,
+            "model_role": "CL90-T",
+            "q10": 27.0,
+            "q50": 44.0,
+            "q90": 62.0
+          }
+        }
+      },
+      "id": "2026_13_BUF_NE",
+      "kickoff_utc": "2026-12-06T21:25:00+00:00"
+    },
+    {
+      "away": "CAR",
+      "home": "MIN",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 42.2,
+            "equal_score_percent": 3.1,
+            "expected_favorite": "MIN",
+            "home_win_percent": 54.7,
+            "mean": -2.0,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -19.0,
+            "q50": -2.0,
+            "q90": 15.0,
+            "team_win_marginal": {
+              "percent": 54.7,
+              "team": "MIN"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-05T21:25:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 44.3,
+            "model_role": "CL24-T",
+            "q10": 26.0,
+            "q50": 44.0,
+            "q90": 63.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 48.8,
+            "equal_score_percent": 3.2,
+            "expected_favorite": "CAR",
+            "home_win_percent": 48.0,
+            "mean": 0.1,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -17.0,
+            "q50": 0.0,
+            "q90": 17.0,
+            "team_win_marginal": {
+              "percent": 48.8,
+              "team": "CAR"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T19:55:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 41.8,
+            "model_role": "CL90-T",
+            "q10": 24.0,
+            "q50": 42.0,
+            "q90": 59.0
+          }
+        }
+      },
+      "id": "2026_13_CAR_MIN",
+      "kickoff_utc": "2026-12-06T21:25:00+00:00"
+    },
+    {
+      "away": "HOU",
+      "home": "PIT",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 51.8,
+            "equal_score_percent": 3.1,
+            "expected_favorite": "HOU",
+            "home_win_percent": 45.1,
+            "mean": 1.1,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -16.0,
+            "q50": 1.0,
+            "q90": 18.0,
+            "team_win_marginal": {
+              "percent": 51.8,
+              "team": "HOU"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T01:20:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 45.9,
+            "model_role": "CL24-T",
+            "q10": 27.0,
+            "q50": 45.0,
+            "q90": 64.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 49.9,
+            "equal_score_percent": 3.2,
+            "expected_favorite": "HOU",
+            "home_win_percent": 46.8,
+            "mean": 0.5,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -17.0,
+            "q50": 0.0,
+            "q90": 18.0,
+            "team_win_marginal": {
+              "percent": 49.9,
+              "team": "HOU"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-06T23:50:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 45.7,
+            "model_role": "CL90-T",
+            "q10": 28.0,
+            "q50": 46.0,
+            "q90": 63.0
+          }
+        }
+      },
+      "id": "2026_13_HOU_PIT",
+      "kickoff_utc": "2026-12-07T01:20:00+00:00"
+    },
+    {
+      "away": "DAL",
+      "home": "SEA",
+      "horizons": {
+        "T24H": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 34.5,
+            "equal_score_percent": 2.9,
+            "expected_favorite": "SEA",
+            "home_win_percent": 62.6,
+            "mean": -4.6,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL24-M",
+            "q10": -22.0,
+            "q50": -5.0,
+            "q90": 13.0,
+            "team_win_marginal": {
+              "percent": 62.6,
+              "team": "SEA"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-07T01:15:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 44.6,
+            "model_role": "CL24-T",
+            "q10": 26.0,
+            "q50": 44.0,
+            "q90": 63.0
+          }
+        },
+        "T90M": {
+          "all_legacy_inputs_fresh": false,
+          "effective_cutoff_utc": "2026-12-02T07:50:20.183238+00:00",
+          "issued_utc": "2026-12-02T07:50:20.183238+00:00",
+          "margin": {
+            "away_win_percent": 36.4,
+            "equal_score_percent": 3.0,
+            "expected_favorite": "SEA",
+            "home_win_percent": 60.5,
+            "mean": -3.8,
+            "mean_orientation": "AWAY_MINUS_HOME",
+            "model_role": "CL90-M",
+            "q10": -21.0,
+            "q50": -4.0,
+            "q90": 13.0,
+            "team_win_marginal": {
+              "percent": 60.5,
+              "team": "SEA"
+            }
+          },
+          "native_market_position": null,
+          "native_market_price": null,
+          "nominal_cutoff_utc": "2026-12-07T23:45:00+00:00",
+          "provisional": true,
+          "status": "PROVISIONAL_BEFORE_NOMINAL_HORIZON",
+          "total": {
+            "mean": 43.9,
+            "model_role": "CL90-T",
+            "q10": 26.0,
+            "q50": 44.0,
+            "q90": 62.0
+          }
+        }
+      },
+      "id": "2026_13_DAL_SEA",
+      "kickoff_utc": "2026-12-08T01:15:00+00:00"
+    }
+  ],
+  "hosted_deployment_status": "UNCHANGED_VERSION_94",
+  "issue_label_pt": "Dec 1, 2026 · 11:50 p.m. PT",
+  "issue_label_utc": "Dec 2, 2026 · 07:50 UTC",
+  "live_site_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site",
+  "model_roles": {
+    "CL24-M": {
+      "horizon": "T24H",
+      "label": "24-hour margin control",
+      "objective": "Margin distribution CRPS"
+    },
+    "CL24-T": {
+      "horizon": "T24H",
+      "label": "24-hour clinical total",
+      "objective": "Total distribution CRPS"
+    },
+    "CL90-M": {
+      "horizon": "T90M",
+      "label": "90-minute clinical margin",
+      "objective": "Margin distribution CRPS"
+    },
+    "CL90-T": {
+      "horizon": "T90M",
+      "label": "90-minute clinical total",
+      "objective": "Total distribution CRPS"
+    }
+  },
+  "new_fit_units": 0,
+  "nominal_horizon_qualified_issues": 0,
+  "optimizer_calls": 0,
+  "owner": "NFL",
+  "product": "Spread & Totals",
+  "provider_quotes_refreshed": false,
+  "release": "N222R6",
+  "reused_fit_units": 112,
+  "saved_forecast_rows": 56,
+  "saved_game_count": 14,
+  "schema": "nfl.selected-saved-clinical-board/1",
+  "season": 2026,
+  "selection_basis": "EXPOSED_2026_WITHIN_HORIZON_FULL_COMPLETED_CENSUS_CRPS",
+  "source_publication_status": "PREPARED_GITHUB_SOURCE",
+  "status": "SAVED_EARLY_RESEARCH_FROM_PARTIAL_RUN",
+  "week": 13,
+  "winner_probability_kind": "UNCALIBRATED_SCORE_LAW_TEAM_WIN_MARGINAL"
+}

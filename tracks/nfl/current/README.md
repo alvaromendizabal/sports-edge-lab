@@ -1,3 +1,15 @@
+# NFL saved clinical outlooks — December 2, 2026 evidence review
+
+The [N222R6 clinical research board](research/n222r6/index.html) preserves **14 Week 13 games and 56 selected margin/total rows across two model horizons**, originally issued **December 2 at 07:50:20 UTC / December 1 at 11:50 p.m. Pacific**. Both the 24-hour and 90-minute model views were issued early and remain provisional. No nominal-horizon or final-hour freshness is inferred.
+
+The latest partial invocation recorded **zero new fits, 112 reused fits and zero optimizer calls**. It saved the early clinical issue before a later current-forecast preparation failure. The page keeps stale inherited-input flags, exposed 2026 selection, role aliases, original clocks, model percentile ranges and unavailable markets explicit. Team-win marginals are uncalibrated score-law outputs; no winner-model certification, global champion promotion, current Kalshi position, executable quote or fee-adjusted return is claimed.
+
+Seven deterministic 1080 × 1920 [phone sheets](research/n222r6/index.html#phone-cards) compare both early views for all 14 games. The existing N222R3 archive and its selected-head versus point-display distinction are preserved unchanged.
+
+**Publication status:** this is a GitHub source update. The public Site remains **version 94**. The new board is not claimed as hosted merely because this source exists. The previous deployment receipt and live verification remain unchanged.
+
+---
+
 # NFL current research status — December 1, 2026
 
 The [N222R3 status report](research/n222r3/index.html) now makes **full-game binary 2026 evaluation pending** the primary result. The frozen manifest contains 179 games; no legacy decisive-rate denominator or inferred binary result is presented as current performance. Recovered sportsbook records remain in collapsed legacy audit panels. The [dated Week 13 research cards](research/n222r3/week13.html) now preserve all 14 saved games (28 margin/total rows), issued December 1 at 3:35 a.m. Pacific. The earlier 14-game missing-row statement was incorrect: the saved missing rows belong to Weeks 14–18. There are still **zero currently qualified forecasts** and zero qualified current Kalshi contracts. The legacy raw selected heads and separate point-display models are identified separately and are not recertified; no new picks or prices are issued.
