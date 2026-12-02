@@ -1,7 +1,6 @@
 {
   "schema": "nfl.public.n222r3.aggregate.v1",
   "review_date": "2026-12-01",
-  "source_return_sha256": "5d67c7fd19449d5145ab7d08aca66d54bad38ee4c31955acb811452f2ae54da5",
   "evaluation": "Legacy sportsbook exposed 2026 selection; not an admitted full-game binary evaluation",
   "completed_population": 179,
   "selected": [
@@ -303,9 +302,7 @@
   "current_qualified_kalshi_contracts": 0,
   "current_clinical_team_games": 0,
   "eligible_current_team_games": 28,
-  "missing_selected_game_targets": 28,
   "current_game_count": 14,
-  "legacy_forecast_identity_conflict": true,
   "coverage_note": "179 is the recovered frozen evaluation population, not a claim that every game through December 1 is included.",
   "primary_evaluation": {
     "status": "PENDING_MATCHED_FULL_GAME_BINARY_EVALUATION",
@@ -316,5 +313,20 @@
     "binary_accuracy": null,
     "legacy_records_are_binary_records": false,
     "missing_labels_are_not_losses": true
-  }
+  },
+  "saved_current_week_games": 14,
+  "saved_current_week_game_targets": 28,
+  "missing_saved_current_week_game_targets": 0,
+  "current_qualified_forecasts": 0,
+  "saved_forecast_status": "DATED_RESEARCH_NOT_CURRENT_QUALIFIED_FORECASTS",
+  "legacy_target_environment_qualification": "LEGACY_TARGET_ENVIRONMENT_NOT_RECERTIFIED",
+  "saved_missing_later_game_targets_by_week": {
+    "14": 30,
+    "15": 32,
+    "16": 32,
+    "17": 32,
+    "18": 32
+  },
+  "archive_issue_utc": "2026-12-01T11:35:06.576117+00:00",
+  "forecast_coverage_correction": "The earlier 14-game missing-row statement was incorrect. All 14 Week 13 games have saved margin/total rows; current qualification remains unavailable. Recorded missing selected rows are in Weeks 14\u201318."
 }
