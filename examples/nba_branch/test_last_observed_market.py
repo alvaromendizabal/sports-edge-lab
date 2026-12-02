@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import unittest
 
-from .last_observed_market import validate_last_observed_market, validate_latest_execution_observation
+from .last_observed_market import validate_last_observed_market, validate_latest_execution_observation, validate_public_evidence_status
 from .saved_market_overlay import overlay_row
 
 
@@ -84,6 +84,10 @@ class PreparedDeliveryStatusTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = json.loads((Path(__file__).resolve().parents[2] / "tracks/nba/current/board.json").read_text())
+        # Retain the actual earlier ready-release receipt and its negative gates.
+        cls.data["latest_execution_observation"] = next(row for row in cls.data["earlier_execution_observations"]
+            if row.get("latest_execution_release") == "B120 R10" and row.get("next_release") == "B120 R11"
+            and row.get("next_release_status") == "PREPARED_AND_VERIFIED_USER_LAUNCH_READY")
 
     def changed(self):
         return {**self.data, "latest_execution_observation": copy.deepcopy(self.data["latest_execution_observation"])}
@@ -114,6 +118,58 @@ class PreparedDeliveryStatusTests(unittest.TestCase):
         data["latest_execution_observation"]["observed_at_utc"] = "2026-12-01T23:11:40Z"
         with self.assertRaisesRegex(ValueError, "cannot precede verified delivery"):
             validate_latest_execution_observation(data)
+
+
+class CurrentProgressRecoveryStatusTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads((Path(__file__).resolve().parents[2] / "tracks/nba/current/board.json").read_text())
+
+    def changed(self, key):
+        return {**self.data, key: copy.deepcopy(self.data[key])}
+
+    def test_local_repair_and_three_targets_match_saved_evidence(self):
+        validate_latest_execution_observation(self.data)
+        validate_public_evidence_status(self.data)
+        self.assertEqual(self.data["latest_execution_observation"]["latest_execution_release"], "B120 R11")
+        self.assertEqual(self.data["current_owner_execution"]["release"], "B120 R8")
+
+    def test_local_tests_cannot_claim_native_acceptance_or_new_results(self):
+        for key in ("native_cpu_occupancy_acceptance_claimed", "research_result_verified", "forecasts_reissued"):
+            with self.subTest(key=key):
+                data = self.changed("latest_execution_observation")
+                data["latest_execution_observation"]["next_release_verification"][key] = True
+                with self.assertRaisesRegex(ValueError, "local repair is not native acceptance"):
+                    validate_latest_execution_observation(data)
+
+    def test_component_task_cpu_is_not_new_fit_proof(self):
+        data = self.changed("latest_execution_observation")
+        data["latest_execution_observation"]["component_task_cpu_is_new_optimizer_fit_proof"] = True
+        with self.assertRaisesRegex(ValueError, "component task activity cannot establish"):
+            validate_latest_execution_observation(data)
+
+    def test_replay_cannot_be_relabelled_as_issued(self):
+        data = self.changed("public_evidence_status")
+        data["public_evidence_status"]["winner"]["lane"] = "SAVED_AS_ISSUED_ONLY"
+        with self.assertRaisesRegex(ValueError, "saved replay metrics"):
+            validate_public_evidence_status(data)
+
+    def test_pending_contracts_cannot_supply_accuracy_or_be_counted_twice(self):
+        for target, key, value in (("spread", "accuracy", .7), ("total", "pending_distinct_contracts", 580)):
+            with self.subTest(target=target, key=key):
+                data = self.changed("public_evidence_status")
+                data["public_evidence_status"][target][key] = value
+                with self.assertRaisesRegex(ValueError, "distinct exact contracts"):
+                    validate_public_evidence_status(data)
+
+    def test_headline_cannot_shrink_manifest_or_retime_quote(self):
+        for key, value, reason in (("manifest_games", 303, "source denominators"),
+                                   ("last_quote_observed_at_utc", "2026-12-02T20:51:50Z", "quote clocks")):
+            with self.subTest(key=key):
+                data = self.changed("public_evidence_status")
+                data["public_evidence_status"][key] = value
+                with self.assertRaisesRegex(ValueError, reason):
+                    validate_public_evidence_status(data)
 
 
 if __name__ == "__main__":

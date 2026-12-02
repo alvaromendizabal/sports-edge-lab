@@ -121,7 +121,7 @@ def validate_latest_execution_observation(data):
     observation = data.get("latest_execution_observation")
     if not observation:
         return
-    if observation.get("schema") != "public.nba.execution_recovery_observation.v1" or observation.get("owner") != "NBA":
+    if observation.get("schema") not in {"public.nba.execution_recovery_observation.v1", "public.nba.execution_recovery_observation.v2"} or observation.get("owner") != "NBA":
         raise ValueError("execution recovery observation requires NBA identity")
     if observation.get("main_run_launched_by_publisher") is not False:
         raise ValueError("a publication cannot launch the owner run")
@@ -145,3 +145,84 @@ def validate_latest_execution_observation(data):
             raise ValueError("prepared delivery is not a research result or forecast issue")
         if moment(delivery["verified_at_utc"]) > observed_at:
             raise ValueError("ready observation cannot precede verified delivery")
+    if observation.get("next_release_status") in {"LOCAL_ENGINEERING_PASSED_NATIVE_QUALIFICATION_PENDING_CONNECTION", "LOCAL_ENGINEERING_PASSED_NATIVE_QUALIFICATION_IN_PROGRESS"}:
+        delivery = observation.get("next_release_verification") or {}
+        if (observation.get("schema") != "public.nba.execution_recovery_observation.v2"
+                or delivery.get("release") != observation.get("next_release")
+                or delivery.get("native_qualification_status") != ("IN_PROGRESS" if observation["next_release_status"].endswith("IN_PROGRESS") else "AWAITING_CONNECTION")):
+            raise ValueError("local repair requires explicit pending native qualification")
+        if (type(delivery.get("local_runtime_regression_tests_passed")) is not int
+                or delivery["local_runtime_regression_tests_passed"] <= 0
+                or delivery.get("local_runtime_regression_tests_failed") != 0
+                or delivery.get("scientific_controls_unchanged") is not True):
+            raise ValueError("local repair requires passed checks and unchanged scientific controls")
+        if (delivery.get("main_owner_runs_launched") != 0
+                or any(delivery.get(key) is not False for key in (
+                    "native_cpu_occupancy_acceptance_claimed", "research_result_verified", "forecasts_reissued"))):
+            raise ValueError("local repair is not native acceptance, research success or a new forecast")
+        if (observation.get("component_task_cpu_is_new_optimizer_fit_proof") is not False
+                or observation.get("latest_run_fit_accounting_fully_verified") is not False
+                or observation.get("failure_exit_does_not_establish_full_fit_accounting") is not True):
+            raise ValueError("component task activity cannot establish completed new-fit accounting")
+        if moment(observation["progress_guard_observed_at_utc"]) > observed_at:
+            raise ValueError("execution observation cannot predate its progress guard evidence")
+
+
+def validate_public_evidence_status(data):
+    """Tie compact target/coverage claims to unchanged saved public records."""
+    summary = data.get("public_evidence_status")
+    if summary is None:
+        return
+    if (summary.get("schema") != "public.nba.evidence_status.v1"
+            or summary.get("owner") != "NBA" or summary.get("product") != "Spread & Totals"):
+        raise ValueError("public evidence status requires NBA Spread & Totals identity")
+    if any(summary.get(key) is not False for key in ("full_current_census_verified",
+            "point_error_is_side_accuracy", "new_forecast_issue_performed",
+            "prices_are_current_executable_claim", "test_selection_performed")):
+        raise ValueError("saved evidence cannot claim a fresh census, forecast, selection or side accuracy from point error")
+    moment(summary["prepared_at_utc"])
+    frozen = data["frozen_forecast_board"]
+    market = data["last_observed_pregame_market"]
+    metric = next(row for row in data["latest_observed_performance"]
+                  if row["horizon_minutes"] == 60 and row["lane"] == "ALL_AVAILABLE_LOCKED_FORECASTS_REPLAY_INCLUDED")
+    issued = next(row for row in data["latest_observed_performance"]
+                  if row["horizon_minutes"] == 60 and row["lane"] == "SAVED_AS_ISSUED_ONLY")
+    expected_winner = {key: metric[key] for key in ("correct", "settled", "accuracy")}
+    expected_winner.update(horizon_minutes=60, lane="RETROSPECTIVE_REPLAY",
+                          lower_95=metric["accuracy_uncertainty"]["lower_95"],
+                          upper_95=metric["accuracy_uncertainty"]["upper_95"],
+                          as_issued_settled=issued["settled"],
+                          as_issued_expected_completed=issued["expected_completed_games"])
+    if summary.get("winner") != expected_winner:
+        raise ValueError("winner headline must retain the saved replay metrics and separate issued coverage")
+    statuses = {row["game_id"]: row for row in data["latest_calendar_observation"]["rows"]}
+    completed = sum(statuses[g["game_id"]]["status"] == "FINAL"
+                    if g["game_id"] in statuses else bool(g["completed"]) for g in frozen["games"])
+    expected_counts = {
+        "manifest_games": frozen["declared_games"], "completed_at_original_cutoff": frozen["completed_games"],
+        "known_completed_games": completed, "other_manifest_rows_with_retained_status": len(frozen["games"]) - completed,
+        "saved_weekly_forecasts": frozen["current_week_games"], "saved_phone_cards": data["frozen_phone_graphics"]["games"],
+        "weekly_observed_winner_market_games": market["week_winner_games_observed"],
+        "weekly_observed_spread_total_market_games": market["week_spread_total_games_observed"],
+    }
+    if any(summary.get(key) != value for key, value in expected_counts.items()):
+        raise ValueError("coverage headline must retain the observed manifest and dated source denominators")
+    expected_clocks = {
+        "model_release": data["current_owner_execution"]["release"],
+        "forecast_source_cutoff_at_utc": frozen["source_as_of_at_utc"], "saved_projection_at_utc": frozen["projected_at_utc"],
+        "results_observed_at_utc": metric["observed_results_at_utc"], "last_quote_observed_at_utc": market["captured_at_utc"],
+    }
+    if any(summary.get(key) != value for key, value in expected_clocks.items()):
+        raise ValueError("evidence headline cannot replace model, results or quote clocks")
+    contracts = {contract["contract_id"]: contract for row in market["rows"] for contract in row["contracts"]}
+    for target in ("spread", "total"):
+        rows = [c for c in contracts.values() if (c["variable"] == "total") == (target == "total")]
+        resolved = [c for c in rows if c["settlement"]["status"] == "SETTLED"]
+        correct = sum(int(c["most_probable_side"] == ("YES" if c["settlement"]["yes_outcome"] else "NO")) for c in resolved)
+        expected = {"settled": len(resolved), "correct": correct if resolved else None,
+                    "accuracy": correct / len(resolved) if resolved else None,
+                    "pending_distinct_contracts": sum(c["settlement"]["status"] == "PENDING" for c in rows)}
+        if summary.get(target) != expected:
+            raise ValueError("side headline requires distinct exact contracts and normally settled binary outcomes")
+    if summary.get("side_metrics_scope") != "EXACT_KALSHI_CONTRACTS_IN_LAST_OBSERVED_QUOTE_LAYER":
+        raise ValueError("side headline requires its exact observed contract scope")

@@ -1,3 +1,27 @@
+# NBA Spread & Totals — R11 stop diagnosed; R12 native qualification in progress
+
+**Latest inspected execution: R11 stopped with exit 2 after its progress monitor missed completed component work during slow input preparation.** The inspected stop records show no new out-of-memory event. Ten final-stage component tasks completed with 50.911 CPU seconds; those task records are not a new-fit count. Earlier durable work remains available for resume. R12 passed 156 combined local engineering checks, including 85 runtime regression checks, with native qualification in progress. This public update launches no research run and issues no new forecast.
+
+## Winner, spread and total evidence
+
+| Target | Saved evidence | Coverage and qualification |
+|---|---|---|
+| Winner, nominal T−60 | **198/303 correct — 65.35%**; 95% slate interval **60.06%–71.12%** | Dated retrospective replay; as-issued-only settled coverage **0/303** |
+| Spread, exact Kalshi side | **Accuracy unavailable; 0 verified settlements** | **330 distinct pending contracts** in the last observed quote layer |
+| Total, exact Kalshi side | **Accuracy unavailable; 0 verified settlements** | **290 distinct pending contracts** in the last observed quote layer |
+
+The board retains **1,226 observed manifest games**, **303 known finals**, and **40 saved forecasts / phone cards for November 30–December 6**. Winner results were observed on **December 1 at 11:40 AM Pacific**. The other 923 manifest rows retain dated statuses; current full-schedule and completed-game completeness remain unverified. The last observed Kalshi layer, **December 1 at 3:54 PM Pacific**, covers **33/40 winner games** and **10/40 spread/total games**. It does not establish historical near-tip coverage or current executable prices.
+
+Saved R8 model inputs retain their **November 30, 10:40 PM Pacific** cutoff. All forecast values, issue clocks, quote records and phone-card bytes are unchanged. Point MAE is separate from side accuracy. Kalshi normal selections are **YES or NO**, with equality assigned under the actual contract operator and no push or half credit. The 70% research target is not an achieved result.
+
+[Current NBA board](../../../docs/nba/spread-totals/index.html) · [Complete public JSON](board.json.gz) · [All 40 phone cards](graphics/frozen_2026-11-30_47d15d05e87b/index.html)
+
+`latest_execution_observation` carries the latest R11 failure and pending R12 qualification; `public_evidence_status` summarizes the three targets and dated coverage. The R10 memory incident and its R11 preparation observation remain in `earlier_execution_observations`. GitHub source publication, Site deployment, source refresh and scientific execution remain separate.
+
+---
+
+## Earlier R11 preparation — retained dated evidence
+
 # NBA Spread & Totals — R11 prepared, saved forecasts retained
 
 **R11 preparation and native delivery passed at December 1, 4:31:57 PM Pacific (December 2, 00:31:57 UTC); the owner command was ready for user launch at that observation.** The delivery verified the reconstructable return, the prepared-release reference and unchanged scientific controls. This preparation launched zero main research runs and establishes no R11 model result. The board retains the verified R8 forecasts with their original clocks and separately dated pregame market observations.
