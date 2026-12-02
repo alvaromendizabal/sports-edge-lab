@@ -63,7 +63,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
         assert.ok((await card.innerText()).includes(primary.proposition));
         const quoteClock=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(primary.observed_at_utc));
         assert.ok((await card.innerText()).includes(quoteClock));
-        assert.match(await page.locator("#current-run-summary").innerText(),/R10.*memory pressure/s);
+        assert.match(await page.locator("#current-run-summary").innerText(),/R11.*progress monitor.*no new out-of-memory event/s);
         checks.push("last_observed_quote_clock_is_distinct_from_frozen_forecast_horizon_and_recovery_status");
       }
       for (const game of currentGames) {
@@ -127,10 +127,21 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     const replacement = board.latest_operational_update?.replacement || board.next_release_preparation;
     const recovery = board.latest_execution_observation;
     const ready = recovery?.next_release_status === "PREPARED_AND_VERIFIED_USER_LAUNCH_READY";
-    assert.equal(await page.locator("#release-badge").innerText(), (ready ? `${recovery.next_release} · Ready for user launch` : recovery ? `${recovery.latest_execution_release} interrupted · R11 preparation` : board.current_owner_execution ? `${board.current_owner_execution.release} · Verified partial` : `${replacement.release_label} · ${replacement.status_label}`).toUpperCase());
+    assert.equal(await page.locator("#release-badge").innerText(), (ready ? `${recovery.next_release} · Ready for user launch` : recovery ? `${recovery.next_release} · ${recovery.next_release_status_label || "Qualification pending"}` : board.current_owner_execution ? `${board.current_owner_execution.release} · Verified partial` : `${replacement.release_label} · ${replacement.status_label}`).toUpperCase());
     if (ready) {
-      assert.match(await page.locator("#current-run-summary").innerText(), /Native delivery verified.*zero main research runs.*no R11 model result/s);
+      assert.match(await page.locator("#current-run-summary").innerText(), /Native delivery verified.*zero main research runs.*no new model result/s);
       assert.equal(recovery.next_release_verification.research_result_verified, false);
+    }
+    if (board.public_evidence_status) {
+      const summary = await page.locator("#current-evidence").innerText();
+      assert.match(summary, /65\.35%.*198 \/ 303 correct.*retrospective replay/s);
+      assert.match(summary, /As-issued settled coverage: 0 \/ 303/);
+      assert.match(summary, /Spread.*Unavailable.*0 verified settlements.*330 distinct/s);
+      assert.match(summary, /Total.*Unavailable.*0 verified settlements.*290 distinct/s);
+      assert.match(summary, /303 known finals \/ 1,226 observed manifest games/);
+      assert.match(summary, /current complete schedule and completed-game census remain unverified/);
+      assert.match(await page.locator("#current-run-summary").innerText(), /native qualification is in progress/i);
+      checks.push("three_targets_replay_settlement_denominators_and_pending_native_qualification");
     }
     assert.match(await page.locator("#latest-incident-summary").innerText(), /signal 9.*exit 137/);
     assert.match(await page.locator("#latest-injury-current").innerText(), /202 \/ 4,904/);

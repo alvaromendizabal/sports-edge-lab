@@ -1,5 +1,14 @@
 # Sports Edge Lab · NBA
 
+<!-- NBA DECEMBER 2 R12 STATUS BEGIN -->
+## December 2: R11 progress-monitor stop; R12 local repair checked
+
+[Current status and three-target accuracy](current/README.md) · [Saved Spread & Totals board](../../docs/nba/spread-totals/index.html) · [All 40 phone cards](current/graphics/frozen_2026-11-30_47d15d05e87b/index.html).
+
+The latest inspected R11 run stopped with exit 2 after its progress monitor missed completed work; its stop evidence shows no new OOM event. R12 passed 156 combined local engineering checks, including 85 runtime checks, with native qualification in progress and no main run launched by this publication. The saved winner replay is **198/303 (65.35%)**; exact Kalshi spread and total accuracies remain unavailable with **zero verified settlements**. The board retains **1,226 observed games, 303 known finals and 40 weekly forecasts**, with original model/quote clocks and incomplete current-census qualification. All prior dated research below remains retained.
+<!-- NBA DECEMBER 2 R12 STATUS END -->
+
+
 <!-- NBA NOVEMBER 27 SOURCE STATUS BEGIN -->
 ## November 27: fresh sources, stale saved model outlooks
 
