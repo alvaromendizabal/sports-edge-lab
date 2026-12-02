@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "source": "Selected R7 output",
+  "seven_sheets": [
+    {
+      "file": "week13-r7-01.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "games": 2,
+      "sha256": "9ef737783d9a031a36a2e9929eba42604003859350b9241fc5931020497745c8"
+    },
+    {
+      "file": "week13-r7-02.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "games": 2,
+      "sha256": "5b6d0fcb14c9f9fdf92e0c8ba613a3540526ada4c56c4bf0d94cc6b1297da09b"
+    },
+    {
+      "file": "week13-r7-03.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "games": 2,
+      "sha256": "ca23a3b95c8c84ab0ec2da3734c39e8383254b4316ce23deed165371a534dff2"
+    },
+    {
+      "file": "week13-r7-04.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "games": 2,
+      "sha256": "e161550eff3a7c548bda0b284291e8040194bb46e138a8b22283bb469ca70f4c"
+    },
+    {
+      "file": "week13-r7-05.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "games": 2,
+      "sha256": "b164449efc1b50aa8b5f72cb116e24d3de00378742446294e800ed888b7d32e9"
+    },
+    {
+      "file": "week13-r7-06.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "games": 2,
+      "sha256": "601e43ac0a893bc3098774b28ca3d66078dcd591102c090999d24b4c57f2aa8f"
+    },
+    {
+      "file": "week13-r7-07.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "games": 2,
+      "sha256": "ce5183d3fdaa2170c288cb40078100608501378f1c774e9159765d1d6b24b360"
+    }
+  ],
+  "all_games_retained": 14,
+  "text_bounds": "PASS",
+  "live_browser_check": "NOT_RUN_CHROMIUM_BINARY_ABSENT"
+}

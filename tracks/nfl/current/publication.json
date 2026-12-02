@@ -1,44 +1,55 @@
 {
-  "version": "NFL_N222R3_BINARY_EVALUATION_PENDING",
+  "version": "NFL_N222R7_SAVED_CAPTURE_AND_N222R8_QUALIFIED",
   "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
   "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
-  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/",
-  "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#games",
+  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r7/",
+  "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/all-games/",
   "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#circa",
-  "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#phone",
-  "deployed_at": "2026-12-01T19:56:59Z",
-  "site_version": 94,
-  "site_source_commit": "94d57137a49ed3bcad0393611849fb0c2d16b9ea",
-  "archive_sha256": "618c1fcf3bbb98ad4443720472ea9a5d6c9b945721dd66965e779a25702109c4",
-  "archive_bytes": 50135716,
+  "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r7/#phone",
+  "deployed_at": "2026-12-02T22:22:26.253684+00:00",
+  "site_version": 95,
+  "site_source_commit": "2d9a5c998d2edc88e97adb2f255fd3cb3cf45729",
+  "archive_sha256": "f15db2b46f1134058ba944fd84aeff8d423dc222cfd84dec1c0ba7b1bff027fd",
+  "archive_bytes": 51591278,
   "audience": "public",
-  "native_publication_receipt": "publication-n222r3-v94.json",
-  "prior_publication_receipt": "publication-n222r3-v93.json",
-  "github_pull_request": "https://github.com/alvaromendizabal/sports-edge-lab/pull/494",
-  "github_source_provenance": "Scoped NFL mirror of Site version94. Primary full-manifest binary evaluation remains pending; legacy records are closed audit-only panels. Exact-head CI checks bytes, routing and responsive interactions.",
+  "native_publication_receipt": "publication-n222r7-v95.json",
+  "prior_publication_receipt": "publication-n222r3-v94.json",
+  "github_pull_request": "https://github.com/alvaromendizabal/sports-edge-lab/pull/517",
+  "github_source_provenance": "Version95 exact hosted sources mapped by publication-source-map-v95.json. Current R7 board and prior version94 root remain separate. Publication does not refresh research or prices.",
   "scientific_scope": {
-    "release": "Recovered N222R3 status; binary evaluation pending",
+    "release": "N222R7 dated owner evidence; N222R8 prepared and qualified",
     "completed_population": 179,
-    "evaluation": "EXPOSED_2026_SELECTION_NOT_UNTOUCHED_TEST",
-    "full_current_season_coverage_claimed": false,
-    "current_game_targets_missing": 28,
-    "current_games_missing": 14,
-    "qualified_current_kalshi_contracts": 0,
-    "current_clinical_team_games": 0,
-    "eligible_current_team_games": 28,
-    "new_fits_in_recovered_owner_return": 8,
+    "upcoming_games": 14,
+    "current_native_game_target_cases": 42,
+    "current_native_admitted_cases": 19,
+    "current_native_missing_cases": 23,
+    "games_with_selected_native_contracts": 10,
+    "games_without_selected_native_contracts": 4,
+    "distinct_observed_native_contracts": 305,
+    "native_model_contract_rows": 1220,
+    "new_fits_in_recovered_owner_return": 4,
+    "reused_fitted_units": 116,
+    "optimizer_calls": 64,
     "new_fits_by_publication": 0,
-    "forecast_values_changed": 0,
-    "production_promotion": false,
+    "current_clinical_priced": false,
+    "current_clinical_pricing_block": "ISSUE_OUTSIDE_FINAL_CAPTURE_FRESHNESS_GATE",
+    "clinical_history_clock_utc": "2026-11-25T02:35:18+00:00",
+    "canonical_margin_winner_replay_correct": 118,
+    "canonical_margin_winner_replay_total": 179,
+    "actual_tied_games_no_correct_win_credit": 1,
+    "prior_test_exposure": true,
+    "global_champion_promoted": false,
+    "historical_qualified_contract_prediction_pairs": 0,
+    "historical_catalog_captures": 537,
+    "binary_historical_accuracy": null,
     "prices_are_live": false,
     "v13": "INCOMPLETE",
-    "primary_evaluation": "PENDING_MATCHED_FULL_GAME_BINARY_EVALUATION",
-    "frozen_manifest_games": 179,
-    "binary_wins": null,
-    "binary_losses": null,
-    "binary_accuracy": null,
-    "legacy_records_are_binary_records": false,
-    "missing_labels_are_not_losses": true
+    "publication_refreshes_sources": false,
+    "main_research_launched": false,
+    "next_execution": "N222R8_PREPARED_QUALIFIED_NOT_LAUNCHED",
+    "qualification_tests_passed": 1788,
+    "diagnostic_fit_units": 9,
+    "qualification_new_real_nfl_fits": 0
   },
   "verification": {
     "base_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
@@ -1006,8 +1017,8 @@
       },
       {
         "path": "index.html",
-        "bytes": 572358,
-        "sha256": "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372",
+        "bytes": 71343,
+        "sha256": "88a2992a0f163bb6ef040a57a9e63a021634697e82e0f0090fd17dbbf4a41fc1",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -1059,9 +1070,171 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
+        "path": "research/n222r3/evidence.json",
+        "bytes": 8431,
+        "sha256": "6367417dab2b6d5912ff5add5ebad0fff996e8f31ef716c51f799dbec0d14bb2",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r3/index.html",
+        "bytes": 20494,
+        "sha256": "5f15b1f3cfdb3bad9b69994aa188b3c24cdb44950399b519fc21d32327e318ed",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/PHONE_RENDER_CHECKS.json",
+        "bytes": 1592,
+        "sha256": "fe39bc795c747fdbf8faf0ff805c0d7e6e4810c1549eedfd801b95d85b57b271",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/README.md",
+        "bytes": 4067,
+        "sha256": "ceb2fe06415b31a76a27bd49660a50b5cd47dd5298649ae8fc61dcf858f65fb2",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/STATIC_CHECKS.json",
+        "bytes": 482,
+        "sha256": "78f74fc68552568b08528b884d85b6777247d39cdd43aedcd2088ab30ee436cd",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/board.json",
+        "bytes": 94769,
+        "sha256": "e13be10850c5077b7679dea50f9569b464820a9beae2f857d6c30f49a18798f9",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/build_public.py",
+        "bytes": 20060,
+        "sha256": "208f4cb48568b99f08f54d09d2e35d526754d0a4223c1f59e091b1411f650dec",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/index.html",
+        "bytes": 70987,
+        "sha256": "930d3ed82d3dcbab49cbb42609beea6be4ef119255b796d24af2ec96619d0eb8",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-01.html",
+        "bytes": 5836,
+        "sha256": "ba1d1e500c8b609bebb1d1a15fe39f6a0051fcc5f98a7282d6f2874ac529f4f5",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-01.png",
+        "bytes": 212282,
+        "sha256": "9ef737783d9a031a36a2e9929eba42604003859350b9241fc5931020497745c8",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-02.html",
+        "bytes": 5825,
+        "sha256": "179d4217159a62eeca9f948f59506b66299d82ce03b78c0f9775fcf39244c872",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-02.png",
+        "bytes": 210465,
+        "sha256": "5b6d0fcb14c9f9fdf92e0c8ba613a3540526ada4c56c4bf0d94cc6b1297da09b",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-03.html",
+        "bytes": 5737,
+        "sha256": "10c07a86eb1179bdf0efc4c682ccb5ea6579b9c7f6d3b637f8252cf83c3ed065",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-03.png",
+        "bytes": 198015,
+        "sha256": "ca23a3b95c8c84ab0ec2da3734c39e8383254b4316ce23deed165371a534dff2",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-04.html",
+        "bytes": 5765,
+        "sha256": "fc1e159ba04a5a841858fdc1a1249466efb966f3e4b5200443f9492cb9e58180",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-04.png",
+        "bytes": 207726,
+        "sha256": "e161550eff3a7c548bda0b284291e8040194bb46e138a8b22283bb469ca70f4c",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-05.html",
+        "bytes": 5758,
+        "sha256": "4eae03f46960cf6d6cf34215cc6f3e29e29ad3d224b881c60ffcf991214cef73",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-05.png",
+        "bytes": 198927,
+        "sha256": "b164449efc1b50aa8b5f72cb116e24d3de00378742446294e800ed888b7d32e9",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-06.html",
+        "bytes": 5897,
+        "sha256": "116a34af645c0bbbd2aeea4f5147af8181509570cc8080ffa03a28932330019a",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-06.png",
+        "bytes": 226851,
+        "sha256": "601e43ac0a893bc3098774b28ca3d66078dcd591102c090999d24b4c57f2aa8f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-07.html",
+        "bytes": 5854,
+        "sha256": "b728bf6137735d220643b0ef21cdd2583b054e473441c0caa727a708b5042fc5",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone/week13-r7-07.png",
+        "bytes": 216125,
+        "sha256": "ce5183d3fdaa2170c288cb40078100608501378f1c774e9159765d1d6b24b360",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/phone_html.py",
+        "bytes": 5702,
+        "sha256": "685a153fcbc8dbb14393ea3fc087c9da7211dbab9131b6d907a5e39eb1c50e4b",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/render_phone_cards.py",
+        "bytes": 5354,
+        "sha256": "d8d418ca48c121888b0e1e0ee1b69670e012fb11e2183ef555bb3f0ddb15e45a",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/selected-upcoming.csv",
+        "bytes": 2508,
+        "sha256": "05251ddaaf29bf177798f62be5a29cf63bcc2657b926f72bb4ca803084d9ee75",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r7/verify_saved.cjs",
+        "bytes": 3855,
+        "sha256": "ecbbacedfef1987046eb32d9e8423c196a738f62a5b0807ed653cecc2074067f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
         "path": "research-history.html",
         "bytes": 229463,
         "sha256": "80bf439ad4567d16edc600195785b202c14524c8fd03d0cca5a7502fb1453aba",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "saved-site-version-94.html",
+        "bytes": 572358,
+        "sha256": "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2025,36 +2198,6 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n202-incomplete-population-20261125-1704.html",
-        "bytes": 112619,
-        "sha256": "53e2e908267abc36e4a69c2e22081841b42375a390c7b4d939109ebc66ce41f6",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n202-weekly/index.html",
-        "bytes": 656,
-        "sha256": "4426de4c9b557667bc2413e403eda4ad474bee2e94af7629fd7180e7649ba32e",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n202-weekly/manifest.json",
-        "bytes": 539,
-        "sha256": "d4cb975e4ae83f5902c58cc0717f021150ec069e63bc3295d26f47ab930f788f",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n202-weekly/original-issue.html",
-        "bytes": 14391,
-        "sha256": "77fd9c0b751dca36b6763114a0a243ca35884111201046e6012e345eaabe1e9b",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "week-12-field-notes/n202-weekly/weekly.json",
-        "bytes": 34453,
-        "sha256": "4c15ac17aac837aa4d7131913cf7345401d8a23fa410a71b4763c8e59ac8bad1",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
         "path": "week-12-field-notes/n202/N202-Circa-five.png",
         "bytes": 191867,
         "sha256": "75046d8f040eec5cb990a9ac45a0ffb0631da9d48df24abbf3043d5e08debd90",
@@ -2124,6 +2267,36 @@
         "path": "week-12-field-notes/n202/snapshot.json",
         "bytes": 150754,
         "sha256": "951100a8f72c22210e1c10d75d166211443976960ff992d434f30e825b052ebd",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n202-incomplete-population-20261125-1704.html",
+        "bytes": 112619,
+        "sha256": "53e2e908267abc36e4a69c2e22081841b42375a390c7b4d939109ebc66ce41f6",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n202-weekly/index.html",
+        "bytes": 656,
+        "sha256": "4426de4c9b557667bc2413e403eda4ad474bee2e94af7629fd7180e7649ba32e",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n202-weekly/manifest.json",
+        "bytes": 539,
+        "sha256": "d4cb975e4ae83f5902c58cc0717f021150ec069e63bc3295d26f47ab930f788f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n202-weekly/original-issue.html",
+        "bytes": 14391,
+        "sha256": "77fd9c0b751dca36b6763114a0a243ca35884111201046e6012e345eaabe1e9b",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "week-12-field-notes/n202-weekly/weekly.json",
+        "bytes": 34453,
+        "sha256": "4c15ac17aac837aa4d7131913cf7345401d8a23fa410a71b4763c8e59ac8bad1",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3271,36 +3444,24 @@
         "bytes": 103435,
         "sha256": "6de87da2fb775f0026118916c3e3c001c9c5e267a458a1e483d2d1d3894a8676",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "research/n222r3/index.html",
-        "bytes": 20494,
-        "sha256": "5f15b1f3cfdb3bad9b69994aa188b3c24cdb44950399b519fc21d32327e318ed",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
-      },
-      {
-        "path": "research/n222r3/evidence.json",
-        "bytes": 8431,
-        "sha256": "6367417dab2b6d5912ff5add5ebad0fff996e8f31ef716c51f799dbec0d14bb2",
-        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       }
     ],
-    "method": "Native deployment and source archive verified; exact-head CI checks each declared anonymous asset against committed bytes.",
-    "browser_status": "Version94 binary-primary desktop/mobile checks pending exact-head CI; earlier v93 interaction review preserved.",
-    "local_controls": "Primary headline excludes legacy accuracy;179-game denominator and null binary results verified. Public payload parity, metric denominator audit, privacy scan, JS syntax and12 filter combinations passed.",
+    "method": "Native version95 deployment and exact source archive verified. Exact-head CI checks each declared anonymous asset against its explicit committed source mapping.",
+    "browser_status": "Root and phone image observed by parent; exhaustive1440px/390px workflow audit pending.",
+    "local_controls": "Static fourteen-game, branch, clock, nineteen-contract and readiness checks passed.",
     "viewports_required": [
       1440,
       390
     ],
     "actual_counts": {
-      "PENDING": 540
+      "PENDING": 565
     },
     "browser_render_verified": false,
     "managed_preview_desktop_observed": true,
     "hosted_mobile_verified": false,
     "manifest_coverage": {
-      "declared_assets": 540,
-      "total_dist_files": 551,
+      "declared_assets": 565,
+      "total_dist_files": 579,
       "explicitly_excluded_preserved_archive_files": [
         "dashboard_n088/.nojekyll",
         "dashboard_n088/historical.json",
@@ -3312,26 +3473,29 @@
         "n127r18/index.html",
         "n127r18/selected_metrics.json",
         "n127r18/status.json",
-        "n127r18/test_review.py"
+        "n127r18/test_review.py",
+        "research/n222r7/__pycache__/phone_html.cpython-312.pyc",
+        "research/n222r7/__pycache__/build_public.cpython-312.pyc",
+        "research/n222r7/__pycache__/render_phone_cards.cpython-312.pyc"
       ],
-      "coverage_statement": "540 of 551 site files declared for hosted hash checks; eleven named legacy exclusions remain unchanged."
+      "coverage_statement": "565 of 579 deployed files declared. Eleven preserved legacy exclusions and three public-renderer bytecode caches are explicitly outside the HTTP manifest."
     }
   },
   "native_bundle": {
-    "site_file_count": 551,
-    "archive_file_count": 552,
+    "site_file_count": 579,
+    "archive_file_count": 580,
     "additional_provider_metadata_files": 1,
-    "archive_bytes": 50135716,
-    "declared_current_assets": 540,
-    "preserved_archive_files_outside_http_manifest": 11
+    "archive_bytes": 51591278,
+    "declared_current_assets": 565,
+    "preserved_archive_files_outside_http_manifest": 14
   },
   "archive_source_verification": {
     "status": "PASS",
-    "scope": "Exact pushed source archive, distinct from pending HTTP hash check",
-    "matched_files": 551
+    "scope": "Exact native pushed-source archive; distinct from pending complete HTTP hash audit",
+    "matched_files": 579
   },
-  "entry_description": "All 16 Week 12 saved forecasts, 15 verified finals, original issue times, objective comparisons, Monday context and phone graphics. No new model selection.",
-  "current_research_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r3/",
+  "entry_description": "14 dated December3\u20137 NFL outlooks; clinical points and separate exploratory native sides. R8 prepared and qualified, main research not launched.",
+  "current_research_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r7/",
   "archived_week12_scope": {
     "release": "N220 result reporting",
     "registered_games": 272,

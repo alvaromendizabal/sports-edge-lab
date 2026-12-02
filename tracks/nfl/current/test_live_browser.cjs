@@ -27,9 +27,20 @@ function verifyHostedHtml(observed, source, context) {
     return record;
   }
   const text = observed.toString("utf8");
-  // The two byte-pinned documents without an explicit body tag receive this script after EOF.
-  // The captured response must still recover every original source byte.
-  const appendedAtEnd = ["current-archive-n186-research-history.html",
+  // Preserve the known legacy EOF placement. The two R7 documents have no
+  // explicit body closing tag; the captured version95 root is byte-exact source
+  // followed by one 1114-byte Cloudflare challenge script. Pin their source
+  // hashes so this exception cannot apply to an arbitrary future document.
+  const bodylessR7 = {
+    "current-index.html": "88a2992a0f163bb6ef040a57a9e63a021634697e82e0f0090fd17dbbf4a41fc1",
+    "current-research-n222r7-index.html": "930d3ed82d3dcbab49cbb42609beea6be4ef119255b796d24af2ec96619d0eb8"
+  };
+  const pinnedBodylessR7 = Object.hasOwn(bodylessR7, context);
+  if (pinnedBodylessR7) {
+    assert.equal(digest(source), bodylessR7[context], "Version95 bodyless source pin changed");
+    assert(!/<\/body>/i.test(source.toString("utf8")), "EOF exception requires the pinned bodyless document");
+  }
+  const appendedAtEnd = pinnedBodylessR7 || ["current-archive-n186-research-history.html",
     "current-week-12-field-notes-n199-weekly-index.html"].includes(context);
   const change = appendedAtEnd
     ? /<script>\(function\(\)\{function c\(\)\{var b=a\.contentDocument[\s\S]*?<\/script>$/g
@@ -37,6 +48,8 @@ function verifyHostedHtml(observed, source, context) {
   const matches = [...text.matchAll(change)];
   assert.equal(matches.length, 1, `${context}: unexpected hosted HTML change; raw response retained`);
   const added = matches[0][0];
+  assert.equal((added.match(/<script>/g) || []).length, 1, `${context}: multiple hosting scripts`);
+  assert.equal((added.match(/<\/script>/g) || []).length, 1, `${context}: multiple hosting script endings`);
   record.fragment_file = `${context}-hosting-fragment.txt`;
   fs.writeFileSync(path.join(output, record.fragment_file), added);
   assert(added.length < 4096 && added.includes("/cdn-cgi/challenge-platform/scripts/jsd/main.js") && added.includes("window.__CF$cv$params"), `${context}: unknown host script`);
@@ -53,6 +66,7 @@ function verifyHostedHtml(observed, source, context) {
 
 (async () => {
   const receipt = JSON.parse(fs.readFileSync(path.join(root, "publication.json"), "utf8"));
+  const legacyDeployedReceipt = JSON.parse(fs.readFileSync(path.join(root, "publication-snapshot-v94.json"), "utf8"));
   const historyReceipt = JSON.parse(fs.readFileSync(path.join(root, "publication-n175.json"), "utf8"));
   const legacyRootReceipt = JSON.parse(fs.readFileSync(path.join(root, "publication-n210.json"), "utf8"));
   const data = JSON.parse(fs.readFileSync(path.join(root, "data.json"), "utf8"));
@@ -244,6 +258,9 @@ function verifyHostedHtml(observed, source, context) {
   report.workflow_commit = process.env.GITHUB_SHA || null;
   report.pr_head = process.env.NFL_CURRENT_PR_HEAD || null;
   browser = await chromium.launch({ headless: true });
+  await check("N222R7 committed source board and N222R8 readiness", async () => {
+    await require("./research/n222r7/verify_browser.cjs")({ browser, output });
+  });
   const assetContext = await browser.newContext();
   const archivedFile = name => name === "index.html" ? "research-history.html" : name;
   const requiredAssets = ["index.html", "app.js", "styles.css", "data.json", "evidence.json", "circa_evidence.json", "newest_model_comparison.json", "execution_status.json"];
@@ -284,27 +301,33 @@ function verifyHostedHtml(observed, source, context) {
     const assets = receipt.verification.assets;
     assert(assets.some(a => a.path === "index.html"));
     assert(assets.filter(a => a.path.endsWith(".png")).length >= 4);
-    const sourceCorrection = JSON.parse(fs.readFileSync(path.join(root, "n222r3-source-correction.json"), "utf8"));
-    assert.equal(sourceCorrection.owner, "NFL");
-    assert.equal(sourceCorrection.status, "SOURCE_UPDATE_HOSTED_DEPLOYMENT_BLOCKED");
-    assert.equal(sourceCorrection.deployed_publication_receipt, "publication-n222r3-v94.json");
-    assert.equal(receipt.native_publication_receipt, sourceCorrection.deployed_publication_receipt, "Deployment receipt advanced; reconcile the dated source-only correction before verifying the new release");
-    const pinnedPreviousCommit = "3d9a09a2dcd54ed4fd6a47854859931458c2a183";
-    assert.equal(sourceCorrection.preserved_deployed_github_commit, pinnedPreviousCommit);
-    assert.deepEqual(sourceCorrection.preserved_deployed_paths.slice().sort(), ["index.html", "research/n222r3/evidence.json", "research/n222r3/index.html"]);
+    const sourceMap = JSON.parse(fs.readFileSync(path.join(root, "publication-source-map-v95.json"), "utf8"));
+    assert.equal(sourceMap.owner, "NFL");
+    assert.equal(sourceMap.status, "DEPLOYED_VERSION95_EXPLICIT_SOURCE_MAPPING");
+    assert.equal(sourceMap.site_version, 95);
+    assert.equal(receipt.site_version, 95);
+    assert.equal(receipt.native_publication_receipt, sourceMap.native_publication_receipt);
+    assert.equal(sourceMap.assets["index.html"].source_path, "hosted-root-n222r7.html.txt");
+    assert.equal(digest(fs.readFileSync(path.join(root,"saved-site-version-94.html"))), "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372", "Preserved version94 root bytes changed");
     for (const asset of assets) {
-      let local = fs.readFileSync(path.join(root, asset.path));
+      const mapping = sourceMap.assets[asset.path];
+      let local;
       let sourceRole = "CURRENT_COMMITTED_SOURCE";
-      // Source preparation is independent of deployment. Preserve the old asset
-      // hash gate while the public host still serves the previous release.
-      if (receipt.native_publication_receipt === sourceCorrection.deployed_publication_receipt && sourceCorrection.preserved_deployed_paths.includes(asset.path)) {
-        assert.equal(sourceCorrection.deployed_site_version, 94);
-        const priorUrl = `https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/${pinnedPreviousCommit}/tracks/nfl/current/${asset.path}`;
+      if (mapping?.kind === "PINNED_PRIOR_GITHUB_SOURCE") {
+        assert(["3d9a09a2dcd54ed4fd6a47854859931458c2a183","a38ccb42a05416b4cf1fedc6ac4249a96a15ac43"].includes(mapping.commit));
+        assert.equal(mapping.source_path,asset.path);
+        const priorUrl = `https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/${mapping.commit}/tracks/nfl/current/${mapping.source_path}`;
         const priorResponse = await assetContext.request.get(priorUrl, {timeout:30000});
-        assert.equal(priorResponse.status(), 200, "Preserved deployed source must be accessible");
-        assert.equal(new URL(priorResponse.url()).origin, "https://raw.githubusercontent.com");
+        assert.equal(priorResponse.status(),200,"Pinned deployed source must remain accessible");
+        assert.equal(new URL(priorResponse.url()).origin,"https://raw.githubusercontent.com");
         local = await priorResponse.body();
-        sourceRole = "PRESERVED_DEPLOYED_VERSION_94_SOURCE";
+        sourceRole = "PINNED_DEPLOYED_ARCHIVE_SOURCE";
+      } else {
+        if(mapping) assert.equal(mapping.kind,"COMMITTED_LOCAL_FILE");
+        const sourcePath=mapping?.source_path || asset.path;
+        assert(!sourcePath.startsWith("/") && !sourcePath.includes(".."));
+        local=fs.readFileSync(path.join(root,sourcePath));
+        if(mapping)sourceRole="EXPLICIT_COMMITTED_HOSTED_ROOT_SOURCE";
       }
       assert.equal(digest(local), asset.sha256, `${asset.path}: declared deployed-source hash differs; receipt or pinned source changed`);
       assert.equal(local.length, asset.bytes);
@@ -320,6 +343,9 @@ function verifyHostedHtml(observed, source, context) {
       report.current_assets.push({path:asset.path, url:response.url(), status:response.status(), sha256:digest(local), bytes:local.length, received_sha256:digest(bytes), received_bytes:bytes.length, matches_declared_deployed_source:true, source_role:sourceRole, verification:bytes.equals(local)?"EXACT_ORIGINAL_BYTES":"EXACT_SOURCE_AFTER_IDENTIFIED_EDGE_SCRIPT"});
     }
     console.log("Verified public asset manifest", JSON.stringify(report.current_assets));
+  });
+  await check("Version95 current root renders the R7 board with truthful R8 readiness", async () => {
+    await require("./research/n222r7/verify_browser.cjs")({browser,output,url:base.href,reportLabel:"n222r7-live-v95"});
   });
   await assetContext.close();
 
@@ -615,7 +641,7 @@ function verifyHostedHtml(observed, source, context) {
       await count("[data-game]",16);
       const currentReader=page.locator('#n214-reader-update');
       assert.equal(await currentReader.count(),1);
-      assert.equal(new URL(await currentReader.getAttribute("href"),page.url()).href,receipt.field_notes_url);
+      assert.equal(new URL(await currentReader.getAttribute("href"),page.url()).href,legacyDeployedReceipt.field_notes_url);
       await count("#latest-venue-prices details",14);
       const dk=page.locator("#latest-venue-prices details").filter({hasText:"PHI at DAL"}).first();
       await dk.locator("summary").click();
@@ -1079,8 +1105,9 @@ function verifyHostedHtml(observed, source, context) {
       assert.match(await text('main'), /Zero contest entries/);
       await noOverflow();
     });
-    await check(`${width}px: home opens the current release; older shared links still open the original dated slate`, async () => {
-      await page.goto(base.href, { waitUntil: "domcontentloaded" });
+    await check(`${width}px: preserved version94 home retains its original slate and dated-link behavior`, async () => {
+      const legacyRootUrl = new URL("saved-site-version-94.html",base);
+      await page.goto(legacyRootUrl.href, { waitUntil: "domcontentloaded" });
       await noOverflow();
       assert.match(await text("#n206-complete-population-notice"),/N206 completed/);
       assert.equal(await page.locator('#n206-complete-population-notice a[href="week-12-field-notes/n206/"]').count(),1);
@@ -1154,11 +1181,11 @@ function verifyHostedHtml(observed, source, context) {
       await page.screenshot({ path: path.join(output, `week12-${width}.png`), fullPage: false });
       assert(await page.locator('a[href*="research-history.html"]').count());
       for (const [view, anchor] of Object.entries({slate:"slate", circa:"circa", performance:"results", cards:"cards"})) {
-        await page.goto(new URL("?view=" + view, base).href);
+        await page.goto(new URL("?view=" + view, legacyRootUrl).href);
         await page.waitForURL(u => u.hash === "#" + anchor && !u.searchParams.has("view"));
         assert(!/\/research-history(?:\.html)?$/.test(new URL(page.url()).pathname));
       }
-      await page.goto(new URL("?view=cards&type=games&clock=T60&page=4", base).href);
+      await page.goto(new URL("?view=cards&type=games&clock=T60&page=4", legacyRootUrl).href);
       await page.waitForURL(u => /\/research-history(?:\.html)?$/.test(u.pathname) && u.searchParams.get("page") === "4");
       await page.waitForFunction(() => document.querySelector("#cards-page-label")?.textContent.trim() === "4 / 4");
     });
@@ -1230,7 +1257,7 @@ function verifyHostedHtml(observed, source, context) {
         scheduled += fixtures;
       }
       assert.equal(scheduled, 109);
-      await page.goto(new URL("#current-objectives", base).href);
+      await page.goto(new URL("saved-site-version-94.html#current-objectives", base).href);
       await count("[data-current-ratio] tbody tr", 15);
       await count("#aux-replays tbody tr", 163);
       await count("#cards a.gallery-card", 18);
