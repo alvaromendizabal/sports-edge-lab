@@ -41,7 +41,7 @@ class SavedMarketOverlayTest(unittest.TestCase):
         game=next(g for g in self.data["frozen_forecast_board"]["games"] if g["game_id"]==record["game_id"])
         before=json.dumps(game,sort_keys=True)
         original=game["horizons"][str(record["horizon_minutes"])]
-        row=overlay_row(self.data,game,record["horizon_minutes"])
+        row=overlay_row(self.data,game,record["horizon_minutes"],include_last=False)
         self.assertEqual(before,json.dumps(game,sort_keys=True))
         for key in ("p_home_win","p_away_win","win_probability","expected_away_minus_home_margin","expected_total","forecast_issued_at_utc","models","evidence_lane"):
             self.assertEqual(original[key],row[key],key)

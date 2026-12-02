@@ -12,6 +12,8 @@
   const clock = value => value ? new Intl.DateTimeFormat("en-US", {timeZone:"America/Los_Angeles", month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(value)) : "No saved pregame issue";
   const lane = value => ({CURRENT_FROZEN_EARLY_OUTLOOK:"Frozen early outlook",CURRENT_FROZEN_PREGAME_APPLICATION:"Frozen pregame application",SAVED_AS_ISSUED:"Saved pregame issue",RETROSPECTIVE_REPLAY:"Retrospective replay",SAVED_EARLY_OUTLOOK_NOT_A_FRESH_PREGAME_ISSUE:"Saved outlook; current source qualification unavailable"}[value] || "Forecast unavailable");
   const overlay=BOARD.current_market_overlay;
+  const lastObserved=BOARD.last_observed_pregame_market;
+  const latestRows=new Map((lastObserved?.rows||[]).map(r=>[`${r.game_id}:${r.forecast_horizon_minutes}`,r]));
   const calendar=BOARD.latest_calendar_observation;
   const latestStatus=new Map((calendar?.rows||[]).map(r=>[r.game_id,r]));
   const statusFor=game=>{const observed=latestStatus.get(game.game_id);return observed?{completed:observed.status==="FINAL",status:observed.status,away_score:observed.away_points,home_score:observed.home_points,clock:observed.source_checked_at_utc}:game;};
@@ -23,7 +25,14 @@
     const row={...original}, market=laterSpread.get(`${game.game_id}:${h}`);
     if(market){row.contracts=market.contracts;row.retained_original_contracts=original.contracts;row.market_overlay_observed_at_utc=overlay.captured_at_utc;
       for(const target of ["spread","total"]){const c=market.contracts.find(c=>c.primary_strike&&((c.variable==="total")===(target==="total")));row[`preferred_${target}`]=c?{contract_id:c.contract_id,side:c.most_probable_side,probability:c.chosen_side_probability}:null;}}
-    row.winner_contracts=laterWinner.get(`${game.game_id}:${h}`)?.contracts||[];return row;
+    row.winner_contracts=laterWinner.get(`${game.game_id}:${h}`)?.contracts||[];
+    const latest=latestRows.get(`${game.game_id}:${h}`);
+    if(latest){row.last_observed_market_lane=true;row.last_observed_market_notes=latest.missing_inputs||[];
+      if(latest.spread_total_observed){row.retained_earlier_market_contracts=row.contracts;row.contracts=latest.contracts;
+        for(const target of ["spread","total"]){const c=latest.contracts.find(c=>c.primary_strike&&((c.variable==="total")===(target==="total")));row[`preferred_${target}`]=c&&Number.isFinite(c.p_yes)?{contract_id:c.contract_id,side:c.most_probable_side,probability:c.chosen_side_probability}:null;}}
+      if(latest.winner_observed)row.winner_contracts=latest.winner_contracts;
+    }
+    return row;
   };
   const primary = game => {
     const requested = $("frozen-horizon").value;
@@ -38,6 +47,7 @@
   const observationPrice = c => {
     if(!c) return "No authenticated contract observation";
     const prices=c.observed_prices||c;
+    if((c.quote_issues||prices.quote_issues||[]).length)return `Invalid or crossed price withheld · observed ${clock(c.observed_at_utc)}`;
     const side=c.most_probable_side?.toLowerCase();
     const ask=side ? prices[`${side}_ask`] : null;
     return Number.isFinite(ask) ? `Observed ${c.most_probable_side} ask ${(ask*100).toFixed(0)}¢ · ${clock(c.observed_at_utc)}` : `Executable side price unavailable · observed ${clock(c.observed_at_utc)}`;
@@ -48,7 +58,7 @@
   };
   const sideBlock = (row,target) => {
     const c=contract(row,target), title=target === "spread" ? "Preferred spread" : "Preferred total";
-    if(!c) return `<div class="frozen-side"><span class="frozen-label">${title}</span><strong>Contract unavailable</strong><p>No eligible observed proposition for this game and horizon. The point forecast stays visible.</p></div>`;
+    if(!c) return `<div class="frozen-side"><span class="frozen-label">${title}</span><strong>Contract unavailable</strong><p>${row?.last_observed_market_notes?.length?"An observed strike needs its matching saved probability distribution. All observed alternatives remain below.":"No eligible observed proposition for this game and forecast. The point forecast stays visible."}</p></div>`;
     return `<div class="frozen-side"><span class="frozen-label">${title}</span><strong class="frozen-choice">${e(c.most_probable_side)} · ${percent(c.chosen_side_probability)}</strong><p>${e(c.proposition)}</p><p class="frozen-clock">${e(observationPrice(c))}</p><p class="frozen-clock">${c.best_net_return_side ? `Best return side: ${e(c.best_net_return_side)}` : "Best return after fees: unavailable"}. ${e(compactProp(c))}.</p></div>`;
   };
   const winnerBlock = row => {
@@ -64,11 +74,11 @@
     const missing=(r.missing_inputs||[]).map(x=>e(x.replaceAll("_"," ").toLowerCase())).join(" · ");
     const image=(BOARD.frozen_phone_graphics?.images||[]).find(i=>i.game_id===game.game_id);
     const status=statusFor(game), result=(status.completed?`Final ${status.away_score}–${status.home_score}`:status.status)+(status.clock?` · observed ${clock(status.clock)}`:" · at input cutoff");
-    return `<article class="frozen-game" data-frozen-game-id="${e(game.game_id)}"><header><span>${e(clock(game.tip_at_utc))}</span><span>${e(result)}</span></header><h3>${e(game.away)} <span>at</span> ${e(game.home)}</h3><div class="frozen-lane">${e(lane(r.evidence_lane))} · ${e(choice)}</div><div class="frozen-points"><div><span class="frozen-label">Predicted winner</span><strong>${e(r.predicted_winner||"Unavailable")}</strong><b>${percent(r.win_probability)}</b></div><div><span class="frozen-label">Expected margin</span><strong>${favorite}</strong><small>${e(margin)}</small></div><div><span class="frozen-label">Expected total</span><strong>${number(r.expected_total)}</strong><small>Combined full-game points</small></div></div>${winnerBlock(r)}<div class="frozen-sides">${sideBlock(r,"spread")}${sideBlock(r,"total")}</div><p class="frozen-clock">Forecast issue: ${e(clock(r.forecast_issued_at_utc))}. Source inputs: ${e(clock(game.source_as_of_at_utc))}. <a href="${e(game.source_url)}">NBA official date source</a>. Nominal T−${e(h)} does not assert the actual issue horizon.</p>${missing?`<p class="frozen-gap">Original forecast input gap: ${missing}</p>`:""}<details class="frozen-alternatives" data-frozen-contract-game="${e(game.game_id)}"><summary>All ${r.contracts?.length||0} observed alternatives and model identities</summary><div class="frozen-alternative-content"></div><ul class="frozen-model-list">${modelDetail(r)}</ul><p class="frozen-clock">Saved calibration: ${e(r.probability_calibration_claim||"Unqualified")}. Original issue: ${e(r.historical_original_issue_qualification||"Not established")}. Previously inspected test results remain exposed.</p></details>${image?`<a class="frozen-download" href="${e(image.path)}" download>Save this iPhone card</a>`:""}</article>`;
+    return `<article class="frozen-game" data-frozen-game-id="${e(game.game_id)}"><header><span>${e(clock(game.tip_at_utc))}</span><span>${e(result)}</span></header><h3>${e(game.away)} <span>at</span> ${e(game.home)}</h3><div class="frozen-lane">${e(lane(r.evidence_lane))} · ${e(choice)}</div><div class="frozen-points"><div><span class="frozen-label">Predicted winner</span><strong>${e(r.predicted_winner||"Unavailable")}</strong><b>${percent(r.win_probability)}</b></div><div><span class="frozen-label">Expected margin</span><strong>${favorite}</strong><small>${e(margin)}</small></div><div><span class="frozen-label">Expected total</span><strong>${number(r.expected_total)}</strong><small>Combined full-game points</small></div></div>${r.last_observed_market_lane?`<p class="frozen-gap"><strong>Last observed pregame market</strong> · paired with this saved outlook. Quote time is separate from the original forecast issue; no new near-tip forecast is claimed.</p>`:""}${winnerBlock(r)}<div class="frozen-sides">${sideBlock(r,"spread")}${sideBlock(r,"total")}</div><p class="frozen-clock">Forecast issue: ${e(clock(r.forecast_issued_at_utc))}. Source inputs: ${e(clock(game.source_as_of_at_utc))}. <a href="${e(game.source_url)}">NBA official date source</a>. Nominal T−${e(h)} does not assert the actual issue horizon.</p>${missing?`<p class="frozen-gap">Original forecast input gap: ${missing}</p>`:""}<details class="frozen-alternatives" data-frozen-contract-game="${e(game.game_id)}"><summary>All ${r.contracts?.length||0} observed alternatives and model identities</summary><div class="frozen-alternative-content"></div><ul class="frozen-model-list">${modelDetail(r)}</ul><p class="frozen-clock">Saved calibration: ${e(r.probability_calibration_claim||"Unqualified")}. Original issue: ${e(r.historical_original_issue_qualification||"Not established")}. Previously inspected test results remain exposed.</p></details>${image?`<a class="frozen-download" href="${e(image.path)}" download>Save this iPhone card</a>`:""}</article>`;
   };
   const alternatives = (game, row) => (row.contracts||[]).map(c=>`<article class="frozen-alternative"><h4>${e(c.proposition)}</h4><p>Source: ${e(c.source)} · Contract ${e(c.contract_id)}</p><p><strong>${c.most_probable_side?`${e(c.most_probable_side)} · ${percent(c.chosen_side_probability)}`:"Side unavailable"}</strong> · YES ${percent(c.p_yes)} / NO ${percent(c.p_no)}${c.primary_strike?" · Preregistered primary strike":""}</p><p>${e(observationPrice(c))}. Observed prices are dated snapshots; current execution and fees remain unverified.</p><p>Settlement: ${e(c.settlement?.status||"Unavailable")}. Period: ${e(c.period)}. Overtime: ${c.overtime_included?"included":"not established"}. Operator ${e(c.operator)} at strike ${e(c.strike)}. Exact equality follows this operator; no half credit.</p><details><summary>Postponement and void terms</summary><p>${e(c.postponement_rule||"Terms unavailable")}</p><p>${e(c.void_rule||"")}</p></details></article>`).join("") || `<p>No eligible contract observations. Missing markets remain visible and are excluded from side accuracy denominators.</p>`;
   const rankBoard = (games,target) => {
-    const rankingCutoff=new Date(overlay?.captured_at_utc||b.projected_at_utc);
+    const rankingCutoff=new Date(lastObserved?.captured_at_utc||overlay?.captured_at_utc||b.projected_at_utc);
     const rows=games.filter(game=>!statusFor(game).completed&&new Date(game.tip_at_utc)>rankingCutoff).map(game=>({game,c:contract(primary(game)[1],target)})).filter(r=>r.c&&Number.isFinite(r.c.chosen_side_probability)).sort((a,b)=>b.c.chosen_side_probability-a.c.chosen_side_probability||a.game.tip_at_utc.localeCompare(b.game.tip_at_utc)||a.game.game_id.localeCompare(b.game.game_id));
     return rows.length?`<ol class="frozen-ranks">${rows.map(({game,c})=>`<li><strong>${e(game.away)} at ${e(game.home)}</strong><span>${e(c.most_probable_side)} · ${percent(c.chosen_side_probability)} · ${e(compactProp(c))}</span><small>${e(c.proposition)}</small></li>`).join("")}</ol>`:`<p>No eligible ${target} contracts in this view. Every game remains in the forecast board.</p>`;
   };
@@ -94,10 +104,13 @@
   const week=b.games.filter(g=>g.in_current_week), pointGames=week.filter(g=>["60","120"].some(h=>{const r=g.horizons[h];return r&&["win_probability","expected_away_minus_home_margin","expected_total"].every(k=>Number.isFinite(r[k]));}));
   $("current-frozen-title").textContent=`${b.week_start_pacific}–${b.week_end_pacific} · NBA forecasts`;
   const currentIds=new Set(week.map(g=>g.game_id));
-  const latestSpreadGames=new Set((overlay?.spread_total_rows||[]).filter(r=>currentIds.has(r.game_id)).map(r=>r.game_id)).size;
-  const latestWinnerGames=new Set((overlay?.winner_rows||[]).filter(r=>currentIds.has(r.game_id)).map(r=>r.game_id)).size;
-  $("frozen-summary").textContent=`${pointGames.length} of ${week.length} week games have selected winner, margin and total values. Source inputs ${clock(b.source_as_of_at_utc)}; saved projection ${clock(b.projected_at_utc)}. Each game preserves its original issue or replay qualification.`+(overlay?` Later Kalshi capture ${clock(overlay.captured_at_utc)} covers ${latestSpreadGames}/${week.length} spread and total games, and ${latestWinnerGames}/${week.length} winner games. It uses the unchanged saved probabilities.`:"");
+  const latestSpreadGames=lastObserved?lastObserved.week_spread_total_games_observed:new Set((overlay?.spread_total_rows||[]).filter(r=>currentIds.has(r.game_id)).map(r=>r.game_id)).size;
+  const latestWinnerGames=lastObserved?lastObserved.week_winner_games_observed:new Set((overlay?.winner_rows||[]).filter(r=>currentIds.has(r.game_id)).map(r=>r.game_id)).size;
+  $("frozen-summary").textContent=`${pointGames.length} of ${week.length} week games have selected winner, margin and total values. Source inputs ${clock(b.source_as_of_at_utc)}; saved projection ${clock(b.projected_at_utc)}. Each game preserves its original issue or replay qualification.`+(overlay?` Later Kalshi capture ${clock(lastObserved?.captured_at_utc||overlay.captured_at_utc)} covers ${latestSpreadGames}/${week.length} spread and total games, and ${latestWinnerGames}/${week.length} winner games. It uses the unchanged saved probabilities.`:"");
   $("frozen-source-gaps").textContent=calendar?`Later official NBA date observations ${clock(calendar.observed_at_utc)} matched ${calendar.rows.length} game identities. The bound original census plus ${calendar.newly_observed_finals.length} additional final gives ${knownCompleted} known completed games. Other dates retain their original status cutoff; this is not a new full-season calendar refresh. Player-availability completeness and new near-tip forecast input application remain unestablished by source-only captures.`:(overlay?.schedule_observation?.diagnostics?.source_current_season_object_missing?`Latest schedule lookup ${clock(overlay.schedule_observation.observed_at_utc)} returned no bound 2026–27 season object. Game statuses and the ${b.completed_games}-completed census retain their original model-input cutoff. Availability completeness and new near-tip forecast input application are not established by this source-only market capture.`:"");
+  if(lastObserved?.schedule_observation?.diagnostics?.source_current_season_object_missing){
+    $("frozen-source-gaps").textContent+=` The official schedule check at ${clock(lastObserved.schedule_observation.observed_at_utc)} returned no bound 2026–27 season object; it does not replace the retained census or the earlier verified game statuses.`;
+  }
   $("frozen-date").innerHTML=`<option value="">All dates</option>`+[...new Set(week.map(g=>g.pacific_date))].sort().map(d=>`<option value="${d}">${d}</option>`).join("");
   $("frozen-horizon").innerHTML=`<option value="primary">Primary T−60; T−120 fallback</option>`+b.horizons_minutes.map(h=>`<option value="${h}">Nominal T−${h} minutes</option>`).join("");
   ["frozen-window","frozen-horizon","frozen-date"].forEach(id=>$(id).addEventListener("change",render));$("frozen-search").addEventListener("input",render);
@@ -107,10 +120,16 @@
   if(run){const c=run.fit_counts,t=run.current_application_tasks;$("current-run-summary").innerHTML=`<strong>${e(run.release)} · verified partial, resumable.</strong> ${c.new_estimator_fits} new estimators, ${c.new_calibration_fits} calibrations and ${c.new_residual_distribution_fits} residual fits; ${c.reused_estimator_fits}/${c.reused_calibration_fits}/${c.reused_residual_distribution_fits} reused, respectively. ${t.completed}/${t.planned} current application tasks durably completed; ${run.failure_count} recorded failures across the campaign. Return verified ${e(clock(run.return_verified_at_utc))}.`;
     $("release-badge").textContent=`${run.release} · Verified partial`;document.querySelector(".notice > .wrap").textContent=run.summary||`${run.release} preserved new work and a verified resumable return. Research remains incomplete.`;
   }
+  const recovery=BOARD.latest_execution_observation;
+  if(recovery){
+    $("current-run-summary").innerHTML+=`<p><strong>${e(recovery.latest_execution_release)} · ${e(recovery.latest_execution_status.replaceAll("_"," ").toLowerCase())}.</strong> ${e(recovery.summary)} Latest observation ${e(clock(recovery.observed_at_utc))}. R8 remains the verified return behind these saved forecasts.</p>`;
+    $("release-badge").textContent=`${recovery.latest_execution_release} interrupted · R11 preparation`;
+    document.querySelector(".notice > .wrap").textContent=recovery.summary;
+  }
   $("source-clock").textContent=`Current model inputs ${clock(b.source_as_of_at_utc)}`;
   $("calendar-clock").textContent=calendar?`${knownCompleted} known finals · official date check ${clock(calendar.observed_at_utc)} · original cutoff ${b.completed_games}`:`${b.completed_games} completed / ${b.declared_games} season games at the model-input cutoff`;
   const quoteClocks=b.games.flatMap(g=>Object.values(g.horizons).flatMap(r=>(r.contracts||[]).map(c=>c.observed_at_utc))).filter(Boolean).sort();
-  $("market-clock").textContent=overlay?`Later Kalshi capture ${clock(overlay.captured_at_utc)} · ${latestSpreadGames}/${week.length} spread + total games`:(quoteClocks.length?`Latest retained Kalshi observation ${clock(quoteClocks.at(-1))}`:"Kalshi observation unavailable");
+  $("market-clock").textContent=overlay?`Later Kalshi capture ${clock(lastObserved?.captured_at_utc||overlay.captured_at_utc)} · ${latestSpreadGames}/${week.length} spread + total games`:(quoteClocks.length?`Latest retained Kalshi observation ${clock(quoteClocks.at(-1))}`:"Kalshi observation unavailable");
   $("publication-state").textContent=`Saved projection ${clock(b.projected_at_utc)}. Website publication makes no model fit or new forecast issue.`;
   $("live-board-status").textContent=window.location.hostname === "sports-edge-lab-nba.alv-mendizabal.chatgpt.site"?`Live public board · ${run?.release||"saved NBA projection"}. Source and forecast times above are separate from deployment.`:`Public board preview · ${run?.release||"saved NBA projection"}. Hosting publication is recorded separately.`;
   const weekDate=value=>new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",month:"long",day:"numeric"}).format(new Date(value+"T12:00:00Z"));

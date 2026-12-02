@@ -1,3 +1,27 @@
+# NBA Spread & Totals — December 1 recovery and last observed market
+
+**R10 was interrupted; the board retains the verified R8 forecasts and now pairs them with separately dated pregame market observations.** The latest owner process ended with signal 9 / exit 137 at **December 1, 2:57 PM Pacific** during compact reporting. The supervisor observed one new out-of-memory kill in the shared memory group. That shared counter does not identify the killed PID. The newest durable checkpoint remains the resume authority; R11 memory and progress fixes are in native qualification. No main owner execution was launched by this publication.
+
+## Latest observed Kalshi layer
+
+The bounded source capture finished at **December 1, 3:54:07 PM Pacific** (**23:54:07 UTC**). It made **10 public-source requests**, left all seven owner controls unchanged, and captured **620 spread/total contracts and 74 winner propositions**. All three series metadata responses and their actual contract-term PDFs passed byte-count and SHA-256 verification.
+
+All **620 spread/total contracts** match their exact previously evaluated saved contract probabilities. Reusing T−60 and T−120 model families produces **1,240 contract/model-horizon records**. This is neither 1,240 games nor new inference. The new observation covers **10 of the 40 week games for spread/totals**, and **33 of 40 for winners**. Eight winner propositions for four December 7 games remain in the unavailable identity ledger; those game identities did not join the retained manifest. No contract, strike, probability or fixture was invented.
+
+The new `last_observed_pregame_market` group preserves the model-input cutoff, original forecast issue, model identities and nominal model family horizon. Each contract has **no asserted nominal quote horizon** and records its actual observed minutes before tip. The first game's quotes were observed about six minutes before the scheduled start and are therefore displayed as **last observed pregame quotes paired with a saved outlook**. They are not retrospective T−60 observations or a fresh near-tip model forecast. The earlier fixed-horizon source layer remains retained separately.
+
+Each eligible contract selects **YES or NO** using the most probable side. Strict versus inclusive thresholds retain their exact meaning; integer equality is never a push or half credit. The existing preregistered canonical-median rule selects an actually offered primary strike before looking at model probabilities, and all alternatives remain inspectable. Dated prices are observations; a best-return-after-fees choice remains unavailable without exact execution and fee qualification.
+
+The latest official schedule HTTP response contained **no bound 2026–27 season object**. It did not overwrite the retained **1,226-game manifest**, **40-game week**, or **303 known completed games** from the earlier verified date supplement. Winner replay performance remains **198/303 (65.3%)**, with a **60.1%–71.1%** 95% slate-cluster interval. As-issued-only coverage remains 0/303. Historical Kalshi spread/total accuracy remains unavailable without qualified normal settlements; new pending market observations do not supply those labels.
+
+[Open all 40 refreshed phone cards](graphics/frozen_2026-11-30_47d15d05e87b/index.html) · [Download the complete 40-card archive](graphics/frozen_2026-11-30_47d15d05e87b/nba_40_game_cards.zip). Cards keep original forecast and model-input clocks, each observed quote clock, model identity, winner probability, expected margin and total, and exact YES/NO positions where available. Old card sets remain retained.
+
+`latest_execution_observation` records the R10 interruption and R11 preparation separately from the R8 `current_owner_execution` verified-return evidence. The frozen forecast board is unchanged byte-for-byte under canonical JSON hashing. GitHub source publication and live Site deployment are separate steps and do not establish new model work.
+
+---
+
+## Retained R8 return and earlier publication evidence
+
 # NBA Spread & Totals — R8 forecasts restored for November 30–December 6
 
 **The user-launched B120 R8 run completed new fits and all 1,200 current application tasks. Its verified physical return is partial and resumable.** It records **2 new estimators, 2 calibrators and 2 residual-distribution fits**, with **320 estimators, 320 calibrations and 208 residual fits reused**. Three campaign failures and unresolved acceptance gates prevent a full V13 completion claim. Publication starts no research execution.

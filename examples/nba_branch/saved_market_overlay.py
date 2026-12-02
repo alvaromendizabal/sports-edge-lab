@@ -6,7 +6,7 @@ import math
 from .frozen_forecast_board import finite, moment, validate_frozen_forecast_board
 
 
-def overlay_row(data, game, horizon):
+def overlay_row(data, game, horizon, *, include_last=True):
     """Display later observed terms; never reissue or alter point forecasts."""
     original=game["horizons"].get(str(horizon))
     if original is None:
@@ -30,6 +30,9 @@ def overlay_row(data, game, horizon):
     winner=next((r for r in overlay.get("winner_rows", [])
                  if r["game_id"]==game["game_id"] and r["horizon_minutes"]==int(horizon)), None)
     row["winner_contracts"]=winner["contracts"] if winner else []
+    if include_last:
+        from .last_observed_market import last_observed_row
+        row = last_observed_row(data, game, horizon, row)
     return row
 
 
@@ -75,7 +78,7 @@ def validate_market_overlay(data):
     # market rows only. It does not grade, select, refit or infer any forecast.
     selected=[]
     for gid in sorted(selected_games):
-        game=dict(games[gid]);game["horizons"]={h:overlay_row(data,game,h) for h in game["horizons"]};selected.append(game)
+        game=dict(games[gid]);game["horizons"]={h:overlay_row(data,game,h,include_last=False) for h in game["horizons"]};selected.append(game)
     check=dict(base)
     check.update(games=selected,declared_games=len(selected),completed_games=sum(g["completed"] for g in selected),
         current_week_games=sum(g["in_current_week"] for g in selected),performance=[],
