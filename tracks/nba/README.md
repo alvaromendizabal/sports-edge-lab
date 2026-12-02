@@ -1,11 +1,13 @@
 # Sports Edge Lab · NBA
 
 <!-- NBA DECEMBER 2 R12 STATUS BEGIN -->
-## December 2: R11 progress-monitor stop; R12 local repair checked
+## December 2: recovered R11 forecasts and three-target coverage
 
-[Current status and three-target accuracy](current/README.md) · [Saved Spread & Totals board](../../docs/nba/spread-totals/index.html) · [All 40 phone cards](current/graphics/frozen_2026-11-30_47d15d05e87b/index.html).
+[Current evidence and exact clocks](current/README.md) · [Spread & Totals board](../../docs/nba/spread-totals/index.html) · [All 40 regenerated phone cards](current/graphics/frozen_2026-11-30_06e1a0be1113/index.html).
 
-The latest inspected R11 run stopped with exit 2 after its progress monitor missed completed work; its stop evidence shows no new OOM event. R12 passed 156 combined local engineering checks, including 85 runtime checks, with native qualification in progress and no main run launched by this publication. The saved winner replay is **198/303 (65.35%)**; exact Kalshi spread and total accuracies remain unavailable with **zero verified settlements**. The board retains **1,226 observed games, 303 known finals and 40 weekly forecasts**, with original model/quote clocks and incomplete current-census qualification. All prior dated research below remains retained.
+The recovered R11 checkpoint covers **311 completed games: winner 202/311 (64.95%)**, spread **3/7 (42.86%; 304/311 ungraded)**, and totals **0/311 settled, accuracy unavailable**. These are saved retrospective results; no as-issued record or pristine test claim is created. The full manifest has **1,226 observed games**; this week's **40 forecasts include 15 completed and 25 future games**. Winner quotes cover **25/40** week games; dated spread/total terms cover **13/40**, with none qualified for December 2. The source cutoff is **December 2, 10:59:42 AM Pacific**, and original application/quote clocks remain distinct.
+
+R11 stopped after its progress monitor missed completed work; the inspected stop records show no new OOM event. R12 passed 156 local engineering checks, including 85 runtime checks, with native qualification in progress. The recovered application reused frozen models; its 18,390 prediction values are not new fits or unique games. R8 physical-return accounting stays separate. All prior dated research and card sets below remain retained.
 <!-- NBA DECEMBER 2 R12 STATUS END -->
 
 

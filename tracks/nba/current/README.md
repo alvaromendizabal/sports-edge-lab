@@ -1,22 +1,32 @@
-# NBA Spread & Totals — R11 stop diagnosed; R12 native qualification in progress
+# NBA Spread & Totals — recovered R11 forecasts through 311 completed games
 
-**Latest inspected execution: R11 stopped with exit 2 after its progress monitor missed completed component work during slow input preparation.** The inspected stop records show no new out-of-memory event. Ten final-stage component tasks completed with 50.911 CPU seconds; those task records are not a new-fit count. Earlier durable work remains available for resume. R12 passed 156 combined local engineering checks, including 85 runtime regression checks, with native qualification in progress. This public update launches no research run and issues no new forecast.
+**The exact R11 durable checkpoint now supplies all 311 completed-game winner forecasts and all 40 weekly game cards.** Its model inputs were refreshed on **December 2 at 10:59:42 AM Pacific**; the saved application completed at **11:18:26 AM Pacific**. This publication recovers saved values and preserves the frozen pretest selection. It does not train, infer, select, collect sources or launch the owner run.
 
 ## Winner, spread and total evidence
 
-| Target | Saved evidence | Coverage and qualification |
+| Target | Saved evidence | Full completed-game coverage and qualification |
 |---|---|---|
-| Winner, nominal T−60 | **198/303 correct — 65.35%**; 95% slate interval **60.06%–71.12%** | Dated retrospective replay; as-issued-only settled coverage **0/303** |
-| Spread, exact Kalshi side | **Accuracy unavailable; 0 verified settlements** | **330 distinct pending contracts** in the last observed quote layer |
-| Total, exact Kalshi side | **Accuracy unavailable; 0 verified settlements** | **290 distinct pending contracts** in the last observed quote layer |
+| Winner, nominal T−60 | **202/311 correct — 64.95%**; 95% slate interval **59.93%–70.65%** | **311/311 replay scores**; as-issued-only settled coverage **0/311** |
+| Spread, exact Kalshi side | **3/7 correct — 42.86%** | **7/311 graded**; 295 lack a qualified primary and 9 remain pending. Three date clusters give a **0%–100%** report-only interval; this tiny subset does not establish all-game accuracy. |
+| Total, exact Kalshi side | **Accuracy unavailable; 0 settlements** | **0/311 graded**; 295 lack a qualified primary and 16 remain pending. |
 
-The board retains **1,226 observed manifest games**, **303 known finals**, and **40 saved forecasts / phone cards for November 30–December 6**. Winner results were observed on **December 1 at 11:40 AM Pacific**. The other 923 manifest rows retain dated statuses; current full-schedule and completed-game completeness remain unverified. The last observed Kalshi layer, **December 1 at 3:54 PM Pacific**, covers **33/40 winner games** and **10/40 spread/total games**. It does not establish historical near-tip coverage or current executable prices.
+Spread and total headlines use **one preregistered T−60 primary per completed game**, preserving all **2,356 contract/horizon alternatives** below. Normal selections are **YES or NO**. Actual strict or inclusive operators assign integer equality; there are no pushes or half-credit Kalshi wins. Point errors remain separate: winner Brier **0.2294**, log loss **0.6510**, margin MAE **11.59**, total MAE **15.50**. Previously inspected test outcomes remain exposed; no result is presented as pristine validation. The **70%** research target remains unmet.
 
-Saved R8 model inputs retain their **November 30, 10:40 PM Pacific** cutoff. All forecast values, issue clocks, quote records and phone-card bytes are unchanged. Point MAE is separate from side accuracy. Kalshi normal selections are **YES or NO**, with equality assigned under the actual contract operator and no push or half credit. The 70% research target is not an achieved result.
+## Games and observed market coverage
 
-[Current NBA board](../../../docs/nba/spread-totals/index.html) · [Complete public JSON](board.json.gz) · [All 40 phone cards](graphics/frozen_2026-11-30_47d15d05e87b/index.html)
+The bound completed-game census is **311 finals within 1,226 observed manifest games**, at the input cutoff above. The other **915** rows retain their statuses; full future and postseason schedule completeness is not proved. **November 30–December 6 has 40 saved forecasts: 15 completed games and 25 future games.** Every game remains visible with its winner, signed away-minus-home margin, named favorite and expected combined total.
 
-`latest_execution_observation` carries the latest R11 failure and pending R12 qualification; `public_evidence_status` summarizes the three targets and dated coverage. The R10 memory incident and its R11 preparation observation remain in `earlier_execution_observations`. GitHub source publication, Site deployment, source refresh and scientific execution remain separate.
+Authenticated Kalshi winner quotes observed **December 2 at 10:50:10 AM Pacific** cover **25/40 weekly games**, including **11/11 games scheduled December 2**. These quotes precede the later saved model application; both clocks remain explicit, with no invented nominal quote horizon or executable-price claim. Spread/total observations dated **November 30 at 10:51:12 PM Pacific** cover **13/40 weekly games**, all in the completed part of this week; **0/11 December 2 games** have qualified spread/total contracts in this recovered snapshot. Historical last-pregame market and player-availability completeness remain gaps.
+
+[Current NBA board](../../../docs/nba/spread-totals/index.html) · [Complete public JSON](board.json.gz) · [All 40 regenerated phone cards](graphics/frozen_2026-11-30_06e1a0be1113/index.html) · [Download 40 PNGs](graphics/frozen_2026-11-30_06e1a0be1113/nba_40_game_cards.zip) · [Earlier R8/303 public forecast layers](earlier_R8_public_forecast_layers.json.gz)
+
+## Execution and continuity
+
+R11 stopped with **exit 2** after the progress monitor missed completed component tasks during slow input preparation. The inspected stop records show **no new out-of-memory event**. Ten final-stage component tasks recorded 50.911 CPU seconds; these are not proof of new optimizer fits. The recovered current application records **18,390 model-recipe prediction values across 1,226 games, four new feature banks and zero new estimator, calibration or residual-distribution fits**. Full R11 campaign fit accounting is incomplete.
+
+The active forecast identity is **R11**, recovered from an exact pinned checkpoint. **R8 remains the last verified reconstructable physical return**, with its earlier fit counts kept separately. R12 passed **156 combined local engineering checks, including 85 runtime checks**; native qualification is in progress. The main research run remains user-launched. GitHub source, Site deployment, source refresh and scientific execution have separate status records.
+
+All 40 phone cards were redrawn from this recovered R11 generation. Original issue/application clocks, source clocks, quote timestamps and model identities remain on the board and cards. Older forecasts, overlays, results and card sets remain available as dated history.
 
 ---
 

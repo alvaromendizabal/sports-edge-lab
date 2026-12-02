@@ -2,6 +2,7 @@ import copy
 import json
 from pathlib import Path
 import unittest
+from .saved_public_fixtures import public_board
 from unittest.mock import patch
 
 from .latest_calendar_overlay import latest_performance, validate_latest_calendar, performance_matches_saved
@@ -10,7 +11,7 @@ from .latest_calendar_overlay import latest_performance, validate_latest_calenda
 class LatestCalendarTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data=json.loads((Path(__file__).resolve().parents[2]/"tracks/nba/current/board.json").read_text())
+        cls.data=public_board(earlier=True)
 
     def fixture(self):
         data=dict(self.data);data["latest_calendar_observation"]=copy.deepcopy(self.data["latest_calendar_observation"]);return data

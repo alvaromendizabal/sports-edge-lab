@@ -173,6 +173,9 @@ def validate_public_evidence_status(data):
     summary = data.get("public_evidence_status")
     if summary is None:
         return
+    if summary.get("schema") == "public.nba.evidence_status.v2":
+        from .recovered_checkpoint_evidence import validate_recovered_evidence
+        return validate_recovered_evidence(data)
     if (summary.get("schema") != "public.nba.evidence_status.v1"
             or summary.get("owner") != "NBA" or summary.get("product") != "Spread & Totals"):
         raise ValueError("public evidence status requires NBA Spread & Totals identity")
