@@ -5,6 +5,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || 'playwright');
 const root = __dirname;
+const {validateArchive,verifyArchiveBrowser}=require('./research/n222r3/verify_archive.cjs');
+validateArchive();
 const load = p => JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const data = load('week-12-field-notes/n211/week-12-picks.json');
 const previous = load('week-12-field-notes/n210/week-12-picks.json');
@@ -162,6 +164,7 @@ const server=http.createServer((req,res)=>{
       assert.match(await page.locator('main').innerText(),/No current winner, spread, total, or Kalshi position is issued/);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
       await page.screenshot({path:path.join(output,`n222r3-review-${origin.label}-${width}.png`),fullPage:true});
+      if(origin.label==='local')await verifyArchiveBrowser(page,origin.url,{output});
       await page.close();
     }
     assert.deepEqual(errors,[]);
@@ -169,6 +172,7 @@ const server=http.createServer((req,res)=>{
     console.log('PASS N211 data invariants, original preservation, options filters, pagination and desktop/mobile browser checks');
   }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);server.close();process.exitCode=1;});
+
 
 
 

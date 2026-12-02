@@ -1,8 +1,8 @@
 # NFL current research status — December 1, 2026
 
-The [N222R3 status report](research/n222r3/index.html) now makes **full-game binary 2026 evaluation pending** the primary result. The frozen manifest contains 179 games; no legacy decisive-rate denominator or inferred binary result is presented as current performance. Recovered sportsbook records remain in collapsed legacy audit panels. Current-week selected forecasts remain incomplete: 28 missing spread/total rows across 14 games, zero qualified current Kalshi contracts, and clinical availability for 0/28 team games. Retained forecast identities conflict with the current manifest. No new current-week picks are published.
+The [N222R3 status report](research/n222r3/index.html) now makes **full-game binary 2026 evaluation pending** the primary result. The frozen manifest contains 179 games; no legacy decisive-rate denominator or inferred binary result is presented as current performance. Recovered sportsbook records remain in collapsed legacy audit panels. The [dated Week 13 research cards](research/n222r3/week13.html) now preserve all 14 saved games (28 margin/total rows), issued December 1 at 3:35 a.m. Pacific. The earlier 14-game missing-row statement was incorrect: the saved missing rows belong to Weeks 14–18. There are still **zero currently qualified forecasts** and zero qualified current Kalshi contracts. The legacy raw selected heads and separate point-display models are identified separately and are not recertified; no new picks or prices are issued.
 
-[Open the shareable N222R3 review](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r3/). The binary-primary status correction was published December 1, 2026 at19:56:59 UTC as version94, site source commit `94d57137a49ed3bcad0393611849fb0c2d16b9ea`. Publication does not refresh data or fit models. The historical dashboard below remains a dated Week 12 record.
+[Open the shareable N222R3 review](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r3/). The previous binary-primary status correction was published December 1, 2026 at 19:56:59 UTC as version 94. The Week 13 archive correction is a source update; its hosted deployment remains blocked. Publication does not refresh data or fit models. The historical dashboard below remains a dated Week 12 record.
 
 ---
 
@@ -393,6 +393,7 @@ python3 tracks/nfl/current/validate_snapshot.py
 The snapshot validator checks unique game identities, finite nullable values, probability bounds, cover/push conservation, half-point push rules, expected-point arithmetic, issue-before-kickoff ordering, linked local assets, document controls and private-path exclusions. `--allow-empty` is available only while preparing a placeholder; a populated publication uses the normal command.
 
 Browser checks on the live Site are separate from this structural/data validation. Source publication, deployment and research refresh are different events.
+
 
 
 

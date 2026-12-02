@@ -1,0 +1,16 @@
+{
+  "schema": "nfl.public.source-only-correction.v1",
+  "status": "SOURCE_UPDATE_HOSTED_DEPLOYMENT_BLOCKED",
+  "owner": "NFL",
+  "scope": "Fourteen saved Week 13 games; zero currently qualified forecasts",
+  "deployed_site_version": 94,
+  "deployed_publication_receipt": "publication-n222r3-v94.json",
+  "preserved_deployed_github_commit": "3d9a09a2dcd54ed4fd6a47854859931458c2a183",
+  "preserved_deployed_paths": [
+    "index.html",
+    "research/n222r3/evidence.json",
+    "research/n222r3/index.html"
+  ],
+  "new_source_entry": "research/n222r3/week13.html",
+  "meaning": "The source correction is tested locally; anonymous hosted bytes must still match the unchanged version-94 publication receipt. Fetch the exact prior committed public source for these three changed paths while the version-94 receipt remains current. A changed receipt must fail clearly until this dated mapping is deliberately reconciled. Never update a deployed hash merely because source changed."
+}
