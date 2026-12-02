@@ -5,7 +5,7 @@ from pathlib import Path
 import unittest
 
 from .saved_market_overlay import overlay_row, validate_market_overlay
-from .last_observed_market import validate_public_evidence_status
+from .last_observed_market import validate_public_evidence_status, validate_latest_execution_observation
 from .frozen_forecast_board import validate_frozen_forecast_board
 
 
@@ -96,6 +96,41 @@ class SavedMarketOverlayTest(unittest.TestCase):
         data["current_forecast_checkpoint"]["cumulative_run_fit_counts_complete"]=True
         with self.assertRaisesRegex(ValueError,"complete new-fit return"):
             validate_public_evidence_status(data)
+
+
+class VerifiedPreparedReleaseTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data=json.loads((Path(__file__).resolve().parents[2]/"tracks/nba/current/board.json").read_text())
+
+    def changed(self):
+        return {**self.data,"latest_execution_observation":copy.deepcopy(self.data["latest_execution_observation"])}
+
+    def test_ready_preparation_retains_r11_forecasts_and_r8_return(self):
+        validate_latest_execution_observation(self.data)
+        o=self.data["latest_execution_observation"]
+        self.assertEqual(o["next_release_status"],"PREPARED_AND_VERIFIED_USER_LAUNCH_READY")
+        self.assertEqual(o["next_release_verification"]["native_engineering_tests_passed"],804)
+        self.assertEqual(self.data["current_forecast_checkpoint"]["release"],"B120 R11")
+        self.assertEqual(self.data["current_owner_execution"]["release"],"B120 R8")
+
+    def test_ready_release_requires_preparation_package_and_control_proof(self):
+        for key in ("native_delivery_verified","reconstructable_preparation_package_verified",
+                    "prepared_pointer_readback_verified","scientific_controls_unchanged"):
+            data=self.changed();data["latest_execution_observation"]["next_release_verification"][key]=False
+            with self.subTest(key=key),self.assertRaisesRegex(ValueError,"every delivery verification gate"):
+                validate_latest_execution_observation(data)
+
+    def test_incomplete_native_phase_cannot_claim_ready(self):
+        data=self.changed();data["latest_execution_observation"]["next_release_verification"]["preparation_phases_passed"]=10
+        with self.assertRaisesRegex(ValueError,"complete native phases"):
+            validate_latest_execution_observation(data)
+
+    def test_preparation_cannot_claim_owner_launch_checkpoint_resolution_or_occupancy(self):
+        for key in ("newest_durable_checkpoint_resolution_performed_by_preparer","native_cpu_occupancy_acceptance_claimed"):
+            data=self.changed();data["latest_execution_observation"]["next_release_verification"][key]=True
+            with self.subTest(key=key),self.assertRaisesRegex(ValueError,"owner launch or occupancy"):
+                validate_latest_execution_observation(data)
 
 
 if __name__=="__main__":

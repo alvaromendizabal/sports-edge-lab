@@ -125,6 +125,10 @@ class CurrentProgressRecoveryStatusTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = json.loads((Path(__file__).resolve().parents[2] / "tracks/nba/current/board.json").read_text())
+        # Preserve the authentic earlier pending observation and its strict negative gates.
+        cls.data["latest_execution_observation"] = next(row for row in cls.data["earlier_execution_observations"]
+            if row.get("latest_execution_release") == "B120 R11" and row.get("next_release") == "B120 R12"
+            and row.get("next_release_status") == "LOCAL_ENGINEERING_PASSED_NATIVE_QUALIFICATION_IN_PROGRESS")
 
     def changed(self, key):
         return {**self.data, key: copy.deepcopy(self.data[key])}

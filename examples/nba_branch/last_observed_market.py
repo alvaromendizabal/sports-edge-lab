@@ -134,8 +134,10 @@ def validate_latest_execution_observation(data):
         delivery = observation.get("next_release_verification") or {}
         if delivery.get("release") != observation.get("next_release") or delivery.get("status") != "VERIFIED_NATIVE_DELIVERY_AND_PREPARED_RELEASE":
             raise ValueError("ready release requires its verified native delivery")
+        preparation_only = delivery.get("schema") == "public.nba.prepared_release_delivery.v2"
+        reconstruction_key = "reconstructable_preparation_package_verified" if preparation_only else "reconstructable_return_verified"
         if any(delivery.get(key) is not True for key in ("native_delivery_verified",
-                "reconstructable_return_verified", "prepared_pointer_readback_verified",
+                reconstruction_key, "prepared_pointer_readback_verified",
                 "scientific_controls_unchanged")):
             raise ValueError("ready release requires every delivery verification gate")
         if any(delivery.get(key) != 0 for key in ("main_owner_runs_by_preparer",
@@ -145,6 +147,21 @@ def validate_latest_execution_observation(data):
             raise ValueError("prepared delivery is not a research result or forecast issue")
         if moment(delivery["verified_at_utc"]) > observed_at:
             raise ValueError("ready observation cannot precede verified delivery")
+        if preparation_only:
+            if (delivery.get("native_qualification_status") != "PASS"
+                    or type(delivery.get("native_engineering_tests_passed")) is not int
+                    or delivery["native_engineering_tests_passed"] <= 0
+                    or delivery.get("native_engineering_tests_failed") != 0
+                    or type(delivery.get("preparation_phases_total")) is not int
+                    or delivery["preparation_phases_total"] <= 0
+                    or delivery.get("preparation_phases_passed") != delivery["preparation_phases_total"]):
+                raise ValueError("ready preparation requires complete native phases and passed engineering checks")
+            if (delivery.get("reconstruction_scope") != "PREPARATION_PACKAGE_ONLY_NOT_NEW_SCIENTIFIC_RETURN"
+                    or delivery.get("main_launch_reserved_for_owner") is not True
+                    or delivery.get("newest_durable_checkpoint_resolved_at_owner_launch") is not True
+                    or delivery.get("newest_durable_checkpoint_resolution_performed_by_preparer") is not False
+                    or delivery.get("native_cpu_occupancy_acceptance_claimed") is not False):
+                raise ValueError("prepared package cannot become a research return, owner launch or occupancy claim")
     if observation.get("next_release_status") in {"LOCAL_ENGINEERING_PASSED_NATIVE_QUALIFICATION_PENDING_CONNECTION", "LOCAL_ENGINEERING_PASSED_NATIVE_QUALIFICATION_IN_PROGRESS"}:
         delivery = observation.get("next_release_verification") or {}
         if (observation.get("schema") != "public.nba.execution_recovery_observation.v2"
