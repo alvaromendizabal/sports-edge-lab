@@ -12,6 +12,7 @@ from zoneinfo import ZoneInfo
 
 from .frozen_forecast_board import primary_forecast, contract_for, validate_frozen_forecast_board
 from .saved_market_overlay import overlay_row, winner_contract, validate_market_overlay
+from .last_observed_market import validate_last_observed_market
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "tracks/nba/current/board.json"
@@ -89,13 +90,15 @@ def contract_block(draw, row, target, y):
         y = paragraph(draw, 76, y, contract["proposition"], 920, 27, INK)
         ask = (contract.get("observed_prices") or {}).get(side.lower() + "_ask")
         y += 9
-        price = f"Observed {side} ask: {ask * 100:.0f}¢" if isinstance(ask, (int, float)) else "Executable side price unavailable"
+        issues = (contract.get("observed_prices") or {}).get("quote_issues") or contract.get("quote_issues")
+        price = "Invalid or crossed price withheld" if issues else f"Observed {side} ask: {ask * 100:.0f}¢" if isinstance(ask, (int, float)) else "Executable side price unavailable"
         y = paragraph(draw, 76, y, price + " · " + clock(contract.get("observed_at_utc")), 920, 23)
         y = paragraph(draw, 76, y, "Best return after fees: unavailable" if not contract.get("best_net_return_side") else "Best return side: " + str(contract["best_net_return_side"]), 920, 23)
     else:
         text(draw, 76, y, "Contract unavailable", 38, INK, True)
         y += 58
-        y = paragraph(draw, 76, y, "No eligible observed Kalshi proposition for this game and horizon. The model point forecast remains available.", 920, 27)
+        reason = "Observed strike needs its matching saved probability distribution." if (row or {}).get("last_observed_market_notes") else "No eligible observed Kalshi proposition for this game."
+        y = paragraph(draw, 76, y, reason + " The model point forecast remains available.", 920, 27)
     y = max(y + 20, start + 220)
     draw.line((70, y, 1010, y), fill=LINE, width=2)
     return y + 22
@@ -110,7 +113,7 @@ def winner_block(draw, row, y):
     text(draw,76,y,f"KALSHI WINNER · {side} {contract['chosen_side_probability']*100:.1f}%",26,TEAL,True)
     y=paragraph(draw,76,y+40,contract["proposition"],920,22,INK)
     ask=contract.get(side.lower()+"_ask")
-    price=f"Observed {side} ask: {ask*100:.0f}¢" if isinstance(ask,(int,float)) else "Executable side price unavailable"
+    price="Invalid or crossed price withheld" if contract.get("quote_issues") else f"Observed {side} ask: {ask*100:.0f}¢" if isinstance(ask,(int,float)) else "Executable side price unavailable"
     y=paragraph(draw,76,y+5,price+" · "+clock(contract["observed_at_utc"]),920,21)
     draw.line((70,y+14,1010,y+14),fill=LINE,width=2)
     return y+32
@@ -127,7 +130,8 @@ def draw_card(game, data):
     text(draw, 62, 91, "Spread & Totals", 65, "#ffffff", True)
     text(draw, 62, 216, clock(game["tip_at_utc"]), 29, MUTED)
     y = paragraph(draw, 62, 263, game["away"] + " at " + game["home"], 956, 49, INK, True, 61)
-    y = paragraph(draw, 62, y + 14, LANES.get(row.get("evidence_lane"), "Forecast unavailable") + " · " + ("Primary T−60" if horizon == "60" else "T−120 fallback" if horizon else "No complete primary"), 956, 26, TEAL)
+    outlook = "Saved outlook + last observed pregame quotes" if row.get("last_observed_market_lane") else LANES.get(row.get("evidence_lane"), "Forecast unavailable")
+    y = paragraph(draw, 62, y + 14, outlook + " · " + ("T−60 model" if horizon == "60" else "T−120 fallback model" if horizon else "No complete primary"), 956, 26, TEAL)
     y += 25
     draw.rounded_rectangle((50, y, 1030, y + 250), radius=16, fill="white", outline=LINE, width=2)
     text(draw, 76, y + 18, "PREDICTED WINNER", 24, MUTED, True)
@@ -163,16 +167,18 @@ def draw_card(game, data):
     for role,label in (("winner","Winner"),("spread_probability","Spread"),("total_probability","Total")):
         model=models.get(role) or {}
         y = paragraph(draw, 62, y + 5, label + ": " + str(model.get("family", "unavailable")) + " · " + str(model.get("model_identity", "unavailable")), 956, 22)
-    y = paragraph(draw, 62, y + 8, "Sources: NBA official schedule; observed Kalshi terms. Dated forecasts and prices; current execution and fees unverified. YES/NO only, with equality graded under the exact terms. Full point-role identities on the board.", 956, 21)
+    y = paragraph(draw, 62, y + 8, "NBA schedule; actual Kalshi terms. Forecast and quote clocks are separate. The model horizon is not a fresh issue claim. Current execution and fees unverified. YES/NO only; equality follows the exact terms. Full identities on the board.", 956, 21)
     return image
 
 
 def build(data, output_root=OUT, check=False):
     validate_frozen_forecast_board(data)
     validate_market_overlay(data)
+    validate_last_observed_market(data)
     board = data["frozen_forecast_board"]
     week = sorted((g for g in board["games"] if g["in_current_week"]), key=lambda g:(g["tip_at_utc"],g["game_id"]))
     source_digest = digest(encoded({"board": board,"market_overlay":data.get("current_market_overlay"),
+        "last_observed_pregame_market": data.get("last_observed_pregame_market"),
         "phone_card_renderer":digest(Path(__file__).read_bytes()),
         "overlay_adapter":digest(Path(__file__).with_name("saved_market_overlay.py").read_bytes())}))
     directory = output_root / ("frozen_" + board["week_start_pacific"] + "_" + source_digest[:12])
@@ -203,6 +209,7 @@ def build(data, output_root=OUT, check=False):
         "source_bundle_sha256":source_digest, "source_as_of_at_utc":board["source_as_of_at_utc"],
         "forecast_projected_at_utc":board["projected_at_utc"], "new_fits":0,
         "later_market_capture_at_utc":data.get("current_market_overlay",{}).get("captured_at_utc"),
+        "last_observed_pregame_capture_at_utc":data.get("last_observed_pregame_market",{}).get("captured_at_utc"),
         "new_model_inference_calls":0, "new_provider_requests":0,
         "gallery_path":"graphics/" + directory.name + "/index.html"}
     manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")

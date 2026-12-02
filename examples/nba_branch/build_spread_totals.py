@@ -389,6 +389,7 @@ except ImportError:
 def validate(data):
     from .frozen_forecast_board import validate_frozen_forecast_board, validate_current_owner_execution
     from .saved_market_overlay import validate_market_overlay
+    from .last_observed_market import validate_last_observed_market, validate_latest_execution_observation
     from .latest_calendar_overlay import validate_latest_calendar, latest_performance, performance_matches_saved
     if data.get("schema") != "public.nba.spread_totals.v1":
         raise ValueError("sanitized NBA board schema required")
@@ -404,6 +405,8 @@ def validate(data):
     validate_latest_operational_update(data)
     validate_frozen_forecast_board(data)
     validate_market_overlay(data)
+    validate_last_observed_market(data)
+    validate_latest_execution_observation(data)
     validate_latest_calendar(data)
     if data.get("latest_calendar_observation") and not performance_matches_saved(data.get("latest_observed_performance"), latest_performance(data)):
         raise ValueError("later observed performance must score unchanged saved forecasts only")

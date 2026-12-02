@@ -50,6 +50,22 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
         assert.equal(await details.locator(".frozen-alternative").count(),currentQuote.contracts.length);
         checks.push("fresh_source_capture_preserves_frozen_points_exact_winner_position_and_calendar_gap");
       }
+      if(board.last_observed_pregame_market){
+        const fresh=board.last_observed_pregame_market;
+        const record=fresh.rows.find(r=>r.forecast_horizon_minutes===60&&r.contracts.length);
+        const card=page.locator(`[data-frozen-game-id="${record.game_id}"]`);
+        assert.match(await card.innerText(),/Last observed pregame market/);
+        assert.match(await card.innerText(),/no new near-tip forecast is claimed/);
+        const primary=record.contracts.find(c=>c.primary_strike&&c.variable!=="total");
+        assert.equal(primary.horizon_minutes,null);
+        assert.equal(primary.quote_nominal_horizon_minutes,null);
+        assert.ok(primary.actual_quote_minutes_to_tip>0);
+        assert.ok((await card.innerText()).includes(primary.proposition));
+        const quoteClock=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(primary.observed_at_utc));
+        assert.ok((await card.innerText()).includes(quoteClock));
+        assert.match(await page.locator("#current-run-summary").innerText(),/R10.*memory pressure/s);
+        checks.push("last_observed_quote_clock_is_distinct_from_frozen_forecast_horizon_and_recovery_status");
+      }
       for (const game of currentGames) {
         const row = ["60", "120"].map(h => game.horizons[h]).find(row => row && ["win_probability", "expected_away_minus_home_margin", "expected_total"].every(key => Number.isFinite(row[key])));
         if (!row) continue;
@@ -109,7 +125,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
     assert.match(await page.locator("#owner-observation").innerText(), /B120 R4, partial and resumable/);
     assert.match(await page.locator("#owner-run-clocks").innerText(), /Science finished.*Verified return published/);
     const replacement = board.latest_operational_update?.replacement || board.next_release_preparation;
-    assert.equal(await page.locator("#release-badge").innerText(), (board.current_owner_execution ? `${board.current_owner_execution.release} · Verified partial` : `${replacement.release_label} · ${replacement.status_label}`).toUpperCase());
+    assert.equal(await page.locator("#release-badge").innerText(), (board.latest_execution_observation ? `${board.latest_execution_observation.latest_execution_release} interrupted · R11 preparation` : board.current_owner_execution ? `${board.current_owner_execution.release} · Verified partial` : `${replacement.release_label} · ${replacement.status_label}`).toUpperCase());
     assert.match(await page.locator("#latest-incident-summary").innerText(), /signal 9.*exit 137/);
     assert.match(await page.locator("#latest-injury-current").innerText(), /202 \/ 4,904/);
     assert.match(await page.locator("#latest-injury-historical").innerText(), /312 \/ 15,556/);
