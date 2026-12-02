@@ -1,0 +1,23 @@
+{
+  "schema": "nfl.public.source-only-update/1",
+  "owner": "NFL",
+  "release": "N222R7",
+  "status": "PREPARED_SOURCE_NOT_DEPLOYED",
+  "scope": "14 saved games scheduled December 3\u20137, 2026; 19 selected native game\u2013target cases and 23 missing cases",
+  "deployed_site_version_last_observed": 94,
+  "prior_deployment_receipt": "publication-n222r3-v94.json",
+  "new_source_entry": "research/n222r7/index.html",
+  "current_prices_refreshed_by_publication": false,
+  "scientific_main_run_launched_by_publication": false,
+  "old_receipts_preserved": true,
+  "next_execution": {
+    "release": "N222R8",
+    "status": "PREPARED_QUALIFIED_NOT_LAUNCHED",
+    "native_qualification_status": "PASS",
+    "tests_passed": 1788,
+    "diagnostic_fit_units": 9,
+    "new_real_nfl_research_fits": 0,
+    "main_research_launched": false,
+    "forecast_evidence_remains": "N222R7_DATED_SNAPSHOT"
+  }
+}

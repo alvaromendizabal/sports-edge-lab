@@ -1,4 +1,18 @@
-# NFL saved clinical outlooks — December 2, 2026 evidence review
+# NFL December 2 R7 capture — December 3–7 slate
+
+**R8 prepared and qualified; main research not launched.** Native qualification passed 1,788 tests and nine diagnostic fit units, with zero new real NFL research fits. Current forecast evidence remains the dated R7 capture.
+
+The [R7 dated research board](research/n222r7/) retains all **14 games**, with validation-selected clinical forecasts separated from **19 qualified native game–target cases** from the explicit 2026-selected exploratory context policy. **23/42 native cases are missing.** Clinical forecasts remain unpriced because their issue was outside the final capture freshness gate. Their football and market-history clocks remain November 24, 6:35 p.m. Pacific.
+
+The real R7 invocation reached all stages without an exception: **4 new fitted units, 116 reused units, 64 optimizer calls and 193.87 optimizer CPU seconds**. It remains partial and resumable because current readiness is incomplete. The selected clinical winner replay is **118/179 = 65.9%**, retaining the tied game. There are **zero qualified historical contract–prediction pairs** and **537 retained catalog captures**; no spread/total accuracy headline is admitted. The 1,220 native model–contract evaluations represent **305 distinct observed contracts**.
+
+Seven [phone sheets](research/n222r7/#phone) preserve all games, actual kickoff times, source clocks and explicit branch roles. The board and its [selected output CSV](research/n222r7/selected-upcoming.csv) contain only public-safe rounded selected output. Team scores combine separate margin and total means. New issue times do not imply refresh of older history inputs.
+
+**Publication status:** prepared source, not a deployment receipt. The last observed live version is **94**. Preserve its verification receipt until a new native deployment and hosted-byte verification. The older R6/R3 sections below are dated archives.
+
+---
+
+## Earlier R6 clinical outlooks — December 2, 2026 evidence review
 
 The [N222R6 clinical research board](research/n222r6/index.html) preserves **14 Week 13 games and 56 selected margin/total rows across two model horizons**, originally issued **December 2 at 07:50:20 UTC / December 1 at 11:50 p.m. Pacific**. Both the 24-hour and 90-minute model views were issued early and remain provisional. No nominal-horizon or final-hour freshness is inferred.
 

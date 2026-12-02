@@ -244,6 +244,9 @@ function verifyHostedHtml(observed, source, context) {
   report.workflow_commit = process.env.GITHUB_SHA || null;
   report.pr_head = process.env.NFL_CURRENT_PR_HEAD || null;
   browser = await chromium.launch({ headless: true });
+  await check("N222R7 dated source board and N222R8 qualified readiness render at desktop and phone widths", async () => {
+    await require("./research/n222r7/verify_browser.cjs")({ browser, output });
+  });
   const assetContext = await browser.newContext();
   const archivedFile = name => name === "index.html" ? "research-history.html" : name;
   const requiredAssets = ["index.html", "app.js", "styles.css", "data.json", "evidence.json", "circa_evidence.json", "newest_model_comparison.json", "execution_status.json"];
