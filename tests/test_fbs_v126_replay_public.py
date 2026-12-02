@@ -19,6 +19,7 @@ import owner_status_v127
 import owner_status_v128
 import owner_status_v129
 import owner_status_v130
+import owner_status_v131
 
 class V126PublicReplayTests(unittest.TestCase):
     @classmethod
@@ -414,6 +415,58 @@ class V130PublicAccountingTests(unittest.TestCase):
             return b'changed' if name.endswith('.png') else (folder/name).read_bytes()
         with self.assertRaisesRegex(ValueError,'phone asset integrity'):
             owner_status_v130.validate_phone_cards(self.data,manifest_raw,corrupted)
+
+
+class V131PublicSourceStatusTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.folder=ROOT/'docs/fbs/spread-totals'
+        cls.data=json.loads((cls.folder/'verified-replay-v126.json').read_text())
+        cls.status=json.loads((cls.folder/'owner-status-v131.json').read_text())
+
+    def test_verified_preparation_cannot_promote_a_result_or_false_release(self):
+        status=owner_status_v131.validate(self.status)
+        self.assertEqual(status['preparation']['release_sha256'],owner_status_v131.RELEASE_SHA256)
+        for section,key,value in [('owner_attempt','new_model_fits',1),
+                ('preparation','new_owner_fits',112),('preparation','scientific_improvement_established',True),
+                ('preparation','release_sha256','a'*64),('preparation','private_delivery_status','PENDING'),
+                ('publication','website_deployment','DEPLOYED')]:
+            changed=deepcopy(status);changed[section][key]=value
+            with self.subTest(section=section,key=key),self.assertRaises(ValueError):
+                owner_status_v131.validate(changed)
+
+    def test_source_qualification_is_not_full_availability_or_fitted_use(self):
+        status=owner_status_v131.validate(self.status)
+        weather=status['source_coverage']
+        self.assertEqual(sum(weather['qualified_weather_by_season'].values()),6007)
+        self.assertEqual((weather['full_context_games'],weather['current_season_manifest']),(6019,902))
+        for key,value in [('source_preparation_is_fitted_feature_use',True),
+                ('availability_six_year_complete',True),('upcoming_qualified_mos_forecasts',11),
+                ('native_outcome_evaluation_pending_owner_execution',False)]:
+            changed=deepcopy(status);changed['source_coverage'][key]=value
+            with self.subTest(key=key),self.assertRaises(ValueError):owner_status_v131.validate(changed)
+
+    def test_preparation_does_not_redate_or_rewrite_predictions(self):
+        self.assertEqual(self.status['displayed_snapshot']['data_sha256'],
+            hashlib.sha256((self.folder/'verified-replay-v126.json').read_bytes()).hexdigest())
+        for key in ('forecast_input_cutoff_utc','market_capture_utc','replay_generated_at_utc'):
+            changed=deepcopy(self.status);changed['displayed_snapshot'][key]=self.status['observed_at_utc']
+            with self.subTest(key=key),self.assertRaisesRegex(ValueError,'cannot refresh snapshot clocks'):
+                build(self.data,changed)
+        changed=deepcopy(self.data);changed['games'][0]['total']+=0.1
+        with self.assertRaisesRegex(ValueError,'saved forecast bytes'):build(changed,self.status)
+
+    def test_new_phone_gallery_preserves_original_assets_and_current_context(self):
+        original=(self.folder/'phone-cards-v130/index.html').read_text()
+        current=(self.folder/'phone-cards-v131/index.html').read_text()
+        self.assertEqual(current,owner_status_v131.update_gallery(original,self.status))
+        self.assertIn('no new verified research return',current)
+        self.assertIn('preserved historical assets',current)
+        self.assertEqual(current.count('<article'),11)
+        self.assertNotIn('src="fbs_v130_saved_',current)
+        self.assertIn('../phone-cards-v130/cards-source.json',current)
+        self.assertIn('../phone-cards-v130/manifest.json',current)
+        self.assertIn('This status does not track a later owner-started execution',owner_status_v131.render(self.status))
 
 
 if __name__=='__main__':unittest.main()
