@@ -1,6 +1,8 @@
-# NBA Spread & Totals — December 1 recovery and last observed market
+# NBA Spread & Totals — R11 prepared, saved forecasts retained
 
-**R10 was interrupted; the board retains the verified R8 forecasts and now pairs them with separately dated pregame market observations.** The latest owner process ended with signal 9 / exit 137 at **December 1, 2:57 PM Pacific** during compact reporting. The supervisor observed one new out-of-memory kill in the shared memory group. That shared counter does not identify the killed PID. The newest durable checkpoint remains the resume authority; R11 memory and progress fixes are in native qualification. No main owner execution was launched by this publication.
+**R11 preparation and native delivery passed at December 1, 4:31:57 PM Pacific (December 2, 00:31:57 UTC); the owner command was ready for user launch at that observation.** The delivery verified the reconstructable return, the prepared-release reference and unchanged scientific controls. This preparation launched zero main research runs and establishes no R11 model result. The board retains the verified R8 forecasts with their original clocks and separately dated pregame market observations.
+
+The observed R10 owner process ended with signal 9 / exit 137 at **December 1, 2:57 PM Pacific** during compact reporting. The supervisor observed one new out-of-memory kill in the shared memory group. That shared counter does not identify the killed PID. The newest durable checkpoint remains the resume authority at owner launch. The earlier R11 qualification-pending observation is retained separately. No main owner execution was launched by this publication.
 
 ## Latest observed Kalshi layer
 
@@ -16,7 +18,7 @@ The latest official schedule HTTP response contained **no bound 2026–27 season
 
 [Open all 40 refreshed phone cards](graphics/frozen_2026-11-30_47d15d05e87b/index.html) · [Download the complete 40-card archive](graphics/frozen_2026-11-30_47d15d05e87b/nba_40_game_cards.zip). Cards keep original forecast and model-input clocks, each observed quote clock, model identity, winner probability, expected margin and total, and exact YES/NO positions where available. Old card sets remain retained.
 
-`latest_execution_observation` records the R10 interruption and R11 preparation separately from the R8 `current_owner_execution` verified-return evidence. The frozen forecast board is unchanged byte-for-byte under canonical JSON hashing. GitHub source publication and live Site deployment are separate steps and do not establish new model work.
+`latest_execution_observation` records the R10 interruption and verified R11 delivery separately from the R8 `current_owner_execution` verified-return evidence; `earlier_execution_observations` preserves the earlier dated qualification-pending record. The frozen forecast board and last-observed quote layer are unchanged under canonical JSON hashing, and all phone cards retain identical bytes. GitHub source publication and live Site deployment are separate steps and do not establish new model work.
 
 ---
 

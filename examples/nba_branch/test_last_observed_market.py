@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import unittest
 
-from .last_observed_market import validate_last_observed_market
+from .last_observed_market import validate_last_observed_market, validate_latest_execution_observation
 from .saved_market_overlay import overlay_row
 
 
@@ -78,6 +78,42 @@ class LastObservedMarketTests(unittest.TestCase):
         data["last_observed_pregame_market"]["rows"][0]["contracts"][0]["quoted_prices_are_current_live_execution_claim"] = True
         with self.assertRaisesRegex(ValueError, "current execution"):
             validate_last_observed_market(data)
+
+
+class PreparedDeliveryStatusTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads((Path(__file__).resolve().parents[2] / "tracks/nba/current/board.json").read_text())
+
+    def changed(self):
+        return {**self.data, "latest_execution_observation": copy.deepcopy(self.data["latest_execution_observation"])}
+
+    def test_verified_preparation_preserves_scientific_return(self):
+        validate_latest_execution_observation(self.data)
+        self.assertEqual(self.data["current_owner_execution"]["release"], "B120 R8")
+        self.assertEqual(self.data["latest_execution_observation"]["latest_execution_release"], "B120 R10")
+        self.assertEqual(self.data["latest_execution_observation"]["next_release"], "B120 R11")
+
+    def test_readiness_requires_all_actual_delivery_gates(self):
+        for key in ("native_delivery_verified", "reconstructable_return_verified",
+                    "prepared_pointer_readback_verified", "scientific_controls_unchanged"):
+            with self.subTest(gate=key):
+                data = self.changed()
+                data["latest_execution_observation"]["next_release_verification"][key] = False
+                with self.assertRaisesRegex(ValueError, "every delivery verification gate"):
+                    validate_latest_execution_observation(data)
+
+    def test_preparation_cannot_claim_research_success(self):
+        data = self.changed()
+        data["latest_execution_observation"]["next_release_verification"]["research_result_verified"] = True
+        with self.assertRaisesRegex(ValueError, "not a research result"):
+            validate_latest_execution_observation(data)
+
+    def test_readiness_cannot_predate_delivery(self):
+        data = self.changed()
+        data["latest_execution_observation"]["observed_at_utc"] = "2026-12-01T23:11:40Z"
+        with self.assertRaisesRegex(ValueError, "cannot precede verified delivery"):
+            validate_latest_execution_observation(data)
 
 
 if __name__ == "__main__":

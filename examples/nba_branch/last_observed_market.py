@@ -129,4 +129,19 @@ def validate_latest_execution_observation(data):
         raise ValueError("latest execution cannot silently replace the verified return")
     if observation.get("current_model_projection_sha256") != data["frozen_projection_identity"]["sha256"]:
         raise ValueError("execution recovery cannot change the saved model projection")
-    moment(observation["observed_at_utc"])
+    observed_at = moment(observation["observed_at_utc"])
+    if observation.get("next_release_status") == "PREPARED_AND_VERIFIED_USER_LAUNCH_READY":
+        delivery = observation.get("next_release_verification") or {}
+        if delivery.get("release") != observation.get("next_release") or delivery.get("status") != "VERIFIED_NATIVE_DELIVERY_AND_PREPARED_RELEASE":
+            raise ValueError("ready release requires its verified native delivery")
+        if any(delivery.get(key) is not True for key in ("native_delivery_verified",
+                "reconstructable_return_verified", "prepared_pointer_readback_verified",
+                "scientific_controls_unchanged")):
+            raise ValueError("ready release requires every delivery verification gate")
+        if any(delivery.get(key) != 0 for key in ("main_owner_runs_by_preparer",
+                "new_scientific_fits", "new_calibration_fits", "new_residual_distribution_fits")):
+            raise ValueError("prepared delivery cannot claim new research work")
+        if delivery.get("research_result_verified") is not False or delivery.get("forecasts_reissued") is not False:
+            raise ValueError("prepared delivery is not a research result or forecast issue")
+        if moment(delivery["verified_at_utc"]) > observed_at:
+            raise ValueError("ready observation cannot precede verified delivery")
