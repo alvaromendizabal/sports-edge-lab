@@ -143,7 +143,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_DIR || "playwright");
       assert.match(summary, /completed-game census is verified.*future and postseason schedule completeness remains unverified/s);
       assert.match(summary, /15 completed and 25 future games/);
       assert.match(await page.locator("#current-run-summary").innerText(), /R11.*recovered saved forecast application.*18,390.*prediction values/s);
-      assert.match(await page.locator("#current-run-summary").innerText(), /native qualification is in progress/i);
+      if(ready){assert.match(await page.locator("#current-run-summary").innerText(), /11\/11 preparation phases and 804 native engineering tests passed/);assert.match(await page.locator("#current-run-summary").innerText(), /owner launches the main run/);}else{assert.match(await page.locator("#current-run-summary").innerText(), /native qualification is in progress/i);}
       checks.push("three_targets_replay_settlement_denominators_and_pending_native_qualification");
     }
     assert.match(await page.locator("#latest-incident-summary").innerText(), /signal 9.*exit 137/);

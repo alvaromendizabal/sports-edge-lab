@@ -22,9 +22,11 @@ Authenticated Kalshi winner quotes observed **December 2 at 10:50:10 AM Pacific*
 
 ## Execution and continuity
 
+**R12 is prepared, verified and ready for the owner to launch.** Final delivery passed on **December 2 at 1:28:11 PM Pacific**: **11/11 preparation phases and 804 distinct native engineering tests passed**. The canonical delivery, reconstructable preparation package and prepared-release readback were verified with all six scientific controls unchanged. The main research run was not launched. It resolves the newest durable checkpoint when the owner starts it. This readiness does not establish a new research return, new model result or sustained scientific CPU occupancy.
+
 R11 stopped with **exit 2** after the progress monitor missed completed component tasks during slow input preparation. The inspected stop records show **no new out-of-memory event**. Ten final-stage component tasks recorded 50.911 CPU seconds; these are not proof of new optimizer fits. The recovered current application records **18,390 model-recipe prediction values across 1,226 games, four new feature banks and zero new estimator, calibration or residual-distribution fits**. Full R11 campaign fit accounting is incomplete.
 
-The active forecast identity is **R11**, recovered from an exact pinned checkpoint. **R8 remains the last verified reconstructable physical return**, with its earlier fit counts kept separately. R12 passed **156 combined local engineering checks, including 85 runtime checks**; native qualification is in progress. The main research run remains user-launched. GitHub source, Site deployment, source refresh and scientific execution have separate status records.
+The active forecast identity is **R11**, recovered from an exact pinned checkpoint. **R8 remains the last verified reconstructable physical return**, with its earlier fit counts kept separately. The earlier **156 combined local engineering checks, including 85 runtime checks**, remain retained. The later native preparation and final delivery now passed; the main research run remains user-launched. GitHub source, Site deployment, source refresh and scientific execution have separate status records.
 
 All 40 phone cards were redrawn from this recovered R11 generation. Original issue/application clocks, source clocks, quote timestamps and model identities remain on the board and cards. Older forecasts, overlays, results and card sets remain available as dated history.
 
