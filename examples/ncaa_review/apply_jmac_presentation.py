@@ -178,10 +178,35 @@ def refresh_observed_results(html):
     return html
 
 
+def refresh_training_history(html):
+    """Explain the dated retained-history audit without changing any game data."""
+    marker = '<!-- NCAA_TRAINING_HISTORY_20261201 -->'
+    if marker in html:
+        return html
+    saved_data = encoded_data(html)
+    boundary = '<div class="controls">'
+    if html.count(boundary) != 1:
+        raise ValueError('Expected game-control boundary is absent or ambiguous')
+    panel = '''<!-- NCAA_TRAINING_HISTORY_20261201 -->
+<details class="training-history" id="training-history"><summary>Model training spans 9–10 seasons</summary>
+<p><strong>2024–25 and 2025–26 are the validation seasons.</strong> Retained base-model fits use expanding earlier history, with these season ranges documented in the saved training contracts:</p>
+<div class="training-periods"><div><span class="label">Before 2024–25 validation</span><strong>2015–16 through 2023–24</strong><p>9 training seasons</p></div><div><span class="label">Before 2025–26 validation</span><strong>2015–16 through 2024–25</strong><p>10 training seasons</p></div></div>
+<p><strong>2026–27 is the test season.</strong> Its outcomes cannot select features, models or thresholds, or update optimizer weights. Prior test exposure remains disclosed. Men’s and women’s evaluations and champions stay separate.</p>
+<p><strong>Still missing:</strong> a final base-model fit through the completed 2025–26 season is not implemented in the current board path. Source and feature coverage from <strong>January 1, 2020</strong> still needs a complete annual audit; the training ranges do not prove that every injury, availability or market feature exists in every year.</p>
+<p class="fine">December 1 retained-history audit · training seasons describe saved research, not new fits or current forecasts. The game/source cutoff and failed-run status above are unchanged. Evidence: retained recipe contracts and the league-specific historical-study ledger; the NCAA training-history report records aggregate counts and evidence hashes.</p></details>
+'''
+    html = html.replace(boundary, panel + boundary, 1)
+    css = '.training-history{margin:22px 0;padding:18px;border:1px solid #395375;border-radius:14px;background:#102037}.training-history summary{font-size:20px;font-weight:700;line-height:1.4}.training-history p{margin:14px 0}.training-periods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.training-periods>div{padding:14px;border:1px solid #294261;border-radius:10px;min-width:0}.training-periods strong{font-size:18px}.training-periods p{margin:7px 0 0}@media(max-width:600px){.training-periods{grid-template-columns:1fr}.training-history{padding:16px}}'
+    html = html.replace('</style>', css + '</style>', 1)
+    if encoded_data(html) != saved_data:
+        raise ValueError('Saved observations changed while explaining training history')
+    return html
+
+
 def apply_adapter(original):
     data = encoded_data(original)
     if MARKER in original:
-        return refresh_observed_results(refresh_png_exports(refresh_source_status(refresh_readable_clocks(original))))
+        return refresh_training_history(refresh_observed_results(refresh_png_exports(refresh_source_status(refresh_readable_clocks(original)))))
     html = original.replace('</style>', CSS + '</style>', 1)
     html = html.replace("script-src 'unsafe-inline'", "script-src 'self' 'unsafe-inline'", 1)
     html, boundary_count = re.subn(r'<script>\s*const D=', MARKER + '\n<script src="jmac_presentation.js"></script>\n<script>const D=', html, count=1)
@@ -208,7 +233,7 @@ def apply_adapter(original):
             raise ValueError('Missing presentation integration: ' + required)
     if "script-src 'self' 'unsafe-inline'" not in html:
         raise ValueError('The same-origin public presentation module is blocked by the page policy')
-    return refresh_observed_results(refresh_png_exports(refresh_source_status(refresh_readable_clocks(html))))
+    return refresh_training_history(refresh_observed_results(refresh_png_exports(refresh_source_status(refresh_readable_clocks(html)))))
 
 
 def main():

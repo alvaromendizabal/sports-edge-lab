@@ -23,6 +23,19 @@ been built; actual recovery, engineering and exact-command qualification remain
 pending. The earlier preparation pass is not proof of main-run success. Earlier
 failed attempts and the partial scientific return retain their dated status.
 
+### Training history is longer than the validation period
+
+Retained base-model fits use expanding history: **2015–16 through 2023–24
+(nine seasons)** before 2024–25 validation, and **2015–16 through 2024–25
+(ten seasons)** before 2025–26 validation. **2026–27 is the test season**;
+its outcomes cannot select or optimize the models. A final base-model fit
+through the completed 2025–26 season is not implemented in the current board
+path. Complete source/feature continuity from **January 1, 2020** remains
+unproved, especially for availability and markets. The
+[dated training-history review](../../docs/ncaa/TRAINING_HISTORY_20261201.md)
+records the aggregate evidence and gaps. This clarification creates no new
+fit or forecast and does not change the failed-run status or source cutoff.
+
 ### Exact contract terms on future populated cards
 
 The separate [contract-terms publication step](CONTRACT_TERMS_PUBLICATION.md)
