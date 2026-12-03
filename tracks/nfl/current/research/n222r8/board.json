@@ -1,0 +1,592 @@
+{
+  "schema": "nfl.public.r8-selected-weekly-reconstruction/1",
+  "owner": "NFL",
+  "release": "N222 R8",
+  "status": "RECOVERED_FROZEN_WEEKLY_RECONSTRUCTION",
+  "public_display_points_decimals": 1,
+  "public_display_probability_percent_decimals": 1,
+  "selection_basis": "CANONICAL_2024_2025_VALIDATION_ROLES",
+  "prior_2026_test_exposure": true,
+  "current_source_refresh_applied": false,
+  "new_forecasts_issued_by_publication": 0,
+  "new_model_fits_by_publication": 0,
+  "original_issued_record_claimed": false,
+  "T90_validation_claimed": false,
+  "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00",
+  "source_feature_cutoff_pacific": "Nov 24 \u00b7 6:39 PM PT",
+  "replay_finished_utc": "2026-12-02T23:51:01.107955+00:00",
+  "replay_finished_pacific": "Dec 2 \u00b7 3:51 PM PT",
+  "game_count": 14,
+  "selected_role_rows": 42,
+  "ranked_fallback_role_rows": 0,
+  "native_contracts_qualified": 0,
+  "native_contracts_missing": 42,
+  "coverage_basis": "EXACT_MATCH_TO_14_GAME_IDS_IN_DATED_R7_BOARD",
+  "probability_basis": "INTEGER_SCORE_LAW_NOT_INDEPENDENTLY_WIN_CALIBRATED",
+  "team_score_basis": "COMBINED_SELECTED_MARGIN_AND_TOTAL_POINT_CENTERS",
+  "weather_and_availability_refresh_applied": false,
+  "prior_board_url": "../n222r7/",
+  "research_status_url": "../n222r9/",
+  "games": [
+    {
+      "game_id": "2026_13_KC_LA",
+      "away": "KC",
+      "home": "LA",
+      "away_display": "KC",
+      "home_display": "LAR",
+      "away_name": "Chiefs",
+      "home_name": "Rams",
+      "kickoff_utc": "2026-12-04T01:15:00+00:00",
+      "kickoff_pacific": "Dec 3 \u00b7 5:15 PM PT",
+      "saved_venue": "SoFi Stadium",
+      "winner": "LA",
+      "winner_display": "LAR",
+      "selected_win_probability_pct": 53.6,
+      "away_minus_home_margin": -5.0,
+      "combined_total": 44.2,
+      "derived_away_score": 19.6,
+      "derived_home_score": 24.6,
+      "margin_favorite": "LAR",
+      "margin_favorite_points": 5.0,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_CIN_CLE",
+      "away": "CIN",
+      "home": "CLE",
+      "away_display": "CIN",
+      "home_display": "CLE",
+      "away_name": "Bengals",
+      "home_name": "Browns",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 10:00 AM PT",
+      "saved_venue": "Huntington Bank Field",
+      "winner": "CIN",
+      "winner_display": "CIN",
+      "selected_win_probability_pct": 73.6,
+      "away_minus_home_margin": 5.9,
+      "combined_total": 45.5,
+      "derived_away_score": 25.7,
+      "derived_home_score": 19.8,
+      "margin_favorite": "CIN",
+      "margin_favorite_points": 5.9,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_DET_ATL",
+      "away": "DET",
+      "home": "ATL",
+      "away_display": "DET",
+      "home_display": "ATL",
+      "away_name": "Lions",
+      "home_name": "Falcons",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 10:00 AM PT",
+      "saved_venue": "Mercedes-Benz Stadium",
+      "winner": "DET",
+      "winner_display": "DET",
+      "selected_win_probability_pct": 63.8,
+      "away_minus_home_margin": 5.4,
+      "combined_total": 47.8,
+      "derived_away_score": 26.6,
+      "derived_home_score": 21.2,
+      "margin_favorite": "DET",
+      "margin_favorite_points": 5.4,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_GB_NO",
+      "away": "GB",
+      "home": "NO",
+      "away_display": "GB",
+      "home_display": "NO",
+      "away_name": "Packers",
+      "home_name": "Saints",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 10:00 AM PT",
+      "saved_venue": "Caesars Superdome",
+      "winner": "GB",
+      "winner_display": "GB",
+      "selected_win_probability_pct": 72.5,
+      "away_minus_home_margin": 7.1,
+      "combined_total": 45.8,
+      "derived_away_score": 26.5,
+      "derived_home_score": 19.3,
+      "margin_favorite": "GB",
+      "margin_favorite_points": 7.1,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_JAX_CHI",
+      "away": "JAX",
+      "home": "CHI",
+      "away_display": "JAX",
+      "home_display": "CHI",
+      "away_name": "Jaguars",
+      "home_name": "Bears",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 10:00 AM PT",
+      "saved_venue": "Soldier Field",
+      "winner": "JAX",
+      "winner_display": "JAX",
+      "selected_win_probability_pct": 58.2,
+      "away_minus_home_margin": -1.5,
+      "combined_total": 47.9,
+      "derived_away_score": 23.2,
+      "derived_home_score": 24.7,
+      "margin_favorite": "CHI",
+      "margin_favorite_points": 1.5,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_LAC_TB",
+      "away": "LAC",
+      "home": "TB",
+      "away_display": "LAC",
+      "home_display": "TB",
+      "away_name": "Chargers",
+      "home_name": "Buccaneers",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 10:00 AM PT",
+      "saved_venue": "Raymond James Stadium",
+      "winner": "TB",
+      "winner_display": "TB",
+      "selected_win_probability_pct": 62.2,
+      "away_minus_home_margin": -3.5,
+      "combined_total": 42.9,
+      "derived_away_score": 19.7,
+      "derived_home_score": 23.2,
+      "margin_favorite": "TB",
+      "margin_favorite_points": 3.5,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_SF_NYG",
+      "away": "SF",
+      "home": "NYG",
+      "away_display": "SF",
+      "home_display": "NYG",
+      "away_name": "49ers",
+      "home_name": "Giants",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 10:00 AM PT",
+      "saved_venue": "MetLife Stadium",
+      "winner": "SF",
+      "winner_display": "SF",
+      "selected_win_probability_pct": 73.9,
+      "away_minus_home_margin": 8.0,
+      "combined_total": 47.1,
+      "derived_away_score": 27.5,
+      "derived_home_score": 19.6,
+      "margin_favorite": "SF",
+      "margin_favorite_points": 8.0,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_WAS_TEN",
+      "away": "WAS",
+      "home": "TEN",
+      "away_display": "WAS",
+      "home_display": "TEN",
+      "away_name": "Commanders",
+      "home_name": "Titans",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 10:00 AM PT",
+      "saved_venue": "Nissan Stadium",
+      "winner": "WAS",
+      "winner_display": "WAS",
+      "selected_win_probability_pct": 81.0,
+      "away_minus_home_margin": 5.3,
+      "combined_total": 46.3,
+      "derived_away_score": 25.8,
+      "derived_home_score": 20.5,
+      "margin_favorite": "WAS",
+      "margin_favorite_points": 5.3,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_MIA_DEN",
+      "away": "MIA",
+      "home": "DEN",
+      "away_display": "MIA",
+      "home_display": "DEN",
+      "away_name": "Dolphins",
+      "home_name": "Broncos",
+      "kickoff_utc": "2026-12-06T21:05:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 1:05 PM PT",
+      "saved_venue": "Empower Field at Mile High",
+      "winner": "DEN",
+      "winner_display": "DEN",
+      "selected_win_probability_pct": 79.2,
+      "away_minus_home_margin": -7.5,
+      "combined_total": 44.6,
+      "derived_away_score": 18.6,
+      "derived_home_score": 26.1,
+      "margin_favorite": "DEN",
+      "margin_favorite_points": 7.5,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_PHI_ARI",
+      "away": "PHI",
+      "home": "ARI",
+      "away_display": "PHI",
+      "home_display": "ARI",
+      "away_name": "Eagles",
+      "home_name": "Cardinals",
+      "kickoff_utc": "2026-12-06T21:05:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 1:05 PM PT",
+      "saved_venue": "State Farm Stadium",
+      "winner": "PHI",
+      "winner_display": "PHI",
+      "selected_win_probability_pct": 68.4,
+      "away_minus_home_margin": 4.5,
+      "combined_total": 41.3,
+      "derived_away_score": 22.9,
+      "derived_home_score": 18.4,
+      "margin_favorite": "PHI",
+      "margin_favorite_points": 4.5,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_BUF_NE",
+      "away": "BUF",
+      "home": "NE",
+      "away_display": "BUF",
+      "home_display": "NE",
+      "away_name": "Bills",
+      "home_name": "Patriots",
+      "kickoff_utc": "2026-12-06T21:25:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 1:25 PM PT",
+      "saved_venue": "Gillette Stadium",
+      "winner": "BUF",
+      "winner_display": "BUF",
+      "selected_win_probability_pct": 71.7,
+      "away_minus_home_margin": 4.8,
+      "combined_total": 43.9,
+      "derived_away_score": 24.3,
+      "derived_home_score": 19.5,
+      "margin_favorite": "BUF",
+      "margin_favorite_points": 4.8,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_CAR_MIN",
+      "away": "CAR",
+      "home": "MIN",
+      "away_display": "CAR",
+      "home_display": "MIN",
+      "away_name": "Panthers",
+      "home_name": "Vikings",
+      "kickoff_utc": "2026-12-06T21:25:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 1:25 PM PT",
+      "saved_venue": "U.S. Bank Stadium",
+      "winner": "MIN",
+      "winner_display": "MIN",
+      "selected_win_probability_pct": 80.4,
+      "away_minus_home_margin": -7.4,
+      "combined_total": 41.6,
+      "derived_away_score": 17.1,
+      "derived_home_score": 24.5,
+      "margin_favorite": "MIN",
+      "margin_favorite_points": 7.4,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "away": "HOU",
+      "home": "PIT",
+      "away_display": "HOU",
+      "home_display": "PIT",
+      "away_name": "Texans",
+      "home_name": "Steelers",
+      "kickoff_utc": "2026-12-07T01:20:00+00:00",
+      "kickoff_pacific": "Dec 6 \u00b7 5:20 PM PT",
+      "saved_venue": "Acrisure Stadium",
+      "winner": "HOU",
+      "winner_display": "HOU",
+      "selected_win_probability_pct": 67.0,
+      "away_minus_home_margin": 4.1,
+      "combined_total": 43.0,
+      "derived_away_score": 23.5,
+      "derived_home_score": 19.5,
+      "margin_favorite": "HOU",
+      "margin_favorite_points": 4.1,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    },
+    {
+      "game_id": "2026_13_DAL_SEA",
+      "away": "DAL",
+      "home": "SEA",
+      "away_display": "DAL",
+      "home_display": "SEA",
+      "away_name": "Cowboys",
+      "home_name": "Seahawks",
+      "kickoff_utc": "2026-12-08T01:15:00+00:00",
+      "kickoff_pacific": "Dec 7 \u00b7 5:15 PM PT",
+      "saved_venue": "Lumen Field",
+      "winner": "SEA",
+      "winner_display": "SEA",
+      "selected_win_probability_pct": 69.8,
+      "away_minus_home_margin": -7.3,
+      "combined_total": 46.5,
+      "derived_away_score": 19.6,
+      "derived_home_score": 26.9,
+      "margin_favorite": "SEA",
+      "margin_favorite_points": 7.3,
+      "roles": {
+        "winner": "CANONICAL_WINNER_ACCURACY",
+        "margin": "CANONICAL_MARGIN_MAE",
+        "total": "CANONICAL_TOTAL_MAE"
+      },
+      "ranked_fallback_used": {
+        "winner": false,
+        "margin": false,
+        "total": false
+      },
+      "native_contracts": {
+        "winner": null,
+        "spread": null,
+        "total": null
+      },
+      "native_missing_reason": "NO_AUTHENTIC_CONTRACT_AND_ISSUE_BINDING",
+      "forecast_class": "FROZEN_WEEKLY_RECONSTRUCTION",
+      "original_issued_forecast": false,
+      "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00"
+    }
+  ]
+}

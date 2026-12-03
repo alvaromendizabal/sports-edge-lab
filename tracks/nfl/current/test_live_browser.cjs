@@ -32,7 +32,7 @@ function verifyHostedHtml(observed, source, context) {
   // followed by one 1114-byte Cloudflare challenge script. Pin their source
   // hashes so this exception cannot apply to an arbitrary future document.
   const bodylessR7 = {
-    "current-index.html": "88a2992a0f163bb6ef040a57a9e63a021634697e82e0f0090fd17dbbf4a41fc1",
+    "current-saved-site-version-95.html": "88a2992a0f163bb6ef040a57a9e63a021634697e82e0f0090fd17dbbf4a41fc1",
     "current-research-n222r7-index.html": "930d3ed82d3dcbab49cbb42609beea6be4ef119255b796d24af2ec96619d0eb8"
   };
   const pinnedBodylessR7 = Object.hasOwn(bodylessR7, context);
@@ -301,13 +301,13 @@ function verifyHostedHtml(observed, source, context) {
     const assets = receipt.verification.assets;
     assert(assets.some(a => a.path === "index.html"));
     assert(assets.filter(a => a.path.endsWith(".png")).length >= 4);
-    const sourceMap = JSON.parse(fs.readFileSync(path.join(root, "publication-source-map-v95.json"), "utf8"));
+    const sourceMap = JSON.parse(fs.readFileSync(path.join(root, "publication-source-map-v97.json"), "utf8"));
     assert.equal(sourceMap.owner, "NFL");
-    assert.equal(sourceMap.status, "DEPLOYED_VERSION95_EXPLICIT_SOURCE_MAPPING");
-    assert.equal(sourceMap.site_version, 95);
-    assert.equal(receipt.site_version, 95);
+    assert.equal(sourceMap.status, "DEPLOYED_VERSION97_EXPLICIT_SOURCE_MAPPING");
+    assert.equal(sourceMap.site_version, 97);
+    assert.equal(receipt.site_version, 97);
     assert.equal(receipt.native_publication_receipt, sourceMap.native_publication_receipt);
-    assert.equal(sourceMap.assets["index.html"].source_path, "hosted-root-n222r7.html.txt");
+    assert.equal(sourceMap.assets["index.html"].source_path, "hosted-root-n222r9.html.txt");
     assert.equal(digest(fs.readFileSync(path.join(root,"saved-site-version-94.html"))), "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372", "Preserved version94 root bytes changed");
     for (const asset of assets) {
       const mapping = sourceMap.assets[asset.path];
@@ -344,8 +344,27 @@ function verifyHostedHtml(observed, source, context) {
     }
     console.log("Verified public asset manifest", JSON.stringify(report.current_assets));
   });
-  await check("Version95 current root renders the R7 board with truthful R8 readiness", async () => {
-    await require("./research/n222r7/verify_browser.cjs")({browser,output,url:base.href,reportLabel:"n222r7-live-v95"});
+  await check("Preserved version95 root retains the original R7 board and dated R8 readiness", async () => {
+    await require("./research/n222r7/verify_browser.cjs")({browser,output,url:new URL("saved-site-version-95.html",base).href,reportLabel:"n222r7-live-v95"});
+  });
+  await check("R9 aggregate status and false-claim rejection cases", async () => {
+    require("./research/n222r9/verify_saved.cjs").verify(path.join(root,"research/n222r9"));
+  });
+  await check("R9 source status at desktop and phone widths", async () => {
+    await require("./research/n222r9/verify_browser.cjs")({browser,output});
+  });
+  await check("Version97 root shows qualified R9 preparation and recovered R8 research", async () => {
+    await require("./research/n222r9/verify_browser.cjs")({browser,output,url:base.href,reportLabel:"n222r9-live-v97"});
+  });
+  await check("Recovered R8 fourteen-game board and seven data-rendered phone sheets", async () => {
+    require("./research/n222r8/verify_saved.cjs")(path.join(root,"research/n222r8"));
+    await require("./research/n222r8/verify_browser.cjs")({browser,output});
+    await require("./research/n222r8/verify_browser.cjs")({browser,output,url:new URL("research/n222r8/",base).href,reportLabel:"n222r8-live-v97"});
+  });
+  await check("Recovered R8 complete179-game replay and272-game manifest", async () => {
+    require("./research/n222r8-season/verify_saved.cjs").verify(path.join(root,"research/n222r8-season"));
+    await require("./research/n222r8-season/verify_browser.cjs")({browser,output});
+    await require("./research/n222r8-season/verify_browser.cjs")({browser,output,url:new URL("research/n222r8-season/",base).href,reportLabel:"n222r8-season-live-v97"});
   });
   await assetContext.close();
 
@@ -1658,6 +1677,7 @@ function verifyHostedHtml(observed, source, context) {
   save();
   console.log(JSON.stringify(report));
 });
+
 
 
 

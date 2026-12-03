@@ -1,3 +1,19 @@
+<!-- NFL_R9_CURRENT_STATUS_BEGIN -->
+## December 2: R9 is qualified; R8 research and saved forecasts are recovered
+
+R9 passed 1,947 native tests and its verified upload/bootstrap check. Its 148 diagnostic fit units and 147 optimizer calls are engineering evidence; the main research campaign awaits owner launch. The registered side campaign contains 224 configurations and up to 896 chronological fit slots, not completed new research.
+
+The latest R8 execution completed 600 new estimator/fold components and reused 16 fitted units, with zero failed fit components. Canonical winner selection scored 191/285 in 2024 and 192/285 in 2025 (383/570, 67.19%) on its selection population. The separate 2026 exploratory winner selection scored 124/179 (69.27%) and remains selection-exposed. These are winner scores, not native Kalshi contract-side accuracy; no 70% target attainment is claimed.
+
+[Research status](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r9/) · [Recovered R8 fourteen-game board](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/) · [Preserved R7 capture and phone sheets](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r7/)
+
+The recovered canonical 2026 replay scores 113/179 (63.13%), retains one actual tie without correct-win credit, and has margin MAE 9.559762 / total MAE 11.007867. It is retrospective and previously exposed, not an untouched test record. [All 272 games: 179 completed and 93 upcoming](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8-season/).
+
+The R8 board recovers selected frozen weekly forecasts with their November 24 feature cutoff and December 2 reconstruction time. All native contract cells remain unqualified. This publication runs no model, refreshes no provider data and issues no new Circa five. Source publication and hosted deployment have separate receipts; all earlier sections below remain dated history.
+<!-- NFL_R9_CURRENT_STATUS_END -->
+
+---
+
 # NFL N221 preparation status · November 30, 2026
 
 N221 is prepared and its exact executable passed **1,086 local package tests**, with no failures, errors or skipped tests. **Native qualification, installation and the owner research run remain unverified.** These local checks do not establish new NFL model performance or a 70% success rate.
@@ -110,3 +126,4 @@ The executable retained the N084 scientific namespace. The later N086 execution 
 </details>
 
 </details>
+
