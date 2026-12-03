@@ -1,0 +1,162 @@
+{
+  "canonical_source_bytes": 79076176,
+  "canonical_source_sha256": "2e1c6284a8e9589d56ba9d2fe11f1c2f271332509adf35d7618ba03522887d88",
+  "engineering": {
+    "integrated_checks_passed": 117,
+    "owner_research_credit": 0,
+    "source_sha256": "2e1c6284a8e9589d56ba9d2fe11f1c2f271332509adf35d7618ba03522887d88"
+  },
+  "evidence_verified_at_utc": "2026-12-03T00:10:38.264324+00:00",
+  "owner_commands_delivered": true,
+  "owners": {
+    "ncaam": {
+      "campaign": {
+        "asof_utc": "2026-12-03T00:10:38.264324+00:00",
+        "main_runs": 0,
+        "owner_scientific_fit_credit": 0,
+        "result_receipt_available": false,
+        "status": "AWAITING_OWNER_LAUNCH"
+      },
+      "current_sources": {
+        "bounded_sample_gaps": [
+          "NO_REVIEWED_KALSHI_CONTRACT_FOR_SAMPLED_GAMES",
+          "NO_CURRENT_AVAILABILITY_OBSERVATIONS_UNKNOWN_NOT_HEALTHY"
+        ],
+        "complete_source_coverage_claimed": false,
+        "eligible_current_optimizer_rows": 0,
+        "evidence_verified_at_utc": "2026-12-03T00:10:38.264324+00:00",
+        "executed_paths": [
+          "availability",
+          "current_feature_preparation",
+          "kalshi_polymarket",
+          "scoreboards_summary_official",
+          "verified_historical_frame"
+        ],
+        "fatal_parser_or_integrity_failures": [],
+        "feature_rows": 125,
+        "missing_feature_placeholders": 41,
+        "new_forecasts": 0,
+        "readback_verified": true,
+        "receipt_sha256": "cc12dc238de6037ffb1a381e50d3c489e386e3d1f778ceef92ac91d7f9b2841a",
+        "sampled_games": 166,
+        "saved_public_game_payload_updated": false,
+        "source_sha256": "2e1c6284a8e9589d56ba9d2fe11f1c2f271332509adf35d7618ba03522887d88",
+        "status": "PARTIAL_CURRENT_SOURCE_QUALIFICATION_WITH_EXPLICIT_GAPS"
+      },
+      "forecasts": {
+        "new_forecasts": 0,
+        "status": "FRESH_FORECASTS_PENDING_OWNER_CAMPAIGN"
+      },
+      "label": "NCAA men",
+      "owner": "ncaam",
+      "qualification": {
+        "calibrations": 4,
+        "exact_reuses": 2,
+        "interruption_recovery_verified": true,
+        "native_scope": "SHORT_QUEUE_DIAGNOSTIC_ONLY",
+        "peak_scientific_workers": 6,
+        "qualified_at_utc": "2026-12-03T00:10:38.264324+00:00",
+        "real_data_diagnostic_fits": 10,
+        "receipt_sha256": "3edfe9642b0e962cb11619297d7489f7e1f789db63c1affbb0521ac5270b0983",
+        "source_sha256": "2e1c6284a8e9589d56ba9d2fe11f1c2f271332509adf35d7618ba03522887d88",
+        "status": "PASS",
+        "three_minute_occupancy_gate": "NOT_EXERCISED_SHORT_QUEUE",
+        "timestamp_scope": "RECEIPT_READBACK_VERIFIED_AT",
+        "worker_cpu_seconds": 28.42707008
+      }
+    },
+    "ncaaw": {
+      "campaign": {
+        "asof_utc": "2026-12-03T00:10:38.264324+00:00",
+        "main_runs": 0,
+        "owner_scientific_fit_credit": 0,
+        "result_receipt_available": false,
+        "status": "AWAITING_OWNER_LAUNCH"
+      },
+      "current_sources": {
+        "bounded_sample_gaps": [
+          "NO_REVIEWED_KALSHI_CONTRACT_FOR_SAMPLED_GAMES",
+          "NO_CURRENT_AVAILABILITY_OBSERVATIONS_UNKNOWN_NOT_HEALTHY"
+        ],
+        "complete_source_coverage_claimed": false,
+        "eligible_current_optimizer_rows": 0,
+        "evidence_verified_at_utc": "2026-12-03T00:10:38.264324+00:00",
+        "executed_paths": [
+          "availability",
+          "current_feature_preparation",
+          "kalshi_polymarket",
+          "scoreboards_summary_official",
+          "verified_historical_frame"
+        ],
+        "fatal_parser_or_integrity_failures": [],
+        "feature_rows": 127,
+        "missing_feature_placeholders": 34,
+        "new_forecasts": 0,
+        "readback_verified": true,
+        "receipt_sha256": "b1c8145301626e8e584aff8cb11d3d0d46b5a14b7ebabe77a570ec202c7a32e4",
+        "sampled_games": 161,
+        "saved_public_game_payload_updated": false,
+        "source_sha256": "2e1c6284a8e9589d56ba9d2fe11f1c2f271332509adf35d7618ba03522887d88",
+        "status": "PARTIAL_CURRENT_SOURCE_QUALIFICATION_WITH_EXPLICIT_GAPS"
+      },
+      "forecasts": {
+        "new_forecasts": 0,
+        "status": "FRESH_FORECASTS_PENDING_OWNER_CAMPAIGN"
+      },
+      "label": "NCAA women",
+      "owner": "ncaaw",
+      "qualification": {
+        "calibrations": 4,
+        "exact_reuses": 2,
+        "interruption_recovery_verified": true,
+        "native_scope": "SHORT_QUEUE_DIAGNOSTIC_ONLY",
+        "peak_scientific_workers": 5,
+        "qualified_at_utc": "2026-12-03T00:10:38.264324+00:00",
+        "real_data_diagnostic_fits": 10,
+        "receipt_sha256": "4c43505778fb39f23067162c07501f0e206370924f8e3024679f4a4d9105501d",
+        "source_sha256": "2e1c6284a8e9589d56ba9d2fe11f1c2f271332509adf35d7618ba03522887d88",
+        "status": "PASS",
+        "three_minute_occupancy_gate": "NOT_EXERCISED_SHORT_QUEUE",
+        "timestamp_scope": "RECEIPT_READBACK_VERIFIED_AT",
+        "worker_cpu_seconds": 25.445581175999997
+      }
+    }
+  },
+  "prepared_at_pacific": "2026-12-02",
+  "product": "Spread & Totals",
+  "publication": {
+    "last_verified_hosted_source_commit": "5714adbc01b9622180b2b642bf1e73ed10446bbc",
+    "last_verified_hosted_version": 63,
+    "live_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
+    "main_branch_changed": null,
+    "receipt_scope": "Actual GitHub/source and hosted deployment receipts are recorded separately from these prepared bytes.",
+    "site_deployed": null,
+    "status": "PREPARED_ARTIFACT_PUBLICATION_RECEIPTS_EXTERNAL"
+  },
+  "qualification_scope": "NATIVE_REAL_DATA_DIAGNOSTICS_SEPARATE_FROM_MAIN_RESEARCH",
+  "saved_board": {
+    "bytes": 8274648,
+    "capture_completed_at": "2026-12-01T19:15:30.818881Z",
+    "full_official_census_verified": false,
+    "path": "jmac_latest.json",
+    "per_owner": {
+      "ncaam": {
+        "captured_week": 364,
+        "completed": 1647,
+        "contract_positions": 0,
+        "games": 2018,
+        "winner_forecasts": 0
+      },
+      "ncaaw": {
+        "captured_week": 348,
+        "completed": 1627,
+        "contract_positions": 0,
+        "games": 1972,
+        "winner_forecasts": 0
+      }
+    },
+    "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5",
+    "source_data_refreshed": false
+  },
+  "schema": "sel.ncaa.separate_owner.execution_status.v1"
+}
