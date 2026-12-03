@@ -301,13 +301,13 @@ function verifyHostedHtml(observed, source, context) {
     const assets = receipt.verification.assets;
     assert(assets.some(a => a.path === "index.html"));
     assert(assets.filter(a => a.path.endsWith(".png")).length >= 4);
-    const sourceMap = JSON.parse(fs.readFileSync(path.join(root, "publication-source-map-v97.json"), "utf8"));
+    const sourceMap = JSON.parse(fs.readFileSync(path.join(root, "publication-source-map-v98.json"), "utf8"));
     assert.equal(sourceMap.owner, "NFL");
-    assert.equal(sourceMap.status, "DEPLOYED_VERSION97_EXPLICIT_SOURCE_MAPPING");
-    assert.equal(sourceMap.site_version, 97);
-    assert.equal(receipt.site_version, 97);
+    assert.equal(sourceMap.status, "DEPLOYED_VERSION98_EXPLICIT_SOURCE_MAPPING");
+    assert.equal(sourceMap.site_version, 98);
+    assert.equal(receipt.site_version, 98);
     assert.equal(receipt.native_publication_receipt, sourceMap.native_publication_receipt);
-    assert.equal(sourceMap.assets["index.html"].source_path, "hosted-root-n222r9.html.txt");
+    assert.equal(sourceMap.assets["index.html"].source_path, "hosted-root-n222r10.html.txt");
     assert.equal(digest(fs.readFileSync(path.join(root,"saved-site-version-94.html"))), "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372", "Preserved version94 root bytes changed");
     for (const asset of assets) {
       const mapping = sourceMap.assets[asset.path];
@@ -353,8 +353,16 @@ function verifyHostedHtml(observed, source, context) {
   await check("R9 source status at desktop and phone widths", async () => {
     await require("./research/n222r9/verify_browser.cjs")({browser,output});
   });
-  await check("Version97 root shows qualified R9 preparation and recovered R8 research", async () => {
-    await require("./research/n222r9/verify_browser.cjs")({browser,output,url:base.href,reportLabel:"n222r9-live-v97"});
+  await check("Preserved R9 preparation page retains its original dated evidence", async () => {
+    await require("./research/n222r9/verify_browser.cjs")({browser,output,url:new URL("research/n222r9/",base).href,reportLabel:"n222r9-archive-v98"});
+  });
+  await check("R10 aggregate accuracy, coverage and no-rescore invariants", async () => {
+    require("node:child_process").execFileSync("python",[path.join(root,"research/n222r10/verify_saved.py")],{stdio:"inherit"});
+  });
+  await check("R10 source status and live version98 root at desktop and phone widths", async () => {
+    await require("./research/n222r10/verify_browser.cjs")({browser,output});
+    await require("./research/n222r10/verify_browser.cjs")({browser,output,url:base.href,reportLabel:"n222r10-live-v98"});
+    await require("./research/n222r10/verify_browser.cjs")({browser,output,url:new URL("research/n222r10/",base).href,reportLabel:"n222r10-live-route-v98"});
   });
   await check("Recovered R8 fourteen-game board and seven data-rendered phone sheets", async () => {
     require("./research/n222r8/verify_saved.cjs")(path.join(root,"research/n222r8"));
@@ -1677,10 +1685,3 @@ function verifyHostedHtml(observed, source, context) {
   save();
   console.log(JSON.stringify(report));
 });
-
-
-
-
-
-
-

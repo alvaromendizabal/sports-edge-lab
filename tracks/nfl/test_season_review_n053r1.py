@@ -3,6 +3,17 @@ import copy,json,pathlib,re,unittest
 from build_season_review_n053r1 import validate,build,load,pack,RETIRED
 HERE=pathlib.Path(__file__).resolve().parent
 
+# N053R1 is a frozen November analytical edition. Its original vocabulary
+# contract still applies to that edition, not to every later NFL research topic.
+# The evolving README follows docs/PUBLICATION_BOUNDARY.md: analytical market
+# terminology is allowed; private execution data and transaction calls are not.
+README_PRIVATE=re.compile(r's3://|arn:aws:|/home/sagemaker-user|AKIA[0-9A-Z]{16}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----',re.I)
+README_TRANSACTION=re.compile(r'\b(?:place (?:a |your )?(?:bet|wager)|bet now|deposit funds|connect (?:your )?wallet)\b|data-action=[\"\'](?:buy|sell|trade|place_order)[\"\']',re.I)
+
+def validate_current_readme(text):
+    if README_PRIVATE.search(text): raise ValueError('private execution data in current README')
+    if README_TRANSACTION.search(text): raise ValueError('transaction call in current README')
+
 class FullSeasonTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -58,9 +69,23 @@ class FullSeasonTests(unittest.TestCase):
         for c in self.data['coverage_rows']:
             rows=[r for r in self.data['provider_rows'] if r['provider']==c['provider'] and r['target']==c['target'] and r['horizon']==c['horizon'] and self.games[r['game_id']]['completed']]
             self.assertEqual(len(rows),122);self.assertEqual(sum(r['available'] for r in rows),c['available']);self.assertEqual(sum(r['eligible'] for r in rows),c['eligible'])
-    def test_no_wagering_vocabulary_on_active_surfaces(self):
-        for file in ['season_review_n053r1.template.html','season_review_n053r1.html','README.md','SEASON_REVIEW_N053R1.md']:
+    def test_no_wagering_vocabulary_on_dated_n053r1_surfaces(self):
+        for file in ['season_review_n053r1.template.html','season_review_n053r1.html','SEASON_REVIEW_N053R1.md']:
             self.assertIsNone(RETIRED.search(re.sub(r'<script id="nfl-season-payload"[^>]*>.*?</script>','',(HERE/file).read_text(),flags=re.S)),file)
+    def test_current_readme_publication_boundary(self):
+        validate_current_readme((HERE/'README.md').read_text())
+    def test_current_readme_allows_analytical_market_terms(self):
+        validate_current_readme('Kalshi spread and totals research: settlement rules, full denominators and selection-exposed accuracy. No current recommendation.')
+    def test_current_readme_rejects_private_execution_data(self):
+        for text in ['s3://private-example/object','arn:aws:s3:::private-example','/home/sagemaker-user/private.py','AKIA'+'A'*16,'-----BEGIN PRIVATE KEY-----']:
+            with self.subTest(text=text):
+                with self.assertRaisesRegex(ValueError,'private execution'):validate_current_readme(text)
+    def test_current_readme_rejects_transaction_calls(self):
+        for text in ['Place your bet','bet now','Deposit funds','Connect your wallet','<button data-action="place_order">Submit</button>']:
+            with self.subTest(text=text):
+                with self.assertRaisesRegex(ValueError,'transaction call'):validate_current_readme(text)
+    def test_dated_n053r1_vocabulary_guard_still_rejects_analytical_market_terms(self):
+        self.assertIsNotNone(RETIRED.search('Kalshi spread settlement'))
     def test_preserved_archive_navigation_and_payload(self):
         from export_season_site_n053r1 import archive_previous
         original=(HERE/'review_n053.html').read_text();commit='a'*40

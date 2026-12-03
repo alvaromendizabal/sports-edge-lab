@@ -1,3 +1,21 @@
+<!-- NFL_R10_CURRENT_STATUS_BEGIN -->
+## December 2: R9 Kalshi results recovered; R10 verified and ready
+
+The latest R9 owner execution completed **108 new estimator fits and four reused aliases**, then stopped at a protective memory admission gate about **125 MiB short** of its requirement. It returned exit 75 / `PARTIAL_RESUMABLE`; all **67 return parts** are verified. This is not a verified kernel out-of-memory event.
+
+The 2026 exploratory Kalshi spread policy scored **107/175 (61.14%)** and totals **98/171 (57.31%)**. The common completed-game manifest contains **179 games**. Unresolved games imply full-manifest completion bounds of **59.78–62.01%** and **54.75–59.22%**, respectively. These are selection-exposed retrospective results, not as-issued or untouched prospective performance.
+
+A later source-only repair establishes **179/179 authentic quote/settlement pairs for each target**, with **zero fits and no accuracy rescore**. Pregame quotes here are the last valid archived one-minute bid/ask bar strictly before scheduled kickoff and no more than five minutes old; the exact final tick, actual start clock and executable fill remain unverified. Do not change the old accuracy denominators to 179 without the pending main-run rescore.
+
+**R10 passed 2,039 native tests and verified upload readback.** Its 268 synthetic diagnostic fit units and 237 optimizer calls are engineering evidence; qualification performed zero new real NFL fits and the main owner campaign has not been launched. The extension prepares eligible calibration, blend and stacking comparisons with chronological diagnostics and explicit 2026 exposure. Canonical selections remain unchanged.
+
+[Current R10 research status](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r10/) · [Frozen fourteen-game Week 13 replay](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/) · [Phone cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/#print) · [Saved full-season board](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8-season/)
+
+The 2025 catalog covers 264/285 games per target; a bounded source probe passed 8/8 contracts across four catalog-complete games. Full-season quote recovery remains pending. Current forecast refresh failed, so the linked weekly boards remain frozen historical replays with their original clocks. This publication refreshes no provider data, issues no new Circa picks, and launches no owner execution. Earlier sections below are preserved dated history; source publication, hosting and research refresh are distinct.
+<!-- NFL_R10_CURRENT_STATUS_END -->
+
+---
+
 <!-- NFL_R9_CURRENT_STATUS_BEGIN -->
 ## December 2: R9 is qualified; R8 research and saved forecasts are recovered
 
@@ -126,4 +144,3 @@ The executable retained the N084 scientific namespace. The later N086 execution 
 </details>
 
 </details>
-
