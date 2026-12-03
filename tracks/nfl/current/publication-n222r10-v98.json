@@ -9,13 +9,22 @@
   "server_normalized_archive_bytes": 89405440,
   "deployed_at": "2026-12-03T05:44:52.511950+00:00",
   "managed_preview_desktop_visual_check": "PASS",
-  "managed_preview_phone_check": "UNAVAILABLE_VIEWPORT_CONTROL; EXACT_HEAD_CI_PENDING",
+  "managed_preview_phone_check": "Exact-head hosted Chromium verification passed at390and375px",
   "schema": "nfl.public.native-publication.v1",
-  "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
+  "status": "DEPLOYED_HTTP_VERIFIED",
   "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
   "current_research_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r10/",
-  "full_http_manifest_audit": "PENDING_EXACT_HEAD_CI",
+  "full_http_manifest_audit": "PASS_587_DECLARED_ASSETS",
   "scientific_refresh_by_publication": false,
   "main_research_launched": false,
-  "prior_receipt": "publication-n222r9-v97.json"
+  "prior_receipt": "publication-n222r9-v97.json",
+  "audit_github_head": "a7b4632f8250c94aca3f6a598a5539384d0a1e0e",
+  "audit_workflow_run": 47044982564,
+  "audit_job": 144042399079,
+  "audit_checked_at": "2026-12-03T05:50:54.041Z",
+  "browser_viewports": [
+    1440,
+    390,
+    375
+  ]
 }
