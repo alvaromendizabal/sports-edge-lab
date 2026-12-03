@@ -1,4 +1,23 @@
-# NBA Frontier — R13 ready, saved R11 forecasts preserved
+# NBA Frontier — R14 ready; R13 partial return recovered
+
+<!-- NBA DECEMBER 3 R14 STATUS BEGIN -->
+## December 3: R14 verified for owner launch; R13 partial return recovered
+
+[Verified R14 preparation and R13 recovery evidence](../reports/b120_r14_preparation_status.json) · [Frontier NBA board](../../../docs/nba/frontier/index.html)
+
+**R14 preparation is verified. All 2,022 native engineering checks passed across 154 modules, with zero failures, errors or skipped tests.** Bounded authentic dispatch, player-helper integration, warm reuse, retained-state continuity and the exact preparation-only rehearsal passed. Qualification finished **December 3 at 12:04:27 PM Pacific**; final delivery and prepared-release readback passed at **12:07:24 PM Pacific**. The preparer launched no main research campaign and established no new R14 scientific result or champion.
+
+The latest actual **R13** run has a **verified partial, resumable return at December 3, 5:26:33 AM Pacific**. Its known current-invocation components record **88 new estimators, 44 calibrators and 44 residual fits**, plus **632 estimators, 472 calibrators and 360 residual fits reused**. **This accounting is incomplete; these are known component counts, not certified whole-run totals.** All **1,200 frozen-current application tasks** are durable, with 2,400 prediction ledgers and zero application-task failures. Separately, all **5,808 historical projections** were verified and reused with zero new fits.
+
+The additional frontier's first tranche stopped **before its first fit** because the selective-recovery adapter did not admit the registered optimizer: **0 completed, 52 remaining, one stage failure**. That branch failure remains distinct from the successful legacy application ledger. R14 repairs this adapter path and the engineering-log format; bounded qualification now exercises the actual dispatch and warm-reuse path. It does not retroactively complete the R13 frontier or prove sustained scientific CPU occupancy.
+
+R13's **1,065,528,988-byte return** was reconstructed and verified from **two parts, each no larger than 512 MiB**, with 121 payloads and complete payload readback. **Nine scientific/engineering acceptance gates remain unresolved**, so the verified return is still partial. The newest durable checkpoint is resolved again at owner launch.
+
+R14 registers **284 configurations: 228 retained frontier configurations plus 56 player/availability configurations**. Registration counts are not completed experiments. Canonical selection still uses 2024–25 and 2025–26 only; separate 2026–27 exploratory optimization remains selection-exposed. The hard worker ceiling is 42, the compute guard remains USD 200, and the total wall limit is 24 hours with publication time reserved.
+
+**The public game forecasts remain the saved R11 projection: 311 completed games within 1,226 observed identities.** R13 has recovered a newer 321-completed-game source census; this operational update does not substitute unprojected R13 values, reissue forecasts or change any saved probability, market, score or source clock. Existing JMac cards remain dated R11 projections. Complete current market coverage, current seven-day forecasts and new objective champions require separately verified scientific output.
+<!-- NBA DECEMBER 3 R14 STATUS END -->
+
 
 **R13 is verified preparation for the owner's next research run.** All **943 native engineering tests passed**, with zero failures or errors. Bounded real-source data, fitting, warm reuse, retained-state continuity and memory checks passed. The preparation-only rehearsal passed, and the prepared-release readback was verified **December 2 at 4:41:47 PM Pacific**. The preparer launched no main research campaign. These engineering checks are separate from new scientific results or champion selection.
 

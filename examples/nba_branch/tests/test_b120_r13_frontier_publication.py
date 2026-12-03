@@ -199,7 +199,9 @@ class R13FrontierPublicationTests(unittest.TestCase):
         self.assertNotRegex(payload, r'\b(?:AKIA|ASIA)[A-Z0-9]{16}\b')
 
     def test_preparation_progress_and_science_checkpoint_have_separate_clocks(self):
-        execution = self.status['latest_actual_owner_execution']
+        # Preserve the dated R13-preparation observation of the R12 interruption.
+        historical = self.status['earlier_preparation_execution_statuses'][0]
+        execution = historical['latest_actual_owner_execution']
         self.assertNotIn('latest_checkpoint_observed_at_utc', execution)
         checkpoint = datetime.fromisoformat(execution['latest_durable_scientific_checkpoint_at_utc'].replace('Z', '+00:00'))
         progress = datetime.fromisoformat(execution['last_runtime_component_progress_at_utc'].replace('Z', '+00:00'))
@@ -212,6 +214,33 @@ class R13FrontierPublicationTests(unittest.TestCase):
         self.assertIs(prepared['engineering_fits_are_campaign_results'], False)
         self.assertEqual(prepared['new_main_campaign_results'], 0)
         self.assertEqual(prepared['new_canonical_or_exploratory_champions'], 0)
+
+    def test_current_status_preserves_partial_science_and_dated_forecasts(self):
+        prepared = self.status['prepared_release']
+        current = self.status['latest_actual_owner_execution']
+        self.assertEqual(prepared['release'], 'B120 R14')
+        self.assertEqual(current['release'], 'B120 R13')
+        self.assertFalse(prepared['main_owner_campaign_launched_by_preparer'])
+        self.assertFalse(current['execution_complete'])
+        self.assertFalse(current['known_component_fit_counts']['fit_counts_complete'])
+        self.assertEqual(current['frozen_current_application']['failed_tasks'], 0)
+        self.assertEqual(current['registered_frontier_first_tranche']['stage_failures'], 1)
+        self.assertEqual(current['registered_frontier_first_tranche']['completed_tasks'], 0)
+        self.assertTrue(current['return_integrity']['full_payload_readback_verified'])
+        self.assertEqual(len(current['unresolved_acceptance_gate_ids']), 9)
+        self.assertFalse(current['new_R13_forecast_values_published_in_this_status_update'])
+        basis = self.status['published_forecast_basis']
+        self.assertEqual(basis['release'], 'B120 R11')
+        self.assertEqual(basis['completed_games'], self.board['completed_count'])
+        historical = self.status['earlier_preparation_execution_statuses'][0]
+        self.assertEqual(basis, historical['published_forecast_basis'])
+        archived = json.loads((self.root / 'tracks/nba/reports/b120_r13_preparation_status.json').read_bytes())
+        self.assertEqual(historical, archived)
+        self.assertEqual(current['current_source_inventory']['completed_games'], 321)
+        self.assertIn('R14 prepared and qualified', self.html)
+        self.assertIn('full fit accounting remains incomplete', self.html)
+        self.assertEqual(self.status['research_scope']['registered_configurations'], 284)
+        self.assertFalse(self.status['research_scope']['registered_configurations_are_completed_experiments'])
 
     def test_later_injury_context_remains_separate_from_saved_forecasts(self):
         context = self.board['injury_context']
@@ -319,3 +348,4 @@ console.log('PASS_PUBLIC_RENDERER_BOUNDARIES');
 
 if __name__ == '__main__':
     unittest.main()
+
