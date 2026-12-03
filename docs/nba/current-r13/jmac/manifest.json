@@ -1,6 +1,5 @@
 {
   "schema": "NBA_R13_JMAC_RENDERED_CARD_MANIFEST_V1",
-  "source_filename": "NBA_R13_JMAC_T60_UPCOMING.json",
   "source_pin": {
     "bytes": 26818,
     "sha256": "c6600893832b2cd47ec832855fb87ebe1758263c03b34453250ff31bb2eff7dc"
@@ -180,5 +179,9 @@
       "winner_model": "Golden State Warriors",
       "point_model_leader": "New Orleans Pelicans"
     }
-  ]
+  ],
+  "retained_private_source_name": "NBA_R13_JMAC_T60_UPCOMING.json",
+  "source_pin_scope": "Hash of the retained private rendering input; not a missing public source download.",
+  "source_generation_files_published": false,
+  "public_rounded_projection": "../projection.json"
 }
