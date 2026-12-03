@@ -3,7 +3,7 @@
 
 R9 passed 1,947 native tests and its verified upload/bootstrap check. Its 148 diagnostic fit units and 147 optimizer calls are engineering evidence; the main research campaign awaits owner launch. The registered side campaign contains 224 configurations and up to 896 chronological fit slots, not completed new research.
 
-The latest R8 execution completed 600 new estimator/fold components and reused 16 fitted units, with zero failed fit components. Canonical winner selection scored 191/285 in 2024 and 192/285 in 2025 (383/570, 67.19%) on its selection population. The separate 2026 exploratory winner selection scored 124/179 (69.27%) and remains selection-exposed. These are winner scores, not native Kalshi spread/totals accuracy; no 70% target attainment is claimed.
+The latest R8 execution completed 600 new estimator/fold components and reused 16 fitted units, with zero failed fit components. Canonical winner selection scored 191/285 in 2024 and 192/285 in 2025 (383/570, 67.19%) on its selection population. The separate 2026 exploratory winner selection scored 124/179 (69.27%) and remains selection-exposed. These are winner scores, not native Kalshi contract-side accuracy; no 70% target attainment is claimed.
 
 [Research status](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r9/) · [Recovered R8 fourteen-game board](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/) · [Preserved R7 capture and phone sheets](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r7/)
 
