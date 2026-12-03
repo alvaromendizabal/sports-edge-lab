@@ -1,0 +1,290 @@
+{
+  "schema": "fbs.v138.public-weekly-graphics.v1",
+  "source_board_as_of": "2026-12-03T07:56:12.514804Z",
+  "source_evidence_sha256": "6615590d7478b97dcb8653b4a21461561e3a9582ff188db60425d6b22d405c25",
+  "public_data_sha256": "13ce335cfed4b6556908726264c199acc5f1ce264cfd41016a4d0e7f6f833a22",
+  "all_upcoming_games_accounted_for": true,
+  "individual_game_count": 11,
+  "overview_page_count": 4,
+  "publication_status": "PREPARED_LOCAL_ONLY",
+  "assets": [
+    {
+      "png": "assets/fbs-v138-release-story.png",
+      "svg": "assets/fbs-v138-release-story.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "release_status",
+      "game_ids": [],
+      "alt": "V138 release verified: 13 fresh sealed checks plus one source-equivalent prior preparation reuse. Owner execution pending; 48 estimator and 96 calibration components registered in 24 matched residual pairs. No new accuracy claim.",
+      "title": "V138 release and recovery evidence",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 137442,
+      "png_sha256": "4826ee08c4bb3844381334e2e724f0686e6080f807c155320cc766f17d2f862c",
+      "svg_bytes": 4216,
+      "svg_sha256": "05abacf714ee7c9daaefddc193701c3c6e08e695706c9eb03476aaace9088406"
+    },
+    {
+      "png": "assets/fbs-v138-game-01.png",
+      "svg": "assets/fbs-v138-game-01.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401869535"
+      ],
+      "alt": "Jacksonville State at Liberty, Fri Dec 4 · 3:00 PM PST. Saved point winner Liberty by 15.9; total 51.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 159523,
+      "png_sha256": "aff83f70fb777ecd621b870b5d515361b9cf335633a080cb863c8b946f6588f4",
+      "svg_bytes": 4789,
+      "svg_sha256": "743b0bbf1cb4d703ab1f618e4b620de12c385ad469c54e921158ce09b32ee9c3"
+    },
+    {
+      "png": "assets/fbs-v138-game-02.png",
+      "svg": "assets/fbs-v138-game-02.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401869546"
+      ],
+      "alt": "Louisiana Tech at Georgia Southern, Fri Dec 4 · 4:00 PM PST. Saved point winner Louisiana Tech by 1.1; total 50.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 164638,
+      "png_sha256": "9129c3dc06bef9925944ddc0d39a5582806d68132a23e7466820461b84862ded",
+      "svg_bytes": 4821,
+      "svg_sha256": "2fc0d635d68c4dfe12a8aaa1ecc4d66c89a1e3bdf37eeda850fa162d79f98516"
+    },
+    {
+      "png": "assets/fbs-v138-game-03.png",
+      "svg": "assets/fbs-v138-game-03.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401869533"
+      ],
+      "alt": "Texas Tech at Utah, Fri Dec 4 · 5:00 PM PST. Saved point winner Texas Tech by 1.1; total 57.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 157015,
+      "png_sha256": "b5ba944babb8eb619fdd4330b3ae74f7b5866a8239005d7e27100c7a818d9b28",
+      "svg_bytes": 4761,
+      "svg_sha256": "8c4034de94385af0a0c9b447b8b844d0d2b98fc487e357db31c2306e13c8ad73"
+    },
+    {
+      "png": "assets/fbs-v138-game-04.png",
+      "svg": "assets/fbs-v138-game-04.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401869542"
+      ],
+      "alt": "San Diego State at Boise State, Fri Dec 4 · 5:00 PM PST. Saved point winner Boise State by 16.9; total 59.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 167680,
+      "png_sha256": "2b36ceb407b2126ecc0b0b3b088ca48127f7976866bd447d7d321704159099c3",
+      "svg_bytes": 4802,
+      "svg_sha256": "ec0e98a1fe33eea85511eeb9c96b05f7c4bc64395d83a3f6405d05e162f5f6e2"
+    },
+    {
+      "png": "assets/fbs-v138-game-05.png",
+      "svg": "assets/fbs-v138-game-05.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401874049"
+      ],
+      "alt": "North Dakota State at New Mexico, Fri Dec 4 · 6:00 PM PST. Saved point winner New Mexico by 11.9; total 43.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 168480,
+      "png_sha256": "af2bc399eb12423f5fb335833a4f1dc4caae76b3cf99edadf7b463f0ba34e99d",
+      "svg_bytes": 4805,
+      "svg_sha256": "e58fd8f7e53a7d22d7ab2b51bbee5ed32e56bb5e941eb15f86e25d09ed6ffc4a"
+    },
+    {
+      "png": "assets/fbs-v138-game-06.png",
+      "svg": "assets/fbs-v138-game-06.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401858318"
+      ],
+      "alt": "Wake Forest at Miami, Sat Dec 5 · 9:00 AM PST. Saved point winner Wake Forest by 2.1; total 54.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 164421,
+      "png_sha256": "a496592fcdbc7be0a7e84c3e606a58abd8b02c55cde7005b1154fcc5ff3b2a27",
+      "svg_bytes": 4770,
+      "svg_sha256": "15d22b066d387d4b4f7f0fc1a2ca8de8c0cc87b74ccce9d24e8709b7dfe0df8e"
+    },
+    {
+      "png": "assets/fbs-v138-game-07.png",
+      "svg": "assets/fbs-v138-game-07.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401869536"
+      ],
+      "alt": "Toledo at Buffalo, Sat Dec 5 · 9:00 AM PST. Saved point winner Toledo by 7.1; total 47.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 155138,
+      "png_sha256": "a90cc5a336040f4ef19e93a6eaa2c202d08aec85fdbb34805f6d6cd6fe8e02f6",
+      "svg_bytes": 4747,
+      "svg_sha256": "6f5d60a1f02f3584e3eee83a6159df270c3187149acf184645743bdb8dd2a2d9"
+    },
+    {
+      "png": "assets/fbs-v138-game-08.png",
+      "svg": "assets/fbs-v138-game-08.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401869545"
+      ],
+      "alt": "Texas at Georgia, Sat Dec 5 · 1:00 PM PST. Saved point winner Georgia by 18.9; total 47.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 163265,
+      "png_sha256": "8fbdc76e76c649e697726aa3a06c6612d88e9b34e052b61bad5953962c3a0d3d",
+      "svg_bytes": 4750,
+      "svg_sha256": "b0b208b395d0ea8f93c650d35f04da0a9cbd9fede96b3d7df21e95513260d43c"
+    },
+    {
+      "png": "assets/fbs-v138-game-09.png",
+      "svg": "assets/fbs-v138-game-09.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401869532"
+      ],
+      "alt": "North Texas at UTSA, Sat Dec 5 · 5:00 PM PST. Saved point winner UTSA by 9.9; total 55.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 155601,
+      "png_sha256": "b166573c58d72785e6ba4aec7ec06d2a67df30b48771aec8df2e891d6ad391bf",
+      "svg_bytes": 4749,
+      "svg_sha256": "9560a9b981646d1ac8e3ea05e19cb5181c53718bb02f76044871fd2c6bbe1fd8"
+    },
+    {
+      "png": "assets/fbs-v138-game-10.png",
+      "svg": "assets/fbs-v138-game-10.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401869534"
+      ],
+      "alt": "UCLA at Indiana, Sat Dec 5 · 5:00 PM PST. Saved point winner Indiana by 17.9; total 46.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 152054,
+      "png_sha256": "5db1d68f88cb8324cbfb9733f8b0501e1ce608afcaeddff1a75667b7ec9f2ec3",
+      "svg_bytes": 4779,
+      "svg_sha256": "23dd6f8d2724fbb02f3f66eaca3dd1f68899d408d24cff8e59697c1045613b46"
+    },
+    {
+      "png": "assets/fbs-v138-game-11.png",
+      "svg": "assets/fbs-v138-game-11.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "individual_game",
+      "game_ids": [
+        "401862844"
+      ],
+      "alt": "Navy at Army, Sat Dec 12 · 12:00 PM PST. Saved point winner Navy by 0.1; total 50.1. Winner and spread probabilities held. 2026 selection-exposed; early horizon unvalidated. Board Dec 2 · 11:56 PM PST.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 152667,
+      "png_sha256": "fd019b62121b843ce2dbe47e9c068a7448072cd33783d3430af7b36edd1b291f",
+      "svg_bytes": 4766,
+      "svg_sha256": "5946eba027b8dbff0edb09afe06aa4a47ad54503bdc0c816cf49372d26792156"
+    },
+    {
+      "png": "assets/fbs-v138-weekly-01.png",
+      "svg": "assets/fbs-v138-weekly-01.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "weekly_overview",
+      "game_ids": [
+        "401869535",
+        "401869546",
+        "401869533"
+      ],
+      "alt": "FBS upcoming saved research, page 1 of 4. 3 games, every upcoming game retained across four cards. Winner and spread probabilities are held; totals retain an unvalidated early horizon.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 178976,
+      "png_sha256": "20b2aac790a80f25406243920a7d44e3a4f0e4537aa567dca8ec489433f6e17a",
+      "svg_bytes": 4997,
+      "svg_sha256": "1bdaa3bb73728108b83b84fc2130ae0bba112fb50f94d0f3010a51000fbe24b0"
+    },
+    {
+      "png": "assets/fbs-v138-weekly-02.png",
+      "svg": "assets/fbs-v138-weekly-02.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "weekly_overview",
+      "game_ids": [
+        "401869542",
+        "401874049",
+        "401858318"
+      ],
+      "alt": "FBS upcoming saved research, page 2 of 4. 3 games, every upcoming game retained across four cards. Winner and spread probabilities are held; totals retain an unvalidated early horizon.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 191078,
+      "png_sha256": "1aff409c832743af42aaf209349df2117f6aeaccb214f8e8968381519fd231ea",
+      "svg_bytes": 5001,
+      "svg_sha256": "db13bab907710614b0739f59efe2bbd42da4d48a766ba1ce4ca81061ca4744b1"
+    },
+    {
+      "png": "assets/fbs-v138-weekly-03.png",
+      "svg": "assets/fbs-v138-weekly-03.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "weekly_overview",
+      "game_ids": [
+        "401869536",
+        "401869545",
+        "401869532"
+      ],
+      "alt": "FBS upcoming saved research, page 3 of 4. 3 games, every upcoming game retained across four cards. Winner and spread probabilities are held; totals retain an unvalidated early horizon.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 178845,
+      "png_sha256": "903aabc6f1f30304b2b98d3a1992de34f54a8bac53e43cb94da47e38de95b7ba",
+      "svg_bytes": 4944,
+      "svg_sha256": "dbe7d86cd0383f6c778203b12aeaae7964fd95566b8d1e52e538dc5c132a9bcd"
+    },
+    {
+      "png": "assets/fbs-v138-weekly-04.png",
+      "svg": "assets/fbs-v138-weekly-04.svg",
+      "width": 1080,
+      "height": 1920,
+      "kind": "weekly_overview",
+      "game_ids": [
+        "401869534",
+        "401862844"
+      ],
+      "alt": "FBS upcoming saved research, page 4 of 4. 2 games, every upcoming game retained across four cards. Winner and spread probabilities are held; totals retain an unvalidated early horizon.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 29,
+      "png_bytes": 153645,
+      "png_sha256": "ff6d26540516b070c6e969299817ad4038e9acf5854db8b8f6ab7cd4c1c771e8",
+      "svg_bytes": 4544,
+      "svg_sha256": "835100ffb828be9f50be9676671e504d9269e4fdf84516494c2cdd9498112d10"
+    }
+  ]
+}

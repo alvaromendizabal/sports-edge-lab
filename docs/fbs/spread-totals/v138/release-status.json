@@ -1,0 +1,275 @@
+{
+  "schema": "fbs.spread-totals.public-readiness.v138",
+  "owner": "FBS",
+  "product": "Spread & Totals",
+  "status_as_of_utc": "2026-12-03T09:43:50.484115+00:00",
+  "release": {
+    "label": "V138",
+    "status": "QUALIFIED_AWAITING_OWNER_EXECUTION",
+    "owner_research_launched": false,
+    "new_owner_base_fits": 0,
+    "new_owner_calibrator_fits": 0,
+    "new_owner_champions": 0,
+    "executable_sha256": "749d5e690289e3ee7def88ad6679d6aead4b47a758d3a4c05196eac6d249e103",
+    "executable_bytes": 414206876,
+    "full_aws_object_download_verified": true
+  },
+  "qualification": {
+    "exact_sealed_passes": 13,
+    "reused_source_equivalent_preparation_passes": 1,
+    "total_evidence_items": 14,
+    "report_sha256": "2c2e1ad598dabdd33313529fda2e77aac60b6c2660a89f29c4f9e7cfbc20728c",
+    "stages": [
+      {
+        "name": "sealed_source_self_test",
+        "exit_code": 0,
+        "elapsed_seconds": 23.2,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "ce4cf0cbf8c737dc4d33b7be9349ccfb4db9029028fc751b8213f9fb5d5652b1"
+      },
+      {
+        "name": "supervised_startup_check",
+        "exit_code": 0,
+        "elapsed_seconds": 7.641,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "7a5cc137200a0d02efc0159b6c95b661252946f5391fc7118dea71f99ef3d555"
+      },
+      {
+        "name": "exact_runtime_launch_check",
+        "exit_code": 0,
+        "elapsed_seconds": 5.823,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "de64ad4e43f7636ec61508db2bb17da95a99cabd3eb92f313de9c74bbab7946b"
+      },
+      {
+        "name": "preparation_memory_and_authenticated_wait_regression",
+        "exit_code": 0,
+        "elapsed_seconds": 1.115,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "7f39b97b1849b2273226521b52f09e5839910677c7a628b56bd3b104078c0280"
+      },
+      {
+        "name": "cold_control_restoration_and_count_regression",
+        "exit_code": 0,
+        "elapsed_seconds": 3.018,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "ca84f491ab94dc6f5db5c6ac4cd7e649b87b15d9184ac8cb6b6592671230a896"
+      },
+      {
+        "name": "registered_branch_custody_progress_guardian_integration",
+        "exit_code": 0,
+        "elapsed_seconds": 2.517,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "9969df347db94aac70e24e6a3817e6dd42d96ef4f2d0d01938be40cce2c1222c"
+      },
+      {
+        "name": "market_residual_scientific_and_recovery_regression",
+        "exit_code": 0,
+        "elapsed_seconds": 8.575,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "b5178f404776fa7837b7361b08eed7b58439ecaf4ae4d14050d9e408efec5f63"
+      },
+      {
+        "name": "market_residual_cold_custody_regression",
+        "exit_code": 0,
+        "elapsed_seconds": 4.77,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "a888823d1541a00ed1afc41d817fbce772070f1a50bd22979e387682957e3f73"
+      },
+      {
+        "name": "market_residual_guarded_runtime_and_live_progress",
+        "exit_code": 0,
+        "elapsed_seconds": 6.473,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "7e34a808622f7d9bab33b0657ae90f982a95863134c6a0cc65d35acb9dff03f3"
+      },
+      {
+        "name": "market_residual_production_typed_recovery_and_return_closure",
+        "exit_code": 0,
+        "elapsed_seconds": 5.171,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "daaba45334594411dfdd193bfee81964782f7a69411a7f97ed1ee5abf70214b2"
+      },
+      {
+        "name": "market_residual_typed_cold_warm_and_label_isolation",
+        "exit_code": 0,
+        "elapsed_seconds": 19.574,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "27372de5998aa1a61a6787b8796dbf7039dc541dc9362e815f0a5f4e5f901a26"
+      },
+      {
+        "name": "actual_9538_row_preparation_and_reuse",
+        "exit_code": 0,
+        "elapsed_seconds": 256.925,
+        "timed_out": false,
+        "mode": "SOURCE_EQUIVALENT_PRIOR_ACTUAL_PREPARATION_REUSED",
+        "log_sha256": "af502cf2106cce3d8fd1a590b1392b9742c33dae40917ab266bc7053faa3deba"
+      },
+      {
+        "name": "actual_cached_market_anchor_compatibility",
+        "exit_code": 0,
+        "elapsed_seconds": 46.677,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "4de3b7810b49270f9772c94f4545e6a7345bc91ad3816415b51e8fa1d52e5587"
+      },
+      {
+        "name": "actual_completed_receipt_custody",
+        "exit_code": 0,
+        "elapsed_seconds": 33.926,
+        "timed_out": false,
+        "mode": "EXACT_SEALED_CANDIDATE_EXECUTION",
+        "log_sha256": "5ff92ee862a26d3dec8d0343cd9ec6a7b0f6ea70a7c4cc9e729b1924af4cb6c7"
+      }
+    ],
+    "preparation_retry_status": "BLOCKED_AT_INITIAL_RESOURCE_ADMISSION",
+    "preparation_refusal_is_a_historical_observation": true,
+    "free_resources_currently_certified": false,
+    "fourteen_fresh_passes_claimed": false,
+    "full_campaign_acceptance_claimed": false,
+    "production_180_second_75_percent_occupancy_pass_claimed": false,
+    "fixture": {
+      "synthetic_fixture_only": true,
+      "fixture_games": 116,
+      "first_new_base_model_fits": 48,
+      "first_new_calibrator_fits": 96,
+      "warm_new_base_model_fits": 0,
+      "warm_new_calibrator_fits": 0,
+      "warm_reused_completed_jobs": 48,
+      "canonical_registry_unchanged_after_2026_outcome_mutation": true,
+      "changed_2026_outcomes_do_not_refit_any_estimator_or_calibrator": true,
+      "real_work_75_percent_gate_qualified": false
+    },
+    "actual_anchor_source_check": {
+      "status": "PASS_CACHED_INPUT_COMPATIBILITY",
+      "provider_requests": 0,
+      "historical_downloads": 0,
+      "new_model_fits": 0,
+      "all_production_fold_cohorts_admissible": true,
+      "elapsed_seconds": 45.249,
+      "frontier_complete_authority_granted": false,
+      "sha256": "a1a706461e322d9c9591441efc1a4262a2ff62a070062691721203046ef6cd77"
+    }
+  },
+  "recovery": {
+    "latest_owner_release": "V137",
+    "latest_status": "INTERRUPTED_RESUMABLE_V13",
+    "latest_new_base_fits": 0,
+    "latest_new_calibrator_fits": 0,
+    "latest_saved_state_reuses": 8,
+    "latest_selected_role_prediction_rows": 9020,
+    "prediction_rows_are_unique_games": false,
+    "latest_frontier_meta_dispatched": false,
+    "observed_owner_stop_utc": "2026-12-03T08:13:08.192515Z",
+    "prior_v136_observed_base_fits": 282,
+    "prior_v136_observed_calibrators": 564,
+    "prior_v136_observed_completed_jobs": 282,
+    "prior_work_is_launch_reuse_authority": false,
+    "previous_verified_return": "V131 partial",
+    "checkpoint_resolved_again_at_launch": true
+  },
+  "campaign": {
+    "status": "REGISTERED_AWAITING_OWNER_EXECUTION",
+    "retained_policy_jobs": 522,
+    "retained_base_fit_ceiling": 558,
+    "retained_calibration_ceiling": 1044,
+    "meta_learned_ensemble_ceiling": 96,
+    "meta_calibrator_ceiling": 270,
+    "meta_component_ceiling": 366,
+    "meta_fixed_controls_not_fits": 90,
+    "residual_matched_pairs": 24,
+    "residual_base_ceiling": 48,
+    "residual_calibration_ceiling": 96,
+    "combined_optimizer_ceiling": 2112,
+    "worker_hard_cap": 42,
+    "native_threads_per_worker": 1,
+    "compute_guard_usd": 200,
+    "canonical_validation_seasons": [
+      2024,
+      2025
+    ],
+    "canonical_test_season": 2026,
+    "exploratory_validation_season": 2026,
+    "weight_sensitivity": [
+      [
+        50,
+        50
+      ],
+      [
+        40,
+        60
+      ],
+      [
+        30,
+        70
+      ],
+      [
+        20,
+        80
+      ],
+      [
+        10,
+        90
+      ]
+    ],
+    "target_side_accuracy": 0.7,
+    "target_achieved_claimed": false
+  },
+  "publication": {
+    "source_state": "PREPARED_AT_BUILD_TIME",
+    "deployment_state": "RECORDED_IN_SEPARATE_PUBLICATION_RECEIPT",
+    "site_origin": "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site",
+    "preserved_prior_version": 66,
+    "new_forecasts_created_by_publication": 0,
+    "provider_requests_by_publication": 0,
+    "status_scope": "BUILD_TIME_METADATA; HOSTING_AND_GITHUB_RESULTS_RECORDED_SEPARATELY"
+  },
+  "evidence": [
+    {
+      "label": "Verified executable",
+      "sha256": "749d5e690289e3ee7def88ad6679d6aead4b47a758d3a4c05196eac6d249e103"
+    },
+    {
+      "label": "Native release verification",
+      "sha256": "076ac2095030d0f12e890a1348c76d8fd8100c7d41fe9f117ad3c173b73a7be9"
+    },
+    {
+      "label": "Exact qualification and explicit reuse",
+      "sha256": "2c2e1ad598dabdd33313529fda2e77aac60b6c2660a89f29c4f9e7cfbc20728c"
+    },
+    {
+      "label": "Typed synthetic residual check",
+      "sha256": "7862f0f179d9207d9d653f29aced168d46904ab658e80458b0ca5d53e09895ea"
+    },
+    {
+      "label": "Actual cached market-anchor compatibility",
+      "sha256": "a1a706461e322d9c9591441efc1a4262a2ff62a070062691721203046ef6cd77"
+    },
+    {
+      "label": "Recovered exact all-game board",
+      "sha256": "6615590d7478b97dcb8653b4a21461561e3a9582ff188db60425d6b22d405c25"
+    }
+  ],
+  "retained_snapshot": {
+    "source_release": "V137",
+    "source_as_of_utc": "2026-12-03T07:56:12.514804Z",
+    "public_data_sha256": "6e3f73958b23b16db6475567e602a529441b781873eeb787b6e7f388f89143aa",
+    "public_compressed_file_sha256": "d77d6bbf152fc4173fb048d26e2081f178a8fe2dfc4012019640d58dba29facc",
+    "native_board_sha256": "6615590d7478b97dcb8653b4a21461561e3a9582ff188db60425d6b22d405c25",
+    "model_scorecard_cohort_games": 824,
+    "model_scorecard_as_of_utc": "2026-11-26T22:13:36.446763Z",
+    "schedule_label_projection_sha256": "687d7e7435eba426cf28780a05f94a43bb3e99d9bee5b0d4b32b23fc37f03ff7",
+    "source_capture_utc": "2026-12-03T07:56:09.392206Z"
+  }
+}
