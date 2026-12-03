@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+<title id="title">FBS V137 research release status</title>
+<desc id="desc">Sports Edge Lab FBS V137 release status as of December 2, 2026 Pacific. The prior V136 execution recorded 282 completed base fits preserved in resumable checkpoints. V137 registers 366 learned calibration, blending and stacking components for future owner execution. Eleven of eleven native qualification checks passed, and the executable passed full S3 readback. Research is incomplete and no accuracy gains are claimed.</desc>
+<rect width="1080" height="1920" fill="#F6F3E8"/>
+<rect x="64" y="64" width="44" height="44" rx="9" fill="#142D2A"/>
+<line x1="73" y1="75" x2="99" y2="75" stroke="#D7F29C" stroke-width="2"/>
+<line x1="73" y1="86" x2="99" y2="86" stroke="#D7F29C" stroke-width="2"/>
+<line x1="73" y1="97" x2="99" y2="97" stroke="#D7F29C" stroke-width="2"/>
+<text x="128" y="89" font-family="Open Sans, sans-serif" font-size="29" font-weight="700" fill="#142D2A">SPORTS EDGE LAB</text>
+<text x="838" y="88" font-family="Open Sans, sans-serif" font-size="27" font-weight="600" fill="#566B61">FBS / V137</text>
+<rect x="48" y="154" width="984" height="434" rx="30" fill="#142D2A"/>
+<text x="90" y="216" font-family="Open Sans, sans-serif" font-size="27" font-weight="600" fill="#D7F29C">RESEARCH RELEASE</text>
+<text x="86" y="332" font-family="Open Sans Condensed, sans-serif" font-size="104" font-weight="700" fill="#F6F3E8">FBS research.</text>
+<text x="86" y="447" font-family="Open Sans Condensed, sans-serif" font-size="104" font-weight="700" fill="#F6F3E8">Ready to run.</text>
+<text x="92" y="532" font-family="Open Sans, sans-serif" font-size="25" font-weight="600" fill="#D7F29C">DECEMBER 2, 2026 · PACIFIC SNAPSHOT</text>
+<text x="68" y="657" font-family="Open Sans, sans-serif" font-size="29" font-weight="700" fill="#566B61">RECOVERED WORK + NEW EXPERIMENTS</text>
+<rect x="64" y="698" width="952" height="292" rx="24" fill="#FFFEFA"/>
+<text x="100" y="748" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" fill="#566B61">PRIOR V136 EXECUTION</text>
+<text x="94" y="869" font-family="Open Sans Condensed, sans-serif" font-size="128" font-weight="700" fill="#142D2A">282</text>
+<text x="325" y="821" font-family="Open Sans, sans-serif" font-size="39" font-weight="700" fill="#142D2A">completed base fits</text>
+<text x="326" y="869" font-family="Open Sans, sans-serif" font-size="30" font-weight="400" fill="#566B61">recorded in saved checkpoints</text>
+<text x="100" y="954" font-family="Open Sans, sans-serif" font-size="29" font-weight="400" fill="#566B61">Preserved for recovery; the campaign remains partial.</text>
+<rect x="64" y="1020" width="952" height="292" rx="24" fill="#D7F29C"/>
+<text x="100" y="1070" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" fill="#142D2A">NEW V137 REGISTRATION</text>
+<text x="94" y="1191" font-family="Open Sans Condensed, sans-serif" font-size="128" font-weight="700" fill="#142D2A">366</text>
+<text x="325" y="1143" font-family="Open Sans, sans-serif" font-size="39" font-weight="700" fill="#142D2A">learned components</text>
+<text x="326" y="1191" font-family="Open Sans, sans-serif" font-size="29" font-weight="400" fill="#142D2A">calibration, blending and stacking</text>
+<text x="100" y="1276" font-family="Open Sans, sans-serif" font-size="29" font-weight="400" fill="#142D2A">Planned fits. Results will follow the owner execution.</text>
+<line x1="68" y1="1366" x2="1012" y2="1366" stroke="#CDD5C4" stroke-width="2"/>
+<text x="70" y="1422" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" fill="#566B61">QUALIFICATION</text>
+<text x="70" y="1505" font-family="Open Sans Condensed, sans-serif" font-size="77" font-weight="700" fill="#142D2A">11 / 11</text>
+<text x="311" y="1492" font-family="Open Sans, sans-serif" font-size="37" font-weight="600" fill="#142D2A">native checks passed</text>
+<text x="72" y="1579" font-family="Open Sans, sans-serif" font-size="32" font-weight="400" fill="#566B61">Executable verified by full S3 readback.</text>
+<line x1="68" y1="1621" x2="1012" y2="1621" stroke="#CDD5C4" stroke-width="2"/>
+<text x="72" y="1688" font-family="Open Sans, sans-serif" font-size="29" font-weight="400" fill="#566B61">Predictive performance remains to be evaluated. Counts above</text>
+<text x="72" y="1730" font-family="Open Sans, sans-serif" font-size="29" font-weight="400" fill="#566B61">describe preserved work and registered research, not accuracy</text>
+<text x="72" y="1772" font-family="Open Sans, sans-serif" font-size="29" font-weight="400" fill="#566B61">improvements.</text>
+<text x="72" y="1853" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" fill="#142D2A">SNAPSHOT STATUS  /  OWNER LAUNCH FOLLOWS</text>
+</svg>

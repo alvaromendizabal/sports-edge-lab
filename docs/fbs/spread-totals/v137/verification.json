@@ -1,0 +1,52 @@
+{
+  "schema": "fbs.v137.public-dashboard-verification.v1",
+  "owner": "FBS",
+  "new_scientific_fits": 0,
+  "html_sha256": "92aed62d65c1e0e91aaae4acfce6583fa5b42a65f185c627dbc9b1a2a8496141",
+  "public_board_file_sha256": "f8bb863d9d3da1e115ac7b6e7ec9fd734567fe1a7536ea6192633833b5e4da20",
+  "local_fbs_suite": {
+    "tests_run": 442,
+    "passed": 436,
+    "skipped": 6,
+    "failures": 0,
+    "errors": 0,
+    "skip_reason": "Existing native compatibility tests require optional packages installed by their dedicated workflow.",
+    "before_added_schedule_assertion": true
+  },
+  "focused_v137_tests_after_schedule_enrichment": {
+    "tests_run": 8,
+    "passed": 8,
+    "skipped": 0,
+    "failures": 0
+  },
+  "javascript_syntax": "PASS",
+  "independent_scientific_review": "PASS_AFTER_CORRECTING_M03_UNVERIFIED_RECEIPT_COUNTS",
+  "desktop_browser": {
+    "rendered": true,
+    "game_filters": "PASS",
+    "fallback_detail": "PASS",
+    "model_denominators": "PASS",
+    "phone_card_gallery": "PASS"
+  },
+  "mobile_browser": {
+    "rendered": true,
+    "iframe_css_width": 390,
+    "iframe_css_height": 844,
+    "page_client_width": 375,
+    "page_scroll_width": 375,
+    "search": "PASS",
+    "held_winner_detail": "PASS",
+    "conference_filter_after_enrichment": "PASS"
+  },
+  "source_and_data_checks": {
+    "all_games": 902,
+    "upcoming_games": 11,
+    "all_upcoming_winner_probabilities_held": true,
+    "unqualified_contract_probabilities_suppressed": 540,
+    "qualified_total_probabilities_retained": 171,
+    "schedule_labels_complete": true,
+    "graphics_upcoming_identity_and_value_join": "PASS",
+    "private_recipe_and_path_scan": "PASS"
+  },
+  "publication_status": "SOURCE_PREPARED_DEPLOYMENT_REQUIRES_SEPARATE_NATIVE_RECEIPT"
+}

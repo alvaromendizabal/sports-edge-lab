@@ -1,0 +1,258 @@
+{
+  "schema": "fbs.v137.public-weekly-graphics.v1",
+  "source_evidence_sha256": "0a8659513dde06cf908529733842e71b1dd7f168f6cc901dd70fba9d949fce6f",
+  "source_board_as_of": "2026-12-03T00:59:16.513747Z",
+  "public_data_sha256": "2a5ae9b710038c5a13bdf212e4040f04c6fd28b0b388a932b1d475ac4e340d62",
+  "all_upcoming_games_accounted_for": true,
+  "individual_game_count": 11,
+  "overview_page_count": 3,
+  "publication_status": "PREPARED_LOCAL_ONLY",
+  "assets": [
+    {
+      "png": "assets/fbs-v137-game-01.png",
+      "svg": "assets/fbs-v137-game-01.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401869535"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 1 of 11. Fri Dec 4 \u00b7 3:00 PM PST. Point winner Liberty by 13.9; point total 51.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 170133,
+      "png_sha256": "731d287ca55947c146b8e73fd192b8d4d69c45ea1fa96898345e5fe02eeb116c",
+      "svg_bytes": 5415,
+      "svg_sha256": "9b257d30fe15f5dc780847578ba9759ba78159278bb41b18cb24e24c0cf781ec"
+    },
+    {
+      "png": "assets/fbs-v137-game-02.png",
+      "svg": "assets/fbs-v137-game-02.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401869546"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 2 of 11. Fri Dec 4 \u00b7 4:00 PM PST. Point winner Louisiana Tech by 1.1; point total 50.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 177216,
+      "png_sha256": "71bde2c44f8770f071bcf2eaaec7463ddccf438ad187d2e733e98a1e939a82f6",
+      "svg_bytes": 5449,
+      "svg_sha256": "bfcf337ac551aff59c814173226698e36f87e9bf08296af65909b561e7ae122c"
+    },
+    {
+      "png": "assets/fbs-v137-game-03.png",
+      "svg": "assets/fbs-v137-game-03.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401869533"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 3 of 11. Fri Dec 4 \u00b7 5:00 PM PST. Point winner Texas Tech by 1.1; point total 57.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 168054,
+      "png_sha256": "479ebf7f51d8f03db01976922fc49d6b1fc37cd559d517f537c7dae78f3ca62e",
+      "svg_bytes": 5393,
+      "svg_sha256": "c2c681df874d70e8d7fc7e775d652aa887f6af42d58148620a5fd7baa69c52a1"
+    },
+    {
+      "png": "assets/fbs-v137-game-04.png",
+      "svg": "assets/fbs-v137-game-04.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401869542"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 4 of 11. Fri Dec 4 \u00b7 5:00 PM PST. Point winner Boise State by 16.9; point total 59.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 178262,
+      "png_sha256": "e4277709f0c4cbc94c617a74ec496dd70ff55873f0baecc273552f4c329a35b9",
+      "svg_bytes": 5430,
+      "svg_sha256": "2b8cd024b21aacbc21f3500a0b70ae02dca0116e7a196887bdbd58f63a6b19a1"
+    },
+    {
+      "png": "assets/fbs-v137-game-05.png",
+      "svg": "assets/fbs-v137-game-05.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401874049"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 5 of 11. Fri Dec 4 \u00b7 6:00 PM PST. Point winner New Mexico by 11.9; point total 43.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 179340,
+      "png_sha256": "c9b9ac780abb00b6a9702e909bcead0bcb3bc20e7f008f3a7a06b3700399daf0",
+      "svg_bytes": 5430,
+      "svg_sha256": "a46873fdefcfa8f28ba4fbf01790e3023a682f7cd39a29f94ea1b030e6313433"
+    },
+    {
+      "png": "assets/fbs-v137-game-06.png",
+      "svg": "assets/fbs-v137-game-06.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401858318"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 6 of 11. Sat Dec 5 \u00b7 9:00 AM PST. Point winner Wake Forest by 2.1; point total 54.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 174905,
+      "png_sha256": "c6d2d22385df62f8b56436d4656f9f338c836e2ec3812550f58d6ad3d6d6d84d",
+      "svg_bytes": 5401,
+      "svg_sha256": "7ae31b7d229a477a4cb02196ec28224afccfaa127afeacdb450956c11b23b2a3"
+    },
+    {
+      "png": "assets/fbs-v137-game-07.png",
+      "svg": "assets/fbs-v137-game-07.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401869536"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 7 of 11. Sat Dec 5 \u00b7 9:00 AM PST. Point winner Toledo by 6.1; point total 48.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 166093,
+      "png_sha256": "1536054631f693eb1d0028880598fc15003c2f719de301255d20cd4d56dfd78f",
+      "svg_bytes": 5382,
+      "svg_sha256": "61dd324545dd3e76636c0a7e82cea5763aefa89861a8b8517a2ef366c0409dc1"
+    },
+    {
+      "png": "assets/fbs-v137-game-08.png",
+      "svg": "assets/fbs-v137-game-08.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401869545"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 8 of 11. Sat Dec 5 \u00b7 1:00 PM PST. Point winner Georgia by 18.9; point total 47.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 172893,
+      "png_sha256": "0f7d31c516eac2e16e51a3bdd60821f598b01bd88083e39dc803fa3f26c88709",
+      "svg_bytes": 5388,
+      "svg_sha256": "d46d832c29ca9c07b2a32ddc4b0f235e8f2ec893e4c979145d4503b3af4b944b"
+    },
+    {
+      "png": "assets/fbs-v137-game-09.png",
+      "svg": "assets/fbs-v137-game-09.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401869532"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 9 of 11. Sat Dec 5 \u00b7 5:00 PM PST. Point winner UTSA by 9.9; point total 55.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 164361,
+      "png_sha256": "695321b2e237e06116c75ffe1e3302824ace7623d36e1b634d823ae1837ce1dc",
+      "svg_bytes": 5381,
+      "svg_sha256": "7a5c6ec7e8b23687820cd111a93aab04061e1417db9c1a481d2fb3d12b322960"
+    },
+    {
+      "png": "assets/fbs-v137-game-10.png",
+      "svg": "assets/fbs-v137-game-10.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401869534"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 10 of 11. Sat Dec 5 \u00b7 5:00 PM PST. Point winner Indiana by 17.9; point total 46.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 150468,
+      "png_sha256": "b168d90a0e36101ee644564a0367fd11fce77458538936a2253d16f358f20d91",
+      "svg_bytes": 5249,
+      "svg_sha256": "61e1c0fd41c533b803ef343c9acb36846fd3b6c3b8a1747694432afbec488d21"
+    },
+    {
+      "png": "assets/fbs-v137-game-11.png",
+      "svg": "assets/fbs-v137-game-11.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401862844"
+      ],
+      "kind": "individual_game",
+      "alt": "Game 11 of 11. Sat Dec 12 \u00b7 12:00 PM PST. Point winner Navy by 0.1; point total 50.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 23,
+      "png_bytes": 150449,
+      "png_sha256": "016790b34ea6154570776abb1db309bf84518520d3546f8efbbdffef0fe30676",
+      "svg_bytes": 5239,
+      "svg_sha256": "51f1942603e6ad35fbed59da21a17c16ebeda7def912d68b0b00c5098b9095b2"
+    },
+    {
+      "png": "assets/fbs-v137-weekly-01.png",
+      "svg": "assets/fbs-v137-weekly-01.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401869535",
+        "401869546",
+        "401869533",
+        "401869542"
+      ],
+      "kind": "weekly_overview",
+      "alt": "Page 1 of 3 includes 4 upcoming games, numbered 1 through 4 of 11. Recovered selection-exposed research snapshots, not new V137 fits. Winner and spread probabilities are held; totals have unvalidated early horizons.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 25,
+      "png_bytes": 186166,
+      "png_sha256": "4cfbda42136d82e8bf5257d9054412c706ce1d786065ef2795752aad439401ea",
+      "svg_bytes": 5580,
+      "svg_sha256": "4e570f68d0b86eefff8694501c197238f1fffcb16514114fb201d95798500665"
+    },
+    {
+      "png": "assets/fbs-v137-weekly-02.png",
+      "svg": "assets/fbs-v137-weekly-02.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401874049",
+        "401858318",
+        "401869536",
+        "401869545"
+      ],
+      "kind": "weekly_overview",
+      "alt": "Page 2 of 3 includes 4 upcoming games, numbered 5 through 8 of 11. Recovered selection-exposed research snapshots, not new V137 fits. Winner and spread probabilities are held; totals have unvalidated early horizons.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 25,
+      "png_bytes": 192922,
+      "png_sha256": "b42ff8ff1ac8cad96e6f5fc608af3f71eeb22c780e27962d05add92da5fdf0ec",
+      "svg_bytes": 5540,
+      "svg_sha256": "bbd0e9e4c2217cf910ed33f5e82baf762745c93808c007ace5a5a65799c7e701"
+    },
+    {
+      "png": "assets/fbs-v137-weekly-03.png",
+      "svg": "assets/fbs-v137-weekly-03.svg",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "401869532",
+        "401869534",
+        "401862844"
+      ],
+      "kind": "weekly_overview",
+      "alt": "Page 3 of 3 includes 3 upcoming games, numbered 9 through 11 of 11. Recovered selection-exposed research snapshots, not new V137 fits. Winner and spread probabilities are held; totals have unvalidated early horizons.",
+      "all_text_bounds_verified": true,
+      "minimum_font_pixels": 25,
+      "png_bytes": 167262,
+      "png_sha256": "5b68adf105dc97253ac7230713c5de673fad7baab1c487bbc5d40ebbb03955af",
+      "svg_bytes": 5411,
+      "svg_sha256": "0499933d2bcd388abc8f9531960250d6148a34feb73cd7e025cee009575238b3"
+    }
+  ]
+}
