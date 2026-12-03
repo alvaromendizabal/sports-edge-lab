@@ -1,0 +1,1315 @@
+{
+  "additional_retained_accuracy_role": {
+    "accuracy_pct": 55.245902,
+    "alias": "A01",
+    "brier": 0.318042,
+    "correct": 337,
+    "crps": 23.801332,
+    "current_displayed_probability_role": false,
+    "family": "PyTorch",
+    "full_fit_and_feature_inventory_recovered_in_this_audit": false,
+    "full_selection_manifest_games": 824,
+    "graded": 610,
+    "log_loss": 1.338707,
+    "mae": 30.874527,
+    "native_kalshi_accuracy_claimed": false,
+    "new_v137_champion": false,
+    "role": "RETAINED_HISTORICAL_V118_ACCURACY_SELECTION",
+    "selection_objective": "sportsbook_side_accuracy",
+    "selection_regime": "2026_SELECTION_EXPOSED",
+    "target": "total"
+  },
+  "availability": {
+    "board_both_team_qualified_attachment_games": 0,
+    "board_games": 902,
+    "displayed_model_availability_inputs": 0,
+    "historical_holdings": {
+      "2025_T60_both_after": 46,
+      "2025_T60_both_before": 36,
+      "2025_full_manifest_games": 934,
+      "2026_T60_both_after": 29,
+      "2026_full_manifest_games": 902,
+      "complete_team_reports_after": 101,
+      "complete_team_reports_before": 79,
+      "fixes": [
+        "Exact normalized SAN JOSE STATE title",
+        "Hour-only explicit meridiem publication clocks",
+        "HT timezone mapped to Pacific/Honolulu"
+      ],
+      "historical_continuity_claimed": false,
+      "matched_team_reports_after": 97,
+      "matched_team_reports_before": 77,
+      "missing_is_healthy_claimed": false,
+      "pinned_pdf_count": 14,
+      "prior_to_2025_qualified_games": 0,
+      "replacement_impact_estimated": false
+    },
+    "historical_holdings_source_as_of_utc": "2026-12-02T01:09:17.759826+00:00",
+    "holdings_counts_are_current_board_attachments": false,
+    "player_replacement_impacts_estimated": false,
+    "pre2025_continuity_established": false,
+    "unreported_means_healthy": false
+  },
+  "historical_role_tradeoffs": [
+    {
+      "accuracy_percentage_point_difference": 7.321131,
+      "additional_correct_games_probability_minus_mae_role": 44,
+      "graded_games": 601,
+      "mae_difference_probability_minus_mae_role": 0.957516,
+      "mae_role": "M02",
+      "new_improvement": false,
+      "probability_role": "M01",
+      "scope": "HISTORICAL_ROLE_TRADEOFF_SAME_REPORTED_COHORT_NOT_NEW_REGRADING",
+      "target": "margin"
+    },
+    {
+      "accuracy_percentage_point_difference": 1.803279,
+      "additional_correct_games_probability_minus_mae_role": 11,
+      "graded_games": 610,
+      "mae_difference_probability_minus_mae_role": 0.64797,
+      "mae_role": "M04",
+      "new_improvement": false,
+      "probability_role": "M03",
+      "scope": "HISTORICAL_ROLE_TRADEOFF_SAME_REPORTED_COHORT_NOT_NEW_REGRADING",
+      "target": "total"
+    }
+  ],
+  "historical_selected_roles": [
+    {
+      "alias": "M01",
+      "also_retained_historical_sportsbook_accuracy_role": true,
+      "annual_validation_metric_gap": "THESE_STATES_USE_2024_2025_FOR_FITTING_CALIBRATION_AND_2026_FOR_EXPOSED_SELECTION",
+      "calibration_game_count": 342,
+      "complete_raw_feature_inventory_preserved_privately": true,
+      "current_state_held": true,
+      "evidence_status": "RETAINED_HISTORICAL_SELECTED_ROLE",
+      "exact_config_in_this_public_projection": false,
+      "family": "TensorFlow",
+      "feature_counts": {
+        "availability_effective_feature_count": 0,
+        "availability_effective_missingness_feature_count": 0,
+        "availability_effective_value_feature_count": 0,
+        "availability_feature_influence_established": false,
+        "availability_registered_feature_count": 0,
+        "availability_registered_missingness_feature_count": 0,
+        "availability_registered_value_feature_count": 0,
+        "effective_feature_count": 135,
+        "effective_feature_names_authenticated": true,
+        "game_specific_roof_feature_count": 0,
+        "registered_feature_count": 110,
+        "structural_venue_feature_count": 0,
+        "weather_forecast_feature_count": 0,
+        "weather_interaction_feature_count": 0,
+        "weather_missingness_feature_count": 0,
+        "weather_missingness_is_forecast_value": false,
+        "weather_source_metadata_feature_count": 0
+      },
+      "forecast_role_is_current_full_search_champion": false,
+      "market_kind": "SPORTSBOOK_CONVENTIONAL_PUSH_RULES_NOT_NATIVE_KALSHI",
+      "metric_population": "824_GAME_COMPLETED_SELECTION_COHORT",
+      "metrics": {
+        "accuracy": 0.562396,
+        "accuracy_pct_exact_from_counts": 56.239601,
+        "brier": 0.248103,
+        "correct": 338,
+        "crps": 9.51504,
+        "forecast_games": 824,
+        "full_manifest_completed_games": 824,
+        "log_loss": 0.690485,
+        "mae": 13.312964,
+        "primary_observed_contract_games": 610,
+        "push_refunds": 9,
+        "rmse": 17.161349,
+        "scored_games": 824,
+        "settled_games": 601
+      },
+      "new_v137_champion": false,
+      "nominal_training_horizon_minutes": 60,
+      "optimizer_training_game_count": 1511,
+      "role": "probability_selection",
+      "selected_as_of_utc": "2026-11-26T22:13:36.446763Z",
+      "selection_objective": "binary_brier",
+      "selection_regime": "2026_SELECTION_EXPOSED",
+      "separate_2024_validation_metric": null,
+      "separate_2025_validation_metric": null,
+      "target": "margin",
+      "training_seasons": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "M02",
+      "also_retained_historical_sportsbook_accuracy_role": false,
+      "annual_validation_metric_gap": "THESE_STATES_USE_2024_2025_FOR_FITTING_CALIBRATION_AND_2026_FOR_EXPOSED_SELECTION",
+      "calibration_game_count": 342,
+      "complete_raw_feature_inventory_preserved_privately": true,
+      "current_state_held": false,
+      "evidence_status": "RETAINED_HISTORICAL_SELECTED_ROLE",
+      "exact_config_in_this_public_projection": false,
+      "family": "ExtraTrees",
+      "feature_counts": {
+        "availability_effective_feature_count": 0,
+        "availability_effective_missingness_feature_count": 0,
+        "availability_effective_value_feature_count": 0,
+        "availability_feature_influence_established": false,
+        "availability_registered_feature_count": 0,
+        "availability_registered_missingness_feature_count": 0,
+        "availability_registered_value_feature_count": 0,
+        "effective_feature_count": 353,
+        "effective_feature_names_authenticated": true,
+        "game_specific_roof_feature_count": 0,
+        "registered_feature_count": 255,
+        "structural_venue_feature_count": 0,
+        "weather_forecast_feature_count": 0,
+        "weather_interaction_feature_count": 0,
+        "weather_missingness_feature_count": 0,
+        "weather_missingness_is_forecast_value": false,
+        "weather_source_metadata_feature_count": 0
+      },
+      "forecast_role_is_current_full_search_champion": false,
+      "full_effective_feature_list_preserved_privately": true,
+      "market_kind": "SPORTSBOOK_CONVENTIONAL_PUSH_RULES_NOT_NATIVE_KALSHI",
+      "metric_population": "824_GAME_COMPLETED_SELECTION_COHORT",
+      "metrics": {
+        "accuracy": 0.489185,
+        "accuracy_pct_exact_from_counts": 48.918469,
+        "brier": 0.259764,
+        "correct": 294,
+        "crps": 8.795158,
+        "forecast_games": 824,
+        "full_manifest_completed_games": 824,
+        "log_loss": 0.713877,
+        "mae": 12.355448,
+        "primary_observed_contract_games": 610,
+        "push_refunds": 9,
+        "rmse": 15.620351,
+        "scored_games": 824,
+        "settled_games": 601
+      },
+      "new_v137_champion": false,
+      "nominal_training_horizon_minutes": 60,
+      "optimizer_training_game_count": 1511,
+      "receipt_specific_training_counts_verified": true,
+      "role": "point_center_selection",
+      "selected_as_of_utc": "2026-11-26T22:13:36.446763Z",
+      "selection_objective": "mae",
+      "selection_regime": "2026_SELECTION_EXPOSED",
+      "separate_2024_validation_metric": null,
+      "separate_2025_validation_metric": null,
+      "target": "margin",
+      "training_seasons": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "M03",
+      "also_retained_historical_sportsbook_accuracy_role": false,
+      "annual_validation_metric_gap": "THESE_STATES_USE_2024_2025_FOR_FITTING_CALIBRATION_AND_2026_FOR_EXPOSED_SELECTION",
+      "calibration_game_count": null,
+      "complete_raw_feature_inventory_preserved_privately": true,
+      "current_state_held": false,
+      "evidence_status": "RETAINED_HISTORICAL_SELECTED_ROLE",
+      "exact_config_in_this_public_projection": false,
+      "family": "XGBoost",
+      "feature_counts": {
+        "availability_effective_feature_count": 0,
+        "availability_effective_missingness_feature_count": 0,
+        "availability_effective_value_feature_count": 0,
+        "availability_feature_influence_established": false,
+        "availability_registered_feature_count": 0,
+        "availability_registered_missingness_feature_count": 0,
+        "availability_registered_value_feature_count": 0,
+        "effective_feature_count": 134,
+        "effective_feature_names_authenticated": true,
+        "game_specific_roof_feature_count": 0,
+        "registered_feature_count": 110,
+        "structural_venue_feature_count": 0,
+        "weather_forecast_feature_count": 0,
+        "weather_interaction_feature_count": 0,
+        "weather_missingness_feature_count": 0,
+        "weather_missingness_is_forecast_value": false,
+        "weather_source_metadata_feature_count": 0
+      },
+      "forecast_role_is_current_full_search_champion": false,
+      "market_kind": "SPORTSBOOK_CONVENTIONAL_PUSH_RULES_NOT_NATIVE_KALSHI",
+      "metric_population": "824_GAME_COMPLETED_SELECTION_COHORT",
+      "metrics": {
+        "accuracy": 0.503279,
+        "accuracy_pct_exact_from_counts": 50.327869,
+        "brier": 0.254639,
+        "correct": 307,
+        "crps": 9.368939,
+        "forecast_games": 824,
+        "full_manifest_completed_games": 824,
+        "log_loss": 0.704608,
+        "mae": 13.252161,
+        "primary_observed_contract_games": 610,
+        "push_refunds": 0,
+        "rmse": 16.398691,
+        "scored_games": 824,
+        "settled_games": 610
+      },
+      "new_v137_champion": false,
+      "nominal_training_horizon_minutes": 60,
+      "optimizer_training_game_count": null,
+      "role": "probability_selection",
+      "selected_as_of_utc": "2026-11-26T22:13:36.446763Z",
+      "selection_objective": "binary_brier",
+      "selection_regime": "2026_SELECTION_EXPOSED",
+      "separate_2024_validation_metric": null,
+      "separate_2025_validation_metric": null,
+      "target": "total",
+      "training_seasons": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "M04",
+      "also_retained_historical_sportsbook_accuracy_role": false,
+      "annual_validation_metric_gap": "THESE_STATES_USE_2024_2025_FOR_FITTING_CALIBRATION_AND_2026_FOR_EXPOSED_SELECTION",
+      "calibration_game_count": 342,
+      "complete_raw_feature_inventory_preserved_privately": true,
+      "current_state_held": false,
+      "evidence_status": "RETAINED_HISTORICAL_SELECTED_ROLE",
+      "exact_config_in_this_public_projection": false,
+      "family": "CatBoost",
+      "feature_counts": {
+        "availability_effective_feature_count": 0,
+        "availability_effective_missingness_feature_count": 0,
+        "availability_effective_value_feature_count": 0,
+        "availability_feature_influence_established": false,
+        "availability_registered_feature_count": 0,
+        "availability_registered_missingness_feature_count": 0,
+        "availability_registered_value_feature_count": 0,
+        "effective_feature_count": 8859,
+        "effective_feature_names_authenticated": true,
+        "game_specific_roof_feature_count": 0,
+        "registered_feature_count": 5184,
+        "structural_venue_feature_count": 0,
+        "weather_forecast_feature_count": 0,
+        "weather_interaction_feature_count": 0,
+        "weather_missingness_feature_count": 0,
+        "weather_missingness_is_forecast_value": false,
+        "weather_source_metadata_feature_count": 0
+      },
+      "forecast_role_is_current_full_search_champion": false,
+      "full_effective_feature_list_preserved_privately": true,
+      "market_kind": "SPORTSBOOK_CONVENTIONAL_PUSH_RULES_NOT_NATIVE_KALSHI",
+      "metric_population": "824_GAME_COMPLETED_SELECTION_COHORT",
+      "metrics": {
+        "accuracy": 0.485246,
+        "accuracy_pct_exact_from_counts": 48.52459,
+        "brier": 0.26245,
+        "correct": 296,
+        "crps": 8.985796,
+        "forecast_games": 824,
+        "full_manifest_completed_games": 824,
+        "log_loss": 0.71893,
+        "mae": 12.604191,
+        "primary_observed_contract_games": 610,
+        "push_refunds": 0,
+        "rmse": 15.715236,
+        "scored_games": 824,
+        "settled_games": 610
+      },
+      "new_v137_champion": false,
+      "nominal_training_horizon_minutes": 60,
+      "optimizer_training_game_count": 1511,
+      "receipt_specific_training_counts_verified": true,
+      "role": "point_center_selection",
+      "selected_as_of_utc": "2026-11-26T22:13:36.446763Z",
+      "selection_objective": "mae",
+      "selection_regime": "2026_SELECTION_EXPOSED",
+      "separate_2024_validation_metric": null,
+      "separate_2025_validation_metric": null,
+      "target": "total",
+      "training_seasons": [
+        2024,
+        2025
+      ]
+    }
+  ],
+  "last_verified_return": {
+    "run_id": "20261202T023421Z-fa2bffb024-fbs131",
+    "scientific_complete": false,
+    "status": "BLOCKED_RESOURCE_RESUMABLE"
+  },
+  "limitations": [
+    "Historical role metrics use 824 games; they are not refreshed 891-game measurements.",
+    "Four saved roles were selected on 2026 data and are not independent test evidence.",
+    "Spread probability state is held; historical metric availability does not qualify current forecasts.",
+    "Full-manifest coverage and authentic-contract coverage have separate denominators.",
+    "Weather archive qualification uses disclosed release assumptions; it is not original historical custody.",
+    "No timestamp-qualified availability row attached to the retained board does not mean providers have no reports or players are healthy.",
+    "All four displayed models have zero weather and availability inputs; source coverage is not evidence that those features have no value.",
+    "The 366-component extension uses saved CDF training questions; it does not invent historical Kalshi contracts.",
+    "Native outcome accuracy does not establish executable prices, fees or net return.",
+    "Qualification fits are synthetic and are not FBS research completions.",
+    "The native export replaces the older 901-forecast projection with 902 raw point and winner rows; all 11 upcoming winner probabilities remain held.",
+    "There are 281 completed-game probability-prior fallbacks per target; the separate MAE point models do not use this base-market fallback rule.",
+    "All 891 completed games lack historical native contracts in this current-board export; current active markets do not backfill history.",
+    "The 171 qualified contract probabilities all concern totals; no current spread probability is qualified after the domain hold.",
+    "Older 2016–2019 weather still has 802 missing completed-game cases; the 2020-plus coverage claim does not apply to the longer history.",
+    "Availability holdings include qualified historical reports even though this board attaches none and its selected models use none.",
+    "The retained PyTorch totals side-accuracy role has worse MAE and probability scores; its higher accuracy is exposed historical selection, not a new improvement."
+  ],
+  "native_kalshi_performance": {
+    "absence_of_native_accuracy_is_zero_accuracy": false,
+    "by_target": {
+      "margin": {
+        "active_contracts": 422,
+        "completed_with_bound_native_terms_games": 0,
+        "observed_contract_alternatives": 422,
+        "primary_contracts": 9,
+        "probability_gap_counts": {
+          "CANONICAL_GAME_BINDING_NOT_EXACT": 148,
+          "CURRENT_QUOTE_TIMING_DOMAIN_REQUALIFICATION_REQUIRED": 274
+        },
+        "qualification_gap_counts": {
+          "CANONICAL_GAME_BINDING_NOT_EXACT": 148
+        },
+        "qualified_probability_contracts": 0,
+        "qualified_probability_games": 0,
+        "qualified_probability_primary_contracts": 0,
+        "terms_verified_contracts": 274,
+        "terms_verified_games": 9,
+        "upcoming_without_bound_native_terms_games": 2
+      },
+      "total": {
+        "active_contracts": 289,
+        "completed_with_bound_native_terms_games": 0,
+        "observed_contract_alternatives": 289,
+        "primary_contracts": 9,
+        "probability_gap_counts": {
+          "CANONICAL_GAME_BINDING_NOT_EXACT": 118
+        },
+        "qualification_gap_counts": {
+          "CANONICAL_GAME_BINDING_NOT_EXACT": 118
+        },
+        "qualified_probability_contracts": 171,
+        "qualified_probability_games": 9,
+        "qualified_probability_primary_contracts": 9,
+        "terms_verified_contracts": 171,
+        "terms_verified_games": 9,
+        "upcoming_without_bound_native_terms_games": 2
+      }
+    },
+    "completed_games_without_historical_native_contracts": 891,
+    "current_native_coverage": {
+      "binding_gap_contracts": 266,
+      "held_probability_contracts": 274,
+      "held_probability_game_targets": 11,
+      "historical_accuracy_status": "BLOCKED_DATED_HISTORICAL_CONTRACT_EVIDENCE",
+      "observed_contract_alternatives": 711,
+      "qualified_probability_contracts": 171,
+      "settlement_status_counts": {
+        "PENDING": 445,
+        "UNAVAILABLE": 266
+      },
+      "terms_verified_contracts": 445,
+      "terms_verified_games": 9
+    },
+    "historical_graded_native_contracts_in_this_board": 0,
+    "historical_native_accuracy_from_displayed_sportsbook_metrics": null,
+    "legacy_secondary_flag_disagreement_contracts": 171,
+    "market_horizon_of_registered_historical_native_evaluation_minutes": 60,
+    "missing_native_games": 893,
+    "native_pushes": false,
+    "new_v136_completed_champion_report_available": false,
+    "new_v137_real_game_champion_metrics_available": false,
+    "price_net_return_status": "BLOCKED_APPLICABLE_FEE_SCHEDULE_AND_MEMBER_PRECISION_UNVERIFIED",
+    "qualified_probability_authority_field": "qualified_probability",
+    "secondary_flag_disagreement_changes_numeric_predictions": false,
+    "upcoming_games_without_bound_native_terms": [
+      {
+        "away_team": "Navy",
+        "game_id": "401862844",
+        "home_team": "Army"
+      },
+      {
+        "away_team": "UCLA",
+        "game_id": "401869534",
+        "home_team": "Indiana"
+      }
+    ]
+  },
+  "native_qualification": {
+    "completed_at_utc": "2026-12-03T06:51:38.679815+00:00",
+    "executable_s3_full_readback_verified": true,
+    "native_stages_failed": 0,
+    "native_stages_passed": 11,
+    "owner_research_launched_during_qualification": false,
+    "production_occupancy_or_research_completion_claimed": false,
+    "qualification_sha256": "e793c0e4a9e0bd1cbf7f75e2f6122ca15dc66dd6e8f8c8a22783b39319278d90",
+    "real_owner_fits": 0,
+    "status": "PASS_EXACT_NATIVE_RELEASE_QUALIFICATION",
+    "synthetic_meta_calibrator_fits": 18,
+    "warm_meta_new_fits": 0,
+    "warm_meta_reused_components": 24
+  },
+  "new_champions_promoted_by_this_projection": 0,
+  "new_feature_context_observation": {
+    "catalog_columns": 18741,
+    "catalog_columns_are_independent_discoveries": false,
+    "catalog_columns_are_selected_champion_features": false,
+    "new_champion_input_inventory": "PENDING_COMPLETED_OWNER_REPORT",
+    "rows": 9538
+  },
+  "new_forecasts_issued_by_this_projection": 0,
+  "owner": "FBS",
+  "provenance": {
+    "local_evidence_sha256": "c045ce46996b486dfd2c0c89a57ba359dbdd3f335d652f64844b05c40db8ad3f",
+    "native_board_metadata_projection_sha256": "3915114858ddddef3ab6fd3c97ad6438a846d3a286922d2b290a13beffefb23f",
+    "native_point_receipt_projection_sha256": "8bd9c1bc6b9893e0eec896a562d56a81cd0ca08ca6288cce28c83278c37416fe",
+    "private_fitted_states_or_feature_lists_published_in_this_summary": false,
+    "published_source_record": {
+      "content_sha256": "58b607a0967dc3f52a08043454007c8d4e5aa914d9e1e14a5a4c478087b65cd7",
+      "git_blob": "2f6eb731e738e82171f752243c4975a9b1e98cd2",
+      "url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/spread-totals/v136/release-status.json"
+    },
+    "raw_provider_responses_published": false,
+    "recovered_native_board": {
+      "bytes": 25451096,
+      "sha256": "b46b729c41152bd06f5fe17e887cda8af6501bccf03c5fc733e0a9beadf204ef"
+    },
+    "recovered_native_board_projection_sha256": "0a8659513dde06cf908529733842e71b1dd7f168f6cc901dd70fba9d949fce6f",
+    "recovered_native_coverage": {
+      "bytes": 7259,
+      "sha256": "778fd6ea2dc7f675bca9c63f2060807d09ef8af82a0d7c47d44e2c20f980432e"
+    },
+    "recovered_native_origin_files": [
+      {
+        "bytes": 25451096,
+        "name": "V126_SPREAD_TOTALS_CURRENT_BOARD_b46b729c41152bd06f5f.json",
+        "sha256": "b46b729c41152bd06f5fe17e887cda8af6501bccf03c5fc733e0a9beadf204ef"
+      },
+      {
+        "bytes": 91266,
+        "name": "TRAINING_POPULATION_REPORT_V136.json",
+        "sha256": "3c9d4dc38ae92a9d78650633ee09322a1215f7a96ea2355677fdd8f9e9529f19"
+      },
+      {
+        "bytes": 11658329,
+        "name": "FULL_GAME_MANIFEST_2016_2026.json",
+        "sha256": "30778393eba86929e3ffd06b57f12768ed1bbd58811bfa7b12dd88813c3f50b0"
+      },
+      {
+        "bytes": 4842276,
+        "name": "V136_WEATHER_POPULATION_REPORT.json",
+        "sha256": "c4ed58eebb639744c263a43d70f40e19c8334f826ce7b12f9be077592cc1fb0d"
+      },
+      {
+        "bytes": 7259,
+        "name": "V126_SPREAD_TOTALS_SOURCE_COVERAGE_778fd6ea2dc7f675bca9.json",
+        "sha256": "778fd6ea2dc7f675bca9c63f2060807d09ef8af82a0d7c47d44e2c20f980432e"
+      },
+      {
+        "bytes": 30200,
+        "name": "V126_SPREAD_TOTALS_BOARD_REPORT_780ad15277c28c3d9fa8.json",
+        "sha256": "780ad15277c28c3d9fa87d2bd60d35504e2ba4a811185a1d74fc5333d652d55e"
+      }
+    ],
+    "retained_native_artifact_pins_from_public_projection": [
+      {
+        "label": "Verified native compact display projection",
+        "sha256": "8a0f78b9cfa8dde00d1415e29c319aec7bc1d0037976a14d641455356970c5f6"
+      },
+      {
+        "label": "Native source and weather reporting proof",
+        "sha256": "b59fd287eef6499c7b3f1029ea2e2816d5ac9d4473d1ece219bc3802fa2894ca"
+      },
+      {
+        "label": "Later NBX weather and historical cancellation reconciliation",
+        "sha256": "f3b343b04490376645ab2b15130089bd6fa441d364c143bfd5686eea4cee03d6"
+      },
+      {
+        "label": "Native board artifact",
+        "sha256": "88e13a366b9ade78e2ee3f9cf8345ea608b14314b84621f554fda1bde30b6835"
+      },
+      {
+        "label": "Native coverage artifact",
+        "sha256": "b31ec5cce5a8babbe01a00a1fa8911506944ca0d6e73bca5d0f770dd1a3804fa"
+      },
+      {
+        "label": "Native forecasts artifact",
+        "sha256": "7403a0899c273a611066657a703f0456c037aee8ab037ba9d50d9288ce35be9f"
+      },
+      {
+        "label": "Native manifest artifact",
+        "sha256": "778958d48325fcc30750be08176a6a5136439bb9dc6fa59009e8beb2992f26a7"
+      },
+      {
+        "label": "Native objectives artifact",
+        "sha256": "52486eb25c9c2afe762fbd84a55597aa6a400c1a967fe1f4702fc5dc82dee1cd"
+      }
+    ],
+    "saved_feature_catalog_sha256": "38e4476f2470573d9029598751b559d395c34c1d07c00f28cb4e2297d5f34073",
+    "scientific_source_hashes": {
+      "meta_campaign": "fa6f464116e5eb4c80b1b32ee7721f7bce5f19c3f3fbb48c1c8c9a17f1f7dfb4",
+      "meta_models": "c751a893d452aa64b687e81ab08c6a19c1607c880bec48a03c21e589ce6bbdca"
+    }
+  },
+  "provider_refresh_by_this_projection": false,
+  "publication_readiness": "RECOVERED_NATIVE_EVIDENCE_RECONCILED_NO_NEW_FORECAST_ISSUANCE",
+  "recovered_execution": {
+    "completed_policy_jobs": 282,
+    "new_base_fits": 282,
+    "new_calibration_components": 564,
+    "new_prediction_rows": 1030428,
+    "registered_policy_jobs": 522,
+    "return_integrity_claimed": false,
+    "run_id": "20261203T002525Z-e25184a3ed-fbs136",
+    "status": "INTERRUPTED_RESUMABLE_RETURN_CUSTODY_FAILED"
+  },
+  "registered_campaign": {
+    "budgets_are_completed_work": false,
+    "new_meta_base_estimator_refits": 0,
+    "new_meta_calibrator_ceiling": 270,
+    "new_meta_ensemble_stack_ceiling": 96,
+    "new_meta_fixed_controls": 90,
+    "new_meta_learned_component_ceiling": 366,
+    "new_meta_prediction_partitions": 456,
+    "observed_completed_policy_jobs": 282,
+    "remaining_policy_jobs_before_launch_reverification": 240,
+    "retained_base_estimator_ceiling": 558,
+    "retained_calibration_component_ceiling": 1044,
+    "retained_policy_jobs": 522
+  },
+  "release": "V137",
+  "release_artifact": {
+    "bytes": 407995116,
+    "sha256": "931ba9a392936a62f98a4feb78770de50b2e61e84a293a7bb4324b713464e694"
+  },
+  "research_target_accuracy_pct": 70,
+  "retained_board": {
+    "completed_games": 891,
+    "completed_native_preferred_spread_cases": 0,
+    "completed_native_preferred_total_cases": 0,
+    "contract_counts_are_game_counts": false,
+    "current_snapshot_is_final_pregame": false,
+    "fallback_scope": "BASE_MARKET_PROBABILITY_MODELS_AND_MARGIN_IMPLIED_WINNER; NOT_THE_SEPARATE_MAE_POINT_MODELS",
+    "full_manifest_games": 902,
+    "held_upcoming_winner_values": 11,
+    "native_per_game_export_verified_in_this_audit": true,
+    "new_predictions_by_this_audit": false,
+    "nominal_training_horizon_minutes": 60,
+    "observed_contract_alternatives": 711,
+    "point_margin_forecasts": 902,
+    "point_total_forecasts": 902,
+    "probability_prior_fallback_completed_games": {
+      "margin": 281,
+      "total": 281
+    },
+    "provider_refresh_by_this_audit": false,
+    "qualified_contract_probabilities": 171,
+    "qualified_upcoming_winner_probabilities": 0,
+    "raw_margin_implied_winner_values": 902,
+    "separately_winner_calibrated_rows": 0,
+    "source_as_of_utc": "2026-12-03T00:59:16.513747Z",
+    "source_status": "AUTHENTICATED_FULL_902_GAME_NATIVE_EXPORT",
+    "upcoming_games": 11,
+    "upcoming_native_spread_point_baselines": 9,
+    "upcoming_native_total_probability_choices": 9,
+    "upcoming_snapshot_horizon_matches_nominal_training_horizon": false
+  },
+  "schema": "fbs.v137.public-science-and-coverage.v1",
+  "scientific_status": "PREPARATION_COMPLETE_RESEARCH_COMPLETION_NOT_ESTABLISHED",
+  "selection": {
+    "2026_is_pristine_test": false,
+    "candidate_count": 4116,
+    "cohort_note": "The displayed historical role metrics retain their 824-game completed selection cohort, with 601 settled sportsbook spread and 610 total comparisons. They are not new accuracy measurements on all 891 completed games.",
+    "native_accuracy_is_sportsbook_proxy": false,
+    "pool_note": "The saved four displayed states retain the November 26 selection lock. Its 824-game source cohort has 601 settled sportsbook spread rows and 610 settled total rows. These are not new accuracy measurements on the current 891 completed games. The prepared V134 accuracy-role comparison awaits separately verified replay or owner results.",
+    "selection_metric_cohort_as_of": "2026-11-26T22:13:36.446763Z",
+    "selection_universe": {},
+    "side_status_note": "The saved spread probability model is held for quote-timing requalification. Authentic point-baseline YES/NO sides remain separately labeled; they have no qualified side probability. Totals retain the saved probability-quality role. Prepared V134 accuracy selection has not been applied to this snapshot.",
+    "targets": {
+      "margin": {
+        "current_side_selection_present": false,
+        "manifest": {
+          "eligible_denominator": 824,
+          "full_denominator": 824,
+          "horizon_minutes": 60,
+          "season": 2026
+        },
+        "roles": {
+          "current_probability_selection": null,
+          "current_side_selection": null,
+          "point_center_selection": "M02",
+          "probability_selection": "M01"
+        },
+        "side_policy": {}
+      },
+      "total": {
+        "current_side_selection_present": false,
+        "manifest": {
+          "eligible_denominator": 824,
+          "full_denominator": 824,
+          "horizon_minutes": 60,
+          "season": 2026
+        },
+        "roles": {
+          "current_probability_selection": null,
+          "current_side_selection": null,
+          "point_center_selection": "M04",
+          "probability_selection": "M03"
+        },
+        "side_policy": {}
+      }
+    }
+  },
+  "superseded_public_board": {
+    "current_refresh_claimed": false,
+    "native_per_game_export_verified_in_this_audit": false,
+    "new_predictions": false,
+    "population": {
+      "all_games": 902,
+      "completed": 891,
+      "current_week": 10,
+      "held_upcoming_winner_outputs": 10,
+      "margin_forecasts": 901,
+      "total_forecasts": 901,
+      "upcoming": 11,
+      "winner_forecasts": 891
+    },
+    "source_as_of_utc": "2026-12-02T16:58:36.216288Z",
+    "source_status": "RETAINED_PUBLISHED_PROJECTION_NATIVE_REEXPORT_PENDING"
+  },
+  "target_attainment_claimed": false,
+  "training_population": {
+    "annual": {
+      "2016": {
+        "completed_with_scores": 873,
+        "full_population_games": 873,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "original_matrix_rows": 873,
+        "phase_counts": {
+          "postseason": 41,
+          "regular": 832
+        },
+        "population_origins": {
+          "AUTHENTICATED_OLDER_PHASE_SCHEDULE": 873
+        }
+      },
+      "2017": {
+        "completed_with_scores": 874,
+        "full_population_games": 874,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "original_matrix_rows": 874,
+        "phase_counts": {
+          "postseason": 40,
+          "regular": 834
+        },
+        "population_origins": {
+          "AUTHENTICATED_OLDER_PHASE_SCHEDULE": 874
+        }
+      },
+      "2018": {
+        "completed_with_scores": 884,
+        "full_population_games": 884,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "original_matrix_rows": 884,
+        "phase_counts": {
+          "postseason": 39,
+          "regular": 845
+        },
+        "population_origins": {
+          "AUTHENTICATED_OLDER_PHASE_SCHEDULE": 884
+        }
+      },
+      "2019": {
+        "completed_with_scores": 888,
+        "full_population_games": 888,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "original_matrix_rows": 888,
+        "phase_counts": {
+          "postseason": 40,
+          "regular": 848
+        },
+        "population_origins": {
+          "AUTHENTICATED_OLDER_PHASE_SCHEDULE": 888
+        }
+      },
+      "2020": {
+        "completed_with_scores": 570,
+        "full_population_games": 570,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 1,
+          "sample": [
+            "401249415"
+          ],
+          "type": "list"
+        },
+        "original_matrix_rows": 569,
+        "phase_counts": {
+          "postseason": 26,
+          "regular": 542,
+          "spring_regular": 2
+        },
+        "population_origins": {
+          "AUTHENTICATED_OLDER_PHASE_SCHEDULE": 568,
+          "ORIGINAL_MATRIX_IDENTITY_RETAINED": 2
+        }
+      },
+      "2021": {
+        "completed_with_scores": 887,
+        "full_population_games": 887,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "original_matrix_rows": 887,
+        "phase_counts": {
+          "postseason": 38,
+          "regular": 849
+        },
+        "population_origins": {
+          "AUTHENTICATED_OLDER_PHASE_SCHEDULE": 887
+        }
+      },
+      "2022": {
+        "completed_with_scores": 896,
+        "full_population_games": 896,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "original_matrix_rows": 896,
+        "phase_counts": {
+          "postseason": 42,
+          "regular": 854
+        },
+        "population_origins": {
+          "AUTHENTICATED_OLDER_PHASE_SCHEDULE": 896
+        }
+      },
+      "2023": {
+        "completed_with_scores": 910,
+        "full_population_games": 910,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "original_matrix_rows": 910,
+        "phase_counts": {
+          "postseason": 42,
+          "regular": 868
+        },
+        "population_origins": {
+          "AUTHENTICATED_OLDER_PHASE_SCHEDULE": 910
+        }
+      },
+      "2024": {
+        "completed_with_scores": 919,
+        "full_population_games": 920,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "original_matrix_rows": 920,
+        "phase_counts": {
+          "postseason": 46,
+          "regular": 874
+        },
+        "population_origins": {
+          "PRESERVED_CURRENT_AUTHORITY": 920
+        }
+      },
+      "2025": {
+        "completed_with_scores": 934,
+        "full_population_games": 934,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "original_matrix_rows": 934,
+        "phase_counts": {
+          "postseason": 46,
+          "regular": 888
+        },
+        "population_origins": {
+          "PRESERVED_CURRENT_AUTHORITY": 934
+        }
+      },
+      "2026": {
+        "completed_with_scores": 891,
+        "full_population_games": 902,
+        "kickoff_tbd_games": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "missing_original_matrix_game_ids": {
+          "count": 0,
+          "sample": [],
+          "type": "list"
+        },
+        "original_matrix_rows": 902,
+        "phase_counts": {
+          "regular": 902
+        },
+        "population_origins": {
+          "PRESERVED_CURRENT_AUTHORITY": 902
+        }
+      }
+    },
+    "history_rows": 9538,
+    "inventory_rows_are_fit_rows": false,
+    "new_frontier_training": "AUTHENTICATED_ELIGIBLE_2016_PLUS_PRE_EVALUATION_ROWS",
+    "old_selected_v118_base_training": "2024_AND_2025_BEFORE_NOVEMBER_1_2025",
+    "old_selected_v118_calibration": "2025_FROM_NOVEMBER_1_WITH_CHRONOLOGICAL_TWO_WAY_SPLIT",
+    "older_population_independent_record_reconciliation_complete": false,
+    "pre2020_history_rows": 3519
+  },
+  "weather": {
+    "actual_game_roof_status_complete": false,
+    "annual": [
+      {
+        "completed_games": 873,
+        "completed_qualified_weather_source_available": 697,
+        "completed_qualified_weather_source_missing": 176,
+        "completed_weather_available": 697,
+        "completed_weather_missing": 176,
+        "full_manifest_games": 873,
+        "missing_reasons": {
+          "NO_QUALIFIED_MOS_STATION_WITHIN_80KM_OR_VENUE_MISSING": 3,
+          "REGISTERED_FORECAST_SOURCE_REQUEST_DEFERRED": 173
+        },
+        "past_kickoff_unresolved_games": 0,
+        "qualified_global_forecast_rows": 0,
+        "qualified_weather_source_available": 697,
+        "season": 2016,
+        "upcoming_any_qualified_source_or_advisory_available": 0,
+        "upcoming_current_extended_advisory_available": 0,
+        "upcoming_games": 0,
+        "upcoming_weather_available": 0,
+        "upcoming_weather_missing": 0,
+        "weather_available": 697,
+        "weather_missing": 176
+      },
+      {
+        "completed_games": 874,
+        "completed_qualified_weather_source_available": 665,
+        "completed_qualified_weather_source_missing": 209,
+        "completed_weather_available": 665,
+        "completed_weather_missing": 209,
+        "full_manifest_games": 874,
+        "missing_reasons": {
+          "NO_QUALIFIED_MOS_STATION_WITHIN_80KM_OR_VENUE_MISSING": 2,
+          "REGISTERED_FORECAST_SOURCE_REQUEST_DEFERRED": 204,
+          "REGISTERED_FORECAST_SOURCE_REQUEST_FAILED": 3
+        },
+        "past_kickoff_unresolved_games": 0,
+        "qualified_global_forecast_rows": 0,
+        "qualified_weather_source_available": 665,
+        "season": 2017,
+        "upcoming_any_qualified_source_or_advisory_available": 0,
+        "upcoming_current_extended_advisory_available": 0,
+        "upcoming_games": 0,
+        "upcoming_weather_available": 0,
+        "upcoming_weather_missing": 0,
+        "weather_available": 665,
+        "weather_missing": 209
+      },
+      {
+        "completed_games": 884,
+        "completed_qualified_weather_source_available": 668,
+        "completed_qualified_weather_source_missing": 216,
+        "completed_weather_available": 668,
+        "completed_weather_missing": 216,
+        "full_manifest_games": 884,
+        "missing_reasons": {
+          "NO_QUALIFIED_MOS_STATION_WITHIN_80KM_OR_VENUE_MISSING": 1,
+          "REGISTERED_FORECAST_SOURCE_REQUEST_DEFERRED": 215
+        },
+        "past_kickoff_unresolved_games": 0,
+        "qualified_global_forecast_rows": 0,
+        "qualified_weather_source_available": 668,
+        "season": 2018,
+        "upcoming_any_qualified_source_or_advisory_available": 0,
+        "upcoming_current_extended_advisory_available": 0,
+        "upcoming_games": 0,
+        "upcoming_weather_available": 0,
+        "upcoming_weather_missing": 0,
+        "weather_available": 668,
+        "weather_missing": 216
+      },
+      {
+        "completed_games": 888,
+        "completed_qualified_weather_source_available": 687,
+        "completed_qualified_weather_source_missing": 201,
+        "completed_weather_available": 687,
+        "completed_weather_missing": 201,
+        "full_manifest_games": 888,
+        "missing_reasons": {
+          "NO_QUALIFIED_MOS_STATION_WITHIN_80KM_OR_VENUE_MISSING": 1,
+          "REGISTERED_FORECAST_SOURCE_REQUEST_DEFERRED": 199,
+          "REGISTERED_FORECAST_SOURCE_REQUEST_FAILED": 1
+        },
+        "past_kickoff_unresolved_games": 0,
+        "qualified_global_forecast_rows": 0,
+        "qualified_weather_source_available": 687,
+        "season": 2019,
+        "upcoming_any_qualified_source_or_advisory_available": 0,
+        "upcoming_current_extended_advisory_available": 0,
+        "upcoming_games": 0,
+        "upcoming_weather_available": 0,
+        "upcoming_weather_missing": 0,
+        "weather_available": 687,
+        "weather_missing": 201
+      },
+      {
+        "completed_games": 570,
+        "completed_qualified_weather_source_available": 570,
+        "completed_qualified_weather_source_missing": 0,
+        "completed_weather_available": 570,
+        "completed_weather_missing": 0,
+        "full_manifest_games": 570,
+        "missing_reasons": {},
+        "past_kickoff_unresolved_games": 0,
+        "qualified_global_forecast_rows": 0,
+        "qualified_weather_source_available": 570,
+        "season": 2020,
+        "upcoming_any_qualified_source_or_advisory_available": 0,
+        "upcoming_current_extended_advisory_available": 0,
+        "upcoming_games": 0,
+        "upcoming_weather_available": 0,
+        "upcoming_weather_missing": 0,
+        "weather_available": 570,
+        "weather_missing": 0
+      },
+      {
+        "completed_games": 887,
+        "completed_qualified_weather_source_available": 887,
+        "completed_qualified_weather_source_missing": 0,
+        "completed_weather_available": 886,
+        "completed_weather_missing": 1,
+        "full_manifest_games": 887,
+        "missing_reasons": {
+          "NO_QUALIFIED_MOS_STATION_WITHIN_80KM_OR_VENUE_MISSING": 1
+        },
+        "past_kickoff_unresolved_games": 0,
+        "qualified_global_forecast_rows": 1,
+        "qualified_weather_source_available": 887,
+        "season": 2021,
+        "upcoming_any_qualified_source_or_advisory_available": 0,
+        "upcoming_current_extended_advisory_available": 0,
+        "upcoming_games": 0,
+        "upcoming_weather_available": 0,
+        "upcoming_weather_missing": 0,
+        "weather_available": 886,
+        "weather_missing": 1
+      },
+      {
+        "completed_games": 896,
+        "completed_qualified_weather_source_available": 896,
+        "completed_qualified_weather_source_missing": 0,
+        "completed_weather_available": 894,
+        "completed_weather_missing": 2,
+        "full_manifest_games": 896,
+        "missing_reasons": {
+          "NO_QUALIFIED_MOS_STATION_WITHIN_80KM_OR_VENUE_MISSING": 2
+        },
+        "past_kickoff_unresolved_games": 0,
+        "qualified_global_forecast_rows": 2,
+        "qualified_weather_source_available": 896,
+        "season": 2022,
+        "upcoming_any_qualified_source_or_advisory_available": 0,
+        "upcoming_current_extended_advisory_available": 0,
+        "upcoming_games": 0,
+        "upcoming_weather_available": 0,
+        "upcoming_weather_missing": 0,
+        "weather_available": 894,
+        "weather_missing": 2
+      },
+      {
+        "completed_games": 910,
+        "completed_qualified_weather_source_available": 910,
+        "completed_qualified_weather_source_missing": 0,
+        "completed_weather_available": 909,
+        "completed_weather_missing": 1,
+        "full_manifest_games": 910,
+        "missing_reasons": {
+          "NO_QUALIFIED_MOS_STATION_WITHIN_80KM_OR_VENUE_MISSING": 1
+        },
+        "past_kickoff_unresolved_games": 0,
+        "qualified_global_forecast_rows": 1,
+        "qualified_weather_source_available": 910,
+        "season": 2023,
+        "upcoming_any_qualified_source_or_advisory_available": 0,
+        "upcoming_current_extended_advisory_available": 0,
+        "upcoming_games": 0,
+        "upcoming_weather_available": 0,
+        "upcoming_weather_missing": 0,
+        "weather_available": 909,
+        "weather_missing": 1
+      },
+      {
+        "completed_games": 919,
+        "completed_qualified_weather_source_available": 919,
+        "completed_qualified_weather_source_missing": 0,
+        "completed_weather_available": 917,
+        "completed_weather_missing": 2,
+        "full_manifest_games": 920,
+        "missing_reasons": {
+          "NO_QUALIFIED_MOS_STATION_WITHIN_80KM_OR_VENUE_MISSING": 2
+        },
+        "past_kickoff_unresolved_games": 1,
+        "qualified_global_forecast_rows": 2,
+        "qualified_weather_source_available": 920,
+        "season": 2024,
+        "upcoming_any_qualified_source_or_advisory_available": 0,
+        "upcoming_current_extended_advisory_available": 0,
+        "upcoming_games": 0,
+        "upcoming_weather_available": 0,
+        "upcoming_weather_missing": 0,
+        "weather_available": 918,
+        "weather_missing": 2
+      },
+      {
+        "completed_games": 934,
+        "completed_qualified_weather_source_available": 934,
+        "completed_qualified_weather_source_missing": 0,
+        "completed_weather_available": 933,
+        "completed_weather_missing": 1,
+        "full_manifest_games": 934,
+        "missing_reasons": {
+          "NO_QUALIFIED_MOS_STATION_WITHIN_80KM_OR_VENUE_MISSING": 1
+        },
+        "past_kickoff_unresolved_games": 0,
+        "qualified_global_forecast_rows": 1,
+        "qualified_weather_source_available": 934,
+        "season": 2025,
+        "upcoming_any_qualified_source_or_advisory_available": 0,
+        "upcoming_current_extended_advisory_available": 0,
+        "upcoming_games": 0,
+        "upcoming_weather_available": 0,
+        "upcoming_weather_missing": 0,
+        "weather_available": 933,
+        "weather_missing": 1
+      },
+      {
+        "completed_games": 891,
+        "completed_qualified_weather_source_available": 891,
+        "completed_qualified_weather_source_missing": 0,
+        "completed_weather_available": 889,
+        "completed_weather_missing": 2,
+        "full_manifest_games": 902,
+        "missing_reasons": {
+          "MOS_GFS_REGISTERED_FORECAST_HORIZON_UNAVAILABLE": 4,
+          "NO_QUALIFIED_MOS_STATION_WITHIN_80KM_OR_VENUE_MISSING": 2
+        },
+        "past_kickoff_unresolved_games": 0,
+        "qualified_global_forecast_rows": 2,
+        "qualified_weather_source_available": 898,
+        "season": 2026,
+        "upcoming_any_qualified_source_or_advisory_available": 10,
+        "upcoming_current_extended_advisory_available": 10,
+        "upcoming_games": 11,
+        "upcoming_weather_available": 7,
+        "upcoming_weather_missing": 4,
+        "weather_available": 896,
+        "weather_missing": 6
+      }
+    ],
+    "completed_2020_plus_games": 6007,
+    "completed_2020_plus_qualified_weather_source_games": 6007,
+    "completed_games": 9526,
+    "completed_qualified_weather_source_games": 8724,
+    "completed_weather_source_coverage_pct": 91.580936,
+    "completed_weather_source_missing_games": 802,
+    "forecast_board_attached_weather_games": 0,
+    "historical_possession_proved": false,
+    "historical_release_assumptions_disclosed": true,
+    "new_weather_source_requests_by_v137_publication": 0,
+    "new_weather_source_requests_during_prior_v136_run": 1470,
+    "observed_target_weather_used_as_pregame_forecast": false,
+    "pre2020_completed_games": 3519,
+    "pre2020_missing_weather_source_games": 802,
+    "pre2020_qualified_weather_source_games": 2717,
+    "qualified_global_forecast_supplement_games": 9,
+    "selected_old_champion_weather_inputs": 0,
+    "source_as_of_utc": "2026-12-03T00:33:27.577852Z",
+    "source_coverage_is_forecast_board_attachment": false,
+    "source_manifest_games": 9538,
+    "status": "WEATHER_EXACT_VENUE_RECOVERY_WITH_FULL_GAME_GAP_AND_HORIZON_LEDGER",
+    "upcoming_any_qualified_forecast_or_advisory_games": 10,
+    "upcoming_games": 11,
+    "upcoming_missing_qualified_weather_forecast_games": 4,
+    "upcoming_qualified_weather_forecast_games": 7,
+    "upcoming_without_any_attached_qualified_source_or_advisory_games": 1
+  },
+  "weather_previous_2020_plus_projection": {
+    "advisories_used_by_fitted_model": false,
+    "any_forecast_or_advisory_games": 11,
+    "by_season": [
+      {
+        "completed": 570,
+        "manifest": 570,
+        "not_completed": 0,
+        "qualified_weather": 570,
+        "season": 2020
+      },
+      {
+        "completed": 887,
+        "manifest": 887,
+        "not_completed": 0,
+        "qualified_weather": 887,
+        "season": 2021
+      },
+      {
+        "completed": 896,
+        "manifest": 896,
+        "not_completed": 0,
+        "qualified_weather": 896,
+        "season": 2022
+      },
+      {
+        "completed": 910,
+        "manifest": 910,
+        "not_completed": 0,
+        "qualified_weather": 910,
+        "season": 2023
+      },
+      {
+        "completed": 919,
+        "manifest": 920,
+        "not_completed": 1,
+        "qualified_weather": 920,
+        "season": 2024
+      },
+      {
+        "completed": 934,
+        "manifest": 934,
+        "not_completed": 0,
+        "qualified_weather": 934,
+        "season": 2025
+      },
+      {
+        "completed": 891,
+        "manifest": 902,
+        "not_completed": 11,
+        "qualified_weather": 895,
+        "season": 2026
+      }
+    ],
+    "completed_manifest": 6007,
+    "completed_qualified": 6007,
+    "extended_advisory_games": 11,
+    "historical_status_reconciliation": {
+      "canceled_prior_season": 1,
+      "completed": 6007,
+      "current_season_upcoming": 11,
+      "game": "Liberty at App State · September 28, 2024",
+      "native_immutable_row_changed": false,
+      "native_kalshi_settlement_inferred": false,
+      "reason": "Hurricane Helene",
+      "source_urls": [
+        "https://appstatesports.com/news/2024/9/27/app-state-liberty-football-game-canceled.aspx",
+        "https://libertyflames.com/news/2024/9/27/football-liberty-vs-appalachian-state-game-canceled"
+      ],
+      "status": "CANCELED",
+      "total_source_games": 6019
+    },
+    "mex_only_games": 6,
+    "nbx_information_as_of": "2026-12-02T18:39:36.203062Z",
+    "nbx_only_games": 1,
+    "note": "Four upcoming games have qualified MOS sources; six have only MEX extended advisories; Army–Navy has a later NBX advisory. All four displayed models have zero weather-feature inputs. No source supplement refits or changes the saved predictions.",
+    "qualified_forecast_games": 4,
+    "qualified_mos_games": 4,
+    "release_clock_note": "Historical replay uses a disclosed six-hour forecast-release assumption; later archive retrieval is not original historical custody.",
+    "source_as_of": "2026-12-02T16:37:23.441912Z",
+    "upcoming_manifest": 11
+  },
+  "publication_sanitization": {
+    "exact_recipes_removed": true,
+    "model_roles_aliases_only": true,
+    "source_summary_sha256": "4fb4c3f6351ff2e714a8b40388250100047bb619f912f500aeac4888e3960a6e"
+  },
+  "schedule_label_coverage": {
+    "home_conference": 902,
+    "away_conference": 902,
+    "venue": 902,
+    "neutral_site": 902,
+    "conference_game": 902,
+    "new_provider_downloads": 0,
+    "forecasts_changed": false,
+    "historical_pregame_possession_claimed": false,
+    "structural_venue_information_is_reconstruction": true
+  },
+  "schedule_label_source_sha256": "687d7e7435eba426cf28780a05f94a43bb3e99d9bee5b0d4b32b23fc37f03ff7"
+}

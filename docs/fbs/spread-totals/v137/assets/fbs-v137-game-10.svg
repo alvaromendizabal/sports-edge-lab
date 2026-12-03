@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+<title id="title">UCLA vs Indiana — recovered FBS research snapshot</title>
+<desc id="desc">Game 10 of 11. Sat Dec 5 · 5:00 PM PST. Point winner Indiana by 17.9; point total 46.1. Winner and spread probabilities are held. Source snapshot Dec 2, 4:59 PM PST; 2026 selection-exposed; early horizon unvalidated.</desc>
+<rect width="1080" height="1920" fill="#F6F3E8"/>
+<rect x="64" y="54" width="44" height="44" rx="9" fill="#142D2A"/>
+<line x1="73" y1="65" x2="99" y2="65" stroke="#D7F29C" stroke-width="2"/>
+<line x1="73" y1="76" x2="99" y2="76" stroke="#D7F29C" stroke-width="2"/>
+<line x1="73" y1="87" x2="99" y2="87" stroke="#D7F29C" stroke-width="2"/>
+<text x="128" y="79" font-family="Open Sans, sans-serif" font-size="29" font-weight="700" fill="#142D2A">SPORTS EDGE LAB</text>
+<text x="838" y="78" font-family="Open Sans, sans-serif" font-size="27" font-weight="600" fill="#566B61">FBS / V137</text>
+<rect x="48" y="138" width="984" height="367" rx="28" fill="#142D2A"/>
+<text x="82" y="192" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" fill="#D7F29C">RECOVERED RESEARCH SNAPSHOT</text>
+<text x="82" y="272" font-family="Open Sans Condensed, sans-serif" font-size="65" font-weight="700" fill="#F6F3E8">UCLA</text>
+<text x="82" y="352" font-family="Open Sans Condensed, sans-serif" font-size="65" font-weight="700" fill="#F6F3E8">vs Indiana</text>
+<text x="84" y="419" font-family="Open Sans, sans-serif" font-size="30" font-weight="600" fill="#F6F3E8">Sat Dec 5 · 5:00 PM PST</text>
+<text x="84" y="474" font-family="Open Sans, sans-serif" font-size="23" font-weight="600" fill="#D7F29C">2026 SELECTION-EXPOSED · EARLY HORIZON UNVALIDATED</text>
+<rect x="64" y="537" width="952" height="298" rx="22" fill="#FFFEFA"/>
+<text x="94" y="584" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" fill="#566B61">POINT FORECAST</text>
+<text x="94" y="655" font-family="Open Sans Condensed, sans-serif" font-size="58" font-weight="700" fill="#142D2A">Indiana by 17.9</text>
+<text x="96" y="717" font-family="Open Sans, sans-serif" font-size="30" font-weight="400" fill="#566B61">Implied scores  14.1 away / 32.0 home</text>
+<text x="96" y="764" font-family="Open Sans, sans-serif" font-size="30" font-weight="600" fill="#566B61">Total 46.1  ·  winner probability held</text>
+<text x="96" y="809" font-family="Open Sans, sans-serif" font-size="25" font-weight="400" fill="#566B61">Extra Trees margin · CatBoost total</text>
+<rect x="64" y="863" width="952" height="274" rx="22" fill="#FFFEFA"/>
+<text x="94" y="907" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" fill="#142D2A">KALSHI SPREAD · POINT BASELINE</text>
+<text x="94" y="978" font-family="Open Sans Condensed, sans-serif" font-size="53" font-weight="700" fill="#B16A32">UNAVAILABLE</text>
+<text x="96" y="1042" font-family="Open Sans, sans-serif" font-size="29" font-weight="400" fill="#566B61">No authenticated primary contract in this snapshot.</text>
+<text x="96" y="1096" font-family="Open Sans, sans-serif" font-size="28" font-weight="400" fill="#566B61">The game remains in the complete upcoming board.</text>
+<rect x="64" y="1164" width="952" height="274" rx="22" fill="#D7F29C"/>
+<text x="94" y="1208" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" fill="#142D2A">KALSHI TOTAL · SAVED PROBABILITY</text>
+<text x="94" y="1279" font-family="Open Sans Condensed, sans-serif" font-size="53" font-weight="700" fill="#B16A32">UNAVAILABLE</text>
+<text x="96" y="1343" font-family="Open Sans, sans-serif" font-size="29" font-weight="400" fill="#566B61">No authenticated primary contract in this snapshot.</text>
+<text x="96" y="1397" font-family="Open Sans, sans-serif" font-size="28" font-weight="400" fill="#566B61">The game remains in the complete upcoming board.</text>
+<text x="72" y="1496" font-family="Open Sans, sans-serif" font-size="27" font-weight="400" fill="#566B61">Primary markets missing; no threshold or price inferred.</text>
+<line x1="68" y1="1528" x2="1012" y2="1528" stroke="#CDD5C4" stroke-width="2"/>
+<text x="72" y="1582" font-family="Open Sans, sans-serif" font-size="29" font-weight="600" fill="#142D2A">Source snapshot: Dec 2, 4:59 PM PST</text>
+<text x="72" y="1629" font-family="Open Sans, sans-serif" font-size="27" font-weight="400" fill="#566B61">Model inputs: Dec 2, 4:57 PM PST</text>
+<text x="72" y="1673" font-family="Open Sans, sans-serif" font-size="27" font-weight="400" fill="#566B61">Weather unavailable in the displayed model snapshot.</text>
+<text x="72" y="1715" font-family="Open Sans, sans-serif" font-size="26" font-weight="400" fill="#566B61">Player availability not represented by saved fitted inputs.</text>
+<text x="72" y="1773" font-family="Open Sans, sans-serif" font-size="27" font-weight="600" fill="#B16A32">Saved analytical values; no live-price or net-return claim.</text>
+<line x1="68" y1="1821" x2="1012" y2="1821" stroke="#CDD5C4" stroke-width="2"/>
+<text x="72" y="1874" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" fill="#142D2A">FBS / V137 REPORTING  ·  10 OF 11</text>
+</svg>
