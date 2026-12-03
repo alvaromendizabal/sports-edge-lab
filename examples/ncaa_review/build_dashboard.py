@@ -7,6 +7,7 @@ from html import escape
 import json
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from landing_routes import historical_outputs, CURRENT_LANDING
 
 from progress import demo_scenarios
 from preflight import demo_scenarios as preflight_scenarios
@@ -353,7 +354,7 @@ def render_landing(data):
 def outputs():
     """Return the full-history pages covered by the original review contract."""
     data=[evidence(league) for league in ('ncaam','ncaaw')]
-    return {**{ROOT/'tracks'/d['league']/'index.html':render_track(d) for d in data},
+    return historical_outputs({**{ROOT/'tracks'/d['league']/'index.html':render_track(d) for d in data},
             ROOT/'docs/ncaa/index.html':render_landing(data),
             ROOT/'docs/ncaa/private-report/index.html':(HERE/'private_report.html.tmpl').read_text()
                 .replace('__B058_LATEST_REVIEW__',latest_review_html())
@@ -362,7 +363,7 @@ def outputs():
                 .replace('__B054_OWNER_STATUS__',B054_OWNER_STATUS)
                 .replace('__EXECUTION_REVIEW_PANEL__',(HERE/'execution_review.html.tmpl').read_text())
                 .replace('__V4_REVIEW_PANEL__',(HERE/'v4_review.html.tmpl').read_text().replace('__REFRESH_REVIEW_PANEL__',(HERE/'refresh_review.html.tmpl').read_text()).replace('__PROJECTION_REVIEW_PANEL__',(HERE/'projection_review.html.tmpl').read_text()))
-                .replace('__V4_REVIEW_SCRIPT__',(HERE/'refresh_review.js').read_text()+'\n'+(HERE/'projection_review.js').read_text()+'\n'+(HERE/'v4_review.js').read_text()+'\n'+(HERE/'execution_review.js').read_text())}
+                .replace('__V4_REVIEW_SCRIPT__',(HERE/'refresh_review.js').read_text()+'\n'+(HERE/'projection_review.js').read_text()+'\n'+(HERE/'v4_review.js').read_text()+'\n'+(HERE/'execution_review.js').read_text())})
 
 
 def publication_outputs():
@@ -374,7 +375,9 @@ def publication_outputs():
     from b063r7_status import status_outputs as r7_status_outputs
     from b063r8_status import status_outputs as r8_status_outputs
     from b063r9_status import status_outputs as latest_status_outputs
-    return latest_status_outputs(r8_status_outputs(r7_status_outputs(r6_status_outputs(r5_status_outputs(status_outputs({**outputs(), **evidence_outputs()}))))))
+    result = historical_outputs(latest_status_outputs(r8_status_outputs(r7_status_outputs(r6_status_outputs(r5_status_outputs(status_outputs({**outputs(), **evidence_outputs()})))))))
+    result[CURRENT_LANDING] = (ROOT/'docs/ncaa/owners.html').read_text()
+    return result
 
 
 def main():

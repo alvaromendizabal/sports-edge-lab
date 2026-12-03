@@ -70,7 +70,7 @@ async function verifyR9(browser, filename) {
         fs.mkdirSync(process.env.DASHBOARD_SCREENSHOTS,{recursive:true});
         await page.screenshot({path:path.join(process.env.DASHBOARD_SCREENSHOTS,`ncaa-r9-${width}.png`),fullPage:true});
       }
-      await page.goto(pathToFileURL(path.join(path.dirname(filename),'index.html')).href);
+      await page.goto(pathToFileURL(path.join(path.dirname(filename),'previous-live-before-frontier-r01.html')).href);
       assert.equal(await page.locator('#b063r9-latest-status').count(),1);
       assert.match(await page.locator('#b063r9-latest-status').innerText(),/one peak reserved core, zero new scientific fits/);
       assert.match(await page.locator('#b063r9-latest-status').innerText(),/No complete current-season or upcoming-game refresh occurred/);

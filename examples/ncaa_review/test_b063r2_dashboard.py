@@ -69,7 +69,7 @@ class EvidenceBoundaryTests(unittest.TestCase):
         from b063r8_status import strip_banner as strip_r8_banner
         from b063r9_status import strip_banner as strip_r9_banner
         strip_latest_banner=lambda body:strip_r5_banner(strip_r6_banner(strip_r7_banner(strip_r8_banner(strip_r9_banner(body)))))
-        page = strip_banner(strip_latest_banner((dashboard.ROOT / "docs/ncaa/index.html").read_text()))
+        page = strip_banner(strip_latest_banner((dashboard.ROOT / "docs/ncaa/previous-live-before-frontier-r01.html").read_text()))
         self.assertEqual(page.count(dashboard.BANNER), 1)
         previous = page.replace(dashboard.BANNER, "")
         git_blob = b"blob " + str(len(previous.encode())).encode() + b"\0" + previous.encode()

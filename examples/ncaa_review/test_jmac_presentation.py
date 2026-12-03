@@ -42,7 +42,7 @@ class JMacPresentation(unittest.TestCase):
         self.assertNotIn('function position(p,title){if(!p)', html)
 
     def test_repository_landing_links_current_boards_before_historical_evidence(self):
-        html = (ROOT / 'docs/ncaa/index.html').read_text()
+        html = (ROOT / 'docs/ncaa/previous-live-before-frontier-r01.html').read_text()
         current = html.split('id="v12-current-evidence"', 1)[1].split('</section>', 1)[0]
         self.assertIn('href="jmac.html"', current)
         self.assertIn('href="spread_totals.html"', current)

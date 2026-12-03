@@ -3,6 +3,7 @@ import copy
 import hashlib
 import json
 from pathlib import Path
+from landing_routes import original_browser_routes, historical_outputs
 import re
 import unittest
 from unittest.mock import patch
@@ -89,7 +90,7 @@ class B063R9PublicStatus(unittest.TestCase):
         self.assertFalse(cost['new_infrastructure'])
 
     def test_all_three_prior_embedded_game_and_science_payloads_remain_byte_exact(self):
-        landing = (DOC/'index.html').read_text()
+        landing = (DOC/'previous-live-before-frontier-r01.html').read_text()
         scripts = dict(re.findall(r'<script id="([^"]+)" type="application/json">(.*?)</script>',landing,re.S))
         self.assertEqual(set(scripts), set(PRIOR_JSON))
         for name,(size,digest) in PRIOR_JSON.items():
@@ -98,7 +99,7 @@ class B063R9PublicStatus(unittest.TestCase):
             self.assertIsInstance(json.loads(raw), dict)
 
     def test_removing_current_and_r9_wrappers_restores_exact_previous_landing(self):
-        landing = (DOC/'index.html').read_text()
+        landing = (DOC/'previous-live-before-frontier-r01.html').read_text()
         self.assertEqual(landing.count(status.START), 1)
         self.assertEqual(blob(status.strip_banner(landing).encode()), '69b452f8b88c4dcd12dcb772baca6b8958858e1a')
         self.assertEqual(status.render_banner(landing), landing)
@@ -108,7 +109,7 @@ class B063R9PublicStatus(unittest.TestCase):
         body = (EX/'README.md').read_bytes()
         self.assertEqual(body.count(b'<!-- B063R9_STATUS_START -->'), 1)
         self.assertEqual(blob(body.split(b'<!-- B063R9_STATUS_END -->\n\n',1)[1]), 'c8da6d02790c4f0fb7aaf9a9f4ff31dfcedeb0ea')
-        browser = (EX/'test_dashboard_browser.cjs').read_bytes()
+        browser = original_browser_routes((EX/'test_dashboard_browser.cjs').read_bytes())
         self.assertEqual(browser.count(R9_LINE), 1)
         self.assertEqual(blob(browser.replace(R9_LINE,b'')), '8843a924e478db549f3f854ec3a2c1054a48b015')
 
@@ -139,7 +140,7 @@ class B063R9PublicStatus(unittest.TestCase):
         self.assertEqual(json.loads(embedded.group(1)),self.data)
         self.assertEqual(embedded.group(1),(EX/'B063R9_PUBLIC_STATUS.json').read_text())
         self.assertEqual((DOC/'data/B063R9_PUBLIC_STATUS.json').read_bytes(),(EX/'B063R9_PUBLIC_STATUS.json').read_bytes())
-        outputs = status.status_outputs({DOC/'index.html':(DOC/'index.html').read_text()})
+        outputs = historical_outputs(status.status_outputs({DOC/'index.html':(DOC/'previous-live-before-frontier-r01.html').read_text()}))
         for path,body in outputs.items():
             self.assertEqual(path.read_text(),body)
         self.assertNotIn('__R9_',page)
@@ -208,7 +209,7 @@ class B063R9PublicStatus(unittest.TestCase):
                 status.load_payload()
 
     def test_ambiguous_duplicate_banner_is_rejected(self):
-        body = (DOC/'index.html').read_text()
+        body = (DOC/'previous-live-before-frontier-r01.html').read_text()
         with self.assertRaises(ValueError):
             status.strip_banner(body+status.START+status.END)
 

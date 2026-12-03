@@ -328,7 +328,7 @@ class CurrentSnapshotTests(unittest.TestCase):
                 self.assertTrue((DOCS / parts.path).exists(), link)
             elif parts.fragment:
                 self.assertIn(parts.fragment, page.ids)
-        for name in ['index.html', 'v11.html']:
+        for name in ['previous-live-before-frontier-r01.html', 'v11.html']:
             text = (DOCS / name).read_text()
             self.assertIn('id="v12-current-evidence"', text)
             self.assertIn('href="v12.html"', text)

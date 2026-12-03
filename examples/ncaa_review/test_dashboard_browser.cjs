@@ -287,7 +287,7 @@ const { fixture: executionFixture } = require('./test_execution_review.cjs');
         }
         counts.viewports++;
       }
-      await page.goto(pathToFileURL(path.join(root, 'docs/ncaa/index.html')).href);
+      await page.goto(pathToFileURL(path.join(root, 'docs/ncaa/previous-live-before-frontier-r01.html')).href);
       await page.locator('#terminal-role-table tbody tr').first().waitFor();
       const terminal = JSON.parse(await page.locator('#terminal-data').textContent());
       assert.equal(terminal.issues.length, 142);
@@ -1367,7 +1367,7 @@ const { fixture: executionFixture } = require('./test_execution_review.cjs');
       }
       counts.viewports++;
     }
-    counts.b063r1Recovery = await require('./test_b063r1_dashboard_browser.cjs').verifyR1(browser, path.join(root, 'docs/ncaa/index.html'));
+    counts.b063r1Recovery = await require('./test_b063r1_dashboard_browser.cjs').verifyR1(browser, path.join(root, 'docs/ncaa/previous-live-before-frontier-r01.html'));
     counts.b063r3Evidence = await require('./test_b063r3_evidence_browser.cjs').verifyR3(browser, path.join(root, 'docs/ncaa/b063r2.html'));
     counts.b063r4Status = await require('./test_b063r4_status_browser.cjs').verifyR4(browser, path.join(root, 'docs/ncaa/b063r4.html'));
     counts.b063r5Status = await require('./test_b063r5_status_browser.cjs').verifyR5(browser, path.join(root, 'docs/ncaa/b063r5.html'));

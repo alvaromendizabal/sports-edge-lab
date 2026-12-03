@@ -3,6 +3,7 @@ import copy
 import hashlib
 import json
 from pathlib import Path
+from landing_routes import original_browser_routes, historical_outputs
 import re
 import unittest
 from unittest.mock import patch
@@ -89,14 +90,14 @@ class B063R8PublicStatus(unittest.TestCase):
 
     def test_prior_landing_and_dated_reports_remain_identical(self):
         pins=self.data['source_attribution']['preserved_git_blobs']
-        body=strip_r9_banner((DOC/'index.html').read_text())
+        body=strip_r9_banner((DOC/'previous-live-before-frontier-r01.html').read_text())
         self.assertEqual(blob(status.strip_banner(body).encode()),pins['docs/ncaa/index.html'])
         for path,expected in pins.items():
             if path.startswith('docs/ncaa/') and path!='docs/ncaa/index.html':
                 self.assertEqual(blob((ROOT/path).read_bytes()),expected,path)
         readme=(EX/'README.md').read_bytes().split(b'<!-- B063R8_STATUS_END -->\n\n',1)[1]
         self.assertEqual(blob(readme),pins['examples/ncaa_review/README.md'])
-        browser=(EX/'test_dashboard_browser.cjs').read_bytes().replace(b"    counts.b063r9Status = await require('./test_b063r9_status_browser.cjs').verifyR9(browser, path.join(root, 'docs/ncaa/b063r9.html'));\n",b'').replace(R8_LINE,b'')
+        browser=original_browser_routes((EX/'test_dashboard_browser.cjs').read_bytes()).replace(b"    counts.b063r9Status = await require('./test_b063r9_status_browser.cjs').verifyR9(browser, path.join(root, 'docs/ncaa/b063r9.html'));\n",b'').replace(R8_LINE,b'')
         self.assertEqual(blob(browser),pins['examples/ncaa_review/test_dashboard_browser.cjs'])
 
     def test_render_download_and_banner_are_exact_and_idempotent(self):
@@ -107,7 +108,7 @@ class B063R8PublicStatus(unittest.TestCase):
         self.assertEqual(page,status.render_page())
         self.assertNotIn('__B063R8_',page)
         self.assertIn('new Blob([exact]',page)
-        landing=strip_r9_banner((DOC/'index.html').read_text())
+        landing=strip_r9_banner((DOC/'previous-live-before-frontier-r01.html').read_text())
         self.assertEqual(status.render_banner(landing),landing)
         self.assertEqual(page.count('<tr>'),15)
 

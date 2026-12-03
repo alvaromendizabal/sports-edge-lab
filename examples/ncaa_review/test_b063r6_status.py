@@ -1,5 +1,6 @@
 """Actual recovery, failed science gate, and exact historical preservation."""
 from pathlib import Path
+from landing_routes import original_browser_routes, historical_outputs
 import copy
 import hashlib
 import json
@@ -77,7 +78,7 @@ class B063R6PublicStatus(unittest.TestCase):
 
     def test_original_landing_and_dated_companions_are_exactly_preserved(self):
         pins=self.data['source_attribution']['preserved_git_blobs']
-        body=strip_r7_banner((DOC/'index.html').read_text())
+        body=strip_r7_banner((DOC/'previous-live-before-frontier-r01.html').read_text())
         self.assertEqual(body.count(status.START),1)
         self.assertEqual(blob(status.strip_banner(body).encode()),pins['docs/ncaa/index.html'])
         for name in ('docs/ncaa/b063r5.html','docs/ncaa/data/B063R5_PUBLIC_STATUS.json',
@@ -90,7 +91,7 @@ class B063R6PublicStatus(unittest.TestCase):
         self.assertTrue(body.startswith(b'<!-- B063R6_STATUS_START -->'))
         self.assertEqual(body.count(b'<!-- B063R6_STATUS_END -->\n\n'),1)
         self.assertEqual(blob(body.split(b'<!-- B063R6_STATUS_END -->\n\n',1)[1]),pins['examples/ncaa_review/README.md'])
-        body=(EX/'test_dashboard_browser.cjs').read_bytes().replace(b"    counts.b063r9Status = await require('./test_b063r9_status_browser.cjs').verifyR9(browser, path.join(root, 'docs/ncaa/b063r9.html'));\n",b'').replace(b"    counts.b063r8Status = await require('./test_b063r8_status_browser.cjs').verifyR8(browser, path.join(root, 'docs/ncaa/b063r8.html'));\n",b'').replace(b"    counts.b063r7Status = await require('./test_b063r7_status_browser.cjs').verifyR7(browser, path.join(root, 'docs/ncaa/b063r7.html'));\n",b'')
+        body=original_browser_routes((EX/'test_dashboard_browser.cjs').read_bytes()).replace(b"    counts.b063r9Status = await require('./test_b063r9_status_browser.cjs').verifyR9(browser, path.join(root, 'docs/ncaa/b063r9.html'));\n",b'').replace(b"    counts.b063r8Status = await require('./test_b063r8_status_browser.cjs').verifyR8(browser, path.join(root, 'docs/ncaa/b063r8.html'));\n",b'').replace(b"    counts.b063r7Status = await require('./test_b063r7_status_browser.cjs').verifyR7(browser, path.join(root, 'docs/ncaa/b063r7.html'));\n",b'')
         self.assertEqual(body.count(R6_BROWSER_LINE),1)
         self.assertEqual(blob(body.replace(R6_BROWSER_LINE,b'')),pins['examples/ncaa_review/test_dashboard_browser.cjs'])
 
@@ -104,7 +105,7 @@ class B063R6PublicStatus(unittest.TestCase):
         self.assertNotIn('__B063R6_',body)
         self.assertIn('new Blob([exact]',body)
         self.assertIn('zero scientific-fit credit',body)
-        landing=strip_r7_banner((DOC/'index.html').read_text())
+        landing=strip_r7_banner((DOC/'previous-live-before-frontier-r01.html').read_text())
         self.assertEqual(status.render_banner(landing),landing)
         self.assertEqual(status.status_outputs({DOC/'index.html':status.strip_banner(landing)})[DOC/'index.html'],landing)
 

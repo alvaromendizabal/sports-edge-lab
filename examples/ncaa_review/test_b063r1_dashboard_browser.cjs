@@ -48,7 +48,7 @@ module.exports={verifyR1};
 if(require.main===module){
   const {chromium}=require(process.env.PLAYWRIGHT_MODULE_DIR||'playwright');
   (async()=>{const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE?{executablePath:process.env.CHROMIUM_EXECUTABLE}:{})});
-    try {console.log(JSON.stringify(await verifyR1(browser,path.resolve(__dirname,'../../docs/ncaa/index.html'))));}
+    try {console.log(JSON.stringify(await verifyR1(browser,path.resolve(__dirname,'../../docs/ncaa/previous-live-before-frontier-r01.html'))));}
     finally {await browser.close();}
   })().catch(error=>{console.error(error);process.exitCode=1;});
 }
