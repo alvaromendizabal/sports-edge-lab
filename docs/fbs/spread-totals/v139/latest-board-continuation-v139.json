@@ -1,0 +1,46 @@
+{
+  "additional_unmatched_source_events": 1,
+  "all891historicalvalues_unchanged": true,
+  "decoded_public_board_sha256": "ddfa16594bdd7333237afaf634e588faf4833be9225cb8d3beb93134e984dd67",
+  "full_future_schedule_complete": false,
+  "held_upcoming_winner_probabilities": 11,
+  "known_upcoming_games": 11,
+  "latest_board_as_of": "2026-12-03T19:11:49.720463Z",
+  "model_input_information_as_of": "2026-12-03T19:10:08.029693Z",
+  "new_projection_fits": 0,
+  "new_projection_inferences": 0,
+  "observed_native_contract_alternatives": 711,
+  "point_output_changes": [
+    {
+      "away": "Wake Forest",
+      "changes": {
+        "expected_home_minus_away_margin": {
+          "latest": -3.111111,
+          "prior": -2.111111
+        }
+      },
+      "game_id": "401858318",
+      "home": "Miami"
+    },
+    {
+      "away": "Toledo",
+      "changes": {
+        "expected_combined_total": {
+          "latest": 48.142187,
+          "prior": 47.142187
+        }
+      },
+      "game_id": "401869536",
+      "home": "Buffalo"
+    }
+  ],
+  "previous_coverage_gap_addendum_still_applies": true,
+  "qualified_probability_contracts": 171,
+  "same902manifest_population": true,
+  "saved_snapshot_issued_by_v139": false,
+  "schema": "fbs.v139.latest-board-continuation.public.v1",
+  "source_native_board_sha256": "3090b6ba438351f5637e6d032560f644ae6dd4d1fcac180f50bff0f5c9d9bc5c",
+  "source_owner_release": "V138",
+  "status": "LATEST_ACTUAL_V138_SNAPSHOT_RECOVERED",
+  "superseded_statement": "Latest native V138 board unavailable; older V137 board is the best recovered display"
+}
