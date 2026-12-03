@@ -1,55 +1,59 @@
 {
-  "version": "NFL_N222R7_SAVED_CAPTURE_AND_N222R8_QUALIFIED",
+  "version": "NFL_N222R8_RECOVERED_REPLAY_AND_N222R9_QUALIFIED",
   "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
   "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
-  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r7/",
-  "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/all-games/",
+  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r9/",
+  "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8-season/",
   "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#circa",
-  "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r7/#phone",
-  "deployed_at": "2026-12-02T22:22:26.253684+00:00",
-  "site_version": 95,
-  "site_source_commit": "2d9a5c998d2edc88e97adb2f255fd3cb3cf45729",
-  "archive_sha256": "f15db2b46f1134058ba944fd84aeff8d423dc222cfd84dec1c0ba7b1bff027fd",
-  "archive_bytes": 51591278,
+  "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/#print",
+  "deployed_at": "2026-12-03T02:29:51.358841+00:00",
+  "site_version": 97,
+  "site_source_commit": "b9eabd6bc2521d439b06cb7cd9b6cbb42f0d19df",
+  "archive_sha256": "a2fa721c86d6a3aa6b2c1f4fe958f223c8a97a0d126969f268ab1c0ccb32ab01",
+  "archive_bytes": 89374720,
   "audience": "public",
-  "native_publication_receipt": "publication-n222r7-v95.json",
-  "prior_publication_receipt": "publication-n222r3-v94.json",
-  "github_pull_request": "https://github.com/alvaromendizabal/sports-edge-lab/pull/517",
-  "github_source_provenance": "Version95 exact hosted sources mapped by publication-source-map-v95.json. Current R7 board and prior version94 root remain separate. Publication does not refresh research or prices.",
+  "native_publication_receipt": "publication-n222r9-v97.json",
+  "prior_publication_receipt": "publication-n222r7-v95.json",
+  "github_source_provenance": "Version 97 exact hosted sources are mapped by publication-source-map-v97.json. The hosted root presents R9 preparation and recovered R8 research; version 95 is preserved separately. No model inference, provider refresh or owner launch occurs in publication.",
   "scientific_scope": {
-    "release": "N222R7 dated owner evidence; N222R8 prepared and qualified",
+    "release": "N222R8 recovered research and selected replay; N222R9 prepared and qualified",
+    "scheduled_population": 272,
     "completed_population": 179,
-    "upcoming_games": 14,
-    "current_native_game_target_cases": 42,
-    "current_native_admitted_cases": 19,
-    "current_native_missing_cases": 23,
-    "games_with_selected_native_contracts": 10,
-    "games_without_selected_native_contracts": 4,
-    "distinct_observed_native_contracts": 305,
-    "native_model_contract_rows": 1220,
-    "new_fits_in_recovered_owner_return": 4,
-    "reused_fitted_units": 116,
-    "optimizer_calls": 64,
-    "new_fits_by_publication": 0,
-    "current_clinical_priced": false,
-    "current_clinical_pricing_block": "ISSUE_OUTSIDE_FINAL_CAPTURE_FRESHNESS_GATE",
-    "clinical_history_clock_utc": "2026-11-25T02:35:18+00:00",
-    "canonical_margin_winner_replay_correct": 118,
-    "canonical_margin_winner_replay_total": 179,
+    "upcoming_population_in_saved_census": 93,
+    "week13_games": 14,
+    "new_estimator_fold_components_in_recovered_owner_return": 600,
+    "reused_fitted_units": 16,
+    "failed_fit_components": 0,
+    "canonical_winner_validation_correct": 383,
+    "canonical_winner_validation_total": 570,
+    "canonical_2026_winner_replay_correct": 113,
+    "canonical_2026_winner_replay_total": 179,
+    "canonical_2026_margin_replay_mae": 9.559761879951244,
+    "canonical_2026_total_replay_mae": 11.007866642650013,
     "actual_tied_games_no_correct_win_credit": 1,
-    "prior_test_exposure": true,
-    "global_champion_promoted": false,
+    "exploratory_2026_winner_correct": 124,
+    "exploratory_2026_winner_total": 179,
+    "prior_2026_exposure": true,
+    "replay_original_issued_forecast_claim": false,
+    "validated_nominal_pregame_horizon_claim": false,
+    "saved_context_clocks_equal_kickoff": 11,
+    "native_missing_completed_game_target_cases": 537,
+    "native_missing_all_scheduled_game_target_cases": 816,
     "historical_qualified_contract_prediction_pairs": 0,
-    "historical_catalog_captures": 537,
     "binary_historical_accuracy": null,
+    "week13_native_missing_cases": 42,
     "prices_are_live": false,
     "v13": "INCOMPLETE",
+    "new_fits_by_publication": 0,
     "publication_refreshes_sources": false,
     "main_research_launched": false,
-    "next_execution": "N222R8_PREPARED_QUALIFIED_NOT_LAUNCHED",
-    "qualification_tests_passed": 1788,
-    "diagnostic_fit_units": 9,
-    "qualification_new_real_nfl_fits": 0
+    "next_execution": "N222R9_PREPARED_QUALIFIED_NOT_LAUNCHED",
+    "qualification_tests_passed": 1947,
+    "diagnostic_fit_units": 148,
+    "diagnostic_optimizer_calls": 147,
+    "qualification_new_real_nfl_fits": 0,
+    "registered_configurations": 224,
+    "maximum_chronological_fit_slots": 896
   },
   "verification": {
     "base_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
@@ -1017,8 +1021,8 @@
       },
       {
         "path": "index.html",
-        "bytes": 71343,
-        "sha256": "88a2992a0f163bb6ef040a57a9e63a021634697e82e0f0090fd17dbbf4a41fc1",
+        "bytes": 15660,
+        "sha256": "5953b192b2c5d6a0fceee58b742430c8cb23d9e2672e1568369deb21ebe504fa",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -1226,6 +1230,102 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
+        "path": "research/n222r8/README.md",
+        "bytes": 1604,
+        "sha256": "5d315327183e4f13a0d06e259c1a93db94c2cef68084c610a7f6a2fd2ff0007f",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8/board.json",
+        "bytes": 18981,
+        "sha256": "6a08edd80e47a3746f7914ab8d2446134ca87c58d830c1698d66071be3aa6160",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8/index.html",
+        "bytes": 35141,
+        "sha256": "43c8b087124cc0bdb64725dee9906809d6b8db0c4e19e93e8e78cdb3474e7dd2",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8/phone/week13-r8-01.png",
+        "bytes": 160174,
+        "sha256": "550419427d0c39aca8aa92233d232454bdc29c9d8b2fdd5b4097a0c8f47f5c2c",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8/phone/week13-r8-02.png",
+        "bytes": 160356,
+        "sha256": "7e6815bdb3606baf849402b0b0dbea743dfd27beab6da09b03c5f77f48eb9e37",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8/phone/week13-r8-03.png",
+        "bytes": 161373,
+        "sha256": "092d999a23f1af4610c51483d543c4a5a97dffd113263bddc803a7663c645618",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8/phone/week13-r8-04.png",
+        "bytes": 171003,
+        "sha256": "373b9a75f39d4d531839b3fc26e30431b629ad8e0ecee07fec988c0a6e8181a7",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8/phone/week13-r8-05.png",
+        "bytes": 156249,
+        "sha256": "55334971262a76b21b5e1a09527cf416947d034d2de9910680af1e6192cb4441",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8/phone/week13-r8-06.png",
+        "bytes": 156997,
+        "sha256": "a557d3c310b9c58af81de09e3df9da0406ced2964becd5ba1d77e43328292002",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8/phone/week13-r8-07.png",
+        "bytes": 162643,
+        "sha256": "9cd6b884663685669f2fcdb50792a561b84abab9f8695b90a20a4af06ed664fb",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8/phone-manifest.json",
+        "bytes": 2301,
+        "sha256": "ef731a8be1d13ca4e92d98f691f7e5c766a2b422d01a6d24a3e80e912466fd0a",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8-season/index.html",
+        "bytes": 102560,
+        "sha256": "f42a24a98fd54903dcea2a0380f90348f29b7481e51b518cd61d64eb8d057e07",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r8-season/season.json",
+        "bytes": 252989,
+        "sha256": "1e84496ccb1b6746887fee988282bbfb8df9f49a4058c93a8c9882b3aacd8643",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r9/README.md",
+        "bytes": 1202,
+        "sha256": "d52ba04ede746b99938a3866a6ba63cc78378a0556029c9a50a1171778cc9945",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r9/evidence.json",
+        "bytes": 4415,
+        "sha256": "ac5cb872ba7ab41ce730f08e39c5869b61254178b534abc901477e8aba2dbe69",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r9/index.html",
+        "bytes": 15629,
+        "sha256": "6151551aeb95b6a6f7a640bb35d8088bf09be8da5e404d1c13137e02d819efa1",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
         "path": "research-history.html",
         "bytes": 229463,
         "sha256": "80bf439ad4567d16edc600195785b202c14524c8fd03d0cca5a7502fb1453aba",
@@ -1235,6 +1335,12 @@
         "path": "saved-site-version-94.html",
         "bytes": 572358,
         "sha256": "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "saved-site-version-95.html",
+        "bytes": 71343,
+        "sha256": "88a2992a0f163bb6ef040a57a9e63a021634697e82e0f0090fd17dbbf4a41fc1",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3446,22 +3552,22 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       }
     ],
-    "method": "Native version95 deployment and exact source archive verified. Exact-head CI checks each declared anonymous asset against its explicit committed source mapping.",
-    "browser_status": "Root and phone image observed by parent; exhaustive1440px/390px workflow audit pending.",
-    "local_controls": "Static fourteen-game, branch, clock, nineteen-contract and readiness checks passed.",
+    "method": "Native version 97 deployment and exact source archive verified. Exact-head CI checks each declared anonymous asset against its explicit committed source mapping.",
+    "browser_status": "Managed preview desktop and phone image observed; exhaustive 1440px/390px workflow audit pending.",
+    "local_controls": "Static status, fourteen-game board, seven image integrity checks and full 272-game/179-outcome reconciliation passed.",
     "viewports_required": [
       1440,
       390
     ],
     "actual_counts": {
-      "PENDING": 565
+      "PENDING": 582
     },
     "browser_render_verified": false,
     "managed_preview_desktop_observed": true,
     "hosted_mobile_verified": false,
     "manifest_coverage": {
-      "declared_assets": 565,
-      "total_dist_files": 579,
+      "declared_assets": 582,
+      "total_dist_files": 596,
       "explicitly_excluded_preserved_archive_files": [
         "dashboard_n088/.nojekyll",
         "dashboard_n088/historical.json",
@@ -3478,24 +3584,24 @@
         "research/n222r7/__pycache__/build_public.cpython-312.pyc",
         "research/n222r7/__pycache__/render_phone_cards.cpython-312.pyc"
       ],
-      "coverage_statement": "565 of 579 deployed files declared. Eleven preserved legacy exclusions and three public-renderer bytecode caches are explicitly outside the HTTP manifest."
+      "coverage_statement": "582 of 596 deployed files declared. Eleven preserved legacy exclusions and three public-renderer bytecode caches remain explicitly outside the HTTP manifest."
     }
   },
   "native_bundle": {
-    "site_file_count": 579,
-    "archive_file_count": 580,
+    "site_file_count": 596,
+    "archive_file_count": 597,
     "additional_provider_metadata_files": 1,
-    "archive_bytes": 51591278,
-    "declared_current_assets": 565,
+    "archive_bytes": 89374720,
+    "declared_current_assets": 582,
     "preserved_archive_files_outside_http_manifest": 14
   },
   "archive_source_verification": {
     "status": "PASS",
     "scope": "Exact native pushed-source archive; distinct from pending complete HTTP hash audit",
-    "matched_files": 579
+    "matched_files": 596
   },
-  "entry_description": "14 dated December3\u20137 NFL outlooks; clinical points and separate exploratory native sides. R8 prepared and qualified, main research not launched.",
-  "current_research_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r7/",
+  "entry_description": "R9 qualified and awaiting owner launch; recovered R8 research, fourteen dated Week 13 forecasts, seven phone sheets and all 272 scheduled games with 179 saved outcomes.",
+  "current_research_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r9/",
   "archived_week12_scope": {
     "release": "N220 result reporting",
     "registered_games": 272,

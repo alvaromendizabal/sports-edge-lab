@@ -1,0 +1,90 @@
+{
+  "schema": "nfl.public.r8-phone-sheets/1",
+  "games": 14,
+  "sheets": 7,
+  "images": [
+    {
+      "path": "phone/week13-r8-01.png",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "2026_13_KC_LA",
+        "2026_13_CIN_CLE"
+      ],
+      "bytes": 160174,
+      "sha256": "550419427d0c39aca8aa92233d232454bdc29c9d8b2fdd5b4097a0c8f47f5c2c"
+    },
+    {
+      "path": "phone/week13-r8-02.png",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "2026_13_DET_ATL",
+        "2026_13_GB_NO"
+      ],
+      "bytes": 160356,
+      "sha256": "7e6815bdb3606baf849402b0b0dbea743dfd27beab6da09b03c5f77f48eb9e37"
+    },
+    {
+      "path": "phone/week13-r8-03.png",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "2026_13_JAX_CHI",
+        "2026_13_LAC_TB"
+      ],
+      "bytes": 161373,
+      "sha256": "092d999a23f1af4610c51483d543c4a5a97dffd113263bddc803a7663c645618"
+    },
+    {
+      "path": "phone/week13-r8-04.png",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "2026_13_SF_NYG",
+        "2026_13_WAS_TEN"
+      ],
+      "bytes": 171003,
+      "sha256": "373b9a75f39d4d531839b3fc26e30431b629ad8e0ecee07fec988c0a6e8181a7"
+    },
+    {
+      "path": "phone/week13-r8-05.png",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "2026_13_MIA_DEN",
+        "2026_13_PHI_ARI"
+      ],
+      "bytes": 156249,
+      "sha256": "55334971262a76b21b5e1a09527cf416947d034d2de9910680af1e6192cb4441"
+    },
+    {
+      "path": "phone/week13-r8-06.png",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "2026_13_BUF_NE",
+        "2026_13_CAR_MIN"
+      ],
+      "bytes": 156997,
+      "sha256": "a557d3c310b9c58af81de09e3df9da0406ced2964becd5ba1d77e43328292002"
+    },
+    {
+      "path": "phone/week13-r8-07.png",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "2026_13_HOU_PIT",
+        "2026_13_DAL_SEA"
+      ],
+      "bytes": 162643,
+      "sha256": "9cd6b884663685669f2fcdb50792a561b84abab9f8695b90a20a4af06ed664fb"
+    }
+  ],
+  "source_feature_cutoff_utc": "2026-11-25T02:39:13+00:00",
+  "replay_finished_utc": "2026-12-02T23:51:01.107955+00:00",
+  "native_qualified": 0,
+  "native_missing": 42,
+  "values_source": "board.json",
+  "new_forecasts": 0
+}
