@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 TARGET = ROOT / "docs/nba/current-r13/index.html"
-TEMPLATE = Path(__file__).with_name("r13_current_board.template.html")
+TEMPLATE = Path(__file__).with_name("r13_current_board.html.in")
 
 
 def rendered() -> str:
