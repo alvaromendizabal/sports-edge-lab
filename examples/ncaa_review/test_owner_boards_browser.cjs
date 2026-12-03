@@ -32,9 +32,11 @@ const server=http.createServer((req,res)=>{
     await page.waitForFunction(()=>document.querySelector('#observed-count').textContent!=='—');
     assert.equal(await page.locator('#observed-count').innerText(),rows.length.toLocaleString('en-US'));
     assert.match(await page.locator('#execution').innerText(),new RegExp(status.release.split('_').at(-1)+' runtime qualified'));
+    await page.getByText('Execution identity, source cutoff and publication',{exact:true}).click();
     assert.equal(await page.locator('#canonical-source').innerText(),status.canonical_source_sha256);
     assert.equal(await page.locator('#qualification-evidence').innerText(),status.owners[owner].qualification.receipt_sha256);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),true);
+    await page.getByText('Execution identity, source cutoff and publication',{exact:true}).click();
     await page.locator('#view').selectOption('all');
     assert.match(await page.locator('#count').innerText(),new RegExp(rows.length.toLocaleString('en-US')+' games'));
     assert.equal(await page.locator('#cards > article.card').count(),Math.min(18,rows.length));
