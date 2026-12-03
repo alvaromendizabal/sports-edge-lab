@@ -28,6 +28,11 @@
       "commit": "a38ccb42a05416b4cf1fedc6ac4249a96a15ac43",
       "source_path": "research/n222r7/README.md",
       "reason": "Dated README shipped with version95 before its native deployment receipt was added."
+    },
+    "saved-site-version-95.html": {
+      "kind": "COMMITTED_LOCAL_FILE",
+      "source_path": "saved-site-version-95.html.txt",
+      "reason": "Immutable version 95 hosted root bytes, with their original HTML base and root-relative navigation. Stored as a source artifact so the repository-relative HTML link checker does not misinterpret the hosted URL base."
     }
   }
 }
