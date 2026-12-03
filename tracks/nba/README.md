@@ -1,5 +1,22 @@
 # Sports Edge Lab · NBA
 
+<!-- NBA DECEMBER 2 R13 STATUS BEGIN -->
+## December 2: R13 verified for owner launch; R12 stopped, R11 forecasts retained
+
+[Frontier NBA board](../../docs/nba/frontier/index.html) · [Current status and forecast clocks](current/README.md) · [Qualified preparation evidence](reports/b120_r13_preparation_status.json) · [Existing public NBA site](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/)
+
+**R13 preparation and delivery are verified. All 943 native engineering tests passed, with zero failures or errors.** Bounded real-source data, fitting, warm reuse, retained-state continuity and memory qualification passed. The exact preparation-only rehearsal passed, and final prepared-release readback was verified on **December 2 at 4:41:47 PM Pacific**. The main research campaign remains for the user to launch; these checks establish no new campaign results, champion or accuracy improvement.
+
+The latest actual **R12** execution ended on **December 2 at 3:50:17 PM Pacific with signal 9 / exit 137**, during market feature preparation. The shared memory group recorded one additional out-of-memory kill. This supports a memory-associated interruption, but the shared counter does not identify the killed process or prove its exact cause. The recovered R12 checkpoint remains useful for resumption, and the separate compact diagnostic return was verified. **R8 remains the last verified reconstructable scientific return.** The newest durable checkpoint must be resolved again at owner launch; valid completed work remains preserved.
+
+**Published game forecasts remain R11's saved projection**, with inputs observed **December 2 at 10:59:42 AM Pacific** and application completed at **11:18:26 AM Pacific**. Its 1,226-game manifest includes 311 completed games; its saved November 30–December 6 week contains 40 forecasts. R12 execution evidence does not relabel these values or their clocks. Any later schedule observation is a separate calendar layer; unavailable later-game forecasts and authentic market contracts remain visible gaps.
+
+R13 prepares separate canonical and exploratory research tracks. Canonical choices use the two historical validation seasons; current-season optimization is explicitly selection-exposed and requires a later frozen prospective record. The 70% spread/totals target remains an ambition. Existing scores, issued records, archived card sets and unfavorable findings are retained. GitHub source publication, hosted deployment, source refresh and scientific execution have separate receipts.
+<!-- NBA DECEMBER 2 R13 STATUS END -->
+
+## Earlier December 2 and prior observations — retained history
+
+
 <!-- NBA DECEMBER 2 R12 STATUS BEGIN -->
 ## December 2: recovered R11 forecasts and three-target coverage
 

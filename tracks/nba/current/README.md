@@ -1,3 +1,38 @@
+# NBA Frontier — R13 ready, saved R11 forecasts preserved
+
+**R13 is verified preparation for the owner's next research run.** All **943 native engineering tests passed**, with zero failures or errors. Bounded real-source data, fitting, warm reuse, retained-state continuity and memory checks passed. The preparation-only rehearsal passed, and the prepared-release readback was verified **December 2 at 4:41:47 PM Pacific**. The preparer launched no main research campaign. These engineering checks are separate from new scientific results or champion selection.
+
+[Frontier NBA board](../../../docs/nba/frontier/index.html) · [Preparation and recovery status](../reports/b120_r13_preparation_status.json) · [Existing public NBA site](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/) · [Preserved Spread & Totals edition](../../../docs/nba/spread-totals/index.html)
+
+## Four distinct evidence states
+
+| Evidence | Current verified scope |
+|---|---|
+| R13 preparation | Native qualification and prepared-release delivery passed; the main campaign remains user-launched. No new campaign result or accuracy improvement is claimed. |
+| R12 actual execution | Signal 9 / exit 137 at December 2, 3:50:17 PM Pacific during market feature preparation; a shared memory-group OOM kill was observed. The compact diagnostic return is verified, and the scientific work remains partial and resumable. |
+| Recovery authority | The newer R12 durable checkpoint is distinct from R8, the last verified reconstructable scientific return. The next owner launch resolves the newest checkpoint again and preserves reusable work. |
+| Published forecasts | The authenticated R11 projection remains unchanged: 1,226 observed games, 311 completed games, and 40 saved November 30–December 6 forecasts. These values do not become R12 or R13 forecasts. |
+
+The R12 memory observation supports a **memory-associated interruption**, not exact attribution of the OOM event to a particular process. Its selected checkpoint records zero new fit counters for that checkpoint scope; final whole-invocation fit accounting remains unverified. The diagnostic archive does not establish a completed scientific return.
+
+## Forecast, source and market clocks
+
+The published R11 model inputs were observed **December 2 at 10:59:42 AM Pacific** (**18:59:42.726909 UTC**). The saved application completed at **11:18:26 AM Pacific** (**19:18:26.926190 UTC**), and the public projection was produced at **1:15:31 PM Pacific** (**21:15:31.853098 UTC**). Those three clocks remain distinct from later preparation and publication times. Actual quote clocks remain attached to each market observation.
+
+The saved weekly forecast window ends **December 6**. A later next-seven-day calendar view must disclose its own observation time, preserve all retained game identities, and show unavailable forecasts for newly observed games. An incomplete source response cannot establish an empty day or a complete schedule. No updated schedule or status observation reissues a saved forecast or supplies a missing authentic market threshold.
+
+The retained R11 winner replay is **202/311 correct (64.95%)**, with **0/311 as-issued-only settled coverage**. Exact Kalshi spread grading covers **7/311 games, with 3 correct**; totals have **0/311 settled contracts**. These dated metrics retain their original denominators and qualifications. They establish neither 70% spread/totals accuracy nor prospective profit. The detailed earlier evidence below remains unchanged.
+
+## Research prepared, results pending
+
+The canonical track uses 2024–25 and 2025–26 for selection and keeps 2026–27 outcomes out of its model and policy choices. The exploratory track may optimize on completed 2026–27 games, but every such retrospective result is selection-exposed. Promising policies require a frozen prospective evaluation. Broader historical training, basketball feature interactions, calibration and direct spread/totals policies are prepared research branches, not completed experiments.
+
+The new status report adds no game prediction, changes no historical metric and promotes no model. The historical owner-summary JSON, original forecast projection, prior pages and all existing card sets remain preserved. GitHub publication, hosted deployment, source refresh and owner research execution are separately evidenced.
+
+---
+
+## Earlier R11 forecast recovery and R12 preparation — dated history
+
 # NBA Spread & Totals — recovered R11 forecasts through 311 completed games
 
 **The exact R11 durable checkpoint now supplies all 311 completed-game winner forecasts and all 40 weekly game cards.** Its model inputs were refreshed on **December 2 at 10:59:42 AM Pacific**; the saved application completed at **11:18:26 AM Pacific**. This publication recovers saved values and preserves the frozen pretest selection. It does not train, infer, select, collect sources or launch the owner run.
