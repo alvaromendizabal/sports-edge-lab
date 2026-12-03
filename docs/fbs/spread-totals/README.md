@@ -1,3 +1,20 @@
+<!-- FBS_V136_READINESS_BEGIN -->
+# December 2: V136 launch package delivered; owner execution pending
+
+The [V136 readiness board](v136/index.html) combines the newly prepared execution status with the **unchanged December 2, 8:58 a.m. Pacific forecast export**: 902 observed games, 891 completed, 11 upcoming and 10 in the captured current week. The [phone status card](v136/release-status.png) and [sanitized release record](v136/release-status.json) distinguish preparation from model results. The earlier V134 board and every saved game-card byte remain preserved.
+
+The finite campaign registers ceilings of **522 policy jobs, 558 base-estimator fits and 1,044 calibration components**. It includes 5,792 new opponent graph columns and up to 5,248 interaction candidates; those catalog counts are not selected-model feature counts. Track A uses chronological 2024/2025 validation and a frozen 2026 comparison. Track B is separate, explicitly exposed 2026 exploration. Missing source/framework branches remain visible.
+
+The exact canonical archive passed its local self-test and **46 independent tests with zero failures or skips**. Bounded invented-data fixtures performed 25 base fits and 16 calibrations. These are engineering tests, with **zero new owner research fits or forecasts**. Native qualification, verified installation, remote backup and the main owner run remain pending the delivered private command. The public page contains no executable or private delivery package.
+
+Current reported source coverage and current fitted inputs remain distinct: four upcoming games have qualified MOS forecasts, six have MEX-only advisories, and one has a later NBX-only advisory. The four displayed models use zero weather and availability inputs; timestamp-qualified availability is attached to 0/902 games in this saved export. V136's broader source preparation and source ablations still need their actual owner return.
+
+This source update performs no forecast refresh, rescoring, fitting, champion promotion or market execution. GitHub source publication and Site deployment require their separate receipts. Historical reports below retain their original dates and qualifications.
+
+<!-- FBS_V136_READINESS_END -->
+
+---
+
 # December 2 — V134 verified; December 2 saved board accounted for
 
 [Open the December 2 Spread & Totals report](v134/index.html) · [Derived public data](v134/board.json) · [All 11 phone-card files](v134/cards/manifest.json) · [Preserved November 30 board](latest.html)
