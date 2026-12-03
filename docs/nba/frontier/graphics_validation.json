@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "graphics": 41,
+  "individual_game_cards": 29,
+  "daily_slate_cards": 12,
+  "all29target_games_preserved": true,
+  "authentic_next_window_spread_and_total_covered_games": [
+    "0022601202",
+    "0022601203"
+  ],
+  "all_png_hashes_verified": true,
+  "zip_test_passed": true,
+  "full_precision_display_checks": 3400,
+  "full_precision_display_mismatches": 0,
+  "new_inference_calls": 0,
+  "actual_contract_conditions_and_separate_observation_clocks_on_cards": true,
+  "view_image_samples": [
+    "Dec7 GSW/NOP game",
+    "Dec2 slate1",
+    "Dec4 PHI/ATL game",
+    "Dec4 two-game slate"
+  ],
+  "root_browser_QA": "separate root verification",
+  "final_source_provenance_reconciled": true,
+  "source_data_sha256": "3e76e136ee6abd468c796861bad0fcc29e0c4b2ef045a9ccbd9bdebe1c267245",
+  "original_render_source_sha256": "b89ac43de141d3d6345a95cee16fd88b6070fd3d6ad1c5a7ddb5f11402cf9057",
+  "exact_original_render_source_reconstructed_without_injury_context": true,
+  "png_bytes_preserved_during_provenance_reconciliation": true,
+  "current_manifest_pin": {
+    "bytes": 16366,
+    "sha256": "ff61ea58ab4392c03b38343c99fb8c95d48760c4a6746a4c53196e2647c9cc32"
+  },
+  "current_zip_pin": {
+    "bytes": 5172097,
+    "sha256": "5d7ac258cb081faaaa76b62e2cd3ce03d6edbcc6a35bbe25327f865e45ed1163"
+  }
+}
