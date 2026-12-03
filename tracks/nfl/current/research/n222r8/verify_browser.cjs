@@ -16,7 +16,7 @@ async function verify({browser,output,url=null,reportLabel='n222r8-recovered-sou
     assert.equal(await card.locator('[data-value="probability"]').innerText(),`${g.selected_win_probability_pct.toFixed(1)}% win marginal`);
     assert.equal(await card.locator('[data-value="margin"]').innerText(),`${g.margin_favorite} by ${g.margin_favorite_points.toFixed(1)}`);
     assert.equal(await card.locator('[data-value="total"]').innerText(),g.combined_total.toFixed(1));
-    assert((await card.innerText()).includes(g.kickoff_pacific));assert.equal(await card.getByText('Unavailable',{exact:true}).count(),3);
+    assert((await card.innerText()).toUpperCase().includes(g.kickoff_pacific.toUpperCase()), 'Rendered kickoff must match the saved clock after CSS uppercase presentation');assert.equal(await card.getByText('Unavailable',{exact:true}).count(),3);
    }
    const sizes=await page.locator('.game .forecast span,.game .forecast small,.game .market strong,.clock-line').evaluateAll(elements=>elements.map(el=>parseFloat(getComputedStyle(el).fontSize)));assert(sizes.every(s=>s>=14));await noOverflow();
    await page.screenshot({path:path.join(destination,`board-${width}.png`),fullPage:false});
