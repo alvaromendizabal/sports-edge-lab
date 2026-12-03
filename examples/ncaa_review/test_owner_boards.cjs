@@ -7,7 +7,21 @@ const B=require('../../docs/ncaa/owner_boards.js');
 function position(extra={}){return {contract_id:'SYNTHETIC-CONTRACT',target:'margin',coordinate:'home_minus_away',operator:'gt',strike:7,model_id:'SYNTHETIC-MODEL',horizon_minutes:60,feature_cutoff:'2026-12-01T17:00:00Z',forecast_issued_at:'2026-12-01T18:00:00Z',primary_strike:true,selected_side:'YES',selected_side_probability:.7,yes_probability:.7,no_probability:.3,proposition:'Invented Home wins by more than 7',candidate_status:'POINT_SIDE_BASELINE',status:'pending',...extra};}
 function game(owner='ncaam',id='SYNTHETIC-SHARED-ID',p=null){return {league:owner,event_id:id,home_team:owner==='ncaam'?'Invented Men Home':'Invented Women Home',away_team:'Invented Away',event_time:'2026-12-03T20:00:00Z',event_time_pacific:'2026-12-03T12:00:00-08:00',source_observed_at:'2026-12-01T19:15:30.818881Z',source_sha256:'1'.repeat(64),source_status:'scheduled',completed:false,this_week_pacific:true,winner:null,expected_home_minus_away_margin:null,expected_total:null,kalshi_positions:p?[p]:[],preferred_spread:p,preferred_total:null,missing_inputs:['Qualified forecast unavailable'],predictions:[],evaluation_role:'CURRENT_PREGAME'};}
 function payload(games=[game(),game('ncaaw')]){return {schema:'sel.ncaa.r58.all_game_cards.v1',product:'Spread & Totals',games,asof_utc:'2026-12-01T19:15:30.850792Z',presentation_review_prepared_at:'2026-12-01T19:34:32.637098Z',release_source_sha256:'2'.repeat(64),source_projection:{release_label:'Invented source fixture'},coverage:[{league:'ncaam',season_end_year:2027},{league:'ncaaw',season_end_year:2027}],rankings:{ncaam:{spread:[],total:[],net_return:[]},ncaaw:{spread:[],total:[],net_return:[]}}};}
-function status(){const s=JSON.parse(fs.readFileSync(path.join(__dirname,'../../docs/ncaa/owner_execution_status.json'),'utf8'));for(const row of Object.values(s.owners))Object.assign(row.qualification,{status:'PENDING_FINAL_RECEIPT',receipt_sha256:null,qualified_at_utc:null});return s;}
+function status(){
+ const s=JSON.parse(fs.readFileSync(path.join(__dirname,'../../docs/ncaa/owner_execution_status.json'),'utf8'));
+ Object.assign(s,{schema:'sel.ncaa.separate_owner.execution_status.v2',release:'NCAA_V13_FRONTIER_R03',canonical_source_sha256:'6'.repeat(64),canonical_source_bytes:1234,readiness:'PENDING_FINAL_QUALIFICATION',owner_commands_delivered:false});
+ delete s.observed_board;delete s.prepared_research_scope;
+ for(const [owner,row] of Object.entries(s.owners)){
+  delete row.predecessor_recovery;delete row.registered_campaign;
+  row.owner_command_delivered=false;row.campaign.release=s.release;row.historical_qualification={source_sha256:'2'.repeat(64)};
+  Object.assign(row.current_sources,{source_sha256:'2'.repeat(64),evidence_release:'NCAA_V13_FRONTIER_R01',evidence_role:'PRESERVED_PRIOR_SOURCE_SAMPLE'});
+  row.latest_owner_attempt={owner,release:'NCAA_V13_FRONTIER_R02',status:'RUNNING',run_id:'INVENTED_OWNER_RUN',source_sha256:'3'.repeat(64),evidence_sha256:'4'.repeat(64),owner_main_launched:true,started_at_utc:'2026-12-03T19:55:00Z',status_observed_at_utc:'2026-12-03T20:05:00Z',completed_at_utc:null,new_scientific_fits:55,fit_count_basis:'INVENTED_FIXTURE_ARTIFACT_COUNT',status_summary:'Invented observed main execution',verified_returns:[]};
+  row.historical_owner_attempts=[];
+  row.qualification={status:'PENDING_FINAL_RECEIPT',source_sha256:s.canonical_source_sha256,receipt_sha256:null,qualified_at_utc:null,three_minute_occupancy_gate:'NOT_RUN'};
+ }
+ return s;
+}
+function qualify(s,owner){Object.assign(s.owners[owner].qualification,{status:'PASS',receipt_sha256:'4'.repeat(64),qualified_at_utc:'2026-12-03T21:00:00Z',real_data_diagnostic_fits:10,calibrations:4,exact_reuses:2,interruption_recovery_verified:true,publication_recovery_verified:true,worker_cpu_seconds:25.6,peak_scientific_workers:4,three_minute_occupancy_gate:'NOT_PROVEN'});}
 
 test('separate owner membership preserves shared event IDs and every original record',()=>{
  const data=payload(),original=JSON.stringify(data),men=B.scopedPayload(data,'ncaam'),women=B.scopedPayload(data,'ncaaw');
@@ -24,6 +38,24 @@ test('all-game views retain missing forecasts, unknown event clocks and complete
 test('foreign owners and within-owner duplicate identities are rejected',()=>{
  assert.throws(()=>B.scopedPayload(payload(),'nba'));assert.throws(()=>B.scopedPayload(payload([game(),game()]),'ncaam'));
  assert.throws(()=>B.scopedPayload(payload([game('nba')]),'ncaam'));
+});
+test('pagination renders bounded owner pages while retaining every filtered identity',()=>{
+ const games=Array.from({length:37},(_,i)=>game('ncaam','INVENTED-'+String(i).padStart(2,'0'))),data=payload([...games,game('ncaaw')]),seen=[];
+ for(let page=0;page<3;page++){
+  const current=B.pageRows(data,'ncaam',{view:'all',page});assert.equal(current.total,37);assert.equal(current.pages,3);assert(current.rows.length<=18);
+  const html=current.rows.map(g=>B.cardHtml(g,data,'ncaam')).join('');assert((html.match(/<article class="card">/g)||[]).length<=18);seen.push(...current.rows.map(g=>g.event_id));
+ }
+ assert.deepEqual(new Set(seen),new Set(games.map(g=>g.event_id)));assert.equal(seen.length,37);
+ assert.equal(B.pageRows(data,'ncaam',{view:'all',page:99}).page,2);assert.equal(B.pageRows(data,'ncaam',{view:'all',query:'INVENTED-36'}).rows.length,1);
+});
+test('unresolved source observations do not inflate the distinct-game denominator',()=>{
+ const data=payload();data.source_projection.schema='sel.ncaa.public_observed_union.v1';data.official_full_census_verified=false;data.new_forecasts_created=0;
+ const row={league:'ncaam',event_id:'ncaam:ncaa:contest:999',home_team:'Invented Home',away_team:'Invented Away',event_time:null,event_time_pacific:null,source_observed_at:'2026-12-03T20:00:00Z',source_sha256:'8'.repeat(64),source_status:'scheduled',time_precision:'unknown',possible_cross_source_duplicate:true,not_additional_distinct_game:true,forecasts_available:false};
+ data.unresolved_source_records=[row];const descriptor={per_owner:{ncaam:{games:1,completed:0,captured_week:1,unresolved_source_records:1},ncaaw:{games:1,completed:0,captured_week:1,unresolved_source_records:0}}};B.validateObservedPayload(data,descriptor);
+ assert.equal(B.rowsFor(data,'ncaam',{view:'all'}).length,1);assert.equal(B.pageRows(data,'ncaam',{view:'source_inventory'}).rows[0],row);assert.equal(B.rowsFor(data,'ncaaw',{view:'source_inventory'}).length,0);
+ assert.match(B.cardHtml(row,data,'ncaam'),/Time unavailable/);assert.throws(()=>B.gameSvg(row,data,'ncaam'),/not forecast game cards/);
+ row.not_additional_distinct_game=false;assert.throws(()=>B.validateObservedPayload(data,descriptor),/denominator/);row.not_additional_distinct_game=true;
+ data.games[0].expected_total=145;assert.throws(()=>B.validateObservedPayload(data,descriptor),/Qualification forecasts/);
 });
 test('empty forecast fields remain unavailable and do not become default picks or zeros',()=>{
  const g=game(),data=payload([g]),before=JSON.stringify(data),html=B.cardHtml(g,data,'ncaam');
@@ -63,13 +95,82 @@ test('saved resolved NO remains a win while pending and void records stay separa
  const ledger=B.settlementLedger(payload([g,game('ncaaw')]),'ncaam'),resolved=ledger.find(r=>r.status==='normal resolved');
  assert.equal(resolved.correct,1);assert.equal(resolved.settled,1);assert.equal(ledger.find(r=>r.status==='pending').settled,0);assert.equal(ledger.find(r=>r.status==='void').settled,0);
 });
-test('qualification PASS needs an exact owner/source receipt and cannot imply a main run',()=>{
- const s=status();B.validateStatus(s,'ncaam');assert.equal(B.qualificationLabel(s.owners.ncaaw.qualification),'Qualification evidence pending');
+test('replacement qualification stays separate from a real observed prior owner run',()=>{
+ const s=status();B.validateStatus(s,'ncaam');assert.equal(B.qualificationLabel(s.owners.ncaaw.qualification,'R03'),'R03 qualification pending');
  const q=s.owners.ncaam.qualification;q.status='PASS';assert.throws(()=>B.validateStatus(s,'ncaam'),/exact completed receipt/);
- Object.assign(q,{receipt_sha256:'4'.repeat(64),qualified_at_utc:'2026-12-02T23:00:00Z',real_data_diagnostic_fits:10,calibrations:4,exact_reuses:2,interruption_recovery_verified:true,worker_cpu_seconds:25.6});
- B.validateStatus(s,'ncaam');assert.match(B.executionHtml(s,'ncaam'),/Runtime qualified/);assert.match(B.executionHtml(s,'ncaam'),/0 main runs/);
+ qualify(s,'ncaam');
+ B.validateStatus(s,'ncaam');assert.match(B.executionHtml(s,'ncaam'),/R03 runtime qualified/);assert.match(B.executionHtml(s,'ncaam'),/55 observed scientific fits/);assert.match(B.executionHtml(s,'ncaam'),/Latest observed owner run · R02/);
+ assert.doesNotMatch(B.executionHtml(s,'ncaam'),/0 main runs|Latest owner execution · R01/);
  q.source_sha256='5'.repeat(64);assert.throws(()=>B.validateStatus(s,'ncaam'),/source/);q.source_sha256=s.canonical_source_sha256;
  s.owners.ncaam.campaign.main_runs=1;assert.throws(()=>B.validateStatus(s,'ncaam'),/newer owner campaign/);
+});
+test('ready release requires both source-bound receipts and each delivered owner command',()=>{
+ const s=status();qualify(s,'ncaam');s.owners.ncaam.owner_command_delivered=true;B.validateStatus(s,'ncaam');
+ s.readiness='QUALIFIED_AWAITING_OWNER_LAUNCH';assert.throws(()=>B.validateStatus(s,'ncaam'),/both owner qualification/);qualify(s,'ncaaw');B.validateStatus(s,'ncaam');
+ s.owner_commands_delivered=true;assert.throws(()=>B.validateStatus(s,'ncaam'),/both qualified owner commands/);s.owners.ncaaw.owner_command_delivered=true;B.validateStatus(s,'ncaam');
+ s.owners.ncaaw.qualification.source_sha256='9'.repeat(64);assert.throws(()=>B.validateStatus(s,'ncaam'),/source/);
+});
+test('short finite work does not prove the three-minute occupancy gate',()=>{
+ const s=status();qualify(s,'ncaam');const q=s.owners.ncaam.qualification;q.three_minute_occupancy_gate='PASS';assert.throws(()=>B.validateStatus(s,'ncaam'),/Occupancy PASS/);
+ q.occupancy_evidence={eligible_seconds:179,useful_fit_fraction:.9,receipt_sha256:'7'.repeat(64)};assert.throws(()=>B.validateStatus(s,'ncaam'),/Occupancy PASS/);
+ q.occupancy_evidence.eligible_seconds=180;q.occupancy_evidence.useful_fit_fraction=.8;B.validateStatus(s,'ncaam');
+});
+test('public status rejects private paths and invented completion of a running owner attempt',()=>{
+ const s=status();s.owners.ncaam.latest_owner_attempt.status_summary='s3://invented-private/path';assert.throws(()=>B.validateStatus(s,'ncaam'),/Private paths/);
+ delete s.owners.ncaam.latest_owner_attempt.status_summary;s.owners.ncaam.latest_owner_attempt.status='COMPLETED_VERIFIED';assert.throws(()=>B.validateStatus(s,'ncaam'),/stop clock/);
+});
+test('partial owner execution retains positive observed fits and requires its actual stop clock',()=>{
+ const s=status(),a=s.owners.ncaam.latest_owner_attempt;
+ Object.assign(a,{status:'PARTIAL_RESUMABLE',completed_at_utc:'2026-12-03T20:00:00Z',new_scientific_fits:53});B.validateStatus(s,'ncaam');
+ assert.match(B.executionHtml(s,'ncaam'),/Partial · resumable/);assert.match(B.executionHtml(s,'ncaam'),/53 observed scientific fits/);
+ a.completed_at_utc=null;assert.throws(()=>B.validateStatus(s,'ncaam'),/stop clock/);
+});
+test('unverified completion keeps observed fits without inventing source or start evidence',()=>{
+ const s=status(),a=s.owners.ncaaw.latest_owner_attempt;
+ Object.assign(a,{status:'STATUS_NOT_VERIFIED',source_sha256:null,started_at_utc:null,new_scientific_fits:60});B.validateStatus(s,'ncaaw');
+ assert.match(B.executionHtml(s,'ncaaw'),/Completion unverified/);assert.match(B.executionHtml(s,'ncaaw'),/60 observed scientific fits/);
+ a.status='COMPLETED_VERIFIED';assert.throws(()=>B.validateStatus(s,'ncaaw'),/observed-run evidence/);
+});
+test('R04 pending qualification never claims owner launch is prepared',()=>{
+ const s=status();s.release='NCAA_V13_FRONTIER_R04';for(const row of Object.values(s.owners))row.campaign.release=s.release;
+ B.validateStatus(s,'ncaam');assert.match(B.executionHtml(s,'ncaam'),/R04 qualification pending/);
+ assert.match(B.executionHtml(s,'ncaam'),/Qualification and command pending/);assert.doesNotMatch(B.executionHtml(s,'ncaam'),/Owner launch prepared/);
+});
+test('predecessor component recovery never changes newest-attempt fit credit',()=>{
+ const s=status(),row=s.owners.ncaaw;row.latest_owner_attempt.new_scientific_fits=null;
+ row.predecessor_recovery={status:'PASS',owner:'ncaaw',source_sha256:s.canonical_source_sha256,receipt_sha256:'a'.repeat(64),base_model_components:60,calibrator_components:0,completed_worker_envelopes_without_parent_commit:10,original_indexes_unchanged:true,actual_new_fit_credit:0,actual_calibration_credit:0,staging_is_not_actual_reuse:true,scope:'PREDECESSOR_COMPONENT_INTEGRITY_AND_STAGING_NOT_NEWEST_ATTEMPT_FIT_COUNT'};
+ B.validateStatus(s,'ncaaw');assert.match(B.executionHtml(s,'ncaaw'),/Fit count unavailable/);
+ assert.match(B.recoveryHtml(s,'ncaaw'),/60 base-model components and 0 calibrator components/);
+ row.predecessor_recovery.actual_new_fit_credit=60;assert.throws(()=>B.validateStatus(s,'ncaaw'),/new owner fit or reuse credit/);
+});
+test('prepared fit budgets cannot acquire completion credit',()=>{
+ const s=status();s.prepared_research_scope={status:'SEALED_SOURCE_DEFAULTS_NOT_COMPLETED_RESEARCH',source_sha256:s.canonical_source_sha256,receipt_sha256:'b'.repeat(64),maximum_new_fit_contexts_per_owner:32,canonical_fit_context_budget:24,exploratory_fit_context_budget:8,maximum_calibration_contexts_per_track:5,maximum_feature_candidates:100,scientific_fit_credit:0,all_features_or_models_exhausted:false,registered_estimator_families:['invented'],training_windows:['invented'],source_dependent_branches:[],deferred_branches:[]};
+ B.validateStatus(s,'ncaam');assert.match(B.recoveryHtml(s,'ncaam'),/Default ceiling per owner: 32 new fit contexts/);
+ s.prepared_research_scope.scientific_fit_credit=32;assert.throws(()=>B.validateStatus(s,'ncaam'),/zero completion credit/);
+});
+test('a source-bound observed current owner run replaces the pending launch state',()=>{
+ const s=status(),row=s.owners.ncaam,a=row.latest_owner_attempt;Object.assign(a,{release:s.release,source_sha256:s.canonical_source_sha256});
+ assert.throws(()=>B.validateStatus(s,'ncaam'),/exact observed run/);
+ Object.assign(row.campaign,{main_runs:1,status:a.status,run_id:a.run_id,evidence_sha256:a.evidence_sha256,asof_utc:a.status_observed_at_utc,owner_scientific_fit_credit:null});
+ B.validateStatus(s,'ncaam');assert.doesNotMatch(B.executionHtml(s,'ncaam'),/Owner launch prepared/);
+ for(const owner of ['ncaam','ncaaw']){qualify(s,owner);s.owners[owner].owner_command_delivered=true;}
+ Object.assign(s,{readiness:'QUALIFIED_AWAITING_OWNER_LAUNCH',owner_commands_delivered:true});assert.throws(()=>B.validateStatus(s,'ncaam'),/cannot remain awaiting/);
+ s.readiness='QUALIFIED_OWNER_EXECUTION_AVAILABLE';B.validateStatus(s,'ncaam');row.campaign.evidence_sha256='9'.repeat(64);
+ assert.throws(()=>B.validateStatus(s,'ncaam'),/exact observed run/);
+});
+test('registration keeps its owner receipt and cannot count as completed research',()=>{
+ const s=status();qualify(s,'ncaam');const row=s.owners.ncaam;
+ row.registered_campaign={status:'REGISTERED_NOT_EXECUTED',owner:'ncaam',source_sha256:s.canonical_source_sha256,receipt_sha256:'c'.repeat(64),qualification_receipt_sha256:'4'.repeat(64),asof_utc:'2026-12-03T20:00:00Z',registered_contexts:8,canonical_contexts:6,exploratory_contexts:2,recipe_descriptors:10,recipes_with_contexts:3,feature_candidates:20,cataloged_feature_views:4,distinct_training_contexts:2,direct_market_contexts:0,calibrator_task_ids_materialized:0,new_fit_credit:0,new_calibration_credit:0,main_launch_must_refresh_and_reregister:true,all_catalog_views_claimed_in_each_track:false,source_family_gaps:['invented_missing_source'],direct_market_status:'BLOCKED_NO_AUTHENTIC_CONTRACT_ROWS'};
+ B.validateStatus(s,'ncaam');assert.match(B.recoveryHtml(s,'ncaam'),/8 fit contexts are registered/);assert.match(B.recoveryHtml(s,'ncaam'),/zero new fit or calibration credit/);
+ row.registered_campaign.new_fit_credit=8;assert.throws(()=>B.validateStatus(s,'ncaam'),/Registration counts/);
+});
+test('cached Pacific formatting keeps daylight-saving transition output unchanged',()=>{
+ const P=B;
+ for(const stamp of ['2026-03-08T09:30:00Z','2026-03-08T10:30:00Z','2026-11-01T08:30:00Z','2026-11-01T09:30:00Z']){
+  const date=new Date(stamp),format=options=>new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',...options}).format(date);
+  assert.equal(P.eventTime(stamp),format({weekday:'short',month:'short',day:'numeric'})+' · '+format({hour:'numeric',minute:'2-digit'})+' PT');
+  assert.equal(P.pacificClock(stamp),format({month:'short',day:'numeric',year:'numeric'})+' · '+format({hour:'numeric',minute:'2-digit'}).replace('AM','a.m.').replace('PM','p.m.')+' PT');
+ }
 });
 test('the shared saved game bytes must match both size and SHA before use',async()=>{
  const bytes=Buffer.from(JSON.stringify(payload())),expected={bytes:bytes.length,sha256:crypto.createHash('sha256').update(bytes).digest('hex')};
@@ -86,10 +187,10 @@ test('publication wording identifies only the exact authorized serving origin',(
  assert.match(B.executionHtml(status(),'ncaaw'),/Preview \/ source review/);
  assert.match(B.executionHtml(status(),'ncaam',origin),/Deployment receipt recorded separately/);
 });
-test('final diagnostic status exposes bounded gaps without granting owner research credit',()=>{
- const s=JSON.parse(fs.readFileSync(path.join(__dirname,'../../docs/ncaa/owner_execution_status.json'),'utf8'));
+test('preserved diagnostic sample keeps its original source identity and coverage gaps',()=>{
+ const s=status();
  for(const owner of ['ncaam','ncaaw']){B.validateStatus(s,owner);const html=B.currentSourcesHtml(s,owner),c=s.owners[owner].current_sources;
-  assert.match(html,new RegExp(c.sampled_games+' sampled games'));assert.match(html,/no reviewed Kalshi contracts/);assert.match(html,/availability remains unknown/i);assert.match(html,/three-minute occupancy gate was not exercised/);
+  assert.match(html,new RegExp(c.sampled_games+' sampled games'));assert.match(html,/no reviewed Kalshi contracts/);assert.match(html,/availability remains unknown/i);assert.match(html,/not a fresh R03 collection/);
   assert.equal(s.owners[owner].campaign.owner_scientific_fit_credit,0);assert.equal(s.owners[owner].forecasts.new_forecasts,0);
  }
  s.owners.ncaam.current_sources.feature_rows++;assert.throws(()=>B.currentSourcesHtml(s,'ncaam'),/inconsistent/);
@@ -114,9 +215,11 @@ test('the full public snapshot retains every owner game, saved outcome and unava
   assert.equal(scoped.games.filter(g=>g.completed).length,expected.completed);assert.equal(scoped.games.filter(g=>g.this_week_pacific).length,expected.captured_week);
   for(const g of scoped.games){
    assert.equal(g.winner,null);assert.equal(g.expected_total,null);assert.equal(g.expected_home_minus_away_margin,null);assert.equal(B.contractAudit(g).issues.size,0);
-   const html=B.cardHtml(g,d,owner);assert.match(html,/Predicted winner/);assert.match(html,/Unavailable/);
    if(g.completed){assert.equal(global.NCAAJmacPresentation.observedFinal(g,d).status,'CONSISTENT_SAVED_RESULT');completed++;}checked++;
   }
+  const first=B.pageRows(d,owner,{view:'all',page:0}),last=B.pageRows(d,owner,{view:'all',page:Number.MAX_SAFE_INTEGER});
+  assert.equal(first.total,expected.games);assert(first.rows.length<=18);assert(last.rows.length<=18);
+  for(const g of [...first.rows,...last.rows]){const html=B.cardHtml(g,d,owner);assert.match(html,/Predicted winner/);assert.match(html,/Unavailable/);}
   assert.equal(B.savedProbabilityBoard(d,owner,'spread').rows.length,0);assert.equal(B.savedProbabilityBoard(d,owner,'total').rows.length,0);
  }
  assert.equal(checked,3990);assert.equal(completed,3274);assert.equal(JSON.stringify(d),before);
