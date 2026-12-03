@@ -1,3 +1,19 @@
+<!-- NFL_R11_CURRENT_STATUS_BEGIN -->
+## R11 verified and ready; latest R10 owner run remains partial
+
+**R11 is uploaded, integrity-verified and ready for owner launch.** Native qualification passed **2,159 checks**, with **578 synthetic diagnostic fit units** and **543 diagnostic optimizer calls**. Qualification and the launcher verification performed **zero new real NFL fits** and launched **no main research campaign**. A separate bounded source check passed **264 saved-model queries over four authentic contracts**; this is diagnostic evidence, not a new accuracy estimate.
+
+**The latest actual R10 owner execution is partial and resumable.** Current inference stopped at the unchanged memory admission guard after dense preparation; a separate exploratory stage stopped at a global candidate-count bound. Completed fitted artifacts and checkpoints remain recoverable. The previously published **107/175 spread** and **98/171 totals** figures belong to the earlier R9 selection-exposed study; they are not newly rescored R10 or R11 results.
+
+R11 prepares bounded sequential current inference, complete deterministic candidate processing with memory checks, and preserved policy dependencies on incomplete recovery. Its broader feature, ablation, calibration and ensemble campaign remains unexecuted. Canonical V13 selection and exploratory 2026 optimization remain separate.
+
+**Forecast freshness:** the [fourteen-game board](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/), [phone sheets](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/#print) and [full-season board](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8-season/) are archived replays with their original clocks. This status update publishes no fresh game predictions, prices or Circa five-pick recommendations. Engineering readiness does not establish predictive improvement or V13 completion.
+
+[Sanitized readiness record](r11-readiness-status.json). Earlier sections below are dated historical records and do not supersede this status.
+<!-- NFL_R11_CURRENT_STATUS_END -->
+
+---
+
 <!-- NFL_R10_CURRENT_STATUS_BEGIN -->
 ## December 2: R9 Kalshi results recovered; R10 verified and ready
 

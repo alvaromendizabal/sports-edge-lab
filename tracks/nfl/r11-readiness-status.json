@@ -1,0 +1,50 @@
+{
+  "schema": "nfl.public.readiness/1",
+  "release": "N222R11",
+  "status": "PREPARED_NATIVE_QUALIFIED_UPLOADED_NOT_OWNER_LAUNCHED",
+  "latest_actual_owner_release": "N222R10",
+  "latest_actual_owner_status": "PARTIAL_RESUMABLE",
+  "qualification": {
+    "checks_passed": 2159,
+    "synthetic_diagnostic_fit_units": 578,
+    "diagnostic_optimizer_calls": 543,
+    "new_real_nfl_fits": 0,
+    "owner_launches": 0,
+    "upload_full_readback_verified": true,
+    "launcher_check_only_passed": true
+  },
+  "bounded_source_diagnostic": {
+    "status": "PASS",
+    "authentic_contracts": 4,
+    "saved_model_contract_queries": 264,
+    "accuracy_claim": false
+  },
+  "scientific_status": {
+    "new_R11_owner_results": false,
+    "R10_new_accuracy_rescore_claim": false,
+    "prior_spread": {
+      "correct": 107,
+      "graded": 175,
+      "release": "N222R9",
+      "selection_exposed_2026": true
+    },
+    "prior_total": {
+      "correct": 98,
+      "graded": 171,
+      "release": "N222R9",
+      "selection_exposed_2026": true
+    },
+    "canonical_selection_changed": false,
+    "V13": "INCOMPLETE"
+  },
+  "forecast_freshness": {
+    "current_predictions_refreshed": false,
+    "prices_live": false,
+    "new_circa_recommendations": 0,
+    "linked_boards": "ARCHIVED_R8_REPLAYS_ORIGINAL_CLOCKS"
+  },
+  "publication": {
+    "provider_refresh": false,
+    "owner_launch": false
+  }
+}
