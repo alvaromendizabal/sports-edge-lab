@@ -1,0 +1,169 @@
+{
+  "schema": "NBA_R13_PUBLICATION_VALIDATION_V1",
+  "input_projection_sha256": "ca5b7788c7c97d62e68ae27df92a1e6eb20ad87bd314846194ef197e11785a83",
+  "input_projection_bytes": 2987531,
+  "public_projection_sha256": "8a4e6426f3ddf06d1c4c3c39db12892887803c81cb2ad61b5e8399fa0b5f136c",
+  "public_projection_bytes": 3080449,
+  "source_board_pin": {
+    "bytes": 1266035,
+    "sha256": "77868c0cd2fc95120b95e6d57ef362097efba0de8a3411f1bfbae9252d97969d"
+  },
+  "completed_games": 321,
+  "resolved_upcoming_games": 18,
+  "unresolved_upcoming_known_fixtures": 2,
+  "retained_manifest_games": 1226,
+  "horizon_count": 4,
+  "selected_game_horizon_rows": 1356,
+  "source_clocks_preserved": true,
+  "original_issue_times_created": 0,
+  "reconstructed_rows": 1356,
+  "prior_test_exposure_rows": 1356,
+  "full_future_schedule_completeness_proved": false,
+  "public_performance": {
+    "60": {
+      "winner": {
+        "correct": 209,
+        "graded": 321,
+        "missing": 0
+      },
+      "spread": {
+        "contract_available": 26,
+        "graded": 11,
+        "correct": 4,
+        "missing": 310,
+        "score_derived": {
+          "correct": 14,
+          "graded": 26,
+          "missing": 295,
+          "contract_available": 26,
+          "new_venue_settlement_verification_claimed": false
+        }
+      },
+      "total": {
+        "contract_available": 26,
+        "graded": 0,
+        "correct": 0,
+        "missing": 321,
+        "score_derived": {
+          "correct": 14,
+          "graded": 26,
+          "missing": 295,
+          "contract_available": 26,
+          "new_venue_settlement_verification_claimed": false
+        }
+      }
+    },
+    "120": {
+      "winner": {
+        "correct": 208,
+        "graded": 321,
+        "missing": 0
+      },
+      "spread": {
+        "contract_available": 24,
+        "graded": 11,
+        "correct": 4,
+        "missing": 310,
+        "score_derived": {
+          "correct": 12,
+          "graded": 24,
+          "missing": 297,
+          "contract_available": 24,
+          "new_venue_settlement_verification_claimed": false
+        }
+      },
+      "total": {
+        "contract_available": 24,
+        "graded": 0,
+        "correct": 0,
+        "missing": 321,
+        "score_derived": {
+          "correct": 12,
+          "graded": 24,
+          "missing": 297,
+          "contract_available": 24,
+          "new_venue_settlement_verification_claimed": false
+        }
+      }
+    },
+    "1440": {
+      "winner": {
+        "correct": 195,
+        "graded": 321,
+        "missing": 0
+      },
+      "spread": {
+        "contract_available": 0,
+        "graded": 0,
+        "correct": 0,
+        "missing": 321,
+        "score_derived": {
+          "correct": 0,
+          "graded": 0,
+          "missing": 321,
+          "contract_available": 0,
+          "new_venue_settlement_verification_claimed": false
+        }
+      },
+      "total": {
+        "contract_available": 0,
+        "graded": 0,
+        "correct": 0,
+        "missing": 321,
+        "score_derived": {
+          "correct": 0,
+          "graded": 0,
+          "missing": 321,
+          "contract_available": 0,
+          "new_venue_settlement_verification_claimed": false
+        }
+      }
+    },
+    "4320": {
+      "winner": {
+        "correct": 195,
+        "graded": 321,
+        "missing": 0
+      },
+      "spread": {
+        "contract_available": 0,
+        "graded": 0,
+        "correct": 0,
+        "missing": 321,
+        "score_derived": {
+          "correct": 0,
+          "graded": 0,
+          "missing": 321,
+          "contract_available": 0,
+          "new_venue_settlement_verification_claimed": false
+        }
+      },
+      "total": {
+        "contract_available": 0,
+        "graded": 0,
+        "correct": 0,
+        "missing": 321,
+        "score_derived": {
+          "correct": 0,
+          "graded": 0,
+          "missing": 321,
+          "contract_available": 0,
+          "new_venue_settlement_verification_claimed": false
+        }
+      }
+    }
+  },
+  "rounding_policy": {
+    "input_sha256": "ca5b7788c7c97d62e68ae27df92a1e6eb20ad87bd314846194ef197e11785a83",
+    "input_bytes": 2987531,
+    "per_game_numeric_decimal_places": 4,
+    "display_strings_derived_before_rounding": true,
+    "headline_counts_derived_from_saved_binary_choices_before_rounding": true,
+    "new_model_fits": 0,
+    "new_provider_requests": 0,
+    "new_model_selections": 0,
+    "forecast_issue_times_created": 0,
+    "earlier_R11_forecasts_changed": false
+  },
+  "publication_does_not_establish_new_fits_or_champions": true
+}

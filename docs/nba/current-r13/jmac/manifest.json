@@ -1,0 +1,184 @@
+{
+  "schema": "NBA_R13_JMAC_RENDERED_CARD_MANIFEST_V1",
+  "source_filename": "NBA_R13_JMAC_T60_UPCOMING.json",
+  "source_pin": {
+    "bytes": 26818,
+    "sha256": "c6600893832b2cd47ec832855fb87ebe1758263c03b34453250ff31bb2eff7dc"
+  },
+  "source_public_projection_sha256": "74e9d19ea48964449cb79126a15dfd8de675fcbcf13b25185dff426919726239",
+  "forecast_release": "R13",
+  "saved_application_clock": "2026-12-03T08:07:51.548614Z",
+  "saved_application_clock_label": "Saved application \u00b7 Dec 3, 2026 \u00b7 12:07 AM PT \u00b7 Not an issue clock",
+  "nominal_horizon_minutes": 60,
+  "reconstructed": true,
+  "prior_test_exposed": true,
+  "original_issue_clock_available": false,
+  "current_or_executable_prices_claimed": false,
+  "new_R14_picks_claimed": false,
+  "injury_or_live_availability_claimed": false,
+  "game_count": 18,
+  "authentic_cached_market_games": 4,
+  "source_window_pacific": "December 3\u20139, 2026",
+  "unresolved_cup_matchups": "Awaiting confirmed teams; remain pending and are not added to these18resolved rows.",
+  "card_count": 10,
+  "max_games_per_card": 3,
+  "cards": [
+    {
+      "filename": "assets/jmac-nba-r13-01-2026-12-03.png",
+      "date_pacific": "2026-12-03",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022600337",
+        "0022600338",
+        "0022600340"
+      ],
+      "has_cached_markets": false,
+      "sha256": "ff04dc0c7f1fe5cf7701f7f4b1e03090cc483afc27d84c4d781417bba72dd1ea",
+      "bytes": 230815,
+      "title": "Thursday, December 3"
+    },
+    {
+      "filename": "assets/jmac-nba-r13-02-2026-12-04.png",
+      "date_pacific": "2026-12-04",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022601202"
+      ],
+      "has_cached_markets": true,
+      "sha256": "10b09d34f15b4c15dbcabc952de24a3102bd6bd2bb333b58f4194fd01d416d94",
+      "bytes": 258740,
+      "title": "Friday, December 4 \u00b7 PHI at ATL"
+    },
+    {
+      "filename": "assets/jmac-nba-r13-03-2026-12-04.png",
+      "date_pacific": "2026-12-04",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022601203"
+      ],
+      "has_cached_markets": true,
+      "sha256": "4e9dd9dc7c6a1e75b4a31ba7bea184fe372f0970fbe0a6bf74a604432aa3871d",
+      "bytes": 263493,
+      "title": "Friday, December 4 \u00b7 SAS at DAL"
+    },
+    {
+      "filename": "assets/jmac-nba-r13-04-2026-12-05.png",
+      "date_pacific": "2026-12-05",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022601201"
+      ],
+      "has_cached_markets": true,
+      "sha256": "25dcaf084feccfdc8915450c8b502e384908803c631be271d9c386ce4d5e91cb",
+      "bytes": 255560,
+      "title": "Saturday, December 5 \u00b7 BOS at DET"
+    },
+    {
+      "filename": "assets/jmac-nba-r13-05-2026-12-05.png",
+      "date_pacific": "2026-12-05",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022601204"
+      ],
+      "has_cached_markets": true,
+      "sha256": "4543da9439432c975668e887e53e113108f9878a91bc4cd5a7ae01ef1351e308",
+      "bytes": 260399,
+      "title": "Saturday, December 5 \u00b7 MEM at POR"
+    },
+    {
+      "filename": "assets/jmac-nba-r13-06-2026-12-06.png",
+      "date_pacific": "2026-12-06",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022601205",
+        "0022601206",
+        "0022601207"
+      ],
+      "has_cached_markets": false,
+      "sha256": "6a2d96c847bd78ea7a7ddc5a0c7fa35dc12f9414a4d8808ab265bd825ff57378",
+      "bytes": 228619,
+      "title": "Sunday, December 6 \u00b7 1 of 3"
+    },
+    {
+      "filename": "assets/jmac-nba-r13-07-2026-12-06.png",
+      "date_pacific": "2026-12-06",
+      "width": 1080,
+      "height": 1600,
+      "game_ids": [
+        "0022601208",
+        "0022601209"
+      ],
+      "has_cached_markets": false,
+      "sha256": "375f732eb755718510b37237d7aa6d053d80c9710a4496e8ee08403ad1cf640e",
+      "bytes": 193132,
+      "title": "Sunday, December 6 \u00b7 2 of 3"
+    },
+    {
+      "filename": "assets/jmac-nba-r13-08-2026-12-06.png",
+      "date_pacific": "2026-12-06",
+      "width": 1080,
+      "height": 1600,
+      "game_ids": [
+        "0022601210",
+        "0022601211"
+      ],
+      "has_cached_markets": false,
+      "sha256": "a11b26630030321ea365d4cbe497c05b5d87f83064fd6f9740a72017d09d1d4f",
+      "bytes": 188842,
+      "title": "Sunday, December 6 \u00b7 3 of 3"
+    },
+    {
+      "filename": "assets/jmac-nba-r13-09-2026-12-07.png",
+      "date_pacific": "2026-12-07",
+      "width": 1080,
+      "height": 1600,
+      "game_ids": [
+        "0022601212",
+        "0022601213"
+      ],
+      "has_cached_markets": false,
+      "sha256": "95d8a06dbc4706cdbb2d08c445cfc18d08513a436a45e9452d671e369d0e08ac",
+      "bytes": 176960,
+      "title": "Monday, December 7 \u00b7 1 of 2"
+    },
+    {
+      "filename": "assets/jmac-nba-r13-10-2026-12-07.png",
+      "date_pacific": "2026-12-07",
+      "width": 1080,
+      "height": 1600,
+      "game_ids": [
+        "0022601214",
+        "0022601215"
+      ],
+      "has_cached_markets": false,
+      "sha256": "b23653a15554ab894eff7ef2312df7342c55647d522b43110ae5426093e13d41",
+      "bytes": 184127,
+      "title": "Monday, December 7 \u00b7 2 of 2"
+    }
+  ],
+  "display_rounding": {
+    "scores": 1,
+    "margin": 1,
+    "total": 1,
+    "probabilities_percent": 1,
+    "price_cents": 0
+  },
+  "model_disagreements": [
+    {
+      "game_id": "0022600338",
+      "winner_model": "Cleveland Cavaliers",
+      "point_model_leader": "Chicago Bulls"
+    },
+    {
+      "game_id": "0022601215",
+      "winner_model": "Golden State Warriors",
+      "point_model_leader": "New Orleans Pelicans"
+    }
+  ]
+}
