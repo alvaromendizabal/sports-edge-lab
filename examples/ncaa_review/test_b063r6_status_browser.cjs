@@ -38,7 +38,7 @@ async function verifyR6(browser,filename){
         fs.mkdirSync(process.env.DASHBOARD_SCREENSHOTS,{recursive:true});
         await page.screenshot({path:path.join(process.env.DASHBOARD_SCREENSHOTS,`ncaa-b063r6-status-${width}.png`),fullPage:true});
       }
-      await page.goto(pathToFileURL(path.join(path.dirname(filename),'index.html')).href);
+      await page.goto(pathToFileURL(path.join(path.dirname(filename),'previous-live-before-frontier-r01.html')).href);
       for(const id of ['b063r6-latest-status','b063r5-latest-status','b063r4-latest-status','b063r2-latest-evidence','b063r1-recovery'])assert.equal(await page.locator('#'+id).count(),1);
       assert.match(await page.locator('#b063r6-latest-status').innerText(),/zero new scientific fits/);
       assert.match(await page.locator('#b063r6-latest-status').innerText(),/22 prior target fits and 134 saved objects/);

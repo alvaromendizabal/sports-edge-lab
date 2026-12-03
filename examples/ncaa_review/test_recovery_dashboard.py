@@ -59,7 +59,7 @@ class RecoveryDashboardTests(unittest.TestCase):
             with self.assertRaises(ValueError):dashboard.validate(data)
 
     def test_new_panel_preserves_every_previous_page_byte(self):
-        path=dashboard.HERE.parents[1]/'docs/ncaa/index.html'
+        path=dashboard.HERE.parents[1]/'docs/ncaa/previous-live-before-frontier-r01.html'
         from b063r4_status import strip_banner
         from b063r5_status import strip_banner as strip_r5_banner
         from b063r6_status import strip_banner as strip_r6_banner

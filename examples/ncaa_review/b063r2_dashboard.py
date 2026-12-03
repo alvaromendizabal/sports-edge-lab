@@ -107,7 +107,7 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     output = evidence_outputs()
-    landing = ROOT / "docs/ncaa/index.html"
+    landing = ROOT / "docs/ncaa/previous-live-before-frontier-r01.html"
     output[landing] = render_banner(landing.read_text())
     receipts = []
     for path, rendered in output.items():

@@ -1,5 +1,6 @@
 """Render actual R8 failure and qualified R9 repair without changing science."""
 from pathlib import Path
+from landing_routes import LEGACY_LANDING, historical_outputs
 import html
 import json
 import re
@@ -132,7 +133,7 @@ def status_outputs(prior):
 
 
 if __name__ == '__main__':
-    outputs = status_outputs({ROOT/'docs/ncaa/index.html':(ROOT/'docs/ncaa/index.html').read_text()})
+    outputs = historical_outputs(status_outputs({ROOT/'docs/ncaa/index.html':LEGACY_LANDING.read_text()}))
     for path, body in outputs.items():
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(body)
