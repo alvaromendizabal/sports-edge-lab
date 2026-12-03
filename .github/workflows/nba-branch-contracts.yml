@@ -43,6 +43,8 @@ jobs:
         run: python -m examples.nba_branch.contracts
       - name: Verify standalone NBA page agrees with sanitized evidence
         run: python -m examples.nba_branch.build_review --check
+      - name: Verify recovered R13 selected-role standalone publication
+        run: python -m examples.nba_branch.build_r13_current_board --check
       - name: Verify current Spread and Totals source, clocks and observation boundaries
         run: |
           python -m examples.nba_branch.build_spread_totals --check
@@ -151,6 +153,11 @@ jobs:
         run: |
           python tracks/nba/current/restore_board_asset.py
           node examples/nba_branch/spread_totals.browser.cjs
+      - name: Render recovered R13 full census, unresolved fixtures and source clocks
+        env:
+          PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nba-current-browser/node_modules/playwright
+          NBA_MONITOR_SCREENSHOTS: ${{ runner.temp }}/nba-current-status-screenshots
+        run: node examples/nba_branch/r13_current_board.browser.cjs
       - name: Preserve current NBA desktop and mobile evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
