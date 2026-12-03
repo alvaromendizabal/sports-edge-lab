@@ -1,0 +1,327 @@
+{
+  "active_market_comparison": {
+    "filename": "public-market-refresh-latest-v139.json",
+    "observed_at": "2026-12-03T19:11:43Z",
+    "sha256": "926570721b733fcef1ee71d295bfea0b19e8a8168024c511486cbd085cd8c357"
+  },
+  "actual_predecessor": {
+    "completed_policy_jobs": 48,
+    "failed_optimizer_fits": 0,
+    "frontier_reused_fit_states": 12,
+    "new_base_fits": 36,
+    "new_calibration_fits": 72,
+    "new_fit_scope": "RETAINED_FRONTIER_BRANCH",
+    "new_prediction_rows": 175392,
+    "new_prediction_rows_are_unique_games": false,
+    "observation_utc": "2026-12-03T20:12:11.329822Z",
+    "probability_calibration_fits": 36,
+    "registered_policy_jobs": 522,
+    "release": "V138",
+    "residual_fits": 36,
+    "retained_selected_fit_states_reused": 8,
+    "separate_residual_and_meta_completion_established": false,
+    "status": "FAILED_RESUMABLE",
+    "total_reused_fit_states": 20
+  },
+  "campaign": {
+    "base_estimator_ceiling": 654,
+    "calibrator_ceiling": 1506,
+    "canonical_reporting_season": 2026,
+    "canonical_validation_seasons": [
+      2024,
+      2025
+    ],
+    "ceiling_includes_compatible_prior_work": true,
+    "evaluation_weights": [
+      [
+        50,
+        50
+      ],
+      [
+        40,
+        60
+      ],
+      [
+        30,
+        70
+      ],
+      [
+        20,
+        80
+      ],
+      [
+        10,
+        90
+      ]
+    ],
+    "exploratory_2026_selection_exposed": true,
+    "four_family_winner_research_added": true,
+    "frontier_policy_jobs": 522,
+    "learned_ensemble_ceiling": 96,
+    "meta_cells": 90,
+    "optimizer_component_ceiling": 2256,
+    "residual_policy_jobs": 48,
+    "status": "OWNER_EXECUTION_OBSERVED_RUNNING_VERIFIED_RETURN_PENDING",
+    "weights_change_fits": false,
+    "winner_policy_jobs": 48
+  },
+  "claims": {
+    "financial_return_established": false,
+    "market_observation_is_final_pregame": false,
+    "native_runtime_pass_claimed": true,
+    "new_forecasts_issued": false,
+    "prospective_accuracy_established": false,
+    "target_70_percent_side_accuracy_attained": false
+  },
+  "coverage": {
+    "actual_roof_observations": 0,
+    "availability_cells": 95380,
+    "completed_games_missing_sportsbook_threshold": 281,
+    "completed_games_with_sportsbook_threshold": 610,
+    "expected_native_reference_cells": 7216,
+    "historical_api_repair_verified_access_only": true,
+    "historical_completed": 9526,
+    "historical_games": 9538,
+    "historically_eligible_availability_cells": 232,
+    "history_seasons": [
+      2016,
+      2026
+    ],
+    "missing_availability_cells": 76054,
+    "november_completed_games": 274,
+    "november_threshold_games": 12,
+    "primary_native_reference_cells": 8,
+    "qualified_weather_completed": 8730,
+    "qualified_weather_upcoming": 10,
+    "unresolved_past_games": 1,
+    "weather_completed_gaps": 796,
+    "weather_newly_qualified_completed": 6,
+    "weather_upcoming_manifest": 11
+  },
+  "evidence": [
+    {
+      "label": "Recovered priority research report",
+      "sha256": "79a94c49632f851cfc133b01957f8337548d12ab6f03bc3ff9a2f4613f1bbcdb"
+    },
+    {
+      "label": "Exact current-invocation fit observation",
+      "sha256": "093441828f2231caf5d616a3f7ed237992f91595898aa64a4ab5e677395cb793"
+    },
+    {
+      "label": "Full historical game manifest",
+      "sha256": "5c578fbb897eda8762c97b20cb5ed7cfc63c25e2ee113bb85e14ddeaef5dee1e"
+    },
+    {
+      "label": "Current selected-state rescoring report",
+      "sha256": "a87ec5d8ea7e657487b245636cf82b77fb2f47eca8332ad4c5d5c5e794b0d28c"
+    },
+    {
+      "label": "Current selected-state scorecards",
+      "sha256": "bcfc2ab3a01b45b5cc47b31e7b43a237040a2f17ac1c78539851125dc512e670"
+    },
+    {
+      "label": "Historical query repair qualification",
+      "sha256": "71d1013d419fcbdab6f378ae714f9ec29fa7c75d384d1029aa1b49afce982013"
+    },
+    {
+      "label": "Bounded native release qualification",
+      "sha256": "e25d8f591e72d7059667cbb2d7cb5cd7a39d5939f6c4bddd8a56c8f7e8f90fb7"
+    },
+    {
+      "label": "Authenticated latest actual V138 native board",
+      "sha256": "3090b6ba438351f5637e6d032560f644ae6dd4d1fcac180f50bff0f5c9d9bc5c"
+    },
+    {
+      "label": "Authenticated latest native board report",
+      "sha256": "fe2298837619e192bb8eee697daed150b147372b8811d87b614decfbbba5c7fa"
+    },
+    {
+      "label": "Authenticated latest all-game reconciliation",
+      "sha256": "9a33881ded5bd4d84233afa5e1de106144110fce75102d5858894aea30c2108b"
+    },
+    {
+      "label": "Retained public labels, model aliases and inherited scorecards",
+      "sha256": "6e3f73958b23b16db6475567e602a529441b781873eeb787b6e7f388f89143aa"
+    }
+  ],
+  "latest_board_delta": {
+    "changed_historical_outputs": 0,
+    "changed_point_games": 2,
+    "changed_selected_model_identities": 0,
+    "filename": "latest-board-delta-v139.json",
+    "new_projection_fits": 0,
+    "new_projection_inferences": 0,
+    "sha256": "35db0d20abe8b8ad4c9132fca4412daca2488ef84461199b4c8175470d81e4ce"
+  },
+  "native_qualification": {
+    "bounded_steps_passed": 5,
+    "finished_at_utc": "2026-12-03T21:18:45.893152+00:00",
+    "focused_tests_passed": 78,
+    "owner_campaign_launched": false,
+    "production_sustained_occupancy_gate": "NOT_RUN",
+    "receipt_sha256": "e25d8f591e72d7059667cbb2d7cb5cd7a39d5939f6c4bddd8a56c8f7e8f90fb7",
+    "scope": "BOUNDED_QUALIFICATION_ONLY_SEPARATE_FROM_OWNER_EXECUTION",
+    "status": "PASS",
+    "steps": [
+      {
+        "elapsed_seconds": 7.644,
+        "name": "runtime_launch_check",
+        "status": "PASS"
+      },
+      {
+        "elapsed_seconds": 20.714,
+        "name": "release_self_test",
+        "status": "PASS"
+      },
+      {
+        "elapsed_seconds": 2.82,
+        "name": "resource_engineering_43",
+        "status": "PASS"
+      },
+      {
+        "elapsed_seconds": 9.461,
+        "name": "capsule_winner_api_35",
+        "status": "PASS"
+      },
+      {
+        "elapsed_seconds": 4.429,
+        "name": "winner_four_families_cold_warm",
+        "status": "PASS"
+      }
+    ],
+    "synthetic_base_fits": 4,
+    "synthetic_calibration_fits": 8,
+    "synthetic_fits_are_FBS_performance_evidence": false,
+    "warm_new_fits": 0,
+    "warm_reused_jobs": 4
+  },
+  "owner": "FBS",
+  "previous_public_board": {
+    "complete_future_schedule_claim": false,
+    "completed": 891,
+    "contract_observations": 711,
+    "decoded_sha256": "6e3f73958b23b16db6475567e602a529441b781873eeb787b6e7f388f89143aa",
+    "filename": "retained-board.json.gz",
+    "forecasts_regenerated": false,
+    "games": 902,
+    "gzip_sha256": "d77d6bbf152fc4173fb048d26e2081f178a8fe2dfc4012019640d58dba29facc",
+    "market_capture_utc": "2026-12-03T07:56:09.392206Z",
+    "original_issued_historical_claim": false,
+    "selection_exposed": true,
+    "source_only_event_count": 1,
+    "source_release": "V137",
+    "source_utc": "2026-12-03T07:56:12.514804Z",
+    "upcoming": 11
+  },
+  "release": {
+    "executable_bytes": 420397172,
+    "executable_sha256": "b8fb356d2588ef172c6778b6234c613cf36b3b27961d91fd2af328992460ebb2",
+    "local_focused_tests": 78,
+    "native_focused_tests": 78,
+    "native_install_verified": true,
+    "native_runtime_qualification": "PASS_BOUNDED_NATIVE_QUALIFICATION",
+    "new_canonical_champions": 0,
+    "owner_execution_observation": {
+      "is_live_feed": false,
+      "launched_by_preparation_assistant": false,
+      "observed_at_utc": "2026-12-03T21:25:59Z",
+      "started_at_utc": "2026-12-03T21:10:42Z",
+      "status": "OBSERVED_RUNNING",
+      "verified_scientific_return": "PENDING"
+    },
+    "owner_research_launched": true,
+    "prepared": true,
+    "production_occupancy_pass": false,
+    "uploaded_verified": true,
+    "version": "V139"
+  },
+  "retained_board": {
+    "complete_future_schedule_claim": false,
+    "completed": 891,
+    "contract_observations": 711,
+    "decoded_sha256": "ddfa16594bdd7333237afaf634e588faf4833be9225cb8d3beb93134e984dd67",
+    "filename": "latest-board.json.gz",
+    "forecasts_regenerated": false,
+    "games": 902,
+    "gzip_sha256": "cbf06533e05a67394300a7d2f026c6285ec81b91764c11f5cd35c0d8f30372e6",
+    "market_capture_utc": "2026-12-03T19:11:48.502082Z",
+    "model_input_utc": "2026-12-03T19:10:08.029693Z",
+    "original_issued_historical_claim": false,
+    "selection_exposed": true,
+    "source_only_event_count": 1,
+    "source_release": "V138",
+    "source_utc": "2026-12-03T19:11:49.720463Z",
+    "upcoming": 11
+  },
+  "review_date_pacific": "2026-12-03",
+  "saved_scorecards": {
+    "evidence": "2026_EXPOSED_RESCORING_OF_RETAINED_STATES",
+    "forecast_games": 891,
+    "models": [
+      {
+        "alias": "M01",
+        "brier": 0.248103,
+        "correct": 338,
+        "family": "TensorFlow",
+        "log_loss": 0.690485,
+        "margin_or_total_mae": 13.589644,
+        "role": "Retained spread-side comparison",
+        "settled": 601
+      },
+      {
+        "alias": "M02",
+        "brier": 0.259764,
+        "correct": 294,
+        "family": "Extra Trees",
+        "log_loss": 0.713877,
+        "margin_or_total_mae": 12.49894,
+        "role": "Retained margin MAE comparison",
+        "settled": 601
+      },
+      {
+        "alias": "M03",
+        "brier": 0.254639,
+        "correct": 307,
+        "family": "XGBoost",
+        "log_loss": 0.704608,
+        "margin_or_total_mae": 13.271748,
+        "role": "Retained totals probability comparison",
+        "settled": 610
+      },
+      {
+        "alias": "M04",
+        "brier": 0.26245,
+        "correct": 296,
+        "family": "CatBoost",
+        "log_loss": 0.71893,
+        "margin_or_total_mae": 12.611667,
+        "role": "Retained total MAE comparison",
+        "settled": 610
+      },
+      {
+        "alias": "A01",
+        "brier": 0.318042,
+        "correct": 337,
+        "family": "PyTorch",
+        "log_loss": 1.338707,
+        "margin_or_total_mae": 30.844689,
+        "role": "Retained totals-side comparison",
+        "settled": 610
+      }
+    ],
+    "native_kalshi_accuracy": null,
+    "new_fits": 0,
+    "new_prediction_generation": 0,
+    "prior_point_replay": {
+      "arithmetic_team_score_mae": 8.913029,
+      "correct_winners": 662,
+      "dedicated_winner_model": false,
+      "games": 891,
+      "independently_recomputed_this_publication": false,
+      "margin_mae": 12.49894,
+      "total_mae": 12.611667
+    },
+    "report_clock_pacific": "December 3, 2026 at 11:10 a.m. Pacific"
+  },
+  "schema": "fbs.public.frontier-review.v139"
+}

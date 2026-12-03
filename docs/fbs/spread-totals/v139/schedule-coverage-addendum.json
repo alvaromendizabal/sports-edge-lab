@@ -1,0 +1,106 @@
+{
+  "all_future_games_complete": false,
+  "canonical_game_identity_and_eligibility_verified": false,
+  "completed_manifest_games": 891,
+  "count_interpretation": "902 authenticated manifest rows plus one unresolved supplier event; this does not prove a 903-game final universe or exclude other missing future games.",
+  "disposition": {
+    "canonical_game_id_invented": false,
+    "forecast_invented": false,
+    "known_manifest_rewritten": false,
+    "next_requirement": "Reconcile the source event with the next authenticated regular and postseason schedule captures; retain a visible gap until identity and eligibility are established.",
+    "owner_research_launched_by_this_investigation": false,
+    "provider_calls_in_this_investigation": 0,
+    "source_prices_used_as_binary_contracts": false
+  },
+  "event_declared_postseason_type": null,
+  "event_is_authentic_source_observation": true,
+  "execution_context": {
+    "interpretation": "The source investigation did not launch research. A separate owner execution was observed active later; its scientific return is not yet verified.",
+    "observed_at_utc": "2026-12-03T21:25:59Z",
+    "owner_execution_observed_status": "RUNNING",
+    "source_audit_did_not_launch_execution": true,
+    "verified_owner_scientific_return": "PENDING"
+  },
+  "known_manifest_games": 902,
+  "latest_cfbd_schedule_streams": [
+    {
+      "classification": "fbs",
+      "decoded_raw_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "observed_at": "2026-12-03T18:38:35Z",
+      "receipt_sha256": "0cd1459a49338c17193593241efa8e28a94dc0decb8b40c26279de9084d03e0a",
+      "records": 0,
+      "season": 2026,
+      "season_type": "postseason"
+    },
+    {
+      "classification": "fbs",
+      "decoded_raw_sha256": "ec18f6b066fb1dd38847d095a281e68a3e941c3920f9edabd3d80269cd655ed9",
+      "observed_at": "2026-12-03T18:38:34Z",
+      "receipt_sha256": "274f38c081b5632d652fee20c60df920893073ef91bf2a325cf5982d3c22648b",
+      "records": 902,
+      "season": 2026,
+      "season_type": "regular"
+    }
+  ],
+  "matched_upcoming_event_count": 11,
+  "observed_at": "2026-12-03T19:11:43Z",
+  "postseason_inferred_from_calendar": false,
+  "postseason_raw_payload_full_get_verified_empty": true,
+  "provenance": [
+    {
+      "label": "Saved V138 market observation snapshot",
+      "sha256": "aad74e057d97dd34d1e8852326a95a8aa2e768200becdff07f55b8fab6131f76"
+    },
+    {
+      "label": "V138 2016\u20132026 game manifest",
+      "sha256": "5c578fbb897eda8762c97b20cb5ed7cfc63c25e2ee113bb85e14ddeaef5dee1e"
+    },
+    {
+      "label": "Unchanged V138 public projection of V137 forecasts",
+      "sha256": "6e3f73958b23b16db6475567e602a529441b781873eeb787b6e7f388f89143aa"
+    },
+    {
+      "label": "Original source-coverage addendum before owner-execution observation",
+      "sha256": "64fc9085707b71dc431d8e53ea53ea8eb7be029abc5304acfe7dfe068f53d8be"
+    }
+  ],
+  "schema": "fbs.v139.late-coverage-addendum.public.v1",
+  "sealed_source_audit": {
+    "candidate_automatic_recovery_guaranteed": false,
+    "default_current_refresh_enabled": true,
+    "main_execution_launch_refresh_will_attempt_both_season_types": true,
+    "maximum_current_census_http_attempts": 6,
+    "recovery_condition": "The authorized canonical provider must publish an eligible game with valid school IDs, phase and kickoff; otherwise its explicit unmatched status remains.",
+    "regular_and_postseason_requested_explicitly": true,
+    "regular_only_query_bug_found": false,
+    "sealed_executable_modified": false
+  },
+  "source_event_sport_key": "americanfootball_ncaaf",
+  "source_event_sport_title": "NCAAF",
+  "status": "UNMATCHED_SOURCE_EVENT_REQUIRES_SCHEDULE_RECONCILIATION",
+  "supplier_upcoming_event_count": 12,
+  "unmatched_source_events": [
+    {
+      "away_source_label": "Delaware Blue Hens",
+      "canonical_schedule_join_verified": false,
+      "display_provider_comparison_rows": 0,
+      "eligible_fbs_game_confirmed": false,
+      "forecast": null,
+      "game_id": null,
+      "home_source_label": "Miami (OH) RedHawks",
+      "kickoff_utc": "2026-12-22T18:30:00Z",
+      "normalized_quote_rows": 15,
+      "pending_action": "AUTHENTIC_CANONICAL_SCHEDULE_RECONCILIATION",
+      "season_type": null,
+      "season_type_status": "NOT_DECLARED_BY_SUPPLIER_PAYLOAD",
+      "source": "The Odds API college football event snapshot",
+      "source_event_alias": "U001",
+      "source_observed_at": "2026-12-03T19:11:43Z",
+      "status": "UNMATCHED_SOURCE_EVENT",
+      "unmatched_reasons": [
+        "UNRESOLVED_OR_NONUNIQUE_ORDERED_TEAMS"
+      ]
+    }
+  ],
+  "upcoming_manifest_games": 11
+}
