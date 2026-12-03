@@ -1,0 +1,1207 @@
+{
+  "schema": "fbs.spread-totals.public-science-summary.v138",
+  "owner": "FBS",
+  "new_champions_promoted": 0,
+  "new_fits_by_publication": 0,
+  "target_attainment_claimed": false,
+  "historical_selected_roles": [
+    {
+      "alias": "M01",
+      "also_retained_historical_sportsbook_accuracy_role": true,
+      "annual_validation_metric_gap": "THESE_STATES_USE_2024_2025_FOR_FITTING_CALIBRATION_AND_2026_FOR_EXPOSED_SELECTION",
+      "calibration_game_count": 342,
+      "complete_raw_feature_inventory_preserved_privately": true,
+      "current_state_held": true,
+      "evidence_status": "RETAINED_HISTORICAL_SELECTED_ROLE",
+      "exact_config_in_this_public_projection": false,
+      "family": "TensorFlow",
+      "feature_counts": {
+        "availability_effective_feature_count": 0,
+        "availability_effective_missingness_feature_count": 0,
+        "availability_effective_value_feature_count": 0,
+        "availability_feature_influence_established": false,
+        "availability_registered_feature_count": 0,
+        "availability_registered_missingness_feature_count": 0,
+        "availability_registered_value_feature_count": 0,
+        "effective_feature_count": 135,
+        "effective_feature_names_authenticated": true,
+        "game_specific_roof_feature_count": 0,
+        "registered_feature_count": 110,
+        "structural_venue_feature_count": 0,
+        "weather_forecast_feature_count": 0,
+        "weather_interaction_feature_count": 0,
+        "weather_missingness_feature_count": 0,
+        "weather_missingness_is_forecast_value": false,
+        "weather_source_metadata_feature_count": 0
+      },
+      "forecast_role_is_current_full_search_champion": false,
+      "market_kind": "SPORTSBOOK_CONVENTIONAL_PUSH_RULES_NOT_NATIVE_KALSHI",
+      "metric_population": "824_GAME_COMPLETED_SELECTION_COHORT",
+      "metrics": {
+        "accuracy": 0.562396,
+        "accuracy_pct_exact_from_counts": 56.239601,
+        "brier": 0.248103,
+        "correct": 338,
+        "crps": 9.51504,
+        "forecast_games": 824,
+        "full_manifest_completed_games": 824,
+        "log_loss": 0.690485,
+        "mae": 13.312964,
+        "primary_observed_contract_games": 610,
+        "push_refunds": 9,
+        "rmse": 17.161349,
+        "scored_games": 824,
+        "settled_games": 601
+      },
+      "nominal_training_horizon_minutes": 60,
+      "optimizer_training_game_count": 1511,
+      "role": "probability_selection",
+      "selected_as_of_utc": "2026-11-26T22:13:36.446763Z",
+      "selection_objective": "binary_brier",
+      "selection_regime": "2026_SELECTION_EXPOSED",
+      "separate_2024_validation_metric": null,
+      "separate_2025_validation_metric": null,
+      "target": "margin",
+      "training_seasons": [
+        2024,
+        2025
+      ],
+      "new_v138_champion": false
+    },
+    {
+      "alias": "M02",
+      "also_retained_historical_sportsbook_accuracy_role": false,
+      "annual_validation_metric_gap": "THESE_STATES_USE_2024_2025_FOR_FITTING_CALIBRATION_AND_2026_FOR_EXPOSED_SELECTION",
+      "calibration_game_count": 342,
+      "complete_raw_feature_inventory_preserved_privately": true,
+      "current_state_held": false,
+      "evidence_status": "RETAINED_HISTORICAL_SELECTED_ROLE",
+      "exact_config_in_this_public_projection": false,
+      "family": "ExtraTrees",
+      "feature_counts": {
+        "availability_effective_feature_count": 0,
+        "availability_effective_missingness_feature_count": 0,
+        "availability_effective_value_feature_count": 0,
+        "availability_feature_influence_established": false,
+        "availability_registered_feature_count": 0,
+        "availability_registered_missingness_feature_count": 0,
+        "availability_registered_value_feature_count": 0,
+        "effective_feature_count": 353,
+        "effective_feature_names_authenticated": true,
+        "game_specific_roof_feature_count": 0,
+        "registered_feature_count": 255,
+        "structural_venue_feature_count": 0,
+        "weather_forecast_feature_count": 0,
+        "weather_interaction_feature_count": 0,
+        "weather_missingness_feature_count": 0,
+        "weather_missingness_is_forecast_value": false,
+        "weather_source_metadata_feature_count": 0
+      },
+      "forecast_role_is_current_full_search_champion": false,
+      "full_effective_feature_list_preserved_privately": true,
+      "market_kind": "SPORTSBOOK_CONVENTIONAL_PUSH_RULES_NOT_NATIVE_KALSHI",
+      "metric_population": "824_GAME_COMPLETED_SELECTION_COHORT",
+      "metrics": {
+        "accuracy": 0.489185,
+        "accuracy_pct_exact_from_counts": 48.918469,
+        "brier": 0.259764,
+        "correct": 294,
+        "crps": 8.795158,
+        "forecast_games": 824,
+        "full_manifest_completed_games": 824,
+        "log_loss": 0.713877,
+        "mae": 12.355448,
+        "primary_observed_contract_games": 610,
+        "push_refunds": 9,
+        "rmse": 15.620351,
+        "scored_games": 824,
+        "settled_games": 601
+      },
+      "nominal_training_horizon_minutes": 60,
+      "optimizer_training_game_count": 1511,
+      "receipt_specific_training_counts_verified": true,
+      "role": "point_center_selection",
+      "selected_as_of_utc": "2026-11-26T22:13:36.446763Z",
+      "selection_objective": "mae",
+      "selection_regime": "2026_SELECTION_EXPOSED",
+      "separate_2024_validation_metric": null,
+      "separate_2025_validation_metric": null,
+      "target": "margin",
+      "training_seasons": [
+        2024,
+        2025
+      ],
+      "new_v138_champion": false
+    },
+    {
+      "alias": "M03",
+      "also_retained_historical_sportsbook_accuracy_role": false,
+      "annual_validation_metric_gap": "THESE_STATES_USE_2024_2025_FOR_FITTING_CALIBRATION_AND_2026_FOR_EXPOSED_SELECTION",
+      "calibration_game_count": null,
+      "complete_raw_feature_inventory_preserved_privately": true,
+      "current_state_held": false,
+      "evidence_status": "RETAINED_HISTORICAL_SELECTED_ROLE",
+      "exact_config_in_this_public_projection": false,
+      "family": "XGBoost",
+      "feature_counts": {
+        "availability_effective_feature_count": 0,
+        "availability_effective_missingness_feature_count": 0,
+        "availability_effective_value_feature_count": 0,
+        "availability_feature_influence_established": false,
+        "availability_registered_feature_count": 0,
+        "availability_registered_missingness_feature_count": 0,
+        "availability_registered_value_feature_count": 0,
+        "effective_feature_count": 134,
+        "effective_feature_names_authenticated": true,
+        "game_specific_roof_feature_count": 0,
+        "registered_feature_count": 110,
+        "structural_venue_feature_count": 0,
+        "weather_forecast_feature_count": 0,
+        "weather_interaction_feature_count": 0,
+        "weather_missingness_feature_count": 0,
+        "weather_missingness_is_forecast_value": false,
+        "weather_source_metadata_feature_count": 0
+      },
+      "forecast_role_is_current_full_search_champion": false,
+      "market_kind": "SPORTSBOOK_CONVENTIONAL_PUSH_RULES_NOT_NATIVE_KALSHI",
+      "metric_population": "824_GAME_COMPLETED_SELECTION_COHORT",
+      "metrics": {
+        "accuracy": 0.503279,
+        "accuracy_pct_exact_from_counts": 50.327869,
+        "brier": 0.254639,
+        "correct": 307,
+        "crps": 9.368939,
+        "forecast_games": 824,
+        "full_manifest_completed_games": 824,
+        "log_loss": 0.704608,
+        "mae": 13.252161,
+        "primary_observed_contract_games": 610,
+        "push_refunds": 0,
+        "rmse": 16.398691,
+        "scored_games": 824,
+        "settled_games": 610
+      },
+      "nominal_training_horizon_minutes": 60,
+      "optimizer_training_game_count": null,
+      "role": "probability_selection",
+      "selected_as_of_utc": "2026-11-26T22:13:36.446763Z",
+      "selection_objective": "binary_brier",
+      "selection_regime": "2026_SELECTION_EXPOSED",
+      "separate_2024_validation_metric": null,
+      "separate_2025_validation_metric": null,
+      "target": "total",
+      "training_seasons": [
+        2024,
+        2025
+      ],
+      "new_v138_champion": false
+    },
+    {
+      "alias": "M04",
+      "also_retained_historical_sportsbook_accuracy_role": false,
+      "annual_validation_metric_gap": "THESE_STATES_USE_2024_2025_FOR_FITTING_CALIBRATION_AND_2026_FOR_EXPOSED_SELECTION",
+      "calibration_game_count": 342,
+      "complete_raw_feature_inventory_preserved_privately": true,
+      "current_state_held": false,
+      "evidence_status": "RETAINED_HISTORICAL_SELECTED_ROLE",
+      "exact_config_in_this_public_projection": false,
+      "family": "CatBoost",
+      "feature_counts": {
+        "availability_effective_feature_count": 0,
+        "availability_effective_missingness_feature_count": 0,
+        "availability_effective_value_feature_count": 0,
+        "availability_feature_influence_established": false,
+        "availability_registered_feature_count": 0,
+        "availability_registered_missingness_feature_count": 0,
+        "availability_registered_value_feature_count": 0,
+        "effective_feature_count": 8859,
+        "effective_feature_names_authenticated": true,
+        "game_specific_roof_feature_count": 0,
+        "registered_feature_count": 5184,
+        "structural_venue_feature_count": 0,
+        "weather_forecast_feature_count": 0,
+        "weather_interaction_feature_count": 0,
+        "weather_missingness_feature_count": 0,
+        "weather_missingness_is_forecast_value": false,
+        "weather_source_metadata_feature_count": 0
+      },
+      "forecast_role_is_current_full_search_champion": false,
+      "full_effective_feature_list_preserved_privately": true,
+      "market_kind": "SPORTSBOOK_CONVENTIONAL_PUSH_RULES_NOT_NATIVE_KALSHI",
+      "metric_population": "824_GAME_COMPLETED_SELECTION_COHORT",
+      "metrics": {
+        "accuracy": 0.485246,
+        "accuracy_pct_exact_from_counts": 48.52459,
+        "brier": 0.26245,
+        "correct": 296,
+        "crps": 8.985796,
+        "forecast_games": 824,
+        "full_manifest_completed_games": 824,
+        "log_loss": 0.71893,
+        "mae": 12.604191,
+        "primary_observed_contract_games": 610,
+        "push_refunds": 0,
+        "rmse": 15.715236,
+        "scored_games": 824,
+        "settled_games": 610
+      },
+      "nominal_training_horizon_minutes": 60,
+      "optimizer_training_game_count": 1511,
+      "receipt_specific_training_counts_verified": true,
+      "role": "point_center_selection",
+      "selected_as_of_utc": "2026-11-26T22:13:36.446763Z",
+      "selection_objective": "mae",
+      "selection_regime": "2026_SELECTION_EXPOSED",
+      "separate_2024_validation_metric": null,
+      "separate_2025_validation_metric": null,
+      "target": "total",
+      "training_seasons": [
+        2024,
+        2025
+      ],
+      "new_v138_champion": false
+    }
+  ],
+  "historical_role_tradeoffs": [
+    {
+      "accuracy_percentage_point_difference": 7.321131,
+      "additional_correct_games_probability_minus_mae_role": 44,
+      "graded_games": 601,
+      "mae_difference_probability_minus_mae_role": 0.957516,
+      "mae_role": "M02",
+      "new_improvement": false,
+      "probability_role": "M01",
+      "scope": "HISTORICAL_ROLE_TRADEOFF_SAME_REPORTED_COHORT_NOT_NEW_REGRADING",
+      "target": "margin"
+    },
+    {
+      "accuracy_percentage_point_difference": 1.803279,
+      "additional_correct_games_probability_minus_mae_role": 11,
+      "graded_games": 610,
+      "mae_difference_probability_minus_mae_role": 0.64797,
+      "mae_role": "M04",
+      "new_improvement": false,
+      "probability_role": "M03",
+      "scope": "HISTORICAL_ROLE_TRADEOFF_SAME_REPORTED_COHORT_NOT_NEW_REGRADING",
+      "target": "total"
+    }
+  ],
+  "additional_retained_accuracy_role": {
+    "accuracy_pct": 55.245902,
+    "alias": "A01",
+    "brier": 0.318042,
+    "correct": 337,
+    "crps": 23.801332,
+    "current_displayed_probability_role": false,
+    "family": "PyTorch",
+    "full_fit_and_feature_inventory_recovered_in_this_audit": false,
+    "full_selection_manifest_games": 824,
+    "graded": 610,
+    "log_loss": 1.338707,
+    "mae": 30.874527,
+    "native_kalshi_accuracy_claimed": false,
+    "new_v137_champion": false,
+    "role": "RETAINED_HISTORICAL_V118_ACCURACY_SELECTION",
+    "selection_objective": "sportsbook_side_accuracy",
+    "selection_regime": "2026_SELECTION_EXPOSED",
+    "target": "total"
+  },
+  "selection": {
+    "canonical_2026_label_selection": false,
+    "canonical_test_year": 2026,
+    "canonical_validation_years": [
+      2024,
+      2025
+    ],
+    "evaluation_weights_modify_fits": false,
+    "exploratory_selection_exposed": true,
+    "exploratory_validation_year": 2026,
+    "future_prospective_freeze_required": true,
+    "primary_evaluation_weights": [
+      0.5,
+      0.5
+    ],
+    "prior_2026_exposure_erased": false,
+    "sensitivity_evaluation_weights": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.2,
+        0.8
+      ],
+      [
+        0.1,
+        0.9
+      ]
+    ]
+  },
+  "coverage": {
+    "actual_prepared_base_shapes": {
+      "margin": [
+        9538,
+        5254
+      ],
+      "total": [
+        9538,
+        5254
+      ]
+    },
+    "all_source_families_certified_complete": false,
+    "annual_population": [
+      {
+        "completed_with_scores": 873,
+        "manifest_games": 873,
+        "phase_counts": {
+          "postseason": 41,
+          "regular": 832
+        },
+        "season": 2016
+      },
+      {
+        "completed_with_scores": 874,
+        "manifest_games": 874,
+        "phase_counts": {
+          "postseason": 40,
+          "regular": 834
+        },
+        "season": 2017
+      },
+      {
+        "completed_with_scores": 884,
+        "manifest_games": 884,
+        "phase_counts": {
+          "postseason": 39,
+          "regular": 845
+        },
+        "season": 2018
+      },
+      {
+        "completed_with_scores": 888,
+        "manifest_games": 888,
+        "phase_counts": {
+          "postseason": 40,
+          "regular": 848
+        },
+        "season": 2019
+      },
+      {
+        "completed_with_scores": 570,
+        "manifest_games": 570,
+        "phase_counts": {
+          "postseason": 26,
+          "regular": 542,
+          "spring_regular": 2
+        },
+        "season": 2020
+      },
+      {
+        "completed_with_scores": 887,
+        "manifest_games": 887,
+        "phase_counts": {
+          "postseason": 38,
+          "regular": 849
+        },
+        "season": 2021
+      },
+      {
+        "completed_with_scores": 896,
+        "manifest_games": 896,
+        "phase_counts": {
+          "postseason": 42,
+          "regular": 854
+        },
+        "season": 2022
+      },
+      {
+        "completed_with_scores": 910,
+        "manifest_games": 910,
+        "phase_counts": {
+          "postseason": 42,
+          "regular": 868
+        },
+        "season": 2023
+      },
+      {
+        "completed_with_scores": 919,
+        "manifest_games": 920,
+        "phase_counts": {
+          "postseason": 46,
+          "regular": 874
+        },
+        "season": 2024
+      },
+      {
+        "completed_with_scores": 934,
+        "manifest_games": 934,
+        "phase_counts": {
+          "postseason": 46,
+          "regular": 888
+        },
+        "season": 2025
+      },
+      {
+        "completed_with_scores": 891,
+        "manifest_games": 902,
+        "phase_counts": {
+          "regular": 902
+        },
+        "season": 2026
+      }
+    ],
+    "authentic_book_anchors_2020_2025": {
+      "annual": [
+        {
+          "full_manifest_games": 570,
+          "margin_admitted": 513,
+          "missing_each_target_count": 57,
+          "season": 2020,
+          "total_admitted": 513
+        },
+        {
+          "full_manifest_games": 887,
+          "margin_admitted": 309,
+          "missing_each_target_count": 578,
+          "season": 2021,
+          "total_admitted": 309
+        },
+        {
+          "full_manifest_games": 896,
+          "margin_admitted": 770,
+          "missing_each_target_count": 126,
+          "season": 2022,
+          "total_admitted": 770
+        },
+        {
+          "full_manifest_games": 910,
+          "margin_admitted": 851,
+          "missing_each_target_count": 59,
+          "season": 2023,
+          "total_admitted": 851
+        },
+        {
+          "full_manifest_games": 920,
+          "margin_admitted": 873,
+          "missing_each_target_count": 47,
+          "season": 2024,
+          "total_admitted": 873
+        },
+        {
+          "full_manifest_games": 934,
+          "margin_admitted": 855,
+          "missing_each_target_count": 79,
+          "season": 2025,
+          "total_admitted": 855
+        }
+      ],
+      "authenticated_local_capture_reuses": 3984,
+      "manifest_games": 5117,
+      "margin_admitted": 4171,
+      "missing_count_per_target": 946,
+      "missing_id_sets_assumed_identical": false,
+      "new_historical_http_requests": 0,
+      "newly_qualified_relative_to_stage_input_cells": 105504,
+      "qualified_game_book_target_cells": 161182,
+      "total_admitted": 4171
+    },
+    "availability_continuity_view": {
+      "annual": [
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 0,
+          "games": 873,
+          "original_weather_possession_proved_games": 0,
+          "season": 2016,
+          "some_team_t60_games": 0
+        },
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 0,
+          "games": 874,
+          "original_weather_possession_proved_games": 0,
+          "season": 2017,
+          "some_team_t60_games": 0
+        },
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 0,
+          "games": 884,
+          "original_weather_possession_proved_games": 0,
+          "season": 2018,
+          "some_team_t60_games": 0
+        },
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 0,
+          "games": 888,
+          "original_weather_possession_proved_games": 0,
+          "season": 2019,
+          "some_team_t60_games": 0
+        },
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 0,
+          "games": 570,
+          "original_weather_possession_proved_games": 0,
+          "season": 2020,
+          "some_team_t60_games": 0
+        },
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 0,
+          "games": 887,
+          "original_weather_possession_proved_games": 0,
+          "season": 2021,
+          "some_team_t60_games": 0
+        },
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 0,
+          "games": 896,
+          "original_weather_possession_proved_games": 0,
+          "season": 2022,
+          "some_team_t60_games": 0
+        },
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 0,
+          "games": 910,
+          "original_weather_possession_proved_games": 0,
+          "season": 2023,
+          "some_team_t60_games": 0
+        },
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 0,
+          "games": 920,
+          "original_weather_possession_proved_games": 0,
+          "season": 2024,
+          "some_team_t60_games": 0
+        },
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 46,
+          "games": 934,
+          "original_weather_possession_proved_games": 0,
+          "season": 2025,
+          "some_team_t60_games": 49
+        },
+        {
+          "actual_roof_known_games": 0,
+          "both_team_t60_games": 33,
+          "games": 902,
+          "original_weather_possession_proved_games": 9,
+          "season": 2026,
+          "some_team_t60_games": 33
+        }
+      ],
+      "bound_fit_receipts_in_continuity_report": 0,
+      "missing_reports_imply_healthy": false
+    },
+    "completed_training_manifest_games": 9526,
+    "current_2026_completed": 891,
+    "current_2026_games": 902,
+    "current_2026_upcoming": 11,
+    "full_training_manifest": 9538,
+    "native_history": {
+      "acquisition_incomplete_cells": 5008,
+      "available_primary_game_target_horizon_cells": 8,
+      "net_returns_supported": false,
+      "no_bound_market_cells": 2200,
+      "normal_settled_contracts": 29494,
+      "normal_settled_games": 617,
+      "observed_bound_contracts": 32185,
+      "observed_bound_games": 627,
+      "pregame_T1_rule_eligible_games": 65,
+      "primary_cell_denominator": 7216,
+      "rule_eligibility_is_model_or_price_eligibility": false,
+      "scientific_scoring_tasks_in_source_stage": 0
+    },
+    "unresolved_2024_games": 1,
+    "weather_source": {
+      "annual": [
+        {
+          "completed_games": 873,
+          "completed_qualified_weather_source_available": 697,
+          "completed_qualified_weather_source_missing": 176,
+          "season": 2016,
+          "upcoming_any_qualified_source_or_advisory_available": 0,
+          "upcoming_games": 0,
+          "upcoming_weather_available": 0
+        },
+        {
+          "completed_games": 874,
+          "completed_qualified_weather_source_available": 665,
+          "completed_qualified_weather_source_missing": 209,
+          "season": 2017,
+          "upcoming_any_qualified_source_or_advisory_available": 0,
+          "upcoming_games": 0,
+          "upcoming_weather_available": 0
+        },
+        {
+          "completed_games": 884,
+          "completed_qualified_weather_source_available": 668,
+          "completed_qualified_weather_source_missing": 216,
+          "season": 2018,
+          "upcoming_any_qualified_source_or_advisory_available": 0,
+          "upcoming_games": 0,
+          "upcoming_weather_available": 0
+        },
+        {
+          "completed_games": 888,
+          "completed_qualified_weather_source_available": 687,
+          "completed_qualified_weather_source_missing": 201,
+          "season": 2019,
+          "upcoming_any_qualified_source_or_advisory_available": 0,
+          "upcoming_games": 0,
+          "upcoming_weather_available": 0
+        },
+        {
+          "completed_games": 570,
+          "completed_qualified_weather_source_available": 570,
+          "completed_qualified_weather_source_missing": 0,
+          "season": 2020,
+          "upcoming_any_qualified_source_or_advisory_available": 0,
+          "upcoming_games": 0,
+          "upcoming_weather_available": 0
+        },
+        {
+          "completed_games": 887,
+          "completed_qualified_weather_source_available": 887,
+          "completed_qualified_weather_source_missing": 0,
+          "season": 2021,
+          "upcoming_any_qualified_source_or_advisory_available": 0,
+          "upcoming_games": 0,
+          "upcoming_weather_available": 0
+        },
+        {
+          "completed_games": 896,
+          "completed_qualified_weather_source_available": 896,
+          "completed_qualified_weather_source_missing": 0,
+          "season": 2022,
+          "upcoming_any_qualified_source_or_advisory_available": 0,
+          "upcoming_games": 0,
+          "upcoming_weather_available": 0
+        },
+        {
+          "completed_games": 910,
+          "completed_qualified_weather_source_available": 910,
+          "completed_qualified_weather_source_missing": 0,
+          "season": 2023,
+          "upcoming_any_qualified_source_or_advisory_available": 0,
+          "upcoming_games": 0,
+          "upcoming_weather_available": 0
+        },
+        {
+          "completed_games": 919,
+          "completed_qualified_weather_source_available": 919,
+          "completed_qualified_weather_source_missing": 0,
+          "season": 2024,
+          "upcoming_any_qualified_source_or_advisory_available": 0,
+          "upcoming_games": 0,
+          "upcoming_weather_available": 0
+        },
+        {
+          "completed_games": 934,
+          "completed_qualified_weather_source_available": 934,
+          "completed_qualified_weather_source_missing": 0,
+          "season": 2025,
+          "upcoming_any_qualified_source_or_advisory_available": 0,
+          "upcoming_games": 0,
+          "upcoming_weather_available": 0
+        },
+        {
+          "completed_games": 891,
+          "completed_qualified_weather_source_available": 891,
+          "completed_qualified_weather_source_missing": 0,
+          "season": 2026,
+          "upcoming_any_qualified_source_or_advisory_available": 10,
+          "upcoming_games": 11,
+          "upcoming_weather_available": 9
+        }
+      ],
+      "completed_denominator": 9526,
+      "historical_project_possession_proved_for_2016_through_2025": false,
+      "missing_completed": 802,
+      "missing_completed_seasons": [
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "qualified_completed": 8724,
+      "source_availability_establishes_fitted_use": false,
+      "upcoming_denominator": 11,
+      "upcoming_forecast_or_advisory": 10,
+      "upcoming_qualified": 9
+    },
+    "actual_cached_anchor_qualification": {
+      "source_sha256": "a1a706461e322d9c9591441efc1a4262a2ff62a070062691721203046ef6cd77",
+      "status": "PASS_CACHED_INPUT_COMPATIBILITY",
+      "all_production_fold_cohorts_admissible": true,
+      "targets": [
+        {
+          "target": "margin",
+          "coverage_by_season": {
+            "2016": {
+              "admitted": 0,
+              "fallback_required": 873,
+              "games": 873
+            },
+            "2017": {
+              "admitted": 0,
+              "fallback_required": 874,
+              "games": 874
+            },
+            "2018": {
+              "admitted": 0,
+              "fallback_required": 884,
+              "games": 884
+            },
+            "2019": {
+              "admitted": 0,
+              "fallback_required": 888,
+              "games": 888
+            },
+            "2020": {
+              "admitted": 513,
+              "fallback_required": 57,
+              "games": 570
+            },
+            "2021": {
+              "admitted": 309,
+              "fallback_required": 578,
+              "games": 887
+            },
+            "2022": {
+              "admitted": 770,
+              "fallback_required": 126,
+              "games": 896
+            },
+            "2023": {
+              "admitted": 851,
+              "fallback_required": 59,
+              "games": 910
+            },
+            "2024": {
+              "admitted": 873,
+              "fallback_required": 47,
+              "games": 920
+            },
+            "2025": {
+              "admitted": 855,
+              "fallback_required": 79,
+              "games": 934
+            },
+            "2026": {
+              "admitted": 610,
+              "fallback_required": 292,
+              "games": 902
+            }
+          },
+          "production_fold_cohort_admission": {
+            "A_2024": {
+              "calibration_rows": 242,
+              "clock_gap_exclusions": 0,
+              "evaluation_rows": 920,
+              "status": "ADMISSIBLE",
+              "training_rows": 2146,
+              "training_seasons": [
+                2020,
+                2021,
+                2022,
+                2023
+              ]
+            },
+            "A_2025": {
+              "calibration_rows": 288,
+              "clock_gap_exclusions": 0,
+              "evaluation_rows": 934,
+              "status": "ADMISSIBLE",
+              "training_rows": 2994,
+              "training_seasons": [
+                2020,
+                2021,
+                2022,
+                2023,
+                2024
+              ]
+            },
+            "PRETEST_2026": {
+              "calibration_rows": 292,
+              "clock_gap_exclusions": 0,
+              "evaluation_rows": 902,
+              "status": "ADMISSIBLE",
+              "training_rows": 3843,
+              "training_seasons": [
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ]
+            }
+          }
+        },
+        {
+          "target": "total",
+          "coverage_by_season": {
+            "2016": {
+              "admitted": 0,
+              "fallback_required": 873,
+              "games": 873
+            },
+            "2017": {
+              "admitted": 0,
+              "fallback_required": 874,
+              "games": 874
+            },
+            "2018": {
+              "admitted": 0,
+              "fallback_required": 884,
+              "games": 884
+            },
+            "2019": {
+              "admitted": 0,
+              "fallback_required": 888,
+              "games": 888
+            },
+            "2020": {
+              "admitted": 513,
+              "fallback_required": 57,
+              "games": 570
+            },
+            "2021": {
+              "admitted": 309,
+              "fallback_required": 578,
+              "games": 887
+            },
+            "2022": {
+              "admitted": 770,
+              "fallback_required": 126,
+              "games": 896
+            },
+            "2023": {
+              "admitted": 851,
+              "fallback_required": 59,
+              "games": 910
+            },
+            "2024": {
+              "admitted": 873,
+              "fallback_required": 47,
+              "games": 920
+            },
+            "2025": {
+              "admitted": 855,
+              "fallback_required": 79,
+              "games": 934
+            },
+            "2026": {
+              "admitted": 610,
+              "fallback_required": 292,
+              "games": 902
+            }
+          },
+          "production_fold_cohort_admission": {
+            "A_2024": {
+              "calibration_rows": 242,
+              "clock_gap_exclusions": 0,
+              "evaluation_rows": 920,
+              "status": "ADMISSIBLE",
+              "training_rows": 2146,
+              "training_seasons": [
+                2020,
+                2021,
+                2022,
+                2023
+              ]
+            },
+            "A_2025": {
+              "calibration_rows": 288,
+              "clock_gap_exclusions": 0,
+              "evaluation_rows": 934,
+              "status": "ADMISSIBLE",
+              "training_rows": 2994,
+              "training_seasons": [
+                2020,
+                2021,
+                2022,
+                2023,
+                2024
+              ]
+            },
+            "PRETEST_2026": {
+              "calibration_rows": 292,
+              "clock_gap_exclusions": 0,
+              "evaluation_rows": 902,
+              "status": "ADMISSIBLE",
+              "training_rows": 3843,
+              "training_seasons": [
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ]
+            }
+          }
+        }
+      ],
+      "new_model_fits": 0,
+      "new_calibrator_fits": 0,
+      "provider_requests": 0,
+      "frontier_complete_authority_granted": false
+    }
+  },
+  "scope": [
+    {
+      "id": "winner",
+      "next_required_evidence_or_work": "Complete common-population comparisons; subsequently register a dedicated winner-target branch with its own chronological calibration and market-free control.",
+      "not_established_or_not_registered": "No newly registered dedicated winner logistic/classifier, roster-strength winner model, or new winner champion result.",
+      "registered_or_recovered_work": "V136, V137 and V138 score winner accuracy, Brier/log loss and calibration from integer margin distributions; distinct objective choices are preserved.",
+      "status": "REGISTERED_MARGIN_DISTRIBUTION_OBJECTIVES",
+      "topic": "Straight-up winner and winner probability"
+    },
+    {
+      "id": "spread",
+      "next_required_evidence_or_work": "Grade identical authentic native cohorts, retain coverage gaps and accuracy bounds, report paired extra correct games and prospective frozen policies.",
+      "not_established_or_not_registered": "Bookmaker anchors are not historical Kalshi contracts. Current sparse native historical qualification cannot support a fabricated full-season Kalshi accuracy claim.",
+      "registered_or_recovered_work": "Point/residual and direct-CDF candidates; calibrated/stacked distributions; V138 matched raw-score versus authentic-book-anchor residual targets. Native YES/NO probabilities use exact settlement terms and deterministic equality decisions.",
+      "status": "REGISTERED_CONDITIONAL_ON_AUTHENTIC_CONTRACTS",
+      "topic": "Authentic pregame spread-side accuracy"
+    },
+    {
+      "id": "totals",
+      "next_required_evidence_or_work": "Preserve full common populations, separate sportsbook refunds, and quantify native accuracy, calibration and point-error tradeoffs.",
+      "not_established_or_not_registered": "No demonstrated 70% accuracy; native coverage and policy selection exposure remain limiting. A coherent total PMF does not establish a joint team-score model.",
+      "registered_or_recovered_work": "The same paired, CDF, calibration and ensemble comparisons run independently for totals. Residual offsets are added back before nonnegative integer-score calibration.",
+      "status": "REGISTERED_CONDITIONAL_ON_AUTHENTIC_CONTRACTS",
+      "topic": "Authentic pregame totals-side accuracy"
+    },
+    {
+      "id": "scores",
+      "next_required_evidence_or_work": "Register a separate joint/dependence experiment with independent-score controls and paired proper scoring; do not relabel marginal PMFs as joint forecasts.",
+      "not_established_or_not_registered": "No new learned joint team-score distribution, score correlation, copula, possession-count joint model, or fully hierarchical team/conference likelihood.",
+      "registered_or_recovered_work": "Objective-specific margin/total MAE, distributional scoring and implied home/away score centers are evaluated from the retained candidate distributions.",
+      "status": "REGISTERED_MARGINAL_MODELS_AND_IMPLIED_CENTERS",
+      "topic": "Team score, margin and total point prediction"
+    },
+    {
+      "id": "probabilities",
+      "next_required_evidence_or_work": "Evaluate held-year proper scores, native probability quality and season/conference stability; retain negative findings and exact selected feature/model/weight inventories.",
+      "not_established_or_not_registered": "CDF-grid questions per game are statistical training thresholds, not authentic contracts. Synthetic qualification is not an FBS probability improvement.",
+      "registered_or_recovered_work": "V137 registers 270 sigmoid/beta/isotonic calibrators, 96 convex/logistic ensemble fits and 90 nonfitted equal-weight controls. Shared monotone CDF transforms preserve integer probability laws; V138 adds 96 calibration components to 48 matched estimators.",
+      "status": "REGISTERED_366_META_COMPONENTS_PLUS_RESIDUAL_CALIBRATION",
+      "topic": "Probability estimation, calibration and ensembles"
+    },
+    {
+      "id": "prospective",
+      "next_required_evidence_or_work": "Freeze promising policies before later unseen games; preserve actual issuance and market clocks, then evaluate the frozen policy without retrospective reselection.",
+      "not_established_or_not_registered": "Prior exposure means 2026 is not pristine. A retrospective walk-forward diagnostic or paired bootstrap does not remove all search bias or create an as-issued record.",
+      "registered_or_recovered_work": "Canonical selection uses only 2024/2025 with 50/50 primary and 40/60,30/70,20/80,10/90 evaluation weights. Separate 2026 exploratory registries, chronological diagnostics, immutable identities, component receipts and raw-source pins are retained.",
+      "status": "IMPLEMENTED_BOUNDARIES_PENDING_OWNER_RESULTS",
+      "topic": "Prospective evaluation and reproducibility"
+    },
+    {
+      "id": "markets",
+      "next_required_evidence_or_work": "Backfill source-specific historical clocks where authorized, prioritizing 2021 bookmaker gaps and native rule/price histories; add finite longitudinal market experiments only after the panel qualifies.",
+      "not_established_or_not_registered": "No new general opening-to-close velocity/acceleration/reversal research panel, cross-exchange lead-lag model, historical in-game trajectory model, or verified fee-adjusted execution study is registered here.",
+      "registered_or_recovered_work": "Retained bookmaker probability/threshold features, cross-book consensus and disagreement, source ablations and market-free controls; V138 reconstructs the exact qualified available-book median for the paired experiment.",
+      "status": "AUTHENTIC_SOURCE_CONTROLS_AND_NEW_PAIRED_RESIDUAL_TARGET",
+      "topic": "Market intelligence"
+    },
+    {
+      "id": "efficiency",
+      "next_required_evidence_or_work": "Tie each requested efficiency concept to exact feature names, source coverage and fit receipts; perform additional add/drop-family and conditional-importance experiments where the existing grid does not dispatch them.",
+      "not_established_or_not_registered": "Availability of a feature name is not proof of continuous opponent-adjusted EPA, pressure/coverage, garbage-time or player-contribution data for every season. No new universal play-by-play efficiency producer is added by V138.",
+      "registered_or_recovered_work": "Existing authenticated football/raw-statistical and causal-history columns remain available. Family-specific screening and semantic weather/style, availability/style, opponent/style and market interactions are registered.",
+      "status": "RETAINED_FEATURE_INVENTORY_AND_TRAIN_ONLY_SCREENING",
+      "topic": "Advanced football efficiency and matchup style"
+    },
+    {
+      "id": "players",
+      "next_required_evidence_or_work": "Audit event-time roster changes and source possession, preserve unknowns, then register matched talent/continuity/availability controls without retroactive roster knowledge.",
+      "not_established_or_not_registered": "A comprehensive historically timestamped recruiting/portal/returning-production/line-continuity/positional-replacement database and new player-effect model are not established by this finite registration.",
+      "registered_or_recovered_work": "Existing authenticated columns are retained and can enter the all-feature screen; availability and matchup interactions are tested where qualified.",
+      "status": "EXISTING_INPUTS_CONDITIONAL_NEW_CAUSAL_ROSTER_MODELS_DEFERRED",
+      "topic": "Players, recruiting, transfers and roster construction"
+    },
+    {
+      "id": "coaching",
+      "next_required_evidence_or_work": "Qualify historical coach/coordinator and scheme timestamps; use a separate fixed design to distinguish coach effects, roster quality, schedule strength and team persistence.",
+      "not_established_or_not_registered": "No new coordinator hierarchical effects, formation/motion/coverage-tendency database, fourth-down policy model or coaching-style compatibility estimator is dispatched by this addition.",
+      "registered_or_recovered_work": "Compatible inherited coaching/style inputs are eligible for the existing all-feature recipe and meaningful semantic interactions.",
+      "status": "EXISTING_INPUTS_CONDITIONAL_DEDICATED_SCHEME_RESEARCH_DEFERRED",
+      "topic": "Coaching and schemes"
+    },
+    {
+      "id": "opponents",
+      "next_required_evidence_or_work": "Finish source-qualified ablations and matchup interactions, then compare additional hierarchy/graph estimators only against the same manifest and forward-safe source clocks.",
+      "not_established_or_not_registered": "These graph-derived features and fixed causal solvers are not a newly trained graph neural network or full Bayesian opponent hierarchy, and feature count does not prove predictive value.",
+      "registered_or_recovered_work": "Causal current opponent quality, wins/losses cohorts, leave-target-team-out results, first/second-order strength, opponent trajectory, common-opponent offense/defense/margin/total contrasts and fixed recency scopes are registered; graph-only and no-opponent controls exist.",
+      "status": "MAJOR_IMPLEMENTED_RETAINED_FRONTIER_FAMILY",
+      "topic": "Opponent strength and transitive football intelligence"
+    },
+    {
+      "id": "weather",
+      "next_required_evidence_or_work": "Preserve forecast/observed/reconstructed/missing distinctions, close recoverable venue/forecast gaps, and use actual fit/ablation evidence to explain weather champion inclusion or exclusion.",
+      "not_established_or_not_registered": "802 completed weather gaps remain in 2016–2019. Current qualified forecasts are 9/11 upcoming; forecast-or-advisory is 10/11. Actual game roof status is unproved in the continuity view, and historical as-issued project possession is not established for 2016–2025.",
+      "registered_or_recovered_work": "Qualified physical-weather/venue inputs, weather-source missingness, no-weather controls and weather/opponent/style/market/availability interactions are registered; latest audited qualified weather covers 8724 of 9526 completed games.",
+      "status": "RECOVERED_SOURCE_COVERAGE_AND_REGISTERED_INTERACTIONS",
+      "topic": "Weather and venue intelligence"
+    },
+    {
+      "id": "availability",
+      "next_required_evidence_or_work": "Backfill authentic pregame reports and opt-out/transfer dates; build timestamped replacement-quality and unit-loss controls; never convert an unreported injury into healthy status.",
+      "not_established_or_not_registered": "This view has no qualified pre-2025 continuity. Current source coverage has zero bound fit receipts in the continuity audit, so saved-model consumption and replacement-quality effects are not established.",
+      "registered_or_recovered_work": "The audited T60 continuity view has both-team coverage for 46/934 games in 2025 and 33/902 in 2026; registered availability interactions and no-availability controls preserve unknown reports.",
+      "status": "SPARSE_QUALIFIED_CONTINUITY_WITH_EXPLICIT_UNKNOWNS",
+      "topic": "Injuries, suspensions, opt-outs and player availability"
+    },
+    {
+      "id": "situational",
+      "next_required_evidence_or_work": "Refresh the declared universe through each completed game and upcoming schedule; report postseason/FBS-FCS scope and feature gaps rather than silently shrinking the population.",
+      "not_established_or_not_registered": "One unresolved 2024 game remains; the present 2026 source population has not yet accumulated future postseason. Exact conference/travel/roof completeness and new bowl-roster or coaching-transition effects are not certified here.",
+      "registered_or_recovered_work": "The expanded 2016–2026 manifest retains 9538 games, declared postseason and relevant original FBS/FCS identities, with explicit missing-core and result-clock rules. Existing rest, home, travel and style inputs remain eligible where present.",
+      "status": "AUTHENTIC_MANIFEST_AND_RETAINED_CAUSAL_FEATURES",
+      "topic": "Scheduling, venue and situational effects"
+    },
+    {
+      "id": "history",
+      "next_required_evidence_or_work": "After the pending fits finish, register identical-feature/cutoff historical-window comparisons and assess older-season benefit versus structural mismatch.",
+      "not_established_or_not_registered": "A matched 2016+ versus 2020+ versus recent-window experiment, pandemic/realignment/NIL regime controls, and dedicated structural-break weighting are not newly registered by V138.",
+      "registered_or_recovered_work": "Retained fits may train on authenticated eligible 2016+ history; V138 residual rows require authentic anchors, currently available from 2020. Every fit records actual seasons and counts. Canonical annual evaluation weights never become training-row weights.",
+      "status": "2016_PLUS_TRAINING_ELIGIBILITY_IMPLEMENTED_WINDOW_TESTS_DEFERRED",
+      "topic": "Longer history, structural change and matched windows"
+    },
+    {
+      "id": "feature_selection",
+      "next_required_evidence_or_work": "Report actual admitted/selected feature lists and negative comparisons; register remaining controls with bounded budgets instead of counting undispatched views as completed research.",
+      "not_established_or_not_registered": "Catalog width is not an independent discovery count. A prepared no-interactions view alone does not mean a paired no-interactions fit is dispatched; exhaustive add-one-family, all higher-order interactions and conditional-importance searches remain incomplete.",
+      "registered_or_recovered_work": "V136 has 87 recipes over 11 families, including family-specific train-only screening, five balanced source ablations and direct-CDF alternatives. Its feature contract specifies 2624 semantic pairs with two transforms each. V138 adds paired symmetric raw/residual screening.",
+      "status": "STAGED_REGISTERED_SELECTION_WITH_EXPLICIT_GRID_LIMITS",
+      "topic": "Feature selection, ablation and interactions"
+    },
+    {
+      "id": "families",
+      "next_required_evidence_or_work": "Use matched populations, training history, preprocessing, feature budgets and parameter-search effort before attributing differences to estimator family.",
+      "not_established_or_not_registered": "No causal conclusion that Extra Trees is intrinsically superior follows from current champions. Hierarchical team models, learned joint distributions, wider parameter search and equivalent-budget tuning are still incomplete.",
+      "registered_or_recovered_work": "Linear, Extra Trees, XGBoost, LightGBM, CatBoost, PyTorch, TensorFlow, random forest, GAM, Bayesian ridge and quantile candidates remain registered; V137 compares heterogeneous ensembles and V138 holds rows/features fixed across two target formulations.",
+      "status": "ELEVEN_RETAINED_FAMILIES_PLUS_MATCHED_TARGET_CONTROL",
+      "topic": "Model families and why Extra Trees wins"
+    },
+    {
+      "id": "nfl",
+      "next_required_evidence_or_work": "For a genuine FBS/NFL underperformance analysis, match horizons, source eligibility, favorite/base-rate mix, uncertainty and objective definitions before comparing accuracy.",
+      "not_established_or_not_registered": "Prior N222R10 selection-exposed results and prepared components are not evidence that the new methods already improved NFL or will transfer causally to FBS; NFL minute-proxy horizons and denominators differ.",
+      "registered_or_recovered_work": "Transfer strict objective-specific selection, common cohorts, horizon qualification, calibration/stacking comparisons and prospective freezing. Preserve NFL files unchanged.",
+      "status": "READ_ONLY_METHOD_TRANSFER_NO_NEW_NFL_PERFORMANCE_CLAIM",
+      "topic": "Transferable NFL methods and comparison"
+    }
+  ],
+  "limitations": [
+    "The inherited selected-role scorecards use 824 completed games; they are not new measurements on the 891 completed-game board.",
+    "The displayed models were selected on 2026 results and remain selection-exposed; canonical V138 champions are pending owner execution.",
+    "Source coverage does not prove fitted use. The displayed saved roles contain no weather or availability inputs.",
+    "A historical memory-admission refusal is retained; available capacity must be checked again at launch.",
+    "Thirteen checks passed on the sealed executable. One larger preparation check reused authenticated source-equivalent earlier evidence.",
+    "Synthetic fixture fits qualify engineering behavior and receive zero owner research credit.",
+    "The 180-second, 75% sustained production-occupancy gate was not passed by the short qualification fixtures.",
+    "Native contract history and observed bookmaker lines are separate populations. No historical Kalshi accuracy or fee-adjusted return is inferred.",
+    "Dedicated winner models, learned joint-score dependence, hierarchy and matched training-window comparisons require additional registration."
+  ],
+  "publication_sanitization": {
+    "private_feature_names": false,
+    "private_recipes": false,
+    "model_bodies": false,
+    "private_storage_paths": false,
+    "raw_provider_arrays": false
+  },
+  "current_point_replay_diagnostic": {
+    "schema": "fbs.v138.public-point-replay-diagnostic.v1",
+    "owner": "FBS",
+    "scope": "RETROSPECTIVE_2026_SELECTION_EXPOSED_POINT_REPLAY",
+    "source_board_as_of": "2026-12-03T07:56:12.514804Z",
+    "source_audit_sha256": "475958641f3f8cf7cf8ab3cc6bf24b73fe3f5c1bea2cc340df311535095b39f8",
+    "new_fits_or_calibration": 0,
+    "new_champion_selected": false,
+    "prospective_testing_claimed": false,
+    "original_historical_issuance_claimed": false,
+    "historical_native_kalshi_cases_scored": 0,
+    "old_824_sportsbook_metrics_extended": false,
+    "point_winner_role": "M02 margin point baseline; no separately trained winner champion",
+    "point_total_role": "M04 total point center",
+    "point_winner_tie_rule": "HOME_IF_SAVED_MARGIN_GE_ZERO_ELSE_AWAY",
+    "point_scores_formula": "HOME=(TOTAL+HOME_MARGIN)/2; AWAY=(TOTAL-HOME_MARGIN)/2",
+    "cohorts": {
+      "original_824": {
+        "games": 824,
+        "point_winner_correct": 614,
+        "point_winner_accuracy": 0.7451456310679612,
+        "margin_mae": 12.355447680690398,
+        "total_mae": 12.60419068036431,
+        "arithmetic_team_score_mae": 8.8300022666266,
+        "point_role_prior_fallback_games": {
+          "margin": 0,
+          "total": 0
+        },
+        "probability_prior_fallback_games": {
+          "margin": 214,
+          "total": 214
+        },
+        "game_id_set_sha256": "0298f109e44e2e8d33e99f03804e6abea9174f4450adde8eb4f98401a5db743a"
+      },
+      "additional_67": {
+        "games": 67,
+        "point_winner_correct": 48,
+        "point_winner_accuracy": 0.7164179104477612,
+        "margin_mae": 14.2636815920398,
+        "total_mae": 12.703614727910924,
+        "arithmetic_team_score_mae": 9.934128824096662,
+        "point_role_prior_fallback_games": {
+          "margin": 0,
+          "total": 0
+        },
+        "probability_prior_fallback_games": {
+          "margin": 67,
+          "total": 67
+        },
+        "game_id_set_sha256": "6a3eae30d546ecfe56b2bbb5e4f7b468fec2900af4d94804a6565adeb70fde11"
+      },
+      "full_891": {
+        "games": 891,
+        "point_winner_correct": 662,
+        "point_winner_accuracy": 0.7429854096520763,
+        "margin_mae": 12.498940017458535,
+        "total_mae": 12.611667011661305,
+        "arithmetic_team_score_mae": 8.913028618310657,
+        "point_role_prior_fallback_games": {
+          "margin": 0,
+          "total": 0
+        },
+        "probability_prior_fallback_games": {
+          "margin": 281,
+          "total": 281
+        },
+        "game_id_set_sha256": "026ec3a5d50efa8b51a48fd0b0c5cdb56d8aa2de430221ed6bfaf93d7bbbc372"
+      }
+    },
+    "old_824_point_mae_exactly_reproduced": true,
+    "completed_forecast_numerics_changed_since_prior_snapshot": 0,
+    "all_additional_67_probability_roles_use_prior_fallback": true,
+    "limitations": [
+      "Saved point outputs are graded retrospectively against verified results; historical pregame possession is not established.",
+      "The states were selected using exposed 2026 outcomes. Winner accuracy is a deterministic margin-sign baseline, not independent testing or a dedicated winner champion.",
+      "All 67 added completed games use generic training-prior probabilities for both distribution roles; the point models have no such fallback.",
+      "Team-score MAE averages the absolute errors of two arithmetic score estimates per game; no joint score model was fitted.",
+      "The original 601 spread and 610 totals sportsbook denominators are unchanged. These diagnostics do not measure native contract accuracy or returns."
+    ]
+  }
+}

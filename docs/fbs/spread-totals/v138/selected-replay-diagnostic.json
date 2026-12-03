@@ -1,0 +1,80 @@
+{
+  "schema": "fbs.v138.public-point-replay-diagnostic.v1",
+  "owner": "FBS",
+  "scope": "RETROSPECTIVE_2026_SELECTION_EXPOSED_POINT_REPLAY",
+  "source_board_as_of": "2026-12-03T07:56:12.514804Z",
+  "source_audit_sha256": "475958641f3f8cf7cf8ab3cc6bf24b73fe3f5c1bea2cc340df311535095b39f8",
+  "new_fits_or_calibration": 0,
+  "new_champion_selected": false,
+  "prospective_testing_claimed": false,
+  "original_historical_issuance_claimed": false,
+  "historical_native_kalshi_cases_scored": 0,
+  "old_824_sportsbook_metrics_extended": false,
+  "point_winner_role": "M02 margin point baseline; no separately trained winner champion",
+  "point_total_role": "M04 total point center",
+  "point_winner_tie_rule": "HOME_IF_SAVED_MARGIN_GE_ZERO_ELSE_AWAY",
+  "point_scores_formula": "HOME=(TOTAL+HOME_MARGIN)/2; AWAY=(TOTAL-HOME_MARGIN)/2",
+  "cohorts": {
+    "original_824": {
+      "games": 824,
+      "point_winner_correct": 614,
+      "point_winner_accuracy": 0.7451456310679612,
+      "margin_mae": 12.355447680690398,
+      "total_mae": 12.60419068036431,
+      "arithmetic_team_score_mae": 8.8300022666266,
+      "point_role_prior_fallback_games": {
+        "margin": 0,
+        "total": 0
+      },
+      "probability_prior_fallback_games": {
+        "margin": 214,
+        "total": 214
+      },
+      "game_id_set_sha256": "0298f109e44e2e8d33e99f03804e6abea9174f4450adde8eb4f98401a5db743a"
+    },
+    "additional_67": {
+      "games": 67,
+      "point_winner_correct": 48,
+      "point_winner_accuracy": 0.7164179104477612,
+      "margin_mae": 14.2636815920398,
+      "total_mae": 12.703614727910924,
+      "arithmetic_team_score_mae": 9.934128824096662,
+      "point_role_prior_fallback_games": {
+        "margin": 0,
+        "total": 0
+      },
+      "probability_prior_fallback_games": {
+        "margin": 67,
+        "total": 67
+      },
+      "game_id_set_sha256": "6a3eae30d546ecfe56b2bbb5e4f7b468fec2900af4d94804a6565adeb70fde11"
+    },
+    "full_891": {
+      "games": 891,
+      "point_winner_correct": 662,
+      "point_winner_accuracy": 0.7429854096520763,
+      "margin_mae": 12.498940017458535,
+      "total_mae": 12.611667011661305,
+      "arithmetic_team_score_mae": 8.913028618310657,
+      "point_role_prior_fallback_games": {
+        "margin": 0,
+        "total": 0
+      },
+      "probability_prior_fallback_games": {
+        "margin": 281,
+        "total": 281
+      },
+      "game_id_set_sha256": "026ec3a5d50efa8b51a48fd0b0c5cdb56d8aa2de430221ed6bfaf93d7bbbc372"
+    }
+  },
+  "old_824_point_mae_exactly_reproduced": true,
+  "completed_forecast_numerics_changed_since_prior_snapshot": 0,
+  "all_additional_67_probability_roles_use_prior_fallback": true,
+  "limitations": [
+    "Saved point outputs are graded retrospectively against verified results; historical pregame possession is not established.",
+    "The states were selected using exposed 2026 outcomes. Winner accuracy is a deterministic margin-sign baseline, not independent testing or a dedicated winner champion.",
+    "All 67 added completed games use generic training-prior probabilities for both distribution roles; the point models have no such fallback.",
+    "Team-score MAE averages the absolute errors of two arithmetic score estimates per game; no joint score model was fitted.",
+    "The original 601 spread and 610 totals sportsbook denominators are unchanged. These diagnostics do not measure native contract accuracy or returns."
+  ]
+}
