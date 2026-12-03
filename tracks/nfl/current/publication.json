@@ -1,59 +1,58 @@
 {
-  "version": "NFL_N222R8_RECOVERED_REPLAY_AND_N222R9_QUALIFIED",
+  "version": "NFL_N222R9_KALSHI_RESULTS_AND_N222R10_QUALIFIED",
   "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
   "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
-  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r9/",
+  "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r10/",
   "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8-season/",
   "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#circa",
   "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/#print",
-  "deployed_at": "2026-12-03T02:29:51.358841+00:00",
-  "site_version": 97,
-  "site_source_commit": "b9eabd6bc2521d439b06cb7cd9b6cbb42f0d19df",
-  "archive_sha256": "a2fa721c86d6a3aa6b2c1f4fe958f223c8a97a0d126969f268ab1c0ccb32ab01",
-  "archive_bytes": 89374720,
+  "deployed_at": "2026-12-03T05:44:52.511950+00:00",
+  "site_version": 98,
+  "site_source_commit": "f5a0250e005abbd45bf3280f85cbd7723bac8df1",
+  "archive_sha256": "61a97efd387dab1b7ca983ade2dc6139ebba28ac65b5b1f60c9fc66fa0cc6ae3",
+  "archive_bytes": 89487360,
   "audience": "public",
-  "native_publication_receipt": "publication-n222r9-v97.json",
-  "prior_publication_receipt": "publication-n222r7-v95.json",
-  "github_source_provenance": "Version 97 exact hosted sources are mapped by publication-source-map-v97.json. The hosted root presents R9 preparation and recovered R8 research; version 95 is preserved separately. No model inference, provider refresh or owner launch occurs in publication.",
+  "native_publication_receipt": "publication-n222r10-v98.json",
+  "prior_publication_receipt": "publication-n222r9-v97.json",
+  "github_source_provenance": "Version98 exact hosted sources are mapped by publication-source-map-v98.json. R9 source and prior editions remain dated archives. Source publication, deployment and provider refresh are distinct.",
   "scientific_scope": {
-    "release": "N222R8 recovered research and selected replay; N222R9 prepared and qualified",
+    "release": "N222R9 actual partial/resumable execution; N222R10 prepared and qualified",
     "scheduled_population": 272,
     "completed_population": 179,
     "upcoming_population_in_saved_census": 93,
     "week13_games": 14,
-    "new_estimator_fold_components_in_recovered_owner_return": 600,
-    "reused_fitted_units": 16,
-    "failed_fit_components": 0,
-    "canonical_winner_validation_correct": 383,
-    "canonical_winner_validation_total": 570,
-    "canonical_2026_winner_replay_correct": 113,
-    "canonical_2026_winner_replay_total": 179,
-    "canonical_2026_margin_replay_mae": 9.559761879951244,
-    "canonical_2026_total_replay_mae": 11.007866642650013,
-    "actual_tied_games_no_correct_win_credit": 1,
-    "exploratory_2026_winner_correct": 124,
-    "exploratory_2026_winner_total": 179,
+    "r9_new_estimator_fits": 108,
+    "r9_reused_aliases": 4,
+    "r9_failed_estimator_fits": 0,
+    "r9_exit_code": 75,
+    "r9_verified_return_parts": 67,
+    "exploratory_2026_spread_correct": 107,
+    "exploratory_2026_spread_graded": 175,
+    "exploratory_2026_total_correct": 98,
+    "exploratory_2026_total_graded": 171,
     "prior_2026_exposure": true,
-    "replay_original_issued_forecast_claim": false,
-    "validated_nominal_pregame_horizon_claim": false,
-    "saved_context_clocks_equal_kickoff": 11,
-    "native_missing_completed_game_target_cases": 537,
-    "native_missing_all_scheduled_game_target_cases": 816,
-    "historical_qualified_contract_prediction_pairs": 0,
-    "binary_historical_accuracy": null,
-    "week13_native_missing_cases": 42,
+    "as_issued_accuracy_claim": false,
+    "canonical_registry_changed": false,
+    "source_repair_spread_quote_settlement_pairs": 179,
+    "source_repair_total_quote_settlement_pairs": 179,
+    "source_repair_accuracy_rescored": false,
+    "historical_2025_catalog_games_per_target": 264,
+    "historical_2025_manifest": 285,
+    "historical_2025_bounded_contracts_passed": 8,
+    "historical_2025_full_season_quotes_verified": false,
     "prices_are_live": false,
+    "current_forecasts_refreshed": false,
+    "new_circa_recommendations": 0,
     "v13": "INCOMPLETE",
     "new_fits_by_publication": 0,
     "publication_refreshes_sources": false,
     "main_research_launched": false,
-    "next_execution": "N222R9_PREPARED_QUALIFIED_NOT_LAUNCHED",
-    "qualification_tests_passed": 1947,
-    "diagnostic_fit_units": 148,
-    "diagnostic_optimizer_calls": 147,
+    "next_execution": "N222R10_PREPARED_QUALIFIED_NOT_LAUNCHED",
+    "qualification_tests_passed": 2039,
+    "diagnostic_fit_units": 268,
+    "diagnostic_optimizer_calls": 237,
     "qualification_new_real_nfl_fits": 0,
-    "registered_configurations": 224,
-    "maximum_chronological_fit_slots": 896
+    "additional_recipe_components_upper_bound": 296
   },
   "verification": {
     "base_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
@@ -1021,8 +1020,8 @@
       },
       {
         "path": "index.html",
-        "bytes": 15660,
-        "sha256": "5953b192b2c5d6a0fceee58b742430c8cb23d9e2672e1568369deb21ebe504fa",
+        "bytes": 17051,
+        "sha256": "bab50a4d550d6a7d76c8711a93f2272d879746b2dc2a93fb616167914f32bf7f",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -1071,6 +1070,36 @@
         "path": "newest_model_comparison.json",
         "bytes": 8860,
         "sha256": "97f501f0cd40bde3e54cc80821744558602db916a9f883cc93480777fa66a442",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r10/README.md",
+        "bytes": 1370,
+        "sha256": "1283f51082fbbe3f6870bd40960149d2a5b0bb737ce0a16ad7f1c14f81dd1cc5",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r10/evidence.json",
+        "bytes": 4067,
+        "sha256": "5a267ab9fc2b4220a3ae58fa9b41208ef9a64c855f934423e7a0277d0d2c08dd",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r10/index.html",
+        "bytes": 17019,
+        "sha256": "c47759cc547fe15d886f1d62c4bf024a071ffb1f222a22fdc5d3ffe6637a6aa4",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r10/verify_browser.cjs",
+        "bytes": 3252,
+        "sha256": "6ced090f3a6eca9d183d4a7e3d9a687ae5dccb3faf17a1f0760297dd57ba308d",
+        "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
+      },
+      {
+        "path": "research/n222r10/verify_saved.py",
+        "bytes": 3633,
+        "sha256": "de648fb17b91b3b48c51ab05f546b5eb5463dff9261256a2d6b0bb3e461d7685",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3552,22 +3581,22 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       }
     ],
-    "method": "Native version 97 deployment and exact source archive verified. Exact-head CI checks each declared anonymous asset against its explicit committed source mapping.",
-    "browser_status": "Managed preview desktop and phone image observed; exhaustive 1440px/390px workflow audit pending.",
-    "local_controls": "Static status, fourteen-game board, seven image integrity checks and full 272-game/179-outcome reconciliation passed.",
+    "method": "Native version98 deployment and exact source archive verified. Exact-head CI checks every declared anonymous asset against its explicit committed source mapping.",
+    "browser_status": "Native publication succeeded; full exact-head anonymous asset and1440/390/375px R10 browser checks pending.",
+    "local_controls": "Aggregate arithmetic, full-manifest bounds, no-rescore distinction, source sample limitations, privacy and all local navigation targets passed.",
     "viewports_required": [
       1440,
       390
     ],
     "actual_counts": {
-      "PENDING": 582
+      "PENDING": 587
     },
     "browser_render_verified": false,
     "managed_preview_desktop_observed": true,
     "hosted_mobile_verified": false,
     "manifest_coverage": {
-      "declared_assets": 582,
-      "total_dist_files": 596,
+      "declared_assets": 587,
+      "total_dist_files": 601,
       "explicitly_excluded_preserved_archive_files": [
         "dashboard_n088/.nojekyll",
         "dashboard_n088/historical.json",
@@ -3584,24 +3613,24 @@
         "research/n222r7/__pycache__/build_public.cpython-312.pyc",
         "research/n222r7/__pycache__/render_phone_cards.cpython-312.pyc"
       ],
-      "coverage_statement": "582 of 596 deployed files declared. Eleven preserved legacy exclusions and three public-renderer bytecode caches remain explicitly outside the HTTP manifest."
+      "coverage_statement": "587 of601 deployed files declared. Eleven preserved legacy exclusions and three public-renderer bytecode caches remain explicitly outside the HTTP manifest."
     }
   },
   "native_bundle": {
-    "site_file_count": 596,
-    "archive_file_count": 597,
+    "site_file_count": 601,
+    "archive_file_count": 602,
     "additional_provider_metadata_files": 1,
-    "archive_bytes": 89374720,
-    "declared_current_assets": 582,
+    "archive_bytes": 89487360,
+    "declared_current_assets": 587,
     "preserved_archive_files_outside_http_manifest": 14
   },
   "archive_source_verification": {
     "status": "PASS",
     "scope": "Exact native pushed-source archive; distinct from pending complete HTTP hash audit",
-    "matched_files": 596
+    "matched_files": 601
   },
-  "entry_description": "R9 qualified and awaiting owner launch; recovered R8 research, fourteen dated Week 13 forecasts, seven phone sheets and all 272 scheduled games with 179 saved outcomes.",
-  "current_research_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r9/",
+  "entry_description": "Actual R9 exposed Kalshi spread107/175 and totals98/171; separate repaired179/179 source coverage; verified R10 readiness. Existing Week13 and full-season boards are frozen historical replays.",
+  "current_research_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r10/",
   "archived_week12_scope": {
     "release": "N220 result reporting",
     "registered_games": 272,
