@@ -13,3 +13,5 @@
 
 .bounds{font-size:12px!important;line-height:1.6;margin:12px 0 0!important;grid-column:1/-1}.weight-title{margin-top:28px!important}.validation .table-wrap{margin-top:14px}
 
+
+.current-market-box{background:#eaf3ee;border:1px solid #c4d8cc;border-radius:12px;margin:18px 0 8px}.current-market-box>summary{padding:14px 16px;font-size:15px;cursor:pointer}.current-reference{padding:12px 0!important;margin:0!important;border-top:1px solid #cfddd3}.current-reference h4{margin:0 0 5px!important}.current-reference p{margin:4px 0!important}.current-reference small{display:block;font-size:13px;line-height:1.6;color:#52696c}

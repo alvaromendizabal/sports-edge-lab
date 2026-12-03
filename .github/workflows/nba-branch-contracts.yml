@@ -43,6 +43,8 @@ jobs:
         run: python -m examples.nba_branch.contracts
       - name: Verify standalone NBA page agrees with sanitized evidence
         run: python -m examples.nba_branch.build_review --check
+      - name: Verify recovered R13 selected-role standalone publication
+        run: python -m examples.nba_branch.build_r13_current_board --check
       - name: Verify current Spread and Totals source, clocks and observation boundaries
         run: |
           python -m examples.nba_branch.build_spread_totals --check
@@ -52,6 +54,11 @@ jobs:
           python -m unittest examples.nba_branch.test_latest_calendar_overlay -v
           python -m examples.nba_branch.build_frozen_forecast_graphics --check
           python -m examples.nba_branch.package_frozen_phone_cards --check
+      - name: Verify R14 selected publication and context separation
+        run: |
+          python -m unittest discover -s examples/nba_branch/publication -p test_r14_publication.py -v
+          python examples/nba_branch/publication/verify_r14_export.py
+          node examples/nba_branch/publication/test_r14_dashboard.js docs/nba/frontier/r14/frontier.json
       - name: Test NBA evidence admission and partial-owner boundaries
         run: python -m unittest discover -s tracks/nba/public_monitor/tests -v
       - name: Execute the invented NBA monitor walkthrough
@@ -151,6 +158,16 @@ jobs:
         run: |
           python tracks/nba/current/restore_board_asset.py
           node examples/nba_branch/spread_totals.browser.cjs
+      - name: Render recovered R13 full census, unresolved fixtures and source clocks
+        env:
+          PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nba-current-browser/node_modules/playwright
+          NBA_MONITOR_SCREENSHOTS: ${{ runner.temp }}/nba-current-status-screenshots
+        run: node examples/nba_branch/r13_current_board.browser.cjs
+      - name: Render R14 recovered board and later market context
+        env:
+          PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nba-current-browser/node_modules/playwright
+          NBA_MONITOR_SCREENSHOTS: ${{ runner.temp }}/nba-current-status-screenshots
+        run: node examples/nba_branch/publication/r14_dashboard.browser.cjs
       - name: Preserve current NBA desktop and mobile evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

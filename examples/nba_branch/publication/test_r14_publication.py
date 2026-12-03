@@ -6,6 +6,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 import r14_publication as pub
+from r14_normalize import attach_injury_context, attach_market_context
 
 def fixture():
     f={
@@ -40,6 +41,48 @@ def fixture():
     }
 
 class PublicationInvariants(unittest.TestCase):
+    def test_named_polymarket_quotes_are_not_raw_outcome_probabilities(self):
+        d=fixture(); before=copy.deepcopy(d["games"][1]["forecasts"])
+        row={"game_id":"fixture-future","provider":"POLYMARKET_US","market_id":"invented-public-fixture",
+            "market_type":"basketball_team_full_game_winner","observed_at_utc":"2026-12-03T13:00:00Z",
+            "current_context_only":True,"incorporated_into_frozen_forecasts":False,
+            "primary_historical_grading_eligible":False,"model_probability_at_observed_line":None,
+            "raw_outcome_prices_are_not_assumed_to_be_complementary_outcome_probabilities":True,
+            "outcome_prices_raw":"[0.20,0.21]",
+            "side_quotes":[{"team_name":"Boston Celtics","team_ordering":"away","quote":{"currency":"USD","value":"0.21"}},
+                           {"team_name":"Atlanta Hawks","team_ordering":"home","quote":{"currency":"USD","value":"0.80"}}]}
+        context={"schema":"public.nba.r14.current_market_context.reconciled.v1","new_fits":0,"new_inference_calls":0,
+            "frozen_forecasts_changed":False,"historical_market_prices_changed":False,"observed_at_utc":"2026-12-03T12:00:00Z","rows":[row]}
+        attach_market_context(d,context,"b"*64)
+        selected=d["games"][1]["current_markets"][0]
+        self.assertEqual([s["quote"] for s in selected["side_quotes"]],[0.21,0.8])
+        self.assertEqual(selected["type"],"winner")
+        self.assertEqual(d["games"][1]["forecasts"],before)
+        self.assertNotIn("outcome_prices_raw",json.dumps(selected))
+        self.assertEqual(d["current_market_context"]["observed_at_utc"],row["observed_at_utc"])
+        for key,value in [("team_name","Chicago Bulls"),("team_ordering","other")]:
+            bad=copy.deepcopy(context);bad["rows"][0]["side_quotes"][0][key]=value
+            with self.assertRaises(ValueError):
+                attach_market_context(fixture(),bad,"b"*64)
+
+    def test_current_injury_is_separate_and_exact_game_bound(self):
+        d=fixture(); before=copy.deepcopy(d["games"][1]["forecasts"])
+        injury={"schema":"public.nba.current_injury_context.v2","frozen_board_fingerprint":pub.SOURCE_BOARD_SHA,
+            "current_context_only":True,"incorporated_into_frozen_forecasts":False,"forecast_values_changed":False,
+            "new_fits":0,"new_inference_calls":0,"game_count":1,"player_status_count":0,
+            "report_at_utc":"2026-12-03T12:00:00Z","observed_at_utc":"2026-12-03T13:00:00Z",
+            "games":[{"game_id":"fixture-future","away":"Boston Celtics","home":"Atlanta Hawks","pacific_date":"2026-12-03",
+                "current_context_only":True,"incorporated_into_frozen_forecasts":False,
+                "report_at_utc":"2026-12-03T12:00:00Z","observed_at_utc":"2026-12-03T13:00:00Z",
+                "source_url":"https://ak-static.cms.nba.com/referee/injury/fixture.pdf","team_report_status":{"BOS":"NOT_YET_SUBMITTED"},"players":[]}]}
+        attach_injury_context(d,injury,"a"*64)
+        self.assertEqual(d["games"][1]["forecasts"],before)
+        self.assertEqual(d["games"][1]["availability"]["team_report_status"]["BOS"],"NOT_YET_SUBMITTED")
+        for field,value in [("home","Brooklyn Nets"),("report_at_utc","2026-12-04T13:00:00Z"),("source_url","https://nba.com.evil.test/a")]:
+            bad=copy.deepcopy(injury);bad["games"][0][field]=value
+            with self.assertRaises(ValueError):
+                attach_injury_context(fixture(),bad,"a"*64)
+
     def test_exact_input_bytes_required(self):
         with tempfile.TemporaryDirectory() as td:
             p=Path(td)/"data.json";p.write_text("{}")

@@ -1,5 +1,13 @@
 # NBA Frontier — R14 ready; R13 partial return recovered
 
+## December 3 — recovered R13 current-season board
+
+[Recovered R13 game board](../../../docs/nba/current-r13/index.html) · [JMac phone cards](../../../docs/nba/current-r13/jmac/index.html)
+
+The separately published R13 frozen-model application now covers **all 321 completed games**, **18 resolved upcoming fixtures for December 3–9 Pacific**, and the full **1,226-game retained manifest**. Two additional known NBA Cup fixture identities await team resolution; future schedule completeness is not proved. Recovered final scores grade saved winner labels without model selection or refitting. Every forecast remains a **reconstruction with prior test exposure and a null original issue time**. Four nominal horizons are available, with authentic cached Kalshi contracts and explicit missing or unqualified price coverage. R14 remains qualified preparation, not an executed new research campaign.
+
+The earlier R11 board, predictions and original evidence clocks are preserved at their existing locations. New source clocks and derived reporting values live in the separate R13 projection.
+
 <!-- NBA DECEMBER 3 R14 STATUS BEGIN -->
 ## December 3: R14 verified for owner launch; R13 partial return recovered
 

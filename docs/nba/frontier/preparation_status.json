@@ -313,5 +313,22 @@
         "Canonical and exploratory champions and full-season authentic market coverage remain separate pending scientific deliverables."
       ]
     }
-  ]
+  ],
+  "latest_public_report": {
+    "release": "B120 R13",
+    "path": "../current-r13/index.html",
+    "source_as_of_at_utc": "2026-12-03T07:40:02.809797Z",
+    "application_finished_at_utc": "2026-12-03T08:07:51.548614Z",
+    "source_public_projection_sha256": "ca5b7788c7c97d62e68ae27df92a1e6eb20ad87bd314846194ef197e11785a83",
+    "completed_games": 321,
+    "resolved_upcoming_games": 18,
+    "known_unresolved_upcoming_fixtures": 2,
+    "retained_manifest_games": 1226,
+    "full_future_schedule_completeness_proved": false,
+    "as_issued_forecasts": false,
+    "prior_test_exposure": true,
+    "new_model_fits": 0,
+    "new_provider_requests": 0,
+    "prior_published_forecast_basis_remains_immutable": true
+  }
 }

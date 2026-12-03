@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Allowlisted display projection of pinned, already-qualified NBA evidence."""
 from __future__ import annotations
-import argparse, copy, hashlib, json
+import argparse, copy, hashlib, json, math
 from pathlib import Path
+from urllib.parse import urlparse
 from r14_publication import PT, PREPARATION, SCHEMA, SOURCE_BOARD_SHA, TEAMS, parse_clock, read_json, validate_data
 
 CORE_METRIC_FIELDS = ("accuracy","brier","correct","coverage","expected_completed_games","full_completed_census_qualified","half_credit_used","horizon_minutes","lane","log_loss","missing_completed_games","model_or_threshold_selection_performed","settled")
@@ -80,7 +81,138 @@ def validation_summary(row):
         "scope":row["family"]+" · retained validation role; no R14 promotion",
     }
 
-def normalize(source, source_sha256, settlement_overlay=None, research=None):
+def attach_injury_context(out, injury, fingerprint):
+    if (injury.get("schema") != "public.nba.current_injury_context.v2"
+            or injury.get("frozen_board_fingerprint") != SOURCE_BOARD_SHA
+            or injury.get("current_context_only") is not True
+            or injury.get("incorporated_into_frozen_forecasts") is not False
+            or injury.get("forecast_values_changed") is not False
+            or injury.get("new_fits") != 0 or injury.get("new_inference_calls") != 0):
+        raise ValueError("INJURY_CONTEXT_AUTHORITY_CHANGED")
+    rows = {g["id"]: g for g in out["games"]}
+    seen = set()
+    for entry in injury["games"]:
+        ident = entry["game_id"]
+        g = rows.get(ident)
+        if ident in seen or not g or g["completed"] or entry["away"] != g["away"] or entry["home"] != g["home"] or entry["pacific_date"] != g["date"]:
+            raise ValueError("INJURY_CONTEXT_GAME_IDENTITY_MISMATCH")
+        if entry.get("current_context_only") is not True or entry.get("incorporated_into_frozen_forecasts") is not False:
+            raise ValueError("INJURY_CONTEXT_NOT_SEPARATE")
+        for k in ("report_at_utc", "observed_at_utc"):
+            if parse_clock(entry.get(k)) is None or parse_clock(entry[k]).tzinfo is None:
+                raise ValueError("INJURY_CONTEXT_CLOCK_MISSING")
+        if parse_clock(entry["report_at_utc"]) > parse_clock(entry["observed_at_utc"]):
+            raise ValueError("INJURY_CONTEXT_CLOCK_ORDER")
+        url = urlparse(entry.get("source_url", ""))
+        if url.scheme != "https" or url.hostname != "ak-static.cms.nba.com" or url.username or url.password:
+            raise ValueError("INJURY_CONTEXT_SOURCE_NOT_OFFICIAL")
+        players = []
+        for p in entry.get("players", []):
+            if p.get("team") not in (g["a"], g["h"]) or not p.get("player") or not p.get("status"):
+                raise ValueError("INJURY_CONTEXT_PLAYER_AUTHORITY")
+            players.append(pick(p, ("team", "player", "status")))
+        g["availability"] = pick(entry, ("report_at_utc", "observed_at_utc", "scope", "source_url", "team_report_status", "current_context_only", "incorporated_into_frozen_forecasts"))
+        g["availability"]["players"] = players
+        seen.add(ident)
+    if len(seen) != injury.get("game_count") or sum(len(rows[k]["availability"]["players"]) for k in seen) != injury.get("player_status_count"):
+        raise ValueError("INJURY_CONTEXT_POPULATION_MISMATCH")
+    out["current_injury_context"] = {"sha256": fingerprint, "game_count": len(seen), "player_status_count": injury["player_status_count"], "report_at_utc": injury["report_at_utc"], "observed_at_utc": injury["observed_at_utc"], "incorporated_into_frozen_forecasts": False}
+    out["availability_gap"] = f"Current official injury context is attached to {len(seen)} games, with {injury['player_status_count']} named statuses. Unsubmitted reports and omitted players remain explicit; confirmed starters, complete rotations and venue details are not established. These later observations and calendar gaps were not incorporated into the saved forecasts."
+
+def attach_market_context(out, context, fingerprint):
+    if (context.get("schema") != "public.nba.r14.current_market_context.reconciled.v1"
+            or context.get("new_fits") != 0 or context.get("new_inference_calls") != 0
+            or context.get("frozen_forecasts_changed") is not False
+            or context.get("historical_market_prices_changed") is not False):
+        raise ValueError("CURRENT_MARKET_AUTHORITY_CHANGED")
+    games = {g["id"]: g for g in out["games"]}
+    groups = {}
+    providers = {"KALSHI":"Kalshi", "DRAFTKINGS":"DraftKings", "POLYMARKET_US":"Polymarket US", "POLYMARKET_INTERNATIONAL":"Polymarket international", "POLYMARKET":"Polymarket international"}
+    for row in context["rows"]:
+        g = games.get(row.get("game_id"))
+        if not g or g["completed"] or g.get("calendar_only") or not out["window"][0] <= g["date"] < out["window"][1]:
+            raise ValueError("CURRENT_MARKET_GAME_NOT_IN_VERIFIED_UPCOMING_POPULATION")
+        if (row.get("current_context_only") is not True or row.get("incorporated_into_frozen_forecasts") is not False
+                or row.get("primary_historical_grading_eligible") is not False or row.get("model_probability_at_observed_line") is not None):
+            raise ValueError("CURRENT_MARKET_CONTEXT_NOT_SEPARATE")
+        if row.get("provider") not in providers or not row.get("market_id"):
+            raise ValueError("CURRENT_MARKET_PROVIDER_OR_ID_UNSUPPORTED")
+        if parse_clock(row.get("observed_at_utc")) is None or parse_clock(row["observed_at_utc"]).tzinfo is None:
+            raise ValueError("CURRENT_MARKET_OBSERVATION_CLOCK_REQUIRED")
+        kind = {"h2h":"winner", "spreads":"spread", "totals":"total", "basketball_team_full_game_winner":"winner"}.get(row.get("market_type"))
+        if row["provider"] == "KALSHI":
+            kind = {"KXNBAGAME":"winner", "KXNBASPREAD":"spread", "KXNBATOTAL":"total"}.get(row["market_id"].split("-")[0])
+        if kind is None:
+            kind = "other observed contract"
+        groups.setdefault((g["id"], row["provider"], kind), []).append(row)
+    chosen_counts = {}
+    for (ident, provider, kind), candidates in sorted(groups.items()):
+        g = games[ident]
+        saved_key = {"winner":"winner_market", "spread":"spread", "total":"total_market"}.get(kind)
+        saved = g.get("forecasts", {}).get("60", {}).get(saved_key) if saved_key else None
+        def rank(row):
+            same = saved is not None and saved.get("contract") == row["market_id"]
+            bid, ask = row.get("yes_bid"), row.get("yes_ask")
+            midpoint_distance = abs((bid + ask) / 2 - 0.5) if isinstance(bid, (int,float)) and isinstance(ask, (int,float)) and 0 <= bid <= ask <= 1 else 2
+            return (not same, midpoint_distance, row["market_id"])
+        selected = min(candidates, key=rank)
+        same = saved is not None and saved.get("contract") == selected["market_id"]
+        entry = {"provider":providers[provider], "type":kind, "title":selected.get("title") or kind.title(),
+            "observed":selected["observed_at_utc"], "provider_updated":selected.get("provider_metadata_updated_at_utc"),
+            "line":finite_round(selected.get("line"), 2), "selection_reason":"Same contract as the saved nominal T60 role" if same else "Display reference: quoted midpoint nearest 50%, then stable source identity; no predictive selection",
+            "observed_alternatives":len(candidates), "current_context_only":True, "incorporated_into_frozen_forecasts":False,
+            "primary_historical_grading_eligible":False, "model_probability_at_observed_line":None,
+            "game_binding_status":selected.get("game_binding_status"),
+            "provider_tip_at_utc":selected.get("provider_tip_at_utc") or selected.get("provider_tip_utc"),
+            "official_tip_at_utc":selected.get("official_tip_at_utc") or selected.get("official_tip_utc"),
+            "tip_discrepancy_seconds":selected.get("provider_tip_difference_seconds", selected.get("tip_discrepancy_seconds")),
+        }
+        for key in ("yes_bid", "yes_ask", "no_bid", "no_ask"):
+            value = selected.get(key)
+            if value is not None and (not isinstance(value, (float,int)) or not math.isfinite(value) or not 0 <= value <= 1):
+                raise ValueError("CURRENT_BINARY_PRICE_INVALID")
+            entry[key] = finite_round(value, 4)
+        if provider == "DRAFTKINGS":
+            entry["outcomes"] = []
+            for outcome in selected.get("outcomes", []):
+                price, point = outcome.get("decimal_price"), outcome.get("point")
+                if price is not None and (not isinstance(price, (float,int)) or not math.isfinite(price) or price <= 1):
+                    raise ValueError("CURRENT_SPORTSBOOK_PRICE_INVALID")
+                if point is not None and (not isinstance(point, (float,int)) or not math.isfinite(point)):
+                    raise ValueError("CURRENT_SPORTSBOOK_THRESHOLD_INVALID")
+                entry["outcomes"].append({"name":outcome.get("name"), "decimal_price":finite_round(price, 3), "point":finite_round(point, 2)})
+            entry["selection_reason"] = "Captured bookmaker market; exact ordered teams and Pacific date, with any source tip discrepancy shown"
+        if provider == "POLYMARKET_US":
+            if selected.get("raw_outcome_prices_are_not_assumed_to_be_complementary_outcome_probabilities") is not True:
+                raise ValueError("POLYMARKET_SIDE_QUOTE_SEMANTICS_NOT_VERIFIED")
+            entry["side_quotes"] = []
+            for side in selected.get("side_quotes", []):
+                ordering = side.get("team_ordering")
+                quote = side.get("quote", {})
+                if ordering not in ("away", "home") or side.get("team_name") != g[ordering] or quote.get("currency") != "USD":
+                    raise ValueError("POLYMARKET_NAMED_SIDE_IDENTITY_OR_CURRENCY_MISMATCH")
+                value = float(quote["value"])
+                if not math.isfinite(value) or not 0 <= value <= 1:
+                    raise ValueError("POLYMARKET_NAMED_SIDE_QUOTE_INVALID")
+                entry["side_quotes"].append({"team":side["team_name"], "ordering":ordering, "quote":round(value, 4), "currency":"USD", "tradable":side.get("tradable") is True})
+            if len(entry["side_quotes"]) != 2 or {s["ordering"] for s in entry["side_quotes"]} != {"away", "home"}:
+                raise ValueError("POLYMARKET_BOTH_NAMED_SIDE_QUOTES_REQUIRED")
+            entry["selection_reason"] = "Captured named-team side quotes, not complementary probabilities, order-book depth or executable prices"
+        g.setdefault("current_markets", []).append(entry)
+        chosen_counts.setdefault(providers[provider], set()).add(ident)
+    latest_observation = max((r["observed_at_utc"] for r in context["rows"]), key=parse_clock)
+    out["current_market_context"] = {"sha256":fingerprint, "observed_at_utc":latest_observation, "source_document_observed_at_utc":context["observed_at_utc"],
+        "provider_game_counts":{k:len(v) for k,v in chosen_counts.items()}, "current_context_only":True,
+        "provider_market_game_counts":{provider:{kind:sum(any(r["provider"] == provider and r["type"] == kind for r in g.get("current_markets", [])) for g in out["games"]) for kind in ("winner", "spread", "total")} for provider in chosen_counts},
+        "provider_coverage_is_exhaustive":False, "new_inference_calls":0,
+        "scope":"Selected display references from bounded later captures; frozen model outputs, original quotes and historical grading remain unchanged. No final pregame or executable-price qualification.",
+        "source_limitations":"Polymarket international returned HTTP 406. The initial US inventory exceeded its size bound; a later bounded NBA page supplied the named-team quotes. Missing matches do not prove market nonexistence.",
+    }
+    for provider in ("DraftKings", "Polymarket"):
+        n = sum(len(v) for k,v in chosen_counts.items() if k.startswith(provider))
+        out["provider_gaps"][provider] = f"Later selected comparison context is shown where available ({n} provider-game matches); gaps do not prove market nonexistence."
+
+def normalize(source, source_sha256, settlement_overlay=None, research=None, injury=None, injury_sha256=None, markets=None, markets_sha256=None):
     if source.get("board_fingerprint")!=SOURCE_BOARD_SHA or source.get("completed_games")!=321:
         raise ValueError("WRONG_SOURCE_BOARD_OR_CENSUS")
     if source.get("forecast_reissuance_performed") is not False or source.get("test_selection_performed") is not False:
@@ -245,6 +377,10 @@ def normalize(source, source_sha256, settlement_overlay=None, research=None):
             "frozen_primary_role_count":research["frozen_primary_role_count"],
             "full_season_qualified_champions":0,"strict_historical_pit_qualified":False,
             "source_scope":research["source_scope"],"roles":comparisons}
+    if injury is not None:
+        attach_injury_context(out, injury, injury_sha256)
+    if markets is not None:
+        attach_market_context(out, markets, markets_sha256)
     validate_data(out,321)
     return out
 
@@ -255,10 +391,16 @@ def main():
     p.add_argument("--output",required=True)
     p.add_argument("--research")
     p.add_argument("--expected-research-sha256")
+    p.add_argument("--injury")
+    p.add_argument("--expected-injury-sha256")
+    p.add_argument("--markets")
+    p.add_argument("--expected-markets-sha256")
     a=p.parse_args()
     source=read_json(a.source,a.expected_source_sha256)
     research=read_json(a.research,a.expected_research_sha256) if a.research else None
-    result=normalize(source,a.expected_source_sha256,research=research)
+    injury=read_json(a.injury,a.expected_injury_sha256) if a.injury else None
+    markets=read_json(a.markets,a.expected_markets_sha256) if a.markets else None
+    result=normalize(source,a.expected_source_sha256,research=research,injury=injury,injury_sha256=a.expected_injury_sha256,markets=markets,markets_sha256=a.expected_markets_sha256)
     raw=(json.dumps(result,ensure_ascii=False,separators=(",",":"),allow_nan=False)+"\n").encode()
     target=Path(a.output);target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(raw)
     print(json.dumps({"status":"PASS_ALLOWLISTED_NORMALIZATION","bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest(),"rows":len(result["games"]),"completed":result["completed_count"]}))

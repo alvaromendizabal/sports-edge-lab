@@ -1,0 +1,139 @@
+{
+  "schema": "NBA_R13_JMAC_VISUAL_AND_DATA_REVIEW_V1",
+  "status": "PASS",
+  "source_sha256": "c6600893832b2cd47ec832855fb87ebe1758263c03b34453250ff31bb2eff7dc",
+  "checks": {
+    "input_hash_exact": true,
+    "game_count": 18,
+    "unique_games": 18,
+    "png_count": 10,
+    "max_games_per_card": 3,
+    "cached_contract_games": 4,
+    "cached_contracts": 8,
+    "image_decode_and_dimensions": "PASS",
+    "member_hashes": "PASS",
+    "gallery_local_asset_links": "PASS",
+    "individual_view_image_inspection": "PASS_ALL_TEN_FINAL_IMAGES",
+    "original_issue_clock_available": false,
+    "saved_application_clock_on_every_card": "December 3, 2026, 12:07 AM Pacific; explicitly not an issue clock",
+    "price_clock": "December 2, 2026, 11:20 AM Pacific; not current or executable",
+    "lead_label": "Team by points; no sportsbook handicap notation",
+    "winner_point_disagreement_preserved": [
+      "CLE at CHI",
+      "GSW at NOP"
+    ],
+    "unresolved_cup_teams": "Pending, not invented",
+    "full_precision_source_files_publicly_published": false,
+    "rounded_public_projection_link": "../projection.json"
+  },
+  "visual_review": {
+    "cards": [
+      "assets/jmac-nba-r13-01-2026-12-03.png",
+      "assets/jmac-nba-r13-02-2026-12-04.png",
+      "assets/jmac-nba-r13-03-2026-12-04.png",
+      "assets/jmac-nba-r13-04-2026-12-05.png",
+      "assets/jmac-nba-r13-05-2026-12-05.png",
+      "assets/jmac-nba-r13-06-2026-12-06.png",
+      "assets/jmac-nba-r13-07-2026-12-06.png",
+      "assets/jmac-nba-r13-08-2026-12-06.png",
+      "assets/jmac-nba-r13-09-2026-12-07.png",
+      "assets/jmac-nba-r13-10-2026-12-07.png"
+    ],
+    "findings": "Readable matchups, probabilities, model leads and totals; complete authentic propositions; no visible clipping or overlap after compacting market-card header. Footer and prior-test-exposure labels retained."
+  },
+  "environment": {
+    "python": "3.12.16",
+    "pillow": "13.0.0",
+    "fonts": [
+      {
+        "path": "/usr/share/fonts/truetype/open-sans/OpenSans-Regular.ttf",
+        "sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee"
+      },
+      {
+        "path": "/usr/share/fonts/truetype/open-sans/OpenSans-Semibold.ttf",
+        "sha256": "aa3b0ef53db12e3d45094030cac0e69d384e44cc5978643dd4390041cad546e2"
+      },
+      {
+        "path": "/usr/share/fonts/truetype/open-sans/OpenSans-Bold.ttf",
+        "sha256": "5894a3649b213cf5b2d673b6e7a871815fd1d120fa68a463592f27db14eae323"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "assets/jmac-nba-r13-01-2026-12-03.png",
+      "bytes": 230815,
+      "sha256": "ff04dc0c7f1fe5cf7701f7f4b1e03090cc483afc27d84c4d781417bba72dd1ea"
+    },
+    {
+      "path": "assets/jmac-nba-r13-02-2026-12-04.png",
+      "bytes": 258740,
+      "sha256": "10b09d34f15b4c15dbcabc952de24a3102bd6bd2bb333b58f4194fd01d416d94"
+    },
+    {
+      "path": "assets/jmac-nba-r13-03-2026-12-04.png",
+      "bytes": 263493,
+      "sha256": "4e9dd9dc7c6a1e75b4a31ba7bea184fe372f0970fbe0a6bf74a604432aa3871d"
+    },
+    {
+      "path": "assets/jmac-nba-r13-04-2026-12-05.png",
+      "bytes": 255560,
+      "sha256": "25dcaf084feccfdc8915450c8b502e384908803c631be271d9c386ce4d5e91cb"
+    },
+    {
+      "path": "assets/jmac-nba-r13-05-2026-12-05.png",
+      "bytes": 260399,
+      "sha256": "4543da9439432c975668e887e53e113108f9878a91bc4cd5a7ae01ef1351e308"
+    },
+    {
+      "path": "assets/jmac-nba-r13-06-2026-12-06.png",
+      "bytes": 228619,
+      "sha256": "6a2d96c847bd78ea7a7ddc5a0c7fa35dc12f9414a4d8808ab265bd825ff57378"
+    },
+    {
+      "path": "assets/jmac-nba-r13-07-2026-12-06.png",
+      "bytes": 193132,
+      "sha256": "375f732eb755718510b37237d7aa6d053d80c9710a4496e8ee08403ad1cf640e"
+    },
+    {
+      "path": "assets/jmac-nba-r13-08-2026-12-06.png",
+      "bytes": 188842,
+      "sha256": "a11b26630030321ea365d4cbe497c05b5d87f83064fd6f9740a72017d09d1d4f"
+    },
+    {
+      "path": "assets/jmac-nba-r13-09-2026-12-07.png",
+      "bytes": 176960,
+      "sha256": "95d8a06dbc4706cdbb2d08c445cfc18d08513a436a45e9452d671e369d0e08ac"
+    },
+    {
+      "path": "assets/jmac-nba-r13-10-2026-12-07.png",
+      "bytes": 184127,
+      "sha256": "b23653a15554ab894eff7ef2312df7342c55647d522b43110ae5426093e13d41"
+    },
+    {
+      "path": "index.html",
+      "bytes": 18872,
+      "sha256": "1c03c44d0000bf1aaa85de345d0a88bf06ea50c9f1c88bff9e32210a7ddf0da3"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 5873,
+      "sha256": "e67a5b393a13891d266a4378c5df60f37d43eae4cfa655699bc8409b9e932a39"
+    }
+  ],
+  "source_hash_scope": "Retained private rendering input. Full-precision source data and generator remain in the private reproducibility package.",
+  "private_reproducibility_sources": [
+    {
+      "name": "upcoming.json",
+      "bytes": 26818,
+      "sha256": "c6600893832b2cd47ec832855fb87ebe1758263c03b34453250ff31bb2eff7dc",
+      "scope": "Retained in the private JMac reproducibility package; not a public download."
+    },
+    {
+      "name": "generate_cards.py",
+      "bytes": 19373,
+      "sha256": "e0d3d305d7405781d5b127518d4becab44a8bb07f4729ba8403519874e742266",
+      "scope": "Retained in the private JMac reproducibility package; not a public download."
+    }
+  ]
+}
