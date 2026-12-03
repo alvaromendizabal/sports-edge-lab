@@ -1,0 +1,21 @@
+{
+  "status": "PASS_SELECTED_PUBLICATION_INVARIANTS",
+  "completed_games": 321,
+  "public_rows": 1228,
+  "immutable_manifest_count": 1226,
+  "calendar_only_rows": 2,
+  "selected_forecast_rows": 678,
+  "aggregate_metrics_copied_from_saved_full_precision": true,
+  "headline_metrics_recomputed_from_rounded_exports": false,
+  "new_model_fits": 0,
+  "new_inference_calls": 0,
+  "new_champion_selection": false,
+  "new_market_threshold_selection": false,
+  "source_digest": "77868c0cd2fc95120b95e6d57ef362097efba0de8a3411f1bfbae9252d97969d",
+  "graphics": {
+    "individual_game_count": 20,
+    "cards": 31,
+    "png_cards": 31,
+    "svg_cards": 31
+  }
+}

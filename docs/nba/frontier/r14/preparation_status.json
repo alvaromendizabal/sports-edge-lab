@@ -1,0 +1,32 @@
+{
+  "schema": "public.nba.preparation_and_projection_status.v2",
+  "observed_at_utc": "2026-12-03T21:10:38.080052+00:00",
+  "prepared_release": {
+    "release": "R14",
+    "verified_at_utc": "2026-12-03T20:07:24.393167Z",
+    "native_tests_passed": 2022,
+    "registered_configurations": 284,
+    "preserved_configurations": 228,
+    "additive_configurations": 56,
+    "prepare_only_seconds": 103.99,
+    "bounded_estimators": 47,
+    "bounded_calibrators": 3,
+    "bounded_residual_fits": 3,
+    "warm_new_fits": 0,
+    "owner_main_launched_by_assistant": false,
+    "outcome_qualification_scope": "B138/B139 Ridge margin T60 with player helpers",
+    "full_campaign_performance_established": false,
+    "occupancy_acceptance_established": false
+  },
+  "published_forecast_basis": {
+    "release": "R13",
+    "source_asof": "2026-12-03T07:40:02.809797+00:00",
+    "forecast_completed": "2026-12-03T08:07:51.548614+00:00",
+    "completed_games": 321,
+    "all_completed_rows_are_replay": true,
+    "source_digest": "77868c0cd2fc95120b95e6d57ef362097efba0de8a3411f1bfbae9252d97969d",
+    "new_forecast_reissuance": false,
+    "new_inference_calls": 0
+  },
+  "prior_status_snapshot": null
+}
