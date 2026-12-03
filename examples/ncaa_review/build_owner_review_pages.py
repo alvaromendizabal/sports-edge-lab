@@ -5,42 +5,162 @@ provider data, modifies the saved game payload, fits, publishes, or trades.
 """
 from __future__ import annotations
 import argparse
+from datetime import datetime
 from html import escape
 import json
 import math
 from pathlib import Path
 import re
 import subprocess
+from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[2]
 DOCS=ROOT/'docs/ncaa'
 LABELS={'ncaam':('NCAA men',"NCAA men's basketball",'men'),
         'ncaaw':('NCAA women',"NCAA women's basketball",'women')}
 
-def validate_status(status):
-    if status.get('schema')!='sel.ncaa.separate_owner.execution_status.v1':
+def digest(value):
+    return isinstance(value,str) and re.fullmatch('[0-9a-f]{64}',value) is not None
+
+def clock(value):
+    try:return isinstance(value,str) and datetime.fromisoformat(value.replace('Z','+00:00')).tzinfo is not None
+    except (TypeError,ValueError):return False
+
+def pacific(value):
+    if not clock(value):return 'Clock unavailable'
+    return datetime.fromisoformat(value.replace('Z','+00:00')).astimezone(ZoneInfo('America/Los_Angeles')).strftime('%b %d, %Y · %I:%M %p Pacific')
+
+def release_label(status):return status['release'].rsplit('_',1)[-1]
+
+def display_board(status):return status.get('observed_board') or status['saved_board']
+
+def attempt_label(attempt):
+    return {'RUNNING':'Running at last observation','FAILED_RESUMABLE':'Stopped · resumable','PARTIAL_RESUMABLE':'Partial · resumable',
+            'COMPLETED_VERIFIED':'Verified return available','INTERRUPTED_RESUMABLE':'Interrupted · resumable',
+            'STATUS_NOT_VERIFIED':'Completion unverified'}[attempt['status']]
+
+def attempt_fits(attempt):
+    count=attempt['new_scientific_fits']
+    return 'Fit count unavailable' if count is None else f'{count:,} observed scientific fits'
+
+def campaign_label(status,owner):
+    if status['owners'][owner]['latest_owner_attempt']['release']==status['release']:return attempt_label(status['owners'][owner]['latest_owner_attempt'])
+    if status['readiness']=='WITHDRAWN_PENDING_CORRECTION':return 'Corrected release pending'
+    return 'Owner launch prepared' if status['owners'][owner]['owner_command_delivered'] else 'Qualification and command pending'
+
+def validate_campaign(status,row):
+    campaign=row.get('campaign',{});attempt=row['latest_owner_attempt']
+    if campaign.get('release')!=status['release'] or row['forecasts']['new_forecasts']!=0:raise ValueError('A newer campaign needs its own publication evidence')
+    if attempt['release']==status['release']:
+        if (attempt['source_sha256']!=status['canonical_source_sha256'] or type(campaign.get('main_runs')) is not int or campaign['main_runs']<1 or campaign.get('status')!=attempt['status'] or
+            campaign.get('run_id')!=attempt['run_id'] or campaign.get('evidence_sha256')!=(attempt.get('evidence_sha256') or attempt.get('recovery_evidence_sha256')) or
+            campaign.get('asof_utc')!=(attempt.get('status_observed_at_utc') or attempt.get('completed_at_utc')) or
+            campaign.get('owner_scientific_fit_credit') is not None and (type(campaign['owner_scientific_fit_credit']) is not int or campaign['owner_scientific_fit_credit']<0)):
+            raise ValueError('Current owner campaign needs the exact observed run and evidence')
+    elif campaign.get('status')!='AWAITING_OWNER_LAUNCH' or campaign.get('main_runs')!=0 or campaign.get('owner_scientific_fit_credit')!=0:
+        raise ValueError('A newer campaign needs its own publication evidence')
+
+def validate_attempt(attempt,owner):
+    if (attempt.get('owner')!=owner or not re.fullmatch(r'NCAA_V13_FRONTIER_R[0-9]{2}',str(attempt.get('release',''))) or
+        attempt.get('status') not in ('RUNNING','FAILED_RESUMABLE','PARTIAL_RESUMABLE','COMPLETED_VERIFIED','INTERRUPTED_RESUMABLE','STATUS_NOT_VERIFIED') or
+        attempt.get('owner_main_launched') is not True or not (digest(attempt.get('source_sha256')) or attempt.get('status')=='STATUS_NOT_VERIFIED' and attempt.get('source_sha256') is None) or
+        not digest(attempt.get('evidence_sha256') or attempt.get('recovery_evidence_sha256')) or not attempt.get('run_id') or
+        not (clock(attempt.get('started_at_utc')) or attempt.get('status')=='STATUS_NOT_VERIFIED' and attempt.get('started_at_utc') is None) or not clock(attempt.get('status_observed_at_utc') or attempt.get('completed_at_utc')) or
+        (attempt.get('new_scientific_fits') is not None and (type(attempt['new_scientific_fits']) is not int or attempt['new_scientific_fits']<0)) or not attempt.get('fit_count_basis')):
+        raise ValueError('Owner attempt needs its exact observed-run evidence')
+    if attempt['status'] not in ('RUNNING','STATUS_NOT_VERIFIED') and (not clock(attempt.get('completed_at_utc')) or datetime.fromisoformat(attempt['completed_at_utc'].replace('Z','+00:00'))<datetime.fromisoformat(attempt['started_at_utc'].replace('Z','+00:00'))):
+        raise ValueError('Completed owner attempt needs its recorded stop clock')
+    returns=attempt.get('verified_returns')
+    if not isinstance(returns,list) or len(returns)>2 or attempt.get('both_track_returns_verified') is True and len(returns)!=2:
+        raise ValueError('Track return evidence is inconsistent')
+    tracks=set()
+    for item in returns:
+        if (item.get('track') not in ('canonical','exploratory') or item['track'] in tracks or item.get('owner')!=owner or
+            item.get('run_id')!=attempt['run_id'] or item.get('source_sha256')!=attempt['source_sha256'] or not digest(item.get('sha256')) or
+            type(item.get('bytes')) is not int or item['bytes']<=0 or type(item.get('parts')) is not int or item['parts']<1 or not clock(item.get('verified_at_utc')) or
+            item.get('local_integrity')!='VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION' or item.get('durable_integrity')!='ALL_PARTS_READBACK_VERIFIED'):
+            raise ValueError('Prior return evidence is inconsistent')
+        tracks.add(item['track'])
+
+def validate_status(status,require_qualified=False):
+    if status.get('schema')!='sel.ncaa.separate_owner.execution_status.v2' or not re.fullmatch(r'NCAA_V13_FRONTIER_R[0-9]{2}',str(status.get('release',''))) or status.get('product')!='Spread & Totals':
         raise ValueError('Explicit sanitized owner execution status required')
-    if not re.fullmatch('[0-9a-f]{64}',status.get('canonical_source_sha256','')):
+    if status.get('readiness') not in ('PENDING_FINAL_QUALIFICATION','QUALIFIED_AWAITING_OWNER_LAUNCH','QUALIFIED_OWNER_EXECUTION_AVAILABLE','WITHDRAWN_PENDING_CORRECTION'):
+        raise ValueError('Unsupported successor readiness')
+    pending_source=status.get('canonical_source_sha256') is None and status.get('canonical_source_bytes') is None
+    if not pending_source and (not digest(status.get('canonical_source_sha256')) or type(status.get('canonical_source_bytes')) is not int or status['canonical_source_bytes']<=0):
         raise ValueError('Canonical source SHA-256 required')
+    scope=status.get('prepared_research_scope')
+    if scope and (scope.get('status')!='SEALED_SOURCE_DEFAULTS_NOT_COMPLETED_RESEARCH' or scope.get('source_sha256')!=status['canonical_source_sha256'] or not digest(scope.get('receipt_sha256')) or
+        any(type(scope.get(k)) is not int or scope[k]<0 for k in ('maximum_new_fit_contexts_per_owner','canonical_fit_context_budget','exploratory_fit_context_budget','maximum_calibration_contexts_per_track','maximum_feature_candidates')) or
+        scope['canonical_fit_context_budget']+scope['exploratory_fit_context_budget']!=scope['maximum_new_fit_contexts_per_owner'] or scope.get('scientific_fit_credit')!=0 or scope.get('all_features_or_models_exhausted') is not False or
+        any(not isinstance(scope.get(k),list) for k in ('registered_estimator_families','training_windows','source_dependent_branches','deferred_branches'))):
+        raise ValueError('Prepared research scope must retain source-bound limits and zero completion credit')
+    if set(status.get('owners',{}))!=set(LABELS):raise ValueError('Both independent NCAA owners are required')
+    if re.search(r's3://|/home/|/workspace/|AKIA[A-Z0-9]{16}',json.dumps(status),re.I):raise ValueError('Private paths or credentials are prohibited in public status')
+    observed=status.get('observed_board')
+    if observed and (not re.fullmatch(r'[a-z0-9_]+\.json',str(observed.get('path',''))) or not digest(observed.get('sha256')) or
+        type(observed.get('bytes')) is not int or observed['bytes']<=0 or not clock(observed.get('capture_completed_at')) or not clock(observed.get('review_cutoff')) or
+        observed.get('full_official_census_verified') is not False or observed.get('qualification_predictions_published') is not False):
+        raise ValueError('Observed inventory needs its exact source-only descriptor')
     for owner in LABELS:
         row=status['owners'][owner];q=row['qualification']
-        if row['owner']!=owner or q['source_sha256']!=status['canonical_source_sha256']:
-            raise ValueError('Owner or source mismatch')
-        if q['status'] not in ('PENDING_FINAL_RECEIPT','PASS'):
-            raise ValueError('Unsupported qualification state')
-        if q['status']=='PASS' and (not re.fullmatch('[0-9a-f]{64}',q['receipt_sha256'] or '') or not q['qualified_at_utc'] or q['interruption_recovery_verified'] is not True or
+        if row['owner']!=owner or q['source_sha256']!=status['canonical_source_sha256']:raise ValueError('Owner or source mismatch')
+        if q['status'] not in ('PENDING_FINAL_RECEIPT','PASS'):raise ValueError('Unsupported qualification state')
+        if type(row.get('owner_command_delivered')) is not bool or row['owner_command_delivered'] and q['status']!='PASS':
+            raise ValueError('Owner command delivery requires that owner qualification receipt')
+        if q['status']=='PASS' and (pending_source or not digest(q.get('receipt_sha256')) or not clock(q.get('qualified_at_utc')) or q.get('interruption_recovery_verified') is not True or q.get('publication_recovery_verified') is not True or
             any(type(q[k]) is not int or q[k]<0 for k in ('real_data_diagnostic_fits','calibrations','exact_reuses')) or
-            type(q['worker_cpu_seconds']) not in (int,float) or not math.isfinite(q['worker_cpu_seconds']) or q['worker_cpu_seconds']<0):
+            type(q['worker_cpu_seconds']) not in (int,float) or not math.isfinite(q['worker_cpu_seconds']) or q['worker_cpu_seconds']<0 or
+            type(q.get('peak_scientific_workers')) is not int or not 1<=q['peak_scientific_workers']<=42 or q.get('three_minute_occupancy_gate') not in ('NOT_PROVEN','PASS')):
             raise ValueError('PASS requires the completed source-bound qualification receipt')
-        if row['campaign']['main_runs']!=0 or row['campaign']['owner_scientific_fit_credit']!=0 or row['forecasts']['new_forecasts']!=0:
-            raise ValueError('A newer campaign needs its own publication evidence')
+        if q.get('three_minute_occupancy_gate')=='PASS':
+            o=q.get('occupancy_evidence',{})
+            if (type(o.get('eligible_seconds')) not in (int,float) or not math.isfinite(o['eligible_seconds']) or o['eligible_seconds']<180 or
+                type(o.get('useful_fit_fraction')) not in (int,float) or not math.isfinite(o['useful_fit_fraction']) or not .75<=o['useful_fit_fraction']<=1 or not digest(o.get('receipt_sha256'))):
+                raise ValueError('Occupancy PASS requires measured real-work evidence')
+        preparation=q.get('full_main_preparation')
+        if preparation and (any(type(preparation.get(k)) is not int or preparation[k]<0 for k in ('full_preparation_rows','historical_rows','current_rows','features')) or preparation['features']<1 or
+            preparation['full_preparation_rows']!=preparation['historical_rows']+preparation['current_rows'] or preparation.get('status')!='PASS' or preparation.get('full_main_code_path') is not True or
+            preparation.get('source_qualification')!='unqualified_reconstruction' or preparation.get('source_population_is_official_complete') is not False or preparation.get('owner_scientific_fit_credit')!=0):
+            raise ValueError('Full preparation counts and source limitations must match their receipt')
+        recovery=row.get('predecessor_recovery')
+        if recovery and (recovery.get('status')!='PASS' or recovery.get('owner')!=owner or recovery.get('source_sha256')!=status['canonical_source_sha256'] or not digest(recovery.get('receipt_sha256')) or
+            any(type(recovery.get(k)) is not int or recovery[k]<0 for k in ('base_model_components','calibrator_components','completed_worker_envelopes_without_parent_commit')) or
+            recovery.get('original_indexes_unchanged') is not True or recovery.get('actual_new_fit_credit')!=0 or recovery.get('actual_calibration_credit')!=0 or recovery.get('staging_is_not_actual_reuse') is not True or
+            recovery.get('scope')!='PREDECESSOR_COMPONENT_INTEGRITY_AND_STAGING_NOT_NEWEST_ATTEMPT_FIT_COUNT'):
+            raise ValueError('Predecessor recovery cannot become new owner fit or reuse credit')
+        registration=row.get('registered_campaign')
+        if registration and (registration.get('status')!='REGISTERED_NOT_EXECUTED' or registration.get('owner')!=owner or registration.get('source_sha256')!=status['canonical_source_sha256'] or
+            not digest(registration.get('receipt_sha256')) or registration.get('qualification_receipt_sha256')!=q['receipt_sha256'] or not clock(registration.get('asof_utc')) or
+            any(type(registration.get(k)) is not int or registration[k]<0 for k in ('registered_contexts','canonical_contexts','exploratory_contexts','recipe_descriptors','recipes_with_contexts','feature_candidates','cataloged_feature_views','distinct_training_contexts','direct_market_contexts','calibrator_task_ids_materialized')) or
+            registration['canonical_contexts']+registration['exploratory_contexts']!=registration['registered_contexts'] or registration['recipes_with_contexts']>registration['recipe_descriptors'] or
+            registration.get('new_fit_credit')!=0 or registration.get('new_calibration_credit')!=0 or registration.get('main_launch_must_refresh_and_reregister') is not True or registration.get('all_catalog_views_claimed_in_each_track') is not False or not isinstance(registration.get('source_family_gaps'),list)):
+            raise ValueError('Registration counts cannot become completed research or cross-owner evidence')
+        validate_attempt(row.get('latest_owner_attempt',{}),owner)
+        for attempt in row.get('historical_owner_attempts',[]):validate_attempt(attempt,owner)
+        validate_campaign(status,row)
+    ready=status['readiness'] in ('QUALIFIED_AWAITING_OWNER_LAUNCH','QUALIFIED_OWNER_EXECUTION_AVAILABLE')
+    if ready and (pending_source or any(row['qualification']['status']!='PASS' for row in status['owners'].values())):raise ValueError('Ready successor requires both owner qualification receipts')
+    if status['readiness']=='QUALIFIED_AWAITING_OWNER_LAUNCH' and any(row['latest_owner_attempt']['release']==status['release'] for row in status['owners'].values()):
+        raise ValueError('Observed current owner execution cannot remain awaiting launch')
+    if status.get('owner_commands_delivered') is True and (not ready or any(row['owner_command_delivered'] is not True for row in status['owners'].values())):
+        raise ValueError('Command delivery requires both qualified owner commands')
+    if require_qualified and (not ready or status.get('owner_commands_delivered') is not True):
+        raise ValueError('Final source, both owner receipts and delivered commands are required before publication output')
 
 def navigation(active=''):
     links=''.join(f'<a href="{slug}.html"'+(' aria-current="page"' if active==slug else '')+f'>{label}</a>' for label,_,slug in LABELS.values())
-    return '<div class="topbar"><a class="brand" href="owners.html">SPORTS EDGE LAB · Spread &amp; Totals</a><nav aria-label="Basketball owner">'+links+'<a href="jmac.html">Saved combined board</a></nav></div>'
+    return '<div class="topbar"><a class="brand" href="owners.html">SPORTS EDGE LAB · Spread &amp; Totals</a><nav aria-label="Basketball owner">'+('<a href="#games-title">Game board</a>' if active else '')+links+'<a href="jmac.html">Saved combined board</a></nav></div>'
 
 def page(owner,status):
     label,title,slug=LABELS[owner]
+    row=status['owners'][owner];q=row['qualification'];attempt=row['latest_owner_attempt'];release=release_label(status)
+    board=display_board(status);observed=bool(status.get('observed_board'));withdrawn=status['readiness']=='WITHDRAWN_PENDING_CORRECTION'
+    qualified=release+(' withdrawn; correction pending' if withdrawn else ' runtime qualified' if q['status']=='PASS' else ' qualification pending')
+    source_note=('The schedule and results were refreshed from verified source observations. No qualification forecasts, injury assumptions or market picks were added. The original dated board remains available.' if observed else 'Qualification does not refresh games, injuries, prices or model forecasts. Upcoming and completed labels retain their saved review clock.')
+    window_label='Next seven days at source review' if observed else 'Captured week'
+    source_option='<option value="source_inventory">Unresolved NCAA observations</option>' if observed else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'">
@@ -49,53 +169,77 @@ def page(owner,status):
 <body data-ncaa-owner="{owner}"><main class="shell">{navigation(slug)}
 <header class="hero"><p class="eyebrow">Spread &amp; Totals · Separate {label.lower()} evaluation</p><h1>{escape(title)}</h1>
 <p class="lead">Every observed game stays visible, including unavailable forecasts. Winner, spread and total views use the saved inputs for this owner. Runtime qualification and a new research campaign have separate receipts.</p></header>
-<section aria-label="Execution and publication"><div class="execution" id="execution"><div><span class="label">Runtime qualification</span><strong>Runtime qualified</strong></div><div><span class="label">Owner research campaign</span><strong>Owner-run result pending</strong></div><div><span class="label">Fresh forecasts</span><strong>Pending the owner run</strong></div><div><span class="label">Publication</span><strong>Source prepared</strong></div></div></section>
-<div class="source-notice"><p><strong>Saved source cutoff: <span id="source-cutoff">December 1, 2026 · 11:15 a.m. Pacific</span>.</strong> Qualification does not refresh games, injuries, prices or model forecasts. Upcoming and completed labels retain their saved review clock.</p><p id="data-state" role="status">Loading the existing saved game file. No substitute rows or predictions will be generated.</p></div>
-<section class="rank-panel" id="current-source-diagnostic" aria-label="Bounded current-source diagnostic"><h2>Current-source diagnostic sample</h2><p>Loading the separate owner-specific receipt. These source samples do not replace the saved all-game board.</p></section>
+<section aria-label="Execution and publication"><div class="execution" id="execution"><div><span class="label">Replacement runtime</span><strong>{escape(qualified)}</strong></div><div><span class="label">Latest observed owner run · {escape(attempt['release'].rsplit('_',1)[-1])}</span><strong>{escape(attempt_label(attempt))}</strong><span class="fine">{escape(attempt_fits(attempt))}</span></div><div><span class="label">Replacement campaign · {release}</span><strong>{escape(campaign_label(status,owner))}</strong><span class="fine">Qualification is separate from actual owner execution</span></div><div><span class="label">Publication</span><strong>Source prepared</strong></div></div></section>
+<section class="rank-panel" id="recovery-evidence" aria-label="Owner execution and recovery"><h2>Owner execution and recovery</h2><p>{escape(attempt.get('failure_summary') or attempt.get('status_summary') or 'Recorded owner execution status.')}</p><p class="fine">Status observed {escape(pacific(attempt.get('status_observed_at_utc') or attempt.get('completed_at_utc')))}. Replacement qualification is a separate engineering record.</p></section>
+<div class="source-notice"><p><strong>Source capture completed: <span id="source-cutoff">{escape(pacific(board['capture_completed_at']))}</span>.</strong> {escape(source_note)}</p><p id="data-state" role="status">Loading the verified owner game inventory. No substitute rows or predictions will be generated.</p></div>
+<section class="rank-panel" id="observed-source-evidence" hidden aria-label="Current source inventory"></section>
+<section class="rank-panel" id="current-source-diagnostic" aria-label="Preserved source diagnostic"><h2>Preserved R01 source sample</h2><p>Loading the historical owner-specific receipt. This sample retains its original identity and does not replace the current game inventory.</p></section>
 <div class="links"><a class="button" href="jmac.html">Original saved game board</a><a class="button" href="{owner}_execution_phone.png" download>Download {label.lower()} status PNG</a><a class="button" href="{owner}_execution_phone.svg" download>SVG</a><a class="button" href="owner_execution_status.json">Execution evidence</a></div>
-<section class="stats" aria-label="Saved owner coverage"><div><strong id="observed-count">—</strong><span class="label">Observed owner games</span></div><div><strong id="completed-count">—</strong><span class="label">Completed in saved source</span></div><div><strong id="week-count">—</strong><span class="label">Captured week games</span></div><div><strong id="forecast-count">—</strong><span class="label">Saved winner forecasts</span></div></section>
+<section class="stats" aria-label="Observed owner coverage"><div><strong id="observed-count">—</strong><span class="label">Observed owner games</span></div><div><strong id="completed-count">—</strong><span class="label">Completed in source</span></div><div><strong id="week-count">—</strong><span class="label">{escape(window_label)}</span></div><div><strong id="forecast-count">—</strong><span class="label">Saved winner forecasts</span></div></section>
 <section aria-labelledby="rank-title"><div class="ranking-head"><div><h2 id="rank-title">Spread and total boards</h2><p class="fine">Retained primary-strike ranks for this owner. Missing price or fee evidence remains unavailable. Rankings and all-game performance are separate.</p></div><div class="segmented" aria-label="Ranking basis"><button data-rank-mode="probability" aria-pressed="true">Most probable side</button><button data-rank-mode="net" aria-pressed="false">Best quoted net return</button></div></div><div class="ranks"><section class="rank-panel"><h3>Spreads</h3><div id="spread-ranks"><p class="empty">Waiting for the saved source.</p></div></section><section class="rank-panel"><h3>Totals</h3><div id="total-ranks"><p class="empty">Waiting for the saved source.</p></div></section></div></section>
-<section aria-labelledby="games-title"><h2 id="games-title">All saved {label.lower()} games</h2><div class="tools"><label>View<select id="view"><option value="week">Captured week</option><option value="all">All saved games</option><option value="completed">Completed in source</option></select></label><label class="search">Team or event<input id="search" type="search" placeholder="Search saved games" autocomplete="off"></label><label>Display order<select id="sort"><option value="time">Game time</option><option value="winner">Winner probability</option><option value="spread">Spread probability</option><option value="total">Total probability</option></select></label></div>
-<p id="count" class="fine" aria-live="polite">The complete owner denominator is read from the unchanged saved game file.</p><div id="cards" class="cards"></div><div class="pager"><button id="previous" disabled>Previous</button><span id="page">—</span><button id="next" disabled>Next</button></div><p id="download-status" class="missing" role="status"></p></section>
+<section aria-labelledby="games-title"><h2 id="games-title">All observed {label.lower()} games</h2><div class="tools"><label>View<select id="view"><option value="week">{escape(window_label)}</option><option value="all">All observed games</option><option value="completed">Completed in source</option>{source_option}</select></label><label class="search">Team or event<input id="search" type="search" placeholder="Search source games" autocomplete="off"></label><label>Display order<select id="sort"><option value="time">Game time</option><option value="winner">Winner probability</option><option value="spread">Spread probability</option><option value="total">Total probability</option></select></label></div>
+<p id="count" class="fine" aria-live="polite">Every source-bound game identity is retained. Unresolved cross-source observations stay separate from the distinct-game count.</p><div id="cards" class="cards"></div><div class="pager"><button id="previous" disabled>Previous</button><span id="page">—</span><button id="next" disabled>Next</button></div><p id="download-status" class="missing" role="status"></p></section>
 <details><summary>Saved all-game accuracy and full-manifest gaps</summary><p class="fine">Annual metrics stay with their saved season and owner. This view does not choose champions, regrade contracts, or combine ranked subsets with all-game results.</p><div id="coverage"></div></details>
 <details><summary>Observed contract status ledger</summary><p class="fine">All saved strikes are retained as contract records. Pending, canceled, void and unavailable cases stay separate from normal resolved YES/NO grades. This display does not recalculate settlement.</p><div id="settlement-ledger"></div></details>
-<details><summary>Execution identity, source cutoff and publication</summary><dl><dt>Prepared execution source</dt><dd id="canonical-source">{escape(status['canonical_source_sha256'])}</dd><dt>Owner qualification receipt</dt><dd id="qualification-evidence">{escape(status['owners'][owner]['qualification']['receipt_sha256'] or 'Final receipt pending')}</dd><dt>Saved game file SHA-256</dt><dd id="source-hash">{escape(status['saved_board']['sha256'])}</dd><dt>Historical prior attempt</dt><dd><a href="owner_status_latest.json">Retained failed R58 owner-run record</a></dd><dt>Hosted publication</dt><dd>Source preparation and deployment have separate receipts. At preparation, the last verified hosted release was version 63.</dd></dl></details>
+<details><summary>Execution identity, source cutoff and publication</summary><dl><dt>Prepared {release} source</dt><dd id="canonical-source">{escape(status['canonical_source_sha256'] or 'Final source identity pending')}</dd><dt>Owner qualification receipt</dt><dd id="qualification-evidence">{escape(status['owners'][owner]['qualification']['receipt_sha256'] or 'Final receipt pending')}</dd><dt>Displayed game file SHA-256</dt><dd id="source-hash">{escape(board['sha256'])}</dd><dt>Historical prior attempt</dt><dd><a href="owner_status_latest.json">Retained failed R58 owner-run record</a></dd><dt>Hosted publication</dt><dd>Source preparation and deployment have separate receipts. The previous verified hosted release was version {status['publication']['last_verified_hosted_version']}.</dd></dl></details>
 <footer class="footer"><p>Offered Kalshi choices are YES or NO. Exact strict/inclusive thresholds, overtime, postponement and void terms control normal settlement; equality is not a push selection. Probability and quoted return are different decisions.</p><p>Official complete NCAA and postseason coverage remains unverified. All observed alternatives and missing inputs remain in the saved game records. No trading credentials or private model payloads are included.</p></footer></main></body></html>'''
 
 def phone(owner,status):
-    label,_,_=LABELS[owner];row=status['owners'][owner];q=row['qualification'];c=row['current_sources'];saved=status['saved_board']['per_owner'][owner];passed=q['status']=='PASS'
-    lines=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc"><title id="title">'+escape(label)+' · Spread and Totals execution status</title><desc id="desc">Native diagnostic qualification passed. Main research results are pending. The saved game board is unchanged.</desc><rect width="1080" height="1920" fill="#091326"/><rect x="36" y="36" width="1008" height="1848" rx="32" fill="#111f37" stroke="#294261"/><g font-family="Arial,Helvetica,sans-serif">']
+    label,_,_=LABELS[owner];row=status['owners'][owner];q=row['qualification'];attempt=row['latest_owner_attempt']
+    board=display_board(status);saved=board['per_owner'][owner];release=release_label(status);observed=bool(status.get('observed_board'))
+    passed=q['status']=='PASS';withdrawn=status['readiness']=='WITHDRAWN_PENDING_CORRECTION'
+    lines=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc"><title id="title">'+escape(label)+' · Spread and Totals execution status</title><desc id="desc">Actual owner execution and replacement qualification have separate records. Source observations do not create model forecasts.</desc><rect width="1080" height="1920" fill="#091326"/><rect x="36" y="36" width="1008" height="1848" rx="32" fill="#111f37" stroke="#294261"/><g font-family="Arial,Helvetica,sans-serif">']
     def text(y,value,size=30,color='#e4eaf8',weight=400,x=80):lines.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}">{escape(str(value))}</text>')
     def box(y,h):lines.append(f'<rect x="76" y="{y}" width="928" height="{h}" rx="18" fill="#0c192c" stroke="#294261"/>')
     text(112,'SPORTS EDGE LAB',27,'#5be4c3',700);text(205,'Spread & Totals',64,'#ffffff',700);text(270,label+' · JMac',42,'#aebfdc')
-    box(322,144);text(377,'Runtime qualification passed' if passed else 'Final receipt pending',40,'#ffffff',700,x=104);text(425,'Verified Dec 2, 2026 · 4:10 p.m. Pacific',27,'#aebfdc',x=104)
-    text(531,'Owner-run results are pending',42,'#ffffff',700);text(580,'0 owner research fits at qualification',28,'#aebfdc')
-    box(620,213);text(670,f'{q["real_data_diagnostic_fits"]} diagnostic fits · {q["calibrations"]} calibrations · {q["exact_reuses"]} reuses',31,'#5be4c3',700,x=104)
-    text(718,f'{q["worker_cpu_seconds"]:.2f} CPU seconds · peak {q["peak_scientific_workers"]} workers',28,x=104)
-    text(762,'Interruption and exact-checkpoint recovery verified',26,'#aebfdc',x=104);text(804,'Short queue · no three-minute occupancy proof',25,'#efbd77',x=104)
-    box(870,236);text(920,'BOUNDED CURRENT-SOURCE SAMPLE',25,'#5be4c3',700,x=104)
-    text(974,f'{c["sampled_games"]} sampled games · {c["feature_rows"]} feature rows',33,'#ffffff',700,x=104)
-    text(1018,f'{c["missing_feature_placeholders"]} missing placeholders retained',28,'#aebfdc',x=104)
-    text(1059,'Reviewed Kalshi contracts + availability missing',25,'#efbd77',x=104);text(1090,'0 parser / integrity errors · source coverage is partial',23,'#aebfdc',x=104)
-    box(1144,278);text(1196,'SAVED GAME BOARD · UNCHANGED',26,'#5be4c3',700,x=104)
-    text(1250,f'{saved["games"]:,} games · {saved["completed"]:,} completed',35,'#ffffff',700,x=104)
-    text(1300,f'{saved["captured_week"]} captured week · 0 winner forecasts',29,'#aebfdc',x=104)
-    text(1352,'Dec 1, 2026 · 11:15 a.m. Pacific',31,'#ffffff',700,x=104);text(1394,'Fresh game forecasts await the owner campaign.',26,'#efbd77',x=104)
-    box(1470,176);text(1524,'SOURCE PREPARED',26,'#5be4c3',700,x=104);text(1575,'Deployment receipt recorded separately',30,'#ffffff',x=104);text(1618,'Men and women keep independent owner evidence.',25,'#aebfdc',x=104)
-    text(1735,'Exact YES / NO terms · all missing inputs visible',27,'#aebfdc');text(1790,'Diagnostic fits do not establish new champions.',27,'#aebfdc');text(1842,'Saved predictions retain their original source clocks.',26,'#aebfdc')
-    lines.append('</g><metadata>'+escape(json.dumps({'owner':owner,'canonical_source_sha256':status['canonical_source_sha256'],'qualification':q,'current_source_diagnostic':c,'owner_main_runs_at_qualification':0,'new_forecasts':0,'saved_source_cutoff':status['saved_board']['capture_completed_at'],'saved_owner_counts':saved,'publication_receipt_scope':'EXTERNAL_TO_PREPARED_ARTIFACT'},sort_keys=True))+'</metadata></svg>')
+    box(320,238);text(369,'LATEST OBSERVED OWNER RUN · '+attempt['release'].rsplit('_',1)[-1],25,'#efbd77',700,x=104)
+    text(422,attempt_label(attempt),39,'#ffffff',700,x=104)
+    text(468,attempt_fits(attempt),30,'#aebfdc',x=104)
+    text(510,'Owner execution is separate from runtime qualification.',25,'#aebfdc',x=104)
+    text(543,pacific(attempt.get('status_observed_at_utc') or attempt.get('completed_at_utc')),23,'#aebfdc',x=104)
+    box(592,302);text(642,'REPLACEMENT EXECUTION · '+release,25,'#5be4c3',700,x=104)
+    text(696,'Execution withdrawn' if withdrawn else 'Runtime qualified' if passed else 'Final qualification pending',42,'#ffffff',700,x=104)
+    if passed:
+        text(741,f'{q["real_data_diagnostic_fits"]} diagnostic fits · {q["calibrations"]} calibrations · {q["exact_reuses"]} reuses',28,'#5be4c3',700,x=104)
+        text(785,f'{q["worker_cpu_seconds"]:.2f} worker CPU seconds · peak {q["peak_scientific_workers"]} workers',26,'#aebfdc',x=104)
+        text(827,'Checkpoint recovery + durable returns verified',26,'#aebfdc',x=104)
+        text(865,pacific(q['qualified_at_utc']),23,'#aebfdc',x=104)
+    else:
+        text(751,'Exact-source qualification receipt is still pending.',28,'#aebfdc',x=104)
+        text(798,'No ready-to-launch or new research result is claimed.',26,'#efbd77',x=104)
+        text(850,'Earlier owner runs retain their observed status.',24,'#aebfdc',x=104)
+    box(930,150);text(979,release+' OWNER CAMPAIGN',25,'#5be4c3',700,x=104)
+    text(1029,campaign_label(status,owner),36,'#ffffff',700,x=104)
+    text(1064,'0 newly published forecasts · no qualifier model promotion',23,'#aebfdc',x=104)
+    box(1116,238);text(1166,'OBSERVED SCHEDULE + RESULTS' if observed else 'SAVED GAME BOARD · ORIGINAL CLOCK',25,'#5be4c3',700,x=104)
+    text(1221,f'{saved["games"]:,} games · {saved["completed"]:,} completed',37,'#ffffff',700,x=104)
+    text(1267,f'{saved["captured_week"]} '+('next-seven-day' if observed else 'captured-week')+' games · 0 winner forecasts',27,'#aebfdc',x=104)
+    text(1317,pacific(board['capture_completed_at']),27,'#ffffff',700,x=104)
+    box(1390,224);text(1440,'EVIDENCE LIMITS',25,'#5be4c3',700,x=104)
+    occupancy='Three-minute useful-fit occupancy gate passed.' if q.get('three_minute_occupancy_gate')=='PASS' else 'Three-minute useful-fit occupancy remains unproven.'
+    text(1486,occupancy,27,'#efbd77',x=104)
+    recovery=row.get('predecessor_recovery')
+    text(1528,f'{recovery["base_model_components"]} prior model + {recovery["calibrator_components"]} calibrator components retained.' if recovery else f'{saved["unresolved_source_records"]:,} unresolved source records counted separately.' if observed else 'Historical source sample retains its R01 identity.',27,'#aebfdc',x=104)
+    text(1571,'Full coverage and fresh market picks remain unverified.',25,'#aebfdc',x=104)
+    text(1685,'Men and women keep independent research records.',27,'#aebfdc')
+    text(1741,'Exact YES / NO terms · missing inputs remain visible',27,'#aebfdc')
+    text(1797,'Qualification does not establish new champions.',27,'#aebfdc')
+    text(1850,'Publication and execution have separate receipts.',25,'#aebfdc')
+    metadata={'owner':owner,'release':status['release'],'canonical_source_sha256':status['canonical_source_sha256'],'qualification':q,'latest_owner_attempt':attempt,'new_forecasts':0,'displayed_source_cutoff':board['capture_completed_at'],'displayed_owner_counts':saved,'original_board_sha256':status['saved_board']['sha256'],'observed_source_only':observed,'publication_receipt_scope':'EXTERNAL_TO_PREPARED_ARTIFACT'}
+    lines.append('</g><metadata>'+escape(json.dumps(metadata,sort_keys=True))+'</metadata></svg>')
     return ''.join(lines)
 
 def landing(status):
-    cards=''.join(f'<section class="owner-panel"><p class="eyebrow">Independent owner</p><h2>{label}</h2><p>Separate game inventory, validation results, selected models, spread and total ranks, and JMac exports.</p><p class="status">Runtime qualification: '+('qualified' if status['owners'][owner]['qualification']['status']=='PASS' else 'final receipt pending')+f'</p><p class="fine">Owner-run results and fresh forecasts are pending. Diagnostic qualification is complete.</p><a class="button" href="{slug}.html">Open {label.lower()} board</a><br><img class="phone-preview" src="{owner}_execution_phone.svg" width="1080" height="1920" alt="{label} execution status"></section>' for owner,(label,_,slug) in LABELS.items())
+    release=release_label(status)
+    cards=''.join(f'<section class="owner-panel"><p class="eyebrow">Independent owner</p><h2>{label}</h2><p>Separate game inventory, validation results, selected models, spread and total ranks, and JMac exports.</p><p class="status">Runtime qualification: '+(release+' withdrawn' if status['readiness']=='WITHDRAWN_PENDING_CORRECTION' else release+' qualified' if status['owners'][owner]['qualification']['status']=='PASS' else release+' final receipt pending')+f'</p><p class="fine">Latest observed owner run: {escape(attempt_label(status['owners'][owner]['latest_owner_attempt']))}. Replacement qualification and game forecasts have separate evidence.</p><a class="button" href="{slug}.html">Open {label.lower()} board</a><br><img class="phone-preview" src="{owner}_execution_phone.svg" width="1080" height="1920" alt="{label} execution status"></section>' for owner,(label,_,slug) in LABELS.items())
     return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NCAA Spread &amp; Totals · Separate owners</title><link rel="stylesheet" href="owner_boards.css"></head><body><main class="shell">'+navigation()+'<header class="hero"><p class="eyebrow">Sports Edge Lab</p><h1>NCAA Spread &amp; Totals</h1><p class="lead">Men and women keep independent evaluations and champion registries. Choose the owner board; all saved source clocks and unavailable inputs remain visible.</p></header><div class="owner-grid">'+cards+'</div><section id="v12-current-evidence"><h2>Retained source and research</h2><p><a href="jmac.html">Saved all-game board</a> · <a href="spread_totals.html">Earlier Spread &amp; Totals evidence</a> · <a href="owner_status_latest.json">Prior owner-run record</a></p><p class="fine">The linked dated historical research below these current views remains available. Preparing or qualifying an executable does not refresh those saved forecasts.</p></section></main></body></html>'
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--render-png',action='store_true');a=p.parse_args()
-    status=json.loads((DOCS/'owner_execution_status.json').read_text());validate_status(status)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--render-png',action='store_true');p.add_argument('--allow-pending',action='store_true',help='Internal preview only; never qualifies delivery');a=p.parse_args()
+    status=json.loads((DOCS/'owner_execution_status.json').read_text());validate_status(status,require_qualified=not a.allow_pending)
     for owner,(_,_,slug)in LABELS.items():
         (DOCS/(slug+'.html')).write_text(page(owner,status));(DOCS/(owner+'_execution_phone.svg')).write_text(phone(owner,status))
         if a.render_png:subprocess.run(['inkscape',str(DOCS/(owner+'_execution_phone.svg')),'--export-type=png','--export-filename='+str(DOCS/(owner+'_execution_phone.png'))],check=True,capture_output=True)
-    (DOCS/'owners.html').write_text(landing(status));print(json.dumps({'status':'LOCAL_ONLY','owners':list(LABELS),'game_payload_changed':False,'source_calls':0,'owner_fits':0,'new_forecasts':0,'published':False}))
+    (DOCS/'owners.html').write_text(landing(status));(DOCS/'index.html').write_text(landing(status));print(json.dumps({'status':'LOCAL_ONLY','owners':list(LABELS),'game_payload_changed':False,'source_calls':0,'owner_fits':0,'new_forecasts':0,'published':False}))
 
 if __name__=='__main__':main()
