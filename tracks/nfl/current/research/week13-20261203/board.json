@@ -1,0 +1,2204 @@
+{
+  "games": 14,
+  "issued_utc": "2026-12-04T03:59:30.098761+00:00",
+  "new_R14_results": false,
+  "prices_live": false,
+  "rows": [
+    {
+      "away": "KC",
+      "expected_away_minus_home_margin": null,
+      "expected_combined_total": null,
+      "game_id": "2026_13_KC_LA",
+      "home": "LA",
+      "internal_tie_mass": null,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "CLOSED_NO_NEW_PREGAME_FORECAST",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "total": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "CLOSED_NO_NEW_PREGAME_FORECAST",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "winner": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "CLOSED_NO_NEW_PREGAME_FORECAST",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        }
+      },
+      "kickoff_utc": "2026-12-04T01:15:00+00:00",
+      "margin_feature_cutoff_utc": null,
+      "margin_issued_utc": null,
+      "margin_model_role": null,
+      "p_away_win": null,
+      "p_home_win": null,
+      "predicted_away_score": null,
+      "predicted_home_score": null,
+      "predicted_winner": null,
+      "predicted_winner_probability": null,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "CLOSED_NO_PREGAME_RECAPTURE"
+        }
+      },
+      "status": "CLOSED_GAME_PRESERVED_NO_NEW_PREGAME_FORECAST",
+      "team_score_basis": null,
+      "total_feature_cutoff_utc": null,
+      "total_issued_utc": null,
+      "total_model_role": null,
+      "winner_probability_basis": null
+    },
+    {
+      "away": "CIN",
+      "expected_away_minus_home_margin": 5.1,
+      "expected_combined_total": 43.8,
+      "game_id": "2026_13_CIN_CLE",
+      "home": "CLE",
+      "internal_tie_mass": 0.0293,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": 0.5777,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.52,
+          "no_bid_usd": 0.51,
+          "p_no": 0.5777,
+          "p_yes": 0.4223,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.706184+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "7.5",
+          "threshold": 7.5,
+          "ticker": "KXNFLSPREAD-26DEC06CINCLE-CIN8",
+          "tie_exception": false,
+          "yes_ask_usd": 0.49,
+          "yes_bid_usd": 0.48,
+          "yes_terms": "Cincinnati wins by over 7.5 points?"
+        },
+        "total": {
+          "chosen_probability": 0.5132,
+          "chosen_side": "YES",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.5,
+          "no_bid_usd": 0.49,
+          "p_no": 0.4868,
+          "p_yes": 0.5132,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.659968+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "42.5",
+          "threshold": 42.5,
+          "ticker": "KXNFLTOTAL-26DEC06CINCLE-43",
+          "tie_exception": false,
+          "yes_ask_usd": 0.51,
+          "yes_bid_usd": 0.5,
+          "yes_terms": "Full Game: over 42.5 points scored?"
+        },
+        "winner": {
+          "chosen_probability": 0.6657,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0293,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.76,
+          "no_bid_usd": 0.75,
+          "p_no": 0.6657,
+          "p_yes": 0.3343,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.690048+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "0",
+          "threshold": 0.0,
+          "ticker": "KXNFLGAME-26DEC06CINCLE-CLE",
+          "tie_exception": true,
+          "yes_ask_usd": 0.25,
+          "yes_bid_usd": 0.24,
+          "yes_terms": "Cleveland wins"
+        }
+      },
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.6462,
+      "p_home_win": 0.3245,
+      "predicted_away_score": 24.4,
+      "predicted_home_score": 19.3,
+      "predicted_winner": "CIN",
+      "predicted_winner_probability": 0.6462,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "OUTDOORS",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_open",
+          "venue_name": "Huntington Bank Field"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:05.957734+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-03T19:46:21Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "DET",
+      "expected_away_minus_home_margin": 8.5,
+      "expected_combined_total": 47.8,
+      "game_id": "2026_13_DET_ATL",
+      "home": "ATL",
+      "internal_tie_mass": 0.0244,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": 0.5966,
+          "chosen_side": "YES",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.51,
+          "no_bid_usd": 0.5,
+          "p_no": 0.4034,
+          "p_yes": 0.5966,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.966712+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "5.5",
+          "threshold": 5.5,
+          "ticker": "KXNFLSPREAD-26DEC06DETATL-DET6",
+          "tie_exception": false,
+          "yes_ask_usd": 0.5,
+          "yes_bid_usd": 0.49,
+          "yes_terms": "Detroit wins by over 5.5 points?"
+        },
+        "total": {
+          "chosen_probability": 0.7164,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.46,
+          "no_bid_usd": 0.45,
+          "p_no": 0.7164,
+          "p_yes": 0.2836,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:29.044080+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "53.5",
+          "threshold": 53.5,
+          "ticker": "KXNFLTOTAL-26DEC06DETATL-54",
+          "tie_exception": false,
+          "yes_ask_usd": 0.55,
+          "yes_bid_usd": 0.54,
+          "yes_terms": "Full Game: over 53.5 points scored?"
+        },
+        "winner": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        }
+      },
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.7399,
+      "p_home_win": 0.2358,
+      "predicted_away_score": 28.1,
+      "predicted_home_score": 19.6,
+      "predicted_winner": "DET",
+      "predicted_winner_probability": 0.7399,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "UNKNOWN",
+          "status": "QUALIFIED_VENUE_WITH_GAPS",
+          "structural_roof": "retractable",
+          "venue_name": "Mercedes-Benz Stadium"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:06.404776+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-03T22:51:36Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "GB",
+      "expected_away_minus_home_margin": 0.1,
+      "expected_combined_total": 43.4,
+      "game_id": "2026_13_GB_NO",
+      "home": "NO",
+      "internal_tie_mass": 0.0327,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "total": {
+          "chosen_probability": 0.5411,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.5,
+          "no_bid_usd": 0.49,
+          "p_no": 0.5411,
+          "p_yes": 0.4589,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:29.183367+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "43.5",
+          "threshold": 43.5,
+          "ticker": "KXNFLTOTAL-26DEC06GBNO-44",
+          "tie_exception": false,
+          "yes_ask_usd": 0.51,
+          "yes_bid_usd": 0.5,
+          "yes_terms": "Full Game: over 43.5 points scored?"
+        },
+        "winner": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        }
+      },
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.4868,
+      "p_home_win": 0.4805,
+      "predicted_away_score": 21.7,
+      "predicted_home_score": 21.6,
+      "predicted_winner": "GB",
+      "predicted_winner_probability": 0.4868,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "ENCLOSED",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_closed",
+          "venue_name": "Caesars Superdome"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:06.828577+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-04T03:11:05Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "JAX",
+      "expected_away_minus_home_margin": -1.8,
+      "expected_combined_total": 50.6,
+      "game_id": "2026_13_JAX_CHI",
+      "home": "CHI",
+      "internal_tie_mass": 0.0323,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "total": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "winner": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        }
+      },
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.4267,
+      "p_home_win": 0.541,
+      "predicted_away_score": 24.4,
+      "predicted_home_score": 26.2,
+      "predicted_winner": "CHI",
+      "predicted_winner_probability": 0.541,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "OUTDOORS",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_open",
+          "venue_name": "Soldier Field"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:07.685252+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-04T01:56:11Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "LAC",
+      "expected_away_minus_home_margin": -6.0,
+      "expected_combined_total": 41.3,
+      "game_id": "2026_13_LAC_TB",
+      "home": "TB",
+      "internal_tie_mass": 0.0281,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": 0.5164,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.51,
+          "no_bid_usd": 0.5,
+          "p_no": 0.5164,
+          "p_yes": 0.4836,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:29.548783+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "6.5",
+          "threshold": 6.5,
+          "ticker": "KXNFLSPREAD-26DEC06LACTB-TB7",
+          "tie_exception": false,
+          "yes_ask_usd": 0.5,
+          "yes_bid_usd": 0.49,
+          "yes_terms": "Tampa Bay wins by over 6.5 points?"
+        },
+        "total": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "winner": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        }
+      },
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.2994,
+      "p_home_win": 0.6725,
+      "predicted_away_score": 17.6,
+      "predicted_home_score": 23.6,
+      "predicted_winner": "TB",
+      "predicted_winner_probability": 0.6725,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "OUTDOORS",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_open",
+          "venue_name": "Raymond James Stadium"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:08.114082+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-04T03:36:44Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "SF",
+      "expected_away_minus_home_margin": 7.9,
+      "expected_combined_total": 48.5,
+      "game_id": "2026_13_SF_NYG",
+      "home": "NYG",
+      "internal_tie_mass": 0.0253,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "total": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "winner": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        }
+      },
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.7242,
+      "p_home_win": 0.2504,
+      "predicted_away_score": 28.2,
+      "predicted_home_score": 20.3,
+      "predicted_winner": "SF",
+      "predicted_winner_probability": 0.7242,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "OUTDOORS",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_open",
+          "venue_name": "MetLife Stadium"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:09.139414+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-03T22:06:42Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "WAS",
+      "expected_away_minus_home_margin": 1.2,
+      "expected_combined_total": 51.5,
+      "game_id": "2026_13_WAS_TEN",
+      "home": "TEN",
+      "internal_tie_mass": 0.0325,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": 0.574,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.51,
+          "no_bid_usd": 0.5,
+          "p_no": 0.574,
+          "p_yes": 0.426,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:30.025841+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "3.5",
+          "threshold": 3.5,
+          "ticker": "KXNFLSPREAD-26DEC06WASTEN-WAS4",
+          "tie_exception": false,
+          "yes_ask_usd": 0.5,
+          "yes_bid_usd": 0.49,
+          "yes_terms": "Washington wins by over 3.5 points?"
+        },
+        "total": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "winner": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        }
+      },
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.5236,
+      "p_home_win": 0.4439,
+      "predicted_away_score": 26.3,
+      "predicted_home_score": 25.1,
+      "predicted_winner": "WAS",
+      "predicted_winner_probability": 0.5236,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 2,
+          "registered_teams": 2,
+          "status": "FRESH_CAPTURE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "OUTDOORS",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_open",
+          "venue_name": "Nissan Stadium"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:09.298999+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-04T01:21:32Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "MIA",
+      "expected_away_minus_home_margin": -11.5,
+      "expected_combined_total": 44.2,
+      "game_id": "2026_13_MIA_DEN",
+      "home": "DEN",
+      "internal_tie_mass": 0.0194,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "total": {
+          "chosen_probability": 0.753,
+          "chosen_side": "YES",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.52,
+          "no_bid_usd": 0.5,
+          "p_no": 0.247,
+          "p_yes": 0.753,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:29.673317+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "36.5",
+          "threshold": 36.5,
+          "ticker": "KXNFLTOTAL-26DEC06MIADEN-37",
+          "tie_exception": false,
+          "yes_ask_usd": 0.5,
+          "yes_bid_usd": 0.48,
+          "yes_terms": "Full Game: over 36.5 points scored?"
+        },
+        "winner": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        }
+      },
+      "kickoff_utc": "2026-12-06T21:05:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.172,
+      "p_home_win": 0.8085,
+      "predicted_away_score": 16.4,
+      "predicted_home_score": 27.9,
+      "predicted_winner": "DEN",
+      "predicted_winner_probability": 0.8085,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "OUTDOORS",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_open",
+          "venue_name": "Empower Field at Mile High"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:08.377923+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-03T18:55:49Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "PHI",
+      "expected_away_minus_home_margin": 2.1,
+      "expected_combined_total": 40.3,
+      "game_id": "2026_13_PHI_ARI",
+      "home": "ARI",
+      "internal_tie_mass": 0.0321,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "total": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "winner": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        }
+      },
+      "kickoff_utc": "2026-12-06T21:05:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.5506,
+      "p_home_win": 0.4173,
+      "predicted_away_score": 21.2,
+      "predicted_home_score": 19.1,
+      "predicted_winner": "PHI",
+      "predicted_winner_probability": 0.5506,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "UNKNOWN",
+          "status": "QUALIFIED_VENUE_WITH_GAPS",
+          "structural_roof": "retractable",
+          "venue_name": "State Farm Stadium"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:08.838485+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-03T22:56:52Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "BUF",
+      "expected_away_minus_home_margin": 6.5,
+      "expected_combined_total": 49.7,
+      "game_id": "2026_13_BUF_NE",
+      "home": "NE",
+      "internal_tie_mass": 0.0275,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": 0.5983,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.52,
+          "no_bid_usd": 0.51,
+          "p_no": 0.5983,
+          "p_yes": 0.4017,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.433429+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "9.5",
+          "threshold": 9.5,
+          "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+          "tie_exception": false,
+          "yes_ask_usd": 0.49,
+          "yes_bid_usd": 0.48,
+          "yes_terms": "Buffalo wins by over 9.5 points?"
+        },
+        "total": {
+          "chosen_probability": 0.7085,
+          "chosen_side": "YES",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.49,
+          "no_bid_usd": 0.47,
+          "p_no": 0.2915,
+          "p_yes": 0.7085,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.363307+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "43.5",
+          "threshold": 43.5,
+          "ticker": "KXNFLTOTAL-26DEC06BUFNE-44",
+          "tie_exception": false,
+          "yes_ask_usd": 0.53,
+          "yes_bid_usd": 0.51,
+          "yes_terms": "Full Game: over 43.5 points scored?"
+        },
+        "winner": {
+          "chosen_probability": 0.7048,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0275,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.81,
+          "no_bid_usd": 0.8,
+          "p_no": 0.7048,
+          "p_yes": 0.2952,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.316893+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "0",
+          "threshold": 0.0,
+          "ticker": "KXNFLGAME-26DEC06BUFNE-NE",
+          "tie_exception": true,
+          "yes_ask_usd": 0.2,
+          "yes_bid_usd": 0.19,
+          "yes_terms": "New England wins"
+        }
+      },
+      "kickoff_utc": "2026-12-06T21:25:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.6854,
+      "p_home_win": 0.2871,
+      "predicted_away_score": 28.1,
+      "predicted_home_score": 21.6,
+      "predicted_winner": "BUF",
+      "predicted_winner_probability": 0.6854,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "OUTDOORS",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_open",
+          "venue_name": "Gillette Stadium"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:05.103329+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-04T03:11:06Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "CAR",
+      "expected_away_minus_home_margin": -4.5,
+      "expected_combined_total": 43.0,
+      "game_id": "2026_13_CAR_MIN",
+      "home": "MIN",
+      "internal_tie_mass": 0.03,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": 0.5646,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.48,
+          "no_bid_usd": 0.47,
+          "p_no": 0.5646,
+          "p_yes": 0.4354,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.430897+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "6.5",
+          "threshold": 6.5,
+          "ticker": "KXNFLSPREAD-26DEC06CARMIN-MIN7",
+          "tie_exception": false,
+          "yes_ask_usd": 0.53,
+          "yes_bid_usd": 0.52,
+          "yes_terms": "Minnesota wins by over 6.5 points?"
+        },
+        "total": {
+          "chosen_probability": 0.639,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.52,
+          "no_bid_usd": 0.5,
+          "p_no": 0.639,
+          "p_yes": 0.361,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.523050+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "44.5",
+          "threshold": 44.5,
+          "ticker": "KXNFLTOTAL-26DEC06CARMIN-45",
+          "tie_exception": false,
+          "yes_ask_usd": 0.5,
+          "yes_bid_usd": 0.48,
+          "yes_terms": "Full Game: over 44.5 points scored?"
+        },
+        "winner": {
+          "chosen_probability": 0.6477,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.03,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.74,
+          "no_bid_usd": 0.73,
+          "p_no": 0.6477,
+          "p_yes": 0.3523,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.528556+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "0",
+          "threshold": 0.0,
+          "ticker": "KXNFLGAME-26DEC06CARMIN-CAR",
+          "tie_exception": true,
+          "yes_ask_usd": 0.27,
+          "yes_bid_usd": 0.26,
+          "yes_terms": "Carolina wins"
+        }
+      },
+      "kickoff_utc": "2026-12-06T21:25:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.3417,
+      "p_home_win": 0.6283,
+      "predicted_away_score": 19.3,
+      "predicted_home_score": 23.8,
+      "predicted_winner": "MIN",
+      "predicted_winner_probability": 0.6283,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 2,
+          "registered_teams": 2,
+          "status": "FRESH_CAPTURE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "ENCLOSED",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_closed",
+          "venue_name": "U.S. Bank Stadium"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:05.649825+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-04T01:16:06Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "HOU",
+      "expected_away_minus_home_margin": 2.2,
+      "expected_combined_total": 43.5,
+      "game_id": "2026_13_HOU_PIT",
+      "home": "PIT",
+      "internal_tie_mass": 0.032,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "total": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        },
+        "winner": {
+          "chosen_probability": null,
+          "chosen_side": null,
+          "exceptional_score_mass": null,
+          "model_issue_utc": null,
+          "net_return_status": null,
+          "no_ask_usd": null,
+          "no_bid_usd": null,
+          "p_no": null,
+          "p_yes": null,
+          "price_status": null,
+          "probability_basis": null,
+          "quote_seen_utc": null,
+          "status": "MISSING_CURRENT_AUTHENTIC_PRIMARY_CONTRACT",
+          "strike_decimal": null,
+          "threshold": null,
+          "ticker": null,
+          "tie_exception": null,
+          "yes_ask_usd": null,
+          "yes_bid_usd": null,
+          "yes_terms": null
+        }
+      },
+      "kickoff_utc": "2026-12-07T01:20:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.5555,
+      "p_home_win": 0.4125,
+      "predicted_away_score": 22.8,
+      "predicted_home_score": 20.6,
+      "predicted_winner": "HOU",
+      "predicted_winner_probability": 0.5555,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "OUTDOORS",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_open",
+          "venue_name": "Acrisure Stadium"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:07.173432+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-03T18:21:02Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    },
+    {
+      "away": "DAL",
+      "expected_away_minus_home_margin": -6.7,
+      "expected_combined_total": 45.0,
+      "game_id": "2026_13_DAL_SEA",
+      "home": "SEA",
+      "internal_tie_mass": 0.0271,
+      "kalshi": {
+        "margin": {
+          "chosen_probability": 0.5067,
+          "chosen_side": "YES",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.5,
+          "no_bid_usd": 0.49,
+          "p_no": 0.4933,
+          "p_yes": 0.5067,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.827043+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "6.5",
+          "threshold": 6.5,
+          "ticker": "KXNFLSPREAD-26DEC07DALSEA-SEA7",
+          "tie_exception": false,
+          "yes_ask_usd": 0.51,
+          "yes_bid_usd": 0.5,
+          "yes_terms": "Seattle wins by over 6.5 points?"
+        },
+        "total": {
+          "chosen_probability": 0.73,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.5,
+          "no_bid_usd": 0.49,
+          "p_no": 0.73,
+          "p_yes": 0.27,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.874016+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "51.5",
+          "threshold": 51.5,
+          "ticker": "KXNFLTOTAL-26DEC07DALSEA-52",
+          "tie_exception": false,
+          "yes_ask_usd": 0.51,
+          "yes_bid_usd": 0.5,
+          "yes_terms": "Full Game: over 51.5 points scored?"
+        },
+        "winner": {
+          "chosen_probability": 0.7118,
+          "chosen_side": "NO",
+          "exceptional_score_mass": 0.0271,
+          "model_issue_utc": "2026-12-04T03:59:11.590102+00:00",
+          "net_return_status": "UNAVAILABLE_UNQUALIFIED_FEES",
+          "no_ask_usd": 0.73,
+          "no_bid_usd": 0.72,
+          "p_no": 0.7118,
+          "p_yes": 0.2882,
+          "price_status": "OBSERVED_API_TOP_OF_BOOK_FILL_NOT_GUARANTEED",
+          "probability_basis": "CONDITIONAL_ON_NORMAL_BINARY_SETTLEMENT",
+          "quote_seen_utc": "2026-12-04T03:59:28.847912+00:00",
+          "status": "FROZEN_MODEL_PRICED",
+          "strike_decimal": "0",
+          "threshold": 0.0,
+          "ticker": "KXNFLGAME-26DEC07DALSEA-DAL",
+          "tie_exception": true,
+          "yes_ask_usd": 0.28,
+          "yes_bid_usd": 0.27,
+          "yes_terms": "Dallas wins"
+        }
+      },
+      "kickoff_utc": "2026-12-08T01:15:00+00:00",
+      "margin_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "margin_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "margin_model_role": "RETAINED_N231_SCOPED_MARGIN_LAW",
+      "p_away_win": 0.2804,
+      "p_home_win": 0.6925,
+      "predicted_away_score": 19.1,
+      "predicted_home_score": 25.8,
+      "predicted_winner": "SEA",
+      "predicted_winner_probability": 0.6925,
+      "selection_role": "2024_2025_EQUAL_WEIGHT_RAW_CRPS_SCOPED_RESEARCH_NOT_GLOBAL_CHAMPION",
+      "source_coverage": {
+        "availability_final": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_practice": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "availability_qb": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "fresh_teams": 0,
+          "registered_teams": 2,
+          "status": "MISSING_OR_STALE"
+        },
+        "football": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_spread": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_total": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "market_winner": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-04T03:48:06.677853+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "opponent": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "status": "RETAINED_FROZEN_CONTEXT"
+        },
+        "scheme": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "observed_utc": "2026-12-03T21:14:31.261465+00:00",
+          "status": "FRESH_CAPTURE"
+        },
+        "venue": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "field_weather_exposure": "OUTDOORS",
+          "status": "QUALIFIED_VENUE",
+          "structural_roof": "fixed_open",
+          "venue_name": "Lumen Field"
+        },
+        "weather": {
+          "applied_to_selected_model": "NOT_ESTABLISHED_BY_CAPTURE_AUDIT",
+          "game_hours_available": 5,
+          "game_hours_required": 5,
+          "observed_utc": "2026-12-04T03:49:06.124412+00:00",
+          "provider": "NWS",
+          "source_issue_utc": "2026-12-03T20:35:49Z",
+          "status": "FRESH_CAPTURE"
+        }
+      },
+      "status": "UNPRICED_MODEL_FORECAST",
+      "team_score_basis": "ALGEBRAIC_EXPECTATIONS_FROM_SEPARATELY_SELECTED_MARGIN_AND_TOTAL_PMFS",
+      "total_feature_cutoff_utc": "2026-12-04T03:58:25.972897+00:00",
+      "total_issued_utc": "2026-12-04T03:59:11.590102+00:00",
+      "total_model_role": "RETAINED_N231_SCOPED_TOTAL_LAW",
+      "winner_probability_basis": "UNCONDITIONAL_TEAM_WIN_PROBABILITY_FROM_MARGIN_PMF"
+    }
+  ],
+  "schema": "nfl.public.retained-week-board/1",
+  "selection_scope": "RETAINED_N231_SCOPED_VALIDATION_SELECTION; GLOBAL_CHAMPIONS_UNCHANGED",
+  "upcoming_games": 13
+}

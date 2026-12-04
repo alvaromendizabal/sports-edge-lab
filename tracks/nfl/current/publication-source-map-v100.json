@@ -1,0 +1,49 @@
+{
+  "schema": "nfl.public.deployed-source-map.v1",
+  "owner": "NFL",
+  "status": "DEPLOYED_VERSION100_EXPLICIT_SOURCE_MAPPING",
+  "site_version": 100,
+  "native_publication_receipt": "publication-n222r13-v100.json",
+  "prior_source_correction_preserved": "n222r3-source-correction.json",
+  "assets": {
+    "index.html": {
+      "kind": "COMMITTED_LOCAL_FILE",
+      "source_path": "research/n222r13/index.html.txt",
+      "reason": "Version100 root renders verified R13 readiness and dated continuing R11 progress. Earlier R10 and R11 readiness pages remain dated archives."
+    },
+    "research/n222r3/index.html": {
+      "kind": "PINNED_PRIOR_GITHUB_SOURCE",
+      "commit": "3d9a09a2dcd54ed4fd6a47854859931458c2a183",
+      "source_path": "research/n222r3/index.html",
+      "reason": "Preserved deployed R3 archive; later source-only correction remains separate."
+    },
+    "research/n222r3/evidence.json": {
+      "kind": "PINNED_PRIOR_GITHUB_SOURCE",
+      "commit": "3d9a09a2dcd54ed4fd6a47854859931458c2a183",
+      "source_path": "research/n222r3/evidence.json",
+      "reason": "Preserved deployed R3 evidence; later source-only correction remains separate."
+    },
+    "research/n222r7/README.md": {
+      "kind": "PINNED_PRIOR_GITHUB_SOURCE",
+      "commit": "a38ccb42a05416b4cf1fedc6ac4249a96a15ac43",
+      "source_path": "research/n222r7/README.md",
+      "reason": "Dated README shipped with version95 before its native deployment receipt was added."
+    },
+    "saved-site-version-95.html": {
+      "kind": "COMMITTED_LOCAL_FILE",
+      "source_path": "saved-site-version-95.html.txt",
+      "reason": "Immutable version 95 hosted root bytes, with their original HTML base and root-relative navigation. Stored as a source artifact so the repository-relative HTML link checker does not misinterpret the hosted URL base."
+    },
+    "research/n222r11/index.html": {
+      "kind": "COMMITTED_LOCAL_FILE",
+      "source_path": "research/n222r11/index.html.txt",
+      "reason": "Exact hosted HTML source with site-root navigation. The text suffix preserves its deployment base; strict live and locally served browser checks validate the actual HTML."
+    },
+    "research/n222r13/index.html": {
+      "kind": "COMMITTED_LOCAL_FILE",
+      "source_path": "research/n222r13/index.html.txt",
+      "reason": "Exact hosted HTML source with site-root navigation. The text suffix preserves its deployment base; strict live and locally served browser checks validate the actual HTML."
+    }
+  },
+  "prior_source_mapping": "publication-source-map-v98.json"
+}
