@@ -30,7 +30,7 @@
 .replay-box>h4{color:#875139;margin-bottom:.15rem}
 .replay-box>p{color:#625d54;font-size:.875rem;line-height:1.35}
 .replay-box .policy{background:#fffdf8;border-color:#dbd6ca}
-.jmac-gallery img{max-height:unset;width:100%;height:auto;object-fit:contain;border-radius:.6rem}
+.shareable-gallery img{max-height:unset;width:100%;height:auto;object-fit:contain;border-radius:.6rem}
 .archive-cards{margin:1.2rem 0}
 @media(min-width:1100px){.gamegrid{grid-template-columns:repeat(3,minmax(0,1fr))}.game{padding:1.05rem}.pick-cell strong{font-size:1.04rem}}
 @media(max-width:680px){.gamegrid{grid-template-columns:1fr}.game{padding:1rem}.hero{padding:1.8rem 0 1.25rem;gap:1rem}.hero aside{padding-left:1rem}.hero aside a{margin-top:.18rem}}
