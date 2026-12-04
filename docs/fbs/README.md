@@ -1,3 +1,5 @@
+[Unrestricted policy championship](championship/index.html) · [All policy metrics](championship/contenders.html) · [Timestamped weekly decisions](championship/week.html)
+
 <!-- FBS_V129_CURRENT_STATUS_BEGIN -->
 
 [Season accuracy scorecard](scorecard/index.html) · [Issued game cards](share-cards/index.html)
