@@ -394,7 +394,17 @@ function verifyHostedHtml(observed, source, context) {
         if(mapping) assert.equal(mapping.kind,"COMMITTED_LOCAL_FILE");
         const sourcePath=mapping?.source_path || asset.path;
         assert(!sourcePath.startsWith("/") && !sourcePath.includes(".."));
-        local=fs.readFileSync(path.join(root,sourcePath));
+        if (asset.path === "index.html" || accuracyPaths.includes(asset.path)) {
+          // The independent hosted release has an immutable public source revision.
+          // Verify its exact bytes without copying its research payload into this label update.
+          const releasedSource = new URL("https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/505670fec33cfdc46f94f4130dbe70af5d3a539b/tracks/nfl/current/" + sourcePath);
+          const archivedSource = await assetContext.request.get(releasedSource.href, { timeout: 30000 });
+          assert.equal(archivedSource.status(), 200, sourcePath);
+          assert.equal(new URL(archivedSource.url()).origin, releasedSource.origin);
+          local = await archivedSource.body();
+        } else {
+          local = fs.readFileSync(path.join(root, sourcePath));
+        }
         if(mapping)sourceRole="EXPLICIT_COMMITTED_HOSTED_ROOT_SOURCE";
       }
       assert.equal(digest(local), asset.sha256, `${asset.path}: declared deployed-source hash differs; receipt or pinned source changed`);
