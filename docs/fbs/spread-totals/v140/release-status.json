@@ -1,0 +1,146 @@
+{
+  "schema": "fbs.v140.public-release-status.v1",
+  "release": "V140",
+  "sport": "NCAA FBS",
+  "evidence_observed_at_utc": "2026-12-04T00:32:54.016130Z",
+  "evidence_observed_at_pacific": "2026-12-03T16:32:54.016130-08:00",
+  "status": "PREPARED_INTEGRITY_VERIFIED_NATIVE_QUALIFICATION_BLOCKED",
+  "release_identity": {
+    "sha256": "c0cc1be526a7e1996108571969dae18e7b0a3ef3d1839abd6035bff77b8797ae",
+    "private_execution_package_published": false
+  },
+  "evidence_identity": {
+    "kind": "SANITIZED_AGGREGATE_OF_VERIFIED_OWNER_EVIDENCE",
+    "runtime_recovery_summary_sha256": "98602a5965986d1df5d2d8a60b8f60aae4dac23bf0344db7cdf39334c0b8ad51",
+    "complete_private_receipt_published": false
+  },
+  "preparation": {
+    "executable_prepared": true,
+    "uploaded": true,
+    "integrity_verified": true,
+    "exact_archive_local_self_test": "PASS",
+    "exact_native_interpreter_launch": "PASS",
+    "isolated_child_exit": {
+      "expected": 0,
+      "observed": 0
+    },
+    "unisolated_negative_control_exit": {
+      "expected": 78,
+      "observed": 78
+    }
+  },
+  "full_native_qualification": {
+    "status": "BLOCKED_MEMORY_RESERVATION",
+    "expected_engineering_tests": 40,
+    "engineering_tests_started": 0,
+    "engineering_tests_completed": 0,
+    "cold_preparation_measurements": 0,
+    "pooled_preparation_qualified": false,
+    "gate_exit_code": 75,
+    "complete_native_qualification_passed": false,
+    "scientific_worker_occupancy_acceptance_passed": false,
+    "shared_resource_guard_relaxed": false,
+    "foreign_owner_processes_signalled": 0,
+    "qualification_precedes_main_research": true
+  },
+  "scientific_execution": {
+    "owner_main_launched": false,
+    "new_scientific_fits": 0,
+    "new_decision_policy_results": 0,
+    "new_champions_claimed": false,
+    "new_accuracy_improvement_claimed": false,
+    "latest_scientific_return_pointer_advanced": false
+  },
+  "registered_campaign": {
+    "compatible_completed_work_preserved": true,
+    "retained_optimizer_components_ceiling": 2256,
+    "ceiling_includes_compatible_completed_components": true,
+    "exact_remaining_components": null,
+    "remaining_work_resolved_from_latest_authenticated_checkpoint_at_launch": true,
+    "decision_policy_definitions_per_saved_candidate": 32,
+    "added_decision_branch_optimizer_fit_budget": 0,
+    "policy_evaluations_are_optimizer_fits": false,
+    "method_families": [
+      "probability thresholds",
+      "point-estimate controls",
+      "model disagreement",
+      "market-regime comparisons"
+    ],
+    "retained_fit_research": [
+      "longer training histories",
+      "opponent and common-opponent strength",
+      "weather and venue interactions",
+      "feature selection and ablation",
+      "residual and direct-winner models",
+      "calibration and ensembles"
+    ],
+    "evaluation_channels": [
+      "AUTHENTIC_KALSHI_BINARY",
+      "SEPARATE_HISTORICAL_SPORTSBOOK_PROXY"
+    ],
+    "missing_native_history_can_be_replaced_by_proxy": false,
+    "probability_quality_and_side_accuracy_ranked_separately": true,
+    "expected_financial_return_claimed": false
+  },
+  "scientific_tracks": {
+    "canonical": {
+      "selection_seasons": [
+        2024,
+        2025
+      ],
+      "test_season": 2026,
+      "primary_annual_evaluation_weights": [
+        0.5,
+        0.5
+      ],
+      "sensitivity_annual_evaluation_weights": [
+        [
+          0.4,
+          0.6
+        ],
+        [
+          0.3,
+          0.7
+        ],
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.1,
+          0.9
+        ]
+      ],
+      "evaluation_weights_change_fits_or_predictions": false,
+      "outcomes_2026_select_canonical_policy": false
+    },
+    "exploratory": {
+      "selection_season": 2026,
+      "label": "SELECTION_EXPOSED_EXPLORATORY",
+      "comparison": "NESTED_CHRONOLOGICAL_REPLAY",
+      "added_policy_stage_refits_estimators_on_2026": false,
+      "prospective_claim_requires_future_issue_after_actual_policy_freeze": true
+    }
+  },
+  "registered_coverage_rules": {
+    "common_game_manifest": true,
+    "missing_market_games_remain_in_ledger": true,
+    "native_binary_pushes_allowed": false,
+    "conventional_sportsbook_pushes_separate": true,
+    "source_and_prediction_clocks_preserved": true,
+    "retrospective_replays_receive_original_issue_credit": false
+  },
+  "ambition": {
+    "spread_and_totals_side_accuracy_target": 0.7,
+    "target_attainment_claimed": false
+  },
+  "publication": {
+    "scope": "FBS_ONLY_SANITIZED_STATUS_AND_REGISTERED_SCOPE",
+    "forecasts_refreshed_by_this_update": false,
+    "market_observations_refreshed_by_this_update": false,
+    "historical_report": "../v139/index.html",
+    "public_site_deployment_established_by_this_record": false,
+    "active_private_recipes_or_weights_published": false,
+    "raw_provider_data_published": false
+  }
+}
