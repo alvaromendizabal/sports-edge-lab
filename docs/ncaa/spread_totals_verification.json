@@ -23,7 +23,7 @@
     "source_sha256": "5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28"
   },
   "fresh_game_cards": {
-    "capture_label_pacific": "Dec 1 \u00b7 11:15 a.m. PT",
+    "capture_label_pacific": "Dec 1 · 11:15 a.m. PT",
     "current_week_games": 712,
     "full_official_census_verified": false,
     "known_games": 3990,
@@ -38,11 +38,11 @@
     },
     "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
     "summary_pin": {
-      "bytes": 8274663,
-      "sha256": "7fe9fdec040658783cd96c70b24a358625cff8640c687fb5430962c5de5b56f1"
+      "bytes": 8274648,
+      "sha256": "cc9105516cb809d786ece90bd690c76be5c175ca11b6bef99bbde9029a3bef3f"
     },
     "unqualified_current_week_games": 3,
-    "url": "shareable.html"
+    "url": "share-cards.html"
   },
   "new_fits": 0,
   "new_forecasts": 0,

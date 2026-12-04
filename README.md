@@ -23,7 +23,7 @@ N209 completed all 304 registered fit units, with 1,216 new estimators, 2,736 ca
 <!-- NCAA_R58_CURRENT_STATUS_START -->
 ## NCAA Spread & Totals · December 1, 2026 — R58 main run failed
 
-[All-game Shareable cards](docs/ncaa/shareable.html) · [Current owner status](docs/ncaa/owner_status_latest.json) · [Execution and research status](docs/ncaa/spread_totals.html) · [Phone card](docs/ncaa/shareable_sample.png) · [Men](tracks/ncaam/README.md) · [Women](tracks/ncaaw/README.md)
+[All-game Share cards](docs/ncaa/share-cards.html) · [Current owner status](docs/ncaa/owner_status_latest.json) · [Execution and research status](docs/ncaa/spread_totals.html) · [Phone card](docs/ncaa/share_cards_sample.png) · [Men](tracks/ncaam/README.md) · [Women](tracks/ncaaw/README.md)
 
 **The latest actual owner run is R58: failed and resumable, before its first scientific stage.** The December 1 run completed **0 of 21 stages, 0 new committed fits and 0 qualified current forecasts**. An older source-family isolation guard rejected the new availability module during startup. The partial return was preserved; its archive and manifest SHA-256 values and all 207 ZIP member CRCs were independently verified. Earlier valid work remains available for recovery. The prior 773 engineering checks and successful preparation check did not establish a successful main run.
 
@@ -33,7 +33,7 @@ N209 completed all 304 registered fit units, with 1,216 new estimators, 2,736 ca
 
 **Winner, spread, total and price fields remain unavailable wherever their authenticated model or contract inputs are missing.** There are zero qualified current predictions or observed native spread/total positions on this board. The implemented Kalshi presentation accepts YES or NO, uses integer correct/settled grading under each actual contract's strict or inclusive terms, and provides no push selection or half credit. Men's and women's evaluations and champion registries remain separate. Opponent-quality and availability challengers are implemented; their validation gains and champion status remain unproved.
 
-The current GitHub cards and phone proof reflect the failed run. The [hosted NCAA site](https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site/shareable.html) remains at its earlier verified version 63; its refresh is blocked and this documentation update claims no new hosted deployment. Earlier dated NCAA evidence follows unchanged.
+The current GitHub cards and phone proof reflect the failed run. The [hosted NCAA site](https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site/) remains at its earlier verified version 63; its refresh is blocked and this documentation update claims no new hosted deployment. Earlier dated NCAA evidence follows unchanged.
 <!-- NCAA_R58_CURRENT_STATUS_END -->
 
 ---

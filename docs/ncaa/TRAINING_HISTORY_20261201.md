@@ -30,7 +30,7 @@ Validation uses 2024–25 and 2025–26, with an equal-weight annual score as th
 
 - **Final fit:** the current board path uses the final validation-fit estimators, trained through 2024–25 or earlier. A fresh final base-model fit through the completed 2025–26 season is **not implemented** in that path. It needs a finite, preregistered pretest branch that preserves the original validation predictions. [3]
 - **Feature continuity:** coverage from **January 1, 2020**, including the early-2020 portion of 2019–20, still needs a complete annual source/feature audit. Retained training seasons do not establish every year's injury, availability, player-box or market coverage. Older source histories require authentic pregame clocks and bindings; missing inputs remain unknown. Valid pre-2020 history is preserved. [4]
-- **Execution and forecasts:** the R58 main run failed before its first scientific stage. The repair remains unqualified in the current published status. This documentation adds no fit, forecast, quote, source observation or deployment. The [current board](shareable.html) retains all 3,990 observed games, 712 week cards and zero qualified current model forecasts. [5]
+- **Execution and forecasts:** the R58 main run failed before its first scientific stage. The repair remains unqualified in the current published status. This documentation adds no fit, forecast, quote, source observation or deployment. The [current board](share-cards.html) retains all 3,990 observed games, 712 week cards and zero qualified current model forecasts. [5]
 
 ## Evidence identifiers
 
@@ -40,4 +40,4 @@ These hashes identify the audited retained reports and dated reviews. This page 
 2. Retained historical-study ledger, SHA-256 `dd941ca98217a167c45a5f6b0ff7b2bddba81365720a13da64489c0f726087fb`.
 3. December 1 training-history and current-code audit, SHA-256 `11eeba5a35e6fe669e894f6b70f6f0c321fa6de7483952a7f2d35563142b6acf`.
 4. December 1 historical-continuity audit, SHA-256 `9f11cad3b043341430502d6a358fee314b6ff14e0d51a69d90f5a0ac3918b880`.
-5. [Current owner status](owner_status_latest.json) and [unchanged saved game data](shareable_latest.json), source capture through December 1 at 19:15:30 UTC.
+5. [Current owner status](owner_status_latest.json) and [unchanged saved game data](share_cards_latest.json), source capture through December 1 at 19:15:30 UTC.

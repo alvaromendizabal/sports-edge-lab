@@ -2,7 +2,7 @@
  * No fits, provider retrievals, trading or outcome updates. */
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-global.NCAAShareablePresentation=require('../../docs/ncaa/shareable_presentation.js');
+global.NCAAShareCardPresentation=require('../../docs/ncaa/share_cards_presentation.js');
 const B=require('../../docs/ncaa/owner_boards.js');
 function position(extra={}){return {contract_id:'SYNTHETIC-CONTRACT',target:'margin',coordinate:'home_minus_away',operator:'gt',strike:7,model_id:'SYNTHETIC-MODEL',horizon_minutes:60,feature_cutoff:'2026-12-01T17:00:00Z',forecast_issued_at:'2026-12-01T18:00:00Z',primary_strike:true,selected_side:'YES',selected_side_probability:.7,yes_probability:.7,no_probability:.3,proposition:'Invented Home wins by more than 7',candidate_status:'POINT_SIDE_BASELINE',status:'pending',...extra};}
 function game(owner='ncaam',id='SYNTHETIC-SHARED-ID',p=null){return {league:owner,event_id:id,home_team:owner==='ncaam'?'Invented Men Home':'Invented Women Home',away_team:'Invented Away',event_time:'2026-12-03T20:00:00Z',event_time_pacific:'2026-12-03T12:00:00-08:00',source_observed_at:'2026-12-01T19:15:30.818881Z',source_sha256:'1'.repeat(64),source_status:'scheduled',completed:false,this_week_pacific:true,winner:null,expected_home_minus_away_margin:null,expected_total:null,kalshi_positions:p?[p]:[],preferred_spread:p,preferred_total:null,missing_inputs:['Qualified forecast unavailable'],predictions:[],evaluation_role:'CURRENT_PREGAME'};}
@@ -13,7 +13,8 @@ function status(){
  delete s.observed_board;delete s.prepared_research_scope;
  for(const [owner,row] of Object.entries(s.owners)){
   delete row.predecessor_recovery;delete row.registered_campaign;
-  row.owner_command_delivered=false;row.campaign.release=s.release;row.historical_qualification={source_sha256:'2'.repeat(64)};
+  row.campaign={release:s.release,status:'AWAITING_OWNER_LAUNCH',main_runs:0,owner_scientific_fit_credit:0};
+  row.owner_command_delivered=false;row.historical_qualification={source_sha256:'2'.repeat(64)};
   Object.assign(row.current_sources,{source_sha256:'2'.repeat(64),evidence_release:'NCAA_V13_FRONTIER_R01',evidence_role:'PRESERVED_PRIOR_SOURCE_SAMPLE'});
   row.latest_owner_attempt={owner,release:'NCAA_V13_FRONTIER_R02',status:'RUNNING',run_id:'INVENTED_OWNER_RUN',source_sha256:'3'.repeat(64),evidence_sha256:'4'.repeat(64),owner_main_launched:true,started_at_utc:'2026-12-03T19:55:00Z',status_observed_at_utc:'2026-12-03T20:05:00Z',completed_at_utc:null,new_scientific_fits:55,fit_count_basis:'INVENTED_FIXTURE_ARTIFACT_COUNT',status_summary:'Invented observed main execution',verified_returns:[]};
   row.historical_owner_attempts=[];
@@ -195,7 +196,7 @@ test('preserved diagnostic sample keeps its original source identity and coverag
  }
  s.owners.ncaam.current_sources.feature_rows++;assert.throws(()=>B.currentSourcesHtml(s,'ncaam'),/inconsistent/);
 });
-test('Shareable export retains the actual saved clocks and never exports another owner',()=>{
+test('Share cards export retains the actual saved clocks and never exports another owner',()=>{
  const g=game(),data=payload([g]),original=JSON.stringify(data),svg=B.gameSvg(g,data,'ncaam');
  assert.match(svg,/width="1080" height="1920"/);assert.match(svg,/saved-clock-evidence/);assert.match(svg,/2026-12-01T19:15:30\.818881Z/);assert.match(svg,/NCAA men/);assert.match(svg,/qualified model input missing/);
  assert.equal(JSON.stringify(data),original);assert.throws(()=>B.gameSvg(g,data,'ncaaw'),/Cross-owner/);
@@ -215,7 +216,7 @@ test('the full public snapshot retains every owner game, saved outcome and unava
   assert.equal(scoped.games.filter(g=>g.completed).length,expected.completed);assert.equal(scoped.games.filter(g=>g.this_week_pacific).length,expected.captured_week);
   for(const g of scoped.games){
    assert.equal(g.winner,null);assert.equal(g.expected_total,null);assert.equal(g.expected_home_minus_away_margin,null);assert.equal(B.contractAudit(g).issues.size,0);
-   if(g.completed){assert.equal(global.NCAAShareablePresentation.observedFinal(g,d).status,'CONSISTENT_SAVED_RESULT');completed++;}checked++;
+   if(g.completed){assert.equal(global.NCAAShareCardPresentation.observedFinal(g,d).status,'CONSISTENT_SAVED_RESULT');completed++;}checked++;
   }
   const first=B.pageRows(d,owner,{view:'all',page:0}),last=B.pageRows(d,owner,{view:'all',page:Number.MAX_SAFE_INTEGER});
   assert.equal(first.total,expected.games);assert(first.rows.length<=18);assert(last.rows.length<=18);
@@ -223,4 +224,34 @@ test('the full public snapshot retains every owner game, saved outcome and unava
   assert.equal(B.savedProbabilityBoard(d,owner,'spread').rows.length,0);assert.equal(B.savedProbabilityBoard(d,owner,'total').rows.length,0);
  }
  assert.equal(checked,3990);assert.equal(completed,3274);assert.equal(JSON.stringify(d),before);
+});
+
+test('conference and research filters preserve separate owners, replay labels and scoring orientation',()=>{
+  const away=game(),other=game('ncaaw','OTHER');
+  away.completed=true;away.research_context={home_conference:'North',away_conference:'South',venue:'Test Hall',
+    r04_replay:{as_issued:false,winner_side:'away',win_probability:.62,home_score:70.2,away_score:71.7,
+      home_minus_away_margin:-1.5,total:141.9,correct:false,source_cutoff:'2026-12-02T20:00:00Z',
+      feature_cutoff:'2026-12-01T19:00:00Z',private_return_verified_by:'2026-12-02T23:00:00Z'}};
+  const data=payload([away,other]);assert.equal(B.rowsFor(data,'ncaam',{view:'replays',conference:'South'}).length,1);
+  assert.equal(B.rowsFor(data,'ncaam',{view:'replays',conference:'Unknown'}).length,0);
+  assert.equal(B.rowsFor(data,'ncaam',{view:'issued'}).length,0);
+  const html=B.cardHtml(away,data,'ncaam');assert.match(html,/R04 completed-game replay/);assert.match(html,/Winner missed the result/);
+  assert.match(html,/Home margin -1.5/);assert.doesNotMatch(html,/Pregame research issue/);
+  assert.match(B.gameSvg(away,data,'ncaam'),/Completed-game replay/);
+  assert.throws(()=>B.gameSvg(away,data,'ncaaw'),/Cross-owner/);
+});
+
+test('compressed inventory SHA is verified for encoded and transparently decoded HTTP responses',async()=>{
+ const value=Buffer.from(JSON.stringify({games:[{id:'fixture'}]})),gz=require('node:zlib').gzipSync(value);
+ const pin=bytes=>({bytes:bytes.length,sha256:crypto.createHash('sha256').update(bytes).digest('hex')});
+ const ref={...pin(gz),encoding:'gzip',decoded:pin(value)};
+ for(const body of [value,gz])assert.deepEqual(await B.verifiedPayload(new Response(body),ref),{games:[{id:'fixture'}]});
+ await assert.rejects(B.verifiedPayload(new Response(gz),{...ref,decoded:{...ref.decoded,sha256:'0'.repeat(64)}}),/hash differs/);
+});
+test('verified weekly market rankings use selected side probability and the original owner and target',()=>{
+ const high=game('ncaam','fixture-high'),low=game('ncaam','fixture-low'),other=game('ncaaw','fixture-other');
+ for(const [g,p] of [[low,.61],[high,.88],[other,.99]])g.research_context={primary_market_selections:{spread:{estimated_side_probability:p}}};
+ const source=payload([low,high,other]);
+ assert.deepEqual(B.weeklyRanks(source,'ncaam','spread','').map(x=>x.event_id),['fixture-high','fixture-low']);
+ assert.deepEqual(B.weeklyRanks(source,'ncaam','total',''),[]);
 });

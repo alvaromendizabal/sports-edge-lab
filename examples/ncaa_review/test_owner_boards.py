@@ -18,7 +18,8 @@ class OwnerBoardTests(unittest.TestCase):
         status.pop('observed_board',None);status.pop('prepared_research_scope',None)
         for owner,row in status['owners'].items():
             row.pop('predecessor_recovery',None);row.pop('registered_campaign',None)
-            row['campaign']['release']=status['release'];row['owner_command_delivered']=False
+            row['campaign']={'release':status['release'],'status':'AWAITING_OWNER_LAUNCH','main_runs':0,'owner_scientific_fit_credit':0}
+            row['owner_command_delivered']=False
             row['latest_owner_attempt']={'owner':owner,'release':'NCAA_V13_FRONTIER_R02','status':'RUNNING','run_id':'INVENTED_OWNER_RUN',
                 'source_sha256':'3'*64,'evidence_sha256':'4'*64,'owner_main_launched':True,'started_at_utc':'2026-12-03T19:55:00Z',
                 'status_observed_at_utc':'2026-12-03T20:05:00Z','completed_at_utc':None,'new_scientific_fits':55,
@@ -164,6 +165,6 @@ class OwnerBoardTests(unittest.TestCase):
         for route,owner in [('men','ncaam'),('women','ncaaw')]:
             text=(ROOT/'docs/ncaa'/f'{route}.html').read_text();p=Elements();p.feed(text)
             self.assertEqual(p.body['data-ncaa-owner'],owner);self.assertTrue(required<=p.ids)
-            self.assertEqual(p.links,['shareable_presentation.js','owner_boards.js']);self.assertNotIn('data-ncaa-owner="all"',text)
+            self.assertEqual(p.links,['share_cards_presentation.js','owner_boards.js']);self.assertNotIn('data-ncaa-owner="all"',text)
 
 if __name__=='__main__':unittest.main(verbosity=2)

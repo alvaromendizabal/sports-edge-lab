@@ -8,7 +8,7 @@ Track-specific work belongs in its established track or example directory. NFL w
 
 ## Public/private boundary
 
-Only publish sanitized aggregates, the explicitly permitted resolved examples, selected rounded early NFL research cards, the authorized FBS all-game analytical report, the authorized selected NBA research outputs, generic engineering implementations and invented fixtures. The FBS and NBA extensions are defined separately in docs/PUBLICATION_BOUNDARY.md and do not expand other tracks. Never publish owner PYZ/return/continuation packages, credentials, private cloud paths, licensed feed arrays, active model weights or exact private feature transforms. Keep private outreach recipients and recruiting conversations out of all public content.
+Only publish sanitized aggregates, the explicitly permitted resolved examples, selected rounded early NFL research cards, the authorized FBS all-game analytical report, the authorized selected NBA research outputs, generic engineering implementations and invented fixtures. The FBS and NBA extensions are defined separately in docs/PUBLICATION_BOUNDARY.md and do not expand other tracks. Never publish owner PYZ/return/continuation packages, credentials, private cloud paths, licensed feed arrays, active model weights or exact private feature transforms. Use “share cards” for public game graphics. Keep personal recipients out of titles, image text, file paths, generated pages and pull request descriptions. Keep recruiting conversations out of public content.
 
 ## Scientific and merge checks
 

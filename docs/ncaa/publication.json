@@ -3,44 +3,44 @@
   "audience": "PUBLIC_UNCHANGED",
   "current_assets": {
     "TRAINING_HISTORY_20261201.md": {
-      "bytes": 4142,
-      "sha256": "f228f8b0f55a6325023667b1c2b758216c29a1f3c8c020d2a595e61371de0ac7"
+      "bytes": 4146,
+      "sha256": "abe19bff5dc95c79cacd92178ace841398914643411b13a8a19413138bad81de"
     },
     "index.html": {
-      "bytes": 2483,
-      "sha256": "4f7f5f496cb2c8d52af28f1c9b60b6dbd29a9c540fb0ae05b39b6ed05bdb9161"
+      "bytes": 8301440,
+      "sha256": "e5dfb271cc9650f8e95b3ca3dfedf5926ca7be777b8bdeb2728972ed1b03fc10"
     },
     "owner_status_latest.json": {
-      "bytes": 5262,
-      "sha256": "ebce9916de6eb0dee99e8070145d9faf80a545c80078679d1b6cfafebbd4e5a6"
+      "bytes": 5258,
+      "sha256": "2ec81da47edede71bfeddff029781097b5e4d469449168da5885529388f26b85"
     },
-    "shareable.html": {
-      "bytes": 8301457,
-      "sha256": "a7c280cf078081840626a422a2172becd668d20d2f2473c79a96fb20d6c3793c"
+    "share-cards.html": {
+      "bytes": 8301440,
+      "sha256": "e5dfb271cc9650f8e95b3ca3dfedf5926ca7be777b8bdeb2728972ed1b03fc10"
     },
-    "shareable_latest.json": {
-      "bytes": 8274663,
-      "sha256": "7fe9fdec040658783cd96c70b24a358625cff8640c687fb5430962c5de5b56f1"
+    "share_cards_latest.json": {
+      "bytes": 8274648,
+      "sha256": "cc9105516cb809d786ece90bd690c76be5c175ca11b6bef99bbde9029a3bef3f"
     },
-    "shareable_presentation.js": {
-      "bytes": 29724,
-      "sha256": "91dad89e8256861a269728b8c85bdba4629c7ba202e5511d83926adaa7d11625"
+    "share_cards_presentation.js": {
+      "bytes": 29726,
+      "sha256": "b2d99ac9edf5c2dbd5322b00ebcecb7a96b24db1d0564590f0ebe62e685a061f"
     },
-    "shareable_sample.png": {
-      "bytes": 158326,
-      "sha256": "b59a7a93cab0b4c322b60ed9bcfbc544981debaab674559d428fe159956a3268"
+    "share_cards_sample.png": {
+      "bytes": 309596,
+      "sha256": "3934a403bcafe03bfb719ba459ab32731933f7b75faea7052bf8749a086d5a5c"
     },
-    "shareable_sample.svg": {
-      "bytes": 5854,
-      "sha256": "6eec5cfdfaccd92e5e3f38cba01e7cbb6474b6f18ae90388a0b874c69e089d9f"
+    "share_cards_sample.svg": {
+      "bytes": 5856,
+      "sha256": "0bdf518f36ea039c080a396781d4d8c77f96ced45e283b15b7c6377de16da067"
     },
-    "shareable_verification.json": {
-      "bytes": 1453570,
-      "sha256": "ed6f917d7cbdd52d1240adfc24ef6b05ef1e4edbc257be2f2da59768d9003d1e"
+    "share_cards_verification.json": {
+      "bytes": 1453459,
+      "sha256": "d263641f260535836929d2c399067d4dd91aadb0b72f6e8f36430bc62c01b556"
     },
     "spread_totals.html": {
-      "bytes": 285574,
-      "sha256": "9b95594e5c24499b6cafe82c5d7e9d29bce18f10e1f04f5034a0dcaacf454be6"
+      "bytes": 285582,
+      "sha256": "904386d3a02102ffac17c325057234bf0d907fec48cd7ac3efc141d88f7d7c1f"
     },
     "spread_totals_desktop.png": {
       "bytes": 194872,
@@ -51,8 +51,8 @@
       "sha256": "34e30802d50f14c6f857160568494dc30e7d4e6ffd6089df9a1fcc8ab48acc47"
     },
     "spread_totals_latest.json": {
-      "bytes": 64984,
-      "sha256": "7f520184a053f4fdddb37e907ff9b015a64becf5807f435c01546f777e3df1c1"
+      "bytes": 64990,
+      "sha256": "bf13b78e6fd5f3169f8f15fdd978566ac09c40bdcfa97b2ac1dd5e3797c05229"
     },
     "spread_totals_phone.png": {
       "bytes": 735506,
@@ -63,8 +63,8 @@
       "sha256": "6e0fdaa7cc32667fea4875498cadf589dae6c5eb10f6829affaa4da8e1babf7d"
     },
     "spread_totals_verification.json": {
-      "bytes": 2757,
-      "sha256": "60b4c4aca2f058630b6119200416afea12f7f5c5327df451a5ae69c7cda15bde"
+      "bytes": 2755,
+      "sha256": "6253ece222eb30c802042a3a2d701554f10d87ee108fbfe0c8cd2d6146723e5b"
     }
   },
   "current_model_forecasts": 0,
@@ -97,7 +97,7 @@
   "current_owner_status": {
     "bytes": 5258,
     "path": "owner_status_latest.json",
-    "sha256": "549cfa4037e31781966d14bd98eed627727f95319a3ff476ef7df23d50aeab2c"
+    "sha256": "2ec81da47edede71bfeddff029781097b5e4d469449168da5885529388f26b85"
   },
   "current_publication": {
     "artifact_preparation_status": "PREPARED_STATIC_PUBLIC_ARTIFACT",
@@ -105,7 +105,7 @@
     "canonical_current_routes": [
       "/",
       "/index.html",
-      "/shareable.html",
+      "/share-cards.html",
       "/spread_totals.html"
     ],
     "canonical_public_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
@@ -141,7 +141,7 @@
         "version_number": 61
       }
     ],
-    "primary_game_board_route": "/shareable.html",
+    "primary_game_board_route": "/share-cards.html",
     "remote_main_checked": "d7cd304d028b5bdcdda9af051ba5846f972ffe5b",
     "remote_state_checked_at_utc": "2026-11-30T21:29:51.797207+00:00",
     "retained_research_board_route": "/spread_totals.html",
@@ -152,7 +152,7 @@
   },
   "engineering_preparation_status": "HISTORICAL_PREPARATION_PASS_SUPERSEDED_BY_FAILED_MAIN_RUN",
   "fresh_game_cards": {
-    "capture_label_pacific": "Dec 1 \u00b7 11:15 a.m. PT",
+    "capture_label_pacific": "Dec 1 · 11:15 a.m. PT",
     "current_week_games": 712,
     "full_official_census_verified": false,
     "known_games": 3990,
@@ -167,11 +167,11 @@
     },
     "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
     "summary_pin": {
-      "bytes": 8274663,
-      "sha256": "7fe9fdec040658783cd96c70b24a358625cff8640c687fb5430962c5de5b56f1"
+      "bytes": 8274648,
+      "sha256": "cc9105516cb809d786ece90bd690c76be5c175ca11b6bef99bbde9029a3bef3f"
     },
     "unqualified_current_week_games": 3,
-    "url": "shareable.html"
+    "url": "share-cards.html"
   },
   "fresh_source_capture_claimed": true,
   "history_preserved_at": "publication-history/v61-20261130/",
@@ -239,7 +239,7 @@
   "operational_status_updated_at": "2026-12-01T20:41:23.274974+00:00",
   "owner_command_available": false,
   "primary_route_alias": {
-    "index.html": "shareable.html",
+    "index.html": "share-cards.html",
     "research_board_retained": "spread_totals.html"
   },
   "prior_owner_status_snapshots": [
@@ -344,7 +344,7 @@
     "fixed_review_source_status_labels": true,
     "fixtures_passed": 16,
     "known_source_rows_and_clocks_unchanged": false,
-    "module": "shareable_presentation.js",
+    "module": "share_cards_presentation.js",
     "observed_final_results": {
       "completed_games_matched_to_saved_source_scores": 3274,
       "data_clock_changes": 0,
@@ -375,12 +375,12 @@
       "owner_status_changes": 0,
       "owner_status_pin": {
         "bytes": 5258,
-        "sha256": "549cfa4037e31781966d14bd98eed627727f95319a3ff476ef7df23d50aeab2c"
+        "sha256": "2ec81da47edede71bfeddff029781097b5e4d469449168da5885529388f26b85"
       },
       "presentation_test_cases_passed": 19,
       "saved_data_pin": {
         "bytes": 8274648,
-        "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
+        "sha256": "cc9105516cb809d786ece90bd690c76be5c175ca11b6bef99bbde9029a3bef3f"
       },
       "schema": "sel.ncaa.observed_final_score_presentation.v1",
       "scientific_results_or_prices_regraded": false,
@@ -420,16 +420,16 @@
     "status_notice_paragraphs_inherit_readable_text_color": true,
     "verified_source_refresh_preserves_prior_history": true
   },
-  "release": "V13 NCAA Spread & Totals \u00b7 R58 failed owner execution; successor qualification pending",
+  "release": "V13 NCAA Spread & Totals · R58 failed owner execution; successor qualification pending",
   "repository_entry": {
-    "bytes": 4905215,
+    "bytes": 4905223,
     "current_execution_status": "spread_totals.html",
-    "current_game_board": "shareable.html",
+    "current_game_board": "share-cards.html",
     "current_navigation_wrapper_only": true,
     "historical_content_unchanged_by_navigation_update": true,
     "path": "docs/ncaa/index.html",
     "role": "HISTORICAL_RESEARCH_WITH_CURRENT_BOARD_LINKS",
-    "sha256": "97425d236c27c23598f0bdf486c5824131096eef0ad2de9d3a8049efba228f83",
+    "sha256": "4438bb7048183a770b61628ae882770d357349f7612b7c4b49df903df4c65a86",
     "sites_root_alias_is_separate": true
   },
   "retained_research_snapshot": {
@@ -446,24 +446,24 @@
     "new_fits": 0,
     "new_forecasts": 0,
     "report": {
-      "bytes": 4142,
+      "bytes": 4146,
       "path": "TRAINING_HISTORY_20261201.md",
-      "sha256": "f228f8b0f55a6325023667b1c2b758216c29a1f3c8c020d2a595e61371de0ac7"
+      "sha256": "abe19bff5dc95c79cacd92178ace841398914643411b13a8a19413138bad81de"
     },
     "source_data_and_owner_status_unchanged": true,
     "status": "RETAINED_HISTORY_CLARIFIED_NO_NEW_SCIENCE",
-    "test_season": "2026\u201327",
+    "test_season": "2026–27",
     "training_season_counts": [
       9,
       10
     ],
     "training_season_ranges": [
-      "2015\u201316 through 2023\u201324",
-      "2015\u201316 through 2024\u201325"
+      "2015–16 through 2023–24",
+      "2015–16 through 2024–25"
     ],
     "validation_seasons": [
-      "2024\u201325",
-      "2025\u201326"
+      "2024–25",
+      "2025–26"
     ]
   }
 }

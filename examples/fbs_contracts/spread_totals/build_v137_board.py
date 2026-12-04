@@ -69,7 +69,7 @@ def validate(status, data):
     walk(status)
     walk(data)
     text = canonical({'status': status, 'data': data}).decode()
-    for pattern in [r'/home/', r's3://', r'AKIA[A-Z0-9]{16}', r'(?i)circa', r'(?i)' + 'j' + 'mac',
+    for pattern in [r'/home/', r's3://', r'AKIA[A-Z0-9]{16}', r'(?i)circa', r'(?i)share_cards',
                     r'(?i)feature_names\"', r'(?i)candidate_grid\"', r'(?i)access_token']:
         require(not re.search(pattern, text), 'private or out-of-scope content: ' + pattern)
 

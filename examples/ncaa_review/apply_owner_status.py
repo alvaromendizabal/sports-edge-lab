@@ -55,7 +55,7 @@ def notice(capsule, *, retained=False):
     run = capsule['owner_run']
     historical = ('<p><strong>Retained research snapshot below.</strong> Its earlier execution and preparation '
                   'labels describe the saved review. The current owner status is the failed R58 run above. '
-                  '<a href="shareable.html">Open the current all-game cards</a>.</p>') if retained else ''
+                  '<a href="share-cards.html">Open the current all-game cards</a>.</p>') if retained else ''
     return (BEGIN + '<section class="owner-status-current" aria-label="Current owner execution" '
         'style="margin:20px auto;padding:20px;max-width:1240px;border:2px solid #bd7552;'
         'border-radius:14px;background:#fff4e9;color:#30271f;overflow-wrap:anywhere">' + \
@@ -77,19 +77,19 @@ def apply(folder, capsule, expected_publication_sha256):
     if pin(prior_pub_raw)['sha256'] != expected_publication_sha256:
         raise ValueError('Publication metadata changed; inspect the new revision')
     pub = json.loads(prior_pub_raw)
-    before_data = (folder / 'shareable_latest.json').read_bytes()
+    before_data = (folder / 'share_cards_latest.json').read_bytes()
     expected_data = capsule['source_display']['saved_card_data_pin']
     if pin(before_data) != expected_data:
         raise ValueError('Status capsule does not bind the exact saved game data')
-    prior_shareable = (folder / 'shareable.html').read_text()
-    encoded = saved_data(prior_shareable)
+    prior_share_cards = (folder / 'share-cards.html').read_text()
+    encoded = saved_data(prior_share_cards)
     prior_research = (folder / 'spread_totals.html').read_text()
     research_payload = re.search(r'<script id="board-data"[^>]*>(.*?)</script>', prior_research, re.S).group(1)
     capsule_raw = (json.dumps(capsule, ensure_ascii=False, sort_keys=True, indent=2) + '\n').encode()
     (folder / 'owner_status_latest.json').write_bytes(capsule_raw)
 
-    shareable = BLOCK.sub('', prior_shareable)
-    shareable = shareable.replace('<main><header>', '<main>' + notice(capsule) + '<header>', 1)
+    share_cards = BLOCK.sub('', prior_share_cards)
+    share_cards = share_cards.replace('<main><header>', '<main>' + notice(capsule) + '<header>', 1)
     previous_note = ('R58 passed 773 native engineering checks, return-packaging verification and the exact '
         'guarded launch-preparation check. Final owner-delivery publication is pending; the user launches '
         'the main research campaign. The December 1 source-only capture completed all 74 planned date/league '
@@ -99,12 +99,12 @@ def apply(folder, capsule, expected_publication_sha256):
         'checks, but those checks did not establish successful owner execution. The December 1 source-only '
         'capture completed all 74 planned date/league requests. There are zero new research fits and zero '
         'qualified current forecasts.')
-    if previous_note not in shareable:
+    if previous_note not in share_cards:
         raise ValueError('The preparation note changed; inspect the current board')
-    shareable = shareable.replace(previous_note, revised_note, 1)
-    shareable = shareable.replace('<strong>R58 · launch preparation verified</strong>',
+    share_cards = share_cards.replace(previous_note, revised_note, 1)
+    share_cards = share_cards.replace('<strong>R58 · launch preparation verified</strong>',
                         '<strong>R58 · main run failed</strong>', 1)
-    shareable = shareable.replace('const svg=P.cardSvg(c,D);let blob;',
+    share_cards = share_cards.replace('const svg=P.cardSvg(c,D);let blob;',
                         'const svg=P.cardSvg(c,currentCardDisplay());let blob;', 1)
     operational_script = ('<script>const OWNER_STATUS=' + json.dumps(capsule, ensure_ascii=True,
         sort_keys=True, separators=(',', ':')).replace('<', '\\u003c') + ';\n'
@@ -113,12 +113,12 @@ def apply(folder, capsule, expected_publication_sha256):
         "$('release-evidence').innerHTML+='<dt>Current owner status</dt><dd>R58 failed before stage 1; successor qualification pending.</dd><dt>Status evidence recorded · UTC</dt><dd>'+esc(OWNER_STATUS.recorded_at)+'</dd><dt>Saved data remains dated</dt><dd>Preparation labels inside the saved JSON describe its earlier assembly. The current status above supersedes launch readiness.</dd>';\n"
         '</script>')
     anchor = '<script>(()=>{const u=new URL('
-    if shareable.count(anchor) != 1:
+    if share_cards.count(anchor) != 1:
         raise ValueError('Serving-context boundary changed')
-    shareable = shareable.replace(anchor, operational_script + anchor, 1)
-    if saved_data(shareable) != encoded:
+    share_cards = share_cards.replace(anchor, operational_script + anchor, 1)
+    if saved_data(share_cards) != encoded:
         raise ValueError('Operational display changed saved game data')
-    (folder / 'shareable.html').write_text(shareable)
+    (folder / 'share-cards.html').write_text(share_cards)
 
     research = BLOCK.sub('', prior_research)
     if research.count('<body>') != 1:
@@ -128,9 +128,9 @@ def apply(folder, capsule, expected_publication_sha256):
         raise ValueError('Operational notice changed frozen research bytes')
     (folder / 'spread_totals.html').write_text(research)
 
-    proof_path = folder / 'shareable_verification.json'
+    proof_path = folder / 'share_cards_verification.json'
     proof = json.loads(proof_path.read_text())
-    proof['files']['shareable.html'] = pin(shareable.encode())
+    proof['files']['share-cards.html'] = pin(share_cards.encode())
     proof['files']['owner_status_latest.json'] = pin(capsule_raw)
     proof['current_owner_status'] = {'status': capsule['status'], 'capsule_pin': pin(capsule_raw),
         'saved_game_json_and_embedded_data_unchanged': True, 'source_cutoff_unchanged': True,
@@ -156,14 +156,14 @@ def apply(folder, capsule, expected_publication_sha256):
     pub['owner_command_available'] = False
     pub['retained_research_snapshot'] = {'path': 'spread_totals.html',
         'embedded_data_unchanged': True, 'status_labels_inside_saved_review_are_historical': True}
-    for name in ['shareable.html', 'spread_totals.html', 'shareable_verification.json', 'owner_status_latest.json']:
+    for name in ['share-cards.html', 'spread_totals.html', 'share_cards_verification.json', 'owner_status_latest.json']:
         pub['current_assets'][name] = pin((folder / name).read_bytes())
-    pub['current_assets']['index.html'] = pub['current_assets']['shareable.html']
+    pub['current_assets']['index.html'] = pub['current_assets']['share-cards.html']
     pub_path.write_text(json.dumps(pub, ensure_ascii=False, sort_keys=True, indent=2) + '\n')
-    if (folder / 'shareable_latest.json').read_bytes() != before_data:
+    if (folder / 'share_cards_latest.json').read_bytes() != before_data:
         raise ValueError('Saved source/forecast JSON changed')
     return {'status': capsule['status'], 'capsule_pin': pin(capsule_raw),
-        'shareable_html_pin': pin(shareable.encode()), 'retained_research_html_pin': pin(research.encode()),
+        'share_cards_html_pin': pin(share_cards.encode()), 'retained_research_html_pin': pin(research.encode()),
         'saved_game_data_pin': pin(before_data), 'encoded_card_data_unchanged': True,
         'encoded_research_data_unchanged': True, 'new_source_requests': 0, 'new_fits': 0,
         'new_forecasts': 0, 'website_deployment_performed': False}

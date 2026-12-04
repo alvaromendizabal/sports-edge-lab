@@ -43,7 +43,7 @@
     "canonical_current_routes": [
       "/",
       "/index.html",
-      "/shareable.html",
+      "/share-cards.html",
       "/spread_totals.html"
     ],
     "canonical_public_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
@@ -79,7 +79,7 @@
         "version_number": 61
       }
     ],
-    "primary_game_board_route": "/shareable.html",
+    "primary_game_board_route": "/share-cards.html",
     "remote_main_checked": "d7cd304d028b5bdcdda9af051ba5846f972ffe5b",
     "remote_state_checked_at_utc": "2026-11-30T21:29:51.797207+00:00",
     "retained_research_board_route": "/spread_totals.html",
@@ -464,11 +464,11 @@
     },
     "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
     "summary_pin": {
-      "bytes": 8274663,
-      "sha256": "7fe9fdec040658783cd96c70b24a358625cff8640c687fb5430962c5de5b56f1"
+      "bytes": 8274648,
+      "sha256": "cc9105516cb809d786ece90bd690c76be5c175ca11b6bef99bbde9029a3bef3f"
     },
     "unqualified_current_week_games": 3,
-    "url": "shareable.html"
+    "url": "share-cards.html"
   },
   "latest_observed_attempt": {
     "evidence_sha256": "18d4f0f05342a0daf2ee3119675201d0e167b3311e1cba5a020dda70a34358e1",
@@ -1005,7 +1005,7 @@
   "product": "Spread & Totals",
   "public_native_contract_rows": 0,
   "public_projection": true,
-  "public_projection_sha256": "5b1058682b6bb650e330af9231269a91ff5217f37682d340b47967c8f294ae27",
+  "public_projection_sha256": "60b84fbae2c44c483e0467bb54dd5508282e7ca156cc7df6d9827cfa89384830",
   "publication_boundary": "NCAA selected all-game research outputs; no raw native quotes, provider arrays or candidate grids",
   "publication_history": [
     {

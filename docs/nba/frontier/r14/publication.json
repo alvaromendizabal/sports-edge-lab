@@ -21,333 +21,333 @@
     },
     {
       "path": "graphics/r14/2026-12-03_CLE_CHI_0022600338.png",
-      "bytes": 145414,
-      "sha256": "eb6ab05217ccd49cd884668e964a637532b1a308b0e524265b77a6f7f57b4daf"
+      "bytes": 146168,
+      "sha256": "06e680b1d3f8cca4dac730834ef786b1a8d5f1af02d7bad30e135dc82dbfa009"
     },
     {
       "path": "graphics/r14/2026-12-03_CLE_CHI_0022600338.svg",
-      "bytes": 6482,
-      "sha256": "62c6cadb612d367ad69ac925d2f85e956c1a10fc603682e88e15d9c43eb60f3b"
+      "bytes": 6484,
+      "sha256": "8b04e0ddbae42d944047bb3af2f5c01d2eee9a64f894a40940bcc268bd038f65"
     },
     {
       "path": "graphics/r14/2026-12-03_UTA_POR_0022600340.png",
-      "bytes": 149393,
-      "sha256": "d20a449306c6f582a4985cb87fdd6008cef368ca1db80e74b6def14e778cc562"
+      "bytes": 150108,
+      "sha256": "c5c4f83d59005506a56ccad1ef1ea4c85ef7d19586aee2ca15917d3ef263f7e7"
     },
     {
       "path": "graphics/r14/2026-12-03_UTA_POR_0022600340.svg",
-      "bytes": 6483,
-      "sha256": "ff1fdb1df809fd01c62378bc78603f56d3fdfb6d510642614a7c411c8dfd7394"
+      "bytes": 6485,
+      "sha256": "4996067eec63e0805ca7f3bfa2bfed9b411bd430a053d68466fb5daa31044cb8"
     },
     {
       "path": "graphics/r14/2026-12-03_WAS_MIA_0022600337.png",
-      "bytes": 147184,
-      "sha256": "5e59735640191334ddacf00416047051d454d2ca05cc6cc7947c21b34e52b209"
+      "bytes": 147940,
+      "sha256": "4b813c9ba78fa01d0e64d948a677ad0f20f70b3fbb48769e0e49f3f91a4fc1ec"
     },
     {
       "path": "graphics/r14/2026-12-03_WAS_MIA_0022600337.svg",
-      "bytes": 6462,
-      "sha256": "87a59403f69ac96cf8819f24971364ea90b91fd583a2e353007e60ae8040de74"
+      "bytes": 6464,
+      "sha256": "ec6c2ee44120b2d5ed95dc5178d1b5e44c830f9d07c31c377632a605bd61f8cc"
     },
     {
       "path": "graphics/r14/2026-12-03_daily_slate_01.png",
-      "bytes": 156113,
-      "sha256": "229e915e1dc04c5ea2b6ed94ef7aaba5eeae3b286be86eb1a5873aa8a40bbf21"
+      "bytes": 156870,
+      "sha256": "cfe58c6ca0b1c4a04d342c22270a284e957a386b7ba69d21af1f99ebc801de08"
     },
     {
       "path": "graphics/r14/2026-12-03_daily_slate_01.svg",
-      "bytes": 5739,
-      "sha256": "c036b0bd8c976488b2fc8ae666ddf9e736fdd150a6fcf897e7fa1563885a01dc"
+      "bytes": 5741,
+      "sha256": "9a2d966c41ff9fdf109eedfb5b703af3524c1a3fff819822d79e64477d0a1561"
     },
     {
       "path": "graphics/r14/2026-12-03_daily_slate_02.png",
-      "bytes": 105793,
-      "sha256": "59e0d283780bc0f44ccf1e6c0cf0085c682cfc430bffc723dda6e626c2fd53dc"
+      "bytes": 106585,
+      "sha256": "7d3b33b30e2dada50be67daf39ae2d03985614cf0f049b31df976f840b6b76bb"
     },
     {
       "path": "graphics/r14/2026-12-03_daily_slate_02.svg",
-      "bytes": 3816,
-      "sha256": "8ad77a1c5583cffe7aaac54cf3828ad9ffd2eb298aa5c628f297cf47fb38db20"
+      "bytes": 3818,
+      "sha256": "8b150246937d0caf91753f6768eafd9fcb6ff2664200342710449bd7874b2ca0"
     },
     {
       "path": "graphics/r14/2026-12-04_PHI_ATL_0022601202.png",
-      "bytes": 145689,
-      "sha256": "e6636ede0d072308bd8735792b783a75684495d596b9eda3f4cf5ae1f655be3e"
+      "bytes": 146457,
+      "sha256": "05b3ac64bf6568770696e87602707039a01e8e26cb8d2aff4971853c8229cd71"
     },
     {
       "path": "graphics/r14/2026-12-04_PHI_ATL_0022601202.svg",
-      "bytes": 6431,
-      "sha256": "d192898e8d155955839faa829123bdfd4cf47ed8ef954dbd75820a0838fc5ca8"
+      "bytes": 6433,
+      "sha256": "c0195780c70edc5b36b22556a2338730dbc4f04d9af2500d3873d43318e9c659"
     },
     {
       "path": "graphics/r14/2026-12-04_SAS_DAL_0022601203.png",
-      "bytes": 156029,
-      "sha256": "145a046dd4b636be1c77f4df8a04a510dbe3ad4e60af2e1438bd9df176ff2583"
+      "bytes": 156778,
+      "sha256": "2269a77c3d31bea898eee092c6745aea3a13e4a9eb1e6ed32fb7ac1641107523"
     },
     {
       "path": "graphics/r14/2026-12-04_SAS_DAL_0022601203.svg",
-      "bytes": 6442,
-      "sha256": "412191ff51bb2ec26d162bc9fe32d3871a776c313a455c8ecc829a51ac1f3cc8"
+      "bytes": 6444,
+      "sha256": "e1be2ffb6d42dd9ce6306bd754ab16491e7b1b49551457d8e1d148c4cb9bbd33"
     },
     {
       "path": "graphics/r14/2026-12-04_daily_slate_01.png",
-      "bytes": 182662,
-      "sha256": "5956d45bb94a86a0890c6485dd70be58d8f1f8fd1447b6d6f746af39ba0c21d7"
+      "bytes": 183421,
+      "sha256": "6062165984ad6dec6c529d95557f2b5ae564678c96e6a9a1a95a24d5193c5114"
     },
     {
       "path": "graphics/r14/2026-12-04_daily_slate_01.svg",
-      "bytes": 6947,
-      "sha256": "390b95202cc5c16d5943d80c5d716766ae55a1613e1bb2f19e68a0a70c80fee9"
+      "bytes": 6949,
+      "sha256": "71696098e23fb0f41d053ab6f2581312765cbdd2468d4b0ec466db1b748ea891"
     },
     {
       "path": "graphics/r14/2026-12-05_BOS_DET_0022601201.png",
-      "bytes": 153409,
-      "sha256": "02c0341bb5683b2616498f1981c0a9f816b37923e3a39c4c8ffe8f1a7f9c936a"
+      "bytes": 154160,
+      "sha256": "256294d881cda901accddf3f8ab941b5f159e6cbe1c5e23961b75cb4607e8659"
     },
     {
       "path": "graphics/r14/2026-12-05_BOS_DET_0022601201.svg",
-      "bytes": 6428,
-      "sha256": "5e58348219cf101bdf1cc783e0e9732fef642a60f1e0329e3243f4667823c1ac"
+      "bytes": 6430,
+      "sha256": "5bb0aab60521b3ed5349565e627c38125465176114a1bcb7ed85b8cc6b2f7212"
     },
     {
       "path": "graphics/r14/2026-12-05_MEM_POR_0022601204.png",
-      "bytes": 154369,
-      "sha256": "7468f2329b913309d7ba9cafe17baecfcaeba49c284bd1ea9d9fe6b08d5e4cbe"
+      "bytes": 155131,
+      "sha256": "60d86ca6823bae65762b3633d71dcc0d81a572efc805a3b6b33d49dff225e3cb"
     },
     {
       "path": "graphics/r14/2026-12-05_MEM_POR_0022601204.svg",
-      "bytes": 6464,
-      "sha256": "379e6809975fb5cdb63386b431bc999fec97a9210a4e452e4cd4d495d92fa37f"
+      "bytes": 6466,
+      "sha256": "e702e87a185e289c6564530433803b225b6f92dfea30fceb96983a73000ccfc5"
     },
     {
       "path": "graphics/r14/2026-12-05_daily_slate_01.png",
-      "bytes": 188659,
-      "sha256": "244d3993b3baef48c4ee52216443695f8c0b03611bf6a1b2e403cd968d2013ea"
+      "bytes": 189421,
+      "sha256": "aff49efa6f8ee8c51b3c13612a15d1facc7493ecf7021bc677cc1e3cdb25252d"
     },
     {
       "path": "graphics/r14/2026-12-05_daily_slate_01.svg",
-      "bytes": 6953,
-      "sha256": "ab2cb6ccc022841da22d51bb065f42d2ffd5f13360a5d96805417048f3c82282"
+      "bytes": 6955,
+      "sha256": "eb19105acfeb32926623dcfba9cd5e616cae7a5bdbc3b0f40efd8b933026460e"
     },
     {
       "path": "graphics/r14/2026-12-06_LAC_MIN_0022601209.png",
-      "bytes": 150184,
-      "sha256": "905ca3b1a26d80690e44ec20d665be4d2e9628e236d3a73fc7e5c255c611eec5"
+      "bytes": 150943,
+      "sha256": "e4b77ba02565c3c94cf42a87c1a2d588947b5b7c5ccd1c03efdbacd1dddf4246"
     },
     {
       "path": "graphics/r14/2026-12-06_LAC_MIN_0022601209.svg",
-      "bytes": 6516,
-      "sha256": "38f9133a771fae853a8d36459f5a028a36ae369aff08e2f7980144520a589ce2"
+      "bytes": 6518,
+      "sha256": "cda8bce3653bdd86de684827b60c1c850e744dd25a00f9e4b81005e7336f52bd"
     },
     {
       "path": "graphics/r14/2026-12-06_LAL_OKC_0022601210.png",
-      "bytes": 148674,
-      "sha256": "e3d281f9d96f9d773e183fcdc83642163903e6cccbc0dd6b2303878e80461cd4"
+      "bytes": 149410,
+      "sha256": "c4598685ecb7bf8e1b0ffe1f1751ee9803f844ee852a983880949779e6b5fa6c"
     },
     {
       "path": "graphics/r14/2026-12-06_LAL_OKC_0022601210.svg",
-      "bytes": 6505,
-      "sha256": "10f6601ccfa32bdde96c275080aad0a0d99a8949a3fcd64fc823569646beaeb3"
+      "bytes": 6507,
+      "sha256": "29f525e5c2f4a618a18bfe206f28dfe3a513c84ac81d23c2ff4d0065f28612fe"
     },
     {
       "path": "graphics/r14/2026-12-06_MIL_UTA_0022601206.png",
-      "bytes": 141116,
-      "sha256": "6037e2172abed0e38c1a626e0e2e2c54cba7d7d4f13c5124f7660241e5c3f652"
+      "bytes": 141883,
+      "sha256": "d1de372d7c1098498cdacbb32aa446609078941e1d550f119feaddb127d4443d"
     },
     {
       "path": "graphics/r14/2026-12-06_MIL_UTA_0022601206.svg",
-      "bytes": 6448,
-      "sha256": "e494f4206576900cb73c9ccd79448921914bc180251a1d6262cf98851853a836"
+      "bytes": 6450,
+      "sha256": "88ba49cf892ae61937a87800624bf3df70614b207222703652758c9f65982f87"
     },
     {
       "path": "graphics/r14/2026-12-06_ORL_CLE_0022601207.png",
-      "bytes": 145863,
-      "sha256": "0d0337a6b5790cf950f259a526ffac3f6c40d43415e4b8a38cd0022bd5ce1b85"
+      "bytes": 146616,
+      "sha256": "31c9890ab096b13ca2ed48906349981a448c4bdbfe26c00aa05d14a4de3ee7a5"
     },
     {
       "path": "graphics/r14/2026-12-06_ORL_CLE_0022601207.svg",
-      "bytes": 6482,
-      "sha256": "bf4537ea937f00b323738f6bfef1761a116fd1351a2b9b8a268962cfd6f02c28"
+      "bytes": 6484,
+      "sha256": "1bb8e0ee7f06e423daffc14b474592507287f95689d8e9717247ec8a5ac0aee9"
     },
     {
       "path": "graphics/r14/2026-12-06_PHX_HOU_0022601205.png",
-      "bytes": 146012,
-      "sha256": "41de5981187f302ee378dcd4b28f87467e191fff1d13605e83dc8f078a3d3674"
+      "bytes": 146764,
+      "sha256": "a9fb9fb36657d0a95511420296911f65aaa0c1e55dd7a694827001d692121be4"
     },
     {
       "path": "graphics/r14/2026-12-06_PHX_HOU_0022601205.svg",
-      "bytes": 6464,
-      "sha256": "2ed0389b13e7276917fc2deb014ed50b673be143df4b2d0fe62184eaa4672c40"
+      "bytes": 6466,
+      "sha256": "2f9cd6a2af110ebd166a02df2210e9069d6852e3447e4cbcdb0a5f6d6f8a065b"
     },
     {
       "path": "graphics/r14/2026-12-06_SAC_DEN_0022601211.png",
-      "bytes": 147803,
-      "sha256": "aac8c3d5bb6b3333ff3ef8a191be4491a12ccce4a365eb8469eba2f5c50ad2fe"
+      "bytes": 148551,
+      "sha256": "bf84d30ff1212d89350d2aa92253d078fca4d40fbffb7a8f7c8b8b48a051a153"
     },
     {
       "path": "graphics/r14/2026-12-06_SAC_DEN_0022601211.svg",
-      "bytes": 6472,
-      "sha256": "74f2edd934b573887ddb8013aa88d8ce53c571d59f9db9b32682cf52b0fed4dd"
+      "bytes": 6474,
+      "sha256": "bde47434fd287ca38ebdce6e180f997d94b05948722c40c79461e48fbe34763b"
     },
     {
       "path": "graphics/r14/2026-12-06_WAS_NYK_0022601208.png",
-      "bytes": 154780,
-      "sha256": "6523e2dfe533212b2e602c187a354cb5fa0616071af907c6affdd9a471e88e6a"
+      "bytes": 155534,
+      "sha256": "023ba030713f50e0084a23fd501764b716c5e0e51a0b282c3b652b6063643c10"
     },
     {
       "path": "graphics/r14/2026-12-06_WAS_NYK_0022601208.svg",
-      "bytes": 6482,
-      "sha256": "2a4a9c68715339edd277a3b79f2ef98dc882ed73b8a722d6804df4d03c7c5b38"
+      "bytes": 6484,
+      "sha256": "d09b76ec3fd25fcad0d0d8754efabc2f08ef6325c0efacfe76a18d537f7d6089"
     },
     {
       "path": "graphics/r14/2026-12-06_daily_slate_01.png",
-      "bytes": 155658,
-      "sha256": "b5cdaec954a257ed81577d45c6181160da663f132745248bde7ebb84c74529d0"
+      "bytes": 156417,
+      "sha256": "4aba5767234b2d27c35ffd5917e7f823f0a8e2feaf84b32b9842b6de6ac50c78"
     },
     {
       "path": "graphics/r14/2026-12-06_daily_slate_01.svg",
-      "bytes": 5733,
-      "sha256": "9904f6a304acc790625f30b4da24edcd19f1a08b7ed170c328d482904991ef0a"
+      "bytes": 5735,
+      "sha256": "fc8338a859969e787df0cad4e160fbdae1d76162f43acdd2eddf3fd3a787989a"
     },
     {
       "path": "graphics/r14/2026-12-06_daily_slate_02.png",
-      "bytes": 158556,
-      "sha256": "988266c91c35feb6e2537dc589d213d5dbd0a2ed48084eaa108ec67613fa772b"
+      "bytes": 159320,
+      "sha256": "dd22ccfb5adf43a5aa303d2d84e0a7b93a896349eec93942eba7cac30712fa0c"
     },
     {
       "path": "graphics/r14/2026-12-06_daily_slate_02.svg",
-      "bytes": 5733,
-      "sha256": "18aae440841cd1de1539151feccec35f467734f0fd040bc3de1240ee0c9a060b"
+      "bytes": 5735,
+      "sha256": "6a31a5db2447d443ed9d483ee5c02baa28647b053f98c7ea16f8df7ded2fbab5"
     },
     {
       "path": "graphics/r14/2026-12-06_daily_slate_03.png",
-      "bytes": 156536,
-      "sha256": "ae3f461673552b5e845062da8692df2b9052178ea76f8a4473fc71b70305451f"
+      "bytes": 157290,
+      "sha256": "cd88385188bb4a0dd6bf723898f297f75ba993689006f707fa5c3bfe2141a6a8"
     },
     {
       "path": "graphics/r14/2026-12-06_daily_slate_03.svg",
-      "bytes": 5733,
-      "sha256": "0d4a32e3ac334474b3f7f2528094f2821c6464ed649560bc9a8b6ac060dafffe"
+      "bytes": 5735,
+      "sha256": "e9c520eabd889f83bf872a080d8c988a252e20b54696683a8e4b4cae0246cb41"
     },
     {
       "path": "graphics/r14/2026-12-06_daily_slate_04.png",
-      "bytes": 103454,
-      "sha256": "3ee726965b014937c33e2992bafa87ef469975f5732adeafe99277ca9404a4c5"
+      "bytes": 104255,
+      "sha256": "a00bd0d4faa28ea67893ba276d5ea288b22c4aa7a6b2909558eb72d172ba2995"
     },
     {
       "path": "graphics/r14/2026-12-06_daily_slate_04.svg",
-      "bytes": 3810,
-      "sha256": "cff72138eebdf84e619b1a7677d33dcc65d09a82430cd7e8558402b67bcc1f83"
+      "bytes": 3812,
+      "sha256": "c88fd432937692c495f03d5d9447a26410324fef7fe832f8ba48ee70c7705c7f"
     },
     {
       "path": "graphics/r14/2026-12-07_BKN_CHI_0022601214.png",
-      "bytes": 143607,
-      "sha256": "a8c06b9853a1445f8eccd7f7ecc7109d597891349bac2f49de258208f8e88164"
+      "bytes": 144376,
+      "sha256": "61c67551a35823306920a9b7124a2dfe0635fd53daa9541824de06a6f861240d"
     },
     {
       "path": "graphics/r14/2026-12-07_BKN_CHI_0022601214.svg",
-      "bytes": 6458,
-      "sha256": "337d98edb797da66df015574d078aeb3895067ca90064e68f148512c2e9c463d"
+      "bytes": 6460,
+      "sha256": "e135fb58ffcd70b996c9f39ed42dd1ed848fb4581de4796ac474b7f0a29cc044"
     },
     {
       "path": "graphics/r14/2026-12-07_CHA_TOR_0022601213.png",
-      "bytes": 150229,
-      "sha256": "f9c69f40904129abf6116bbc582b1fef32f45703f81fd9f805749900b26f7c05"
+      "bytes": 150999,
+      "sha256": "008574ea2b91d817bd7f9ba9e55a3da59a6c1504a61b1174683dd47c6ea1612a"
     },
     {
       "path": "graphics/r14/2026-12-07_CHA_TOR_0022601213.svg",
-      "bytes": 6478,
-      "sha256": "1255660a8f72db9adc9240f78f79f14ce21939f3ea2a823358874fad8fd5649d"
+      "bytes": 6480,
+      "sha256": "ce04e92b936a3899e6c3970bebf46609d4a11e25dee95828a8295bd8752ba43e"
     },
     {
       "path": "graphics/r14/2026-12-07_GSW_NOP_0022601215.png",
-      "bytes": 151980,
-      "sha256": "6532aae00e94a1380a0f08ce3ec933f0e72ce15cc6a02c2035551309e905a931"
+      "bytes": 152755,
+      "sha256": "67a6200c545bb109c80b5e3b5a282d212938db9fb4f0993bb89d3a29d5a6ac06"
     },
     {
       "path": "graphics/r14/2026-12-07_GSW_NOP_0022601215.svg",
-      "bytes": 6511,
-      "sha256": "4732af37798dad1fba8aeced19f7cfabe1018a59d1f77f5df49d64e1980f3f20"
+      "bytes": 6513,
+      "sha256": "80974a5a4631e60ab59e8278e5dffcf8b979269099caeafd7c7834462e7617cf"
     },
     {
       "path": "graphics/r14/2026-12-07_MIA_IND_0022601212.png",
-      "bytes": 141791,
-      "sha256": "c28b70fbdbc91b45cd17ae94e91f3de1ebac48d0e64fbc34866318eaeb4d99ce"
+      "bytes": 142563,
+      "sha256": "7d6397ee74edafabc2a986b4e0ea35dad36c477b8ba54fbb35c62d3e86cb0bc5"
     },
     {
       "path": "graphics/r14/2026-12-07_MIA_IND_0022601212.svg",
-      "bytes": 6449,
-      "sha256": "d92bdc84bef56c61562c763c45e9375f8953d51c4da9181891f521d8fbc765b2"
+      "bytes": 6451,
+      "sha256": "84e1ac52bfa4da53fe0f03fdd7453973532157ff1064825ae2faef30b8014d6b"
     },
     {
       "path": "graphics/r14/2026-12-07_daily_slate_01.png",
-      "bytes": 157199,
-      "sha256": "3518a14907e7cffa255ee9c318e16a6b69d35e06cfab16dc03dfcfc351a5a0db"
+      "bytes": 157951,
+      "sha256": "dd822ec531e277e9361b5024fb8897921ad18407ae70db918b72e22263017a8a"
     },
     {
       "path": "graphics/r14/2026-12-07_daily_slate_01.svg",
-      "bytes": 5732,
-      "sha256": "0820743d09d6569cc7094fb793ddab3accab05c08d2990aebedd6c0ff849828d"
+      "bytes": 5734,
+      "sha256": "4566ddbbd16342a16cabce15b03610545d423e9a03c25eea1c48be8b2cbdb1b1"
     },
     {
       "path": "graphics/r14/2026-12-07_daily_slate_02.png",
-      "bytes": 154619,
-      "sha256": "68240e1e56d4540353ac9b1417a58457a54dedc35d0ee8213cac554faf5bdf17"
+      "bytes": 155375,
+      "sha256": "4ebd93389d6769c3e7075462c4ee4e0949bdd62fd7b68b32c4eae84b4c4c016a"
     },
     {
       "path": "graphics/r14/2026-12-07_daily_slate_02.svg",
-      "bytes": 5732,
-      "sha256": "365003f33c0e51be35742a4b11dfbf0bcfea04eea3e50726f2ea8b8075181092"
+      "bytes": 5734,
+      "sha256": "3f2cebc8246670dbf0edce98fd0ff0ec660171cf767ea2146b48ddce20e97387"
     },
     {
       "path": "graphics/r14/2026-12-08_TBD_TBD_0022601229.png",
-      "bytes": 99816,
-      "sha256": "7f3f289afbf975533710dedbfeccb4b8cb569e57dc10352a3d0e27b70288e0e1"
+      "bytes": 100633,
+      "sha256": "c0ccb749c97378536da0f992a7cd0fdde9206693fbfd86d788f7faaa99fd24f6"
     },
     {
       "path": "graphics/r14/2026-12-08_TBD_TBD_0022601229.svg",
-      "bytes": 3994,
-      "sha256": "de05f1f900e4636b80fdd181cd1bdb0c4678203b37fe65214ddc85998904af96"
+      "bytes": 3996,
+      "sha256": "59ce789a6b8d5ed238dbeb850ccfdeb98400459d8c38bba7e090c681c4edca60"
     },
     {
       "path": "graphics/r14/2026-12-08_TBD_TBD_0022601230.png",
-      "bytes": 99816,
-      "sha256": "7f3f289afbf975533710dedbfeccb4b8cb569e57dc10352a3d0e27b70288e0e1"
+      "bytes": 100633,
+      "sha256": "c0ccb749c97378536da0f992a7cd0fdde9206693fbfd86d788f7faaa99fd24f6"
     },
     {
       "path": "graphics/r14/2026-12-08_TBD_TBD_0022601230.svg",
-      "bytes": 3994,
-      "sha256": "de05f1f900e4636b80fdd181cd1bdb0c4678203b37fe65214ddc85998904af96"
+      "bytes": 3996,
+      "sha256": "59ce789a6b8d5ed238dbeb850ccfdeb98400459d8c38bba7e090c681c4edca60"
     },
     {
       "path": "graphics/r14/2026-12-08_daily_slate_01.png",
-      "bytes": 112731,
-      "sha256": "ed16c8007c730e2fc625cd59fc35761ce70a509da1a2555bc121055f788ff8bf"
+      "bytes": 113493,
+      "sha256": "97ae759c0a2875c6208e288621cbe14fddf3eb3d93c8c4ab7e8b8d7ab796424d"
     },
     {
       "path": "graphics/r14/2026-12-08_daily_slate_01.svg",
-      "bytes": 4069,
-      "sha256": "f7b65227d2b00f54200c5da9d801c19a667555a671b8733d3595a71984f8f248"
+      "bytes": 4071,
+      "sha256": "f47b80610d9d912bb515df18ca36301a8b346a764854ff090eb00c8cbfffdf6e"
     },
     {
       "path": "graphics/r14/NBA_R13_Recovered_Dec3-9_R14_6ec2e6ae5b06.zip",
-      "bytes": 4180526,
-      "sha256": "b2409e2058725b4653c07c15e517c76095d564926d7bb15a0fd4e8e7919e1535"
+      "bytes": 4222289,
+      "sha256": "9ccbd2c5f53a1b65f3284325b4b477b85410ee32c8bb4121649c4bdd3cf8f9ad"
     },
     {
       "path": "graphics/r14/index.html",
-      "bytes": 14220,
-      "sha256": "427f80bce8c92d9eeaf453c4bee4491ad6ea7a06114a8e398e0ea264f9d3834b"
+      "bytes": 14224,
+      "sha256": "fefacdb8be31c1c1d6605fcfc1126fbcc67c3e25f0ec89a5ca3a88191330e3f0"
     },
     {
       "path": "graphics/r14/manifest.json",
-      "bytes": 18188,
-      "sha256": "e01fc11ed3bfea5ac88ba710b0b35718fbc8558488aaae3d938ace506e786c40"
+      "bytes": 18192,
+      "sha256": "abf382c07c0e7e4ec67bebaf0e9ca46c7cac56ef677b0836f61f103243535a35"
     },
     {
       "path": "index.html",
-      "bytes": 1386208,
-      "sha256": "7f12c5d266ae30896b97b159a5c93d47826467005272a86231a10af0d5259b00"
+      "bytes": 1386196,
+      "sha256": "00a81b4a7b8e245cb5a865e4f3a35f3d5468c1c50bf674c1257f84e6a2da132a"
     },
     {
       "path": "preparation_status.json",

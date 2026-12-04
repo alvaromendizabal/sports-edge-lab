@@ -22,16 +22,15 @@ class LandingRoutes(unittest.TestCase):
                 if tag == 'a':
                     self.links.add(dict(attrs).get('href'))
         links = Links(); links.feed(owner.decode())
-        self.assertTrue({'men.html', 'women.html', 'shareable.html'} <= links.links)
-        for name in ('men.html', 'women.html', 'shareable.html', LEGACY_LANDING.name):
+        self.assertTrue({'men.html', 'women.html', 'share-cards.html'} <= links.links)
+        for name in ('men.html', 'women.html', 'share-cards.html', LEGACY_LANDING.name):
             self.assertTrue((CURRENT_LANDING.parent/name).is_file(), name)
 
-    def test_archived_landing_keeps_exact_authorized_branding_redacted_blob(self):
+    def test_archived_landing_matches_the_reviewed_share_card_presentation(self):
         body = LEGACY_LANDING.read_bytes()
-        # Authorized privacy edit changes branding only; scientific data retained.
-        self.assertEqual(len(body), 4905225)
+        self.assertEqual(len(body), 4905223)
         self.assertEqual(hashlib.sha1(b'blob '+str(len(body)).encode()+b'\0'+body).hexdigest(),
-                         'cada0828f27ec035738ed51455701f58cd1a5e16')
+                         'f7b1907211215e3b71fbc4cace2aab8cf0cc7a4e')
 
     def test_historical_generator_and_owner_landing_keep_separate_exact_outputs(self):
         import build_dashboard

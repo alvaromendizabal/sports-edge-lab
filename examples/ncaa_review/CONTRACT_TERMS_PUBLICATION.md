@@ -87,12 +87,12 @@ python3 -m examples.ncaa_review.enrich_contract_terms \
   --input-native-html-sha256 "$OWNER_NATIVE_CARDS_HTML_SHA256" \
   --output-folder "$NEW_TERMS_REVIEW_FOLDER"
 
-python3 -m examples.ncaa_review.render_owner_shareable \
+python3 -m examples.ncaa_review.render_owner_share_cards \
   --input-native-html "$NEW_TERMS_REVIEW_FOLDER/native.enriched.html" \
   --output-folder "$NEW_PRESENTATION_FOLDER"
 ```
 
-The enrichment folder must be new. It receives `shareable.enriched.json`, optional
+The enrichment folder must be new. It receives `share_cards.enriched.json`, optional
 `native.enriched.html`, and `contract_terms_enrichment_report.json` with input and
 output pins, each join decision, unavailable reasons and zero fit/forecast/network
 counts. The original files remain intact. The existing rendering bridge copies

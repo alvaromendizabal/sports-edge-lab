@@ -19,7 +19,7 @@ Release qualification was recorded at **6:10 p.m. Pacific**. Final package verif
 
 ## December 3 — recovered R13 current-season board
 
-[Recovered R13 game board](../../../docs/nba/current-r13/index.html) · [Shareable phone cards](../../../docs/nba/current-r13/shareable/index.html)
+[Recovered R13 game board](../../../docs/nba/current-r13/index.html) · [Shareable phone cards](../../../docs/nba/current-r13/share-cards/index.html)
 
 The separately published R13 frozen-model application now covers **all 321 completed games**, **18 resolved upcoming fixtures for December 3–9 Pacific**, and the full **1,226-game retained manifest**. Two additional known NBA Cup fixture identities await team resolution; future schedule completeness is not proved. Recovered final scores grade saved winner labels without model selection or refitting. Every forecast remains a **reconstruction with prior test exposure and a null original issue time**. Four nominal horizons are available, with authentic cached Kalshi contracts and explicit missing or unqualified price coverage. R14 remains qualified preparation, not an executed new research campaign.
 
@@ -40,7 +40,7 @@ R13's **1,065,528,988-byte return** was reconstructed and verified from **two pa
 
 R14 registers **284 configurations: 228 retained frontier configurations plus 56 player/availability configurations**. Registration counts are not completed experiments. Canonical selection still uses 2024–25 and 2025–26 only; separate 2026–27 exploratory optimization remains selection-exposed. The hard worker ceiling is 42, the compute guard remains USD 200, and the total wall limit is 24 hours with publication time reserved.
 
-**The public game forecasts remain the saved R11 projection: 311 completed games within 1,226 observed identities.** R13 has recovered a newer 321-completed-game source census; this operational update does not substitute unprojected R13 values, reissue forecasts or change any saved probability, market, score or source clock. Existing Shareable cards remain dated R11 projections. Complete current market coverage, current seven-day forecasts and new objective champions require separately verified scientific output.
+**The public game forecasts remain the saved R11 projection: 311 completed games within 1,226 observed identities.** R13 has recovered a newer 321-completed-game source census; this operational update does not substitute unprojected R13 values, reissue forecasts or change any saved probability, market, score or source clock. Existing Share cards remain dated R11 projections. Complete current market coverage, current seven-day forecasts and new objective champions require separately verified scientific output.
 <!-- NBA DECEMBER 3 R14 STATUS END -->
 
 
