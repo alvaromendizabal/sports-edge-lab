@@ -255,3 +255,60 @@ test('verified weekly market rankings use selected side probability and the orig
  assert.deepEqual(B.weeklyRanks(source,'ncaam','spread','').map(x=>x.event_id),['fixture-high','fixture-low']);
  assert.deepEqual(B.weeklyRanks(source,'ncaam','total',''),[]);
 });
+
+test('verified schedule updates preserve all issued clocks and selections while showing the revised Pacific time',()=>{
+ const dir=path.join(__dirname,'../../docs/ncaa');
+ const status=JSON.parse(fs.readFileSync(path.join(dir,'owner_execution_status.json')));
+ const raw=JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(dir,status.observed_board.path))));
+ const records=Object.entries(status.schedule_revisions.owners).flatMap(([owner,rows])=>rows.map(change=>({owner,change})));
+ const updated=B.withScheduleRevisions(raw,status.schedule_revisions,status.observed_board.sha256);
+ assert.equal(updated.games.length,raw.games.length);
+ for(const {owner,change} of records){
+  const before=raw.games.find(g=>g.event_id===change.event_id),after=updated.games.find(g=>g.event_id===change.event_id);
+  assert.equal(after.event_time,before.event_time); assert.equal(before.schedule_revision,undefined);
+  assert.equal(after.research_context,before.research_context);assert.equal(after.kalshi_positions,before.kalshi_positions);
+  assert.equal(B.scheduleTime(after),change.current_tipoff);
+  const markup=B.cardHtml(after,updated,owner);
+  assert.ok(markup.includes(B.eventTime(change.current_tipoff))&&markup.includes(B.eventTime(change.issued_tipoff))&&markup.includes(B.pacificClock(change.source_observed_at)));
+  const day=B.pacificDay(after);
+  assert.ok(B.rowsFor(updated,owner,{view:'issued',date:day}).some(g=>g.event_id===change.event_id));
+  assert.equal(B.rowsFor(updated,owner,{date:'1900-01-01'}).length,0);
+ }
+});
+
+test('schedule date filters cross Los Angeles midnight and preserve frozen seven-day eligibility separately',()=>{
+ const owner='ncaaw',other='ncaam',id='ncaaw:espn:event:fixture';
+ const original={league:owner,event_id:id,home_team:'Home',away_team:'Away',event_time:'2026-12-06T07:45:00Z',
+   source_observed_at:'2026-12-04T16:00:00Z',this_week_pacific:true};
+ const frame={schema:'sel.ncaa.r58.all_game_cards.v1',product:'Spread & Totals',week:{start_utc:'2026-11-29T08:00:00Z',end_utc:'2026-12-06T08:00:00Z'},games:[original]};
+ const change={event_id:id,away_team:'Away',home_team:'Home',issued_tipoff:original.event_time,current_tipoff:'2026-12-06T08:00:00Z',source:'ESPN schedule',source_sha256:'f'.repeat(64),source_observed_at:'2026-12-04T17:00:00Z'};
+ const ref='a'.repeat(64);const meta={board_sha256:ref,owners:{[owner]:[change]}};
+ const updated=B.withScheduleRevisions(frame,meta,ref);
+ assert.equal(B.rowsFor(frame,owner,{date:'2026-12-05'}).length,1);
+ assert.equal(B.rowsFor(updated,owner,{date:'2026-12-05'}).length,0);
+ assert.equal(B.rowsFor(updated,owner,{date:'2026-12-06'}).length,1);
+ assert.equal(B.rowsFor(frame,owner,{view:'week'}).length,1);
+ assert.equal(B.rowsFor(updated,owner,{view:'week'}).length,0);
+ assert.equal(updated.games[0].this_week_pacific,true);
+ assert.throws(()=>B.withScheduleRevisions(frame,meta,'b'.repeat(64)),/source board/);
+ assert.throws(()=>B.withScheduleRevisions(frame,{...meta,owners:{[other]:[change]}},ref),/identity/);
+ assert.throws(()=>B.withScheduleRevisions(frame,{...meta,owners:{[owner]:[change,change]}},ref),/identity/);
+});
+
+test('later retimed winner retains both original records and adds only the newly issued primary',()=>{
+ const dir=path.join(__dirname,'../../docs/ncaa'),s=JSON.parse(fs.readFileSync(path.join(dir,'owner_execution_status.json')));
+ const raw=JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(dir,s.observed_board.path))));
+ const owner='ncaaw',updates=s.schedule_revisions,dated=updates.owners[owner].find(x=>x.winner_supplement),supplement=dated.winner_supplement;
+ const view=B.withScheduleRevisions(raw,updates,s.observed_board.sha256),after=view.games.find(g=>g.event_id===dated.event_id);
+ const before=raw.games.find(g=>g.event_id===dated.event_id),base=B.weeklyRanks(raw,owner,'winner','');
+ assert.equal(before.research_context,after.research_context);assert.equal(before.research_context.primary_market_selections?.winner,undefined);
+ assert.equal(B.weeklyRanks(view,owner,'winner','').length,base.length+1);
+ assert.equal(new Set(B.weeklyRanks(view,owner,'winner','').map(g=>g.event_id)).size,base.length+1);
+ assert.match(B.researchPanel(view,owner),/169 of 278 games and 338 propositions/);
+ const card=B.cardHtml(after,view,owner);
+ assert.ok(card.includes(B.pacificClock(supplement.selection.issued_at))&&card.includes(B.pacificClock(before.research_context.pregame_issue.issue_time)));
+ assert.ok(card.includes(supplement.selection.proposition)&&card.includes('89.3%'));
+ assert.ok(!card.includes('Kalshi binary winner market unavailable'));
+ const bad=structuredClone(updates);bad.owners[owner].find(x=>x.winner_supplement).winner_supplement.selection.issued_at=dated.current_tipoff;
+ assert.throws(()=>B.withScheduleRevisions(raw,bad,s.observed_board.sha256),/issue clocks/);
+});

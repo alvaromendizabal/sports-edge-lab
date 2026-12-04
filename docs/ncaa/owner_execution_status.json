@@ -10,14 +10,15 @@
     "Verified checkpoint recovery and per-stage progress"
   ],
   "evidence_scope": "FINAL_READ_ONLY_OWNER_OBSERVATION_AND_SOURCE_BOUND_NATIVE_QUALIFICATION",
-  "evidence_verified_at_utc": "2026-12-04T21:53:35.971376+00:00",
+  "evidence_verified_at_utc": "2026-12-04T22:41:56.584600+00:00",
   "final_owner_observation": {
-    "active_selected_owner_processes": 2,
-    "observed_at_utc": "2026-12-04T21:53:35.971376+00:00",
+    "basis": "Two selected-owner heartbeats captured within 45 seconds of the native observation.",
+    "observed_at_utc": "2026-12-04T22:19:43.753931+00:00",
     "owner_research_mutations": 0,
+    "owners_reporting_active_heartbeat": 2,
     "processes_signaled": 0,
-    "receipt_bytes": 1576,
-    "receipt_sha256": "49fbfcb1c66d380b9651cda5b4a93c3aa551e02e2c90d23aa8c2a04177ecface",
+    "receipt_bytes": 98302,
+    "receipt_sha256": "c2ca93cd7248c15b9e7b9cc2ec6569944fd1814181d4818a992cd89e561899f6",
     "replacement_main_runs_observed": 2
   },
   "observed_board": {
@@ -70,10 +71,10 @@
   "owners": {
     "ncaam": {
       "campaign": {
-        "asof_utc": "2026-12-04T21:53:35.971376+00:00",
-        "evidence_sha256": "49fbfcb1c66d380b9651cda5b4a93c3aa551e02e2c90d23aa8c2a04177ecface",
+        "asof_utc": "2026-12-04T22:19:43.753931+00:00",
+        "evidence_sha256": "c2ca93cd7248c15b9e7b9cc2ec6569944fd1814181d4818a992cd89e561899f6",
         "main_runs": 1,
-        "owner_scientific_fit_credit": 60,
+        "owner_scientific_fit_credit": 71,
         "release": "NCAA_V13_FRONTIER_R05",
         "result_receipt_available": false,
         "run_id": "run_20261204T213552Z_25387db0",
@@ -331,11 +332,27 @@
       "label": "NCAA men",
       "latest_owner_attempt": {
         "both_track_returns_verified": false,
+        "canonical_fit_occupancy": {
+          "admitted_core_seconds": 2084.4919632409,
+          "complete_positive_capacity_interval": true,
+          "durably_completed_new_fits": 40,
+          "fit_cpu_occupancy": 0.8063056869299913,
+          "full_requested_capacity_pass": false,
+          "measured_fit_cpu_seconds": 1680.737724321,
+          "positive_capacity_measured_seconds": 181.76152955999714,
+          "reason": "SAFE_LEASE_BELOW_REQUESTED_CAPACITY; FULL_REQUESTED_CAPACITY_NOT_PROVED",
+          "requested_cores": 16,
+          "required_fit_cpu_occupancy": 0.75,
+          "required_interval_seconds": 180.0,
+          "status": "CONDITIONAL_RESOURCE_BOUND_REAL_SCIENCE",
+          "zero_admission_paused_seconds": 56.48234661600145
+        },
         "completed_at_utc": null,
-        "evidence_sha256": "49fbfcb1c66d380b9651cda5b4a93c3aa551e02e2c90d23aa8c2a04177ecface",
-        "fit_count_basis": "Most recent observed scientific heartbeat. Final execution receipt pending.",
+        "evidence_sha256": "c2ca93cd7248c15b9e7b9cc2ec6569944fd1814181d4818a992cd89e561899f6",
+        "fit_count_basis": "Cumulative owner heartbeat after the canonical gate. The gate's completion count covers its separate measurement window.",
+        "heartbeat_at_utc": "2026-12-04T22:19:33.140Z",
         "new_calibrations": 0,
-        "new_scientific_fits": 60,
+        "new_scientific_fits": 71,
         "owner": "ncaam",
         "owner_main_launched": true,
         "release": "NCAA_V13_FRONTIER_R05",
@@ -343,8 +360,8 @@
         "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "started_at_utc": "2026-12-04T21:35:52+00:00",
         "status": "RUNNING",
-        "status_observed_at_utc": "2026-12-04T21:53:35.971376+00:00",
-        "status_summary": "The owner launched R05. At the recorded observation, canonical fits was active at stage 8 of 15. The heartbeat recorded 96 of 1,476 jobs resolved and 12 running.",
+        "status_observed_at_utc": "2026-12-04T22:19:43.753931+00:00",
+        "status_summary": "The canonical fits stage was active (8 of 15). The run had completed 71 new fits and 0 calibrations. The canonical phase used 80.63% of admitted CPU over 181.76 seconds. It met the 75% requirement at the smaller resource allocation.",
         "verified_returns": []
       },
       "owner": "ncaam",
@@ -470,10 +487,10 @@
     },
     "ncaaw": {
       "campaign": {
-        "asof_utc": "2026-12-04T21:53:35.971376+00:00",
-        "evidence_sha256": "49fbfcb1c66d380b9651cda5b4a93c3aa551e02e2c90d23aa8c2a04177ecface",
+        "asof_utc": "2026-12-04T22:19:43.753931+00:00",
+        "evidence_sha256": "c2ca93cd7248c15b9e7b9cc2ec6569944fd1814181d4818a992cd89e561899f6",
         "main_runs": 1,
-        "owner_scientific_fit_credit": 0,
+        "owner_scientific_fit_credit": 33,
         "release": "NCAA_V13_FRONTIER_R05",
         "result_receipt_available": false,
         "run_id": "run_20261204T215050Z_33dbdddc",
@@ -725,11 +742,32 @@
       "label": "NCAA women",
       "latest_owner_attempt": {
         "both_track_returns_verified": false,
+        "canonical_fit_occupancy": {
+          "admitted_core_seconds": 392.1098414409935,
+          "canonical_fits_after_drain": 19,
+          "complete_positive_capacity_interval": true,
+          "drained_at": "2026-12-04T22:10:20.474Z",
+          "durably_completed_new_fits": 19,
+          "fit_cpu_occupancy": 0.4763630527266644,
+          "full_requested_capacity_pass": false,
+          "last_observed_before_gate_stop_at": "2026-12-04T22:09:57.205Z",
+          "last_observed_fits_before_gate_stop": 15,
+          "measured_fit_cpu_seconds": 186.786641073,
+          "positive_capacity_measured_seconds": 181.8237348250259,
+          "reason": "MEASURED_FIT_CPU_BELOW_75_PERCENT_OF_SAFELY_ADMITTED_CAPACITY",
+          "requested_cores": 16,
+          "required_fit_cpu_occupancy": 0.75,
+          "required_interval_seconds": 180.0,
+          "status": "FAILED_FIT_CPU_OCCUPANCY_BELOW_75_PERCENT",
+          "trace_sha256": "f8431d9cbadcadb6cf56cc31dcad813483ae1726e23eaf572fbbb87cd748b2e8",
+          "zero_admission_paused_seconds": 244.0225939429656
+        },
         "completed_at_utc": null,
-        "evidence_sha256": "49fbfcb1c66d380b9651cda5b4a93c3aa551e02e2c90d23aa8c2a04177ecface",
-        "fit_count_basis": "Most recent observed scientific heartbeat. Final execution receipt pending.",
-        "new_calibrations": 0,
-        "new_scientific_fits": 0,
+        "evidence_sha256": "c2ca93cd7248c15b9e7b9cc2ec6569944fd1814181d4818a992cd89e561899f6",
+        "fit_count_basis": "Cumulative owner heartbeat after the canonical gate. The gate's completion count covers its separate measurement window.",
+        "heartbeat_at_utc": "2026-12-04T22:19:40.402Z",
+        "new_calibrations": 20,
+        "new_scientific_fits": 33,
         "owner": "ncaaw",
         "owner_main_launched": true,
         "release": "NCAA_V13_FRONTIER_R05",
@@ -737,8 +775,8 @@
         "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "started_at_utc": "2026-12-04T21:50:50+00:00",
         "status": "RUNNING",
-        "status_observed_at_utc": "2026-12-04T21:53:35.971376+00:00",
-        "status_summary": "The owner launched R05. At the recorded observation, source refresh was active at stage 3 of 15. Market-source retrieval was in progress. No new fits were recorded at that observation.",
+        "status_observed_at_utc": "2026-12-04T22:19:43.753931+00:00",
+        "status_summary": "The exploratory fits stage was active (11 of 15). The run had completed 33 new fits and 20 calibrations. The canonical phase fell below the 75% requirement, using 47.64% of admitted CPU over 181.82 seconds. It had recorded 15 new fits at assessment and 19 after the remaining jobs finished.",
         "verified_returns": []
       },
       "owner": "ncaaw",
@@ -863,17 +901,22 @@
       }
     }
   },
-  "prepared_at_pacific": "2026-12-04T13:53:35.971376-08:00",
+  "prepared_at_pacific": "2026-12-04T14:41:56.584600-08:00",
   "prepared_research_scope": null,
   "product": "Spread & Totals",
   "publication": {
-    "last_verified_hosted_source_commit": "abe589d942d6a4b9103da932c269659b870e6c80",
-    "last_verified_hosted_version": 65,
+    "last_verified_hosted_source_commit": "9cc72c15dbb63a7725c00c2f1a50e03fefc3f896",
+    "last_verified_hosted_version": 66,
     "live_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
     "main_branch_changed": null,
     "receipt_scope": "Actual GitHub/source and hosted deployment receipts are recorded separately from these prepared bytes.",
     "site_deployed": null,
-    "status": "PREPARED_ARTIFACT_PUBLICATION_RECEIPTS_EXTERNAL"
+    "status": "PREPARED_ARTIFACT_PUBLICATION_RECEIPTS_EXTERNAL",
+    "supplement_source_times": {
+      "later_women_winner_issued_at_utc": "2026-12-04T22:34:53.645179+00:00",
+      "latest_schedule_source_observed_at_utc": "2026-12-04T22:27:24.836044Z",
+      "owner_execution_observed_at_utc": "2026-12-04T22:19:43.753931+00:00"
+    }
   },
   "qualification_scope": "Owner-specific source-bound native receipts; engineering qualification and owner research remain separate.",
   "readiness": "QUALIFIED_OWNER_EXECUTION_AVAILABLE",
@@ -924,6 +967,66 @@
     },
     "sha256": "cc9105516cb809d786ece90bd690c76be5c175ca11b6bef99bbde9029a3bef3f",
     "source_data_refreshed": false
+  },
+  "schedule_revisions": {
+    "board_sha256": "9ad3a27d209ddeb9e75b6beb58f91a119d60a40c1071d0453ab69046d79e6423",
+    "owners": {
+      "ncaam": [
+        {
+          "away_team": "Spalding Pelicans",
+          "current_tipoff": "2026-12-11T00:00:00Z",
+          "event_id": "ncaam:espn:event:401921110",
+          "home_team": "Bellarmine Knights",
+          "issued_tipoff": "2026-12-10T23:30:00Z",
+          "source": "ESPN schedule",
+          "source_observed_at": "2026-12-04T22:27:24.823228Z",
+          "source_sha256": "31e473bba11ae96bdd74cdc5e56021add000dff57f2b653e19234ae774ce5286"
+        }
+      ],
+      "ncaaw": [
+        {
+          "away_team": "Northern Arizona Lumberjacks",
+          "current_tipoff": "2026-12-06T01:00:00Z",
+          "event_id": "ncaaw:espn:event:401914337",
+          "home_team": "Montana State Bobcats",
+          "issued_tipoff": "2026-12-05T21:00:00Z",
+          "source": "ESPN schedule",
+          "source_observed_at": "2026-12-04T22:27:20.706205Z",
+          "source_sha256": "c08ef93423acf363b7e3304d4e5a2dc4e87949201dbadfc11d5e876181fa40f6",
+          "winner_supplement": {
+            "decision_sha256": "1df01dc13bdd2909fe41bb641ec4f882dc962d96670244cf41aa474338dcc723",
+            "earlier_source_games": 278,
+            "frozen_forecast_at": "2026-12-04T21:03:25.848625Z",
+            "reviewed_team_contracts": 2,
+            "selection": {
+              "baseline_yes_midpoint": 0.055,
+              "contract": "KXNCAAWBGAME-26DEC05NAUMTST-NAU",
+              "estimated_side_probability": 0.893,
+              "fee_adjusted_return": null,
+              "issued_at": "2026-12-04T22:34:53.645179+00:00",
+              "market_observed_at": "2026-12-04T22:31:31.243970+00:00",
+              "model_minus_yes_midpoint": 0.052,
+              "other_reviewed_strikes": 1,
+              "proposition": "Northern Arizona Lumberjacks wins",
+              "selected_side_snapshot_ask": 0.96,
+              "settled": false,
+              "side": "NO",
+              "terms_observed_at": "2026-12-04T22:32:53.831245+00:00"
+            }
+          }
+        },
+        {
+          "away_team": "Central Baptist Mustangs",
+          "current_tipoff": "2026-12-10T17:00:00Z",
+          "event_id": "ncaaw:espn:event:401918652",
+          "home_team": "UL Monroe Warhawks",
+          "issued_tipoff": "2026-12-11T00:30:00Z",
+          "source": "ESPN schedule",
+          "source_observed_at": "2026-12-04T22:27:24.836044Z",
+          "source_sha256": "f7eadcbed65fb98642328c4c8869718a9c1b17a7db43b172cd86bcf647f1b89f"
+        }
+      ]
+    }
   },
   "schema": "sel.ncaa.separate_owner.execution_status.v2"
 }
