@@ -8,7 +8,7 @@ const ref=status.observed_board;
 if(ref){
   const bytes=fs.readFileSync(path.join(docs,ref.path));
   if(bytes.length!==ref.bytes||createHash('sha256').update(bytes).digest('hex')!==ref.sha256)throw Error('Invalid observed-board pin');
-  globalThis.NCAAJmacPresentation=require(path.join(docs,'jmac_presentation.js'));
+  globalThis.NCAAShareCardPresentation=require(path.join(docs,'share_cards_presentation.js'));
   const boards=require(path.join(docs,'owner_boards.js')),data=JSON.parse(ref.encoding==='gzip'?require('node:zlib').gunzipSync(bytes):bytes);
   boards.validateObservedPayload(data,ref);
   for(const owner of ['ncaam','ncaaw']){

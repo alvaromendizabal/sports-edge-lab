@@ -1,6 +1,6 @@
 /* NCAA public display only. Reads already published snapshots; no model,
  * provider, order, settlement, champion-selection or source-clock mutation. */
-(function(root,factory){'use strict';const api=factory(root.NCAAJmacPresentation);
+(function(root,factory){'use strict';const api=factory(root.NCAAShareCardPresentation);
   if(typeof module==='object'&&module.exports)module.exports=api;root.NCAAOwnerBoards=api;
   if(typeof document!=='undefined'&&document.body?.dataset.ncaaOwner)api.start(document.body.dataset.ncaaOwner);
 })(typeof globalThis==='object'?globalThis:this,function(P){
@@ -292,7 +292,7 @@
     text(1710,p?.as_issued?'Point issue '+pacificClock(p.issue_time):p?'Retrospective · original issue time unavailable':'Original issue unavailable',26);
     const marketClock=c.primary_market_selections?.spread?.issued_at||c.primary_market_selections?.total?.issued_at;
     if(marketClock)text(1750,'Market decisions '+pacificClock(marketClock),26);
-    text(1820,'Sports Edge Lab · JMac',28,'#92abc0',700);
+    text(1820,'Sports Edge Lab · Share cards',28,'#92abc0',700);
     return '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img"><title>'+esc(label+' · '+title)+'</title><rect width="1080" height="1920" fill="#091326"/><rect x="36" y="36" width="1008" height="1848" rx="30" fill="#111f37" stroke="#294261"/><g font-family="Arial,Helvetica,sans-serif">'+lines.join('')+'</g></svg>';
   }
 

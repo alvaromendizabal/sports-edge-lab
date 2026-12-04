@@ -1,0 +1,139 @@
+{
+  "schema": "NBA_R13_SHARE_CARDS_VISUAL_AND_DATA_REVIEW_V1",
+  "status": "PASS",
+  "source_sha256": "c6600893832b2cd47ec832855fb87ebe1758263c03b34453250ff31bb2eff7dc",
+  "checks": {
+    "input_hash_exact": true,
+    "game_count": 18,
+    "unique_games": 18,
+    "png_count": 10,
+    "max_games_per_card": 3,
+    "cached_contract_games": 4,
+    "cached_contracts": 8,
+    "image_decode_and_dimensions": "PASS",
+    "member_hashes": "PASS",
+    "gallery_local_asset_links": "PASS",
+    "individual_view_image_inspection": "PASS_ALL_TEN_FINAL_IMAGES",
+    "original_issue_clock_available": false,
+    "saved_application_clock_on_every_card": "December 3, 2026, 12:07 AM Pacific; explicitly not an issue clock",
+    "price_clock": "December 2, 2026, 11:20 AM Pacific; not current or executable",
+    "lead_label": "Team by points; no sportsbook handicap notation",
+    "winner_point_disagreement_preserved": [
+      "CLE at CHI",
+      "GSW at NOP"
+    ],
+    "unresolved_cup_teams": "Pending, not invented",
+    "full_precision_source_files_publicly_published": false,
+    "rounded_public_projection_link": "../projection.json"
+  },
+  "visual_review": {
+    "cards": [
+      "assets/share-cards-nba-r13-01-2026-12-03.png",
+      "assets/share-cards-nba-r13-02-2026-12-04.png",
+      "assets/share-cards-nba-r13-03-2026-12-04.png",
+      "assets/share-cards-nba-r13-04-2026-12-05.png",
+      "assets/share-cards-nba-r13-05-2026-12-05.png",
+      "assets/share-cards-nba-r13-06-2026-12-06.png",
+      "assets/share-cards-nba-r13-07-2026-12-06.png",
+      "assets/share-cards-nba-r13-08-2026-12-06.png",
+      "assets/share-cards-nba-r13-09-2026-12-07.png",
+      "assets/share-cards-nba-r13-10-2026-12-07.png"
+    ],
+    "findings": "Readable matchups, probabilities, model leads and totals; complete authentic propositions; no visible clipping or overlap after compacting market-card header. Footer and prior-test-exposure labels retained."
+  },
+  "environment": {
+    "python": "3.12.16",
+    "pillow": "13.0.0",
+    "fonts": [
+      {
+        "path": "/usr/share/fonts/truetype/open-sans/OpenSans-Regular.ttf",
+        "sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee"
+      },
+      {
+        "path": "/usr/share/fonts/truetype/open-sans/OpenSans-Semibold.ttf",
+        "sha256": "aa3b0ef53db12e3d45094030cac0e69d384e44cc5978643dd4390041cad546e2"
+      },
+      {
+        "path": "/usr/share/fonts/truetype/open-sans/OpenSans-Bold.ttf",
+        "sha256": "5894a3649b213cf5b2d673b6e7a871815fd1d120fa68a463592f27db14eae323"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "assets/share-cards-nba-r13-01-2026-12-03.png",
+      "bytes": 236018,
+      "sha256": "3b1b0e79e5e8fe9f956c87bb01f7d88a7813ce9858e3cb73b4a5c393af234bd8"
+    },
+    {
+      "path": "assets/share-cards-nba-r13-02-2026-12-04.png",
+      "bytes": 264192,
+      "sha256": "c538b6c9d835b75de6b33c4ef65272196564064d6ce2929893f901544283749c"
+    },
+    {
+      "path": "assets/share-cards-nba-r13-03-2026-12-04.png",
+      "bytes": 269198,
+      "sha256": "e00424eff3b6431fb84c20544efb5f85979801dde5a74e59babf0105fe211821"
+    },
+    {
+      "path": "assets/share-cards-nba-r13-04-2026-12-05.png",
+      "bytes": 260948,
+      "sha256": "1f0f526e85f8d8206c4c5200c69b8940ec056207e80838d464fe787154ad31c9"
+    },
+    {
+      "path": "assets/share-cards-nba-r13-05-2026-12-05.png",
+      "bytes": 266192,
+      "sha256": "25a37f1ef09fad4e577cf43794ed7bf30102699ff698cdef0f15fc7daaf3cf79"
+    },
+    {
+      "path": "assets/share-cards-nba-r13-06-2026-12-06.png",
+      "bytes": 233759,
+      "sha256": "278582f8e55c44897d0eb584dc074a33e12a13f5d8a77176f541e427f68dacf4"
+    },
+    {
+      "path": "assets/share-cards-nba-r13-07-2026-12-06.png",
+      "bytes": 197151,
+      "sha256": "2421739358ce7c4ed1efef5a88b3a34e106eade77ba39ad598306108afd547cc"
+    },
+    {
+      "path": "assets/share-cards-nba-r13-08-2026-12-06.png",
+      "bytes": 193000,
+      "sha256": "117cc8df5cfdce78aa9af9daa0cc0404b621ddbeeae1b1d74bdd52cc062178b8"
+    },
+    {
+      "path": "assets/share-cards-nba-r13-09-2026-12-07.png",
+      "bytes": 180689,
+      "sha256": "789ef29b47fa3033bb15174ec570061fcb53519ed235b9e5f6d4e800602c0300"
+    },
+    {
+      "path": "assets/share-cards-nba-r13-10-2026-12-07.png",
+      "bytes": 188140,
+      "sha256": "cb805d0a9fc20eb104f7ca5354276f5cd391c2c309f261c82e4457ad7a00b986"
+    },
+    {
+      "path": "index.html",
+      "bytes": 19103,
+      "sha256": "a11924434feb845208a00b0e5d66b766f3c3f293f28a3757b8c914b1c6625fac"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 5906,
+      "sha256": "2ab4fcd1700ee87a9c152bfa517fa37a9887663cc20ec3ac46b4189674c481f1"
+    }
+  ],
+  "source_hash_scope": "Retained private rendering input. Full-precision source data and generator remain in the private reproducibility package.",
+  "private_reproducibility_sources": [
+    {
+      "name": "upcoming.json",
+      "bytes": 26818,
+      "sha256": "c6600893832b2cd47ec832855fb87ebe1758263c03b34453250ff31bb2eff7dc",
+      "scope": "Retained in the private Share cards reproducibility package; not a public download."
+    },
+    {
+      "name": "generate_cards.py",
+      "bytes": 19373,
+      "sha256": "e0d3d305d7405781d5b127518d4becab44a8bb07f4729ba8403519874e742266",
+      "scope": "Retained in the private Share cards reproducibility package; not a public download."
+    }
+  ]
+}

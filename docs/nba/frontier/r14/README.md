@@ -25,7 +25,7 @@ The new release registers 228 preserved and 56 additive configurations in separa
 
 ## Reproducibility and public boundary
 
-`frontier.json` is the rounded selected public projection. `projection_validation.json` and `publication.json` record its scope and artifact hashes. The complete 31-card JMac set has both PNG and SVG forms and a verified reconstruction ZIP. Public source uses role aliases and coarse model families. Exact private feature lists, active recipes, fitted weights, licensed feed arrays, cloud paths and owner execution packages remain outside this export.
+`frontier.json` is the rounded selected public projection. `projection_validation.json` and `publication.json` record its scope and artifact hashes. The complete 31-card Share cards set has both PNG and SVG forms and a verified reconstruction ZIP. Public source uses role aliases and coarse model families. Exact private feature lists, active recipes, fitted weights, licensed feed arrays, cloud paths and owner execution packages remain outside this export.
 
 The focused validation checks source-to-HTML consistency, every published asset hash, ZIP CRC and exact member reconstruction, game denominators, preserved exposure labels, later-context separation, named-side quote semantics, DOM filters and injection handling. The NBA browser workflow exercises the new standalone edition at desktop and mobile widths. Local browser rendering was unavailable; CI and hosted deployment are reported separately.
 

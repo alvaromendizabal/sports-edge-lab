@@ -1,11 +1,11 @@
 {
-  "schema": "public.nba.jmac.frontier.v1",
+  "schema": "public.nba.share_cards.frontier.v1",
   "forecast_release": "B120 R11",
   "prepared_release": "R13",
   "games": 29,
   "images": [
     {
-      "path": "jmac-2026-12-02-mem-det.png",
+      "path": "share-cards-2026-12-02-mem-det.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -14,11 +14,11 @@
       "label": "Memphis Grizzlies at Detroit Pistons",
       "width": 1080,
       "height": 1600,
-      "sha256": "6751e57a8c358bdf17b561b838ffa7f217adc8fae49c04d48102f3ef49f6e5a3",
-      "bytes": 129975
+      "sha256": "15b434b6b916c3bad259580706856e7d3b21728e3668d351e971b19d8d503fbd",
+      "bytes": 134004
     },
     {
-      "path": "jmac-2026-12-02-den-phi.png",
+      "path": "share-cards-2026-12-02-den-phi.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -27,11 +27,11 @@
       "label": "Denver Nuggets at Philadelphia 76ers",
       "width": 1080,
       "height": 1600,
-      "sha256": "dbbd652ce073dfe47a7ed7fb5167839a12ff002048a47426134e029f4cda16c3",
-      "bytes": 130509
+      "sha256": "3b79856259969d7ae2ec3f4496195613d2ca1f1831a2a3ea11e24b38aab83f68",
+      "bytes": 134510
     },
     {
-      "path": "jmac-2026-12-02-cha-bos.png",
+      "path": "share-cards-2026-12-02-cha-bos.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -40,11 +40,11 @@
       "label": "Charlotte Hornets at Boston Celtics",
       "width": 1080,
       "height": 1600,
-      "sha256": "88ffa4d29977af14bad32480476e4281bf8b2121754ef2bed7e3d4fd65cf01b6",
-      "bytes": 138733
+      "sha256": "14ade143946b9c5454b29b9e075b9a50993cbfe6320cba1ed64debdd7f64d9bc",
+      "bytes": 142859
     },
     {
-      "path": "jmac-2026-12-02-orl-dal.png",
+      "path": "share-cards-2026-12-02-orl-dal.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -53,11 +53,11 @@
       "label": "Orlando Magic at Dallas Mavericks",
       "width": 1080,
       "height": 1600,
-      "sha256": "54bee82b62e0f2c1e926e23f130bc723340871378319597070eec844f75b3c09",
-      "bytes": 130487
+      "sha256": "faf37206347c473d0471047618603965ba94d59d26036e64b933c137ed6e2c33",
+      "bytes": 134605
     },
     {
-      "path": "jmac-2026-12-02-nyk-mil.png",
+      "path": "share-cards-2026-12-02-nyk-mil.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -66,11 +66,11 @@
       "label": "New York Knicks at Milwaukee Bucks",
       "width": 1080,
       "height": 1600,
-      "sha256": "93fcf5eff60ee855a7da664b774e7e2f6a45b3cf624431bed6aaaa2787f8b59c",
-      "bytes": 134295
+      "sha256": "f0f1477f97254befa6f2b81813694fbacd2e7eece3547d9deb5559698f41a7dc",
+      "bytes": 138404
     },
     {
-      "path": "jmac-2026-12-02-lal-nop.png",
+      "path": "share-cards-2026-12-02-lal-nop.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -79,11 +79,11 @@
       "label": "Los Angeles Lakers at New Orleans Pelicans",
       "width": 1080,
       "height": 1600,
-      "sha256": "98c9564343ef3cfa9c124508ad117d905497a8b0258f32a8ffea7be333146e0c",
-      "bytes": 133029
+      "sha256": "567231d885baef81da8dcb507631ba68432f5c76a6ede76188b0b0a16b7037fe",
+      "bytes": 137109
     },
     {
-      "path": "jmac-2026-12-02-bkn-okc.png",
+      "path": "share-cards-2026-12-02-bkn-okc.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -92,11 +92,11 @@
       "label": "Brooklyn Nets at Oklahoma City Thunder",
       "width": 1080,
       "height": 1600,
-      "sha256": "e1e86650bf2e48027bffa8731e8a785793574500c5d389bf9934a606664520ea",
-      "bytes": 139717
+      "sha256": "630fa384633cdf3490e874d0c0987a138c7594ddd753e95a53729b149b64962b",
+      "bytes": 144032
     },
     {
-      "path": "jmac-2026-12-02-ind-atl.png",
+      "path": "share-cards-2026-12-02-ind-atl.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -105,11 +105,11 @@
       "label": "Indiana Pacers at Atlanta Hawks",
       "width": 1080,
       "height": 1600,
-      "sha256": "bf09cbaf6c662e4ac0d538e74fed366fc0feb50f9a5471f67c05b51266c4c9df",
-      "bytes": 129735
+      "sha256": "73181376455d42224dee15c940a3ec59108de194c048755f74b5e5b0f695bb30",
+      "bytes": 133612
     },
     {
-      "path": "jmac-2026-12-02-tor-sas.png",
+      "path": "share-cards-2026-12-02-tor-sas.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -118,11 +118,11 @@
       "label": "Toronto Raptors at San Antonio Spurs",
       "width": 1080,
       "height": 1600,
-      "sha256": "9ff08da965f3e8568d596e77d1770dd0759bed858bef7f4de386d8957f153322",
-      "bytes": 134881
+      "sha256": "cc4bf6ffdab36414e10f17cdf57149b422593ae5473544e336b7c62500fe879e",
+      "bytes": 139022
     },
     {
-      "path": "jmac-2026-12-02-sac-phx.png",
+      "path": "share-cards-2026-12-02-sac-phx.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -131,11 +131,11 @@
       "label": "Sacramento Kings at Phoenix Suns",
       "width": 1080,
       "height": 1600,
-      "sha256": "2e357eaa0365bb6d1b1b7fbea59ec0fc16ca4f0f018e7a56460353046ae28eb0",
-      "bytes": 138880
+      "sha256": "87b2e340f7527c5aa1ad9dcf3f18878d4a903eee62a7309270ebe36d4097fe81",
+      "bytes": 143000
     },
     {
-      "path": "jmac-2026-12-02-min-lac.png",
+      "path": "share-cards-2026-12-02-min-lac.png",
       "kind": "game",
       "date": "2026-12-02",
       "game_ids": [
@@ -144,11 +144,11 @@
       "label": "Minnesota Timberwolves at Los Angeles Clippers",
       "width": 1080,
       "height": 1600,
-      "sha256": "ecc1c154f5496f548949f1a81aea26360b85b2d83bfc34131c6c28fe6bb7f39c",
-      "bytes": 135889
+      "sha256": "182f1df4c92a1be1c6d6fb929de50b285ab635fc7d4d7662d56308a09ad606dc",
+      "bytes": 140239
     },
     {
-      "path": "jmac-2026-12-03-was-mia.png",
+      "path": "share-cards-2026-12-03-was-mia.png",
       "kind": "game",
       "date": "2026-12-03",
       "game_ids": [
@@ -157,11 +157,11 @@
       "label": "Washington Wizards at Miami Heat",
       "width": 1080,
       "height": 1600,
-      "sha256": "b016f010ce26764f57f9b5b092f450d06500217b95cee3d38342707a81bc8bb9",
-      "bytes": 131716
+      "sha256": "584caeec34b7542b73d9e6588aac453ba331093e003a727c3cafca98adacfb3a",
+      "bytes": 135731
     },
     {
-      "path": "jmac-2026-12-03-cle-chi.png",
+      "path": "share-cards-2026-12-03-cle-chi.png",
       "kind": "game",
       "date": "2026-12-03",
       "game_ids": [
@@ -170,11 +170,11 @@
       "label": "Cleveland Cavaliers at Chicago Bulls",
       "width": 1080,
       "height": 1600,
-      "sha256": "a74adf238df222b583a7f04c2063a7f87469f83308640a3e0eaa780cafa1d3ab",
-      "bytes": 131165
+      "sha256": "41b7eb3f33be323598d5f67aed1dbe5bb45b919327457062b9b95c0143a031bc",
+      "bytes": 135229
     },
     {
-      "path": "jmac-2026-12-03-uta-por.png",
+      "path": "share-cards-2026-12-03-uta-por.png",
       "kind": "game",
       "date": "2026-12-03",
       "game_ids": [
@@ -183,11 +183,11 @@
       "label": "Utah Jazz at Portland Trail Blazers",
       "width": 1080,
       "height": 1600,
-      "sha256": "fed977de525f6fcaddc661ad988f40343610ae8dba410fc3fa2c55b44e1e799e",
-      "bytes": 133973
+      "sha256": "a30b59133edd0dc7eac1dd65951dd75220bfccfc1a0654fde3ca66c41519b28c",
+      "bytes": 137997
     },
     {
-      "path": "jmac-2026-12-04-phi-atl.png",
+      "path": "share-cards-2026-12-04-phi-atl.png",
       "kind": "game",
       "date": "2026-12-04",
       "game_ids": [
@@ -196,11 +196,11 @@
       "label": "Philadelphia 76ers at Atlanta Hawks",
       "width": 1080,
       "height": 1600,
-      "sha256": "c5744cfae3f3b823e779bfb530f9eb7c7e240dc10c055deb12e25a76f87b1019",
-      "bytes": 139622
+      "sha256": "3b643db50be5109872668a9f4b99d48ffa2bdcb7a756541e069bcaa77ca0422e",
+      "bytes": 143751
     },
     {
-      "path": "jmac-2026-12-04-sas-dal.png",
+      "path": "share-cards-2026-12-04-sas-dal.png",
       "kind": "game",
       "date": "2026-12-04",
       "game_ids": [
@@ -209,11 +209,11 @@
       "label": "San Antonio Spurs at Dallas Mavericks",
       "width": 1080,
       "height": 1600,
-      "sha256": "15b3006a4f5fa505e555d60a792543052f08057f38f57229d76cdb980261ca7b",
-      "bytes": 154217
+      "sha256": "ee4b05db44c02392358fd71891570b25c4e6bf40ffd9d1419d03fd016d90eba1",
+      "bytes": 158744
     },
     {
-      "path": "jmac-2026-12-05-bos-det.png",
+      "path": "share-cards-2026-12-05-bos-det.png",
       "kind": "game",
       "date": "2026-12-05",
       "game_ids": [
@@ -222,11 +222,11 @@
       "label": "Boston Celtics at Detroit Pistons",
       "width": 1080,
       "height": 1600,
-      "sha256": "1d091c3fe7f6bc7d77b1b0635fea00886c7b2c94b935bc82f30ec953adba0d1d",
-      "bytes": 130622
+      "sha256": "1623c7db0ec270ce1209a8ac7f5328e9224856499131dab56d01ec36b647ab88",
+      "bytes": 134654
     },
     {
-      "path": "jmac-2026-12-05-mem-por.png",
+      "path": "share-cards-2026-12-05-mem-por.png",
       "kind": "game",
       "date": "2026-12-05",
       "game_ids": [
@@ -235,11 +235,11 @@
       "label": "Memphis Grizzlies at Portland Trail Blazers",
       "width": 1080,
       "height": 1600,
-      "sha256": "ba099c63accabea3cecde58a0ffeddff52146df785e0d95afc1dc43c881ae7de",
-      "bytes": 133006
+      "sha256": "716249229f96e0e3c63e071ff467a2fb44ab17f80ece535919263257499fd71a",
+      "bytes": 137174
     },
     {
-      "path": "jmac-2026-12-06-phx-hou.png",
+      "path": "share-cards-2026-12-06-phx-hou.png",
       "kind": "game",
       "date": "2026-12-06",
       "game_ids": [
@@ -248,11 +248,11 @@
       "label": "Phoenix Suns at Houston Rockets",
       "width": 1080,
       "height": 1600,
-      "sha256": "0b6e18557a34a89d3b25678bd8cb6b661f6882a062ac209df302150713ca660e",
-      "bytes": 132710
+      "sha256": "0f96209282c1f2e8ffe8e390160cb07e4d7ec3f7d618b28ede06b9f1e508f5e2",
+      "bytes": 136768
     },
     {
-      "path": "jmac-2026-12-06-mil-uta.png",
+      "path": "share-cards-2026-12-06-mil-uta.png",
       "kind": "game",
       "date": "2026-12-06",
       "game_ids": [
@@ -261,11 +261,11 @@
       "label": "Milwaukee Bucks at Utah Jazz",
       "width": 1080,
       "height": 1600,
-      "sha256": "1a10cec5e103e8c95522723a47c302f697c7ea98b19d304626a3673be204f3b3",
-      "bytes": 124478
+      "sha256": "9735cd1afd0f86a59e9bbcf37972d78a8bf89b5595f6d2a1e44d6e1add0b5bb7",
+      "bytes": 128284
     },
     {
-      "path": "jmac-2026-12-06-orl-cle.png",
+      "path": "share-cards-2026-12-06-orl-cle.png",
       "kind": "game",
       "date": "2026-12-06",
       "game_ids": [
@@ -274,11 +274,11 @@
       "label": "Orlando Magic at Cleveland Cavaliers",
       "width": 1080,
       "height": 1600,
-      "sha256": "0e4704a25ed73e5864761b85240b8e966ae6a3ca889d76b0a1c5ecf1ff7cd575",
-      "bytes": 128862
+      "sha256": "41511e420345a7384c97ebf84f863a65564add3325437ca3dbd99b1c44870cc4",
+      "bytes": 132967
     },
     {
-      "path": "jmac-2026-12-06-was-nyk.png",
+      "path": "share-cards-2026-12-06-was-nyk.png",
       "kind": "game",
       "date": "2026-12-06",
       "game_ids": [
@@ -287,11 +287,11 @@
       "label": "Washington Wizards at New York Knicks",
       "width": 1080,
       "height": 1600,
-      "sha256": "c0226fa0f1278877276344d6f8184f5cdf6994007be6d98e2e6402e6d1e6579f",
-      "bytes": 138850
+      "sha256": "98cfa5d061ba1b46be0a5bb274f63370d16a1524190175ee59fe42905dc5a248",
+      "bytes": 142962
     },
     {
-      "path": "jmac-2026-12-06-lac-min.png",
+      "path": "share-cards-2026-12-06-lac-min.png",
       "kind": "game",
       "date": "2026-12-06",
       "game_ids": [
@@ -300,11 +300,11 @@
       "label": "Los Angeles Clippers at Minnesota Timberwolves",
       "width": 1080,
       "height": 1600,
-      "sha256": "aaaf84e9538c85d586868e4e1f67eca0266b2082332cc0821f44c28979011606",
-      "bytes": 137810
+      "sha256": "2bcf8215e0da68952de7829d43cbf2841f4d3a1a0997a4c2c1f79310fc71733a",
+      "bytes": 142022
     },
     {
-      "path": "jmac-2026-12-06-lal-okc.png",
+      "path": "share-cards-2026-12-06-lal-okc.png",
       "kind": "game",
       "date": "2026-12-06",
       "game_ids": [
@@ -313,11 +313,11 @@
       "label": "Los Angeles Lakers at Oklahoma City Thunder",
       "width": 1080,
       "height": 1600,
-      "sha256": "2b813f08b25e1de018cab2ea1c19569d99612a0535c5cd523b7e2ff1c74a9ab4",
-      "bytes": 136342
+      "sha256": "a157c2d911a6c5ef908f83ab84c5bab73b2f49c532d035bb0d612b5d3ae98b8c",
+      "bytes": 140517
     },
     {
-      "path": "jmac-2026-12-06-sac-den.png",
+      "path": "share-cards-2026-12-06-sac-den.png",
       "kind": "game",
       "date": "2026-12-06",
       "game_ids": [
@@ -326,11 +326,11 @@
       "label": "Sacramento Kings at Denver Nuggets",
       "width": 1080,
       "height": 1600,
-      "sha256": "db6127f555f9e2641c8e2575405b83e00126ec707ff98ce8553c82d1792960ed",
-      "bytes": 136509
+      "sha256": "c834359fa67ca5b2796d7521498c8828511856837d0cae7660b48b4861263e46",
+      "bytes": 140614
     },
     {
-      "path": "jmac-2026-12-07-mia-ind.png",
+      "path": "share-cards-2026-12-07-mia-ind.png",
       "kind": "game",
       "date": "2026-12-07",
       "game_ids": [
@@ -339,11 +339,11 @@
       "label": "Miami Heat at Indiana Pacers",
       "width": 1080,
       "height": 1600,
-      "sha256": "2041fb6e5da6c40fbbf0700f6a9e4db1e6291f1a0beef1ebf2a5f57c4071770e",
-      "bytes": 127996
+      "sha256": "1db1b88deacf544a495e32f3f58d797e1921e67062f7e6ed638973a341369c38",
+      "bytes": 132163
     },
     {
-      "path": "jmac-2026-12-07-cha-tor.png",
+      "path": "share-cards-2026-12-07-cha-tor.png",
       "kind": "game",
       "date": "2026-12-07",
       "game_ids": [
@@ -352,11 +352,11 @@
       "label": "Charlotte Hornets at Toronto Raptors",
       "width": 1080,
       "height": 1600,
-      "sha256": "d8ad6ddd62706d2d5793ba883e5f280762aa40dbdb5ab223c9417cee7d58c3e0",
-      "bytes": 132561
+      "sha256": "599f3881e0cb580ff3026131c21c657b984758281b1c053b3e23eb0af9e9db7e",
+      "bytes": 136688
     },
     {
-      "path": "jmac-2026-12-07-bkn-chi.png",
+      "path": "share-cards-2026-12-07-bkn-chi.png",
       "kind": "game",
       "date": "2026-12-07",
       "game_ids": [
@@ -365,11 +365,11 @@
       "label": "Brooklyn Nets at Chicago Bulls",
       "width": 1080,
       "height": 1600,
-      "sha256": "4e955190013543b79ed4b868c7d1344d2a824532f4a775bf5bc5fe23c3164de8",
-      "bytes": 128235
+      "sha256": "fa052ee701b1ccbfeeff50fbde88088422b461cc6f7a6a98b76b7fa26e2ce9cc",
+      "bytes": 132334
     },
     {
-      "path": "jmac-2026-12-07-gsw-nop.png",
+      "path": "share-cards-2026-12-07-gsw-nop.png",
       "kind": "game",
       "date": "2026-12-07",
       "game_ids": [
@@ -378,11 +378,11 @@
       "label": "Golden State Warriors at New Orleans Pelicans",
       "width": 1080,
       "height": 1600,
-      "sha256": "d4cba9b83f8a4619ce9027b016d6c03bc5ce0c6043c7d54f420543b776d51793",
-      "bytes": 135619
+      "sha256": "0196770d36ea7a68b0988c8d39939681798f30a21a79a79f1b4ee7da7835aaad",
+      "bytes": 139802
     },
     {
-      "path": "jmac-slate-2026-12-02-01.png",
+      "path": "share-cards-slate-2026-12-02-01.png",
       "kind": "slate",
       "date": "2026-12-02",
       "game_ids": [
@@ -390,14 +390,14 @@
         "0022600328",
         "0022600329"
       ],
-      "label": "2026-12-02 \u00b7 slate 1/4",
+      "label": "2026-12-02 · slate 1/4",
       "width": 1080,
       "height": 1600,
-      "sha256": "807b55e89476602747a24320623bde522cd683058d2da3a7c8c5dec1eaa74ffc",
-      "bytes": 151058
+      "sha256": "49392aee6896c6e1d06945a3730477be6424cb22d560c7f8e7328aa21fec4537",
+      "bytes": 155264
     },
     {
-      "path": "jmac-slate-2026-12-02-02.png",
+      "path": "share-cards-slate-2026-12-02-02.png",
       "kind": "slate",
       "date": "2026-12-02",
       "game_ids": [
@@ -405,14 +405,14 @@
         "0022600331",
         "0022600332"
       ],
-      "label": "2026-12-02 \u00b7 slate 2/4",
+      "label": "2026-12-02 · slate 2/4",
       "width": 1080,
       "height": 1600,
-      "sha256": "feb80bff2a01eb2db55d3971962195d55618a8005e614b45d28c6b8c62b3c68b",
-      "bytes": 152193
+      "sha256": "e10ac140da003dfdc82a63d4c37c197f11247393ef472d4c674ab04a7d756d35",
+      "bytes": 156436
     },
     {
-      "path": "jmac-slate-2026-12-02-03.png",
+      "path": "share-cards-slate-2026-12-02-03.png",
       "kind": "slate",
       "date": "2026-12-02",
       "game_ids": [
@@ -420,28 +420,28 @@
         "0022600336",
         "0022600339"
       ],
-      "label": "2026-12-02 \u00b7 slate 3/4",
+      "label": "2026-12-02 · slate 3/4",
       "width": 1080,
       "height": 1600,
-      "sha256": "45e642be83bae09927eb985a7e944c24f25c0e74c437133308eb190f9dde42f6",
-      "bytes": 156025
+      "sha256": "b24629b04d7f43ee57be3f161977e866e43103c55bd573dfbccbe46ce9313ab9",
+      "bytes": 160267
     },
     {
-      "path": "jmac-slate-2026-12-02-04.png",
+      "path": "share-cards-slate-2026-12-02-04.png",
       "kind": "slate",
       "date": "2026-12-02",
       "game_ids": [
         "0022600334",
         "0022600335"
       ],
-      "label": "2026-12-02 \u00b7 slate 4/4",
+      "label": "2026-12-02 · slate 4/4",
       "width": 1080,
       "height": 1600,
-      "sha256": "12b4cd0cc038e40cfc6efdd73151806bb44bf20ab1f3cff3794f5303525030e3",
-      "bytes": 126484
+      "sha256": "ef4565309f04902752b9817ef91b6490c00066b4b65aacd4b78ecaf79458e1ca",
+      "bytes": 130470
     },
     {
-      "path": "jmac-slate-2026-12-03-01.png",
+      "path": "share-cards-slate-2026-12-03-01.png",
       "kind": "slate",
       "date": "2026-12-03",
       "game_ids": [
@@ -449,42 +449,42 @@
         "0022600338",
         "0022600340"
       ],
-      "label": "2026-12-03 \u00b7 slate 1/1",
+      "label": "2026-12-03 · slate 1/1",
       "width": 1080,
       "height": 1600,
-      "sha256": "acd3fbe37a016b295b204b755b03e8421f31b7a706a9201684dd138c6ef6c844",
-      "bytes": 150400
+      "sha256": "90a40ce93bc87f654f0c2e5e1011c452f0431f957bbf20030106f9c5dd5b66cc",
+      "bytes": 154666
     },
     {
-      "path": "jmac-slate-2026-12-04-01.png",
+      "path": "share-cards-slate-2026-12-04-01.png",
       "kind": "slate",
       "date": "2026-12-04",
       "game_ids": [
         "0022601202",
         "0022601203"
       ],
-      "label": "2026-12-04 \u00b7 slate 1/1",
+      "label": "2026-12-04 · slate 1/1",
       "width": 1080,
       "height": 1600,
-      "sha256": "1fb450f65becb18fcfd25473daa809b22301c30449f839862ebec8c1ea164523",
-      "bytes": 155182
+      "sha256": "84d91256ce075721eee7de8bb2d853d559c579ea8bcf0ea331de86223d1aede7",
+      "bytes": 159588
     },
     {
-      "path": "jmac-slate-2026-12-05-01.png",
+      "path": "share-cards-slate-2026-12-05-01.png",
       "kind": "slate",
       "date": "2026-12-05",
       "game_ids": [
         "0022601201",
         "0022601204"
       ],
-      "label": "2026-12-05 \u00b7 slate 1/1",
+      "label": "2026-12-05 · slate 1/1",
       "width": 1080,
       "height": 1600,
-      "sha256": "c4fe98d069ff7842b1cb10c8615efdf150b96b5333af88b300dac3dcdb404294",
-      "bytes": 121537
+      "sha256": "8b1d52be98768457be6a7f5dc91083fb2d8e3f270e9f871001ac752f447e915c",
+      "bytes": 125375
     },
     {
-      "path": "jmac-slate-2026-12-06-01.png",
+      "path": "share-cards-slate-2026-12-06-01.png",
       "kind": "slate",
       "date": "2026-12-06",
       "game_ids": [
@@ -492,14 +492,14 @@
         "0022601206",
         "0022601207"
       ],
-      "label": "2026-12-06 \u00b7 slate 1/3",
+      "label": "2026-12-06 · slate 1/3",
       "width": 1080,
       "height": 1600,
-      "sha256": "2523ebb164491e1c425887f09b2c9293a3b5382ed3e1d6035f78fe4f5235545f",
-      "bytes": 145273
+      "sha256": "66fbb3a766c07fb18af03f5d417dd05bac6449444de96f54b989bce56c375051",
+      "bytes": 149374
     },
     {
-      "path": "jmac-slate-2026-12-06-02.png",
+      "path": "share-cards-slate-2026-12-06-02.png",
       "kind": "slate",
       "date": "2026-12-06",
       "game_ids": [
@@ -507,27 +507,27 @@
         "0022601209",
         "0022601210"
       ],
-      "label": "2026-12-06 \u00b7 slate 2/3",
+      "label": "2026-12-06 · slate 2/3",
       "width": 1080,
       "height": 1600,
-      "sha256": "cb1f788a850a53d8538ff7d600dba783c50bc732878b7b1c2ea02ee1ca340522",
-      "bytes": 159080
+      "sha256": "199bb8ebca6ee3aef6e6171c5d1375d142ba53a1bb11720658742296964c8c4c",
+      "bytes": 163493
     },
     {
-      "path": "jmac-slate-2026-12-06-03.png",
+      "path": "share-cards-slate-2026-12-06-03.png",
       "kind": "slate",
       "date": "2026-12-06",
       "game_ids": [
         "0022601211"
       ],
-      "label": "2026-12-06 \u00b7 slate 3/3",
+      "label": "2026-12-06 · slate 3/3",
       "width": 1080,
       "height": 1600,
-      "sha256": "b2e9a2d251ff60b06db8435bb7205ab0816cd1d860e16e2fc3cab02325d08ad0",
-      "bytes": 93136
+      "sha256": "685a94ce715499de7a5b64cb136ce7c572d949b4fc7f7664dd4c8174333341c2",
+      "bytes": 96281
     },
     {
-      "path": "jmac-slate-2026-12-07-01.png",
+      "path": "share-cards-slate-2026-12-07-01.png",
       "kind": "slate",
       "date": "2026-12-07",
       "game_ids": [
@@ -535,24 +535,24 @@
         "0022601213",
         "0022601214"
       ],
-      "label": "2026-12-07 \u00b7 slate 1/2",
+      "label": "2026-12-07 · slate 1/2",
       "width": 1080,
       "height": 1600,
-      "sha256": "bafb8e05ade1300aa2be5f7fcdd923da963a84e3d774a2825865219d9d44f801",
-      "bytes": 147593
+      "sha256": "40fbbbc9965d7940a037f30bb8bb7c1fb5c09bff40fd9dfe3f5cda2e004e0b7a",
+      "bytes": 151838
     },
     {
-      "path": "jmac-slate-2026-12-07-02.png",
+      "path": "share-cards-slate-2026-12-07-02.png",
       "kind": "slate",
       "date": "2026-12-07",
       "game_ids": [
         "0022601215"
       ],
-      "label": "2026-12-07 \u00b7 slate 2/2",
+      "label": "2026-12-07 · slate 2/2",
       "width": 1080,
       "height": 1600,
-      "sha256": "d498d80becd5b4629130f0c3b82840335216f3619ea95aac81d3de84862ed360",
-      "bytes": 95185
+      "sha256": "f539a5a9470e9f03c72a9dcdad9c90b51a3b165ec5085952595909eedf675675",
+      "bytes": 98517
     }
   ],
   "source_data_sha256": "3e76e136ee6abd468c796861bad0fcc29e0c4b2ef045a9ccbd9bdebe1c267245",

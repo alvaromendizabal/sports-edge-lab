@@ -136,13 +136,13 @@ class RecoveredR13BoardTests(unittest.TestCase):
                     "new_venue_settlement_verification_claimed": False})
 
     def test_missing_context_is_not_replaced_by_old_or_invented_data(self):
-        self.assertFalse((FOLDER / "jmac/upcoming.json").exists(),
+        self.assertFalse((FOLDER / "share-cards/upcoming.json").exists(),
                          "Full-precision rendering inputs belong in the private package")
-        self.assertFalse((FOLDER / "jmac/generate_cards.py").exists())
-        review = json.loads((FOLDER / "jmac/REVIEW.json").read_text())
+        self.assertFalse((FOLDER / "share-cards/generate_cards.py").exists())
+        review = json.loads((FOLDER / "share-cards/REVIEW.json").read_text())
         self.assertFalse(review["checks"]["full_precision_source_files_publicly_published"])
         for item in review["files"]:
-            raw = (FOLDER / "jmac" / item["path"]).read_bytes()
+            raw = (FOLDER / "share-cards" / item["path"]).read_bytes()
             self.assertEqual(hashlib.sha256(raw).hexdigest(), item["sha256"])
         for game in self.data["games"]:
             for key in ("venue", "availability", "expected_lineups", "rest_and_fatigue", "draftkings", "polymarket"):
@@ -170,8 +170,8 @@ class RecoveredR13BoardTests(unittest.TestCase):
         self.assertRegex(self.html, r'\[hidden\]\s*\{\s*display:none!important')
         self.assertIn("R14 · qualified, not launched", self.html)
         self.assertIn("future schedule completeness not proved", self.html)
-        self.assertIn("./jmac/index.html", self.html)
-        self.assertTrue((FOLDER / "jmac/index.html").is_file())
+        self.assertIn("./share-cards/index.html", self.html)
+        self.assertTrue((FOLDER / "share-cards/index.html").is_file())
 
 
 if __name__ == "__main__":

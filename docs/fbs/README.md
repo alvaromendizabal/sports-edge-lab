@@ -1,4 +1,6 @@
 <!-- FBS_V129_CURRENT_STATUS_BEGIN -->
+
+[Season accuracy scorecard](scorecard/index.html) · [Issued game cards](share-cards/index.html)
 ## December 1 — V128 failed before fitting; V129 qualified and installed
 
 [Current Spread & Totals board](spread-totals/latest.html) · [Observed failure and planned continuation](spread-totals/README.md) · [Operational phone card](spread-totals/graphics/fbs_v129_execution_status.png)

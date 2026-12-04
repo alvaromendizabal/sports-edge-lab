@@ -27,11 +27,11 @@
   "exact_original_render_source_reconstructed_without_injury_context": true,
   "png_bytes_preserved_during_provenance_reconciliation": true,
   "current_manifest_pin": {
-    "bytes": 16366,
-    "sha256": "ff61ea58ab4392c03b38343c99fb8c95d48760c4a6746a4c53196e2647c9cc32"
+    "bytes": 16612,
+    "sha256": "0dfcfcab16910baa838bd13db5be4f28ea01f20d5f3c4856f88078fc22fccffa"
   },
   "current_zip_pin": {
-    "bytes": 5172097,
-    "sha256": "5d7ac258cb081faaaa76b62e2cd3ce03d6edbcc6a35bbe25327f865e45ed1163"
+    "bytes": 5280974,
+    "sha256": "e6de5103f249e4fad805f6d3459691f8e5e7d52e180d366b45d7ac690b88130e"
   }
 }

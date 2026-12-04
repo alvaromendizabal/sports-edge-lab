@@ -10,22 +10,22 @@
     "Verified checkpoint recovery and per-stage progress"
   ],
   "evidence_scope": "FINAL_READ_ONLY_OWNER_OBSERVATION_AND_SOURCE_BOUND_NATIVE_QUALIFICATION",
-  "evidence_verified_at_utc": "2026-12-04T21:45:58.645991+00:00",
+  "evidence_verified_at_utc": "2026-12-04T21:53:35.971376+00:00",
   "final_owner_observation": {
-    "active_selected_owner_processes": 1,
-    "observed_at_utc": "2026-12-04T21:45:58.645991+00:00",
+    "active_selected_owner_processes": 2,
+    "observed_at_utc": "2026-12-04T21:53:35.971376+00:00",
     "owner_research_mutations": 0,
     "processes_signaled": 0,
-    "receipt_bytes": 1109,
-    "receipt_sha256": "ae96767e71a0696d9242c45ab8e98985baf25187791baf5834b1ebd8f82397b9",
-    "replacement_main_runs_observed": 1
+    "receipt_bytes": 1576,
+    "receipt_sha256": "49fbfcb1c66d380b9651cda5b4a93c3aa551e02e2c90d23aa8c2a04177ecface",
+    "replacement_main_runs_observed": 2
   },
   "observed_board": {
-    "bytes": 625466,
+    "bytes": 625469,
     "capture_completed_at": "2026-12-04T20:34:59.983410+00:00",
     "decoded": {
-      "bytes": 13732076,
-      "sha256": "568a4be5142101a54923185a732bbf8080e0b4597a274fb6414647e50c1997bd"
+      "bytes": 13732085,
+      "sha256": "4efd64196fea1931c991223aa5ba1c97f87477b3f185516b0faeef937ab44c12"
     },
     "encoding": "gzip",
     "full_official_census_verified": false,
@@ -52,10 +52,10 @@
     "receipt": {
       "bytes": 1268692,
       "path": "observed_games_r05_receipt.json",
-      "sha256": "759c8d2038a9cf5da4bc44d58d89aa55570f374e09c5de459ec5eff5beb4e38d"
+      "sha256": "d48cc95f9fa1586416a77b865221a91303786b1b8b7ac58c8b7c2cf445f8b290"
     },
     "review_cutoff": "2026-12-04T20:35:11.881204+00:00",
-    "sha256": "9a81e94f8664f626241d5f956ae8227f9857ad8d1e4d1967625a3fc0c7093454",
+    "sha256": "9ad3a27d209ddeb9e75b6beb58f91a119d60a40c1071d0453ab69046d79e6423",
     "source_data_refreshed": true,
     "window": {
       "end_exclusive": "2026-12-11T12:35:11.881204-08:00",
@@ -70,10 +70,10 @@
   "owners": {
     "ncaam": {
       "campaign": {
-        "asof_utc": "2026-12-04T21:45:58.645991+00:00",
-        "evidence_sha256": "ae96767e71a0696d9242c45ab8e98985baf25187791baf5834b1ebd8f82397b9",
+        "asof_utc": "2026-12-04T21:53:35.971376+00:00",
+        "evidence_sha256": "49fbfcb1c66d380b9651cda5b4a93c3aa551e02e2c90d23aa8c2a04177ecface",
         "main_runs": 1,
-        "owner_scientific_fit_credit": 44,
+        "owner_scientific_fit_credit": 60,
         "release": "NCAA_V13_FRONTIER_R05",
         "result_receipt_available": false,
         "run_id": "run_20261204T213552Z_25387db0",
@@ -332,10 +332,10 @@
       "latest_owner_attempt": {
         "both_track_returns_verified": false,
         "completed_at_utc": null,
-        "evidence_sha256": "ae96767e71a0696d9242c45ab8e98985baf25187791baf5834b1ebd8f82397b9",
+        "evidence_sha256": "49fbfcb1c66d380b9651cda5b4a93c3aa551e02e2c90d23aa8c2a04177ecface",
         "fit_count_basis": "Most recent observed scientific heartbeat. Final execution receipt pending.",
         "new_calibrations": 0,
-        "new_scientific_fits": 44,
+        "new_scientific_fits": 60,
         "owner": "ncaam",
         "owner_main_launched": true,
         "release": "NCAA_V13_FRONTIER_R05",
@@ -343,8 +343,8 @@
         "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "started_at_utc": "2026-12-04T21:35:52+00:00",
         "status": "RUNNING",
-        "status_observed_at_utc": "2026-12-04T21:45:58.645991+00:00",
-        "status_summary": "The owner launched R05. At the recorded observation, canonical fitting was active at stage 8 of 15. The heartbeat recorded 80 of 1,476 jobs resolved and 13 running.",
+        "status_observed_at_utc": "2026-12-04T21:53:35.971376+00:00",
+        "status_summary": "The owner launched R05. At the recorded observation, canonical fits was active at stage 8 of 15. The heartbeat recorded 96 of 1,476 jobs resolved and 12 running.",
         "verified_returns": []
       },
       "owner": "ncaam",
@@ -470,12 +470,14 @@
     },
     "ncaaw": {
       "campaign": {
-        "asof_utc": "2026-12-04T21:45:58.645991+00:00",
-        "main_runs": 0,
+        "asof_utc": "2026-12-04T21:53:35.971376+00:00",
+        "evidence_sha256": "49fbfcb1c66d380b9651cda5b4a93c3aa551e02e2c90d23aa8c2a04177ecface",
+        "main_runs": 1,
         "owner_scientific_fit_credit": 0,
         "release": "NCAA_V13_FRONTIER_R05",
         "result_receipt_available": false,
-        "status": "AWAITING_OWNER_LAUNCH"
+        "run_id": "run_20261204T215050Z_33dbdddc",
+        "status": "RUNNING"
       },
       "current_sources": {
         "bounded_sample_gaps": [
@@ -644,6 +646,65 @@
               "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
             }
           ]
+        },
+        {
+          "both_track_returns_verified": false,
+          "completed_at_utc": "2026-12-04T20:08:04.642Z",
+          "evidence_sha256": "857b87727258ebbfe18fa16d1efa712f8923523c83a2628a2d4264a66213a632",
+          "fit_count_basis": "New scientific base fits recorded by this execution. Restored models and calibrations have separate counts.",
+          "new_calibrations": 46,
+          "new_scientific_fits": 9,
+          "owner": "ncaaw",
+          "owner_main_launched": true,
+          "release": "NCAA_V13_FRONTIER_R04",
+          "run_id": "run_20261204T193014Z_dec061b7",
+          "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
+          "started_at_utc": "2026-12-04T19:30:14.393Z",
+          "status": "PARTIAL_RESUMABLE",
+          "status_observed_at_utc": "2026-12-04T20:11:35+00:00",
+          "status_summary": "Women stopped at the real-work acceptance gate. Its newest canonical archive contains both scientific boards. A separate exploratory return for this run was unavailable.",
+          "track_accounting": {
+            "canonical": {
+              "blocked": 0,
+              "calibration_cpu_seconds": 0.15835318299999912,
+              "completed": 272,
+              "failed": 0,
+              "fit_cpu_seconds": 11368.687600501,
+              "new_calibrations": 44,
+              "new_fits": 9,
+              "reused": 48,
+              "reused_calibration_components": 28,
+              "reused_model_components": 71
+            },
+            "exploratory": {
+              "blocked": 0,
+              "calibration_cpu_seconds": 0.0027911869999999173,
+              "completed": 382,
+              "failed": 38,
+              "fit_cpu_seconds": 0.0,
+              "new_calibrations": 2,
+              "new_fits": 0,
+              "reused": 0,
+              "reused_calibration_components": 12,
+              "reused_model_components": 352
+            }
+          },
+          "verified_returns": [
+            {
+              "bytes": 1593374527,
+              "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
+              "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
+              "owner": "ncaaw",
+              "parts": 3,
+              "return_created_at_utc": "2026-12-04T20:10:57.434Z",
+              "run_id": "run_20261204T193014Z_dec061b7",
+              "sha256": "f78eb61e8a699e1cd67ab8af8e44979752c14e0fe17d43b3461d55dea716aabe",
+              "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
+              "track": "canonical",
+              "verification_clock_basis": "DURABLE_POINTER_LAST_MODIFIED",
+              "verified_at_utc": "2026-12-04T20:11:35+00:00"
+            }
+          ]
         }
       ],
       "historical_qualification": {
@@ -664,62 +725,21 @@
       "label": "NCAA women",
       "latest_owner_attempt": {
         "both_track_returns_verified": false,
-        "completed_at_utc": "2026-12-04T20:08:04.642Z",
-        "evidence_sha256": "857b87727258ebbfe18fa16d1efa712f8923523c83a2628a2d4264a66213a632",
-        "fit_count_basis": "New scientific base fits recorded by this execution. Restored models and calibrations have separate counts.",
-        "new_calibrations": 46,
-        "new_scientific_fits": 9,
+        "completed_at_utc": null,
+        "evidence_sha256": "49fbfcb1c66d380b9651cda5b4a93c3aa551e02e2c90d23aa8c2a04177ecface",
+        "fit_count_basis": "Most recent observed scientific heartbeat. Final execution receipt pending.",
+        "new_calibrations": 0,
+        "new_scientific_fits": 0,
         "owner": "ncaaw",
         "owner_main_launched": true,
-        "release": "NCAA_V13_FRONTIER_R04",
-        "run_id": "run_20261204T193014Z_dec061b7",
-        "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
-        "started_at_utc": "2026-12-04T19:30:14.393Z",
-        "status": "PARTIAL_RESUMABLE",
-        "status_observed_at_utc": "2026-12-04T20:11:35+00:00",
-        "status_summary": "Women stopped at the real-work acceptance gate. Its newest canonical archive contains both scientific boards. A separate exploratory return for this run was unavailable.",
-        "track_accounting": {
-          "canonical": {
-            "blocked": 0,
-            "calibration_cpu_seconds": 0.15835318299999912,
-            "completed": 272,
-            "failed": 0,
-            "fit_cpu_seconds": 11368.687600501,
-            "new_calibrations": 44,
-            "new_fits": 9,
-            "reused": 48,
-            "reused_calibration_components": 28,
-            "reused_model_components": 71
-          },
-          "exploratory": {
-            "blocked": 0,
-            "calibration_cpu_seconds": 0.0027911869999999173,
-            "completed": 382,
-            "failed": 38,
-            "fit_cpu_seconds": 0.0,
-            "new_calibrations": 2,
-            "new_fits": 0,
-            "reused": 0,
-            "reused_calibration_components": 12,
-            "reused_model_components": 352
-          }
-        },
-        "verified_returns": [
-          {
-            "bytes": 1593374527,
-            "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
-            "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
-            "owner": "ncaaw",
-            "parts": 3,
-            "return_created_at_utc": "2026-12-04T20:10:57.434Z",
-            "run_id": "run_20261204T193014Z_dec061b7",
-            "sha256": "f78eb61e8a699e1cd67ab8af8e44979752c14e0fe17d43b3461d55dea716aabe",
-            "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
-            "track": "canonical",
-            "verification_clock_basis": "DURABLE_POINTER_LAST_MODIFIED",
-            "verified_at_utc": "2026-12-04T20:11:35+00:00"
-          }
-        ]
+        "release": "NCAA_V13_FRONTIER_R05",
+        "run_id": "run_20261204T215050Z_33dbdddc",
+        "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
+        "started_at_utc": "2026-12-04T21:50:50+00:00",
+        "status": "RUNNING",
+        "status_observed_at_utc": "2026-12-04T21:53:35.971376+00:00",
+        "status_summary": "The owner launched R05. At the recorded observation, source refresh was active at stage 3 of 15. Market-source retrieval was in progress. No new fits were recorded at that observation.",
+        "verified_returns": []
       },
       "owner": "ncaaw",
       "owner_command_delivered": true,
@@ -843,7 +863,7 @@
       }
     }
   },
-  "prepared_at_pacific": "2026-12-04T13:45:58.645991-08:00",
+  "prepared_at_pacific": "2026-12-04T13:53:35.971376-08:00",
   "prepared_research_scope": null,
   "product": "Spread & Totals",
   "publication": {
@@ -885,7 +905,7 @@
     "bytes": 8274648,
     "capture_completed_at": "2026-12-01T19:15:30.818881Z",
     "full_official_census_verified": false,
-    "path": "jmac_latest.json",
+    "path": "share_cards_latest.json",
     "per_owner": {
       "ncaam": {
         "captured_week": 364,
@@ -902,7 +922,7 @@
         "winner_forecasts": 0
       }
     },
-    "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5",
+    "sha256": "cc9105516cb809d786ece90bd690c76be5c175ca11b6bef99bbde9029a3bef3f",
     "source_data_refreshed": false
   },
   "schema": "sel.ncaa.separate_owner.execution_status.v2"
