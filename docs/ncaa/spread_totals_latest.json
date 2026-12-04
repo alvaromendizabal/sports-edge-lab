@@ -464,8 +464,8 @@
     },
     "source_scope": "ESPN group50 observed rows; official NCAA and postseason completeness unproved",
     "summary_pin": {
-      "bytes": 8274648,
-      "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
+      "bytes": 8274663,
+      "sha256": "7fe9fdec040658783cd96c70b24a358625cff8640c687fb5430962c5de5b56f1"
     },
     "unqualified_current_week_games": 3,
     "url": "shareable.html"
@@ -1005,7 +1005,7 @@
   "product": "Spread & Totals",
   "public_native_contract_rows": 0,
   "public_projection": true,
-  "public_projection_sha256": "7051b937453fc503efefe2477e5daaf0a6d5110033d662a533ed0e27d304f6a3",
+  "public_projection_sha256": "5b1058682b6bb650e330af9231269a91ff5217f37682d340b47967c8f294ae27",
   "publication_boundary": "NCAA selected all-game research outputs; no raw native quotes, provider arrays or candidate grids",
   "publication_history": [
     {

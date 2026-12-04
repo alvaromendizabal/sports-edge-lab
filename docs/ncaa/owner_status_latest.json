@@ -82,7 +82,7 @@
     "website_deployment_performed": false
   },
   "recorded_at": "2026-12-01T20:41:23.274974+00:00",
-  "release_label": "R58 · main run failed",
+  "release_label": "R58 \u00b7 main run failed",
   "schema": "sel.ncaa.current_owner_status.v1",
   "source_display": {
     "completed_games": 3274,
@@ -96,8 +96,8 @@
     "planned_source_requests": 74,
     "qualified_current_forecasts": 0,
     "saved_card_data_pin": {
-      "bytes": 8274648,
-      "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
+      "bytes": 8274663,
+      "sha256": "7fe9fdec040658783cd96c70b24a358625cff8640c687fb5430962c5de5b56f1"
     },
     "source_capture_completed_at": "2026-12-01T19:15:30.818881Z",
     "source_refresh_performed_by_status_update": false,
