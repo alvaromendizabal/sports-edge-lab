@@ -33,6 +33,6 @@ The retained campaign ceiling is 750 learned components and 1,506 calibration co
 
 ## December 4 forecast coverage
 
-The 12:09 p.m. Pacific snapshot observed 517 Kalshi contracts across 11 games, including 305 spreads, 190 totals and 22 winners. All ten championship-weekend games had retained point forecasts, sourced markets and kickoff weather. Six had confirmed availability reports for both teams. The other four retain unknown availability. Data observations have separate clocks from the retained forecasts.
+The 12:09 p.m. Pacific snapshot observed 517 Kalshi contracts across 11 games, including 305 spreads, 190 totals and 22 winners. All ten championship-weekend games had retained point forecasts, sourced markets and kickoff weather. Six had confirmed availability reports for both teams at 12:09 p.m. Pacific. At 12:30 p.m. Pacific, the Mountain West championship report raised that count to **7/10**. Three games still lacked verified reports for both teams. [Mountain West availability reports](https://themw.com/sports/2026/8/21/football_reports.aspx) Data observations have separate clocks from the retained forecasts.
 
 The 54-day schedule census covered 59/59 entries, including 12 named upcoming FBS matchups, 46 unassigned slots and a separately identified FCS-only game. Delaware–Miami (OH) has an assigned matchup and no issued point forecast in this capture.

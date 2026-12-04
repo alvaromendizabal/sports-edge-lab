@@ -54,6 +54,9 @@ class V144Evidence(unittest.TestCase):
         f=s['forecast_scope']
         self.assertEqual(f['named_upcoming']+f['unassigned']+f['fcs_only'],f['schedule_observations'])
         self.assertEqual(f['both_availability']+f['remaining_availability'],f['current_week'])
+        updated=s['current_availability_update']
+        self.assertGreater(time(updated['observed_utc']), time(s['current_capture']['utc']))
+        self.assertEqual(updated['games_with_both_reports']+updated['remaining'], f['current_week'])
         m=s['current_capture']
         self.assertEqual(m['winner']+m['spread']+m['total'], m['distinct_tickers'])
         p=s['prior_issue']

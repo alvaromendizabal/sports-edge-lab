@@ -90,5 +90,12 @@
     "exploratory_validation_year": 2026,
     "canonical_2026_selection": false,
     "production_champion_promotions": 0
+  },
+  "current_availability_update": {
+    "observed_utc": "2026-12-04T20:30:00Z",
+    "conference": "Mountain West",
+    "games_with_both_reports": 7,
+    "remaining": 3,
+    "scheduled_games": 10
   }
 }
