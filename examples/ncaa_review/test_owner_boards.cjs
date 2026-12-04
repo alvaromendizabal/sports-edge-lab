@@ -13,7 +13,8 @@ function status(){
  delete s.observed_board;delete s.prepared_research_scope;
  for(const [owner,row] of Object.entries(s.owners)){
   delete row.predecessor_recovery;delete row.registered_campaign;
-  row.owner_command_delivered=false;row.campaign.release=s.release;row.historical_qualification={source_sha256:'2'.repeat(64)};
+  row.campaign={release:s.release,status:'AWAITING_OWNER_LAUNCH',main_runs:0,owner_scientific_fit_credit:0};
+  row.owner_command_delivered=false;row.historical_qualification={source_sha256:'2'.repeat(64)};
   Object.assign(row.current_sources,{source_sha256:'2'.repeat(64),evidence_release:'NCAA_V13_FRONTIER_R01',evidence_role:'PRESERVED_PRIOR_SOURCE_SAMPLE'});
   row.latest_owner_attempt={owner,release:'NCAA_V13_FRONTIER_R02',status:'RUNNING',run_id:'INVENTED_OWNER_RUN',source_sha256:'3'.repeat(64),evidence_sha256:'4'.repeat(64),owner_main_launched:true,started_at_utc:'2026-12-03T19:55:00Z',status_observed_at_utc:'2026-12-03T20:05:00Z',completed_at_utc:null,new_scientific_fits:55,fit_count_basis:'INVENTED_FIXTURE_ARTIFACT_COUNT',status_summary:'Invented observed main execution',verified_returns:[]};
   row.historical_owner_attempts=[];
