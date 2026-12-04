@@ -45,6 +45,8 @@ jobs:
         run: python -m examples.nba_branch.build_review --check
       - name: Verify recovered R13 selected-role standalone publication
         run: python -m examples.nba_branch.build_r13_current_board --check
+      - name: Verify R15 preparation status, recovery scope and separate clocks
+        run: python -m examples.nba_branch.build_r15_preparation --check
       - name: Verify current Spread and Totals source, clocks and observation boundaries
         run: |
           python -m examples.nba_branch.build_spread_totals --check
@@ -168,6 +170,11 @@ jobs:
           PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nba-current-browser/node_modules/playwright
           NBA_MONITOR_SCREENSHOTS: ${{ runner.temp }}/nba-current-status-screenshots
         run: node examples/nba_branch/publication/r14_dashboard.browser.cjs
+      - name: Render R15 preparation, registered stages and clock distinctions
+        env:
+          PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nba-current-browser/node_modules/playwright
+          NBA_MONITOR_SCREENSHOTS: ${{ runner.temp }}/nba-current-status-screenshots
+        run: node examples/nba_branch/r15_preparation.browser.cjs
       - name: Preserve current NBA desktop and mobile evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

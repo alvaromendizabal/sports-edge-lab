@@ -1,0 +1,635 @@
+{
+  "schema": "SPORTS_EDGE_LAB_NBA_R15_PUBLIC_SCIENCE_STATUS_V1",
+  "title": "NBA R15: verified preparation, research awaiting owner execution",
+  "prepared_release": {
+    "revision": "R15",
+    "status": "VERIFIED_PREPARED_RELEASE_OWNER_LAUNCH_REQUIRED",
+    "as_of_pacific": "2026-12-03T18:10:32-08:00",
+    "display_time": "Release qualification: December 3, 2026 · 6:10 p.m. Pacific",
+    "main_campaign_launched_at_release": false,
+    "snapshot_not_live_process_status": true,
+    "summary": "R15 preparation passed its engineering, framework, recovery, and bounded authentic-dispatch checks. The executable and owner command were delivered before this public status update. The preparer launched no main research campaign; owner activity after delivery is not observed here.",
+    "package_integrity": "Member hashes, archive integrity, reconstruction, and uploaded-body readback were verified after the release qualification clock. The preparation package is separate from a scientific research return.",
+    "as_of_scope": "RELEASE_QUALIFICATION_ONLY_NOT_PACKAGE_OR_LIVE_OWNER_STATUS",
+    "main_campaign_launch_scope": "No main campaign was launched by the preparer. The owner may launch independently after delivery; this report does not observe live execution.",
+    "live_owner_execution_status": "NOT_OBSERVED_BY_THIS_PUBLICATION"
+  },
+  "qualification": {
+    "meaning": "Engineering and recovery qualification; these are not new accuracy or champion results.",
+    "full_native_engineering": {
+      "status": "PASS",
+      "tests": 2123,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "distinct_tests_executed_exactly_once": true,
+      "modules": 163
+    },
+    "targeted_frameworks": {
+      "status": "PASS",
+      "checks": 23,
+      "model_families": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "authentic_dispatch": {
+      "status": "PASS",
+      "new_estimator_components": 47,
+      "new_calibrator_fits": 3,
+      "new_residual_distribution_fits": 3,
+      "scope": "A bounded subset of authenticated historical data exercised real fitting, saved transformations, prediction units, and recovery.",
+      "main_research_execution": false,
+      "new_champion_claimed": false,
+      "new_fit_cpu_seconds": 89.820360667,
+      "optimizer_records_accepted": 50,
+      "optimizer_warning_events": 0
+    },
+    "warm_recovery": {
+      "status": "PASS",
+      "new_estimator_fits": 0,
+      "new_calibrator_fits": 0,
+      "new_residual_distribution_fits": 0,
+      "fit_cpu_seconds": 0
+    },
+    "saved_scaling_and_units": {
+      "status": "PASS",
+      "description": "Saved fold statistics, binary indicators, original prediction units, and reloaded predictions were checked."
+    },
+    "owner_command_rehearsal": {
+      "status": "PASS",
+      "mode": "PREPARE_ONLY",
+      "main_campaign_launched": false
+    }
+  },
+  "latest_actual_owner_execution": {
+    "revision": "R14",
+    "status": "RESOURCE_DEFERRED_RESUMABLE",
+    "date_pacific": "December 3, 2026",
+    "completed_tasks": 45,
+    "new_estimator_components": 128,
+    "reused_estimator_components": 20,
+    "new_calibrator_fits": 5,
+    "new_residual_distribution_fits": 5,
+    "task_breakdown": [
+      {
+        "label": "Player-helper tasks",
+        "completed": 40
+      },
+      {
+        "label": "Outcome-validation tasks",
+        "completed": 5
+      }
+    ],
+    "stop_reason": "The resource-admission guard deferred queued work when safe CPU capacity was unavailable. No application exception was recorded for the completed invocation.",
+    "preservation": "Completed fitted components, predictions, and verified caches remain preserved for authenticated recovery or historical comparison. Unfinished work remains explicit.",
+    "counting_note": "These are component counts from the actual R14 owner run. The five outcome tasks are already included. They are separate from the R15 qualification counts and are not distinct final contenders.",
+    "new_canonical_or_exploratory_champion": false
+  },
+  "recovery_authorities": {
+    "latest_verified_scientific_checkpoint": "R14",
+    "latest_verified_packaged_scientific_return": "R13",
+    "prepared_release": "R15",
+    "launch_behavior": "Resolve the newest compatible durable scientific checkpoint again at owner launch.",
+    "new_preparation_relabels_prior_science": false
+  },
+  "campaign": {
+    "status": "REGISTERED_NOT_COMPLETED",
+    "stage_count": 12,
+    "substage_count": 62,
+    "stages": [
+      {
+        "ordinal": 1,
+        "label": "Launch and authenticate recovery",
+        "substage_count": 4,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Wait for safe initial capacity"
+          },
+          {
+            "ordinal": 2,
+            "label": "Verify executable and native runtime"
+          },
+          {
+            "ordinal": 3,
+            "label": "Resolve newest durable checkpoint"
+          },
+          {
+            "ordinal": 4,
+            "label": "Restore verified predecessor projections"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 2,
+        "label": "Reuse completed work and shared inputs",
+        "substage_count": 3,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Restore authenticated historical inputs"
+          },
+          {
+            "ordinal": 2,
+            "label": "Verify the common game universe"
+          },
+          {
+            "ordinal": 3,
+            "label": "Reuse frozen predictions and fitted components"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 3,
+        "label": "Refresh eligible source observations",
+        "substage_count": 3,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Refresh completed and upcoming games"
+          },
+          {
+            "ordinal": 2,
+            "label": "Refresh historical availability sources"
+          },
+          {
+            "ordinal": 3,
+            "label": "Capture authentic historical and current markets"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 4,
+        "label": "Scaled player and availability research",
+        "substage_count": 16,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Verify player sources and retained feature banks"
+          },
+          {
+            "ordinal": 2,
+            "label": "Prepare chronological player designs"
+          },
+          {
+            "ordinal": 3,
+            "label": "2024–25 T60 chronological helpers"
+          },
+          {
+            "ordinal": 4,
+            "label": "2024–25 T120 chronological helpers"
+          },
+          {
+            "ordinal": 5,
+            "label": "2024–25 outcome models"
+          },
+          {
+            "ordinal": 6,
+            "label": "2025–26 T60 chronological helpers"
+          },
+          {
+            "ordinal": 7,
+            "label": "2025–26 T120 chronological helpers"
+          },
+          {
+            "ordinal": 8,
+            "label": "2025–26 outcome models"
+          },
+          {
+            "ordinal": 9,
+            "label": "Freeze canonical player policies"
+          },
+          {
+            "ordinal": 10,
+            "label": "Refresh current player and availability inputs"
+          },
+          {
+            "ordinal": 11,
+            "label": "Prepare current player designs"
+          },
+          {
+            "ordinal": 12,
+            "label": "Frozen T60 pretest helpers"
+          },
+          {
+            "ordinal": 13,
+            "label": "Frozen T120 pretest helpers"
+          },
+          {
+            "ordinal": 14,
+            "label": "Fit frozen pretest outcome models"
+          },
+          {
+            "ordinal": 15,
+            "label": "Evaluate separate exposed exploratory policies"
+          },
+          {
+            "ordinal": 16,
+            "label": "Save player research and full game ledger"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 5,
+        "label": "Scaled basketball frontier research",
+        "substage_count": 15,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Authenticate historical feature banks"
+          },
+          {
+            "ordinal": 2,
+            "label": "Validation tranche 1 of 5"
+          },
+          {
+            "ordinal": 3,
+            "label": "Validation tranche 2 of 5"
+          },
+          {
+            "ordinal": 4,
+            "label": "Validation tranche 3 of 5"
+          },
+          {
+            "ordinal": 5,
+            "label": "Validation tranche 4 of 5"
+          },
+          {
+            "ordinal": 6,
+            "label": "Validation tranche 5 of 5"
+          },
+          {
+            "ordinal": 7,
+            "label": "Freeze canonical models and ensembles"
+          },
+          {
+            "ordinal": 8,
+            "label": "Prepare current causal feature banks"
+          },
+          {
+            "ordinal": 9,
+            "label": "Frozen pretest fit tranche 1 of 5"
+          },
+          {
+            "ordinal": 10,
+            "label": "Frozen pretest fit tranche 2 of 5"
+          },
+          {
+            "ordinal": 11,
+            "label": "Frozen pretest fit tranche 3 of 5"
+          },
+          {
+            "ordinal": 12,
+            "label": "Frozen pretest fit tranche 4 of 5"
+          },
+          {
+            "ordinal": 13,
+            "label": "Frozen pretest fit tranche 5 of 5"
+          },
+          {
+            "ordinal": 14,
+            "label": "Score canonical test and separate exposed exploration"
+          },
+          {
+            "ordinal": 15,
+            "label": "Save feature, calibration, model and policy evidence"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 6,
+        "label": "Retained research and source continuity",
+        "substage_count": 2,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Restore retained source and feature inventories"
+          },
+          {
+            "ordinal": 2,
+            "label": "Reuse qualified legacy results and record superseded fits"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 7,
+        "label": "Verify canonical evaluation coverage",
+        "substage_count": 1,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Apply the shared validation census"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 8,
+        "label": "Refresh this week’s forecast inputs",
+        "substage_count": 3,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Refresh official schedule, results and markets"
+          },
+          {
+            "ordinal": 2,
+            "label": "Refresh player, team, play-by-play and availability features"
+          },
+          {
+            "ordinal": 3,
+            "label": "Apply authenticated frozen models"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 9,
+        "label": "Scaled direct spread and totals research",
+        "substage_count": 4,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Refresh authentic contract observations"
+          },
+          {
+            "ordinal": 2,
+            "label": "Scaled point and market-relative policies"
+          },
+          {
+            "ordinal": 3,
+            "label": "Scaled distributional, spline and heterogeneous models"
+          },
+          {
+            "ordinal": 4,
+            "label": "Compare models on identical eligible games"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 10,
+        "label": "Prepare current forecasts and owner results",
+        "substage_count": 3,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Verify current source timestamps and forecast inputs"
+          },
+          {
+            "ordinal": 2,
+            "label": "Build completed-season and seven-day game boards"
+          },
+          {
+            "ordinal": 3,
+            "label": "Verify browser-readable outputs"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 11,
+        "label": "Verify scientific and runtime evidence",
+        "substage_count": 3,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Evaluate the V13 acceptance contract"
+          },
+          {
+            "ordinal": 2,
+            "label": "Freeze measured resource evidence"
+          },
+          {
+            "ordinal": 3,
+            "label": "Commit resumable science checkpoint"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      },
+      {
+        "ordinal": 12,
+        "label": "Publish verified durable return",
+        "substage_count": 5,
+        "substages": [
+          {
+            "ordinal": 1,
+            "label": "Stage exact return contents"
+          },
+          {
+            "ordinal": 2,
+            "label": "Build parts no larger than 512 MiB"
+          },
+          {
+            "ordinal": 3,
+            "label": "Verify hashes and reconstruct the archive"
+          },
+          {
+            "ordinal": 4,
+            "label": "Commit verified return metadata and remaining artifacts"
+          },
+          {
+            "ordinal": 5,
+            "label": "Publish verified return pointer after integrity checks"
+          }
+        ],
+        "status": "REGISTERED_AWAITING_OWNER_EXECUTION"
+      }
+    ],
+    "counting_note": "Stages and substages describe the finite workflow. They do not establish completed experiments or guarantee a fit count.",
+    "tracks": [
+      {
+        "label": "Canonical",
+        "selection_rule": "Selection uses prior validation data; current test outcomes do not choose canonical models or policies."
+      },
+      {
+        "label": "Exploratory",
+        "selection_rule": "Current-season optimization remains labeled selection-exposed. Promising policies require frozen prospective evaluation."
+      }
+    ],
+    "status_scope": "Registered plan at release; execution after owner delivery is not observed by this report."
+  },
+  "scaling": {
+    "new_fits": "New continuous predictors use imputation and scaling fitted only inside their training fold. Explicit binary and missingness indicators retain their zero-or-one meaning.",
+    "inference": "Saved transformations are reused at inference. Point and player-minute predictions return to their original units.",
+    "historical_models": "Historical fitted models retain their original transformations and identities. Changed preprocessing uses separately identified new variants.",
+    "optimizer_acceptance": "Scaling and optimizer acceptance are separate requirements. Failed or invalid numerical fits remain blocked with their diagnostics; any allowed recovery is bounded and predeclared.",
+    "framework_corrections": "Consistent named inputs resolve the LightGBM metadata mismatch. One documented import compatibility notice is recorded separately under narrow checks; fit-time numerical warnings remain blocking.",
+    "why_it_matters": "These changes make numerical qualification more consistent and preserve legitimate model comparisons. They do not show that scaling caused every earlier problem or that predictive accuracy improved."
+  },
+  "progress": {
+    "registered_stages": 12,
+    "registered_substages": 62,
+    "heartbeat_seconds_minimum": 10,
+    "heartbeat_seconds_maximum": 15,
+    "display": "Report actual stage and substage, completed and reused work, active fits, failures, blocked work, remaining jobs, measured resources, and admission reasons.",
+    "denominator_rule": "Exact job totals are declared when known. Conditional or undiscovered totals remain labeled; registration is not completion."
+  },
+  "source_coverage": {
+    "status": "COVERAGE_AND_FRESHNESS_REMAIN_INCOMPLETE",
+    "summary": "Preparation preserves the latest verified source evidence; it does not establish that every recently completed game has been refreshed and scored.",
+    "gaps": [
+      "Historical injuries and player identities remain uneven.",
+      "Complete rotations, detailed tracking, and lineup-stint coverage remain incomplete.",
+      "Authentic market terms and prediction-horizon coverage require source-specific verification.",
+      "Unresolved schedule identities remain pending; teams and unavailable thresholds must not be invented."
+    ],
+    "clock_rule": "A new retrieval time does not prove new underlying data. Latest observed quotes are not automatically final pregame quotes."
+  },
+  "forecast_publication": {
+    "new_r15_forecast_board_verified_by_preparation": false,
+    "existing_board_authority": "R13 historical forecasts",
+    "existing_board_labels": "Preserve each board’s original reconstruction, exposure, source, prediction, and market timestamps.",
+    "do_not_relabel": "An R15 release status does not turn older forecasts into new R15 forecasts.",
+    "next_requirement": "New completed-game and upcoming-game boards require verified source, feature, and application receipts."
+  },
+  "limitations": [
+    "No new R15 champion, accuracy gain, additional correct selections, or prospective-performance improvement is established by preparation.",
+    "The bounded qualification does not establish full-season accuracy or the main campaign’s sustained scientific-occupancy gate.",
+    "Seventy percent spread and totals accuracy remains an ambitious research target, not an achieved result or promise.",
+    "Scientific success still requires common-game comparisons, coverage accounting, uncertainty reporting, and prospective evaluation."
+  ],
+  "evidence_basis": [
+    "Verified owner handoff and prepared-release record",
+    "Complete native engineering receipt",
+    "Targeted native framework receipt",
+    "Fresh authentic-dispatch and saved-state proof",
+    "Verified recoverable R14 completion evidence",
+    "Exact registered execution plan",
+    "Verified preparation delivery and reconstruction receipt"
+  ],
+  "operating_limits": {
+    "worker_minimum_target": 4,
+    "worker_hard_ceiling": 42,
+    "native_threads_bounded": true,
+    "memory_aware_admission": true,
+    "cpu_affinity_restricted_by_new_launcher": false,
+    "maximum_compute_cost_usd": 200,
+    "maximum_wall_hours": 24,
+    "publication_reserve_minutes": 60,
+    "idle_resource_wait_seconds": 900,
+    "sustained_scientific_occupancy_acceptance_claimed": false,
+    "resource_deferral_keeps_partial_results": true
+  },
+  "source_observations": [
+    {
+      "label": "Official schedule and results",
+      "observed_pacific": "December 3, 2026 · 3:43 p.m. Pacific",
+      "summary": "322 completed eligible games within 1,226 declared identities in the latest audited R14 census.",
+      "limitation": "This is a dated source count; the preserved R13 forecast board still contains 321 completed games. Later completions and future schedule completeness require refresh."
+    },
+    {
+      "label": "Team, player and play-by-play history",
+      "observed_pacific": "Team boxes: December 2, 2026 · 8:44 p.m. Pacific; player/PBP recapture: December 3 · 3:43 p.m. Pacific",
+      "summary": "Player and play-by-play recapture returned bytes matching earlier durable data.",
+      "limitation": "A new retrieval clock did not establish new underlying games or complete current-history coverage."
+    },
+    {
+      "label": "Official injury reports",
+      "observed_pacific": "Latest audited PDF publication: December 3, 2026 · 3:30 p.m. Pacific",
+      "summary": "Availability sources were acquired, but identity resolution and horizon-specific coverage remain uneven.",
+      "limitation": "Expected starters, complete rotations and minute restrictions are not established by source acquisition alone."
+    },
+    {
+      "label": "Bookmaker and market context",
+      "observed_pacific": "Current batch: December 3, 2026 · 3:48 p.m. Pacific",
+      "summary": "The audited batch contains seven provider future games. DraftKings, Kalshi via an aggregator, and the two Polymarket product identities remain separate.",
+      "limitation": "This is incomplete seven-day coverage. No new native Kalshi terms/settlement refresh was established by the R14 audit."
+    },
+    {
+      "label": "Current forecast applications",
+      "observed_pacific": "Latest actual R14 execution: December 3, 2026",
+      "summary": "Zero of five current-application branches completed; all five were blocked.",
+      "limitation": "No new R14 or R15 forecast board follows from these source captures. New feature and application receipts are required."
+    },
+    {
+      "label": "Unresolved future fixtures",
+      "observed_pacific": "Audited request window: December 3–9, 2026 Pacific",
+      "summary": "18 resolved not-completed identities and two unresolved December 8 Cup identities were retained.",
+      "limitation": "Unresolved teams and unavailable authentic thresholds remain missing; the schedule is not certified complete."
+    }
+  ],
+  "release_integrity": {
+    "status": "PASS_VERIFIED_RECONSTRUCTABLE_PREPARATION_PACKAGE",
+    "zip_bytes": 82223213,
+    "zip_members": 834,
+    "manifest_pinned_files": 833,
+    "parts": 1,
+    "part_limit_bytes": 536870912,
+    "member_hashes_and_crc_verified": true,
+    "exact_reconstruction_tested": true,
+    "uploaded_full_body_sha256_verified": true,
+    "scientific_return_pointers_advanced": false,
+    "verification_clock_note": "Final package verification and readback completed after December 3 at 6:34 p.m. Pacific, separately from the 6:10 p.m. release qualification. The direct-home verification was observed after 6:35 p.m.",
+    "verification_completed_after_utc": "2026-12-04T02:34:07Z"
+  },
+  "scientific_policy": {
+    "canonical_validation_seasons": [
+      "2024-25",
+      "2025-26"
+    ],
+    "canonical_test_season": "2026-27",
+    "primary_evaluation_weights": [
+      0.5,
+      0.5
+    ],
+    "evaluation_sensitivity_weights": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.2,
+        0.8
+      ],
+      [
+        0.1,
+        0.9
+      ]
+    ],
+    "weight_changes_refit_estimators": false,
+    "canonical_current_outcome_selection_allowed": false,
+    "exploratory_current_outcome_selection_exposed": true,
+    "binary_full_coverage_required": true,
+    "authentic_contracts_required": true,
+    "binary_pushes_or_abstention_allowed": false,
+    "sportsbook_pushes_separate": true,
+    "accuracy_target_established": false
+  },
+  "evidence_digests": {
+    "Reviewed public summary": "a700867c7b490beb15f468be9f50305c98f8dabd63a226cb682515b16718c50c",
+    "Verified owner handoff": "8b8e99078ac756a4de7c72276d4451299dce231667d34b32c10f87b22cfb3f94",
+    "Complete native engineering": "092f1d90ad52d2b7e9668e832069c7ced9edd7be0a8eb547606057be6c014b56",
+    "Targeted native framework gate": "a9fcec7328a3d897f1cf9df2736878f373b990faa22192209a09d9a4922c819a",
+    "Fresh authentic dispatch": "18556cf86cae3c18305934623588f4feb97c3c1cdcaef05847b423b885b3049b",
+    "Saved scaling and prediction units": "2be8f27a248e7c08401f3417efcf2378a4066d7ba3fffb229079eb0b7e218e27",
+    "Preparation package": "6f49cdeef076d2e11a6daf389e7c5d17c11d05bf1c4fa960897cfcdb2a5befce",
+    "Archived R14 public status": "216df34588d3b9fd7e4b697362e0f681bb4d62e772943272033d5fd11f313ddf"
+  },
+  "publication": {
+    "scope": "SANITIZED_NBA_PREPARATION_AND_RECOVERY_STATUS_ONLY",
+    "previous_status_file": "../r14_preparation_status.json",
+    "forecast_values_modified": false,
+    "market_values_modified": false,
+    "original_issue_clocks_modified": false,
+    "new_forecast_or_champion_claims": false,
+    "new_hosted_deployment_claimed_by_this_artifact": false,
+    "private_payloads_or_commands_published": false,
+    "source_summary_preserved_except_additive_verified_aggregate_context": false,
+    "assembled_at_utc": "2026-12-04T02:50:23Z",
+    "assembled_display_time": "Public report assembled December 3 at 6:50 p.m. Pacific",
+    "live_owner_execution_status_observed": false,
+    "source_summary_preserved_with_additive_verified_aggregates_and_explicit_clock_scope": true
+  }
+}
