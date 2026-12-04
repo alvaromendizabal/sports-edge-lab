@@ -133,7 +133,7 @@ const server=http.createServer((req,res)=>{
       await page.screenshot({path:path.join(output,`n218r1-board-${origin.label}-${width}.png`),fullPage:true});
       // Preserve the exact previous home and its own publication metadata after the R7 home migration.
       await page.goto(new URL('saved-site-version-94.html',origin.url).href,{waitUntil:'domcontentloaded'});
-      assert.equal(await page.title(),'Week 12 · JMac’s Model Picks | Sports Edge Lab');
+      assert.equal(await page.title(),'Week 12 · Share cards Model Picks | Sports Edge Lab');
       const currentReader=load('publication-snapshot-v94.json');
       const currentLink=page.locator('#n214-reader-update > a');
       const currentEdition=load(new URL(currentReader.field_notes_url).pathname.slice(1)+'week-12-picks.json').edition;

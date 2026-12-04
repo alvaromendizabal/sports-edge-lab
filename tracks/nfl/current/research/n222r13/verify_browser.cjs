@@ -37,7 +37,7 @@ function verifyEvidence(evidence) {
   const fresh = evidence.forecast_freshness;
   assert.equal(fresh.current_predictions_refreshed, false);
   assert.equal(fresh.prices_live, false);
-  assert.deepEqual([fresh.new_forecast_count, fresh.new_JMac_game_picks, fresh.new_circa_recommendations], [0, 0, 0]);
+  assert.deepEqual([fresh.new_forecast_count, fresh.new_share_cards_game_picks, fresh.new_circa_recommendations], [0, 0, 0]);
   assert.equal(fresh.linked_boards, 'ARCHIVED_R8_REPLAYS_ORIGINAL_CLOCKS');
   const science = evidence.scientific_status;
   assert.equal(science.new_R13_owner_results, false);

@@ -97,7 +97,7 @@
     "qualified_current_forecasts": 0,
     "saved_card_data_pin": {
       "bytes": 8274648,
-      "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
+      "sha256": "cc9105516cb809d786ece90bd690c76be5c175ca11b6bef99bbde9029a3bef3f"
     },
     "source_capture_completed_at": "2026-12-01T19:15:30.818881Z",
     "source_refresh_performed_by_status_update": false,

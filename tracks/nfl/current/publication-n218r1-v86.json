@@ -2565,9 +2565,9 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n208/jmac.css",
-        "bytes": 2808,
-        "sha256": "ebe957f043b6c875e3cd86de06f027b17054f02f9a1b6b10f929fbd8ecf40d47",
+        "path": "week-12-field-notes/n208/share-cards.css",
+        "bytes": 2815,
+        "sha256": "6858185703567a6fff763d2af5769c79449f2d5a008a9764978ef84f58ae7a96",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2584,8 +2584,8 @@
       },
       {
         "path": "week-12-field-notes/n208/results.json",
-        "bytes": 5793,
-        "sha256": "27611bb1376f8007125e714195a066df61664d02d851a1ae6f8e67a6204354a6",
+        "bytes": 5800,
+        "sha256": "6256e8c12937048ca8ca3a813038eb0141d31c748a6b2e20ccb51b579ad032cc",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2632,14 +2632,14 @@
       },
       {
         "path": "week-12-field-notes/n209/index.html",
-        "bytes": 126874,
-        "sha256": "ab438b42e32b12b7a18647caaa1590720b4d5ef0240fc3fb24e9459bf97559ca",
+        "bytes": 126898,
+        "sha256": "dba87271253652d4f76b94ef8c3f49c4fcda59aff737f9e82912af94298adb12",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n209/jmac.css",
-        "bytes": 2808,
-        "sha256": "ebe957f043b6c875e3cd86de06f027b17054f02f9a1b6b10f929fbd8ecf40d47",
+        "path": "week-12-field-notes/n209/share-cards.css",
+        "bytes": 2815,
+        "sha256": "6858185703567a6fff763d2af5769c79449f2d5a008a9764978ef84f58ae7a96",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2692,8 +2692,8 @@
       },
       {
         "path": "week-12-field-notes/n210/index.html",
-        "bytes": 44001,
-        "sha256": "02f4662b5bb1093d57683f17162681419e025346d209990cea5c1eb823b96bc4",
+        "bytes": 44008,
+        "sha256": "b76fd5971a04c7eced2035a0428cbdd3f2102c05819a10cc256ecbd3e3cea5c6",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2734,8 +2734,8 @@
       },
       {
         "path": "week-12-field-notes/n211/index.html",
-        "bytes": 101017,
-        "sha256": "eacac37e2ef5fbe4807933176669ae9ca8e4a84e97b6e0be2ff1726ec9afb65d",
+        "bytes": 101024,
+        "sha256": "f32c140aee0139aa885cb81bc01fefacca4c693c2934002ad2dd8f55a57e987d",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2788,8 +2788,8 @@
       },
       {
         "path": "week-12-field-notes/n214/index.html",
-        "bytes": 110182,
-        "sha256": "a2e9ceb2fce518d2b80c4d33451a21f46b6496cfa0d4efb06ebc6f3e493020a6",
+        "bytes": 110198,
+        "sha256": "11e7ec48f06a5341312234901efce92890b24b08521de344ea40c42466bc91cb",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2806,26 +2806,26 @@
       },
       {
         "path": "week-12-field-notes/n214/week-12-picks-1.png",
-        "bytes": 268307,
-        "sha256": "98f994035d8e99bb206391d97024a7e6d549b7df63132f7bc08f833e5bd8c51d",
+        "bytes": 274374,
+        "sha256": "bb4bcde64cfbb8e588c679e2cac897e30b6044ed281aa1d15e946c3983a2b1f5",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n214/week-12-picks-2.png",
-        "bytes": 265980,
-        "sha256": "3e71a81c205e8ff9d4bcd539a82a95af404b0c3233b3d1f41ab8de21e0e6329c",
+        "bytes": 271964,
+        "sha256": "44bcda625497c76182f7a8ef9a09e6b9f8a6194f96961b6206461f714a9b0810",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n214/week-12-picks-3.png",
-        "bytes": 262409,
-        "sha256": "d5cb6832014a097a5925a728375d11ced5ac2a9178505a97ca5f0e8d608f09c9",
+        "bytes": 268455,
+        "sha256": "a1ab3f7870acfc138c55590fc0dc8ee5820e827d07328397b6fa0ee717b885f0",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n214/week-12-picks-4.png",
-        "bytes": 262073,
-        "sha256": "24f9d4d7817624a43b3c218a976269269050aafeae9c9ef943acbdba805007a4",
+        "bytes": 268098,
+        "sha256": "c51606cf6a7865380ca33907c0757ca432f1b20c733e76f3ce8ffe30033ef603",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2842,8 +2842,8 @@
       },
       {
         "path": "week-12-field-notes/n215/index.html",
-        "bytes": 134315,
-        "sha256": "937a693f873b32a493271cd6148ffa6bca0e4634776654027a69631678afe089",
+        "bytes": 134334,
+        "sha256": "a81fcd1b0f682919098e2f2682948709311fe9f4622e0eb22df7f08a332e6075",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2860,26 +2860,26 @@
       },
       {
         "path": "week-12-field-notes/n215/week-12-picks-1.png",
-        "bytes": 267005,
-        "sha256": "d8cd2366eb8e7a0d2ea0b8f902f39014974131531aa7ea154d737d3269b7aaf4",
+        "bytes": 273185,
+        "sha256": "aec083d58e025a7cd8422c8f3976ab46ee7a08e8ac860a09780d5313362186ca",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n215/week-12-picks-2.png",
-        "bytes": 280439,
-        "sha256": "6fc44f25dbeab4fce28d774330331630af5ca246141542b8f2123bd9c9ffc9ab",
+        "bytes": 286597,
+        "sha256": "d2e88b5f504c8ea372f9b7c5e45ed339d57382fdbeb3dcecf1ced1ce7180e5d4",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n215/week-12-picks-3.png",
-        "bytes": 284607,
-        "sha256": "3159744be35a5fec20fe23dff2bd4b87afd97fd05cd4f13fa25f50d25d7f1838",
+        "bytes": 290692,
+        "sha256": "a7c55d389a233c04efd7bd89ac3183d776eeaa3ebfc413e057fd22913a20663c",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n215/week-12-picks-4.png",
-        "bytes": 285088,
-        "sha256": "e445b59843e0f4eed4f1592fefc6d6bc251aa7ed4e9a1e0d3e20c793392016aa",
+        "bytes": 291114,
+        "sha256": "ca2dda0ea007d87b03ae005070a91a6af8e35eddf8f0a2f04c6c29253136c5d2",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2896,8 +2896,8 @@
       },
       {
         "path": "week-12-field-notes/n216/index.html",
-        "bytes": 151782,
-        "sha256": "457ea7760da9010c7ee96216f88833ad51bc0d0387e6c2b235c220e6f2cc12ae",
+        "bytes": 151801,
+        "sha256": "692c9a124418782526a712642d0796ebf5b35dc4d266f3f034cb53a130157277",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2914,26 +2914,26 @@
       },
       {
         "path": "week-12-field-notes/n216/week-12-picks-1.png",
-        "bytes": 279206,
-        "sha256": "d3a8a020b8f3145fa7592f2ceec1c816641a9ba07dcee988d2d6a6773657a7d6",
+        "bytes": 285624,
+        "sha256": "bb2920c72395451c39b28c3cd6c0d65753139801731c27d1608d120be2734459",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n216/week-12-picks-2.png",
-        "bytes": 282027,
-        "sha256": "57aa5720bf38229bc29b05142d33d3f6d4a37bad7f5d093e59ccd81ec9f8dbbf",
+        "bytes": 288179,
+        "sha256": "5feeab47edcf24643c2b454de65aaa9aeca0b390b76a6ead3a37b5ccd5235d61",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n216/week-12-picks-3.png",
-        "bytes": 285358,
-        "sha256": "aebc7158c68d72dcde7ad9c233d3ebcfb5f741b5fc9e73449f3f2a5bc0901cc4",
+        "bytes": 291453,
+        "sha256": "e612824b3ff9ca86fcfa7b66132a48ff3bcc9cf4f8213c1a5eb384a79d311fa0",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n216/week-12-picks-4.png",
-        "bytes": 286862,
-        "sha256": "5262d079bdbdb171f5484782a66d0b3813026ad879690bb9ca78865305fda4d4",
+        "bytes": 292908,
+        "sha256": "870d3d3a20e585b504a6dda0f0550cf4ecea5f53828022f6427989b6ecaa2eb1",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2950,8 +2950,8 @@
       },
       {
         "path": "week-12-field-notes/n217/index.html",
-        "bytes": 178257,
-        "sha256": "da2eef17de5bf18778390f4f8074fd17753b04d8f2d69027dacc52b8beeec1ea",
+        "bytes": 178276,
+        "sha256": "5ce20ff7c1aa5e8f775280131196cfda5a183f259d17f7a641f9db44b7a5d029",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2968,26 +2968,26 @@
       },
       {
         "path": "week-12-field-notes/n217/week-12-picks-1.png",
-        "bytes": 205445,
-        "sha256": "9cbb09a5e9d57d3b40358f65f83a372973f77cb0086d427b3c17eb9d17df1127",
+        "bytes": 203628,
+        "sha256": "091a9400dcf6dc2921e11ab678dab1e8f3be5ca7894d2376f528f84934b852da",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n217/week-12-picks-2.png",
-        "bytes": 213710,
-        "sha256": "732eba6be3532d4feefad075502694ef246af38ee5f75b10377ecd72aa7413f3",
+        "bytes": 211962,
+        "sha256": "83a50fa2810c8ac780ebea06eae8f0cdecf67e9084ea619fa49083a3cb355caa",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n217/week-12-picks-3.png",
-        "bytes": 218557,
-        "sha256": "5cdc53b816bbcad082bf4683877f1e2e8f5091d01c4148ba392ff4b85e9e8c3b",
+        "bytes": 216806,
+        "sha256": "1aafcc7598710c5f6d880def5e6337ee9054fc88dcb60aae1a9439a7fe7c2b4d",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n217/week-12-picks-4.png",
-        "bytes": 223259,
-        "sha256": "33acdbb39b658b3a131145b971bf8815ff604146e91bb343aa38a24dcdd6facf",
+        "bytes": 221463,
+        "sha256": "52054754f1bdf8a644cd0fa70aaeadb56454183dca3986d048060d2f57a01642",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -3028,26 +3028,26 @@
       },
       {
         "path": "week-12-field-notes/n218r1/week-12-picks-1.png",
-        "bytes": 205775,
-        "sha256": "4c7cfc264d06e500edfc462ecaf9d29d0c97329cd5e22eb3dc370ad735c4c305",
+        "bytes": 206731,
+        "sha256": "8f7dcaea307d9f9cb55162bda2868d0f9a6ffe9b19bd89b333f250ae34a24778",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n218r1/week-12-picks-2.png",
-        "bytes": 212709,
-        "sha256": "dfcf156278c7ac321924eaafaf939d83e03f60a11be2f71ba9e00c684420e34b",
+        "bytes": 213102,
+        "sha256": "fce2c420ec0c07c7a7fe539d4f8d4eb31a9d5ff2eb8ca7268a244e29c5d0491b",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n218r1/week-12-picks-3.png",
-        "bytes": 215695,
-        "sha256": "7b63a75f198e1f584ca2e29cfd3b0d8f88a2f42509c04e101ac6663afbce0839",
+        "bytes": 215968,
+        "sha256": "27a00187e615fb7dc6305d9a40c4ba9b3f33b1e328a59c83bf237ae6150a667d",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n218r1/week-12-picks-4.png",
-        "bytes": 212833,
-        "sha256": "1472703b5500fb43a9fb980164de2b918225ce16026b854707f9b5edca595bbd",
+        "bytes": 213033,
+        "sha256": "b91b1d07c8f82b826131609e0019d13db142aa31e8da1621040190c8ce9d1ff2",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {

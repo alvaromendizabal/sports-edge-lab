@@ -1,6 +1,6 @@
 # FBS V144 · recovery and settled Kalshi decisions
 
-December 4, 2026. V144 passed 18/18 native release checks. The owner retains control of the research launch. Preparation produced **zero production fits, calibrations or newly issued forecasts**. [All-game dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/spread-totals/v144/) · [Weekly JMac cards](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/spread-totals/v144/jmac/) · [Machine-readable evidence](release-status.json)
+December 4, 2026. V144 passed 18/18 native release checks. The owner retains control of the research launch. Preparation produced **zero production fits, calibrations or newly issued forecasts**. [All-game dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/spread-totals/v144/) · [Weekly share cards](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/share-cards/) · [Machine-readable evidence](release-status.json)
 
 ## A past pregame decision for every graded contract
 

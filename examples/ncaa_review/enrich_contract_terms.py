@@ -338,12 +338,12 @@ def main():
     enriched, proof = enrich_contract_terms(before, payload_sha256=args.input_sha256,
         ledger_bytes=args.terms_ledger.read_bytes(), ledger_sha256=args.terms_ledger_sha256,
         read_terms=_local_reader(args.artifacts_root), read_pdf=_local_reader(args.official_terms_root, official=True))
-    files = {'jmac.enriched.json': _encoded(enriched)}
+    files = {'share_cards.enriched.json': _encoded(enriched)}
     if args.input_native_html:
         try:
-            from .apply_jmac_presentation import encoded_data
+            from .apply_share_cards_presentation import encoded_data
         except ImportError:
-            from apply_jmac_presentation import encoded_data
+            from apply_share_cards_presentation import encoded_data
         native = args.input_native_html.read_bytes()
         _require(_digest(native) == _sha(args.input_native_html_sha256), 'NATIVE_HTML_PIN_MISMATCH')
         text = native.decode('utf-8')
