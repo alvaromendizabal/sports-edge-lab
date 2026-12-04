@@ -336,11 +336,11 @@ function verifyHostedHtml(observed, source, context) {
       "research/week13-20261203/index.html", "research/week13-20261203/board.json",
       ...Array.from({length:7}, (_, i) => `research/week13-20261203/cards/week13-${String(i + 1).padStart(2,"0")}.png`)];
     assert.equal(r14AdditionalPaths.length, 11);
-    const accuracyPaths = ["research/accuracy-20261204/index.html", "research/accuracy-20261204/data.json", "research/accuracy-20261204/games.csv"];
+    const accuracyPaths = ["research/accuracy-20261204/index.html", "research/accuracy-20261204/data.json", "research/accuracy-20261204/games.csv", "research/accuracy-20261204/replay-180.html", "research/accuracy-20261204/replay-180.json", "research/accuracy-20261204/replay-180.csv"];
     const currentAssetMap = new Map(assets.map(a => [a.path, a]));
     assert.equal(currentAssetMap.size, assets.length, "Duplicate declared current asset");
     assert.equal(assets.length, priorSnapshot.verification.assets.length + additionalPaths.length + r14AdditionalPaths.length + accuracyPaths.length);
-    assert.equal(assets.length, 606);
+    assert.equal(assets.length, 609);
     for (const priorAsset of priorSnapshot.verification.assets) {
       const currentAsset = currentAssetMap.get(priorAsset.path);
       assert(currentAsset, "Historical declared asset removed: " + priorAsset.path);
@@ -371,8 +371,8 @@ function verifyHostedHtml(observed, source, context) {
       assert.equal(sourceMap.assets[route].source_path, route + ".txt");
     }
     const coverage = receipt.verification.manifest_coverage;
-    assert.equal(coverage.declared_assets, 606);
-    assert.equal(coverage.total_dist_files, 620);
+    assert.equal(coverage.declared_assets, 609);
+    assert.equal(coverage.total_dist_files, 623);
     assert.deepEqual(coverage.explicitly_excluded_preserved_archive_files,
       priorV100.verification.manifest_coverage.explicitly_excluded_preserved_archive_files);
     assert.equal(coverage.explicitly_excluded_preserved_archive_files.length, 14);

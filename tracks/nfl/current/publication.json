@@ -1,7 +1,7 @@
 {
   "all_games_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8-season/",
-  "archive_bytes": 92262400,
-  "archive_sha256": "3751278b199af886ef48f2a833f4622c92e59f92162a2998427c753c8ea52995",
+  "archive_bytes": 93009920,
+  "archive_sha256": "0a3f2344cf102e4959a45dae149ad76090611bf7126dc057869f8e4eb2381e04",
   "archived_week12_scope": {
     "as_issued_and_replay_combined": false,
     "completed_games": 178,
@@ -26,13 +26,13 @@
     "week_upcoming_at_capture": 1
   },
   "audience": "public",
-  "current_research_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/accuracy-20261204/",
+  "current_research_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/accuracy-20261204/replay-180.html",
   "dedicated_circa_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/#circa",
-  "deployed_at": "2026-12-04T21:24:55.686304+00:00",
-  "deployed_source_map": "publication-source-map-v104.json",
+  "deployed_at": "2026-12-04T21:45:21.754620+00:00",
+  "deployed_source_map": "publication-source-map-v105.json",
   "field_notes_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/week13-20261203/",
   "github_source_provenance": "Owner-requested presentation redaction plus saved-output accuracy rescore. Historical issue clocks and numerical evidence preserved. Privacy asset changes have explicit original and current hashes.",
-  "native_publication_receipt": "publication-privacy-accuracy-v104.json",
+  "native_publication_receipt": "publication-privacy-accuracy-v105.json",
   "phone_cards_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/week13-20261203/#cards",
   "preserved_version100_full_receipt": "publication-snapshot-v100.json",
   "preserved_version98_full_receipt": "publication-snapshot-v98.json",
@@ -91,8 +91,8 @@
     },
     "status": "VERIFIED_READY_OWNER_LAUNCH_PENDING"
   },
-  "site_source_commit": "831e38d4e2939764ce6e742f4eabbc113d5d820c",
-  "site_version": 104,
+  "site_source_commit": "39e515dbb3ee91ce73710c29048bfbe98cb9694b",
+  "site_version": 105,
   "status": "DEPLOYED_AWAITING_HTTP_HASH_AUDIT",
   "verification": {
     "all_match": false,
@@ -1115,6 +1115,39 @@
         "bytes": 229463,
         "path": "research-history.html",
         "sha256": "80bf439ad4567d16edc600195785b202c14524c8fd03d0cca5a7502fb1453aba",
+        "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
+      },
+      {
+        "path": "research/accuracy-20261204/data.json",
+        "sha256": "858042259bc2a034fba5ef962dbc6f7568146fe3070aa13bd346807aa643388b",
+        "bytes": 670677
+      },
+      {
+        "path": "research/accuracy-20261204/games.csv",
+        "sha256": "1ae30e71170c793bd08a6b63abfeb10b41ae13fece6a0357f9dc9fa1438b76a8",
+        "bytes": 255204
+      },
+      {
+        "path": "research/accuracy-20261204/index.html",
+        "sha256": "1a30151ddcfb4444de45059d25f5d2b814faabd9a56c6b96813f6ed1a95932f4",
+        "bytes": 537860
+      },
+      {
+        "path": "research/accuracy-20261204/replay-180.csv",
+        "sha256": "a1acdea90d52ce76057c1713ad9227aa228215ecf0eb6b9788df67d6f45cfa93",
+        "bytes": 257314,
+        "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
+      },
+      {
+        "path": "research/accuracy-20261204/replay-180.html",
+        "sha256": "c8133411e3379012ce050c907a9be376ea5dd8bb49734d528653bbc649c185f5",
+        "bytes": 538230,
+        "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
+      },
+      {
+        "path": "research/accuracy-20261204/replay-180.json",
+        "sha256": "4fb1142c531bd55dc39b6558c521f50c043e0133dc2891fc21fa03d9339269e8",
+        "bytes": 524826,
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
@@ -3026,12 +3059,6 @@
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 2813,
-        "path": "week-12-field-notes/n208/shareable.css",
-        "sha256": "47ea76a4d2fcc935116d97febc52a6a0c4f0f6e90444c38315d574b9a05cbb52",
-        "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
-      },
-      {
         "bytes": 31048,
         "path": "week-12-field-notes/n208/postseason/index.html",
         "sha256": "879af2f6c61277ec96da0c7d54514bf7caee84743e0ce38d125d263eef4dab79",
@@ -3047,6 +3074,12 @@
         "bytes": 5798,
         "path": "week-12-field-notes/n208/results.json",
         "sha256": "4a125b1496e4ca6e976905991d5d3c3dc65c15e452a1516a870aac8be13081fa",
+        "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
+      },
+      {
+        "bytes": 2813,
+        "path": "week-12-field-notes/n208/shareable.css",
+        "sha256": "47ea76a4d2fcc935116d97febc52a6a0c4f0f6e90444c38315d574b9a05cbb52",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
@@ -3098,12 +3131,6 @@
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 2813,
-        "path": "week-12-field-notes/n209/shareable.css",
-        "sha256": "47ea76a4d2fcc935116d97febc52a6a0c4f0f6e90444c38315d574b9a05cbb52",
-        "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
-      },
-      {
         "bytes": 10347,
         "path": "week-12-field-notes/n209/postseason/index.html",
         "sha256": "a17c0edb3d81d52cac1af13ad92872b66ecb85d3fc202a7501362920d86d5aae",
@@ -3119,6 +3146,12 @@
         "bytes": 725,
         "path": "week-12-field-notes/n209/results.json",
         "sha256": "af21c1feb31223e0b41dacb9f92f7e22ec1e9a70436546561b0f291df9de1a30",
+        "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
+      },
+      {
+        "bytes": 2813,
+        "path": "week-12-field-notes/n209/shareable.css",
+        "sha256": "47ea76a4d2fcc935116d97febc52a6a0c4f0f6e90444c38315d574b9a05cbb52",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
@@ -3266,27 +3299,27 @@
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 268307,
+        "bytes": 220571,
         "path": "week-12-field-notes/n214/week-12-picks-1.png",
-        "sha256": "98f994035d8e99bb206391d97024a7e6d549b7df63132f7bc08f833e5bd8c51d",
+        "sha256": "cbdbaa4d7a4022277e5b3efa8709bb40c0eb5510319e135aba1e88cf5152c817",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 265980,
+        "bytes": 218307,
         "path": "week-12-field-notes/n214/week-12-picks-2.png",
-        "sha256": "3e71a81c205e8ff9d4bcd539a82a95af404b0c3233b3d1f41ab8de21e0e6329c",
+        "sha256": "3bdd77f2ad606a983c8a3582d0dbe3ecb5cb97e6d2b58d3d443a2f0024d8f347",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 262409,
+        "bytes": 217783,
         "path": "week-12-field-notes/n214/week-12-picks-3.png",
-        "sha256": "d5cb6832014a097a5925a728375d11ced5ac2a9178505a97ca5f0e8d608f09c9",
+        "sha256": "3f1e94ec64d9a2d083148c9ae5b56631a66a9b159c525c57b7ebb31b67ab7a6e",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 262073,
+        "bytes": 219198,
         "path": "week-12-field-notes/n214/week-12-picks-4.png",
-        "sha256": "24f9d4d7817624a43b3c218a976269269050aafeae9c9ef943acbdba805007a4",
+        "sha256": "d5217701f4ff897285b968cd954c31a4851b96504f726b83bd24615d221c23b8",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
@@ -3320,27 +3353,27 @@
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 267005,
+        "bytes": 221204,
         "path": "week-12-field-notes/n215/week-12-picks-1.png",
-        "sha256": "d8cd2366eb8e7a0d2ea0b8f902f39014974131531aa7ea154d737d3269b7aaf4",
+        "sha256": "9081c2485890702953f62540f59e20e67d03df4858b6674fb797fe46e9cdcd1a",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 280439,
+        "bytes": 221053,
         "path": "week-12-field-notes/n215/week-12-picks-2.png",
-        "sha256": "6fc44f25dbeab4fce28d774330331630af5ca246141542b8f2123bd9c9ffc9ab",
+        "sha256": "5f7a2a390bc71c234da6b13ed2da4cbfdb993e860214d710d270598025d6dd4c",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 284607,
+        "bytes": 223431,
         "path": "week-12-field-notes/n215/week-12-picks-3.png",
-        "sha256": "3159744be35a5fec20fe23dff2bd4b87afd97fd05cd4f13fa25f50d25d7f1838",
+        "sha256": "08744598cc9758bfd5fc20beef1e82cb2a5fefcc312116e03a6cdebd6c5b852f",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 285088,
+        "bytes": 224828,
         "path": "week-12-field-notes/n215/week-12-picks-4.png",
-        "sha256": "e445b59843e0f4eed4f1592fefc6d6bc251aa7ed4e9a1e0d3e20c793392016aa",
+        "sha256": "998597cd3673331f6d8d8e4a11f3b201ada40e94154eb04d0ff0c2295735c11b",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
@@ -3374,27 +3407,27 @@
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 279206,
+        "bytes": 220014,
         "path": "week-12-field-notes/n216/week-12-picks-1.png",
-        "sha256": "d3a8a020b8f3145fa7592f2ceec1c816641a9ba07dcee988d2d6a6773657a7d6",
+        "sha256": "60fc73a73a417aa4989a971bdc0ad4377f44e8489cf6ca743b1b54955b27ac07",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 282027,
+        "bytes": 223070,
         "path": "week-12-field-notes/n216/week-12-picks-2.png",
-        "sha256": "57aa5720bf38229bc29b05142d33d3f6d4a37bad7f5d093e59ccd81ec9f8dbbf",
+        "sha256": "dff80aa25a9ea255819f4555cbc954f59b31cd5ce5a28421b2f1504ae253cd6a",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 285358,
+        "bytes": 225743,
         "path": "week-12-field-notes/n216/week-12-picks-3.png",
-        "sha256": "aebc7158c68d72dcde7ad9c233d3ebcfb5f741b5fc9e73449f3f2a5bc0901cc4",
+        "sha256": "f955c8aa7e769c2fb439951b40ff5e357a201842c3bd3aedc6a984ec9ac47e4e",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 286862,
+        "bytes": 227962,
         "path": "week-12-field-notes/n216/week-12-picks-4.png",
-        "sha256": "5262d079bdbdb171f5484782a66d0b3813026ad879690bb9ca78865305fda4d4",
+        "sha256": "55534d038b650caed432ed5d0d31258435c904bcdfba11c923bd28d765670b94",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
@@ -3428,27 +3461,27 @@
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 205445,
+        "bytes": 219617,
         "path": "week-12-field-notes/n217/week-12-picks-1.png",
-        "sha256": "9cbb09a5e9d57d3b40358f65f83a372973f77cb0086d427b3c17eb9d17df1127",
+        "sha256": "be28455abd5a67cbe5e5028cf24e6df9933922df49e9e974f332b971db83a1cd",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 213710,
+        "bytes": 224102,
         "path": "week-12-field-notes/n217/week-12-picks-2.png",
-        "sha256": "732eba6be3532d4feefad075502694ef246af38ee5f75b10377ecd72aa7413f3",
+        "sha256": "5e49f42bc4bfc276dd3b719a1f17856b475160a73760dd47618a565d8119fcce",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 218557,
+        "bytes": 226619,
         "path": "week-12-field-notes/n217/week-12-picks-3.png",
-        "sha256": "5cdc53b816bbcad082bf4683877f1e2e8f5091d01c4148ba392ff4b85e9e8c3b",
+        "sha256": "9583760e7f5e7c8c56c159eddf14258bd00899e309f3eb2a482fdbad02428006",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 223259,
+        "bytes": 227815,
         "path": "week-12-field-notes/n217/week-12-picks-4.png",
-        "sha256": "33acdbb39b658b3a131145b971bf8815ff604146e91bb343aa38a24dcdd6facf",
+        "sha256": "35971feabea866557843344f33fda1a16ce26b28ef5dda2a6a72c589d8a7af21",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
@@ -3488,27 +3521,27 @@
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 205775,
+        "bytes": 220003,
         "path": "week-12-field-notes/n218r1/week-12-picks-1.png",
-        "sha256": "4c7cfc264d06e500edfc462ecaf9d29d0c97329cd5e22eb3dc370ad735c4c305",
+        "sha256": "d9e29297f46f52591f3282d5af910cb40344ea690a5a3c3766d705a4b61664b6",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 212709,
+        "bytes": 224514,
         "path": "week-12-field-notes/n218r1/week-12-picks-2.png",
-        "sha256": "dfcf156278c7ac321924eaafaf939d83e03f60a11be2f71ba9e00c684420e34b",
+        "sha256": "ba77d2faf23bb5c2c34de2c732561187902500e1bb93c18850ab9dbb682056c3",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 215695,
+        "bytes": 230754,
         "path": "week-12-field-notes/n218r1/week-12-picks-3.png",
-        "sha256": "7b63a75f198e1f584ca2e29cfd3b0d8f88a2f42509c04e101ac6663afbce0839",
+        "sha256": "a9d78a8d66e4592ace8c0ed1bcf52eb598b149158a4092c7dc49ad6b7c314883",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 212833,
+        "bytes": 240168,
         "path": "week-12-field-notes/n218r1/week-12-picks-4.png",
-        "sha256": "1472703b5500fb43a9fb980164de2b918225ce16026b854707f9b5edca595bbd",
+        "sha256": "a103f858eee4b6c24be9528ba9fb87778887164fd9b50151d118943fba7dbcfc",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
@@ -3566,27 +3599,27 @@
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 220341,
+        "bytes": 219687,
         "path": "week-12-field-notes/n219/week-12-picks-1.png",
-        "sha256": "dad93bcc85e19bc429db93e4c311623de60c5b8054c5ab20b50ddbf67ce9142b",
+        "sha256": "496fc4b487285c9df5e95c0ba6ff441a4cb79013718e1549641aa1946070df6a",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 227992,
+        "bytes": 223808,
         "path": "week-12-field-notes/n219/week-12-picks-2.png",
-        "sha256": "fde877ba5355f77263687abc2c1ba52bc080506109cca02aa8f6398ae78345b5",
+        "sha256": "8010ba703f66cfd31510494e8967ff014502cff8a4fb41f3ad522ac720a262fb",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 232257,
+        "bytes": 226827,
         "path": "week-12-field-notes/n219/week-12-picks-3.png",
-        "sha256": "1a5341e9b73340aedc1db0162fa09d56f22d16937f145cf5ce7a6140e5575305",
+        "sha256": "578ca01834b0570b2aa11cc1adabda19c60fd4dfc98dcf182d328a7ff87be998",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 234745,
+        "bytes": 227836,
         "path": "week-12-field-notes/n219/week-12-picks-4.png",
-        "sha256": "b3bba86f1e0260632cc043927f7244df6b577124bb8c4ff1ca30dfe35621d704",
+        "sha256": "495528f9a5be369126dbe8bfd46c1c86ab7fc9aa956dc31b185993b04821ad3f",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
@@ -3644,27 +3677,27 @@
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 220519,
+        "bytes": 219814,
         "path": "week-12-field-notes/n220/week-12-picks-1.png",
-        "sha256": "e69e5543a8089dcf075b63cb7e0713584a5874e188b2951918185c0233388095",
+        "sha256": "e836b658fffa09e4585027f3b823861881e7eea57d30e805c1f1089deb3a926c",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 228164,
+        "bytes": 223846,
         "path": "week-12-field-notes/n220/week-12-picks-2.png",
-        "sha256": "809e56b217a89573a99413d47795619e33df5579c698fd38546c7bc45debec49",
+        "sha256": "72eb7558360bc64640979aab4e3e54669ba17f9dfe1f6306f5d657dcd2764e54",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 232387,
+        "bytes": 226846,
         "path": "week-12-field-notes/n220/week-12-picks-3.png",
-        "sha256": "a37d9d378455ddc474a0c5d13cef0cb168fceef3bb960c00e17988fbe776d056",
+        "sha256": "b0f14581edfe3d3c47a08821550988a36736e488d427a74babd93b5ebfa5485d",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
-        "bytes": 231930,
+        "bytes": 224629,
         "path": "week-12-field-notes/n220/week-12-picks-4.png",
-        "sha256": "87dba9d5c73cd564e1cae541b48503c2019bf4d7e0d6a3015450224ed2723057",
+        "sha256": "47c618b3bb2241217530fc62cd5ddc89e9603d6339b6ad02caa8f0bbcddcf68c",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
       },
       {
@@ -3714,21 +3747,6 @@
         "path": "weeks/18/index.html",
         "sha256": "6de87da2fb775f0026118916c3e3c001c9c5e267a458a1e483d2d1d3894a8676",
         "verification": "DECLARED_SOURCE_PENDING_COMPLETE_CURRENT_HTTP_AND_BROWSER_RECHECK"
-      },
-      {
-        "path": "research/accuracy-20261204/index.html",
-        "sha256": "d69e93adf5394df91becba0834cf39fb5dcbd5169f4d48ee8d194a398da708e1",
-        "bytes": 537411
-      },
-      {
-        "path": "research/accuracy-20261204/data.json",
-        "sha256": "858042259bc2a034fba5ef962dbc6f7568146fe3070aa13bd346807aa643388b",
-        "bytes": 670677
-      },
-      {
-        "path": "research/accuracy-20261204/games.csv",
-        "sha256": "1ae30e71170c793bd08a6b63abfeb10b41ae13fece6a0357f9dc9fa1438b76a8",
-        "bytes": 255204
       }
     ],
     "base_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
@@ -3738,7 +3756,7 @@
     "managed_preview_desktop_observed": false,
     "manifest_coverage": {
       "coverage_statement": "603 of 617 deployed files declared; same14 historical exclusions; no prior declared asset removed.",
-      "declared_assets": 606,
+      "declared_assets": 609,
       "explicitly_excluded_preserved_archive_files": [
         "dashboard_n088/.nojekyll",
         "dashboard_n088/historical.json",
@@ -3755,7 +3773,7 @@
         "research/n222r7/__pycache__/build_public.cpython-312.pyc",
         "research/n222r7/__pycache__/render_phone_cards.cpython-312.pyc"
       ],
-      "total_dist_files": 620
+      "total_dist_files": 623
     },
     "method": "Complete strict asset readback and live Chromium checks pending new exact-head CI; bounded deployment evidence is recorded separately.",
     "privacy_redaction": "privacy-redaction-20261204.json",
