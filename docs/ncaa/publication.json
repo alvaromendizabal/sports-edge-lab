@@ -19,8 +19,8 @@
       "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
     },
     "jmac_presentation.js": {
-      "bytes": 29714,
-      "sha256": "347ca43b85b3742cf6d4f0203cc479ce67241b895f4d51790c9437fd9fa03e1a"
+      "bytes": 45716,
+      "sha256": "b708b9ed9c956e6dcd4690b33c461ecf83fa441daf7f47d416151a45c72f9c86"
     },
     "jmac_sample.png": {
       "bytes": 307312,
@@ -30,6 +30,14 @@
       "bytes": 5849,
       "sha256": "6c5a501e2e43ccf6c36f5103e3cc8a01f6ebc6b2507fb1ef53e9691c915126a7"
     },
+    "jmac_saved_sample_repair2.png": {
+      "bytes": 320194,
+      "sha256": "a04f4b19882af3183517c0f6a34bf069000e98456319c3b568a5a2b91fe80f38"
+    },
+    "jmac_saved_sample_repair2.svg": {
+      "bytes": 6832,
+      "sha256": "85f2c8f9e98a14eda6c6bef265f30308a7e38b0b6026f6bd77f4cadc1d1d6560"
+    },
     "jmac_verification.json": {
       "bytes": 1453349,
       "sha256": "0355c8abf929e60b3710b66288f4c0912b41e485d4fc1c16870ae14f34aeb0c5"
@@ -37,6 +45,34 @@
     "owner_status_latest.json": {
       "bytes": 5258,
       "sha256": "549cfa4037e31781966d14bd98eed627727f95319a3ff476ef7df23d50aeab2c"
+    },
+    "repair2_status.css": {
+      "bytes": 3623,
+      "sha256": "d1302adc873ebacd3f04c94e9a18ee6909474e5e80e04de1098a09751bc87a3b"
+    },
+    "repair2_status.html": {
+      "bytes": 4968,
+      "sha256": "ee6e79a0bdd6b0daa84663452431c9f9bd4c49eff79633d67ca3c4cffff8f70b"
+    },
+    "repair2_status.js": {
+      "bytes": 3074,
+      "sha256": "41fb28e664776a6e0b7358ec2806ebfc05af625bbeb717d108d7ff59125ca8e1"
+    },
+    "repair2_status.json": {
+      "bytes": 4652,
+      "sha256": "525f8cae8ca54a135b28ecbbf4252809ee4e0b7c218534b26b7e93f208462b82"
+    },
+    "repair2_status_phone.png": {
+      "bytes": 291040,
+      "sha256": "41cb014c89c2a1998204d52080c288135ff5ad38806303f55f7c05483e70fd11"
+    },
+    "repair2_status_phone.svg": {
+      "bytes": 4946,
+      "sha256": "aa4cd7d71796031fd8718ce7c99596bfd9927200444d745d20d8541a68dd4286"
+    },
+    "repair2_status_section.html": {
+      "bytes": 3626,
+      "sha256": "86f76f57c7aa2ff23584532aa81d8d0ef72c0b3a9187b998ab692fe254675fbb"
     },
     "spread_totals.html": {
       "bytes": 285521,
@@ -236,6 +272,17 @@
   "main_owner_research_launch_actor": "OWNER",
   "main_owner_research_launched": true,
   "main_owner_research_launched_by_status_update": false,
+  "next_repair2_release": {
+    "hosted_deployment_performed": false,
+    "new_forecasts": 0,
+    "new_owner_fits": 0,
+    "owner_run_launched": false,
+    "review_route": "repair2_status.html",
+    "source_capture_completed_at": "2026-12-01T19:15:30.818881Z",
+    "source_sha256": "fca9385def3e3e2f0f9df59f655407f07d55a20d00a351754382cf8aa320b0ff",
+    "source_snapshot_unchanged": true,
+    "status": "LOCAL_ENGINEERING_VERIFIED_NATIVE_QUALIFICATION_BLOCKED"
+  },
   "operational_status_updated_at": "2026-12-01T20:41:23.274974+00:00",
   "owner_command_available": false,
   "primary_route_alias": {
@@ -420,7 +467,7 @@
     "status_notice_paragraphs_inherit_readable_text_color": true,
     "verified_source_refresh_preserves_prior_history": true
   },
-  "release": "V13 NCAA Spread & Totals \u00b7 R58 failed owner execution; successor qualification pending",
+  "release": "V13 NCAA Spread & Totals \u00b7 repair2 locally verified; native qualification blocked",
   "repository_entry": {
     "bytes": 4905215,
     "current_execution_status": "spread_totals.html",
@@ -432,13 +479,14 @@
     "sha256": "97425d236c27c23598f0bdf486c5824131096eef0ad2de9d3a8049efba228f83",
     "sites_root_alias_is_separate": true
   },
+  "retained_prior_public_release_label": "V13 NCAA Spread & Totals \u00b7 R58 failed owner execution; successor qualification pending",
   "retained_research_snapshot": {
     "embedded_data_unchanged": true,
     "path": "spread_totals.html",
     "status_labels_inside_saved_review_are_historical": true
   },
   "schema": "sel.ncaa.r58.publication_status.v1",
-  "status": "FAILED_RESUMABLE_SUCCESSOR_QUALIFICATION_PENDING",
+  "status": "REPAIR2_LOCAL_ENGINEERING_VERIFIED_NATIVE_QUALIFICATION_BLOCKED",
   "training_history_review": {
     "complete_feature_continuity_from_2020_01_01_proven": false,
     "evidence_date": "2026-12-01",

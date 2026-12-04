@@ -1,0 +1,108 @@
+{
+  "canonical_source_sha256": "fca9385def3e3e2f0f9df59f655407f07d55a20d00a351754382cf8aa320b0ff",
+  "deployment": {
+    "current_live_release_reverified": false,
+    "last_recorded_hosted_version": 63,
+    "new_deployment_receipt": false,
+    "status": "PREPARED_SOURCE_NOT_DEPLOYED"
+  },
+  "engineering": {
+    "final_refit_component_evidence_source_sha256": "fca9385def3e3e2f0f9df59f655407f07d55a20d00a351754382cf8aa320b0ff",
+    "final_refit_component_tests_passed": 85,
+    "merged_tests_passed": 851,
+    "native_acceptance_claimed": false,
+    "status": "LOCALLY_VERIFIED_ENGINEERING",
+    "whole_source_acceptance_transferred_from_previous_candidate": false
+  },
+  "native": {
+    "installation_readback_verified": false,
+    "qualification_status": "BLOCKED_AUTOMATIC_APPROVAL_REVIEW"
+  },
+  "owner": "ncaa_basketball",
+  "prepared_on_pacific": "2026-12-02",
+  "previous_owner_run": {
+    "archived_summary_scientific_completeness": "PARTIAL",
+    "campaign_completeness": "PARTIAL",
+    "completed_at": "2026-12-01T20:28:13.481623+00:00",
+    "current_physical_fit_reuses": 0,
+    "failure": {
+      "classification": "SOURCE_FAMILY_ISOLATION_GUARD_REJECTED_NEW_AVAILABILITY_MODULE",
+      "confirmed_by": "VERIFIED_RETURN_SUMMARY_AND_FAILURE_TRACE",
+      "public_summary": "An older source-family isolation guard classified the new availability module as a legacy injury dependency and stopped startup. The correction and actual recovery qualification remain pending."
+    },
+    "failure_phase": "BEFORE_FIRST_SCIENTIFIC_STAGE",
+    "fit_count_scope": "THIS_ATTEMPT_NEWLY_COMMITTED_TYPED_HEADS_ONLY; reused same-run checkpoints excluded; unsuccessful or uncommitted estimation not asserted zero",
+    "fit_process_ids_observed": [],
+    "historical_work_preserved": true,
+    "launch_actor": "OWNER",
+    "monitor_completed_at": "2026-12-01T20:28:18.433216+00:00",
+    "monitor_result": "FAILED_RESUMABLE",
+    "new_committed_fits": 0,
+    "new_optimizer_fit_counts": {
+      "empirical_residual_fits": 0,
+      "scalar_calibration_fits": 0,
+      "target_estimator_fits": 0,
+      "unclassified_committed_model_artifacts": 0
+    },
+    "release": "B063R58",
+    "run_id": "20261201T202251Z_cf22e4e0",
+    "scientific_stages_completed": 0,
+    "scientific_stages_registered": 21,
+    "source_sha256": "5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28",
+    "started_at": "2026-12-01T20:22:57.539258+00:00",
+    "status": "FAILED_PARTIAL_WORK_PRESERVED",
+    "verified_partial_return": {
+      "archive_members_crc_verified": 207,
+      "archive_sha256_verified": true,
+      "bytes": 9699365,
+      "campaign_completeness": "PARTIAL",
+      "completed_at": "2026-12-01T20:28:13.481623+00:00",
+      "current_physical_fit_reuses": 0,
+      "manifest_sha256": "ec1a0e01d287b2ba5e09e26aeff7461e4016ee3280df03aaf6110a46e3db3779",
+      "manifest_sha256_verified": true,
+      "monitor_completed_at": "2026-12-01T20:28:18.433216+00:00",
+      "new_owner_fits": 0,
+      "new_science_stages_completed": 0,
+      "previously_completed_stages_reused": 0,
+      "release": "B063R58",
+      "retained_return_integrity_verified": true,
+      "run_id": "20261201T202251Z_cf22e4e0",
+      "science_stages_completed": 0,
+      "science_stages_registered": 21,
+      "scientific_completeness": "FAILED_RESUMABLE",
+      "sha256": "5d3e04a78085ab80f569a72d3e897114f2afc39d98c971b5684b49fa4e3dfdc6",
+      "source_sha256": "5f0c9bb40cb9bf90af5d973befc45421c1d388c0a13a67536831b4dfbb1a9a28",
+      "started_at": "2026-12-01T20:22:57.539258+00:00",
+      "status": "FAILED_PARTIAL_WORK_PRESERVED",
+      "verification_scope": "INDEPENDENT_NATIVE_ARCHIVE_SHA256_MANIFEST_SHA256_AND_ALL_ZIP_MEMBER_CRCS",
+      "zip_crc_verified": true
+    }
+  },
+  "prior_owner_status_source_pin": {
+    "bytes": 5258,
+    "sha256": "549cfa4037e31781966d14bd98eed627727f95319a3ff476ef7df23d50aeab2c"
+  },
+  "private_source_payloads_included": false,
+  "product": "Spread & Totals",
+  "repair_release": "B063R58_REPAIR2",
+  "schema": "sel.ncaa.repair2.public_engineering_status.v1",
+  "science": {
+    "main_run_launched": false,
+    "new_forecasts": 0,
+    "new_owner_fits": 0,
+    "scientific_completion_claimed": false
+  },
+  "snapshot": {
+    "capture_completed_at": "2026-12-01T19:15:30.818881Z",
+    "completed_games": 3274,
+    "current_week_games": 712,
+    "data_refreshed_by_this_update": false,
+    "known_games": 3990,
+    "official_full_census_verified": false,
+    "qualified_current_forecasts": 0,
+    "saved_card_data_pin": {
+      "bytes": 8274648,
+      "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
+    }
+  }
+}
