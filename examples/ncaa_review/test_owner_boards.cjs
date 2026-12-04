@@ -2,7 +2,7 @@
  * No fits, provider retrievals, trading or outcome updates. */
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-global.NCAAJmacPresentation=require('../../docs/ncaa/jmac_presentation.js');
+global.NCAAShareCardPresentation=require('../../docs/ncaa/share_cards_presentation.js');
 const B=require('../../docs/ncaa/owner_boards.js');
 function position(extra={}){return {contract_id:'SYNTHETIC-CONTRACT',target:'margin',coordinate:'home_minus_away',operator:'gt',strike:7,model_id:'SYNTHETIC-MODEL',horizon_minutes:60,feature_cutoff:'2026-12-01T17:00:00Z',forecast_issued_at:'2026-12-01T18:00:00Z',primary_strike:true,selected_side:'YES',selected_side_probability:.7,yes_probability:.7,no_probability:.3,proposition:'Invented Home wins by more than 7',candidate_status:'POINT_SIDE_BASELINE',status:'pending',...extra};}
 function game(owner='ncaam',id='SYNTHETIC-SHARED-ID',p=null){return {league:owner,event_id:id,home_team:owner==='ncaam'?'Invented Men Home':'Invented Women Home',away_team:'Invented Away',event_time:'2026-12-03T20:00:00Z',event_time_pacific:'2026-12-03T12:00:00-08:00',source_observed_at:'2026-12-01T19:15:30.818881Z',source_sha256:'1'.repeat(64),source_status:'scheduled',completed:false,this_week_pacific:true,winner:null,expected_home_minus_away_margin:null,expected_total:null,kalshi_positions:p?[p]:[],preferred_spread:p,preferred_total:null,missing_inputs:['Qualified forecast unavailable'],predictions:[],evaluation_role:'CURRENT_PREGAME'};}
@@ -195,7 +195,7 @@ test('preserved diagnostic sample keeps its original source identity and coverag
  }
  s.owners.ncaam.current_sources.feature_rows++;assert.throws(()=>B.currentSourcesHtml(s,'ncaam'),/inconsistent/);
 });
-test('JMac export retains the actual saved clocks and never exports another owner',()=>{
+test('Share cards export retains the actual saved clocks and never exports another owner',()=>{
  const g=game(),data=payload([g]),original=JSON.stringify(data),svg=B.gameSvg(g,data,'ncaam');
  assert.match(svg,/width="1080" height="1920"/);assert.match(svg,/saved-clock-evidence/);assert.match(svg,/2026-12-01T19:15:30\.818881Z/);assert.match(svg,/NCAA men/);assert.match(svg,/qualified model input missing/);
  assert.equal(JSON.stringify(data),original);assert.throws(()=>B.gameSvg(g,data,'ncaaw'),/Cross-owner/);
@@ -215,7 +215,7 @@ test('the full public snapshot retains every owner game, saved outcome and unava
   assert.equal(scoped.games.filter(g=>g.completed).length,expected.completed);assert.equal(scoped.games.filter(g=>g.this_week_pacific).length,expected.captured_week);
   for(const g of scoped.games){
    assert.equal(g.winner,null);assert.equal(g.expected_total,null);assert.equal(g.expected_home_minus_away_margin,null);assert.equal(B.contractAudit(g).issues.size,0);
-   if(g.completed){assert.equal(global.NCAAJmacPresentation.observedFinal(g,d).status,'CONSISTENT_SAVED_RESULT');completed++;}checked++;
+   if(g.completed){assert.equal(global.NCAAShareCardPresentation.observedFinal(g,d).status,'CONSISTENT_SAVED_RESULT');completed++;}checked++;
   }
   const first=B.pageRows(d,owner,{view:'all',page:0}),last=B.pageRows(d,owner,{view:'all',page:Number.MAX_SAFE_INTEGER});
   assert.equal(first.total,expected.games);assert(first.rows.length<=18);assert(last.rows.length<=18);

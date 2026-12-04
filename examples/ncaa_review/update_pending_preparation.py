@@ -28,8 +28,8 @@ DATA_TAG = re.compile(r'(<script id="board-data"[^>]*>)(.*?)(</script>)', re.S)
 PUBLIC_FILES = (
     'spread_totals.html', 'spread_totals_latest.json', 'spread_totals_verification.json',
     'spread_totals_phone.svg', 'spread_totals_phone.png', 'spread_totals_desktop.svg', 'spread_totals_desktop.png',
-    'jmac.html', 'jmac_latest.json', 'jmac_presentation.js', 'jmac_sample.svg', 'jmac_sample.png',
-    'jmac_verification.json', 'publication.json',
+    'share-cards.html', 'share_cards_latest.json', 'share_cards_presentation.js', 'share_cards_sample.svg', 'share_cards_sample.png',
+    'share_cards_verification.json', 'publication.json',
 )
 
 
@@ -119,8 +119,8 @@ def update(root, evidence, verified, expected_publication_sha256):
     main_html = (folder / 'spread_totals.html').read_text()
     match = DATA_TAG.search(main_html)
     before = json.loads(gzip.decompress(base64.b64decode(match.group(2), validate=True)))
-    jmac_before = json.loads((folder / 'jmac_latest.json').read_text())
-    if before['engineering_preparation']['source_sha256'] != evidence['source']['sha256'] or jmac_before['release_source_sha256'] != evidence['source']['sha256']:
+    share_cards_before = json.loads((folder / 'share_cards_latest.json').read_text())
+    if before['engineering_preparation']['source_sha256'] != evidence['source']['sha256'] or share_cards_before['release_source_sha256'] != evidence['source']['sha256']:
         raise ValueError('Public boards do not describe the qualified source')
     summary = ('R58 passed 773 native engineering checks and the actual return-packaging check. '
                'Its exact command-preparation check stopped before research and did not establish launch readiness. '
@@ -149,34 +149,34 @@ def update(root, evidence, verified, expected_publication_sha256):
                    'current_AWS_state': 'R57_FAILED_BEFORE_SCIENCE; R56_VERIFIED_RETURN_PRESERVED; R58_NATIVE_AND_PACKAGING_PASS_COMMAND_UNQUALIFIED'})
     publication_context = copy.deepcopy(before['current_publication'])
     publication_context.update({'artifact_prepared_at': evidence['reviewed_at'],
-        'canonical_current_routes': ['/', '/index.html', '/jmac.html', '/spread_totals.html'],
-        'primary_game_board_route': '/jmac.html', 'retained_research_board_route': '/spread_totals.html'})
+        'canonical_current_routes': ['/', '/index.html', '/share-cards.html', '/spread_totals.html'],
+        'primary_game_board_route': '/share-cards.html', 'retained_research_board_route': '/spread_totals.html'})
     data = apply_status(before, {'release': 'V13 NCAA Spread & Totals · R58 engineering verified / launch check incomplete',
         'review_updated_at': evidence['reviewed_at'], 'engineering_preparation': prep,
         'current_review': review, 'current_publication': publication_context})
-    jmac = copy.deepcopy(jmac_before)
-    jmac['source_projection']['release_label'] = 'R58 · launch check incomplete'
-    jmac['source_projection']['release_note'] = (summary + ' The latest partial source capture still contains four of 74 date/league responses, 70 gaps, and zero qualified current forecasts. Each game retains its actual source clock.')
-    jmac['presentation_review_prepared_at'] = evidence['reviewed_at']
-    for key in jmac_before:
-        if key != 'source_projection' and canonical(jmac[key]) != canonical(jmac_before[key]):
+    share_cards = copy.deepcopy(share_cards_before)
+    share_cards['source_projection']['release_label'] = 'R58 · launch check incomplete'
+    share_cards['source_projection']['release_note'] = (summary + ' The latest partial source capture still contains four of 74 date/league responses, 70 gaps, and zero qualified current forecasts. Each game retains its actual source clock.')
+    share_cards['presentation_review_prepared_at'] = evidence['reviewed_at']
+    for key in share_cards_before:
+        if key != 'source_projection' and canonical(share_cards[key]) != canonical(share_cards_before[key]):
             raise ValueError('Preparation status changed saved game/science data: ' + key)
-    for key in jmac_before['source_projection']:
-        if key not in ('release_label', 'release_note') and canonical(jmac['source_projection'][key]) != canonical(jmac_before['source_projection'][key]):
+    for key in share_cards_before['source_projection']:
+        if key not in ('release_label', 'release_note') and canonical(share_cards['source_projection'][key]) != canonical(share_cards_before['source_projection'][key]):
             raise ValueError('Preparation status changed source evidence: ' + key)
     with tempfile.TemporaryDirectory(prefix='ncaa-public-pending-', dir=root) as temporary:
         stage = Path(temporary)
         for name in PUBLIC_FILES:
             shutil.copy2(folder / name, stage / name)
-        save(stage / 'jmac_latest.json', jmac, compact=True)
-        html = (stage / 'jmac.html').read_text()
+        save(stage / 'share_cards_latest.json', share_cards, compact=True)
+        html = (stage / 'share-cards.html').read_text()
         tail = html.split('const D=', 1)[1]
         _, used = json.JSONDecoder().raw_decode(tail)
-        html = html.replace('const D=' + tail[:used], 'const D=' + json.dumps(jmac, ensure_ascii=False, separators=(',', ':')), 1)
+        html = html.replace('const D=' + tail[:used], 'const D=' + json.dumps(share_cards, ensure_ascii=False, separators=(',', ':')), 1)
         for key in ('release_label', 'release_note'):
-            html = replace_required(html, escape(jmac_before['source_projection'][key]), escape(jmac['source_projection'][key]))
-        (stage / 'jmac.html').write_text(html)
-        data['fresh_public_game_cards']['summary_pin'] = pin((stage / 'jmac_latest.json').read_bytes())
+            html = replace_required(html, escape(share_cards_before['source_projection'][key]), escape(share_cards['source_projection'][key]))
+        (stage / 'share-cards.html').write_text(html)
+        data['fresh_public_game_cards']['summary_pin'] = pin((stage / 'share_cards_latest.json').read_bytes())
         raw = canonical(data)
         main_html = DATA_TAG.sub(lambda m: m.group(1) + base64.b64encode(gzip.compress(raw, mtime=0)).decode() + m.group(3), main_html, count=1)
         main_html = replace_required(main_html, escape(old_summary), escape(summary))
@@ -210,41 +210,41 @@ def update(root, evidence, verified, expected_publication_sha256):
             ):
                 svg = svg.replace(old, new)
             (stage / name).write_text(svg)
-        node_code = "const fs=require('fs'),path=require('path');const d=process.argv[1],P=require(path.resolve(d,'jmac_presentation.js'));const D=JSON.parse(fs.readFileSync(path.join(d,'jmac_latest.json')));const s=D.source_projection.sample_card;const c=D.games.find(x=>x.event_id===s.event_id&&x.league===s.league);if(!c)throw Error('Saved sample absent');fs.writeFileSync(path.join(d,'jmac_sample.svg'),P.cardSvg(c,D));"
+        node_code = "const fs=require('fs'),path=require('path');const d=process.argv[1],P=require(path.resolve(d,'share_cards_presentation.js'));const D=JSON.parse(fs.readFileSync(path.join(d,'share_cards_latest.json')));const s=D.source_projection.sample_card;const c=D.games.find(x=>x.event_id===s.event_id&&x.league===s.league);if(!c)throw Error('Saved sample absent');fs.writeFileSync(path.join(d,'share_cards_sample.svg'),P.cardSvg(c,D));"
         subprocess.run(['node', '-e', node_code, str(stage)], check=True, capture_output=True, text=True)
-        for stem in ('spread_totals_phone', 'spread_totals_desktop', 'jmac_sample'):
+        for stem in ('spread_totals_phone', 'spread_totals_desktop', 'share_cards_sample'):
             subprocess.run(['inkscape', str(stage / (stem + '.svg')), '--export-type=png', '--export-filename=' + str(stage / (stem + '.png'))], check=True, capture_output=True, text=True)
-        proof = json.loads((stage / 'jmac_verification.json').read_text())
-        proof['source_projection'] = copy.deepcopy(jmac['source_projection'])
+        proof = json.loads((stage / 'share_cards_verification.json').read_text())
+        proof['source_projection'] = copy.deepcopy(share_cards['source_projection'])
         proof['pending_preparation_update'] = {
             'status': STATE, 'reviewed_at': evidence['reviewed_at'], 'owner_command_available': False,
             'native_receipt': verified['native'], 'packaging_gate_receipt': verified['packaging_gate'],
             'observed_prepare_check': verified['observed_prepare_check'],
-            'previous_public_data_pin': pin((folder / 'jmac_latest.json').read_bytes()),
-            'current_public_data_pin': pin((stage / 'jmac_latest.json').read_bytes()),
+            'previous_public_data_pin': pin((folder / 'share_cards_latest.json').read_bytes()),
+            'current_public_data_pin': pin((stage / 'share_cards_latest.json').read_bytes()),
             'all_game_rows_source_clocks_coverage_rankings_unchanged': True,
             'new_owner_runs': 0, 'new_scientific_fits': 0,
         }
         adapter = proof['presentation_adapter']
-        adapter.update({'saved_data_pin': pin((stage / 'jmac_latest.json').read_bytes()),
-            'module_pin': pin((stage / 'jmac_presentation.js').read_bytes()),
+        adapter.update({'saved_data_pin': pin((stage / 'share_cards_latest.json').read_bytes()),
+            'module_pin': pin((stage / 'share_cards_presentation.js').read_bytes()),
             'saved_data_bytes_unchanged_scope': 'PRESENTATION_ADAPTER_ONLY; PREPARATION_METADATA_UPDATE_RECORDED_SEPARATELY',
             'readable_pacific_clocks_and_root_aliases_checked': True})
         adapter['static_phone_image_visual_review']['status'] = 'RENDERED_UPDATED_LABEL_REVIEW_PENDING'
         proof['browser_visual_review_performed'] = False
-        for name in ('jmac.html', 'jmac_latest.json', 'jmac_presentation.js', 'jmac_sample.svg', 'jmac_sample.png'):
+        for name in ('share-cards.html', 'share_cards_latest.json', 'share_cards_presentation.js', 'share_cards_sample.svg', 'share_cards_sample.png'):
             proof['files'][name] = pin((stage / name).read_bytes())
-        save(stage / 'jmac_verification.json', proof)
+        save(stage / 'share_cards_verification.json', proof)
         publication = json.loads((stage / 'publication.json').read_text())
         publication.update({'current_publication': publication_context, 'fresh_game_cards': data['fresh_public_game_cards'],
             'engineering_preparation_status': STATE, 'owner_command_available': False,
-            'primary_route_alias': {'index.html': 'jmac.html', 'research_board_retained': 'spread_totals.html'}})
+            'primary_route_alias': {'index.html': 'share-cards.html', 'research_board_retained': 'spread_totals.html'}})
         publication['public_card_presentation'].update({'static_phone_card_reviewed': False,
             'browser_visual_review_performed': False, 'preparation_metadata_changed_without_science': True})
         for name in PUBLIC_FILES:
             if name != 'publication.json':
                 publication['current_assets'][name] = pin((stage / name).read_bytes())
-        publication['current_assets']['index.html'] = pin((stage / 'jmac.html').read_bytes())
+        publication['current_assets']['index.html'] = pin((stage / 'share-cards.html').read_bytes())
         save(stage / 'publication.json', publication)
         changes = {str(Path('docs/ncaa') / name): (stage / name).read_bytes() for name in PUBLIC_FILES}
         changes['README.md'] = replace_notice((root / 'README.md').read_text(), '<!-- NCAA_R58_CURRENT_STATUS_START -->', '<!-- NCAA_R58_CURRENT_STATUS_END -->', old_summary, summary).encode()

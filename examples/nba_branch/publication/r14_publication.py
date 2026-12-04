@@ -297,7 +297,7 @@ def card_header(c, right):
     c.rect(0,0,1080,180,GREEN)
     c.text(60,69,"SPORTS EDGE LAB",38,WHITE,True)
     c.text(60,121,"NBA · SELECTED FORECAST SNAPSHOT",26,"#c6ded2")
-    c.text(1020,69,"JMAC",38,WHITE,True,"end")
+    c.text(1020,69,"SHARE CARDS",38,WHITE,True,"end")
     c.text(1020,121,right,26,"#c6ded2",False,"end")
 
 def lane_label(f):
@@ -410,9 +410,9 @@ def graphic_gallery(data, rows, archive_name):
     for row in rows:
         ext="png" if row["png"] else "svg"
         cards.append('<article><a href="'+html.escape(row["file"]+"."+ext)+'"><img loading="lazy" src="'+html.escape(row["file"]+"."+ext)+'" alt="'+html.escape(row["title"],quote=True)+'" width="1080" height="1920"></a><h2>'+html.escape(row["title"])+'</h2><p>'+html.escape(row["kind"])+'</p><a download href="'+row["file"]+"."+ext+'">Download '+ext.upper()+'</a> · <a download href="'+row["file"]+'.svg">SVG</a></article>')
-    page="""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JMac NBA cards · Sports Edge Lab</title><style>
+    page="""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Share cards NBA cards · Sports Edge Lab</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f3f6f5;color:#102b32;font:16px/1.6 system-ui,-apple-system,sans-serif}main{max-width:1300px;padding:38px 24px;margin:auto}a{color:#12574b;text-underline-offset:4px}h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(38px,5vw,62px);letter-spacing:-.04em;line-height:1.1}header p{max-width:850px}.note{background:#d8eee3;padding:18px 22px;border-radius:15px;margin:26px 0;font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}article{min-width:0}article img{width:100%;height:auto;display:block;border:1px solid #d8e1db;border-radius:16px;box-shadow:0 5px 20px #102b3210}article h2{font-size:16px;margin:13px 0 0}article p{font-size:14px;color:#52696c;margin:4px 0 8px}article a{font-size:14px}@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.grid{grid-template-columns:1fr}main{padding:26px 18px}}footer{margin:40px 0;font-size:14px;color:#52696c}
-</style></head><body><main><header><a href="../../">Back to the game board</a><h1>JMac · NBA cards</h1><p>Individual matchups and two-game slate cards for December 3–9, Pacific Time. Download the images or open a card full-screen for a readable phone screenshot.</p><p><a download href="__CARD_ARCHIVE__">Download all cards</a> · <a href="manifest.json">Card manifest</a></p></header><aside class="note">These cards reproduce saved R13 selected forecasts. Nominal T60 is a model role, not proof of an issue 60 minutes before tipoff. Missing authentic contracts stay missing. R14 research is prepared, with no new champion claimed.</aside><section class="grid">"""+"".join(cards)+"</section><footer>Forecast source SHA-256: "+html.escape(data["source_digest"])+"</footer></main></body></html>\n"
+</style></head><body><main><header><a href="../../">Back to the game board</a><h1>Share cards · NBA cards</h1><p>Individual matchups and two-game slate cards for December 3–9, Pacific Time. Download the images or open a card full-screen for a readable phone screenshot.</p><p><a download href="__CARD_ARCHIVE__">Download all cards</a> · <a href="manifest.json">Card manifest</a></p></header><aside class="note">These cards reproduce saved R13 selected forecasts. Nominal T60 is a model role, not proof of an issue 60 minutes before tipoff. Missing authentic contracts stay missing. R14 research is prepared, with no new champion claimed.</aside><section class="grid">"""+"".join(cards)+"</section><footer>Forecast source SHA-256: "+html.escape(data["source_digest"])+"</footer></main></body></html>\n"
     return page.replace("__CARD_ARCHIVE__",html.escape(archive_name,quote=True))
 
 def write_graphics(data, directory, public_snapshot_sha256):
@@ -435,7 +435,7 @@ def write_graphics(data, directory, public_snapshot_sha256):
             png=draw_slate(day,pair,data,directory/basename,p+1,count)
             rows.append({"file":basename,"title":day+f" · slate {p+1}/{count}","kind":"Two-game daily card","png":png,"game_ids":[g["id"] for g in pair],"horizon_minutes":60})
     archive_name="NBA_R13_Recovered_Dec3-9_R14_"+public_snapshot_sha256[:12]+".zip"
-    manifest={"schema":"public.nba.jmac.cards.v2","source_digest":data["source_digest"],"public_snapshot_sha256":public_snapshot_sha256,"settlement_overlay_sha256":data.get("postgame_settlement_overlay_fingerprint"),"window":data["window"],"individual_game_count":len(upcoming),"card_count":len(rows),"width":1080,"height":1920,"horizon_minutes":60,"new_model_fits":0,"cards":rows,"archive_name":archive_name}
+    manifest={"schema":"public.nba.share_cards.cards.v2","source_digest":data["source_digest"],"public_snapshot_sha256":public_snapshot_sha256,"settlement_overlay_sha256":data.get("postgame_settlement_overlay_fingerprint"),"window":data["window"],"individual_game_count":len(upcoming),"card_count":len(rows),"width":1080,"height":1920,"horizon_minutes":60,"new_model_fits":0,"cards":rows,"archive_name":archive_name}
     for row in rows:
         row["artifacts"]={}
         for ext in ("svg","png"):

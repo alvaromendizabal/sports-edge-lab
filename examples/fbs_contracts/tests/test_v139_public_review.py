@@ -25,7 +25,7 @@ class PublicReviewTests(unittest.TestCase):
         cls.prior_board = json.loads(cls.raw_prior_board)
         cls.raw_board = gzip.decompress((ROOT / cls.review['retained_board']['filename']).read_bytes())
         cls.board = json.loads(cls.raw_board)
-        cls.graphics = json.loads((ROOT / 'jmac/graphics.json').read_text())
+        cls.graphics = json.loads((ROOT / 'share-cards/graphics.json').read_text())
         cls.weekly = json.loads((ROOT / 'weekly-public-data.json').read_text())
 
     def test_exact_previous_public_board_retained(self):
@@ -144,7 +144,7 @@ class PublicReviewTests(unittest.TestCase):
         self.assertEqual(sum(len(a['game_ids']) for a in overviews), 11)
         self.assertEqual(sum(a['kind']=='unmatched_source_event' for a in rows), 1)
         for row in rows:
-            raw = (ROOT / 'jmac' / row['filename']).read_bytes()
+            raw = (ROOT / 'share-cards' / row['filename']).read_bytes()
             self.assertEqual(len(raw), row['bytes'])
             self.assertEqual(hashlib.sha256(raw).hexdigest(), row['sha256'])
             self.assertEqual(raw[:8], b'\x89PNG\r\n\x1a\n')
@@ -156,7 +156,7 @@ class PublicReviewTests(unittest.TestCase):
         spec.loader.exec_module(builder)
         page = (ROOT/'index.html').read_text()
         self.assertEqual(builder.build(ROOT), page)
-        self.assertEqual(builder.gallery(ROOT), (ROOT/'jmac/index.html').read_text())
+        self.assertEqual(builder.gallery(ROOT), (ROOT/'share-cards/index.html').read_text())
         match = re.search(r'<script id="review-data" type="application/json">(.*?)</script>', page, re.S)
         self.assertEqual(json.loads(match.group(1)), self.review)
         match = re.search(r'<script id="market-data" type="application/json">(.*?)</script>', page, re.S)
