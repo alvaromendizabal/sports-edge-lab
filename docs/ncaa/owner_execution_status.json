@@ -29,7 +29,7 @@
     "replacement_main_runs_observed": 0
   },
   "observed_board": {
-    "bytes": 10255038,
+    "bytes": 10255047,
     "capture_completed_at": "2026-12-03T21:38:32.561208+00:00",
     "full_official_census_verified": false,
     "path": "observed_games_r04.json",
