@@ -1,0 +1,31 @@
+{
+  "release": "FBS V143",
+  "as_of_pacific_date": "2026-12-04",
+  "last_owner_attempt": {
+    "native_engineering_checks": {"reused": 338, "registered": 338},
+    "pooled_targets": {"verified": 0, "registered": 2},
+    "disposition": "deferred_shared_memory",
+    "owner_stage_plan": 59,
+    "new_scientific_fits": 0
+  },
+  "subsequent_preparation": {"cold_margin_measurement_recovered": true},
+  "registered_component_ceiling": {"base_and_learned_ensemble": 750, "calibration": 1506},
+  "retained_replay": {
+    "as_of_pacific_date": "2026-12-03",
+    "selection_exposed_2026": true,
+    "games": 902, "completed": 891, "upcoming_at_snapshot": 11,
+    "stored_winner_correct": 637, "margin_sign_winner_correct": 662,
+    "negative_implied_team_scores": 2,
+    "team_scores": 1782, "team_mae_points": 8.913,
+    "feasible_projection_team_mae_points": 8.911,
+    "fallback": {"games": 281, "distinct_home_win_probabilities": 1, "correct": 156, "brier": 0.257},
+    "model_probability": {"games": 610, "correct": 481, "endpoint_probabilities": 54, "brier": 0.146}
+  },
+  "historical_proxy": {
+    "spread_correct": 338, "spread_graded": 601, "spread_refunds": 9,
+    "totals_correct": 337, "totals_graded": 610, "missing_threshold_games": 281
+  },
+  "native_contract_observations": {"observed": 711, "terms_verified": 445, "point_sides": 445, "probability_sides": 171, "graded_settlements": 0},
+  "new_v143_scientific_champions": 0,
+  "native_70_percent_target_attainment_verified": false
+}
