@@ -127,6 +127,52 @@
     if(status.owner_commands_delivered===true&&(!ready||Object.values(status.owners).some(x=>x.owner_command_delivered!==true)))throw Error('Command delivery requires both qualified owner commands');
     return status.owners[owner];
   }
+  const pacificDayFormatter=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'});
+  function scheduleTime(game){return game.schedule_revision?.current_tipoff||game.event_time||game.event_time_pacific;}
+  function pacificDay(game){const value=scheduleTime(game);return clock(value)?pacificDayFormatter.format(new Date(value)):'';}
+  function inScheduleWeek(game){return game.schedule_revision?.in_source_week??game.this_week_pacific;}
+  function withScheduleRevisions(payload,revisions,boardDigest){
+    if(!revisions)return payload;
+    if(revisions.board_sha256!==boardDigest||!digest(boardDigest)||!revisions.owners)throw Error('Schedule updates do not identify this source board');
+    const verified=new Map();
+    const originals=new Map(payload.games.map(g=>[g.event_id,g]));
+    const start=Date.parse(payload.week?.start_utc),end=Date.parse(payload.week?.end_utc);
+    if(!Number.isFinite(start)||!Number.isFinite(end)||end<=start)throw Error('Schedule update review window is unavailable');
+    for(const [owner,rows] of Object.entries(revisions.owners)){
+      requireOwner(owner);if(!Array.isArray(rows))throw Error('Invalid owner schedule changes');
+      for(const update of rows){
+        const g=originals.get(update.event_id);
+        if(!g||verified.has(g.event_id)||g.completed||g.league!==owner||g.away_team!==update.away_team||g.home_team!==update.home_team||
+          ![update.issued_tipoff,update.current_tipoff,update.source_observed_at].every(v=>clock(v)&&/(?:Z|[+-]\d\d:\d\d)$/.test(v))||
+          Date.parse(update.issued_tipoff)!==Date.parse(g.event_time)||Date.parse(update.issued_tipoff)===Date.parse(update.current_tipoff)||
+          Date.parse(update.source_observed_at)<=Date.parse(g.source_observed_at)||Date.parse(update.source_observed_at)>=Date.parse(update.current_tipoff)||
+          !digest(update.source_sha256)||update.source!=='ESPN schedule')throw Error('Schedule update identity, clocks or source could not be verified');
+        const extra=update.winner_supplement;
+        if(extra){
+          const issue=g.research_context?.pregame_issue,m=extra.selection;
+          if(!issue?.as_issued||g.research_context.primary_market_selections?.winner||!digest(extra.decision_sha256)||
+            extra.reviewed_team_contracts!==2||extra.earlier_source_games!==payload.research_summary?.[owner]?.weekly_winner_markets?.source_games||
+            Date.parse(extra.frozen_forecast_at)!==Date.parse(issue.issue_time)||!m||m.side!==(issue.winner_side==='away'?'YES':'NO')||
+            m.estimated_side_probability!==issue.win_probability||m.proposition!==g.away_team+' wins'||!m.contract||
+            !prob(m.baseline_yes_midpoint)||!prob(m.selected_side_snapshot_ask)||!finite(m.model_minus_yes_midpoint)||m.settled!==false||
+            ![m.issued_at,m.market_observed_at,m.terms_observed_at].every(clock)||
+            Date.parse(m.market_observed_at)>Date.parse(m.issued_at)||Date.parse(m.terms_observed_at)>Date.parse(m.issued_at)||
+            Date.parse(m.issued_at)<Math.max(Date.parse(issue.issue_time),Date.parse(update.source_observed_at))||
+            Date.parse(m.issued_at)>=Date.parse(update.current_tipoff)-3600000)throw Error('Revised-schedule market decision has inconsistent scope, probability or issue clocks');
+        }
+        const revised=Date.parse(update.current_tipoff);
+        verified.set(g.event_id,{...update,in_source_week:start<=revised&&revised<end});
+      }
+    }
+    return {...payload,games:payload.games.map(g=>verified.has(g.event_id)?{...g,schedule_revision:verified.get(g.event_id)}:g)};
+  }
+  function marketSelection(game,target){
+    return game.research_context?.primary_market_selections?.[target]||(target==='winner'?game.schedule_revision?.winner_supplement?.selection:null);
+  }
+  function scheduleNote(game){
+    const r=game.schedule_revision;
+    return r?'<p class="fine">Tipoff revised. The issued forecast used '+esc(eventTime(r.issued_tipoff))+'. '+esc(r.source)+' observed '+esc(pacificClock(r.source_observed_at))+'.</p>':'';
+  }
   function scopedPayload(payload,owner){
     requireOwner(owner);
     if(payload?.schema!=='sel.ncaa.r58.all_game_cards.v1'||payload.product!=='Spread & Totals'||!Array.isArray(payload.games))throw Error('Verified saved NCAA game payload unavailable');
@@ -172,11 +218,13 @@
   function rowsFor(payload,owner,options={}){
     const view=scopedPayload(payload,owner),query=String(options.query||'').trim().toLowerCase();
     const inventory=options.view==='source_inventory',population=inventory?(payload.unresolved_source_records||[]).filter(r=>r.league===owner):view.games;
-    let rows=population.filter(g=>(inventory||!options.view||options.view==='all'||options.view==='week'&&g.this_week_pacific||options.view==='completed'&&g.completed||options.view==='replays'&&g.research_context?.r04_replay||options.view==='issued'&&g.research_context?.pregame_issue)&&
+    let rows=population.filter(g=>(inventory||!options.view||options.view==='all'||options.view==='week'&&inScheduleWeek(g)||options.view==='completed'&&g.completed||options.view==='replays'&&g.research_context?.r04_replay||options.view==='issued'&&g.research_context?.pregame_issue)&&
+      (!options.date||pacificDay(g)===options.date)&&
       (!options.conference||[g.research_context?.home_conference,g.research_context?.away_conference].includes(options.conference))&&
       (!query||(g.home_team+' '+g.away_team+' '+g.event_id).toLowerCase().includes(query)));
     const value=g=>options.sort==='winner'?(g.research_context?.pregame_issue?.win_probability??g.research_context?.r04_replay?.win_probability??g.winner?.side_probability):(g.research_context?.primary_market_selections?.[options.sort]?.estimated_side_probability??contractAudit(g).position(g['preferred_'+options.sort])?.selected_side_probability);
-    rows.sort((a,b)=>options.sort&&options.sort!=='time'?(prob(value(b))?value(b):-1)-(prob(value(a))?value(a):-1)||String(a.event_time||'9999').localeCompare(String(b.event_time||'9999')):String(a.event_time||'9999').localeCompare(String(b.event_time||'9999')));
+    const timestamp=g=>clock(scheduleTime(g))?Date.parse(scheduleTime(g)):Infinity;
+    rows.sort((a,b)=>(options.sort&&options.sort!=='time'?(prob(value(b))?value(b):-1)-(prob(value(a))?value(a):-1):0)||timestamp(a)-timestamp(b));
     return rows;
   }
   function pageRows(payload,owner,options={}){
@@ -236,7 +284,10 @@
     const h=s.historical_source_acquisition;
     const history=h?'<details><summary>Historical player, roster and possession data</summary><p>'+h.assets+' private SportsDataverse exports derived from ESPN. '+h.families.player_boxscores.rows.toLocaleString()+' player-game rows, '+h.families.pbp.rows.toLocaleString()+' play-by-play rows and '+h.families.shots.rows.toLocaleString()+' shot rows. These overlap across games.</p><p>'+h.continuity_links.toLocaleString()+' adjacent-season player links. In the partial 2026–27 season, '+h.current_partial_season.same_team.toLocaleString()+' observed players continued at their prior school and '+h.current_partial_season.changed_team.toLocaleString()+' appeared at a different school. Transfer-portal confirmation and historical pregame availability remain unverified.</p></details>':'';
     const st=s.player_study,study=st?'<details><summary>Player and roster ablation · two validation seasons</summary><p>'+st.fits+' scientific fits compared identical games with opponent and schedule features, then added recent rotation or prior-player history. Preprocessing used earlier training rows. The original player-data vintage is reconstructed.</p><div class="table-wrap"><table><thead><tr><th>Season ending</th><th>Common games</th><th>Extra correct winners</th><th>Accuracy change</th><th>Margin MAE · base / added</th><th>Total MAE · base / added</th></tr></thead><tbody>'+Object.entries(st.season).map(([y,v])=>'<tr><th>'+esc(y)+'</th><td>'+v.common_games+'</td><td>'+v.extra_correct+'</td><td>'+num(v.delta_pp)+' pp</td><td>'+num(v.baseline_margin_mae)+' / '+num(v.both_margin_mae)+'</td><td>'+num(v.baseline_total_mae)+' / '+num(v.both_total_mae)+'</td></tr>').join('')+'</tbody></table></div><p class="fine">The added arm combined player rotation and prior-school continuity. Missing history stayed in the evaluation.</p></details>':'';
-    const winnerMarket=s.weekly_winner_markets;const moneyline=winnerMarket?'<p>'+winnerMarket.primary_games+' games have a binary winner selection across '+winnerMarket.issues.length+' pregame issues. The cards show the decision time for each game. Across both issues, '+winnerMarket.eligible_contracts+' team propositions were reviewed.</p>':'';
+    const winnerMarket=s.weekly_winner_markets;
+    const extras=payload.games.filter(g=>g.league===owner&&g.schedule_revision?.winner_supplement).map(g=>g.schedule_revision.winner_supplement);
+    const later=extras.length?' A later winner issue added '+extras.length+' game and '+extras.reduce((n,x)=>n+x.reviewed_team_contracts,0)+' team propositions after a verified schedule change. Combined coverage is '+(winnerMarket.primary_games+extras.length)+' of '+winnerMarket.source_games+' games and '+(winnerMarket.eligible_contracts+extras.reduce((n,x)=>n+x.reviewed_team_contracts,0))+' propositions.':'';
+    const moneyline=winnerMarket?'<p>'+winnerMarket.primary_games+' games have a binary winner selection across '+winnerMarket.issues.length+' pregame issues. The cards show the decision time for each game. Across both issues, '+winnerMarket.eligible_contracts+' team propositions were reviewed.'+later+'</p>':'';
     return weekly+markets+moneyline+history+study+'<h2>R04 owner research</h2><p>'+s.owner_new_fits.toLocaleString()+' new base fits and '+s.owner_calibrations.toLocaleString()+' calibrations across both tracks.</p>'+
       '<div class="table-wrap"><table><thead><tr><th>Selected objective</th><th>2024–25 validation</th><th>2025–26 validation</th><th>2026–27 replay</th></tr></thead><tbody>'+table+'</tbody></table></div>'+
       '<p class="fine">The two validation seasons had equal selection weights. The 2026–27 outcomes were previously exposed. Point errors are mean absolute errors. The probability-quality row shows the saved Brier score for that selected role. Production promotion remains unverified.</p>'+
@@ -248,9 +299,9 @@
   function marketHtml(target,market) {
     return '<div class="research-outlook"><span class="research-caption">Kalshi · '+esc(target==='spread'?'Primary spread':target==='winner'?'Primary winner':'Primary total')+'</span><strong>'+esc(market.side)+' · '+pct(market.estimated_side_probability)+'</strong><p>'+esc(market.proposition)+'</p><p class="fine">Snapshot ask for '+esc(market.side)+' '+(prob(market.selected_side_snapshot_ask)?num(100*market.selected_side_snapshot_ask)+'¢':'Unavailable')+' · YES midpoint '+pct(market.baseline_yes_midpoint)+' · model minus YES midpoint '+(finite(market.model_minus_yes_midpoint)?num(100*market.model_minus_yes_midpoint)+' pp':'Unavailable')+'<br>Quote '+esc(pacificClock(market.market_observed_at))+' · decision '+esc(pacificClock(market.issued_at))+'<br>'+market.other_reviewed_strikes+(target==='winner'?' other team proposition.':' additional reviewed strikes.')+' Pending result. Depth and fee-adjusted return unverified.</p></div>';
   }
-  function weeklyRanks(payload,owner,target,query) {
+  function weeklyRanks(payload,owner,target,query,date) {
     const needle=(query||'').trim().toLowerCase();
-    return scopedPayload(payload,owner).games.filter(g=>g.research_context?.primary_market_selections?.[target]&&(!needle||[g.home_team,g.away_team,g.event_id].some(v=>String(v).toLowerCase().includes(needle)))).sort((a,b)=>b.research_context.primary_market_selections[target].estimated_side_probability-a.research_context.primary_market_selections[target].estimated_side_probability||String(a.event_id).localeCompare(String(b.event_id)));
+    return scopedPayload(payload,owner).games.filter(g=>marketSelection(g,target)&&(!date||pacificDay(g)===date)&&(!needle||[g.home_team,g.away_team,g.event_id].some(v=>String(v).toLowerCase().includes(needle)))).sort((a,b)=>marketSelection(b,target).estimated_side_probability-marketSelection(a,target).estimated_side_probability||String(a.event_id).localeCompare(String(b.event_id)));
   }
   function researchCard(g) {
     const c=g.research_context;if(!c)return '';
@@ -267,7 +318,7 @@
         '<details><summary>Forecast clocks</summary><p class="fine">Data snapshot '+esc(pacificClock(p.source_cutoff))+'<br>Feature cutoff '+esc(pacificClock(p.feature_cutoff))+'<br>'+(issued?'Pregame research issue '+esc(pacificClock(p.issue_time)):'Private return verified by '+esc(pacificClock(p.private_return_verified_by)))+'</p></details></section>';
     }
     if(c.issue_gap)html+='<p class="missing">Pregame issue unavailable · '+esc(P.label(c.issue_gap))+'</p>';
-    for(const target of ['winner','spread','total']){const selection=c.primary_market_selections?.[target];if(selection)html+=marketHtml(target,selection);}
+    for(const target of ['winner','spread','total']){const selection=marketSelection(g,target);if(selection)html+=marketHtml(target,selection);}
     const dk=c.draftkings;if(dk){
       const show=(name,key,fmt)=>dk[key]?'<div>'+name+' <strong>'+fmt(dk[key].value)+'</strong> · '+esc(pacificClock(dk[key].quoted_at))+'</div>':'';
       html+='<details><summary>DraftKings pregame comparison</summary>'+show('Home spread','home_spread',num)+show('Combined total','total',num)+show('Home no-vig probability','home_implied_probability',pct)+'<p class="fine">Source snapshot. Settlement, fees and executable prices were unverified.</p></details>';
@@ -283,7 +334,9 @@
     const text=(y,value,size=32,color='#d4e5ee',weight=500)=>lines.push('<text x="84" y="'+y+'" font-size="'+size+'" font-weight="'+weight+'" fill="'+color+'">'+esc(value)+'</text>');
     function team(y,name,score){const words=String(name).split(' '),rows=[''];for(const word of words){const i=rows.length-1;if((rows[i]+' '+word).trim().length>27)rows.push(word);else rows[i]=(rows[i]+' '+word).trim();}rows.forEach((r,i)=>text(y+i*55,r,49,'#ffffff',700));if(finite(score))text(y+140,num(score)+' estimated points',35,'#60eacb',700);}
     text(116,'SPORTS EDGE LAB',32,'#60eacb',700);text(193,label,45,'#ffffff',700);text(263,title,34,'#f3bf7a',650);
-    text(358,pacificClock(g.event_time),36);team(488,g.away_team,p?.away_score);text(772,'AT',26,'#92abc0',700);team(894,g.home_team,p?.home_score);
+    text(358,pacificClock(scheduleTime(g)),36);
+    if(g.schedule_revision)text(408,'Tipoff at issue '+pacificClock(g.event_time),24,'#92abc0');
+    team(488,g.away_team,p?.away_score);text(772,'AT',26,'#92abc0',700);team(894,g.home_team,p?.home_score);
     text(1180,p?'Home margin '+num(p.home_minus_away_margin)+'   ·   Total '+num(p.total):'Point projections unavailable',38,'#ffffff',700);
     if(p){text(1250,'Selected winner · '+pct(p.win_probability),32,'#60eacb',700);text(1310,String(p.winner_side==='away'?g.away_team:g.home_team).slice(0,45),35,'#ffffff',700);}
     text(1410,c.venue?String(c.venue).slice(0,46):'Venue unavailable',31);text(1470,[c.venue_city,c.venue_state].filter(Boolean).join(', '),31);
@@ -298,13 +351,13 @@
 
   function cardHtml(g,payload,owner){
     if(g.league!==requireOwner(owner))throw Error('Cross-owner card rejected');
-    if(g.possible_cross_source_duplicate===true)return '<article class="card"><div class="meta">'+esc(eventTime(g.event_time_pacific))+' · '+esc(ownerName(owner))+'</div><h3>'+esc(g.away_team)+' at '+esc(g.home_team)+'</h3><span class="badge">Unresolved NCAA source observation</span><p class="missing">Possible duplicate across sources. This record is retained separately and is not counted as an additional distinct game.</p><p class="fine">Source status: '+esc(g.source_status)+'<br>Native time precision: '+esc(g.time_precision)+'<br>Observed '+esc(pacificClock(g.source_observed_at))+'<br>'+esc(g.event_id)+'</p><p>No model forecast or market selection is attached.</p></article>';
+    if(g.possible_cross_source_duplicate===true)return '<article class="card"><div class="meta">'+esc(eventTime(scheduleTime(g)))+' · '+esc(ownerName(owner))+'</div><h3>'+esc(g.away_team)+' at '+esc(g.home_team)+'</h3><span class="badge">Unresolved NCAA source observation</span><p class="missing">Possible duplicate across sources. This record is retained separately and is not counted as an additional distinct game.</p><p class="fine">Source status: '+esc(g.source_status)+'<br>Native time precision: '+esc(g.time_precision)+'<br>Observed '+esc(pacificClock(g.source_observed_at))+'<br>'+esc(g.event_id)+'</p><p>No model forecast or market selection is attached.</p></article>';
     if(g.research_context){
       const c=g.research_context,ms=c.primary_market_selections||{};
       const gaps=[!c.pregame_issue&&!c.r04_replay?'Winner and point forecast unavailable':null,
-        !ms.winner?'Kalshi binary winner market unavailable':null,!ms.spread?'Kalshi primary spread unavailable':null,!ms.total?'Kalshi primary total unavailable':null,
+        !marketSelection(g,'winner')?'Kalshi binary winner market unavailable':null,!ms.spread?'Kalshi primary spread unavailable':null,!ms.total?'Kalshi primary total unavailable':null,
         !c.availability?.length?'Player availability unknown':null].filter(Boolean);
-      return '<article class="card"><div class="meta">'+esc(eventTime(g.event_time))+' · '+esc(ownerName(owner))+'</div><h3>'+esc(g.away_team)+' at '+esc(g.home_team)+'</h3><span class="badge">'+(g.completed?'Completed in source':g.this_week_pacific?'Upcoming at source cutoff':'Observed schedule')+'</span>'+P.observedResultHtml(g,payload)+researchCard(g)+
+      return '<article class="card"><div class="meta">'+esc(eventTime(scheduleTime(g)))+' · '+esc(ownerName(owner))+'</div>'+scheduleNote(g)+'<h3>'+esc(g.away_team)+' at '+esc(g.home_team)+'</h3><span class="badge">'+(g.completed?'Completed in source':inScheduleWeek(g)?'Upcoming at source cutoff':'Observed schedule')+'</span>'+P.observedResultHtml(g,payload)+researchCard(g)+
         (gaps.length?'<details><summary>Coverage gaps</summary><p class="missing">'+gaps.map(esc).join('<br>')+'</p></details>':'')+
         '<p class="fine">Source observed '+esc(pacificClock(g.source_observed_at))+'</p><div class="downloads"><button data-card="'+esc(g.event_id)+'" data-format="png">Download iPhone PNG</button><button data-card="'+esc(g.event_id)+'" data-format="svg">SVG</button></div></article>';
     }
@@ -312,7 +365,7 @@
     const win=w&&prob(w.side_probability)?esc(w.team)+' · '+pct(w.side_probability):'Unavailable';
     const alternatives=g.kalshi_positions||[],missing=[...(g.missing_inputs||[])];
     if(audit.issues.size)missing.push('Saved contract probabilities failed presentation checks; affected positions are unavailable.');
-    return '<article class="card"><div class="meta">'+esc(eventTime(g.event_time_pacific))+' · '+esc(ownerName(owner))+'</div><h3>'+esc(g.away_team)+' at '+esc(g.home_team)+'</h3><span class="badge">'+esc(state.label)+'</span><p class="fine">'+esc(state.detail)+' · '+esc(P.evaluationLabel(g,payload))+'</p>'+P.observedResultHtml(g,payload)+researchCard(g)+
+    return '<article class="card"><div class="meta">'+esc(eventTime(scheduleTime(g)))+' · '+esc(ownerName(owner))+'</div>'+scheduleNote(g)+'<h3>'+esc(g.away_team)+' at '+esc(g.home_team)+'</h3><span class="badge">'+esc(state.label)+'</span><p class="fine">'+esc(state.detail)+' · '+esc(P.evaluationLabel(g,payload))+'</p>'+P.observedResultHtml(g,payload)+researchCard(g)+
       (g.research_context&&(g.research_context.r04_replay||g.research_context.pregame_issue)?'':'<div class="models"><div class="model winner"><span class="label">Predicted winner</span><div class="number">'+win+'</div><div class="fine">'+(w?.calibration_proven===true?'Saved calibrated probability':'Calibration evidence unavailable for this row')+'</div></div><div class="model"><span class="label">Expected home − away margin</span><div class="number">'+num(g.expected_home_minus_away_margin)+'</div><div class="fine">'+esc(g.margin_named_favorite||'Named favorite unavailable')+'</div></div><div class="model"><span class="label">Expected combined total</span><div class="number">'+num(g.expected_total)+'</div></div></div>'+forecastDetails(g))+
       positionHtml(g.preferred_spread,'Preferred spread',audit)+positionHtml(g.preferred_total,'Preferred total',audit)+
       '<details><summary>All observed contract alternatives ('+alternatives.length+')</summary>'+alternatives.map(p=>positionHtml(p,P.label(p.target)+' · '+P.forecastHorizon(p),audit)).join('')+'</details>'+
@@ -399,9 +452,9 @@
       $('source-hash').textContent=displayed.sha256;$('canonical-source').textContent=status.canonical_source_sha256||'Final source identity pending';
       $('qualification-evidence').textContent=status.owners[owner].qualification.receipt_sha256||'Final receipt pending';
       $('current-source-diagnostic').innerHTML=currentSourcesHtml(status,owner);$('recovery-evidence').innerHTML=recoveryHtml(status,owner);
-      payload=await verifiedPayload(await fetch(displayed.path,{cache:'no-store'}),displayed);if(status.observed_board)validateObservedPayload(payload,displayed);const scoped=scopedPayload(payload,owner);
+      payload=await verifiedPayload(await fetch(displayed.path,{cache:'no-store'}),displayed);if(status.observed_board)validateObservedPayload(payload,displayed);payload=withScheduleRevisions(payload,status.schedule_revisions,displayed.sha256);const scoped=scopedPayload(payload,owner);
       $('observed-count').textContent=scoped.games.length.toLocaleString();$('completed-count').textContent=scoped.games.filter(g=>g.completed).length.toLocaleString();
-      $('week-count').textContent=scoped.games.filter(g=>g.this_week_pacific).length.toLocaleString();$('forecast-count').textContent=scoped.games.filter(g=>g.research_context?.pregame_issue?.as_issued||g.winner&&prob(g.winner.side_probability)).length.toLocaleString();
+      $('week-count').textContent=scoped.games.filter(inScheduleWeek).length.toLocaleString();$('forecast-count').textContent=scoped.games.filter(g=>g.research_context?.pregame_issue?.as_issued||g.winner&&prob(g.winner.side_probability)).length.toLocaleString();
       $('data-state').textContent=payload.research_summary?'Verified schedule, source comparisons and saved research loaded. Replays and time-stamped pregame issues have separate labels.':status.observed_board?'Verified source observations loaded. Qualification predictions are withheld; the original dated board remains available.':'Verified saved source loaded. Qualification status does not refresh its game rows or forecasts.';
       const summary=$('owner-research-summary');if(summary){summary.innerHTML=researchPanel(payload,owner);summary.hidden=!summary.innerHTML;}
       const conference=$('conference');if(conference){const names=new Set(scoped.games.flatMap(g=>[g.research_context?.away_conference,g.research_context?.home_conference]).filter(Boolean));for(const name of [...names].sort()){const option=document.createElement('option');option.value=name;option.textContent=name;conference.appendChild(option);}}
@@ -410,7 +463,7 @@
       const freshMarkets=payload.research_summary?.[owner]?.weekly_markets;const ledger=settlementLedger(payload,owner);$('settlement-ledger').innerHTML=ledger.length?'<div class="table-wrap"><table><thead><tr><th>Target</th><th>Saved status</th><th>Contract records</th><th>Correct / settled</th></tr></thead><tbody>'+ledger.map(r=>'<tr><td>'+esc(P.label(r.target))+'</td><td>'+esc(r.status)+'</td><td>'+r.records+'</td><td>'+(r.settled?r.correct+' / '+r.settled:'Not a normal resolved grade')+'</td></tr>').join('')+'</tbody></table></div>':(freshMarkets?'<p>'+freshMarkets.reviewed_contracts+' prospective reviewed contracts across '+freshMarkets.games+' games. No resolved outcomes were observed at the original issuance cutoff.</p>':'<p class="empty">No observed contract records are available in this saved owner snapshot.</p>');
       function renderRanks(){
         for(const target of ['spread','total']){
-          const week=weeklyRanks(payload,owner,target,$('search').value);
+          const week=weeklyRanks(payload,owner,target,$('search').value,$('game-date')?.value);
           if(week.length){
             $(target+'-ranks').innerHTML=mode==='net'?'<p class="empty">Fee-adjusted rankings require verified executable prices, depth and fees.</p>':'<p class="fine">Highest estimated side probabilities among '+week.length+' primary selections. All eligible games are in the game board.</p>'+week.slice(0,4).map(g=>'<article class="rank-row"><strong>'+esc(g.away_team)+' at '+esc(g.home_team)+'</strong>'+marketHtml(target,g.research_context.primary_market_selections[target])+'</article>').join('');
             continue;
@@ -423,13 +476,13 @@
           $(target+'-ranks').innerHTML='<p class="fine">'+shown+' supported rows in this view · '+sourceCount+' saved owner rank rows. Other observed games and unavailable inputs remain in the all-game board.</p>'+(html||'<p class="empty">No supported saved '+(mode==='probability'?'probability rankings':'price-and-fee rankings')+' for this owner and filter. All game rows remain below.</p>');
         }
       }
-      function render(){const current=pageRows(payload,owner,{view:$('view').value,sort:$('sort').value,query:$('search').value,conference:$('conference')?.value,page});page=current.page;
+      function render(){const current=pageRows(payload,owner,{view:$('view').value,sort:$('sort').value,query:$('search').value,conference:$('conference')?.value,date:$('game-date')?.value,page});page=current.page;
         $('count').textContent=current.total.toLocaleString()+($('view').value==='source_inventory'?' unresolved source observations · excluded from distinct-game counts':' games · unavailable inputs remain visible');$('cards').innerHTML=current.rows.map(g=>cardHtml(g,payload,owner)).join('')||'<p class="empty">No saved row matches this filter. This does not establish that no games are scheduled.</p>';
         $('page').textContent=(page+1)+' / '+current.pages;$('previous').disabled=page===0;$('next').disabled=page===current.pages-1;renderRanks();}
-      ['view','sort','search','conference'].forEach(id=>$(id)?.addEventListener('input',()=>{page=0;render();}));$('previous').onclick=()=>{page--;render();};$('next').onclick=()=>{page++;render();};
+      ['view','sort','search','conference','game-date'].forEach(id=>$(id)?.addEventListener('input',()=>{page=0;render();}));$('previous').onclick=()=>{page--;render();};$('next').onclick=()=>{page++;render();};
       document.querySelectorAll('[data-rank-mode]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.rankMode;document.querySelectorAll('[data-rank-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderRanks();}));
       $('cards').addEventListener('click',event=>{const b=event.target.closest('[data-card]');if(!b)return;const g=scoped.games.find(g=>String(g.event_id)===b.dataset.card);try{if(!g)throw Error('Saved owner/game identity unavailable');download(g,payload,owner,b.dataset.format);$('download-status').textContent='';}catch(error){$('download-status').textContent=error.message;}});render();
     }catch(error){$('data-state').textContent=error.message+'. The original saved board is retained at the link above. No substitute game rows or picks were created.';$('data-state').classList.add('missing');}
   }
-  return Object.freeze({eventTime,pacificClock,requireOwner,qualificationLabel,publicationLabel,displayBoard,validateStatus,validateObservedPayload,scopedPayload,contractAudit,rowsFor,pageRows,settlementLedger,savedProbabilityBoard,cardHtml,gameSvg,researchPanel,weeklyRanks,executionHtml,recoveryHtml,currentSourcesHtml,verifiedPayload,start});
+  return Object.freeze({eventTime,pacificClock,pacificDay,scheduleTime,withScheduleRevisions,requireOwner,qualificationLabel,publicationLabel,displayBoard,validateStatus,validateObservedPayload,scopedPayload,contractAudit,rowsFor,pageRows,settlementLedger,savedProbabilityBoard,cardHtml,gameSvg,researchPanel,weeklyRanks,executionHtml,recoveryHtml,currentSourcesHtml,verifiedPayload,start});
 });
