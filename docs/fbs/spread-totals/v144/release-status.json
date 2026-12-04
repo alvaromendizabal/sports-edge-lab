@@ -1,0 +1,94 @@
+{
+  "schema": "sports-edge.fbs.public.v144",
+  "as_of": "2026-12-04",
+  "native_checks": {
+    "passed": 18,
+    "total": 18,
+    "compatible_engineering": 338,
+    "pooled_targets": 2
+  },
+  "preparation": {
+    "new_model_fits": 0,
+    "new_calibrators": 0,
+    "new_issued_forecasts": 0,
+    "owner_starts": 0
+  },
+  "failed_attempt": {
+    "reused_fits": 8,
+    "new_fits": 0,
+    "recovery_receipts": 129,
+    "verified_receipts": 129,
+    "return_scanned": 3517,
+    "return_registered": 4599,
+    "wait_seconds": 717.8
+  },
+  "reuse": {
+    "historical_captures": 3984,
+    "models_recovered_after_interruption": 9,
+    "new_after_resume": 27,
+    "total": 36,
+    "refits_for_changed_quotes": 0,
+    "canonical_policy_unchanged_when_2026_grades_changed": true
+  },
+  "forecast_scope": {
+    "completed": 891,
+    "named_upcoming": 12,
+    "unassigned": 46,
+    "fcs_only": 1,
+    "schedule_observations": 59,
+    "current_week": 10,
+    "both_availability": 6,
+    "remaining_availability": 4
+  },
+  "current_capture": {
+    "utc": "2026-12-04T20:09:34Z",
+    "winner": 22,
+    "spread": 305,
+    "total": 190,
+    "distinct_tickers": 517,
+    "games": 11
+  },
+  "native_pregame_cohort": {
+    "merge": "9dc8cf4b302ab974d07074af24307cac792ff2a0",
+    "server_merge_utc": "2026-11-26T00:16:12Z",
+    "source_blob": "e640b517b58164c3c279e46d270105a7e8661477",
+    "qualifying_games": 66,
+    "missing_games": 825,
+    "primary_per_market_per_game": 1,
+    "observed_final_settlements": 132,
+    "spread_correct": 47,
+    "total_correct": 32
+  },
+  "prior_issue": {
+    "issue_date": "2026-11-12",
+    "total": 142,
+    "graded": 141,
+    "pending": 1,
+    "winner_correct": 85,
+    "brier_approx": 0.2221
+  },
+  "prior_replay": {
+    "graded": 891,
+    "margin_sign_correct": 662,
+    "stored_correct": 637,
+    "team_mae": 8.913,
+    "margin_mae": 12.499,
+    "total_mae": 12.612,
+    "negative_raw_scores": 2,
+    "selection_exposed": true
+  },
+  "scientific_campaign": {
+    "retained_learned_components": 750,
+    "retained_calibration_components": 1506,
+    "new_joint_scores": 36,
+    "new_residual_calibrations": 36,
+    "canonical_validation_years": [
+      2024,
+      2025
+    ],
+    "canonical_test_year": 2026,
+    "exploratory_validation_year": 2026,
+    "canonical_2026_selection": false,
+    "production_champion_promotions": 0
+  }
+}
