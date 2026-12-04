@@ -1,0 +1,236 @@
+{
+  "ambition": {
+    "expected_financial_return_claimed": false,
+    "spread_and_totals_side_accuracy_target": 0.7,
+    "target_attainment_claimed": false
+  },
+  "coverage_boundaries": {
+    "binary_contract_pushes_allowed": false,
+    "conventional_sportsbook_pushes_separate": true,
+    "historical_sportsbook_proxy_can_replace_native_history": false,
+    "missing_games_retained": true,
+    "native_kalshi_spread_accuracy_established": false,
+    "native_kalshi_totals_accuracy_established": false,
+    "observed_weather_counts_as_historical_forecast": false,
+    "unreported_injury_means_healthy": false,
+    "weather_and_availability_gaps_resolved": false
+  },
+  "current_source_refresh": {
+    "census_tasks": 2,
+    "operations_completed": 0,
+    "operations_total": 36,
+    "owner_feature_refresh_status": "PENDING_OWNER_EXECUTION",
+    "owner_feature_refresh_streams": 34,
+    "provider_failures": 0,
+    "provider_requests": 0,
+    "registration_is_coverage_proof": false,
+    "scope": "R4_BOUNDED_DIAGNOSTIC_34_SOURCE_STREAMS_PLUS_2_CENSUS_TASKS",
+    "source_or_market_freshness_claimed": false,
+    "source_streams": 34,
+    "status": "RESOURCE_BLOCKED_BOUNDED_DIAGNOSTIC"
+  },
+  "evidence_identity": {
+    "complete_private_receipts_published": false,
+    "kind": "SANITIZED_AGGREGATE_OF_VERIFIED_OWNER_EVIDENCE"
+  },
+  "evidence_observed_at_pacific": "2026-12-03T19:00:47.879516-08:00",
+  "evidence_observed_at_utc": "2026-12-04T03:00:47.879516Z",
+  "full_native_qualification": {
+    "bounded_attempt_elapsed_seconds_approximate": 68.52,
+    "cold_preparation_measurements": 0,
+    "complete_native_qualification_passed": false,
+    "engineering_checks_blocked": 338,
+    "engineering_checks_completed": 0,
+    "engineering_checks_failed": 0,
+    "engineering_checks_remaining": 338,
+    "engineering_checks_started": 0,
+    "expected_engineering_checks": 338,
+    "foreign_processes_signalled": 0,
+    "gate_exit_code": 75,
+    "pooled_status": "NOT_REACHED",
+    "pooled_targets_completed": 0,
+    "pooled_targets_total": 2,
+    "qualification_precedes_main_research": true,
+    "ready_receipts_completed": 0,
+    "ready_receipts_total": 1,
+    "ready_status": "NOT_REACHED",
+    "scientific_worker_occupancy_acceptance_passed": false,
+    "shared_resource_guard_relaxed": false,
+    "source_and_assets_verified": true,
+    "stage_index": 2,
+    "stages_completed": 1,
+    "stages_total": 4,
+    "status": "BLOCKED_MEMORY_RESERVATION"
+  },
+  "numerical_preparation": {
+    "changed_numerical_construction_uses_new_identities": true,
+    "convergence_acceptance_explicit": true,
+    "final_derived_basis_preprocessed": true,
+    "optimizer_attempts_counted_as_distinct_candidates": false,
+    "predictive_improvement_demonstrated": false,
+    "target_inverse_preserves_original_units": true,
+    "typed_binary_indicator_meaning_preserved": true,
+    "typed_continuous_training_only_preprocessing": true,
+    "unresolved_invalid_components_may_commit": false,
+    "validation_and_test_fit_preprocessing": false
+  },
+  "owner_configuration": {
+    "command_location": "PRIVATE_OWNER_HANDOFF",
+    "compute_guard_usd": 200,
+    "cores": "auto",
+    "exact_private_command_published": false,
+    "max_wall_minutes": 1440,
+    "max_workers_hard_ceiling": 42,
+    "recovery_mode": "pending",
+    "refresh_current": true,
+    "resource_wait_seconds": 3600,
+    "source_lease_wait_seconds": 3600,
+    "wait_extends_or_relaxes_resource_guards": false
+  },
+  "preparation": {
+    "exact_archive_native_self_test": {
+      "elapsed_seconds": 25.513,
+      "status": "PASS"
+    },
+    "exact_native_runtime_launch": {
+      "elapsed_seconds": 9.004,
+      "passed": 2,
+      "status": "PASS",
+      "total": 2
+    },
+    "executable_prepared": true,
+    "integrity_verified": true,
+    "local_engineering_checks": {
+      "failed": 0,
+      "passed": 335,
+      "status": "PASS_LOCAL_ONLY",
+      "total": 335
+    },
+    "outer_checks": {
+      "blocked": 1,
+      "passed": 2,
+      "total": 3,
+      "unit": "preparation checks"
+    },
+    "uploaded": true
+  },
+  "progress": {
+    "final_refusal_measurement_supersedes_stale_heartbeat": true,
+    "inventory_and_execution_denominators_distinct": true,
+    "registered_stage_and_substep_totals": true,
+    "rows_checks_components_and_attempts_are_distinct_units": true,
+    "single_owner_terminal_stream": true,
+    "terminal_blocked_population_explicit": true,
+    "unknown_eta_label": "unknown"
+  },
+  "publication": {
+    "active_private_recipes_or_weights_published": false,
+    "historical_report": "../v139/index.html",
+    "prior_v140_merge_assumed": false,
+    "prior_v140_proposal": "https://github.com/alvaromendizabal/sports-edge-lab/pull/531",
+    "private_cloud_identifiers_published": false,
+    "public_site_deployment_established_by_this_record": false,
+    "raw_provider_data_published": false,
+    "scope": "FBS_ONLY_SANITIZED_STATUS_AND_REGISTERED_SCOPE",
+    "source_commit_merge_and_site_deployment_reported_separately": true
+  },
+  "registered_campaign": {
+    "base_or_ensemble_component_ceiling": 750,
+    "calibration_component_ceiling": 1506,
+    "ceiling_is_new_fit_count": false,
+    "compatible_source_and_feature_preparation_reused": true,
+    "historical_fitted_artifacts_relabelled_as_new_scaled_fits": false,
+    "logical_fitted_component_ceiling": 2256,
+    "remaining_work_resolved_from_latest_authenticated_checkpoint_at_launch": true
+  },
+  "release": "V141",
+  "release_identity": {
+    "authenticated_payloads": 4698,
+    "bytes": 430818881,
+    "private_execution_package_published": false,
+    "sha256": "3208e159c3fee85aba1b90a739bc5e093e7756c65c6b3dcb95bd88618275ca6a",
+    "zip_members_including_manifest": 4699
+  },
+  "retained_board": {
+    "board_as_of_utc": "2026-12-03T19:11:49.720463Z",
+    "complete_postseason_coverage_established": false,
+    "completed_at_snapshot": 891,
+    "historical_role": "SELECTION_EXPOSED_RETROSPECTIVE_REPLAY",
+    "manifest_games": 902,
+    "model_input_observed_at_utc": "2026-12-03T19:10:08Z",
+    "not_completed_at_snapshot": 11,
+    "published_review_release": "V139",
+    "refreshed_by_v141_preparation": false,
+    "source_owner_release": "V138",
+    "unmatched_source_only_events": 1,
+    "upcoming_role": "SAVED_PREGAME_SNAPSHOT_ORIGINAL_ISSUANCE_NOT_ESTABLISHED",
+    "upcoming_spread_probability_holds": 11,
+    "upcoming_winner_probability_holds": 11
+  },
+  "retained_market_comparison": {
+    "final_pregame_market_claimed": false,
+    "matched_games": 11,
+    "native_binary_executability_or_settlement_established_by_supplier_label": false,
+    "observed_at_utc": "2026-12-03T19:11:43Z",
+    "provider_rows": {
+      "DraftKings": 33,
+      "Kalshi": 31,
+      "Polymarket Global": 27,
+      "Polymarket US": 10
+    },
+    "refreshed_by_v141_preparation": false,
+    "rounded_rows": 101
+  },
+  "schema": "fbs.v141.public-release-status.v1",
+  "scientific_execution": {
+    "latest_scientific_return_pointer_advanced": false,
+    "new_accuracy_improvement_claimed": false,
+    "new_calibrator_fits_verified": 0,
+    "new_champions_claimed": false,
+    "new_forecasts_created": 0,
+    "new_scientific_fits_verified": 0,
+    "owner_main_launched_by_preparation_assistant": false,
+    "owner_scientific_stages_registered": 59,
+    "owner_scientific_stages_started": 0
+  },
+  "scientific_tracks": {
+    "canonical": {
+      "evaluation_weights_change_fits_or_base_predictions": false,
+      "outcomes_2026_select_canonical_policy": false,
+      "primary_annual_evaluation_weights": [
+        0.5,
+        0.5
+      ],
+      "selection_seasons": [
+        2024,
+        2025
+      ],
+      "sensitivity_annual_evaluation_weights": [
+        [
+          0.4,
+          0.6
+        ],
+        [
+          0.3,
+          0.7
+        ],
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.1,
+          0.9
+        ]
+      ],
+      "test_season": 2026
+    },
+    "exploratory": {
+      "label": "SELECTION_EXPOSED_EXPLORATORY",
+      "prospective_claim_requires_future_issue_after_actual_policy_freeze": true,
+      "selection_season": 2026
+    }
+  },
+  "sport": "NCAA FBS",
+  "status": "PREPARED_INTEGRITY_VERIFIED_NATIVE_QUALIFICATION_BLOCKED"
+}
