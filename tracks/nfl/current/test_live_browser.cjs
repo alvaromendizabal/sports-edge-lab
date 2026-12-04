@@ -301,13 +301,40 @@ function verifyHostedHtml(observed, source, context) {
     const assets = receipt.verification.assets;
     assert(assets.some(a => a.path === "index.html"));
     assert(assets.filter(a => a.path.endsWith(".png")).length >= 4);
-    const sourceMap = JSON.parse(fs.readFileSync(path.join(root, "publication-source-map-v98.json"), "utf8"));
+    const sourceMap = JSON.parse(fs.readFileSync(path.join(root, receipt.deployed_source_map), "utf8"));
     assert.equal(sourceMap.owner, "NFL");
-    assert.equal(sourceMap.status, "DEPLOYED_VERSION98_EXPLICIT_SOURCE_MAPPING");
-    assert.equal(sourceMap.site_version, 98);
-    assert.equal(receipt.site_version, 98);
+    assert.equal(sourceMap.status, `DEPLOYED_VERSION${receipt.site_version}_EXPLICIT_SOURCE_MAPPING`);
+    assert.equal(sourceMap.site_version, receipt.site_version);
+    assert.equal(receipt.site_version, 100);
     assert.equal(receipt.native_publication_receipt, sourceMap.native_publication_receipt);
-    assert.equal(sourceMap.assets["index.html"].source_path, "hosted-root-n222r10.html.txt");
+    assert.equal(sourceMap.assets["index.html"].source_path, "research/n222r13/index.html");
+    const priorV98 = JSON.parse(fs.readFileSync(path.join(root, "publication-n222r10-v98.json"), "utf8"));
+    assert.equal(priorV98.site_version, 98);
+    const priorV98Map = JSON.parse(fs.readFileSync(path.join(root, "publication-source-map-v98.json"), "utf8"));
+    assert.equal(priorV98Map.assets["index.html"].source_path, "hosted-root-n222r10.html.txt");
+    const priorSnapshot = JSON.parse(fs.readFileSync(path.join(root, "publication-snapshot-v98.json"), "utf8"));
+    assert.equal(priorSnapshot.site_version, 98);
+    assert.equal(priorSnapshot.verification.assets.length, 587);
+    assert.equal(digest(fs.readFileSync(path.join(root, "hosted-root-n222r10.html.txt"))),
+      priorSnapshot.verification.assets.find(a => a.path === "index.html").sha256,
+      "Preserved version98 root source changed");
+    const additionalPaths = ["research/n222r11/index.html", "research/n222r11/evidence.json",
+      "research/n222r13/index.html", "research/n222r13/evidence.json", "research/n222r13/status-card.png"];
+    const currentAssetMap = new Map(assets.map(a => [a.path, a]));
+    assert.equal(currentAssetMap.size, assets.length, "Duplicate declared current asset");
+    assert.equal(assets.length, priorSnapshot.verification.assets.length + additionalPaths.length);
+    for (const priorAsset of priorSnapshot.verification.assets) {
+      const currentAsset = currentAssetMap.get(priorAsset.path);
+      assert(currentAsset, "Historical declared asset removed: " + priorAsset.path);
+      if (priorAsset.path !== "index.html") {
+        assert.equal(currentAsset.sha256, priorAsset.sha256, "Historical declared bytes changed: " + priorAsset.path);
+        assert.equal(currentAsset.bytes, priorAsset.bytes);
+      }
+    }
+    for (const added of additionalPaths) assert(currentAssetMap.has(added), "New public source missing: " + added);
+    for (const [mappedPath, priorMapping] of Object.entries(priorV98Map.assets)) {
+      if (mappedPath !== "index.html") assert.deepEqual(sourceMap.assets[mappedPath], priorMapping);
+    }
     assert.equal(digest(fs.readFileSync(path.join(root,"saved-site-version-94.html"))), "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372", "Preserved version94 root bytes changed");
     for (const asset of assets) {
       const mapping = sourceMap.assets[asset.path];
@@ -359,10 +386,15 @@ function verifyHostedHtml(observed, source, context) {
   await check("R10 aggregate accuracy, coverage and no-rescore invariants", async () => {
     require("node:child_process").execFileSync("python",[path.join(root,"research/n222r10/verify_saved.py")],{stdio:"inherit"});
   });
-  await check("R10 source status and live version98 root at desktop and phone widths", async () => {
+  await check("Preserved R10 source and archived live route at desktop and phone widths", async () => {
     await require("./research/n222r10/verify_browser.cjs")({browser,output});
-    await require("./research/n222r10/verify_browser.cjs")({browser,output,url:base.href,reportLabel:"n222r10-live-v98"});
     await require("./research/n222r10/verify_browser.cjs")({browser,output,url:new URL("research/n222r10/",base).href,reportLabel:"n222r10-live-route-v98"});
+  });
+  await check("R13 qualified readiness, dated owner progress and status graphic at desktop and phone widths", async () => {
+    const verifyR13 = require("./research/n222r13/verify_browser.cjs");
+    await verifyR13({browser,output});
+    await verifyR13({browser,output,url:base.href,reportLabel:"n222r13-live-root-v100"});
+    await verifyR13({browser,output,url:new URL("research/n222r13/",base).href,reportLabel:"n222r13-live-route-v100"});
   });
   await check("Recovered R8 fourteen-game board and seven data-rendered phone sheets", async () => {
     require("./research/n222r8/verify_saved.cjs")(path.join(root,"research/n222r8"));

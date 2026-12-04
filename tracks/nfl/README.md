@@ -1,7 +1,7 @@
 <!-- NFL_R13_CURRENT_STATUS_BEGIN -->
 ## December 3: R13 qualified; the existing R11 execution continues
 
-**R13 passed 2,279/2,279 native checks**, verified full upload readback and its check-only launcher. Qualification recorded 578 synthetic diagnostic fit units and 543 optimizer calls, with **zero new real NFL fits and no R13 owner launch**. These are engineering results, not improved NFL accuracy.
+**R13 build `4e8e4e7d58aa` passed 2,279/2,279 native checks**, verified full upload readback and its check-only launcher. Qualification recorded 578 synthetic diagnostic fit units and 543 optimizer calls, with **zero new real NFL fits and no R13 owner launch**. These are engineering results, not improved NFL accuracy.
 
 The existing R11 execution was left running. At **December 3, 2026, 6:33 p.m. Pacific**, its observed progress was **stage 5/14**, with **187 committed models, 2,474 queued models and 3 active workers** against a registered population of **2,664 eligible model slots**. Five reported failures remain a separate counter because the categories are not known to be disjoint. This observation is dated and is not a live progress feed.
 
@@ -11,7 +11,7 @@ A bounded source diagnostic verified **9 files, 4 authentic sample contracts and
 
 [Sanitized R13 readiness and dated R11 progress](r13-readiness-status.json) · [R13 readiness dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/) · [Mobile status card](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/status-card.png) · [Preserved R8 weekly replay](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/)
 
-**Publication status:** Site version 99 deployed successfully on December 3 at 6:40 p.m. Pacific. [Native deployment and R13 asset receipt](current/publication-n222r13-v99.json). The root page, R13 route, evidence JSON and status graphic returned HTTP 200; JSON and PNG bytes matched exactly. Hosted HTML includes added metadata; parsed visible text matches the source for both pages. Interactive browser verification was unavailable and is not claimed. This source update refreshes no current predictions or live prices and issues no new JMac game picks or Circa selections. The linked weekly boards retain their original clocks; all earlier dated evidence below is preserved.
+**Publication status:** Site version 100 deployed successfully on December 3 at 6:48 p.m. Pacific. [Native deployment and R13 asset receipt](current/publication-n222r13-v100.json). The root page, R13 route, evidence JSON and status graphic returned HTTP 200; JSON and PNG bytes matched exactly. Hosted HTML includes added metadata; parsed visible text matches the source for both pages. Interactive browser verification remains pending in exact-head GitHub CI; local browser execution was unavailable. This source update refreshes no current predictions or live prices and issues no new JMac game picks or Circa selections. The linked weekly boards retain their original clocks; all earlier dated evidence below is preserved.
 <!-- NFL_R13_CURRENT_STATUS_END -->
 
 ---

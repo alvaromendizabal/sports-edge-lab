@@ -6,11 +6,13 @@
     "status": "PASS",
     "verified_files": 9
   },
+  "executable_build_id": "4e8e4e7d58aa",
   "forecast_freshness": {
     "current_predictions_refreshed": false,
     "linked_boards": "ARCHIVED_R8_REPLAYS_ORIGINAL_CLOCKS",
     "new_JMac_game_picks": 0,
     "new_circa_recommendations": 0,
+    "new_forecast_count": 0,
     "prices_live": false
   },
   "latest_observed_owner_execution": {
@@ -47,17 +49,17 @@
     "source_publication_is_not_deployment": true,
     "hosted_publication": {
       "status": "DEPLOYED_HTTP_VERIFIED",
-      "site_version": 99,
+      "site_version": 100,
       "native_deployment_succeeded": true,
-      "deployed_at": "2026-12-04T02:40:58.555912Z",
+      "deployed_at": "2026-12-04T02:48:50.698180+00:00",
       "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/",
       "status_card_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/status-card.png",
-      "receipt": "current/publication-n222r13-v99.json",
+      "receipt": "current/publication-n222r13-v100.json",
       "http_urls_passed": 4,
       "http_urls_total": 4,
       "json_and_png_exact_readback": true,
-      "interactive_browser_status": "UNAVAILABLE_NOT_VERIFIED",
-      "html_visible_text_match_root_and_route": true
+      "html_visible_text_match_root_and_route": true,
+      "interactive_browser_status": "PENDING_EXACT_HEAD_GITHUB_CI"
     }
   },
   "qualification": {
