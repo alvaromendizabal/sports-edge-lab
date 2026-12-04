@@ -10,15 +10,15 @@
     "Verified checkpoint recovery and per-stage progress"
   ],
   "evidence_scope": "FINAL_READ_ONLY_OWNER_OBSERVATION_AND_SOURCE_BOUND_NATIVE_QUALIFICATION",
-  "evidence_verified_at_utc": "2026-12-04T22:41:56.584600+00:00",
+  "evidence_verified_at_utc": "2026-12-04T23:01:23.133673+00:00",
   "final_owner_observation": {
-    "basis": "Two selected-owner heartbeats captured within 45 seconds of the native observation.",
-    "observed_at_utc": "2026-12-04T22:19:43.753931+00:00",
+    "basis": "Men\u2019s latest active heartbeat and women\u2019s verified completed execution report with both track returns. Each owner retains its own observation time.",
+    "observed_at_utc": "2026-12-04T23:00:26.508Z",
     "owner_research_mutations": 0,
-    "owners_reporting_active_heartbeat": 2,
+    "owners_reporting_active_heartbeat": 1,
     "processes_signaled": 0,
-    "receipt_bytes": 98302,
-    "receipt_sha256": "c2ca93cd7248c15b9e7b9cc2ec6569944fd1814181d4818a992cd89e561899f6",
+    "receipt_bytes": 8393,
+    "receipt_sha256": "3b725aa5a61dded5c76da64b8a1cf25934cb7db32eebc088bd2bd2a8fabe36a2",
     "replacement_main_runs_observed": 2
   },
   "observed_board": {
@@ -71,10 +71,10 @@
   "owners": {
     "ncaam": {
       "campaign": {
-        "asof_utc": "2026-12-04T22:19:43.753931+00:00",
-        "evidence_sha256": "c2ca93cd7248c15b9e7b9cc2ec6569944fd1814181d4818a992cd89e561899f6",
+        "asof_utc": "2026-12-04T23:00:26.508Z",
+        "evidence_sha256": "3b725aa5a61dded5c76da64b8a1cf25934cb7db32eebc088bd2bd2a8fabe36a2",
         "main_runs": 1,
-        "owner_scientific_fit_credit": 71,
+        "owner_scientific_fit_credit": 256,
         "release": "NCAA_V13_FRONTIER_R05",
         "result_receipt_available": false,
         "run_id": "run_20261204T213552Z_25387db0",
@@ -348,11 +348,11 @@
           "zero_admission_paused_seconds": 56.48234661600145
         },
         "completed_at_utc": null,
-        "evidence_sha256": "c2ca93cd7248c15b9e7b9cc2ec6569944fd1814181d4818a992cd89e561899f6",
-        "fit_count_basis": "Cumulative owner heartbeat after the canonical gate. The gate's completion count covers its separate measurement window.",
-        "heartbeat_at_utc": "2026-12-04T22:19:33.140Z",
+        "evidence_sha256": "3b725aa5a61dded5c76da64b8a1cf25934cb7db32eebc088bd2bd2a8fabe36a2",
+        "fit_count_basis": "Owner scientific accounting through the dated observation.",
+        "heartbeat_at_utc": "2026-12-04T23:00:26.508Z",
         "new_calibrations": 0,
-        "new_scientific_fits": 71,
+        "new_scientific_fits": 256,
         "owner": "ncaam",
         "owner_main_launched": true,
         "release": "NCAA_V13_FRONTIER_R05",
@@ -360,8 +360,8 @@
         "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "started_at_utc": "2026-12-04T21:35:52+00:00",
         "status": "RUNNING",
-        "status_observed_at_utc": "2026-12-04T22:19:43.753931+00:00",
-        "status_summary": "The canonical fits stage was active (8 of 15). The run had completed 71 new fits and 0 calibrations. The canonical phase used 80.63% of admitted CPU over 181.76 seconds. It met the 75% requirement at the smaller resource allocation.",
+        "status_observed_at_utc": "2026-12-04T23:00:26.508Z",
+        "status_summary": "The canonical fit stage was active (8 of 15). It had resolved 292 of 1,476 jobs, with 256 new fits, 36 blocked, 12 active and 0 failed. Measured CPU occupancy reached 80.63% over 181.76 seconds at the smaller admitted allocation.",
         "verified_returns": []
       },
       "owner": "ncaam",
@@ -483,18 +483,35 @@
         "source_qualification": "unqualified_reconstruction",
         "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "status": "REGISTERED_NOT_EXECUTED"
+      },
+      "weekly_roster_context": {
+        "availability_status": "UNKNOWN_FROM_ROSTER_FEED",
+        "both_prior_production_denominators": 311,
+        "both_prior_production_denominators_by_cutoff": 306,
+        "both_rosters": 332,
+        "both_rosters_by_cutoff": 327,
+        "coach_teams": 358,
+        "owner": "ncaam",
+        "production_link_receipt_sha256": "34780abd356b000576e48f753cdc0ba82e9bcccf5a116c5b8385560b0093578a",
+        "production_link_verified_at_utc": "2026-12-04T22:56:46.503843+00:00",
+        "registered_games": 334,
+        "registered_teams": 415,
+        "reported_injury_entries": 0,
+        "roster_source_receipt_sha256": "1bb8d822b5e4b764b868337706ec69cb3543fd926515bde4f1f930104241e446",
+        "roster_teams": 413,
+        "source_observed_at_utc": "2026-12-04T22:56:26.462691+00:00"
       }
     },
     "ncaaw": {
       "campaign": {
-        "asof_utc": "2026-12-04T22:19:43.753931+00:00",
-        "evidence_sha256": "c2ca93cd7248c15b9e7b9cc2ec6569944fd1814181d4818a992cd89e561899f6",
+        "asof_utc": "2026-12-04T22:46:31.680Z",
+        "evidence_sha256": "3b725aa5a61dded5c76da64b8a1cf25934cb7db32eebc088bd2bd2a8fabe36a2",
         "main_runs": 1,
-        "owner_scientific_fit_credit": 33,
+        "owner_scientific_fit_credit": 69,
         "release": "NCAA_V13_FRONTIER_R05",
-        "result_receipt_available": false,
+        "result_receipt_available": true,
         "run_id": "run_20261204T215050Z_33dbdddc",
-        "status": "RUNNING"
+        "status": "PARTIAL_RESUMABLE"
       },
       "current_sources": {
         "bounded_sample_gaps": [
@@ -741,7 +758,7 @@
       },
       "label": "NCAA women",
       "latest_owner_attempt": {
-        "both_track_returns_verified": false,
+        "both_track_returns_verified": true,
         "canonical_fit_occupancy": {
           "admitted_core_seconds": 392.1098414409935,
           "canonical_fits_after_drain": 19,
@@ -762,22 +779,72 @@
           "trace_sha256": "f8431d9cbadcadb6cf56cc31dcad813483ae1726e23eaf572fbbb87cd748b2e8",
           "zero_admission_paused_seconds": 244.0225939429656
         },
-        "completed_at_utc": null,
-        "evidence_sha256": "c2ca93cd7248c15b9e7b9cc2ec6569944fd1814181d4818a992cd89e561899f6",
-        "fit_count_basis": "Cumulative owner heartbeat after the canonical gate. The gate's completion count covers its separate measurement window.",
-        "heartbeat_at_utc": "2026-12-04T22:19:40.402Z",
-        "new_calibrations": 20,
-        "new_scientific_fits": 33,
+        "completed_at_utc": "2026-12-04T22:44:26.365Z",
+        "evidence_sha256": "3b725aa5a61dded5c76da64b8a1cf25934cb7db32eebc088bd2bd2a8fabe36a2",
+        "exploratory_fit_occupancy": {
+          "admitted_core_seconds": 484.47265498801426,
+          "durably_completed_new_fits": 50,
+          "eligible_seconds": 181.4948664750118,
+          "fit_cpu_occupancy": 0.6351440696350812,
+          "measured_fit_cpu_seconds": 307.70993371599997,
+          "status": "FAILED_FIT_CPU_OCCUPANCY_BELOW_75_PERCENT"
+        },
+        "fit_count_basis": "Owner scientific accounting through the dated observation.",
+        "heartbeat_at_utc": "2026-12-04T22:46:31.680Z",
+        "new_calibrations": 26,
+        "new_scientific_fits": 69,
         "owner": "ncaaw",
         "owner_main_launched": true,
         "release": "NCAA_V13_FRONTIER_R05",
+        "report_sha256": "7f10c46e38c5ebcdb40e23b84c46a430e8e6206dbcf1e96622f41927b5735497",
         "run_id": "run_20261204T215050Z_33dbdddc",
+        "scientific_track_accounting": {
+          "canonical": {
+            "blocked": 36,
+            "failed": 0,
+            "fit_cpu_seconds": 230.00000118,
+            "new_calibrations": 20,
+            "new_fits": 19
+          },
+          "exploratory": {
+            "blocked": 32,
+            "failed": 0,
+            "fit_cpu_seconds": 6216.72947786,
+            "new_calibrations": 6,
+            "new_fits": 50
+          }
+        },
         "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "started_at_utc": "2026-12-04T21:50:50+00:00",
-        "status": "RUNNING",
-        "status_observed_at_utc": "2026-12-04T22:19:43.753931+00:00",
-        "status_summary": "The exploratory fits stage was active (11 of 15). The run had completed 33 new fits and 20 calibrations. The canonical phase fell below the 75% requirement, using 47.64% of admitted CPU over 181.82 seconds. It had recorded 15 new fits at assessment and 19 after the remaining jobs finished.",
-        "verified_returns": []
+        "status": "PARTIAL_RESUMABLE",
+        "status_observed_at_utc": "2026-12-04T22:46:31.680Z",
+        "status_summary": "The owner run returned resumable progress with 69 new fits, 26 calibrations and 6,446.7 seconds of fit CPU. Both track archives passed full readback. Canonical fit occupancy was 47.64% and exploratory occupancy was 63.51%. Both fell below the 75% gate.",
+        "verified_returns": [
+          {
+            "bytes": 369013349,
+            "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
+            "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
+            "owner": "ncaaw",
+            "parts": 1,
+            "run_id": "run_20261204T215050Z_33dbdddc",
+            "sha256": "dca2afd9e6b801cc9d16a1c719666efa6b69c9774aa60abd4774f78e0ecee464",
+            "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
+            "track": "canonical",
+            "verified_at_utc": "2026-12-04T22:44:51.828Z"
+          },
+          {
+            "bytes": 521596368,
+            "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
+            "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
+            "owner": "ncaaw",
+            "parts": 1,
+            "run_id": "run_20261204T215050Z_33dbdddc",
+            "sha256": "3ccfb3abd24184f8717cfa8d850e4b3797e287e72078d5d595eec873b4771c3e",
+            "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
+            "track": "exploratory",
+            "verified_at_utc": "2026-12-04T22:45:48.579Z"
+          }
+        ]
       },
       "owner": "ncaaw",
       "owner_command_delivered": true,
@@ -898,15 +965,32 @@
         "source_qualification": "unqualified_reconstruction",
         "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "status": "REGISTERED_NOT_EXECUTED"
+      },
+      "weekly_roster_context": {
+        "availability_status": "UNKNOWN_FROM_ROSTER_FEED",
+        "both_prior_production_denominators": 264,
+        "both_prior_production_denominators_by_cutoff": 256,
+        "both_rosters": 278,
+        "both_rosters_by_cutoff": 274,
+        "coach_teams": 340,
+        "owner": "ncaaw",
+        "production_link_receipt_sha256": "ea7d17500fc273f2f2525b6743ceb58345ed94ae9b1feb8ba9763f2807dc0253",
+        "production_link_verified_at_utc": "2026-12-04T23:01:23.133673+00:00",
+        "registered_games": 278,
+        "registered_teams": 369,
+        "reported_injury_entries": 0,
+        "roster_source_receipt_sha256": "ec66d7ee5d8ae3915733eb9cfe48be632f0e3d3511069dff6458562e95465066",
+        "roster_teams": 369,
+        "source_observed_at_utc": "2026-12-04T23:01:21.887852+00:00"
       }
     }
   },
-  "prepared_at_pacific": "2026-12-04T14:41:56.584600-08:00",
+  "prepared_at_pacific": "2026-12-04T15:01:23.133673-08:00",
   "prepared_research_scope": null,
   "product": "Spread & Totals",
   "publication": {
-    "last_verified_hosted_source_commit": "9cc72c15dbb63a7725c00c2f1a50e03fefc3f896",
-    "last_verified_hosted_version": 66,
+    "last_verified_hosted_source_commit": "5a93d9d5c3bf65c5a19a2023f7ae1e12d6f0730b",
+    "last_verified_hosted_version": 67,
     "live_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
     "main_branch_changed": null,
     "receipt_scope": "Actual GitHub/source and hosted deployment receipts are recorded separately from these prepared bytes.",
