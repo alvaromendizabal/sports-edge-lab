@@ -307,7 +307,7 @@ function verifyHostedHtml(observed, source, context) {
     assert.equal(sourceMap.site_version, receipt.site_version);
     assert.equal(receipt.site_version, 100);
     assert.equal(receipt.native_publication_receipt, sourceMap.native_publication_receipt);
-    assert.equal(sourceMap.assets["index.html"].source_path, "research/n222r13/index.html");
+    assert.equal(sourceMap.assets["index.html"].source_path, "research/n222r13/index.html.txt");
     const priorV98 = JSON.parse(fs.readFileSync(path.join(root, "publication-n222r10-v98.json"), "utf8"));
     assert.equal(priorV98.site_version, 98);
     const priorV98Map = JSON.parse(fs.readFileSync(path.join(root, "publication-source-map-v98.json"), "utf8"));

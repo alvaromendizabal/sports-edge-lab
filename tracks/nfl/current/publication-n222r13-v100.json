@@ -64,7 +64,7 @@
   "assets": [
     {
       "path": "research/n222r13/index.html",
-      "source_path": "research/n222r13/index.html",
+      "source_path": "research/n222r13/index.html.txt",
       "bytes": 12688,
       "sha256": "ea4c9de400c5dd3a5568fa2ff5f6a3a4565533f4a5a97b7eb8bd7010e82326da"
     },
@@ -81,5 +81,5 @@
       "sha256": "0816ed67331801450b3d7d9e3ccc6a9e70eb815a2ebef18b992e6c5d306a8a56"
     }
   ],
-  "deployed_root_source_path": "research/n222r13/index.html"
+  "deployed_root_source_path": "research/n222r13/index.html.txt"
 }

@@ -56,9 +56,11 @@ async function localOrigin() {
       const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
       let filename = path.resolve(root, '.' + pathname);
       assert(filename === root || filename.startsWith(root + path.sep));
-      if (fs.statSync(filename).isDirectory()) filename = path.join(filename, 'index.html');
+      if (fs.existsSync(filename) && fs.statSync(filename).isDirectory()) filename = path.join(filename, 'index.html');
+      if (!fs.existsSync(filename) && filename.endsWith('.html') && fs.existsSync(filename + '.txt')) filename += '.txt';
       const bytes = fs.readFileSync(filename);
-      response.setHeader('Content-Type', {'.html':'text/html; charset=utf-8', '.json':'application/json', '.png':'image/png'}[path.extname(filename)] || 'application/octet-stream');
+      const extension = filename.endsWith('.html.txt') ? '.html' : path.extname(filename);
+      response.setHeader('Content-Type', {'.html':'text/html; charset=utf-8', '.json':'application/json', '.png':'image/png'}[extension] || 'application/octet-stream');
       response.writeHead(200); response.end(bytes);
     } catch (_) { response.writeHead(404); response.end('Not found'); }
   });
