@@ -164,6 +164,6 @@ class OwnerBoardTests(unittest.TestCase):
         for route,owner in [('men','ncaam'),('women','ncaaw')]:
             text=(ROOT/'docs/ncaa'/f'{route}.html').read_text();p=Elements();p.feed(text)
             self.assertEqual(p.body['data-ncaa-owner'],owner);self.assertTrue(required<=p.ids)
-            self.assertEqual(p.links,['jmac_presentation.js','owner_boards.js']);self.assertNotIn('data-ncaa-owner="all"',text)
+            self.assertEqual(p.links,['shareable_presentation.js','owner_boards.js']);self.assertNotIn('data-ncaa-owner="all"',text)
 
 if __name__=='__main__':unittest.main(verbosity=2)

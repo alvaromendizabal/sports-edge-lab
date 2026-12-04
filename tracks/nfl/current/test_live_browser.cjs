@@ -11,6 +11,9 @@ const output = process.env.NFL_CURRENT_EVIDENCE || path.join(process.env.RUNNER_
 fs.mkdirSync(output, { recursive: true });
 const report = { status: "RUNNING", method: "Anonymous deployed asset hashes and live Chromium interactions", checks: [], assets: [], html_verifications: [], viewports: [1440, 390], page_errors: [], console_errors: [] };
 const digest = (bytes) => crypto.createHash("sha256").update(bytes).digest("hex");
+const privacy = JSON.parse(fs.readFileSync(path.join(root, "privacy-redaction-20261204.json"), "utf8")).assets;
+const publicDigest = (p, sha) => privacy[p]?.original_sha256 === sha ? privacy[p].sha256 : sha;
+const publicBytes = (p, sha, bytes) => privacy[p]?.original_sha256 === sha ? privacy[p].bytes : bytes;
 const check = async (name, action) => { await action(); report.checks.push(name); };
 const save = () => fs.writeFileSync(path.join(output, "live-browser.json"), JSON.stringify(report, null, 2) + "\n");
 let browser;
@@ -308,7 +311,7 @@ function verifyHostedHtml(observed, source, context) {
     assert(Number.isInteger(receipt.site_version) && receipt.site_version > 100,
       "R14 requires an actual successor deployment receipt");
     assert.equal(receipt.native_publication_receipt, sourceMap.native_publication_receipt);
-    assert.equal(sourceMap.assets["index.html"].source_path, "research/n222r14/index.html.txt");
+    assert.equal(sourceMap.assets["index.html"].source_path, "hosted-root-accuracy-20261204.html.txt");
     const priorV98 = JSON.parse(fs.readFileSync(path.join(root, "publication-n222r10-v98.json"), "utf8"));
     assert.equal(priorV98.site_version, 98);
     const priorV98Map = JSON.parse(fs.readFileSync(path.join(root, "publication-source-map-v98.json"), "utf8"));
@@ -327,22 +330,23 @@ function verifyHostedHtml(observed, source, context) {
     assert.equal(priorV100.verification.assets.length, 592);
     assert.equal(priorV100Map.assets["index.html"].source_path, "research/n222r13/index.html.txt");
     assert.equal(digest(fs.readFileSync(path.join(root, "research/n222r13/index.html.txt"))),
-      priorV100.verification.assets.find(a => a.path === "index.html").sha256,
+      publicDigest("research/n222r13/index.html", priorV100.verification.assets.find(a => a.path === "index.html").sha256),
       "Preserved version100 root source changed");
     const r14AdditionalPaths = ["research/n222r14/index.html", "research/n222r14/evidence.json",
       "research/week13-20261203/index.html", "research/week13-20261203/board.json",
       ...Array.from({length:7}, (_, i) => `research/week13-20261203/cards/week13-${String(i + 1).padStart(2,"0")}.png`)];
     assert.equal(r14AdditionalPaths.length, 11);
+    const accuracyPaths = ["research/accuracy-20261204/index.html", "research/accuracy-20261204/data.json", "research/accuracy-20261204/games.csv"];
     const currentAssetMap = new Map(assets.map(a => [a.path, a]));
     assert.equal(currentAssetMap.size, assets.length, "Duplicate declared current asset");
-    assert.equal(assets.length, priorSnapshot.verification.assets.length + additionalPaths.length + r14AdditionalPaths.length);
-    assert.equal(assets.length, 603);
+    assert.equal(assets.length, priorSnapshot.verification.assets.length + additionalPaths.length + r14AdditionalPaths.length + accuracyPaths.length);
+    assert.equal(assets.length, 606);
     for (const priorAsset of priorSnapshot.verification.assets) {
       const currentAsset = currentAssetMap.get(priorAsset.path);
       assert(currentAsset, "Historical declared asset removed: " + priorAsset.path);
       if (priorAsset.path !== "index.html") {
-        assert.equal(currentAsset.sha256, priorAsset.sha256, "Historical declared bytes changed: " + priorAsset.path);
-        assert.equal(currentAsset.bytes, priorAsset.bytes);
+        assert.equal(currentAsset.sha256, publicDigest(priorAsset.path, priorAsset.sha256), "Historical declared bytes changed: " + priorAsset.path);
+        assert.equal(currentAsset.bytes, publicBytes(priorAsset.path, priorAsset.sha256, priorAsset.bytes));
       }
     }
     for (const added of additionalPaths) assert(currentAssetMap.has(added), "New public source missing: " + added);
@@ -353,12 +357,12 @@ function verifyHostedHtml(observed, source, context) {
       const currentAsset = currentAssetMap.get(priorAsset.path);
       assert(currentAsset, "Version100 declared asset removed: " + priorAsset.path);
       if (priorAsset.path !== "index.html") {
-        assert.equal(currentAsset.sha256, priorAsset.sha256, "Version100 archived bytes changed: " + priorAsset.path);
-        assert.equal(currentAsset.bytes, priorAsset.bytes);
+        assert.equal(currentAsset.sha256, publicDigest(priorAsset.path, priorAsset.sha256), "Version100 archived bytes changed: " + priorAsset.path);
+        assert.equal(currentAsset.bytes, publicBytes(priorAsset.path, priorAsset.sha256, priorAsset.bytes));
       }
     }
     assert.deepEqual([...currentAssetMap.keys()].sort(),
-      [...priorV100.verification.assets.map(a => a.path), ...r14AdditionalPaths].sort());
+      [...priorV100.verification.assets.map(a => a.path), ...r14AdditionalPaths, ...accuracyPaths].sort());
     for (const [mappedPath, priorMapping] of Object.entries(priorV100Map.assets)) {
       if (mappedPath !== "index.html") assert.deepEqual(sourceMap.assets[mappedPath], priorMapping);
     }
@@ -367,12 +371,12 @@ function verifyHostedHtml(observed, source, context) {
       assert.equal(sourceMap.assets[route].source_path, route + ".txt");
     }
     const coverage = receipt.verification.manifest_coverage;
-    assert.equal(coverage.declared_assets, 603);
-    assert.equal(coverage.total_dist_files, 617);
+    assert.equal(coverage.declared_assets, 606);
+    assert.equal(coverage.total_dist_files, 620);
     assert.deepEqual(coverage.explicitly_excluded_preserved_archive_files,
       priorV100.verification.manifest_coverage.explicitly_excluded_preserved_archive_files);
     assert.equal(coverage.explicitly_excluded_preserved_archive_files.length, 14);
-    assert.equal(digest(fs.readFileSync(path.join(root,"saved-site-version-94.html"))), "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372", "Preserved version94 root bytes changed");
+    assert.equal(digest(fs.readFileSync(path.join(root,"saved-site-version-94.html"))), publicDigest("saved-site-version-94.html", "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372"), "Preserved version94 root bytes changed");
     for (const asset of assets) {
       const mapping = sourceMap.assets[asset.path];
       let local;
@@ -743,7 +747,7 @@ function verifyHostedHtml(observed, source, context) {
       await page.goto(new URL("week-12-field-notes/n208/postseason/",base).href,{waitUntil:"domcontentloaded"});
       await page.screenshot({path:path.join(output,`n208-playoffs-${width}.png`)});
     });
-    await check(`${width}px: N208 issued grades, authentic market worksheet and link to the current JMac edition`, async () => {
+    await check(`${width}px: N208 issued grades, authentic market worksheet and link to the current Shareable edition`, async () => {
       const response=await page.goto(new URL("week-12-field-notes/n208/",base).href,{waitUntil:"domcontentloaded"});
       assert.equal(response.status(),200);
       await count("[data-game]",16);
@@ -782,7 +786,7 @@ function verifyHostedHtml(observed, source, context) {
       await page.getByText("2025 season · all six roles", {exact:true}).click();
       await noOverflow();
     });
-    await check(`${width}px: all sixteen JMac games match issued sources and preserve the clock for Rams and Packers`, async () => {
+    await check(`${width}px: all sixteen Shareable games match issued sources and preserve the clock for Rams and Packers`, async () => {
       const board=new URL("week-12-field-notes/n209/",base);
       const response=await page.goto(board.href,{waitUntil:"domcontentloaded"});
       assert.equal(response.status(),200);
@@ -874,7 +878,7 @@ function verifyHostedHtml(observed, source, context) {
       }
       await noOverflow();
       await page.screenshot({path:path.join(output,`n209-board-${width}.png`)});
-      const phone=page.locator("#phone > .jmac-gallery img");
+      const phone=page.locator("#phone > .shareable-gallery img");
       assert.equal(await phone.count(),4);
       for(let i=0;i<4;i++){
         const image=phone.nth(i);
@@ -908,15 +912,15 @@ function verifyHostedHtml(observed, source, context) {
         assert(names.has(name)); teams.add(name.split(" ")[0]);
       }
       assert.equal(teams.size,5);
-      await count("#circa > .jmac-gallery img",3);
-      const allImages=page.locator("#phone > .jmac-gallery img, #circa > .jmac-gallery img");
+      await count("#circa > .shareable-gallery img",3);
+      const allImages=page.locator("#phone > .shareable-gallery img, #circa > .shareable-gallery img");
       for(const image of await allImages.all()){
         await image.scrollIntoViewIfNeeded();
         await image.evaluate(img=>img.decode());
         assert(await image.evaluate(img=>img.naturalWidth>=390 && img.naturalHeight>img.naturalWidth));
       }
       await noOverflow();
-      await page.locator("#phone > .jmac-gallery").scrollIntoViewIfNeeded();
+      await page.locator("#phone > .shareable-gallery").scrollIntoViewIfNeeded();
       await page.screenshot({path:path.join(output,`n209-gallery-${width}.png`)});
     });
     await check(`${width}px: N207 Thanksgiving forecast coverage and phone navigation`, async () => {

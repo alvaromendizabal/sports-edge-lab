@@ -29,7 +29,7 @@
     "replacement_main_runs_observed": 0
   },
   "observed_board": {
-    "bytes": 10255038,
+    "bytes": 10255048,
     "capture_completed_at": "2026-12-03T21:38:32.561208+00:00",
     "full_official_census_verified": false,
     "path": "observed_games_r04.json",
@@ -58,7 +58,7 @@
       "sha256": "42075e2b93b6d7e5220388479fdf30d4d3a09a80f47d774a5a686034e1e71d10"
     },
     "review_cutoff": "2026-12-03T21:40:16.393279+00:00",
-    "sha256": "408940b38fb783a227f0203dc83d161b3335ee18ec6231378bd5b7a829043e3e",
+    "sha256": "ef39204fd652cb9eddbb6a9231c4b0677961b40ad060053c09ea32fdb4f5a4ce",
     "source_data_refreshed": true,
     "window": {
       "end_exclusive": "2026-12-10T13:40:16.393279-08:00",
@@ -799,10 +799,10 @@
     }
   ],
   "saved_board": {
-    "bytes": 8274648,
+    "bytes": 8274663,
     "capture_completed_at": "2026-12-01T19:15:30.818881Z",
     "full_official_census_verified": false,
-    "path": "jmac_latest.json",
+    "path": "shareable_latest.json",
     "per_owner": {
       "ncaam": {
         "captured_week": 364,
@@ -819,7 +819,7 @@
         "winner_forecasts": 0
       }
     },
-    "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5",
+    "sha256": "7fe9fdec040658783cd96c70b24a358625cff8640c687fb5430962c5de5b56f1",
     "source_data_refreshed": false
   },
   "schema": "sel.ncaa.separate_owner.execution_status.v2"

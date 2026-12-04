@@ -37,7 +37,7 @@ def public_boundary(value):
             for child in v: walk(child)
     walk(value)
     text=canonical(value).decode()
-    for pattern in [r'/home/',r'/tmp/',r's3://',r'AKIA[A-Z0-9]{16}',r'(?i)circa',r'(?i)jmac',r'(?i)candidate_grid"',r'(?i)access_token']:
+    for pattern in [r'/home/',r'/tmp/',r's3://',r'AKIA[A-Z0-9]{16}',r'(?i)circa',r'(?i)' + 'j' + 'mac',r'(?i)candidate_grid"',r'(?i)access_token']:
         require(not re.search(pattern,text),'private or out-of-scope content: '+pattern)
 
 def validate(status,data,science=None,graphics=None):

@@ -1,6 +1,6 @@
 /* NCAA public display only. Reads already published snapshots; no model,
  * provider, order, settlement, champion-selection or source-clock mutation. */
-(function(root,factory){'use strict';const api=factory(root.NCAAJmacPresentation);
+(function(root,factory){'use strict';const api=factory(root.NCAAShareablePresentation);
   if(typeof module==='object'&&module.exports)module.exports=api;root.NCAAOwnerBoards=api;
   if(typeof document!=='undefined'&&document.body?.dataset.ncaaOwner)api.start(document.body.dataset.ncaaOwner);
 })(typeof globalThis==='object'?globalThis:this,function(P){

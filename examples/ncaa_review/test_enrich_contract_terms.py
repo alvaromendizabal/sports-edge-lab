@@ -223,7 +223,7 @@ class ContractTermsPublication(unittest.TestCase):
                     reader({'path': path, 'sha256': digest(b'private'), 'bytes': 7})
 
     def test_cli_preserves_originals_and_enriches_the_exact_native_html_payload(self):
-        from examples.ncaa_review.apply_jmac_presentation import encoded_data
+        from examples.ncaa_review.apply_shareable_presentation import encoded_data
         payload, ledger, artifacts = fixture()
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -243,7 +243,7 @@ class ContractTermsPublication(unittest.TestCase):
                     '--output-folder', str(root / 'new-output')]
             with patch('sys.argv', args), redirect_stdout(io.StringIO()): main()
             folder = root / 'new-output'
-            enriched = json.loads((folder / 'jmac.enriched.json').read_bytes())
+            enriched = json.loads((folder / 'shareable.enriched.json').read_bytes())
             self.assertEqual(json.loads(encoded_data((folder / 'native.enriched.html').read_text())), enriched)
             proof = json.loads((folder / 'contract_terms_enrichment_report.json').read_bytes())
             for name, pin in proof['files'].items():

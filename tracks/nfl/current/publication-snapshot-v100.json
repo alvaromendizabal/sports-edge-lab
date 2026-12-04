@@ -32,7 +32,7 @@
     "forecast_freshness": {
       "current_predictions_refreshed": false,
       "linked_boards": "ARCHIVED_R8_REPLAYS_ORIGINAL_CLOCKS",
-      "new_JMac_game_picks": 0,
+      "new_Shareable_game_picks": 0,
       "new_circa_recommendations": 0,
       "new_forecast_count": 0,
       "prices_live": false
@@ -2916,7 +2916,7 @@
         "verification": "PRESERVED_DECLARED_SOURCE_PENDING_CURRENT_HTTP_RECHECK"
       },
       {
-        "path": "week-12-field-notes/n208/jmac.css",
+        "path": "week-12-field-notes/n208/shareable.css",
         "bytes": 2808,
         "sha256": "ebe957f043b6c875e3cd86de06f027b17054f02f9a1b6b10f929fbd8ecf40d47",
         "verification": "PRESERVED_DECLARED_SOURCE_PENDING_CURRENT_HTTP_RECHECK"
@@ -2988,7 +2988,7 @@
         "verification": "PRESERVED_DECLARED_SOURCE_PENDING_CURRENT_HTTP_RECHECK"
       },
       {
-        "path": "week-12-field-notes/n209/jmac.css",
+        "path": "week-12-field-notes/n209/shareable.css",
         "bytes": 2808,
         "sha256": "ebe957f043b6c875e3cd86de06f027b17054f02f9a1b6b10f929fbd8ecf40d47",
         "verification": "PRESERVED_DECLARED_SOURCE_PENDING_CURRENT_HTTP_RECHECK"

@@ -1,0 +1,188 @@
+{
+  "schema": "NBA_R13_SHAREABLE_RENDERED_CARD_MANIFEST_V1",
+  "source_pin": {
+    "bytes": 26818,
+    "sha256": "c6600893832b2cd47ec832855fb87ebe1758263c03b34453250ff31bb2eff7dc"
+  },
+  "source_public_projection_sha256": "74e9d19ea48964449cb79126a15dfd8de675fcbcf13b25185dff426919726239",
+  "forecast_release": "R13",
+  "saved_application_clock": "2026-12-03T08:07:51.548614Z",
+  "saved_application_clock_label": "Saved application \u00b7 Dec 3, 2026 \u00b7 12:07 AM PT \u00b7 Not an issue clock",
+  "nominal_horizon_minutes": 60,
+  "reconstructed": true,
+  "prior_test_exposed": true,
+  "original_issue_clock_available": false,
+  "current_or_executable_prices_claimed": false,
+  "new_R14_picks_claimed": false,
+  "injury_or_live_availability_claimed": false,
+  "game_count": 18,
+  "authentic_cached_market_games": 4,
+  "source_window_pacific": "December 3\u20139, 2026",
+  "unresolved_cup_matchups": "Awaiting confirmed teams; remain pending and are not added to these18resolved rows.",
+  "card_count": 10,
+  "max_games_per_card": 3,
+  "cards": [
+    {
+      "filename": "assets/shareable-nba-r13-01-2026-12-03.png",
+      "date_pacific": "2026-12-03",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022600337",
+        "0022600338",
+        "0022600340"
+      ],
+      "has_cached_markets": false,
+      "sha256": "c2a9067523a8aa7dc38c555d32887fc43b7774d61ca89d5a6d27c3c81f426b81",
+      "bytes": 125228,
+      "title": "Thursday, December 3"
+    },
+    {
+      "filename": "assets/shareable-nba-r13-02-2026-12-04.png",
+      "date_pacific": "2026-12-04",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022601202"
+      ],
+      "has_cached_markets": true,
+      "sha256": "a3f2190031d5986c01a2c58155b5564e7bacce1e500868788ce96adf458392ea",
+      "bytes": 88660,
+      "title": "Friday, December 4 \u00b7 PHI at ATL"
+    },
+    {
+      "filename": "assets/shareable-nba-r13-03-2026-12-04.png",
+      "date_pacific": "2026-12-04",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022601203"
+      ],
+      "has_cached_markets": true,
+      "sha256": "501648b52e3bf57ef6cd4c69ddee37998e662834d268c71094fa72814d9f7dad",
+      "bytes": 92613,
+      "title": "Friday, December 4 \u00b7 SAS at DAL"
+    },
+    {
+      "filename": "assets/shareable-nba-r13-04-2026-12-05.png",
+      "date_pacific": "2026-12-05",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022601201"
+      ],
+      "has_cached_markets": true,
+      "sha256": "2a1cf88e6b9b493a46bebc1149de56a40bd795c7a7def29b5676ef7a295d4edb",
+      "bytes": 90302,
+      "title": "Saturday, December 5 \u00b7 BOS at DET"
+    },
+    {
+      "filename": "assets/shareable-nba-r13-05-2026-12-05.png",
+      "date_pacific": "2026-12-05",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022601204"
+      ],
+      "has_cached_markets": true,
+      "sha256": "f4838208c7444ab42ef50b9be2967b1ab5e90f8dd17a98c6a41a0d078020d652",
+      "bytes": 94484,
+      "title": "Saturday, December 5 \u00b7 MEM at POR"
+    },
+    {
+      "filename": "assets/shareable-nba-r13-06-2026-12-06.png",
+      "date_pacific": "2026-12-06",
+      "width": 1080,
+      "height": 1920,
+      "game_ids": [
+        "0022601205",
+        "0022601206",
+        "0022601207"
+      ],
+      "has_cached_markets": false,
+      "sha256": "0637a6aea876df203f521500e96284353c171c8b525361d55aacd756afe641ff",
+      "bytes": 125941,
+      "title": "Sunday, December 6 \u00b7 1 of 3"
+    },
+    {
+      "filename": "assets/shareable-nba-r13-07-2026-12-06.png",
+      "date_pacific": "2026-12-06",
+      "width": 1080,
+      "height": 1600,
+      "game_ids": [
+        "0022601208",
+        "0022601209"
+      ],
+      "has_cached_markets": false,
+      "sha256": "9d5fd9b2b609e10f29be407630b4bde853341128e392ff6a87bf78757dc79c6a",
+      "bytes": 116602,
+      "title": "Sunday, December 6 \u00b7 2 of 3"
+    },
+    {
+      "filename": "assets/shareable-nba-r13-08-2026-12-06.png",
+      "date_pacific": "2026-12-06",
+      "width": 1080,
+      "height": 1600,
+      "game_ids": [
+        "0022601210",
+        "0022601211"
+      ],
+      "has_cached_markets": false,
+      "sha256": "c621e0422569c2eb03b19bf8309992d79a57efa5a32a17d5a2cc6bb333261166",
+      "bytes": 112481,
+      "title": "Sunday, December 6 \u00b7 3 of 3"
+    },
+    {
+      "filename": "assets/shareable-nba-r13-09-2026-12-07.png",
+      "date_pacific": "2026-12-07",
+      "width": 1080,
+      "height": 1600,
+      "game_ids": [
+        "0022601212",
+        "0022601213"
+      ],
+      "has_cached_markets": false,
+      "sha256": "c7c23babf7c13c61042b8d57b7180dca0eb3f50846aece6564dda7b93a208c98",
+      "bytes": 102197,
+      "title": "Monday, December 7 \u00b7 1 of 2"
+    },
+    {
+      "filename": "assets/shareable-nba-r13-10-2026-12-07.png",
+      "date_pacific": "2026-12-07",
+      "width": 1080,
+      "height": 1600,
+      "game_ids": [
+        "0022601214",
+        "0022601215"
+      ],
+      "has_cached_markets": false,
+      "sha256": "6f6376a0865570e310232522847189ff6ee486d3ee685b05f580229aa0685641",
+      "bytes": 110188,
+      "title": "Monday, December 7 \u00b7 2 of 2"
+    }
+  ],
+  "display_rounding": {
+    "scores": 1,
+    "margin": 1,
+    "total": 1,
+    "probabilities_percent": 1,
+    "price_cents": 0
+  },
+  "model_disagreements": [
+    {
+      "game_id": "0022600338",
+      "winner_model": "Cleveland Cavaliers",
+      "point_model_leader": "Chicago Bulls"
+    },
+    {
+      "game_id": "0022601215",
+      "winner_model": "Golden State Warriors",
+      "point_model_leader": "New Orleans Pelicans"
+    }
+  ],
+  "retained_private_source_name": "NBA_R13_SHAREABLE_T60_UPCOMING.json",
+  "source_pin_scope": "Hash of the retained private rendering input; not a missing public source download.",
+  "source_generation_files_published": false,
+  "public_rounded_projection": "../projection.json",
+  "privacy_render": "Regenerated from the same saved T60 public rows with neutral branding; no model fit or source refresh."
+}

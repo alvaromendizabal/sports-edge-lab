@@ -214,17 +214,17 @@ class PublicSpreadTotalsReview(unittest.TestCase):
             self.assertNotIn(forbidden, text)
         self.assertEqual(self.summary['owner_return'], self.data['owner_return'])
 
-class PublicJmacSourceUnion(unittest.TestCase):
+class PublicShareableSourceUnion(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.folder = PAGE.parent
-        cls.data = json.loads((cls.folder / 'jmac_latest.json').read_text())
-        cls.proof = json.loads((cls.folder / 'jmac_verification.json').read_text())
-        cls.html = (cls.folder / 'jmac.html').read_text()
+        cls.data = json.loads((cls.folder / 'shareable_latest.json').read_text())
+        cls.proof = json.loads((cls.folder / 'shareable_verification.json').read_text())
+        cls.html = (cls.folder / 'shareable.html').read_text()
         records = {}
         documents = {}
         for name, expected in cls.proof['files'].items():
-            if name.startswith('history/jmac_'):
+            if name.startswith('history/shareable_'):
                 body = (cls.folder / name).read_bytes()
                 if len(body) != expected['bytes'] or hashlib.sha256(body).hexdigest() != expected['sha256']:
                     raise AssertionError('Historical public observation pin changed: ' + name)
@@ -233,8 +233,8 @@ class PublicJmacSourceUnion(unittest.TestCase):
                     raise AssertionError('Duplicate public history schema: ' + parsed['schema'])
                 records[parsed['schema']] = parsed['rows']
                 documents[parsed['schema']] = (parsed, expected)
-        cls.previous = records['sel.ncaa.r58.public_jmac_adapter.v1.retained_public_history']
-        cls.observed = records['sel.ncaa.r58.public_jmac_adapter.v1.new_public_history']
+        cls.previous = records['sel.ncaa.r58.public_shareable_adapter.v1.retained_public_history']
+        cls.observed = records['sel.ncaa.r58.public_shareable_adapter.v1.new_public_history']
         cls.gap_ledger, cls.gap_pin = documents.get('sel.ncaa.r58.public_calendar_source_gaps.v1', (None, None))
         cls.gaps = cls.gap_ledger['rows'] if cls.gap_ledger is not None else []
 
@@ -420,7 +420,7 @@ class PublicJmacSourceUnion(unittest.TestCase):
                 for forbidden in ('s3://', '/home/sagemaker-user', '/workspace/', 'sagemaker-sports-edge-lab-',
                                   'BEGIN PRIVATE KEY', 'Authorization: Bearer', 'http.extraheader'):
                     self.assertNotIn(forbidden, raw.decode(), name)
-        for asset in ('jmac_sample.png', 'jmac_sample.svg', 'jmac_latest.json', 'spread_totals.html'):
+        for asset in ('shareable_sample.png', 'shareable_sample.svg', 'shareable_latest.json', 'spread_totals.html'):
             self.assertTrue((self.folder / asset).is_file(), asset)
         self.assertIn('0 qualified model forecasts', self.html)
         self.assertIn('Source observed', self.html)
@@ -432,13 +432,13 @@ class PublicJmacSourceUnion(unittest.TestCase):
         self.assertRegex(self.proof['inputs']['source_archive_sha256'], r'^[0-9a-f]{64}$')
         self.assertEqual(self.proof['inputs']['source_archive_sha256'], self.data['release_source_sha256'])
 
-    def test_main_board_jmac_link_and_counts_bind_the_served_projection(self):
+    def test_main_board_shareable_link_and_counts_bind_the_served_projection(self):
         main_html = PAGE.read_text()
         encoded = re.search(r'<script id="board-data"[^>]*>(.*?)</script>', main_html, re.S).group(1)
         board = json.loads(gzip.decompress(base64.b64decode(encoded, validate=True)))
         fresh = board['fresh_public_game_cards']
-        served = (self.folder / 'jmac_latest.json').read_bytes()
-        self.assertEqual(fresh['url'], 'jmac.html')
+        served = (self.folder / 'shareable_latest.json').read_bytes()
+        self.assertEqual(fresh['url'], 'shareable.html')
         self.assertEqual(fresh['summary_pin'], {
             'bytes': len(served), 'sha256': hashlib.sha256(served).hexdigest()})
         self.assertEqual(fresh['known_games'], self.data['known_games'])
@@ -457,9 +457,9 @@ class PublicJmacSourceUnion(unittest.TestCase):
         self.assertEqual(self.proof['inputs']['source_archive_sha256'],
                          board['engineering_preparation']['source_sha256'])
         self.assertEqual(self.proof['source_projection'], self.data['source_projection'])
-        self.assertIn('href="jmac.html"', main_html)
+        self.assertIn('href="shareable.html"', main_html)
         self.assertIn('Latest game cards', main_html)
-        for name in ('jmac_latest.json', 'jmac.html', 'jmac_sample.svg'):
+        for name in ('shareable_latest.json', 'shareable.html', 'shareable_sample.svg'):
             body = (self.folder / name).read_bytes()
             self.assertEqual(self.proof['files'][name], {
                 'bytes': len(body), 'sha256': hashlib.sha256(body).hexdigest()})

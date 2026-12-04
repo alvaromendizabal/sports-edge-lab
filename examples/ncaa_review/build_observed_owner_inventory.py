@@ -137,7 +137,7 @@ def build(previous,inputs,source_sha,release):
     payload['source_projection']={'schema':'sel.ncaa.public_observed_union.v1','release_label':release+' observed schedule and results',
         'release_note':'Source observations only; no qualification predictions or promoted models.',
         'capture_completed_at':latest,'source_review_cutoff':start.isoformat(),'old_saved_board_sha256':OLD_SHA,
-        'old_saved_board_path':'jmac_latest.json','all_previous_public_games_retained':True,'owner_evidence':owner_evidence,
+        'old_saved_board_path':'shareable_latest.json','all_previous_public_games_retained':True,'owner_evidence':owner_evidence,
         'possible_duplicate_source_records_are_additional_distinct_games':False,'official_census_constructed_from_source_union':False}
     receipt={'schema':'sel.ncaa.public_source_union_receipt.v2','prior_public_board_sha256':OLD_SHA,
         'owners':owner_evidence,'known_source_union_games':len(payload['games']),'unresolved_source_records':len(unresolved),
@@ -148,7 +148,7 @@ def build(previous,inputs,source_sha,release):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--men-evidence',type=Path,required=True);p.add_argument('--women-evidence',type=Path,required=True);args=p.parse_args()
-    status=json.loads((DOCS/'owner_execution_status.json').read_text());old=(DOCS/'jmac_latest.json').read_bytes()
+    status=json.loads((DOCS/'owner_execution_status.json').read_text());old=(DOCS/'shareable_latest.json').read_bytes()
     if digest(old)!=OLD_SHA:raise ValueError('Dated public board changed')
     validate_status(status,require_qualified=True)
     inputs={}
@@ -174,7 +174,7 @@ def main():
         'review_cutoff':payload['presentation_review_prepared_at'],'window':payload['week'],'per_owner':per_owner,'source_data_refreshed':True,'full_official_census_verified':False,
         'qualification_predictions_published':False,'receipt':{'path':names[1],'bytes':len(encoded[1]),'sha256':digest(encoded[1])}}
     (DOCS/'owner_execution_status.json').write_text(json.dumps(status,indent=2,sort_keys=True)+'\n')
-    assert (DOCS/'jmac_latest.json').read_bytes()==old
+    assert (DOCS/'shareable_latest.json').read_bytes()==old
     print(json.dumps({'status':'LOCAL_OBSERVED_SOURCE_PROJECTION','owners':per_owner,'old_board_unchanged':True,'new_forecasts':0,'published':False},indent=2))
 
 if __name__=='__main__':main()

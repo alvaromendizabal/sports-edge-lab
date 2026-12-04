@@ -1,0 +1,258 @@
+{
+  "schema": "fbs.v139.shareable-public-graphics.v1",
+  "owner": "FBS",
+  "branding": "V139 owner execution observed active; verified result pending",
+  "forecast_source_release": "V138",
+  "forecast_snapshot_utc": "2026-12-03T19:11:49.720463Z",
+  "forecast_input_timestamp_utc": "2026-12-03T19:10:08.029693Z",
+  "forecast_issue_class": "SAVED_2026_SELECTION_EXPOSED; ORIGINAL_NOMINAL_HORIZON_ISSUANCE_NOT_CLAIMED",
+  "separate_supplier_snapshot_utc": "2026-12-03T19:11:43Z",
+  "new_forecasts_generated": 0,
+  "native_runtime_qualification": "PASS_BOUNDED_NATIVE_QUALIFICATION",
+  "native_focused_tests": 78,
+  "synthetic_qualification": {
+    "base_fits": 4,
+    "calibrator_fits": 8,
+    "warm_new_fits": 0,
+    "warm_reused_jobs": 4
+  },
+  "production_sustained_occupancy_gate": "NOT_ESTABLISHED_BY_PREPARATION",
+  "owner_execution": {
+    "observed_status": "RUNNING",
+    "observed_at_utc": "2026-12-03T21:25:59Z",
+    "launched_by_preparation_assistant": false,
+    "verified_scientific_return": "PENDING"
+  },
+  "canonical_upcoming_games": 11,
+  "unmatched_supplier_events": 1,
+  "winner_probabilities_held": 11,
+  "saved_native_total_primary_games": 9,
+  "weather_availability_status": "MISSING_IN_SELECTED_MODEL_SNAPSHOT",
+  "artifacts": [
+    {
+      "filename": "fbs-v139-release-recovery.png",
+      "title": "FBS V139 \u00b7 owner execution and recovered research",
+      "alt": "FBS V139 execution prepared and uploaded. Recovered V138 work: 36 base fits and 72 calibration components, 48 of 522 retained jobs. 78 focused native checks passed. Synthetic qualification made four base fits and eight calibrations; warm repeat made zero new fits and reused all four jobs. Real three-minute 75-percent occupancy is not established by bounded qualification. New direct winner branch registered 48 base and 96 calibrator fits. Saved selection-exposed sportsbook side evidence 338/601 spread, 337/610 totals. Owner execution observed active December 3 at 1:25 PM Pacific; no verified new V139 result.",
+      "kind": "release_recovery",
+      "game_ids": [],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 129369,
+      "sha256": "563f745e6601c8fa4e5009a03f594be6d6e458322c52efdcb31e8c04e60ea97b"
+    },
+    {
+      "filename": "fbs-v139-weekly-01.png",
+      "title": "FBS saved upcoming research \u00b7 page 1 of 4",
+      "alt": "Page 1 of four. Recovered V138 research, not newly issued V139 forecasts. Jacksonville State versus Liberty, Louisiana Tech versus Georgia Southern, Texas Tech versus Utah. Winner and spread probabilities held; nine saved totals probabilities exist across all eleven games. Weather and availability absent from these model snapshots.",
+      "kind": "weekly_overview",
+      "game_ids": [
+        "401869535",
+        "401869546",
+        "401869533"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 124809,
+      "sha256": "05a17f1db85011d11aa310bd60fc51948ceb06e1c3af6afcca6d135432e9a085"
+    },
+    {
+      "filename": "fbs-v139-weekly-02.png",
+      "title": "FBS saved upcoming research \u00b7 page 2 of 4",
+      "alt": "Page 2 of four. Recovered V138 research, not newly issued V139 forecasts. San Diego State versus Boise State, North Dakota State versus New Mexico, Wake Forest versus Miami. Winner and spread probabilities held; nine saved totals probabilities exist across all eleven games. Weather and availability absent from these model snapshots.",
+      "kind": "weekly_overview",
+      "game_ids": [
+        "401869542",
+        "401874049",
+        "401858318"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 133371,
+      "sha256": "1bbf659b693ce8238cb249c25778985418bdb4f08c568f2f070ceaa4ab8776b9"
+    },
+    {
+      "filename": "fbs-v139-weekly-03.png",
+      "title": "FBS saved upcoming research \u00b7 page 3 of 4",
+      "alt": "Page 3 of four. Recovered V138 research, not newly issued V139 forecasts. Toledo versus Buffalo, Texas versus Georgia, North Texas versus UTSA. Winner and spread probabilities held; nine saved totals probabilities exist across all eleven games. Weather and availability absent from these model snapshots.",
+      "kind": "weekly_overview",
+      "game_ids": [
+        "401869536",
+        "401869545",
+        "401869532"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 125753,
+      "sha256": "1e3de4c475a7dc46166375ae64f7545a7fbe7198c2de0b1d6abbdc256fc94eb1"
+    },
+    {
+      "filename": "fbs-v139-weekly-04.png",
+      "title": "FBS saved upcoming research \u00b7 page 4 of 4",
+      "alt": "Page 4 of four. Recovered V138 research, not newly issued V139 forecasts. UCLA versus Indiana, Navy versus Army. Winner and spread probabilities held; nine saved totals probabilities exist across all eleven games. Weather and availability absent from these model snapshots.",
+      "kind": "weekly_overview",
+      "game_ids": [
+        "401869534",
+        "401862844"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 96944,
+      "sha256": "3890d35355c2407ebee0b39480c677e7cb42d9b3ae65324efa8ac82c26e3eae1"
+    },
+    {
+      "filename": "fbs-v139-game-01.png",
+      "title": "FBS saved research: Jacksonville State vs Liberty",
+      "alt": "Jacksonville State versus Liberty, Fri Dec 4 \u00b7 3:00 PM PST. Saved score baseline 17.6\u201333.5; point lean Liberty. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401869535"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 78900,
+      "sha256": "f98a2692cad12c4b07860a2a83e4f8c1c474ea23eb8fa49a32e8517f49aa71c0"
+    },
+    {
+      "filename": "fbs-v139-game-02.png",
+      "title": "FBS saved research: Louisiana Tech vs Georgia Southern",
+      "alt": "Louisiana Tech versus Georgia Southern, Fri Dec 4 \u00b7 4:00 PM PST. Saved score baseline 25.6\u201324.5; point lean Louisiana Tech. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401869546"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 81141,
+      "sha256": "68ee23850fdff7314261e01933ae4786be292b8529285d2443213d7ec2eb3eab"
+    },
+    {
+      "filename": "fbs-v139-game-03.png",
+      "title": "FBS saved research: Texas Tech vs Utah",
+      "alt": "Texas Tech versus Utah, Fri Dec 4 \u00b7 5:00 PM PST. Saved score baseline 29.1\u201328.0; point lean Texas Tech. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401869533"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 75252,
+      "sha256": "984602c3e4772fbcf9c8ae2317333cda248238cf7c0056eb76c9b8168711e1de"
+    },
+    {
+      "filename": "fbs-v139-game-04.png",
+      "title": "FBS saved research: San Diego State vs Boise State",
+      "alt": "San Diego State versus Boise State, Fri Dec 4 \u00b7 5:00 PM PST. Saved score baseline 21.1\u201338.0; point lean Boise State. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401869542"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 81385,
+      "sha256": "6810cdbc47a39720bdcfb23e32c4a09f2787e2956f1c6ba1ca44591d44efc594"
+    },
+    {
+      "filename": "fbs-v139-game-05.png",
+      "title": "FBS saved research: North Dakota State vs New Mexico",
+      "alt": "North Dakota State versus New Mexico, Fri Dec 4 \u00b7 6:00 PM PST. Saved score baseline 15.6\u201327.5; point lean New Mexico. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401874049"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 85888,
+      "sha256": "e029f96597db14ccaa22491e2288e5b42c51093345dd1c6968817078f67a6a76"
+    },
+    {
+      "filename": "fbs-v139-game-06.png",
+      "title": "FBS saved research: Wake Forest vs Miami",
+      "alt": "Wake Forest versus Miami, Sat Dec 5 \u00b7 9:00 AM PST. Saved score baseline 28.6\u201325.5; point lean Wake Forest. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401858318"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 79377,
+      "sha256": "1abfd11f2c1f5e415b75025b3351c5800c6cd7c99e15accc6a8a2bda1d6aea26"
+    },
+    {
+      "filename": "fbs-v139-game-07.png",
+      "title": "FBS saved research: Toledo vs Buffalo",
+      "alt": "Toledo versus Buffalo, Sat Dec 5 \u00b7 9:00 AM PST. Saved score baseline 27.6\u201320.5; point lean Toledo. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401869536"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 76108,
+      "sha256": "2ed8dd8d0a267d6da03645a0c743fe7268d6379f826761f89f2c965b6595d99b"
+    },
+    {
+      "filename": "fbs-v139-game-08.png",
+      "title": "FBS saved research: Texas vs Georgia",
+      "alt": "Texas versus Georgia, Sat Dec 5 \u00b7 1:00 PM PST. Saved score baseline 14.1\u201333.0; point lean Georgia. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401869545"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 77080,
+      "sha256": "d0b685592e6f965d67c4450646201924d155f7bff0bd4ac19605e6f30f807840"
+    },
+    {
+      "filename": "fbs-v139-game-09.png",
+      "title": "FBS saved research: North Texas vs UTSA",
+      "alt": "North Texas versus UTSA, Sat Dec 5 \u00b7 5:00 PM PST. Saved score baseline 22.6\u201332.5; point lean UTSA. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401869532"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 77182,
+      "sha256": "3c9c7c0404fc0c24647f52c33730109bfb8b2515c101679170e4e41cef23c597"
+    },
+    {
+      "filename": "fbs-v139-game-10.png",
+      "title": "FBS saved research: UCLA vs Indiana",
+      "alt": "UCLA versus Indiana, Sat Dec 5 \u00b7 5:00 PM PST. Saved score baseline 14.1\u201332.0; point lean Indiana. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401869534"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 71319,
+      "sha256": "2b6951395d8235692c6e5d9c62af809fe3c192192d64298bce9f634f5a181212"
+    },
+    {
+      "filename": "fbs-v139-game-11.png",
+      "title": "FBS saved research: Navy vs Army",
+      "alt": "Navy versus Army, Sat Dec 12 \u00b7 12:00 PM PST. Saved score baseline 25.1\u201325.0; point lean Navy. Winner and spread probabilities held. Recovered V138 board Dec 3 11:11 AM Pacific; 2026 selection-exposed; no new V139 forecast.",
+      "kind": "individual_game",
+      "game_ids": [
+        "401862844"
+      ],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 69801,
+      "sha256": "ebd98200c197ece7e4cd976deab1787c4c071f58c2c605eea63e479d5d22f8c5"
+    },
+    {
+      "filename": "fbs-v139-unmatched-source-event.png",
+      "title": "FBS coverage gap \u00b7 Miami (OH)\u2013Delaware source event",
+      "alt": "A supplier market event lists Miami (OH) and Delaware on December 22 at 10:30 AM Pacific, but no canonical manifest game ID is matched. No model forecast or confirmed official schedule claim is made. The event remains visible pending schedule reconciliation, separate from eleven canonical upcoming games.",
+      "kind": "unmatched_source_event",
+      "game_ids": [],
+      "width": 1080,
+      "height": 1920,
+      "bytes": 87485,
+      "sha256": "32a56a5d75335293363f144f21504ae20a85ad06ac99f2480e34b2ac78df8967"
+    }
+  ],
+  "privacy_render": "Regenerated from saved public V138 values and original evidence descriptions; neutral branding only."
+}

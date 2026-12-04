@@ -21,9 +21,9 @@ def build(directory: Path) -> str:
     if markets['snapshot']['new_forecasts'] or review['claims']['new_forecasts_issued']:
         raise ValueError('Public preparation cannot claim new forecasts')
     compact = lambda value: json.dumps(value, sort_keys=True, separators=(',', ':'), ensure_ascii=True).replace('<', '\\u003c')
-    graphics = json.loads((directory / 'jmac/graphics.json').read_text())
-    previews = ''.join('<a href="jmac/' + html.escape(row['filename'], quote=True)
-        + '"><img loading="lazy" width="1080" height="1920" src="jmac/'
+    graphics = json.loads((directory / 'shareable/graphics.json').read_text())
+    previews = ''.join('<a href="shareable/' + html.escape(row['filename'], quote=True)
+        + '"><img loading="lazy" width="1080" height="1920" src="shareable/'
         + html.escape(row['filename'], quote=True) + '" alt="' + html.escape(row['alt'], quote=True)
         + '"><span>' + html.escape(row['title']) + '</span></a>'
         for row in graphics['artifacts'] if row['kind'] == 'weekly_overview')
@@ -31,7 +31,7 @@ def build(directory: Path) -> str:
 
 
 def gallery(directory: Path) -> str:
-    graphics = json.loads((directory / 'jmac/graphics.json').read_text())
+    graphics = json.loads((directory / 'shareable/graphics.json').read_text())
     sections = []
     kinds = [('release_recovery', 'Release and recovery'), ('weekly_overview', 'All 11 saved upcoming games'),
              ('individual_game', 'Individual matchup cards'), ('unmatched_source_event', 'Source-only event awaiting reconciliation')]
@@ -55,7 +55,7 @@ def main():
     parser.add_argument('--directory', type=Path, default=Path('docs/fbs/spread-totals/v139'))
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
-    outputs = {args.directory / 'index.html': build(args.directory), args.directory / 'jmac/index.html': gallery(args.directory)}
+    outputs = {args.directory / 'index.html': build(args.directory), args.directory / 'shareable/index.html': gallery(args.directory)}
     if args.check:
         for output, rendered in outputs.items():
             if output.read_text() != rendered:

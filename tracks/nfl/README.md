@@ -1,3 +1,5 @@
+Latest saved-output accuracy review: [winner, spread and totals across the 180-game manifest](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/accuracy-20261204/). Includes selection-exposure and missing-prediction qualifications.
+
 <!-- NFL_R14_CURRENT_STATUS_BEGIN -->
 ## December 3: R14 recovery verified; dated Week 13 snapshot preserved
 
@@ -27,7 +29,7 @@ A bounded source diagnostic verified **9 files, 4 authentic sample contracts and
 
 [Sanitized R13 readiness and dated R11 progress](r13-readiness-status.json) · [R13 readiness dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/) · [Mobile status card](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/status-card.png) · [Preserved R8 weekly replay](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/)
 
-**Publication status:** Site version 100 deployed successfully on December 3 at 6:48 p.m. Pacific. [Native deployment and R13 asset receipt](current/publication-n222r13-v100.json). The root page, R13 route, evidence JSON and status graphic returned HTTP 200; JSON and PNG bytes matched exactly. Hosted HTML includes added metadata; parsed visible text matches the source for both pages. Interactive browser verification remains pending in exact-head GitHub CI; local browser execution was unavailable. This source update refreshes no current predictions or live prices and issues no new JMac game picks or Circa selections. The linked weekly boards retain their original clocks; all earlier dated evidence below is preserved.
+**Publication status:** Site version 100 deployed successfully on December 3 at 6:48 p.m. Pacific. [Native deployment and R13 asset receipt](current/publication-n222r13-v100.json). The root page, R13 route, evidence JSON and status graphic returned HTTP 200; JSON and PNG bytes matched exactly. Hosted HTML includes added metadata; parsed visible text matches the source for both pages. Interactive browser verification remains pending in exact-head GitHub CI; local browser execution was unavailable. This source update refreshes no current predictions or live prices and issues no new Shareable game picks or Circa selections. The linked weekly boards retain their original clocks; all earlier dated evidence below is preserved.
 <!-- NFL_R13_CURRENT_STATUS_END -->
 
 ---

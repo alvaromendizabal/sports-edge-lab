@@ -173,8 +173,8 @@ def source_section(data, note):
         'The displayed Pacific population ends December 6. Complete official NCAA and postseason coverage remain unverified.</p>'
         '<p>Three December 5 men’s source events have unresolved team identities: 401929278, 401929279 and 401929280. '
         'Their exact source names and times appear on display-only cards; they cannot enter modeling.</p></details>'
-        '<p><a href="jmac_latest.json" download>Download all card data</a> · <a href="jmac_sample.png" download>Download example iPhone PNG</a> · '
-        '<a href="jmac_sample.svg" download>SVG version</a> · <a href="spread_totals.html">Open the full research board</a></p></section>')
+        '<p><a href="shareable_latest.json" download>Download all card data</a> · <a href="shareable_sample.png" download>Download example iPhone PNG</a> · '
+        '<a href="shareable_sample.svg" download>SVG version</a> · <a href="spread_totals.html">Open the full research board</a></p></section>')
 
 
 def update(root, values, input_pins, expected_publication_sha256, reviewed_at):
@@ -182,9 +182,9 @@ def update(root, values, input_pins, expected_publication_sha256, reviewed_at):
     publication_raw = (folder / 'publication.json').read_bytes()
     if pin(publication_raw)['sha256'] != expected_publication_sha256:
         raise ValueError('Publication base changed; inspect the newer state')
-    previous_raw = (folder / 'jmac_latest.json').read_bytes()
+    previous_raw = (folder / 'shareable_latest.json').read_bytes()
     previous = json.loads(previous_raw)
-    proof_before_raw = (folder / 'jmac_verification.json').read_bytes()
+    proof_before_raw = (folder / 'shareable_verification.json').read_bytes()
     previous_proof = json.loads(proof_before_raw)
     summary = values['summary']; source = values['inner']['source_pin']
     if previous['release_source_sha256'] != source['sha256'] or clock(reviewed_at) < clock(summary['prepared_at']):
@@ -220,31 +220,31 @@ def update(root, values, input_pins, expected_publication_sha256, reviewed_at):
     sample = sorted(candidates, key=lambda c: (-clock(c['source_observed_at']).timestamp(), c['event_time'], c['event_id']))[0]
     data['source_projection']['sample_card'] = {key: sample[key] for key in ('event_id', 'event_time', 'league', 'source_observed_at')}
     data['source_projection']['sample_card']['selection_rule'] = 'UPCOMING_THIS_WEEK_NEWEST_ACTUAL_SOURCE_THEN_EARLIEST_GAME'
-    archive_name = 'history/jmac_prior_projection_' + pin(previous_raw)['sha256'][:20] + '.json.gz'
-    archive_proof_name = 'history/jmac_prior_verification_' + pin(proof_before_raw)['sha256'][:20] + '.json.gz'
+    archive_name = 'history/shareable_prior_projection_' + pin(previous_raw)['sha256'][:20] + '.json.gz'
+    archive_proof_name = 'history/shareable_prior_verification_' + pin(proof_before_raw)['sha256'][:20] + '.json.gz'
     (folder / archive_name).write_bytes(gzip.compress(previous_raw, mtime=0))
     (folder / archive_proof_name).write_bytes(gzip.compress(proof_before_raw, mtime=0))
-    public_observed = {'schema': 'sel.ncaa.r58.public_jmac_adapter.v1.new_public_history', 'rows': values['observed']['rows']}
-    observation_name = 'history/jmac_calendar_observations_' + input_pins['observed']['sha256'][:20] + '.json.gz'
+    public_observed = {'schema': 'sel.ncaa.r58.public_shareable_adapter.v1.new_public_history', 'rows': values['observed']['rows']}
+    observation_name = 'history/shareable_calendar_observations_' + input_pins['observed']['sha256'][:20] + '.json.gz'
     (folder / observation_name).write_bytes(gzip.compress(canonical(public_observed) + b'\n', mtime=0))
     gap_ledger = {'schema': 'sel.ncaa.r58.public_calendar_source_gaps.v1', 'rows': display_only,
         'purpose': 'AUTHENTIC_UNQUALIFIED_SCHEDULE_ROWS_FOR_DISPLAY_ONLY', 'normalized_public_rows_sha256': input_pins['observed']['sha256'],
         'strict_normalized_public_rows': summary['unique_games'], 'unqualified_display_rows': len(display_only),
         'qualified_for_model_inputs': False, 'new_model_forecasts': 0, 'official_NCAA_census_complete': False,
         'source_clocks_preserved': True, 'source_capture_completed_at': summary['latest_source_capture'], 'source_request_coverage': coverage}
-    gap_name = 'history/jmac_source_gap_observations_' + input_pins['rejected']['sha256'][:20] + '.json'
+    gap_name = 'history/shareable_source_gap_observations_' + input_pins['rejected']['sha256'][:20] + '.json'
     save_json(folder / gap_name, gap_ledger)
-    observation_updates_name = 'history/jmac_previous_source_updates_' + input_pins['observed']['sha256'][:20] + '.json.gz'
+    observation_updates_name = 'history/shareable_previous_source_updates_' + input_pins['observed']['sha256'][:20] + '.json.gz'
     (folder / observation_updates_name).write_bytes(gzip.compress(canonical({
         'schema': 'sel.ncaa.r58.previous_source_updates.v1', 'rows': union_proof['previous_observations']}) + b'\n', mtime=0))
-    save_json(folder / 'jmac_latest.json', data, compact=True)
-    html = (folder / 'jmac.html').read_text()
+    save_json(folder / 'shareable_latest.json', data, compact=True)
+    html = (folder / 'shareable.html').read_text()
     tail = html.split('const D=', 1)[1]; _, length = json.JSONDecoder().raw_decode(tail)
     html = html.replace('const D=' + tail[:length], 'const D=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')), 1)
     html, n = re.subn(r'<section class="source-projection">.*?</section>', lambda _: source_section(data, note), html, count=1, flags=re.S)
     if n != 1: raise ValueError('Current source presentation boundary changed')
     html = html.replace('Latest partial source capture · UTC', 'Latest source capture · UTC')
-    (folder / 'jmac.html').write_text(html)
+    (folder / 'shareable.html').write_text(html)
     board_html, _, board = read_projection(folder / 'spread_totals.html')
     old_summary = board['engineering_preparation']['public_summary']
     prep = copy.deepcopy(board['engineering_preparation'])
@@ -279,7 +279,7 @@ def update(root, values, input_pins, expected_publication_sha256, reviewed_at):
         'normalized_current_week_games': summary['current_review_week_games'], 'unqualified_current_week_games': len(display_only),
         'source_capture_completed_at': summary['latest_source_capture'], 'capture_label_pacific': 'Dec 1 · 11:15 a.m. PT',
         'source_request_coverage': {k: coverage[k] for k in ('status', 'planned_source_dates', 'captured_source_dates', 'uncaptured_source_dates')},
-        'summary_pin': pin((folder / 'jmac_latest.json').read_bytes())})
+        'summary_pin': pin((folder / 'shareable_latest.json').read_bytes())})
     board['fresh_public_game_cards'] = fresh
     raw = canonical(board)
     board_html = DATA_TAG.sub(lambda m: m[1] + base64.b64encode(gzip.compress(raw, mtime=0)).decode() + m[3], board_html, count=1)
@@ -309,12 +309,12 @@ def update(root, values, input_pins, expected_publication_sha256, reviewed_at):
     proof['inputs']['calendar_public_json'] = input_pins['observed']
     proof['inputs']['unqualified_source_gap_ledger'] = pin((folder / gap_name).read_bytes())
     proof['files'] = {name: value for name, value in proof['files'].items()
-                      if not name.startswith(('history/jmac_calendar_observations_', 'history/jmac_source_gap_observations_'))}
+                      if not name.startswith(('history/shareable_calendar_observations_', 'history/shareable_source_gap_observations_'))}
     for name in (observation_name, gap_name): proof['files'][name] = pin((folder / name).read_bytes())
     proof['verified_preparation_update'] = {'status': STATE, 'reviewed_at': reviewed_at,
         'owner_command_available': False, 'inner_receipt': input_pins['inner'], 'outer_receipt': input_pins['outer'],
         'owner_preparation_receipt': input_pins['owner'], 'new_owner_runs': 0, 'new_scientific_fits': 0}
-    node_code = "const fs=require('fs'),P=require('./docs/ncaa/jmac_presentation.js');const D=JSON.parse(fs.readFileSync('docs/ncaa/jmac_latest.json'));const s=D.source_projection.sample_card;const c=D.games.find(x=>x.event_id===s.event_id&&x.league===s.league);fs.writeFileSync('docs/ncaa/jmac_sample.svg',P.cardSvg(c,D));"
+    node_code = "const fs=require('fs'),P=require('./docs/ncaa/shareable_presentation.js');const D=JSON.parse(fs.readFileSync('docs/ncaa/shareable_latest.json'));const s=D.source_projection.sample_card;const c=D.games.find(x=>x.event_id===s.event_id&&x.league===s.league);fs.writeFileSync('docs/ncaa/shareable_sample.svg',P.cardSvg(c,D));"
     subprocess.run(['node', '-e', node_code], cwd=root, check=True, capture_output=True, text=True)
     replacements = {'>709<': '>712<', '>361<': '>364<', '361 men · 348 women · completeness unverified': '364 men · 348 women · 3 unresolved TBD',
         'Launch check incomplete': 'Launch preparation verified', '773 checks + packaging verified.': 'Final delivery publication pending.',
@@ -332,28 +332,28 @@ def update(root, values, input_pins, expected_publication_sha256, reviewed_at):
             svg = svg.replace('font-size="26" font-weight="600">Launch preparation verified',
                               'font-size="23" font-weight="600">Launch preparation verified')
         (folder / (stem + '.svg')).write_text(svg)
-    for stem in ('jmac_sample', 'spread_totals_phone', 'spread_totals_desktop'):
+    for stem in ('shareable_sample', 'spread_totals_phone', 'spread_totals_desktop'):
         subprocess.run(['inkscape', str(folder / (stem + '.svg')), '--export-type=png',
                         '--export-filename=' + str(folder / (stem + '.png'))], check=True, capture_output=True, text=True)
     adapter = proof['presentation_adapter']
-    adapter['saved_data_pin'] = pin((folder / 'jmac_latest.json').read_bytes())
+    adapter['saved_data_pin'] = pin((folder / 'shareable_latest.json').read_bytes())
     adapter['saved_data_bytes_unchanged_scope'] = 'PRESENTATION_ONLY; VERIFIED_SOURCE_REFRESH_RECORDED_SEPARATELY'
     adapter['known_games_retained'] = data['known_games']; adapter['current_week_games_retained'] = data['current_week_games']
-    count_code = "const fs=require('fs'),P=require('./docs/ncaa/jmac_presentation.js');const D=JSON.parse(fs.readFileSync('docs/ncaa/jmac_latest.json'));const C={};for(const c of D.games){const s=P.gameState(c,D).code;C[s]=(C[s]||0)+1;}process.stdout.write(JSON.stringify(C));"
+    count_code = "const fs=require('fs'),P=require('./docs/ncaa/shareable_presentation.js');const D=JSON.parse(fs.readFileSync('docs/ncaa/shareable_latest.json'));const C={};for(const c of D.games){const s=P.gameState(c,D).code;C[s]=(C[s]||0)+1;}process.stdout.write(JSON.stringify(C));"
     counts = json.loads(subprocess.run(['node', '-e', count_code], cwd=root, check=True, capture_output=True, text=True).stdout)
     adapter['source_status_display']['display_counts'] = counts
     adapter['source_status_display']['review_clock'] = reviewed_at
     adapter['scope'] = 'PUBLIC_PRESENTATION_AFTER_SEPARATELY_VERIFIED_SOURCE_REFRESH_SCIENCE_UNCHANGED'
     adapter['static_phone_image_visual_review'].update({'status': 'RENDERED_UPDATED_SOURCE_REVIEW_PENDING',
-        'sample_image_pin': pin((folder / 'jmac_sample.png').read_bytes()), 'public_sample_event_id': sample['event_id']})
-    for name in ('jmac.html', 'jmac_latest.json', 'jmac_presentation.js', 'jmac_sample.svg', 'jmac_sample.png'):
+        'sample_image_pin': pin((folder / 'shareable_sample.png').read_bytes()), 'public_sample_event_id': sample['event_id']})
+    for name in ('shareable.html', 'shareable_latest.json', 'shareable_presentation.js', 'shareable_sample.svg', 'shareable_sample.png'):
         proof['files'][name] = pin((folder / name).read_bytes())
-    save_json(folder / 'jmac_verification.json', proof)
+    save_json(folder / 'shareable_verification.json', proof)
     publication = json.loads(publication_raw)
     publication.update({'artifact_prepared_at': reviewed_at, 'current_publication': publication_context,
         'fresh_game_cards': fresh, 'engineering_preparation_status': STATE, 'owner_command_available': False})
     for name in publication['current_assets']:
-        target = folder / ('jmac.html' if name == 'index.html' else name)
+        target = folder / ('shareable.html' if name == 'index.html' else name)
         publication['current_assets'][name] = pin(target.read_bytes())
     publication['public_card_presentation']['known_source_rows_and_clocks_unchanged'] = False
     publication['public_card_presentation']['verified_source_refresh_preserves_prior_history'] = True
@@ -362,7 +362,7 @@ def update(root, values, input_pins, expected_publication_sha256, reviewed_at):
             'display_games': data['known_games'], 'completed_games': data['completed_games'], 'current_week_games': data['current_week_games'],
             'normalized_games': summary['unique_games'], 'normalized_current_week_games': summary['current_review_week_games'],
             'unqualified_display_games': len(display_only), 'new_model_fits': 0, 'new_forecasts': 0, 'published': False,
-            'publication_pin': pin((folder / 'publication.json').read_bytes()), 'public_data_pin': pin((folder / 'jmac_latest.json').read_bytes())}
+            'publication_pin': pin((folder / 'publication.json').read_bytes()), 'public_data_pin': pin((folder / 'shareable_latest.json').read_bytes())}
 
 
 def main():

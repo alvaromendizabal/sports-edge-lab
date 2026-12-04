@@ -43,7 +43,7 @@
     "canonical_current_routes": [
       "/",
       "/index.html",
-      "/jmac.html",
+      "/shareable.html",
       "/spread_totals.html"
     ],
     "canonical_public_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
@@ -79,7 +79,7 @@
         "version_number": 61
       }
     ],
-    "primary_game_board_route": "/jmac.html",
+    "primary_game_board_route": "/shareable.html",
     "remote_main_checked": "d7cd304d028b5bdcdda9af051ba5846f972ffe5b",
     "remote_state_checked_at_utc": "2026-11-30T21:29:51.797207+00:00",
     "retained_research_board_route": "/spread_totals.html",
@@ -468,7 +468,7 @@
       "sha256": "8d7f07f02bdae95fd06e7b830607848a1dfa5953cce0595f627ad68723daccc5"
     },
     "unqualified_current_week_games": 3,
-    "url": "jmac.html"
+    "url": "shareable.html"
   },
   "latest_observed_attempt": {
     "evidence_sha256": "18d4f0f05342a0daf2ee3119675201d0e167b3311e1cba5a020dda70a34358e1",

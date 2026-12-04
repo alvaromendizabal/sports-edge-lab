@@ -48,7 +48,7 @@ class PendingPreparation(unittest.TestCase):
         self.assertIsNone(prior['cause'])
         self.assertEqual(data['owner_return']['release'], 'B063R56')
         self.assertEqual(data['latest_observed_attempt']['release'], 'B063R57')
-        cards = json.loads((root / 'jmac_latest.json').read_text())
+        cards = json.loads((root / 'shareable_latest.json').read_text())
         self.assertEqual(cards['source_projection']['release_label'], 'R58 · launch preparation verified')
         self.assertEqual(cards['source_projection']['capture_completed_at'], '2026-12-01T19:15:30.818881Z')
         self.assertEqual(cards['new_forecasts_created'], 0)
