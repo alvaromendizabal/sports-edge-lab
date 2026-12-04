@@ -9,6 +9,20 @@ RELEASE = ROOT / "docs/fbs/spread-totals/v143"
 
 
 class V143PublicEvidence(unittest.TestCase):
+    def test_subsequent_readiness_retains_owner_boundary(self):
+        body = json.loads((RELEASE / "release-status.json").read_text())
+        prepared = body["subsequent_preparation"]
+        self.assertEqual(body["last_owner_attempt"]["pooled_targets"]["verified"], 0)
+        self.assertEqual(prepared["engineering_checks_passed"], prepared["engineering_checks_registered"])
+        self.assertEqual(prepared["pooled_targets_passed"], prepared["pooled_targets_registered"])
+        self.assertEqual(prepared["exact_warm_targets_verified"], 2)
+        self.assertEqual(prepared["ready_receipts_verified"], prepared["ready_receipts_required"])
+        self.assertEqual(prepared["owner_starts"] + prepared["scientific_fits"], 0)
+        refresh = body["december_4_refresh"]
+        self.assertEqual(refresh["source_assets_checked"], refresh["source_assets_registered"])
+        self.assertEqual(refresh["with_winner_spread_total_and_kickoff_weather"], refresh["weekend_games"])
+        self.assertEqual(refresh["new_forecast_inferences"], 0)
+
     def test_replay_denominators(self):
         body = json.loads((RELEASE / "release-status.json").read_text())
         replay = body["retained_replay"]

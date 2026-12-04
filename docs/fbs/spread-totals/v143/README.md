@@ -2,9 +2,13 @@
 
 December 4, 2026
 
-The latest recorded owner attempt reused **338/338 engineering checks** and stopped at pooled preparation. At that point, both pooled targets remained outstanding and the scientific run had started zero fits. The native gate recorded insufficient free memory after outstanding reservations and the shared reserve. A subsequent bounded preparation recovered a cold margin measurement.
+The latest recorded owner attempt reused **338/338 engineering checks** and stopped at pooled preparation. At that point, both pooled targets remained outstanding and the scientific run had started zero fits. The native gate recorded insufficient free memory after outstanding reservations and the shared reserve. At 10:41 a.m. Pacific, a subsequent qualification passed **338/338 engineering checks, 2/2 pooled targets and 1/1 readiness receipt**. Margin reused its authenticated cold measurement, total added a cold measurement, and both passed exact warm verification. A second qualification-only invocation verified the saved readiness receipt in 5.71 seconds.
 
 The verified V143 entry checks the current shared capacity, reports its wait and hands off to the same research engine. The owner retains control of the launch. Entry, qualification, research and cleanup each count their own work. The 59-stage research plan includes checkpoint recovery, a current-source census, fitting, game boards and verified publication. The planning ceiling is 750 base or learned-ensemble components and 1,506 calibration components. There are no new V143 research results in this review.
+
+## December 4 source observations
+
+The refresh checked 29/29 source assets and found changes in 25. All ten weekend matchups had observed Kalshi winner, spread and total contract families and kickoff weather information. The saved forecast values keep their earlier model clock. The source refresh produced zero new model fits or forecast inferences.
 
 ## What the historical outputs show
 
