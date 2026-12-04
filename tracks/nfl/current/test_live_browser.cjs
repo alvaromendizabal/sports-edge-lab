@@ -372,7 +372,7 @@ function verifyHostedHtml(observed, source, context) {
     assert.deepEqual(coverage.explicitly_excluded_preserved_archive_files,
       priorV100.verification.manifest_coverage.explicitly_excluded_preserved_archive_files);
     assert.equal(coverage.explicitly_excluded_preserved_archive_files.length, 14);
-    assert.equal(digest(fs.readFileSync(path.join(root,"saved-site-version-94.html"))), "1ab699644b8fdf2a7ac134f9575cbacb4548d3c6523b207f7650fa0a0c2d3e86", "Preserved version94 root bytes changed");
+    assert.equal(digest(fs.readFileSync(path.join(root,"saved-site-version-94.html"))), "9d099ee139e2e5da869c0d4faa6280bd6492c12430041152b782c334c7bb5372", "Preserved version94 root bytes changed");
     for (const asset of assets) {
       const mapping = sourceMap.assets[asset.path];
       let local;
@@ -743,7 +743,7 @@ function verifyHostedHtml(observed, source, context) {
       await page.goto(new URL("week-12-field-notes/n208/postseason/",base).href,{waitUntil:"domcontentloaded"});
       await page.screenshot({path:path.join(output,`n208-playoffs-${width}.png`)});
     });
-    await check(`${width}px: N208 issued grades, authentic market worksheet and link to the current Share cards edition`, async () => {
+    await check(`${width}px: N208 issued grades, authentic market worksheet and link to the current JMac edition`, async () => {
       const response=await page.goto(new URL("week-12-field-notes/n208/",base).href,{waitUntil:"domcontentloaded"});
       assert.equal(response.status(),200);
       await count("[data-game]",16);
@@ -782,7 +782,7 @@ function verifyHostedHtml(observed, source, context) {
       await page.getByText("2025 season · all six roles", {exact:true}).click();
       await noOverflow();
     });
-    await check(`${width}px: all sixteen Share cards games match issued sources and preserve the clock for Rams and Packers`, async () => {
+    await check(`${width}px: all sixteen JMac games match issued sources and preserve the clock for Rams and Packers`, async () => {
       const board=new URL("week-12-field-notes/n209/",base);
       const response=await page.goto(board.href,{waitUntil:"domcontentloaded"});
       assert.equal(response.status(),200);
@@ -874,7 +874,7 @@ function verifyHostedHtml(observed, source, context) {
       }
       await noOverflow();
       await page.screenshot({path:path.join(output,`n209-board-${width}.png`)});
-      const phone=page.locator("#phone > .share-cards-gallery img");
+      const phone=page.locator("#phone > .jmac-gallery img");
       assert.equal(await phone.count(),4);
       for(let i=0;i<4;i++){
         const image=phone.nth(i);
@@ -908,15 +908,15 @@ function verifyHostedHtml(observed, source, context) {
         assert(names.has(name)); teams.add(name.split(" ")[0]);
       }
       assert.equal(teams.size,5);
-      await count("#circa > .share-cards-gallery img",3);
-      const allImages=page.locator("#phone > .share-cards-gallery img, #circa > .share-cards-gallery img");
+      await count("#circa > .jmac-gallery img",3);
+      const allImages=page.locator("#phone > .jmac-gallery img, #circa > .jmac-gallery img");
       for(const image of await allImages.all()){
         await image.scrollIntoViewIfNeeded();
         await image.evaluate(img=>img.decode());
         assert(await image.evaluate(img=>img.naturalWidth>=390 && img.naturalHeight>img.naturalWidth));
       }
       await noOverflow();
-      await page.locator("#phone > .share-cards-gallery").scrollIntoViewIfNeeded();
+      await page.locator("#phone > .jmac-gallery").scrollIntoViewIfNeeded();
       await page.screenshot({path:path.join(output,`n209-gallery-${width}.png`)});
     });
     await check(`${width}px: N207 Thanksgiving forecast coverage and phone navigation`, async () => {

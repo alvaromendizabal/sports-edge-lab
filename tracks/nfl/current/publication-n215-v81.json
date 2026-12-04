@@ -2620,9 +2620,9 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n208/share-cards.css",
-        "bytes": 2815,
-        "sha256": "6858185703567a6fff763d2af5769c79449f2d5a008a9764978ef84f58ae7a96",
+        "path": "week-12-field-notes/n208/jmac.css",
+        "bytes": 2808,
+        "sha256": "ebe957f043b6c875e3cd86de06f027b17054f02f9a1b6b10f929fbd8ecf40d47",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2639,8 +2639,8 @@
       },
       {
         "path": "week-12-field-notes/n208/results.json",
-        "bytes": 5800,
-        "sha256": "6256e8c12937048ca8ca3a813038eb0141d31c748a6b2e20ccb51b579ad032cc",
+        "bytes": 5793,
+        "sha256": "27611bb1376f8007125e714195a066df61664d02d851a1ae6f8e67a6204354a6",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2687,14 +2687,14 @@
       },
       {
         "path": "week-12-field-notes/n209/index.html",
-        "bytes": 126898,
-        "sha256": "dba87271253652d4f76b94ef8c3f49c4fcda59aff737f9e82912af94298adb12",
+        "bytes": 126874,
+        "sha256": "ab438b42e32b12b7a18647caaa1590720b4d5ef0240fc3fb24e9459bf97559ca",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n209/share-cards.css",
-        "bytes": 2815,
-        "sha256": "6858185703567a6fff763d2af5769c79449f2d5a008a9764978ef84f58ae7a96",
+        "path": "week-12-field-notes/n209/jmac.css",
+        "bytes": 2808,
+        "sha256": "ebe957f043b6c875e3cd86de06f027b17054f02f9a1b6b10f929fbd8ecf40d47",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2747,8 +2747,8 @@
       },
       {
         "path": "week-12-field-notes/n210/index.html",
-        "bytes": 44008,
-        "sha256": "b76fd5971a04c7eced2035a0428cbdd3f2102c05819a10cc256ecbd3e3cea5c6",
+        "bytes": 44001,
+        "sha256": "02f4662b5bb1093d57683f17162681419e025346d209990cea5c1eb823b96bc4",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2789,8 +2789,8 @@
       },
       {
         "path": "week-12-field-notes/n211/index.html",
-        "bytes": 101024,
-        "sha256": "f32c140aee0139aa885cb81bc01fefacca4c693c2934002ad2dd8f55a57e987d",
+        "bytes": 101017,
+        "sha256": "eacac37e2ef5fbe4807933176669ae9ca8e4a84e97b6e0be2ff1726ec9afb65d",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2843,8 +2843,8 @@
       },
       {
         "path": "week-12-field-notes/n214/index.html",
-        "sha256": "11e7ec48f06a5341312234901efce92890b24b08521de344ea40c42466bc91cb",
-        "bytes": 110198,
+        "sha256": "a2e9ceb2fce518d2b80c4d33451a21f46b6496cfa0d4efb06ebc6f3e493020a6",
+        "bytes": 110182,
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2861,26 +2861,26 @@
       },
       {
         "path": "week-12-field-notes/n214/week-12-picks-1.png",
-        "sha256": "bb4bcde64cfbb8e588c679e2cac897e30b6044ed281aa1d15e946c3983a2b1f5",
-        "bytes": 274374,
+        "sha256": "98f994035d8e99bb206391d97024a7e6d549b7df63132f7bc08f833e5bd8c51d",
+        "bytes": 268307,
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n214/week-12-picks-2.png",
-        "sha256": "44bcda625497c76182f7a8ef9a09e6b9f8a6194f96961b6206461f714a9b0810",
-        "bytes": 271964,
+        "sha256": "3e71a81c205e8ff9d4bcd539a82a95af404b0c3233b3d1f41ab8de21e0e6329c",
+        "bytes": 265980,
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n214/week-12-picks-3.png",
-        "sha256": "a1ab3f7870acfc138c55590fc0dc8ee5820e827d07328397b6fa0ee717b885f0",
-        "bytes": 268455,
+        "sha256": "d5cb6832014a097a5925a728375d11ced5ac2a9178505a97ca5f0e8d608f09c9",
+        "bytes": 262409,
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n214/week-12-picks-4.png",
-        "sha256": "c51606cf6a7865380ca33907c0757ca432f1b20c733e76f3ce8ffe30033ef603",
-        "bytes": 268098,
+        "sha256": "24f9d4d7817624a43b3c218a976269269050aafeae9c9ef943acbdba805007a4",
+        "bytes": 262073,
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2897,8 +2897,8 @@
       },
       {
         "path": "week-12-field-notes/n215/index.html",
-        "bytes": 134334,
-        "sha256": "a81fcd1b0f682919098e2f2682948709311fe9f4622e0eb22df7f08a332e6075",
+        "bytes": 134315,
+        "sha256": "937a693f873b32a493271cd6148ffa6bca0e4634776654027a69631678afe089",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2915,26 +2915,26 @@
       },
       {
         "path": "week-12-field-notes/n215/week-12-picks-1.png",
-        "bytes": 273185,
-        "sha256": "aec083d58e025a7cd8422c8f3976ab46ee7a08e8ac860a09780d5313362186ca",
+        "bytes": 267005,
+        "sha256": "d8cd2366eb8e7a0d2ea0b8f902f39014974131531aa7ea154d737d3269b7aaf4",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n215/week-12-picks-2.png",
-        "bytes": 286597,
-        "sha256": "d2e88b5f504c8ea372f9b7c5e45ed339d57382fdbeb3dcecf1ced1ce7180e5d4",
+        "bytes": 280439,
+        "sha256": "6fc44f25dbeab4fce28d774330331630af5ca246141542b8f2123bd9c9ffc9ab",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n215/week-12-picks-3.png",
-        "bytes": 290692,
-        "sha256": "a7c55d389a233c04efd7bd89ac3183d776eeaa3ebfc413e057fd22913a20663c",
+        "bytes": 284607,
+        "sha256": "3159744be35a5fec20fe23dff2bd4b87afd97fd05cd4f13fa25f50d25d7f1838",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
         "path": "week-12-field-notes/n215/week-12-picks-4.png",
-        "bytes": 291114,
-        "sha256": "ca2dda0ea007d87b03ae005070a91a6af8e35eddf8f0a2f04c6c29253136c5d2",
+        "bytes": 285088,
+        "sha256": "e445b59843e0f4eed4f1592fefc6d6bc251aa7ed4e9a1e0d3e20c793392016aa",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {

@@ -34,7 +34,7 @@ The [N222R3 status report](research/n222r3/index.html) now makes **full-game bin
 
 # NFL Week 12 — Sunday night final, original picks preserved
 
-[Open the Week 12 dashboard for sharing](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/) · [Result and source clocks](week-12-field-notes/n220/result-refresh.json) · [Execution status](n220-execution-status.json)
+[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n220/) · [Result and source clocks](week-12-field-notes/n220/result-refresh.json) · [Execution status](n220-execution-status.json)
 
 The authenticated November 30, **04:54:34 UTC** source capture records **Las Vegas 16–Cleveland 13 final**. The completed-game census is now **178 of 272**, with **15 of 16** Week 12 games final and Carolina–Tampa Bay remaining. This is a dated result capture, not a live feed.
 
@@ -66,7 +66,7 @@ No research run, new model fitting, or champion selection is performed by this p
 
 # NFL current research — N218R1 execution readiness
 
-[Open the Week 12 dashboard for sharing](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/) · [Runtime status](n218r1-execution-status.json) · [Five recovered Sunday issues](n218-sunday-midday-issues.json) · [Hosting receipt](n218r1-publication.json)
+[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n218r1/) · [Runtime status](n218r1-execution-status.json) · [Five recovered Sunday issues](n218-sunday-midday-issues.json) · [Hosting receipt](n218r1-publication.json)
 
 N218R1 removes the 12xlarge-only assumption. CPU admission follows measured affinity and quotas; available RAM bounds concurrent work. The four c7i sizes (2xlarge, 4xlarge, 8xlarge, 12xlarge) passed resource and pricing contract tests. All 844 qualification tests also passed natively on 4xlarge. Preparation launched no main research run and performed zero new optimizer fits. Completed model states and forecasts remain reusable.
 
@@ -86,7 +86,7 @@ Opponent-adjusted performance, common opponents, schedule strength, weather traj
 
 ## N217 saved forecasts and completed fitting evidence
 
-**[Open the Week 12 dashboard for sharing](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n217/).** The published board includes all sixteen games: eleven remaining-game issues from November 28 at **8:53:55 p.m. Pacific**, plus five completed games with unchanged original issues and separately labeled replays. N217 alternatives were issued at **8:55:17 p.m.** Four phone graphics, all three selected model objectives, the Sunday filter, and 128 saved DraftKings/Kalshi/Polymarket comparisons remain available. These are dated research observations, not live prices or fills. Native Site version 83 deployed at 9:56 p.m. Pacific. [The publication receipt](publication-n217-v83.json) records the exact source and package; hosted exact-head checks audit 501 of 512 site files, with the eleven preserved archive exclusions listed explicitly.
+**[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n217/).** The published board includes all sixteen games: eleven remaining-game issues from November 28 at **8:53:55 p.m. Pacific**, plus five completed games with unchanged original issues and separately labeled replays. N217 alternatives were issued at **8:55:17 p.m.** Four phone graphics, all three selected model objectives, the Sunday filter, and 128 saved DraftKings/Kalshi/Polymarket comparisons remain available. These are dated research observations, not live prices or fills. Native Site version 83 deployed at 9:56 p.m. Pacific. [The publication receipt](publication-n217-v83.json) records the exact source and package; hosted exact-head checks audit 501 of 512 site files, with the eleven preserved archive exclusions listed explicitly.
 
 N217 completed **33/33 fitting units**, **132 estimators** and **396 calibrators**, totaling **528 optimizer completions**, with zero N217 fitting failures. Its full 32-part return was integrity-verified. The optimizer occupancy gate was **below threshold**, the owner return remains **partial and resumable**, and V13 acceptance remains **incomplete**. [Sanitized execution evidence](n217-execution-status.json).
 
@@ -102,7 +102,7 @@ Local preparation passed 304 source/numerical/privacy checks. Public determinist
 
 ## N216 saved forecasts — retained leaders, new-model comparisons and pregame weather
 
-**[Open the Week 12 dashboard for sharing](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n216/).** All sixteen Week 12 game cards are present. Eleven remaining games use retained-model forecasts issued November 28 at 3:04:49 p.m. Pacific; N216 new-model alternatives were issued at 3:05:13 p.m. Five completed cards show the current 168-game leaders’ explicitly retrospective picks, while preserving original issues, earlier replays and saved point projections. Four phone graphics open directly in the browser. Observed DraftKings, Kalshi and Polymarket prices retain their timestamps and are not live offers. [Sanitized execution status](n216-execution-status.json).
+**[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n216/).** All sixteen Week 12 game cards are present. Eleven remaining games use retained-model forecasts issued November 28 at 3:04:49 p.m. Pacific; N216 new-model alternatives were issued at 3:05:13 p.m. Five completed cards show the current 168-game leaders’ explicitly retrospective picks, while preserving original issues, earlier replays and saved point projections. Four phone graphics open directly in the browser. Observed DraftKings, Kalshi and Polymarket prices retain their timestamps and are not live offers. [Sanitized execution status](n216-execution-status.json).
 
 N216 completed **22 of 28** new fitting units, with **88 probability-estimator fits and 264 calibrations**. Six logistic units failed convergence; the owner return is **partial and resumable**, and its cross-lane routing gate stopped final reporting. The saved forecasts and completed candidates survived. This publication performs no optimizer fits and includes no N217 campaign results.
 
@@ -112,7 +112,7 @@ The authenticated normalized weather snapshot was captured before the saved issu
 
 ## N215 completed — fresh Saturday forecasts, recovered fits and explicit model limits
 
-**[Open the Week 12 dashboard for sharing](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n215/).** Eleven remaining games use the actual November 28, 12:25 p.m. Pacific issue. All sixteen game cards include their saved winner, margin, total and objective-specific picks; five completed games retain their original issues and separately labeled replays. Four phone graphics open directly in the browser. DraftKings, Kalshi and Polymarket comparisons retain their observed prices and clocks. [Sanitized execution status](n215-execution-status.json).
+**[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n215/).** Eleven remaining games use the actual November 28, 12:25 p.m. Pacific issue. All sixteen game cards include their saved winner, margin, total and objective-specific picks; five completed games retain their original issues and separately labeled replays. Four phone graphics open directly in the browser. DraftKings, Kalshi and Polymarket comparisons retain their observed prices and clocks. [Sanitized execution status](n215-execution-status.json).
 
 N215 completed all ten registered stages and exited 0 at 12:39 p.m. Pacific after about 59 minutes 32 seconds. It recovered all 66 N214 fitted units and scored 528 additional candidates, bringing the full comparison to 11,876. This invocation made **zero new optimizer fits**. Its whole-instance compute estimate was **$2.54941**, not an AWS invoice.
 
@@ -133,7 +133,7 @@ The saved receipts record **26,757.101 numerical optimizer CPU seconds** and 40 
 
 Historical weather collection added **200 decoded fixture records** and reused **223**, for **423 decoded or reused records**. It made 1,991 requests with zero recorded request failures and 4,191 cache hits. The unchanged 7,289-row manifest retains 6,731 deferred fixtures, 31 blocked fixtures and 104 future fixtures in a separate current-source lane. Archival forecast-availability proxies remain labeled as reconstruction; source coverage and feature counts do not establish predictive improvement. The current source snapshot covered all eleven then-upcoming Week 12 games, but those observations have not been applied to a newly published model issue.
 
-**[Open the Week 12 dashboard for sharing](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n214/).** All sixteen games retain selected spread and total directions, four completed-game replays remain distinct from original issues, and four phone graphics remain directly viewable. The board continues to use N211 model outputs with separately dated weather context. Publishing this status does not refresh its prices or probabilities. [Published reader receipt](publication-n214.json).
+**[Open the Week 12 dashboard for JMac](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n214/).** All sixteen games retain selected spread and total directions, four completed-game replays remain distinct from original issues, and four phone graphics remain directly viewable. The board continues to use N211 model outputs with separately dated weather context. Publishing this status does not refresh its prices or probabilities. [Published reader receipt](publication-n214.json).
 
 Ordinary spreads and totals retain the requested **exposed 2026 selection** policy, with 2024 and 2025 available for training. Strict V13 and Circa selections remain separate. No new source-model champion, prospective 70% accuracy, production promotion or full V13 acceptance is claimed. The earlier preparation notices below remain dated historical records.
 
