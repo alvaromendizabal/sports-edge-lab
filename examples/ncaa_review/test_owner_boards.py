@@ -6,11 +6,28 @@ import subprocess
 import unittest
 
 from examples.ncaa_review.attach_owner_navigation import attach,embedded
-from examples.ncaa_review.build_owner_review_pages import validate_status,page,phone
+from examples.ncaa_review.build_owner_review_pages import validate_status,page,phone,weekly_roster_section
 
 ROOT=Path(__file__).resolve().parents[2]
 
 class OwnerBoardTests(unittest.TestCase):
+    def test_weekly_roster_counts_are_owner_scoped_and_cutoff_bounded(self):
+        context = {
+            'owner': 'ncaam', 'source_observed_at_utc': '2026-12-04T21:00:00Z',
+            'production_link_verified_at_utc': '2026-12-04T21:05:00Z',
+            'registered_teams': 8, 'registered_games': 5, 'roster_teams': 7, 'coach_teams': 6,
+            'both_rosters': 4, 'both_rosters_by_cutoff': 3,
+            'both_prior_production_denominators': 3, 'both_prior_production_denominators_by_cutoff': 2,
+        }
+        row = {'weekly_roster_context': context}
+        self.assertIn('3 of 5', weekly_roster_section('ncaam', row))
+        self.assertEqual('', weekly_roster_section('ncaam', {}))
+        with self.assertRaisesRegex(ValueError, 'matching owner'):
+            weekly_roster_section('ncaaw', row)
+        context['both_rosters_by_cutoff'] = 5
+        with self.assertRaisesRegex(ValueError, 'Cutoff coverage'):
+            weekly_roster_section('ncaam', row)
+
     def status(self):
         status=json.loads((ROOT/'docs/ncaa/owner_execution_status.json').read_text())
         status.update(schema='sel.ncaa.separate_owner.execution_status.v2',release='NCAA_V13_FRONTIER_R03',

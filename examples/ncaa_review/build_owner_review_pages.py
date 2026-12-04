@@ -153,6 +153,34 @@ def navigation(active=''):
     links=''.join(f'<a href="{slug}.html"'+(' aria-current="page"' if active==slug else '')+f'>{label}</a>' for label,_,slug in LABELS.values())
     return '<div class="topbar"><a class="brand" href="owners.html">SPORTS EDGE LAB · Spread &amp; Totals</a><nav aria-label="Basketball owner">'+('<a href="#games-title">Game board</a>' if active else '')+links+'<a href="share-cards.html">Saved combined board</a></nav></div>'
 
+def weekly_roster_section(owner, row):
+    context = row.get('weekly_roster_context')
+    if not context:
+        return ''
+    if context['owner'] != owner or not clock(context['source_observed_at_utc']) or not clock(context['production_link_verified_at_utc']):
+        raise ValueError('Roster coverage requires a matching owner and verified clocks')
+    teams, games = context['registered_teams'], context['registered_games']
+    measurements = (
+        ('Teams with an observed roster', context['roster_teams'], teams),
+        ('Teams with a coach listed', context['coach_teams'], teams),
+        ('Games with rosters for both teams', context['both_rosters'], games),
+        ('Both rosters observed by one hour before tipoff', context['both_rosters_by_cutoff'], games),
+        ('Games with prior production for both teams', context['both_prior_production_denominators'], games),
+        ('Prior production for both teams by one hour before tipoff', context['both_prior_production_denominators_by_cutoff'], games),
+    )
+    for _, covered, total in measurements:
+        if type(covered) is not int or type(total) is not int or not 0 <= covered <= total:
+            raise ValueError('Weekly roster count exceeds the registered owner population')
+    if context['both_rosters_by_cutoff'] > context['both_rosters'] or context['both_prior_production_denominators_by_cutoff'] > context['both_prior_production_denominators']:
+        raise ValueError('Cutoff coverage exceeds observed weekly coverage')
+    lines = ''.join(f'<div><dt>{name}</dt><dd>{covered:,} of {total:,}</dd></div>' for name, covered, total in measurements)
+    return (f'<section class="rank-panel" id="weekly-roster-context"><h2>Weekly rosters and returning production</h2>'
+            f'<p>Roster snapshot {escape(pacific(context["source_observed_at_utc"]))}. '
+            f'Prior-season production linked {escape(pacific(context["production_link_verified_at_utc"]))}.</p>'
+            f'<dl>{lines}</dl><p class="fine">The earlier forecast and market decisions retain their issue times. '
+            'Player availability remains unknown from the roster feed.</p></section>')
+
+
 def page(owner,status):
     label,title,slug=LABELS[owner]
     row=status['owners'][owner];q=row['qualification'];attempt=row['latest_owner_attempt'];release=release_label(status)
@@ -173,6 +201,7 @@ def page(owner,status):
 <section aria-label="Execution and publication"><div class="execution" id="execution"><div><span class="label">Replacement runtime</span><strong>{escape(qualified)}</strong></div><div><span class="label">Latest observed owner run · {escape(attempt['release'].rsplit('_',1)[-1])}</span><strong>{escape(attempt_label(attempt))}</strong><span class="fine">{escape(attempt_fits(attempt))}</span></div><div><span class="label">Replacement campaign · {release}</span><strong>{escape(campaign_label(status,owner))}</strong><span class="fine">Qualification is separate from actual owner execution</span></div><div><span class="label">Publication</span><strong>Source prepared</strong></div></div></section>
 <section class="rank-panel" id="recovery-evidence" aria-label="Owner execution and recovery"><h2>Owner execution and recovery</h2><p>{escape(attempt.get('failure_summary') or attempt.get('status_summary') or 'Recorded owner execution status.')}</p><p class="fine">Status observed {escape(pacific(attempt.get('status_observed_at_utc') or attempt.get('completed_at_utc')))}. Replacement qualification is a separate engineering record.</p></section>
 <div class="source-notice"><p><strong>Source capture completed: <span id="source-cutoff">{escape(pacific(board['capture_completed_at']))}</span>.</strong> {escape(source_note)}</p><p id="data-state" role="status">Loading the verified owner game inventory. No substitute rows or predictions will be generated.</p></div>
+{weekly_roster_section(owner, row)}
 <section class="rank-panel" id="owner-research-summary" hidden aria-label="Observed owner model results"></section>
 <section class="rank-panel" id="observed-source-evidence" hidden aria-label="Current source inventory"></section>
 <section class="rank-panel" id="current-source-diagnostic" aria-label="Preserved source diagnostic"><h2>Preserved R01 source sample</h2><p>Loading the historical owner-specific receipt. This sample retains its original identity and does not replace the current game inventory.</p></section>
@@ -200,7 +229,11 @@ def phone(owner,status):
     gate = attempt.get('canonical_fit_occupancy')
     if gate:
         result = 'below 75% target' if gate['status'].startswith('FAILED') else 'met target at admitted capacity'
-        text(510, f"Canonical fit CPU {gate['fit_cpu_occupancy']:.2%} · {result}", 25, '#aebfdc', x=104)
+        exploratory = attempt.get('exploratory_fit_occupancy')
+        if exploratory:
+            text(510, f"Fit CPU · canonical {gate['fit_cpu_occupancy']:.2%} · exploratory {exploratory['fit_cpu_occupancy']:.2%}", 25, '#aebfdc', x=104)
+        else:
+            text(510, f"Canonical fit CPU {gate['fit_cpu_occupancy']:.2%} · {result}", 25, '#aebfdc', x=104)
     else:
         text(510,'Owner execution is separate from runtime qualification.',25,'#aebfdc',x=104)
     text(543,pacific(attempt.get('status_observed_at_utc') or attempt.get('completed_at_utc')),23,'#aebfdc',x=104)
