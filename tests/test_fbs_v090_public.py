@@ -168,6 +168,9 @@ class PublishedDataTests(unittest.TestCase):
 
     def test_entire_pre_v090_readme_suffix_is_byte_preserved(self):
         content=(ROOT/'docs/fbs/README.md').read_bytes()
+        if content.startswith(b'<!-- FBS_V140_CURRENT_STATUS_BEGIN -->\n'):
+            self.assertEqual(content.count(b'<!-- FBS_V140_CURRENT_STATUS_END -->\n\n---\n\n'), 1)
+            content = content.split(b'<!-- FBS_V140_CURRENT_STATUS_END -->\n\n---\n\n', 1)[1]
         if content.startswith(b'<!-- FBS_V129_CURRENT_STATUS_BEGIN -->\n'):
             self.assertEqual(content.count(b'<!-- FBS_V129_CURRENT_STATUS_END -->\n\n---\n\n'), 1)
             content = content.split(b'<!-- FBS_V129_CURRENT_STATUS_END -->\n\n---\n\n', 1)[1]
