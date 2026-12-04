@@ -40,7 +40,8 @@ class R13FrontierPublicationTests(unittest.TestCase):
         cls.projected = {g['id']: g for g in cls.board['games']}
         cls.html = (cls.folder / 'index.html').read_text()
         cls.receipt = json.loads((cls.folder / 'projection_validation.json').read_bytes())
-        cls.status = json.loads((cls.folder / 'preparation_status.json').read_bytes())
+        # This test protects the exact dated R14 observation; R15 has its own status guards.
+        cls.status = json.loads((cls.folder / 'r14_preparation_status.json').read_bytes())
         cls.winner_contracts = {}
         for row in cls.source.get('current_market_overlay', {}).get('winner_rows', []):
             contracts = [c for c in row['contracts'] if c.get('primary_contract')]
@@ -215,7 +216,7 @@ class R13FrontierPublicationTests(unittest.TestCase):
         self.assertEqual(prepared['new_main_campaign_results'], 0)
         self.assertEqual(prepared['new_canonical_or_exploratory_champions'], 0)
 
-    def test_current_status_preserves_partial_science_and_dated_forecasts(self):
+    def test_dated_r14_status_preserves_partial_science_and_dated_forecasts(self):
         prepared = self.status['prepared_release']
         current = self.status['latest_actual_owner_execution']
         self.assertEqual(prepared['release'], 'B120 R14')

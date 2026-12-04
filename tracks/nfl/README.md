@@ -1,3 +1,19 @@
+<!-- NFL_R14_CURRENT_STATUS_BEGIN -->
+## December 3: R14 recovery verified; dated Week 13 snapshot preserved
+
+**R14 build `1550976bfdff` passed 2,336/2,336 native checks**, complete artifact readback, and its check-only launcher. The 578 synthetic diagnostic fit units and 543 optimizer calls establish engineering qualification. Preparation launched no main research execution and fitted no new real NFL model. V13 remains incomplete; no new accuracy improvement is claimed.
+
+The earlier R11 interruption began with SIGTERM 15; its origin remains unknown. I/O finalization masked that initiating signal. The R13 execution recovered 198 completed artifacts. R14 authenticates newer completed per-job work before strict restoration, retains scientific identity checks, and preserves original files. The next user launch resolves the newest verified checkpoint again. Runtime admission follows available CPU and memory with a hard ceiling of 42 scientific workers and a USD 200 compute guard. The campaign reports 14 stages and finite stage/substep counters.
+
+The **December 3, 7:59:30 p.m. Pacific R13 snapshot accounts for all 14 Week 13 games**: 13 upcoming point forecasts and one already-started game without a new pregame issue. Selected authentic Kalshi references cover 7 spreads, 7 totals and 4 winner contracts; four games have all three. These are dated early snapshots of retained N231 scoped research, not global champions or final pregame markets. Prices are not live, missing contracts remain explicit, and new source capture does not establish that every captured family was applied to the selected model. Canonical and exploratory selections remain separate.
+
+[R14 readiness](r14-readiness-status.json) · [Readiness dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r14/) · [Dated Week 13 board](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/week13-20261203/) · [Seven phone cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/week13-20261203/#cards)
+
+Publication records below identify the deployed source and verification status separately from research execution. The weekly export contains selected rounded outputs and original clocks, not private recipes or raw feed arrays. No new R14 forecasts or Circa five-pick selection are issued here. All earlier dated research pages and their evidence are preserved.
+<!-- NFL_R14_CURRENT_STATUS_END -->
+
+---
+
 <!-- NFL_R13_CURRENT_STATUS_BEGIN -->
 ## December 3: R13 qualified; the existing R11 execution continues
 

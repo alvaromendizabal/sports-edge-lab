@@ -1,5 +1,22 @@
 # Sports Edge Lab · NBA
 
+<!-- NBA DECEMBER 3 R15 STATUS BEGIN -->
+## December 3 — R15 preparation verified; R14 progress recovered
+
+[Current R15 preparation and recovery review](../../docs/nba/frontier/r15/index.html) · [Sanitized status](reports/b120_r15_preparation_status.json) · [Preserved game board](../../docs/nba/frontier/r14/index.html)
+
+**R15 is a verified prepared release; the preparer launched no main campaign. Owner activity after delivery is not observed by this report. All 2,123 distinct native engineering checks passed across 163 modules, with zero failures, errors or skips.** A separate targeted gate passed 23 checks across 13 registered model families. Bounded authentic dispatch completed **47 estimator components, three calibrators and three residual fits**; saved-state and prediction-unit checks passed, and warm replay made **zero new fits**. These are engineering results, with no new R15 champion, forecast or accuracy claim.
+
+The latest actual **R14** execution ended with a resumable resource-admission deferral. All **45 completed tasks** were verified: 40 player-helper tasks and five outcome-validation tasks, accounting for **128 new estimator components, 20 reused estimators, five calibrators and five residual fits**. Those five outcome tasks are already included; component counts are not final-contender counts. The newest verified scientific checkpoint is R14; the last verified packaged scientific return remains R13. Launch resolves the newest compatible durable checkpoint again.
+
+R15 registers **12 stages and 62 substages**, with training-fold scaling, retained binary indicators, saved transformations and original prediction units. Historical models keep their original identities. Progress declares exact known job totals separately from conditional or undiscovered work, with independent 10–15-second heartbeats and explicit resource-admission reasons. CPU and memory safeguards, the 42-worker hard ceiling, USD 200 compute guard and 24-hour limit remain. Registration and bounded qualification do not establish completed scientific research or sustained owner-run occupancy.
+
+**Forecasts, market values and issue clocks remain unchanged.** The preserved R13 board still has 321 completed-game reconstructions with prior test exposure and no original issue timestamp. The later audited R14 source census has 322 completed games; none of its five current-application branches completed. New source acquisition is not a new forecast. Canonical selection continues to exclude current test outcomes; exploratory current-season selection remains exposed. The 70% spread/totals target is unachieved and unpromised.
+
+Release qualification was recorded at **6:10 p.m. Pacific**. Final package verification and readback completed **after 6:34 p.m.**, with direct-home verification observed after **6:35 p.m.**; this public report was assembled at **6:50 p.m.** These are separate evidence clocks. The verified preparation archive has **834 ZIP members: 833 manifest-pinned files plus the manifest**. Full member hashes, CRC, reconstruction and uploaded-body verification passed. Private payloads and the separately delivered execution command are excluded from this public report. GitHub publication, hosted deployment and research execution are separate. Earlier sections below preserve their original dated observations.
+<!-- NBA DECEMBER 3 R15 STATUS END -->
+
+
 ## December 3 — recovered R13 current-season board
 
 [Recovered R13 game board](../../docs/nba/current-r13/index.html) · [JMac phone cards](../../docs/nba/current-r13/jmac/index.html)
