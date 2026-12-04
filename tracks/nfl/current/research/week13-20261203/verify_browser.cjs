@@ -195,7 +195,9 @@ async function verify({browser,output,url = null,reportLabel = 'week13-20261203-
           assert.equal(await card.count(),1);
           assert.equal(normalizedText(await card.locator('h3').innerText()),row.away + ' at ' + row.home);
           if (row.game_id === IDS[0]) {
-            assert.match(await card.innerText(),/Pregame window closed/);
+            const badge = card.locator('.badge.closed');
+            assert.equal(await badge.count(),1);
+            assert.equal(normalizedText(await badge.textContent()),'Pregame window closed');
             assert.match(await card.innerText(),/No new pregame forecast or final result/);
             assert.equal(await card.locator('.market,.score').count(),0); continue;
           }
