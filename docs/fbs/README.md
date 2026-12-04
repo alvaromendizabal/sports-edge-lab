@@ -1,3 +1,16 @@
+<!-- FBS_V140_CURRENT_STATUS_BEGIN -->
+## December 3 — V140 prepared; full native qualification blocked before research
+
+[V140 status and registered research](spread-totals/v140/README.md) · [Machine-readable status](spread-totals/v140/release-status.json) · [Preserved V139 board](spread-totals/v139/index.html)
+
+The replacement executable is prepared, uploaded and integrity-verified, and its exact native interpreter launch check passed. **Full native qualification remains blocked by memory reservation: zero of the 40 engineering tests and zero pooled-preparation measurements started. The owner has not launched the V140 research campaign.** No new champion, scientific fit, accuracy improvement or attainment of the 70% spread/totals target is claimed.
+
+The registered continuation preserves compatible completed work and adds **32 decision-policy definitions per saved candidate**, with authentic Kalshi and historical-proxy cohorts kept separate. Its retained 2,256-component optimizer ceiling includes completed work; the actual remainder is resolved from authenticated checkpoints at launch. Canonical 2024/2025 selection remains separate from exposed exploratory 2026 research. This status update refreshes no forecasts or prices. Earlier dated FBS evidence below is preserved.
+
+<!-- FBS_V140_CURRENT_STATUS_END -->
+
+---
+
 <!-- FBS_V129_CURRENT_STATUS_BEGIN -->
 ## December 1 — V128 failed before fitting; V129 qualified and installed
 
