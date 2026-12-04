@@ -1,0 +1,72 @@
+{
+  "bounded_source_diagnostic": {
+    "authentic_sample_contracts": 4,
+    "population_accuracy_claim": false,
+    "saved_model_contract_queries": 264,
+    "status": "PASS",
+    "verified_files": 9
+  },
+  "forecast_freshness": {
+    "current_predictions_refreshed": false,
+    "linked_boards": "ARCHIVED_R8_REPLAYS_ORIGINAL_CLOCKS",
+    "new_JMac_game_picks": 0,
+    "new_circa_recommendations": 0,
+    "prices_live": false
+  },
+  "latest_observed_owner_execution": {
+    "active_workers": 3,
+    "committed_models": 187,
+    "count_note": "Failure count is reported separately; categories are not assumed disjoint. This is a dated observation, not a live feed.",
+    "existing_execution_left_running": true,
+    "failures_reported": 5,
+    "observed_at_pacific": "December 3, 2026, 6:33 p.m. PST",
+    "observed_at_utc": "2026-12-04T02:33:51.620048Z",
+    "queued_models": 2474,
+    "release": "N222R11",
+    "stage_number": 5,
+    "stage_total": 14,
+    "status": "CONTINUING"
+  },
+  "prepared_campaign": {
+    "base_model_slots": 3552,
+    "context_configurations": 48,
+    "eligible_model_slots": 2664,
+    "final_continuous_input_scaler": "FITTED_ON_TRAINING_ROWS_ONLY_FOR_NEW_N234_MODELS",
+    "operation_groups": 43,
+    "reuse_policy": "RESOLVE_NEWEST_VERIFIED_CHECKPOINT_AT_OWNER_LAUNCH",
+    "scientific_worker_hard_ceiling": 42,
+    "selectors": 48,
+    "source_blocked_model_slots": 888,
+    "stages": 14,
+    "worker_allocation": "DYNAMIC_CPU_MEMORY_RESOURCE_CONDITIONAL"
+  },
+  "publication": {
+    "existing_audience": "PUBLIC",
+    "owner_launch": false,
+    "provider_refresh": false,
+    "website_deployment_status": "R13_PENDING_SEPARATE_VERIFICATION",
+    "prior_verified_site_version": 98,
+    "source_publication_is_not_deployment": true
+  },
+  "qualification": {
+    "diagnostic_optimizer_calls": 543,
+    "launcher_check_only_passed": true,
+    "native_checks_passed": 2279,
+    "native_checks_total": 2279,
+    "new_real_nfl_fits": 0,
+    "owner_launches": 0,
+    "synthetic_diagnostic_fit_units": 578,
+    "upload_full_readback_verified": true
+  },
+  "release": "N222R13",
+  "schema": "nfl.public.readiness/2",
+  "scientific_status": {
+    "V13": "INCOMPLETE",
+    "canonical_and_exploratory_registries_separate": true,
+    "canonical_selection_changed": false,
+    "new_R13_owner_results": false,
+    "new_accuracy_claim": false
+  },
+  "status": "NATIVE_QUALIFIED_UPLOADED_OWNER_LAUNCH_PENDING",
+  "verified_as_of_utc": "2026-12-04T02:33:51.620048Z"
+}

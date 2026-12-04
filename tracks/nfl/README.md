@@ -1,3 +1,21 @@
+<!-- NFL_R13_CURRENT_STATUS_BEGIN -->
+## December 3: R13 qualified; the existing R11 execution continues
+
+**R13 passed 2,279/2,279 native checks**, verified full upload readback and its check-only launcher. Qualification recorded 578 synthetic diagnostic fit units and 543 optimizer calls, with **zero new real NFL fits and no R13 owner launch**. These are engineering results, not improved NFL accuracy.
+
+The existing R11 execution was left running. At **December 3, 2026, 6:33 p.m. Pacific**, its observed progress was **stage 5/14**, with **187 committed models, 2,474 queued models and 3 active workers** against a registered population of **2,664 eligible model slots**. Five reported failures remain a separate counter because the categories are not known to be disjoint. This observation is dated and is not a live progress feed.
+
+The prepared R13 campaign registers **3,552 base model slots: 2,664 eligible and 888 source-blocked**, plus 48 selectors, 48 context configurations and 43 operation groups across 14 stages. It resolves the newest verified checkpoint again at owner launch, reuses compatible completed work, adjusts admission to available CPU and memory, and keeps a hard ceiling of 42 scientific workers. New N234 models apply final continuous-input scaling fitted only on training rows. Registered work and tested runtime behavior do not establish completed research.
+
+A bounded source diagnostic verified **9 files, 4 authentic sample contracts and 264 saved-model contract queries**. It provides no population accuracy rescore. Canonical and exploratory registries remain separate; canonical selection is unchanged and V13 remains incomplete. Earlier R9 accuracy figures below retain their original denominators and selection-exposed labels.
+
+[Sanitized R13 readiness and dated R11 progress](r13-readiness-status.json) · [Existing hosted NFL snapshot](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [Preserved R8 weekly replay](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/)
+
+**Publication status:** the R13 website update is pending separate deployment verification. The prior verified hosted snapshot is version 98. This source update refreshes no current predictions or live prices and issues no new JMac game picks or Circa selections. The linked weekly boards retain their original clocks; all earlier dated evidence below is preserved.
+<!-- NFL_R13_CURRENT_STATUS_END -->
+
+---
+
 <!-- NFL_R10_CURRENT_STATUS_BEGIN -->
 ## December 2: R9 Kalshi results recovered; R10 verified and ready
 
