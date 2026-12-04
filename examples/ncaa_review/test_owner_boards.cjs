@@ -312,3 +312,32 @@ test('later retimed winner retains both original records and adds only the newly
  const bad=structuredClone(updates);bad.owners[owner].find(x=>x.winner_supplement).winner_supplement.selection.issued_at=dated.current_tipoff;
  assert.throws(()=>B.withScheduleRevisions(raw,bad,s.observed_board.sha256),/issue clocks/);
 });
+
+test('Later Kalshi issues are additive, T−60 safe and owner-specific on the frozen event population',()=>{
+  const dir=path.join(__dirname,'../../docs/ncaa');
+  const status=JSON.parse(fs.readFileSync(path.join(dir,'owner_execution_status.json')));
+  if(!status.weekly_market_updates)return;
+  const ref=status.observed_board, bytes=fs.readFileSync(path.join(dir,ref.path));
+  assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),ref.sha256);
+  const original=JSON.parse(require('node:zlib').gunzipSync(bytes));
+  const dated=B.withScheduleRevisions(original,status.schedule_revisions,ref.sha256);
+  const next=B.withWeeklyMarkets(dated,status.weekly_market_updates,ref.sha256);
+  assert.deepEqual(next.games.map(g=>g.event_id),original.games.map(g=>g.event_id));
+  for(const owner of ['ncaam','ncaaw']){
+    const s=status.weekly_market_updates.owners[owner],ids=new Map(next.games.map(g=>[g.event_id,g]));
+    assert.equal(B.weeklyRanks(next,owner,'spread','','').length,s.combined_games.spread);
+    assert.equal(B.weeklyRanks(next,owner,'total','','').length,s.combined_games.total);
+    for(const r of s.new_selections){
+      const g=ids.get(r.event_id),m=g.research_context.primary_market_selections[r.target];
+      assert.equal(m.contract,r.selection.contract);
+      assert.equal(Date.parse(g.research_context.pregame_issue.issue_time),Date.parse(r.forecast_issued_at));
+      assert.ok(Date.parse(m.market_observed_at)<=Date.parse(m.issued_at)&&Date.parse(m.issued_at)<Date.parse(r.tipoff)-3600000);
+    }
+    const bad=structuredClone(status.weekly_market_updates);
+    const r=bad.owners[owner].new_selections[0];
+    r.selection.issued_at=r.tipoff;
+    assert.throws(()=>B.withWeeklyMarkets(dated,bad,ref.sha256),/cutoff/);
+    r.event_id='wrong-owner';
+    assert.throws(()=>B.withWeeklyMarkets(dated,bad,ref.sha256),/original owner forecast/);
+  }
+});
