@@ -44,9 +44,21 @@
     "existing_audience": "PUBLIC",
     "owner_launch": false,
     "provider_refresh": false,
-    "website_deployment_status": "R13_PENDING_SEPARATE_VERIFICATION",
-    "prior_verified_site_version": 98,
-    "source_publication_is_not_deployment": true
+    "source_publication_is_not_deployment": true,
+    "hosted_publication": {
+      "status": "DEPLOYED_HTTP_VERIFIED",
+      "site_version": 99,
+      "native_deployment_succeeded": true,
+      "deployed_at": "2026-12-04T02:40:58.555912Z",
+      "public_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/",
+      "status_card_url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/status-card.png",
+      "receipt": "current/publication-n222r13-v99.json",
+      "http_urls_passed": 4,
+      "http_urls_total": 4,
+      "json_and_png_exact_readback": true,
+      "interactive_browser_status": "UNAVAILABLE_NOT_VERIFIED",
+      "html_visible_text_match_root_and_route": true
+    }
   },
   "qualification": {
     "diagnostic_optimizer_calls": 543,

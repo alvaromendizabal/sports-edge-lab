@@ -9,9 +9,9 @@ The prepared R13 campaign registers **3,552 base model slots: 2,664 eligible and
 
 A bounded source diagnostic verified **9 files, 4 authentic sample contracts and 264 saved-model contract queries**. It provides no population accuracy rescore. Canonical and exploratory registries remain separate; canonical selection is unchanged and V13 remains incomplete. Earlier R9 accuracy figures below retain their original denominators and selection-exposed labels.
 
-[Sanitized R13 readiness and dated R11 progress](r13-readiness-status.json) · [Existing hosted NFL snapshot](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [Preserved R8 weekly replay](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/)
+[Sanitized R13 readiness and dated R11 progress](r13-readiness-status.json) · [R13 readiness dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/) · [Mobile status card](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/status-card.png) · [Preserved R8 weekly replay](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/)
 
-**Publication status:** the R13 website update is pending separate deployment verification. The prior verified hosted snapshot is version 98. This source update refreshes no current predictions or live prices and issues no new JMac game picks or Circa selections. The linked weekly boards retain their original clocks; all earlier dated evidence below is preserved.
+**Publication status:** Site version 99 deployed successfully on December 3 at 6:40 p.m. Pacific. [Native deployment and R13 asset receipt](current/publication-n222r13-v99.json). The root page, R13 route, evidence JSON and status graphic returned HTTP 200; JSON and PNG bytes matched exactly. Hosted HTML includes added metadata; parsed visible text matches the source for both pages. Interactive browser verification was unavailable and is not claimed. This source update refreshes no current predictions or live prices and issues no new JMac game picks or Circa selections. The linked weekly boards retain their original clocks; all earlier dated evidence below is preserved.
 <!-- NFL_R13_CURRENT_STATUS_END -->
 
 ---
