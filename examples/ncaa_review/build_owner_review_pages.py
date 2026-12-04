@@ -181,6 +181,24 @@ def weekly_roster_section(owner, row):
             'Player availability remains unknown from the roster feed.</p></section>')
 
 
+def latest_markets(owner, status):
+    overlay = status.get('weekly_market_updates', {}).get('owners', {}).get(owner)
+    if not overlay:
+        return ''
+    counts, targets, n = overlay['combined_games'], overlay['contracts'], overlay['schedule_games']
+    numbers = ''.join(f'<div><dt>{label}</dt><dd>{counts[key]} of {n} games · {targets[key]:,} contracts</dd></div>' for key,label in [('winner','Winner'),('spread','Spread'),('total','Total')])
+    added = overlay['new_games']
+    successor = status['successor_regression']
+    comparison = status['owners'][owner].get('return_comparison')
+    detail = ''
+    if comparison:
+        detail = (f'<details><summary>Women’s R05 paired validation</summary><p>On {comparison["paired_games"]:,} identical {comparison["season"]} games, a fixed linear candidate selected {comparison["linear_candidate_correct"]:,} winners. The earlier candidate selected {comparison["earlier_candidate_correct"]:,} (+8 games, +0.151 percentage points). Margin MAE was 9.6890 versus 9.6895 and total MAE was 12.6489 versus 12.6130. The R05 canonical return lacked the 2025–26 prediction partition. This single-season comparison did not establish a new champion.</p></details>')
+    return (f'<section class="rank-panel" id="latest-market-issues"><h2>Weekly Kalshi coverage</h2><dl>{numbers}</dl>'
+            f'<p>At {escape(pacific(overlay["winner_issued_at"]))}, the winner review added {added["winner"]} games. At {escape(pacific(overlay["spread_total_issued_at"]))}, the frozen point models and their saved scoring distributions supplied {added["spread"]} additional primary spreads and {added["total"]} additional totals.</p>'
+            '<p class="fine">Each card records the original forecast, decision and price times. Each game contributes one primary decision per available target. Outcomes and fee-adjusted returns await verification.</p>'
+            f'<p class="fine">R07 software checks passed {successor["native_passed"]} of {successor["native_tests"]}. Owner qualifications passed {successor["owner_qualifications_passed"]} of {successor["required_owner_qualifications"]} as of {escape(pacific(successor["as_of_utc"]))}.</p>{detail}</section>')
+
+
 def page(owner,status):
     label,title,slug=LABELS[owner]
     row=status['owners'][owner];q=row['qualification'];attempt=row['latest_owner_attempt'];release=release_label(status)
@@ -201,6 +219,7 @@ def page(owner,status):
 <section aria-label="Execution and publication"><div class="execution" id="execution"><div><span class="label">Replacement runtime</span><strong>{escape(qualified)}</strong></div><div><span class="label">Latest observed owner run · {escape(attempt['release'].rsplit('_',1)[-1])}</span><strong>{escape(attempt_label(attempt))}</strong><span class="fine">{escape(attempt_fits(attempt))}</span></div><div><span class="label">Replacement campaign · {release}</span><strong>{escape(campaign_label(status,owner))}</strong><span class="fine">Qualification is separate from actual owner execution</span></div><div><span class="label">Publication</span><strong>Source prepared</strong></div></div></section>
 <section class="rank-panel" id="recovery-evidence" aria-label="Owner execution and recovery"><h2>Owner execution and recovery</h2><p>{escape(attempt.get('failure_summary') or attempt.get('status_summary') or 'Recorded owner execution status.')}</p><p class="fine">Status observed {escape(pacific(attempt.get('status_observed_at_utc') or attempt.get('completed_at_utc')))}. Replacement qualification is a separate engineering record.</p></section>
 <div class="source-notice"><p><strong>Source capture completed: <span id="source-cutoff">{escape(pacific(board['capture_completed_at']))}</span>.</strong> {escape(source_note)}</p><p id="data-state" role="status">Loading the verified owner game inventory. No substitute rows or predictions will be generated.</p></div>
+{latest_markets(owner,status)}
 {weekly_roster_section(owner, row)}
 <section class="rank-panel" id="owner-research-summary" hidden aria-label="Observed owner model results"></section>
 <section class="rank-panel" id="observed-source-evidence" hidden aria-label="Current source inventory"></section>
@@ -261,7 +280,8 @@ def phone(owner,status):
     recovery=row.get('predecessor_recovery')
     text(1528,f'{recovery["base_model_components"]} prior model + {recovery["calibrator_components"]} calibrator components retained.' if recovery else f'{saved["unresolved_source_records"]:,} unresolved source records counted separately.' if observed else 'Historical source sample retains its R01 identity.',27,'#aebfdc',x=104)
     later_winners=sum(bool(r.get('winner_supplement')) for r in status.get('schedule_revisions',{}).get('owners',{}).get(owner,[]))
-    market_n=saved.get('contract_positions',0)+later_winners
+    counts=status.get('weekly_market_updates',{}).get('owners',{}).get(owner,{}).get('combined_games',{})
+    market_n=sum(counts.values()) if counts else saved.get('contract_positions',0)+later_winners
     text(1571,f'{market_n} primary Kalshi research decisions · outcomes pending.' if market_n else 'Full game and market coverage remains unverified.',25,'#aebfdc',x=104)
     text(1685,'Men and women keep independent research records.',27,'#aebfdc')
     text(1741,'Exact YES / NO terms · missing inputs remain visible',27,'#aebfdc')

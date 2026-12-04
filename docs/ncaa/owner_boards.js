@@ -169,6 +169,45 @@
   function marketSelection(game,target){
     return game.research_context?.primary_market_selections?.[target]||(target==='winner'?game.schedule_revision?.winner_supplement?.selection:null);
   }
+  function withWeeklyMarkets(payload, updates, boardHash) {
+    if(!updates)return payload;
+    if(updates.board_sha256!==boardHash||!digest(boardHash))throw Error('Later markets reference a different game board');
+    const originals=new Map(payload.games.map(g=>[g.event_id,g])), changed=new Map();
+    function game(id, owner){
+      const g=changed.get(id)||originals.get(id);
+      if(!g||g.league!==owner||g.completed||!g.research_context?.pregame_issue?.as_issued)throw Error('Later market requires its original owner forecast');
+      return g;
+    }
+    function attach(g,target,selection){
+      const context=g.research_context;
+      changed.set(g.event_id,{...g,research_context:{...context,primary_market_selections:{...context.primary_market_selections,[target]:selection}}});
+    }
+    for(const [owner,update] of Object.entries(updates.owners)){
+      requireOwner(owner);
+      if(!digest(update.decision_archive_sha256)||!digest(update.verified_receipt_sha256)||!digest(update.winner_receipt_sha256))throw Error('Missing verified market issue evidence');
+      const counts={winner:0,spread:0,total:0};
+      for(const row of update.new_selections){
+        const g=game(row.event_id,owner),m=row.selection,issued=Date.parse(m.issued_at),tip=Date.parse(scheduleTime(g));
+        if(!Object.hasOwn(counts,row.target)||marketSelection(g,row.target)||!SIDES.has(m.side)||!prob(m.estimated_side_probability)||!m.contract||
+          ![row.forecast_issued_at,row.tipoff,m.issued_at,m.market_observed_at,m.terms_observed_at].every(clock)||
+          Date.parse(row.tipoff)!==tip||Date.parse(row.forecast_issued_at)!==Date.parse(g.research_context.pregame_issue.issue_time)||
+          issued<Math.max(...[row.forecast_issued_at,m.market_observed_at,m.terms_observed_at].map(Date.parse))||issued>=tip-3600000||
+          m.settled!==false||m.fee_adjusted_return!==null)throw Error('Later market conflicts with the saved decision or its pregame cutoff');
+        attach(g,row.target,{...m,additional_issue:true});counts[row.target]++;
+      }
+      for(const target of Object.keys(counts))if(counts[target]!==update.new_games[target])throw Error('Later market count does not match the saved issues');
+      for(const q of update.previous_week_market_snapshots){
+        const g=game(q.event_id,owner),m=marketSelection(g,q.target),seen=Date.parse(q.observed_at);
+        if(!m||m.later_quote||m.contract!==q.contract||![q.observed_at,q.issued_at].every(clock)||seen<Date.parse(q.issued_at)||
+          Date.parse(q.issued_at)!==Date.parse(m.issued_at)||seen>=Date.parse(scheduleTime(g))-3600000||
+          !prob(q.selected_side_ask)||!prob(q.yes_midpoint)||!finite(q.model_minus_yes_midpoint))throw Error('Later quote has inconsistent issue identity or clock');
+        attach(g,q.target,{...m,later_quote:q});
+      }
+      const covered=payload.games.filter(g=>g.league===owner).map(g=>changed.get(g.event_id)||g);
+      for(const target of Object.keys(counts))if(covered.filter(g=>marketSelection(g,target)).length!==update.combined_games[target])throw Error('Cumulative game denominator differs');
+    }
+    return {...payload,games:payload.games.map(g=>changed.get(g.event_id)||g),weekly_market_updates:updates};
+  }
   function scheduleNote(game){
     const r=game.schedule_revision;
     return r?'<p class="fine">Tipoff revised. The issued forecast used '+esc(eventTime(r.issued_tipoff))+'. '+esc(r.source)+' observed '+esc(pacificClock(r.source_observed_at))+'.</p>':'';
@@ -286,7 +325,7 @@
     const st=s.player_study,study=st?'<details><summary>Player and roster ablation · two validation seasons</summary><p>'+st.fits+' scientific fits compared identical games with opponent and schedule features, then added recent rotation or prior-player history. Preprocessing used earlier training rows. The original player-data vintage is reconstructed.</p><div class="table-wrap"><table><thead><tr><th>Season ending</th><th>Common games</th><th>Extra correct winners</th><th>Accuracy change</th><th>Margin MAE · base / added</th><th>Total MAE · base / added</th></tr></thead><tbody>'+Object.entries(st.season).map(([y,v])=>'<tr><th>'+esc(y)+'</th><td>'+v.common_games+'</td><td>'+v.extra_correct+'</td><td>'+num(v.delta_pp)+' pp</td><td>'+num(v.baseline_margin_mae)+' / '+num(v.both_margin_mae)+'</td><td>'+num(v.baseline_total_mae)+' / '+num(v.both_total_mae)+'</td></tr>').join('')+'</tbody></table></div><p class="fine">The added arm combined player rotation and prior-school continuity. Missing history stayed in the evaluation.</p></details>':'';
     const winnerMarket=s.weekly_winner_markets;
     const extras=payload.games.filter(g=>g.league===owner&&g.schedule_revision?.winner_supplement).map(g=>g.schedule_revision.winner_supplement);
-    const later=extras.length?' A later winner issue added '+extras.length+' game and '+extras.reduce((n,x)=>n+x.reviewed_team_contracts,0)+' team propositions after a verified schedule change. Combined coverage is '+(winnerMarket.primary_games+extras.length)+' of '+winnerMarket.source_games+' games and '+(winnerMarket.eligible_contracts+extras.reduce((n,x)=>n+x.reviewed_team_contracts,0))+' propositions.':'';
+    const later=extras.length?' The schedule-revision issue added '+extras.length+' game and '+extras.reduce((n,x)=>n+x.reviewed_team_contracts,0)+' team propositions after a verified schedule change. At that issue, coverage was '+(winnerMarket.primary_games+extras.length)+' of '+winnerMarket.source_games+' games and '+(winnerMarket.eligible_contracts+extras.reduce((n,x)=>n+x.reviewed_team_contracts,0))+' propositions.':'';
     const moneyline=winnerMarket?'<p>'+winnerMarket.primary_games+' games have a binary winner selection across '+winnerMarket.issues.length+' pregame issues. The cards show the decision time for each game. Across both issues, '+winnerMarket.eligible_contracts+' team propositions were reviewed.'+later+'</p>':'';
     return weekly+markets+moneyline+history+study+'<h2>R04 owner research</h2><p>'+s.owner_new_fits.toLocaleString()+' new base fits and '+s.owner_calibrations.toLocaleString()+' calibrations across both tracks.</p>'+
       '<div class="table-wrap"><table><thead><tr><th>Selected objective</th><th>2024–25 validation</th><th>2025–26 validation</th><th>2026–27 replay</th></tr></thead><tbody>'+table+'</tbody></table></div>'+
@@ -297,7 +336,7 @@
       '<p>'+s.direct_quotes+' games have a matched DraftKings comparison. The R04 model selection had zero admitted, settled Kalshi spread or total contracts. No spread or total accuracy is available for that run.</p></details>';
   }
   function marketHtml(target,market) {
-    return '<div class="research-outlook"><span class="research-caption">Kalshi · '+esc(target==='spread'?'Primary spread':target==='winner'?'Primary winner':'Primary total')+'</span><strong>'+esc(market.side)+' · '+pct(market.estimated_side_probability)+'</strong><p>'+esc(market.proposition)+'</p><p class="fine">Snapshot ask for '+esc(market.side)+' '+(prob(market.selected_side_snapshot_ask)?num(100*market.selected_side_snapshot_ask)+'¢':'Unavailable')+' · YES midpoint '+pct(market.baseline_yes_midpoint)+' · model minus YES midpoint '+(finite(market.model_minus_yes_midpoint)?num(100*market.model_minus_yes_midpoint)+' pp':'Unavailable')+'<br>Quote '+esc(pacificClock(market.market_observed_at))+' · decision '+esc(pacificClock(market.issued_at))+'<br>'+market.other_reviewed_strikes+(target==='winner'?' other team proposition.':' additional reviewed strikes.')+' Pending result. Depth and fee-adjusted return unverified.</p></div>';
+    return '<div class="research-outlook"><span class="research-caption">Kalshi · '+esc(target==='spread'?'Primary spread':target==='winner'?'Primary winner':'Primary total')+'</span><strong>'+esc(market.side)+' · '+pct(market.estimated_side_probability)+'</strong><p>'+esc(market.proposition)+'</p><p class="fine">Snapshot ask for '+esc(market.side)+' '+(prob(market.selected_side_snapshot_ask)?num(100*market.selected_side_snapshot_ask)+'¢':'Unavailable')+' · YES midpoint '+pct(market.baseline_yes_midpoint)+' · model minus YES midpoint '+(finite(market.model_minus_yes_midpoint)?num(100*market.model_minus_yes_midpoint)+' pp':'Unavailable')+'<br>Quote '+esc(pacificClock(market.market_observed_at))+' · decision '+esc(pacificClock(market.issued_at))+'<br>'+market.other_reviewed_strikes+(target==='winner'?' other team proposition.':' additional reviewed strikes.')+' Pending result. Depth and fee-adjusted return unverified.</p>'+(market.later_quote?'<p class="fine">Later comparison at '+esc(pacificClock(market.later_quote.observed_at))+' · selected-side ask '+num(100*market.later_quote.selected_side_ask)+'¢ · model minus YES midpoint '+num(100*market.later_quote.model_minus_yes_midpoint)+' pp.</p>':'')+(market.quote_quality==='boundary_or_one_sided_metadata'?'<p class="fine">A two-sided interior price was unavailable at this decision.</p>':'')+'</div>';
   }
   function weeklyRanks(payload,owner,target,query,date) {
     const needle=(query||'').trim().toLowerCase();
@@ -452,7 +491,7 @@
       $('source-hash').textContent=displayed.sha256;$('canonical-source').textContent=status.canonical_source_sha256||'Final source identity pending';
       $('qualification-evidence').textContent=status.owners[owner].qualification.receipt_sha256||'Final receipt pending';
       $('current-source-diagnostic').innerHTML=currentSourcesHtml(status,owner);$('recovery-evidence').innerHTML=recoveryHtml(status,owner);
-      payload=await verifiedPayload(await fetch(displayed.path,{cache:'no-store'}),displayed);if(status.observed_board)validateObservedPayload(payload,displayed);payload=withScheduleRevisions(payload,status.schedule_revisions,displayed.sha256);const scoped=scopedPayload(payload,owner);
+      payload=await verifiedPayload(await fetch(displayed.path,{cache:'no-store'}),displayed);if(status.observed_board)validateObservedPayload(payload,displayed);payload=withScheduleRevisions(payload,status.schedule_revisions,displayed.sha256);payload=withWeeklyMarkets(payload,status.weekly_market_updates,displayed.sha256);const scoped=scopedPayload(payload,owner);
       $('observed-count').textContent=scoped.games.length.toLocaleString();$('completed-count').textContent=scoped.games.filter(g=>g.completed).length.toLocaleString();
       $('week-count').textContent=scoped.games.filter(inScheduleWeek).length.toLocaleString();$('forecast-count').textContent=scoped.games.filter(g=>g.research_context?.pregame_issue?.as_issued||g.winner&&prob(g.winner.side_probability)).length.toLocaleString();
       $('data-state').textContent=payload.research_summary?'Verified schedule, source comparisons and saved research loaded. Replays and time-stamped pregame issues have separate labels.':status.observed_board?'Verified source observations loaded. Qualification predictions are withheld; the original dated board remains available.':'Verified saved source loaded. Qualification status does not refresh its game rows or forecasts.';
@@ -484,5 +523,5 @@
       $('cards').addEventListener('click',event=>{const b=event.target.closest('[data-card]');if(!b)return;const g=scoped.games.find(g=>String(g.event_id)===b.dataset.card);try{if(!g)throw Error('Saved owner/game identity unavailable');download(g,payload,owner,b.dataset.format);$('download-status').textContent='';}catch(error){$('download-status').textContent=error.message;}});render();
     }catch(error){$('data-state').textContent=error.message+'. The original saved board is retained at the link above. No substitute game rows or picks were created.';$('data-state').classList.add('missing');}
   }
-  return Object.freeze({eventTime,pacificClock,pacificDay,scheduleTime,withScheduleRevisions,requireOwner,qualificationLabel,publicationLabel,displayBoard,validateStatus,validateObservedPayload,scopedPayload,contractAudit,rowsFor,pageRows,settlementLedger,savedProbabilityBoard,cardHtml,gameSvg,researchPanel,weeklyRanks,executionHtml,recoveryHtml,currentSourcesHtml,verifiedPayload,start});
+  return Object.freeze({eventTime,pacificClock,pacificDay,scheduleTime,withScheduleRevisions,withWeeklyMarkets,requireOwner,qualificationLabel,publicationLabel,displayBoard,validateStatus,validateObservedPayload,scopedPayload,contractAudit,rowsFor,pageRows,settlementLedger,savedProbabilityBoard,cardHtml,gameSvg,researchPanel,weeklyRanks,executionHtml,recoveryHtml,currentSourcesHtml,verifiedPayload,start});
 });
