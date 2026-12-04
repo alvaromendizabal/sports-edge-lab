@@ -28,6 +28,19 @@
     for(const owner of OWNERS){
       const games=scopedPayload(payload,owner).games,expected=descriptor.per_owner?.[owner],records=payload.unresolved_source_records.filter(r=>r.league===owner);
       if(!expected||games.length!==expected.games||games.filter(g=>g.completed).length!==expected.completed||games.filter(g=>g.this_week_pacific).length!==expected.captured_week||records.length!==expected.unresolved_source_records)throw Error('Observed inventory counts differ from the exact public rows');
+      const issues=games.filter(g=>g.research_context?.pregame_issue);
+      if(issues.length!==(expected.winner_forecasts||0))throw Error('Issued forecast count differs from exact game records');
+      for(const g of games){
+        const c=g.research_context;if(!c)continue;
+        if(c.r04_replay&&(!g.completed||c.r04_replay.as_issued!==false||c.r04_replay.issue_time!=null))throw Error('Replay requires a completed source game and no issue claim');
+        const i=c.pregame_issue;
+        if(i&&(!['home','away'].includes(i.winner_side)||!prob(i.win_probability)||i.as_issued!==true||i.qualified_for_production!==false||
+          ![i.issue_time,i.durable_by,i.source_cutoff,g.event_time].every(clock)||Date.parse(i.source_cutoff)>Date.parse(i.issue_time)||
+          Date.parse(i.issue_time)>Date.parse(i.durable_by)+1000||Date.parse(i.durable_by)>=Date.parse(g.event_time)))throw Error('Original prospective issue lacks its pregame evidence');
+      }
+      const primary=games.flatMap(g=>Object.entries(g.research_context?.primary_market_selections||{}).map(([target,m])=>[g,target,m]));
+      if(primary.length!==(expected.contract_positions||0))throw Error('Primary selection count differs from the restored game inventory');
+      for(const [g,target,m] of primary){const i=g.research_context.pregame_issue;if(!i||!['winner','spread','total'].includes(target)||!['YES','NO'].includes(m.side)||!prob(m.estimated_side_probability)||!m.proposition||!clock(m.market_observed_at)||!clock(m.issued_at)||!(Date.parse(m.market_observed_at)<=Date.parse(m.issued_at)&&Date.parse(i.issue_time)<=Date.parse(m.issued_at)&&Date.parse(m.issued_at)<Date.parse(g.event_time))||m.settled!==false)throw Error('Supplementary market selection lacks original pregame evidence');}
       if(games.some(g=>g.winner!=null||g.expected_total!=null||g.expected_home_minus_away_margin!=null||g.expected_away_minus_home_margin!=null||g.predictions?.length||g.kalshi_positions?.length||g.preferred_spread!=null||g.preferred_total!=null))throw Error('Qualification forecasts cannot enter the observed source inventory');
     }
     const seen=new Set();for(const row of payload.unresolved_source_records){
@@ -78,7 +91,7 @@
       scope.canonical_fit_context_budget+scope.exploratory_fit_context_budget!==scope.maximum_new_fit_contexts_per_owner||scope.scientific_fit_credit!==0||scope.all_features_or_models_exhausted!==false||
       !Array.isArray(scope.registered_estimator_families)||!Array.isArray(scope.training_windows)||!Array.isArray(scope.source_dependent_branches)||!Array.isArray(scope.deferred_branches)))throw Error('Prepared research scope must retain source-bound limits and zero completion credit');
     const observed=status.observed_board;
-    if(observed&&(!/^[a-z0-9_]+\.json$/.test(observed.path||'')||!digest(observed.sha256)||!Number.isSafeInteger(observed.bytes)||observed.bytes<=0||!clock(observed.capture_completed_at)||!clock(observed.review_cutoff)||observed.full_official_census_verified!==false||observed.qualification_predictions_published!==false))throw Error('Observed inventory needs its exact source-only descriptor');
+    if(observed&&(!/^[a-z0-9_]+\.json(?:\.gz)?$/.test(observed.path||'')||!digest(observed.sha256)||!Number.isSafeInteger(observed.bytes)||observed.bytes<=0||!clock(observed.capture_completed_at)||!clock(observed.review_cutoff)||observed.full_official_census_verified!==false||observed.qualification_predictions_published!==false))throw Error('Observed inventory needs its exact source-only descriptor');
     for(const key of OWNERS){
       const row=status.owners[key],q=row?.qualification;
       if(row?.owner!==key||q?.source_sha256!==status.canonical_source_sha256)throw Error('Owner or source does not match qualification evidence');
@@ -159,9 +172,10 @@
   function rowsFor(payload,owner,options={}){
     const view=scopedPayload(payload,owner),query=String(options.query||'').trim().toLowerCase();
     const inventory=options.view==='source_inventory',population=inventory?(payload.unresolved_source_records||[]).filter(r=>r.league===owner):view.games;
-    let rows=population.filter(g=>(inventory||!options.view||options.view==='all'||options.view==='week'&&g.this_week_pacific||options.view==='completed'&&g.completed)&&
+    let rows=population.filter(g=>(inventory||!options.view||options.view==='all'||options.view==='week'&&g.this_week_pacific||options.view==='completed'&&g.completed||options.view==='replays'&&g.research_context?.r04_replay||options.view==='issued'&&g.research_context?.pregame_issue)&&
+      (!options.conference||[g.research_context?.home_conference,g.research_context?.away_conference].includes(options.conference))&&
       (!query||(g.home_team+' '+g.away_team+' '+g.event_id).toLowerCase().includes(query)));
-    const value=g=>options.sort==='winner'?g.winner?.side_probability:contractAudit(g).position(g['preferred_'+options.sort])?.selected_side_probability;
+    const value=g=>options.sort==='winner'?(g.research_context?.pregame_issue?.win_probability??g.research_context?.r04_replay?.win_probability??g.winner?.side_probability):(g.research_context?.primary_market_selections?.[options.sort]?.estimated_side_probability??contractAudit(g).position(g['preferred_'+options.sort])?.selected_side_probability);
     rows.sort((a,b)=>options.sort&&options.sort!=='time'?(prob(value(b))?value(b):-1)-(prob(value(a))?value(a):-1)||String(a.event_time||'9999').localeCompare(String(b.event_time||'9999')):String(a.event_time||'9999').localeCompare(String(b.event_time||'9999')));
     return rows;
   }
@@ -202,15 +216,104 @@
   function forecastDetails(g){return '<details><summary>Saved model identity, horizon and source clocks</summary>'+([...(g.predictions||[]),...(g.final_pretest_research_forecasts||[])].map(p=>
     '<p class="fine"><strong>'+esc(p.target)+' · '+esc(P.label(p.qualification_status))+'</strong><br>Model '+esc(p.model_id)+'<br>Source '+esc(p.source)+' · '+esc(p.source_observed_at)+
     '<br>Forecast as of '+esc(p.forecast_asof)+' · feature cutoff '+esc(p.feature_snapshot_cutoff_time)+'<br>Saved horizon '+esc(p.horizon_minutes)+' minutes · '+esc(P.label(p.historical_prediction_role))+'</p>').join('')||'<p class="missing">Qualified model, forecast issue and horizon inputs are unavailable.</p>')+'</details>';}
+  function researchPanel(payload,owner) {
+    const s=payload.research_summary?.[owner];if(!s)return '';
+    const metrics={win:'Winner accuracy',margin:'Margin error',total:'Total error',away_score:'Away score error',home_score:'Home score error',probability_quality:'Probability quality',calibrated_win_probability:'Calibrated winner'};
+    const measure=(role,value)=>{
+      if(!value)return 'Unavailable';
+      if(role==='probability_quality'||role==='calibrated_win_probability')return finite(value.brier)?value.brier.toFixed(3)+' Brier':'Unavailable';
+      if(finite(value.mae))return value.mae.toFixed(2)+' pts';
+      return prob(value.accuracy)?pct(value.accuracy)+' · '+value.correct+'/'+value.settled:'Unavailable';
+    };
+    const table=Object.entries(metrics).filter(([role])=>s.roles?.[role]).map(([role,label])=>{
+      const info=s.roles[role];return '<tr><th scope="row">'+esc(label)+'</th><td>'+esc(measure(role,info.annual['2025']))+'</td><td>'+esc(measure(role,info.annual['2026']))+'</td><td>'+esc(measure(role,info.replay))+'</td></tr>';
+    }).join('');
+    const strata=Object.entries(s.conference_strata||{}).map(([group,x])=>'<tr><th scope="row">'+esc(group)+'</th><td>'+x.games+'</td><td>'+x.correct+' / '+x.games+'</td><td>'+num(x.margin_mae)+'</td><td>'+num(x.total_mae)+'</td></tr>').join('');
+    const w=s.weekly_issue;
+    const weekly=w?'<h2>Pregame research issues</h2><p><strong>'+w.issued_winner_games+' of '+w.known_upcoming_games+' observed games</strong> received frozen-candidate forecasts at '+esc(pacificClock(w.issued_at))+'.</p><p class="fine">The selected winner and its calibrated probability come from separate validation-selected models. Training history is reconstructed. Independent exploratory spread and total policies remain unavailable.</p>':'';
+    const m=s.weekly_markets;
+    const markets=m?'<h3>Kalshi pregame research selections</h3><p>'+m.primary_games_by_target.spread+' primary spread and '+m.primary_games_by_target.total+' primary total selections across '+m.games+' games. Issued '+esc(pacificClock(m.issued_at))+'.</p><p class="fine">'+m.spread_contracts+' spread and '+m.total_contracts+' total contracts were reviewed. Each game shows the predeclared primary strike for its available targets. '+esc(m.policy)+'. Prospective accuracy and fee-adjusted returns await evidence.</p>':'';
+    const h=s.historical_source_acquisition;
+    const history=h?'<details><summary>Historical player, roster and possession data</summary><p>'+h.assets+' private SportsDataverse exports derived from ESPN. '+h.families.player_boxscores.rows.toLocaleString()+' player-game rows, '+h.families.pbp.rows.toLocaleString()+' play-by-play rows and '+h.families.shots.rows.toLocaleString()+' shot rows. These overlap across games.</p><p>'+h.continuity_links.toLocaleString()+' adjacent-season player links. In the partial 2026–27 season, '+h.current_partial_season.same_team.toLocaleString()+' observed players continued at their prior school and '+h.current_partial_season.changed_team.toLocaleString()+' appeared at a different school. Transfer-portal confirmation and historical pregame availability remain unverified.</p></details>':'';
+    const st=s.player_study,study=st?'<details><summary>Player and roster ablation · two validation seasons</summary><p>'+st.fits+' scientific fits compared identical games with opponent and schedule features, then added recent rotation or prior-player history. Preprocessing used earlier training rows. The original player-data vintage is reconstructed.</p><div class="table-wrap"><table><thead><tr><th>Season ending</th><th>Common games</th><th>Extra correct winners</th><th>Accuracy change</th><th>Margin MAE · base / added</th><th>Total MAE · base / added</th></tr></thead><tbody>'+Object.entries(st.season).map(([y,v])=>'<tr><th>'+esc(y)+'</th><td>'+v.common_games+'</td><td>'+v.extra_correct+'</td><td>'+num(v.delta_pp)+' pp</td><td>'+num(v.baseline_margin_mae)+' / '+num(v.both_margin_mae)+'</td><td>'+num(v.baseline_total_mae)+' / '+num(v.both_total_mae)+'</td></tr>').join('')+'</tbody></table></div><p class="fine">The added arm combined player rotation and prior-school continuity. Missing history stayed in the evaluation.</p></details>':'';
+    const winnerMarket=s.weekly_winner_markets;const moneyline=winnerMarket?'<p>'+winnerMarket.primary_games+' games have a binary winner selection across '+winnerMarket.issues.length+' pregame issues. The cards show the decision time for each game. Across both issues, '+winnerMarket.eligible_contracts+' team propositions were reviewed.</p>':'';
+    return weekly+markets+moneyline+history+study+'<h2>R04 owner research</h2><p>'+s.owner_new_fits.toLocaleString()+' new base fits and '+s.owner_calibrations.toLocaleString()+' calibrations across both tracks.</p>'+
+      '<div class="table-wrap"><table><thead><tr><th>Selected objective</th><th>2024–25 validation</th><th>2025–26 validation</th><th>2026–27 replay</th></tr></thead><tbody>'+table+'</tbody></table></div>'+
+      '<p class="fine">The two validation seasons had equal selection weights. The 2026–27 outcomes were previously exposed. Point errors are mean absolute errors. The probability-quality row shows the saved Brier score for that selected role. Production promotion remains unverified.</p>'+
+      (strata?'<details><summary>Conference matchups on the original replay cohort</summary><div class="table-wrap"><table><thead><tr><th>Observed relationship</th><th>Games</th><th>Winner correct</th><th>Margin MAE</th><th>Total MAE</th></tr></thead><tbody>'+strata+'</tbody></table></div><p class="fine">Both team labels must be known for conference classification. Unknowns remain in the denominator.</p></details>':'')+
+      '<details><summary>Evidence and source coverage</summary><p>'+s.replay_rows.toLocaleString()+' completed-game estimates are shown as replays. The R04 archive proves a private return by '+esc(pacificClock(s.durable_by))+'. It contains no original issue journal.</p>'+
+      '<p>Observed source games '+s.source_games.toLocaleString()+' · team and player boxes '+s.coverage.player_box.toLocaleString()+' · play-by-play '+s.coverage.play_by_play.toLocaleString()+' · availability observations bound to teams '+s.availability_observations+'.</p>'+
+      '<p>'+s.direct_quotes+' games have a matched DraftKings comparison. The R04 model selection had zero admitted, settled Kalshi spread or total contracts. No spread or total accuracy is available for that run.</p></details>';
+  }
+  function marketHtml(target,market) {
+    return '<div class="research-outlook"><span class="research-caption">Kalshi · '+esc(target==='spread'?'Primary spread':target==='winner'?'Primary winner':'Primary total')+'</span><strong>'+esc(market.side)+' · '+pct(market.estimated_side_probability)+'</strong><p>'+esc(market.proposition)+'</p><p class="fine">Snapshot ask for '+esc(market.side)+' '+(prob(market.selected_side_snapshot_ask)?num(100*market.selected_side_snapshot_ask)+'¢':'Unavailable')+' · YES midpoint '+pct(market.baseline_yes_midpoint)+' · model minus YES midpoint '+(finite(market.model_minus_yes_midpoint)?num(100*market.model_minus_yes_midpoint)+' pp':'Unavailable')+'<br>Quote '+esc(pacificClock(market.market_observed_at))+' · decision '+esc(pacificClock(market.issued_at))+'<br>'+market.other_reviewed_strikes+(target==='winner'?' other team proposition.':' additional reviewed strikes.')+' Pending result. Depth and fee-adjusted return unverified.</p></div>';
+  }
+  function weeklyRanks(payload,owner,target,query) {
+    const needle=(query||'').trim().toLowerCase();
+    return scopedPayload(payload,owner).games.filter(g=>g.research_context?.primary_market_selections?.[target]&&(!needle||[g.home_team,g.away_team,g.event_id].some(v=>String(v).toLowerCase().includes(needle)))).sort((a,b)=>b.research_context.primary_market_selections[target].estimated_side_probability-a.research_context.primary_market_selections[target].estimated_side_probability||String(a.event_id).localeCompare(String(b.event_id)));
+  }
+  function researchCard(g) {
+    const c=g.research_context;if(!c)return '';
+    const p=c.pregame_issue||c.r04_replay, parts=[];
+    if(c.home_conference||c.away_conference)parts.push([c.away_conference||'Conference unavailable',c.home_conference||'Conference unavailable'].map(esc).join(' at '));
+    if(c.venue)parts.push(esc([c.venue,c.venue_city,c.venue_state].filter(Boolean).join(', ')));
+    let html=parts.length?'<p class="game-location">'+parts.join('<br>')+'</p>':'';
+    if(p){
+      const issued=p.as_issued===true,winner=p.winner_side==='away'?g.away_team:g.home_team;
+      html+='<section class="research-outlook"><div class="research-caption">'+(issued?'Pregame research issue':'R04 completed-game replay')+'</div><strong>'+esc(winner)+' · '+pct(p.win_probability)+'</strong>'+
+        '<div class="score-pair"><span>'+esc(g.away_team)+'<b>'+num(p.away_score)+'</b></span><span>'+esc(g.home_team)+'<b>'+num(p.home_score)+'</b></span></div>'+
+        '<div class="research-line">Home margin '+num(p.home_minus_away_margin)+' · Total '+num(p.total)+'</div>'+
+        (issued?'<p class="fine">Calibrated probability for the chosen side. Winner-accuracy head '+pct(p.winner_accuracy_head_probability)+'.<br>Issued '+esc(pacificClock(p.issue_time))+' · '+esc(p.model_role||'Frozen research model')+'</p>':'<p class="fine">'+(p.correct?'Winner matched the result.':'Winner missed the result.')+' This reconstructed estimate has no original issue timestamp.</p>')+
+        '<details><summary>Forecast clocks</summary><p class="fine">Data snapshot '+esc(pacificClock(p.source_cutoff))+'<br>Feature cutoff '+esc(pacificClock(p.feature_cutoff))+'<br>'+(issued?'Pregame research issue '+esc(pacificClock(p.issue_time)):'Private return verified by '+esc(pacificClock(p.private_return_verified_by)))+'</p></details></section>';
+    }
+    if(c.issue_gap)html+='<p class="missing">Pregame issue unavailable · '+esc(P.label(c.issue_gap))+'</p>';
+    for(const target of ['winner','spread','total']){const selection=c.primary_market_selections?.[target];if(selection)html+=marketHtml(target,selection);}
+    const dk=c.draftkings;if(dk){
+      const show=(name,key,fmt)=>dk[key]?'<div>'+name+' <strong>'+fmt(dk[key].value)+'</strong> · '+esc(pacificClock(dk[key].quoted_at))+'</div>':'';
+      html+='<details><summary>DraftKings pregame comparison</summary>'+show('Home spread','home_spread',num)+show('Combined total','total',num)+show('Home no-vig probability','home_implied_probability',pct)+'<p class="fine">Source snapshot. Settlement, fees and executable prices were unverified.</p></details>';
+    }
+    if(c.availability?.length)html+='<details><summary>Reported availability</summary>'+c.availability.map(a=>'<p>'+esc(a.player)+' · '+esc(a.team==='home'?g.home_team:g.away_team)+' · '+esc(a.scope)+'<br><span class="fine">Report date '+esc(a.date_reported)+' · acquired '+esc(pacificClock(a.source_clock))+'</span></p>').join('')+'<p class="fine">Remaining availability is unknown.</p></details>';
+    return html;
+  }
+  function researchSvg(g,owner) {
+    const c=g.research_context||{},p=c.pregame_issue||c.r04_replay;
+    const title=p?.as_issued?'Pregame research issue':p?'Completed-game replay':'Upcoming game';
+    const label=owner==='ncaam'?"Men’s college basketball":"Women’s college basketball";
+    const lines=[];
+    const text=(y,value,size=32,color='#d4e5ee',weight=500)=>lines.push('<text x="84" y="'+y+'" font-size="'+size+'" font-weight="'+weight+'" fill="'+color+'">'+esc(value)+'</text>');
+    function team(y,name,score){const words=String(name).split(' '),rows=[''];for(const word of words){const i=rows.length-1;if((rows[i]+' '+word).trim().length>27)rows.push(word);else rows[i]=(rows[i]+' '+word).trim();}rows.forEach((r,i)=>text(y+i*55,r,49,'#ffffff',700));if(finite(score))text(y+140,num(score)+' estimated points',35,'#60eacb',700);}
+    text(116,'SPORTS EDGE LAB',32,'#60eacb',700);text(193,label,45,'#ffffff',700);text(263,title,34,'#f3bf7a',650);
+    text(358,pacificClock(g.event_time),36);team(488,g.away_team,p?.away_score);text(772,'AT',26,'#92abc0',700);team(894,g.home_team,p?.home_score);
+    text(1180,p?'Home margin '+num(p.home_minus_away_margin)+'   ·   Total '+num(p.total):'Point projections unavailable',38,'#ffffff',700);
+    if(p){text(1250,'Selected winner · '+pct(p.win_probability),32,'#60eacb',700);text(1310,String(p.winner_side==='away'?g.away_team:g.home_team).slice(0,45),35,'#ffffff',700);}
+    text(1410,c.venue?String(c.venue).slice(0,46):'Venue unavailable',31);text(1470,[c.venue_city,c.venue_state].filter(Boolean).join(', '),31);
+    text(1540,'KALSHI PRIMARY SELECTIONS',28,'#f3bf7a',700);
+    ['spread','total'].forEach((target,i)=>{const m=c.primary_market_selections?.[target];text(1600+i*61,m?m.side+' · '+pct(m.estimated_side_probability)+' · '+String(m.proposition).slice(0,45):target.toUpperCase()+' · no eligible selection',m?26:28);});
+    text(1710,p?.as_issued?'Point issue '+pacificClock(p.issue_time):p?'Retrospective · original issue time unavailable':'Original issue unavailable',26);
+    const marketClock=c.primary_market_selections?.spread?.issued_at||c.primary_market_selections?.total?.issued_at;
+    if(marketClock)text(1750,'Market decisions '+pacificClock(marketClock),26);
+    text(1820,'Sports Edge Lab · JMac',28,'#92abc0',700);
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img"><title>'+esc(label+' · '+title)+'</title><rect width="1080" height="1920" fill="#091326"/><rect x="36" y="36" width="1008" height="1848" rx="30" fill="#111f37" stroke="#294261"/><g font-family="Arial,Helvetica,sans-serif">'+lines.join('')+'</g></svg>';
+  }
+
   function cardHtml(g,payload,owner){
     if(g.league!==requireOwner(owner))throw Error('Cross-owner card rejected');
     if(g.possible_cross_source_duplicate===true)return '<article class="card"><div class="meta">'+esc(eventTime(g.event_time_pacific))+' · '+esc(ownerName(owner))+'</div><h3>'+esc(g.away_team)+' at '+esc(g.home_team)+'</h3><span class="badge">Unresolved NCAA source observation</span><p class="missing">Possible duplicate across sources. This record is retained separately and is not counted as an additional distinct game.</p><p class="fine">Source status: '+esc(g.source_status)+'<br>Native time precision: '+esc(g.time_precision)+'<br>Observed '+esc(pacificClock(g.source_observed_at))+'<br>'+esc(g.event_id)+'</p><p>No model forecast or market selection is attached.</p></article>';
+    if(g.research_context){
+      const c=g.research_context,ms=c.primary_market_selections||{};
+      const gaps=[!c.pregame_issue&&!c.r04_replay?'Winner and point forecast unavailable':null,
+        !ms.winner?'Kalshi binary winner market unavailable':null,!ms.spread?'Kalshi primary spread unavailable':null,!ms.total?'Kalshi primary total unavailable':null,
+        !c.availability?.length?'Player availability unknown':null].filter(Boolean);
+      return '<article class="card"><div class="meta">'+esc(eventTime(g.event_time))+' · '+esc(ownerName(owner))+'</div><h3>'+esc(g.away_team)+' at '+esc(g.home_team)+'</h3><span class="badge">'+(g.completed?'Completed in source':g.this_week_pacific?'Upcoming at source cutoff':'Observed schedule')+'</span>'+P.observedResultHtml(g,payload)+researchCard(g)+
+        (gaps.length?'<details><summary>Coverage gaps</summary><p class="missing">'+gaps.map(esc).join('<br>')+'</p></details>':'')+
+        '<p class="fine">Source observed '+esc(pacificClock(g.source_observed_at))+'</p><div class="downloads"><button data-card="'+esc(g.event_id)+'" data-format="png">Download iPhone PNG</button><button data-card="'+esc(g.event_id)+'" data-format="svg">SVG</button></div></article>';
+    }
     const audit=contractAudit(g),state=P.gameState(g,payload),w=g.winner;
     const win=w&&prob(w.side_probability)?esc(w.team)+' · '+pct(w.side_probability):'Unavailable';
     const alternatives=g.kalshi_positions||[],missing=[...(g.missing_inputs||[])];
     if(audit.issues.size)missing.push('Saved contract probabilities failed presentation checks; affected positions are unavailable.');
-    return '<article class="card"><div class="meta">'+esc(eventTime(g.event_time_pacific))+' · '+esc(ownerName(owner))+'</div><h3>'+esc(g.away_team)+' at '+esc(g.home_team)+'</h3><span class="badge">'+esc(state.label)+'</span><p class="fine">'+esc(state.detail)+' · '+esc(P.evaluationLabel(g,payload))+'</p>'+P.observedResultHtml(g,payload)+
-      '<div class="models"><div class="model winner"><span class="label">Predicted winner</span><div class="number">'+win+'</div><div class="fine">'+(w?.calibration_proven===true?'Saved calibrated probability':'Calibration evidence unavailable for this row')+'</div></div><div class="model"><span class="label">Expected home − away margin</span><div class="number">'+num(g.expected_home_minus_away_margin)+'</div><div class="fine">'+esc(g.margin_named_favorite||'Named favorite unavailable')+'</div></div><div class="model"><span class="label">Expected combined total</span><div class="number">'+num(g.expected_total)+'</div></div></div>'+forecastDetails(g)+
+    return '<article class="card"><div class="meta">'+esc(eventTime(g.event_time_pacific))+' · '+esc(ownerName(owner))+'</div><h3>'+esc(g.away_team)+' at '+esc(g.home_team)+'</h3><span class="badge">'+esc(state.label)+'</span><p class="fine">'+esc(state.detail)+' · '+esc(P.evaluationLabel(g,payload))+'</p>'+P.observedResultHtml(g,payload)+researchCard(g)+
+      (g.research_context&&(g.research_context.r04_replay||g.research_context.pregame_issue)?'':'<div class="models"><div class="model winner"><span class="label">Predicted winner</span><div class="number">'+win+'</div><div class="fine">'+(w?.calibration_proven===true?'Saved calibrated probability':'Calibration evidence unavailable for this row')+'</div></div><div class="model"><span class="label">Expected home − away margin</span><div class="number">'+num(g.expected_home_minus_away_margin)+'</div><div class="fine">'+esc(g.margin_named_favorite||'Named favorite unavailable')+'</div></div><div class="model"><span class="label">Expected combined total</span><div class="number">'+num(g.expected_total)+'</div></div></div>'+forecastDetails(g))+
       positionHtml(g.preferred_spread,'Preferred spread',audit)+positionHtml(g.preferred_total,'Preferred total',audit)+
       '<details><summary>All observed contract alternatives ('+alternatives.length+')</summary>'+alternatives.map(p=>positionHtml(p,P.label(p.target)+' · '+P.forecastHorizon(p),audit)).join('')+'</details>'+
       '<p class="fine">Source observed '+esc(g.source_observed_at)+'<br>Winner model '+esc(w?.model_id)+'<br>Saved feature cutoff '+esc(w?.feature_cutoff)+'</p>'+
@@ -221,14 +324,14 @@
     if(g.league!==requireOwner(owner))throw Error('Cross-owner graphic rejected');
     if(g.possible_cross_source_duplicate===true)throw Error('Unresolved source observations are not forecast game cards');
     if(contractAudit(g).issues.size)throw Error('Cannot export unchecked contract probabilities; game remains visible with its missing inputs');
-    return P.cardSvg(g,payload);
+    return g.research_context?researchSvg(g,owner):P.cardSvg(g,payload);
   }
   function publicationLabel(origin){return origin==='https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site'?'Public board served':'Preview / source review';}
   function executionHtml(status,owner,origin=''){
     const row=validateStatus(status,owner),q=row.qualification,a=row.latest_owner_attempt,release=releaseLabel(status);
     const withdrawn=status.readiness==='WITHDRAWN_PENDING_CORRECTION';
     const diagnostic=q.status==='PASS'?q.real_data_diagnostic_fits+' diagnostic fits · '+q.calibrations+' calibrations · '+q.exact_reuses+' exact reuses':'Final native receipt not yet attached';
-    return '<div><span class="label">Replacement runtime · '+esc(release)+'</span><strong class="'+(withdrawn?'missing':q.status==='PASS'?'success':'status')+'">'+(withdrawn?'Withdrawn · correction pending':qualificationLabel(q,release))+'</strong><span class="fine">'+esc(diagnostic)+'</span></div><div><span class="label">Latest observed owner run · '+esc(a.release.split('_').at(-1))+'</span><strong>'+attemptLabel(a)+'</strong><span class="fine">'+esc(attemptFits(a))+'<br>Observed '+esc(pacificClock(a.status_observed_at_utc||a.completed_at_utc))+'</span></div><div><span class="label">New campaign · '+esc(release)+'</span><strong>'+esc(campaignLabel(status,owner))+'</strong><span class="fine">'+(withdrawn?'Owner commands withdrawn':'Main-run state is separate from qualification')+' · 0 new published forecasts</span></div><div><span class="label">Publication</span><strong>'+publicationLabel(origin)+'</strong><span class="fine">Deployment receipt recorded separately</span></div>';
+    return '<div><span class="label">Replacement runtime · '+esc(release)+'</span><strong class="'+(withdrawn?'missing':q.status==='PASS'?'success':'status')+'">'+(withdrawn?'Withdrawn · correction pending':qualificationLabel(q,release))+'</strong><span class="fine">'+esc(diagnostic)+'</span></div><div><span class="label">Latest observed owner run · '+esc(a.release.split('_').at(-1))+'</span><strong>'+attemptLabel(a)+'</strong><span class="fine">'+esc(attemptFits(a))+'<br>Observed '+esc(pacificClock(a.status_observed_at_utc||a.completed_at_utc))+'</span></div><div><span class="label">New campaign · '+esc(release)+'</span><strong>'+esc(campaignLabel(status,owner))+'</strong><span class="fine">'+(withdrawn?'Owner commands withdrawn':'Main-run state is separate from qualification')+' · issued game research shown below</span></div><div><span class="label">Publication</span><strong>'+publicationLabel(origin)+'</strong><span class="fine">Deployment receipt recorded separately</span></div>';
   }
   function attemptHtml(a){
     const returns=a.verified_returns.map(r=>'<tr><td>'+esc(P.label(r.track))+'</td><td>'+r.bytes.toLocaleString()+'</td><td>Local and durable readback verified</td><td class="fine">'+esc(r.sha256)+'</td></tr>').join('');
@@ -261,10 +364,23 @@
   }
   async function verifiedPayload(response,expected){
     if(!response.ok)throw Error('Saved game file is unavailable (HTTP '+response.status+')');
-    const bytes=await response.arrayBuffer();if(bytes.byteLength!==expected.bytes)throw Error('Saved game file size differs from the pinned snapshot');
-    const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
-    if(digest!==expected.sha256)throw Error('Saved game file hash differs from the pinned snapshot');
-    return JSON.parse(new TextDecoder().decode(bytes));
+    const bytes=await response.arrayBuffer();
+    async function verify(buffer,pin){
+      if(buffer.byteLength!==pin.bytes)throw Error('Saved game file size differs from the pinned snapshot');
+      const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buffer)),b=>b.toString(16).padStart(2,'0')).join('');
+      if(hash!==pin.sha256)throw Error('Saved game file hash differs from the pinned snapshot');
+    }
+    let content=bytes;
+    if(expected.encoding==='gzip'){
+      if(!digest(expected.decoded?.sha256)||!Number.isSafeInteger(expected.decoded.bytes)||expected.decoded.bytes<=0)throw Error('Decoded game snapshot pin unavailable');
+      if(bytes.byteLength!==expected.decoded.bytes){
+        await verify(bytes,expected);
+        const decompressed=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+        content=await new Response(decompressed).arrayBuffer();
+      }
+      await verify(content,expected.decoded);
+    }else await verify(bytes,expected);
+    return JSON.parse(new TextDecoder().decode(content));
   }
   function download(g,payload,owner,format){
     const svg=gameSvg(g,payload,owner),name=owner+'-'+String(g.event_id).replace(/[^a-z0-9_-]/gi,'-');
@@ -285,13 +401,20 @@
       $('current-source-diagnostic').innerHTML=currentSourcesHtml(status,owner);$('recovery-evidence').innerHTML=recoveryHtml(status,owner);
       payload=await verifiedPayload(await fetch(displayed.path,{cache:'no-store'}),displayed);if(status.observed_board)validateObservedPayload(payload,displayed);const scoped=scopedPayload(payload,owner);
       $('observed-count').textContent=scoped.games.length.toLocaleString();$('completed-count').textContent=scoped.games.filter(g=>g.completed).length.toLocaleString();
-      $('week-count').textContent=scoped.games.filter(g=>g.this_week_pacific).length.toLocaleString();$('forecast-count').textContent=scoped.games.filter(g=>g.winner&&prob(g.winner.side_probability)).length.toLocaleString();
-      $('data-state').textContent=status.observed_board?'Verified source observations loaded. Qualification predictions are withheld; the original dated board remains available.':'Verified saved source loaded. Qualification status does not refresh its game rows or forecasts.';
+      $('week-count').textContent=scoped.games.filter(g=>g.this_week_pacific).length.toLocaleString();$('forecast-count').textContent=scoped.games.filter(g=>g.research_context?.pregame_issue?.as_issued||g.winner&&prob(g.winner.side_probability)).length.toLocaleString();
+      $('data-state').textContent=payload.research_summary?'Verified schedule, source comparisons and saved research loaded. Replays and time-stamped pregame issues have separate labels.':status.observed_board?'Verified source observations loaded. Qualification predictions are withheld; the original dated board remains available.':'Verified saved source loaded. Qualification status does not refresh its game rows or forecasts.';
+      const summary=$('owner-research-summary');if(summary){summary.innerHTML=researchPanel(payload,owner);summary.hidden=!summary.innerHTML;}
+      const conference=$('conference');if(conference){const names=new Set(scoped.games.flatMap(g=>[g.research_context?.away_conference,g.research_context?.home_conference]).filter(Boolean));for(const name of [...names].sort()){const option=document.createElement('option');option.value=name;option.textContent=name;conference.appendChild(option);}}
       const sourceEvidence=$('observed-source-evidence');if(sourceEvidence){sourceEvidence.hidden=!status.observed_board;if(status.observed_board){const e=payload.source_projection.owner_evidence[owner];sourceEvidence.innerHTML='<h2>Current source inventory</h2><p>'+scoped.games.length.toLocaleString()+' distinct source-bound game identities · '+e.unresolved_source_records.toLocaleString()+' unresolved NCAA observations retained separately.</p><p class="missing">The official game census remains unverified. Unknown status, phase and opponent-division coverage remain explicit; no qualification predictions were published.</p><p class="fine">Use the unresolved-source view to inspect possible duplicates without adding them to the game denominator. Source queries covered '+esc(e.source_query_start)+' through '+esc(e.source_query_end)+'.</p>';}}
       $('coverage').innerHTML='<div class="table-wrap"><table><thead><tr><th>Season ending</th><th>Winner correct / settled</th><th>Accuracy</th><th>Completed manifest</th><th>Missing winner</th></tr></thead><tbody>'+scoped.coverage.map(c=>'<tr><td>'+esc(c.season_end_year)+'</td><td>'+esc(c.winner_correct)+' / '+esc(c.winner_settled)+'</td><td>'+pct(c.winner_accuracy)+'</td><td>'+esc(c.completed_games)+'</td><td>'+esc(c.winner_missing_games?.length)+'</td></tr>').join('')+'</tbody></table></div>';
-      const ledger=settlementLedger(payload,owner);$('settlement-ledger').innerHTML=ledger.length?'<div class="table-wrap"><table><thead><tr><th>Target</th><th>Saved status</th><th>Contract records</th><th>Correct / settled</th></tr></thead><tbody>'+ledger.map(r=>'<tr><td>'+esc(P.label(r.target))+'</td><td>'+esc(r.status)+'</td><td>'+r.records+'</td><td>'+(r.settled?r.correct+' / '+r.settled:'Not a normal resolved grade')+'</td></tr>').join('')+'</tbody></table></div>':'<p class="empty">No observed contract records are available in this saved owner snapshot.</p>';
+      const freshMarkets=payload.research_summary?.[owner]?.weekly_markets;const ledger=settlementLedger(payload,owner);$('settlement-ledger').innerHTML=ledger.length?'<div class="table-wrap"><table><thead><tr><th>Target</th><th>Saved status</th><th>Contract records</th><th>Correct / settled</th></tr></thead><tbody>'+ledger.map(r=>'<tr><td>'+esc(P.label(r.target))+'</td><td>'+esc(r.status)+'</td><td>'+r.records+'</td><td>'+(r.settled?r.correct+' / '+r.settled:'Not a normal resolved grade')+'</td></tr>').join('')+'</tbody></table></div>':(freshMarkets?'<p>'+freshMarkets.reviewed_contracts+' prospective reviewed contracts across '+freshMarkets.games+' games. No resolved outcomes were observed at the original issuance cutoff.</p>':'<p class="empty">No observed contract records are available in this saved owner snapshot.</p>');
       function renderRanks(){
         for(const target of ['spread','total']){
+          const week=weeklyRanks(payload,owner,target,$('search').value);
+          if(week.length){
+            $(target+'-ranks').innerHTML=mode==='net'?'<p class="empty">Fee-adjusted rankings require verified executable prices, depth and fees.</p>':'<p class="fine">Highest estimated side probabilities among '+week.length+' primary selections. All eligible games are in the game board.</p>'+week.slice(0,4).map(g=>'<article class="rank-row"><strong>'+esc(g.away_team)+' at '+esc(g.home_team)+'</strong>'+marketHtml(target,g.research_context.primary_market_selections[target])+'</article>').join('');
+            continue;
+          }
           const board=savedProbabilityBoard(payload,owner,target,$('search').value),net=P.returnBoard(payload,{league:owner,query:$('search').value});
           let html='',shown=0;
           if(mode==='probability')for(const {saved,game,position}of board.rows){const best=P.bestReturn(position);shown++;html+='<article class="rank-row"><span class="label">Saved probability rank #'+saved.rank+'</span><strong>'+esc(game.away_team)+' at '+esc(game.home_team)+'</strong><div class="choices"><div><span class="label">Most probable side</span>'+esc(saved.side)+' · '+pct(saved.probability)+'</div><div><span class="label">Best priced return</span>'+(best?esc(best.side)+' · $'+best.net.toFixed(4)+' after fees':'Unavailable · price/fee evidence missing')+'</div></div><p class="fine">'+esc(position.proposition)+'<br>'+esc(P.forecastHorizon(position))+' · '+esc(position.model_id)+'</p></article>';}
@@ -300,13 +423,13 @@
           $(target+'-ranks').innerHTML='<p class="fine">'+shown+' supported rows in this view · '+sourceCount+' saved owner rank rows. Other observed games and unavailable inputs remain in the all-game board.</p>'+(html||'<p class="empty">No supported saved '+(mode==='probability'?'probability rankings':'price-and-fee rankings')+' for this owner and filter. All game rows remain below.</p>');
         }
       }
-      function render(){const current=pageRows(payload,owner,{view:$('view').value,sort:$('sort').value,query:$('search').value,page});page=current.page;
+      function render(){const current=pageRows(payload,owner,{view:$('view').value,sort:$('sort').value,query:$('search').value,conference:$('conference')?.value,page});page=current.page;
         $('count').textContent=current.total.toLocaleString()+($('view').value==='source_inventory'?' unresolved source observations · excluded from distinct-game counts':' games · unavailable inputs remain visible');$('cards').innerHTML=current.rows.map(g=>cardHtml(g,payload,owner)).join('')||'<p class="empty">No saved row matches this filter. This does not establish that no games are scheduled.</p>';
         $('page').textContent=(page+1)+' / '+current.pages;$('previous').disabled=page===0;$('next').disabled=page===current.pages-1;renderRanks();}
-      ['view','sort','search'].forEach(id=>$(id).addEventListener('input',()=>{page=0;render();}));$('previous').onclick=()=>{page--;render();};$('next').onclick=()=>{page++;render();};
+      ['view','sort','search','conference'].forEach(id=>$(id)?.addEventListener('input',()=>{page=0;render();}));$('previous').onclick=()=>{page--;render();};$('next').onclick=()=>{page++;render();};
       document.querySelectorAll('[data-rank-mode]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.rankMode;document.querySelectorAll('[data-rank-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderRanks();}));
       $('cards').addEventListener('click',event=>{const b=event.target.closest('[data-card]');if(!b)return;const g=scoped.games.find(g=>String(g.event_id)===b.dataset.card);try{if(!g)throw Error('Saved owner/game identity unavailable');download(g,payload,owner,b.dataset.format);$('download-status').textContent='';}catch(error){$('download-status').textContent=error.message;}});render();
     }catch(error){$('data-state').textContent=error.message+'. The original saved board is retained at the link above. No substitute game rows or picks were created.';$('data-state').classList.add('missing');}
   }
-  return Object.freeze({eventTime,pacificClock,requireOwner,qualificationLabel,publicationLabel,displayBoard,validateStatus,validateObservedPayload,scopedPayload,contractAudit,rowsFor,pageRows,settlementLedger,savedProbabilityBoard,cardHtml,gameSvg,executionHtml,recoveryHtml,currentSourcesHtml,verifiedPayload,start});
+  return Object.freeze({eventTime,pacificClock,requireOwner,qualificationLabel,publicationLabel,displayBoard,validateStatus,validateObservedPayload,scopedPayload,contractAudit,rowsFor,pageRows,settlementLedger,savedProbabilityBoard,cardHtml,gameSvg,researchPanel,weeklyRanks,executionHtml,recoveryHtml,currentSourcesHtml,verifiedPayload,start});
 });

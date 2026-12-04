@@ -224,3 +224,33 @@ test('the full public snapshot retains every owner game, saved outcome and unava
  }
  assert.equal(checked,3990);assert.equal(completed,3274);assert.equal(JSON.stringify(d),before);
 });
+
+test('conference and research filters preserve separate owners, replay labels and scoring orientation',()=>{
+  const away=game(),other=game('ncaaw','OTHER');
+  away.completed=true;away.research_context={home_conference:'North',away_conference:'South',venue:'Test Hall',
+    r04_replay:{as_issued:false,winner_side:'away',win_probability:.62,home_score:70.2,away_score:71.7,
+      home_minus_away_margin:-1.5,total:141.9,correct:false,source_cutoff:'2026-12-02T20:00:00Z',
+      feature_cutoff:'2026-12-01T19:00:00Z',private_return_verified_by:'2026-12-02T23:00:00Z'}};
+  const data=payload([away,other]);assert.equal(B.rowsFor(data,'ncaam',{view:'replays',conference:'South'}).length,1);
+  assert.equal(B.rowsFor(data,'ncaam',{view:'replays',conference:'Unknown'}).length,0);
+  assert.equal(B.rowsFor(data,'ncaam',{view:'issued'}).length,0);
+  const html=B.cardHtml(away,data,'ncaam');assert.match(html,/R04 completed-game replay/);assert.match(html,/Winner missed the result/);
+  assert.match(html,/Home margin -1.5/);assert.doesNotMatch(html,/Pregame research issue/);
+  assert.match(B.gameSvg(away,data,'ncaam'),/Completed-game replay/);
+  assert.throws(()=>B.gameSvg(away,data,'ncaaw'),/Cross-owner/);
+});
+
+test('compressed inventory SHA is verified for encoded and transparently decoded HTTP responses',async()=>{
+ const value=Buffer.from(JSON.stringify({games:[{id:'fixture'}]})),gz=require('node:zlib').gzipSync(value);
+ const pin=bytes=>({bytes:bytes.length,sha256:crypto.createHash('sha256').update(bytes).digest('hex')});
+ const ref={...pin(gz),encoding:'gzip',decoded:pin(value)};
+ for(const body of [value,gz])assert.deepEqual(await B.verifiedPayload(new Response(body),ref),{games:[{id:'fixture'}]});
+ await assert.rejects(B.verifiedPayload(new Response(gz),{...ref,decoded:{...ref.decoded,sha256:'0'.repeat(64)}}),/hash differs/);
+});
+test('verified weekly market rankings use selected side probability and the original owner and target',()=>{
+ const high=game('ncaam','fixture-high'),low=game('ncaam','fixture-low'),other=game('ncaaw','fixture-other');
+ for(const [g,p] of [[low,.61],[high,.88],[other,.99]])g.research_context={primary_market_selections:{spread:{estimated_side_probability:p}}};
+ const source=payload([low,high,other]);
+ assert.deepEqual(B.weeklyRanks(source,'ncaam','spread','').map(x=>x.event_id),['fixture-high','fixture-low']);
+ assert.deepEqual(B.weeklyRanks(source,'ncaam','total',''),[]);
+});

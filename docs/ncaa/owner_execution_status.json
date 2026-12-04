@@ -1,71 +1,68 @@
 {
-  "canonical_source_bytes": 79449012,
-  "canonical_source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
-  "engineering": {
-    "actual_owner_audit_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
-    "native_implementation_tests": {
-      "errors": 0,
-      "failures": 0,
-      "receipt_sha256": "b9cc37826e56b109fa6052f435fe8d8fcc252496defd68216bb2e0c04a3f3b2d",
-      "scientific_fit_credit": 0,
-      "scope": "IMPLEMENTATION_REGRESSIONS_NOT_OWNER_SCIENCE_OR_FINAL_NATIVE_QUALIFICATION",
-      "skipped": 0,
-      "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
-      "status": "PASS",
-      "tests": 99,
-      "verified_at_utc": "2026-12-03T21:26:00.977799+00:00"
-    },
-    "status": "BOTH_OWNER_NATIVE_QUALIFICATIONS_PASS"
-  },
+  "canonical_source_bytes": 79634059,
+  "canonical_source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
+  "engineering": [
+    "Resource-aware neural-fit qualification and admission",
+    "Pregame contract identity and terms recovery",
+    "Checkpointed sparse opponent graph expansion",
+    "Final-score and team-identity checks on mature cached box scores",
+    "Recent calendar finality revalidation",
+    "Verified checkpoint recovery and per-stage progress"
+  ],
   "evidence_scope": "FINAL_READ_ONLY_OWNER_OBSERVATION_AND_SOURCE_BOUND_NATIVE_QUALIFICATION",
-  "evidence_verified_at_utc": "2026-12-03T21:50:53.613376+00:00",
+  "evidence_verified_at_utc": "2026-12-04T21:45:58.645991+00:00",
   "final_owner_observation": {
-    "active_selected_owner_processes": 0,
-    "observed_at_utc": "2026-12-03T21:50:53.613376+00:00",
+    "active_selected_owner_processes": 1,
+    "observed_at_utc": "2026-12-04T21:45:58.645991+00:00",
     "owner_research_mutations": 0,
     "processes_signaled": 0,
-    "receipt_bytes": 28796,
-    "receipt_sha256": "b254f2aafcf6903a81810378294cf7cb2c8b6bb7816ff29363e6927e61f877f6",
-    "replacement_main_runs_observed": 0
+    "receipt_bytes": 1109,
+    "receipt_sha256": "ae96767e71a0696d9242c45ab8e98985baf25187791baf5834b1ebd8f82397b9",
+    "replacement_main_runs_observed": 1
   },
   "observed_board": {
-    "bytes": 10255038,
-    "capture_completed_at": "2026-12-03T21:38:32.561208+00:00",
+    "bytes": 625466,
+    "capture_completed_at": "2026-12-04T20:34:59.983410+00:00",
+    "decoded": {
+      "bytes": 13732076,
+      "sha256": "568a4be5142101a54923185a732bbf8080e0b4597a274fb6414647e50c1997bd"
+    },
+    "encoding": "gzip",
     "full_official_census_verified": false,
-    "path": "observed_games_r04.json",
+    "path": "observed_games_r05.json.gz",
     "per_owner": {
       "ncaam": {
-        "captured_week": 343,
-        "completed": 1781,
-        "contract_positions": 0,
-        "games": 2147,
-        "unresolved_source_records": 1199,
-        "winner_forecasts": 0
+        "captured_week": 334,
+        "completed": 1810,
+        "contract_positions": 262,
+        "games": 2164,
+        "unresolved_source_records": 1212,
+        "winner_forecasts": 333
       },
       "ncaaw": {
-        "captured_week": 313,
-        "completed": 1725,
-        "contract_positions": 0,
-        "games": 2070,
-        "unresolved_source_records": 1111,
-        "winner_forecasts": 0
+        "captured_week": 278,
+        "completed": 1784,
+        "contract_positions": 222,
+        "games": 2084,
+        "unresolved_source_records": 1120,
+        "winner_forecasts": 278
       }
     },
     "qualification_predictions_published": false,
     "receipt": {
-      "bytes": 1256322,
-      "path": "observed_games_r04_receipt.json",
-      "sha256": "42075e2b93b6d7e5220388479fdf30d4d3a09a80f47d774a5a686034e1e71d10"
+      "bytes": 1268692,
+      "path": "observed_games_r05_receipt.json",
+      "sha256": "759c8d2038a9cf5da4bc44d58d89aa55570f374e09c5de459ec5eff5beb4e38d"
     },
-    "review_cutoff": "2026-12-03T21:40:16.393279+00:00",
-    "sha256": "408940b38fb783a227f0203dc83d161b3335ee18ec6231378bd5b7a829043e3e",
+    "review_cutoff": "2026-12-04T20:35:11.881204+00:00",
+    "sha256": "9a81e94f8664f626241d5f956ae8227f9857ad8d1e4d1967625a3fc0c7093454",
     "source_data_refreshed": true,
     "window": {
-      "end_exclusive": "2026-12-10T13:40:16.393279-08:00",
-      "end_utc": "2026-12-10T21:40:16.393279+00:00",
+      "end_exclusive": "2026-12-11T12:35:11.881204-08:00",
+      "end_utc": "2026-12-11T20:35:11.881204+00:00",
       "semantics": "ROLLING_SEVEN_DAYS_AT_SOURCE_REVIEW",
-      "start_inclusive": "2026-12-03T13:40:16.393279-08:00",
-      "start_utc": "2026-12-03T21:40:16.393279+00:00",
+      "start_inclusive": "2026-12-04T12:35:11.881204-08:00",
+      "start_utc": "2026-12-04T20:35:11.881204+00:00",
       "timezone": "America/Los_Angeles"
     }
   },
@@ -73,13 +70,14 @@
   "owners": {
     "ncaam": {
       "campaign": {
-        "asof_utc": "2026-12-03T21:50:53.613376+00:00",
-        "main_runs": 0,
-        "observation_evidence_sha256": "b254f2aafcf6903a81810378294cf7cb2c8b6bb7816ff29363e6927e61f877f6",
-        "owner_scientific_fit_credit": 0,
-        "release": "NCAA_V13_FRONTIER_R04",
+        "asof_utc": "2026-12-04T21:45:58.645991+00:00",
+        "evidence_sha256": "ae96767e71a0696d9242c45ab8e98985baf25187791baf5834b1ebd8f82397b9",
+        "main_runs": 1,
+        "owner_scientific_fit_credit": 44,
+        "release": "NCAA_V13_FRONTIER_R05",
         "result_receipt_available": false,
-        "status": "AWAITING_OWNER_LAUNCH"
+        "run_id": "run_20261204T213552Z_25387db0",
+        "status": "RUNNING"
       },
       "current_sources": {
         "bounded_sample_gaps": [
@@ -111,7 +109,7 @@
       },
       "forecasts": {
         "new_forecasts": 0,
-        "status": "FRESH_FORECASTS_PENDING_OWNER_CAMPAIGN"
+        "status": "NO_R05_OWNER_CAMPAIGN_FORECASTS_IN_THIS_PUBLIC_SNAPSHOT"
       },
       "historical_owner_attempts": [
         {
@@ -167,6 +165,152 @@
               "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
             }
           ]
+        },
+        {
+          "all_frontier_research_complete": false,
+          "both_track_returns_verified": true,
+          "completed_at_utc": "2026-12-03T20:41:02.480Z",
+          "evidence_sha256": "b254f2aafcf6903a81810378294cf7cb2c8b6bb7816ff29363e6927e61f877f6",
+          "execution_report_sha256": "95f07a48b62584d59d24a54db53e6af16fc40b9c3afe2fd829d0032c6cf46409",
+          "fit_count_basis": "COMPLETE_EXECUTION_REPORT_TRACK_ACCOUNTING",
+          "new_calibrations": 47,
+          "new_published_forecasts": 0,
+          "new_scientific_fits": 53,
+          "original_recovery_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
+          "owner": "ncaam",
+          "owner_main_launched": true,
+          "release": "NCAA_V13_FRONTIER_R02",
+          "run_id": "run_20261203T195543Z_941122a7",
+          "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
+          "started_at_utc": "2026-12-03T19:55:43.456Z",
+          "status": "PARTIAL_RESUMABLE",
+          "status_observed_at_utc": "2026-12-03T21:50:53.613376+00:00",
+          "status_summary": "The resumable return records 53 scientific fits and 47 calibrations. The execution stopped at conditional scientific-fit acceptance boundaries. These fits do not establish qualified champions or new published forecasts.",
+          "stop_reasons": {
+            "canonical": "FAILED_CONDITIONAL_FIT_ACCEPTANCE",
+            "exploratory": "FAILED_CONDITIONAL_FIT_ACCEPTANCE"
+          },
+          "track_accounting": {
+            "canonical": {
+              "failed": 4,
+              "fit_cpu_seconds": 1962.059219372,
+              "new_calibrations": 47,
+              "new_fits": 39,
+              "reused": 0
+            },
+            "exploratory": {
+              "failed": 0,
+              "fit_cpu_seconds": 3609.053674112,
+              "new_calibrations": 0,
+              "new_fits": 14,
+              "reused": 0
+            }
+          },
+          "verified_returns": [
+            {
+              "archive_identity_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
+              "bytes": 871709263,
+              "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
+              "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
+              "owner": "ncaam",
+              "parts": 2,
+              "return_created_at_utc": "2026-12-03T20:42:53.749Z",
+              "run_id": "run_20261203T195543Z_941122a7",
+              "sha256": "ff3d949738d369584898efd44a36a91ea34cf7c75a96725230354b142b90a4cb",
+              "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
+              "track": "canonical",
+              "verification_clock_basis": "VERIFIED_INTEGRITY_RECORD_OBSERVED_AT_AUDIT",
+              "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
+            },
+            {
+              "archive_identity_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
+              "bytes": 774440583,
+              "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
+              "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
+              "owner": "ncaam",
+              "parts": 2,
+              "return_created_at_utc": "2026-12-03T20:44:08.127Z",
+              "run_id": "run_20261203T195543Z_941122a7",
+              "sha256": "b1a87699aafd5b30f8a16b2aef6c3923a116b6191b02620414167cbf117ae40a",
+              "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
+              "track": "exploratory",
+              "verification_clock_basis": "VERIFIED_INTEGRITY_RECORD_OBSERVED_AT_AUDIT",
+              "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
+            }
+          ]
+        },
+        {
+          "both_track_returns_verified": true,
+          "completed_at_utc": "2026-12-04T09:22:13.829Z",
+          "evidence_sha256": "841f2e1f80e421b07b1f699137c04e735c6d4391d8d4e134f2d5c5ae67157ad7",
+          "fit_count_basis": "New scientific base fits recorded by this execution. Restored models and calibrations have separate counts.",
+          "new_calibrations": 729,
+          "new_scientific_fits": 1790,
+          "owner": "ncaam",
+          "owner_main_launched": true,
+          "release": "NCAA_V13_FRONTIER_R04",
+          "run_id": "run_20261203T225156Z_2d47e99f",
+          "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
+          "started_at_utc": "2026-12-03T22:51:56.919Z",
+          "status": "COMPLETED_VERIFIED",
+          "status_observed_at_utc": "2026-12-04T09:40:20+00:00",
+          "status_summary": "Men completed the finite registered tranche. Some fits failed and research remains open.",
+          "track_accounting": {
+            "canonical": {
+              "blocked": 0,
+              "calibration_cpu_seconds": 1.9642189390000213,
+              "completed": 1988,
+              "failed": 154,
+              "fit_cpu_seconds": 224950.809174325,
+              "new_calibrations": 496,
+              "new_fits": 1343,
+              "reused": 0,
+              "reused_calibration_components": 14,
+              "reused_model_components": 39
+            },
+            "exploratory": {
+              "blocked": 0,
+              "calibration_cpu_seconds": 0.4621378909999998,
+              "completed": 710,
+              "failed": 51,
+              "fit_cpu_seconds": 82346.544558147,
+              "new_calibrations": 233,
+              "new_fits": 447,
+              "reused": 0,
+              "reused_calibration_components": 0,
+              "reused_model_components": 14
+            }
+          },
+          "verified_returns": [
+            {
+              "bytes": 6556272677,
+              "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
+              "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
+              "owner": "ncaam",
+              "parts": 13,
+              "return_created_at_utc": "2026-12-04T09:38:08.529Z",
+              "run_id": "run_20261203T225156Z_2d47e99f",
+              "sha256": "23fc21c8f3d0e246baf7f3ae62ee717f36999282bbe283e548a75b64e6fa5016",
+              "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
+              "track": "canonical",
+              "verification_clock_basis": "DURABLE_POINTER_LAST_MODIFIED",
+              "verified_at_utc": "2026-12-04T09:40:20+00:00"
+            },
+            {
+              "bytes": 3016437238,
+              "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
+              "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
+              "owner": "ncaam",
+              "parts": 6,
+              "return_created_at_utc": "2026-12-04T09:48:22.800Z",
+              "run_id": "run_20261203T225156Z_2d47e99f",
+              "sha256": "e9a794b6fdcef3cfa6f1d3b0fff79e878cc205ad63bcfca467c96abc37db1d1e",
+              "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
+              "track": "exploratory",
+              "verification_clock_basis": "DURABLE_POINTER_LAST_MODIFIED",
+              "verified_at_utc": "2026-12-04T09:49:21+00:00"
+            }
+          ]
         }
       ],
       "historical_qualification": {
@@ -186,96 +330,27 @@
       },
       "label": "NCAA men",
       "latest_owner_attempt": {
-        "all_frontier_research_complete": false,
-        "both_track_returns_verified": true,
-        "completed_at_utc": "2026-12-03T20:41:02.480Z",
-        "evidence_sha256": "b254f2aafcf6903a81810378294cf7cb2c8b6bb7816ff29363e6927e61f877f6",
-        "execution_report_sha256": "95f07a48b62584d59d24a54db53e6af16fc40b9c3afe2fd829d0032c6cf46409",
-        "fit_count_basis": "COMPLETE_EXECUTION_REPORT_TRACK_ACCOUNTING",
-        "new_calibrations": 47,
-        "new_published_forecasts": 0,
-        "new_scientific_fits": 53,
-        "original_recovery_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
+        "both_track_returns_verified": false,
+        "completed_at_utc": null,
+        "evidence_sha256": "ae96767e71a0696d9242c45ab8e98985baf25187791baf5834b1ebd8f82397b9",
+        "fit_count_basis": "Most recent observed scientific heartbeat. Final execution receipt pending.",
+        "new_calibrations": 0,
+        "new_scientific_fits": 44,
         "owner": "ncaam",
         "owner_main_launched": true,
-        "release": "NCAA_V13_FRONTIER_R02",
-        "run_id": "run_20261203T195543Z_941122a7",
-        "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
-        "started_at_utc": "2026-12-03T19:55:43.456Z",
-        "status": "PARTIAL_RESUMABLE",
-        "status_observed_at_utc": "2026-12-03T21:50:53.613376+00:00",
-        "status_summary": "The resumable return records 53 scientific fits and 47 calibrations. The execution stopped at conditional scientific-fit acceptance boundaries. These fits do not establish qualified champions or new published forecasts.",
-        "stop_reasons": {
-          "canonical": "FAILED_CONDITIONAL_FIT_ACCEPTANCE",
-          "exploratory": "FAILED_CONDITIONAL_FIT_ACCEPTANCE"
-        },
-        "track_accounting": {
-          "canonical": {
-            "failed": 4,
-            "fit_cpu_seconds": 1962.059219372,
-            "new_calibrations": 47,
-            "new_fits": 39,
-            "reused": 0
-          },
-          "exploratory": {
-            "failed": 0,
-            "fit_cpu_seconds": 3609.053674112,
-            "new_calibrations": 0,
-            "new_fits": 14,
-            "reused": 0
-          }
-        },
-        "verified_returns": [
-          {
-            "archive_identity_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
-            "bytes": 871709263,
-            "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
-            "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
-            "owner": "ncaam",
-            "parts": 2,
-            "return_created_at_utc": "2026-12-03T20:42:53.749Z",
-            "run_id": "run_20261203T195543Z_941122a7",
-            "sha256": "ff3d949738d369584898efd44a36a91ea34cf7c75a96725230354b142b90a4cb",
-            "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
-            "track": "canonical",
-            "verification_clock_basis": "VERIFIED_INTEGRITY_RECORD_OBSERVED_AT_AUDIT",
-            "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
-          },
-          {
-            "archive_identity_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
-            "bytes": 774440583,
-            "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
-            "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
-            "owner": "ncaam",
-            "parts": 2,
-            "return_created_at_utc": "2026-12-03T20:44:08.127Z",
-            "run_id": "run_20261203T195543Z_941122a7",
-            "sha256": "b1a87699aafd5b30f8a16b2aef6c3923a116b6191b02620414167cbf117ae40a",
-            "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
-            "track": "exploratory",
-            "verification_clock_basis": "VERIFIED_INTEGRITY_RECORD_OBSERVED_AT_AUDIT",
-            "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
-          }
-        ]
+        "release": "NCAA_V13_FRONTIER_R05",
+        "run_id": "run_20261204T213552Z_25387db0",
+        "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
+        "started_at_utc": "2026-12-04T21:35:52+00:00",
+        "status": "RUNNING",
+        "status_observed_at_utc": "2026-12-04T21:45:58.645991+00:00",
+        "status_summary": "The owner launched R05. At the recorded observation, canonical fitting was active at stage 8 of 15. The heartbeat recorded 80 of 1,476 jobs resolved and 13 running.",
+        "verified_returns": []
       },
       "owner": "ncaam",
       "owner_command_delivered": true,
-      "owner_command_delivered_by_utc": "2026-12-03T21:39:08Z",
-      "predecessor_recovery": {
-        "actual_calibration_credit": 0,
-        "actual_new_fit_credit": 0,
-        "base_model_components": 53,
-        "calibrator_components": 47,
-        "completed_worker_envelopes_without_parent_commit": 0,
-        "model_deserializations": 0,
-        "original_indexes_unchanged": true,
-        "owner": "ncaam",
-        "receipt_sha256": "650bd00bb11a4508329b61a9751a2decec24dbf6d8bb9dbf29048eab652d3381",
-        "scope": "PREDECESSOR_COMPONENT_INTEGRITY_AND_STAGING_NOT_NEWEST_ATTEMPT_FIT_COUNT",
-        "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
-        "staging_is_not_actual_reuse": true,
-        "status": "PASS"
-      },
+      "owner_command_delivered_by_utc": "2026-12-04T21:31:30Z",
+      "predecessor_recovery": null,
       "qualification": {
         "calibrations": 17,
         "cleanup_contention": {
@@ -289,13 +364,13 @@
           "sustained_three_minute_capacity_proof_inferred": false
         },
         "exact_reuses": 3,
-        "fit_cpu_seconds": 181.748879398,
+        "fit_cpu_seconds": 231.60123102400007,
         "full_main_preparation": {
-          "current_rows": 2147,
+          "current_rows": 2164,
           "features": 204,
-          "frozen_feature_issue": "2026-12-03T21:28:31.838125Z",
+          "frozen_feature_issue": "2026-12-04T21:23:13.637518Z",
           "full_main_code_path": true,
-          "full_preparation_rows": 61991,
+          "full_preparation_rows": 62008,
           "historical_rows": 59844,
           "league": "ncaam",
           "owner_scientific_fit_credit": 0,
@@ -309,43 +384,43 @@
         "owner_scientific_fit_credit": 0,
         "peak_scientific_workers": 4,
         "publication_recovery_verified": true,
-        "qualified_at_utc": "2026-12-03T21:37:21.101Z",
-        "real_data_diagnostic_fits": 45,
-        "receipt_bytes": 98995,
-        "receipt_sha256": "199642c1571771945a93e73b8fe4979f27b52f719bc3b0696b0613563588c28c",
-        "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
+        "qualified_at_utc": "2026-12-04T21:30:07.759Z",
+        "real_data_diagnostic_fits": 48,
+        "receipt_bytes": 136633,
+        "receipt_sha256": "749b5ca3e58f39a9f7d8371970bd215b80e082c2b0fb1ad40849348ce1900a85",
+        "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "status": "PASS",
         "three_minute_occupancy_gate": "NOT_PROVEN",
         "verified_returns": [
           {
-            "bytes": 352812442,
+            "bytes": 309913750,
             "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
             "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
             "parts": 1,
-            "sha256": "7a37b7fc00e4a8ba180c247856a49edf7a0b53dffc3f5d1027632a675967e8c6",
+            "sha256": "7d2977672e036f4c6d81443ca0ce6c1c561a8deb4491f89312874527d805da97",
             "track": "canonical"
           },
           {
-            "bytes": 338588570,
+            "bytes": 293931639,
             "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
             "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
             "parts": 1,
-            "sha256": "00b81a3922dc6eb4dc6ed53c85542072257072087326235b2b844883e1ca9bf0",
+            "sha256": "393921b213b8564eb488b9b36840fd869238a7913fd1880e7fd17ca746571b2f",
             "track": "exploratory"
           }
         ],
-        "worker_cpu_seconds": 280.13419475800004
+        "worker_cpu_seconds": 342.06402641600005
       },
       "registered_campaign": {
         "all_catalog_views_claimed_in_each_track": false,
-        "asof_utc": "2026-12-03T21:28:31.838125+00:00",
+        "asof_utc": "2026-12-04T21:23:13.637518+00:00",
         "calibration_status": "DEFERRED_WAITING_AUTHENTIC_OOF_PREDICTION_PINS",
         "calibrator_task_ids_materialized": 0,
-        "canonical_contexts": 1536,
-        "cataloged_feature_views": 24,
-        "direct_market_contexts": 0,
-        "direct_market_status": "BLOCKED_NO_AUTHENTIC_CONTRACT_ROWS",
-        "distinct_training_contexts": 44,
+        "canonical_contexts": 1476,
+        "cataloged_feature_views": 25,
+        "direct_market_contexts": 68,
+        "direct_market_status": "REGISTERED_AUTHENTIC_CONTRACT_CLASSIFIERS",
+        "distinct_training_contexts": 50,
         "exploratory_contexts": 512,
         "feature_candidates": 4096,
         "main_launch_must_refresh_and_reregister": true,
@@ -374,12 +449,12 @@
         "new_calibration_credit": 0,
         "new_fit_credit": 0,
         "owner": "ncaam",
-        "qualification_receipt_sha256": "199642c1571771945a93e73b8fe4979f27b52f719bc3b0696b0613563588c28c",
-        "receipt_bytes": 15109,
-        "receipt_sha256": "e4a07098c1197a61bdab2b269c44e9e315a1e2e2c17cd6cbed8397f9e1853a6c",
-        "recipe_descriptors": 750,
-        "recipes_with_contexts": 256,
-        "registered_contexts": 2048,
+        "qualification_receipt_sha256": "749b5ca3e58f39a9f7d8371970bd215b80e082c2b0fb1ad40849348ce1900a85",
+        "receipt_bytes": 19398,
+        "receipt_sha256": "d5c0f3873c035c1f41ace4bef526e89e7ee8af33dd22606aec9f43f5138744ea",
+        "recipe_descriptors": 786,
+        "recipes_with_contexts": 276,
+        "registered_contexts": 1988,
         "source_family_gaps": [
           "roster",
           "market",
@@ -389,17 +464,16 @@
         "source_feature_columns": 204,
         "source_population_is_official_complete": false,
         "source_qualification": "unqualified_reconstruction",
-        "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
+        "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "status": "REGISTERED_NOT_EXECUTED"
       }
     },
     "ncaaw": {
       "campaign": {
-        "asof_utc": "2026-12-03T21:50:53.613376+00:00",
+        "asof_utc": "2026-12-04T21:45:58.645991+00:00",
         "main_runs": 0,
-        "observation_evidence_sha256": "b254f2aafcf6903a81810378294cf7cb2c8b6bb7816ff29363e6927e61f877f6",
         "owner_scientific_fit_credit": 0,
-        "release": "NCAA_V13_FRONTIER_R04",
+        "release": "NCAA_V13_FRONTIER_R05",
         "result_receipt_available": false,
         "status": "AWAITING_OWNER_LAUNCH"
       },
@@ -433,7 +507,7 @@
       },
       "forecasts": {
         "new_forecasts": 0,
-        "status": "FRESH_FORECASTS_PENDING_OWNER_CAMPAIGN"
+        "status": "NO_R05_OWNER_CAMPAIGN_FORECASTS_IN_THIS_PUBLIC_SNAPSHOT"
       },
       "historical_owner_attempts": [
         {
@@ -512,6 +586,64 @@
               "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
             }
           ]
+        },
+        {
+          "all_frontier_research_complete": false,
+          "both_track_returns_verified": true,
+          "completed_at_utc": "2026-12-03T20:58:22.199Z",
+          "evidence_sha256": "b254f2aafcf6903a81810378294cf7cb2c8b6bb7816ff29363e6927e61f877f6",
+          "execution_report_sha256": "865682b15f2c07f1b2425e56d1b5b9500cd5167037af57989c4fb343f108c390",
+          "failure_code": "SHARED_COORDINATOR_LOCK_TIMEOUT",
+          "failure_summary": "The shared worker coordinator timed out while unregistering a worker. Both track returns passed local integrity and durable readback checks. A complete final fit count is unavailable in the captured execution report.",
+          "fit_count_basis": "NO_COMPLETE_EXECUTION_SCIENCE_SUMMARY",
+          "last_captured_occupancy_phase": {
+            "durably_completed_new_fits": 0,
+            "scope": "CAPTURED_PHASE_ONLY_NOT_A_COMPLETE_RUN_FIT_COUNT"
+          },
+          "new_calibrations": null,
+          "new_published_forecasts": 0,
+          "new_scientific_fits": null,
+          "original_recovery_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
+          "owner": "ncaaw",
+          "owner_main_launched": true,
+          "release": "NCAA_V13_FRONTIER_R02",
+          "run_id": "run_20261203T205244Z_b1d5a3f1",
+          "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
+          "started_at_utc": "2026-12-03T20:52:44.834Z",
+          "status": "FAILED_RESUMABLE",
+          "status_observed_at_utc": "2026-12-03T21:50:53.613376+00:00",
+          "verified_returns": [
+            {
+              "archive_identity_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
+              "bytes": 1159346099,
+              "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
+              "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
+              "owner": "ncaaw",
+              "parts": 3,
+              "return_created_at_utc": "2026-12-03T21:00:15.961Z",
+              "run_id": "run_20261203T205244Z_b1d5a3f1",
+              "sha256": "98192a125457f7dcf4e302d60d7620d689a8ea045bb197874bd5edcb2a2d4ed3",
+              "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
+              "track": "canonical",
+              "verification_clock_basis": "VERIFIED_INTEGRITY_RECORD_OBSERVED_AT_AUDIT",
+              "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
+            },
+            {
+              "archive_identity_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
+              "bytes": 684723922,
+              "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
+              "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
+              "owner": "ncaaw",
+              "parts": 2,
+              "return_created_at_utc": "2026-12-03T21:01:28.703Z",
+              "run_id": "run_20261203T205244Z_b1d5a3f1",
+              "sha256": "64ac0ae59e04db27ea76a55aff37f5e2b41af44778016d2ac9b68c84627ea6fd",
+              "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
+              "track": "exploratory",
+              "verification_clock_basis": "VERIFIED_INTEGRITY_RECORD_OBSERVED_AT_AUDIT",
+              "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
+            }
+          ]
         }
       ],
       "historical_qualification": {
@@ -531,81 +663,68 @@
       },
       "label": "NCAA women",
       "latest_owner_attempt": {
-        "all_frontier_research_complete": false,
-        "both_track_returns_verified": true,
-        "completed_at_utc": "2026-12-03T20:58:22.199Z",
-        "evidence_sha256": "b254f2aafcf6903a81810378294cf7cb2c8b6bb7816ff29363e6927e61f877f6",
-        "execution_report_sha256": "865682b15f2c07f1b2425e56d1b5b9500cd5167037af57989c4fb343f108c390",
-        "failure_code": "SHARED_COORDINATOR_LOCK_TIMEOUT",
-        "failure_summary": "The shared worker coordinator timed out while unregistering a worker. Both track returns passed local integrity and durable readback checks. A complete final fit count is unavailable in the captured execution report.",
-        "fit_count_basis": "NO_COMPLETE_EXECUTION_SCIENCE_SUMMARY",
-        "last_captured_occupancy_phase": {
-          "durably_completed_new_fits": 0,
-          "scope": "CAPTURED_PHASE_ONLY_NOT_A_COMPLETE_RUN_FIT_COUNT"
-        },
-        "new_calibrations": null,
-        "new_published_forecasts": 0,
-        "new_scientific_fits": null,
-        "original_recovery_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
+        "both_track_returns_verified": false,
+        "completed_at_utc": "2026-12-04T20:08:04.642Z",
+        "evidence_sha256": "857b87727258ebbfe18fa16d1efa712f8923523c83a2628a2d4264a66213a632",
+        "fit_count_basis": "New scientific base fits recorded by this execution. Restored models and calibrations have separate counts.",
+        "new_calibrations": 46,
+        "new_scientific_fits": 9,
         "owner": "ncaaw",
         "owner_main_launched": true,
-        "release": "NCAA_V13_FRONTIER_R02",
-        "run_id": "run_20261203T205244Z_b1d5a3f1",
-        "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
-        "started_at_utc": "2026-12-03T20:52:44.834Z",
-        "status": "FAILED_RESUMABLE",
-        "status_observed_at_utc": "2026-12-03T21:50:53.613376+00:00",
+        "release": "NCAA_V13_FRONTIER_R04",
+        "run_id": "run_20261204T193014Z_dec061b7",
+        "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
+        "started_at_utc": "2026-12-04T19:30:14.393Z",
+        "status": "PARTIAL_RESUMABLE",
+        "status_observed_at_utc": "2026-12-04T20:11:35+00:00",
+        "status_summary": "Women stopped at the real-work acceptance gate. Its newest canonical archive contains both scientific boards. A separate exploratory return for this run was unavailable.",
+        "track_accounting": {
+          "canonical": {
+            "blocked": 0,
+            "calibration_cpu_seconds": 0.15835318299999912,
+            "completed": 272,
+            "failed": 0,
+            "fit_cpu_seconds": 11368.687600501,
+            "new_calibrations": 44,
+            "new_fits": 9,
+            "reused": 48,
+            "reused_calibration_components": 28,
+            "reused_model_components": 71
+          },
+          "exploratory": {
+            "blocked": 0,
+            "calibration_cpu_seconds": 0.0027911869999999173,
+            "completed": 382,
+            "failed": 38,
+            "fit_cpu_seconds": 0.0,
+            "new_calibrations": 2,
+            "new_fits": 0,
+            "reused": 0,
+            "reused_calibration_components": 12,
+            "reused_model_components": 352
+          }
+        },
         "verified_returns": [
           {
-            "archive_identity_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
-            "bytes": 1159346099,
+            "bytes": 1593374527,
             "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
             "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
             "owner": "ncaaw",
             "parts": 3,
-            "return_created_at_utc": "2026-12-03T21:00:15.961Z",
-            "run_id": "run_20261203T205244Z_b1d5a3f1",
-            "sha256": "98192a125457f7dcf4e302d60d7620d689a8ea045bb197874bd5edcb2a2d4ed3",
-            "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
+            "return_created_at_utc": "2026-12-04T20:10:57.434Z",
+            "run_id": "run_20261204T193014Z_dec061b7",
+            "sha256": "f78eb61e8a699e1cd67ab8af8e44979752c14e0fe17d43b3461d55dea716aabe",
+            "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
             "track": "canonical",
-            "verification_clock_basis": "VERIFIED_INTEGRITY_RECORD_OBSERVED_AT_AUDIT",
-            "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
-          },
-          {
-            "archive_identity_evidence_sha256": "e514b27febb8235509fd5e3952d01702d09552f620c245336c6876af8df276b8",
-            "bytes": 684723922,
-            "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
-            "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
-            "owner": "ncaaw",
-            "parts": 2,
-            "return_created_at_utc": "2026-12-03T21:01:28.703Z",
-            "run_id": "run_20261203T205244Z_b1d5a3f1",
-            "sha256": "64ac0ae59e04db27ea76a55aff37f5e2b41af44778016d2ac9b68c84627ea6fd",
-            "source_sha256": "edce38ae1b2109d517256fe688df3508c521f175e82854594b00573510cfd7cc",
-            "track": "exploratory",
-            "verification_clock_basis": "VERIFIED_INTEGRITY_RECORD_OBSERVED_AT_AUDIT",
-            "verified_at_utc": "2026-12-03T21:13:30.970045+00:00"
+            "verification_clock_basis": "DURABLE_POINTER_LAST_MODIFIED",
+            "verified_at_utc": "2026-12-04T20:11:35+00:00"
           }
         ]
       },
       "owner": "ncaaw",
       "owner_command_delivered": true,
-      "owner_command_delivered_by_utc": "2026-12-03T21:50:24Z",
-      "predecessor_recovery": {
-        "actual_calibration_credit": 0,
-        "actual_new_fit_credit": 0,
-        "base_model_components": 60,
-        "calibrator_components": 0,
-        "completed_worker_envelopes_without_parent_commit": 10,
-        "model_deserializations": 0,
-        "original_indexes_unchanged": true,
-        "owner": "ncaaw",
-        "receipt_sha256": "666e919ce5be122ebb151c9a60a62f5d150868b0918d77216c781ba41f79188f",
-        "scope": "PREDECESSOR_COMPONENT_INTEGRITY_AND_STAGING_NOT_NEWEST_ATTEMPT_FIT_COUNT",
-        "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
-        "staging_is_not_actual_reuse": true,
-        "status": "PASS"
-      },
+      "owner_command_delivered_by_utc": "2026-12-04T21:46:00Z",
+      "predecessor_recovery": null,
       "qualification": {
         "calibrations": 17,
         "cleanup_contention": {
@@ -619,13 +738,13 @@
           "sustained_three_minute_capacity_proof_inferred": false
         },
         "exact_reuses": 3,
-        "fit_cpu_seconds": 168.95341967799996,
+        "fit_cpu_seconds": 238.970898944,
         "full_main_preparation": {
-          "current_rows": 2069,
+          "current_rows": 2083,
           "features": 204,
-          "frozen_feature_issue": "2026-12-03T21:40:16.393279Z",
+          "frozen_feature_issue": "2026-12-04T21:33:47.249339Z",
           "full_main_code_path": true,
-          "full_preparation_rows": 59325,
+          "full_preparation_rows": 59339,
           "historical_rows": 57256,
           "league": "ncaaw",
           "owner_scientific_fit_credit": 0,
@@ -639,43 +758,43 @@
         "owner_scientific_fit_credit": 0,
         "peak_scientific_workers": 4,
         "publication_recovery_verified": true,
-        "qualified_at_utc": "2026-12-03T21:48:41.255Z",
-        "real_data_diagnostic_fits": 45,
-        "receipt_bytes": 97550,
-        "receipt_sha256": "bed720ff4b24bc19ca38c08811e311301df925c13dc29e12b2bc87608a80c453",
-        "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
+        "qualified_at_utc": "2026-12-04T21:45:00.508Z",
+        "real_data_diagnostic_fits": 48,
+        "receipt_bytes": 158396,
+        "receipt_sha256": "49af12ae2befc1e6cbf8b98e89143737452a70fe86d8d5b10ea8f76b19c5628b",
+        "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "status": "PASS",
         "three_minute_occupancy_gate": "NOT_PROVEN",
         "verified_returns": [
           {
-            "bytes": 320152488,
+            "bytes": 292382782,
             "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
             "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
             "parts": 1,
-            "sha256": "c384c9051d494976ae2a4bd639721fda9409f3f41041ff118a559d284a5b0f12",
+            "sha256": "f62a962817c2c2f50f7e226f3ca00d643afa8a7a44ee3ebc25b0e664eaa8aedd",
             "track": "canonical"
           },
           {
-            "bytes": 306548523,
+            "bytes": 277021710,
             "durable_integrity": "ALL_PARTS_READBACK_VERIFIED",
             "local_integrity": "VERIFIED_MEMBER_SHA_CRC_ORDERED_RECONSTRUCTION",
             "parts": 1,
-            "sha256": "e9a85c7fa7b0bf8360d39a35706282351f38d72a63b55a228f1a9af79fe7d151",
+            "sha256": "aefddc07b1da5eb09e8518008aab2ca86e6a7baa6ae2cc5661ee8c5658306e98",
             "track": "exploratory"
           }
         ],
-        "worker_cpu_seconds": 259.631117738
+        "worker_cpu_seconds": 366.026228273
       },
       "registered_campaign": {
         "all_catalog_views_claimed_in_each_track": false,
-        "asof_utc": "2026-12-03T21:40:16.393279+00:00",
+        "asof_utc": "2026-12-04T21:33:47.249339+00:00",
         "calibration_status": "DEFERRED_WAITING_AUTHENTIC_OOF_PREDICTION_PINS",
         "calibrator_task_ids_materialized": 0,
-        "canonical_contexts": 1536,
-        "cataloged_feature_views": 21,
-        "direct_market_contexts": 0,
-        "direct_market_status": "BLOCKED_NO_AUTHENTIC_CONTRACT_ROWS",
-        "distinct_training_contexts": 44,
+        "canonical_contexts": 1476,
+        "cataloged_feature_views": 22,
+        "direct_market_contexts": 68,
+        "direct_market_status": "REGISTERED_AUTHENTIC_CONTRACT_CLASSIFIERS",
+        "distinct_training_contexts": 50,
         "exploratory_contexts": 512,
         "feature_candidates": 4096,
         "main_launch_must_refresh_and_reregister": true,
@@ -704,12 +823,12 @@
         "new_calibration_credit": 0,
         "new_fit_credit": 0,
         "owner": "ncaaw",
-        "qualification_receipt_sha256": "bed720ff4b24bc19ca38c08811e311301df925c13dc29e12b2bc87608a80c453",
-        "receipt_bytes": 15042,
-        "receipt_sha256": "f788691f06d0ea9a1686276a52b1b23cf50cca7f3e2ae6d5fa3df09a90836d2f",
-        "recipe_descriptors": 660,
-        "recipes_with_contexts": 256,
-        "registered_contexts": 2048,
+        "qualification_receipt_sha256": "49af12ae2befc1e6cbf8b98e89143737452a70fe86d8d5b10ea8f76b19c5628b",
+        "receipt_bytes": 19403,
+        "receipt_sha256": "6b4a6f66aa13e9ef4e7b7a230004ca79fc6c073026b0eb1764e3bee57d635dda",
+        "recipe_descriptors": 696,
+        "recipes_with_contexts": 276,
+        "registered_contexts": 1988,
         "source_family_gaps": [
           "player_rotation",
           "roster",
@@ -719,64 +838,17 @@
         "source_feature_columns": 204,
         "source_population_is_official_complete": false,
         "source_qualification": "unqualified_reconstruction",
-        "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
+        "source_sha256": "bcb21ed1a35553f341e9c0965f715d2bd957f8598cb4c0597049aac562db90a0",
         "status": "REGISTERED_NOT_EXECUTED"
       }
     }
   },
-  "prepared_at_pacific": "2026-12-03T13:50:53.613376-08:00",
-  "prepared_research_scope": {
-    "all_features_or_models_exhausted": false,
-    "base_objectives": [
-      "win",
-      "margin",
-      "total",
-      "away_score",
-      "home_score"
-    ],
-    "canonical_fit_context_budget": 1536,
-    "deferred_branches": [
-      "Quantile, joint-score and possession-distribution models beyond this tranche"
-    ],
-    "exploratory_fit_context_budget": 512,
-    "maximum_calibration_contexts_per_track": 512,
-    "maximum_compute_cost_usd": 200,
-    "maximum_feature_candidates": 4096,
-    "maximum_new_fit_contexts_per_owner": 2048,
-    "maximum_wall_minutes": 1440,
-    "maximum_workers": 42,
-    "receipt_sha256": "47a309d97047c57a4244a3f757cf3c07a6ae6b7055556309e6c91e0db89be633",
-    "registered_estimator_families": [
-      "linear",
-      "hist_gradient",
-      "extra_trees",
-      "random_forest",
-      "xgboost",
-      "lightgbm",
-      "catboost",
-      "spline_gam",
-      "pytorch",
-      "tensorflow"
-    ],
-    "scientific_fit_credit": 0,
-    "source_bytes": 79449012,
-    "source_dependent_branches": [
-      "Authentic player and lineup histories required before corresponding models can run",
-      "Recruiting, transfer and coaching features require measured source coverage",
-      "Direct market classifiers require authentic eligible contract rows"
-    ],
-    "source_sha256": "b205898bd0a38ad208af8c549d641549663289c32847cb50b35c52a26e591785",
-    "status": "SEALED_SOURCE_DEFAULTS_NOT_COMPLETED_RESEARCH",
-    "training_windows": [
-      "all_available",
-      "since_2020_21",
-      "last_four_seasons"
-    ]
-  },
+  "prepared_at_pacific": "2026-12-04T13:45:58.645991-08:00",
+  "prepared_research_scope": null,
   "product": "Spread & Totals",
   "publication": {
-    "last_verified_hosted_source_commit": "9ac08b97abd3822c25a86e8afaf539a06b681245",
-    "last_verified_hosted_version": 64,
+    "last_verified_hosted_source_commit": "abe589d942d6a4b9103da932c269659b870e6c80",
+    "last_verified_hosted_version": 65,
     "live_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
     "main_branch_changed": null,
     "receipt_scope": "Actual GitHub/source and hosted deployment receipts are recorded separately from these prepared bytes.",
@@ -784,8 +856,8 @@
     "status": "PREPARED_ARTIFACT_PUBLICATION_RECEIPTS_EXTERNAL"
   },
   "qualification_scope": "Owner-specific source-bound native receipts; engineering qualification and owner research remain separate.",
-  "readiness": "QUALIFIED_AWAITING_OWNER_LAUNCH",
-  "release": "NCAA_V13_FRONTIER_R04",
+  "readiness": "QUALIFIED_OWNER_EXECUTION_AVAILABLE",
+  "release": "NCAA_V13_FRONTIER_R05",
   "release_history": [
     {
       "disposition": "WITHDRAWN",
@@ -796,6 +868,17 @@
       "disposition": "NOT_RELEASED",
       "reason": "A later actual-owner coordinator failure requires a correction and fresh qualification of the replacement source.",
       "release": "NCAA_V13_FRONTIER_R03"
+    },
+    {
+      "disposition": "SUPERSEDED_WITH_SCIENTIFIC_OUTPUT_RETAINED",
+      "reason": "Men completed its finite tranche. Women produced a partial verified canonical return.",
+      "release": "NCAA_V13_FRONTIER_R04"
+    },
+    {
+      "disposition": "SUPERSEDED_BEFORE_OWNER_COMMAND",
+      "reason": "The first native qualification attempts stopped at neural-worker memory admission. The replacement source qualified two fresh neural workers in both import orders.",
+      "release": "NCAA_V13_FRONTIER_R05",
+      "source_sha256": "f23d1bb1da13a8c18af15dc04020571a721485f6d179851a4ce498af3bfbb298"
     }
   ],
   "saved_board": {

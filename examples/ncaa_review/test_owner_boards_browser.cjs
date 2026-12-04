@@ -7,7 +7,7 @@ const status=JSON.parse(fs.readFileSync(path.join(docs,'owner_execution_status.j
 const board=status.observed_board||status.saved_board;
 const raw=fs.readFileSync(path.join(docs,board.path));
 assert.equal(raw.length,board.bytes);assert.equal(createHash('sha256').update(raw).digest('hex'),board.sha256);
-const data=JSON.parse(raw);
+const data=JSON.parse(board.encoding==='gzip'?require('node:zlib').gunzipSync(raw):raw);
 const output=process.env.DASHBOARD_SCREENSHOTS||path.join(root,'.qa/owner-browser');fs.mkdirSync(output,{recursive:true});
 const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png'};
 const server=http.createServer((req,res)=>{
@@ -47,6 +47,23 @@ const server=http.createServer((req,res)=>{
     assert.equal(await page.locator('#cards > article.card').count(),1);
     assert.equal(await page.locator('#cards [data-card]').first().getAttribute('data-card'),String(last.event_id));
     await page.locator('#search').fill('');
+    if(data.research_summary){
+     await page.locator('#view').selectOption('replays');
+     const r=rows.filter(x=>x.research_context?.r04_replay);
+     assert.equal(await page.locator('#cards > article.card').count(),Math.min(18,r.length));
+     if(r.length)assert.match(await page.locator('#cards').innerText(),/R04 completed-game replay/);
+     const withConference=r.find(x=>x.research_context?.home_conference);if(withConference){
+      const value=withConference.research_context.home_conference;await page.locator('#conference').selectOption(value);
+      const subset=r.filter(g=>[g.research_context?.home_conference,g.research_context?.away_conference].includes(value));
+      assert.match(await page.locator('#count').innerText(),new RegExp(subset.length.toLocaleString('en-US')+' games'));
+      await page.locator('#conference').selectOption('');
+     }
+     await page.locator('#view').selectOption('issued');
+     const issued=rows.filter(x=>x.research_context?.pregame_issue?.as_issued);
+     assert.equal(await page.locator('#forecast-count').innerText(),issued.length.toLocaleString('en-US'));
+     if(issued.length)assert.match(await page.locator('#cards').innerText(),/Pregame research issue/);
+     assert.match(await page.locator('#owner-research-summary').innerText(),/2026–27 replay/);
+    }
     if(status.observed_board){await page.locator('#view').selectOption('source_inventory');
      assert.match(await page.locator('#count').innerText(),new RegExp(inventory.length.toLocaleString('en-US')+' unresolved source observations'));
      assert.equal(await page.locator('#cards > article.card').count(),Math.min(18,inventory.length));
