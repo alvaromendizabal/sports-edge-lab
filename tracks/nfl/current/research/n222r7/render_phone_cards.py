@@ -33,7 +33,7 @@ def render(data,i):
    else:line=test
   if line:text(x,y,line,size,color,bold);y+=round(size*leading)
   return y
- text(56,38,'SPORTS EDGE LAB / NFL',22,TEAL,True);text(862,38,'SHARE CARD',22,MUTED,True)
+ text(56,38,'SPORTS EDGE LAB / NFL',22,TEAL,True);text(862,38,'for sharing',22,MUTED,True)
  text(52,90,'Week 13.',84,INK,True);text(52,181,'Game notes.',84,INK,True)
  text(727,155,'DECEMBER 2, 2026',22,TEAL,True);text(717,191,'DECEMBER 3–7 SLATE',21,MUTED)
  d.rounded_rectangle((56,300,1024,360),radius=10,fill='#10292c',outline=LINE,width=2)

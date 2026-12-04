@@ -37,7 +37,7 @@ function verifyEvidence(evidence) {
   const fresh = evidence.forecast_freshness;
   assert.equal(fresh.current_predictions_refreshed, false);
   assert.equal(fresh.prices_live, false);
-  assert.deepEqual([fresh.new_forecast_count, fresh.new_share_cards_game_picks, fresh.new_circa_recommendations], [0, 0, 0]);
+  assert.deepEqual([fresh.new_forecast_count, fresh.new_Shareable_game_picks, fresh.new_circa_recommendations], [0, 0, 0]);
   assert.equal(fresh.linked_boards, 'ARCHIVED_R8_REPLAYS_ORIGINAL_CLOCKS');
   const science = evidence.scientific_status;
   assert.equal(science.new_R13_owner_results, false);
@@ -86,7 +86,9 @@ async function verify({browser, output, url = null, reportLabel = 'n222r13-sourc
         const response = await page.goto(target, {waitUntil:'load'});
         assert.equal(response.status(), 200, `${width}: readiness page HTTP status`);
         assert.equal(new URL(page.url()).origin, origin);
-        const evidenceResponse = await context.request.get(new URL(route + 'evidence.json', target).href);
+        // Retry only connection resets on these idempotent reads. HTTP failures
+        // and every origin, content, and hash assertion below remain fatal.
+        const evidenceResponse = await context.request.get(new URL(route + 'evidence.json', target).href, {maxRetries:2});
         assert.equal(evidenceResponse.status(), 200);
         assert.equal(new URL(evidenceResponse.url()).origin, origin);
         const evidence = verifyEvidence(await evidenceResponse.json());
@@ -137,7 +139,7 @@ async function verify({browser, output, url = null, reportLabel = 'n222r13-sourc
         await image.scrollIntoViewIfNeeded();
         await image.evaluate(e => e.decode());
         assert.deepEqual(await image.evaluate(e => [e.naturalWidth,e.naturalHeight]), [1080,1600]);
-        const imageResponse = await context.request.get(new URL(route + 'status-card.png', target).href);
+        const imageResponse = await context.request.get(new URL(route + 'status-card.png', target).href, {maxRetries:2});
         assert.equal(imageResponse.status(), 200);
         assert.equal(new URL(imageResponse.url()).origin, origin);
         assert.equal(digest(await imageResponse.body()), digest(fs.readFileSync(path.join(__dirname,'status-card.png'))));

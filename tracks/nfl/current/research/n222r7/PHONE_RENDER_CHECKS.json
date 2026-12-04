@@ -9,7 +9,7 @@
         1920
       ],
       "games": 2,
-      "sha256": "63ec6cca558cea32c3db3d35590468f4aac5d482eff3bc3eabbabdd3a859f1c3"
+      "sha256": "f175a2d71912fff025de2751b4ca6d11a0c4053f3596ef1186f8f2cf4eb1c4ce"
     },
     {
       "file": "week13-r7-02.png",
@@ -18,7 +18,7 @@
         1920
       ],
       "games": 2,
-      "sha256": "bcce1d799178fae1f8e3d36da5a11bb02f06209f1e7493143cdeccca756707bf"
+      "sha256": "a36795276d673cf1679b8e81e9757646b67dd470e0c425dd53275d60b410b228"
     },
     {
       "file": "week13-r7-03.png",
@@ -27,7 +27,7 @@
         1920
       ],
       "games": 2,
-      "sha256": "886ce24f7da9d2509cf6d227af69265654d38c961ee8aff05a44add41fc181b8"
+      "sha256": "cbe22c0195baf7a438c3892ca13c065b617e980f33cd807148646a15af2e7d87"
     },
     {
       "file": "week13-r7-04.png",
@@ -36,7 +36,7 @@
         1920
       ],
       "games": 2,
-      "sha256": "e91050e95f2a785be27e592d2de513ea86ad997bab773f63734c0683704d6271"
+      "sha256": "e63de5868c13f4ea67b5e6a4a620e9575647e9455e616c53d1c9fe132c1fabe0"
     },
     {
       "file": "week13-r7-05.png",
@@ -45,7 +45,7 @@
         1920
       ],
       "games": 2,
-      "sha256": "2ad121d7ba538cefa100e22edf857f8121eb5cc367752091cc5581c5d9f4c0ae"
+      "sha256": "b766a86b7ecd2bd4b6331c61b3986a1cbf4808650f89d4fbd99b7de7d15c0633"
     },
     {
       "file": "week13-r7-06.png",
@@ -54,7 +54,7 @@
         1920
       ],
       "games": 2,
-      "sha256": "3038e51c0c079b1b2690723a34c0651199448b65698c06a5e51eab3ed319e270"
+      "sha256": "79b2fabe0eb6183526b9f2402e7822f21e636beaaa79e57b4c09109140fc6ec7"
     },
     {
       "file": "week13-r7-07.png",
@@ -63,7 +63,7 @@
         1920
       ],
       "games": 2,
-      "sha256": "76f163a91fffdc316160d3415cd4e115f0057af84112dad842efa7c8beab8470"
+      "sha256": "ed962efb7f32ca84ff7958354b0b8ec2b266935ea219d65d35b133aecc388b85"
     }
   ],
   "all_games_retained": 14,

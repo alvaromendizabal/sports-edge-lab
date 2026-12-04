@@ -47,9 +47,9 @@
         "url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/evidence.json",
         "status": 200,
         "content_type": "application/json",
-        "bytes": 2398,
+        "bytes": 2391,
         "exact_local_bytes": true,
-        "sha256": "fc7d21f34850f6f8d9f1ee33f1f67f93238e0bc656f38377791e07aaba5e9184"
+        "sha256": "e1f94337e9d3e2636cd203c0248557d884e7365cad6784ed7caf789b5d5a8e3c"
       },
       {
         "url": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/status-card.png",
@@ -65,14 +65,14 @@
     {
       "path": "research/n222r13/index.html",
       "source_path": "research/n222r13/index.html.txt",
-      "bytes": 12695,
-      "sha256": "e8958a61581a8832cff4705f167b85d17c10b65f67e03309e2b7995f19809d59"
+      "bytes": 12688,
+      "sha256": "ea4c9de400c5dd3a5568fa2ff5f6a3a4565533f4a5a97b7eb8bd7010e82326da"
     },
     {
       "path": "research/n222r13/evidence.json",
       "source_path": "research/n222r13/evidence.json",
-      "bytes": 2398,
-      "sha256": "fc7d21f34850f6f8d9f1ee33f1f67f93238e0bc656f38377791e07aaba5e9184"
+      "bytes": 2391,
+      "sha256": "e1f94337e9d3e2636cd203c0248557d884e7365cad6784ed7caf789b5d5a8e3c"
     },
     {
       "path": "research/n222r13/status-card.png",

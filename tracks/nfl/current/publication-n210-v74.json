@@ -2596,9 +2596,9 @@
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n208/share-cards.css",
-        "bytes": 2815,
-        "sha256": "6858185703567a6fff763d2af5769c79449f2d5a008a9764978ef84f58ae7a96",
+        "path": "week-12-field-notes/n208/shareable.css",
+        "bytes": 2808,
+        "sha256": "ebe957f043b6c875e3cd86de06f027b17054f02f9a1b6b10f929fbd8ecf40d47",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2615,8 +2615,8 @@
       },
       {
         "path": "week-12-field-notes/n208/results.json",
-        "bytes": 5800,
-        "sha256": "6256e8c12937048ca8ca3a813038eb0141d31c748a6b2e20ccb51b579ad032cc",
+        "bytes": 5793,
+        "sha256": "27611bb1376f8007125e714195a066df61664d02d851a1ae6f8e67a6204354a6",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
@@ -2663,14 +2663,14 @@
       },
       {
         "path": "week-12-field-notes/n209/index.html",
-        "bytes": 126898,
-        "sha256": "dba87271253652d4f76b94ef8c3f49c4fcda59aff737f9e82912af94298adb12",
+        "bytes": 126874,
+        "sha256": "ab438b42e32b12b7a18647caaa1590720b4d5ef0240fc3fb24e9459bf97559ca",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {
-        "path": "week-12-field-notes/n209/share-cards.css",
-        "bytes": 2815,
-        "sha256": "6858185703567a6fff763d2af5769c79449f2d5a008a9764978ef84f58ae7a96",
+        "path": "week-12-field-notes/n209/shareable.css",
+        "bytes": 2808,
+        "sha256": "ebe957f043b6c875e3cd86de06f027b17054f02f9a1b6b10f929fbd8ecf40d47",
         "verification": "AWAITING_DEPLOYED_HTTP_CHECK"
       },
       {

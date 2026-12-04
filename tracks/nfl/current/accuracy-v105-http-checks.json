@@ -1,0 +1,426 @@
+{
+  "checked": 70,
+  "all_source_content_verified": true,
+  "checks": [
+    {
+      "path": "index.html",
+      "http": 200,
+      "source_sha256": "72cfddcb27b53e178b342fb0406f27bba7ba26b15a9eef7572db2d52978362ba",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/accuracy-20261204/data.json",
+      "http": 200,
+      "source_sha256": "858042259bc2a034fba5ef962dbc6f7568146fe3070aa13bd346807aa643388b",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/accuracy-20261204/games.csv",
+      "http": 200,
+      "source_sha256": "1ae30e71170c793bd08a6b63abfeb10b41ae13fece6a0357f9dc9fa1438b76a8",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/accuracy-20261204/index.html",
+      "http": 200,
+      "source_sha256": "1a30151ddcfb4444de45059d25f5d2b814faabd9a56c6b96813f6ed1a95932f4",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/accuracy-20261204/replay-180.csv",
+      "http": 200,
+      "source_sha256": "a1acdea90d52ce76057c1713ad9227aa228215ecf0eb6b9788df67d6f45cfa93",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/accuracy-20261204/replay-180.html",
+      "http": 200,
+      "source_sha256": "c8133411e3379012ce050c907a9be376ea5dd8bb49734d528653bbc649c185f5",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/accuracy-20261204/replay-180.json",
+      "http": 200,
+      "source_sha256": "4fb1142c531bd55dc39b6558c521f50c043e0133dc2891fc21fa03d9339269e8",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r13/evidence.json",
+      "http": 200,
+      "source_sha256": "37a2cea69458e70435f4d37cbf5a1181e1856bb0be3f8a4ab372f2d18ffb03cd",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r13/index.html",
+      "http": 200,
+      "source_sha256": "d9485ff35b995f245a1f9976c985bdeb033ef3fe67d5df73b545d7488e2300bc",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/n222r7/PHONE_RENDER_CHECKS.json",
+      "http": 200,
+      "source_sha256": "f077771b86664205477fcab50f6026637a20fde99437f6b684882b1d75eeccd8",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-01.html",
+      "http": 200,
+      "source_sha256": "76c8c90dce311857df720dce02475f2bd7d496bab89fd00edb50feac07caae42",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-01.png",
+      "http": 200,
+      "source_sha256": "f175a2d71912fff025de2751b4ca6d11a0c4053f3596ef1186f8f2cf4eb1c4ce",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-02.html",
+      "http": 200,
+      "source_sha256": "a142e78759933a0a66fcb23c542892ccc6aeed37168099549bacfd49052f345e",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-02.png",
+      "http": 200,
+      "source_sha256": "a36795276d673cf1679b8e81e9757646b67dd470e0c425dd53275d60b410b228",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-03.html",
+      "http": 200,
+      "source_sha256": "2dfdc35b8029d81d5c8be8462ce6639a9b9676baf1d84c1e68f99ef4b3ed8b65",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-03.png",
+      "http": 200,
+      "source_sha256": "cbe22c0195baf7a438c3892ca13c065b617e980f33cd807148646a15af2e7d87",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-04.html",
+      "http": 200,
+      "source_sha256": "c4ac6b5cf82244516772a1dfb9b9e03d84a0b80dc8bcbe48bbf189af49a4de4e",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-04.png",
+      "http": 200,
+      "source_sha256": "e63de5868c13f4ea67b5e6a4a620e9575647e9455e616c53d1c9fe132c1fabe0",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-05.html",
+      "http": 200,
+      "source_sha256": "35e9005b3808f28a475f71b71147e89a0e49f8432ef6926c310c58e745c4f4c5",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-05.png",
+      "http": 200,
+      "source_sha256": "b766a86b7ecd2bd4b6331c61b3986a1cbf4808650f89d4fbd99b7de7d15c0633",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-06.html",
+      "http": 200,
+      "source_sha256": "d06931d91816b461b8f5a5be32394fa2755012c076b6351d3fe53881a3bd3b66",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-06.png",
+      "http": 200,
+      "source_sha256": "79b2fabe0eb6183526b9f2402e7822f21e636beaaa79e57b4c09109140fc6ec7",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-07.html",
+      "http": 200,
+      "source_sha256": "d434338a0c6f422f9154bcecd8382ba48970019527136130cd6d0fa43207da90",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "research/n222r7/phone/week13-r7-07.png",
+      "http": 200,
+      "source_sha256": "ed962efb7f32ca84ff7958354b0b8ec2b266935ea219d65d35b133aecc388b85",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r7/phone_html.py",
+      "http": 200,
+      "source_sha256": "7bdc9cfa35dd65752e6363ac3fdb19c276159fcd6b5d0efcb8ea408f3769265b",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "research/n222r7/render_phone_cards.py",
+      "http": 200,
+      "source_sha256": "5c71ea17aa892a1ef265846682ccdd1f4a8069ffacdf84bcf416146110c6f87d",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "saved-site-version-94.html",
+      "http": 200,
+      "source_sha256": "9d882987a14338dda7f03ec14dee5b01fd0c93b5a639d09d9d78d355c1a77062",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/index.html",
+      "http": 200,
+      "source_sha256": "60d71b61ab90425baebaec42c76abf2c1e607c2a469fbb452ae8bf7a693a8928",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n208/index.html",
+      "http": 200,
+      "source_sha256": "2492cf37a55ed7312f87f41d68a3b0db67cadc927fdefc0d51cdcc9c0b134a9f",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n208/results.json",
+      "http": 200,
+      "source_sha256": "4a125b1496e4ca6e976905991d5d3c3dc65c15e452a1516a870aac8be13081fa",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n208/shareable.css",
+      "http": 200,
+      "source_sha256": "47ea76a4d2fcc935116d97febc52a6a0c4f0f6e90444c38315d574b9a05cbb52",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n209/index.html",
+      "http": 200,
+      "source_sha256": "0c5fc04d01db8108c27917af59376b99de13454ec98ac5ee57861b7ab4544771",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n209/shareable.css",
+      "http": 200,
+      "source_sha256": "47ea76a4d2fcc935116d97febc52a6a0c4f0f6e90444c38315d574b9a05cbb52",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n210/index.html",
+      "http": 200,
+      "source_sha256": "e21b557157d3f9280c993e47d584c5ffcbd4bfa9664a6d0232b685205c688136",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n211/index.html",
+      "http": 200,
+      "source_sha256": "ae7e70e65e68cf01d968453d9068757dcdd9048581701490c1ebc9bd81eb875a",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n214/index.html",
+      "http": 200,
+      "source_sha256": "fb1ffae3864808239d9ee7e5858b5f97a96985c8a1762a8f678f552c67050561",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n214/week-12-picks-1.png",
+      "http": 200,
+      "source_sha256": "cbdbaa4d7a4022277e5b3efa8709bb40c0eb5510319e135aba1e88cf5152c817",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n214/week-12-picks-2.png",
+      "http": 200,
+      "source_sha256": "3bdd77f2ad606a983c8a3582d0dbe3ecb5cb97e6d2b58d3d443a2f0024d8f347",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n214/week-12-picks-3.png",
+      "http": 200,
+      "source_sha256": "3f1e94ec64d9a2d083148c9ae5b56631a66a9b159c525c57b7ebb31b67ab7a6e",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n214/week-12-picks-4.png",
+      "http": 200,
+      "source_sha256": "d5217701f4ff897285b968cd954c31a4851b96504f726b83bd24615d221c23b8",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n215/index.html",
+      "http": 200,
+      "source_sha256": "06b0cf52ae32a49b0e6cb56bdb3851473343c62930f7bbc4bf0f2d73dd652154",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n215/week-12-picks-1.png",
+      "http": 200,
+      "source_sha256": "9081c2485890702953f62540f59e20e67d03df4858b6674fb797fe46e9cdcd1a",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n215/week-12-picks-2.png",
+      "http": 200,
+      "source_sha256": "5f7a2a390bc71c234da6b13ed2da4cbfdb993e860214d710d270598025d6dd4c",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n215/week-12-picks-3.png",
+      "http": 200,
+      "source_sha256": "08744598cc9758bfd5fc20beef1e82cb2a5fefcc312116e03a6cdebd6c5b852f",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n215/week-12-picks-4.png",
+      "http": 200,
+      "source_sha256": "998597cd3673331f6d8d8e4a11f3b201ada40e94154eb04d0ff0c2295735c11b",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n216/index.html",
+      "http": 200,
+      "source_sha256": "ad6ef548df484c3a6dfc9cc44ea9d0ea09398ee9722fb566cd582a37b4d203ed",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n216/week-12-picks-1.png",
+      "http": 200,
+      "source_sha256": "60fc73a73a417aa4989a971bdc0ad4377f44e8489cf6ca743b1b54955b27ac07",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n216/week-12-picks-2.png",
+      "http": 200,
+      "source_sha256": "dff80aa25a9ea255819f4555cbc954f59b31cd5ce5a28421b2f1504ae253cd6a",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n216/week-12-picks-3.png",
+      "http": 200,
+      "source_sha256": "f955c8aa7e769c2fb439951b40ff5e357a201842c3bd3aedc6a984ec9ac47e4e",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n216/week-12-picks-4.png",
+      "http": 200,
+      "source_sha256": "55534d038b650caed432ed5d0d31258435c904bcdfba11c923bd28d765670b94",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n217/index.html",
+      "http": 200,
+      "source_sha256": "de6925130b215fe299372629976f468325b1b40833aa423376bf2a3db378cce0",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n217/week-12-picks-1.png",
+      "http": 200,
+      "source_sha256": "be28455abd5a67cbe5e5028cf24e6df9933922df49e9e974f332b971db83a1cd",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n217/week-12-picks-2.png",
+      "http": 200,
+      "source_sha256": "5e49f42bc4bfc276dd3b719a1f17856b475160a73760dd47618a565d8119fcce",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n217/week-12-picks-3.png",
+      "http": 200,
+      "source_sha256": "9583760e7f5e7c8c56c159eddf14258bd00899e309f3eb2a482fdbad02428006",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n217/week-12-picks-4.png",
+      "http": 200,
+      "source_sha256": "35971feabea866557843344f33fda1a16ce26b28ef5dda2a6a72c589d8a7af21",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n218r1/index.html",
+      "http": 200,
+      "source_sha256": "7ad21d643e5236d34b53cdb77e9acba1fb3e359d341dd46414183ffd30aef531",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n218r1/week-12-picks-1.png",
+      "http": 200,
+      "source_sha256": "d9e29297f46f52591f3282d5af910cb40344ea690a5a3c3766d705a4b61664b6",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n218r1/week-12-picks-2.png",
+      "http": 200,
+      "source_sha256": "ba77d2faf23bb5c2c34de2c732561187902500e1bb93c18850ab9dbb682056c3",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n218r1/week-12-picks-3.png",
+      "http": 200,
+      "source_sha256": "a9d78a8d66e4592ace8c0ed1bcf52eb598b149158a4092c7dc49ad6b7c314883",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n218r1/week-12-picks-4.png",
+      "http": 200,
+      "source_sha256": "a103f858eee4b6c24be9528ba9fb87778887164fd9b50151d118943fba7dbcfc",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n219/index.html",
+      "http": 200,
+      "source_sha256": "26c1f904c2b200f68945a20b5ac626259f33033f5809190034f0de7b9d1a4abe",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n219/week-12-picks-1.png",
+      "http": 200,
+      "source_sha256": "496fc4b487285c9df5e95c0ba6ff441a4cb79013718e1549641aa1946070df6a",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n219/week-12-picks-2.png",
+      "http": 200,
+      "source_sha256": "8010ba703f66cfd31510494e8967ff014502cff8a4fb41f3ad522ac720a262fb",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n219/week-12-picks-3.png",
+      "http": 200,
+      "source_sha256": "578ca01834b0570b2aa11cc1adabda19c60fd4dfc98dcf182d328a7ff87be998",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n219/week-12-picks-4.png",
+      "http": 200,
+      "source_sha256": "495528f9a5be369126dbe8bfd46c1c86ab7fc9aa956dc31b185993b04821ad3f",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n220/index.html",
+      "http": 200,
+      "source_sha256": "2bbda779e8928a329a3d20cf9f3b82dbbcc36f49830de3c498e849e58375709b",
+      "verification": "EXACT_SOURCE_PLUS_CLOUDFLARE_CHALLENGE_SCRIPT"
+    },
+    {
+      "path": "week-12-field-notes/n220/week-12-picks-1.png",
+      "http": 200,
+      "source_sha256": "e836b658fffa09e4585027f3b823861881e7eea57d30e805c1f1089deb3a926c",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n220/week-12-picks-2.png",
+      "http": 200,
+      "source_sha256": "72eb7558360bc64640979aab4e3e54669ba17f9dfe1f6306f5d657dcd2764e54",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n220/week-12-picks-3.png",
+      "http": 200,
+      "source_sha256": "b0f14581edfe3d3c47a08821550988a36736e488d427a74babd93b5ebfa5485d",
+      "verification": "EXACT_BYTES"
+    },
+    {
+      "path": "week-12-field-notes/n220/week-12-picks-4.png",
+      "http": 200,
+      "source_sha256": "47c618b3bb2241217530fc62cd5ddc89e9603d6339b6ad02caa8f0bbcddcf68c",
+      "verification": "EXACT_BYTES"
+    }
+  ]
+}
