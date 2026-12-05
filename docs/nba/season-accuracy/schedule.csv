@@ -1,0 +1,354 @@
+game_id,away_team,home_team,away_code,home_code,tip_utc,cutoff_utc,status,venue,away_points,home_points,competition,slot
+0022600001,Boston Celtics,Detroit Pistons,BOS,DET,2026-10-20T19:00:00Z,2026-10-20T18:00:00Z,FINAL,Little Caesars Arena,113,121,NBA regular season,NAMED
+0022600002,Philadelphia 76ers,New York Knicks,PHI,NYK,2026-10-20T23:00:00Z,2026-10-20T22:00:00Z,FINAL,Madison Square Garden,106,100,NBA regular season,NAMED
+0022600003,Oklahoma City Thunder,San Antonio Spurs,OKC,SAS,2026-10-21T01:30:00Z,2026-10-21T00:30:00Z,FINAL,Frost Bank Center,116,104,NBA regular season,NAMED
+0022600085,Atlanta Hawks,Orlando Magic,ATL,ORL,2026-10-21T23:00:00Z,2026-10-21T22:00:00Z,FINAL,Kia Center,132,125,NBA regular season,NAMED
+0022600086,Milwaukee Bucks,Washington Wizards,MIL,WAS,2026-10-21T23:00:00Z,2026-10-21T22:00:00Z,FINAL,Capital One Arena,116,128,NBA regular season,NAMED
+0022600004,Minnesota Timberwolves,Miami Heat,MIN,MIA,2026-10-21T23:30:00Z,2026-10-21T22:30:00Z,FINAL,Kaseya Center,131,106,NBA regular season,NAMED
+0022600087,Charlotte Hornets,Brooklyn Nets,CHA,BKN,2026-10-21T23:30:00Z,2026-10-21T22:30:00Z,FINAL,Barclays Center,110,103,NBA regular season,NAMED
+0022600088,Chicago Bulls,Toronto Raptors,CHI,TOR,2026-10-21T23:30:00Z,2026-10-21T22:30:00Z,FINAL,Scotiabank Arena,92,135,NBA regular season,NAMED
+0022600089,Utah Jazz,Memphis Grizzlies,UTA,MEM,2026-10-22T00:00:00Z,2026-10-21T23:00:00Z,FINAL,FedExForum,103,123,NBA regular season,NAMED
+0022600090,Indiana Pacers,New Orleans Pelicans,IND,NOP,2026-10-22T00:00:00Z,2026-10-21T23:00:00Z,FINAL,Smoothie King Center,123,120,NBA regular season,NAMED
+0022600091,Dallas Mavericks,Houston Rockets,DAL,HOU,2026-10-22T00:30:00Z,2026-10-21T23:30:00Z,FINAL,Toyota Center,110,128,NBA regular season,NAMED
+0022600005,Golden State Warriors,Los Angeles Lakers,GSW,LAL,2026-10-22T02:00:00Z,2026-10-22T01:00:00Z,FINAL,Crypto.com Arena,105,127,NBA regular season,NAMED
+0022600092,Phoenix Suns,Portland Trail Blazers,PHX,POR,2026-10-22T02:00:00Z,2026-10-22T01:00:00Z,FINAL,Moda Center,83,124,NBA regular season,NAMED
+0022600093,Sacramento Kings,Los Angeles Clippers,SAC,LAC,2026-10-22T02:30:00Z,2026-10-22T01:30:00Z,FINAL,Intuit Dome,96,121,NBA regular season,NAMED
+0022600006,Cleveland Cavaliers,Philadelphia 76ers,CLE,PHI,2026-10-22T23:00:00Z,2026-10-22T22:00:00Z,FINAL,Xfinity Mobile Arena,106,114,NBA regular season,NAMED
+0022600007,Denver Nuggets,Oklahoma City Thunder,DEN,OKC,2026-10-23T01:30:00Z,2026-10-23T00:30:00Z,FINAL,Paycom Center,84,96,NBA regular season,NAMED
+0022600099,Chicago Bulls,Milwaukee Bucks,CHI,MIL,2026-10-23T20:00:00Z,2026-10-23T19:00:00Z,FINAL,Fiserv Forum,132,125,NBA regular season,NAMED
+0022600008,New York Knicks,Boston Celtics,NYK,BOS,2026-10-23T23:00:00Z,2026-10-23T22:00:00Z,FINAL,TD Garden,103,107,NBA regular season,NAMED
+0022600094,Atlanta Hawks,Charlotte Hornets,ATL,CHA,2026-10-23T23:00:00Z,2026-10-23T22:00:00Z,FINAL,Spectrum Center,128,81,NBA regular season,NAMED
+0022600095,Dallas Mavericks,Indiana Pacers,DAL,IND,2026-10-23T23:00:00Z,2026-10-23T22:00:00Z,FINAL,Gainbridge Fieldhouse,121,105,NBA regular season,NAMED
+0022600096,Minnesota Timberwolves,Orlando Magic,MIN,ORL,2026-10-23T23:00:00Z,2026-10-23T22:00:00Z,FINAL,Kia Center,115,93,NBA regular season,NAMED
+0022600097,Toronto Raptors,Washington Wizards,TOR,WAS,2026-10-23T23:00:00Z,2026-10-23T22:00:00Z,FINAL,Capital One Arena,112,102,NBA regular season,NAMED
+0022600098,Detroit Pistons,Miami Heat,DET,MIA,2026-10-24T00:00:00Z,2026-10-23T23:00:00Z,FINAL,Kaseya Center,128,111,NBA regular season,NAMED
+0022600009,Houston Rockets,San Antonio Spurs,HOU,SAS,2026-10-24T01:30:00Z,2026-10-24T00:30:00Z,FINAL,Moody Center,114,110,NBA regular season,NAMED
+0022600100,New Orleans Pelicans,Utah Jazz,NOP,UTA,2026-10-24T01:30:00Z,2026-10-24T00:30:00Z,FINAL,Delta Center,119,120,NBA regular season,NAMED
+0022600101,Memphis Grizzlies,Golden State Warriors,MEM,GSW,2026-10-24T02:00:00Z,2026-10-24T01:00:00Z,FINAL,Chase Center,111,108,NBA regular season,NAMED
+0022600102,Los Angeles Clippers,Los Angeles Lakers,LAC,LAL,2026-10-24T02:00:00Z,2026-10-24T01:00:00Z,FINAL,Crypto.com Arena,117,125,NBA regular season,NAMED
+0022600103,Portland Trail Blazers,Sacramento Kings,POR,SAC,2026-10-24T02:00:00Z,2026-10-24T01:00:00Z,FINAL,Golden 1 Center,128,120,NBA regular season,NAMED
+0022600104,Miami Heat,Charlotte Hornets,MIA,CHA,2026-10-24T22:00:00Z,2026-10-24T21:00:00Z,FINAL,Spectrum Center,110,115,NBA regular season,NAMED
+0022600105,Brooklyn Nets,Cleveland Cavaliers,BKN,CLE,2026-10-24T23:30:00Z,2026-10-24T22:30:00Z,FINAL,Rocket Arena,121,125,NBA regular season,NAMED
+0022600106,Milwaukee Bucks,Philadelphia 76ers,MIL,PHI,2026-10-24T23:30:00Z,2026-10-24T22:30:00Z,FINAL,Xfinity Mobile Arena,116,127,NBA regular season,NAMED
+0022600108,Washington Wizards,Chicago Bulls,WAS,CHI,2026-10-25T00:00:00Z,2026-10-24T23:00:00Z,FINAL,United Center,124,120,NBA regular season,NAMED
+0022600109,San Antonio Spurs,Dallas Mavericks,SAS,DAL,2026-10-25T00:00:00Z,2026-10-24T23:00:00Z,FINAL,American Airlines Center,122,106,NBA regular season,NAMED
+0022600107,Houston Rockets,Atlanta Hawks,HOU,ATL,2026-10-25T00:30:00Z,2026-10-24T23:30:00Z,FINAL,State Farm Arena,121,114,NBA regular season,NAMED
+0022600110,New Orleans Pelicans,Denver Nuggets,NOP,DEN,2026-10-25T01:00:00Z,2026-10-25T00:00:00Z,FINAL,Ball Arena,135,141,NBA regular season,NAMED
+0022600111,Golden State Warriors,Phoenix Suns,GSW,PHX,2026-10-25T02:00:00Z,2026-10-25T01:00:00Z,FINAL,Mortgage Matchup Center,122,131,NBA regular season,NAMED
+0022600112,Los Angeles Lakers,Utah Jazz,LAL,UTA,2026-10-25T21:00:00Z,2026-10-25T20:00:00Z,FINAL,Delta Center,132,123,NBA regular season,NAMED
+0022600113,Indiana Pacers,Brooklyn Nets,IND,BKN,2026-10-25T22:00:00Z,2026-10-25T21:00:00Z,FINAL,Barclays Center,136,109,NBA regular season,NAMED
+0022600114,Orlando Magic,New York Knicks,ORL,NYK,2026-10-25T23:00:00Z,2026-10-25T22:00:00Z,FINAL,Madison Square Garden,111,102,NBA regular season,NAMED
+0022600115,Toronto Raptors,Minnesota Timberwolves,TOR,MIN,2026-10-25T23:00:00Z,2026-10-25T22:00:00Z,FINAL,Target Center,94,117,NBA regular season,NAMED
+0022600116,Los Angeles Clippers,Oklahoma City Thunder,LAC,OKC,2026-10-25T23:00:00Z,2026-10-25T22:00:00Z,FINAL,Paycom Center,101,108,NBA regular season,NAMED
+0022600117,Detroit Pistons,Philadelphia 76ers,DET,PHI,2026-10-25T23:30:00Z,2026-10-25T22:30:00Z,FINAL,Xfinity Mobile Arena,106,93,NBA regular season,NAMED
+0022600118,Memphis Grizzlies,Sacramento Kings,MEM,SAC,2026-10-26T01:00:00Z,2026-10-26T00:00:00Z,FINAL,Golden 1 Center,123,112,NBA regular season,NAMED
+0022600119,Washington Wizards,Charlotte Hornets,WAS,CHA,2026-10-26T23:00:00Z,2026-10-26T22:00:00Z,FINAL,Spectrum Center,103,110,NBA regular season,NAMED
+0022600120,Minnesota Timberwolves,Cleveland Cavaliers,MIN,CLE,2026-10-26T23:00:00Z,2026-10-26T22:00:00Z,FINAL,Rocket Arena,125,127,NBA regular season,NAMED
+0022600121,Chicago Bulls,Boston Celtics,CHI,BOS,2026-10-26T23:30:00Z,2026-10-26T22:30:00Z,FINAL,TD Garden,99,134,NBA regular season,NAMED
+0022600122,Dallas Mavericks,Miami Heat,DAL,MIA,2026-10-26T23:30:00Z,2026-10-26T22:30:00Z,FINAL,Kaseya Center,113,109,NBA regular season,NAMED
+0022600123,Indiana Pacers,Milwaukee Bucks,IND,MIL,2026-10-27T00:00:00Z,2026-10-26T23:00:00Z,FINAL,Fiserv Forum,102,110,NBA regular season,NAMED
+0022600124,Phoenix Suns,Oklahoma City Thunder,PHX,OKC,2026-10-27T00:00:00Z,2026-10-26T23:00:00Z,FINAL,Paycom Center,114,125,NBA regular season,NAMED
+0022600125,Atlanta Hawks,Houston Rockets,ATL,HOU,2026-10-27T00:30:00Z,2026-10-26T23:30:00Z,FINAL,Toyota Center,110,120,NBA regular season,NAMED
+0022600126,Memphis Grizzlies,Utah Jazz,MEM,UTA,2026-10-27T01:00:00Z,2026-10-27T00:00:00Z,FINAL,Delta Center,110,105,NBA regular season,NAMED
+0022600127,Golden State Warriors,Denver Nuggets,GSW,DEN,2026-10-27T02:00:00Z,2026-10-27T01:00:00Z,FINAL,Ball Arena,134,114,NBA regular season,NAMED
+0022600128,Brooklyn Nets,Boston Celtics,BKN,BOS,2026-10-27T23:30:00Z,2026-10-27T22:30:00Z,FINAL,TD Garden,124,125,NBA regular season,NAMED
+0022600129,Detroit Pistons,New York Knicks,DET,NYK,2026-10-28T00:00:00Z,2026-10-27T23:00:00Z,FINAL,Madison Square Garden,97,111,NBA regular season,NAMED
+0022600130,Sacramento Kings,San Antonio Spurs,SAC,SAS,2026-10-28T00:00:00Z,2026-10-27T23:00:00Z,FINAL,Frost Bank Center,103,130,NBA regular season,NAMED
+0022600131,Portland Trail Blazers,Los Angeles Lakers,POR,LAL,2026-10-28T03:00:00Z,2026-10-28T02:00:00Z,FINAL,Crypto.com Arena,136,129,NBA regular season,NAMED
+0022600132,Miami Heat,Atlanta Hawks,MIA,ATL,2026-10-28T23:00:00Z,2026-10-28T22:00:00Z,FINAL,State Farm Arena,129,117,NBA regular season,NAMED
+0022600133,Washington Wizards,Cleveland Cavaliers,WAS,CLE,2026-10-28T23:00:00Z,2026-10-28T22:00:00Z,FINAL,Rocket Arena,111,121,NBA regular season,NAMED
+0022600134,Charlotte Hornets,Detroit Pistons,CHA,DET,2026-10-28T23:00:00Z,2026-10-28T22:00:00Z,FINAL,Little Caesars Arena,89,97,NBA regular season,NAMED
+0022600135,Philadelphia 76ers,Indiana Pacers,PHI,IND,2026-10-28T23:00:00Z,2026-10-28T22:00:00Z,FINAL,Gainbridge Fieldhouse,114,109,NBA regular season,NAMED
+0022600136,Orlando Magic,Toronto Raptors,ORL,TOR,2026-10-28T23:30:00Z,2026-10-28T22:30:00Z,FINAL,Scotiabank Arena,99,129,NBA regular season,NAMED
+0022600137,New York Knicks,Chicago Bulls,NYK,CHI,2026-10-29T00:00:00Z,2026-10-28T23:00:00Z,FINAL,United Center,133,127,NBA regular season,NAMED
+0022600138,Houston Rockets,Milwaukee Bucks,HOU,MIL,2026-10-29T00:00:00Z,2026-10-28T23:00:00Z,FINAL,Fiserv Forum,132,100,NBA regular season,NAMED
+0022600139,Golden State Warriors,Minnesota Timberwolves,GSW,MIN,2026-10-29T00:00:00Z,2026-10-28T23:00:00Z,FINAL,Target Center,119,114,NBA regular season,NAMED
+0022600140,Denver Nuggets,New Orleans Pelicans,DEN,NOP,2026-10-29T00:00:00Z,2026-10-28T23:00:00Z,FINAL,Smoothie King Center,104,91,NBA regular season,NAMED
+0022600141,San Antonio Spurs,Utah Jazz,SAS,UTA,2026-10-29T01:00:00Z,2026-10-29T00:00:00Z,FINAL,Delta Center,117,111,NBA regular season,NAMED
+0022600142,Oklahoma City Thunder,Dallas Mavericks,OKC,DAL,2026-10-29T01:30:00Z,2026-10-29T00:30:00Z,FINAL,American Airlines Center,96,120,NBA regular season,NAMED
+0022600143,Los Angeles Lakers,Los Angeles Clippers,LAL,LAC,2026-10-29T02:30:00Z,2026-10-29T01:30:00Z,FINAL,Intuit Dome,103,87,NBA regular season,NAMED
+0022600144,Cleveland Cavaliers,Atlanta Hawks,CLE,ATL,2026-10-30T00:00:00Z,2026-10-29T23:00:00Z,FINAL,State Farm Arena,111,114,NBA regular season,NAMED
+0022600145,Sacramento Kings,New Orleans Pelicans,SAC,NOP,2026-10-30T00:00:00Z,2026-10-29T23:00:00Z,FINAL,Smoothie King Center,120,132,NBA regular season,NAMED
+0022600146,Memphis Grizzlies,Portland Trail Blazers,MEM,POR,2026-10-30T02:00:00Z,2026-10-30T01:00:00Z,FINAL,Moda Center,124,103,NBA regular season,NAMED
+0022600015,Charlotte Hornets,Washington Wizards,CHA,WAS,2026-10-30T23:00:00Z,2026-10-30T22:00:00Z,FINAL,Capital One Arena,79,95,Emirates NBA Cup,NAMED
+0022600016,Chicago Bulls,Boston Celtics,CHI,BOS,2026-10-30T23:30:00Z,2026-10-30T22:30:00Z,FINAL,TD Garden,111,125,Emirates NBA Cup,NAMED
+0022600017,Detroit Pistons,Brooklyn Nets,DET,BKN,2026-10-30T23:30:00Z,2026-10-30T22:30:00Z,FINAL,Barclays Center,110,94,Emirates NBA Cup,NAMED
+0022600018,New York Knicks,Philadelphia 76ers,NYK,PHI,2026-10-30T23:30:00Z,2026-10-30T22:30:00Z,FINAL,Xfinity Mobile Arena,93,98,Emirates NBA Cup,NAMED
+0022600019,Orlando Magic,Toronto Raptors,ORL,TOR,2026-10-30T23:30:00Z,2026-10-30T22:30:00Z,FINAL,Scotiabank Arena,121,114,Emirates NBA Cup,NAMED
+0022600020,Indiana Pacers,Miami Heat,IND,MIA,2026-10-31T00:00:00Z,2026-10-30T23:00:00Z,FINAL,Kaseya Center,125,145,Emirates NBA Cup,NAMED
+0022600021,Houston Rockets,Dallas Mavericks,HOU,DAL,2026-10-31T00:00:00Z,2026-10-30T23:00:00Z,FINAL,American Airlines Center,111,116,Emirates NBA Cup,NAMED
+0022600022,Los Angeles Clippers,Minnesota Timberwolves,LAC,MIN,2026-10-31T00:00:00Z,2026-10-30T23:00:00Z,FINAL,Target Center,101,127,Emirates NBA Cup,NAMED
+0022600023,Los Angeles Lakers,Golden State Warriors,LAL,GSW,2026-10-31T02:00:00Z,2026-10-31T01:00:00Z,FINAL,Chase Center,95,112,Emirates NBA Cup,NAMED
+0022600024,Denver Nuggets,Phoenix Suns,DEN,PHX,2026-10-31T02:00:00Z,2026-10-31T01:00:00Z,FINAL,Mortgage Matchup Center,127,120,Emirates NBA Cup,NAMED
+0022600147,Portland Trail Blazers,Utah Jazz,POR,UTA,2026-10-31T19:00:00Z,2026-10-31T18:00:00Z,FINAL,Delta Center,112,90,NBA regular season,NAMED
+0022600148,Philadelphia 76ers,Charlotte Hornets,PHI,CHA,2026-10-31T22:00:00Z,2026-10-31T21:00:00Z,FINAL,Spectrum Center,109,104,NBA regular season,NAMED
+0022600149,Atlanta Hawks,New Orleans Pelicans,ATL,NOP,2026-10-31T23:00:00Z,2026-10-31T22:00:00Z,FINAL,Smoothie King Center,99,121,NBA regular season,NAMED
+0022600150,Sacramento Kings,Memphis Grizzlies,SAC,MEM,2026-11-01T00:00:00Z,2026-10-31T23:00:00Z,FINAL,FedExForum,105,136,NBA regular season,NAMED
+0022600151,Cleveland Cavaliers,Milwaukee Bucks,CLE,MIL,2026-11-01T00:00:00Z,2026-10-31T23:00:00Z,FINAL,Fiserv Forum,136,111,NBA regular season,NAMED
+0022600152,Minnesota Timberwolves,San Antonio Spurs,MIN,SAS,2026-11-01T00:00:00Z,2026-10-31T23:00:00Z,FINAL,Frost Bank Center,111,121,NBA regular season,NAMED
+0022600153,Oklahoma City Thunder,Houston Rockets,OKC,HOU,2026-11-01T00:30:00Z,2026-10-31T23:30:00Z,FINAL,Toyota Center,98,119,NBA regular season,NAMED
+0022600154,Boston Celtics,Orlando Magic,BOS,ORL,2026-11-01T20:30:00Z,2026-11-01T19:30:00Z,FINAL,Kia Center,108,97,NBA regular season,NAMED
+0022600155,Brooklyn Nets,Indiana Pacers,BKN,IND,2026-11-01T22:00:00Z,2026-11-01T21:00:00Z,FINAL,Gainbridge Fieldhouse,98,90,NBA regular season,NAMED
+0022600156,Los Angeles Clippers,Golden State Warriors,LAC,GSW,2026-11-02T01:30:00Z,2026-11-02T00:30:00Z,FINAL,Chase Center,112,124,NBA regular season,NAMED
+0022600157,Toronto Raptors,Los Angeles Lakers,TOR,LAL,2026-11-02T02:00:00Z,2026-11-02T01:00:00Z,FINAL,Crypto.com Arena,125,131,NBA regular season,NAMED
+0022600158,Oklahoma City Thunder,Cleveland Cavaliers,OKC,CLE,2026-11-03T00:00:00Z,2026-11-02T23:00:00Z,FINAL,Rocket Arena,117,112,NBA regular season,NAMED
+0022600159,Detroit Pistons,Charlotte Hornets,DET,CHA,2026-11-03T00:30:00Z,2026-11-02T23:30:00Z,FINAL,Spectrum Center,124,91,NBA regular season,NAMED
+0022600160,Atlanta Hawks,Indiana Pacers,ATL,IND,2026-11-03T00:30:00Z,2026-11-02T23:30:00Z,FINAL,Gainbridge Fieldhouse,108,104,NBA regular season,NAMED
+0022600161,Brooklyn Nets,New York Knicks,BKN,NYK,2026-11-03T00:30:00Z,2026-11-02T23:30:00Z,FINAL,Madison Square Garden,90,103,NBA regular season,NAMED
+0022600162,Washington Wizards,Orlando Magic,WAS,ORL,2026-11-03T00:30:00Z,2026-11-02T23:30:00Z,FINAL,Kia Center,103,94,NBA regular season,NAMED
+0022600163,Chicago Bulls,Philadelphia 76ers,CHI,PHI,2026-11-03T00:30:00Z,2026-11-02T23:30:00Z,FINAL,Xfinity Mobile Arena,107,126,NBA regular season,NAMED
+0022600164,Sacramento Kings,Dallas Mavericks,SAC,DAL,2026-11-03T01:00:00Z,2026-11-03T00:00:00Z,FINAL,American Airlines Center,115,100,NBA regular season,NAMED
+0022600165,New Orleans Pelicans,Memphis Grizzlies,NOP,MEM,2026-11-03T01:00:00Z,2026-11-03T00:00:00Z,FINAL,FedExForum,135,134,NBA regular season,NAMED
+0022600166,Milwaukee Bucks,Minnesota Timberwolves,MIL,MIN,2026-11-03T01:00:00Z,2026-11-03T00:00:00Z,FINAL,Target Center,100,112,NBA regular season,NAMED
+0022600167,Boston Celtics,Houston Rockets,BOS,HOU,2026-11-03T01:30:00Z,2026-11-03T00:30:00Z,FINAL,Toyota Center,93,109,NBA regular season,NAMED
+0022600168,Utah Jazz,San Antonio Spurs,UTA,SAS,2026-11-03T01:30:00Z,2026-11-03T00:30:00Z,FINAL,Frost Bank Center,97,119,NBA regular season,NAMED
+0022600169,Portland Trail Blazers,Denver Nuggets,POR,DEN,2026-11-03T02:00:00Z,2026-11-03T01:00:00Z,FINAL,Ball Arena,118,110,NBA regular season,NAMED
+0022600170,Phoenix Suns,Golden State Warriors,PHX,GSW,2026-11-03T03:00:00Z,2026-11-03T02:00:00Z,FINAL,Chase Center,113,116,NBA regular season,NAMED
+0022600171,Toronto Raptors,Los Angeles Clippers,TOR,LAC,2026-11-03T03:00:00Z,2026-11-03T02:00:00Z,FINAL,Intuit Dome,125,118,NBA regular season,NAMED
+0022600172,Miami Heat,Los Angeles Lakers,MIA,LAL,2026-11-03T03:00:00Z,2026-11-03T02:00:00Z,FINAL,Crypto.com Arena,117,138,NBA regular season,NAMED
+0022600173,Philadelphia 76ers,Detroit Pistons,PHI,DET,2026-11-05T00:00:00Z,2026-11-04T23:00:00Z,FINAL,Little Caesars Arena,112,106,NBA regular season,NAMED
+0022600174,Atlanta Hawks,Washington Wizards,ATL,WAS,2026-11-05T00:00:00Z,2026-11-04T23:00:00Z,FINAL,Capital One Arena,120,105,NBA regular season,NAMED
+0022600175,Milwaukee Bucks,Boston Celtics,MIL,BOS,2026-11-05T00:30:00Z,2026-11-04T23:30:00Z,FINAL,TD Garden,102,109,NBA regular season,NAMED
+0022600176,Charlotte Hornets,Brooklyn Nets,CHA,BKN,2026-11-05T00:30:00Z,2026-11-04T23:30:00Z,FINAL,Barclays Center,104,114,NBA regular season,NAMED
+0022600177,Chicago Bulls,New York Knicks,CHI,NYK,2026-11-05T00:30:00Z,2026-11-04T23:30:00Z,FINAL,Madison Square Garden,105,135,NBA regular season,NAMED
+0022600178,Indiana Pacers,Memphis Grizzlies,IND,MEM,2026-11-05T01:00:00Z,2026-11-05T00:00:00Z,FINAL,FedExForum,107,103,NBA regular season,NAMED
+0022600179,Utah Jazz,New Orleans Pelicans,UTA,NOP,2026-11-05T01:00:00Z,2026-11-05T00:00:00Z,FINAL,Smoothie King Center,113,120,NBA regular season,NAMED
+0022600180,Cleveland Cavaliers,Oklahoma City Thunder,CLE,OKC,2026-11-05T01:00:00Z,2026-11-05T00:00:00Z,FINAL,Paycom Center,116,124,NBA regular season,NAMED
+0022600181,Minnesota Timberwolves,Houston Rockets,MIN,HOU,2026-11-05T01:30:00Z,2026-11-05T00:30:00Z,FINAL,Toyota Center,117,107,NBA regular season,NAMED
+0022600182,Toronto Raptors,Denver Nuggets,TOR,DEN,2026-11-05T02:00:00Z,2026-11-05T01:00:00Z,FINAL,Ball Arena,109,128,NBA regular season,NAMED
+0022600183,Portland Trail Blazers,Phoenix Suns,POR,PHX,2026-11-05T02:00:00Z,2026-11-05T01:00:00Z,FINAL,Mortgage Matchup Center,132,119,NBA regular season,NAMED
+0022600184,Dallas Mavericks,San Antonio Spurs,DAL,SAS,2026-11-05T02:30:00Z,2026-11-05T01:30:00Z,FINAL,Frost Bank Center,111,112,NBA regular season,NAMED
+0022600185,Los Angeles Lakers,Sacramento Kings,LAL,SAC,2026-11-05T03:00:00Z,2026-11-05T02:00:00Z,FINAL,Golden 1 Center,116,103,NBA regular season,NAMED
+0022600186,Miami Heat,Los Angeles Clippers,MIA,LAC,2026-11-05T03:30:00Z,2026-11-05T02:30:00Z,FINAL,Intuit Dome,117,116,NBA regular season,NAMED
+0022600187,Orlando Magic,Phoenix Suns,ORL,PHX,2026-11-06T02:00:00Z,2026-11-06T01:00:00Z,FINAL,Mortgage Matchup Center,104,117,NBA regular season,NAMED
+0022600188,Miami Heat,Golden State Warriors,MIA,GSW,2026-11-06T03:00:00Z,2026-11-06T02:00:00Z,FINAL,Chase Center,100,120,NBA regular season,NAMED
+0022600025,Washington Wizards,Atlanta Hawks,WAS,ATL,2026-11-07T00:00:00Z,2026-11-06T23:00:00Z,FINAL,State Farm Arena,132,139,Emirates NBA Cup,NAMED
+0022600026,Boston Celtics,Charlotte Hornets,BOS,CHA,2026-11-07T00:00:00Z,2026-11-06T23:00:00Z,FINAL,Spectrum Center,119,80,Emirates NBA Cup,NAMED
+0022600027,Philadelphia 76ers,Cleveland Cavaliers,PHI,CLE,2026-11-07T00:30:00Z,2026-11-06T23:30:00Z,FINAL,Rocket Arena,95,119,Emirates NBA Cup,NAMED
+0022600028,Utah Jazz,Dallas Mavericks,UTA,DAL,2026-11-07T01:00:00Z,2026-11-07T00:00:00Z,FINAL,American Airlines Center,100,112,Emirates NBA Cup,NAMED
+0022600029,Oklahoma City Thunder,Memphis Grizzlies,OKC,MEM,2026-11-07T01:00:00Z,2026-11-07T00:00:00Z,FINAL,FedExForum,128,97,Emirates NBA Cup,NAMED
+0022600030,Toronto Raptors,Milwaukee Bucks,TOR,MIL,2026-11-07T01:00:00Z,2026-11-07T00:00:00Z,FINAL,Fiserv Forum,121,107,Emirates NBA Cup,NAMED
+0022600031,Minnesota Timberwolves,New Orleans Pelicans,MIN,NOP,2026-11-07T01:00:00Z,2026-11-07T00:00:00Z,FINAL,Smoothie King Center,115,109,Emirates NBA Cup,NAMED
+0022600032,Portland Trail Blazers,Los Angeles Lakers,POR,LAL,2026-11-07T03:00:00Z,2026-11-07T02:00:00Z,FINAL,Crypto.com Arena,118,124,Emirates NBA Cup,NAMED
+0022600033,San Antonio Spurs,Sacramento Kings,SAS,SAC,2026-11-07T03:00:00Z,2026-11-07T02:00:00Z,FINAL,Golden 1 Center,124,109,Emirates NBA Cup,NAMED
+0022600189,Denver Nuggets,Indiana Pacers,DEN,IND,2026-11-07T22:00:00Z,2026-11-07T21:00:00Z,FINAL,Arena CDMX,114,102,NBA Mexico City Game,NAMED
+0022600190,Brooklyn Nets,Atlanta Hawks,BKN,ATL,2026-11-08T00:30:00Z,2026-11-07T23:30:00Z,FINAL,State Farm Arena,121,124,NBA regular season,NAMED
+0022600191,New York Knicks,Cleveland Cavaliers,NYK,CLE,2026-11-08T01:00:00Z,2026-11-08T00:00:00Z,FINAL,Rocket Arena,109,97,NBA regular season,NAMED
+0022600192,Washington Wizards,Oklahoma City Thunder,WAS,OKC,2026-11-08T01:00:00Z,2026-11-08T00:00:00Z,FINAL,Paycom Center,75,114,NBA regular season,NAMED
+0022600193,Orlando Magic,Golden State Warriors,ORL,GSW,2026-11-08T01:30:00Z,2026-11-08T00:30:00Z,FINAL,Chase Center,119,126,NBA regular season,NAMED
+0022600194,Houston Rockets,Phoenix Suns,HOU,PHX,2026-11-08T02:00:00Z,2026-11-08T01:00:00Z,FINAL,Mortgage Matchup Center,99,102,NBA regular season,NAMED
+0022600195,San Antonio Spurs,Portland Trail Blazers,SAS,POR,2026-11-08T03:00:00Z,2026-11-08T02:00:00Z,FINAL,Moda Center,125,103,NBA regular season,NAMED
+0022600196,Philadelphia 76ers,Chicago Bulls,PHI,CHI,2026-11-08T20:30:00Z,2026-11-08T19:30:00Z,FINAL,United Center,127,121,NBA regular season,NAMED
+0022600197,Los Angeles Lakers,Detroit Pistons,LAL,DET,2026-11-08T23:00:00Z,2026-11-08T22:00:00Z,FINAL,Little Caesars Arena,121,116,NBA regular season,NAMED
+0022600198,Utah Jazz,Minnesota Timberwolves,UTA,MIN,2026-11-09T00:00:00Z,2026-11-08T23:00:00Z,FINAL,Target Center,100,115,NBA regular season,NAMED
+0022600199,Brooklyn Nets,Dallas Mavericks,BKN,DAL,2026-11-09T00:30:00Z,2026-11-08T23:30:00Z,FINAL,American Airlines Center,93,130,NBA regular season,NAMED
+0022600200,Boston Celtics,Milwaukee Bucks,BOS,MIL,2026-11-09T01:00:00Z,2026-11-09T00:00:00Z,FINAL,Fiserv Forum,117,97,NBA regular season,NAMED
+0022600201,New Orleans Pelicans,Los Angeles Clippers,NOP,LAC,2026-11-09T02:00:00Z,2026-11-09T01:00:00Z,FINAL,Intuit Dome,123,139,NBA regular season,NAMED
+0022600202,Miami Heat,Sacramento Kings,MIA,SAC,2026-11-09T02:00:00Z,2026-11-09T01:00:00Z,FINAL,Golden 1 Center,114,108,NBA regular season,NAMED
+0022600203,Los Angeles Lakers,Atlanta Hawks,LAL,ATL,2026-11-10T00:00:00Z,2026-11-09T23:00:00Z,FINAL,State Farm Arena,124,114,NBA regular season,NAMED
+0022600204,Cleveland Cavaliers,Charlotte Hornets,CLE,CHA,2026-11-10T00:00:00Z,2026-11-09T23:00:00Z,FINAL,Spectrum Center,112,124,NBA regular season,NAMED
+0022600205,Washington Wizards,Detroit Pistons,WAS,DET,2026-11-10T00:00:00Z,2026-11-09T23:00:00Z,FINAL,Little Caesars Arena,111,122,NBA regular season,NAMED
+0022600206,Memphis Grizzlies,Toronto Raptors,MEM,TOR,2026-11-10T00:30:00Z,2026-11-09T23:30:00Z,FINAL,Scotiabank Arena,118,102,NBA regular season,NAMED
+0022600207,Indiana Pacers,Dallas Mavericks,IND,DAL,2026-11-10T01:00:00Z,2026-11-10T00:00:00Z,FINAL,American Airlines Center,122,125,NBA regular season,NAMED
+0022600208,Denver Nuggets,Houston Rockets,DEN,HOU,2026-11-10T01:30:00Z,2026-11-10T00:30:00Z,FINAL,Toyota Center,100,110,NBA regular season,NAMED
+0022600209,San Antonio Spurs,Phoenix Suns,SAS,PHX,2026-11-10T02:00:00Z,2026-11-10T01:00:00Z,FINAL,Mortgage Matchup Center,122,96,NBA regular season,NAMED
+0022600210,New Orleans Pelicans,Golden State Warriors,NOP,GSW,2026-11-10T03:00:00Z,2026-11-10T02:00:00Z,FINAL,Chase Center,87,138,NBA regular season,NAMED
+0022600211,Milwaukee Bucks,New York Knicks,MIL,NYK,2026-11-11T00:30:00Z,2026-11-10T23:30:00Z,FINAL,Madison Square Garden,85,117,NBA regular season,NAMED
+0022600212,Boston Celtics,Philadelphia 76ers,BOS,PHI,2026-11-11T01:00:00Z,2026-11-11T00:00:00Z,FINAL,Xfinity Mobile Arena,123,101,NBA regular season,NAMED
+0022600213,Los Angeles Clippers,Phoenix Suns,LAC,PHX,2026-11-11T02:00:00Z,2026-11-11T01:00:00Z,FINAL,Mortgage Matchup Center,110,133,NBA regular season,NAMED
+0022600214,Miami Heat,Utah Jazz,MIA,UTA,2026-11-11T02:00:00Z,2026-11-11T01:00:00Z,FINAL,Delta Center,115,109,NBA regular season,NAMED
+0022600215,Orlando Magic,Sacramento Kings,ORL,SAC,2026-11-11T03:00:00Z,2026-11-11T02:00:00Z,FINAL,Golden 1 Center,107,100,NBA regular season,NAMED
+0022600216,Oklahoma City Thunder,Portland Trail Blazers,OKC,POR,2026-11-11T04:00:00Z,2026-11-11T03:00:00Z,FINAL,Moda Center,103,123,NBA regular season,NAMED
+0022600217,Washington Wizards,Indiana Pacers,WAS,IND,2026-11-12T00:00:00Z,2026-11-11T23:00:00Z,FINAL,Gainbridge Fieldhouse,101,114,NBA regular season,NAMED
+0022600218,Cleveland Cavaliers,New York Knicks,CLE,NYK,2026-11-12T00:00:00Z,2026-11-11T23:00:00Z,FINAL,Madison Square Garden,115,107,NBA regular season,NAMED
+0022600219,Boston Celtics,Toronto Raptors,BOS,TOR,2026-11-12T00:00:00Z,2026-11-11T23:00:00Z,FINAL,Scotiabank Arena,98,93,NBA regular season,NAMED
+0022600220,San Antonio Spurs,Chicago Bulls,SAS,CHI,2026-11-12T01:00:00Z,2026-11-12T00:00:00Z,FINAL,United Center,124,119,NBA regular season,NAMED
+0022600221,Denver Nuggets,Memphis Grizzlies,DEN,MEM,2026-11-12T01:00:00Z,2026-11-12T00:00:00Z,FINAL,FedExForum,123,118,NBA regular season,NAMED
+0022600222,Los Angeles Lakers,Milwaukee Bucks,LAL,MIL,2026-11-12T01:00:00Z,2026-11-12T00:00:00Z,FINAL,Fiserv Forum,123,112,NBA regular season,NAMED
+0022600223,Brooklyn Nets,New Orleans Pelicans,BKN,NOP,2026-11-12T01:00:00Z,2026-11-12T00:00:00Z,FINAL,Smoothie King Center,145,111,NBA regular season,NAMED
+0022600224,Orlando Magic,Utah Jazz,ORL,UTA,2026-11-12T02:00:00Z,2026-11-12T01:00:00Z,FINAL,Delta Center,123,108,NBA regular season,NAMED
+0022600225,Golden State Warriors,Houston Rockets,GSW,HOU,2026-11-12T02:30:00Z,2026-11-12T01:30:00Z,FINAL,Toyota Center,108,115,NBA regular season,NAMED
+0022600226,Oklahoma City Thunder,Portland Trail Blazers,OKC,POR,2026-11-12T03:00:00Z,2026-11-12T02:00:00Z,FINAL,Moda Center,108,118,NBA regular season,NAMED
+0022600227,Toronto Raptors,Philadelphia 76ers,TOR,PHI,2026-11-13T00:00:00Z,2026-11-12T23:00:00Z,FINAL,Xfinity Mobile Arena,112,123,NBA regular season,NAMED
+0022600228,Detroit Pistons,Washington Wizards,DET,WAS,2026-11-13T00:00:00Z,2026-11-12T23:00:00Z,FINAL,Capital One Arena,144,140,NBA regular season,NAMED
+0022600229,Dallas Mavericks,Minnesota Timberwolves,DAL,MIN,2026-11-13T01:00:00Z,2026-11-13T00:00:00Z,FINAL,Target Center,94,133,NBA regular season,NAMED
+0022600230,Charlotte Hornets,Phoenix Suns,CHA,PHX,2026-11-13T02:00:00Z,2026-11-13T01:00:00Z,FINAL,Mortgage Matchup Center,96,101,NBA regular season,NAMED
+0022600034,New York Knicks,Indiana Pacers,NYK,IND,2026-11-14T00:00:00Z,2026-11-13T23:00:00Z,FINAL,Gainbridge Fieldhouse,104,106,Emirates NBA Cup,NAMED
+0022600035,Milwaukee Bucks,Orlando Magic,MIL,ORL,2026-11-14T00:00:00Z,2026-11-13T23:00:00Z,FINAL,Kia Center,99,107,Emirates NBA Cup,NAMED
+0022600036,Cleveland Cavaliers,Miami Heat,CLE,MIA,2026-11-14T01:00:00Z,2026-11-14T00:00:00Z,FINAL,Kaseya Center,121,133,Emirates NBA Cup,NAMED
+0022600037,Atlanta Hawks,Chicago Bulls,ATL,CHI,2026-11-14T01:00:00Z,2026-11-14T00:00:00Z,FINAL,United Center,117,125,Emirates NBA Cup,NAMED
+0022600038,Memphis Grizzlies,New Orleans Pelicans,MEM,NOP,2026-11-14T01:00:00Z,2026-11-14T00:00:00Z,FINAL,Smoothie King Center,142,111,Emirates NBA Cup,NAMED
+0022600039,Utah Jazz,Houston Rockets,UTA,HOU,2026-11-14T01:30:00Z,2026-11-14T00:30:00Z,FINAL,Toyota Center,118,125,Emirates NBA Cup,NAMED
+0022600040,Golden State Warriors,San Antonio Spurs,GSW,SAS,2026-11-14T02:30:00Z,2026-11-14T01:30:00Z,FINAL,Frost Bank Center,85,123,Emirates NBA Cup,NAMED
+0022600041,Portland Trail Blazers,Sacramento Kings,POR,SAC,2026-11-14T03:00:00Z,2026-11-14T02:00:00Z,FINAL,Golden 1 Center,120,107,Emirates NBA Cup,NAMED
+0022600042,Oklahoma City Thunder,Los Angeles Clippers,OKC,LAC,2026-11-14T03:30:00Z,2026-11-14T02:30:00Z,FINAL,Intuit Dome,112,113,Emirates NBA Cup,NAMED
+0022600231,Denver Nuggets,New Orleans Pelicans,DEN,NOP,2026-11-15T00:00:00Z,2026-11-14T23:00:00Z,FINAL,Smoothie King Center,116,108,NBA regular season,NAMED
+0022600232,Dallas Mavericks,Cleveland Cavaliers,DAL,CLE,2026-11-15T00:30:00Z,2026-11-14T23:30:00Z,FINAL,Rocket Arena,117,127,NBA regular season,NAMED
+0022600233,Detroit Pistons,Miami Heat,DET,MIA,2026-11-15T01:00:00Z,2026-11-15T00:00:00Z,FINAL,Kaseya Center,117,137,NBA regular season,NAMED
+0022600234,Brooklyn Nets,Memphis Grizzlies,BKN,MEM,2026-11-15T01:00:00Z,2026-11-15T00:00:00Z,FINAL,FedExForum,110,129,NBA regular season,NAMED
+0022600235,Chicago Bulls,Minnesota Timberwolves,CHI,MIN,2026-11-15T01:00:00Z,2026-11-15T00:00:00Z,FINAL,Target Center,117,106,NBA regular season,NAMED
+0022600236,Indiana Pacers,Philadelphia 76ers,IND,PHI,2026-11-15T18:00:00Z,2026-11-15T17:00:00Z,FINAL,Xfinity Mobile Arena,124,131,NBA regular season,NAMED
+0022600237,Los Angeles Lakers,Phoenix Suns,LAL,PHX,2026-11-15T21:00:00Z,2026-11-15T20:00:00Z,FINAL,Mortgage Matchup Center,131,123,NBA regular season,NAMED
+0022600238,Charlotte Hornets,Los Angeles Clippers,CHA,LAC,2026-11-15T21:30:00Z,2026-11-15T20:30:00Z,FINAL,Intuit Dome,105,113,NBA regular season,NAMED
+0022600239,San Antonio Spurs,Utah Jazz,SAS,UTA,2026-11-15T22:00:00Z,2026-11-15T21:00:00Z,FINAL,Delta Center,110,102,NBA regular season,NAMED
+0022600240,Dallas Mavericks,Boston Celtics,DAL,BOS,2026-11-15T23:00:00Z,2026-11-15T22:00:00Z,FINAL,TD Garden,94,131,NBA regular season,NAMED
+0022600241,New York Knicks,Toronto Raptors,NYK,TOR,2026-11-15T23:00:00Z,2026-11-15T22:00:00Z,FINAL,Scotiabank Arena,112,108,NBA regular season,NAMED
+0022600242,Houston Rockets,Washington Wizards,HOU,WAS,2026-11-16T00:00:00Z,2026-11-15T23:00:00Z,FINAL,Capital One Arena,147,119,NBA regular season,NAMED
+0022600243,Atlanta Hawks,Milwaukee Bucks,ATL,MIL,2026-11-16T01:00:00Z,2026-11-16T00:00:00Z,FINAL,Fiserv Forum,113,106,NBA regular season,NAMED
+0022600244,Oklahoma City Thunder,Sacramento Kings,OKC,SAC,2026-11-16T02:00:00Z,2026-11-16T01:00:00Z,FINAL,Golden 1 Center,125,103,NBA regular season,NAMED
+0022600245,Orlando Magic,Boston Celtics,ORL,BOS,2026-11-17T00:00:00Z,2026-11-16T23:00:00Z,FINAL,TD Garden,115,105,NBA regular season,NAMED
+0022600246,Chicago Bulls,Cleveland Cavaliers,CHI,CLE,2026-11-17T00:00:00Z,2026-11-16T23:00:00Z,FINAL,Rocket Arena,115,126,NBA regular season,NAMED
+0022600247,Memphis Grizzlies,Washington Wizards,MEM,WAS,2026-11-17T00:00:00Z,2026-11-16T23:00:00Z,FINAL,Capital One Arena,136,120,NBA regular season,NAMED
+0022600248,Philadelphia 76ers,Brooklyn Nets,PHI,BKN,2026-11-17T00:30:00Z,2026-11-16T23:30:00Z,FINAL,Barclays Center,135,123,NBA regular season,NAMED
+0022600249,Houston Rockets,Miami Heat,HOU,MIA,2026-11-17T00:30:00Z,2026-11-16T23:30:00Z,FINAL,Kaseya Center,110,128,NBA regular season,NAMED
+0022600250,Portland Trail Blazers,Minnesota Timberwolves,POR,MIN,2026-11-17T01:00:00Z,2026-11-17T00:00:00Z,FINAL,Target Center,98,106,NBA regular season,NAMED
+0022600251,Golden State Warriors,New Orleans Pelicans,GSW,NOP,2026-11-17T01:00:00Z,2026-11-17T00:00:00Z,FINAL,Smoothie King Center,94,115,NBA regular season,NAMED
+0022600252,Phoenix Suns,Denver Nuggets,PHX,DEN,2026-11-17T02:00:00Z,2026-11-17T01:00:00Z,FINAL,Ball Arena,117,105,NBA regular season,NAMED
+0022600253,New York Knicks,Toronto Raptors,NYK,TOR,2026-11-18T00:30:00Z,2026-11-17T23:30:00Z,FINAL,Scotiabank Arena,111,102,NBA regular season,NAMED
+0022600254,Portland Trail Blazers,Minnesota Timberwolves,POR,MIN,2026-11-18T01:00:00Z,2026-11-18T00:00:00Z,FINAL,Target Center,105,106,NBA regular season,NAMED
+0022600255,Detroit Pistons,San Antonio Spurs,DET,SAS,2026-11-18T01:00:00Z,2026-11-18T00:00:00Z,FINAL,Frost Bank Center,105,93,NBA regular season,NAMED
+0022600257,Utah Jazz,Los Angeles Clippers,UTA,LAC,2026-11-18T03:30:00Z,2026-11-18T02:30:00Z,FINAL,Intuit Dome,132,107,NBA regular season,NAMED
+0022600256,Charlotte Hornets,Los Angeles Lakers,CHA,LAL,2026-11-18T04:00:00Z,2026-11-18T03:00:00Z,FINAL,Crypto.com Arena,114,118,NBA regular season,NAMED
+0022600258,Memphis Grizzlies,Cleveland Cavaliers,MEM,CLE,2026-11-19T00:00:00Z,2026-11-18T23:00:00Z,FINAL,Rocket Arena,124,121,NBA regular season,NAMED
+0022600259,Houston Rockets,Indiana Pacers,HOU,IND,2026-11-19T00:00:00Z,2026-11-18T23:00:00Z,FINAL,Gainbridge Fieldhouse,119,104,NBA regular season,NAMED
+0022600260,Milwaukee Bucks,Miami Heat,MIL,MIA,2026-11-19T00:00:00Z,2026-11-18T23:00:00Z,FINAL,Kaseya Center,130,137,NBA regular season,NAMED
+0022600261,Philadelphia 76ers,Orlando Magic,PHI,ORL,2026-11-19T00:00:00Z,2026-11-18T23:00:00Z,FINAL,Kia Center,121,116,NBA regular season,NAMED
+0022600262,Chicago Bulls,Brooklyn Nets,CHI,BKN,2026-11-19T00:30:00Z,2026-11-18T23:30:00Z,FINAL,Barclays Center,137,107,NBA regular season,NAMED
+0022600263,Washington Wizards,Toronto Raptors,WAS,TOR,2026-11-19T00:30:00Z,2026-11-18T23:30:00Z,FINAL,Scotiabank Arena,103,99,NBA regular season,NAMED
+0022600264,Detroit Pistons,New Orleans Pelicans,DET,NOP,2026-11-19T01:00:00Z,2026-11-19T00:00:00Z,FINAL,Smoothie King Center,122,109,NBA regular season,NAMED
+0022600265,Atlanta Hawks,Oklahoma City Thunder,ATL,OKC,2026-11-19T01:00:00Z,2026-11-19T00:00:00Z,FINAL,Paycom Center,117,112,NBA regular season,NAMED
+0022600267,Golden State Warriors,Dallas Mavericks,GSW,DAL,2026-11-19T01:00:00Z,2026-11-19T00:00:00Z,FINAL,American Airlines Center,94,116,NBA regular season,NAMED
+0022600266,Boston Celtics,Denver Nuggets,BOS,DEN,2026-11-19T02:30:00Z,2026-11-19T01:30:00Z,FINAL,Ball Arena,101,105,NBA regular season,NAMED
+0022600268,Utah Jazz,Los Angeles Lakers,UTA,LAL,2026-11-19T03:00:00Z,2026-11-19T02:00:00Z,FINAL,Crypto.com Arena,109,97,NBA regular season,NAMED
+0022600269,Phoenix Suns,Sacramento Kings,PHX,SAC,2026-11-19T03:00:00Z,2026-11-19T02:00:00Z,FINAL,Golden 1 Center,128,107,NBA regular season,NAMED
+0022600270,Golden State Warriors,Memphis Grizzlies,GSW,MEM,2026-11-20T01:00:00Z,2026-11-20T00:00:00Z,FINAL,FedExForum,98,126,NBA regular season,NAMED
+0022600271,Portland Trail Blazers,Milwaukee Bucks,POR,MIL,2026-11-20T01:00:00Z,2026-11-20T00:00:00Z,FINAL,Fiserv Forum,124,114,NBA regular season,NAMED
+0022600272,New York Knicks,Minnesota Timberwolves,NYK,MIN,2026-11-20T01:00:00Z,2026-11-20T00:00:00Z,FINAL,Target Center,102,99,NBA regular season,NAMED
+0022600273,Los Angeles Clippers,San Antonio Spurs,LAC,SAS,2026-11-20T01:00:00Z,2026-11-20T00:00:00Z,FINAL,Frost Bank Center,112,124,NBA regular season,NAMED
+0022600043,Charlotte Hornets,Atlanta Hawks,CHA,ATL,2026-11-21T00:00:00Z,2026-11-20T23:00:00Z,FINAL,State Farm Arena,97,111,Emirates NBA Cup,NAMED
+0022600044,Orlando Magic,Brooklyn Nets,ORL,BKN,2026-11-21T00:30:00Z,2026-11-20T23:30:00Z,FINAL,Barclays Center,113,111,Emirates NBA Cup,NAMED
+0022600045,Indiana Pacers,Cleveland Cavaliers,IND,CLE,2026-11-21T00:30:00Z,2026-11-20T23:30:00Z,FINAL,Rocket Arena,119,128,Emirates NBA Cup,NAMED
+0022600046,Toronto Raptors,Detroit Pistons,TOR,DET,2026-11-21T00:30:00Z,2026-11-20T23:30:00Z,FINAL,Little Caesars Arena,105,102,Emirates NBA Cup,NAMED
+0022600047,Washington Wizards,Chicago Bulls,WAS,CHI,2026-11-21T01:00:00Z,2026-11-21T00:00:00Z,FINAL,United Center,98,94,Emirates NBA Cup,NAMED
+0022600048,New Orleans Pelicans,Oklahoma City Thunder,NOP,OKC,2026-11-21T01:00:00Z,2026-11-21T00:00:00Z,FINAL,Paycom Center,120,126,Emirates NBA Cup,NAMED
+0022600049,Phoenix Suns,Utah Jazz,PHX,UTA,2026-11-21T02:30:00Z,2026-11-21T01:30:00Z,FINAL,Delta Center,111,101,Emirates NBA Cup,NAMED
+0022600050,Houston Rockets,Denver Nuggets,HOU,DEN,2026-11-21T03:00:00Z,2026-11-21T02:00:00Z,FINAL,Ball Arena,124,133,Emirates NBA Cup,NAMED
+0022600051,Sacramento Kings,Los Angeles Lakers,SAC,LAL,2026-11-21T03:00:00Z,2026-11-21T02:00:00Z,FINAL,Crypto.com Arena,104,106,Emirates NBA Cup,NAMED
+0022600274,Milwaukee Bucks,Philadelphia 76ers,MIL,PHI,2026-11-21T18:00:00Z,2026-11-21T17:00:00Z,FINAL,Xfinity Mobile Arena,129,132,NBA regular season,NAMED
+0022600275,Portland Trail Blazers,New York Knicks,POR,NYK,2026-11-22T00:30:00Z,2026-11-21T23:30:00Z,FINAL,Madison Square Garden,96,97,NBA regular season,NAMED
+0022600276,Los Angeles Clippers,Dallas Mavericks,LAC,DAL,2026-11-22T01:00:00Z,2026-11-22T00:00:00Z,FINAL,American Airlines Center,100,110,NBA regular season,NAMED
+0022600277,Memphis Grizzlies,Minnesota Timberwolves,MEM,MIN,2026-11-22T01:00:00Z,2026-11-22T00:00:00Z,FINAL,Target Center,95,104,NBA regular season,NAMED
+0022600278,New Orleans Pelicans,San Antonio Spurs,NOP,SAS,2026-11-22T01:00:00Z,2026-11-22T00:00:00Z,FINAL,Frost Bank Center,91,114,NBA regular season,NAMED
+0022600279,Boston Celtics,Sacramento Kings,BOS,SAC,2026-11-22T03:00:00Z,2026-11-22T02:00:00Z,FINAL,Golden 1 Center,96,97,NBA regular season,NAMED
+0022600280,Detroit Pistons,Atlanta Hawks,DET,ATL,2026-11-22T20:30:00Z,2026-11-22T19:30:00Z,FINAL,State Farm Arena,97,107,NBA regular season,NAMED
+0022600281,Oklahoma City Thunder,Miami Heat,OKC,MIA,2026-11-22T23:00:00Z,2026-11-22T22:00:00Z,FINAL,Kaseya Center,113,123,NBA regular season,NAMED
+0022600282,Orlando Magic,Washington Wizards,ORL,WAS,2026-11-23T00:00:00Z,2026-11-22T23:00:00Z,FINAL,Capital One Arena,96,116,NBA regular season,NAMED
+0022600283,Denver Nuggets,Chicago Bulls,DEN,CHI,2026-11-23T00:00:00Z,2026-11-22T23:00:00Z,FINAL,United Center,151,145,NBA regular season,NAMED
+0022600284,Dallas Mavericks,Utah Jazz,DAL,UTA,2026-11-23T00:00:00Z,2026-11-22T23:00:00Z,FINAL,Delta Center,116,114,NBA regular season,NAMED
+0022600285,Indiana Pacers,New York Knicks,IND,NYK,2026-11-23T01:00:00Z,2026-11-23T00:00:00Z,FINAL,Madison Square Garden,106,113,NBA regular season,NAMED
+0022600286,Boston Celtics,Golden State Warriors,BOS,GSW,2026-11-23T01:30:00Z,2026-11-23T00:30:00Z,FINAL,Chase Center,87,88,NBA regular season,NAMED
+0022600287,Memphis Grizzlies,Charlotte Hornets,MEM,CHA,2026-11-24T00:00:00Z,2026-11-23T23:00:00Z,FINAL,Spectrum Center,117,111,NBA regular season,NAMED
+0022600288,Portland Trail Blazers,Philadelphia 76ers,POR,PHI,2026-11-24T00:00:00Z,2026-11-23T23:00:00Z,FINAL,Xfinity Mobile Arena,128,111,NBA regular season,NAMED
+0022600289,Oklahoma City Thunder,Indiana Pacers,OKC,IND,2026-11-24T00:30:00Z,2026-11-23T23:30:00Z,FINAL,Gainbridge Fieldhouse,120,125,NBA regular season,NAMED
+0022600290,Milwaukee Bucks,Toronto Raptors,MIL,TOR,2026-11-24T00:30:00Z,2026-11-23T23:30:00Z,FINAL,Scotiabank Arena,116,111,NBA regular season,NAMED
+0022600291,Brooklyn Nets,Minnesota Timberwolves,BKN,MIN,2026-11-24T00:30:00Z,2026-11-23T23:30:00Z,FINAL,Target Center,116,142,NBA regular season,NAMED
+0022600292,Cleveland Cavaliers,Chicago Bulls,CLE,CHI,2026-11-24T01:00:00Z,2026-11-24T00:00:00Z,FINAL,United Center,108,122,NBA regular season,NAMED
+0022600293,Phoenix Suns,New Orleans Pelicans,PHX,NOP,2026-11-24T01:00:00Z,2026-11-24T00:00:00Z,FINAL,Smoothie King Center,123,119,NBA regular season,NAMED
+0022600294,Los Angeles Clippers,Houston Rockets,LAC,HOU,2026-11-24T01:30:00Z,2026-11-24T00:30:00Z,FINAL,Toyota Center,104,116,NBA regular season,NAMED
+0022600295,Utah Jazz,Los Angeles Lakers,UTA,LAL,2026-11-24T03:00:00Z,2026-11-24T02:00:00Z,FINAL,Crypto.com Arena,94,109,NBA regular season,NAMED
+0022600296,San Antonio Spurs,Sacramento Kings,SAS,SAC,2026-11-24T03:00:00Z,2026-11-24T02:00:00Z,FINAL,Golden 1 Center,123,107,NBA regular season,NAMED
+0022600052,Detroit Pistons,Orlando Magic,DET,ORL,2026-11-25T00:00:00Z,2026-11-24T23:00:00Z,FINAL,Kia Center,104,86,Emirates NBA Cup,NAMED
+0022600053,Boston Celtics,Washington Wizards,BOS,WAS,2026-11-25T01:00:00Z,2026-11-25T00:00:00Z,FINAL,Capital One Arena,131,116,Emirates NBA Cup,NAMED
+0022600054,Dallas Mavericks,Denver Nuggets,DAL,DEN,2026-11-25T03:00:00Z,2026-11-25T02:00:00Z,FINAL,Ball Arena,120,101,Emirates NBA Cup,NAMED
+0022600055,Miami Heat,Philadelphia 76ers,MIA,PHI,2026-11-25T22:00:00Z,2026-11-25T21:00:00Z,FINAL,Xfinity Mobile Arena,104,111,Emirates NBA Cup,NAMED
+0022600056,Chicago Bulls,Charlotte Hornets,CHI,CHA,2026-11-26T00:00:00Z,2026-11-25T23:00:00Z,FINAL,Spectrum Center,107,105,Emirates NBA Cup,NAMED
+0022600057,Cleveland Cavaliers,New York Knicks,CLE,NYK,2026-11-26T00:30:00Z,2026-11-25T23:30:00Z,FINAL,Madison Square Garden,102,121,Emirates NBA Cup,NAMED
+0022600058,Minnesota Timberwolves,Oklahoma City Thunder,MIN,OKC,2026-11-26T00:30:00Z,2026-11-25T23:30:00Z,FINAL,Paycom Center,113,106,Emirates NBA Cup,NAMED
+0022600059,Los Angeles Clippers,Memphis Grizzlies,LAC,MEM,2026-11-26T01:00:00Z,2026-11-26T00:00:00Z,FINAL,FedExForum,97,115,Emirates NBA Cup,NAMED
+0022600060,Brooklyn Nets,Milwaukee Bucks,BKN,MIL,2026-11-26T01:00:00Z,2026-11-26T00:00:00Z,FINAL,Fiserv Forum,104,97,Emirates NBA Cup,NAMED
+0022600061,Phoenix Suns,Houston Rockets,PHX,HOU,2026-11-26T01:30:00Z,2026-11-26T00:30:00Z,FINAL,Toyota Center,104,116,Emirates NBA Cup,NAMED
+0022600062,Sacramento Kings,Golden State Warriors,SAC,GSW,2026-11-26T03:00:00Z,2026-11-26T02:00:00Z,FINAL,Chase Center,110,129,Emirates NBA Cup,NAMED
+0022600063,San Antonio Spurs,Portland Trail Blazers,SAS,POR,2026-11-26T03:00:00Z,2026-11-26T02:00:00Z,FINAL,Moda Center,111,116,Emirates NBA Cup,NAMED
+0022600064,Miami Heat,New York Knicks,MIA,NYK,2026-11-28T00:00:00Z,2026-11-27T23:00:00Z,FINAL,Madison Square Garden,108,105,Emirates NBA Cup,NAMED
+0022600065,Milwaukee Bucks,Detroit Pistons,MIL,DET,2026-11-28T00:30:00Z,2026-11-27T23:30:00Z,FINAL,Little Caesars Arena,98,113,Emirates NBA Cup,NAMED
+0022600066,Philadelphia 76ers,Indiana Pacers,PHI,IND,2026-11-28T00:30:00Z,2026-11-27T23:30:00Z,FINAL,Gainbridge Fieldhouse,111,87,Emirates NBA Cup,NAMED
+0022600067,Brooklyn Nets,Toronto Raptors,BKN,TOR,2026-11-28T00:30:00Z,2026-11-27T23:30:00Z,FINAL,Scotiabank Arena,100,124,Emirates NBA Cup,NAMED
+0022600068,Atlanta Hawks,Boston Celtics,ATL,BOS,2026-11-28T01:00:00Z,2026-11-28T00:00:00Z,FINAL,TD Garden,87,86,Emirates NBA Cup,NAMED
+0022600069,Memphis Grizzlies,Minnesota Timberwolves,MEM,MIN,2026-11-28T01:30:00Z,2026-11-28T00:30:00Z,FINAL,Target Center,114,109,Emirates NBA Cup,NAMED
+0022600070,Dallas Mavericks,Phoenix Suns,DAL,PHX,2026-11-28T02:00:00Z,2026-11-28T01:00:00Z,FINAL,Mortgage Matchup Center,113,109,Emirates NBA Cup,NAMED
+0022600071,Los Angeles Lakers,San Antonio Spurs,LAL,SAS,2026-11-28T02:30:00Z,2026-11-28T01:30:00Z,FINAL,Frost Bank Center,96,99,Emirates NBA Cup,NAMED
+0022600072,Denver Nuggets,Utah Jazz,DEN,UTA,2026-11-28T02:30:00Z,2026-11-28T01:30:00Z,FINAL,Delta Center,120,107,Emirates NBA Cup,NAMED
+0022600073,New Orleans Pelicans,Los Angeles Clippers,NOP,LAC,2026-11-28T02:30:00Z,2026-11-28T01:30:00Z,FINAL,Intuit Dome,105,104,Emirates NBA Cup,NAMED
+0022600074,Golden State Warriors,Portland Trail Blazers,GSW,POR,2026-11-28T02:30:00Z,2026-11-28T01:30:00Z,FINAL,Moda Center,94,116,Emirates NBA Cup,NAMED
+0022600297,Orlando Magic,Washington Wizards,ORL,WAS,2026-11-28T22:00:00Z,2026-11-28T21:00:00Z,FINAL,Capital One Arena,116,91,NBA regular season,NAMED
+0022600298,Brooklyn Nets,Charlotte Hornets,BKN,CHA,2026-11-28T23:00:00Z,2026-11-28T22:00:00Z,FINAL,Spectrum Center,118,116,NBA regular season,NAMED
+0022600299,Indiana Pacers,Chicago Bulls,IND,CHI,2026-11-29T01:00:00Z,2026-11-29T00:00:00Z,FINAL,United Center,107,108,NBA regular season,NAMED
+0022600300,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,2026-11-29T01:00:00Z,2026-11-29T00:00:00Z,FINAL,Fiserv Forum,111,119,NBA regular season,NAMED
+0022600301,Philadelphia 76ers,Houston Rockets,PHI,HOU,2026-11-29T01:30:00Z,2026-11-29T00:30:00Z,FINAL,Toyota Center,93,131,NBA regular season,NAMED
+0022600305,Miami Heat,Cleveland Cavaliers,MIA,CLE,2026-11-29T20:30:00Z,2026-11-29T19:30:00Z,FINAL,Rocket Arena,124,119,NBA regular season,NAMED
+0022600302,Los Angeles Lakers,Memphis Grizzlies,LAL,MEM,2026-11-29T21:00:00Z,2026-11-29T20:00:00Z,FINAL,FedExForum,103,95,NBA regular season,NAMED
+0022600303,Boston Celtics,San Antonio Spurs,BOS,SAS,2026-11-29T21:00:00Z,2026-11-29T20:00:00Z,FINAL,Frost Bank Center,105,126,NBA regular season,NAMED
+0022600304,Phoenix Suns,Utah Jazz,PHX,UTA,2026-11-29T22:00:00Z,2026-11-29T21:00:00Z,FINAL,Delta Center,105,112,NBA regular season,NAMED
+0022600306,Orlando Magic,Detroit Pistons,ORL,DET,2026-11-29T23:00:00Z,2026-11-29T22:00:00Z,FINAL,Little Caesars Arena,108,101,NBA regular season,NAMED
+0022600307,Atlanta Hawks,New York Knicks,ATL,NYK,2026-11-29T23:00:00Z,2026-11-29T22:00:00Z,FINAL,Madison Square Garden,132,108,NBA regular season,NAMED
+0022600308,Denver Nuggets,Toronto Raptors,DEN,TOR,2026-11-29T23:00:00Z,2026-11-29T22:00:00Z,FINAL,Scotiabank Arena,105,118,NBA regular season,NAMED
+0022600309,New Orleans Pelicans,Portland Trail Blazers,NOP,POR,2026-11-29T23:00:00Z,2026-11-29T22:00:00Z,FINAL,Moda Center,109,112,NBA regular season,NAMED
+0022600310,Los Angeles Clippers,Golden State Warriors,LAC,GSW,2026-11-30T01:30:00Z,2026-11-30T00:30:00Z,FINAL,Chase Center,103,105,NBA regular season,NAMED
+0022600311,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,2026-11-30T02:00:00Z,2026-11-30T01:00:00Z,FINAL,Golden 1 Center,116,98,NBA regular season,NAMED
+0022600312,Washington Wizards,Charlotte Hornets,WAS,CHA,2026-12-01T00:00:00Z,2026-11-30T23:00:00Z,FINAL,Spectrum Center,103,115,NBA regular season,NAMED
+0022600313,Denver Nuggets,Detroit Pistons,DEN,DET,2026-12-01T00:00:00Z,2026-11-30T23:00:00Z,FINAL,Little Caesars Arena,99,112,NBA regular season,NAMED
+0022600314,Oklahoma City Thunder,Brooklyn Nets,OKC,BKN,2026-12-01T00:30:00Z,2026-11-30T23:30:00Z,FINAL,Barclays Center,109,101,NBA regular season,NAMED
+0022600315,Los Angeles Lakers,Houston Rockets,LAL,HOU,2026-12-01T00:30:00Z,2026-11-30T23:30:00Z,FINAL,Toyota Center,105,110,NBA regular season,NAMED
+0022600316,Boston Celtics,Dallas Mavericks,BOS,DAL,2026-12-01T01:00:00Z,2026-12-01T00:00:00Z,FINAL,American Airlines Center,125,101,NBA regular season,NAMED
+0022600317,San Antonio Spurs,Milwaukee Bucks,SAS,MIL,2026-12-01T01:00:00Z,2026-12-01T00:00:00Z,FINAL,Fiserv Forum,125,132,NBA regular season,NAMED
+0022600318,New Orleans Pelicans,Sacramento Kings,NOP,SAC,2026-12-01T03:00:00Z,2026-12-01T02:00:00Z,FINAL,Golden 1 Center,113,105,NBA regular season,NAMED
+0022600319,Indiana Pacers,Cleveland Cavaliers,IND,CLE,2026-12-02T00:00:00Z,2026-12-01T23:00:00Z,FINAL,Rocket Arena,124,107,NBA regular season,NAMED
+0022600320,Memphis Grizzlies,Philadelphia 76ers,MEM,PHI,2026-12-02T00:00:00Z,2026-12-01T23:00:00Z,FINAL,Xfinity Mobile Arena,97,103,NBA regular season,NAMED
+0022600321,Atlanta Hawks,Miami Heat,ATL,MIA,2026-12-02T00:30:00Z,2026-12-01T23:30:00Z,FINAL,Kaseya Center,100,105,NBA regular season,NAMED
+0022600322,New York Knicks,Chicago Bulls,NYK,CHI,2026-12-02T01:00:00Z,2026-12-02T00:00:00Z,FINAL,United Center,117,123,NBA regular season,NAMED
+0022600323,Toronto Raptors,Houston Rockets,TOR,HOU,2026-12-02T01:30:00Z,2026-12-02T00:30:00Z,FINAL,Toyota Center,114,119,NBA regular season,NAMED
+0022600324,Los Angeles Clippers,Phoenix Suns,LAC,PHX,2026-12-02T02:00:00Z,2026-12-02T01:00:00Z,FINAL,Mortgage Matchup Center,104,94,NBA regular season,NAMED
+0022600326,Utah Jazz,Golden State Warriors,UTA,GSW,2026-12-02T03:00:00Z,2026-12-02T02:00:00Z,FINAL,Chase Center,114,110,NBA regular season,NAMED
+0022600325,Minnesota Timberwolves,Portland Trail Blazers,MIN,POR,2026-12-02T04:00:00Z,2026-12-02T03:00:00Z,FINAL,Moda Center,113,104,NBA regular season,NAMED
+0022600327,Memphis Grizzlies,Detroit Pistons,MEM,DET,2026-12-03T00:00:00Z,2026-12-02T23:00:00Z,FINAL,Little Caesars Arena,89,97,NBA regular season,NAMED
+0022600328,Denver Nuggets,Philadelphia 76ers,DEN,PHI,2026-12-03T00:00:00Z,2026-12-02T23:00:00Z,FINAL,Xfinity Mobile Arena,103,119,NBA regular season,NAMED
+0022600329,Charlotte Hornets,Boston Celtics,CHA,BOS,2026-12-03T00:30:00Z,2026-12-02T23:30:00Z,FINAL,TD Garden,99,105,NBA regular season,NAMED
+0022600330,Orlando Magic,Dallas Mavericks,ORL,DAL,2026-12-03T01:00:00Z,2026-12-03T00:00:00Z,FINAL,American Airlines Center,104,96,NBA regular season,NAMED
+0022600331,New York Knicks,Milwaukee Bucks,NYK,MIL,2026-12-03T01:00:00Z,2026-12-03T00:00:00Z,FINAL,Fiserv Forum,103,114,NBA regular season,NAMED
+0022600332,Los Angeles Lakers,New Orleans Pelicans,LAL,NOP,2026-12-03T01:00:00Z,2026-12-03T00:00:00Z,FINAL,Smoothie King Center,129,123,NBA regular season,NAMED
+0022600333,Brooklyn Nets,Oklahoma City Thunder,BKN,OKC,2026-12-03T01:00:00Z,2026-12-03T00:00:00Z,FINAL,Paycom Center,119,111,NBA regular season,NAMED
+0022600336,Indiana Pacers,Atlanta Hawks,IND,ATL,2026-12-03T01:00:00Z,2026-12-03T00:00:00Z,FINAL,State Farm Arena,127,119,NBA regular season,NAMED
+0022600339,Toronto Raptors,San Antonio Spurs,TOR,SAS,2026-12-03T01:00:00Z,2026-12-03T00:00:00Z,FINAL,Frost Bank Center,109,120,NBA regular season,NAMED
+0022600334,Sacramento Kings,Phoenix Suns,SAC,PHX,2026-12-03T02:00:00Z,2026-12-03T01:00:00Z,FINAL,Mortgage Matchup Center,101,116,NBA regular season,NAMED
+0022600335,Minnesota Timberwolves,Los Angeles Clippers,MIN,LAC,2026-12-03T03:30:00Z,2026-12-03T02:30:00Z,FINAL,Intuit Dome,124,122,NBA regular season,NAMED
+0022600337,Washington Wizards,Miami Heat,WAS,MIA,2026-12-04T00:30:00Z,2026-12-03T23:30:00Z,FINAL,Kaseya Center,121,125,NBA regular season,NAMED
+0022600338,Cleveland Cavaliers,Chicago Bulls,CLE,CHI,2026-12-04T01:00:00Z,2026-12-04T00:00:00Z,FINAL,United Center,116,104,NBA regular season,NAMED
+0022600340,Utah Jazz,Portland Trail Blazers,UTA,POR,2026-12-04T03:00:00Z,2026-12-04T02:00:00Z,FINAL,Moda Center,109,118,NBA regular season,NAMED
+0022601202,Philadelphia 76ers,Atlanta Hawks,PHI,ATL,2026-12-05T00:00:00Z,2026-12-04T23:00:00Z,LIVE,State Farm Arena,,,Emirates NBA Cup,NAMED
+0022601203,San Antonio Spurs,Dallas Mavericks,SAS,DAL,2026-12-05T02:30:00Z,2026-12-05T01:30:00Z,SCHEDULED,American Airlines Center,,,Emirates NBA Cup,NAMED
+0022601201,Boston Celtics,Detroit Pistons,BOS,DET,2026-12-06T00:30:00Z,2026-12-05T23:30:00Z,SCHEDULED,Little Caesars Arena,,,Emirates NBA Cup,NAMED
+0022601204,Memphis Grizzlies,Portland Trail Blazers,MEM,POR,2026-12-06T03:00:00Z,2026-12-06T02:00:00Z,SCHEDULED,Moda Center,,,Emirates NBA Cup,NAMED
+0022601205,Phoenix Suns,Houston Rockets,PHX,HOU,2026-12-06T20:30:00Z,2026-12-06T19:30:00Z,SCHEDULED,Toyota Center,,,NBA regular season,NAMED
+0022601206,Milwaukee Bucks,Utah Jazz,MIL,UTA,2026-12-06T22:00:00Z,2026-12-06T21:00:00Z,SCHEDULED,Delta Center,,,NBA regular season,NAMED
+0022601207,Orlando Magic,Cleveland Cavaliers,ORL,CLE,2026-12-06T23:00:00Z,2026-12-06T22:00:00Z,SCHEDULED,Rocket Arena,,,NBA regular season,NAMED
+0022601208,Washington Wizards,New York Knicks,WAS,NYK,2026-12-06T23:00:00Z,2026-12-06T22:00:00Z,SCHEDULED,Madison Square Garden,,,NBA regular season,NAMED
+0022601209,Los Angeles Clippers,Minnesota Timberwolves,LAC,MIN,2026-12-07T00:00:00Z,2026-12-06T23:00:00Z,SCHEDULED,Target Center,,,NBA regular season,NAMED
+0022601210,Los Angeles Lakers,Oklahoma City Thunder,LAL,OKC,2026-12-07T00:00:00Z,2026-12-06T23:00:00Z,SCHEDULED,Paycom Center,,,NBA regular season,NAMED
+0022601211,Sacramento Kings,Denver Nuggets,SAC,DEN,2026-12-07T02:00:00Z,2026-12-07T01:00:00Z,SCHEDULED,Ball Arena,,,NBA regular season,NAMED
+0022601212,Miami Heat,Indiana Pacers,MIA,IND,2026-12-08T00:00:00Z,2026-12-07T23:00:00Z,SCHEDULED,Gainbridge Fieldhouse,,,NBA regular season,NAMED
+0022601213,Charlotte Hornets,Toronto Raptors,CHA,TOR,2026-12-08T00:30:00Z,2026-12-07T23:30:00Z,SCHEDULED,Scotiabank Arena,,,NBA regular season,NAMED
+0022601214,Brooklyn Nets,Chicago Bulls,BKN,CHI,2026-12-08T01:00:00Z,2026-12-08T00:00:00Z,SCHEDULED,United Center,,,NBA regular season,NAMED
+0022601215,Golden State Warriors,New Orleans Pelicans,GSW,NOP,2026-12-08T01:00:00Z,2026-12-08T00:00:00Z,SCHEDULED,Smoothie King Center,,,NBA regular season,NAMED
+0022601229,,,,,2026-12-08T05:00:00Z,2026-12-08T04:00:00Z,SCHEDULED,,,,Emirates NBA Cup,TBD
+0022601230,,,,,2026-12-08T05:00:00Z,2026-12-08T04:00:00Z,SCHEDULED,,,,Emirates NBA Cup,TBD
+0022601216,New York Knicks,Charlotte Hornets,NYK,CHA,2026-12-11T00:00:00Z,2026-12-10T23:00:00Z,SCHEDULED,Spectrum Center,,,NBA regular season,NAMED
+0022601217,Chicago Bulls,Orlando Magic,CHI,ORL,2026-12-11T00:00:00Z,2026-12-10T23:00:00Z,SCHEDULED,Kia Center,,,NBA regular season,NAMED
+0022601218,Indiana Pacers,Washington Wizards,IND,WAS,2026-12-11T00:00:00Z,2026-12-10T23:00:00Z,SCHEDULED,Capital One Arena,,,NBA regular season,NAMED
+0022601219,New Orleans Pelicans,Brooklyn Nets,NOP,BKN,2026-12-11T00:30:00Z,2026-12-10T23:30:00Z,SCHEDULED,Barclays Center,,,NBA regular season,NAMED
+0022601220,Cleveland Cavaliers,Miami Heat,CLE,MIA,2026-12-11T00:30:00Z,2026-12-10T23:30:00Z,SCHEDULED,Kaseya Center,,,NBA regular season,NAMED
+0022601221,Toronto Raptors,Milwaukee Bucks,TOR,MIL,2026-12-11T01:00:00Z,2026-12-11T00:00:00Z,SCHEDULED,Fiserv Forum,,,NBA regular season,NAMED
+0022601222,Oklahoma City Thunder,Phoenix Suns,OKC,PHX,2026-12-11T02:00:00Z,2026-12-11T01:00:00Z,SCHEDULED,Mortgage Matchup Center,,,NBA regular season,NAMED
+0022601223,Denver Nuggets,Golden State Warriors,DEN,GSW,2026-12-11T03:00:00Z,2026-12-11T02:00:00Z,SCHEDULED,Chase Center,,,NBA regular season,NAMED
+0022601224,Utah Jazz,Los Angeles Lakers,UTA,LAL,2026-12-11T03:00:00Z,2026-12-11T02:00:00Z,SCHEDULED,Crypto.com Arena,,,NBA regular season,NAMED
+0022601225,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,2026-12-11T03:00:00Z,2026-12-11T02:00:00Z,SCHEDULED,Golden 1 Center,,,NBA regular season,NAMED
+0022601226,Houston Rockets,Los Angeles Clippers,HOU,LAC,2026-12-11T03:30:00Z,2026-12-11T02:30:00Z,SCHEDULED,Intuit Dome,,,NBA regular season,NAMED
