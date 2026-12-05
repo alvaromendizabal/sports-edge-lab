@@ -4,7 +4,7 @@ The December 4 audit covers 325 final NBA games. A first-party default-card reco
 
 [Open the NBA scoreboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/) · [Game-level evidence and forecast summaries](../../../docs/nba/season-accuracy/) · [December 4 archive](../../../docs/nba/season-accuracy/archive_dec04.html)
 
-# NBA Frontier — R15 preparation verified; R14 progress recovered
+## Archived December 3 snapshot · R15 preparation and R14 progress
 
 <!-- NBA DECEMBER 3 R15 STATUS BEGIN -->
 ## December 3 — R15 preparation verified; R14 progress recovered
