@@ -1,0 +1,954 @@
+2026 FBS | Kalshi default game-card full-game spread one hour before kickoff
+Schedule snapshot 2026-12-05 00:20:00Z | 891 eligible finals | 0 verified featured spreads | 0 graded
+
+Game ID	Away	Home	Scheduled kickoff UTC	Target UTC	Game state	Away–home score	Featured-spread decision status	Next seven days
+401856766	North Carolina	TCU	2026-08-29T16:00:00Z	2026-08-29 15:00:00Z	Completed	15–10	Default card unresolved	0
+401864494	San José State	USC	2026-08-29T19:00:00Z	2026-08-29 18:00:00Z	Completed	26–42	Default card unresolved	0
+401858202	NC State	Virginia	2026-08-29T19:30:00Z	2026-08-29 18:30:00Z	Completed	8–34	Default card unresolved	0
+401864577	Jacksonville State	North Dakota State	2026-08-29T21:30:00Z	2026-08-29 20:30:00Z	Completed	7–33	Default card unresolved	0
+401866408	Sacramento State	Eastern Michigan	2026-08-29T22:30:00Z	2026-08-29 21:30:00Z	Completed	17–28	Default card unresolved	0
+401858201	Hawai'i	Stanford	2026-08-29T23:00:00Z	2026-08-29 22:00:00Z	Completed	27–37	Default card unresolved	0
+401864570	New Mexico State	Florida State	2026-08-29T23:00:00Z	2026-08-29 22:00:00Z	Completed	17–34	Default card unresolved	0
+401862693	Memphis	UNLV	2026-08-30T02:00:00Z	2026-08-30 01:00:00Z	Completed	27–21	Default card unresolved	0
+401858423	Massachusetts	Rutgers	2026-09-03T22:00:00Z	2026-09-03 21:00:00Z	Completed	37–21	Default card unresolved	0
+401856767	Bethune-Cookman	UCF	2026-09-03T23:00:00Z	2026-09-03 22:00:00Z	Completed	6–73	Default card unresolved	0
+401858204	Akron	Wake Forest	2026-09-03T23:00:00Z	2026-09-03 22:00:00Z	Completed	16–38	Default card unresolved	0
+401864424	Merrimack	Delaware	2026-09-03T23:00:00Z	2026-09-03 22:00:00Z	Completed	7–42	Default card unresolved	0
+401864425	West Georgia	Kennesaw State	2026-09-03T23:00:00Z	2026-09-03 22:00:00Z	Completed	0–47	Default card unresolved	0
+401866409	UAlbany	Buffalo	2026-09-03T23:00:00Z	2026-09-03 22:00:00Z	Completed	17–21	Default card unresolved	0
+401856663	Arkansas-Pine Bluff	Missouri	2026-09-04T00:00:00Z	2026-09-03 23:00:00Z	Completed	14–54	Default card unresolved	0
+401856776	Colorado	Georgia Tech	2026-09-04T00:00:00Z	2026-09-03 23:00:00Z	Completed	14–13	Default card unresolved	0
+401858422	Eastern Illinois	Minnesota	2026-09-04T00:00:00Z	2026-09-03 23:00:00Z	Completed	7–59	Default card unresolved	0
+401856768	Idaho	Utah	2026-09-04T01:00:00Z	2026-09-04 00:00:00Z	Completed	14–66	Default card unresolved	0
+401858424	UAB	Illinois	2026-09-04T01:00:00Z	2026-09-04 00:00:00Z	Completed	23–42	Default card unresolved	0
+401864495	San José State	Eastern Michigan	2026-09-04T22:30:00Z	2026-09-04 21:30:00Z	Completed	27–21	Default card unresolved	0
+401858435	Indiana State	Purdue	2026-09-04T23:00:00Z	2026-09-04 22:00:00Z	Completed	19–44	Default card unresolved	0
+401866623	North Carolina A&T	Georgia State	2026-09-04T23:00:00Z	2026-09-04 22:00:00Z	Completed	10–59	Default card unresolved	0
+401856664	UTEP	Oklahoma	2026-09-05T00:00:00Z	2026-09-04 23:00:00Z	Completed	0–51	Default card unresolved	0
+401856769	Long Island University	Kansas	2026-09-05T00:00:00Z	2026-09-04 23:00:00Z	Completed	6–51	Default card unresolved	0
+401858429	Toledo	Michigan State	2026-09-05T00:00:00Z	2026-09-04 23:00:00Z	Completed	20–30	Default card unresolved	0
+401858206	Miami	Stanford	2026-09-05T01:00:00Z	2026-09-05 00:00:00Z	Completed	45–6	Default card unresolved	0
+401858436	Fresno State	USC	2026-09-05T01:00:00Z	2026-09-05 00:00:00Z	Completed	0–39	Default card unresolved	0
+401856634	East Carolina	Alabama	2026-09-05T16:00:00Z	2026-09-05 15:00:00Z	Completed	10–48	Default card unresolved	0
+401856778	Oregon State	Houston	2026-09-05T16:00:00Z	2026-09-05 15:00:00Z	Completed	20–33	Default card unresolved	0
+401856780	Coastal Carolina	West Virginia	2026-09-05T16:00:00Z	2026-09-05 15:00:00Z	Completed	24–31	Default card unresolved	0
+401858208	New Hampshire	Syracuse	2026-09-05T16:00:00Z	2026-09-05 15:00:00Z	Completed	3–66	Default card unresolved	0
+401858425	North Texas	Indiana	2026-09-05T16:00:00Z	2026-09-05 15:00:00Z	Completed	16–52	Default card unresolved	0
+401858430	Ohio	Nebraska	2026-09-05T16:00:00Z	2026-09-05 15:00:00Z	Completed	21–49	Default card unresolved	0
+401861962	Lafayette	UConn	2026-09-05T16:00:00Z	2026-09-05 15:00:00Z	Completed	7–56	Default card unresolved	0
+401862701	Bryant	Army	2026-09-05T16:00:00Z	2026-09-05 15:00:00Z	Completed	3–59	Default card unresolved	0
+401866410	Tarleton State	Bowling Green	2026-09-05T16:00:00Z	2026-09-05 15:00:00Z	Completed	20–13	Default card unresolved	0
+401869960	Liberty	James Madison	2026-09-05T16:00:00Z	2026-09-05 15:00:00Z	Completed	13–20	Default card unresolved	0
+401858207	Miami (OH)	Pittsburgh	2026-09-05T16:30:00Z	2026-09-05 15:30:00Z	Completed	14–59	Default card unresolved	0
+401858432	Ball State	Ohio State	2026-09-05T16:30:00Z	2026-09-05 15:30:00Z	Completed	3–56	Default card unresolved	0
+401856665	Kent State	South Carolina	2026-09-05T16:45:00Z	2026-09-05 15:45:00Z	Completed	0–57	Default card unresolved	0
+401856659	Youngstown State	Kentucky	2026-09-05T17:00:00Z	2026-09-05 16:00:00Z	Completed	13–45	Default card unresolved	0
+401856779	Southeast Missouri State	Iowa State	2026-09-05T17:00:00Z	2026-09-05 16:00:00Z	Completed	10–38	Default card unresolved	0
+401864496	Duquesne	Air Force	2026-09-05T17:00:00Z	2026-09-05 16:00:00Z	Completed	0–34	Default card unresolved	0
+401862698	Rhode Island	Temple	2026-09-05T18:00:00Z	2026-09-05 17:00:00Z	Completed	14–38	Default card unresolved	0
+401856658	Tennessee State	Georgia	2026-09-05T19:00:00Z	2026-09-05 18:00:00Z	Completed	3–63	Default card unresolved	0
+401856636	Baylor	Auburn	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	16–17	Default card unresolved	0
+401856666	Furman	Tennessee	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	9–56	Default card unresolved	0
+401856667	Texas State	Texas	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	7–59	Default card unresolved	0
+401856777	Boston College	Cincinnati	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	15–34	Default card unresolved	0
+401858209	Tulane	Duke	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	3–17	Default card unresolved	0
+401858433	Boise State	Oregon	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	27–34	Default card unresolved	0
+401858434	Marshall	Penn State	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	0–45	Default card unresolved	0
+401862694	The Citadel	Charlotte	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	43–41	Default card unresolved	0
+401862696	Towson	Navy	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	15–42	Default card unresolved	0
+401862700	UT Rio Grande Valley	UTSA	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	16–45	Default card unresolved	0
+401864499	Fordham	North Dakota State	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	0–38	Default card unresolved	0
+401866627	Maine	App State	2026-09-05T19:30:00Z	2026-09-05 18:30:00Z	Completed	3–55	Default card unresolved	0
+401856772	Oklahoma State	Tulsa	2026-09-05T19:45:00Z	2026-09-05 18:45:00Z	Completed	10–24	Default card unresolved	0
+401856635	North Alabama	Arkansas	2026-09-05T20:15:00Z	2026-09-05 19:15:00Z	Completed	14–31	Default card unresolved	0
+401858426	Northern Illinois	Iowa	2026-09-05T20:15:00Z	2026-09-05 19:15:00Z	Completed	0–40	Default card unresolved	0
+401868356	Alcorn State	Southern Miss	2026-09-05T21:00:00Z	2026-09-05 20:00:00Z	Completed	3–49	Default card unresolved	0
+401860878	Wyoming	Colorado State	2026-09-05T22:00:00Z	2026-09-05 21:00:00Z	Completed	13–35	Default card unresolved	0
+401867973	Norfolk State	Old Dominion	2026-09-05T22:00:00Z	2026-09-05 21:00:00Z	Completed	10–31	Default card unresolved	0
+401856668	Missouri State	Texas A&M	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	0–50	Default card unresolved	0
+401856669	Austin Peay	Vanderbilt	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	9–28	Default card unresolved	0
+401856770	Abilene Christian	Texas Tech	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	10–33	Default card unresolved	0
+401856771	Nicholls	Kansas State	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	3–71	Default card unresolved	0
+401860880	Idaho State	Utah State	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	29–17	Default card unresolved	0
+401862695	Arkansas State	Memphis	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	24–42	Default card unresolved	0
+401862697	Houston Christian	Rice	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	3–31	Default card unresolved	0
+401862699	Florida International	South Florida	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	9–19	Default card unresolved	0
+401867866	Murray State	Middle Tennessee	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	14–38	Default card unresolved	0
+401868140	Eastern Kentucky	Jacksonville State	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	7–49	Default card unresolved	0
+401868170	Charleston Southern	Georgia Southern	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	0–31	Default card unresolved	0
+401868316	SE Louisiana	South Alabama	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	14–39	Default card unresolved	0
+401870763	Sam Houston	Troy	2026-09-05T23:00:00Z	2026-09-05 22:00:00Z	Completed	21–24	Default card unresolved	0
+401856660	Clemson	LSU	2026-09-05T23:30:00Z	2026-09-05 22:30:00Z	Completed	10–51	Default card unresolved	0
+401856662	UL Monroe	Mississippi State	2026-09-05T23:30:00Z	2026-09-05 22:30:00Z	Completed	13–62	Default card unresolved	0
+401858211	VMI	Virginia Tech	2026-09-05T23:30:00Z	2026-09-05 22:30:00Z	Completed	3–73	Default card unresolved	0
+401858428	Western Michigan	Michigan	2026-09-05T23:30:00Z	2026-09-05 22:30:00Z	Completed	12–13	Default card unresolved	0
+401869129	Northwestern State	Louisiana Tech	2026-09-05T23:30:00Z	2026-09-05 22:30:00Z	Completed	6–80	Default card unresolved	0
+401856637	Florida Atlantic	Florida	2026-09-05T23:45:00Z	2026-09-05 22:45:00Z	Completed	21–66	Default card unresolved	0
+401856775	Utah Tech	BYU	2026-09-06T00:00:00Z	2026-09-05 23:00:00Z	Completed	7–63	Default card unresolved	0
+401858427	Hampton	Maryland	2026-09-06T00:00:00Z	2026-09-05 23:00:00Z	Completed	0–62	Default card unresolved	0
+401858431	South Dakota State	Northwestern	2026-09-06T00:00:00Z	2026-09-05 23:00:00Z	Completed	18–34	Default card unresolved	0
+401869142	Lamar	Louisiana	2026-09-06T00:00:00Z	2026-09-05 23:00:00Z	Completed	7–38	Default card unresolved	0
+401870790	Mercyhurst	New Mexico State	2026-09-06T01:00:00Z	2026-09-06 00:00:00Z	Completed	14–51	Default card unresolved	0
+401856773	Northern Arizona	Arizona	2026-09-06T01:30:00Z	2026-09-06 00:30:00Z	Completed	7–35	Default card unresolved	0
+401860879	Portland State	San Diego State	2026-09-06T01:30:00Z	2026-09-06 00:30:00Z	Completed	20–53	Default card unresolved	0
+401856774	Morgan State	Arizona State	2026-09-06T02:00:00Z	2026-09-06 01:00:00Z	Completed	7–70	Default card unresolved	0
+401864497	UNLV	Hawai'i	2026-09-06T02:00:00Z	2026-09-06 01:00:00Z	Completed	21–6	Default card unresolved	0
+401864498	Central Michigan	New Mexico	2026-09-06T02:00:00Z	2026-09-06 01:00:00Z	Completed	7–38	Default card unresolved	0
+401866411	Mississippi Valley State	Sacramento State	2026-09-06T02:00:00Z	2026-09-06 01:00:00Z	Completed	0–52	Default card unresolved	0
+401858210	UCLA	California	2026-09-06T02:30:00Z	2026-09-06 01:30:00Z	Completed	45–24	Default card unresolved	0
+401864432	Western Kentucky	Nevada	2026-09-06T02:30:00Z	2026-09-06 01:30:00Z	Completed	14–49	Default card unresolved	0
+401858437	Washington State	Washington	2026-09-06T20:00:00Z	2026-09-06 19:00:00Z	Completed	10–24	Default card unresolved	0
+401856661	Louisville	Ole Miss	2026-09-06T23:30:00Z	2026-09-06 22:30:00Z	Completed	38–41	Default card unresolved	0
+401858438	Wisconsin	Notre Dame	2026-09-06T23:30:00Z	2026-09-06 22:30:00Z	Completed	13–41	Default card unresolved	0
+401858212	SMU	Florida State	2026-09-07T23:30:00Z	2026-09-07 22:30:00Z	Completed	27–24	Default card unresolved	0
+401858213	Florida A&M	Miami	2026-09-11T00:00:00Z	2026-09-10 23:00:00Z	Completed	7–77	Default card unresolved	0
+401858215	Villanova	Louisville	2026-09-11T23:00:00Z	2026-09-11 22:00:00Z	Completed	13–59	Default card unresolved	0
+401858220	Norfolk State	Virginia	2026-09-11T23:00:00Z	2026-09-11 22:00:00Z	Completed	3–59	Default card unresolved	0
+401858222	Richmond	NC State	2026-09-11T23:00:00Z	2026-09-11 22:00:00Z	Completed	0–73	Default card unresolved	0
+401858214	Rutgers	Boston College	2026-09-11T23:30:00Z	2026-09-11 22:30:00Z	Completed	21–28	Default card unresolved	0
+401856678	Missouri	Kansas	2026-09-12T00:00:00Z	2026-09-11 23:00:00Z	Completed	38–21	Default card unresolved	0
+401856679	Oklahoma	Michigan	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	10–17	Default card unresolved	0
+401856683	Arizona State	Texas A&M	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	20–48	Default card unresolved	0
+401856781	Washington State	Kansas State	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	7–34	Default card unresolved	0
+401856782	Oregon	Oklahoma State	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	31–39	Default card unresolved	0
+401858218	East Tennessee State	North Carolina	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	3–35	Default card unresolved	0
+401858221	Old Dominion	Virginia Tech	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	21–44	Default card unresolved	0
+401858224	Wake Forest	Purdue	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	38–36	Default card unresolved	0
+401858439	Howard	Indiana	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	0–55	Default card unresolved	0
+401858442	Penn State	Temple	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	27–9	Default card unresolved	0
+401862702	South Florida	Army	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	28–24	Default card unresolved	0
+401864571	App State	East Carolina	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	27–24	Default card unresolved	0
+401866416	Wofford	Kent State	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	15–36	Default card unresolved	0
+401867929	Wagner	James Madison	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	3–87	Default card unresolved	0
+401868187	Gardner-Webb	Liberty	2026-09-12T16:00:00Z	2026-09-12 15:00:00Z	Completed	23–24	Default card unresolved	0
+401856673	Western Kentucky	Georgia	2026-09-12T16:45:00Z	2026-09-12 15:45:00Z	Completed	20–70	Default card unresolved	0
+401856791	UT Martin	West Virginia	2026-09-12T17:00:00Z	2026-09-12 16:00:00Z	Completed	7–52	Default card unresolved	0
+401866415	Colgate	Central Michigan	2026-09-12T17:00:00Z	2026-09-12 16:00:00Z	Completed	10–13	Default card unresolved	0
+401866417	Holy Cross	Miami (OH)	2026-09-12T17:00:00Z	2026-09-12 16:00:00Z	Completed	7–45	Default card unresolved	0
+401866413	Stony Brook	Ball State	2026-09-12T18:00:00Z	2026-09-12 17:00:00Z	Completed	17–41	Default card unresolved	0
+401856674	Alabama	Kentucky	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	45–17	Default card unresolved	0
+401856677	Mississippi State	Minnesota	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	38–13	Default card unresolved	0
+401856785	Weber State	Colorado	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	21–52	Default card unresolved	0
+401856790	UCF	Pittsburgh	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	7–12	Default card unresolved	0
+401856810	Arizona	BYU	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	17–28	Default card unresolved	0
+401858216	California	Syracuse	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	21–18	Default card unresolved	0
+401858217	Duke	Illinois	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	31–27	Default card unresolved	0
+401858440	Eastern Michigan	Michigan State	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	7–35	Default card unresolved	0
+401858444	Maryland	UConn	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	38–14	Default card unresolved	0
+401858446	Utah State	Washington	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	14–16	Default card unresolved	0
+401859184	Rice	Notre Dame	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	0–52	Default card unresolved	0
+401860884	UTSA	Texas State	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	31–26	Default card unresolved	0
+401862708	UL Monroe	UAB	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	20–26	Default card unresolved	0
+401866412	Robert Morris	Akron	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	10–45	Default card unresolved	0
+401866419	Central Connecticut	Toledo	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	10–63	Default card unresolved	0
+401866420	Sacred Heart	Massachusetts	2026-09-12T19:30:00Z	2026-09-12 18:30:00Z	Completed	10–37	Default card unresolved	0
+401862705	UNLV	North Texas	2026-09-12T19:45:00Z	2026-09-12 18:45:00Z	Completed	6–44	Default card unresolved	0
+401858223	UC Davis	SMU	2026-09-12T20:00:00Z	2026-09-12 19:00:00Z	Completed	10–56	Default card unresolved	0
+401864506	Northern Colorado	Wyoming	2026-09-12T20:00:00Z	2026-09-12 19:00:00Z	Completed	13–21	Default card unresolved	0
+401865252	Mercyhurst	New Mexico	2026-09-12T20:00:00Z	2026-09-12 19:00:00Z	Completed	7–70	Default card unresolved	0
+401868326	Alabama State	Troy	2026-09-12T20:00:00Z	2026-09-12 19:00:00Z	Completed	17–34	Default card unresolved	0
+401856684	Delaware	Vanderbilt	2026-09-12T20:15:00Z	2026-09-12 19:15:00Z	Completed	26–35	Default card unresolved	0
+401856672	Campbell	Florida	2026-09-12T21:30:00Z	2026-09-12 20:30:00Z	Completed	3–52	Default card unresolved	0
+401860881	Memphis	Boise State	2026-09-12T22:00:00Z	2026-09-12 21:00:00Z	Completed	20–38	Default card unresolved	0
+401866414	Buffalo	Florida International	2026-09-12T22:00:00Z	2026-09-12 21:00:00Z	Completed	20–33	Default card unresolved	0
+401866418	Jacksonville State	Ohio	2026-09-12T22:00:00Z	2026-09-12 21:00:00Z	Completed	27–29	Default card unresolved	0
+401866421	Monmouth	Western Michigan	2026-09-12T22:30:00Z	2026-09-12 21:30:00Z	Completed	14–49	Default card unresolved	0
+401856680	Towson	South Carolina	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	9–45	Default card unresolved	0
+401856681	Tennessee	Georgia Tech	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	45–24	Default card unresolved	0
+401856786	Western Carolina	Cincinnati	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	10–62	Default card unresolved	0
+401856787	Southern	Houston	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	6–77	Default card unresolved	0
+401858441	Bowling Green	Nebraska	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	7–56	Default card unresolved	0
+401860882	Southern Utah	Colorado State	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	24–58	Default card unresolved	0
+401862707	Tulsa	Sam Houston	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	23–17	Default card unresolved	0
+401864503	Illinois State	Northern Illinois	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	28–24	Default card unresolved	0
+401864575	South Alabama	Tulane	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	24–28	Default card unresolved	0
+401868241	West Georgia	Arkansas State	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	7–52	Default card unresolved	0
+401869955	Georgia State	Kennesaw State	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	31–17	Default card unresolved	0
+401871045	Middle Tennessee	Marshall	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	26–28	Default card unresolved	0
+401871046	Lindenwood	Missouri State	2026-09-12T23:00:00Z	2026-09-12 22:00:00Z	Completed	14–48	Default card unresolved	0
+401858443	San Diego State	UCLA	2026-09-12T23:15:00Z	2026-09-12 22:15:00Z	Completed	10–28	Default card unresolved	0
+401858447	Western Illinois	Wisconsin	2026-09-12T23:15:00Z	2026-09-12 22:15:00Z	Completed	9–36	Default card unresolved	0
+401856682	Ohio State	Texas	2026-09-12T23:30:00Z	2026-09-12 22:30:00Z	Completed	23–24	Default card unresolved	0
+401856783	Texas Tech	Oregon State	2026-09-12T23:30:00Z	2026-09-12 22:30:00Z	Completed	35–24	Default card unresolved	0
+401856788	Iowa State	Iowa	2026-09-12T23:30:00Z	2026-09-12 22:30:00Z	Completed	13–16	Default card unresolved	0
+401858219	Georgia Southern	Clemson	2026-09-12T23:30:00Z	2026-09-12 22:30:00Z	Completed	7–22	Default card unresolved	0
+401862703	Navy	Florida Atlantic	2026-09-12T23:30:00Z	2026-09-12 22:30:00Z	Completed	30–38	Default card unresolved	0
+401867796	Louisiana Tech	LSU	2026-09-12T23:30:00Z	2026-09-12 22:30:00Z	Completed	14–45	Default card unresolved	0
+401868008	Fordham	Coastal Carolina	2026-09-12T23:30:00Z	2026-09-12 22:30:00Z	Completed	7–45	Default card unresolved	0
+401856671	Southern Miss	Auburn	2026-09-12T23:45:00Z	2026-09-12 22:45:00Z	Completed	8–43	Default card unresolved	0
+401856676	Charlotte	Ole Miss	2026-09-12T23:45:00Z	2026-09-12 22:45:00Z	Completed	9–41	Default card unresolved	0
+401856784	Prairie View A&M	Baylor	2026-09-13T00:00:00Z	2026-09-12 23:00:00Z	Completed	3–44	Default card unresolved	0
+401856789	Grambling	TCU	2026-09-13T00:00:00Z	2026-09-12 23:00:00Z	Completed	7–63	Default card unresolved	0
+401864504	Cal Poly	San José State	2026-09-13T01:00:00Z	2026-09-13 00:00:00Z	Completed	20–30	Default card unresolved	0
+401864505	Texas Southern	UTEP	2026-09-13T01:00:00Z	2026-09-13 00:00:00Z	Completed	10–51	Default card unresolved	0
+401864502	North Dakota State	Air Force	2026-09-13T02:00:00Z	2026-09-13 01:00:00Z	Completed	38–32	Default card unresolved	0
+401856670	Arkansas	Utah	2026-09-13T02:15:00Z	2026-09-13 01:15:00Z	Completed	10–43	Default card unresolved	0
+401860883	Sacramento State	Fresno State	2026-09-13T02:30:00Z	2026-09-13 01:30:00Z	Completed	3–49	Default card unresolved	0
+401864500	Montana State	Nevada	2026-09-13T02:30:00Z	2026-09-13 01:30:00Z	Completed	20–7	Default card unresolved	0
+401858445	Louisiana	USC	2026-09-13T03:00:00Z	2026-09-13 02:00:00Z	Completed	30–49	Default card unresolved	0
+401864578	New Mexico State	Hawai'i	2026-09-13T03:59:00Z	2026-09-13 02:59:00Z	Completed	19–29	Default card unresolved	0
+401858225	Syracuse	Pittsburgh	2026-09-17T23:30:00Z	2026-09-17 22:30:00Z	Completed	13–27	Default card unresolved	0
+401858226	Miami	Wake Forest	2026-09-18T23:30:00Z	2026-09-18 22:30:00Z	Completed	33–20	Default card unresolved	0
+401856811	Houston	Texas Tech	2026-09-19T00:00:00Z	2026-09-18 23:00:00Z	Completed	26–28	Default card unresolved	0
+401858455	Portland State	Oregon	2026-09-19T02:30:00Z	2026-09-19 01:30:00Z	Completed	0–84	Default card unresolved	0
+401869940	Coastal Carolina	Delaware	2026-09-19T15:30:00Z	2026-09-19 14:30:00Z	Completed	14–22	Default card unresolved	0
+401856686	Georgia	Arkansas	2026-09-19T16:00:00Z	2026-09-19 15:00:00Z	Completed	45–17	Default card unresolved	0
+401856792	Tulane	Kansas State	2026-09-19T16:00:00Z	2026-09-19 15:00:00Z	Completed	20–31	Default card unresolved	0
+401856798	Bowling Green	Iowa State	2026-09-19T16:00:00Z	2026-09-19 15:00:00Z	Completed	7–55	Default card unresolved	0
+401856812	Arizona State	Kansas	2026-09-19T16:00:00Z	2026-09-19 15:00:00Z	Completed	24–17	Default card unresolved	0
+401858228	Mercer	Georgia Tech	2026-09-19T16:00:00Z	2026-09-19 15:00:00Z	Completed	11–44	Default card unresolved	0
+401858229	North Carolina	Clemson	2026-09-19T16:00:00Z	2026-09-19 15:00:00Z	Completed	20–28	Default card unresolved	0
+401858451	Akron	Minnesota	2026-09-19T16:00:00Z	2026-09-19 15:00:00Z	Completed	7–41	Default card unresolved	0
+401858454	Kent State	Ohio State	2026-09-19T16:00:00Z	2026-09-19 15:00:00Z	Completed	3–59	Default card unresolved	0
+401858456	Buffalo	Penn State	2026-09-19T16:00:00Z	2026-09-19 15:00:00Z	Completed	13–55	Default card unresolved	0
+401860889	North Texas	Texas State	2026-09-19T16:00:00Z	2026-09-19 15:00:00Z	Completed	35–49	Default card unresolved	0
+401858460	Eastern Michigan	Wisconsin	2026-09-19T16:30:00Z	2026-09-19 15:30:00Z	Completed	10–54	Default card unresolved	0
+401856695	NC State	Vanderbilt	2026-09-19T16:45:00Z	2026-09-19 15:45:00Z	Completed	31–35	Default card unresolved	0
+401864508	Wyoming	Central Michigan	2026-09-19T17:00:00Z	2026-09-19 16:00:00Z	Completed	10–24	Default card unresolved	0
+401858227	Maine	Boston College	2026-09-19T18:00:00Z	2026-09-19 17:00:00Z	Completed	16–22	Default card unresolved	0
+401858448	Southern Illinois	Illinois	2026-09-19T18:00:00Z	2026-09-19 17:00:00Z	Completed	10–48	Default card unresolved	0
+401862774	Temple	Toledo	2026-09-19T19:00:00Z	2026-09-19 18:00:00Z	Completed	48–49	Default card unresolved	0
+401856685	Florida State	Alabama	2026-09-19T19:30:00Z	2026-09-19 18:30:00Z	Completed	36–50	Default card unresolved	0
+401856694	Kentucky	Texas A&M	2026-09-19T19:30:00Z	2026-09-19 18:30:00Z	Completed	31–21	Default card unresolved	0
+401856797	Miami (OH)	Cincinnati	2026-09-19T19:30:00Z	2026-09-19 18:30:00Z	Completed	31–35	Default card unresolved	0
+401856801	Utah State	Utah	2026-09-19T19:30:00Z	2026-09-19 18:30:00Z	Completed	0–33	Default card unresolved	0
+401858230	SMU	Louisville	2026-09-19T19:30:00Z	2026-09-19 18:30:00Z	Completed	31–41	Default card unresolved	0
+401858233	Wagner	California	2026-09-19T19:30:00Z	2026-09-19 18:30:00Z	Completed	7–49	Default card unresolved	0
+401858450	UTEP	Michigan	2026-09-19T19:30:00Z	2026-09-19 18:30:00Z	Completed	17–52	Default card unresolved	0
+401858457	USC	Rutgers	2026-09-19T19:30:00Z	2026-09-19 18:30:00Z	Completed	42–35	Default card unresolved	0
+401860890	Duquesne	Washington State	2026-09-19T19:30:00Z	2026-09-19 18:30:00Z	Completed	7–48	Default card unresolved	0
+401866424	Stonehill	Massachusetts	2026-09-19T19:30:00Z	2026-09-19 18:30:00Z	Completed	14–36	Default card unresolved	0
+401858231	Stanford	Duke	2026-09-19T20:00:00Z	2026-09-19 19:00:00Z	Completed	7–35	Default card unresolved	0
+401858449	Western Kentucky	Indiana	2026-09-19T20:00:00Z	2026-09-19 19:00:00Z	Completed	0–38	Default card unresolved	0
+401858471	Northern Iowa	Iowa	2026-09-19T20:00:00Z	2026-09-19 19:00:00Z	Completed	0–55	Default card unresolved	0
+401866422	Ball State	Liberty	2026-09-19T20:00:00Z	2026-09-19 19:00:00Z	Completed	15–51	Default card unresolved	0
+401867804	Louisiana Tech	Baylor	2026-09-19T20:00:00Z	2026-09-19 19:00:00Z	Completed	19–36	Default card unresolved	0
+401856691	Mississippi State	South Carolina	2026-09-19T20:15:00Z	2026-09-19 19:15:00Z	Completed	41–34	Default card unresolved	0
+401868317	SE Louisiana	UL Monroe	2026-09-19T20:30:00Z	2026-09-19 19:30:00Z	Completed	38–35	Default card unresolved	0
+401862710	East Carolina	Old Dominion	2026-09-19T22:00:00Z	2026-09-19 21:00:00Z	Completed	20–17	Default card unresolved	0
+401862771	Florida International	Florida Atlantic	2026-09-19T22:00:00Z	2026-09-19 21:00:00Z	Completed	10–16	Default card unresolved	0
+401864574	Charlotte	App State	2026-09-19T22:00:00Z	2026-09-19 21:00:00Z	Completed	21–26	Default card unresolved	0
+401871047	Marshall	Missouri State	2026-09-19T22:30:00Z	2026-09-19 21:30:00Z	Completed	30–24	Default card unresolved	0
+401856687	Florida	Auburn	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	44–39	Default card unresolved	0
+401856689	Troy	Missouri	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	17–27	Default card unresolved	0
+401856800	Georgia State	UCF	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	30–44	Default card unresolved	0
+401856803	Murray State	Oklahoma State	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	0–59	Default card unresolved	0
+401861963	UConn	Southern Miss	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	48–20	Default card unresolved	0
+401862772	UT Martin	Memphis	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	21–45	Default card unresolved	0
+401862773	Western Michigan	Rice	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	28–21	Default card unresolved	0
+401862777	Delaware State	South Florida	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	17–59	Default card unresolved	0
+401864443	Nevada	Middle Tennessee	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	20–27	Default card unresolved	0
+401866423	Ohio	South Alabama	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	36–41	Default card unresolved	0
+401869948	Georgia Southern	Jacksonville State	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	27–31	Default card unresolved	0
+401870764	Nicholls	Sam Houston	2026-09-19T23:00:00Z	2026-09-19 22:00:00Z	Completed	0–59	Default card unresolved	0
+401858452	North Dakota	Nebraska	2026-09-19T23:15:00Z	2026-09-19 22:15:00Z	Completed	7–34	Default card unresolved	0
+401858459	Eastern Washington	Washington	2026-09-19T23:15:00Z	2026-09-19 22:15:00Z	Completed	16–48	Default card unresolved	0
+401856688	LSU	Ole Miss	2026-09-19T23:30:00Z	2026-09-19 22:30:00Z	Completed	24–32	Default card unresolved	0
+401856690	New Mexico	Oklahoma	2026-09-19T23:30:00Z	2026-09-19 22:30:00Z	Completed	6–14	Default card unresolved	0
+401856795	BYU	Colorado State	2026-09-19T23:30:00Z	2026-09-19 22:30:00Z	Completed	41–23	Default card unresolved	0
+401856796	Colorado	Northwestern	2026-09-19T23:30:00Z	2026-09-19 22:30:00Z	Completed	7–41	Default card unresolved	0
+401856802	West Virginia	Virginia	2026-09-19T23:30:00Z	2026-09-19 22:30:00Z	Completed	38–27	Default card unresolved	0
+401858232	Virginia Tech	Maryland	2026-09-19T23:30:00Z	2026-09-19 22:30:00Z	Completed	35–26	Default card unresolved	0
+401858453	Michigan State	Notre Dame	2026-09-19T23:30:00Z	2026-09-19 22:30:00Z	Completed	10–27	Default card unresolved	0
+401856692	Kennesaw State	Tennessee	2026-09-19T23:45:00Z	2026-09-19 22:45:00Z	Completed	9–42	Default card unresolved	0
+401856693	UTSA	Texas	2026-09-20T00:00:00Z	2026-09-19 23:00:00Z	Completed	6–30	Default card unresolved	0
+401856799	Arkansas State	TCU	2026-09-20T00:00:00Z	2026-09-19 23:00:00Z	Completed	7–31	Default card unresolved	0
+401862775	East Texas A&M	Tulsa	2026-09-20T00:00:00Z	2026-09-19 23:00:00Z	Completed	0–42	Default card unresolved	0
+401862776	UAB	Louisiana	2026-09-20T00:00:00Z	2026-09-19 23:00:00Z	Completed	14–21	Default card unresolved	0
+401860885	South Dakota	Boise State	2026-09-20T02:00:00Z	2026-09-20 01:00:00Z	Completed	24–38	Default card unresolved	0
+401860887	James Madison	San Diego State	2026-09-20T02:00:00Z	2026-09-20 01:00:00Z	Completed	26–13	Default card unresolved	0
+401856793	Northern Illinois	Arizona	2026-09-20T02:30:00Z	2026-09-20 01:30:00Z	Completed	17–42	Default card unresolved	0
+401864507	North Dakota State	Sacramento State	2026-09-20T02:30:00Z	2026-09-20 01:30:00Z	Completed	31–10	Default card unresolved	0
+401858458	Purdue	UCLA	2026-09-20T03:00:00Z	2026-09-20 02:00:00Z	Completed	38–52	Default card unresolved	0
+401860886	Montana	Oregon State	2026-09-20T03:00:00Z	2026-09-20 02:00:00Z	Completed	17–52	Default card unresolved	0
+401860888	Fresno State	San José State	2026-09-20T03:00:00Z	2026-09-20 02:00:00Z	Completed	26–10	Default card unresolved	0
+401869941	Liberty	Coastal Carolina	2026-09-24T23:30:00Z	2026-09-24 22:30:00Z	Completed	34–17	Default card unresolved	0
+401862779	Army	Temple	2026-09-25T20:00:00Z	2026-09-25 19:00:00Z	Completed	21–17	Default card unresolved	0
+401858468	Howard	Rutgers	2026-09-25T23:00:00Z	2026-09-25 22:00:00Z	Completed	7–58	Default card unresolved	0
+401862778	Navy	UAB	2026-09-25T23:00:00Z	2026-09-25 22:00:00Z	Completed	20–24	Default card unresolved	0
+401858461	Northwestern	Indiana	2026-09-26T00:00:00Z	2026-09-25 23:00:00Z	Completed	23–29	Default card unresolved	0
+401858234	Clemson	California	2026-09-26T02:30:00Z	2026-09-26 01:30:00Z	Completed	24–10	Default card unresolved	0
+401856704	Texas	Tennessee	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	20–17	Default card unresolved	0
+401856805	Sam Houston	Texas Tech	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	14–49	Default card unresolved	0
+401856813	Colorado	Baylor	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	13–23	Default card unresolved	0
+401858236	Bucknell	Pittsburgh	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	0–59	Default card unresolved	0
+401858242	Virginia Tech	Boston College	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	21–14	Default card unresolved	0
+401858243	Wake Forest	Louisville	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	30–27	Default card unresolved	0
+401858465	Illinois	Ohio State	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	19–42	Default card unresolved	0
+401860893	San Diego State	Toledo	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	16–41	Default card unresolved	0
+401860896	Colorado State	UTSA	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	45–59	Default card unresolved	0
+401864512	UNLV	Akron	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	38–10	Default card unresolved	0
+401866425	Ball State	Kent State	2026-09-26T16:00:00Z	2026-09-26 15:00:00Z	Completed	13–26	Default card unresolved	0
+401864576	South Alabama	Kentucky	2026-09-26T16:45:00Z	2026-09-26 15:45:00Z	Completed	21–45	Default card unresolved	0
+401866427	Lindenwood	Eastern Michigan	2026-09-26T17:00:00Z	2026-09-26 16:00:00Z	Completed	3–29	Default card unresolved	0
+401858462	UCLA	Maryland	2026-09-26T17:30:00Z	2026-09-26 16:30:00Z	Completed	54–3	Default card unresolved	0
+401858467	Notre Dame	Purdue	2026-09-26T18:00:00Z	2026-09-26 17:00:00Z	Completed	49–10	Default card unresolved	0
+401864511	Northern Illinois	Georgia State	2026-09-26T18:00:00Z	2026-09-26 17:00:00Z	Completed	14–35	Default card unresolved	0
+401858237	Central Arkansas	Florida State	2026-09-26T19:00:00Z	2026-09-26 18:00:00Z	Completed	7–34	Default card unresolved	0
+401864510	Hawai'i	Wyoming	2026-09-26T19:00:00Z	2026-09-26 18:00:00Z	Completed	10–27	Default card unresolved	0
+401856699	Ole Miss	Florida	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	28–52	Default card unresolved	0
+401856700	Oklahoma	Georgia	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	13–41	Default card unresolved	0
+401856815	TCU	UCF	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	13–21	Default card unresolved	0
+401856816	Utah	Iowa State	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	31–17	Default card unresolved	0
+401858244	William & Mary	Duke	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	7–62	Default card unresolved	0
+401858463	Iowa	Michigan	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	20–19	Default card unresolved	0
+401860897	Boise State	Western Michigan	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	32–7	Default card unresolved	0
+401861970	UConn	Miami (OH)	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	21–24	Default card unresolved	0
+401864579	New Mexico	New Mexico State	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	42–18	Default card unresolved	0
+401866426	Robert Morris	Buffalo	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	28–31	Default card unresolved	0
+401866428	Stonehill	Ohio	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	7–35	Default card unresolved	0
+401868188	Gardner-Webb	Marshall	2026-09-26T19:30:00Z	2026-09-26 18:30:00Z	Completed	35–36	Default card unresolved	0
+401856806	Houston	Georgia Southern	2026-09-26T20:00:00Z	2026-09-26 19:00:00Z	Completed	42–28	Default card unresolved	0
+401862781	North Carolina Central	East Carolina	2026-09-26T20:00:00Z	2026-09-26 19:00:00Z	Completed	9–42	Default card unresolved	0
+401856698	Vanderbilt	Auburn	2026-09-26T20:15:00Z	2026-09-26 19:15:00Z	Completed	15–21	Default card unresolved	0
+401858464	Nebraska	Michigan State	2026-09-26T21:00:00Z	2026-09-26 20:00:00Z	Completed	31–13	Default card unresolved	0
+401858466	Wisconsin	Penn State	2026-09-26T21:00:00Z	2026-09-26 20:00:00Z	Completed	24–20	Default card unresolved	0
+401862785	South Florida	Bowling Green	2026-09-26T21:00:00Z	2026-09-26 20:00:00Z	Completed	14–6	Default card unresolved	0
+401858239	Delaware	Virginia	2026-09-26T22:00:00Z	2026-09-26 21:00:00Z	Completed	3–42	Default card unresolved	0
+401860892	Incarnate Word	Texas State	2026-09-26T22:00:00Z	2026-09-26 21:00:00Z	Completed	10–63	Default card unresolved	0
+401867909	Long Island University	Florida International	2026-09-26T22:00:00Z	2026-09-26 21:00:00Z	Completed	3–20	Default card unresolved	0
+401869961	James Madison	Old Dominion	2026-09-26T22:00:00Z	2026-09-26 21:00:00Z	Completed	46–20	Default card unresolved	0
+401858238	Central Michigan	Miami	2026-09-26T22:30:00Z	2026-09-26 21:30:00Z	Completed	3–52	Default card unresolved	0
+401862780	Louisiana	Charlotte	2026-09-26T22:30:00Z	2026-09-26 21:30:00Z	Completed	34–7	Default card unresolved	0
+401856696	South Carolina	Alabama	2026-09-26T23:00:00Z	2026-09-26 22:00:00Z	Completed	18–49	Default card unresolved	0
+401856814	Kansas State	Cincinnati	2026-09-26T23:00:00Z	2026-09-26 22:00:00Z	Completed	26–31	Default card unresolved	0
+401856881	Oklahoma State	West Virginia	2026-09-26T23:00:00Z	2026-09-26 22:00:00Z	Completed	41–24	Default card unresolved	0
+401862784	Southern Miss	Tulane	2026-09-26T23:00:00Z	2026-09-26 22:00:00Z	Completed	21–24	Default card unresolved	0
+401869931	Kennesaw State	Arkansas State	2026-09-26T23:00:00Z	2026-09-26 22:00:00Z	Completed	14–17	Default card unresolved	0
+401870745	Mercyhurst	Western Kentucky	2026-09-26T23:00:00Z	2026-09-26 22:00:00Z	Completed	7–52	Default card unresolved	0
+401871048	Middle Tennessee	Jacksonville State	2026-09-26T23:00:00Z	2026-09-26 22:00:00Z	Completed	13–23	Default card unresolved	0
+401856702	Texas A&M	LSU	2026-09-26T23:30:00Z	2026-09-26 22:30:00Z	Completed	6–35	Default card unresolved	0
+401856804	Arizona	Washington State	2026-09-26T23:30:00Z	2026-09-26 22:30:00Z	Completed	34–24	Default card unresolved	0
+401858469	Oregon	USC	2026-09-26T23:30:00Z	2026-09-26 22:30:00Z	Completed	41–27	Default card unresolved	0
+401860894	Troy	Utah State	2026-09-26T23:30:00Z	2026-09-26 22:30:00Z	Completed	10–21	Default card unresolved	0
+401862783	Houston Christian	North Texas	2026-09-26T23:30:00Z	2026-09-26 22:30:00Z	Completed	14–63	Default card unresolved	0
+401864572	App State	NC State	2026-09-26T23:30:00Z	2026-09-26 22:30:00Z	Completed	31–41	Default card unresolved	0
+401856703	Missouri	Mississippi State	2026-09-26T23:45:00Z	2026-09-26 22:45:00Z	Completed	24–31	Default card unresolved	0
+401856697	Tulsa	Arkansas	2026-09-27T00:00:00Z	2026-09-26 23:00:00Z	Completed	6–34	Default card unresolved	0
+401862782	Florida Atlantic	UL Monroe	2026-09-27T00:00:00Z	2026-09-26 23:00:00Z	Completed	45–17	Default card unresolved	0
+401858241	Missouri State	SMU	2026-09-27T01:00:00Z	2026-09-27 00:00:00Z	Completed	24–34	Default card unresolved	0
+401860895	Oregon State	UTEP	2026-09-27T01:00:00Z	2026-09-27 00:00:00Z	Completed	33–7	Default card unresolved	0
+401866429	Massachusetts	Sacramento State	2026-09-27T01:00:00Z	2026-09-27 00:00:00Z	Completed	35–6	Default card unresolved	0
+401860891	Rice	Fresno State	2026-09-27T02:00:00Z	2026-09-27 01:00:00Z	Completed	24–38	Default card unresolved	0
+401858240	Georgia Tech	Stanford	2026-09-27T02:30:00Z	2026-09-27 01:30:00Z	Completed	27–34	Default card unresolved	0
+401864509	Air Force	Nevada	2026-09-27T02:30:00Z	2026-09-27 01:30:00Z	Completed	36–33	Default card unresolved	0
+401858470	Minnesota	Washington	2026-09-27T03:00:00Z	2026-09-27 02:00:00Z	Completed	27–24	Default card unresolved	0
+401871049	Western Kentucky	New Mexico State	2026-10-02T00:00:00Z	2026-10-01 23:00:00Z	Completed	13–34	Default card unresolved	0
+401862786	North Texas	Tulsa	2026-10-02T01:00:00Z	2026-10-02 00:00:00Z	Completed	45–44	Default card unresolved	0
+401858245	Pittsburgh	Virginia Tech	2026-10-02T23:00:00Z	2026-10-02 22:00:00Z	Completed	35–33	Default card unresolved	0
+401871050	Liberty	Delaware	2026-10-02T23:00:00Z	2026-10-02 22:00:00Z	Completed	30–14	Default card unresolved	0
+401858476	Penn State	Northwestern	2026-10-03T00:00:00Z	2026-10-02 23:00:00Z	Completed	13–34	Default card unresolved	0
+401862787	Memphis	Charlotte	2026-10-03T15:00:00Z	2026-10-03 14:00:00Z	Completed	59–8	Default card unresolved	0
+401856707	Alabama	Mississippi State	2026-10-03T16:00:00Z	2026-10-03 15:00:00Z	Completed	56–23	Default card unresolved	0
+401856807	Middle Tennessee	Kansas	2026-10-03T16:00:00Z	2026-10-03 15:00:00Z	Completed	0–55	Default card unresolved	0
+401856819	UCF	Houston	2026-10-03T16:00:00Z	2026-10-03 15:00:00Z	Completed	17–27	Default card unresolved	0
+401856822	West Virginia	Iowa State	2026-10-03T16:00:00Z	2026-10-03 15:00:00Z	Completed	42–45	Default card unresolved	0
+401858246	Boston College	SMU	2026-10-03T16:00:00Z	2026-10-03 15:00:00Z	Completed	16–25	Default card unresolved	0
+401858250	Notre Dame	North Carolina	2026-10-03T16:00:00Z	2026-10-03 15:00:00Z	Completed	37–26	Default card unresolved	0
+401858251	Stanford	Wake Forest	2026-10-03T16:00:00Z	2026-10-03 15:00:00Z	Completed	3–57	Default card unresolved	0
+401858252	Syracuse	UConn	2026-10-03T16:00:00Z	2026-10-03 15:00:00Z	Completed	42–41	Default card unresolved	0
+401858474	Michigan	Minnesota	2026-10-03T16:00:00Z	2026-10-03 15:00:00Z	Completed	14–20	Default card unresolved	0
+401862791	Navy	Air Force	2026-10-03T16:00:00Z	2026-10-03 15:00:00Z	Completed	9–14	Default card unresolved	0
+401858479	Michigan State	Wisconsin	2026-10-03T16:30:00Z	2026-10-03 15:30:00Z	Completed	3–31	Default card unresolved	0
+401856705	Vanderbilt	Georgia	2026-10-03T16:45:00Z	2026-10-03 15:45:00Z	Completed	14–38	Default card unresolved	0
+401866432	Western Michigan	Buffalo	2026-10-03T17:00:00Z	2026-10-03 16:00:00Z	Completed	20–17	Default card unresolved	0
+401866431	Toledo	Ball State	2026-10-03T18:00:00Z	2026-10-03 17:00:00Z	Completed	39–24	Default card unresolved	0
+401856708	Florida	Missouri	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	17–45	Default card unresolved	0
+401856710	Auburn	Tennessee	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	14–24	Default card unresolved	0
+401858247	California	UNLV	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	31–39	Default card unresolved	0
+401858248	Louisville	NC State	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	28–31	Default card unresolved	0
+401858253	Virginia	Florida State	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	7–38	Default card unresolved	0
+401858473	Ohio State	Iowa	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	31–14	Default card unresolved	0
+401862793	Samford	UAB	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	14–33	Default card unresolved	0
+401864515	Wyoming	North Dakota State	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	0–28	Default card unresolved	0
+401866430	Akron	Central Michigan	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	17–41	Default card unresolved	0
+401866433	Eastern Michigan	Massachusetts	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	38–14	Default card unresolved	0
+401866434	Ohio	Kent State	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	13–10	Default card unresolved	0
+401866477	Bowling Green	Miami (OH)	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	24–20	Default card unresolved	0
+401869956	Old Dominion	Georgia State	2026-10-03T19:30:00Z	2026-10-03 18:30:00Z	Completed	10–42	Default card unresolved	0
+401869962	Marshall	James Madison	2026-10-03T19:45:00Z	2026-10-03 18:45:00Z	Completed	17–45	Default card unresolved	0
+401858475	Maryland	Nebraska	2026-10-03T20:00:00Z	2026-10-03 19:00:00Z	Completed	23–48	Default card unresolved	0
+401864514	UTEP	New Mexico	2026-10-03T20:00:00Z	2026-10-03 19:00:00Z	Completed	7–61	Default card unresolved	0
+401856709	Kentucky	South Carolina	2026-10-03T20:15:00Z	2026-10-03 19:15:00Z	Completed	35–34	Default card unresolved	0
+401858472	Purdue	Illinois	2026-10-03T20:15:00Z	2026-10-03 19:15:00Z	Completed	24–17	Default card unresolved	0
+401860899	Oregon State	Colorado State	2026-10-03T22:00:00Z	2026-10-03 21:00:00Z	Completed	56–26	Default card unresolved	0
+401862790	Texas Southern	Florida Atlantic	2026-10-03T22:00:00Z	2026-10-03 21:00:00Z	Completed	10–66	Default card unresolved	0
+401856711	Arkansas	Texas A&M	2026-10-03T23:00:00Z	2026-10-03 22:00:00Z	Completed	7–34	Default card unresolved	0
+401856818	BYU	TCU	2026-10-03T23:00:00Z	2026-10-03 22:00:00Z	Completed	17–10	Default card unresolved	0
+401862788	UTSA	Rice	2026-10-03T23:00:00Z	2026-10-03 22:00:00Z	Completed	16–14	Default card unresolved	0
+401869942	Georgia Southern	Coastal Carolina	2026-10-03T23:00:00Z	2026-10-03 22:00:00Z	Completed	31–24	Default card unresolved	0
+401871089	UL Monroe	South Alabama	2026-10-03T23:00:00Z	2026-10-03 22:00:00Z	Completed	35–52	Default card unresolved	0
+401856821	Texas Tech	Colorado	2026-10-03T23:30:00Z	2026-10-03 22:30:00Z	Completed	29–7	Default card unresolved	0
+401858249	Miami	Clemson	2026-10-03T23:30:00Z	2026-10-03 22:30:00Z	Completed	41–13	Default card unresolved	0
+401858478	Washington	USC	2026-10-03T23:30:00Z	2026-10-03 22:30:00Z	Completed	21–25	Default card unresolved	0
+401860898	Utah State	Boise State	2026-10-03T23:30:00Z	2026-10-03 22:30:00Z	Completed	18–37	Default card unresolved	0
+401862792	Temple	South Florida	2026-10-03T23:30:00Z	2026-10-03 22:30:00Z	Completed	17–13	Default card unresolved	0
+401869842	Army	Louisiana Tech	2026-10-03T23:30:00Z	2026-10-03 22:30:00Z	Completed	29–31	Default card unresolved	0
+401856706	McNeese	LSU	2026-10-03T23:45:00Z	2026-10-03 22:45:00Z	Completed	14–63	Default card unresolved	0
+401858477	Indiana	Rutgers	2026-10-04T00:00:00Z	2026-10-03 23:00:00Z	Completed	47–15	Default card unresolved	0
+401869932	Arkansas State	Louisiana	2026-10-04T00:00:00Z	2026-10-03 23:00:00Z	Completed	20–23	Default card unresolved	0
+401860921	Fresno State	Washington State	2026-10-04T01:30:00Z	2026-10-04 00:30:00Z	Completed	26–6	Default card unresolved	0
+401856817	Baylor	Arizona State	2026-10-04T02:30:00Z	2026-10-04 01:30:00Z	Completed	55–19	Default card unresolved	0
+401860900	Texas State	San Diego State	2026-10-04T02:30:00Z	2026-10-04 01:30:00Z	Completed	29–31	Default card unresolved	0
+401856820	Cincinnati	Arizona	2026-10-04T03:00:00Z	2026-10-04 02:00:00Z	Completed	7–34	Default card unresolved	0
+401864513	San José State	Hawai'i	2026-10-04T03:59:00Z	2026-10-04 02:59:00Z	Completed	20–16	Default card unresolved	0
+401871090	Southern Miss	Troy	2026-10-07T00:00:00Z	2026-10-06 23:00:00Z	Completed	34–55	Default card unresolved	0
+401871051	Jacksonville State	Kennesaw State	2026-10-07T23:00:00Z	2026-10-07 22:00:00Z	Completed	27–26	Default card unresolved	0
+401871066	New Mexico State	Florida International	2026-10-07T23:30:00Z	2026-10-07 22:30:00Z	Completed	3–22	Default card unresolved	0
+401870766	Sam Houston	Liberty	2026-10-08T23:00:00Z	2026-10-08 22:00:00Z	Completed	3–35	Default card unresolved	0
+401871052	Missouri State	Western Kentucky	2026-10-08T23:00:00Z	2026-10-08 22:00:00Z	Completed	13–34	Default card unresolved	0
+401862794	South Florida	UTSA	2026-10-08T23:30:00Z	2026-10-08 22:30:00Z	Completed	24–31	Default card unresolved	0
+401869933	South Alabama	Arkansas State	2026-10-08T23:30:00Z	2026-10-08 22:30:00Z	Completed	56–49	Default card unresolved	0
+401858254	Florida State	Louisville	2026-10-09T23:00:00Z	2026-10-09 22:00:00Z	Completed	20–44	Default card unresolved	0
+401858487	Iowa	Washington	2026-10-10T01:00:00Z	2026-10-10 00:00:00Z	Completed	41–24	Default card unresolved	0
+401860922	Washington State	Utah State	2026-10-10T01:00:00Z	2026-10-10 00:00:00Z	Completed	16–17	Default card unresolved	0
+401864519	Wyoming	San José State	2026-10-10T01:00:00Z	2026-10-10 00:00:00Z	Completed	16–13	Default card unresolved	0
+401856826	Iowa State	BYU	2026-10-10T02:15:00Z	2026-10-10 01:15:00Z	Completed	10–24	Default card unresolved	0
+401856716	Texas A&M	Missouri	2026-10-10T16:00:00Z	2026-10-10 15:00:00Z	Completed	6–27	Default card unresolved	0
+401856823	Arizona	West Virginia	2026-10-10T16:00:00Z	2026-10-10 15:00:00Z	Completed	52–31	Default card unresolved	0
+401856824	UCF	Oklahoma State	2026-10-10T16:00:00Z	2026-10-10 15:00:00Z	Completed	28–42	Default card unresolved	0
+401858256	North Carolina	Pittsburgh	2026-10-10T16:00:00Z	2026-10-10 15:00:00Z	Completed	21–17	Default card unresolved	0
+401858260	Wake Forest	NC State	2026-10-10T16:00:00Z	2026-10-10 15:00:00Z	Completed	38–14	Default card unresolved	0
+401858481	Indiana	Nebraska	2026-10-10T16:00:00Z	2026-10-10 15:00:00Z	Completed	20–17	Default card unresolved	0
+401862795	Tulane	Army	2026-10-10T16:00:00Z	2026-10-10 15:00:00Z	Completed	17–20	Default card unresolved	0
+401866436	Sacramento State	Bowling Green	2026-10-10T16:00:00Z	2026-10-10 15:00:00Z	Completed	10–38	Default card unresolved	0
+401858482	Ball State	Northwestern	2026-10-10T16:30:00Z	2026-10-10 15:30:00Z	Completed	14–45	Default card unresolved	0
+401856714	South Carolina	Florida	2026-10-10T16:45:00Z	2026-10-10 15:45:00Z	Completed	38–19	Default card unresolved	0
+401862797	Rice	East Carolina	2026-10-10T17:00:00Z	2026-10-10 16:00:00Z	Completed	12–28	Default card unresolved	0
+401869843	Old Dominion	App State	2026-10-10T17:00:00Z	2026-10-10 16:00:00Z	Completed	10–3	Default card unresolved	0
+401866440	Miami (OH)	Massachusetts	2026-10-10T18:00:00Z	2026-10-10 17:00:00Z	Completed	20–19	Default card unresolved	0
+401856717	Texas	Oklahoma	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	24–27	Default card unresolved	0
+401856718	Ole Miss	Vanderbilt	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	52–17	Default card unresolved	0
+401856825	Houston	Kansas State	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	35–16	Default card unresolved	0
+401858255	Duke	Georgia Tech	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	25–28	Default card unresolved	0
+401858257	Stanford	Notre Dame	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	7–58	Default card unresolved	0
+401858259	Virginia Tech	California	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	20–25	Default card unresolved	0
+401858480	Illinois	Michigan State	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	38–37	Default card unresolved	0
+401858484	UCLA	Oregon	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	17–15	Default card unresolved	0
+401862796	Charlotte	North Texas	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	10–50	Default card unresolved	0
+401862799	Tulsa	Navy	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	26–34	Default card unresolved	0
+401866435	Eastern Michigan	Akron	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	25–23	Default card unresolved	0
+401866437	Buffalo	Toledo	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	23–8	Default card unresolved	0
+401866438	Central Michigan	Ohio	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	14–31	Default card unresolved	0
+401866439	Kent State	Western Michigan	2026-10-10T19:30:00Z	2026-10-10 18:30:00Z	Completed	7–38	Default card unresolved	0
+401861964	UConn	Temple	2026-10-10T19:45:00Z	2026-10-10 18:45:00Z	Completed	34–20	Default card unresolved	0
+401856713	Tennessee	Arkansas	2026-10-10T20:15:00Z	2026-10-10 19:15:00Z	Completed	24–17	Default card unresolved	0
+401858483	Maryland	Ohio State	2026-10-10T20:15:00Z	2026-10-10 19:15:00Z	Completed	16–45	Default card unresolved	0
+401860902	San Diego State	Oregon State	2026-10-10T22:00:00Z	2026-10-10 21:00:00Z	Completed	14–66	Default card unresolved	0
+401856715	LSU	Kentucky	2026-10-10T23:00:00Z	2026-10-10 22:00:00Z	Completed	34–35	Default card unresolved	0
+401862798	UAB	Memphis	2026-10-10T23:00:00Z	2026-10-10 22:00:00Z	Completed	13–38	Default card unresolved	0
+401864517	Nevada	UTEP	2026-10-10T23:00:00Z	2026-10-10 22:00:00Z	Completed	30–13	Default card unresolved	0
+401864518	North Dakota State	UNLV	2026-10-10T23:00:00Z	2026-10-10 22:00:00Z	Completed	7–13	Default card unresolved	0
+401869943	Coastal Carolina	Marshall	2026-10-10T23:00:00Z	2026-10-10 22:00:00Z	Completed	27–21	Default card unresolved	0
+401856712	Georgia	Alabama	2026-10-10T23:30:00Z	2026-10-10 22:30:00Z	Completed	20–17	Default card unresolved	0
+401858258	Syracuse	Virginia	2026-10-10T23:30:00Z	2026-10-10 22:30:00Z	Completed	25–28	Default card unresolved	0
+401858485	USC	Penn State	2026-10-10T23:30:00Z	2026-10-10 22:30:00Z	Completed	31–23	Default card unresolved	0
+401864516	Air Force	Northern Illinois	2026-10-10T23:30:00Z	2026-10-10 22:30:00Z	Completed	28–7	Default card unresolved	0
+401869949	James Madison	Georgia Southern	2026-10-10T23:30:00Z	2026-10-10 22:30:00Z	Completed	27–24	Default card unresolved	0
+401869965	Louisiana	Louisiana Tech	2026-10-10T23:30:00Z	2026-10-10 22:30:00Z	Completed	31–32	Default card unresolved	0
+401856827	Kansas	Utah	2026-10-11T00:00:00Z	2026-10-10 23:00:00Z	Completed	24–41	Default card unresolved	0
+401858486	Minnesota	Purdue	2026-10-11T00:00:00Z	2026-10-10 23:00:00Z	Completed	13–41	Default card unresolved	0
+401856808	Hawai'i	Arizona State	2026-10-11T02:30:00Z	2026-10-11 01:30:00Z	Completed	12–30	Default card unresolved	0
+401860901	Boise State	Fresno State	2026-10-11T02:30:00Z	2026-10-11 01:30:00Z	Completed	38–31	Default card unresolved	0
+401871067	Delaware	Middle Tennessee	2026-10-13T23:00:00Z	2026-10-13 22:00:00Z	Completed	30–33	Default card unresolved	0
+401871053	Florida International	Jacksonville State	2026-10-14T00:00:00Z	2026-10-13 23:00:00Z	Completed	24–27	Default card unresolved	0
+401871054	Kennesaw State	Missouri State	2026-10-14T23:30:00Z	2026-10-14 22:30:00Z	Completed	21–24	Default card unresolved	0
+401871068	Western Kentucky	Sam Houston	2026-10-15T00:00:00Z	2026-10-14 23:00:00Z	Completed	16–3	Default card unresolved	0
+401862800	East Carolina	UAB	2026-10-15T23:30:00Z	2026-10-15 22:30:00Z	Completed	17–30	Default card unresolved	0
+401869950	Georgia Southern	Old Dominion	2026-10-15T23:30:00Z	2026-10-15 22:30:00Z	Completed	23–15	Default card unresolved	0
+401860923	Colorado State	Texas State	2026-10-16T00:00:00Z	2026-10-15 23:00:00Z	Completed	27–66	Default card unresolved	0
+401862801	Memphis	Tulane	2026-10-16T23:30:00Z	2026-10-16 22:30:00Z	Completed	17–31	Default card unresolved	0
+401858493	Washington	Purdue	2026-10-17T00:00:00Z	2026-10-16 23:00:00Z	Completed	38–26	Default card unresolved	0
+401869844	App State	Coastal Carolina	2026-10-17T00:00:00Z	2026-10-16 23:00:00Z	Completed	35–32	Default card unresolved	0
+401856720	Mississippi State	LSU	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	0–31	Default card unresolved	0
+401856724	Florida	Texas	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	27–24	Default card unresolved	0
+401856829	Cincinnati	West Virginia	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	42–45	Default card unresolved	0
+401856830	Kansas	Kansas State	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	24–35	Default card unresolved	0
+401858261	Charleston Southern	Clemson	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	0–37	Default card unresolved	0
+401858267	Pittsburgh	Boston College	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	21–27	Default card unresolved	0
+401858268	Virginia	SMU	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	13–23	Default card unresolved	0
+401858488	Ohio State	Indiana	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	19–15	Default card unresolved	0
+401858491	Northwestern	Michigan State	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	24–21	Default card unresolved	0
+401862802	Florida Atlantic	Army	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	24–56	Default card unresolved	0
+401866441	Ball State	Bowling Green	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	32–31	Default card unresolved	0
+401869957	Georgia State	James Madison	2026-10-17T16:00:00Z	2026-10-17 15:00:00Z	Completed	22–49	Default card unresolved	0
+401858489	Rutgers	Maryland	2026-10-17T16:30:00Z	2026-10-17 15:30:00Z	Completed	37–30	Default card unresolved	0
+401856725	The Citadel	Texas A&M	2026-10-17T17:00:00Z	2026-10-17 16:00:00Z	Completed	0–41	Default card unresolved	0
+401862803	Charlotte	Temple	2026-10-17T17:00:00Z	2026-10-17 16:00:00Z	Completed	38–31	Default card unresolved	0
+401866442	Massachusetts	Buffalo	2026-10-17T17:00:00Z	2026-10-17 16:00:00Z	Completed	18–25	Default card unresolved	0
+401866443	Western Michigan	Central Michigan	2026-10-17T17:30:00Z	2026-10-17 16:30:00Z	Completed	21–14	Default card unresolved	0
+401856719	Auburn	Georgia	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	27–24	Default card unresolved	0
+401856721	Missouri	Ole Miss	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	3–31	Default card unresolved	0
+401856723	Alabama	Tennessee	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	10–26	Default card unresolved	0
+401856828	Arizona State	Texas Tech	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	25–53	Default card unresolved	0
+401858264	Georgia Tech	Virginia Tech	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	24–34	Default card unresolved	0
+401858266	North Carolina	Duke	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	24–20	Default card unresolved	0
+401858490	Penn State	Michigan	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	18–21	Default card unresolved	0
+401864522	Northern Illinois	Wyoming	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	23–41	Default card unresolved	0
+401864524	UNLV	Air Force	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	31–41	Default card unresolved	0
+401866444	Toledo	Eastern Michigan	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	34–14	Default card unresolved	0
+401866478	Akron	Miami (OH)	2026-10-17T19:30:00Z	2026-10-17 18:30:00Z	Completed	14–34	Default card unresolved	0
+401862805	Tulsa	Rice	2026-10-17T20:30:00Z	2026-10-17 19:30:00Z	Completed	38–17	Default card unresolved	0
+401869966	Troy	Louisiana	2026-10-17T21:00:00Z	2026-10-17 20:00:00Z	Completed	6–33	Default card unresolved	0
+401860903	Washington State	Oregon State	2026-10-17T22:00:00Z	2026-10-17 21:00:00Z	Completed	30–48	Default card unresolved	0
+401856726	Arkansas	Vanderbilt	2026-10-17T23:00:00Z	2026-10-17 22:00:00Z	Completed	31–21	Default card unresolved	0
+401856832	TCU	Baylor	2026-10-17T23:00:00Z	2026-10-17 22:00:00Z	Completed	17–6	Default card unresolved	0
+401858263	Florida State	Miami	2026-10-17T23:00:00Z	2026-10-17 22:00:00Z	Completed	35–43	Default card unresolved	0
+401862806	Kent State	South Florida	2026-10-17T23:00:00Z	2026-10-17 22:00:00Z	Completed	2–29	Default card unresolved	0
+401864520	Nevada	North Dakota State	2026-10-17T23:00:00Z	2026-10-17 22:00:00Z	Completed	17–31	Default card unresolved	0
+401869934	Arkansas State	Southern Miss	2026-10-17T23:00:00Z	2026-10-17 22:00:00Z	Completed	23–13	Default card unresolved	0
+401856722	Kentucky	Oklahoma	2026-10-17T23:30:00Z	2026-10-17 22:30:00Z	Completed	21–13	Default card unresolved	0
+401856809	Notre Dame	BYU	2026-10-17T23:30:00Z	2026-10-17 22:30:00Z	Completed	24–28	Default card unresolved	0
+401856831	Oklahoma State	Houston	2026-10-17T23:30:00Z	2026-10-17 22:30:00Z	Completed	32–35	Default card unresolved	0
+401858262	Elon	Stanford	2026-10-17T23:30:00Z	2026-10-17 22:30:00Z	Completed	7–34	Default card unresolved	0
+401858265	Louisville	Syracuse	2026-10-17T23:30:00Z	2026-10-17 22:30:00Z	Completed	34–26	Default card unresolved	0
+401858494	Wisconsin	UCLA	2026-10-17T23:30:00Z	2026-10-17 22:30:00Z	Completed	7–17	Default card unresolved	0
+401862804	Navy	UTSA	2026-10-18T00:00:00Z	2026-10-17 23:00:00Z	Completed	34–38	Default card unresolved	0
+401871091	Louisiana Tech	UL Monroe	2026-10-18T00:00:00Z	2026-10-17 23:00:00Z	Completed	24–0	Default card unresolved	0
+401864523	San José State	UTEP	2026-10-18T01:00:00Z	2026-10-18 00:00:00Z	Completed	24–11	Default card unresolved	0
+401866445	Ohio	Sacramento State	2026-10-18T02:00:00Z	2026-10-18 01:00:00Z	Completed	48–7	Default card unresolved	0
+401856833	Utah	Colorado	2026-10-18T02:15:00Z	2026-10-18 01:15:00Z	Completed	27–24	Default card unresolved	0
+401858269	Wake Forest	California	2026-10-18T02:30:00Z	2026-10-18 01:30:00Z	Completed	41–7	Default card unresolved	0
+401860904	Fresno State	San Diego State	2026-10-18T02:30:00Z	2026-10-18 01:30:00Z	Completed	23–26	Default card unresolved	0
+401864521	New Mexico	Hawai'i	2026-10-18T02:30:00Z	2026-10-18 01:30:00Z	Completed	21–10	Default card unresolved	0
+401858492	Nebraska	Oregon	2026-10-18T03:00:00Z	2026-10-18 02:00:00Z	Completed	14–17	Default card unresolved	0
+401871055	Middle Tennessee	Florida International	2026-10-20T23:00:00Z	2026-10-20 22:00:00Z	Completed	26–23	Default card unresolved	0
+401871069	Missouri State	Delaware	2026-10-20T23:00:00Z	2026-10-20 22:00:00Z	Completed	38–61	Default card unresolved	0
+401871092	South Alabama	Marshall	2026-10-20T23:30:00Z	2026-10-20 22:30:00Z	Completed	13–20	Default card unresolved	0
+401871070	New Mexico State	Sam Houston	2026-10-22T00:00:00Z	2026-10-21 23:00:00Z	Completed	30–24	Default card unresolved	0
+401869845	James Madison	App State	2026-10-22T23:00:00Z	2026-10-22 22:00:00Z	Completed	31–34	Default card unresolved	0
+401871056	Liberty	Kennesaw State	2026-10-22T23:00:00Z	2026-10-22 22:00:00Z	Completed	34–6	Default card unresolved	0
+401862807	East Carolina	Memphis	2026-10-22T23:30:00Z	2026-10-22 22:30:00Z	Completed	34–41	Default card unresolved	0
+401858271	Duke	Virginia	2026-10-23T23:00:00Z	2026-10-23 22:00:00Z	Completed	19–16	Default card unresolved	0
+401861965	Massachusetts	UConn	2026-10-23T23:00:00Z	2026-10-23 22:00:00Z	Completed	16–35	Default card unresolved	0
+401862808	Army	Tulsa	2026-10-24T00:30:00Z	2026-10-23 23:30:00Z	Completed	38–35	Default card unresolved	0
+401864525	Air Force	Wyoming	2026-10-24T01:00:00Z	2026-10-24 00:00:00Z	Completed	14–28	Default card unresolved	0
+401858272	NC State	Stanford	2026-10-24T02:30:00Z	2026-10-24 01:30:00Z	Completed	28–31	Default card unresolved	0
+401856728	LSU	Auburn	2026-10-24T16:00:00Z	2026-10-24 15:00:00Z	Completed	38–17	Default card unresolved	0
+401856840	Texas Tech	Cincinnati	2026-10-24T16:00:00Z	2026-10-24 15:00:00Z	Completed	24–37	Default card unresolved	0
+401856841	West Virginia	TCU	2026-10-24T16:00:00Z	2026-10-24 15:00:00Z	Completed	24–20	Default card unresolved	0
+401858270	California	SMU	2026-10-24T16:00:00Z	2026-10-24 15:00:00Z	Completed	20–59	Default card unresolved	0
+401858274	Pittsburgh	Miami	2026-10-24T16:00:00Z	2026-10-24 15:00:00Z	Completed	23–52	Default card unresolved	0
+401858496	Indiana	Michigan	2026-10-24T16:00:00Z	2026-10-24 15:00:00Z	Completed	13–6	Default card unresolved	0
+401858498	Rutgers	Northwestern	2026-10-24T16:00:00Z	2026-10-24 15:00:00Z	Completed	14–42	Default card unresolved	0
+401862809	Rice	Florida Atlantic	2026-10-24T16:00:00Z	2026-10-24 15:00:00Z	Completed	49–51	Default card unresolved	0
+401866450	Western Michigan	Toledo	2026-10-24T16:00:00Z	2026-10-24 15:00:00Z	Completed	38–45	Default card unresolved	0
+401856834	Baylor	Kansas	2026-10-24T17:00:00Z	2026-10-24 16:00:00Z	Completed	24–25	Default card unresolved	0
+401866446	Akron	Kent State	2026-10-24T17:00:00Z	2026-10-24 16:00:00Z	Completed	20–35	Default card unresolved	0
+401866476	Miami (OH)	Central Michigan	2026-10-24T17:00:00Z	2026-10-24 16:00:00Z	Completed	28–27	Default card unresolved	0
+401858495	Oregon	Illinois	2026-10-24T19:00:00Z	2026-10-24 18:00:00Z	Completed	10–21	Default card unresolved	0
+401856727	Texas A&M	Alabama	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	20–31	Default card unresolved	0
+401856730	Oklahoma	Mississippi State	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	23–15	Default card unresolved	0
+401856731	Tennessee	South Carolina	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	24–27	Default card unresolved	0
+401856835	BYU	UCF	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	31–39	Default card unresolved	0
+401858273	Boston College	Georgia Tech	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	49–27	Default card unresolved	0
+401858497	Iowa	Minnesota	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	10–13	Default card unresolved	0
+401858499	Michigan State	UCLA	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	10–28	Default card unresolved	0
+401862810	North Texas	Navy	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	49–39	Default card unresolved	0
+401864526	Hawai'i	Northern Illinois	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	56–21	Default card unresolved	0
+401866447	Sacramento State	Ball State	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	17–34	Default card unresolved	0
+401866448	Bowling Green	Buffalo	2026-10-24T19:30:00Z	2026-10-24 18:30:00Z	Completed	24–31	Default card unresolved	0
+401856839	Kansas State	Arizona State	2026-10-24T19:45:00Z	2026-10-24 18:45:00Z	Completed	17–28	Default card unresolved	0
+401866449	Eastern Michigan	Ohio	2026-10-24T20:00:00Z	2026-10-24 19:00:00Z	Completed	20–24	Default card unresolved	0
+401871094	UL Monroe	Troy	2026-10-24T20:00:00Z	2026-10-24 19:00:00Z	Completed	21–14	Default card unresolved	0
+401864528	San José State	Nevada	2026-10-24T21:00:00Z	2026-10-24 20:00:00Z	Completed	13–28	Default card unresolved	0
+401869967	Louisiana	Southern Miss	2026-10-24T21:00:00Z	2026-10-24 20:00:00Z	Completed	31–35	Default card unresolved	0
+401871093	Old Dominion	Louisiana Tech	2026-10-24T21:00:00Z	2026-10-24 20:00:00Z	Completed	0–26	Default card unresolved	0
+401860907	Boise State	Washington State	2026-10-24T22:00:00Z	2026-10-24 21:00:00Z	Completed	31–10	Default card unresolved	0
+401860905	San Diego State	Colorado State	2026-10-24T22:30:00Z	2026-10-24 21:30:00Z	Completed	49–56	Default card unresolved	0
+401856836	Colorado	Oklahoma State	2026-10-24T23:00:00Z	2026-10-24 22:00:00Z	Completed	24–57	Default card unresolved	0
+401858276	Virginia Tech	Clemson	2026-10-24T23:00:00Z	2026-10-24 22:00:00Z	Completed	20–16	Default card unresolved	0
+401869935	Georgia State	Arkansas State	2026-10-24T23:00:00Z	2026-10-24 22:00:00Z	Completed	32–38	Default card unresolved	0
+401856729	Vanderbilt	Kentucky	2026-10-24T23:30:00Z	2026-10-24 22:30:00Z	Completed	17–34	Default card unresolved	0
+401856732	Ole Miss	Texas	2026-10-24T23:30:00Z	2026-10-24 22:30:00Z	Completed	27–34	Default card unresolved	0
+401856838	Iowa State	Arizona	2026-10-24T23:30:00Z	2026-10-24 22:30:00Z	Completed	3–39	Default card unresolved	0
+401858275	Syracuse	North Carolina	2026-10-24T23:30:00Z	2026-10-24 22:30:00Z	Completed	31–30	Default card unresolved	0
+401858500	USC	Wisconsin	2026-10-24T23:30:00Z	2026-10-24 22:30:00Z	Completed	7–24	Default card unresolved	0
+401860906	Utah State	Texas State	2026-10-24T23:30:00Z	2026-10-24 22:30:00Z	Completed	17–20	Default card unresolved	0
+401862811	UTSA	Tulane	2026-10-25T00:00:00Z	2026-10-24 23:00:00Z	Completed	42–19	Default card unresolved	0
+401864527	North Dakota State	New Mexico	2026-10-25T02:00:00Z	2026-10-25 01:00:00Z	Completed	16–21	Default card unresolved	0
+401856837	Houston	Utah	2026-10-25T02:15:00Z	2026-10-25 01:15:00Z	Completed	13–21	Default card unresolved	0
+401871071	Delaware	Western Kentucky	2026-10-27T23:00:00Z	2026-10-27 22:00:00Z	Completed	35–21	Default card unresolved	0
+401871072	Sam Houston	Missouri State	2026-10-28T00:00:00Z	2026-10-27 23:00:00Z	Completed	3–24	Default card unresolved	0
+401871058	Kennesaw State	Middle Tennessee	2026-10-28T23:00:00Z	2026-10-28 22:00:00Z	Completed	44–28	Default card unresolved	0
+401871057	Jacksonville State	New Mexico State	2026-10-29T00:00:00Z	2026-10-28 23:00:00Z	Completed	24–0	Default card unresolved	0
+401862812	Florida Atlantic	North Texas	2026-10-29T23:30:00Z	2026-10-29 22:30:00Z	Completed	41–48	Default card unresolved	0
+401869963	Troy	James Madison	2026-10-29T23:30:00Z	2026-10-29 22:30:00Z	Completed	24–21	Default card unresolved	0
+401862813	Tulane	Charlotte	2026-10-30T23:00:00Z	2026-10-30 22:00:00Z	Completed	38–31	Default card unresolved	0
+401856844	Baylor	UCF	2026-10-30T23:30:00Z	2026-10-30 22:30:00Z	Completed	41–9	Default card unresolved	0
+401866451	Kent State	Sacramento State	2026-10-31T02:30:00Z	2026-10-31 01:30:00Z	Completed	10–31	Default card unresolved	0
+401856842	Arizona	Texas Tech	2026-10-31T16:00:00Z	2026-10-31 15:00:00Z	Completed	26–34	Default card unresolved	0
+401858277	California	NC State	2026-10-31T16:00:00Z	2026-10-31 15:00:00Z	Completed	10–31	Default card unresolved	0
+401858278	SMU	Syracuse	2026-10-31T16:00:00Z	2026-10-31 15:00:00Z	Completed	27–30	Default card unresolved	0
+401858279	Boston College	Duke	2026-10-31T16:00:00Z	2026-10-31 15:00:00Z	Completed	2–47	Default card unresolved	0
+401858502	Wisconsin	Iowa	2026-10-31T16:00:00Z	2026-10-31 15:00:00Z	Completed	0–30	Default card unresolved	0
+401858503	Illinois	Maryland	2026-10-31T16:00:00Z	2026-10-31 15:00:00Z	Completed	20–17	Default card unresolved	0
+401859185	Notre Dame	Navy	2026-10-31T16:00:00Z	2026-10-31 15:00:00Z	Completed	35–13	Default card unresolved	0
+401862816	UAB	South Florida	2026-10-31T16:00:00Z	2026-10-31 15:00:00Z	Completed	10–30	Default card unresolved	0
+401866452	Bowling Green	Western Michigan	2026-10-31T16:00:00Z	2026-10-31 15:00:00Z	Completed	10–23	Default card unresolved	0
+401858507	Michigan	Rutgers	2026-10-31T16:30:00Z	2026-10-31 15:30:00Z	Completed	28–21	Default card unresolved	0
+401856735	Auburn	Ole Miss	2026-10-31T16:45:00Z	2026-10-31 15:45:00Z	Completed	15–45	Default card unresolved	0
+401871096	Marshall	Old Dominion	2026-10-31T17:00:00Z	2026-10-31 16:00:00Z	Completed	36–23	Default card unresolved	0
+401856846	Kansas State	Colorado	2026-10-31T18:00:00Z	2026-10-31 17:00:00Z	Completed	24–27	Default card unresolved	0
+401869944	Coastal Carolina	Georgia State	2026-10-31T18:00:00Z	2026-10-31 17:00:00Z	Completed	31–20	Default card unresolved	0
+401861966	UConn	Air Force	2026-10-31T19:00:00Z	2026-10-31 18:00:00Z	Completed	26–35	Default card unresolved	0
+401862815	Temple	East Carolina	2026-10-31T19:00:00Z	2026-10-31 18:00:00Z	Completed	9–17	Default card unresolved	0
+401871097	Louisiana Tech	South Alabama	2026-10-31T19:00:00Z	2026-10-31 18:00:00Z	Completed	35–20	Default card unresolved	0
+401858283	Stanford	Louisville	2026-10-31T19:15:00Z	2026-10-31 18:15:00Z	Completed	24–52	Default card unresolved	0
+401856734	Florida	Georgia	2026-10-31T19:30:00Z	2026-10-31 18:30:00Z	Completed	8–27	Default card unresolved	0
+401856843	Arizona State	BYU	2026-10-31T19:30:00Z	2026-10-31 18:30:00Z	Completed	20–27	Default card unresolved	0
+401856845	Kansas	TCU	2026-10-31T19:30:00Z	2026-10-31 18:30:00Z	Completed	16–22	Default card unresolved	0
+401858501	Minnesota	Indiana	2026-10-31T19:30:00Z	2026-10-31 18:30:00Z	Completed	16–23	Default card unresolved	0
+401858505	Northwestern	Oregon	2026-10-31T19:30:00Z	2026-10-31 18:30:00Z	Completed	26–34	Default card unresolved	0
+401860910	Colorado State	Utah State	2026-10-31T19:30:00Z	2026-10-31 18:30:00Z	Completed	14–31	Default card unresolved	0
+401864531	UTEP	North Dakota State	2026-10-31T19:30:00Z	2026-10-31 18:30:00Z	Completed	7–31	Default card unresolved	0
+401871059	Florida International	Liberty	2026-10-31T19:30:00Z	2026-10-31 18:30:00Z	Completed	10–49	Default card unresolved	0
+401871095	Southern Miss	UL Monroe	2026-10-31T19:30:00Z	2026-10-31 18:30:00Z	Completed	35–21	Default card unresolved	0
+401856848	Utah	Cincinnati	2026-10-31T19:45:00Z	2026-10-31 18:45:00Z	Completed	49–25	Default card unresolved	0
+401858284	Virginia	Wake Forest	2026-10-31T19:45:00Z	2026-10-31 18:45:00Z	Completed	7–51	Default card unresolved	0
+401864529	New Mexico	San José State	2026-10-31T20:00:00Z	2026-10-31 19:00:00Z	Completed	21–16	Default card unresolved	0
+401856736	South Carolina	Oklahoma	2026-10-31T20:15:00Z	2026-10-31 19:15:00Z	Completed	42–25	Default card unresolved	0
+401858506	Purdue	Penn State	2026-10-31T20:15:00Z	2026-10-31 19:15:00Z	Completed	17–31	Default card unresolved	0
+401858508	Nevada	UCLA	2026-10-31T20:15:00Z	2026-10-31 19:15:00Z	Completed	0–27	Default card unresolved	0
+401869846	App State	Georgia Southern	2026-10-31T22:30:00Z	2026-10-31 21:30:00Z	Completed	3–19	Default card unresolved	0
+401856847	Oklahoma State	Iowa State	2026-10-31T23:00:00Z	2026-10-31 22:00:00Z	Completed	49–51	Default card unresolved	0
+401858280	Clemson	Florida State	2026-10-31T23:00:00Z	2026-10-31 22:00:00Z	Completed	36–24	Default card unresolved	0
+401860909	Washington State	San Diego State	2026-10-31T23:00:00Z	2026-10-31 22:00:00Z	Completed	20–26	Default card unresolved	0
+401856737	Mississippi State	Texas	2026-10-31T23:30:00Z	2026-10-31 22:30:00Z	Completed	3–31	Default card unresolved	0
+401858281	Georgia Tech	Pittsburgh	2026-10-31T23:30:00Z	2026-10-31 22:30:00Z	Completed	11–34	Default card unresolved	0
+401858282	Miami	North Carolina	2026-10-31T23:30:00Z	2026-10-31 22:30:00Z	Completed	38–35	Default card unresolved	0
+401858509	Ohio State	USC	2026-10-31T23:30:00Z	2026-10-31 22:30:00Z	Completed	18–30	Default card unresolved	0
+401856733	Missouri	Arkansas	2026-10-31T23:45:00Z	2026-10-31 22:45:00Z	Completed	34–10	Default card unresolved	0
+401858504	Washington	Nebraska	2026-11-01T00:00:00Z	2026-10-31 23:00:00Z	Completed	17–10	Default card unresolved	0
+401862814	Army	Memphis	2026-11-01T00:00:00Z	2026-10-31 23:00:00Z	Completed	22–49	Default card unresolved	0
+401860908	Texas State	Boise State	2026-11-01T02:00:00Z	2026-11-01 01:00:00Z	Completed	45–46	Default card unresolved	0
+401864530	Northern Illinois	UNLV	2026-11-01T02:30:00Z	2026-11-01 01:30:00Z	Completed	24–31	Default card unresolved	0
+401860924	Oregon State	Fresno State	2026-11-01T03:00:00Z	2026-11-01 02:00:00Z	Completed	22–38	Default card unresolved	0
+401866453	Ohio	Akron	2026-11-04T00:00:00Z	2026-11-03 23:00:00Z	Completed	28–20	Default card unresolved	0
+401866454	Buffalo	Miami (OH)	2026-11-04T01:00:00Z	2026-11-04 00:00:00Z	Completed	34–31	Default card unresolved	0
+401866455	Ball State	Massachusetts	2026-11-05T00:00:00Z	2026-11-04 23:00:00Z	Completed	30–31	Default card unresolved	0
+401866457	Toledo	Sacramento State	2026-11-05T00:00:00Z	2026-11-04 23:00:00Z	Completed	20–17	Default card unresolved	0
+401866456	Central Michigan	Eastern Michigan	2026-11-05T00:30:00Z	2026-11-04 23:30:00Z	Completed	35–7	Default card unresolved	0
+401862817	UTSA	Florida Atlantic	2026-11-06T00:30:00Z	2026-11-05 23:30:00Z	Completed	29–60	Default card unresolved	0
+401869964	James Madison	Southern Miss	2026-11-06T01:00:00Z	2026-11-06 00:00:00Z	Completed	54–23	Default card unresolved	0
+401858288	Virginia Tech	SMU	2026-11-07T00:00:00Z	2026-11-06 23:00:00Z	Completed	28–51	Default card unresolved	0
+401862818	South Florida	East Carolina	2026-11-07T00:30:00Z	2026-11-06 23:30:00Z	Completed	17–20	Default card unresolved	0
+401858510	Nebraska	Illinois	2026-11-07T01:00:00Z	2026-11-07 00:00:00Z	Completed	13–24	Default card unresolved	0
+401864533	New Mexico	Nevada	2026-11-07T02:00:00Z	2026-11-07 01:00:00Z	Completed	31–3	Default card unresolved	0
+401856855	TCU	Arizona	2026-11-07T03:15:00Z	2026-11-07 02:15:00Z	Completed	28–29	Default card unresolved	0
+401856743	Texas	Missouri	2026-11-07T17:00:00Z	2026-11-07 16:00:00Z	Completed	34–20	Default card unresolved	0
+401856849	BYU	Utah	2026-11-07T17:00:00Z	2026-11-07 16:00:00Z	Completed	20–28	Default card unresolved	0
+401856853	Iowa State	Baylor	2026-11-07T17:00:00Z	2026-11-07 16:00:00Z	Completed	31–42	Default card unresolved	0
+401858285	Clemson	Syracuse	2026-11-07T17:00:00Z	2026-11-07 16:00:00Z	Completed	18–13	Default card unresolved	0
+401858289	Florida State	Boston College	2026-11-07T17:00:00Z	2026-11-07 16:00:00Z	Completed	31–24	Default card unresolved	0
+401858292	North Carolina	UConn	2026-11-07T17:00:00Z	2026-11-07 16:00:00Z	Completed	38–21	Default card unresolved	0
+401858512	UCLA	Minnesota	2026-11-07T17:00:00Z	2026-11-07 16:00:00Z	Completed	34–20	Default card unresolved	0
+401862822	Tulsa	Tulane	2026-11-07T17:00:00Z	2026-11-07 16:00:00Z	Completed	60–10	Default card unresolved	0
+401858286	Duke	NC State	2026-11-07T17:30:00Z	2026-11-07 16:30:00Z	Completed	41–3	Default card unresolved	0
+401858515	Maryland	Purdue	2026-11-07T17:30:00Z	2026-11-07 16:30:00Z	Completed	34–29	Default card unresolved	0
+401856738	Arkansas	Auburn	2026-11-07T17:45:00Z	2026-11-07 16:45:00Z	Completed	23–26	Default card unresolved	0
+401856854	Oklahoma State	Kansas State	2026-11-07T18:00:00Z	2026-11-07 17:00:00Z	Completed	66–28	Default card unresolved	0
+401869945	Old Dominion	Coastal Carolina	2026-11-07T18:00:00Z	2026-11-07 17:00:00Z	Completed	21–8	Default card unresolved	0
+401869927	Georgia State	App State	2026-11-07T19:30:00Z	2026-11-07 18:30:00Z	Completed	39–23	Default card unresolved	0
+401856744	Texas A&M	South Carolina	2026-11-07T20:00:00Z	2026-11-07 19:00:00Z	Completed	9–17	Default card unresolved	0
+401869936	UL Monroe	Arkansas State	2026-11-07T20:00:00Z	2026-11-07 19:00:00Z	Completed	19–17	Default card unresolved	0
+401871073	Delaware	Kennesaw State	2026-11-07T20:00:00Z	2026-11-07 19:00:00Z	Completed	40–42	Default card unresolved	0
+401856740	Alabama	LSU	2026-11-07T20:30:00Z	2026-11-07 19:30:00Z	Completed	31–13	Default card unresolved	0
+401856851	Cincinnati	Houston	2026-11-07T20:30:00Z	2026-11-07 19:30:00Z	Completed	24–31	Default card unresolved	0
+401858290	Merrimack	Wake Forest	2026-11-07T20:30:00Z	2026-11-07 19:30:00Z	Completed	0–77	Default card unresolved	0
+401858514	Oregon	Ohio State	2026-11-07T20:30:00Z	2026-11-07 19:30:00Z	Completed	41–28	Default card unresolved	0
+401858516	Penn State	Washington	2026-11-07T20:30:00Z	2026-11-07 19:30:00Z	Completed	28–25	Default card unresolved	0
+401862819	Charlotte	UAB	2026-11-07T20:30:00Z	2026-11-07 19:30:00Z	Completed	12–23	Default card unresolved	0
+401862820	Temple	Navy	2026-11-07T20:30:00Z	2026-11-07 19:30:00Z	Completed	35–42	Default card unresolved	0
+401869951	Marshall	Georgia Southern	2026-11-07T20:30:00Z	2026-11-07 19:30:00Z	Completed	13–49	Default card unresolved	0
+401871076	Western Kentucky	Middle Tennessee	2026-11-07T20:30:00Z	2026-11-07 19:30:00Z	Completed	42–51	Default card unresolved	0
+401856850	UCF	Kansas	2026-11-07T20:45:00Z	2026-11-07 19:45:00Z	Completed	33–32	Default card unresolved	0
+401862821	Rice	North Texas	2026-11-07T21:00:00Z	2026-11-07 20:00:00Z	Completed	23–52	Default card unresolved	0
+401864534	Northern Illinois	San José State	2026-11-07T21:00:00Z	2026-11-07 20:00:00Z	Completed	19–30	Default card unresolved	0
+401871074	Missouri State	Florida International	2026-11-07T21:00:00Z	2026-11-07 20:00:00Z	Completed	20–23	Default card unresolved	0
+401871098	Louisiana Tech	Troy	2026-11-07T21:00:00Z	2026-11-07 20:00:00Z	Completed	41–17	Default card unresolved	0
+401856742	Vanderbilt	Mississippi State	2026-11-07T21:15:00Z	2026-11-07 20:15:00Z	Completed	25–23	Default card unresolved	0
+401858517	Rutgers	Wisconsin	2026-11-07T21:15:00Z	2026-11-07 20:15:00Z	Completed	10–31	Default card unresolved	0
+401869968	South Alabama	Louisiana	2026-11-07T22:00:00Z	2026-11-07 21:00:00Z	Completed	26–28	Default card unresolved	0
+401860911	Boise State	Colorado State	2026-11-07T23:00:00Z	2026-11-07 22:00:00Z	Completed	64–38	Default card unresolved	0
+401856745	Kentucky	Tennessee	2026-11-07T23:15:00Z	2026-11-07 22:15:00Z	Completed	6–34	Default card unresolved	0
+401871075	Sam Houston	Jacksonville State	2026-11-08T00:00:00Z	2026-11-07 23:00:00Z	Completed	14–47	Default card unresolved	0
+401856741	Georgia	Ole Miss	2026-11-08T00:30:00Z	2026-11-07 23:30:00Z	Completed	42–7	Default card unresolved	0
+401856852	Colorado	Arizona State	2026-11-08T00:30:00Z	2026-11-07 23:30:00Z	Completed	10–20	Default card unresolved	0
+401858287	Louisville	Georgia Tech	2026-11-08T00:30:00Z	2026-11-07 23:30:00Z	Completed	44–17	Default card unresolved	0
+401858291	Miami	Notre Dame	2026-11-08T00:30:00Z	2026-11-07 23:30:00Z	Completed	24–31	Default card unresolved	0
+401858511	Michigan State	Michigan	2026-11-08T00:30:00Z	2026-11-07 23:30:00Z	Completed	15–6	Default card unresolved	0
+401858513	Iowa	Northwestern	2026-11-08T00:30:00Z	2026-11-07 23:30:00Z	Completed	24–10	Default card unresolved	0
+401862823	Air Force	Army	2026-11-08T00:30:00Z	2026-11-07 23:30:00Z	Completed	24–21	Default card unresolved	0
+401856739	Oklahoma	Florida	2026-11-08T00:45:00Z	2026-11-07 23:45:00Z	Completed	23–7	Default card unresolved	0
+401870795	Liberty	New Mexico State	2026-11-08T01:00:00Z	2026-11-08 00:00:00Z	Completed	30–14	Default card unresolved	0
+401856856	West Virginia	Texas Tech	2026-11-08T02:30:00Z	2026-11-08 01:30:00Z	Completed	48–53	Default card unresolved	0
+401860913	Fresno State	Utah State	2026-11-08T02:30:00Z	2026-11-08 01:30:00Z	Completed	10–17	Default card unresolved	0
+401864532	Hawai'i	UTEP	2026-11-08T02:30:00Z	2026-11-08 01:30:00Z	Completed	17–14	Default card unresolved	0
+401860912	Texas State	Oregon State	2026-11-08T03:30:00Z	2026-11-08 02:30:00Z	Completed	42–21	Default card unresolved	0
+401864535	Wyoming	UNLV	2026-11-08T03:30:00Z	2026-11-08 02:30:00Z	Completed	41–35	Default card unresolved	0
+401866458	Western Michigan	Akron	2026-11-11T00:00:00Z	2026-11-10 23:00:00Z	Completed	42–14	Default card unresolved	0
+401866459	Kent State	Bowling Green	2026-11-11T00:00:00Z	2026-11-10 23:00:00Z	Completed	28–33	Default card unresolved	0
+401866460	Ohio	Miami (OH)	2026-11-11T01:00:00Z	2026-11-11 00:00:00Z	Completed	17–34	Default card unresolved	0
+401866461	Buffalo	Ball State	2026-11-12T00:30:00Z	2026-11-11 23:30:00Z	Completed	28–7	Default card unresolved	0
+401866462	Sacramento State	Central Michigan	2026-11-12T00:30:00Z	2026-11-11 23:30:00Z	Completed	7–28	Default card unresolved	0
+401866463	Massachusetts	Toledo	2026-11-12T00:30:00Z	2026-11-11 23:30:00Z	Completed	0–24	Default card unresolved	0
+401862824	Memphis	South Florida	2026-11-13T01:00:00Z	2026-11-13 00:00:00Z	Completed	52–41	Default card unresolved	0
+401869969	Louisiana	UL Monroe	2026-11-13T02:00:00Z	2026-11-13 01:00:00Z	Completed	42–21	Default card unresolved	0
+401858293	Florida State	Pittsburgh	2026-11-14T00:00:00Z	2026-11-13 23:00:00Z	Completed	16–10	Default card unresolved	0
+401858526	Illinois	UCLA	2026-11-14T02:00:00Z	2026-11-14 01:00:00Z	Completed	14–22	Default card unresolved	0
+401856860	Houston	Colorado	2026-11-14T03:15:00Z	2026-11-14 02:15:00Z	Completed	32–42	Default card unresolved	0
+401856859	Cincinnati	Iowa State	2026-11-14T17:00:00Z	2026-11-14 16:00:00Z	Completed	13–41	Default card unresolved	0
+401858296	Duke	Miami	2026-11-14T17:00:00Z	2026-11-14 16:00:00Z	Completed	25–36	Default card unresolved	0
+401858300	Syracuse	NC State	2026-11-14T17:00:00Z	2026-11-14 16:00:00Z	Completed	34–31	Default card unresolved	0
+401858301	Wake Forest	SMU	2026-11-14T17:00:00Z	2026-11-14 16:00:00Z	Completed	49–7	Default card unresolved	0
+401858520	Wisconsin	Maryland	2026-11-14T17:00:00Z	2026-11-14 16:00:00Z	Completed	21–24	Default card unresolved	0
+401858522	Northwestern	Ohio State	2026-11-14T17:00:00Z	2026-11-14 16:00:00Z	Completed	19–28	Default card unresolved	0
+401861967	James Madison	UConn	2026-11-14T17:00:00Z	2026-11-14 16:00:00Z	Completed	22–46	Default card unresolved	0
+401858297	Georgia Tech	Clemson	2026-11-14T17:30:00Z	2026-11-14 16:30:00Z	Completed	20–6	Default card unresolved	0
+401858525	Nebraska	Rutgers	2026-11-14T17:30:00Z	2026-11-14 16:30:00Z	Completed	31–0	Default card unresolved	0
+401856889	Alabama	Vanderbilt	2026-11-14T17:45:00Z	2026-11-14 16:45:00Z	Completed	21–6	Default card unresolved	0
+401862825	East Carolina	Charlotte	2026-11-14T18:00:00Z	2026-11-14 17:00:00Z	Completed	17–16	Default card unresolved	0
+401862829	UAB	Temple	2026-11-14T18:00:00Z	2026-11-14 17:00:00Z	Completed	36–10	Default card unresolved	0
+401869937	Arkansas State	Coastal Carolina	2026-11-14T18:00:00Z	2026-11-14 17:00:00Z	Completed	21–28	Default card unresolved	0
+401856862	Kansas State	TCU	2026-11-14T19:00:00Z	2026-11-14 18:00:00Z	Completed	10–20	Default card unresolved	0
+401870769	Kennesaw State	Sam Houston	2026-11-14T19:00:00Z	2026-11-14 18:00:00Z	Completed	26–7	Default card unresolved	0
+401856888	Tennessee	Texas A&M	2026-11-14T20:00:00Z	2026-11-14 19:00:00Z	Completed	22–7	Default card unresolved	0
+401870796	New Mexico State	Missouri State	2026-11-14T20:00:00Z	2026-11-14 19:00:00Z	Completed	21–27	Default card unresolved	0
+401871060	Florida International	Delaware	2026-11-14T20:00:00Z	2026-11-14 19:00:00Z	Completed	16–24	Default card unresolved	0
+401856861	Kansas	West Virginia	2026-11-14T20:30:00Z	2026-11-14 19:30:00Z	Completed	37–14	Default card unresolved	0
+401856883	Missouri	Georgia	2026-11-14T20:30:00Z	2026-11-14 19:30:00Z	Completed	21–48	Default card unresolved	0
+401858294	Boston College	Notre Dame	2026-11-14T20:30:00Z	2026-11-14 19:30:00Z	Completed	7–41	Default card unresolved	0
+401858295	California	Virginia	2026-11-14T20:30:00Z	2026-11-14 19:30:00Z	Completed	7–36	Default card unresolved	0
+401858518	USC	Indiana	2026-11-14T20:30:00Z	2026-11-14 19:30:00Z	Completed	13–27	Default card unresolved	0
+401858523	Michigan	Oregon	2026-11-14T20:30:00Z	2026-11-14 19:30:00Z	Completed	7–31	Default card unresolved	0
+401864536	Nevada	Northern Illinois	2026-11-14T20:30:00Z	2026-11-14 19:30:00Z	Completed	28–7	Default card unresolved	0
+401869952	Georgia Southern	Georgia State	2026-11-14T20:30:00Z	2026-11-14 19:30:00Z	Completed	34–17	Default card unresolved	0
+401870752	Jacksonville State	Western Kentucky	2026-11-14T20:30:00Z	2026-11-14 19:30:00Z	Completed	24–34	Default card unresolved	0
+401871061	Middle Tennessee	Liberty	2026-11-14T20:30:00Z	2026-11-14 19:30:00Z	Completed	23–28	Default card unresolved	0
+401860916	Fresno State	Texas State	2026-11-14T21:00:00Z	2026-11-14 20:00:00Z	Completed	35–37	Default card unresolved	0
+401856886	Auburn	Mississippi State	2026-11-14T21:15:00Z	2026-11-14 20:15:00Z	Completed	41–9	Default card unresolved	0
+401862828	Tulane	Rice	2026-11-14T21:30:00Z	2026-11-14 20:30:00Z	Completed	20–17	Default card unresolved	0
+401871099	Southern Miss	Louisiana Tech	2026-11-14T22:00:00Z	2026-11-14 21:00:00Z	Completed	31–63	Default card unresolved	0
+401856857	Arizona State	UCF	2026-11-14T22:30:00Z	2026-11-14 21:30:00Z	Completed	26–13	Default card unresolved	0
+401858521	Washington	Michigan State	2026-11-14T22:30:00Z	2026-11-14 21:30:00Z	Completed	21–14	Default card unresolved	0
+401860914	Oregon State	Boise State	2026-11-14T23:00:00Z	2026-11-14 22:00:00Z	Completed	41–46	Default card unresolved	0
+401869928	App State	Marshall	2026-11-14T23:00:00Z	2026-11-14 22:00:00Z	Completed	20–16	Default card unresolved	0
+401856884	Florida	Kentucky	2026-11-14T23:15:00Z	2026-11-14 22:15:00Z	Completed	21–14	Default card unresolved	0
+401856858	Baylor	BYU	2026-11-15T00:00:00Z	2026-11-14 23:00:00Z	Completed	7–28	Default card unresolved	0
+401858298	Louisville	North Carolina	2026-11-15T00:00:00Z	2026-11-14 23:00:00Z	Completed	16–14	Default card unresolved	0
+401858524	Minnesota	Penn State	2026-11-15T00:00:00Z	2026-11-14 23:00:00Z	Completed	14–42	Default card unresolved	0
+401864538	San José State	Air Force	2026-11-15T00:00:00Z	2026-11-14 23:00:00Z	Completed	3–24	Default card unresolved	0
+401871100	Troy	South Alabama	2026-11-15T00:00:00Z	2026-11-14 23:00:00Z	Completed	14–27	Default card unresolved	0
+401862826	Florida Atlantic	Tulsa	2026-11-15T00:15:00Z	2026-11-14 23:15:00Z	Completed	21–38	Default card unresolved	0
+401856885	Texas	LSU	2026-11-15T00:30:00Z	2026-11-14 23:30:00Z	Completed	22–21	Default card unresolved	0
+401858299	Stanford	Virginia Tech	2026-11-15T00:30:00Z	2026-11-14 23:30:00Z	Completed	40–22	Default card unresolved	0
+401858519	Purdue	Iowa	2026-11-15T00:30:00Z	2026-11-14 23:30:00Z	Completed	7–28	Default card unresolved	0
+401864539	UNLV	New Mexico	2026-11-15T00:30:00Z	2026-11-14 23:30:00Z	Completed	21–17	Default card unresolved	0
+401856882	South Carolina	Arkansas	2026-11-15T00:45:00Z	2026-11-14 23:45:00Z	Completed	6–34	Default card unresolved	0
+401862827	North Texas	UTSA	2026-11-15T02:00:00Z	2026-11-15 01:00:00Z	Completed	16–35	Default card unresolved	0
+401856863	Texas Tech	Oklahoma State	2026-11-15T02:30:00Z	2026-11-15 01:30:00Z	Completed	52–27	Default card unresolved	0
+401860915	Utah State	San Diego State	2026-11-15T02:30:00Z	2026-11-15 01:30:00Z	Completed	13–30	Default card unresolved	0
+401864540	Wyoming	UTEP	2026-11-15T03:00:00Z	2026-11-15 02:00:00Z	Completed	27–15	Default card unresolved	0
+401856864	Utah	Arizona	2026-11-15T03:30:00Z	2026-11-15 02:30:00Z	Completed	40–39	Default card unresolved	0
+401860917	Colorado State	Washington State	2026-11-15T03:30:00Z	2026-11-15 02:30:00Z	Completed	7–73	Default card unresolved	0
+401864537	North Dakota State	Hawai'i	2026-11-15T04:00:00Z	2026-11-15 03:00:00Z	Completed	21–13	Default card unresolved	0
+401856887	Ole Miss	Oklahoma	2026-11-15T18:00:00Z	2026-11-15 17:00:00Z	Completed	17–24	Default card unresolved	0
+401866465	Eastern Michigan	Western Michigan	2026-11-17T23:00:00Z	2026-11-17 22:00:00Z	Completed	27–34	Default card unresolved	0
+401866464	Ball State	Ohio	2026-11-18T00:00:00Z	2026-11-17 23:00:00Z	Completed	28–35	Default card unresolved	0
+401866466	Miami (OH)	Kent State	2026-11-18T00:00:00Z	2026-11-17 23:00:00Z	Completed	20–3	Default card unresolved	0
+401866467	Akron	Massachusetts	2026-11-19T00:00:00Z	2026-11-18 23:00:00Z	Completed	34–33	Default card unresolved	0
+401866469	Central Michigan	Buffalo	2026-11-19T00:30:00Z	2026-11-18 23:30:00Z	Completed	21–40	Default card unresolved	0
+401862830	Rice	Temple	2026-11-20T00:30:00Z	2026-11-19 23:30:00Z	Completed	31–27	Default card unresolved	0
+401856869	Iowa State	UCF	2026-11-20T23:00:00Z	2026-11-20 22:00:00Z	Completed	17–48	Default card unresolved	0
+401858303	Clemson	Duke	2026-11-21T00:30:00Z	2026-11-20 23:30:00Z	Completed	20–10	Default card unresolved	0
+401866468	Bowling Green	Toledo	2026-11-21T00:30:00Z	2026-11-20 23:30:00Z	Completed	0–19	Default card unresolved	0
+401858529	Oregon	Michigan State	2026-11-21T01:00:00Z	2026-11-21 00:00:00Z	Completed	45–7	Default card unresolved	0
+401864545	UTEP	Air Force	2026-11-21T01:00:00Z	2026-11-21 00:00:00Z	Completed	3–52	Default card unresolved	0
+401864542	New Mexico	Wyoming	2026-11-21T02:00:00Z	2026-11-21 01:00:00Z	Completed	24–17	Default card unresolved	0
+401856748	Vanderbilt	Florida	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	27–34	Default card unresolved	0
+401856749	Wofford	Ole Miss	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	17–59	Default card unresolved	0
+401856866	BYU	Kansas	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	31–29	Default card unresolved	0
+401856867	Colorado	Cincinnati	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	28–35	Default card unresolved	0
+401858309	Syracuse	Boston College	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	15–27	Default card unresolved	0
+401858310	Wake Forest	Georgia Tech	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	50–29	Default card unresolved	0
+401858530	Northwestern	Minnesota	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	17–20	Default card unresolved	0
+401858531	Ohio State	Nebraska	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	28–31	Default card unresolved	0
+401858533	Wisconsin	Purdue	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	42–10	Default card unresolved	0
+401862831	East Carolina	Army	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	10–6	Default card unresolved	0
+401862834	Memphis	Navy	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	34–38	Default card unresolved	0
+401862835	North Texas	Tulane	2026-11-21T17:00:00Z	2026-11-21 16:00:00Z	Completed	24–28	Default card unresolved	0
+401858305	North Carolina	Virginia	2026-11-21T17:30:00Z	2026-11-21 16:30:00Z	Completed	24–41	Default card unresolved	0
+401856750	Tennessee Tech	Mississippi State	2026-11-21T18:00:00Z	2026-11-21 17:00:00Z	Completed	16–34	Default card unresolved	0
+401856868	Houston	West Virginia	2026-11-21T18:00:00Z	2026-11-21 17:00:00Z	Completed	34–31	Default card unresolved	0
+401871080	Western Kentucky	Liberty	2026-11-21T18:00:00Z	2026-11-21 17:00:00Z	Completed	14–45	Default card unresolved	0
+401856746	Chattanooga	Alabama	2026-11-21T19:00:00Z	2026-11-21 18:00:00Z	Completed	0–47	Default card unresolved	0
+401862832	Charlotte	Tulsa	2026-11-21T19:00:00Z	2026-11-21 18:00:00Z	Completed	14–42	Default card unresolved	0
+401871079	Missouri State	Jacksonville State	2026-11-21T19:00:00Z	2026-11-21 18:00:00Z	Completed	20–25	Default card unresolved	0
+401871081	Middle Tennessee	Sam Houston	2026-11-21T19:00:00Z	2026-11-21 18:00:00Z	Completed	31–28	Default card unresolved	0
+401858527	Iowa	Illinois	2026-11-21T19:30:00Z	2026-11-21 18:30:00Z	Completed	34–17	Default card unresolved	0
+401862833	South Florida	Florida Atlantic	2026-11-21T19:30:00Z	2026-11-21 18:30:00Z	Completed	14–35	Default card unresolved	0
+401869929	UL Monroe	App State	2026-11-21T19:30:00Z	2026-11-21 18:30:00Z	Completed	16–17	Default card unresolved	0
+401869946	Coastal Carolina	Louisiana	2026-11-21T20:00:00Z	2026-11-21 19:00:00Z	Completed	24–38	Default card unresolved	0
+401871077	Delaware	New Mexico State	2026-11-21T20:00:00Z	2026-11-21 19:00:00Z	Completed	42–30	Default card unresolved	0
+401871078	Florida International	Kennesaw State	2026-11-21T20:00:00Z	2026-11-21 19:00:00Z	Completed	24–35	Default card unresolved	0
+401856747	Samford	Auburn	2026-11-21T20:30:00Z	2026-11-21 19:30:00Z	Completed	17–59	Default card unresolved	0
+401856754	LSU	Tennessee	2026-11-21T20:30:00Z	2026-11-21 19:30:00Z	Completed	13–27	Default card unresolved	0
+401856755	Arkansas	Texas	2026-11-21T20:30:00Z	2026-11-21 19:30:00Z	Completed	3–45	Default card unresolved	0
+401856871	Texas Tech	Baylor	2026-11-21T20:30:00Z	2026-11-21 19:30:00Z	Completed	20–10	Default card unresolved	0
+401858304	NC State	Florida State	2026-11-21T20:30:00Z	2026-11-21 19:30:00Z	Completed	28–10	Default card unresolved	0
+401858528	UCLA	Michigan	2026-11-21T20:30:00Z	2026-11-21 19:30:00Z	Completed	16–18	Default card unresolved	0
+401858532	Rutgers	Penn State	2026-11-21T20:30:00Z	2026-11-21 19:30:00Z	Completed	25–24	Default card unresolved	0
+401858535	Indiana	Washington	2026-11-21T20:30:00Z	2026-11-21 19:30:00Z	Completed	24–27	Default card unresolved	0
+401861968	Old Dominion	UConn	2026-11-21T20:30:00Z	2026-11-21 19:30:00Z	Completed	21–29	Default card unresolved	0
+401856752	Texas A&M	Oklahoma	2026-11-21T20:45:00Z	2026-11-21 19:45:00Z	Completed	7–28	Default card unresolved	0
+401864543	Northern Illinois	North Dakota State	2026-11-21T21:00:00Z	2026-11-21 20:00:00Z	Completed	25–31	Default card unresolved	0
+401869953	Georgia Southern	Troy	2026-11-21T21:00:00Z	2026-11-21 20:00:00Z	Completed	45–7	Default card unresolved	0
+401869958	Georgia State	Marshall	2026-11-21T21:00:00Z	2026-11-21 20:00:00Z	Completed	27–28	Default card unresolved	0
+401871101	South Alabama	Southern Miss	2026-11-21T21:00:00Z	2026-11-21 20:00:00Z	Completed	40–35	Default card unresolved	0
+401860920	Washington State	Texas State	2026-11-21T23:00:00Z	2026-11-21 22:00:00Z	Completed	14–42	Default card unresolved	0
+401858534	Maryland	USC	2026-11-21T23:15:00Z	2026-11-21 22:15:00Z	Completed	21–35	Default card unresolved	0
+401856865	Arizona	Kansas State	2026-11-22T00:00:00Z	2026-11-21 23:00:00Z	Completed	35–28	Default card unresolved	0
+401858302	Virginia Tech	Miami	2026-11-22T00:00:00Z	2026-11-21 23:00:00Z	Completed	20–28	Default card unresolved	0
+401864544	UNLV	San José State	2026-11-22T00:00:00Z	2026-11-21 23:00:00Z	Completed	24–22	Default card unresolved	0
+401869938	Arkansas State	Louisiana Tech	2026-11-22T00:00:00Z	2026-11-21 23:00:00Z	Completed	3–48	Default card unresolved	0
+401856751	Kentucky	Missouri	2026-11-22T00:30:00Z	2026-11-21 23:30:00Z	Completed	14–28	Default card unresolved	0
+401856753	Georgia	South Carolina	2026-11-22T00:30:00Z	2026-11-21 23:30:00Z	Completed	34–6	Default card unresolved	0
+401858306	Pittsburgh	Louisville	2026-11-22T00:30:00Z	2026-11-21 23:30:00Z	Completed	10–42	Default card unresolved	0
+401858307	SMU	Notre Dame	2026-11-22T00:30:00Z	2026-11-21 23:30:00Z	Completed	3–24	Default card unresolved	0
+401858308	Stanford	California	2026-11-22T00:30:00Z	2026-11-21 23:30:00Z	Completed	44–28	Default card unresolved	0
+401860918	Colorado State	Fresno State	2026-11-22T00:30:00Z	2026-11-21 23:30:00Z	Completed	42–49	Default card unresolved	0
+401862836	UTSA	UAB	2026-11-22T01:00:00Z	2026-11-22 00:00:00Z	Completed	19–17	Default card unresolved	0
+401856872	Utah	TCU	2026-11-22T02:00:00Z	2026-11-22 01:00:00Z	Completed	38–17	Default card unresolved	0
+401860925	San Diego State	Boise State	2026-11-22T02:30:00Z	2026-11-22 01:30:00Z	Completed	22–20	Default card unresolved	0
+401856870	Oklahoma State	Arizona State	2026-11-22T03:15:00Z	2026-11-22 02:15:00Z	Completed	30–27	Default card unresolved	0
+401860919	Utah State	Oregon State	2026-11-22T03:30:00Z	2026-11-22 02:30:00Z	Completed	24–31	Default card unresolved	0
+401864541	Hawai'i	Nevada	2026-11-22T03:30:00Z	2026-11-22 02:30:00Z	Completed	8–16	Default card unresolved	0
+401866470	Kent State	Eastern Michigan	2026-11-25T00:00:00Z	2026-11-24 23:00:00Z	Completed	12–17	Default card unresolved	0
+401866471	Miami (OH)	Western Michigan	2026-11-25T00:00:00Z	2026-11-24 23:00:00Z	Completed	28–24	Default card unresolved	0
+401856879	TCU	Texas Tech	2026-11-27T01:00:00Z	2026-11-27 00:00:00Z	Completed	27–48	Default card unresolved	0
+401856762	Mississippi State	Ole Miss	2026-11-27T17:00:00Z	2026-11-27 16:00:00Z	Completed	17–41	Default card unresolved	0
+401862840	Tulsa	UTSA	2026-11-27T17:00:00Z	2026-11-27 16:00:00Z	Completed	22–28	Default card unresolved	0
+401866472	Buffalo	Akron	2026-11-27T17:00:00Z	2026-11-27 16:00:00Z	Completed	17–9	Default card unresolved	0
+401866473	Toledo	Ohio	2026-11-27T17:00:00Z	2026-11-27 16:00:00Z	Completed	34–31	Default card unresolved	0
+401858536	Nebraska	Iowa	2026-11-27T17:08:00Z	2026-11-27 16:08:00Z	Completed	7–31	Default card unresolved	0
+401869930	App State	South Alabama	2026-11-27T20:00:00Z	2026-11-27 19:00:00Z	Completed	13–20	Default card unresolved	0
+401856759	Florida	Florida State	2026-11-27T20:30:00Z	2026-11-27 19:30:00Z	Completed	26–10	Default card unresolved	0
+401862838	Temple	Memphis	2026-11-27T20:30:00Z	2026-11-27 19:30:00Z	Completed	35–31	Default card unresolved	0
+401864549	North Dakota State	San José State	2026-11-27T20:30:00Z	2026-11-27 19:30:00Z	Completed	38–31	Default card unresolved	0
+401864546	Air Force	New Mexico	2026-11-27T21:30:00Z	2026-11-27 20:30:00Z	Completed	19–42	Default card unresolved	0
+401856756	Texas	Texas A&M	2026-11-28T00:30:00Z	2026-11-27 23:30:00Z	Completed	16–6	Default card unresolved	0
+401858544	Minnesota	Wisconsin	2026-11-28T00:30:00Z	2026-11-27 23:30:00Z	Completed	5–28	Default card unresolved	0
+401856880	West Virginia	Utah	2026-11-28T02:00:00Z	2026-11-28 01:00:00Z	Completed	28–52	Default card unresolved	0
+401856761	Louisville	Kentucky	2026-11-28T17:00:00Z	2026-11-28 16:00:00Z	Completed	21–24	Default card unresolved	0
+401858311	Boston College	Miami	2026-11-28T17:00:00Z	2026-11-28 16:00:00Z	Completed	11–45	Default card unresolved	0
+401858313	NC State	North Carolina	2026-11-28T17:00:00Z	2026-11-28 16:00:00Z	Completed	6–35	Default card unresolved	0
+401858314	Notre Dame	Syracuse	2026-11-28T17:00:00Z	2026-11-28 16:00:00Z	Completed	52–17	Default card unresolved	0
+401858540	Michigan	Ohio State	2026-11-28T17:00:00Z	2026-11-28 16:00:00Z	Completed	0–45	Default card unresolved	0
+401861969	UConn	Wyoming	2026-11-28T17:00:00Z	2026-11-28 16:00:00Z	Completed	17–10	Default card unresolved	0
+401862842	Navy	Charlotte	2026-11-28T17:00:00Z	2026-11-28 16:00:00Z	Completed	28–26	Default card unresolved	0
+401866474	Central Michigan	Ball State	2026-11-28T17:00:00Z	2026-11-28 16:00:00Z	Completed	17–10	Default card unresolved	0
+401869954	Louisiana Tech	Georgia Southern	2026-11-28T17:00:00Z	2026-11-28 16:00:00Z	Completed	3–41	Default card unresolved	0
+401858537	Illinois	Northwestern	2026-11-28T17:30:00Z	2026-11-28 16:30:00Z	Completed	17–31	Default card unresolved	0
+401856758	LSU	Arkansas	2026-11-28T17:45:00Z	2026-11-28 16:45:00Z	Completed	25–10	Default card unresolved	0
+401862837	Florida Atlantic	East Carolina	2026-11-28T18:00:00Z	2026-11-28 17:00:00Z	Completed	42–16	Default card unresolved	0
+401870804	Kennesaw State	Western Kentucky	2026-11-28T18:00:00Z	2026-11-28 17:00:00Z	Completed	35–31	Default card unresolved	0
+401871102	Marshall	UL Monroe	2026-11-28T18:00:00Z	2026-11-28 17:00:00Z	Completed	27–17	Default card unresolved	0
+401871103	Southern Miss	Old Dominion	2026-11-28T18:00:00Z	2026-11-28 17:00:00Z	Completed	27–10	Default card unresolved	0
+401856875	UCF	Colorado	2026-11-28T19:00:00Z	2026-11-28 18:00:00Z	Completed	28–47	Default card unresolved	0
+401856878	Kansas State	Iowa State	2026-11-28T19:00:00Z	2026-11-28 18:00:00Z	Completed	20–38	Default card unresolved	0
+401862841	Army	Rice	2026-11-28T19:00:00Z	2026-11-28 18:00:00Z	Completed	35–17	Default card unresolved	0
+401869947	Coastal Carolina	James Madison	2026-11-28T19:00:00Z	2026-11-28 18:00:00Z	Completed	10–66	Default card unresolved	0
+401869959	Louisiana	Georgia State	2026-11-28T19:00:00Z	2026-11-28 18:00:00Z	Completed	40–38	Default card unresolved	0
+401871063	Liberty	Missouri State	2026-11-28T19:00:00Z	2026-11-28 18:00:00Z	Completed	52–29	Default card unresolved	0
+401871082	Sam Houston	Florida International	2026-11-28T19:00:00Z	2026-11-28 18:00:00Z	Completed	16–28	Default card unresolved	0
+401871083	New Mexico State	Middle Tennessee	2026-11-28T19:00:00Z	2026-11-28 18:00:00Z	Completed	35–49	Default card unresolved	0
+401856764	South Carolina	Clemson	2026-11-28T20:00:00Z	2026-11-28 19:00:00Z	Completed	17–21	Default card unresolved	0
+401858317	Virginia	Virginia Tech	2026-11-28T20:00:00Z	2026-11-28 19:00:00Z	Completed	37–13	Default card unresolved	0
+401869939	Troy	Arkansas State	2026-11-28T20:00:00Z	2026-11-28 19:00:00Z	Completed	7–21	Default card unresolved	0
+401856760	Georgia Tech	Georgia	2026-11-28T20:30:00Z	2026-11-28 19:30:00Z	Completed	0–63	Default card unresolved	0
+401856876	Cincinnati	BYU	2026-11-28T20:30:00Z	2026-11-28 19:30:00Z	Completed	10–42	Default card unresolved	0
+401858312	Duke	Wake Forest	2026-11-28T20:30:00Z	2026-11-28 19:30:00Z	Completed	7–31	Default card unresolved	0
+401858316	SMU	Stanford	2026-11-28T20:30:00Z	2026-11-28 19:30:00Z	Completed	34–35	Default card unresolved	0
+401858539	Penn State	Maryland	2026-11-28T20:30:00Z	2026-11-28 19:30:00Z	Completed	27–26	Default card unresolved	0
+401858543	USC	UCLA	2026-11-28T20:30:00Z	2026-11-28 19:30:00Z	Completed	45–10	Default card unresolved	0
+401862839	Tulane	South Florida	2026-11-28T20:30:00Z	2026-11-28 19:30:00Z	Completed	24–34	Default card unresolved	0
+401864550	UTEP	Northern Illinois	2026-11-28T20:30:00Z	2026-11-28 19:30:00Z	Completed	24–31	Default card unresolved	0
+401866475	Massachusetts	Bowling Green	2026-11-28T20:30:00Z	2026-11-28 19:30:00Z	Completed	16–13	Default card unresolved	0
+401871062	Jacksonville State	Delaware	2026-11-28T20:30:00Z	2026-11-28 19:30:00Z	Completed	28–14	Default card unresolved	0
+401862843	UAB	North Texas	2026-11-28T21:00:00Z	2026-11-28 20:00:00Z	Completed	8–23	Default card unresolved	0
+401856763	Oklahoma	Missouri	2026-11-28T21:15:00Z	2026-11-28 20:15:00Z	Completed	34–31	Default card unresolved	0
+401858542	Michigan State	Rutgers	2026-11-28T21:15:00Z	2026-11-28 20:15:00Z	Completed	25–21	Default card unresolved	0
+401860926	Boise State	Colorado State	2026-11-28T23:00:00Z	2026-11-28 22:00:00Z	Completed	49–28	Default card unresolved	0
+401856877	Kansas	Oklahoma State	2026-11-28T23:15:00Z	2026-11-28 22:15:00Z	Completed	47–49	Default card unresolved	0
+401860929	San Diego State	Washington State	2026-11-28T23:30:00Z	2026-11-28 22:30:00Z	Completed	14–20	Default card unresolved	0
+401856765	Tennessee	Vanderbilt	2026-11-29T00:00:00Z	2026-11-28 23:00:00Z	Completed	26–12	Default card unresolved	0
+401858538	Purdue	Indiana	2026-11-29T00:00:00Z	2026-11-28 23:00:00Z	Completed	14–41	Default card unresolved	0
+401856757	Auburn	Alabama	2026-11-29T00:30:00Z	2026-11-28 23:30:00Z	Completed	30–23	Default card unresolved	0
+401858315	Pittsburgh	California	2026-11-29T00:30:00Z	2026-11-28 23:30:00Z	Completed	17–41	Default card unresolved	0
+401858541	Washington	Oregon	2026-11-29T00:30:00Z	2026-11-28 23:30:00Z	Completed	33–27	Default card unresolved	0
+401856873	Arizona State	Arizona	2026-11-29T02:00:00Z	2026-11-29 01:00:00Z	Completed	21–42	Default card unresolved	0
+401864548	Nevada	UNLV	2026-11-29T02:00:00Z	2026-11-29 01:00:00Z	Completed	14–34	Default card unresolved	0
+401856874	Baylor	Houston	2026-11-29T02:30:00Z	2026-11-29 01:30:00Z	Completed	27–30	Default card unresolved	0
+401860928	Texas State	Utah State	2026-11-29T02:30:00Z	2026-11-29 01:30:00Z	Completed	31–37	Default card unresolved	0
+401860927	Oregon State	Fresno State	2026-11-29T03:00:00Z	2026-11-29 02:00:00Z	Completed	38–10	Default card unresolved	0
+401864547	Sacramento State	Hawai'i	2026-11-29T04:00:00Z	2026-11-29 03:00:00Z	Completed	13–16	Default card unresolved	0
+401869535	Jacksonville State	Liberty	2026-12-04T23:00Z	2026-12-04 22:00:00Z	In progress		Default card unresolved	0
+401869546	Louisiana Tech	Georgia Southern	2026-12-05T00:00Z	2026-12-04 23:00:00Z	In progress		Default card unresolved	0
+401869533	Texas Tech	Utah	2026-12-05T01:00Z	2026-12-05 00:00:00Z	Scheduled		Default card unresolved	1
+401869542	San Diego State	Boise State	2026-12-05T01:00Z	2026-12-05 00:00:00Z	Scheduled		Default card unresolved	1
+401874049	North Dakota State	New Mexico	2026-12-05T02:00Z	2026-12-05 01:00:00Z	Scheduled		Awaiting one-hour issue	1
+401858318	Wake Forest	Miami	2026-12-05T17:00Z	2026-12-05 16:00:00Z	Scheduled		Awaiting one-hour issue	1
+401869536	Toledo	Buffalo	2026-12-05T17:00Z	2026-12-05 16:00:00Z	Scheduled		Awaiting one-hour issue	1
+401869545	Texas	Georgia	2026-12-05T21:00Z	2026-12-05 20:00:00Z	Scheduled		Awaiting one-hour issue	1
+401869532	North Texas	UTSA	2026-12-06T01:00Z	2026-12-06 00:00:00Z	Scheduled		Awaiting one-hour issue	1
+401869534	UCLA	Indiana	2026-12-06T01:00Z	2026-12-06 00:00:00Z	Scheduled		Awaiting one-hour issue	1
+401874421	TBD	TBD	2026-12-12T17:00:00Z	2026-12-12 16:00:00Z	Outside FBS		Outside FBS universe	0
+401862844	Navy	Army	2026-12-12T20:00:00Z	2026-12-12 19:00:00Z	Scheduled		Awaiting one-hour issue	0
+401874403	TBD	TBD	2026-12-15T22:30:00Z	2026-12-15 21:30:00Z	Opponents pending		Opponents pending	0
+401874404	TBD	TBD	2026-12-16T02:00:00Z	2026-12-16 01:00:00Z	Opponents pending		Opponents pending	0
+401932016	TBD	TBD	2026-12-17T00:30:00Z	2026-12-16 23:30:00Z	Opponents pending		Opponents pending	0
+401874405	TBD	TBD	2026-12-18T16:00:00Z	2026-12-18 15:00:00Z	Opponents pending		Opponents pending	0
+401874406	TBD	TBD	2026-12-18T19:30:00Z	2026-12-18 18:30:00Z	Opponents pending		Opponents pending	0
+401874295	TBD	TBD	2026-12-19T01:00:00Z	2026-12-19 00:00:00Z	Opponents pending		Opponents pending	0
+401874296	TBD	TBD	2026-12-19T17:00:00Z	2026-12-19 16:00:00Z	Opponents pending		Opponents pending	0
+401874297	TBD	TBD	2026-12-19T20:30:00Z	2026-12-19 19:30:00Z	Opponents pending		Opponents pending	0
+401874298	TBD	TBD	2026-12-20T00:30:00Z	2026-12-19 23:30:00Z	Opponents pending		Opponents pending	0
+401874407	TBD	TBD	2026-12-21T16:00:00Z	2026-12-21 15:00:00Z	Opponents pending		Opponents pending	0
+401874408	TBD	TBD	2026-12-21T19:30:00Z	2026-12-21 18:30:00Z	Opponents pending		Opponents pending	0
+401874409	Delaware Blue Hens	Miami (OH) RedHawks	2026-12-22T18:30:00Z	2026-12-22 17:30:00Z	Scheduled		Awaiting one-hour issue	0
+401874410	TBD	TBD	2026-12-22T22:00:00Z	2026-12-22 21:00:00Z	Opponents pending		Opponents pending	0
+401874411	TBD	TBD	2026-12-23T01:30:00Z	2026-12-23 00:30:00Z	Opponents pending		Opponents pending	0
+401874412	TBD	TBD	2026-12-23T19:00:00Z	2026-12-23 18:00:00Z	Opponents pending		Opponents pending	0
+401874413	TBD	TBD	2026-12-23T22:30:00Z	2026-12-23 21:30:00Z	Opponents pending		Opponents pending	0
+401915245	TBD	TBD	2026-12-24T00:30:00Z	2026-12-23 23:30:00Z	Opponents pending		Opponents pending	0
+401874414	TBD	TBD	2026-12-24T02:00:00Z	2026-12-24 01:00:00Z	Opponents pending		Opponents pending	0
+401874415	TBD	TBD	2026-12-24T19:30:00Z	2026-12-24 18:30:00Z	Opponents pending		Opponents pending	0
+401874416	TBD	UNLV Rebels	2026-12-25T00:00:00Z	2026-12-24 23:00:00Z	Opponents pending		Opponents pending	0
+401874417	TBD	TBD	2026-12-26T17:00:00Z	2026-12-26 16:00:00Z	Opponents pending		Opponents pending	0
+401874418	TBD	TBD	2026-12-26T19:00:00Z	2026-12-26 18:00:00Z	Opponents pending		Opponents pending	0
+401874419	TBD	TBD	2026-12-26T20:30:00Z	2026-12-26 19:30:00Z	Opponents pending		Opponents pending	0
+401874420	TBD	TBD	2026-12-26T22:30:00Z	2026-12-26 21:30:00Z	Opponents pending		Opponents pending	0
+401874422	TBD	TBD	2026-12-27T00:30:00Z	2026-12-26 23:30:00Z	Opponents pending		Opponents pending	0
+401874423	TBD	TBD	2026-12-28T19:00:00Z	2026-12-28 18:00:00Z	Opponents pending		Opponents pending	0
+401915453	TBD	TBD	2026-12-28T22:00:00Z	2026-12-28 21:00:00Z	Opponents pending		Opponents pending	0
+401874424	TBD	TBD	2026-12-29T19:00:00Z	2026-12-29 18:00:00Z	Opponents pending		Opponents pending	0
+401874425	TBD	TBD	2026-12-29T22:30:00Z	2026-12-29 21:30:00Z	Opponents pending		Opponents pending	0
+401874426	TBD	TBD	2026-12-30T02:00:00Z	2026-12-30 01:00:00Z	Opponents pending		Opponents pending	0
+401874427	TBD	TBD	2026-12-30T16:30:00Z	2026-12-30 15:30:00Z	Opponents pending		Opponents pending	0
+401874428	TBD	TBD	2026-12-30T20:00:00Z	2026-12-30 19:00:00Z	Opponents pending		Opponents pending	0
+401874299	TBD	TBD	2026-12-31T00:30:00Z	2026-12-30 23:30:00Z	Opponents pending		Opponents pending	0
+401874429	TBD	TBD	2026-12-31T17:00:00Z	2026-12-31 16:00:00Z	Opponents pending		Opponents pending	0
+401874396	TBD	TBD	2026-12-31T19:00:00Z	2026-12-31 18:00:00Z	Opponents pending		Opponents pending	0
+401874430	TBD	TBD	2026-12-31T20:45:00Z	2026-12-31 19:45:00Z	Opponents pending		Opponents pending	0
+401874431	TBD	TBD	2027-01-01T00:30:00Z	2026-12-31 23:30:00Z	Opponents pending		Opponents pending	0
+401874320	TBD	TBD	2027-01-01T05:00:00Z	2027-01-01 04:00:00Z	Opponents pending		Opponents pending	0
+401874321	TBD	TBD	2027-01-01T05:00:00Z	2027-01-01 04:00:00Z	Opponents pending		Opponents pending	0
+401874342	TBD	TBD	2027-01-01T05:00:00Z	2027-01-01 04:00:00Z	Opponents pending		Opponents pending	0
+401874432	TBD	TBD	2027-01-02T17:00:00Z	2027-01-02 16:00:00Z	Opponents pending		Opponents pending	0
+401874433	TBD	TBD	2027-01-02T20:30:00Z	2027-01-02 19:30:00Z	Opponents pending		Opponents pending	0
+401923399	TBD	TBD	2027-01-02T21:30:00Z	2027-01-02 20:30:00Z	Opponents pending		Opponents pending	0
+401874395	TBD	TBD	2027-01-03T00:30:00Z	2027-01-02 23:30:00Z	Opponents pending		Opponents pending	0
+401874300	TBD	TBD	2027-01-15T00:30:00Z	2027-01-14 23:30:00Z	Opponents pending		Opponents pending	0
+401874301	TBD	TBD	2027-01-16T00:30:00Z	2027-01-15 23:30:00Z	Opponents pending		Opponents pending	0
+401874322	TBD	TBD	2027-01-26T00:30:00Z	2027-01-25 23:30:00Z	Opponents pending		Opponents pending	0
