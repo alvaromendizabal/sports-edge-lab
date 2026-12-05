@@ -341,3 +341,24 @@ test('Later Kalshi issues are additive, T−60 safe and owner-specific on the fr
     assert.throws(()=>B.withWeeklyMarkets(dated,bad,ref.sha256),/original owner forecast/);
   }
 });
+
+test('Later point issues preserve earlier forecasts and all market selection clocks',()=>{
+ const docs=path.join(__dirname,'../../docs/ncaa'),status=JSON.parse(fs.readFileSync(path.join(docs,'owner_execution_status.json'))),ref=status.observed_board,later=status.weekly_point_updates;
+ if(!later)return;
+ const zlib=require('node:zlib'),raw=fs.readFileSync(path.join(docs,later.path));
+ assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),later.sha256);
+ const supplement=JSON.parse(zlib.gunzipSync(raw)),original=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(docs,ref.path))));
+ const before=B.withWeeklyMarkets(B.withScheduleRevisions(original,status.schedule_revisions,ref.sha256),status.weekly_market_updates,ref.sha256);
+ const after=B.withPointIssues(before,supplement,ref.sha256);
+ assert.equal(after.games.length,before.games.length);
+ after.games.forEach((g,i)=>assert.equal(g.research_context,before.games[i].research_context));
+ for(const owner of ['ncaam','ncaaw']){
+  const expected=later.owners[owner],cur=B.rowsFor(after,owner,{view:'latest_points'});assert.equal(cur.length,expected.issued);
+  const first=cur[0],record=first.later_point_review,card=B.cardHtml(first,after,owner);
+  assert.match(card,/Latest point forecast/);assert.match(card,/Original pregame research issue/);
+  assert.ok(B.gameSvg(first,after,owner).includes('Latest point forecast'));
+  assert.ok(Date.parse(record.issued_at)>Date.parse(record.original_issue_at));
+  const bad=structuredClone(supplement);bad.owners[owner].rows.find(r=>r.issued_at).issued_at=first.event_time;
+  assert.throws(()=>B.withPointIssues(before,bad,ref.sha256),/verification/);
+ }
+});

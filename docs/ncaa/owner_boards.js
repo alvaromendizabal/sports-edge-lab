@@ -208,6 +208,46 @@
     }
     return {...payload,games:payload.games.map(g=>changed.get(g.event_id)||g),weekly_market_updates:updates};
   }
+  function withPointIssues(payload, supplement, boardHash) {
+    if(!supplement)return payload;
+    if(supplement.frozen_game_board_sha256!==boardHash||!digest(boardHash))throw Error('Later point issues reference a different game board');
+    const updates=new Map(), games=new Map(payload.games.map(g=>[g.event_id,g]));
+    for(const owner of OWNERS){
+      const {summary,rows}=supplement.owners[owner];
+      const ids=new Set(rows.map(r=>r.event_id));
+      if(!digest(summary.verification_sha256)||!digest(summary.snapshot_board_sha256)||ids.size!==rows.length||ids.size!==summary.registered_games)throw Error('Later point issue population is inconsistent');
+      const states={};
+      for(const r of rows){
+        const g=games.get(r.event_id);
+        if(!g||g.league!==owner||g.completed||updates.has(r.event_id)||!Object.hasOwn(summary.states,r.status))throw Error('Later point issue owner or event differs');
+        states[r.status]=(states[r.status]||0)+1;
+        if(r.status==='ISSUED_FROZEN_CANONICAL_CANDIDATE'){
+          const original=g.research_context?.pregame_issue;
+          if(!original?.as_issued||!['away','home'].includes(r.winner_side)||!prob(r.win_probability)||!prob(r.winner_accuracy_head_probability)||
+            ![r.away_score,r.home_score,r.total,r.home_minus_away_margin].every(finite)||Math.abs(r.away_score+r.home_score-r.total)>.151||
+            Math.abs(r.home_score-r.away_score-r.home_minus_away_margin)>.151||
+            ![r.issued_at,r.original_issue_at,r.input_cutoff,r.latest_tipoff,r.last_schedule_observation].every(clock)||
+            Date.parse(r.original_issue_at)!==Date.parse(original.issue_time)||Date.parse(r.issued_at)!==Date.parse(summary.issue_time)||
+            Date.parse(r.latest_tipoff)!==Date.parse(scheduleTime(g))||Date.parse(r.issued_at)<=Date.parse(r.original_issue_at)||
+            Date.parse(r.issued_at)<Math.max(Date.parse(r.input_cutoff),Date.parse(r.last_schedule_observation))||
+            Date.parse(r.issued_at)>=Date.parse(r.latest_tipoff)-3600000)throw Error('Later point issue failed event or forecast-clock verification');
+        } else if(Object.hasOwn(r,'issued_at')||Object.hasOwn(r,'win_probability'))throw Error('An excluded game has a later point issue');
+        updates.set(r.event_id,r);
+      }
+      for(const [key,value] of Object.entries(summary.states))if(states[key]!==value)throw Error('Later point issue count differs');
+      if((states.ISSUED_FROZEN_CANONICAL_CANDIDATE||0)!==summary.issued)throw Error('Issued point count differs');
+    }
+    return {...payload,games:payload.games.map(g=>updates.has(g.event_id)?{...g,later_point_review:updates.get(g.event_id)}:g)};
+  }
+  function latestPoint(g){return g.later_point_review?.issued_at?g.later_point_review:null;}
+  function latestPointHtml(g){
+    const r=g.later_point_review;
+    if(!r)return '';
+    if(!r.issued_at)return '<p class="fine">Later point review · '+esc(P.label(r.status))+'</p>';
+    return '<section class="research-outlook"><div class="research-caption">Latest point forecast</div><strong>'+esc(r.winner_side==='away'?g.away_team:g.home_team)+' · '+pct(r.win_probability)+'</strong>'+
+      '<div class="score-pair"><span>'+esc(g.away_team)+'<b>'+num(r.away_score)+'</b></span><span>'+esc(g.home_team)+'<b>'+num(r.home_score)+'</b></span></div>'+
+      '<p>Home margin '+num(r.home_minus_away_margin)+' · Total '+num(r.total)+'</p><p class="fine">Issued '+esc(pacificClock(r.issued_at))+' · feature cutoff '+esc(pacificClock(r.input_cutoff))+'. Earlier market decisions retain their original issue clocks.</p></section>';
+  }
   function scheduleNote(game){
     const r=game.schedule_revision;
     return r?'<p class="fine">Tipoff revised. The issued forecast used '+esc(eventTime(r.issued_tipoff))+'. '+esc(r.source)+' observed '+esc(pacificClock(r.source_observed_at))+'.</p>':'';
@@ -257,11 +297,11 @@
   function rowsFor(payload,owner,options={}){
     const view=scopedPayload(payload,owner),query=String(options.query||'').trim().toLowerCase();
     const inventory=options.view==='source_inventory',population=inventory?(payload.unresolved_source_records||[]).filter(r=>r.league===owner):view.games;
-    let rows=population.filter(g=>(inventory||!options.view||options.view==='all'||options.view==='week'&&inScheduleWeek(g)||options.view==='completed'&&g.completed||options.view==='replays'&&g.research_context?.r04_replay||options.view==='issued'&&g.research_context?.pregame_issue)&&
+    let rows=population.filter(g=>(inventory||!options.view||options.view==='all'||options.view==='week'&&inScheduleWeek(g)||options.view==='completed'&&g.completed||options.view==='replays'&&g.research_context?.r04_replay||options.view==='issued'&&g.research_context?.pregame_issue||options.view==='latest_points'&&latestPoint(g))&&
       (!options.date||pacificDay(g)===options.date)&&
       (!options.conference||[g.research_context?.home_conference,g.research_context?.away_conference].includes(options.conference))&&
       (!query||(g.home_team+' '+g.away_team+' '+g.event_id).toLowerCase().includes(query)));
-    const value=g=>options.sort==='winner'?(g.research_context?.pregame_issue?.win_probability??g.research_context?.r04_replay?.win_probability??g.winner?.side_probability):(g.research_context?.primary_market_selections?.[options.sort]?.estimated_side_probability??contractAudit(g).position(g['preferred_'+options.sort])?.selected_side_probability);
+    const value=g=>options.sort==='winner'?(latestPoint(g)?.win_probability??g.research_context?.pregame_issue?.win_probability??g.research_context?.r04_replay?.win_probability??g.winner?.side_probability):(g.research_context?.primary_market_selections?.[options.sort]?.estimated_side_probability??contractAudit(g).position(g['preferred_'+options.sort])?.selected_side_probability);
     const timestamp=g=>clock(scheduleTime(g))?Date.parse(scheduleTime(g)):Infinity;
     rows.sort((a,b)=>(options.sort&&options.sort!=='time'?(prob(value(b))?value(b):-1)-(prob(value(a))?value(a):-1):0)||timestamp(a)-timestamp(b));
     return rows;
@@ -348,9 +388,10 @@
     if(c.home_conference||c.away_conference)parts.push([c.away_conference||'Conference unavailable',c.home_conference||'Conference unavailable'].map(esc).join(' at '));
     if(c.venue)parts.push(esc([c.venue,c.venue_city,c.venue_state].filter(Boolean).join(', ')));
     let html=parts.length?'<p class="game-location">'+parts.join('<br>')+'</p>':'';
+    html+=latestPointHtml(g);
     if(p){
       const issued=p.as_issued===true,winner=p.winner_side==='away'?g.away_team:g.home_team;
-      html+='<section class="research-outlook"><div class="research-caption">'+(issued?'Pregame research issue':'R04 completed-game replay')+'</div><strong>'+esc(winner)+' · '+pct(p.win_probability)+'</strong>'+
+      html+='<section class="research-outlook"><div class="research-caption">'+(issued?'Original pregame research issue':'R04 completed-game replay')+'</div><strong>'+esc(winner)+' · '+pct(p.win_probability)+'</strong>'+
         '<div class="score-pair"><span>'+esc(g.away_team)+'<b>'+num(p.away_score)+'</b></span><span>'+esc(g.home_team)+'<b>'+num(p.home_score)+'</b></span></div>'+
         '<div class="research-line">Home margin '+num(p.home_minus_away_margin)+' · Total '+num(p.total)+'</div>'+
         (issued?'<p class="fine">Calibrated probability for the chosen side. Winner-accuracy head '+pct(p.winner_accuracy_head_probability)+'.<br>Issued '+esc(pacificClock(p.issue_time))+' · '+esc(p.model_role||'Frozen research model')+'</p>':'<p class="fine">'+(p.correct?'Winner matched the result.':'Winner missed the result.')+' This reconstructed estimate has no original issue timestamp.</p>')+
@@ -366,8 +407,8 @@
     return html;
   }
   function researchSvg(g,owner) {
-    const c=g.research_context||{},p=c.pregame_issue||c.r04_replay;
-    const title=p?.as_issued?'Pregame research issue':p?'Completed-game replay':'Upcoming game';
+    const c=g.research_context||{},later=latestPoint(g),p=later?{...later,as_issued:true,issue_time:later.issued_at}:c.pregame_issue||c.r04_replay;
+    const title=later?'Latest point forecast':p?.as_issued?'Pregame research issue':p?'Completed-game replay':'Upcoming game';
     const label=owner==='ncaam'?"Men’s college basketball":"Women’s college basketball";
     const lines=[];
     const text=(y,value,size=32,color='#d4e5ee',weight=500)=>lines.push('<text x="84" y="'+y+'" font-size="'+size+'" font-weight="'+weight+'" fill="'+color+'">'+esc(value)+'</text>');
@@ -491,7 +532,9 @@
       $('source-hash').textContent=displayed.sha256;$('canonical-source').textContent=status.canonical_source_sha256||'Final source identity pending';
       $('qualification-evidence').textContent=status.owners[owner].qualification.receipt_sha256||'Final receipt pending';
       $('current-source-diagnostic').innerHTML=currentSourcesHtml(status,owner);$('recovery-evidence').innerHTML=recoveryHtml(status,owner);
-      payload=await verifiedPayload(await fetch(displayed.path,{cache:'no-store'}),displayed);if(status.observed_board)validateObservedPayload(payload,displayed);payload=withScheduleRevisions(payload,status.schedule_revisions,displayed.sha256);payload=withWeeklyMarkets(payload,status.weekly_market_updates,displayed.sha256);const scoped=scopedPayload(payload,owner);
+      payload=await verifiedPayload(await fetch(displayed.path,{cache:'no-store'}),displayed);if(status.observed_board)validateObservedPayload(payload,displayed);payload=withScheduleRevisions(payload,status.schedule_revisions,displayed.sha256);payload=withWeeklyMarkets(payload,status.weekly_market_updates,displayed.sha256);
+      if(status.weekly_point_updates){const later=status.weekly_point_updates;payload=withPointIssues(payload,await verifiedPayload(await fetch(later.path,{cache:'no-store'}),later),displayed.sha256);}
+      const scoped=scopedPayload(payload,owner);
       $('observed-count').textContent=scoped.games.length.toLocaleString();$('completed-count').textContent=scoped.games.filter(g=>g.completed).length.toLocaleString();
       $('week-count').textContent=scoped.games.filter(inScheduleWeek).length.toLocaleString();$('forecast-count').textContent=scoped.games.filter(g=>g.research_context?.pregame_issue?.as_issued||g.winner&&prob(g.winner.side_probability)).length.toLocaleString();
       $('data-state').textContent=payload.research_summary?'Verified schedule, source comparisons and saved research loaded. Replays and time-stamped pregame issues have separate labels.':status.observed_board?'Verified source observations loaded. Qualification predictions are withheld; the original dated board remains available.':'Verified saved source loaded. Qualification status does not refresh its game rows or forecasts.';
@@ -523,5 +566,5 @@
       $('cards').addEventListener('click',event=>{const b=event.target.closest('[data-card]');if(!b)return;const g=scoped.games.find(g=>String(g.event_id)===b.dataset.card);try{if(!g)throw Error('Saved owner/game identity unavailable');download(g,payload,owner,b.dataset.format);$('download-status').textContent='';}catch(error){$('download-status').textContent=error.message;}});render();
     }catch(error){$('data-state').textContent=error.message+'. The original saved board is retained at the link above. No substitute game rows or picks were created.';$('data-state').classList.add('missing');}
   }
-  return Object.freeze({eventTime,pacificClock,pacificDay,scheduleTime,withScheduleRevisions,withWeeklyMarkets,requireOwner,qualificationLabel,publicationLabel,displayBoard,validateStatus,validateObservedPayload,scopedPayload,contractAudit,rowsFor,pageRows,settlementLedger,savedProbabilityBoard,cardHtml,gameSvg,researchPanel,weeklyRanks,executionHtml,recoveryHtml,currentSourcesHtml,verifiedPayload,start});
+  return Object.freeze({eventTime,pacificClock,pacificDay,scheduleTime,withScheduleRevisions,withWeeklyMarkets,withPointIssues,requireOwner,qualificationLabel,publicationLabel,displayBoard,validateStatus,validateObservedPayload,scopedPayload,contractAudit,rowsFor,pageRows,settlementLedger,savedProbabilityBoard,cardHtml,gameSvg,researchPanel,weeklyRanks,executionHtml,recoveryHtml,currentSourcesHtml,verifiedPayload,start});
 });
