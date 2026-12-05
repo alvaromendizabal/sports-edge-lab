@@ -1002,8 +1002,8 @@
   "prepared_research_scope": null,
   "product": "Spread & Totals",
   "publication": {
-    "last_verified_hosted_source_commit": "972db87a88786557db3e3ea0576dd454ae8754c6",
-    "last_verified_hosted_version": 68,
+    "last_verified_hosted_source_commit": "b9900f71aaab9ee3929b9301cb4beb8602a868f7",
+    "last_verified_hosted_version": 69,
     "live_url": "https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site",
     "main_branch_changed": null,
     "receipt_scope": "Actual GitHub/source and hosted deployment receipts are recorded separately from these prepared bytes.",
@@ -9090,5 +9090,50 @@
         "winner_receipt_sha256": "5df28469da85f073fe7b28331ed28f90561a882fb6991e5342784717e78e62d8"
       }
     }
+  },
+  "weekly_point_updates": {
+    "bytes": 15755,
+    "decoded": {
+      "bytes": 295366,
+      "sha256": "e7090a8e620a10934c016d584aab31b815a160f619e82e46b426a78f8f1a5dd1"
+    },
+    "encoding": "gzip",
+    "owners": {
+      "ncaam": {
+        "data_snapshot_time": "2026-12-04T21:38:20.012989+00:00",
+        "issue_time": "2026-12-05T00:01:49.191180Z",
+        "issued": 314,
+        "mean_absolute_margin_change": 0.000655,
+        "original_issue_time": "2026-12-04T20:54:26.325631Z",
+        "registered_games": 334,
+        "snapshot_board_sha256": "7594cad6b8c6e3ff784d42c5c4c5edde5a87c01c10c529b0793cf92a9aaa4f44",
+        "states": {
+          "ISSUED_FROZEN_CANONICAL_CANDIDATE": 314,
+          "LATEST_SCHEDULE_ORDERED_TEAM_CONFLICT": 1,
+          "LATEST_SOURCE_NOT_SCHEDULED": 4,
+          "REVISED_T_MINUS_60_ALREADY_PASSED": 15
+        },
+        "verification_sha256": "65fdac9501928ca8963bf24b30eb48539b31d0bcd68ff9ef554c774804d2ade3",
+        "winner_changes": 0
+      },
+      "ncaaw": {
+        "data_snapshot_time": "2026-12-04T21:56:06.855021+00:00",
+        "issue_time": "2026-12-05T00:01:53.843910Z",
+        "issued": 267,
+        "mean_absolute_margin_change": 0.000822,
+        "original_issue_time": "2026-12-04T21:03:25.848625Z",
+        "registered_games": 278,
+        "snapshot_board_sha256": "2de5afe1f8755b9c36a7cdb393c18689180cdf8342a658fbd120bd4716c499a1",
+        "states": {
+          "ISSUED_FROZEN_CANONICAL_CANDIDATE": 267,
+          "LATEST_SCHEDULE_ORDERED_TEAM_CONFLICT": 1,
+          "REVISED_T_MINUS_60_ALREADY_PASSED": 10
+        },
+        "verification_sha256": "a31209841829bb1a41f353f2d7ac64b57e29948fc8703f6db644538ed0e45e09",
+        "winner_changes": 0
+      }
+    },
+    "path": "weekly_point_updates.json.gz",
+    "sha256": "774b577e38bad7d4cdf8ce0c4d40bc1f3d8eced894f4a73931ba48ac3fbe589e"
   }
 }

@@ -61,7 +61,14 @@ const server=http.createServer((req,res)=>{
      await page.locator('#view').selectOption('issued');
      const issued=rows.filter(x=>x.research_context?.pregame_issue?.as_issued);
      assert.equal(await page.locator('#forecast-count').innerText(),issued.length.toLocaleString('en-US'));
-     if(issued.length)assert.match(await page.locator('#cards').innerText(),/Pregame research issue/);
+     if(issued.length)assert.match(await page.locator('#cards').innerText(),/pregame research issue/i);
+     if(status.weekly_point_updates){
+       await page.locator('#view').selectOption('latest_points');
+       const later=status.weekly_point_updates.owners[owner];
+       assert.ok((await page.locator('#latest-points').innerText()).includes(later.issued+' of '+later.registered_games));
+       const card=await page.locator('#cards > article.card').first().innerText();
+       assert.match(card,/Latest point forecast/);assert.match(card,/Original pregame research issue/);
+     }
      assert.match(await page.locator('#owner-research-summary').innerText(),/2026–27 replay/);
     }
     if(status.observed_board){await page.locator('#view').selectOption('source_inventory');
