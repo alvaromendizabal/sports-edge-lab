@@ -19,7 +19,8 @@ const qualified=market=>data.contracts.filter(c=>c.market===market&&c.primary_fo
    const context=await browser.newContext({viewport:{width,height:1000},acceptDownloads:true});const page=await context.newPage(),errors=[],external=[];
    page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(!r.url().startsWith('file:')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url());});
    await page.goto('file://'+file);await page.waitForSelector('.game');
-   eq(await page.title(),'Spread & Totals · FBS · Sports Edge Lab','Exact product and owner');
+   eq(await page.title(),'Prior spread and totals research · Sports Edge Lab','Historical product context');
+   eq(await page.locator('aside[aria-label="Prior research"] a').getAttribute('href'),'../championship/','Current featured-spread study is reachable');
    eq(await page.locator('.game').count(),weekly.length,'Complete weekly game population');
    const initialIds=await page.locator('.game').evaluateAll(nodes=>nodes.map(n=>n.dataset.gameId));
    eq(new Set(initialIds),new Set(weekly.map(g=>g.game_id)),'Weekly IDs have no hidden omissions');
