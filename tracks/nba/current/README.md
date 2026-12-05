@@ -1,4 +1,10 @@
-# NBA Frontier — R15 preparation verified; R14 progress recovered
+# NBA V14 · Featured spread championship
+
+The December 4 audit covers 325 final NBA games. A first-party default-card record at T−60 remains missing for all 325 games. The archived median alternate is verified on 325 games. The midpoint scored 171/325, the earlier-selected overall policy 169/325, and the current-season exploratory hybrid 176/325. Across the upcoming seven days there are 25 named matchups and two Cup bracket slots.
+
+[Open the NBA scoreboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/) · [Game-level evidence and forecast summaries](../../../docs/nba/season-accuracy/) · [December 4 archive](../../../docs/nba/season-accuracy/archive_dec04.html)
+
+## Archived December 3 snapshot · R15 preparation and R14 progress
 
 <!-- NBA DECEMBER 3 R15 STATUS BEGIN -->
 ## December 3 — R15 preparation verified; R14 progress recovered
