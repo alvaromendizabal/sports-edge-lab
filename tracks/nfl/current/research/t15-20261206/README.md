@@ -1,3 +1,5 @@
+> **Postseason clarification as of December 6:** the official NFL calendar establishes zero completed 2026-season playoff games; postseason begins January 16, 2027. Future matchups and native bindings remain pending. The fixture-adapter census flag is unchanged. [Calendar audit and official source](POSTSEASON_CALENDAR_AUDIT.md).
+
 > **Later forecast update:** [20 new game forecasts, 34 native-line model previews with matched market controls, and original early issues](../forecast-board-20261206/) are now available. They remain separate from the measured T−15 snapshot below.
 
 # NFL T−15 · December 6, 2026
