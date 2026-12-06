@@ -1,0 +1,88 @@
+name: Army–Navy T-15 quote capture
+
+on:
+  push:
+    paths:
+      - '.github/workflows/fbs-army-navy-t15.yml'
+      - 'tools/fbs/v14/capture_board.py'
+      - 'tools/fbs/v14/public_score_lookup.py'
+      - 'docs/fbs/v14/forward/401862844/forecast.json'
+  workflow_dispatch:
+  schedule:
+    - cron: '57 18 12 12 *'
+    - cron: '17 19 12 12 *'
+    - cron: '03 20 12 12 *'
+
+permissions:
+  contents: read
+concurrency:
+  group: fbs-army-navy-2026-source-capture
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the frozen forecast and the collector interface
+        run: |
+          echo 'c47bcdd866591bd37c8cd6611a37184f24f0891e85e9972ea787ca91e1480364  docs/fbs/v14/forward/401862844/forecast.json' | sha256sum --strict -c -
+          python -m py_compile tools/fbs/v14/capture_board.py tools/fbs/v14/public_score_lookup.py
+          python tools/fbs/v14/capture_board.py --help
+      - name: Probe all three public catalogs after collector changes
+        if: github.event_name == 'push'
+        run: |
+          python tools/fbs/v14/capture_board.py --probe --forecasts docs/fbs/v14/forward/401862844/forecast.json --game-id 401862844 --out "$RUNNER_TEMP/fbs-probe"
+
+  capture:
+    needs: verify
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
+      - name: Check the owner launch receipt and the actual UTC clock
+        id: window
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone
+          import json, os, pathlib, re
+          base=pathlib.Path('docs/fbs/v14')
+          receipt=base/'current/sync-receipt.json'
+          armed=receipt.exists() and re.fullmatch('[a-f0-9]{64}',json.loads(receipt.read_bytes()).get('owner_manifest_sha256',''))
+          now=datetime.now(timezone.utc)
+          due=datetime(2026,12,12,19,45,tzinfo=timezone.utc)
+          permitted=bool(armed and -1800<=(due-now).total_seconds()<=90*60)
+          dest=base/'forward/401862844/capture/latest.json'
+          if dest.exists():
+              prior=json.loads(dest.read_bytes())
+              if prior.get('complete') is True:permitted=False
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              print('admit='+str(permitted).lower(),file=f)
+          print('Owner launch receipt observed:',bool(armed),'clock in collection window:',permitted)
+          PY
+      - name: Collect public exchange evidence and bind the precommitted forecast
+        if: steps.window.outputs.admit == 'true'
+        run: |
+          python tools/fbs/v14/capture_board.py --forecasts docs/fbs/v14/forward/401862844/forecast.json --game-id 401862844 --out docs/fbs/v14/forward/401862844/capture
+      - name: Commit new capture evidence on the current branch
+        if: steps.window.outputs.admit == 'true'
+        run: |
+          test -f docs/fbs/v14/forward/401862844/capture/latest.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- docs/fbs/v14/forward/401862844/capture
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Record the Army–Navy T−15 quote capture and forecast decisions'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
