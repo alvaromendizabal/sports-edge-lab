@@ -1,3 +1,10 @@
+<!-- FBS_V14_CURRENT -->
+## FBS football · 2026 season
+
+[Winner, spread and total results](v14/current/README.md) · [Upcoming picks and T−15 deadlines](v14/current/upcoming.md)
+
+<!-- END_FBS_V14_CURRENT -->
+
 <!-- FBS_V129_CURRENT_STATUS_BEGIN -->
 
 [Season accuracy scorecard](scorecard/index.html) · [Issued game cards](share-cards/index.html)

@@ -1,3 +1,10 @@
+<!-- FBS_V14_CURRENT -->
+## FBS football · 2026 season
+
+[Winner, spread and total results](docs/fbs/v14/current/README.md) · [Upcoming picks and T−15 deadlines](docs/fbs/v14/current/upcoming.md)
+
+<!-- END_FBS_V14_CURRENT -->
+
 # NFL Week 12 · Sports Edge Lab V13
 
 **[Open the N210 Week 12 board](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n210/)** · [Four phone cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n210/#phone) · [Model results](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/week-12-field-notes/n210/#research)
@@ -282,7 +289,7 @@ a narrow missing-clock checkpoint repair.
 | Track | Entry point | Publication boundary |
 |---|---|---|
 | NFL | [Week 12 and Thanksgiving](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/thanksgiving/) · [Public dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [Evidence](tracks/nfl/README.md) | N194 covers 109 scheduled and 163 completed games with separately dated model, market and contest evidence. |
-| NCAA FBS | [Current repository board](docs/fbs/spread-totals/latest.html) · [Browser dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Track](tracks/ncaaf/README.md) | V130 prepared for 2020–2025 training; verified results awaited. All 902 saved games retain November 30 forecast clocks; 11 individual phone cards keep exact YES/NO contract gaps and stale-price labels. |
+| NCAA FBS | [2026 season results](docs/fbs/v14/current/README.md) · [Upcoming picks](docs/fbs/v14/current/upcoming.md) · [Track](tracks/ncaaf/README.md) | Updated after verified owner returns. The board covers outright winners, full-game spreads and totals with per-market coverage and decision times. |
 | NBA | [Featured spread scoreboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/) · [NBA data and weekly forecasts](docs/nba/season-accuracy/) | December 4, 2026. Featured T−60 spread verified for 0/325 finals. The alternate midpoint scored 171/325. The seven-day board covers 25 named fixtures and two pending Cup slots. |
 | NCAA basketball | [Open dashboards](https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site/) · [Men's evidence](tracks/ncaam/README.md) · [Women's evidence](tracks/ncaaw/README.md) · [Runnable contracts](examples/ncaa_review/README.md) | Separate historical selections, current execution gaps and three-provider qualification |
 

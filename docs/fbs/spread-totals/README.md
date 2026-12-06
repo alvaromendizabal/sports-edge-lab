@@ -1,3 +1,10 @@
+<!-- FBS_V14_CURRENT -->
+## FBS football · 2026 season
+
+[Winner, spread and total results](../v14/current/README.md) · [Upcoming picks and T−15 deadlines](../v14/current/upcoming.md)
+
+<!-- END_FBS_V14_CURRENT -->
+
 <!-- FBS_V136_READINESS_BEGIN -->
 # December 2: V136 launch package delivered; owner execution pending
 
