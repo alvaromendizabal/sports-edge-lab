@@ -1,3 +1,10 @@
+<!-- NFL_V14_CURRENT -->
+## NFL · 2026 season on Kalshi
+
+[Current owner results and downloads](research/owner-latest/) · [All games and three-market coverage](research/owner-latest/all-games.csv) · [Upcoming T−15 deadlines](research/owner-latest/next-seven-days.csv) · [Model previews at observed lines](research/owner-latest/retained-input-model-preview.csv)
+
+<!-- END_NFL_V14_CURRENT -->
+
 ## December 6, 11:56 a.m.: 20 new game forecasts and 34 native-line model previews
 
 The [current forecast board](research/forecast-board-20261206/) now includes 20 newly inferred game forecasts and 34 native-line model picks, each paired with the market control from the same quote observation. It retains all 27 calendar games, exact missing statuses, original issue clocks and older preview snapshots. These reuse retained inputs and are excluded from measured T−15 accuracy; no new fit or full feature refresh is claimed.

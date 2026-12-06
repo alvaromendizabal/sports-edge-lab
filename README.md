@@ -1,3 +1,10 @@
+<!-- NFL_V14_CURRENT -->
+## NFL · 2026 season on Kalshi
+
+[Current owner results and downloads](tracks/nfl/current/research/owner-latest/) · [All games and three-market coverage](tracks/nfl/current/research/owner-latest/all-games.csv) · [Upcoming T−15 deadlines](tracks/nfl/current/research/owner-latest/next-seven-days.csv) · [Model previews at observed lines](tracks/nfl/current/research/owner-latest/retained-input-model-preview.csv)
+
+<!-- END_NFL_V14_CURRENT -->
+
 <!-- FBS_V14_CURRENT -->
 ## FBS football · 2026 season
 

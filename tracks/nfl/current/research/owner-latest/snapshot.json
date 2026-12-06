@@ -1,0 +1,79 @@
+{
+  "cutoff_seconds": 900,
+  "exact_private_policy_ids_exported": false,
+  "preview_rows_are_separate_from_measured_accuracy": true,
+  "raw_asks_exported": false,
+  "schema": "nfl.github-public-snapshot/1",
+  "sources": [
+    {
+      "bytes": 320144,
+      "name": "PUBLIC_THREE_MARKET_COVERAGE.csv",
+      "sha256": "c175f78386f506fa3c157af8681758bbefd9f2fc56cd58270dd1ffe91f4c6ada"
+    },
+    {
+      "bytes": 35043,
+      "name": "PUBLIC_THREE_MARKET_LEADERBOARD.csv",
+      "sha256": "07e41b8072dd10b5d2623dc69d662bfaa1e59087afd9a5340305f654ae6abd68"
+    },
+    {
+      "bytes": 18258,
+      "name": "PUBLIC_THREE_MARKET_NEXT_SEVEN_DAYS.csv",
+      "sha256": "32899debe1ae110caa25446dbc2c690c4a186262d1d6fd3d21dbf49a34b0588c"
+    },
+    {
+      "bytes": 117296,
+      "name": "PUBLIC_THREE_MARKET_TODAY_AND_NEXT_SEVEN_DAYS.json",
+      "sha256": "1b4a7636a566a189c4ddc804cb62d6234ea4a93eb159ef1b6b683c004d31cb30"
+    },
+    {
+      "bytes": 105703,
+      "name": "PUBLIC_THREE_MARKET_FROZEN_DEC4_PREVIEW.json",
+      "sha256": "3749f53a1bbb136368e1665b57aed4f1dbf33ac3223ae9a0993ef043dd4efc19"
+    },
+    {
+      "bytes": 174534,
+      "name": "PUBLIC_THREE_MARKET_RETAINED_INPUT_MODEL_PREVIEW.json",
+      "sha256": "49df842b6412e85c57a2107e1d20f03c6ccbde0996536cacd61159332b9d830c"
+    },
+    {
+      "bytes": 40058,
+      "name": "PUBLIC_RETAINED_SCORE_FORECASTS.json",
+      "sha256": "26de48d3dee63790f327e3fac66d984e6e8c4e40e5aa1d62625cc3b8ea3a1f16"
+    }
+  ],
+  "tables": [
+    {
+      "name": "all-games",
+      "rows": 816
+    },
+    {
+      "name": "selected-leaders",
+      "rows": 8
+    },
+    {
+      "name": "next-seven-days",
+      "rows": 81
+    },
+    {
+      "name": "current-market-preview",
+      "rows": 81
+    },
+    {
+      "name": "frozen-model-preview",
+      "rows": 81
+    },
+    {
+      "name": "retained-input-model-preview",
+      "rows": 81
+    },
+    {
+      "name": "retained-score-forecasts",
+      "rows": 27
+    }
+  ],
+  "target_ids": {
+    "spread": "V14_T15_MIN186_UNCAPPED_R1",
+    "total": "V14_T15_TOTAL_MIN186_UNCAPPED_R1",
+    "winner": "V14_T15_WINNER_ALL_VERIFIED_R1"
+  }
+}
