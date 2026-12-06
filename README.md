@@ -3,6 +3,8 @@
 
 [Current owner results and downloads](tracks/nfl/current/research/owner-latest/) · [All games and three-market coverage](tracks/nfl/current/research/owner-latest/all-games.csv) · [Upcoming T−15 deadlines](tracks/nfl/current/research/owner-latest/next-seven-days.csv) · [Model previews at observed lines](tracks/nfl/current/research/owner-latest/retained-input-model-preview.csv)
 
+[December 6 results from 1,760 comparisons, Kalshi benchmarks and game-by-game grades](tracks/nfl/current/research/r11-20261206/season-results.md)
+
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->
