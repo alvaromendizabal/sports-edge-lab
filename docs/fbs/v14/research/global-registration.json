@@ -1,0 +1,118 @@
+{
+  "registered_at_utc": "2026-12-06T20:48:06.616451+00:00",
+  "purpose": "Finite current-season side-policy search. Review the season-exposed optimum, a chronological prequential walk-forward comparator, and season-weighted historical selection when both validation seasons exist.",
+  "features": [
+    "quarter-weight grid over saved since-2020 ridge home score margin, ExtraTrees home score margin, and the simple average of other available registered sport-model score margins. If one component is missing substitute the median available saved sport margin. If all are missing the original shorter-gross rule supplies the side.",
+    "shift home score margin by bias points; pull points applies in direction of home or away team with shorter gross native payout; equal gross uses canonical native NO",
+    "linear uses value vs home strike; sign uses majority of component signed decisions weighted by their grid weights and uses shifted blended margin for ties; disagree_gross uses shorter gross payout when nonzero weight component decisions differ, otherwise shifted blended margin. Handicap always common and exact."
+  ],
+  "recipes": {
+    "weights": [
+      [
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        3
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        1,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ]
+    ],
+    "bias": [
+      -9,
+      -6,
+      -4,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      4,
+      6,
+      9
+    ],
+    "pull": [
+      -3,
+      0,
+      3
+    ],
+    "method": [
+      "linear",
+      "sign",
+      "disagree_gross"
+    ]
+  },
+  "ids": "Football fixed grid s157:a,b,c:bias:pull:method. Equal score at selected line picks native NO.",
+  "fallback": "If no clean score pair or threshold, use matched gross control; record missing/direct/fallback.",
+  "primary_split": "2024 plus 2025 annual accuracy 50/50, lower weighted Brier when defined, stable ID. Report sensitivities without refit. Without a complete 2024/25 validation denominator label canonical unavailable.",
+  "current_season": "Report best observed candidate on all common eligible rows explicitly exposed; deterministic Thursday-to-Wednesday groups keyed by (ISO kickoff timestamp minus 3 days). From fold 4 onward, after at least 50 earlier graded picks, evaluate the policy selected on strictly earlier periods, stable recipe ID and complete population; report current-season walk-forward separately, with next game frozen ID selected prior to its cutoff.",
+  "note": "No binary outcome is an input at inference. Past 2026 project exposure is retained. The 2026 winner of this search has seen 2026 labels through selection and is reported separately from transfer and forward records.",
+  "n": 1485,
+  "recipe_sha256": "571e25939a2ec01aeab9f84c26579c3a8dd394cba70f5750fab4a07714fa7aa0"
+}

@@ -1,0 +1,16 @@
+{
+  "registered_utc": "2026-12-06T20:53:32.773691+00:00",
+  "status": "Selection-exposed flexibility diagnostic, registered after examination of the earlier global-grid aggregate and before any school partition evaluation. It is outside the global grid, outside historical policy selection and outside trained-model leaderboards.",
+  "target_id": "V14_T15_MIN186_UNCAPPED_R1",
+  "fixed_parent_recipe_sha256": "571e25939a2ec01aeab9f84c26579c3a8dd394cba70f5750fab4a07714fa7aa0",
+  "grouping": "Native YES school only, no game IDs, no native ticker, date or margin at settlement at inference. Select the single already-declared best of 1485 candidate recipes on training games within each school. Tie stable policy ID as in global grid. Fall back to global best for insufficient training count or unseen school.",
+  "min_training_games_per_school": [
+    2,
+    8
+  ],
+  "periods": "For in-sample, choose per-school policies and score same 2026 settled rows. For chronological replay, use earlier Thursday-based weeks settled before the week opens, at least 50 earlier games, from the fourth observed week. No evaluation-game outcomes in the chronological choices; prior season selection exposure disclosed.",
+  "publish": [
+    "exact in-sample and walk-forward matched counts, uncertainty and concordance with shorter gross control",
+    "local/global group support; count of rule changes vs global result and assignments for prospective freezing. No optimal minimum support selected."
+  ]
+}
