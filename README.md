@@ -5,6 +5,8 @@
 
 [December 6 results from 1,760 comparisons, Kalshi benchmarks and game-by-game grades](tracks/nfl/current/research/r11-20261206/season-results.md)
 
+[Historical target coverage and verified 2025 spread](tracks/nfl/current/research/r11-20261206/historical-validation.md)
+
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->

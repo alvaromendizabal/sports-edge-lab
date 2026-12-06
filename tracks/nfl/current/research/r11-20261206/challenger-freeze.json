@@ -1,0 +1,39 @@
+{
+  "registry_sha256": "7b98f3df90334e600e1f4cd0f5b9d00c05aa099a030caa77064e17ea6516e61d",
+  "issued_utc": "2026-12-06T23:56:33.227274+00:00",
+  "first_durable_write_utc": "2026-12-06T23:56:51Z",
+  "scope": "EXPLORATORY_2026_SELECTION_EXPOSED",
+  "source_comparisons": 1760,
+  "prospective_issues_at_freeze": 0,
+  "challenge_rules": {
+    "spread-hybrid": {
+      "target_id": "V14_T15_MIN186_UNCAPPED_R1",
+      "market": "spread",
+      "polarity": "ORIGINAL",
+      "model_weight": "3/4",
+      "threshold": "1/2"
+    },
+    "total-inversion-diagnostic": {
+      "target_id": "V14_T15_TOTAL_MIN186_UNCAPPED_R1",
+      "market": "total",
+      "polarity": "INVERTED_NEGATIVE_CONTROL",
+      "model_weight": "1",
+      "threshold": "9/20"
+    },
+    "total-original-hybrid": {
+      "target_id": "V14_T15_TOTAL_MIN186_UNCAPPED_R1",
+      "market": "total",
+      "polarity": "ORIGINAL",
+      "model_weight": "3/4",
+      "threshold": "2/5"
+    },
+    "winner-hybrid": {
+      "target_id": "V14_T15_WINNER_ALL_VERIFIED_R1",
+      "market": "winner",
+      "polarity": "ORIGINAL",
+      "model_weight": "1/2",
+      "threshold": "2/5"
+    }
+  },
+  "qualification": "Only new timestamped target and forecast receipts on fixtures with cutoff strictly after durable registration can contribute prospective evidence."
+}

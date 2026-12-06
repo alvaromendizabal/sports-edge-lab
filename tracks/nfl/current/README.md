@@ -5,6 +5,8 @@
 
 [December 6 results from 1,760 comparisons, Kalshi benchmarks and game-by-game grades](research/r11-20261206/season-results.md)
 
+[Historical target coverage and verified 2025 spread](research/r11-20261206/historical-validation.md)
+
 <!-- END_NFL_V14_CURRENT -->
 
 ## December 6, 11:56 a.m.: 20 new game forecasts and 34 native-line model previews
