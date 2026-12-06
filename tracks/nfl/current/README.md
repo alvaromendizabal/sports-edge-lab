@@ -9,6 +9,8 @@
 
 [December 6–14 picks for all 28 games, including signed lines and T−15 deadlines](research/r11-20261206/upcoming.md)
 
+[Sunday cutoff results and settled contract example](research/r11-20261206/sunday-cutoff-evidence.md)
+
 <!-- END_NFL_V14_CURRENT -->
 
 ## December 6, 11:56 a.m.: 20 new game forecasts and 34 native-line model previews

@@ -9,6 +9,8 @@
 
 [December 6–14 picks for all 28 games, including signed lines and T−15 deadlines](tracks/nfl/current/research/r11-20261206/upcoming.md)
 
+[Sunday cutoff results and settled contract example](tracks/nfl/current/research/r11-20261206/sunday-cutoff-evidence.md)
+
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->
