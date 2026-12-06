@@ -1,3 +1,9 @@
+## December 6 forecast update: model and market previews now visible
+
+The [today and next-week forecast board](research/forecast-board-20261206/) now contains **17 model previews at current observed native lines**, reusing frozen December 4 distributions, plus **33 current market-control previews**. It also preserves **13 originally issued early model forecasts** and 19 original native picks. The three evidence classes keep their own clocks. Model inputs were not refreshed for repricing, and these previews do not enter T−15 accuracy. Week 14 model inputs remain unavailable in the recovered source; missing rows stay visible.
+
+---
+
 ## December 6: T−15 winner, spread and totals results
 
 The latest verified main run completed 4,760 evaluations (2,140 new inferences, 2,620 reused; zero new fits). The [current T−15 report](research/t15-20261206/) shows all 272 known fixtures and every missing market. On eligible completed games, selected trained-model / matched Kalshi control accuracy is **winner 114/179 (63.7%) / 122/179 (68.2%); spread 81/135 (60.0%) / 67/135 (49.6%); total 70/157 (44.6%) / 78/157 (49.7%)**. No measured leader reaches 70%. These are selection-exposed current-season results.
