@@ -21,8 +21,11 @@
       "unresolved": 279,
       "proven_no_pair": 78,
       "awaiting_settlement": 0,
-      "leader": "shorter_gross_ask_payout",
-      "trained_leader": "trained_dk_graph_disagreement_cdf_v154"
+      "leader": "trained_dk_graph_disagreement_cdf_v154",
+      "trained_leader": "trained_dk_graph_disagreement_cdf_v154",
+      "score_panel_leader": "shorter_gross_ask_payout",
+      "retained_policy_leader": "trained_dk_graph_disagreement_cdf_v154",
+      "finite_global_leader": "s157:3,0,1:9:0:disagree_gross"
     },
     "total": {
       "fixtures": 901,
