@@ -7,6 +7,8 @@
 
 [Historical target coverage and verified 2025 spread](tracks/nfl/current/research/r11-20261206/historical-validation.md)
 
+[December 6–14 picks for all 28 games, including signed lines and T−15 deadlines](tracks/nfl/current/research/r11-20261206/upcoming.md)
+
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->
