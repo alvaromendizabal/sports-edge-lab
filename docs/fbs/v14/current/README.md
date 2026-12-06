@@ -1,6 +1,6 @@
 # FBS football · 2026 season
 
-Updated Dec 06, 2026 01:13 PM PST. The season includes FBS–FCS games and postseason games as played.
+Updated Dec 06, 2026 01:29 PM PST. The season includes FBS–FCS games and postseason games as played.
 
 [Upcoming picks and T−15 deadlines](upcoming.md) · [All completed games](season.csv) · [Market picks and settlements](markets.csv) · [Policy leaderboard](leaderboard.csv) · [Postseason schedule](postseason.csv)
 
