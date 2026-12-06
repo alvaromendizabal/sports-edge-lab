@@ -1,0 +1,184 @@
+{
+  "target_id": "V14_T15_MIN186_UNCAPPED_R1",
+  "provider": "The Odds API",
+  "bookmaker": "kalshi",
+  "markets": [
+    "spreads",
+    "alternate_spreads"
+  ],
+  "source": "authenticated historical event odds",
+  "evidence_scope": "three preselected named fixtures each with the closest provider snapshot at or before its fixed cutoff and the first succeeding snapshot",
+  "archive_original_sha256": "abe6a3a1e283d583029d593cea44cbaeb0d3efd0c3bb779d345b5a04ded17473",
+  "included_credits_used": 120,
+  "paid_queries": 6,
+  "incremental_exact_targets": 0,
+  "public_documentation": [
+    "https://the-odds-api.com/liveapi/guides/v4/#get-historical-event-odds",
+    "https://the-odds-api.com/sports-odds-data/bookmaker-apis.html"
+  ],
+  "fixtures": {
+    "401869533": {
+      "teams": [
+        "Texas Tech",
+        "Utah"
+      ],
+      "official_kickoff": "2026-12-05T01:00:00Z",
+      "provider_kickoff": "2026-12-05T01:00:00Z",
+      "target_cutoff": "2026-12-05T00:45:00Z",
+      "primary_native_inventory": 31,
+      "snapshots": [
+        {
+          "relationship": "requested_exact_cutoff",
+          "snapshot_utc": "2026-12-05T00:40:36Z",
+          "snapshot_minus_cutoff_seconds": -264,
+          "provider_market_update_utc": [
+            "2026-12-05T00:40:26Z"
+          ],
+          "returned_contract_tickers": 29,
+          "two_named_sides": 29,
+          "native_members_absent_from_provider": 2,
+          "outcome_links_present": 0,
+          "raw_side_asks_present": false,
+          "outcome_field_names": [
+            "bet_limit",
+            "name",
+            "point",
+            "price",
+            "sid"
+          ],
+          "provider_source_bytes_sha256": "09ebb03163291ad691051f0b5ef5622cff0d4fff3cd20ba0e61a44ffb36d6482"
+        },
+        {
+          "relationship": "next_snapshot_after_decision_diagnostic_only",
+          "snapshot_utc": "2026-12-05T00:45:36Z",
+          "snapshot_minus_cutoff_seconds": 36,
+          "provider_market_update_utc": [
+            "2026-12-05T00:45:24Z"
+          ],
+          "returned_contract_tickers": 29,
+          "two_named_sides": 29,
+          "native_members_absent_from_provider": 2,
+          "outcome_links_present": 0,
+          "raw_side_asks_present": false,
+          "outcome_field_names": [
+            "bet_limit",
+            "name",
+            "point",
+            "price",
+            "sid"
+          ],
+          "provider_source_bytes_sha256": "1d6c86305666cbb9995ffb25e517df220ef9dedf30d2b359f6563b66ac02de17"
+        }
+      ]
+    },
+    "401856757": {
+      "teams": [
+        "Auburn",
+        "Alabama"
+      ],
+      "official_kickoff": "2026-11-29T00:30:00Z",
+      "provider_kickoff": "2026-11-29T00:45:00Z",
+      "target_cutoff": "2026-11-29T00:15:00Z",
+      "primary_native_inventory": 32,
+      "snapshots": [
+        {
+          "relationship": "requested_exact_cutoff",
+          "snapshot_utc": "2026-11-29T00:10:36Z",
+          "snapshot_minus_cutoff_seconds": -264,
+          "provider_market_update_utc": [
+            "2026-11-29T00:10:25Z"
+          ],
+          "returned_contract_tickers": 31,
+          "two_named_sides": 31,
+          "native_members_absent_from_provider": 1,
+          "outcome_links_present": 0,
+          "raw_side_asks_present": false,
+          "outcome_field_names": [
+            "bet_limit",
+            "name",
+            "point",
+            "price",
+            "sid"
+          ],
+          "provider_source_bytes_sha256": "739d708888a59dac1f049ef8df257892e23001d8df5019a21428188a934db289"
+        },
+        {
+          "relationship": "next_snapshot_after_decision_diagnostic_only",
+          "snapshot_utc": "2026-11-29T00:15:36Z",
+          "snapshot_minus_cutoff_seconds": 36,
+          "provider_market_update_utc": [
+            "2026-11-29T00:15:20Z"
+          ],
+          "returned_contract_tickers": 31,
+          "two_named_sides": 31,
+          "native_members_absent_from_provider": 1,
+          "outcome_links_present": 0,
+          "raw_side_asks_present": false,
+          "outcome_field_names": [
+            "bet_limit",
+            "name",
+            "point",
+            "price",
+            "sid"
+          ],
+          "provider_source_bytes_sha256": "2afe6c2a08ba4990b2d6ace7174477ba7828d92027e0977f3a210b7e261bffe7"
+        }
+      ]
+    },
+    "401860928": {
+      "teams": [
+        "Texas State",
+        "Utah State"
+      ],
+      "official_kickoff": "2026-11-29T02:30:00Z",
+      "provider_kickoff": "2026-11-29T02:30:00Z",
+      "target_cutoff": "2026-11-29T02:15:00Z",
+      "primary_native_inventory": 35,
+      "snapshots": [
+        {
+          "relationship": "requested_exact_cutoff",
+          "snapshot_utc": "2026-11-29T02:10:36Z",
+          "snapshot_minus_cutoff_seconds": -264,
+          "provider_market_update_utc": [
+            "2026-11-29T02:10:21Z"
+          ],
+          "returned_contract_tickers": 31,
+          "two_named_sides": 31,
+          "native_members_absent_from_provider": 4,
+          "outcome_links_present": 0,
+          "raw_side_asks_present": false,
+          "outcome_field_names": [
+            "bet_limit",
+            "name",
+            "point",
+            "price",
+            "sid"
+          ],
+          "provider_source_bytes_sha256": "6a194ed9ffc66c1433c9b8ecca379e4fbcdc97d1f4adcb4516da9b7780c4d69d"
+        },
+        {
+          "relationship": "next_snapshot_after_decision_diagnostic_only",
+          "snapshot_utc": "2026-11-29T02:15:36Z",
+          "snapshot_minus_cutoff_seconds": 36,
+          "provider_market_update_utc": [
+            "2026-11-29T02:15:11Z"
+          ],
+          "returned_contract_tickers": 31,
+          "two_named_sides": 31,
+          "native_members_absent_from_provider": 4,
+          "outcome_links_present": 0,
+          "raw_side_asks_present": false,
+          "outcome_field_names": [
+            "bet_limit",
+            "name",
+            "point",
+            "price",
+            "sid"
+          ],
+          "provider_source_bytes_sha256": "86a5203b4e1636fdebde71f9ce416c11750aae554eb6062a39a73fbe72b4f4d2"
+        }
+      ]
+    }
+  },
+  "decision": "Keep the three before-cutoff snapshots eligible as retrospective source features subject to lineage and the kickoff cross-check. None provided continuous quote history at the decision, raw native paired purchase asks, or all native market tickers. The after-cutoff snapshots are diagnostic only. No V14 target or grade changed."
+}
