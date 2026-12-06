@@ -1,0 +1,72 @@
+{
+  "schema": "fbs.v157.public.1",
+  "target": "V14_T15_MIN186_UNCAPPED_R1",
+  "as_of_utc": "2026-12-06T21:13:04.027665+00:00",
+  "spread_target_sha256": "1bfcc200d23664426c0d8df741c57490abca6a588f5b2c45a46142df816cb09b",
+  "coverage": {
+    "outright": {
+      "fixtures": 901,
+      "selected": 901,
+      "settled": 901,
+      "unresolved": 0,
+      "proven_no_pair": 0,
+      "awaiting_settlement": 0,
+      "leader": "trees2020_local160",
+      "trained_leader": "trees2020_local160"
+    },
+    "spread": {
+      "fixtures": 901,
+      "selected": 544,
+      "settled": 544,
+      "unresolved": 279,
+      "proven_no_pair": 78,
+      "awaiting_settlement": 0,
+      "leader": "shorter_gross_ask_payout",
+      "trained_leader": "trained_dk_graph_disagreement_cdf_v154"
+    },
+    "total": {
+      "fixtures": 901,
+      "selected": 361,
+      "settled": 361,
+      "unresolved": 508,
+      "proven_no_pair": 32,
+      "awaiting_settlement": 0,
+      "leader": "shorter_gross_ask_payout",
+      "trained_leader": "trees2020_global"
+    },
+    "winner": {
+      "fixtures": 901,
+      "selected": 34,
+      "settled": 34,
+      "unresolved": 370,
+      "proven_no_pair": 497,
+      "awaiting_settlement": 0,
+      "leader": "trees2020_global",
+      "trained_leader": "trees2020_global"
+    },
+    "winner_native_settled": {
+      "fixtures": 901,
+      "selected": 901,
+      "settled": 901,
+      "unresolved": 0,
+      "proven_no_pair": 0,
+      "awaiting_settlement": 0,
+      "leader": "trees2020_local160",
+      "trained_leader": "trees2020_local160"
+    },
+    "winner_unrestricted": {
+      "fixtures": 901,
+      "selected": 776,
+      "settled": 776,
+      "unresolved": 125,
+      "proven_no_pair": 0,
+      "awaiting_settlement": 0,
+      "leader": "shorter_gross_ask_payout",
+      "trained_leader": "trees2020_local160"
+    }
+  },
+  "completed_games": 901,
+  "upcoming_games": 1,
+  "known_pair_unresolved": 204,
+  "minimum_eligible": 748
+}

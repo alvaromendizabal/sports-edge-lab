@@ -1,6 +1,6 @@
 # Upcoming FBS picks
 
-Dec 06, 2026 12:57 PM PST · 0 scheduled game(s) today. 1 game(s) from 2026-12-06 through 2026-12-13 Pacific. Times below are Pacific.
+Dec 06, 2026 01:13 PM PST · 0 scheduled game(s) today. 1 game(s) from 2026-12-06 through 2026-12-13 Pacific. Times below are Pacific.
 
 | Matchup | Kickoff | T−15 decision | Market | Pick | Model probability | Purchase ask | Quote observed | Status |
 |---|---|---|---|---|---:|---:|---|---|
