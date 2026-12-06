@@ -1,3 +1,11 @@
+## December 6: T−15 winner, spread and totals results
+
+The latest verified main run completed 4,760 evaluations (2,140 new inferences, 2,620 reused; zero new fits). The [current T−15 report](current/research/t15-20261206/) shows all 272 known fixtures and every missing market. On eligible completed games, selected trained-model / matched Kalshi control accuracy is **winner 114/179 (63.7%) / 122/179 (68.2%); spread 81/135 (60.0%) / 67/135 (49.6%); total 70/157 (44.6%) / 78/157 (49.7%)**. No measured leader reaches 70%. These are selection-exposed current-season results.
+
+The [December 6–13 board](current/research/t15-20261206/#week) contains all 27 scheduled games and explicitly reports that no authenticated new winner/spread/total picks were delivered in this return. Native capture was not active. The 2026 season is unfinished and independent postseason coverage is unresolved. Earlier target studies are preserved below.
+
+---
+
 Latest saved-output accuracy review: [winner, spread and totals across the 180-game manifest](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/accuracy-20261204/). Includes selection-exposure and missing-prediction qualifications.
 
 <!-- NFL_R14_CURRENT_STATUS_BEGIN -->
@@ -180,3 +188,4 @@ The executable retained the N084 scientific namespace. The later N086 execution 
 </details>
 
 </details>
+

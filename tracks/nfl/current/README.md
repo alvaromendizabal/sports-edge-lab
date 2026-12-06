@@ -1,3 +1,11 @@
+## December 6: T−15 winner, spread and totals results
+
+The latest verified main run completed 4,760 evaluations (2,140 new inferences, 2,620 reused; zero new fits). The [current T−15 report](research/t15-20261206/) shows all 272 known fixtures and every missing market. On eligible completed games, selected trained-model / matched Kalshi control accuracy is **winner 114/179 (63.7%) / 122/179 (68.2%); spread 81/135 (60.0%) / 67/135 (49.6%); total 70/157 (44.6%) / 78/157 (49.7%)**. No measured leader reaches 70%. These are selection-exposed current-season results.
+
+The [December 6–13 board](research/t15-20261206/#week) contains all 27 scheduled games and explicitly reports that no authenticated new winner/spread/total picks were delivered in this return. Native capture was not active. The 2026 season is unfinished and independent postseason coverage is unresolved. Earlier target studies are preserved below.
+
+---
+
 # NFL December 2 R7 capture — December 3–7 slate
 
 **R8 prepared and qualified; main research not launched.** Native qualification passed 1,788 tests and nine diagnostic fit units, with zero new real NFL research fits. Current forecast evidence remains the dated R7 capture.
@@ -419,6 +427,7 @@ python3 tracks/nfl/current/validate_snapshot.py
 The snapshot validator checks unique game identities, finite nullable values, probability bounds, cover/push conservation, half-point push rules, expected-point arithmetic, issue-before-kickoff ordering, linked local assets, document controls and private-path exclusions. `--allow-empty` is available only while preparing a placeholder; a populated publication uses the normal command.
 
 Browser checks on the live Site are separate from this structural/data validation. Source publication, deployment and research refresh are different events.
+
 
 
 
