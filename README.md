@@ -1,6 +1,10 @@
 <!-- NFL_V14_CURRENT -->
 ## NFL · 2026 season on Kalshi
 
+**[Season scorecard through 187 verified finals](tracks/nfl/current/research/r11-20261206/season-to-date.md)** · [December 6–14 picks](tracks/nfl/current/research/r11-20261206/upcoming.md)
+
+Through 187 verified finals, the retrospective policies recorded **131/186 winners (70.43%), 83/141 spreads (58.87%) and 89/162 totals (54.94%)**. The totals inversion diagnostic scored 103/162 (63.58%).
+
 [Current owner results and downloads](tracks/nfl/current/research/owner-latest/) · [All games and three-market coverage](tracks/nfl/current/research/owner-latest/all-games.csv) · [Upcoming T−15 deadlines](tracks/nfl/current/research/owner-latest/next-seven-days.csv) · [Model previews at observed lines](tracks/nfl/current/research/owner-latest/retained-input-model-preview.csv)
 
 [December 6 results from 1,760 comparisons, Kalshi benchmarks and game-by-game grades](tracks/nfl/current/research/r11-20261206/season-results.md)

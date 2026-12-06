@@ -1,0 +1,95 @@
+{
+  "source_run": "20261206T213701Z-e5ea8cceda",
+  "sunday_fixture_ids": [
+    "2026_13_CIN_CLE",
+    "2026_13_DET_ATL",
+    "2026_13_GB_NO",
+    "2026_13_JAX_CHI",
+    "2026_13_LAC_TB",
+    "2026_13_SF_NYG",
+    "2026_13_WAS_TEN"
+  ],
+  "sunday_input_sha256": "e9663fa8c388eeb4ae6d0af2ee37d9836baf457038f8198351318f6a555e8bed",
+  "source_issue_class": "Retrospective decision-policy search on R11, then replay of already registered fallback where compatible inputs absent",
+  "official_finals_only": true,
+  "known_regular_fixtures": 272,
+  "prospective_games_claimed": 0,
+  "metrics": {
+    "spread": {
+      "completed_fixtures": 187,
+      "eligible": 141,
+      "no_pair": 34,
+      "unresolved": 12,
+      "graded": 141,
+      "correct": 83,
+      "wrong": 58,
+      "direct": 135,
+      "fallback": 6,
+      "missing_picks": 0,
+      "accuracy_pct": 58.87,
+      "wilson95_pct": [
+        50.61,
+        66.65
+      ],
+      "market_correct": 68,
+      "policy_only_correct": 42,
+      "market_only_correct": 27,
+      "additional_correct_needed": 16
+    },
+    "total": {
+      "completed_fixtures": 187,
+      "eligible": 162,
+      "no_pair": 9,
+      "unresolved": 16,
+      "graded": 162,
+      "correct": 103,
+      "wrong": 59,
+      "direct": 157,
+      "fallback": 5,
+      "missing_picks": 0,
+      "accuracy_pct": 63.58,
+      "wilson95_pct": [
+        55.94,
+        70.6
+      ],
+      "market_correct": 82,
+      "policy_only_correct": 50,
+      "market_only_correct": 29,
+      "additional_correct_needed": 11,
+      "original_direction_hybrid": {
+        "correct": 89,
+        "wrong": 73,
+        "graded": 162,
+        "accuracy_pct": 54.94,
+        "additional_correct_needed": 25,
+        "wilson95_pct": [
+          47.25,
+          62.4
+        ],
+        "policy_only_correct": 43,
+        "market_only_correct": 36
+      }
+    },
+    "winner": {
+      "completed_fixtures": 187,
+      "eligible": 187,
+      "no_pair": 0,
+      "unresolved": 0,
+      "graded": 186,
+      "correct": 131,
+      "wrong": 55,
+      "direct": 129,
+      "fallback": 58,
+      "missing_picks": 0,
+      "accuracy_pct": 70.43,
+      "wilson95_pct": [
+        63.51,
+        76.52
+      ],
+      "market_correct": 127,
+      "policy_only_correct": 9,
+      "market_only_correct": 5,
+      "additional_correct_needed": 0
+    }
+  }
+}
