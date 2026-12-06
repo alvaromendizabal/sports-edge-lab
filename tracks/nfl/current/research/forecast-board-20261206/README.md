@@ -1,3 +1,5 @@
+> **All 27 calendar games now have a dated winner/point forecast:** [combined board](all-27-dated-forecasts.md), comprising 20 new December 6 forecasts and 7 original December 4 as-issued forecasts for earlier games. Issue categories, probability bases and input clocks remain separate; no T−15 grades are added.
+
 # NFL · 20 new game forecasts and 34 native-line previews
 
 Twenty games received new saved-pipeline inference: 40 margin/total distributions in 173.58 seconds, with zero fits. The model issue was December 6 at 11:54:59 a.m. Pacific. The native-line preview was issued at 11:56:49 a.m., using quote observations at 11:55:56–11:56:01 a.m. Model and market control below use those same observations.
@@ -152,3 +154,4 @@ No preview or recovered early issue is relabeled as a sealed T−15 pick. Displa
 ## Earlier preview snapshot
 
 [11:31 market / 11:36 frozen-model snapshot](preview-1131.md) remains preserved. Its 33 market and 17 model previews are not mixed with this newer observation.
+

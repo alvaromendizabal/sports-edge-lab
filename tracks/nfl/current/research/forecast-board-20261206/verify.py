@@ -65,3 +65,21 @@ for p in [root/'current-model-native-preview.json',root/'current-score-forecasts
     text=p.read_text()
     assert 'presence_freshness_append' not in text and 'recomputed_columns' not in text
 print('PASS: 20 new game forecasts, 34 native picks, 34 controls from identical observations; no full-refresh or T15-grade claim')
+
+
+combined=json.loads((root/'all-27-dated-forecasts.json').read_text())
+assert len(combined['rows'])==27 and len({r['game_id'] for r in combined['rows']})==27
+assert {s:sum(r['source_classification']==s for r in combined['rows']) for s in combined['source_counts']}=={'NEW_DEC6_RETAINED_INPUT':20,'ORIGINAL_DEC4_AS_ISSUED':7}
+assert not combined['exact_T15_claim'] and not combined['graded_accuracy_eligible'] and not combined['qualified_package_changed']
+assert combined['new_fits']==0 and combined['new_native_contract_queries']==0
+assert {r['game_id'] for r in combined['rows']}=={r['game_id'] for r in points['rows']}
+for r in combined['rows']:
+    assert r['model_winner'] in (r['away_team'],r['home_team'])
+    assert dt(r['original_model_issue_utc'])<dt(r['cutoff_utc'])
+    assert not r['graded_accuracy_eligible'] and not r['native_handicap_claim']
+    assert 0<=r['winner_probability_conditional_non_tie']<=1
+    assert r['original_unconditional_winner_probability'] is not None and r['tie_probability'] is not None
+    assert r['expected_away_minus_home'] is not None and r['expected_combined_points'] is not None
+text=(root/'all-27-dated-forecasts.json').read_text()
+assert 'presence_freshness_append' not in text and 'beaten_lost_control' not in text and 'recomputed_columns' not in text
+print('PASS: all 27 dated forecasts, 20 new / 7 original, probability bases and issue clocks retained; no new target grades')
