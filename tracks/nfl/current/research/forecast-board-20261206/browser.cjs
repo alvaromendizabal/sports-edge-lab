@@ -9,14 +9,15 @@ const {pathToFileURL}=require('node:url');
    const page=await browser.newPage({viewport:{width,height:900}});
    const errors=[];page.on('pageerror',e=>errors.push(e.message));
    await page.goto(pathToFileURL(path.join(__dirname,'index.html')).href);
-   assert.equal(await page.locator('#model tbody tr').count(),17);
+   assert.equal(await page.locator('#model tbody tr').count(),34);
    assert.equal(await page.locator('#market tbody tr').count(),27);
    assert.equal(await page.locator('#early tbody tr').count(),13);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
    assert.deepEqual(errors,[]);
    const data=await page.locator('body').innerText();
-   assert(data.includes('Model features were not refreshed'));
-   assert(data.includes('excluded from T−15 accuracy'));
+   assert.equal(await page.locator('#scores tbody tr').count(),27);
+   assert(data.includes('not a complete feature refresh'));
+   assert(data.includes('excluded from measured accuracy'));
    assert(data.includes('Full independent return-member reconstruction remains unverified'));
    await page.close();
   }

@@ -1,3 +1,9 @@
+## December 6, 11:56 a.m.: 20 new game forecasts and 34 native-line model previews
+
+The [current forecast board](research/forecast-board-20261206/) now includes 20 newly inferred game forecasts and 34 native-line model picks, each paired with the market control from the same quote observation. It retains all 27 calendar games, exact missing statuses, original issue clocks and older preview snapshots. These reuse retained inputs and are excluded from measured T−15 accuracy; no new fit or full feature refresh is claimed.
+
+---
+
 ## December 6 forecast update: model and market previews now visible
 
 The [today and next-week forecast board](research/forecast-board-20261206/) now contains **17 model previews at current observed native lines**, reusing frozen December 4 distributions, plus **33 current market-control previews**. It also preserves **13 originally issued early model forecasts** and 19 original native picks. The three evidence classes keep their own clocks. Model inputs were not refreshed for repricing, and these previews do not enter T−15 accuracy. Week 14 model inputs remain unavailable in the recovered source; missing rows stay visible.

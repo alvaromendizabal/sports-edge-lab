@@ -39,3 +39,29 @@ for p in root.iterdir():
         text=p.read_text()
         assert not any(s in text for s in ['s3://','/home/sagemaker-user','T15_RETAINED/N','T15_WINNER/N','yes_ask','no_ask','cdf_beta','all_no_market','football_control','RECOVERED_EARLY_'])
 print('PASS: 33 market previews, 17 frozen-model previews, 13 original forecasts; clocks valid and measured T15 summary unchanged')
+
+# Latest genuinely new inference remains a separate observation.
+native=json.loads((root/'current-model-native-preview.json').read_text())
+controls=json.loads((root/'current-matched-market-controls.json').read_text())
+points=json.loads((root/'current-score-forecasts.json').read_text())
+assert native['new_estimator_inferences']==40 and native['forecasts_issued']==20 and native['new_fits']==0
+assert len(native['rows'])==81 and len(points['rows'])==27
+assert not native['graded_accuracy_eligible'] and not native['exact_T15_claim']
+assert not native['complete_fresh_feature_claim']
+active=[r for r in native['rows'] if r['pick_label']]
+assert len(active)==34 and len({r['game_id'] for r in active})==20
+assert {m:sum(r['market']==m for r in active) for m in ['winner','spread','total']}=={'winner':20,'spread':7,'total':7}
+cm={(r['game_id'],r['market']):r for r in controls['rows']}
+for r in active:
+    control=cm[r['game_id'],r['market']]
+    assert control['market_control_pick']==r['market_control_pick']
+    assert control['quote_observed_utc']==r['quote_observed_utc']
+    assert dt(r['quote_observed_utc'])<=dt(r['issued_utc'])<dt(r['cutoff_utc'])
+    assert dt(r['model_inference_issued_utc'])<=dt(r['issued_utc'])
+    assert not r['current_model_inputs_refreshed'] and not r['graded_accuracy_eligible']
+assert sum(bool(r['model_winner']) for r in points['rows'])==20
+assert not any(r['graded_accuracy_eligible'] for r in points['rows'])
+for p in [root/'current-model-native-preview.json',root/'current-score-forecasts.json']:
+    text=p.read_text()
+    assert 'presence_freshness_append' not in text and 'recomputed_columns' not in text
+print('PASS: 20 new game forecasts, 34 native picks, 34 controls from identical observations; no full-refresh or T15-grade claim')

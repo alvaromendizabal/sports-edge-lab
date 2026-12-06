@@ -1,4 +1,4 @@
-> **Later forecast update:** [17 frozen-model repriced previews, 33 current market previews and recovered original early issues](../forecast-board-20261206/) are now available. They remain separate from the measured T−15 snapshot below.
+> **Later forecast update:** [20 new game forecasts, 34 native-line model previews with matched market controls, and original early issues](../forecast-board-20261206/) are now available. They remain separate from the measured T−15 snapshot below.
 
 # NFL T−15 · December 6, 2026
 
