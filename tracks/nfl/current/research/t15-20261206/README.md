@@ -1,3 +1,5 @@
+> **Later forecast update:** [17 frozen-model repriced previews, 33 current market previews and recovered original early issues](../forecast-board-20261206/) are now available. They remain separate from the measured T−15 snapshot below.
+
 # NFL T−15 · December 6, 2026
 
 Evidence time: **11:11 a.m. Pacific**. The latest main completed **4,760 evaluations: 2,140 new inferences + 2,620 reused, zero new fits**. No measured leader reaches 70%. Results are **current-season selection-exposed**, not measured future performance.
