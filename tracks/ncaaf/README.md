@@ -1,3 +1,7 @@
+## Current FBS results and picks
+
+[Season scorecard](../../docs/fbs/v14/current/README.md) · [This week’s winner, spread and total picks](../../docs/fbs/v14/current/upcoming.md)
+
 <!-- FBS_V077_OWNER_REVIEW_START -->
 ## November 14, 2026 UTC: V076 completed research, partial execution acceptance
 
