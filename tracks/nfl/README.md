@@ -2,6 +2,8 @@
 
 The [current forecast board](current/research/forecast-board-20261206/) now includes 20 newly inferred game forecasts and 34 native-line model picks, each paired with the market control from the same quote observation. It retains all 27 calendar games, exact missing statuses, original issue clocks and older preview snapshots. These reuse retained inputs and are excluded from measured T−15 accuracy; no new fit or full feature refresh is claimed.
 
+**Postseason clarification, December 6:** the official NFL calendar establishes zero completed 2026-season playoff games at this date; the playoffs begin January 16, 2027. No completed playoff game is missing on calendar grounds. Future teams, exact kickoffs and native contracts remain pending, and the typed fixture-adapter gap is still recorded. [Calendar audit and official source](current/research/t15-20261206/POSTSEASON_CALENDAR_AUDIT.md).
+
 ---
 
 ## December 6 forecast update: model and market previews now visible
