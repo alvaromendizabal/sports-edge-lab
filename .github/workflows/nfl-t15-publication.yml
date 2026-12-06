@@ -1,0 +1,26 @@
+name: NFL T15 snapshot verification
+on:
+  pull_request:
+    paths: ['tracks/nfl/current/research/t15-20261206/**', '.github/workflows/nfl-t15-publication.yml']
+  push:
+    branches: [main]
+    paths: ['tracks/nfl/current/research/t15-20261206/**', '.github/workflows/nfl-t15-publication.yml']
+permissions:
+  contents: read
+jobs:
+  current-evidence:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check coverage, arithmetic and public boundary
+        run: python tracks/nfl/current/research/t15-20261206/verify.py
+      - name: Install pinned browser
+        run: |
+          npm install --prefix "${RUNNER_TEMP}/nfl-t15-browser" --ignore-scripts --no-audit --no-fund playwright@1.62.1
+          node "${RUNNER_TEMP}/nfl-t15-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Check mobile and desktop report
+        env:
+          PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nfl-t15-browser/node_modules/playwright
+        run: node tracks/nfl/current/research/t15-20261206/browser.cjs
