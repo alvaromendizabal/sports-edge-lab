@@ -2,8 +2,8 @@
   "status": "pass",
   "executable_sha256": "f6636c13028e3d2e5a5474f2f196fc22bf54d06e960a8d1c5bc1b6606656455d",
   "parent_sha256": "e1ba5e835b77e998e6c075f8e8cb6672792cbb1dd9cc178883b5e1b43e83a97f",
-  "clock_utc": "2026-12-07T21:30:36.664993+00:00",
-  "finished_utc": "2026-12-07T21:30:53.752862+00:00",
+  "clock_utc": "2026-12-07T21:38:48.107936+00:00",
+  "finished_utc": "2026-12-07T21:38:59.592360+00:00",
   "real_window_fixtures": 45,
   "following_week_fixtures": 55,
   "official_finals": 336,
@@ -20,10 +20,10 @@
   "home_unexecutable_does_not_substitute_away": true,
   "away_yes_if_home_absent": true,
   "market_quote_shas": {
-    "GAME": "277ac9afb3272c22e381db8053cecfc346d978ad896d453ff213c5003d12d202",
-    "SPREAD": "ec0f9ea1feec53e6fa723d78f22f535c2855d9108213553b960c04b3a66eb396",
-    "TOTAL": "d76fe0c49c96feb8f058e56e296493c1c6845263fe2b3c9ba2b4654516fd2cfd"
+    "GAME": "7b7883e53b0dc2fd490025f593e14b6158c9585ba062c94a099367801b6d9424",
+    "SPREAD": "f2488a3ec344b22b596b04fba9d9e9977a2ff124c0aed8077f9a61ebe65be706",
+    "TOTAL": "31c362fdae4128cc0116d3b7daf9750d87a2da62f350ed6a20a057ed570eaed0"
   },
   "prior_archive_tests_passed": 7,
-  "clock_basis": "Board issued 21:30:36 UTC. Native quote times, model probabilities and source hashes replayed independently through the qualified owner executable."
+  "clock_basis": "December 7 21:38:48 UTC complete native and official observations independently replayed through the installed owner."
 }

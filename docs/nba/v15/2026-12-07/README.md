@@ -2,17 +2,18 @@
 
 The official 2026–27 season ledger contains **336 finals**. Every final has a settled winner contract and two executable sides on both an observed spread and an observed total at exactly 15 minutes before scheduled tip. All three observed-market comparisons cover the same 336 fixtures. **No policy established 70% on spreads or totals.** The forward board includes 45 fixtures for December 7–14 Pacific. All four games today have all three picks. [Today plus seven days](upcoming.md) · [Following Monday–Sunday](following-week.md)
 
-## Highest model or challenger in the 1:15 p.m. production return
+## Highest model or challenger in the 1:36 p.m. production return
 
 | Market | Model right / graded | Accuracy (95% Wilson interval) | Kalshi right / graded | Model-only / Kalshi-only correct |
 |---|---:|---|---:|---:|
 | Winner | 227/336 | 67.6% (62.4%–72.3%) | 223/336 | 5 / 1 |
 | Spread, best observed line | 186/336 | 55.4% (50.0%–60.6%) | 182/336 | 77 / 73 |
-| Total, best observed line | 180/336 | 53.6% (48.2%–58.8%) | 189/336 | 42 / 51 |
+| Total, best observed line · weekly selector | 189/336 | 56.3% (50.9%–61.5%) | 189/336 | 0 / 0 |
+| Total, best observed line · recipe with changed calls | 180/336 | 53.6% (48.2%–58.8%) | 189/336 | 42 / 51 |
 | Spread, proven best line | 146/257 | 56.8% (50.7%–62.7%) | 146/257 | 56 / 56 |
 | Total, proven best line | 137/248 | 55.2% (49.0%–61.3%) | 138/248 | 54 / 55 |
 
-The table includes the registered base models and the additional NBA and cross-sport challengers on the same settled games. The highest spread result used a last-ten scoring baseline. The observed total used that baseline with a two-point market fallback. Each leader was identified after comparing current-season results. The completed-fixture file preserves the base-grid leaders alongside this expanded comparison. [Each model and control decision, including unproven targets](matched-leading-decisions.csv.gz) · [Frozen prior-season choices](validation.md)
+The table includes the registered base models and the additional NBA and cross-sport challengers on the same settled games. The highest spread result used a last-ten scoring baseline. Of the total recipes that changed any control calls, the best used that baseline with a two-point market fallback. The weekly selector scored 189/336 by agreeing with all 336 control calls. Each leader was identified after comparing current-season results. The completed-fixture file preserves the base-grid leaders alongside this expanded comparison. [Each model and control decision, including unproven targets](matched-leading-decisions.csv.gz) · [Frozen prior-season choices](validation.md)
 
 ## Registered base-model results at T−15
 
@@ -52,13 +53,15 @@ On the observed spread the new weekly selector graded **180/336** against **182/
 
 Each spread and total ranks one native contract by its smaller reciprocal buy-ask payout, then its larger payout, then ascending canonical ticker. The sealed selection uses the genuine native quote close at the cutoff. Enclosing quote bounds can rule out a rival. Seven selected spreads and 29 selected totals had at least one payout below 1.86. The uncapped rule retained them.
 
-The cutoff books supplied exact paired asks on **6,617 of 11,088 spread contracts** and **5,458 of 9,744 total contracts**. After resolving rival bounds, 79 spreads and 88 totals still lack market-wide proof. The 1:15 p.m. Pacific owner run verified 61/61 files, reused 336/336 fixture packets, repriced 54,598 saved-policy decisions, and completed 30/30 registered tasks with 178 weekly fits and 24,024 challenger decisions. The 336 final scores, all 1,231 fixtures, 1,680 selected or unresolved target records, and 73 matched comparisons reconcile to the production return. [Verified production receipt](production-return.json) · [Exact reciprocal asks, native lines and missing rival tickers](exact-cutoff-contracts.csv.gz). [Repricing and source hashes](validation-proof.json) · [Fresh final receipts](updated-final-receipts.json) · [Settled example with terms and payouts for each market](settled-examples.csv)
+The cutoff books supplied exact paired asks on **6,617 of 11,088 spread contracts** and **5,458 of 9,744 total contracts**. After resolving rival bounds, 79 spreads and 88 totals still lack market-wide proof. The **1:36 p.m. Pacific production run** verified **66/66 files**. It reused 336/336 fixture scans, 54,598 saved-policy decisions and 178 weekly fits. Of 30 registered transfer tasks, 15 were reused and 15 recomputed. The owner also completed 12 weekly-selection tasks with 3,691 held decisions across 153 weekly freezes. Across 11 earlier publications it recovered 2,937 version-market records. This latest-issue stream has zero settled matched grades. [Original 1:36 production prices](pregame-history/2136z/upcoming-markets.csv) · [Verified return and publication state](production-return.json) · [Exact cutoff contracts](exact-cutoff-contracts.csv.gz). [Repricing and source hashes](validation-proof.json) · [Fresh final receipts](updated-final-receipts.json) · [Settled example with terms and payouts for each market](settled-examples.csv)
+
+A fresh native one-minute quote check covered all 390 rivals still capable of overtaking a chosen line across 167 fixture-markets. All 82 timestamp batches returned. None of the 390 had a quote bar closing exactly at T−15. For 341 rivals, the source supplied a quote only in an adjacent minute. The certified groups therefore remain 257 spreads and 248 totals. [Independent coverage recheck and target hash](coverage-recheck.json)
 
 ## Pregame board
 
 The December 7–14 board has **44 named winner forecasts and one NBA Cup final awaiting its teams**. All four games today have three picks. Across the eight dates, 24 fixtures have an executable winner pair and six have an executable spread and total. Each remaining row identifies its missing input. The following week has 55 team-winner forecasts and no executable native pairs.
 
-The final December 7 edition was issued at **1:30:36 p.m. Pacific**. Native winner quotes were observed at 1:30:25, spreads at 1:30:31, and totals at 1:30:30. Miami moved from +2.5 at 53¢ at 1:15 to +1.5 at 48¢ at 1:19, and back to +2.5 at 53¢ at 1:30. All three issues keep their original clocks. The newly qualified owner independently reproduced every one of the 36 executable picks in the latest edition. Of 135 fixture-markets on December 7–14, 36 produced executable picks. The missing inputs were 20 unlisted winners, 38 unlisted spreads, 38 unlisted totals and the unassigned Cup finalists for all three markets. The separate following-week scan overlaps on December 14, giving 89 unique fixtures across both windows. The paired-score model that produced these probabilities has zero settled original issues on the current-season scorecard. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Earlier as-issued boards](pregame-history/README.md) · [Following week](following-week.md)
+The refreshed December 7 board was issued at **1:38:48 p.m. Pacific**. Kalshi observed winner and spread quotes at 1:38:36 and totals at 1:38:34. All 36 executable picks reproduced through the installed owner. The 1:30 edition and the 1:36 owner issue remain in the public history with their original prices, named sides and clocks. Of 135 fixture-markets on December 7–14, 36 produced executable picks. The missing inputs were 20 unlisted winners, 38 unlisted spreads, 38 unlisted totals and the unassigned Cup finalists for all three markets. The separate following-week scan overlaps on December 14, giving 89 unique fixtures across both windows. The paired-score model that produced these probabilities has zero settled original issues on the current-season scorecard. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Earlier as-issued boards](pregame-history/README.md) · [Following week](following-week.md)
 
 ## Owner release and progress
 
@@ -82,4 +85,4 @@ Run this command in the NBA SageMaker Space. It verifies both the versioned laun
 cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' c6fa40be289b4de73c4294bedb071709507ee101a61640f722c35fb32ff255a5 RUN_NBA_V15_f6636c13028e.sh | sha256sum --check --strict - && ./RUN_NBA_V15_f6636c13028e.sh
 ```
 
-The main run remains for the owner to launch. The default display is human-readable. Pass `--log-format json` for structured events.
+The owner completed this release at 1:36 p.m. Pacific. The default display is human-readable. Pass `--log-format json` for structured events.

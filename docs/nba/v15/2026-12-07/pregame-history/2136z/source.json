@@ -1,0 +1,16 @@
+{
+  "run_id": "20261207T213614.338870Z-f735fc",
+  "started_at_utc": "2026-12-07T21:36:14.338849Z",
+  "original_pregame_manifest_sha256": "2015d7e8f4b370f36fdbc3f5b426ebda1817b366f2d87557b134c534125e4acb",
+  "production_manifest_sha256": "806c28e44771ee125014e2386d8e6caae1b3fddcc7012bcfc8382900897ca238",
+  "package_sha256": "f6636c13028e3d2e5a5474f2f196fc22bf54d06e960a8d1c5bc1b6606656455d",
+  "production_files": 66,
+  "production_shareable_hashes": {
+    "upcoming": "eb7e9f7ebc2a1301ce6cf4942451ad420b9a4b6cad4497debaee846aaecc3b3c",
+    "following-week": "50a31719517aef6442a70271729a89a18b29be0b0222a32eed0dea564508b88e"
+  },
+  "original_boards": {
+    "latest_pregame_board.jsonl.gz": "3e85937ad66fe1a67f7a211cdd7c4e6a00e934c9d17946543e5fd884855cbe78",
+    "following_week_pregame_board.jsonl.gz": "7cadf4b2eaec1ecb6866b6014cac64950061a2cdf25e9d019c2519d556a469e4"
+  }
+}

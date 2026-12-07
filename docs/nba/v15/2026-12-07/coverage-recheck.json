@@ -1,0 +1,19 @@
+{
+  "production_manifest_sha256": "806c28e44771ee125014e2386d8e6caae1b3fddcc7012bcfc8382900897ca238",
+  "target_ledger_sha256": "ab404e1fb83a32608646deebf6997fca6075f4d0b7d0c8a13ccf0a1e3d737888",
+  "cutoff_batches": 82,
+  "unresolved_fixture_market_rows": 167,
+  "rivals": 390,
+  "states": {
+    "no_exact_minute": 390
+  },
+  "adjacent_observations_without_exact": 341,
+  "checked_utc": "2026-12-07T21:41:21.411276+00:00",
+  "method": "Genuine native one-minute bid/ask close at scheduled tip minus 900 seconds. Native adjacent observations retain their own timestamps.",
+  "result_aggregate_source_sha256": "f24a05caa33a1c05d255663acaf9c15b2ebf28453a69f1c2c7de66a1a98813f7",
+  "production_owner_manifest_sha256": "806c28e44771ee125014e2386d8e6caae1b3fddcc7012bcfc8382900897ca238",
+  "sealed_target_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+  "verified_finals": 336,
+  "certified_spreads": 257,
+  "certified_totals": 248
+}
