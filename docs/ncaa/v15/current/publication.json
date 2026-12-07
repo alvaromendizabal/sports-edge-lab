@@ -209,5 +209,8 @@
       "sha256": "19c835af91541d1c09e9b943b464318a62649b2be6929ea9717202151307ce7d",
       "bytes": 228577
     }
-  }
+  },
+  "verified_public_science_commit": "87cc0887cffa2f2ca652e22ad037e0cab638f4e7",
+  "qualified_executable_sha256": "cba6c189168d68c55f74ea7d07184524f9857db950d6e4b987ffe6fe3ebd2b41",
+  "qualification_receipt_sha256": "fca7ab2a4c667fda2929591ebc1dbd91f373b0f9546aedafccd66f5275d452d3"
 }

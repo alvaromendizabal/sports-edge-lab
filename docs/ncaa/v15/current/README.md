@@ -77,4 +77,4 @@ Reasons and individual games are retained in each division’s fixture ledger. N
 
 The weekly transfer test freezes a league-specific policy using only earlier settlements. At the 11:49 a.m. Pacific return it gained eight correct calls over Kalshi on 179 certified men’s totals, tied Kalshi on 1,093 observed men’s totals, and gained two calls on 74 certified women’s spreads. Its wider women’s spread comparison tied the control. The replay and the later board updates have separate observation times.
 
-[Independent transfer tests](../research/2026-12-07/README.md) · [Prior-season validation](historical.md) · [Qualified shared release](release.json) · [Public file hashes](publication.json)
+[Production recovery and issue clocks](recovery.md) · [Independent transfer tests](../research/2026-12-07/README.md) · [Prior-season validation](historical.md) · [Qualified shared release](release.json) · [Public file hashes](publication.json)

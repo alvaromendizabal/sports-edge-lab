@@ -1,34 +1,38 @@
 {
-  "ncaam": {
-    "competition": "ncaam",
-    "forecasts": 461,
-    "legacy_issue_games": 173,
-    "frozen_distributions": 301,
-    "source_parity_verification": {
-      "max_probability_error": 0.0,
-      "replayed": 1210,
-      "side_mismatches": 0
+  "science_recovery": {
+    "ncaam": {
+      "science_as_of_utc": "2026-12-07T19:49:35.649080+00:00",
+      "production_executable_sha256": "41fbc6bda6047a63e027841fff4034bf1789dee614fb6829990fd1b8555e5410",
+      "receipt_sha256": "7f94434491357540353124fc9498a33686ca65084fe9206e2abfcfcc071a2575",
+      "archive_sha256": "f31ec3a16a47d1a9bd093e694e9db8b2a133e07d70455d4807b02ef52e3d26d4",
+      "archive_members_excluding_manifest": 3672,
+      "production_fixture_count": 6085,
+      "production_finals": 1995,
+      "predecessor_ids": {
+        "canonical": "run_20261204T213552Z_25387db0",
+        "exploratory": "run_20261204T213552Z_25387db0",
+        "v14": "20261207T000826126169Z"
+      },
+      "excluded_historical_points_with_unverified_input_times": 1938
     },
-    "frozen_features_at": "2026-12-04T20:42:55.842040Z",
-    "durable_component_receipt": "2026-12-04T23:32:12+00:00",
-    "frozen_component_source_sha256": "05330a0c24087fe4b54ecbaf07972288a572c6679324b672a376513c418c477c",
-    "point_source_sha256": "81066fa8a2928d0aa6fc954fca2954513086c7b6d3be8e085429f1ad73e4ab28",
-    "excluded_uncertain_clocks": 1938
+    "ncaaw": {
+      "science_as_of_utc": "2026-12-07T19:49:35.649107+00:00",
+      "production_executable_sha256": "41fbc6bda6047a63e027841fff4034bf1789dee614fb6829990fd1b8555e5410",
+      "receipt_sha256": "3ba76eae030f03dbe43814d3877f5ea83f6160fb85da6279c5785de6cd3d904d",
+      "archive_sha256": "88da73de74001415ce588d606feaec7259f5df5764ddca3a30073d8293594142",
+      "archive_members_excluding_manifest": 2835,
+      "production_fixture_count": 5786,
+      "production_finals": 1946,
+      "predecessor_ids": {
+        "canonical": "run_20261204T215050Z_33dbdddc",
+        "exploratory": "run_20261204T215050Z_33dbdddc",
+        "v14": "20261207T000925444994Z"
+      },
+      "excluded_historical_points_with_unverified_input_times": 1884
+    }
   },
-  "ncaaw": {
-    "competition": "ncaaw",
-    "forecasts": 415,
-    "legacy_issue_games": 172,
-    "frozen_distributions": 265,
-    "source_parity_verification": {
-      "max_probability_error": 0.0,
-      "replayed": 571,
-      "side_mismatches": 0
-    },
-    "frozen_features_at": "2026-12-04T21:00:30.075008Z",
-    "durable_component_receipt": "2026-12-04T23:32:12+00:00",
-    "frozen_component_source_sha256": "13119be59255be8fc62c3225f070b9b0850516a327707a28607c7385e1ae8dba",
-    "point_source_sha256": "9fcee6ecf26bce7152f1588a024d3ab21534715da529193af38b5be95e14e79d",
-    "excluded_uncertain_clocks": 1884
-  }
+  "private_primary_supplement_sha256": "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d",
+  "private_addendum_sha256": "7cd14ef1a3fa65f4df9c4731da0be16e9e85b8e7b4b1bfe0e54380b8b9681094",
+  "verified_public_science_commit": "87cc0887cffa2f2ca652e22ad037e0cab638f4e7",
+  "public_file_readback": "Verified 50 division files against Git objects and the public SHA-256 inventory."
 }
