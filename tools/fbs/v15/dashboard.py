@@ -81,6 +81,17 @@ def load_board():
             raise ValueError("Validation count does not reconcile")
         fields = "kind evidence_level correct wrong graded accuracy matched_n matched_model_correct matched_market_correct model_only market_only wilson_low wilson_high additional_correct_for_70 direct fallback missing as_issued late_issues replays".split()
         metrics.append({**{key:fixed[key] for key in fields}, **{key:r[key] for key in ("unresolved","proven_no_pair","selected","target_id")}, "best":best.get("correct",""),"best_n":best.get("graded",""),"trials":best.get("trials",""),"weekly":weekly.get("correct",""),"weekly_n":weekly.get("graded","")})
+    leader_file = CURRENT / "season-leaders.json"
+    leaders = json.loads(leader_file.read_bytes()) if leader_file.exists() else []
+    by_proof = {(r["kind"], r["proof"]): r for r in leaders}
+    for m in metrics:
+        leader = by_proof.get((m["kind"], m["evidence_level"]))
+        if leader:
+            if int(m["graded"]) != leader["graded"] or int(m["matched_n"]) != leader["matched_n"]:
+                raise ValueError("Season leader population differs from the fixed scorecard")
+            m.update(best=leader["correct"], best_n=leader["graded"], trials=leader["comparable_scorecards"],
+                     best_matched_low=leader["matched_model_low"], best_matched_high=leader["matched_model_high"],
+                     best_matched_kalshi=leader["matched_kalshi"])
     issues = {}
     for source in [CURRENT / "next-seven-days.csv", BOARD / "forward/week.csv"]:
         if not source.is_file():
@@ -105,7 +116,7 @@ def load_board():
         week.append({"id":gid,"date":date,"away":g["away"],"home":g["home"],"cutoff":g["cutoff_utc"],"kickoff":g["scheduled_start_utc"],"status":g["status"],"picks":picks})
     study_dir = BOARD / "research/v160"
     analysis = CURRENT / "v160-validation-scorecards.csv"
-    analysis_label = "Current verified production"
+    analysis_label = "Six registered V160 challenger methods"
     if not analysis.exists():
         analysis = study_dir / "V160_VALIDATION_SCORECARDS.csv"
         analysis_label = "December 6 held-week study on the V159 production return"
@@ -164,6 +175,17 @@ def block(data,prefix):
         category=", ".join(dict.fromkeys(p["issue_category"].replace("_"," ") for p in g["picks"] if p["issue_category"]))
         deadline = instant(g["cutoff"]).strftime("%b %d, %I:%M %p %Z") if g["cutoff"] else "Time pending"
         lines.append(f'| {g["away"] or "TBD"} vs {g["home"] or "TBD"} | {deadline} | '+" | ".join(picks)+" | "+(category or "Pending")+" |")
+    if any("best_matched_low" in m for m in data["metrics"]):
+        lines += ["", "**Highest comparable 2026 validation scores**. Rankings used 2026 outcomes.", "",
+                  "| Market | Correct / graded | Matched model / Kalshi | Matched games |",
+                  "|---|---:|---:|---:|"]
+        for m in data["metrics"]:
+            if m["evidence_level"] == "observed" or "best_matched_low" not in m:
+                continue
+            low, high = m["best_matched_low"], m["best_matched_high"]
+            value = str(low) if low == high else f"{low}–{high}"
+            lines.append(f'| {m["kind"].title()} | {m["best"]}/{m["best_n"]} | {value} / {m["best_matched_kalshi"]} | {m["matched_n"]} |')
+        lines += ["", f"[Production comparison and direct/fallback coverage]({prefix}execution-latest.md) · [Full upcoming season]({prefix}forward/postseason-20261207/README.md)"]
     if data["tests"]:
         lines += ["", "**" + data["analysis_label"] + "** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.", ""]
         for m in data["tests"]:
