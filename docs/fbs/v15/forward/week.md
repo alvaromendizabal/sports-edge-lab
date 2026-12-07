@@ -1,6 +1,8 @@
 # FBS picks · today and the next seven days
 
-Updated 2026-12-07T23:06:38.514896+00:00. All deadlines use Pacific time.
+[Latest verified production owner and full season picks](../owner-runs/README.md)
+
+Updated 2026-12-07T23:08:35.382393+00:00. All deadlines use Pacific time.
 
 | Date | Game | Market | Primary pick | Model probability | Buy ask | Quote (PT) | Issued (PT) | Team8 pick | T−15 (PT) | Status |
 |---|---|---|---|---:|---:|---|---|---|---|---|

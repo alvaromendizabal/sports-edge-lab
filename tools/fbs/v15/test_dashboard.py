@@ -15,6 +15,11 @@ class DashboardIssueTests(unittest.TestCase):
         merged = latest_issue(self.first, extra)
         self.assertEqual(merged["challenger_pick"],"Under 38.5")
         self.assertEqual(merged["model_probability"],"0.804")
+    def test_later_issue_using_an_older_quote_preserves_the_freshest_market(self):
+        live = dict(self.first, quote_utc="2026-12-07T01:59:00Z")
+        replay = dict(self.first, quote_utc="2026-12-07T01:00:00Z", issued_utc="2026-12-07T03:00:00Z")
+        self.assertEqual(latest_issue(live, replay), live)
+
     def test_earlier_preview_cannot_displace_authenticated_cutoff(self):
         at_cutoff = dict(self.first,issue_category="at_cutoff")
         self.assertEqual(latest_issue(at_cutoff,dict(self.first,issued_utc="2026-12-07T04:00:00Z")),at_cutoff)

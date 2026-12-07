@@ -1,5 +1,6 @@
 """Build the public FBS landing pages from the verified public board."""
 import csv
+import hashlib
 import json
 import re
 from datetime import datetime, timedelta
@@ -36,7 +37,7 @@ def latest_issue(old, new):
         return dict(new)
     def priority(issue):
         final_at_cutoff = issue.get("issue_category") in {"as_issued","at_cutoff","t15_as_issued"}
-        return final_at_cutoff, instant(issue["issued_utc"])
+        return final_at_cutoff, instant(issue.get("quote_utc") or issue["issued_utc"]), instant(issue["issued_utc"])
     if priority(new) < priority(old):
         return old
     same_issue = (instant(old["issued_utc"]) == instant(new["issued_utc"])
@@ -44,11 +45,33 @@ def latest_issue(old, new):
     return {**(old if same_issue else {}), **{k:v for k,v in new.items() if v}}
 
 
+def production_source(board, current):
+    snapshot = json.loads((current / "sync-receipt.json").read_bytes())
+    index = board / "owner-runs/latest.json"
+    if not index.is_file():
+        return current, snapshot
+    pointer = json.loads(index.read_bytes())
+    manifest = pointer["manifest_sha256"]
+    if manifest == snapshot["manifest_sha256"] or instant(pointer["as_of_utc"]) < instant(snapshot["source_as_of_utc"]):
+        return current, snapshot
+    if pointer["owner"] != "FBS" or not re.fullmatch(r"[a-f0-9]{64}", manifest):
+        raise ValueError("Invalid FBS production owner identity")
+    edition = index.parent / manifest
+    if json.loads((edition / "receipt.json").read_bytes()) != pointer:
+        raise ValueError("Owner pointer differs from its immutable receipt")
+    for name in ("season.csv", "coverage.csv", "validation-headlines.csv", "season-leaders.json", "all-upcoming.csv", "next-seven-days.csv"):
+        body = (edition / name).read_bytes()
+        digest = {"bytes": len(body), "sha256": hashlib.sha256(body).hexdigest()}
+        if digest != pointer["files"][name]:
+            raise ValueError(f"Owner export failed verification: {name}")
+    return edition, {"manifest_sha256": manifest, "source_as_of_utc": pointer["as_of_utc"]}
+
+
 def load_board():
-    receipt = json.loads((CURRENT / "sync-receipt.json").read_text())
-    season = rows(CURRENT / "season.csv")
-    headlines = rows(CURRENT / "validation-headlines.csv")
-    coverage = rows(CURRENT / "coverage.csv")
+    source_dir, receipt = production_source(BOARD, CURRENT)
+    season = rows(source_dir / "season.csv")
+    headlines = rows(source_dir / "validation-headlines.csv")
+    coverage = rows(source_dir / "coverage.csv")
     verified = receipt["source_as_of_utc"]
     anchor = instant(verified).date()
     by_game = {}
@@ -81,7 +104,7 @@ def load_board():
             raise ValueError("Validation count does not reconcile")
         fields = "kind evidence_level correct wrong graded accuracy matched_n matched_model_correct matched_market_correct model_only market_only wilson_low wilson_high additional_correct_for_70 direct fallback missing as_issued late_issues replays".split()
         metrics.append({**{key:fixed[key] for key in fields}, **{key:r[key] for key in ("unresolved","proven_no_pair","selected","target_id")}, "best":best.get("correct",""),"best_n":best.get("graded",""),"trials":best.get("trials",""),"weekly":weekly.get("correct",""),"weekly_n":weekly.get("graded","")})
-    leader_file = CURRENT / "season-leaders.json"
+    leader_file = source_dir / "season-leaders.json"
     leaders = json.loads(leader_file.read_bytes()) if leader_file.exists() else []
     by_proof = {(r["kind"], r["proof"]): r for r in leaders}
     for m in metrics:
@@ -93,13 +116,20 @@ def load_board():
                      best_matched_low=leader["matched_model_low"], best_matched_high=leader["matched_model_high"],
                      best_matched_kalshi=leader["matched_kalshi"])
     issues = {}
-    for source in [CURRENT / "next-seven-days.csv", BOARD / "forward/week.csv"]:
+    for source in [source_dir / "all-upcoming.csv", source_dir / "next-seven-days.csv", BOARD / "forward/week.csv"]:
         if not source.is_file():
             continue
         for issue in rows(source):
             key = (issue["game_id"], issue["kind"])
             if key[0] not in by_game or not issue.get("issued_utc") or not issue.get("pick"):
                 continue
+            game = by_game[key[0]][0]
+            if issue.get("kickoff_utc") and game["scheduled_start_utc"] and instant(issue["kickoff_utc"]) != instant(game["scheduled_start_utc"]):
+                continue
+            if issue.get("cutoff_utc") and game["cutoff_utc"] and instant(issue["cutoff_utc"]) != instant(game["cutoff_utc"]):
+                continue
+            if source.name == "all-upcoming.csv":
+                issue = {**issue, "model_probability": issue["probability"], "issue_category": issue["status"]}
             issues[key] = latest_issue(issues.get(key), issue)
     if issues:
         anchor = max(anchor, max(instant(i["issued_utc"]).date() for i in issues.values()))
@@ -157,11 +187,12 @@ def load_board():
                              "report":path.parent.relative_to(BOARD).as_posix()+"/README.md"}
             break
 
-    return {"qualification":qualification,"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
+    return {"production_path":source_dir.relative_to(BOARD).as_posix(),"qualification":qualification,"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
 
 
 def block(data,prefix):
     lines=["<!-- FBS_V15_VALIDATION -->", f'## FBS football · {data["year"]} season validation', "",
+           f'[Latest verified owner export]({prefix}owner-runs/README.md) · [Rolling pregame board]({prefix}forward/week.md)', "",
            f'As of {instant(data["verified"]):%B %d, %I:%M %p %Z}, the owner has {data["complete"]} completed games, {data["future"]} scheduled games with named teams and {data["open"]} open postseason slots.',"",
            "| Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |",
            "|---|---:|---:|---:|---:|"]
@@ -189,7 +220,7 @@ def block(data,prefix):
             low, high = m["best_matched_low"], m["best_matched_high"]
             value = str(low) if low == high else f"{low}–{high}"
             lines.append(f'| {m["kind"].title()} | {m["best"]}/{m["best_n"]} | {value} / {m["best_matched_kalshi"]} | {m["matched_n"]} |')
-        lines += ["", f"[Production comparison and direct/fallback coverage]({prefix}execution-latest.md) · [Full upcoming season]({prefix}forward/postseason-20261207/README.md)"]
+        lines += ["", f"[Production comparison and direct/fallback coverage]({prefix}{data['production_path']}/README.md) · [Full upcoming season]({prefix}forward/postseason-20261207/README.md)"]
     if data["tests"]:
         lines += ["", "**" + data["analysis_label"] + "** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.", ""]
         for m in data["tests"]:
@@ -220,7 +251,7 @@ def block(data,prefix):
                       f"On {r['season']} certified totals the score-distribution classifier got "
                       f"{r['matched_model_correct']}/{r['matched_n']} right. The matched Kalshi control got {r['kalshi_correct']}/{r['matched_n']} right. "
                       f"Independently issued grades for this classifier: {r['as_issued']}."]
-    lines+=["",f"[Held-week tests, uncertainty and transfer results]({prefix}research/v160/README.md) · [Live dashboard]({HOST}) · [Latest verified owner export]({prefix}owner-runs/README.md) · [Season scorecards]({prefix}current/README.md) · [Every fixture]({prefix}current/season.csv) · [Forward issues]({prefix}forward/week.csv) · [Proof and coverage gaps]({prefix}current/coverage-gaps.csv.gz)","<!-- /FBS_V15_VALIDATION -->"]
+    lines+=["",f"[Held-week tests, uncertainty and transfer results]({prefix}research/v160/README.md) · [Live dashboard]({HOST}) · [Latest verified owner export]({prefix}owner-runs/README.md) · [Season scorecards]({prefix}{data['production_path']}/README.md) · [Every fixture]({prefix}{data['production_path']}/season.csv) · [Forward issues]({prefix}forward/week.csv) · [Proof and coverage gaps]({prefix}{data['production_path']}/coverage-gaps.csv.gz)","<!-- /FBS_V15_VALIDATION -->"]
     return "\n".join(lines)
 
 

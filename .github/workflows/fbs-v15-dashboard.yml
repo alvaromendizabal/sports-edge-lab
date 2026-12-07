@@ -2,6 +2,7 @@ name: FBS V15 public dashboard
 on:
   push:
     paths:
+      - docs/fbs/v15/owner-runs/latest.json
       - docs/fbs/v15/current/**
       - docs/fbs/v15/forward/week.csv
       - docs/fbs/v15/research/v160/V160_VALIDATION_SCORECARDS.csv
