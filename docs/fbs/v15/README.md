@@ -17,7 +17,7 @@ No FBS-involved game is scheduled for 2026-12-07.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | early quote preview |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge · owner package qualification |
 
 **Current verified production** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
@@ -30,7 +30,7 @@ No FBS-involved game is scheduled for 2026-12-07.
 [Held-week tests, uncertainty and transfer results](research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Season scorecards](current/README.md) · [Every fixture](current/season.csv) · [Forward issues](forward/week.csv) · [Proof and coverage gaps](current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
-[V161 production receipt and validation coverage](execution-latest.md) · [Rolling pregame picks with issue clocks](forward/week.md)
+[Qualified V162 package and launch command](research/v162-qualification/README.md) · [V161 production receipt and validation coverage](execution-latest.md) · [Rolling pregame picks with issue clocks](forward/week.md)
 
 # FBS 2026–27 · winner, spread and total
 

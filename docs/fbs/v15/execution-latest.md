@@ -22,3 +22,5 @@ V161 completed December 7, 2026 at 12:41:30 p.m. Pacific. The 35-member public b
 The later held-week classifier scored 294/558 on certified totals versus 270/558 for the shorter-payout control. A separate historical check opened all 2,065 decisive rival and missing-winner ticker records and added zero exact-cutoff pairs.
 
 [New weekly classifier scorecards and uncertainty](research/held-week-panel-20261207/README.md) · [Historical batch findings](research/native-batch-20261207/README.md)
+
+[Qualified V162 package, verified hashes and guarded owner command](research/v162-qualification/README.md)

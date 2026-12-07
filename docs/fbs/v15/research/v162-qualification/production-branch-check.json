@@ -1,0 +1,37 @@
+{
+  "input_executable": "sports_edge_lab_fbs_v162_8cda8de9013e.pyz",
+  "native_requests_2025": 208,
+  "request_tickers_2025": 3253,
+  "seed_hits_2025": 0,
+  "typed_candidates": {
+    "spread": 1427,
+    "total": 1724,
+    "winner": 102
+  },
+  "feature_tasks_shape_checked": 38,
+  "2025_counts_selected_and_graded": {
+    "winner/established": [
+      607,
+      606
+    ],
+    "spread/certified": [
+      227,
+      227
+    ],
+    "total/certified": [
+      196,
+      196
+    ],
+    "spread/observed": [
+      391,
+      391
+    ],
+    "total/observed": [
+      356,
+      356
+    ]
+  },
+  "min_kept_features": 10,
+  "max_kept_features": 16,
+  "actual_task_comparisons_executed": 0
+}
