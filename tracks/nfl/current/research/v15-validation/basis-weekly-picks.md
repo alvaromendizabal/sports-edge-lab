@@ -1,6 +1,6 @@
 # NFL winner, spread and total picks
 
-December 6–13, 2026, Pacific, plus Monday, December 14. This snapshot includes all 28 scheduled games across those dates. NFL.com last checked at Dec 6 5:57 PM PT. The three Kalshi catalogs were retrieved at Dec 6 5:57 PM PT.
+December 6–13, 2026, Pacific, plus Monday, December 14. This snapshot includes all 28 scheduled games across those dates. NFL.com last checked at Dec 6 6:30 PM PT. The three Kalshi catalogs were retrieved at Dec 6 6:31 PM PT.
 
 Each percentage is a rounded probability from a saved forecast. Winner probabilities condition on the game having a winner. The 11 completed games use retrospective side replays. Houston–Pittsburgh uses a late pregame issue. Subsequent games use early forecasts. Historical validation is reported separately. The [row-level board](weekly-picks.csv) gives each source clock, issue class, cutoff, market ticker and source digest.
 
@@ -19,11 +19,11 @@ Each percentage is a rounded probability from a saved forecast. Winner probabili
 | Dec 6 1:10 PM | CAR @ MIN | MIN 63.8% | CAR +6.5 57.5% | Under 44.5 63.9% | W / O / C |
 | Dec 6 5:05 PM | HOU @ PIT | HOU 58.4% | HOU -1.5 53.3% | Over 35.5 72.7% | W / C / C |
 | Dec 7 5:00 PM | DAL @ SEA | SEA 71.2% | SEA -6.5 50.7% | Under 51.5 73.0% | P / P / P |
-| Dec 10 5:00 PM | MIN @ NE | MIN 51.4% | NE +4.5 63.1% | Over 39.5 58.5% | P / P / P |
+| Dec 10 5:00 PM | MIN @ NE | MIN 51.4% | NE +5.5 66.1% | Over 39.5 58.5% | P / P / P |
 | Dec 13 9:45 AM | ATL @ CLE | CLE 64.2% | CLE -3.5 52.7% | Over 36.5 63.6% | P / P / P |
 | Dec 13 9:45 AM | CHI @ MIA | CHI 70.8% | MIA +16.5 78.6% | Over 42.5 55.4% | P / P* / P |
 | Dec 13 9:45 AM | DEN @ NYJ | DEN 68.8% | DEN -3.5 57.7% | Under 41.5 51.9% | P / P / P |
-| Dec 13 9:45 AM | HOU @ WAS | HOU 54.3% | WAS +2.5 54.0% | Over 44.5 53.1% | P / P / P |
+| Dec 13 9:45 AM | HOU @ WAS | HOU 54.3% | WAS +2.5 54.0% | Under 46.5 54.6% | P / P / P |
 | Dec 13 9:45 AM | IND @ PHI | PHI 75.6% | PHI -3.5 65.5% | Over 42.5 54.9% | P / P / P |
 | Dec 13 9:45 AM | KC @ CIN | KC 50.3% | CIN +1.5 54.6% | Under 46.5 51.1% | P / P / P |
 | Dec 13 9:45 AM | NO @ CAR | CAR 69.8% | NO +6.5 50.9% | Over 45.5 61.8% | P / P / P |
@@ -31,8 +31,8 @@ Each percentage is a rounded probability from a saved forecast. Winner probabili
 | Dec 13 9:45 AM | TEN @ DET | DET 89.5% | DET -9.5 70.0% | Under 55.5 59.2% | P / P* / P |
 | Dec 13 12:50 PM | LAC @ LV | LV 55.0% | LAC +3.5 56.6% | Under 43.5 66.6% | P / P / P |
 | Dec 13 1:10 PM | LA @ SF | SF 71.1% | SF -4.5 57.0% | Under 47.5 54.1% | P / P / P |
-| Dec 13 1:10 PM | NYG @ SEA | SEA 75.8% | SEA -7.5 53.2% | Over 40.5 55.8% | P / P* / P* |
-| Dec 13 5:05 PM | BUF @ GB | BUF 65.5% | BUF if its handicap ≥ -4.5; GB otherwise (half-point lines) | Over at 43.5 or lower; Under at 44.5 or higher | P / — / — |
+| Dec 13 1:10 PM | NYG @ SEA | SEA 75.8% | SEA -7.5 53.2% | Over 40.5 55.8% | P / P / P* |
+| Dec 13 5:05 PM | BUF @ GB | BUF 65.5% | BUF -2.5 57.3% | Under 49.5 68.0% | P / P / P |
 | Dec 14 5:00 PM | PIT @ JAX | JAX 84.2% | PIT if its handicap ≥ +12.5; JAX otherwise (half-point lines) | Over at 44.5 or lower; Under at 45.5 or higher | P / — / — |
 
 **W** means a verified winner contract at T−15. **C** means the V15 line was certified across the native menu. **O** means it was the best line observed with a potential competing contract unresolved. **P** indicates a pre-cutoff current-menu preview. **P*** flags an early preview where a missing quote could change the line. A dash gives the saved model’s conditional direction while its native event is pending. A weekly preview can change at kickoff minus 900 seconds.
