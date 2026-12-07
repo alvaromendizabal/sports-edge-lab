@@ -9,12 +9,12 @@ These picks use the Team8 challenger, whose team score distributions were frozen
 | Kennesaw State vs. Tulsa | Kennesaw State (53.7%) | No open event found | No open event found | 12:13:31 PM / 12:13:31 PM | — |
 | Buffalo vs. North Texas | Buffalo (53.7%) | No open event found | No open event found | 12:13:31 PM / 12:13:31 PM | — |
 | South Alabama vs. Fresno State | South Alabama (58.5%) | No open event found | No open event found | 12:13:31 PM / 12:13:31 PM | — |
-| UConn vs. Florida Atlantic | Florida Atlantic (51.0%) | No open event found | No open event found | 12:13:31 PM / 12:13:31 PM | — |
+| UConn vs. Florida Atlantic | Florida Atlantic (51.1%) | No open event found | No open event found | 12:13:31 PM / 12:13:31 PM | — |
 | Cincinnati vs. Alabama | Alabama (65.3%) | No open event found | No open event found | 12:13:38 PM / 12:13:38 PM | — |
-| Indiana vs. BYU | BYU (51.0%) | BYU -1.5 (50.5%) | No open event found | 12:13:41 PM / 12:13:41 PM | 12:13:38 PM / 12:13:38 PM |
-| Iowa vs. Tennessee | Tennessee (55.8%) | Iowa +4.5 (51.0%) | No open event found | 12:13:41 PM / 12:13:41 PM | 12:13:38 PM / 12:13:38 PM |
-| Boise State vs. Texas | Boise State (53.7%) | Boise State +20.5 (85.8%) | No open event found | 12:13:41 PM / 12:13:41 PM | 12:13:38 PM / 12:13:38 PM |
-| Texas Tech vs. Miami | Miami (51.0%) | Texas Tech +6.5 (56.8%) | No open event found | 12:13:49 PM / 12:13:49 PM | 12:13:46 PM / 12:13:46 PM |
+| Indiana vs. BYU | BYU (51.1%) | BYU -1.5 (50.5%) | No open event found | 12:13:41 PM / 12:13:41 PM | 12:13:38 PM / 12:13:38 PM |
+| Iowa vs. Tennessee | Tennessee (55.8%) | Iowa +4.5 (51.1%) | No open event found | 12:13:41 PM / 12:13:41 PM | 12:13:38 PM / 12:13:38 PM |
+| Boise State vs. Texas | Boise State (53.7%) | Boise State +20.5 (85.7%) | No open event found | 12:13:41 PM / 12:13:41 PM | 12:13:38 PM / 12:13:38 PM |
+| Texas Tech vs. Miami | Miami (51.1%) | Texas Tech +6.5 (56.8%) | No open event found | 12:13:49 PM / 12:13:49 PM | 12:13:46 PM / 12:13:46 PM |
 
 Quote and decision times are December 7, Pacific. The event response establishes the observation time. The CSV includes the receipt time, purchase price, number of eligible pairs, and any missing market. Market settlement is pending.
 

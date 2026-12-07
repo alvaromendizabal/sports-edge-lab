@@ -24,3 +24,9 @@ No 2024 native target could be graded across the 919 historical fixtures. This l
 A timing test changed the outcomes at and after November 16. All 3,856 assignments through that week remained identical. Twenty later assignments changed once revised settlements could enter the history. Moving 222 prior settlement records exactly to the Monday freeze excluded every one from that week's policy choice.
 
 [All matched results and weekly decisions](results.json) · [Timing tests](timing-check.json) · [Target selection audit](../2026-12-07-owner-audit/selector-audit.json) · [Fixed model, all fixtures and missing coverage](../../current/README.md)
+
+## Owner qualification
+
+The updated V161 executable reprices the frozen primary and Team8 forecasts separately and includes the weekly transfer test in its normal grading stage. Its bounded qualification on December 7 checkpointed after 36.4 seconds, restored five checkpoint groups with an empty local cache, and verified a return with 49 private and 35 public files. The resumed entry exited successfully after 24.0 seconds with Army–Navy still five days away. Qualification reproduced all 144 weekly choices. V160 remains the latest completed production run.
+
+[Release and clock checks](release-proof.json) · [New primary and challenger issues](../../forward/401862844/owner-preview/latest.json) · [Latest board](../../forward/week.md)
