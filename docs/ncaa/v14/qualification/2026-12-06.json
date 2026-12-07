@@ -1,0 +1,131 @@
+{
+  "target_id": "V14_T15_MIN186_UNCAPPED_R1",
+  "qualification_scope": "Independent men and women, bounded real-owner engineering runs; 14 regressions; no main invocation.",
+  "release_sha256": "1ee426a7e923e61d1670335a750277f82d7dba547bead7ba4068e586d4bc5872",
+  "release_bytes": 14378246,
+  "modes": [
+    "cold",
+    "warm"
+  ],
+  "main_run_launched": false,
+  "verified_locations": [
+    "owner SageMaker Space",
+    "owner private S3"
+  ],
+  "qualification": {
+    "ncaam": {
+      "invocations_checked": 2,
+      "runs": {
+        "cold": {
+          "native_jobs": 1,
+          "native_cache_hits": 0,
+          "new_native_jobs": 1,
+          "new_fits": 0,
+          "archive_projection_work": {
+            "new_projection": 1056,
+            "blocked": 0
+          },
+          "checkpoint_count": 5635,
+          "checkpoint_reused": 2895,
+          "checkpoint_rechecked": 2740,
+          "verified_prior_return_reused": false
+        },
+        "warm": {
+          "native_jobs": 1,
+          "native_cache_hits": 1,
+          "new_native_jobs": 0,
+          "new_fits": 0,
+          "archive_projection_work": {
+            "reused": 1056,
+            "blocked": 0
+          },
+          "checkpoint_count": 5635,
+          "checkpoint_reused": 5635,
+          "checkpoint_rechecked": 0,
+          "verified_prior_return_reused": false
+        }
+      },
+      "archive_sha256": "0ac3d7dc7301dd7996fe2d0059ee4c170917390d7d399b61c0b4f3b9d76b0cda",
+      "part_sizes": [
+        4792445
+      ],
+      "public_files": [
+        "accuracy.json",
+        "coverage.json",
+        "fixtures.csv",
+        "saved_point_grades.csv",
+        "saved_point_studies.json",
+        "season_results.json",
+        "week.csv"
+      ],
+      "source_lookup_status": "OK",
+      "unchanged_sealed_targets": true,
+      "unchanged_model_results": true,
+      "unchanged_public_files": [
+        "accuracy.json",
+        "coverage.json",
+        "fixtures.csv",
+        "saved_point_grades.csv",
+        "saved_point_studies.json",
+        "season_results.json",
+        "week.csv"
+      ]
+    },
+    "ncaaw": {
+      "invocations_checked": 2,
+      "runs": {
+        "cold": {
+          "native_jobs": 1,
+          "native_cache_hits": 0,
+          "new_native_jobs": 1,
+          "new_fits": 0,
+          "archive_projection_work": {
+            "blocked": 0
+          },
+          "checkpoint_count": 1532,
+          "checkpoint_reused": 1532,
+          "checkpoint_rechecked": 0,
+          "verified_prior_return_reused": false
+        },
+        "warm": {
+          "native_jobs": 1,
+          "native_cache_hits": 1,
+          "new_native_jobs": 0,
+          "new_fits": 0,
+          "archive_projection_work": {
+            "blocked": 0
+          },
+          "checkpoint_count": 1532,
+          "checkpoint_reused": 1532,
+          "checkpoint_rechecked": 0,
+          "verified_prior_return_reused": true
+        }
+      },
+      "archive_sha256": "abd69b8c04981919933b23495a91fecb0462ee004dac1f8e66e0520f53546d1f",
+      "part_sizes": [
+        2930110
+      ],
+      "public_files": [
+        "accuracy.json",
+        "coverage.json",
+        "fixtures.csv",
+        "saved_point_grades.csv",
+        "saved_point_studies.json",
+        "season_results.json",
+        "week.csv"
+      ],
+      "source_lookup_status": "OK",
+      "unchanged_sealed_targets": true,
+      "unchanged_model_results": true,
+      "unchanged_public_files": [
+        "accuracy.json",
+        "coverage.json",
+        "fixtures.csv",
+        "saved_point_grades.csv",
+        "saved_point_studies.json",
+        "season_results.json",
+        "week.csv"
+      ]
+    }
+  }
+}
