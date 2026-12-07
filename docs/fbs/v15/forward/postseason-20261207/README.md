@@ -1,5 +1,7 @@
 # FBS upcoming picks issued December 7, 2026
 
+[Latest December 7 native pregame issues at 3:37 p.m. PST](../pregame-20261207T233715Z-ddd6a48d/README.md)
+
 [December 7 at 3:27 p.m. PST · all latest quoted picks, original issue clocks and pregame gaps](../pregame-20261207T232744Z-4247883f/README.md) · [Verified V165 production issues](../pregame-20261207T232248Z-a9fca557/README.md)
 
 [Latest December 7 native quotes for the full season, including December 14–20](../pregame-20261207T231038Z-d55676c8/README.md) · [Earlier verified source edition](../pregame-20261207T230921Z-bc9ce6d1/README.md)

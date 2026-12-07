@@ -1,0 +1,400 @@
+{
+  "actual_billed_usd": null,
+  "all_upcoming": {
+    "fixtures": 48,
+    "issued_by_market": {
+      "spread": 5,
+      "total": 1,
+      "winner": 41
+    },
+    "named_markets": 123,
+    "with_no_pick": 97
+  },
+  "cached_extended_transfers": true,
+  "cached_transfers": true,
+  "cached_weekly_switch": true,
+  "challenger_preview": {
+    "spread": "Army +1.5",
+    "total": "Over 37.5",
+    "winner": "Army"
+  },
+  "cold": {
+    "elapsed_seconds": 50.822,
+    "estimated_usd": 0.012099,
+    "exit_code": 75,
+    "max_admission": 4,
+    "peak_active_workers": 4,
+    "s3_operations": 372
+  },
+  "completed_production": {
+    "commit": "303db01c5de76e77ba60c167080f7cdbe3fdbb7f",
+    "manifest_sha256": "36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487",
+    "version": "V165"
+  },
+  "expanded_control": {
+    "best_full_correct": 704,
+    "cards": 8079,
+    "expanded_matched_model_range": [
+      620,
+      621
+    ],
+    "fixed": {
+      "added_kalshi": 29,
+      "added_matched": 36,
+      "added_model": 29,
+      "clock_qualified_archive_direct": "",
+      "correct": 670,
+      "current_target_cohort_sha256": "9440ab5d4c65bbb4cae13effb4b63c2b9078106597d9cab54585f712afd0c38e",
+      "established_games": 901,
+      "expanded_kalshi": 620,
+      "expanded_matched": 816,
+      "expanded_model": 587,
+      "graded": 901,
+      "kalshi_only": 72,
+      "model_only": 39,
+      "original_kalshi": 591,
+      "original_matched": 780,
+      "original_model": 558,
+      "policy": "ridge2020_local160",
+      "season": "2026",
+      "source": "football"
+    },
+    "original_matched_model_range": [
+      592,
+      593
+    ],
+    "priced": 816,
+    "tied_saved_policies": 3,
+    "unpriced": 85
+  },
+  "family_routing": {
+    "annual_scorecards": 560,
+    "base_refits": 0,
+    "comparisons_per_season": 280,
+    "evaluated": 280,
+    "graded_decisions": 322504,
+    "new": 0,
+    "registered": 280,
+    "remaining": 0,
+    "reused": 280,
+    "source_policies": 58
+  },
+  "fixed_clock_checks": [
+    {
+      "case": "five days before kickoff",
+      "complete": 3,
+      "reads": 3,
+      "total": 3
+    },
+    {
+      "case": "two hours before kickoff",
+      "complete": 3,
+      "reads": 3,
+      "total": 3
+    },
+    {
+      "case": "two minutes before kickoff with a missing spread",
+      "complete": 3,
+      "reads": 3,
+      "total": 3
+    },
+    {
+      "case": "underway",
+      "complete": 0,
+      "reads": 0,
+      "total": 0
+    },
+    {
+      "case": "final",
+      "complete": 0,
+      "reads": 0,
+      "total": 0
+    },
+    {
+      "case": "ninety second old native server clock",
+      "complete": 3,
+      "reads": 3,
+      "total": 3
+    },
+    {
+      "case": "full-season actual menus and active fixtures",
+      "markets": 123,
+      "missing_named": 76,
+      "named": 41,
+      "native_quoted": {
+        "spread": 5,
+        "total": 1,
+        "winner": 41
+      },
+      "public_rows": 144,
+      "slots": 7,
+      "source_reads": 50,
+      "workers": 1
+    },
+    {
+      "case": "published primary and challenger provenance preserved at restore",
+      "market_decisions": 44
+    }
+  ],
+  "gate_pregrade_seal": "697172d45e2242381cdb75c56facd7ef02feada8ab3c2de3496010dbaa5a68dd",
+  "launch_command": "cd /home/sagemaker-user && echo \"ca581305f5a5efb716266eefef9ef41e4484558d55055464347eca9a6fd3c86c  FBS_V166_LAUNCH_a9859b03a97a.sh\" | sha256sum --check --strict - && bash ./FBS_V166_LAUNCH_a9859b03a97a.sh",
+  "leaders": [
+    {
+      "additional_for_70": 0,
+      "best_sources": [
+        "dk_bias_saved_cdf",
+        "dk_graph_saved_cdf",
+        "native_calibration"
+      ],
+      "comparable_scorecards": 178,
+      "correct": 704,
+      "exposure": "retrospective 2026 selection",
+      "graded": 901,
+      "kind": "winner",
+      "matched_kalshi": 591,
+      "matched_model_high": 593,
+      "matched_model_low": 592,
+      "matched_n": 780,
+      "proof": "established"
+    },
+    {
+      "additional_for_70": 107,
+      "best_sources": [
+        "joint_margin_a57b871ec2a9",
+        "same-contract frozen joint_margin_a57b871ec2a9"
+      ],
+      "comparable_scorecards": 1736,
+      "correct": 354,
+      "exposure": "retrospective 2026 selection",
+      "graded": 658,
+      "kind": "spread",
+      "matched_kalshi": 331,
+      "matched_model_high": 354,
+      "matched_model_low": 354,
+      "matched_n": 658,
+      "proof": "certified"
+    },
+    {
+      "additional_for_70": 89,
+      "best_sources": [
+        "family disagreement / earlier_season / pooled_opponents / ridge_2016"
+      ],
+      "comparable_scorecards": 189,
+      "correct": 336,
+      "exposure": "retrospective 2026 selection",
+      "graded": 606,
+      "kind": "total",
+      "matched_kalshi": 300,
+      "matched_model_high": 336,
+      "matched_model_low": 336,
+      "matched_n": 606,
+      "proof": "certified"
+    },
+    {
+      "additional_for_70": 146,
+      "best_sources": [
+        "joint_margin_21be93b59987"
+      ],
+      "comparable_scorecards": 1671,
+      "correct": 482,
+      "exposure": "retrospective 2026 selection",
+      "graded": 897,
+      "kind": "spread",
+      "matched_kalshi": 458,
+      "matched_model_high": 482,
+      "matched_model_low": 482,
+      "matched_n": 897,
+      "proof": "observed"
+    },
+    {
+      "additional_for_70": 156,
+      "best_sources": [
+        "family disagreement / earlier_week / best_opponent / nfl_total_transfer"
+      ],
+      "comparable_scorecards": 155,
+      "correct": 469,
+      "exposure": "retrospective 2026 selection",
+      "graded": 892,
+      "kind": "total",
+      "matched_kalshi": 444,
+      "matched_model_high": 469,
+      "matched_model_low": 469,
+      "matched_n": 892,
+      "proof": "observed"
+    }
+  ],
+  "live_preview": {
+    "spread": {
+      "issued_utc": "2026-12-07T23:37:13.993721+00:00",
+      "model_id": "ridge2020_local160",
+      "model_probability": 0.5124223602484472,
+      "pick": "Army +1.5",
+      "quote_utc": "2026-12-07T23:37:13+00:00",
+      "source_asof_utc": "2026-12-06T00:56:20.965062Z",
+      "ticker": "KXNCAAFSPREAD-26DEC12NAVYARMY-NAVY2"
+    },
+    "total": {
+      "issued_utc": "2026-12-07T23:37:14.089994+00:00",
+      "model_id": "ridge2020_local160",
+      "model_probability": 0.8167701863354038,
+      "pick": "Over 37.5",
+      "quote_utc": "2026-12-07T23:37:14+00:00",
+      "source_asof_utc": "2026-12-06T00:56:20.965062Z",
+      "ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY-38"
+    },
+    "winner": {
+      "issued_utc": "2026-12-07T23:37:13.886048+00:00",
+      "model_id": "ridge2020_local160",
+      "model_probability": 0.5093167701863354,
+      "pick": "Navy",
+      "quote_utc": "2026-12-07T23:37:13+00:00",
+      "source_asof_utc": "2026-12-06T00:56:20.965062Z",
+      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY"
+    }
+  },
+  "lock_exit": 73,
+  "logit_panel_decisions": 35796,
+  "logit_panel_weekly_fits": 850,
+  "main_started_by_preparation": false,
+  "maximum_progress_gap_seconds": 4.442151,
+  "measured_fit_cpu_seconds": 0.0,
+  "missing_model_fallback_tested": true,
+  "native_batch_source": {
+    "batches": 398,
+    "changed_menus": 0,
+    "live_requests": 0,
+    "outcomes": {
+      "no exact minute": 1138,
+      "no returned ticker": 3914,
+      "repeats existing side": 1
+    },
+    "requested_tickers": 5053,
+    "reused_requests": 398
+  },
+  "native_no_on_tie_tested": true,
+  "neighbor_decisions": 8504,
+  "neighbor_pregrade_seal": "463557256c942c89d1e2a0f7e06b334ac1ae6ca9cf09739d40f66bd9b25244be",
+  "original_historical_model_refits": 0,
+  "part_bytes": [
+    36343638
+  ],
+  "previous_verified_github_commit": "303db01c5de76e77ba60c167080f7cdbe3fdbb7f",
+  "prior_selected": {
+    "spread/certified": 327,
+    "spread/observed": 444,
+    "total/certified": 310,
+    "total/observed": 450,
+    "winner/established": 685
+  },
+  "private_members": 100,
+  "production_manifest": "36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487",
+  "production_source": "V165",
+  "public_members": 73,
+  "qualification_board_sha256": "728fbda6816c7d084743190038d027d63fb150056379127bc8f09d78c7ab9fc2",
+  "qualification_manifest": "e8c9ccba55e9be59f8ad9ff3fdfec05339257325f6a97e4da6ae41c2145306cb",
+  "receipt_sha256": "24efeee2cd5ef8813981d22a9ae68dc7d789620d327f61eee01f4164008c2e20",
+  "registered_weekly_portfolios": {
+    "base_refits": 0,
+    "evaluated": 60,
+    "new": 0,
+    "registered": 60,
+    "remaining": 0,
+    "reused": 60
+  },
+  "rejected_guards": {
+    "cost": 2,
+    "wall": 2,
+    "workers": 2
+  },
+  "release": {
+    "app": "sports_edge_lab_fbs_v166_a9859b03a97a.pyz",
+    "app_sha256": "a9859b03a97ab963cc381a51ab910612e20052122dba990e5ae389a40e79123d",
+    "guard": "FBS_V166_LAUNCH_a9859b03a97a.sh",
+    "guard_sha256": "ca581305f5a5efb716266eefef9ef41e4484558d55055464347eca9a6fd3c86c"
+  },
+  "restore_groups": 1,
+  "resume": {
+    "elapsed_seconds": 47.6,
+    "estimated_usd": 0.011332,
+    "exit_code": 0,
+    "max_admission": 4,
+    "peak_active_workers": 4,
+    "s3_operations": 376
+  },
+  "saved_incumbent_reprices": 5760,
+  "schema": "fbs.v166.owner-qualification.1",
+  "scientific_qualification_scope": "Complete census and source queue; 76 feature-removal tasks, 110 earlier score-distribution tasks, 1,485 spread policies and six ensemble methods, 60 held-week archive portfolios, 75 postseason comparisons, 45 direct expert votes, and matched archival regrades.",
+  "score_transport": {
+    "anchor_tasks": 30,
+    "completed_fold_studies": 1980,
+    "completed_owner_tasks": 80,
+    "held_decisions": 63360,
+    "new_anchor_tasks": 0,
+    "new_owner_tasks": 0,
+    "owner_tasks_remaining": 0,
+    "registered_owner_tasks": 80,
+    "reused_anchor_tasks": 30,
+    "reused_owner_tasks": 80
+  },
+  "season_coverage": {
+    "completed": 901,
+    "spread": 658,
+    "spread_observed": 897,
+    "total": 606,
+    "total_observed": 892,
+    "winner": 901,
+    "winner_matched": 780
+  },
+  "selected_real_fixture": {
+    "spread": {
+      "cutoff_utc": "2026-12-05T00:45:00+00:00",
+      "game_id": "401869533",
+      "target_sha256": "0e678a74004d9136e2aed8b1739a9ca11efbb321c8ddea8668257eea9f5bbec1",
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH2"
+    },
+    "total": {
+      "cutoff_utc": "2026-12-05T00:45:00+00:00",
+      "game_id": "401869533",
+      "target_sha256": "ed783d7904c407ee8a4fa61fed85a21116a1470780984251cfd9d59dbe5b06f6",
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-63"
+    },
+    "winner": {
+      "cutoff_utc": "2026-12-05T00:45:00+00:00",
+      "game_id": "401869533",
+      "target_sha256": "efc8689e24bd3d81a87e73bf2bfb07b8f73505e5bbcff77d0e0ef960d55579d0",
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH"
+    }
+  },
+  "source_jobs": 1270,
+  "source_queue": 1270,
+  "space_s3_matching": true,
+  "v166_production_pointer_absent": true,
+  "verified_publisher_transport": {
+    "immutable_mismatch_rejected": true,
+    "main_launched": false,
+    "member_count": 73,
+    "older_view_preserved": true,
+    "release": {
+      "app": "sports_edge_lab_fbs_v166_a9859b03a97a.pyz",
+      "app_sha256": "a9859b03a97ab963cc381a51ab910612e20052122dba990e5ae389a40e79123d",
+      "guard": "FBS_V166_LAUNCH_a9859b03a97a.sh",
+      "guard_sha256": "ca581305f5a5efb716266eefef9ef41e4484558d55055464347eca9a6fd3c86c"
+    },
+    "repeated_commit": "906fbb1b2ae801f6a744311224147c5177b7637c",
+    "result": {
+      "commit": "906fbb1b2ae801f6a744311224147c5177b7637c",
+      "readback_commit": "906fbb1b2ae801f6a744311224147c5177b7637c",
+      "rolling_files": 84,
+      "status": "github_readback_verified",
+      "transport": "FBS repository deploy key",
+      "verified_files": 103
+    },
+    "scope": "Local bare Git origin using exact qualified executable and complete public qualification return",
+    "unrelated_content_preserved": true,
+    "unverified_member_rejected": true
+  },
+  "verified_substages": 31,
+  "verified_utc": "2026-12-07T23:37:40.162836+00:00",
+  "weekly_freezes": 144,
+  "weekly_switch_result_sha256": "6cd897931e291425a5bebb896ceb0f85494118eadfe576283b7baef0c3f9135a"
+}

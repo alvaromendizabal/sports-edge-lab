@@ -1,0 +1,1 @@
+cd /home/sagemaker-user && echo "ca581305f5a5efb716266eefef9ef41e4484558d55055464347eca9a6fd3c86c  FBS_V166_LAUNCH_a9859b03a97a.sh" | sha256sum --check --strict - && bash ./FBS_V166_LAUNCH_a9859b03a97a.sh

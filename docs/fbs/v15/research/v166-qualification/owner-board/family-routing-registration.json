@@ -1,0 +1,159 @@
+{
+  "ablation": [
+    "none",
+    "ablation_masks",
+    "draftkings_score_cdf",
+    "earlier_side_models",
+    "joint_margin",
+    "native_blends",
+    "native_control",
+    "nfl_total_transfer",
+    "online_pools",
+    "opponent_graph_form",
+    "ridge_2016",
+    "ridge_2020",
+    "team_score_transfer",
+    "trees_2020"
+  ],
+  "age": "For every held Monday UTC, training uses only settled earlier-week cases, even inside the historical 2025 season; earlier-season also requires source season < held season.",
+  "anchor": "ridge2020_local160",
+  "attempts": 1,
+  "base_refits": 0,
+  "clocks": [
+    "earlier_week",
+    "earlier_season"
+  ],
+  "competition": "FBS",
+  "exposure": "Exploratory registration made after V165 season aggregates were known; zero independent as-issued 2026 grades.",
+  "id": "FBS_V166_EARLIER_DISAGREEMENT_FAMILY_ROUTING_R1",
+  "lanes": [
+    [
+      "winner",
+      "established"
+    ],
+    [
+      "spread",
+      "certified"
+    ],
+    [
+      "total",
+      "certified"
+    ],
+    [
+      "spread",
+      "observed"
+    ],
+    [
+      "total",
+      "observed"
+    ]
+  ],
+  "method": "Each source family casts one majority vote from distinct registered directly available, clock-qualified saved sides. No family vote at a tie. For each family use prior outcomes on its direct disagreements with fixed anchor. Estimate its win fraction by adding four wins and four losses. On the held contract take the opposite of the anchor if a family disagrees and its max (best_opponent) or mean (pooled_opponents) among eligible disagreeing families is strictly above 0.5. All other cases use the original fixed call. Each ablation removes one complete family and repeats the identical procedure on the same games. Native YES/NO orientation is inherited from each signed contract. At equal side evidence retain the anchor.",
+  "minimum_pairs": 12,
+  "ordinary": [
+    "fixed incumbent",
+    "shorter-payout Kalshi only on available matched pair",
+    "unweighted majority of directly available family votes, with incumbent tie fallback"
+  ],
+  "prior_pseudocount_each_side": 4,
+  "ranking": "All corrections and deltas are paired per signed target. Best across 2026 is selection-exposed. Earlier-season rules never use 2026 labels for their model choice.",
+  "registered_utc": "2026-12-07T23:26:10.337201+00:00",
+  "rules": [
+    "best_opponent",
+    "pooled_opponents"
+  ],
+  "seed": 166,
+  "sources": {
+    "ablation_masks": {
+      "v153_qual_mask_joint148_football_extra_trees_since_2020_mask_form": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_extra_trees_since_2020_mask_graph": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_extra_trees_since_2020_mask_graph_form": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_extra_trees_since_2020_original": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_ridge_since_2016_mask_form": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_ridge_since_2016_mask_graph": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_ridge_since_2016_mask_graph_form": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_ridge_since_2016_original": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_ridge_since_2020_mask_form": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_ridge_since_2020_mask_graph": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_ridge_since_2020_mask_graph_form": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_mask_joint148_football_ridge_since_2020_original": "VALIDATION_PICKS.csv.gz"
+    },
+    "draftkings_score_cdf": {
+      "dk_bias_saved_cdf": "VALIDATION_PICKS.csv.gz",
+      "dk_graph_saved_cdf": "VALIDATION_PICKS.csv.gz"
+    },
+    "earlier_side_models": {
+      "earlier_season_ridge_market_classifier": "VALIDATION_PICKS.csv.gz",
+      "earlier_season_ridge_side_classifier": "VALIDATION_PICKS.csv.gz"
+    },
+    "joint_margin": {
+      "joint_margin_08b7130dc5bd": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_14f9034d5b83": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_20e57eb5c548": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_21be93b59987": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_7efd6068396f": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_886b71389d4e": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_99c2a395ee6c": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_a57b871ec2a9": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_a91ca1036946": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_ac0a39dfd551": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_b25874913b2a": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_b3b59c676851": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_bc97fb324779": "VALIDATION_PICKS.csv.gz",
+      "joint_margin_d9eb3e276103": "VALIDATION_PICKS.csv.gz"
+    },
+    "native_blends": {
+      "score_native_blend_25": "VALIDATION_PICKS.csv.gz",
+      "score_native_blend_50": "VALIDATION_PICKS.csv.gz",
+      "score_native_blend_75": "VALIDATION_PICKS.csv.gz"
+    },
+    "native_control": {
+      "shorter_gross_ask_payout": "VALIDATION_PICKS.csv.gz"
+    },
+    "nfl_total_transfer": {
+      "fbs_nfl_tree_total_calibrated_q45": "VALIDATION_PICKS.csv.gz",
+      "fbs_nfl_tree_total_original_q45": "VALIDATION_PICKS.csv.gz",
+      "fbs_nfl_tree_total_reversed_q45": "VALIDATION_PICKS.csv.gz"
+    },
+    "online_pools": {
+      "v160_past42day_pool": "V160_VALIDATION_PICKS.csv.gz",
+      "v160_past_expanding_pool": "V160_VALIDATION_PICKS.csv.gz",
+      "v160_team8_half_ask": "V160_VALIDATION_PICKS.csv.gz"
+    },
+    "opponent_graph_form": {
+      "v153_qual_ridge_margin_2020_controls": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_ridge_margin_2020_controls_form": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_ridge_margin_2020_controls_graph": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_ridge_margin_2020_controls_graph_common_opponents": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_ridge_margin_2020_controls_graph_form": "VALIDATION_PICKS.csv.gz",
+      "v153_qual_ridge_margin_2020_controls_graph_without_venue_flag": "VALIDATION_PICKS.csv.gz"
+    },
+    "ridge_2016": {
+      "ridge2016_global": "VALIDATION_PICKS.csv.gz",
+      "ridge2016_local160": "VALIDATION_PICKS.csv.gz",
+      "ridge2016_point": "VALIDATION_PICKS.csv.gz"
+    },
+    "ridge_2020": {
+      "ridge2020_global": "VALIDATION_PICKS.csv.gz",
+      "ridge2020_local160": "VALIDATION_PICKS.csv.gz",
+      "ridge2020_point": "VALIDATION_PICKS.csv.gz"
+    },
+    "team_score_transfer": {
+      "v160_points8": "V160_VALIDATION_PICKS.csv.gz",
+      "v160_points8_opponent": "V160_VALIDATION_PICKS.csv.gz",
+      "v160_team8": "V160_VALIDATION_PICKS.csv.gz"
+    },
+    "trees_2020": {
+      "trees2020_global": "VALIDATION_PICKS.csv.gz",
+      "trees2020_local160": "VALIDATION_PICKS.csv.gz",
+      "trees2020_point": "VALIDATION_PICKS.csv.gz"
+    }
+  },
+  "transfer_parents": [
+    "NCAA_V15_EARLIER_SETTLED_WEEKLY_R1_NCAAM",
+    "NBA_V15_FBS_PAST_BRIER_POOL_R1_VALIDATION_336",
+    "NFL_V15_TWO_MODEL_AGREEMENT_20261207_R1",
+    "FBS_V165_ARCHIVE_DIRECT_FAMILY_VOTE_R1"
+  ],
+  "uncertainty": "Wilson 95% for side accuracy plus 999 seeded held-week cluster bootstrap replicates for matched model-minus-Kalshi and model-minus-fixed differences."
+}

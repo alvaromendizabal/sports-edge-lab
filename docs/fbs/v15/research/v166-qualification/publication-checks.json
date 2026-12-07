@@ -1,0 +1,24 @@
+{
+  "scope": "Local bare Git origin using exact qualified executable and complete public qualification return",
+  "release": {
+    "app": "sports_edge_lab_fbs_v166_a9859b03a97a.pyz",
+    "app_sha256": "a9859b03a97ab963cc381a51ab910612e20052122dba990e5ae389a40e79123d",
+    "guard": "FBS_V166_LAUNCH_a9859b03a97a.sh",
+    "guard_sha256": "ca581305f5a5efb716266eefef9ef41e4484558d55055464347eca9a6fd3c86c"
+  },
+  "member_count": 73,
+  "result": {
+    "status": "github_readback_verified",
+    "commit": "906fbb1b2ae801f6a744311224147c5177b7637c",
+    "readback_commit": "906fbb1b2ae801f6a744311224147c5177b7637c",
+    "verified_files": 103,
+    "rolling_files": 84,
+    "transport": "FBS repository deploy key"
+  },
+  "repeated_commit": "906fbb1b2ae801f6a744311224147c5177b7637c",
+  "older_view_preserved": true,
+  "immutable_mismatch_rejected": true,
+  "unrelated_content_preserved": true,
+  "unverified_member_rejected": true,
+  "main_launched": false
+}

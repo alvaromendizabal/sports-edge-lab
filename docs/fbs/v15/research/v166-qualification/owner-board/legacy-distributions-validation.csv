@@ -1,0 +1,11 @@
+kind,proof,population,known,distinct_prediction_variants,direct_min,direct_max,direct_on_highest,correct_direct,correct_fixed_on_direct,correct_with_common_fixed_fallback,highest_opaque_id,matched_n_with_fallback,matched_model_with_fallback,kalshi_with_fallback,direct_matched_n,direct_matched_model,direct_matched_kalshi,model_only_on_direct_matched,kalshi_only_on_direct_matched,independent_forward_grades
+spread,certified,possessed,621,4608,7,51,50,35,27,322,eaf000738387872fe1,621,322,315,50,35,23,20,8,0
+spread,certified,timing_unverified_replay,621,4608,557,605,558,317,280,351,026d83e21e4f8d0fc6,621,351,315,558,317,284,156,123,0
+spread,observed,possessed,897,4608,7,69,69,45,36,455,014bd7c0f5783aab60,897,455,458,69,45,31,24,10,0
+spread,observed,timing_unverified_replay,897,4608,815,881,816,468,403,511,5671e82a58a6076800,897,511,458,816,468,420,225,177,0
+total,certified,possessed,559,4608,7,53,53,34,21,271,2fa0c8233061515d14,559,271,271,53,34,23,18,7,0
+total,certified,timing_unverified_replay,559,4608,493,543,543,295,250,303,7fcebaaad75a928309,559,303,271,543,295,262,140,107,0
+total,observed,possessed,892,4608,7,69,69,44,29,437,fbff8e11e43a5d2aad,892,437,444,69,44,31,23,10,0
+total,observed,timing_unverified_replay,892,4608,810,876,811,446,387,481,62dac6d35f3267a698,892,481,444,811,446,408,217,179,0
+winner,established,possessed,901,4608,7,69,68,57,51,676,288ba505834676f714,780,564,591,65,55,49,9,3,0
+winner,established,timing_unverified_replay,901,4608,819,885,885,687,658,699,6a75c044f92712eed0,780,585,591,765,574,579,26,31,0

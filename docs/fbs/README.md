@@ -19,7 +19,7 @@ No FBS-involved game is scheduled for 2026-12-07.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | early quote preview |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge · owner package qualification |
 
 **Highest comparable 2026 validation scores**. Rankings used 2026 outcomes.
 
@@ -37,7 +37,7 @@ No FBS-involved game is scheduled for 2026-12-07.
 - Spread · 328/658 (49.8%). Matched model 328/658, Kalshi 331/658.
 - Total · 302/606 (49.8%). Matched model 302/606, Kalshi 300/606.
 
-**V166 expanded source validation** · [Updated coverage, scorecards and native proof](v15/research/v166-validation/README.md)
+**V166 qualification validation** · [Updated coverage, scorecards and native proof](v15/research/v166-qualification/README.md)
 
 | Market | Fixed model | Matched model / Kalshi | Unresolved finals |
 |---|---:|---:|---:|

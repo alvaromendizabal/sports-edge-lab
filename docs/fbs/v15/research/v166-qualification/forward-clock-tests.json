@@ -1,0 +1,69 @@
+{
+  "tests": [
+    {
+      "case": "five days before kickoff",
+      "reads": 3,
+      "complete": 3,
+      "total": 3
+    },
+    {
+      "case": "two hours before kickoff",
+      "reads": 3,
+      "complete": 3,
+      "total": 3
+    },
+    {
+      "case": "two minutes before kickoff with a missing spread",
+      "reads": 3,
+      "complete": 3,
+      "total": 3
+    },
+    {
+      "case": "underway",
+      "reads": 0,
+      "complete": 0,
+      "total": 0
+    },
+    {
+      "case": "final",
+      "reads": 0,
+      "complete": 0,
+      "total": 0
+    },
+    {
+      "case": "ninety second old native server clock",
+      "reads": 3,
+      "complete": 3,
+      "total": 3
+    },
+    {
+      "case": "full-season actual menus and active fixtures",
+      "named": 41,
+      "slots": 7,
+      "markets": 123,
+      "native_quoted": {
+        "winner": 41,
+        "spread": 5,
+        "total": 1
+      },
+      "public_rows": 144,
+      "missing_named": 76,
+      "workers": 1,
+      "source_reads": 50
+    },
+    {
+      "case": "published primary and challenger provenance preserved at restore",
+      "market_decisions": 44
+    }
+  ],
+  "main_started": false,
+  "original_native_rows_hash_verified": true,
+  "candidate_sha256": "a9859b03a97ab963cc381a51ab910612e20052122dba990e5ae389a40e79123d",
+  "implementation_hashes": {
+    "season_forward.py": "6e6f7d1e802d506c8113b8f5bfc93f8fffcecfd57e40b7d41b0e4f3d798393d0",
+    "v160_forecasts.py": "4056dd944a3a27d87ab90e896f045cfa09f7183c19b520aa8f7217f0b8f47460",
+    "fbs_pregame_terms.py": "92a3c27976c22405a7997ab2275bae1bc4a9750e428d9c9872c7c88a4804cc2b",
+    "fbs_live.py": "0ea429424c1af2235c1eaec85781f2f37c801e6991de7c25ae5534fd4575b1ba",
+    "latest_native_book.py": "406f25307c8838ee9b83b664c70cef023c71722061d9703374e52dd3221e013e"
+  }
+}

@@ -2,7 +2,7 @@
 
 [Latest verified production owner and full season picks](../owner-runs/README.md)
 
-Updated 2026-12-07T23:35:10.323523+00:00. All deadlines use Pacific time.
+Updated 2026-12-07T23:37:15.022848+00:00. All deadlines use Pacific time.
 
 | Date | Game | Market | Primary pick | Model probability | Buy ask | Quote (PT) | Issued (PT) | Team8 pick | T−15 (PT) | Status |
 |---|---|---|---|---:|---:|---|---|---|---|---|
@@ -11,9 +11,9 @@ Updated 2026-12-07T23:35:10.323523+00:00. All deadlines use Pacific time.
 | 2026-12-09 | No scheduled FBS game | | | | | | | | | |
 | 2026-12-10 | No scheduled FBS game | | | | | | | | | |
 | 2026-12-11 | No scheduled FBS game | | | | | | | | | |
-| 2026-12-12 | Navy vs. Army | winner | Navy | 50.9% | 0.52 | Dec 07 03:35:08 PM | Dec 07 03:35:09 PM | Army | 11:45 AM PST | early_quote_preview |
-| 2026-12-12 | Navy vs. Army | spread | Army +1.5 | 51.2% | 0.52 | Dec 07 03:35:09 PM | Dec 07 03:35:09 PM | Army +1.5 | 11:45 AM PST | early_quote_preview |
-| 2026-12-12 | Navy vs. Army | total | Over 37.5 | 81.7% | 0.48 | Dec 07 03:35:09 PM | Dec 07 03:35:09 PM | Over 37.5 | 11:45 AM PST | early_quote_preview |
+| 2026-12-12 | Navy vs. Army | winner | Navy | 50.9% | 0.52 | Dec 07 03:37:13 PM | Dec 07 03:37:13 PM | Army | 11:45 AM PST | latest_pregame_primary_ridge · owner package qualification |
+| 2026-12-12 | Navy vs. Army | spread | Army +1.5 | 51.2% | 0.52 | Dec 07 03:37:13 PM | Dec 07 03:37:13 PM | Army +1.5 | 11:45 AM PST | latest_pregame_primary_ridge · owner package qualification |
+| 2026-12-12 | Navy vs. Army | total | Over 37.5 | 81.7% | 0.48 | Dec 07 03:37:14 PM | Dec 07 03:37:14 PM | Over 37.5 | 11:45 AM PST | latest_pregame_primary_ridge · owner package qualification |
 | 2026-12-13 | No scheduled FBS game | | | | | | | | | |
 | 2026-12-14 | No scheduled FBS game | | | | | | | | | |
 
