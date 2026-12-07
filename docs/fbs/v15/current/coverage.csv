@@ -1,6 +1,6 @@
 competition,kind,evidence_level,completed,selected,unresolved,proven_no_pair,pending,target_id,graded,correct,wrong,matched_n,matched_model_correct,matched_market_correct,direct,fallback,missing,as_issued,late_issues,replays,trials,additional_correct_for_70
 FBS,winner,established,901,901,0,0,48,FBS_NATIVE_WINNER_SETTLEMENT_NO_PRICE_R1,901,670,231,780,558,591,901,0,0,0,0,901,1,0
 FBS,spread,certified,901,613,288,0,48,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,613,309,304,613,309,309,613,0,0,0,0,613,1,121
-FBS,total,certified,901,557,344,0,48,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,557,257,300,557,257,270,557,0,0,0,0,557,1,133
+FBS,total,certified,901,558,343,0,48,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,558,257,301,558,257,270,558,0,0,0,0,558,1,134
 FBS,spread,observed,901,892,9,0,48,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,892,443,449,892,443,453,892,0,0,0,0,892,1,182
-FBS,total,observed,901,891,10,0,48,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,891,422,469,891,422,444,891,0,0,0,0,891,1,202
+FBS,total,observed,901,892,9,0,48,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,892,422,470,892,422,444,892,0,0,0,0,892,1,203
