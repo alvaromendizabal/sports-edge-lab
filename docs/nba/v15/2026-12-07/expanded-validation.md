@@ -43,3 +43,7 @@ In the held-pick tables, each policy column encodes YES or NO as y or n. D ident
 ## Later FBS registrations
 
 Two FBS records followed the 70-row production intake and the NBA score-tail entry. The NBA receiver tested the new direct-only FBS family voting rule on 92,790 archived choices. Raw-family unanimity reached **198/336 observed totals** against **189/336** for Kalshi, with 91 direct and 245 fallback calls. The second FBS record uses bowl and playoff scoring histories and a football incumbent. The registered regular-season NBA target has no matching postseason cohort. All 73 incoming entries now have individual dispositions. [Direct-family votes and scores](direct-family-vote.md) · [Current donor inventory](current-donor-review.json) · [Six previously partial or missing methods and their exact input gaps](remaining-donor-inputs.json)
+
+## Remaining transfer inputs
+
+Six registrations received a source-level review of their target and input clocks. The four partial and two missing-input dispositions remain. The original football model probabilities shared zero NBA games, tickers or target seals. [Row-by-row inputs and source hashes](remaining-donor-inputs.json)

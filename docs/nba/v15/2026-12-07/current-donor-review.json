@@ -30,5 +30,12 @@
     },
     "registry_scope": "70 incoming rows, before the current-run appendices",
     "pending_individual_review": 0
+  },
+  "subsequent_public_registry": {
+    "records": 74,
+    "sha256": "cc103bf51f60e8aa2dec959935c6a278ce4ec472032ebaf343517d6e0596f2b4",
+    "new_local_result_id": "NBA_V15_FBS_DIRECT_FAMILY_VOTE_B101_R1_VALIDATION_336",
+    "new_local_registration": "direct-family-vote-registration.json",
+    "public_commit": "2302072f568702d214ac99c8b796dd4a8b3ea053"
   }
 }

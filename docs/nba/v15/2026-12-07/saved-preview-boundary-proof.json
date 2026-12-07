@@ -1,0 +1,36 @@
+{
+  "return_parent_sha256": "ee99f82a1174795005a313e6a1696e08cc3665d83a513f17110863c78e3154b3",
+  "qualified_candidate_sha256": "d4f8495844411e6682a944de2830013b619abf5f3bb6a1850ede198b07732bc6",
+  "fixture": "0022601212",
+  "previous_error": "NameError: name 'cdf_price' is not defined",
+  "independent_held_cdf_values": [
+    {
+      "game_id": "0022601212",
+      "asof_utc": "2026-12-07T23:00:00+00:00",
+      "p_home": 0.3991731809981962
+    },
+    {
+      "game_id": "0022601212",
+      "asof_utc": "2026-12-07T23:45:00+00:00",
+      "p_home": 0.3991731809981962
+    },
+    {
+      "game_id": "0022601213",
+      "asof_utc": "2026-12-07T23:45:00+00:00",
+      "p_home": 0.6862354842571532
+    },
+    {
+      "game_id": "0022601212",
+      "asof_utc": "2026-12-07T23:59:59+00:00",
+      "p_home": 0.3991731809981962
+    },
+    {
+      "game_id": "0022601213",
+      "asof_utc": "2026-12-07T23:59:59+00:00",
+      "p_home": 0.6862354842571532
+    }
+  ],
+  "exact_activation_utc": "2026-12-07T23:00:00Z",
+  "just_before_utc": "2026-12-07T22:59:59.999999Z",
+  "probe_sha256": "a495abd076e358efe12fda27607f728363dca168e032643aa33f48867e9d7367"
+}

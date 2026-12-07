@@ -75,7 +75,9 @@ Two Huber spread variants had original pre-cutoff conditional picks on ten uniqu
 
 ## What the transfer tests found
 
-Two FBS records followed the 70-row production intake and the NBA score-tail entry. The NBA receiver tested the new direct-only FBS family voting rule on 92,790 archived choices. Raw-family unanimity reached **198/336 observed totals** against **189/336** for Kalshi, with 91 direct and 245 fallback calls. The second FBS record uses bowl and playoff scoring histories and a football incumbent. The registered regular-season NBA target has no matching postseason cohort. All 73 incoming entries now have individual dispositions. [Direct-family votes and scores](direct-family-vote.md) · [Current donor inventory](current-donor-review.json) · [Six previously partial or missing methods and their exact input gaps](remaining-donor-inputs.json)
+The source audit verified the registrations and target bindings of the six remaining partial or missing entries. It checked 5,655 original football ridge probabilities against 5,158 eligible NBA target rows across 1,587 games. No game, native ticker or target seal matched. The audit names each missing input and the receiver tests already completed. Four related methods and two methods with missing inputs retain those dispositions. [Source-level evidence for each remaining method](remaining-donor-inputs.json) · [All 70 incoming registrations](current-donor-review.json)
+
+Two FBS records followed the 70-row production intake and the NBA score-tail entry. The NBA receiver tested the new direct-only FBS family voting rule on 92,790 archived choices. Raw-family unanimity reached **198/336 observed totals** against **189/336** for Kalshi, with 91 direct and 245 fallback calls. The second FBS record uses bowl and playoff scoring histories and a football incumbent. All 336 current NBA finals were regular-season games. The eight-day board contains 44 regular-season games and an NBA Cup championship placeholder. NBA playoff and Play-In histories have different competition rules and are recorded separately from the football donor. [FBS postseason registration](../../../fbs/v15/research/v165-validation/postseason/postseason-registration.json) All 73 incoming entries now have individual dispositions. [Direct-family votes and scores](direct-family-vote.md) · [Current donor inventory](current-donor-review.json) · [Six previously partial or missing methods and their exact input gaps](remaining-donor-inputs.json)
 
 A rule imported from NCAA women’s basketball through NFL and FBS uses Kalshi when the forecast falls within two points of the strike. Applied to the saved NBA distributions, it improved spreads from 160 to 167 correct and totals from 165 to 176 correct on the same 336 games. The totals change corrected 24 misses and lost 13 correct calls. The gain over the original model was 3.3 percentage points (paired date-block 95% interval +0.6 to +6.2). Kalshi still had 13 more correct total calls. [Saved-distribution registration](cdf-gate-registration.json) · [Paired results](cdf-gate-results.csv)
 
@@ -107,24 +109,30 @@ At 3:00 p.m. Pacific, the signed Miami–Indiana score distributions reached the
 
 ## Owner release and progress
 
-The qualified owner shows **5 stages and 23 substages**. The opening screen lists every substage. Each live line shows completed and remaining work with its own unit. Researchers can see, for example, how many of 63 donor entries were checked, how many of 5,808 archived model ledgers were read, and how many of 134 files were verified. The eight-day board has 45 fixtures and the scan across both windows has 89 unique fixtures. The completion footer separately reports all 23 substages and verifies the final progress journal. [Actual cold qualification terminal](qualification-terminal.txt) · [Qualification manifest and per-study totals](release-qualification.json)
+At **23:00 UTC**, a saved Miami–Indiana Huber score forecast became eligible. The previous executable reached a missing pricing function when the forecast first entered the pregame preview. The successor imports that function and prices each stored score distribution on its actual eligibility clock. The boundary regression reproduces the predecessor exception, rejects the saved forecast one microsecond early and reproduces its held probabilities at and after the boundary. [Exact forecast-boundary regression](saved-preview-boundary-proof.json) · [First issued sides after the transition](pregame-history/2302z/forecast-transition.json)
+
+The qualified owner shows **5 stages and 24 substages** from start to finish. The owner validates 73 pinned incoming transfer records offline. It also recognizes the published NBA family-vote result on its next connected read. A live line displays completed work, its denominator and unit, percentage, remaining work and active operations. It counts both pregame windows, reused fixtures, historical model ledgers, weekly fits and published files. Each stage reports global progress as it closes. The cold terminal includes its own later test observations. The public forecast editions retain their independent original issue clocks. [Actual cold qualification terminal](qualification-terminal.txt) · [Qualification and per-study results](release-qualification.json)
 
 | Stage | Substages | Work shown |
 |---|---:|---|
-| 1. Recover the owner and issue picks | 6 | Release, source recovery, owner state, schedule, quote and price pregame markets, save boards |
-| 2. Build exact T−15 ledgers | 3 | Native cutoff books, original issues and fixture ledgers |
-| 3. Reprice and validate | 3 | Original declarations, matched grades and scientific checkpoints |
-| 4. Validate research and cross-project strategies | 7 | Donor catalog, registered challengers, saved model and feature review, model pairs, neighboring strikes, team-scoring tails and final reporting |
-| 5. Archive and publish | 4 | Native source archive, verified return files, durable manifest and GitHub readback |
+| 1. Recover and issue picks | 6 | Release, verified recovery, state, schedule, native pregame pricing and board publication |
+| 2. Build exact T−15 ledgers | 3 | Cutoff books, original publications and fixture ledgers |
+| 3. Reprice and validate | 3 | Original declarations, matched grades and checkpoints |
+| 4. Evaluate saved research and donor strategies | 8 | Donor catalog, registered challengers, saved research, model pairs and direct-only family voting, neighboring strikes, team-score policies, earlier-season selections and final scorecards |
+| 5. Archive and publish | 4 | Source archive, verified return files, durable manifest and GitHub readback |
 
-The SageMaker qualification reconstructed **134/134 files in each of three runs**. Cold took 87.559 seconds, warm 39.063 seconds and the interrupted/resumed qualification 56.143 seconds. Each completed all 23 substages. Warm reused 5,808 historical ledgers with zero new weekly fits. Seven fixed-clock checks passed. The qualified ee99 production owner completed at 2:42 p.m. Pacific and published all 26 public files. [2:41 p.m. owner-run archive](../owner-runs/20261207T224131.344366Z-85094f/README.md) · [Public file readback](space-publication.json)
+The historical selection cache now identifies identical parsed data even when an upstream CSV lists the same columns in another order. A changed field still invalidates the corresponding result. [Cache regression and all six byte-matched outputs](saved-research-cache-check.json)
 
-Run this in the NBA SageMaker Space to start the qualified release. The command verifies the versioned launcher, which verifies the executable before starting.
+The qualification additionally verified all 30 direct-family voting scope caches and the 14 cross-family historical selection scopes. Cold and warm direct-family scorecards and all 30,930 ballots matched byte-for-byte. [All family votes and comparisons](direct-family-vote.md)
+
+SageMaker verified **149/149 files and 24/24 substages** in each qualification. Cold took 101.657 seconds, warm 41.656 seconds and the interrupted/resumed run 64.164 seconds. Seven fixed-clock tests and the saved-score boundary probes passed. The 23:02 board retains its actual source release 32cabcba0f05. The final launcher below also includes the family-vote study and fixes unnecessary historical cache recomputation. Each new production return can advance the dated picks and scorecard independently. Replaying an older return preserves newer boards and scorecards. Two isolated Git clones verified the exported files, nine rolling board paths and two scorecard files. An independent public readback also verified all 67 research-edition files and all 33 files in the 22:59 board update. [Publication readback and replay checks](publisher-readback-checks.json)
+
+The **22:41 UTC** production run is the latest user-launched main return. It completed all 23 substages in the previous executable and verified 134/134 files. Four additional original feature and model tables have been restored to its report from the signed return. [Production archive](../owner-runs/20261207T224131.344366Z-85094f/README.md) · [Supplemental file hashes](supplemental-production-files.json)
+
+Run the following command in the NBA SageMaker Space to launch the qualified owner. It verifies both the versioned launcher and its executable.
 
 ```bash
-cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' 55e299a1b74f3b87c8633ac304c7de53af8db0c159d5dfdc0cabd1b63ddd43e1 RUN_NBA_V15_ee99f82a1174.sh | sha256sum --check --strict - && ./RUN_NBA_V15_ee99f82a1174.sh
+cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' e1282c6b7065d3989020360f13b8c13599d52753b2fc0efbadeb33c79f2d99ac RUN_NBA_V15_d4f849584441.sh | sha256sum --check --strict - && ./RUN_NBA_V15_d4f849584441.sh
 ```
 
-The four original feature and model tables linked from the 22:41 report have been restored from the signed return. Each matches the archived SHA-256 digest and length. The original receipt and all 26 original public files remain intact. [Supplemental file hashes](supplemental-production-files.json)
-
-The owner prints human-readable progress by default. Pass `--log-format json` for structured events. [Exact verified versioned launcher](RUN_NBA_V15_ee99f82a1174.sh)
+[Exact verified launcher](RUN_NBA_V15_d4f849584441.sh) · [Machine-readable scorecard](owner-scorecard.json) · [All dated pregame publications](pregame-history/README.md)
