@@ -18,6 +18,10 @@ On weeks 5–13, after warmup, winners scored 84/126 against 88/126 for Kalshi, 
 
 [All 272 fixtures](all-fixtures.csv) · [Missing, pending and tied games by market](missing-games.csv) · [Today and the next seven days](upcoming.md) · [Matched validation tables, settings, uncertainty and fallback counts](validation.md) · [Phone-friendly scorecard](index.html) · [Earlier-season coverage](historical.md) · [Detroit–Atlanta selection and settlement](detroit-atlanta.md)
 
+## What the previously issued score forecasts picked
+
+Eleven December 6 finals had score forecasts saved before kickoff minus 15 minutes. Reconstructing their sides at the selected cutoff lines gave **7/11 winners, 3/11 spreads and 7/11 totals**. The matched market picked 7/11, 3/11 and 8/11. Seven distributions had been issued December 4 and four were updated on December 6 before the cutoff. Their side replays were published after settlement. These games also appear in the season count. [All matched results, direct and fallback](issued-forecast-validation.md) · [Game-level decisions and clocks](sunday-validation-games.csv)
+
 ## How the contract is chosen
 
 At scheduled kickoff minus exactly 900 seconds, rank native contracts by the smaller of the two reciprocal purchase asks, highest first. Next compare the larger payout, highest first, then the canonical ticker ascending. One spread and one total are selected independently with exact arithmetic and sealed before joining forecasts and outcomes. There is no price floor or cap. Each model and the shorter-payout control receives the identical contract. On equal asks the control chooses native NO.
