@@ -1,7 +1,7 @@
 <!-- NFL_V14_CURRENT -->
 ## NFL winner, spread and total validation
 
-The best observed records through 192 finals are **132/191 winners, 106/192 spreads and 107/192 totals**. The registered saved-forecast selection rule scored **125/191, 94/192 and 105/192**. Fourteen spread lines and seventeen total lines still have unresolved competing quotes. The December 6–13 board covers all 27 games, with native previews through 10:44 p.m. Pacific on December 6.
+The best observed records through 192 finals are **132/191 winners, 106/192 spreads and 107/192 totals**. The registered saved-forecast selection rule scored **125/191, 94/192 and 105/192**. Fourteen spread lines and seventeen total lines still have unresolved competing quotes. In the smaller 2025 validation sample, one football model scored 14/20 spreads and 15/21 totals on market-wide certified lines. The full 2025 season had 285 games. The December 6–13 board covers all 27 games, with native previews through 10:44 p.m. Pacific on December 6.
 
 [Validation and matched Kalshi comparisons](research/v15-validation-20261206-2244/README.md) · [Every weekly pick and cutoff](research/v15-validation-20261206-2244/weekly-picks.md) · [Frozen leader forecasts](research/v15-forecast-validation-20261206-2210/leader-previews.md) · [Fixture ledger](research/v15-validation-20261206-2244/season-fixtures.csv) · [Coverage gaps](research/v15-validation-20261206-2244/missing-games.csv)
 <!-- END_NFL_V14_CURRENT -->
