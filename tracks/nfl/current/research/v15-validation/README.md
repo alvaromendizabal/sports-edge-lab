@@ -1,5 +1,7 @@
 # NFL validation through December 7, 2026
 
+[Latest December 7 pregame issue](../v15-20261207-midday/latest-pregame.md) · [Registered weekly selector, coverage and matched validation](../v15-20261207-midday/README.md)
+
 The 10:52 a.m. Pacific owner return covers 192 completed games. The table compares each reported model with Kalshi on exactly the same games and contracts. Weeks were held out during evaluation. The 2026 season had already informed research design, so the policy rankings remain exploratory. No policy has proven best on an independent forward sample.
 
 | Market and contract evidence | Model | Model correct | Accuracy | Kalshi correct | Additional correct for 70% |
