@@ -1,0 +1,79 @@
+{
+  "latest_production_manifest_sha256": "1247d45f6bc743b8cdf65ebd320bd5f74dcb3ca98b1ec04f64c5912cabd4dda6",
+  "baseline_files_verified": 57,
+  "asserted_equal_base_outputs": {
+    "v15_policy_scores.csv": "1999eb15fe517b728cc76862fc063354d399587fd1ba42980bcac0e8f0210491",
+    "v15_total_direction_transfer.csv": "fd82c77262de0fcb4446d0902d3efc3ebb1093aa4bc7210248cf79ad1832ff59",
+    "v15_coverage_transfer.csv": "ac0547251da7f9ccd00938d684bb5c2cc4ac241d5454f1003e1f863cb2c77091",
+    "v15_current_leaders.csv": "9b783d87c1bf4b9538a1ed38c7fb8465d97ffe8a4b7a4134264ca9225d859f2e",
+    "v15_evaluation_target_seal.json": "9a9c4f2884c11265b4415a5e0d8ee1a1b4de16ac8109f76a14dbd5726390f795",
+    "v15_historical_ranking.json": "7bacc283974445723511fbe09279cba77b5e66002a4ae33dee92e300e164e550",
+    "historical/accuracy.csv": "263e282fe04fafc481c3d390a74b7226211f55c96a1a24b04757e3f9d0c5e75f",
+    "historical/coverage.csv": "2fa9cab14d360869293a8c8d99b7ad1e75555d5b8573eca82becd13bc4c192e7"
+  },
+  "unchanged_base_policy_rows": 54598,
+  "unchanged_as_issued_rows": 40,
+  "unchanged_prior_transfer_summaries": 58,
+  "unchanged_prior_transfer_decisions": 18869,
+  "additional_registered_settings": 1,
+  "additional_held_decisions": 5155,
+  "weekly_panels_verified": 178,
+  "latest_settlement_before_week_freeze_for_every_fit": true,
+  "settlement_clock_mutation": {
+    "affected_game_id": "0022600203",
+    "earlier_held_decisions_unchanged": 197,
+    "later_fit_seal_changed": true
+  },
+  "fresh_and_cached_tests": {
+    "full": {
+      "computed_utc": "2026-12-07T21:04:03.050247+00:00",
+      "decision_sha256": "1427ccd307d85fa43e8471ec3a99070c8e07e74002e27e99bf9a11486f6a6ebc",
+      "decisions": 24024,
+      "fitted_weekly_panels": 178,
+      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+      "new_fits": 178,
+      "new_tasks": 30,
+      "reused_fits": 0,
+      "reused_tasks": 0,
+      "scored_comparisons": 73,
+      "status": "completed_available_registered_comparisons",
+      "task_count": 30
+    },
+    "warm": {
+      "computed_utc": "2026-12-07T21:04:05.741151+00:00",
+      "decision_sha256": "1427ccd307d85fa43e8471ec3a99070c8e07e74002e27e99bf9a11486f6a6ebc",
+      "decisions": 24024,
+      "fitted_weekly_panels": 178,
+      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+      "new_fits": 0,
+      "new_tasks": 0,
+      "reused_fits": 178,
+      "reused_tasks": 30,
+      "scored_comparisons": 73,
+      "status": "completed_available_registered_comparisons",
+      "task_count": 30
+    },
+    "seven_fixture": {
+      "computed_utc": "2026-12-07T21:04:08.370095+00:00",
+      "decision_sha256": "2374140a77b46b08c2bac95d95e9d4561062abc30f0b69ce9da9a4b2c2618dff",
+      "decisions": 16107,
+      "fitted_weekly_panels": 148,
+      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+      "new_fits": 5,
+      "new_tasks": 10,
+      "reused_fits": 143,
+      "reused_tasks": 20,
+      "scored_comparisons": 73,
+      "status": "completed_available_registered_comparisons",
+      "task_count": 30
+    }
+  },
+  "source_sha256": {
+    "nba_weekly_logit.py": "aabe6c701cc0aad12ad9fd16c916283e1b07f9e64e9108c4db1193092d700845",
+    "nba_transfer_batch.py": "86959e1a4bb409d5b75265860f0bd4befb3c719f31e7c0a667ea7b7251b3a090",
+    "assets/transfer_registrations/weekly_logit.json": "6ef43ea3edf7357c2add38e314c5a858f332d21eea76e9e8ad8596d204be8e89"
+  }
+}

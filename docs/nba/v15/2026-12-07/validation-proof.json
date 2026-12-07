@@ -47,6 +47,34 @@
   },
   "first_2026_27_due": "2026-10-20T18:45:00Z",
   "production_return": {
+    "run_id": "20261207T205758.905124Z-f1a468",
+    "started_at_utc": "2026-12-07T20:57:58.905094Z",
+    "manifest_sha256": "1247d45f6bc743b8cdf65ebd320bd5f74dcb3ca98b1ec04f64c5912cabd4dda6",
+    "status": "partial_science_verified",
+    "files": 57,
+    "package_sha256": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
+    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+    "replayed_at_utc": "2026-12-07T20:58:10.704151Z",
+    "policy_rows": 54598,
+    "fixture_tasks": {
+      "new": 0,
+      "reused": 336,
+      "total": 336
+    },
+    "verified_transfer_decisions": 18869,
+    "failed": 0,
+    "blocked": 0,
+    "execution": "completed_available_work",
+    "elapsed_seconds": 25.701
+  },
+  "latest_fixture_check": {
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207210946",
+    "observed_utc": "2026-12-07T21:09:52.138270+00:00",
+    "request_start_utc": "2026-12-07T21:09:46.875283+00:00",
+    "http_date": "Mon, 07 Dec 2026 21:09:51 GMT",
+    "sha256": "5acbe587c1583d994105e1a06c2ee4a37a691082ad099a92de28f7c8479fa823"
+  },
+  "production_return_2035": {
     "run_id": "20261207T203512.388595Z-1e41ee",
     "files": 40,
     "manifest_sha256": "f6fef8c0e7ffe3d17bdd673b1c5f328cd1fa7452fd84f062d68a86a5bbe70140",
@@ -59,12 +87,5 @@
     "compared_rows": 54598,
     "matched_original_issue_rows": 40,
     "issue_clock_note": "The dated ledger retains its original publication and replay clocks. The 20:35 production computation matched side, probabilities, target, mode, grade and original pre-cutoff clocks."
-  },
-  "latest_fixture_check": {
-    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207205135",
-    "observed_utc": "2026-12-07T20:51:41.136574+00:00",
-    "request_start_utc": "2026-12-07T20:51:35.863909+00:00",
-    "http_date": "Mon, 07 Dec 2026 20:51:39 GMT",
-    "sha256": "5e80f15ad67d53fc571f728b7cbaf534c9326828b3ad13252d59449bbf69dfeb"
   }
 }

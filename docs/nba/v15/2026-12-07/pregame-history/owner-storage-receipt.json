@@ -9,7 +9,9 @@
       "server_last_modified_utc": "2026-12-07T20:50:35Z",
       "committed_upper_bound_utc": "2026-12-07T20:50:36Z",
       "verified_files": 12,
-      "manifest_sha256": "5fb50e3d3962043d17e0848989af6e9c79dd622328a294b39a32508ff2614f36"
+      "manifest_sha256": "5fb50e3d3962043d17e0848989af6e9c79dd622328a294b39a32508ff2614f36",
+      "production_pointer_sha256_before": "33cd8ea1640310e8c0ae87992cd67e1fe4dd4372ff90ae215f616da278739b2d",
+      "production_pointer_sha256_after": "33cd8ea1640310e8c0ae87992cd67e1fe4dd4372ff90ae215f616da278739b2d"
     },
     {
       "version": "20:35 production owner snapshot",
@@ -24,7 +26,9 @@
       "server_last_modified_utc": "2026-12-07T20:50:36Z",
       "committed_upper_bound_utc": "2026-12-07T20:50:37Z",
       "verified_files": 12,
-      "manifest_sha256": "aa64262bcf65982b2941bb9f7958878636b718fa19bcf4355a60e1111cdf4e0c"
+      "manifest_sha256": "aa64262bcf65982b2941bb9f7958878636b718fa19bcf4355a60e1111cdf4e0c",
+      "production_pointer_sha256_before": "33cd8ea1640310e8c0ae87992cd67e1fe4dd4372ff90ae215f616da278739b2d",
+      "production_pointer_sha256_after": "33cd8ea1640310e8c0ae87992cd67e1fe4dd4372ff90ae215f616da278739b2d"
     },
     {
       "version": "20:51 final public snapshot",
@@ -33,9 +37,45 @@
       "server_last_modified_utc": "2026-12-07T20:53:43Z",
       "committed_upper_bound_utc": "2026-12-07T20:53:44Z",
       "verified_files": 12,
-      "manifest_sha256": "cbe4cb583c53ab75ea838cb028a7ecc21067afa1922c1b7c389c898d35f707bd"
+      "manifest_sha256": "cbe4cb583c53ab75ea838cb028a7ecc21067afa1922c1b7c389c898d35f707bd",
+      "production_pointer_sha256_before": "33cd8ea1640310e8c0ae87992cd67e1fe4dd4372ff90ae215f616da278739b2d",
+      "production_pointer_sha256_after": "33cd8ea1640310e8c0ae87992cd67e1fe4dd4372ff90ae215f616da278739b2d"
+    },
+    {
+      "version": "20:58 production owner snapshot",
+      "owner_started_utc": "2026-12-07T20:57:58.905094Z",
+      "source": "original immutable owner pregame publication",
+      "server_last_modified_utc": "2026-12-07T20:58:09Z",
+      "committed_upper_bound_utc": "2026-12-07T20:58:10Z",
+      "verified_files": 2,
+      "manifest_sha256": "b74cf468dfb4ff665e86dd4ef5d6e61018e405228da6b9e3d44835880235749c",
+      "pointer_operation": "advanced_by_production_owner"
+    },
+    {
+      "version": "21:00 public snapshot",
+      "board_generated_utc": "2026-12-07T21:00:34.597908Z",
+      "source": "verified official and native receipts, recorded selection terms and as-issued clocks",
+      "server_last_modified_utc": "2026-12-07T21:02:15Z",
+      "committed_upper_bound_utc": "2026-12-07T21:02:16Z",
+      "verified_files": 12,
+      "manifest_sha256": "94ba3908ff6b8f0ee857ac931f4549467c52075b53c767b383b2ac2e4749515a",
+      "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",
+      "production_pointer_sha256_after": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25"
+    },
+    {
+      "version": "21:09 public snapshot",
+      "board_generated_utc": "2026-12-07T21:09:53.328896Z",
+      "source": "verified official and native receipts, recorded selection terms and as-issued clocks",
+      "source_calculation_package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+      "server_last_modified_utc": "2026-12-07T21:10:37Z",
+      "committed_upper_bound_utc": "2026-12-07T21:10:38Z",
+      "verified_files": 12,
+      "manifest_sha256": "9bb7830369284e85e6957d22018048ac26a1b02f2f333ffb0fc5b595c6936c66",
+      "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",
+      "production_pointer_sha256_after": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25"
     }
   ],
-  "production_pointer_sha256_before": "33cd8ea1640310e8c0ae87992cd67e1fe4dd4372ff90ae215f616da278739b2d",
-  "production_pointer_sha256_after": "33cd8ea1640310e8c0ae87992cd67e1fe4dd4372ff90ae215f616da278739b2d"
+  "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",
+  "production_pointer_sha256_after": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",
+  "pointer_comparison_scope": "Pointer comparison covers each standalone import. The separately launched 20:58 production owner advanced the pregame pointer."
 }
