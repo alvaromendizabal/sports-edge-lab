@@ -15,3 +15,11 @@ The registered earlier-week policy scored **125/190 winners, 94/191 spreads and 
 A whole-menu best was proven on 177 spreads and 174 totals. Under this stricter standard the earlier-week policy scored 86/177 and 92/174, the team-effects challenger 95/177 and 84/174, and Kalshi 91/177 and 89/174. Each game retains one received target per market and evidence standard. These two evidence groups overlap.
 
 [Team-effects validation, uncertainty, gaps and fold evidence](team-validation.md) · [Full earlier-week validation](../v15-validation-20261206/validation.md) · [Direct previously issued forecasts](../v15-validation-20261206/issued-forecast-validation.md) · [Prior-season evidence](../v15-validation-20261206/historical.md)
+
+## Newly fitted challengers
+
+A bounded comparison fitted 99 earlier-week models across winners, spreads and totals. For each market, three predeclared settings were trained with fold-specific scaling. Settings for a held week were chosen only on still-earlier validation weeks. In weeks 5–13 the selected challengers scored 83/126 winners versus 88/126 for Kalshi, 65/127 observed spreads versus 64/127, and 68/127 totals versus 69/127. These denominators exclude the four-week warmup. [New-model validation and uncertainty](frontier-validation.md) · [All compared settings](frontier-trials.csv)
+
+## Independent 2025 validation
+
+The repaired historical source adapter verified two complete three-market fixtures, Dallas at Washington and Detroit at Minnesota. A model fitted only through 2024 scored **2/2 winners, 2/2 spreads and 0/2 totals**. The shorter-payout control scored **1/2, 2/2 and 1/2**. Both spread and total strikes were proven market-wide. The sample is two of 285 games; these six grades do not establish season-wide performance. The named series supplied no matched games in 2024. [Historical matched results, denominators and intervals](historical-backfill.json) · [Registered prior-season fixture/market queue](historical-backfill.csv)
