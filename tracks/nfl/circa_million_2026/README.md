@@ -1,5 +1,7 @@
 # 2026 NFL models vs. Circa Million VIII
 
+[Week 13 official lines and Week 14 contest deadline, December 6](./weeks-13-14-20261206.md)
+
 [N126 · Model decisions under five validation weights, held-out 2026 grades and Circa promotion tests](https://sports-edge-lab-nfl.alv-mendizabal.chatgpt.site/circa/n126/)
 
 [Current N125 full-season model leaders, bookmaker features, independent comparison venues and Circa cards](https://sports-edge-lab-nfl.alv-mendizabal.chatgpt.site/circa/n125/)
