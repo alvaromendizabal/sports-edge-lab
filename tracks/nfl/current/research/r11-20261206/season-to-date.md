@@ -12,3 +12,5 @@ The ledger now includes 187 completed regular-season games. It extends the 180-g
 [Full fixture ledger with coverage, picks, sources and grades](season-to-date-all-fixtures.csv) · [Full counts](season-to-date-stats.json) · [Original 180-game snapshot and target evidence](season-results.md)
 
 These retrospective results include selection on the 2026 outcomes. The four challengers were registered for future evaluation on December 6 at 3:56:51 p.m. Pacific. None of the grades above is credited as an as-issued prospective prediction.
+
+[Where the policies beat the market or missed](market-and-model-errors.md) · [Saved-model audit and additional Sunday spread replays](saved-family-recovery.md)
