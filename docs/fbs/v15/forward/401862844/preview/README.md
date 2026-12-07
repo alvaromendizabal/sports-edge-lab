@@ -4,9 +4,9 @@ Kickoff December 12 at 12:00 PM PST. Decision 11:45 AM PST. The football score d
 
 | Market | Pick | Model probability | YES / NO asks | Quote time (PT) |
 |---|---|---:|---|---|
-| winner | Navy | 50.9% | 0.5000 / 0.5100 | Dec 06 05:56:57 PM |
-| spread | Army +1.5 | 51.2% | 0.4800 / 0.5300 | Dec 06 05:57:14 PM |
-| total | Over 38.5 | 80.4% | 0.4800 / 0.5300 | Dec 06 05:57:27 PM |
+| winner | Navy | 50.9% | 0.5000 / 0.5100 | Dec 06 06:05:35 PM |
+| spread | Army +1.5 | 51.2% | 0.4800 / 0.5300 | Dec 06 06:05:36 PM |
+| total | Over 38.5 | 80.4% | 0.4800 / 0.5300 | Dec 06 06:05:36 PM |
 
 Each market uses its own verified native quote clock. The early preview is issued before the final T−15 menu is known.
 
