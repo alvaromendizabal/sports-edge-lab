@@ -17,9 +17,11 @@ The December 6 V15 return covers 6,085 announced men’s fixtures and 5,785 wome
 
 Select the contract with the highest lower payout at T−15. Each competition tracks 70% spread accuracy and 70% total accuracy separately.
 
-**NFL verified repair return · December 6, 2026.** [Current validation scorecard](tracks/nfl/current/research/v15-validation/validation.md) · [Nested challenger validation](tracks/nfl/current/research/v15-validation/frontier-validation.md) · [6:31 p.m. Pacific priced board](tracks/nfl/current/research/v15-validation/basis-weekly-picks.md) · [7:02 p.m. fresh preview rows](tracks/nfl/current/research/v15-validation/fresh-future-previews.csv) · [Earlier December 6 validation edition](tracks/nfl/current/research/v15-validation-20261206/README.md)
+**NFL verified 191-final edition · December 6, 2026.** [Current scorecard](tracks/nfl/current/research/v15-validation-191-20261206/README.md) · [Full-season fixture ledger](tracks/nfl/current/research/v15-validation-191-20261206/season-fixtures.csv) · [Weekly picks and cutoffs](tracks/nfl/current/research/v15-validation-191-20261206/weekly-picks.md) · [7:20 p.m. Pacific priced board](tracks/nfl/current/research/v15-validation-191-20261206/weekly-picks-1920.csv) · [Qualified release receipt](tracks/nfl/current/research/v15-validation-191-20261206/release-receipt.json)
 
-The fixed 191-game validation remains explicitly retrospective and selection-exposed; it is not independent prospective accuracy. Current files preserve held-week controls, registered team-effects, nested challenger aggregates, missing markets, original issue clocks and separate observed-versus-certified populations.
+The highest observed held-out policies graded **132/190 winners, 105/191 spreads and 106/191 totals**, versus matched shorter-payout controls of 129, 99 and 101 correct. These are retrospective, selection-exposed comparisons, not independent prospective accuracy. The registered earlier-week policy graded fewer correct—122/190, 91/191 and 94/191—and remains reported. Market-wide proof covers 177 spreads and 174 totals.
+
+The separately frozen 15-game forward cohort has zero settled grades. Future grades require the exact fixture, cutoff, ticker and signed terms recorded before settlement; [its public receipt](tracks/nfl/current/research/v15-validation-191-20261206/forward-receipt.json) exposes aggregate coverage without the private contract map. [Rolling repaired board](tracks/nfl/current/research/v15-validation/README.md) · [Earlier December 6 validation edition](tracks/nfl/current/research/v15-validation-20261206/README.md)
 <!-- /SHARED_V15_OWNER_PROTOCOL -->
 
 <!-- NBA_V15_CURRENT -->
