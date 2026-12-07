@@ -1,0 +1,12 @@
+{
+  "parent_verified_owner_manifest_sha256": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
+  "original_qualification_base": "d4f8495844411e6682a944de2830013b619abf5f3bb6a1850ede198b07732bc6",
+  "supplemental_source": "Native all-series enumeration, dual-receipt depth pricing and real issue clocks. Original supplemental code sealed alongside data and receipts.",
+  "full_native_original_manifest_sha256": "4126f7fa8db27bbc17e2db9db2f947e236e53edaab9c03ad68f52f20525c9d24",
+  "manifest_committed_upper_utc": "2026-12-07T23:45:02Z",
+  "board_issue_utc": "2026-12-07T23:41:06.891923+00:00",
+  "raw_files": "Immutable original SHA256-addressed S3 proof retained by the NBA owner.",
+  "new_named_board_picks": 35,
+  "positive_size_pairs": 1237,
+  "raw_depth_levels": 47589
+}

@@ -1,0 +1,24 @@
+{
+  "verified_legacy_and_depth": {
+    "earlier_original_market_page": 36,
+    "expanded_native_depth": 35,
+    "expanded_original_market_page": 1
+  },
+  "modified_evidence_rejected": {
+    "yes_ask": true,
+    "no_ask_size": true,
+    "no_label": true,
+    "event_ticker": true,
+    "ticker": true,
+    "quote_observed_utc": true,
+    "issued_at_utc": true,
+    "rules_primary": true,
+    "depth_receipt.url": true,
+    "terms_receipt.sha256": true,
+    "depth_receipt.sha256": true,
+    "terms_receipt.retrieved_at_utc": true
+  },
+  "zero_size_levels_ignored": true,
+  "depth_quoted_using_opposing_bids": true,
+  "scope": "Signed 23:28 baseline and 23:41 expanded pregame first-window issues."
+}

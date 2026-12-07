@@ -1,0 +1,344 @@
+{
+  "as_of": "2026-12-07 UTC",
+  "source": "Native unfiltered market listings, complete cursor exhaustion, compared individually to official event date, participating teams, contract payoff, native market linkage and settlement predicate.",
+  "coverage": {
+    "KXNBATOTALPRECISE": {
+      "native_contracts": 45064,
+      "economic_threshold_contracts": 45064,
+      "native_events_with_included_thresholds": 172,
+      "threshold_counts_by_listing_state": {
+        "active": 1572,
+        "finalized": 43492
+      },
+      "threshold_counts_by_terminal_margin": {},
+      "earliest_listing_created": "2026-11-12T17:56:55.030174Z",
+      "first_official_tip": "2026-11-13T00:00:00Z"
+    },
+    "KXNBAWINMARGIN": {
+      "native_contracts": 2736,
+      "bounded_margin_bins_excluded": 2052,
+      "economic_threshold_contracts": 684,
+      "native_events_with_included_thresholds": 342,
+      "threshold_counts_by_listing_state": {
+        "active": 12,
+        "finalized": 672
+      },
+      "threshold_counts_by_terminal_margin": {
+        "21 or more": 548,
+        "11 or more": 68,
+        "26 or more": 68
+      },
+      "earliest_listing_created": "2026-10-16T21:24:51.800188Z",
+      "first_official_tip": "2026-10-20T19:00:00Z"
+    },
+    "KXNBAGAMESPECIALS": {
+      "native_contracts": 27,
+      "native_events_with_included_thresholds": 0,
+      "threshold_counts_by_listing_state": {},
+      "threshold_counts_by_terminal_margin": {},
+      "earliest_listing_created": null,
+      "first_official_tip": null
+    }
+  },
+  "examples": [
+    {
+      "series": "KXNBATOTALPRECISE",
+      "ticker": "KXNBATOTALPRECISE-26DEC08SASMEM-361",
+      "event": "KXNBATOTALPRECISE-26DEC08SASMEM",
+      "rules_sha256": "2bd82e0aec1613c6a589efac9bf251b3326c0f33726f89fefd521fbaa59bfd4c",
+      "first_included_boundary": {},
+      "native_floor": 360.5,
+      "yes": "Over 360.5",
+      "no": "Under 360.5",
+      "terms_market_page_sha256": "9717fd94873ca9f775579795f40d2d7a37371f4ea7ef61e63e52bc5a7f63c012"
+    },
+    {
+      "series": "KXNBATOTALPRECISE",
+      "ticker": "KXNBATOTALPRECISE-26DEC08SASMEM-360",
+      "event": "KXNBATOTALPRECISE-26DEC08SASMEM",
+      "rules_sha256": "bd7e377d02107e82fcf96b208daec8f1fbbb9109d06687c054dbba2d1eb734a8",
+      "first_included_boundary": {},
+      "native_floor": 359.5,
+      "yes": "Over 359.5",
+      "no": "Under 359.5",
+      "terms_market_page_sha256": "9717fd94873ca9f775579795f40d2d7a37371f4ea7ef61e63e52bc5a7f63c012"
+    },
+    {
+      "series": "KXNBATOTALPRECISE",
+      "ticker": "KXNBATOTALPRECISE-26DEC08SASMEM-359",
+      "event": "KXNBATOTALPRECISE-26DEC08SASMEM",
+      "rules_sha256": "588e368163c1f287312b62596f2e89685c8005b4110a47f3214b9167bfdc82b1",
+      "first_included_boundary": {},
+      "native_floor": 358.5,
+      "yes": "Over 358.5",
+      "no": "Under 358.5",
+      "terms_market_page_sha256": "9717fd94873ca9f775579795f40d2d7a37371f4ea7ef61e63e52bc5a7f63c012"
+    },
+    {
+      "series": "KXNBAWINMARGIN",
+      "ticker": "KXNBAWINMARGIN-26DEC08SASMEM-SAS21PLUS",
+      "event": "KXNBAWINMARGIN-26DEC08SASMEM",
+      "rules_sha256": "1eaecf12bd31dbc23043ad2e65bf4e699bf13daba0888de7a3434241389db0d3",
+      "first_included_boundary": {
+        "Winning Margin": "21 or more",
+        "basketball_team": "ad36c3e8-4194-4e63-920f-7c50f46191a6"
+      },
+      "native_floor": null,
+      "yes": "San Antonio Spurs -20.5",
+      "no": "Memphis Grizzlies +20.5",
+      "terms_market_page_sha256": "893a734022e8a11aa294f0139a2af0396bd7c4e8315ed4ec7096af7877480c3a"
+    }
+  ],
+  "complete_public_page_fingerprints": [
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000",
+      "sha256": "9717fd94873ca9f775579795f40d2d7a37371f4ea7ef61e63e52bc5a7f63c012",
+      "http_date": "Mon, 07 Dec 2026 23:31:27 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgsIyefS2AYQsMzqChIjS1hOQkFUT1RBTFBSRUNJU0UtMjZERUMwN0JLTkNISS0xNDg",
+      "sha256": "27f5e6b8d45dfcce1e2b236133747541ad9be5c9bb4a94bf388c3507f8a9efb9",
+      "http_date": "Mon, 07 Dec 2026 23:31:30 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIt_my2AYQuMHM3AESI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDFJTkRDTEUtMzE4",
+      "sha256": "3a9ef1d3b1d5cd1d365a4db5072d339efd949866fd0a690130c6a2d54c8c5c65",
+      "http_date": "Mon, 07 Dec 2026 23:32:07 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI6fKt2AYQuJjXzwESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMzBCT1NEQUwtMTA0",
+      "sha256": "3c5b3aade6712ca52ecd67a39085ef649ec5001df52108d1afbe116319eab647",
+      "http_date": "Mon, 07 Dec 2026 23:32:11 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIy9at2AYQ-JuVsQISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMzBXQVNDSEEtMTUy",
+      "sha256": "54934faaddc82322db3cab3448be7b8cf85b5ca6933b311733cbf72bff8f50ce",
+      "http_date": "Mon, 07 Dec 2026 23:32:15 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIypeo2AYQ4OGDwQESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjlERU5UT1ItMjAw",
+      "sha256": "8278f3e0f20db085343077dfa3dba72b125cd2e0d348ef78d48cfdc9bcf0997c",
+      "http_date": "Mon, 07 Dec 2026 23:32:19 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIht-n2AYQyMveoAMSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjlCT1NTQVMtMjQ4",
+      "sha256": "da5a20b68dc8eb3aae43e0cc020964d2e01f8c425cf69b8266cd64c0e370253f",
+      "http_date": "Mon, 07 Dec 2026 23:32:23 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgsI09Om2AYQ8MSjYRIjS1hOQkFUT1RBTFBSRUNJU0UtMjZOT1YyOE9LQ01JTC0yOTY",
+      "sha256": "f500525e021a7db8c60399befc780d5351cb94b3d1de6c5f789529c055c13d36",
+      "http_date": "Mon, 07 Dec 2026 23:32:27 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI2tKm2AYQuPb9qgESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjdHU1dQT1ItMzQ0",
+      "sha256": "df71b47b2e0f9d663f4d20e496d3e773c48d498e19966c3ac6b27d049d715f7d",
+      "http_date": "Mon, 07 Dec 2026 23:32:35 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI_tGm2AYQyJafswESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjdMQUxTQVMtMTMw",
+      "sha256": "3837e665a72753d652463f2d5a76246044b9f6dbaab4b6cda7b868c6c994aa18",
+      "http_date": "Mon, 07 Dec 2026 23:32:39 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIhdGm2AYQiKGinAESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjdCS05UT1ItMTc4",
+      "sha256": "7980b4f41b81ca08fd2f858e0007a0efa90b7c45d2a1ec6cddc7aa400fa052f4",
+      "http_date": "Mon, 07 Dec 2026 23:32:44 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgsI9vuT2AYQ4NmSMhIjS1hOQkFUT1RBTFBSRUNJU0UtMjZOT1YyNVNBU1BPUi0yMjY",
+      "sha256": "774409089fb0b1fee14a1a7c0eb5e64577999447feabac131e5189c5d773dba9",
+      "http_date": "Mon, 07 Dec 2026 23:32:49 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgsIoajN2AYQsJW7BBIjS1hOQkFUT1RBTFBSRUNJU0UtMjZERUMwNkxBTE9LQy0xOTY",
+      "sha256": "4463c8d1fdd5025db8927284918b4e4f4257d217a0f55d20793738bbbd75d9af",
+      "http_date": "Mon, 07 Dec 2026 23:31:34 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI4MOT2AYQmOvTlwISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjVMQUNNRU0tMjc0",
+      "sha256": "c9757e9b2951aa58f61de5fa06d57f1e20947be1d640ff66f9fb211c2c303469",
+      "http_date": "Mon, 07 Dec 2026 23:32:53 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIn--S2AYQ8PHq6wESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjVNSUFQSEktMzIy",
+      "sha256": "d67837205950bde0a03a87e16d9741452fc748bc28bf8d668f248dd9fc96115c",
+      "http_date": "Mon, 07 Dec 2026 23:32:57 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwItYSO2AYQ-NGO1wISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjRERVRPUkwtMTA4",
+      "sha256": "eead0e799c71c8ed7dd51f8294abfadf3abb1992ec9b14223702a199c16eaf04",
+      "http_date": "Mon, 07 Dec 2026 23:33:02 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgsIu_2I2AYQwPHjAxIjS1hOQkFUT1RBTFBSRUNJU0UtMjZOT1YyM1BIWE5PUC0xNTY",
+      "sha256": "bc02d0d399c86fa33d9691cf012fcf181b41e34798763aeb586cdaee1d6878ad",
+      "http_date": "Mon, 07 Dec 2026 23:33:06 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIu--I2AYQ4Iay8wESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjNPS0NJTkQtMjA0",
+      "sha256": "075021c2a5a012142e95f7db1b4eeb3a90f5adbb3e7fcaeaeb296730013e49b7",
+      "http_date": "Mon, 07 Dec 2026 23:33:11 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI5NqD2AYQyKqSwAISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjJJTkROWUstMjUy",
+      "sha256": "ab5f9254ef004ce0a2b161d081b51f667c15fee7f5313b80ec58cdfdfb85b986",
+      "http_date": "Mon, 07 Dec 2026 23:33:16 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIrKKD2AYQmPOr3gESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjJPS0NNSUEtMzAw",
+      "sha256": "23c5775ebfb368562f78fd52607714b5cd034d4dc200036e83cf1307220f0dac",
+      "http_date": "Mon, 07 Dec 2026 23:33:19 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI4Lf-1wYQmK_K9AISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjFNRU1NSU4tMzQ4",
+      "sha256": "07c2bdaadc5d898d1e9b27c7ae8ce6f37074496b79a742a07ec5f99138d77bc2",
+      "http_date": "Mon, 07 Dec 2026 23:33:24 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgsIzvL81wYQmL__LxIjS1hOQkFUT1RBTFBSRUNJU0UtMjZOT1YyMU1JTFBISS0xMzQ",
+      "sha256": "9926c2b3170fca5d982f220173211c8a9ca7f48a9ab017511c117c36b4f82703",
+      "http_date": "Mon, 07 Dec 2026 23:33:28 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIz5T51wYQ4KWAmQMSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjBOT1BPS0MtMTgy",
+      "sha256": "254dbd6181174f840802a36b948a65b1a7e5ce5860dceea515279533160b52f8",
+      "http_date": "Mon, 07 Dec 2026 23:33:32 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIhPDM2AYQiKKxgwMSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDZNSUxVVEEtMjQ0",
+      "sha256": "de19353956a9cda206deca569464409465b807dfa09093f7bded72267d9552d4",
+      "http_date": "Mon, 07 Dec 2026 23:31:38 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI0Yb51wYQsKPb0wISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjBPUkxCS04tMjMw",
+      "sha256": "d67a470349e1d1061397103420abad3b8e50a6e315af18718098598563747dd9",
+      "http_date": "Mon, 07 Dec 2026 23:33:37 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI0fHz1wYQ6ISyugMSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTlOWUtNSU4tMjc4",
+      "sha256": "cfaf5a22dc94596675f7fb26adc3fd3568460c864fed9564b42de6a5505a0421",
+      "http_date": "Mon, 07 Dec 2026 23:33:42 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI1Ybv1wYQ4J-CnwESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMThVVEFMQUwtMzI2",
+      "sha256": "8e9caf3a661f8e17623a7fb3055fc0b4cf10574ba4169c68142f2e7df3367f58",
+      "http_date": "Mon, 07 Dec 2026 23:33:46 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIzM7u1wYQ6OjevAMSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMThERVROT1AtMTEy",
+      "sha256": "c1fe1fa20a5f7df62c8c5b6f191a7c5b6a0f1cafb74eb029ce9efdf0f9332957",
+      "http_date": "Mon, 07 Dec 2026 23:33:49 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIjcXu1wYQuND58gISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMThNSUxNSUEtMTYw",
+      "sha256": "7b255f0cd364bd8b211c70fc5f25846081b9ac81c81e1e7375e4af6deae76d10",
+      "http_date": "Mon, 07 Dec 2026 23:33:53 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI6fHp1wYQ0MST0gESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTdVVEFMQUMtMjA4",
+      "sha256": "bd73508c7d9c93c73fb68ef230ab3be2c4d1c3542fc18053f4e186f206cfd79d",
+      "http_date": "Mon, 07 Dec 2026 23:33:58 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI-aTk1wYQ-IG1xQISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTZQSFhERU4tMjU2",
+      "sha256": "494e31a5915e50e0dbebe180286691e37472387ca476a3074c7e65e274a328c8",
+      "http_date": "Mon, 07 Dec 2026 23:34:02 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIwPrj1wYQwObvlgISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTZQSElCS04tMzA0",
+      "sha256": "4ff2a88237e8061ad62cf1d2a6ff92ed96e695b59e6ac92ac3da097cf5981227",
+      "http_date": "Mon, 07 Dec 2026 23:34:07 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI04Hf1wYQoJum0gESI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTVPS0NTQUMtMzUy",
+      "sha256": "9a917ac2fb71d1cdcccb267ebe3701456e5d9c89f4d0452a90b03a666d7872c5",
+      "http_date": "Mon, 07 Dec 2026 23:34:11 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIv63e1wYQ0ImL9AISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTVOWUtUT1ItMTM4",
+      "sha256": "9bba71abaa4f9dec6444c1078e6f68587acd1c9d2aea50d17b0d0433d95c5cb2",
+      "http_date": "Mon, 07 Dec 2026 23:34:16 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI06jD2AYQmMaSlQISI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDRTQVNEQUwtMjky",
+      "sha256": "9c17f9df82fca031c637fab4ae511955004ee80c5c8f760b9f8378cd5c40d01d",
+      "http_date": "Mon, 07 Dec 2026 23:31:42 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIn_Xd1wYQ8NfFlgISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTVMQUxQSFgtMTg2",
+      "sha256": "88921490ce676b64ad314d5b54feba672429505001fb31eab1ae4289477964af",
+      "http_date": "Mon, 07 Dec 2026 23:34:20 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIu8LZ1wYQ-IewwwMSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTRERVRNSUEtMjM0",
+      "sha256": "b4745cad5f7fdba93630a547597a51d18215b1811203885f523dc7cad0ae243d",
+      "http_date": "Mon, 07 Dec 2026 23:34:24 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgsIg_zX1wYQkL-qRxIjS1hOQkFUT1RBTFBSRUNJU0UtMjZOT1YxM1BPUlNBQy0yODI",
+      "sha256": "99a4de48743b36fb512817d1d18299adb6b649d6e1559995318c0516e25550b8",
+      "http_date": "Mon, 07 Dec 2026 23:34:28 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI-fvX1wYQ6OeguAISI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTNBVExDSEktMzMw",
+      "sha256": "b395466efddaae11e9dbda44c3b7ddda837cd7a1104fe8db97823daf2760f61f",
+      "http_date": "Mon, 07 Dec 2026 23:34:32 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI8vvX1wYQqM2XtAMSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTNOWUtJTkQtMTE2",
+      "sha256": "8d49a7a7b58f349a934204b63cd39292807403d07f57f8da4b9edd133f4b8a95",
+      "http_date": "Mon, 07 Dec 2026 23:34:36 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgsI5_vX1wYQsNaxDhIjS1hOQkFUT1RBTFBSRUNJU0UtMjZOT1YxMkRFVFdBUy0xNjQ",
+      "sha256": "437e4bd6fa9321960a5bae5dca8a7f6b8e4cdd9c2af1317f1230e1aeb10a4826",
+      "http_date": "Mon, 07 Dec 2026 23:34:40 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIvc292AYQ0LO6swMSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDNXQVNNSUEtMzQw",
+      "sha256": "bf7790beef7cb0f2f3804af495f8e4cae5e62f850bac7cb151d159c3679317c5",
+      "http_date": "Mon, 07 Dec 2026 23:31:46 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwI57i42AYQ6PXgrwISI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDJUT1JTQVMtMTI2",
+      "sha256": "2cdcbcc484caff9dc396f7dccff09be3dade77e35e8ad5e4166c45b213f4d9d3",
+      "http_date": "Mon, 07 Dec 2026 23:31:49 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgsI4Li42AYQ6N6zDxIjS1hOQkFUT1RBTFBSRUNJU0UtMjZERUMwMk9STERBTC0xNzQ",
+      "sha256": "f6cd48d5721a3953921cc5a0341f3512c3c6cd16ca103349eeb38216b5cc682e",
+      "http_date": "Mon, 07 Dec 2026 23:31:55 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIoZy42AYQsMSs3wISI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDJNRU1ERVQtMjIy",
+      "sha256": "cf264ff63cb81a30ac56db90415daa277faa5c67324d96487973a55b59dbccbb",
+      "http_date": "Mon, 07 Dec 2026 23:31:59 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTALPRECISE&limit=1000&cursor=CgwIz6Oz2AYQkInLuQMSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDFUT1JIT1UtMjcw",
+      "sha256": "6cc01c821a2168084232463e4ea3d5080db3a1edf74d0e42c4ac0764ab8fcf7f",
+      "http_date": "Mon, 07 Dec 2026 23:32:03 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAWINMARGIN&limit=1000",
+      "sha256": "893a734022e8a11aa294f0139a2af0396bd7c4e8315ed4ec7096af7877480c3a",
+      "http_date": "Mon, 07 Dec 2026 23:31:27 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAWINMARGIN&limit=1000&cursor=CgwI4_3z1wYQwO2eyQMSJktYTkJBV0lOTUFSR0lOLTI2Tk9WMThIT1VJTkQtSE9VMTFUTzIw",
+      "sha256": "c01c3b3886f862125137a503fc7c19a687c5ab71d103007949d37fdb107260ab",
+      "http_date": "Mon, 07 Dec 2026 23:31:30 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAWINMARGIN&limit=1000&cursor=CgwIoo6f1wYQwNKwzAESJktYTkJBV0lOTUFSR0lOLTI2Tk9WMDJPS0NDTEUtQ0xFMTFUTzIw",
+      "sha256": "1b45747a0acce56170dbfa75eeba2dbc9d1b0c726800a7be7e02fc088409c6f2",
+      "http_date": "Mon, 07 Dec 2026 23:31:34 GMT"
+    },
+    {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAGAMESPECIALS&limit=1000",
+      "sha256": "555d2f4ca9dee6472a7b57f67f53c917f9c416ec210c74b4c545819dd0ab685d",
+      "http_date": "Mon, 07 Dec 2026 23:31:27 GMT"
+    }
+  ]
+}
