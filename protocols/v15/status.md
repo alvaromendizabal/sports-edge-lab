@@ -1,6 +1,6 @@
 # Starting evidence for the five competitions
 
-December 6, 2026, Pacific. The NFL snapshot already grades the new no-floor rule. Three previously verified men’s college basketball spreads have also been independently reconstructed under V15. FBS, NBA and both college basketball competitions have prior-target measurements and reusable forecasts. Their full-season V15 accuracy remains unmeasured in the records checked here. Snapshot denominators count completed fixtures as of the date shown. Each market keeps its own denominator.
+December 6, 2026, Pacific. The NFL snapshot already grades the new no-floor rule. Three previously verified men’s college basketball spreads have also been independently reconstructed under V15. FBS, NBA and both college basketball competitions have prior-target measurements and reusable forecasts. The following table records the starting snapshot. Bounded V15 regrades are documented below. Snapshot denominators count completed fixtures as of the date shown. Each market keeps its own denominator.
 
 | Competition and snapshot | Winner starting point | Spread starting point | Totals starting point | Today and next seven days |
 | --- | --- | --- | --- | --- |
@@ -17,3 +17,9 @@ The NFL shorter-payout control scored 99/191 spreads and 101/191 totals on the a
 The NBA Dec 5 numbers come from the owner's NBA_Dec05_Board.html, NBA_Dec05_Leaderboard.csv and NBA_Dec05_Seven_Day_Board.csv. Source note for reproducibility: the NBA GitHub season-accuracy files at this snapshot retain the older T−60 comparison. The archived role labels, times and denominators must survive migration to V15.
 
 [Expanded NFL saved-model regrade](evidence/nfl-saved-model-regrade.md) · [FBS certified V15 example](evidence/fbs-resolved-example.md)
+
+## Additional V15 evidence
+
+- FBS re-ranked 544 previously floor-positive spread menus and 365 total menus. The best entire-menu pair was proven on 541 spreads and 313 totals. Saved forecasts graded 283/538 spreads and 154/311 totals on the certified, identical-strike rows. These samples cover part of 901 finals. [FBS cohort accounting](evidence/fbs-retained-regrade.md)
+- NBA rechecked all seven formerly qualifying games. The market control got 4/7 on observed pairs and 3/6 when the entire-menu best was proven. Miami’s selected handicap moved from −12.5 to −11.5, requiring a new model inference for that strike. [NBA native recheck](evidence/nba-seven-spreads.md)
+- NCAA women certified six spreads formerly excluded by the floor. The saved-margin replay graded 3/6 and the matched market control 5/6. The other 1,934 finals remain outside the check. [Women’s no-floor results](evidence/ncaaw-check.md)

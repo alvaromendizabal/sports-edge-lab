@@ -21,3 +21,5 @@ Reopen the raw menus even for every old floor failure. December 5's older 1.86×
 ## Finish each execution
 
 Publish a dated GitHub scorecard with the official season denominator, proven-best counts, best-observed counts, games lacking paired asks, pending/void games, correct/wrong/graded, uncertainty and additional correct picks needed for 70%. Give a receipt-backed example for each market. For every upcoming game show the clock, named sides, model probabilities and issue status. Use time-stamped conditional forecasts before T−15 and attach the actual selected strikes when known. Verify the GitHub branch, commit and published bytes. Complete independent source, model, comparison and publication work while another queue is blocked. Return a resumable partial with the exact missing evidence and next NBA capture deadline where necessary. Respect the shared compute, time and concurrency ceilings. I launch the main research run after qualification.
+
+Use the [seven-game V15 recheck](../evidence/nba-seven-spreads.md). A prior qualifying Miami spread changed by one point under V15. Recover the saved distribution at the new strike before assigning a model grade.
