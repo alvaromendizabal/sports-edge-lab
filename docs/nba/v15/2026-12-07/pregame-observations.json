@@ -1,28 +1,28 @@
 {
   "official_schedule": {
-    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207210946",
-    "observed_utc": "2026-12-07T21:09:52.138270+00:00",
-    "request_start_utc": "2026-12-07T21:09:46.875283+00:00",
-    "http_date": "Mon, 07 Dec 2026 21:09:51 GMT",
-    "sha256": "5acbe587c1583d994105e1a06c2ee4a37a691082ad099a92de28f7c8479fa823"
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207211942",
+    "observed_utc": "2026-12-07T21:19:47.243941+00:00",
+    "request_start_utc": "2026-12-07T21:19:42.073101+00:00",
+    "http_date": "Mon, 07 Dec 2026 21:19:46 GMT",
+    "sha256": "bf1eea30d9ca6982aaf1c659a99f3cac94fd91317047ac62e1b2c9b98abdc8bf"
   },
   "native_series": {
     "winner": {
-      "server_date": "Mon, 07 Dec 2026 21:09:49 GMT",
-      "retrieved_at_utc": "2026-12-07T21:09:51.529954+00:00",
-      "sha256": "829b232527738de27368beea855d47b5e37732106b13c9734166602cfbd2f0aa",
+      "server_date": "Mon, 07 Dec 2026 21:19:40 GMT",
+      "retrieved_at_utc": "2026-12-07T21:19:46.442793+00:00",
+      "sha256": "98376b7f66fc5b4bc27f5d5e17c1163c62e09fdb962414cb3fc7ad3f7f6cfa6f",
       "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAGAME&status=open&limit=1000"
     },
     "spread": {
-      "server_date": "Mon, 07 Dec 2026 21:09:51 GMT",
-      "retrieved_at_utc": "2026-12-07T21:09:51.644351+00:00",
-      "sha256": "87e4c6c2d194ef62f99820e0de168e0369b2effe6c47bf082345efcd8efefafe",
+      "server_date": "Mon, 07 Dec 2026 21:19:32 GMT",
+      "retrieved_at_utc": "2026-12-07T21:19:46.544229+00:00",
+      "sha256": "8eb80f69a8fc6abdff74499a4b881806a37e5bd884f0e5a5e611c8befbf67b19",
       "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBASPREAD&status=open&limit=1000"
     },
     "total": {
-      "server_date": "Mon, 07 Dec 2026 21:09:37 GMT",
-      "retrieved_at_utc": "2026-12-07T21:09:51.536110+00:00",
-      "sha256": "5172c55df2d2b1b40ac7d7272028ff084f1b3de305541d6034e5ff97b4e98f69",
+      "server_date": "Mon, 07 Dec 2026 21:19:32 GMT",
+      "retrieved_at_utc": "2026-12-07T21:19:46.513002+00:00",
+      "sha256": "12eaff3b43fa079bf39d8f229335279bf97f36a04655b25f31e7e5f3d910242a",
       "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTAL&status=open&limit=1000"
     }
   },
@@ -33,5 +33,5 @@
   },
   "all_pages_exhausted": true,
   "source_policy": "Package 78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d. Existing signed score-law probability first; otherwise registered paired-score recipe using 336 earlier NBA official finals and the newest eligible score preview. Native selection precedes forecast and uses independent exact payout ranks. Home YES preferred for winner. Prices in dollars per contract before fees. Forecast and side issue clocks are distinct from publication and historical T-15.",
-  "board_generated_utc": "2026-12-07T21:09:53.328896+00:00"
+  "board_generated_utc": "2026-12-07T21:19:53.345544+00:00"
 }

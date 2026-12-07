@@ -73,9 +73,19 @@
       "manifest_sha256": "9bb7830369284e85e6957d22018048ac26a1b02f2f333ffb0fc5b595c6936c66",
       "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",
       "production_pointer_sha256_after": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25"
+    },
+    {
+      "version": "21:19 public snapshot",
+      "board_generated_utc": "2026-12-07T21:19:53.345544Z",
+      "source": "Original SHA-verified official and native receipts, selections and pre-tip issue clocks",
+      "source_calculation_package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+      "committed_upper_bound_utc": "2026-12-07T21:22:22Z",
+      "verified_files": 12,
+      "manifest_sha256": "6b4db2b8eaed7b9875d0f9503793c1954ca81f06f45d9792fe07999c143d6835",
+      "production_pointer_writes": 0
     }
   ],
   "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",
   "production_pointer_sha256_after": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",
-  "pointer_comparison_scope": "Pointer comparison covers each standalone import. The separately launched 20:58 production owner advanced the pregame pointer."
+  "pointer_comparison_scope": "Before/after pointer hashes previously recorded apply to each earlier standalone import. The 21:15 production execution advanced its own pointer. The 21:19 standalone import wrote no production pointers."
 }

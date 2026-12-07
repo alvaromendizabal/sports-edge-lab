@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "executable_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+  "parent_sha256": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
+  "clock_utc": "2026-12-07T21:19:53.345544+00:00",
+  "finished_utc": "2026-12-07T21:20:32.491314+00:00",
+  "real_window_fixtures": 45,
+  "following_week_fixtures": 55,
+  "official_finals": 336,
+  "market_picks": {
+    "winner": 24,
+    "spread": 6,
+    "total": 6
+  },
+  "public_rows_reconciled": 45,
+  "real_probability_checks": 36,
+  "guarded_before_tip": true,
+  "original_cutoff_guard": true,
+  "home_yes_identity": true,
+  "home_unexecutable_does_not_substitute_away": true,
+  "away_yes_if_home_absent": true,
+  "market_quote_shas": {
+    "GAME": "98376b7f66fc5b4bc27f5d5e17c1163c62e09fdb962414cb3fc7ad3f7f6cfa6f",
+    "SPREAD": "8eb80f69a8fc6abdff74499a4b881806a37e5bd884f0e5a5e611c8befbf67b19",
+    "TOTAL": "12eaff3b43fa079bf39d8f229335279bf97f36a04655b25f31e7e5f3d910242a"
+  },
+  "prior_archive_tests_passed": 7
+}

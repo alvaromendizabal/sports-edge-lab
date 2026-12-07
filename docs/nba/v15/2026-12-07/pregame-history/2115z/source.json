@@ -1,0 +1,144 @@
+{
+  "run_id": "20261207T211548.337467Z-f4d09b",
+  "started_at_utc": "2026-12-07T21:15:48.337444Z",
+  "package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+  "status": "completed_available_work_verified",
+  "target_id": "NBA_V15_OWNER_R1",
+  "return_manifest_sha256": "c0f8558b6edbe705fa45b5c39f161f60e91820fc7ce92f9a3afc6eb765efb178",
+  "return_verified_files": 61,
+  "pregame_manifest_sha256": "3a773d604257f126c750c425ef79b86906b167ee5c969a9dce6f95fde43aecf8",
+  "original_compressed_board_and_verified_export_hashes": {
+    "latest_pregame_board.jsonl.gz": "40739e99882e7b96a1f627c947461eb7082192b9608ff691175ba5d36ba9f04c",
+    "shareable/upcoming.csv": "2473d31174623d118b15c38a20f540d71eabe4a92df2ef0fa59c7ef753a99999",
+    "following_week_pregame_board.jsonl.gz": "19a8bd0bda03e372d6730dc28f7173f1f18f85d4bdb6fe1719370232d6bc6b93",
+    "shareable/following-week.csv": "ce15a2886738db55327866718855c5939e3515d29f86f29106a2e14e7eb75b44"
+  },
+  "season_fixtures": 1231,
+  "official_finals": 336,
+  "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+  "saved_policy_decisions": 54598,
+  "reprice": {
+    "input_id": "b5801e97fc9dd76ad92a99def1e6e9fb032cac1df1ec3691f9e111639bd7e158",
+    "new_fits": 0,
+    "original_replay_issue_utc": "2026-12-07T21:15:58.746214Z",
+    "reused": false
+  },
+  "research": {
+    "computed_utc": "2026-12-07T21:16:09.456739+00:00",
+    "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
+    "decisions": 24024,
+    "fitted_weekly_panels": 178,
+    "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+    "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+    "new_fits": 178,
+    "new_tasks": 30,
+    "reused_fits": 0,
+    "reused_tasks": 0,
+    "scored_comparisons": 73,
+    "status": "completed_available_registered_comparisons",
+    "task_count": 30
+  },
+  "original_previously_published_boards": {
+    "markets": [
+      {
+        "control_correct": 0,
+        "fixtures": 89,
+        "market": "spread",
+        "matched": 0,
+        "model_correct": 0,
+        "statuses": {
+          "awaiting_official_final": 6,
+          "no_issued_native_side": 83
+        },
+        "timing_lane": "exact_T15_certified"
+      },
+      {
+        "control_correct": 0,
+        "fixtures": 89,
+        "market": "spread",
+        "matched": 0,
+        "model_correct": 0,
+        "statuses": {
+          "awaiting_official_final": 6,
+          "no_issued_native_side": 83
+        },
+        "timing_lane": "exact_T15_observed"
+      },
+      {
+        "control_correct": 0,
+        "fixtures": 89,
+        "market": "spread",
+        "matched": 0,
+        "model_correct": 0,
+        "statuses": {
+          "awaiting_official_final": 6,
+          "no_issued_native_side": 83
+        },
+        "timing_lane": "latest_pregame"
+      },
+      {
+        "control_correct": 0,
+        "fixtures": 89,
+        "market": "total",
+        "matched": 0,
+        "model_correct": 0,
+        "statuses": {
+          "awaiting_official_final": 6,
+          "no_issued_native_side": 83
+        },
+        "timing_lane": "exact_T15_certified"
+      },
+      {
+        "control_correct": 0,
+        "fixtures": 89,
+        "market": "total",
+        "matched": 0,
+        "model_correct": 0,
+        "statuses": {
+          "awaiting_official_final": 6,
+          "no_issued_native_side": 83
+        },
+        "timing_lane": "exact_T15_observed"
+      },
+      {
+        "control_correct": 0,
+        "fixtures": 89,
+        "market": "total",
+        "matched": 0,
+        "model_correct": 0,
+        "statuses": {
+          "awaiting_official_final": 6,
+          "no_issued_native_side": 83
+        },
+        "timing_lane": "latest_pregame"
+      },
+      {
+        "control_correct": 0,
+        "fixtures": 89,
+        "market": "winner",
+        "matched": 0,
+        "model_correct": 0,
+        "statuses": {
+          "awaiting_official_final": 24,
+          "no_issued_native_side": 65
+        },
+        "timing_lane": "exact_T15_winner"
+      },
+      {
+        "control_correct": 0,
+        "fixtures": 89,
+        "market": "winner",
+        "matched": 0,
+        "model_correct": 0,
+        "statuses": {
+          "awaiting_official_final": 24,
+          "no_issued_native_side": 65
+        },
+        "timing_lane": "latest_pregame"
+      }
+    ],
+    "population": "one latest durable issue per game, market and timing lane",
+    "publications": 8,
+    "version_rows": 2136
+  }
+}

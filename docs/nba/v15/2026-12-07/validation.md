@@ -45,3 +45,7 @@ Two probability pools imported from FBS through NFL used the earlier performance
 The 12:35 p.m. Pacific owner return reproduced all 54,598 existing policy rows and preserved all 40 pre-cutoff declaration records over ten distinct games. The supplemental local batch produced 18,869 decision records and 58 season, population and method summaries. These counts include overlapping observed and certified sets. No estimator was refitted.
 
 The 12:58 p.m. return retained the same 336 finals and all 54,598 base policy rows. The subsequent weekly fit test adds 5,155 held-out decisions to the original 18,869 transfer decisions. The 73 resulting comparisons include separate observed and proven line populations. [Weekly correction validation](weekly-logit.md)
+
+## December 7 production verification
+
+The 1:15 p.m. Pacific owner verified all 61 files. Its 336 finals, 1,680 market-target records and 73 challenger comparisons reconciled to the linked public data. The subsequent weekly-policy study scored 180/336 observed spreads and 189/336 observed totals. Every total decision agreed with the control. [Production checks](production-return.json) · [Additional receipts](weekly-selector-validation.csv)
