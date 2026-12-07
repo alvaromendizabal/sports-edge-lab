@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "decisions_checked_certified": 5604,
+    "decisions_checked_observed": 5604,
+    "missing_rival_bounds_checked": 28795,
+    "exact_contracts_checked": 24791,
+    "selected_observed": 2536,
+    "selected_observed_below_former_floor": 551,
+    "selected_certified": 1602,
+    "selected_certified_below_former_floor": 220
+  },
+  "scope": "all archived 2024\u201326 FBS spread and total menus; distinct evidence lanes overlap. Recomputed exact reciprocal order, ticker tie-break, missing-rival bounds and T\u221215 states independently.",
+  "menu_sha256": "22b19c580576b861c023a489fe6f9d077dae501cebc6243953b4d27c308713d0",
+  "targets_sha256": "47bad28d01067e821b7c5448fd7c402ba216963857b75731cdb5f0233d5704b2",
+  "source_sha256": "0a176f6a2407a0c240c6dc9020f8c99d3d4cfab280c2ffbcdc47ae81fe99a362"
+}
