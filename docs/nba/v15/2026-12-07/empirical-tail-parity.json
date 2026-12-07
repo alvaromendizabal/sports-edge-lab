@@ -1,0 +1,10 @@
+{
+  "original_module_sha256": "962e6e7365ae68ad3988e691e0df778fe3cd4bfdbd180554d25a0721c8027a2d",
+  "source_function": "men_tail.build",
+  "graded_primary_rows": 1848,
+  "exact_picks_and_modes_reproduced": 1848,
+  "direct_probabilities_matched_at_original_six_decimals": 1743,
+  "owner_return_sha256": "6d00954c55373ff6da13c636eddabe29bb3b6619f3466b719518829ce4e16150",
+  "new_model_fits": 0,
+  "independent_forward_grades": 0
+}

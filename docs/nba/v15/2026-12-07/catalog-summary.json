@@ -1,0 +1,32 @@
+{
+  "commit": "7c66c12a5317f8e5b6756f22c8515923c3f9d920",
+  "source": "protocols/v15/transfer-ledger.jsonl",
+  "registry_git_blob_sha1": "2a9085332b530975a99b8437ebaa2f25a8987569",
+  "registry_sha256": "952547aa8f1af20840937e3ce738621c27f2ec2fe68b0a09a12e644c8cb678ec",
+  "registry_records": 63,
+  "counts": {
+    "target_source_audit": 12,
+    "nba_method_evaluated": 30,
+    "related_method_only": 13,
+    "missing_required_inputs": 2,
+    "donor_specific_design": 3,
+    "nba_repricing_operation": 2,
+    "implementation_reference": 1
+  },
+  "repository_paths": 883,
+  "repository_prefixes": [
+    "docs/nba",
+    "tracks/nba",
+    "examples/nba_branch",
+    "protocols/v15/nba"
+  ],
+  "path_categories": {
+    "publication_or_handoff": 76,
+    "other_tracked_artifact": 589,
+    "named_research_or_model_artifact": 44,
+    "fixture_market_or_scoring_artifact": 73,
+    "code_or_test": 99,
+    "owner_protocol": 2
+  },
+  "scope": "Every ledger entry present at the production publication commit. Local validation means that the named receiving procedure was evaluated with NBA inputs. Source audit, candidate-level tests, partial analogues, donor-only designs and implementation wrappers are reported separately. Path inventory enumerates named tracked files at this commit, including historical owner publications. It does not imply runnable model binaries, archived data access, or an evaluation of every file."
+}

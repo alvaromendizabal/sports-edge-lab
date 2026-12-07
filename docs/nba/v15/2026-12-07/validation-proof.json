@@ -47,6 +47,162 @@
   },
   "first_2026_27_due": "2026-10-20T18:45:00Z",
   "production_return": {
+    "run_id": "20261207T215654.923420Z-522e8f",
+    "started_at_utc": "2026-12-07T21:56:54.923400Z",
+    "original_pregame_manifest_sha256": "0d1671ea2bc3516084aeee944e2431645b1c9da6a7fc14eee3afc96e585dcbab",
+    "production_manifest_sha256": "6d00954c55373ff6da13c636eddabe29bb3b6619f3466b719518829ce4e16150",
+    "package_sha256": "66ae1652f4b36162bf2e1fb5fe9657903d7c278cdcee932458f1fe2df33b1585",
+    "production_files": 72,
+    "production_shareable_hashes": {
+      "upcoming": "2a8117163ecc92f33bbf6d74050179f15abff8d959feeaaf42919f8524a03d41",
+      "following-week": "642635ca2c5cbb05155995403e51637cc1726cbc6df7ae8ef5e1b9847adf754e"
+    },
+    "original_boards": {
+      "latest_pregame_board.jsonl.gz": "1378694d003b22fa21ecb44a85f398aa90bd0a283da2e403205fc016d1136334",
+      "following_week_pregame_board.jsonl.gz": "08721d640d35693fc0c3189ffa639315e4a12e11fb2433cb6de0b4c3f9237528"
+    },
+    "status": "completed_available_work_verified",
+    "season_fixtures": 1231,
+    "official_finals": 336,
+    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+    "saved_policy_decisions": 54598,
+    "repricing": {
+      "input_id": "b5801e97fc9dd76ad92a99def1e6e9fb032cac1df1ec3691f9e111639bd7e158",
+      "new_fits": 0,
+      "original_replay_issue_utc": "2026-12-07T21:15:58.746214Z",
+      "reused": true
+    },
+    "research_tasks": {
+      "score_transport": 12,
+      "weekly_selector": 12
+    },
+    "progress": {
+      "events": 133,
+      "journal_sha256": "2a1a5117266bdd6f4f785c014af8dda62dbc1283b6eba87ee7f6fc5eeda4a4e2",
+      "exit_code": 0,
+      "stages_complete": 5,
+      "steps_complete": 18,
+      "blocked": 0,
+      "deferred": 0,
+      "failed": 0,
+      "elapsed_seconds": 88.088,
+      "exit_status": "completed"
+    },
+    "publication": {
+      "commit": "7c66c12a5317f8e5b6756f22c8515923c3f9d920",
+      "status": "github_readback_verified",
+      "files_verified": 11
+    },
+    "research": {
+      "computed_utc": "2026-12-07T21:57:10.582214+00:00",
+      "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
+      "decisions": 24024,
+      "fitted_weekly_panels": 178,
+      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+      "new_fits": 0,
+      "new_tasks": 15,
+      "reused_fits": 178,
+      "reused_tasks": 15,
+      "score_transport": {
+        "decisions": 11073,
+        "experiment": "NBA_V15_FBS_HELD_WEEK_SCORE_TRANSPORT_R1",
+        "independent_issues": 0,
+        "registered_settings": 3,
+        "reused_tasks": 0,
+        "scored_comparisons": 36,
+        "selection_exposed": true,
+        "task_count": 12,
+        "weekly_freezes": 40
+      },
+      "scored_comparisons": 73,
+      "status": "completed_available_registered_comparisons",
+      "task_count": 30,
+      "weekly_selector": {
+        "decisions": 3691,
+        "method": "ncaa_earlier_settled_weekly",
+        "reused_tasks": 12,
+        "selection_exposed": true,
+        "task_count": 12,
+        "weekly_freezes": 153
+      }
+    },
+    "return_publication_state": "github_readback_verified"
+  },
+  "latest_fixture_check": {
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207215947",
+    "observed_utc": "2026-12-07T21:59:58.278901+00:00",
+    "request_start_utc": "2026-12-07T21:59:47.533280+00:00",
+    "http_date": "Mon, 07 Dec 2026 21:59:57 GMT",
+    "sha256": "5a315f8c0ba4ad3d342a4aef2ef142ddb5505ecf96afa78e7ae61e5152f13a50"
+  },
+  "production_return_2035": {
+    "run_id": "20261207T203512.388595Z-1e41ee",
+    "files": 40,
+    "manifest_sha256": "f6fef8c0e7ffe3d17bdd673b1c5f328cd1fa7452fd84f062d68a86a5bbe70140",
+    "started_at_utc": "2026-12-07T20:35:12.388565Z",
+    "status": "partial_science_verified",
+    "package_sha256": "9089e2d23e26451863ce7d84025aa0ace3b48b3607d19555c75793f2fceede78",
+    "replayed_at_utc": "2026-12-07T20:35:56.667642Z",
+    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+    "forecast_sha256": "1e3fd4bb8c0be072dd3d5ac1af906b77aa6f3debed08ff67ec9654dc7a3e9755",
+    "compared_rows": 54598,
+    "matched_original_issue_rows": 40,
+    "issue_clock_note": "The dated ledger retains its original publication and replay clocks. The 20:35 production computation matched side, probabilities, target, mode, grade and original pre-cutoff clocks."
+  },
+  "production_return_2058": {
+    "run_id": "20261207T205758.905124Z-f1a468",
+    "started_at_utc": "2026-12-07T20:57:58.905094Z",
+    "manifest_sha256": "1247d45f6bc743b8cdf65ebd320bd5f74dcb3ca98b1ec04f64c5912cabd4dda6",
+    "status": "partial_science_verified",
+    "files": 57,
+    "package_sha256": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
+    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+    "replayed_at_utc": "2026-12-07T20:58:10.704151Z",
+    "policy_rows": 54598,
+    "fixture_tasks": {
+      "new": 0,
+      "reused": 336,
+      "total": 336
+    },
+    "verified_transfer_decisions": 18869,
+    "failed": 0,
+    "blocked": 0,
+    "execution": "completed_available_work",
+    "elapsed_seconds": 25.701
+  },
+  "production_return_2115": {
+    "run_id": "20261207T211548.337467Z-f4d09b",
+    "started_at_utc": "2026-12-07T21:15:48.337444Z",
+    "package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+    "status": "completed_available_work_verified",
+    "return_manifest_sha256": "c0f8558b6edbe705fa45b5c39f161f60e91820fc7ce92f9a3afc6eb765efb178",
+    "return_verified_files": 61,
+    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+    "saved_policy_decisions": 54598,
+    "reprice": {
+      "input_id": "b5801e97fc9dd76ad92a99def1e6e9fb032cac1df1ec3691f9e111639bd7e158",
+      "new_fits": 0,
+      "original_replay_issue_utc": "2026-12-07T21:15:58.746214Z",
+      "reused": false
+    },
+    "research": {
+      "computed_utc": "2026-12-07T21:16:09.456739+00:00",
+      "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
+      "decisions": 24024,
+      "fitted_weekly_panels": 178,
+      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+      "new_fits": 178,
+      "new_tasks": 30,
+      "reused_fits": 0,
+      "reused_tasks": 0,
+      "scored_comparisons": 73,
+      "status": "completed_available_registered_comparisons",
+      "task_count": 30
+    }
+  },
+  "production_return_2136": {
     "run_id": "20261207T213614.338870Z-f735fc",
     "started_at_utc": "2026-12-07T21:36:14.338849Z",
     "original_pregame_manifest_sha256": "2015d7e8f4b370f36fdbc3f5b426ebda1817b366f2d87557b134c534125e4acb",
@@ -202,78 +358,5 @@
       "exit_status": "completed"
     },
     "return_publication_state": "ready_for_connected_publisher"
-  },
-  "latest_fixture_check": {
-    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207215021",
-    "observed_utc": "2026-12-07T21:50:27.175567+00:00",
-    "request_start_utc": "2026-12-07T21:50:21.656982+00:00",
-    "http_date": "Mon, 07 Dec 2026 21:50:26 GMT",
-    "sha256": "02a3a60db89cf680fdae6bd83579d22843e43aff7934d25ec5bf8a7f47b20814"
-  },
-  "production_return_2035": {
-    "run_id": "20261207T203512.388595Z-1e41ee",
-    "files": 40,
-    "manifest_sha256": "f6fef8c0e7ffe3d17bdd673b1c5f328cd1fa7452fd84f062d68a86a5bbe70140",
-    "started_at_utc": "2026-12-07T20:35:12.388565Z",
-    "status": "partial_science_verified",
-    "package_sha256": "9089e2d23e26451863ce7d84025aa0ace3b48b3607d19555c75793f2fceede78",
-    "replayed_at_utc": "2026-12-07T20:35:56.667642Z",
-    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
-    "forecast_sha256": "1e3fd4bb8c0be072dd3d5ac1af906b77aa6f3debed08ff67ec9654dc7a3e9755",
-    "compared_rows": 54598,
-    "matched_original_issue_rows": 40,
-    "issue_clock_note": "The dated ledger retains its original publication and replay clocks. The 20:35 production computation matched side, probabilities, target, mode, grade and original pre-cutoff clocks."
-  },
-  "production_return_2058": {
-    "run_id": "20261207T205758.905124Z-f1a468",
-    "started_at_utc": "2026-12-07T20:57:58.905094Z",
-    "manifest_sha256": "1247d45f6bc743b8cdf65ebd320bd5f74dcb3ca98b1ec04f64c5912cabd4dda6",
-    "status": "partial_science_verified",
-    "files": 57,
-    "package_sha256": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
-    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
-    "replayed_at_utc": "2026-12-07T20:58:10.704151Z",
-    "policy_rows": 54598,
-    "fixture_tasks": {
-      "new": 0,
-      "reused": 336,
-      "total": 336
-    },
-    "verified_transfer_decisions": 18869,
-    "failed": 0,
-    "blocked": 0,
-    "execution": "completed_available_work",
-    "elapsed_seconds": 25.701
-  },
-  "production_return_2115": {
-    "run_id": "20261207T211548.337467Z-f4d09b",
-    "started_at_utc": "2026-12-07T21:15:48.337444Z",
-    "package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
-    "status": "completed_available_work_verified",
-    "return_manifest_sha256": "c0f8558b6edbe705fa45b5c39f161f60e91820fc7ce92f9a3afc6eb765efb178",
-    "return_verified_files": 61,
-    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
-    "saved_policy_decisions": 54598,
-    "reprice": {
-      "input_id": "b5801e97fc9dd76ad92a99def1e6e9fb032cac1df1ec3691f9e111639bd7e158",
-      "new_fits": 0,
-      "original_replay_issue_utc": "2026-12-07T21:15:58.746214Z",
-      "reused": false
-    },
-    "research": {
-      "computed_utc": "2026-12-07T21:16:09.456739+00:00",
-      "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
-      "decisions": 24024,
-      "fitted_weekly_panels": 178,
-      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
-      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
-      "new_fits": 178,
-      "new_tasks": 30,
-      "reused_fits": 0,
-      "reused_tasks": 0,
-      "scored_comparisons": 73,
-      "status": "completed_available_registered_comparisons",
-      "task_count": 30
-    }
   }
 }

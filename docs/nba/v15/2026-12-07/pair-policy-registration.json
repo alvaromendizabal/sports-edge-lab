@@ -1,0 +1,56 @@
+{
+  "study": "NBA_V15_SAVED_PAIRS_AND_NFL_AGREEMENT_R1",
+  "registered_utc": "2026-12-07T22:00:45.909242+00:00",
+  "source_owner_manifest": "6d00954c55373ff6da13c636eddabe29bb3b6619f3466b719518829ce4e16150",
+  "donor": "NFL_V15_TWO_MODEL_AGREEMENT_20261207_R1",
+  "donor_registration_sha256": "8d1edb2e4db03fd30f3d9d28a14684cfea4f857f2a58c31c4145840ce49dda75",
+  "score_laws": {
+    "margin": [
+      "catboost_2901b1f4",
+      "ridge_31ad878c",
+      "hist_gradient_boosting_c69b9a46",
+      "extra_trees_b6789cd8"
+    ],
+    "total": [
+      "hist_gradient_boosting_33e7c00f",
+      "ridge_6f65d7a8",
+      "hist_gradient_boosting_7ecb864f",
+      "ridge_de454da2"
+    ]
+  },
+  "input_rule": "Use all distinct pairs among the four saved signed forecast configurations with historical decision exports for this market. Use the native YES probability for the same winning or threshold contract, pair like transformations only. Require two direct pre-cutoff inputs. Use the shorter payout control otherwise.",
+  "variants": [
+    "raw",
+    "calibrated"
+  ],
+  "rules": [
+    "agreement",
+    "mean"
+  ],
+  "agreement": "Use the agreed YES/NO when both models agree, otherwise use the native shorter payout. Has no registered probability.",
+  "mean": "Use unweighted arithmetic mean of two native YES probabilities. An exact half chooses NO.",
+  "holdout": "Score each unchanged combination separately in 2024-25, 2025-26 and 2026-27 on all matched selected contracts. Rank only the two earlier seasons under the five registered season weights, comparing eligible direct methods and the fixed control. Report a one-season nominee when both-season selection lacks verified targets. Current leaderboard is exploratory.",
+  "component_ablation": "On identical contracts compare each pair decision with each of the two constituent models alone using its registered fallback. No new weight estimation or model fitting.",
+  "market_targets": [
+    "winner",
+    "spread observed",
+    "spread certified",
+    "total observed",
+    "total certified"
+  ],
+  "settings_per_population": 24,
+  "outcomes_used_to_choose_settings": false,
+  "current_design_exposed": true,
+  "independent_forward_grades": 0,
+  "historical_ties": "On identical weighted accuracy prefer the fixed control, then ascending policy ID. Require both years with graded common rows for a two-season nominee. Report every 50/50, 40/60, 30/70, 20/80 and 10/90 winner. Apply prior-only choice unchanged on current inputs.",
+  "model_ids": {
+    "2901b1f4": "2901b1f4f17f490e8b7347b6f8b934eb4717201189b6858bf54641469c06cf51",
+    "31ad878c": "31ad878c0ae84ad856339b04f105946af48b1aa15039870aa3129774cfdda803",
+    "c69b9a46": "c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb",
+    "b6789cd8": "b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed",
+    "33e7c00f": "33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa",
+    "6f65d7a8": "6f65d7a87955130af2bcf5fcb3d85700b5c33f67bdb96a682f89d57d96467632",
+    "7ecb864f": "7ecb864f64f472be97e179453ede20fb529b6d78869ed3b9a309b3506f80bb32",
+    "de454da2": "de454da2870a19c650584b87c5c0a8e3561f42fd1fce6917e4b181a48a8db17a"
+  }
+}

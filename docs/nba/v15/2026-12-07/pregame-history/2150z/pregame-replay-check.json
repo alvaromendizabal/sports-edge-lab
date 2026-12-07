@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "executable_sha256": "66ae1652f4b36162bf2e1fb5fe9657903d7c278cdcee932458f1fe2df33b1585",
+  "parent_sha256": "f6636c13028e3d2e5a5474f2f196fc22bf54d06e960a8d1c5bc1b6606656455d",
+  "clock_utc": "2026-12-07T21:50:28.367330+00:00",
+  "finished_utc": "2026-12-07T21:51:09.850514+00:00",
+  "real_window_fixtures": 45,
+  "following_week_fixtures": 55,
+  "official_finals": 336,
+  "market_picks": {
+    "winner": 24,
+    "spread": 6,
+    "total": 6
+  },
+  "public_rows_reconciled": 45,
+  "real_probability_checks": 36,
+  "guarded_before_tip": true,
+  "original_cutoff_guard": true,
+  "home_yes_identity": true,
+  "home_unexecutable_does_not_substitute_away": true,
+  "away_yes_if_home_absent": true,
+  "market_quote_shas": {
+    "GAME": "537ba45cb98821d91158c251dd34a5dd61f7795e5bc95ca518ac16b9a50a3ac5",
+    "SPREAD": "fb43b50de3b677a3c50eda14b9cf04d3bf2567bb1d1a0670c2b6d356c9116089",
+    "TOTAL": "0c845049f68e715d319017c63667d2f69e97ca0d201fa3c119447c065ac6273b"
+  },
+  "prior_archive_tests_passed": 7,
+  "clock_basis": "December 7 standalone native pregame issue, independently reproduced from receipts through both previous and successor owner executables."
+}
