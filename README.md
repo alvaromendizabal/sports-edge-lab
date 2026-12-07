@@ -63,11 +63,9 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 <!-- NBA_V15_CURRENT -->
 ## NBA · December 7 validation and pregame picks
 
-The current-season comparison covers **336 completed games**. The highest tested winner was **227/336**, observed spread **191/336** and observed total that changed Kalshi calls **184/336**. The shorter-payout control scored **223, 182 and 189** on those same fixtures. On market-wide proven contracts, the best receiving challengers scored **147/257 spreads** and **140/248 totals**, against 146/257 and 138/248. The strongest observed spread still needs 45 more correct calls for 70%. A market-matching total policy needs 47. Current-season selections are exposed. [All studies and prior-season validation](docs/nba/v15/2026-12-07/expanded-validation.md)
+Across **336 completed games**, the highest observed winner, spread and total results were **230/336**, **191/336** and **199/336**, against Kalshi’s **223, 182 and 189** on identical contracts. Winners and totals used recorded early forecasts on 110 games and the market fallback on 226. The spread used neighboring native strikes on all 336. On proven lines the highest results were **148/257 spreads** and **144/248 totals**, against 146 and 138. These selection-exposed observed spreads and totals still need 45 and 37 additional correct calls, respectively, to reach 70%. [Results, coverage and all model comparisons](docs/nba/v15/2026-12-07/README.md)
 
-The December 7–14 board covers 45 fixtures, with 44 winner forecasts. At 1:59 p.m. Pacific the market offered executable picks for 24 winners, 6 spreads and 6 totals. All four December 7 games have all three calls.
-
-[Validation and coverage](docs/nba/v15/2026-12-07/README.md) · [Dated picks and gaps](docs/nba/v15/2026-12-07/upcoming.md) · [Every completed game](docs/nba/v15/2026-12-07/completed-fixtures.csv) · [Latest verified owner run](docs/nba/v15/owner-runs/README.md)
+At **2:23:08 p.m. Pacific**, the December 7–14 board covered all 45 fixtures, with 44 named winner forecasts and executable picks on 24 winners, 6 spreads and 6 totals. All four December 7 games have all three calls. [Picks, timestamps and individual gaps](docs/nba/v15/2026-12-07/upcoming.md) · [Completed fixtures](docs/nba/v15/2026-12-07/completed-fixtures.csv) · [Verified owner archive](docs/nba/v15/owner-runs/README.md)
 <!-- /NBA_V15_CURRENT -->
 
 

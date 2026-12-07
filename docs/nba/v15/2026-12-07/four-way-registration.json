@@ -1,0 +1,15 @@
+{
+  "id": "NBA_V15_FBS_FOUR_WAY_R1",
+  "donor": "FBS_V15_EARLIER_SETTLED_FOUR_POLICY_SWITCH_R1",
+  "donor_registration_sha256": "65e0e395b64af0c7e42fde92835a3c3b31c82c3c2fc5d390bcadae84ccfda3fa",
+  "donor_code_sha256": "7c2c1c5d8978b4f00ef2b19cd48efe3de0c0017e7bebeae24ab3f775be806150",
+  "registered_utc": "2026-12-07T22:13:01.731000+00:00",
+  "candidate_order": [
+    "market",
+    "last_ten_point",
+    "last_ten_gate",
+    "nba_neighbors_only"
+  ],
+  "policy": "For each proof level and market, on Monday at 00:00 UTC rank four fixed NBA pathways using native outcomes strictly settled before the freeze, across all earlier weeks and earlier seasons, like the FBS rule. First candidate wins ties. Replay all three years' common contracts, report independent grades zero. No refits.",
+  "mode": "selection-exposed current-season retrospective replay"
+}
