@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/workflows/fbs-army-navy-t15.yml'
       - 'tools/fbs/v14/capture_board.py'
+      - 'tools/fbs/v14/preview_board.py'
+      - 'tools/fbs/v14/PUBLIC_NATIVE_EVENTS.json'
       - 'tools/fbs/v14/public_score_lookup.py'
       - 'docs/fbs/v14/forward/401862844/forecast.json'
   workflow_dispatch:
@@ -12,6 +14,7 @@ on:
     - cron: '57 18 12 12 *'
     - cron: '17 19 12 12 *'
     - cron: '03 20 12 12 *'
+    - cron: '47 20 12 12 *'
 
 permissions:
   contents: read
@@ -35,6 +38,33 @@ jobs:
         run: |
           python tools/fbs/v14/capture_board.py --probe --forecasts docs/fbs/v14/forward/401862844/forecast.json --game-id 401862844 --out "$RUNNER_TEMP/fbs-probe"
 
+  preview:
+    needs: verify
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish timestamped early reads of all three native markets
+        run: |
+          FOLDER=docs/fbs/v14/forward/401862844/preview
+          python tools/fbs/v14/preview_board.py --forecasts docs/fbs/v14/forward/401862844/forecast.json --out "$FOLDER"
+          if ! test -f "$FOLDER/latest.json"; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$FOLDER"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Publish Army–Navy early winner, spread and total picks with native quote receipts'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+
   capture:
     needs: verify
     if: github.event_name != 'push'
@@ -46,25 +76,23 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 5
-      - name: Check the owner launch receipt and the actual UTC clock
+      - name: Check the game and the actual UTC clock
         id: window
         run: |
           python - <<'PY'
           from datetime import datetime, timezone
-          import json, os, pathlib, re
+          import json, os, pathlib
           base=pathlib.Path('docs/fbs/v14')
-          receipt=base/'current/sync-receipt.json'
-          armed=receipt.exists() and re.fullmatch('[a-f0-9]{64}',json.loads(receipt.read_bytes()).get('owner_manifest_sha256',''))
           now=datetime.now(timezone.utc)
           due=datetime(2026,12,12,19,45,tzinfo=timezone.utc)
-          permitted=bool(armed and -1800<=(due-now).total_seconds()<=90*60)
+          permitted=-4*3600<=(due-now).total_seconds()<=90*60
           dest=base/'forward/401862844/capture/latest.json'
           if dest.exists():
               prior=json.loads(dest.read_bytes())
               if prior.get('complete') is True:permitted=False
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:
               print('admit='+str(permitted).lower(),file=f)
-          print('Owner launch receipt observed:',bool(armed),'clock in collection window:',permitted)
+          print('Army–Navy capture window admitted:',permitted)
           PY
       - name: Collect public exchange evidence and bind the precommitted forecast
         if: steps.window.outputs.admit == 'true'

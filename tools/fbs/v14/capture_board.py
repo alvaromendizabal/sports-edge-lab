@@ -279,6 +279,20 @@ def capture(root,g,kind,event,cut):
     except (ValueError,KeyError,OSError,TypeError) as err:
         return [dict(kind=lane,target_id=TARGETS[lane],game_id=g["game_id"],cutoff_utc=cut.isoformat(),status="unresolved",reason=str(err)[:240]) for lane in ([kind,"winner_unrestricted"] if kind=="winner" else [kind])],src.receipts
 
+def write_cutoff_board(root, doc):
+    lines = ["# Army–Navy cutoff results", "",
+             "Decision clock: December 12, 2026, 11:45 a.m. Pacific (19:45 UTC).",
+             "", "| Market | Status | Pick | Gross payout | Issued (UTC) |",
+             "|---|---|---|---:|---|"]
+    for kind in ("winner", "spread", "total", "winner_unrestricted"):
+        market = doc["targets"].get(kind, {})
+        pick = doc["picks"].get(kind, {})
+        payout = market.get("d_" + pick.get("side", "").lower(), "—")
+        lines.append(f"| {kind.replace('_', ' ')} | {pick.get('issue_category', market.get('status', 'unresolved'))} | {pick.get('pick', '—')} | {payout} | {pick.get('issued_utc', '—')} |")
+    lines.extend(["", "[Native menus, prices and immutable decision receipts](latest.json) · [Earlier picks](../preview/README.md)", ""])
+    atomic(root / "README.md", "\n".join(lines).encode())
+
+
 def main(argv=None):
     ap=argparse.ArgumentParser()
     ap.add_argument("--forecasts",type=Path,required=True)
@@ -306,7 +320,10 @@ def main(argv=None):
             if hash_bytes(gzip.decompress((root/"raw"/(h+".json.gz")).read_bytes()))!=h:raise ValueError("Prior exchange or schedule source receipt missing")
         for pick in previous["picks"].values():
             if (root/"records"/(hash_bytes(encode(pick))+".json")).read_bytes()!=encode(pick):raise ValueError("Prior immutable issue receipt missing")
-        if previous.get("complete"):print("Four verified market results already published");return
+        if previous.get("complete"):
+            write_cutoff_board(root, previous)
+            print("Four verified market results already published")
+            return
     schedule_check(src,g,now()<kick)
     if args.probe:
         counts={}
@@ -354,6 +371,7 @@ def main(argv=None):
         doc=dict(schema="fbs.public.native.capture.v1",game_id=args.game_id,home=g["home"],away=g["away"],cutoff_utc=cut.isoformat(),scheduled_start_utc=kick.isoformat(),complete=(len(carried)==4 and all(r["status"] in ("selected","proven_no_pair") for r in carried.values())),start_utc=previous.get("start_utc",observed_at_start.isoformat()),published_utc=now().isoformat(),forecast_sha256=hash_bytes(rb),precommitted_utc=g["score_precommitted_utc"],targets=carried,picks=issues,attempts=attempts,schedule_receipts=source_history+src.receipts,quote_receipts=proof)
         doc["report_sha256"]=record(root,doc)
         atomic(root/"latest.json",encode(doc))
+        write_cutoff_board(root, doc)
         if doc["complete"]:break
     print(json.dumps({k:r["status"] for k,r in carried.items()}))
 
