@@ -1,3 +1,3 @@
 # FBS owner runs
 
-[Verified production board at 2026-12-07T22:41:32.409189+00:00](42f91c669bfaf408619367000b8ab6880052f6be3c626ce8b408345e32c2bedf/README.md) · [File digests](42f91c669bfaf408619367000b8ab6880052f6be3c626ce8b408345e32c2bedf/receipt.json) · [Rolling pregame board](../forward/week.md)
+[Verified production board at 2026-12-07T23:22:48.782136+00:00](36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/README.md) · [File digests](36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/receipt.json) · [Picks for the next seven days](36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/next-seven-days.csv) · [Every forthcoming fixture](36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/all-upcoming.csv) · [Matched leaders](36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/season-leaders.json) · [Rolling pregame board](../forward/week.md)

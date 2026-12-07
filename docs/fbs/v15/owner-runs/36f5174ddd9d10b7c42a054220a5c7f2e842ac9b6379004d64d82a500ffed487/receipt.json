@@ -1,0 +1,60 @@
+{
+  "as_of_utc": "2026-12-07T23:22:48.782136+00:00",
+  "board_sha256": "f8d43f589c388d8a9f52f4486fd7c545598349cea4e1bfe77604b84922f1af35",
+  "files": {
+    "all-upcoming.csv": {
+      "bytes": 47487,
+      "sha256": "a9fca557334916271aca8a718124f84ba75715dc7ae22c50e2b22a84e0d5e8c6"
+    },
+    "coverage-gaps.csv.gz": {
+      "bytes": 54013,
+      "sha256": "0b2282d96f2b410ef0a011e6bb6e15efa4bd123bcd8b53e0483b6fb7569ad95e"
+    },
+    "coverage.csv": {
+      "bytes": 849,
+      "sha256": "a104f95e5426b80118787886ccc0515d35294fbeff9c2534efc39d9270685937"
+    },
+    "direct-vote-results.json": {
+      "bytes": 27989,
+      "sha256": "b94c21d9d23f003221824a0599fc52d716e97bbd3e5213746008e6f7772c2045"
+    },
+    "historical-regrade-summary.json": {
+      "bytes": 4046,
+      "sha256": "96a3c82010ee852af9814056b388c0b1a196d68b34d66e7fcc0f2ed3ea0beabe"
+    },
+    "native-tick-proof.json": {
+      "bytes": 245859,
+      "sha256": "97216401c5aa0ca3e0473869949f5d12d79feb93eb051499f42913124a5c6e75"
+    },
+    "next-seven-days.csv": {
+      "bytes": 1326,
+      "sha256": "41404e6ed8b3e3d94b561da146d5d2fffeb5c17c8216ab217a5b31f9b4cd3c85"
+    },
+    "rival-exclusions.json": {
+      "bytes": 302,
+      "sha256": "2766b3bfa830b1e2cb0f8691c16f2b3e246245316d44ce52f9036a67aded2049"
+    },
+    "rival-quote-gaps.csv.gz": {
+      "bytes": 78418,
+      "sha256": "dda108c291f638d8f54b5b896d803d0dc40fb98a08fa62281c54504d17c57192"
+    },
+    "season-leaders.json": {
+      "bytes": 1577,
+      "sha256": "80ee881ea0b809b15c96e0976f758be581104e0741a2a2964de18eadb74d8312"
+    },
+    "season.csv": {
+      "bytes": 447689,
+      "sha256": "64eb48427058e164a73f9ab05a20ea860959f89a28409bc2bdaca0224200241e"
+    },
+    "targets-and-picks.csv.gz": {
+      "bytes": 808706,
+      "sha256": "d6ad93de14cbbd77e5f4057f39bbe973ba484e857a768b64240b9cdf0a89c782"
+    },
+    "validation-headlines.csv": {
+      "bytes": 38374,
+      "sha256": "a42dd874f4773a22b59c905640a2c6e12ca6ef6ce8209b860088ba3cf1c8f901"
+    }
+  },
+  "manifest_sha256": "36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487",
+  "owner": "FBS"
+}
