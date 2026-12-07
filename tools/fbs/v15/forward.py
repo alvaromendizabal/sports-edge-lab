@@ -1,5 +1,6 @@
 """Apply V15 to the complete source menus captured by the existing FBS collector."""
 import argparse
+from decimal import Decimal
 from datetime import timedelta
 from fractions import Fraction
 import json
@@ -20,7 +21,7 @@ PT = ZoneInfo('America/Los_Angeles')
 def labels(line, kind):
     if kind == 'total': return line['yes_label'], line['no_label']
     if kind == 'winner': return line['yes_team'], line['no_team']
-    return tuple(line[s+'_team']+' '+format(float(Fraction(line[s+'_handicap'])),'+g') for s in ('yes','no'))
+    return tuple(line[s+'_team']+' '+format(Decimal(Fraction(line[s+'_handicap']).numerator)/Decimal(Fraction(line[s+'_handicap']).denominator),'+f') for s in ('yes','no'))
 
 def price_facts(row, quote_ref, scope, stamp, absent):
     common=dict(scope=scope, as_of=stamp, ticker=row['ticker'])
@@ -37,6 +38,7 @@ def price_facts(row, quote_ref, scope, stamp, absent):
         yield Observation(**common,bounds=(y or '0',y or '1',n or '0',n or '1'),book_sha256=quote_ref)
 
 def ranked(game,kind,rows,clocks,stamp,ref,roster,absent,preview,event):
+    if len({r['ticker'] for r in rows})!=len(rows):raise ValueError('Duplicate native contract in resolved roster')
     rows={r['ticker']:r for r in rows}
     if kind=='winner':
         chosen=[r for r in rows.values() if r['yes_team']==game['home']]
@@ -45,7 +47,7 @@ def ranked(game,kind,rows,clocks,stamp,ref,roster,absent,preview,event):
         control=None
         if pair and all(pair):control='YES' if Fraction(pair[0])>Fraction(pair[1]) else 'NO'
         return {'established':dict(**r,kind=kind,target_id=WINNER,status='selected',event_ticker=event,control_side=control,game_id=game['game_id'])}
-    scope=Scope('FBS',str(game['game_id']),kind,utc(game['scheduled_start_utc']),utc(game['score_precommitted_utc']),clocks['sha256'])
+    scope=Scope('FBS',str(game['game_id']),kind,utc(game['scheduled_start_utc']),utc(clocks['observed_utc']),clocks['sha256'])
     facts={k:list(price_facts(row,ref or row.get('source_sha256'),scope,stamp,k in absent)) for k,row in rows.items()}
     if preview:
         # A live preview has its real clock. Never feed it to the cutoff-only selector.
@@ -58,7 +60,7 @@ def ranked(game,kind,rows,clocks,stamp,ref,roster,absent,preview,event):
         sel=[('preview',best,'selected' if best else 'no verified pair observed',
               sorted(x[-1] for x in unknown if best is None or x<best.rank))]
     else:
-        menu=Menu(scope,stamp,tuple(rows),roster,(clocks['sha256'],))
+        menu=Menu(scope,stamp,tuple(rows),bool(roster),tuple(roster))
         selections=select(menu,[f for g in facts.values() for f in g])
         sel=[(key,x.choice,x.status,list(x.blockers)) for key,x in [('certified',selections.certified),('observed',selections.observed)]]
     output={}
@@ -82,8 +84,14 @@ def issue(game,src,out,mode):
         clock=doc['receipts'][0]
     else:
         if now()<cut:raise ValueError('Cutoff has not arrived')
-        validate_capture(src,snapshot(src));clock=doc['schedule_receipts'][0]
-    targets={};schedule=tape['scheduled_start_utc'];timestamps={}
+        checked=snapshot(src)
+        if checked!=doc:raise ValueError('Source capture changed during read')
+        validate_capture(src,doc)
+        prior_clocks=[r for r in doc['schedule_receipts'] if utc(r['observed_utc'])<=cut]
+        clock=min(prior_clocks,key=lambda r:r['observed_utc']) if prior_clocks else {'sha256':hash_bytes(fb),'observed_utc':tape['published_lookup_created_utc']}
+        # The independently published, pre-cutoff score tape also binds kickoff and fixture.
+        if utc(clock['observed_utc'])>=cut:raise ValueError('No original schedule edition at cutoff')
+    targets={};schedule=tape['scheduled_start_utc'];supplements={}
     for k in ('winner','spread','total'):
         absent=set()
         if preview:
@@ -97,14 +105,15 @@ def issue(game,src,out,mode):
                     if r.get(s+'_ask') is None and val is not None and Fraction(val)==1 and m.get(size) is not None and Fraction(m[size])>0:r[s+'_ask']=val
             event=next(iter(originals.values()))['event_ticker'];complete=True
         else:
-            prior=doc['targets'][k];rows=prior.get('catalog_evidence',[]);ref=None;event=prior.get('event_ticker');stamp=cut;complete='catalog_evidence' in prior
+            from cutoff_repair import repair_cutoff
+            rows,event,complete,supplements[k]=repair_cutoff(src,out,doc,tape,k,cut);ref=None;stamp=cut
             if any(utc(r['quote_utc'])!=cut for r in rows):raise ValueError('Quote clock differs from cutoff')
         for view,t in ranked(tape,k,rows,clock,stamp,ref,complete,absent,preview,event).items():
             key=k if view in ('established','preview') else k+'_'+view
             t.update(competition='FBS',quote_utc=stamp.isoformat(),schedule_source_sha256=clock['sha256'])
-            if ref:t['quote_source_sha256']=ref
-            t['target_sha256']=hash_bytes(encode(t));targets[key]=t;timestamps[key]=stamp.isoformat()
-    docref=hash_bytes(raw);seal=record(out,dict(game_id=tape['game_id'],targets=targets,source_report_sha256=docref,observed_utc=now().isoformat()))
+            if ref or t.get('source_sha256'):t['quote_source_sha256']=ref or t['source_sha256']
+            t['target_sha256']=hash_bytes(encode(t));targets[key]=t
+    docref=hash_bytes(raw);seal=record(out,dict(game_id=tape['game_id'],targets=targets,source_report_sha256=docref,supplement_receipts=supplements,observed_utc=now().isoformat()))
     prior=json.loads((out/'latest.json').read_bytes()) if (out/'latest.json').exists() else {}
     picks={}
     for key,t in targets.items():
@@ -117,7 +126,25 @@ def issue(game,src,out,mode):
         if preview and issued>=cut:raise ValueError('Early issue crossed cutoff')
         pick.update(issued_utc=issued.isoformat(),issue_category='early_quote_preview' if preview else 'late_pregame_issue' if issued<kick else 'retrospective_replay',target_sha256=t['target_sha256'],target_seal=seal)
         record(out,pick);picks[key]=pick
-    d=dict(schema='fbs.v15.forward.v1',competition='FBS',game_id=tape['game_id'],home=tape['home'],away=tape['away'],mode=mode,scheduled_start_utc=schedule,cutoff_utc=tape['cutoff_utc'],forecast_sha256=hash_bytes(fb),score_precommitted_utc=tape['score_precommitted_utc'],issued_utc=now().isoformat(),source_report_sha256=docref,targets=targets,picks=picks)
+    from forward_total_challenger import verify_forward_release, challenger_pick
+    freeze=(ROOT/'docs/fbs/v15/research/forward-total-freeze.json').read_bytes()
+    release=verify_forward_release(freeze,'e0d25016cc1960689e5ceafce35f6940bebafe84','2026-12-07T02:06:51Z',tape['cutoff_utc'])
+    if now()<utc(release['published_utc']):raise ValueError('Freeze is not yet effective')
+    path=ROOT/'docs/fbs/v15/forward'/str(tape['game_id'])/'challenger-law.json'
+    law=json.loads(path.read_bytes()) if path.is_file() else None
+    challengers={}
+    for key,t in targets.items():
+        if t['kind']!='total' or t['status']!='selected':continue
+        old=prior.get('challenger_picks',{}).get(key)
+        if not preview and old and old['target_sha256']==t['target_sha256']:
+            if immutable(out,hash_bytes(encode(old)))!=old:raise ValueError('Frozen challenger issue changed')
+            challengers[key]=old;continue
+        c=challenger_pick(law,dict(t,cutoff_utc=tape['cutoff_utc'],scheduled_start_utc=schedule,home=tape['home'],away=tape['away']))
+        ts=now()
+        if preview and ts>=cut:raise ValueError('Challenger preview crossed cutoff')
+        c.update(issued_utc=ts.isoformat(),target_seal=seal,release=release,issue_category='early_quote_preview' if preview else 'late_pregame_issue' if ts<kick else 'retrospective_replay')
+        record(out,c);challengers[key]=c
+    d=dict(schema='fbs.v15.forward.v1',competition='FBS',game_id=tape['game_id'],home=tape['home'],away=tape['away'],mode=mode,scheduled_start_utc=schedule,cutoff_utc=tape['cutoff_utc'],forecast_sha256=hash_bytes(fb),score_precommitted_utc=tape['score_precommitted_utc'],issued_utc=now().isoformat(),source_report_sha256=docref,targets=targets,picks=picks,challenger_picks=challengers)
     d['report_sha256']=record(out,d);atomic(out/'latest.json',encode(d));atomic(out/'README.md',report(d).encode());return d
 
 def report(d):
@@ -125,6 +152,9 @@ def report(d):
     for key,t in d['targets'].items():
         p=d['picks'].get(key,{}); prob=f"{p['pick_probability']:.1%}" if p else '—'
         lines.append(f"| {key.replace('_',' ')} | {p.get('pick',t['status'])} | {prob} | {t.get('yes_ask','—')} / {t.get('no_ask','—')} | {utc(t['quote_utc']).astimezone(PT):%b %d %I:%M:%S %p} |")
+    for key,p in d.get('challenger_picks',{}).items():
+        label=p.get('pick') or d['targets'][key][p['side'].lower()+'_label'];prob=float(Fraction(p['pick_probability_exact']))
+        lines.append(f"| {key.replace('_',' ')} · frozen reversal challenger | {label} | {prob:.1%} | {d['targets'][key].get('yes_ask','—')} / {d['targets'][key].get('no_ask','—')} | {utc(d['targets'][key]['quote_utc']).astimezone(PT):%b %d %I:%M:%S %p} |")
     lines+=['','Each market uses its own verified native quote clock. The early preview is issued before the final T−15 menu is known.','', '[Decision and receipt hashes](latest.json)','']
     return '\n'.join(lines)
 
@@ -136,6 +166,11 @@ def settle(src,out):
         if immutable(src,p['target_seal'])['targets'][name]!=t or immutable(src,hash_bytes(encode(p)))!=p:raise ValueError('First issue and seal mismatch')
         m,ref=fetch_market(source,t['ticker']);a=adjudicate(cap,t,m,scores,now().isoformat())
         if a['status']=='verified':a.update(correct=p['side']==a['native_result'],control_correct=t['control_side']==a['native_result'] if t.get('control_side') else None)
+        if name in cap.get('challenger_picks',{}):
+            from forward_total_challenger import settle_challenger
+            ch=cap['challenger_picks'][name]
+            if immutable(src,hash_bytes(encode(ch)))!=ch or immutable(src,ch['target_seal'])['targets'][name]!=t:raise ValueError('Challenger seal or issue changed')
+            a['challenger']=settle_challenger(ch,t,dict(game_id=t['game_id'],target_id=t['target_id'],ticker=t['ticker'],target_sha256=t['target_sha256'],settlement_status=a['status'],result=a.get('native_result')))
         rows[name]=dict(a,market_receipt=ref,target_sha256=t['target_sha256'],issue_category=p['issue_category'])
     d=dict(schema='fbs.v15.settlement.v1',game_id=cap['game_id'],fixture_receipt=score_ref,assessed_utc=now().isoformat(),grades=rows)
     d['report_sha256']=record(out,d);atomic(out/'latest.json',encode(d))

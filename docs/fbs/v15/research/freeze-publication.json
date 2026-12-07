@@ -1,0 +1,10 @@
+{
+  "competition": "FBS",
+  "freeze_id": "FBS_V15_NFL_TOTAL_REVERSAL_FORWARD_20261207_R1",
+  "freeze_sha256": "07d6a4d5b0633e6195f1a392351c44cd06afdffef9bbaa4b9e8bc0b1d1500b3b",
+  "github_commit": "e0d25016cc1960689e5ceafce35f6940bebafe84",
+  "first_durable_publication_utc": "2026-12-07T02:06:51Z",
+  "first_registered_fixture": "401862844",
+  "cutoff_utc": "2026-12-12T19:45:00Z",
+  "eligible_for_forward_grade": "contract specific issues retain their actual issue class"
+}
