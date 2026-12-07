@@ -1,0 +1,6 @@
+market,population,n,correct,control,switch
+winner,verified winner,191,129,129,0
+spread,observed,192,99,99,0
+spread,certified,178,91,91,0
+total,observed,192,101,101,0
+total,certified,175,89,89,0
