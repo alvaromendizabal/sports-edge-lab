@@ -19,9 +19,9 @@ As of December 06, 09:00 PM PST, the owner has 901 completed games, 41 scheduled
 
 Spreads and totals use the certified T−15 pair with the highest lower gross payout. Season records above use retrospective cutoff-valid predictions.
 
-**Picks · 2026-12-06 through 2026-12-13, Pacific**
+**Picks · 2026-12-07 through 2026-12-14, Pacific**
 
-No FBS-involved game is scheduled for 2026-12-06.
+No FBS-involved game is scheduled for 2026-12-07.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
