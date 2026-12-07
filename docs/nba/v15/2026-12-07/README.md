@@ -14,7 +14,7 @@ All 336 completed games have an observed spread and total at exactly T−15. A s
 | Total, best observed | 199/336 (59.2%) | 189/336 | 110 / 226 | 32 / 22 | 37 |
 | Total, proven best | 144/248 (58.1%) | 138/248 | 233 / 15 | 63 / 57 | 30 |
 
-The 230 winners and 199 observed totals used time-eligible early recorded score forecasts on 110 games and the market on 226. They won 72/110 and 68/110 direct decisions, respectively. Their sides were later evaluated against the actual T−15 contract. The certified spread and total leaders use chronological archive reconstructions. The observed spread leader uses the adjacent native strikes on all 336 games. Current-season model selection and the recurrence of a side on several proof levels make the underlying denominators important. Both observed 70% goals remain unmet. [All B101 leaders and timing lanes](b101_leaders.csv) · [Current leader picks by game](b101_current_leader_picks.csv.gz) · [Every completed fixture](completed-fixtures.csv) · [Missing rival quotes](target-ledger.csv.gz)
+The 230 winners and 199 observed totals used time-eligible early recorded score forecasts on 110 games and the market on 226. They won 72/110 and 68/110 direct decisions, respectively. Their sides were later evaluated against the actual T−15 contract. The certified spread and total leaders use chronological archive reconstructions. The observed spread leader uses the adjacent native strikes on all 336 games. Current-season model selection and the recurrence of a side on several proof levels make the underlying denominators important. Both observed 70% goals remain unmet. [All B101 leaders and timing lanes](b101_leaders.csv) · [All 1,680 current leader decisions, controls and specific missing quotes](latest-leading-game-decisions.csv.gz) · [B101 leader timing lanes by game](b101_current_leader_picks.csv.gz) · [Every completed fixture](completed-fixtures.csv) · [Missing rival quotes](target-ledger.csv.gz)
 
 ### Recovered archive and model features
 
@@ -95,24 +95,22 @@ The final December 7 board was issued at **2:23:08 p.m. Pacific**. Kalshi winner
 
 ## Owner release and progress
 
-The prepared owner displays all **5 stages and 18 substages**. Each substage reports its position, the running count of completed substages, and a separate work counter in fixtures, markets, policy decisions, weekly fits or files. Every substage is listed at startup. When a task runs for four seconds without a progress event, the terminal reports elapsed time, workers, queue, free memory and estimated cost. The board totals cover the 45-fixture publication window separately from the 89 unique fixtures scanned across both windows. [Qualification terminal output](qualification-terminal.txt)
+The qualified owner shows **5 stages and 23 substages**. The opening screen lists every substage. Each live line shows completed and remaining work with its own unit. Researchers can see, for example, how many of 63 donor entries were checked, how many of 5,808 archived model ledgers were read, and how many of 134 files were verified. The eight-day board has 45 fixtures and the scan across both windows has 89 unique fixtures. The completion footer separately reports all 23 substages and verifies the final progress journal. [Actual cold qualification terminal](qualification-terminal.txt) · [Qualification manifest and per-study totals](release-qualification.json)
 
 | Stage | Substages | Work shown |
 |---|---:|---|
-| 1. Recover owner and issue picks | 6 | Verify package and source assets, restore the owner, reconcile the schedule, price the upcoming markets and save both boards |
-| 2. Build exact T−15 ledgers | 3 | Resolve cutoff books, grade eligible original issues and save fixture, target and settlement records |
-| 3. Reprice and validate | 3 | Check original declarations, reprice frozen score laws and score matched decisions |
-| 4. Test challengers and prepare reports | 2 | Evaluate registered season/market comparisons and weekly policies, then report results and quote gaps |
-| 5. Archive, publish and verify | 4 | Archive authenticated source data, reconstruct return files, confirm the durable return, publish to GitHub and read the committed bytes back |
+| 1. Recover the owner and issue picks | 6 | Release, source recovery, owner state, schedule, quote and price pregame markets, save boards |
+| 2. Build exact T−15 ledgers | 3 | Native cutoff books, original issues and fixture ledgers |
+| 3. Reprice and validate | 3 | Original declarations, matched grades and scientific checkpoints |
+| 4. Validate research and cross-project strategies | 7 | Donor catalog, registered challengers, saved model and feature review, model pairs, neighboring strikes, team-scoring tails and final reporting |
+| 5. Archive and publish | 4 | Native source archive, verified return files, durable manifest and GitHub readback |
 
-Both full Space qualification runs covered 336/336 finals and 45 upcoming fixtures. Cold qualification took 45 seconds and warm qualification took 17 seconds. Each verified 72/72 files. Across the three research panels the release completed 54/54 tasks, 38,788 policy decisions and 121 comparisons. The same game can appear in several policy and proof comparisons. The warm test reused 336 fixture scans, 30 registered transfer tasks and 178 weekly fits. It reproduced 3,691 weekly-selector decisions across 153 weekly freezes. The added score-error comparison reproduced 11,073 decisions with 36 comparisons. The warm run reused all 12 of its registered tasks. The seven-fixture interruption test resumed with 4 reused and 3 new scans. The JSON consumer check and 7 fixed-clock regression tests passed. [Qualified release and return hashes](release-qualification.json)
+The SageMaker qualification reconstructed **134/134 files in each of three runs**. Cold took 87.559 seconds, warm 39.063 seconds and the interrupted/resumed qualification 56.143 seconds. Each completed all 23 substages. Warm reused 5,808 historical ledgers with zero new weekly fits. Seven fixed-clock checks passed. The previous authenticated production owner was the 1:57 p.m. run, which published and verified all 11 public objects. The 2:23 board and this expanded research were published independently of launching the successor’s production run. [Previous production archive](../owner-runs/20261207T215654.923420Z-522e8f/README.md) · [Public file readback](space-publication.json)
 
-The 1:57 p.m. Space owner completed in **88.088 seconds**, including GitHub publication. It finished all 18 substages with zero failed, blocked or deferred work. An independent readback from the exact public commit matched all 11 expected hashes. [Production commit](https://github.com/alvaromendizabal/sports-edge-lab/commit/7c66c12a5317f8e5b6756f22c8515923c3f9d920) · [File-level readback](space-publication.json) · [Latest NBA production board](../owner-runs/README.md)
-
-Run this command in the NBA SageMaker Space. It verifies both the versioned launcher and the executable.
+Run this in the NBA SageMaker Space to start the qualified release. The command verifies the versioned launcher, which verifies the executable before starting.
 
 ```bash
-cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' f06f800c42f56805709040be69a3de3f8b2ebf68080207ccfee16e2f306ee1cb RUN_NBA_V15_66ae1652f4b3.sh | sha256sum --check --strict - && ./RUN_NBA_V15_66ae1652f4b3.sh
+cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' 55e299a1b74f3b87c8633ac304c7de53af8db0c159d5dfdc0cabd1b63ddd43e1 RUN_NBA_V15_ee99f82a1174.sh | sha256sum --check --strict - && ./RUN_NBA_V15_ee99f82a1174.sh
 ```
 
-The owner completed this version at 1:58 p.m. Pacific. The default display is human-readable. Pass `--log-format json` for structured events.
+The owner prints human-readable progress by default. Pass `--log-format json` for structured events. [Exact verified versioned launcher](RUN_NBA_V15_ee99f82a1174.sh)
