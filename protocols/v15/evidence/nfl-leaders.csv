@@ -1,0 +1,9 @@
+market,population,direction,family,correct,wrong,graded,accuracy,wilson95_lower,wilson95_upper,direct,fallback,missing,control_correct,model_only_correct,control_only_correct,more_correct_to_70
+spread,all best observed,Original,Huber Ridge,106,85,191,0.554974,0.484101,0.623679,180,11,0,99,41,34,28
+spread,all best observed,Reversal diagnostic,Catboost,113,78,191,0.591623,0.520775,0.658858,129,62,0,99,42,28,21
+spread,market-wide proven,Original,Huber Ridge,100,77,177,0.564972,0.491323,0.635860,167,10,0,91,40,31,24
+spread,market-wide proven,Reversal diagnostic,Catboost,105,72,177,0.593220,0.519617,0.662863,129,48,0,91,42,28,19
+total,all best observed,Original,Hist Gradient,107,84,191,0.560209,0.489317,0.628728,180,11,0,101,47,41,27
+total,all best observed,Reversal diagnostic,Extra Trees,122,69,191,0.638743,0.568503,0.703513,180,11,0,101,57,36,12
+total,market-wide proven,Original,Hist Gradient,95,79,174,0.545977,0.471803,0.618165,164,10,0,89,43,37,27
+total,market-wide proven,Reversal diagnostic,Extra Trees,110,64,174,0.632184,0.558400,0.700257,164,10,0,89,53,32,12
