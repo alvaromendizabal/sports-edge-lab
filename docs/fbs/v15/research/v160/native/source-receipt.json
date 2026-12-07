@@ -1,0 +1,38 @@
+{
+  "2025_absence_replay": {
+    "spread": {
+      "events_enumerated": 2346,
+      "existing_native_positive_controls": 1381,
+      "naming_conflict_events": [],
+      "no_menu_inputs": 126,
+      "pages": 12
+    },
+    "total": {
+      "events_enumerated": 2349,
+      "existing_native_positive_controls": 1381,
+      "naming_conflict_events": [],
+      "no_menu_inputs": 125,
+      "pages": 12
+    }
+  },
+  "2026_coverage_change": 0,
+  "bounded_native_raw_sha256": "8da42ca886d129ebc564160ea60c59dcd5303b1dbade33135201ba5743400c20",
+  "parent_production_manifest_sha256": "3d32123b774d8641c0b165b46782793e514ed2a8321a1bdec077d6a599c3cf41",
+  "parent_target_manifest_sha256": "c793adba43c9dac2c512c851f7311f7a4664684967a773844c6e48546d200c61",
+  "prelisting_document_sha256": "8fee6050e6fdaaa8370dfe6f49039be6ef59fce72588594d12bf0fcbb234a228",
+  "private_reconstruction_sha256": "318798b8479395e48ecb8ca60adb0960b661cf3189b3af5cc86084b6907a1367",
+  "public_files_sha256": {
+    "2025-proven-no-pair.csv": "aa39fcae233803ff22c90f9ebc3fcc670b37aa0fe4596d294cbe29ed6ecec0e3",
+    "2026-bounded-native-checks.csv": "f5ef9f89dadc8a56deea9636e08d3e1200bf2ddbd6bd2e64fd93adc27a7e61ec",
+    "2026-provider-clock-audit.csv": "f8e7e8d9a4b6913c442441350b0e9a5cd8d064a51caf0ee253d16183358d76f3"
+  },
+  "qualified_no_pair": {
+    "2024_total": 633,
+    "2024_winner_no_market": 633,
+    "2025_spread": 126,
+    "2025_total": 125
+  },
+  "source_cost": {
+    "the_odds_api_credits": 100
+  }
+}

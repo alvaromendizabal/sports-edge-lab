@@ -1,0 +1,31 @@
+{
+  "id": "FBS_V160_V153_PAIRED_FEATURE_DECOMPOSITION_R1",
+  "registered_utc": "2026-12-07T04:35:12.347536+00:00",
+  "scope": "Supplemental four predetermined paired feature comparisons reusing sealed V153 out-of-season predictions and annual training receipts. Zero new fitted policies. Explicit prior 2026 exposure.",
+  "arms": [
+    [
+      "opponent_adjusted_strength",
+      "controls",
+      "controls_graph"
+    ],
+    [
+      "rest_and_recent_form",
+      "controls_graph",
+      "controls_graph_form"
+    ],
+    [
+      "common_opponent_history",
+      "controls_graph",
+      "controls_graph_common_opponents"
+    ],
+    [
+      "direct_neutral_site_indicator",
+      "controls_graph_without_venue_flag",
+      "controls_graph"
+    ]
+  ],
+  "policy_prefix": "v153_qual_ridge_margin_2020_",
+  "data": "Check exact inherited tape hash against production registry, named fixture, common rows, earlier folds and cutoff; refitted pairs must share training IDs, fold, deterministic seed, ridge alpha and input lineage for each season. Test 2024/2025/2026 separately. Assess identical native winner and spread V15 targets only; home margin cannot project total.",
+  "decision": "Native YES for predicted outright margin or signed margin beyond its selected native predicate, respecting > or >=; equality under strict terms picks NO. Missing common input follows registered V160 native fallback and is counted. No selection of a different line. No joined outcomes until all paired signs sealed.",
+  "outputs": "head-to-head and true native control accuracy, correct/wrong, direct/fallback, and exact paired discordance; first publication time of each replay remains after the games. Four comparisons, no search."
+}

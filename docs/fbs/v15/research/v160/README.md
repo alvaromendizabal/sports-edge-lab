@@ -59,3 +59,7 @@ The CSVs below give one row per selected target and policy. Blank grades identif
 
 [2026 winner](2026-winner-validation.csv.gz) · [2026 spread](2026-spread-validation.csv.gz) · [2026 total](2026-total-validation.csv.gz)
 
+
+[Four supplemental paired football-feature tests](football-features.md) · [Held-week validation implementation](v160_science.py) · [Forward repricing implementation](v160_forward.py)
+
+[Native coverage recovery and The Odds API clock checks](native/README.md) · [Texas Tech–Utah selection and settlement](selected-pair-proof.md) · [Guarded owner qualification](owner-qualification.md)
