@@ -1,0 +1,55 @@
+{
+  "input_sha256": "08b5dd09062956ff04f32a27b8f911f3a299889a8472fd6d81694826303cf44b",
+  "statistics": {
+    "spread": {
+      "games": 544,
+      "weeks": 15,
+      "only_policy": 128,
+      "only_market": 123,
+      "accuracy_difference": 0.009191176470588236,
+      "week_block_percentile95": [
+        -0.04990642994241842,
+        0.06849533547442704
+      ],
+      "two_sided_exact_mcnemar": 0.8007328267720516
+    },
+    "total": {
+      "games": 365,
+      "weeks": 15,
+      "only_policy": 71,
+      "only_market": 65,
+      "accuracy_difference": 0.01643835616438356,
+      "week_block_percentile95": [
+        -0.03076923076923077,
+        0.05699580369983648
+      ],
+      "two_sided_exact_mcnemar": 0.6682658523131811
+    },
+    "winner": {
+      "games": 34,
+      "weeks": 9,
+      "only_policy": 0,
+      "only_market": 0,
+      "accuracy_difference": 0.0,
+      "week_block_percentile95": [
+        0.0,
+        0.0
+      ],
+      "two_sided_exact_mcnemar": null
+    },
+    "winner_unrestricted": {
+      "games": 776,
+      "weeks": 15,
+      "only_policy": 2,
+      "only_market": 7,
+      "accuracy_difference": -0.006443298969072165,
+      "week_block_percentile95": [
+        -0.020689655172413793,
+        0.0
+      ],
+      "two_sided_exact_mcnemar": 0.1796875
+    }
+  },
+  "scope": "Earlier-settled-week retrospective replay on all graded target rows per market; repeated outcomes across markets are evaluated separately.",
+  "assumptions": "20,000 percentile bootstrap samples of Thursday decision weeks, drawing whole weeks with replacement. Weeks can be dependent; this is a sensitivity interval. Exact discordant-pair McNemar p assumes independent game pairs. No adjustments for multiple markets or model selection."
+}

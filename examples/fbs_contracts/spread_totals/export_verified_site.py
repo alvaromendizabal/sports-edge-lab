@@ -47,7 +47,11 @@ def verify_snapshot(commit):
     new_phone_manifest = legacy.committed(commit, BOARD + "phone-cards-v133/manifest.json")
     current.owner_status_v133.validate_saved_cards(data, new_phone_manifest,
         lambda name: legacy.committed(commit, BOARD + "phone-cards-v133/" + name))
-    page = legacy.committed(commit, BOARD + "latest.html")
+    source_page = BOARD + "latest.html"
+    page = legacy.committed(commit, source_page)
+    if b'href="archive-before-v157.html"' in page:
+        source_page = BOARD + "archive-before-v157.html"
+        page = legacy.committed(commit, source_page)
     require(current.build(data, status).encode() == page, "current page differs from reviewed snapshot")
     require(status["graphics"] == [], "no new unverified V131 raster graphic")
     for item in data["graphics"] + prior_status["graphics"]:
@@ -67,7 +71,7 @@ def verify_snapshot(commit):
         "V131 phone gallery differs from preserved assets and current status")
     current.owner_status_v130.validate_phone_cards(data, phone_manifest_raw,
         lambda name: legacy.committed(commit, BOARD + "phone-cards-v130/" + name))
-    return {"raw": raw, "data": data, "status_raw": status_raw, "status": status,
+    return {"page": page, "source_page": source_page, "raw": raw, "data": data, "status_raw": status_raw, "status": status,
         "prior_raw": prior_raw, "prior_status": prior_status, "older_raw": older_raw,
         "older_status": older_status, "phone_manifest_raw": phone_manifest_raw,
         "original_phone_index": original_phone_index, "phone_index": phone_index}
@@ -89,7 +93,7 @@ def export(commit, output):
     receipt = json.loads(receipt_path.read_text())
     receipt["prior_dashboard_snapshot"] = {key: receipt[key] for key in ("source_json_sha256","science_sha256","release","clocks","population")}
     receipt.update(schema="fbs.spread-totals.verified-replay-static-export.v131",
-                   primary_dashboard_source=BOARD+"latest.html", canonical_dashboard_path="spread-totals/latest.html",
+                   primary_dashboard_source=verified["source_page"], canonical_dashboard_path="spread-totals/latest.html",
                    root_redirect_target="spread-totals/latest.html", source_json_sha256=hashlib.sha256(raw).hexdigest(),
                    science_sha256=hashlib.sha256(json.dumps({k:v for k,v in data.items() if k not in {"graphics","publication"}},sort_keys=True,separators=(",",":")).encode()).hexdigest(),
                    release=data["release"], clocks={k:data[k] for k in ("snapshot_utc","forecast_input_cutoff_utc","market_capture_utc")},
@@ -156,6 +160,10 @@ def export(commit, output):
     receipt["individual_phone_cards"] = {"index_path": "phone-cards-v133/index.html",
         "manifest_path": "phone-cards-v133/manifest.json", "games": 11,
         "new_forecasts": 0, "new_model_fits": 0, "source_cutoff_unchanged": True}
+    historic_page = verified["page"]
+    (output / "spread-totals/latest.html").write_bytes(historic_page)
+    historic_record = next(r for r in receipt["public_files"] if r["name"] == "spread-totals/latest.html")
+    historic_record.update(bytes=len(historic_page),sha256=hashlib.sha256(historic_page).hexdigest(),source_path=verified["source_page"])
     root_record = next(r for r in receipt["public_files"] if r["name"] == "index.html")
     root_record.update(bytes=len(root),sha256=hashlib.sha256(root).hexdigest(),source_path="examples/fbs_contracts/spread_totals/export_verified_site.py")
     receipt_path.write_text(json.dumps(receipt,indent=2,sort_keys=True)+"\n")

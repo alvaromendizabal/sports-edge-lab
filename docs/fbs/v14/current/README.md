@@ -1,6 +1,6 @@
 # FBS football · 2026 season
 
-Updated Dec 06, 2026 01:29 PM PST. The season includes FBS–FCS games and postseason games as played.
+Updated Dec 06, 2026 04:13 PM PST. The season includes FBS–FCS games and postseason games as played.
 
 [Upcoming picks and T−15 deadlines](upcoming.md) · [All completed games](season.csv) · [Market picks and settlements](markets.csv) · [Policy leaderboard](leaderboard.csv) · [Postseason schedule](postseason.csv)
 
@@ -11,7 +11,7 @@ Updated Dec 06, 2026 01:29 PM PST. The season includes FBS–FCS games and posts
 | Winner · exact paired asks, all prices | 562/776 | 72.4% | 69.2%–75.5% | 587/776 |
 | Winner · exact paired asks, both ≥1.86 | 23/34 | 67.6% | 50.8%–80.9% | 18/34 |
 | Spread · exact V14 target | 287/544 | 52.8% | 48.6%–56.9% | 272/544 |
-| Total · exact paired asks, both ≥1.86 | 180/361 | 49.9% | 44.7%–55.0% | 181/361 |
+| Total · exact paired asks, both ≥1.86 | 181/365 | 49.6% | 44.5%–54.7% | 183/365 |
 
 The table shows the best observed retained model in each market alongside its matched exchange control. The leaderboard identifies the policies and shows direct, fallback, missing and paired results. These historical picks are retrospective replays. The subset with verified paired purchase quotes can have a different difficulty from the full schedule.
 
@@ -19,7 +19,7 @@ The table shows the best observed retained model in each market alongside its ma
 |---|---:|---:|---:|---:|---:|
 | Straight-up winner · official finals | 901 | 901 | 901 | 0 | 0 |
 | Spread · exact V14 target | 901 | 544 | 544 | 279 | 78 |
-| Total · exact paired asks, both ≥1.86 | 901 | 361 | 361 | 508 | 32 |
+| Total · exact paired asks, both ≥1.86 | 901 | 365 | 365 | 504 | 32 |
 | Winner · exact paired asks, both ≥1.86 | 901 | 34 | 34 | 370 | 497 |
 | Winner · native settlement, contract open at cutoff | 901 | 901 | 901 | 0 | 0 |
 | Winner · exact paired asks, all prices | 901 | 776 | 776 | 125 | 0 |
@@ -39,4 +39,17 @@ Choosing a separate recipe for teams with at least two observed games yielded 44
 ## Verified spread example
 
 Dec 04, 2026 04:45 PM PST · Utah -1.5 at 0.5000 dollars (2× gross) and Texas Tech +1.5 at 0.5100 dollars (100/51× gross). The selected contract was `KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH2` and ranked `2/51 2/51 KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH2`. Utah 34, Texas Tech 33. Kalshi settled NO at Dec 04, 2026 09:18 PM PST.
+
+## Weekly policy replay
+
+25 registered recipes per market. Each weekly selection uses games with Kalshi settlement before the start of that week.
+
+| Market | Earlier settled weeks | Selected using 2026 outcomes | Gross ask control |
+|---|---:|---:|---:|
+| spread | 277/544 (50.9%) | 296/544 (54.4%) | 272/544 (50.0%) |
+| total | 189/365 (51.8%) | 191/365 (52.3%) | 183/365 (50.1%) |
+| winner | 18/34 (52.9%) | 23/34 (67.6%) | 18/34 (52.9%) |
+| winner_unrestricted | 582/776 (75.0%) | 588/776 (75.8%) | 587/776 (75.6%) |
+
+[Coverage audit](coverage-audit.json) · [Missing quote queue](quote-recovery-queue.csv)
 

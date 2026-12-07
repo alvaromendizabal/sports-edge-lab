@@ -1,7 +1,7 @@
 {
   "schema": "fbs.v157.public.1",
   "target": "V14_T15_MIN186_UNCAPPED_R1",
-  "as_of_utc": "2026-12-06T21:29:56.758597+00:00",
+  "as_of_utc": "2026-12-07T00:13:00.880712+00:00",
   "spread_target_sha256": "1bfcc200d23664426c0d8df741c57490abca6a588f5b2c45a46142df816cb09b",
   "coverage": {
     "outright": {
@@ -29,9 +29,9 @@
     },
     "total": {
       "fixtures": 901,
-      "selected": 361,
-      "settled": 361,
-      "unresolved": 508,
+      "selected": 365,
+      "settled": 365,
+      "unresolved": 504,
       "proven_no_pair": 32,
       "awaiting_settlement": 0,
       "leader": "shorter_gross_ask_payout",
@@ -71,5 +71,6 @@
   "completed_games": 901,
   "upcoming_games": 1,
   "known_pair_unresolved": 204,
-  "minimum_eligible": 748
+  "minimum_eligible": 748,
+  "publication_phase": "bounded_qualification"
 }

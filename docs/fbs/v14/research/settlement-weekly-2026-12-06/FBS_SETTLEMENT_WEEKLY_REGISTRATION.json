@@ -1,0 +1,15 @@
+{
+  "study": "FBS_V158_PRIOR_SETTLEMENT_WEEKLY_BLENDS_R1",
+  "purpose": "Test whether native quotes and saved football forecasts can improve paired accuracy across all three markets with policy selection restricted to labels that had already settled.",
+  "classification": "Exploratory retrospective replay. The research design follows exposure to previously published 2026 aggregate scores. Original score inputs must have been available by each decision.",
+  "target_kinds": ["spread", "total", "winner_unrestricted", "winner"],
+  "inputs": ["sealed native quote and target hash", "official Kalshi settlement and publication timestamp", "ridge2020_local160", "trees2020_local160"],
+  "recipes": {"base_models": ["ridge2020_local160", "trees2020_local160"], "score_weights": ["1/4", "1/2", "3/4", "1"], "score_probability_offsets": ["-1/10", "0", "1/10"], "control": "gross_ask", "count_per_market": 25},
+  "formula": "Apply the fixed additive offset to the saved YES probability, clip to [0,1], then blend with weighted normalized native YES ask (YES ask divided by sum of both asks). p>0.5 selects YES; equality selects NO. The control uses exact ask ordering with ties selecting native NO.",
+  "week_boundary": "Thursday 00:00 UTC preceding or coincident with decision; new week fits use only same-market target rows with decision and certified settlement strictly before this instant.",
+  "policy_selection": "At least 35 settled inputs for the kind: choose highest correct, lowest Brier, then stable recipe ID. Before that, use gross ask. Any missing, late, or non-direct saved score routes that component to gross ask. Every known target receives a pick.",
+  "reports": ["weekly expanding 2025/2026 settlement history tested on 2026", "2025-only freeze tested on all 2026 rows", "full-2026 hindsight best of 25 explicitly exposed", "pooled accuracy and Brier for the actual Army–Navy preview model in fixed predicted-side confidence ranges [0.5,0.6), [0.6,0.7), [0.7,0.8), [0.8,1]", "cutoff vs input and settlement audit", "paired model-only and control-only counts and Wilson intervals", "coverage-specific arithmetic upper bound holding issued sides fixed"],
+  "historical_selection": "Separate 2024 and 2025 market validation remain required for canonical ranking; this additional study cannot supply missing 2024 exchange quotes. No candidate is promoted from the 2026 hindsight registry.",
+  "research_limits": "No new football estimators or scalers, no new paid inputs, no change to market selection, future issued predictions or production pointers. Weekly and 2025-only metrics are retrospective; earlier-issued predictions require separate evidence.",
+  "seed": null
+}

@@ -1,8 +1,10 @@
 ## FBS football · 2026 season on Kalshi
 
-Across 901 completed games, the best retained football model picked **678/901 winners (75.25%)**, **287/544 V14 spreads (52.76%)**, and **180/361 totals (49.86%)**. On the same paired-price games the Kalshi controls went 587/776 for winners (football model 562/776), 272/544 for spreads and 181/361 for totals.
+Across 901 completed games, the best retained football model picked **678/901 winners (75.25%)**, **287/544 V14 spreads (52.76%)**, and **181/365 totals (49.59%)**. On the same paired-price games the Kalshi controls went 587/776 for winners (football model 562/776), 272/544 for spreads and 183/365 for totals.
 
-There are no FBS games Sunday, December 6. Army–Navy is the only FBS game through December 13. Kickoff is noon Pacific on December 12. The exchange decision is **11:45 a.m. Pacific**.
+The additional 25-recipe study reached **296/544 spreads (54.41%)** when selected on the full 2026 results. Selecting each week using only earlier settlements produced **277/544 (50.92%)**. [All three markets and weekly picks](../../docs/fbs/v14/research/settlement-weekly-2026-12-06/README.md)
+
+There are no FBS games Sunday, December 6. Army–Navy is the only FBS game through December 13. Kickoff is noon Pacific on December 12. The exchange decision is **11:45 a.m. Pacific**. The 4:10 p.m. Sunday preview picked **Navy to win, Navy +1.5 and Over 38.5**.
 
 [All game results](../../docs/fbs/v14/current/README.md) · [Picks and deadlines](../../docs/fbs/v14/current/upcoming.md) · [Army–Navy forward board](../../docs/fbs/v14/forward/401862844/README.md) · [Latest owner run and recovery](../../docs/fbs/v14/owner-status.md) · [Research and eligibility coverage](../../docs/fbs/v14/README.md)
 

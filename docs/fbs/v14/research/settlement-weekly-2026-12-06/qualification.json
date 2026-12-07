@@ -1,0 +1,39 @@
+{
+  "added_rows": 40,
+  "additional_targets": [
+    "f2b0fb30d1bcdd990d4897765d399b44ce149250011b939fb28d3387c30c333c",
+    "1216f4dc315849185b74f632f99fd821908828d075d94a43c8e46b18cc224c4a",
+    "50c3a20af6fdb3018d7d824c8884e3771f9e0ac2090ae4ecb7efe6a824ee8535",
+    "207d338420e60a7155984740b5726b1575a675dc28168094a347eb496e89e3cd"
+  ],
+  "original_qualified_archive_sha256": "8f9a7c353890768eed87c41bbd409de1fe04f1f3235a633d44708b1ef61daf7f",
+  "rerun_spread_search": false,
+  "retrained_models": 0,
+  "revision": "Local bounded differential regrade for four newly sealed total targets",
+  "source_manifest": {
+    "FBS_AUXILIARY_TARGETS.json": "cfdf43b8ff94ff0cb70a451cbc29f9a7ed96acf4f6d458d6d55981eb16226b92",
+    "FBS_AUX_BLEND_METRICS.json": "8f6561f130a2c7beb093dee50a77780a544c65ad91949b0d9ada0ec4ff8bbdd8",
+    "FBS_AUX_BLEND_PICKS.csv": "bb01c316cc545c91869ed6b1e90d3e263e309bd8ea88f2700272b30d9fe5d7bc",
+    "FBS_SETTLEMENT_WEEKLY_METRICS.json": "f9f36d34e33ba24da7bb570dccaccb7706795ae873f8003ed26dbd19756fc43a",
+    "FBS_SETTLEMENT_WEEKLY_PICKS.csv": "08b5dd09062956ff04f32a27b8f911f3a299889a8472fd6d81694826303cf44b",
+    "FBS_SETTLEMENT_WEEKLY_REGISTRATION.json": "733bdb7e7ab0e8aa1befe21209b70ff323cfffd8e03d115049520860a548ba83",
+    "FBS_THREE_MARKET_METRICS.json": "5b01cc5dee75141824787e91035a3931bca3e469db1a213435c1f562fa10eadf",
+    "FBS_THREE_MARKET_PICKS.csv": "bfe12012329117b1673c5a82086794526542227cc3742f5c7a91145022a40725"
+  },
+  "board_classification": "bounded differential regrade",
+  "as_of_utc": "2026-12-07T00:13:00.880712+00:00",
+  "public_early_issue_commit": "4e604628be0b2ec96ae91f0272bbf5560f307d2d",
+  "records": {
+    "publication.json": "d689b078eb141995b02e9ccb60232152f79de76a1b1c65453a68f0a3046a95cd",
+    "quote-recovery-queue.csv": "3ee19426ae39338c855c7ca91e992437280daa4aa071f50fa2fd57ffcfdd4a46",
+    "markets.csv": "5b8b64011f8695030d43942318c89eb6f5c75e742061c7e5bc6e452ec2484f4c",
+    "next-seven-days.csv": "416d83260718113881962754b755921446b83ae275cb8cf5a05ec797a7c66db0",
+    "leaderboard.csv": "8ac11c3a43ef39c27a06fe87a85fe7804521012d1a9749ff305e93aa8dd325b2",
+    "target-status.csv": "38508aa428eb1b76716242b420b5fc4e52fdb890dd11890cc03e57700524a335",
+    "coverage-audit.json": "4dcd6ad61d4b57b8a8457131d9c360faaaa01465da985f7011e0b085fbf0e940",
+    "upcoming.md": "71a8f44093b8b8b19f7455cb4c81ddd233edbe209762da1413a29602aabab649",
+    "README.md": "68617cc6d4ece82de96fc86fdb99aa1dbfc67d1d7662d72e39ed99a082598e68",
+    "postseason.csv": "5baf183077640a261ef273c5a9584d4d4bc2c468438113e1d9cffbd93b2e4a11",
+    "season.csv": "73feb3cd9204636372dc631bd654e5ec554b1705522982611c6e9f3c78c6f139"
+  }
+}

@@ -1,0 +1,947 @@
+{
+  "class": "exploratory retrospective replay",
+  "code_sha256": "3ed6f1274cbc3a7475772b8e0fb6c019c4d6f24603657acb835a1bb194eb40ea",
+  "confidence": [
+    {
+      "accuracy": 0.5018450184501845,
+      "brier": 0.2538763822690887,
+      "confidence_band": "[0.50,0.60)",
+      "correct": 136,
+      "graded": 271,
+      "kind": "spread",
+      "mean_confidence": 0.5481996745433293,
+      "wilson95": [
+        0.4427074478839901,
+        0.5609310133739687
+      ]
+    },
+    {
+      "accuracy": 0.4642857142857143,
+      "brier": 0.2771385032543939,
+      "confidence_band": "[0.60,0.70)",
+      "correct": 65,
+      "graded": 140,
+      "kind": "spread",
+      "mean_confidence": 0.6421472937000887,
+      "wilson95": [
+        0.383732478121069,
+        0.546746536191032
+      ]
+    },
+    {
+      "accuracy": 0.4897959183673469,
+      "brier": 0.31296210857322365,
+      "confidence_band": "[0.70,0.80)",
+      "correct": 48,
+      "graded": 98,
+      "kind": "spread",
+      "mean_confidence": 0.7397642286728356,
+      "wilson95": [
+        0.3930921034542956,
+        0.5872695289971671
+      ]
+    },
+    {
+      "accuracy": 0.5428571428571428,
+      "brier": 0.33396721907774723,
+      "confidence_band": "[0.80,1.00]",
+      "correct": 19,
+      "graded": 35,
+      "kind": "spread",
+      "mean_confidence": 0.840905057675244,
+      "wilson95": [
+        0.3818972506848375,
+        0.6953398071159278
+      ]
+    },
+    {
+      "accuracy": 0.4262295081967213,
+      "brier": 0.2570175394214831,
+      "confidence_band": "[0.50,0.60)",
+      "correct": 104,
+      "graded": 244,
+      "kind": "total",
+      "mean_confidence": 0.5434018939008248,
+      "wilson95": [
+        0.3657947446909903,
+        0.48895110706723005
+      ]
+    },
+    {
+      "accuracy": 0.4953271028037383,
+      "brier": 0.2732835426982128,
+      "confidence_band": "[0.60,0.70)",
+      "correct": 53,
+      "graded": 107,
+      "kind": "total",
+      "mean_confidence": 0.6380391246299413,
+      "wilson95": [
+        0.402410704021837,
+        0.5885674010063757
+      ]
+    },
+    {
+      "accuracy": 0.46153846153846156,
+      "brier": 0.32566184827864547,
+      "confidence_band": "[0.70,0.80)",
+      "correct": 6,
+      "graded": 13,
+      "kind": "total",
+      "mean_confidence": 0.7388915432393693,
+      "wilson95": [
+        0.23206067809538303,
+        0.7085620428549398
+      ]
+    },
+    {
+      "accuracy": 0.0,
+      "brier": 0.6671135372863702,
+      "confidence_band": "[0.80,1.00]",
+      "correct": 0,
+      "graded": 1,
+      "kind": "total",
+      "mean_confidence": 0.8167701863354038,
+      "wilson95": [
+        0.0,
+        0.7934506856227626
+      ]
+    },
+    {
+      "accuracy": 0.6363636363636364,
+      "brier": 0.23239975660310525,
+      "confidence_band": "[0.50,0.60)",
+      "correct": 14,
+      "graded": 22,
+      "kind": "winner",
+      "mean_confidence": 0.5532185206098249,
+      "wilson95": [
+        0.42951708090131013,
+        0.8026679532963387
+      ]
+    },
+    {
+      "accuracy": 0.6,
+      "brier": 0.24341460591798159,
+      "confidence_band": "[0.60,0.70)",
+      "correct": 6,
+      "graded": 10,
+      "kind": "winner",
+      "mean_confidence": 0.6316770186335404,
+      "wilson95": [
+        0.31267376973365824,
+        0.8318196702937638
+      ]
+    },
+    {
+      "accuracy": 0.5,
+      "brier": 0.2785868600748428,
+      "confidence_band": "[0.70,0.80)",
+      "correct": 1,
+      "graded": 2,
+      "kind": "winner",
+      "mean_confidence": 0.7422360248447204,
+      "wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ]
+    },
+    {
+      "accuracy": 0.5837837837837838,
+      "brier": 0.24179012738289002,
+      "confidence_band": "[0.50,0.60)",
+      "correct": 108,
+      "graded": 185,
+      "kind": "winner_unrestricted",
+      "mean_confidence": 0.5591572939399027,
+      "wilson95": [
+        0.5117539857497126,
+        0.6524048816599839
+      ]
+    },
+    {
+      "accuracy": 0.6024844720496895,
+      "brier": 0.2367837799563461,
+      "confidence_band": "[0.60,0.70)",
+      "correct": 97,
+      "graded": 161,
+      "kind": "winner_unrestricted",
+      "mean_confidence": 0.6433586667181049,
+      "wilson95": [
+        0.5253504023142426,
+        0.6748419536384893
+      ]
+    },
+    {
+      "accuracy": 0.7050359712230215,
+      "brier": 0.20944414947575907,
+      "confidence_band": "[0.70,0.80)",
+      "correct": 98,
+      "graded": 139,
+      "kind": "winner_unrestricted",
+      "mean_confidence": 0.7421913400956254,
+      "wilson95": [
+        0.6245344788231865,
+        0.7745093315004737
+      ]
+    },
+    {
+      "accuracy": 0.8625429553264605,
+      "brier": 0.11678237642766263,
+      "confidence_band": "[0.80,1.00]",
+      "correct": 251,
+      "graded": 291,
+      "kind": "winner_unrestricted",
+      "mean_confidence": 0.8989882820003842,
+      "wilson95": [
+        0.8182334170915911,
+        0.8974054243520685
+      ]
+    }
+  ],
+  "folds": [
+    {
+      "games": 7,
+      "kind": "spread",
+      "label_count": 94,
+      "latest_label": "2026-01-20T05:07:01.626517+00:00",
+      "recipe": "ridge2020_local160/weight=1/4/offset=1/10",
+      "week_utc": "2026-08-27T00:00:00+00:00"
+    },
+    {
+      "games": 52,
+      "kind": "spread",
+      "label_count": 101,
+      "latest_label": "2026-08-30T05:48:41.156248+00:00",
+      "recipe": "ridge2020_local160/weight=1/4/offset=1/10",
+      "week_utc": "2026-09-03T00:00:00+00:00"
+    },
+    {
+      "games": 53,
+      "kind": "spread",
+      "label_count": 153,
+      "latest_label": "2026-09-07T03:18:35.552796+00:00",
+      "recipe": "ridge2020_local160/weight=1/4/offset=1/10",
+      "week_utc": "2026-09-10T00:00:00+00:00"
+    },
+    {
+      "games": 41,
+      "kind": "spread",
+      "label_count": 206,
+      "latest_label": "2026-09-13T07:38:28.424830+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=0",
+      "week_utc": "2026-09-17T00:00:00+00:00"
+    },
+    {
+      "games": 43,
+      "kind": "spread",
+      "label_count": 247,
+      "latest_label": "2026-09-20T06:48:34.521135+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=0",
+      "week_utc": "2026-09-24T00:00:00+00:00"
+    },
+    {
+      "games": 39,
+      "kind": "spread",
+      "label_count": 290,
+      "latest_label": "2026-09-27T06:48:26.459804+00:00",
+      "recipe": "ridge2020_local160/weight=1/4/offset=1/10",
+      "week_utc": "2026-10-01T00:00:00+00:00"
+    },
+    {
+      "games": 34,
+      "kind": "spread",
+      "label_count": 329,
+      "latest_label": "2026-10-07T03:48:47.168726+00:00",
+      "recipe": "ridge2020_local160/weight=1/4/offset=1/10",
+      "week_utc": "2026-10-08T00:00:00+00:00"
+    },
+    {
+      "games": 32,
+      "kind": "spread",
+      "label_count": 361,
+      "latest_label": "2026-10-14T02:28:29.619620+00:00",
+      "recipe": "ridge2020_local160/weight=1/4/offset=1/10",
+      "week_utc": "2026-10-15T00:00:00+00:00"
+    },
+    {
+      "games": 35,
+      "kind": "spread",
+      "label_count": 395,
+      "latest_label": "2026-10-21T03:04:01.791848+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-10-22T00:00:00+00:00"
+    },
+    {
+      "games": 36,
+      "kind": "spread",
+      "label_count": 429,
+      "latest_label": "2026-10-28T03:28:35.010343+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-10-29T00:00:00+00:00"
+    },
+    {
+      "games": 34,
+      "kind": "spread",
+      "label_count": 464,
+      "latest_label": "2026-11-04T04:58:25.690016+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "games": 40,
+      "kind": "spread",
+      "label_count": 500,
+      "latest_label": "2026-11-11T05:04:26.260553+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "games": 44,
+      "kind": "spread",
+      "label_count": 540,
+      "latest_label": "2026-11-18T03:38:19.577737+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-11-19T00:00:00+00:00"
+    },
+    {
+      "games": 45,
+      "kind": "spread",
+      "label_count": 584,
+      "latest_label": "2026-11-25T03:38:29.118105+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "games": 9,
+      "kind": "spread",
+      "label_count": 629,
+      "latest_label": "2026-11-29T07:28:25.858369+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "games": 3,
+      "kind": "total",
+      "label_count": 12,
+      "latest_label": "2026-01-20T05:10:31.104042+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-08-27T00:00:00+00:00"
+    },
+    {
+      "games": 3,
+      "kind": "total",
+      "label_count": 15,
+      "latest_label": "2026-08-30T05:48:41.117939+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-09-03T00:00:00+00:00"
+    },
+    {
+      "games": 3,
+      "kind": "total",
+      "label_count": 18,
+      "latest_label": "2026-09-06T02:24:15.495064+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-09-10T00:00:00+00:00"
+    },
+    {
+      "games": 5,
+      "kind": "total",
+      "label_count": 21,
+      "latest_label": "2026-09-13T06:03:48.469429+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-09-17T00:00:00+00:00"
+    },
+    {
+      "games": 3,
+      "kind": "total",
+      "label_count": 26,
+      "latest_label": "2026-09-20T06:48:34.531714+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-09-24T00:00:00+00:00"
+    },
+    {
+      "games": 36,
+      "kind": "total",
+      "label_count": 29,
+      "latest_label": "2026-09-27T00:38:56.449776+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-10-01T00:00:00+00:00"
+    },
+    {
+      "games": 35,
+      "kind": "total",
+      "label_count": 63,
+      "latest_label": "2026-10-07T03:48:47.120190+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-10-08T00:00:00+00:00"
+    },
+    {
+      "games": 38,
+      "kind": "total",
+      "label_count": 99,
+      "latest_label": "2026-10-14T03:33:54.607513+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-10-15T00:00:00+00:00"
+    },
+    {
+      "games": 31,
+      "kind": "total",
+      "label_count": 137,
+      "latest_label": "2026-10-21T02:33:56.800287+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-10-22T00:00:00+00:00"
+    },
+    {
+      "games": 39,
+      "kind": "total",
+      "label_count": 167,
+      "latest_label": "2026-10-28T03:28:35.012196+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-10-29T00:00:00+00:00"
+    },
+    {
+      "games": 36,
+      "kind": "total",
+      "label_count": 206,
+      "latest_label": "2026-11-04T04:58:35.812873+00:00",
+      "recipe": "trees2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "games": 40,
+      "kind": "total",
+      "label_count": 244,
+      "latest_label": "2026-11-11T05:03:41.262681+00:00",
+      "recipe": "ridge2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "games": 36,
+      "kind": "total",
+      "label_count": 283,
+      "latest_label": "2026-11-18T03:38:19.580242+00:00",
+      "recipe": "ridge2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-11-19T00:00:00+00:00"
+    },
+    {
+      "games": 48,
+      "kind": "total",
+      "label_count": 320,
+      "latest_label": "2026-11-25T03:24:19.170964+00:00",
+      "recipe": "ridge2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "games": 9,
+      "kind": "total",
+      "label_count": 368,
+      "latest_label": "2026-11-29T07:28:30.864657+00:00",
+      "recipe": "ridge2020_local160/weight=1/4/offset=-1/10",
+      "week_utc": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "games": 7,
+      "kind": "winner_unrestricted",
+      "label_count": 21,
+      "latest_label": "2026-01-10T04:15:52.443206+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-08-27T00:00:00+00:00"
+    },
+    {
+      "games": 61,
+      "kind": "winner_unrestricted",
+      "label_count": 28,
+      "latest_label": "2026-08-30T05:42:41.228705+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-09-03T00:00:00+00:00"
+    },
+    {
+      "games": 56,
+      "kind": "winner_unrestricted",
+      "label_count": 89,
+      "latest_label": "2026-09-08T04:39:15.918663+00:00",
+      "recipe": "trees2020_local160/weight=1/offset=1/10",
+      "week_utc": "2026-09-10T00:00:00+00:00"
+    },
+    {
+      "games": 57,
+      "kind": "winner_unrestricted",
+      "label_count": 145,
+      "latest_label": "2026-09-13T07:37:08.458044+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-09-17T00:00:00+00:00"
+    },
+    {
+      "games": 64,
+      "kind": "winner_unrestricted",
+      "label_count": 202,
+      "latest_label": "2026-09-20T06:42:24.599278+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-09-24T00:00:00+00:00"
+    },
+    {
+      "games": 58,
+      "kind": "winner_unrestricted",
+      "label_count": 266,
+      "latest_label": "2026-09-27T06:47:06.552153+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-10-01T00:00:00+00:00"
+    },
+    {
+      "games": 56,
+      "kind": "winner_unrestricted",
+      "label_count": 322,
+      "latest_label": "2026-10-07T03:47:17.168602+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-10-08T00:00:00+00:00"
+    },
+    {
+      "games": 58,
+      "kind": "winner_unrestricted",
+      "label_count": 378,
+      "latest_label": "2026-10-14T03:32:29.663117+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-10-15T00:00:00+00:00"
+    },
+    {
+      "games": 53,
+      "kind": "winner_unrestricted",
+      "label_count": 437,
+      "latest_label": "2026-10-21T03:02:21.964329+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-10-22T00:00:00+00:00"
+    },
+    {
+      "games": 48,
+      "kind": "winner_unrestricted",
+      "label_count": 489,
+      "latest_label": "2026-10-28T03:27:10.043330+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-10-29T00:00:00+00:00"
+    },
+    {
+      "games": 57,
+      "kind": "winner_unrestricted",
+      "label_count": 537,
+      "latest_label": "2026-11-04T04:58:36.041773+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "games": 64,
+      "kind": "winner_unrestricted",
+      "label_count": 596,
+      "latest_label": "2026-11-11T05:02:56.348635+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "games": 63,
+      "kind": "winner_unrestricted",
+      "label_count": 659,
+      "latest_label": "2026-11-18T03:37:04.667959+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-11-19T00:00:00+00:00"
+    },
+    {
+      "games": 64,
+      "kind": "winner_unrestricted",
+      "label_count": 723,
+      "latest_label": "2026-11-25T03:36:59.225618+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "games": 10,
+      "kind": "winner_unrestricted",
+      "label_count": 787,
+      "latest_label": "2026-11-29T07:26:51.008814+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "games": 4,
+      "kind": "winner",
+      "label_count": 1,
+      "latest_label": "2025-12-25T05:00:48.978071+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-10-01T00:00:00+00:00"
+    },
+    {
+      "games": 4,
+      "kind": "winner",
+      "label_count": 5,
+      "latest_label": "2026-10-04T02:57:27.136190+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-10-08T00:00:00+00:00"
+    },
+    {
+      "games": 4,
+      "kind": "winner",
+      "label_count": 8,
+      "latest_label": "2026-10-14T02:26:59.707170+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-10-15T00:00:00+00:00"
+    },
+    {
+      "games": 4,
+      "kind": "winner",
+      "label_count": 13,
+      "latest_label": "2026-10-18T02:52:21.891209+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-10-22T00:00:00+00:00"
+    },
+    {
+      "games": 5,
+      "kind": "winner",
+      "label_count": 17,
+      "latest_label": "2026-10-29T02:52:50.125060+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "games": 4,
+      "kind": "winner",
+      "label_count": 22,
+      "latest_label": "2026-11-11T05:02:56.348635+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "games": 3,
+      "kind": "winner",
+      "label_count": 26,
+      "latest_label": "2026-11-15T02:27:09.578817+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-11-19T00:00:00+00:00"
+    },
+    {
+      "games": 5,
+      "kind": "winner",
+      "label_count": 29,
+      "latest_label": "2026-11-22T00:44:09.469766+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "games": 1,
+      "kind": "winner",
+      "label_count": 34,
+      "latest_label": "2026-11-29T06:32:25.916821+00:00",
+      "recipe": "gross_ask",
+      "week_utc": "2026-12-03T00:00:00+00:00"
+    }
+  ],
+  "input_sha256": {
+    "FBS_AUXILIARY_TARGETS.json": "cfdf43b8ff94ff0cb70a451cbc29f9a7ed96acf4f6d458d6d55981eb16226b92",
+    "FBS_THREE_MARKET_PICKS.csv": "bfe12012329117b1673c5a82086794526542227cc3742f5c7a91145022a40725",
+    "SETTLEMENTS.json": "f86b56351a295370b1178a8e3ac88abac2cd2f4dbb80cf87b24b1bf52dae43dc",
+    "TARGET_MANIFEST.json": "e59d7430c34cfc71cc62feab0623105a2a196769138be04088ff246a9eecd99e"
+  },
+  "metrics": {
+    "spread": {
+      "2025_only": {
+        "accuracy": 0.4889705882352941,
+        "additional_correct_for_70": 115,
+        "brier": 0.2518672448721164,
+        "control_only": 119,
+        "correct": 266,
+        "direct": 544,
+        "fallback": 0,
+        "graded": 544,
+        "matched_control_correct": 272,
+        "missing": 0,
+        "model_only": 113,
+        "wilson95": [
+          0.44718922974237496,
+          0.5309066229778049
+        ],
+        "wrong": 278
+      },
+      "2026_hindsight": {
+        "accuracy": 0.5441176470588235,
+        "additional_correct_for_70": 85,
+        "brier": 0.2513761775089755,
+        "control_only": 113,
+        "correct": 296,
+        "direct": 544,
+        "fallback": 0,
+        "graded": 544,
+        "matched_control_correct": 272,
+        "missing": 0,
+        "model_only": 137,
+        "wilson95": [
+          0.5021016369380462,
+          0.5855149521812342
+        ],
+        "wrong": 248
+      },
+      "earlier_settled_weeks": {
+        "accuracy": 0.5091911764705882,
+        "additional_correct_for_70": 104,
+        "brier": 0.25121824431564405,
+        "control_only": 123,
+        "correct": 277,
+        "direct": 544,
+        "fallback": 0,
+        "graded": 544,
+        "matched_control_correct": 272,
+        "missing": 0,
+        "model_only": 128,
+        "wilson95": [
+          0.4672649400636534,
+          0.5509885160028632
+        ],
+        "wrong": 267
+      },
+      "native_control": {
+        "accuracy": 0.5,
+        "additional_correct_for_70": 109,
+        "brier": 0.24974578862601823,
+        "control_only": 0,
+        "correct": 272,
+        "direct": 544,
+        "fallback": 0,
+        "graded": 544,
+        "matched_control_correct": 272,
+        "missing": 0,
+        "model_only": 0,
+        "wilson95": [
+          0.45813118707949985,
+          0.5418688129205002
+        ],
+        "wrong": 272
+      }
+    },
+    "total": {
+      "2025_only": {
+        "accuracy": 0.5013698630136987,
+        "additional_correct_for_70": 73,
+        "brier": 0.24955751502627166,
+        "control_only": 0,
+        "correct": 183,
+        "direct": 0,
+        "fallback": 365,
+        "graded": 365,
+        "matched_control_correct": 183,
+        "missing": 0,
+        "model_only": 0,
+        "wilson95": [
+          0.4503289976929209,
+          0.5523821942733981
+        ],
+        "wrong": 182
+      },
+      "2026_hindsight": {
+        "accuracy": 0.5232876712328767,
+        "additional_correct_for_70": 65,
+        "brier": 0.25787841608410844,
+        "control_only": 78,
+        "correct": 191,
+        "direct": 365,
+        "fallback": 0,
+        "graded": 365,
+        "matched_control_correct": 183,
+        "missing": 0,
+        "model_only": 86,
+        "wilson95": [
+          0.47207314216810103,
+          0.5740171212593197
+        ],
+        "wrong": 174
+      },
+      "earlier_settled_weeks": {
+        "accuracy": 0.5178082191780822,
+        "additional_correct_for_70": 67,
+        "brier": 0.2510541882141412,
+        "control_only": 65,
+        "correct": 189,
+        "direct": 312,
+        "fallback": 53,
+        "graded": 365,
+        "matched_control_correct": 183,
+        "missing": 0,
+        "model_only": 71,
+        "wilson95": [
+          0.4666279974850611,
+          0.5686174980770842
+        ],
+        "wrong": 176
+      },
+      "native_control": {
+        "accuracy": 0.5013698630136987,
+        "additional_correct_for_70": 73,
+        "brier": 0.24955751502627166,
+        "control_only": 0,
+        "correct": 183,
+        "direct": 365,
+        "fallback": 0,
+        "graded": 365,
+        "matched_control_correct": 183,
+        "missing": 0,
+        "model_only": 0,
+        "wilson95": [
+          0.4503289976929209,
+          0.5523821942733981
+        ],
+        "wrong": 182
+      }
+    },
+    "winner": {
+      "2025_only": {
+        "accuracy": 0.5294117647058824,
+        "additional_correct_for_70": 6,
+        "brier": 0.24996972615141538,
+        "control_only": 0,
+        "correct": 18,
+        "direct": 0,
+        "fallback": 34,
+        "graded": 34,
+        "matched_control_correct": 18,
+        "missing": 0,
+        "model_only": 0,
+        "wilson95": [
+          0.3673671298006892,
+          0.6854849552491152
+        ],
+        "wrong": 16
+      },
+      "2026_hindsight": {
+        "accuracy": 0.6764705882352942,
+        "additional_correct_for_70": 1,
+        "brier": 0.23199194611682103,
+        "control_only": 4,
+        "correct": 23,
+        "direct": 34,
+        "fallback": 0,
+        "graded": 34,
+        "matched_control_correct": 18,
+        "missing": 0,
+        "model_only": 9,
+        "wilson95": [
+          0.508428945939082,
+          0.808683564359745
+        ],
+        "wrong": 11
+      },
+      "earlier_settled_weeks": {
+        "accuracy": 0.5294117647058824,
+        "additional_correct_for_70": 6,
+        "brier": 0.24996972615141538,
+        "control_only": 0,
+        "correct": 18,
+        "direct": 0,
+        "fallback": 34,
+        "graded": 34,
+        "matched_control_correct": 18,
+        "missing": 0,
+        "model_only": 0,
+        "wilson95": [
+          0.3673671298006892,
+          0.6854849552491152
+        ],
+        "wrong": 16
+      },
+      "native_control": {
+        "accuracy": 0.5294117647058824,
+        "additional_correct_for_70": 6,
+        "brier": 0.24996972615141538,
+        "control_only": 0,
+        "correct": 18,
+        "direct": 34,
+        "fallback": 0,
+        "graded": 34,
+        "matched_control_correct": 18,
+        "missing": 0,
+        "model_only": 0,
+        "wilson95": [
+          0.3673671298006892,
+          0.6854849552491152
+        ],
+        "wrong": 16
+      }
+    },
+    "winner_unrestricted": {
+      "2025_only": {
+        "accuracy": 0.7564432989690721,
+        "additional_correct_for_70": 0,
+        "brier": 0.16931569736088464,
+        "control_only": 0,
+        "correct": 587,
+        "direct": 0,
+        "fallback": 776,
+        "graded": 776,
+        "matched_control_correct": 587,
+        "missing": 0,
+        "model_only": 0,
+        "wilson95": [
+          0.7250281755619602,
+          0.7853319694370896
+        ],
+        "wrong": 189
+      },
+      "2026_hindsight": {
+        "accuracy": 0.7577319587628866,
+        "additional_correct_for_70": 0,
+        "brier": 0.17090816475124668,
+        "control_only": 7,
+        "correct": 588,
+        "direct": 776,
+        "fallback": 0,
+        "graded": 776,
+        "matched_control_correct": 587,
+        "missing": 0,
+        "model_only": 8,
+        "wilson95": [
+          0.7263643936538507,
+          0.7865603751894154
+        ],
+        "wrong": 188
+      },
+      "earlier_settled_weeks": {
+        "accuracy": 0.75,
+        "additional_correct_for_70": 0,
+        "brier": 0.17363696051314512,
+        "control_only": 7,
+        "correct": 582,
+        "direct": 708,
+        "fallback": 68,
+        "graded": 776,
+        "matched_control_correct": 587,
+        "missing": 0,
+        "model_only": 2,
+        "wilson95": [
+          0.7183525319946165,
+          0.7791844937833516
+        ],
+        "wrong": 194
+      },
+      "native_control": {
+        "accuracy": 0.7564432989690721,
+        "additional_correct_for_70": 0,
+        "brier": 0.16931569736088464,
+        "control_only": 0,
+        "correct": 587,
+        "direct": 776,
+        "fallback": 0,
+        "graded": 776,
+        "matched_control_correct": 587,
+        "missing": 0,
+        "model_only": 0,
+        "wilson95": [
+          0.7250281755619602,
+          0.7853319694370896
+        ],
+        "wrong": 189
+      }
+    }
+  },
+  "recipes_per_market": 25,
+  "registration_sha256": "733bdb7e7ab0e8aa1befe21209b70ff323cfffd8e03d115049520860a548ba83",
+  "selected_awaiting_certified_settlement": {},
+  "study": "FBS_V158_PRIOR_SETTLEMENT_WEEKLY_BLENDS_R1",
+  "years": {
+    "2025": 128,
+    "2026": 1719
+  }
+}

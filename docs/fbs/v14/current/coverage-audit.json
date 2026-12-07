@@ -1,0 +1,72 @@
+{
+  "audited_fixture_targets": 3604,
+  "completed_fixtures": 901,
+  "coverage": {
+    "spread": {
+      "decisive_contract_counts_per_unresolved_fixture": {
+        "1": 125,
+        "10": 2,
+        "2": 57,
+        "3": 33,
+        "4": 34,
+        "5": 13,
+        "6": 8,
+        "7": 3,
+        "8": 2,
+        "9": 2
+      },
+      "maximum_eligible": 823,
+      "minimum_eligible": 748,
+      "proven_no_pair": 78,
+      "selected": 544,
+      "unresolved": 279,
+      "unresolved_with_qualifying_pair": 204
+    },
+    "total": {
+      "decisive_contract_counts_per_unresolved_fixture": {
+        "1": 76,
+        "19": 306,
+        "2": 44,
+        "3": 33,
+        "4": 16,
+        "5": 18,
+        "6": 7,
+        "7": 3,
+        "8": 1
+      },
+      "maximum_eligible": 869,
+      "minimum_eligible": 506,
+      "proven_no_pair": 32,
+      "selected": 365,
+      "unresolved": 504,
+      "unresolved_with_qualifying_pair": 141
+    },
+    "winner": {
+      "decisive_contract_counts_per_unresolved_fixture": {
+        "1": 306,
+        "2": 64
+      },
+      "maximum_eligible": 404,
+      "minimum_eligible": 42,
+      "proven_no_pair": 497,
+      "selected": 34,
+      "unresolved": 370,
+      "unresolved_with_qualifying_pair": 8
+    },
+    "winner_unrestricted": {
+      "decisive_contract_counts_per_unresolved_fixture": {
+        "1": 125
+      },
+      "maximum_eligible": 901,
+      "minimum_eligible": 776,
+      "selected": 776,
+      "unresolved": 125,
+      "unresolved_with_qualifying_pair": 0
+    }
+  },
+  "method": "Independently recompute reciprocal-ask ranks, compare each possible challenger with the best observed pair, and check the sealed selection and control. Quote absence and menu exclusions retain their original source evidence. Recovery ordering uses only quote evidence.",
+  "queue_rows": 7523,
+  "quote_recovery_queue_sha256": "3ee19426ae39338c855c7ca91e992437280daa4aa071f50fa2fd57ffcfdd4a46",
+  "season": "2026",
+  "spread_target_manifest_sha256": "1bfcc200d23664426c0d8df741c57490abca6a588f5b2c45a46142df816cb09b"
+}

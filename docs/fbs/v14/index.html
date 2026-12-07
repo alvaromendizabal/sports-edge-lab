@@ -6,9 +6,9 @@
 <h1>FBS football</h1><p class="sub" id="status" role="status">Loading the 2026 season board…</p>
 <section><h2>Upcoming picks</h2><p id="up-meta"></p><div id="cards" class="cards"></div><p class="note">Early picks use the exchange quote time shown. The final selection is due 15 minutes before scheduled kickoff. Gross payouts exclude fees.</p></section>
 <section><h2>Season accuracy</h2><div id="results" class="table"></div><p class="note">The market benchmark picks the shorter gross payout, with native NO on equal asks. Wilson intervals describe the observed policy on its graded games. Searching many policies introduces additional uncertainty.</p></section>
-<section><h2>The 70% spread target</h2><div id="search"></div></section>
+<section><h2>The 70% spread target</h2><div id="search"></div><p>December 6 settlement-based comparison: 277 of 544 spreads (50.92%) with recipes selected on earlier weeks, and 296 of 544 (54.41%) when selected on all 2026 outcomes. <a href="https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/fbs/v14/research/settlement-weekly-2026-12-06">Check all model trials and per-game records</a>.</p></section>
 <section><h2>All completed games</h2><div class="tools"><label>Find a team <input id="query" type="search" placeholder="Team name"></label><div class="pager"><button id="prev">Back</button><span id="count"></span><button id="next">Next</button></div></div><div id="games" class="table"></div><p class="mobilehint">Scroll the table for handicaps, totals, projections and graded picks. An empty market pick means its source record is unresolved, ineligible or ungraded.</p></section>
-<p style="padding-top:20px"><a href="https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/fbs/v14/current">Open the source tables, full leaderboard and individual market status on GitHub</a></p>
+<p><a href="https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/v14/owner-status.md">Owner run status and remaining source gaps</a> · <a href="https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/fbs/v14/forward/401862844">Army–Navy issued previews and cutoff records</a></p><p style="padding-top:20px"><a href="https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/fbs/v14/current">Open the source tables, full leaderboard and individual market status on GitHub</a></p>
 </main><script id="packed" type="application/json">null</script><script>
 "use strict";
 const $=id=>document.getElementById(id), el=(tag,s)=>{const e=document.createElement(tag);if(s!=null)e.textContent=s;return e};
@@ -17,14 +17,50 @@ function table(id,heads,rows){const t=el('table'),tr=el('tr');heads.forEach(x=>t
 function time(x){return x?new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(new Date(x)):'Pending'}
 const pct=n=>n==null||n===''?'—':(100*Number(n)).toFixed(1)+'%';
 function prettyLine(v){if(!v)return '';const z=v.split('/').map(Number),n=z.length===2?z[0]/z[1]:z[0];return Number.isFinite(n)?(n>0?'+':'')+n:v}
+async function newerPicks(board) {
+  // Each forward record must share the fixture, scheduled start and registered cutoff.
+  const requests = new Map();
+  async function get(id, phase) {
+    const key = id + "/" + phase;
+    if (!requests.has(key)) {
+      requests.set(key, fetch("forward/" + key + "/latest.json", {cache:"no-cache"})
+        .then(response => response.ok ? response.json() : null).catch(() => null));
+    }
+    return requests.get(key);
+  }
+  return Promise.all(board.map(async row => {
+    if (!/^\d+$/.test(row.game_id)) return row;
+    const [capture, preview] = await Promise.all([get(row.game_id,"capture"), get(row.game_id,"preview")]);
+    function matches(doc) {
+      const kickoff = doc && (doc.scheduled_start_utc || doc.kickoff_utc);
+      return doc && String(doc.game_id) === row.game_id && Date.parse(kickoff) === Date.parse(row.scheduled_start_utc)
+        && Date.parse(doc.cutoff_utc) === Date.parse(row.cutoff_utc);
+    }
+    if (matches(capture)) {
+      const target = capture.targets?.[row.kind], issued = capture.picks?.[row.kind];
+      if (target && target.target_id === row.target_id) {
+        return {...row, pick:issued?.pick || target.status, status:issued?.issue_category || target.status,
+          probability:issued?.pick_probability, price:issued ? target[issued.side.toLowerCase()+"_ask"] : null,
+          quote_asof_utc:target.quote_utc || "", reported_at_utc:issued?.issued_utc || capture.published_utc};
+      }
+    }
+    const obs = matches(preview) && preview.observations.find(x => x.kind === row.kind && x.target_id === row.target_id);
+    if (obs && Date.parse(obs.quote_observed_utc) > Date.parse(row.quote_asof_utc || 0)) {
+      return {...row, pick:obs.pick || obs.preview_status, probability:obs.pick_probability, price:obs.purchase_ask,
+        status:"early_quote_preview", quote_asof_utc:obs.quote_observed_utc, reported_at_utc:preview.issued_utc};
+    }
+    return row;
+  }));
+}
 async function start(){let d=JSON.parse($('packed').textContent);
 if(!d){const names=['publication.json','next-seven-days.csv','leaderboard.csv','season.csv'];const a=await Promise.all(names.map(async n=>{const r=await fetch('current/'+n);if(!r.ok)throw Error(n);return r.text()}));d={meta:JSON.parse(a[0]),next:csv(a[1]),metrics:csv(a[2]),games:csv(a[3])}}
-const {meta,next,metrics,games}=d;
+const {meta,metrics,games}=d;
+const next=JSON.parse($('packed').textContent) ? d.next : await newerPicks(d.next);
 $('status').textContent='2026 season, including postseason as played · '+games.length+' completed games · Updated '+time(meta.as_of_utc);
 const datePt=s=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date(s));
 const today=new Set(next.filter(r=>datePt(r.scheduled_start_utc)===datePt(meta.as_of_utc)).map(r=>r.game_id)).size;
 $('up-meta').textContent=today+' FBS game'+(today===1?'':'s')+' today. '+new Set(next.map(r=>r.game_id)).size+' upcoming matchup(s) on the published board.';
-for(const r of next){let c=el('article');c.className='card';c.append(el('small',r.away+' vs '+r.home+' · '+r.kind),el('strong',r.pick||'Pending'),el('div',pct(r.probability)+' model probability'),el('div',r.price?'Purchase ask $'+Number(r.price).toFixed(2):'Price pending'),el('small','Quote '+time(r.quote_asof_utc)),el('br'),el('small','T−15 '+time(r.cutoff_utc)));$('cards').append(c)}
+for(const r of next){let c=el('article');c.className='card';c.append(el('small',r.away+' vs '+r.home+' · '+r.kind),el('strong',r.pick||'Pending'),el('div',pct(r.probability)+' model probability'),el('div',r.price?'Purchase ask $'+Number(r.price).toFixed(2):'Price pending'),el('small',(r.status||'').replaceAll('_',' ')+' · issued '+time(r.reported_at_utc)),el('br'),el('small','Quote '+time(r.quote_asof_utc)),el('br'),el('small','T−15 '+time(r.cutoff_utc)));$('cards').append(c)}
 const names={outright:'Official outright winner',winner_native_settled:'Native winner settlement',winner_unrestricted:'Winner, all prices at T−15',winner:'Winner, both payouts ≥1.86',spread:'V14 spread, both payouts ≥1.86',total:'Total, both payouts ≥1.86'};
 const result=[];for(const [k,label] of Object.entries(names)){const v=meta.coverage[k];if(!v)continue;const m=k==='spread'?metrics.find(m=>m.market===k&&m.role.split(', ').includes('trained')):metrics.find(m=>m.market===k&&m.policy_id===(v.trained_leader||v.leader));result.push([label,m?(m.correct+' / '+m.graded):'Unavailable',m?pct(m.accuracy):'—',m?pct(m.wilson_low)+' – '+pct(m.wilson_high):'—',m&&+m.matched_n?m.matched_market_correct+' / '+m.matched_n:'—',v.unresolved,v.proven_no_pair])}
 table('results',['Measure','Correct / graded','Accuracy','95% interval','Matched control','Unresolved','No pair'],result);
