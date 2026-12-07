@@ -45,3 +45,5 @@ The fixed model, weekly earlier-settled selection, highest observed 2026 validat
 [December 7 two-point transfer test and matched controls](research/two-point-gate-20261207/README.md)
 
 [Neighboring Kalshi strikes on the same held-out FBS fixtures](research/native-neighbors-20261207/README.md)
+
+[December 14–20 bowl and CFP projections and decision deadlines](forward/2026-12-14-to-20/README.md)

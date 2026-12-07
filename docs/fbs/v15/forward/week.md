@@ -18,3 +18,5 @@ Updated 2026-12-07T18:52:24.579423+00:00. All deadlines use Pacific time. The ea
 [Issue clocks, primary and challenger picks](week.csv) · [Season validation](../current/README.md) · [All fixtures and future slots](../current/season.csv)
 
 [Navy’s December 7 kickoff confirmation](https://navysports.com/news/2026/12/7/football-the-greatest-rivalry-in-sports-returns-saturday-as-army-and-navy-meet-for-127th-time.aspx) · [NCAA postseason schedule](https://www.ncaa.com/news/football/article/2026-12-06/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times)
+
+[December 14–20 bowl and CFP projections and decision deadlines](2026-12-14-to-20/README.md)

@@ -21,6 +21,10 @@ HERE = Path(__file__).resolve().parent
 REPO = "https://github.com/alvaromendizabal/sports-edge-lab"
 ALLOWED = {".html", ".css", ".js", ".json", ".csv", ".md", ".gz", ".svg", ".png", ".jpg", ".webp"}
 REVIEWED_TEXT_ASSETS = {
+    "docs/fbs/v15/research/2026-12-07-owner-audit/reconcile.py":
+        "92f43f5de4e27872badd908bf942e439cafde5b86d5998352c8715fb9981f1bb",
+    "docs/fbs/v15/research/2026-12-07-owner-audit/bounds/recheck_fbs_bounds.py":
+        "aa241e9b1972b0599cc4b7536514135e18e055059ffc43860d0e17015bbc1dfb",
     "docs/fbs/v15/research/v160/supplemental.py":
         "7a485dc870e85d62660a1e00b23393a133f66593e7679b835bfbdd67553efb3a",
     "docs/fbs/v15/research/v160/check_science.py":
