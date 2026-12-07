@@ -1,5 +1,25 @@
 <!-- FBS_V15_VALIDATION -->
-**FBS 2026 validation and picks** · [Season and matched Kalshi results](v15/current/README.md) · [All fixtures](v15/current/season.csv) · [Today and next seven days](v15/current/upcoming.md)
+## FBS football · 2026 season validation
+
+As of December 06, 08:06 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+
+| Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
+|---|---:|---:|---:|---:|
+| Winner | 670/901 (74.4%) | 558/780 (71.5%) | 591/780 (75.8%) | 0 |
+| Spread | 314/621 (50.6%) | 314/621 (50.6%) | 315/621 (50.7%) | 280 |
+| Total | 257/558 (46.1%) | 257/558 (46.1%) | 270/558 (48.4%) | 343 |
+
+Spreads and totals use the certified T−15 pair with the highest lower gross payout. Season records above use retrospective cutoff-valid predictions.
+
+**Picks · 2026-12-06 through 2026-12-13, Pacific**
+
+No FBS-involved game is scheduled for 2026-12-06.
+
+| Game | T−15 Pacific | Winner | Spread | Total | Issue |
+|---|---|---|---|---|---|
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 38.5 80.4% | early quote preview |
+
+[Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Season scorecards](v15/current/README.md) · [Every fixture](v15/current/season.csv) · [Forward issues](v15/forward/week.csv) · [Proof and coverage gaps](v15/current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
 <!-- FBS_V14_CURRENT -->

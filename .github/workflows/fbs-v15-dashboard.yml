@@ -1,0 +1,43 @@
+name: FBS V15 public dashboard
+on:
+  push:
+    paths:
+      - docs/fbs/v15/current/**
+      - docs/fbs/v15/forward/week.csv
+      - tools/fbs/v15/dashboard.py
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fbs-v15-dashboard
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            docs/fbs
+            tracks/ncaaf
+            tools/fbs/v15
+      - name: Refresh published views
+        shell: bash
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            python tools/fbs/v15/dashboard.py
+            git add README.md docs/fbs/README.md docs/fbs/v15/README.md tracks/ncaaf/README.md docs/fbs/v15/dashboard-data.json
+            git diff --cached --quiet && exit 0
+            git commit -m 'Refresh FBS validation scores and rolling pick board'
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1

@@ -1,0 +1,134 @@
+"""Build the public FBS landing pages from the verified public board."""
+import csv
+import json
+import re
+from datetime import datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[3]
+BOARD = ROOT / "docs/fbs/v15"
+CURRENT = BOARD / "current"
+PACIFIC = ZoneInfo("America/Los_Angeles")
+HOST = "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site"
+MARKETS = ("winner", "spread", "total")
+
+
+def rows(path):
+    with path.open(newline="", encoding="utf-8-sig") as src:
+        return list(csv.DictReader(src))
+
+
+def instant(value):
+    return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(PACIFIC)
+
+
+def pct(value):
+    return f"{100 * float(value):.1f}%" if value != "" else "—"
+
+
+def count_pct(correct, count):
+    return f"{correct}/{count} ({100*int(correct)/int(count):.1f}%)" if int(count) else "Unavailable"
+
+
+def load_board():
+    receipt = json.loads((CURRENT / "sync-receipt.json").read_text())
+    season = rows(CURRENT / "season.csv")
+    headlines = rows(CURRENT / "validation-headlines.csv")
+    coverage = rows(CURRENT / "coverage.csv")
+    verified = receipt["source_as_of_utc"]
+    anchor = instant(verified).date()
+    by_game = {}
+    games = []
+    for row in season:
+        gid = row["game_id"]
+        if gid in by_game:
+            raise ValueError(f"Duplicate fixture {gid}")
+        start = row["scheduled_start_utc"]
+        date = instant(start).date().isoformat() if start else row["date_pt"]
+        selections = []
+        for prefix in ("winner", "spread_certified", "total_certified", "spread_observed", "total_observed"):
+            status = row[prefix + "_status"]
+            pick = row[prefix + "_fixed_pick"]
+            correct = row[prefix + "_fixed_correct"]
+            selections.append([status, pick, correct, row[prefix + "_control_correct"]])
+        games.append([date, row["away"], row["home"], row["status"], row["round"], row["away_score"], row["home_score"], selections])
+        by_game[gid] = (row, date)
+    season_labels = {str(r["season"]) for r in season}
+    if len(season_labels) != 1:
+        raise ValueError("Mixed fixture seasons")
+    year = season_labels.pop()
+    metrics = []
+    for r in coverage:
+        matching = [h for h in headlines if (h["season"], h["kind"], h["evidence_level"]) == (year, r["kind"], r["evidence_level"])]
+        fixed = next(h for h in matching if h["track"] == "fixed_incumbent")
+        best = next((h for h in matching if h["track"] == "best_observed_validation" and h["family"] == "unrestricted"), {})
+        weekly = next((h for h in matching if h["track"] == "earlier_settled_weekly"), {})
+        if not (int(fixed["graded"]) == int(fixed["correct"])+int(fixed["wrong"]) and int(r["completed"])+int(r["pending"]) == len(season)):
+            raise ValueError("Validation count does not reconcile")
+        fields = "kind evidence_level correct wrong graded accuracy matched_n matched_model_correct matched_market_correct model_only market_only wilson_low wilson_high additional_correct_for_70 direct fallback missing as_issued late_issues replays".split()
+        metrics.append({**{key:fixed[key] for key in fields}, **{key:r[key] for key in ("unresolved","proven_no_pair","selected","target_id")}, "best":best.get("correct",""),"best_n":best.get("graded",""),"trials":best.get("trials",""),"weekly":weekly.get("correct",""),"weekly_n":weekly.get("graded","")})
+    issues = {}
+    for source in [CURRENT / "next-seven-days.csv", BOARD / "forward/week.csv"]:
+        if not source.is_file():
+            continue
+        for issue in rows(source):
+            key = (issue["game_id"], issue["kind"])
+            if key[0] not in by_game or not issue.get("issued_utc") or not issue.get("pick"):
+                continue
+            old = issues.get(key,{})
+            # Preserve final capture precedence over later previews and preserve original issue clocks.
+            def order(x):
+                return (x.get("issue_category","") in ("as_issued","at_cutoff","t15_as_issued"), x.get("issued_utc",""))
+            if order(issue) >= order(old):
+                issues[key] = {**old, **{k:v for k,v in issue.items() if v}}
+    if issues:
+        anchor = max(anchor, max(instant(i["issued_utc"]).date() for i in issues.values()))
+    anchor = max(anchor, datetime.now(PACIFIC).date())
+    end = anchor + timedelta(days=7)
+    week = []
+    for gid,(g,date) in sorted(by_game.items(), key=lambda pair:pair[1][0]["scheduled_start_utc"]):
+        if not date or not anchor.isoformat() <= date <= end.isoformat(): continue
+        picks = []
+        for market in MARKETS:
+            issue = issues.get((gid,market),{})
+            keys = "pick model_probability issue_category quote_utc issued_utc ticker challenger_pick challenger_probability".split()
+            picks.append({k:issue.get(k,"") for k in keys})
+        week.append({"id":gid,"date":date,"away":g["away"],"home":g["home"],"cutoff":g["cutoff_utc"],"kickoff":g["scheduled_start_utc"],"status":g["status"],"picks":picks})
+    return {"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
+
+
+def block(data,prefix):
+    lines=["<!-- FBS_V15_VALIDATION -->", f'## FBS football · {data["year"]} season validation', "",
+           f'As of {instant(data["verified"]):%B %d, %I:%M %p %Z}, the owner has {data["complete"]} completed games, {data["future"]} scheduled games with named teams and {data["open"]} open postseason slots.',"",
+           "| Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |",
+           "|---|---:|---:|---:|---:|"]
+    for m in data["metrics"]:
+        if m["evidence_level"]=="observed":continue
+        lines.append(f'| {m["kind"].title()} | {count_pct(m["correct"],m["graded"])} | {count_pct(m["matched_model_correct"],m["matched_n"])} | {count_pct(m["matched_market_correct"],m["matched_n"])} | {m["unresolved"]} |')
+    lines+=["","Spreads and totals use the certified T−15 pair with the highest lower gross payout. Season records above use retrospective cutoff-valid predictions.", "",
+            f'**Picks · {data["start"]} through {data["end"]}, Pacific**', ""]
+    if all(g["date"]!=data["start"] for g in data["week"]):
+        lines += [f'No FBS-involved game is scheduled for {data["start"]}.', ""]
+    if data["week"]:
+        lines+=["| Game | T−15 Pacific | Winner | Spread | Total | Issue |","|---|---|---|---|---|---|"]
+    for g in data["week"]:
+        picks=[p["pick"]+" "+pct(p["model_probability"]) if p["pick"] else "Pending" for p in g["picks"]]
+        category=", ".join(dict.fromkeys(p["issue_category"].replace("_"," ") for p in g["picks"] if p["issue_category"]))
+        lines.append(f'| {g["away"]} vs {g["home"]} | {instant(g["cutoff"]):%b %d, %I:%M %p %Z} | '+" | ".join(picks)+" | "+(category or "Pending")+" |")
+    lines+=["",f"[Live dashboard]({HOST}) · [Season scorecards]({prefix}current/README.md) · [Every fixture]({prefix}current/season.csv) · [Forward issues]({prefix}forward/week.csv) · [Proof and coverage gaps]({prefix}current/coverage-gaps.csv.gz)","<!-- /FBS_V15_VALIDATION -->"]
+    return "\n".join(lines)
+
+
+def main():
+    data=load_board()
+    (BOARD/"dashboard-data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",",":"))+"\n")
+    for name,prefix in (("README.md","docs/fbs/v15/"),("tracks/ncaaf/README.md","../../docs/fbs/v15/"),("docs/fbs/README.md","v15/"),("docs/fbs/v15/README.md","")):
+        path=ROOT/name
+        src=path.read_text()
+        updated,count=re.subn(r"<!-- FBS_V15_VALIDATION -->.*?<!-- /FBS_V15_VALIDATION -->",lambda _:block(data,prefix),src,flags=re.S)
+        if count>1: raise ValueError(f"Duplicate board in {path}")
+        path.write_text(updated if count else block(data,prefix)+"\n\n"+src)
+
+if __name__=="__main__":
+    main()
