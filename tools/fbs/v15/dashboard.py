@@ -95,7 +95,32 @@ def load_board():
             keys = "pick model_probability issue_category quote_utc issued_utc ticker challenger_pick challenger_probability".split()
             picks.append({k:issue.get(k,"") for k in keys})
         week.append({"id":gid,"date":date,"away":g["away"],"home":g["home"],"cutoff":g["cutoff_utc"],"kickoff":g["scheduled_start_utc"],"status":g["status"],"picks":picks})
-    return {"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
+    study_dir = BOARD / "research/v160"
+    analysis = CURRENT / "v160-validation-scorecards.csv"
+    analysis_label = "Current verified production"
+    if not analysis.exists():
+        analysis = study_dir / "V160_VALIDATION_SCORECARDS.csv"
+        analysis_label = "December 6 held-week study on the V159 production return"
+    tests = []
+    if analysis.is_file():
+        candidates = [r for r in rows(analysis) if r["season"] == year and r["policy_id"].startswith("v160_") and r["graded"] != "0"]
+        for m in metrics:
+            cohort = [r for r in candidates if r["kind"] == m["kind"] and r["evidence_level"] == m["evidence_level"]]
+            if not cohort:
+                continue
+            best = min(cohort,key=lambda r:(-float(r["accuracy"]),float(r["brier"] or "inf"),r["policy_id"]))
+            keys = "kind evidence_level policy_id correct graded matched_model_correct matched_market_correct matched_n additional_correct_for_70".split()
+            tests.append({k:best[k] for k in keys})
+    freeze = CURRENT / "v160-forward-freeze.json"
+    if not freeze.is_file():
+        freeze = study_dir / "V160_FORWARD_FREEZE.json"
+    if freeze.is_file():
+        forecasts = json.loads(freeze.read_text())
+        for g in week:
+            f = next((f for f in forecasts["fixtures"] if f["game_id"]==g["id"] and f["cutoff_utc"]==g["cutoff"]),{})
+            g["transfer"] = {market:{k:call[k] for k in ("pick","pick_probability","issue_class") if k in call} for market,call in f.get("picks",{}).items()}
+            g["transfer_issued"] = f.get("as_of_utc","")
+    return {"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
 
 
 def block(data,prefix):
@@ -116,7 +141,12 @@ def block(data,prefix):
         picks=[p["pick"]+" "+pct(p["model_probability"]) if p["pick"] else "Pending" for p in g["picks"]]
         category=", ".join(dict.fromkeys(p["issue_category"].replace("_"," ") for p in g["picks"] if p["issue_category"]))
         lines.append(f'| {g["away"]} vs {g["home"]} | {instant(g["cutoff"]):%b %d, %I:%M %p %Z} | '+" | ".join(picks)+" | "+(category or "Pending")+" |")
-    lines+=["",f"[Live dashboard]({HOST}) · [Season scorecards]({prefix}current/README.md) · [Every fixture]({prefix}current/season.csv) · [Forward issues]({prefix}forward/week.csv) · [Proof and coverage gaps]({prefix}current/coverage-gaps.csv.gz)","<!-- /FBS_V15_VALIDATION -->"]
+    if data["tests"]:
+        lines += ["", "**" + data["analysis_label"] + "** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.", ""]
+        for m in data["tests"]:
+            if m["evidence_level"] == "observed": continue
+            lines.append(f'- {m["kind"].title()} · {count_pct(m["correct"],m["graded"])}. Matched model {m["matched_model_correct"]}/{m["matched_n"]}, Kalshi {m["matched_market_correct"]}/{m["matched_n"]}.')
+    lines+=["",f"[Held-week tests, uncertainty and transfer results]({prefix}research/v160/README.md) · [Live dashboard]({HOST}) · [Season scorecards]({prefix}current/README.md) · [Every fixture]({prefix}current/season.csv) · [Forward issues]({prefix}forward/week.csv) · [Proof and coverage gaps]({prefix}current/coverage-gaps.csv.gz)","<!-- /FBS_V15_VALIDATION -->"]
     return "\n".join(lines)
 
 

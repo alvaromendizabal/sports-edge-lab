@@ -4,6 +4,7 @@ on:
     paths:
       - docs/fbs/v15/current/**
       - docs/fbs/v15/forward/week.csv
+      - docs/fbs/v15/research/v160/V160_VALIDATION_SCORECARDS.csv
       - tools/fbs/v15/dashboard.py
   schedule:
     - cron: '37 * * * *'

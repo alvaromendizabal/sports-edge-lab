@@ -25,9 +25,15 @@ No FBS-involved game is scheduled for 2026-12-06.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 38.5 80.4% | early quote preview |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | early quote preview |
 
-[Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Season scorecards](docs/fbs/v15/current/README.md) · [Every fixture](docs/fbs/v15/current/season.csv) · [Forward issues](docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](docs/fbs/v15/current/coverage-gaps.csv.gz)
+**December 6 held-week study on the V159 production return** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
+
+- Winner · 694/901 (77.0%). Matched model 581/780, Kalshi 591/780.
+- Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.
+- Total · 277/558 (49.6%). Matched model 277/558, Kalshi 270/558.
+
+[Held-week tests, uncertainty and transfer results](docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Season scorecards](docs/fbs/v15/current/README.md) · [Every fixture](docs/fbs/v15/current/season.csv) · [Forward issues](docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](docs/fbs/v15/current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
 <!-- SHARED_V15_OWNER_PROTOCOL -->
