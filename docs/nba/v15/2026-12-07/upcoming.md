@@ -2,17 +2,17 @@
 
 45 official fixtures. 44 team-winner forecasts. Native contracts with issued picks include 24 winners, 6 spreads and 6 totals. Times are Pacific unless marked UTC.
 
-Board generated 2026-12-07T21:50:28.367330+00:00. Native quotes observed at winner 21:50:25 UTC, spread 21:50:16 UTC, total 21:50:22 UTC. Each spread and total maximizes the smaller reciprocal ask payout among the observed executable pairs.
+Board generated 2026-12-07T21:59:59.396694+00:00. Native quotes observed at winner 21:59:51 UTC, spread 21:59:48 UTC, total 21:59:45 UTC. Each spread and total maximizes the smaller reciprocal ask payout among the observed executable pairs.
 
 [Fixture rows and clocks](upcoming.csv) · [Contract identities, prices, controls and forecast clocks](upcoming-markets.csv)
 
-Each entry uses a December 7 pregame observation. The priced calls were issued at 1:50:27 PM, 1:50:28 PM Pacific. No games are scheduled on 2026-12-09.
+Each entry uses a December 7 pregame observation. The priced calls were issued at 1:59:59 PM Pacific. No games are scheduled on 2026-12-09.
 
 ## 2026-12-07
 
 | Tip PT | Matchup | Winner | Spread | Total |
 |---|---|---|---|---|
-| 04:00 PM PST | Miami Heat at Indiana Pacers | Miami Heat · 70.1% · 46¢ | Miami Heat +2.5 · 76.3% · 52¢ | Under 234.5 · 61.0% · 50¢ |
+| 04:00 PM PST | Miami Heat at Indiana Pacers | Miami Heat · 70.1% · 46¢ | Miami Heat +2.5 · 76.3% · 52¢ | Under 234.5 · 61.0% · 49¢ |
 | 04:30 PM PST | Charlotte Hornets at Toronto Raptors | Toronto Raptors · 68.4% · 70¢ | Charlotte Hornets +6.5 · 58.4% · 51¢ | Over 207.5 · 73.4% · 51¢ |
 | 05:00 PM PST | Brooklyn Nets at Chicago Bulls | Chicago Bulls · 59.4% · 58¢ | Chicago Bulls -2.5 · 57.6% · 52¢ | Under 228.5 · 54.7% · 52¢ |
 | 05:00 PM PST | Golden State Warriors at New Orleans Pelicans | Golden State Warriors · 58.6% · 58¢ | Golden State Warriors -2.5 · 53.8% · 53¢ | Under 235.5 · 79.0% · 52¢ |
@@ -21,7 +21,7 @@ Each entry uses a December 7 pregame observation. The priced calls were issued a
 
 | Tip PT | Matchup | Winner | Spread | Total |
 |---|---|---|---|---|
-| 04:00 PM PST | Boston Celtics at Atlanta Hawks | Atlanta Hawks · 57.2% · 40¢ | Atlanta Hawks +3.5 · 65.4% · 50¢ | Over 214.5 · 51.9% · 53¢ |
+| 04:00 PM PST | Boston Celtics at Atlanta Hawks | Atlanta Hawks · 57.2% · 40¢ | Atlanta Hawks +3.5 · 65.4% · 49¢ | Over 214.5 · 51.9% · 53¢ |
 | 06:30 PM PST | San Antonio Spurs at Memphis Grizzlies | San Antonio Spurs · 56.3% · 74¢ | Memphis Grizzlies +7.5 · 63.4% · 50¢ | Over 220.5 · 55.9% · 50¢ |
 
 ## 2026-12-10
@@ -33,7 +33,7 @@ Each entry uses a December 7 pregame observation. The priced calls were issued a
 | 04:00 PM PST | Indiana Pacers at Washington Wizards | Indiana Pacers · 50.7% · 62¢ | No listed spread contract | No listed total contract |
 | 04:00 PM PST | Detroit Pistons at Philadelphia 76ers | Philadelphia 76ers · 51.0% · 70¢ | No listed spread contract | No listed total contract |
 | 04:30 PM PST | New Orleans Pelicans at Brooklyn Nets | Brooklyn Nets · 60.5% · 50¢ | No listed spread contract | No listed total contract |
-| 04:30 PM PST | Cleveland Cavaliers at Miami Heat | Miami Heat · 67.7% · 61¢ | No listed spread contract | No listed total contract |
+| 04:30 PM PST | Cleveland Cavaliers at Miami Heat | Miami Heat · 67.7% · 59¢ | No listed spread contract | No listed total contract |
 | 05:00 PM PST | Toronto Raptors at Milwaukee Bucks | Milwaukee Bucks · 51.4% · 38¢ | No listed spread contract | No listed total contract |
 | 05:00 PM PST | Portland Trail Blazers at Dallas Mavericks | Portland Trail Blazers · 55.3% · 53¢ | No listed spread contract | No listed total contract |
 | 06:00 PM PST | Oklahoma City Thunder at Phoenix Suns | Phoenix Suns · 56.7% · 40¢ | No listed spread contract | No listed total contract |
@@ -52,7 +52,7 @@ Each entry uses a December 7 pregame observation. The priced calls were issued a
 
 | Tip PT | Matchup | Winner | Spread | Total |
 |---|---|---|---|---|
-| 02:00 PM PST | Milwaukee Bucks at Memphis Grizzlies | Memphis Grizzlies · 57.8% · 78¢ | No listed spread contract | No listed total contract |
+| 02:00 PM PST | Milwaukee Bucks at Memphis Grizzlies | Memphis Grizzlies · 57.8% · 80¢ | No listed spread contract | No listed total contract |
 | 04:00 PM PST | Charlotte Hornets at Washington Wizards | Washington Wizards · 52.0% forecast · no listed winner contract | No listed spread contract | No listed total contract |
 | 04:30 PM PST | Orlando Magic at Philadelphia 76ers | Philadelphia 76ers · 51.0% forecast · no listed winner contract | No listed spread contract | No listed total contract |
 | 05:00 PM PST | Golden State Warriors at Cleveland Cavaliers | Cleveland Cavaliers · 54.5% forecast · no listed winner contract | No listed spread contract | No listed total contract |
@@ -65,7 +65,7 @@ Each entry uses a December 7 pregame observation. The priced calls were issued a
 
 | Tip PT | Matchup | Winner | Spread | Total |
 |---|---|---|---|---|
-| 12:00 PM PST | Boston Celtics at Brooklyn Nets | Boston Celtics · 62.6% · 69¢ | No listed spread contract | No listed total contract |
+| 12:00 PM PST | Boston Celtics at Brooklyn Nets | Boston Celtics · 62.6% · 70¢ | No listed spread contract | No listed total contract |
 | 12:30 PM PST | Toronto Raptors at Oklahoma City Thunder | Toronto Raptors · 50.0% forecast · no listed winner contract | No listed spread contract | No listed total contract |
 | 02:00 PM PST | Detroit Pistons at Indiana Pacers | Detroit Pistons · 56.9% · 56¢ | No listed spread contract | No listed total contract |
 | 03:00 PM PST | Houston Rockets at Chicago Bulls | Houston Rockets · 58.0% forecast · no listed winner contract | No listed spread contract | No listed total contract |
