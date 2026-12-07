@@ -1,3 +1,13 @@
+<!-- NFL_V15_CURRENT -->
+## NFL V15 · 191-final validation and forward picks
+
+**[December 6 scorecard](current/research/v15-validation-191-20261206/README.md)** · [Full-season fixture ledger](current/research/v15-validation-191-20261206/season-fixtures.csv) · [Weekly picks and cutoffs](current/research/v15-validation-191-20261206/weekly-picks.md) · [7:20 p.m. Pacific priced board](current/research/v15-validation-191-20261206/weekly-picks-1920.csv)
+
+At 191 finals, the highest observed held-out policies graded **132/190 winners (69.47%), 105/191 spreads (54.97%) and 106/191 totals (55.50%)**, against matched shorter-payout controls of 129, 99 and 101 correct. These leaders were identified after reviewing the season and are selection-exposed. The registered earlier-week policy scored fewer correct—122/190, 91/191 and 94/191—and remains visible. Market-wide proof covers 177 spreads and 174 totals; missing or competing evidence stays explicit.
+
+The separately frozen 15-game forward cohort has zero settled grades. A later grade counts only when fixture, cutoff, ticker and signed terms match the pre-settlement commitment. [Public forward receipt](current/research/v15-validation-191-20261206/forward-receipt.json) · [Release qualification](current/research/v15-validation-191-20261206/release-receipt.json) · [Earlier 6:31 p.m. repaired scorecard](current/research/v15-validation/validation.md) · [Earlier December 6 edition](current/research/v15-validation-20261206/README.md)
+<!-- END_NFL_V15_CURRENT -->
+
 <!-- NFL_V14_CURRENT -->
 ## NFL · 2026 season on Kalshi
 
