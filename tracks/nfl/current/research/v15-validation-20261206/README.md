@@ -1,5 +1,7 @@
 # NFL · T−15 validation and upcoming picks
 
+**Later December 6 update.** The 6:31 p.m. Pacific refresh provides three named forecast directions for all 27 games on the Dec 6–13 board. The linked update also records the production incident and additional held-out challengers. [Current board and research](../v15-repair-20261206/README.md)
+
 **December 6, 2026, Pacific · 191 final NFL games.** The registered policy selected a model using earlier settled weeks. Its season-to-date record includes the fixed Kalshi fallback during the first four weeks and on games missing a usable model input. The 70% goal applies to each market separately.
 
 | Market | Correct / graded | Wrong | Accuracy and 95% Wilson interval | Kalshi control on the same games | More correct for 70% |

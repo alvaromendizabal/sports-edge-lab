@@ -32,3 +32,12 @@ Deliver a validation-only season-to-date three-market scorecard, market-wide and
 Carry source recovery, grading, finite registered comparisons and board publication through one invocation while useful work and budget remain. A failed task leaves unrelated tasks runnable. Publish verified results and resumable status to the existing NFL GitHub board and check the commit. Preserve licensed inputs privately. Prepare and cold/warm qualify the NFL package on the real owner path with the shared resource guards and verified Space/S3 hashes. Return the guarded command to me. I launch the main research run.
 
 Start from the [weekly held-out comparison](../../../tracks/nfl/current/research/v15-validation-20261206/README.md). Reuse the saved candidate decisions and original timing evidence. Keep private work on the development games out of reporting. The two-season historical ranking remains provisional until both validation seasons have authentic targets and usable, properly trained model predictions.
+
+
+## Acceptance after the December 6 production return
+
+Resume the latest verified production pointer and all verified partials. Keep the 191-final panel as a dated regression check. Count an archived contract selection, a new native quote, a newly resolved target, a completed fit and a validation grade as separate operations. Publish unique fixtures and per-market targets alongside physical row counts.
+
+On HTTP 429, preserve the requested job and the time at which the exchange permits retry. Let independent scientific work advance while the source queue waits. Reattempt the same job when eligible within the invocation guard, or record it as deferred with a retry time. A transient failure must preserve the last verified public preview with both observation and failed-refresh times. An authentic later snapshot establishing a market's absence has a different disposition. Reconcile postseason and regular-season schedule proof separately.
+
+Exercise the production source queue, target and settlement lookup, forecast fallback and restoration, actual chronological fits, checkpoint verification, and read-back of a sanitized publication request under bounded qualification on the owner Space. Test both a provider backoff that expires and a budget-limited deferral. Reconcile new/reused fits against durable fingerprinted outputs. Each board must cite its source time and actual publication stage. [Production incident, validation and refreshed picks](../../../tracks/nfl/current/research/v15-repair-20261206/README.md)
