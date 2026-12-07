@@ -1,7 +1,7 @@
 {
   "schema": "fbs.v157.public.1",
   "target": "V14_T15_MIN186_UNCAPPED_R1",
-  "as_of_utc": "2026-12-07T00:22:29.974124+00:00",
+  "as_of_utc": "2026-12-07T00:38:05.524281+00:00",
   "spread_target_sha256": "1bfcc200d23664426c0d8df741c57490abca6a588f5b2c45a46142df816cb09b",
   "coverage": {
     "outright": {
@@ -72,5 +72,5 @@
   "upcoming_games": 1,
   "known_pair_unresolved": 204,
   "minimum_eligible": 748,
-  "publication_phase": "bounded_qualification"
+  "publication_phase": "resumable_preliminary"
 }
