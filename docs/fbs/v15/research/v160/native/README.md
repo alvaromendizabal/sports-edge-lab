@@ -29,3 +29,19 @@ A bounded alternate-route replay covered eight spreads, eight totals and four mi
 The owner’s existing Odds API plan returned Kalshi outcome identifiers and alternative strikes. Two exact-deadline queries covered Texas Tech–Utah and Penn State–Maryland. Each returned a snapshot 264 seconds before the deadline. The next available snapshot was 36 seconds after it. Both samples supplied normalized prices and native outcome identifiers. Neither included a dollar-denominated native ask field, sizes, exchange terms or a gap-free sequence covering the intervening seconds. The vendor reported 100 credits across the two requests. These observations remain available as earlier market inputs. [Provider clock audit](2026-provider-clock-audit.csv) · [Provider historical API](https://the-odds-api.com/liveapi/guides/v4/#historical-event-odds)
 
 [Source receipts](source-receipt.json)
+
+## Twelve recovered October 2025 schedules and five validation picks
+
+On October 4, 2025, a single historical Odds API fixture-list response issued at 12:10:38 p.m. Pacific identified 12 games whose retained schedule lacked a pregame witness. The NCAA's Week 6 scoreboard independently confirmed each home team, away team and 12:30 p.m. kickoff. Each recovered decision time is 12:15 p.m. Pacific. The provider charged one credit for this request, bringing the source qualification total to 101 credits. The receipt hashes in the clock ledger identify both source responses. [Twelve recovered schedule witnesses](2025-supplemental-schedule-witnesses.csv)
+
+Two fixtures were chosen by ascending game ID before recovering menus or grading predictions. Penn State at UCLA and Washington at Maryland yielded five authentic target lines. All five had an earlier-season fitted ridge model, saved score distribution and same-target Kalshi control available. The original training and input clocks passed the existing owner checks. The selections were retrospective replays. All five policy decisions were hashed together before joining the exchange settlements. Zero new fits or tuning trials were needed. These results have their own validation denominator.
+
+| October 4 supplemental validation | Model correct / graded | Shorter-gross Kalshi correct / graded | Model-only / control-only correct |
+| --- | ---: | ---: | ---: |
+| Established winner | 1/2 | 1/2 | 0/0 |
+| Certified spread | Unavailable | Unavailable | — |
+| Observed spread | 2/2 | 1/2 | 1/0 |
+| Certified total | Unavailable | Unavailable | — |
+| Observed total | 1/1 | 1/1 | 0/0 |
+
+Across the two games, unresolved rivals prevent either spread or total from being certified. Penn State–UCLA also lacks an observed total pair. The other ten newly clocked fixtures await native target recovery. A further 315 games in 2025 still lack verified pregame schedule versions, representing 149 distinct candidate deadlines. Each deadline groups the fixtures that a single provider event-list snapshot could cover. For reuse, verify that the historical snapshot was available by the cutoff, match both named teams and kickoff against the NCAA archive, then seal the vintage before fitting or grading. The remaining 286 unverified 2024 clocks span 134 distinct times, all before the first exchange sports filing. [Supplemental target audit](2025-supplemental-native-targets.csv) · [Picks, probabilities and settlements](2025-supplemental-saved-model-picks.csv) · [Validation scorecards and Wilson intervals](2025-supplemental-validation-scorecards.csv) · [Remaining 2025 schedule cohorts](2025-remaining-schedule-cohorts.csv)

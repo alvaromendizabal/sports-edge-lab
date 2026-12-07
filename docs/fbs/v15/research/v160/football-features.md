@@ -14,3 +14,5 @@ The paired native market won 118/227 in 2025 and 315/621 in 2026. All four 2026 
 The audit reproduced 18,220 saved feature-arm calls on the production target hashes. Each evaluation joined native settlement after sealing 14,576 paired forecasts. There were no 2024 native grades. The source record preserves the TensorFlow repeated-output warning. Its inherited predictions file contains no TensorFlow score tape with a matching transform for these markets. The retained fits support graph, venue, form and common-opponent decomposition. Play counts for pace, explosive-play rates, returning production, transfers, starting quarterback, coach changes and time-issued weather do not appear as fitted features in these arms.
 
 [All feature scorecards](V160_FEATURE_ABLATIONS.csv) · [Annual identities and inventory](V160_FEATURE_LINEAGE.json) · [Registration](V160_FEATURE_REGISTRATION.json) · [Method](feature_study.py)
+
+[Archived play efficiency and time-issued availability validation](archived-features.md)

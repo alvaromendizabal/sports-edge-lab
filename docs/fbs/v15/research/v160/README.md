@@ -62,4 +62,6 @@ The CSVs below give one row per selected target and policy. Blank grades identif
 
 [Four supplemental paired football-feature tests](football-features.md) · [Held-week validation implementation](v160_science.py) · [Forward repricing implementation](v160_forward.py)
 
-[Native coverage recovery and The Odds API clock checks](native/README.md) · [Texas Tech–Utah selection and settlement](selected-pair-proof.md) · [Guarded owner qualification](owner-qualification.md)
+[Archived play efficiency and time-issued availability validation](archived-features.md)
+
+[Trained, sport-only, market and hybrid leaderboards](policy-leaderboard.md) · [Native coverage recovery and The Odds API clock checks](native/README.md) · [Texas Tech–Utah selection and settlement](selected-pair-proof.md) · [Guarded owner qualification](owner-qualification.md)

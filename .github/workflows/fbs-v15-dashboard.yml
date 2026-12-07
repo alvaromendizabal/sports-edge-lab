@@ -6,6 +6,10 @@ on:
       - docs/fbs/v15/forward/week.csv
       - docs/fbs/v15/research/v160/V160_VALIDATION_SCORECARDS.csv
       - tools/fbs/v15/dashboard.py
+  workflow_run:
+    workflows: ['Army–Navy T-15 quote capture']
+    types: [completed]
+    branches: [main]
   schedule:
     - cron: '37 * * * *'
   workflow_dispatch:

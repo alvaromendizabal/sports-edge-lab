@@ -1,0 +1,6 @@
+season,market,evidence,fixture_sample,matched,ungraded,model_correct,model_wrong,model_accuracy,model_wilson_low,model_wilson_high,kalshi_correct,kalshi_wrong,kalshi_accuracy,kalshi_wilson_low,kalshi_wilson_high,model_only_correct,control_only_correct,picks_short_of_70
+2025,winner,established,2,2,0,1,1,0.5,0.09453120573423074,0.9054687942657693,1,1,0.5,0.09453120573423074,0.9054687942657693,0,0,1
+2025,spread,certified,2,0,2,,,,,,,,,,,,,
+2025,spread,observed,2,2,0,2,0,1.0,0.34238022750665303,1.0,1,1,0.5,0.09453120573423074,0.9054687942657693,1,0,0
+2025,total,certified,2,0,2,,,,,,,,,,,,,
+2025,total,observed,2,1,1,1,0,1.0,0.20654931437723745,1.0,1,0,1.0,0.20654931437723745,1.0,0,0,0

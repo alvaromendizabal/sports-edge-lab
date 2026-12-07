@@ -16,6 +16,24 @@
     }
   },
   "2026_coverage_change": 0,
+  "bounded_historical_validation": {
+    "cutoff_utc": "2025-10-04T19:15:00+00:00",
+    "eligible_schedule_cohort": 12,
+    "event_snapshot_utc": "2025-10-04T19:10:38Z",
+    "model_decision_seal_sha256": "a6c8efd580b16ea9bee976b675a642cf468246621e99e29c86175ce259667f7c",
+    "native_target_sha256": "e35046efd9e2c5f2b5fa203d21e2612fc379c9714cb048d764bd673276d9f36d",
+    "ncaa_confirmation_sha256": "2d15150bf52842843800923b6ee88eaa8cdb841393ce4843afd134dd844b16a5",
+    "policy": "ridge2020_local160",
+    "remaining_2025_missing_clocks": 315,
+    "remaining_2025_unique_candidate_cutoffs": 149,
+    "resolved_native_targets": 5,
+    "s3_verified_source_archive_bytes": 141906,
+    "s3_verified_source_archive_sha256": "30e23fb5af186ca6472a4f52f64061b6f9f7ef6498f98742bf450ba5f466dced",
+    "schedule_source_sha256": "12e4f800f8b39a6869714e079fa6ba8165a8b59aaebb806075914080c0630709",
+    "scope": "separate two-fixture validation supplement, excluded from V159 production and V160 qualification headlines",
+    "season": "2025",
+    "zero_new_fits": true
+  },
   "bounded_native_raw_sha256": "8da42ca886d129ebc564160ea60c59dcd5303b1dbade33135201ba5743400c20",
   "parent_production_manifest_sha256": "3d32123b774d8641c0b165b46782793e514ed2a8321a1bdec077d6a599c3cf41",
   "parent_target_manifest_sha256": "c793adba43c9dac2c512c851f7311f7a4664684967a773844c6e48546d200c61",
@@ -23,6 +41,11 @@
   "private_reconstruction_sha256": "318798b8479395e48ecb8ca60adb0960b661cf3189b3af5cc86084b6907a1367",
   "public_files_sha256": {
     "2025-proven-no-pair.csv": "aa39fcae233803ff22c90f9ebc3fcc670b37aa0fe4596d294cbe29ed6ecec0e3",
+    "2025-remaining-schedule-cohorts.csv": "365904c2ae57d43464cbb48402af4ac3aa50ea7d80075478eb29fcd333b4e87b",
+    "2025-supplemental-native-targets.csv": "e53fc6118c6728c9db8cec571b3ffd73ad64287c4bb64b44671bac54c38d15e9",
+    "2025-supplemental-saved-model-picks.csv": "8c2ca7a838777afadca041f6d0a1690ba58c0a07842704a9762c6f73c1786f75",
+    "2025-supplemental-schedule-witnesses.csv": "ffe8ae138939a98b6e8ef2b9525be4f98dbff2f1b6a70e45a1e41b4c911f0618",
+    "2025-supplemental-validation-scorecards.csv": "2956e4813da8cf5fb46d60901f59628cf32428db4455de1fbd9c991ba7f8afeb",
     "2026-bounded-native-checks.csv": "f5ef9f89dadc8a56deea9636e08d3e1200bf2ddbd6bd2e64fd93adc27a7e61ec",
     "2026-provider-clock-audit.csv": "f8e7e8d9a4b6913c442441350b0e9a5cd8d064a51caf0ee253d16183358d76f3"
   },
@@ -33,6 +56,8 @@
     "2025_total": 125
   },
   "source_cost": {
-    "the_odds_api_credits": 100
+    "odds_api_2025_fixture_list_credits": 1,
+    "odds_api_2026_quote_probe_credits": 100,
+    "total_provider_credits_reported": 101
   }
 }
