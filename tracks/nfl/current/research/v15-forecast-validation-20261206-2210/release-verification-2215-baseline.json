@@ -1,0 +1,138 @@
+{
+  "package": "NFL_V15_T15_THREE_MARKET_d9bedd44a56b.pyz",
+  "sha256": "d9bedd44a56b32cc7a5320b6790b4ba3d777c8575b076020d46352cb3a385734",
+  "bytes": 3671266,
+  "verified_utc": "2026-12-07T06:25:05.643191+00:00",
+  "s3_sha256": "d9bedd44a56b32cc7a5320b6790b4ba3d777c8575b076020d46352cb3a385734",
+  "private_receipt_sha256": "4ddfe9e5f8a0398e9e5074b69dd8ffc9251dd4f1643d0d9dc72bd977087c5fde",
+  "owner_main_launched": false,
+  "scopes": [
+    "isolated NFL qualification"
+  ],
+  "qualifications": [
+    {
+      "mode": "cold",
+      "run_id": "20261207T062146Z-5d14971cad",
+      "tasks": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 349,
+        "failed": 0,
+        "new": 6,
+        "reused": 343,
+        "tasks": 349
+      },
+      "new_estimator_fits": 0,
+      "verified_return_members": 1425,
+      "return_sha256": "7e887908df67c4f310ccb63e4bef3e7486eabddb8e9456d47c99c6c0d83a8d5d",
+      "week_board_games": 27,
+      "verified_final_market_rows": 5,
+      "scientific_completions": {
+        "close_gate": "graded matched earlier-week score rule",
+        "compact": "registered full-calendar compact policy graded from existing folds",
+        "cross_sport": "validated empirical distributions with exact-clock held-out weeks",
+        "fbs_pool": "completed registered FBS pool validation",
+        "leaders_forward": "independent forward rule checked against native settlements",
+        "native_curve": "held-out retrospective; current-season design exposure",
+        "team_effects": "completed registered comparisons"
+      },
+      "new_products": {
+        "compact-validation.csv": "dd0bea0f7df6efe7c7bbfbf1116d36a40a2ed108a723d9d685aaabd0cf70236f",
+        "compact-held-picks.csv": "f1a6b3ac17f514b84bd113ba0666b05086b4676baab2ffdbc900de1fcc855c77",
+        "team-held-picks.csv": "721dbc3214956cefd361a7737861678ffaabe6c5aa6b46c847629fe48d324b55",
+        "native-curve-validation.csv": "3f1a420569f9ebd2e53797b2172581b03e15d4dea564532d4a135fd615153a11",
+        "transfer-pool-validation.csv": "86abe619dd3031f3b7083fb938ac5ece4617b3d403eeb63b2219fce5a5e69641",
+        "qb-score-validation.csv": "049aec5d1cba87662e2b02c6b5dc0d19eae3e9fdbb6383f7d43f60df8acbdf8f",
+        "close-gate-validation.csv": "cd9392fb4565f88a44ca6eb850cb4df74fe3de55c297f71c9afda27c75cb5c9a",
+        "leader-forward-ledger.csv": "d04208cf915dc995769452f15acc9d72e185c0a6462fd5d1890fe6f08af6fdd2",
+        "leader-previews.csv": "d940d72aa21618d6dcc6e47a1c139d748a9b60b911a4dd959b906b4337d650dd"
+      }
+    },
+    {
+      "mode": "warm",
+      "run_id": "20261207T062354Z-677b3acb41",
+      "tasks": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 349,
+        "failed": 0,
+        "new": 4,
+        "reused": 345,
+        "tasks": 349
+      },
+      "new_estimator_fits": 0,
+      "verified_return_members": 1420,
+      "return_sha256": "ec5639b7007ccfa35b9264fb481398d996ad1d56572d6e3b750ffe542cfc9544",
+      "week_board_games": 27,
+      "verified_final_market_rows": 5,
+      "scientific_completions": {
+        "close_gate": "graded matched earlier-week score rule",
+        "compact": "registered full-calendar compact policy graded from existing folds",
+        "cross_sport": "validated empirical distributions with exact-clock held-out weeks",
+        "fbs_pool": "completed registered FBS pool validation",
+        "leaders_forward": "independent forward rule checked against native settlements",
+        "native_curve": "held-out retrospective; current-season design exposure",
+        "team_effects": "completed registered comparisons"
+      },
+      "new_products": {
+        "compact-validation.csv": "dd0bea0f7df6efe7c7bbfbf1116d36a40a2ed108a723d9d685aaabd0cf70236f",
+        "compact-held-picks.csv": "f1a6b3ac17f514b84bd113ba0666b05086b4676baab2ffdbc900de1fcc855c77",
+        "team-held-picks.csv": "721dbc3214956cefd361a7737861678ffaabe6c5aa6b46c847629fe48d324b55",
+        "native-curve-validation.csv": "3f1a420569f9ebd2e53797b2172581b03e15d4dea564532d4a135fd615153a11",
+        "transfer-pool-validation.csv": "86abe619dd3031f3b7083fb938ac5ece4617b3d403eeb63b2219fce5a5e69641",
+        "qb-score-validation.csv": "049aec5d1cba87662e2b02c6b5dc0d19eae3e9fdbb6383f7d43f60df8acbdf8f",
+        "close-gate-validation.csv": "cd9392fb4565f88a44ca6eb850cb4df74fe3de55c297f71c9afda27c75cb5c9a",
+        "leader-forward-ledger.csv": "d04208cf915dc995769452f15acc9d72e185c0a6462fd5d1890fe6f08af6fdd2",
+        "leader-previews.csv": "d940d72aa21618d6dcc6e47a1c139d748a9b60b911a4dd959b906b4337d650dd"
+      }
+    }
+  ],
+  "scores": [
+    {
+      "market": "spread",
+      "population": "best observed",
+      "n": 192,
+      "correct": 106,
+      "kalshi": 99,
+      "direct": 128,
+      "fallback": 64
+    },
+    {
+      "market": "spread",
+      "population": "proven market-wide best",
+      "n": 178,
+      "correct": 97,
+      "kalshi": 91,
+      "direct": 121,
+      "fallback": 57
+    },
+    {
+      "market": "total",
+      "population": "best observed",
+      "n": 192,
+      "correct": 107,
+      "kalshi": 101,
+      "direct": 128,
+      "fallback": 64
+    },
+    {
+      "market": "total",
+      "population": "proven market-wide best",
+      "n": 175,
+      "correct": 96,
+      "kalshi": 89,
+      "direct": 118,
+      "fallback": 57
+    },
+    {
+      "market": "winner",
+      "population": "verified winner",
+      "n": 191,
+      "correct": 132,
+      "kalshi": 129,
+      "direct": 127,
+      "fallback": 64
+    }
+  ],
+  "scope": "Held-out NFL retrospective validation. Previous current-season model design exposure applies."
+}

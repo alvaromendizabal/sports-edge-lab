@@ -1,0 +1,22 @@
+{
+  "policy": "NFL_V15_FIRST_15_LEADER_COHORT_20261206",
+  "issued_utc": "2026-12-07T06:14:01.187907+00:00",
+  "registration_utc": "2026-12-07T06:13:00.326795+00:00",
+  "registration_sha256": "ed2499342cab8269083fdf84e20ae404c0dc46fa53ccccfd1dc4817f74c536d4",
+  "registered_code_sha256": "a26ed8746d59ab70a2a6fb71f81f483be1526ac11ec55fa9fa0ba921b8f52787",
+  "inference_code_sha256": "0f7045c978ce318b8a5621edc6b07ffd8102bcaf9b5c76175d17392ee6dfce1f",
+  "capsule_sha256": "1517ee0f4b6fbcad089b6b972929a58575846466e69c2f333d00e82f14d95855",
+  "artifact_sha256": "39393781a2cbee76721e0cfe7816750c267f1ecc82861851374b10efa1f3ed19",
+  "fixtures": 15,
+  "market_previews": 45,
+  "finished": 0,
+  "grading_contract_utc": "2026-12-07T06:20:01.696997+00:00",
+  "original_bytes_sha256": "1e485615eaa5e1ba59f8b72a4d97ba3b489840ec960c0ec2ed93e53e781d518d",
+  "disagrees_with_saved_board": {
+    "winner": 0,
+    "spread": 8,
+    "total": 7
+  },
+  "decision_record_durable_utc": "2026-12-07T06:18:42+00:00",
+  "grading_record_durable_utc": "2026-12-07T06:20:57+00:00"
+}

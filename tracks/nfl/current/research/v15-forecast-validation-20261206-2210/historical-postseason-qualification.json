@@ -1,0 +1,139 @@
+{
+  "cache_zip_bytes": 35309,
+  "cache_zip_sha256": "9f519f295d6b70a7dd56d218f9b4943152b5eb4a1467da8ba84d1ab6ac51350c",
+  "coverage_2024": 0,
+  "graded_case_rows_sha256": "a2aacc2572d4587b5670114dcbde486bb659003caba794a0600159de7930fe13",
+  "heldout_2025_direct_including_supplement": 62,
+  "jobs": [
+    [
+      "2025_20_BUF_DEN",
+      "spread"
+    ],
+    [
+      "2025_20_BUF_DEN",
+      "total"
+    ],
+    [
+      "2025_22_SEA_NE",
+      "spread"
+    ]
+  ],
+  "parent_graded": 59,
+  "raw_new_receipts_used": 53,
+  "registered_historical_game_markets": 69,
+  "schema": "nfl.v15.bounded.postseason.qualification/1",
+  "scope": "independent non-production, retrospective 2025 evaluation of a frozen 2024-only forecast; package owner pointer unchanged",
+  "scorecards": {
+    "spread": {
+      "certified": {
+        "accuracy": 0.5,
+        "brier": 0.2865397777261748,
+        "control_correct_matched": 10,
+        "control_only": 6,
+        "correct": 10,
+        "direct": 20,
+        "fallback": 0,
+        "graded": 20,
+        "model_only": 6,
+        "more_correct_for_70": 4,
+        "wilson_95": [
+          0.2992980081982123,
+          0.7007019918017877
+        ],
+        "wrong": 10
+      },
+      "observed": {
+        "accuracy": 0.5238095238095238,
+        "brier": 0.2831871051948235,
+        "control_correct_matched": 11,
+        "control_only": 6,
+        "correct": 11,
+        "direct": 21,
+        "fallback": 0,
+        "graded": 21,
+        "model_only": 6,
+        "more_correct_for_70": 4,
+        "wilson_95": [
+          0.3236953458284443,
+          0.7165599389846583
+        ],
+        "wrong": 10
+      }
+    },
+    "total": {
+      "certified": {
+        "accuracy": 0.55,
+        "brier": 0.23668355644718653,
+        "control_correct_matched": 13,
+        "control_only": 7,
+        "correct": 11,
+        "direct": 20,
+        "fallback": 0,
+        "graded": 20,
+        "model_only": 5,
+        "more_correct_for_70": 3,
+        "wilson_95": [
+          0.34208534245034233,
+          0.7418021417443759
+        ],
+        "wrong": 9
+      },
+      "observed": {
+        "accuracy": 0.5238095238095238,
+        "brier": 0.24419667703182749,
+        "control_correct_matched": 14,
+        "control_only": 8,
+        "correct": 11,
+        "direct": 21,
+        "fallback": 0,
+        "graded": 21,
+        "model_only": 5,
+        "more_correct_for_70": 4,
+        "wilson_95": [
+          0.3236953458284443,
+          0.7165599389846583
+        ],
+        "wrong": 10
+      }
+    },
+    "winner": {
+      "certified": {
+        "accuracy": 0.65,
+        "brier": 0.21969857403433535,
+        "control_correct_matched": 13,
+        "control_only": 2,
+        "correct": 13,
+        "direct": 20,
+        "fallback": 0,
+        "graded": 20,
+        "model_only": 2,
+        "more_correct_for_70": 1,
+        "wilson_95": [
+          0.43285427668523624,
+          0.818808175898918
+        ],
+        "wrong": 7
+      },
+      "observed": {
+        "accuracy": 0.65,
+        "brier": 0.21969857403433535,
+        "control_correct_matched": 13,
+        "control_only": 2,
+        "correct": 13,
+        "direct": 20,
+        "fallback": 0,
+        "graded": 20,
+        "model_only": 2,
+        "more_correct_for_70": 1,
+        "wilson_95": [
+          0.43285427668523624,
+          0.818808175898918
+        ],
+        "wrong": 7
+      }
+    }
+  },
+  "verified_parent_manifest_sha256": "3d7e0dbe31be10919e44620629f8849f3db6c2f7bedd6f4f924afa354db6cdd0",
+  "warm_new": 0,
+  "warm_reused": 62
+}

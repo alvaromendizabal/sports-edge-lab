@@ -1,5 +1,7 @@
 # NFL validation through 192 finals
 
+[Later verified owner return, validation and upcoming picks](../v15-forecast-validation-20261206-2210/README.md)
+
 **December 6, 2026, Pacific.** The verified owner return at 9:00 p.m. covered 191 finals. The 9:35 p.m. NFL schedule and three native Kalshi settlements add Pittsburgh’s 13–10 win over Houston. Each comparison below uses the same games, contract and cutoff as its Kalshi control. All figures are held-out validation. Selecting the highest count after reviewing 2026 results makes these retrospective leaders.
 
 | Market and evidence | Finals | Two-sided or verified | Menu best proven | Proof gaps | Correct / wrong / graded | Accuracy (95% Wilson) | Matched Kalshi | More correct for 70% |

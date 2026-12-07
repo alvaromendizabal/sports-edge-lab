@@ -1,0 +1,61 @@
+{
+  "canonical_two_season_rank": "Unavailable; authentic 2024 target denominator is zero.",
+  "id": "NFL_V15_NCAAW_TWO_POINT_GATE_R1",
+  "market_grades_after": {
+    "spread": 21,
+    "total": 21,
+    "winner": 20
+  },
+  "matched_saved_game_market_decisions_unchanged": 423,
+  "new_fits": 0,
+  "new_held_rows": [
+    {
+      "certified": "True",
+      "control": "NO",
+      "cutoff": "2026-01-17T21:15:00+00:00",
+      "game": "2025_20_BUF_DEN",
+      "market": "spread",
+      "pick": "NO",
+      "settlement": "YES",
+      "ticker": "KXNFLSPREAD-26JAN17BUFDEN-DEN2"
+    },
+    {
+      "certified": "True",
+      "control": "YES",
+      "cutoff": "2026-01-17T21:15:00+00:00",
+      "game": "2025_20_BUF_DEN",
+      "market": "total",
+      "pick": "YES",
+      "settlement": "YES",
+      "ticker": "KXNFLTOTAL-26JAN17BUFDEN-44"
+    },
+    {
+      "certified": "True",
+      "control": "YES",
+      "cutoff": "2026-02-08T23:15:00+00:00",
+      "game": "2025_22_SEA_NE",
+      "market": "spread",
+      "pick": "YES",
+      "settlement": "YES",
+      "ticker": "KXNFLSPREAD-26FEB08SEANE-SEA4"
+    }
+  ],
+  "new_trials": 0,
+  "official_fixture_market_jobs": 69,
+  "preregistered_rule_sha256": "10d850b137dbef13a24193efd01816dfb17fc86e1baeb50ca3d9cbd2a2c6a9d2",
+  "production_return": "20261207T055259Z-56babc3a79",
+  "registered_trials": 1,
+  "scope": "Supplement to the 59 authenticated 2025 production market grades. Reprices the frozen earlier-week spread and total rule on three separately verified postseason contracts. No new fits, policy selection or prospective issues. Season is the NFL season label.",
+  "source_sha256": {
+    "candidate": "36a44c03a56f22dea4dc9c7f81ebc90b7a10a632be6245c45ed4be490bc0ff38",
+    "combined_holdout_decisions": "07750bbce7d61bbfe278da868ce52cf7e9eab9c51e1a09e690f621e548661f78",
+    "matched_62_canonical_grades": "9a2085c00bab1d2b836d2571a2fe2557ded5135c0d3073625b2ae4ff95c5f6dc",
+    "prior_validation": "cd9392fb4565f88a44ca6eb850cb4df74fe3de55c297f71c9afda27c75cb5c9a",
+    "production_historical_backfill": "45b67f44c05d21ec8cd9ae6910c87cc4cd7ee4b5d075b0eef6b6df9a31e92989",
+    "qualified_postseason_supplement": "a2aacc2572d4587b5670114dcbde486bb659003caba794a0600159de7930fe13",
+    "supplemental_2025_validation": "9fc18ed69ee825bb58ffd5dac190016ae337fd0a9e594f891b6b6fcfcd368f2b"
+  },
+  "verified_after": 62,
+  "verified_before": 59,
+  "winner": "This registered rule applies to spreads and totals only. The historical winner cohort is unchanged."
+}

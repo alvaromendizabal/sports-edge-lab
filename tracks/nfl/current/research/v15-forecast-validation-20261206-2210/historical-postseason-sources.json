@@ -1,0 +1,373 @@
+[
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-NE10/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:23:59.327144+00:00",
+    "request_started_utc": "2026-12-07T06:23:55.220106+00:00",
+    "raw_sha256": "611b418e4648aa73097db5dd4138e1ed066c0c8e3a7b41167ec94d8f9df2ef64",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-NE13/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:03.393787+00:00",
+    "request_started_utc": "2026-12-07T06:23:59.327669+00:00",
+    "raw_sha256": "60c37dede7ad0c375d33a7774b5375e5742fc819385d60f6b0aed9ab8462fd86",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-NE2/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:07.516061+00:00",
+    "request_started_utc": "2026-12-07T06:24:03.394374+00:00",
+    "raw_sha256": "e471bd999d8979f0c4ead4e178fa23ed1b77348efc787016fe4e3a1d45b00280",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-NE3/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:16.245476+00:00",
+    "request_started_utc": "2026-12-07T06:24:07.516550+00:00",
+    "raw_sha256": "4afc5673ef35b9db45d280d6f2f04591216acc73e538b5eadf838326acedc7e0",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-NE4/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:21.175285+00:00",
+    "request_started_utc": "2026-12-07T06:24:16.245962+00:00",
+    "raw_sha256": "8cdedf1e19eeec9e4145ee041491611c140a14be037315bd936b758b64fee8f9",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-NE5/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:25:24.217908+00:00",
+    "request_started_utc": "2026-12-07T06:25:20.358465+00:00",
+    "raw_sha256": "ae55716c4324a97564c83f421c3d771c7c091995191b05835bc1afb6b9e95291",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-NE6/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:25:28.077931+00:00",
+    "request_started_utc": "2026-12-07T06:25:24.218584+00:00",
+    "raw_sha256": "9421a56c85a79ec72ec7bd4b3316a1a2a51c9d855dc8739abeac3294c5dd5c35",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-NE7/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:25.172380+00:00",
+    "request_started_utc": "2026-12-07T06:24:21.176019+00:00",
+    "raw_sha256": "433f9ba23d5e12355b92e4fcf1068382abe500b9670027e8d3bb969452d3224e",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-NE9/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:28.926357+00:00",
+    "request_started_utc": "2026-12-07T06:24:25.173179+00:00",
+    "raw_sha256": "2481e05d2c7e6200ca15dd94396e86b33b8d40e846450352d5c8624519b57fb2",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA10/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:32.802357+00:00",
+    "request_started_utc": "2026-12-07T06:24:28.927171+00:00",
+    "raw_sha256": "d6c1951c8474b3e60eaa190d79f4446cf27ff56387e1eccd4d61bb79b3c4bb43",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA13/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:36.504200+00:00",
+    "request_started_utc": "2026-12-07T06:24:32.803369+00:00",
+    "raw_sha256": "16d6ea62633def0a0804523d033d3617f68c835a476a2923ac0724ef81079b87",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA14/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:40.294637+00:00",
+    "request_started_utc": "2026-12-07T06:24:36.504791+00:00",
+    "raw_sha256": "36a93227804215f8517e7e4a1fba8b74af44371c074bbc4f66cb379ad62f61cc",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA17/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:43.961524+00:00",
+    "request_started_utc": "2026-12-07T06:24:40.295169+00:00",
+    "raw_sha256": "2c0b6bd347eaa93b8f1701d188bf36c855a9700c5377d6b82186bb5eafe49b96",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA2/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:47.774340+00:00",
+    "request_started_utc": "2026-12-07T06:24:43.962163+00:00",
+    "raw_sha256": "e103f861ec4db65b4fcce373f307a71c8331b48878fbe8b2a578ccee9e3f1e39",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA3/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:51.770006+00:00",
+    "request_started_utc": "2026-12-07T06:24:47.774827+00:00",
+    "raw_sha256": "c7aaa2faf3c8676d1d41c619fb7932453712fb37b3e3910500017808bacb23d3",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA4/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:55.460266+00:00",
+    "request_started_utc": "2026-12-07T06:24:51.770789+00:00",
+    "raw_sha256": "78249948769e93f4096e94c0e0467d1e959890d721fc3cdf47e2388f0e353d13",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA5/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:24:59.304021+00:00",
+    "request_started_utc": "2026-12-07T06:24:55.460810+00:00",
+    "raw_sha256": "e3ec3aebb2d32457abc5b164596ceecf80b7910ebcc837985f54ccff47e9855a",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA6/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:25:03.820848+00:00",
+    "request_started_utc": "2026-12-07T06:24:59.304763+00:00",
+    "raw_sha256": "e77ee7cea47814e7c2818143508f9d6b2926375f9bbef1ee31ba1fc32f573502",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA7/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:25:07.644622+00:00",
+    "request_started_utc": "2026-12-07T06:25:03.821836+00:00",
+    "raw_sha256": "b137f4f165de6595a7d5f6dd22383b57f5ff8a273a0fff62e14c83dda3ef99c9",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26FEB08SEANE-SEA9/candlesticks?end_ts=1770592500&period_interval=1&start_ts=1770592440",
+    "received_utc": "2026-12-07T06:25:11.558713+00:00",
+    "request_started_utc": "2026-12-07T06:25:07.645491+00:00",
+    "raw_sha256": "af73b2df60d48d6d276ec12b5e42292174e96f3c4bff47a78996729a24365752",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-BUF10/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:22:36.582099+00:00",
+    "request_started_utc": "2026-12-07T06:22:33.168459+00:00",
+    "raw_sha256": "6d0534fa8f727038a1d1513441006eda1f4a9b024a73da927b00c0b7ee0bf339",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-BUF10/candlesticks?end_ts=1768687200&period_interval=60&start_ts=1768683600",
+    "received_utc": "2026-12-07T06:25:58.065177+00:00",
+    "request_started_utc": "2026-12-07T06:25:49.037680+00:00",
+    "raw_sha256": "55a0e050a297753591b41b314628cb3f9fb88ced660d1ab0a964ec5b9f3cec7a",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-BUF13/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:25:16.067770+00:00",
+    "request_started_utc": "2026-12-07T06:25:11.790733+00:00",
+    "raw_sha256": "2d978daf31224ea35598ed132c3f1648572df2174b114aac53b062be6d01b3dd",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-BUF14/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:25:33.016235+00:00",
+    "request_started_utc": "2026-12-07T06:25:23.439510+00:00",
+    "raw_sha256": "006229af4a331fbffcbce1fe1a4084370db5b72d72f779d124ee8283b8046ea8",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-BUF14/candlesticks?end_ts=1768687200&period_interval=60&start_ts=1768683600",
+    "received_utc": "2026-12-07T06:25:41.851513+00:00",
+    "request_started_utc": "2026-12-07T06:25:37.392330+00:00",
+    "raw_sha256": "b89cc0fe7f779890dbb870c2e31417ff0b15b1676bbdb400f4af6da1c7aa8991",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-BUF2/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:22:40.316626+00:00",
+    "request_started_utc": "2026-12-07T06:22:36.582880+00:00",
+    "raw_sha256": "d01f9447c75e698408b3df7bc380f92af7d362dcdff5033f5740c7a57df7b939",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-BUF3/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:22:44.059105+00:00",
+    "request_started_utc": "2026-12-07T06:22:40.319154+00:00",
+    "raw_sha256": "395312e1529221eb2f7609ad7972c7cb0beb632483b2393a35d19ca4868fa147",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-BUF6/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:22:47.668246+00:00",
+    "request_started_utc": "2026-12-07T06:22:44.060082+00:00",
+    "raw_sha256": "5c5d068e35e7bdb6bd329919810e4e818c602f48ed1b0802fb55897d16b9fbf5",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-BUF7/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:22:51.500355+00:00",
+    "request_started_utc": "2026-12-07T06:22:47.669056+00:00",
+    "raw_sha256": "c53ce6812311ec29c71f53f4e3eb2b51b3823a6d852446784063f964ce4c1192",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-BUF9/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:22:55.100629+00:00",
+    "request_started_utc": "2026-12-07T06:22:51.501117+00:00",
+    "raw_sha256": "1d2144d4d61058a2989ffad82e7ac4560f9d7d0edf181a6ee5c1eb2f33ab8da4",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-DEN10/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:22:59.683088+00:00",
+    "request_started_utc": "2026-12-07T06:22:55.101967+00:00",
+    "raw_sha256": "c5d32f08f831cb0049b2386f8b6966a36ea8cd4a50138a3baab9ec343b3ec1ea",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-DEN10/candlesticks?end_ts=1768687200&period_interval=60&start_ts=1768683600",
+    "received_utc": "2026-12-07T06:25:54.069272+00:00",
+    "request_started_utc": "2026-12-07T06:25:49.050513+00:00",
+    "raw_sha256": "d0b311c1fcefac92fa282a41f46c748c35380b06d4860654c59b74489ec34d42",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-DEN13/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:03.314686+00:00",
+    "request_started_utc": "2026-12-07T06:22:59.683909+00:00",
+    "raw_sha256": "f149c360dbf622df16e86b4137ac37172a04f6b19ccc57211592bd2af7a07db7",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-DEN13/candlesticks?end_ts=1768687200&period_interval=60&start_ts=1768683600",
+    "received_utc": "2026-12-07T06:25:45.721060+00:00",
+    "request_started_utc": "2026-12-07T06:25:41.852254+00:00",
+    "raw_sha256": "22a32d173ec114f4886c65cc359560f34f3b140461fdda8544fd04b4bef0cf91",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-DEN14/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:07.243700+00:00",
+    "request_started_utc": "2026-12-07T06:23:03.315507+00:00",
+    "raw_sha256": "882829f46a9bc079a21330558af48e0707b9f5ff645cf27bf824f860f76e82dc",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-DEN2/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:11.051064+00:00",
+    "request_started_utc": "2026-12-07T06:23:07.244446+00:00",
+    "raw_sha256": "59d28f37e35ace58df085449433e26fd2fcb7ad991ddd807eafce42f20f7f1f7",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-DEN3/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:14.694762+00:00",
+    "request_started_utc": "2026-12-07T06:23:11.053144+00:00",
+    "raw_sha256": "6b5d01d0de3d0797024340c5325dbceead17f5c0d4606d76891f7065c20af715",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-DEN6/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:18.353431+00:00",
+    "request_started_utc": "2026-12-07T06:23:14.695757+00:00",
+    "raw_sha256": "07904535ddb919e99a8461f9df1a098cab1a42890266d9e953e29ff65a3ea8f6",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-DEN7/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:22.781447+00:00",
+    "request_started_utc": "2026-12-07T06:23:18.354211+00:00",
+    "raw_sha256": "67a61363e49287082c9e70cc10433b1b273acd4d3ee0a15bd1c33623c413a75c",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLSPREAD-26JAN17BUFDEN-DEN9/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:26.941285+00:00",
+    "request_started_utc": "2026-12-07T06:23:22.782402+00:00",
+    "raw_sha256": "24a6bc099a610280c37f0b7ebcc322866df24eff915b31c656a4716ae988120e",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLTOTAL-26JAN17BUFDEN-35/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:25:37.192974+00:00",
+    "request_started_utc": "2026-12-07T06:25:29.265344+00:00",
+    "raw_sha256": "78147cf73f24625aef629e2d95b38b9335920a279c11909117518f979a5edd20",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLTOTAL-26JAN17BUFDEN-38/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:25:20.356856+00:00",
+    "request_started_utc": "2026-12-07T06:25:16.068986+00:00",
+    "raw_sha256": "7cfc5063aefc9e8bf861a389b844c27a20a180b6988a5a6680d373b504dfe715",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLTOTAL-26JAN17BUFDEN-41/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:31.130818+00:00",
+    "request_started_utc": "2026-12-07T06:23:26.942090+00:00",
+    "raw_sha256": "a3cd62deb9d14a04ff793cada714707729c37537dc73833fb1da2fa058e6eeb9",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLTOTAL-26JAN17BUFDEN-44/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:35.356423+00:00",
+    "request_started_utc": "2026-12-07T06:23:31.131496+00:00",
+    "raw_sha256": "0aa24e0b8f5d6c4ee47559ac5b5065b3fb1e85d09867b1fd3ae60fc980fcb652",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLTOTAL-26JAN17BUFDEN-47/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:39.225480+00:00",
+    "request_started_utc": "2026-12-07T06:23:35.357116+00:00",
+    "raw_sha256": "d03183c479222505b51e64c764c7ac9a2601d56fc6227387b17396ac2b98df32",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLTOTAL-26JAN17BUFDEN-50/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:43.159976+00:00",
+    "request_started_utc": "2026-12-07T06:23:39.225990+00:00",
+    "raw_sha256": "7eb62c419a48cc80e1a3a07ee07b6a495163d7660a0aff6b51793a45b000dd93",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLTOTAL-26JAN17BUFDEN-53/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:46.924381+00:00",
+    "request_started_utc": "2026-12-07T06:23:43.160587+00:00",
+    "raw_sha256": "6e16e0860f2e5d52a40daf774b7176ff70547bea2fdde3de82ae24fffb44f455",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLTOTAL-26JAN17BUFDEN-56/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:50.594912+00:00",
+    "request_started_utc": "2026-12-07T06:23:46.925138+00:00",
+    "raw_sha256": "394830a3d7a686484fbe1bda7b7df452ad3775bafa4806b7353bc2cfca67d7ed",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLTOTAL-26JAN17BUFDEN-59/candlesticks?end_ts=1768684500&period_interval=1&start_ts=1768684440",
+    "received_utc": "2026-12-07T06:23:55.219443+00:00",
+    "request_started_utc": "2026-12-07T06:23:50.595699+00:00",
+    "raw_sha256": "3466c0f54cff8b9c313d5813c47372d7c2798c0e79f23a66d55ddc301d3c0d77",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXNFLTOTAL-26JAN17BUFDEN-59/candlesticks?end_ts=1768687200&period_interval=60&start_ts=1768683600",
+    "received_utc": "2026-12-07T06:25:50.205477+00:00",
+    "request_started_utc": "2026-12-07T06:25:45.722010+00:00",
+    "raw_sha256": "9f025f4a793844b4a4ebcb2418aa83635df59ed5889d7b288ad8394aceb76835",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXNFLSPREAD-26FEB08SEANE",
+    "received_utc": "2026-12-07T06:22:29.182411+00:00",
+    "request_started_utc": "2026-12-07T06:22:24.269939+00:00",
+    "raw_sha256": "50699ea1db13415ea46ec367dcfa58decd9660083271c5dc061561f38337fbac",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXNFLSPREAD-26JAN17BUFDEN",
+    "received_utc": "2026-12-07T06:22:23.996135+00:00",
+    "request_started_utc": "2026-12-07T06:22:18.451962+00:00",
+    "raw_sha256": "50699ea1db13415ea46ec367dcfa58decd9660083271c5dc061561f38337fbac",
+    "http_status": 200
+  },
+  {
+    "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXNFLTOTAL-26JAN17BUFDEN",
+    "received_utc": "2026-12-07T06:22:32.941908+00:00",
+    "request_started_utc": "2026-12-07T06:22:24.293045+00:00",
+    "raw_sha256": "50699ea1db13415ea46ec367dcfa58decd9660083271c5dc061561f38337fbac",
+    "http_status": 200
+  }
+]
