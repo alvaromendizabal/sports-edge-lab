@@ -19,3 +19,5 @@ These picks use the Team8 challenger, whose team score distributions were frozen
 Quote and decision times are December 7, Pacific. The event response establishes the observation time. The CSV includes the receipt time, purchase price, number of eligible pairs, and any missing market. Market settlement is pending.
 
 [Issued picks, clocks and gaps](pregame-20261207.csv) · [Original team-only forecasts](team-only-20261207.md) · [Fixture and cutoff times](fixtures.csv) · [Frozen forecast receipt](forecast-receipt.json) · [Season ledger](../../current/season.csv)
+
+[Later December 7 issue for all 41 named upcoming games, with updated quotes](../postseason-20261207/README.md)

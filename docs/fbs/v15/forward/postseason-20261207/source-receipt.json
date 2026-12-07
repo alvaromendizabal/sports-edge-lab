@@ -1,0 +1,57 @@
+{
+  "army_navy_original_table_sha256": "49d6b40df22ef41460de5541a10b97e3004dffa1d4113e6076edb89044b2aaee",
+  "files": {
+    "README.md": "a3d5384688b1bf24883f8706ace009c4b6c00d9e7231a30c22b4f3e334c0caaf",
+    "fixtures.csv": "e744116fca9eda592b64ef70125f0812753973100c065154cb646c00820e6662",
+    "picks.csv": "e2d183485e119286fb16a9d1ac9673bb1d77bd848160ff06d5f445fd9fce5324"
+  },
+  "fixture_model_distributions": {
+    "frozen_before_market_check": true,
+    "latest_included_result_maturity_utc": "2026-12-06T04:00:00+00:00",
+    "new": 31,
+    "new_issue_utc": "2026-12-07T22:30:23.236415+00:00",
+    "retained": 9,
+    "team8_freeze_sha256": "c3b90e3583b641d1a906faafd3012dd93285e5d296684239a1c1bae2941c84cd"
+  },
+  "missing_open_events": {
+    "spread": 36,
+    "total": 40,
+    "winner": 0
+  },
+  "named": 41,
+  "owner_fixture_ledger_sha256": "571c2d8eb4b8be39e51d6867f1d6155f45ed0eecf83fe154fbd93f59d5f9508c",
+  "pending_participants": 7,
+  "private_evidence": {
+    "bytes": 1420714,
+    "sha256": "4f0c55f0f1e0288031cc03fafc15624415befe541f63b749776eb0fc82ce36b1"
+  },
+  "public_market_series": {
+    "spread": {
+      "complete": true,
+      "exchange_response_date": "Mon, 07 Dec 2026 22:31:09 GMT",
+      "open_events": 5,
+      "response_received_utc": "2026-12-07T22:31:09.374787+00:00",
+      "sha256": "d65ba4371db065b1e3bb2e05610091cb6738a59ef43387b1d392c54f3af76f8a"
+    },
+    "total": {
+      "complete": true,
+      "exchange_response_date": "Mon, 07 Dec 2026 22:31:09 GMT",
+      "open_events": 1,
+      "response_received_utc": "2026-12-07T22:31:09.418577+00:00",
+      "sha256": "ecd446486c9299f4b0d51ae65b412cffb0148e5c13a282c1655bb790bca1045a"
+    },
+    "winner": {
+      "complete": true,
+      "exchange_response_date": "Mon, 07 Dec 2026 22:31:09 GMT",
+      "open_events": 46,
+      "response_received_utc": "2026-12-07T22:31:09.883287+00:00",
+      "sha256": "0ac1d4c7a0b06f1a490ce194f874c3611c3082df229c248bf25a538a8028cb6a"
+    }
+  },
+  "schema": "FBS-2026-upcoming-native-observation",
+  "selected": {
+    "spread": 5,
+    "total": 1,
+    "winner": 41
+  }
+}
