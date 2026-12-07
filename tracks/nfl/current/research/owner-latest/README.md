@@ -1,6 +1,6 @@
 # Current NFL owner results
 
-[Current V15 scorecard](../v15-forecast-validation-20261206-2210/README.md) · [Weekly picks](../v15-forecast-validation-20261206-2210/weekly-picks.md) · [Full season and missing games](../v15-forecast-validation-20261206-2210/season-fixtures.csv)
+[Current V15 scorecard](../v15-validation-20261206-2244/README.md) · [Weekly picks](../v15-validation-20261206-2244/weekly-picks.md) · [Full season and missing games](../v15-validation-20261206-2244/season-fixtures.csv) · [10:15 p.m. production verification](../v15-forecast-validation-20261206-2210/verified-owner-return.json)
 
 ## Archived V14 owner report snapshot
 

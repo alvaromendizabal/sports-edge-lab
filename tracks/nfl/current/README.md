@@ -1,9 +1,9 @@
 <!-- NFL_V14_CURRENT -->
-## NFL · December 6 validation and picks
+## NFL winner, spread and total validation
 
-Across 192 finals, the observed leaders scored **132/191 winners, 106/192 spreads and 107/192 totals**. Kalshi scored 129, 99 and 101 on the same contracts. Fourteen spread menus and seventeen total menus have unresolved competitors. The 10:15 p.m. production return added 13 historical grades. The next 15 games have early picks from both the season leaders and the saved score distribution.
+The best observed records through 192 finals are **132/191 winners, 106/192 spreads and 107/192 totals**. The registered saved-forecast selection rule scored **125/191, 94/192 and 105/192**. Fourteen spread lines and seventeen total lines still have unresolved competing quotes. The December 6–13 board covers all 27 games, with native previews through 10:44 p.m. Pacific on December 6.
 
-[Validation against Kalshi](research/v15-forecast-validation-20261206-2210/README.md) · [Season leaders’ upcoming picks](research/v15-forecast-validation-20261206-2210/leader-previews.md) · [All games this week](research/v15-forecast-validation-20261206-2210/weekly-picks.md) · [Full fixture ledger](research/v15-forecast-validation-20261206-2210/season-fixtures.csv)
+[Validation and matched Kalshi comparisons](research/v15-validation-20261206-2244/README.md) · [Every weekly pick and cutoff](research/v15-validation-20261206-2244/weekly-picks.md) · [Frozen leader forecasts](research/v15-forecast-validation-20261206-2210/leader-previews.md) · [Fixture ledger](research/v15-validation-20261206-2244/season-fixtures.csv) · [Coverage gaps](research/v15-validation-20261206-2244/missing-games.csv)
 <!-- END_NFL_V14_CURRENT -->
 
 ## Earlier releases

@@ -1,0 +1,17 @@
+{
+  "bank_sha256": "e9285d0a77d01be8925ad9427676ee9065b12c763cf43069b5b6ae4e3cbeb38d",
+  "decision_sha256": "34a757d8f98eac137e89e0beb77c0902329a8fcf66f9e2bbc8282643d2909d5e",
+  "historical_source": "available",
+  "new_fits": 0,
+  "new_jobs": 1,
+  "outputs": {
+    "qb-error-validation.csv": "3995d402896f24f7055da7b2304390aba7c275f0b1c0ba54c977c24b5cc57117"
+  },
+  "registered_jobs": 1,
+  "registered_trials": 1,
+  "registration_sha256": "7ef7f0b3e65f4bae7048157fdd3cb984e7060044c16519a80b6f15bdf1a676dc",
+  "status": "graded registered calibration on matched held-out native targets",
+  "weekly_banks": 36,
+  "registered_utc": "2026-12-07T06:44:42.049950+00:00",
+  "method": "Empirical paired NFL team score errors, fixed before grading; same native price blend as the original quarterback comparator."
+}

@@ -1,0 +1,16 @@
+season,market,population,category,original_qb_correct,graded,correct,wrong,direct,fallback,missing,accuracy,ci_low,ci_high,market_correct,model_only_correct,market_only_correct,both_correct,both_wrong,brier,additional_correct_to_70,week_blocks,paired_week_low,paired_week_high
+2024,winner,verified winner,QB empirical joint errors with native half blend,0,0,0,0,0,0,0,,,,0,0,0,0,0,,,0,,
+2024,spread,best observed,QB empirical joint errors with native half blend,0,0,0,0,0,0,0,,,,0,0,0,0,0,,,0,,
+2024,spread,proven market-wide best,QB empirical joint errors with native half blend,0,0,0,0,0,0,0,,,,0,0,0,0,0,,,0,,
+2024,total,best observed,QB empirical joint errors with native half blend,0,0,0,0,0,0,0,,,,0,0,0,0,0,,,0,,
+2024,total,proven market-wide best,QB empirical joint errors with native half blend,0,0,0,0,0,0,0,,,,0,0,0,0,0,,,0,,
+2025,winner,verified winner,QB empirical joint errors with native half blend,14,21,14,7,17,4,0,0.6666666666666666,0.4537345197425581,0.828052473949162,14,0,0,14,7,0.23616028792094787,1,20,0.0,0.0
+2025,spread,best observed,QB empirical joint errors with native half blend,11,22,12,10,18,4,0,0.5454545454545454,0.3465979532073542,0.7307970581918626,11,4,3,8,7,0.24325183231503347,4,21,-0.18181818181818182,0.2727272727272727
+2025,spread,proven market-wide best,QB empirical joint errors with native half blend,10,20,12,8,16,4,0,0.6,0.3865815007622585,0.7811934676271791,10,4,2,8,6,0.23745670658129328,2,19,-0.13043478260869565,0.3333333333333333
+2025,total,best observed,QB empirical joint errors with native half blend,13,22,12,10,18,4,0,0.5454545454545454,0.3465979532073542,0.7307970581918626,14,5,7,7,3,0.24747958605056422,4,21,-0.38095238095238093,0.19047619047619047
+2025,total,proven market-wide best,QB empirical joint errors with native half blend,13,21,12,9,18,3,0,0.5714285714285714,0.36546554369307227,0.7553003107462364,13,5,6,7,3,0.24500381502748053,3,20,-0.35,0.23809523809523808
+2026,winner,verified winner,QB empirical joint errors with native half blend,126,191,127,64,191,0,0,0.6649214659685864,0.5953127273079378,0.7280270812796009,129,6,8,121,56,0.21118476990361856,7,13,-0.03296703296703297,0.015789473684210527
+2026,spread,best observed,QB empirical joint errors with native half blend,89,192,95,97,192,0,0,0.4947916666666667,0.4248705123482271,0.5649171454233016,99,40,44,55,53,0.25535213051306177,40,13,-0.11052631578947368,0.06878306878306878
+2026,spread,proven market-wide best,QB empirical joint errors with native half blend,79,178,88,90,178,0,0,0.4943820224719101,0.42183243669367837,0.5671689713847063,91,38,41,50,49,0.2563065464640673,37,13,-0.11299435028248588,0.07777777777777778
+2026,total,best observed,QB empirical joint errors with native half blend,84,192,90,102,192,0,0,0.46875,0.3994701493847158,0.5392557972444564,101,39,50,51,52,0.25645456779678893,45,13,-0.15544041450777202,0.041884816753926704
+2026,total,proven market-wide best,QB empirical joint errors with native half blend,77,175,84,91,175,0,0,0.48,0.4072072283848271,0.5536519591539069,89,37,42,47,49,0.2564307645746678,39,13,-0.13966480446927373,0.08235294117647059
