@@ -1,0 +1,33 @@
+{
+  "issued_utc": "2026-12-07T21:41:11.812004+00:00",
+  "policy": "NFL_V15_FIRST_15_LEADER_COHORT_20261206",
+  "sealed_policy_sha256": "1517ee0f4b6fbcad089b6b972929a58575846466e69c2f333d00e82f14d95855",
+  "capsule_file_sha256": "39393781a2cbee76721e0cfe7816750c267f1ecc82861851374b10efa1f3ed19",
+  "frozen_utc": "2026-12-07T06:14:01.187907+00:00",
+  "grading_contract_frozen_utc": "2026-12-07T06:20:01.696997+00:00",
+  "same_quote_as": "latest-pregame.csv",
+  "source_saved_board_sha256": "807af1fb1332ada5e9b2d6ad6db3ea4f7def61cf935455b7c0ef924a6e1bf126",
+  "source_verified_offers_sha256": "1a443d9954bb6c5f9d2227e09af2b36f1895f399bcc724a1269a5c5ba97a05bc",
+  "source_package_sha256": "552c02b14ecc60a50fd44a16efedd3e52a73b3c9498ea94b63a01d2094dd3f5e",
+  "published_rows": 48,
+  "model_sides": 45,
+  "outside_cohort": 3,
+  "different_sides": {
+    "winner": 0,
+    "spread": 7,
+    "total": 6
+  },
+  "zero_settled_forward_grades": true,
+  "eligible_for_historical_grade": false,
+  "native_snapshot_utc": {
+    "winner": "2026-12-07T21:40:56+00:00",
+    "spread": "2026-12-07T21:40:56+00:00",
+    "total": "2026-12-07T21:40:56+00:00"
+  },
+  "source_modules_same_as_seal": true,
+  "reproduced_archived_named_picks_and_probabilities": 45,
+  "outputs": {
+    "frozen-leader-pregame.csv": "ee290df459eba0e5b87af20ff62faf3cb2a762deb53f71dc3e7d4cea08b61866",
+    "frozen-leader-pregame.md": "ea817d62e13aa9e048fad83d3e15272cdb259b6af3eac852b85adffc578fd0d2"
+  }
+}

@@ -1,0 +1,7 @@
+season,policy,market,population,fixtures,correct,wrong,graded,ungraded,accuracy,wilson_95_low,wilson_95_high,control_correct,model_only_correct,control_only_correct,more_correct_for_70
+2025,Frozen 2024-only NFL forecast,winner,observed,285,35,23,58,227,0.60344828,0.47493216,0.71911242,36,4,5,6
+2025,Frozen 2024-only NFL forecast,winner,certified,285,35,23,58,227,0.60344828,0.47493216,0.71911242,36,4,5,6
+2025,Frozen 2024-only NFL forecast,spread,observed,285,18,22,40,245,0.45000000,0.30705308,0.60170908,20,9,11,10
+2025,Frozen 2024-only NFL forecast,spread,certified,285,17,18,35,250,0.48571429,0.32994236,0.64431195,18,9,10,8
+2025,Frozen 2024-only NFL forecast,total,observed,285,12,13,25,260,0.48000000,0.30031286,0.66501483,16,6,10,6
+2025,Frozen 2024-only NFL forecast,total,certified,285,12,12,24,261,0.50000000,0.31427426,0.68572574,15,6,9,5
