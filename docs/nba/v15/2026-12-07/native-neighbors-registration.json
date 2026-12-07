@@ -1,0 +1,18 @@
+{
+  "id": "NBA_V15_NFL_FBS_NATIVE_NEIGHBORS_R1",
+  "registered_utc": "2026-12-07T22:05:30.756914+00:00",
+  "donors": [
+    "NFL_V15_NATIVE_NEIGHBORS_KEY_NUMBERS_R1_192_20261207",
+    "FBS_V15_NFL_NATIVE_NEIGHBORS_KEY_NUMBERS_R1"
+  ],
+  "donor_code_sha256": "e3840ff3303430cf47ac206333b8a71a9d3f5ed10385cc6db1515eb556d39fcc",
+  "trials": [
+    "half_selected_half_neighbors",
+    "neighbors_only"
+  ],
+  "cohorts": "Each certified and observed spread and total in 2024-25, 2025-26 and 2026-27. Historical receiver test, current-season design exposed. No weights learned from held outcomes.",
+  "method": "At the unchanged V15 line use nearest strictly lower and higher integer scoring thresholds with exact paired native asks. Convert opposite-team spreads to the native YES team axis. Average equivalent representations away from the selected line. Interpolate normalized paired YES shares by earlier NBA seasons score counts with one pseudocount per integer; retain original inversion. Combine one-half with selected normalized ask share in the primary policy. Shorter native purchase payout on missing inputs; tie = NO.",
+  "prior": "Earlier calendar-season official NBA scores with tip plus seven days before held season first cutoff. Both signed margins represented. Scores are retrospectively verified; individual as-issued final clocks not assumed.",
+  "source_manifest": "6d00954c55373ff6da13c636eddabe29bb3b6619f3466b719518829ce4e16150",
+  "independent_forward_grades": 0
+}

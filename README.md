@@ -63,9 +63,9 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 <!-- NBA_V15_CURRENT -->
 ## NBA · December 7 validation and pregame picks
 
-Across **336 completed 2026–27 games**, the strongest models that changed Kalshi's decisions scored **227/336 winners, 187/336 observed spreads and 180/336 observed totals**. The shorter-payout control scored **223, 182 and 189** on the same 336 games. The weekly selector matched all 336 of Kalshi's total picks. Market-wide proof covers 257 spreads and 248 totals. The comparable-game spread model gained one call over the 1:36 production leader and still needs 49 more for 70%. Current-season comparisons are selection-exposed. [New receiving study](docs/nba/v15/2026-12-07/residual-transport.md)
+The current-season comparison covers **336 completed games**. The highest tested winner was **227/336**, observed spread **191/336** and observed total that changed Kalshi calls **184/336**. The shorter-payout control scored **223, 182 and 189** on those same fixtures. On market-wide proven contracts, the best receiving challengers scored **147/257 spreads** and **140/248 totals**, against 146/257 and 138/248. The strongest observed spread still needs 45 more correct calls for 70%. A market-matching total policy needs 47. Current-season selections are exposed. [All studies and prior-season validation](docs/nba/v15/2026-12-07/expanded-validation.md)
 
-The December 7–14 board covers 45 fixtures, with 44 winner forecasts. At 1:50 p.m. Pacific the market offered executable picks for 24 winners, 6 spreads and 6 totals. All four December 7 games have all three calls.
+The December 7–14 board covers 45 fixtures, with 44 winner forecasts. At 1:59 p.m. Pacific the market offered executable picks for 24 winners, 6 spreads and 6 totals. All four December 7 games have all three calls.
 
 [Validation and coverage](docs/nba/v15/2026-12-07/README.md) · [Dated picks and gaps](docs/nba/v15/2026-12-07/upcoming.md) · [Every completed game](docs/nba/v15/2026-12-07/completed-fixtures.csv) · [Latest verified owner run](docs/nba/v15/owner-runs/README.md)
 <!-- /NBA_V15_CURRENT -->

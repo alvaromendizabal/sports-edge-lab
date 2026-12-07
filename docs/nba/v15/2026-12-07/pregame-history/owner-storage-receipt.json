@@ -116,6 +116,17 @@
       "verified_files": 12,
       "manifest_sha256": "762037d039d7594261da7a00e000563e7cc757aedb1e58d7246b7bbc2d402ef1",
       "production_pointer_writes": 0
+    },
+    {
+      "version": "21:59:59 standalone issue",
+      "board_generated_utc": "2026-12-07T21:59:59.396694+00:00",
+      "source": "Official NBA fixture census and executable native series",
+      "source_calculation_package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+      "independent_owner_replay_sha256": "66ae1652f4b36162bf2e1fb5fe9657903d7c278cdcee932458f1fe2df33b1585",
+      "committed_upper_bound_utc": "2026-12-07T22:01:13Z",
+      "verified_files": 12,
+      "manifest_sha256": "d68ec71f7763b95f09d6e26ae283ae7d182c1f905a7a1229e0621f27d781f4d8",
+      "production_pointer_writes": 0
     }
   ],
   "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",

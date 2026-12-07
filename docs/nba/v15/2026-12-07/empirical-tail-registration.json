@@ -1,0 +1,35 @@
+{
+  "id": "NBA_V15_NCAAM_STRICT_EMPIRICAL_TOTAL_TAIL_8_R1",
+  "registered_utc": "2026-12-07T22:02:17.858973+00:00",
+  "parent_ids": [
+    "V15_NCAAM_WOMENS_SPARSE_EMPIRICAL_TAIL_R1",
+    "V15_NCAAW_LOCAL_QUALIFICATION_8",
+    "V15_NCAAW_LOCAL_QUALIFICATION_10"
+  ],
+  "donor_source": "men_tail.py",
+  "donor_file_sha256": "962e6e7365ae68ad3988e691e0df778fe3cd4bfdbd180554d25a0721c8027a2d",
+  "primary_prior_weight": 5,
+  "sensitivity_prior_weights": [
+    2,
+    10
+  ],
+  "minimum_pooled_games": 24,
+  "recent_games_per_team": 8,
+  "minimum_team_prior": 1,
+  "seasons": [
+    "2024-25",
+    "2025-26",
+    "2026-27"
+  ],
+  "targets": [
+    "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+    "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1"
+  ],
+  "probability": "Take the arithmetic mean of the two teams\u2019 empirical frequencies on the actual native YES total predicate after shrinking each toward the same-season league frequency with the fixed pseudo-game count. Team deques contain the last eight earlier matured game totals in chronological maturity order.",
+  "maturity": "Strictly earlier than this exact T-15, after the later of a score-verified native settlement and scheduled tip plus the existing 48-hour results-availability assumption; reset all histories each season.",
+  "fallback": "Use native shorter-payout side when warmup or required team inputs are unavailable; native NO for equal payout or model probability 0.5.",
+  "metrics": "Fixed cohort integer correct/graded, direct/fallback, Brier on stated probabilities, paired uncertainty by Pacific game date, control and discordance. Compare all offered rows of each proof class separately; no promotion, no training accuracy, no original prospective grades.",
+  "empty_rows": "Unverified and unsettled rows retain their reason on the production manifest; zero graded has undefined accuracy.",
+  "parent_owner_manifest_sha256": "6d00954c55373ff6da13c636eddabe29bb3b6619f3466b719518829ce4e16150",
+  "issue_class": "Retrospective validation; current-season selection-exposed"
+}
