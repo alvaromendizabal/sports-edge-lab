@@ -1,3 +1,11 @@
+<!-- NCAA_V14_CURRENT -->
+## NCAA Division I basketball · 2026–27 season results and picks
+
+**[Winner, spread and totals scorecard](docs/ncaa/v14/current/README.md)** · **[Today and the next seven days](docs/ncaa/v14/current/upcoming.md)** · [Men’s data](docs/ncaa/v14/current/ncaam/README.md) · [Women’s data](docs/ncaa/v14/current/ncaaw/README.md)
+
+The active spread target is the full-game Kalshi line selected at T−15, with both gross payouts at least 1.86. The season scorecard separates original issues, saved forecasts, retrospective replays and unresolved fixtures.
+<!-- /NCAA_V14_CURRENT -->
+
 <!-- NFL_V14_CURRENT -->
 ## NFL · 2026 season on Kalshi
 

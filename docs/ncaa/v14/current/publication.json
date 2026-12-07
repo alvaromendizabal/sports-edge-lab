@@ -1,0 +1,18 @@
+{
+  "revision": "V14_T15_MIN186_UNCAPPED_R1",
+  "source": "owner return plus bounded independently verified replay",
+  "owners": {
+    "ncaam": {
+      "owner_run": "20261207T000826126169Z",
+      "owner_return_sha256": "07bdad886ca23d52747cdd550da1645a3d01f70c9b0266f9f297e96142f366ba",
+      "board_generated_at": "2026-12-07T00:50:14.958438Z",
+      "spread_manifest_sha256": "2750f804a06b25c01852f6719999537f390f9e969076181e4c4e63a9f26b6c4a"
+    },
+    "ncaaw": {
+      "owner_run": "20261207T000925444994Z",
+      "owner_return_sha256": "05bd82909ba48a9bbeba61101cb7e4125828a00d1b56b8fd997f7fba3f53fbb1",
+      "board_generated_at": "2026-12-07T00:50:15.787338Z",
+      "spread_manifest_sha256": "483cd950e293750c16b0ad3122503bf97a2c1075c73cdf9bd98f6bb7e9a02bc2"
+    }
+  }
+}

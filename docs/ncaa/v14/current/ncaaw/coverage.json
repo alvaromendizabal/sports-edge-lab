@@ -1,0 +1,17 @@
+{
+  "season": "2026-27",
+  "target_id": "V14_T15_MIN186_UNCAPPED_R1",
+  "league": "ncaaw",
+  "official_fixtures": 2227,
+  "official_completed": 1940,
+  "as_of_utc": "2026-12-07T00:50:15.787338Z",
+  "spread_census_at": "2026-12-07T00:45:22.578366Z",
+  "spread_counts": {
+    "NO_VERIFIED_NATIVE_CATALOG": 188,
+    "NO_VERIFIED_PRE_CUTOFF_SCHEDULE": 1498,
+    "POTENTIALLY_DECISIVE_QUOTE_OR_TERMS_GAP": 248,
+    "PROVEN_NO_ELIGIBLE_PAIR": 6
+  },
+  "source": "verified owner return and bounded source repairs",
+  "target_manifest_sha256": "483cd950e293750c16b0ad3122503bf97a2c1075c73cdf9bd98f6bb7e9a02bc2"
+}

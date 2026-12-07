@@ -1,0 +1,239 @@
+{
+  "join": "Exact tip and ordered named teams, using unique ID or unique exact normalized alias. Additional team IDs require two distinct dates and a unique one-to-one opponent-anchored crosswalk. Games with unresolved identities remain in the schedule.",
+  "new_fits": 0,
+  "owners": {
+    "ncaam": {
+      "chosen_versions": {
+        "ncaam_frozen_canonical_original": 17,
+        "ncaam_frozen_canonical_refreshed": 293
+      },
+      "exact_old_primary_contracts_joined_to_official_schedule": {
+        "spread": 88,
+        "total": 98,
+        "win": 173
+      },
+      "legacy_grades": {
+        "legacy_spread_as_issued": {
+          "accuracy": 0.7840909090909091,
+          "additional_correct_on_same_graded_rows_needed_for_70": 0,
+          "control_correct": 0,
+          "control_matched": 0,
+          "control_only_correct": 0,
+          "correct": 69,
+          "direct": 88,
+          "eligible_settled": 88,
+          "fallback": 0,
+          "graded": 88,
+          "matched_model_correct": 0,
+          "missing": 0,
+          "model_only_correct": 0,
+          "timing": {
+            "saved_pregame_contract_issue": 88
+          },
+          "wilson95": [
+            0.6872246863441384,
+            0.8571917530508105
+          ],
+          "wrong": 19
+        },
+        "legacy_total_as_issued": {
+          "accuracy": 0.40816326530612246,
+          "additional_correct_on_same_graded_rows_needed_for_70": 29,
+          "control_correct": 0,
+          "control_matched": 0,
+          "control_only_correct": 0,
+          "correct": 40,
+          "direct": 98,
+          "eligible_settled": 98,
+          "fallback": 0,
+          "graded": 98,
+          "matched_model_correct": 0,
+          "missing": 0,
+          "model_only_correct": 0,
+          "timing": {
+            "saved_pregame_contract_issue": 98
+          },
+          "wilson95": [
+            0.31610840799754736,
+            0.5071462840656181
+          ],
+          "wrong": 58
+        },
+        "legacy_win_as_issued": {
+          "accuracy": 0.6948051948051948,
+          "additional_correct_on_same_graded_rows_needed_for_70": 1,
+          "control_correct": 0,
+          "control_matched": 0,
+          "control_only_correct": 0,
+          "correct": 107,
+          "direct": 154,
+          "eligible_settled": 154,
+          "fallback": 0,
+          "graded": 154,
+          "matched_model_correct": 0,
+          "missing": 0,
+          "model_only_correct": 0,
+          "timing": {
+            "saved_pregame_contract_issue": 154
+          },
+          "wilson95": [
+            0.6180692927455613,
+            0.7620589729730121
+          ],
+          "wrong": 47
+        }
+      },
+      "native_status_counts": {
+        "active": 19,
+        "finalized": 340
+      },
+      "new_official_daily_pages": {
+        "2026-12-05": "6bdbb6cfd3a3bf1914b45d2d17b193bfa9c0d8867bd4e86c09e6191bee6b600e",
+        "2026-12-06": "2429a1b7abb81d27d427b4ba575409e237ccd410195c8ece2f74f1fdd3172733",
+        "2026-12-07": "3034548be9ad1be448ab0c80e30ac6f0228919f4e66af272acaa94d0dedecc96",
+        "2026-12-08": "aed55b8216744cbb14844ce56d3c63227bf4c1bc62b5f32f2add477fec957a32",
+        "2026-12-09": "9707cf3f6b53d2aa4f7fd4e66f2da4a50aee77fd54a3156ae62b8d7afd017cbb",
+        "2026-12-10": "ec5622ab40765376f98c5a6b0dd24eb7f1859069bfcffc423e9ce9147f8cf219",
+        "2026-12-11": "179176de8304f2c3b0f0af9d73d5c5543ed827d9c309da565b30124ac14db56f",
+        "2026-12-12": "59955278ee598713918fb7812e841e5a23cdb900d433a831984a40a6b74e1a0f",
+        "2026-12-13": "df870d8d5f863cf86bafca4348a60603adbc79a0a8d92f29de684ff83c3926a1",
+        "2026-12-14": "372c583a11e38ee7663e9dd2a2b1efa29f903c6e1a408dc6497f08d7afcf315f"
+      },
+      "old_official_snapshot": {
+        "as_of_utc": "2026-12-07T00:08:32.916608Z",
+        "ledger_sha256": "f880dde1db4f3f2955e8b799901827640061fd63944f41027c7a9484a5a47d8b",
+        "seed_sha256": "866cea0405853d0b8032d06148663fd73b60239b079aa13b52daa6799cd13949",
+        "snapshot_id": "6355369ccfa8d731db00265ee494588dce628880eea6a78acd4c7d2a2cd16dc6"
+      },
+      "resolved_saved_weekly_points": 310,
+      "source_receipts": {
+        "issued_contract_index_sha256": "65a4b2194fad4c23bc0628026290a76c2893777e192b451c91a089c84099b851",
+        "original_board_sha256": "81066fa8a2928d0aa6fc954fca2954513086c7b6d3be8e085429f1ad73e4ab28",
+        "refreshed_board_sha256": "7594cad6b8c6e3ff784d42c5c4c5edde5a87c01c10c529b0793cf92a9aaa4f44",
+        "source_archive_sha256": "0a52fe22d71ae19fb044096d2a241be9009982200be85eee46ec27bb0d8bac05"
+      },
+      "unmatched_issued_by_version_allowing_overlap": {
+        "original": 24,
+        "refreshed": 21
+      }
+    },
+    "ncaaw": {
+      "chosen_versions": {
+        "ncaaw_frozen_canonical_original": 10,
+        "ncaaw_frozen_canonical_refreshed": 257
+      },
+      "exact_old_primary_contracts_joined_to_official_schedule": {
+        "spread": 37,
+        "total": 70,
+        "win": 172
+      },
+      "legacy_grades": {
+        "legacy_spread_as_issued": {
+          "accuracy": 0.5675675675675675,
+          "additional_correct_on_same_graded_rows_needed_for_70": 5,
+          "control_correct": 0,
+          "control_matched": 0,
+          "control_only_correct": 0,
+          "correct": 21,
+          "direct": 37,
+          "eligible_settled": 37,
+          "fallback": 0,
+          "graded": 37,
+          "matched_model_correct": 0,
+          "missing": 0,
+          "model_only_correct": 0,
+          "timing": {
+            "saved_pregame_contract_issue": 37
+          },
+          "wilson95": [
+            0.40914181090168494,
+            0.7132828072284234
+          ],
+          "wrong": 16
+        },
+        "legacy_total_as_issued": {
+          "accuracy": 0.6,
+          "additional_correct_on_same_graded_rows_needed_for_70": 7,
+          "control_correct": 0,
+          "control_matched": 0,
+          "control_only_correct": 0,
+          "correct": 42,
+          "direct": 70,
+          "eligible_settled": 70,
+          "fallback": 0,
+          "graded": 70,
+          "matched_model_correct": 0,
+          "missing": 0,
+          "model_only_correct": 0,
+          "timing": {
+            "saved_pregame_contract_issue": 70
+          },
+          "wilson95": [
+            0.48293796477356593,
+            0.7066574227443811
+          ],
+          "wrong": 28
+        },
+        "legacy_win_as_issued": {
+          "accuracy": 0.7902097902097902,
+          "additional_correct_on_same_graded_rows_needed_for_70": 0,
+          "control_correct": 0,
+          "control_matched": 0,
+          "control_only_correct": 0,
+          "correct": 113,
+          "direct": 143,
+          "eligible_settled": 143,
+          "fallback": 0,
+          "graded": 143,
+          "matched_model_correct": 0,
+          "missing": 0,
+          "model_only_correct": 0,
+          "timing": {
+            "saved_pregame_contract_issue": 143
+          },
+          "wilson95": [
+            0.7163267331442527,
+            0.8489087301001581
+          ],
+          "wrong": 30
+        }
+      },
+      "native_status_counts": {
+        "active": 29,
+        "finalized": 250
+      },
+      "new_official_daily_pages": {
+        "2026-12-05": "c95052cc9eed658e3a79f5612d24277f155451b367f7b3c4eeea41fb49eff9b1",
+        "2026-12-06": "0797ed28ef5e1d5eca29a29134f3b7cd0ed354c989651790109ae1562f538046",
+        "2026-12-07": "77dcaad47358e6e0a13cdc3c0457c128f1e8be2a65d4c29c1a3361b22c17b359",
+        "2026-12-08": "0662eac3f2328cf69f30dba023b90fe42a166505733979c7a41634e9956cee19",
+        "2026-12-09": "1992d6468519e333785eba7ad8f4a66b8fada0d577000caf782fadf8690c4846",
+        "2026-12-10": "bcbf4748a3412f9e3ac4a7a18d9416f6bb611300df19c571e0f9901253c120e1",
+        "2026-12-11": "47cb77d31a21716efb7e0ad7f7dd7af7c879c6d7e40c2a43a3b937bb81d242a7",
+        "2026-12-12": "ac751e2c3f5dc1a2d17206efd6b23291a00ea4a64e3d72d840d1d173c025d4a8",
+        "2026-12-13": "d62c910a5ad8ed9c6f227fe3974cbcc15571686a458400739a523af0b659a18d",
+        "2026-12-14": "32007e91522c033358ca7f5b4c203f0034366a4663057c91158a14cfc985650d"
+      },
+      "old_official_snapshot": {
+        "as_of_utc": "2026-12-07T00:09:32.309371Z",
+        "ledger_sha256": "890434c5c7a964cc4e58eaa40c9806cb4ff3c489e0176e7a0179e154fb6eece9",
+        "seed_sha256": "cfc51c6b963b36fde928abe7cfc9505b365fb29b28b0edaa99730609ef55c31e",
+        "snapshot_id": "17b61e1ef8747411ce507f7806b99df4270ca33f036c56572ae4ad60bb006d35"
+      },
+      "resolved_saved_weekly_points": 267,
+      "source_receipts": {
+        "issued_contract_index_sha256": "408bceb215ef9fa2af2dc771210f734b7989884c18c65206ebf493b333da11ba",
+        "original_board_sha256": "9fcee6ecf26bce7152f1588a024d3ab21534715da529193af38b5be95e14e79d",
+        "refreshed_board_sha256": "2de5afe1f8755b9c36a7cdb393c18689180cdf8342a658fbd120bd4716c499a1",
+        "source_archive_sha256": "93d12bbb792314c1a13b944c12c21fd50baa363c1ed90a9ec381cbd10ddd8aa8"
+      },
+      "unmatched_issued_by_version_allowing_overlap": {
+        "original": 13,
+        "refreshed": 10
+      }
+    }
+  },
+  "selection": "The latest time-valid original or refreshed canonical point issue is selected before native results are joined. Legacy clock and native ticker are preserved.",
+  "study": "Recovered basketball point forecasts and originally issued legacy contract sides",
+  "target_id": "V14_T15_MIN186_UNCAPPED_R1"
+}

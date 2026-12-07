@@ -1,0 +1,4 @@
+target_id,league,season,policy,group,selection,direct,fallback,missing,eligible_settled,correct,wrong,graded,accuracy,wilson95_low,wilson95_high,market_matched_graded,market_matched_correct,model_only_correct,control_only_correct,additional_correct_on_fixed_denominator_for_70,full_coverage,brier
+V14_T15_MIN186_UNCAPPED_R1,ncaaw,2026-27,saved_margin,sport-only,CURRENT_SEASON_SELECTION_EXPOSED,0,0,0,0,0,0,0,,,,0,0,0,0,,False,
+V14_T15_MIN186_UNCAPPED_R1,ncaaw,2026-27,saved_margin_with_shorter_payout_fallback,hybrid,CURRENT_SEASON_SELECTION_EXPOSED,0,0,0,0,0,0,0,,,,0,0,0,0,,False,
+V14_T15_MIN186_UNCAPPED_R1,ncaaw,2026-27,shorter_gross_buy_ask_payout,pure-market,CURRENT_SEASON_SELECTION_EXPOSED,0,0,0,0,0,0,0,,,,0,0,0,0,,False,
