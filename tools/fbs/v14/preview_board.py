@@ -1,4 +1,4 @@
-"""Issue an early public preview against one contemporaneous market-list response per game market."""
+"""Issue a pregame public preview against one contemporaneous market-list response per game market."""
 import argparse
 from datetime import datetime
 from fractions import Fraction
@@ -28,8 +28,8 @@ def observe(source, game, kind, event):
     known, _ = catalog(source, game, kind, event)
     response, receipt = source.get(API + "/markets", event_ticker=event, limit=1000)
     seen_at = utc(receipt["observed_utc"])
-    if seen_at >= utc(game["cutoff_utc"]):
-        raise ValueError("Early preview window closed")
+    if seen_at >= utc(game["scheduled_start_utc"]):
+        raise ValueError("Pregame preview window closed")
     listed = {m["ticker"]: m for m in response["markets"]}
     if response["cursor"] or len(listed) != len(response["markets"]) or any(k not in listed for k, m in known.items() if active(m, seen_at)):
         raise ValueError("Open contracts span multiple responses or the live list omitted a known member")
@@ -39,6 +39,8 @@ def observe(source, game, kind, event):
             raise ValueError("Market-list event changed")
         if not active(m, seen_at):
             continue
+        if m["status"] in {"inactive", "closed", "determined", "settled", "finalized"}:
+            continue
         if m["status"] != "active":
             raise ValueError("Native listing status requires review")
         line = terms(game, kind, m)
@@ -46,10 +48,8 @@ def observe(source, game, kind, event):
         if line["yes_ask"] and line["no_ask"] and sum(Fraction(line[s]) for s in ("yes_ask", "no_ask")) < 1:
             raise ValueError("Crossed purchase asks")
         rows.append(line)
-    if not rows:
-        raise ValueError("Empty active menu")
     candidate = select(game, kind, event, rows, seen_at)
-    observation = dict(kind=kind, target_id=candidate["target_id"], menu_members=len(rows), menu=rows,
+    observation = dict(kind=kind, event_ticker=event, target_id=candidate["target_id"], menu_members=len(rows), menu=rows,
                        quote_observed_utc=receipt["observed_utc"], source_sha256=receipt["sha256"],
                        server_date=receipt["server_date"], source_url=receipt["url"],
                        preview_status=candidate["status"])
@@ -69,15 +69,15 @@ def local(time):
 
 
 def report(doc):
-    rows = ["# Army–Navy early picks", "",
+    rows = ["# Army–Navy pregame picks", "",
             f"Recorded {local(doc['issued_utc'])} for the December 12 game at noon Pacific. The T−15 decision is 11:45 a.m. Pacific.",
             "", "| Market | Pick | Model probability | Buy ask | Quote observed (Pacific) |", "|---|---|---:|---:|---|"]
     for obs in doc["observations"]:
         if "pick" in obs:
-            rows.append(f"| {obs['kind'].title()} | {obs['pick']} | {obs['pick_probability']:.2%} | ${obs['purchase_ask']} | {local(obs['quote_observed_utc'])} |")
+            rows.append(f"| {obs['kind'].title()} | {obs['pick']} {obs.get('availability', '') if obs.get('availability') == 'last known' else ''} | {obs['pick_probability']:.2%} | ${obs['purchase_ask']} | {local(obs['quote_observed_utc']) if obs.get('quote_observed_utc') else '—'} |")
         else:
-            rows.append(f"| {obs['kind'].title()} | {obs['preview_status']} | — | — | {local(obs['quote_observed_utc'])} |")
-    rows += ["", "Each row uses one live Kalshi market-list response for the entire active menu and the football distribution recorded December 5. The final T−15 market and side may change.",
+            rows.append(f"| {obs['kind'].title()} | {obs['preview_status']} | — | — | {local(obs['quote_observed_utc']) if obs.get('quote_observed_utc') else '—'} |")
+    rows += ["", "Available rows use a timestamped Kalshi market list and the football distribution recorded December 5. Historical validation uses the separately verified T−15 menu.",
              "", "[Observed asks, timestamped receipts and tickers](latest.json) · [Frozen forecast](../forecast.json) · [Season results](../../../current/README.md)", ""]
     return "\n".join(rows)
 
@@ -90,19 +90,56 @@ def main():
     args = ap.parse_args()
     contents = args.forecasts.read_bytes()
     game = json.loads(contents)
-    if now() >= utc(game["cutoff_utc"]):
-        print("Early preview window closed")
+    kickoff = utc(game["scheduled_start_utc"])
+    if now() >= kickoff:
+        print("Pregame preview window closed")
         return
     events = json.loads(args.events.read_bytes())[str(game["game_id"])]
     if set(events) != set(SERIES):
         raise ValueError("Missing registered event")
     src = Source(args.out)
-    schedule_check(src, game, prior=True)
-    observations = [observe(src, game, kind, events[kind]) for kind in ("winner", "spread", "total")]
+    previous = {}
+    prior_receipts = []
+    latest = args.out/"latest.json"
+    if latest.is_file():
+        old = latest.read_bytes()
+        if (args.out/"issues"/(hash_bytes(old) + ".json")).read_bytes() != old:
+            raise ValueError("Prior preview does not match its immutable receipt")
+        prior = json.loads(old)
+        if prior["forecast_sha256"] == hash_bytes(contents):
+            previous = {row["kind"]: row for row in prior["observations"]}
+            prior_receipts = prior["receipts"]
+    schedule_error = None
+    try:
+        schedule_check(src, game, prior=True)
+    except OSError as error:
+        if not prior_receipts:
+            raise
+        schedule_error = error
+        src.receipts = [prior_receipts[0]] + src.receipts
+    observations = []
+    for kind in ("winner", "spread", "total"):
+        try:
+            if schedule_error is not None:
+                raise schedule_error
+            observation = observe(src, game, kind, events[kind])
+        except (OSError, ValueError, KeyError) as error:
+            observation = dict(previous.get(kind, {}))
+            if not observation.get("source_sha256"):
+                observation = dict(kind=kind, preview_status="market data unavailable")
+            observation.update(availability="last known" if observation.get("source_sha256") else "unavailable",
+                               refresh_error=str(error)[:160], refresh_attempt_utc=now().isoformat())
+            if observation.get("source_sha256"):
+                ref = next(r for r in prior_receipts if r["sha256"] == observation["source_sha256"] and
+                           utc(r["observed_utc"]) == utc(observation["quote_observed_utc"]))
+                src.receipts.append(ref)
+        observations.append(observation)
     stamp = now()
-    if stamp >= utc(game["cutoff_utc"]):
-        raise ValueError("Preview issue crossed T−15")
-    doc = dict(schema="fbs.preview.three_markets.1", issue_category="early_quote_preview",
+    if stamp >= kickoff:
+        print("Kickoff passed during refresh; preserved previous pregame issues")
+        return
+    category = "early_quote_preview" if stamp < utc(game["cutoff_utc"]) else "latest_pregame_preview"
+    doc = dict(schema="fbs.preview.three_markets.1", issue_category=category,
                game_id=game["game_id"], kickoff_utc=game["scheduled_start_utc"], cutoff_utc=game["cutoff_utc"],
                forecast_sha256=hash_bytes(contents), score_issued_utc=game["score_precommitted_utc"],
                issued_utc=stamp.isoformat(), observations=observations, receipts=src.receipts)

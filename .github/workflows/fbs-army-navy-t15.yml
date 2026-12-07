@@ -1,7 +1,8 @@
-name: Army–Navy T-15 quote capture
+name: Army–Navy current board and historical T-15 recovery
 
 on:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/fbs-army-navy-t15.yml'
       - 'tools/fbs/v14/capture_board.py'
@@ -10,6 +11,7 @@ on:
       - 'tools/fbs/v15/forward_total_challenger.py'
       - 'tools/fbs/v15/team8_forward.py'
       - 'tools/fbs/v15/test_team8_forward.py'
+      - 'tools/fbs/v15/test_pregame_refresh.py'
       - 'tools/fbs/v15/cutoff_repair.py'
       - 'tools/fbs/v15/test_cutoff_repair.py'
       - 'tools/fbs/v15/push_forward.py'
@@ -24,13 +26,6 @@ on:
       - 'tools/fbs/v14/public_score_lookup.py'
       - 'docs/fbs/v14/forward/401862844/forecast.json'
   workflow_dispatch:
-  schedule:
-    - cron: '57 18 12 12 *'
-    - cron: '17 19 12 12 *'
-    - cron: '03 20 12 12 *'
-    - cron: '47 20 12 12 *'
-    - cron: '13 2,9 13 12 *'
-    - cron: '13 2 14 12 *'
 
 permissions:
   contents: read
@@ -42,8 +37,21 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 3
+    outputs:
+      pregame: ${{ steps.clock.outputs.pregame }}
     steps:
       - uses: actions/checkout@v4
+      - name: Read the published kickoff and current UTC clock
+        id: clock
+        run: |
+          python - <<'PYTHON'
+          from datetime import datetime, timezone
+          import json, os, pathlib
+          game=json.loads(pathlib.Path('docs/fbs/v14/forward/401862844/forecast.json').read_bytes())
+          kickoff=datetime.fromisoformat(game['scheduled_start_utc'].replace('Z','+00:00'))
+          with open(os.environ['GITHUB_OUTPUT'],'a') as output:
+              print('pregame='+str(datetime.now(timezone.utc)<kickoff).lower(),file=output)
+          PYTHON
       - name: Verify the frozen forecast and the collector interface
         run: |
           echo 'c47bcdd866591bd37c8cd6611a37184f24f0891e85e9972ea787ca91e1480364  docs/fbs/v14/forward/401862844/forecast.json' | sha256sum --strict -c -
@@ -52,15 +60,11 @@ jobs:
           python tools/fbs/v15/forward.py --help
           python tools/fbs/v15/test_cutoff_repair.py
           python tools/fbs/v15/test_team8_forward.py
+          python tools/fbs/v15/test_pregame_refresh.py
           python tools/fbs/v14/capture_board.py --help
-      - name: Probe all three public catalogs after collector changes
-        if: github.event_name == 'push'
-        run: |
-          python tools/fbs/v14/capture_board.py --probe --forecasts docs/fbs/v14/forward/401862844/forecast.json --game-id 401862844 --out "$RUNNER_TEMP/fbs-probe"
-
   preview:
     needs: verify
-    if: github.event_name == 'push'
+    if: github.ref == 'refs/heads/main' && needs.verify.outputs.pregame == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -70,7 +74,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Publish timestamped early reads of all three native markets
+      - name: Publish the latest available pregame reads of all three native markets
         run: |
           FOLDER=docs/fbs/v14/forward/401862844/preview
           python tools/fbs/v14/preview_board.py --forecasts docs/fbs/v14/forward/401862844/forecast.json --out "$FOLDER"
@@ -82,30 +86,27 @@ jobs:
           python tools/fbs/v15/weekly_board.py
           git add -- "$FOLDER" "$FORWARD" docs/fbs/v15/forward/week.{csv,md}
           if git diff --cached --quiet; then exit 0; fi
-          python tools/fbs/v15/push_forward.py 'Publish Army–Navy early winner, spread and total picks with native quote receipts'
+          python tools/fbs/v15/push_forward.py 'Publish latest Army–Navy pregame winner, spread and total picks'
 
   capture:
     needs: verify
-    if: github.event_name != 'push'
+    if: github.ref == 'refs/heads/main' && needs.verify.outputs.pregame == 'false'
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    timeout-minutes: 105
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
-      - name: Check the game and the actual UTC clock
+      - name: Check the saved historical coverage
         id: window
         run: |
           python - <<'PY'
-          from datetime import datetime, timezone
           import json, os, pathlib
           base=pathlib.Path('docs/fbs/v14')
-          now=datetime.now(timezone.utc)
-          due=datetime(2026,12,12,19,45,tzinfo=timezone.utc)
-          permitted=-4*3600<=(due-now).total_seconds()<=90*60
+          permitted=True
           dest=base/'forward/401862844/capture/latest.json'
           if dest.exists():
               prior=json.loads(dest.read_bytes())
@@ -116,7 +117,7 @@ jobs:
                       permitted=permitted and not all(targets.get(k,{}).get('status') in ('selected','proven no two-sided contract') for k in ('winner','spread_certified','total_certified'))
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:
               print('admit='+str(permitted).lower(),file=f)
-          print('Army–Navy capture window admitted:',permitted)
+          print('Army–Navy historical source recovery needed:',permitted)
           PY
       - name: Collect public exchange evidence and bind the precommitted forecast
         if: steps.window.outputs.admit == 'true'
@@ -138,7 +139,7 @@ jobs:
 
   settlement:
     needs: [verify, capture]
-    if: github.event_name != 'push'
+    if: github.ref == 'refs/heads/main' && needs.verify.outputs.pregame == 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:

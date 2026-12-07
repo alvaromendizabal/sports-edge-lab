@@ -47,7 +47,8 @@ def _admitted(tape,target):
 
 def challenger_pick(tape,target):
     """Compute a side. The caller records actual binding, release receipt, and durable issue clock."""
-    if target.get('kind')!='total' or target.get('competition','FBS')!='FBS' or target.get('target_id') not in TARGETS:raise ValueError('Wrong native target')
+    allowed=TARGETS | {'V15_PREGAME_LATEST_TOTAL_MAXIMIN_R1'} if target.get('evidence_level')=='preview' else TARGETS
+    if target.get('kind')!='total' or target.get('competition','FBS')!='FBS' or target.get('target_id') not in allowed:raise ValueError('Wrong native target')
     if target.get('status')!='selected':raise ValueError('No selected native target')
     if not target.get('target_sha256') or not target.get('ticker'):raise ValueError('Unsealed native total')
     level=target.get('evidence_level')
@@ -81,6 +82,8 @@ def challenger_pick(tape,target):
 
 def settle_challenger(issue,target,native_settlement):
     """Return the matched grade for a previously persisted issue and upstream verified settlement."""
+    if target.get('evidence_level')=='preview' or issue.get('issue_category') in ('early_quote_preview','latest_pregame_preview'):
+        raise ValueError('Pregame previews are ineligible for historical cutoff grades')
     if any(issue.get(k)!=target.get(k) for k in ('game_id','ticker','target_id','target_sha256')):raise ValueError('Issue no longer matches original target')
     if issue.get('freeze_sha256')!=FREEZE_SHA or issue.get('model_id')!=MODEL:raise ValueError('Wrong frozen issue')
     if any(native_settlement.get(k)!=target.get(k) for k in ('game_id','ticker','target_id','target_sha256')):raise ValueError('Wrong settlement identity')

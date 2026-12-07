@@ -66,7 +66,7 @@ def ranked(game,kind,rows,clocks,stamp,ref,roster,absent,preview,event):
     output={}
     for view,choice,status,blockers in sel:
         t=dict(kind=kind,game_id=game['game_id'],event_ticker=event,status=status,menu_members=len(rows),blockers=blockers,
-               target_id=target_id(kind,'observed' if preview else view),evidence_level=view)
+               target_id=('V15_PREGAME_LATEST_'+kind.upper()+'_MAXIMIN_R1') if preview else target_id(kind,view),evidence_level=view)
         if choice:
             t.update(rows[choice.ticker],ranking_tuple=list(map(str,choice.rank)),d_yes=str(choice.payouts[0]),d_no=str(choice.payouts[1]),control_side=choice.shorter_payout_side)
         output[view]=t
@@ -81,11 +81,13 @@ def bind_team8(tape,targets,mode,out,seal,prior):
     for key,t in targets.items():
         if t.get('status')!='selected' or not team8_law:continue
         old=prior.get('team8_picks',{}).get(key)
-        if old and not preview and old['target_sha256']==t['target_sha256']:
+        if old and old['target_sha256']==t['target_sha256']:
             if immutable(out,hash_bytes(encode(old)))!=old or immutable(out,old['target_seal'])['targets'][key]!=t:
                 raise ValueError('Prior Team8 immutable issue changed')
             team8[key]=old;continue
-        pick=prediction(team8_law,t,mode,now().isoformat(),seal)
+        issued=now()
+        if preview and issued>=utc(tape['scheduled_start_utc']):return {}
+        pick=prediction(team8_law,t,mode,issued.isoformat(),seal)
         if pick:
             record(out,pick);team8[key]=pick
     return team8
@@ -95,9 +97,9 @@ def issue(game,src,out,mode):
     if kick-cut!=timedelta(seconds=900):raise ValueError('Wrong scheduled decision clock')
     preview=mode=='preview';raw=(src/'latest.json').read_bytes();doc=json.loads(raw)
     if str(doc['game_id'])!=str(tape['game_id']) or utc(doc['cutoff_utc'])!=cut or hash_bytes(fb)!=doc['forecast_sha256']:raise ValueError('Fixture or preissue identity changed')
-    if preview and now()>=cut:return None
+    if preview and now()>=kick:return None
     if preview:
-        if not (src/'issues'/(hash_bytes(raw)+'.json')).is_file():raise ValueError('Missing immutable preview')
+        if (src/'issues'/(hash_bytes(raw)+'.json')).read_bytes()!=raw:raise ValueError('Immutable preview differs from latest')
         for r in doc['receipts']:immutable(src,r['sha256'],True)
         clock=doc['receipts'][0]
     else:
@@ -109,11 +111,26 @@ def issue(game,src,out,mode):
         clock=min(prior_clocks,key=lambda r:r['observed_utc']) if prior_clocks else {'sha256':hash_bytes(fb),'observed_utc':tape['published_lookup_created_utc']}
         # The independently published, pre-cutoff score tape also binds kickoff and fixture.
         if utc(clock['observed_utc'])>=cut:raise ValueError('No original schedule edition at cutoff')
+    prior=snapshot(out) if (out/'latest.json').exists() else {}
     targets={};schedule=tape['scheduled_start_utc'];supplements={}
     for k in ('winner','spread','total'):
         absent=set()
         if preview:
-            obs=next(r for r in doc['observations'] if r['kind']==k);stamp=utc(obs['quote_observed_utc']);ref=obs['source_sha256']
+            obs=next((r for r in doc['observations'] if r['kind']==k), {})
+            if not obs.get('source_sha256'):
+                targets[k]=dict(kind=k,status=obs.get('preview_status','missing native market'),availability='unavailable',
+                                refresh_error=obs.get('refresh_error'),refresh_attempt_utc=obs.get('refresh_attempt_utc'))
+                continue
+            stamp=utc(obs['quote_observed_utc']);ref=obs['source_sha256']
+            if not utc(tape['score_precommitted_utc']) <= stamp <= utc(doc['issued_utc']) <= now() or utc(doc['issued_utc']) >= kick:
+                raise ValueError('Invalid pregame observation or source issue clock')
+            if not any(r['sha256']==ref and utc(r['observed_utc'])==stamp and r['url']==obs['source_url'] for r in doc['receipts']):
+                raise ValueError('Quote clock differs from the immutable source receipt')
+            old=prior.get('targets',{}).get(k,{})
+            if (obs.get('availability')=='last known' and prior.get('forecast_sha256')==hash_bytes(fb)
+                    and old.get('quote_source_sha256')==ref and old.get('quote_utc') and utc(old['quote_utc'])==stamp):
+                targets[k]=old
+                continue
             native=immutable(src,ref,True);rows=obs['menu']; originals={m['ticker']:m for m in native['markets']}
             for r in rows:
                 m=originals[r['ticker']]
@@ -121,7 +138,7 @@ def issue(game,src,out,mode):
                     if m.get(size) is not None and Fraction(m[size])==0:absent.add(r['ticker'])
                     val=m.get(s+'_ask_dollars')
                     if r.get(s+'_ask') is None and val is not None and Fraction(val)==1 and m.get(size) is not None and Fraction(m[size])>0:r[s+'_ask']=val
-            event=next(iter(originals.values()))['event_ticker'];complete=True
+            event=obs.get('event_ticker') or next(iter(originals.values()))['event_ticker'];complete=True
         else:
             from cutoff_repair import repair_cutoff
             rows,event,complete,supplements[k]=repair_cutoff(src,out,doc,tape,k,cut);ref=None;stamp=cut
@@ -132,17 +149,16 @@ def issue(game,src,out,mode):
             if ref or t.get('source_sha256'):t['quote_source_sha256']=ref or t['source_sha256']
             t['target_sha256']=hash_bytes(encode(t));targets[key]=t
     docref=hash_bytes(raw);seal=record(out,dict(game_id=tape['game_id'],targets=targets,source_report_sha256=docref,supplement_receipts=supplements,observed_utc=now().isoformat()))
-    prior=json.loads((out/'latest.json').read_bytes()) if (out/'latest.json').exists() else {}
     picks={}
     for key,t in targets.items():
         if t['status']!='selected':continue
         old=prior.get('picks',{}).get(key)
-        if not preview and old and old['target_sha256']==t['target_sha256']:
+        if old and old['target_sha256']==t['target_sha256']:
             if immutable(out,hash_bytes(encode(old)))!=old:raise ValueError('Prior issue mismatch')
             picks[key]=old;continue
         pick=lookup_forecast(tape,t);issued=now()
-        if preview and issued>=cut:raise ValueError('Early issue crossed cutoff')
-        pick.update(issued_utc=issued.isoformat(),issue_category='early_quote_preview' if preview else 'late_pregame_issue' if issued<kick else 'retrospective_replay',target_sha256=t['target_sha256'],target_seal=seal)
+        if preview and issued>=kick:return None
+        pick.update(issued_utc=issued.isoformat(),issue_category=('early_quote_preview' if issued<cut else 'latest_pregame_preview') if preview else 'late_pregame_issue' if issued<kick else 'retrospective_replay',target_sha256=t['target_sha256'],target_seal=seal)
         record(out,pick);picks[key]=pick
     from forward_total_challenger import verify_forward_release, challenger_pick
     freeze=(ROOT/'docs/fbs/v15/research/forward-total-freeze.json').read_bytes()
@@ -154,30 +170,35 @@ def issue(game,src,out,mode):
     for key,t in targets.items():
         if t['kind']!='total' or t['status']!='selected':continue
         old=prior.get('challenger_picks',{}).get(key)
-        if not preview and old and old['target_sha256']==t['target_sha256']:
+        if old and old['target_sha256']==t['target_sha256']:
             if immutable(out,hash_bytes(encode(old)))!=old:raise ValueError('Frozen challenger issue changed')
             challengers[key]=old;continue
         c=challenger_pick(law,dict(t,cutoff_utc=tape['cutoff_utc'],scheduled_start_utc=schedule,home=tape['home'],away=tape['away']))
         ts=now()
-        if preview and ts>=cut:raise ValueError('Challenger preview crossed cutoff')
-        c.update(issued_utc=ts.isoformat(),target_seal=seal,release=release,issue_category='early_quote_preview' if preview else 'late_pregame_issue' if ts<kick else 'retrospective_replay')
+        if preview and ts>=kick:return None
+        c.update(issued_utc=ts.isoformat(),target_seal=seal,release=release,issue_category=('early_quote_preview' if ts<cut else 'latest_pregame_preview') if preview else 'late_pregame_issue' if ts<kick else 'retrospective_replay')
         record(out,c);challengers[key]=c
     team8=bind_team8(tape,targets,mode,out,seal,prior)
     d=dict(schema='fbs.v15.forward.v1',competition='FBS',game_id=tape['game_id'],home=tape['home'],away=tape['away'],mode=mode,scheduled_start_utc=schedule,cutoff_utc=tape['cutoff_utc'],forecast_sha256=hash_bytes(fb),score_precommitted_utc=tape['score_precommitted_utc'],issued_utc=now().isoformat(),source_report_sha256=docref,targets=targets,picks=picks,challenger_picks=challengers,team8_picks=team8)
+    if preview:
+        if utc(d['issued_utc'])>=kick:return None
+        d['market_refresh']={r['kind']:{key:r[key] for key in ('availability','refresh_attempt_utc','refresh_error') if key in r} for r in doc['observations']}
     d['report_sha256']=record(out,d);atomic(out/'latest.json',encode(d));atomic(out/'README.md',report(d).encode());return d
 
 def report(d):
-    lines=['# Navy vs. Army · '+('early V15 picks' if d['mode']=='preview' else 'V15 cutoff picks'),'',f"Kickoff {utc(d['scheduled_start_utc']).astimezone(PT):%B %d at %I:%M %p %Z}. Decision {utc(d['cutoff_utc']).astimezone(PT):%I:%M %p %Z}. The football score distribution was frozen at {d['score_precommitted_utc']}.",'','| Market | Pick | Model probability | YES / NO asks | Quote time (PT) |','|---|---|---:|---|---|']
+    lines=['# Navy vs. Army · '+('latest pregame V15 picks' if d['mode']=='preview' else 'V15 cutoff picks'),'',f"Kickoff {utc(d['scheduled_start_utc']).astimezone(PT):%B %d at %I:%M %p %Z}. Decision {utc(d['cutoff_utc']).astimezone(PT):%I:%M %p %Z}. The football score distribution was frozen at {d['score_precommitted_utc']}.",'','| Market | Pick | Model probability | YES / NO asks | Quote time (PT) |','|---|---|---:|---|---|']
     for key,t in d['targets'].items():
         p=d['picks'].get(key,{}); prob=f"{p['pick_probability']:.1%}" if p else '—'
-        lines.append(f"| {key.replace('_',' ')} | {p.get('pick',t['status'])} | {prob} | {t.get('yes_ask','—')} / {t.get('no_ask','—')} | {utc(t['quote_utc']).astimezone(PT):%b %d %I:%M:%S %p} |")
+        when=utc(t['quote_utc']).astimezone(PT).strftime('%b %d %I:%M:%S %p') if t.get('quote_utc') else '—'
+        freshness=d.get('market_refresh',{}).get(key,{}).get('availability','')
+        lines.append(f"| {key.replace('_',' ')} | {p.get('pick',t['status'])} {freshness} | {prob} | {t.get('yes_ask','—')} / {t.get('no_ask','—')} | {when} |")
     for key,p in d.get('challenger_picks',{}).items():
         label=p.get('pick') or d['targets'][key][p['side'].lower()+'_label'];prob=float(Fraction(p['pick_probability_exact']))
         lines.append(f"| {key.replace('_',' ')} · frozen reversal challenger | {label} | {prob:.1%} | {d['targets'][key].get('yes_ask','—')} / {d['targets'][key].get('no_ask','—')} | {utc(d['targets'][key]['quote_utc']).astimezone(PT):%b %d %I:%M:%S %p} |")
     for key,p in d.get('team8_picks',{}).items():
         t=d['targets'][key]
         lines.append(f"| {key.replace('_',' ')} · Team8 | {p['pick']} | {p['pick_probability']:.1%} | {t.get('yes_ask','—')} / {t.get('no_ask','—')} | {utc(p['quote_utc']).astimezone(PT):%b %d %I:%M:%S %p} |")
-    lines+=['','Each market uses its own verified native quote clock. The early preview is issued before the final T−15 menu is known.','', '[Decision and receipt hashes](latest.json)','']
+    lines+=['','Each market uses its own verified native quote clock. A pregame preview retains its observed line and clock. Historical T−15 results are recovered separately.','', '[Decision and receipt hashes](latest.json)','']
     return '\n'.join(lines)
 
 def settle(src,out):

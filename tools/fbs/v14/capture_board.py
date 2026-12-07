@@ -345,58 +345,50 @@ def main(argv=None):
             counts[kind]=len(markets)
         doc=dict(mode="bounded_preflight",observed=now().isoformat(),game_id=args.game_id,catalog_members=counts,receipts=src.receipts)
         record(root,doc);atomic(root/"probe.json",encode(doc));print(json.dumps(counts));return
-    until=(cut-now()).total_seconds()
-    if until>5400:
-        doc=dict(game_id=args.game_id,status="awaiting_capture_window",cutoff_utc=cut.isoformat(),seconds_until_cutoff=round(until))
-        atomic(root/"pending.json",encode(doc));return
     observed_at_start=now()
-    while (cut-now()).total_seconds()>15:
-        sleep(min(30,(cut-now()).total_seconds()-15))
-    schedule_check(src,g,now()<kick)
-    if (cut-now()).total_seconds()>-4:sleep(max(0,(cut-now()).total_seconds()+4))
+    if observed_at_start < cut:
+        pending=dict(game_id=args.game_id,status="historical_cutoff_in_future",cutoff_utc=cut.isoformat(),checked_utc=observed_at_start.isoformat())
+        atomic(root/"pending.json",encode(pending))
+        return
     carried=previous.get("targets",{});proof=previous.get("quote_receipts",[]);attempts=previous.get("attempts",[]);issues=previous.get("picks",{})
     challenger_picks=previous.get("challenger_picks",{})
     source_history=previous.get("schedule_receipts",[])
-    for i,delay in enumerate((0,15,30,45,60)):
-        if i and now()>=kick:break
-        if i:sleep(delay)
-        recovered={};source_groups=[]
-        with ThreadPoolExecutor(max_workers=3) as pool:
-            jobs={k:pool.submit(capture,root,g,k,e,cut) for k,e in events.items() if k not in carried or carried[k].get("status") not in ("selected","proven_no_pair") or (k=="winner" and carried.get("winner_unrestricted",{}).get("status") not in ("selected","proven_no_pair"))}
-            for k,f in jobs.items():
-                records,receipts=f.result();source_groups.extend(receipts)
-                for r in records:recovered[r["kind"]]=r
-        for k,r in recovered.items():
-            if k not in carried or carried[k].get("status")=="unresolved":carried[k]=r
-            elif r.get("status")=="selected" and (carried[k].get("ticker"),carried[k].get("ranking_tuple"))!=(r.get("ticker"),r.get("ranking_tuple")):
-                carried[k]=dict(kind=k,status="source_conflict",reason="Two exact venue receipts disagree");issues.pop(k,None);challenger_picks.pop(k,None)
-        proof=list({(r["url"],r["observed_utc"],r["sha256"]):r for r in proof+source_groups}.values())
-        seal=record(root,dict(game_id=args.game_id,cutoff_utc=cut.isoformat(),targets=carried,receipts=proof,observed_utc=now().isoformat()))
-        # The immutable native target seal exists before importing or running the scoring model.
-        from public_score_lookup import lookup_forecast
-        for k,r in carried.items():
-            if k in issues or r.get("status")!="selected":continue
-            pred=lookup_forecast(g,r);stamp=now()
-            category="late_pregame_issue" if stamp<kick else "retrospective_replay"
-            item=dict(pred,kind=k,ticker=r["ticker"],issued_utc=stamp.isoformat(),issue_category=category,target_sha256=r["target_sha256"],target_seal=seal)
-            issues[k]=item;record(root,item)
-        if challenger:
-            from forward_challenger_lookup import lookup_challenger
-            for kind,target in carried.items():
-                if target.get("status")!="selected" or kind in challenger_picks:
-                    continue
-                issued=lookup_challenger(challenger,target)
-                stamp=now()
-                issued.update(issued_utc=stamp.isoformat(), issue_category="late_pregame_issue" if stamp<kick else "retrospective_replay",
-                              target_sha256=target["target_sha256"],target_seal=seal,challenger_sha256=challenger_sha)
-                challenger_picks[kind]=issued
-                record(root,issued)
-        attempts.append(dict(at=now().isoformat(),seal=seal,statuses={k:r["status"] for k,r in carried.items()}))
-        doc=dict(schema="fbs.public.native.capture.v1",game_id=args.game_id,home=g["home"],away=g["away"],cutoff_utc=cut.isoformat(),scheduled_start_utc=kick.isoformat(),complete=(len(carried)==4 and all(r["status"] in ("selected","proven_no_pair") for r in carried.values())),start_utc=previous.get("start_utc",observed_at_start.isoformat()),published_utc=now().isoformat(),forecast_sha256=hash_bytes(rb),precommitted_utc=g["score_precommitted_utc"],targets=carried,picks=issues,challenger_picks=challenger_picks,challenger_sha256=challenger_sha,attempts=attempts,schedule_receipts=source_history+src.receipts,quote_receipts=proof)
-        doc["report_sha256"]=record(root,doc)
-        atomic(root/"latest.json",encode(doc))
-        write_cutoff_board(root, doc)
-        if doc["complete"]:break
+    recovered={};source_groups=[]
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        jobs={k:pool.submit(capture,root,g,k,e,cut) for k,e in events.items() if k not in carried or carried[k].get("status") not in ("selected","proven_no_pair") or (k=="winner" and carried.get("winner_unrestricted",{}).get("status") not in ("selected","proven_no_pair"))}
+        for k,f in jobs.items():
+            records,receipts=f.result();source_groups.extend(receipts)
+            for r in records:recovered[r["kind"]]=r
+    for k,r in recovered.items():
+        if k not in carried or carried[k].get("status")=="unresolved":carried[k]=r
+        elif r.get("status")=="selected" and (carried[k].get("ticker"),carried[k].get("ranking_tuple"))!=(r.get("ticker"),r.get("ranking_tuple")):
+            carried[k]=dict(kind=k,status="source_conflict",reason="Two exact venue receipts disagree");issues.pop(k,None);challenger_picks.pop(k,None)
+    proof=list({(r["url"],r["observed_utc"],r["sha256"]):r for r in proof+source_groups}.values())
+    seal=record(root,dict(game_id=args.game_id,cutoff_utc=cut.isoformat(),targets=carried,receipts=proof,observed_utc=now().isoformat()))
+    # The immutable native target seal exists before importing or running the scoring model.
+    from public_score_lookup import lookup_forecast
+    for k,r in carried.items():
+        if k in issues or r.get("status")!="selected":continue
+        pred=lookup_forecast(g,r);stamp=now()
+        category="late_pregame_issue" if stamp<kick else "retrospective_replay"
+        item=dict(pred,kind=k,ticker=r["ticker"],issued_utc=stamp.isoformat(),issue_category=category,target_sha256=r["target_sha256"],target_seal=seal)
+        issues[k]=item;record(root,item)
+    if challenger:
+        from forward_challenger_lookup import lookup_challenger
+        for kind,target in carried.items():
+            if target.get("status")!="selected" or kind in challenger_picks:
+                continue
+            issued=lookup_challenger(challenger,target)
+            stamp=now()
+            issued.update(issued_utc=stamp.isoformat(), issue_category="late_pregame_issue" if stamp<kick else "retrospective_replay",
+                          target_sha256=target["target_sha256"],target_seal=seal,challenger_sha256=challenger_sha)
+            challenger_picks[kind]=issued
+            record(root,issued)
+    attempts.append(dict(at=now().isoformat(),seal=seal,statuses={k:r["status"] for k,r in carried.items()}))
+    doc=dict(schema="fbs.public.native.capture.v1",game_id=args.game_id,home=g["home"],away=g["away"],cutoff_utc=cut.isoformat(),scheduled_start_utc=kick.isoformat(),complete=(len(carried)==4 and all(r["status"] in ("selected","proven_no_pair") for r in carried.values())),start_utc=previous.get("start_utc",observed_at_start.isoformat()),published_utc=now().isoformat(),forecast_sha256=hash_bytes(rb),precommitted_utc=g["score_precommitted_utc"],targets=carried,picks=issues,challenger_picks=challenger_picks,challenger_sha256=challenger_sha,attempts=attempts,schedule_receipts=source_history+src.receipts,quote_receipts=proof)
+    doc["report_sha256"]=record(root,doc)
+    atomic(root/"latest.json",encode(doc))
+    write_cutoff_board(root, doc)
     print(json.dumps({k:r["status"] for k,r in carried.items()}))
 
 if __name__=="__main__":main()

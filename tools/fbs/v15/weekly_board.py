@@ -8,6 +8,38 @@ from zoneinfo import ZoneInfo
 from forward import ROOT,utc,atomic
 from settle_forward import snapshot
 
+def latest_market(reports, kind, kickoff, now, final):
+    """Use each market's actual observation time. An official final uses cutoff evidence only."""
+    options = []
+    for report in reports:
+        preview = report['mode'] == 'preview'
+        if preview and final:
+            continue
+        if utc(report['issued_utc']) > now or preview and utc(report['issued_utc']) >= kickoff:
+            continue
+        keys = [kind] if preview or kind == 'winner' else [kind+'_certified', kind+'_observed']
+        for key in keys:
+            target = report.get('targets', {}).get(key, {})
+            observed = target.get('quote_utc')
+            if not observed:
+                continue
+            clock = utc(observed)
+            if clock > now or clock >= kickoff:
+                continue
+            # A new full native preview can prove an earlier offer has disappeared.
+            # Among historical views of one clock, prefer a certified selection.
+            pick = report.get('picks', {}).get(key, {})
+            options.append(((clock, bool(pick), key.endswith('_certified'), not preview), report, key))
+    if options:
+        _, report, key = max(options, key=lambda item: item[0])
+        return report, key
+    if not final:
+        for report in reports:
+            if report['mode']=='preview' and utc(report['issued_utc'])<=now and kind in report.get('targets', {}):
+                return report, kind
+    return {}, kind
+
+
 def refresh(folder,season,now):
     day=now.astimezone(ZoneInfo('America/Los_Angeles')).date()
     rows=[];lines=['# FBS picks · today and the next seven days','',f'Updated {now.isoformat()}. All deadlines use Pacific time.','','| Date | Game | Market | Primary pick | Model probability | Team8 pick | Deadline (PT) | Status |','|---|---|---|---|---:|---|---|---|']
@@ -17,23 +49,29 @@ def refresh(folder,season,now):
         for game in fixtures:
             start=game['scheduled_start_utc'];datept=(utc(start).astimezone(ZoneInfo('America/Los_Angeles')).date().isoformat() if start else game.get('date_pt'))
             if datept!=date.isoformat():continue
-            count+=1;gid=game['game_id'];d={}
+            count+=1;gid=game['game_id'];reports=[]
             for mode in ('capture','preview'):
                 base=folder/gid/mode
                 if not (base/'latest.json').is_file():continue
                 cand=snapshot(base)
-                if start and utc(cand['scheduled_start_utc'])==utc(start):d=cand;break
+                if start and utc(cand['scheduled_start_utc'])==utc(start):reports.append(cand)
             cut=game.get('cutoff_utc');c=utc(cut).astimezone(ZoneInfo('America/Los_Angeles')).strftime('%I:%M %p %Z') if cut else 'TBD'
             for kind in ('winner','spread','total'):
-                key=kind if kind in d.get('targets',{}) else kind+'_certified'
+                d,key=latest_market(reports,kind,utc(start),now,game.get('status') in ('completed','final')) if start else ({},kind)
                 t=d.get('targets',{}).get(key,{});p=d.get('picks',{}).get(key,{});ch=d.get('challenger_picks',{}).get(key,{})
                 status=p.get('issue_category') or t.get('status') or 'awaiting forecast and verified market'
+                freshness=d.get('market_refresh',{}).get(kind,{})
+                if freshness.get('availability')=='last known':
+                    age=max(0,int((now-utc(t['quote_utc'])).total_seconds()))
+                    status=f"last known ({age//60} min old); {freshness.get('refresh_error','refresh unavailable')}"
+                elif freshness.get('refresh_error'):
+                    status=freshness['refresh_error']
                 settlement=folder/gid/'settlement';grade=''
-                if (settlement/'latest.json').exists():
+                if d.get('mode')=='capture' and (settlement/'latest.json').exists():
                     result=snapshot(settlement).get('grades',{}).get(key,{})
                     if result.get('target_sha256')==t.get('target_sha256'):grade=result.get('native_result','')
                 team8=d.get('team8_picks',{}).get(key,{})
-                row=dict(competition='FBS',game_id=gid,date_pt=datept,away=game['away'],home=game['home'],kind=kind,cutoff_utc=cut,cutoff_pt=c,issue_category=status,issued_utc=p.get('issued_utc'),quote_utc=t.get('quote_utc') if t.get('ticker') else None,pick=p.get('pick'),model_probability=p.get('pick_probability'),ticker=t.get('ticker'),target_id=t.get('target_id'),target_sha256=t.get('target_sha256'),challenger_pick=ch.get('pick'),challenger_probability=ch.get('pick_probability'),settlement_result=grade,team8_pick=team8.get('pick'),team8_probability=team8.get('pick_probability'),team8_issued_utc=team8.get('issued_utc'),team8_issue_category=team8.get('issue_category'))
+                row=dict(competition='FBS',game_id=gid,date_pt=datept,away=game['away'],home=game['home'],kind=kind,cutoff_utc=cut,cutoff_pt=c,issue_category=status,issued_utc=p.get('issued_utc'),quote_utc=t.get('quote_utc'),refresh_attempt_utc=freshness.get('refresh_attempt_utc'),board_utc=now.isoformat(),pick=p.get('pick'),model_probability=p.get('pick_probability'),ticker=t.get('ticker'),target_id=t.get('target_id'),target_sha256=t.get('target_sha256'),challenger_pick=ch.get('pick'),challenger_probability=ch.get('pick_probability'),settlement_result=grade,team8_pick=team8.get('pick'),team8_probability=team8.get('pick_probability'),team8_issued_utc=team8.get('issued_utc'),team8_issue_category=team8.get('issue_category'))
                 rows.append(row);prob=f"{p['pick_probability']:.1%}" if p else '—'
                 lines.append(f"| {date} | {game['away']} vs. {game['home']} | {kind} | {p.get('pick','pending')} | {prob} | {team8.get('pick','—')} | {c} | {status} |")
         if not count:lines.append(f'| {date} | No scheduled FBS game | | | | | | |')
