@@ -96,7 +96,7 @@ class PregameRefresh(unittest.TestCase):
             self.assertEqual(rows['spread']['availability'],'last known')
             self.assertEqual(rows['spread']['quote_observed_utc'],prior['spread']['quote_observed_utc'])
             self.assertEqual(rows['spread']['refresh_error'],'spread source timed out')
-            self.assertEqual(rows['total']['ticker'],prior['total']['ticker'])
+            self.assertEqual(rows['total'],prior['total'])
             saved=(out/'latest.json').read_bytes()
             with patch('sys.argv',args),patch.object(preview_board,'now',return_value=KICK),patch.object(preview_board,'Source',side_effect=AssertionError('post-kickoff fetch')):
                 preview_board.main()
@@ -122,18 +122,19 @@ class PregameRefresh(unittest.TestCase):
 
     def test_latest_market_uses_each_clock_and_honors_withdrawal(self):
         def view(mode,minutes,kind,status='selected'):
-            key=kind if mode=='preview' else kind+'_certified'
+            key=kind if mode in ('preview','latest_pregame') else kind+'_certified'
             stamp=(KICK-timedelta(minutes=minutes)).isoformat()
             target=dict(quote_utc=stamp,status=status)
             return dict(mode=mode,issued_utc=stamp,targets={key:target},picks={key:{'pick':'Under'}} if status=='selected' else {})
         captured=view('capture',15,'total')
         early=view('preview',360,'total')
         late=view('preview',4,'total')
+        owner=view('latest_pregame',2,'total')
         absent=view('preview',1,'total','no verified pair observed')
         t=KICK-timedelta(seconds=5)
-        for reports,expected in [([early,captured],captured),([captured,late],late),([captured,absent],absent)]:
+        for reports,expected in [([early,captured],captured),([captured,late],late),([late,owner],owner),([captured,absent],absent)]:
             self.assertIs(latest_market(reports,'total',KICK,t,False)[0],expected)
-        self.assertIs(latest_market([captured,late],'total',KICK,KICK+timedelta(hours=4),True)[0],captured)
+        self.assertIs(latest_market([captured,late,owner],'total',KICK,KICK+timedelta(hours=4),True)[0],captured)
         self.assertEqual(latest_market([late],'total',KICK,KICK+timedelta(hours=4),True)[0],{})
 
 if __name__=='__main__':
