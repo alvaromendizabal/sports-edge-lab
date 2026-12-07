@@ -1,0 +1,208 @@
+{
+  "verified_nba_return": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
+  "source_registration_checks": {
+    "39": {
+      "file": "V160_SCIENCE_REGISTRATION.json",
+      "sha256": "fb110b493b7afd9ae759d888b779358be5bd43d999faa57a4cbc37c71b3d1873"
+    },
+    "40": {
+      "file": "ppa_registration.json",
+      "sha256": "2ba57eb2b5ece57db91a0dab8579f4f7420f3b9bbb203d0598ea27210bb39183"
+    },
+    "59": {
+      "file": "FBS_LOGIT_PANEL_R1_REGISTRATION.json",
+      "sha256": "76b330b2ff2eabdd707615b54a8cc89a16f63be3979c67a9220a35e159aa705f"
+    },
+    "64": {
+      "file": "FBS_V164_ARCHIVE_POOL_REGISTRATION.json",
+      "sha256": "ccb029169036a74becfbb9e48048778021688a43807d6ab83e236bd1c9e329c5"
+    },
+    "9": {
+      "file": "validation.md",
+      "sha256": "fcba072da21500d630c559ab141bd9ed0e5212157fb3dbe01f8ffaa12b77861e"
+    },
+    "11": {
+      "file": "v15_lineup_publication_audit.json",
+      "sha256": "76e28cf693877ba8e82d632f56e234bbe26eda364e10f247f9ba7db4cc60203c"
+    }
+  },
+  "target_input_pins": [
+    {
+      "file": "target_manifest.jsonl.gz",
+      "sha256": "7c963919c974135ccfae048aebfd7711189dbc3a9d6b99e0452e6419dd101175"
+    },
+    {
+      "file": "targets.jsonl.gz",
+      "sha256": "95a3c55eb48a589918c7ac39c2c8afaeb52e28c76b91b915f8728878eb88bff7"
+    },
+    {
+      "file": "targets.jsonl",
+      "sha256": "c950385914681c4a93b349f46b6b09afab5a1c2c7df0cfed771c3d3b72ae1802"
+    },
+    {
+      "file": "all-fixtures.csv",
+      "sha256": "095b5684cce984f22c68b87e0765c6bf0b34eb5b783704bfb504f082834804af"
+    }
+  ],
+  "earlier_and_current_nba_target_rows_by_season": {
+    "2026-27": 1513,
+    "2025-26": 3577,
+    "2024-25": 68
+  },
+  "fbs_selected_targets_against_nba": {
+    "fixture": {
+      "original_unique": 1508,
+      "nba_unique": 1587,
+      "overlap": 0
+    },
+    "ticker": {
+      "original_unique": 4044,
+      "nba_unique": 4276,
+      "overlap": 0
+    },
+    "target_seal": {
+      "original_unique": 5655,
+      "nba_unique": 5158,
+      "overlap": 0
+    }
+  },
+  "nfl_completed_targets_against_nba": {
+    "fixture": {
+      "original_unique": 191,
+      "nba_unique": 1587,
+      "overlap": 0
+    },
+    "ticker": {
+      "original_unique": 573,
+      "nba_unique": 4276,
+      "overlap": 0
+    }
+  },
+  "fbs_ridge2020_local160": {
+    "direct_rows_with_saved_probability_and_input_clock": 5655,
+    "nba_join": {
+      "fixture": {
+        "original_unique": 1508,
+        "nba_unique": 1587,
+        "overlap": 0
+      },
+      "ticker": {
+        "original_unique": 4044,
+        "nba_unique": 4276,
+        "overlap": 0
+      },
+      "target_seal": {
+        "original_unique": 5655,
+        "nba_unique": 5158,
+        "overlap": 0
+      }
+    },
+    "pinned_saved_forecasts": {
+      "file": "VALIDATION_PICKS.csv.gz",
+      "sha256": "fc61066b26424a8de270d26114b5eb00a6782a95b92d816bf576204a4dca6ded"
+    }
+  },
+  "nba_saved_model_inventories": {
+    "B120": 34,
+    "B101": 5808,
+    "pins": [
+      {
+        "file": "saved_model_inventory.csv",
+        "sha256": "090482e2d789d40b945a4cdf1eeb177f4063af16bb0eb51b46d25c4dbba01f88"
+      },
+      {
+        "file": "b101_recipe_inventory.csv.gz",
+        "sha256": "a346c5f7a4656abbb44709951611c3a748cfd1f5ca0b6e3cc86bf1d7b80e8548"
+      }
+    ]
+  },
+  "venue_on_nba_selected_target_exports": [
+    {
+      "season": "2024-25",
+      "value": "omitted",
+      "rows": 68
+    },
+    {
+      "season": "2025-26",
+      "value": "omitted",
+      "rows": 3577
+    },
+    {
+      "season": "2026-27",
+      "value": "omitted",
+      "rows": 1513
+    }
+  ],
+  "lineup_check": {
+    "older_frozen_audit": {
+      "finals_with_an_on_time_saved_score_preview": 8,
+      "lineup_model_only_vs_control": "unavailable",
+      "official_finals": 333,
+      "other_finals_without_on_time_saved_preview": 325,
+      "reason": "No original dated confirmation with named starters and independent publication clock in retained issue rows. This audit provides no measured lineup effect.",
+      "scored_previews_marked_no_verified_confirmation": 8,
+      "verified_lineup_publication_matched": 0
+    },
+    "as_of_older_snapshot": "333 finals, 2026-12-06",
+    "older_recipes_checked": 14,
+    "all_qualified_named_lineup_features": 0,
+    "older_recipes_with_lagged_minutes_proxy": 6,
+    "current_B120_column_memberships": 6279,
+    "current_B120_unique_feature_names_with_literal_lineup_injury_status_fields": [],
+    "clocked_nba_event_and_as_trained_response_joins_verified": 0
+  },
+  "dispositions": [
+    {
+      "ledger_row": 9,
+      "id": "V15_TRANSFER_FBS_TO_NFL_EARLIER_WEEK_20261206",
+      "disposition": "related_method_only",
+      "tested_or_available": "Early weekly selection was tested on the NBA last-ten, two-point gate, Brier-pool and native alternatives.",
+      "remaining_exact_input": "The NFL search used 16 winner, 20 spread and eight total source distributions, four mixtures, five thresholds and 160 additional inverted-total settings. Its original frozen NFL outcomes, transforms and forecast laws have no matched NBA ticker or fixture. Choosing replacement NBA laws would register a different grid.",
+      "source": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-validation-20261206/validation.md"
+    },
+    {
+      "ledger_row": 11,
+      "id": "V15_NCAAM_NBA_LINEUP_TIMING_R1",
+      "disposition": "missing_required_inputs",
+      "tested_or_available": "The current NBA saved forecast ledgers and earlier feature audit retain ordinary team projections and some lagged player-minute/bench-share covariates.",
+      "remaining_exact_input": "The college proposal needs a named, time-versioned player availability or lineup record and the sport-local as-trained participation-to-score response on the same fixtures. Neither member of the joined NBA response was verified. The December 6 lineup audit concerned 333 finals and had no matched published confirmation among its eight on-time previews.",
+      "source": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/nba/v15/2026-12-06/v15_lineup_publication_audit.json"
+    },
+    {
+      "ledger_row": 39,
+      "id": "FBS_V15_CHRONOLOGICAL_TEAM_SCORES_AND_POOLS_R1",
+      "disposition": "related_method_only",
+      "tested_or_available": "NBA directly tested the parent NFL team-eight/five-pseudogame signal and its half-market arm using earlier signed NBA scores and normalized asks. Its separate past-Brier receiver tested expanding and 42-day loss windows on NBA CDF and market forecasts.",
+      "remaining_exact_input": "FBS freezes at UTC Monday, admits a score only after BOTH latest confirming settlement and seven days after kickoff, and uses 272 prior scores. Its unweighted Points8 and Points8 opponent-adjusted arms construct new weekly offense/defense states, venue effect and empirical residual tails (four additional Jacobi passes in the opponent arm). They do not use a saved scalar calibrated NBA forecast. Their original target-bound FBS forecast rows cannot price an NBA contract. An NBA receiver can reconstruct these functions from its own final/settlement and venue evidence, with unknown venues treated exactly as registered. The two learned four-component pools additionally require the target-matched, timestamped FBS ridge2020_local160 probability. Dropping it on every fixture would force the four-way earlier-direct common training population to zero and leave fixed equal initial weights; substituting a local ridge would designate a new receiver.",
+      "source": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/v15/research/v160/V160_SCIENCE_REGISTRATION.json"
+    },
+    {
+      "ledger_row": 40,
+      "id": "FBS_V160_NFL_PRIOR_PLAY_EFFICIENCY_R1",
+      "disposition": "missing_required_inputs",
+      "tested_or_available": "NBA saved box-rate/possession proxies were enumerated in its feature inventory.",
+      "remaining_exact_input": "The original fixed football rule requires prior-year play PPA, down 1–4, named opponent, regulation clock, play exclusions and 100 offensive/defensive plays per team. NBA possessions lack football downs, PPA and the original jointly clocked feature-to-target binding. The calibrated constants (22 base points, 32 efficiency scaling, 14-point SD) belong to the registered football rule. A possession-value or other sport-specific mapping needs its own registration.",
+      "source": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/v15/research/v160/ppa_registration.json"
+    },
+    {
+      "ledger_row": 59,
+      "id": "FBS_V15_EARLIER_SETTLED_LOGIT_PANEL_R1",
+      "disposition": "related_method_only",
+      "tested_or_available": "NBA tested market-offset weekly logit with its raw gradient-boosting and ridge signals, self-contained native neighbors, team-tail components and direction controls.",
+      "remaining_exact_input": "The seven-arm FBS registration uses six earlier-week logistic fits plus a fixed opposite-score-edge rule. Inputs include the fixed FBS incumbent, all three V160 probabilities, fallback indicators, price/overround, neighbors and interactions. Training requires 40 earlier rows with two outcomes. The native-only arm can be defined on NBA quotes but requires new local weekly coefficients. The fixed arm still needs an original per-NBA-contract incumbent; defining an NBA incumbent is a new receiving policy.",
+      "source": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/v15/research/held-week-panel-20261207/README.md"
+    },
+    {
+      "ledger_row": 64,
+      "id": "FBS_V164_HISTORICAL_POLICY_REPRICE_AND_ENSEMBLE_R1",
+      "disposition": "related_method_only",
+      "tested_or_available": "NBA tested pairwise agreement/blending, earlier Brier pooling, weekly/four-way selection and separate cross-family historical selection on its saved local laws.",
+      "remaining_exact_input": "The 1,485-policy spread grid binds the original annual ridge2020_local160, trees2020_local160 and ridge2016_local160 football home margins, 15 quarter-weight triples, 11 biases, three pulls and three decision rules. The six ensemble arms also need clocked FBS trained inputs including Points8-opponent, annual families and calibrated probability/side history. The local 34 NBA recipes and 5,808 variants do not bind the original FBS estimator to any verified NBA target. A similarly named NBA ridge/tree or a market fallback on every row cannot supply the required source pairing.",
+      "source": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/v15/research/v164-archive-audit/README.md"
+    }
+  ],
+  "supplemental_complete_grids": 0,
+  "new_issues": 0,
+  "new_fits": 0,
+  "changed_dispositions": 0
+}

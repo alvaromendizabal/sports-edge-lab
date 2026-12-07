@@ -1,0 +1,72 @@
+{
+  "game_id": "0022601212",
+  "previous_edition": "2259z",
+  "new_edition": "2302z",
+  "previous_calculator_sha256": "ee99f82a1174795005a313e6a1696e08cc3665d83a513f17110863c78e3154b3",
+  "new_calculator_sha256": "32cabcba0f0515bb52476e1cff3f42e2ca5b8a57c9405e4285875b6281cb84ae",
+  "saved_forecasts_first_eligible_utc": "2026-12-07T23:00:00Z",
+  "previous": {
+    "spread": {
+      "model_pick": "Miami Heat +3.5",
+      "recipe": "registered_prior_paired_nba_scores_v1",
+      "side_probability": 0.8027777777777778,
+      "pick_ask_dollars": "0.4900",
+      "quote_observed_at": "2026-12-07T22:58:57+00:00",
+      "side_issued_at": "2026-12-07T22:59:08.490004+00:00",
+      "forecast_input_through_utc": "2026-12-07T22:59:08.058048+00:00",
+      "model_lineage_sha256": "5c28482db6789a2481d80a1fac852ba2083746be3ff6508ca10cc68db622d2b7"
+    },
+    "total": {
+      "model_pick": "Under 234.5",
+      "recipe": "registered_prior_paired_nba_scores_v1",
+      "side_probability": 0.6103174603174604,
+      "pick_ask_dollars": "0.5100",
+      "quote_observed_at": "2026-12-07T22:59:04+00:00",
+      "side_issued_at": "2026-12-07T22:59:08.493465+00:00",
+      "forecast_input_through_utc": "2026-12-07T22:59:08.058048+00:00",
+      "model_lineage_sha256": "5c28482db6789a2481d80a1fac852ba2083746be3ff6508ca10cc68db622d2b7"
+    },
+    "winner": {
+      "model_pick": "Miami Heat",
+      "recipe": "registered_prior_paired_nba_scores_v1",
+      "side_probability": 0.7008928571428571,
+      "pick_ask_dollars": "0.4000",
+      "quote_observed_at": "2026-12-07T22:58:55+00:00",
+      "side_issued_at": "2026-12-07T22:59:08.485603+00:00",
+      "forecast_input_through_utc": "2026-12-07T22:59:08.058048+00:00",
+      "model_lineage_sha256": "5c28482db6789a2481d80a1fac852ba2083746be3ff6508ca10cc68db622d2b7"
+    }
+  },
+  "latest": {
+    "spread": {
+      "model_pick": "Miami Heat +3.5",
+      "recipe": "ef7f9210a9109e2f253de98da275307e6a53cf0ba27bed5b76aa6b53b2f05776_raw",
+      "side_probability": 0.6745189416716775,
+      "pick_ask_dollars": "0.4900",
+      "quote_observed_at": "2026-12-07T23:01:53+00:00",
+      "side_issued_at": "2026-12-07T23:02:10.813738+00:00",
+      "forecast_input_through_utc": "2026-12-07T23:00:00Z",
+      "model_lineage_sha256": "1963fe86e5e6cc41a643ba5b28dd72d13f11a8ae54eb751ab1804d0714c37751"
+    },
+    "total": {
+      "model_pick": "Under 234.5",
+      "recipe": "33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_total_raw",
+      "side_probability": 0.5925925925925926,
+      "pick_ask_dollars": "0.5100",
+      "quote_observed_at": "2026-12-07T23:01:54+00:00",
+      "side_issued_at": "2026-12-07T23:02:10.817479+00:00",
+      "forecast_input_through_utc": "2026-12-07T23:00:00+00:00",
+      "model_lineage_sha256": "e368487c264eb4555ca5797b84bf76f3ff780f3d520483eb187636c5dba0aabf"
+    },
+    "winner": {
+      "model_pick": "Miami Heat",
+      "recipe": "registered_prior_paired_nba_scores_v1",
+      "side_probability": 0.6429563492063493,
+      "pick_ask_dollars": "0.4000",
+      "quote_observed_at": "2026-12-07T23:02:05+00:00",
+      "side_issued_at": "2026-12-07T23:02:10.808699+00:00",
+      "forecast_input_through_utc": "2026-12-07T23:02:10.375462+00:00",
+      "model_lineage_sha256": "7f013a3cab2be62596b4074613edae75713f6bbb54e3e0c630568bb8725fd750"
+    }
+  }
+}
