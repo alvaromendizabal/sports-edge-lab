@@ -47,3 +47,7 @@ The fixed model, weekly earlier-settled selection, highest observed 2026 validat
 [Neighboring Kalshi strikes on the same held-out FBS fixtures](research/native-neighbors-20261207/README.md)
 
 [December 14–20 bowl and CFP projections and decision deadlines](forward/2026-12-14-to-20/README.md)
+
+[December 7 weekly policy test, settled-game timing checks, and matched validation](research/weekly-switch-20261207/README.md)
+
+[Fresh native quote checks on 24 unresolved rivals](research/2026-12-07-rival-batch/README.md) · [Latest bowl and CFP picks for December 14–20](forward/2026-12-14-to-20/README.md)

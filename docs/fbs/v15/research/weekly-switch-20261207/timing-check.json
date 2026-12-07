@@ -1,0 +1,9 @@
+{
+  "forecast_records_checked": 4138,
+  "candidate_forecasts_sha256": "c0d95f6e9318d25c4140d0a849380612aa477be400f60b334fbd61fa6258700d",
+  "source_result_fields_changed_without_effect": 13922,
+  "first_changed_settlement_week_utc": "2026-11-16T00:00:00+00:00",
+  "unchanged_policy_assignments_through_held_week": 3856,
+  "changed_subsequent_policy_assignments_positive_control": 20,
+  "prior_settlements_shifted_to_exact_freeze_excluded": 222
+}

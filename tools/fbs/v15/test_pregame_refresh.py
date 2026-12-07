@@ -96,7 +96,7 @@ class PregameRefresh(unittest.TestCase):
             self.assertEqual(rows['spread']['availability'],'last known')
             self.assertEqual(rows['spread']['quote_observed_utc'],prior['spread']['quote_observed_utc'])
             self.assertEqual(rows['spread']['refresh_error'],'spread source timed out')
-            self.assertEqual(rows['total']['ticker'],prior['total']['ticker'])
+            self.assertEqual(rows['total'],prior['total'])
             saved=(out/'latest.json').read_bytes()
             with patch('sys.argv',args),patch.object(preview_board,'now',return_value=KICK),patch.object(preview_board,'Source',side_effect=AssertionError('post-kickoff fetch')):
                 preview_board.main()
