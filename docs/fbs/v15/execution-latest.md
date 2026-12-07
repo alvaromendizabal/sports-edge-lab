@@ -1,14 +1,16 @@
-# Latest FBS V15 owner attempt
+# Latest verified FBS V15 production run
 
-- Target: `V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1`
-- Status: `finished_verified`
-- Started UTC: 2026-12-07T05:00:25.593241+00:00
-- Started Pacific: 12/6/2026, 9:00:25 PM PST
-- Updated UTC: 2026-12-07T05:54:22.232683+00:00
-- Updated Pacific: 12/6/2026, 9:54:22 PM PST
-- Run ID: `20261207T050025455690Z-d131b41b`
-- Executable SHA-256: `037363ed66924fad89dcf4e8c2a6869c857b1a277c8ee0d629e65aeecdbae1f0`
-- Immutable receipt SHA-256: `b5b26df9245b38d767b37be41da33461d0887b7326f0f9fc992bbf564138054f`
-- Production manifest SHA-256: `be0eecf9ec8833f472531eb739489a144f593194e869fab1ed576ed697388da3`
+V160 finished on December 7, 2026 at 10:38:50 a.m. Pacific. The run refreshed the evidence and schedule for 901 completed games, 41 named upcoming games and seven future postseason slots.
 
-Finished verified V160 production attempt; this does not imply complete market coverage or achievement of the accuracy goal.
+| Production record | Value |
+|---|---|
+| Run | `20261207T183825311857Z-9b686488` |
+| Status | `finished_verified` |
+| Started UTC | 2026-12-07T18:38:25.448375+00:00 |
+| Finished UTC | 2026-12-07T18:38:50.940282+00:00 |
+| Executable SHA-256 | `037363ed66924fad89dcf4e8c2a6869c857b1a277c8ee0d629e65aeecdbae1f0` |
+| Immutable execution receipt SHA-256 | `1c4c3d2d00def5435973532c428a73becc09ac4376dda2cc567a7f145d7f5c25` |
+| Production manifest SHA-256 | `2af821abc4a9d099387e741ac66b191340d5f8a49f38ec1e9738740ec25155b5` |
+| Public board SHA-256 | `6dd7c78ae8c6eaac5204e293496a3bd2602988fb461fe09dfbaca46fd59bd430` |
+
+[Verified scorecards](current/README.md) · [Production publication receipt](current/sync-receipt.json) · [Historical V156–V158 recovery](../v14/owner-status.md) · [Independent fixture and settlement audit](research/2026-12-07-owner-audit/README.md)

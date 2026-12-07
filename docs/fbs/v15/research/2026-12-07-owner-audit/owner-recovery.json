@@ -1,0 +1,61 @@
+{
+  "scope": "FBS recovery evidence through the December 7 2026 production V160 return. V156 and V158 are V14 floor-study records. The V159 and V160 returns use V15.",
+  "releases": {
+    "156": {
+      "mode": "owner",
+      "run_status": "VERIFIED_RESUMABLE",
+      "verified_utc": "2026-12-06T20:05:32.643030+00:00",
+      "target": "V14_T15_MIN186_UNCAPPED_R1",
+      "manifest_sha256": "a0205bfb1fe828b0cef0630239fc9921ae5cfe2fd6f35004db2cea3e81c131c2",
+      "return_sha256": "b815504949f91fe83fed9b75d62e39cab323bd3797886fe4dfb2afda743736db",
+      "logical_members_verified": 47,
+      "executable_sha256": "aec3544f36c72dd1912d55ebd30e24a81e3a7de0a2b7dff488b356e42ddb4596"
+    },
+    "157": {
+      "mode": "qualification",
+      "executable_sha256": "7c0ce893b5a360f821cfaf5fbbe68911f1e564fb143fff0d9b68b28ed238a37e",
+      "qualification_receipt_sha256": "1d2e1432c942b9e192fdb8addb9cf22154a7600f7fd0122bbf0290bad7170a9b",
+      "handoff_files_verified": 48,
+      "handoff_sha256": "731768deffa6f319bed92415b2ad9f3854185716c1e7646e5f485ae78634ad23",
+      "production_recovery": "The production failure receipt records a missing auxiliary-task cache body. V158 restored the journal and produced the next verified return.",
+      "failure_utc": "2026-12-07T00:01:17.652594+00:00",
+      "failure_type": "FileNotFoundError",
+      "failure_receipt_sha256": "fe28f5aaacf723b8207ebe97cbf74c136dc41cb980f7f241812d942c045df36e",
+      "missing_auxiliary_body_sha256": "00d52a5f95f8b7b133771b030dc4bb711fc2f6564b14b26654282f0103f552a2",
+      "production_failure_utc": "2026-12-07T00:01:17.652594+00:00",
+      "production_failure": "Missing auxiliary task member",
+      "production_failure_sha256": "fe28f5aaacf723b8207ebe97cbf74c136dc41cb980f7f241812d942c045df36e"
+    },
+    "158": {
+      "mode": "owner",
+      "run_status": "VERIFIED_RESUMABLE",
+      "verified_utc": "2026-12-07T02:35:50.495160+00:00",
+      "target": "V14_T15_MIN186_UNCAPPED_R1",
+      "manifest_sha256": "218636ae8809de2332608822968410f18996c53cab159ad70f426069d03e5deb",
+      "return_sha256": "454b521599405f449eb01693e8bc6b8442f4c941c51d7178b454ffff1834f6bf",
+      "logical_members_verified": 70,
+      "executable_sha256": "60a834a575d0aef2a9c5ed481149c496581ff1d9a3fab63aedd7bc1344157f4f",
+      "qualification_native_pilot_sha256": "f4d3da4e9905ca89c88a948b0b04cbb11e070e1ce37aa3d37c2092cafd7ac6b6",
+      "executable_identity_evidence": "Production return HEADER and production execution receipt, filed under legacy FBS V152 and V157 storage locations."
+    },
+    "159": {
+      "mode": "owner",
+      "run_status": "VERIFIED_RESUMABLE",
+      "verified_utc": "2026-12-07T04:06:57.952764+00:00",
+      "target": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "manifest_sha256": "3d32123b774d8641c0b165b46782793e514ed2a8321a1bdec077d6a599c3cf41",
+      "return_sha256": "1c92775f3e8d9c3e6639ad5803012cacee79cf31ea39a5687eb155f20de4c694",
+      "logical_members_verified": 23
+    },
+    "160": {
+      "mode": "owner",
+      "run_status": "finished_verified",
+      "verified_utc": "2026-12-07T18:38:50.083959+00:00",
+      "target": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "manifest_sha256": "2af821abc4a9d099387e741ac66b191340d5f8a49f38ec1e9738740ec25155b5",
+      "return_sha256": "5856e9e296b80c1c17c53d001b1e120faf7f0589a6294e84e92f4627ae545dbb",
+      "logical_members_verified": 39,
+      "executable_sha256": "037363ed66924fad89dcf4e8c2a6869c857b1a277c8ee0d629e65aeecdbae1f0"
+    }
+  }
+}

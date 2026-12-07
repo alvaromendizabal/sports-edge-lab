@@ -1,0 +1,78 @@
+{
+  "receipt": {
+    "schema": "fbs.v161.owner-qualification.1",
+    "verified_utc": "2026-12-07T18:56:25.788722+00:00",
+    "production_source": "V160",
+    "production_manifest": "2af821abc4a9d099387e741ac66b191340d5f8a49f38ec1e9738740ec25155b5",
+    "qualification_manifest": "3cce4a12cd3c56e1345e282934ca961029d2682051e3d825d10b3999875304c8",
+    "qualification_board_sha256": "94c54a21da124f9d260d289b9a970b3246339cdfe2f0209b2bb525e50a1663fa",
+    "part_bytes": [
+      15228666
+    ],
+    "private_members": 46,
+    "public_members": 33,
+    "release": {
+      "app": "sports_edge_lab_fbs_v161_1f80f5a95412.pyz",
+      "app_sha256": "1f80f5a95412658464cf070b8aa829a03c91cf1ad8840154eb76b3808879a94e",
+      "guard": "FBS_V161_LAUNCH_1f80f5a95412.sh",
+      "guard_sha256": "fb5b3c148108f28162a2922a5ed8c6eb52625cb95237e246c6c04b6cae76fe69"
+    },
+    "space_s3_matching": true,
+    "cold": {
+      "exit_code": 75,
+      "elapsed_seconds": 34.986,
+      "estimated_usd": 0.00832872491849765,
+      "max_admission": 4,
+      "peak_active_workers": 1,
+      "s3_operations": 75
+    },
+    "resume": {
+      "exit_code": 0,
+      "elapsed_seconds": 23.149,
+      "estimated_usd": 0.005510649383666702,
+      "max_admission": 4,
+      "peak_active_workers": 0,
+      "s3_operations": 61
+    },
+    "lock_exit": 73,
+    "rejected_guards": {
+      "cost": 2,
+      "wall": 2,
+      "workers": 2
+    },
+    "restore_groups": 4,
+    "cached_transfers": true,
+    "cached_extended_transfers": true,
+    "source_jobs": 3,
+    "source_queue": 1384,
+    "saved_incumbent_reprices": 5646,
+    "gate_pregrade_seal": "d873e54719c16c1f8e71b5808cde9c097dcc48bd95950222703b8cea665ee29e",
+    "neighbor_decisions": 8276,
+    "neighbor_pregrade_seal": "c893cb6b5f8f729a5a89c96eabcc9be05c575d3a356c198bfbcf19316e7d50b5",
+    "selected_real_fixture": {
+      "spread": {
+        "game_id": "401869533",
+        "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH2",
+        "cutoff_utc": "2026-12-05T00:45:00+00:00",
+        "target_sha256": "0e678a74004d9136e2aed8b1739a9ca11efbb321c8ddea8668257eea9f5bbec1"
+      },
+      "total": {
+        "game_id": "401869533",
+        "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-63",
+        "cutoff_utc": "2026-12-05T00:45:00+00:00",
+        "target_sha256": "ed783d7904c407ee8a4fa61fed85a21116a1470780984251cfd9d59dbe5b06f6"
+      },
+      "winner": {
+        "game_id": "401869533",
+        "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+        "cutoff_utc": "2026-12-05T00:45:00+00:00",
+        "target_sha256": "efc8689e24bd3d81a87e73bf2bfb07b8f73505e5bbcff77d0e0ef960d55579d0"
+      }
+    },
+    "missing_model_fallback_tested": true,
+    "native_no_on_tie_tested": true,
+    "main_started_by_preparation": false,
+    "actual_billed_usd": null
+  },
+  "sha256": "062436e166677efdfd534242ac1e734a6f803ac0b7473a4be13db45d9f5a122e"
+}

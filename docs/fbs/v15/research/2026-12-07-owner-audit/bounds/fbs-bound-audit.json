@@ -1,0 +1,72 @@
+{
+  "audit_code_sha256": "aa241e9b1972b0599cc4b7536514135e18e055059ffc43860d0e17015bbc1dfb",
+  "competition": "FBS",
+  "fixture_audit_sha256": "d986696b67a0fbd55ddca71930e81dee761f1054d95ff7b8f9b44c59331de888",
+  "fixture_outcomes": {
+    "spread": {
+      "better rival remains possible": 276,
+      "market-wide optimum proved": 621,
+      "no exact purchase pair": 4
+    },
+    "total": {
+      "better rival remains possible": 334,
+      "market-wide optimum proved": 558,
+      "no exact purchase pair": 9
+    }
+  },
+  "inputs": {
+    "V159_return_sha256": "1c92775f3e8d9c3e6639ad5803012cacee79cf31ea39a5687eb155f20de4c694",
+    "V160_executable_sha256": "037363ed66924fad89dcf4e8c2a6869c857b1a277c8ee0d629e65aeecdbae1f0",
+    "V160_menus_gzip_sha256": "22b19c580576b861c023a489fe6f9d077dae501cebc6243953b4d27c308713d0",
+    "V160_source_audit_sha256": "8920027d6231c6dedd0333c1e7101fe34cd9ac7d496a9e8166756e1b642300ec",
+    "V160_targets_sha256": "47bad28d01067e821b7c5448fd7c402ba216963857b75731cdb5f0233d5704b2",
+    "hash_verified_journal_archives": 61,
+    "unique_verified_witness_bodies_materialized": 6213
+  },
+  "market_counts": {
+    "spread": {
+      "affirmative_nonoffers": 1629,
+      "certifications_gained": 0,
+      "certified_after": 621,
+      "certified_before": 621,
+      "covering_bars": 2019,
+      "exact_pairs": 12973,
+      "fixtures": 901,
+      "incomplete_pairs": 11720,
+      "menu_members": 26322,
+      "native_response_references": 1202,
+      "noncutoff_bars_excluded": 19573,
+      "observed_selected": 897,
+      "pairs_with_tighter_interval": 0,
+      "pairs_with_tighter_lexicographic_bound": 0,
+      "previously_decisive_rivals": 855,
+      "response_references_with_verified_body": 1202,
+      "rivals_full_range_both_sides": 1,
+      "rivals_with_exactly_one_native_point_ask": 0,
+      "still_decisive_rivals": 855
+    },
+    "total": {
+      "certifications_gained": 0,
+      "certified_after": 558,
+      "certified_before": 558,
+      "covering_bars": 1341,
+      "exact_pairs": 8199,
+      "fixtures": 901,
+      "incomplete_pairs": 8914,
+      "menu_members": 17113,
+      "native_response_references": 1526,
+      "noncutoff_bars_excluded": 14816,
+      "observed_selected": 892,
+      "pairs_with_tighter_interval": 0,
+      "pairs_with_tighter_lexicographic_bound": 0,
+      "previously_decisive_rivals": 1089,
+      "response_references_with_verified_body": 1526,
+      "rivals_full_range_both_sides": 5,
+      "rivals_with_exactly_one_native_point_ask": 0,
+      "still_decisive_rivals": 1089
+    }
+  },
+  "method": "Rank both orientations of every compatible noncrossed pair using exact rationals, retaining both price tie breaks and ticker order. Intersect matching earlier intervals and archived native quote-bar extrema covering the exact cutoff. Extrema only exclude rivals; they do not establish an offer. Unauthenticated boundary values provide no new constraint.",
+  "scope": "completed fixtures; spread and total tested separately",
+  "season": "2026"
+}

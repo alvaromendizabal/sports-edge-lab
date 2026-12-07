@@ -1,0 +1,9 @@
+{
+  "all_current_and_historical_verified_binary_settlements_flipped": true,
+  "unchanged_outcome_free_prediction_hash": "c893cb6b5f8f729a5a89c96eabcc9be05c575d3a356c198bfbcf19316e7d50b5",
+  "factual_settlements_sha256": "1ebc56583643e44f7cd95e1c293bbecd77331e88e975fe70dfa5fb57104b55f5",
+  "flipped_settlements_sha256": "7b7ba90c78b7d4483bec64adbf523a54035bd5d606a755f551c5c0e4c9936176",
+  "policy_decisions": 8276,
+  "opposing_team_integer_checks": 116,
+  "selected_strike_price_exclusion_test": "passed on 401856766; every included equivalent strike price changed"
+}

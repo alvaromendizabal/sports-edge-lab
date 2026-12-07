@@ -1,7 +1,14 @@
 {
-  "manifest_sha256": "be0eecf9ec8833f472531eb739489a144f593194e869fab1ed576ed697388da3",
-  "bundle_sha256": "f6715cb2158da836a4e88b8923707c773ee1c206aab6ba2313932641a9adf515",
+  "manifest_sha256": "2af821abc4a9d099387e741ac66b191340d5f8a49f38ec1e9738740ec25155b5",
+  "bundle_sha256": "6dd7c78ae8c6eaac5204e293496a3bd2602988fb461fe09dfbaca46fd59bd430",
   "owner_version": "V160",
-  "source_as_of_utc": "2026-12-07T05:00:37.292369+00:00",
-  "verified_utc": "2026-12-07T06:23:16.592797+00:00"
+  "source_as_of_utc": "2026-12-07T18:38:36.335507+00:00",
+  "verified_utc": "2026-12-07T18:38:50.083959+00:00",
+  "verified_production_public_members": 30,
+  "public_source_receipt": {
+    "removed": "private object locator",
+    "file": "schedule-sources.json",
+    "source_sha256": "dfec1e2b45c477cc583c5429f79400f683b0cc48ac9c31e08fe8d45a6d228460",
+    "published_sha256": "36508cd9bc73e9c563d0c88665f5298567e5e4745ff9b31b14d4017a18d150a9"
+  }
 }

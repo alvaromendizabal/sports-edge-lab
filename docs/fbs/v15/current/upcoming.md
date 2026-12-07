@@ -1,10 +1,9 @@
 # FBS forward board
 
-Pacific schedule for 2026-12-06 through 2026-12-13, inclusive. All listed decisions are evaluated at kickoff minus 900 seconds.
+Pacific schedule for 2026-12-07 through 2026-12-14, inclusive. All listed decisions are evaluated at kickoff minus 900 seconds.
 
 | Day (Pacific) | Fixture | Market | Pick | Probability | T−15 (Pacific) | Issue status |
 |---|---|---|---|---:|---|---|
-| 2026-12-06 | No scheduled FBS game | | | | | |
 | 2026-12-07 | No scheduled FBS game | | | | | |
 | 2026-12-08 | No scheduled FBS game | | | | | |
 | 2026-12-09 | No scheduled FBS game | | | | | |
@@ -14,5 +13,6 @@ Pacific schedule for 2026-12-06 through 2026-12-13, inclusive. All listed decisi
 | 2026-12-12 | Navy vs. Army | spread | Army +1.5 | 51.2% | 11:45 AM | early_quote_preview |
 | 2026-12-12 | Navy vs. Army | total | Over 37.5 | 81.7% | 11:45 AM | early_quote_preview |
 | 2026-12-13 | No scheduled FBS game | | | | | |
+| 2026-12-14 | No scheduled FBS game | | | | | |
 
 [401862844 issue history](../forward/401862844/) · [Schedule, issues and deadlines](next-seven-days.csv)
