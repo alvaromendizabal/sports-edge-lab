@@ -1,0 +1,220 @@
+FBS V165  ·  QUALIFICATION
+  1/6  Recover the verified owner  (3 substages)
+  2/6  Update fixtures and issue pregame picks  (4 substages)
+  3/6  Recover exact-cutoff evidence  (5 substages)
+  4/6  Validate on held games  (8 substages)
+  5/6  Build and archive the verified return  (4 substages)
+  6/6  Verify publication and exit  (1 substage)
+
+Stage 1/6  Recover the verified owner   ·   Overall 1/25   ·   Step 1/3  Startup
+    ··········  0/1 startup  ·  1 left  ·  0 new / 0 reused
+    ██████████  1/1 startup  ·  0 left  ·  1 new / 0 reused
+
+Stage 1/6  Recover the verified owner   ·   Overall 2/25   ·   Step 2/3  Verify production, preserved recovery and newest execution
+    ··········  0/4 owner checks  ·  4 left  ·  0 new / 0 reused
+    ██········  1/4 owner checks  ·  3 left  ·  0 new / 1 reused
+    █████·····  2/4 owner checks  ·  2 left  ·  0 new / 2 reused  ·  ETA 3s
+    ███████···  3/4 owner checks  ·  1 left  ·  0 new / 3 reused  ·  ETA 1s
+    ██████████  4/4 owner checks  ·  0 left  ·  0 new / 4 reused
+
+Stage 1/6  Recover the verified owner   ·   Overall 3/25   ·   Step 3/3  Restore indexed scientific and source checkpoints
+    ··········  0/308 journal groups  ·  308 left  ·  0 new / 0 reused
+    ··········  1/308 journal groups  ·  307 left  ·  0 new / 1 reused
+    █·········  35/308 journal groups  ·  273 left  ·  0 new / 35 reused  ·  0/4 workers  ·  273 queued  ·  ETA 40s
+    0 fits  ·  0.0 fit CPU s  ·  21.0 GiB free RAM  ·  174.0 GiB free disk  ·  61 S3 ops / 3.3s  ·  CPU 0%  ·  elapsed 12s
+    2026 coverage  ·  winner 901/901 (780 paired)  ·  certified spread 658/901  ·  certified total 606/901
+    ██········  77/308 journal groups  ·  231 left  ·  0 new / 77 reused  ·  ETA 27s
+    █████·····  154/308 journal groups  ·  154 left  ·  0 new / 154 reused  ·  ETA 14s
+    ███████···  225/308 journal groups  ·  83 left  ·  0 new / 225 reused  ·  0/4 workers  ·  83 queued  ·  ETA 6s
+    0 fits  ·  0.0 fit CPU s  ·  21.0 GiB free RAM  ·  174.0 GiB free disk  ·  251 S3 ops / 9.9s  ·  CPU 1%  ·  elapsed 24s
+    2026 coverage  ·  winner 901/901 (780 paired)  ·  certified spread 658/901  ·  certified total 606/901
+    ███████···  231/308 journal groups  ·  77 left  ·  0 new / 231 reused  ·  ETA 6s
+    ██████████  308/308 journal groups  ·  0 left  ·  0 new / 308 reused
+
+Stage 2/6  Update fixtures and issue pregame picks   ·   Overall 4/25   ·   Step 1/4  Refresh the census and reconcile schedule vintages
+    ··········  0/2 schedule steps  ·  2 left  ·  0 new / 0 reused
+    █████·····  1/2 schedule steps  ·  1 left  ·  1 new / 0 reused
+    ██████████  2/2 schedule steps  ·  0 left  ·  1 new / 1 reused
+
+Stage 2/6  Update fixtures and issue pregame picks   ·   Overall 5/25   ·   Step 2/4  Recover earlier as-issued forecasts and source clocks
+    ··········  0/2 issue sources  ·  2 left  ·  0 new / 0 reused
+    █████·····  1/2 issue sources  ·  1 left  ·  1 new / 0 reused
+    ██████████  2/2 issue sources  ·  0 left  ·  2 new / 0 reused
+
+Stage 2/6  Update fixtures and issue pregame picks   ·   Overall 6/25   ·   Step 3/4  Refresh latest pregame winner, spread and total
+    ··········  0/123 native markets  ·  123 left  ·  0 new / 0 reused
+    ··········  1/123 native markets  ·  122 left  ·  1 new / 0 reused  ·  4/4 workers  ·  118 queued  ·  Navy at Army · winner
+    ██········  30/123 native markets  ·  93 left  ·  30 new / 0 reused  ·  4/4 workers  ·  89 queued  ·  ETA 1s  ·  Iowa at Tennessee · total
+    ███·······  48/123 native markets  ·  75 left  ·  48 new / 0 reused  ·  4/4 workers  ·  71 queued  ·  ETA 1s  ·  Louisiana at Jacksonville State · total
+    0 fits  ·  0.0 fit CPU s  ·  20.9 GiB free RAM  ·  173.9 GiB free disk  ·  340 S3 ops / 13.1s  ·  CPU 4%  ·  elapsed 36s
+    2026 coverage  ·  winner 901/901 (780 paired)  ·  certified spread 658/901  ·  certified total 606/901
+    ████······  61/123 native markets  ·  62 left  ·  61 new / 0 reused  ·  4/4 workers  ·  58 queued  ·  ETA 1s  ·  San Diego State at UNLV · winner
+    ███████···  92/123 native markets  ·  31 left  ·  92 new / 0 reused  ·  4/4 workers  ·  27 queued  ·  ETA 0s  ·  Houston at Oregon · spread
+    ██████████  123/123 native markets  ·  0 left  ·  123 new / 0 reused
+
+Stage 2/6  Update fixtures and issue pregame picks   ·   Overall 7/25   ·   Step 4/4  Publish the dated pregame board before historical comparisons
+    ··········  0/1 pregame boards  ·  1 left  ·  0 new / 0 reused
+    ██████████  1/1 pregame boards  ·  0 left  ·  1 new / 0 reused
+
+Stage 3/6  Recover exact-cutoff evidence   ·   Overall 8/25   ·   Step 1/5  Recover missing native asks and prelisting proof on individually verified native menus
+    ··········  0/1,270 fixture markets  ·  1,270 left  ·  0 new / 0 reused
+    ··········  1/1,270 fixture markets  ·  1,269 left  ·  0 new / 1 reused  ·  4/4 workers  ·  1265 queued
+    ██········  317/1,270 fixture markets  ·  953 left  ·  0 new / 317 reused  ·  4/4 workers  ·  949 queued
+    █████·····  635/1,270 fixture markets  ·  635 left  ·  0 new / 635 reused  ·  2/4 workers  ·  633 queued
+    ███████···  952/1,270 fixture markets  ·  318 left  ·  0 new / 952 reused  ·  1/4 workers  ·  317 queued
+    ██████████  1,270/1,270 fixture markets  ·  0 left  ·  0 new / 1,270 reused
+
+Stage 3/6  Recover exact-cutoff evidence   ·   Overall 9/25   ·   Step 2/5  Check native batch candles at every qualified cutoff
+    ··········  0/398 native requests  ·  398 left  ·  0 new / 0 reused
+    ··········  1/398 native requests  ·  397 left  ·  0 new / 1 reused  ·  3/4 workers  ·  394 queued
+    ██········  99/398 native requests  ·  299 left  ·  0 new / 99 reused  ·  3/4 workers  ·  296 queued
+    █████·····  199/398 native requests  ·  199 left  ·  0 new / 199 reused  ·  3/4 workers  ·  196 queued
+    ███████···  298/398 native requests  ·  100 left  ·  0 new / 298 reused  ·  3/4 workers  ·  97 queued
+    ██████████  398/398 native requests  ·  0 left  ·  0 new / 398 reused
+
+Stage 3/6  Recover exact-cutoff evidence   ·   Overall 10/25   ·   Step 3/5  Authenticate rival price-bound receipts
+    ··········  0/630 source receipts  ·  630 left  ·  0 new / 0 reused  ·  1/4 workers  ·  629 queued
+    ··········  1/630 source receipts  ·  629 left  ·  0 new / 1 reused  ·  1/4 workers  ·  628 queued
+    ██········  157/630 source receipts  ·  473 left  ·  0 new / 157 reused  ·  1/4 workers  ·  472 queued
+    █████·····  315/630 source receipts  ·  315 left  ·  0 new / 315 reused  ·  1/4 workers  ·  314 queued
+    ███████···  472/630 source receipts  ·  158 left  ·  0 new / 472 reused  ·  1/4 workers  ·  157 queued
+    ██████████  630/630 source receipts  ·  0 left  ·  0 new / 630 reused
+
+Stage 3/6  Recover exact-cutoff evidence   ·   Overall 11/25   ·   Step 4/5  Verify the native tick grid and executable spread on disputed contracts
+    ··········  0/1 exchange rule checks  ·  1 left  ·  0 new / 0 reused
+    ██████████  1/1 exchange rule checks  ·  0 left  ·  0 new / 1 reused
+
+Stage 3/6  Recover exact-cutoff evidence   ·   Overall 12/25   ·   Step 5/5  Reseal changed targets and measure exact-cutoff coverage
+    ··········  0/1 target ledgers  ·  1 left  ·  0 new / 0 reused
+    ██████████  1/1 target ledgers  ·  0 left  ·  0 new / 1 reused
+    2026 coverage  ·  winner 901/901 (780 paired)  ·  certified spread 658/901  ·  certified total 606/901
+
+Stage 4/6  Validate on held games   ·   Overall 13/25   ·   Step 1/8  Reprice saved football forecasts on changed targets and validate independent registered transfers
+    ··········  0/5 research families  ·  5 left  ·  0 new / 0 reused
+    ██········  1/5 research families  ·  4 left  ·  0 new / 1 reused
+    ████······  2/5 research families  ·  3 left  ·  0 new / 2 reused  ·  Football score models
+    ██████····  3/5 research families  ·  2 left  ·  0 new / 3 reused  ·  NFL and basketball gating policies
+    ██████████  5/5 research families  ·  0 left  ·  0 new / 5 reused
+
+Stage 4/6  Validate on held games   ·   Overall 14/25   ·   Step 2/8  Validate paired feature removals on earlier-settled weeks
+    ··········  0/76 feature removals  ·  76 left  ·  0 new / 0 reused
+    ··········  1/76 feature removals  ·  75 left  ·  0 new / 1 reused  ·  3/4 workers  ·  72 queued
+    ██········  19/76 feature removals  ·  57 left  ·  0 new / 19 reused  ·  3/4 workers  ·  54 queued
+    █████·····  38/76 feature removals  ·  38 left  ·  0 new / 38 reused  ·  2/4 workers  ·  36 queued
+    ███████···  57/76 feature removals  ·  19 left  ·  0 new / 57 reused  ·  3/4 workers  ·  16 queued
+    ██████████  76/76 feature removals  ·  0 left  ·  0 new / 76 reused
+
+Stage 4/6  Validate on held games   ·   Overall 15/25   ·   Step 3/8  Evaluate registered held-week football score distributions
+    ··········  0/110 score distributions  ·  110 left  ·  0 new / 0 reused
+    ··········  1/110 score distributions  ·  109 left  ·  0 new / 1 reused  ·  3/4 workers  ·  106 queued
+    ██········  27/110 score distributions  ·  83 left  ·  0 new / 27 reused  ·  1/4 workers  ·  82 queued
+    █████·····  55/110 score distributions  ·  55 left  ·  0 new / 55 reused  ·  1/4 workers  ·  54 queued
+    ███████···  82/110 score distributions  ·  28 left  ·  0 new / 82 reused  ·  2/4 workers  ·  26 queued
+    ██████████  110/110 score distributions  ·  0 left  ·  0 new / 110 reused
+
+Stage 4/6  Validate on held games   ·   Overall 16/25   ·   Step 4/8  Reprice 1,485 historical spread policies and validate six archive ensembles
+    ··········  0/7 archive comparisons  ·  7 left  ·  0 new / 0 reused
+    █·········  1/7 archive comparisons  ·  6 left  ·  0 new / 1 reused  ·  4/4 workers  ·  2 queued
+    ████······  3/7 archive comparisons  ·  4 left  ·  0 new / 3 reused  ·  1/4 workers  ·  3 queued
+    ███████···  5/7 archive comparisons  ·  2 left  ·  0 new / 5 reused
+    ██████████  7/7 archive comparisons  ·  0 left  ·  0 new / 7 reused
+
+Stage 4/6  Validate on held games   ·   Overall 17/25   ·   Step 5/8  Validate weekly policies across the recovered historical model families
+    ··········  0/60 archived forecast policies  ·  60 left  ·  0 new / 0 reused
+    ··········  1/60 archived forecast policies  ·  59 left  ·  0 new / 1 reused
+    ██········  15/60 archived forecast policies  ·  45 left  ·  0 new / 15 reused
+    █████·····  30/60 archived forecast policies  ·  30 left  ·  0 new / 30 reused
+    ███████···  45/60 archived forecast policies  ·  15 left  ·  0 new / 45 reused
+    ██████████  60/60 archived forecast policies  ·  0 left  ·  0 new / 60 reused
+
+Stage 4/6  Validate on held games   ·   Overall 18/25   ·   Step 6/8  Validate earlier bowl and playoff score transfers on the sealed football markets
+    ··········  0/75 postseason policies  ·  75 left  ·  0 new / 0 reused
+    ··········  1/75 postseason policies  ·  74 left  ·  0 new / 1 reused  ·  4/4 workers  ·  70 queued  ·  winner / established / bowl4_points
+    ██········  18/75 postseason policies  ·  57 left  ·  0 new / 18 reused  ·  4/4 workers  ·  53 queued  ·  spread / certified / bowl4_offense_only
+    ████······  37/75 postseason policies  ·  38 left  ·  0 new / 37 reused  ·  3/4 workers  ·  35 queued  ·  total / certified / all4_points
+    ███████···  56/75 postseason policies  ·  19 left  ·  0 new / 56 reused  ·  4/4 workers  ·  15 queued  ·  spread / observed / bowl4_all4_equal
+    ██████████  75/75 postseason policies  ·  0 left  ·  0 new / 75 reused
+
+Stage 4/6  Validate on held games   ·   Overall 19/25   ·   Step 7/8  Grade direct historical family votes on identical held contracts
+    ··········  0/45 direct vote policies  ·  45 left  ·  0 new / 0 reused
+    ··········  1/45 direct vote policies  ·  44 left  ·  0 new / 1 reused  ·  1/4 workers  ·  43 queued
+    ██········  11/45 direct vote policies  ·  34 left  ·  0 new / 11 reused  ·  1/4 workers  ·  33 queued
+    ████······  22/45 direct vote policies  ·  23 left  ·  0 new / 22 reused  ·  1/4 workers  ·  22 queued
+    ███████···  33/45 direct vote policies  ·  12 left  ·  0 new / 33 reused  ·  1/4 workers  ·  11 queued
+    ██████████  45/45 direct vote policies  ·  0 left  ·  0 new / 45 reused
+
+Stage 4/6  Validate on held games   ·   Overall 20/25   ·   Step 8/8  Reprice saved historical spread and total decisions on current signed targets
+    ··········  0/39,232 held scorecards  ·  39,232 left  ·  0 new / 0 reused
+    ██████████  39,232/39,232 held scorecards  ·  0 left  ·  0 new / 39,232 reused
+
+Stage 5/6  Build and archive the verified return   ·   Overall 21/25   ·   Step 1/4  Publish validation scorecards, matched controls, every fixture and dated picks
+    ··········  0/1 reports  ·  1 left  ·  0 new / 0 reused
+    ··········  0/1 reports  ·  1 left  ·  0 new / 0 reused  ·  0/4 workers  ·  1 queued
+    0 fits  ·  0.0 fit CPU s  ·  20.3 GiB free RAM  ·  173.9 GiB free disk  ·  347 S3 ops / 13.3s  ·  CPU 6%  ·  elapsed 48s
+    2026 coverage  ·  winner 901/901 (780 paired)  ·  certified spread 658/901  ·  certified total 606/901
+    ██████████  1/1 reports  ·  0 left  ·  1 new / 0 reused
+
+Stage 5/6  Build and archive the verified return   ·   Overall 22/25   ·   Step 2/4  Archive content-addressed private return parts
+    ··········  0/1 return parts  ·  1 left  ·  0 new / 0 reused
+    ██████████  1/1 return parts  ·  0 left  ·  1 new / 0 reused
+
+Stage 5/6  Build and archive the verified return   ·   Overall 23/25   ·   Step 3/4  Reconstruct and verify private files from durable parts
+    ··········  0/92 private files  ·  92 left  ·  0 new / 0 reused
+    ··········  1/92 private files  ·  91 left  ·  0 new / 1 reused
+    ██········  23/92 private files  ·  69 left  ·  0 new / 23 reused
+    █████·····  46/92 private files  ·  46 left  ·  0 new / 46 reused
+    ███████···  69/92 private files  ·  23 left  ·  0 new / 69 reused
+    ██████████  92/92 private files  ·  0 left  ·  0 new / 92 reused
+
+Stage 5/6  Build and archive the verified return   ·   Overall 24/25   ·   Step 4/4  Verify every published board file against the durable bundle
+    ··········  0/66 public files  ·  66 left  ·  0 new / 0 reused
+    ··········  1/66 public files  ·  65 left  ·  0 new / 1 reused
+    ██········  16/66 public files  ·  50 left  ·  0 new / 16 reused
+    █████·····  33/66 public files  ·  33 left  ·  0 new / 33 reused
+    ███████···  49/66 public files  ·  17 left  ·  0 new / 49 reused
+    ██████████  66/66 public files  ·  0 left  ·  0 new / 66 reused
+
+Stage 6/6  Verify publication and exit   ·   Overall 25/25   ·   Step 1/1  Verify the S3 return and GitHub publication disposition
+    ··········  0/4 receipt checks  ·  4 left  ·  0 new / 0 reused
+    ██········  1/4 receipt checks  ·  3 left  ·  0 new / 1 reused
+    █████·····  2/4 receipt checks  ·  2 left  ·  0 new / 2 reused
+    ███████···  3/4 receipt checks  ·  1 left  ·  1 new / 2 reused
+
+2026 held-game validation
+  Winner established   670/901 fixed  ·  558 model / 591 Kalshi on 780  ·  0/901 unresolved
+  Spread certified     330/658 fixed  ·  330 model / 331 Kalshi on 658  ·  243/901 unresolved
+  Total  certified     284/606 fixed  ·  284 model / 300 Kalshi on 606  ·  295/901 unresolved
+  Spread observed      446/897 fixed  ·  446 model / 458 Kalshi on 897  ·  4/901 unresolved
+  Total  observed      422/892 fixed  ·  422 model / 444 Kalshi on 892  ·  9/901 unresolved
+
+Latest pregame picks
+  Navy at Army  ·  winner: Navy  ·  quoted 2026-12-07T23:10:37+00:00  ·  issued 2026-12-07T23:10:37.191357+00:00
+  Navy at Army  ·  spread: Army +1.5  ·  quoted 2026-12-07T23:10:37+00:00  ·  issued 2026-12-07T23:10:37.299238+00:00
+  Navy at Army  ·  total: Over 37.5  ·  quoted 2026-12-07T23:10:37+00:00  ·  issued 2026-12-07T23:10:37.391236+00:00
+
+Historical archive comparison counts
+  base refits  0
+  completed  7
+  ensemble methods  6
+  held decisions  3,276,315
+  new  0
+  original spread policies  1,485
+  registered  7
+  remaining  0
+  reused  7
+
+Native HTTP batches verified 398/398  ·  0 requests failed  ·  0 contracts without a response
+The verified return includes per-policy results, coverage gaps and original issue records.
+
+Native tick evidence   105 additional certifications retained across 2025–26; 0 newly sealed this invocation.
+Highest observed on like-for-like 2026 validation
+  winner established  704/901  |  matched model 592–593 vs Kalshi 591 on 780
+  spread certified  354/658  |  matched model 354 vs Kalshi 331 on 658
+  total certified  312/606  |  matched model 312 vs Kalshi 300 on 606
+  spread observed  482/897  |  matched model 482 vs Kalshi 458 on 897
+  total observed  462/892  |  matched model 462 vs Kalshi 444 on 892
+  Archived weekly comparisons 60/60, 0 remaining
+GitHub publication  ·  verified_public_export_qualification
+    ██████████  4/4 receipt checks  ·  0 left  ·  2 new / 2 reused
+
+FINISHED_VERIFIED  ·  25/25 substages complete  ·  55s elapsed

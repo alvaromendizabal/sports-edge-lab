@@ -1,5 +1,7 @@
 # FBS upcoming picks issued December 7, 2026
 
+[Latest December 7 native quotes for the full season, including December 14–20](../pregame-20261207T231038Z-d55676c8/README.md) · [Earlier verified source edition](../pregame-20261207T230921Z-bc9ce6d1/README.md)
+
 [Latest December 7 native quotes for the full season, including December 14–20](../pregame-20261207T230428Z-220f8bcf/README.md) · [Earlier verified source edition](../pregame-20261207T230200Z-4ac75887/README.md)
 
 All 41 named games have an outright pick, five have a spread pick and one has a total. The named schedule runs from Army–Navy on December 12 through the January 2 bowls. Seven later CFP slots await participants. The three open Kalshi series contained 46 winner events, five spread events and one total event. Five winner events involved only FCS teams.
@@ -65,3 +67,5 @@ Schedule dates and clock times below are Pacific. Prices are the native ask for 
 | 2027-01-14 | College Football Playoff Semifinal at the Capital One Orange Bowl | 4:30 PM |
 | 2027-01-15 | College Football Playoff Semifinal at the Allstate Sugar Bowl | 4:30 PM |
 | 2027-01-25 | College Football Playoff National Championship Presented by AT&T | 4:30 PM |
+
+[Guarded FBS V165 qualification](../../research/v165-qualification/README.md)

@@ -1,0 +1,101 @@
+{
+  "lanes": {
+    "spread/observed": {
+      "graded": 897,
+      "matched": 897,
+      "modified_proof_hash_same_priced_contract": 37,
+      "cohort_identity_sha256": "4fb97d86839e24f18a351f4ee4f2871a7a91bd11bbe1680ddfe18bc8dcf642e3",
+      "five_campaign_comparisons": 3384,
+      "five_campaign_results": {
+        "correct": 459,
+        "matched_model_range": [
+          459,
+          459
+        ],
+        "matched_kalshi": 458,
+        "time_qualified_direct_range": [
+          0,
+          121
+        ]
+      },
+      "seven_campaign_comparisons": 4608,
+      "seven_campaign_results": {
+        "correct": 455,
+        "matched_model_range": [
+          455,
+          455
+        ],
+        "matched_kalshi": 458,
+        "time_qualified_direct_range": [
+          7,
+          69
+        ]
+      }
+    },
+    "total/observed": {
+      "graded": 892,
+      "matched": 892,
+      "modified_proof_hash_same_priced_contract": 47,
+      "cohort_identity_sha256": "341dac6628a3c739ed13ed0b04e3e9c719756287900c255706ac1b449c297122",
+      "five_campaign_comparisons": 3384,
+      "five_campaign_results": {
+        "correct": 437,
+        "matched_model_range": [
+          437,
+          437
+        ],
+        "matched_kalshi": 444,
+        "time_qualified_direct_range": [
+          0,
+          121
+        ]
+      },
+      "seven_campaign_comparisons": 4608,
+      "seven_campaign_results": {
+        "correct": 437,
+        "matched_model_range": [
+          437,
+          437
+        ],
+        "matched_kalshi": 444,
+        "time_qualified_direct_range": [
+          7,
+          69
+        ]
+      }
+    },
+    "winner/established": {
+      "graded": 901,
+      "matched": 780,
+      "modified_proof_hash_same_priced_contract": 0,
+      "cohort_identity_sha256": "07df82b41e34f852aed8aed1752c9bcbdad75187d27d31613f89f84f7ba66eb3",
+      "five_campaign_comparisons": 3384,
+      "five_campaign_results": {
+        "correct": 672,
+        "matched_model_range": [
+          560,
+          560
+        ],
+        "matched_kalshi": 591,
+        "time_qualified_direct_range": [
+          0,
+          122
+        ]
+      },
+      "seven_campaign_comparisons": 4608,
+      "seven_campaign_results": {
+        "correct": 676,
+        "matched_model_range": [
+          564,
+          564
+        ],
+        "matched_kalshi": 591,
+        "time_qualified_direct_range": [
+          7,
+          69
+        ]
+      }
+    }
+  },
+  "meaning": "Comparisons for the five and seven recovered campaign sets only. Every retained exposed-contract identity, settlement and fixed call matched. Direct coverage varies by method. Winner includes model-only rows with no two-ask benchmark. Missing vintage/training clocks and absent original native issue records are excluded from direct timing-qualified evidence."
+}

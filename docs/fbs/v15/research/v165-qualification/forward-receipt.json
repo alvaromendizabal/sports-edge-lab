@@ -1,0 +1,39 @@
+{
+  "game_id": "401862844",
+  "markets": [
+    {
+      "ask": "0.5200",
+      "issued_utc": "2026-12-07T23:10:37.299238+00:00",
+      "kind": "spread",
+      "model_probability": 0.5124223602484472,
+      "pick": "Army +1.5",
+      "quote_utc": "2026-12-07T23:10:37+00:00",
+      "received_utc": "2026-12-07T23:10:37.293273+00:00",
+      "side": "NO",
+      "source_sha256": "ee21871bf20dd2159d4372860a0f91c64a4a7bcb81a99aebe31f813d90b52cac"
+    },
+    {
+      "ask": "0.4800",
+      "issued_utc": "2026-12-07T23:10:37.391236+00:00",
+      "kind": "total",
+      "model_probability": 0.8167701863354038,
+      "pick": "Over 37.5",
+      "quote_utc": "2026-12-07T23:10:37+00:00",
+      "received_utc": "2026-12-07T23:10:37.387183+00:00",
+      "side": "YES",
+      "source_sha256": "f4289a919e269e1280623aa77eaeb5dbc40e00ca0ed16805eb67b208451aaa4a"
+    },
+    {
+      "ask": "0.5200",
+      "issued_utc": "2026-12-07T23:10:37.191357+00:00",
+      "kind": "winner",
+      "model_probability": 0.5093167701863354,
+      "pick": "Navy",
+      "quote_utc": "2026-12-07T23:10:37+00:00",
+      "received_utc": "2026-12-07T23:10:37.187258+00:00",
+      "side": "NO",
+      "source_sha256": "ad4dedc0758b54cc41c7a20aa36dd9166fb758215cb5dfad41fa94ec147e44bf"
+    }
+  ],
+  "mode": "qualification"
+}
