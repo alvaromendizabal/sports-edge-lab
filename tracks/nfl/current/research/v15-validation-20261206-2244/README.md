@@ -36,7 +36,7 @@ The original-direction selector considered 320 winner, 400 spread and 160 total 
 
 ## NFL quarterback calibration
 
-One additional rule replaced the quarterback model’s Gaussian score errors with observed pairs of home and away score errors from earlier weeks. It was registered at 10:44:42 p.m. Pacific before grading this comparison. The 2026 replays improved from 89 to 95 correct spreads and from 84 to 90 correct totals in 192 games. Kalshi got 99 and 101 right. On the expanded 2025 sample the rule scored 14/21 winners, 12/22 spreads and 12/22 totals. The controls scored 14, 11 and 14. The current leaders retain their roles.
+One additional rule replaced the quarterback model’s Gaussian score errors with observed pairs of home and away score errors from earlier weeks. It was registered at 10:44:42 p.m. Pacific before grading this comparison. The 2026 replays improved from 89 to 95 correct spreads and from 84 to 90 correct totals in 192 games. Kalshi got 99 and 101 right. On the expanded 2025 sample the rule scored 14/22 winners, 12/22 spreads and 12/22 totals. The controls scored 14, 11 and 14. The current leaders retain their roles.
 
 [Matched results, uncertainty and control comparisons](qb-error-validation.csv) · [Registration, decision and result hashes](qb-error-receipt.json)
 
@@ -44,15 +44,19 @@ One additional rule replaced the quarterback model’s Gaussian score errors wit
 
 Bounded historical replay recovered three 2025 Carolina–Tampa Bay market grades. The official NFL schedule moved the game to January 3, 2026. Its native market identifiers retained January 4. The documented T−15 cutoff was 1:15 p.m. Pacific on January 3. The winner and total lines were certified across their menus. The chosen spread still has unresolved competing quotes. The frozen forecast picked Tampa Bay to win (correct), Tampa Bay −2.5 (wrong) and Under 41.5 (correct).
 
-The latest production return had 59 registered grades. A separate bounded postseason replay added three. The Carolina–Tampa Bay recovery brought the historical total to **65 of 69 registered game-markets across 23 games**. Across the full 285-game 2025 season, 262 games were outside that registered panel. Four game-markets within the panel remain unresolved. The inspected 2024 series yielded zero matched grades. The two-season historical ranking is unavailable.
+The latest production return had 59 grades in the initial 69 game-market panel. A bounded postseason replay added three grades and the Carolina–Tampa Bay recovery added three, bringing that panel to **65/69**. Coverage was then expanded to all 285 official 2025 fixtures across three markets. Repricing the additional 262 fixtures recovered one further grade. The model correctly picked the Chargers over Kansas City, and the shorter-payout side missed.
+
+The **2025 full-season census is 66 graded game-markets out of 855**, with 22 grades in each market. Of the 789 ungraded cases, 779 await native cutoff evidence, six across two wild-card games have a kickoff clock conflict, and four have unresolved contracts or terms. The inspected 2024 series yielded zero matched grades across its 285 fixtures. The two-season historical ranking is unavailable.
 
 | 2025 observed market | Frozen earlier-season model | Weekly quarterback model | NCAA two-point rule | Matched Kalshi |
 |---|---:|---:|---:|---:|
-| Winner | 14/21 | 14/21 | Outside scope | 14/21 |
+| Winner | 15/22 | 14/22 | Outside scope | 14/22 |
 | Spread | 11/22 | 11/22 | 12/22 | 11/22 |
 | Total | 12/22 | 13/22 | 13/22 | 14/22 |
 
-[Every historical fixture and market](historical-2024-2025-all-fixtures.csv) · [Four unresolved registered cases](historical-2025-remaining-registered-gaps.csv) · [Frozen validation and uncertainty](historical-2025-scorecard.csv) · [Quarterback comparison](qb-2025-validation.csv) · [NCAA transfer](close-gate-2025-validation.csv) · [Flex evidence clocks and hashes](flex-evidence.json)
+Across the registered team variants on these same 22 games per market, the team-only football model had the highest observed spread and total counts, **15/22 in each (68.2%, 95% Wilson 47.3–83.6%)**. The team-only blend tied on totals. Each would need one more right for 70% on 22. Coverage is 22/285 per market, and selecting a variant after comparison does not establish the best policy across both historical seasons.
+
+[Every historical fixture and missing market](historical-2024-2025-all-fixtures.csv) · [Complete 2025 registration and source counts](historical-full-registration.json) · [Scores and intervals by cohort](historical-2025-full-scores.csv) · [Weekly quarterback comparison](qb-2025-full-validation.csv) · [NCAA transfer](close-gate-2025-full-validation.csv) · [Carolina–Tampa Bay flex evidence](flex-evidence.json) · [Original 23-game registered scorecard](historical-2025-scorecard.csv) · [Four original source conflicts](historical-2025-remaining-registered-gaps.csv)
 
 The FBS expanding-window weighting rule on the December 6 10:15 p.m. production inputs scored 127/191 winners, 90/192 spreads and 85/192 totals. Its earlier 192-game evaluation scored one additional spread. In that edition the NFL score-and-rest forecast for Houston–Pittsburgh was available directly. The production inputs used the rule’s registered market fallback for that component. This changed its side from Pittsburgh +1.5 (correct) to Houston −1.5 (wrong).
 
@@ -66,4 +70,4 @@ The eight Pacific calendar dates contain 27 fixtures and 81 named winner, spread
 
 The official NFL schedule was checked at 10:42 p.m. Pacific. Native Kalshi previews were refreshed between 10:43 and 10:44 p.m. Fifteen displayed price pairs changed from the 10:08 p.m. snapshot. The saved forecast now picks Over 45.5 (61.8%) for New Orleans at Carolina and Tampa Bay +2.5 (55.8%) at Baltimore. Dallas at Seattle has the next cutoff, Monday at 5:00 p.m. Pacific.
 
-[Every weekly pick and deadline](weekly-picks.md) · [Prices, terms and original clocks](weekly-picks.csv) · [Frozen leader previews](../v15-forecast-validation-20261206-2210/leader-previews.md) · [Source and coverage receipt](board-receipt.json) · [Previous 10:08 p.m. board](../v15-forecast-validation-20261206-2210/weekly-picks.md)
+[Interactive side-by-side dashboard](index.html) · [Every weekly pick and deadline](weekly-picks.md) · [Prices, terms and original clocks](weekly-picks.csv) · [Frozen leader previews](../v15-forecast-validation-20261206-2210/leader-previews.md) · [Source and coverage receipt](board-receipt.json) · [Previous 10:08 p.m. board](../v15-forecast-validation-20261206-2210/weekly-picks.md)
