@@ -739,6 +739,216 @@
               }
             }
           ]
+        },
+        "2130z_to_2136z": {
+          "covered_fixture_markets": 135,
+          "matched": 36,
+          "ticker_changes": 0,
+          "pick_changes": 0,
+          "paired_price_changes": 8,
+          "change_rows": [
+            {
+              "game_id": "0022601212",
+              "market": "spread",
+              "before": {
+                "pick": "Miami Heat +2.5",
+                "ticker": "KXNBASPREAD-26DEC07MIAIND-IND3",
+                "yes": "0.4900",
+                "no": "0.5300"
+              },
+              "after": {
+                "pick": "Miami Heat +2.5",
+                "ticker": "KXNBASPREAD-26DEC07MIAIND-IND3",
+                "yes": "0.5000",
+                "no": "0.5200"
+              }
+            },
+            {
+              "game_id": "0022601213",
+              "market": "spread",
+              "before": {
+                "pick": "Charlotte Hornets +6.5",
+                "ticker": "KXNBASPREAD-26DEC07CHATOR-TOR7",
+                "yes": "0.5100",
+                "no": "0.5100"
+              },
+              "after": {
+                "pick": "Charlotte Hornets +6.5",
+                "ticker": "KXNBASPREAD-26DEC07CHATOR-TOR7",
+                "yes": "0.5100",
+                "no": "0.5000"
+              }
+            },
+            {
+              "game_id": "0022601213",
+              "market": "total",
+              "before": {
+                "pick": "Over 207.5",
+                "ticker": "KXNBATOTAL-26DEC07CHATOR-208",
+                "yes": "0.5000",
+                "no": "0.5100"
+              },
+              "after": {
+                "pick": "Over 207.5",
+                "ticker": "KXNBATOTAL-26DEC07CHATOR-208",
+                "yes": "0.5100",
+                "no": "0.5000"
+              }
+            },
+            {
+              "game_id": "0022601214",
+              "market": "winner",
+              "before": {
+                "pick": "Chicago Bulls",
+                "ticker": "KXNBAGAME-26DEC07BKNCHI-CHI",
+                "yes": "0.5900",
+                "no": "0.4300"
+              },
+              "after": {
+                "pick": "Chicago Bulls",
+                "ticker": "KXNBAGAME-26DEC07BKNCHI-CHI",
+                "yes": "0.5800",
+                "no": "0.4300"
+              }
+            },
+            {
+              "game_id": "0022601214",
+              "market": "spread",
+              "before": {
+                "pick": "Chicago Bulls -2.5",
+                "ticker": "KXNBASPREAD-26DEC07BKNCHI-CHI3",
+                "yes": "0.5300",
+                "no": "0.4900"
+              },
+              "after": {
+                "pick": "Chicago Bulls -2.5",
+                "ticker": "KXNBASPREAD-26DEC07BKNCHI-CHI3",
+                "yes": "0.5200",
+                "no": "0.4900"
+              }
+            },
+            {
+              "game_id": "0022601229",
+              "market": "total",
+              "before": {
+                "pick": "Over 214.5",
+                "ticker": "KXNBATOTAL-26DEC08BOSATL-215",
+                "yes": "0.5300",
+                "no": "0.4900"
+              },
+              "after": {
+                "pick": "Over 214.5",
+                "ticker": "KXNBATOTAL-26DEC08BOSATL-215",
+                "yes": "0.5200",
+                "no": "0.4900"
+              }
+            },
+            {
+              "game_id": "0022601230",
+              "market": "spread",
+              "before": {
+                "pick": "Memphis Grizzlies +7.5",
+                "ticker": "KXNBASPREAD-26DEC08SASMEM-SAS8",
+                "yes": "0.5100",
+                "no": "0.5100"
+              },
+              "after": {
+                "pick": "Memphis Grizzlies +7.5",
+                "ticker": "KXNBASPREAD-26DEC08SASMEM-SAS8",
+                "yes": "0.5100",
+                "no": "0.5000"
+              }
+            },
+            {
+              "game_id": "0022601218",
+              "market": "winner",
+              "before": {
+                "pick": "Indiana Pacers",
+                "ticker": "KXNBAGAME-26DEC10INDWAS-WAS",
+                "yes": "0.4100",
+                "no": "0.6000"
+              },
+              "after": {
+                "pick": "Indiana Pacers",
+                "ticker": "KXNBAGAME-26DEC10INDWAS-WAS",
+                "yes": "0.4000",
+                "no": "0.6200"
+              }
+            }
+          ]
+        },
+        "2136z_to_2138z": {
+          "covered_fixture_markets": 135,
+          "matched": 36,
+          "ticker_changes": 0,
+          "pick_changes": 0,
+          "paired_price_changes": 4,
+          "change_rows": [
+            {
+              "game_id": "0022601212",
+              "market": "spread",
+              "before": {
+                "pick": "Miami Heat +2.5",
+                "ticker": "KXNBASPREAD-26DEC07MIAIND-IND3",
+                "yes": "0.5000",
+                "no": "0.5200"
+              },
+              "after": {
+                "pick": "Miami Heat +2.5",
+                "ticker": "KXNBASPREAD-26DEC07MIAIND-IND3",
+                "yes": "0.4900",
+                "no": "0.5300"
+              }
+            },
+            {
+              "game_id": "0022601213",
+              "market": "total",
+              "before": {
+                "pick": "Over 207.5",
+                "ticker": "KXNBATOTAL-26DEC07CHATOR-208",
+                "yes": "0.5100",
+                "no": "0.5000"
+              },
+              "after": {
+                "pick": "Over 207.5",
+                "ticker": "KXNBATOTAL-26DEC07CHATOR-208",
+                "yes": "0.5100",
+                "no": "0.5100"
+              }
+            },
+            {
+              "game_id": "0022601215",
+              "market": "total",
+              "before": {
+                "pick": "Under 235.5",
+                "ticker": "KXNBATOTAL-26DEC07GSWNOP-236",
+                "yes": "0.5100",
+                "no": "0.5100"
+              },
+              "after": {
+                "pick": "Under 235.5",
+                "ticker": "KXNBATOTAL-26DEC07GSWNOP-236",
+                "yes": "0.5000",
+                "no": "0.5100"
+              }
+            },
+            {
+              "game_id": "0022601227",
+              "market": "winner",
+              "before": {
+                "pick": "Philadelphia 76ers",
+                "ticker": "KXNBAGAME-26DEC10DETPHI-PHI",
+                "yes": "0.7100",
+                "no": "0.3000"
+              },
+              "after": {
+                "pick": "Philadelphia 76ers",
+                "ticker": "KXNBAGAME-26DEC10DETPHI-PHI",
+                "yes": "0.7100",
+                "no": "0.3100"
+              }
+            }
+          ]
         }
       },
       "production_board_sha256": "213a183f70cc436e4d060fce702c6a8262b932dc61d37aeece9079fe785caa72"
@@ -825,6 +1035,22 @@
           "pick_changes": 0,
           "paired_price_changes": 0,
           "change_rows": []
+        },
+        "2130z_to_2136z": {
+          "covered_fixture_markets": 165,
+          "matched": 0,
+          "ticker_changes": 0,
+          "pick_changes": 0,
+          "paired_price_changes": 0,
+          "change_rows": []
+        },
+        "2136z_to_2138z": {
+          "covered_fixture_markets": 165,
+          "matched": 0,
+          "ticker_changes": 0,
+          "pick_changes": 0,
+          "paired_price_changes": 0,
+          "change_rows": []
         }
       },
       "production_board_sha256": "a4b58ffe6e5610d1b0a5e0ea3055d97d4a57fdd621c15e521c2efa38a057e572"
@@ -839,7 +1065,7 @@
     "following-week.md": "d0f382319c21ab0b8ed53458c112ae4be52a28e62c47ce47c46123485ca49011",
     "pregame-observations.json": "0d312da1608737e01bf847721b51c4bb5a974db6bc67370f06ca1835dd9d1d55"
   },
-  "final_issue_asof_utc": "2026-12-07T21:30:36.664993+00:00",
+  "final_issue_asof_utc": "2026-12-07T21:38:48.107936+00:00",
   "archived_2051_sha256": {
     "upcoming.csv": "d1103151cf71919d02e1242a835041bd005f92cdc662bc5ea915fea6d8fc31a9",
     "upcoming-markets.csv": "ea5c5b68390d1f2163971dc259c13f40e90235ab52faeb62b59a3cee68826847",

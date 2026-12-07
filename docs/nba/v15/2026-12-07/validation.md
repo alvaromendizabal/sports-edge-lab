@@ -49,3 +49,7 @@ The 12:58 p.m. return retained the same 336 finals and all 54,598 base policy ro
 ## December 7 production verification
 
 The 1:15 p.m. Pacific owner verified all 61 files. Its 336 finals, 1,680 market-target records and 73 challenger comparisons reconciled to the linked public data. The subsequent weekly-policy study scored 180/336 observed spreads and 189/336 observed totals. Every total decision agreed with the control. [Production checks](production-return.json) · [Additional receipts](weekly-selector-validation.csv)
+
+The 1:36 p.m. production owner reproduced the existing 336-final target seal and all 12 receiving weekly-selector results, with the 2,937 archived version-market records kept apart from retrospective evaluations. [Full verified return](production-return.json)
+
+The subsequent, separately registered comparable-NBA-game residual policy scored 187/336 observed spreads compared with 182/336 on the same Kalshi contracts. This exceeds the 1:36 production leader by one correctly graded game. [Validation, historical season results and uncertainty](residual-transport.md)

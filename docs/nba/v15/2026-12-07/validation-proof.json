@@ -47,42 +47,168 @@
   },
   "first_2026_27_due": "2026-10-20T18:45:00Z",
   "production_return": {
-    "run_id": "20261207T211548.337467Z-f4d09b",
-    "started_at_utc": "2026-12-07T21:15:48.337444Z",
-    "package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+    "run_id": "20261207T213614.338870Z-f735fc",
+    "started_at_utc": "2026-12-07T21:36:14.338849Z",
+    "original_pregame_manifest_sha256": "2015d7e8f4b370f36fdbc3f5b426ebda1817b366f2d87557b134c534125e4acb",
+    "production_manifest_sha256": "806c28e44771ee125014e2386d8e6caae1b3fddcc7012bcfc8382900897ca238",
+    "package_sha256": "f6636c13028e3d2e5a5474f2f196fc22bf54d06e960a8d1c5bc1b6606656455d",
+    "production_files": 66,
+    "production_shareable_hashes": {
+      "upcoming": "eb7e9f7ebc2a1301ce6cf4942451ad420b9a4b6cad4497debaee846aaecc3b3c",
+      "following-week": "50a31719517aef6442a70271729a89a18b29be0b0222a32eed0dea564508b88e"
+    },
+    "original_boards": {
+      "latest_pregame_board.jsonl.gz": "3e85937ad66fe1a67f7a211cdd7c4e6a00e934c9d17946543e5fd884855cbe78",
+      "following_week_pregame_board.jsonl.gz": "7cadf4b2eaec1ecb6866b6014cac64950061a2cdf25e9d019c2519d556a469e4"
+    },
     "status": "completed_available_work_verified",
-    "return_manifest_sha256": "c0f8558b6edbe705fa45b5c39f161f60e91820fc7ce92f9a3afc6eb765efb178",
-    "return_verified_files": 61,
+    "season_fixtures": 1231,
+    "official_finals": 336,
     "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
     "saved_policy_decisions": 54598,
-    "reprice": {
+    "repricing": {
       "input_id": "b5801e97fc9dd76ad92a99def1e6e9fb032cac1df1ec3691f9e111639bd7e158",
       "new_fits": 0,
       "original_replay_issue_utc": "2026-12-07T21:15:58.746214Z",
-      "reused": false
+      "reused": true
     },
-    "research": {
-      "computed_utc": "2026-12-07T21:16:09.456739+00:00",
+    "transfers": {
+      "computed_utc": "2026-12-07T21:36:31.834163+00:00",
       "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
       "decisions": 24024,
       "fitted_weekly_panels": 178,
       "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
       "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
-      "new_fits": 178,
-      "new_tasks": 30,
-      "reused_fits": 0,
-      "reused_tasks": 0,
+      "new_fits": 0,
+      "new_tasks": 15,
+      "reused_fits": 178,
+      "reused_tasks": 15,
       "scored_comparisons": 73,
       "status": "completed_available_registered_comparisons",
-      "task_count": 30
-    }
+      "task_count": 30,
+      "weekly_selector": {
+        "decisions": 3691,
+        "method": "ncaa_earlier_settled_weekly",
+        "reused_tasks": 0,
+        "selection_exposed": true,
+        "task_count": 12,
+        "tasks": [
+          {
+            "decisions": 0,
+            "key": "6414c08c5f92493f70df8e4f01fdc74a33a6ef70d7a40e8d6797ebfc61257bd1",
+            "reused": false,
+            "season": "2024-25",
+            "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1"
+          },
+          {
+            "decisions": 0,
+            "key": "0148194a72b14d4c073c210ec7305b68f0ac13268f4eb8443f365fc2752e0358",
+            "reused": false,
+            "season": "2024-25",
+            "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1"
+          },
+          {
+            "decisions": 0,
+            "key": "e638a9508800e7c36fc9cbc92cf46cbc251a69b27939ae10e059372984a4fe78",
+            "reused": false,
+            "season": "2024-25",
+            "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1"
+          },
+          {
+            "decisions": 0,
+            "key": "28ecb34cd6b6b32bf77d9f74d832c0bd975627a1af113755d515f2f55c750e18",
+            "reused": false,
+            "season": "2024-25",
+            "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1"
+          },
+          {
+            "decisions": 179,
+            "key": "98807f38f9dd74ddb91f6e3dcff4f2ced5399f1f5638b1211d03994eba2df5bf",
+            "reused": false,
+            "season": "2025-26",
+            "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1"
+          },
+          {
+            "decisions": 1071,
+            "key": "891e5c7f244a1a7edefd955d64b9ceca8fcd5a7f45544477659df884d092b9cd",
+            "reused": false,
+            "season": "2025-26",
+            "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1"
+          },
+          {
+            "decisions": 198,
+            "key": "871453a1e1dba7074a1bf20d51e9e9f934fef141ceb9c410f6fd3b3e84ca2a78",
+            "reused": false,
+            "season": "2025-26",
+            "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1"
+          },
+          {
+            "decisions": 1066,
+            "key": "8073fdfe82b9bc65fca0cb485d2c8d7a152f866d40cf4d0069489e4d8da065b7",
+            "reused": false,
+            "season": "2025-26",
+            "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1"
+          },
+          {
+            "decisions": 257,
+            "key": "1ce85a7d434fbee25c0f4824a45e2dd7edd82b23b5e994e83a7105b088164b69",
+            "reused": false,
+            "season": "2026-27",
+            "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1"
+          },
+          {
+            "decisions": 336,
+            "key": "67f66bff77642e3a1de06e43eecda64863c9d7040424f4b0df4aeb94d96a19e8",
+            "reused": false,
+            "season": "2026-27",
+            "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1"
+          },
+          {
+            "decisions": 248,
+            "key": "f2ced7e432b658039a8ba5db50b3fadcc874da72d9d3a5a0945d3403f9db027f",
+            "reused": false,
+            "season": "2026-27",
+            "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1"
+          },
+          {
+            "decisions": 336,
+            "key": "ea3c1ee3fecdd9737b736e8e5985df18831f0282db401263afae7c3b67553c23",
+            "reused": false,
+            "season": "2026-27",
+            "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1"
+          }
+        ],
+        "weekly_freezes": 153
+      }
+    },
+    "weekly_selector": {
+      "decisions": 3691,
+      "method": "ncaa_earlier_settled_weekly",
+      "reused_tasks": 0,
+      "selection_exposed": true,
+      "task_count": 12,
+      "weekly_freezes": 153
+    },
+    "progress": {
+      "events": 99,
+      "journal_sha256": "45d977034588eea6e3869595f77ed236643dacfb8f8dba4785681a7b4b738be7",
+      "stages_complete": 5,
+      "steps_complete": 17,
+      "exit_code": 0,
+      "blocked": 0,
+      "deferred": 0,
+      "failed": 0,
+      "elapsed_seconds": 26.205,
+      "exit_status": "completed"
+    },
+    "return_publication_state": "ready_for_connected_publisher"
   },
   "latest_fixture_check": {
-    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207213031",
-    "observed_utc": "2026-12-07T21:30:35.580479+00:00",
-    "request_start_utc": "2026-12-07T21:30:31.465854+00:00",
-    "http_date": "Mon, 07 Dec 2026 21:30:34 GMT",
-    "sha256": "80cd62f0646bc7e6a86a525e4f4f9c4fde0389ebc29dca850c3991f98ffa990b"
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207213836",
+    "observed_utc": "2026-12-07T21:38:46.751219+00:00",
+    "request_start_utc": "2026-12-07T21:38:36.448121+00:00",
+    "http_date": "Mon, 07 Dec 2026 21:38:43 GMT",
+    "sha256": "a30776974dda1c63878d40ba96cbc34ade5e33fdbe46d205b6ed21c9c4584ba8"
   },
   "production_return_2035": {
     "run_id": "20261207T203512.388595Z-1e41ee",
@@ -118,5 +244,36 @@
     "blocked": 0,
     "execution": "completed_available_work",
     "elapsed_seconds": 25.701
+  },
+  "production_return_2115": {
+    "run_id": "20261207T211548.337467Z-f4d09b",
+    "started_at_utc": "2026-12-07T21:15:48.337444Z",
+    "package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+    "status": "completed_available_work_verified",
+    "return_manifest_sha256": "c0f8558b6edbe705fa45b5c39f161f60e91820fc7ce92f9a3afc6eb765efb178",
+    "return_verified_files": 61,
+    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+    "saved_policy_decisions": 54598,
+    "reprice": {
+      "input_id": "b5801e97fc9dd76ad92a99def1e6e9fb032cac1df1ec3691f9e111639bd7e158",
+      "new_fits": 0,
+      "original_replay_issue_utc": "2026-12-07T21:15:58.746214Z",
+      "reused": false
+    },
+    "research": {
+      "computed_utc": "2026-12-07T21:16:09.456739+00:00",
+      "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
+      "decisions": 24024,
+      "fitted_weekly_panels": 178,
+      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+      "new_fits": 178,
+      "new_tasks": 30,
+      "reused_fits": 0,
+      "reused_tasks": 0,
+      "scored_comparisons": 73,
+      "status": "completed_available_registered_comparisons",
+      "task_count": 30
+    }
   }
 }

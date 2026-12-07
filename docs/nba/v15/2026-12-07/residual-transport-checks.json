@@ -1,0 +1,26 @@
+{
+  "earlier_decisions_unchanged": 600,
+  "later_sides_changed": 92,
+  "change": "Withheld all native settlements on November 17 onward until December 2027",
+  "all_lookback_clocks_checked": 153,
+  "cold_warm_byte_identity": true,
+  "source_code": {
+    "nba_score_transport.py": "c231449e87ff9c0e5f020412ca96061ceab237afef6302398708adc9a6f4428b",
+    "nba_weekly_selector.py": "887fbfd1d3668e66b1baaca953bbe19089eaa8ebadec8cc1bfff00b7164d1626",
+    "v15_models.py": "cd41e920d32436c11a9ce5b1bc053201ab18dd3efa8537b46de95128230053e9",
+    "v15_stats.py": "0bd22f4754050a0eb7069f7415f22bc56a35e3ce9460909dbfcffc318d169d62"
+  },
+  "source_return_sha256": "806c28e44771ee125014e2386d8e6caae1b3fddcc7012bcfc8382900897ca238",
+  "registration_file_sha256": "7cf016e7fc6a36b700362d663daca9fd0bccb0f7907c94f98156d885f7586a2d",
+  "summary": {
+    "experiment": "NBA_V15_FBS_HELD_WEEK_SCORE_TRANSPORT_R1",
+    "task_count": 12,
+    "reused_tasks": 12,
+    "decisions": 11073,
+    "scored_comparisons": 36,
+    "weekly_freezes": 40,
+    "registered_settings": 3,
+    "selection_exposed": true,
+    "independent_issues": 0
+  }
+}
