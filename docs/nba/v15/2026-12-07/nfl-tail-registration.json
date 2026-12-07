@@ -1,0 +1,15 @@
+{
+  "id": "NBA_V15_NFL_TEAM_EMPIRICAL_TAIL_8_S5_R1",
+  "registered_at_utc": "2026-12-07T22:47:07.806978+00:00",
+  "donor_id": "NFL_V15_NCAAW_NCAAM_EMPIRICAL_TAIL_R1",
+  "donor_registration_sha256": "20f61d7b216c8842334e7d9e09deaaa064a017cda172c72e16d4c5b965f499e7",
+  "donor_module_sha256": "1f8a3c423c86315e1390065ce9fafb955fbf16860fbb516dfcb3c4dc6dd53145",
+  "donor_signal_sha256": "085f2f5441466d9b44e5d7361925021e5df2ebcd627e59e27ec3da5e4e3fd9f6",
+  "rules": [
+    "nfl_team_tail_8_s5",
+    "nfl_team_tail_8_s5_half_market"
+  ],
+  "definition": "Original signal: use the last eight eligible games per NBA team, a five-pseudogame prior from at most 272 earlier NBA scores, with at least 24 league games. Pure signal, or average it equally with normalized native paired purchase asks. No direct input gives the shorter-gross-payout control. Convert verified native terms to the correct focal margin/total predicate. A tie in the side probability resolves NO.",
+  "timing": "Freeze history for the Pacific Monday\u2013Sunday group at its first selected cutoff across winner/spread/total/proof tiers. Within earlier validation seasons use prior-season scores only as in the donor. On the held 2026\u201327 season use native NBA score-checked settlements and a conservative tip+48h maturity bound for prior weeks as NBA receiving evidence. No later scores or football score snapshots enter NBA votes. All held votes are retrospective.",
+  "selection": "Two fixed donor settings across all three seasons. Canonical choice requires earlier validation scores; same-season maxima selection exposed. No fit or policy updating."
+}

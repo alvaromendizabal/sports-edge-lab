@@ -17,7 +17,9 @@
 | 21:50 UTC refresh | [Board](2150z/upcoming.md) · [Markets](2150z/upcoming-markets.csv) | [Board](2150z/following-week.md) · [Markets](2150z/following-week-markets.csv) |
 | 21:57 UTC owner run | [Fixtures](2157z/upcoming.csv) · [Markets](2157z/upcoming-markets.csv) | [Fixtures](2157z/following-week.csv) · [Markets](2157z/following-week-markets.csv) |
 | 21:59:59 UTC refresh | [Board](215959z/upcoming.md) · [Markets](215959z/upcoming-markets.csv) | [Board](215959z/following-week.md) · [Markets](215959z/following-week-markets.csv) |
-| 22:23:08 UTC refresh | [Board](../upcoming.md) · [Markets](../upcoming-markets.csv) | [Board](../following-week.md) · [Markets](../following-week-markets.csv) |
+| 22:23:08 UTC refresh | [Board](2223z/upcoming.md) · [Markets](2223z/upcoming-markets.csv) | [Board](2223z/following-week.md) · [Markets](2223z/following-week-markets.csv) |
+| 22:41 UTC production owner | [Fixtures](2241z/upcoming.csv) · [Markets](2241z/upcoming-markets.csv) | [Fixtures](2241z/following-week.csv) · [Markets](2241z/following-week-markets.csv) |
+| 22:44:36 UTC refresh | [Board](2244z/upcoming.md) · [Markets](2244z/upcoming-markets.csv) | [Board](2244z/following-week.md) · [Markets](2244z/following-week-markets.csv) |
 
 Each market retains its observed quote, issue time and as-issued pick. The rows cover the upcoming slate and carry no historical T−15 grade.
 
@@ -33,4 +35,6 @@ Each market retains its observed quote, issue time and as-issued pick. The rows 
 
 [21:57 owner evidence](2157z/source.json) · [21:59:59 native receipts](215959z/pregame-observations.json) · [21:59:59 owner replay](215959z/pregame-replay-check.json)
 
-[22:23:08 native receipts](../pregame-observations.json) · [22:23:08 verified native picks](../pregame-replay-check.json)
+[22:23:08 native receipts](2223z/pregame-observations.json) · [22:23:08 verified native picks](2223z/pregame-replay-check.json)
+
+[22:41 production provenance](2241z/source.json) · [22:44:36 verified original](2244z/pregame-replay-check.json) · [Latest owner board](../../owner-runs/current-board.md)

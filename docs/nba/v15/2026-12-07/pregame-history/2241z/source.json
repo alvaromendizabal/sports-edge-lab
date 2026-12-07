@@ -1,0 +1,14 @@
+{
+  "run_id": "20261207T224131.344366Z-85094f",
+  "production_manifest_sha256": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
+  "package_sha256": "ee99f82a1174795005a313e6a1696e08cc3665d83a513f17110863c78e3154b3",
+  "production_files": 134,
+  "public_commit": "a58bd88b463fe6e00c0bb9ef28f2624443bf4835",
+  "pregame_manifest_sha256": "f571c405984bed6891f57f293ef00c9c568f22062271041fdfc930ebf64c4d4f",
+  "files": {
+    "latest_pregame_board.jsonl.gz": "f7dbee9f5e05a5d34c278fedf910ce4bd25072058d098e01f9a73e7985f75cf1",
+    "following_week_pregame_board.jsonl.gz": "249fbac13a15b5eb6ef0693ba91eed15e7f0407c6d31a77764137e5d24a9db2a",
+    "shareable/upcoming.csv": "92f0383ea804c089f5d1110967586ce25c4a546668a4aacc5817ed0084e7cb71",
+    "shareable/following-week.csv": "1d3fd4fc4a7639e2a064675fa32ba3bbd0d6871c9f3a7ce8ad8efa108d0751b0"
+  }
+}
