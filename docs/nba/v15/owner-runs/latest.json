@@ -1,19 +1,19 @@
 {
-  "files": 61,
-  "manifest_sha256": "c0f8558b6edbe705fa45b5c39f161f60e91820fc7ce92f9a3afc6eb765efb178",
+  "files": 66,
+  "manifest_sha256": "806c28e44771ee125014e2386d8e6caae1b3fddcc7012bcfc8382900897ca238",
   "official_finals": 336,
   "public_files": {
-    "README.md": "5c9da1cea8b71471fc1645454a930a1ee31775f406625298c6961bbe018b3428",
+    "README.md": "c028e5565b498d7e25189dd619d3121fbca4403c2ac80c51a09e63ef36f05290",
     "shareable/completed-fixtures.csv": "1b50c07d20ed494f4a4257086d3a79e12866d3b499fea384e827100ea7a73794",
-    "shareable/following-week.csv": "ce15a2886738db55327866718855c5939e3515d29f86f29106a2e14e7eb75b44",
+    "shareable/following-week.csv": "50a31719517aef6442a70271729a89a18b29be0b0222a32eed0dea564508b88e",
     "shareable/full-season-fixtures.csv": "6599238ba902b63fad58bb8c52d5c9ba27aff38c68f14d6ab86199f8b38c6d68",
     "shareable/scorecard.csv": "77febfe4309548f9eefe29a58b59bd592c81960dbfadf6ba8fb7837a11deba5f",
-    "shareable/target-ledger.csv.gz": "40a72c10dae257947555d7a3271546a8f0eab02139a2937e5d58277846dac54e",
-    "shareable/transfer-validation.csv": "eca1dd669e4241c5f8908ba745998b33b6481e1e67bd5e89347b2afc3be8bad8",
-    "shareable/upcoming.csv": "2473d31174623d118b15c38a20f540d71eabe4a92df2ef0fa59c7ef753a99999"
+    "shareable/target-ledger.csv.gz": "748c3113815a31b82fd98bc19046b43a9e67fed9d9aa32864ea72b917cec5e77",
+    "shareable/transfer-validation.csv": "96d7bdcd00013c0113ba38eaf91df344659d8d7462fe35c12ad15bfeb316ed44",
+    "shareable/upcoming.csv": "eb7e9f7ebc2a1301ce6cf4942451ad420b9a4b6cad4497debaee846aaecc3b3c"
   },
-  "report_as_of_utc": "2026-12-07T21:16:09.504632Z",
-  "run_id": "20261207T211548.337467Z-f4d09b",
-  "started_at_utc": "2026-12-07T21:15:48.337444Z",
+  "report_as_of_utc": "2026-12-07T21:36:32.662047Z",
+  "run_id": "20261207T213614.338870Z-f735fc",
+  "started_at_utc": "2026-12-07T21:36:14.338849Z",
   "status": "completed_available_work_verified"
 }
