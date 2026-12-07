@@ -53,3 +53,9 @@ December 6–13 contains 27 games and 81 named picks. Eleven Sunday games have r
 The observed leaders need 135 correct spreads and 135 correct totals on the current 192-game denominator. There are 80 regular-season fixtures left. Even a perfect finish from those existing records would give **186/272 spreads (68.4%)** or **187/272 totals (68.8%)** over the regular season. This arithmetic applies only to extending these particular records with every remaining game graded. A newly frozen policy has its own forward record, and played postseason games enter the season ledger when available.
 
 [Every pick, cutoff and timing class](weekly-picks.md) · [Per-market preview prices and named sides](weekly-picks.csv) · [Official schedule and changed previews](board-receipt.json) · [Earlier forward commitment](../v15-validation-191-20261206/forward-receipt.json)
+
+## Verified owner executable
+
+At 9:46 p.m. Pacific the replacement passed cold and warm checks in the existing SageMaker Space. Both completed 341 of 341 scientific tasks with zero new estimator fits. The cold check used saved pipelines to infer new rows and verified the Houston–Pittsburgh targets, settlements and weekly board. The warm check verified reuse and reconstructed its durable return. The executable matched byte-for-byte in the Space and in S3. The most recent production run is still the December 6 9:00 p.m. return. The owner launches the next main run.
+
+[Release verification and SHA-256](release-receipt.json)
