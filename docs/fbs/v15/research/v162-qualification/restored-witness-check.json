@@ -1,0 +1,11 @@
+{
+  "tested_executable_sha256": "8cda8de9013ef1266a4510d98051192a5b95f740d8cf18e98a8fff70cad45256",
+  "network_requests": 0,
+  "cold_start_journal_only_exact_pairs": 1,
+  "fresh_return_only_exact_pairs": 1,
+  "mixed_side_proof_rehashed": true,
+  "prior_source_is_synthetic_local_test_only": true,
+  "authentic_response_sha256": "c7a5e663a95cf29c99b2a0e5e0644bfc52abf1d48849baea333bd36a288732b1",
+  "same_result_both_paths": true,
+  "pending_main_ablations_executed": 0
+}
