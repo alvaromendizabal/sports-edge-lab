@@ -71,9 +71,9 @@ def prediction(law, target, mode, issued_utc, target_seal):
         raise ValueError('Team8 native quote or issue predates release or confirmation')
     kind=target['kind']
     if mode=='preview':
-        if not quote <= issued < cut or kind!='winner' and target.get('evidence_level')!='preview':
-            raise ValueError('Team8 preview crossed the decision clock')
-        category='early_quote_preview'
+        if not quote <= issued < kick or kind!='winner' and target.get('evidence_level')!='preview':
+            raise ValueError('Team8 preview crossed kickoff or lacks preview evidence')
+        category='early_quote_preview' if issued<cut else 'latest_pregame_preview'
     elif mode=='capture':
         if quote!=cut or kind!='winner' and target.get('evidence_level') not in ('certified','observed'):
             raise ValueError('Team8 cutoff market clock or evidence level differs')
@@ -82,7 +82,9 @@ def prediction(law, target, mode, issued_utc, target_seal):
         raise ValueError('Unknown Team8 issue mode')
     expected_id=('FBS_NATIVE_WINNER_SETTLEMENT_NO_PRICE_R1' if kind=='winner' else
                  'V15_T15_'+kind.upper()+'_MAXIMIN_'+('observed' if mode=='preview' else target['evidence_level']).upper()+'_R1')
-    if target['target_id']!=expected_id:
+    allowed={expected_id}
+    if mode=='preview' and kind!='winner':allowed.add('V15_PREGAME_LATEST_'+kind.upper()+'_MAXIMIN_R1')
+    if target['target_id'] not in allowed:
         raise ValueError('Foreign Team8 target')
     predicate=target.get('predicate')
     if predicate not in ('gt','ge','gte','greater_or_equal'):
@@ -109,6 +111,8 @@ def prediction(law, target, mode, issued_utc, target_seal):
 
 
 def grade(issue,target,adjudication):
+    if issue.get('issue_category') in ('early_quote_preview','latest_pregame_preview'):
+        raise ValueError('Pregame previews are ineligible for historical cutoff grades')
     if issue.get('model_id')!=MODEL or issue.get('forecast_sha256')!=FREEZE_HASH or issue.get('release_commit')!=COMMIT:
         raise ValueError('Wrong Team8 model or forecast commitment')
     if any(issue.get(k)!=target.get(k) for k in ('game_id','kind','ticker','target_id','target_sha256','terms_sha256')) or stamp(issue['quote_utc'])!=stamp(issue['cutoff_utc']):

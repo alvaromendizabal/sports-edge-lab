@@ -7,7 +7,7 @@ on:
       - docs/fbs/v15/research/v160/V160_VALIDATION_SCORECARDS.csv
       - tools/fbs/v15/dashboard.py
   workflow_run:
-    workflows: ['Army–Navy T-15 quote capture']
+    workflows: ['Army–Navy current board and historical T-15 recovery']
     types: [completed]
     branches: [main]
   schedule:
