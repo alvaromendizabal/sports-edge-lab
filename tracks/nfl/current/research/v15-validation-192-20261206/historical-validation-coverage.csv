@@ -1,0 +1,11 @@
+season,market,evidence,completed_fixtures,matched_games,missing_games,historical_incumbent_correct,cross_project_best_correct,best_trained_correct,kalshi_correct,highest_correct_including_standalone_kalshi,best_trained_policy_ids,cross_project_direct,cross_project_fallback
+2024,winner,verified winner,285,0,285,,,,,,,,
+2024,spread,best observed,285,0,285,,,,,,,,
+2024,spread,proven market-wide best,285,0,285,,,,,,,,
+2024,total,best observed,285,0,285,,,,,,,,
+2024,total,proven market-wide best,285,0,285,,,,,,,,
+2025,winner,verified winner,285,16,269,11,11,11,11,11,2024-only ridge historical incumbent; NFL_TEAM_EMPIRICAL_TAIL_8_S5; NFL_TEAM_EMPIRICAL_TAIL_8_S5_HALF_MARKET; NFL_V15_PRIOR_SEASON_SCORE_RATE_REST_R1,4,12
+2025,spread,best observed,285,15,270,8,8,8,8,8,2024-only ridge historical incumbent; NFL_TEAM_EMPIRICAL_TAIL_8_S5; NFL_TEAM_EMPIRICAL_TAIL_8_S5_HALF_MARKET,2,13
+2025,spread,proven market-wide best,285,14,271,7,7,7,7,7,2024-only ridge historical incumbent; NFL_TEAM_EMPIRICAL_TAIL_8_S5; NFL_TEAM_EMPIRICAL_TAIL_8_S5_HALF_MARKET; NFL_V15_PRIOR_SEASON_SCORE_RATE_REST_R1,2,12
+2025,total,best observed,285,15,270,6,8,8,9,9,NFL_TEAM_EMPIRICAL_TAIL_8_S5; NFL_TEAM_EMPIRICAL_TAIL_8_S5_HALF_MARKET,2,13
+2025,total,proven market-wide best,285,14,271,6,7,7,8,8,NFL_TEAM_EMPIRICAL_TAIL_8_S5; NFL_TEAM_EMPIRICAL_TAIL_8_S5_HALF_MARKET; NFL_V15_PRIOR_SEASON_SCORE_RATE_REST_R1,2,12

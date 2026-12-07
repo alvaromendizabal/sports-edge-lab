@@ -1,0 +1,14 @@
+{
+  "competition": "NFL",
+  "season": 2026,
+  "owner_run_id": "20261207T033029Z-ee14c5d0d3",
+  "owner_final_games": 191,
+  "owner_status": "VERIFIED_PARTIAL_RESUMABLE",
+  "owner_manifest_sha256": "c2c0e338f4aa4b205ff3c7ebf6ec6e6ce128b46e90adb2fd4b3df0c67743b18e",
+  "supplement_final_games": 192,
+  "supplement_eligibility": "matched held-out validation with prior design exposure",
+  "forecast_board_source_utc": "2026-12-07T05:33:40.294667+00:00",
+  "official_schedule_source_utc": "2026-12-07T05:35:05.364439+00:00",
+  "external_publication": "GitHub commit time",
+  "research_main_launched_by_assistant": false
+}

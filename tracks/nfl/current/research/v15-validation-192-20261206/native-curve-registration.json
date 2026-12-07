@@ -1,0 +1,9 @@
+{
+  "study": "NFL_V15_NATIVE_NEIGHBORS_KEY_NUMBERS_R1",
+  "registered_utc": "2026-12-07T05:34:39.666799+00:00",
+  "goal": "Assess whether adjacent native strike offers help choose the side of the already frozen V15 spread or total on each held-out NFL final.",
+  "temporal": "No inspected 2026 outcomes enter decision. Snapshot source precedes 2026 kickoff. Method designed after seeing published current-season portfolio outcomes; retrospective, selection-exposed. For 2025 historical tests only, restrict score prior to completed 2020\u20132024; that 2025 snapshot alone cannot establish contemporaneous source proof for those observations. No historical canonical promotion.",
+  "fallback": "Use actual selected contract\u2019s native control for every unsupported case. Direct versus fallback counted. No opposite-reversal rescue, no abstention, no tuning.",
+  "registered_trials": 2,
+  "full_registration_artifact_sha256": "ec3fb26848deeea04aa79f0b5cd59c8dd28fb75800333d32e907b87535e3f3e0"
+}

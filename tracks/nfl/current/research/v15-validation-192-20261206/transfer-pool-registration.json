@@ -1,0 +1,12 @@
+{
+  "id": "NFL_V15_FBS_PAST_BRIER_POOL_R1",
+  "registered_utc": "2026-12-07T05:34:30.502545+00:00",
+  "hypothesis": "Earlier settled relative probability accuracy can improve decisions by adapting the weight of a sport and a market expert to the local NFL market.",
+  "donor": "FBS_V15_CHRONOLOGICAL_TEAM_SCORES_AND_POOLS_R1",
+  "donor_evidence": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/v15/research/v160/README.md",
+  "population": "One preselected native V15 T-15 winner/spread/total contract per fixture-market with witnessed asks and settled rows, menu-proven subset reported separately. Half/tie, pending, unresolved and missing visible. 2026 regular and postseason as played.",
+  "evidence_class": "Current-season retrospective week-held-out replay. 2026 research design selection exposed. No historical canonical selection or promotion.",
+  "missing": "Any absent or non-direct expert adopts same-row native normalization. Exact identity joins require season, game, ticker, cutoff, market, and agreement with native control. A row with no direct sport expert retains native market as registered fallback. No selection of training rows by accuracy.",
+  "registered_trials": 2,
+  "full_registration_artifact_sha256": "ff65fda0b90bb28ab41f87236501802e460d55de0927e55a3d7be638f3a94cc1"
+}
