@@ -4,14 +4,16 @@
 **[Winner, spread and totals scorecard](../../docs/ncaa/v14/current/README.md)** · **[Today and the next seven days](../../docs/ncaa/v14/current/upcoming.md)** · [Men’s data](../../docs/ncaa/v14/current/ncaam/README.md) · [Women’s data](../../docs/ncaa/v14/current/ncaaw/README.md)
 
 The active spread target is the full-game Kalshi line selected at T−15, with both gross payouts at least 1.86. The season scorecard separates original issues, saved forecasts, retrospective replays and unresolved fixtures.
+
+**December 6 season-to-date replay.** Men’s saved models graded 939/1,271 outright winners, 2/3 exact V14 spreads and 628/1,252 totals at the listed central native threshold.
 <!-- /NCAA_V14_CURRENT -->
 
 <!-- NCAA_SPREAD_TOTALS_CURRENT_START -->
-## Spread & Totals · December 1, 2026 · R58 main run failed
+## Archived spread and totals return · December 1, 2026 · R58
 
 [All-game Share cards](../../docs/ncaa/share-cards.html) · [Current owner status](../../docs/ncaa/owner_status_latest.json) · [Execution and research status](../../docs/ncaa/spread_totals.html) · [Phone card](../../docs/ncaa/share_cards_sample.png) · [Hosted NCAA site](https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site)
 
-**R58 is the latest actual owner run and its return is failed and resumable.** The owner launched it after preparation checks passed. It stopped during startup with **0 of 21 scientific stages completed, 0 new committed fits and 0 qualified current forecasts**. An older source-family isolation guard rejected the new availability module. The partial return was preserved; its archive and manifest SHA-256 values and all 207 ZIP member CRCs were independently verified. The prior 773 engineering checks and successful preparation check did not establish successful owner execution.
+**As of December 1, the latest owner run was R58. It failed and left a resumable return.** The owner launched it after preparation checks passed. It stopped during startup with **0 of 21 scientific stages completed, 0 new committed fits and 0 qualified current forecasts**. An older source-family isolation guard rejected the new availability module. The partial return was preserved; its archive and manifest SHA-256 values and all 207 ZIP member CRCs were independently verified. The prior 773 engineering checks and successful preparation check did not establish successful owner execution.
 
 **The repair candidate has been built; actual recovery, native engineering and exact-command qualification remain pending.** No qualified successor command, new owner run, model promotion or forecast is claimed by this documentation update. Earlier R56 work preserves 108 historical fit adoptions and 1,263 verified return payloads; those older adoptions remain separate from new fitting and from the latest R58 failure. Men's and women's evaluations and champion registries stay separate.
 

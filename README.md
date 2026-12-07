@@ -4,6 +4,8 @@
 **[Winner, spread and totals scorecard](docs/ncaa/v14/current/README.md)** · **[Today and the next seven days](docs/ncaa/v14/current/upcoming.md)** · [Men’s data](docs/ncaa/v14/current/ncaam/README.md) · [Women’s data](docs/ncaa/v14/current/ncaaw/README.md)
 
 The active spread target is the full-game Kalshi line selected at T−15, with both gross payouts at least 1.86. The season scorecard separates original issues, saved forecasts, retrospective replays and unresolved fixtures.
+
+**December 6 season-to-date replay.** Men’s saved models graded 939/1,271 outright winners, 2/3 exact V14 spreads and 628/1,252 totals at the listed central native threshold. Women’s saved models graded 1,009/1,276 outright winners and 762/1,267 listed central totals. Exact V14 spread accuracy is unavailable with zero verified eligible games.
 <!-- /NCAA_V14_CURRENT -->
 
 <!-- NFL_V14_CURRENT -->
@@ -70,7 +72,7 @@ N209 completed all 304 registered fit units, with 1,216 new estimators, 2,736 ca
 ---
 
 <!-- NCAA_R58_CURRENT_STATUS_START -->
-## NCAA Spread & Totals · December 1, 2026 — R58 main run failed
+## Archived NCAA spread and totals return · December 1, 2026 · R58
 
 [All-game Share cards](docs/ncaa/share-cards.html) · [Current owner status](docs/ncaa/owner_status_latest.json) · [Execution and research status](docs/ncaa/spread_totals.html) · [Phone card](docs/ncaa/share_cards_sample.png) · [Men](tracks/ncaam/README.md) · [Women](tracks/ncaaw/README.md)
 
