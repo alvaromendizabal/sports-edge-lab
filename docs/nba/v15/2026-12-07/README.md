@@ -2,7 +2,7 @@
 
 The official 2026–27 season ledger contains **336 finals**. Every final has a settled winner contract and two executable sides on both an observed spread and an observed total at exactly 15 minutes before scheduled tip. All three observed-market comparisons cover the same 336 fixtures. **No policy established 70% on spreads or totals.** The forward board includes 45 fixtures for December 7–14 Pacific. All four games today have all three picks. [Today plus seven days](upcoming.md) · [Following Monday–Sunday](following-week.md)
 
-## Highest measured model or challenger
+## Highest model or challenger in the 1:15 p.m. production return
 
 | Market | Model right / graded | Accuracy (95% Wilson interval) | Kalshi right / graded | Model-only / Kalshi-only correct |
 |---|---:|---|---:|---:|
@@ -44,21 +44,25 @@ Two probability pools imported from FBS through NFL used the earlier performance
 
 The weekly NBA probability correction used only earlier native settlements when fitting each evaluation week. It scored **227/336 winners (67.6%)** against Kalshi’s **223/336 (66.4%)**, 179/336 spreads against 182, and 169/336 totals against 189. Five winner calls improved on Kalshi and one went the other way. The paired 95% interval for the winner advantage includes zero. The current-season evaluation is selection-exposed. [Registration, weekly fit receipts and matched results](weekly-logit.md)
 
+### Weekly policy adapted from NCAA basketball
+
+On the observed spread the new weekly selector graded **180/336** against **182/336** for the matched Kalshi control. On the observed total it selected the control side on every game, scoring **189/336 (56.3%)**. The strongest tested total policy that changed any control decisions remained at **180/336 (53.6%)**. The selector's certified spread and total were 141/257 and 133/248 against 146/257 and 138/248. The study registered 12 tasks across three seasons and graded 3,691 decisions. It has zero independently graded forward issues. The additional correct calls needed on 336 observed contracts are 50 for the 186-correct spread model, 56 for the 180-correct total model and 47 for the control-matching selector. [Weekly selector study](weekly-selector.md) · [Registration](weekly-selector-registration.json) · [All 12 season/target outcomes](weekly-selector-validation.csv) · [Weekly policy freezes](weekly-selector-freezes.csv)
+
 ## Contract proof
 
 Each spread and total ranks one native contract by its smaller reciprocal buy-ask payout, then its larger payout, then ascending canonical ticker. The sealed selection uses the genuine native quote close at the cutoff. Enclosing quote bounds can rule out a rival. Seven selected spreads and 29 selected totals had at least one payout below 1.86. The uncapped rule retained them.
 
-The cutoff books supplied exact paired asks on **6,617 of 11,088 spread contracts** and **5,458 of 9,744 total contracts**. After resolving rival bounds, 79 spreads and 88 totals still lack market-wide proof. The 12:58 p.m. Pacific production run saved 57 verified files, reused all 336 fixture packets, and completed every runnable task in 25.7 seconds. Its final heartbeat recorded zero failed and zero blocked. The local replay repriced the saved forecasts and reproduced 54,598 policy rows with zero new fits. The three additional official finals and nine native settlements were independently rechecked. [Repricing and source hashes](validation-proof.json) · [Fresh final receipts](updated-final-receipts.json) · [Settled example with terms and payouts for each market](settled-examples.csv)
+The cutoff books supplied exact paired asks on **6,617 of 11,088 spread contracts** and **5,458 of 9,744 total contracts**. After resolving rival bounds, 79 spreads and 88 totals still lack market-wide proof. The 1:15 p.m. Pacific owner run verified 61/61 files, reused 336/336 fixture packets, repriced 54,598 saved-policy decisions, and completed 30/30 registered tasks with 178 weekly fits and 24,024 challenger decisions. The 336 final scores, all 1,231 fixtures, 1,680 selected or unresolved target records, and 73 matched comparisons reconcile to the production return. [Verified production receipt](production-return.json) · [Exact reciprocal asks, native lines and missing rival tickers](exact-cutoff-contracts.csv.gz). [Repricing and source hashes](validation-proof.json) · [Fresh final receipts](updated-final-receipts.json) · [Settled example with terms and payouts for each market](settled-examples.csv)
 
 ## Pregame board
 
 The December 7–14 board has **44 named winner forecasts and one NBA Cup final awaiting its teams**. All four games today have three picks. Across the eight dates, 24 fixtures have an executable winner pair and six have an executable spread and total. Each remaining row identifies its missing input. The following week has 55 team-winner forecasts and no executable native pairs.
 
-The board was issued at **1:09:53 p.m. Pacific**. Kalshi recorded winner quotes at 1:09:49, spreads at 1:09:51 and totals at 1:09:37. Of the 36 selections on the 1:00 board, 35 kept the same contract and side. Miami’s selected spread moved from +2.5 at 52¢ to +1.5 at 48¢. Across the eight dates, 11 quoted price pairs changed. The paired-score model that produced these probabilities has zero settled original issues on the current-season scorecard. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Earlier as-issued boards](pregame-history/README.md) · [Following week](following-week.md)
+The refreshed board was issued at **1:19:53 p.m. Pacific**. Native winner quotes were observed at 1:19:40, spread and total quotes at 1:19:32. The production owner had issued Miami +2.5 at 53¢ at 1:15:55. The refreshed selection was Miami +1.5 at 48¢. Both original decisions and prices appear in the issue archive. Of 135 fixture-markets on December 7–14, 36 produced executable picks. The missing inputs were 20 unlisted winners, 38 unlisted spreads, 38 unlisted totals and the unassigned Cup finalists for all three markets. The separate following-week scan overlaps on December 14, giving 89 unique fixtures across both windows. The paired-score model that produced these probabilities has zero settled original issues on the current-season scorecard. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Earlier as-issued boards](pregame-history/README.md) · [Following week](following-week.md)
 
 ## Owner release and progress
 
-The 12:58 p.m. production return completed all 336 finals and reported zero failed, blocked or deferred fixture scans. Its 25.7-second log showed the start of repricing at 0/1,680 and then advanced to the next stage. The replacement prints the five-stage plan on startup, numbers all 17 substages, and counts fixtures, market observations, validation decisions, weekly fits and files as the work happens. Each counter names its unit and remaining work. The ETA uses the pace of the current activity. The owner prints the scores and today's picks after publication. [Complete qualification terminal transcript](qualification-terminal.txt) · [Archive replay of all 36 current picks](package-checks.json)
+The 1:15 p.m. production run finished all 5 stages and 17 substages in 28 seconds, verified the 61-file return, and exited before tipoff. The 712 timing checks recovered no eligible settled results for the latest prospective issue stream. The replacement prints the five-stage plan on startup, numbers all 17 substages, and counts fixtures, market observations, validation decisions, weekly fits and files as the work happens. Each counter names its unit and remaining work. The ETA uses the pace of the current activity. The owner prints the scores and today's picks after publication. [Complete qualification terminal transcript](qualification-terminal.txt) · [Archive replay of all 36 current picks](package-checks.json)
 
 | Stage | Substages | Counts reported |
 |---|---:|---|
@@ -70,10 +74,10 @@ The 12:58 p.m. production return completed all 336 finals and reported zero fail
 
 On the owner Space, the full cold and warm tests each covered 336/336 finals and verified 61/61 return files. The cold run computed 178 weekly fits. The warm run reused every fixture, all 30 transfer tasks and all 178 fits. Each produced 24,024 decisions in 73 comparisons. The independent seven-fixture test stopped at 4/7, displayed three remaining, and resumed with four reused and three new. The JSON compatibility test and seven fixed-clock checks passed. The complete timestamped progress journal is saved locally and verified against its S3 copy. [Verified release hashes and qualification](release-qualification.json) · [Weekly fit validation](weekly-logit.md)
 
-The owner launches the versioned file on the Space. Both checksum checks print their result. The default opens the readable terminal display. Automated consumers can append `--log-format json`.
+This is the production launcher used at 1:15 p.m. on the Space. Both checksum checks print their result. The default opens the readable terminal display. Automated consumers can append `--log-format json`.
 
 ```bash
 cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' 936f4aa44ebe1653de65bf8c92ac086524f1e72e52ee5f7bbb9d12b2f5a22eac RUN_NBA_V15_78a294cc8644.sh | sha256sum --check --strict - && ./RUN_NBA_V15_78a294cc8644.sh
 ```
 
-The launcher saves the Markdown scorecard, source gaps, issue history and CSVs in the verified owner return. The dated GitHub report is published separately.
+The 1:15 p.m. production launcher saves the Markdown scorecard, source gaps, issue history and CSVs in the verified owner return. The dated GitHub report is published separately.
