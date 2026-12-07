@@ -1,6 +1,6 @@
 # FBS picks · today and the next seven days
 
-Updated 2026-12-07T02:11:56.252808+00:00. All deadlines use Pacific time.
+Updated 2026-12-07T02:20:11.707129+00:00. All deadlines use Pacific time.
 
 | Date | Game | Market | Primary pick | Model probability | Deadline (PT) | Status |
 |---|---|---|---|---:|---|---|
