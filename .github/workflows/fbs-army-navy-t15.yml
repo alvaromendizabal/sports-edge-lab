@@ -57,6 +57,9 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Publish timestamped early reads of all three native markets
         run: |
           FOLDER=docs/fbs/v14/forward/401862844/preview
@@ -69,14 +72,7 @@ jobs:
           python tools/fbs/v15/weekly_board.py
           git add -- "$FOLDER" "$FORWARD" docs/fbs/v15/forward/week.{csv,md}
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'Publish Army–Navy early winner, spread and total picks with native quote receipts'
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push origin HEAD:main; then exit 0; fi
-            sleep 3
-          done
-          exit 1
+          python tools/fbs/v15/push_forward.py 'Publish Army–Navy early winner, spread and total picks with native quote receipts'
 
   capture:
     needs: verify
@@ -88,7 +84,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 5
+          ref: main
+          fetch-depth: 0
       - name: Check the game and the actual UTC clock
         id: window
         run: |
@@ -127,14 +124,7 @@ jobs:
           python tools/fbs/v15/weekly_board.py
           git add -- "$BASE/capture" "$FORWARD" docs/fbs/v15/forward/week.{csv,md}
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'Record the Army–Navy T−15 quote capture and forecast decisions'
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push origin HEAD:main; then exit 0; fi
-            sleep 3
-          done
-          exit 1
+          python tools/fbs/v15/push_forward.py 'Record the Army–Navy T−15 quote capture and forecast decisions'
 
   settlement:
     needs: [verify, capture]
@@ -145,6 +135,9 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Grade immutable primary and challenger issues as native settlements arrive
         run: |
           BASE=docs/fbs/v14/forward/401862844
@@ -160,11 +153,4 @@ jobs:
           fi
           git add -- "$BASE/settlement"
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'Publish native Army–Navy settlements and per-policy grades'
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push origin HEAD:main; then exit 0; fi
-            sleep 3
-          done
-          exit 1
+          python tools/fbs/v15/push_forward.py 'Publish native Army–Navy settlements and per-policy grades'
