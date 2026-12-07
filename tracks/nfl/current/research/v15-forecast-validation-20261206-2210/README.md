@@ -18,6 +18,12 @@ At exactly 900 seconds before scheduled kickoff, the selector chooses one full-g
 
 [Mobile dashboard with both forecast boards](index.html)
 
+## Why changing between the model and Kalshi cannot reach 70% on these games
+
+On 67 of 192 spreads and 58 of 192 totals, the model and Kalshi picked the same losing side. Even with advance knowledge of every outcome where they disagreed, choosing the better of those two sides would yield at most **125/192 spreads** and **134/192 totals**. Each market requires 135 correct. The quarterback challenger caught 23 of the shared spread misses and 32 of the shared total misses. Switching to it wholesale also lost 36 spreads and 47 totals that both incumbents got right. This arithmetic uses settled validation games and supplies no new forecast.
+
+[Matched common misses and recoveries by each challenger](joint-error-ceiling.md)
+
 ## Picks for December 6–13
 
 The 27 games have 81 named picks under the saved score-distribution policy. For Sunday’s 12 finished games it scored **7/12 winners, 3/12 spreads and 7/12 totals**. Kalshi scored 7, 3 and 8. Eleven games use retrospective side replays. The Houston–Pittsburgh sides were issued 78.824 seconds after cutoff and before kickoff. Those Sunday records describe the timing and accuracy of that policy.
@@ -56,6 +62,8 @@ The quarterback challenger was replayed without a refit on the 62-row sample. It
 
 The new executable displays the verified best-observed records at startup. It checks the underlying fixture, quote, settlement and policy identities before reusing the prior scorecard. The earlier startup display showed the saved forecast with fallback (129 winners, 99 spreads, 100 totals). The validated file and the frozen cohort share the same source records for the strong-policy comparison.
 
-The cold and resumed checks in the existing owner Space each completed 349 registered tasks. The cold check generated six products and reused 343. The resumed check generated four and reused 345. Both required zero new estimator fits. Both reconstructed the returned files and matched the executable SHA-256 in the Space and in durable storage. A bounded Carolina–Minnesota live source request encountered a rate limit. The 15 forward games still await settlement. The owner launches the main research run.
+The final release reproduces all 62 historical grades from the verified production return and read-only exchange evidence. Three newly recognized postseason cases are recomputed from authenticated responses, with each grade compared to its previously frozen contract, probability and settlement. Seven registered historical game-markets remain blocked. A malformed clock or missing target now leaves the individual game-market unresolved while other games can still be graded. All 45 original forward picks retained their identities.
 
-[Executable digest, independent readbacks and qualification counts](release-verification.json)
+Both cold and warm checks ran in the existing SageMaker Space. The cold check completed 349 tasks, with 8 new products and 341 reused. The warm check completed 349, with 3 new and 346 reused. Both reconstructed the returned files. The package has matching Space and S3 SHA-256 **`df17416a9a256700e2431fe4e855b89c2479f71379001ba29d1b6996492d37c7`**. The owner controls the main launch.
+
+[Final executable and verification evidence](release-verification.json) · [Forward grading integrity checks](forward-input-verification.json) · [Earlier engineering qualification](release-verification-2215-baseline.json)
