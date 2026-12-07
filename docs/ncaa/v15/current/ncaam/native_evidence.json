@@ -17,7 +17,7 @@
       "quote_received_at": "2026-12-07T00:08:40.378432Z",
       "schedule_published_at": "2026-12-03T19:11:44.369205Z",
       "certificate_status": "exhaustive_open_menu_and_non_dominating_bounds",
-      "target_seal": null,
+      "target_seal": "cf3cdbb7795d69303493b39e1cd47eb40f2ed71ffe9bb8a84a13b14feb1ffd26",
       "certified": true,
       "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1"
     },
@@ -37,7 +37,7 @@
       "quote_received_at": "2026-12-07T05:29:48.811842Z",
       "schedule_published_at": "2026-11-02T07:55:36Z",
       "certificate_status": "selected",
-      "target_seal": null,
+      "target_seal": "cc03078eb9be441c17e02aff7d508c77ab11f02a37f3ba93c968d5cc9c3d94b7",
       "certified": true,
       "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1"
     }

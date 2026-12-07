@@ -69,5 +69,15 @@
     "ncaam-2026-12-19.json": "09b4f736107663333a7027a22ee1a5231e0e6a6a770975237364c4c6cef5b8c3",
     "ncaam-2026-12-20.json": "ab2b2478b9ffeff93aedd19805be9684f0e7186ddcc7fcb396a662f003f97208",
     "ncaam-2026-12-21.json": "313f33ffdccab30439c48987cc6d0c21ad3f3f2db0afe2952b634135816c5db8"
+  },
+  "winner_price_recheck": {
+    "fixture": "ncaam:ncaa:contest:6654925",
+    "rechecked_at": "2026-12-07T20:28:01+00:00",
+    "quote_utc": "2026-12-07T20:27:29+00:00",
+    "received_at": "2026-12-07T20:27:29.798Z",
+    "native_sha256": "522423ebdcdf9643f26996fece1d8bf81e3ccb8d43698ea308e973f55fd89859",
+    "pick": "Hawaii",
+    "executable_offer": false,
+    "reason": "HAW YES and UHH NO each had zero depth at the reported $1 ask. The executable side at $0.01 represents Hawaii Hilo."
   }
 }
