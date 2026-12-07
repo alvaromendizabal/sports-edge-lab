@@ -1,9 +1,9 @@
 <!-- NCAA_V15_CURRENT -->
-## NCAA basketball · 2026–27 validation and picks
+## NCAA basketball · December 7 validation and picks
 
-[Shared scorecard](docs/ncaa/v15/current/README.md) · [Men’s winners, spreads, totals and daily boards](docs/ncaa/v15/current/ncaam/README.md) · [Women’s winners, spreads, totals and daily boards](docs/ncaa/v15/current/ncaaw/README.md) · [Historical validation](docs/ncaa/v15/current/historical.md)
+Both Division I ledgers and the December 7–14 Pacific boards are published. Men have 1,995 finals across 6,086 announced fixtures. Women have 1,948 finals across 5,786 announced fixtures. The scorecard reports exact T−15 validation and matched Kalshi controls. The upcoming board dates each available pick and price.
 
-The December 6 V15 return covers 6,085 announced men’s fixtures and 5,785 women’s fixtures. Each competition reports saved pregame forecasts, chronological validation, shorter-payout controls and source gaps. Each market retains its own denominator and original issue clocks.
+[Shared scorecard](docs/ncaa/v15/current/README.md) · [Men’s picks](docs/ncaa/v15/current/ncaam/board-2026-12-07.md) · [Women’s picks](docs/ncaa/v15/current/ncaaw/board-2026-12-07.md) · [Weekly transfer test](docs/ncaa/v15/research/2026-12-07/README.md)
 <!-- /NCAA_V15_CURRENT -->
 
 <!-- FBS_V15_VALIDATION -->

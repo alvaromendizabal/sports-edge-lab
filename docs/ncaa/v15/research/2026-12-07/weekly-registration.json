@@ -1,0 +1,46 @@
+{
+  "experiment_id": "NCAA_V15_EARLIER_SETTLED_WEEKLY_R1",
+  "parent_experiment": "V15_TRANSFER_FBS_TO_NFL_EARLIER_WEEK_20261206",
+  "registration_utc": "2026-12-07 20:15:35 UTC",
+  "origin": "FBS and NFL earlier-settled weekly selection",
+  "receivers": [
+    "NCAAM",
+    "NCAAW"
+  ],
+  "season": "2026-27",
+  "scope": "Independent retrospective validation replay. Current-season method design exposed. No independently issued prediction or canonical promotion.",
+  "markets": [
+    "spread",
+    "total"
+  ],
+  "populations": [
+    "certified",
+    "observed"
+  ],
+  "sources": "Frozen native V15 contract, official-checked settlement, recovered pregame score or earlier-date score replay, shorter-payout control on identical rows. Preserve actual clocks.",
+  "rule": "For each Monday-Sunday Pacific held week, freeze once at Monday 00:00 Pacific using only targets whose original cutoff and evidenced native settlement time are both strictly before freeze time. A row lacking a supported settlement clock cannot train a subsequent week. Rank alternatives on identical complete past rows by number correct, then stable policy order below. Require 20 previous rows or use fixed control. For each held game score the frozen policy on the selected binary, using fixed market fallback if its forecast is missing. Aggregate each competition, market and evidence population independently. Where a settlement is ultimately verified the row can be graded even if its settlement time is missing from the lookback.",
+  "policy_order": [
+    "T15_shorter_native",
+    "issued_else_market",
+    "frozen_residual_else_market",
+    "score5_else_market"
+  ],
+  "comparator": "Fixed native shorter gross purchase-ask payout. Exact ties choose native NO.",
+  "trial_count": 1,
+  "hyperparameters": {
+    "minimum_prior_rows": 20,
+    "selection_period": "Pacific calendar week"
+  },
+  "metrics": [
+    "correct/graded",
+    "95% Wilson interval",
+    "direct/fallback",
+    "both correct",
+    "both wrong",
+    "strategy only",
+    "control only",
+    "additional correct for 70%",
+    "weekly training cutoff and sample"
+  ],
+  "training": "No refits, tuning or pooled competitions. Registered parameters identical in both receivers. Historical two-season selection remains subject to verified native market coverage."
+}
