@@ -1,0 +1,105 @@
+V164 qualification restart · selected progress updates from each substage
+
+Stage 1/6  Recover the verified owner   ·   Step 1/3  Startup
+    ··········  0/1 startup  ·  1 left  ·  0 new / 0 reused
+    ██████████  1/1 startup  ·  0 left  ·  1 new / 0 reused
+
+Stage 1/6  Recover the verified owner   ·   Step 2/3  Verify production, preserved recovery and newest execution
+    ··········  0/4 owner checks  ·  4 left  ·  0 new / 0 reused
+    █████·····  2/4 owner checks  ·  2 left  ·  0 new / 2 reused  ·  ETA 3s
+    ██████████  4/4 owner checks  ·  0 left  ·  0 new / 4 reused
+
+Stage 1/6  Recover the verified owner   ·   Step 3/3  Restore indexed scientific and source checkpoints
+    ··········  0/79 journal groups  ·  79 left  ·  0 new / 0 reused
+    ████······  39/79 journal groups  ·  40 left  ·  0 new / 39 reused  ·  ETA 5s
+    ██████████  79/79 journal groups  ·  0 left  ·  0 new / 79 reused
+
+Stage 2/6  Update fixtures and issue pregame picks   ·   Step 1/4  Refresh the census and reconcile schedule vintages
+    ··········  0/2 schedule steps  ·  2 left  ·  0 new / 0 reused
+    █████·····  1/2 schedule steps  ·  1 left  ·  1 new / 0 reused
+    ██████████  2/2 schedule steps  ·  0 left  ·  1 new / 1 reused
+
+Stage 2/6  Update fixtures and issue pregame picks   ·   Step 2/4  Recover earlier as-issued forecasts and source clocks
+    ··········  0/2 issue sources  ·  2 left  ·  0 new / 0 reused
+    █████·····  1/2 issue sources  ·  1 left  ·  1 new / 0 reused
+    ██████████  2/2 issue sources  ·  0 left  ·  2 new / 0 reused
+
+Stage 2/6  Update fixtures and issue pregame picks   ·   Step 3/4  Refresh latest pregame winner, spread and total
+    ··········  0/3 native markets  ·  3 left  ·  0 new / 0 reused
+    ██████····  2/3 native markets  ·  1 left  ·  2 new / 0 reused  ·  Navy at Army · spread
+    ██████████  3/3 native markets  ·  0 left  ·  3 new / 0 reused
+
+Stage 2/6  Update fixtures and issue pregame picks   ·   Step 4/4  Publish the dated pregame board before historical comparisons
+    ··········  0/1 pregame boards  ·  1 left  ·  0 new / 0 reused
+    ██████████  1/1 pregame boards  ·  0 left  ·  1 new / 0 reused
+
+Stage 3/6  Recover exact-cutoff evidence   ·   Step 1/4  Recover missing native asks and prelisting proof on individually verified native menus
+    ··········  0/1,375 fixture markets  ·  1,375 left  ·  0 new / 0 reused
+    ██········  343/1,375 fixture markets  ·  1,032 left  ·  0 new / 343 reused  ·  3/4 workers  ·  1029 queued
+    ████······  687/1,375 fixture markets  ·  688 left  ·  0 new / 687 reused  ·  2/4 workers  ·  686 queued
+
+Stage 3/6  Recover exact-cutoff evidence   ·   Step 2/4  Check native batch candles at every qualified cutoff
+    ··········  0/412 native requests  ·  412 left  ·  0 new / 0 reused
+    █████·····  206/412 native requests  ·  206 left  ·  0 new / 206 reused  ·  2/4 workers  ·  204 queued
+    ██████████  412/412 native requests  ·  0 left  ·  0 new / 412 reused  ·  1/4 workers  ·  0 queued
+
+Stage 3/6  Recover exact-cutoff evidence   ·   Step 3/4  Authenticate rival price-bound receipts
+    ··········  0/630 source receipts  ·  630 left  ·  0 new / 0 reused  ·  1/4 workers  ·  629 queued
+    █████·····  315/630 source receipts  ·  315 left  ·  0 new / 315 reused  ·  1/4 workers  ·  314 queued
+    ██████████  630/630 source receipts  ·  0 left  ·  0 new / 630 reused
+
+Stage 3/6  Recover exact-cutoff evidence   ·   Step 4/4  Reseal changed targets and measure exact-cutoff coverage
+    ··········  0/1 target ledgers  ·  1 left  ·  0 new / 0 reused
+    ██████████  1/1 target ledgers  ·  0 left  ·  0 new / 1 reused
+
+Stage 4/6  Validate on held games   ·   Step 1/5  Reprice saved football forecasts on changed targets and validate independent registered transfers
+    ··········  0/5 research families  ·  5 left  ·  0 new / 0 reused
+    ████······  2/5 research families  ·  3 left  ·  0 new / 2 reused  ·  Football score models
+    ██████████  5/5 research families  ·  0 left  ·  0 new / 5 reused
+
+Stage 4/6  Validate on held games   ·   Step 2/5  Validate paired feature removals on earlier-settled weeks
+    ··········  0/76 feature removals  ·  76 left  ·  0 new / 0 reused
+    █████·····  38/76 feature removals  ·  38 left  ·  0 new / 38 reused  ·  2/4 workers  ·  36 queued
+    ██████████  76/76 feature removals  ·  0 left  ·  0 new / 76 reused
+
+Stage 4/6  Validate on held games   ·   Step 3/5  Evaluate registered held-week football score distributions
+    ··········  0/110 score distributions  ·  110 left  ·  0 new / 0 reused
+    █████·····  55/110 score distributions  ·  55 left  ·  0 new / 55 reused  ·  1/4 workers  ·  54 queued
+    ██████████  110/110 score distributions  ·  0 left  ·  0 new / 110 reused
+
+Stage 4/6  Validate on held games   ·   Step 4/5  Reprice 1,485 historical spread policies and validate six archive ensembles
+    ··········  0/7 archive comparisons  ·  7 left  ·  0 new / 0 reused
+    ████······  3/7 archive comparisons  ·  4 left  ·  0 new / 3 reused  ·  2/4 workers  ·  2 queued
+    ██████████  7/7 archive comparisons  ·  0 left  ·  0 new / 7 reused
+
+Stage 4/6  Validate on held games   ·   Step 5/5  Validate weekly policies across the recovered historical model families
+    ··········  0/20 archived forecast policies  ·  20 left  ·  0 new / 0 reused
+    █████·····  10/20 archived forecast policies  ·  10 left  ·  0 new / 10 reused
+    ██████████  20/20 archived forecast policies  ·  0 left  ·  0 new / 20 reused
+
+Stage 5/6  Build and archive the verified return   ·   Step 1/4  Publish validation scorecards, matched controls, every fixture and dated picks
+    ··········  0/1 reports  ·  1 left  ·  0 new / 0 reused
+    ██████████  1/1 reports  ·  0 left  ·  1 new / 0 reused
+
+Stage 5/6  Build and archive the verified return   ·   Step 2/4  Archive content-addressed private return parts
+    ··········  0/1 return parts  ·  1 left  ·  0 new / 0 reused
+    ██████████  1/1 return parts  ·  0 left  ·  1 new / 0 reused
+
+Stage 5/6  Build and archive the verified return   ·   Step 3/4  Reconstruct and verify private files from durable parts
+    ··········  0/76 private files  ·  76 left  ·  0 new / 0 reused
+    █████·····  38/76 private files  ·  38 left  ·  0 new / 38 reused
+    ██████████  76/76 private files  ·  0 left  ·  0 new / 76 reused
+
+Stage 5/6  Build and archive the verified return   ·   Step 4/4  Verify every published board file against the durable bundle
+    ··········  0/52 public files  ·  52 left  ·  0 new / 0 reused
+    █████·····  26/52 public files  ·  26 left  ·  0 new / 26 reused
+    ██████████  52/52 public files  ·  0 left  ·  0 new / 52 reused
+
+Stage 6/6  Verify publication and exit   ·   Step 1/1  Verify the S3 return and GitHub publication disposition
+    ··········  0/4 receipt checks  ·  4 left  ·  0 new / 0 reused
+    █████·····  2/4 receipt checks  ·  2 left  ·  0 new / 2 reused
+    ██████████  4/4 receipt checks  ·  0 left  ·  2 new / 2 reused
+
+Native HTTP batches verified 412/412  ·  0 requests failed  ·  0 contracts without a response
+
+FINISHED_VERIFIED  ·  21/21 substages complete  ·  33s elapsed

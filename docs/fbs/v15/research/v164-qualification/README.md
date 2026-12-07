@@ -6,6 +6,8 @@ V163 is the newest completed production owner. V164 passed a cold interruption a
 
 The owner reported 21 substages. The longest interval between progress records was 4.5 seconds. The interrupted cold qualification took 42.7 seconds. The resumed pass took 33.3 seconds. All 27 journal groups were recovered. The competing-owner lock returned 73. The worker, wall-time and compute-budget rejection tests each returned 2. Space and S3 package bytes matched.
 
+[See the terminal output for all 21 substages.](terminal-example.txt)
+
 ## Fixed model on the completed 2026 fixtures
 
 | Market | Proof | Model correct / graded | Matched model / Kalshi (games) | Unresolved | Additional correct for 70% |
