@@ -1,0 +1,72 @@
+{
+  "board_clock": "2026-12-07T20:19:18.495046Z",
+  "source_sha256": "499d6e1da9c7946fdc84782f43cdd8e1fa6b927f6b46bc7247b515c0a314e7dd",
+  "fixtures": 5786,
+  "completed": 1948,
+  "status_counts": {
+    "winner: frozen": 3,
+    "spread: frozen": 3,
+    "total: frozen": 3,
+    "winner: latest priced pregame": 78,
+    "spread: latest priced pregame": 15,
+    "total: latest priced pregame": 16,
+    "winner: saved winner projection; native price unavailable": 494,
+    "spread: missing input": 557,
+    "total: missing input": 556
+  },
+  "week_fixtures": 279,
+  "next_week_fixtures": 314,
+  "main_week_counts": {
+    "winner": {
+      "frozen": 3,
+      "latest priced pregame": 78,
+      "saved winner projection; native price unavailable": 198
+    },
+    "spread": {
+      "frozen": 3,
+      "latest priced pregame": 15,
+      "missing input": 261
+    },
+    "total": {
+      "frozen": 3,
+      "latest priced pregame": 16,
+      "missing input": 260
+    }
+  },
+  "by_date": {
+    "2026-12-07": 18,
+    "2026-12-08": 25,
+    "2026-12-09": 44,
+    "2026-12-10": 28,
+    "2026-12-11": 14,
+    "2026-12-12": 50,
+    "2026-12-13": 82,
+    "2026-12-14": 18,
+    "2026-12-15": 32,
+    "2026-12-16": 46,
+    "2026-12-17": 35,
+    "2026-12-18": 29,
+    "2026-12-19": 78,
+    "2026-12-20": 76
+  },
+  "quotes": {
+    "GAME": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNCAAWBGAME&status=open&limit=200&with_nested_markets=true",
+      "sha256": "21b9d690113eeeb0eaf3cc7c8cca870f19fccbeafec7ba91ca50e4cee8dc0ae2",
+      "date": "Mon, 07 Dec 2026 20:14:43 GMT",
+      "received": "2026-12-07T20:14:43.950Z"
+    },
+    "SPREAD": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNCAAWBSPREAD&status=open&limit=200&with_nested_markets=true",
+      "sha256": "1544c277e4c8996db7e4c7e2f97850bb115959fc86e2730747cb6b4378f15bbd",
+      "date": "Mon, 07 Dec 2026 20:14:43 GMT",
+      "received": "2026-12-07T20:14:43.930Z"
+    },
+    "TOTAL": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNCAAWBTOTAL&status=open&limit=200&with_nested_markets=true",
+      "sha256": "3f20b9d47fe0420e0a2823a894ddd1aa71d03cc4f2ff5998ad51ae4950764141",
+      "date": "Mon, 07 Dec 2026 20:14:43 GMT",
+      "received": "2026-12-07T20:14:43.909Z"
+    }
+  }
+}
