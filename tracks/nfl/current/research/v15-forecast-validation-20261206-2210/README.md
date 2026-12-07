@@ -1,5 +1,7 @@
 # NFL held-out validation and upcoming picks
 
+[Later validation and 10:44 p.m. weekly picks](../v15-validation-20261206-2244/README.md)
+
 **192 NFL games had finished as of Sunday, December 6.** On those games the strongest observed spread policy got 106 right and the strongest total policy got 107 right. Their respective Kalshi controls got 99 and 101 right on exactly the same contracts. The 70% threshold is 135 correct in each market. Selecting these leaders after reviewing the season exposes their 2026 records to selection.
 
 | Market and line evidence | Model correct / graded | Model accuracy (95% Wilson) | Matched Kalshi | Model only / Kalshi only right | More correct for 70% |

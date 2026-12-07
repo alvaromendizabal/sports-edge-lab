@@ -26,6 +26,8 @@ The saved original score-distribution evaluation with the registered market fall
 
 [Team correction](team-validation.csv) · [Compact portfolio](compact-validation.csv) · [Earlier-week score histories](transfer-validation.csv) · [Original forecasts and controls](season-dynamic-validation.csv) · [Football score and rest forecasts](season-score-validation.csv) · [Prior-season efficiency](epa-validation.csv)
 
+The score-and-rest comparison now counts all 192 completed fixtures, including Houston–Pittsburgh. Its original schedule input listed 191 finals. The later reconciled fixture ledger supplies the 192nd. All five 2026 rows retain their original matched grades and decisions. [Original scorecard](https://github.com/alvaromendizabal/sports-edge-lab/blob/e207bfb4ad3e06e855445408aeab02753009df7a/tracks/nfl/current/research/v15-validation-192-20261206/season-score-validation.csv)
+
 ## What changed on the 192nd game
 
 The 5:05 p.m. Pacific cutoff selected Houston −1.5 against Pittsburgh +1.5 (gross payouts 1.96×/2.00×), and Over/Under 35.5 (1.89×/2.08×). The shorter payout took Houston to win, Houston −1.5 and Over 35.5. All three missed. The saved distribution also picked those three sides. Its score forecast existed by 11:54:59 a.m., but its contract-specific decisions were recorded 78.824 seconds after T−15 and before kickoff. They qualify as late pregame side decisions. Replaying the team correction on the same spread gives Pittsburgh +1.5 at approximately 55.7%. Each policy has a separate record.

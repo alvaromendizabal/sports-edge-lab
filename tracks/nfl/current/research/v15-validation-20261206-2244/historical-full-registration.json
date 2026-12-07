@@ -1,0 +1,21 @@
+{
+  "panel_sha256": "c40a330d96a868816e5590769d695e867f5471f27f5e0c1ec89004a1d7fcaf54",
+  "source_archive_sha256": "10c379c3c9fd8670fa2bb46b01e8448fad3f8ad8a013825ddd14d0b5721b7f4e",
+  "registered_market_rows": 855,
+  "registered_2025_fixtures": 285,
+  "registered_original_fixtures": 23,
+  "registered_additional_fixtures": 262,
+  "original_registration_market_rows": 69,
+  "additional_registration_market_rows": 786,
+  "clock_conflicts": [
+    "2025_19_HOU_PIT",
+    "2025_19_LAC_NE"
+  ],
+  "outcomes": {
+    "HELDOUT_DIRECT_GRADED": 66,
+    "HISTORICAL_EVIDENCE_UNRESOLVED": 4,
+    "PENDING_NATIVE_SOURCE": 779,
+    "PRIOR_KICKOFF_SCHEDULE_WITNESS_MISSING": 6
+  },
+  "published_census_sha256": "2d3ff8c955b5427c2e6b8193f8259d58fe8e6a7e3179690e5bc7b5f50a77aad7"
+}

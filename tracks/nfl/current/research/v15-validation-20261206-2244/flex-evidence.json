@@ -1,0 +1,17 @@
+{
+  "scope": "bounded replay; 2025 held out; 2024 training recipe; no new fits",
+  "prior_graded": 62,
+  "registered": 69,
+  "now_graded": 65,
+  "blocked": 4,
+  "restored_earlier_grades": 62,
+  "source_receipts": 38,
+  "official_release_url": "https://media.nfl.com/news-and-releases/nfl-media0/week-18-schedule--panthers-buccaneers-and-seahawks-49ers-in---sa",
+  "official_release_sha": "5de99dcf5b8f73ba05b46e7a0fde6af37df4adb42b1be71e0f11f3547558ce3b",
+  "pre_cutoff_schedule_sha": "afcd703d220e14f3847064ac6d61c1ad87a8ea5110f1310690c5dbe2536ce45e",
+  "schedule_issue_utc": "2026-01-02T23:45:15.000Z",
+  "kickoff_utc": "2026-01-03T21:30:00+00:00",
+  "revised_cutoff_utc": "2026-01-03T21:15:00+00:00",
+  "term_and_clock_mutations_rejected": 18,
+  "grade_csv_sha256": "c9fe49b4d29a7523dda159bce3173b6bfeb86485df911c6f86da3f2ed07d40d4"
+}

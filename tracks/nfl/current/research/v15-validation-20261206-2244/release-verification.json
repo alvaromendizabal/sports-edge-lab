@@ -1,0 +1,97 @@
+{
+  "package": "NFL_V15_T15_THREE_MARKET_327a7914cb58.pyz",
+  "sha256": "327a7914cb58b80eb796b1fae0d6b2f427e179ce9f431cec8d0866666defb883",
+  "s3_sha256": "327a7914cb58b80eb796b1fae0d6b2f427e179ce9f431cec8d0866666defb883",
+  "bytes": 3929847,
+  "verified_utc": "2026-12-07T06:57:48.017394+00:00",
+  "private_receipt_sha256": "463f9ac3014326072cdb024f0559531f64f91f8486b18477e6ba395ab77e90db",
+  "owner_main_launched": false,
+  "scopes": [
+    "isolated NFL qualification"
+  ],
+  "scores": [
+    {
+      "market": "spread",
+      "population": "best observed",
+      "n": 192,
+      "correct": 106,
+      "kalshi": 99,
+      "direct": 128,
+      "fallback": 64
+    },
+    {
+      "market": "spread",
+      "population": "proven market-wide best",
+      "n": 178,
+      "correct": 97,
+      "kalshi": 91,
+      "direct": 121,
+      "fallback": 57
+    },
+    {
+      "market": "total",
+      "population": "best observed",
+      "n": 192,
+      "correct": 107,
+      "kalshi": 101,
+      "direct": 128,
+      "fallback": 64
+    },
+    {
+      "market": "total",
+      "population": "proven market-wide best",
+      "n": 175,
+      "correct": 96,
+      "kalshi": 89,
+      "direct": 118,
+      "fallback": 57
+    },
+    {
+      "market": "winner",
+      "population": "verified winner",
+      "n": 191,
+      "correct": 132,
+      "kalshi": 129,
+      "direct": 127,
+      "fallback": 64
+    }
+  ],
+  "qualification": [
+    {
+      "mode": "cold",
+      "run_id": "20261207T065322Z-8dea3e0ecc",
+      "tasks": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 352,
+        "failed": 0,
+        "new": 12,
+        "reused": 340,
+        "tasks": 352
+      },
+      "new_estimator_fits": 0,
+      "verified_return_members": 2229,
+      "return_sha256": "beecb1ae6dc8561e1429d9ac991ea7f7b842e92991af886c6c1a94e9e09b839a",
+      "week_board_games": 27,
+      "production_pointer_unchanged_sha256": "b01a9aaa84f70e96819ecb2eb63e5c4dd65904736006106fe65d6e07ec28afc6"
+    },
+    {
+      "mode": "warm",
+      "run_id": "20261207T065613Z-86e85d0145",
+      "tasks": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 352,
+        "failed": 0,
+        "new": 3,
+        "reused": 349,
+        "tasks": 352
+      },
+      "new_estimator_fits": 0,
+      "verified_return_members": 2231,
+      "return_sha256": "2ed2b55ad521f0eff911b2ca1ef6f692956cf43091e0420a7f70b74e017287a4",
+      "week_board_games": 27,
+      "production_pointer_unchanged_sha256": "b01a9aaa84f70e96819ecb2eb63e5c4dd65904736006106fe65d6e07ec28afc6"
+    }
+  ]
+}
