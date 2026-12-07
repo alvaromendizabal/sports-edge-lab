@@ -1,3 +1,5 @@
+[Current 192-final validation and weekly picks](../v15-validation-192-20261206/README.md)
+
 # NFL · T−15 validation and upcoming picks
 
 **December 6, 7:06 p.m. Pacific.** The expanded owner run finished and the board was refreshed. [Latest matched results](../v15-validation-191-20261206/README.md) · [Current picks](../v15-validation-191-20261206/weekly-picks.md)

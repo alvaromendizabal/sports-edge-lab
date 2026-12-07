@@ -1,0 +1,57 @@
+{
+  "target": "V15 T\u221215 best lower reciprocal-ask payout for spreads and totals; every verified winner",
+  "package": "NFL_V15_T15_THREE_MARKET_694ff9d80c08.pyz",
+  "package_sha256": "694ff9d80c086150b13f216e0c0e2f6195893f443a08ebdf9e52be73013a86c9",
+  "package_bytes": 3485282,
+  "space_and_durable_bytes_verified_utc": "2026-12-07T05:46:23.105669+00:00",
+  "private_qualification_receipt_sha256": "70d10214a8bfe039326221655ecf12b166683dd366373ee517b163d9e00a1795",
+  "research_run_started": false,
+  "week_board_games": 27,
+  "fixtures_final": 192,
+  "qualification": [
+    {
+      "mode": "cold",
+      "run_id": "20261207T054217Z-b26ea4c92e",
+      "scientific_tasks": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 341,
+        "failed": 0,
+        "new": 5,
+        "reused": 336,
+        "tasks": 341
+      },
+      "new_estimator_fits": 0,
+      "verified_return_members": 1293,
+      "verified_return_sha256": "4a471c6317ed4d6241a392f6461afa69f422d306ace4702ae8e5198dd3d944b9",
+      "new_inference_rows": 117,
+      "restored_pipeline_new_inferences": 9,
+      "houston_verified_grades": 5
+    },
+    {
+      "mode": "warm",
+      "run_id": "20261207T054430Z-3c35ebb688",
+      "scientific_tasks": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 341,
+        "failed": 0,
+        "new": 2,
+        "reused": 339,
+        "tasks": 341
+      },
+      "new_estimator_fits": 0,
+      "verified_return_members": 1295,
+      "verified_return_sha256": "1dfb2b560d784b3e1170674fe1a0deefa1791352373700b1c82f26c72837becb",
+      "new_inference_rows": 0,
+      "restored_pipeline_new_inferences": 0,
+      "houston_verified_grades": 5
+    }
+  ],
+  "production_preparation": {
+    "prior_owner_unchanged": true,
+    "checked_checkpoints": 1032,
+    "newly_staged_checkpoints": 19,
+    "native_evidence_and_model_outputs_reused": "88406e4b07c4965b3a363d58ea60d9cb7ed1a5308a3901bdb9ec4a26d3552e5b"
+  }
+}

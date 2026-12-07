@@ -1,11 +1,9 @@
 <!-- NFL_V14_CURRENT -->
 ## NFL · 2026 Kalshi validation and upcoming picks
 
-[Season-to-date validation](research/v15-validation-191-20261206/README.md) · [Fixture coverage](research/v15-validation-191-20261206/season-fixtures.csv) · [Picks and T−15 deadlines](research/v15-validation-191-20261206/weekly-picks.md)
+Through 192 finals on December 6, the best observed held-out records are **132/191 winners, 106/192 spreads and 107/192 totals**. Kalshi scored 129/191, 99/192 and 101/192 on the same contracts. The spread and total lines were proven best across the full menu in 178 and 175 games. No policy has established a prospective 70% spread or total record.
 
-Through December 6, the best observed held-out model results among the reported variants were **132/190 winners, 105/191 spreads and 106/191 totals**. The matched Kalshi decisions scored 129/190, 99/191 and 101/191. Different policies led each market. The policy chosen each week from the expanded trained-model search scored 122/190, 91/191 and 94/191. All 191 finals had a paired spread and total. The best available line was proven across the whole menu for 177 spreads and 174 totals.
-
-[Earlier target studies and owner results at the preceding revision](https://github.com/alvaromendizabal/sports-edge-lab/blob/b678307d3b5a1e44d17453da9ccb5ef3da6a2753/tracks/nfl/current/README.md)
+[Validation and paired comparisons](research/v15-validation-192-20261206/README.md) · [All games and coverage](research/v15-validation-192-20261206/season-fixtures.csv) · [Weekly picks and deadlines](research/v15-validation-192-20261206/weekly-picks.md) · [Prior 191-final report](research/v15-validation-191-20261206/README.md)
 <!-- END_NFL_V14_CURRENT -->
 
 ## Earlier releases
