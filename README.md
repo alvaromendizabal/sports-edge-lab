@@ -9,7 +9,7 @@ The December 6 V15 return covers 6,085 announced men’s fixtures and 5,785 wome
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-As of December 06, 09:00 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 10:38 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
 |---|---:|---:|---:|---:|
