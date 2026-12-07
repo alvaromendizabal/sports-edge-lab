@@ -1,18 +1,12 @@
 # Latest verified FBS production run
 
-V165 published its verified production board for 2026-12-07T23:22:48.782136+00:00. The public return contains 66 checked files.
+V166 published its verified production board for 2026-12-07T23:43:40.866760+00:00. The public return contains 73 checked files.
 
 | Production evidence | Value |
 |---|---|
-| Owner run | `20261207T232210749817Z-20566bfb` |
-| Executable SHA-256 | `4c0fa5bad9dcdf6e475a3e9febc435f85dde115c8f5f906c10732f62617f47f3` |
-| Production manifest SHA-256 | `36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487` |
-| Public board SHA-256 | `f8d43f589c388d8a9f52f4486fd7c545598349cea4e1bfe77604b84922f1af35` |
+| Owner run | `20261207T234316752093Z-f86ec9ce` |
+| Executable SHA-256 | `a9859b03a97ab963cc381a51ab910612e20052122dba990e5ae389a40e79123d` |
+| Production manifest SHA-256 | `dba15a616efa664e0430037c36164d0df27f6d5116af80f4ad680785a44b166a` |
+| Public board SHA-256 | `cfbbe1e3ca26f18b3b86df882399adae9b7d23955a397f79db49144f52391a6a` |
 
-[Immutable production export](owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/README.md) · [All public file digests](current/sync-receipt.json) · [Model and Kalshi scorecards](current/README.md) · [Full season](current/season.csv) · [Rolling picks](forward/week.md) · [All upcoming markets](current/all-upcoming.csv) · [V156–V158 recovery](../v14/owner-status.md)
-
-The owner completed all 25 substages, reconstructed 92/92 private files and verified 66/66 public files. [Public board bundle](owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/board.zip) · [Receipt and all member digests](owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/public-board.json) · [Post-production pregame refresh at 3:27 p.m. PST](forward/pregame-20261207T232744Z-4247883f/README.md).
-
-[V166 historical family validation, per-game choices and expanded winner control](research/v166-validation/README.md)
-
-[V166 qualified package, guarded launch and verified stage counts](research/v166-qualification/README.md)
+[Immutable production export](owner-runs/dba15a616efa664e0430037c36164d0df27f6d5116af80f4ad680785a44b166a/README.md) · [All public file digests](current/sync-receipt.json) · [Model and Kalshi scorecards](current/README.md) · [Full season](current/season.csv) · [Rolling picks](forward/week.md) · [All upcoming markets](current/all-upcoming.csv) · [V156–V158 recovery](../v14/owner-status.md)

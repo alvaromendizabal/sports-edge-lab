@@ -3,7 +3,7 @@
 
 [Latest verified owner export](v15/owner-runs/README.md) · [Rolling pregame board](v15/forward/week.md)
 
-As of December 07, 03:22 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 03:43 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
 |---|---:|---:|---:|---:|
@@ -19,7 +19,7 @@ No FBS-involved game is scheduled for 2026-12-07.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge · owner package qualification |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge |
 
 **Highest comparable 2026 validation scores**. Rankings used 2026 outcomes.
 
@@ -27,7 +27,7 @@ No FBS-involved game is scheduled for 2026-12-07.
 |---|---:|---:|---:|
 | Winner | 704/901 | 592–593 / 591 | 780 |
 | Spread | 354/658 | 354 / 331 | 658 |
-| Total | 312/606 | 312 / 300 | 606 |
+| Total | 336/606 | 336 / 300 | 606 |
 
 [Production comparison and direct/fallback coverage](v15/current/README.md) · [Full upcoming season](v15/forward/postseason-20261207/README.md)
 
@@ -37,17 +37,7 @@ No FBS-involved game is scheduled for 2026-12-07.
 - Spread · 328/658 (49.8%). Matched model 328/658, Kalshi 331/658.
 - Total · 302/606 (49.8%). Matched model 302/606, Kalshi 300/606.
 
-**V166 qualification validation** · [Updated coverage, scorecards and native proof](v15/research/v166-qualification/README.md)
-
-| Market | Fixed model | Matched model / Kalshi | Unresolved finals |
-|---|---:|---:|---:|
-| Winner | 670/901 | 558 / 591 (780 games) | 0 |
-| Spread | 330/658 | 330 / 331 (658 games) | 243 |
-| Total | 284/606 | 284 / 300 (606 games) | 295 |
-
 [Production feature-removal comparisons](v15/current/held-week-ablations.json) · 76 of 76 completed on held weeks. The last recorded comparison computed 0 and reused 76.
-
-[December 7 held-week classifier study](v15/research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
 
 [Held-week tests, uncertainty and transfer results](v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](v15/owner-runs/README.md) · [Season scorecards](v15/current/README.md) · [Every fixture](v15/current/season.csv) · [Forward issues](v15/forward/week.csv) · [Proof and coverage gaps](v15/current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
