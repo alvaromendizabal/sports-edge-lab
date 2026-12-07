@@ -1,0 +1,28 @@
+{
+  "id": "NBA_V15_WEEKLY_MARKET_OFFSET_LOGIT_R1",
+  "parent_id": "FBS_V15_EARLIER_SETTLED_LOGIT_PANEL_R1",
+  "receiver": "NBA",
+  "registered_at_utc": "2026-12-07T21:01:16.356561+00:00",
+  "trials": 1,
+  "methods": [
+    "weekly_market_offset_logit"
+  ],
+  "objective": "Can an earlier-settled NBA-specific residual correction to the quoted probability improve the shorter-payout side on unchanged native T−15 contracts?",
+  "population": "Earlier-season held-out 2024–25 and 2025–26; locked-game chronological replay for 2026–27 in selection-exposed research. Compare all paired, settled winner contracts and spread/total on observed and certified populations separately, including playoffs. No independent issues for this method.",
+  "features": "Pregame normalized native YES buy ask as fixed logit offset. Three residual features: raw histogram gradient-boosting CDF logit minus market logit; raw ridge CDF logit minus market logit; and market logit. Clamp model/market probabilities only for logarithms to [0.01,0.99]. Fixed model anchors use the signed home-minus-away margin for winner/spread and combined-score CDF for total; use fold-specific raw probabilities on exact selected contracts. No team lookup by final outcome.",
+  "freeze": "Separate season and target. Freeze before the earliest scheduled T−15 in each Pacific ISO week. Fit once per held week on common direct forecasts whose native settlement time AND forecast deadline both strictly precede freeze. Include earlier validation-season rows of the same evidence level, omit all subsequent games. Do not transfer outcomes between lanes. All predictions remain retrospective.",
+  "fit": "A fixed ridge-logit offset with a constant correction and three standardized features. Scale on the eligible training rows only. Objective sum of Bernoulli negative log likelihood plus 20/2 times squared coefficients, including intercept. Use zero if no variability in a feature, initialize zero, float64 damped Newton, at most 60 iterations, gradient tolerance 1e-7. No grid. At least 32 completely qualified earlier training grades, two native outcome classes, and both direct forecast probabilities required. Otherwise use the fixed shorter-payout control. Forced YES if corrected probability strictly exceeds 0.5, otherwise NO.",
+  "anchor_models": {
+    "margin": [
+      "raw histogram gradient boosting",
+      "raw ridge"
+    ],
+    "total": [
+      "raw histogram gradient boosting",
+      "raw ridge"
+    ]
+  },
+  "evaluation": "Correct/wrong/graded, matched control, direct and fallback, paired discordances, Wilson and paired date-block intervals, Brier, 70% shortfall, per-week train counts/latest settlement clocks and fit seals. Preserve existing rankings and original issue clocks. No training accuracy output.",
+  "exposure": "Previous NBA validation summaries and the FBS transfer result were known when defining this one specification. No same-season tuning or deployment selection. Current-season scores cannot promote this rule.",
+  "private_registration_sha256": "6ef43ea3edf7357c2add38e314c5a858f332d21eea76e9e8ad8596d204be8e89"
+}

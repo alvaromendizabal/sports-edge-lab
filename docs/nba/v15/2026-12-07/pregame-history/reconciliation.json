@@ -104,6 +104,158 @@
               "new_no": "0.1800"
             }
           ]
+        },
+        "2051z_to_2100z": {
+          "matched": 36,
+          "ticker_changes": 0,
+          "pick_changes": 0,
+          "paired_price_changes": 2,
+          "change_rows": [
+            {
+              "game_id": "0022601213",
+              "market": "spread",
+              "before": {
+                "model_pick": "Charlotte Hornets +6.5",
+                "selected_ticker": "KXNBASPREAD-26DEC07CHATOR-TOR7",
+                "yes_ask": "0.4900",
+                "no_ask": "0.5200"
+              },
+              "after": {
+                "model_pick": "Charlotte Hornets +6.5",
+                "selected_ticker": "KXNBASPREAD-26DEC07CHATOR-TOR7",
+                "yes_ask": "0.5100",
+                "no_ask": "0.5100"
+              }
+            },
+            {
+              "game_id": "0022601230",
+              "market": "spread",
+              "before": {
+                "model_pick": "Memphis Grizzlies +7.5",
+                "selected_ticker": "KXNBASPREAD-26DEC08SASMEM-SAS8",
+                "yes_ask": "0.5100",
+                "no_ask": "0.5000"
+              },
+              "after": {
+                "model_pick": "Memphis Grizzlies +7.5",
+                "selected_ticker": "KXNBASPREAD-26DEC08SASMEM-SAS8",
+                "yes_ask": "0.5100",
+                "no_ask": "0.5100"
+              }
+            }
+          ]
+        },
+        "2051z_to_2058z": {
+          "matched": 36,
+          "ticker_changes": 1,
+          "pick_changes": 1,
+          "paired_price_changes": 2,
+          "change_rows": [
+            {
+              "game_id": "0022601212",
+              "market": "spread",
+              "before": {
+                "model_pick": "Miami Heat +2.5",
+                "selected_ticker": "KXNBASPREAD-26DEC07MIAIND-IND3",
+                "yes_ask": "0.5000",
+                "no_ask": "0.5200"
+              },
+              "after": {
+                "model_pick": "Miami Heat +1.5",
+                "selected_ticker": "KXNBASPREAD-26DEC07MIAIND-IND2",
+                "yes_ask": "0.5300",
+                "no_ask": "0.4800"
+              }
+            },
+            {
+              "game_id": "0022601229",
+              "market": "total",
+              "before": {
+                "model_pick": "Over 214.5",
+                "selected_ticker": "KXNBATOTAL-26DEC08BOSATL-215",
+                "yes_ask": "0.5300",
+                "no_ask": "0.4900"
+              },
+              "after": {
+                "model_pick": "Over 214.5",
+                "selected_ticker": "KXNBATOTAL-26DEC08BOSATL-215",
+                "yes_ask": "0.5200",
+                "no_ask": "0.4900"
+              }
+            }
+          ]
+        },
+        "2058z_to_2100z": {
+          "matched": 36,
+          "ticker_changes": 1,
+          "pick_changes": 1,
+          "paired_price_changes": 4,
+          "change_rows": [
+            {
+              "game_id": "0022601212",
+              "market": "spread",
+              "before": {
+                "model_pick": "Miami Heat +1.5",
+                "selected_ticker": "KXNBASPREAD-26DEC07MIAIND-IND2",
+                "yes_ask": "0.5300",
+                "no_ask": "0.4800"
+              },
+              "after": {
+                "model_pick": "Miami Heat +2.5",
+                "selected_ticker": "KXNBASPREAD-26DEC07MIAIND-IND3",
+                "yes_ask": "0.5000",
+                "no_ask": "0.5200"
+              }
+            },
+            {
+              "game_id": "0022601213",
+              "market": "spread",
+              "before": {
+                "model_pick": "Charlotte Hornets +6.5",
+                "selected_ticker": "KXNBASPREAD-26DEC07CHATOR-TOR7",
+                "yes_ask": "0.4900",
+                "no_ask": "0.5200"
+              },
+              "after": {
+                "model_pick": "Charlotte Hornets +6.5",
+                "selected_ticker": "KXNBASPREAD-26DEC07CHATOR-TOR7",
+                "yes_ask": "0.5100",
+                "no_ask": "0.5100"
+              }
+            },
+            {
+              "game_id": "0022601229",
+              "market": "total",
+              "before": {
+                "model_pick": "Over 214.5",
+                "selected_ticker": "KXNBATOTAL-26DEC08BOSATL-215",
+                "yes_ask": "0.5200",
+                "no_ask": "0.4900"
+              },
+              "after": {
+                "model_pick": "Over 214.5",
+                "selected_ticker": "KXNBATOTAL-26DEC08BOSATL-215",
+                "yes_ask": "0.5300",
+                "no_ask": "0.4900"
+              }
+            },
+            {
+              "game_id": "0022601230",
+              "market": "spread",
+              "before": {
+                "model_pick": "Memphis Grizzlies +7.5",
+                "selected_ticker": "KXNBASPREAD-26DEC08SASMEM-SAS8",
+                "yes_ask": "0.5100",
+                "no_ask": "0.5000"
+              },
+              "after": {
+                "model_pick": "Memphis Grizzlies +7.5",
+                "selected_ticker": "KXNBASPREAD-26DEC08SASMEM-SAS8",
+                "yes_ask": "0.5100",
+                "no_ask": "0.5100"
+              }
+            }
+          ]
         }
       },
       "production_board_sha256": "213a183f70cc436e4d060fce702c6a8262b932dc61d37aeece9079fe785caa72"
@@ -138,6 +290,27 @@
           "pick_changes": 0,
           "paired_price_changes": 0,
           "change_rows": []
+        },
+        "2051z_to_2100z": {
+          "matched": 0,
+          "ticker_changes": 0,
+          "pick_changes": 0,
+          "paired_price_changes": 0,
+          "change_rows": []
+        },
+        "2051z_to_2058z": {
+          "matched": 0,
+          "ticker_changes": 0,
+          "pick_changes": 0,
+          "paired_price_changes": 0,
+          "change_rows": []
+        },
+        "2058z_to_2100z": {
+          "matched": 0,
+          "ticker_changes": 0,
+          "pick_changes": 0,
+          "paired_price_changes": 0,
+          "change_rows": []
         }
       },
       "production_board_sha256": "a4b58ffe6e5610d1b0a5e0ea3055d97d4a57fdd621c15e521c2efa38a057e572"
@@ -152,5 +325,14 @@
     "following-week.md": "d0f382319c21ab0b8ed53458c112ae4be52a28e62c47ce47c46123485ca49011",
     "pregame-observations.json": "0d312da1608737e01bf847721b51c4bb5a974db6bc67370f06ca1835dd9d1d55"
   },
-  "final_issue_asof_utc": "2026-12-07T20:51:43.041940+00:00"
+  "final_issue_asof_utc": "2026-12-07T21:00:34.597908+00:00",
+  "archived_2051_sha256": {
+    "upcoming.csv": "d1103151cf71919d02e1242a835041bd005f92cdc662bc5ea915fea6d8fc31a9",
+    "upcoming-markets.csv": "ea5c5b68390d1f2163971dc259c13f40e90235ab52faeb62b59a3cee68826847",
+    "upcoming.md": "2ea11632f31a288a13db5dcdee5e794965e54fde7b95b54cb7990fcd4106793c",
+    "following-week.csv": "e3752baccc857ae003df2ab09292879b1d2d670aac648bd8b1e958d4d5de0c0d",
+    "following-week-markets.csv": "abb24177bcaa8299bbb6c7695b14010594c7d1fc0d881cc622942541de236421",
+    "following-week.md": "177d23332802f90a277b54d2494e269890fe09f521f2f754c56478c1b2d89742",
+    "pregame-observations.json": "586ff8da866da8381f9dfad0f992dab8a16da4b4ebf8b4b1245cd723d9356718"
+  }
 }
