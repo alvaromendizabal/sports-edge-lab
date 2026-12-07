@@ -14,7 +14,7 @@ All 901 winners have an authenticated settlement. The fixed model got 670/901 ov
 
 ## Historical model votes
 
-Earlier weekly policies required 50 time-qualified prior calls from a candidate. All V164 weekly certified-line selections defaulted to the fixed model. This study instead gives each family one vote from its directly available, timestamp-qualified archive predictions. It compares raw and calibrated forecasts with their combination, a flat vote over experts and agreement among multiple families. Ties use the original fixed forecast. Independent checks reproduced 45 decision digests and tested 243 availability and tie cases. On the expanded populations there were zero original as-issued V15 sides.
+Earlier weekly policies required 50 time-qualified prior calls from a candidate. On the expanded cohorts all 60 prior policies were reproduced; the certified spread and total portfolios again used their original fixed fallback throughout. [Expanded replay of all 60 earlier policies](expanded-prior-60.json) All V164 weekly certified-line selections defaulted to the fixed model. This study instead gives each family one vote from its directly available, timestamp-qualified archive predictions. It compares raw and calibrated forecasts with their combination, a flat vote over experts and agreement among multiple families. Ties use the original fixed forecast. Independent checks reproduced 45 decision digests and tested 243 availability and tie cases. On the expanded populations there were zero original as-issued V15 sides.
 
 | Combined, one vote per family | Correct / graded | Direct / fallback | Direct model / Kalshi | Direct matched games |
 |---|---:|---:|---:|---:|
