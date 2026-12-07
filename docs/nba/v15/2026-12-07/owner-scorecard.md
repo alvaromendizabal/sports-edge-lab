@@ -1,24 +1,74 @@
-# NBA scorecard · December 7, 2026 Pacific
+# NBA scorecard · 2026-12-07 Pacific
 
-The 22:41 UTC owner run recovered all 336 finals. Its NBA research replay completed at 22:42 UTC. The NFL team-score replay, historical family ballot and direct-only family vote all use that same verified target set. No new wager outcome or game settlement entered this comparison. [Full research report](README.md) · [Current pregame picks](../owner-runs/current-board.md) · [Original production results](../owner-runs/20261207T224131.344366Z-85094f/README.md)
+Verified production return as of 2026-12-07T23:23:09.623554Z. [Live pregame board](upcoming.md) · [Immutable return](../owner-runs/20261207T232225.266007Z-b5cbad/README.md)
 
-All 336 completed games have an observed spread and total at exactly T−15. A selected spread is proven market-wide in 257 games, and a total in 248. Each row below gives the best result seen across the available studies on the same native contract as its Kalshi comparison. Each result was chosen after inspecting this season. The earlier-season choices and all independent forward grades are recorded separately.
+336/336 official finals scanned. The season ledger contains 1231 fixture slots. All scores below use exact T−15 held-game validation. The highest-scoring recipes were compared on current-season results.
 
-| Target | Highest tested | Matched Kalshi | Direct / market fallback | Model-only / market-only wins | Additional correct to reach 70% |
-|---|---:|---:|---:|---:|---:|
-| Winner | 230/336 (68.5%) | 223/336 | 110 / 226 | 17 / 10 | 6 |
-| Spread, best observed | 195/336 (58.0%) | 182/336 | 336 / 0 | 82 / 69 | 41 |
-| Spread, proven best | 151/257 (58.8%) | 146/257 | 257 / 0 | 57 / 52 | 29 |
-| Total, best observed | 199/336 (59.2%) | 189/336 | 110 / 226 | 32 / 22 | 37 |
-| Total, proven best | 144/248 (58.1%) | 138/248 | 233 / 15 | 63 / 57 | 30 |
+| Target | Selected / finals | Base model | Highest tested recipe | Kalshi | Recipe only / Kalshi only correct | More recipe calls for 70% |
+|---|---:|---:|---:|---:|---:|---:|
+| Spread · proven best | 257/336 | 144/257 | 151/257 | 146/257 | 57 / 52 | 29 |
+| Spread · best observed | 336/336 | 180/336 | 195/336 | 182/336 | 82 / 69 | 41 |
+| Total · proven best | 248/336 | 137/248 | 144/248 | 138/248 | 63 / 57 | 30 |
+| Total · best observed | 336/336 | 179/336 | 199/336 | 189/336 | 32 / 22 | 37 |
+| Winner | 336/336 | 220/336 | 230/336 | 223/336 | 17 / 10 | 6 |
 
-The 230 winners and 199 observed totals used time-eligible early recorded score forecasts on 110 games and the market on 226. They won 72/110 and 68/110 direct decisions, respectively. Their sides were later evaluated against the actual T−15 contract. The certified total leader uses a chronological archive reconstruction. Both spread leaders price the contract using earlier team and league score frequencies, averaged equally with the matched native market. Their 95% Wilson intervals run from 52.7% to 63.2% on observed spreads and from 52.7% to 64.6% on proven spreads. Current-season model selection and the recurrence of a side on several proof levels make the underlying denominators important. Both observed 70% goals remain unmet. [NFL-to-NBA receiving study](nfl-tail.md) · [All B101 leaders and timing lanes](b101_leaders.csv) · [All 1,680 current leader decisions, controls and specific missing quotes](latest-leading-game-decisions.csv.gz) · [B101 leader timing lanes by game](b101_current_leader_picks.csv.gz) · [Every completed fixture](completed-fixtures.csv) · [Missing rival quotes](target-ledger.csv.gz)
+Native rival recheck at 2026-12-07T21:41:21.411276+00:00 covered 390 tickers in 82 authenticated minute responses. 390 of those tickers still match historical evidence gaps on 111 fixtures in this ledger. 341 had adjacent observations. None supplied the exact cutoff minute in that archived source check.
 
-### What earlier seasons selected
+Spread recipes that changed at least one Kalshi call reached 195/336. That recipe needs 41 more correct on these contracts for 70%. The fixed Kalshi control needs 54.
 
-The new prior-season comparison chose models before looking at each held season. Across 70,421 candidate scorecards, the majority of three earlier family nominees won **219/336 winners, 168/336 observed spreads and 184/336 observed totals** against the matched market’s 223, 182 and 189. The same winner rule had scored 733/1,060 against 730/1,060 on 2025–26. A unanimous-switch rule chose 169/336 observed spreads and 189/336 totals, matching every total call from the control. These forward-in-time choices differ from the retrospective leaders above. The scalar audit reproduced all 11,751 held votes and 30 cards. [All prior-season nominees and held results](global-historical-validation.md) · [Every family ballot](global-historical-decisions.jsonl.gz)
+Total recipes that changed at least one Kalshi call reached 199/336. That recipe needs 37 more correct on these contracts for 70%. The fixed Kalshi control needs 47.
+
+45 fixtures in the eight-day Pacific window. Current contract picks cover 24 winners, 6 spreads and 6 totals.
+
+[Upcoming picks, quote and issue times, and missing inputs](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/upcoming.csv) · [Following week](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/following-week.csv) · [Completed fixtures](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/completed-fixtures.csv) · [Season census](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/full-season-fixtures.csv) · [Individual quote gaps](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/target-ledger.csv.gz) · [Base comparisons](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/scorecard.csv) · [Registered transfer results](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/transfer-validation.csv)
 
 
-## Direct-family votes
+The B101 archive contributed 5,808 model ledgers, including 24 negative controls. The replay evaluated 37 feature sets in 10 estimator families. Several outlook recipes used the shorter-payout market side on games outside their original recorded coverage.
+Total · proven best reached 144/248 with 233 saved model sides and 15 market fallbacks.
+Total · best observed reached 199/336 with 110 saved model sides and 226 market fallbacks.
+Winner reached 230/336 with 110 saved model sides and 226 market fallbacks.
 
-The separately registered NBA receiver reproduced 92,790 held decisions. Its highest observed total result was 198/336 against the matched market’s 189/336, with 91 direct choices and 245 market fallbacks. The preceding 199/336 retrospective leader remains the highest on this population. [Full scorecards](direct-family-vote.md) · [Independent grade](direct-family-vote-independent.json)
+[B101 full scorecards](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/b101-all-scorecards.csv.gz) · [B101 source recipe inventory](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/b101-recipe-inventory.csv.gz) · [Historically frozen B101 choices](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/b101-frozen-choices.csv)
+
+34/34 recovered NBA score recipes supplied direct current-season decisions. The saved-method audit evaluated 389 matched pairs and reconstructed 44,319 additional current decisions. The original feature study documented 90 comparisons. The saved-method audit fitted zero models.
+
+[Saved models and input clocks](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/saved-model-inventory.csv) · [Held-contract validation](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/saved-method-validation.csv) · [Raw, calibrated, point and feature contrasts](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/saved-paired-contrasts.csv) · [Historically frozen selections](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/saved-frozen-choices.csv) · [Original feature ablations](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/saved-original-feature-ablations.csv) · [Earlier training-only feature rankings](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/saved-feature-screen-ranking.csv.gz)
+
+## Choices frozen on earlier seasons
+
+11,802 source policies reviewed. 11,751 held decisions under three selection rules. Winner selection used two earlier seasons for 2026–27. Spread and total selection used one eligible earlier season.
+
+| Population | Earlier-season rule | Correct | Matched market | Changed sides |
+|---|---|---:|---:|---:|
+| Winner | global_best_historical_policy_including_market_50_50 | 206/336 | 223/336 | 79 |
+| Winner | global_majority_of_three_family_nominees_50_50 | 219/336 | 223/336 | 32 |
+| Winner | global_unanimous_switch_else_market_50_50 | 223/336 | 223/336 | 0 |
+| Winner | global_best_historical_policy_including_market_40_60 | 227/336 | 223/336 | 6 |
+| Winner | global_majority_of_three_family_nominees_40_60 | 219/336 | 223/336 | 36 |
+| Winner | global_unanimous_switch_else_market_40_60 | 223/336 | 223/336 | 0 |
+| Winner | global_best_historical_policy_including_market_30_70 | 227/336 | 223/336 | 6 |
+| Winner | global_majority_of_three_family_nominees_30_70 | 219/336 | 223/336 | 36 |
+| Winner | global_unanimous_switch_else_market_30_70 | 223/336 | 223/336 | 0 |
+| Winner | global_best_historical_policy_including_market_20_80 | 227/336 | 223/336 | 6 |
+| Winner | global_majority_of_three_family_nominees_20_80 | 216/336 | 223/336 | 41 |
+| Winner | global_unanimous_switch_else_market_20_80 | 223/336 | 223/336 | 0 |
+| Winner | global_best_historical_policy_including_market_10_90 | 224/336 | 223/336 | 25 |
+| Winner | global_majority_of_three_family_nominees_10_90 | 216/336 | 223/336 | 43 |
+| Winner | global_unanimous_switch_else_market_10_90 | 223/336 | 223/336 | 20 |
+| Spread · proven best | global_best_historical_policy_including_market_100 | 145/257 | 146/257 | 13 |
+| Spread · proven best | global_majority_of_three_family_nominees_100 | 132/257 | 146/257 | 70 |
+| Spread · proven best | global_unanimous_switch_else_market_100 | 147/257 | 146/257 | 1 |
+| Spread · best observed | global_best_historical_policy_including_market_100 | 159/336 | 182/336 | 171 |
+| Spread · best observed | global_majority_of_three_family_nominees_100 | 168/336 | 182/336 | 172 |
+| Spread · best observed | global_unanimous_switch_else_market_100 | 169/336 | 182/336 | 83 |
+| Total · proven best | global_best_historical_policy_including_market_100 | 131/248 | 138/248 | 111 |
+| Total · proven best | global_majority_of_three_family_nominees_100 | 127/248 | 138/248 | 111 |
+| Total · proven best | global_unanimous_switch_else_market_100 | 133/248 | 138/248 | 49 |
+| Total · best observed | global_best_historical_policy_including_market_100 | 189/336 | 189/336 | 0 |
+| Total · best observed | global_majority_of_three_family_nominees_100 | 184/336 | 189/336 | 93 |
+| Total · best observed | global_unanimous_switch_else_market_100 | 189/336 | 189/336 | 0 |
+
+[Historical choices](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/global-historical-choices.csv) · [All held scorecards](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/global-historical-validation.csv)
+## Saved research and transfer checks
+
+[transfer-donor-dispositions.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/transfer-donor-dispositions.csv) · [pair-policy-historical-choices.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/pair-policy-historical-choices.csv) · [saved-paired-contrasts.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/saved-paired-contrasts.csv) · [saved-frozen-choices.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/saved-frozen-choices.csv) · [saved-feature-membership.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/saved-feature-membership.csv) · [womens-score-shrink-validation.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/womens-score-shrink-validation.csv) · [four-way-validation.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/four-way-validation.csv) · [four-way-freezes.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/four-way-freezes.csv) · [b101-all-scorecards.csv.gz](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/b101-all-scorecards.csv.gz) · [b101-frozen-choices.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/b101-frozen-choices.csv) · [b101-leaders.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/b101-leaders.csv) · [b101-recipe-inventory.csv.gz](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/b101-recipe-inventory.csv.gz) · [b101-contract-order.csv.gz](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/b101-contract-order.csv.gz) · [b101-calibration-contrasts.csv.gz](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/b101-calibration-contrasts.csv.gz) · [b101-current-leader-picks.csv.gz](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/b101-current-leader-picks.csv.gz) · [nfl-tail-validation.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/nfl-tail-validation.csv) · [nfl-tail-freezes.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/nfl-tail-freezes.csv) · [global-historical-choices.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/global-historical-choices.csv) · [global-historical-validation.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/global-historical-validation.csv) · [global-historical-population-audit.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/global-historical-population-audit.csv) · [direct-family-vote-validation.csv](../owner-runs/20261207T232225.266007Z-b5cbad/shareable/direct-family-vote-validation.csv)
