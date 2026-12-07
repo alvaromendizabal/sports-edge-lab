@@ -1,7 +1,7 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-As of December 06, 08:06 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 06, 09:00 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
 |---|---:|---:|---:|---:|
@@ -19,7 +19,7 @@ No FBS-involved game is scheduled for 2026-12-06.
 |---|---|---|---|---|---|
 | Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | early quote preview |
 
-**December 6 held-week study on the V159 production return** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
+**Current verified production** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
 - Winner · 694/901 (77.0%). Matched model 581/780, Kalshi 591/780.
 - Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.

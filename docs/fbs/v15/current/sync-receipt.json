@@ -1,6 +1,7 @@
 {
-  "manifest_sha256": "3d32123b774d8641c0b165b46782793e514ed2a8321a1bdec077d6a599c3cf41",
-  "bundle_sha256": "b5f18b5aa9855b76a7e2690d25ead6658018503b7254c1e7ea4a26aa666be0f7",
-  "source_as_of_utc": "2026-12-07T04:06:54.668217+00:00",
-  "verified_utc": "2026-12-07T04:19:16.060592+00:00"
+  "manifest_sha256": "be0eecf9ec8833f472531eb739489a144f593194e869fab1ed576ed697388da3",
+  "bundle_sha256": "f6715cb2158da836a4e88b8923707c773ee1c206aab6ba2313932641a9adf515",
+  "owner_version": "V160",
+  "source_as_of_utc": "2026-12-07T05:00:37.292369+00:00",
+  "verified_utc": "2026-12-07T06:23:16.592797+00:00"
 }

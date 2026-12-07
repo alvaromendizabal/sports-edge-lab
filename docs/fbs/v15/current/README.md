@@ -1,6 +1,6 @@
 # FBS 2026 season · V15 validation
 
-Owner owner evidence as of 2026-12-07T04:06:54.668217+00:00. The schedule contains **949 fixtures**, including **901 completed**. The season includes postseason games played in January 2027.
+Owner owner evidence as of 2026-12-07T05:00:37.292369+00:00. The schedule contains **949 fixtures**, including **901 completed**. The season includes postseason games played in January 2027.
 
 | Market / selection proof | Final | Selected | Unresolved | Fixed model correct–wrong | Accuracy (95% Wilson) | Model / Kalshi correct (matched games) | Model only / Kalshi only | Extra correct for 70% |
 |---|---:|---:|---:|---|---|---|---:|---:|
@@ -31,3 +31,7 @@ Historical policy selection remains provisional wherever 2024 or 2025 validation
 | Total · observed | 432 / 892 | 456 / 892 | 18 |
 
 [Historical validation weights](historical-validation-weights.csv) · [Weekly policy choices](weekly-choices.csv) · [FBS and FCS subgroup coverage](fbs-fcs-validation.csv) · [Registered search](validation-registration.json)
+
+## Additional validation and source evidence
+
+[v160-validation-scorecards.csv](v160-validation-scorecards.csv) · [v160-transfer-results.json](v160-transfer-results.json) · [v160-validation-registration.json](v160-validation-registration.json) · [v160-source-coverage.json](v160-source-coverage.json) · [v160-historical-ranking.csv](v160-historical-ranking.csv) · [v160-target-coverage.json](v160-target-coverage.json) · [v160-validation-picks.csv.gz](v160-validation-picks.csv.gz) · [v160-fold-receipts.json.gz](v160-fold-receipts.json.gz) · [v160-science-tests.json](v160-science-tests.json) · [v160-science-receipt.json](v160-science-receipt.json) · [v160-forward-freeze.json](v160-forward-freeze.json)
