@@ -1,0 +1,13 @@
+{
+  "as_of_utc": "2026-12-07T23:51:29.426203+00:00",
+  "bytes": 47487,
+  "fixtures": 48,
+  "quoted": {
+    "spread": 5,
+    "total": 1,
+    "winner": 41
+  },
+  "rows": 144,
+  "sha256": "04646decd89f14072f2bb59f45e559c2e7a384c1d37880f3a578d62e7563d418",
+  "source": "FBS V167 preparation using the latest directly observed native markets"
+}

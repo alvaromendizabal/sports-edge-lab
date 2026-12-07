@@ -79,3 +79,5 @@ The fixed model, weekly earlier-settled selection, highest observed 2026 validat
 [V166 historical family validation, per-game choices and expanded winner control](research/v166-validation/README.md)
 
 [V166 qualified package, guarded launch and verified stage counts](research/v166-qualification/README.md)
+
+[December 7 pregame source refresh at 23:51:29 UTC](forward/pregame-20261207T235129Z-04646dec/README.md)
