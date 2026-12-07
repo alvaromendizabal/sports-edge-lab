@@ -1,26 +1,17 @@
-# Verified FBS V161 production run
+# Latest verified FBS production run
 
-V161 completed December 7, 2026 at 12:41:30 p.m. Pacific. The 35-member public board accounts for 901 completed games, 41 named upcoming fixtures and seven open postseason slots. All three fixed-policy results are retrospective exact-cutoff replays. The Army–Navy pregame issues are ungraded.
+V162 finished December 7 at 1:08:05 p.m. Pacific. The public board contains 39 hash-verified files covering all 949 season fixtures and slots, including 901 completed games. The run finished all 76 feature-removal comparisons. Its 2025 source expansion encountered 25 rate-limited requests affecting 411 candidate contracts.
 
 | Production evidence | Value |
 |---|---|
-| Run | `20261207T204102549173Z-68816f87` |
-| Status | `finished_verified` |
-| Started UTC | 2026-12-07T20:41:02.684501+00:00 |
-| Finished UTC | 2026-12-07T20:41:30.351594+00:00 |
-| Executable SHA-256 | `6bf42c22a38b1bdcade944e094a09a729799404e78264d3903f2d7a8ea1fa09d` |
-| Execution receipt SHA-256 | `ee592a8aff85ae8e94d941e29de0f4493bad35fdd554cd2486c8716a3cb86ce9` |
-| Production manifest SHA-256 | `3a2bdd2e9ea5807c727ee588b77d36ed2c20219dfa6cccca72d2e66dcfa97fc8` |
-| Public board SHA-256 | `4a08eaf3f8e22272559599b41ce2487ab32b9679fbd0d78cddb7207ae7068498` |
+| Owner run | `20261207T210649034718Z-c4fdbfb9` |
+| Started UTC | 2026-12-07T21:06:49.171733+00:00 |
+| Finished UTC | 2026-12-07T21:08:05.322423+00:00 |
+| Executable SHA-256 | `8cda8de9013ef1266a4510d98051192a5b95f740d8cf18e98a8fff70cad45256` |
+| Execution receipt SHA-256 | `ef10a732978fe0d73770d50179a82af7bc1827af2e270608e7c6c2037b7c9614` |
+| Production manifest SHA-256 | `aedffc1d444836efaaa419a37383744a10a7be597b97f8aff97f6e1c687da776` |
+| Public board SHA-256 | `969a0fc22308a0e775ef760193fef07e6026ba9cee09e5f076b9a15f03edae95` |
 
-[Production scorecards](current/README.md) · [35 checked file digests](current/sync-receipt.json) · [All fixtures](current/season.csv) · [Latest pregame picks and quote clocks](forward/week.md) · [Weekly control switch](current/weekly-switch-scorecards.json) · [Neighbor transfer](current/v161-neighbor-scorecards.json) · [Two-point transfer](current/v161-transfer-scorecards.json)
+[Feature-removal results and native coverage](research/v162-production/README.md) · [Production file digests](current/sync-receipt.json) · [2026 validation scorecards](current/README.md) · [All fixtures](current/season.csv) · [Current pregame picks](forward/week.md)
 
-[V160 production record](research/v160/production-record.md) · [V156–V158 recovery history](../v14/owner-status.md)
-
-## Supplemental validation after the production run
-
-The later held-week classifier scored 294/558 on certified totals versus 270/558 for the shorter-payout control. A separate historical check opened all 2,065 decisive rival and missing-winner ticker records and added zero exact-cutoff pairs.
-
-[New weekly classifier scorecards and uncertainty](research/held-week-panel-20261207/README.md) · [Historical batch findings](research/native-batch-20261207/README.md)
-
-[Qualified V162 package, verified hashes and guarded owner command](research/v162-qualification/README.md)
+[Previous V161 production record](https://github.com/alvaromendizabal/sports-edge-lab/blob/2b1587c25d467b77cab1151cf75c50bb33370183/docs/fbs/v15/execution-latest.md) · [Original V162 package qualification](research/v162-qualification/README.md) · [V156–V158 recovery history](../v14/owner-status.md)
