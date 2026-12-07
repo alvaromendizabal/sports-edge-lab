@@ -204,11 +204,11 @@
     "return_publication_state": "ready_for_connected_publisher"
   },
   "latest_fixture_check": {
-    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207213836",
-    "observed_utc": "2026-12-07T21:38:46.751219+00:00",
-    "request_start_utc": "2026-12-07T21:38:36.448121+00:00",
-    "http_date": "Mon, 07 Dec 2026 21:38:43 GMT",
-    "sha256": "a30776974dda1c63878d40ba96cbc34ade5e33fdbe46d205b6ed21c9c4584ba8"
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207215021",
+    "observed_utc": "2026-12-07T21:50:27.175567+00:00",
+    "request_start_utc": "2026-12-07T21:50:21.656982+00:00",
+    "http_date": "Mon, 07 Dec 2026 21:50:26 GMT",
+    "sha256": "02a3a60db89cf680fdae6bd83579d22843e43aff7934d25ec5bf8a7f47b20814"
   },
   "production_return_2035": {
     "run_id": "20261207T203512.388595Z-1e41ee",
