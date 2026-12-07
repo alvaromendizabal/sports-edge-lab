@@ -61,10 +61,10 @@
     "issue_clock_note": "The dated ledger retains its original publication and replay clocks. The 20:35 production computation matched side, probabilities, target, mode, grade and original pre-cutoff clocks."
   },
   "latest_fixture_check": {
-    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207204123",
-    "observed_utc": "2026-12-07T20:41:27.938869+00:00",
-    "request_start_utc": "2026-12-07T20:41:23.166141+00:00",
-    "http_date": "Mon, 07 Dec 2026 20:41:27 GMT",
-    "sha256": "82fac92a76541f20879d42f0b137c532d77d3b9794439389b007886205690304"
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207205135",
+    "observed_utc": "2026-12-07T20:51:41.136574+00:00",
+    "request_start_utc": "2026-12-07T20:51:35.863909+00:00",
+    "http_date": "Mon, 07 Dec 2026 20:51:39 GMT",
+    "sha256": "5e80f15ad67d53fc571f728b7cbaf534c9326828b3ad13252d59449bbf69dfeb"
   }
 }

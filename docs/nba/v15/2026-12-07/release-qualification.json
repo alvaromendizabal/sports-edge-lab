@@ -1,45 +1,89 @@
 {
-  "owner": "NBA",
-  "receipt_sha256": "96d6e0d56285e1d8734c2906e499c7003100a0f40e95757e25f48b7aab0e0b3f",
-  "executable_sha256": "9089e2d23e26451863ce7d84025aa0ace3b48b3607d19555c75793f2fceede78",
-  "parent_sha256": "38db63d9c645dc0e59c83a0ad069a3341e0f0d24c31a257a6138b3198ceb8c3c",
+  "owner": "nba",
+  "executable_sha256": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
+  "parent_sha256": "9089e2d23e26451863ce7d84025aa0ace3b48b3607d19555c75793f2fceede78",
+  "parent_owner_return": "f6fef8c0e7ffe3d17bdd673b1c5f328cd1fa7452fd84f062d68a86a5bbe70140",
   "historical_target_seconds": 900,
   "upcoming_clock": "latest verified pregame at invocation",
   "code_on_space_and_s3_verified": true,
   "qualified": true,
   "main_launched": false,
+  "receipt_sha256": "35a6b4045502114d1667c6a715b1bb6172a6c2b1169aef1fea674eb0ce6949cc",
+  "guarded_launcher_sha256": "d7e2f9010abf7513ed573f49bc13231a9d402a7a717f75a4cb43a1ed7da12ced",
+  "independent_confirmation_utc": "2026-12-07T20:51:06.916250+00:00",
   "space_tests": {
     "cold": {
       "source_tasks": {
-        "new": 3,
+        "new": 336,
         "reused": 0,
-        "total": 3
+        "total": 336
       },
-      "verified_files": 40,
-      "current_picks": 3,
-      "manifest_sha256": "f3791bbd46aca6af792869bfe2647be2e1e239d075b9d82e9d48f3ee8fbf0fb9"
-    },
-    "interrupt_resume": {
-      "source_tasks": {
-        "new": 0,
-        "reused": 3,
-        "total": 3
-      },
-      "verified_files": 40,
-      "current_picks": 3,
-      "manifest_sha256": "606b6219eac51237648270df68ee53011c986ab10867b81af4fb2394df819012"
+      "window_fixtures": 45,
+      "current_picks": 36,
+      "manifest_sha256": "dba3be99af3e66c0ea96f704adc7659212cc82a708f2a12d48e28e804016fde8",
+      "verified_files": 57,
+      "transfers": {
+        "computed_utc": "2026-12-07T20:50:41.233518+00:00",
+        "decision_sha256": "42acdf5b23fafffdb3571ecab92e0c3527066f426fffdc449c5afa2c5f81e66d",
+        "decisions": 18869,
+        "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+        "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+        "new_fits": 0,
+        "new_tasks": 15,
+        "reused_tasks": 0,
+        "scored_comparisons": 58,
+        "status": "completed_available_registered_comparisons",
+        "task_count": 15
+      }
     },
     "warm": {
       "source_tasks": {
         "new": 0,
+        "reused": 336,
+        "total": 336
+      },
+      "window_fixtures": 45,
+      "current_picks": 36,
+      "manifest_sha256": "eb277ee1e22e54d78af7bcf5e298941d807831365ff5c61fc666d1a62c41ed0a",
+      "verified_files": 57,
+      "transfers": {
+        "computed_utc": "2026-12-07T20:50:54.982157+00:00",
+        "decision_sha256": "42acdf5b23fafffdb3571ecab92e0c3527066f426fffdc449c5afa2c5f81e66d",
+        "decisions": 18869,
+        "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+        "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+        "new_fits": 0,
+        "new_tasks": 0,
+        "reused_tasks": 15,
+        "scored_comparisons": 58,
+        "status": "completed_available_registered_comparisons",
+        "task_count": 15
+      }
+    },
+    "resume": {
+      "source_tasks": {
+        "new": 0,
         "reused": 3,
         "total": 3
       },
-      "verified_files": 40,
+      "window_fixtures": 1,
       "current_picks": 3,
-      "manifest_sha256": "1665938f5c66a14865fdf731dfcd9864d86c41aece130ba10884775547008e5a"
+      "manifest_sha256": "fe43d004a796b347aa29543e709b578a9a4d6e29bf20ee272dff5fd7147ec092",
+      "verified_files": 57,
+      "transfers": {
+        "computed_utc": "2026-12-07T20:50:33.165199+00:00",
+        "decision_sha256": "9279ef69e109330b5deb7cdedda544265db40ba7593b200d1b2b40c425245b83",
+        "decisions": 12373,
+        "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+        "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+        "new_fits": 0,
+        "new_tasks": 15,
+        "reused_tasks": 0,
+        "scored_comparisons": 58,
+        "status": "completed_available_registered_comparisons",
+        "task_count": 15
+      }
     }
   },
-  "fixed_clock_checks": 7,
-  "guarded_launcher_sha256": "613ebd46185810d94c20047e301be76c1be0daa7a80afa03f39359cffe7b7812"
+  "fixed_clock_checks": 7
 }

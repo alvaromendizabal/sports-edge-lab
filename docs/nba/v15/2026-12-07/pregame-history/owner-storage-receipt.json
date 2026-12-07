@@ -1,0 +1,41 @@
+{
+  "production_pointer_writes": 0,
+  "production_pointer_unchanged": true,
+  "declarations": [
+    {
+      "version": "20:13 public snapshot",
+      "board_generated_utc": "2026-12-07T20:13:24.730413Z",
+      "source": "verified immutable published board and original native snapshots",
+      "server_last_modified_utc": "2026-12-07T20:50:35Z",
+      "committed_upper_bound_utc": "2026-12-07T20:50:36Z",
+      "verified_files": 12,
+      "manifest_sha256": "5fb50e3d3962043d17e0848989af6e9c79dd622328a294b39a32508ff2614f36"
+    },
+    {
+      "version": "20:35 production owner snapshot",
+      "owner_started_utc": "2026-12-07T20:35:12.388565Z",
+      "source": "original immutable owner pregame publication",
+      "manifest_sha256": "b929b79dfb00dbaf8a91f497749c25bc288d473606488a3c0756377571f622e6"
+    },
+    {
+      "version": "20:41 public snapshot",
+      "board_generated_utc": "2026-12-07T20:41:54.473354Z",
+      "source": "verified original native snapshots and recorded public-board side issues",
+      "server_last_modified_utc": "2026-12-07T20:50:36Z",
+      "committed_upper_bound_utc": "2026-12-07T20:50:37Z",
+      "verified_files": 12,
+      "manifest_sha256": "aa64262bcf65982b2941bb9f7958878636b718fa19bcf4355a60e1111cdf4e0c"
+    },
+    {
+      "version": "20:51 final public snapshot",
+      "board_generated_utc": "2026-12-07T20:51:43.041940Z",
+      "source": "verified original native snapshots and recorded public-board side issues",
+      "server_last_modified_utc": "2026-12-07T20:53:43Z",
+      "committed_upper_bound_utc": "2026-12-07T20:53:44Z",
+      "verified_files": 12,
+      "manifest_sha256": "cbe4cb583c53ab75ea838cb028a7ecc21067afa1922c1b7c389c898d35f707bd"
+    }
+  ],
+  "production_pointer_sha256_before": "33cd8ea1640310e8c0ae87992cd67e1fe4dd4372ff90ae215f616da278739b2d",
+  "production_pointer_sha256_after": "33cd8ea1640310e8c0ae87992cd67e1fe4dd4372ff90ae215f616da278739b2d"
+}

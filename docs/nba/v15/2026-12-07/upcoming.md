@@ -2,7 +2,7 @@
 
 45 official fixtures. 44 team-winner forecasts. Native contracts with issued picks include 24 winners, 6 spreads and 6 totals. Times are Pacific unless marked UTC.
 
-Board generated 2026-12-07T20:41:54.473354+00:00. Native quotes observed at winner 20:41:14 UTC, spread 20:41:25 UTC, total 20:41:25 UTC. Each spread and total maximizes the smaller reciprocal ask payout among the observed executable pairs.
+Board generated 2026-12-07T20:51:43.041940+00:00. Native quotes observed at winner 20:51:37 UTC, spread 20:51:28 UTC, total 20:51:28 UTC. Each spread and total maximizes the smaller reciprocal ask payout among the observed executable pairs.
 
 [Fixture rows and clocks](upcoming.csv) · [Contract identities, prices, controls and forecast clocks](upcoming-markets.csv)
 
@@ -14,7 +14,7 @@ A winner marked *forecast* has a model probability and no executable native winn
 |---|---|---|---|---|
 | 04:00 PM PST | Miami Heat at Indiana Pacers | Miami Heat 70.1% ($0.46) | Miami Heat +2.5 76.3% ($0.52) | Under 234.5 61.0% ($0.50) |
 | 04:30 PM PST | Charlotte Hornets at Toronto Raptors | Toronto Raptors 68.4% ($0.70) | Charlotte Hornets +6.5 58.4% ($0.52) | Over 207.5 73.4% ($0.51) |
-| 05:00 PM PST | Brooklyn Nets at Chicago Bulls | Chicago Bulls 59.4% ($0.58) | Chicago Bulls -2.5 57.6% ($0.52) | Under 228.5 54.7% ($0.51) |
+| 05:00 PM PST | Brooklyn Nets at Chicago Bulls | Chicago Bulls 59.4% ($0.59) | Chicago Bulls -2.5 57.6% ($0.52) | Under 228.5 54.7% ($0.52) |
 | 05:00 PM PST | Golden State Warriors at New Orleans Pelicans | Golden State Warriors 58.6% ($0.58) | Golden State Warriors -2.5 53.8% ($0.53) | Under 235.5 79.0% ($0.51) |
 
 ## 2026-12-08
@@ -22,7 +22,7 @@ A winner marked *forecast* has a model probability and no executable native winn
 | Tip PT | Away at home | Winner | Spread | Total |
 |---|---|---|---|---|
 | 04:00 PM PST | Boston Celtics at Atlanta Hawks | Atlanta Hawks 57.2% ($0.40) | Atlanta Hawks +3.5 65.4% ($0.50) | Over 214.5 51.9% ($0.53) |
-| 06:30 PM PST | San Antonio Spurs at Memphis Grizzlies | San Antonio Spurs 56.3% ($0.74) | Memphis Grizzlies +7.5 63.4% ($0.51) | Over 220.5 55.9% ($0.50) |
+| 06:30 PM PST | San Antonio Spurs at Memphis Grizzlies | San Antonio Spurs 56.3% ($0.74) | Memphis Grizzlies +7.5 63.4% ($0.50) | Over 220.5 55.9% ($0.50) |
 
 ## 2026-12-09
 
@@ -35,14 +35,14 @@ No scheduled games.
 | 04:00 PM PST | New York Knicks at Charlotte Hornets | New York Knicks 71.8% ($0.70) | — | — |
 | 04:00 PM PST | Chicago Bulls at Orlando Magic | Orlando Magic 62.4% ($0.77) | — | — |
 | 04:00 PM PST | Indiana Pacers at Washington Wizards | Indiana Pacers 50.7% ($0.60) | — | — |
-| 04:00 PM PST | Detroit Pistons at Philadelphia 76ers | Philadelphia 76ers 51.0% ($0.68) | — | — |
+| 04:00 PM PST | Detroit Pistons at Philadelphia 76ers | Philadelphia 76ers 51.0% ($0.72) | — | — |
 | 04:30 PM PST | New Orleans Pelicans at Brooklyn Nets | Brooklyn Nets 60.5% ($0.50) | — | — |
 | 04:30 PM PST | Cleveland Cavaliers at Miami Heat | Miami Heat 67.7% ($0.61) | — | — |
 | 05:00 PM PST | Toronto Raptors at Milwaukee Bucks | Milwaukee Bucks 51.4% ($0.37) | — | — |
 | 05:00 PM PST | Portland Trail Blazers at Dallas Mavericks | Portland Trail Blazers 55.3% ($0.53) | — | — |
 | 06:00 PM PST | Oklahoma City Thunder at Phoenix Suns | Phoenix Suns 56.7% ($0.40) | — | — |
-| 07:00 PM PST | Denver Nuggets at Golden State Warriors | Denver Nuggets 51.9% ($0.48) | — | — |
-| 07:00 PM PST | Utah Jazz at Los Angeles Lakers | Los Angeles Lakers 72.0% ($0.83) | — | — |
+| 07:00 PM PST | Denver Nuggets at Golden State Warriors | Denver Nuggets 51.9% ($0.49) | — | — |
+| 07:00 PM PST | Utah Jazz at Los Angeles Lakers | Los Angeles Lakers 72.0% ($0.84) | — | — |
 | 07:00 PM PST | Minnesota Timberwolves at Sacramento Kings | Minnesota Timberwolves 77.4% ($0.81) | — | — |
 | 07:30 PM PST | Houston Rockets at Los Angeles Clippers | Houston Rockets 56.0% ($0.80) | — | — |
 

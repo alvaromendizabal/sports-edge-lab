@@ -38,8 +38,16 @@ The cutoff books supplied exact paired asks on **6,617 of 11,088 spread contract
 
 ## Pregame board
 
-The December 7–14 board has **44 named winner forecasts and one NBA Cup final awaiting its teams**. The latest native series snapshots supplied executable picks for 24 winners, six spreads and six totals. The other rows identify the missing market or matchup. The native source recorded winner quotes at 12:41:14 p.m. Pacific and spread and total quotes at 12:41:25 p.m. The board was issued at 12:41:54 p.m. Four pairs changed price after the 12:35 owner run, with all 36 selections and sides retained. [Earlier as-issued boards](pregame-history/README.md) Pregame probabilities describe the forecast on the quoted line. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Following week](following-week.md)
+The December 7–14 board has **44 named winner forecasts and one NBA Cup final awaiting its teams**. The latest native series snapshots supplied executable picks for 24 winners, six spreads and six totals. The other rows identify the missing market or matchup. The native source recorded winner quotes at 12:51:37 p.m. Pacific and spread and total quotes at 12:51:28 p.m. The board was issued at 12:51:43 p.m. Six quote pairs changed after the 12:41 update. All 36 selected contracts and sides were retained. [Earlier as-issued boards](pregame-history/README.md) The paired-score model that produced these probabilities has zero settled original issues on the current-season scorecard. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Following week](following-week.md)
 
 ## Owner release
 
-The 12:35 p.m. Pacific owner run saved all 336 due fixture tasks and its pregame picks. It ended after 55 seconds with a partial-science status. The expanded release runs the registered cross-project comparisons from its current inputs. Local full-season and seven-fixture checks passed. Owner-Space qualification for the replacement is pending. [Local research batch checks](transfer-batch-checks.json) · [Predecessor qualification](release-qualification.json)
+The replacement passed two full 336-game runs on the owner Space. The cold start evaluated all 15 transfer tasks. The warm start reused all 336 fixture tasks and all 15 transfer tasks and reproduced the same 18,869 decisions. A separate three-game interruption resumed from its checkpoint. All three tests reconstructed 57 files and reached stage 5 of 5. Seven fixed-clock checks passed. [Qualification and hashes](release-qualification.json) · [Pregame archive replay](package-checks.json) · [Registered research checks](transfer-batch-checks.json)
+
+The owner now prints the matched scores, research results, today's picks and the verified return location. Its eight-day CSV includes the missing input for each unavailable market. Three native series requests covered the full board during the archive replay. The publisher recovers genuine earlier issues and keeps their quote, issue and durable commitment times. It distinguishes a graded original call from a retrospective replay. The owner terminal writes the Markdown and CSVs to the verified return. This dated GitHub report was published separately.
+
+The operator launches the prepared release with the following command.
+
+```bash
+cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' d7e2f9010abf7513ed573f49bc13231a9d402a7a717f75a4cb43a1ed7da12ced RUN_CURRENT_V15.sh | sha256sum --check --status - && ./RUN_CURRENT_V15.sh
+```
