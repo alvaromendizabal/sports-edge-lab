@@ -6,6 +6,8 @@ on:
       - '.github/workflows/fbs-army-navy-t15.yml'
       - 'tools/fbs/v14/capture_board.py'
       - 'tools/fbs/v14/preview_board.py'
+      - 'tools/fbs/v15/*.py'
+      - 'docs/fbs/v15/forward/401862844/challenger-law.json'
       - 'tools/fbs/v14/forward_challenger_lookup.py'
       - 'tools/fbs/v14/settle_forward.py'
       - 'docs/fbs/v14/forward/401862844/challenger.json'
@@ -37,7 +39,9 @@ jobs:
         run: |
           echo 'c47bcdd866591bd37c8cd6611a37184f24f0891e85e9972ea787ca91e1480364  docs/fbs/v14/forward/401862844/forecast.json' | sha256sum --strict -c -
           echo '1a7a9e4811042b6dc806aa525cd773271e9887c80d3a8d11a3b6f6f81beb6f40  docs/fbs/v14/forward/401862844/challenger.json' | sha256sum --strict -c -
-          python -m py_compile tools/fbs/v14/*.py
+          python -m py_compile tools/fbs/v14/*.py tools/fbs/v15/*.py
+          python tools/fbs/v15/forward.py --help
+          python tools/fbs/v15/test_cutoff_repair.py
           python tools/fbs/v14/capture_board.py --help
       - name: Probe all three public catalogs after collector changes
         if: github.event_name == 'push'
@@ -60,7 +64,10 @@ jobs:
           if ! test -f "$FOLDER/latest.json"; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- "$FOLDER"
+          FORWARD=docs/fbs/v15/forward/401862844/preview
+          python tools/fbs/v15/forward.py preview --source "$FOLDER" --forecast docs/fbs/v14/forward/401862844/forecast.json --out "$FORWARD"
+          python tools/fbs/v15/weekly_board.py
+          git add -- "$FOLDER" "$FORWARD" docs/fbs/v15/forward/week.{csv,md}
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Publish Army–Navy early winner, spread and total picks with native quote receipts'
           for attempt in 1 2 3; do
@@ -95,7 +102,11 @@ jobs:
           dest=base/'forward/401862844/capture/latest.json'
           if dest.exists():
               prior=json.loads(dest.read_bytes())
-              if prior.get('complete') is True:permitted=False
+              if prior.get('complete') is True:
+                  v15=pathlib.Path('docs/fbs/v15/forward/401862844/capture/latest.json')
+                  if v15.is_file():
+                      targets=json.loads(v15.read_bytes()).get('targets',{})
+                      permitted=permitted and not all(targets.get(k,{}).get('status') in ('selected','proven no two-sided contract') for k in ('winner','spread_certified','total_certified'))
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:
               print('admit='+str(permitted).lower(),file=f)
           print('Army–Navy capture window admitted:',permitted)
@@ -110,7 +121,11 @@ jobs:
           test -f docs/fbs/v14/forward/401862844/capture/latest.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- docs/fbs/v14/forward/401862844/capture
+          BASE=docs/fbs/v14/forward/401862844
+          FORWARD=docs/fbs/v15/forward/401862844/capture
+          python tools/fbs/v15/forward.py capture --source "$BASE/capture" --forecast "$BASE/forecast.json" --out "$FORWARD"
+          python tools/fbs/v15/weekly_board.py
+          git add -- "$BASE/capture" "$FORWARD" docs/fbs/v15/forward/week.{csv,md}
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Record the Army–Navy T−15 quote capture and forecast decisions'
           for attempt in 1 2 3; do
@@ -122,7 +137,7 @@ jobs:
           exit 1
 
   settlement:
-    needs: verify
+    needs: [verify, capture]
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 8
@@ -137,6 +152,12 @@ jobs:
           python tools/fbs/v14/settle_forward.py --capture "$BASE/capture" --out "$BASE/settlement"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          FORWARD=docs/fbs/v15/forward/401862844
+          if test -f "$FORWARD/capture/latest.json"; then
+            python tools/fbs/v15/forward.py settlement --source "$FORWARD/capture" --out "$FORWARD/settlement"
+            python tools/fbs/v15/weekly_board.py
+            git add -- "$FORWARD/settlement" docs/fbs/v15/forward/week.{csv,md}
+          fi
           git add -- "$BASE/settlement"
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Publish native Army–Navy settlements and per-policy grades'

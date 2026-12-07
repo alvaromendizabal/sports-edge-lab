@@ -1,3 +1,7 @@
+<!-- FBS_V15_VALIDATION -->
+**FBS 2026 validation and picks** · [Season and matched Kalshi results](docs/fbs/v15/current/README.md) · [All fixtures](docs/fbs/v15/current/season.csv) · [Today and next seven days](docs/fbs/v15/current/upcoming.md)
+<!-- /FBS_V15_VALIDATION -->
+
 <!-- SHARED_V15_OWNER_PROTOCOL -->
 ## V15 · Full-season Kalshi spreads and totals
 

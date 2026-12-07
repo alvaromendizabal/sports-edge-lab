@@ -1,0 +1,55 @@
+{
+  "anchor": "ridge2020_local160",
+  "attempts_per_trial": 1,
+  "blends": "Ridge2020 local160 YES probability times each of .25, .50, .75 plus remaining normalized paired native YES ask. Equal forecasts choose native NO.",
+  "classifiers": "Fit two fixed ridge logistic heads (ridge2020 local logit alone or with native normalized-ask logit) and one local NFL transfer calibration (tree global logit, totals only). Fit only strictly earlier seasons on same market and evidence definition, chronological verified settlement timestamp before first evaluation cutoff. Standardize in training only. L2=5, unpenalized intercept, Newton up to 40, convergence infinity norm <1e-7. Minimum 50 prior direct rows and 5 per class. Missing fit triggers common registered fallback. No other attempts.",
+  "competition": "FBS",
+  "controls": "Native higher buy ask. Normalize YES ask/(YES ask+NO ask) for its probability diagnostic. Equal ask selects NO. All sport policies with missing direct evidence fall back to this control on the known target. Winner without a paired price uses home baseline if its model is missing. Control remains missing without both asks.",
+  "distributions": {
+    "calibration": "Original two earlier football seasons, seven-day maturity guard and immutable residual indices.",
+    "methods": [
+      "global",
+      "local160",
+      "point"
+    ],
+    "models": [
+      "ridge2020",
+      "ridge2016",
+      "trees2020"
+    ]
+  },
+  "earlier_data_only": true,
+  "exposure": "The research design has seen V14 FBS 2026 and the NFL 2026 reversal diagnostic. No same-season fitted accuracy is published. Best-of-holdout rankings are explicitly selection-exposed.",
+  "folds": [
+    2024,
+    2025,
+    2026
+  ],
+  "id": "FBS_V15_VALIDATION_001",
+  "inference": "No fitted-on-evaluation-game statistic. Untimed historical target-specific issues remain retrospective; an early preissued score law alone establishes no cutoff issue. No FCS exclusions.",
+  "margin_market": "Reprice two verified V154 trained bias/graph+DraftKings annual fits; use strictly time-valid DK spread snapshot and two earlier seasons of original local football-grid residuals.",
+  "margin_tapes": "Each of the 18 registered V153 football perturbations and 14 V148 signed-margin models individually, score only when original team/season/feature and annual fit identities match. No binary transfer.",
+  "paired_uncertainty": "Deterministic ISO-week block bootstrap for paired accuracy differences (seed 186, 1000 replicates, minimum 5 blocks), Wilson 95% for individual accuracy.",
+  "registration_utc": "2026-12-07T01:57:00Z",
+  "seed": 186,
+  "selection": "50/50 annual 2024/25 validation accuracy, weighted Brier then stable policy ID; also 40/60,30/70,20/80,10/90. Require complete coverage and a direct grade each year for both seasons. Missing either season -> named a priori fixed V148 incumbent provisional, leave historical ranking unavailable. No 2026 results select this incumbent.",
+  "target_selector": "V15 T-900 maximin exact paired purchase asks, separate certified and observed",
+  "transfer": {
+    "calibrated": "earlier season ridge logit calibration then probability OVER > 0.45",
+    "challengers": [
+      "fbs_nfl_tree_total_original_q45",
+      "fbs_nfl_tree_total_calibrated_q45",
+      "fbs_nfl_tree_total_reversed_q45"
+    ],
+    "comparison": "all three paired against original and higher-ask market on identical local targets",
+    "fbs_adaptation": "Use FBS extra trees since 2020 and its prior-football-season global empirical score law on the sealed total. Predicates checked against the native settlement. Five additional threshold points checked for monotonicity for every produced distribution.",
+    "origin": "NFL",
+    "original": "probability OVER > 0.45",
+    "receiver": "FBS",
+    "reversed": "1 - probability OVER > 0.45",
+    "source": "V15_TRANSFER_NFL_TOTAL_DIRECTION_001",
+    "source_2026_exposed": true,
+    "source_sha256": "a581e52853967ab3e342fe65bc9ff177150366ef6c1fa7a9e01827139a1feda8"
+  },
+  "weekly": "Each Monday 00:00 UTC, rank the six original score distributions and three fixed native blends on 2026 rows settled strictly before that Monday, at least 35 complete grades each. Rank accuracy then Brier then ID. Fallback to the fixed incumbent before sufficient history."
+}

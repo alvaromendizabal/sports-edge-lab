@@ -1,0 +1,15 @@
+{
+  "at_threshold_direct": 305,
+  "audit_code_sha256": "6a2874ab2d13279354e5d2feb02b6ab8ec6bc3f15c0599277799a0ce6f4eb662",
+  "compared_all_grades": true,
+  "exact_quote_controls_checked": 171590,
+  "probability_threshold_checks": 61153,
+  "reconciled_scorecards": 564,
+  "scope": "all available sealed native targets, 2024/2025/2026, season labels",
+  "scorecards_sha256": "890f27fa56d1fbef531f9468e1ec815943d54f7e3c572fbc541aa566825b221d",
+  "settlements_sha256": "f2df6d6b9ce108b846b0890863a6d02a8dd397305bc58e81ce81ebde173b1f21",
+  "target_sha256": "3d82a1b49d0dec523d418dbe64bcb14b121142a0b5e35d27cbd0e5693f7cb1e1",
+  "tied_native_ask_reprices": 2039,
+  "ties_select_native_no": true,
+  "unique_repriced_rows": 182340
+}

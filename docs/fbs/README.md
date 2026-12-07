@@ -1,3 +1,7 @@
+<!-- FBS_V15_VALIDATION -->
+**FBS 2026 validation and picks** · [Season and matched Kalshi results](v15/current/README.md) · [All fixtures](v15/current/season.csv) · [Today and next seven days](v15/current/upcoming.md)
+<!-- /FBS_V15_VALIDATION -->
+
 <!-- FBS_V14_CURRENT -->
 ## FBS football · 2026 season on Kalshi
 
@@ -678,4 +682,3 @@ The latest authenticated V056 owner added 31 base fits and five statistical stat
 V057 prepares exact historical-recipe recovery, reusable per-candidate metrics before global closure, and bounded recovery that can advance after interruption. Its 64-unit chunks retain the eight-chunk ceiling, for an effective maximum of 512 units per recovery slice. Complete-population cache reuse requires independent canonical receipt, source and selector verification. No V057 AWS execution, new model improvement or automatic promotion is claimed. The requirement for hundreds of certified new feature concepts remains unmet.
 
 Evidence: [latest saved owner counts](actual-owner-v056.json), [historical scorecards and qualifications](historical-contenders-v057.json), and [FBS evidence dashboard](current.html). Publication is not a data refresh or model run. NFL, NBA and NCAA basketball retain their independent owners and evidence.
-

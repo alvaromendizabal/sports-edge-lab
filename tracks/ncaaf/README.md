@@ -1,3 +1,7 @@
+<!-- FBS_V15_VALIDATION -->
+**FBS 2026 validation and picks** · [Season and matched Kalshi results](../../docs/fbs/v15/current/README.md) · [All fixtures](../../docs/fbs/v15/current/season.csv) · [Today and next seven days](../../docs/fbs/v15/current/upcoming.md)
+<!-- /FBS_V15_VALIDATION -->
+
 <!-- FBS_V14_CURRENT -->
 ## FBS football · 2026 season on Kalshi
 
@@ -249,9 +253,3 @@ Apply the [shared research protocol](../../docs/RESEARCH_PROTOCOL.md). Establish
 **Current phase:** source acquisition and audit. No trained-model performance claim.
 
 </details>
-
-
-
-
-
-
