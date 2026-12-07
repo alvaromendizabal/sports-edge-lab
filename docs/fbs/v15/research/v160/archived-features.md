@@ -24,3 +24,5 @@ The source audit reopened the ACC, Big 12, Big Ten and SEC quality files and the
 For prior-play efficiency, the original comparator is the frozen saved ridge. For availability it is the unmodified opponent-graph margin. The efficiency test lost nine correct calls to Kalshi on each certified spread and total population. Across 15 certified spreads with paired early availability reports, one formerly wrong decision became correct and one correct decision became wrong. The original and adjusted graph each got 5/15 correct. On the observed 27, both got 12 correct. These results support retaining both negative and inconclusive findings. Neither trial had 2024 or 2025 validation coverage on these snapshot clocks.
 
 [All matched and fallback scorecards](V160_ARCHIVED_FEAT_VALIDATION.json) · [Play transfer registration](ppa_registration.json) · [Availability registration](availability_registration.json) · [Evaluation code](supplemental.py)
+
+Both reduced source panels were independently reconstructed from the immutable owner archive. [Source reconstruction receipts](V160_SUPPLEMENTAL_REBUILD.json)

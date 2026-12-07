@@ -21,6 +21,16 @@ HERE = Path(__file__).resolve().parent
 REPO = "https://github.com/alvaromendizabal/sports-edge-lab"
 ALLOWED = {".html", ".css", ".js", ".json", ".csv", ".md", ".gz", ".svg", ".png", ".jpg", ".webp"}
 REVIEWED_TEXT_ASSETS = {
+    "docs/fbs/v15/research/v160/supplemental.py":
+        "7a485dc870e85d62660a1e00b23393a133f66593e7679b835bfbdd67553efb3a",
+    "docs/fbs/v15/research/v160/check_science.py":
+        "de2cd39d91fe08fbf8705b876b55a59889e407c72fe8e9f1be33f35532efe515",
+    "docs/fbs/v15/research/v160/feature_study.py":
+        "5c74d40baf72e0bdd50f4b056d91d3706ee048e494bf819b5b6b28e66bdbb9af",
+    "docs/fbs/v15/research/v160/v160_forward.py":
+        "ca55ea293ae8a376e17fba014825f7db81c6d9480a2342a45872abf85b07f744",
+    "docs/fbs/v15/research/v160/v160_science.py":
+        "bebac372e1eb061c63c6f0d398f5f6e19c2b0159db97dfb5562f586d5d9b15bd",
     "docs/fbs/v15/research/transfer-ledger-entry.jsonl":
         "f8fbf914c43c5bcdaf78f24415c09b3b2f37debe58b5f6da5b80bd57b5864f4c",
     "docs/fbs/v14/research/settlement-weekly-2026-12-06/paired_effects.py":
