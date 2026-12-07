@@ -1,5 +1,7 @@
 # FBS upcoming picks issued December 7, 2026
 
+[Latest December 7 native quotes for the full season, including December 14–20](../pregame-20261207T230428Z-220f8bcf/README.md) · [Earlier verified source edition](../pregame-20261207T230200Z-4ac75887/README.md)
+
 All 41 named games have an outright pick, five have a spread pick and one has a total. The named schedule runs from Army–Navy on December 12 through the January 2 bowls. Seven later CFP slots await participants. The three open Kalshi series contained 46 winner events, five spread events and one total event. Five winner events involved only FCS teams.
 
 Army–Navy uses the primary Ridge issue from 2:22 p.m. Pacific. The other 40 games use the FBS Team8 challenger. Nine of those score distributions were frozen at 11:00 a.m. Pacific and the other 31 at 2:30:23 pm Pacific before this quote check. Each issued spread uses the executable pair that maximized the lower of its two native payouts. Settlement is pending.

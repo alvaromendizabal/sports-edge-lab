@@ -1,0 +1,13 @@
+{
+  "as_of_utc": "2026-12-07T23:02:00.074756+00:00",
+  "bytes": 47487,
+  "fixtures": 48,
+  "quoted": {
+    "spread": 5,
+    "total": 1,
+    "winner": 41
+  },
+  "rows": 144,
+  "sha256": "4ac75887fd4fb2afc2fdcbeaef5456c3daa08404d48d14883e29a1f77b603878",
+  "source": "verified pregame source publication"
+}
