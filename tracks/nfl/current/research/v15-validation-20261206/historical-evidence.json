@@ -296,5 +296,16 @@
     "status": "HTTP 429 on historical market list and again on a noncanonical winner quote; the canonical winner was recovered before second backoff",
     "initial_bundle_sha256": "00e008aa46af936965c9af3172a9aa1864d47d92ea48738dbabc2aec689e560e",
     "retry_bundle_sha256": "9e39f2e4fb214aa18a8a0629913d264367fe5ae092157776dc6010186cedbd73"
+  },
+  "training_vintage_audit": {
+    "before_2025_training_input_equivalence": "Across every available 1999\u20132024 fixture the retrospective origin and the pre-target snapshot have identical source values for every field except one independent vendor game identifier. The football_control pilot has no such numeric identifier input. The 13 postseason training rows in 2024 used the original rolling-history 72h score embargo rather than individual weekly publication witnesses. The public historical snapshot witnesses those same inputs before both 2025 targets.",
+    "fixture_count": 6991,
+    "differing_columns": {
+      "ftn": 46
+    },
+    "n181_raw_git_blob": "c42795e326293fa31521a271fcced9a40bac6d71",
+    "n181_raw_sha256": "b97b757dd323ba20d1bc7c296855d7015c864aa016163685211c0c8275099428",
+    "known_before_target_publication_utc": "2025-12-24T23:45:17.000Z",
+    "known_before_target_git_blob": "5328cc833a4e47ce86f163579ed5ccf80574214d"
   }
 }
