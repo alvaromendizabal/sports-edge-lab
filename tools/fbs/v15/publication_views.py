@@ -142,6 +142,22 @@ def render(receipt, bundle, read_head):
             path=root/name;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(original)
         for name,raw in out.items():
             path=root/name;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(raw)
+        # Rehydrate only a previously published, versioned study. The dashboard
+        # enforces its production-manifest and season scope before displaying it.
+        prior_dashboard = read_head(BASE+'dashboard-data.json')
+        if prior_dashboard:
+            prior_study = json.loads(prior_dashboard).get('qualification') or {}
+            report_path = prior_study.get('report', '')
+            if re.fullmatch(r'research/v[0-9]+-(?:qualification|validation)/README\.md', report_path):
+                summary_name = BASE+report_path.removesuffix('README.md')+'validation-summary.json'
+                summary = read_head(summary_name)
+                if summary:
+                    parsed = json.loads(summary)
+                    if (parsed.get('production_manifest')==manifest and isinstance(parsed.get('metrics'),list)
+                        and isinstance(parsed.get('season'),str)):
+                        destination=root/summary_name
+                        destination.parent.mkdir(parents=True,exist_ok=True)
+                        destination.write_bytes(summary)
         original=dashboard.ROOT,dashboard.BOARD,dashboard.CURRENT
         try:
             dashboard.ROOT=root;dashboard.BOARD=root/BASE;dashboard.CURRENT=root/current

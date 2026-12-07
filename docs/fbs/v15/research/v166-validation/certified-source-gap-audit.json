@@ -1,0 +1,41 @@
+{
+  "season": 2026,
+  "source_owner": "V165",
+  "marketwide_optimum_gaps": {
+    "spread": {
+      "completed": 901,
+      "certified": 658,
+      "uncertified": 243,
+      "provisional_with_observed_exact_pair": 239,
+      "no_paired_ask": 4,
+      "open_rival_contract_receipts": 732,
+      "current_best_certified_correct": 354,
+      "all_unresolved_correct_would_yield_at_most": 597,
+      "net_corrections_still_required_for_season_70pct": 34,
+      "full_season_70pct_threshold": 631
+    },
+    "total": {
+      "completed": 901,
+      "certified": 606,
+      "uncertified": 295,
+      "provisional_with_observed_exact_pair": 286,
+      "no_paired_ask": 9,
+      "open_rival_contract_receipts": 949,
+      "current_best_certified_correct": 312,
+      "all_unresolved_correct_would_yield_at_most": 607,
+      "net_corrections_still_required_for_season_70pct": 24,
+      "full_season_70pct_threshold": 631
+    }
+  },
+  "rival_cutoff_minute_UTC": {
+    "15": 1176,
+    "30": 30,
+    "45": 475
+  },
+  "scope": "Every public decisive-rival row joins a current unresolved fixture-market and interval checksum. None of these cutoffs lands on an hourly boundary, so a native hourly closing quote cannot recover the exact price at that cutoff. Stored interval witnesses may support exclusions. Numbers above use the current frozen 901-game cohort and assume existing certified targets and model calls stay fixed. No new spread or total certificates from this check.",
+  "source_sha256": {
+    "targets.jsonl": "c917b598c5cddeeda6af8a028c6d906ed1eaa3a9cfadc9165fefd38523f16f66",
+    "rival-quote-gaps.csv.gz": "dda108c291f638d8f54b5b896d803d0dc40fb98a08fa62281c54504d17c57192",
+    "season-leaders.json": "80ee881ea0b809b15c96e0976f758be581104e0741a2a2964de18eadb74d8312"
+  }
+}

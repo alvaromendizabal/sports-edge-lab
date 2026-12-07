@@ -37,6 +37,14 @@ No FBS-involved game is scheduled for 2026-12-07.
 - Spread · 328/658 (49.8%). Matched model 328/658, Kalshi 331/658.
 - Total · 302/606 (49.8%). Matched model 302/606, Kalshi 300/606.
 
+**V166 expanded source validation** · [Updated coverage, scorecards and native proof](research/v166-validation/README.md)
+
+| Market | Fixed model | Matched model / Kalshi | Unresolved finals |
+|---|---:|---:|---:|
+| Winner | 670/901 | 558 / 591 (780 games) | 0 |
+| Spread | 330/658 | 330 / 331 (658 games) | 243 |
+| Total | 284/606 | 284 / 300 (606 games) | 295 |
+
 [Production feature-removal comparisons](current/held-week-ablations.json) · 76 of 76 completed on held weeks. The last recorded comparison computed 0 and reused 76.
 
 [December 7 held-week classifier study](research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
@@ -75,3 +83,5 @@ The fixed model, weekly earlier-settled selection, highest observed 2026 validat
 [Immutable production editions and their public file digests](owner-runs/README.md)
 
 [V164 cold and resumed qualification, weekly model validation and guarded owner launch](research/v164-qualification/README.md)
+
+[V166 historical family validation, per-game choices and expanded winner control](research/v166-validation/README.md)

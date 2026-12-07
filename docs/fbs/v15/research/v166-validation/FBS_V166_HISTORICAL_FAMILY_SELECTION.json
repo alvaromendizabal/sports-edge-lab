@@ -1,0 +1,9 @@
+{
+  "id": "FBS_V166_PRIOR_SEASON_FAMILY_COMPARISON_R1",
+  "procedure": "Among the 56 disagreement-routing recipes per cohort, choose by most correct on identical 2025 targets settled strictly before the first 2026 held Monday. Ties favor keeping all families, then earlier-season router, then pooled router, then alphabetical removed-family name. Score the chosen recipe on every eligible 2026 fixture. No current-season label selects the recipe. Earlier-week experts may still update inside the year on strictly earlier settled contests. Also report 2025 calibration and 2026 held sample sizes, matched Kalshi and fixed scorecards, calls that change, and original issue count.",
+  "registered_utc": "2026-12-07T23:30:38.833862+00:00",
+  "scope": "Five independent FBS native cohorts, one selected 2026 recipe per cohort",
+  "scope_limit": "The design saw V165 prior and V166 aggregate 2026 results before this additional study. Historical recipe selection is 2025-only. 2024 native validation and forward evaluation remain separate.",
+  "sensitivity": "Describe always opposite the fixed call, always native YES and always native NO across the full populations. These simple comparisons were added after the 2026 aggregate was seen. Case descriptions use the chronologically first change correct and the first change wrong for the new 2026 diagnostic leader in each lane.",
+  "source_registration_sha256": "346548ec3042deb1e21fd9d32dbebaf707b2e2bca1ae83a7d5f6dc6b6a2cbd33"
+}

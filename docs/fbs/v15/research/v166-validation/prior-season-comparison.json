@@ -1,0 +1,433 @@
+{
+  "eligible_lanes": 5,
+  "lanes": [
+    {
+      "earliest_best_observed_policy_level_changes": [
+        {
+          "away": "Hawai'i",
+          "correct": true,
+          "cutoff_utc": "2026-08-29T22:45:00+00:00",
+          "fixed": "NO",
+          "game_id": "401858201",
+          "home": "Stanford",
+          "kalshi": "YES",
+          "no_label": "Hawai'i +4.5",
+          "outcome": "YES",
+          "selected": "YES",
+          "ticker": "KXNCAAFSPREAD-26AUG29HAWSTAN-STAN5",
+          "yes_label": "Stanford -4.5"
+        },
+        {
+          "away": "Akron",
+          "correct": false,
+          "cutoff_utc": "2026-09-03T22:45:00+00:00",
+          "fixed": "NO",
+          "game_id": "401858204",
+          "home": "Wake Forest",
+          "kalshi": "YES",
+          "no_label": "Akron +27.5",
+          "outcome": "NO",
+          "selected": "YES",
+          "ticker": "KXNCAAFSPREAD-26SEP03AKRWAKE-WAKE28",
+          "yes_label": "Wake Forest -27.5"
+        }
+      ],
+      "eligible_2025_before_week": 237,
+      "held_monday_utc": "2026-08-24T00:00:00+00:00",
+      "kind": "spread",
+      "latest_prior_settlement_utc": "2026-01-20T05:07:01.626517Z",
+      "past_correct": 126,
+      "proof": "certified",
+      "registered_candidates": 56,
+      "selected_2026_scorecard": {
+        "clock": "earlier_season",
+        "correct": 327,
+        "decisions_sha256": "b871f7ff5d5ba237fad4ca0ea0cfb2e9a77528d3af1cdea9cc76fadabb70cae4",
+        "direct": 75,
+        "direct_correct": 36,
+        "eligible_routed": 571,
+        "fallback": 583,
+        "fixed_correct": 330,
+        "fixed_only_vs_model": 39,
+        "graded": 658,
+        "kalshi_only": 168,
+        "kind": "spread",
+        "matched_direct": 75,
+        "matched_direct_kalshi": 36,
+        "matched_direct_model": 36,
+        "matched_kalshi": 331,
+        "matched_model": 327,
+        "matched_n": 658,
+        "missing": 0,
+        "model_only": 164,
+        "model_only_vs_fixed": 36,
+        "proof": "certified",
+        "removed": "none",
+        "rule": "pooled_opponents",
+        "season": 2026,
+        "week_bootstrap_fixed_delta95": [
+          -15,
+          8
+        ],
+        "week_bootstrap_matched_delta95": [
+          -29,
+          21
+        ],
+        "wilson95": [
+          0.4588861846366568,
+          0.535070071885672
+        ],
+        "wrong": 331
+      },
+      "simple_comparators_on_same_2026_contracts": {
+        "always_native_no": 317,
+        "always_native_yes": 341,
+        "opposite_fixed": 328
+      },
+      "tied_historical_leaders": 28
+    },
+    {
+      "earliest_best_observed_policy_level_changes": [
+        {
+          "away": "Hawai'i",
+          "correct": true,
+          "cutoff_utc": "2026-08-29T22:45:00+00:00",
+          "fixed": "NO",
+          "game_id": "401858201",
+          "home": "Stanford",
+          "kalshi": "YES",
+          "no_label": "Hawai'i +4.5",
+          "outcome": "YES",
+          "selected": "YES",
+          "ticker": "KXNCAAFSPREAD-26AUG29HAWSTAN-STAN5",
+          "yes_label": "Stanford -4.5"
+        },
+        {
+          "away": "UAB",
+          "correct": false,
+          "cutoff_utc": "2026-09-04T00:45:00+00:00",
+          "fixed": "NO",
+          "game_id": "401858424",
+          "home": "Illinois",
+          "kalshi": "YES",
+          "no_label": "UAB +24.5",
+          "outcome": "NO",
+          "selected": "YES",
+          "ticker": "KXNCAAFSPREAD-26SEP03UABILL-ILL25",
+          "yes_label": "Illinois -24.5"
+        }
+      ],
+      "eligible_2025_before_week": 391,
+      "held_monday_utc": "2026-08-24T00:00:00+00:00",
+      "kind": "spread",
+      "latest_prior_settlement_utc": "2026-01-20T05:07:01.626517Z",
+      "past_correct": 206,
+      "proof": "observed",
+      "registered_candidates": 56,
+      "selected_2026_scorecard": {
+        "clock": "earlier_season",
+        "correct": 444,
+        "decisions_sha256": "7fd7a321e56e3e008c917773b806b09f9d0ba413b2c403bdddcc769f8eebfe66",
+        "direct": 16,
+        "direct_correct": 7,
+        "eligible_routed": 763,
+        "fallback": 881,
+        "fixed_correct": 446,
+        "fixed_only_vs_model": 9,
+        "graded": 897,
+        "kalshi_only": 236,
+        "kind": "spread",
+        "matched_direct": 16,
+        "matched_direct_kalshi": 5,
+        "matched_direct_model": 7,
+        "matched_kalshi": 458,
+        "matched_model": 444,
+        "matched_n": 897,
+        "missing": 0,
+        "model_only": 222,
+        "model_only_vs_fixed": 7,
+        "proof": "observed",
+        "removed": "none",
+        "rule": "pooled_opponents",
+        "season": 2026,
+        "week_bootstrap_fixed_delta95": [
+          -7,
+          3
+        ],
+        "week_bootstrap_matched_delta95": [
+          -44,
+          15
+        ],
+        "wilson95": [
+          0.46235550044597995,
+          0.5276538403632429
+        ],
+        "wrong": 453
+      },
+      "simple_comparators_on_same_2026_contracts": {
+        "always_native_no": 430,
+        "always_native_yes": 467,
+        "opposite_fixed": 451
+      },
+      "tied_historical_leaders": 28
+    },
+    {
+      "earliest_best_observed_policy_level_changes": [
+        {
+          "away": "North Carolina",
+          "correct": true,
+          "cutoff_utc": "2026-08-29T15:45:00+00:00",
+          "fixed": "YES",
+          "game_id": "401856766",
+          "home": "TCU",
+          "kalshi": "NO",
+          "no_label": "Under 46.5",
+          "outcome": "NO",
+          "selected": "NO",
+          "ticker": "KXNCAAFTOTAL-26AUG29UNCTCU-47",
+          "yes_label": "Over 46.5"
+        },
+        {
+          "away": "Merrimack",
+          "correct": false,
+          "cutoff_utc": "2026-09-03T22:45:00+00:00",
+          "fixed": "NO",
+          "game_id": "401864424",
+          "home": "Delaware",
+          "kalshi": "NO",
+          "no_label": "Under 56.5",
+          "outcome": "NO",
+          "selected": "YES",
+          "ticker": "KXNCAAFTOTAL-26SEP03MRMKDEL-57",
+          "yes_label": "Over 56.5"
+        }
+      ],
+      "eligible_2025_before_week": 215,
+      "held_monday_utc": "2026-08-24T00:00:00+00:00",
+      "kind": "total",
+      "latest_prior_settlement_utc": "2026-01-20T05:10:31.104042Z",
+      "past_correct": 113,
+      "proof": "certified",
+      "registered_candidates": 56,
+      "selected_2026_scorecard": {
+        "clock": "earlier_week",
+        "correct": 310,
+        "decisions_sha256": "8629302009aeb27a2b33521967c56fd71cdb06d8deedb9a549ed72ca7af29c02",
+        "direct": 372,
+        "direct_correct": 199,
+        "eligible_routed": 485,
+        "fallback": 234,
+        "fixed_correct": 284,
+        "fixed_only_vs_model": 173,
+        "graded": 606,
+        "kalshi_only": 80,
+        "kind": "total",
+        "matched_direct": 372,
+        "matched_direct_kalshi": 186,
+        "matched_direct_model": 199,
+        "matched_kalshi": 300,
+        "matched_model": 310,
+        "matched_n": 606,
+        "missing": 0,
+        "model_only": 90,
+        "model_only_vs_fixed": 199,
+        "proof": "certified",
+        "removed": "trees_2020",
+        "rule": "pooled_opponents",
+        "season": 2026,
+        "week_bootstrap_fixed_delta95": [
+          -12,
+          63
+        ],
+        "week_bootstrap_matched_delta95": [
+          -3,
+          23
+        ],
+        "wilson95": [
+          0.4718054493261583,
+          0.5511513368967282
+        ],
+        "wrong": 296
+      },
+      "simple_comparators_on_same_2026_contracts": {
+        "always_native_no": 307,
+        "always_native_yes": 299,
+        "opposite_fixed": 322
+      },
+      "tied_historical_leaders": 2
+    },
+    {
+      "earliest_best_observed_policy_level_changes": [
+        {
+          "away": "North Carolina",
+          "correct": true,
+          "cutoff_utc": "2026-08-29T15:45:00+00:00",
+          "fixed": "YES",
+          "game_id": "401856766",
+          "home": "TCU",
+          "kalshi": "NO",
+          "no_label": "Under 46.5",
+          "outcome": "NO",
+          "selected": "NO",
+          "ticker": "KXNCAAFTOTAL-26AUG29UNCTCU-47",
+          "yes_label": "Over 46.5"
+        },
+        {
+          "away": "Akron",
+          "correct": false,
+          "cutoff_utc": "2026-09-03T22:45:00+00:00",
+          "fixed": "YES",
+          "game_id": "401858204",
+          "home": "Wake Forest",
+          "kalshi": "YES",
+          "no_label": "Under 50.5",
+          "outcome": "YES",
+          "selected": "NO",
+          "ticker": "KXNCAAFTOTAL-26SEP03AKRWAKE-51",
+          "yes_label": "Over 50.5"
+        }
+      ],
+      "eligible_2025_before_week": 356,
+      "held_monday_utc": "2026-08-24T00:00:00+00:00",
+      "kind": "total",
+      "latest_prior_settlement_utc": "2026-01-20T05:10:31.104042Z",
+      "past_correct": 186,
+      "proof": "observed",
+      "registered_candidates": 56,
+      "selected_2026_scorecard": {
+        "clock": "earlier_season",
+        "correct": 450,
+        "decisions_sha256": "00e68de6d081b6f4ae7c0ae8562e6f664994f71c79bce6ccf9f27024d361705a",
+        "direct": 490,
+        "direct_correct": 259,
+        "eligible_routed": 637,
+        "fallback": 402,
+        "fixed_correct": 422,
+        "fixed_only_vs_model": 231,
+        "graded": 892,
+        "kalshi_only": 65,
+        "kind": "total",
+        "matched_direct": 490,
+        "matched_direct_kalshi": 248,
+        "matched_direct_model": 259,
+        "matched_kalshi": 444,
+        "matched_model": 450,
+        "matched_n": 892,
+        "missing": 0,
+        "model_only": 71,
+        "model_only_vs_fixed": 259,
+        "proof": "observed",
+        "removed": "none",
+        "rule": "pooled_opponents",
+        "season": 2026,
+        "week_bootstrap_fixed_delta95": [
+          -8,
+          63
+        ],
+        "week_bootstrap_matched_delta95": [
+          -16,
+          30
+        ],
+        "wilson95": [
+          0.47172458958118,
+          0.5372055619777033
+        ],
+        "wrong": 442
+      },
+      "simple_comparators_on_same_2026_contracts": {
+        "always_native_no": 439,
+        "always_native_yes": 453,
+        "opposite_fixed": 470
+      },
+      "tied_historical_leaders": 28
+    },
+    {
+      "earliest_best_observed_policy_level_changes": [
+        {
+          "away": "Toledo",
+          "correct": true,
+          "cutoff_utc": "2026-09-04T23:45:00+00:00",
+          "fixed": "NO",
+          "game_id": "401858429",
+          "home": "Michigan State",
+          "kalshi": "YES",
+          "no_label": "Toledo",
+          "outcome": "YES",
+          "selected": "YES",
+          "ticker": "KXNCAAFGAME-26SEP04TOLMSU-MSU",
+          "yes_label": "Michigan State"
+        },
+        {
+          "away": "Oklahoma State",
+          "correct": false,
+          "cutoff_utc": "2026-09-05T19:30:00+00:00",
+          "fixed": "YES",
+          "game_id": "401856772",
+          "home": "Tulsa",
+          "kalshi": "NO",
+          "no_label": "Oklahoma State",
+          "outcome": "YES",
+          "selected": "NO",
+          "ticker": "KXNCAAFGAME-26SEP05OKSTTLSA-TLSA",
+          "yes_label": "Tulsa"
+        }
+      ],
+      "eligible_2025_before_week": 606,
+      "held_monday_utc": "2026-08-24T00:00:00+00:00",
+      "kind": "winner",
+      "latest_prior_settlement_utc": "2026-01-10T04:15:52.443206Z",
+      "past_correct": 460,
+      "proof": "established",
+      "registered_candidates": 56,
+      "selected_2026_scorecard": {
+        "clock": "earlier_season",
+        "correct": 685,
+        "decisions_sha256": "ea1b9f04c61ebf6afbb7406908e3b63d697b48103159b33b20590c946a70524c",
+        "direct": 77,
+        "direct_correct": 46,
+        "eligible_routed": 316,
+        "fallback": 824,
+        "fixed_correct": 670,
+        "fixed_only_vs_model": 31,
+        "graded": 901,
+        "kalshi_only": 33,
+        "kind": "winner",
+        "matched_direct": 77,
+        "matched_direct_kalshi": 54,
+        "matched_direct_model": 46,
+        "matched_kalshi": 591,
+        "matched_model": 573,
+        "matched_n": 780,
+        "missing": 0,
+        "model_only": 15,
+        "model_only_vs_fixed": 46,
+        "proof": "established",
+        "removed": "none",
+        "rule": "pooled_opponents",
+        "season": 2026,
+        "week_bootstrap_fixed_delta95": [
+          -5,
+          36
+        ],
+        "week_bootstrap_matched_delta95": [
+          -31,
+          -7
+        ],
+        "wilson95": [
+          0.7313225549875506,
+          0.7870002908856495
+        ],
+        "wrong": 216
+      },
+      "simple_comparators_on_same_2026_contracts": {
+        "always_native_no": 318,
+        "always_native_yes": 583,
+        "opposite_fixed": 231
+      },
+      "tied_historical_leaders": 28
+    }
+  ],
+  "parent_registration_sha256": "346548ec3042deb1e21fd9d32dbebaf707b2e2bca1ae83a7d5f6dc6b6a2cbd33",
+  "registration_sha256": "17175475f4b134f10fbca4e9831f2f205469d8ca71575355467bd0fe083deba1",
+  "status": "Prior-season-only choice; exploratory design; zero independent forward results"
+}

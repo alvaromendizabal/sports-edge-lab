@@ -1,0 +1,18 @@
+{
+  "audited_week_freezes": 358,
+  "distinct_signed_target_lanes": 5759,
+  "eligible_raw_predictions": 240070,
+  "independent_annual_cards": 560,
+  "independent_routing_arithmetic": "fractions of integers on every saved held decision",
+  "input_sha256": {
+    "V160_VALIDATION_PICKS.csv.gz": "d215fb1600bf55ed92e6bcb3fb23e39b41d131401f4026255d780a029987dcd7",
+    "VALIDATION_PICKS.csv.gz": "4131a66e8d02f1d11cd5d8d4b6ed81862c61e30d6ea05c652a64e1a2b75e0362",
+    "settlements.jsonl": "a70b0b063c367798ed796ff16e5124baa13eeaebd42b249bc19743a4336f631d",
+    "targets.jsonl": "c917b598c5cddeeda6af8a028c6d906ed1eaa3a9cfadc9165fefd38523f16f66"
+  },
+  "private_decision_tape_sha256": "9da04441a7aac1cbf6f1c076912a5137c5e62eec54938994a41d8045a1f6a0c0",
+  "production_manifest_sha256": "36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487",
+  "raw_forecasts_and_native_settlement_rejoined": true,
+  "registration_sha256": "346548ec3042deb1e21fd9d32dbebaf707b2e2bca1ae83a7d5f6dc6b6a2cbd33",
+  "verified_held_decisions": 322504
+}

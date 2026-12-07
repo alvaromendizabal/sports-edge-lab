@@ -1,0 +1,11 @@
+{
+  "id": "FBS_V166_CROSS_REPRESENTATIVE_NATIVE_WINNER_CONTROL_R1",
+  "registered_utc": "2026-12-07T23:26:04.876175+00:00",
+  "season": [
+    "2025",
+    "2026"
+  ],
+  "scope": "All settled FBS game winners in original canonical owner universe",
+  "single_native_pair": "Prefer original winner contract when it has verified both-sided cutoff prices. Otherwise require unique opposing team ticker in same KXNCAAFGAME mutually exclusive binary two-participant event with exactly two verified candidates, bound full-game win terms, NCAA settlement source, complementary native final results and exact-cutoff both asks on that single contract. Map original already-issued/held frozen winning team to selected market side; actual native NO on ask tie. No combining asks, synthetic complementation of canonical prices, or replacements when both available. Summary distinguishes each lane and original forecast issue class. No new original pregame issues or re-fit.",
+  "validation": "Verify terms and lifecycle on both contracts, independently reread exact close(s) and settlement against original target ledger, guard each original target/settlement/forecast identity on runtime reapplication; retain no pair when evidence incomplete. Carry canonical benchmark unchanged."
+}
