@@ -1,0 +1,300 @@
+{
+  "canonical_status": "PROVISIONAL 2024 has no graded target",
+  "seasons": {
+    "2024": {
+      "fixture_count": 285,
+      "matched_once": {
+        "KXNFLGAME": 0,
+        "KXNFLSPREAD": 0,
+        "KXNFLTOTAL": 0
+      },
+      "native_events_in_window": {
+        "KXNFLGAME": 0,
+        "KXNFLSPREAD": 0,
+        "KXNFLTOTAL": 0
+      }
+    },
+    "2025": {
+      "fixture_count": 285,
+      "matched_once": {
+        "KXNFLGAME": 280,
+        "KXNFLSPREAD": 284,
+        "KXNFLTOTAL": 284
+      },
+      "native_events_in_window": {
+        "KXNFLGAME": 283,
+        "KXNFLSPREAD": 285,
+        "KXNFLTOTAL": 285
+      }
+    }
+  },
+  "targets_verified_and_matched": {
+    "2024": {
+      "winner": 0,
+      "spread": 0,
+      "total": 0
+    },
+    "2025": {
+      "winner": 1,
+      "spread": 1,
+      "total": 0
+    }
+  },
+  "cutoff": "kickoff minus 900 seconds",
+  "score_class": "held-out 2025 retrospective price replay of 2024-only forecasts",
+  "target_families": {
+    "W": "V14_T15_WINNER_ALL_VERIFIED_R1",
+    "S_market_wide": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+    "S_observed": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1"
+  },
+  "model_trials": "one preselected 2024-only ridge pilot per quantity; no validation hyperparameter search",
+  "winner": {
+    "market": "winner",
+    "target": "V14_T15_WINNER_ALL_VERIFIED_R1",
+    "cutoff_utc": "2025-12-25T17:45:00Z",
+    "catalog_routes": [
+      "/trade-api/v2/historical/markets",
+      "/trade-api/v2/markets"
+    ],
+    "eligible_members": [
+      "KXNFLGAME-25DEC25DALWAS-DAL",
+      "KXNFLGAME-25DEC25DALWAS-WAS"
+    ],
+    "tie_policy": "50/50 for both teams; remove ties from team-winner accuracy",
+    "ticker": "KXNFLGAME-25DEC25DALWAS-DAL",
+    "yes": "Dallas",
+    "no": "Washington on decisive games",
+    "yes_ask": "79/100",
+    "no_ask": "11/50",
+    "control": "YES",
+    "quote_source_sha256": "f71f0f1702fdfb6212fa0d8eb0f1fc0d8d31f71fdad4bb77b0789b54d07df3aa",
+    "terms_source_sha256": "ec5df5b8f20ab15b60a63942851522f593d59a8b2cd527ae5f71dd7a107e032d",
+    "selection_sha256": "9919cede2841b224e4aea443b2a34105c2387dfde30bc8b8f231418e9aabd1a8",
+    "settlement": "YES",
+    "settled_utc": "2025-12-25T21:15:50.007817Z",
+    "pilot_probability_yes_given_decisive": 0.5719645997397557,
+    "pilot_pick": "YES",
+    "pilot_tie_probability": 0.03058226216532705,
+    "pilot_correct": true,
+    "pilot_decision_sha256": "4050e4ecbef553843d0150d077a448e8e50213de1d62e9f7bb443da423322373"
+  },
+  "spread": {
+    "prediction_received_seal_sha256": "acba9aa7e723c57eb6e015622d703463e2b02cc6b034c9fee1544f403e3c3c46",
+    "policy": "N202 sport-only ridge 2024 pilot, original-direction uncalibrated pre-2025 residual law",
+    "selection_exposure": "preselected recipe and known historical case; no use of validation outcomes to fit",
+    "market": "spread",
+    "population": "best observed and market-wide certified, same game",
+    "rows_final_2025": 285,
+    "heldout_validated": 1,
+    "correct": 1,
+    "wrong": 0,
+    "model_only": 0,
+    "control_only": 0,
+    "accuracy_wilson_95": [
+      0.20654931437723745,
+      1
+    ],
+    "model_brier": 0.08411342503752711,
+    "control_correct": 1,
+    "forecast": {
+      "game_id": "2025_17_DAL_WAS",
+      "ticker": "KXNFLSPREAD-25DEC25DALWAS-DAL9",
+      "cutoff_utc": "2025-12-25T17:45:00Z",
+      "native_yes_p": 0.29002314569276555,
+      "side": "NO",
+      "clock_repairs": [
+        "2024_21_WAS_PHI"
+      ],
+      "replayed_direct": 1,
+      "fallback": 0,
+      "missing": 0,
+      "issue": "retrospective reconstructed heldout forecast; no original issue",
+      "data_training_season": 2024,
+      "native_rule": "away margin >9.5",
+      "control": "NO",
+      "control_implied_yes_normalized": 0.48514851485148514
+    },
+    "source": {
+      "pilot_seal_sha256": "1e6e986cf050ee149fc5455d100f33773a8db14bef01a8e62b337c351c3f8670",
+      "clock_proof_sha256": "fbf5df60c677b3b535ef465abe153365e380e676fff384830fe564ab4bc0456e",
+      "catalog_menu_ask_settlement_sha256": "490439dea7d1423ae0f3f96b9ee263359106f6daba600db703404b9c2066ae6f",
+      "schedule_source_sha256": "0b669c36bd96b71322b10d4f3b5d2b444d86e56c1dc2d2d4f9d4aa4128afe408"
+    }
+  },
+  "total": {
+    "status": "UNAVAILABLE",
+    "reason": "rate backoff before quote recovery"
+  },
+  "public_source_audit": {
+    "coverage": {
+      "2024": {
+        "fixture_count": 285,
+        "matched_once": {
+          "KXNFLGAME": 0,
+          "KXNFLSPREAD": 0,
+          "KXNFLTOTAL": 0
+        },
+        "native_events_in_window": {
+          "KXNFLGAME": 0,
+          "KXNFLSPREAD": 0,
+          "KXNFLTOTAL": 0
+        }
+      },
+      "2025": {
+        "fixture_count": 285,
+        "matched_once": {
+          "KXNFLGAME": 280,
+          "KXNFLSPREAD": 284,
+          "KXNFLTOTAL": 284
+        },
+        "native_events_in_window": {
+          "KXNFLGAME": 283,
+          "KXNFLSPREAD": 285,
+          "KXNFLTOTAL": 285
+        }
+      }
+    },
+    "recipe": "nflverse regular and postseason fixture ledger, date and team ticker match, LA/LAR JAX/JAC WAS/WSH known aliases; catalog discovery only",
+    "season_ledger_source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+    "ledger_sha256": "459e4184012e45e6ac9c768b7480322c308107d54d7cd43b34dae85755b5cfeb",
+    "series_pages": {
+      "KXNFLGAME": [
+        {
+          "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLGAME&limit=200",
+          "sha256": "c7c830b058016afabf8c8de777779ff09d69d51c597c7293039995e12af3c652"
+        },
+        {
+          "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLGAME&limit=200&cursor=CgYI8NWc1QYSF0tYTkZMR0FNRS0yNlNFUDEzTllKVEVO",
+          "sha256": "b54b08f156010fa07da37bfcdc2952556944e2bb0d8cd16543e4f5df8f4db586"
+        },
+        {
+          "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLGAME&limit=200&cursor=CgYI0IHEyAYSF0tYTkZMR0FNRS0yNU5PVjA5SkFDSE9V",
+          "sha256": "0a73db82c5db3047883f5b400dae6d07b315e33e86d39180b332c73268a7b230"
+        }
+      ],
+      "KXNFLSPREAD": [
+        {
+          "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLSPREAD&limit=200",
+          "sha256": "800473c2a04988adacd4e92bed43aaf50c476b58f8ae7ab33e80dcb7b2a6bfe7"
+        },
+        {
+          "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLSPREAD&limit=200&cursor=CgYI8NWc1QYSGUtYTkZMU1BSRUFELTI2U0VQMTNDTEVKQUM",
+          "sha256": "722c89c9567d472446709de22689f69c46f59ff1e12282b95a2bddc80e76c8fc"
+        },
+        {
+          "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLSPREAD&limit=200&cursor=CgYI0IHEyAYSGUtYTkZMU1BSRUFELTI1Tk9WMDlKQUNIT1U",
+          "sha256": "3df3b93186536bd548c1f1e4f7fe55596c4adbf6efe83ddb92b48f7fe8c33533"
+        }
+      ],
+      "KXNFLTOTAL": [
+        {
+          "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLTOTAL&limit=200",
+          "sha256": "efeeeba5cdf8f5fca525e52680f69aa9e360763837950152d599a68c3d27dd6b"
+        },
+        {
+          "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLTOTAL&limit=200&cursor=CgYI8NWc1QYSGEtYTkZMVE9UQUwtMjZTRVAxM0NMRUpBQw",
+          "sha256": "81dff86a3e3ee59908ff79d2d02e0ccaecf735485cd9ea049e999420355d303d"
+        },
+        {
+          "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLTOTAL&limit=200&cursor=CgYI0IHEyAYSGEtYTkZMVE9UQUwtMjVOT1YwOUpBQ0hPVQ",
+          "sha256": "2488bd03dcf6f45bf19ec7e2aa768c8ef1633932c8d1caeebc8052a76b621f7c"
+        }
+      ]
+    }
+  },
+  "parity": {
+    "margin": {
+      "heldout_original_means_matched": 285,
+      "max_abs_error": 1.2878587085651816e-14
+    },
+    "prediction_seal_sha256": "1e6e986cf050ee149fc5455d100f33773a8db14bef01a8e62b337c351c3f8670",
+    "total": {
+      "heldout_original_means_matched": 285,
+      "max_abs_error": 1.4210854715202004e-14
+    }
+  },
+  "input_clock_witness": {
+    "public_source": "https://github.com/nflverse/nfldata/blob/402cd20d5c35de98b565a9886db0bf09d8bb8b95/data/games.csv",
+    "published_utc": "2025-12-24T23:45:17.000Z",
+    "source_git_blob": "5328cc833a4e47ce86f163579ed5ccf80574214d",
+    "source_sha256": "81d78ab0afb0cf2e8d7052e16afdd3a185e86b7e16eb1c79e56f5f19ca4b17d8",
+    "families": "The retained football_control raw columns read only the short_match_margin/short_match_total prior contexts, constructed from four 4-game points inputs. Original source version for those postseason feature rows is unrecorded. Each actual primitive and fixture identity is exactly reproduced from pre-T historical source.",
+    "proof": {
+      "2024_21_WAS_PHI": {
+        "four_prior_inputs": {
+          "away_points_for_w04": 30.25,
+          "away_points_allowed_w04": 23.5,
+          "home_points_for_w04": 27.75,
+          "home_points_allowed_w04": 13.0
+        },
+        "prior_games": {
+          "away": [
+            "2024_17_ATL_WAS",
+            "2024_18_WAS_DAL",
+            "2024_19_WAS_TB",
+            "2024_20_WAS_DET"
+          ],
+          "home": [
+            "2024_17_DAL_PHI",
+            "2024_18_NYG_PHI",
+            "2024_19_GB_PHI",
+            "2024_20_LA_PHI"
+          ]
+        }
+      },
+      "2024_19_MIN_LA": {
+        "four_prior_inputs": {
+          "away_points_for_w04": 23.25,
+          "away_points_allowed_w04": 23.0,
+          "home_points_for_w04": 17.25,
+          "home_points_allowed_w04": 13.5
+        },
+        "prior_games": {
+          "away": [
+            "2024_15_CHI_MIN",
+            "2024_16_MIN_SEA",
+            "2024_17_GB_MIN",
+            "2024_18_MIN_DET"
+          ],
+          "home": [
+            "2024_15_LA_SF",
+            "2024_16_LA_NYJ",
+            "2024_17_ARI_LA",
+            "2024_18_SEA_LA"
+          ]
+        }
+      },
+      "2024_20_WAS_DET": {
+        "four_prior_inputs": {
+          "away_points_for_w04": 28.0,
+          "away_points_allowed_w04": 24.0,
+          "home_points_for_w04": 36.75,
+          "home_points_allowed_w04": 27.0
+        },
+        "prior_games": {
+          "away": [
+            "2024_16_PHI_WAS",
+            "2024_17_ATL_WAS",
+            "2024_18_WAS_DAL",
+            "2024_19_WAS_TB"
+          ],
+          "home": [
+            "2024_15_BUF_DET",
+            "2024_16_DET_CHI",
+            "2024_17_DET_SF",
+            "2024_18_MIN_DET"
+          ]
+        }
+      }
+    }
+  },
+  "probe": {
+    "attempts_http": [
+      2,
+      3
+    ],
+    "status": "HTTP 429 on historical market list and again on a noncanonical winner quote; the canonical winner was recovered before second backoff",
+    "initial_bundle_sha256": "00e008aa46af936965c9af3172a9aa1864d47d92ea48738dbabc2aec689e560e",
+    "retry_bundle_sha256": "9e39f2e4fb214aa18a8a0629913d264367fe5ae092157776dc6010186cedbd73"
+  }
+}
