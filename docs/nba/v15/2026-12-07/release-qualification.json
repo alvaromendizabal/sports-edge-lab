@@ -1,29 +1,96 @@
 {
-  "owner": "nba",
-  "executable_sha256": "66ae1652f4b36162bf2e1fb5fe9657903d7c278cdcee932458f1fe2df33b1585",
-  "parent_sha256": "f6636c13028e3d2e5a5474f2f196fc22bf54d06e960a8d1c5bc1b6606656455d",
-  "parent_owner_return": "806c28e44771ee125014e2386d8e6caae1b3fddcc7012bcfc8382900897ca238",
-  "historical_target_seconds": 900,
-  "upcoming_clock": "latest verified pregame at invocation",
   "code_on_space_and_s3_verified": true,
-  "qualified": true,
+  "executable_sha256": "ee99f82a1174795005a313e6a1696e08cc3665d83a513f17110863c78e3154b3",
+  "historical_target_seconds": 900,
+  "legacy_flags": "finite one-pass behavior",
   "main_launched": false,
-  "receipt_sha256": "a3666d1668bfc6cfbe4192b6e4c7ec53b61eeec76885e30d15108a6df2121908",
-  "guarded_launcher_sha256": "f06f800c42f56805709040be69a3de3f8b2ebf68080207ccfee16e2f306ee1cb",
-  "versioned_launcher": "RUN_NBA_V15_66ae1652f4b3.sh",
-  "fixed_clock_checks": 7,
-  "json_compat_fixtures": 7,
-  "space_tests": {
+  "owner": "nba",
+  "owner_entrypoint": "nba_v15_owner_r1.pyz",
+  "parent_owner_return": "6d00954c55373ff6da13c636eddabe29bb3b6619f3466b719518829ce4e16150",
+  "parent_sha256": "66ae1652f4b36162bf2e1fb5fe9657903d7c278cdcee932458f1fe2df33b1585",
+  "qualified": true,
+  "tests": {
     "cold": {
-      "run": "20261207T215138.893662Z-c7e056",
-      "verified_files": 72,
-      "manifest_sha256": "70230ed2bd76722af284aeefddfb622851ee36b6a1a77868260a900575bf901c",
-      "journal_sha256": "0f3a7e6b0782ab3b515cd2b2a2cf8caaef012c1ce4446f46c9d8fdc6a800d961",
-      "progress_events": 127,
-      "completed_steps": 18,
-      "weekly_selector_decisions": 3691,
-      "weekly_selector_tasks": 12,
-      "weekly_selector_freezes": 153,
+      "completed_steps": 23,
+      "current_picks": 36,
+      "elapsed_seconds": 87.559,
+      "journal_sha256": "56bedef65167eb6fd817fcb8f779581b7d1f7e81f0ee3cc206131de806ffee9b",
+      "manifest_sha256": "26d38f2058019bcc9539b7fa03f29561401ec8052aba6a56bb6781082cca81a8",
+      "new_studies": {
+        "b101": {
+          "checked_reused": 0,
+          "checked_total": 5808,
+          "decisions": 25515728,
+          "new_fits": 0,
+          "new_ledgers": 5808,
+          "reused_ledgers": 0,
+          "scored_comparisons": 38512,
+          "task_count": 10
+        },
+        "empirical_tail": {
+          "checked_reused": 0,
+          "checked_total": 6,
+          "decisions": 5544,
+          "new_fits": 0,
+          "reused_tasks": 0,
+          "scored_comparisons": 18,
+          "task_count": 6
+        },
+        "four_way": {
+          "checked_reused": 0,
+          "checked_total": 4,
+          "decisions": 3691,
+          "new_tasks": 4,
+          "reused_tasks": 0,
+          "scored_comparisons": 8,
+          "task_count": 4,
+          "weekly_freezes": 157
+        },
+        "native_neighbors": {
+          "checked_reused": 0,
+          "checked_total": 12,
+          "decisions": 7382,
+          "new_tasks": 12,
+          "reused_tasks": 0,
+          "scored_comparisons": 16,
+          "task_count": 12
+        },
+        "pair_policy": {
+          "checked_reused": 0,
+          "checked_total": 15,
+          "decisions": 123720,
+          "new_tasks": 15,
+          "reused_tasks": 0,
+          "scored_comparisons": 264,
+          "task_count": 15
+        },
+        "saved_review": {
+          "checked_reused": 0,
+          "checked_total": 15,
+          "new_fits": 0,
+          "reused_tasks": 0,
+          "scored_comparisons": 568,
+          "task_count": 15
+        },
+        "womens_score_shrink": {
+          "checked_reused": 0,
+          "checked_total": 12,
+          "decisions": 22146,
+          "new_fits": 0,
+          "reused_tasks": 0,
+          "scored_comparisons": 72,
+          "task_count": 12
+        }
+      },
+      "progress_events": 180,
+      "score_transport": {
+        "comparisons": 36,
+        "decision_sha256": "dac15b54ed8f8f67b718e023ae0beb6843aef5e5a95303cd44f33ca60eda2d34",
+        "decisions": 11073,
+        "reuse": 0,
+        "tasks": 12,
+        "weekly_freezes": 40
+      },
       "source_tasks": {
         "new": 336,
         "reused": 0,
@@ -31,7 +98,7 @@
         "total": 336
       },
       "transfers": {
-        "computed_utc": "2026-12-07T21:52:13.897509+00:00",
+        "computed_utc": "2026-12-07T22:33:44.554066+00:00",
         "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
         "decisions": 24024,
         "fitted_weekly_panels": 178,
@@ -45,69 +112,107 @@
         "status": "completed_available_registered_comparisons",
         "task_count": 30
       },
-      "score_transport": {
-        "comparisons": 36,
-        "decision_sha256": "dac15b54ed8f8f67b718e023ae0beb6843aef5e5a95303cd44f33ca60eda2d34",
-        "decisions": 11073,
-        "reuse": 0,
-        "tasks": 12,
-        "weekly_freezes": 40
-      },
-      "window_fixtures": 45,
-      "current_picks": 36
-    },
-    "warm": {
-      "run": "20261207T215225.656499Z-3b01fa",
-      "verified_files": 72,
-      "manifest_sha256": "2f9617f463513a22a0778e6811d5568676382fadbe47c01037c27d54db201f78",
-      "journal_sha256": "81b12fd00d626df3cb87e671b97931b0661bde7405d3c384cd20eb3783a5d11b",
-      "progress_events": 110,
-      "completed_steps": 18,
+      "verified_files": 134,
       "weekly_selector_decisions": 3691,
-      "weekly_selector_tasks": 12,
       "weekly_selector_freezes": 153,
-      "source_tasks": {
-        "new": 0,
-        "reused": 336,
-        "source_deferred": 0,
-        "total": 336
-      },
-      "transfers": {
-        "computed_utc": "2026-12-07T21:52:32.657992+00:00",
-        "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
-        "decisions": 24024,
-        "fitted_weekly_panels": 178,
-        "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
-        "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
-        "new_fits": 0,
-        "new_tasks": 0,
-        "reused_fits": 178,
-        "reused_tasks": 30,
-        "scored_comparisons": 73,
-        "status": "completed_available_registered_comparisons",
-        "task_count": 30
-      },
-      "score_transport": {
-        "comparisons": 36,
-        "decision_sha256": "dac15b54ed8f8f67b718e023ae0beb6843aef5e5a95303cd44f33ca60eda2d34",
-        "decisions": 11073,
-        "reuse": 12,
-        "tasks": 12,
-        "weekly_freezes": 40
-      },
-      "window_fixtures": 45,
-      "current_picks": 36
+      "weekly_selector_tasks": 12,
+      "window_fixtures": 45
+    },
+    "fixed_clock": {
+      "checks": 7,
+      "script_sha256": "e943e73da8af2b56e1e55418a4f0686ef37a628b36b2e14d5fd15cde75a7ac1b"
+    },
+    "isolated_source_failures": {},
+    "json_compat": {
+      "bounded_fixtures": 7
+    },
+    "live_git_readback": {
+      "commit": "2e2e53881932db68f04aace4afe08d9929f1ddcc",
+      "files": 11,
+      "publisher_code_sha256": "6a516e7bebb8e96c877cefc7044a8887fecc1e96e9492c74a49eff41c345e350",
+      "receipt_sha256": "4bad052741ee4ad187664b297e72225c5270696b1a2ea93f943023fc0cbf9012"
     },
     "resume": {
-      "run": "20261207T215151.939448Z-7b9cdd",
-      "verified_files": 72,
-      "manifest_sha256": "f42f65cdf600fb110e5ea4bf62e4582d818ebb533ff592260b3dd4098342448a",
-      "journal_sha256": "e52584eab2de7b0d948a8380ebbb080bb1e593231b7b358275ef2bdf4f56a5b5",
-      "progress_events": 119,
-      "completed_steps": 18,
-      "weekly_selector_decisions": 2541,
-      "weekly_selector_tasks": 12,
-      "weekly_selector_freezes": 141,
+      "completed_steps": 23,
+      "current_picks": 3,
+      "elapsed_seconds": 56.143,
+      "journal_sha256": "93eb632f507a68e6e03fd4afd75e91f63ccc2c6fea499d56d5266e1c7c860e80",
+      "manifest_sha256": "0909de84afa6db9caf0fb148fc0d313baaff0533a2115eca6fe15ff9b7d05d38",
+      "new_studies": {
+        "b101": {
+          "checked_reused": 0,
+          "checked_total": 5808,
+          "decisions": 18558432,
+          "new_fits": 0,
+          "new_ledgers": 5808,
+          "reused_ledgers": 0,
+          "scored_comparisons": 38512,
+          "task_count": 10
+        },
+        "empirical_tail": {
+          "checked_reused": 0,
+          "checked_total": 6,
+          "decisions": 3831,
+          "new_fits": 0,
+          "reused_tasks": 0,
+          "scored_comparisons": 18,
+          "task_count": 6
+        },
+        "four_way": {
+          "checked_reused": 0,
+          "checked_total": 4,
+          "decisions": 2541,
+          "new_tasks": 4,
+          "reused_tasks": 0,
+          "scored_comparisons": 8,
+          "task_count": 4,
+          "weekly_freezes": 141
+        },
+        "native_neighbors": {
+          "checked_reused": 0,
+          "checked_total": 12,
+          "decisions": 5082,
+          "new_tasks": 12,
+          "reused_tasks": 0,
+          "scored_comparisons": 16,
+          "task_count": 12
+        },
+        "pair_policy": {
+          "checked_reused": 0,
+          "checked_total": 15,
+          "decisions": 88224,
+          "new_tasks": 15,
+          "reused_tasks": 0,
+          "scored_comparisons": 264,
+          "task_count": 15
+        },
+        "saved_review": {
+          "checked_reused": 0,
+          "checked_total": 15,
+          "new_fits": 0,
+          "reused_tasks": 0,
+          "scored_comparisons": 564,
+          "task_count": 15
+        },
+        "womens_score_shrink": {
+          "checked_reused": 0,
+          "checked_total": 12,
+          "decisions": 15246,
+          "new_fits": 0,
+          "reused_tasks": 0,
+          "scored_comparisons": 72,
+          "task_count": 12
+        }
+      },
+      "progress_events": 174,
+      "score_transport": {
+        "comparisons": 36,
+        "decision_sha256": "fbc40658a6dde7f3267275b4f5d0481f809a3ba18391114f67e6bf3a5cce075b",
+        "decisions": 7623,
+        "reuse": 0,
+        "tasks": 12,
+        "weekly_freezes": 37
+      },
       "source_tasks": {
         "new": 3,
         "reused": 4,
@@ -115,7 +220,7 @@
         "total": 7
       },
       "transfers": {
-        "computed_utc": "2026-12-07T21:52:04.207878+00:00",
+        "computed_utc": "2026-12-07T22:33:38.200289+00:00",
         "decision_sha256": "94908d9dc231788bebd106436e94c9dcf548eb503210ca146347dc80c96955fb",
         "decisions": 16137,
         "fitted_weekly_panels": 163,
@@ -129,16 +234,143 @@
         "status": "completed_available_registered_comparisons",
         "task_count": 30
       },
+      "verified_files": 134,
+      "weekly_selector_decisions": 2541,
+      "weekly_selector_freezes": 141,
+      "weekly_selector_tasks": 12,
+      "window_fixtures": 1
+    },
+    "warm": {
+      "completed_steps": 23,
+      "current_picks": 36,
+      "elapsed_seconds": 39.063,
+      "journal_sha256": "fe4a91789bc150e27b906c2518a39ecb827a081392753a99e7c6b9be9a09b082",
+      "manifest_sha256": "56995a2d495a60825867feb47558d157644173f46a2a7fd22e6518f7713745ab",
+      "new_studies": {
+        "b101": {
+          "checked_reused": 5808,
+          "checked_total": 5808,
+          "decisions": 25515728,
+          "new_fits": 0,
+          "new_ledgers": 0,
+          "reused_ledgers": 5808,
+          "scored_comparisons": 38512,
+          "task_count": 10
+        },
+        "empirical_tail": {
+          "checked_reused": 6,
+          "checked_total": 6,
+          "decisions": 5544,
+          "new_fits": 0,
+          "reused_tasks": 6,
+          "scored_comparisons": 18,
+          "task_count": 6
+        },
+        "four_way": {
+          "checked_reused": 4,
+          "checked_total": 4,
+          "decisions": 3691,
+          "new_tasks": 0,
+          "reused_tasks": 4,
+          "scored_comparisons": 8,
+          "task_count": 4,
+          "weekly_freezes": 157
+        },
+        "native_neighbors": {
+          "checked_reused": 12,
+          "checked_total": 12,
+          "decisions": 7382,
+          "new_tasks": 0,
+          "reused_tasks": 12,
+          "scored_comparisons": 16,
+          "task_count": 12
+        },
+        "pair_policy": {
+          "checked_reused": 15,
+          "checked_total": 15,
+          "decisions": 123720,
+          "new_tasks": 0,
+          "reused_tasks": 15,
+          "scored_comparisons": 264,
+          "task_count": 15
+        },
+        "saved_review": {
+          "checked_reused": 15,
+          "checked_total": 15,
+          "new_fits": 0,
+          "reused_tasks": 15,
+          "scored_comparisons": 568,
+          "task_count": 15
+        },
+        "womens_score_shrink": {
+          "checked_reused": 12,
+          "checked_total": 12,
+          "decisions": 22146,
+          "new_fits": 0,
+          "reused_tasks": 12,
+          "scored_comparisons": 72,
+          "task_count": 12
+        }
+      },
+      "progress_events": 162,
       "score_transport": {
         "comparisons": 36,
-        "decision_sha256": "fbc40658a6dde7f3267275b4f5d0481f809a3ba18391114f67e6bf3a5cce075b",
-        "decisions": 7623,
-        "reuse": 0,
+        "decision_sha256": "dac15b54ed8f8f67b718e023ae0beb6843aef5e5a95303cd44f33ca60eda2d34",
+        "decisions": 11073,
+        "reuse": 12,
         "tasks": 12,
-        "weekly_freezes": 37
+        "weekly_freezes": 40
       },
-      "window_fixtures": 1,
-      "current_picks": 3
+      "source_tasks": {
+        "new": 0,
+        "reused": 336,
+        "source_deferred": 0,
+        "total": 336
+      },
+      "transfers": {
+        "computed_utc": "2026-12-07T22:34:43.459038+00:00",
+        "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
+        "decisions": 24024,
+        "fitted_weekly_panels": 178,
+        "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+        "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+        "new_fits": 0,
+        "new_tasks": 0,
+        "reused_fits": 178,
+        "reused_tasks": 30,
+        "scored_comparisons": 73,
+        "status": "completed_available_registered_comparisons",
+        "task_count": 30
+      },
+      "verified_files": 134,
+      "weekly_selector_decisions": 3691,
+      "weekly_selector_freezes": 153,
+      "weekly_selector_tasks": 12,
+      "window_fixtures": 45
+    },
+    "warm_scientific_cache_seed": {
+      "existing_verified": 0,
+      "independent_cache_keys": {
+        "b101": 10,
+        "four_way": 4,
+        "nba_pairs": 15,
+        "nba_sparse_tail": 6,
+        "nba_womens_shrink": 12,
+        "neighbors": 12,
+        "saved_arrays": 1,
+        "saved_model_review": 15
+      },
+      "main_launched": false,
+      "new_fits": 0,
+      "newly_installed": 76,
+      "verified_cache_files": 76
     }
-  }
+  },
+  "upcoming_clock": "latest verified pregame at invocation",
+  "receipt_sha256": "5ffcc011ec424fc8e68ea8a62bb578b4e3e97c1a94f6098a4f16f2cf1eb5b067",
+  "launcher": "RUN_NBA_V15_ee99f82a1174.sh",
+  "launcher_sha256": "55e299a1b74f3b87c8633ac304c7de53af8db0c159d5dfdc0cabd1b63ddd43e1",
+  "public_research_commit": "51cd7d10c2c9ff240d33ebe0508d25c90a24fb6d",
+  "public_research_readback_files": 61,
+  "public_research_readback_bytes": 23229437
 }
