@@ -18,7 +18,7 @@ A bounded December 6 recovery finished at 4:13 p.m. Pacific. It resolved four pr
 
 The $1 winning settlement includes the returned stake. The spread requires both payouts to reach 1.86× exactly 15 minutes before scheduled kickoff. A denominator of 544 means 544 of the 901 completed games had verifiable selected spread contracts. Among the 279 unresolved spreads, 204 had a qualifying pair whose ranking could still change with missing rival quotes. At least 748 and at most 823 completed fixtures had an eligible spread. In 125 games a single unresolved ticker could change or establish the selected contract.
 
-[Season leaderboard and per-game standings](current/README.md) · [Every completed fixture](current/season.csv) · [Unresolved contracts by fixture](research/quote-recovery-queue.csv) · [Coverage audit](research/coverage-audit.json) · [Army–Navy early and cutoff picks](forward/401862844/README.md)
+[Season leaderboard and per-game standings](current/README.md) · [Every completed fixture](current/season.csv) · [Unresolved contracts by fixture](current/quote-recovery-queue.csv) · [Coverage audit](current/coverage-audit.json) · [Army–Navy early and cutoff picks](forward/401862844/README.md)
 
 An additional comparison on these same cutoffs used only earlier settlements to select a recipe each week. It recorded 582/776 all-price winners, 277/544 spreads and 189/365 totals. Choosing the best recipe after seeing all 2026 outcomes gave 588/776, 296/544 and 191/365. The spread result needed 85 more correct picks to reach 70%. [Paired results, uncertainty and per-game picks](research/settlement-weekly-2026-12-06/README.md)
 
