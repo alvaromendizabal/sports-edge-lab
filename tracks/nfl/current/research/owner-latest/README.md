@@ -1,6 +1,6 @@
 # Current NFL owner results
 
-[Current V15 scorecard](../v15-validation-20261206-2244/README.md) · [Weekly picks](../v15-validation-20261206-2244/weekly-picks.md) · [Full season and missing games](../v15-validation-20261206-2244/season-fixtures.csv) · [10:15 p.m. production verification](../v15-forecast-validation-20261206-2210/verified-owner-return.json)
+[December 7 verified scorecard](../v15-validation/README.md) · [December 7–14 picks](../v15-validation/weekly-picks.md) · [Full season](../v15-validation/season-fixtures.csv) · [Missing games](../v15-validation/missing-games.csv) · [Verified publication](../v15-validation/sync-receipt.json)
 
 ## Archived V14 owner report snapshot
 
@@ -19,3 +19,4 @@ Current-season selection exposure, missing targets and original issue clocks rem
 | retained-score-forecasts | 27 | [CSV](retained-score-forecasts.csv) · [JSON](retained-score-forecasts.json) |
 
 Individual forecast probabilities are rounded to 0.1 percentage point and point centers to 0.1 point. Private recipes, raw asks, model bodies and private paths are excluded. Source publication, hosted deployment and research execution are separate events.
+

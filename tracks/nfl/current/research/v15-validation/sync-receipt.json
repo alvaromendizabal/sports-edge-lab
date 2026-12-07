@@ -1,32 +1,37 @@
 {
   "schema": "nfl.v15.github-sync/2",
   "owner": "NFL",
-  "run_id": "20261207T055259Z-56babc3a79",
-  "production_manifest_sha256": "3d7e0dbe31be10919e44620629f8849f3db6c2f7bedd6f4f924afa354db6cdd0",
-  "package_sha256": "694ff9d80c086150b13f216e0c0e2f6195893f443a08ebdf9e52be73013a86c9",
-  "members": 1670,
-  "parts": 1,
+  "branch": "main",
+  "repo": "alvaromendizabal/sports-edge-lab",
+  "status": "VERIFIED_PRODUCTION_PROJECTION",
+  "qualification_only": false,
   "member_bytes_basis": "pointer-authenticated ZIP directory and streamed byte count",
-  "sizes_fingerprint": "bcddcef534b2e7a576c83830aab657bbd3910c468c47fb6dc3d2201f1b8f98e2",
+  "run_id": "20261207T181113Z-d3380dc2eb",
+  "owner_manifest_sha256": "ac202cc816283a5c596f84feec4e499b63c21087320700b59c7fe696254661a4",
+  "production_manifest_sha256": "ac202cc816283a5c596f84feec4e499b63c21087320700b59c7fe696254661a4",
+  "package_sha256": "30094fbbc98872ec3fb76cce6ae96286ab50bf02bb195b75b1f04fba400d6de5",
+  "members": 2811,
+  "parts": 1,
+  "sizes_fingerprint": "73acc1da9b41c453e7b55757c2f74204cb5ed3809b94e8de24e89f51985a95e3",
   "source_inputs": {
     "owner-validation-summary.json": {
-      "bytes": 2816,
-      "sha256": "d85975c0b544bc9d28b8403a466f8b826ff344682efa6f76cca841ac6e61b0cc"
+      "sha256": "a2b0f76c9ed2e5031f732921547d70d2abd95281dccbbda4bb5d0bc078dc7ddf",
+      "bytes": 13125
     },
     "season-fixtures.csv": {
-      "bytes": 202703,
-      "sha256": "3b49914b248fa70d6dd62c2919e998c39486928016424c66b66e5272a0db757b"
+      "sha256": "3b49914b248fa70d6dd62c2919e998c39486928016424c66b66e5272a0db757b",
+      "bytes": 202703
     },
     "missing-games.csv": {
-      "bytes": 58471,
-      "sha256": "e9a1eecfbec3ce2d5cab8dc66b41099e0fede99b9e9d45edad251d30efb95f67"
+      "sha256": "e9a1eecfbec3ce2d5cab8dc66b41099e0fede99b9e9d45edad251d30efb95f67",
+      "bytes": 58471
     },
     "weekly-picks.csv": {
-      "bytes": 41642,
-      "sha256": "8336124c93c532c73303f366101a87bf0cc4389804114ca30c4b4dba2a3344a7"
+      "sha256": "15ba0ae5e4410d82d319434e3a00e3849b5c218ef6796708c023d429c09d342d",
+      "bytes": 23873
     }
   },
-  "source_inventory_items": 78,
+  "source_inventory_items": 99,
   "target_ids": [
     "V14_T15_WINNER_ALL_VERIFIED_R1",
     "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
@@ -34,14 +39,9 @@
     "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
     "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1"
   ],
-  "status": "VERIFIED_PRODUCTION_PROJECTION",
-  "branch": "main",
-  "repo": "alvaromendizabal/sports-edge-lab",
-  "qualification_only": false,
-  "owner_verified_utc": "2026-12-07T06:15:09Z",
-  "owner_manifest_sha256": "3d7e0dbe31be10919e44620629f8849f3db6c2f7bedd6f4f924afa354db6cdd0",
-  "production_report": "tracks/nfl/current/research/v15-owner-20261206-2215-verified",
-  "latest_reviewed_board": "tracks/nfl/current/research/v15-validation-20261206-2244",
+  "production_report": "tracks/nfl/current/research/v15-validation",
+  "latest_reviewed_board": "tracks/nfl/current/research/v15-validation",
+  "owner_verified_utc": "2026-12-07T18:52:08Z",
   "public_file_count": 4,
   "public_files": [
     "matched-validation.csv",
@@ -51,20 +51,20 @@
   ],
   "production_outputs": {
     "matched-validation.csv": {
-      "bytes": 1081,
-      "sha256": "a45f64d5e94a2b4805cc072cccb6603e532d286313f256ebbf4a64a5ee54a52b"
+      "sha256": "a45f64d5e94a2b4805cc072cccb6603e532d286313f256ebbf4a64a5ee54a52b",
+      "bytes": 1081
     },
     "missing-games.csv": {
-      "bytes": 57232,
-      "sha256": "69393652ad982885a2fd36341d93420e62e4cd889845bcf0f9ef0e1eddd5e9de"
+      "sha256": "69393652ad982885a2fd36341d93420e62e4cd889845bcf0f9ef0e1eddd5e9de",
+      "bytes": 57232
     },
     "season-fixtures.csv": {
-      "bytes": 182610,
-      "sha256": "83121e21c04db41aee0c762eef8f9e57132f13fba1fc8029b5931801c22b8e74"
+      "sha256": "83121e21c04db41aee0c762eef8f9e57132f13fba1fc8029b5931801c22b8e74",
+      "bytes": 182610
     },
     "weekly-picks.csv": {
-      "bytes": 41477,
-      "sha256": "511df748dcca9ac5aa3fbd004ce1c56170f0abf8d89690026dc0bcf815b84339"
+      "sha256": "fb11c711ce81dd02f0a8c3833133acea60b5497e5c4bedff28858d39e341c1de",
+      "bytes": 23352
     }
   },
   "current_outputs": {
@@ -81,11 +81,11 @@
       "bytes": 182610
     },
     "weekly-picks.csv": {
-      "sha256": "dfe29227d5eda8c319313c3daccf1126c0a71d33f6770845b9af7824eb8778f9",
-      "bytes": 38047
+      "sha256": "fb11c711ce81dd02f0a8c3833133acea60b5497e5c4bedff28858d39e341c1de",
+      "bytes": 23352
     }
   },
-  "later_verified_native_utc": "2026-12-07T06:44:20.040931+00:00",
-  "weekly_preserved_original_decisions": 36,
-  "weekly_updated_early_previews": 45
+  "latest_verified_native_utc": "2026-12-07T18:51:55.209223+00:00",
+  "weekly_available_picks": 46,
+  "weekly_missing_lines": 2
 }
