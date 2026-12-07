@@ -1,0 +1,65 @@
+[
+  {
+    "market": "spread",
+    "population": "certified",
+    "policy": "joint_margin_a57b871ec2a9",
+    "graded": 621,
+    "matched_n": 621,
+    "identical_row_set": true,
+    "contract_and_result_set_sha256": "33c5145fb244d5d357d5a68b15623b37b594e3b5377bc7d72c37f9e581b8cb91"
+  },
+  {
+    "market": "spread",
+    "population": "observed",
+    "policy": "joint_margin_21be93b59987",
+    "graded": 897,
+    "matched_n": 897,
+    "identical_row_set": true,
+    "contract_and_result_set_sha256": "c765012f62682e5da170d7acf291420d29e1ef55cab4e1a05127f49352a09136"
+  },
+  {
+    "market": "total",
+    "population": "certified",
+    "policy": "sport_calibration",
+    "graded": 559,
+    "matched_n": 559,
+    "identical_row_set": true,
+    "contract_and_result_set_sha256": "5308b6a29f3dad53117214a4c1f7dffe3d954a684bbc6f01f57a44dde4a47bfe"
+  },
+  {
+    "market": "total",
+    "population": "observed",
+    "policy": "opposite_score_edge",
+    "graded": 892,
+    "matched_n": 892,
+    "identical_row_set": true,
+    "contract_and_result_set_sha256": "d7109451417150f0d202a66642bd2fa633f9cf8696caab209859198b00261570"
+  },
+  {
+    "market": "winner",
+    "population": "established",
+    "policy": "dk_bias_saved_cdf",
+    "graded": 901,
+    "matched_n": 780,
+    "identical_row_set": true,
+    "contract_and_result_set_sha256": "f763d10ff2cc3f6273f340b7a6413a10b3ec051e9f5a2d2250321cb7de60a7df"
+  },
+  {
+    "market": "winner",
+    "population": "established",
+    "policy": "dk_graph_saved_cdf",
+    "graded": 901,
+    "matched_n": 780,
+    "identical_row_set": true,
+    "contract_and_result_set_sha256": "f763d10ff2cc3f6273f340b7a6413a10b3ec051e9f5a2d2250321cb7de60a7df"
+  },
+  {
+    "market": "winner",
+    "population": "established",
+    "policy": "native_calibration",
+    "graded": 901,
+    "matched_n": 780,
+    "identical_row_set": true,
+    "contract_and_result_set_sha256": "f763d10ff2cc3f6273f340b7a6413a10b3ec051e9f5a2d2250321cb7de60a7df"
+  }
+]

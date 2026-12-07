@@ -1,0 +1,30 @@
+{
+  "report_sha256": "caaa066e307517259c1ad7c6b9e0155890b3301cb27177fe03e2c69ffafe30fc",
+  "mode": "ungraded original early issue",
+  "markets": {
+    "spread": {
+      "genuine_native_source_sha256": "7c23d15473f6cec3ebcfa6b7fd77693a0518fa9d239709cfc4bf0477c4779cb5",
+      "target_sha256": "656ad7dee3833097800ff032d26ee0999f4d81bee9adb45a10a5440cedb367e1",
+      "terms_sha256": "02b9693c06b01ff38d9f1fd3e7f23bb3928f168b9b3e879c3fae2153c1e3eb78",
+      "quote_utc": "2026-12-07T21:30:15+00:00",
+      "issued_utc": "2026-12-07T21:30:15.979190+00:00",
+      "pick": "Army +1.5"
+    },
+    "total": {
+      "genuine_native_source_sha256": "4626b4292007c06667b25fc7d06f20bd6022bbc470c8a7a1356a7e09c0d09f69",
+      "target_sha256": "b71df761f8637c5179296ed03551a2f7b58731a7ec6d5771ead1e9212b50306a",
+      "terms_sha256": "1121db6a5e001d26ba371057b9e33fac0fb1dab4f4834838741dd9f355dd2c12",
+      "quote_utc": "2026-12-07T21:30:16+00:00",
+      "issued_utc": "2026-12-07T21:30:16.118376+00:00",
+      "pick": "Over 37.5"
+    },
+    "winner": {
+      "genuine_native_source_sha256": "47565383585228a278dcea17ef03fd8974a41da74c512f119e88b6a02f15b310",
+      "target_sha256": "085f6099eeabde40bc234305ceb582a01864f78b868380d3dcbcd4fc8d646dd5",
+      "terms_sha256": "ec3fa3a52435c1b73c5bf4e1dbc685987271a36700168b4c0a6676e8be014f6d",
+      "quote_utc": "2026-12-07T21:30:15+00:00",
+      "issued_utc": "2026-12-07T21:30:15.786402+00:00",
+      "pick": "Navy"
+    }
+  }
+}

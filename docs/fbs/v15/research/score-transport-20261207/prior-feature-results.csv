@@ -1,0 +1,39 @@
+market,proof,removed,comparison,n_2025,removal_correct_2025,complete_correct_2025,net_2025,n_2026,removal_correct_2026,complete_correct_2026,net_2026
+winner,established,fixed_score,tie in at least one,606,458,458,0,901,699,699,0
+spread,certified,fixed_score,worse twice,227,108,120,-12,621,310,317,-7
+total,certified,fixed_score,changed direction,196,106,107,-1,558,282,277,5
+spread,observed,fixed_score,worse twice,391,181,195,-14,897,430,454,-24
+total,observed,fixed_score,changed direction,356,192,189,3,892,437,440,-3
+winner,established,team8,tie in at least one,606,458,458,0,901,697,699,-2
+spread,certified,team8,changed direction,227,118,120,-2,621,318,317,1
+total,certified,team8,changed direction,196,108,107,1,558,275,277,-2
+spread,observed,team8,changed direction,391,198,195,3,897,445,454,-9
+total,observed,team8,improved twice,356,196,189,7,892,448,440,8
+winner,established,points8,improved twice,606,459,458,1,901,700,699,1
+spread,certified,points8,worse twice,227,115,120,-5,621,314,317,-3
+total,certified,points8,improved twice,196,109,107,2,558,284,277,7
+spread,observed,points8,worse twice,391,193,195,-2,897,446,454,-8
+total,observed,points8,tie in at least one,356,189,189,0,892,431,440,-9
+winner,established,opponent_adjusted,improved twice,606,459,458,1,901,700,699,1
+spread,certified,opponent_adjusted,worse twice,227,114,120,-6,621,307,317,-10
+total,certified,opponent_adjusted,improved twice,196,109,107,2,558,281,277,4
+spread,observed,opponent_adjusted,worse twice,391,193,195,-2,897,445,454,-9
+total,observed,opponent_adjusted,worse twice,356,186,189,-3,892,436,440,-4
+winner,established,overround,improved twice,606,459,458,1,901,700,699,1
+spread,certified,overround,worse twice,227,118,120,-2,621,307,317,-10
+total,certified,overround,improved twice,196,109,107,2,558,279,277,2
+spread,observed,overround,changed direction,391,196,195,1,897,453,454,-1
+total,observed,overround,tie in at least one,356,186,189,-3,892,440,440,0
+winner,established,native_confidence_curvature,tie in at least one,606,458,458,0,901,699,699,0
+spread,certified,native_confidence_curvature,changed direction,227,114,120,-6,621,319,317,2
+total,certified,native_confidence_curvature,improved twice,196,108,107,1,558,291,277,14
+spread,observed,native_confidence_curvature,worse twice,391,187,195,-8,897,443,454,-11
+total,observed,native_confidence_curvature,changed direction,356,196,189,7,892,438,440,-2
+spread,certified,adjacent_strikes,changed direction,227,110,120,-10,621,320,317,3
+total,certified,adjacent_strikes,improved twice,196,111,107,4,558,284,277,7
+spread,observed,adjacent_strikes,changed direction,391,206,195,11,897,446,454,-8
+total,observed,adjacent_strikes,worse twice,356,187,189,-2,892,436,440,-4
+spread,certified,score_disagreement_interactions,changed direction,227,113,120,-7,621,318,317,1
+total,certified,score_disagreement_interactions,changed direction,196,106,107,-1,558,285,277,8
+spread,observed,score_disagreement_interactions,tie in at least one,391,195,195,0,897,449,454,-5
+total,observed,score_disagreement_interactions,tie in at least one,356,190,189,1,892,440,440,0

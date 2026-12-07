@@ -1,8 +1,8 @@
 # FBS V162 guarded owner package
 
-V162 passed a cold and resumed qualification in the owner Space on December 7. The SHA-256 digests matched the durable S3 copies. The main V162 run is ready for the owner to launch. The latest completed production run is [V161](../../execution-latest.md).
+V162 passed a cold and resumed qualification in the owner Space on December 7. The SHA-256 digests matched the durable S3 copies. At qualification, V161 was the latest completed owner. The owner subsequently ran V162 at 1:06 p.m. Pacific. [V162 production results](../v162-production/README.md) · [V161 production receipt](https://github.com/alvaromendizabal/sports-edge-lab/blob/2b1587c25d467b77cab1151cf75c50bb33370183/docs/fbs/v15/execution-latest.md)
 
-The cold qualification exercised a resumable stop (exit 75). The resumed run restored three groups and exited 0. A second owner process hit the existing lock and exited 73. Worker, wall-time and cost guard tests each rejected the invalid request with exit 2. The tests covered 5,646 saved incumbent reprices, the 844 weekly classifier fits, and all 207 current 2026 batch quote checks. Three of 76 feature-removal comparisons ran in this qualification. The owner run has 73 more on these inputs, plus 208 further native source batches covering 3,253 candidates from 2025.
+The cold qualification exercised a resumable stop (exit 75). The resumed run restored three groups and exited 0. A second owner process hit the existing lock and exited 73. Worker, wall-time and cost guard tests each rejected the invalid request with exit 2. The tests covered 5,646 saved incumbent reprices, the 844 weekly classifier fits, and all 207 current 2026 batch quote checks. Three of 76 feature-removal comparisons ran in this qualification. These tests left 73 more comparisons and 208 source batches covering 3,253 candidates for the subsequent owner run.
 
 | Artifact | SHA-256 |
 |---|---|
@@ -13,7 +13,7 @@ The cold qualification exercised a resumable stop (exit 75). The resumed run res
 | Qualification board | `04f32b9802f7d0c65d7329b55059ce618988ec9b1491fdff6ed50ad7157ca496` |
 | Qualification receipt | `da604c28ec862da2aade93db69426aa8129a83de3f248954239034ef3ad83a48` |
 
-Run this in the owner Space to check the installed launcher and start V162.
+The owner used this guarded V162 command for the December 7 production run.
 
 ```bash
 cd /home/sagemaker-user && echo "41fe993c3ad6768101fd6533025dbc89cbd0f621eea5ac6274f80651899ab56e  FBS_V162_LAUNCH_8cda8de9013e.sh" | sha256sum --check --strict - && bash ./FBS_V162_LAUNCH_8cda8de9013e.sh
