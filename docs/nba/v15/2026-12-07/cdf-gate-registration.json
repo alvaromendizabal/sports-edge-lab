@@ -1,0 +1,26 @@
+{
+  "id": "NBA_V15_NCAAW_FBS_TWO_POINT_GATE_20261207_R1",
+  "parent_ids": [
+    "V15_NCAAW_LOCAL_QUALIFICATION_3",
+    "V15_NCAAW_LOCAL_QUALIFICATION_4",
+    "FBS_V15_NCAAW_NFL_TWO_POINT_GATE_R1"
+  ],
+  "registration_utc": "2026-12-07T20:14:48.121748+00:00",
+  "exposure": "Owner prior season and current-season replay summaries and transferred results were known. The receiving gate results were unexamined at registration. Selection exposed.",
+  "trials": 1,
+  "new_fits": 0,
+  "time": "Only previously qualified signed T\u221260 model distributions and sealed T\u221215 targets",
+  "models": {
+    "spread": "original registered raw Huber CDF",
+    "total": "original registered raw histogram gradient boosting CDF"
+  },
+  "method": "Use the smallest integer with raw cumulative probability >= 0.5 as the score median. Use home-minus-away NBA points for spreads and combined points for totals. Within two NBA points of the sealed native threshold (inclusive), choose the fixed shorter-payout control. Otherwise retain the registered raw model side. On missing model inputs use the established control fallback. No threshold tuning.",
+  "populations": "Every settled observed and certified market, independently. No promotion. Earlier seasons require fold-specific discrete score CDFs at multiple points or saved medians.",
+  "metrics": [
+    "correct/wrong/graded",
+    "control and raw model same rows",
+    "Wilson and paired date-block intervals",
+    "direct, fallback, gated counts",
+    "discordant correctness pairs"
+  ]
+}

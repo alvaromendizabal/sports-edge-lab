@@ -32,5 +32,7 @@
   },
   "all_pages_exhausted": true,
   "source_policy": "Existing signed score-law probability first; otherwise registered paired-score recipe using 336 earlier NBA official finals and the newest eligible score preview. Native selection precedes forecast and uses independent exact payout ranks. Home YES preferred for winner. Prices in dollars per contract before fees. Forecast and side issue clocks are distinct from publication and historical T-15.",
-  "board_generated_utc": "2026-12-07T20:13:24.730413+00:00"
+  "board_generated_utc": "2026-12-07T20:13:24.730413+00:00",
+  "issue_time_convention": "The side issue in the downloadable ledgers uses completed batch time, the conservative time by which every selected side was calculated. The earlier retained version records batch entry. All sides and prices are identical.",
+  "first_public_issue_commit": "f246a82274ee6650f31d219f854e8ddc225eb2d6"
 }

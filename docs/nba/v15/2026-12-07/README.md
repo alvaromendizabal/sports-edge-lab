@@ -1,0 +1,43 @@
+# NBA validation and picks · December 7, 2026
+
+The official 2026–27 season ledger contains **336 finals**. Every final has a settled winner contract and two executable sides on both an observed spread and an observed total at exactly 15 minutes before scheduled tip. All three observed-market comparisons cover the same 336 fixtures. **No policy established 70% on spreads or totals.** The forward board includes 45 fixtures for December 7–14 Pacific. All four games today have all three picks. [Today plus seven days](upcoming.md) · [Following Monday–Sunday](following-week.md)
+
+## Matched results at T−15
+
+| Market | Finals | Paired fixtures | Market-wide proof | Unresolved in this population | Graded | Best trained, right / wrong | Accuracy (95% Wilson interval) | Kalshi right / graded | More trained calls needed for 70% |
+|---|---:|---:|---:|---:|---:|---:|---|---|---:|
+| Winner | 336 | 336 | Fixed team contract | 0 | 336 | 220 / 116 | 65.5% (60.2–70.4%) | 223/336 (66.4%) | 16 |
+| Spread, best observed line | 336 | 336 | 257 | 0 | 336 | 180 / 156 | 53.6% (48.2–58.8%) | 182/336 (54.2%) | 56 |
+| Total, best observed line | 336 | 336 | 248 | 0 | 336 | 179 / 157 | 53.3% (47.9–58.5%) | 189/336 (56.3%) | 57 |
+| Spread, proven best line | 336 | 336 | 257 | 79 | 257 | 144 / 113 | 56.0% (49.9–62.0%) | 146/257 (56.8%) | 36 |
+| Total, proven best line | 336 | 336 | 248 | 88 | 248 | 137 / 111 | 55.2% (49.0–61.3%) | 138/248 (55.6%) | 37 |
+
+The trained column selects the best observed trained policy in the recovered owner's registered comparison on each population. The observed-spread policy supplied 16 model decisions and used its registered Kalshi fallback on 320 games. It gained four calls and lost six against Kalshi. The best fully sport-only fitted spread model scored **173/336**. All 336 fitted winner and total decisions were direct. Those policies gained 26 and 76 calls respectively against the control and lost 29 and 86. [All registered comparisons and issue classes](validation.md) All current-season rankings are selection-exposed.
+
+The fixed control chose the side with the shorter gross purchase payout on the identical contract and native NO on a tie. It needed 54 more correct observed spread calls and 47 more correct observed total calls to reach 70%. The market-wide proven populations are subsets of the observed populations. A rival with an unresolved quote can prevent proof even when both asks on the selected contract are known. [Every completed fixture](completed-fixtures.csv) · [Full 1,231-fixture season ledger](full-season-fixtures.csv) · [Matched scorecards and fallback counts](scorecard.csv) · [Target ledger with individual missing quotes and rival tickers, compressed CSV](target-ledger.csv.gz)
+
+## Validation history and issue times
+
+The prior-season trained nominees carried forward to **162/336 spreads and 166/336 totals** on the observed 2026–27 lines. The shorter-payout control led the 2025–26 observed validation with 561/1,071 spreads (52.4%) and 581/1,066 totals (54.5%). Its winner record was 41/68 in 2024–25 and 730/1,060 in 2025–26. No authenticated spread or total target qualified in 2024–25, so a two-season line-picking champion remains unproven. [Historical validation by year, including weighting sensitivity](../2026-12-06/history/README.md)
+
+Two Huber spread variants had original pre-cutoff conditional picks on ten unique games that matched the eventual V15 ticker and terms. Each scored **2/10**. Counting the same ten fixtures again on the certified ledger would double-count them. Original declarations used the predecessor target. The retrospective scoring of all 336 finals preserves its calculation time. New pregame picks retain their quote, forecast and issue clocks. [Original issues and commitments](original-issues.csv)
+
+## What the transfer tests found
+
+A rule imported from NCAA women’s basketball through NFL and FBS uses Kalshi when the forecast falls within two points of the strike. Applied to the saved NBA distributions, it improved spreads from 160 to 167 correct and totals from 165 to 176 correct on the same 336 games. The totals change corrected 24 misses and lost 13 correct calls. The gain over the original model was 3.3 percentage points (paired date-block 95% interval +0.6 to +6.2). Kalshi still had 13 more correct total calls. [Saved-distribution registration](cdf-gate-registration.json) · [Paired results](cdf-gate-results.csv)
+
+We also tested the rule with the owner's last-ten-game NBA scoring baseline. The ungated baseline scored **186/336 spreads (55.4%)**, four above Kalshi. It used team scoring for 311 decisions and the market fallback for 25. Using Kalshi within two points reduced it to 182. On the earlier 2025–26 validation the ungated baseline trailed Kalshi, 553/1,071 against 561/1,071. On 2026–27 observed totals the rule improved that baseline from 172 to 180, still nine behind Kalshi. This replay assumes that earlier game results were available 48 hours after scheduled tip. Neither transfer earned promotion. [Registration made before grading](two-point-registration.json) · [All years, paired changes and uncertainty](two-point-validation.csv)
+
+## Contract proof
+
+Each spread and total ranks one native contract by its smaller reciprocal buy-ask payout, then its larger payout, then ascending canonical ticker. The sealed selection uses the genuine native quote close at the cutoff. Enclosing quote bounds can rule out a rival. Seven selected spreads and 29 selected totals had at least one payout below 1.86. The uncapped rule retained them.
+
+The cutoff books supplied exact paired asks on **6,617 of 11,088 spread contracts** and **5,458 of 9,744 total contracts**. After resolving rival bounds, 79 spreads and 88 totals still lack market-wide proof. The latest owner return was recovered from 37 verified files. The local replay repriced the saved forecasts and reproduced 54,598 policy rows with zero new fits. The three additional official finals and nine native settlements were independently rechecked. [Repricing and source hashes](validation-proof.json) · [Fresh final receipts](updated-final-receipts.json) · [Settled example with terms and payouts for each market](settled-examples.csv)
+
+## Pregame board
+
+The December 7–14 board has **44 named winner forecasts and one NBA Cup final awaiting its teams**. The latest native series snapshots supplied executable picks for 24 winners, six spreads and six totals. The other rows identify the missing market or matchup. Quotes were observed at 12:11:06–07 p.m. Pacific. The model's decisions were recorded by 12:13:25 p.m. Pacific. Pregame probabilities describe the forecast on the quoted line. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Following week](following-week.md)
+
+## Owner release
+
+The December 7 release passed cold start, warm start and checkpoint interruption/resume on the owner Space. Each test reconstructed all 40 return files. Local replay of the new archive matched the sides, prices and probabilities on all 36 available pregame picks. The repaired release uses the established home-team YES winner contract where listed and prices eligible saved score distributions on available pregame lines. The main run is reserved for the owner. [Reconciled board checks](package-checks.json) · [Durable release qualification](release-qualification.json)

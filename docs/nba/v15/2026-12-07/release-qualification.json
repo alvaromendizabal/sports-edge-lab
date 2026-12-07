@@ -1,0 +1,45 @@
+{
+  "owner": "NBA",
+  "receipt_sha256": "96d6e0d56285e1d8734c2906e499c7003100a0f40e95757e25f48b7aab0e0b3f",
+  "executable_sha256": "9089e2d23e26451863ce7d84025aa0ace3b48b3607d19555c75793f2fceede78",
+  "parent_sha256": "38db63d9c645dc0e59c83a0ad069a3341e0f0d24c31a257a6138b3198ceb8c3c",
+  "historical_target_seconds": 900,
+  "upcoming_clock": "latest verified pregame at invocation",
+  "code_on_space_and_s3_verified": true,
+  "qualified": true,
+  "main_launched": false,
+  "space_tests": {
+    "cold": {
+      "source_tasks": {
+        "new": 3,
+        "reused": 0,
+        "total": 3
+      },
+      "verified_files": 40,
+      "current_picks": 3,
+      "manifest_sha256": "f3791bbd46aca6af792869bfe2647be2e1e239d075b9d82e9d48f3ee8fbf0fb9"
+    },
+    "interrupt_resume": {
+      "source_tasks": {
+        "new": 0,
+        "reused": 3,
+        "total": 3
+      },
+      "verified_files": 40,
+      "current_picks": 3,
+      "manifest_sha256": "606b6219eac51237648270df68ee53011c986ab10867b81af4fb2394df819012"
+    },
+    "warm": {
+      "source_tasks": {
+        "new": 0,
+        "reused": 3,
+        "total": 3
+      },
+      "verified_files": 40,
+      "current_picks": 3,
+      "manifest_sha256": "1665938f5c66a14865fdf731dfcd9864d86c41aece130ba10884775547008e5a"
+    }
+  },
+  "fixed_clock_checks": 7,
+  "guarded_launcher_sha256": "613ebd46185810d94c20047e301be76c1be0daa7a80afa03f39359cffe7b7812"
+}

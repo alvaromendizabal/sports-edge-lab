@@ -1,0 +1,140 @@
+{
+  "KXNBAGAME-26DEC06LACMIN-MIN": {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBAGAME-26DEC06LACMIN-MIN",
+    "sha256": "330fb95ecff0b68250e2eb7b1b3bbf82faaed9e3923079efbdba777242d700e3",
+    "retrieved_at_utc": "2026-12-07T20:12:29.372529+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:29 GMT",
+    "ticker": "KXNBAGAME-26DEC06LACMIN-MIN",
+    "event_ticker": "KXNBAGAME-26DEC06LACMIN",
+    "status": "finalized",
+    "result": "yes",
+    "settlement_ts": "2026-12-07T02:39:39.258045Z",
+    "settlement_value_dollars": "1.0000"
+  },
+  "KXNBASPREAD-26DEC06LACMIN-MIN6": {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBASPREAD-26DEC06LACMIN-MIN6",
+    "sha256": "d92a31d2636c539abdb30b7eb82315eeea0e936179af9d899dff1c79586d32ac",
+    "retrieved_at_utc": "2026-12-07T20:12:29.373695+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:29 GMT",
+    "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN6",
+    "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
+    "status": "finalized",
+    "result": "no",
+    "settlement_ts": "2026-12-07T02:41:14.17303Z",
+    "settlement_value_dollars": "0.0000"
+  },
+  "KXNBATOTAL-26DEC06LACMIN-220": {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBATOTAL-26DEC06LACMIN-220",
+    "sha256": "6055de73e5eb7b56f519ea1760fbe0ad669ccc56265ddf746f284aebb83e85a7",
+    "retrieved_at_utc": "2026-12-07T20:12:29.375264+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:29 GMT",
+    "ticker": "KXNBATOTAL-26DEC06LACMIN-220",
+    "event_ticker": "KXNBATOTAL-26DEC06LACMIN",
+    "status": "finalized",
+    "result": "no",
+    "settlement_ts": "2026-12-07T02:41:19.174636Z",
+    "settlement_value_dollars": "0.0000"
+  },
+  "KXNBAGAME-26DEC06LALOKC-OKC": {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBAGAME-26DEC06LALOKC-OKC",
+    "sha256": "5a43bc1979debc3c8fdf1dfe8eb551db5f09b7b71bac839182901165c1e192ca",
+    "retrieved_at_utc": "2026-12-07T20:12:29.374608+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:29 GMT",
+    "ticker": "KXNBAGAME-26DEC06LALOKC-OKC",
+    "event_ticker": "KXNBAGAME-26DEC06LALOKC",
+    "status": "finalized",
+    "result": "no",
+    "settlement_ts": "2026-12-07T02:27:39.390475Z",
+    "settlement_value_dollars": "0.0000"
+  },
+  "KXNBASPREAD-26DEC06LALOKC-OKC2": {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBASPREAD-26DEC06LALOKC-OKC2",
+    "sha256": "a144cc2c804bce0920025383946da33a670bda14c4acc5da3e9522469493f8f4",
+    "retrieved_at_utc": "2026-12-07T20:12:31.860393+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:31 GMT",
+    "ticker": "KXNBASPREAD-26DEC06LALOKC-OKC2",
+    "event_ticker": "KXNBASPREAD-26DEC06LALOKC",
+    "status": "finalized",
+    "result": "no",
+    "settlement_ts": "2026-12-07T02:29:14.121945Z",
+    "settlement_value_dollars": "0.0000"
+  },
+  "KXNBATOTAL-26DEC06LALOKC-224": {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBATOTAL-26DEC06LALOKC-224",
+    "sha256": "f842f621eaeb4d783d001c173496d3415c36dce7e75d34de7d6add3e1d74fa76",
+    "retrieved_at_utc": "2026-12-07T20:12:31.861201+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:31 GMT",
+    "ticker": "KXNBATOTAL-26DEC06LALOKC-224",
+    "event_ticker": "KXNBATOTAL-26DEC06LALOKC",
+    "status": "finalized",
+    "result": "yes",
+    "settlement_ts": "2026-12-07T02:29:19.124012Z",
+    "settlement_value_dollars": "1.0000"
+  },
+  "KXNBAGAME-26DEC06SACDEN-DEN": {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBAGAME-26DEC06SACDEN-DEN",
+    "sha256": "3321e3af28fd50b62a1ba3ff4c57d74e56a735413ea35ca158b1a07f1f648cb0",
+    "retrieved_at_utc": "2026-12-07T20:12:31.861666+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:31 GMT",
+    "ticker": "KXNBAGAME-26DEC06SACDEN-DEN",
+    "event_ticker": "KXNBAGAME-26DEC06SACDEN",
+    "status": "finalized",
+    "result": "yes",
+    "settlement_ts": "2026-12-07T04:21:29.117483Z",
+    "settlement_value_dollars": "1.0000"
+  },
+  "KXNBASPREAD-26DEC06SACDEN-DEN15": {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBASPREAD-26DEC06SACDEN-DEN15",
+    "sha256": "456dc2ad83cffd3b9e2e9a0cc6a3d1fa92f09f226780c6b499f7cef6fc4fde0d",
+    "retrieved_at_utc": "2026-12-07T20:12:31.858233+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:31 GMT",
+    "ticker": "KXNBASPREAD-26DEC06SACDEN-DEN15",
+    "event_ticker": "KXNBASPREAD-26DEC06SACDEN",
+    "status": "finalized",
+    "result": "no",
+    "settlement_ts": "2026-12-07T04:21:34.025423Z",
+    "settlement_value_dollars": "0.0000"
+  },
+  "KXNBATOTAL-26DEC06SACDEN-233": {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBATOTAL-26DEC06SACDEN-233",
+    "sha256": "e5804ce8f760abfdebae1036633704de9dd955c35c82ce0d656e081ad583133d",
+    "retrieved_at_utc": "2026-12-07T20:12:34.354403+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:34 GMT",
+    "ticker": "KXNBATOTAL-26DEC06SACDEN-233",
+    "event_ticker": "KXNBATOTAL-26DEC06SACDEN",
+    "status": "finalized",
+    "result": "no",
+    "settlement_ts": "2026-12-07T04:21:39.027907Z",
+    "settlement_value_dollars": "0.0000"
+  },
+  "0022601209": {
+    "url": "https://cdn.nba.com/static/json/liveData/boxscore/boxscore_0022601209.json?check=20261207",
+    "sha256": "d3625d443cde0f3a1bdc0d72dd37a8c9480fc9eaa89ad8f72771234cbf94926b",
+    "retrieved_at_utc": "2026-12-07T20:12:33.830731+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:33 GMT",
+    "game_id": "0022601209",
+    "home": 105,
+    "away": 104,
+    "status": 3
+  },
+  "0022601210": {
+    "url": "https://cdn.nba.com/static/json/liveData/boxscore/boxscore_0022601210.json?check=20261207",
+    "sha256": "2a76697e6adeb4188d80ab5b760474039dd5c34e37ee0deee2cc8900b0c03de2",
+    "retrieved_at_utc": "2026-12-07T20:12:33.783241+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:33 GMT",
+    "game_id": "0022601210",
+    "home": 113,
+    "away": 117,
+    "status": 3
+  },
+  "0022601211": {
+    "url": "https://cdn.nba.com/static/json/liveData/boxscore/boxscore_0022601211.json?check=20261207",
+    "sha256": "42e5fa96b420ab7646b4ca8908dc4134df2b16232368a03927a51681c6aca2e8",
+    "retrieved_at_utc": "2026-12-07T20:12:33.826982+00:00",
+    "server_date": "Mon, 07 Dec 2026 20:12:33 GMT",
+    "game_id": "0022601211",
+    "home": 115,
+    "away": 102,
+    "status": 3
+  }
+}
