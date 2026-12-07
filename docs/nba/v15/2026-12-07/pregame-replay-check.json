@@ -1,9 +1,9 @@
 {
   "source_calculator": "actual_qualified_ee99_owner_pregame_function",
   "executable_sha256": "ee99f82a1174795005a313e6a1696e08cc3665d83a513f17110863c78e3154b3",
-  "clock_utc": "2026-12-07T22:44:36.202037+00:00",
-  "source_manifest_sha256": "6eb7a84ba7ff6621fa2f6afc9915efd0883367f2ea39ad318aca123082703deb",
-  "immutable_commit_upper_utc": "2026-12-07T22:46:23Z",
+  "clock_utc": "2026-12-07T22:59:08.862616+00:00",
+  "source_manifest_sha256": "ab34fae139052cff4d3f74272b7b7b77089da66d41722d829c18b8b06638da3e",
+  "immutable_commit_upper_utc": "2026-12-07T22:59:53Z",
   "durable_files_verified": 12,
   "real_window_fixtures": 45,
   "following_week_fixtures": 55,
@@ -15,6 +15,6 @@
   },
   "core_markets_rows_reconciled": 300,
   "all_contracts_verified_against_original": true,
-  "public_board_sha256": "bcde6e95c8380f92d2e35a88f3e91d71f62d8fa9676f6e01ba99f172ffa6941a",
+  "public_board_sha256": "2fe2a34df38e680c9081388e3fc0e948d9d96e24ce267cb49355026540021787",
   "comparisons": "Verified both windows fixture ID, native ticker, named side, both asks and original issue time against the immutable source export. Quote and issue must be before scheduled tip for every executable side."
 }

@@ -2,6 +2,8 @@
 
 The official 2026–27 season ledger contains **336 finals**. Every final has a settled winner contract and two executable sides on both an observed spread and an observed total at exactly 15 minutes before scheduled tip. All three observed-market comparisons cover the same 336 fixtures. **No policy established 70% on spreads or totals.** The forward board includes 45 fixtures for December 7–14 Pacific. All four games today have all three picks. [Today plus seven days](upcoming.md) · [Following Monday–Sunday](following-week.md)
 
+[Current owner scorecard](owner-scorecard.md) · [All recent owner returns](../owner-runs/README.md) · [Current pregame board](../owner-runs/current-board.md)
+
 ## Latest matched results
 
 The **2:41 p.m. Pacific owner run** reproduced these comparisons across all 336 finals and all 128 registered research tasks. The production spread maxima were 191/336 observed and 148/257 proven. The post-run NFL receiving replay below improved both. The owner verified 134/134 return files and 26/26 public files, reused 178 weekly fits and all 5,808 historical model ledgers. It completed all 23 substages in 62.780 seconds. The original issue history contains 4,539 archived version-market rows across 17 prior publications. No latest-pregame issue has yet earned a matched settlement grade. [Current eight-day picks and logs](../owner-runs/current-board.md) · [Actual 2:41 p.m. production return](production-return.json) · [Immutable run and public artifacts](../owner-runs/20261207T224131.344366Z-85094f/README.md)
@@ -97,7 +99,7 @@ A fresh native one-minute quote check covered all 390 rivals still capable of ov
 
 [Open the current NBA board](../owner-runs/current-board.md) for the latest available pregame winner, spread and total. Every fixture lists its own quote and issue times, prices or specific missing inputs. The dated December 7 edition covers 45 fixtures through December 14. The following Monday–Sunday window covers 55 fixtures. [December 7–14 board](upcoming.md) · [Contract identities and clocks](upcoming-markets.csv) · [Following week](following-week.md) · [Earlier as-issued prices and source receipts](pregame-history/README.md)
 
-The **2:44:36 p.m. Pacific original issue** had 44 named winner forecasts, 24 executable winners, six spreads and six totals. All four games that day had three executable sides. The missing inputs were 20 unlisted winners, 38 unlisted spreads, 38 unlisted totals and three markets for a Cup final awaiting its participants. Native winner quotes were observed at 2:44:10 and spread and total quotes at 2:44:08. The original date, ticker, prices and per-side issue times remain pinned in the edition history. [Immutable 2:44 board](pregame-history/2244z/upcoming.md) · [Native receipts](pregame-history/2244z/pregame-observations.json)
+The **2:59:08 p.m. Pacific original issue** had 44 named winner forecasts and executable quotes for 24 winners, six spreads and six totals. All four December 7 games had three executable sides. For the remaining eight-day market slots, the native market had no two-sided quote for 20 winners, 38 spreads and 38 totals, and the Cup final still lacked participants for all three markets. Native winner quotes were observed at 2:58:55, spreads at 2:58:57 and totals at 2:59:04 Pacific. The following 55 fixtures had no executable native pair in any of their 165 slots. Each market preserves the original ticker, both asks and actual per-side issue time. [2:59:08 original](pregame-history/2259z/upcoming.md) · [Native receipts](pregame-history/2259z/pregame-observations.json) · [Earlier 2:44:36 edition](pregame-history/2244z/upcoming.md)
 
 ## Owner release and progress
 
@@ -118,5 +120,7 @@ Run this in the NBA SageMaker Space to start the qualified release. The command 
 ```bash
 cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' 55e299a1b74f3b87c8633ac304c7de53af8db0c159d5dfdc0cabd1b63ddd43e1 RUN_NBA_V15_ee99f82a1174.sh | sha256sum --check --strict - && ./RUN_NBA_V15_ee99f82a1174.sh
 ```
+
+The four original feature and model tables linked from the 22:41 report have been restored from the signed return. Each matches the archived SHA-256 digest and length. The original receipt and all 26 original public files remain intact. [Supplemental file hashes](supplemental-production-files.json)
 
 The owner prints human-readable progress by default. Pass `--log-format json` for structured events. [Exact verified versioned launcher](RUN_NBA_V15_ee99f82a1174.sh)

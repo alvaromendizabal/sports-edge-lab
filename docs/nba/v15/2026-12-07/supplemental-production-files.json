@@ -1,0 +1,25 @@
+{
+  "parent_signed_production_manifest_sha256": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
+  "run_id": "20261207T224131.344366Z-85094f",
+  "original_public_commit": "a58bd88b463fe6e00c0bb9ef28f2624443bf4835",
+  "original_file_count": 26,
+  "additional_verified_file_count": 4,
+  "files": {
+    "shareable/saved-model-inventory.csv": {
+      "sha256": "090482e2d789d40b945a4cdf1eeb177f4063af16bb0eb51b46d25c4dbba01f88",
+      "bytes": 65338
+    },
+    "shareable/saved-method-validation.csv": {
+      "sha256": "546d527c9f3dcfabe9bcf2d4be48674a70619f195671f8ff3028585dbee973c5",
+      "bytes": 286742
+    },
+    "shareable/saved-original-feature-ablations.csv": {
+      "sha256": "fba7a710fa88430ee21479c17cd9c6edb523799ce371daa48ce176ac43498373",
+      "bytes": 154189
+    },
+    "shareable/saved-feature-screen-ranking.csv.gz": {
+      "sha256": "08060acd1c331da9478112def5fa5bee1af098344435270387d50c442e180e9b",
+      "bytes": 900038
+    }
+  }
+}

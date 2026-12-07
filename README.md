@@ -75,7 +75,7 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 
 Across **336 completed games**, the highest observed winner, spread and total results were **230/336**, **195/336** and **199/336**, against Kalshi’s **223, 182 and 189** on identical contracts. Winners and totals used recorded early forecasts on 110 games and the market fallback on 226. The spread blended prior NBA team-score frequencies with the native market on all 336. On proven lines the highest results were **151/257 spreads** and **144/248 totals**, against 146 and 138. These selection-exposed observed spreads and totals still need 41 and 37 additional correct calls, respectively, to reach 70%. [Earlier-season choices](docs/nba/v15/2026-12-07/global-historical-validation.md) · [Results, coverage and all model comparisons](docs/nba/v15/2026-12-07/README.md)
 
-[Open the current NBA pregame board](docs/nba/v15/owner-runs/current-board.md) for the latest winner, spread and total picks, quote and issue times, and missing inputs. [Latest owner-run archive](docs/nba/v15/owner-runs/README.md) · [Dated research dashboard](docs/nba/v15/2026-12-07/README.md) · [Completed fixtures](docs/nba/v15/2026-12-07/completed-fixtures.csv)
+[Open the current NBA pregame board](docs/nba/v15/owner-runs/current-board.md) for the latest winner, spread and total picks, quote and issue times, and missing inputs. [Current matched scorecard](docs/nba/v15/2026-12-07/owner-scorecard.md) · [Latest owner-run archive](docs/nba/v15/owner-runs/README.md) · [Dated research dashboard](docs/nba/v15/2026-12-07/README.md) · [Completed fixtures](docs/nba/v15/2026-12-07/completed-fixtures.csv)
 <!-- /NBA_V15_CURRENT -->
 
 

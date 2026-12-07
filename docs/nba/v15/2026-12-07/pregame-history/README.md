@@ -20,6 +20,7 @@
 | 22:23:08 UTC refresh | [Board](2223z/upcoming.md) · [Markets](2223z/upcoming-markets.csv) | [Board](2223z/following-week.md) · [Markets](2223z/following-week-markets.csv) |
 | 22:41 UTC production owner | [Fixtures](2241z/upcoming.csv) · [Markets](2241z/upcoming-markets.csv) | [Fixtures](2241z/following-week.csv) · [Markets](2241z/following-week-markets.csv) |
 | 22:44:36 UTC refresh | [Board](2244z/upcoming.md) · [Markets](2244z/upcoming-markets.csv) | [Board](2244z/following-week.md) · [Markets](2244z/following-week-markets.csv) |
+| 22:59:08 UTC refresh | [Board](2259z/upcoming.md) · [Markets](2259z/upcoming-markets.csv) | [Board](2259z/following-week.md) · [Markets](2259z/following-week-markets.csv) |
 
 Each market retains its observed quote, issue time and as-issued pick. The rows cover the upcoming slate and carry no historical T−15 grade.
 
@@ -38,3 +39,5 @@ Each market retains its observed quote, issue time and as-issued pick. The rows 
 [22:23:08 native receipts](2223z/pregame-observations.json) · [22:23:08 verified native picks](2223z/pregame-replay-check.json)
 
 [22:41 production provenance](2241z/source.json) · [22:44:36 verified original](2244z/pregame-replay-check.json) · [Latest owner board](../../owner-runs/current-board.md)
+
+[22:59:08 UTC native quotes, issue clocks and verification](2259z/pregame-replay-check.json)
