@@ -58,26 +58,28 @@ The cutoff books supplied exact paired asks on **6,617 of 11,088 spread contract
 
 The December 7–14 board has **44 named winner forecasts and one NBA Cup final awaiting its teams**. All four games today have three picks. Across the eight dates, 24 fixtures have an executable winner pair and six have an executable spread and total. Each remaining row identifies its missing input. The following week has 55 team-winner forecasts and no executable native pairs.
 
-The refreshed board was issued at **1:19:53 p.m. Pacific**. Native winner quotes were observed at 1:19:40, spread and total quotes at 1:19:32. The production owner had issued Miami +2.5 at 53¢ at 1:15:55. The refreshed selection was Miami +1.5 at 48¢. Both original decisions and prices appear in the issue archive. Of 135 fixture-markets on December 7–14, 36 produced executable picks. The missing inputs were 20 unlisted winners, 38 unlisted spreads, 38 unlisted totals and the unassigned Cup finalists for all three markets. The separate following-week scan overlaps on December 14, giving 89 unique fixtures across both windows. The paired-score model that produced these probabilities has zero settled original issues on the current-season scorecard. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Earlier as-issued boards](pregame-history/README.md) · [Following week](following-week.md)
+The final December 7 edition was issued at **1:30:36 p.m. Pacific**. Native winner quotes were observed at 1:30:25, spreads at 1:30:31, and totals at 1:30:30. Miami moved from +2.5 at 53¢ at 1:15 to +1.5 at 48¢ at 1:19, and back to +2.5 at 53¢ at 1:30. All three issues keep their original clocks. The newly qualified owner independently reproduced every one of the 36 executable picks in the latest edition. Of 135 fixture-markets on December 7–14, 36 produced executable picks. The missing inputs were 20 unlisted winners, 38 unlisted spreads, 38 unlisted totals and the unassigned Cup finalists for all three markets. The separate following-week scan overlaps on December 14, giving 89 unique fixtures across both windows. The paired-score model that produced these probabilities has zero settled original issues on the current-season scorecard. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Earlier as-issued boards](pregame-history/README.md) · [Following week](following-week.md)
 
 ## Owner release and progress
 
-The 1:15 p.m. production run finished all 5 stages and 17 substages in 28 seconds, verified the 61-file return, and exited before tipoff. The 712 timing checks recovered no eligible settled results for the latest prospective issue stream. The replacement prints the five-stage plan on startup, numbers all 17 substages, and counts fixtures, market observations, validation decisions, weekly fits and files as the work happens. Each counter names its unit and remaining work. The ETA uses the pace of the current activity. The owner prints the scores and today's picks after publication. [Complete qualification terminal transcript](qualification-terminal.txt) · [Archive replay of all 36 current picks](package-checks.json)
+The prepared owner displays all **5 stages and 17 substages**. Each substage reports its position, the running count of completed substages, and a separate work counter in fixtures, markets, policy decisions, weekly fits or files. Twelve-second heartbeats during longer work show elapsed time, workers, queue, free memory and estimated cost. The board totals cover the 45-fixture publication window separately from the 89 unique fixtures scanned across both windows. [Qualification terminal output](qualification-terminal.txt)
 
-| Stage | Substages | Counts reported |
+| Stage | Substages | Work shown |
 |---|---:|---|
-| 1. Recover owner and issue picks | 6 | Verified assets, source objects, official schedule and pregame markets |
-| 2. Build exact T−15 ledgers | 3 | Fixture scans, verified prior declarations and market evidence |
-| 3. Reprice and validate | 3 | Original issues, sealed target rows, policy decisions and matched populations |
-| 4. Test challengers and prepare reports | 2 | Completed transfer tasks, new and reused weekly fits, reported decisions |
-| 5. Archive and verify | 3 | Archived source objects, reconstructed return files and verified manifest |
+| 1. Recover owner and issue picks | 6 | Verify package and source assets, restore the owner, reconcile the schedule, price the upcoming markets and save both boards |
+| 2. Build exact T−15 ledgers | 3 | Resolve cutoff books, grade eligible original issues and save fixture, target and settlement records |
+| 3. Reprice and validate | 3 | Check original declarations, reprice frozen score laws and score matched decisions |
+| 4. Test challengers and prepare reports | 2 | Evaluate registered season/market comparisons and weekly policies, then report results and quote gaps |
+| 5. Archive and verify | 3 | Archive authenticated source data, reconstruct returned files, verify the durable receipt and record GitHub publication status |
 
-On the owner Space, the full cold and warm tests each covered 336/336 finals and verified 61/61 return files. The cold run computed 178 weekly fits. The warm run reused every fixture, all 30 transfer tasks and all 178 fits. Each produced 24,024 decisions in 73 comparisons. The independent seven-fixture test stopped at 4/7, displayed three remaining, and resumed with four reused and three new. The JSON compatibility test and seven fixed-clock checks passed. The complete timestamped progress journal is saved locally and verified against its S3 copy. [Verified release hashes and qualification](release-qualification.json) · [Weekly fit validation](weekly-logit.md)
+Both full Space qualification runs covered 336/336 finals and 45 upcoming fixtures. The cold test verified 66/66 files, the warm test 66/66. The warm test reused 336 fixture scans, 30 registered transfer tasks and 178 weekly fits. It reproduced 3,691 weekly-selector decisions across 153 weekly freezes. The seven-fixture interruption test resumed with 4 reused and 3 new scans. The JSON consumer check and 7 fixed-clock regression tests passed. [Qualified release and return hashes](release-qualification.json)
 
-This is the production launcher used at 1:15 p.m. on the Space. Both checksum checks print their result. The default opens the readable terminal display. Automated consumers can append `--log-format json`.
+The owner rebuilt its public export in isolated qualification. In production it records whether GitHub publication succeeded or whether a verified export awaits the connected publisher. The public archive includes each dated production return and its source manifest. [Published NBA owner runs](../owner-runs/README.md)
+
+Run this command in the NBA SageMaker Space. It verifies both the versioned launcher and the executable.
 
 ```bash
-cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' 936f4aa44ebe1653de65bf8c92ac086524f1e72e52ee5f7bbb9d12b2f5a22eac RUN_NBA_V15_78a294cc8644.sh | sha256sum --check --strict - && ./RUN_NBA_V15_78a294cc8644.sh
+cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' c6fa40be289b4de73c4294bedb071709507ee101a61640f722c35fb32ff255a5 RUN_NBA_V15_f6636c13028e.sh | sha256sum --check --strict - && ./RUN_NBA_V15_f6636c13028e.sh
 ```
 
-The 1:15 p.m. production launcher saves the Markdown scorecard, source gaps, issue history and CSVs in the verified owner return. The dated GitHub report is published separately.
+The main run remains for the owner to launch. The default display is human-readable. Pass `--log-format json` for structured events.

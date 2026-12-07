@@ -10,10 +10,13 @@
 | 21:00 UTC refresh | [Board](2100z/upcoming.md) · [Markets](2100z/upcoming-markets.csv) | [Board](2100z/following-week.md) · [Markets](2100z/following-week-markets.csv) |
 | 21:09 UTC refresh | [Board](2109z/upcoming.md) · [Markets](2109z/upcoming-markets.csv) | [Board](2109z/following-week.md) · [Markets](2109z/following-week-markets.csv) |
 | 21:15 UTC production run | [Fixtures](2115z/upcoming.csv) · [Markets](2115z/upcoming-markets.csv) | [Fixtures](2115z/following-week.csv) · [Markets](2115z/following-week-markets.csv) |
-| 21:19 UTC refresh | [Board](../upcoming.md) · [Markets](../upcoming-markets.csv) | [Board](../following-week.md) · [Markets](../following-week-markets.csv) |
+| 21:19 UTC refresh | [Board](2119z/upcoming.md) · [Markets](2119z/upcoming-markets.csv) | [Board](2119z/following-week.md) · [Markets](2119z/following-week-markets.csv) |
+| 21:30 UTC refresh | [Board](../upcoming.md) · [Markets](../upcoming-markets.csv) | [Board](../following-week.md) · [Markets](../following-week-markets.csv) |
 
 Each market retains its observed quote, issue time and as-issued pick. The rows cover the upcoming slate and carry no historical T−15 grade.
 
 [Durable publication receipts](owner-storage-receipt.json) · [Snapshot comparisons](reconciliation.json)
 
-[Verified 21:15 production manifest and original board hashes](2115z/source.json) · [21:19 native quote receipts](../pregame-observations.json) · [21:19 independent replay](../pregame-replay-check.json)
+[Verified 21:15 production manifest and original board hashes](2115z/source.json) · [21:19 native quote receipts](2119z/pregame-observations.json) · [21:19 independent replay](2119z/pregame-replay-check.json)
+
+[21:30 native quote receipts](../pregame-observations.json) · [Independent replay with the qualified owner](../pregame-replay-check.json)

@@ -55,7 +55,7 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 
 Across **336 completed 2026–27 games**, the strongest models that changed Kalshi's decisions scored **227/336 winners, 186/336 observed spreads and 180/336 observed totals**. The shorter-payout control scored **223, 182 and 189** on the same 336 games. A newly tested weekly selector matched all 336 of Kalshi's total picks. Market-wide proof covers 257 spreads and 248 totals. Current-season comparisons are selection-exposed.
 
-The December 7–14 board covers 45 fixtures, with 44 winner forecasts. At 1:19 p.m. Pacific the market offered executable picks for 24 winners, 6 spreads and 6 totals. All four December 7 games have all three calls.
+The December 7–14 board covers 45 fixtures, with 44 winner forecasts. At 1:30 p.m. Pacific the market offered executable picks for 24 winners, 6 spreads and 6 totals. All four December 7 games have all three calls.
 
 [Validation and coverage](docs/nba/v15/2026-12-07/README.md) · [Dated picks and gaps](docs/nba/v15/2026-12-07/upcoming.md) · [Every completed game](docs/nba/v15/2026-12-07/completed-fixtures.csv) · [Verified production return](docs/nba/v15/2026-12-07/production-return.json)
 <!-- /NBA_V15_CURRENT -->
