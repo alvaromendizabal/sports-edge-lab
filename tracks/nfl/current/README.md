@@ -1,6 +1,12 @@
 <!-- NFL_V14_CURRENT -->
 ## NFL · 2026 season on Kalshi
 
+**[No payout floor · all 191 completed games](research/t15-no-floor-20261206/README.md)** · [Every fixture and both sides](research/t15-no-floor-20261206/all-fixtures.csv)
+
+At T−15 the highest observed two-sided spread scored **103/191 (53.93%)** and the highest observed total scored **102/191 (53.40%)** using the saved policies. Kalshi's entire-menu best pair could be proven on 177 spreads (98 correct) and 174 totals (94 correct). The winner policy stands at **133/190 (70.00%)**, with one tied game. [Matched controls and uncertainty](research/t15-no-floor-20261206/scores.csv)
+
+### Earlier 1.86× payout-floor study
+
 **[Season scorecard through 189 verified finals](research/r11-20261206/season-to-date.md)** · [December 6–14 picks](research/r11-20261206/upcoming.md)
 
 Through 189 verified finals as of December 6 at 4:16 p.m. Pacific, the retrospective policies recorded **132/188 winners (70.21%), 84/143 spreads (58.74%) and 90/164 totals (54.88%)**. The totals inversion diagnostic scored 104/164 (63.41%).
