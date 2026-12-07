@@ -1,0 +1,21 @@
+{
+  "id": "NBA_V15_FBS_DIRECT_FAMILY_VOTE_B101_R1",
+  "registered_utc": "2026-12-07T23:07:18.056817+00:00",
+  "source_sha256": {
+    "docs/fbs/v15/research/v165-validation/family-consensus-registration.json": "98b1222f8049d86dfd80c43025173c174b03292e33d531ab0ae1f900c9e4b586",
+    "docs/fbs/v15/research/v165-validation/family-consensus-scorecards.json": "52590b4ce9fff2d8e3e9191ba672edf6b2e4c03757568e9d7c44430672d1f623",
+    "docs/nba/v15/2026-12-07/b101_all_scorecards.csv.gz": "d5f0b4e65805009d13814b71e73bf00665b104a7af0df518ad72c98f090a6e11",
+    "docs/nba/v15/2026-12-07/b101_contract_order.csv.gz": "2cf70e2bbb41cdc3827a0f8c854515aac31f2078146219a2b1cb674db8efc202",
+    "docs/nba/v15/2026-12-07/b101_recipe_inventory.csv.gz": "3e97f2ab6d4fe617090d6e8182613cf5a8d1ac92c64c8f7377230a70337b43de"
+  },
+  "parent_production_manifest_sha256": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
+  "eligibility": "Use every B101 eligible_contender=True, negative_control=False member exactly once per season, target, timing lane. Only direct_mask=1 contributes a fitted expert vote. Provided expert yes_mask. Never count fallback as an expert vote.",
+  "policies": "Exact receiving mechanism: strict family majority over direct experts, tied family abstains; majority of voting families needs strict majority; unanimity needs >=2 voting families and full agreement; flat strict majority of all direct experts. Every tie/no quorum uses matched Kalshi. No fitted weights, tune or promotion.",
+  "groups": {
+    "raw": "original calibration_policy exactly raw",
+    "calibrated": "original calibration_policy exactly calibrated",
+    "all": "all eligible members, including other frozen transformed/blended policies"
+  },
+  "within_family": "sealed B101 family; blends retain archived family label",
+  "scope": "2024-25, 2025-26, 2026-27. Every named target/season in original B101 audit including explicit empty populations. Reconstructed and recorded_pregame lanes independent. Both raw/calibrated subsets and combined family are declared in advance, 270 planned cards, no new fits. Research designed after existing 2026\u201327 summaries were known. Original forward issues zero."
+}

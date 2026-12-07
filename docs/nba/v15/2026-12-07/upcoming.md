@@ -1,6 +1,6 @@
 # NBA pregame picks · Today plus seven days
 
-Board issued 2026-12-07 02:59 PM PST. 45 fixtures · 36/135 current contract picks · 0 last known · 99 missing.
+Board issued 2026-12-07 03:02 PM PST. 45 fixtures · 36/135 current contract picks · 0 last known · 99 missing.
 
 [Every quote and issue time](upcoming-markets.csv) · [All fixture forecasts](upcoming.csv) · [Verified owner scorecard](../owner-runs/README.md)
 
@@ -9,13 +9,13 @@ Board issued 2026-12-07 02:59 PM PST. 45 fixtures · 36/135 current contract pic
 
 ### Miami Heat at Indiana Pacers
 
-Tip 2026-12-07 04:00 PM PST. Winner forecast Miami Heat, 70.1%.
+Tip 2026-12-07 04:00 PM PST. Winner forecast Miami Heat, 64.3%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Miami Heat | 70.1% | $0.40 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.485603+00:00 |
-| Spread | Miami Heat +3.5 | 80.3% | $0.49 | 2026-12-07T22:58:57+00:00 | 2026-12-07T22:59:08.490004+00:00 |
-| Total | Under 234.5 | 61.0% | $0.51 | 2026-12-07T22:59:04+00:00 | 2026-12-07T22:59:08.493465+00:00 |
+| Winner | Miami Heat | 64.3% | $0.40 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.808699+00:00 |
+| Spread | Miami Heat +3.5 | 67.5% | $0.49 | 2026-12-07T23:01:53+00:00 | 2026-12-07T23:02:10.813738+00:00 |
+| Total | Under 234.5 | 59.3% | $0.51 | 2026-12-07T23:01:54+00:00 | 2026-12-07T23:02:10.817479+00:00 |
 
 ### Charlotte Hornets at Toronto Raptors
 
@@ -23,9 +23,9 @@ Tip 2026-12-07 04:30 PM PST. Winner forecast Toronto Raptors, 68.4%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Toronto Raptors | 68.4% | $0.69 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.498221+00:00 |
-| Spread | Charlotte Hornets +6.5 | 58.4% | $0.53 | 2026-12-07T22:58:57+00:00 | 2026-12-07T22:59:08.500611+00:00 |
-| Total | Over 207.5 | 73.4% | $0.51 | 2026-12-07T22:59:04+00:00 | 2026-12-07T22:59:08.502520+00:00 |
+| Winner | Toronto Raptors | 68.4% | $0.69 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.822125+00:00 |
+| Spread | Charlotte Hornets +6.5 | 58.4% | $0.53 | 2026-12-07T23:01:53+00:00 | 2026-12-07T23:02:10.824786+00:00 |
+| Total | Over 207.5 | 73.4% | $0.51 | 2026-12-07T23:01:54+00:00 | 2026-12-07T23:02:10.826917+00:00 |
 
 ### Brooklyn Nets at Chicago Bulls
 
@@ -33,9 +33,9 @@ Tip 2026-12-07 05:00 PM PST. Winner forecast Chicago Bulls, 59.4%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Chicago Bulls | 59.4% | $0.58 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.507151+00:00 |
-| Spread | Chicago Bulls -2.5 | 57.6% | $0.52 | 2026-12-07T22:58:57+00:00 | 2026-12-07T22:59:08.509603+00:00 |
-| Total | Under 228.5 | 54.7% | $0.51 | 2026-12-07T22:59:04+00:00 | 2026-12-07T22:59:08.511538+00:00 |
+| Winner | Chicago Bulls | 59.4% | $0.57 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.832022+00:00 |
+| Spread | Chicago Bulls -2.5 | 57.6% | $0.52 | 2026-12-07T23:01:53+00:00 | 2026-12-07T23:02:10.834791+00:00 |
+| Total | Under 228.5 | 54.7% | $0.52 | 2026-12-07T23:01:54+00:00 | 2026-12-07T23:02:10.837098+00:00 |
 
 ### Golden State Warriors at New Orleans Pelicans
 
@@ -43,9 +43,9 @@ Tip 2026-12-07 05:00 PM PST. Winner forecast Golden State Warriors, 58.6%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Golden State Warriors | 58.6% | $0.57 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.516020+00:00 |
-| Spread | Golden State Warriors -2.5 | 53.8% | $0.52 | 2026-12-07T22:58:57+00:00 | 2026-12-07T22:59:08.518512+00:00 |
-| Total | Under 235.5 | 79.0% | $0.52 | 2026-12-07T22:59:04+00:00 | 2026-12-07T22:59:08.520522+00:00 |
+| Winner | Golden State Warriors | 58.6% | $0.57 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.842713+00:00 |
+| Spread | Golden State Warriors -2.5 | 53.8% | $0.52 | 2026-12-07T23:01:53+00:00 | 2026-12-07T23:02:10.845333+00:00 |
+| Total | Under 235.5 | 79.0% | $0.52 | 2026-12-07T23:01:54+00:00 | 2026-12-07T23:02:10.847683+00:00 |
 
 
 ## 2026-12-08 Pacific
@@ -56,9 +56,9 @@ Tip 2026-12-08 04:00 PM PST. Winner forecast Atlanta Hawks, 57.2%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Atlanta Hawks | 57.2% | $0.39 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.524748+00:00 |
-| Spread | Atlanta Hawks +4.5 | 66.7% | $0.52 | 2026-12-07T22:58:57+00:00 | 2026-12-07T22:59:08.526985+00:00 |
-| Total | Under 216.5 | 50.2% | $0.52 | 2026-12-07T22:59:04+00:00 | 2026-12-07T22:59:08.528714+00:00 |
+| Winner | Atlanta Hawks | 57.2% | $0.39 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.852343+00:00 |
+| Spread | Atlanta Hawks +4.5 | 66.7% | $0.52 | 2026-12-07T23:01:53+00:00 | 2026-12-07T23:02:10.854612+00:00 |
+| Total | Under 216.5 | 50.2% | $0.52 | 2026-12-07T23:01:54+00:00 | 2026-12-07T23:02:10.856336+00:00 |
 
 ### San Antonio Spurs at Memphis Grizzlies
 
@@ -66,9 +66,9 @@ Tip 2026-12-08 06:30 PM PST. Winner forecast San Antonio Spurs, 56.3%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | San Antonio Spurs | 56.3% | $0.74 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.533159+00:00 |
-| Spread | Memphis Grizzlies +7.5 | 63.4% | $0.50 | 2026-12-07T22:58:57+00:00 | 2026-12-07T22:59:08.535629+00:00 |
-| Total | Over 220.5 | 55.9% | $0.49 | 2026-12-07T22:59:04+00:00 | 2026-12-07T22:59:08.537332+00:00 |
+| Winner | San Antonio Spurs | 56.3% | $0.74 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.861289+00:00 |
+| Spread | Memphis Grizzlies +7.5 | 63.4% | $0.50 | 2026-12-07T23:01:53+00:00 | 2026-12-07T23:02:10.863794+00:00 |
+| Total | Over 220.5 | 55.9% | $0.49 | 2026-12-07T23:01:54+00:00 | 2026-12-07T23:02:10.865566+00:00 |
 
 
 ## 2026-12-10 Pacific
@@ -79,7 +79,7 @@ Tip 2026-12-10 04:00 PM PST. Winner forecast New York Knicks, 71.8%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | New York Knicks | 71.8% | $0.71 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.542208+00:00 |
+| Winner | New York Knicks | 71.8% | $0.71 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.870386+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10NYKCHA | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10NYKCHA | — | — | — | — |
 
@@ -89,7 +89,7 @@ Tip 2026-12-10 04:00 PM PST. Winner forecast Orlando Magic, 62.4%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Orlando Magic | 62.4% | $0.72 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.546984+00:00 |
+| Winner | Orlando Magic | 62.4% | $0.72 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.875036+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10CHIORL | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10CHIORL | — | — | — | — |
 
@@ -99,7 +99,7 @@ Tip 2026-12-10 04:00 PM PST. Winner forecast Indiana Pacers, 50.7%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Indiana Pacers | 50.7% | $0.63 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.551592+00:00 |
+| Winner | Indiana Pacers | 50.7% | $0.63 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.880078+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10INDWAS | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10INDWAS | — | — | — | — |
 
@@ -109,7 +109,7 @@ Tip 2026-12-10 04:00 PM PST. Winner forecast Philadelphia 76ers, 51.0%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Philadelphia 76ers | 51.0% | $0.71 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.555809+00:00 |
+| Winner | Philadelphia 76ers | 51.0% | $0.72 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.886431+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10DETPHI | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10DETPHI | — | — | — | — |
 
@@ -119,7 +119,7 @@ Tip 2026-12-10 04:30 PM PST. Winner forecast Brooklyn Nets, 60.5%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Brooklyn Nets | 60.5% | $0.52 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.560507+00:00 |
+| Winner | Brooklyn Nets | 60.5% | $0.52 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.896362+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10NOPBKN | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10NOPBKN | — | — | — | — |
 
@@ -129,7 +129,7 @@ Tip 2026-12-10 04:30 PM PST. Winner forecast Miami Heat, 67.7%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Miami Heat | 67.7% | $0.61 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.565073+00:00 |
+| Winner | Miami Heat | 67.7% | $0.61 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.901570+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10CLEMIA | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10CLEMIA | — | — | — | — |
 
@@ -139,7 +139,7 @@ Tip 2026-12-10 05:00 PM PST. Winner forecast Milwaukee Bucks, 51.4%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Milwaukee Bucks | 51.4% | $0.36 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.569568+00:00 |
+| Winner | Milwaukee Bucks | 51.4% | $0.36 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.906456+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10TORMIL | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10TORMIL | — | — | — | — |
 
@@ -149,7 +149,7 @@ Tip 2026-12-10 05:00 PM PST. Winner forecast Portland Trail Blazers, 55.3%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Portland Trail Blazers | 55.3% | $0.53 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.574019+00:00 |
+| Winner | Portland Trail Blazers | 55.3% | $0.53 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.916458+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10PORDAL | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10PORDAL | — | — | — | — |
 
@@ -159,7 +159,7 @@ Tip 2026-12-10 06:00 PM PST. Winner forecast Phoenix Suns, 56.7%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Phoenix Suns | 56.7% | $0.40 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.579068+00:00 |
+| Winner | Phoenix Suns | 56.7% | $0.40 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.921865+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10OKCPHX | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10OKCPHX | — | — | — | — |
 
@@ -169,7 +169,7 @@ Tip 2026-12-10 07:00 PM PST. Winner forecast Denver Nuggets, 51.9%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Denver Nuggets | 51.9% | $0.49 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.584260+00:00 |
+| Winner | Denver Nuggets | 51.9% | $0.49 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.926707+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10DENGSW | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10DENGSW | — | — | — | — |
 
@@ -179,7 +179,7 @@ Tip 2026-12-10 07:00 PM PST. Winner forecast Los Angeles Lakers, 72.0%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Los Angeles Lakers | 72.0% | $0.86 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.589943+00:00 |
+| Winner | Los Angeles Lakers | 72.0% | $0.86 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.931699+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10UTALAL | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10UTALAL | — | — | — | — |
 
@@ -189,7 +189,7 @@ Tip 2026-12-10 07:00 PM PST. Winner forecast Minnesota Timberwolves, 77.4%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Minnesota Timberwolves | 77.4% | $0.86 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.594600+00:00 |
+| Winner | Minnesota Timberwolves | 77.4% | $0.86 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.936859+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10MINSAC | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10MINSAC | — | — | — | — |
 
@@ -199,7 +199,7 @@ Tip 2026-12-10 07:30 PM PST. Winner forecast Houston Rockets, 56.0%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Houston Rockets | 56.0% | $0.83 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.599157+00:00 |
+| Winner | Houston Rockets | 56.0% | $0.83 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.941872+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC10HOULAC | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC10HOULAC | — | — | — | — |
 
@@ -225,7 +225,7 @@ Tip 2026-12-12 02:00 PM PST. Winner forecast Memphis Grizzlies, 57.8%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Memphis Grizzlies | 57.8% | $0.81 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.603545+00:00 |
+| Winner | Memphis Grizzlies | 57.8% | $0.81 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.946806+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC12MILMEM | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC12MILMEM | — | — | — | — |
 
@@ -295,7 +295,7 @@ Tip 2026-12-12 07:00 PM PST. Winner forecast Atlanta Hawks, 52.4%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Atlanta Hawks | 52.4% | $0.53 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.629920+00:00 |
+| Winner | Atlanta Hawks | 52.4% | $0.53 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.972986+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC12ATLPOR | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC12ATLPOR | — | — | — | — |
 
@@ -308,7 +308,7 @@ Tip 2026-12-13 12:00 PM PST. Winner forecast Boston Celtics, 62.6%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Boston Celtics | 62.6% | $0.75 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.634309+00:00 |
+| Winner | Boston Celtics | 62.6% | $0.75 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.977387+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC13BOSBKN | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC13BOSBKN | — | — | — | — |
 
@@ -328,7 +328,7 @@ Tip 2026-12-13 02:00 PM PST. Winner forecast Detroit Pistons, 56.9%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | Detroit Pistons | 56.9% | $0.56 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.642189+00:00 |
+| Winner | Detroit Pistons | 56.9% | $0.56 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.985155+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC13DETIND | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC13DETIND | — | — | — | — |
 
@@ -348,7 +348,7 @@ Tip 2026-12-13 04:00 PM PST. Winner forecast San Antonio Spurs, 62.7%.
 
 | Market | Pick or missing input | Probability | Buy ask | Quote UTC | Issued UTC |
 |---|---|---:|---:|---|---|
-| Winner | San Antonio Spurs | 62.7% | $0.79 | 2026-12-07T22:58:55+00:00 | 2026-12-07T22:59:08.650045+00:00 |
+| Winner | San Antonio Spurs | 62.7% | $0.79 | 2026-12-07T23:02:05+00:00 | 2026-12-07T23:02:10.993231+00:00 |
 | Spread | Complete open KXNBASPREAD listing has no contract for KXNBASPREAD-26DEC13LACSAS | — | — | — | — |
 | Total | Complete open KXNBATOTAL listing has no contract for KXNBATOTAL-26DEC13LACSAS | — | — | — | — |
 

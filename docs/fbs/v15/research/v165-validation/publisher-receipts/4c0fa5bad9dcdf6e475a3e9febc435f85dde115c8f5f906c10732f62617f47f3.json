@@ -1,0 +1,15 @@
+{
+  "board_sha256": "7100207808e18708b3213f573f292a0b50f98fa31be26b90c7a89dd03f232c0e",
+  "cold_exit": 75,
+  "executable_sha256": "4c0fa5bad9dcdf6e475a3e9febc435f85dde115c8f5f906c10732f62617f47f3",
+  "guard_sha256": "ea9b90558e38ef89363d165a8b7ad6f7f63ea57074da79adcbdb737020a197ff",
+  "independent_receipt_sha256": "d8c6bb513038d67b0f1f5343985c0c3d3503cac09b60c6725dceb1131bf14c3d",
+  "main_run_launched": false,
+  "manifest_sha256": "aeed85176b7842a7010e536c1d545dff1fd281219424c5d7bebad064310c97b6",
+  "mode": "qualification",
+  "owner": "FBS",
+  "resume_exit": 0,
+  "substage_count": 25,
+  "verified_utc": "2026-12-07T23:10:57.910142+00:00",
+  "version": "V165"
+}
