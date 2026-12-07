@@ -1,6 +1,7 @@
+NBA owner qualification · warm replay
 
-NBA V15  ·  QUALIFICATION
-────────────────────────────────────────────────────────────────
+NBA V15  ·  QUALIFICATION  ·  5 stages / 17 steps
+────────────────────────────────────────────────────────────────────────
   1/5  Recover the owner and issue pregame picks  (6 steps)
   2/5  Build the exact T−15 fixture ledgers  (3 steps)
   3/5  Reprice saved forecasts and validate sides  (3 steps)
@@ -8,153 +9,131 @@ NBA V15  ·  QUALIFICATION
   5/5  Archive and verify the return  (3 steps)
 
 STAGE 1/5   Recover the owner and issue pregame picks
-  Step 1/6  Verify the installed release and protocol files
-    ··········  0/1 steps  ·  1 left  ·  1 active
+  Step 1/6  Verify the installed release and protocol files  ·  0/17 overall complete
     Verify package assets and protocols
-    ··········  0/106 files  ·  106 left  ·  1 active
-    ██········  27/106 files  ·  79 left  ·  27 new / 0 reused  ·  1 active
-    █████·····  53/106 files  ·  53 left  ·  53 new / 0 reused  ·  1 active
-    ███████···  80/106 files  ·  26 left  ·  80 new / 0 reused  ·  1 active  ·  ETA 0s
-    ██████████  106/106 files  ·  0 left  ·  106 new / 0 reused  ·  1 active
-    ██████████  106/106 files  ·  0 left  ·  106 new / 0 reused
-  Step 2/6  Recover the newest verified return and source capsule
-    ··········  0/1 steps  ·  1 left  ·  1 active
-    ██████████  1/1 steps  ·  0 left
-  Step 3/6  Verify owner state, native archive and predecessor
+    ··········  0/107 files  ·  107 left  ·  1 active
+    ██········  27/107 files  ·  80 left  ·  0 new / 27 reused  ·  1 active
+    █████·····  54/107 files  ·  53 left  ·  0 new / 54 reused  ·  1 active
+    ███████···  81/107 files  ·  26 left  ·  0 new / 81 reused  ·  1 active
+    ██████████  107/107 files  ·  0 left  ·  0 new / 107 reused
+  Step 2/6  Recover the newest verified return and source capsule  ·  1/17 overall complete
+    Recover verified source files
+    ··········  0/1 files  ·  1 left  ·  1 active
+    ██████████  1/1 files  ·  0 left
+    Verify and restore source capsule
+    ··········  0/3,747 members  ·  3,747 left  ·  1 active
+    ██········  937/3,747 members  ·  2,810 left  ·  1 active
+    █████·····  1,874/3,747 members  ·  1,873 left  ·  1 active
+    ███████···  2,811/3,747 members  ·  936 left  ·  1 active
+    ██████████  3,747/3,747 members  ·  0 left
+  Step 3/6  Verify owner state, native archive and predecessor  ·  2/17 overall complete
     ··········  0/3 checks  ·  3 left  ·  1 active
-    Restore bundled native sources
-    ··········  0/3,598 members  ·  3,598 left  ·  1 active
-    ██········  900/3,598 members  ·  2,698 left  ·  1 active
-    █████·····  1,799/3,598 members  ·  1,799 left  ·  1 active
-    ███████···  2,699/3,598 members  ·  899 left  ·  1 active
-    ██████████  3,598/3,598 members  ·  0 left  ·  1 active
     Check predecessor, placement and native archive
     ··········  0/3 checks  ·  3 left  ·  1 active
     ██████····  2/3 checks  ·  1 left  ·  1 active
     ██████████  3/3 checks  ·  0 left  ·  verify native archive
-  Step 4/6  Reconcile the official schedule
+  Step 4/6  Reconcile the official schedule  ·  3/17 overall complete
     ··········  0/1 censuses  ·  1 left  ·  1 active
     ██████████  1/1 censuses  ·  0 left  ·  1,231 season slots
-  Step 5/6  Price upcoming winners, spreads and totals
-    ··········  0/1 steps  ·  1 left  ·  1 active
-    Observe native pairs and issue pregame picks
+  Step 5/6  Price upcoming winners, spreads and totals  ·  4/17 overall complete
+    Observe native pairs on both boards · 45 fixtures today + 7 days / 55 following week / 11 on both
     ··········  0/267 fixture-markets  ·  267 left  ·  1 active
     ██········  67/267 fixture-markets  ·  200 left  ·  1 active  ·  22/89 fixtures · 32 current picks · 0 last-known · 35 missing · 0 past tip
     █████·····  134/267 fixture-markets  ·  133 left  ·  1 active  ·  44/89 fixtures · 36 current picks · 0 last-known · 98 missing · 0 past tip
-    ███████···  201/267 fixture-markets  ·  66 left  ·  1 active  ·  ETA 0s  ·  67/89 fixtures · 36 current picks · 0 last-known · 165 missing · 0 past tip
-    ██████████  267/267 fixture-markets  ·  0 left  ·  1 active  ·  89/89 fixtures · 36 current picks · 0 last-known · 231 missing · 0 past tip
+    ███████···  201/267 fixture-markets  ·  66 left  ·  1 active  ·  ETA <1s  ·  67/89 fixtures · 36 current picks · 0 last-known · 165 missing · 0 past tip
     ██████████  267/267 fixture-markets  ·  0 left  ·  89/89 fixtures · 36 current picks · 0 last-known · 231 missing · 0 past tip
-  Step 6/6  Save the timestamped pregame board
-    ··········  0/1 steps  ·  1 left  ·  1 active
-    ██████████  1/1 steps  ·  0 left  ·  45 fixtures in the eight-day window
+    Eight-day board: 45 fixtures / 135 market slots · 36 current, 0 last-known, 99 missing
+  Step 6/6  Save the timestamped pregame board  ·  5/17 overall complete
+    ██████████  1/1 steps  ·  0 left  ·  45 fixtures in the eight-day window; native board saved
+  ✓ Stage 1/5 complete  ·  6/17 steps complete  ·  11 left
 
 STAGE 2/5   Build the exact T−15 fixture ledgers
-  Step 1/3  Resolve and seal native cutoff books
+  Step 1/3  Resolve and seal native cutoff books  ·  6/17 overall complete
     ··········  0/336 fixtures  ·  336 left  ·  1 active
-    ██········  84/336 fixtures  ·  252 left  ·  84 new / 0 reused
-    █████·····  168/336 fixtures  ·  168 left  ·  168 new / 0 reused
-    ███████···  252/336 fixtures  ·  84 left  ·  252 new / 0 reused  ·  ETA 2s
-    ██████████  336/336 fixtures  ·  0 left  ·  336 new / 0 reused
-    ██████████  336/336 fixtures  ·  0 left  ·  336 new / 0 reused
-  Step 2/3  Recover previous public issues and grade eligible originals
-    ··········  0/1 steps  ·  1 left  ·  1 active
+    ██········  84/336 fixtures  ·  252 left  ·  0 new / 84 reused
+    █████·····  168/336 fixtures  ·  168 left  ·  0 new / 168 reused
+    ███████···  252/336 fixtures  ·  84 left  ·  0 new / 252 reused
+    ██████████  336/336 fixtures  ·  0 left  ·  0 new / 336 reused
+  Step 2/3  Recover previous public issues and grade eligible originals  ·  7/17 overall complete
     Recover immutable pregame publications
-    ··········  0/6 manifests  ·  6 left  ·  1 active
-    ███·······  2/6 manifests  ·  4 left  ·  1 active  ·  534 version-market records recovered
-    █████·····  3/6 manifests  ·  3 left  ·  1 active  ·  801 version-market records recovered
-    ████████··  5/6 manifests  ·  1 left  ·  1 active  ·  ETA 0s  ·  1335 version-market records recovered
-    ██████████  6/6 manifests  ·  0 left  ·  1 active  ·  1602 version-market records recovered
+    ··········  0/9 manifests  ·  9 left  ·  1 active
+    ███·······  3/9 manifests  ·  6 left  ·  1 active  ·  801 version-market records recovered
+    █████·····  5/9 manifests  ·  4 left  ·  1 active  ·  1335 version-market records recovered
+    ███████···  7/9 manifests  ·  2 left  ·  1 active  ·  1869 version-market records recovered
+    ██████████  9/9 manifests  ·  0 left  ·  2403 version-market records recovered
     Check original issues against timing lanes
     ··········  0/267 fixture-markets  ·  267 left  ·  1 active
     ██········  67/267 fixture-markets  ·  200 left  ·  1 active  ·  179 timing lanes checked · 0 graded
     █████·····  134/267 fixture-markets  ·  133 left  ·  1 active  ·  358 timing lanes checked · 0 graded
     ███████···  201/267 fixture-markets  ·  66 left  ·  1 active  ·  536 timing lanes checked · 0 graded
-    ██████████  267/267 fixture-markets  ·  0 left  ·  1 active  ·  712 timing lanes checked · 0 graded
     ██████████  267/267 fixture-markets  ·  0 left  ·  712 timing lanes checked · 0 graded
-  Step 3/3  Save fixture, target and settlement ledgers
+  Step 3/3  Save fixture, target and settlement ledgers  ·  8/17 overall complete
     ··········  0/1 ledger sets  ·  1 left  ·  1 active
     ██████████  1/1 ledger sets  ·  0 left  ·  1,680 exact-cutoff target rows
+  ✓ Stage 2/5 complete  ·  9/17 steps complete  ·  8 left
 
 STAGE 3/5   Reprice saved forecasts and validate sides
-  Step 1/3  Recover pre-cutoff forecast declarations
-    ··········  0/1 steps  ·  1 left  ·  1 active
+  Step 1/3  Recover pre-cutoff forecast declarations  ·  9/17 overall complete
     Verify original issue receipts
-    ··········  0/45 receipts  ·  45 left  ·  1 active
-    ██········  12/45 receipts  ·  33 left  ·  1 active
-    █████·····  23/45 receipts  ·  22 left  ·  1 active  ·  ETA 1s
-    ███████···  34/45 receipts  ·  11 left  ·  1 active  ·  ETA 0s
-    ██████████  45/45 receipts  ·  0 left  ·  1 active
-    ██████████  45/45 receipts  ·  0 left  ·  968 eligible declarations
-  Step 2/3  Reprice saved forecasts and score matched contracts
-    ··········  0/1 steps  ·  1 left  ·  1 active
-    Reprice frozen score laws on cutoff contracts
-    ··········  0/1,680 target rows  ·  1,680 left  ·  1 active
-    ██········  420/1,680 target rows  ·  1,260 left  ·  1 active
-    █████·····  840/1,680 target rows  ·  840 left  ·  1 active  ·  ETA 1s
-    ███████···  1,260/1,680 target rows  ·  420 left  ·  1 active  ·  ETA 0s
-    ██████████  1,680/1,680 target rows  ·  0 left  ·  1 active
-    Check native settlements against official finals
-    ··········  0/1,680 target rows  ·  1,680 left  ·  1 active
-    ██········  420/1,680 target rows  ·  1,260 left  ·  1 active
-    █████·····  840/1,680 target rows  ·  840 left  ·  1 active
-    ███████···  1,260/1,680 target rows  ·  420 left  ·  1 active
-    ██████████  1,680/1,680 target rows  ·  0 left  ·  1 active
-    Grade issued and reconstructed decisions
-    ··········  0/54,598 policy rows  ·  54,598 left  ·  1 active
-    ██········  13,650/54,598 policy rows  ·  40,948 left  ·  1 active
-    █████·····  27,299/54,598 policy rows  ·  27,299 left  ·  1 active
-    ███████···  40,949/54,598 policy rows  ·  13,649 left  ·  1 active
-    ██████████  54,598/54,598 policy rows  ·  0 left  ·  1 active
-    Compare model and market on matched populations
-    ··········  0/5 populations  ·  5 left  ·  1 active
-    ████······  2/5 populations  ·  3 left  ·  1 active
-    ██████····  3/5 populations  ·  2 left  ·  1 active
-    ████████··  4/5 populations  ·  1 left  ·  1 active
-    ██████████  5/5 populations  ·  0 left  ·  1 active
-    Write grade tables, uncertainty and historical rankings
-    ··········  0/1 report set  ·  1 left  ·  1 active
-    ██████████  1/1 report set  ·  0 left  ·  1 active
-    ██████████  1/1 report set  ·  0 left
-  Step 3/3  Save scientific checkpoints and eligible previews
+    ··········  0/46 receipts  ·  46 left  ·  1 active
+    ██········  12/46 receipts  ·  34 left  ·  1 active
+    █████·····  23/46 receipts  ·  23 left  ·  1 active  ·  ETA <1s
+    ███████···  35/46 receipts  ·  11 left  ·  1 active  ·  ETA <1s
+    ██████████  46/46 receipts  ·  0 left
+    968 eligible declarations
+  Step 2/3  Reprice saved forecasts and score matched contracts  ·  10/17 overall complete
+    Verify saved replay and grade tables
+    ··········  0/12 files  ·  12 left  ·  1 active
+    ██········  3/12 files  ·  9 left  ·  1 active
+    █████·····  6/12 files  ·  6 left  ·  1 active
+    ███████···  9/12 files  ·  3 left  ·  1 active
+    ██████████  12/12 files  ·  0 left
+  Step 3/3  Save scientific checkpoints and eligible previews  ·  11/17 overall complete
     ··········  0/1 checkpoints  ·  1 left  ·  1 active
     ██████████  1/1 checkpoints  ·  0 left  ·  54,598 policy rows
+  ✓ Stage 3/5 complete  ·  12/17 steps complete  ·  5 left
 
 STAGE 4/5   Test challengers and prepare reports
-  Step 1/2  Evaluate preregistered challengers by season and market
-    ··········  0/1 steps  ·  1 left  ·  1 active
+  Step 1/2  Evaluate preregistered challengers by season and market  ·  12/17 overall complete
     Evaluate or restore season and market comparisons
     ··········  0/30 tasks  ·  30 left  ·  1 active
-    ██········  8/30 tasks  ·  22 left  ·  8 new / 0 reused  ·  2025-26 SPREAD CERTIFIED · registered_gate_and_pool
-    █████·····  15/30 tasks  ·  15 left  ·  15 new / 0 reused  ·  ETA 2s  ·  2026-27 TOTAL CERTIFIED · registered_gate_and_pool
-    ███████···  23/30 tasks  ·  7 left  ·  23 new / 0 reused  ·  93/178 weekly fits  ·  ETA 1s  ·  2025-26 TOTAL CERTIFIED · week_held_out_logit
-    ██████████  30/30 tasks  ·  0 left  ·  30 new / 0 reused  ·  178/178 weekly fits  ·  2026-27 winner · week_held_out_logit
-    ██████████  30/30 tasks  ·  0 left  ·  30 new / 0 reused  ·  178/178 weekly fits  ·  24,024 decisions
-  Step 2/2  Write scorecards, picks and missing inputs
+    ██········  8/30 tasks  ·  22 left  ·  0 new / 8 reused  ·  2025-26 SPREAD CERTIFIED · registered_gate_and_pool
+    █████·····  15/30 tasks  ·  15 left  ·  0 new / 15 reused  ·  2026-27 TOTAL CERTIFIED · registered_gate_and_pool
+    ███████···  23/30 tasks  ·  7 left  ·  0 new / 23 reused  ·  93/178 weekly fits  ·  2025-26 TOTAL CERTIFIED · week_held_out_logit
+    ██████████  30/30 tasks  ·  0 left  ·  0 new / 30 reused  ·  178/178 weekly fits  ·  2026-27 winner · week_held_out_logit
+    Test the NCAA weekly policy on NBA contracts
+    ··········  0/12 season-market tasks  ·  12 left  ·  1 active
+    ██········  3/12 season-market tasks  ·  9 left  ·  0 new / 3 reused  ·  1 active  ·  2024-25 total certified
+    █████·····  6/12 season-market tasks  ·  6 left  ·  0 new / 6 reused  ·  1 active  ·  2025-26 spread observed
+    ███████···  9/12 season-market tasks  ·  3 left  ·  0 new / 9 reused  ·  1 active  ·  2026-27 spread certified
+    ██████████  12/12 season-market tasks  ·  0 left  ·  0 new / 12 reused  ·  2026-27 total observed
+    24,024 base transfer decisions plus weekly selector validation
+  Step 2/2  Write scorecards, picks and missing inputs  ·  13/17 overall complete
     ··········  0/1 report sets  ·  1 left  ·  1 active
     ██████████  1/1 report sets  ·  0 left
+  ✓ Stage 4/5 complete  ·  14/17 steps complete  ·  3 left
 
 STAGE 5/5   Archive and verify the return
-  Step 1/3  Archive authenticated source objects
-    ··········  0/1 steps  ·  1 left  ·  1 active
+  Step 1/3  Archive authenticated source objects  ·  14/17 overall complete
     Archive authenticated source cache
-    ··········  0/3,744 files  ·  3,744 left  ·  1 active
-    ██········  936/3,744 files  ·  2,808 left  ·  1 active
-    █████·····  1,872/3,744 files  ·  1,872 left  ·  1 active
-    ███████···  2,808/3,744 files  ·  936 left  ·  1 active
-    ██████████  3,744/3,744 files  ·  0 left  ·  1 active
-    ██████████  3,744/3,744 files  ·  0 left
-  Step 2/3  Verify returned files and publish the manifest
-    ··········  0/1 steps  ·  1 left  ·  1 active
+    ··········  0/3,754 files  ·  3,754 left  ·  1 active
+    ██········  939/3,754 files  ·  2,815 left  ·  1 active
+    █████·····  1,877/3,754 files  ·  1,877 left  ·  1 active
+    ███████···  2,816/3,754 files  ·  938 left  ·  1 active
+    ██████████  3,754/3,754 files  ·  0 left
+  Step 2/3  Verify returned files and publish the manifest  ·  15/17 overall complete
     Upload and reconstruct return files
-    ··········  0/61 files  ·  61 left  ·  1 active
-    ██········  16/61 files  ·  45 left  ·  1 active  ·  native_request_failures.json
-    █████·····  31/61 files  ·  30 left  ·  1 active  ·  ETA 3s  ·  shareable/target-ledger.csv
-    ███████···  46/61 files  ·  15 left  ·  1 active  ·  ETA 2s  ·  v15_current_leaders.csv
-    ██████████  61/61 files  ·  0 left  ·  1 active  ·  weekly_logit_validation.csv
-    ██████████  61/61 files  ·  0 left  ·  weekly_logit_validation.csv
-  Step 3/3  Commit the manifest and verify the durable pointer
+    ··········  0/66 files  ·  66 left  ·  1 active
+    ██········  17/66 files  ·  49 left  ·  1 active  ·  owner_report.md
+    █████·····  33/66 files  ·  33 left  ·  1 active  ·  ETA 3s  ·  shareable/upcoming.csv
+    ███████···  50/66 files  ·  16 left  ·  1 active  ·  ETA 1s  ·  v15_historical_ranking.json
+    ██████████  66/66 files  ·  0 left  ·  weekly_selector_validation.csv
+  Step 3/3  Commit the manifest and verify the durable pointer  ·  16/17 overall complete
     ··········  0/1 returns  ·  1 left  ·  1 active
-    ██████████  1/1 returns  ·  0 left  ·  61 files verified
+    Verify the public NBA export and record its GitHub status
+    ··········  0/1 editions  ·  1 left  ·  1 active
+    ██████████  1/1 editions  ·  0 left  ·  66 return files verified · GitHub verified_public_export_qualification
+  ✓ Stage 5/5 complete  ·  17/17 steps complete  ·  0 left
 
 SCORECARD   ·   Validated at exact T−15
   336/336 finals  ·  54,598 saved-policy decisions
@@ -163,37 +142,45 @@ SCORECARD   ·   Validated at exact T−15
   Spread · proven best            144/257      146/257        146/257
   Spread · best observed          180/336      182/336        186/336
   Total · proven best             137/248      138/248        137/248
-  Total · best observed           179/336      189/336        180/336
-  * Highest same-season result among models and challengers; selection-exposed.
-  Spread 70% goal  ·  186/336 best including market  ·  50 additional correct needed
-  Total 70% goal  ·  189/336 best including market  ·  47 additional correct needed
+  Total · best observed           179/336      189/336        189/336
+  * Highest registered recipe on these same-season games; selection-exposed.
+  Spread 70% goal  ·  best recipe changing any side 186/336  ·  50 more correct  ·  Kalshi needs 54
+  Total leader matched the Kalshi side on all 336 contracts.
+  Total 70% goal  ·  best recipe changing any side 180/336  ·  56 more correct  ·  Kalshi needs 47
+  Spread · proven best line established  ·  257/336 scanned finals  ·  79 without market-wide proof
+  Total · proven best line established  ·  248/336 scanned finals  ·  88 without market-wide proof
 
-RESEARCH   ·   30/30 registered tasks
-  24,024 decisions  ·  73 comparisons  ·  178 new weekly fits / 0 reused
+RESEARCH   ·   42/42 registered tasks
+  27,715 decisions  ·  85 comparisons  ·  0 new weekly fits / 178 reused
+  NCAA weekly selector  ·  153 weekly freezes across 12 tasks
 
 PICKS   ·   2026-12-07 Pacific   ·   45 fixtures through day seven
   44 winner forecasts  ·  executable contracts  24 winner / 6 spread / 6 total
+  36/135 current contract picks  ·  0 last known  ·  99 missing verified picks or offers
+  Spread original board issues at exact T−15  ·  0 graded  ·  accuracy Unavailable
+  Total original board issues at exact T−15  ·  0 graded  ·  accuracy Unavailable
+  Winner original board issues at exact T−15  ·  0 graded  ·  accuracy Unavailable
   Miami Heat at Indiana Pacers
-    winner Miami Heat  70.1%  $0.46  quote 21:07:40 UTC  issued 21:07:53 UTC
-    spread Miami Heat +1.5  75.2%  $0.48  quote 21:07:52 UTC  issued 21:07:53 UTC
-    total  Under 234.5  61.0%  $0.49  quote 21:07:52 UTC  issued 21:07:53 UTC
+    winner Miami Heat  70.1%  $0.47  quote 21:29:10 UTC  issued 21:29:18 UTC
+    spread Miami Heat +2.5  76.3%  $0.53  quote 21:29:06 UTC  issued 21:29:18 UTC
+    total  Under 234.5  61.0%  $0.49  quote 21:29:06 UTC  issued 21:29:18 UTC
   Charlotte Hornets at Toronto Raptors
-    winner Toronto Raptors  68.4%  $0.70  quote 21:07:40 UTC  issued 21:07:53 UTC
-    spread Charlotte Hornets +6.5  58.4%  $0.51  quote 21:07:52 UTC  issued 21:07:53 UTC
-    total  Over 207.5  73.4%  $0.51  quote 21:07:52 UTC  issued 21:07:53 UTC
+    winner Toronto Raptors  68.4%  $0.70  quote 21:29:10 UTC  issued 21:29:18 UTC
+    spread Charlotte Hornets +6.5  58.4%  $0.51  quote 21:29:06 UTC  issued 21:29:18 UTC
+    total  Over 207.5  73.4%  $0.51  quote 21:29:06 UTC  issued 21:29:18 UTC
   Brooklyn Nets at Chicago Bulls
-    winner Chicago Bulls  59.4%  $0.59  quote 21:07:40 UTC  issued 21:07:53 UTC
-    spread Chicago Bulls -2.5  57.6%  $0.52  quote 21:07:52 UTC  issued 21:07:53 UTC
-    total  Under 228.5  54.7%  $0.52  quote 21:07:52 UTC  issued 21:07:53 UTC
+    winner Chicago Bulls  59.4%  $0.59  quote 21:29:10 UTC  issued 21:29:18 UTC
+    spread Chicago Bulls -2.5  57.6%  $0.53  quote 21:29:06 UTC  issued 21:29:18 UTC
+    total  Under 228.5  54.7%  $0.52  quote 21:29:06 UTC  issued 21:29:18 UTC
   Golden State Warriors at New Orleans Pelicans
-    winner Golden State Warriors  58.6%  $0.58  quote 21:07:40 UTC  issued 21:07:53 UTC
-    spread Golden State Warriors -2.5  53.8%  $0.53  quote 21:07:52 UTC  issued 21:07:53 UTC
-    total  Under 235.5  79.0%  $0.51  quote 21:07:52 UTC  issued 21:07:53 UTC
+    winner Golden State Warriors  58.6%  $0.58  quote 21:29:10 UTC  issued 21:29:18 UTC
+    spread Golden State Warriors -2.5  53.8%  $0.53  quote 21:29:06 UTC  issued 21:29:18 UTC
+    total  Under 235.5  79.0%  $0.51  quote 21:29:06 UTC  issued 21:29:18 UTC
 
-VERIFIED RETURN   ·   61/61 files  ·  qualification_completed_available_work
-  SHA-256  9f6b757afd14f99ba27a30177c7cf3895c88f569885dc6ecb23a25845133f64a
-  Report   qualification/runs/20261207T210743.737569Z-a3ac64/owner_report.md
-    ██████████  1/1 returns  ·  0 left  ·  61 files verified
-────────────────────────────────────────────────────────────────
-  COMPLETED  ·  5/5 stages  ·  42s elapsed
-  Full progress log  qualification/progress/d152558ba2c449659844a44941ad83a2.jsonl
+VERIFIED RETURN   ·   66/66 files  ·  qualification_completed_available_work
+  SHA-256  f4d3ce8d72ba36e9d1edfde8238fb85e2ffa1413ccbb35ae8ddd4d19d635d675
+  Report   <owner run>/owner_report.md
+  GitHub   verified public export qualification
+────────────────────────────────────────────────────────────────────────
+  COMPLETED  ·  5/5 stages  ·  17/17 steps  ·  15s elapsed
+  Full progress log  <owner run>/7e32fab8b6e148cdbba439ca544a147b.jsonl

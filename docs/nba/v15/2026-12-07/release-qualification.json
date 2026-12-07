@@ -1,25 +1,29 @@
 {
   "owner": "nba",
-  "executable_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
-  "parent_sha256": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
-  "parent_owner_return": "1247d45f6bc743b8cdf65ebd320bd5f74dcb3ca98b1ec04f64c5912cabd4dda6",
+  "executable_sha256": "f6636c13028e3d2e5a5474f2f196fc22bf54d06e960a8d1c5bc1b6606656455d",
+  "parent_sha256": "e1ba5e835b77e998e6c075f8e8cb6672792cbb1dd9cc178883b5e1b43e83a97f",
+  "parent_owner_return": "c0f8558b6edbe705fa45b5c39f161f60e91820fc7ce92f9a3afc6eb765efb178",
   "historical_target_seconds": 900,
   "upcoming_clock": "latest verified pregame at invocation",
   "code_on_space_and_s3_verified": true,
   "qualified": true,
   "main_launched": false,
-  "receipt_sha256": "ad538236830ccae0743dc935e19dc82928ddad49eddd8d19b642becffc4e3c91",
-  "guarded_launcher_sha256": "936f4aa44ebe1653de65bf8c92ac086524f1e72e52ee5f7bbb9d12b2f5a22eac",
-  "versioned_launcher": "RUN_NBA_V15_78a294cc8644.sh",
+  "receipt_sha256": "82ad95040f23517e1941b17e6114bf2498b77f87d55a24c6d3e51fe78dbbf3c1",
+  "guarded_launcher_sha256": "c6fa40be289b4de73c4294bedb071709507ee101a61640f722c35fb32ff255a5",
+  "versioned_launcher": "RUN_NBA_V15_f6636c13028e.sh",
   "fixed_clock_checks": 7,
+  "json_compat_fixtures": 7,
   "space_tests": {
     "cold": {
+      "run": "20261207T212837.616291Z-1cf845",
+      "verified_files": 66,
+      "manifest_sha256": "f3084547b431e06e696cf147576a0a6f6b15fc8a747b62a508c5e8adbf0e8284",
+      "journal_sha256": "148c1ad9e47465e220a9731cda9a8045572b8fdf169210d4249812e779e5c50d",
+      "progress_events": 114,
       "completed_steps": 17,
-      "current_picks": 36,
-      "journal_sha256": "be20613f04da012755bdc744a9b61488d98a016f2279484667e7984e5c29c033",
-      "manifest_sha256": "9f6b757afd14f99ba27a30177c7cf3895c88f569885dc6ecb23a25845133f64a",
-      "progress_events": 108,
-      "run": "20261207T210743.737569Z-a3ac64",
+      "weekly_selector_decisions": 3691,
+      "weekly_selector_tasks": 12,
+      "weekly_selector_freezes": 153,
       "source_tasks": {
         "new": 336,
         "reused": 0,
@@ -27,7 +31,7 @@
         "total": 336
       },
       "transfers": {
-        "computed_utc": "2026-12-07T21:08:17.271391+00:00",
+        "computed_utc": "2026-12-07T21:29:08.491497+00:00",
         "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
         "decisions": 24024,
         "fitted_weekly_panels": 178,
@@ -41,16 +45,19 @@
         "status": "completed_available_registered_comparisons",
         "task_count": 30
       },
-      "verified_files": 61,
-      "window_fixtures": 45
+      "window_fixtures": 45,
+      "current_picks": 36
     },
     "warm": {
+      "run": "20261207T212917.514505Z-71ec9d",
+      "verified_files": 66,
+      "manifest_sha256": "f4d3ce8d72ba36e9d1edfde8238fb85e2ffa1413ccbb35ae8ddd4d19d635d675",
+      "journal_sha256": "fe835d50a11c8c8ff9ec7934f9025a146eae8df9ff91211fd5a29b1647966100",
+      "progress_events": 99,
       "completed_steps": 17,
-      "current_picks": 36,
-      "journal_sha256": "ede6590b411592cf1e8e09261324206a0082d8d09f67bcf02a6b210dfe68d15f",
-      "manifest_sha256": "b486c108d76f02c494cf97e5e912a1d94c90a13acf8c2987754880d5115f7de7",
-      "progress_events": 93,
-      "run": "20261207T210826.789699Z-bbf251",
+      "weekly_selector_decisions": 3691,
+      "weekly_selector_tasks": 12,
+      "weekly_selector_freezes": 153,
       "source_tasks": {
         "new": 0,
         "reused": 336,
@@ -58,7 +65,7 @@
         "total": 336
       },
       "transfers": {
-        "computed_utc": "2026-12-07T21:08:34.081854+00:00",
+        "computed_utc": "2026-12-07T21:29:24.376877+00:00",
         "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
         "decisions": 24024,
         "fitted_weekly_panels": 178,
@@ -72,16 +79,19 @@
         "status": "completed_available_registered_comparisons",
         "task_count": 30
       },
-      "verified_files": 61,
-      "window_fixtures": 45
+      "window_fixtures": 45,
+      "current_picks": 36
     },
     "resume": {
+      "run": "20261207T212848.432878Z-49f9e0",
+      "verified_files": 66,
+      "manifest_sha256": "536c17ba08746c3528026e0d095de325b83e48d8ec852a139a7642d0bbb9cbca",
+      "journal_sha256": "8d98599a4c4ece6b6b292447fe888c248287d3ad338f7179afe651fd38ddfc01",
+      "progress_events": 108,
       "completed_steps": 17,
-      "current_picks": 3,
-      "journal_sha256": "b4ac02c47eb9ed6ecd3f6a634978ae81143e1c84fd26df8ac2f90347a2642743",
-      "manifest_sha256": "518e0dfcea6a6b24d517bb18e26a79cfc288421c60f2673364afe9654f80409e",
-      "progress_events": 102,
-      "run": "20261207T210756.817496Z-45a797",
+      "weekly_selector_decisions": 2541,
+      "weekly_selector_tasks": 12,
+      "weekly_selector_freezes": 141,
       "source_tasks": {
         "new": 3,
         "reused": 4,
@@ -89,7 +99,7 @@
         "total": 7
       },
       "transfers": {
-        "computed_utc": "2026-12-07T21:08:08.775494+00:00",
+        "computed_utc": "2026-12-07T21:29:00.115606+00:00",
         "decision_sha256": "94908d9dc231788bebd106436e94c9dcf548eb503210ca146347dc80c96955fb",
         "decisions": 16137,
         "fitted_weekly_panels": 163,
@@ -103,9 +113,8 @@
         "status": "completed_available_registered_comparisons",
         "task_count": 30
       },
-      "verified_files": 61,
-      "window_fixtures": 1
+      "window_fixtures": 1,
+      "current_picks": 3
     }
-  },
-  "json_compat_fixtures": 7
+  }
 }

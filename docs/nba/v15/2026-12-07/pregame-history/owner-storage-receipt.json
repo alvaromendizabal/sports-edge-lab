@@ -83,6 +83,17 @@
       "verified_files": 12,
       "manifest_sha256": "6b4db2b8eaed7b9875d0f9503793c1954ca81f06f45d9792fe07999c143d6835",
       "production_pointer_writes": 0
+    },
+    {
+      "version": "21:30 public snapshot",
+      "board_generated_utc": "2026-12-07T21:30:36.664993Z",
+      "source": "Complete native series, official schedule, selected contracts and original pregame issue clocks",
+      "source_calculation_package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+      "independent_owner_replay_sha256": "f6636c13028e3d2e5a5474f2f196fc22bf54d06e960a8d1c5bc1b6606656455d",
+      "committed_upper_bound_utc": "2026-12-07T21:31:32Z",
+      "verified_files": 12,
+      "manifest_sha256": "a7b57c8ca075d001ec65d702827de75f3fd4b067a71eebbe93585e48a6b6330e",
+      "production_pointer_writes": 0
     }
   ],
   "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",

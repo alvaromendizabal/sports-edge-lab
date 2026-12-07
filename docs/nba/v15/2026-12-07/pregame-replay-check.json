@@ -1,9 +1,9 @@
 {
   "status": "pass",
-  "executable_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
-  "parent_sha256": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
-  "clock_utc": "2026-12-07T21:19:53.345544+00:00",
-  "finished_utc": "2026-12-07T21:20:32.491314+00:00",
+  "executable_sha256": "f6636c13028e3d2e5a5474f2f196fc22bf54d06e960a8d1c5bc1b6606656455d",
+  "parent_sha256": "e1ba5e835b77e998e6c075f8e8cb6672792cbb1dd9cc178883b5e1b43e83a97f",
+  "clock_utc": "2026-12-07T21:30:36.664993+00:00",
+  "finished_utc": "2026-12-07T21:30:53.752862+00:00",
   "real_window_fixtures": 45,
   "following_week_fixtures": 55,
   "official_finals": 336,
@@ -20,9 +20,10 @@
   "home_unexecutable_does_not_substitute_away": true,
   "away_yes_if_home_absent": true,
   "market_quote_shas": {
-    "GAME": "98376b7f66fc5b4bc27f5d5e17c1163c62e09fdb962414cb3fc7ad3f7f6cfa6f",
-    "SPREAD": "8eb80f69a8fc6abdff74499a4b881806a37e5bd884f0e5a5e611c8befbf67b19",
-    "TOTAL": "12eaff3b43fa079bf39d8f229335279bf97f36a04655b25f31e7e5f3d910242a"
+    "GAME": "277ac9afb3272c22e381db8053cecfc346d978ad896d453ff213c5003d12d202",
+    "SPREAD": "ec0f9ea1feec53e6fa723d78f22f535c2855d9108213553b960c04b3a66eb396",
+    "TOTAL": "d76fe0c49c96feb8f058e56e296493c1c6845263fe2b3c9ba2b4654516fd2cfd"
   },
-  "prior_archive_tests_passed": 7
+  "prior_archive_tests_passed": 7,
+  "clock_basis": "Board issued 21:30:36 UTC. Native quote times, model probabilities and source hashes replayed independently through the qualified owner executable."
 }
