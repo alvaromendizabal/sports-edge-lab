@@ -2,6 +2,8 @@
 
 Resume my existing NBA project. Pursue **70% correct separately on full-game spreads and totals**, and report outright winner accuracy on every verified NBA winner market. Cover the full 2026–27 season, including postseason as played, on one ledger of official fixtures. Date the scorecard and give the complete slate for today and the next seven days in Pacific time. Apply the [shared master](../master.md) and [exact target](../target.md).
 
+For **upcoming NBA games**, publish winner, spread and total picks now using the latest available pregame prices, including inside the final 15 minutes. Date the quote and issue, name any missing market, and preserve earlier picks. Finish available research, save, publish and exit. Never wait for a future tipoff, T−15, market listing or settlement. Completed-game validation uses the verified exact T−15 market. [Shared timing and exit rules](../master.md#upcoming-games-and-owner-exit)
+
 Use the NBA competition key with `V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1`, `V15_T15_SPREAD_MAXIMIN_OBSERVED_R1`, `V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1` and `V15_T15_TOTAL_MAXIMIN_OBSERVED_R1`. Retain the verified owner’s existing winner target identity.
 
 ## Recover the NBA owner
@@ -20,6 +22,6 @@ Reopen the raw menus even for every old floor failure. December 5's older 1.86×
 
 ## Finish each execution
 
-Publish a dated GitHub scorecard with the official season denominator, proven-best counts, best-observed counts, games lacking paired asks, pending/void games, correct/wrong/graded, uncertainty and additional correct picks needed for 70%. Give a receipt-backed example for each market. For every upcoming game show the clock, named sides, model probabilities and issue status. Use time-stamped conditional forecasts before T−15 and attach the actual selected strikes when known. Verify the GitHub branch, commit and published bytes. Complete independent source, model, comparison and publication work while another queue is blocked. Return a resumable partial with the exact missing evidence and next NBA capture deadline where necessary. Respect the shared compute, time and concurrency ceilings. I launch the main research run after qualification.
+Publish a dated GitHub scorecard with the official season denominator, proven-best counts, best-observed counts, games lacking paired asks, pending/void games, correct/wrong/graded, uncertainty and additional correct picks needed for 70%. Give a receipt-backed example for each market. For every upcoming game show the clock, named sides, model probabilities and issue status. Use the latest available pregame strikes immediately. Show a conditional forecast only where the native line is genuinely missing. Verify the GitHub branch, commit and published bytes. Complete independent source, model, comparison and publication work while another queue is blocked. Return a resumable partial with the exact missing evidence and next NBA capture deadline where necessary. Respect the shared compute, time and concurrency ceilings. I launch the main research run after qualification.
 
 Use the [seven-game V15 recheck](../evidence/nba-seven-spreads.md). A prior qualifying Miami spread changed by one point under V15. Recover the saved distribution at the new strike before assigning a model grade.

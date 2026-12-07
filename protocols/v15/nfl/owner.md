@@ -2,6 +2,8 @@
 
 Resume my existing NFL project. Measure winner, full-game spread and full-game total accuracy separately across the official 2026 NFL regular season and postseason as played, including January and February 2027. My goal is **70% in each market**. Show the full season ledger and every game scheduled today and over the next seven days, in Pacific time. Apply the [shared master](../master.md) and [exact target specification](../target.md).
 
+For **upcoming NFL games**, publish winner, spread and total picks now using the latest available pregame prices, including inside the final 15 minutes. Date the quote and issue, name any missing market, and preserve earlier picks. Finish available research, save, publish and exit. Never wait for a future kickoff, T−15, market listing or settlement. Completed-game validation uses the verified exact T−15 market. [Shared timing and exit rules](../master.md#upcoming-games-and-owner-exit)
+
 ## Which line to grade
 
 Store the competition key `NFL` on every row. The market-wide targets are `V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1` and `V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1`. The observed-pair targets are `V15_T15_SPREAD_MAXIMIN_OBSERVED_R1` and `V15_T15_TOTAL_MAXIMIN_OBSERVED_R1`. Keep the verified owner winner target ID.
@@ -27,7 +29,7 @@ Maintain the NFL Circa board separately. Select exactly five distinct games from
 
 ## What I should receive
 
-Deliver a validation-only season-to-date three-market scorecard, market-wide and observed coverage counts, complete fixture ledger, matched controls, 95% uncertainty, trials, selection exposure and additional correct picks required for each 70% target. Include tickets or hashes for the source evidence that could resolve remaining games. Publish a seven-day board with winners, probabilities, named signed spreads, Over/Under lines, prices, cutoff and issue times. Give previews now for future games where forecasts exist. Refresh those rows with genuine cutoff decisions and independently verified settlements when available.
+Deliver a validation-only season-to-date three-market scorecard, market-wide and observed coverage counts, complete fixture ledger, matched controls, 95% uncertainty, trials, selection exposure and additional correct picks required for each 70% target. Include tickets or hashes for the source evidence that could resolve remaining games. Publish a seven-day board with winners, probabilities, named signed spreads, Over/Under lines, prices, cutoff and issue times. Publish upcoming picks immediately on their latest available pregame prices. A later invocation can add independently verified historical cutoff decisions and settlements with their actual clocks.
 
 Carry source recovery, grading, finite registered comparisons and board publication through one invocation while useful work and budget remain. A failed task leaves unrelated tasks runnable. Publish verified results and resumable status to the existing NFL GitHub board and check the commit. Preserve licensed inputs privately. Prepare and cold/warm qualify the NFL package on the real owner path with the shared resource guards and verified Space/S3 hashes. Return the guarded command to me. I launch the main research run.
 
