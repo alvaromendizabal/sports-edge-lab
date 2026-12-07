@@ -1,0 +1,17 @@
+{
+  "source_run": "20261207T194943150417Z",
+  "policy_scorecards": 45,
+  "exact_count_checks": 405,
+  "reproduced_entire_coverage_json": true,
+  "all_transfer_accuracy_counts_reproduced": true,
+  "transfer_observed_direct_brier_archived": 0.2620475606492156,
+  "transfer_observed_direct_brier_replay": 0.2620473705159439,
+  "scope": [
+    "spread_certified",
+    "spread_observed",
+    "total_certified",
+    "total_observed",
+    "winner_verified"
+  ],
+  "newer_finals_than_recovered_owner": 0
+}

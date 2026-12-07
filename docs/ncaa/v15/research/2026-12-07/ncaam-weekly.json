@@ -1,0 +1,535 @@
+{
+  "sha256": "f31ec3a16a47d1a9bd093e694e9db8b2a133e07d70455d4807b02ef52e3d26d4",
+  "summaries": [
+    {
+      "market": "spread",
+      "population": "certified",
+      "both_correct": 88,
+      "graded": 182,
+      "correct": 90,
+      "control_correct": 94,
+      "direct": 182,
+      "clocked_settlements": 182,
+      "both_wrong": 86,
+      "control_only": 6,
+      "model_only": 2,
+      "fallback": 0,
+      "missing": 0,
+      "wilson95": [
+        0.422737,
+        0.566501
+      ],
+      "more_for_70": 38
+    },
+    {
+      "market": "spread",
+      "population": "observed",
+      "both_wrong": 472,
+      "graded": 1068,
+      "correct": 596,
+      "control_correct": 595,
+      "direct": 1068,
+      "clocked_settlements": 1068,
+      "both_correct": 595,
+      "model_only": 1,
+      "fallback": 0,
+      "control_only": 0,
+      "missing": 0,
+      "wilson95": [
+        0.528113,
+        0.587576
+      ],
+      "more_for_70": 152
+    },
+    {
+      "market": "total",
+      "population": "certified",
+      "both_correct": 60,
+      "graded": 179,
+      "correct": 100,
+      "control_correct": 92,
+      "direct": 179,
+      "clocked_settlements": 179,
+      "both_wrong": 47,
+      "control_only": 32,
+      "model_only": 40,
+      "fallback": 0,
+      "missing": 0,
+      "wilson95": [
+        0.485443,
+        0.629411
+      ],
+      "more_for_70": 26
+    },
+    {
+      "market": "total",
+      "population": "observed",
+      "both_wrong": 482,
+      "graded": 1093,
+      "correct": 611,
+      "control_correct": 611,
+      "direct": 1093,
+      "clocked_settlements": 1093,
+      "both_correct": 611,
+      "fallback": 0,
+      "model_only": 0,
+      "control_only": 0,
+      "missing": 0,
+      "wilson95": [
+        0.529421,
+        0.588189
+      ],
+      "more_for_70": 155
+    }
+  ],
+  "weeks": [
+    {
+      "market": "spread",
+      "population": "certified",
+      "freeze": "2026-11-02T00:00:00-08:00",
+      "prior_settled": 0,
+      "prior_correct": {
+        "T15_shorter_native": 0,
+        "issued_else_market": 0,
+        "frozen_residual_else_market": 0,
+        "score5_else_market": 0
+      },
+      "selected": "T15_shorter_native",
+      "both_correct": 8,
+      "graded": 17,
+      "correct": 8,
+      "control_correct": 8,
+      "direct": 17,
+      "clocked_settlements": 17,
+      "both_wrong": 9
+    },
+    {
+      "market": "spread",
+      "population": "certified",
+      "freeze": "2026-11-09T00:00:00-08:00",
+      "prior_settled": 17,
+      "prior_correct": {
+        "T15_shorter_native": 8,
+        "issued_else_market": 8,
+        "frozen_residual_else_market": 8,
+        "score5_else_market": 11
+      },
+      "selected": "T15_shorter_native",
+      "both_wrong": 1,
+      "graded": 3,
+      "correct": 2,
+      "control_correct": 2,
+      "direct": 3,
+      "clocked_settlements": 3,
+      "both_correct": 2
+    },
+    {
+      "market": "spread",
+      "population": "certified",
+      "freeze": "2026-11-16T00:00:00-08:00",
+      "prior_settled": 20,
+      "prior_correct": {
+        "T15_shorter_native": 10,
+        "issued_else_market": 10,
+        "frozen_residual_else_market": 10,
+        "score5_else_market": 13
+      },
+      "selected": "score5_else_market",
+      "both_correct": 3,
+      "graded": 15,
+      "correct": 5,
+      "control_correct": 9,
+      "direct": 15,
+      "clocked_settlements": 15,
+      "control_only": 6,
+      "model_only": 2,
+      "both_wrong": 4
+    },
+    {
+      "market": "spread",
+      "population": "certified",
+      "freeze": "2026-11-23T00:00:00-08:00",
+      "prior_settled": 35,
+      "prior_correct": {
+        "T15_shorter_native": 19,
+        "issued_else_market": 19,
+        "frozen_residual_else_market": 19,
+        "score5_else_market": 18
+      },
+      "selected": "T15_shorter_native",
+      "both_wrong": 10,
+      "graded": 26,
+      "correct": 16,
+      "control_correct": 16,
+      "direct": 26,
+      "clocked_settlements": 26,
+      "both_correct": 16
+    },
+    {
+      "market": "spread",
+      "population": "certified",
+      "freeze": "2026-11-30T00:00:00-08:00",
+      "prior_settled": 61,
+      "prior_correct": {
+        "T15_shorter_native": 35,
+        "issued_else_market": 35,
+        "frozen_residual_else_market": 35,
+        "score5_else_market": 31
+      },
+      "selected": "T15_shorter_native",
+      "both_wrong": 62,
+      "graded": 121,
+      "correct": 59,
+      "control_correct": 59,
+      "direct": 121,
+      "clocked_settlements": 121,
+      "both_correct": 59
+    },
+    {
+      "market": "spread",
+      "population": "observed",
+      "freeze": "2026-11-02T00:00:00-08:00",
+      "prior_settled": 0,
+      "prior_correct": {
+        "T15_shorter_native": 0,
+        "issued_else_market": 0,
+        "frozen_residual_else_market": 0,
+        "score5_else_market": 0
+      },
+      "selected": "T15_shorter_native",
+      "both_wrong": 93,
+      "graded": 211,
+      "correct": 118,
+      "control_correct": 118,
+      "direct": 211,
+      "clocked_settlements": 211,
+      "both_correct": 118
+    },
+    {
+      "market": "spread",
+      "population": "observed",
+      "freeze": "2026-11-09T00:00:00-08:00",
+      "prior_settled": 211,
+      "prior_correct": {
+        "T15_shorter_native": 118,
+        "issued_else_market": 118,
+        "frozen_residual_else_market": 118,
+        "score5_else_market": 105
+      },
+      "selected": "T15_shorter_native",
+      "both_correct": 120,
+      "graded": 205,
+      "correct": 120,
+      "control_correct": 120,
+      "direct": 205,
+      "clocked_settlements": 205,
+      "both_wrong": 85
+    },
+    {
+      "market": "spread",
+      "population": "observed",
+      "freeze": "2026-11-16T00:00:00-08:00",
+      "prior_settled": 416,
+      "prior_correct": {
+        "T15_shorter_native": 238,
+        "issued_else_market": 238,
+        "frozen_residual_else_market": 238,
+        "score5_else_market": 218
+      },
+      "selected": "T15_shorter_native",
+      "both_wrong": 89,
+      "graded": 190,
+      "correct": 101,
+      "control_correct": 101,
+      "direct": 190,
+      "clocked_settlements": 190,
+      "both_correct": 101
+    },
+    {
+      "market": "spread",
+      "population": "observed",
+      "freeze": "2026-11-23T00:00:00-08:00",
+      "prior_settled": 606,
+      "prior_correct": {
+        "T15_shorter_native": 339,
+        "issued_else_market": 339,
+        "frozen_residual_else_market": 339,
+        "score5_else_market": 311
+      },
+      "selected": "T15_shorter_native",
+      "both_correct": 118,
+      "graded": 209,
+      "correct": 118,
+      "control_correct": 118,
+      "direct": 209,
+      "clocked_settlements": 209,
+      "both_wrong": 91
+    },
+    {
+      "market": "spread",
+      "population": "observed",
+      "freeze": "2026-11-30T00:00:00-08:00",
+      "prior_settled": 815,
+      "prior_correct": {
+        "T15_shorter_native": 457,
+        "issued_else_market": 457,
+        "frozen_residual_else_market": 457,
+        "score5_else_market": 420
+      },
+      "selected": "T15_shorter_native",
+      "both_wrong": 114,
+      "graded": 252,
+      "correct": 138,
+      "control_correct": 138,
+      "direct": 252,
+      "clocked_settlements": 252,
+      "both_correct": 138
+    },
+    {
+      "market": "spread",
+      "population": "observed",
+      "freeze": "2026-12-07T00:00:00-08:00",
+      "prior_settled": 1067,
+      "prior_correct": {
+        "T15_shorter_native": 595,
+        "issued_else_market": 597,
+        "frozen_residual_else_market": 598,
+        "score5_else_market": 558
+      },
+      "selected": "frozen_residual_else_market",
+      "model_only": 1,
+      "graded": 1,
+      "correct": 1,
+      "control_correct": 0,
+      "direct": 1,
+      "clocked_settlements": 1
+    },
+    {
+      "market": "total",
+      "population": "certified",
+      "freeze": "2026-11-02T00:00:00-08:00",
+      "prior_settled": 0,
+      "prior_correct": {
+        "T15_shorter_native": 0,
+        "issued_else_market": 0,
+        "frozen_residual_else_market": 0,
+        "score5_else_market": 0
+      },
+      "selected": "T15_shorter_native",
+      "both_correct": 9,
+      "graded": 23,
+      "correct": 9,
+      "control_correct": 9,
+      "direct": 23,
+      "clocked_settlements": 23,
+      "both_wrong": 14
+    },
+    {
+      "market": "total",
+      "population": "certified",
+      "freeze": "2026-11-09T00:00:00-08:00",
+      "prior_settled": 23,
+      "prior_correct": {
+        "T15_shorter_native": 9,
+        "issued_else_market": 9,
+        "frozen_residual_else_market": 9,
+        "score5_else_market": 10
+      },
+      "selected": "score5_else_market",
+      "both_correct": 10,
+      "graded": 26,
+      "correct": 16,
+      "control_correct": 14,
+      "direct": 26,
+      "clocked_settlements": 26,
+      "control_only": 4,
+      "model_only": 6,
+      "both_wrong": 6
+    },
+    {
+      "market": "total",
+      "population": "certified",
+      "freeze": "2026-11-16T00:00:00-08:00",
+      "prior_settled": 49,
+      "prior_correct": {
+        "T15_shorter_native": 23,
+        "issued_else_market": 23,
+        "frozen_residual_else_market": 23,
+        "score5_else_market": 26
+      },
+      "selected": "score5_else_market",
+      "both_correct": 13,
+      "graded": 36,
+      "correct": 22,
+      "control_correct": 20,
+      "direct": 36,
+      "clocked_settlements": 36,
+      "both_wrong": 7,
+      "control_only": 7,
+      "model_only": 9
+    },
+    {
+      "market": "total",
+      "population": "certified",
+      "freeze": "2026-11-23T00:00:00-08:00",
+      "prior_settled": 85,
+      "prior_correct": {
+        "T15_shorter_native": 43,
+        "issued_else_market": 43,
+        "frozen_residual_else_market": 43,
+        "score5_else_market": 48
+      },
+      "selected": "score5_else_market",
+      "control_only": 8,
+      "graded": 37,
+      "correct": 19,
+      "control_correct": 17,
+      "direct": 37,
+      "clocked_settlements": 37,
+      "model_only": 10,
+      "both_wrong": 10,
+      "both_correct": 9
+    },
+    {
+      "market": "total",
+      "population": "certified",
+      "freeze": "2026-11-30T00:00:00-08:00",
+      "prior_settled": 122,
+      "prior_correct": {
+        "T15_shorter_native": 60,
+        "issued_else_market": 60,
+        "frozen_residual_else_market": 60,
+        "score5_else_market": 67
+      },
+      "selected": "score5_else_market",
+      "both_correct": 19,
+      "graded": 57,
+      "correct": 34,
+      "control_correct": 32,
+      "direct": 57,
+      "clocked_settlements": 57,
+      "model_only": 15,
+      "control_only": 13,
+      "both_wrong": 10
+    },
+    {
+      "market": "total",
+      "population": "observed",
+      "freeze": "2026-11-02T00:00:00-08:00",
+      "prior_settled": 0,
+      "prior_correct": {
+        "T15_shorter_native": 0,
+        "issued_else_market": 0,
+        "frozen_residual_else_market": 0,
+        "score5_else_market": 0
+      },
+      "selected": "T15_shorter_native",
+      "both_wrong": 93,
+      "graded": 213,
+      "correct": 120,
+      "control_correct": 120,
+      "direct": 213,
+      "clocked_settlements": 213,
+      "both_correct": 120
+    },
+    {
+      "market": "total",
+      "population": "observed",
+      "freeze": "2026-11-09T00:00:00-08:00",
+      "prior_settled": 213,
+      "prior_correct": {
+        "T15_shorter_native": 120,
+        "issued_else_market": 120,
+        "frozen_residual_else_market": 120,
+        "score5_else_market": 108
+      },
+      "selected": "T15_shorter_native",
+      "both_correct": 117,
+      "graded": 209,
+      "correct": 117,
+      "control_correct": 117,
+      "direct": 209,
+      "clocked_settlements": 209,
+      "both_wrong": 92
+    },
+    {
+      "market": "total",
+      "population": "observed",
+      "freeze": "2026-11-16T00:00:00-08:00",
+      "prior_settled": 422,
+      "prior_correct": {
+        "T15_shorter_native": 237,
+        "issued_else_market": 237,
+        "frozen_residual_else_market": 237,
+        "score5_else_market": 222
+      },
+      "selected": "T15_shorter_native",
+      "both_correct": 115,
+      "graded": 197,
+      "correct": 115,
+      "control_correct": 115,
+      "direct": 197,
+      "clocked_settlements": 197,
+      "both_wrong": 82
+    },
+    {
+      "market": "total",
+      "population": "observed",
+      "freeze": "2026-11-23T00:00:00-08:00",
+      "prior_settled": 619,
+      "prior_correct": {
+        "T15_shorter_native": 352,
+        "issued_else_market": 352,
+        "frozen_residual_else_market": 352,
+        "score5_else_market": 339
+      },
+      "selected": "T15_shorter_native",
+      "both_wrong": 99,
+      "graded": 217,
+      "correct": 118,
+      "control_correct": 118,
+      "direct": 217,
+      "clocked_settlements": 217,
+      "both_correct": 118
+    },
+    {
+      "market": "total",
+      "population": "observed",
+      "freeze": "2026-11-30T00:00:00-08:00",
+      "prior_settled": 836,
+      "prior_correct": {
+        "T15_shorter_native": 470,
+        "issued_else_market": 470,
+        "frozen_residual_else_market": 470,
+        "score5_else_market": 451
+      },
+      "selected": "T15_shorter_native",
+      "both_correct": 141,
+      "graded": 256,
+      "correct": 141,
+      "control_correct": 141,
+      "direct": 256,
+      "clocked_settlements": 256,
+      "both_wrong": 115
+    },
+    {
+      "market": "total",
+      "population": "observed",
+      "freeze": "2026-12-07T00:00:00-08:00",
+      "prior_settled": 1092,
+      "prior_correct": {
+        "T15_shorter_native": 611,
+        "issued_else_market": 596,
+        "frozen_residual_else_market": 598,
+        "score5_else_market": 591
+      },
+      "selected": "T15_shorter_native",
+      "both_wrong": 1,
+      "graded": 1,
+      "correct": 0,
+      "control_correct": 0,
+      "direct": 1,
+      "clocked_settlements": 1
+    }
+  ]
+}

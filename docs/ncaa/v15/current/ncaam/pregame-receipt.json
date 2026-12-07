@@ -1,0 +1,73 @@
+{
+  "generated": "2026-12-07T20:21:41Z",
+  "week": 318,
+  "following_week": 298,
+  "announced": 6086,
+  "finals": 1995,
+  "status": {
+    "completed": 1,
+    "upcoming": 317
+  },
+  "counts": {
+    "winner": {
+      "picks": 317,
+      "priced": 102
+    },
+    "spread": {
+      "picks": 21,
+      "priced": 21
+    },
+    "total": {
+      "picks": 21,
+      "priced": 21
+    }
+  },
+  "matched_events": 160,
+  "catalogue": {
+    "spread": {
+      "received": "2026-12-07T20:21:06.735Z",
+      "server_date": "Mon, 07 Dec 2026 20:20:59 GMT",
+      "sha256": "98eb36fb81b9d9212272c311a4ec6e050ed22806519345d04054755a6a31e699"
+    },
+    "total": {
+      "received": "2026-12-07T20:21:06.761Z",
+      "server_date": "Mon, 07 Dec 2026 20:21:00 GMT",
+      "sha256": "f5536feb4b20269f042928438277583b827ee63f5e07a746ed35164ae83a6075"
+    },
+    "winner": {
+      "received": "2026-12-07T20:21:06.770Z",
+      "server_date": "Mon, 07 Dec 2026 20:20:53 GMT",
+      "sha256": "588b21654d083cd514dc8467f7d0f70102c264cb4885f14efc95a411e8ae14ab"
+    }
+  },
+  "source_run": "20261207T194943150417Z",
+  "census_changes": [
+    {
+      "game_id": "ncaam:ncaa:contest:6656086",
+      "change": "Northwest Indian at Idaho added from December 18 official slate"
+    },
+    {
+      "game_id": "ncaam:ncaa:contest:6654958",
+      "change": "Baptist U. (FL) at Jacksonville restored to upcoming status by December 12 official slate"
+    }
+  ],
+  "schedule_hashes": {
+    "ncaam-2026-12-05.json": "6bdbb6cfd3a3bf1914b45d2d17b193bfa9c0d8867bd4e86c09e6191bee6b600e",
+    "ncaam-2026-12-06.json": "19052137aaa2a7f8072e28a273fe85ae680441a84e0414937563e9eb545aafb3",
+    "ncaam-2026-12-07.json": "a4e65d8da2721272db92dad40d78973b3c7b788e5037b9a6ed3e5a2aa498e4ae",
+    "ncaam-2026-12-08.json": "777ff1307f43812ce9c4f44ea912ffcfcef342e5ec6d2f67a32e0f3e15c40571",
+    "ncaam-2026-12-09.json": "1bba5a99201e950e0aa02bb0b996ba908a0ba77e9e6440c278af1bb753149b9a",
+    "ncaam-2026-12-10.json": "ec5622ab40765376f98c5a6b0dd24eb7f1859069bfcffc423e9ce9147f8cf219",
+    "ncaam-2026-12-11.json": "7bcfaf329b68ed0f2bbb507137c29fa42636455f841bf348586b77b5824ec583",
+    "ncaam-2026-12-12.json": "617bfcbe9fd442ec0765008bde18eb29071b9b03bb8fb46cf57ae7e1da680493",
+    "ncaam-2026-12-13.json": "cd134d399e6ac84ef4953359109017ccaec7caf9ebb7b113c251fb0efa4c60ce",
+    "ncaam-2026-12-14.json": "372c583a11e38ee7663e9dd2a2b1efa29f903c6e1a408dc6497f08d7afcf315f",
+    "ncaam-2026-12-15.json": "73947bfd868db2231795feeee31db6a7a779d6c4dc8b79a3210ed62787e7c17f",
+    "ncaam-2026-12-16.json": "184bab07ee30632caf537ac195acdf6b76cf26378144f85d38a9fcf19aa344b6",
+    "ncaam-2026-12-17.json": "81631e00e1a2c9bfb1907e6bd8eb978050d0a8a0a9b7ea1b2dd2682401a73ef3",
+    "ncaam-2026-12-18.json": "1bf0c0af1fb64aa326d223ad63acff6fed61ed5bfbf11bb454b84370b0240769",
+    "ncaam-2026-12-19.json": "09b4f736107663333a7027a22ee1a5231e0e6a6a770975237364c4c6cef5b8c3",
+    "ncaam-2026-12-20.json": "ab2b2478b9ffeff93aedd19805be9684f0e7186ddcc7fcb396a662f003f97208",
+    "ncaam-2026-12-21.json": "313f33ffdccab30439c48987cc6d0c21ad3f3f2db0afe2952b634135816c5db8"
+  }
+}
