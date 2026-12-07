@@ -1,0 +1,262 @@
+{
+  "README.md": {
+    "bytes": 5398,
+    "sha256": "f9f1731e05f0946ae27b5b1e4b4942b3f653ad73f7e87ccc0a4c58dce32a1c45",
+    "public_record": "owner-board/README.md"
+  },
+  "archive-pool-registration.json": {
+    "bytes": 375,
+    "sha256": "bb0759a77a9ee902c2dde6be081379beeb6de506ed27e663dced25f400748f51",
+    "public_record": "owner-board/archive-pool-registration.json"
+  },
+  "archive-pool-scorecards.json": {
+    "bytes": 1822434,
+    "sha256": "0d9e7006c5a85ef24f15ed87474a8c9f3a85749a2f863d2737bd2c6a715f893a",
+    "public_record": "owner-board/archive-pool-scorecards.json"
+  },
+  "archived-panel-validation.json": {
+    "bytes": 21375,
+    "sha256": "0483bc78522ee94668aea1ee32193f7bc8553fae58b671bd112013b0b952fca3",
+    "public_record": "owner-board/archived-panel-validation.json"
+  },
+  "archived-portfolio-validation.json": {
+    "bytes": 8028,
+    "sha256": "8c3c047616a52f563d49e1cebbd3da50a8c530bbadb77d979418e0f01322e9b7",
+    "public_record": "owner-board/archived-portfolio-validation.json"
+  },
+  "batch-native-source.json": {
+    "bytes": 132789,
+    "sha256": "32837a7dd360137c98cfbf11da87f33361c6755f7b1c4992ed5ef823596d9ae6",
+    "public_record": "owner-board/batch-native-source.json"
+  },
+  "coverage-gaps.csv.gz": {
+    "bytes": 62072,
+    "sha256": "64458084b968f6be871672722bdee07fcb668f2557164aa5d20e86af99c16ea1",
+    "public_record": "owner-board/coverage-gaps.csv.gz"
+  },
+  "coverage.csv": {
+    "bytes": 849,
+    "sha256": "c69594756a0e76a59ffe5c3976e677a4f34e3c6b55ff58f0247bd4759408cbb8",
+    "public_record": "owner-board/coverage.csv"
+  },
+  "fbs-fcs-validation.csv": {
+    "bytes": 4284,
+    "sha256": "0d5da2dc22a49fdc53225a88250be6b1883f295f2d52f08ad459fea2a12c92ad",
+    "public_record": "owner-board/fbs-fcs-validation.csv"
+  },
+  "held-week-ablations.json": {
+    "bytes": 394584,
+    "sha256": "57df23b8e3ee77b8a7e129b67f4f9c51623db014c52febccabc14fa20c072ae4",
+    "public_record": "owner-board/held-week-ablations.json"
+  },
+  "held-week-logit-scorecards.json": {
+    "bytes": 205090,
+    "sha256": "ca4bd13ca971d20fbc11d7a6b8cb99bad4d06d4b8787e8fb13b8208e6a27bc0d",
+    "public_record": "owner-board/held-week-logit-scorecards.json"
+  },
+  "historical-validation-weights.csv": {
+    "bytes": 3431,
+    "sha256": "1682d5484bd6577949318f8f45014b7b67a246753420f7853b69a402a9d27ed0",
+    "public_record": "owner-board/historical-validation-weights.csv"
+  },
+  "invocation-results.json": {
+    "bytes": 29586,
+    "sha256": "73a5b540ac336a5d4a7c0ba7c2972eb5f89cfc8a7fe6eaa91cf78c31a88dc843",
+    "public_record": "owner-board/invocation-results.json"
+  },
+  "latest-pregame-models.json": {
+    "bytes": 7755,
+    "sha256": "924e5d8b0f1a9e2095a7be12b5138b4e065c0d83ce27413c24252a45c0da80f6",
+    "public_record": "owner-board/latest-pregame-models.json"
+  },
+  "legacy-distributions-by-release.csv": {
+    "bytes": 8516,
+    "sha256": "57c67befc34e8a1ab1344210773857a1ab8a296d353e26a9f451a9322e23e5db",
+    "public_record": "owner-board/legacy-distributions-by-release.csv"
+  },
+  "legacy-distributions-source-audit.json": {
+    "bytes": 1582,
+    "sha256": "970fe13a43db0a988036f9a341726b77bf6d3d1dd957ff74d9ddf9b07d3c2590",
+    "public_record": "owner-board/legacy-distributions-source-audit.json"
+  },
+  "legacy-distributions-validation.csv": {
+    "bytes": 1559,
+    "sha256": "7e2da704941a07567fdd074d31303af2e5949d644ae3e8f5e1fbcbb86a199674",
+    "public_record": "owner-board/legacy-distributions-validation.csv"
+  },
+  "native-enclosing-proof.json": {
+    "bytes": 4382,
+    "sha256": "d30dbadd6d40f978119e1f596b17e1e62c4fc6914a1f81bd23a7b8688d6bd631",
+    "public_record": "owner-board/native-enclosing-proof.json"
+  },
+  "next-seven-days.csv": {
+    "bytes": 1245,
+    "sha256": "49d6b40df22ef41460de5541a10b97e3004dffa1d4113e6076edb89044b2aaee",
+    "public_record": "owner-board/next-seven-days.csv"
+  },
+  "official-ncaa.csv": {
+    "bytes": 172915,
+    "sha256": "4e14059d2278b3c73b463c5a43cf3b2a860e79b9272f2aa3e6f5946f693a0a07",
+    "public_record": "owner-board/official-ncaa.csv"
+  },
+  "postseason-and-upcoming.csv": {
+    "bytes": 20534,
+    "sha256": "4de908eebbe70c3d47fbc3eaca8df127bcf940c9ec895da6a370d0d3615ee086",
+    "public_record": "owner-board/postseason-and-upcoming.csv"
+  },
+  "rival-quote-gaps.csv.gz": {
+    "bytes": 89335,
+    "sha256": "77f852ea5ff5879443a0a17ac5be34a31e456b17dc36ef07267bbbffb16e15a7",
+    "public_record": "owner-board/rival-quote-gaps.csv.gz"
+  },
+  "schedule-sources.json": {
+    "bytes": 11073,
+    "sha256": "b49f6c6a55c90918293e0741d0d31efaa1de0876a3f2a84aba44d4ef9bc12cea",
+    "public_record": "owner-board/schedule-sources.json"
+  },
+  "score-transport-registration.json": {
+    "bytes": 5976,
+    "sha256": "9d01a7b4ef0776d2f87886faf69a3313d640b6294565ba112dc19744196ddd1d",
+    "public_record": "owner-board/score-transport-registration.json"
+  },
+  "score-transport-results.json": {
+    "bytes": 912833,
+    "sha256": "82b93530301949de11344499e90ff98bab9c3654071b74ab275f98ada47829ed",
+    "public_record": "owner-board/score-transport-results.json"
+  },
+  "season-leaders.json": {
+    "bytes": 1490,
+    "sha256": "3380322ea811c5908bc9fa2d6cb1d68d90ef7e7920cd2cad305760d6dfade75e",
+    "public_record": "owner-board/season-leaders.json"
+  },
+  "season.csv": {
+    "bytes": 443454,
+    "sha256": "571c2d8eb4b8be39e51d6867f1d6155f45ed0eecf83fe154fbd93f59d5f9508c",
+    "public_record": "owner-board/season.csv"
+  },
+  "shadow-fallback-summary.json": {
+    "bytes": 7176,
+    "sha256": "598e42950e1168fc5c1e9550dd31daf484b3fb11b5a832d2e97922b54f6602ea",
+    "public_record": "owner-board/shadow-fallback-summary.json"
+  },
+  "shadow-summary.json": {
+    "bytes": 7793,
+    "sha256": "91b17f4d88399c74220926bc0761afdffe5d44b926bcf73e1a2d4c50d537594a",
+    "public_record": "owner-board/shadow-summary.json"
+  },
+  "targets-and-picks.csv.gz": {
+    "bytes": 808222,
+    "sha256": "383b5fb54aed71937af22fc48f079573c067e5cb2d7b70aea82678a5fb049374",
+    "public_record": "owner-board/targets-and-picks.csv.gz"
+  },
+  "texas-tech-utah.json": {
+    "bytes": 44829,
+    "sha256": "7f17d4f989fa520f709b44841ff7d766e6c2274796e33bf404cb8835666e773a",
+    "public_record": "owner-board/texas-tech-utah.json"
+  },
+  "transfer-results.json": {
+    "bytes": 16642,
+    "sha256": "08d1854108d3dd904ff740f8a1b13e21377c25b8bd9b331cccd986b71f7f9c76",
+    "public_record": "owner-board/transfer-results.json"
+  },
+  "upcoming.md": {
+    "bytes": 1023,
+    "sha256": "d80a8a14fc41dff96c365fce7b82b712b003ca30405395d4a9aa67077370fa19",
+    "public_record": "owner-board/upcoming.md"
+  },
+  "v160-fold-receipts.json.gz": {
+    "bytes": 19278,
+    "sha256": "727e7058c3c4daa91446e07795fb39da57d617ed91ce269238012b3199742f7b",
+    "public_record": "owner-board/v160-fold-receipts.json.gz"
+  },
+  "v160-forward-freeze.json": {
+    "bytes": 5526,
+    "sha256": "1b886f9107ecfe7196f791f3bcd5f53a05ffdcf574eeef398731c7c313b390cb",
+    "public_record": "owner-board/v160-forward-freeze.json"
+  },
+  "v160-historical-ranking.csv": {
+    "bytes": 15909,
+    "sha256": "1e890e19da223c1df94f34ba4d0b71498df25a0fa0a8d3e7fe35cd6fa1191b7b",
+    "public_record": "owner-board/v160-historical-ranking.csv"
+  },
+  "v160-science-receipt.json": {
+    "bytes": 2270,
+    "sha256": "8d7128b94891d21369600ab89f4845ee949e81afecce9465adf5d849a9e9743e",
+    "public_record": "owner-board/v160-science-receipt.json"
+  },
+  "v160-science-tests.json": {
+    "bytes": 707,
+    "sha256": "5ac412910ad93c15926f28a1fbcdfe0cf995397badf0b2bf32b82eaf966123c3",
+    "public_record": "owner-board/v160-science-tests.json"
+  },
+  "v160-source-coverage.json": {
+    "bytes": 552,
+    "sha256": "1eebba5583967b1a0ccc4dc3bcb39c95a7ff8cabf4307c28f946dfc8d5a636ae",
+    "public_record": "owner-board/v160-source-coverage.json"
+  },
+  "v160-target-coverage.json": {
+    "bytes": 4416,
+    "sha256": "602249af4523dec3f4d6fa30f9cab12d84a2fdfa16cfa6dc4013838ba6ab00cf",
+    "public_record": "owner-board/v160-target-coverage.json"
+  },
+  "v160-transfer-results.json": {
+    "bytes": 77978,
+    "sha256": "95d2665f5fd895bf1dbac02f32f6d58c6035a7e46a77ed83389d2a388d6b1794",
+    "public_record": "owner-board/v160-transfer-results.json"
+  },
+  "v160-validation-picks.csv.gz": {
+    "bytes": 1021124,
+    "sha256": "7e802aca003012bf5165d30001e80309574315b51a0d15531cdb2d804102fdca",
+    "public_record": "owner-board/v160-validation-picks.csv.gz"
+  },
+  "v160-validation-registration.json": {
+    "bytes": 4489,
+    "sha256": "fb110b493b7afd9ae759d888b779358be5bd43d999faa57a4cbc37c71b3d1873",
+    "public_record": "owner-board/v160-validation-registration.json"
+  },
+  "v160-validation-scorecards.csv": {
+    "bytes": 36862,
+    "sha256": "73805b3fd55e522e64faf71ecad59274670ea5fff149dca61d1362981fc67a9d",
+    "public_record": "owner-board/v160-validation-scorecards.csv"
+  },
+  "v161-neighbor-scorecards.json": {
+    "bytes": 37545,
+    "sha256": "c4209c74fe5c1ef38dabdd58ebc2e76c42c8664b04e8875da98bf3bff1df37e0",
+    "public_record": "owner-board/v161-neighbor-scorecards.json"
+  },
+  "v161-transfer-registration.json": {
+    "bytes": 3357,
+    "sha256": "b2e7e9110f878aa50ef4f19a79c631e8d6bae2f647645ecc04d0e65614986a1a",
+    "public_record": "owner-board/v161-transfer-registration.json"
+  },
+  "v161-transfer-scorecards.json": {
+    "bytes": 33363,
+    "sha256": "8f63190b552e1b1eebf1829a3333860a6e6a6c0d9bee36e0da460a6b9540b605",
+    "public_record": "owner-board/v161-transfer-scorecards.json"
+  },
+  "validation-headlines.csv": {
+    "bytes": 38313,
+    "sha256": "385d846e705a6eeb2cfd5cf3a55de098c50ac4861bfa4ec82ed1c846057c61a4",
+    "public_record": "owner-board/validation-headlines.csv"
+  },
+  "validation-registration.json": {
+    "bytes": 4321,
+    "sha256": "b24decf1601e8fcf77588d31a8c54b7c014ba0dff011f05c5afad1995192d2e6",
+    "public_record": "owner-board/validation-registration.json"
+  },
+  "validation-scorecards.csv": {
+    "bytes": 137854,
+    "sha256": "93d199358ad3fcc0d1cb172a7d8b259ab5b7f96e13a5b9cc8faf0b44540edc90",
+    "public_record": "owner-board/validation-scorecards.csv"
+  },
+  "weekly-choices.csv": {
+    "bytes": 24189,
+    "sha256": "cd00c8c9d1af99ec16230563e79ccf8bdf3bc73d57687099b50768a3e9bb0a78",
+    "public_record": "owner-board/weekly-choices.csv"
+  },
+  "weekly-switch-scorecards.json": {
+    "bytes": 71245,
+    "sha256": "5cfe23d7b87bf2cf54146545af6ba1e48dd4541b4342873b80c11cbc902e2995",
+    "public_record": "owner-board/weekly-switch-scorecards.json"
+  }
+}

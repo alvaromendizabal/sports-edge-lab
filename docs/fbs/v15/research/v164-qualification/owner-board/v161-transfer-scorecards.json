@@ -1,0 +1,1373 @@
+{
+  "experiment": "FBS_V15_NCAAW_NFL_TWO_POINT_GATE_R1",
+  "compared_model": "ridge2020_local160",
+  "newly_tested_policies": 1,
+  "new_model_fits": 0,
+  "original_gate_issues": 0,
+  "donor_ids": [
+    "V15_NCAAW_LOCAL_QUALIFICATION_3",
+    "V15_NCAAW_LOCAL_QUALIFICATION_4",
+    "NFL_V15_NCAAW_TWO_POINT_GATE_R1"
+  ],
+  "registration_sha256": "b2e7e9110f878aa50ef4f19a79c631e8d6bae2f647645ecc04d0e65614986a1a",
+  "saved_law_sha256": "e7b4906873df58feceee4150cc9741b92ed56554b1873e237f7893953962ca4f",
+  "saved_release_sha256": "60a834a575d0aef2a9c5ed481149c496581ff1d9a3fab63aedd7bc1344157f4f",
+  "owner_return_sha256": null,
+  "inference_code_sha256": "468e32a3e5ce21cc2eba99871ce61a07dc9b8e48421bee8811eb0759a72068d2",
+  "inputs_sha256": {
+    "targets.jsonl": "c950385914681c4a93b349f46b6b09afab5a1c2c7df0cfed771c3d3b72ae1802",
+    "settlements.jsonl": "eb28d55e7aa6b542100087d2309c94c4c6e3ba2467f62c51809d41dfaafd2cd9",
+    "VALIDATION_PICKS.csv.gz": "fc61066b26424a8de270d26114b5eb00a6782a95b92d816bf576204a4dca6ded"
+  },
+  "source_bound_incumbent_reprices": 5655,
+  "decision_seal_before_grading": "d4a52966d034768cf7cb14ab3a2111087f87ce978a7b5c2ccf86ea1598af60a8",
+  "private_decision_ledger_sha256": "2f576042a100707739db2fc87dfebb22118c03fc81bc929193046caf98d3ce19",
+  "scorecards": [
+    {
+      "season": "2024",
+      "kind": "winner",
+      "evidence_level": "established",
+      "target_id": "FBS_NATIVE_WINNER_SETTLEMENT_NO_PRICE_R1",
+      "fixtures": 919,
+      "completed": 919,
+      "completed_target_status": {
+        "no_market": 633,
+        "unresolved": 286
+      },
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "picks_short_of_70": null,
+      "direct": 0,
+      "close_band_market": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 0,
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "gate_brier": {
+        "n": 0,
+        "brier": null
+      },
+      "incumbent_brier": {
+        "n": 0,
+        "brier": null
+      },
+      "market_brier": {
+        "n": 0,
+        "brier": null
+      }
+    },
+    {
+      "season": "2024",
+      "kind": "spread",
+      "evidence_level": "certified",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "fixtures": 919,
+      "completed": 919,
+      "completed_target_status": {
+        "no_pair": 633,
+        "unresolved": 286
+      },
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "picks_short_of_70": null,
+      "direct": 0,
+      "close_band_market": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 0,
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "gate_brier": {
+        "n": 0,
+        "brier": null
+      },
+      "incumbent_brier": {
+        "n": 0,
+        "brier": null
+      },
+      "market_brier": {
+        "n": 0,
+        "brier": null
+      }
+    },
+    {
+      "season": "2024",
+      "kind": "spread",
+      "evidence_level": "observed",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "fixtures": 919,
+      "completed": 919,
+      "completed_target_status": {
+        "unresolved": 919
+      },
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "picks_short_of_70": null,
+      "direct": 0,
+      "close_band_market": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 0,
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "gate_brier": {
+        "n": 0,
+        "brier": null
+      },
+      "incumbent_brier": {
+        "n": 0,
+        "brier": null
+      },
+      "market_brier": {
+        "n": 0,
+        "brier": null
+      }
+    },
+    {
+      "season": "2024",
+      "kind": "total",
+      "evidence_level": "certified",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "fixtures": 919,
+      "completed": 919,
+      "completed_target_status": {
+        "no_pair": 633,
+        "unresolved": 286
+      },
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "picks_short_of_70": null,
+      "direct": 0,
+      "close_band_market": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 0,
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "gate_brier": {
+        "n": 0,
+        "brier": null
+      },
+      "incumbent_brier": {
+        "n": 0,
+        "brier": null
+      },
+      "market_brier": {
+        "n": 0,
+        "brier": null
+      }
+    },
+    {
+      "season": "2024",
+      "kind": "total",
+      "evidence_level": "observed",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "fixtures": 919,
+      "completed": 919,
+      "completed_target_status": {
+        "unresolved": 919
+      },
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "picks_short_of_70": null,
+      "direct": 0,
+      "close_band_market": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 0,
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "gate_brier": {
+        "n": 0,
+        "brier": null
+      },
+      "incumbent_brier": {
+        "n": 0,
+        "brier": null
+      },
+      "market_brier": {
+        "n": 0,
+        "brier": null
+      }
+    },
+    {
+      "season": "2025",
+      "kind": "winner",
+      "evidence_level": "established",
+      "target_id": "FBS_NATIVE_WINNER_SETTLEMENT_NO_PRICE_R1",
+      "fixtures": 934,
+      "completed": 934,
+      "completed_target_status": {
+        "selected": 607,
+        "unresolved": 327
+      },
+      "selected": 607,
+      "graded": 606,
+      "correct": 460,
+      "wrong": 146,
+      "accuracy": 0.759075907590759,
+      "wilson95": [
+        0.7234639280863296,
+        0.7914239914841278
+      ],
+      "picks_short_of_70": 0,
+      "direct": 606,
+      "close_band_market": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 1,
+      "exactly_as_issued": 0,
+      "replays": 606,
+      "vs_market": {
+        "graded": 505,
+        "gate_correct": 368,
+        "reference_correct": 371,
+        "both_correct": 337,
+        "gate_only": 31,
+        "reference_only": 34,
+        "both_wrong": 103,
+        "net": -3,
+        "week_blocks": 20,
+        "delta_ci95": [
+          -0.0437430362877679,
+          0.03287843793140065
+        ],
+        "mcnemar_exact": 0.8043170001933986
+      },
+      "vs_incumbent": {
+        "graded": 606,
+        "gate_correct": 460,
+        "reference_correct": 460,
+        "both_correct": 460,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 146,
+        "net": 0,
+        "week_blocks": 20,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "mcnemar_exact": 1.0
+      },
+      "gate_brier": {
+        "n": 606,
+        "brier": 0.16349991399355976
+      },
+      "incumbent_brier": {
+        "n": 606,
+        "brier": 0.16349991399355976
+      },
+      "market_brier": {
+        "n": 505,
+        "brier": 0.17310432774742482
+      }
+    },
+    {
+      "season": "2025",
+      "kind": "spread",
+      "evidence_level": "certified",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "fixtures": 934,
+      "completed": 934,
+      "completed_target_status": {
+        "unresolved": 578,
+        "no_pair": 127,
+        "selected": 229
+      },
+      "selected": 229,
+      "graded": 229,
+      "correct": 124,
+      "wrong": 105,
+      "accuracy": 0.5414847161572053,
+      "wilson95": [
+        0.4767954599787008,
+        0.604805128233691
+      ],
+      "picks_short_of_70": 37,
+      "direct": 229,
+      "close_band_market": 74,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 229,
+      "vs_market": {
+        "graded": 229,
+        "gate_correct": 124,
+        "reference_correct": 119,
+        "both_correct": 81,
+        "gate_only": 43,
+        "reference_only": 38,
+        "both_wrong": 67,
+        "net": 5,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.030305910819218806,
+          0.07947349345985304
+        ],
+        "mcnemar_exact": 0.6569924675863579
+      },
+      "vs_incumbent": {
+        "graded": 229,
+        "gate_correct": 124,
+        "reference_correct": 123,
+        "both_correct": 105,
+        "gate_only": 19,
+        "reference_only": 18,
+        "both_wrong": 87,
+        "net": 1,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.05769508670520231,
+          0.05634200684331978
+        ],
+        "mcnemar_exact": 1.0
+      },
+      "gate_brier": {
+        "n": 229,
+        "brier": 0.2518448777350137
+      },
+      "incumbent_brier": {
+        "n": 229,
+        "brier": 0.2514612757709055
+      },
+      "market_brier": {
+        "n": 229,
+        "brier": 0.24747994288909167
+      }
+    },
+    {
+      "season": "2025",
+      "kind": "spread",
+      "evidence_level": "observed",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "fixtures": 934,
+      "completed": 934,
+      "completed_target_status": {
+        "selected": 391,
+        "unresolved": 543
+      },
+      "selected": 391,
+      "graded": 391,
+      "correct": 210,
+      "wrong": 181,
+      "accuracy": 0.5370843989769821,
+      "wilson95": [
+        0.48753997034513313,
+        0.5859072306823799
+      ],
+      "picks_short_of_70": 64,
+      "direct": 391,
+      "close_band_market": 118,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 391,
+      "vs_market": {
+        "graded": 391,
+        "gate_correct": 210,
+        "reference_correct": 198,
+        "both_correct": 136,
+        "gate_only": 74,
+        "reference_only": 62,
+        "both_wrong": 119,
+        "net": 12,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.02134411985875891,
+          0.07582966813274684
+        ],
+        "mcnemar_exact": 0.3455925658608852
+      },
+      "vs_incumbent": {
+        "graded": 391,
+        "gate_correct": 210,
+        "reference_correct": 206,
+        "both_correct": 178,
+        "gate_only": 32,
+        "reference_only": 28,
+        "both_wrong": 153,
+        "net": 4,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.038717911459846946,
+          0.0492832849704755
+        ],
+        "mcnemar_exact": 0.6988834276200057
+      },
+      "gate_brier": {
+        "n": 391,
+        "brier": 0.25270132108468235
+      },
+      "incumbent_brier": {
+        "n": 391,
+        "brier": 0.25296750573328697
+      },
+      "market_brier": {
+        "n": 391,
+        "brier": 0.24819553740848568
+      }
+    },
+    {
+      "season": "2025",
+      "kind": "total",
+      "evidence_level": "certified",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "fixtures": 934,
+      "completed": 934,
+      "completed_target_status": {
+        "selected": 202,
+        "no_pair": 126,
+        "unresolved": 606
+      },
+      "selected": 202,
+      "graded": 202,
+      "correct": 113,
+      "wrong": 89,
+      "accuracy": 0.5594059405940595,
+      "wilson95": [
+        0.49046718121589516,
+        0.6261274063735083
+      ],
+      "picks_short_of_70": 29,
+      "direct": 202,
+      "close_band_market": 69,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 202,
+      "vs_market": {
+        "graded": 202,
+        "gate_correct": 113,
+        "reference_correct": 114,
+        "both_correct": 85,
+        "gate_only": 28,
+        "reference_only": 29,
+        "both_wrong": 60,
+        "net": -1,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.03932694859771742,
+          0.02823786463960481
+        ],
+        "mcnemar_exact": 1.0
+      },
+      "vs_incumbent": {
+        "graded": 202,
+        "gate_correct": 113,
+        "reference_correct": 104,
+        "both_correct": 90,
+        "gate_only": 23,
+        "reference_only": 14,
+        "both_wrong": 75,
+        "net": 9,
+        "week_blocks": 21,
+        "delta_ci95": [
+          0.004972105491957687,
+          0.089657382847038
+        ],
+        "mcnemar_exact": 0.18774155899882317
+      },
+      "gate_brier": {
+        "n": 202,
+        "brier": 0.2545469343166721
+      },
+      "incumbent_brier": {
+        "n": 202,
+        "brier": 0.25681163367291554
+      },
+      "market_brier": {
+        "n": 202,
+        "brier": 0.24837100816624275
+      }
+    },
+    {
+      "season": "2025",
+      "kind": "total",
+      "evidence_level": "observed",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "fixtures": 934,
+      "completed": 934,
+      "completed_target_status": {
+        "selected": 356,
+        "unresolved": 578
+      },
+      "selected": 356,
+      "graded": 356,
+      "correct": 203,
+      "wrong": 153,
+      "accuracy": 0.5702247191011236,
+      "wilson95": [
+        0.5183206553380416,
+        0.6206294260779927
+      ],
+      "picks_short_of_70": 47,
+      "direct": 356,
+      "close_band_market": 117,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 356,
+      "vs_market": {
+        "graded": 356,
+        "gate_correct": 203,
+        "reference_correct": 199,
+        "both_correct": 157,
+        "gate_only": 46,
+        "reference_only": 42,
+        "both_wrong": 111,
+        "net": 4,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.021740823513476906,
+          0.0458760864316755
+        ],
+        "mcnemar_exact": 0.7493290032022806
+      },
+      "vs_incumbent": {
+        "graded": 356,
+        "gate_correct": 203,
+        "reference_correct": 186,
+        "both_correct": 162,
+        "gate_only": 41,
+        "reference_only": 24,
+        "both_wrong": 129,
+        "net": 17,
+        "week_blocks": 21,
+        "delta_ci95": [
+          0.007553401750754421,
+          0.09877202445163606
+        ],
+        "mcnemar_exact": 0.04635347433291122
+      },
+      "gate_brier": {
+        "n": 356,
+        "brier": 0.2530260417447648
+      },
+      "incumbent_brier": {
+        "n": 356,
+        "brier": 0.2546047432800354
+      },
+      "market_brier": {
+        "n": 356,
+        "brier": 0.24569285184336098
+      }
+    },
+    {
+      "season": "2026",
+      "kind": "winner",
+      "evidence_level": "established",
+      "target_id": "FBS_NATIVE_WINNER_SETTLEMENT_NO_PRICE_R1",
+      "fixtures": 949,
+      "completed": 901,
+      "completed_target_status": {
+        "selected": 901
+      },
+      "selected": 901,
+      "graded": 901,
+      "correct": 670,
+      "wrong": 231,
+      "accuracy": 0.7436182019977803,
+      "wilson95": [
+        0.7141152590207822,
+        0.7710526073722557
+      ],
+      "picks_short_of_70": 0,
+      "direct": 901,
+      "close_band_market": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 901,
+      "vs_market": {
+        "graded": 780,
+        "gate_correct": 558,
+        "reference_correct": 591,
+        "both_correct": 522,
+        "gate_only": 36,
+        "reference_only": 69,
+        "both_wrong": 153,
+        "net": -33,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.07289469801298447,
+          -0.011763671470933044
+        ],
+        "mcnemar_exact": 0.00165902688989955
+      },
+      "vs_incumbent": {
+        "graded": 901,
+        "gate_correct": 670,
+        "reference_correct": 670,
+        "both_correct": 670,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 231,
+        "net": 0,
+        "week_blocks": 15,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "mcnemar_exact": 1.0
+      },
+      "gate_brier": {
+        "n": 901,
+        "brier": 0.17006992903092685
+      },
+      "incumbent_brier": {
+        "n": 901,
+        "brier": 0.17006992903092685
+      },
+      "market_brier": {
+        "n": 780,
+        "brier": 0.16857045145549154
+      }
+    },
+    {
+      "season": "2026",
+      "kind": "spread",
+      "evidence_level": "certified",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "fixtures": 949,
+      "completed": 901,
+      "completed_target_status": {
+        "selected": 621,
+        "unresolved": 280
+      },
+      "selected": 621,
+      "graded": 621,
+      "correct": 308,
+      "wrong": 313,
+      "accuracy": 0.49597423510466987,
+      "wilson95": [
+        0.4567959956396334,
+        0.5352019745183697
+      ],
+      "picks_short_of_70": 127,
+      "direct": 621,
+      "close_band_market": 179,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 621,
+      "vs_market": {
+        "graded": 621,
+        "gate_correct": 308,
+        "reference_correct": 315,
+        "both_correct": 192,
+        "gate_only": 116,
+        "reference_only": 123,
+        "both_wrong": 190,
+        "net": -7,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.03940930840263432,
+          0.0181826461334658
+        ],
+        "mcnemar_exact": 0.6980219721257962
+      },
+      "vs_incumbent": {
+        "graded": 621,
+        "gate_correct": 308,
+        "reference_correct": 314,
+        "both_correct": 267,
+        "gate_only": 41,
+        "reference_only": 47,
+        "both_wrong": 266,
+        "net": -6,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.02899020505954478,
+          0.010024641118972614
+        ],
+        "mcnemar_exact": 0.5942882951469405
+      },
+      "gate_brier": {
+        "n": 621,
+        "brier": 0.2738763134447676
+      },
+      "incumbent_brier": {
+        "n": 621,
+        "brier": 0.27413526893091056
+      },
+      "market_brier": {
+        "n": 621,
+        "brier": 0.2494997158803484
+      }
+    },
+    {
+      "season": "2026",
+      "kind": "spread",
+      "evidence_level": "observed",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "fixtures": 949,
+      "completed": 901,
+      "completed_target_status": {
+        "selected": 897,
+        "unresolved": 4
+      },
+      "selected": 897,
+      "graded": 897,
+      "correct": 443,
+      "wrong": 454,
+      "accuracy": 0.4938684503901895,
+      "wilson95": [
+        0.46124623538655046,
+        0.526542958935833
+      ],
+      "picks_short_of_70": 185,
+      "direct": 897,
+      "close_band_market": 259,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 897,
+      "vs_market": {
+        "graded": 897,
+        "gate_correct": 443,
+        "reference_correct": 458,
+        "both_correct": 281,
+        "gate_only": 162,
+        "reference_only": 177,
+        "both_wrong": 277,
+        "net": -15,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.04034330512460084,
+          0.00778085026335589
+        ],
+        "mcnemar_exact": 0.4470776818263856
+      },
+      "vs_incumbent": {
+        "graded": 897,
+        "gate_correct": 443,
+        "reference_correct": 446,
+        "both_correct": 379,
+        "gate_only": 64,
+        "reference_only": 67,
+        "both_wrong": 387,
+        "net": -3,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.025267249757045675,
+          0.020563885680480034
+        ],
+        "mcnemar_exact": 0.8613689310511555
+      },
+      "gate_brier": {
+        "n": 897,
+        "brier": 0.27288908533723827
+      },
+      "incumbent_brier": {
+        "n": 897,
+        "brier": 0.2737895462918652
+      },
+      "market_brier": {
+        "n": 897,
+        "brier": 0.24815243417732347
+      }
+    },
+    {
+      "season": "2026",
+      "kind": "total",
+      "evidence_level": "certified",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "fixtures": 949,
+      "completed": 901,
+      "completed_target_status": {
+        "selected": 559,
+        "unresolved": 342
+      },
+      "selected": 559,
+      "graded": 559,
+      "correct": 257,
+      "wrong": 302,
+      "accuracy": 0.4597495527728086,
+      "wilson95": [
+        0.4188502778946598,
+        0.5011982556758999
+      ],
+      "picks_short_of_70": 135,
+      "direct": 559,
+      "close_band_market": 232,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 559,
+      "vs_market": {
+        "graded": 559,
+        "gate_correct": 257,
+        "reference_correct": 271,
+        "both_correct": 187,
+        "gate_only": 70,
+        "reference_only": 84,
+        "both_wrong": 218,
+        "net": -14,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.07200140597539542,
+          0.024741607773851555
+        ],
+        "mcnemar_exact": 0.29481351399329253
+      },
+      "vs_incumbent": {
+        "graded": 559,
+        "gate_correct": 257,
+        "reference_correct": 258,
+        "both_correct": 198,
+        "gate_only": 59,
+        "reference_only": 60,
+        "both_wrong": 242,
+        "net": -1,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.05299881586737715,
+          0.04869473151359804
+        ],
+        "mcnemar_exact": 1.0
+      },
+      "gate_brier": {
+        "n": 559,
+        "brier": 0.26514463378517955
+      },
+      "incumbent_brier": {
+        "n": 559,
+        "brier": 0.2648241812762723
+      },
+      "market_brier": {
+        "n": 559,
+        "brier": 0.2501099957223365
+      }
+    },
+    {
+      "season": "2026",
+      "kind": "total",
+      "evidence_level": "observed",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "fixtures": 949,
+      "completed": 901,
+      "completed_target_status": {
+        "selected": 892,
+        "unresolved": 9
+      },
+      "selected": 892,
+      "graded": 892,
+      "correct": 426,
+      "wrong": 466,
+      "accuracy": 0.47757847533632286,
+      "wilson95": [
+        0.44496561920026517,
+        0.510383623005318
+      ],
+      "picks_short_of_70": 199,
+      "direct": 892,
+      "close_band_market": 360,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "exactly_as_issued": 0,
+      "replays": 892,
+      "vs_market": {
+        "graded": 892,
+        "gate_correct": 426,
+        "reference_correct": 444,
+        "both_correct": 316,
+        "gate_only": 110,
+        "reference_only": 128,
+        "both_wrong": 338,
+        "net": -18,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.052969382780860955,
+          0.011679103609299003
+        ],
+        "mcnemar_exact": 0.27044989509957157
+      },
+      "vs_incumbent": {
+        "graded": 892,
+        "gate_correct": 426,
+        "reference_correct": 422,
+        "both_correct": 339,
+        "gate_only": 87,
+        "reference_only": 83,
+        "both_wrong": 383,
+        "net": 4,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.028575992697398446,
+          0.03900892638786989
+        ],
+        "mcnemar_exact": 0.8181059679029431
+      },
+      "gate_brier": {
+        "n": 892,
+        "brier": 0.26358307197159325
+      },
+      "incumbent_brier": {
+        "n": 892,
+        "brier": 0.26356709408355816
+      },
+      "market_brier": {
+        "n": 892,
+        "brier": 0.24967470889341448
+      }
+    }
+  ],
+  "annual_sensitivities": [
+    {
+      "kind": "winner",
+      "evidence_level": "established",
+      "weight_2024": 50,
+      "weight_2025": 50,
+      "n_2024": 0,
+      "n_2025": 606,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "winner",
+      "evidence_level": "established",
+      "weight_2024": 40,
+      "weight_2025": 60,
+      "n_2024": 0,
+      "n_2025": 606,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "winner",
+      "evidence_level": "established",
+      "weight_2024": 30,
+      "weight_2025": 70,
+      "n_2024": 0,
+      "n_2025": 606,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "winner",
+      "evidence_level": "established",
+      "weight_2024": 20,
+      "weight_2025": 80,
+      "n_2024": 0,
+      "n_2025": 606,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "winner",
+      "evidence_level": "established",
+      "weight_2024": 10,
+      "weight_2025": 90,
+      "n_2024": 0,
+      "n_2025": 606,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "spread",
+      "evidence_level": "certified",
+      "weight_2024": 50,
+      "weight_2025": 50,
+      "n_2024": 0,
+      "n_2025": 229,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "spread",
+      "evidence_level": "certified",
+      "weight_2024": 40,
+      "weight_2025": 60,
+      "n_2024": 0,
+      "n_2025": 229,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "spread",
+      "evidence_level": "certified",
+      "weight_2024": 30,
+      "weight_2025": 70,
+      "n_2024": 0,
+      "n_2025": 229,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "spread",
+      "evidence_level": "certified",
+      "weight_2024": 20,
+      "weight_2025": 80,
+      "n_2024": 0,
+      "n_2025": 229,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "spread",
+      "evidence_level": "certified",
+      "weight_2024": 10,
+      "weight_2025": 90,
+      "n_2024": 0,
+      "n_2025": 229,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "spread",
+      "evidence_level": "observed",
+      "weight_2024": 50,
+      "weight_2025": 50,
+      "n_2024": 0,
+      "n_2025": 391,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "spread",
+      "evidence_level": "observed",
+      "weight_2024": 40,
+      "weight_2025": 60,
+      "n_2024": 0,
+      "n_2025": 391,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "spread",
+      "evidence_level": "observed",
+      "weight_2024": 30,
+      "weight_2025": 70,
+      "n_2024": 0,
+      "n_2025": 391,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "spread",
+      "evidence_level": "observed",
+      "weight_2024": 20,
+      "weight_2025": 80,
+      "n_2024": 0,
+      "n_2025": 391,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "spread",
+      "evidence_level": "observed",
+      "weight_2024": 10,
+      "weight_2025": 90,
+      "n_2024": 0,
+      "n_2025": 391,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "total",
+      "evidence_level": "certified",
+      "weight_2024": 50,
+      "weight_2025": 50,
+      "n_2024": 0,
+      "n_2025": 202,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "total",
+      "evidence_level": "certified",
+      "weight_2024": 40,
+      "weight_2025": 60,
+      "n_2024": 0,
+      "n_2025": 202,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "total",
+      "evidence_level": "certified",
+      "weight_2024": 30,
+      "weight_2025": 70,
+      "n_2024": 0,
+      "n_2025": 202,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "total",
+      "evidence_level": "certified",
+      "weight_2024": 20,
+      "weight_2025": 80,
+      "n_2024": 0,
+      "n_2025": 202,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "total",
+      "evidence_level": "certified",
+      "weight_2024": 10,
+      "weight_2025": 90,
+      "n_2024": 0,
+      "n_2025": 202,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "total",
+      "evidence_level": "observed",
+      "weight_2024": 50,
+      "weight_2025": 50,
+      "n_2024": 0,
+      "n_2025": 356,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "total",
+      "evidence_level": "observed",
+      "weight_2024": 40,
+      "weight_2025": 60,
+      "n_2024": 0,
+      "n_2025": 356,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "total",
+      "evidence_level": "observed",
+      "weight_2024": 30,
+      "weight_2025": 70,
+      "n_2024": 0,
+      "n_2025": 356,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "total",
+      "evidence_level": "observed",
+      "weight_2024": 20,
+      "weight_2025": 80,
+      "n_2024": 0,
+      "n_2025": 356,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    },
+    {
+      "kind": "total",
+      "evidence_level": "observed",
+      "weight_2024": 10,
+      "weight_2025": 90,
+      "n_2024": 0,
+      "n_2025": 356,
+      "gate_accuracy": null,
+      "status": "provisional_missing_validation_season"
+    }
+  ]
+}

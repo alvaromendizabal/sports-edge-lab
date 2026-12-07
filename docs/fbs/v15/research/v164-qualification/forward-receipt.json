@@ -1,0 +1,42 @@
+{
+  "mode": "latest pregame qualification issue",
+  "report_sha256": "2c7345d332bfef21cd3eb2653daee44c313f3933d5c2356611e5212bb4ef6164",
+  "markets": [
+    {
+      "market": "spread",
+      "pick": "Army +1.5",
+      "model_probability": 0.5124223602484472,
+      "native_side": "NO",
+      "native_buy": "0.5200",
+      "quote_utc": "2026-12-07T22:22:34+00:00",
+      "issued_utc": "2026-12-07T22:22:34.904256+00:00",
+      "native_source_sha256": "1bd8c925466b0560a63b8bbe9ce3fd0ccfb483a6fd97404c21b724e220d2e9ac",
+      "target_sha256": "6a8154b66b22379399dc13e4db443a605748fd33f210b48db8f80e2457f0c93b",
+      "terms_sha256": "02b9693c06b01ff38d9f1fd3e7f23bb3928f168b9b3e879c3fae2153c1e3eb78"
+    },
+    {
+      "market": "total",
+      "pick": "Over 37.5",
+      "model_probability": 0.8167701863354038,
+      "native_side": "YES",
+      "native_buy": "0.4900",
+      "quote_utc": "2026-12-07T22:22:34+00:00",
+      "issued_utc": "2026-12-07T22:22:34.996680+00:00",
+      "native_source_sha256": "24a79ce8985eb1dfa5c49cd83c618149938a9780a95d4fb044e7873d24f86f43",
+      "target_sha256": "6f409784ea070ca04d9d174aa753a442b5f3a116090bf66b47c256d92823f3e3",
+      "terms_sha256": "1121db6a5e001d26ba371057b9e33fac0fb1dab4f4834838741dd9f355dd2c12"
+    },
+    {
+      "market": "winner",
+      "pick": "Navy",
+      "model_probability": 0.5093167701863354,
+      "native_side": "NO",
+      "native_buy": "0.5000",
+      "quote_utc": "2026-12-07T22:22:34+00:00",
+      "issued_utc": "2026-12-07T22:22:34.708579+00:00",
+      "native_source_sha256": "ee7a4b494393b9a722e25fde89449471581dc8aa66a35b0270e0908bec539b69",
+      "target_sha256": "c7e7484ba623671db620dd5abb006272345ac0abb489a3b20e209a9bab3da27c",
+      "terms_sha256": "ec3fa3a52435c1b73c5bf4e1dbc685987271a36700168b4c0a6676e8be014f6d"
+    }
+  ]
+}
