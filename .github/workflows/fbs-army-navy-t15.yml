@@ -6,6 +6,9 @@ on:
       - '.github/workflows/fbs-army-navy-t15.yml'
       - 'tools/fbs/v14/capture_board.py'
       - 'tools/fbs/v14/preview_board.py'
+      - 'tools/fbs/v14/forward_challenger_lookup.py'
+      - 'tools/fbs/v14/settle_forward.py'
+      - 'docs/fbs/v14/forward/401862844/challenger.json'
       - 'tools/fbs/v14/PUBLIC_NATIVE_EVENTS.json'
       - 'tools/fbs/v14/public_score_lookup.py'
       - 'docs/fbs/v14/forward/401862844/forecast.json'
@@ -15,6 +18,8 @@ on:
     - cron: '17 19 12 12 *'
     - cron: '03 20 12 12 *'
     - cron: '47 20 12 12 *'
+    - cron: '13 2,9 13 12 *'
+    - cron: '13 2 14 12 *'
 
 permissions:
   contents: read
@@ -31,7 +36,8 @@ jobs:
       - name: Verify the frozen forecast and the collector interface
         run: |
           echo 'c47bcdd866591bd37c8cd6611a37184f24f0891e85e9972ea787ca91e1480364  docs/fbs/v14/forward/401862844/forecast.json' | sha256sum --strict -c -
-          python -m py_compile tools/fbs/v14/capture_board.py tools/fbs/v14/public_score_lookup.py
+          echo '1a7a9e4811042b6dc806aa525cd773271e9887c80d3a8d11a3b6f6f81beb6f40  docs/fbs/v14/forward/401862844/challenger.json' | sha256sum --strict -c -
+          python -m py_compile tools/fbs/v14/*.py
           python tools/fbs/v14/capture_board.py --help
       - name: Probe all three public catalogs after collector changes
         if: github.event_name == 'push'
@@ -97,7 +103,7 @@ jobs:
       - name: Collect public exchange evidence and bind the precommitted forecast
         if: steps.window.outputs.admit == 'true'
         run: |
-          python tools/fbs/v14/capture_board.py --forecasts docs/fbs/v14/forward/401862844/forecast.json --game-id 401862844 --out docs/fbs/v14/forward/401862844/capture
+          python tools/fbs/v14/capture_board.py --forecasts docs/fbs/v14/forward/401862844/forecast.json --game-id 401862844 --challenger docs/fbs/v14/forward/401862844/challenger.json --out docs/fbs/v14/forward/401862844/capture
       - name: Commit new capture evidence on the current branch
         if: steps.window.outputs.admit == 'true'
         run: |
@@ -107,6 +113,33 @@ jobs:
           git add -- docs/fbs/v14/forward/401862844/capture
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Record the Army–Navy T−15 quote capture and forecast decisions'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+
+  settlement:
+    needs: verify
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Grade immutable primary and challenger issues as native settlements arrive
+        run: |
+          BASE=docs/fbs/v14/forward/401862844
+          if ! test -f "$BASE/capture/latest.json"; then exit 0; fi
+          python tools/fbs/v14/settle_forward.py --capture "$BASE/capture" --out "$BASE/settlement"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$BASE/settlement"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Publish native Army–Navy settlements and per-policy grades'
           for attempt in 1 2 3; do
             git fetch origin main
             git rebase origin/main

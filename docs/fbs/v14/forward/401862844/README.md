@@ -15,3 +15,5 @@ The football score projection was recorded December 5 at 4:56:20 p.m. Pacific. I
 The scheduled public collector checks the game clock and native menus independently of season-run publication. Its cutoff records preserve the quote clock, actual decision time and whether a pick was issued before or after kickoff. [Precommitted model distribution](forecast.json) · [Capture workflow](https://github.com/alvaromendizabal/sports-edge-lab/actions/workflows/fbs-army-navy-t15.yml) · [Cutoff records](capture/)
 
 The separate challenger selected after the 2026 study was frozen December 6 at 4:13 p.m. Pacific. At the earlier 4:10 p.m. quotes it also selected Navy, Navy +1.5 and Over 38.5, with a 54.0% estimate on the over. The primary model’s estimate was 80.43%. At freeze the challenger had zero prospective grades. [Frozen rules and score distribution](challenger.json)
+
+[First cutoff decisions](capture/README.md) · [Native settlement grades](settlement/README.md)

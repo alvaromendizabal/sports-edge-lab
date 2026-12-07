@@ -17,3 +17,5 @@ The $1 winning settlement includes the returned stake. The spread requires both 
 [Season leaderboard and per-game standings](current/README.md) · [Every completed fixture](current/season.csv) · [Unresolved contracts by fixture](research/quote-recovery-queue.csv) · [Coverage audit](research/coverage-audit.json) · [Army–Navy early and cutoff picks](forward/401862844/README.md)
 
 An additional comparison on these same cutoffs used only earlier settlements to select a recipe each week. It recorded 582/776 all-price winners, 277/544 spreads and 189/365 totals. Choosing the best recipe after seeing all 2026 outcomes gave 588/776, 296/544 and 191/365. The spread result needed 85 more correct picks to reach 70%. [Paired results, uncertainty and per-game picks](research/settlement-weekly-2026-12-06/README.md)
+
+[Latest recorded owner execution](execution-latest.md) · [Complete bounded four-total regrade receipt](research/settlement-weekly-2026-12-06/qualification.json)

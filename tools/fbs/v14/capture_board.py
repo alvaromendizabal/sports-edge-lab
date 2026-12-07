@@ -289,6 +289,10 @@ def write_cutoff_board(root, doc):
         pick = doc["picks"].get(kind, {})
         payout = market.get("d_" + pick.get("side", "").lower(), "—")
         lines.append(f"| {kind.replace('_', ' ')} | {pick.get('issue_category', market.get('status', 'unresolved'))} | {pick.get('pick', '—')} | {payout} | {pick.get('issued_utc', '—')} |")
+    if doc.get("challenger_picks"):
+        lines.extend(["", "## Frozen challenger", "", "| Market | Pick | Model estimate | Issued (UTC) |", "|---|---|---:|---|"])
+        for kind,pick in doc["challenger_picks"].items():
+            lines.append(f"| {kind.replace('_',' ')} | {pick['pick']} | {pick['pick_probability']:.2%} | {pick['issued_utc']} |")
     lines.extend(["", "[Native menus, prices and immutable decision receipts](latest.json) · [Earlier picks](../preview/README.md)", ""])
     atomic(root / "README.md", "\n".join(lines).encode())
 
@@ -300,8 +304,14 @@ def main(argv=None):
     ap.add_argument("--events",type=Path,default=Path(__file__).with_name("PUBLIC_NATIVE_EVENTS.json"))
     ap.add_argument("--out",type=Path,required=True)
     ap.add_argument("--probe",action="store_true",help="Check the real schedule and all three native contract catalogs immediately")
+    ap.add_argument("--challenger",type=Path,help="Frozen challenger evaluated on the same sealed contracts")
     args=ap.parse_args(argv);root=args.out;root.mkdir(parents=True,exist_ok=True)
     rb=args.forecasts.read_bytes();g=json.loads(rb)
+    challenger_raw=args.challenger.read_bytes() if args.challenger else None
+    challenger=json.loads(challenger_raw) if challenger_raw else None
+    challenger_sha=hash_bytes(challenger_raw) if challenger_raw else None
+    if challenger and (str(challenger["first_game"])!=args.game_id or utc(challenger["frozen_utc"])>=utc(g["cutoff_utc"])):
+        raise ValueError("Challenger freeze or fixture mismatch")
     if str(g["game_id"])!=args.game_id:raise ValueError("No published forecast for this game")
     events=json.loads(args.events.read_bytes())[args.game_id]
     if set(events)!=set(SERIES) or any(not re.fullmatch(SERIES[k]+r"-[A-Z0-9]+(?:-[A-Z0-9]+)*",e) for k,e in events.items()):raise ValueError("Invalid registered native event")
@@ -318,9 +328,11 @@ def main(argv=None):
         for receipt in previous["quote_receipts"]+previous["schedule_receipts"]:
             h=receipt["sha256"]
             if hash_bytes(gzip.decompress((root/"raw"/(h+".json.gz")).read_bytes()))!=h:raise ValueError("Prior exchange or schedule source receipt missing")
-        for pick in previous["picks"].values():
+        if previous.get("challenger_sha256") and previous["challenger_sha256"]!=challenger_sha:
+            raise ValueError("Registered challenger changed across capture attempts")
+        for pick in list(previous["picks"].values())+list(previous.get("challenger_picks",{}).values()):
             if (root/"records"/(hash_bytes(encode(pick))+".json")).read_bytes()!=encode(pick):raise ValueError("Prior immutable issue receipt missing")
-        if previous.get("complete"):
+        if previous.get("complete") and (not challenger or previous.get("challenger_sha256")==challenger_sha):
             write_cutoff_board(root, previous)
             print("Four verified market results already published")
             return
@@ -343,6 +355,7 @@ def main(argv=None):
     schedule_check(src,g,now()<kick)
     if (cut-now()).total_seconds()>-4:sleep(max(0,(cut-now()).total_seconds()+4))
     carried=previous.get("targets",{});proof=previous.get("quote_receipts",[]);attempts=previous.get("attempts",[]);issues=previous.get("picks",{})
+    challenger_picks=previous.get("challenger_picks",{})
     source_history=previous.get("schedule_receipts",[])
     for i,delay in enumerate((0,15,30,45,60)):
         if i and now()>=kick:break
@@ -356,7 +369,7 @@ def main(argv=None):
         for k,r in recovered.items():
             if k not in carried or carried[k].get("status")=="unresolved":carried[k]=r
             elif r.get("status")=="selected" and (carried[k].get("ticker"),carried[k].get("ranking_tuple"))!=(r.get("ticker"),r.get("ranking_tuple")):
-                carried[k]=dict(kind=k,status="source_conflict",reason="Two exact venue receipts disagree");issues.pop(k,None)
+                carried[k]=dict(kind=k,status="source_conflict",reason="Two exact venue receipts disagree");issues.pop(k,None);challenger_picks.pop(k,None)
         proof=list({(r["url"],r["observed_utc"],r["sha256"]):r for r in proof+source_groups}.values())
         seal=record(root,dict(game_id=args.game_id,cutoff_utc=cut.isoformat(),targets=carried,receipts=proof,observed_utc=now().isoformat()))
         # The immutable native target seal exists before importing or running the scoring model.
@@ -367,8 +380,19 @@ def main(argv=None):
             category="late_pregame_issue" if stamp<kick else "retrospective_replay"
             item=dict(pred,kind=k,ticker=r["ticker"],issued_utc=stamp.isoformat(),issue_category=category,target_sha256=r["target_sha256"],target_seal=seal)
             issues[k]=item;record(root,item)
+        if challenger:
+            from forward_challenger_lookup import lookup_challenger
+            for kind,target in carried.items():
+                if target.get("status")!="selected" or kind in challenger_picks:
+                    continue
+                issued=lookup_challenger(challenger,target)
+                stamp=now()
+                issued.update(issued_utc=stamp.isoformat(), issue_category="late_pregame_issue" if stamp<kick else "retrospective_replay",
+                              target_sha256=target["target_sha256"],target_seal=seal,challenger_sha256=challenger_sha)
+                challenger_picks[kind]=issued
+                record(root,issued)
         attempts.append(dict(at=now().isoformat(),seal=seal,statuses={k:r["status"] for k,r in carried.items()}))
-        doc=dict(schema="fbs.public.native.capture.v1",game_id=args.game_id,home=g["home"],away=g["away"],cutoff_utc=cut.isoformat(),scheduled_start_utc=kick.isoformat(),complete=(len(carried)==4 and all(r["status"] in ("selected","proven_no_pair") for r in carried.values())),start_utc=previous.get("start_utc",observed_at_start.isoformat()),published_utc=now().isoformat(),forecast_sha256=hash_bytes(rb),precommitted_utc=g["score_precommitted_utc"],targets=carried,picks=issues,attempts=attempts,schedule_receipts=source_history+src.receipts,quote_receipts=proof)
+        doc=dict(schema="fbs.public.native.capture.v1",game_id=args.game_id,home=g["home"],away=g["away"],cutoff_utc=cut.isoformat(),scheduled_start_utc=kick.isoformat(),complete=(len(carried)==4 and all(r["status"] in ("selected","proven_no_pair") for r in carried.values())),start_utc=previous.get("start_utc",observed_at_start.isoformat()),published_utc=now().isoformat(),forecast_sha256=hash_bytes(rb),precommitted_utc=g["score_precommitted_utc"],targets=carried,picks=issues,challenger_picks=challenger_picks,challenger_sha256=challenger_sha,attempts=attempts,schedule_receipts=source_history+src.receipts,quote_receipts=proof)
         doc["report_sha256"]=record(root,doc)
         atomic(root/"latest.json",encode(doc))
         write_cutoff_board(root, doc)
