@@ -1,0 +1,2630 @@
+{
+  "candidate_forecasts_sha256": "d5c6285ae57e9d4b88cc510feef5ca3c02095bef51cd186693a79b73d5786cf8",
+  "decisions_sha256": "37d17218e1137aa4e78bb48ef707e3a0e4bbf2d6912c01a85e2c752728cee391",
+  "id": "FBS_V15_EARLIER_SETTLED_FOUR_POLICY_SWITCH_R1",
+  "independent_forward_grades": 0,
+  "registration_sha256": "65e0e395b64af0c7e42fde92835a3c3b31c82c3c2fc5d390bcadae84ccfda3fa",
+  "scorecards": [
+    {
+      "as_issued": 0,
+      "graded": 0,
+      "market": "spread",
+      "proof": "certified",
+      "season": "2024",
+      "selected_targets": 0
+    },
+    {
+      "as_issued": 0,
+      "brier": 0.25323271118358504,
+      "correct": 119,
+      "direct": 229,
+      "extra_to_70": 42,
+      "fallback": 0,
+      "graded": 229,
+      "market": "spread",
+      "missing": 0,
+      "point_accuracy": 0.519650655021834,
+      "proof": "certified",
+      "season": "2025",
+      "selected_policy_games": {
+        "incumbent": 203,
+        "market": 14,
+        "two_point_gate": 12
+      },
+      "selected_targets": 229,
+      "vs_incumbent": {
+        "both_correct": 115,
+        "both_wrong": 102,
+        "brier": 0.2514612757709055,
+        "net": -4,
+        "paired_weekly_95_interval": [
+          -0.052941176470588235,
+          0.005025125628140704
+        ],
+        "reference_correct": 123,
+        "reference_only": 8,
+        "switch_only": 4,
+        "week_blocks": 21
+      },
+      "vs_kalshi": {
+        "both_correct": 66,
+        "both_wrong": 57,
+        "brier": 0.24747994288909167,
+        "net": 0,
+        "paired_weekly_95_interval": [
+          -0.056910569105691054,
+          0.07407407407407407
+        ],
+        "reference_correct": 119,
+        "reference_only": 53,
+        "switch_only": 53,
+        "week_blocks": 21
+      },
+      "wilson_95": [
+        0.4551526459789245,
+        0.5835002642269452
+      ],
+      "wrong": 110
+    },
+    {
+      "as_issued": 0,
+      "brier": 0.263839715733961,
+      "correct": 305,
+      "direct": 621,
+      "extra_to_70": 130,
+      "fallback": 0,
+      "graded": 621,
+      "market": "spread",
+      "missing": 0,
+      "point_accuracy": 0.49114331723027377,
+      "proof": "certified",
+      "season": "2026",
+      "selected_policy_games": {
+        "incumbent": 111,
+        "market": 283,
+        "two_point_gate": 227
+      },
+      "selected_targets": 621,
+      "vs_incumbent": {
+        "both_correct": 219,
+        "both_wrong": 221,
+        "brier": 0.27413526893091056,
+        "net": -9,
+        "paired_weekly_95_interval": [
+          -0.03671328671328671,
+          0.007366482504604052
+        ],
+        "reference_correct": 314,
+        "reference_only": 95,
+        "switch_only": 86,
+        "week_blocks": 15
+      },
+      "vs_kalshi": {
+        "both_correct": 237,
+        "both_wrong": 238,
+        "brier": 0.2494997158803484,
+        "net": -10,
+        "paired_weekly_95_interval": [
+          -0.04142011834319527,
+          0.008210180623973728
+        ],
+        "reference_correct": 315,
+        "reference_only": 78,
+        "switch_only": 68,
+        "week_blocks": 15
+      },
+      "wilson_95": [
+        0.4519996278695024,
+        0.5303959064781049
+      ],
+      "wrong": 316
+    },
+    {
+      "as_issued": 0,
+      "graded": 0,
+      "market": "spread",
+      "proof": "observed",
+      "season": "2024",
+      "selected_targets": 0
+    },
+    {
+      "as_issued": 0,
+      "brier": 0.25481295620858657,
+      "correct": 194,
+      "direct": 391,
+      "extra_to_70": 80,
+      "fallback": 0,
+      "graded": 391,
+      "market": "spread",
+      "missing": 0,
+      "point_accuracy": 0.4961636828644501,
+      "proof": "observed",
+      "season": "2025",
+      "selected_policy_games": {
+        "incumbent": 101,
+        "market": 98,
+        "two_point_gate": 192
+      },
+      "selected_targets": 391,
+      "vs_incumbent": {
+        "both_correct": 158,
+        "both_wrong": 149,
+        "brier": 0.25296750573328697,
+        "net": -12,
+        "paired_weekly_95_interval": [
+          -0.09350649350649351,
+          0.01948051948051948
+        ],
+        "reference_correct": 206,
+        "reference_only": 48,
+        "switch_only": 36,
+        "week_blocks": 21
+      },
+      "vs_kalshi": {
+        "both_correct": 140,
+        "both_wrong": 139,
+        "brier": 0.24819553740848568,
+        "net": -4,
+        "paired_weekly_95_interval": [
+          -0.06557377049180328,
+          0.03591160220994475
+        ],
+        "reference_correct": 198,
+        "reference_only": 58,
+        "switch_only": 54,
+        "week_blocks": 21
+      },
+      "wilson_95": [
+        0.4468843007322636,
+        0.5455177129545453
+      ],
+      "wrong": 197
+    },
+    {
+      "as_issued": 0,
+      "brier": 0.267545447941822,
+      "correct": 439,
+      "direct": 897,
+      "extra_to_70": 189,
+      "fallback": 0,
+      "graded": 897,
+      "market": "spread",
+      "missing": 0,
+      "point_accuracy": 0.48940914158305465,
+      "proof": "observed",
+      "season": "2026",
+      "selected_policy_games": {
+        "market": 466,
+        "two_point_gate": 431
+      },
+      "selected_targets": 897,
+      "vs_incumbent": {
+        "both_correct": 295,
+        "both_wrong": 307,
+        "brier": 0.2737895462918652,
+        "net": -7,
+        "paired_weekly_95_interval": [
+          -0.035752979414951244,
+          0.026225769669327253
+        ],
+        "reference_correct": 446,
+        "reference_only": 151,
+        "switch_only": 144,
+        "week_blocks": 15
+      },
+      "vs_kalshi": {
+        "both_correct": 361,
+        "both_wrong": 361,
+        "brier": 0.24815243417732347,
+        "net": -19,
+        "paired_weekly_95_interval": [
+          -0.03823529411764706,
+          -0.0040609137055837565
+        ],
+        "reference_correct": 458,
+        "reference_only": 97,
+        "switch_only": 78,
+        "week_blocks": 15
+      },
+      "wilson_95": [
+        0.45681079193700636,
+        0.5220978164380199
+      ],
+      "wrong": 458
+    },
+    {
+      "as_issued": 0,
+      "graded": 0,
+      "market": "total",
+      "proof": "certified",
+      "season": "2024",
+      "selected_targets": 0
+    },
+    {
+      "as_issued": 0,
+      "brier": 0.24825950693978463,
+      "correct": 109,
+      "direct": 197,
+      "extra_to_70": 33,
+      "fallback": 5,
+      "graded": 202,
+      "market": "total",
+      "missing": 0,
+      "point_accuracy": 0.5396039603960396,
+      "proof": "certified",
+      "season": "2025",
+      "selected_policy_games": {
+        "market": 181,
+        "neighbors_only": 21
+      },
+      "selected_targets": 202,
+      "vs_incumbent": {
+        "both_correct": 58,
+        "both_wrong": 47,
+        "brier": 0.25681163367291554,
+        "net": 5,
+        "paired_weekly_95_interval": [
+          -0.02976190476190476,
+          0.08620689655172414
+        ],
+        "reference_correct": 104,
+        "reference_only": 46,
+        "switch_only": 51,
+        "week_blocks": 21
+      },
+      "vs_kalshi": {
+        "both_correct": 109,
+        "both_wrong": 88,
+        "brier": 0.24837100816624275,
+        "net": -5,
+        "paired_weekly_95_interval": [
+          -0.075,
+          0.0
+        ],
+        "reference_correct": 114,
+        "reference_only": 5,
+        "switch_only": 0,
+        "week_blocks": 21
+      },
+      "wilson_95": [
+        0.4707705871194364,
+        0.606959137940166
+      ],
+      "wrong": 93
+    },
+    {
+      "as_issued": 0,
+      "brier": 0.2502230227088437,
+      "correct": 272,
+      "direct": 515,
+      "extra_to_70": 120,
+      "fallback": 44,
+      "graded": 559,
+      "market": "total",
+      "missing": 0,
+      "point_accuracy": 0.4865831842576029,
+      "proof": "certified",
+      "season": "2026",
+      "selected_policy_games": {
+        "market": 110,
+        "neighbors_only": 449
+      },
+      "selected_targets": 559,
+      "vs_incumbent": {
+        "both_correct": 130,
+        "both_wrong": 159,
+        "brier": 0.2648241812762723,
+        "net": 14,
+        "paired_weekly_95_interval": [
+          -0.02572347266881029,
+          0.08348134991119005
+        ],
+        "reference_correct": 258,
+        "reference_only": 128,
+        "switch_only": 142,
+        "week_blocks": 15
+      },
+      "vs_kalshi": {
+        "both_correct": 229,
+        "both_wrong": 245,
+        "brier": 0.2501099957223365,
+        "net": 1,
+        "paired_weekly_95_interval": [
+          -0.03776978417266187,
+          0.03825136612021858
+        ],
+        "reference_correct": 271,
+        "reference_only": 42,
+        "switch_only": 43,
+        "week_blocks": 15
+      },
+      "wilson_95": [
+        0.44538239498462234,
+        0.5279671162055641
+      ],
+      "wrong": 287
+    },
+    {
+      "as_issued": 0,
+      "graded": 0,
+      "market": "total",
+      "proof": "observed",
+      "season": "2024",
+      "selected_targets": 0
+    },
+    {
+      "as_issued": 0,
+      "brier": 0.24735216577343355,
+      "correct": 199,
+      "direct": 345,
+      "extra_to_70": 51,
+      "fallback": 11,
+      "graded": 356,
+      "market": "total",
+      "missing": 0,
+      "point_accuracy": 0.5589887640449438,
+      "proof": "observed",
+      "season": "2025",
+      "selected_policy_games": {
+        "market": 214,
+        "neighbors_only": 14,
+        "two_point_gate": 128
+      },
+      "selected_targets": 356,
+      "vs_incumbent": {
+        "both_correct": 130,
+        "both_wrong": 101,
+        "brier": 0.2546047432800354,
+        "net": 13,
+        "paired_weekly_95_interval": [
+          -0.014675052410901468,
+          0.09510869565217392
+        ],
+        "reference_correct": 186,
+        "reference_only": 56,
+        "switch_only": 69,
+        "week_blocks": 21
+      },
+      "vs_kalshi": {
+        "both_correct": 184,
+        "both_wrong": 142,
+        "brier": 0.24569285184336098,
+        "net": 0,
+        "paired_weekly_95_interval": [
+          -0.01910828025477707,
+          0.022792022792022793
+        ],
+        "reference_correct": 199,
+        "reference_only": 15,
+        "switch_only": 15,
+        "week_blocks": 21
+      },
+      "wilson_95": [
+        0.5070549928958562,
+        0.6096630754936126
+      ],
+      "wrong": 157
+    },
+    {
+      "as_issued": 0,
+      "brier": 0.25195822067802226,
+      "correct": 430,
+      "direct": 873,
+      "extra_to_70": 195,
+      "fallback": 19,
+      "graded": 892,
+      "market": "total",
+      "missing": 0,
+      "point_accuracy": 0.4820627802690583,
+      "proof": "observed",
+      "season": "2026",
+      "selected_policy_games": {
+        "market": 722,
+        "neighbors_only": 72,
+        "two_point_gate": 98
+      },
+      "selected_targets": 892,
+      "vs_incumbent": {
+        "both_correct": 236,
+        "both_wrong": 276,
+        "brier": 0.26356709408355816,
+        "net": 8,
+        "paired_weekly_95_interval": [
+          -0.027210884353741496,
+          0.05449591280653951
+        ],
+        "reference_correct": 422,
+        "reference_only": 186,
+        "switch_only": 194,
+        "week_blocks": 15
+      },
+      "vs_kalshi": {
+        "both_correct": 418,
+        "both_wrong": 436,
+        "brier": 0.24967470889341448,
+        "net": -14,
+        "paired_weekly_95_interval": [
+          -0.04072398190045249,
+          0.0
+        ],
+        "reference_correct": 444,
+        "reference_only": 26,
+        "switch_only": 12,
+        "week_blocks": 15
+      },
+      "wilson_95": [
+        0.44941888481866893,
+        0.5148605089457976
+      ],
+      "wrong": 462
+    }
+  ],
+  "settings": 1,
+  "source_sha256": {
+    "gate": "2f576042a100707739db2fc87dfebb22118c03fc81bc929193046caf98d3ce19",
+    "neighbors": "fb73b2ccdc389ef6300ff6611c03a2c37c59ffaffea3b39050b57f7afb12c25e",
+    "settlements": "eb28d55e7aa6b542100087d2309c94c4c6e3ba2467f62c51809d41dfaafd2cd9"
+  },
+  "weekly_freezes": [
+    {
+      "correct_before_week": {
+        "incumbent": 0,
+        "market": 0,
+        "neighbors_only": 0,
+        "two_point_gate": 0
+      },
+      "history_n": 0,
+      "latest_eligible_settlement": null,
+      "market": "spread",
+      "monday_utc": "2025-08-18T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 0,
+        "market": 1,
+        "neighbors_only": 1,
+        "two_point_gate": 0
+      },
+      "history_n": 1,
+      "latest_eligible_settlement": "2025-08-24T02:54:27.804932+00:00",
+      "market": "spread",
+      "monday_utc": "2025-08-25T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 8,
+        "market": 7,
+        "neighbors_only": 6,
+        "two_point_gate": 8
+      },
+      "history_n": 14,
+      "latest_eligible_settlement": "2025-08-31T05:15:25.569284+00:00",
+      "market": "spread",
+      "monday_utc": "2025-09-01T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 11,
+        "market": 9,
+        "neighbors_only": 9,
+        "two_point_gate": 10
+      },
+      "history_n": 19,
+      "latest_eligible_settlement": "2025-09-07T00:40:50.368755+00:00",
+      "market": "spread",
+      "monday_utc": "2025-09-08T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 14,
+        "market": 11,
+        "neighbors_only": 12,
+        "two_point_gate": 14
+      },
+      "history_n": 25,
+      "latest_eligible_settlement": "2025-09-14T05:25:31.002168+00:00",
+      "market": "spread",
+      "monday_utc": "2025-09-15T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 16,
+        "market": 13,
+        "neighbors_only": 14,
+        "two_point_gate": 16
+      },
+      "history_n": 29,
+      "latest_eligible_settlement": "2025-09-21T07:05:41.764601+00:00",
+      "market": "spread",
+      "monday_utc": "2025-09-22T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 18,
+        "market": 15,
+        "neighbors_only": 16,
+        "two_point_gate": 17
+      },
+      "history_n": 32,
+      "latest_eligible_settlement": "2025-09-28T06:00:28.904055+00:00",
+      "market": "spread",
+      "monday_utc": "2025-09-29T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 19,
+        "market": 15,
+        "neighbors_only": 16,
+        "two_point_gate": 17
+      },
+      "history_n": 34,
+      "latest_eligible_settlement": "2025-10-05T00:16:11.195347+00:00",
+      "market": "spread",
+      "monday_utc": "2025-10-06T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 28,
+        "market": 25,
+        "neighbors_only": 25,
+        "two_point_gate": 26
+      },
+      "history_n": 49,
+      "latest_eligible_settlement": "2025-10-12T07:08:54.229933+00:00",
+      "market": "spread",
+      "monday_utc": "2025-10-13T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 36,
+        "market": 31,
+        "neighbors_only": 30,
+        "two_point_gate": 34
+      },
+      "history_n": 61,
+      "latest_eligible_settlement": "2025-10-19T04:16:10.057848+00:00",
+      "market": "spread",
+      "monday_utc": "2025-10-20T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 50,
+        "market": 41,
+        "neighbors_only": 39,
+        "two_point_gate": 46
+      },
+      "history_n": 82,
+      "latest_eligible_settlement": "2025-10-26T06:45:07.036294+00:00",
+      "market": "spread",
+      "monday_utc": "2025-10-27T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 58,
+        "market": 50,
+        "neighbors_only": 48,
+        "two_point_gate": 56
+      },
+      "history_n": 102,
+      "latest_eligible_settlement": "2025-11-02T06:50:50.832739+00:00",
+      "market": "spread",
+      "monday_utc": "2025-11-03T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 71,
+        "market": 63,
+        "neighbors_only": 63,
+        "two_point_gate": 68
+      },
+      "history_n": 127,
+      "latest_eligible_settlement": "2025-11-09T05:45:32.385772+00:00",
+      "market": "spread",
+      "monday_utc": "2025-11-10T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 87,
+        "market": 82,
+        "neighbors_only": 81,
+        "two_point_gate": 89
+      },
+      "history_n": 162,
+      "latest_eligible_settlement": "2025-11-16T07:45:35.761623+00:00",
+      "market": "spread",
+      "monday_utc": "2025-11-17T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 91,
+        "market": 84,
+        "neighbors_only": 83,
+        "two_point_gate": 91
+      },
+      "history_n": 167,
+      "latest_eligible_settlement": "2025-11-23T05:40:41.308602+00:00",
+      "market": "spread",
+      "monday_utc": "2025-11-24T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 104,
+        "market": 101,
+        "neighbors_only": 97,
+        "two_point_gate": 105
+      },
+      "history_n": 196,
+      "latest_eligible_settlement": "2025-11-30T08:55:41.692560+00:00",
+      "market": "spread",
+      "monday_utc": "2025-12-08T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 105,
+        "market": 103,
+        "neighbors_only": 99,
+        "two_point_gate": 106
+      },
+      "history_n": 198,
+      "latest_eligible_settlement": "2025-12-14T06:00:37.046758+00:00",
+      "market": "spread",
+      "monday_utc": "2025-12-15T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 109,
+        "market": 104,
+        "neighbors_only": 101,
+        "two_point_gate": 109
+      },
+      "history_n": 203,
+      "latest_eligible_settlement": "2025-12-21T05:46:02.580139+00:00",
+      "market": "spread",
+      "monday_utc": "2025-12-22T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 114,
+        "market": 108,
+        "neighbors_only": 105,
+        "two_point_gate": 114
+      },
+      "history_n": 213,
+      "latest_eligible_settlement": "2025-12-28T07:00:51.763293+00:00",
+      "market": "spread",
+      "monday_utc": "2025-12-29T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 123,
+        "market": 118,
+        "neighbors_only": 116,
+        "two_point_gate": 123
+      },
+      "history_n": 227,
+      "latest_eligible_settlement": "2026-01-03T06:00:35.187934+00:00",
+      "market": "spread",
+      "monday_utc": "2026-01-05T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 123,
+        "market": 118,
+        "neighbors_only": 116,
+        "two_point_gate": 123
+      },
+      "history_n": 228,
+      "latest_eligible_settlement": "2026-01-10T04:50:31.434780+00:00",
+      "market": "spread",
+      "monday_utc": "2026-01-19T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 123,
+        "market": 119,
+        "neighbors_only": 117,
+        "two_point_gate": 124
+      },
+      "history_n": 229,
+      "latest_eligible_settlement": "2026-01-20T05:07:01.626517+00:00",
+      "market": "spread",
+      "monday_utc": "2026-08-24T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 127,
+        "market": 126,
+        "neighbors_only": 120,
+        "two_point_gate": 130
+      },
+      "history_n": 236,
+      "latest_eligible_settlement": "2026-08-30T05:48:41.156248+00:00",
+      "market": "spread",
+      "monday_utc": "2026-08-31T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 153,
+        "market": 159,
+        "neighbors_only": 152,
+        "two_point_gate": 157
+      },
+      "history_n": 302,
+      "latest_eligible_settlement": "2026-09-06T23:53:45.536017+00:00",
+      "market": "spread",
+      "monday_utc": "2026-09-07T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 186,
+        "market": 192,
+        "neighbors_only": 185,
+        "two_point_gate": 190
+      },
+      "history_n": 367,
+      "latest_eligible_settlement": "2026-09-13T07:38:28.424830+00:00",
+      "market": "spread",
+      "monday_utc": "2026-09-14T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 209,
+        "market": 215,
+        "neighbors_only": 210,
+        "two_point_gate": 214
+      },
+      "history_n": 414,
+      "latest_eligible_settlement": "2026-09-20T06:48:34.521135+00:00",
+      "market": "spread",
+      "monday_utc": "2026-09-21T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 235,
+        "market": 238,
+        "neighbors_only": 230,
+        "two_point_gate": 238
+      },
+      "history_n": 463,
+      "latest_eligible_settlement": "2026-09-27T06:48:26.459804+00:00",
+      "market": "spread",
+      "monday_utc": "2026-09-28T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 255,
+        "market": 255,
+        "neighbors_only": 249,
+        "two_point_gate": 258
+      },
+      "history_n": 504,
+      "latest_eligible_settlement": "2026-10-04T07:18:27.125762+00:00",
+      "market": "spread",
+      "monday_utc": "2026-10-05T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 276,
+        "market": 270,
+        "neighbors_only": 264,
+        "two_point_gate": 277
+      },
+      "history_n": 541,
+      "latest_eligible_settlement": "2026-10-11T06:38:23.670457+00:00",
+      "market": "spread",
+      "monday_utc": "2026-10-12T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 298,
+        "market": 297,
+        "neighbors_only": 288,
+        "two_point_gate": 301
+      },
+      "history_n": 579,
+      "latest_eligible_settlement": "2026-10-18T06:48:26.827137+00:00",
+      "market": "spread",
+      "monday_utc": "2026-10-19T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 316,
+        "market": 317,
+        "neighbors_only": 309,
+        "two_point_gate": 317
+      },
+      "history_n": 619,
+      "latest_eligible_settlement": "2026-10-25T05:58:27.435128+00:00",
+      "market": "spread",
+      "monday_utc": "2026-10-26T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 335,
+        "market": 335,
+        "neighbors_only": 329,
+        "two_point_gate": 336
+      },
+      "history_n": 655,
+      "latest_eligible_settlement": "2026-11-01T06:38:23.564223+00:00",
+      "market": "spread",
+      "monday_utc": "2026-11-02T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 350,
+        "market": 352,
+        "neighbors_only": 348,
+        "two_point_gate": 351
+      },
+      "history_n": 693,
+      "latest_eligible_settlement": "2026-11-08T06:28:37.068834+00:00",
+      "market": "spread",
+      "monday_utc": "2026-11-09T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 377,
+        "market": 375,
+        "neighbors_only": 372,
+        "two_point_gate": 376
+      },
+      "history_n": 739,
+      "latest_eligible_settlement": "2026-11-15T21:23:54.581071+00:00",
+      "market": "spread",
+      "monday_utc": "2026-11-16T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 406,
+        "market": 404,
+        "neighbors_only": 401,
+        "two_point_gate": 404
+      },
+      "history_n": 789,
+      "latest_eligible_settlement": "2026-11-22T07:28:24.121987+00:00",
+      "market": "spread",
+      "monday_utc": "2026-11-23T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 431,
+        "market": 428,
+        "neighbors_only": 426,
+        "two_point_gate": 425
+      },
+      "history_n": 840,
+      "latest_eligible_settlement": "2026-11-29T07:28:25.858369+00:00",
+      "market": "spread",
+      "monday_utc": "2026-11-30T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 0,
+        "market": 0,
+        "neighbors_only": 0,
+        "two_point_gate": 0
+      },
+      "history_n": 0,
+      "latest_eligible_settlement": null,
+      "market": "spread",
+      "monday_utc": "2025-08-18T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 0,
+        "market": 1,
+        "neighbors_only": 1,
+        "two_point_gate": 0
+      },
+      "history_n": 1,
+      "latest_eligible_settlement": "2025-08-24T02:54:27.804932+00:00",
+      "market": "spread",
+      "monday_utc": "2025-08-25T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 12,
+        "market": 10,
+        "neighbors_only": 9,
+        "two_point_gate": 12
+      },
+      "history_n": 22,
+      "latest_eligible_settlement": "2025-08-31T05:15:25.569284+00:00",
+      "market": "spread",
+      "monday_utc": "2025-09-01T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 19,
+        "market": 18,
+        "neighbors_only": 17,
+        "two_point_gate": 18
+      },
+      "history_n": 34,
+      "latest_eligible_settlement": "2025-09-07T04:35:36.729472+00:00",
+      "market": "spread",
+      "monday_utc": "2025-09-08T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 26,
+        "market": 24,
+        "neighbors_only": 24,
+        "two_point_gate": 26
+      },
+      "history_n": 49,
+      "latest_eligible_settlement": "2025-09-14T06:35:35.341868+00:00",
+      "market": "spread",
+      "monday_utc": "2025-09-15T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 29,
+        "market": 29,
+        "neighbors_only": 29,
+        "two_point_gate": 30
+      },
+      "history_n": 56,
+      "latest_eligible_settlement": "2025-09-21T07:05:41.764601+00:00",
+      "market": "spread",
+      "monday_utc": "2025-09-22T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 34,
+        "market": 33,
+        "neighbors_only": 33,
+        "two_point_gate": 33
+      },
+      "history_n": 62,
+      "latest_eligible_settlement": "2025-09-28T06:00:28.904055+00:00",
+      "market": "spread",
+      "monday_utc": "2025-09-29T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 36,
+        "market": 33,
+        "neighbors_only": 33,
+        "two_point_gate": 33
+      },
+      "history_n": 66,
+      "latest_eligible_settlement": "2025-10-05T03:40:46.375590+00:00",
+      "market": "spread",
+      "monday_utc": "2025-10-06T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 50,
+        "market": 55,
+        "neighbors_only": 54,
+        "two_point_gate": 50
+      },
+      "history_n": 95,
+      "latest_eligible_settlement": "2025-10-12T08:02:25.961681+00:00",
+      "market": "spread",
+      "monday_utc": "2025-10-13T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 66,
+        "market": 70,
+        "neighbors_only": 68,
+        "two_point_gate": 68
+      },
+      "history_n": 127,
+      "latest_eligible_settlement": "2025-10-19T04:16:12.058618+00:00",
+      "market": "spread",
+      "monday_utc": "2025-10-20T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 94,
+        "market": 89,
+        "neighbors_only": 86,
+        "two_point_gate": 93
+      },
+      "history_n": 171,
+      "latest_eligible_settlement": "2025-10-26T06:45:07.036294+00:00",
+      "market": "spread",
+      "monday_utc": "2025-10-27T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "incumbent"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 107,
+        "market": 104,
+        "neighbors_only": 102,
+        "two_point_gate": 109
+      },
+      "history_n": 205,
+      "latest_eligible_settlement": "2025-11-02T06:50:50.832739+00:00",
+      "market": "spread",
+      "monday_utc": "2025-11-03T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 131,
+        "market": 127,
+        "neighbors_only": 127,
+        "two_point_gate": 132
+      },
+      "history_n": 245,
+      "latest_eligible_settlement": "2025-11-09T06:40:26.755712+00:00",
+      "market": "spread",
+      "monday_utc": "2025-11-10T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 159,
+        "market": 155,
+        "neighbors_only": 154,
+        "two_point_gate": 163
+      },
+      "history_n": 300,
+      "latest_eligible_settlement": "2025-11-16T08:35:34.351956+00:00",
+      "market": "spread",
+      "monday_utc": "2025-11-17T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 165,
+        "market": 157,
+        "neighbors_only": 156,
+        "two_point_gate": 166
+      },
+      "history_n": 307,
+      "latest_eligible_settlement": "2025-11-23T05:40:41.308602+00:00",
+      "market": "spread",
+      "monday_utc": "2025-11-24T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 183,
+        "market": 178,
+        "neighbors_only": 174,
+        "two_point_gate": 188
+      },
+      "history_n": 347,
+      "latest_eligible_settlement": "2025-11-30T08:55:41.692560+00:00",
+      "market": "spread",
+      "monday_utc": "2025-12-08T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 184,
+        "market": 180,
+        "neighbors_only": 176,
+        "two_point_gate": 189
+      },
+      "history_n": 349,
+      "latest_eligible_settlement": "2025-12-14T06:00:37.046758+00:00",
+      "market": "spread",
+      "monday_utc": "2025-12-15T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 188,
+        "market": 182,
+        "neighbors_only": 179,
+        "two_point_gate": 192
+      },
+      "history_n": 357,
+      "latest_eligible_settlement": "2025-12-21T05:46:02.580139+00:00",
+      "market": "spread",
+      "monday_utc": "2025-12-22T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 197,
+        "market": 187,
+        "neighbors_only": 185,
+        "two_point_gate": 200
+      },
+      "history_n": 373,
+      "latest_eligible_settlement": "2025-12-28T07:00:51.763293+00:00",
+      "market": "spread",
+      "monday_utc": "2025-12-29T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 206,
+        "market": 197,
+        "neighbors_only": 196,
+        "two_point_gate": 209
+      },
+      "history_n": 389,
+      "latest_eligible_settlement": "2026-01-03T06:00:35.187934+00:00",
+      "market": "spread",
+      "monday_utc": "2026-01-05T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 206,
+        "market": 197,
+        "neighbors_only": 196,
+        "two_point_gate": 209
+      },
+      "history_n": 390,
+      "latest_eligible_settlement": "2026-01-10T04:50:31.434780+00:00",
+      "market": "spread",
+      "monday_utc": "2026-01-19T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 206,
+        "market": 198,
+        "neighbors_only": 197,
+        "two_point_gate": 210
+      },
+      "history_n": 391,
+      "latest_eligible_settlement": "2026-01-20T05:07:01.626517+00:00",
+      "market": "spread",
+      "monday_utc": "2026-08-24T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 210,
+        "market": 206,
+        "neighbors_only": 201,
+        "two_point_gate": 217
+      },
+      "history_n": 399,
+      "latest_eligible_settlement": "2026-08-30T05:48:41.156248+00:00",
+      "market": "spread",
+      "monday_utc": "2026-08-31T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 245,
+        "market": 246,
+        "neighbors_only": 238,
+        "two_point_gate": 252
+      },
+      "history_n": 487,
+      "latest_eligible_settlement": "2026-09-06T23:53:45.536017+00:00",
+      "market": "spread",
+      "monday_utc": "2026-09-07T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 286,
+        "market": 293,
+        "neighbors_only": 284,
+        "two_point_gate": 293
+      },
+      "history_n": 576,
+      "latest_eligible_settlement": "2026-09-13T07:38:28.424830+00:00",
+      "market": "spread",
+      "monday_utc": "2026-09-14T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 327,
+        "market": 332,
+        "neighbors_only": 322,
+        "two_point_gate": 335
+      },
+      "history_n": 650,
+      "latest_eligible_settlement": "2026-09-20T06:48:34.521135+00:00",
+      "market": "spread",
+      "monday_utc": "2026-09-21T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 364,
+        "market": 367,
+        "neighbors_only": 354,
+        "two_point_gate": 369
+      },
+      "history_n": 720,
+      "latest_eligible_settlement": "2026-09-27T06:48:26.459804+00:00",
+      "market": "spread",
+      "monday_utc": "2026-09-28T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 389,
+        "market": 398,
+        "neighbors_only": 389,
+        "two_point_gate": 398
+      },
+      "history_n": 778,
+      "latest_eligible_settlement": "2026-10-04T07:18:27.125762+00:00",
+      "market": "spread",
+      "monday_utc": "2026-10-05T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 423,
+        "market": 426,
+        "neighbors_only": 416,
+        "two_point_gate": 430
+      },
+      "history_n": 836,
+      "latest_eligible_settlement": "2026-10-11T06:38:23.670457+00:00",
+      "market": "spread",
+      "monday_utc": "2026-10-12T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 459,
+        "market": 462,
+        "neighbors_only": 450,
+        "two_point_gate": 467
+      },
+      "history_n": 898,
+      "latest_eligible_settlement": "2026-10-18T06:48:26.827137+00:00",
+      "market": "spread",
+      "monday_utc": "2026-10-19T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 486,
+        "market": 489,
+        "neighbors_only": 480,
+        "two_point_gate": 489
+      },
+      "history_n": 954,
+      "latest_eligible_settlement": "2026-10-25T05:58:27.435128+00:00",
+      "market": "spread",
+      "monday_utc": "2026-10-26T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 513,
+        "market": 517,
+        "neighbors_only": 509,
+        "two_point_gate": 517
+      },
+      "history_n": 1010,
+      "latest_eligible_settlement": "2026-11-01T06:38:23.564223+00:00",
+      "market": "spread",
+      "monday_utc": "2026-11-02T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 535,
+        "market": 547,
+        "neighbors_only": 540,
+        "two_point_gate": 543
+      },
+      "history_n": 1073,
+      "latest_eligible_settlement": "2026-11-08T07:18:27.064070+00:00",
+      "market": "spread",
+      "monday_utc": "2026-11-09T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 575,
+        "market": 582,
+        "neighbors_only": 576,
+        "two_point_gate": 581
+      },
+      "history_n": 1140,
+      "latest_eligible_settlement": "2026-11-15T21:23:54.581071+00:00",
+      "market": "spread",
+      "monday_utc": "2026-11-16T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 612,
+        "market": 619,
+        "neighbors_only": 614,
+        "two_point_gate": 617
+      },
+      "history_n": 1209,
+      "latest_eligible_settlement": "2026-11-22T07:28:24.121987+00:00",
+      "market": "spread",
+      "monday_utc": "2026-11-23T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 646,
+        "market": 650,
+        "neighbors_only": 649,
+        "two_point_gate": 646
+      },
+      "history_n": 1278,
+      "latest_eligible_settlement": "2026-11-29T07:28:25.858369+00:00",
+      "market": "spread",
+      "monday_utc": "2026-11-30T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 0,
+        "market": 0,
+        "neighbors_only": 0,
+        "two_point_gate": 0
+      },
+      "history_n": 0,
+      "latest_eligible_settlement": null,
+      "market": "total",
+      "monday_utc": "2025-08-18T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 0,
+        "market": 0,
+        "neighbors_only": 1,
+        "two_point_gate": 0
+      },
+      "history_n": 1,
+      "latest_eligible_settlement": "2025-08-24T02:54:14.735126+00:00",
+      "market": "total",
+      "monday_utc": "2025-08-25T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 3,
+        "market": 4,
+        "neighbors_only": 5,
+        "two_point_gate": 4
+      },
+      "history_n": 5,
+      "latest_eligible_settlement": "2025-08-31T02:10:40.709497+00:00",
+      "market": "total",
+      "monday_utc": "2025-09-01T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 4,
+        "market": 6,
+        "neighbors_only": 6,
+        "two_point_gate": 5
+      },
+      "history_n": 7,
+      "latest_eligible_settlement": "2025-09-07T00:40:50.529670+00:00",
+      "market": "total",
+      "monday_utc": "2025-09-08T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 8,
+        "market": 10,
+        "neighbors_only": 10,
+        "two_point_gate": 9
+      },
+      "history_n": 15,
+      "latest_eligible_settlement": "2025-09-14T05:10:36.012283+00:00",
+      "market": "total",
+      "monday_utc": "2025-09-15T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 11,
+        "market": 14,
+        "neighbors_only": 14,
+        "two_point_gate": 14
+      },
+      "history_n": 21,
+      "latest_eligible_settlement": "2025-09-21T07:05:41.784962+00:00",
+      "market": "total",
+      "monday_utc": "2025-09-22T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 12,
+        "market": 17,
+        "neighbors_only": 18,
+        "two_point_gate": 16
+      },
+      "history_n": 25,
+      "latest_eligible_settlement": "2025-09-28T06:00:26.499572+00:00",
+      "market": "total",
+      "monday_utc": "2025-09-29T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 14,
+        "market": 18,
+        "neighbors_only": 19,
+        "two_point_gate": 17
+      },
+      "history_n": 27,
+      "latest_eligible_settlement": "2025-10-05T00:26:26.187738+00:00",
+      "market": "total",
+      "monday_utc": "2025-10-06T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 22,
+        "market": 27,
+        "neighbors_only": 24,
+        "two_point_gate": 25
+      },
+      "history_n": 40,
+      "latest_eligible_settlement": "2025-10-12T08:01:23.755944+00:00",
+      "market": "total",
+      "monday_utc": "2025-10-13T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 27,
+        "market": 31,
+        "neighbors_only": 28,
+        "two_point_gate": 29
+      },
+      "history_n": 51,
+      "latest_eligible_settlement": "2025-10-19T04:06:25.847414+00:00",
+      "market": "total",
+      "monday_utc": "2025-10-20T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 36,
+        "market": 42,
+        "neighbors_only": 40,
+        "two_point_gate": 40
+      },
+      "history_n": 68,
+      "latest_eligible_settlement": "2025-10-26T06:45:07.042439+00:00",
+      "market": "total",
+      "monday_utc": "2025-10-27T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 44,
+        "market": 50,
+        "neighbors_only": 48,
+        "two_point_gate": 49
+      },
+      "history_n": 85,
+      "latest_eligible_settlement": "2025-11-02T06:50:52.028494+00:00",
+      "market": "total",
+      "monday_utc": "2025-11-03T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 61,
+        "market": 66,
+        "neighbors_only": 64,
+        "two_point_gate": 65
+      },
+      "history_n": 111,
+      "latest_eligible_settlement": "2025-11-09T06:40:26.758120+00:00",
+      "market": "total",
+      "monday_utc": "2025-11-10T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 73,
+        "market": 78,
+        "neighbors_only": 77,
+        "two_point_gate": 77
+      },
+      "history_n": 135,
+      "latest_eligible_settlement": "2025-11-16T07:45:31.555634+00:00",
+      "market": "total",
+      "monday_utc": "2025-11-17T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 74,
+        "market": 81,
+        "neighbors_only": 79,
+        "two_point_gate": 79
+      },
+      "history_n": 138,
+      "latest_eligible_settlement": "2025-11-23T05:40:39.117752+00:00",
+      "market": "total",
+      "monday_utc": "2025-11-24T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 86,
+        "market": 96,
+        "neighbors_only": 95,
+        "two_point_gate": 93
+      },
+      "history_n": 167,
+      "latest_eligible_settlement": "2025-11-30T08:55:35.128986+00:00",
+      "market": "total",
+      "monday_utc": "2025-12-08T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 87,
+        "market": 97,
+        "neighbors_only": 96,
+        "two_point_gate": 94
+      },
+      "history_n": 169,
+      "latest_eligible_settlement": "2025-12-14T06:00:32.691754+00:00",
+      "market": "total",
+      "monday_utc": "2025-12-15T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 88,
+        "market": 98,
+        "neighbors_only": 97,
+        "two_point_gate": 95
+      },
+      "history_n": 173,
+      "latest_eligible_settlement": "2025-12-20T21:21:01.256152+00:00",
+      "market": "total",
+      "monday_utc": "2025-12-22T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 95,
+        "market": 105,
+        "neighbors_only": 104,
+        "two_point_gate": 102
+      },
+      "history_n": 184,
+      "latest_eligible_settlement": "2025-12-28T07:06:11.726068+00:00",
+      "market": "total",
+      "monday_utc": "2025-12-29T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 102,
+        "market": 112,
+        "neighbors_only": 110,
+        "two_point_gate": 111
+      },
+      "history_n": 200,
+      "latest_eligible_settlement": "2026-01-03T06:00:35.089565+00:00",
+      "market": "total",
+      "monday_utc": "2026-01-05T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 103,
+        "market": 113,
+        "neighbors_only": 111,
+        "two_point_gate": 112
+      },
+      "history_n": 201,
+      "latest_eligible_settlement": "2026-01-10T04:50:41.440435+00:00",
+      "market": "total",
+      "monday_utc": "2026-01-19T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 104,
+        "market": 114,
+        "neighbors_only": 112,
+        "two_point_gate": 113
+      },
+      "history_n": 202,
+      "latest_eligible_settlement": "2026-01-20T05:10:31.104042+00:00",
+      "market": "total",
+      "monday_utc": "2026-08-24T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 104,
+        "market": 117,
+        "neighbors_only": 114,
+        "two_point_gate": 115
+      },
+      "history_n": 207,
+      "latest_eligible_settlement": "2026-08-30T05:48:41.117939+00:00",
+      "market": "total",
+      "monday_utc": "2026-08-31T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 134,
+        "market": 146,
+        "neighbors_only": 144,
+        "two_point_gate": 135
+      },
+      "history_n": 268,
+      "latest_eligible_settlement": "2026-09-06T23:53:45.563253+00:00",
+      "market": "total",
+      "monday_utc": "2026-09-07T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 158,
+        "market": 162,
+        "neighbors_only": 166,
+        "two_point_gate": 154
+      },
+      "history_n": 312,
+      "latest_eligible_settlement": "2026-09-13T07:38:28.410536+00:00",
+      "market": "total",
+      "monday_utc": "2026-09-14T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 175,
+        "market": 182,
+        "neighbors_only": 187,
+        "two_point_gate": 169
+      },
+      "history_n": 351,
+      "latest_eligible_settlement": "2026-09-20T06:48:34.531714+00:00",
+      "market": "total",
+      "monday_utc": "2026-09-21T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 194,
+        "market": 201,
+        "neighbors_only": 209,
+        "two_point_gate": 189
+      },
+      "history_n": 397,
+      "latest_eligible_settlement": "2026-09-27T06:48:26.465522+00:00",
+      "market": "total",
+      "monday_utc": "2026-09-28T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 207,
+        "market": 220,
+        "neighbors_only": 225,
+        "two_point_gate": 205
+      },
+      "history_n": 431,
+      "latest_eligible_settlement": "2026-10-04T07:18:37.140302+00:00",
+      "market": "total",
+      "monday_utc": "2026-10-05T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 223,
+        "market": 238,
+        "neighbors_only": 245,
+        "two_point_gate": 219
+      },
+      "history_n": 467,
+      "latest_eligible_settlement": "2026-10-11T06:38:23.648615+00:00",
+      "market": "total",
+      "monday_utc": "2026-10-12T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 240,
+        "market": 257,
+        "neighbors_only": 267,
+        "two_point_gate": 241
+      },
+      "history_n": 506,
+      "latest_eligible_settlement": "2026-10-18T06:48:26.780900+00:00",
+      "market": "total",
+      "monday_utc": "2026-10-19T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 253,
+        "market": 275,
+        "neighbors_only": 280,
+        "two_point_gate": 258
+      },
+      "history_n": 538,
+      "latest_eligible_settlement": "2026-10-25T05:58:32.367081+00:00",
+      "market": "total",
+      "monday_utc": "2026-10-26T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 267,
+        "market": 292,
+        "neighbors_only": 301,
+        "two_point_gate": 275
+      },
+      "history_n": 576,
+      "latest_eligible_settlement": "2026-11-01T06:38:18.528968+00:00",
+      "market": "total",
+      "monday_utc": "2026-11-02T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 285,
+        "market": 315,
+        "neighbors_only": 319,
+        "two_point_gate": 294
+      },
+      "history_n": 616,
+      "latest_eligible_settlement": "2026-11-08T04:33:42.054583+00:00",
+      "market": "total",
+      "monday_utc": "2026-11-09T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 311,
+        "market": 334,
+        "neighbors_only": 341,
+        "two_point_gate": 319
+      },
+      "history_n": 658,
+      "latest_eligible_settlement": "2026-11-15T21:23:29.575234+00:00",
+      "market": "total",
+      "monday_utc": "2026-11-16T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 334,
+        "market": 356,
+        "neighbors_only": 364,
+        "two_point_gate": 340
+      },
+      "history_n": 698,
+      "latest_eligible_settlement": "2026-11-22T07:28:24.144750+00:00",
+      "market": "total",
+      "monday_utc": "2026-11-23T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 356,
+        "market": 378,
+        "neighbors_only": 383,
+        "two_point_gate": 364
+      },
+      "history_n": 751,
+      "latest_eligible_settlement": "2026-11-29T07:28:30.864657+00:00",
+      "market": "total",
+      "monday_utc": "2026-11-30T00:00:00+00:00",
+      "proof": "certified",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 0,
+        "market": 0,
+        "neighbors_only": 0,
+        "two_point_gate": 0
+      },
+      "history_n": 0,
+      "latest_eligible_settlement": null,
+      "market": "total",
+      "monday_utc": "2025-08-18T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 0,
+        "market": 1,
+        "neighbors_only": 2,
+        "two_point_gate": 0
+      },
+      "history_n": 3,
+      "latest_eligible_settlement": "2025-08-24T03:53:19.765497+00:00",
+      "market": "total",
+      "monday_utc": "2025-08-25T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 5,
+        "market": 9,
+        "neighbors_only": 10,
+        "two_point_gate": 7
+      },
+      "history_n": 13,
+      "latest_eligible_settlement": "2025-08-31T05:15:25.529412+00:00",
+      "market": "total",
+      "monday_utc": "2025-09-01T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 6,
+        "market": 13,
+        "neighbors_only": 13,
+        "two_point_gate": 10
+      },
+      "history_n": 17,
+      "latest_eligible_settlement": "2025-09-07T01:00:35.668905+00:00",
+      "market": "total",
+      "monday_utc": "2025-09-08T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 12,
+        "market": 20,
+        "neighbors_only": 19,
+        "two_point_gate": 16
+      },
+      "history_n": 32,
+      "latest_eligible_settlement": "2025-09-14T05:25:34.081921+00:00",
+      "market": "total",
+      "monday_utc": "2025-09-15T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 16,
+        "market": 24,
+        "neighbors_only": 23,
+        "two_point_gate": 22
+      },
+      "history_n": 40,
+      "latest_eligible_settlement": "2025-09-21T07:05:41.784962+00:00",
+      "market": "total",
+      "monday_utc": "2025-09-22T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 18,
+        "market": 28,
+        "neighbors_only": 28,
+        "two_point_gate": 25
+      },
+      "history_n": 45,
+      "latest_eligible_settlement": "2025-09-28T06:00:26.499572+00:00",
+      "market": "total",
+      "monday_utc": "2025-09-29T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 23,
+        "market": 31,
+        "neighbors_only": 31,
+        "two_point_gate": 28
+      },
+      "history_n": 50,
+      "latest_eligible_settlement": "2025-10-05T03:40:42.374950+00:00",
+      "market": "total",
+      "monday_utc": "2025-10-06T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 42,
+        "market": 50,
+        "neighbors_only": 46,
+        "two_point_gate": 47
+      },
+      "history_n": 81,
+      "latest_eligible_settlement": "2025-10-12T08:01:23.755944+00:00",
+      "market": "total",
+      "monday_utc": "2025-10-13T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 58,
+        "market": 64,
+        "neighbors_only": 59,
+        "two_point_gate": 62
+      },
+      "history_n": 112,
+      "latest_eligible_settlement": "2025-10-19T08:44:24.627039+00:00",
+      "market": "total",
+      "monday_utc": "2025-10-20T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 73,
+        "market": 86,
+        "neighbors_only": 82,
+        "two_point_gate": 84
+      },
+      "history_n": 145,
+      "latest_eligible_settlement": "2025-10-26T06:45:07.042439+00:00",
+      "market": "total",
+      "monday_utc": "2025-10-27T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 92,
+        "market": 102,
+        "neighbors_only": 98,
+        "two_point_gate": 103
+      },
+      "history_n": 177,
+      "latest_eligible_settlement": "2025-11-02T06:50:52.028494+00:00",
+      "market": "total",
+      "monday_utc": "2025-11-03T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 118,
+        "market": 125,
+        "neighbors_only": 122,
+        "two_point_gate": 128
+      },
+      "history_n": 214,
+      "latest_eligible_settlement": "2025-11-09T08:05:31.763849+00:00",
+      "market": "total",
+      "monday_utc": "2025-11-10T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 141,
+        "market": 153,
+        "neighbors_only": 151,
+        "two_point_gate": 154
+      },
+      "history_n": 263,
+      "latest_eligible_settlement": "2025-11-16T08:35:33.343804+00:00",
+      "market": "total",
+      "monday_utc": "2025-11-17T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 145,
+        "market": 159,
+        "neighbors_only": 156,
+        "two_point_gate": 159
+      },
+      "history_n": 271,
+      "latest_eligible_settlement": "2025-11-23T05:40:39.117752+00:00",
+      "market": "total",
+      "monday_utc": "2025-11-24T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 164,
+        "market": 179,
+        "neighbors_only": 177,
+        "two_point_gate": 179
+      },
+      "history_n": 312,
+      "latest_eligible_settlement": "2025-11-30T08:55:35.128986+00:00",
+      "market": "total",
+      "monday_utc": "2025-12-08T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 165,
+        "market": 180,
+        "neighbors_only": 178,
+        "two_point_gate": 180
+      },
+      "history_n": 314,
+      "latest_eligible_settlement": "2025-12-14T06:00:32.691754+00:00",
+      "market": "total",
+      "monday_utc": "2025-12-15T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 169,
+        "market": 182,
+        "neighbors_only": 180,
+        "two_point_gate": 184
+      },
+      "history_n": 322,
+      "latest_eligible_settlement": "2025-12-21T05:46:02.893606+00:00",
+      "market": "total",
+      "monday_utc": "2025-12-22T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 177,
+        "market": 190,
+        "neighbors_only": 188,
+        "two_point_gate": 192
+      },
+      "history_n": 338,
+      "latest_eligible_settlement": "2025-12-28T07:06:11.726068+00:00",
+      "market": "total",
+      "monday_utc": "2025-12-29T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 184,
+        "market": 197,
+        "neighbors_only": 194,
+        "two_point_gate": 201
+      },
+      "history_n": 354,
+      "latest_eligible_settlement": "2026-01-03T06:00:35.089565+00:00",
+      "market": "total",
+      "monday_utc": "2026-01-05T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 185,
+        "market": 198,
+        "neighbors_only": 195,
+        "two_point_gate": 202
+      },
+      "history_n": 355,
+      "latest_eligible_settlement": "2026-01-10T04:50:41.440435+00:00",
+      "market": "total",
+      "monday_utc": "2026-01-19T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2025",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 186,
+        "market": 199,
+        "neighbors_only": 196,
+        "two_point_gate": 203
+      },
+      "history_n": 356,
+      "latest_eligible_settlement": "2026-01-20T05:10:31.104042+00:00",
+      "market": "total",
+      "monday_utc": "2026-08-24T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 188,
+        "market": 204,
+        "neighbors_only": 200,
+        "two_point_gate": 207
+      },
+      "history_n": 364,
+      "latest_eligible_settlement": "2026-08-30T05:48:41.117939+00:00",
+      "market": "total",
+      "monday_utc": "2026-08-31T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "two_point_gate"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 232,
+        "market": 250,
+        "neighbors_only": 245,
+        "two_point_gate": 243
+      },
+      "history_n": 452,
+      "latest_eligible_settlement": "2026-09-06T23:53:45.563253+00:00",
+      "market": "total",
+      "monday_utc": "2026-09-07T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 276,
+        "market": 293,
+        "neighbors_only": 294,
+        "two_point_gate": 288
+      },
+      "history_n": 541,
+      "latest_eligible_settlement": "2026-09-13T07:38:28.410536+00:00",
+      "market": "total",
+      "monday_utc": "2026-09-14T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "neighbors_only"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 312,
+        "market": 328,
+        "neighbors_only": 327,
+        "two_point_gate": 319
+      },
+      "history_n": 613,
+      "latest_eligible_settlement": "2026-09-20T06:48:34.531714+00:00",
+      "market": "total",
+      "monday_utc": "2026-09-21T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 345,
+        "market": 361,
+        "neighbors_only": 361,
+        "two_point_gate": 356
+      },
+      "history_n": 684,
+      "latest_eligible_settlement": "2026-09-27T06:48:26.465522+00:00",
+      "market": "total",
+      "monday_utc": "2026-09-28T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 369,
+        "market": 392,
+        "neighbors_only": 387,
+        "two_point_gate": 383
+      },
+      "history_n": 742,
+      "latest_eligible_settlement": "2026-10-04T07:18:37.140302+00:00",
+      "market": "total",
+      "monday_utc": "2026-10-05T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 398,
+        "market": 422,
+        "neighbors_only": 419,
+        "two_point_gate": 409
+      },
+      "history_n": 800,
+      "latest_eligible_settlement": "2026-10-11T06:38:23.648615+00:00",
+      "market": "total",
+      "monday_utc": "2026-10-12T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 427,
+        "market": 451,
+        "neighbors_only": 451,
+        "two_point_gate": 441
+      },
+      "history_n": 862,
+      "latest_eligible_settlement": "2026-10-18T06:48:26.780900+00:00",
+      "market": "total",
+      "monday_utc": "2026-10-19T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 450,
+        "market": 485,
+        "neighbors_only": 479,
+        "two_point_gate": 472
+      },
+      "history_n": 918,
+      "latest_eligible_settlement": "2026-10-25T05:58:32.367081+00:00",
+      "market": "total",
+      "monday_utc": "2026-10-26T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 473,
+        "market": 509,
+        "neighbors_only": 504,
+        "two_point_gate": 497
+      },
+      "history_n": 973,
+      "latest_eligible_settlement": "2026-11-01T06:38:18.528968+00:00",
+      "market": "total",
+      "monday_utc": "2026-11-02T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 499,
+        "market": 541,
+        "neighbors_only": 532,
+        "two_point_gate": 524
+      },
+      "history_n": 1033,
+      "latest_eligible_settlement": "2026-11-08T07:18:37.072935+00:00",
+      "market": "total",
+      "monday_utc": "2026-11-09T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 532,
+        "market": 571,
+        "neighbors_only": 563,
+        "two_point_gate": 556
+      },
+      "history_n": 1100,
+      "latest_eligible_settlement": "2026-11-15T21:23:29.575234+00:00",
+      "market": "total",
+      "monday_utc": "2026-11-16T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 572,
+        "market": 606,
+        "neighbors_only": 601,
+        "two_point_gate": 591
+      },
+      "history_n": 1169,
+      "latest_eligible_settlement": "2026-11-22T07:28:24.144750+00:00",
+      "market": "total",
+      "monday_utc": "2026-11-23T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    },
+    {
+      "correct_before_week": {
+        "incumbent": 602,
+        "market": 636,
+        "neighbors_only": 629,
+        "two_point_gate": 623
+      },
+      "history_n": 1238,
+      "latest_eligible_settlement": "2026-11-29T07:28:30.864657+00:00",
+      "market": "total",
+      "monday_utc": "2026-11-30T00:00:00+00:00",
+      "proof": "observed",
+      "season": "2026",
+      "selected": "market"
+    }
+  ]
+}

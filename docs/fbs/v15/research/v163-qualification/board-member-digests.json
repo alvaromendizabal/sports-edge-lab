@@ -11,21 +11,21 @@
     "bytes": 132789,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "batch-native-source.json"
+    "public_record": "owner-board/batch-native-source.json"
   },
   "coverage-gaps.csv.gz": {
     "sha256": "64458084b968f6be871672722bdee07fcb668f2557164aa5d20e86af99c16ea1",
     "bytes": 62072,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "coverage-gaps.csv.gz"
+    "public_record": "owner-board/coverage-gaps.csv.gz"
   },
   "coverage.csv": {
     "sha256": "c69594756a0e76a59ffe5c3976e677a4f34e3c6b55ff58f0247bd4759408cbb8",
     "bytes": 849,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "coverage.csv"
+    "public_record": "owner-board/coverage.csv"
   },
   "fbs-fcs-validation.csv": {
     "sha256": "0d5da2dc22a49fdc53225a88250be6b1883f295f2d52f08ad459fea2a12c92ad",
@@ -39,14 +39,14 @@
     "bytes": 394584,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "held-week-ablations.json"
+    "public_record": "owner-board/held-week-ablations.json"
   },
   "held-week-logit-scorecards.json": {
     "sha256": "ca4bd13ca971d20fbc11d7a6b8cb99bad4d06d4b8787e8fb13b8208e6a27bc0d",
     "bytes": 205090,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "held-week-logit-scorecards.json"
+    "public_record": "owner-board/held-week-logit-scorecards.json"
   },
   "historical-validation-weights.csv": {
     "sha256": "1682d5484bd6577949318f8f45014b7b67a246753420f7853b69a402a9d27ed0",
@@ -74,7 +74,7 @@
     "bytes": 4382,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "native-enclosing-proof.json"
+    "public_record": "owner-board/native-enclosing-proof.json"
   },
   "next-seven-days.csv": {
     "sha256": "3c78c9c77106c15d0e738b2d11185e583b637de95e931b6c4f1abec1067973f1",
@@ -88,7 +88,7 @@
     "bytes": 172915,
     "same_as_production": true,
     "included_in_qualification_folder": false,
-    "public_record": "../../current/official-ncaa.csv"
+    "public_record": "owner-board/official-ncaa.csv"
   },
   "postseason-and-upcoming.csv": {
     "sha256": "779db3c82c2660ba87c0d2e0cec5681bef4e946aca6c2e22ae10b5e95dab4776",
@@ -102,7 +102,7 @@
     "bytes": 89335,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "rival-quote-gaps.csv.gz"
+    "public_record": "owner-board/rival-quote-gaps.csv.gz"
   },
   "schedule-sources.json": {
     "sha256": "226718bc722d33d3bc226880c217eb2ec0d54ba3ccf7d9cd21ef20bd7bd277e3",
@@ -116,35 +116,35 @@
     "bytes": 5976,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "score-transport-registration.json"
+    "public_record": "owner-board/score-transport-registration.json"
   },
   "score-transport-results.json": {
     "sha256": "554ef2328d06f6feb2ff44273dc9e22752a6dcc270f499ba4ccd6873d30daefb",
     "bytes": 281503,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "score-transport-results.json"
+    "public_record": "owner-board/score-transport-results.json"
   },
   "season.csv": {
     "sha256": "3aa828e2fac26fccb9a9c0940657180e9c0a052e3a56853e6ce54b5117f4831c",
     "bytes": 443454,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "season.csv"
+    "public_record": "owner-board/season.csv"
   },
   "targets-and-picks.csv.gz": {
     "sha256": "383b5fb54aed71937af22fc48f079573c067e5cb2d7b70aea82678a5fb049374",
     "bytes": 808222,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "targets-and-picks.csv.gz"
+    "public_record": "owner-board/targets-and-picks.csv.gz"
   },
   "texas-tech-utah.json": {
     "sha256": "7f17d4f989fa520f709b44841ff7d766e6c2274796e33bf404cb8835666e773a",
     "bytes": 44829,
     "same_as_production": true,
     "included_in_qualification_folder": false,
-    "public_record": "../../current/texas-tech-utah.json"
+    "public_record": "owner-board/texas-tech-utah.json"
   },
   "transfer-results.json": {
     "sha256": "08d1854108d3dd904ff740f8a1b13e21377c25b8bd9b331cccd986b71f7f9c76",
@@ -158,7 +158,7 @@
     "bytes": 1023,
     "same_as_production": true,
     "included_in_qualification_folder": false,
-    "public_record": "../../current/upcoming.md"
+    "public_record": "owner-board/upcoming.md"
   },
   "v160-fold-receipts.json.gz": {
     "sha256": "727e7058c3c4daa91446e07795fb39da57d617ed91ce269238012b3199742f7b",
@@ -172,7 +172,7 @@
     "bytes": 5526,
     "same_as_production": true,
     "included_in_qualification_folder": false,
-    "public_record": "../../current/v160-forward-freeze.json"
+    "public_record": "owner-board/v160-forward-freeze.json"
   },
   "v160-historical-ranking.csv": {
     "sha256": "1e890e19da223c1df94f34ba4d0b71498df25a0fa0a8d3e7fe35cd6fa1191b7b",
@@ -193,7 +193,7 @@
     "bytes": 707,
     "same_as_production": true,
     "included_in_qualification_folder": false,
-    "public_record": "../../current/v160-science-tests.json"
+    "public_record": "owner-board/v160-science-tests.json"
   },
   "v160-source-coverage.json": {
     "sha256": "3a9ef3ee445cd752a93b354a6b6fd1b2df480932b6b36a86ced3db932def73d2",
@@ -228,69 +228,69 @@
     "bytes": 4489,
     "same_as_production": true,
     "included_in_qualification_folder": false,
-    "public_record": "../../current/v160-validation-registration.json"
+    "public_record": "owner-board/v160-validation-registration.json"
   },
   "v160-validation-scorecards.csv": {
     "sha256": "73805b3fd55e522e64faf71ecad59274670ea5fff149dca61d1362981fc67a9d",
     "bytes": 36862,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "v160-validation-scorecards.csv"
+    "public_record": "owner-board/v160-validation-scorecards.csv"
   },
   "v161-neighbor-scorecards.json": {
     "sha256": "c4209c74fe5c1ef38dabdd58ebc2e76c42c8664b04e8875da98bf3bff1df37e0",
     "bytes": 37545,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "v161-neighbor-scorecards.json"
+    "public_record": "owner-board/v161-neighbor-scorecards.json"
   },
   "v161-transfer-registration.json": {
     "sha256": "b2e7e9110f878aa50ef4f19a79c631e8d6bae2f647645ecc04d0e65614986a1a",
     "bytes": 3357,
     "same_as_production": true,
     "included_in_qualification_folder": false,
-    "public_record": "../../current/v161-transfer-registration.json"
+    "public_record": "owner-board/v161-transfer-registration.json"
   },
   "v161-transfer-scorecards.json": {
     "sha256": "8f63190b552e1b1eebf1829a3333860a6e6a6c0d9bee36e0da460a6b9540b605",
     "bytes": 33363,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "v161-transfer-scorecards.json"
+    "public_record": "owner-board/v161-transfer-scorecards.json"
   },
   "validation-headlines.csv": {
     "sha256": "385d846e705a6eeb2cfd5cf3a55de098c50ac4861bfa4ec82ed1c846057c61a4",
     "bytes": 38313,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "validation-headlines.csv"
+    "public_record": "owner-board/validation-headlines.csv"
   },
   "validation-registration.json": {
     "sha256": "b24decf1601e8fcf77588d31a8c54b7c014ba0dff011f05c5afad1995192d2e6",
     "bytes": 4321,
     "same_as_production": true,
     "included_in_qualification_folder": false,
-    "public_record": "../../current/validation-registration.json"
+    "public_record": "owner-board/validation-registration.json"
   },
   "validation-scorecards.csv": {
     "sha256": "93d199358ad3fcc0d1cb172a7d8b259ab5b7f96e13a5b9cc8faf0b44540edc90",
     "bytes": 137854,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "validation-scorecards.csv"
+    "public_record": "owner-board/validation-scorecards.csv"
   },
   "weekly-choices.csv": {
     "sha256": "cd00c8c9d1af99ec16230563e79ccf8bdf3bc73d57687099b50768a3e9bb0a78",
     "bytes": 24189,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "weekly-choices.csv"
+    "public_record": "owner-board/weekly-choices.csv"
   },
   "weekly-switch-scorecards.json": {
     "sha256": "5cfe23d7b87bf2cf54146545af6ba1e48dd4541b4342873b80c11cbc902e2995",
     "bytes": 71245,
     "same_as_production": false,
     "included_in_qualification_folder": true,
-    "public_record": "weekly-switch-scorecards.json"
+    "public_record": "owner-board/weekly-switch-scorecards.json"
   }
 }
