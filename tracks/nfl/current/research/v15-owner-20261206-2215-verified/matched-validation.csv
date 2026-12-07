@@ -1,0 +1,6 @@
+competition,market,population,policy,graded,correct,wrong,direct,fallback,matched_kalshi_correct,model_only_correct,kalshi_only_correct,accuracy,wilson_95_lower,wilson_95_upper,additional_correct_for_70,proven_best_policy,selection_exposure
+NFL,spread,best observed,NFL team correction,192,106,86,128,64,99,26,19,0.552083,0.481408,0.620715,29,false,Retrospective held-out weeks after 2026 design exposure
+NFL,spread,proven market-wide best,NFL team correction,178,97,81,121,57,91,25,19,0.544944,0.47161,0.616379,28,false,Retrospective held-out weeks after 2026 design exposure
+NFL,total,best observed,Compact NFL portfolio,192,107,85,128,64,101,33,27,0.557292,0.486593,0.625743,28,false,Retrospective held-out weeks after 2026 design exposure
+NFL,total,proven market-wide best,Compact NFL portfolio,175,96,79,118,57,89,32,25,0.548571,0.474587,0.620469,27,false,Retrospective held-out weeks after 2026 design exposure
+NFL,winner,verified winner,NFL team correction,191,132,59,127,64,129,4,1,0.691099,0.622346,0.752318,2,false,Retrospective held-out weeks after 2026 design exposure

@@ -79,3 +79,5 @@ The official NFL schedule was checked at 10:42 p.m. Pacific. Native Kalshi previ
 The owner’s SageMaker Space and durable upload produced the same SHA-256 at 10:57 PM Pacific on December 6. Cold qualification completed 352/352 scientific tasks and verified 2,229 returned files. Warm qualification completed 352/352 and verified 2,231 files. Both reproduced the matched scorecard. The owner controls the main launch.
 
 [Executable hash, qualification runs and verification](release-verification.json)
+
+At 11:08 p.m. Pacific the subsequent owner release passed cold and warm checks in the owner Space. Each completed 352/352 scientific tasks. The reconstructed returns contained 2,232 and 2,234 files, respectively. The four allowable GitHub tables passed the declaration, size, hash and readback checks. The uploaded executable matched the verified bytes in the Space. [Latest qualified executable and verification](../v15-validation/release-verification.json) · [Rolling production publication receipt](../v15-validation/sync-receipt.json)

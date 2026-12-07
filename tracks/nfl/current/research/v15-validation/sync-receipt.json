@@ -1,70 +1,91 @@
 {
-  "schema": "nfl.v15.github-sync/1",
-  "run_id": "20261207T025134Z-71dc7a737b",
+  "schema": "nfl.v15.github-sync/2",
   "owner": "NFL",
-  "owner_manifest_sha256": "5716be329b39d264e1cf485ab940b26c6edeaa543ad1639811ea120e57d9e619",
-  "owner_status": "VERIFIED_PARTIAL_RESUMABLE",
-  "owner_verified_utc": "2026-12-07T03:02:40+00:00",
-  "qualification_only": false,
-  "public_file_count": 32,
-  "public_files": [
-    "all-missing.csv",
-    "basis-missing-games.csv",
-    "basis-season-fixtures.csv",
-    "basis-weekly-picks.csv",
-    "basis-weekly-picks.md",
-    "current-cutoff-board.csv",
-    "extension-decisions-before-settlement.json",
-    "extension-fixtures.csv",
-    "extension-registration.json",
-    "extension-validation-receipt.json",
-    "extension-validation.csv",
-    "fresh-future-previews.csv",
-    "fresh-future-previews.json",
-    "frontier-gaps.csv",
-    "frontier-held-weeks.csv",
-    "frontier-receipt.json",
-    "frontier-trials.csv",
-    "frontier-validation.csv",
-    "frontier-validation.md",
-    "frontier-weekly-choices.csv",
-    "historical-backfill.json",
-    "historical-evidence.json",
-    "historical-fixtures.csv",
-    "history.md",
-    "season-dynamic-validation.csv",
-    "season-targets.csv",
-    "team-validation-receipt.json",
-    "team-validation.csv",
-    "validation-fingerprint.json",
-    "validation-metrics.csv",
-    "validation-weekly.csv",
-    "validation.md"
-  ],
-  "excluded_packaged_public_files": {
-    "frontier-fit-index.json": "fit-task index and recipe-level continuation evidence",
-    "frontier-held-picks.csv": "candidate-level exact forecast vector",
-    "frontier-registration.json": "active recipe, signal and feature definitions",
-    "historical-backfill.csv": "per-game provider price and forecast rows outside the reviewed narrow projection",
-    "team-folds.csv": "fold-level fit fingerprints"
+  "run_id": "20261207T055259Z-56babc3a79",
+  "production_manifest_sha256": "3d7e0dbe31be10919e44620629f8849f3db6c2f7bedd6f4f924afa354db6cdd0",
+  "package_sha256": "694ff9d80c086150b13f216e0c0e2f6195893f443a08ebdf9e52be73013a86c9",
+  "members": 1670,
+  "parts": 1,
+  "member_bytes_basis": "pointer-authenticated ZIP directory and streamed byte count",
+  "sizes_fingerprint": "bcddcef534b2e7a576c83830aab657bbd3910c468c47fb6dc3d2201f1b8f98e2",
+  "source_inputs": {
+    "owner-validation-summary.json": {
+      "bytes": 2816,
+      "sha256": "d85975c0b544bc9d28b8403a466f8b826ff344682efa6f76cca841ac6e61b0cc"
+    },
+    "season-fixtures.csv": {
+      "bytes": 202703,
+      "sha256": "3b49914b248fa70d6dd62c2919e998c39486928016424c66b66e5272a0db757b"
+    },
+    "missing-games.csv": {
+      "bytes": 58471,
+      "sha256": "e9a1eecfbec3ce2d5cab8dc66b41099e0fede99b9e9d45edad251d30efb95f67"
+    },
+    "weekly-picks.csv": {
+      "bytes": 41642,
+      "sha256": "8336124c93c532c73303f366101a87bf0cc4389804114ca30c4b4dba2a3344a7"
+    }
   },
-  "targets": [
+  "source_inventory_items": 78,
+  "target_ids": [
     "V14_T15_WINNER_ALL_VERIFIED_R1",
-    "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
     "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
-    "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
-    "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1"
+    "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+    "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+    "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1"
   ],
-  "priced_board": {
-    "file": "basis-weekly-picks.csv",
-    "latest_source_quote_utc": "2026-12-07T02:31:10.450163+00:00",
-    "publication_utc": "2026-12-07T02:31:35.148658+00:00"
+  "status": "VERIFIED_PRODUCTION_PROJECTION",
+  "branch": "main",
+  "repo": "alvaromendizabal/sports-edge-lab",
+  "qualification_only": false,
+  "owner_verified_utc": "2026-12-07T06:15:09Z",
+  "owner_manifest_sha256": "3d7e0dbe31be10919e44620629f8849f3db6c2f7bedd6f4f924afa354db6cdd0",
+  "production_report": "tracks/nfl/current/research/v15-owner-20261206-2215-verified",
+  "latest_reviewed_board": "tracks/nfl/current/research/v15-validation-20261206-2244",
+  "public_file_count": 4,
+  "public_files": [
+    "matched-validation.csv",
+    "missing-games.csv",
+    "season-fixtures.csv",
+    "weekly-picks.csv"
+  ],
+  "production_outputs": {
+    "matched-validation.csv": {
+      "bytes": 1081,
+      "sha256": "a45f64d5e94a2b4805cc072cccb6603e532d286313f256ebbf4a64a5ee54a52b"
+    },
+    "missing-games.csv": {
+      "bytes": 57232,
+      "sha256": "69393652ad982885a2fd36341d93420e62e4cd889845bcf0f9ef0e1eddd5e9de"
+    },
+    "season-fixtures.csv": {
+      "bytes": 182610,
+      "sha256": "83121e21c04db41aee0c762eef8f9e57132f13fba1fc8029b5931801c22b8e74"
+    },
+    "weekly-picks.csv": {
+      "bytes": 41477,
+      "sha256": "511df748dcca9ac5aa3fbd004ce1c56170f0abf8d89690026dc0bcf815b84339"
+    }
   },
-  "later_fresh_preview": {
-    "file": "fresh-future-previews.csv",
-    "issued_utc": "2026-12-07T03:02:37.909549+00:00",
-    "rows": 45,
-    "priced_rows": 45
+  "current_outputs": {
+    "matched-validation.csv": {
+      "sha256": "a45f64d5e94a2b4805cc072cccb6603e532d286313f256ebbf4a64a5ee54a52b",
+      "bytes": 1081
+    },
+    "missing-games.csv": {
+      "sha256": "69393652ad982885a2fd36341d93420e62e4cd889845bcf0f9ef0e1eddd5e9de",
+      "bytes": 57232
+    },
+    "season-fixtures.csv": {
+      "sha256": "83121e21c04db41aee0c762eef8f9e57132f13fba1fc8029b5931801c22b8e74",
+      "bytes": 182610
+    },
+    "weekly-picks.csv": {
+      "sha256": "dfe29227d5eda8c319313c3daccf1126c0a71d33f6770845b9af7824eb8778f9",
+      "bytes": 38047
+    }
   },
-  "validation_qualification": "Retrospective weekly held-out NFL with known 2026 method-design exposure; independently_locked_two_season=false; prospective_side_at_cutoff_grades=0."
+  "later_verified_native_utc": "2026-12-07T06:44:20.040931+00:00",
+  "weekly_preserved_original_decisions": 36,
+  "weekly_updated_early_previews": 45
 }
