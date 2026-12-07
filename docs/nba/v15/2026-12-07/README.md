@@ -2,7 +2,19 @@
 
 The official 2026–27 season ledger contains **336 finals**. Every final has a settled winner contract and two executable sides on both an observed spread and an observed total at exactly 15 minutes before scheduled tip. All three observed-market comparisons cover the same 336 fixtures. **No policy established 70% on spreads or totals.** The forward board includes 45 fixtures for December 7–14 Pacific. All four games today have all three picks. [Today plus seven days](upcoming.md) · [Following Monday–Sunday](following-week.md)
 
-## Matched results at T−15
+## Highest measured model or challenger
+
+| Market | Model right / graded | Accuracy (95% Wilson interval) | Kalshi right / graded | Model-only / Kalshi-only correct |
+|---|---:|---|---:|---:|
+| Winner | 227/336 | 67.6% (62.4%–72.3%) | 223/336 | 5 / 1 |
+| Spread, best observed line | 186/336 | 55.4% (50.0%–60.6%) | 182/336 | 77 / 73 |
+| Total, best observed line | 180/336 | 53.6% (48.2%–58.8%) | 189/336 | 42 / 51 |
+| Spread, proven best line | 146/257 | 56.8% (50.7%–62.7%) | 146/257 | 56 / 56 |
+| Total, proven best line | 137/248 | 55.2% (49.0%–61.3%) | 138/248 | 54 / 55 |
+
+The table includes the registered base models and the additional NBA and cross-sport challengers on the same settled games. The highest spread result used a last-ten scoring baseline. The observed total used that baseline with a two-point market fallback. Each leader was identified after comparing current-season results. The completed-fixture file preserves the base-grid leaders alongside this expanded comparison. [Each model and control decision, including unproven targets](matched-leading-decisions.csv.gz) · [Frozen prior-season choices](validation.md)
+
+## Registered base-model results at T−15
 
 | Market | Finals | Paired fixtures | Market-wide proof | Unresolved in this population | Graded | Best trained, right / wrong | Accuracy (95% Wilson interval) | Kalshi right / graded | More trained calls needed for 70% |
 |---|---:|---:|---:|---:|---:|---:|---|---|---:|
@@ -12,7 +24,7 @@ The official 2026–27 season ledger contains **336 finals**. Every final has a 
 | Spread, proven best line | 336 | 336 | 257 | 79 | 257 | 144 / 113 | 56.0% (49.9–62.0%) | 146/257 (56.8%) | 36 |
 | Total, proven best line | 336 | 336 | 248 | 88 | 248 | 137 / 111 | 55.2% (49.0–61.3%) | 138/248 (55.6%) | 37 |
 
-The trained column selects the best observed trained policy in the recovered owner's registered comparison on each population. The observed-spread policy supplied 16 model decisions and used its registered Kalshi fallback on 320 games. It gained four calls and lost six against Kalshi. The best fully sport-only fitted spread model scored **173/336**. All 336 fitted winner and total decisions were direct. Those policies gained 26 and 76 calls respectively against the control and lost 29 and 86. [All registered comparisons and issue classes](validation.md) All current-season rankings are selection-exposed.
+The trained column shows the leading trained policy in the base comparison. The expanded weekly challengers are reported below. The observed-spread policy supplied 16 model decisions and used its registered Kalshi fallback on 320 games. It gained four calls and lost six against Kalshi. The best fully sport-only fitted spread model scored **173/336**. All 336 fitted winner and total decisions were direct. Those policies gained 26 and 76 calls respectively against the control and lost 29 and 86. [All registered comparisons and issue classes](validation.md) All current-season rankings are selection-exposed.
 
 The fixed control chose the side with the shorter gross purchase payout on the identical contract and native NO on a tie. It needed 54 more correct observed spread calls and 47 more correct observed total calls to reach 70%. The market-wide proven populations are subsets of the observed populations. A rival with an unresolved quote can prevent proof even when both asks on the selected contract are known. [Every completed fixture](completed-fixtures.csv) · [Full 1,231-fixture season ledger](full-season-fixtures.csv) · [Matched scorecards and fallback counts](scorecard.csv) · [Target ledger with individual missing quotes and rival tickers, compressed CSV](target-ledger.csv.gz)
 
@@ -42,16 +54,26 @@ The cutoff books supplied exact paired asks on **6,617 of 11,088 spread contract
 
 The December 7–14 board has **44 named winner forecasts and one NBA Cup final awaiting its teams**. All four games today have three picks. Across the eight dates, 24 fixtures have an executable winner pair and six have an executable spread and total. Each remaining row identifies its missing input. The following week has 55 team-winner forecasts and no executable native pairs.
 
-The board was issued at **1:00:34 p.m. Pacific**. Kalshi recorded the winner quotes at 1:00:25, spreads at 1:00:20 and totals at 1:00:32. Miami moved from +1.5 in the 12:58 owner run to +2.5 at 52¢. Charlotte +6.5 moved from 52¢ to 51¢. The original picks and prices remain in the issue history. The paired-score model that produced these probabilities has zero settled original issues on the current-season scorecard. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Earlier as-issued boards](pregame-history/README.md) · [Following week](following-week.md)
+The board was issued at **1:09:53 p.m. Pacific**. Kalshi recorded winner quotes at 1:09:49, spreads at 1:09:51 and totals at 1:09:37. Of the 36 selections on the 1:00 board, 35 kept the same contract and side. Miami’s selected spread moved from +2.5 at 52¢ to +1.5 at 48¢. Across the eight dates, 11 quoted price pairs changed. The paired-score model that produced these probabilities has zero settled original issues on the current-season scorecard. [All eight Pacific dates](upcoming.md) · [Quotes, prices, model clocks and issue times](upcoming-markets.csv) · [Official and native source receipts](pregame-observations.json) · [Earlier as-issued boards](pregame-history/README.md) · [Following week](following-week.md)
 
-## Owner release
+## Owner release and progress
 
-The replacement passed two full 336-game runs on the owner Space. The cold start evaluated all 15 transfer tasks. The warm start reused all 336 fixture tasks and all 15 transfer tasks and reproduced the same 18,869 decisions. A separate three-game interruption resumed from its checkpoint. All three tests reconstructed 57 files and reached stage 5 of 5. Seven fixed-clock checks passed. [Qualification and hashes](release-qualification.json) · [Pregame archive replay](package-checks.json) · [Registered research checks](transfer-batch-checks.json)
+The 12:58 p.m. production return completed all 336 finals and reported zero failed, blocked or deferred fixture scans. Its 25.7-second log showed the start of repricing at 0/1,680 and then advanced to the next stage. The replacement prints the five-stage plan on startup, numbers all 17 substages, and counts fixtures, market observations, validation decisions, weekly fits and files as the work happens. Each counter names its unit and remaining work. The ETA uses the pace of the current activity. The owner prints the scores and today's picks after publication. [Complete qualification terminal transcript](qualification-terminal.txt) · [Archive replay of all 36 current picks](package-checks.json)
 
-The owner now prints the matched scores, research results, today's picks and the verified return location. Its eight-day CSV includes the missing input for each unavailable market. Three native series requests covered the full board during the archive replay. The publisher recovers genuine earlier issues and keeps their quote, issue and durable commitment times. It distinguishes a graded original call from a retrospective replay. The owner terminal writes the Markdown and CSVs to the verified return. This dated GitHub report was published separately.
+| Stage | Substages | Counts reported |
+|---|---:|---|
+| 1. Recover owner and issue picks | 6 | Verified assets, source objects, official schedule and pregame markets |
+| 2. Build exact T−15 ledgers | 3 | Fixture scans, verified prior declarations and market evidence |
+| 3. Reprice and validate | 3 | Original issues, sealed target rows, policy decisions and matched populations |
+| 4. Test challengers and prepare reports | 2 | Completed transfer tasks, new and reused weekly fits, reported decisions |
+| 5. Archive and verify | 3 | Archived source objects, reconstructed return files and verified manifest |
 
-The operator launches the prepared release with the following command.
+On the owner Space, the full cold and warm tests each covered 336/336 finals and verified 61/61 return files. The cold run computed 178 weekly fits. The warm run reused every fixture, all 30 transfer tasks and all 178 fits. Each produced 24,024 decisions in 73 comparisons. The independent seven-fixture test stopped at 4/7, displayed three remaining, and resumed with four reused and three new. The JSON compatibility test and seven fixed-clock checks passed. The complete timestamped progress journal is saved locally and verified against its S3 copy. [Signed release hashes and qualification](release-qualification.json) · [Weekly fit validation](weekly-logit.md)
+
+The owner launches the versioned file on the Space. Both checksum checks print their result. The default opens the readable terminal display. Automated consumers can append `--log-format json`.
 
 ```bash
-cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' d7e2f9010abf7513ed573f49bc13231a9d402a7a717f75a4cb43a1ed7da12ced RUN_CURRENT_V15.sh | sha256sum --check --status - && ./RUN_CURRENT_V15.sh
+cd /home/sagemaker-user/sports-edge-lab-work/nba/tools/v15 && printf '%s  %s\n' 936f4aa44ebe1653de65bf8c92ac086524f1e72e52ee5f7bbb9d12b2f5a22eac RUN_NBA_V15_78a294cc8644.sh | sha256sum --check --strict - && ./RUN_NBA_V15_78a294cc8644.sh
 ```
+
+The launcher saves the Markdown scorecard, source gaps, issue history and CSVs in the verified owner return. The dated GitHub report is published separately.

@@ -21,3 +21,5 @@ The two earlier seasons use held-out game predictions. Their equal-weight winner
 The challenger recorded 5,155 held contract decisions across seasons and overlapping evidence levels, using 178 weekly fits and the registered fallback. The earlier owner return's 54,598 base policy rows and 18,869 transfer decisions reproduced. A warm run reused all 178 weekly fits. Moving one game's settlement clock to a later season changed later eligible fits and preserved every decision frozen before that settlement.
 
 [Registration](weekly-logit-registration.json) · [All annual outcomes, direct coverage and uncertainty](weekly-logit-validation.csv) · [Weekly training clocks and fit receipts](weekly-logit-fit-receipts.csv) · [Replay checks](weekly-logit-proof.json)
+
+The independent SageMaker replay agreed on all 24,024 decision keys, sides and outcomes. Of the weekly YES probabilities, 561 differed by at most 0.0000000000000002 between environments. The full-precision fit hashes therefore differ for some records.

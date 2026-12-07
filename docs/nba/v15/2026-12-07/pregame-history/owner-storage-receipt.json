@@ -61,6 +61,18 @@
       "manifest_sha256": "94ba3908ff6b8f0ee857ac931f4549467c52075b53c767b383b2ac2e4749515a",
       "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",
       "production_pointer_sha256_after": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25"
+    },
+    {
+      "version": "21:09 public snapshot",
+      "board_generated_utc": "2026-12-07T21:09:53.328896Z",
+      "source": "verified official and native receipts, recorded selection terms and as-issued clocks",
+      "source_calculation_package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+      "server_last_modified_utc": "2026-12-07T21:10:37Z",
+      "committed_upper_bound_utc": "2026-12-07T21:10:38Z",
+      "verified_files": 12,
+      "manifest_sha256": "9bb7830369284e85e6957d22018048ac26a1b02f2f333ffb0fc5b595c6936c66",
+      "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",
+      "production_pointer_sha256_after": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25"
     }
   ],
   "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",

@@ -2,7 +2,7 @@
 
 55 official fixtures. 55 team-winner forecasts. Native contracts with issued picks include 0 winners, 0 spreads and 0 totals. Times are Pacific unless marked UTC.
 
-Board generated 2026-12-07T21:00:34.597908+00:00. Native quotes observed at winner 21:00:25 UTC, spread 21:00:20 UTC, total 21:00:32 UTC. Each spread and total maximizes the smaller reciprocal ask payout among the observed executable pairs.
+Board generated 2026-12-07T21:09:53.328896+00:00. Native quotes observed at winner 21:09:49 UTC, spread 21:09:51 UTC, total 21:09:37 UTC. Each spread and total maximizes the smaller reciprocal ask payout among the observed executable pairs.
 
 [Fixture rows and clocks](following-week.csv) · [Contract identities, prices, controls and forecast clocks](following-week-markets.csv)
 

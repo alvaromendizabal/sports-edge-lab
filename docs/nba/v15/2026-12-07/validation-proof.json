@@ -68,11 +68,11 @@
     "elapsed_seconds": 25.701
   },
   "latest_fixture_check": {
-    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207210026",
-    "observed_utc": "2026-12-07T21:00:32.751201+00:00",
-    "request_start_utc": "2026-12-07T21:00:26.909678+00:00",
-    "http_date": "Mon, 07 Dec 2026 21:00:32 GMT",
-    "sha256": "5add065beb46c4cedad81b5b224cb93cebcb1c299d2ba6c2555ba3ac50122648"
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207210946",
+    "observed_utc": "2026-12-07T21:09:52.138270+00:00",
+    "request_start_utc": "2026-12-07T21:09:46.875283+00:00",
+    "http_date": "Mon, 07 Dec 2026 21:09:51 GMT",
+    "sha256": "5acbe587c1583d994105e1a06c2ee4a37a691082ad099a92de28f7c8479fa823"
   },
   "production_return_2035": {
     "run_id": "20261207T203512.388595Z-1e41ee",

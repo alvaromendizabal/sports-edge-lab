@@ -7,7 +7,8 @@
 | 20:41 UTC refresh | [Board](2041z/upcoming.md) · [Markets](2041z/upcoming-markets.csv) | [Board](2041z/following-week.md) · [Markets](2041z/following-week-markets.csv) |
 | 20:51 UTC refresh | [Board](2051z/upcoming.md) · [Markets](2051z/upcoming-markets.csv) | [Board](2051z/following-week.md) · [Markets](2051z/following-week-markets.csv) |
 | 20:58 UTC owner run | [Fixtures](2058z/upcoming.csv) · [Markets](2058z/upcoming-markets.csv) | [Fixtures](2058z/following-week.csv) · [Markets](2058z/following-week-markets.csv) |
-| 21:00 UTC refresh | [Board](../upcoming.md) · [Markets](../upcoming-markets.csv) | [Board](../following-week.md) · [Markets](../following-week-markets.csv) |
+| 21:00 UTC refresh | [Board](2100z/upcoming.md) · [Markets](2100z/upcoming-markets.csv) | [Board](2100z/following-week.md) · [Markets](2100z/following-week-markets.csv) |
+| 21:09 UTC refresh | [Board](../upcoming.md) · [Markets](../upcoming-markets.csv) | [Board](../following-week.md) · [Markets](../following-week-markets.csv) |
 
 Each market retains its observed quote, issue time and as-issued pick. The rows cover the upcoming slate and carry no historical T−15 grade.
 

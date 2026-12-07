@@ -1,0 +1,37 @@
+{
+  "official_schedule": {
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207210026",
+    "observed_utc": "2026-12-07T21:00:32.751201+00:00",
+    "request_start_utc": "2026-12-07T21:00:26.909678+00:00",
+    "http_date": "Mon, 07 Dec 2026 21:00:32 GMT",
+    "sha256": "5add065beb46c4cedad81b5b224cb93cebcb1c299d2ba6c2555ba3ac50122648"
+  },
+  "native_series": {
+    "winner": {
+      "server_date": "Mon, 07 Dec 2026 21:00:25 GMT",
+      "retrieved_at_utc": "2026-12-07T21:00:33.414548+00:00",
+      "sha256": "4b40623cdd0dff97d9bb8987d6089ff628da897e0874f47ba2ec4ff2dc25e419",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAGAME&status=open&limit=1000"
+    },
+    "spread": {
+      "server_date": "Mon, 07 Dec 2026 21:00:20 GMT",
+      "retrieved_at_utc": "2026-12-07T21:00:33.580031+00:00",
+      "sha256": "2cfff9ec9485cd6c538144cb0d7aea57cd99f0113b352b411e96f509cdd8494f",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBASPREAD&status=open&limit=1000"
+    },
+    "total": {
+      "server_date": "Mon, 07 Dec 2026 21:00:32 GMT",
+      "retrieved_at_utc": "2026-12-07T21:00:33.533187+00:00",
+      "sha256": "c8b77c64cd1a5def652676dd7ae180ba9211ae734fd779092dab549a633c6277",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTAL&status=open&limit=1000"
+    }
+  },
+  "observed_open_counts": {
+    "winner": 48,
+    "spread": 198,
+    "total": 174
+  },
+  "all_pages_exhausted": true,
+  "source_policy": "Package 655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84. Existing signed score-law probability first; otherwise registered paired-score recipe using 336 earlier NBA official finals and the newest eligible score preview. Native selection precedes forecast and uses independent exact payout ranks. Home YES preferred for winner. Prices in dollars per contract before fees. Forecast and side issue clocks are distinct from publication and historical T-15.",
+  "board_generated_utc": "2026-12-07T21:00:34.597908+00:00"
+}
