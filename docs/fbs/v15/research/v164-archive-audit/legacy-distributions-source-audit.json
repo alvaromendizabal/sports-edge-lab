@@ -1,0 +1,39 @@
+{
+  "signed_2026_prediction_artifacts": 2700,
+  "unique_file_fit_bindings": 2700,
+  "bytes_checked": 1226752610,
+  "per_release_prediction_artifacts": {
+    "v118": 1541,
+    "v126": 119,
+    "v136": 110,
+    "v130": 244,
+    "v121": 358,
+    "v125": 112,
+    "v124": 216
+  },
+  "counts_by_status": {
+    "graded": 2700
+  },
+  "prediction_rows_scanned": 8381404,
+  "model_variants_across_checked_artifacts": 9216,
+  "groups_with_pregame_time_evidence": 23040,
+  "direct_pregame_target_decisions": 899869,
+  "direct_timing_unverified_decisions": 16673656,
+  "private_full_scorecard_sha256": "c7b65b6f3f8c9fad62d2d4238fc459f1b166df0e9ae8fcef1ac71eda296b0177",
+  "policy": "A sealed native contract and verified held season are required. The directly time-qualified group needs archived source possession or a completed prediction and persisted checkpoint before cutoff. Later historical reconstructions without a verified source clock keep a separate diagnostic class. A fixed V163 ridge prediction fills missing forecasts in each result explicitly labelled with fallback. Distinct experiments can contribute the same fixture. Target-specific pregame issues remain zero.",
+  "private_archive": "631765ba393258526c04401e3e4957d28584049599fd5b006185d711d10c7038",
+  "independent_sparse_sum_validation": {
+    "independent_native_decisions": 5601,
+    "by_release": {
+      "v118": 1133,
+      "v121": 664,
+      "v124": 952,
+      "v125": 684,
+      "v126": 750,
+      "v130": 773,
+      "v136": 645
+    },
+    "source_files_checked": 28,
+    "half_probability_roundoff_cases": 0
+  }
+}
