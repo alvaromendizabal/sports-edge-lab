@@ -1,100 +1,100 @@
-cohort,market,policy,accuracy,additional_correct_for_70_fixed_denominator,control_only_correct,correct,direct,eligible_settled,fallback,graded,matched_control,matched_control_correct,matched_model_correct,missing,model_only_correct,wrong,wilson_95_low,wilson_95_high,both_right,both_wrong
-all policies with decisions on same game,spread_certified,T15_shorter_native,0.556818,13,0,49,88,88,0,88,88,49,49,0,0,39,0.452818,0.656065,49,39
-all policies with decisions on same game,spread_certified,earlier_date_score_shrink10,0.602273,9,21,53,88,88,0,88,88,49,53,0,25,35,0.497807,0.698183,28,14
-all policies with decisions on same game,spread_certified,earlier_date_score_shrink2,0.602273,9,20,53,88,88,0,88,88,49,53,0,24,35,0.497807,0.698183,29,15
-all policies with decisions on same game,spread_certified,earlier_date_score_shrink5,0.602273,9,20,53,88,88,0,88,88,49,53,0,24,35,0.497807,0.698183,29,15
-all policies with decisions on same game,spread_certified,issued_else_market,0.556818,13,17,49,88,88,0,88,88,49,49,0,17,39,0.452818,0.656065,32,22
-all policies with decisions on same game,spread_certified,reverse_score5_total_else_market,0.602273,9,20,53,88,88,0,88,88,49,53,0,24,35,0.497807,0.698183,29,15
-all policies with decisions on same game,spread_certified,score5_else_market,0.602273,9,20,53,88,88,0,88,88,49,53,0,24,35,0.497807,0.698183,29,15
-all policies with decisions on same game,spread_certified,score5_plus_market_close,0.579545,11,17,51,71,88,17,88,88,49,51,0,19,37,0.475208,0.677229,32,20
-all policies with decisions on same game,spread_certified,timely_saved_points,0.556818,13,17,49,88,88,0,88,88,49,49,0,17,39,0.452818,0.656065,32,22
-all policies with decisions on same game,spread_observed,T15_shorter_native,0.565891,18,0,73,129,129,0,129,129,73,73,0,0,56,0.47968,0.648292,73,56
-all policies with decisions on same game,spread_observed,earlier_date_score_shrink10,0.573643,17,33,74,129,129,0,129,129,73,74,0,34,55,0.487388,0.655639,40,22
-all policies with decisions on same game,spread_observed,earlier_date_score_shrink2,0.565891,18,33,73,129,129,0,129,129,73,73,0,33,56,0.47968,0.648292,40,23
-all policies with decisions on same game,spread_observed,earlier_date_score_shrink5,0.573643,17,32,74,129,129,0,129,129,73,74,0,33,55,0.487388,0.655639,41,23
-all policies with decisions on same game,spread_observed,issued_else_market,0.573643,17,24,74,129,129,0,129,129,73,74,0,25,55,0.487388,0.655639,49,31
-all policies with decisions on same game,spread_observed,reverse_score5_total_else_market,0.573643,17,32,74,129,129,0,129,129,73,74,0,33,55,0.487388,0.655639,41,23
-all policies with decisions on same game,spread_observed,score5_else_market,0.573643,17,32,74,129,129,0,129,129,73,74,0,33,55,0.487388,0.655639,41,23
-all policies with decisions on same game,spread_observed,score5_plus_market_close,0.565891,18,28,73,110,129,19,129,129,73,73,0,28,56,0.47968,0.648292,45,28
-all policies with decisions on same game,spread_observed,timely_saved_points,0.573643,17,24,74,129,129,0,129,129,73,74,0,25,55,0.487388,0.655639,49,31
-all policies with decisions on same game,total_certified,T15_shorter_native,0.64,2,0,16,25,25,0,25,25,16,16,0,0,9,0.445185,0.797521,16,9
-all policies with decisions on same game,total_certified,earlier_date_score_shrink10,0.48,6,8,12,25,25,0,25,25,16,12,0,4,13,0.300313,0.665015,8,5
-all policies with decisions on same game,total_certified,earlier_date_score_shrink2,0.4,8,9,10,25,25,0,25,25,16,10,0,3,15,0.234033,0.592605,7,6
-all policies with decisions on same game,total_certified,earlier_date_score_shrink5,0.48,6,8,12,25,25,0,25,25,16,12,0,4,13,0.300313,0.665015,8,5
-all policies with decisions on same game,total_certified,issued_else_market,0.4,8,11,10,25,25,0,25,25,16,10,0,5,15,0.234033,0.592605,5,4
-all policies with decisions on same game,total_certified,reverse_score5_total_else_market,0.52,5,8,13,25,25,0,25,25,16,13,0,5,12,0.334985,0.699687,8,4
-all policies with decisions on same game,total_certified,score5_else_market,0.48,6,8,12,25,25,0,25,25,16,12,0,4,13,0.300313,0.665015,8,5
-all policies with decisions on same game,total_certified,score5_plus_market_close,0.48,6,7,12,20,25,5,25,25,16,12,0,3,13,0.300313,0.665015,9,6
-all policies with decisions on same game,total_certified,timely_saved_points,0.4,8,11,10,25,25,0,25,25,16,10,0,5,15,0.234033,0.592605,5,4
-all policies with decisions on same game,total_observed,T15_shorter_native,0.523077,23,0,68,130,130,0,130,130,68,68,0,0,62,0.437795,0.607035,68,62
-all policies with decisions on same game,total_observed,earlier_date_score_shrink10,0.5,26,28,65,130,130,0,130,130,68,65,0,25,65,0.415292,0.584708,40,37
-all policies with decisions on same game,total_observed,earlier_date_score_shrink2,0.484615,28,29,63,130,130,0,130,130,68,63,0,24,67,0.400388,0.569726,39,38
-all policies with decisions on same game,total_observed,earlier_date_score_shrink5,0.484615,28,28,63,130,130,0,130,130,68,63,0,23,67,0.400388,0.569726,40,39
-all policies with decisions on same game,total_observed,issued_else_market,0.415385,37,38,54,130,130,0,130,130,68,54,0,24,76,0.334292,0.501334,30,38
-all policies with decisions on same game,total_observed,reverse_score5_total_else_market,0.515385,24,40,67,130,130,0,130,130,68,67,0,39,63,0.430274,0.599612,28,23
-all policies with decisions on same game,total_observed,score5_else_market,0.484615,28,28,63,130,130,0,130,130,68,63,0,23,67,0.400388,0.569726,40,39
-all policies with decisions on same game,total_observed,score5_plus_market_close,0.476923,29,22,62,97,130,33,130,130,68,62,0,16,68,0.392965,0.562205,46,46
-all policies with decisions on same game,total_observed,timely_saved_points,0.415385,37,38,54,130,130,0,130,130,68,54,0,24,76,0.334292,0.501334,30,38
-all policies with decisions on same game,winner_verified,T15_shorter_native,0.728155,0,0,75,103,103,0,103,103,75,75,0,0,28,0.635191,0.804713,75,28
-all policies with decisions on same game,winner_verified,earlier_date_score_shrink10,0.660194,5,15,68,103,103,0,103,103,75,68,0,8,35,0.564439,0.74443,60,20
-all policies with decisions on same game,winner_verified,earlier_date_score_shrink2,0.669903,4,14,69,103,103,0,103,103,75,69,0,8,34,0.574418,0.75317,61,20
-all policies with decisions on same game,winner_verified,earlier_date_score_shrink5,0.669903,4,14,69,103,103,0,103,103,75,69,0,8,34,0.574418,0.75317,61,20
-all policies with decisions on same game,winner_verified,issued_else_market,0.669903,4,12,69,103,103,0,103,103,75,69,0,6,34,0.574418,0.75317,63,22
-all policies with decisions on same game,winner_verified,reverse_score5_total_else_market,0.669903,4,14,69,103,103,0,103,103,75,69,0,8,34,0.574418,0.75317,61,20
-all policies with decisions on same game,winner_verified,score5_else_market,0.669903,4,14,69,103,103,0,103,103,75,69,0,8,34,0.574418,0.75317,61,20
-all policies with decisions on same game,winner_verified,score5_plus_market_close,0.669903,4,14,69,103,103,0,103,103,75,69,0,8,34,0.574418,0.75317,61,20
-all policies with decisions on same game,winner_verified,timely_saved_points,0.669903,4,12,69,103,103,0,103,103,75,69,0,6,34,0.574418,0.75317,63,22
-"same fixture has three native settlements, certified",spread,T15_shorter_native,0.5,8,0,20,40,40,0,40,40,20,20,0,0,20,0.351995,0.648005,20,20
-"same fixture has three native settlements, certified",spread,earlier_date_score_shrink10,0.475,9,11,19,40,40,0,40,40,20,19,0,10,21,0.329355,0.625026,9,10
-"same fixture has three native settlements, certified",spread,earlier_date_score_shrink2,0.475,9,11,19,40,40,0,40,40,20,19,0,10,21,0.329355,0.625026,9,10
-"same fixture has three native settlements, certified",spread,earlier_date_score_shrink5,0.475,9,11,19,40,40,0,40,40,20,19,0,10,21,0.329355,0.625026,9,10
-"same fixture has three native settlements, certified",spread,issued_else_market,0.55,6,4,22,20,40,20,40,40,20,22,0,6,18,0.398291,0.692947,16,14
-"same fixture has three native settlements, certified",spread,reverse_score5_total_else_market,0.475,9,11,19,40,40,0,40,40,20,19,0,10,21,0.329355,0.625026,9,10
-"same fixture has three native settlements, certified",spread,score5_else_market,0.475,9,11,19,40,40,0,40,40,20,19,0,10,21,0.329355,0.625026,9,10
-"same fixture has three native settlements, certified",spread,score5_plus_market_close,0.475,9,9,19,31,40,9,40,40,20,19,0,8,21,0.329355,0.625026,11,12
-"same fixture has three native settlements, certified",spread,timely_saved_points,0.55,3,4,11,20,40,0,20,20,9,11,20,6,9,0.342085,0.741802,5,5
-"same fixture has three native settlements, certified",total,T15_shorter_native,0.6,4,0,24,40,40,0,40,40,24,24,0,0,16,0.445959,0.736517,24,16
-"same fixture has three native settlements, certified",total,earlier_date_score_shrink10,0.55,6,11,22,40,40,0,40,40,24,22,0,9,18,0.398291,0.692947,13,7
-"same fixture has three native settlements, certified",total,earlier_date_score_shrink2,0.475,9,13,19,40,40,0,40,40,24,19,0,8,21,0.329355,0.625026,11,8
-"same fixture has three native settlements, certified",total,earlier_date_score_shrink5,0.575,5,11,23,40,40,0,40,40,24,23,0,10,17,0.421951,0.714906,13,6
-"same fixture has three native settlements, certified",total,issued_else_market,0.475,9,10,19,20,40,20,40,40,24,19,0,5,21,0.329355,0.625026,14,11
-"same fixture has three native settlements, certified",total,reverse_score5_total_else_market,0.425,11,13,17,40,40,0,40,40,24,17,0,6,23,0.285094,0.578049,11,10
-"same fixture has three native settlements, certified",total,score5_else_market,0.575,5,11,23,40,40,0,40,40,24,23,0,10,17,0.421951,0.714906,13,6
-"same fixture has three native settlements, certified",total,score5_plus_market_close,0.55,6,8,22,29,40,11,40,40,24,22,0,6,18,0.398291,0.692947,16,10
-"same fixture has three native settlements, certified",total,timely_saved_points,0.4,6,10,8,20,40,0,20,20,13,8,20,5,12,0.218807,0.613418,3,2
-"same fixture has three native settlements, certified",winner,T15_shorter_native,0.676471,1,0,23,34,40,0,34,34,23,23,6,0,11,0.508429,0.808684,23,11
-"same fixture has three native settlements, certified",winner,earlier_date_score_shrink10,0.7,0,3,28,40,40,0,40,34,23,22,0,2,12,0.5457,0.819252,20,9
-"same fixture has three native settlements, certified",winner,earlier_date_score_shrink2,0.675,1,4,27,40,40,0,40,34,23,21,0,2,13,0.520177,0.799155,19,9
-"same fixture has three native settlements, certified",winner,earlier_date_score_shrink5,0.7,0,3,28,40,40,0,40,34,23,22,0,2,12,0.5457,0.819252,20,9
-"same fixture has three native settlements, certified",winner,issued_else_market,0.714286,0,0,25,20,40,15,35,34,23,24,5,1,10,0.549451,0.836735,23,10
-"same fixture has three native settlements, certified",winner,reverse_score5_total_else_market,0.7,0,3,28,40,40,0,40,34,23,22,0,2,12,0.5457,0.819252,20,9
-"same fixture has three native settlements, certified",winner,score5_else_market,0.7,0,3,28,40,40,0,40,34,23,22,0,2,12,0.5457,0.819252,20,9
-"same fixture has three native settlements, certified",winner,score5_plus_market_close,0.7,0,3,28,40,40,0,40,34,23,22,0,2,12,0.5457,0.819252,20,9
-"same fixture has three native settlements, certified",winner,timely_saved_points,0.75,0,0,15,20,40,0,20,19,13,14,20,1,5,0.531299,0.888138,13,5
-"same fixture has three native settlements, observed",spread,T15_shorter_native,0.543253,46,0,157,289,289,0,289,289,157,157,0,0,132,0.48563,0.59974,157,132
-"same fixture has three native settlements, observed",spread,earlier_date_score_shrink10,0.50519,57,77,146,289,289,0,289,289,157,146,0,66,143,0.447859,0.562386,80,66
-"same fixture has three native settlements, observed",spread,earlier_date_score_shrink2,0.529412,50,74,153,289,289,0,289,289,157,153,0,70,136,0.471857,0.586195,83,62
-"same fixture has three native settlements, observed",spread,earlier_date_score_shrink5,0.529412,50,71,153,289,289,0,289,289,157,153,0,67,136,0.471857,0.586195,86,65
-"same fixture has three native settlements, observed",spread,issued_else_market,0.546713,45,24,158,127,289,162,289,289,157,158,0,25,131,0.489081,0.60312,133,107
-"same fixture has three native settlements, observed",spread,reverse_score5_total_else_market,0.529412,50,71,153,289,289,0,289,289,157,153,0,67,136,0.471857,0.586195,86,65
-"same fixture has three native settlements, observed",spread,score5_else_market,0.529412,50,71,153,289,289,0,289,289,157,153,0,67,136,0.471857,0.586195,86,65
-"same fixture has three native settlements, observed",spread,score5_plus_market_close,0.525952,51,62,152,241,289,48,289,289,157,152,0,57,137,0.468421,0.582802,95,75
-"same fixture has three native settlements, observed",spread,timely_saved_points,0.566929,17,24,72,127,289,0,127,127,71,72,162,25,55,0.480039,0.649889,47,31
-"same fixture has three native settlements, observed",total,T15_shorter_native,0.564014,40,0,163,289,289,0,289,289,163,163,0,0,126,0.506373,0.619976,163,126
-"same fixture has three native settlements, observed",total,earlier_date_score_shrink10,0.512111,55,69,148,289,289,0,289,289,163,148,0,54,141,0.454702,0.569202,94,72
-"same fixture has three native settlements, observed",total,earlier_date_score_shrink2,0.50173,58,70,145,289,289,0,289,289,163,145,0,52,144,0.444441,0.558974,93,74
-"same fixture has three native settlements, observed",total,earlier_date_score_shrink5,0.508651,56,69,147,289,289,0,289,289,163,147,0,53,142,0.451279,0.565795,94,73
-"same fixture has three native settlements, observed",total,issued_else_market,0.515571,54,37,149,127,289,162,289,289,163,149,0,23,140,0.458127,0.572606,126,103
-"same fixture has three native settlements, observed",total,reverse_score5_total_else_market,0.491349,61,94,142,289,289,0,289,289,163,142,0,73,147,0.434205,0.548721,69,53
-"same fixture has three native settlements, observed",total,score5_else_market,0.508651,56,69,147,289,289,0,289,289,163,147,0,53,142,0.451279,0.565795,94,73
-"same fixture has three native settlements, observed",total,score5_plus_market_close,0.515571,54,52,149,221,289,68,289,289,163,149,0,38,140,0.458127,0.572606,111,88
-"same fixture has three native settlements, observed",total,timely_saved_points,0.409449,37,37,52,127,289,0,127,127,66,52,162,23,75,0.327809,0.496406,29,38
-"same fixture has three native settlements, observed",winner,T15_shorter_native,0.703704,0,0,152,216,289,0,216,216,152,152,73,0,64,0.639679,0.760609,152,64
-"same fixture has three native settlements, observed",winner,earlier_date_score_shrink10,0.705882,0,26,204,289,289,0,289,216,152,142,0,16,85,0.650925,0.755438,126,48
-"same fixture has three native settlements, observed",winner,earlier_date_score_shrink2,0.702422,0,26,203,289,289,0,289,216,152,142,0,16,86,0.647336,0.752198,126,48
-"same fixture has three native settlements, observed",winner,earlier_date_score_shrink5,0.709343,0,25,205,289,289,0,289,216,152,143,0,16,84,0.654518,0.758675,127,48
-"same fixture has three native settlements, observed",winner,issued_else_market,0.690083,3,11,167,127,289,115,242,216,152,147,47,6,75,0.629227,0.744998,141,58
-"same fixture has three native settlements, observed",winner,reverse_score5_total_else_market,0.709343,0,25,205,289,289,0,289,216,152,143,0,16,84,0.654518,0.758675,127,48
-"same fixture has three native settlements, observed",winner,score5_else_market,0.709343,0,25,205,289,289,0,289,216,152,143,0,16,84,0.654518,0.758675,127,48
-"same fixture has three native settlements, observed",winner,score5_plus_market_close,0.709343,0,25,205,289,289,0,289,216,152,143,0,16,84,0.654518,0.758675,127,48
-"same fixture has three native settlements, observed",winner,timely_saved_points,0.692913,1,11,88,127,289,0,127,101,73,68,162,6,39,0.608007,0.766492,62,22
+comparison,evidence,market,policy,accuracy,additional_correct_for_70_fixed_denominator,control_only_correct,correct,direct,eligible_settled,fallback,graded,matched_control,matched_control_correct,matched_model_correct,missing,model_only_correct,wilson95,wrong
+matched_three_market,certified,spread,T15_shorter_native,0.5,10,0,24,48,48,0,48,48,24,24,0,0,"[0.363893, 0.636107]",24
+matched_three_market,certified,spread,earlier_date_score_shrink10,0.458333,12,14,22,48,48,0,48,48,24,22,0,12,"[0.325752, 0.597089]",26
+matched_three_market,certified,spread,earlier_date_score_shrink2,0.4375,13,14,21,48,48,0,48,48,24,21,0,11,"[0.307013, 0.57725]",27
+matched_three_market,certified,spread,earlier_date_score_shrink5,0.458333,12,14,22,48,48,0,48,48,24,22,0,12,"[0.325752, 0.597089]",26
+matched_three_market,certified,spread,issued_else_market,0.541667,8,5,26,28,48,20,48,48,24,26,0,7,"[0.402911, 0.674248]",22
+matched_three_market,certified,spread,reverse_score5_total_else_market,0.458333,12,14,22,48,48,0,48,48,24,22,0,12,"[0.325752, 0.597089]",26
+matched_three_market,certified,spread,score5_else_market,0.458333,12,14,22,48,48,0,48,48,24,22,0,12,"[0.325752, 0.597089]",26
+matched_three_market,certified,spread,score5_plus_market_close,0.4375,13,12,21,38,48,10,48,48,24,21,0,9,"[0.307013, 0.57725]",27
+matched_three_market,certified,spread,timely_saved_points,0.535714,5,5,15,28,48,0,28,28,13,15,20,7,"[0.358127, 0.704684]",13
+matched_three_market,certified,total,T15_shorter_native,0.583333,6,0,28,48,48,0,48,48,28,28,0,0,"[0.442813, 0.711503]",20
+matched_three_market,certified,total,earlier_date_score_shrink10,0.541667,8,13,26,48,48,0,48,48,28,26,0,11,"[0.402911, 0.674248]",22
+matched_three_market,certified,total,earlier_date_score_shrink2,0.458333,12,15,22,48,48,0,48,48,28,22,0,9,"[0.325752, 0.597089]",26
+matched_three_market,certified,total,earlier_date_score_shrink5,0.541667,8,13,26,48,48,0,48,48,28,26,0,11,"[0.402911, 0.674248]",22
+matched_three_market,certified,total,issued_else_market,0.458333,12,13,22,28,48,20,48,48,28,22,0,7,"[0.325752, 0.597089]",26
+matched_three_market,certified,total,reverse_score5_total_else_market,0.458333,12,15,22,48,48,0,48,48,28,22,0,9,"[0.325752, 0.597089]",26
+matched_three_market,certified,total,score5_else_market,0.541667,8,13,26,48,48,0,48,48,28,26,0,11,"[0.402911, 0.674248]",22
+matched_three_market,certified,total,score5_plus_market_close,0.520833,9,10,25,35,48,13,48,48,28,25,0,7,"[0.383292, 0.655287]",23
+matched_three_market,certified,total,timely_saved_points,0.392857,9,13,11,28,48,0,28,28,17,11,20,7,"[0.235657, 0.57591]",17
+matched_three_market,certified,winner,T15_shorter_native,0.682927,1,0,28,41,48,0,41,41,28,28,7,0,"[0.530158, 0.804354]",13
+matched_three_market,certified,winner,earlier_date_score_shrink10,0.666667,2,5,32,48,48,0,48,41,28,25,0,2,"[0.525401, 0.783232]",16
+matched_three_market,certified,winner,earlier_date_score_shrink2,0.645833,3,6,31,48,48,0,48,41,28,24,0,2,"[0.504391, 0.765664]",17
+matched_three_market,certified,winner,earlier_date_score_shrink5,0.666667,2,5,32,48,48,0,48,41,28,25,0,2,"[0.525401, 0.783232]",16
+matched_three_market,certified,winner,issued_else_market,0.674419,2,1,29,28,48,15,43,41,28,28,5,1,"[0.525162, 0.795067]",14
+matched_three_market,certified,winner,reverse_score5_total_else_market,0.666667,2,5,32,48,48,0,48,41,28,25,0,2,"[0.525401, 0.783232]",16
+matched_three_market,certified,winner,score5_else_market,0.666667,2,5,32,48,48,0,48,41,28,25,0,2,"[0.525401, 0.783232]",16
+matched_three_market,certified,winner,score5_plus_market_close,0.666667,2,5,32,48,48,0,48,41,28,25,0,2,"[0.525401, 0.783232]",16
+matched_three_market,certified,winner,timely_saved_points,0.678571,1,1,19,28,48,0,28,26,18,18,20,1,"[0.493388, 0.820668]",9
+matched_three_market,observed,spread,T15_shorter_native,0.542955,46,0,158,291,291,0,291,291,158,158,0,0,"[0.485532, 0.59926]",133
+matched_three_market,observed,spread,earlier_date_score_shrink10,0.505155,57,77,147,291,291,0,291,291,158,147,0,66,"[0.448018, 0.562157]",144
+matched_three_market,observed,spread,earlier_date_score_shrink2,0.525773,51,74,153,291,291,0,291,291,158,153,0,69,"[0.46844, 0.582435]",138
+matched_three_market,observed,spread,earlier_date_score_shrink5,0.52921,50,71,154,291,291,0,291,291,158,154,0,67,"[0.471853, 0.585805]",137
+matched_three_market,observed,spread,issued_else_market,0.549828,44,24,160,129,291,162,291,291,158,160,0,26,"[0.492387, 0.605971]",131
+matched_three_market,observed,spread,reverse_score5_total_else_market,0.52921,50,71,154,291,291,0,291,291,158,154,0,67,"[0.471853, 0.585805]",137
+matched_three_market,observed,spread,score5_else_market,0.52921,50,71,154,291,291,0,291,291,158,154,0,67,"[0.471853, 0.585805]",137
+matched_three_market,observed,spread,score5_plus_market_close,0.525773,51,62,153,243,291,48,291,291,158,153,0,57,"[0.46844, 0.582435]",138
+matched_three_market,observed,spread,timely_saved_points,0.573643,17,24,74,129,291,0,129,129,72,74,162,26,"[0.487388, 0.655639]",55
+matched_three_market,observed,total,T15_shorter_native,0.56701,39,0,165,291,291,0,291,291,165,165,0,0,"[0.509573, 0.622701]",126
+matched_three_market,observed,total,earlier_date_score_shrink10,0.515464,54,69,150,291,291,0,291,291,165,150,0,54,"[0.458217, 0.572308]",141
+matched_three_market,observed,total,earlier_date_score_shrink2,0.498282,59,71,145,291,291,0,291,291,165,145,0,51,"[0.441232, 0.555376]",146
+matched_three_market,observed,total,earlier_date_score_shrink5,0.512027,55,69,149,291,291,0,291,291,165,149,0,53,"[0.454815, 0.568927]",142
+matched_three_market,observed,total,issued_else_market,0.5189,53,37,151,129,291,162,291,291,165,151,0,23,"[0.461622, 0.575686]",140
+matched_three_market,observed,total,reverse_score5_total_else_market,0.487973,62,96,142,291,291,0,291,291,165,142,0,73,"[0.431073, 0.545185]",149
+matched_three_market,observed,total,score5_else_market,0.512027,55,69,149,291,291,0,291,291,165,149,0,53,"[0.454815, 0.568927]",142
+matched_three_market,observed,total,score5_plus_market_close,0.5189,53,52,151,221,291,70,291,291,165,151,0,38,"[0.461622, 0.575686]",140
+matched_three_market,observed,total,timely_saved_points,0.418605,37,37,54,129,291,0,129,129,68,54,162,23,"[0.337034, 0.504883]",75
+matched_three_market,observed,winner,T15_shorter_native,0.701835,0,0,153,218,291,0,218,218,153,153,73,0,"[0.638042, 0.758638]",65
+matched_three_market,observed,winner,earlier_date_score_shrink10,0.704467,0,27,205,291,291,0,291,218,153,143,0,17,"[0.649653, 0.753953]",86
+matched_three_market,observed,winner,earlier_date_score_shrink2,0.701031,0,27,204,291,291,0,291,218,153,143,0,17,"[0.64609, 0.750733]",87
+matched_three_market,observed,winner,earlier_date_score_shrink5,0.707904,0,26,206,291,291,0,291,218,153,144,0,17,"[0.65322, 0.75717]",85
+matched_three_market,observed,winner,issued_else_market,0.688525,3,11,168,129,291,115,244,218,153,148,47,6,"[0.627874, 0.743331]",76
+matched_three_market,observed,winner,reverse_score5_total_else_market,0.707904,0,26,206,291,291,0,291,218,153,144,0,17,"[0.65322, 0.75717]",85
+matched_three_market,observed,winner,score5_else_market,0.707904,0,26,206,291,291,0,291,218,153,144,0,17,"[0.65322, 0.75717]",85
+matched_three_market,observed,winner,score5_plus_market_close,0.707904,0,26,206,291,291,0,291,218,153,144,0,17,"[0.65322, 0.75717]",85
+matched_three_market,observed,winner,timely_saved_points,0.689922,2,11,89,129,291,0,129,103,74,69,162,6,"[0.605586, 0.763275]",40
+common_policies,certified,spread_certified,T15_shorter_native,0.550562,14,0,49,89,89,0,89,89,49,49,0,0,"[0.447263, 0.649676]",40
+common_policies,certified,spread_certified,earlier_date_score_shrink10,0.595506,10,21,53,89,89,0,89,89,49,53,0,25,"[0.491642, 0.691466]",36
+common_policies,certified,spread_certified,earlier_date_score_shrink2,0.58427,11,20,52,89,89,0,89,89,49,52,0,23,"[0.480471, 0.681095]",37
+common_policies,certified,spread_certified,earlier_date_score_shrink5,0.595506,10,20,53,89,89,0,89,89,49,53,0,24,"[0.491642, 0.691466]",36
+common_policies,certified,spread_certified,issued_else_market,0.561798,13,17,50,89,89,0,89,89,49,50,0,18,"[0.458282, 0.660199]",39
+common_policies,certified,spread_certified,reverse_score5_total_else_market,0.595506,10,20,53,89,89,0,89,89,49,53,0,24,"[0.491642, 0.691466]",36
+common_policies,certified,spread_certified,score5_else_market,0.595506,10,20,53,89,89,0,89,89,49,53,0,24,"[0.491642, 0.691466]",36
+common_policies,certified,spread_certified,score5_plus_market_close,0.573034,12,17,51,72,89,17,89,89,49,51,0,19,"[0.469351, 0.670672]",38
+common_policies,certified,spread_certified,timely_saved_points,0.561798,13,17,50,89,89,0,89,89,49,50,0,18,"[0.458282, 0.660199]",39
+common_policies,observed,spread_observed,T15_shorter_native,0.564885,18,0,74,131,131,0,131,131,74,74,0,0,"[0.479337, 0.646737]",57
+common_policies,observed,spread_observed,earlier_date_score_shrink10,0.572519,17,33,75,131,131,0,131,131,74,75,0,34,"[0.486927, 0.653979]",56
+common_policies,observed,spread_observed,earlier_date_score_shrink2,0.557252,19,33,73,131,131,0,131,131,74,73,0,32,"[0.471767, 0.639475]",58
+common_policies,observed,spread_observed,earlier_date_score_shrink5,0.572519,17,32,75,131,131,0,131,131,74,75,0,33,"[0.486927, 0.653979]",56
+common_policies,observed,spread_observed,issued_else_market,0.580153,16,24,76,131,131,0,131,131,74,76,0,26,"[0.494536, 0.661202]",55
+common_policies,observed,spread_observed,reverse_score5_total_else_market,0.572519,17,32,75,131,131,0,131,131,74,75,0,33,"[0.486927, 0.653979]",56
+common_policies,observed,spread_observed,score5_else_market,0.572519,17,32,75,131,131,0,131,131,74,75,0,33,"[0.486927, 0.653979]",56
+common_policies,observed,spread_observed,score5_plus_market_close,0.564885,18,28,74,112,131,19,131,131,74,74,0,28,"[0.479337, 0.646737]",57
+common_policies,observed,spread_observed,timely_saved_points,0.580153,16,24,76,131,131,0,131,131,74,76,0,26,"[0.494536, 0.661202]",55
+common_policies,certified,total_certified,T15_shorter_native,0.589744,5,0,23,39,39,0,39,39,23,23,0,0,"[0.434186, 0.729207]",16
+common_policies,certified,total_certified,earlier_date_score_shrink10,0.487179,9,11,19,39,39,0,39,39,23,19,0,7,"[0.338652, 0.638006]",20
+common_policies,certified,total_certified,earlier_date_score_shrink2,0.384615,13,13,15,39,39,0,39,39,23,15,0,5,"[0.248914, 0.541009]",24
+common_policies,certified,total_certified,earlier_date_score_shrink5,0.461538,10,11,18,39,39,0,39,39,23,18,0,6,"[0.315669, 0.614306]",21
+common_policies,certified,total_certified,issued_else_market,0.410256,12,15,16,39,39,0,39,39,23,16,0,8,"[0.270793, 0.565814]",23
+common_policies,certified,total_certified,reverse_score5_total_else_market,0.538462,7,12,21,39,39,0,39,39,23,21,0,10,"[0.385694, 0.684331]",18
+common_policies,certified,total_certified,score5_else_market,0.461538,10,11,18,39,39,0,39,39,23,18,0,6,"[0.315669, 0.614306]",21
+common_policies,certified,total_certified,score5_plus_market_close,0.461538,10,10,18,31,39,8,39,39,23,18,0,5,"[0.315669, 0.614306]",21
+common_policies,certified,total_certified,timely_saved_points,0.410256,12,15,16,39,39,0,39,39,23,16,0,8,"[0.270793, 0.565814]",23
+common_policies,observed,total_observed,T15_shorter_native,0.530303,23,0,70,132,132,0,132,132,70,70,0,0,"[0.445514, 0.613378]",62
+common_policies,observed,total_observed,earlier_date_score_shrink10,0.507576,26,28,67,132,132,0,132,132,70,67,0,25,"[0.423289, 0.591434]",65
+common_policies,observed,total_observed,earlier_date_score_shrink2,0.477273,30,30,63,132,132,0,132,132,70,63,0,23,"[0.393918, 0.561913]",69
+common_policies,observed,total_observed,earlier_date_score_shrink5,0.492424,28,28,65,132,132,0,132,132,70,65,0,23,"[0.408566, 0.576711]",67
+common_policies,observed,total_observed,issued_else_market,0.424242,37,38,56,132,132,0,132,132,70,56,0,24,"[0.343246, 0.509523]",76
+common_policies,observed,total_observed,reverse_score5_total_else_market,0.507576,26,42,67,132,132,0,132,132,70,67,0,39,"[0.423289, 0.591434]",65
+common_policies,observed,total_observed,score5_else_market,0.492424,28,28,65,132,132,0,132,132,70,65,0,23,"[0.408566, 0.576711]",67
+common_policies,observed,total_observed,score5_plus_market_close,0.484848,29,22,64,97,132,35,132,132,70,64,0,16,"[0.401233, 0.569321]",68
+common_policies,observed,total_observed,timely_saved_points,0.424242,37,38,56,132,132,0,132,132,70,56,0,24,"[0.343246, 0.509523]",76
+common_policies,verified,winner_verified,T15_shorter_native,0.72381,0,0,76,105,105,0,105,105,76,76,0,0,"[0.631542, 0.800279]",29
+common_policies,verified,winner_verified,earlier_date_score_shrink10,0.657143,5,16,69,105,105,0,105,105,76,69,0,9,"[0.562251, 0.740943]",36
+common_policies,verified,winner_verified,earlier_date_score_shrink2,0.666667,4,15,70,105,105,0,105,105,76,70,0,9,"[0.572028, 0.749541]",35
+common_policies,verified,winner_verified,earlier_date_score_shrink5,0.666667,4,15,70,105,105,0,105,105,76,70,0,9,"[0.572028, 0.749541]",35
+common_policies,verified,winner_verified,issued_else_market,0.666667,4,12,70,105,105,0,105,105,76,70,0,6,"[0.572028, 0.749541]",35
+common_policies,verified,winner_verified,reverse_score5_total_else_market,0.666667,4,15,70,105,105,0,105,105,76,70,0,9,"[0.572028, 0.749541]",35
+common_policies,verified,winner_verified,score5_else_market,0.666667,4,15,70,105,105,0,105,105,76,70,0,9,"[0.572028, 0.749541]",35
+common_policies,verified,winner_verified,score5_plus_market_close,0.666667,4,15,70,105,105,0,105,105,76,70,0,9,"[0.572028, 0.749541]",35
+common_policies,verified,winner_verified,timely_saved_points,0.666667,4,12,70,105,105,0,105,105,76,70,0,6,"[0.572028, 0.749541]",35

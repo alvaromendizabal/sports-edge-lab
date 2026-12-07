@@ -1,0 +1,548 @@
+{
+  "registration": {
+    "registered_at": "2026-12-07T01:58:54.346777+00:00",
+    "games": {
+      "ncaam": "401856598",
+      "ncaaw": "401856588"
+    },
+    "why": "Two pre-existing schedule-proof and exact native archive bundles before result join, one per league",
+    "sport_policy": "FOUR_TOURNAMENT_GAME_MEANS_V1. Eight earlier NCAA tournament team scores per fixture. Average own prior-4 offense with opposing prior-4 points conceded. No fits. Venue neutral. Round nowhere. Bind margin or sum to exact line. Exact boundary or winner tie selects native NO.",
+    "control": "Higher ask, ties canonical NO.",
+    "split": "2025-26 historic retrospective, outcomes held out from model inputs; current league-specific reports separate. Target/control manifests sealed before joining settlements. 2024-25 only when exact native evidence exists."
+  },
+  "training_rows_graded": 0,
+  "study": "out-of-time, retrospective no-fit rule; not as issued. Fixed availability-selected subset, one NCAA tournament game per league.",
+  "studies": [
+    {
+      "season": "2025-26",
+      "league": "ncaam",
+      "game_id": "401856598",
+      "fixture": {
+        "away": "Illinois",
+        "game_id": "ncaam:espn:event:401856598",
+        "home": "UConn",
+        "league": "ncaam",
+        "schedule_published_at": "2026-04-04T03:59:59Z",
+        "schedule_sha256": "55b7eb019b2e48dc17ce1d7d1224d1b36b7e46729498a4c285b8f8add8814647",
+        "schedule_url": "https://uconnhuskies.com/news/2026/4/3/mens-basketball-huskies-to-face-illinois-on-saturday-in-final-four",
+        "scheduled_start": "2026-04-04T22:09:00Z",
+        "season": "2025-26",
+        "source_date": "2026-04-04"
+      },
+      "source_chosen_before_grading": "previously verified semifinal schedule and native archives",
+      "target_seal_sha256": "f8e8d096c68cacdc9787706755f8c2d7879cff0f586435d8b2eb2eb5b64a29d1",
+      "forecast": {
+        "computed_now": true,
+        "latest_input_available_at": "2026-03-30T01:41:01Z",
+        "original_side_issue": null,
+        "predictions": {
+          "Illinois": "145/2",
+          "UConn": "267/4"
+        },
+        "registered": "3625cf7109ef08bd5ee478938b87c5f8baa3cb4ca3fba843be6df1be9b866a1a",
+        "source": {
+          "Illinois": [
+            {
+              "available_at": "2026-03-20T04:58:01Z",
+              "points_against": 70,
+              "points_for": 105,
+              "prior_fixture": "401856491",
+              "recap_url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401856491",
+              "receipt_sha256": "c4cf4f07848aed723539f05143f4b0ac14cbbd27a1fade86d30754a268b21759"
+            },
+            {
+              "available_at": "2026-03-22T03:26:01Z",
+              "points_against": 55,
+              "points_for": 76,
+              "prior_fixture": "401856533",
+              "recap_url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401856533",
+              "receipt_sha256": "c19d1c0a681ca57379630427a0084d6180c4506f483422317aaef6f60ecd4c75"
+            },
+            {
+              "available_at": "2026-03-27T05:47:01Z",
+              "points_against": 55,
+              "points_for": 65,
+              "prior_fixture": "401856566",
+              "recap_url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401856566",
+              "receipt_sha256": "d3beef54c8397df889c63fa2fcf1e53d1b4d1be16cb5e46a06e7a436e6b5215a"
+            },
+            {
+              "available_at": "2026-03-29T02:57:01Z",
+              "points_against": 59,
+              "points_for": 71,
+              "prior_fixture": "401856574",
+              "recap_url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401856574",
+              "receipt_sha256": "faa40bc73f19bf57f0bedae79be6f38f5f7b2b4d2d025843c26372c5ba9933ef"
+            }
+          ],
+          "UConn": [
+            {
+              "available_at": "2026-03-21T05:57:01Z",
+              "points_against": 71,
+              "points_for": 82,
+              "prior_fixture": "401856497",
+              "recap_url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401856497",
+              "receipt_sha256": "950f020cb94af66d7f1416ef13fc0543e3e5102c9ff4d0cc225096adc0018d39"
+            },
+            {
+              "available_at": "2026-03-23T04:44:01Z",
+              "points_against": 57,
+              "points_for": 73,
+              "prior_fixture": "401856559",
+              "recap_url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401856559",
+              "receipt_sha256": "a40f93694f1810cac9bd9b3b0a02142d829d771d439f3308e53aea38b5f3e57d"
+            },
+            {
+              "available_at": "2026-03-28T05:32:01Z",
+              "points_against": 63,
+              "points_for": 67,
+              "prior_fixture": "401856571",
+              "recap_url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401856571",
+              "receipt_sha256": "f3cd31cdfbd8301948b8583904cca42c10f07cc24d51e7ad77da92c0ce09dfb2"
+            },
+            {
+              "available_at": "2026-03-30T01:41:01Z",
+              "points_against": 72,
+              "points_for": 73,
+              "prior_fixture": "401856577",
+              "recap_url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401856577",
+              "receipt_sha256": "e2b1842a0bcb60b6e49984bfb644e6f635331ae21cc637e073add8b49bdb2052"
+            }
+          ]
+        }
+      },
+      "rows": [
+        {
+          "market": "spread",
+          "target": {
+            "control": "NO",
+            "no": "27/50",
+            "no_line": "5/2",
+            "no_name": "UConn",
+            "no_payout": "50/27",
+            "quote_sha256": "eb321a5ba34a462d2f868ea6e0f90f82211a12bc35a40b36db5ff769b6fa5739",
+            "rank": [
+              "27/50",
+              "47/100",
+              "KXNCAAMBSPREAD-26APR04ILLCONN-ILL2"
+            ],
+            "terms": "If Illinois wins by more than 2.5 points in the Illinois at UConn men's college basketball game originally scheduled for Apr 4, 2026, then the market resolves to Yes.",
+            "ticker": "KXNCAAMBSPREAD-26APR04ILLCONN-ILL2",
+            "yes": "47/100",
+            "yes_line": "-5/2",
+            "yes_name": "Illinois",
+            "yes_payout": "100/47"
+          },
+          "eligible_observed": true,
+          "certified": true,
+          "unresolved_rivals": [],
+          "native_asof": "2026-04-04T21:54:00+00:00",
+          "catalog_size": 11,
+          "exact_pairs": 10,
+          "model_pick": "YES",
+          "control_pick": "NO",
+          "official_score": {
+            "UConn": 71,
+            "Illinois": 62
+          },
+          "official_boxscore": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401856598",
+          "official_final_sha256": "36d7047e7f9809be0c9cad83480d9064275df6aa4b735dd47a6c960452398316",
+          "native_settlement": "NO",
+          "native_settlement_utc": "2026-04-05T00:33:33.587411Z",
+          "model_correct": 0,
+          "control_correct": 1,
+          "graded": 1,
+          "direct": 1,
+          "fallback": 0,
+          "missing": 0,
+          "model_only": 0,
+          "control_only": 1,
+          "model_wilson_95": [
+            0,
+            0.793451
+          ],
+          "additional_correct_for_70": 1
+        },
+        {
+          "market": "total",
+          "target": {
+            "control": "NO",
+            "no": "13/25",
+            "no_line": "279/2",
+            "no_name": "Under or equal",
+            "no_payout": "25/13",
+            "quote_sha256": "de15fd5f2b693fefb43bb73e723bf63507dab2ac411f9ce7b5b09c074c575b5f",
+            "rank": [
+              "13/25",
+              "49/100",
+              "KXNCAAMBTOTAL-26APR04ILLCONN-139"
+            ],
+            "terms": "If Illinois and UConn collectively score over 139.5 total points in the Illinois at UConn men's college basketball game originally scheduled for Apr 4, 2026, then the market resolves to Yes.",
+            "ticker": "KXNCAAMBTOTAL-26APR04ILLCONN-139",
+            "yes": "49/100",
+            "yes_line": "279/2",
+            "yes_name": "Over",
+            "yes_payout": "100/49"
+          },
+          "eligible_observed": true,
+          "certified": true,
+          "unresolved_rivals": [],
+          "native_asof": "2026-04-04T21:54:00+00:00",
+          "catalog_size": 11,
+          "exact_pairs": 5,
+          "model_pick": "NO",
+          "control_pick": "NO",
+          "official_score": {
+            "UConn": 71,
+            "Illinois": 62
+          },
+          "official_boxscore": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401856598",
+          "official_final_sha256": "36d7047e7f9809be0c9cad83480d9064275df6aa4b735dd47a6c960452398316",
+          "native_settlement": "NO",
+          "native_settlement_utc": "2026-04-05T00:35:33.584035Z",
+          "model_correct": 1,
+          "control_correct": 1,
+          "graded": 1,
+          "direct": 1,
+          "fallback": 0,
+          "missing": 0,
+          "model_only": 0,
+          "control_only": 0,
+          "model_wilson_95": [
+            0.206549,
+            1
+          ],
+          "additional_correct_for_70": 0
+        },
+        {
+          "market": "winner",
+          "target": {
+            "control": "NO",
+            "no": "11/20",
+            "no_line": null,
+            "no_name": "Illinois",
+            "no_payout": "20/11",
+            "quote_sha256": "1e8c6cf03391a7922db6a871b8f742c7b65281ef1eafb58a5ab1d57255392879",
+            "rank": [
+              "11/20",
+              "23/50",
+              "KXNCAAMBGAME-26APR04ILLCONN-CONN"
+            ],
+            "terms": "If UConn wins the Illinois at UConn men's college basketball game originally scheduled for Apr 4, 2026, then the market resolves to Yes.",
+            "ticker": "KXNCAAMBGAME-26APR04ILLCONN-CONN",
+            "yes": "23/50",
+            "yes_line": null,
+            "yes_name": "UConn",
+            "yes_payout": "50/23"
+          },
+          "eligible_observed": true,
+          "certified": null,
+          "unresolved_rivals": null,
+          "native_asof": "2026-04-04T21:54:00+00:00",
+          "catalog_size": 2,
+          "exact_pairs": 2,
+          "model_pick": "NO",
+          "control_pick": "NO",
+          "official_score": {
+            "UConn": 71,
+            "Illinois": 62
+          },
+          "official_boxscore": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401856598",
+          "official_final_sha256": "36d7047e7f9809be0c9cad83480d9064275df6aa4b735dd47a6c960452398316",
+          "native_settlement": "YES",
+          "native_settlement_utc": "2026-04-05T00:30:14.607291Z",
+          "model_correct": 0,
+          "control_correct": 0,
+          "graded": 1,
+          "direct": 1,
+          "fallback": 0,
+          "missing": 0,
+          "model_only": 0,
+          "control_only": 0,
+          "model_wilson_95": [
+            0,
+            0.793451
+          ],
+          "additional_correct_for_70": 1
+        }
+      ]
+    },
+    {
+      "season": "2025-26",
+      "league": "ncaaw",
+      "game_id": "401856588",
+      "fixture": {
+        "away": "South Carolina",
+        "game_id": "ncaaw:espn:event:401856588",
+        "home": "UConn",
+        "league": "ncaaw",
+        "schedule_published_at": "2026-04-03T03:59:59Z",
+        "schedule_sha256": "0651df9a7a089a10ac7b7ba9ffb395fcb58d73e509be614ae76ce121d6b6b63d",
+        "schedule_url": "https://uconnhuskies.com/news/2026/4/2/womens-basketball-no-1-uconn-no-1-south-carolina-to-face-off-in-final-four",
+        "scheduled_start": "2026-04-03T23:00:00Z",
+        "season": "2025-26",
+        "source_date": "2026-04-03"
+      },
+      "source_chosen_before_grading": "previously verified semifinal schedule and native archives",
+      "target_seal_sha256": "17b14d6f81bf85f251f22f9f302705833bcfd7cbcd04a110d078e70cf27986c3",
+      "forecast": {
+        "computed_now": true,
+        "latest_input_available_at": "2026-03-31T03:48:39Z",
+        "original_side_issue": null,
+        "predictions": {
+          "South Carolina": "567/8",
+          "UConn": "67"
+        },
+        "registered": "3625cf7109ef08bd5ee478938b87c5f8baa3cb4ca3fba843be6df1be9b866a1a",
+        "source": {
+          "South Carolina": [
+            {
+              "available_at": "2026-03-21T20:23:01Z",
+              "points_against": 34,
+              "points_for": 103,
+              "prior_fixture": "401856512",
+              "recap_url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401856512",
+              "receipt_sha256": "4f3663ee2657e33ff3ac11f9dab7411a8f5b1a6db9fa955dc6c3596f88acf42f"
+            },
+            {
+              "available_at": "2026-03-24T03:26:01Z",
+              "points_against": 61,
+              "points_for": 101,
+              "prior_fixture": "401856550",
+              "recap_url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401856550",
+              "receipt_sha256": "1dde4e4edcdd4caacb7419840c9fdf6b7dc76e0a8718f76abaef5682fb33c762"
+            },
+            {
+              "available_at": "2026-03-30T08:59:18Z",
+              "points_against": 68,
+              "points_for": 94,
+              "prior_fixture": "401856583",
+              "recap_url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401856583",
+              "receipt_sha256": "ad03d48ff50a44909f303e637f1cbfdc291bc53647e6398beea46ad0cf7de03d"
+            },
+            {
+              "available_at": "2026-03-31T03:48:39Z",
+              "points_against": 52,
+              "points_for": 78,
+              "prior_fixture": "401856587",
+              "recap_url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401856587",
+              "receipt_sha256": "ac5a9fabc00ac8980c9d8656aa861af774046d7929459f811af12fbcb8b20215"
+            }
+          ],
+          "UConn": [
+            {
+              "available_at": "2026-03-21T23:45:01Z",
+              "points_against": 52,
+              "points_for": 90,
+              "prior_fixture": "401856503",
+              "recap_url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401856503",
+              "receipt_sha256": "2e7b75454664ef91800f08e08c4e09d404e9d1cbcfaee50c3e5c678fff2955f9"
+            },
+            {
+              "available_at": "2026-03-24T01:13:01Z",
+              "points_against": 45,
+              "points_for": 98,
+              "prior_fixture": "401856551",
+              "recap_url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401856551",
+              "receipt_sha256": "0398612cd0c45bcc5ba4432b621fef0e417c8989c5a8354f2266e1694db9c40d"
+            },
+            {
+              "available_at": "2026-03-28T01:05:02Z",
+              "points_against": 42,
+              "points_for": 63,
+              "prior_fixture": "401856556",
+              "recap_url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401856556",
+              "receipt_sha256": "16505261be698d45f925b11642d42ec2b26800a3e4a70a9670df5647aa3bc1c5"
+            },
+            {
+              "available_at": "2026-03-30T11:30:34Z",
+              "points_against": 52,
+              "points_for": 70,
+              "prior_fixture": "401856584",
+              "recap_url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401856584",
+              "receipt_sha256": "49e0c40ea4dfcd8d7620f28c6df1c086452495ed4b8ba3b45069ff6f08d235d4"
+            }
+          ]
+        }
+      },
+      "rows": [
+        {
+          "market": "spread",
+          "target": {
+            "control": "YES",
+            "no": "12/25",
+            "no_line": "13/2",
+            "no_name": "South Carolina",
+            "no_payout": "25/12",
+            "quote_sha256": "09ea91ec47e9848cc63d8f5311c57a6b3e693aa48fdb16d4888c76ca7f7b76eb",
+            "rank": [
+              "27/50",
+              "12/25",
+              "KXNCAAWBSPREAD-26APR03SCARCONN-CONN6"
+            ],
+            "terms": "If UConn wins by more than 6.5 points in the South Carolina vs UConn women's college basketball game originally scheduled for Apr 3, 2026, then the market resolves to Yes.",
+            "ticker": "KXNCAAWBSPREAD-26APR03SCARCONN-CONN6",
+            "yes": "27/50",
+            "yes_line": "-13/2",
+            "yes_name": "UConn",
+            "yes_payout": "50/27"
+          },
+          "eligible_observed": true,
+          "certified": true,
+          "unresolved_rivals": [],
+          "native_asof": "2026-04-03T22:45:00+00:00",
+          "catalog_size": 10,
+          "exact_pairs": 6,
+          "model_pick": "NO",
+          "control_pick": "YES",
+          "official_score": {
+            "UConn": 48,
+            "South Carolina": 62
+          },
+          "official_boxscore": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401856588",
+          "official_final_sha256": "eedffc103901a2ea0832b21fd03837fb0c0f3a1e1057d67f38b60224a80b3b7d",
+          "native_settlement": "NO",
+          "native_settlement_utc": "2026-04-04T01:15:53.44969Z",
+          "model_correct": 1,
+          "control_correct": 0,
+          "graded": 1,
+          "direct": 1,
+          "fallback": 0,
+          "missing": 0,
+          "model_only": 1,
+          "control_only": 0,
+          "model_wilson_95": [
+            0.206549,
+            1
+          ],
+          "additional_correct_for_70": 0
+        },
+        {
+          "market": "total",
+          "target": {
+            "control": "YES",
+            "no": "1/2",
+            "no_line": "273/2",
+            "no_name": "Under or equal",
+            "no_payout": "2",
+            "quote_sha256": "191e1ce8b77f1ddcc5f7205160a7aa8971b713787e6c1c35a74866a8c951f08b",
+            "rank": [
+              "51/100",
+              "1/2",
+              "KXNCAAWBTOTAL-26APR03SCARCONN-136"
+            ],
+            "terms": "If South Carolina and UConn collectively score over 136.5 total points in the South Carolina vs UConn women's college basketball game originally scheduled for Apr 3, 2026, then the market resolves to Yes.",
+            "ticker": "KXNCAAWBTOTAL-26APR03SCARCONN-136",
+            "yes": "51/100",
+            "yes_line": "273/2",
+            "yes_name": "Over",
+            "yes_payout": "100/51"
+          },
+          "eligible_observed": true,
+          "certified": true,
+          "unresolved_rivals": [],
+          "native_asof": "2026-04-03T22:45:00+00:00",
+          "catalog_size": 11,
+          "exact_pairs": 7,
+          "model_pick": "YES",
+          "control_pick": "YES",
+          "official_score": {
+            "UConn": 48,
+            "South Carolina": 62
+          },
+          "official_boxscore": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401856588",
+          "official_final_sha256": "eedffc103901a2ea0832b21fd03837fb0c0f3a1e1057d67f38b60224a80b3b7d",
+          "native_settlement": "NO",
+          "native_settlement_utc": "2026-04-04T01:15:03.554048Z",
+          "model_correct": 0,
+          "control_correct": 0,
+          "graded": 1,
+          "direct": 1,
+          "fallback": 0,
+          "missing": 0,
+          "model_only": 0,
+          "control_only": 0,
+          "model_wilson_95": [
+            0,
+            0.793451
+          ],
+          "additional_correct_for_70": 1
+        },
+        {
+          "market": "winner",
+          "target": {
+            "control": "YES",
+            "no": "13/50",
+            "no_line": null,
+            "no_name": "South Carolina",
+            "no_payout": "50/13",
+            "quote_sha256": "a832130648dff35ed2fee609e145f7825492d68598a9f6b950fec16582b78c87",
+            "rank": [
+              "3/4",
+              "13/50",
+              "KXNCAAWBGAME-26APR03SCARCONN-CONN"
+            ],
+            "terms": "If UConn wins the South Carolina at UConn women's college basketball game originally scheduled for Apr 3, 2026, then the market resolves to Yes.",
+            "ticker": "KXNCAAWBGAME-26APR03SCARCONN-CONN",
+            "yes": "3/4",
+            "yes_line": null,
+            "yes_name": "UConn",
+            "yes_payout": "4/3"
+          },
+          "eligible_observed": true,
+          "certified": null,
+          "unresolved_rivals": null,
+          "native_asof": "2026-04-03T22:45:00+00:00",
+          "catalog_size": 2,
+          "exact_pairs": 2,
+          "model_pick": "NO",
+          "control_pick": "YES",
+          "official_score": {
+            "UConn": 48,
+            "South Carolina": 62
+          },
+          "official_boxscore": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401856588",
+          "official_final_sha256": "eedffc103901a2ea0832b21fd03837fb0c0f3a1e1057d67f38b60224a80b3b7d",
+          "native_settlement": "NO",
+          "native_settlement_utc": "2026-04-04T01:09:41.242133Z",
+          "model_correct": 1,
+          "control_correct": 0,
+          "graded": 1,
+          "direct": 1,
+          "fallback": 0,
+          "missing": 0,
+          "model_only": 1,
+          "control_only": 0,
+          "model_wilson_95": [
+            0.206549,
+            1
+          ],
+          "additional_correct_for_70": 0
+        }
+      ]
+    }
+  ],
+  "historical_census": {
+    "ncaam": {
+      "2025": 5764,
+      "2026": 5752
+    },
+    "ncaaw": {
+      "2025": 5286,
+      "2026": 5624
+    }
+  },
+  "historical_denominator_sha256": "2594cc50946a5ae81a600f60ddeb87d1bfdf1453624445e5f5b30c12bf44462c",
+  "historical_50_50_ranking": "Unavailable. The identified native spread and total products were initially listed after close of business November 26, 2025, after the first validation season.",
+  "historical_sensitivity": {
+    "50/50": null,
+    "40/60": null,
+    "30/70": null,
+    "20/80": null,
+    "10/90": null
+  },
+  "product_filings": [
+    "https://www.cftc.gov/sites/default/files/filings/ptc/25/11/ptc11252533576.pdf",
+    "https://assets.kalshi.com/regulatory/product-certifications/BASKETBALLTOTALS.pdf"
+  ]
+}

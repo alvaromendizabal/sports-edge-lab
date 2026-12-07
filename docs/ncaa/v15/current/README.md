@@ -1,53 +1,47 @@
-# NCAA Division I basketball · 2026–27 validation
+# NCAA Division I basketball · 2026–27 V15 production
 
-The independent men’s and women’s scorecards grade winner, spread and total decisions against native Kalshi settlements checked against official finals. Spread and total each select the contract with the highest smaller gross payout at T−15. Both sides must be priced on one native contract. The target has no floor or cap.
+Verified production returns through December 6, 2026, 8:59 p.m. Pacific. Both returns are acquisition-partial, not completed full-season experiments. The selected spread and total maximize the smaller gross payout at T−15 across the evidenced menu; certified requires market-wide evidence, best observed does not. There is no payout floor or cap. Certified rows overlap observed rows. No genuine on-time V15 forward side issues were recorded in either return. The comparisons are chronological or preserved-model retrospective validation with explicit issue classifications, not as-issued side records or canonical policy selection.
 
-[Men’s scorecard and eight daily boards](ncaam/README.md) · [Women’s scorecard and eight daily boards](ncaaw/README.md) · [Prior-season validation](historical.md)
+[Men's scorecard and eight daily boards](ncaam/README.md) · [Women's scorecard and eight daily boards](ncaaw/README.md) · [Prior-season validation](historical.md) · [Publication manifest](publication.json)
 
-## Original pregame scores repriced on the selected contract
+## Saved pregame scores repriced on the selected contract
 
-| League | Market | All finals | Native settled & checked | Saved correct/graded | 95% Wilson | Model vs Kalshi correct / matched | Settled without saved decision |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Men | Winner | 1992 | 1348 | 93/133 (69.9%) | 61.7–77.1% | 69 vs 75 / 103 | 1215 |
-| Men | Spread · certified | 1992 | 163 | 49/88 (55.7%) | 45.3–65.6% | 49 vs 49 / 88 | 75 |
-| Men | Spread · best observed | 1992 | 301 | 74/129 (57.4%) | 48.7–65.6% | 74 vs 73 / 129 | 172 |
-| Men | Total · certified | 1992 | 156 | 10/25 (40.0%) | 23.4–59.3% | 10 vs 16 / 25 | 131 |
-| Men | Total · best observed | 1992 | 1063 | 54/130 (41.5%) | 33.4–50.1% | 54 vs 68 / 130 | 933 |
-| Women | Winner | 1944 | 1365 | 93/119 (78.2%) | 69.9–84.6% | 50 vs 50 / 72 | 1246 |
-| Women | Spread · certified | 1944 | 65 | 22/33 (66.7%) | 49.6–80.2% | 22 vs 17 / 33 | 32 |
-| Women | Spread · best observed | 1944 | 280 | 65/110 (59.1%) | 49.7–67.8% | 65 vs 73 / 110 | 170 |
-| Women | Total · certified | 1944 | 52 | 12/20 (60.0%) | 38.7–78.1% | 12 vs 9 / 20 | 32 |
-| Women | Total · best observed | 1944 | 318 | 77/109 (70.6%) | 61.5–78.4% | 77 vs 72 / 109 | 209 |
+| League | Market | All finals | Native settled & checked | Saved correct/graded | Model vs control correct / matched | Finals without verified target grade |
+| --- | --- | ---: | ---: | --- | --- | ---: |
+| Men | Winner | 1994 | 1350 | 94/135 (69.6%) | 70 vs 76 / 105 | 644 |
+| Men | Spread — certified | 1994 | 164 | 50/89 (56.2%) | 50 vs 49 / 89 | 1830 |
+| Men | Spread — best observed | 1994 | 303 | 76/131 (58.0%) | 76 vs 74 / 131 | 1691 |
+| Men | Total — certified | 1994 | 170 | 16/39 (41.0%) | 16 vs 23 / 39 | 1824 |
+| Men | Total — best observed | 1994 | 1065 | 56/132 (42.4%) | 56 vs 70 / 132 | 929 |
+| Women | Winner | 1945 | 1365 | 93/119 (78.2%) | 50 vs 50 / 72 | 580 |
+| Women | Spread — certified | 1945 | 65 | 22/33 (66.7%) | 22 vs 17 / 33 | 1880 |
+| Women | Spread — best observed | 1945 | 280 | 65/110 (59.1%) | 65 vs 73 / 110 | 1665 |
+| Women | Total — certified | 1945 | 53 | 13/21 (61.9%) | 13 vs 10 / 21 | 1892 |
+| Women | Total — best observed | 1945 | 318 | 77/109 (70.6%) | 77 vs 72 / 109 | 1627 |
 
-Only forecasts with verified pregame issue and input clocks enter the saved-score comparison. The spread and total sides were repriced retrospectively. The certified and observed rows overlap. A shorter-price control can be unavailable on a verified outright winner.
+## Full resolved-population policy leaders
 
-## Broadest spread and total comparisons
+Only policies deciding every verified settled target enter this comparison. Equal accuracy is resolved by stable policy ID. Current-season selection is exposed; these are not prospective champions. The control is the shorter native payout, native NO on ties. The goal is 70% on the fixed denominator.
 
-Each row shows the highest observed accuracy among policies deciding every settled target in that evidence population. Selecting the leader on these same validation games exposes the result to selection bias. The fixed-denominator gap counts how many wrong picks would need to become correct.
+| League | Market | Policy | Correct/graded | Shorter-payout control | Additional correct for 70% |
+| --- | --- | --- | --- | --- | ---: |
+| Men | Winner | Unavailable | — | — | — |
+| Men | Spread — certified | frozen_residual_else_market | 87/164 (53.0%) | 85/164 | 28 |
+| Men | Spread — best observed | frozen_residual_else_market | 166/303 (54.8%) | 163/303 | 47 |
+| Men | Total — certified | earlier_date_score_shrink10 | 97/170 (57.1%) | 88/170 | 22 |
+| Men | Total — best observed | T15_shorter_native | 598/1065 (56.2%) | 598/1065 | 148 |
+| Women | Winner | Unavailable | — | — | — |
+| Women | Spread — certified | frozen_residual_else_market | 41/65 (63.1%) | 36/65 | 5 |
+| Women | Spread — best observed | T15_shorter_native | 184/280 (65.7%) | 184/280 | 12 |
+| Women | Total — certified | issued_else_market | 29/53 (54.7%) | 26/53 | 9 |
+| Women | Total — best observed | issued_else_market | 220/318 (69.2%) | 215/318 | 3 |
 
-| League | Market | Policy | Correct/graded | Accuracy | Shorter-payout control | Gap to 70% |
-| --- | --- | --- | --- | --- | --- | --- |
-| Men | Total · best observed | Shorter Kalshi payout | 596/1063 | 56.1% | 596/1063 | 149 |
-| Men | Total · certified | Earlier-game score model | 91/156 | 58.3% | 81/156 | 19 |
-| Men | Spread · best observed | Saved distribution with market fallback | 164/301 | 54.5% | 162/301 | 47 |
-| Men | Spread · certified | Saved distribution with market fallback | 86/163 | 52.8% | 85/163 | 29 |
-| Women | Spread · certified | Saved distribution with market fallback | 41/65 | 63.1% | 36/65 | 5 |
-| Women | Spread · best observed | Shorter Kalshi payout | 184/280 | 65.7% | 184/280 | 12 |
-| Women | Total · best observed | Original score with market fallback | 220/318 | 69.2% | 215/318 | 3 |
-| Women | Total · certified | Original score with market fallback | 28/52 | 53.8% | 25/52 | 9 |
+## Complete fixture ledgers, policy standings and evidence
 
-## League results and game boards
+**Men** — 6,085 announced fixtures; 1,994 finals. Next scheduled T−15: December 7, 7:45 a.m. Pacific, Southern Va. at Western Caro.. [Scorecard and eight daily boards](ncaam/README.md) · [Full ledger](ncaam/fixtures.csv.gz) · [Week](ncaam/week.csv) · [All policy standings](ncaam/validation.csv) · [Equal-row family leaders](ncaam/leaders.csv) · [Matched comparisons](ncaam/matched.csv) · [Validation rows](ncaam/validation_rows.csv.gz) · [Coverage and gaps](ncaam/coverage.json) · [Native examples and evidence clocks](ncaam/native_evidence.json).
 
-**Men** · 6,085 announced fixtures, 1,992 finals. Next scheduled T−15 is Mon Dec 7, 7:45 AM Pacific for Southern Va. at Western Caro. [Daily results and decisions](ncaam/README.md) · [Fixture ledger](ncaam/fixtures.csv.gz) · [Eight-day board](ncaam/week.csv) · [Matched comparisons](ncaam/matched.csv)
+**Women** — 5,786 announced fixtures; 1,945 finals. Next scheduled T−15: December 7, 7:45 a.m. Pacific, Charleston So. at Ga. Southern. [Scorecard and eight daily boards](ncaaw/README.md) · [Full ledger](ncaaw/fixtures.csv.gz) · [Week](ncaaw/week.csv) · [All policy standings](ncaaw/validation.csv) · [Equal-row family leaders](ncaaw/leaders.csv) · [Matched comparisons](ncaaw/matched.csv) · [Validation rows](ncaaw/validation_rows.csv.gz) · [Coverage and gaps](ncaaw/coverage.json) · [Native examples and evidence clocks](ncaaw/native_evidence.json).
 
-**Women** · 5,785 announced fixtures, 1,944 finals. Next scheduled T−15 is Mon Dec 7, 7:45 AM Pacific for Charleston So. at Ga. Southern. [Daily results and decisions](ncaaw/README.md) · [Fixture ledger](ncaaw/fixtures.csv.gz) · [Eight-day board](ncaaw/week.csv) · [Matched comparisons](ncaaw/matched.csv)
+## Historical research and release provenance
 
-## Validation history
-
-The two annual exchange rankings are unavailable for spreads and totals. Both native products began after the end of 2024–25. Current-season model selection remains exploratory. Each league retains its own policy registry, calibration and issue history. [Applicable historical coverage](historical.md) · [Research protocol](../../../../protocols/v15/ncaa/owner.md) · [Registered transfers](../../../../protocols/v15/transfer-ledger.jsonl)
-
-[Saved forecast recovery and original issue clocks](recovery.md) · [Independent validation audit](public_validation_audit.json)
-
-The men’s return includes the subsequent Tulsa–Missouri State final and its three verified settlements. Both targets had already been certified before the game ended. [Settlement receipts](latest_settlements.json)
-
-The shared owner passed cold startup, interrupted resume, warm reuse and independent S3 byte verification for both competitions. The user launches the main run. [Qualification receipt](release.json)
+The required two-season exchange ranking is unavailable. The December 6 bounded owner recovery, prior transfer summaries, separate distribution comparisons, and prior receipts remain archived at their original observation dates and are not represented as current production grades. [Bounded recovery archive](../archive/2026-12-06-bounded-recovery/README.md) · [Historical validation](historical.md) · [Qualification receipt](release.json). A qualified release alone is not a production return. No model training or research execution was performed by this publication.

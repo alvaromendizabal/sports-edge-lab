@@ -1,48 +1,46 @@
-[
-  {
-    "board_policy_checks": {
-      "all_resolved_market_rows": 2712,
-      "week_pending_predeadline_or_TBD_market_rows": 608,
-      "week_resolved_market_rows": 76
+{
+  "target_id": "V15_NCAA_T15_MAXIMIN_R1",
+  "scope": "pinned immutable production returns",
+  "leagues": [
+    {
+      "league": "ncaam",
+      "run_id": "20261207T045903145247Z",
+      "as_of": "2026-12-07T04:59:00.309527Z",
+      "official": 6085,
+      "finals": 1994,
+      "verified_policy_cells": 53,
+      "validation_rows": 30872,
+      "verified_owner_receipt": true,
+      "archive_member_manifest_reconstructed": true,
+      "public_bytes_sha256_verified": true,
+      "renderer_exact_hash_matches": 9,
+      "previous_finals_lost_or_changed": 0,
+      "previous_native_settlements_changed": 0,
+      "previous_original_native_issues_changed": 0,
+      "shorter_payout_control_mismatches": 0,
+      "genuine_forward_issues": 0,
+      "classification": "retrospective out-of-sample / selection-exposed; not genuine forward",
+      "transfer_summary": "previous studies archived; no new public transfer summary in pointer"
     },
-    "finals": 1992,
-    "independent_ledger_checks": "pass",
-    "league": "ncaam",
-    "official": 6085,
-    "three_market": {
-      "certified": {
-        "all_settled": 40,
-        "all_three_direct_and_all_three_controls": 18
-      },
-      "observed": {
-        "all_settled": 289,
-        "all_three_direct_and_all_three_controls": 98
-      }
-    },
-    "validated_policy_cells": 53,
-    "weekly_distinct_games": 345
-  },
-  {
-    "league": "ncaaw",
-    "official": 5785,
-    "finals": 1944,
-    "weekly_distinct_games": 344,
-    "validated_policy_cells": 53,
-    "independent_ledger_checks": "pass",
-    "board_policy_checks": {
-      "all_resolved_market_rows": 1963,
-      "week_resolved_market_rows": 179,
-      "week_pending_predeadline_or_TBD_market_rows": 520
-    },
-    "three_market": {
-      "certified": {
-        "all_settled": 8,
-        "all_three_direct_and_all_three_controls": 5
-      },
-      "observed": {
-        "all_settled": 225,
-        "all_three_direct_and_all_three_controls": 58
-      }
+    {
+      "league": "ncaaw",
+      "run_id": "20261207T045907353304Z",
+      "as_of": "2026-12-07T04:59:05.174633Z",
+      "official": 5786,
+      "finals": 1945,
+      "verified_policy_cells": 53,
+      "validation_rows": 20161,
+      "verified_owner_receipt": true,
+      "archive_member_manifest_reconstructed": true,
+      "public_bytes_sha256_verified": true,
+      "renderer_exact_hash_matches": 9,
+      "previous_finals_lost_or_changed": 0,
+      "previous_native_settlements_changed": 0,
+      "previous_original_native_issues_changed": 0,
+      "shorter_payout_control_mismatches": 0,
+      "genuine_forward_issues": 0,
+      "classification": "retrospective out-of-sample / selection-exposed; not genuine forward",
+      "transfer_summary": "previous studies archived; no new public transfer summary in pointer"
     }
-  }
-]
+  ]
+}
