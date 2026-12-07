@@ -1,6 +1,6 @@
 # Current NFL owner results
 
-[December 7 verified scorecard](../v15-validation/README.md) · [December 7–14 picks](../v15-validation/weekly-picks.md) · [Full season](../v15-validation/season-fixtures.csv) · [Missing games](../v15-validation/missing-games.csv) · [Verified publication](../v15-validation/sync-receipt.json)
+[Research chapter](../v15-20261207-1322/README.md) · [Saved-model board](../v15-20261207-1322/latest-pregame.md) · [Frozen leader board](../v15-20261207-1322/frozen-leader-pregame.md) · [Production evidence](../v15-validation/sync-receipt.json)
 
 ## Archived V14 owner report snapshot
 
