@@ -1,0 +1,41 @@
+{
+  "source_sha256": "6b3732dddaa27fc3ea8fedfbb909da5f2a5c8e9321c0e74b87c70b934c1f859d",
+  "package_sha256": "d4f8495844411e6682a944de2830013b619abf5f3bb6a1850ede198b07732bc6",
+  "raw_provenance_kept": true,
+  "verified_changed_field_invalidates": true,
+  "rejected_duplicate_header": true,
+  "actual_space_files": {
+    "empirical_tail_validation.csv": {
+      "cold_sha256": "e0a6f49ba5d8fcf2b54d7b6f6a90b8da5667eedcbd451fd606b77adada7569aa",
+      "warm_sha256": "276947938a4042779627a71d83b9e1526d2bf50578ba041db468ffae41ae3edc",
+      "semantic_sha256": "2a2407cc444acf14017e6b71ac38d1712d7e87d0b5c78f3e98fca0cf09074896"
+    },
+    "pair_policy_validation.csv": {
+      "cold_sha256": "7a6d4edad3f49ac1006ec8aa539d37404a010fa73f130fa842a12626311acc4b",
+      "warm_sha256": "80a56ad0efd4e965e059fe7765508c23af763d2ff40a0e71dded9f2286da6b6c",
+      "semantic_sha256": "96dbf2d1a9bac56b751d1a5d3d480b05a7a5ff27eb96fc2018288c04e45d6e17"
+    },
+    "transfer_validation_scores.csv": {
+      "cold_sha256": "09cc8aa7f6686bb7bc76daf47b3031262dcbd0908c06cf50570aed22ffb48a0a",
+      "warm_sha256": "018402262afa685fada6045ce71780a9bb89320aa2dfeb0b813063093dfbb644",
+      "semantic_sha256": "cad4350c4f4dbd249e07dd9bdb8c42114da5375809ab5a0711db82f796f009b0"
+    },
+    "womens_score_shrink_validation.csv": {
+      "cold_sha256": "873267f6fa57cd1c3d4944e76c1b27665f8346dcf85c0fc682d2808680d4d382",
+      "warm_sha256": "116b70e3c50b5bc3cfb94c7c1ba8ddd4e283137d9308216a829319872b12b77d",
+      "semantic_sha256": "c1fd762d0083e26682d62eedb2ce87cf9933785ea3979cc1077580b13f44e823"
+    }
+  },
+  "cold_new": 14,
+  "warm_reused": 14,
+  "warm_decisions": 11751,
+  "byte_identical_science_outputs": {
+    "global_historical_population_audit.csv": "cb4937679bddf0a50a833d69a4ae57bc01d6c641d1c931dbb62e274facd20ccc",
+    "global_historical_validation.csv": "c44ea5c9469523e7a5b8e61e96ffcb7085a1975b75cfa0bb050e101c4e9ad123",
+    "global_historical_decisions.jsonl.gz": "e237cf46541a23236c223c9f534f4c41463a25246486965a451802e630d0f04e",
+    "global_historical_choices.csv": "329a6c5118bd59669d997a08b5fd1719d995c55982efc38a92ba183e88ef3397",
+    "global_historical_candidates.csv.gz": "7936317fb6bcc3f09d0981eef3e286280fd738d9a731537ac04d8d74ec4dad62",
+    "global_historical_registry.json": "2a1914795054f68c5ae641b11004ac470d8f5f383fcabeecbcc3cfeb2d49d1ce"
+  },
+  "registered_scorecards": 30
+}

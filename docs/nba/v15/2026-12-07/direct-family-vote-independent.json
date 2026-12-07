@@ -1,0 +1,77 @@
+{
+  "registration_sha256": "9bda781838ae78cbdb8b49c515b5801a4f3531dc89d17f0161a223461d69223b",
+  "verified_parent_return": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
+  "source_evidence": {
+    "b101_all_scorecards.csv.gz": {
+      "receiving_registration_sha256": "d5f0b4e65805009d13814b71e73bf00665b104a7af0df518ad72c98f090a6e11",
+      "production_sha256": "1f4c526e148de0ab6f07be3bfc229463ff440e955c475618bccddc16964b14c0",
+      "same_uncompressed_bytes_sha256": "658ece1e59100a4c451e517af2ff01163bd35beae1d194d29779a66e92eafb91"
+    },
+    "b101_contract_order.csv.gz": {
+      "receiving_registration_sha256": "2cf70e2bbb41cdc3827a0f8c854515aac31f2078146219a2b1cb674db8efc202",
+      "production_sha256": "69d2556503ce7f77e08bf1590521940801b04f07623bcf9f702f6066154a9c19",
+      "same_uncompressed_bytes_sha256": "929b1c790c38e5c01225ffb581f2ed87aed3362984ff1a956d194817a61007cc"
+    },
+    "b101_recipe_inventory.csv.gz": {
+      "receiving_registration_sha256": "3e97f2ab6d4fe617090d6e8182613cf5a8d1ac92c64c8f7377230a70337b43de",
+      "production_sha256": "a346c5f7a4656abbb44709951611c3a748cfd1f5ca0b6e3cc86bf1d7b80e8548",
+      "same_uncompressed_bytes_sha256": "481413e2f0fac85097c2abd26aa6ef852687f0789d13ddea70e2e7f73114944e"
+    }
+  },
+  "source_scorecards": 69216,
+  "eligible_model_ids": 5784,
+  "excluded_negative_control_ids": 24,
+  "excluded_scorecard_appearances": 288,
+  "direct_input_expert_game_rows": 13622432,
+  "all_market_seasons_and_timing_lanes": 30,
+  "independently_checked_scorecards": 270,
+  "nonempty": 198,
+  "with_direct_votes": 144,
+  "decisions": 92790,
+  "per_group_contract_ballots": 30930,
+  "illustrative_raw_unanimity_observed_totals": [
+    {
+      "season": "2026-27",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "lane": "recorded_pregame",
+      "group": "raw",
+      "method": "family_unanimity",
+      "graded": 336,
+      "matched": 336,
+      "available_families": 9,
+      "direct": 91,
+      "fallback": 245,
+      "correct": 198,
+      "wrong": 138,
+      "direct_correct": 53,
+      "control_correct_on_direct": 44,
+      "matched_control_correct": 189,
+      "model_only_correct": 26,
+      "control_only_correct": 17
+    },
+    {
+      "season": "2026-27",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "lane": "chronological_archive",
+      "group": "raw",
+      "method": "family_unanimity",
+      "graded": 336,
+      "matched": 336,
+      "available_families": 9,
+      "direct": 289,
+      "fallback": 47,
+      "correct": 189,
+      "wrong": 147,
+      "direct_correct": 159,
+      "control_correct_on_direct": 159,
+      "matched_control_correct": 189,
+      "model_only_correct": 64,
+      "control_only_correct": 64
+    }
+  ],
+  "full_source_side_and_direct_mask_mismatches": 0,
+  "verified_uncertainty": true,
+  "scorecards_sha256": "cea9a6fb9148a39369881905e55bc0f216ece0929e49ba5cdc59c7be255901cf",
+  "ballots_sha256": "3c5e4abe37a0bf23582e1b088150284b250f118e67ff949279c17f7673a2235b",
+  "scope": "Retrospective same-contract reconstruction; 0 independently issued grades and 0 base fits."
+}

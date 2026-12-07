@@ -1,0 +1,22 @@
+{
+  "publisher_code_sha256": "a8adcfc20a331bd49958c972978dea12db33fe31ce422e85c42f0883249afeff",
+  "production_return": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
+  "verified_source_exports": 26,
+  "new_files_readback": 26,
+  "idempotent_commit": true,
+  "concurrent_main_retry_preserved_update": true,
+  "immutable_edit_rejected": true,
+  "outside_path_rejected": true,
+  "older_replay_preserved_newer_pointer": true,
+  "older_edition_files_verified": 24,
+  "verified_mutable_board_paths": 9,
+  "verified_scorecard_pair": 2,
+  "scorecard_old_replay_preserved": true,
+  "same_clock_conflict_rejected": true,
+  "incomplete_board_rejected": true,
+  "board_replay_preserved_all_nine_newer_paths": true,
+  "new_edition_plus_boards_files_readback": 37,
+  "github_host_key_pinned": true,
+  "scope": "isolated bare Git remote / two independent on-disk clones, no network or production write",
+  "package_sha256": "d4f8495844411e6682a944de2830013b619abf5f3bb6a1850ede198b07732bc6"
+}
