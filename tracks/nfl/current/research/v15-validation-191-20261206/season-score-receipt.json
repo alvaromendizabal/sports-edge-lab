@@ -1,0 +1,34 @@
+{
+  "blocked_jobs": 0,
+  "capsule_sha256": "7f93d696cbfba8aaaa1a66911d830be892eaa9b4bad4a2534704e3ba3af52f79",
+  "decisions_sha256": "e09bcc91580e08507c13701e477d5c63d98cb2cca9b1ff522a5f311e866dad48",
+  "failed_jobs": 0,
+  "fitted_states": [
+    {
+      "fit_sha256": "36c186e0c5af095d3dfb0f3a757cd7c24a0f5f226dd56f5068ad1427700a92d8",
+      "last_training_season": 2024,
+      "season": 2025,
+      "training_games": 1408
+    },
+    {
+      "fit_sha256": "870ac8e7ab5e0107e8e21cb82fbbc843f0c1b6d0b32880c4cc861eb0a257996a",
+      "last_training_season": 2025,
+      "season": 2026,
+      "training_games": 1693
+    }
+  ],
+  "new_fits": 0,
+  "new_jobs": 0,
+  "recipe": "NFL_V15_PRIOR_SEASON_SCORE_RATE_REST_R1",
+  "registered_jobs": 2,
+  "reused_jobs": 2,
+  "score_sha256": "64ca0eb56a52ced7403d45d2ed8ec95bf442503476b6af24e724faa66d7fbd98",
+  "source": {
+    "blob": "a9304ba1325cc2d1d033ce1ad21771c792c7cb9e",
+    "commit": "83b7ae0d40f99de91d02cf706614736b9d2516ab",
+    "published_utc": "2026-09-09T23:45:12Z",
+    "source_sha256": "6b9e0be79d156cc4ddc80297da4fdc0aea30fd034a3e6416424ae81574e19f11"
+  },
+  "source_code_sha256": "fe9aabed8c985e7a8700b0c4c558e585ac14aec8c0b8b1d864b44764dfa9f17e",
+  "timing": "Retrospective reconstruction. Each coefficient was fitted before the evaluated season; historical completed-score features are lagged at least 72 hours. 2026 project design was previously exposed."
+}

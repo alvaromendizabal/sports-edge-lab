@@ -1,9 +1,9 @@
 <!-- NFL_V14_CURRENT -->
 ## NFL · 2026 Kalshi validation and upcoming picks
 
-[Validation scorecard](research/v15-validation-20261206/README.md) · [Fixture coverage](research/v15-validation-20261206/all-fixtures.csv) · [Picks and T−15 deadlines](research/v15-validation-20261206/upcoming.md)
+[Season-to-date validation](research/v15-validation-191-20261206/README.md) · [Fixture coverage](research/v15-validation-191-20261206/season-fixtures.csv) · [Picks and T−15 deadlines](research/v15-validation-191-20261206/weekly-picks.md)
 
-Track winners, spreads and totals separately. Compare the fixed shorter-payout control with policies evaluated on chronologically held-out games. Through December 6, the chronological policy including its registered warmup fallback graded **125/190 winners (65.8%), 94/191 observed spreads (49.2%) and 105/191 observed totals (55.0%)**. Kalshi’s shorter-payout side graded 129/190, 99/191 and 101/191 on the same games. One NFL tie is ungraded for winners. The market-wide best pair was certified on 177 spreads and 174 totals. Earlier inspection of 2026 results informed policy design. Independent forecast accuracy has its own record.
+Through December 6, the best observed held-out model results among the reported variants were **132/190 winners, 105/191 spreads and 106/191 totals**. The matched Kalshi decisions scored 129/190, 99/191 and 101/191. Different policies led each market. The policy chosen each week from the expanded trained-model search scored 122/190, 91/191 and 94/191. All 191 finals had a paired spread and total. The best available line was proven across the whole menu for 177 spreads and 174 totals.
 
 [Earlier target studies and owner results at the preceding revision](https://github.com/alvaromendizabal/sports-edge-lab/blob/b678307d3b5a1e44d17453da9ccb5ef3da6a2753/tracks/nfl/current/README.md)
 <!-- END_NFL_V14_CURRENT -->

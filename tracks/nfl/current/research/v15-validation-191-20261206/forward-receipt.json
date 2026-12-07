@@ -1,0 +1,142 @@
+{
+  "policy": "NFL_SAVED_SCORE_LAW_ALL_NATIVE_STRIKES_V15_R1",
+  "issued_utc": "2026-12-07T03:10:13.437163+00:00",
+  "commitment_sha256": "0552bc7085f1c1b8e2c87d71b75c6b8e065b4049199a69d75d807fbe3b1d8713",
+  "private_file_sha256": "ca98144d342e36bf489d70c4125f9148e8099a624c8a07a1e6e1b33cb95f1d73",
+  "private_bytes": 411311,
+  "contracts": 700,
+  "markets": {
+    "spread": 385,
+    "total": 285,
+    "winner": 30
+  },
+  "fixtures": {
+    "2026_13_DAL_SEA": {
+      "cutoff_utc": "2026-12-08T01:00:00+00:00",
+      "market_contracts": {
+        "spread": 27,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_ATL_CLE": {
+      "cutoff_utc": "2026-12-13T17:45:00+00:00",
+      "market_contracts": {
+        "spread": 25,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_BUF_GB": {
+      "cutoff_utc": "2026-12-14T01:05:00+00:00",
+      "market_contracts": {
+        "spread": 25,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_CHI_MIA": {
+      "cutoff_utc": "2026-12-13T17:45:00+00:00",
+      "market_contracts": {
+        "spread": 27,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_DEN_NYJ": {
+      "cutoff_utc": "2026-12-13T17:45:00+00:00",
+      "market_contracts": {
+        "spread": 25,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_HOU_WAS": {
+      "cutoff_utc": "2026-12-13T17:45:00+00:00",
+      "market_contracts": {
+        "spread": 25,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_IND_PHI": {
+      "cutoff_utc": "2026-12-13T17:45:00+00:00",
+      "market_contracts": {
+        "spread": 25,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_KC_CIN": {
+      "cutoff_utc": "2026-12-13T17:45:00+00:00",
+      "market_contracts": {
+        "spread": 24,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_LAC_LV": {
+      "cutoff_utc": "2026-12-13T20:50:00+00:00",
+      "market_contracts": {
+        "spread": 25,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_LA_SF": {
+      "cutoff_utc": "2026-12-13T21:10:00+00:00",
+      "market_contracts": {
+        "spread": 25,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_MIN_NE": {
+      "cutoff_utc": "2026-12-11T01:00:00+00:00",
+      "market_contracts": {
+        "spread": 27,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_NO_CAR": {
+      "cutoff_utc": "2026-12-13T17:45:00+00:00",
+      "market_contracts": {
+        "spread": 27,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_NYG_SEA": {
+      "cutoff_utc": "2026-12-13T21:10:00+00:00",
+      "market_contracts": {
+        "spread": 27,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_TB_BAL": {
+      "cutoff_utc": "2026-12-13T17:45:00+00:00",
+      "market_contracts": {
+        "spread": 24,
+        "total": 19,
+        "winner": 2
+      }
+    },
+    "2026_14_TEN_DET": {
+      "cutoff_utc": "2026-12-13T17:45:00+00:00",
+      "market_contracts": {
+        "spread": 27,
+        "total": 19,
+        "winner": 2
+      }
+    }
+  },
+  "contract_clock": "Forecast decisions for tickers listed in the earlier snapshot. Resolve only after the shared exact cutoff target has been sealed.",
+  "serialization": "Logical digest is SHA-256 of UTF-8 Python json.dumps(slate minus commitment_sha256, sort_keys=True, separators=(\",\",\":\"), allow_nan=False). File digest covers all bytes including any final LF.",
+  "side_lookup": "Earliest chronological commitment covering the same game, cutoff, market, ticker and native signed terms. Break a same-clock tie by commitment digest. Grade only the observed or separately certified selected line.",
+  "unresolved_terms_or_targets": 0,
+  "matching_test": "Exact ticker, fixture, cutoff and terms matched. Changed ticker, terms and cutoff each rejected.",
+  "verified_private_space_and_s3_bytes": true,
+  "s3_server_last_modified_utc": "2026-12-07T03:11:27+00:00"
+}
