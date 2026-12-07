@@ -17,3 +17,5 @@ The picks board covers all 28 games from December 6 through the following Monday
 [Additional saved spread and total models](saved-family-recovery.md) · [Reproduce the sealed Sunday decisions](replay-tools/README.md)
 
 [R12 qualification and owner launch command](next-run.md)
+
+[Why Detroit–Atlanta had no qualifying total and how 1.80× compares across 189 finals](payout-floor-comparison.md)

@@ -35,6 +35,8 @@ The board covers all 27 games from Sunday, December 6 through Sunday, December 1
 | BUF @ GB | Dec 13, 5:05 PM | BUF 65% | Awaiting verified line | Awaiting verified line |
 | PIT @ JAX | Dec 14, 5:00 PM | JAX 84% | Awaiting verified line | Awaiting verified line |
 
+Detroit–Atlanta had 19 total lines. At 9:45 a.m. Pacific, Over 53.5 paid 1.851852× and Under paid 2.127660×. That pair missed 1.86× on Over and qualified at 1.80×. [Payout-floor comparison across 189 finals](payout-floor-comparison.md)
+
 ## What the score forecast favors if the line changes
 
 These are model thresholds in points for the half-point lines Kalshi uses. They do not establish that a contract or quote was available. If the away handicap is at least the displayed value, the model favors the away side; otherwise it favors the home side. The total cutoffs come from the median of the issued combined-score distribution. The quoted preview above uses the actual contract observed.
