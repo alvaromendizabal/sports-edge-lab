@@ -3,13 +3,13 @@
 
 [Latest verified owner export](v15/owner-runs/README.md) · [Rolling pregame board](v15/forward/week.md)
 
-As of December 07, 02:41 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 03:22 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
 |---|---:|---:|---:|---:|
 | Winner | 670/901 (74.4%) | 558/780 (71.5%) | 591/780 (75.8%) | 0 |
-| Spread | 314/621 (50.6%) | 314/621 (50.6%) | 315/621 (50.7%) | 280 |
-| Total | 258/559 (46.2%) | 258/559 (46.2%) | 271/559 (48.5%) | 342 |
+| Spread | 330/658 (50.2%) | 330/658 (50.2%) | 331/658 (50.3%) | 243 |
+| Total | 284/606 (46.9%) | 284/606 (46.9%) | 300/606 (49.5%) | 295 |
 
 Spreads and totals use the certified T−15 pair with the highest lower gross payout. Season records above use retrospective cutoff-valid predictions.
 
@@ -19,17 +19,17 @@ No FBS-involved game is scheduled for 2026-12-07.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | early quote preview |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge |
 
 **Highest comparable 2026 validation scores**. Rankings used 2026 outcomes.
 
 | Market | Correct / graded | Matched model / Kalshi | Matched games |
 |---|---:|---:|---:|
 | Winner | 704/901 | 592–593 / 591 | 780 |
-| Spread | 337/621 | 337 / 315 | 621 |
-| Total | 293/559 | 293 / 271 | 559 |
+| Spread | 354/658 | 354 / 331 | 658 |
+| Total | 312/606 | 312 / 300 | 606 |
 
-[Production comparison and direct/fallback coverage](v15/current/README.md) · [Full upcoming season](v15/forward/postseason-20261207/README.md)
+[Production comparison and direct/fallback coverage](v15/owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/README.md) · [Full upcoming season](v15/forward/postseason-20261207/README.md)
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
@@ -37,19 +37,11 @@ No FBS-involved game is scheduled for 2026-12-07.
 - Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.
 - Total · 277/559 (49.6%). Matched model 277/559, Kalshi 271/559.
 
-**V165 qualification validation** · [Updated coverage, scorecards and native proof](v15/research/v165-qualification/README.md)
-
-| Market | Fixed model | Matched model / Kalshi | Unresolved finals |
-|---|---:|---:|---:|
-| Winner | 670/901 | 558 / 591 (780 games) | 0 |
-| Spread | 330/658 | 330 / 331 (658 games) | 243 |
-| Total | 284/606 | 284 / 300 (606 games) | 295 |
-
 [V162 production feature-removal comparisons](v15/research/v162-production/README.md) · 76 of 76 completed on held weeks. 0 were new in production and 76 were reused.
 
 [December 7 held-week classifier study](v15/research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
 
-[Held-week tests, uncertainty and transfer results](v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](v15/owner-runs/README.md) · [Season scorecards](v15/current/README.md) · [Every fixture](v15/current/season.csv) · [Forward issues](v15/forward/week.csv) · [Proof and coverage gaps](v15/current/coverage-gaps.csv.gz)
+[Held-week tests, uncertainty and transfer results](v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](v15/owner-runs/README.md) · [Season scorecards](v15/owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/README.md) · [Every fixture](v15/owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/season.csv) · [Forward issues](v15/forward/week.csv) · [Proof and coverage gaps](v15/owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
 <!-- FBS_V14_CURRENT -->
