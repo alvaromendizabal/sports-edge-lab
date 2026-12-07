@@ -1,7 +1,7 @@
 <!-- FBS_V14_CURRENT -->
 ## FBS football · 2026 season on Kalshi
 
-Through December 06, 2026 at 04:13 PM PST, the best retained football models picked **678/901 (75.25%) winners**, **287/544 (52.76%) spreads** and **181/365 (49.59%) totals** across 901 completed games.
+Through December 06, 2026 at 04:22 PM PST, the best retained football models picked **678/901 (75.25%) winners**, **287/544 (52.76%) spreads** and **181/365 (49.59%) totals** across 901 completed games.
 
 On the matched paired-price games, the football winner model had 562/776 (72.42%). Shorter gross payout records were 587/776 on all-price winners, 272/544 on spread, 183/365 on total.
 
