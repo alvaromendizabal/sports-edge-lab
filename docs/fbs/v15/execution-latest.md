@@ -1,19 +1,19 @@
 # Latest verified FBS production run
 
-V163 finished December 7 at 1:57:33 p.m. Pacific. All six stages completed. The public board contains 42 verified files. It covers 901 completed games, 41 named upcoming fixtures and seven open postseason slots.
+V164 completed all six stages and 21 substages at 2026-12-07T22:41:54.239167+00:00. The verified return has 76 private files and the public season board has 52 files. The 60/60 weekly comparisons include 40 new results.
 
 | Production evidence | Value |
 |---|---|
-| Owner run | `20261207T215636687486Z-5ff7dbfa` |
-| Started UTC | `2026-12-07T21:56:36.823465+00:00` |
-| Finished UTC | `2026-12-07T21:57:33.775210+00:00` |
-| Executable SHA-256 | `f3888e6536fae0626f717f599e31f738545ad5cf2cdf53a7248713d6f4531f52` |
-| Execution receipt SHA-256 | `bd0616b0792102e3c3c6ce97ebb1039919a0fc21322cbf0a118b1912dd21a024` |
-| Production manifest SHA-256 | `dcc979068f4eba5e3cf56350b983e173e68411be8c67fc2bd08c151b3bef096a` |
-| Public board SHA-256 | `b80099c3b1036cc3a287176dbd9fb59af7ab1e5ead7aeeffcd05ef24e6819a38` |
+| Owner run | `20261207T224110539981Z-6829495b` |
+| Started UTC | `2026-12-07T22:41:10.673458+00:00` |
+| Finished UTC | `2026-12-07T22:41:54.239167+00:00` |
+| Executable SHA-256 | `9a4cc054b4b75025e63de2816b763a58272cde702d7f42e8a944faa98598e5c7` |
+| Execution receipt SHA-256 | `2c9838340177f1ba32c9ff0a03f37048a775f216b8a48b03d58cb54c25d4ef34` |
+| Production manifest SHA-256 | `42f91c669bfaf408619367000b8ab6880052f6be3c626ce8b408345e32c2bedf` |
+| Public board SHA-256 | `29fd88167c536a98214acf826dcd9a14da0eb446af0cf097c045b76dc0206e21` |
 
-[V163 score-distribution validation](research/v163-production/README.md) · [All 42 production file digests](current/sync-receipt.json) · [Proof, coverage and matched controls](current/README.md) · [Season inventory](current/season.csv) · [Current pregame picks](forward/week.md)
+The SageMaker owner verified its S3 return and handed the ten-file GitHub export to the connected publisher. The published edition includes the 2:41:32 p.m. Pacific Army–Navy market observations and separate winner, spread and total issue clocks.
 
-[V163 package qualification](research/v163-qualification/README.md) · [V162 production receipt](https://github.com/alvaromendizabal/sports-edge-lab/blob/94466833bca479f3f60989d0503f02a30cc5fd2c/docs/fbs/v15/execution-latest.md) · [V156–V158 recovery record](../v14/owner-status.md)
+[V164 production results](research/v164-production/README.md) · [All 52 verified board file digests](current/sync-receipt.json) · [Owner export and digests](owner-runs/42f91c669bfaf408619367000b8ab6880052f6be3c626ce8b408345e32c2bedf/README.md) · [All fixtures](current/season.csv) · [Latest pregame picks](forward/week.md) · [All named postseason games](forward/postseason-20261207/README.md)
 
-[V164 qualification and owner launch](research/v164-qualification/README.md)
+[V164 qualification](research/v164-qualification/README.md) · [V163 production](research/v163-production/README.md) · [V156–V158 recovery](../v14/owner-status.md)

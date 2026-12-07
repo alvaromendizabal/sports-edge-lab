@@ -1,0 +1,32 @@
+{
+  "as_of_utc": "2026-12-07T22:41:32.409189+00:00",
+  "board_sha256": "29fd88167c536a98214acf826dcd9a14da0eb446af0cf097c045b76dc0206e21",
+  "files": {
+    "coverage-gaps.csv.gz": {
+      "bytes": 62072,
+      "sha256": "64458084b968f6be871672722bdee07fcb668f2557164aa5d20e86af99c16ea1"
+    },
+    "coverage.csv": {
+      "bytes": 849,
+      "sha256": "c69594756a0e76a59ffe5c3976e677a4f34e3c6b55ff58f0247bd4759408cbb8"
+    },
+    "next-seven-days.csv": {
+      "bytes": 1245,
+      "sha256": "84c0333ded6e7a64d19a0e4bc31246d0d547d4a955bf4e54a9b1907128a766ef"
+    },
+    "season.csv": {
+      "bytes": 443454,
+      "sha256": "f17a969d9f7b3b8e47cabf75190f502d5658c08344c1085f07e4fdbb9c827702"
+    },
+    "targets-and-picks.csv.gz": {
+      "bytes": 808222,
+      "sha256": "383b5fb54aed71937af22fc48f079573c067e5cb2d7b70aea82678a5fb049374"
+    },
+    "validation-headlines.csv": {
+      "bytes": 38313,
+      "sha256": "385d846e705a6eeb2cfd5cf3a55de098c50ac4861bfa4ec82ed1c846057c61a4"
+    }
+  },
+  "manifest_sha256": "42f91c669bfaf408619367000b8ab6880052f6be3c626ce8b408345e32c2bedf",
+  "owner": "FBS"
+}

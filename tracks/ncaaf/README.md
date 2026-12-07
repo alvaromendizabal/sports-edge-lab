@@ -1,7 +1,7 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-As of December 07, 01:56 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 02:41 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
 |---|---:|---:|---:|---:|
@@ -17,21 +17,23 @@ No FBS-involved game is scheduled for 2026-12-07.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge · owner package qualification |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge |
 
-**Current verified production** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
+**Highest comparable 2026 validation scores**. Rankings used 2026 outcomes.
+
+| Market | Correct / graded | Matched model / Kalshi | Matched games |
+|---|---:|---:|---:|
+| Winner | 704/901 | 592–593 / 591 | 780 |
+| Spread | 337/621 | 337 / 315 | 621 |
+| Total | 293/559 | 293 / 271 | 559 |
+
+[Production comparison and direct/fallback coverage](../../docs/fbs/v15/execution-latest.md) · [Full upcoming season](../../docs/fbs/v15/forward/postseason-20261207/README.md)
+
+**Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
 - Winner · 694/901 (77.0%). Matched model 581/780, Kalshi 591/780.
 - Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.
 - Total · 277/559 (49.6%). Matched model 277/559, Kalshi 271/559.
-
-**V164 qualification validation** · [Qualification fixture ledger, scorecards and native proof](../../docs/fbs/v15/research/v164-qualification/README.md)
-
-| Market | Fixed model | Matched model / Kalshi | Unresolved finals |
-|---|---:|---:|---:|
-| Winner | 670/901 | 558 / 591 (780 games) | 0 |
-| Spread | 314/621 | 314 / 315 (621 games) | 280 |
-| Total | 258/559 | 258 / 271 (559 games) | 342 |
 
 [V162 production feature-removal comparisons](../../docs/fbs/v15/research/v162-production/README.md) · 76 of 76 completed on held weeks. 0 were new in production and 76 were reused.
 
