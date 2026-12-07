@@ -1,5 +1,197 @@
 {
- "as_of_utc": "2026-12-07T02:09:29.369226Z",
+ "additional_saved_policy_comparisons": {
+  "description": "Additional recovered frozen integer-residual model, plus its shorter-payout fallback. Model training and uncertainty calibration ended in spring 2026. Component-support receipt and pregame point issue must predate T\u221215. Each contender uses the same native line. These two recovered-policy comparisons are additional to the nine registered transfer policies.",
+  "direct": "frozen_residual_distribution",
+  "distinct_additional_trials": 2,
+  "fallback": "frozen_residual_else_market",
+  "per_target": {
+   "spread_certified": {
+    "frozen_residual_distribution": {
+     "accuracy": 0.666667,
+     "additional_correct_for_70_fixed_denominator": 2,
+     "brier_direct": 0.239921,
+     "brier_direct_support": 33,
+     "control_only_correct": 5,
+     "correct": 22,
+     "direct": 33,
+     "eligible_settled": 65,
+     "fallback": 0,
+     "graded": 33,
+     "matched_control": 33,
+     "matched_control_correct": 17,
+     "matched_model_correct": 22,
+     "missing": 32,
+     "model_only_correct": 10,
+     "wilson95": [
+      0.496079,
+      0.802498
+     ],
+     "wrong": 11
+    },
+    "frozen_residual_else_market": {
+     "accuracy": 0.630769,
+     "additional_correct_for_70_fixed_denominator": 5,
+     "brier_direct": 0.239921,
+     "brier_direct_support": 33,
+     "control_only_correct": 5,
+     "correct": 41,
+     "direct": 33,
+     "eligible_settled": 65,
+     "fallback": 32,
+     "graded": 65,
+     "matched_control": 65,
+     "matched_control_correct": 36,
+     "matched_model_correct": 41,
+     "missing": 0,
+     "model_only_correct": 10,
+     "wilson95": [
+      0.509238,
+      0.737706
+     ],
+     "wrong": 24
+    }
+   },
+   "spread_observed": {
+    "frozen_residual_distribution": {
+     "accuracy": 0.592593,
+     "additional_correct_for_70_fixed_denominator": 12,
+     "brier_direct": 0.260118,
+     "brier_direct_support": 108,
+     "control_only_correct": 29,
+     "correct": 64,
+     "direct": 108,
+     "eligible_settled": 280,
+     "fallback": 0,
+     "graded": 108,
+     "matched_control": 108,
+     "matched_control_correct": 71,
+     "matched_model_correct": 64,
+     "missing": 172,
+     "model_only_correct": 22,
+     "wilson95": [
+      0.498294,
+      0.68053
+     ],
+     "wrong": 44
+    },
+    "frozen_residual_else_market": {
+     "accuracy": 0.632143,
+     "additional_correct_for_70_fixed_denominator": 19,
+     "brier_direct": 0.260118,
+     "brier_direct_support": 108,
+     "control_only_correct": 29,
+     "correct": 177,
+     "direct": 108,
+     "eligible_settled": 280,
+     "fallback": 172,
+     "graded": 280,
+     "matched_control": 280,
+     "matched_control_correct": 184,
+     "matched_model_correct": 177,
+     "missing": 0,
+     "model_only_correct": 22,
+     "wilson95": [
+      0.574227,
+      0.686482
+     ],
+     "wrong": 103
+    }
+   },
+   "total_certified": {
+    "frozen_residual_distribution": {
+     "accuracy": 0.5,
+     "additional_correct_for_70_fixed_denominator": 4,
+     "brier_direct": 0.24438,
+     "brier_direct_support": 20,
+     "control_only_correct": 3,
+     "correct": 10,
+     "direct": 20,
+     "eligible_settled": 52,
+     "fallback": 0,
+     "graded": 20,
+     "matched_control": 20,
+     "matched_control_correct": 9,
+     "matched_model_correct": 10,
+     "missing": 32,
+     "model_only_correct": 4,
+     "wilson95": [
+      0.299298,
+      0.700702
+     ],
+     "wrong": 10
+    },
+    "frozen_residual_else_market": {
+     "accuracy": 0.5,
+     "additional_correct_for_70_fixed_denominator": 11,
+     "brier_direct": 0.24438,
+     "brier_direct_support": 20,
+     "control_only_correct": 3,
+     "correct": 26,
+     "direct": 20,
+     "eligible_settled": 52,
+     "fallback": 32,
+     "graded": 52,
+     "matched_control": 52,
+     "matched_control_correct": 25,
+     "matched_model_correct": 26,
+     "missing": 0,
+     "model_only_correct": 4,
+     "wilson95": [
+      0.368859,
+      0.631141
+     ],
+     "wrong": 26
+    }
+   },
+   "total_observed": {
+    "frozen_residual_distribution": {
+     "accuracy": 0.657407,
+     "additional_correct_for_70_fixed_denominator": 5,
+     "brier_direct": 0.211849,
+     "brier_direct_support": 108,
+     "control_only_correct": 8,
+     "correct": 71,
+     "direct": 108,
+     "eligible_settled": 318,
+     "fallback": 0,
+     "graded": 108,
+     "matched_control": 108,
+     "matched_control_correct": 72,
+     "matched_model_correct": 71,
+     "missing": 210,
+     "model_only_correct": 7,
+     "wilson95": [
+      0.563881,
+      0.74012
+     ],
+     "wrong": 37
+    },
+    "frozen_residual_else_market": {
+     "accuracy": 0.672956,
+     "additional_correct_for_70_fixed_denominator": 9,
+     "brier_direct": 0.211849,
+     "brier_direct_support": 108,
+     "control_only_correct": 8,
+     "correct": 214,
+     "direct": 108,
+     "eligible_settled": 318,
+     "fallback": 210,
+     "graded": 318,
+     "matched_control": 318,
+     "matched_control_correct": 215,
+     "matched_model_correct": 214,
+     "missing": 0,
+     "model_only_correct": 7,
+     "wilson95": [
+      0.619597,
+      0.722187
+     ],
+     "wrong": 104
+    }
+   }
+  }
+ },
+ "as_of_utc": "2026-12-07T02:16:12.780155Z",
  "canonical_historical_selection": {
   "annual_sensitivity": null,
   "reason": "No verified two-season target-specific selected policies for both 2024\u201325 and 2025\u201326 in recovered owner assets.",

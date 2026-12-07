@@ -2,17 +2,17 @@
   "league": "ncaam",
   "revision": "V15",
   "full_official_fixture_count": 6085,
-  "completed": 1991,
+  "completed": 1992,
   "exact_cutoff_seconds": 900,
   "rank_representation": "ascending maximum ask, ascending minimum ask, ascending canonical native ticker",
   "spread": {
     "coverage": {
-      "certified_selected": 162,
+      "certified_selected": 163,
       "certified_outside_old_floor": 64,
-      "certified_settled_and_officially_crosschecked": 162,
-      "observed_selected": 300,
+      "certified_settled_and_officially_crosschecked": 163,
+      "observed_selected": 301,
       "observed_outside_old_floor": 151,
-      "observed_settled_and_officially_crosschecked": 300
+      "observed_settled_and_officially_crosschecked": 301
     },
     "example": {
       "game_id": "ncaam:ncaa:contest:6654990",
@@ -52,23 +52,23 @@
   },
   "total": {
     "coverage": {
-      "certified_selected": 20,
-      "observed_selected": 1062,
-      "observed_settled_and_officially_crosschecked": 1062,
+      "certified_selected": 156,
+      "observed_selected": 1063,
+      "observed_settled_and_officially_crosschecked": 1063,
       "observed_outside_old_floor": 505,
-      "certified_settled_and_officially_crosschecked": 20,
-      "certified_outside_old_floor": 2
+      "certified_settled_and_officially_crosschecked": 156,
+      "certified_outside_old_floor": 33
     },
     "example": {
-      "game_id": "ncaam:ncaa:contest:6649052",
-      "away": "Coppin St.",
-      "home": "Bradley",
-      "away_final": 54,
-      "home_final": 56,
-      "utc_cutoff": "2026-11-12T22:45:00Z",
-      "pacific_cutoff": "2026-11-12T14:45:00-08:00",
-      "schedule_published_at": "2026-11-12T07:55:36Z",
-      "verified_ticker": "KXNCAAMBTOTAL-26NOV12COPPBRAD-131",
+      "game_id": "ncaam:ncaa:contest:6650997",
+      "away": "Wofford",
+      "home": "Tennessee",
+      "away_final": 59,
+      "home_final": 90,
+      "utc_cutoff": "2026-11-03T22:45:00Z",
+      "pacific_cutoff": "2026-11-03T14:45:00-08:00",
+      "schedule_published_at": "2026-11-03T07:55:36Z",
+      "verified_ticker": "KXNCAAMBTOTAL-26NOV03WOFTENN-155",
       "raw_yes_ask": "27/50",
       "raw_no_ask": "47/100",
       "yes_gross_payout": "50/27",
@@ -77,22 +77,22 @@
       "named_no": "Under",
       "yes_handicap": null,
       "no_handicap": null,
-      "strict_threshold": "130.5",
+      "strict_threshold": "154.5",
       "true_threshold_predicate": "final combined points > threshold",
       "rank": [
         "27/50",
         "47/100",
-        "KXNCAAMBTOTAL-26NOV12COPPBRAD-131"
+        "KXNCAAMBTOTAL-26NOV03WOFTENN-155"
       ],
       "menu_count": 15,
-      "exact_pairs_at_cutoff": 15,
+      "exact_pairs_at_cutoff": 9,
       "settled_side": "NO",
-      "schedule_sha256": "834ad2413c82d1a8089c3bf3a897946aee9589af57adc3ddc8c1df7d059b711d",
-      "price_sha256": "b2dc1c878c79db3b6e2e7a8019de3fac491d8d7ca3c109f6f3df73e377c00b8e",
-      "terms_sha256": "6225d1fc59fc66836c571e8a79f8773f47deb14661506af562f0bb30162e9991",
-      "target_evidence_sha256": "c026fcb197d9ce16158df616d0159aab6826333168a48894535710bcaa870e09",
+      "schedule_sha256": "6837fa4abf69a07177b5ebb041c70cc08263e58f64e5a56836acceb00671810d",
+      "price_sha256": "9986acd73d05bbe08739b6093d0ea6d911b0609314344e0bc8253fce77702e2b",
+      "terms_sha256": "d1238e126c618dfda64f2e8011009e61f9cc270e36abdff09ba3e48aba2388d1",
+      "target_evidence_sha256": "867e19f98209690ad99461a24370b58bb96f457d3a0e0ee55b10fba99a35d50c",
       "overtime": "included in official final result"
     },
-    "seal_sha256": "e8f71d5038686052dec04b2799f612daf9f19ab026d7c5e281e8f1b30bc7ceac"
+    "seal_sha256": "134c839b9183a94ebcae6046ab4b594fad9b447ffc152ff3adac2e99f9af8d2a"
   }
 }

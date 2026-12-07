@@ -1,0 +1,65 @@
+{
+  "ncaam": {
+    "through": "2026-12-07T02:18:58.209095+00:00",
+    "league": "ncaam",
+    "delta": [
+      {
+        "game_id": "ncaam:ncaa:contest:6653564",
+        "away": "Tulsa",
+        "home": "Missouri St.",
+        "prior_status": "in_progress",
+        "new_status": "completed",
+        "source_sha256": "7f589c45568c8882880d03901678a029d5aa37005587f6b864612741511d48fa",
+        "scheduled_start": "2026-12-07T00:00:00Z",
+        "cutoff": "2026-12-06T23:45:00Z",
+        "official_score": {
+          "home": 50,
+          "away": 75
+        },
+        "markets": {
+          "winner": {
+            "ticker": "KXNCAAMBGAME-26DEC06TLSAMOSU-MOSU",
+            "status": "finalized",
+            "native_result": "no",
+            "settlement_value": "0.0000",
+            "settled_at": "2026-12-07T02:11:14.167007Z",
+            "market_receipt_sha256": "e73a6356a3077778b5d4b886680457712e755ad67648969da726ec83838b59ea",
+            "frozen_policy_pick": "Tulsa",
+            "control": "Tulsa"
+          },
+          "spread": {
+            "ticker": "KXNCAAMBSPREAD-26DEC06TLSAMOSU-TLSA11",
+            "status": "finalized",
+            "native_result": "yes",
+            "settlement_value": "1.0000",
+            "settled_at": "2026-12-07T02:11:19.16124Z",
+            "market_receipt_sha256": "9624da898f38768e9496d6759a7ffe9d3ba9df3fe76605b8bd274359334105c3",
+            "frozen_policy_pick": "Missouri St. +10.5",
+            "control": "YES"
+          },
+          "total": {
+            "ticker": "KXNCAAMBTOTAL-26DEC06TLSAMOSU-142",
+            "status": "finalized",
+            "native_result": "no",
+            "settlement_value": "0.0000",
+            "settled_at": "2026-12-07T02:13:34.06217Z",
+            "market_receipt_sha256": "ffe088c65a30622cc50ac8c3016e47797a250c3a73ef5296534305d600e32e23",
+            "frozen_policy_pick": "Over 141.5",
+            "control": "YES"
+          }
+        }
+      }
+    ],
+    "source_sha256": "7f589c45568c8882880d03901678a029d5aa37005587f6b864612741511d48fa",
+    "completed_at_freeze": 1991,
+    "completed_after": 1992
+  },
+  "ncaaw": {
+    "through": "2026-12-07T02:18:45.665510+00:00",
+    "league": "ncaaw",
+    "delta": [],
+    "source_sha256": "01da1636c5df2706e034e0050587634a5c1dff420b0da7eda4cb07b328dbec33",
+    "completed_at_freeze": 1944,
+    "completed_after": 1944
+  }
+}

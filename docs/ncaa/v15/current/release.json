@@ -1,0 +1,90 @@
+{
+  "as_of": "2026-12-07T02:21:54.536902+00:00",
+  "main_launched": false,
+  "release_bytes": 1969855,
+  "release_sha256": "41fbc6bda6047a63e027841fff4034bf1789dee614fb6829990fd1b8555e5410",
+  "part_limit_bytes": 536870912,
+  "predecessors_retained": true,
+  "acceptance_receipt_sha256": "a4957e333b580333160e6b624fa0800839539485474869f1bdf931ac8b3d5434",
+  "release_seed": "December 6 at 6:16 p.m. Pacific",
+  "newer_scientific_return": "Tulsa at Missouri State settled after the seed snapshot and is included in the subsequent posted men\u2019s scorecard.",
+  "stream_status": "Native WebSocket credentials unconfigured on this owner. Public predeadline menu capture and exact historical minute-close pricing available when supported.",
+  "owners": {
+    "ncaam": {
+      "immutable_parts": [
+        [
+          2809659,
+          "9022ee19dfd9d81c217c9f2d9c4dbf463c57efd27c1170da87c47f7f90496c52"
+        ]
+      ],
+      "reconstructed_members": 26,
+      "return_sha256": "9022ee19dfd9d81c217c9f2d9c4dbf463c57efd27c1170da87c47f7f90496c52",
+      "source_cache_restore_verified": true,
+      "verified_public_files": 16,
+      "tests": {
+        "interrupted": {
+          "state": "INTERRUPTED_RESUMABLE",
+          "native_work": 1,
+          "rate_estimated_usd": 0.00971,
+          "rate_usd_per_hour": 0.857,
+          "actual_billed_usd": null,
+          "verified_return": "53ff4f890f6486c3b5a34e58dd5499742b09c2bd2ec3938808795cc5e423fb67"
+        },
+        "resumed": {
+          "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+          "native_work": 1,
+          "rate_estimated_usd": 0.00581,
+          "rate_usd_per_hour": 0.857,
+          "actual_billed_usd": null,
+          "verified_return": "9022ee19dfd9d81c217c9f2d9c4dbf463c57efd27c1170da87c47f7f90496c52"
+        },
+        "warm": {
+          "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+          "native_work": 0,
+          "rate_estimated_usd": 0.00141,
+          "rate_usd_per_hour": 0.857,
+          "actual_billed_usd": null,
+          "verified_return": "9022ee19dfd9d81c217c9f2d9c4dbf463c57efd27c1170da87c47f7f90496c52"
+        }
+      }
+    },
+    "ncaaw": {
+      "immutable_parts": [
+        [
+          2326726,
+          "73c075fc3baeda3740d0bbc74c926c678a0bbff11abe780d06796cb08986ada8"
+        ]
+      ],
+      "reconstructed_members": 24,
+      "return_sha256": "73c075fc3baeda3740d0bbc74c926c678a0bbff11abe780d06796cb08986ada8",
+      "source_cache_restore_verified": true,
+      "verified_public_files": 16,
+      "tests": {
+        "interrupted": {
+          "state": "INTERRUPTED_RESUMABLE",
+          "native_work": 0,
+          "rate_estimated_usd": 0.00971,
+          "rate_usd_per_hour": 0.857,
+          "actual_billed_usd": null,
+          "verified_return": "8e72d0c9e3e1a653f16c2603e878a00e3a26b0955bdfd4a59f37e1af264c99fd"
+        },
+        "resumed": {
+          "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+          "native_work": 2,
+          "rate_estimated_usd": 0.00581,
+          "rate_usd_per_hour": 0.857,
+          "actual_billed_usd": null,
+          "verified_return": "73c075fc3baeda3740d0bbc74c926c678a0bbff11abe780d06796cb08986ada8"
+        },
+        "warm": {
+          "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+          "native_work": 0,
+          "rate_estimated_usd": 0.00141,
+          "rate_usd_per_hour": 0.857,
+          "actual_billed_usd": null,
+          "verified_return": "73c075fc3baeda3740d0bbc74c926c678a0bbff11abe780d06796cb08986ada8"
+        }
+      }
+    }
+  }
+}

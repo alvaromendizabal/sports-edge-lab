@@ -52,27 +52,27 @@
   },
   "total": {
     "coverage": {
-      "certified_selected": 2,
+      "certified_selected": 52,
       "observed_selected": 322,
       "observed_outside_old_floor": 260,
       "observed_settled_and_officially_crosschecked": 318,
-      "certified_settled_and_officially_crosschecked": 2,
-      "certified_outside_old_floor": 1
+      "certified_outside_old_floor": 28,
+      "certified_settled_and_officially_crosschecked": 52
     },
     "example": {
-      "game_id": "ncaaw:ncaa:contest:6651886",
-      "away": "South Dakota St.",
-      "home": "Illinois St.",
-      "away_final": 81,
-      "home_final": 78,
-      "utc_cutoff": "2026-12-06T19:45:00Z",
-      "pacific_cutoff": "2026-12-06T11:45:00-08:00",
-      "schedule_published_at": "2026-12-03T19:13:19.014581Z",
-      "verified_ticker": "KXNCAAWBTOTAL-26DEC06SDSTILST-140",
-      "raw_yes_ask": "53/100",
-      "raw_no_ask": "57/100",
-      "yes_gross_payout": "100/53",
-      "no_gross_payout": "100/57",
+      "game_id": "ncaaw:ncaa:contest:6648096",
+      "away": "Detroit Mercy",
+      "home": "Illinois",
+      "away_final": 50,
+      "home_final": 84,
+      "utc_cutoff": "2026-11-04T23:45:00Z",
+      "pacific_cutoff": "2026-11-04T15:45:00-08:00",
+      "schedule_published_at": "2026-11-04T18:55:36Z",
+      "verified_ticker": "KXNCAAWBTOTAL-26NOV04DETILL-140",
+      "raw_yes_ask": "57/100",
+      "raw_no_ask": "18/25",
+      "yes_gross_payout": "100/57",
+      "no_gross_payout": "25/18",
       "named_yes": "Over",
       "named_no": "Under",
       "yes_handicap": null,
@@ -80,19 +80,19 @@
       "strict_threshold": "139.5",
       "true_threshold_predicate": "final combined points > threshold",
       "rank": [
+        "18/25",
         "57/100",
-        "53/100",
-        "KXNCAAWBTOTAL-26DEC06SDSTILST-140"
+        "KXNCAAWBTOTAL-26NOV04DETILL-140"
       ],
       "menu_count": 11,
-      "exact_pairs_at_cutoff": 11,
-      "settled_side": "YES",
-      "schedule_sha256": "b1aa398f780e2dd58b6263b891b60c21769c2cf149a0e6b01ace96b949edfb9b",
-      "price_sha256": "d539654ff4868ca3afa9d20a94e82b739c4d2b0490a1695fc6ad6728bfe9201b",
-      "terms_sha256": "f938c088d7437b3cb134c93638045fdd8d779e557926faaa20b53f38c7c8e3b3",
-      "target_evidence_sha256": "acedb24d69db8ab1af8e35f220ca5ceca583e0858122cb77c9d578a3cd2b1cd6",
+      "exact_pairs_at_cutoff": 4,
+      "settled_side": "NO",
+      "schedule_sha256": "075653e5b0c7f46be113587151bc102f0a2cbe4b7ac7cb1dbbaa32425d4cf6af",
+      "price_sha256": "2cc7ddf4b6349836c540b45a42c24a14393b8ec54892b7b885a8c28f515baa72",
+      "terms_sha256": "3b288d5a0e3cc4c083aa527024c568f846629411b99050bc20bff9751bbc5cdd",
+      "target_evidence_sha256": "15a4dbc2a2c744e38fb8f65cdb35871aa72cc98d306128591241d7f42e12a068",
       "overtime": "included in official final result"
     },
-    "seal_sha256": "71de573fe4b8b70d5f9f3c4953174763d6f19179ee4cd50df11d450014453d77"
+    "seal_sha256": "518252cd39a61e897f938fd26222f0439a6a45a94159bcd23101729d8acbd1b2"
   }
 }

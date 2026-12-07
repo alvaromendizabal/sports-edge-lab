@@ -1,6 +1,6 @@
 # NCAA Division I women · 2026–27 validation
 
-Schedule and results through December 6, 2026 at 6:09 PM Pacific. The ledger contains **5,785 announced fixtures**, including **1,944 completed games**. Unassigned postseason matchups enter the ledger when announced.
+Schedule and results through December 6, 2026 at 6:16 PM Pacific. The ledger contains **5,785 announced fixtures**, including **1,944 completed games**. Unassigned postseason matchups enter the ledger when announced.
 
 ## Saved forecasts at the V15 line
 
@@ -43,6 +43,21 @@ All rows below use the same selected contract for that game. The nine registered
 
 [All policy scores and fixed-denominator goals](validation.csv) · [Matched three-market and common-row comparisons](matched.csv) · [Every policy decision](validation_rows.csv.gz) · [Coverage and missing reasons](coverage.json)
 
+## Recovered pregame scoring distributions
+
+The two additional comparisons retain each league’s fitted residual distribution, original integer rounding and mixture weights. The score-model training and uncertainty calibration ended in spring 2026. Brier scores cover direct predictions with a verified probability.
+
+| Market | Policy | Correct/graded | 95% interval | Direct / fallback / missing | Matched control | Direct Brier |
+| --- | --- | --- | --- | --- | --- | --- |
+| Spread · certified | Saved distribution | 22/33 (66.7%) | 49.6–80.2% | 33 / 0 / 32 | 17/33 | 0.239921 |
+| Spread · certified | Saved distribution with market fallback | 41/65 (63.1%) | 50.9–73.8% | 33 / 32 / 0 | 36/65 | 0.239921 |
+| Spread · best observed | Saved distribution | 64/108 (59.3%) | 49.8–68.1% | 108 / 0 / 172 | 71/108 | 0.260118 |
+| Spread · best observed | Saved distribution with market fallback | 177/280 (63.2%) | 57.4–68.6% | 108 / 172 / 0 | 184/280 | 0.260118 |
+| Total · certified | Saved distribution | 10/20 (50.0%) | 29.9–70.1% | 20 / 0 / 32 | 9/20 | 0.24438 |
+| Total · certified | Saved distribution with market fallback | 26/52 (50.0%) | 36.9–63.1% | 20 / 32 / 0 | 25/52 | 0.24438 |
+| Total · best observed | Saved distribution | 71/108 (65.7%) | 56.4–74.0% | 108 / 0 / 210 | 72/108 | 0.211849 |
+| Total · best observed | Saved distribution with market fallback | 214/318 (67.3%) | 62.0–72.2% | 108 / 210 / 0 | 215/318 | 0.211849 |
+
 ## Pacific game boards
 
 Next scheduled T−15 is Mon Dec 7, 7:45 AM Pacific for Charleston So. at Ga. Southern.
@@ -51,6 +66,6 @@ Next scheduled T−15 is Mon Dec 7, 7:45 AM Pacific for Charleston So. at Ga. So
 
 [Eight-day board and original issue clocks](week.csv) · [Full fixture ledger](fixtures.csv.gz) · [Native contract examples](target_examples.json) · [Historical validation](../historical.md) · [Both competitions](../README.md)
 
-[Policy-family leaders on identical rows](leaders.csv)
+[Policy-family leaders on identical rows](leaders.csv) · [Three-market comparison for saved distributions](matched_distributions.csv) · [Schedule and venue coverage](census.json)
 
 [Independent transfer tests and dispositions](transfer_results.json)

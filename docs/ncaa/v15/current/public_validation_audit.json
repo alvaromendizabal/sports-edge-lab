@@ -1,0 +1,48 @@
+[
+  {
+    "board_policy_checks": {
+      "all_resolved_market_rows": 2712,
+      "week_pending_predeadline_or_TBD_market_rows": 608,
+      "week_resolved_market_rows": 76
+    },
+    "finals": 1992,
+    "independent_ledger_checks": "pass",
+    "league": "ncaam",
+    "official": 6085,
+    "three_market": {
+      "certified": {
+        "all_settled": 40,
+        "all_three_direct_and_all_three_controls": 18
+      },
+      "observed": {
+        "all_settled": 289,
+        "all_three_direct_and_all_three_controls": 98
+      }
+    },
+    "validated_policy_cells": 53,
+    "weekly_distinct_games": 345
+  },
+  {
+    "league": "ncaaw",
+    "official": 5785,
+    "finals": 1944,
+    "weekly_distinct_games": 344,
+    "validated_policy_cells": 53,
+    "independent_ledger_checks": "pass",
+    "board_policy_checks": {
+      "all_resolved_market_rows": 1963,
+      "week_resolved_market_rows": 179,
+      "week_pending_predeadline_or_TBD_market_rows": 520
+    },
+    "three_market": {
+      "certified": {
+        "all_settled": 8,
+        "all_three_direct_and_all_three_controls": 5
+      },
+      "observed": {
+        "all_settled": 225,
+        "all_three_direct_and_all_three_controls": 58
+      }
+    }
+  }
+]

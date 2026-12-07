@@ -1,0 +1,20 @@
+{
+  "status_counts": {
+    "completed": 1944,
+    "in_progress": 1,
+    "postponed": 3,
+    "removed_from_current_schedule": 1,
+    "upcoming": 3836
+  },
+  "ledger_rows": 5785,
+  "known_venue": 3377,
+  "unknown_venue": 2408,
+  "unknown_tip": 773,
+  "dated_schedule_refresh_utc": "2026-12-07T01:59:09.568448Z",
+  "future_dates_queried_through": "2027-04-15",
+  "official_sources": [
+    "https://www.ncaa.com/scoreboard/basketball-women/d1",
+    "https://www.espn.com/womens-college-basketball/scoreboard"
+  ],
+  "unassigned_postseason": "Fixtures added when announced; no unassigned pairing counted."
+}

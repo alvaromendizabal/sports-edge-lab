@@ -8,7 +8,7 @@ import csv,json,sys
 PT=ZoneInfo('America/Los_Angeles')
 NAMES={'ncaam':'Men','ncaaw':'Women'}
 MARKETS={'winner_verified':'Winner','spread_certified':'Spread · certified','spread_observed':'Spread · best observed','total_certified':'Total · certified','total_observed':'Total · best observed'}
-POLICIES={'timely_saved_points':'Original pregame score, repriced','issued_else_market':'Original score with market fallback','earlier_date_score_shrink5':'Earlier-game score model','T15_shorter_native':'Shorter Kalshi payout','score5_plus_market_close':'Score and market hybrid','score5_else_market':'Earlier-game score with market fallback','reverse_score5_total_else_market':'Reversed totals with market fallback','earlier_date_score_shrink2':'Earlier-game score, shrinkage 2','earlier_date_score_shrink10':'Earlier-game score, shrinkage 10'}
+POLICIES={'frozen_residual_else_market':'Saved distribution with market fallback','frozen_residual_distribution':'Saved distribution','timely_saved_points':'Original pregame score, repriced','issued_else_market':'Original score with market fallback','earlier_date_score_shrink5':'Earlier-game score model','T15_shorter_native':'Shorter Kalshi payout','score5_plus_market_close':'Score and market hybrid','score5_else_market':'Earlier-game score with market fallback','reverse_score5_total_else_market':'Reversed totals with market fallback','earlier_date_score_shrink2':'Earlier-game score, shrinkage 2','earlier_date_score_shrink10':'Earlier-game score, shrinkage 10'}
 def table(cols,rows):
  def fmt(x):return str(x).replace('|','&#124;').replace('\n',' ')
  return '\n'.join('| '+' | '.join(map(fmt,row))+' |' for row in [cols,['---']*len(cols),*rows])
@@ -25,8 +25,11 @@ def board_day(day,records,league):
    p=r.get(k+'_pick');status=r.get(k+'_issue_status','')
    if p:
     kind={'original pregame winner':'pregame','later V15 reprice of saved points':'repriced'}.get(status,status)
-    return p+(' · '+kind if kind else '')
-   return status or 'Pending'
+    pr=r.get(k+'_pick_probability');confidence=' ('+f'{100*float(pr):.1f}%'+')' if pr else ''
+    label='Early forecast · ' if not r.get(k+'_frozen_side') and r.get(k+'_frozen_route')=='pending target' else ''
+    return label+p+confidence+(' · '+kind if kind else '')
+   condition=r.get('conditional_home_spread_rule' if k=='spread' else 'conditional_total_rule') if k in ('spread','total') and ('pending' in status.lower() or 'tbd' in status.lower()) else None
+   return (status or 'Pending')+(' · score preview · '+condition.replace('; ', ', ') if condition else '')
   scores='—'
   if r.get('predicted_away_score') and r.get('predicted_home_score'):
    scores=f"{float(r['predicted_away_score']):.1f}–{float(r['predicted_home_score']):.1f}"
@@ -42,7 +45,7 @@ def render(out):
   day=str(today+timedelta(days=i));r=[x for x in week if x['date_pacific']==day];f='board-'+day+'.md'
   (out/f).write_text(board_day(day,r,league));links.append(f"[{day[5:]} ({len(r)})]({f})")
  upcoming=sorted(((local(x['cutoff_utc']),x) for x in week if x['cutoff_utc'] and x['status']=='upcoming' and local(x['cutoff_utc'])>now), key=lambda item:(item[0],item[1]['game_id']))
- next_text='No future timed fixture in the board.' if not upcoming else 'Next scheduled T−15 is '+upcoming[0][0].strftime('%a %b %-d, %-I:%M %p Pacific')+' for '+', '.join(v['away']+' at '+v['home'] for t,v in upcoming if t==upcoming[0][0])+'.'
+ next_text='No future timed fixture in the board.' if not upcoming else 'Next scheduled T−15 is '+upcoming[0][0].strftime('%a %b %-d, %-I:%M %p Pacific')+' for '+', '.join(v['away']+' at '+v['home'] for t,v in upcoming if t==upcoming[0][0]).rstrip('.')+'.'
  lines=[f'# NCAA Division I {name.lower()} · 2026–27 validation',f"Schedule and results through {now.strftime('%B %-d, %Y at %-I:%M %p Pacific')}. The ledger contains **{j['official_fixtures']:,} announced fixtures**, including **{j['completed_fixtures']:,} completed games**. Unassigned postseason matchups enter the ledger when announced.",'## Saved forecasts at the V15 line','The score forecast existed before the cutoff. The spread and total sides below are retrospective repricings on the frozen contract. The control takes the shorter payout on that same contract and selects native NO on a tie. A certified row also counts in best observed.']
  data=[]
  for k,label in MARKETS.items():
@@ -54,6 +57,13 @@ def render(out):
   for policy in ['issued_else_market','earlier_date_score_shrink5','T15_shorter_native','score5_plus_market_close']:
    a=j['policy_scorecards'][k][policy];data.append([label,POLICIES[policy],grade(a),interval(a),f"{a['direct']} / {a['fallback']} / {a['missing']}",f"{a['matched_control_correct']}/{a['matched_control']}",f"{a['model_only_correct']} / {a['control_only_correct']}"])
  lines.extend([table(['Market','Policy','Correct/graded','95% interval','Direct / fallback / missing','Matched control','Model-only / control-only'],data),'[All policy scores and fixed-denominator goals](validation.csv) · [Matched three-market and common-row comparisons](matched.csv) · [Every policy decision](validation_rows.csv.gz) · [Coverage and missing reasons](coverage.json)'])
+ extra=j.get('additional_saved_policy_comparisons',{}).get('per_target',{})
+ if extra:
+  pts=[]
+  for k,pols in extra.items():
+   for policy,a in pols.items():
+    pts.append([MARKETS[k],'Saved distribution' if policy=='frozen_residual_distribution' else 'Saved distribution with market fallback',grade(a),interval(a),f"{a['direct']} / {a['fallback']} / {a['missing']}",f"{a['matched_control_correct']}/{a['matched_control']}",a.get('brier_direct') if a.get('brier_direct') is not None else '—'])
+  lines.extend(['## Recovered pregame scoring distributions','The two additional comparisons retain each league’s fitted residual distribution, original integer rounding and mixture weights. The score-model training and uncertainty calibration ended in spring 2026. Brier scores cover direct predictions with a verified probability.',table(['Market','Policy','Correct/graded','95% interval','Direct / fallback / missing','Matched control','Direct Brier'],pts)])
  lines+=['## Pacific game boards',next_text,' · '.join(links),'[Eight-day board and original issue clocks](week.csv) · [Full fixture ledger](fixtures.csv.gz) · [Native contract examples](target_examples.json) · [Historical validation](../historical.md) · [Both competitions](../README.md)']
  (out/'README.md').write_text('\n\n'.join(lines)+'\n')
  return dict(league=league,as_of=now.isoformat(),next_capture=next_text,board_counts=dict(Counter(x['date_pacific'] for x in week)))

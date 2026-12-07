@@ -1,0 +1,53 @@
+cohort,market,policy,eligible_settled,correct,wrong,graded,accuracy,direct,fallback,missing,matched_control,matched_model_correct,matched_control_correct,model_only_correct,control_only_correct,wilson_95_low,wilson_95_high,additional_correct_for_70_fixed_denominator
+"same fixture has three native settlements, certified",winner,timely_saved_points,8,5,0,5,1.0,5,0,3,5,5,4,1,0,0.5655175352168251,1.0,0
+"same fixture has three native settlements, certified",winner,T15_shorter_native,8,7,1,8,0.875,8,0,0,8,7,7,0,0,0.5291118177871464,0.9775825085499433,0
+"same fixture has three native settlements, certified",winner,issued_else_market,8,8,0,8,1.0,5,3,0,8,8,7,1,0,0.6755924351161198,1.0,0
+"same fixture has original saved winner, both saved distributions and three controls, certified",winner,timely_saved_points,5,5,0,5,1.0,5,0,0,5,5,4,1,0,0.5655175352168251,1.0,0
+"same fixture has original saved winner, both saved distributions and three controls, certified",winner,T15_shorter_native,5,4,1,5,0.8,5,0,0,5,4,4,0,0,0.3755346297625253,0.9637758913675698,0
+"same fixture has original saved winner, both saved distributions and three controls, certified",winner,issued_else_market,5,5,0,5,1.0,5,0,0,5,5,4,1,0,0.5655175352168251,1.0,0
+"same fixture has three native settlements, certified",spread,timely_saved_points,8,4,1,5,0.8,5,0,3,5,4,3,2,1,0.3755346297625253,0.9637758913675698,0
+"same fixture has three native settlements, certified",spread,T15_shorter_native,8,6,2,8,0.75,8,0,0,8,6,6,0,0,0.40927543031016883,0.9285207872478909,0
+"same fixture has three native settlements, certified",spread,issued_else_market,8,7,1,8,0.875,5,3,0,8,7,6,2,1,0.5291118177871464,0.9775825085499433,0
+"same fixture has three native settlements, certified",spread,frozen_residual_distribution,8,4,1,5,0.8,5,0,3,5,4,3,2,1,0.3755346297625253,0.9637758913675698,0
+"same fixture has three native settlements, certified",spread,frozen_residual_else_market,8,7,1,8,0.875,5,3,0,8,7,6,2,1,0.5291118177871464,0.9775825085499433,0
+"same fixture has original saved winner, both saved distributions and three controls, certified",spread,timely_saved_points,5,4,1,5,0.8,5,0,0,5,4,3,2,1,0.3755346297625253,0.9637758913675698,0
+"same fixture has original saved winner, both saved distributions and three controls, certified",spread,T15_shorter_native,5,3,2,5,0.6,5,0,0,5,3,3,0,0,0.2307242812760128,0.882379225767352,1
+"same fixture has original saved winner, both saved distributions and three controls, certified",spread,issued_else_market,5,4,1,5,0.8,5,0,0,5,4,3,2,1,0.3755346297625253,0.9637758913675698,0
+"same fixture has original saved winner, both saved distributions and three controls, certified",spread,frozen_residual_distribution,5,4,1,5,0.8,5,0,0,5,4,3,2,1,0.3755346297625253,0.9637758913675698,0
+"same fixture has original saved winner, both saved distributions and three controls, certified",spread,frozen_residual_else_market,5,4,1,5,0.8,5,0,0,5,4,3,2,1,0.3755346297625253,0.9637758913675698,0
+"same fixture has three native settlements, certified",total,timely_saved_points,8,4,1,5,0.8,5,0,3,5,4,3,1,0,0.3755346297625253,0.9637758913675698,0
+"same fixture has three native settlements, certified",total,T15_shorter_native,8,6,2,8,0.75,8,0,0,8,6,6,0,0,0.40927543031016883,0.9285207872478909,0
+"same fixture has three native settlements, certified",total,issued_else_market,8,7,1,8,0.875,5,3,0,8,7,6,1,0,0.5291118177871464,0.9775825085499433,0
+"same fixture has three native settlements, certified",total,frozen_residual_distribution,8,3,2,5,0.6,5,0,3,5,3,3,1,1,0.2307242812760128,0.882379225767352,1
+"same fixture has three native settlements, certified",total,frozen_residual_else_market,8,6,2,8,0.75,5,3,0,8,6,6,1,1,0.40927543031016883,0.9285207872478909,0
+"same fixture has original saved winner, both saved distributions and three controls, certified",total,timely_saved_points,5,4,1,5,0.8,5,0,0,5,4,3,1,0,0.3755346297625253,0.9637758913675698,0
+"same fixture has original saved winner, both saved distributions and three controls, certified",total,T15_shorter_native,5,3,2,5,0.6,5,0,0,5,3,3,0,0,0.2307242812760128,0.882379225767352,1
+"same fixture has original saved winner, both saved distributions and three controls, certified",total,issued_else_market,5,4,1,5,0.8,5,0,0,5,4,3,1,0,0.3755346297625253,0.9637758913675698,0
+"same fixture has original saved winner, both saved distributions and three controls, certified",total,frozen_residual_distribution,5,3,2,5,0.6,5,0,0,5,3,3,1,1,0.2307242812760128,0.882379225767352,1
+"same fixture has original saved winner, both saved distributions and three controls, certified",total,frozen_residual_else_market,5,3,2,5,0.6,5,0,0,5,3,3,1,1,0.2307242812760128,0.882379225767352,1
+"same fixture has three native settlements, observed",winner,timely_saved_points,225,77,21,98,0.7857142857142857,98,0,127,59,42,43,2,3,0.6945197258584814,0.8553545655005581,0
+"same fixture has three native settlements, observed",winner,T15_shorter_native,225,88,26,114,0.7719298245614035,114,0,111,114,88,88,0,0,0.686791544138177,0.8393390776350845,0
+"same fixture has three native settlements, observed",winner,issued_else_market,225,122,31,153,0.7973856209150327,98,55,72,114,87,88,2,3,0.7267763170887855,0.8534274165683591,0
+"same fixture has original saved winner, both saved distributions and three controls, observed",winner,timely_saved_points,58,41,17,58,0.7068965517241379,58,0,0,58,41,42,2,3,0.5798709910321587,0.808218172090378,0
+"same fixture has original saved winner, both saved distributions and three controls, observed",winner,T15_shorter_native,58,42,16,58,0.7241379310344828,58,0,0,58,42,42,0,0,0.5979534481052067,0.8224764786108747,0
+"same fixture has original saved winner, both saved distributions and three controls, observed",winner,issued_else_market,58,41,17,58,0.7068965517241379,58,0,0,58,41,42,2,3,0.5798709910321587,0.808218172090378,0
+"same fixture has three native settlements, observed",spread,timely_saved_points,225,60,38,98,0.6122448979591837,98,0,127,98,60,67,18,25,0.5132867257374744,0.702735317296434,9
+"same fixture has three native settlements, observed",spread,T15_shorter_native,225,150,75,225,0.6666666666666666,225,0,0,225,150,150,0,0,0.6027283150990514,0.7250095012324085,8
+"same fixture has three native settlements, observed",spread,issued_else_market,225,143,82,225,0.6355555555555555,98,127,0,225,143,150,18,25,0.5708832694096185,0.6956768212066354,15
+"same fixture has three native settlements, observed",spread,frozen_residual_distribution,225,59,38,97,0.6082474226804123,97,0,128,97,59,66,18,25,0.5087606012781543,0.6994870802368467,9
+"same fixture has three native settlements, observed",spread,frozen_residual_else_market,225,143,82,225,0.6355555555555555,97,128,0,225,143,150,18,25,0.5708832694096185,0.6956768212066354,15
+"same fixture has original saved winner, both saved distributions and three controls, observed",spread,timely_saved_points,58,33,25,58,0.5689655172413793,58,0,0,58,33,39,11,17,0.44118104569962746,0.6881820086745516,8
+"same fixture has original saved winner, both saved distributions and three controls, observed",spread,T15_shorter_native,58,39,19,58,0.6724137931034483,58,0,0,58,39,39,0,0,0.544240546784708,0.7791670891507392,2
+"same fixture has original saved winner, both saved distributions and three controls, observed",spread,issued_else_market,58,33,25,58,0.5689655172413793,58,0,0,58,33,39,11,17,0.44118104569962746,0.6881820086745516,8
+"same fixture has original saved winner, both saved distributions and three controls, observed",spread,frozen_residual_distribution,58,33,25,58,0.5689655172413793,58,0,0,58,33,39,11,17,0.44118104569962746,0.6881820086745516,8
+"same fixture has original saved winner, both saved distributions and three controls, observed",spread,frozen_residual_else_market,58,33,25,58,0.5689655172413793,58,0,0,58,33,39,11,17,0.44118104569962746,0.6881820086745516,8
+"same fixture has three native settlements, observed",total,timely_saved_points,225,69,29,98,0.7040816326530612,98,0,127,98,69,65,10,6,0.6073991576853616,0.785368193285381,0
+"same fixture has three native settlements, observed",total,T15_shorter_native,225,155,70,225,0.6888888888888889,225,0,0,225,155,155,0,0,0.6256534297780915,0.7457827620642298,3
+"same fixture has three native settlements, observed",total,issued_else_market,225,159,66,225,0.7066666666666667,98,127,0,225,159,155,10,6,0.6441068292951242,0.7622880629558861,0
+"same fixture has three native settlements, observed",total,frozen_residual_distribution,225,62,35,97,0.6391752577319587,97,0,128,97,62,65,5,8,0.5399919512124193,0.7277550678782961,6
+"same fixture has three native settlements, observed",total,frozen_residual_else_market,225,152,73,225,0.6755555555555556,97,128,0,225,152,155,5,8,0.6118799653031943,0.7333372012326103,6
+"same fixture has original saved winner, both saved distributions and three controls, observed",total,timely_saved_points,58,37,21,58,0.6379310344827587,58,0,0,58,37,36,5,4,0.5092752370481168,0.749450871700241,4
+"same fixture has original saved winner, both saved distributions and three controls, observed",total,T15_shorter_native,58,36,22,58,0.6206896551724138,58,0,0,58,36,36,0,0,0.492028071927689,0.7343572732271242,5
+"same fixture has original saved winner, both saved distributions and three controls, observed",total,issued_else_market,58,37,21,58,0.6379310344827587,58,0,0,58,37,36,5,4,0.5092752370481168,0.749450871700241,4
+"same fixture has original saved winner, both saved distributions and three controls, observed",total,frozen_residual_distribution,58,32,26,58,0.5517241379310345,58,0,0,58,32,36,2,6,0.42452083125844636,0.6725014595221879,9
+"same fixture has original saved winner, both saved distributions and three controls, observed",total,frozen_residual_else_market,58,32,26,58,0.5517241379310345,58,0,0,58,32,36,2,6,0.42452083125844636,0.6725014595221879,9

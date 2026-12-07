@@ -5,7 +5,7 @@
   "original_v15_issue_count": 0,
   "new_estimator_fits": 0,
   "source": {
-    "prior_games_with_authenticated_score_availability": 1982,
+    "prior_games_with_authenticated_score_availability": 1983,
     "recipient_league": "NCAAM",
     "prior_player_lineup_trial": {
       "status": "blocked",
@@ -18,43 +18,43 @@
     "observed": {
       "all_with_market_fallback": {
         "correct": 570,
-        "wrong": 492,
-        "graded": 1062,
-        "accuracy": 0.536723163841808,
+        "wrong": 493,
+        "graded": 1063,
+        "accuracy": 0.5362182502351834,
         "wilson_95": [
-          0.506654,
-          0.566527
+          0.506163,
+          0.566013
         ],
-        "direct": 896,
+        "direct": 897,
         "fallback": 166,
         "control_correct": 596,
-        "control_wrong": 466,
+        "control_wrong": 467,
         "model_only_correct": 175,
         "control_only_correct": 201,
-        "additional_correct_for_70_at_fixed_n": 174
+        "additional_correct_for_70_at_fixed_n": 175
       },
       "direct_same_rows": {
         "correct": 477,
-        "wrong": 419,
-        "graded": 896,
-        "accuracy": 0.5323660714285714,
+        "wrong": 420,
+        "graded": 897,
+        "accuracy": 0.5317725752508361,
         "wilson_95": [
-          0.499627,
-          0.564829
+          0.499052,
+          0.564222
         ],
-        "direct": 896,
+        "direct": 897,
         "fallback": 0,
         "control_correct": 503,
-        "control_wrong": 393,
+        "control_wrong": 394,
         "model_only_correct": 175,
         "control_only_correct": 201,
         "additional_correct_for_70_at_fixed_n": 151
       },
-      "direct_probability_brier": 0.2601598400141049,
-      "probability_support": 896,
+      "direct_probability_brier": 0.2602760934827001,
+      "probability_support": 897,
       "paired_incumbents": {
         "timely_saved_points": {
-          "matched": 129,
+          "matched": 130,
           "challenger_correct": 66,
           "incumbent_correct": 54,
           "challenger_only": 27,
@@ -62,7 +62,7 @@
           "net_correct": 12
         },
         "earlier_date_score_shrink5": {
-          "matched": 1062,
+          "matched": 1063,
           "challenger_correct": 570,
           "incumbent_correct": 574,
           "challenger_only": 65,
@@ -70,7 +70,7 @@
           "net_correct": -4
         },
         "issued_else_market": {
-          "matched": 1062,
+          "matched": 1063,
           "challenger_correct": 570,
           "incumbent_correct": 582,
           "challenger_only": 176,
@@ -81,65 +81,65 @@
     },
     "certified": {
       "all_with_market_fallback": {
-        "correct": 11,
-        "wrong": 9,
-        "graded": 20,
-        "accuracy": 0.55,
+        "correct": 83,
+        "wrong": 73,
+        "graded": 156,
+        "accuracy": 0.532051282051282,
         "wilson_95": [
-          0.342085,
-          0.741802
+          0.453924,
+          0.608638
         ],
-        "direct": 19,
-        "fallback": 1,
-        "control_correct": 10,
-        "control_wrong": 10,
-        "model_only_correct": 5,
-        "control_only_correct": 4,
-        "additional_correct_for_70_at_fixed_n": 3
+        "direct": 147,
+        "fallback": 9,
+        "control_correct": 81,
+        "control_wrong": 75,
+        "model_only_correct": 35,
+        "control_only_correct": 33,
+        "additional_correct_for_70_at_fixed_n": 27
       },
       "direct_same_rows": {
-        "correct": 10,
-        "wrong": 9,
-        "graded": 19,
-        "accuracy": 0.5263157894736842,
+        "correct": 80,
+        "wrong": 67,
+        "graded": 147,
+        "accuracy": 0.54421768707483,
         "wilson_95": [
-          0.317078,
-          0.726702
+          0.463605,
+          0.622579
         ],
-        "direct": 19,
+        "direct": 147,
         "fallback": 0,
-        "control_correct": 9,
-        "control_wrong": 10,
-        "model_only_correct": 5,
-        "control_only_correct": 4,
-        "additional_correct_for_70_at_fixed_n": 4
+        "control_correct": 78,
+        "control_wrong": 69,
+        "model_only_correct": 35,
+        "control_only_correct": 33,
+        "additional_correct_for_70_at_fixed_n": 23
       },
-      "direct_probability_brier": 0.2885644684394737,
-      "probability_support": 19,
+      "direct_probability_brier": 0.2583138171054218,
+      "probability_support": 147,
       "paired_incumbents": {
         "timely_saved_points": {
-          "matched": 2,
-          "challenger_correct": 1,
-          "incumbent_correct": 1,
-          "challenger_only": 0,
-          "incumbent_only": 0,
+          "matched": 25,
+          "challenger_correct": 10,
+          "incumbent_correct": 10,
+          "challenger_only": 4,
+          "incumbent_only": 4,
           "net_correct": 0
         },
         "earlier_date_score_shrink5": {
-          "matched": 20,
-          "challenger_correct": 11,
-          "incumbent_correct": 9,
-          "challenger_only": 2,
-          "incumbent_only": 0,
-          "net_correct": 2
+          "matched": 156,
+          "challenger_correct": 83,
+          "incumbent_correct": 91,
+          "challenger_only": 7,
+          "incumbent_only": 15,
+          "net_correct": -8
         },
         "issued_else_market": {
-          "matched": 20,
-          "challenger_correct": 11,
-          "incumbent_correct": 10,
-          "challenger_only": 4,
-          "incumbent_only": 3,
-          "net_correct": 1
+          "matched": 156,
+          "challenger_correct": 83,
+          "incumbent_correct": 75,
+          "challenger_only": 36,
+          "incumbent_only": 28,
+          "net_correct": 8
         }
       }
     }
