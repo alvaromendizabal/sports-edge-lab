@@ -5,7 +5,7 @@ The existing spread policy got **103/191 (53.93%)** and the original-direction t
 
 Winner rules continue to cover every game with a verified winner market. The existing winner policy has **133 correct, 57 wrong and one NFL tie** across 191 completed games. Its graded accuracy is **70.00% (133/190)**. The shorter-payout winner control is **129/190 (67.89%)**.
 
-[All 272 fixtures, three markets and T−15 deadlines](all-fixtures.csv) · [Scorecard data](scores.csv) · [Target definition](target.md) · [Exact selector](selector.py)
+[Houston at Pittsburgh · cutoff picks for Sunday night](houston-pittsburgh.md) · [All 272 fixtures, three markets and T−15 deadlines](all-fixtures.csv) · [Scorecard data](scores.csv) · [Target definition](target.md) · [Exact selector](selector.py)
 
 ## Side decisions on identical lines
 
