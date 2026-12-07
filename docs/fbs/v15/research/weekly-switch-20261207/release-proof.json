@@ -1,0 +1,69 @@
+{
+  "verified_utc": "2026-12-07T20:19:10.082394+00:00",
+  "production_source": "V160",
+  "production_manifest": "2af821abc4a9d099387e741ac66b191340d5f8a49f38ec1e9738740ec25155b5",
+  "qualification_manifest": "1dc4d476528c4f554e6e6a7f2c69d3567fb17eaf957bb97a626a96040a993986",
+  "qualification_board_sha256": "ca26ddfdb0aafc0cb53abf67a2acbbc24c96f16dd79a297829562c3f37106262",
+  "part_bytes": [
+    15239324
+  ],
+  "private_members": 49,
+  "public_members": 35,
+  "space_s3_matching": true,
+  "cold": {
+    "exit_code": 75,
+    "elapsed_seconds": 36.445,
+    "estimated_usd": 0.008676024048761754,
+    "max_admission": 4,
+    "peak_active_workers": 0,
+    "s3_operations": 80
+  },
+  "resume": {
+    "exit_code": 0,
+    "elapsed_seconds": 23.981,
+    "estimated_usd": 0.005708842282200607,
+    "max_admission": 4,
+    "peak_active_workers": 0,
+    "s3_operations": 62
+  },
+  "lock_exit": 73,
+  "rejected_guards": {
+    "cost": 2,
+    "wall": 2,
+    "workers": 2
+  },
+  "restore_groups": 5,
+  "saved_incumbent_reprices": 5646,
+  "weekly_switch_result_sha256": "c30eb701a97cf8c9289e56f36e03f763536097866792dcfbbdd1ece565fee67e",
+  "weekly_freezes": 144,
+  "main_started_by_preparation": false,
+  "executable_sha256": "6bf42c22a38b1bdcade944e094a09a729799404e78264d3903f2d7a8ea1fa09d",
+  "guard_sha256": "6db39cfc0518e549cef37d557ceaffb6f0aab931bba012a0745d570a6e093539",
+  "private_qualification_receipt_sha256": "ab397f5319557de3fa21bdb3db74ee511fe57d0fd9588dab180c8959037f4413",
+  "clock_checks": [
+    {
+      "case": "pregame",
+      "seconds_before_kickoff": 7200,
+      "available": 3
+    },
+    {
+      "case": "pregame",
+      "seconds_before_kickoff": 900,
+      "available": 3
+    },
+    {
+      "case": "pregame",
+      "seconds_before_kickoff": 240,
+      "available": 3
+    },
+    {
+      "case": "one refresh failure and one verified closure",
+      "preserved_prior_clock": true,
+      "withdrawal_removed": true
+    },
+    {
+      "case": "kickoff, in progress and final",
+      "new_preview_rows": 0
+    }
+  ]
+}

@@ -45,5 +45,26 @@
     "v15_evaluation_target_seal.json": "9a9c4f2884c11265b4415a5e0d8ee1a1b4de16ac8109f76a14dbd5726390f795",
     "v15_historical_ranking.json": "7bacc283974445723511fbe09279cba77b5e66002a4ae33dee92e300e164e550"
   },
-  "first_2026_27_due": "2026-10-20T18:45:00Z"
+  "first_2026_27_due": "2026-10-20T18:45:00Z",
+  "production_return": {
+    "run_id": "20261207T203512.388595Z-1e41ee",
+    "files": 40,
+    "manifest_sha256": "f6fef8c0e7ffe3d17bdd673b1c5f328cd1fa7452fd84f062d68a86a5bbe70140",
+    "started_at_utc": "2026-12-07T20:35:12.388565Z",
+    "status": "partial_science_verified",
+    "package_sha256": "9089e2d23e26451863ce7d84025aa0ace3b48b3607d19555c75793f2fceede78",
+    "replayed_at_utc": "2026-12-07T20:35:56.667642Z",
+    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+    "forecast_sha256": "1e3fd4bb8c0be072dd3d5ac1af906b77aa6f3debed08ff67ec9654dc7a3e9755",
+    "compared_rows": 54598,
+    "matched_original_issue_rows": 40,
+    "issue_clock_note": "The dated ledger retains its original publication and replay clocks. The 20:35 production computation matched side, probabilities, target, mode, grade and original pre-cutoff clocks."
+  },
+  "latest_fixture_check": {
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207204123",
+    "observed_utc": "2026-12-07T20:41:27.938869+00:00",
+    "request_start_utc": "2026-12-07T20:41:23.166141+00:00",
+    "http_date": "Mon, 07 Dec 2026 20:41:27 GMT",
+    "sha256": "82fac92a76541f20879d42f0b137c532d77d3b9794439389b007886205690304"
+  }
 }

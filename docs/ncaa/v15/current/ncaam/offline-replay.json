@@ -1,0 +1,24 @@
+{
+  "source_run": "20261207T194943150417Z",
+  "policy_scorecards": 45,
+  "exact_count_checks": 405,
+  "reproduced_entire_coverage_json": true,
+  "all_transfer_accuracy_counts_reproduced": true,
+  "transfer_observed_direct_brier_archived": 0.2620475606492156,
+  "transfer_observed_direct_brier_before_source_clock_recovery": 0.2620473705159439,
+  "transfer_observed_direct_brier_verified_after_clock_recovery": 0.2620475606492156,
+  "recovered_official_score_clocks": [
+    "ncaam:ncaa:contest:6651458",
+    "ncaam:ncaa:contest:6653564",
+    "ncaam:ncaa:contest:6651724"
+  ],
+  "score_clock_source_archive_sha256": "caec27cde854c3437154f1372d16858fe5d3d06828b2f4f345f0546958d13d22",
+  "scope": [
+    "spread_certified",
+    "spread_observed",
+    "total_certified",
+    "total_observed",
+    "winner_verified"
+  ],
+  "newer_finals_than_recovered_owner": 0
+}

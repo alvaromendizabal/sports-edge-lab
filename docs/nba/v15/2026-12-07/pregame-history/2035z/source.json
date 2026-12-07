@@ -1,0 +1,64 @@
+{
+  "production_run_started_utc": "2026-12-07T20:35:12.388565Z",
+  "return_manifest_sha256": "f6fef8c0e7ffe3d17bdd673b1c5f328cd1fa7452fd84f062d68a86a5bbe70140",
+  "package_sha256": "9089e2d23e26451863ce7d84025aa0ace3b48b3607d19555c75793f2fceede78",
+  "boards": {
+    "upcoming": {
+      "public_rows": 45,
+      "markets": 135,
+      "production_counts": {
+        "winner": 24,
+        "spread": 6,
+        "total": 6
+      },
+      "production_issued_range": [
+        "2026-12-07T20:35:19.279093+00:00",
+        "2026-12-07T20:35:30.844931+00:00"
+      ],
+      "verification": {
+        "2013z_to_2035z": {
+          "matched": 36,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 12,
+          "probability_changes": 0
+        },
+        "2035z_to_latest": {
+          "matched": 36,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 4,
+          "probability_changes": 0
+        }
+      },
+      "production_board_sha256": "213a183f70cc436e4d060fce702c6a8262b932dc61d37aeece9079fe785caa72"
+    },
+    "following-week": {
+      "public_rows": 55,
+      "markets": 165,
+      "production_counts": {
+        "winner": 0,
+        "spread": 0,
+        "total": 0
+      },
+      "production_issued_range": null,
+      "verification": {
+        "2013z_to_2035z": {
+          "matched": 0,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 0,
+          "probability_changes": 0
+        },
+        "2035z_to_latest": {
+          "matched": 0,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 0,
+          "probability_changes": 0
+        }
+      },
+      "production_board_sha256": "a4b58ffe6e5610d1b0a5e0ea3055d97d4a57fdd621c15e521c2efa38a057e572"
+    }
+  }
+}

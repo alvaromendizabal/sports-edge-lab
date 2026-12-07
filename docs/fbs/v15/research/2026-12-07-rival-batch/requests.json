@@ -1,0 +1,186 @@
+[
+  {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXNCAAFTOTAL-26NOV28PITTCAL-51%2CKXNCAAFSPREAD-26NOV28PITTCAL-PITT5%2CKXNCAAFTOTAL-26NOV28AUBALA-58&period_interval=1&start_ts=1795910940&end_ts=1795911360",
+    "requested": [
+      "KXNCAAFTOTAL-26NOV28PITTCAL-51",
+      "KXNCAAFSPREAD-26NOV28PITTCAL-PITT5",
+      "KXNCAAFTOTAL-26NOV28AUBALA-58"
+    ],
+    "cutoff": 1795911300,
+    "server_date": "Mon, 07 Dec 2026 20:14:00 GMT",
+    "received": "2026-12-07T20:14:00.677718+00:00",
+    "sha256": "50baba5eaa95a94588a872e3f1fa03836e888df1dc85529726621b4195217684",
+    "status": 200,
+    "markets_returned": 3,
+    "exact_bars": [],
+    "source_keys": [
+      "markets"
+    ],
+    "errors": null
+  },
+  {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXNCAAFSPREAD-26NOV28MASSBGSU-BGSU7%2CKXNCAAFSPREAD-26NOV28UTEPNIU-NIU12%2CKXNCAAFTOTAL-26NOV28PSUMD-55%2CKXNCAAFSPREAD-26NOV28PSUMD-MD3%2CKXNCAAFSPREAD-26NOV28SMUSTAN-SMU12%2CKXNCAAFSPREAD-26NOV28CINBYU-BYU24%2CKXNCAAFTOTAL-26NOV28GTUGA-54&period_interval=1&start_ts=1795896540&end_ts=1795896960",
+    "requested": [
+      "KXNCAAFSPREAD-26NOV28MASSBGSU-BGSU7",
+      "KXNCAAFSPREAD-26NOV28UTEPNIU-NIU12",
+      "KXNCAAFTOTAL-26NOV28PSUMD-55",
+      "KXNCAAFSPREAD-26NOV28PSUMD-MD3",
+      "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU12",
+      "KXNCAAFSPREAD-26NOV28CINBYU-BYU24",
+      "KXNCAAFTOTAL-26NOV28GTUGA-54"
+    ],
+    "cutoff": 1795896900,
+    "server_date": "Mon, 07 Dec 2026 20:14:00 GMT",
+    "received": "2026-12-07T20:14:00.742402+00:00",
+    "sha256": "132b68af004b2bd626041031b12ca40432e59332ca64948bfa46000d7d78a7ae",
+    "status": 200,
+    "markets_returned": 7,
+    "exact_bars": [],
+    "source_keys": [
+      "markets"
+    ],
+    "errors": null
+  },
+  {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXNCAAFTOTAL-26NOV28SCARCLEM-43&period_interval=1&start_ts=1795894740&end_ts=1795895160",
+    "requested": [
+      "KXNCAAFTOTAL-26NOV28SCARCLEM-43"
+    ],
+    "cutoff": 1795895100,
+    "server_date": "Mon, 07 Dec 2026 20:14:00 GMT",
+    "received": "2026-12-07T20:14:00.672991+00:00",
+    "sha256": "85d79937722621f94e47236a1321d63be4320b0a3466513bd62a1b16622f5968",
+    "status": 200,
+    "markets_returned": 1,
+    "exact_bars": [],
+    "source_keys": [
+      "markets"
+    ],
+    "errors": null
+  },
+  {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXNCAAFSPREAD-26NOV28NMSUMTU-MTU4%2CKXNCAAFSPREAD-26NOV28SHSUFIU-FIU12%2CKXNCAAFTOTAL-26NOV28ARMYRICE-45%2CKXNCAAFSPREAD-26NOV28ARMYRICE-ARMY4&period_interval=1&start_ts=1795891140&end_ts=1795891560",
+    "requested": [
+      "KXNCAAFSPREAD-26NOV28NMSUMTU-MTU4",
+      "KXNCAAFSPREAD-26NOV28SHSUFIU-FIU12",
+      "KXNCAAFTOTAL-26NOV28ARMYRICE-45",
+      "KXNCAAFSPREAD-26NOV28ARMYRICE-ARMY4"
+    ],
+    "cutoff": 1795891500,
+    "server_date": "Mon, 07 Dec 2026 20:14:00 GMT",
+    "received": "2026-12-07T20:14:00.738657+00:00",
+    "sha256": "0a42c927b125533f8ac6833f7da3b89f4d50f048495e2674d0d8be1f42fdee90",
+    "status": 200,
+    "markets_returned": 4,
+    "exact_bars": [],
+    "source_keys": [
+      "markets"
+    ],
+    "errors": null
+  },
+  {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXNCAAFSPREAD-26NOV28USMODU-ODU6%2CKXNCAAFTOTAL-26NOV28FAUECU-59&period_interval=1&start_ts=1795887540&end_ts=1795887960",
+    "requested": [
+      "KXNCAAFSPREAD-26NOV28USMODU-ODU6",
+      "KXNCAAFTOTAL-26NOV28FAUECU-59"
+    ],
+    "cutoff": 1795887900,
+    "server_date": "Mon, 07 Dec 2026 20:14:02 GMT",
+    "received": "2026-12-07T20:14:02.694100+00:00",
+    "sha256": "0d9c4c6f4cb69fdb2a99fd029988e5c618b0360d70222e9e6eed45ad62617433",
+    "status": 200,
+    "markets_returned": 2,
+    "exact_bars": [],
+    "source_keys": [
+      "markets"
+    ],
+    "errors": null
+  },
+  {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXNCAAFTOTAL-26NOV28LSUARK-50&period_interval=1&start_ts=1795886640&end_ts=1795887060",
+    "requested": [
+      "KXNCAAFTOTAL-26NOV28LSUARK-50"
+    ],
+    "cutoff": 1795887000,
+    "server_date": "Mon, 07 Dec 2026 20:14:02 GMT",
+    "received": "2026-12-07T20:14:02.650727+00:00",
+    "sha256": "ad480bd60448d765940c1f02cf2ed017a39ba4a0f005d1c08c80adaafbc9701b",
+    "status": 200,
+    "markets_returned": 1,
+    "exact_bars": [],
+    "source_keys": [
+      "markets"
+    ],
+    "errors": null
+  },
+  {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXNCAAFTOTAL-26NOV28ILLNW-42%2CKXNCAAFSPREAD-26NOV28ILLNW-NW4&period_interval=1&start_ts=1795885740&end_ts=1795886160",
+    "requested": [
+      "KXNCAAFTOTAL-26NOV28ILLNW-42",
+      "KXNCAAFSPREAD-26NOV28ILLNW-NW4"
+    ],
+    "cutoff": 1795886100,
+    "server_date": "Mon, 07 Dec 2026 20:14:02 GMT",
+    "received": "2026-12-07T20:14:02.648317+00:00",
+    "sha256": "71772d9dea42d954c1ef77098e9a7d06c6760cf037027a1fbc90e20c15cc0f83",
+    "status": 200,
+    "markets_returned": 2,
+    "exact_bars": [],
+    "source_keys": [
+      "markets"
+    ],
+    "errors": null
+  },
+  {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXNCAAFTOTAL-26NOV27MINNWIS-36&period_interval=1&start_ts=1795824540&end_ts=1795824960",
+    "requested": [
+      "KXNCAAFTOTAL-26NOV27MINNWIS-36"
+    ],
+    "cutoff": 1795824900,
+    "server_date": "Mon, 07 Dec 2026 20:14:02 GMT",
+    "received": "2026-12-07T20:14:02.655728+00:00",
+    "sha256": "e03bc466ad9af8cf757d8206de5d33167d9ecc96212e2665f8a9141440b242e7",
+    "status": 200,
+    "markets_returned": 1,
+    "exact_bars": [],
+    "source_keys": [
+      "markets"
+    ],
+    "errors": null
+  },
+  {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXNCAAFTOTAL-26NOV27TEMMEM-60&period_interval=1&start_ts=1795810140&end_ts=1795810560",
+    "requested": [
+      "KXNCAAFTOTAL-26NOV27TEMMEM-60"
+    ],
+    "cutoff": 1795810500,
+    "server_date": "Mon, 07 Dec 2026 20:14:04 GMT",
+    "received": "2026-12-07T20:14:04.823758+00:00",
+    "sha256": "36135ae557d115b658b817de58a384978278e59c38bf80b884473132904e2d20",
+    "status": 200,
+    "markets_returned": 1,
+    "exact_bars": [],
+    "source_keys": [
+      "markets"
+    ],
+    "errors": null
+  },
+  {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXNCAAFTOTAL-26NOV21CSUFRES-72%2CKXNCAAFSPREAD-26NOV21SMUND-ND15&period_interval=1&start_ts=1795306140&end_ts=1795306560",
+    "requested": [
+      "KXNCAAFTOTAL-26NOV21CSUFRES-72",
+      "KXNCAAFSPREAD-26NOV21SMUND-ND15"
+    ],
+    "cutoff": 1795306500,
+    "server_date": "Mon, 07 Dec 2026 20:14:04 GMT",
+    "received": "2026-12-07T20:14:04.780939+00:00",
+    "sha256": "f55ea188d6a20fed9a46fddb9cc357481e35cadcec5cfc581c15b47a94f1001e",
+    "status": 200,
+    "markets_returned": 2,
+    "exact_bars": [],
+    "source_keys": [
+      "markets"
+    ],
+    "errors": null
+  }
+]

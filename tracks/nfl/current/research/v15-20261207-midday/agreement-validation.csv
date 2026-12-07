@@ -1,0 +1,6 @@
+market,population,graded,correct,control,both_correct,both_wrong,model_only,control_only,warmup,disagreed,wrong,accuracy,wilson95_low,wilson95_high,additional_correct_for_70
+winner,verified,191,127,129,125,60,2,4,64,21,64,0.664921,0.595313,0.728027,7
+spread,observed,192,100,99,91,84,9,8,64,50,92,0.520833,0.450457,0.590392,35
+spread,certified,178,92,91,83,78,9,8,57,47,86,0.516854,0.443866,0.58913,33
+total,observed,192,101,101,83,73,18,18,64,47,91,0.526042,0.455597,0.595465,34
+total,certified,175,90,89,73,69,17,16,57,46,85,0.514286,0.440728,0.587229,33

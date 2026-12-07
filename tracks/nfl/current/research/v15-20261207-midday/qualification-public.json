@@ -1,0 +1,140 @@
+{
+  "cold_owner_space": {
+    "archive_tasks": {
+      "new": 382,
+      "reused": 0
+    },
+    "manifest_sha256": "9dc6b85d371538a5a9233841199d526ab8041f7a745a9ab19e1193f7de1d6867",
+    "native_all_members_readback_sha256": "2c5315be0a4b8fd504c59ff1885bca201f7a530285bb19ad8aaf0cf0a44f5e7c",
+    "native_publication_manifest_verified": true,
+    "next_fixture_cutoff_utc": "2026-12-08T01:00:00+00:00",
+    "package_sha256": "552c02b14ecc60a50fd44a16efedd3e52a73b3c9498ea94b63a01d2094dd3f5e",
+    "return_part_bytes": 4078266,
+    "return_part_sha256": "2153b8626453c836879bd42501067cd0bf4170e916963f402c555e2c1ee9338f",
+    "run_id": "20261207T200530Z-6f1a9c6a5d",
+    "science_tasks": {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 352,
+      "failed": 0,
+      "new": 5,
+      "reused": 347,
+      "tasks": 352
+    },
+    "scientific_completion": false,
+    "scope": "qualification",
+    "source_capture_completed_utc": "2026-12-07T20:06:27.367602+00:00",
+    "source_requests": {
+      "attempts": 8,
+      "failed": 2,
+      "http_requests": 8,
+      "new": 6,
+      "reused": 0
+    },
+    "task_dispositions": {
+      "blocked": 10,
+      "deferred": 747,
+      "done": 838,
+      "failed": 0,
+      "new": 391,
+      "reused": 447,
+      "tasks": 1595
+    },
+    "terminal": "BOUNDED_QUALIFICATION_PASSED",
+    "upcoming_board_games": 16,
+    "upcoming_board_rows": 48,
+    "verification": "Independent read-back of archive, then SHA-256 and byte length for every member.",
+    "verified_members": 2240
+  },
+  "executable_copy_checks": [
+    "Owner Space package bytes",
+    "Content-addressed S3 package bytes",
+    "Local qualified package bytes"
+  ],
+  "interrupted_resume_local_fixture": {
+    "checkpoint_sha256": "2cacf52db277ce74671466b4b7122562de8e7e8e6da917dabea616e5611cdd1b",
+    "cut_return_code": -2,
+    "package_sha256": "552c02b14ecc60a50fd44a16efedd3e52a73b3c9498ea94b63a01d2094dd3f5e",
+    "resumed_return_code": 0,
+    "reused": 111,
+    "status": "BOUNDED_QUALIFICATION_PASSED"
+  },
+  "limits": "Both native runs were bounded qualification. Scientific tasks use restored work where available. Remaining source and validation gaps are explicit in the competition scorecards.",
+  "main_research_launched": false,
+  "owner": "NFL",
+  "package_bytes": 3941885,
+  "package_sha256": "552c02b14ecc60a50fd44a16efedd3e52a73b3c9498ea94b63a01d2094dd3f5e",
+  "pointer_verification": "Production pointer remained on its prior manifest through both qualification returns.",
+  "production_source": {
+    "manifest_sha256": "ac202cc816283a5c596f84feec4e499b63c21087320700b59c7fe696254661a4",
+    "package_sha256": "30094fbbc98872ec3fb76cce6ae96286ab50bf02bb195b75b1f04fba400d6de5",
+    "return_part_sha256": "41129615eb52c592cc8645c3028c320481534d000373e376fd8da14ea63d91ac",
+    "run_id": "20261207T181113Z-d3380dc2eb",
+    "terminal": "VERIFIED_PARTIAL_RESUMABLE",
+    "verified_members": 2811
+  },
+  "sport_season": 2026,
+  "warm_owner_space": {
+    "archive_tasks": {
+      "new": 0,
+      "reused": 382
+    },
+    "manifest_sha256": "64ac412bc1404379e7e35fcdc54196c13e8a7018e88529930107265fb6d28d18",
+    "native_all_members_readback_sha256": "226fbab943ccca8bbef580a3f371f035f0149583ae5658dd117d4a0c0224c77b",
+    "native_publication_manifest_verified": true,
+    "next_fixture_cutoff_utc": "2026-12-08T01:00:00+00:00",
+    "package_sha256": "552c02b14ecc60a50fd44a16efedd3e52a73b3c9498ea94b63a01d2094dd3f5e",
+    "process_exit_code": 0,
+    "process_finished_utc": "2026-12-07T20:17:20.979340+00:00",
+    "process_started_utc": "2026-12-07T20:16:26.913310+00:00",
+    "return_part_bytes": 4131575,
+    "return_part_sha256": "18b00e45b2a8b03353d39ce063e8002f74805113f45fadb5fb5ccf39360171e9",
+    "run_id": "20261207T201627Z-a35de48564",
+    "science_tasks": {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 352,
+      "failed": 0,
+      "new": 3,
+      "reused": 349,
+      "tasks": 352
+    },
+    "scientific_completion": false,
+    "scope": "qualification",
+    "source_capture_completed_utc": "2026-12-07T20:17:09.792405+00:00",
+    "source_requests": {
+      "attempts": 5,
+      "failed": 0,
+      "http_requests": 5,
+      "new": 5,
+      "reused": 5
+    },
+    "task_dispositions": {
+      "blocked": 11,
+      "deferred": 746,
+      "done": 838,
+      "failed": 0,
+      "new": 6,
+      "reused": 832,
+      "tasks": 1595
+    },
+    "terminal": "BOUNDED_QUALIFICATION_PASSED",
+    "upcoming_board_games": 16,
+    "upcoming_board_rows": 48,
+    "verification": "Independent read-back of archive, then SHA-256 and byte length for every member.",
+    "verified_members": 2241
+  },
+  "warm_qualification_argv": [
+    "python3",
+    "NFL_V15_T15_THREE_MARKET_552c02b14ecc.pyz",
+    "--qualify",
+    "--cores",
+    "4",
+    "--max-workers",
+    "4",
+    "--max-compute-cost-usd",
+    "2",
+    "--max-wall-minutes",
+    "12"
+  ]
+}

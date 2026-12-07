@@ -1,6 +1,6 @@
 # NBA completed-game validation · December 7, 2026
 
-The official NBA schedule checked at 12:11 p.m. Pacific contained **336 completed games** in the 1,231-fixture project ledger. Every final has a settled winner and a verified two-sided spread and total exactly 15 minutes before its scheduled start. The three games still live in the December 6 publication have final box scores and matching Kalshi settlements. Each policy received the same selected contract on a given game.
+The official NBA schedule checked at 12:41 p.m. Pacific contained **336 completed games** in the 1,231-fixture project ledger. Every final has a settled winner and a verified two-sided spread and total exactly 15 minutes before its scheduled start. The three games still live in the December 6 publication have final box scores and matching Kalshi settlements. Each policy received the same selected contract on a given game.
 
 | Market | Graded | Kalshi shorter payout | Best trained in recovered registry | Fully sport-only leader | Kalshi 95% Wilson interval | Additional correct for Kalshi to reach 70% on these games |
 |---|---:|---:|---:|---:|---:|---:|
@@ -37,3 +37,9 @@ The NFL total-direction challenger reversed the saved NBA gradient-boosting mode
 A separate NCAA women's basketball and FBS rule took the shorter-payout side whenever the signed NBA score-distribution median was within two points of the selected threshold. On observed spreads it scored 167/336 versus 160 for raw Huber and 182 for Kalshi. On observed totals it scored 176/336 versus 165 for raw gradient boosting and 189 for Kalshi. The 11 additional total calls had a date-block 95% interval of +0.6 to +6.2 percentage points against the raw model. The same rule scored 130/257 certified spreads and 135/248 certified totals. Its NBA test was registered after the incumbent's current-season results were known. No gate settings were tuned. The predecessor validation exports contain selected-strike probabilities, with fold-specific raw medians unavailable for this gate.
 
 [Registered inversion and calibration comparisons](total-direction-transfer.csv) · [Quote coverage transfer](native-coverage-transfer.csv) · [Score-distribution gate registration](cdf-gate-registration.json) · [Paired gate results](cdf-gate-results.csv)
+
+## Expanded research batch
+
+Two probability pools imported from FBS through NFL used the earlier performance of the NBA score forecast and Kalshi to set their weights before each Pacific week. Both scored **224/336 winners (66.7%)**, one above Kalshi. They corrected 13 market misses and lost 12 market wins. The paired 95% date-block interval for the advantage ran from −3.1 to +3.8 percentage points. In two earlier validation seasons, the expanding pool scored 41/68 and 735/1,060 winners, against 41 and 730 for Kalshi. Both current-season pools scored 172/336 observed spreads and 165/336 observed totals, behind the control on each. [Receiving registration](brier-pool-registration.json) · [Weekly pool results](brier-pool-validation.csv) · [All runnable transfer comparisons](executable-transfer-scores.csv)
+
+The 12:35 p.m. Pacific owner return reproduced all 54,598 existing policy rows and preserved all 40 pre-cutoff declaration records over ten distinct games. The supplemental local batch produced 18,869 decision records and 58 season, population and method summaries. These counts include overlapping observed and certified sets. No estimator was refitted.

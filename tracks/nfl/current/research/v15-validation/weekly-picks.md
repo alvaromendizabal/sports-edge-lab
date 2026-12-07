@@ -1,5 +1,7 @@
 # NFL picks for December 7–14, 2026
 
+[Latest December 7 pregame issue](../v15-20261207-midday/latest-pregame.md) · [Registered weekly selector, coverage and matched validation](../v15-20261207-midday/README.md)
+
 These pregame picks use the saved forecasts and the latest verified native quotes in the December 7 owner return. Kickoff times are Pacific. Percentages give the model probability of the named pick.
 
 | Kickoff | Matchup | Winner | Spread | Total |

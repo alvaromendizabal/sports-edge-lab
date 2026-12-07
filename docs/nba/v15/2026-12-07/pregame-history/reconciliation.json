@@ -1,0 +1,71 @@
+{
+  "first_publication_commit": "3fe3ff985ee759ac5cae2eb41cafc4065020edb8",
+  "first_publication_sha256": {
+    "upcoming.csv": "d7e37d22a9379d91a74f27465cb0de5168df3ebf805c8848fae00a01b26de171",
+    "upcoming-markets.csv": "4ac925ea6b7f7033ca1accb606b148de95ba7fd1a3e37da0eac94e79e8219a9d",
+    "upcoming.md": "f33f708af095e98903a59390734a9c4a57316cc46f43095f4fd7b0f817f517de",
+    "following-week.csv": "14862b74696576dc94fbcece6171c5684d05f49c8ad9031bad38084b3af25180",
+    "following-week-markets.csv": "33935f171298afbc9ae09ff0368ea991e066ab0810d0ab061fd40cb8ec62d5b2",
+    "following-week.md": "4438f0f8abadd82e643623eca0046d9acf4f047e639b4893ab17ef17c23c1be4",
+    "pregame-observations.json": "ab1ed4f88126ad77fa5a554e858717ea7f80e1beaaf7efd8db681c17c2d1bcfe"
+  },
+  "snapshot_windows": {
+    "upcoming": {
+      "public_rows": 45,
+      "markets": 135,
+      "production_counts": {
+        "winner": 24,
+        "spread": 6,
+        "total": 6
+      },
+      "production_issued_range": [
+        "2026-12-07T20:35:19.279093+00:00",
+        "2026-12-07T20:35:30.844931+00:00"
+      ],
+      "verification": {
+        "2013z_to_2035z": {
+          "matched": 36,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 12,
+          "probability_changes": 0
+        },
+        "2035z_to_latest": {
+          "matched": 36,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 4,
+          "probability_changes": 0
+        }
+      },
+      "production_board_sha256": "213a183f70cc436e4d060fce702c6a8262b932dc61d37aeece9079fe785caa72"
+    },
+    "following-week": {
+      "public_rows": 55,
+      "markets": 165,
+      "production_counts": {
+        "winner": 0,
+        "spread": 0,
+        "total": 0
+      },
+      "production_issued_range": null,
+      "verification": {
+        "2013z_to_2035z": {
+          "matched": 0,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 0,
+          "probability_changes": 0
+        },
+        "2035z_to_latest": {
+          "matched": 0,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 0,
+          "probability_changes": 0
+        }
+      },
+      "production_board_sha256": "a4b58ffe6e5610d1b0a5e0ea3055d97d4a57fdd621c15e521c2efa38a057e572"
+    }
+  }
+}
