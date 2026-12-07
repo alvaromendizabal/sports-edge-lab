@@ -1,23 +1,11 @@
 {
-  "source_calculator": "actual_qualified_32cabc_owner_pregame_function",
-  "executable_sha256": "32cabcba0f0515bb52476e1cff3f42e2ca5b8a57c9405e4285875b6281cb84ae",
-  "clock_utc": "2026-12-07T23:02:11.253509+00:00",
-  "source_manifest_sha256": "b46f3666f6f63b71a985a07a1f6a3abab0955ff8a78f87fc5b6c0acdc082a5ca",
-  "immutable_commit_upper_utc": "2026-12-07T23:09:55Z",
-  "durable_files_verified": 12,
-  "real_window_fixtures": 45,
-  "following_week_fixtures": 55,
-  "official_finals": 336,
-  "market_picks": {
-    "winner": 24,
-    "spread": 6,
-    "total": 6
-  },
-  "core_markets_rows_reconciled": 300,
-  "all_contracts_verified_against_original": true,
-  "public_board_sha256": "1f7a6310c20546c8740379b6856c508ce9a9c3e7beb5cd6b74542d780d725993",
-  "comparisons": "Verified both windows fixture ID, native ticker, named side, both asks and original issue time against the immutable source export. Quote and issue must be before scheduled tip for every executable side.",
-  "source_release_qualification_manifest_sha256": "47f4894a11793b23a4db5e9989637e8ba1f2d3e9b37bbd91a9d0188ef9473abd",
-  "parent_production_return_sha256": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
-  "independent_price_check_sha256": "601b6077e3e645d5fd0ec0f4e65fdc3dba8a8831643e75603e5c3c24a321b34c"
+  "source_calculation_package_sha256": "d4f8495844411e6682a944de2830013b619abf5f3bb6a1850ede198b07732bc6",
+  "parent_manifest_sha256": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
+  "board_generated_utc": "2026-12-07T23:28:08.458717+00:00",
+  "source_manifest_sha256": "1bcf38fc2687a425d50fa06817ce4ac6195ef55bab0a7445ed3264e28c32722c",
+  "immutable_commit_upper_utc": "2026-12-07T23:31:39Z",
+  "source_original_files_reverified": 12,
+  "eight_day_fixture_markets": 135,
+  "following_fixture_markets": 165,
+  "core_markets_rows_reconciled": 300
 }
