@@ -63,7 +63,7 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 <!-- NBA_V15_CURRENT -->
 ## NBA · December 7 validation and pregame picks
 
-Across **336 completed 2026–27 games**, the strongest models that changed Kalshi's decisions scored **227/336 winners, 186/336 observed spreads and 180/336 observed totals**. The shorter-payout control scored **223, 182 and 189** on the same 336 games. The weekly selector matched all 336 of Kalshi's total picks. Market-wide proof covers 257 spreads and 248 totals. Current-season comparisons are selection-exposed.
+Across **336 completed 2026–27 games**, the strongest models that changed Kalshi's decisions scored **227/336 winners, 187/336 observed spreads and 180/336 observed totals**. The shorter-payout control scored **223, 182 and 189** on the same 336 games. The weekly selector matched all 336 of Kalshi's total picks. Market-wide proof covers 257 spreads and 248 totals. The comparable-game spread model gained one call over the 1:36 production leader and still needs 49 more for 70%. Current-season comparisons are selection-exposed. [New receiving study](docs/nba/v15/2026-12-07/residual-transport.md)
 
 The December 7–14 board covers 45 fixtures, with 44 winner forecasts. At 1:38 p.m. Pacific the market offered executable picks for 24 winners, 6 spreads and 6 totals. All four December 7 games have all three calls.
 

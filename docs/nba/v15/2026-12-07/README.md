@@ -2,6 +2,12 @@
 
 The official 2026–27 season ledger contains **336 finals**. Every final has a settled winner contract and two executable sides on both an observed spread and an observed total at exactly 15 minutes before scheduled tip. All three observed-market comparisons cover the same 336 fixtures. **No policy established 70% on spreads or totals.** The forward board includes 45 fixtures for December 7–14 Pacific. All four games today have all three picks. [Today plus seven days](upcoming.md) · [Following Monday–Sunday](following-week.md)
 
+## New spread validation after the production run
+
+A registered test priced the same observed spread contracts using score errors from up to 160 comparable earlier NBA games. It scored **187/336 (55.7%)** against **182/336 (54.2%)** for Kalshi. It corrected 75 market misses and lost 70 market wins. Against the previous 186/336 model, it changed 69 picks, gaining 35 and losing 34. Reaching 70% on this population takes **49 more correct calls**. The paired date-block 95% interval for its advantage over Kalshi runs from −5.5 to +8.9 percentage points. The 2025–26 validation was 541/1,071 against 561/1,071. This selection-exposed challenger has zero independent forward grades.
+
+The new certified spread result was 145/257 against Kalshi’s 146/257. The previous best on those proven lines remains 146/257. On observed totals, the best new variant scored 176/336 against 189/336 for Kalshi. The best total model that changed any control calls remains 180/336. The separate bounded study produced 11,073 held decisions and 36 comparisons. [Results, replay inputs, weekly freezes and game-level picks](residual-transport.md)
+
 ## Highest model or challenger in the 1:36 p.m. production return
 
 | Market | Model right / graded | Accuracy (95% Wilson interval) | Kalshi right / graded | Model-only / Kalshi-only correct |
