@@ -9,7 +9,7 @@ Both Division I ledgers and the December 7–14 Pacific boards are published. Me
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-As of December 07, 10:38 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 12:41 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
 |---|---:|---:|---:|---:|

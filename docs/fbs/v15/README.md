@@ -1,7 +1,7 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-As of December 07, 10:38 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 12:41 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
 |---|---:|---:|---:|---:|
@@ -27,6 +27,8 @@ No FBS-involved game is scheduled for 2026-12-07.
 
 [Held-week tests, uncertainty and transfer results](research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Season scorecards](current/README.md) · [Every fixture](current/season.csv) · [Forward issues](forward/week.csv) · [Proof and coverage gaps](current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
+
+[V161 production receipt and validation coverage](execution-latest.md) · [Rolling pregame picks with issue clocks](forward/week.md)
 
 # FBS 2026–27 · winner, spread and total
 

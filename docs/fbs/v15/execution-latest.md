@@ -1,16 +1,18 @@
-# Latest verified FBS V15 production run
+# Verified FBS V161 production run
 
-V160 finished on December 7, 2026 at 10:38:50 a.m. Pacific. The run refreshed the evidence and schedule for 901 completed games, 41 named upcoming games and seven future postseason slots.
+V161 completed December 7, 2026 at 12:41:30 p.m. Pacific. The 35-member public board accounts for 901 completed games, 41 named upcoming fixtures and seven open postseason slots. All three fixed-policy results are retrospective exact-cutoff replays. The Army–Navy pregame issues are ungraded.
 
-| Production record | Value |
+| Production evidence | Value |
 |---|---|
-| Run | `20261207T183825311857Z-9b686488` |
+| Run | `20261207T204102549173Z-68816f87` |
 | Status | `finished_verified` |
-| Started UTC | 2026-12-07T18:38:25.448375+00:00 |
-| Finished UTC | 2026-12-07T18:38:50.940282+00:00 |
-| Executable SHA-256 | `037363ed66924fad89dcf4e8c2a6869c857b1a277c8ee0d629e65aeecdbae1f0` |
-| Immutable execution receipt SHA-256 | `1c4c3d2d00def5435973532c428a73becc09ac4376dda2cc567a7f145d7f5c25` |
-| Production manifest SHA-256 | `2af821abc4a9d099387e741ac66b191340d5f8a49f38ec1e9738740ec25155b5` |
-| Public board SHA-256 | `6dd7c78ae8c6eaac5204e293496a3bd2602988fb461fe09dfbaca46fd59bd430` |
+| Started UTC | 2026-12-07T20:41:02.684501+00:00 |
+| Finished UTC | 2026-12-07T20:41:30.351594+00:00 |
+| Executable SHA-256 | `6bf42c22a38b1bdcade944e094a09a729799404e78264d3903f2d7a8ea1fa09d` |
+| Execution receipt SHA-256 | `ee592a8aff85ae8e94d941e29de0f4493bad35fdd554cd2486c8716a3cb86ce9` |
+| Production manifest SHA-256 | `3a2bdd2e9ea5807c727ee588b77d36ed2c20219dfa6cccca72d2e66dcfa97fc8` |
+| Public board SHA-256 | `4a08eaf3f8e22272559599b41ce2487ab32b9679fbd0d78cddb7207ae7068498` |
 
-[Verified scorecards](current/README.md) · [Production publication receipt](current/sync-receipt.json) · [Historical V156–V158 recovery](../v14/owner-status.md) · [Independent fixture and settlement audit](research/2026-12-07-owner-audit/README.md)
+[Production scorecards](current/README.md) · [35 checked file digests](current/sync-receipt.json) · [All fixtures](current/season.csv) · [Latest pregame picks and quote clocks](forward/week.md) · [Weekly control switch](current/weekly-switch-scorecards.json) · [Neighbor transfer](current/v161-neighbor-scorecards.json) · [Two-point transfer](current/v161-transfer-scorecards.json)
+
+[V160 production record](research/v160/production-record.md) · [V156–V158 recovery history](../v14/owner-status.md)

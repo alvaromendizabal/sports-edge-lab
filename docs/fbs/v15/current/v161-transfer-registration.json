@@ -1,0 +1,21 @@
+{
+  "id": "FBS_V15_NCAAW_NFL_TWO_POINT_GATE_R1",
+  "registered_utc": "2026-12-07T18:46:50Z",
+  "receiver": "FBS",
+  "origins": ["NCAAW", "NFL"],
+  "parent_ids": ["V15_NCAAW_LOCAL_QUALIFICATION_3", "V15_NCAAW_LOCAL_QUALIFICATION_4", "NFL_V15_NCAAW_TWO_POINT_GATE_R1"],
+  "scope": "2024 and 2025 separate historical validation; 2026 locked retrospective evaluation, development-exposed. Every established winner, every market-wide certified spread and total and every best-observed spread and total separately. Authenticated native full-game predicates/settlements, including FBS-FCS and postseason. Compare within identical game and contract rows.",
+  "hypothesis": "A fixed two-point uncertainty band around the local score median can reduce side errors by deferring to native paired asks when the margin or total is close to the strike. No gain over the unchanged model on identical rows counts against it.",
+  "algorithm": "Recover the owner's fixed ridge2020_local160 V148 distribution without fitting or changing feature transforms. Take the ordinary sample median of the 160 earlier-season, locally matched, round-to-nearest-even nonnegative home/away score draws. For spreads orient home minus away to the native YES team's margin; for totals use home plus away. On a known target with an absolute median-to-native-threshold distance <=2 points, take the verified higher purchase ask (NO on tie) with normalized paired-ask probability. Otherwise retain the incumbent side and its probability. If the forecast is unavailable always use the established shared fallback. Winners are independently repriced for verification and never gated.",
+  "comparators": ["ridge2020_local160", "shorter_gross_ask_payout"],
+  "forecast_binding": "Reuse production V160 V15 targets sealed before forecast and outcome. Verify native terms, clock, fixture-team-season identity, saved score recipe and feature matrix hashes. Confirm each new incumbent replay against the published held decision when available. Never derive native targets from model medians. Scheduled start - 900 seconds; no floor/cap.",
+  "fallback": "Missing direct fixed model on known two-price lines: higher ask with normalized probability; native NO at exact tie. On a known unpriced outright winner only: named home side with unknown probability. Missing target stays unresolved. Unsettled or void remains separately counted.",
+  "policies": ["fbs_two_point_gate_r1"],
+  "band_points": 2,
+  "trials": 1,
+  "new_fits": 0,
+  "metrics": "Fixed denominator correct/wrong, Wilson 95%, paired disagreement cells vs market and incumbent, held-game Brier, week-block bootstrap matched accuracy differences (2000 resamples, seed 161), exact two-sided McNemar, achieved/extra correct to 70%, direct/market-policy/missing-model fallback, and coverage.",
+  "historical_selection": "Rank by primary 50/50 2024/25 annual matched accuracy; 40/60,30/70,20/80,10/90 sensitivity without refitting. Both years required. No promotion when a year lacks grades.",
+  "exposure": "Donor studies and prior FBS seasonal aggregate results were visible; no new gate outcomes were inspected at registration. The 2026 retrospective evaluation is selection-exposed. No original as-issued gate decisions.",
+  "next_evidence": "Any forward promotion requires a timestamped frozen policy and actual pre-deadline side receipts."
+}

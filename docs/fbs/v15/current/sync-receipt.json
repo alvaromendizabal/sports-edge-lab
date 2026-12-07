@@ -1,14 +1,150 @@
 {
-  "manifest_sha256": "2af821abc4a9d099387e741ac66b191340d5f8a49f38ec1e9738740ec25155b5",
-  "bundle_sha256": "6dd7c78ae8c6eaac5204e293496a3bd2602988fb461fe09dfbaca46fd59bd430",
-  "owner_version": "V160",
-  "source_as_of_utc": "2026-12-07T18:38:36.335507+00:00",
-  "verified_utc": "2026-12-07T18:38:50.083959+00:00",
-  "verified_production_public_members": 30,
-  "public_source_receipt": {
-    "removed": "private object locator",
-    "file": "schedule-sources.json",
-    "source_sha256": "dfec1e2b45c477cc583c5429f79400f683b0cc48ac9c31e08fe8d45a6d228460",
-    "published_sha256": "36508cd9bc73e9c563d0c88665f5298567e5e4745ff9b31b14d4017a18d150a9"
+  "manifest_sha256": "3a2bdd2e9ea5807c727ee588b77d36ed2c20219dfa6cccca72d2e66dcfa97fc8",
+  "bundle_sha256": "4a08eaf3f8e22272559599b41ce2487ab32b9679fbd0d78cddb7207ae7068498",
+  "owner_version": "V161",
+  "source_as_of_utc": "2026-12-07T20:41:15.936700+00:00",
+  "verified_utc": "2026-12-07T20:41:29.541361+00:00",
+  "verified_production_public_members": 35,
+  "files": {
+    "README.md": {
+      "bytes": 4260,
+      "sha256": "c3412f84a90d24b09237ededa1f52cd3642fb1d3c9abef76577a6246b8333605"
+    },
+    "coverage-gaps.csv.gz": {
+      "bytes": 62177,
+      "sha256": "6b016a38c4e70964f8d9a99e88e35faf11e4532f728cf62df115156e659fd039"
+    },
+    "coverage.csv": {
+      "bytes": 849,
+      "sha256": "018f50b372214a4f4dc9a25465f605ab178f62535b49a4f23c151f05a14e67a5"
+    },
+    "fbs-fcs-validation.csv": {
+      "bytes": 4284,
+      "sha256": "307959ad7f2f09d40e3cddeb07a9150f7004c0ae1f92a73a3feeea00f96237ac"
+    },
+    "historical-validation-weights.csv": {
+      "bytes": 3431,
+      "sha256": "ef639979fc1579e74655bd20f9a3a011e8d6286197b66612540ddc2748484c2d"
+    },
+    "latest-pregame-models.json": {
+      "bytes": 7644,
+      "sha256": "5daefc7814a5da7376eb2de7507e11926e6e4f593e8cabfda5983f7c91ce3e1e"
+    },
+    "next-seven-days.csv": {
+      "bytes": 1245,
+      "sha256": "8a822a3b28641d9b0cf8339d7316028b2f63aa4bfb21136f12151d1a68327b32"
+    },
+    "official-ncaa.csv": {
+      "bytes": 172915,
+      "sha256": "4e14059d2278b3c73b463c5a43cf3b2a860e79b9272f2aa3e6f5946f693a0a07"
+    },
+    "postseason-and-upcoming.csv": {
+      "bytes": 20534,
+      "sha256": "f22d6556397b01122794869ea3108ce4990a6350cfe0bab609ba2a8ce6814ea1"
+    },
+    "rival-quote-gaps.csv.gz": {
+      "bytes": 89431,
+      "sha256": "16e577089cac4e6b5266e70d72e197f9e34f299fbd120e44f28ba987ada75816"
+    },
+    "schedule-sources.json": {
+      "bytes": 11073,
+      "sha256": "e82aff846d31081b36eb62ba6065f6de5003f014120fd2086d90f6485686873b"
+    },
+    "season.csv": {
+      "bytes": 443408,
+      "sha256": "9f1c3793b3621dea4dcff04cb29173784adbfcfa113cd1d1f8e95dc5a1378fac"
+    },
+    "targets-and-picks.csv.gz": {
+      "bytes": 808148,
+      "sha256": "fae25660adab4f7c0b2593a7a4038390e46af4dea27627cdf80d121bb8ca34c2"
+    },
+    "texas-tech-utah.json": {
+      "bytes": 44829,
+      "sha256": "7f17d4f989fa520f709b44841ff7d766e6c2274796e33bf404cb8835666e773a"
+    },
+    "transfer-results.json": {
+      "bytes": 16642,
+      "sha256": "c39ca7e686a5ad34bc7c97749923615f2c9eaf7b1425bc839cd104e8a9a37125"
+    },
+    "upcoming.md": {
+      "bytes": 1023,
+      "sha256": "d80a8a14fc41dff96c365fce7b82b712b003ca30405395d4a9aa67077370fa19"
+    },
+    "v160-fold-receipts.json.gz": {
+      "bytes": 19291,
+      "sha256": "842c88271a9a7db091190555f9788637b251c13d6953295b2bc40f775583de77"
+    },
+    "v160-forward-freeze.json": {
+      "bytes": 5526,
+      "sha256": "1b886f9107ecfe7196f791f3bcd5f53a05ffdcf574eeef398731c7c313b390cb"
+    },
+    "v160-historical-ranking.csv": {
+      "bytes": 15909,
+      "sha256": "85379a6b044514bb3a4bc139c1807662e656bd9f73ba0384dfc2dd974f6a0552"
+    },
+    "v160-science-receipt.json": {
+      "bytes": 2270,
+      "sha256": "196bd041719954c58d039ee880c8ddfbdb93135e27c600c4b525f7ab569780cc"
+    },
+    "v160-science-tests.json": {
+      "bytes": 707,
+      "sha256": "5ac412910ad93c15926f28a1fbcdfe0cf995397badf0b2bf32b82eaf966123c3"
+    },
+    "v160-source-coverage.json": {
+      "bytes": 493,
+      "sha256": "f547c86b858a819ca6142aa94a24731660a5b4722afc1626caa916d505dde0bc"
+    },
+    "v160-target-coverage.json": {
+      "bytes": 4416,
+      "sha256": "a5bb91c9a0d0f3d075583e0d40461f45d1381572684dc2bca8df00b9f9ec07b9"
+    },
+    "v160-transfer-results.json": {
+      "bytes": 77952,
+      "sha256": "eb500accfee4b8586ee8ad6cc1a7f11119027bec496536b665cfccfa15b12d3d"
+    },
+    "v160-validation-picks.csv.gz": {
+      "bytes": 1020279,
+      "sha256": "83f6d5701ecaf5464c4d437229ada09ea3dc92557cab4f3a8571a059f9e8992f"
+    },
+    "v160-validation-registration.json": {
+      "bytes": 4489,
+      "sha256": "fb110b493b7afd9ae759d888b779358be5bd43d999faa57a4cbc37c71b3d1873"
+    },
+    "v160-validation-scorecards.csv": {
+      "bytes": 36817,
+      "sha256": "0576c044d6fbc08254c400073cb78a62d8eb8d51fa21d025aadfac64d650ade7"
+    },
+    "v161-neighbor-scorecards.json": {
+      "bytes": 37541,
+      "sha256": "d2ecd2b6cc9b96c073ab0adaf67e086e43113ed264e5f7e8d81c74783f8782d0"
+    },
+    "v161-transfer-registration.json": {
+      "bytes": 3357,
+      "sha256": "b2e7e9110f878aa50ef4f19a79c631e8d6bae2f647645ecc04d0e65614986a1a"
+    },
+    "v161-transfer-scorecards.json": {
+      "bytes": 33349,
+      "sha256": "4d5e216a2eae5c0d5e35eff91494d5c1ef5b70ef78d9d1c34c863a3be090f288"
+    },
+    "validation-headlines.csv": {
+      "bytes": 38303,
+      "sha256": "8ca5e5485a2569dae304e0bceebe12c2a1194ffe8fa9dfb2324d4ea5264c570f"
+    },
+    "validation-registration.json": {
+      "bytes": 4321,
+      "sha256": "b24decf1601e8fcf77588d31a8c54b7c014ba0dff011f05c5afad1995192d2e6"
+    },
+    "validation-scorecards.csv": {
+      "bytes": 137852,
+      "sha256": "e17de17cd2686f08d1270423edd03051419c52c054c8d2feabdd45e916e0df58"
+    },
+    "weekly-choices.csv": {
+      "bytes": 24194,
+      "sha256": "00f33a45cd7b2a28b2f753b88c3ac3ac586f5b6faf1f9d6de946cc16a1799fad"
+    },
+    "weekly-switch-scorecards.json": {
+      "bytes": 71236,
+      "sha256": "c30eb701a97cf8c9289e56f36e03f763536097866792dcfbbdd1ece565fee67e"
+    }
   }
 }

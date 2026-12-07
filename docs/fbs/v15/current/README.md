@@ -1,6 +1,6 @@
 # FBS 2026 season · V15 validation
 
-Owner owner evidence as of 2026-12-07T18:38:36.335507+00:00. The schedule contains **949 fixtures**, including **901 completed**. The season includes postseason games played in January 2027.
+Owner owner evidence as of 2026-12-07T20:41:15.936700+00:00. The schedule contains **949 fixtures**, including **901 completed**. The season includes postseason games played in January 2027.
 
 | Market / selection proof | Final | Selected | Unresolved | Fixed model correct–wrong | Accuracy (95% Wilson) | Model / Kalshi correct (matched games) | Model only / Kalshi only | Extra correct for 70% |
 |---|---:|---:|---:|---|---|---|---:|---:|
@@ -34,4 +34,4 @@ Historical policy selection remains provisional wherever 2024 or 2025 validation
 
 ## Additional validation and source evidence
 
-[v160-validation-scorecards.csv](v160-validation-scorecards.csv) · [v160-transfer-results.json](v160-transfer-results.json) · [v160-validation-registration.json](v160-validation-registration.json) · [v160-source-coverage.json](v160-source-coverage.json) · [v160-historical-ranking.csv](v160-historical-ranking.csv) · [v160-target-coverage.json](v160-target-coverage.json) · [v160-validation-picks.csv.gz](v160-validation-picks.csv.gz) · [v160-fold-receipts.json.gz](v160-fold-receipts.json.gz) · [v160-science-tests.json](v160-science-tests.json) · [v160-science-receipt.json](v160-science-receipt.json) · [v160-forward-freeze.json](v160-forward-freeze.json)
+[latest-pregame-models.json](latest-pregame-models.json) · [weekly-switch-scorecards.json](weekly-switch-scorecards.json) · [v161-neighbor-scorecards.json](v161-neighbor-scorecards.json) · [v161-transfer-scorecards.json](v161-transfer-scorecards.json) · [v161-transfer-registration.json](v161-transfer-registration.json) · [v160-validation-scorecards.csv](v160-validation-scorecards.csv) · [v160-transfer-results.json](v160-transfer-results.json) · [v160-validation-registration.json](v160-validation-registration.json) · [v160-source-coverage.json](v160-source-coverage.json) · [v160-historical-ranking.csv](v160-historical-ranking.csv) · [v160-target-coverage.json](v160-target-coverage.json) · [v160-validation-picks.csv.gz](v160-validation-picks.csv.gz) · [v160-fold-receipts.json.gz](v160-fold-receipts.json.gz) · [v160-science-tests.json](v160-science-tests.json) · [v160-science-receipt.json](v160-science-receipt.json) · [v160-forward-freeze.json](v160-forward-freeze.json)
