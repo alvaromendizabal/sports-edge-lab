@@ -1,5 +1,7 @@
 # Bowl and CFP pregame picks for December 14–20
 
+[Latest December 7 native quotes for the full season, including December 14–20](../pregame-20261207T230428Z-220f8bcf/README.md) · [Earlier verified source edition](../pregame-20261207T230200Z-4ac75887/README.md)
+
 The December 7 native market check found all nine outright markets and four CFP spreads. Five bowl spreads and all nine totals had no matching open event in their Kalshi series. All nine games are scheduled. The first kickoff is Tuesday, December 15.
 
 These picks use the Team8 challenger, whose team score distributions were frozen at 11:00:03 a.m. Pacific on December 7. The primary fixed model has no verified issue for these nine fixtures. Each spread uses the strongest two-sided observed payout in its game menu.
