@@ -1,0 +1,19 @@
+{
+  "files": 72,
+  "manifest_sha256": "6d00954c55373ff6da13c636eddabe29bb3b6619f3466b719518829ce4e16150",
+  "official_finals": 336,
+  "public_files": {
+    "README.md": "b36ee73e517033ebedb7a95f7ad492823ffbc8d2d4fa4727a266a520f8f5086f",
+    "shareable/completed-fixtures.csv": "1b50c07d20ed494f4a4257086d3a79e12866d3b499fea384e827100ea7a73794",
+    "shareable/following-week.csv": "642635ca2c5cbb05155995403e51637cc1726cbc6df7ae8ef5e1b9847adf754e",
+    "shareable/full-season-fixtures.csv": "6599238ba902b63fad58bb8c52d5c9ba27aff38c68f14d6ab86199f8b38c6d68",
+    "shareable/scorecard.csv": "77febfe4309548f9eefe29a58b59bd592c81960dbfadf6ba8fb7837a11deba5f",
+    "shareable/target-ledger.csv.gz": "748c3113815a31b82fd98bc19046b43a9e67fed9d9aa32864ea72b917cec5e77",
+    "shareable/transfer-validation.csv": "f2a9791b78b4e29562f48ff619c3b4b8461191b29c0345cccbfd328382c04bd1",
+    "shareable/upcoming.csv": "2a8117163ecc92f33bbf6d74050179f15abff8d959feeaaf42919f8524a03d41"
+  },
+  "report_as_of_utc": "2026-12-07T21:57:13.995465Z",
+  "run_id": "20261207T215654.923420Z-522e8f",
+  "started_at_utc": "2026-12-07T21:56:54.923400Z",
+  "status": "completed_available_work_verified"
+}
