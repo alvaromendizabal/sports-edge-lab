@@ -67,3 +67,7 @@ The seven games highlighted under V14 were repriced using the V15 selector. The 
 [Latest official schedule, daily scoreboard and three individual game clocks](official-last-check.json)
 
 At 6:17 p.m. Pacific on December 6, a separately registered empirical score distribution issued conditional side probabilities on all 416 listed contracts. It combines each team’s last ten available paired scores with the earlier league score distribution, centered at the matchup projection. These prospective forecasts have no settled validation record yet. [All 416 probabilities and named sides](forward/prospective-score-law-probabilities.csv) · [Registered method and issue limits](forward/supplemental-probability-method.json)
+
+The 2025–26 observed-line trained nominees scored 161/333 spreads and 164/333 totals when carried forward to the 2026–27 games. The shorter-payout benchmark scored 180/333 and 187/333 on the same fixtures. [Frozen prior-season nominees on current games](frozen-contenders.csv)
+
+[Owner release qualification](qualification.json)

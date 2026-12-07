@@ -1,0 +1,23 @@
+{
+  "revision": "NBA V15 owner R1",
+  "scope": "bounded owner qualification",
+  "result": "passed",
+  "package_sha256": "a755f0e532f9fda3215eedc8eca3b239e538e2c8fd8d8fc07015bee1adf9966f",
+  "bytes": 31090505,
+  "qualification_receipt_sha256": "870b6425a108570712f6cbb1971fb393789d512d126ad1043ffe0b31b4a82d64",
+  "checks": [
+    "actual SageMaker owner, package and source startup",
+    "336 due fixture replay",
+    "completed checkpoint interruption and cold resume",
+    "source cache removal and warm restore",
+    "budget and duplicate rejection",
+    "durable Space and S3 byte verification, return-part reconstruction and lost acknowledgement recovery"
+  ],
+  "timing_seconds": {
+    "bounded_due_fixture_replay": 18.438,
+    "interrupted": 18.237,
+    "cold_resume": 13.631,
+    "warm_restore": 7.072
+  },
+  "main_launched": false
+}
