@@ -1,6 +1,8 @@
 # V15 · NFL, FBS, NBA and NCAA basketball
 
-**Aim for 70% spread accuracy and 70% total accuracy separately in each competition.** At scheduled start minus 15 minutes, choose the native full-game binary whose lower-paying side pays the most. Ties go to the higher other payout, then the canonical ticker. No payout floor or cap. Grade the winner separately on every verified full-game winner market.
+**Aim for 70% spread accuracy and 70% total accuracy separately in each competition.** For completed-game validation at scheduled start minus 15 minutes, choose the native full-game binary whose lower-paying side pays the most. Ties go to the higher other payout, then the canonical ticker. No payout floor or cap. Grade the winner separately on every verified full-game winner market.
+
+**Upcoming games use the latest available prices now.** Publish the winner, spread and total picks as soon as the current board is ready. Continue useful research, save the return and exit. A future kickoff, tipoff, quote or settlement never keeps an owner running. [Upcoming-game and exit rules](master.md#upcoming-games-and-owner-exit)
 
 Each competition reports its entire season census, grades on every verified observed pair, and a separate score where the best pair across the whole exchange menu is proven. An unquoted game stays on the board. The NFL headline uses validation games held out by time. It distinguishes retrospectively replayed weeks from genuinely independent, forward-issued picks.
 
