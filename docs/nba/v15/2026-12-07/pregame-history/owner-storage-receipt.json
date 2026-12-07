@@ -144,6 +144,15 @@
       "committed_upper_bound_utc": "2026-12-07T22:46:23Z",
       "verified_files": 12,
       "production_pointer_writes": 0
+    },
+    {
+      "version": "22:59 standalone verified board",
+      "board_generated_utc": "2026-12-07T22:59:08.862616+00:00",
+      "source_calculation_package_sha256": "ee99f82a1174795005a313e6a1696e08cc3665d83a513f17110863c78e3154b3",
+      "manifest_sha256": "ab34fae139052cff4d3f74272b7b7b77089da66d41722d829c18b8b06638da3e",
+      "committed_upper_bound_utc": "2026-12-07T22:59:53Z",
+      "verified_files": 12,
+      "production_pointer_writes": 0
     }
   ],
   "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",

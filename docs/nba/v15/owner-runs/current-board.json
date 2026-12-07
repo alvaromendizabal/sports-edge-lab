@@ -1,15 +1,15 @@
 {
-  "board_generated_utc": "2026-12-07T22:44:36.202037+00:00",
+  "board_generated_utc": "2026-12-07T22:59:08.862616+00:00",
   "day": "2026-12-07",
   "sha256": {
-    "following-week-markets.csv": "6447789610b035db576fc08ecab901c366e64db01e00f4eb563681e62407407f",
-    "following-week.csv": "6bac0283e73c7e40b9bc7974a59b57a9837eefbb33bd5cb3f6606e0c93e36e65",
-    "following-week.md": "86f28dde5c7c5852b0c6b25adec94522f7f9752a2bf793e57b5e35d4b21a56a1",
-    "upcoming-markets.csv": "214c8d1d7f618dfecf9ab7b57c456a2322c46e2d6151d7461c960b66befdf0b7",
-    "upcoming.csv": "ac02d65d3f844016b90e9ae8e8e88f431a5f7b5b02f7a97e01da58942aaac929",
-    "upcoming.md": "24c773d9d387df18f35edbe1aece8cc64876e1e36ef2bee5d5516cb52aeeafba"
+    "following-week-markets.csv": "ea021ba69647af4422182799097197292aa871bd9c0565a48b390939478f3418",
+    "following-week.csv": "364eca5952fc880524c4bf8a3a84d262396cc2af7af8244d412ba407096c9846",
+    "following-week.md": "d32041cc62acd35983d3f7946260d136fa498defa8c4b2f11aa5626b6ce96c25",
+    "upcoming-markets.csv": "4fc3eb370d7249999b8e6a963842a32d39d70a39ffd6c36405b211a6a4d8bd06",
+    "upcoming.csv": "f586e35a13ee2ac08d40ad2b97f395aa5da5f83d8b630c39029024a731d82201",
+    "upcoming.md": "5bdba38967ecc038815fc1b49ec261b3c6a38664f5f5ddf3bfcbb279d932ce27"
   },
-  "source": "6eb7a84ba7ff6621fa2f6afc9915efd0883367f2ea39ad318aca123082703deb",
+  "source": "ab34fae139052cff4d3f74272b7b7b77089da66d41722d829c18b8b06638da3e",
   "summaries": {
     "following-week": {
       "current": 0,

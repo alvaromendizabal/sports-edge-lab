@@ -1,0 +1,72 @@
+{
+  "day": "2026-12-07",
+  "run_id": "20261207T224131.344366Z-85094f",
+  "report_as_of_utc": "2026-12-07T22:49:30Z",
+  "return_sha256": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
+  "scorecard_sha256": "8ac119eb2276bb38de0fefebc31ddfbc797cd9210b4a5a9036c11c1529217bb9",
+  "official_finals": 336,
+  "scores": [
+    {
+      "target": "Winner",
+      "correct": 230,
+      "graded": 336,
+      "matched_kalshi": 223,
+      "direct": 110,
+      "market_fallback": 226,
+      "model_only": 17,
+      "kalshi_only": 10,
+      "additional_correct_for_70_percent": 6
+    },
+    {
+      "target": "Spread, best observed",
+      "correct": 195,
+      "graded": 336,
+      "matched_kalshi": 182,
+      "direct": 336,
+      "market_fallback": 0,
+      "model_only": 82,
+      "kalshi_only": 69,
+      "additional_correct_for_70_percent": 41
+    },
+    {
+      "target": "Spread, proven best",
+      "correct": 151,
+      "graded": 257,
+      "matched_kalshi": 146,
+      "direct": 257,
+      "market_fallback": 0,
+      "model_only": 57,
+      "kalshi_only": 52,
+      "additional_correct_for_70_percent": 29
+    },
+    {
+      "target": "Total, best observed",
+      "correct": 199,
+      "graded": 336,
+      "matched_kalshi": 189,
+      "direct": 110,
+      "market_fallback": 226,
+      "model_only": 32,
+      "kalshi_only": 22,
+      "additional_correct_for_70_percent": 37
+    },
+    {
+      "target": "Total, proven best",
+      "correct": 144,
+      "graded": 248,
+      "matched_kalshi": 138,
+      "direct": 233,
+      "market_fallback": 15,
+      "model_only": 63,
+      "kalshi_only": 57,
+      "additional_correct_for_70_percent": 30
+    }
+  ],
+  "classification": "Selection-exposed dated research snapshot, including two post-production receiving studies. Matched exact-cutoff native targets.",
+  "historical_majority_current": {
+    "winner": "219/336",
+    "spread_best_observed": "168/336",
+    "total_best_observed": "184/336"
+  },
+  "matched_new_latest_pregame_settlements": 0
+}

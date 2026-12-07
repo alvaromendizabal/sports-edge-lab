@@ -1,6 +1,6 @@
 # NBA pregame picks · Following calendar week
 
-Board issued 2026-12-07 02:44 PM PST. 55 fixtures · 0/165 current contract picks · 0 last known · 165 missing.
+Board issued 2026-12-07 02:59 PM PST. 55 fixtures · 0/165 current contract picks · 0 last known · 165 missing.
 
 [Every quote and issue time](following-week-markets.csv) · [All fixture forecasts](following-week.csv) · [Verified owner scorecard](../owner-runs/README.md)
 
