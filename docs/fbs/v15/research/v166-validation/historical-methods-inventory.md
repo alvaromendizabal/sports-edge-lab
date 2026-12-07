@@ -32,3 +32,7 @@ The first helpful certified-total change was North Carolina at TCU, Under 46.5, 
 The fixed annual ranking requires both 2024 and 2025. Its 200 V160 weight/ranking rows all report missing-season status. The results above add one 2025-selected sensitivity and a separate 2026 exploratory comparison. They do not qualify a new production champion. All original model weights and the V156–V158 recovery lineage are carried by the parent return.
 
 [Annual routing scorecards](family-routing-scorecards.csv) · [Prior-season selections and exact game examples](prior-season-comparison.json) · [74-entry donor inventory](transfer-inventory.csv) · [Independent regrade](independent-regrade.json)
+
+## Same-rule test of separate team scoring histories
+
+The subsequent FBS test reproduced the separate-team scoring rule from NBA and NCAA men’s basketball on the same signed total for every game. The five-game shrinkage rule got 287/606 certified totals, compared with 284 for the fixed FBS model and 300 for Kalshi. Its two sensitivity settings also trailed the matched market. All 6,207 decisions were independently checked. [Transfer results and registrations](strict-tail/strict-tail.md)

@@ -1,0 +1,24 @@
+{
+  "annual_scopes": [
+    2025,
+    2026
+  ],
+  "comparison": "Separate 2025,2026,certified and observed. Full cohort, direct vs fallback, paired native and fixed, Brier, Wilson, discordant wins, per-game clocks. Original independent issued predictions zero. Sensitivities 2,10 separate from primary 5. Publish all 12 cards, thresholds fixed before grading. Previous local FBS tail pooled both teams and used held-week timing, cross-season experience and trailing league history. Do not describe alignment as original donor code parity.",
+  "donor": "NBA_V15_NCAAM_STRICT_EMPIRICAL_TOTAL_TAIL_8_R1",
+  "donor_sha256": "303fd1069e2ad9f378adef3c7ae328f12ec00f410157212b08f8dff5189b7f44",
+  "exposure": "New FBS registration after previous 2026 grades. No result from these exact FBS hypotheses was inspected before registration.",
+  "id": "FBS_V166_NBA_NCAAM_SEPARATE_TEAM_TOTAL_TAIL_R1",
+  "markets": [
+    "total/certified",
+    "total/observed"
+  ],
+  "method": "For each official, native-settled FBS game retain confirmed total and eligibility at the later of latest source-bound settlement and its scheduled kickoff + 48 hours (donor timing assumption). For identical league-season only, freeze history strictly before cutoff, order by maturity then game ID, take at most last eight totals per team. Require at least 24 eligible league totals and at least one previous game per team. For each team shrink its native-predicate frequency toward the all-eligible-league frequency using s pseudo-games. Mean of two posterior probabilities. Force YES iff > 1/2, tied picks native NO. Where insufficient data, use higher paired native ask, NO for tied prices. No model fitting. Each selected native total must match exact T-15. Check rational vote/call parity with separately implemented direct raw-history evaluation.",
+  "owner_sha256": "36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487",
+  "primary": 5,
+  "prior_strength": [
+    2,
+    5,
+    10
+  ],
+  "registered_utc": "2026-12-07T23:38:19.744565+00:00"
+}

@@ -1,0 +1,256 @@
+{
+  "base_refits": 0,
+  "cards": [
+    {
+      "brier": 0.2734635032924375,
+      "correct": 94,
+      "direct": 208,
+      "direct_correct": 89,
+      "fallback": 7,
+      "fixed_correct": 111,
+      "graded": 215,
+      "kalshi_only": 62,
+      "market_correct": 120,
+      "matched_direct_kalshi": 115,
+      "model_only": 36,
+      "prior_strength": 2,
+      "proof": "certified",
+      "season": 2025,
+      "wilson95": [
+        0.3725816758625943,
+        0.5040413363148094
+      ]
+    },
+    {
+      "brier": 0.2692032799495578,
+      "correct": 97,
+      "direct": 208,
+      "direct_correct": 92,
+      "fallback": 7,
+      "fixed_correct": 111,
+      "graded": 215,
+      "kalshi_only": 61,
+      "market_correct": 120,
+      "matched_direct_kalshi": 115,
+      "model_only": 38,
+      "prior_strength": 5,
+      "proof": "certified",
+      "season": 2025,
+      "wilson95": [
+        0.38608621368515555,
+        0.5179539068972696
+      ]
+    },
+    {
+      "brier": 0.2675955002513336,
+      "correct": 103,
+      "direct": 208,
+      "direct_correct": 98,
+      "fallback": 7,
+      "fixed_correct": 111,
+      "graded": 215,
+      "kalshi_only": 57,
+      "market_correct": 120,
+      "matched_direct_kalshi": 115,
+      "model_only": 40,
+      "prior_strength": 10,
+      "proof": "certified",
+      "season": 2025,
+      "wilson95": [
+        0.4132491859375132,
+        0.5456251514549547
+      ]
+    },
+    {
+      "brier": 0.2635286901206248,
+      "correct": 175,
+      "direct": 341,
+      "direct_correct": 165,
+      "fallback": 15,
+      "fixed_correct": 186,
+      "graded": 356,
+      "kalshi_only": 84,
+      "market_correct": 199,
+      "matched_direct_kalshi": 189,
+      "model_only": 60,
+      "prior_strength": 2,
+      "proof": "observed",
+      "season": 2025,
+      "wilson95": [
+        0.44000929175537645,
+        0.5433166984746993
+      ]
+    },
+    {
+      "brier": 0.26127743630502814,
+      "correct": 183,
+      "direct": 341,
+      "direct_correct": 173,
+      "fallback": 15,
+      "fixed_correct": 186,
+      "graded": 356,
+      "kalshi_only": 82,
+      "market_correct": 199,
+      "matched_direct_kalshi": 189,
+      "model_only": 66,
+      "prior_strength": 5,
+      "proof": "observed",
+      "season": 2025,
+      "wilson95": [
+        0.46225421300845504,
+        0.5655358032747517
+      ]
+    },
+    {
+      "brier": 0.2611425606492006,
+      "correct": 183,
+      "direct": 341,
+      "direct_correct": 173,
+      "fallback": 15,
+      "fixed_correct": 186,
+      "graded": 356,
+      "kalshi_only": 84,
+      "market_correct": 199,
+      "matched_direct_kalshi": 189,
+      "model_only": 68,
+      "prior_strength": 10,
+      "proof": "observed",
+      "season": 2025,
+      "wilson95": [
+        0.46225421300845504,
+        0.5655358032747517
+      ]
+    },
+    {
+      "brier": 0.2708633547578275,
+      "correct": 279,
+      "direct": 511,
+      "direct_correct": 236,
+      "fallback": 95,
+      "fixed_correct": 284,
+      "graded": 606,
+      "kalshi_only": 129,
+      "market_correct": 300,
+      "matched_direct_kalshi": 257,
+      "model_only": 108,
+      "prior_strength": 2,
+      "proof": "certified",
+      "season": 2026,
+      "wilson95": [
+        0.42108593520171295,
+        0.5002050834626758
+      ]
+    },
+    {
+      "brier": 0.26973708590322676,
+      "correct": 287,
+      "direct": 511,
+      "direct_correct": 244,
+      "fallback": 95,
+      "fixed_correct": 284,
+      "graded": 606,
+      "kalshi_only": 127,
+      "market_correct": 300,
+      "matched_direct_kalshi": 257,
+      "model_only": 114,
+      "prior_strength": 5,
+      "proof": "certified",
+      "season": 2026,
+      "wilson95": [
+        0.4341352208212904,
+        0.5133921249549687
+      ]
+    },
+    {
+      "brier": 0.2710251461694135,
+      "correct": 281,
+      "direct": 511,
+      "direct_correct": 238,
+      "fallback": 95,
+      "fixed_correct": 284,
+      "graded": 606,
+      "kalshi_only": 129,
+      "market_correct": 300,
+      "matched_direct_kalshi": 257,
+      "model_only": 110,
+      "prior_strength": 10,
+      "proof": "certified",
+      "season": 2026,
+      "wilson95": [
+        0.4243456614072284,
+        0.5035044390351279
+      ]
+    },
+    {
+      "brier": 0.26489764072961836,
+      "correct": 427,
+      "direct": 741,
+      "direct_correct": 349,
+      "fallback": 151,
+      "fixed_correct": 422,
+      "graded": 892,
+      "kalshi_only": 179,
+      "market_correct": 444,
+      "matched_direct_kalshi": 366,
+      "model_only": 162,
+      "prior_strength": 2,
+      "proof": "observed",
+      "season": 2026,
+      "wilson95": [
+        0.44607868913882603,
+        0.5115030909564778
+      ]
+    },
+    {
+      "brier": 0.2640641995067032,
+      "correct": 434,
+      "direct": 741,
+      "direct_correct": 356,
+      "fallback": 151,
+      "fixed_correct": 422,
+      "graded": 892,
+      "kalshi_only": 179,
+      "market_correct": 444,
+      "matched_direct_kalshi": 366,
+      "model_only": 169,
+      "prior_strength": 5,
+      "proof": "observed",
+      "season": 2026,
+      "wilson95": [
+        0.4538747778635456,
+        0.5193347674598042
+      ]
+    },
+    {
+      "brier": 0.2654934996896058,
+      "correct": 431,
+      "direct": 741,
+      "direct_correct": 353,
+      "fallback": 151,
+      "fixed_correct": 422,
+      "graded": 892,
+      "kalshi_only": 181,
+      "market_correct": 444,
+      "matched_direct_kalshi": 366,
+      "model_only": 168,
+      "prior_strength": 10,
+      "proof": "observed",
+      "season": 2026,
+      "wilson95": [
+        0.45053261185587373,
+        0.5159793197983135
+      ]
+    }
+  ],
+  "decisions": 6207,
+  "independent_forward_grades": 0,
+  "independently_reconstructed": 6207,
+  "private_decisions_sha256": "240bb16bf3e5be226a215ac4e5bcd8eedab57b00e13d9e0c5a0c6d5da0cc606d",
+  "registration_sha256": "5005683f6ba80d577a786232e7f8286a62dbb1dc9f7bdf83ad6a549621d018f5",
+  "source_sha256": {
+    "V15_SOURCE_SCHEDULE.json": "d446b5019826955084bf59c59319526c4c14b9a546332dbfa20bda23ffafa6db",
+    "VALIDATION_PICKS.csv.gz": "4131a66e8d02f1d11cd5d8d4b6ed81862c61e30d6ea05c652a64e1a2b75e0362",
+    "settlements.jsonl": "a70b0b063c367798ed796ff16e5124baa13eeaebd42b249bc19743a4336f631d",
+    "targets.jsonl": "c917b598c5cddeeda6af8a028c6d906ed1eaa3a9cfadc9165fefd38523f16f66"
+  }
+}
