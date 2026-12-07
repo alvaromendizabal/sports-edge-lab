@@ -72,11 +72,11 @@ The V14 spread target was the full-game Kalshi line selected at T−15, with bot
 <!-- /NCAA_V14_CURRENT -->
 
 <!-- NFL_V14_CURRENT -->
-## NFL · 2026 Kalshi validation and upcoming picks
+## NFL · December 7 validation and pregame picks
 
-[Validation scorecard](tracks/nfl/current/research/v15-validation-20261206/README.md) · [Fixture coverage](tracks/nfl/current/research/v15-validation-20261206/all-fixtures.csv) · [Picks and T−15 deadlines](tracks/nfl/current/research/v15-validation-20261206/upcoming.md)
+Across 192 completed 2026 games, the weekly selector scored **125/191 winners, 94/192 spreads and 105/192 totals** against matched Kalshi controls of 129, 99 and 101. The December 7 owner return recovered 18 historical grades, bringing 2025 to 117 matched game-markets across 66 of 285 games. The two December 7–14 boards use native quotes from 1:21:42 p.m. Pacific.
 
-Track winners, spreads and totals separately. Compare the fixed shorter-payout control with policies evaluated on chronologically held-out games. Through December 6, the chronological policy including its registered warmup fallback graded **125/190 winners (65.8%), 94/191 observed spreads (49.2%) and 105/191 observed totals (55.0%)**. Kalshi’s shorter-payout side graded 129/190, 99/191 and 101/191 on the same games. One NFL tie is ungraded for winners. The market-wide best pair was certified on 177 spreads and 174 totals. Earlier inspection of 2026 results informed policy design. Independent forecast accuracy has its own record.
+[Research chapter](tracks/nfl/current/research/v15-20261207-1322/README.md) · [Saved-model board](tracks/nfl/current/research/v15-20261207-1322/latest-pregame.md) · [Frozen leader board](tracks/nfl/current/research/v15-20261207-1322/frozen-leader-pregame.md) · [All fixtures](tracks/nfl/current/research/v15-validation/season-fixtures.csv)
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->

@@ -1,8 +1,8 @@
-## NFL V15 · December 7, 2026
+## NFL · December 7 validation and pregame picks
 
-Across 192 completed games, the selector frozen from earlier weeks scored **125/191 winners, 94/192 spreads and 105/192 totals**. The matched Kalshi control scored 129, 99 and 101. The highest counts after reviewing policies were 132, 106 and 107. Fourteen spread and 17 total markets still have an unresolved competing contract. The pregame board covers all 16 fixtures for December 7–14.
+Across 192 completed 2026 games, the weekly selector scored **125/191 winners, 94/192 spreads and 105/192 totals** against matched Kalshi controls of 129, 99 and 101. The December 7 owner return recovered 18 historical grades, bringing 2025 to 117 matched game-markets across 66 of 285 games. The two December 7–14 boards use native quotes from 1:21:42 p.m. Pacific.
 
-[December 7–14 picks and prices](research/v15-20261207-midday/latest-pregame.md) · [Frozen leader picks](research/v15-20261207-midday/frozen-leader-pregame.md) · [Matched validation and uncertainty](research/v15-20261207-midday/README.md) · [All 272 fixtures](research/v15-validation/season-fixtures.csv) · [Original clocks](research/v15-20261207-midday/weekly-freezes.csv) · [Qualified owner release](research/v15-20261207-midday/qualification-public.json)
+[Research chapter](research/v15-20261207-1322/README.md) · [Saved-model board](research/v15-20261207-1322/latest-pregame.md) · [Frozen leader board](research/v15-20261207-1322/frozen-leader-pregame.md) · [All fixtures](research/v15-validation/season-fixtures.csv)
 
 <!-- NFL_V14_CURRENT -->
 ## NFL winner, spread and total validation
