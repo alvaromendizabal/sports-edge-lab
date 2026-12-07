@@ -1,40 +1,12 @@
 {
-  "official_schedule": {
-    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207232759",
-    "observed_utc": "2026-12-07T23:28:05.928947+00:00",
-    "request_start_utc": "2026-12-07T23:27:59.022421+00:00",
-    "http_date": "Mon, 07 Dec 2026 23:28:05 GMT",
-    "sha256": "a99003ab683a487b2df626c1458a32b872581846405d80908e614df496f1fea2"
-  },
-  "native_series": {
-    "GAME": {
-      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAGAME&status=open&limit=1000",
-      "observed_utc": "2026-12-07T23:28:05.455975+00:00",
-      "request_start_utc": "2026-12-07T23:27:59.020139+00:00",
-      "http_date": "Mon, 07 Dec 2026 23:27:53 GMT",
-      "sha256": "92faf08ac7aa01480ffc67265948f48cc0174fcbc2bfdbc552036ff73434cbef"
-    },
-    "SPREAD": {
-      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBASPREAD&status=open&limit=1000",
-      "observed_utc": "2026-12-07T23:28:05.510035+00:00",
-      "request_start_utc": "2026-12-07T23:27:59.021163+00:00",
-      "http_date": "Mon, 07 Dec 2026 23:27:55 GMT",
-      "sha256": "a22bc73fb12a207be171c229cca10e11c38004e4b190b3132fddef18abcd2737"
-    },
-    "TOTAL": {
-      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTAL&status=open&limit=1000",
-      "observed_utc": "2026-12-07T23:28:05.565243+00:00",
-      "request_start_utc": "2026-12-07T23:27:59.021832+00:00",
-      "http_date": "Mon, 07 Dec 2026 23:27:56 GMT",
-      "sha256": "35018152ad973895b8852643e2e7c18cc518d0dc2db63bba8d56e44d55d07092"
-    }
-  },
-  "observed_open_counts": {
-    "GAME": 48,
-    "SPREAD": 198,
-    "TOTAL": 174
-  },
-  "all_pages_exhausted": true,
-  "source_policy": "Official regular-season schedule and native two-sided series listings, with the preserved owner executable issuing each side before tip.",
-  "board_generated_utc": "2026-12-07T23:28:08.458717+00:00"
+  "parent_verified_owner_manifest_sha256": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
+  "original_qualification_base": "d4f8495844411e6682a944de2830013b619abf5f3bb6a1850ede198b07732bc6",
+  "supplemental_source": "Native all-series enumeration, dual-receipt depth pricing and real issue clocks. Original supplemental code sealed alongside data and receipts.",
+  "full_native_original_manifest_sha256": "9df0af5c628804993fa5ed7319654fc8145baadf68ac37236f609ca6c67fb99b",
+  "manifest_committed_upper_utc": "2026-12-07T23:52:03Z",
+  "board_issue_utc": "2026-12-07T23:50:29.741945+00:00",
+  "raw_files": "Immutable original SHA256-addressed S3 proof retained by the NBA owner.",
+  "new_named_board_picks": 36,
+  "positive_size_pairs": 1237,
+  "raw_depth_levels": 47708
 }

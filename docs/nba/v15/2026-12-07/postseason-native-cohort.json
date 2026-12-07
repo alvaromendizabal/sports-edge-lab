@@ -1,0 +1,70 @@
+{
+  "parent_production": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
+  "donor": "FBS_V165_NCAAM_NCAAW_PRIOR_POSTSEASON_FOUR_R1",
+  "scope": "Official NBA Playoffs and PlayIn competition labels on historical fixture IDs; each established target and matched native settlement required. Each season retains its own coverage. Cup final is its own tournament phase.",
+  "source_pins": {
+    "validation_official_games.json": "018f3baf749289e8b2c2deb85aab95a51a76c6484cc4f12c0409bf2efd3b0078",
+    "targets.jsonl.gz": "95a3c55eb48a589918c7ac39c2c8afaeb52e28c76b91b915f8728878eb88bff7",
+    "fixture_census.jsonl.gz": "979b2e054e98c4dab5a2cf65498e4d5aca8b6becc598d765288f7acef420e219",
+    "latest_pregame_board.jsonl.gz": "c696d0c5163dd87d977f1b15b88701f3ee4824e0a87e35e04efbf0e08ac00746"
+  },
+  "historical": [
+    {
+      "season": "2024-25",
+      "official_phase": "Playoffs",
+      "fixtures": 84,
+      "graded": {
+        "winner": 63,
+        "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": 0,
+        "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": 0,
+        "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": 0,
+        "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": 0
+      }
+    },
+    {
+      "season": "2024-25",
+      "official_phase": "PlayIn",
+      "fixtures": 6,
+      "graded": {
+        "winner": 5,
+        "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": 0,
+        "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": 0,
+        "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": 0,
+        "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": 0
+      }
+    },
+    {
+      "season": "2025-26",
+      "official_phase": "Playoffs",
+      "fixtures": 85,
+      "graded": {
+        "winner": 3,
+        "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": 5,
+        "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": 43,
+        "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": 13,
+        "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": 43
+      }
+    },
+    {
+      "season": "2025-26",
+      "official_phase": "PlayIn",
+      "fixtures": 6,
+      "graded": {
+        "winner": 4,
+        "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": 0,
+        "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": 3,
+        "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": 0,
+        "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": 3
+      }
+    }
+  ],
+  "current_2026_27_official_finals": 336,
+  "current_completed_playoffs": 0,
+  "upcoming_board_by_id_prefix": {
+    "002": 44,
+    "006": 1
+  },
+  "current_upcoming_playoffs": 0,
+  "original_bowl_CFP_to_NBA_forecast_bindings": 0,
+  "new_model_fits": 0
+}
