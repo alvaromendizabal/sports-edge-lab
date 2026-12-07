@@ -1,0 +1,34 @@
+{
+  "original V157 grid": {
+    "registration_sha256": "ab67b2be1c20d00ffd3ed78a445d1ffca654686497117079ceb5ced8f959b295",
+    "registered_utc": "2026-12-06T20:48:06.616451+00:00"
+  },
+  "V164 reprice and ensemble": {
+    "registration_sha256": "ccb029169036a74becfbb9e48048778021688a43807d6ab83e236bd1c9e329c5",
+    "registered_utc": "2026-12-07T22:03:08.447211+00:00",
+    "id": "FBS_V164_HISTORICAL_POLICY_REPRICE_AND_ENSEMBLE_R1",
+    "scope": "2025 and 2026 on identical settled official V15 winner, certified spread/total and observed spread/total targets. 2024 has no authenticated native contracts. Strongest retrospective policy is season-exposed. No prospective settlement.",
+    "trials": "1,485 original fixed spread policies x two proof levels in two seasons, and six newly adapted ensemble methods x five lanes in two seasons. Results include held-week comparisons. No fitting of historical base models.",
+    "weeks": "Monday 00:00 UTC. Historical evidence must concern a previous held week, and native settlement must strictly precede the evaluating week. No current-week or future labels. Separate proof levels and markets; both training seasons allowed only if earlier.",
+    "method_families": [
+      "accuracy_select_vote",
+      "agreement",
+      "all_family_vote",
+      "brier42_all",
+      "brier_all",
+      "brier_market_gate"
+    ]
+  },
+  "FBS receiving test of NCAAW prior strength": {
+    "registration_sha256": "08cfdaaa01a17a1fabd104e78ae82fa667a08b9e5e6fa23124f39b292feeb9cf",
+    "registered_utc": "2026-12-07T22:09:44.390417+00:00",
+    "exposure": "Prior aggregate 2026 findings known; current replays are exploratory; zero original issues.",
+    "id": "FBS_V164_NCAAW_PRIOR_STRENGTH_2_5_10_R1",
+    "reference": "The original five-unit FBS V160 team8 distribution, matched target digest and issue class.",
+    "trials": [
+      2,
+      5,
+      10
+    ]
+  }
+}
