@@ -4,11 +4,11 @@
 
 | Market | Best original-direction rule | Shorter-payout market control |
 | --- | ---: | ---: |
-| Winner | 132/187 (70.59%) | 128/187 (68.45%) |
-| Spread | 84/142 (59.15%) | 69/142 (48.59%) |
-| Total | 90/163 (55.21%) | 83/163 (50.92%) |
+| Winner | 132/188 (70.21%) | 128/188 (68.09%) |
+| Spread | 84/143 (58.74%) | 69/143 (48.25%) |
+| Total | 90/164 (54.88%) | 83/164 (50.61%) |
 
-R11 searched 1,760 rules using outcomes from the first 180 completed games in its dataset. The ledger now covers 188 confirmed finals and applies the rules’ registered market fallback where direct model inputs were missing. The strongest totals diagnostic reversed the model’s direction and reached 104/163 (63.80%).
+R11 searched 1,760 rules using outcomes from the first 180 completed games in its dataset. The ledger now covers 189 confirmed finals as of December 6 at 4:16 p.m. Pacific and applies the rules’ registered market fallback where direct model inputs were missing. The strongest totals diagnostic reversed the model’s direction and reached 104/164 (63.41%).
 
 The picks board covers all 28 games from December 6 through the following Monday, December 14. It includes dated model picks and labels which native lines have been reconstructed at the cutoff. It shows conditional thresholds while spread or total lines are pending.
 

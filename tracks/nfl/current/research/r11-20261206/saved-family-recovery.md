@@ -1,11 +1,11 @@
 # Additional saved-model recovery
 
-December 6, 2026. The Sunday score snapshot ends at 4:12 p.m. Pacific. Each supplementary replay uses the same sealed contract as the other Sunday policies in its market. They measure a retrospective line selection from a forecast that was already stored before kickoff. The original archive contains no as-issued picks from these two policies on these exact game lines.
+December 6, 2026. The Sunday score snapshot ends at 4:16 p.m. Pacific. Each supplementary replay uses the same sealed contract as the other Sunday policies in its market. They measure a retrospective line selection from a forecast that was already stored before kickoff. The original archive contains no as-issued picks from these two policies on these exact game lines.
 
 | Frozen sport-only model | Direct / fallback / missing on 9 selected lines | Correct / wrong / pending | Graded accuracy (95% Wilson interval) | Market correct / graded | Model only / market only correct | More correct needed for 70% on this graded set |
 |---|---:|---:|---:|---:|---:|---:|
-| Extra Trees | 9 / 0 / 0 | 1 / 6 / 2 | 14.3% (2.6–51.3%) | 2 / 7 | 1 / 2 | 4 |
-| LightGBM | 9 / 0 / 0 | 1 / 6 / 2 | 14.3% (2.6–51.3%) | 2 / 7 | 1 / 2 | 4 |
+| Extra Trees | 9 / 0 / 0 | 1 / 7 / 1 | 12.5% (2.2–47.1%) | 2 / 8 | 1 / 2 | 5 |
+| LightGBM | 9 / 0 / 0 | 1 / 7 / 1 | 12.5% (2.2–47.1%) | 2 / 8 | 1 / 2 | 5 |
 
 Eleven games had reached cutoff. Nine had selected lines, one complete menu had no qualifying pair and one selection was unresolved. The table includes every selected line with a confirmed NFL final and matching native settlement. On the seven morning finals, Extra Trees alone got Cincinnati–Cleveland right, LightGBM alone got Green Bay–New Orleans right, and both missed the other four eligible lines. All 18 side decisions and their target hashes appear in [additional-saved-spread-replays.csv](additional-saved-spread-replays.csv).
 
@@ -21,8 +21,8 @@ The original Extra Trees and LightGBM total fit payloads were present on the Spa
 
 | Model | Direct / fallback / missing on 8 selected lines | Correct / wrong / pending | Graded accuracy (95% Wilson interval) | Market correct / graded | Model only / market only correct | More correct needed for 70% on this graded set |
 |---|---:|---:|---:|---:|---:|---:|
-| Extra Trees | 8 / 0 / 0 | 1 / 5 / 2 | 16.7% (3.0–56.4%) | 5 / 6 | 0 / 4 | 4 |
-| LightGBM | 8 / 0 / 0 | 1 / 5 / 2 | 16.7% (3.0–56.4%) | 5 / 6 | 0 / 4 | 4 |
+| Extra Trees | 8 / 0 / 0 | 2 / 5 / 1 | 28.6% (8.2–64.1%) | 5 / 7 | 1 / 4 | 3 |
+| LightGBM | 8 / 0 / 0 | 1 / 6 / 1 | 14.3% (2.6–51.3%) | 5 / 7 | 0 / 4 | 4 |
 
 Of the eleven past-cutoff games, eight had a selected total, two complete menus had no qualifying pair and one selection was unresolved. The two model picks agreed on the five eligible morning finals. See [additional-saved-total-replays.csv](additional-saved-total-replays.csv).
 

@@ -7,51 +7,52 @@
     "2026_13_JAX_CHI",
     "2026_13_LAC_TB",
     "2026_13_MIA_DEN",
+    "2026_13_PHI_ARI",
     "2026_13_SF_NYG",
     "2026_13_WAS_TEN"
   ],
-  "sunday_input_sha256": "53c27b4e607d2a48898576a827d4c0eff71fbe9ce69d21c012e74c6a7029502e",
+  "sunday_input_sha256": "16d797676125912148fb2928e59802c00be04235ac578a91e8b009682353c571",
   "source_issue_class": "Retrospective decision-policy search on R11, then replay of already registered fallback where compatible inputs absent",
   "official_finals_only": true,
   "known_regular_fixtures": 272,
   "prospective_games_claimed": 0,
   "metrics": {
     "spread": {
-      "completed_fixtures": 188,
-      "eligible": 142,
+      "completed_fixtures": 189,
+      "eligible": 143,
       "no_pair": 34,
       "unresolved": 12,
-      "graded": 142,
+      "graded": 143,
       "correct": 84,
-      "wrong": 58,
+      "wrong": 59,
       "direct": 135,
-      "fallback": 7,
+      "fallback": 8,
       "missing_picks": 0,
-      "accuracy_pct": 59.15,
+      "accuracy_pct": 58.74,
       "wilson95_pct": [
-        50.93,
-        66.9
+        50.55,
+        66.48
       ],
       "market_correct": 69,
       "policy_only_correct": 42,
       "market_only_correct": 27,
-      "additional_correct_needed": 16
+      "additional_correct_needed": 17
     },
     "total": {
-      "completed_fixtures": 188,
-      "eligible": 163,
+      "completed_fixtures": 189,
+      "eligible": 164,
       "no_pair": 9,
       "unresolved": 16,
-      "graded": 163,
+      "graded": 164,
       "correct": 104,
-      "wrong": 59,
+      "wrong": 60,
       "direct": 157,
-      "fallback": 6,
+      "fallback": 7,
       "missing_picks": 0,
-      "accuracy_pct": 63.8,
+      "accuracy_pct": 63.41,
       "wilson95_pct": [
-        56.19,
-        70.78
+        55.81,
+        70.4
       ],
       "market_correct": 83,
       "policy_only_correct": 50,
@@ -59,33 +60,33 @@
       "additional_correct_needed": 11,
       "original_direction_hybrid": {
         "correct": 90,
-        "wrong": 73,
-        "graded": 163,
-        "accuracy_pct": 55.21,
+        "wrong": 74,
+        "graded": 164,
+        "accuracy_pct": 54.88,
         "additional_correct_needed": 25,
         "wilson95_pct": [
-          47.55,
-          62.64
+          47.24,
+          62.3
         ],
         "policy_only_correct": 43,
         "market_only_correct": 36
       }
     },
     "winner": {
-      "completed_fixtures": 188,
-      "eligible": 188,
+      "completed_fixtures": 189,
+      "eligible": 189,
       "no_pair": 0,
       "unresolved": 0,
-      "graded": 187,
+      "graded": 188,
       "correct": 132,
-      "wrong": 55,
+      "wrong": 56,
       "direct": 129,
-      "fallback": 59,
+      "fallback": 60,
       "missing_picks": 0,
-      "accuracy_pct": 70.59,
+      "accuracy_pct": 70.21,
       "wilson95_pct": [
-        63.7,
-        76.65
+        63.32,
+        76.29
       ],
       "market_correct": 128,
       "policy_only_correct": 9,

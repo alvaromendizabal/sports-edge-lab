@@ -1,12 +1,12 @@
 # NFL Sunday, December 6 • verified T−15 targets
 
-These 11 games passed their decision deadlines. By 4:11 PM Pacific the NFL had reported 8 final scores. Each replay is graded after the native selected contract has also finalized. Houston–Pittsburgh appears on the upcoming board.
+These 11 games passed their decision deadlines. By 4:16 PM Pacific the NFL had reported 9 final scores. Each replay is graded after the native selected contract has also finalized. Houston–Pittsburgh appears on the upcoming board.
 
 | Market | Selected out of 11 | No eligible pair | Unresolved | Graded | Model replay | Shorter payout | Model alone correct | Control alone correct |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Winner | 11 | 0 | 0 | 8 | 6/8 | 6/8 | 0 | 0 |
-| Spread | 9 | 1 | 1 | 7 | 3/7 | 2/7 | 2 | 1 |
-| Total | 8 | 2 | 1 | 6 | 4/6 | 5/6 | 1 | 2 |
+| Winner | 11 | 0 | 0 | 9 | 6/9 | 6/9 | 0 | 0 |
+| Spread | 9 | 1 | 1 | 8 | 3/8 | 2/8 | 2 | 1 |
+| Total | 8 | 2 | 1 | 7 | 5/7 | 5/7 | 2 | 2 |
 
 The original score distributions were issued before kickoff minus 900 seconds. The seven morning games use December 4 forecasts. The four afternoon games use the December 6 forecasts issued at 11:54 a.m. Pacific. The CSV records each actual model issue time. The picks shown here were reconstructed afterward by applying the pregame distribution to the selected native contract. These model replay records form their own policy series. The market control selects the shorter reciprocal purchase payout, with native NO on ties.
 
