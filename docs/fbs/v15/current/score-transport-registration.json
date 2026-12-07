@@ -1,0 +1,41 @@
+{
+  "id": "FBS_V163_HELD_WEEK_SCORE_TRANSPORT_R1",
+  "registered_utc": "2026-12-07T21:13:19.875748+00:00",
+  "receiver": "FBS",
+  "donors": [
+    "NFL empirical tail and conditional payout comparisons",
+    "NCAA women and men empirical scoring tails",
+    "V162 FBS regularized weekly classifiers and all 76 feature-removal experiments"
+  ],
+  "hypothesis": "Transport paired home and away forecast errors from earlier comparable FBS game environments to the exact selected native line. Learn a mixture of three independently archived football point forecasts using early settled scores. Match signed native sides using football scoring geometry. Compare local residuals, source families, recency, and pregame disagreement against identical market and sport targets.",
+  "sources": [
+    "V148 held-year football ridge since 2020, Extra Trees since 2020, ridge since 2016; archived 2022\u201326 season forecast history",
+    "V158 football_blend named projection identities",
+    "V162 sealed native targets, native settlements, official source schedule, held-week model receipts and V162 strongest previously observed comparator per market/population"
+  ],
+  "row_identity": "Use FBS fixture ID, named home and away, football season, saved forecast clock, scheduled-start edition, terms, target hash and native ticker. An unverifiable or shifted archived fixture uses the common fallback. Always retain it in the eligible population.",
+  "earliest_input": "Archived annual model training ends before held forecast. Earliest 2022\u201324 prior outcomes use final scores released in a prior season plus seven-day maturity (actual individual box-score publication time unavailable). Seasons 2025 and later also need a native settlement agreeing with the official final and mature before Monday 00:00 UTC. Score law predicts from archived forecast at or before cutoff.",
+  "construction": "At each held Monday, split admissible games by kickoff week into older 60% fitting weeks and recent 40% calibration weeks. Strictly disjoint weekly blocks. Estimate nonnegative simplex point-forecast weights on the earlier block using squared error in native scoring units standardized by training outcome standard deviation plus 0.003 L2 shrinkage toward equal weights. Compare every nonempty active subset of three weights deterministically. Winner/spread use home margin; total uses combined score. Apply fitted weights to both team scores. Compute coherent paired home/away residuals on the untouched calibration block.",
+  "analog": "Match by expected combined points, absolute expected margin, and inter-model spread (standard deviation of the three forecast margins for winner/spread; totals for total). Standardize by earlier calibration-block feature mean and standard deviation. Distances are squared Euclidean, deterministic game-ID ties. Resample with equal mass in the selected neighborhood or stated recency. Simulated scores equal home and away centers plus each calibration residual pair, nonnegative nearest-even integer. Reprice signed native predicate at its threshold. Exclude simulated ties for outright winners only. Apply Jeffreys smoothing using effective sample size for age-weighted samples.",
+  "minimum": "At least 120 earlier fit games and 80 calibration games; at least two distinct market outcomes for relevant grade comparisons, no model tuning. Direct when input and calendar bind, else higher native ask (NO tie), else incumbent side with stored score probability if available. On absent qualifying target retain gap.",
+  "local_recipes": [
+    "equal_global",
+    "stack_local160",
+    "stack_local160_market_half"
+  ],
+  "owner_recipes": [
+    "ridge20_local160",
+    "tree20_local160",
+    "ridge16_local160",
+    "stack_global",
+    "stack_local64",
+    "stack_local320",
+    "stack_local160_recent84",
+    "stack_local160_disagreement_gate"
+  ],
+  "recipes": "Equal-global pools three point forecasts equally and uses all calibration residuals. Stack fits the lower-simplex mixture; local restricts to k nearest feature profiles. Market half averages conditional tail and normalized YES-ask probability on available paired books. Source-specific arms fix a single source. Global is the all-calibration-residual ablation. Recent84 gives selected residuals exponential 84-day settlement-maturity half life; fallback to uniform if none. Disagreement gate uses the native paired side/probability when constituent point forecasts are on opposite sides of selected threshold.",
+  "tasks": "Distinct source-specific forecast recipes, not seed reruns. 8 owner recipes \u00d7 2 earlier-held seasons \u00d7 five market/proof populations = 80; first three 2025 winner, certified spread and certified total qualify. Three separate local recipes across both seasons and all five populations. No repeated search or retrospective promotion. All decisions NO at exactly .5 except registered baseline fallback.",
+  "native_pricing": "Exact T\u2212900 seconds for all paired prices. Reciprocals and signed terms follow immutable native target. No floor/cap. Winner unpaired native settlements stay in model denominator but outside both matched sides.",
+  "comparison": "New model versus fixed incumbent, same-contract shorter-price control and previously observed V162 incumbent (2026-exposed). Wilson 95%, paired week-block interval 2000 draws, Brier for comparable probability rows, per-week fit/training and cohort receipts, overrides, failure and no-history counts. Census excludes zero 2024 eligible targets: two-season canonical rankings and all five annual weights unavailable. All evidence retrospective, forward issued zero.",
+  "audit": "Immutable V148 transport score tape and identity source digests; forecasts may outlive prior kickoff editions only via documented fallback. Verify future-outcome mutation holds decisions for earlier and held weeks fixed, true future sensitivity, competing inputs and rule orientation. No training accuracy headline."
+}

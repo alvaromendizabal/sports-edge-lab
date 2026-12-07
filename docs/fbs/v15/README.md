@@ -1,13 +1,13 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-As of December 07, 01:07 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 01:56 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
 |---|---:|---:|---:|---:|
 | Winner | 670/901 (74.4%) | 558/780 (71.5%) | 591/780 (75.8%) | 0 |
 | Spread | 314/621 (50.6%) | 314/621 (50.6%) | 315/621 (50.7%) | 280 |
-| Total | 257/558 (46.1%) | 257/558 (46.1%) | 270/558 (48.4%) | 343 |
+| Total | 258/559 (46.2%) | 258/559 (46.2%) | 271/559 (48.5%) | 342 |
 
 Spreads and totals use the certified T−15 pair with the highest lower gross payout. Season records above use retrospective cutoff-valid predictions.
 
@@ -17,30 +17,22 @@ No FBS-involved game is scheduled for 2026-12-07.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge · owner package qualification |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge |
 
 **Current verified production** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
 - Winner · 694/901 (77.0%). Matched model 581/780, Kalshi 591/780.
 - Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.
-- Total · 277/558 (49.6%). Matched model 277/558, Kalshi 270/558.
+- Total · 277/559 (49.6%). Matched model 277/559, Kalshi 271/559.
 
-**V163 qualification validation** · [Qualification fixture ledger, scorecards and native proof](research/v163-qualification/README.md)
-
-| Market | Fixed model | Matched model / Kalshi | Unresolved finals |
-|---|---:|---:|---:|
-| Winner | 670/901 | 558 / 591 (780 games) | 0 |
-| Spread | 314/621 | 314 / 315 (621 games) | 280 |
-| Total | 258/559 | 258 / 271 (559 games) | 342 |
-
-[V162 production feature-removal comparisons](research/v162-production/README.md) · 76 of 76 completed on held weeks. 73 were new in production and 3 were reused.
+[V162 production feature-removal comparisons](research/v162-production/README.md) · 76 of 76 completed on held weeks. 0 were new in production and 76 were reused.
 
 [December 7 held-week classifier study](research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
 
 [Held-week tests, uncertainty and transfer results](research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Season scorecards](current/README.md) · [Every fixture](current/season.csv) · [Forward issues](forward/week.csv) · [Proof and coverage gaps](current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
-[V162 production receipt and validation coverage](execution-latest.md) · [76 feature-removal comparisons and source audit](research/v162-production/README.md) · [Rolling pregame picks with issue clocks](forward/week.md)
+[V163 verified production receipt](execution-latest.md) · [All 110 score-distribution comparisons](research/v163-production/README.md) · [76 feature-removal comparisons and source audit](research/v162-production/README.md) · [Rolling pregame picks with issue clocks](forward/week.md)
 
 # FBS 2026–27 · winner, spread and total
 
