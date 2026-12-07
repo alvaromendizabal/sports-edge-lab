@@ -42,7 +42,7 @@ def latest_market(reports, kind, kickoff, now, final):
 
 def refresh(folder,season,now):
     day=now.astimezone(ZoneInfo('America/Los_Angeles')).date()
-    rows=[];lines=['# FBS picks · today and the next seven days','',f'Updated {now.isoformat()}. All deadlines use Pacific time.','','| Date | Game | Market | Primary pick | Model probability | Buy ask | Quote (PT) | Issued (PT) | Team8 pick | T−15 (PT) | Status |','|---|---|---|---|---:|---:|---|---|---|---|---|']
+    rows=[];lines=['# FBS picks · today and the next seven days','','[Latest verified production owner and full season picks](../owner-runs/README.md)', '', f'Updated {now.isoformat()}. All deadlines use Pacific time.','','| Date | Game | Market | Primary pick | Model probability | Buy ask | Quote (PT) | Issued (PT) | Team8 pick | T−15 (PT) | Status |','|---|---|---|---|---:|---:|---|---|---|---|---|']
     with season.open() as f:fixtures=list(csv.DictReader(f))
     for i in range(8):
         date=day+timedelta(days=i);count=0

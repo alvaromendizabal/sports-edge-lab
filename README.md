@@ -9,6 +9,8 @@ Both Division I ledgers and the December 7–14 Pacific boards are published. Me
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
+[Latest verified owner export](docs/fbs/v15/owner-runs/README.md) · [Rolling pregame board](docs/fbs/v15/forward/week.md)
+
 As of December 07, 02:41 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
@@ -35,7 +37,7 @@ No FBS-involved game is scheduled for 2026-12-07.
 | Spread | 337/621 | 337 / 315 | 621 |
 | Total | 293/559 | 293 / 271 | 559 |
 
-[Production comparison and direct/fallback coverage](docs/fbs/v15/execution-latest.md) · [Full upcoming season](docs/fbs/v15/forward/postseason-20261207/README.md)
+[Production comparison and direct/fallback coverage](docs/fbs/v15/current/README.md) · [Full upcoming season](docs/fbs/v15/forward/postseason-20261207/README.md)
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
