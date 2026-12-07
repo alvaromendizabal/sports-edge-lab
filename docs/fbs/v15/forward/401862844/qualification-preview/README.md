@@ -1,4 +1,16 @@
-# Army–Navy pregame qualification issues
+# Army–Navy qualification issues
+
+## V164 pregame issue
+
+| Market | Pick | Probability | Native buy | Quote time | Issue time |
+|---|---|---:|---:|---|---|
+| Spread | Army +1.5 | 51.2% | NO $0.52 | Dec 07 02:22:34.000000 PM PST | Dec 07 02:22:34.904256 PM PST |
+| Total | Over 37.5 | 81.7% | YES $0.49 | Dec 07 02:22:34.000000 PM PST | Dec 07 02:22:34.996680 PM PST |
+| Winner | Navy | 50.9% | NO $0.50 | Dec 07 02:22:34.000000 PM PST | Dec 07 02:22:34.708579 PM PST |
+
+[Original V164 report](records/2c7345d332bfef21cd3eb2653daee44c313f3933d5c2356611e5212bb4ef6164.json) · [Qualification receipt](../../../research/v164-qualification/README.md)
+
+## Previous qualification issues
 
 ## V163 qualification issue
 

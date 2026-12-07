@@ -5,7 +5,7 @@
 </style></head><body><nav><div><strong>Sports Edge Lab</strong><span class="links"><a href="#upcoming">Picks</a><a href="#fixtures">Fixtures</a><a href="#evidence">Evidence</a></span></div></nav>
 <main><header><h1>FBS football</h1><p class="sub" id="census">2026 season · validation and picks</p><p class="stamp" id="status" role="status">Loading the verified board…</p></header>
 <section id="scorecard"><div class="head"><h2>Season validation</h2><label>Spread and total evidence<select id="proof"><option value="certified">Certified market-wide pair</option><option value="observed">Best observed pair</option></select></label></div><div class="cards" id="cards"></div><p class="help" id="proofnote"></p><details><summary>Weekly choices and highest observed validation scores</summary><div class="scroll" id="methods"></div><p class="help">The weekly policy used earlier settlements only. The highest observed policy was selected using this season’s validation outcomes. Historical policy selection remains provisional where authentic markets are missing.</p></details></section>
-<section id="qualification-results" hidden><h2>V163 qualification validation</h2><p class="help">The qualified package regraded the fixed model on the updated native contract evidence.</p><div class="scroll" id="qualification-table"></div></section>
+<section id="qualification-results" hidden><h2 id="qualification-heading">Qualification validation</h2><p class="help">The qualified package regraded the fixed model on the updated native contract evidence.</p><div class="scroll" id="qualification-table"></div></section>
 <section id="upcoming"><h2>Today and the next seven days</h2><p class="sub" id="dates"></p><div id="week"></div></section>
 <section id="transfer"><h2>Transfer validation</h2><p class="help" id="transfer-label"></p><div class="scroll" id="validation-table"></div></section>
 <section id="fixtures"><h2>Every fixture</h2><div class="controls"><label>Team or game<input id="search" type="search" placeholder="e.g. Utah or Rose Bowl"></label><label>Fixture status<select id="fixtureStatus"><option value="">All fixtures</option><option value="completed">Completed</option><option value="upcoming">Upcoming</option><option value="pending_participants">Participants pending</option></select></label><label>Market<select id="market"><option value="0">Winner</option><option value="1">Spread</option><option value="2">Total</option></select></label><label>Target status<select id="target"><option value="">All targets</option><option>selected</option><option>unresolved</option><option>pending</option></select></label></div>
@@ -28,6 +28,7 @@ function qualification(){
   const data=board.qualification;
   el("qualification-results").hidden=!data;
   if(!data)return;
+  el("qualification-heading").textContent=data.owner_version+" qualification validation";
   const proof=el("proof").value;
   const rows=data.metrics.filter(r=>r.kind==="winner"||r.evidence_level===proof);
   el("qualification-table").replaceChildren(table(

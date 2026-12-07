@@ -134,11 +134,13 @@ def load_board():
                 g["transfer_issued"] = max((i["team8_issued_utc"] for i in latest), key=instant)
 
     qualification = None
-    qa_path = BOARD / "research/v163-qualification/validation-summary.json"
-    if qa_path.is_file():
-        candidate = json.loads(qa_path.read_bytes())
+    for path in sorted((BOARD / "research").glob("v*-qualification/validation-summary.json"),
+                       key=lambda p: int(p.parent.name.split("-")[0][1:]), reverse=True):
+        candidate = json.loads(path.read_bytes())
         if candidate["production_manifest"] == receipt["manifest_sha256"] and candidate["season"] == year:
-            qualification = candidate
+            qualification = {**candidate, "owner_version":path.parent.name.split("-")[0].upper(),
+                             "report":path.parent.relative_to(BOARD).as_posix()+"/README.md"}
+            break
 
     return {"qualification":qualification,"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
 
@@ -169,7 +171,7 @@ def block(data,prefix):
             lines.append(f'- {m["kind"].title()} · {count_pct(m["correct"],m["graded"])}. Matched model {m["matched_model_correct"]}/{m["matched_n"]}, Kalshi {m["matched_market_correct"]}/{m["matched_n"]}.')
     qa = data.get("qualification")
     if qa:
-        lines += ["", f"**V163 qualification validation** · [Qualification fixture ledger, scorecards and native proof]({prefix}research/v163-qualification/README.md)", "",
+        lines += ["", f"**{qa['owner_version']} qualification validation** · [Qualification fixture ledger, scorecards and native proof]({prefix}{qa['report']})", "",
                   "| Market | Fixed model | Matched model / Kalshi | Unresolved finals |", "|---|---:|---:|---:|"]
         for r in qa["metrics"]:
             if r["evidence_level"] == "observed":

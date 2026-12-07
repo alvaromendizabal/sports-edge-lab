@@ -15,3 +15,5 @@ V163 finished December 7 at 1:57:33 p.m. Pacific. All six stages completed. The 
 [V163 score-distribution validation](research/v163-production/README.md) · [All 42 production file digests](current/sync-receipt.json) · [Proof, coverage and matched controls](current/README.md) · [Season inventory](current/season.csv) · [Current pregame picks](forward/week.md)
 
 [V163 package qualification](research/v163-qualification/README.md) · [V162 production receipt](https://github.com/alvaromendizabal/sports-edge-lab/blob/94466833bca479f3f60989d0503f02a30cc5fd2c/docs/fbs/v15/execution-latest.md) · [V156–V158 recovery record](../v14/owner-status.md)
+
+[V164 qualification and owner launch](research/v164-qualification/README.md)

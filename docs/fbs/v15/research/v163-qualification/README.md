@@ -1,6 +1,6 @@
 # V163 qualification and updated FBS validation
 
-V162 is the newest completed production run. The V163 guard passed a cold and resumed run in the owner Space on December 7. The qualification reconstructed the season on the updated native evidence. The owner controls the next production run. [V162 production record](../../execution-latest.md)
+V162 was the newest completed production run when this qualification was recorded. The V163 guard passed a cold and resumed run in the owner Space on December 7. The qualification reconstructed the season on the updated native evidence. [V162 production record](https://github.com/alvaromendizabal/sports-edge-lab/blob/94466833bca479f3f60989d0503f02a30cc5fd2c/docs/fbs/v15/execution-latest.md) · [Subsequent V163 production results](../v163-production/README.md)
 
 ## Fixed model and matched Kalshi control
 

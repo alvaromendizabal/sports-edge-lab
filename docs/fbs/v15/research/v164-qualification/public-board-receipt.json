@@ -1,0 +1,11 @@
+{
+  "as_of_utc": "2026-12-07T22:22:34.997206+00:00",
+  "manifest_sha256": "44a6406e492896b8dac022d9a804e002d8a6cec8b3d8c484f2f91010e2df7c17",
+  "owner": "FBS",
+  "public_kind": "qualification",
+  "schema": "fbs.v164.public.v1",
+  "target": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+  "bundle_sha256": "56dd05ccbfc216e9cc27305e3ab2c7247398c7d9d790d3aba364add3bd29f96f",
+  "member_count": 52,
+  "member_index": "board-member-digests.json"
+}
