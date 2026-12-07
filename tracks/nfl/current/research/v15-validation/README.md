@@ -12,6 +12,8 @@ The 10:52 a.m. Pacific owner return covers 192 completed games. The table compar
 
 One official tie leaves 191 graded outright winners. All 192 finals have a best-observed spread and total. The full market selection is proven for 178 spreads and 175 totals. The missing ledger records 32 completed market rows across 27 games, including the tie. The season ledger also includes 80 scheduled games.
 
+The NFL validation also tested a score-distribution method registered in women’s college basketball and transferred through the men’s project. All 34 registered NFL jobs finished. Six ran this time and 28 reused verified results. The separate 15-game prospective panel has zero settled grades. Two-season canonical validation is still unavailable because the inspected 2024 native series produced no authenticated game matches.
+
 [Matched validation and 95% intervals](matched-validation.csv) · [Full season ledger](season-fixtures.csv) · [All missing and pending games](missing-games.csv)
 
 ## December 7–14 picks
