@@ -20,13 +20,22 @@ Through 187 verified finals, the retrospective policies recorded **131/186 winne
 <!-- FBS_V14_CURRENT -->
 ## FBS football · 2026 season on Kalshi
 
-Across 901 completed games, the best retained football model picked **678/901 winners (75.25%)**, **287/544 V14 spreads (52.76%)**, and **181/365 totals (49.59%)**. On the same paired-price games the Kalshi controls went 587/776 for winners (football model 562/776), 272/544 for spreads and 183/365 for totals.
+Through December 06, 2026 at 04:13 PM PST, the best retained football models picked **678/901 (75.25%) winners**, **287/544 (52.76%) spreads** and **181/365 (49.59%) totals** across 901 completed games.
 
-The additional 25-recipe study reached **296/544 spreads (54.41%)** when selected on the full 2026 results. Selecting each week using only earlier settlements produced **277/544 (50.92%)**. [All three markets and weekly picks](docs/fbs/v14/research/settlement-weekly-2026-12-06/README.md)
+On the matched paired-price games, the football winner model had 562/776 (72.42%). Shorter gross payout records were 587/776 on all-price winners, 272/544 on spread, 183/365 on total.
 
-There are no FBS games Sunday, December 6. Army–Navy is the only FBS game through December 13. Kickoff is noon Pacific on December 12. The exchange decision is **11:45 a.m. Pacific**. The 4:10 p.m. Sunday preview picked **Navy to win, Navy +1.5 and Over 38.5**.
+| Registered blend comparison | Selected using earlier settlements | Selected using all 2026 outcomes | Kalshi control |
+|---|---:|---:|---:|
+| Spread | 277/544 (50.9%) | 296/544 (54.4%) | 272/544 (50.0%) |
+| Total | 189/365 (51.8%) | 191/365 (52.3%) | 183/365 (50.1%) |
+| Winner, both payouts ≥1.86 | 18/34 (52.9%) | 23/34 (67.6%) | 18/34 (52.9%) |
+| Winner, all prices | 582/776 (75.0%) | 588/776 (75.8%) | 587/776 (75.6%) |
 
-[All game results](docs/fbs/v14/current/README.md) · [Picks and deadlines](docs/fbs/v14/current/upcoming.md) · [Army–Navy forward board](docs/fbs/v14/forward/401862844/README.md) · [Latest owner run and recovery](docs/fbs/v14/owner-status.md) · [Research and eligibility coverage](docs/fbs/v14/README.md)
+The board lists 0 FBS games on December 06.
+
+Navy vs Army is the only game on the published upcoming board. Kickoff is December 12, 2026 at 12:00 PM PST. The T−15 deadline is December 12, 2026 at 11:45 AM PST. The published picks are **Navy, Navy +1.5, Over 38.5**.
+
+[All three season results](docs/fbs/v14/current/README.md) · [Upcoming picks and deadlines](docs/fbs/v14/current/upcoming.md) · [Forward records](docs/fbs/v14/forward/) · [Latest owner execution](docs/fbs/v14/execution-latest.md) · [Matched effects and policy comparisons](docs/fbs/v14/research/settlement-weekly-2026-12-06/README.md)
 
 <!-- END_FBS_V14_CURRENT -->
 

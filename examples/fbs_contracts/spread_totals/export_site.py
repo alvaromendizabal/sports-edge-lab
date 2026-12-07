@@ -21,6 +21,10 @@ HERE = Path(__file__).resolve().parent
 REPO = "https://github.com/alvaromendizabal/sports-edge-lab"
 ALLOWED = {".html", ".css", ".js", ".json", ".csv", ".md", ".gz", ".svg", ".png", ".jpg", ".webp"}
 REVIEWED_TEXT_ASSETS = {
+    "docs/fbs/v14/research/settlement-weekly-2026-12-06/paired_effects.py":
+        "2b0e6385d0f469a637d43716499678ec0f7425b87446ec08127343266bf18245",
+    "docs/fbs/v14/research/settlement-weekly-2026-12-06/weekly_replay.py":
+        "3ed6f1274cbc3a7475772b8e0fb6c019c4d6f24603657acb835a1bb194eb40ea",
     "docs/fbs/spread-totals/graphics/FBS_V124_GRAPHICS_ALT_TEXT.txt":
         "9510f5a85de0cfa2d48af3d88f698e684eb47f423fb40f01ce9abe317210d5dd",
 }
