@@ -1,0 +1,13 @@
+{
+  "mutated_settlements": 659,
+  "freeze_utc": "2026-11-16T00:00:00+00:00",
+  "identical_pre_and_held_predictions": 32708,
+  "later_changed_sides": 350,
+  "identical_feature_hash": "88564e7fd11aac43c9795ea18e915d553e58ab5cbe3d9a06dcaa52ddb461e5d4",
+  "cold_repeat_byte_match": true,
+  "registered_ablations": 76,
+  "qualification_tasks": 3,
+  "unexecuted_tasks": 73,
+  "registration_sha256": "76b330b2ff2eabdd707615b54a8cc89a16f63be3979c67a9220a35e159aa705f",
+  "science_code_sha256": "808ceead6786258663778545b89f9ce734aa427c9b11bddc8983647ff5419564"
+}
