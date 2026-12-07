@@ -1,0 +1,11 @@
+{
+  "id": "NBA_V15_NCAAW_TWO_POINT_R1",
+  "parent": "FBS_V15_NCAAW_NFL_TWO_POINT_GATE_R1",
+  "receiver": "NBA",
+  "registered_at_utc": "2026-12-07T20:13:28.772586+00:00",
+  "primary": "One fixed two-point inclusive gate, applied independently to each signed spread and total. When the NBA score projection is within two points of the native threshold use the shorter gross payout, ties native NO. Else use the projection. Missing projections use the same control.",
+  "projection": "Existing NBA last-ten-game team scoring and opponent scoring baseline with four league-average observations. Use completed earlier games in the same season, with a conservative 48-hour result availability assumption. Strict inequality for native YES. No fitted parameters, new tuning, seeds or trial grid.",
+  "evaluation": "Exact-cutoff observed and certified separately for 2024\u201325, 2025\u201326 and 2026\u201327. Full matched policy, ungated baseline and control. Wilson 95% accuracy, paired gain/loss and date-block uncertainty. The historical replays and the 2026\u201327 selection-exposed comparison have no prospective issue credit.",
+  "acceptance": "Retain for research only unless both prior validation seasons have verified grades and the primary 50/50 comparison improves on the control. No current-season parameter selection.",
+  "trials": 1
+}
