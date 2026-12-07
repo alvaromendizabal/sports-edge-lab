@@ -1,19 +1,10 @@
 {
-  "run_id": "20261207T215654.923420Z-522e8f",
-  "started_at_utc": "2026-12-07T21:56:54.923400Z",
-  "original_pregame_manifest_sha256": "0d1671ea2bc3516084aeee944e2431645b1c9da6a7fc14eee3afc96e585dcbab",
-  "production_manifest_sha256": "6d00954c55373ff6da13c636eddabe29bb3b6619f3466b719518829ce4e16150",
-  "package_sha256": "66ae1652f4b36162bf2e1fb5fe9657903d7c278cdcee932458f1fe2df33b1585",
-  "production_files": 72,
-  "production_shareable_hashes": {
-    "upcoming": "2a8117163ecc92f33bbf6d74050179f15abff8d959feeaaf42919f8524a03d41",
-    "following-week": "642635ca2c5cbb05155995403e51637cc1726cbc6df7ae8ef5e1b9847adf754e"
-  },
-  "original_boards": {
-    "latest_pregame_board.jsonl.gz": "1378694d003b22fa21ecb44a85f398aa90bd0a283da2e403205fc016d1136334",
-    "following_week_pregame_board.jsonl.gz": "08721d640d35693fc0c3189ffa639315e4a12e11fb2433cb6de0b4c3f9237528"
-  },
+  "run_id": "20261207T224131.344366Z-85094f",
+  "started_at_utc": "2026-12-07T22:41:31.344345Z",
   "status": "completed_available_work_verified",
+  "package_sha256": "ee99f82a1174795005a313e6a1696e08cc3665d83a513f17110863c78e3154b3",
+  "production_manifest_sha256": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
+  "production_files": 134,
   "season_fixtures": 1231,
   "official_finals": 336,
   "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
@@ -24,62 +15,121 @@
     "original_replay_issue_utc": "2026-12-07T21:15:58.746214Z",
     "reused": true
   },
-  "research_tasks": {
-    "score_transport": 12,
-    "weekly_selector": 12
+  "science_reuse": {
+    "input_id": "b5801e97fc9dd76ad92a99def1e6e9fb032cac1df1ec3691f9e111639bd7e158",
+    "new_fits": 0,
+    "original_replay_issue_utc": "2026-12-07T21:15:58.746214Z",
+    "reused": true
+  },
+  "donor_intake": {
+    "counts": {
+      "awaiting_individual_NBA_review": 1,
+      "donor_specific_design": 3,
+      "implementation_reference": 1,
+      "missing_required_inputs": 2,
+      "nba_method_evaluated": 42,
+      "nba_repricing_operation": 2,
+      "related_method_only": 7,
+      "target_source_audit": 12
+    },
+    "git_blob_sha1": "56d8dc513534598d31c4599ef0b48648fe355544",
+    "github_read_error": null,
+    "historical_repository_paths": 883,
+    "ledger_sha256": "ebed66ccabbbd3ee381691211f33cb0cc3c716219685aad9850027128f604b08",
+    "pinned_commit": "7c66c12a5317f8e5b6756f22c8515923c3f9d920",
+    "records": 70,
+    "reviewed_initial": 63,
+    "source": "GitHub main"
+  },
+  "research": {
+    "base": {
+      "task_count": 30,
+      "new_tasks": 5,
+      "reused_tasks": 25,
+      "scored_comparisons": 73,
+      "new_fits": 0,
+      "decisions": 24024
+    },
+    "b101_replay": {
+      "task_count": 10,
+      "scored_comparisons": 38512,
+      "planned_scorecards": 69216,
+      "new_fits": 0,
+      "decisions": 25515728,
+      "reused_ledgers": 5808,
+      "new_ledgers": 0,
+      "model_ledgers": 5808
+    },
+    "four_way": {
+      "task_count": 4,
+      "new_tasks": 0,
+      "reused_tasks": 4,
+      "scored_comparisons": 8,
+      "planned_scorecards": 12,
+      "decisions": 3691
+    },
+    "native_neighbors": {
+      "task_count": 12,
+      "new_tasks": 0,
+      "reused_tasks": 12,
+      "scored_comparisons": 16,
+      "planned_scorecards": 24,
+      "decisions": 7382
+    },
+    "pair_policy": {
+      "task_count": 15,
+      "new_tasks": 0,
+      "reused_tasks": 15,
+      "scored_comparisons": 264,
+      "planned_scorecards": 360,
+      "decisions": 123720
+    },
+    "saved_review": {
+      "task_count": 15,
+      "reused_tasks": 15,
+      "scored_comparisons": 568,
+      "new_fits": 0,
+      "additional_direct_held_decisions": 44319,
+      "historical_source_decisions": 174961
+    },
+    "score_transport": {
+      "task_count": 12,
+      "reused_tasks": 8,
+      "scored_comparisons": 36,
+      "decisions": 11073
+    },
+    "sparse_tail": {
+      "task_count": 6,
+      "reused_tasks": 4,
+      "scored_comparisons": 18,
+      "new_fits": 0,
+      "decisions": 5544
+    },
+    "weekly_selector": {
+      "task_count": 12,
+      "reused_tasks": 12,
+      "decisions": 3691
+    },
+    "womens_shrink": {
+      "task_count": 12,
+      "reused_tasks": 8,
+      "scored_comparisons": 72,
+      "new_fits": 0,
+      "decisions": 22146
+    }
   },
   "progress": {
-    "events": 133,
-    "journal_sha256": "2a1a5117266bdd6f4f785c014af8dda62dbc1283b6eba87ee7f6fc5eeda4a4e2",
-    "exit_code": 0,
     "stages_complete": 5,
-    "steps_complete": 18,
+    "steps_complete": 23,
     "blocked": 0,
     "deferred": 0,
     "failed": 0,
-    "elapsed_seconds": 88.088,
-    "exit_status": "completed"
+    "elapsed_seconds": 62.78,
+    "exit_status": "completed",
+    "steps_total": 23,
+    "journal_events": 183,
+    "journal_sha256": "1b99020b85fe72030e7922250dec0e057e419c3ebb333c5558c4df3f56b28939"
   },
-  "publication": {
-    "commit": "7c66c12a5317f8e5b6756f22c8515923c3f9d920",
-    "status": "github_readback_verified",
-    "files_verified": 11
-  },
-  "research": {
-    "computed_utc": "2026-12-07T21:57:10.582214+00:00",
-    "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
-    "decisions": 24024,
-    "fitted_weekly_panels": 178,
-    "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
-    "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
-    "new_fits": 0,
-    "new_tasks": 15,
-    "reused_fits": 178,
-    "reused_tasks": 15,
-    "score_transport": {
-      "decisions": 11073,
-      "experiment": "NBA_V15_FBS_HELD_WEEK_SCORE_TRANSPORT_R1",
-      "independent_issues": 0,
-      "registered_settings": 3,
-      "reused_tasks": 0,
-      "scored_comparisons": 36,
-      "selection_exposed": true,
-      "task_count": 12,
-      "weekly_freezes": 40
-    },
-    "scored_comparisons": 73,
-    "status": "completed_available_registered_comparisons",
-    "task_count": 30,
-    "weekly_selector": {
-      "decisions": 3691,
-      "method": "ncaa_earlier_settled_weekly",
-      "reused_tasks": 12,
-      "selection_exposed": true,
-      "task_count": 12,
-      "weekly_freezes": 153
-    }
-  },
-  "return_publication_state": "github_readback_verified",
   "as_issued_pregame_coverage": {
     "spread": {
       "current": 6,
@@ -212,7 +262,12 @@
       }
     ],
     "population": "one latest durable issue per game, market and timing lane",
-    "publications": 14,
-    "version_rows": 3738
+    "publications": 17,
+    "version_rows": 4539
+  },
+  "publication": {
+    "commit": "a58bd88b463fe6e00c0bb9ef28f2624443bf4835",
+    "status": "github_readback_verified",
+    "files_verified": 26
   }
 }

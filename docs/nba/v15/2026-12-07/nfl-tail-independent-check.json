@@ -1,0 +1,10 @@
+{
+  "parent_owner_return": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
+  "independent_held_decisions": 10310,
+  "scorecards": 30,
+  "verified_freezes": 50,
+  "unique_selected_contracts": 5155,
+  "method": "Independent scalar calculation from the archived NBA and native settlement rows; recomputed earlier score availability, focal team sign, shrinkage, quote normalization, probability and fallback before comparing the registered receiver output.",
+  "mismatches": 0,
+  "compared_sha256": "a780c3a8d51c22a69abd66ec9d969be1c6bf9504e75c8398d752b4accfc51694"
+}

@@ -1,0 +1,17 @@
+{
+  "reviewed_registry_commit": "a58bd88b463fe6e00c0bb9ef28f2624443bf4835",
+  "registry_sha256": "ebed66ccabbbd3ee381691211f33cb0cc3c716219685aad9850027128f604b08",
+  "count": 70,
+  "latest_dispositions": {
+    "target_source_audit": 12,
+    "nba_method_evaluated": 45,
+    "related_method_only": 4,
+    "missing_required_inputs": 2,
+    "donor_specific_design": 3,
+    "nba_repricing_operation": 2,
+    "implementation_reference": 1,
+    "nba_parent_procedure_evaluated": 1
+  },
+  "registry_scope": "70 incoming rows, before the current-run appendices",
+  "pending_individual_review": 0
+}

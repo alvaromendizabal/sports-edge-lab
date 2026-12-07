@@ -1,0 +1,40 @@
+{
+  "official_schedule": {
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207224410",
+    "observed_utc": "2026-12-07T22:44:16.575876+00:00",
+    "request_start_utc": "2026-12-07T22:44:10.840252+00:00",
+    "http_date": "Mon, 07 Dec 2026 22:44:16 GMT",
+    "sha256": "89bc650c5136175226b90d217ef5b67547677a060e9d6ee33784c5073aa77b15"
+  },
+  "native_series": {
+    "GAME": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAGAME&status=open&limit=1000",
+      "observed_utc": "2026-12-07T22:44:16.738642+00:00",
+      "request_start_utc": "2026-12-07T22:44:10.837761+00:00",
+      "http_date": "Mon, 07 Dec 2026 22:44:10 GMT",
+      "sha256": "fa84b6a37fcfae79c5f744971c1b742482faab12c2636a292112863d672ca403"
+    },
+    "SPREAD": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBASPREAD&status=open&limit=1000",
+      "observed_utc": "2026-12-07T22:44:16.820329+00:00",
+      "request_start_utc": "2026-12-07T22:44:10.838917+00:00",
+      "http_date": "Mon, 07 Dec 2026 22:44:08 GMT",
+      "sha256": "02f66a2b985efbcb05cf7169572d73616f5a4b6d279d16d5b95c0a50339a61e3"
+    },
+    "TOTAL": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBATOTAL&status=open&limit=1000",
+      "observed_utc": "2026-12-07T22:44:16.825423+00:00",
+      "request_start_utc": "2026-12-07T22:44:10.839612+00:00",
+      "http_date": "Mon, 07 Dec 2026 22:44:08 GMT",
+      "sha256": "459bd6d8211ccf90f0163145feadc57ba2a760ddc99a966cb53d92cf315c4e0e"
+    }
+  },
+  "observed_open_counts": {
+    "GAME": 48,
+    "SPREAD": 198,
+    "TOTAL": 174
+  },
+  "all_pages_exhausted": true,
+  "source_policy": "Official regular-season schedule and native two-sided series listings, with the preserved owner executable issuing each side before tip.",
+  "board_generated_utc": "2026-12-07T22:44:36.202037+00:00"
+}

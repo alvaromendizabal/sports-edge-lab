@@ -1,8 +1,10 @@
 {
-  "status": "pass",
-  "source_calculation_package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
-  "original_owner_replay_executable_sha256": "66ae1652f4b36162bf2e1fb5fe9657903d7c278cdcee932458f1fe2df33b1585",
-  "clock_utc": "2026-12-07T22:23:08.747335+00:00",
+  "source_calculator": "actual_qualified_ee99_owner_pregame_function",
+  "executable_sha256": "ee99f82a1174795005a313e6a1696e08cc3665d83a513f17110863c78e3154b3",
+  "clock_utc": "2026-12-07T22:44:36.202037+00:00",
+  "source_manifest_sha256": "6eb7a84ba7ff6621fa2f6afc9915efd0883367f2ea39ad318aca123082703deb",
+  "immutable_commit_upper_utc": "2026-12-07T22:46:23Z",
+  "durable_files_verified": 12,
   "real_window_fixtures": 45,
   "following_week_fixtures": 55,
   "official_finals": 336,
@@ -11,18 +13,8 @@
     "spread": 6,
     "total": 6
   },
-  "immutable_original_manifest_sha256": "85acbb8d6a8613347a916425356c6ecb7ea250e574c1f6908a4837f0e3852154",
-  "original_committed_upper_utc": "2026-12-07T22:24:27Z",
-  "verified_durable_files": 12,
-  "checked_against_immutable_publication": [
-    "named side",
-    "native ticker",
-    "model probability",
-    "purchase quote",
-    "quote and issue clocks before tip",
-    "missing fixtures and markets"
-  ],
-  "matched_native_pick_rows": 36,
-  "pregame_market_csv_sha256": "38b67d4aa16b43fe1e873b7d9584a0791957d2e160d713a715fec101d2c59dbf",
-  "original_forward_grades": 0
+  "core_markets_rows_reconciled": 300,
+  "all_contracts_verified_against_original": true,
+  "public_board_sha256": "bcde6e95c8380f92d2e35a88f3e91d71f62d8fa9676f6e01ba99f172ffa6941a",
+  "comparisons": "Verified both windows fixture ID, native ticker, named side, both asks and original issue time against the immutable source export. Quote and issue must be before scheduled tip for every executable side."
 }

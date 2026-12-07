@@ -1,0 +1,19 @@
+{
+  "parent_manifest_sha256": "03960f9569a69c32a8384ed38acf9b699893e365df57d32646746a58a692e01f",
+  "study_registration_sha256": "2a1914795054f68c5ae641b11004ac470d8f5f383fcabeecbcc3cfeb2d49d1ce",
+  "source_scorecards": 70421,
+  "verified_nomination_configs": 10,
+  "unavailable_configs": 4,
+  "verified_fixture_decisions": 11751,
+  "verified_scorecards": 30,
+  "earlier_only": true,
+  "mismatches": 0,
+  "output_sha256": {
+    "global_historical_population_audit.csv": "cb4937679bddf0a50a833d69a4ae57bc01d6c641d1c931dbb62e274facd20ccc",
+    "global_historical_validation.csv": "c44ea5c9469523e7a5b8e61e96ffcb7085a1975b75cfa0bb050e101c4e9ad123",
+    "global_historical_choices.csv": "329a6c5118bd59669d997a08b5fd1719d995c55982efc38a92ba183e88ef3397",
+    "global_historical_candidates.csv.gz": "7936317fb6bcc3f09d0981eef3e286280fd738d9a731537ac04d8d74ec4dad62",
+    "global_historical_registry.json": "2a1914795054f68c5ae641b11004ac470d8f5f383fcabeecbcc3cfeb2d49d1ce",
+    "global_historical_decisions.jsonl.gz": "e237cf46541a23236c223c9f534f4c41463a25246486965a451802e630d0f04e"
+  }
+}
