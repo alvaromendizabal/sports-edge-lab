@@ -1,0 +1,16 @@
+{
+  "donor_module_sha256": "4e0da91c1b263631035b454d11a8eaf0bc259354b5ebebb219e4830368d976a4",
+  "functions_identical": {
+    "timestamp": "a2966db72dfe2d5b0534722e7b83670764a12c98df2f291e39c99df192b4a31f",
+    "fmt": "3cd9294b7b92e5793a22799044f9f087467481f67aa336d70a1185b7bb1dd403",
+    "local_day": "266f80cbd91efa5d459303c66a11639c8b5c4dbb44511bb5348ecaf2d9511b82",
+    "exact": "a6ecdd7e7d3f5f70b6257389ef2e326f67f01fb76d0ca08424d2af2105db5eb4",
+    "score_history": "947ad9e8467c8aa58bac8565d2ef6f0796bd306166c2f425ad1d5b48259cc769",
+    "forecast_side": "0fdf3863b47101685e5a20766f66706c346d6f18b2e00c2760230264e6fec2d3",
+    "probability": "146506502c22a303a623831d254f8e1c69df26fdd6464d8009445fedf6a85453"
+  },
+  "original_source_clock": "Earliest verified native NBA scoring settlement, scheduled tip plus 48 hours, and next Pacific day.",
+  "verified_venue_flags": 0,
+  "checked_decision_bytes_sha256": "d61fbedab550a5b4da4c61bb02d81b4d69d8de78b84f6d2101755c806b592bf3",
+  "cold_warm_equality": true
+}

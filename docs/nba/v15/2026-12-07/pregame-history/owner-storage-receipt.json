@@ -127,6 +127,14 @@
       "verified_files": 12,
       "manifest_sha256": "d68ec71f7763b95f09d6e26ae283ae7d182c1f905a7a1229e0621f27d781f4d8",
       "production_pointer_writes": 0
+    },
+    {
+      "version": "22:23 standalone issue",
+      "board_generated_utc": "2026-12-07T22:23:08.747335+00:00",
+      "manifest_sha256": "85acbb8d6a8613347a916425356c6ecb7ea250e574c1f6908a4837f0e3852154",
+      "committed_upper_bound_utc": "2026-12-07T22:24:27Z",
+      "verified_files": 12,
+      "production_pointer_writes": 0
     }
   ],
   "production_pointer_sha256_before": "d52b8ed23287e7f4fee021d7694ad6aa121effe74b8e6d43b150a7538d935f25",

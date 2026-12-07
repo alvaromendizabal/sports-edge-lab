@@ -6,8 +6,8 @@
   "registry_records": 63,
   "counts": {
     "target_source_audit": 12,
-    "nba_method_evaluated": 30,
-    "related_method_only": 13,
+    "nba_method_evaluated": 37,
+    "related_method_only": 6,
     "missing_required_inputs": 2,
     "donor_specific_design": 3,
     "nba_repricing_operation": 2,

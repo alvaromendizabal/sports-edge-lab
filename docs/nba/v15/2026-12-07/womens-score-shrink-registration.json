@@ -1,0 +1,37 @@
+{
+  "id": "NBA_V15_NCAAW_EARLIER_SCORE_SHRINK_R1",
+  "registered_utc": "2026-12-07T22:13:21.651950+00:00",
+  "donor_ids": [
+    "V15_NCAAW_LOCAL_QUALIFICATION_7",
+    "V15_NCAAW_LOCAL_QUALIFICATION_8",
+    "V15_NCAAW_LOCAL_QUALIFICATION_9",
+    "V15_NCAAW_LOCAL_QUALIFICATION_10"
+  ],
+  "donor_source": "NCAA validation.py score_history and forecast_side",
+  "donor_source_sha256": "4e0da91c1b263631035b454d11a8eaf0bc259354b5ebebb219e4830368d976a4",
+  "eligible_seasons": [
+    "2024-25",
+    "2025-26",
+    "2026-27"
+  ],
+  "weights": [
+    2,
+    5,
+    10
+  ],
+  "markets": [
+    "spread",
+    "total"
+  ],
+  "tiers": [
+    "CERTIFIED",
+    "OBSERVED"
+  ],
+  "point_rule": "Pool the entire earlier matured same-season league team mean. Shrink season-to-date points for/against of each club toward league points per team by k pseudo-games. Average home attack/away defense and away attack/home defense. Add half previous non-neutral home margin adjustment to home and subtract half from away only if venue status was explicitly known nonneutral. Native threshold equality chooses NO. Rows before the first mature game preserve donor missing direct mode; a separate market-fallback policy fills them.",
+  "venue": "Sealed NBA schedule rows do not include a clock-verified neutral_site declaration, so the donor default for an unknown venue adds zero.",
+  "timing": "Use each earlier game after its first verified native settlement, scheduled tip plus 48 hours, and next Pacific day. Strictly preceding the currently sealed exact T\u221215. Reset within season.",
+  "new_fits": 0,
+  "independent_forward_grades": 0,
+  "selection_exposed": true,
+  "production_sha256": "6d00954c55373ff6da13c636eddabe29bb3b6619f3466b719518829ce4e16150"
+}
