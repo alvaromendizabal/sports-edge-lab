@@ -15,7 +15,11 @@ The December 6 V15 return covers 6,085 announced men’s fixtures and 5,785 wome
 
 **[Project masters](protocols/v15/README.md)** · [Paste-ready prompts](protocols/v15/short-prompts.md) · [Competition status](protocols/v15/status.md)
 
-Select the contract with the highest lower payout at T−15. Each competition tracks 70% spread accuracy and 70% total accuracy separately. The NFL scorecard reports held-out validation, its matched market control, target coverage and the timing of upcoming picks. The 2026 replay uses earlier settlements and retains its prior design exposure. [NFL scorecard and weekly picks](tracks/nfl/current/research/v15-validation-20261206/README.md) · [Cross-project comparisons](protocols/v15/transfer.md)
+Select the contract with the highest lower payout at T−15. Each competition tracks 70% spread accuracy and 70% total accuracy separately.
+
+**NFL verified repair return · December 6, 2026.** [Current validation scorecard](tracks/nfl/current/research/v15-validation/validation.md) · [Nested challenger validation](tracks/nfl/current/research/v15-validation/frontier-validation.md) · [6:31 p.m. Pacific priced board](tracks/nfl/current/research/v15-validation/basis-weekly-picks.md) · [7:02 p.m. fresh preview rows](tracks/nfl/current/research/v15-validation/fresh-future-previews.csv) · [Earlier December 6 validation edition](tracks/nfl/current/research/v15-validation-20261206/README.md)
+
+The fixed 191-game validation remains explicitly retrospective and selection-exposed; it is not independent prospective accuracy. Current files preserve held-week controls, registered team-effects, nested challenger aggregates, missing markets, original issue clocks and separate observed-versus-certified populations.
 <!-- /SHARED_V15_OWNER_PROTOCOL -->
 
 <!-- NBA_V15_CURRENT -->
