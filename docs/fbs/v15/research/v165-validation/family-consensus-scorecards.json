@@ -1,0 +1,1552 @@
+{
+  "schema": "fbs.v165.direct-family-vote.1",
+  "registration": "FBS_V165_ARCHIVE_DIRECT_FAMILY_VOTE_R1",
+  "registration_sha256": "98b1222f8049d86dfd80c43025173c174b03292e33d531ab0ae1f900c9e4b586",
+  "archive_sha256": "535e8e2c9400833bcbbc50e882156930daa133d596869e5ea7760ec374863645",
+  "base_refits": 0,
+  "independently_issued_2026": 0,
+  "scorecards": [
+    {
+      "study": {
+        "kind": "winner",
+        "proof": "established",
+        "variant": "raw",
+        "method": "family_majority"
+      },
+      "graded": 901,
+      "direct": 122,
+      "fallback": 779,
+      "missing": 0,
+      "correct": 665,
+      "wrong": 236,
+      "matched_n": 780,
+      "matched_model": 553,
+      "matched_kalshi": 591,
+      "direct_correct": 89,
+      "fallback_correct": 576,
+      "direct_matched_n": 115,
+      "direct_matched_model": 82,
+      "direct_matched_kalshi": 87,
+      "model_only": 34,
+      "kalshi_only": 72,
+      "wilson95": [
+        0.7083916488521421,
+        0.765724557714175
+      ],
+      "direct_wilson95": [
+        0.6445747065740072,
+        0.800429670558905
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "8b8ef759ffa48f72972c5970708b7ccc5e0569ed70f484b3a9c3ec92f5c1ff6c"
+    },
+    {
+      "study": {
+        "kind": "winner",
+        "proof": "established",
+        "variant": "raw",
+        "method": "family_unanimity"
+      },
+      "graded": 901,
+      "direct": 97,
+      "fallback": 804,
+      "missing": 0,
+      "correct": 667,
+      "wrong": 234,
+      "matched_n": 780,
+      "matched_model": 555,
+      "matched_kalshi": 591,
+      "direct_correct": 74,
+      "fallback_correct": 593,
+      "direct_matched_n": 90,
+      "direct_matched_model": 67,
+      "direct_matched_kalshi": 70,
+      "model_only": 35,
+      "kalshi_only": 71,
+      "wilson95": [
+        0.7106803822488571,
+        0.7678564882481483
+      ],
+      "direct_wilson95": [
+        0.6692591230575402,
+        0.8364852463360335
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "90f6e665466a954523a000d70c4c8b03e79afddb1447ff07483f647052407d4c"
+    },
+    {
+      "study": {
+        "kind": "winner",
+        "proof": "established",
+        "variant": "raw",
+        "method": "flat_majority"
+      },
+      "graded": 901,
+      "direct": 122,
+      "fallback": 779,
+      "missing": 0,
+      "correct": 665,
+      "wrong": 236,
+      "matched_n": 780,
+      "matched_model": 553,
+      "matched_kalshi": 591,
+      "direct_correct": 89,
+      "fallback_correct": 576,
+      "direct_matched_n": 115,
+      "direct_matched_model": 82,
+      "direct_matched_kalshi": 87,
+      "model_only": 33,
+      "kalshi_only": 71,
+      "wilson95": [
+        0.7083916488521421,
+        0.765724557714175
+      ],
+      "direct_wilson95": [
+        0.6445747065740072,
+        0.800429670558905
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "bd160a3d5b1943d15460cd56457fd38d0ec95d7f1ed3fb0bf80f13fda1bab0e5"
+    },
+    {
+      "study": {
+        "kind": "winner",
+        "proof": "established",
+        "variant": "calibrated",
+        "method": "family_majority"
+      },
+      "graded": 901,
+      "direct": 122,
+      "fallback": 779,
+      "missing": 0,
+      "correct": 666,
+      "wrong": 235,
+      "matched_n": 780,
+      "matched_model": 554,
+      "matched_kalshi": 591,
+      "direct_correct": 90,
+      "fallback_correct": 576,
+      "direct_matched_n": 115,
+      "direct_matched_model": 83,
+      "direct_matched_kalshi": 87,
+      "model_only": 35,
+      "kalshi_only": 72,
+      "wilson95": [
+        0.709535897758065,
+        0.7667906407735963
+      ],
+      "direct_wilson95": [
+        0.6532518201317449,
+        0.8076455704702
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "30e9f11fa4d634bca2d51e164b9a72eaf701e105401fe3620fa5a271b5738fc4"
+    },
+    {
+      "study": {
+        "kind": "winner",
+        "proof": "established",
+        "variant": "calibrated",
+        "method": "family_unanimity"
+      },
+      "graded": 901,
+      "direct": 100,
+      "fallback": 801,
+      "missing": 0,
+      "correct": 668,
+      "wrong": 233,
+      "matched_n": 780,
+      "matched_model": 556,
+      "matched_kalshi": 591,
+      "direct_correct": 78,
+      "fallback_correct": 590,
+      "direct_matched_n": 93,
+      "direct_matched_model": 71,
+      "direct_matched_kalshi": 74,
+      "model_only": 35,
+      "kalshi_only": 70,
+      "wilson95": [
+        0.7118251032978984,
+        0.7689220991644512
+      ],
+      "direct_wilson95": [
+        0.6892964648501421,
+        0.8499871761539459
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "4b5de56c327ac0bc79e21dabc3a6ddc040991612bb7f43d358057afc3206e174"
+    },
+    {
+      "study": {
+        "kind": "winner",
+        "proof": "established",
+        "variant": "calibrated",
+        "method": "flat_majority"
+      },
+      "graded": 901,
+      "direct": 122,
+      "fallback": 779,
+      "missing": 0,
+      "correct": 666,
+      "wrong": 235,
+      "matched_n": 780,
+      "matched_model": 554,
+      "matched_kalshi": 591,
+      "direct_correct": 90,
+      "fallback_correct": 576,
+      "direct_matched_n": 115,
+      "direct_matched_model": 83,
+      "direct_matched_kalshi": 87,
+      "model_only": 35,
+      "kalshi_only": 72,
+      "wilson95": [
+        0.709535897758065,
+        0.7667906407735963
+      ],
+      "direct_wilson95": [
+        0.6532518201317449,
+        0.8076455704702
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "30e9f11fa4d634bca2d51e164b9a72eaf701e105401fe3620fa5a271b5738fc4"
+    },
+    {
+      "study": {
+        "kind": "winner",
+        "proof": "established",
+        "variant": "all",
+        "method": "family_majority"
+      },
+      "graded": 901,
+      "direct": 122,
+      "fallback": 779,
+      "missing": 0,
+      "correct": 665,
+      "wrong": 236,
+      "matched_n": 780,
+      "matched_model": 553,
+      "matched_kalshi": 591,
+      "direct_correct": 89,
+      "fallback_correct": 576,
+      "direct_matched_n": 115,
+      "direct_matched_model": 82,
+      "direct_matched_kalshi": 87,
+      "model_only": 35,
+      "kalshi_only": 73,
+      "wilson95": [
+        0.7083916488521421,
+        0.765724557714175
+      ],
+      "direct_wilson95": [
+        0.6445747065740072,
+        0.800429670558905
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "81c1eca030da702a5d36477cd693dd2a6d0111db36fcd96a15b0935bae0faba1"
+    },
+    {
+      "study": {
+        "kind": "winner",
+        "proof": "established",
+        "variant": "all",
+        "method": "family_unanimity"
+      },
+      "graded": 901,
+      "direct": 97,
+      "fallback": 804,
+      "missing": 0,
+      "correct": 667,
+      "wrong": 234,
+      "matched_n": 780,
+      "matched_model": 555,
+      "matched_kalshi": 591,
+      "direct_correct": 74,
+      "fallback_correct": 593,
+      "direct_matched_n": 90,
+      "direct_matched_model": 67,
+      "direct_matched_kalshi": 69,
+      "model_only": 34,
+      "kalshi_only": 70,
+      "wilson95": [
+        0.7106803822488571,
+        0.7678564882481483
+      ],
+      "direct_wilson95": [
+        0.6692591230575402,
+        0.8364852463360335
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "6a7347c4c1120bf443b1845279f7056c71f17c0f239278894885b64feef2bf2f"
+    },
+    {
+      "study": {
+        "kind": "winner",
+        "proof": "established",
+        "variant": "all",
+        "method": "flat_majority"
+      },
+      "graded": 901,
+      "direct": 122,
+      "fallback": 779,
+      "missing": 0,
+      "correct": 666,
+      "wrong": 235,
+      "matched_n": 780,
+      "matched_model": 554,
+      "matched_kalshi": 591,
+      "direct_correct": 90,
+      "fallback_correct": 576,
+      "direct_matched_n": 115,
+      "direct_matched_model": 83,
+      "direct_matched_kalshi": 87,
+      "model_only": 35,
+      "kalshi_only": 72,
+      "wilson95": [
+        0.709535897758065,
+        0.7667906407735963
+      ],
+      "direct_wilson95": [
+        0.6532518201317449,
+        0.8076455704702
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "30e9f11fa4d634bca2d51e164b9a72eaf701e105401fe3620fa5a271b5738fc4"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "certified",
+        "variant": "raw",
+        "method": "family_majority"
+      },
+      "graded": 658,
+      "direct": 92,
+      "fallback": 566,
+      "missing": 0,
+      "correct": 329,
+      "wrong": 329,
+      "matched_n": 658,
+      "matched_model": 329,
+      "matched_kalshi": 331,
+      "direct_correct": 49,
+      "fallback_correct": 280,
+      "direct_matched_n": 92,
+      "direct_matched_model": 49,
+      "direct_matched_kalshi": 47,
+      "model_only": 173,
+      "kalshi_only": 175,
+      "wilson95": [
+        0.4619073566056443,
+        0.5380926433943557
+      ],
+      "direct_wilson95": [
+        0.4314045669897713,
+        0.6311988206655142
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "5a70b6711218c90967d20a020cf6f1f10951865e98fe8430ff0b85ee0fb0de1a"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "certified",
+        "variant": "raw",
+        "method": "family_unanimity"
+      },
+      "graded": 658,
+      "direct": 51,
+      "fallback": 607,
+      "missing": 0,
+      "correct": 331,
+      "wrong": 327,
+      "matched_n": 658,
+      "matched_model": 331,
+      "matched_kalshi": 331,
+      "direct_correct": 32,
+      "fallback_correct": 299,
+      "direct_matched_n": 51,
+      "direct_matched_model": 32,
+      "direct_matched_kalshi": 24,
+      "model_only": 175,
+      "kalshi_only": 175,
+      "wilson95": [
+        0.464929928114327,
+        0.5411138153633442
+      ],
+      "direct_wilson95": [
+        0.4902521346885088,
+        0.7467948053373558
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "2786e42dec4fe36c02e37eaf040417037d3ee9faecc738c92d0fcc6f045b44ed"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "certified",
+        "variant": "raw",
+        "method": "flat_majority"
+      },
+      "graded": 658,
+      "direct": 92,
+      "fallback": 566,
+      "missing": 0,
+      "correct": 329,
+      "wrong": 329,
+      "matched_n": 658,
+      "matched_model": 329,
+      "matched_kalshi": 331,
+      "direct_correct": 49,
+      "fallback_correct": 280,
+      "direct_matched_n": 92,
+      "direct_matched_model": 49,
+      "direct_matched_kalshi": 47,
+      "model_only": 172,
+      "kalshi_only": 174,
+      "wilson95": [
+        0.4619073566056443,
+        0.5380926433943557
+      ],
+      "direct_wilson95": [
+        0.4314045669897713,
+        0.6311988206655142
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "83830ea2ffc1690137bb08166226e9ffad57ff9f239c59d20cb283ed1259bf62"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "certified",
+        "variant": "calibrated",
+        "method": "family_majority"
+      },
+      "graded": 658,
+      "direct": 92,
+      "fallback": 566,
+      "missing": 0,
+      "correct": 329,
+      "wrong": 329,
+      "matched_n": 658,
+      "matched_model": 329,
+      "matched_kalshi": 331,
+      "direct_correct": 49,
+      "fallback_correct": 280,
+      "direct_matched_n": 92,
+      "direct_matched_model": 49,
+      "direct_matched_kalshi": 47,
+      "model_only": 174,
+      "kalshi_only": 176,
+      "wilson95": [
+        0.4619073566056443,
+        0.5380926433943557
+      ],
+      "direct_wilson95": [
+        0.4314045669897713,
+        0.6311988206655142
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "c763f86073b5e9e634dd8a4f813f06a48fbae33354810a6c4ddde5a4480f815d"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "certified",
+        "variant": "calibrated",
+        "method": "family_unanimity"
+      },
+      "graded": 658,
+      "direct": 67,
+      "fallback": 591,
+      "missing": 0,
+      "correct": 334,
+      "wrong": 324,
+      "matched_n": 658,
+      "matched_model": 334,
+      "matched_kalshi": 331,
+      "direct_correct": 34,
+      "fallback_correct": 300,
+      "direct_matched_n": 67,
+      "direct_matched_model": 34,
+      "direct_matched_kalshi": 32,
+      "model_only": 177,
+      "kalshi_only": 174,
+      "wilson95": [
+        0.469466409725203,
+        0.5456429489689752
+      ],
+      "direct_wilson95": [
+        0.3906377464811486,
+        0.6234782812891306
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "9f28a028dfd0517360e114c47c6ae1b167f6b7f5a2601f70a9326b502959e056"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "certified",
+        "variant": "calibrated",
+        "method": "flat_majority"
+      },
+      "graded": 658,
+      "direct": 92,
+      "fallback": 566,
+      "missing": 0,
+      "correct": 328,
+      "wrong": 330,
+      "matched_n": 658,
+      "matched_model": 328,
+      "matched_kalshi": 331,
+      "direct_correct": 48,
+      "fallback_correct": 280,
+      "direct_matched_n": 92,
+      "direct_matched_model": 48,
+      "direct_matched_kalshi": 47,
+      "model_only": 173,
+      "kalshi_only": 176,
+      "wilson95": [
+        0.46039659567748314,
+        0.5365815325836814
+      ],
+      "direct_wilson95": [
+        0.4208569740212842,
+        0.6208786177489061
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "1e3b5941f37830bd999947ad6ffc10a63890a3839c751633d7d3f6b11ccf6631"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "certified",
+        "variant": "all",
+        "method": "family_majority"
+      },
+      "graded": 658,
+      "direct": 91,
+      "fallback": 567,
+      "missing": 0,
+      "correct": 328,
+      "wrong": 330,
+      "matched_n": 658,
+      "matched_model": 328,
+      "matched_kalshi": 331,
+      "direct_correct": 47,
+      "fallback_correct": 281,
+      "direct_matched_n": 91,
+      "direct_matched_model": 47,
+      "direct_matched_kalshi": 47,
+      "model_only": 172,
+      "kalshi_only": 175,
+      "wilson95": [
+        0.46039659567748314,
+        0.5365815325836814
+      ],
+      "direct_wilson95": [
+        0.4152403166495234,
+        0.6163914194846896
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "cf4b5f7d7db6d6b6ff8d2a28125ab6c3a52be8a56bdb67e87d5ac8145e3f6a25"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "certified",
+        "variant": "all",
+        "method": "family_unanimity"
+      },
+      "graded": 658,
+      "direct": 59,
+      "fallback": 599,
+      "missing": 0,
+      "correct": 332,
+      "wrong": 326,
+      "matched_n": 658,
+      "matched_model": 332,
+      "matched_kalshi": 331,
+      "direct_correct": 33,
+      "fallback_correct": 299,
+      "direct_matched_n": 59,
+      "direct_matched_model": 33,
+      "direct_matched_kalshi": 29,
+      "model_only": 175,
+      "kalshi_only": 174,
+      "wilson95": [
+        0.4664417387141317,
+        0.5426238765023752
+      ],
+      "direct_wilson95": [
+        0.43289354829158677,
+        0.678497882323879
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "a79d812fab72b8d948d398b7f4d937766938cf94a72142809e880a5b68d6de4b"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "certified",
+        "variant": "all",
+        "method": "flat_majority"
+      },
+      "graded": 658,
+      "direct": 92,
+      "fallback": 566,
+      "missing": 0,
+      "correct": 331,
+      "wrong": 327,
+      "matched_n": 658,
+      "matched_model": 331,
+      "matched_kalshi": 331,
+      "direct_correct": 51,
+      "fallback_correct": 280,
+      "direct_matched_n": 92,
+      "direct_matched_model": 51,
+      "direct_matched_kalshi": 47,
+      "model_only": 174,
+      "kalshi_only": 174,
+      "wilson95": [
+        0.464929928114327,
+        0.5411138153633442
+      ],
+      "direct_wilson95": [
+        0.4526370596995018,
+        0.6517019197259741
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "2d96500c29f1339f1423629153110ad897ed220e05477bfb5300d64c68b77fc0"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "certified",
+        "variant": "raw",
+        "method": "family_majority"
+      },
+      "graded": 606,
+      "direct": 86,
+      "fallback": 520,
+      "missing": 0,
+      "correct": 289,
+      "wrong": 317,
+      "matched_n": 606,
+      "matched_model": 289,
+      "matched_kalshi": 300,
+      "direct_correct": 49,
+      "fallback_correct": 240,
+      "direct_matched_n": 86,
+      "direct_matched_model": 49,
+      "direct_matched_kalshi": 42,
+      "model_only": 140,
+      "kalshi_only": 151,
+      "wilson95": [
+        0.43740186042065426,
+        0.5166845671335725
+      ],
+      "direct_wilson95": [
+        0.46436203379906343,
+        0.6692065898354842
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "c6c89a3012185d8d9cff65260450a6bf348fefd60dceee7a7c9245b48bdac3e9"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "certified",
+        "variant": "raw",
+        "method": "family_unanimity"
+      },
+      "graded": 606,
+      "direct": 56,
+      "fallback": 550,
+      "missing": 0,
+      "correct": 287,
+      "wrong": 319,
+      "matched_n": 606,
+      "matched_model": 287,
+      "matched_kalshi": 300,
+      "direct_correct": 33,
+      "fallback_correct": 254,
+      "direct_matched_n": 56,
+      "direct_matched_model": 33,
+      "direct_matched_kalshi": 29,
+      "model_only": 140,
+      "kalshi_only": 153,
+      "wilson95": [
+        0.43413522082129047,
+        0.5133921249549687
+      ],
+      "direct_wilson95": [
+        0.4587759684643971,
+        0.708332257121538
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "1a6ba91f37e886623bb5878ecf285d94bb3a97305dc2186e08e14f8b59fc323f"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "certified",
+        "variant": "raw",
+        "method": "flat_majority"
+      },
+      "graded": 606,
+      "direct": 86,
+      "fallback": 520,
+      "missing": 0,
+      "correct": 288,
+      "wrong": 318,
+      "matched_n": 606,
+      "matched_model": 288,
+      "matched_kalshi": 300,
+      "direct_correct": 48,
+      "fallback_correct": 240,
+      "direct_matched_n": 86,
+      "direct_matched_model": 48,
+      "direct_matched_kalshi": 42,
+      "model_only": 140,
+      "kalshi_only": 152,
+      "wilson95": [
+        0.4357683250751383,
+        0.5150385615901045
+      ],
+      "direct_wilson95": [
+        0.45293456995145753,
+        0.6583726164106654
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "f64f2b54f965867766e9c66ad2302a3dda0c40ad8520a3b578249943edf597fd"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "certified",
+        "variant": "calibrated",
+        "method": "family_majority"
+      },
+      "graded": 606,
+      "direct": 85,
+      "fallback": 521,
+      "missing": 0,
+      "correct": 290,
+      "wrong": 316,
+      "matched_n": 606,
+      "matched_model": 290,
+      "matched_kalshi": 300,
+      "direct_correct": 50,
+      "fallback_correct": 240,
+      "direct_matched_n": 85,
+      "direct_matched_model": 50,
+      "direct_matched_kalshi": 41,
+      "model_only": 142,
+      "kalshi_only": 152,
+      "wilson95": [
+        0.43903582665445173,
+        0.5183301417887588
+      ],
+      "direct_wilson95": [
+        0.4820101461448797,
+        0.6868299449467584
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "54c4971d17938c3dfae275db559c8aa049036a17491d5eef2aa66df8664395ab"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "certified",
+        "variant": "calibrated",
+        "method": "family_unanimity"
+      },
+      "graded": 606,
+      "direct": 55,
+      "fallback": 551,
+      "missing": 0,
+      "correct": 286,
+      "wrong": 320,
+      "matched_n": 606,
+      "matched_model": 286,
+      "matched_kalshi": 300,
+      "direct_correct": 31,
+      "fallback_correct": 255,
+      "direct_matched_n": 55,
+      "direct_matched_model": 31,
+      "direct_matched_kalshi": 25,
+      "model_only": 140,
+      "kalshi_only": 154,
+      "wilson95": [
+        0.4325025478767008,
+        0.5117452570105746
+      ],
+      "direct_wilson95": [
+        0.43269816346414447,
+        0.6862655763936809
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "80ac87501ab5f2faca7074767b40b7da9535227275cbbeaf03e7049fecf3372f"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "certified",
+        "variant": "calibrated",
+        "method": "flat_majority"
+      },
+      "graded": 606,
+      "direct": 86,
+      "fallback": 520,
+      "missing": 0,
+      "correct": 287,
+      "wrong": 319,
+      "matched_n": 606,
+      "matched_model": 287,
+      "matched_kalshi": 300,
+      "direct_correct": 47,
+      "fallback_correct": 240,
+      "direct_matched_n": 86,
+      "direct_matched_model": 47,
+      "direct_matched_kalshi": 42,
+      "model_only": 140,
+      "kalshi_only": 153,
+      "wilson95": [
+        0.43413522082129047,
+        0.5133921249549687
+      ],
+      "direct_wilson95": [
+        0.4415616959142949,
+        0.6474840531754034
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "94b1a7860e290b3828b1cbdf0589a06fc80966aa162e0c05304eb475313b4526"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "certified",
+        "variant": "all",
+        "method": "family_majority"
+      },
+      "graded": 606,
+      "direct": 86,
+      "fallback": 520,
+      "missing": 0,
+      "correct": 291,
+      "wrong": 315,
+      "matched_n": 606,
+      "matched_model": 291,
+      "matched_kalshi": 300,
+      "direct_correct": 51,
+      "fallback_correct": 240,
+      "direct_matched_n": 86,
+      "direct_matched_model": 51,
+      "direct_matched_kalshi": 42,
+      "model_only": 142,
+      "kalshi_only": 151,
+      "wilson95": [
+        0.4406702235873146,
+        0.5199752857448797
+      ],
+      "direct_wilson95": [
+        0.487382730957907,
+        0.6907087672214898
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "f53aab764a6c79b595482a01d05c8dd5d933a56b5fa9b7a5f0eef34280c37ced"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "certified",
+        "variant": "all",
+        "method": "family_unanimity"
+      },
+      "graded": 606,
+      "direct": 55,
+      "fallback": 551,
+      "missing": 0,
+      "correct": 287,
+      "wrong": 319,
+      "matched_n": 606,
+      "matched_model": 287,
+      "matched_kalshi": 300,
+      "direct_correct": 31,
+      "fallback_correct": 256,
+      "direct_matched_n": 55,
+      "direct_matched_model": 31,
+      "direct_matched_kalshi": 29,
+      "model_only": 140,
+      "kalshi_only": 153,
+      "wilson95": [
+        0.43413522082129047,
+        0.5133921249549687
+      ],
+      "direct_wilson95": [
+        0.43269816346414447,
+        0.6862655763936809
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "80dae94328b36ae89ef1c546d7876562700364c348696da7f3336716ddb82068"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "certified",
+        "variant": "all",
+        "method": "flat_majority"
+      },
+      "graded": 606,
+      "direct": 86,
+      "fallback": 520,
+      "missing": 0,
+      "correct": 292,
+      "wrong": 314,
+      "matched_n": 606,
+      "matched_model": 292,
+      "matched_kalshi": 300,
+      "direct_correct": 52,
+      "fallback_correct": 240,
+      "direct_matched_n": 86,
+      "direct_matched_model": 52,
+      "direct_matched_kalshi": 42,
+      "model_only": 142,
+      "kalshi_only": 150,
+      "wilson95": [
+        0.4423050510441662,
+        0.521619999177012
+      ],
+      "direct_wilson95": [
+        0.4989772079672809,
+        0.7013757274845405
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "8c304721e2a2a905a7bf6ea87e361d78cf09d0d11aa19c84214d728bb038820c"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "observed",
+        "variant": "raw",
+        "method": "family_majority"
+      },
+      "graded": 897,
+      "direct": 121,
+      "fallback": 776,
+      "missing": 0,
+      "correct": 448,
+      "wrong": 449,
+      "matched_n": 897,
+      "matched_model": 448,
+      "matched_kalshi": 458,
+      "direct_correct": 66,
+      "fallback_correct": 382,
+      "direct_matched_n": 121,
+      "direct_matched_model": 66,
+      "direct_matched_kalshi": 59,
+      "model_only": 231,
+      "kalshi_only": 241,
+      "wilson95": [
+        0.46679417711168913,
+        0.5320957496448914
+      ],
+      "direct_wilson95": [
+        0.4566999677943989,
+        0.6314117869376484
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "d1b56dee0db6f9203172f4fc919226ec56d307a37c4a6336b09763237f8d2d76"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "observed",
+        "variant": "raw",
+        "method": "family_unanimity"
+      },
+      "graded": 897,
+      "direct": 66,
+      "fallback": 831,
+      "missing": 0,
+      "correct": 450,
+      "wrong": 447,
+      "matched_n": 897,
+      "matched_model": 450,
+      "matched_kalshi": 458,
+      "direct_correct": 41,
+      "fallback_correct": 409,
+      "direct_matched_n": 66,
+      "direct_matched_model": 41,
+      "direct_matched_kalshi": 31,
+      "model_only": 233,
+      "kalshi_only": 241,
+      "wilson95": [
+        0.4690144852257247,
+        0.5343157345045343
+      ],
+      "direct_wilson95": [
+        0.5005847591462179,
+        0.7285055300626205
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "2a903a34e7a545d595cbef7ef4adfd9e501c33c12544bc3f9d75df6619c7c419"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "observed",
+        "variant": "raw",
+        "method": "flat_majority"
+      },
+      "graded": 897,
+      "direct": 121,
+      "fallback": 776,
+      "missing": 0,
+      "correct": 448,
+      "wrong": 449,
+      "matched_n": 897,
+      "matched_model": 448,
+      "matched_kalshi": 458,
+      "direct_correct": 66,
+      "fallback_correct": 382,
+      "direct_matched_n": 121,
+      "direct_matched_model": 66,
+      "direct_matched_kalshi": 59,
+      "model_only": 230,
+      "kalshi_only": 240,
+      "wilson95": [
+        0.46679417711168913,
+        0.5320957496448914
+      ],
+      "direct_wilson95": [
+        0.4566999677943989,
+        0.6314117869376484
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "c40382dabcc2174ef71f9eb0afebd06e850e6cff07be2dcaf864d1457cbeb6fb"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "observed",
+        "variant": "calibrated",
+        "method": "family_majority"
+      },
+      "graded": 897,
+      "direct": 121,
+      "fallback": 776,
+      "missing": 0,
+      "correct": 447,
+      "wrong": 450,
+      "matched_n": 897,
+      "matched_model": 447,
+      "matched_kalshi": 458,
+      "direct_correct": 65,
+      "fallback_correct": 382,
+      "direct_matched_n": 121,
+      "direct_matched_model": 65,
+      "direct_matched_kalshi": 59,
+      "model_only": 231,
+      "kalshi_only": 242,
+      "wilson95": [
+        0.4656842654954657,
+        0.5309855147742752
+      ],
+      "direct_wilson95": [
+        0.4485732934119226,
+        0.6235181422779343
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "d92108e540b22bb07f556f3d15af24ff515408dfb117fab06d99582dd169fb8a"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "observed",
+        "variant": "calibrated",
+        "method": "family_unanimity"
+      },
+      "graded": 897,
+      "direct": 85,
+      "fallback": 812,
+      "missing": 0,
+      "correct": 450,
+      "wrong": 447,
+      "matched_n": 897,
+      "matched_model": 450,
+      "matched_kalshi": 458,
+      "direct_correct": 45,
+      "fallback_correct": 405,
+      "direct_matched_n": 85,
+      "direct_matched_model": 45,
+      "direct_matched_kalshi": 39,
+      "model_only": 233,
+      "kalshi_only": 241,
+      "wilson95": [
+        0.4690144852257247,
+        0.5343157345045343
+      ],
+      "direct_wilson95": [
+        0.4243417305015005,
+        0.6319382998623788
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "e04d8095d21e105115474e1f71fac452db0b67b5084798dc747a96658236d575"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "observed",
+        "variant": "calibrated",
+        "method": "flat_majority"
+      },
+      "graded": 897,
+      "direct": 121,
+      "fallback": 776,
+      "missing": 0,
+      "correct": 447,
+      "wrong": 450,
+      "matched_n": 897,
+      "matched_model": 447,
+      "matched_kalshi": 458,
+      "direct_correct": 65,
+      "fallback_correct": 382,
+      "direct_matched_n": 121,
+      "direct_matched_model": 65,
+      "direct_matched_kalshi": 59,
+      "model_only": 230,
+      "kalshi_only": 241,
+      "wilson95": [
+        0.4656842654954657,
+        0.5309855147742752
+      ],
+      "direct_wilson95": [
+        0.4485732934119226,
+        0.6235181422779343
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "df982793d59842597b26698d0ed02b78e917de01b645d3b6b9c9106b10dd69e6"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "observed",
+        "variant": "all",
+        "method": "family_majority"
+      },
+      "graded": 897,
+      "direct": 120,
+      "fallback": 777,
+      "missing": 0,
+      "correct": 445,
+      "wrong": 452,
+      "matched_n": 897,
+      "matched_model": 445,
+      "matched_kalshi": 458,
+      "direct_correct": 62,
+      "fallback_correct": 383,
+      "direct_matched_n": 120,
+      "direct_matched_model": 62,
+      "direct_matched_kalshi": 59,
+      "model_only": 229,
+      "kalshi_only": 242,
+      "wilson95": [
+        0.4634649271566096,
+        0.5287645601394527
+      ],
+      "direct_wilson95": [
+        0.4281358041299209,
+        0.6041635569894558
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "97c2304af3a1fef0af39a2a5250a97f350d1fda81d176c007adc551bb88effac"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "observed",
+        "variant": "all",
+        "method": "family_unanimity"
+      },
+      "graded": 897,
+      "direct": 78,
+      "fallback": 819,
+      "missing": 0,
+      "correct": 450,
+      "wrong": 447,
+      "matched_n": 897,
+      "matched_model": 450,
+      "matched_kalshi": 458,
+      "direct_correct": 44,
+      "fallback_correct": 406,
+      "direct_matched_n": 78,
+      "direct_matched_model": 44,
+      "direct_matched_kalshi": 38,
+      "model_only": 232,
+      "kalshi_only": 240,
+      "wilson95": [
+        0.4690144852257247,
+        0.5343157345045343
+      ],
+      "direct_wilson95": [
+        0.45361986570375756,
+        0.6685675945895508
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "f77f77c348a6f32be6e804e422ca4af8c7a65f38af0d4efdaa74c5ecafc78f79"
+    },
+    {
+      "study": {
+        "kind": "spread",
+        "proof": "observed",
+        "variant": "all",
+        "method": "flat_majority"
+      },
+      "graded": 897,
+      "direct": 121,
+      "fallback": 776,
+      "missing": 0,
+      "correct": 449,
+      "wrong": 448,
+      "matched_n": 897,
+      "matched_model": 449,
+      "matched_kalshi": 458,
+      "direct_correct": 67,
+      "fallback_correct": 382,
+      "direct_matched_n": 121,
+      "direct_matched_model": 67,
+      "direct_matched_kalshi": 59,
+      "model_only": 232,
+      "kalshi_only": 241,
+      "wilson95": [
+        0.46790425035510874,
+        0.533205822888311
+      ],
+      "direct_wilson95": [
+        0.4648501506153885,
+        0.6392819231588495
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "cd074079d8d09f02c7a81404a01e2231aaaa02ff3d1ed7009b9d99a9cf73e0a6"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "observed",
+        "variant": "raw",
+        "method": "family_majority"
+      },
+      "graded": 892,
+      "direct": 121,
+      "fallback": 771,
+      "missing": 0,
+      "correct": 427,
+      "wrong": 465,
+      "matched_n": 892,
+      "matched_model": 427,
+      "matched_kalshi": 444,
+      "direct_correct": 68,
+      "fallback_correct": 359,
+      "direct_matched_n": 121,
+      "direct_matched_model": 68,
+      "direct_matched_kalshi": 60,
+      "model_only": 195,
+      "kalshi_only": 212,
+      "wilson95": [
+        0.4460786891388261,
+        0.5115030909564778
+      ],
+      "direct_wilson95": [
+        0.4730239553146009,
+        0.6471284375018274
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "2fa23a4f4e3a95d49c4b3e93d3e31ae0ecab7c5285e02d6ecc28fc12bd0352e0"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "observed",
+        "variant": "raw",
+        "method": "family_unanimity"
+      },
+      "graded": 892,
+      "direct": 79,
+      "fallback": 813,
+      "missing": 0,
+      "correct": 425,
+      "wrong": 467,
+      "matched_n": 892,
+      "matched_model": 425,
+      "matched_kalshi": 444,
+      "direct_correct": 46,
+      "fallback_correct": 379,
+      "direct_matched_n": 79,
+      "direct_matched_model": 46,
+      "direct_matched_kalshi": 42,
+      "model_only": 195,
+      "kalshi_only": 214,
+      "wilson95": [
+        0.4438527136506915,
+        0.5092639906651707
+      ],
+      "direct_wilson95": [
+        0.47219253771133196,
+        0.684733718598782
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "cdecbb727ceaa6bf2d11d7f394fff649695eedd03cf4959c0ac55a5dec1bfc0a"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "observed",
+        "variant": "raw",
+        "method": "flat_majority"
+      },
+      "graded": 892,
+      "direct": 121,
+      "fallback": 771,
+      "missing": 0,
+      "correct": 426,
+      "wrong": 466,
+      "matched_n": 892,
+      "matched_model": 426,
+      "matched_kalshi": 444,
+      "direct_correct": 67,
+      "fallback_correct": 359,
+      "direct_matched_n": 121,
+      "direct_matched_model": 67,
+      "direct_matched_kalshi": 60,
+      "model_only": 195,
+      "kalshi_only": 213,
+      "wilson95": [
+        0.44496561920026517,
+        0.510383623005318
+      ],
+      "direct_wilson95": [
+        0.4648501506153885,
+        0.6392819231588495
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "911029306a1288228e13a3265d1f15ad091942c3a0e95d286895099249ee7eec"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "observed",
+        "variant": "calibrated",
+        "method": "family_majority"
+      },
+      "graded": 892,
+      "direct": 119,
+      "fallback": 773,
+      "missing": 0,
+      "correct": 428,
+      "wrong": 464,
+      "matched_n": 892,
+      "matched_model": 428,
+      "matched_kalshi": 444,
+      "direct_correct": 69,
+      "fallback_correct": 359,
+      "direct_matched_n": 119,
+      "direct_matched_model": 69,
+      "direct_matched_kalshi": 58,
+      "model_only": 194,
+      "kalshi_only": 210,
+      "wilson95": [
+        0.44719192341815084,
+        0.512622394566874
+      ],
+      "direct_wilson95": [
+        0.49001504555299763,
+        0.6646558626436677
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "c2882628739e64e8fbbe2b9922db04d35bfe8c28770ad66f160ea229089d4d57"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "observed",
+        "variant": "calibrated",
+        "method": "family_unanimity"
+      },
+      "graded": 892,
+      "direct": 75,
+      "fallback": 817,
+      "missing": 0,
+      "correct": 424,
+      "wrong": 468,
+      "matched_n": 892,
+      "matched_model": 424,
+      "matched_kalshi": 444,
+      "direct_correct": 42,
+      "fallback_correct": 382,
+      "direct_matched_n": 75,
+      "direct_matched_model": 42,
+      "direct_matched_kalshi": 36,
+      "model_only": 195,
+      "kalshi_only": 215,
+      "wilson95": [
+        0.44273997254082714,
+        0.5081441938853142
+      ],
+      "direct_wilson95": [
+        0.4474677138145549,
+        0.6666854250875085
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "e70158689f9577a72dc3fd99fd8c9716e033c7b65ac61f72a31f78738c181a37"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "observed",
+        "variant": "calibrated",
+        "method": "flat_majority"
+      },
+      "graded": 892,
+      "direct": 121,
+      "fallback": 771,
+      "missing": 0,
+      "correct": 426,
+      "wrong": 466,
+      "matched_n": 892,
+      "matched_model": 426,
+      "matched_kalshi": 444,
+      "direct_correct": 67,
+      "fallback_correct": 359,
+      "direct_matched_n": 121,
+      "direct_matched_model": 67,
+      "direct_matched_kalshi": 60,
+      "model_only": 193,
+      "kalshi_only": 211,
+      "wilson95": [
+        0.44496561920026517,
+        0.510383623005318
+      ],
+      "direct_wilson95": [
+        0.4648501506153885,
+        0.6392819231588495
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "c480fd30928040ccc29988ac13252c86a7576518cb13ff5a7603205bcfee58f0"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "observed",
+        "variant": "all",
+        "method": "family_majority"
+      },
+      "graded": 892,
+      "direct": 121,
+      "fallback": 771,
+      "missing": 0,
+      "correct": 429,
+      "wrong": 463,
+      "matched_n": 892,
+      "matched_model": 429,
+      "matched_kalshi": 444,
+      "direct_correct": 70,
+      "fallback_correct": 359,
+      "direct_matched_n": 121,
+      "direct_matched_model": 70,
+      "direct_matched_kalshi": 60,
+      "model_only": 197,
+      "kalshi_only": 212,
+      "wilson95": [
+        0.4483053219925106,
+        0.5137415338822351
+      ],
+      "direct_wilson95": [
+        0.48944298498295263,
+        0.6627500459178565
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "843e14b782b3f4b2c5ad6b7fc733f8bb7691ab11d0918dfcd5311d40c2cb8f3f"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "observed",
+        "variant": "all",
+        "method": "family_unanimity"
+      },
+      "graded": 892,
+      "direct": 78,
+      "fallback": 814,
+      "missing": 0,
+      "correct": 426,
+      "wrong": 466,
+      "matched_n": 892,
+      "matched_model": 426,
+      "matched_kalshi": 444,
+      "direct_correct": 45,
+      "fallback_correct": 381,
+      "direct_matched_n": 78,
+      "direct_matched_model": 45,
+      "direct_matched_kalshi": 41,
+      "model_only": 196,
+      "kalshi_only": 214,
+      "wilson95": [
+        0.44496561920026517,
+        0.510383623005318
+      ],
+      "direct_wilson95": [
+        0.4662155558337249,
+        0.6804093965182452
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "34b7ad3837e7771c6af075f099894c507a12f9e8c6c1087a6fa10b7ef30aa4d0"
+    },
+    {
+      "study": {
+        "kind": "total",
+        "proof": "observed",
+        "variant": "all",
+        "method": "flat_majority"
+      },
+      "graded": 892,
+      "direct": 121,
+      "fallback": 771,
+      "missing": 0,
+      "correct": 430,
+      "wrong": 462,
+      "matched_n": 892,
+      "matched_model": 430,
+      "matched_kalshi": 444,
+      "direct_correct": 71,
+      "fallback_correct": 359,
+      "direct_matched_n": 121,
+      "direct_matched_model": 71,
+      "direct_matched_kalshi": 60,
+      "model_only": 198,
+      "kalshi_only": 212,
+      "wilson95": [
+        0.449418884818668,
+        0.5148605089457985
+      ],
+      "direct_wilson95": [
+        0.4976885394658693,
+        0.6705248104771304
+      ],
+      "independently_issued_2026": 0,
+      "calls_sha256": "b1540f926d068a6265d2a635c025c0569778f6c3bd86d1e988b26a17094dff8f"
+    }
+  ],
+  "bound_new_target_hashes": {
+    "2025/total/certified": 13,
+    "2025/total/observed": 13,
+    "2025/spread/certified": 8,
+    "2025/spread/observed": 8,
+    "2026/total/certified": 47,
+    "2026/total/observed": 47,
+    "2026/spread/certified": 37,
+    "2026/spread/observed": 37
+  },
+  "binding_sha256": "8537e0bcf4f8e62d38d4744023016fccffdf72b730b7f97b90798105f589207f",
+  "calls_sha256": "babea74994be86f160778b107b629d8e624e744e794792853b32a2be8ae204d6"
+}

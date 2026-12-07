@@ -35,11 +35,19 @@ No FBS-involved game is scheduled for 2026-12-07.
 - Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.
 - Total · 277/559 (49.6%). Matched model 277/559, Kalshi 271/559.
 
+**V165 expanded source validation** · [Updated coverage, scorecards and native proof](../../docs/fbs/v15/research/v165-validation/README.md)
+
+| Market | Fixed model | Matched model / Kalshi | Unresolved finals |
+|---|---:|---:|---:|
+| Winner | 670/901 | 558 / 591 (780 games) | 0 |
+| Spread | 330/658 | 330 / 331 (658 games) | 243 |
+| Total | 284/606 | 284 / 300 (606 games) | 295 |
+
 [V162 production feature-removal comparisons](../../docs/fbs/v15/research/v162-production/README.md) · 76 of 76 completed on held weeks. 0 were new in production and 76 were reused.
 
 [December 7 held-week classifier study](../../docs/fbs/v15/research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
 
-[Held-week tests, uncertainty and transfer results](../../docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Season scorecards](../../docs/fbs/v15/current/README.md) · [Every fixture](../../docs/fbs/v15/current/season.csv) · [Forward issues](../../docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](../../docs/fbs/v15/current/coverage-gaps.csv.gz)
+[Held-week tests, uncertainty and transfer results](../../docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](../../docs/fbs/v15/owner-runs/README.md) · [Season scorecards](../../docs/fbs/v15/current/README.md) · [Every fixture](../../docs/fbs/v15/current/season.csv) · [Forward issues](../../docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](../../docs/fbs/v15/current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
 <!-- FBS_V14_CURRENT -->

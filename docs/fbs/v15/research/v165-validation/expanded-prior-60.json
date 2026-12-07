@@ -1,0 +1,1095 @@
+{
+  "scorecards": [
+    {
+      "task": [
+        "winner",
+        "established",
+        "fixed_2025",
+        "all"
+      ],
+      "eligible": 901,
+      "correct": 670,
+      "direct": 0,
+      "fallback": 901,
+      "matched_n": 780,
+      "matched_model": 558,
+      "matched_kalshi": 591,
+      "model_only": 36,
+      "market_only": 69,
+      "decision_sha256": "fc6396a896aea11c076b069bb4d878d636067acb07d3d8cad9abe6b044976183"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "fixed_2025",
+        "raw_only"
+      ],
+      "eligible": 901,
+      "correct": 670,
+      "direct": 0,
+      "fallback": 901,
+      "matched_n": 780,
+      "matched_model": 558,
+      "matched_kalshi": 591,
+      "model_only": 36,
+      "market_only": 69,
+      "decision_sha256": "fc6396a896aea11c076b069bb4d878d636067acb07d3d8cad9abe6b044976183"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "fixed_2025",
+        "calibrated_only"
+      ],
+      "eligible": 901,
+      "correct": 670,
+      "direct": 0,
+      "fallback": 901,
+      "matched_n": 780,
+      "matched_model": 558,
+      "matched_kalshi": 591,
+      "model_only": 36,
+      "market_only": 69,
+      "decision_sha256": "fc6396a896aea11c076b069bb4d878d636067acb07d3d8cad9abe6b044976183"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "weekly_leader",
+        "all"
+      ],
+      "eligible": 901,
+      "correct": 663,
+      "direct": 55,
+      "fallback": 846,
+      "matched_n": 780,
+      "matched_model": 551,
+      "matched_kalshi": 591,
+      "model_only": 33,
+      "market_only": 73,
+      "decision_sha256": "7c4e7315250d2c286dec116ba2ba0dfa606c3890263f4ac806fccda7b5defb22"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "weekly_leader",
+        "raw_only"
+      ],
+      "eligible": 901,
+      "correct": 663,
+      "direct": 55,
+      "fallback": 846,
+      "matched_n": 780,
+      "matched_model": 551,
+      "matched_kalshi": 591,
+      "model_only": 33,
+      "market_only": 73,
+      "decision_sha256": "7c4e7315250d2c286dec116ba2ba0dfa606c3890263f4ac806fccda7b5defb22"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "weekly_leader",
+        "calibrated_only"
+      ],
+      "eligible": 901,
+      "correct": 666,
+      "direct": 55,
+      "fallback": 846,
+      "matched_n": 780,
+      "matched_model": 554,
+      "matched_kalshi": 591,
+      "model_only": 33,
+      "market_only": 70,
+      "decision_sha256": "9f3118636d8e3776adc868a287bb5aac3e0a20891293579c3773e2efe605296b"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "weekly_family_vote",
+        "all"
+      ],
+      "eligible": 901,
+      "correct": 665,
+      "direct": 55,
+      "fallback": 846,
+      "matched_n": 780,
+      "matched_model": 553,
+      "matched_kalshi": 591,
+      "model_only": 33,
+      "market_only": 71,
+      "decision_sha256": "67f3767380be74adac963443654d3920f85fdb399ba5593513257af3c0d055d7"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "weekly_family_vote",
+        "raw_only"
+      ],
+      "eligible": 901,
+      "correct": 666,
+      "direct": 55,
+      "fallback": 846,
+      "matched_n": 780,
+      "matched_model": 554,
+      "matched_kalshi": 591,
+      "model_only": 33,
+      "market_only": 70,
+      "decision_sha256": "b1d08eae55fbb14a9d0fe5d9e6e8df61854063fa9948c3753db02c5bf6a99d51"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "weekly_family_vote",
+        "calibrated_only"
+      ],
+      "eligible": 901,
+      "correct": 667,
+      "direct": 55,
+      "fallback": 846,
+      "matched_n": 780,
+      "matched_model": 555,
+      "matched_kalshi": 591,
+      "model_only": 35,
+      "market_only": 71,
+      "decision_sha256": "2958dc6a70553d9e335bbf23bbd843954017357ea1369c29d2cc5c6eec9d4b69"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "last_eight_weeks_family_vote",
+        "all"
+      ],
+      "eligible": 901,
+      "correct": 665,
+      "direct": 55,
+      "fallback": 846,
+      "matched_n": 780,
+      "matched_model": 553,
+      "matched_kalshi": 591,
+      "model_only": 33,
+      "market_only": 71,
+      "decision_sha256": "67f3767380be74adac963443654d3920f85fdb399ba5593513257af3c0d055d7"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "last_eight_weeks_family_vote",
+        "raw_only"
+      ],
+      "eligible": 901,
+      "correct": 666,
+      "direct": 55,
+      "fallback": 846,
+      "matched_n": 780,
+      "matched_model": 554,
+      "matched_kalshi": 591,
+      "model_only": 33,
+      "market_only": 70,
+      "decision_sha256": "b1d08eae55fbb14a9d0fe5d9e6e8df61854063fa9948c3753db02c5bf6a99d51"
+    },
+    {
+      "task": [
+        "winner",
+        "established",
+        "last_eight_weeks_family_vote",
+        "calibrated_only"
+      ],
+      "eligible": 901,
+      "correct": 667,
+      "direct": 55,
+      "fallback": 846,
+      "matched_n": 780,
+      "matched_model": 555,
+      "matched_kalshi": 591,
+      "model_only": 35,
+      "market_only": 71,
+      "decision_sha256": "2958dc6a70553d9e335bbf23bbd843954017357ea1369c29d2cc5c6eec9d4b69"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "fixed_2025",
+        "all"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "fixed_2025",
+        "raw_only"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "fixed_2025",
+        "calibrated_only"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "weekly_leader",
+        "all"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "weekly_leader",
+        "raw_only"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "weekly_leader",
+        "calibrated_only"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "weekly_family_vote",
+        "all"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "weekly_family_vote",
+        "raw_only"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "weekly_family_vote",
+        "calibrated_only"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "last_eight_weeks_family_vote",
+        "all"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "last_eight_weeks_family_vote",
+        "raw_only"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "spread",
+        "certified",
+        "last_eight_weeks_family_vote",
+        "calibrated_only"
+      ],
+      "eligible": 658,
+      "correct": 330,
+      "direct": 0,
+      "fallback": 658,
+      "matched_n": 658,
+      "matched_model": 330,
+      "matched_kalshi": 331,
+      "model_only": 173,
+      "market_only": 174,
+      "decision_sha256": "a9ec93b411b9643fd6cc17f0dc92bb7e1c22c14c89c7146958b69fa17f53cb41"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "fixed_2025",
+        "all"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "fixed_2025",
+        "raw_only"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "fixed_2025",
+        "calibrated_only"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "weekly_leader",
+        "all"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "weekly_leader",
+        "raw_only"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "weekly_leader",
+        "calibrated_only"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "weekly_family_vote",
+        "all"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "weekly_family_vote",
+        "raw_only"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "weekly_family_vote",
+        "calibrated_only"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "last_eight_weeks_family_vote",
+        "all"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "last_eight_weeks_family_vote",
+        "raw_only"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "total",
+        "certified",
+        "last_eight_weeks_family_vote",
+        "calibrated_only"
+      ],
+      "eligible": 606,
+      "correct": 284,
+      "direct": 0,
+      "fallback": 606,
+      "matched_n": 606,
+      "matched_model": 284,
+      "matched_kalshi": 300,
+      "model_only": 138,
+      "market_only": 154,
+      "decision_sha256": "571a8957d54412a5c01dd56be7a21df2d0c3a45839a32f0d722a2e509645b0fb"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "fixed_2025",
+        "all"
+      ],
+      "eligible": 897,
+      "correct": 446,
+      "direct": 0,
+      "fallback": 897,
+      "matched_n": 897,
+      "matched_model": 446,
+      "matched_kalshi": 458,
+      "model_only": 229,
+      "market_only": 241,
+      "decision_sha256": "ef9bd1a092ac87d30d6d06c26a15b1f1782f460c4a451e4670e8fd2704923254"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "fixed_2025",
+        "raw_only"
+      ],
+      "eligible": 897,
+      "correct": 446,
+      "direct": 0,
+      "fallback": 897,
+      "matched_n": 897,
+      "matched_model": 446,
+      "matched_kalshi": 458,
+      "model_only": 229,
+      "market_only": 241,
+      "decision_sha256": "ef9bd1a092ac87d30d6d06c26a15b1f1782f460c4a451e4670e8fd2704923254"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "fixed_2025",
+        "calibrated_only"
+      ],
+      "eligible": 897,
+      "correct": 446,
+      "direct": 0,
+      "fallback": 897,
+      "matched_n": 897,
+      "matched_model": 446,
+      "matched_kalshi": 458,
+      "model_only": 229,
+      "market_only": 241,
+      "decision_sha256": "ef9bd1a092ac87d30d6d06c26a15b1f1782f460c4a451e4670e8fd2704923254"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "weekly_leader",
+        "all"
+      ],
+      "eligible": 897,
+      "correct": 446,
+      "direct": 55,
+      "fallback": 842,
+      "matched_n": 897,
+      "matched_model": 446,
+      "matched_kalshi": 458,
+      "model_only": 230,
+      "market_only": 242,
+      "decision_sha256": "233b170188e3edfa57df14e621314dc3de0bef53747f40fd70151c7c2ca9a254"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "weekly_leader",
+        "raw_only"
+      ],
+      "eligible": 897,
+      "correct": 446,
+      "direct": 55,
+      "fallback": 842,
+      "matched_n": 897,
+      "matched_model": 446,
+      "matched_kalshi": 458,
+      "model_only": 230,
+      "market_only": 242,
+      "decision_sha256": "233b170188e3edfa57df14e621314dc3de0bef53747f40fd70151c7c2ca9a254"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "weekly_leader",
+        "calibrated_only"
+      ],
+      "eligible": 897,
+      "correct": 446,
+      "direct": 55,
+      "fallback": 842,
+      "matched_n": 897,
+      "matched_model": 446,
+      "matched_kalshi": 458,
+      "model_only": 229,
+      "market_only": 241,
+      "decision_sha256": "61ee3f70f8f504749ff667078d7309b9cca3525f42680bcea6c70c23237c53ca"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "weekly_family_vote",
+        "all"
+      ],
+      "eligible": 897,
+      "correct": 445,
+      "direct": 55,
+      "fallback": 842,
+      "matched_n": 897,
+      "matched_model": 445,
+      "matched_kalshi": 458,
+      "model_only": 230,
+      "market_only": 243,
+      "decision_sha256": "ca16f161214219eb9a28778145592580e989499e3a604c4e2c31bd50a8fd3dd9"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "weekly_family_vote",
+        "raw_only"
+      ],
+      "eligible": 897,
+      "correct": 446,
+      "direct": 55,
+      "fallback": 842,
+      "matched_n": 897,
+      "matched_model": 446,
+      "matched_kalshi": 458,
+      "model_only": 231,
+      "market_only": 243,
+      "decision_sha256": "1fa49c7e5009dd8ed927a522e69c2db97236257203cc9fa2ce92a5c6aff2e08b"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "weekly_family_vote",
+        "calibrated_only"
+      ],
+      "eligible": 897,
+      "correct": 444,
+      "direct": 55,
+      "fallback": 842,
+      "matched_n": 897,
+      "matched_model": 444,
+      "matched_kalshi": 458,
+      "model_only": 229,
+      "market_only": 243,
+      "decision_sha256": "aa37cb37d16226bd6222bff87de53d73efd845ae7b18afe67adb0b215d80b5f6"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "last_eight_weeks_family_vote",
+        "all"
+      ],
+      "eligible": 897,
+      "correct": 445,
+      "direct": 55,
+      "fallback": 842,
+      "matched_n": 897,
+      "matched_model": 445,
+      "matched_kalshi": 458,
+      "model_only": 230,
+      "market_only": 243,
+      "decision_sha256": "ca16f161214219eb9a28778145592580e989499e3a604c4e2c31bd50a8fd3dd9"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "last_eight_weeks_family_vote",
+        "raw_only"
+      ],
+      "eligible": 897,
+      "correct": 446,
+      "direct": 55,
+      "fallback": 842,
+      "matched_n": 897,
+      "matched_model": 446,
+      "matched_kalshi": 458,
+      "model_only": 231,
+      "market_only": 243,
+      "decision_sha256": "1fa49c7e5009dd8ed927a522e69c2db97236257203cc9fa2ce92a5c6aff2e08b"
+    },
+    {
+      "task": [
+        "spread",
+        "observed",
+        "last_eight_weeks_family_vote",
+        "calibrated_only"
+      ],
+      "eligible": 897,
+      "correct": 444,
+      "direct": 55,
+      "fallback": 842,
+      "matched_n": 897,
+      "matched_model": 444,
+      "matched_kalshi": 458,
+      "model_only": 229,
+      "market_only": 243,
+      "decision_sha256": "aa37cb37d16226bd6222bff87de53d73efd845ae7b18afe67adb0b215d80b5f6"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "fixed_2025",
+        "all"
+      ],
+      "eligible": 892,
+      "correct": 422,
+      "direct": 0,
+      "fallback": 892,
+      "matched_n": 892,
+      "matched_model": 422,
+      "matched_kalshi": 444,
+      "model_only": 193,
+      "market_only": 215,
+      "decision_sha256": "bed53ec47f0346d4a84462ccd50c7d4288e5e7a148054c37d1d65b5d8f665495"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "fixed_2025",
+        "raw_only"
+      ],
+      "eligible": 892,
+      "correct": 422,
+      "direct": 0,
+      "fallback": 892,
+      "matched_n": 892,
+      "matched_model": 422,
+      "matched_kalshi": 444,
+      "model_only": 193,
+      "market_only": 215,
+      "decision_sha256": "bed53ec47f0346d4a84462ccd50c7d4288e5e7a148054c37d1d65b5d8f665495"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "fixed_2025",
+        "calibrated_only"
+      ],
+      "eligible": 892,
+      "correct": 422,
+      "direct": 0,
+      "fallback": 892,
+      "matched_n": 892,
+      "matched_model": 422,
+      "matched_kalshi": 444,
+      "model_only": 193,
+      "market_only": 215,
+      "decision_sha256": "bed53ec47f0346d4a84462ccd50c7d4288e5e7a148054c37d1d65b5d8f665495"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "weekly_leader",
+        "all"
+      ],
+      "eligible": 892,
+      "correct": 424,
+      "direct": 55,
+      "fallback": 837,
+      "matched_n": 892,
+      "matched_model": 424,
+      "matched_kalshi": 444,
+      "model_only": 195,
+      "market_only": 215,
+      "decision_sha256": "46c4dd888e953b747baf33c73d832c9816f831637e3da7f84ce5b038b0fceb52"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "weekly_leader",
+        "raw_only"
+      ],
+      "eligible": 892,
+      "correct": 429,
+      "direct": 55,
+      "fallback": 837,
+      "matched_n": 892,
+      "matched_model": 429,
+      "matched_kalshi": 444,
+      "model_only": 196,
+      "market_only": 211,
+      "decision_sha256": "70e2732d7f9765112c956ecde57ce26c553f9f30e2a5bdb0c93c3430896c3063"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "weekly_leader",
+        "calibrated_only"
+      ],
+      "eligible": 892,
+      "correct": 424,
+      "direct": 55,
+      "fallback": 837,
+      "matched_n": 892,
+      "matched_model": 424,
+      "matched_kalshi": 444,
+      "model_only": 195,
+      "market_only": 215,
+      "decision_sha256": "46c4dd888e953b747baf33c73d832c9816f831637e3da7f84ce5b038b0fceb52"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "weekly_family_vote",
+        "all"
+      ],
+      "eligible": 892,
+      "correct": 429,
+      "direct": 55,
+      "fallback": 837,
+      "matched_n": 892,
+      "matched_model": 429,
+      "matched_kalshi": 444,
+      "model_only": 196,
+      "market_only": 211,
+      "decision_sha256": "a8cd7daffd1ab21270f9658be8ed6912dbe130a22d1bb5a7ce260071474809f1"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "weekly_family_vote",
+        "raw_only"
+      ],
+      "eligible": 892,
+      "correct": 429,
+      "direct": 55,
+      "fallback": 837,
+      "matched_n": 892,
+      "matched_model": 429,
+      "matched_kalshi": 444,
+      "model_only": 195,
+      "market_only": 210,
+      "decision_sha256": "b3e2a301fc0bcf8a4939838f5d02e2eda70cba4bf2f090a36915e27a54b7385c"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "weekly_family_vote",
+        "calibrated_only"
+      ],
+      "eligible": 892,
+      "correct": 428,
+      "direct": 55,
+      "fallback": 837,
+      "matched_n": 892,
+      "matched_model": 428,
+      "matched_kalshi": 444,
+      "model_only": 195,
+      "market_only": 211,
+      "decision_sha256": "ed3d6ae17f73d7f5b4270bf9a2f94f1d718b640dc45bbc9f6c220ea03fb0aee6"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "last_eight_weeks_family_vote",
+        "all"
+      ],
+      "eligible": 892,
+      "correct": 429,
+      "direct": 55,
+      "fallback": 837,
+      "matched_n": 892,
+      "matched_model": 429,
+      "matched_kalshi": 444,
+      "model_only": 196,
+      "market_only": 211,
+      "decision_sha256": "a8cd7daffd1ab21270f9658be8ed6912dbe130a22d1bb5a7ce260071474809f1"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "last_eight_weeks_family_vote",
+        "raw_only"
+      ],
+      "eligible": 892,
+      "correct": 429,
+      "direct": 55,
+      "fallback": 837,
+      "matched_n": 892,
+      "matched_model": 429,
+      "matched_kalshi": 444,
+      "model_only": 195,
+      "market_only": 210,
+      "decision_sha256": "b3e2a301fc0bcf8a4939838f5d02e2eda70cba4bf2f090a36915e27a54b7385c"
+    },
+    {
+      "task": [
+        "total",
+        "observed",
+        "last_eight_weeks_family_vote",
+        "calibrated_only"
+      ],
+      "eligible": 892,
+      "correct": 428,
+      "direct": 55,
+      "fallback": 837,
+      "matched_n": 892,
+      "matched_model": 428,
+      "matched_kalshi": 444,
+      "model_only": 195,
+      "market_only": 211,
+      "decision_sha256": "ed3d6ae17f73d7f5b4270bf9a2f94f1d718b640dc45bbc9f6c220ea03fb0aee6"
+    }
+  ],
+  "bound_new_target_hashes": {
+    "2025/total/certified": 13,
+    "2025/total/observed": 13,
+    "2025/spread/certified": 8,
+    "2025/spread/observed": 8,
+    "2026/total/certified": 47,
+    "2026/total/observed": 47,
+    "2026/spread/certified": 37,
+    "2026/spread/observed": 37
+  },
+  "base_refits": 0
+}

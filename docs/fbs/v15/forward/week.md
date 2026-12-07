@@ -1,6 +1,6 @@
 # FBS picks · today and the next seven days
 
-Updated 2026-12-07T22:47:48.055828+00:00. All deadlines use Pacific time.
+Updated 2026-12-07T22:58:14.053378+00:00. All deadlines use Pacific time.
 
 | Date | Game | Market | Primary pick | Model probability | Buy ask | Quote (PT) | Issued (PT) | Team8 pick | T−15 (PT) | Status |
 |---|---|---|---|---:|---:|---|---|---|---|---|
@@ -15,4 +15,4 @@ Updated 2026-12-07T22:47:48.055828+00:00. All deadlines use Pacific time.
 | 2026-12-13 | No scheduled FBS game | | | | | | | | | |
 | 2026-12-14 | No scheduled FBS game | | | | | | | | | |
 
-[Issue clocks, primary and challenger picks](week.csv) · [Season validation](../current/README.md) · [All fixtures and future slots](../current/season.csv)
+[Issue clocks, primary and challenger picks](week.csv) · [Latest verified owner export](../owner-runs/README.md) · [Season validation](../current/README.md) · [All fixtures and future slots](../current/season.csv)

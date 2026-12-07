@@ -145,11 +145,15 @@ def load_board():
                 g["transfer_issued"] = max((i["team8_issued_utc"] for i in latest), key=instant)
 
     qualification = None
-    for path in sorted((BOARD / "research").glob("v*-qualification/validation-summary.json"),
-                       key=lambda p: int(p.parent.name.split("-")[0][1:]), reverse=True):
+    summaries = (path for path in (BOARD / "research").glob("v*/validation-summary.json")
+                 if re.fullmatch(r"v[0-9]+-(qualification|validation)", path.parent.name))
+    for path in sorted(summaries,
+                       key=lambda p: (int(p.parent.name.split("-")[0][1:]), p.parent.name.endswith("-qualification")),
+                       reverse=True):
         candidate = json.loads(path.read_bytes())
         if candidate["production_manifest"] == receipt["manifest_sha256"] and candidate["season"] == year:
             qualification = {**candidate, "owner_version":path.parent.name.split("-")[0].upper(),
+                             "display_label": "expanded source validation" if path.parent.name.endswith("-validation") else "qualification validation",
                              "report":path.parent.relative_to(BOARD).as_posix()+"/README.md"}
             break
 
@@ -193,7 +197,7 @@ def block(data,prefix):
             lines.append(f'- {m["kind"].title()} · {count_pct(m["correct"],m["graded"])}. Matched model {m["matched_model_correct"]}/{m["matched_n"]}, Kalshi {m["matched_market_correct"]}/{m["matched_n"]}.')
     qa = data.get("qualification")
     if qa:
-        lines += ["", f"**{qa['owner_version']} qualification validation** · [Qualification fixture ledger, scorecards and native proof]({prefix}{qa['report']})", "",
+        lines += ["", f"**{qa['owner_version']} {qa['display_label']}** · [Updated coverage, scorecards and native proof]({prefix}{qa['report']})", "",
                   "| Market | Fixed model | Matched model / Kalshi | Unresolved finals |", "|---|---:|---:|---:|"]
         for r in qa["metrics"]:
             if r["evidence_level"] == "observed":
@@ -216,7 +220,7 @@ def block(data,prefix):
                       f"On {r['season']} certified totals the score-distribution classifier got "
                       f"{r['matched_model_correct']}/{r['matched_n']} right. The matched Kalshi control got {r['kalshi_correct']}/{r['matched_n']} right. "
                       f"Independently issued grades for this classifier: {r['as_issued']}."]
-    lines+=["",f"[Held-week tests, uncertainty and transfer results]({prefix}research/v160/README.md) · [Live dashboard]({HOST}) · [Season scorecards]({prefix}current/README.md) · [Every fixture]({prefix}current/season.csv) · [Forward issues]({prefix}forward/week.csv) · [Proof and coverage gaps]({prefix}current/coverage-gaps.csv.gz)","<!-- /FBS_V15_VALIDATION -->"]
+    lines+=["",f"[Held-week tests, uncertainty and transfer results]({prefix}research/v160/README.md) · [Live dashboard]({HOST}) · [Latest verified owner export]({prefix}owner-runs/README.md) · [Season scorecards]({prefix}current/README.md) · [Every fixture]({prefix}current/season.csv) · [Forward issues]({prefix}forward/week.csv) · [Proof and coverage gaps]({prefix}current/coverage-gaps.csv.gz)","<!-- /FBS_V15_VALIDATION -->"]
     return "\n".join(lines)
 
 
