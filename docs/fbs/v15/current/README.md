@@ -1,6 +1,6 @@
 # FBS 2026 season · V15 validation
 
-Owner bounded qualification on the V158 production snapshot evidence as of 2026-12-07T02:04:48.014883+00:00. The schedule contains **949 fixtures**, including **901 completed**. The season includes postseason games played in January 2027.
+Owner qualification evidence as of 2026-12-07T02:12:35.722039+00:00. The schedule contains **949 fixtures**, including **901 completed**. The season includes postseason games played in January 2027.
 
 | Market / selection proof | Final | Selected | Unresolved | Fixed model correct–wrong | Accuracy (95% Wilson) | Model / Kalshi correct (matched games) | Model only / Kalshi only | Extra correct for 70% |
 |---|---:|---:|---:|---|---|---|---:|---:|

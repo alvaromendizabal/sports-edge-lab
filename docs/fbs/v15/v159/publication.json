@@ -1,0 +1,86 @@
+{
+  "owner": "FBS",
+  "mode": "qualification",
+  "qualified_as_of_utc": "2026-12-07T02:12:35.722039+00:00",
+  "manifest_sha256": "94dc9b58371ef191c4976ed436d6b68616a22447883a27243ee7d170e1303db2",
+  "board_sha256": "569cce345e2f8d2479800aa2936335dfeae2f93e651c380fc6706649aab67853",
+  "public_file_hashes": {
+    "README.md": {
+      "bytes": 3225,
+      "sha256": "03d8a14c7472311cdc63ce583215a79895e21de38d22429d8d4d8d6944d8e843"
+    },
+    "coverage-gaps.csv.gz": {
+      "bytes": 63362,
+      "sha256": "7159d8d2cf9bc1009cd7a336b6ff183550375e01540fe68ce0bc31e14f990e20"
+    },
+    "coverage.csv": {
+      "bytes": 850,
+      "sha256": "693e776c5b32d3106bfec14e532071533504d6268744bc12350027bde4d4b220"
+    },
+    "fbs-fcs-validation.csv": {
+      "bytes": 4284,
+      "sha256": "88451ab296f0de2150749e1d6d84dcf6c0e12abf4c8745cad4d025f7658835e5"
+    },
+    "historical-validation-weights.csv": {
+      "bytes": 3426,
+      "sha256": "014145e2fc2ededae8771d6445083321af66081f54fdb8146c087ded790b6363"
+    },
+    "next-seven-days.csv": {
+      "bytes": 1344,
+      "sha256": "a02bf1b765d6a1d22546c27ab29cb967d15b9589b4d7a610273d617bcfbb19b2"
+    },
+    "official-ncaa.csv": {
+      "bytes": 172915,
+      "sha256": "4e14059d2278b3c73b463c5a43cf3b2a860e79b9272f2aa3e6f5946f693a0a07"
+    },
+    "postseason-and-upcoming.csv": {
+      "bytes": 20534,
+      "sha256": "7486be91e2d72c9fc01f97f312de27d69633d8006011388101e3b3012a9e7fe2"
+    },
+    "rival-quote-gaps.csv.gz": {
+      "bytes": 99992,
+      "sha256": "11bc7fc4c1d693186e7d4aa88950eb55c08608e6a705cafceb7f57fc4b7a9054"
+    },
+    "schedule-sources.json": {
+      "bytes": 10703,
+      "sha256": "798679f399903cd56eedbaa4d10c9019ed14b3e9a46ac287225d9c00ce2dbfdd"
+    },
+    "season.csv": {
+      "bytes": 442558,
+      "sha256": "89df70c657c070cc3bb89601a28469c3c567f4d0899a02147011c05e7f370565"
+    },
+    "targets-and-picks.csv.gz": {
+      "bytes": 801982,
+      "sha256": "f2cac2710ae27925a09dce0336ddfa6505638e597b5465f26b6b8a9009f9d700"
+    },
+    "texas-tech-utah.json": {
+      "bytes": 44829,
+      "sha256": "ef7f2daa1e616bf303da84fb686e099da5d2bdb58a20f4ed2d85c2367287d50e"
+    },
+    "transfer-results.json": {
+      "bytes": 16650,
+      "sha256": "b659b4082426cf2c80cd5d039e43cf7a3532e4a69b31514432f7f7f3319f2ced"
+    },
+    "upcoming.md": {
+      "bytes": 1030,
+      "sha256": "67437a125f55225202c4a953384407928792500ec5adf126d5a1440d96ff83e6"
+    },
+    "validation-headlines.csv": {
+      "bytes": 38199,
+      "sha256": "77e4bd206fa2f81101c493e594cfa6410a08e6bac1b5a2f23a2da4f300539d64"
+    },
+    "validation-registration.json": {
+      "bytes": 4321,
+      "sha256": "b24decf1601e8fcf77588d31a8c54b7c014ba0dff011f05c5afad1995192d2e6"
+    },
+    "validation-scorecards.csv": {
+      "bytes": 136645,
+      "sha256": "4573ae178499d7530c3ff90b08ba766853e8ba50000b5f2eb984e11ce6076131"
+    },
+    "weekly-choices.csv": {
+      "bytes": 23022,
+      "sha256": "55da97cf172c5bebbc8d4e4327b27aa90a03e1217400c1f15054337aff42c8f7"
+    }
+  },
+  "validation_scope": "All 901 completed fixtures; contract-specific V15 model choices were retrospective."
+}

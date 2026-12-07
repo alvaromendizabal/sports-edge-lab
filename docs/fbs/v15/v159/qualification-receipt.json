@@ -1,0 +1,101 @@
+{
+  "actual_charge_usd": null,
+  "durable_source_files_restored": 3,
+  "guards": {
+    "cost_ceiling": {
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    "duplicate_qualification": {
+      "actual": 73,
+      "expected": 73,
+      "passed": true
+    },
+    "wall_ceiling": {
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    "worker_ceiling": {
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    "zero_wall_cost_guard": {
+      "actual": 75,
+      "expected": 75,
+      "passed": true
+    }
+  },
+  "latest_v158_manifest": "c23d549d69db8afbec05b727b25c20dc72fcd7f120762768e98df66958c9ec24",
+  "new_prior_only_fits": 12,
+  "private_member_count": 23,
+  "private_return_parts": [
+    {
+      "bytes": 11147023,
+      "order": 1,
+      "sha256": "077552479b54568939b3022b9dc50072b568fb10a3318811cffb1de5c1f19956"
+    }
+  ],
+  "production_main_started": false,
+  "public_bundle": {
+    "bytes": 1098959,
+    "sha256": "569cce345e2f8d2479800aa2936335dfeae2f93e651c380fc6706649aab67853"
+  },
+  "qualification_usage": [
+    {
+      "active_workers": 0,
+      "completed_fits": 24,
+      "elapsed_seconds": 61.466,
+      "estimated_compute_usd": 0.014632247677914824,
+      "max_admission": 4,
+      "run": "20261207T020944578075Z-7d3e31b5"
+    },
+    {
+      "active_workers": 0,
+      "completed_fits": 0,
+      "elapsed_seconds": 2.101,
+      "estimated_compute_usd": 0.0005001207862113571,
+      "max_admission": 2,
+      "run": "20261207T021136172685Z-427f5601"
+    },
+    {
+      "active_workers": 0,
+      "completed_fits": 48,
+      "elapsed_seconds": 60.292,
+      "estimated_compute_usd": 0.014352759782710113,
+      "max_admission": 4,
+      "run": "20261207T021139524733Z-5c42388b"
+    }
+  ],
+  "qualified_candidate_count": 53,
+  "qualified_utc": "2026-12-07T02:12:48.078420+00:00",
+  "reconstructed_predecessor_manifest": "c23d549d69db8afbec05b727b25c20dc72fcd7f120762768e98df66958c9ec24",
+  "release": {
+    "guard": "FBS_V159_LAUNCH_5d56d5e24b00.sh",
+    "guard_bytes": 2371,
+    "guard_sha256": "bce0d50e9e575a4ddca313436c06de93641d2ebf80eb2423a5736a17b822d7b3",
+    "pyz": "sports_edge_lab_fbs_v159_5d56d5e24b00.pyz",
+    "pyz_bytes": 114656,
+    "pyz_sha256": "5d56d5e24b007d5f27a78d18d132da19e492b17df1794c8de6b794b211bb4cfe"
+  },
+  "return_manifest": {
+    "bytes": 10522,
+    "sha256": "94dc9b58371ef191c4976ed436d6b68616a22447883a27243ee7d170e1303db2"
+  },
+  "schema": "FBS_V159_TRUE_OWNER_QUALIFICATION_R1",
+  "science_table_counts": {
+    "VALIDATION_HEADLINES.csv": 110,
+    "VALIDATION_SCORECARDS.csv": 564
+  },
+  "scope": "bounded qualification only",
+  "source_task_count": 2,
+  "status": "finished_verified",
+  "verified_positive_source_tasks": 2,
+  "verified_public_members": 19,
+  "verified_qualification_receipt": {
+    "bytes": 18435,
+    "sha256": "9175ee817b01fa777999bfd1140c9e0a01d3c446cb27e4788217dbf1554ebc41"
+  }
+}
