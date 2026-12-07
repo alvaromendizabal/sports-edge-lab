@@ -21,7 +21,7 @@ Select the contract with the highest lower payout at T−15. Each competition tr
 
 The highest observed held-out policies graded **132/190 winners, 105/191 spreads and 106/191 totals**, versus matched shorter-payout controls of 129, 99 and 101 correct. These are retrospective, selection-exposed comparisons, not independent prospective accuracy. The registered earlier-week policy graded fewer correct—122/190, 91/191 and 94/191—and remains reported. Market-wide proof covers 177 spreads and 174 totals.
 
-The separately frozen 15-game forward cohort has zero settled grades. Future grades require the exact fixture, cutoff, ticker and signed terms recorded before settlement; [its public receipt](tracks/nfl/current/research/v15-validation-191-20261206/forward-receipt.json) exposes aggregate coverage without the private contract map. [Rolling repaired board](tracks/nfl/current/research/v15-validation/README.md) · [Earlier December 6 validation edition](tracks/nfl/current/research/v15-validation-20261206/README.md)
+The separately frozen 15-game forward cohort has zero settled grades. Future grades require the exact fixture, cutoff, ticker and signed terms recorded before settlement; [its public receipt](tracks/nfl/current/research/v15-validation-191-20261206/forward-receipt.json) exposes aggregate coverage without the private contract map. [Rolling repaired board](tracks/nfl/current/research/v15-validation/validation.md) · [Earlier December 6 validation edition](tracks/nfl/current/research/v15-validation-20261206/README.md)
 <!-- /SHARED_V15_OWNER_PROTOCOL -->
 
 <!-- NBA_V15_CURRENT -->
