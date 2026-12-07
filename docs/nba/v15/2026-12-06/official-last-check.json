@@ -1,0 +1,79 @@
+{
+  "observed_utc": "2026-12-07T02:14:55.562329+00:00",
+  "official_census": {
+    "3": 333,
+    "2": 3,
+    "1": 895
+  },
+  "affected": {
+    "0022601209": {
+      "status_code": 2,
+      "score": "95-93",
+      "status_text": "Q4 4:43",
+      "official_box_retrieved_utc": "2026-12-07T02:14:50.296817+00:00",
+      "consensus_status_codes": [
+        2,
+        2,
+        2
+      ],
+      "box_sha256": "d1c715b9ffe00a833183e6b132fcc2b138a5bd105478146e9206c58e6c4a1ad5"
+    },
+    "0022601210": {
+      "status_code": 2,
+      "score": "111-111",
+      "status_text": "Q4 2:07",
+      "official_box_retrieved_utc": "2026-12-07T02:14:50.339859+00:00",
+      "consensus_status_codes": [
+        2,
+        2,
+        2
+      ],
+      "box_sha256": "c79e1384e613a482685d66cbbe0eb3dcb6643eb837471333b6d50beb130f46b1"
+    },
+    "0022601211": {
+      "status_code": 2,
+      "score": "5-9",
+      "status_text": "Q1 8:04",
+      "official_box_retrieved_utc": "2026-12-07T02:14:55.562329+00:00",
+      "consensus_status_codes": [
+        2,
+        1,
+        1
+      ],
+      "box_sha256": "b895e989c26775ea8948c25d55d5b0592370b7816702eed0f2089fb715f011ba"
+    }
+  },
+  "native_dates_unchanged": true,
+  "sources": {
+    "full": {
+      "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json",
+      "sha256": "318ee6d9fbea9346ddc0194cbaee5af037cf54d6fb610d023c07feeae9b5e612",
+      "retrieved_at_utc": "2026-12-07T02:14:51.194133+00:00",
+      "server_date": "Mon, 07 Dec 2026 02:14:50 GMT"
+    },
+    "day": {
+      "url": "https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json",
+      "sha256": "59be0c47c749e7050e3ccb7eb5711a425e50a76814d868b7567dbeb0b22ac3aa",
+      "retrieved_at_utc": "2026-12-07T02:14:50.586306+00:00",
+      "server_date": "Mon, 07 Dec 2026 02:14:50 GMT"
+    },
+    "0022601209": {
+      "url": "https://cdn.nba.com/static/json/liveData/boxscore/boxscore_0022601209.json",
+      "sha256": "d1c715b9ffe00a833183e6b132fcc2b138a5bd105478146e9206c58e6c4a1ad5",
+      "retrieved_at_utc": "2026-12-07T02:14:50.296817+00:00",
+      "server_date": "Mon, 07 Dec 2026 02:14:50 GMT"
+    },
+    "0022601210": {
+      "url": "https://cdn.nba.com/static/json/liveData/boxscore/boxscore_0022601210.json",
+      "sha256": "c79e1384e613a482685d66cbbe0eb3dcb6643eb837471333b6d50beb130f46b1",
+      "retrieved_at_utc": "2026-12-07T02:14:50.339859+00:00",
+      "server_date": "Mon, 07 Dec 2026 02:14:50 GMT"
+    },
+    "0022601211": {
+      "url": "https://cdn.nba.com/static/json/liveData/boxscore/boxscore_0022601211.json",
+      "sha256": "b895e989c26775ea8948c25d55d5b0592370b7816702eed0f2089fb715f011ba",
+      "retrieved_at_utc": "2026-12-07T02:14:55.562329+00:00",
+      "server_date": "Mon, 07 Dec 2026 02:14:55 GMT"
+    }
+  }
+}

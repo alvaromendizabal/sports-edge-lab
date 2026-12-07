@@ -8,17 +8,9 @@
 | Total · observed | 333 | 333 | 245 | 0 | 333 | 187 / 146 | 56.2% | 50.8%–61.4% | 187/333 | 47 |
 | Total · certified | 333 | 333 | 245 | 88 | 245 | 136 / 109 | 55.5% | 49.3%–61.6% | 136/245 | 36 |
 
-Official fixture snapshot **Dec 06, 06:07 PM PST**. The table shows the best observed registered policy on each matched, settled population. Choosing the leader on these 2026–27 outcomes makes its ranking exploratory. “Certified” means the complete native menu and competing prices or defensible bounds prove the chosen line ranks first. “Observed” means the highest verified pair. These populations overlap. Each row uses one common line for every policy. Additional wins use the fixed graded denominator.
+Official fixture snapshot **Dec 06, 06:14 PM PST**. The table shows the best observed registered policy on each matched, settled population. Choosing the leader on these 2026–27 outcomes makes its ranking exploratory. “Certified” means the complete native menu and competing prices or defensible bounds prove the chosen line ranks first. “Observed” means the highest verified pair. These populations overlap. Each row uses one common line for every policy. Additional wins use the fixed graded denominator.
 
 [Every completed game](completed-fixtures.csv) · [Full official season ledger](full-season-fixtures.csv) · [Today and the next seven days](upcoming.md) · [All due contract rows and missing quote tickers](due-contracts.csv.gz)
-
-## Native quote coverage
-
-The spread menus contained 10,989 contracts. 6,537 had two verified asks at T−15. The selected pair paid less than 1.86× on at least one side in 7 games.
-
-The total menus contained 9,657 contracts. 5,375 had two verified asks at T−15. The selected pair paid less than 1.86× on at least one side in 29 games.
-
-An independent event-level request checked all 390 remaining competitive tickers across 167 unresolved game/market combinations. It supplied no additional exact quote fields. [Independent audit](independent-checks.json) · [Minute-only and interval-bound counts](interval_diagnostics.json) · [Per-fixture proof receipts](interval_fixture_receipts.csv)
 
 ## Current-season comparisons
 
@@ -52,6 +44,7 @@ Utah Jazz at Memphis Grizzlies on October 21. The cutoff was 4:45 p.m. Pacific (
 
 The next scheduled named matchup reaches T−15 at **Dec 07, 03:45 PM PST**. Each market selects independently by maximizing its smaller gross payout, then the larger payout, then the ascending native ticker. NO wins an exact tie in the shorter-payout control. Cutoff prices come from native Kalshi quote evidence.
 
+[Cross-project paired tests](transfer.md)
 
 ## Original pre-tip declarations
 
@@ -61,4 +54,16 @@ Two Huber variants had timestamped pre-tip declarations that matched the V15 sel
 
 The normalized paired ask share shown for the market control is a quote-derived benchmark probability. The weekly file also gives the sport-only model probability where available. Each named upcoming fixture has a score outlook or its own explicit pending reason. The Cup slot with unassigned teams remains open.
 
-The seven previously highlighted V14 games were repriced from their saved distributions with the V15 selector. The shorter payout scored 4/7 and the repriced Huber CDF 2/7 on that previously selected subset. Miami’s native choice moved to −11.5. [Seven-game repricing](seven-game-repricing.csv)
+## Quote audit
+     
+All 333 finals had complete native contract listings. At the cutoff, 6,537 of 10,989 active spread contracts and 5,375 of 9,657 total contracts had both exact asks. Every fixture supplied an observed pair. Seven selected spreads and 29 selected totals fell below 1.86× on at least one side. The V15 uncapped selector kept all of them.
+     
+The independent event-level minute endpoint supplied no additional quote fields on the 390 remaining competitive tickers. The certified populations include 247 spreads and 233 totals that gained certification through native bid/ask bounds on rivals. [Independent check](independent-checks.json) · [Minute-only comparison](interval_diagnostics.json) · [Per-fixture receipts](interval_fixture_receipts.csv)
+
+The seven games highlighted under V14 were repriced using the V15 selector. The shorter payout scored 4/7 and the saved Huber CDF 2/7 on that previously selected subset. Miami moved to −11.5. [Seven-game repricing](seven-game-repricing.csv)
+
+[Pace, lineup publication clocks and calibration comparisons](v15_sport_diagnostics.md) · [Pregame conditional picks](forward/conditional-forecasts.csv) · [Candidate coverage](forward/coverage.csv)
+
+[Latest official schedule, daily scoreboard and three individual game clocks](official-last-check.json)
+
+At 6:17 p.m. Pacific on December 6, a separately registered empirical score distribution issued conditional side probabilities on all 416 listed contracts. It combines each team’s last ten available paired scores with the earlier league score distribution, centered at the matchup projection. These prospective forecasts have no settled validation record yet. [All 416 probabilities and named sides](forward/prospective-score-law-probabilities.csv) · [Registered method and issue limits](forward/supplemental-probability-method.json)

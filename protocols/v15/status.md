@@ -7,6 +7,7 @@ Across 333 completed games, the shorter native payout scored **221/333 outright,
 
 [All scores](../../docs/nba/v15/2026-12-06/README.md) · [Next-seven-day board](../../docs/nba/v15/2026-12-06/upcoming.md) · [NBA receiving trials](../../docs/nba/v15/2026-12-06/transfer.md)
 <!-- /NBA_V15_CURRENT -->
+
 ## NCAA basketball · 2026–27 validation and picks
 
 [Shared scorecard](../../docs/ncaa/v15/current/README.md) · [Men’s winners, spreads, totals and daily boards](../../docs/ncaa/v15/current/ncaam/README.md) · [Women’s winners, spreads, totals and daily boards](../../docs/ncaa/v15/current/ncaaw/README.md) · [Historical validation](../../docs/ncaa/v15/current/historical.md)

@@ -14,7 +14,7 @@
 | 2026-12-06 | Washington Wizards at New York Knicks | Dec 06, 02:45 PM PST | New York Knicks 77.2% | Washington Wizards +9.5 51.0% | Over 216.5 50.5% | 9.7 / 222.9 | final |
 | 2026-12-06 | Los Angeles Clippers at Minnesota Timberwolves | Dec 06, 03:45 PM PST | Minnesota Timberwolves 66.3% | Los Angeles Clippers +5.5 50.0% | Under 219.5 52.5% | 6.0 / 218.0 | live |
 | 2026-12-06 | Los Angeles Lakers at Oklahoma City Thunder | Dec 06, 03:45 PM PST | Oklahoma City Thunder 51.5% | Los Angeles Lakers +1.5 50.5% | Under 223.5 51.5% | 0.1 / 226.7 | live |
-| 2026-12-06 | Sacramento Kings at Denver Nuggets | Dec 06, 05:45 PM PST | Denver Nuggets 87.1% | Denver Nuggets -14.5 50.5% | Under 232.5 52.5% | 8.8 / 221.0 | scheduled |
+| 2026-12-06 | Sacramento Kings at Denver Nuggets | Dec 06, 05:45 PM PST | Denver Nuggets 87.1% | Denver Nuggets -14.5 50.5% | Under 232.5 52.5% | 8.8 / 221.0 | live |
 
 ## Next seven days · Monday through Sunday
 
@@ -56,3 +56,9 @@
 | 2026-12-13 | New Orleans Pelicans at Sacramento Kings | Dec 13, 05:45 PM PST | New Orleans Pelicans 58.8% | Pending T−15 | Pending T−15 | -3.6 / 224.0 | scheduled |
 
 The rolling seven-date window is December 6–12. The following calendar week is December 7–13. December 9 has no currently scheduled fixture. The unassigned NBA Cup slot stays visible until the league confirms the matchup and tip.
+
+## Issued picks conditional on the selected ticker
+     
+At 6:14 p.m. Pacific on December 6, the owner prepared 532 candidate-specific picks across 416 already listed native contracts, covering 22 fixtures. Six of those games already had both spread and total menus. The file gives the precise side if that ticker is selected at T−15, the model, its input clock, and a probability wherever the original recipe supplied one. Point-only forecasts retain that label. The actual selected line and quote remain pending until each deadline. [All conditional picks](forward/conditional-forecasts.csv) · [Coverage by game](forward/coverage.csv)
+
+At 6:17 p.m. Pacific on December 6, a separately registered empirical score distribution issued conditional side probabilities on all 416 listed contracts. It combines each team’s last ten available paired scores with the earlier league score distribution, centered at the matchup projection. These prospective forecasts have no settled validation record yet. [All 416 probabilities and named sides](forward/prospective-score-law-probabilities.csv) · [Registered method and issue limits](forward/supplemental-probability-method.json)

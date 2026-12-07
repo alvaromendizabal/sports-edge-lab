@@ -1,0 +1,113 @@
+market,recipe,family,qualified_named_features,examples,tested_incremental_effect_v15
+margin,2901b1f4,possessions_and_efficiency,27,box_w10_away_blocks_per_possession; box_w10_away_possession_proxy; box_w10_away_steals_per_possession,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,2901b1f4,shot_quality_proxies_and_four_factors,75,box_w10_away_efg; box_w10_away_free_throw_rate; box_w10_away_opp_efg,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,2901b1f4,rotation_and_minutes,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,2901b1f4,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,2901b1f4,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,2901b1f4,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,2901b1f4,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,2901b1f4,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,31ad878c,possessions_and_efficiency,31,b106_away_opponent_adjusted_allowance; b106_away_opponent_adjusted_scoring; b106_home_opponent_adjusted_allowance,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,31ad878c,shot_quality_proxies_and_four_factors,89,b106_away_event_shot_completion_proxy_w1; b106_away_event_shot_completion_proxy_w10; b106_away_event_shot_completion_proxy_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,31ad878c,rotation_and_minutes,42,b106_away_player_bench_minutes_share_w1; b106_away_player_bench_minutes_share_w10; b106_away_player_bench_minutes_share_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,31ad878c,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,31ad878c,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,31ad878c,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,31ad878c,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,31ad878c,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,c69b9a46,possessions_and_efficiency,31,b106_away_opponent_adjusted_allowance; b106_away_opponent_adjusted_scoring; b106_home_opponent_adjusted_allowance,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,c69b9a46,shot_quality_proxies_and_four_factors,89,b106_away_event_shot_completion_proxy_w1; b106_away_event_shot_completion_proxy_w10; b106_away_event_shot_completion_proxy_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,c69b9a46,rotation_and_minutes,42,b106_away_player_bench_minutes_share_w1; b106_away_player_bench_minutes_share_w10; b106_away_player_bench_minutes_share_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,c69b9a46,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,c69b9a46,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,c69b9a46,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,c69b9a46,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,c69b9a46,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,b6789cd8,possessions_and_efficiency,31,b106_away_opponent_adjusted_allowance; b106_away_opponent_adjusted_scoring; b106_home_opponent_adjusted_allowance,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,b6789cd8,shot_quality_proxies_and_four_factors,89,b106_away_event_shot_completion_proxy_w1; b106_away_event_shot_completion_proxy_w10; b106_away_event_shot_completion_proxy_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,b6789cd8,rotation_and_minutes,42,b106_away_player_bench_minutes_share_w1; b106_away_player_bench_minutes_share_w10; b106_away_player_bench_minutes_share_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,b6789cd8,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,b6789cd8,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,b6789cd8,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,b6789cd8,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,b6789cd8,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,1e8ed1d5,possessions_and_efficiency,31,b106_away_opponent_adjusted_allowance; b106_away_opponent_adjusted_scoring; b106_home_opponent_adjusted_allowance,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,1e8ed1d5,shot_quality_proxies_and_four_factors,89,b106_away_event_shot_completion_proxy_w1; b106_away_event_shot_completion_proxy_w10; b106_away_event_shot_completion_proxy_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,1e8ed1d5,rotation_and_minutes,42,b106_away_player_bench_minutes_share_w1; b106_away_player_bench_minutes_share_w10; b106_away_player_bench_minutes_share_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,1e8ed1d5,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,1e8ed1d5,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,1e8ed1d5,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,1e8ed1d5,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,1e8ed1d5,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,ef7f9210,possessions_and_efficiency,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,ef7f9210,shot_quality_proxies_and_four_factors,2,box_w20_efg_matchup_diff; v10_signed_log1p__box_w20_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,ef7f9210,rotation_and_minutes,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,ef7f9210,matchup,2,box_w20_efg_matchup_diff; v10_signed_log1p__box_w20_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,ef7f9210,game_density_proxies,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,ef7f9210,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,ef7f9210,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,ef7f9210,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,e75c9cb1,possessions_and_efficiency,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,e75c9cb1,shot_quality_proxies_and_four_factors,2,box_w20_efg_matchup_diff; v10_signed_log1p__box_w20_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,e75c9cb1,rotation_and_minutes,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,e75c9cb1,matchup,2,box_w20_efg_matchup_diff; v10_signed_log1p__box_w20_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,e75c9cb1,game_density_proxies,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,e75c9cb1,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,e75c9cb1,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,e75c9cb1,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,efc30b46,possessions_and_efficiency,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,efc30b46,shot_quality_proxies_and_four_factors,2,box_w20_efg_matchup_diff; v10_signed_log1p__box_w20_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,efc30b46,rotation_and_minutes,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,efc30b46,matchup,2,box_w20_efg_matchup_diff; v10_signed_log1p__box_w20_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,efc30b46,game_density_proxies,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,efc30b46,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,efc30b46,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+margin,efc30b46,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7c602629,possessions_and_efficiency,27,box_w10_away_blocks_per_possession; box_w10_away_possession_proxy; box_w10_away_steals_per_possession,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7c602629,shot_quality_proxies_and_four_factors,75,box_w10_away_efg; box_w10_away_free_throw_rate; box_w10_away_opp_efg,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7c602629,rotation_and_minutes,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7c602629,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7c602629,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7c602629,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7c602629,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7c602629,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,032791ab,possessions_and_efficiency,27,box_w10_away_blocks_per_possession; box_w10_away_possession_proxy; box_w10_away_steals_per_possession,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,032791ab,shot_quality_proxies_and_four_factors,75,box_w10_away_efg; box_w10_away_free_throw_rate; box_w10_away_opp_efg,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,032791ab,rotation_and_minutes,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,032791ab,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,032791ab,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,032791ab,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,032791ab,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,032791ab,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,33e7c00f,possessions_and_efficiency,27,box_w10_away_blocks_per_possession; box_w10_away_possession_proxy; box_w10_away_steals_per_possession,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,33e7c00f,shot_quality_proxies_and_four_factors,75,box_w10_away_efg; box_w10_away_free_throw_rate; box_w10_away_opp_efg,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,33e7c00f,rotation_and_minutes,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,33e7c00f,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,33e7c00f,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,33e7c00f,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,33e7c00f,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,33e7c00f,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,6f65d7a8,possessions_and_efficiency,27,box_w10_away_blocks_per_possession; box_w10_away_possession_proxy; box_w10_away_steals_per_possession,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,6f65d7a8,shot_quality_proxies_and_four_factors,75,box_w10_away_efg; box_w10_away_free_throw_rate; box_w10_away_opp_efg,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,6f65d7a8,rotation_and_minutes,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,6f65d7a8,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,6f65d7a8,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,6f65d7a8,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,6f65d7a8,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,6f65d7a8,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,de454da2,possessions_and_efficiency,31,b106_away_opponent_adjusted_allowance; b106_away_opponent_adjusted_scoring; b106_home_opponent_adjusted_allowance,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,de454da2,shot_quality_proxies_and_four_factors,89,b106_away_event_shot_completion_proxy_w1; b106_away_event_shot_completion_proxy_w10; b106_away_event_shot_completion_proxy_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,de454da2,rotation_and_minutes,42,b106_away_player_bench_minutes_share_w1; b106_away_player_bench_minutes_share_w10; b106_away_player_bench_minutes_share_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,de454da2,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,de454da2,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,de454da2,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,de454da2,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,de454da2,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7ecb864f,possessions_and_efficiency,31,b106_away_opponent_adjusted_allowance; b106_away_opponent_adjusted_scoring; b106_home_opponent_adjusted_allowance,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7ecb864f,shot_quality_proxies_and_four_factors,89,b106_away_event_shot_completion_proxy_w1; b106_away_event_shot_completion_proxy_w10; b106_away_event_shot_completion_proxy_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7ecb864f,rotation_and_minutes,42,b106_away_player_bench_minutes_share_w1; b106_away_player_bench_minutes_share_w10; b106_away_player_bench_minutes_share_w2,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7ecb864f,matchup,3,box_w10_efg_matchup_diff; box_w20_efg_matchup_diff; box_w5_efg_matchup_diff,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7ecb864f,game_density_proxies,12,bb_away_days_since_last_qualified_start; bb_away_qualified_games_in_14d; bb_away_qualified_games_in_3d,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7ecb864f,injury_or_verified_starting_lineup,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7ecb864f,explicit_travel_distance_and_direction,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
+total,7ecb864f,explicit_back_to_back,0,,unavailable; no otherwise-identical single-family ablation registered in this replay
