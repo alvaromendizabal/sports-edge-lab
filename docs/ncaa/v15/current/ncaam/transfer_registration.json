@@ -1,0 +1,11 @@
+{
+  "policy_id": "NCAAM_V15_TRANSFER_EMPIRICAL_TEAM_TOTAL_TAIL_S5",
+  "origin": "Women's basketball sparse-program pooling and empirical scoring-tail evaluation",
+  "recipient": "NCAA Division I men; use men's scored games exclusively",
+  "registered_before": "reading the outcome performance of this challenger",
+  "universe": "All 2026–27 completed native selected men's T−15 total pairs with verified settlements",
+  "training": "Use each earlier men's score whose authenticated time of availability precedes the test fixture cutoff. Include no target-game row. Each team's most recent eight eligible match totals receive unit weight; smooth with five league-prior pseudo-games whose over probability is the league empirical strict tail. Average the two independently smoothed team probabilities. Require at least one prior game per team and 24 league observations for direct inference, else use shorter-payout native market with NO on ties. At an exact 0.5 model tie use NO. Include overtime.",
+  "comparisons": ["separate certified and best-observed rows","direct-only and registered complete fallback policy versus native shorter-payout control on identical rows","winner and spread unchanged"],
+  "selection": "Finite current-season selection-exposed evaluation with one fixed challenger here. No fitted 2024–25/2025–26 winner claimed.",
+  "lineup_trial": "NBA lineup-time transfer requires source-authenticated, player-specific status/lineup observations published before the actual men's T−15 cutoff and a saved men's lineup forecast or previously trained local mapping; record blocked without either."
+}

@@ -1,3 +1,11 @@
+<!-- NCAA_V15_CURRENT -->
+## NCAA basketball · 2026–27 validation and picks
+
+[Shared scorecard](docs/ncaa/v15/current/README.md) · [Men’s winners, spreads, totals and daily boards](docs/ncaa/v15/current/ncaam/README.md) · [Women’s winners, spreads, totals and daily boards](docs/ncaa/v15/current/ncaaw/README.md) · [Historical validation](docs/ncaa/v15/current/historical.md)
+
+The December 6 V15 return covers 6,085 announced men’s fixtures and 5,785 women’s fixtures. Each competition reports saved pregame forecasts, chronological validation, shorter-payout controls and source gaps. Each market retains its own denominator and original issue clocks.
+<!-- /NCAA_V15_CURRENT -->
+
 <!-- FBS_V15_VALIDATION -->
 **FBS 2026 validation and picks** · [Season and matched Kalshi results](docs/fbs/v15/current/README.md) · [All fixtures](docs/fbs/v15/current/season.csv) · [Today and next seven days](docs/fbs/v15/current/upcoming.md)
 <!-- /FBS_V15_VALIDATION -->
@@ -13,11 +21,11 @@ The dated boards below retain their original targets and results while their own
 <!-- /SHARED_V15_OWNER_PROTOCOL -->
 
 <!-- NCAA_V14_CURRENT -->
-## NCAA Division I basketball · 2026–27 season results and picks
+## Archived V14 NCAA season scorecard · December 6, 2026
 
 **[Winner, spread and totals scorecard](docs/ncaa/v14/current/README.md)** · **[Today and the next seven days](docs/ncaa/v14/current/upcoming.md)** · [Men’s data](docs/ncaa/v14/current/ncaam/README.md) · [Women’s data](docs/ncaa/v14/current/ncaaw/README.md)
 
-The active spread target is the full-game Kalshi line selected at T−15, with both gross payouts at least 1.86. The season scorecard separates original issues, saved forecasts, retrospective replays and unresolved fixtures.
+The V14 spread target was the full-game Kalshi line selected at T−15, with both gross payouts at least 1.86. The season scorecard separates original issues, saved forecasts, retrospective replays and unresolved fixtures.
 
 **December 6 season-to-date replay.** Men’s saved models graded 939/1,271 outright winners, 2/3 exact V14 spreads and 628/1,252 totals at the listed central native threshold. Women’s saved models graded 1,009/1,276 outright winners and 762/1,267 listed central totals. Exact V14 spread accuracy is unavailable with zero verified eligible games.
 <!-- /NCAA_V14_CURRENT -->

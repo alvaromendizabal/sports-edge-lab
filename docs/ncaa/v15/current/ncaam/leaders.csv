@@ -1,0 +1,61 @@
+cohort,market,family,policy,correct,wrong,graded,accuracy,control_correct,matched,model_only,control_only,fixed_n_gap,members_considered,tie_break,registry
+matched common decisions,spread_certified,saved trained model,timely_saved_points,49,38,87,0.563218,48,87,17,16,12,1,stable policy id,current-season selection-exposed
+matched common decisions,spread_certified,sport only,earlier_date_score_shrink10,53,34,87,0.609195,48,87,25,20,8,3,stable policy id,current-season selection-exposed
+matched common decisions,spread_certified,market only,T15_shorter_native,48,39,87,0.551724,48,87,0,0,13,1,stable policy id,current-season selection-exposed
+matched common decisions,spread_certified,sport plus market,score5_plus_market_close,51,36,87,0.586207,48,87,19,16,10,1,stable policy id,current-season selection-exposed
+matched common decisions,spread_certified,registered fallback and hybrids,score5_else_market,53,34,87,0.609195,48,87,24,19,8,3,stable policy id,current-season selection-exposed
+matched common decisions,spread_certified,unrestricted,earlier_date_score_shrink10,53,34,87,0.609195,48,87,25,20,8,9,stable policy id,current-season selection-exposed
+matched common decisions,spread_observed,saved trained model,timely_saved_points,74,54,128,0.578125,72,128,25,23,16,1,stable policy id,current-season selection-exposed
+matched common decisions,spread_observed,sport only,earlier_date_score_shrink10,74,54,128,0.578125,72,128,34,32,16,3,stable policy id,current-season selection-exposed
+matched common decisions,spread_observed,market only,T15_shorter_native,72,56,128,0.5625,72,128,0,0,18,1,stable policy id,current-season selection-exposed
+matched common decisions,spread_observed,sport plus market,score5_plus_market_close,73,55,128,0.570312,72,128,28,27,17,1,stable policy id,current-season selection-exposed
+matched common decisions,spread_observed,registered fallback and hybrids,issued_else_market,74,54,128,0.578125,72,128,25,23,16,3,stable policy id,current-season selection-exposed
+matched common decisions,spread_observed,unrestricted,earlier_date_score_shrink10,74,54,128,0.578125,72,128,34,32,16,9,stable policy id,current-season selection-exposed
+matched common decisions,total_certified,saved trained model,timely_saved_points,1,1,2,0.5,1,2,1,1,1,1,stable policy id,current-season selection-exposed
+matched common decisions,total_certified,sport only,earlier_date_score_shrink10,1,1,2,0.5,1,2,1,1,1,3,stable policy id,current-season selection-exposed
+matched common decisions,total_certified,market only,T15_shorter_native,1,1,2,0.5,1,2,0,0,1,1,stable policy id,current-season selection-exposed
+matched common decisions,total_certified,sport plus market,score5_plus_market_close,1,1,2,0.5,1,2,1,1,1,1,stable policy id,current-season selection-exposed
+matched common decisions,total_certified,registered fallback and hybrids,issued_else_market,1,1,2,0.5,1,2,1,1,1,3,stable policy id,current-season selection-exposed
+matched common decisions,total_certified,unrestricted,T15_shorter_native,1,1,2,0.5,1,2,0,0,1,9,stable policy id,current-season selection-exposed
+matched common decisions,total_observed,saved trained model,timely_saved_points,54,75,129,0.418605,68,129,24,38,37,1,stable policy id,current-season selection-exposed
+matched common decisions,total_observed,sport only,earlier_date_score_shrink10,65,64,129,0.503876,68,129,25,28,26,3,stable policy id,current-season selection-exposed
+matched common decisions,total_observed,market only,T15_shorter_native,68,61,129,0.527132,68,129,0,0,23,1,stable policy id,current-season selection-exposed
+matched common decisions,total_observed,sport plus market,score5_plus_market_close,62,67,129,0.48062,68,129,16,22,29,1,stable policy id,current-season selection-exposed
+matched common decisions,total_observed,registered fallback and hybrids,score5_else_market,63,66,129,0.488372,68,129,23,28,28,3,stable policy id,current-season selection-exposed
+matched common decisions,total_observed,unrestricted,T15_shorter_native,68,61,129,0.527132,68,129,0,0,23,9,stable policy id,current-season selection-exposed
+matched common decisions,winner_verified,saved trained model,timely_saved_points,68,34,102,0.666667,74,102,6,12,4,1,stable policy id,current-season selection-exposed
+matched common decisions,winner_verified,sport only,earlier_date_score_shrink2,68,34,102,0.666667,74,102,8,14,4,3,stable policy id,current-season selection-exposed
+matched common decisions,winner_verified,market only,T15_shorter_native,74,28,102,0.72549,74,102,0,0,0,1,stable policy id,current-season selection-exposed
+matched common decisions,winner_verified,sport plus market,score5_plus_market_close,68,34,102,0.666667,74,102,8,14,4,1,stable policy id,current-season selection-exposed
+matched common decisions,winner_verified,registered fallback and hybrids,issued_else_market,68,34,102,0.666667,74,102,6,12,4,3,stable policy id,current-season selection-exposed
+matched common decisions,winner_verified,unrestricted,T15_shorter_native,74,28,102,0.72549,74,102,0,0,0,9,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_certified,saved trained model,unavailable,,,,,,,,,,0,,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_certified,sport only,earlier_date_score_shrink5,84,78,162,0.518519,84,162,36,36,30,3,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_certified,market only,T15_shorter_native,84,78,162,0.518519,84,162,0,0,30,1,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_certified,sport plus market,score5_plus_market_close,83,79,162,0.512346,84,162,30,31,31,1,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_certified,registered fallback and hybrids,issued_else_market,85,77,162,0.524691,84,162,17,16,29,3,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_certified,unrestricted,issued_else_market,85,77,162,0.524691,84,162,17,16,29,8,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_observed,saved trained model,unavailable,,,,,,,,,,0,,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_observed,sport only,earlier_date_score_shrink2,156,144,300,0.52,161,300,71,76,54,3,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_observed,market only,T15_shorter_native,161,139,300,0.536667,161,300,0,0,49,1,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_observed,sport plus market,score5_plus_market_close,155,145,300,0.516667,161,300,58,64,55,1,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_observed,registered fallback and hybrids,issued_else_market,163,137,300,0.543333,161,300,25,23,47,3,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,spread_observed,unrestricted,issued_else_market,163,137,300,0.543333,161,300,25,23,47,8,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,total_certified,saved trained model,unavailable,,,,,,,,,,0,,current-season selection-exposed
+whole eligible target; only complete policies can win,total_certified,sport only,earlier_date_score_shrink2,10,10,20,0.5,10,20,5,5,4,3,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,total_certified,market only,T15_shorter_native,10,10,20,0.5,10,20,0,0,4,1,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,total_certified,sport plus market,score5_plus_market_close,7,13,20,0.35,10,20,2,5,7,1,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,total_certified,registered fallback and hybrids,issued_else_market,10,10,20,0.5,10,20,1,1,4,3,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,total_certified,unrestricted,reverse_score5_total_else_market,11,9,20,0.55,10,20,6,5,3,8,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,total_observed,saved trained model,unavailable,,,,,,,,,,0,,current-season selection-exposed
+whole eligible target; only complete policies can win,total_observed,sport only,earlier_date_score_shrink5,574,488,1062,0.54049,596,1062,208,230,170,3,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,total_observed,market only,T15_shorter_native,596,466,1062,0.561205,596,1062,0,0,148,1,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,total_observed,sport plus market,score5_plus_market_close,575,487,1062,0.541431,596,1062,154,175,169,1,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,total_observed,registered fallback and hybrids,issued_else_market,582,480,1062,0.548023,596,1062,24,38,162,3,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,total_observed,unrestricted,T15_shorter_native,596,466,1062,0.561205,596,1062,0,0,148,8,stable policy id,current-season selection-exposed
+whole eligible target; only complete policies can win,winner_verified,saved trained model,unavailable,,,,,,,,,,0,,current-season selection-exposed
+whole eligible target; only complete policies can win,winner_verified,sport only,unavailable,,,,,,,,,,0,,current-season selection-exposed
+whole eligible target; only complete policies can win,winner_verified,market only,unavailable,,,,,,,,,,0,,current-season selection-exposed
+whole eligible target; only complete policies can win,winner_verified,sport plus market,unavailable,,,,,,,,,,0,,current-season selection-exposed
+whole eligible target; only complete policies can win,winner_verified,registered fallback and hybrids,unavailable,,,,,,,,,,0,,current-season selection-exposed
+whole eligible target; only complete policies can win,winner_verified,unrestricted,unavailable,,,,,,,,,,0,,current-season selection-exposed
