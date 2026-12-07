@@ -1,4 +1,8 @@
-# NFL owner report snapshot
+# Current NFL owner results
+
+[Current V15 scorecard](../v15-validation-191-20261206/README.md) · [Weekly picks](../v15-validation-191-20261206/weekly-picks.md) · [Full season and missing games](../v15-validation-191-20261206/season-fixtures.csv)
+
+## Archived V14 owner report snapshot
 
 T−15 is scheduled kickoff minus exactly 900 seconds. Winner markets have no payout filter; spreads and totals require both gross reciprocal-ask payouts ≥1.86, without an upper cap.
 
