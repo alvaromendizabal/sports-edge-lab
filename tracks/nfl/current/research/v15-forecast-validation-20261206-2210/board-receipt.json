@@ -1,0 +1,67 @@
+{
+  "competition": "NFL",
+  "calendar_window_pacific": [
+    "2026-12-06",
+    "2026-12-13"
+  ],
+  "official_schedule": [
+    {
+      "week": 13,
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "source_sha256": "32f4962a91c2ee71ef45c95f559268008b9857948cff6f04e0cf67ad3f31462d",
+      "retrieved_utc": "2026-12-07T06:08:29.865523+00:00"
+    },
+    {
+      "week": 14,
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-14",
+      "source_sha256": "11e31a3b026751a60bdd9f5f389f7c18c20874ee94d687b5feb9cdbc15ed57af",
+      "retrieved_utc": "2026-12-07T06:08:34.033491+00:00"
+    }
+  ],
+  "native_catalogs_completed_utc": "2026-12-07T06:08:50.564391+00:00",
+  "http_requests_for_preview": 3,
+  "named_sides_in_window": 81,
+  "issue_counts": {
+    "retrospective side replay": 33,
+    "late pregame issue": 3,
+    "early preview": 45
+  },
+  "fixture_counts": {
+    "COMPLETED": 192,
+    "SCHEDULED": 80
+  },
+  "unresolved_final_proof_by_market": {
+    "winner": 0,
+    "spread": 14,
+    "total": 17
+  },
+  "private_source_table_sha256": {
+    "weekly-picks.csv": "7b197cf5a559aa562091787de391549f2da513d2b4c96e3e4526b59ed0107807",
+    "season-fixtures.csv": "794e6126ceb0c4bbf77f4645dfc8a7c221cf40d4da7991c64ed9505062eb8c2b",
+    "missing-games.csv": "141a8cda85896d765cabb88a606b6de80f522b7ff1a25dc76218391b9472e511"
+  },
+  "published_tables_sha256": {
+    "weekly-picks.csv": "5d019b5f199715b6cc6f9b8d194572c94831f52f3527b49ef1fa0fad6e29a455",
+    "sunday-pick-grades.csv": "f1fea81aac5de3c825be78cef2bce08aa1830786615d827049378bc3a6d00121",
+    "sunday-matched.csv": "f93c4f68218b928d7c9d49c4b69ffd28dfaf995d6fdcc983376ee6283e774cd0",
+    "season-fixtures.csv": "5699553332864670dc25f98f4b4c815f006441e779c49caf4a880767b423e5bf",
+    "missing-games.csv": "22bff3887fbd063e4ca99517bc32c3fe10fe75c90692f8ae34f926226d229b72"
+  },
+  "price_display": "Selected two-sided gross payouts rounded to two decimals for presentation. The selector used both unrounded native asks.",
+  "source_edition": "2026-12-06 22:08 Pacific native previews, 192 finals",
+  "previous_verified_sunday_board_utc": "2026-12-07T05:33:40.294667+00:00",
+  "changed_from_previous_board": [
+    {
+      "game_id": "2026_14_NO_CAR",
+      "market": "total",
+      "old_ticker": "KXNFLTOTAL-26DEC13NOCAR-46",
+      "old_pick": "Over 45.5",
+      "current_ticker": "KXNFLTOTAL-26DEC13NOCAR-47",
+      "current_pick": "Over 46.5",
+      "model_probability": "60.0%",
+      "source_utc": "2026-12-07T06:08:50.551466+00:00"
+    }
+  ],
+  "native_price_pairs_changed_in_window": 15,
+  "native_price_pairs_changed_additional_date": 1
+}

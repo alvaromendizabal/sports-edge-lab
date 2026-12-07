@@ -1,9 +1,9 @@
 <!-- NFL_V14_CURRENT -->
-## NFL · 2026 Kalshi validation and upcoming picks
+## NFL · December 6 validation and picks
 
-Through 192 finals on December 6, the best observed held-out records are **132/191 winners, 106/192 spreads and 107/192 totals**. Kalshi scored 129/191, 99/192 and 101/192 on the same contracts. The spread and total lines were proven best across the full menu in 178 and 175 games. No policy has established a prospective 70% spread or total record.
+Across 192 finals, the observed leaders scored **132/191 winners, 106/192 spreads and 107/192 totals**. Kalshi scored 129, 99 and 101 on the same contracts. Fourteen spread menus and seventeen total menus have unresolved competitors. The 10:15 p.m. production return added 13 historical grades. The next 15 games have early picks from both the season leaders and the saved score distribution.
 
-[Validation and paired comparisons](research/v15-validation-192-20261206/README.md) · [All games and coverage](research/v15-validation-192-20261206/season-fixtures.csv) · [Weekly picks and deadlines](research/v15-validation-192-20261206/weekly-picks.md) · [Prior 191-final report](research/v15-validation-191-20261206/README.md)
+[Validation against Kalshi](research/v15-forecast-validation-20261206-2210/README.md) · [Season leaders’ upcoming picks](research/v15-forecast-validation-20261206-2210/leader-previews.md) · [All games this week](research/v15-forecast-validation-20261206-2210/weekly-picks.md) · [Full fixture ledger](research/v15-forecast-validation-20261206-2210/season-fixtures.csv)
 <!-- END_NFL_V14_CURRENT -->
 
 ## Earlier releases

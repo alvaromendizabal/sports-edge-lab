@@ -1,0 +1,13 @@
+market,sample,correct,wrong,graded,kalshi_correct,both_correct,model_only,kalshi_only
+winner,all observed,7,5,12,7,7,0,0
+winner,all menu certified,7,5,12,7,7,0,0
+winner,retrospective side replay,7,4,11,7,7,0,0
+winner,late pregame issue,0,1,1,0,0,0,0
+spread,all observed,3,9,12,3,1,2,2
+spread,all menu certified,3,8,11,2,1,2,1
+spread,retrospective side replay,3,8,11,3,1,2,2
+spread,late pregame issue,0,1,1,0,0,0,0
+total,all observed,7,5,12,8,4,3,4
+total,all menu certified,6,5,11,7,3,3,4
+total,retrospective side replay,7,4,11,8,4,3,4
+total,late pregame issue,0,1,1,0,0,0,0
