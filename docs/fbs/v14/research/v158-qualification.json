@@ -1,0 +1,80 @@
+{
+  "schema": "fbs.public.v158.bounded-qualification.1",
+  "revision": "V14_T15_MIN186_UNCAPPED_R1",
+  "mode": "qualification",
+  "scientific_status": "VERIFIED_PARTIAL_RESUMABLE",
+  "date_utc": "2026-12-07T00:22:40.004942+00:00",
+  "owner_main_launched": false,
+  "public_season_as_of_utc": "2026-12-07T00:22:29.974124+00:00",
+  "qualified_executable_sha256": "60a834a575d0aef2a9c5ed481149c496581ff1d9a3fab63aedd7bc1344157f4f",
+  "guard_sha256": "e47ed5f6ae5cf7f244287cdedb7d9f690f740cc6658ff503cbcc14bc6186275c",
+  "qualification_manifest_sha256": "443984bf1b169ad93cf9ed31afb4189233e3ccb1e66de7fc4985282be3e4344f",
+  "verified_main_manifest_before_and_after": "a0205bfb1fe828b0cef0630239fc9921ae5cfe2fd6f35004db2cea3e81c131c2",
+  "return_part_bytes": 23005025,
+  "return_part_sha256": "6310bceed021684b076b7fe09b2c1421e435692b2639b7c0ebfe7fefb826181b",
+  "logical_members": 70,
+  "source_journal": {
+    "advanced": 0,
+    "reused": 2681,
+    "slots": 2681,
+    "verified_journal_batches": 47
+  },
+  "unresolved_source_journal_bodies": 0,
+  "cold": {
+    "elapsed_seconds": 152.212,
+    "exit": 75,
+    "condition": "intentional stop after durable scientific checkpoint"
+  },
+  "resumed": {
+    "elapsed_seconds": 154.304,
+    "exit": 0,
+    "condition": "verified bounded qualification return"
+  },
+  "public_members": {
+    "README.md": {
+      "bytes": 3958,
+      "sha256": "3d04eceddbfec0e8868ab547a1fa9ca53641ecdf70a98d5fb67bf695bcd1df05"
+    },
+    "coverage-audit.json": {
+      "bytes": 2060,
+      "sha256": "4dcd6ad61d4b57b8a8457131d9c360faaaa01465da985f7011e0b085fbf0e940"
+    },
+    "leaderboard.csv": {
+      "bytes": 18454,
+      "sha256": "8ac11c3a43ef39c27a06fe87a85fe7804521012d1a9749ff305e93aa8dd325b2"
+    },
+    "markets.csv": {
+      "bytes": 989854,
+      "sha256": "c0d14c9bc20285002336b7817aa0f4a82a687a3e3dfc7b1cece40c4725e59f36"
+    },
+    "next-seven-days.csv": {
+      "bytes": 1419,
+      "sha256": "ebc28f73be608ef7e67617c6f583f696ece700115b8efabd4131f1856a409d50"
+    },
+    "postseason.csv": {
+      "bytes": 1364,
+      "sha256": "5baf183077640a261ef273c5a9584d4d4bc2c468438113e1d9cffbd93b2e4a11"
+    },
+    "publication.json": {
+      "bytes": 2213,
+      "sha256": "cb38b9a11e3255f3d5b83e6fb0e46d214fcabbf95aa26caad7e14c2a5f30835a"
+    },
+    "quote-recovery-queue.csv": {
+      "bytes": 2015747,
+      "sha256": "3ee19426ae39338c855c7ca91e992437280daa4aa071f50fa2fd57ffcfdd4a46"
+    },
+    "season.csv": {
+      "bytes": 504193,
+      "sha256": "73feb3cd9204636372dc631bd654e5ec554b1705522982611c6e9f3c78c6f139"
+    },
+    "target-status.csv": {
+      "bytes": 1329760,
+      "sha256": "38508aa428eb1b76716242b420b5fc4e52fdb890dd11890cc03e57700524a335"
+    },
+    "upcoming.md": {
+      "bytes": 1102,
+      "sha256": "4c55a0ff896dbb6d329a70c130142e4001e238eb46861405a45e8d128b588cb5"
+    }
+  },
+  "logical_archive_sha256": "55db0f9a3c3ee7fcab2562ffab88b610e05950dcf713cdaadd43303bcb8812d8"
+}

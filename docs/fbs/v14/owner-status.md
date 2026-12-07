@@ -1,5 +1,9 @@
 # FBS owner run status
 
+**V158 recovered the exact cache member that stopped V157.** The cold and resumed tests ran on the existing FBS owner Space with isolated qualification pointers. After 152.212 seconds the cold run intentionally stopped at its durable grading checkpoint. The warm run completed in 154.304 seconds and verified 70 logical files reconstructed from one 23,005,025-byte return part. All 2,681 auxiliary task slots were restored with zero missing journal bodies. The production owner pointer still references its previous V156 return. The owner controls the main launch.
+
+The current GitHub board reproduces all 11 published files from the final qualification, with each SHA-256 checked against its return receipt. Its 4:22 p.m. Pacific Army–Navy issue and the independent GitHub preview agree on Navy to win, Navy +1.5 and Over 38.5. [Qualification and public-file checksums](research/v158-qualification.json) · [Most recent owner invocation](execution-latest.md)
+
 The December 6 owner invocation started at 4:00:13 p.m. Pacific. V157 passed its launcher, runtime and package hash checks. By 4:01:17 p.m. it had verified or restored 17,111 native source observations, including 11,737 reused observations. While restoring the auxiliary tasks, it tried to read a missing cached JSON member and exited during stage 2. It produced zero new graded picks or completed season reports. The most recent published three-market board at the time of failure used the verified December 6 1:29 p.m. Pacific qualification.
 
 A bounded December 6 recovery finished at 4:13 p.m. Pacific. It resolved four previously ungraded total contracts using additional native quotes, then repriced the saved score forecasts and regraded the same registered recipes. The following figures include that recovery. The 901 final scores and the primary spread population are unchanged.
