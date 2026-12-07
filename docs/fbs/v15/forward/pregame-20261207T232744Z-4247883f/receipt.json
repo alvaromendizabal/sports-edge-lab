@@ -1,0 +1,13 @@
+{
+  "as_of_utc": "2026-12-07T23:27:44.741498+00:00",
+  "bytes": 47487,
+  "fixtures": 48,
+  "quoted": {
+    "spread": 5,
+    "total": 1,
+    "winner": 41
+  },
+  "rows": 144,
+  "sha256": "4247883f5641cae3c2b6f7b9949d096d8c0273df650c5b5f65d7d1c05852442f",
+  "source": "FBS pregame refresh \u00b7 verified against the V165 production owner"
+}

@@ -154,7 +154,7 @@ def load_board():
     if analysis.is_file():
         candidates = [r for r in rows(analysis) if r["season"] == year and r["policy_id"].startswith("v160_") and r["graded"] != "0"]
         for m in metrics:
-            cohort = [r for r in candidates if r["kind"] == m["kind"] and r["evidence_level"] == m["evidence_level"]]
+            cohort = [r for r in candidates if r["kind"] == m["kind"] and r["evidence_level"] == m["evidence_level"] and all(int(r[k]) == int(m[k]) for k in ("graded", "matched_n", "matched_market_correct"))]
             if not cohort:
                 continue
             best = min(cohort,key=lambda r:(-float(r["accuracy"]),float(r["brier"] or "inf"),r["policy_id"]))
@@ -166,7 +166,7 @@ def load_board():
     if freeze.is_file():
         forecasts = json.loads(freeze.read_text())
         for g in week:
-            f = next((f for f in forecasts["fixtures"] if f["game_id"]==g["id"] and f["cutoff_utc"]==g["cutoff"]),{})
+            f = next((f for f in forecasts.get("fixtures", forecasts.get("fixture_commitments", [])) if f["game_id"]==g["id"] and f["cutoff_utc"]==g["cutoff"]),{})
             g["transfer"] = {market:{k:call[k] for k in ("pick","pick_probability","issue_class") if k in call} for market,call in f.get("picks",{}).items()}
             g["transfer_issued"] = f.get("as_of_utc","")
             latest = [issues.get((g["id"],m), {}) for m in MARKETS]
@@ -238,9 +238,9 @@ def block(data,prefix):
     ablation_summary = CURRENT / "held-week-ablations.json"
     if ablation_summary.is_file():
         runs = json.loads(ablation_summary.read_bytes())
-        lines += ["", f"[V162 production feature-removal comparisons]({prefix}research/v162-production/README.md) · "
+        lines += ["", f"[Production feature-removal comparisons]({prefix}current/held-week-ablations.json) · "
                   f"{runs['completed']} of {runs['registered']} completed on held weeks. "
-                  f"{runs['new']} were new in production and {runs['reused']} were reused."]
+                  f"The last recorded comparison computed {runs['new']} and reused {runs['reused']}."]
     panel = BOARD / "research/held-week-panel-20261207/scorecards.csv"
     if panel.is_file():
         sample = [r for r in rows(panel) if (r["season"], r["market"], r["population"], r["policy"]) ==

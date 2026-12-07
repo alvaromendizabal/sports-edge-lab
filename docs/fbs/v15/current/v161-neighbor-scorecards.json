@@ -3,10 +3,10 @@
   "registered_trials": 2,
   "registration_sha256": "58c9113196e9262e1d3531bd69ad6e29496065a63e6915a6b4d8ef4067d812df",
   "input_sha256": {
-    "menus.jsonl.gz": "d75136e0232f9fd4f2b8bb0100fd2ed164c4653ca5ba0df04af5d20c5bf791ce",
-    "targets.jsonl": "c950385914681c4a93b349f46b6b09afab5a1c2c7df0cfed771c3d3b72ae1802",
-    "settlements.jsonl": "eb28d55e7aa6b542100087d2309c94c4c6e3ba2467f62c51809d41dfaafd2cd9",
-    "VALIDATION_PICKS.csv.gz": "fc61066b26424a8de270d26114b5eb00a6782a95b92d816bf576204a4dca6ded"
+    "menus.jsonl.gz": "04083d73c6b6cd081510327d264e75f3a58a2803150daf9315c2765915138ba6",
+    "targets.jsonl": "c917b598c5cddeeda6af8a028c6d906ed1eaa3a9cfadc9165fefd38523f16f66",
+    "settlements.jsonl": "a70b0b063c367798ed796ff16e5124baa13eeaebd42b249bc19743a4336f631d",
+    "VALIDATION_PICKS.csv.gz": "4131a66e8d02f1d11cd5d8d4b6ed81862c61e30d6ea05c652a64e1a2b75e0362"
   },
   "score_history_sha256": "e7b4906873df58feceee4150cc9741b92ed56554b1873e237f7893953962ca4f",
   "prior_folds": {
@@ -24,9 +24,9 @@
     }
   },
   "code_sha256": "e3840ff3303430cf47ac206333b8a71a9d3f5ed10385cc6db1515eb556d39fcc",
-  "private_decisions_sha256": "fb73b2ccdc389ef6300ff6611c03a2c37c59ffaffea3b39050b57f7afb12c25e",
-  "outcome_free_decisions_sha256": "63e84cb1401d288c9c8cb55a5271d89592ea5d713de9b00df416ddb14d3c3bf1",
-  "held_contract_decisions": 8294,
+  "private_decisions_sha256": "de64363cbdb612300dead19a7b5db045bf1dce1398bc470e95693a80e538f717",
+  "outcome_free_decisions_sha256": "463557256c942c89d1e2a0f7e06b334ac1ae6ca9cf09739d40f66bd9b25244be",
+  "held_contract_decisions": 8504,
   "scorecards": [
     {
       "season": "2024",
@@ -524,57 +524,57 @@
       "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 934,
       "completed": 934,
-      "selected": 229,
-      "graded": 229,
-      "correct": 116,
-      "wrong": 113,
-      "accuracy": 0.5065502183406113,
+      "selected": 237,
+      "graded": 237,
+      "correct": 122,
+      "wrong": 115,
+      "accuracy": 0.5147679324894515,
       "wilson95": [
-        0.4422249637294096,
-        0.570659339672547
+        0.4514125284791958,
+        0.5776522348479999
       ],
-      "direct": 154,
-      "fallback": 75,
+      "direct": 157,
+      "fallback": 80,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 229,
-        "brier": 0.24744679645545836
+        "n": 237,
+        "brier": 0.2475627920872856
       },
       "vs_market": {
-        "graded": 229,
-        "gate_correct": 116,
-        "reference_correct": 119,
-        "both_correct": 113,
+        "graded": 237,
+        "gate_correct": 122,
+        "reference_correct": 125,
+        "both_correct": 119,
         "gate_only": 3,
         "reference_only": 6,
-        "both_wrong": 107,
+        "both_wrong": 109,
         "net": -3,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.03255813953488372,
-          0.009435080032191713
+          -0.03105728088336784,
+          0.009217656596688849
         ],
         "mcnemar_exact": 0.5078125
       },
       "vs_incumbent": {
-        "graded": 229,
-        "gate_correct": 116,
-        "reference_correct": 123,
-        "both_correct": 61,
-        "gate_only": 55,
-        "reference_only": 62,
-        "both_wrong": 51,
-        "net": -7,
+        "graded": 237,
+        "gate_correct": 122,
+        "reference_correct": 126,
+        "both_correct": 63,
+        "gate_only": 59,
+        "reference_only": 63,
+        "both_wrong": 52,
+        "net": -4,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.1250206953642384,
-          0.036147308266297806
+          -0.09866581828465236,
+          0.042945384394171775
         ],
-        "mcnemar_exact": 0.579290250187703
+        "mcnemar_exact": 0.7860578568938605
       },
-      "extra_correct_for_70": 45,
+      "extra_correct_for_70": 44,
       "as_issued": 0
     },
     {
@@ -585,57 +585,57 @@
       "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 934,
       "completed": 934,
-      "selected": 229,
-      "graded": 229,
-      "correct": 117,
-      "wrong": 112,
-      "accuracy": 0.5109170305676856,
+      "selected": 237,
+      "graded": 237,
+      "correct": 123,
+      "wrong": 114,
+      "accuracy": 0.5189873417721519,
       "wilson95": [
-        0.446529368741268,
-        0.574944470261993
+        0.45558234841174683,
+        0.5817866330089333
       ],
-      "direct": 154,
-      "fallback": 75,
+      "direct": 157,
+      "fallback": 80,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 229,
-        "brier": 0.24747539541348698
+        "n": 237,
+        "brier": 0.2475744178037313
       },
       "vs_market": {
-        "graded": 229,
-        "gate_correct": 117,
-        "reference_correct": 119,
-        "both_correct": 107,
+        "graded": 237,
+        "gate_correct": 123,
+        "reference_correct": 125,
+        "both_correct": 113,
         "gate_only": 10,
         "reference_only": 12,
-        "both_wrong": 100,
+        "both_wrong": 102,
         "net": -2,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.04483049205734212,
-          0.033179304897314355
+          -0.043478260869565216,
+          0.03225806451612903
         ],
         "mcnemar_exact": 0.8318119049072266
       },
       "vs_incumbent": {
-        "graded": 229,
-        "gate_correct": 117,
-        "reference_correct": 123,
-        "both_correct": 63,
-        "gate_only": 54,
-        "reference_only": 60,
-        "both_wrong": 52,
-        "net": -6,
+        "graded": 237,
+        "gate_correct": 123,
+        "reference_correct": 126,
+        "both_correct": 65,
+        "gate_only": 58,
+        "reference_only": 61,
+        "both_wrong": 53,
+        "net": -3,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.11065011820330968,
-          0.03792836310608815
+          -0.08571866783523226,
+          0.045082737581659066
         ],
-        "mcnemar_exact": 0.63976936864295
+        "mcnemar_exact": 0.8546300421797666
       },
-      "extra_correct_for_70": 44,
+      "extra_correct_for_70": 43,
       "as_issued": 0
     },
     {
@@ -768,57 +768,57 @@
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 934,
       "completed": 934,
-      "selected": 202,
-      "graded": 202,
-      "correct": 111,
-      "wrong": 91,
-      "accuracy": 0.5495049504950495,
+      "selected": 215,
+      "graded": 215,
+      "correct": 117,
+      "wrong": 98,
+      "accuracy": 0.5441860465116279,
       "wilson95": [
-        0.48060554898727054,
-        0.6165566073372324
+        0.47742001575507886,
+        0.609400827527489
       ],
-      "direct": 136,
-      "fallback": 66,
+      "direct": 141,
+      "fallback": 74,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 202,
-        "brier": 0.24789324369382978
+        "n": 215,
+        "brier": 0.2480316576444774
       },
       "vs_market": {
-        "graded": 202,
-        "gate_correct": 111,
-        "reference_correct": 114,
-        "both_correct": 108,
+        "graded": 215,
+        "gate_correct": 117,
+        "reference_correct": 120,
+        "both_correct": 114,
         "gate_only": 3,
         "reference_only": 6,
-        "both_wrong": 85,
+        "both_wrong": 92,
         "net": -3,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.0447777926510943,
-          0.01235084456841776
+          -0.04201680672268908,
+          0.011499294212542824
         ],
         "mcnemar_exact": 0.5078125
       },
       "vs_incumbent": {
-        "graded": 202,
-        "gate_correct": 111,
-        "reference_correct": 104,
-        "both_correct": 58,
-        "gate_only": 53,
-        "reference_only": 46,
-        "both_wrong": 45,
-        "net": 7,
+        "graded": 215,
+        "gate_correct": 117,
+        "reference_correct": 111,
+        "both_correct": 61,
+        "gate_only": 56,
+        "reference_only": 50,
+        "both_wrong": 48,
+        "net": 6,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.008299619640387276,
-          0.08676758439224729
+          -0.013105151677813402,
+          0.07657822055632273
         ],
-        "mcnemar_exact": 0.546713483598813
+        "mcnemar_exact": 0.6274309770786334
       },
-      "extra_correct_for_70": 31,
+      "extra_correct_for_70": 34,
       "as_issued": 0
     },
     {
@@ -829,57 +829,57 @@
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 934,
       "completed": 934,
-      "selected": 202,
-      "graded": 202,
-      "correct": 112,
-      "wrong": 90,
-      "accuracy": 0.5544554455445545,
+      "selected": 215,
+      "graded": 215,
+      "correct": 117,
+      "wrong": 98,
+      "accuracy": 0.5441860465116279,
       "wilson95": [
-        0.48553302133434256,
-        0.6213453506226108
+        0.47742001575507886,
+        0.609400827527489
       ],
-      "direct": 136,
-      "fallback": 66,
+      "direct": 141,
+      "fallback": 74,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 202,
-        "brier": 0.24747830904352872
+        "n": 215,
+        "brier": 0.24762991009991936
       },
       "vs_market": {
-        "graded": 202,
-        "gate_correct": 112,
-        "reference_correct": 114,
-        "both_correct": 102,
+        "graded": 215,
+        "gate_correct": 117,
+        "reference_correct": 120,
+        "both_correct": 107,
         "gate_only": 10,
-        "reference_only": 12,
-        "both_wrong": 78,
-        "net": -2,
+        "reference_only": 13,
+        "both_wrong": 85,
+        "net": -3,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.06145466265577997,
-          0.029663539144471333
+          -0.06324967442710594,
+          0.025532303152663454
         ],
-        "mcnemar_exact": 0.8318119049072266
+        "mcnemar_exact": 0.6776394844055176
       },
       "vs_incumbent": {
-        "graded": 202,
-        "gate_correct": 112,
-        "reference_correct": 104,
-        "both_correct": 58,
-        "gate_only": 54,
-        "reference_only": 46,
-        "both_wrong": 44,
-        "net": 8,
+        "graded": 215,
+        "gate_correct": 117,
+        "reference_correct": 111,
+        "both_correct": 60,
+        "gate_only": 57,
+        "reference_only": 51,
+        "both_wrong": 47,
+        "net": 6,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.026599300261690748,
-          0.1079354926100959
+          -0.034195402298850576,
+          0.09461068211068203
         ],
-        "mcnemar_exact": 0.4841184136072915
+        "mcnemar_exact": 0.6306338345308315
       },
-      "extra_correct_for_70": 30,
+      "extra_correct_for_70": 34,
       "as_issued": 0
     },
     {
@@ -1012,57 +1012,57 @@
       "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 949,
       "completed": 901,
-      "selected": 621,
-      "graded": 621,
-      "correct": 306,
-      "wrong": 315,
-      "accuracy": 0.4927536231884058,
+      "selected": 658,
+      "graded": 658,
+      "correct": 325,
+      "wrong": 333,
+      "accuracy": 0.4939209726443769,
       "wilson95": [
-        0.45359801287536167,
-        0.5319983334090441
+        0.45586641228449665,
+        0.5320461007601609
       ],
-      "direct": 596,
+      "direct": 633,
       "fallback": 25,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 621,
-        "brier": 0.2497271142613598
+        "n": 658,
+        "brier": 0.24988932550307405
       },
       "vs_market": {
-        "graded": 621,
-        "gate_correct": 306,
-        "reference_correct": 315,
-        "both_correct": 295,
-        "gate_only": 11,
-        "reference_only": 20,
-        "both_wrong": 295,
-        "net": -9,
+        "graded": 658,
+        "gate_correct": 325,
+        "reference_correct": 331,
+        "both_correct": 310,
+        "gate_only": 15,
+        "reference_only": 21,
+        "both_wrong": 312,
+        "net": -6,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.03387370811149389,
-          0.001440922190201729
+          -0.027485137369402328,
+          0.006261314197871587
         ],
-        "mcnemar_exact": 0.14961278438568115
+        "mcnemar_exact": 0.40503224614076316
       },
       "vs_incumbent": {
-        "graded": 621,
-        "gate_correct": 306,
-        "reference_correct": 314,
-        "both_correct": 149,
-        "gate_only": 157,
-        "reference_only": 165,
-        "both_wrong": 150,
-        "net": -8,
+        "graded": 658,
+        "gate_correct": 325,
+        "reference_correct": 330,
+        "both_correct": 155,
+        "gate_only": 170,
+        "reference_only": 175,
+        "both_wrong": 158,
+        "net": -5,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.04980955270165503,
-          0.01940492343477417
+          -0.03765528329534354,
+          0.019775844223056015
         ],
-        "mcnemar_exact": 0.6965301132098048
+        "mcnemar_exact": 0.8295311379342254
       },
-      "extra_correct_for_70": 129,
+      "extra_correct_for_70": 136,
       "as_issued": 0
     },
     {
@@ -1073,57 +1073,57 @@
       "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 949,
       "completed": 901,
-      "selected": 621,
-      "graded": 621,
-      "correct": 316,
-      "wrong": 305,
-      "accuracy": 0.5088566827697263,
+      "selected": 658,
+      "graded": 658,
+      "correct": 332,
+      "wrong": 326,
+      "accuracy": 0.5045592705167173,
       "wilson95": [
-        0.46960409352189425,
-        0.5480003721304988
+        0.46644173871413175,
+        0.5426238765023752
       ],
-      "direct": 596,
+      "direct": 633,
       "fallback": 25,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 621,
-        "brier": 0.2500160828285072
+        "n": 658,
+        "brier": 0.25017622277878493
       },
       "vs_market": {
-        "graded": 621,
-        "gate_correct": 316,
-        "reference_correct": 315,
-        "both_correct": 266,
-        "gate_only": 50,
-        "reference_only": 49,
-        "both_wrong": 256,
+        "graded": 658,
+        "gate_correct": 332,
+        "reference_correct": 331,
+        "both_correct": 275,
+        "gate_only": 57,
+        "reference_only": 56,
+        "both_wrong": 270,
         "net": 1,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.023956187303848894,
-          0.022391965294301416
+          -0.023705170517051705,
+          0.024730477890334522
         ],
         "mcnemar_exact": 1.0
       },
       "vs_incumbent": {
-        "graded": 621,
-        "gate_correct": 316,
-        "reference_correct": 314,
-        "both_correct": 156,
-        "gate_only": 160,
-        "reference_only": 158,
-        "both_wrong": 147,
+        "graded": 658,
+        "gate_correct": 332,
+        "reference_correct": 330,
+        "both_correct": 160,
+        "gate_only": 172,
+        "reference_only": 170,
+        "both_wrong": 156,
         "net": 2,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.03538287498088324,
-          0.03740350306509812
+          -0.032468852285925456,
+          0.03414853878268512
         ],
-        "mcnemar_exact": 0.9552920171590328
+        "mcnemar_exact": 0.9568868711378332
       },
-      "extra_correct_for_70": 119,
+      "extra_correct_for_70": 129,
       "as_issued": 0
     },
     {
@@ -1256,57 +1256,57 @@
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 949,
       "completed": 901,
-      "selected": 559,
-      "graded": 559,
-      "correct": 273,
-      "wrong": 286,
-      "accuracy": 0.4883720930232558,
+      "selected": 606,
+      "graded": 606,
+      "correct": 300,
+      "wrong": 306,
+      "accuracy": 0.49504950495049505,
       "wilson95": [
-        0.4471554170051303,
-        0.5297474926930315
+        0.4553991531988908,
+        0.5347622241341577
       ],
-      "direct": 502,
-      "fallback": 57,
+      "direct": 545,
+      "fallback": 61,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 559,
-        "brier": 0.25005817922705736
+        "n": 606,
+        "brier": 0.24988597295194556
       },
       "vs_market": {
-        "graded": 559,
-        "gate_correct": 273,
-        "reference_correct": 271,
-        "both_correct": 252,
-        "gate_only": 21,
-        "reference_only": 19,
-        "both_wrong": 267,
-        "net": 2,
+        "graded": 606,
+        "gate_correct": 300,
+        "reference_correct": 300,
+        "both_correct": 278,
+        "gate_only": 22,
+        "reference_only": 22,
+        "both_wrong": 284,
+        "net": 0,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.0237701107607729,
-          0.03015456068219885
+          -0.022102516881522406,
+          0.021440712287851358
         ],
-        "mcnemar_exact": 0.8746293123804207
+        "mcnemar_exact": 1.0
       },
       "vs_incumbent": {
-        "graded": 559,
-        "gate_correct": 273,
-        "reference_correct": 258,
-        "both_correct": 135,
-        "gate_only": 138,
-        "reference_only": 123,
-        "both_wrong": 163,
-        "net": 15,
+        "graded": 606,
+        "gate_correct": 300,
+        "reference_correct": 284,
+        "both_correct": 152,
+        "gate_only": 148,
+        "reference_only": 132,
+        "both_wrong": 174,
+        "net": 16,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.023152777777777776,
-          0.07578391720346689
+          -0.022298804184831204,
+          0.07815347973518488
         ],
-        "mcnemar_exact": 0.38621172101798695
+        "mcnemar_exact": 0.3700563944724191
       },
-      "extra_correct_for_70": 119,
+      "extra_correct_for_70": 125,
       "as_issued": 0
     },
     {
@@ -1317,57 +1317,57 @@
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 949,
       "completed": 901,
-      "selected": 559,
-      "graded": 559,
-      "correct": 278,
-      "wrong": 281,
-      "accuracy": 0.49731663685152055,
+      "selected": 606,
+      "graded": 606,
+      "correct": 304,
+      "wrong": 302,
+      "accuracy": 0.5016501650165016,
       "wilson95": [
-        0.45602840869751243,
-        0.538641493540525
+        0.46195651686360745,
+        0.5413230240253761
       ],
-      "direct": 502,
-      "fallback": 57,
+      "direct": 545,
+      "fallback": 61,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 559,
-        "brier": 0.2500471558696279
+        "n": 606,
+        "brier": 0.2499415117135779
       },
       "vs_market": {
-        "graded": 559,
-        "gate_correct": 278,
-        "reference_correct": 271,
-        "both_correct": 221,
-        "gate_only": 57,
-        "reference_only": 50,
-        "both_wrong": 231,
-        "net": 7,
+        "graded": 606,
+        "gate_correct": 304,
+        "reference_correct": 300,
+        "both_correct": 245,
+        "gate_only": 59,
+        "reference_only": 55,
+        "both_wrong": 247,
+        "net": 4,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.03045962361181921,
-          0.054676136257408324
+          -0.029887628481653085,
+          0.041322642525851085
         ],
-        "mcnemar_exact": 0.5620926850537895
+        "mcnemar_exact": 0.7788760920027012
       },
       "vs_incumbent": {
-        "graded": 559,
-        "gate_correct": 278,
-        "reference_correct": 258,
-        "both_correct": 138,
-        "gate_only": 140,
-        "reference_only": 120,
-        "both_wrong": 161,
+        "graded": 606,
+        "gate_correct": 304,
+        "reference_correct": 284,
+        "both_correct": 155,
+        "gate_only": 149,
+        "reference_only": 129,
+        "both_wrong": 173,
         "net": 20,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.0048364075537988575,
-          0.07858546168958742
+          -0.004626742050931145,
+          0.07269789983844911
         ],
-        "mcnemar_exact": 0.23860723561044284
+        "mcnemar_exact": 0.25443428256836276
       },
-      "extra_correct_for_70": 114,
+      "extra_correct_for_70": 121,
       "as_issued": 0
     },
     {

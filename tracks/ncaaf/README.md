@@ -29,19 +29,19 @@ No FBS-involved game is scheduled for 2026-12-07.
 | Spread | 354/658 | 354 / 331 | 658 |
 | Total | 312/606 | 312 / 300 | 606 |
 
-[Production comparison and direct/fallback coverage](../../docs/fbs/v15/owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/README.md) · [Full upcoming season](../../docs/fbs/v15/forward/postseason-20261207/README.md)
+[Production comparison and direct/fallback coverage](../../docs/fbs/v15/current/README.md) · [Full upcoming season](../../docs/fbs/v15/forward/postseason-20261207/README.md)
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
 - Winner · 694/901 (77.0%). Matched model 581/780, Kalshi 591/780.
-- Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.
-- Total · 277/559 (49.6%). Matched model 277/559, Kalshi 271/559.
+- Spread · 328/658 (49.8%). Matched model 328/658, Kalshi 331/658.
+- Total · 302/606 (49.8%). Matched model 302/606, Kalshi 300/606.
 
-[V162 production feature-removal comparisons](../../docs/fbs/v15/research/v162-production/README.md) · 76 of 76 completed on held weeks. 0 were new in production and 76 were reused.
+[Production feature-removal comparisons](../../docs/fbs/v15/current/held-week-ablations.json) · 76 of 76 completed on held weeks. The last recorded comparison computed 0 and reused 76.
 
 [December 7 held-week classifier study](../../docs/fbs/v15/research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
 
-[Held-week tests, uncertainty and transfer results](../../docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](../../docs/fbs/v15/owner-runs/README.md) · [Season scorecards](../../docs/fbs/v15/owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/README.md) · [Every fixture](../../docs/fbs/v15/owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/season.csv) · [Forward issues](../../docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](../../docs/fbs/v15/owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/coverage-gaps.csv.gz)
+[Held-week tests, uncertainty and transfer results](../../docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](../../docs/fbs/v15/owner-runs/README.md) · [Season scorecards](../../docs/fbs/v15/current/README.md) · [Every fixture](../../docs/fbs/v15/current/season.csv) · [Forward issues](../../docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](../../docs/fbs/v15/current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
 <!-- FBS_V14_CURRENT -->

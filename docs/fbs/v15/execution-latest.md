@@ -1,21 +1,14 @@
 # Latest verified FBS production run
 
-V164 completed all six stages and 21 substages at 2026-12-07T22:41:54.239167+00:00. The verified return has 76 private files and the public season board has 52 files. The 60/60 weekly comparisons include 40 new results.
+V165 published its verified production board for 2026-12-07T23:22:48.782136+00:00. The public return contains 66 checked files.
 
 | Production evidence | Value |
 |---|---|
-| Owner run | `20261207T224110539981Z-6829495b` |
-| Started UTC | `2026-12-07T22:41:10.673458+00:00` |
-| Finished UTC | `2026-12-07T22:41:54.239167+00:00` |
-| Executable SHA-256 | `9a4cc054b4b75025e63de2816b763a58272cde702d7f42e8a944faa98598e5c7` |
-| Execution receipt SHA-256 | `2c9838340177f1ba32c9ff0a03f37048a775f216b8a48b03d58cb54c25d4ef34` |
-| Production manifest SHA-256 | `42f91c669bfaf408619367000b8ab6880052f6be3c626ce8b408345e32c2bedf` |
-| Public board SHA-256 | `29fd88167c536a98214acf826dcd9a14da0eb446af0cf097c045b76dc0206e21` |
+| Owner run | `20261207T232210749817Z-20566bfb` |
+| Executable SHA-256 | `4c0fa5bad9dcdf6e475a3e9febc435f85dde115c8f5f906c10732f62617f47f3` |
+| Production manifest SHA-256 | `36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487` |
+| Public board SHA-256 | `f8d43f589c388d8a9f52f4486fd7c545598349cea4e1bfe77604b84922f1af35` |
 
-The SageMaker owner verified its S3 return and handed the ten-file GitHub export to the connected publisher. The published edition includes the 2:41:32 p.m. Pacific Army–Navy market observations and separate winner, spread and total issue clocks.
+[Immutable production export](owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/README.md) · [All public file digests](current/sync-receipt.json) · [Model and Kalshi scorecards](current/README.md) · [Full season](current/season.csv) · [Rolling picks](forward/week.md) · [All upcoming markets](current/all-upcoming.csv) · [V156–V158 recovery](../v14/owner-status.md)
 
-[V164 production results](research/v164-production/README.md) · [All 52 verified board file digests](current/sync-receipt.json) · [Owner export and digests](owner-runs/42f91c669bfaf408619367000b8ab6880052f6be3c626ce8b408345e32c2bedf/README.md) · [All fixtures](current/season.csv) · [Latest pregame picks](forward/week.md) · [All named postseason games](forward/postseason-20261207/README.md)
-
-[V164 qualification](research/v164-qualification/README.md) · [V163 production](research/v163-production/README.md) · [V156–V158 recovery](../v14/owner-status.md)
-
-[V165 guarded package and qualification](research/v165-qualification/README.md)
+The owner completed all 25 substages, reconstructed 92/92 private files and verified 66/66 public files. [Public board bundle](owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/board.zip) · [Receipt and all member digests](owner-runs/36f5174ddd9d10b7c42a054220a5c7f2e842ac9b6379004d64d82a500ffed487/public-board.json) · [Post-production pregame refresh at 3:27 p.m. PST](forward/pregame-20261207T232744Z-4247883f/README.md).

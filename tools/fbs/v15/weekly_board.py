@@ -1,5 +1,6 @@
 """Refresh the live seven-day schedule without rewriting an owner's verified season bundle."""
 import csv
+import hashlib
 import io
 import json
 from datetime import datetime,timedelta,timezone
@@ -40,16 +41,35 @@ def latest_market(reports, kind, kickoff, now, final):
     return {}, kind
 
 
+def production_issues(current):
+    name = 'latest-pregame-models.json'
+    path, receipt = current/name, current/'sync-receipt.json'
+    if not path.is_file() or not receipt.is_file():
+        return {}
+    expected = json.loads(receipt.read_bytes()).get('files', {}).get(name)
+    if not expected:
+        return {}
+    body = path.read_bytes()
+    if expected != {'sha256': hashlib.sha256(body).hexdigest(), 'bytes': len(body)}:
+        raise ValueError('Published production issues differ from the verified return')
+    return json.loads(body)
+
+
 def refresh(folder,season,now):
     day=now.astimezone(ZoneInfo('America/Los_Angeles')).date()
     rows=[];lines=['# FBS picks · today and the next seven days','','[Latest verified production owner and full season picks](../owner-runs/README.md)', '', f'Updated {now.isoformat()}. All deadlines use Pacific time.','','| Date | Game | Market | Primary pick | Model probability | Buy ask | Quote (PT) | Issued (PT) | Team8 pick | T−15 (PT) | Status |','|---|---|---|---|---:|---:|---|---|---|---|---|']
     with season.open() as f:fixtures=list(csv.DictReader(f))
+    production = production_issues(season.parent)
     for i in range(8):
         date=day+timedelta(days=i);count=0
         for game in fixtures:
             start=game['scheduled_start_utc'];datept=(utc(start).astimezone(ZoneInfo('America/Los_Angeles')).date().isoformat() if start else game.get('date_pt'))
             if datept!=date.isoformat():continue
             count+=1;gid=game['game_id'];reports=[]
+            owner=production.get(gid)
+            if (owner and start and str(owner['game_id'])==gid and owner['competition']=='FBS' and
+                (owner['home'],owner['away'])==(game['home'],game['away']) and utc(owner['scheduled_start_utc'])==utc(start)):
+                reports.append(dict(owner,issue_origin='production-owner'))
             for mode in ('capture','preview','owner-preview','qualification-preview'):
                 base=folder/gid/mode
                 if not (base/'latest.json').is_file():continue
@@ -79,7 +99,7 @@ def refresh(folder,season,now):
                 price=t.get((p.get('side') or '').lower()+'_ask')
                 def pacific_clock(stamp):
                     return utc(stamp).astimezone(ZoneInfo('America/Los_Angeles')).strftime('%b %d %I:%M:%S %p') if stamp else '—'
-                row=dict(competition='FBS',game_id=gid,date_pt=datept,away=game['away'],home=game['home'],kind=kind,cutoff_utc=cut,cutoff_pt=c,issue_category=status,issued_utc=p.get('issued_utc'),quote_utc=t.get('quote_utc'),refresh_attempt_utc=freshness.get('refresh_attempt_utc'),board_utc=now.isoformat(),quote_received_utc=t.get('quote_received_utc'),forecast_issued_utc=p.get('forecast_issued_utc') or d.get('score_precommitted_utc'),buy_ask=price,issue_origin=d.get('issue_origin'),side=p.get('side'),pick=p.get('pick'),model_probability=p.get('pick_probability'),ticker=t.get('ticker'),target_id=t.get('target_id'),target_sha256=t.get('target_sha256'),challenger_pick=ch.get('pick'),challenger_probability=ch.get('pick_probability'),settlement_result=grade,team8_pick=team8.get('pick'),team8_probability=team8.get('pick_probability'),team8_issued_utc=team8.get('issued_utc'),team8_issue_category=team8.get('issue_category'))
+                row=dict(competition='FBS',game_id=gid,date_pt=datept,away=game['away'],home=game['home'],kind=kind,cutoff_utc=cut,cutoff_pt=c,issue_category=status,issued_utc=p.get('issued_utc'),quote_utc=t.get('quote_utc'),refresh_attempt_utc=freshness.get('attempt_utc') or freshness.get('refresh_attempt_utc'),board_utc=now.isoformat(),quote_received_utc=t.get('quote_received_utc'),forecast_issued_utc=p.get('forecast_issued_utc') or d.get('score_precommitted_utc'),buy_ask=price,issue_origin=d.get('issue_origin'),side=p.get('side'),pick=p.get('pick'),model_probability=p.get('pick_probability'),ticker=t.get('ticker'),target_id=t.get('target_id'),target_sha256=t.get('target_sha256'),challenger_pick=ch.get('pick'),challenger_probability=ch.get('pick_probability'),settlement_result=grade,team8_pick=team8.get('pick'),team8_probability=team8.get('pick_probability'),team8_issued_utc=team8.get('issued_utc'),team8_issue_category=team8.get('issue_category'))
                 rows.append(row);prob=f"{p['pick_probability']:.1%}" if p else '—'
                 lines.append(f"| {date} | {game['away']} vs. {game['home']} | {kind} | {p.get('pick','pending')} | {prob} | {format(float(price), '.2f') if price else '—'} | {pacific_clock(t.get('quote_utc'))} | {pacific_clock(p.get('issued_utc'))} | {team8.get('pick','—')} | {c} | {status} |")
         if not count:lines.append(f'| {date} | No scheduled FBS game | | | | | | | | | |')

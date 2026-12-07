@@ -1,6 +1,6 @@
 {
-  "candidate_forecasts_sha256": "d5c6285ae57e9d4b88cc510feef5ca3c02095bef51cd186693a79b73d5786cf8",
-  "decisions_sha256": "37d17218e1137aa4e78bb48ef707e3a0e4bbf2d6912c01a85e2c752728cee391",
+  "candidate_forecasts_sha256": "8aeb859f384eca426e12a47636890464f1cc68b7c5691551d1ffe2cf5ceee143",
+  "decisions_sha256": "73df9e1429d1dfc0ed3b70bbe7f1584a1b0145c7303e5ff2f12e185294c8a5ed",
   "id": "FBS_V15_EARLIER_SETTLED_FOUR_POLICY_SWITCH_R1",
   "independent_forward_grades": 0,
   "registration_sha256": "65e0e395b64af0c7e42fde92835a3c3b31c82c3c2fc5d390bcadae84ccfda3fa",
@@ -15,109 +15,108 @@
     },
     {
       "as_issued": 0,
-      "brier": 0.25323271118358504,
-      "correct": 119,
-      "direct": 229,
+      "brier": 0.2558246440458201,
+      "correct": 124,
+      "direct": 237,
       "extra_to_70": 42,
       "fallback": 0,
-      "graded": 229,
+      "graded": 237,
       "market": "spread",
       "missing": 0,
-      "point_accuracy": 0.519650655021834,
+      "point_accuracy": 0.5232067510548524,
       "proof": "certified",
       "season": "2025",
       "selected_policy_games": {
-        "incumbent": 203,
+        "incumbent": 156,
         "market": 14,
-        "two_point_gate": 12
+        "two_point_gate": 67
       },
-      "selected_targets": 229,
+      "selected_targets": 237,
       "vs_incumbent": {
         "both_correct": 115,
         "both_wrong": 102,
-        "brier": 0.2514612757709055,
-        "net": -4,
+        "brier": 0.2536544013887051,
+        "net": -2,
         "paired_weekly_95_interval": [
-          -0.052941176470588235,
-          0.005025125628140704
+          -0.043689320388349516,
+          0.018518518518518517
         ],
-        "reference_correct": 123,
-        "reference_only": 8,
-        "switch_only": 4,
+        "reference_correct": 126,
+        "reference_only": 11,
+        "switch_only": 9,
         "week_blocks": 21
       },
       "vs_kalshi": {
-        "both_correct": 66,
-        "both_wrong": 57,
-        "brier": 0.24747994288909167,
-        "net": 0,
+        "both_correct": 73,
+        "both_wrong": 61,
+        "brier": 0.24761092070780763,
+        "net": -1,
         "paired_weekly_95_interval": [
-          -0.056910569105691054,
-          0.07407407407407407
+          -0.049429657794676805,
+          0.05847953216374269
         ],
-        "reference_correct": 119,
-        "reference_only": 53,
-        "switch_only": 53,
+        "reference_correct": 125,
+        "reference_only": 52,
+        "switch_only": 51,
         "week_blocks": 21
       },
       "wilson_95": [
-        0.4551526459789245,
-        0.5835002642269452
+        0.45975660305855676,
+        0.5859165964556079
       ],
-      "wrong": 110
+      "wrong": 113
     },
     {
       "as_issued": 0,
-      "brier": 0.263839715733961,
-      "correct": 305,
-      "direct": 621,
-      "extra_to_70": 130,
+      "brier": 0.2558481375187806,
+      "correct": 323,
+      "direct": 658,
+      "extra_to_70": 138,
       "fallback": 0,
-      "graded": 621,
+      "graded": 658,
       "market": "spread",
       "missing": 0,
-      "point_accuracy": 0.49114331723027377,
+      "point_accuracy": 0.4908814589665654,
       "proof": "certified",
       "season": "2026",
       "selected_policy_games": {
-        "incumbent": 111,
-        "market": 283,
-        "two_point_gate": 227
+        "market": 544,
+        "two_point_gate": 114
       },
-      "selected_targets": 621,
+      "selected_targets": 658,
       "vs_incumbent": {
-        "both_correct": 219,
-        "both_wrong": 221,
-        "brier": 0.27413526893091056,
-        "net": -9,
+        "both_correct": 178,
+        "both_wrong": 183,
+        "brier": 0.27540675086060534,
+        "net": -7,
         "paired_weekly_95_interval": [
-          -0.03671328671328671,
-          0.007366482504604052
+          -0.03639240506329114,
+          0.014950166112956811
         ],
-        "reference_correct": 314,
-        "reference_only": 95,
-        "switch_only": 86,
+        "reference_correct": 330,
+        "reference_only": 152,
+        "switch_only": 145,
         "week_blocks": 15
       },
       "vs_kalshi": {
-        "both_correct": 237,
-        "both_wrong": 238,
-        "brier": 0.2494997158803484,
-        "net": -10,
+        "both_correct": 302,
+        "both_wrong": 306,
+        "brier": 0.2496633829708072,
+        "net": -8,
         "paired_weekly_95_interval": [
-          -0.04142011834319527,
-          0.008210180623973728
+          -0.028535980148883373,
+          0.0
         ],
-        "reference_correct": 315,
-        "reference_only": 78,
-        "switch_only": 68,
+        "reference_correct": 331,
+        "reference_only": 29,
+        "switch_only": 21,
         "week_blocks": 15
       },
       "wilson_95": [
-        0.4519996278695024,
-        0.5303959064781049
+        0.452848039780616,
+        0.5290207297863703
       ],
-      "wrong": 316
+      "wrong": 335
     },
     {
       "as_issued": 0,
@@ -242,107 +241,109 @@
     },
     {
       "as_issued": 0,
-      "brier": 0.24825950693978463,
-      "correct": 109,
-      "direct": 197,
-      "extra_to_70": 33,
-      "fallback": 5,
-      "graded": 202,
+      "brier": 0.24748827456412498,
+      "correct": 115,
+      "direct": 207,
+      "extra_to_70": 36,
+      "fallback": 8,
+      "graded": 215,
       "market": "total",
       "missing": 0,
-      "point_accuracy": 0.5396039603960396,
+      "point_accuracy": 0.5348837209302325,
       "proof": "certified",
       "season": "2025",
       "selected_policy_games": {
-        "market": 181,
-        "neighbors_only": 21
+        "market": 188,
+        "neighbors_only": 25,
+        "two_point_gate": 2
       },
-      "selected_targets": 202,
+      "selected_targets": 215,
       "vs_incumbent": {
-        "both_correct": 58,
-        "both_wrong": 47,
-        "brier": 0.25681163367291554,
-        "net": 5,
+        "both_correct": 61,
+        "both_wrong": 50,
+        "brier": 0.2564564692540752,
+        "net": 4,
         "paired_weekly_95_interval": [
-          -0.02976190476190476,
-          0.08620689655172414
+          -0.03333333333333333,
+          0.0787037037037037
         ],
-        "reference_correct": 104,
-        "reference_only": 46,
-        "switch_only": 51,
+        "reference_correct": 111,
+        "reference_only": 50,
+        "switch_only": 54,
         "week_blocks": 21
       },
       "vs_kalshi": {
-        "both_correct": 109,
-        "both_wrong": 88,
-        "brier": 0.24837100816624275,
+        "both_correct": 115,
+        "both_wrong": 95,
+        "brier": 0.24849401274812372,
         "net": -5,
         "paired_weekly_95_interval": [
-          -0.075,
+          -0.06857142857142857,
           0.0
         ],
-        "reference_correct": 114,
+        "reference_correct": 120,
         "reference_only": 5,
         "switch_only": 0,
         "week_blocks": 21
       },
       "wilson_95": [
-        0.4707705871194364,
-        0.606959137940166
+        0.4681849399345151,
+        0.6003578310780384
       ],
-      "wrong": 93
+      "wrong": 100
     },
     {
       "as_issued": 0,
-      "brier": 0.2502230227088437,
-      "correct": 272,
-      "direct": 515,
-      "extra_to_70": 120,
-      "fallback": 44,
-      "graded": 559,
+      "brier": 0.25040817219391803,
+      "correct": 295,
+      "direct": 561,
+      "extra_to_70": 130,
+      "fallback": 45,
+      "graded": 606,
       "market": "total",
       "missing": 0,
-      "point_accuracy": 0.4865831842576029,
+      "point_accuracy": 0.4867986798679868,
       "proof": "certified",
       "season": "2026",
       "selected_policy_games": {
-        "market": 110,
-        "neighbors_only": 449
+        "market": 155,
+        "neighbors_only": 446,
+        "two_point_gate": 5
       },
-      "selected_targets": 559,
+      "selected_targets": 606,
       "vs_incumbent": {
-        "both_correct": 130,
-        "both_wrong": 159,
-        "brier": 0.2648241812762723,
-        "net": 14,
+        "both_correct": 146,
+        "both_wrong": 173,
+        "brier": 0.2634493446258325,
+        "net": 11,
         "paired_weekly_95_interval": [
-          -0.02572347266881029,
-          0.08348134991119005
+          -0.0297029702970297,
+          0.06933744221879815
         ],
-        "reference_correct": 258,
-        "reference_only": 128,
-        "switch_only": 142,
+        "reference_correct": 284,
+        "reference_only": 138,
+        "switch_only": 149,
         "week_blocks": 15
       },
       "vs_kalshi": {
-        "both_correct": 229,
-        "both_wrong": 245,
-        "brier": 0.2501099957223365,
-        "net": 1,
+        "both_correct": 256,
+        "both_wrong": 267,
+        "brier": 0.24987163704218915,
+        "net": -5,
         "paired_weekly_95_interval": [
-          -0.03776978417266187,
-          0.03825136612021858
+          -0.039938556067588324,
+          0.019287833827893175
         ],
-        "reference_correct": 271,
-        "reference_only": 42,
-        "switch_only": 43,
+        "reference_correct": 300,
+        "reference_only": 44,
+        "switch_only": 39,
         "week_blocks": 15
       },
       "wilson_95": [
-        0.44538239498462234,
-        0.5279671162055641
+        0.447212115019395,
+        0.5265515578687346
       ],
-      "wrong": 287
+      "wrong": 311
     },
     {
       "as_issued": 0,
@@ -461,9 +462,9 @@
   ],
   "settings": 1,
   "source_sha256": {
-    "gate": "2f576042a100707739db2fc87dfebb22118c03fc81bc929193046caf98d3ce19",
-    "neighbors": "fb73b2ccdc389ef6300ff6611c03a2c37c59ffaffea3b39050b57f7afb12c25e",
-    "settlements": "eb28d55e7aa6b542100087d2309c94c4c6e3ba2467f62c51809d41dfaafd2cd9"
+    "gate": "128fbbaa9ffbb8a9e2c23fadd86684419d0e0c517a54575a6810c70902f2d445",
+    "neighbors": "de64363cbdb612300dead19a7b5db045bf1dce1398bc470e95693a80e538f717",
+    "settlements": "a70b0b063c367798ed796ff16e5124baa13eeaebd42b249bc19743a4336f631d"
   },
   "weekly_freezes": [
     {
@@ -514,12 +515,12 @@
     {
       "correct_before_week": {
         "incumbent": 11,
-        "market": 9,
-        "neighbors_only": 9,
+        "market": 10,
+        "neighbors_only": 10,
         "two_point_gate": 10
       },
-      "history_n": 19,
-      "latest_eligible_settlement": "2025-09-07T00:40:50.368755+00:00",
+      "history_n": 20,
+      "latest_eligible_settlement": "2025-09-07T00:40:50.468809+00:00",
       "market": "spread",
       "monday_utc": "2025-09-08T00:00:00+00:00",
       "proof": "certified",
@@ -528,13 +529,13 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 14,
-        "market": 11,
-        "neighbors_only": 12,
-        "two_point_gate": 14
+        "incumbent": 15,
+        "market": 13,
+        "neighbors_only": 14,
+        "two_point_gate": 15
       },
-      "history_n": 25,
-      "latest_eligible_settlement": "2025-09-14T05:25:31.002168+00:00",
+      "history_n": 27,
+      "latest_eligible_settlement": "2025-09-14T05:40:31.021742+00:00",
       "market": "spread",
       "monday_utc": "2025-09-15T00:00:00+00:00",
       "proof": "certified",
@@ -543,12 +544,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 16,
-        "market": 13,
-        "neighbors_only": 14,
-        "two_point_gate": 16
+        "incumbent": 17,
+        "market": 15,
+        "neighbors_only": 16,
+        "two_point_gate": 17
       },
-      "history_n": 29,
+      "history_n": 31,
       "latest_eligible_settlement": "2025-09-21T07:05:41.764601+00:00",
       "market": "spread",
       "monday_utc": "2025-09-22T00:00:00+00:00",
@@ -558,12 +559,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 18,
-        "market": 15,
-        "neighbors_only": 16,
-        "two_point_gate": 17
+        "incumbent": 19,
+        "market": 17,
+        "neighbors_only": 18,
+        "two_point_gate": 18
       },
-      "history_n": 32,
+      "history_n": 34,
       "latest_eligible_settlement": "2025-09-28T06:00:28.904055+00:00",
       "market": "spread",
       "monday_utc": "2025-09-29T00:00:00+00:00",
@@ -573,12 +574,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 19,
-        "market": 15,
-        "neighbors_only": 16,
-        "two_point_gate": 17
+        "incumbent": 20,
+        "market": 17,
+        "neighbors_only": 18,
+        "two_point_gate": 18
       },
-      "history_n": 34,
+      "history_n": 36,
       "latest_eligible_settlement": "2025-10-05T00:16:11.195347+00:00",
       "market": "spread",
       "monday_utc": "2025-10-06T00:00:00+00:00",
@@ -588,12 +589,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 28,
-        "market": 25,
-        "neighbors_only": 25,
-        "two_point_gate": 26
+        "incumbent": 30,
+        "market": 29,
+        "neighbors_only": 29,
+        "two_point_gate": 28
       },
-      "history_n": 49,
+      "history_n": 53,
       "latest_eligible_settlement": "2025-10-12T07:08:54.229933+00:00",
       "market": "spread",
       "monday_utc": "2025-10-13T00:00:00+00:00",
@@ -603,12 +604,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 36,
-        "market": 31,
-        "neighbors_only": 30,
-        "two_point_gate": 34
+        "incumbent": 38,
+        "market": 36,
+        "neighbors_only": 35,
+        "two_point_gate": 37
       },
-      "history_n": 61,
+      "history_n": 67,
       "latest_eligible_settlement": "2025-10-19T04:16:10.057848+00:00",
       "market": "spread",
       "monday_utc": "2025-10-20T00:00:00+00:00",
@@ -618,12 +619,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 50,
-        "market": 41,
-        "neighbors_only": 39,
-        "two_point_gate": 46
+        "incumbent": 52,
+        "market": 47,
+        "neighbors_only": 45,
+        "two_point_gate": 49
       },
-      "history_n": 82,
+      "history_n": 89,
       "latest_eligible_settlement": "2025-10-26T06:45:07.036294+00:00",
       "market": "spread",
       "monday_utc": "2025-10-27T00:00:00+00:00",
@@ -633,12 +634,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 58,
-        "market": 50,
-        "neighbors_only": 48,
-        "two_point_gate": 56
+        "incumbent": 61,
+        "market": 56,
+        "neighbors_only": 54,
+        "two_point_gate": 60
       },
-      "history_n": 102,
+      "history_n": 110,
       "latest_eligible_settlement": "2025-11-02T06:50:50.832739+00:00",
       "market": "spread",
       "monday_utc": "2025-11-03T00:00:00+00:00",
@@ -648,12 +649,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 71,
-        "market": 63,
-        "neighbors_only": 63,
-        "two_point_gate": 68
+        "incumbent": 74,
+        "market": 69,
+        "neighbors_only": 69,
+        "two_point_gate": 72
       },
-      "history_n": 127,
+      "history_n": 135,
       "latest_eligible_settlement": "2025-11-09T05:45:32.385772+00:00",
       "market": "spread",
       "monday_utc": "2025-11-10T00:00:00+00:00",
@@ -663,12 +664,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 87,
-        "market": 82,
-        "neighbors_only": 81,
-        "two_point_gate": 89
+        "incumbent": 90,
+        "market": 88,
+        "neighbors_only": 87,
+        "two_point_gate": 93
       },
-      "history_n": 162,
+      "history_n": 170,
       "latest_eligible_settlement": "2025-11-16T07:45:35.761623+00:00",
       "market": "spread",
       "monday_utc": "2025-11-17T00:00:00+00:00",
@@ -678,27 +679,27 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 91,
-        "market": 84,
-        "neighbors_only": 83,
-        "two_point_gate": 91
+        "incumbent": 94,
+        "market": 90,
+        "neighbors_only": 89,
+        "two_point_gate": 95
       },
-      "history_n": 167,
+      "history_n": 175,
       "latest_eligible_settlement": "2025-11-23T05:40:41.308602+00:00",
       "market": "spread",
       "monday_utc": "2025-11-24T00:00:00+00:00",
       "proof": "certified",
       "season": "2025",
-      "selected": "incumbent"
+      "selected": "two_point_gate"
     },
     {
       "correct_before_week": {
-        "incumbent": 104,
-        "market": 101,
-        "neighbors_only": 97,
-        "two_point_gate": 105
+        "incumbent": 107,
+        "market": 107,
+        "neighbors_only": 103,
+        "two_point_gate": 109
       },
-      "history_n": 196,
+      "history_n": 204,
       "latest_eligible_settlement": "2025-11-30T08:55:41.692560+00:00",
       "market": "spread",
       "monday_utc": "2025-12-08T00:00:00+00:00",
@@ -708,12 +709,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 105,
-        "market": 103,
-        "neighbors_only": 99,
-        "two_point_gate": 106
+        "incumbent": 108,
+        "market": 109,
+        "neighbors_only": 105,
+        "two_point_gate": 110
       },
-      "history_n": 198,
+      "history_n": 206,
       "latest_eligible_settlement": "2025-12-14T06:00:37.046758+00:00",
       "market": "spread",
       "monday_utc": "2025-12-15T00:00:00+00:00",
@@ -723,72 +724,72 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 109,
-        "market": 104,
-        "neighbors_only": 101,
-        "two_point_gate": 109
+        "incumbent": 112,
+        "market": 110,
+        "neighbors_only": 107,
+        "two_point_gate": 113
       },
-      "history_n": 203,
+      "history_n": 211,
       "latest_eligible_settlement": "2025-12-21T05:46:02.580139+00:00",
       "market": "spread",
       "monday_utc": "2025-12-22T00:00:00+00:00",
       "proof": "certified",
       "season": "2025",
-      "selected": "incumbent"
+      "selected": "two_point_gate"
     },
     {
       "correct_before_week": {
-        "incumbent": 114,
-        "market": 108,
-        "neighbors_only": 105,
-        "two_point_gate": 114
+        "incumbent": 117,
+        "market": 114,
+        "neighbors_only": 111,
+        "two_point_gate": 118
       },
-      "history_n": 213,
+      "history_n": 221,
       "latest_eligible_settlement": "2025-12-28T07:00:51.763293+00:00",
       "market": "spread",
       "monday_utc": "2025-12-29T00:00:00+00:00",
       "proof": "certified",
       "season": "2025",
-      "selected": "incumbent"
+      "selected": "two_point_gate"
     },
     {
       "correct_before_week": {
-        "incumbent": 123,
-        "market": 118,
-        "neighbors_only": 116,
-        "two_point_gate": 123
+        "incumbent": 126,
+        "market": 124,
+        "neighbors_only": 122,
+        "two_point_gate": 127
       },
-      "history_n": 227,
+      "history_n": 235,
       "latest_eligible_settlement": "2026-01-03T06:00:35.187934+00:00",
       "market": "spread",
       "monday_utc": "2026-01-05T00:00:00+00:00",
       "proof": "certified",
       "season": "2025",
-      "selected": "incumbent"
+      "selected": "two_point_gate"
     },
     {
       "correct_before_week": {
-        "incumbent": 123,
-        "market": 118,
-        "neighbors_only": 116,
-        "two_point_gate": 123
+        "incumbent": 126,
+        "market": 124,
+        "neighbors_only": 122,
+        "two_point_gate": 127
       },
-      "history_n": 228,
+      "history_n": 236,
       "latest_eligible_settlement": "2026-01-10T04:50:31.434780+00:00",
       "market": "spread",
       "monday_utc": "2026-01-19T00:00:00+00:00",
       "proof": "certified",
       "season": "2025",
-      "selected": "incumbent"
+      "selected": "two_point_gate"
     },
     {
       "correct_before_week": {
-        "incumbent": 123,
-        "market": 119,
-        "neighbors_only": 117,
-        "two_point_gate": 124
+        "incumbent": 126,
+        "market": 125,
+        "neighbors_only": 123,
+        "two_point_gate": 128
       },
-      "history_n": 229,
+      "history_n": 237,
       "latest_eligible_settlement": "2026-01-20T05:07:01.626517+00:00",
       "market": "spread",
       "monday_utc": "2026-08-24T00:00:00+00:00",
@@ -798,12 +799,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 127,
-        "market": 126,
-        "neighbors_only": 120,
-        "two_point_gate": 130
+        "incumbent": 130,
+        "market": 132,
+        "neighbors_only": 126,
+        "two_point_gate": 134
       },
-      "history_n": 236,
+      "history_n": 244,
       "latest_eligible_settlement": "2026-08-30T05:48:41.156248+00:00",
       "market": "spread",
       "monday_utc": "2026-08-31T00:00:00+00:00",
@@ -813,12 +814,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 153,
-        "market": 159,
-        "neighbors_only": 152,
-        "two_point_gate": 157
+        "incumbent": 156,
+        "market": 165,
+        "neighbors_only": 158,
+        "two_point_gate": 161
       },
-      "history_n": 302,
+      "history_n": 310,
       "latest_eligible_settlement": "2026-09-06T23:53:45.536017+00:00",
       "market": "spread",
       "monday_utc": "2026-09-07T00:00:00+00:00",
@@ -828,12 +829,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 186,
-        "market": 192,
-        "neighbors_only": 185,
-        "two_point_gate": 190
+        "incumbent": 190,
+        "market": 199,
+        "neighbors_only": 192,
+        "two_point_gate": 195
       },
-      "history_n": 367,
+      "history_n": 377,
       "latest_eligible_settlement": "2026-09-13T07:38:28.424830+00:00",
       "market": "spread",
       "monday_utc": "2026-09-14T00:00:00+00:00",
@@ -843,12 +844,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 209,
-        "market": 215,
-        "neighbors_only": 210,
-        "two_point_gate": 214
+        "incumbent": 217,
+        "market": 224,
+        "neighbors_only": 218,
+        "two_point_gate": 222
       },
-      "history_n": 414,
+      "history_n": 430,
       "latest_eligible_settlement": "2026-09-20T06:48:34.521135+00:00",
       "market": "spread",
       "monday_utc": "2026-09-21T00:00:00+00:00",
@@ -858,12 +859,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 235,
-        "market": 238,
-        "neighbors_only": 230,
-        "two_point_gate": 238
+        "incumbent": 244,
+        "market": 250,
+        "neighbors_only": 240,
+        "two_point_gate": 246
       },
-      "history_n": 463,
+      "history_n": 484,
       "latest_eligible_settlement": "2026-09-27T06:48:26.459804+00:00",
       "market": "spread",
       "monday_utc": "2026-09-28T00:00:00+00:00",
@@ -873,27 +874,27 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 255,
-        "market": 255,
-        "neighbors_only": 249,
-        "two_point_gate": 258
+        "incumbent": 264,
+        "market": 267,
+        "neighbors_only": 260,
+        "two_point_gate": 266
       },
-      "history_n": 504,
+      "history_n": 526,
       "latest_eligible_settlement": "2026-10-04T07:18:27.125762+00:00",
       "market": "spread",
       "monday_utc": "2026-10-05T00:00:00+00:00",
       "proof": "certified",
       "season": "2026",
-      "selected": "two_point_gate"
+      "selected": "market"
     },
     {
       "correct_before_week": {
-        "incumbent": 276,
-        "market": 270,
-        "neighbors_only": 264,
-        "two_point_gate": 277
+        "incumbent": 287,
+        "market": 286,
+        "neighbors_only": 277,
+        "two_point_gate": 288
       },
-      "history_n": 541,
+      "history_n": 567,
       "latest_eligible_settlement": "2026-10-11T06:38:23.670457+00:00",
       "market": "spread",
       "monday_utc": "2026-10-12T00:00:00+00:00",
@@ -903,27 +904,27 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 298,
-        "market": 297,
-        "neighbors_only": 288,
-        "two_point_gate": 301
+        "incumbent": 310,
+        "market": 313,
+        "neighbors_only": 302,
+        "two_point_gate": 313
       },
-      "history_n": 579,
+      "history_n": 607,
       "latest_eligible_settlement": "2026-10-18T06:48:26.827137+00:00",
       "market": "spread",
       "monday_utc": "2026-10-19T00:00:00+00:00",
       "proof": "certified",
       "season": "2026",
-      "selected": "two_point_gate"
+      "selected": "market"
     },
     {
       "correct_before_week": {
-        "incumbent": 316,
-        "market": 317,
-        "neighbors_only": 309,
-        "two_point_gate": 317
+        "incumbent": 330,
+        "market": 333,
+        "neighbors_only": 323,
+        "two_point_gate": 329
       },
-      "history_n": 619,
+      "history_n": 649,
       "latest_eligible_settlement": "2026-10-25T05:58:27.435128+00:00",
       "market": "spread",
       "monday_utc": "2026-10-26T00:00:00+00:00",
@@ -933,27 +934,27 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 335,
-        "market": 335,
-        "neighbors_only": 329,
-        "two_point_gate": 336
+        "incumbent": 351,
+        "market": 356,
+        "neighbors_only": 347,
+        "two_point_gate": 350
       },
-      "history_n": 655,
+      "history_n": 694,
       "latest_eligible_settlement": "2026-11-01T06:38:23.564223+00:00",
       "market": "spread",
       "monday_utc": "2026-11-02T00:00:00+00:00",
       "proof": "certified",
       "season": "2026",
-      "selected": "two_point_gate"
+      "selected": "market"
     },
     {
       "correct_before_week": {
-        "incumbent": 350,
-        "market": 352,
-        "neighbors_only": 348,
-        "two_point_gate": 351
+        "incumbent": 366,
+        "market": 373,
+        "neighbors_only": 366,
+        "two_point_gate": 365
       },
-      "history_n": 693,
+      "history_n": 732,
       "latest_eligible_settlement": "2026-11-08T06:28:37.068834+00:00",
       "market": "spread",
       "monday_utc": "2026-11-09T00:00:00+00:00",
@@ -963,48 +964,48 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 377,
-        "market": 375,
-        "neighbors_only": 372,
-        "two_point_gate": 376
+        "incumbent": 395,
+        "market": 397,
+        "neighbors_only": 391,
+        "two_point_gate": 392
       },
-      "history_n": 739,
+      "history_n": 781,
       "latest_eligible_settlement": "2026-11-15T21:23:54.581071+00:00",
       "market": "spread",
       "monday_utc": "2026-11-16T00:00:00+00:00",
       "proof": "certified",
       "season": "2026",
-      "selected": "incumbent"
+      "selected": "market"
     },
     {
       "correct_before_week": {
-        "incumbent": 406,
-        "market": 404,
-        "neighbors_only": 401,
-        "two_point_gate": 404
+        "incumbent": 425,
+        "market": 426,
+        "neighbors_only": 421,
+        "two_point_gate": 420
       },
-      "history_n": 789,
+      "history_n": 832,
       "latest_eligible_settlement": "2026-11-22T07:28:24.121987+00:00",
       "market": "spread",
       "monday_utc": "2026-11-23T00:00:00+00:00",
       "proof": "certified",
       "season": "2026",
-      "selected": "incumbent"
+      "selected": "market"
     },
     {
       "correct_before_week": {
-        "incumbent": 431,
-        "market": 428,
-        "neighbors_only": 426,
-        "two_point_gate": 425
+        "incumbent": 450,
+        "market": 450,
+        "neighbors_only": 448,
+        "two_point_gate": 441
       },
-      "history_n": 840,
+      "history_n": 885,
       "latest_eligible_settlement": "2026-11-29T07:28:25.858369+00:00",
       "market": "spread",
       "monday_utc": "2026-11-30T00:00:00+00:00",
       "proof": "certified",
       "season": "2026",
-      "selected": "incumbent"
+      "selected": "market"
     },
     {
       "correct_before_week": {
@@ -1653,12 +1654,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 14,
-        "market": 18,
-        "neighbors_only": 19,
-        "two_point_gate": 17
+        "incumbent": 15,
+        "market": 19,
+        "neighbors_only": 20,
+        "two_point_gate": 18
       },
-      "history_n": 27,
+      "history_n": 28,
       "latest_eligible_settlement": "2025-10-05T00:26:26.187738+00:00",
       "market": "total",
       "monday_utc": "2025-10-06T00:00:00+00:00",
@@ -1668,12 +1669,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 22,
-        "market": 27,
-        "neighbors_only": 24,
-        "two_point_gate": 25
+        "incumbent": 24,
+        "market": 29,
+        "neighbors_only": 26,
+        "two_point_gate": 28
       },
-      "history_n": 40,
+      "history_n": 44,
       "latest_eligible_settlement": "2025-10-12T08:01:23.755944+00:00",
       "market": "total",
       "monday_utc": "2025-10-13T00:00:00+00:00",
@@ -1683,12 +1684,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 27,
-        "market": 31,
-        "neighbors_only": 28,
-        "two_point_gate": 29
+        "incumbent": 29,
+        "market": 33,
+        "neighbors_only": 30,
+        "two_point_gate": 32
       },
-      "history_n": 51,
+      "history_n": 57,
       "latest_eligible_settlement": "2025-10-19T04:06:25.847414+00:00",
       "market": "total",
       "monday_utc": "2025-10-20T00:00:00+00:00",
@@ -1698,12 +1699,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 36,
-        "market": 42,
-        "neighbors_only": 40,
-        "two_point_gate": 40
+        "incumbent": 40,
+        "market": 46,
+        "neighbors_only": 44,
+        "two_point_gate": 44
       },
-      "history_n": 68,
+      "history_n": 77,
       "latest_eligible_settlement": "2025-10-26T06:45:07.042439+00:00",
       "market": "total",
       "monday_utc": "2025-10-27T00:00:00+00:00",
@@ -1713,12 +1714,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 44,
-        "market": 50,
-        "neighbors_only": 48,
-        "two_point_gate": 49
+        "incumbent": 50,
+        "market": 56,
+        "neighbors_only": 53,
+        "two_point_gate": 56
       },
-      "history_n": 85,
+      "history_n": 97,
       "latest_eligible_settlement": "2025-11-02T06:50:52.028494+00:00",
       "market": "total",
       "monday_utc": "2025-11-03T00:00:00+00:00",
@@ -1728,12 +1729,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 61,
-        "market": 66,
-        "neighbors_only": 64,
-        "two_point_gate": 65
+        "incumbent": 67,
+        "market": 72,
+        "neighbors_only": 69,
+        "two_point_gate": 72
       },
-      "history_n": 111,
+      "history_n": 123,
       "latest_eligible_settlement": "2025-11-09T06:40:26.758120+00:00",
       "market": "total",
       "monday_utc": "2025-11-10T00:00:00+00:00",
@@ -1743,12 +1744,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 73,
-        "market": 78,
-        "neighbors_only": 77,
-        "two_point_gate": 77
+        "incumbent": 79,
+        "market": 84,
+        "neighbors_only": 82,
+        "two_point_gate": 84
       },
-      "history_n": 135,
+      "history_n": 147,
       "latest_eligible_settlement": "2025-11-16T07:45:31.555634+00:00",
       "market": "total",
       "monday_utc": "2025-11-17T00:00:00+00:00",
@@ -1758,12 +1759,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 74,
-        "market": 81,
-        "neighbors_only": 79,
-        "two_point_gate": 79
+        "incumbent": 80,
+        "market": 87,
+        "neighbors_only": 84,
+        "two_point_gate": 86
       },
-      "history_n": 138,
+      "history_n": 150,
       "latest_eligible_settlement": "2025-11-23T05:40:39.117752+00:00",
       "market": "total",
       "monday_utc": "2025-11-24T00:00:00+00:00",
@@ -1773,12 +1774,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 86,
-        "market": 96,
-        "neighbors_only": 95,
-        "two_point_gate": 93
+        "incumbent": 92,
+        "market": 102,
+        "neighbors_only": 100,
+        "two_point_gate": 100
       },
-      "history_n": 167,
+      "history_n": 179,
       "latest_eligible_settlement": "2025-11-30T08:55:35.128986+00:00",
       "market": "total",
       "monday_utc": "2025-12-08T00:00:00+00:00",
@@ -1788,12 +1789,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 87,
-        "market": 97,
-        "neighbors_only": 96,
-        "two_point_gate": 94
+        "incumbent": 93,
+        "market": 103,
+        "neighbors_only": 101,
+        "two_point_gate": 101
       },
-      "history_n": 169,
+      "history_n": 181,
       "latest_eligible_settlement": "2025-12-14T06:00:32.691754+00:00",
       "market": "total",
       "monday_utc": "2025-12-15T00:00:00+00:00",
@@ -1803,13 +1804,13 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 88,
-        "market": 98,
-        "neighbors_only": 97,
-        "two_point_gate": 95
+        "incumbent": 95,
+        "market": 104,
+        "neighbors_only": 102,
+        "two_point_gate": 103
       },
-      "history_n": 173,
-      "latest_eligible_settlement": "2025-12-20T21:21:01.256152+00:00",
+      "history_n": 186,
+      "latest_eligible_settlement": "2025-12-21T05:46:02.893606+00:00",
       "market": "total",
       "monday_utc": "2025-12-22T00:00:00+00:00",
       "proof": "certified",
@@ -1818,12 +1819,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 95,
-        "market": 105,
-        "neighbors_only": 104,
-        "two_point_gate": 102
+        "incumbent": 102,
+        "market": 111,
+        "neighbors_only": 109,
+        "two_point_gate": 110
       },
-      "history_n": 184,
+      "history_n": 197,
       "latest_eligible_settlement": "2025-12-28T07:06:11.726068+00:00",
       "market": "total",
       "monday_utc": "2025-12-29T00:00:00+00:00",
@@ -1833,57 +1834,57 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 102,
-        "market": 112,
-        "neighbors_only": 110,
-        "two_point_gate": 111
+        "incumbent": 109,
+        "market": 118,
+        "neighbors_only": 115,
+        "two_point_gate": 119
       },
-      "history_n": 200,
+      "history_n": 213,
       "latest_eligible_settlement": "2026-01-03T06:00:35.089565+00:00",
       "market": "total",
       "monday_utc": "2026-01-05T00:00:00+00:00",
       "proof": "certified",
       "season": "2025",
-      "selected": "market"
+      "selected": "two_point_gate"
     },
     {
       "correct_before_week": {
-        "incumbent": 103,
-        "market": 113,
-        "neighbors_only": 111,
-        "two_point_gate": 112
+        "incumbent": 110,
+        "market": 119,
+        "neighbors_only": 116,
+        "two_point_gate": 120
       },
-      "history_n": 201,
+      "history_n": 214,
       "latest_eligible_settlement": "2026-01-10T04:50:41.440435+00:00",
       "market": "total",
       "monday_utc": "2026-01-19T00:00:00+00:00",
       "proof": "certified",
       "season": "2025",
-      "selected": "market"
+      "selected": "two_point_gate"
     },
     {
       "correct_before_week": {
-        "incumbent": 104,
-        "market": 114,
-        "neighbors_only": 112,
-        "two_point_gate": 113
+        "incumbent": 111,
+        "market": 120,
+        "neighbors_only": 117,
+        "two_point_gate": 121
       },
-      "history_n": 202,
+      "history_n": 215,
       "latest_eligible_settlement": "2026-01-20T05:10:31.104042+00:00",
       "market": "total",
       "monday_utc": "2026-08-24T00:00:00+00:00",
       "proof": "certified",
       "season": "2026",
-      "selected": "market"
+      "selected": "two_point_gate"
     },
     {
       "correct_before_week": {
-        "incumbent": 104,
-        "market": 117,
-        "neighbors_only": 114,
-        "two_point_gate": 115
+        "incumbent": 111,
+        "market": 123,
+        "neighbors_only": 119,
+        "two_point_gate": 123
       },
-      "history_n": 207,
+      "history_n": 220,
       "latest_eligible_settlement": "2026-08-30T05:48:41.117939+00:00",
       "market": "total",
       "monday_utc": "2026-08-31T00:00:00+00:00",
@@ -1893,12 +1894,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 134,
-        "market": 146,
-        "neighbors_only": 144,
-        "two_point_gate": 135
+        "incumbent": 142,
+        "market": 153,
+        "neighbors_only": 150,
+        "two_point_gate": 144
       },
-      "history_n": 268,
+      "history_n": 283,
       "latest_eligible_settlement": "2026-09-06T23:53:45.563253+00:00",
       "market": "total",
       "monday_utc": "2026-09-07T00:00:00+00:00",
@@ -1908,12 +1909,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 158,
-        "market": 162,
-        "neighbors_only": 166,
-        "two_point_gate": 154
+        "incumbent": 167,
+        "market": 172,
+        "neighbors_only": 174,
+        "two_point_gate": 164
       },
-      "history_n": 312,
+      "history_n": 331,
       "latest_eligible_settlement": "2026-09-13T07:38:28.410536+00:00",
       "market": "total",
       "monday_utc": "2026-09-14T00:00:00+00:00",
@@ -1923,12 +1924,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 175,
-        "market": 182,
-        "neighbors_only": 187,
-        "two_point_gate": 169
+        "incumbent": 186,
+        "market": 193,
+        "neighbors_only": 196,
+        "two_point_gate": 180
       },
-      "history_n": 351,
+      "history_n": 373,
       "latest_eligible_settlement": "2026-09-20T06:48:34.531714+00:00",
       "market": "total",
       "monday_utc": "2026-09-21T00:00:00+00:00",
@@ -1938,12 +1939,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 194,
-        "market": 201,
-        "neighbors_only": 209,
-        "two_point_gate": 189
+        "incumbent": 209,
+        "market": 217,
+        "neighbors_only": 222,
+        "two_point_gate": 205
       },
-      "history_n": 397,
+      "history_n": 424,
       "latest_eligible_settlement": "2026-09-27T06:48:26.465522+00:00",
       "market": "total",
       "monday_utc": "2026-09-28T00:00:00+00:00",
@@ -1953,12 +1954,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 207,
-        "market": 220,
-        "neighbors_only": 225,
-        "two_point_gate": 205
+        "incumbent": 224,
+        "market": 240,
+        "neighbors_only": 242,
+        "two_point_gate": 223
       },
-      "history_n": 431,
+      "history_n": 463,
       "latest_eligible_settlement": "2026-10-04T07:18:37.140302+00:00",
       "market": "total",
       "monday_utc": "2026-10-05T00:00:00+00:00",
@@ -1968,12 +1969,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 223,
-        "market": 238,
-        "neighbors_only": 245,
-        "two_point_gate": 219
+        "incumbent": 243,
+        "market": 261,
+        "neighbors_only": 265,
+        "two_point_gate": 240
       },
-      "history_n": 467,
+      "history_n": 503,
       "latest_eligible_settlement": "2026-10-11T06:38:23.648615+00:00",
       "market": "total",
       "monday_utc": "2026-10-12T00:00:00+00:00",
@@ -1983,12 +1984,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 240,
-        "market": 257,
-        "neighbors_only": 267,
-        "two_point_gate": 241
+        "incumbent": 262,
+        "market": 283,
+        "neighbors_only": 289,
+        "two_point_gate": 264
       },
-      "history_n": 506,
+      "history_n": 546,
       "latest_eligible_settlement": "2026-10-18T06:48:26.780900+00:00",
       "market": "total",
       "monday_utc": "2026-10-19T00:00:00+00:00",
@@ -1998,12 +1999,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 253,
-        "market": 275,
-        "neighbors_only": 280,
-        "two_point_gate": 258
+        "incumbent": 277,
+        "market": 306,
+        "neighbors_only": 307,
+        "two_point_gate": 285
       },
-      "history_n": 538,
+      "history_n": 585,
       "latest_eligible_settlement": "2026-10-25T05:58:32.367081+00:00",
       "market": "total",
       "monday_utc": "2026-10-26T00:00:00+00:00",
@@ -2013,12 +2014,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 267,
-        "market": 292,
-        "neighbors_only": 301,
-        "two_point_gate": 275
+        "incumbent": 293,
+        "market": 325,
+        "neighbors_only": 328,
+        "two_point_gate": 304
       },
-      "history_n": 576,
+      "history_n": 625,
       "latest_eligible_settlement": "2026-11-01T06:38:18.528968+00:00",
       "market": "total",
       "monday_utc": "2026-11-02T00:00:00+00:00",
@@ -2028,27 +2029,27 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 285,
-        "market": 315,
-        "neighbors_only": 319,
-        "two_point_gate": 294
+        "incumbent": 312,
+        "market": 348,
+        "neighbors_only": 346,
+        "two_point_gate": 324
       },
-      "history_n": 616,
+      "history_n": 668,
       "latest_eligible_settlement": "2026-11-08T04:33:42.054583+00:00",
       "market": "total",
       "monday_utc": "2026-11-09T00:00:00+00:00",
       "proof": "certified",
       "season": "2026",
-      "selected": "neighbors_only"
+      "selected": "market"
     },
     {
       "correct_before_week": {
-        "incumbent": 311,
-        "market": 334,
-        "neighbors_only": 341,
-        "two_point_gate": 319
+        "incumbent": 339,
+        "market": 368,
+        "neighbors_only": 369,
+        "two_point_gate": 350
       },
-      "history_n": 658,
+      "history_n": 712,
       "latest_eligible_settlement": "2026-11-15T21:23:29.575234+00:00",
       "market": "total",
       "monday_utc": "2026-11-16T00:00:00+00:00",
@@ -2058,12 +2059,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 334,
-        "market": 356,
-        "neighbors_only": 364,
-        "two_point_gate": 340
+        "incumbent": 366,
+        "market": 391,
+        "neighbors_only": 394,
+        "two_point_gate": 373
       },
-      "history_n": 698,
+      "history_n": 757,
       "latest_eligible_settlement": "2026-11-22T07:28:24.144750+00:00",
       "market": "total",
       "monday_utc": "2026-11-23T00:00:00+00:00",
@@ -2073,12 +2074,12 @@
     },
     {
       "correct_before_week": {
-        "incumbent": 356,
-        "market": 378,
-        "neighbors_only": 383,
-        "two_point_gate": 364
+        "incumbent": 389,
+        "market": 413,
+        "neighbors_only": 414,
+        "two_point_gate": 398
       },
-      "history_n": 751,
+      "history_n": 811,
       "latest_eligible_settlement": "2026-11-29T07:28:30.864657+00:00",
       "market": "total",
       "monday_utc": "2026-11-30T00:00:00+00:00",
