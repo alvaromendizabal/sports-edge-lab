@@ -3,10 +3,10 @@
   "registered_trials": 2,
   "registration_sha256": "58c9113196e9262e1d3531bd69ad6e29496065a63e6915a6b4d8ef4067d812df",
   "input_sha256": {
-    "menus.jsonl.gz": "22b19c580576b861c023a489fe6f9d077dae501cebc6243953b4d27c308713d0",
-    "targets.jsonl": "47bad28d01067e821b7c5448fd7c402ba216963857b75731cdb5f0233d5704b2",
-    "settlements.jsonl": "1ebc56583643e44f7cd95e1c293bbecd77331e88e975fe70dfa5fb57104b55f5",
-    "VALIDATION_PICKS.csv.gz": "c156d82a1c5101888c9bd584fe00da88b14a11aa6b3fd2846dd9f851877ff063"
+    "menus.jsonl.gz": "d75136e0232f9fd4f2b8bb0100fd2ed164c4653ca5ba0df04af5d20c5bf791ce",
+    "targets.jsonl": "c950385914681c4a93b349f46b6b09afab5a1c2c7df0cfed771c3d3b72ae1802",
+    "settlements.jsonl": "eb28d55e7aa6b542100087d2309c94c4c6e3ba2467f62c51809d41dfaafd2cd9",
+    "VALIDATION_PICKS.csv.gz": "fc61066b26424a8de270d26114b5eb00a6782a95b92d816bf576204a4dca6ded"
   },
   "score_history_sha256": "e7b4906873df58feceee4150cc9741b92ed56554b1873e237f7893953962ca4f",
   "prior_folds": {
@@ -24,9 +24,9 @@
     }
   },
   "code_sha256": "e3840ff3303430cf47ac206333b8a71a9d3f5ed10385cc6db1515eb556d39fcc",
-  "private_decisions_sha256": "a2a162cba06346d38020bb2b93bb8adb96ffee97f656d809f2ebc62b05eaecd4",
-  "outcome_free_decisions_sha256": "c893cb6b5f8f729a5a89c96eabcc9be05c575d3a356c198bfbcf19316e7d50b5",
-  "held_contract_decisions": 8276,
+  "private_decisions_sha256": "fb73b2ccdc389ef6300ff6611c03a2c37c59ffaffea3b39050b57f7afb12c25e",
+  "outcome_free_decisions_sha256": "63e84cb1401d288c9c8cb55a5271d89592ea5d713de9b00df416ddb14d3c3bf1",
+  "held_contract_decisions": 8294,
   "scorecards": [
     {
       "season": "2024",
@@ -524,57 +524,57 @@
       "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 934,
       "completed": 934,
-      "selected": 227,
-      "graded": 227,
-      "correct": 115,
-      "wrong": 112,
-      "accuracy": 0.5066079295154186,
+      "selected": 229,
+      "graded": 229,
+      "correct": 116,
+      "wrong": 113,
+      "accuracy": 0.5065502183406113,
       "wilson95": [
-        0.4420032863305029,
-        0.5709926460957008
+        0.4422249637294096,
+        0.570659339672547
       ],
-      "direct": 153,
-      "fallback": 74,
+      "direct": 154,
+      "fallback": 75,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 227,
-        "brier": 0.2474368463296962
+        "n": 229,
+        "brier": 0.24744679645545836
       },
       "vs_market": {
-        "graded": 227,
-        "gate_correct": 115,
-        "reference_correct": 118,
-        "both_correct": 112,
+        "graded": 229,
+        "gate_correct": 116,
+        "reference_correct": 119,
+        "both_correct": 113,
         "gate_only": 3,
         "reference_only": 6,
-        "both_wrong": 106,
+        "both_wrong": 107,
         "net": -3,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.032788809358885555,
-          0.00952609890109889
+          -0.03255813953488372,
+          0.009435080032191713
         ],
         "mcnemar_exact": 0.5078125
       },
       "vs_incumbent": {
-        "graded": 227,
-        "gate_correct": 115,
-        "reference_correct": 122,
-        "both_correct": 60,
+        "graded": 229,
+        "gate_correct": 116,
+        "reference_correct": 123,
+        "both_correct": 61,
         "gate_only": 55,
         "reference_only": 62,
-        "both_wrong": 50,
+        "both_wrong": 51,
         "net": -7,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.12669148936170213,
-          0.03629769866247046
+          -0.1250206953642384,
+          0.036147308266297806
         ],
         "mcnemar_exact": 0.579290250187703
       },
-      "extra_correct_for_70": 44,
+      "extra_correct_for_70": 45,
       "as_issued": 0
     },
     {
@@ -585,57 +585,57 @@
       "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 934,
       "completed": 934,
-      "selected": 227,
-      "graded": 227,
-      "correct": 116,
-      "wrong": 111,
-      "accuracy": 0.5110132158590308,
+      "selected": 229,
+      "graded": 229,
+      "correct": 117,
+      "wrong": 112,
+      "accuracy": 0.5109170305676856,
       "wilson95": [
-        0.44634511257532133,
-        0.5753147748016847
+        0.446529368741268,
+        0.574944470261993
       ],
-      "direct": 153,
-      "fallback": 74,
+      "direct": 154,
+      "fallback": 75,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 227,
-        "brier": 0.24745995773652646
+        "n": 229,
+        "brier": 0.24747539541348698
       },
       "vs_market": {
-        "graded": 227,
-        "gate_correct": 116,
-        "reference_correct": 118,
-        "both_correct": 106,
+        "graded": 229,
+        "gate_correct": 117,
+        "reference_correct": 119,
+        "both_correct": 107,
         "gate_only": 10,
         "reference_only": 12,
-        "both_wrong": 99,
+        "both_wrong": 100,
         "net": -2,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.04514249213836478,
-          0.03365638185654007
+          -0.04483049205734212,
+          0.033179304897314355
         ],
         "mcnemar_exact": 0.8318119049072266
       },
       "vs_incumbent": {
-        "graded": 227,
-        "gate_correct": 116,
-        "reference_correct": 122,
-        "both_correct": 62,
+        "graded": 229,
+        "gate_correct": 117,
+        "reference_correct": 123,
+        "both_correct": 63,
         "gate_only": 54,
         "reference_only": 60,
-        "both_wrong": 51,
+        "both_wrong": 52,
         "net": -6,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.11256127141341149,
-          0.03847087378640772
+          -0.11065011820330968,
+          0.03792836310608815
         ],
         "mcnemar_exact": 0.63976936864295
       },
-      "extra_correct_for_70": 43,
+      "extra_correct_for_70": 44,
       "as_issued": 0
     },
     {
@@ -768,57 +768,57 @@
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 934,
       "completed": 934,
-      "selected": 196,
-      "graded": 196,
-      "correct": 105,
+      "selected": 202,
+      "graded": 202,
+      "correct": 111,
       "wrong": 91,
-      "accuracy": 0.5357142857142857,
+      "accuracy": 0.5495049504950495,
       "wilson95": [
-        0.4658787555009272,
-        0.6041767779335108
+        0.48060554898727054,
+        0.6165566073372324
       ],
-      "direct": 134,
-      "fallback": 62,
+      "direct": 136,
+      "fallback": 66,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 196,
-        "brier": 0.24847006753242398
+        "n": 202,
+        "brier": 0.24789324369382978
       },
       "vs_market": {
-        "graded": 196,
-        "gate_correct": 105,
-        "reference_correct": 108,
-        "both_correct": 102,
+        "graded": 202,
+        "gate_correct": 111,
+        "reference_correct": 114,
+        "both_correct": 108,
         "gate_only": 3,
         "reference_only": 6,
         "both_wrong": 85,
         "net": -3,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.04666822429906542,
-          0.01276595744680851
+          -0.0447777926510943,
+          0.01235084456841776
         ],
         "mcnemar_exact": 0.5078125
       },
       "vs_incumbent": {
-        "graded": 196,
-        "gate_correct": 105,
-        "reference_correct": 99,
-        "both_correct": 53,
-        "gate_only": 52,
+        "graded": 202,
+        "gate_correct": 111,
+        "reference_correct": 104,
+        "both_correct": 58,
+        "gate_only": 53,
         "reference_only": 46,
         "both_wrong": 45,
-        "net": 6,
+        "net": 7,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.012423004561738098,
-          0.08377216686370545
+          -0.008299619640387276,
+          0.08676758439224729
         ],
-        "mcnemar_exact": 0.613734467630139
+        "mcnemar_exact": 0.546713483598813
       },
-      "extra_correct_for_70": 33,
+      "extra_correct_for_70": 31,
       "as_issued": 0
     },
     {
@@ -829,57 +829,57 @@
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 934,
       "completed": 934,
-      "selected": 196,
-      "graded": 196,
-      "correct": 106,
+      "selected": 202,
+      "graded": 202,
+      "correct": 112,
       "wrong": 90,
-      "accuracy": 0.5408163265306123,
+      "accuracy": 0.5544554455445545,
       "wilson95": [
-        0.47093597117600566,
-        0.6091274956062092
+        0.48553302133434256,
+        0.6213453506226108
       ],
-      "direct": 134,
-      "fallback": 62,
+      "direct": 136,
+      "fallback": 66,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 196,
-        "brier": 0.2480065089604401
+        "n": 202,
+        "brier": 0.24747830904352872
       },
       "vs_market": {
-        "graded": 196,
-        "gate_correct": 106,
-        "reference_correct": 108,
-        "both_correct": 96,
+        "graded": 202,
+        "gate_correct": 112,
+        "reference_correct": 114,
+        "both_correct": 102,
         "gate_only": 10,
         "reference_only": 12,
         "both_wrong": 78,
         "net": -2,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.06396283829729363,
-          0.030049421251137954
+          -0.06145466265577997,
+          0.029663539144471333
         ],
         "mcnemar_exact": 0.8318119049072266
       },
       "vs_incumbent": {
-        "graded": 196,
-        "gate_correct": 106,
-        "reference_correct": 99,
-        "both_correct": 53,
-        "gate_only": 53,
+        "graded": 202,
+        "gate_correct": 112,
+        "reference_correct": 104,
+        "both_correct": 58,
+        "gate_only": 54,
         "reference_only": 46,
         "both_wrong": 44,
-        "net": 7,
+        "net": 8,
         "week_blocks": 21,
         "delta_ci95": [
-          -0.031588560442201395,
-          0.10527133050016341
+          -0.026599300261690748,
+          0.1079354926100959
         ],
-        "mcnemar_exact": 0.546713483598813
+        "mcnemar_exact": 0.4841184136072915
       },
-      "extra_correct_for_70": 32,
+      "extra_correct_for_70": 30,
       "as_issued": 0
     },
     {
@@ -1256,53 +1256,53 @@
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 949,
       "completed": 901,
-      "selected": 558,
-      "graded": 558,
-      "correct": 272,
+      "selected": 559,
+      "graded": 559,
+      "correct": 273,
       "wrong": 286,
-      "accuracy": 0.4874551971326165,
+      "accuracy": 0.4883720930232558,
       "wilson95": [
-        0.44621001769359103,
-        0.5288719208493814
+        0.4471554170051303,
+        0.5297474926930315
       ],
-      "direct": 501,
+      "direct": 502,
       "fallback": 57,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 558,
-        "brier": 0.2500624487552145
+        "n": 559,
+        "brier": 0.25005817922705736
       },
       "vs_market": {
-        "graded": 558,
-        "gate_correct": 272,
-        "reference_correct": 270,
-        "both_correct": 251,
+        "graded": 559,
+        "gate_correct": 273,
+        "reference_correct": 271,
+        "both_correct": 252,
         "gate_only": 21,
         "reference_only": 19,
         "both_wrong": 267,
         "net": 2,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.023851259519991983,
-          0.030155913496051658
+          -0.0237701107607729,
+          0.03015456068219885
         ],
         "mcnemar_exact": 0.8746293123804207
       },
       "vs_incumbent": {
-        "graded": 558,
-        "gate_correct": 272,
-        "reference_correct": 257,
-        "both_correct": 134,
+        "graded": 559,
+        "gate_correct": 273,
+        "reference_correct": 258,
+        "both_correct": 135,
         "gate_only": 138,
         "reference_only": 123,
         "both_wrong": 163,
         "net": 15,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.023153751623075494,
-          0.07584293962620955
+          -0.023152777777777776,
+          0.07578391720346689
         ],
         "mcnemar_exact": 0.38621172101798695
       },
@@ -1317,57 +1317,57 @@
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "official_fixtures": 949,
       "completed": 901,
-      "selected": 558,
-      "graded": 558,
+      "selected": 559,
+      "graded": 559,
       "correct": 278,
-      "wrong": 280,
-      "accuracy": 0.4982078853046595,
+      "wrong": 281,
+      "accuracy": 0.49731663685152055,
       "wilson95": [
-        0.456876524847895,
-        0.5395637520868153
+        0.45602840869751243,
+        0.538641493540525
       ],
-      "direct": 501,
+      "direct": 502,
       "fallback": 57,
       "missing": 0,
       "unsettled_or_void": 0,
       "inverted_neighbor_slopes": 0,
       "brier": {
-        "n": 558,
-        "brier": 0.250046718352563
+        "n": 559,
+        "brier": 0.2500471558696279
       },
       "vs_market": {
-        "graded": 558,
+        "graded": 559,
         "gate_correct": 278,
-        "reference_correct": 270,
+        "reference_correct": 271,
         "both_correct": 221,
         "gate_only": 57,
-        "reference_only": 49,
+        "reference_only": 50,
         "both_wrong": 231,
-        "net": 8,
+        "net": 7,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.02734290899025005,
-          0.05534632795750316
+          -0.03045962361181921,
+          0.054676136257408324
         ],
-        "mcnemar_exact": 0.49675439302894575
+        "mcnemar_exact": 0.5620926850537895
       },
       "vs_incumbent": {
-        "graded": 558,
+        "graded": 559,
         "gate_correct": 278,
-        "reference_correct": 257,
+        "reference_correct": 258,
         "both_correct": 138,
         "gate_only": 140,
-        "reference_only": 119,
+        "reference_only": 120,
         "both_wrong": 161,
-        "net": 21,
+        "net": 20,
         "week_blocks": 15,
         "delta_ci95": [
-          -0.0019124515835042132,
-          0.07980545423810359
+          -0.0048364075537988575,
+          0.07858546168958742
         ],
-        "mcnemar_exact": 0.2138841337925186
+        "mcnemar_exact": 0.23860723561044284
       },
-      "extra_correct_for_70": 113,
+      "extra_correct_for_70": 114,
       "as_issued": 0
     },
     {

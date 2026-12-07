@@ -1,12 +1,12 @@
 # FBS 2026 season · V15 validation
 
-Owner owner evidence as of 2026-12-07T21:07:03.484175+00:00. The schedule contains **949 fixtures**, including **901 completed**. The season includes postseason games played in January 2027.
+Owner owner evidence as of 2026-12-07T21:56:55.437815+00:00. The schedule contains **949 fixtures**, including **901 completed**. The season includes postseason games played in January 2027.
 
 | Market / selection proof | Final | Selected | Unresolved | Fixed model correct–wrong | Accuracy (95% Wilson) | Model / Kalshi correct (matched games) | Model only / Kalshi only | Extra correct for 70% |
 |---|---:|---:|---:|---|---|---|---:|---:|
 | Winner · established | 901 | 901 | 0 | 670–231 | 74.4% (71.4%–77.1%) | 558 / 591 (780) | 36 / 69 | 0 |
 | Spread · certified | 901 | 621 | 280 | 314–307 | 50.6% (46.6%–54.5%) | 314 / 315 (621) | 163 / 164 | 121 |
-| Total · certified | 901 | 558 | 343 | 257–301 | 46.1% (42.0%–50.2%) | 257 / 270 (558) | 130 / 143 | 134 |
+| Total · certified | 901 | 559 | 342 | 258–301 | 46.2% (42.1%–50.3%) | 258 / 271 (559) | 130 / 143 | 134 |
 | Spread · observed | 901 | 897 | 4 | 446–451 | 49.7% (46.5%–53.0%) | 446 / 458 (897) | 229 / 241 | 182 |
 | Total · observed | 901 | 892 | 9 | 422–470 | 47.3% (44.1%–50.6%) | 422 / 444 (892) | 193 / 215 | 203 |
 
@@ -26,7 +26,7 @@ Historical policy selection remains provisional wherever 2024 or 2025 validation
 |---|---:|---:|---:|
 | Winner · established | 690 / 901 | 704 / 901 | 49 |
 | Spread · certified | 304 / 621 | 337 / 621 | 49 |
-| Total · certified | 269 / 558 | 287 / 558 | 18 |
+| Total · certified | 270 / 559 | 285 / 559 | 18 |
 | Spread · observed | 438 / 897 | 482 / 897 | 49 |
 | Total · observed | 432 / 892 | 456 / 892 | 18 |
 
@@ -34,6 +34,6 @@ Historical policy selection remains provisional wherever 2024 or 2025 validation
 
 ## Additional validation and source evidence
 
-[batch-native-source.json](batch-native-source.json) · [latest-pregame-models.json](latest-pregame-models.json) · [weekly-switch-scorecards.json](weekly-switch-scorecards.json) · [held-week-logit-scorecards.json](held-week-logit-scorecards.json) · [held-week-ablations.json](held-week-ablations.json) · [v161-neighbor-scorecards.json](v161-neighbor-scorecards.json) · [v161-transfer-scorecards.json](v161-transfer-scorecards.json) · [v161-transfer-registration.json](v161-transfer-registration.json) · [v160-validation-scorecards.csv](v160-validation-scorecards.csv) · [v160-transfer-results.json](v160-transfer-results.json) · [v160-validation-registration.json](v160-validation-registration.json) · [v160-source-coverage.json](v160-source-coverage.json) · [v160-historical-ranking.csv](v160-historical-ranking.csv) · [v160-target-coverage.json](v160-target-coverage.json) · [v160-validation-picks.csv.gz](v160-validation-picks.csv.gz) · [v160-fold-receipts.json.gz](v160-fold-receipts.json.gz) · [v160-science-tests.json](v160-science-tests.json) · [v160-science-receipt.json](v160-science-receipt.json) · [v160-forward-freeze.json](v160-forward-freeze.json)
+[native-enclosing-proof.json](native-enclosing-proof.json) · [score-transport-results.json](score-transport-results.json) · [score-transport-registration.json](score-transport-registration.json) · [batch-native-source.json](batch-native-source.json) · [latest-pregame-models.json](latest-pregame-models.json) · [weekly-switch-scorecards.json](weekly-switch-scorecards.json) · [held-week-logit-scorecards.json](held-week-logit-scorecards.json) · [held-week-ablations.json](held-week-ablations.json) · [v161-neighbor-scorecards.json](v161-neighbor-scorecards.json) · [v161-transfer-scorecards.json](v161-transfer-scorecards.json) · [v161-transfer-registration.json](v161-transfer-registration.json) · [v160-validation-scorecards.csv](v160-validation-scorecards.csv) · [v160-transfer-results.json](v160-transfer-results.json) · [v160-validation-registration.json](v160-validation-registration.json) · [v160-source-coverage.json](v160-source-coverage.json) · [v160-historical-ranking.csv](v160-historical-ranking.csv) · [v160-target-coverage.json](v160-target-coverage.json) · [v160-validation-picks.csv.gz](v160-validation-picks.csv.gz) · [v160-fold-receipts.json.gz](v160-fold-receipts.json.gz) · [v160-science-tests.json](v160-science-tests.json) · [v160-science-receipt.json](v160-science-receipt.json) · [v160-forward-freeze.json](v160-forward-freeze.json)
 
 [Work completed in this invocation](invocation-results.json)
