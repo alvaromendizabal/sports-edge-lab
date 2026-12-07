@@ -1,9 +1,9 @@
 {
   "status": "pass",
-  "executable_sha256": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
-  "parent_sha256": "9089e2d23e26451863ce7d84025aa0ace3b48b3607d19555c75793f2fceede78",
-  "clock_utc": "2026-12-07T20:51:43.041940+00:00",
-  "finished_utc": "2026-12-07T20:54:05.973972+00:00",
+  "executable_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+  "parent_sha256": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
+  "clock_utc": "2026-12-07T21:09:53.328896+00:00",
+  "finished_utc": "2026-12-07T21:12:12.717880+00:00",
   "real_window_fixtures": 45,
   "following_week_fixtures": 55,
   "official_finals": 336,
@@ -20,12 +20,12 @@
   "home_unexecutable_does_not_substitute_away": true,
   "away_yes_if_home_absent": true,
   "market_quote_shas": {
-    "GAME": "b0576af6054f48c1c1f3a227f8c4007bb3c1e56d42709ee03a2d78b32e0351d3",
-    "SPREAD": "9fc16613bd551edd3ce5f425bb655b99cb2bede94ebeaa0f4cb45e9042d33c8e",
-    "TOTAL": "578399b62471d4b5f454612e858e668f04b0987870c25d22eebe32ba2b9beced"
+    "GAME": "829b232527738de27368beea855d47b5e37732106b13c9734166602cfbd2f0aa",
+    "SPREAD": "87e4c6c2d194ef62f99820e0de168e0369b2effe6c47bf082345efcd8efefafe",
+    "TOTAL": "5172c55df2d2b1b40ac7d7272028ff084f1b3de305541d6034e5ff97b4e98f69"
   },
   "prior_archive_tests_passed": 7,
   "catalogue_requests": 3,
   "per_event_requests": 0,
-  "clock_basis": "As-issued 20:51 public board and native observations"
+  "clock_basis": "Public board at 21:09:53 UTC; native quote times retained"
 }

@@ -1,0 +1,400 @@
+{
+  "actual_billed_usd": null,
+  "bound_proofs": [
+    {
+      "chosen_quote_utc": "2025-11-22T18:45:00+00:00",
+      "cutoff_utc": "2025-11-22T18:45:00+00:00",
+      "game_id": "401752774",
+      "kind": "total",
+      "new_menu_sha256": "d6ed877d5bf0eeb0743bc513669e082a37383d4c87878da9a6f82e9f54ce49de",
+      "prior_menu_sha256": "ac036447fa235e15b05a083a230cebf5175a733fb5860977e0bdb6b7b6ea4797",
+      "quote_source_sha256": "82b90a80afe272f628f42bbca13313d9ee020796836ed1c47571a80ec0991e3e",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25NOV22MERAUB-50"
+    },
+    {
+      "chosen_quote_utc": "2025-11-08T19:45:00+00:00",
+      "cutoff_utc": "2025-11-08T19:45:00+00:00",
+      "game_id": "401762505",
+      "kind": "spread",
+      "new_menu_sha256": "68553a5a6ceb1ee13650637285e8ab6b83cdc60e161c3a34dc1595e64632cef3",
+      "prior_menu_sha256": "4b61d6de4c6084ca38cfd247091dd8f268670bc48718de66d2f2f1d1f239371d",
+      "quote_source_sha256": "bf137f32456eb1d2996da0fefb79a2dc8cdf2a269049cdd881a831723d678c00",
+      "season": "2025",
+      "ticker": "KXNCAAFSPREAD-25NOV08TLSAFAU-FAU3"
+    },
+    {
+      "chosen_quote_utc": "2025-11-08T19:45:00+00:00",
+      "cutoff_utc": "2025-11-08T19:45:00+00:00",
+      "game_id": "401762505",
+      "kind": "total",
+      "new_menu_sha256": "ce1ec4d6c10972a96700f061406bc69193804f606f8db99ae759e6d2f69fec23",
+      "prior_menu_sha256": "e6d89f6615e7c02401583c61381409ec46ea7c05e9f4dea4495fccb345da712c",
+      "quote_source_sha256": "e7c6bf539f6b6069f62e9910f001066a1344c05f6442e6fb3d7af664475d73f3",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25NOV08TLSAFAU-62"
+    },
+    {
+      "chosen_quote_utc": "2026-10-25T02:00:00+00:00",
+      "cutoff_utc": "2026-10-25T02:00:00+00:00",
+      "game_id": "401856837",
+      "kind": "total",
+      "new_menu_sha256": "b94fb1641b0bb2342bd36de95b5c0a4c41bb2b1fb5ee4d7d9ea15f66e5825289",
+      "prior_menu_sha256": "8120f59023fd30649e8e9271dc95f43983996c0623c888d0cb6cda768f1da665",
+      "quote_source_sha256": "ec4e8f9f7ecf19b0245b815efef31c86f8665c074cf8f3c1273fc53a7b8454a3",
+      "season": "2026",
+      "ticker": "KXNCAAFTOTAL-26OCT24HOUUTAH-58"
+    },
+    {
+      "chosen_quote_utc": "2025-09-20T20:00:00+00:00",
+      "cutoff_utc": "2025-09-20T20:00:00+00:00",
+      "game_id": "401752712",
+      "kind": "total",
+      "new_menu_sha256": "7d039b1dd09891cd53603e277339b19a1f49b43ae08c7aa151feffa13baf3b1d",
+      "prior_menu_sha256": "c5798264081454bee2a9a252824cbd6c47d632064e6df8f99453aad6f80c8505",
+      "quote_source_sha256": "d352651311f2958fa9c18c4bfecc31def8f6c2a4ae6dcad9ed4089a7c6edc80b",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25SEP20NIUMSST-49"
+    },
+    {
+      "chosen_quote_utc": "2025-09-21T02:00:00+00:00",
+      "cutoff_utc": "2025-09-21T02:00:00+00:00",
+      "game_id": "401756897",
+      "kind": "total",
+      "new_menu_sha256": "21ff602ff96f31639b7c272ef6ee2da031a9bd127ee68ff54c6628ba860c96d5",
+      "prior_menu_sha256": "226a8e17701d225782650bd9549cbf199658f28ea2f3f942f733c078346016fe",
+      "quote_source_sha256": "aaa5b850b8b39598de7892d452b5ab8702234bcc1c2085421f95561fef3eb9a3",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25SEP20WYOCOLO-44"
+    },
+    {
+      "chosen_quote_utc": "2025-08-29T00:45:00+00:00",
+      "cutoff_utc": "2025-08-29T00:45:00+00:00",
+      "game_id": "401752796",
+      "kind": "total",
+      "new_menu_sha256": "c5656e6b611d057186140a48d593737ae46daff4f94750bee3ab6d74bd3e4c8d",
+      "prior_menu_sha256": "391ef96721968fb299e4484b26a459dc79b14951cf58bbce69d9096196c851ff",
+      "quote_source_sha256": "7e143a6e8a7fd45d85d44b0c7de8cdc1b6456ba0de25a8cbf557069bd1065bd3",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25AUG28NEBCIN-51"
+    },
+    {
+      "chosen_quote_utc": "2025-08-28T22:45:00+00:00",
+      "cutoff_utc": "2025-08-28T22:45:00+00:00",
+      "game_id": "401754373",
+      "kind": "total",
+      "new_menu_sha256": "18a52562e12a09765a8ce3ea039c07b1c12d63ff3f1c6d4e968e20b6c5b36068",
+      "prior_menu_sha256": "8443edc94b353f4ecdb493a13245390a9c52f5d448a3bb6976fac0829dc340e7",
+      "quote_source_sha256": "dcc1d1206102974154786758a8034debb51288b7a78a58c67d9f9f4ad75eb83e",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25AUG28ECUNCST-61"
+    },
+    {
+      "chosen_quote_utc": "2025-10-25T22:45:00+00:00",
+      "cutoff_utc": "2025-10-25T22:45:00+00:00",
+      "game_id": "401761638",
+      "kind": "spread",
+      "new_menu_sha256": "b58b6377ceecdc794c84a6bd3d7d0b4671854065825313cb42857b4bb8164482",
+      "prior_menu_sha256": "c42ac80fe034f9a65a6e1d39346012657409b19079380ae23b5d28d5b122a3eb",
+      "quote_source_sha256": "14af9c85bb6bd698eea2b03643db51734d264e62039b99f46e2b7fda9675ec5e",
+      "season": "2025",
+      "ticker": "KXNCAAFSPREAD-25OCT25ULLTROY-TROY7"
+    }
+  ],
+  "cached_extended_transfers": true,
+  "cached_transfers": true,
+  "cached_weekly_switch": true,
+  "challenger_preview": {
+    "spread": "Army +1.5",
+    "total": "Over 37.5",
+    "winner": "Army"
+  },
+  "cold": {
+    "elapsed_seconds": 62.186,
+    "estimated_usd": 0.01480382777360741,
+    "exit_code": 75,
+    "max_admission": 4,
+    "peak_active_workers": 0,
+    "s3_operations": 185
+  },
+  "cold_work": {
+    "attribution": {
+      "completed": 76,
+      "new": 76,
+      "registered": 76,
+      "remaining": 0,
+      "reused": 0
+    },
+    "base_grade_reused": false,
+    "batch_source": {
+      "batches": 415,
+      "changed_menus": 0,
+      "failed_batches": 0,
+      "live_requests": 0,
+      "requested_tickers": 5318,
+      "reused_requests": 415,
+      "successful_batches": 415,
+      "unverified_candidates": 0
+    },
+    "envelope_proof": {
+      "changed_menus": 69,
+      "newly_certified_this_invocation": 9,
+      "retained_certified_tickers": 9
+    },
+    "exact_close_negative_receipts_rebound": 60,
+    "gate_and_neighbors_reused": false,
+    "logit_panel_reused": false,
+    "new_batch_source_changes": 0,
+    "score_transport": {
+      "anchor_tasks": 30,
+      "completed_fold_studies": 603,
+      "completed_owner_tasks": 3,
+      "held_decisions": 18003,
+      "new_anchor_tasks": 30,
+      "new_owner_tasks": 3,
+      "owner_tasks_remaining": 77,
+      "registered_owner_tasks": 80,
+      "reused_anchor_tasks": 0,
+      "reused_owner_tasks": 0
+    },
+    "source": {
+      "live": 0,
+      "reused": 1384
+    },
+    "team_scores_reused": false,
+    "telemetry": {
+      "admitted_workers": 4,
+      "completed_fits": 2621,
+      "failed_fits": 0,
+      "fit_worker_cpu_seconds": 2.783855,
+      "peak_simultaneous_fits": 4,
+      "peak_simultaneous_workers": 4,
+      "registered_task_fit_counts": {
+        "2025/spread/certified/equal_global": 21,
+        "2025/spread/certified/ridge20_local160": 21,
+        "2025/spread/certified/stack_local160": 21,
+        "2025/spread/certified/stack_local160_market_half": 21,
+        "2025/spread/observed/equal_global": 21,
+        "2025/spread/observed/stack_local160": 21,
+        "2025/spread/observed/stack_local160_market_half": 21,
+        "2025/total/certified/equal_global": 21,
+        "2025/total/certified/ridge20_local160": 21,
+        "2025/total/certified/stack_local160": 21,
+        "2025/total/certified/stack_local160_market_half": 21,
+        "2025/total/observed/equal_global": 21,
+        "2025/total/observed/stack_local160": 21,
+        "2025/total/observed/stack_local160_market_half": 21,
+        "2025/winner/established/equal_global": 21,
+        "2025/winner/established/ridge20_local160": 21,
+        "2025/winner/established/stack_local160": 21,
+        "2025/winner/established/stack_local160_market_half": 21,
+        "2026/spread/certified/equal_global": 15,
+        "2026/spread/certified/stack_local160": 15,
+        "2026/spread/certified/stack_local160_market_half": 15,
+        "2026/spread/observed/equal_global": 15,
+        "2026/spread/observed/stack_local160": 15,
+        "2026/spread/observed/stack_local160_market_half": 15,
+        "2026/total/certified/equal_global": 15,
+        "2026/total/certified/stack_local160": 15,
+        "2026/total/certified/stack_local160_market_half": 15,
+        "2026/total/observed/equal_global": 15,
+        "2026/total/observed/stack_local160": 15,
+        "2026/total/observed/stack_local160_market_half": 15,
+        "2026/winner/established/equal_global": 15,
+        "2026/winner/established/stack_local160": 15,
+        "2026/winner/established/stack_local160_market_half": 15,
+        "weekly_logit": 2006
+      },
+      "s3_operations": 167,
+      "s3_wait_seconds": 5.826447,
+      "source_worker_elapsed_seconds": 5.608119
+    },
+    "weekly_switch_reused": false
+  },
+  "gate_pregrade_seal": "d4a52966d034768cf7cb14ab3a2111087f87ce978a7b5c2ccf86ea1598af60a8",
+  "launch_command": "cd /home/sagemaker-user && echo \"9e662884ce85eb561e6ac8e0e2c6451ced88981c72cae821ebeb2e097f78397a  FBS_V163_LAUNCH_f3888e6536fa.sh\" | sha256sum --check --strict - && bash ./FBS_V163_LAUNCH_f3888e6536fa.sh",
+  "live_preview": {
+    "spread": {
+      "issued_utc": "2026-12-07T21:30:15.979190+00:00",
+      "model_id": "ridge2020_local160",
+      "model_probability": 0.5124223602484472,
+      "pick": "Army +1.5",
+      "quote_utc": "2026-12-07T21:30:15+00:00",
+      "source_asof_utc": "2026-12-06T00:56:20.965062Z",
+      "ticker": "KXNCAAFSPREAD-26DEC12NAVYARMY-NAVY2"
+    },
+    "total": {
+      "issued_utc": "2026-12-07T21:30:16.118376+00:00",
+      "model_id": "ridge2020_local160",
+      "model_probability": 0.8167701863354038,
+      "pick": "Over 37.5",
+      "quote_utc": "2026-12-07T21:30:16+00:00",
+      "source_asof_utc": "2026-12-06T00:56:20.965062Z",
+      "ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY-38"
+    },
+    "winner": {
+      "issued_utc": "2026-12-07T21:30:15.786402+00:00",
+      "model_id": "ridge2020_local160",
+      "model_probability": 0.5093167701863354,
+      "pick": "Navy",
+      "quote_utc": "2026-12-07T21:30:15+00:00",
+      "source_asof_utc": "2026-12-06T00:56:20.965062Z",
+      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY"
+    }
+  },
+  "lock_exit": 73,
+  "logit_panel_decisions": 35061,
+  "logit_panel_weekly_fits": 850,
+  "main_started_by_preparation": false,
+  "measured_fit_cpu_seconds": 2.783855,
+  "missing_model_fallback_tested": true,
+  "mode": "bounded real owner qualification",
+  "native_batch_source": {
+    "batches": 412,
+    "changed_menus": 0,
+    "live_requests": 0,
+    "outcomes": {
+      "no exact minute": 1234,
+      "no returned ticker": 4013,
+      "repeats existing side": 1
+    },
+    "requested_tickers": 5248,
+    "reused_requests": 412
+  },
+  "native_no_on_tie_tested": true,
+  "neighbor_decisions": 8294,
+  "neighbor_pregrade_seal": "63e84cb1401d288c9c8cb55a5271d89592ea5d713de9b00df416ddb14d3c3bf1",
+  "owner_remaining_on_verified_inputs": 77,
+  "part_bytes": [
+    19088478
+  ],
+  "private_members": 63,
+  "production_manifest": "aedffc1d444836efaaa419a37383744a10a7be597b97f8aff97f6e1c687da776",
+  "production_source": "V162",
+  "public_members": 42,
+  "qualification_board_sha256": "d928fd48e773bc4bbc1a802ed2a1c099c3c4d2ab5da609dbd66a554b65964660",
+  "qualification_manifest": "687d6f2165064cf700463d8b6100c6a4da912c5eece6ca6dec9000fac1d11027",
+  "qualified": true,
+  "receipt_sha256": "ca835ad31952f442c84c63158744307c0e7f9c5eae6e17ad3dfc670fd123aef3",
+  "rejected_guards": {
+    "cost": 2,
+    "wall": 2,
+    "workers": 2
+  },
+  "release": {
+    "app": "sports_edge_lab_fbs_v163_f3888e6536fa.pyz",
+    "app_sha256": "f3888e6536fae0626f717f599e31f738545ad5cf2cdf53a7248713d6f4531f52",
+    "guard": "FBS_V163_LAUNCH_f3888e6536fa.sh",
+    "guard_sha256": "9e662884ce85eb561e6ac8e0e2c6451ced88981c72cae821ebeb2e097f78397a"
+  },
+  "restore_groups": 24,
+  "resume": {
+    "elapsed_seconds": 26.39,
+    "estimated_usd": 0.006282311170982648,
+    "exit_code": 0,
+    "max_admission": 4,
+    "peak_active_workers": 0,
+    "s3_operations": 91
+  },
+  "resume_work": {
+    "attribution": {
+      "completed": 76,
+      "new": 0,
+      "registered": 76,
+      "remaining": 0,
+      "reused": 76
+    },
+    "base_grade_reused": true,
+    "batch_source": {
+      "batches": 412,
+      "changed_menus": 0,
+      "failed_batches": 0,
+      "live_requests": 0,
+      "requested_tickers": 5248,
+      "reused_requests": 412,
+      "successful_batches": 412,
+      "unverified_candidates": 0
+    },
+    "envelope_proof": {
+      "changed_menus": 0,
+      "newly_certified_this_invocation": 0,
+      "retained_certified_tickers": 9
+    },
+    "exact_close_negative_receipts_rebound": 0,
+    "gate_and_neighbors_reused": true,
+    "logit_panel_reused": true,
+    "new_batch_source_changes": 0,
+    "score_transport": {
+      "anchor_tasks": 30,
+      "completed_fold_studies": 603,
+      "completed_owner_tasks": 3,
+      "held_decisions": 18003,
+      "new_anchor_tasks": 0,
+      "new_owner_tasks": 0,
+      "owner_tasks_remaining": 77,
+      "registered_owner_tasks": 80,
+      "reused_anchor_tasks": 30,
+      "reused_owner_tasks": 3
+    },
+    "source": {
+      "live": 0,
+      "reused": 1375
+    },
+    "team_scores_reused": true,
+    "telemetry": {
+      "admitted_workers": 4,
+      "completed_fits": 0,
+      "failed_fits": 0,
+      "fit_worker_cpu_seconds": 0.0,
+      "peak_simultaneous_fits": 0,
+      "peak_simultaneous_workers": 4,
+      "registered_task_fit_counts": {},
+      "s3_operations": 73,
+      "s3_wait_seconds": 2.413239,
+      "source_worker_elapsed_seconds": 2.082566
+    },
+    "weekly_switch_reused": true
+  },
+  "saved_incumbent_reprices": 5655,
+  "schema": "fbs.v163.owner-qualification.1",
+  "scientific_qualification_scope": "Complete production census and source queue, enclosing-rival proofs, all prior 76 feature removals, all 30 score-transport anchors and three of 80 new owner score-transport tasks",
+  "score_transport": {
+    "anchor_tasks": 30,
+    "completed_fold_studies": 603,
+    "completed_owner_tasks": 3,
+    "held_decisions": 18003,
+    "new_anchor_tasks": 0,
+    "new_owner_tasks": 0,
+    "owner_tasks_remaining": 77,
+    "registered_owner_tasks": 80,
+    "reused_anchor_tasks": 30,
+    "reused_owner_tasks": 3
+  },
+  "selected_real_fixture": {
+    "spread": {
+      "cutoff_utc": "2026-12-05T00:45:00+00:00",
+      "game_id": "401869533",
+      "target_sha256": "0e678a74004d9136e2aed8b1739a9ca11efbb321c8ddea8668257eea9f5bbec1",
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH2"
+    },
+    "total": {
+      "cutoff_utc": "2026-12-05T00:45:00+00:00",
+      "game_id": "401869533",
+      "target_sha256": "ed783d7904c407ee8a4fa61fed85a21116a1470780984251cfd9d59dbe5b06f6",
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-63"
+    },
+    "winner": {
+      "cutoff_utc": "2026-12-05T00:45:00+00:00",
+      "game_id": "401869533",
+      "target_sha256": "efc8689e24bd3d81a87e73bf2bfb07b8f73505e5bbcff77d0e0ef960d55579d0",
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH"
+    }
+  },
+  "source_jobs": 1375,
+  "source_queue": 1375,
+  "space_s3_matching": true,
+  "v163_production_pointer_absent": true,
+  "verified_utc": "2026-12-07T21:30:26.842954+00:00",
+  "weekly_freezes": 144,
+  "weekly_switch_result_sha256": "5cfe23d7b87bf2cf54146545af6ba1e48dd4541b4342873b80c11cbc902e2995"
+}

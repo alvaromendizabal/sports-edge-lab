@@ -1,5 +1,7 @@
 # NFL owner master prompt · V15
 
+[Current NFL research and both pregame boards](../../../tracks/nfl/current/research/v15-20261207-1322/README.md) · [Newest verified production receipt](../../../tracks/nfl/current/research/v15-validation/sync-receipt.json)
+
 Resume my existing NFL project. Measure winner, full-game spread and full-game total accuracy separately across the official 2026 NFL regular season and postseason as played, including January and February 2027. My goal is **70% in each market**. Show the full season ledger and every game scheduled today and over the next seven days, in Pacific time. Apply the [shared master](../master.md) and [exact target specification](../target.md).
 
 For **upcoming NFL games**, publish winner, spread and total picks now using the latest available pregame prices, including inside the final 15 minutes. Date the quote and issue, name any missing market, and preserve earlier picks. Finish available research, save, publish and exit. Never wait for a future kickoff, T−15, market listing or settlement. Completed-game validation uses the verified exact T−15 market. [Shared timing and exit rules](../master.md#upcoming-games-and-owner-exit)

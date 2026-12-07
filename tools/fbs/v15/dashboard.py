@@ -133,7 +133,14 @@ def load_board():
                 g["transfer"] = {m:{"pick":i["team8_pick"], "pick_probability":i["team8_probability"], "issue_class":i.get("team8_issue_category",""),"issued_utc":i["team8_issued_utc"]} for m,i in zip(MARKETS,latest)}
                 g["transfer_issued"] = max((i["team8_issued_utc"] for i in latest), key=instant)
 
-    return {"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
+    qualification = None
+    qa_path = BOARD / "research/v163-qualification/validation-summary.json"
+    if qa_path.is_file():
+        candidate = json.loads(qa_path.read_bytes())
+        if candidate["production_manifest"] == receipt["manifest_sha256"] and candidate["season"] == year:
+            qualification = candidate
+
+    return {"qualification":qualification,"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
 
 
 def block(data,prefix):
@@ -160,6 +167,21 @@ def block(data,prefix):
         for m in data["tests"]:
             if m["evidence_level"] == "observed": continue
             lines.append(f'- {m["kind"].title()} · {count_pct(m["correct"],m["graded"])}. Matched model {m["matched_model_correct"]}/{m["matched_n"]}, Kalshi {m["matched_market_correct"]}/{m["matched_n"]}.')
+    qa = data.get("qualification")
+    if qa:
+        lines += ["", f"**V163 qualification validation** · [Qualification fixture ledger, scorecards and native proof]({prefix}research/v163-qualification/README.md)", "",
+                  "| Market | Fixed model | Matched model / Kalshi | Unresolved finals |", "|---|---:|---:|---:|"]
+        for r in qa["metrics"]:
+            if r["evidence_level"] == "observed":
+                continue
+            lines.append(f'| {r["kind"].title()} | {r["correct"]}/{r["graded"]} | '
+                         f'{r["matched_model_correct"]} / {r["matched_market_correct"]} ({r["matched_n"]} games) | {r["unresolved"]} |')
+    ablation_summary = CURRENT / "held-week-ablations.json"
+    if ablation_summary.is_file():
+        runs = json.loads(ablation_summary.read_bytes())
+        lines += ["", f"[V162 production feature-removal comparisons]({prefix}research/v162-production/README.md) · "
+                  f"{runs['completed']} of {runs['registered']} completed on held weeks. "
+                  f"{runs['new']} were new in production and {runs['reused']} were reused."]
     panel = BOARD / "research/held-week-panel-20261207/scorecards.csv"
     if panel.is_file():
         sample = [r for r in rows(panel) if (r["season"], r["market"], r["population"], r["policy"]) ==

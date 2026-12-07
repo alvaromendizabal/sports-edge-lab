@@ -25,13 +25,23 @@ No FBS-involved game is scheduled for 2026-12-07.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | early quote preview |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge · owner package qualification |
 
 **Current verified production** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
 - Winner · 694/901 (77.0%). Matched model 581/780, Kalshi 591/780.
 - Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.
 - Total · 277/558 (49.6%). Matched model 277/558, Kalshi 270/558.
+
+**V163 qualification validation** · [Qualification fixture ledger, scorecards and native proof](docs/fbs/v15/research/v163-qualification/README.md)
+
+| Market | Fixed model | Matched model / Kalshi | Unresolved finals |
+|---|---:|---:|---:|
+| Winner | 670/901 | 558 / 591 (780 games) | 0 |
+| Spread | 314/621 | 314 / 315 (621 games) | 280 |
+| Total | 258/559 | 258 / 271 (559 games) | 342 |
+
+[V162 production feature-removal comparisons](docs/fbs/v15/research/v162-production/README.md) · 76 of 76 completed on held weeks. 73 were new in production and 3 were reused.
 
 [December 7 held-week classifier study](docs/fbs/v15/research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
 
@@ -51,11 +61,13 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 <!-- /SHARED_V15_OWNER_PROTOCOL -->
 
 <!-- NBA_V15_CURRENT -->
-## NBA · 2026–27 validation and picks
+## NBA · December 7 validation and pregame picks
 
-Across 333 completed games, the shorter native payout scored **221/333 outright, 180/333 spreads and 187/333 totals** on the highest observed pairs. On market-wide certified lines it scored **144/254 spreads and 136/245 totals**.
+Across **336 completed 2026–27 games**, the strongest models that changed Kalshi's decisions scored **227/336 winners, 186/336 observed spreads and 180/336 observed totals**. The shorter-payout control scored **223, 182 and 189** on the same 336 games. A newly tested weekly selector matched all 336 of Kalshi's total picks. Market-wide proof covers 257 spreads and 248 totals. Current-season comparisons are selection-exposed.
 
-[December 6 validation scorecard](docs/nba/v15/2026-12-06/README.md) · [Every completed fixture](docs/nba/v15/2026-12-06/completed-fixtures.csv) · [December 6–13 picks and cutoffs](docs/nba/v15/2026-12-06/upcoming.md) · [Historical validation](docs/nba/v15/2026-12-06/history/README.md)
+The December 7–14 board covers 45 fixtures, with 44 winner forecasts. At 1:19 p.m. Pacific the market offered executable picks for 24 winners, 6 spreads and 6 totals. All four December 7 games have all three calls.
+
+[Validation and coverage](docs/nba/v15/2026-12-07/README.md) · [Dated picks and gaps](docs/nba/v15/2026-12-07/upcoming.md) · [Every completed game](docs/nba/v15/2026-12-07/completed-fixtures.csv) · [Verified production return](docs/nba/v15/2026-12-07/production-return.json)
 <!-- /NBA_V15_CURRENT -->
 
 
@@ -70,11 +82,11 @@ The V14 spread target was the full-game Kalshi line selected at T−15, with bot
 <!-- /NCAA_V14_CURRENT -->
 
 <!-- NFL_V14_CURRENT -->
-## NFL · 2026 Kalshi validation and upcoming picks
+## NFL · December 7 validation and pregame picks
 
-[Validation scorecard](tracks/nfl/current/research/v15-validation-20261206/README.md) · [Fixture coverage](tracks/nfl/current/research/v15-validation-20261206/all-fixtures.csv) · [Picks and T−15 deadlines](tracks/nfl/current/research/v15-validation-20261206/upcoming.md)
+Across 192 completed 2026 games, the weekly selector scored **125/191 winners, 94/192 spreads and 105/192 totals** against matched Kalshi controls of 129, 99 and 101. The December 7 owner return recovered 18 historical grades, bringing 2025 to 117 matched game-markets across 66 of 285 games. The two December 7–14 boards use native quotes from 1:21:42 p.m. Pacific.
 
-Track winners, spreads and totals separately. Compare the fixed shorter-payout control with policies evaluated on chronologically held-out games. Through December 6, the chronological policy including its registered warmup fallback graded **125/190 winners (65.8%), 94/191 observed spreads (49.2%) and 105/191 observed totals (55.0%)**. Kalshi’s shorter-payout side graded 129/190, 99/191 and 101/191 on the same games. One NFL tie is ungraded for winners. The market-wide best pair was certified on 177 spreads and 174 totals. Earlier inspection of 2026 results informed policy design. Independent forecast accuracy has its own record.
+[Research chapter](tracks/nfl/current/research/v15-20261207-1322/README.md) · [Saved-model board](tracks/nfl/current/research/v15-20261207-1322/latest-pregame.md) · [Frozen leader board](tracks/nfl/current/research/v15-20261207-1322/frozen-leader-pregame.md) · [All fixtures](tracks/nfl/current/research/v15-validation/season-fixtures.csv)
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->

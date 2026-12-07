@@ -17,13 +17,23 @@ No FBS-involved game is scheduled for 2026-12-07.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | early quote preview |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% | Army +1.5 51.2% | Over 37.5 81.7% | latest pregame primary ridge · owner package qualification |
 
 **Current verified production** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
 - Winner · 694/901 (77.0%). Matched model 581/780, Kalshi 591/780.
 - Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.
 - Total · 277/558 (49.6%). Matched model 277/558, Kalshi 270/558.
+
+**V163 qualification validation** · [Qualification fixture ledger, scorecards and native proof](../../docs/fbs/v15/research/v163-qualification/README.md)
+
+| Market | Fixed model | Matched model / Kalshi | Unresolved finals |
+|---|---:|---:|---:|
+| Winner | 670/901 | 558 / 591 (780 games) | 0 |
+| Spread | 314/621 | 314 / 315 (621 games) | 280 |
+| Total | 258/559 | 258 / 271 (559 games) | 342 |
+
+[V162 production feature-removal comparisons](../../docs/fbs/v15/research/v162-production/README.md) · 76 of 76 completed on held weeks. 73 were new in production and 3 were reused.
 
 [December 7 held-week classifier study](../../docs/fbs/v15/research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
 

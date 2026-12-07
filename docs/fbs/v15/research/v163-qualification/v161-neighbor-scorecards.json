@@ -1,0 +1,1498 @@
+{
+  "id": "FBS_V15_NFL_NATIVE_NEIGHBORS_KEY_NUMBERS_R1",
+  "registered_trials": 2,
+  "registration_sha256": "58c9113196e9262e1d3531bd69ad6e29496065a63e6915a6b4d8ef4067d812df",
+  "input_sha256": {
+    "menus.jsonl.gz": "d75136e0232f9fd4f2b8bb0100fd2ed164c4653ca5ba0df04af5d20c5bf791ce",
+    "targets.jsonl": "c950385914681c4a93b349f46b6b09afab5a1c2c7df0cfed771c3d3b72ae1802",
+    "settlements.jsonl": "eb28d55e7aa6b542100087d2309c94c4c6e3ba2467f62c51809d41dfaafd2cd9",
+    "VALIDATION_PICKS.csv.gz": "fc61066b26424a8de270d26114b5eb00a6782a95b92d816bf576204a4dca6ded"
+  },
+  "score_history_sha256": "e7b4906873df58feceee4150cc9741b92ed56554b1873e237f7893953962ca4f",
+  "prior_folds": {
+    "2025": {
+      "prior_games": 2725,
+      "first_held_cutoff_epoch": 1755987300.0,
+      "latest_score_maturity_epoch": 1738024200,
+      "source_game_id_sha256": "9bb163ec0012bee051dc9bba7bae2be38568eed705b463ea87bc1447916973db"
+    },
+    "2026": {
+      "prior_games": 3659,
+      "first_held_cutoff_epoch": 1788018300.0,
+      "latest_score_maturity_epoch": 1769473800,
+      "source_game_id_sha256": "adc302559aaf761bd8291cba481c695343873c45288e4b8fa554d4c7a45d29e0"
+    }
+  },
+  "code_sha256": "e3840ff3303430cf47ac206333b8a71a9d3f5ed10385cc6db1515eb556d39fcc",
+  "private_decisions_sha256": "fb73b2ccdc389ef6300ff6611c03a2c37c59ffaffea3b39050b57f7afb12c25e",
+  "outcome_free_decisions_sha256": "63e84cb1401d288c9c8cb55a5271d89592ea5d713de9b00df416ddb14d3c3bf1",
+  "held_contract_decisions": 8294,
+  "scorecards": [
+    {
+      "season": "2024",
+      "kind": "spread",
+      "evidence_level": "certified",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 919,
+      "completed": 919,
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "direct": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 0,
+        "brier": null
+      },
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "extra_correct_for_70": null,
+      "as_issued": 0
+    },
+    {
+      "season": "2024",
+      "kind": "spread",
+      "evidence_level": "certified",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 919,
+      "completed": 919,
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "direct": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 0,
+        "brier": null
+      },
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "extra_correct_for_70": null,
+      "as_issued": 0
+    },
+    {
+      "season": "2024",
+      "kind": "spread",
+      "evidence_level": "observed",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 919,
+      "completed": 919,
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "direct": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 0,
+        "brier": null
+      },
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "extra_correct_for_70": null,
+      "as_issued": 0
+    },
+    {
+      "season": "2024",
+      "kind": "spread",
+      "evidence_level": "observed",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 919,
+      "completed": 919,
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "direct": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 0,
+        "brier": null
+      },
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "extra_correct_for_70": null,
+      "as_issued": 0
+    },
+    {
+      "season": "2024",
+      "kind": "total",
+      "evidence_level": "certified",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 919,
+      "completed": 919,
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "direct": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 0,
+        "brier": null
+      },
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "extra_correct_for_70": null,
+      "as_issued": 0
+    },
+    {
+      "season": "2024",
+      "kind": "total",
+      "evidence_level": "certified",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 919,
+      "completed": 919,
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "direct": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 0,
+        "brier": null
+      },
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "extra_correct_for_70": null,
+      "as_issued": 0
+    },
+    {
+      "season": "2024",
+      "kind": "total",
+      "evidence_level": "observed",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 919,
+      "completed": 919,
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "direct": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 0,
+        "brier": null
+      },
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "extra_correct_for_70": null,
+      "as_issued": 0
+    },
+    {
+      "season": "2024",
+      "kind": "total",
+      "evidence_level": "observed",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 919,
+      "completed": 919,
+      "selected": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "wilson95": [
+        null,
+        null
+      ],
+      "direct": 0,
+      "fallback": 0,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 0,
+        "brier": null
+      },
+      "vs_market": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "vs_incumbent": {
+        "graded": 0,
+        "gate_correct": 0,
+        "reference_correct": 0,
+        "both_correct": 0,
+        "gate_only": 0,
+        "reference_only": 0,
+        "both_wrong": 0,
+        "net": 0,
+        "week_blocks": 0,
+        "delta_ci95": [
+          null,
+          null
+        ],
+        "mcnemar_exact": null
+      },
+      "extra_correct_for_70": null,
+      "as_issued": 0
+    },
+    {
+      "season": "2025",
+      "kind": "spread",
+      "evidence_level": "certified",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 934,
+      "completed": 934,
+      "selected": 229,
+      "graded": 229,
+      "correct": 116,
+      "wrong": 113,
+      "accuracy": 0.5065502183406113,
+      "wilson95": [
+        0.4422249637294096,
+        0.570659339672547
+      ],
+      "direct": 154,
+      "fallback": 75,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 229,
+        "brier": 0.24744679645545836
+      },
+      "vs_market": {
+        "graded": 229,
+        "gate_correct": 116,
+        "reference_correct": 119,
+        "both_correct": 113,
+        "gate_only": 3,
+        "reference_only": 6,
+        "both_wrong": 107,
+        "net": -3,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.03255813953488372,
+          0.009435080032191713
+        ],
+        "mcnemar_exact": 0.5078125
+      },
+      "vs_incumbent": {
+        "graded": 229,
+        "gate_correct": 116,
+        "reference_correct": 123,
+        "both_correct": 61,
+        "gate_only": 55,
+        "reference_only": 62,
+        "both_wrong": 51,
+        "net": -7,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.1250206953642384,
+          0.036147308266297806
+        ],
+        "mcnemar_exact": 0.579290250187703
+      },
+      "extra_correct_for_70": 45,
+      "as_issued": 0
+    },
+    {
+      "season": "2025",
+      "kind": "spread",
+      "evidence_level": "certified",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 934,
+      "completed": 934,
+      "selected": 229,
+      "graded": 229,
+      "correct": 117,
+      "wrong": 112,
+      "accuracy": 0.5109170305676856,
+      "wilson95": [
+        0.446529368741268,
+        0.574944470261993
+      ],
+      "direct": 154,
+      "fallback": 75,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 229,
+        "brier": 0.24747539541348698
+      },
+      "vs_market": {
+        "graded": 229,
+        "gate_correct": 117,
+        "reference_correct": 119,
+        "both_correct": 107,
+        "gate_only": 10,
+        "reference_only": 12,
+        "both_wrong": 100,
+        "net": -2,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.04483049205734212,
+          0.033179304897314355
+        ],
+        "mcnemar_exact": 0.8318119049072266
+      },
+      "vs_incumbent": {
+        "graded": 229,
+        "gate_correct": 117,
+        "reference_correct": 123,
+        "both_correct": 63,
+        "gate_only": 54,
+        "reference_only": 60,
+        "both_wrong": 52,
+        "net": -6,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.11065011820330968,
+          0.03792836310608815
+        ],
+        "mcnemar_exact": 0.63976936864295
+      },
+      "extra_correct_for_70": 44,
+      "as_issued": 0
+    },
+    {
+      "season": "2025",
+      "kind": "spread",
+      "evidence_level": "observed",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 934,
+      "completed": 934,
+      "selected": 391,
+      "graded": 391,
+      "correct": 195,
+      "wrong": 196,
+      "accuracy": 0.49872122762148335,
+      "wilson95": [
+        0.44941568500324486,
+        0.5480516528923582
+      ],
+      "direct": 207,
+      "fallback": 184,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 391,
+        "brier": 0.2480770864543952
+      },
+      "vs_market": {
+        "graded": 391,
+        "gate_correct": 195,
+        "reference_correct": 198,
+        "both_correct": 191,
+        "gate_only": 4,
+        "reference_only": 7,
+        "both_wrong": 189,
+        "net": -3,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.018618885464307018,
+          0.005831330025744631
+        ],
+        "mcnemar_exact": 0.548828125
+      },
+      "vs_incumbent": {
+        "graded": 391,
+        "gate_correct": 195,
+        "reference_correct": 206,
+        "both_correct": 103,
+        "gate_only": 92,
+        "reference_only": 103,
+        "both_wrong": 93,
+        "net": -11,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.10465268476805066,
+          0.04029174393845727
+        ],
+        "mcnemar_exact": 0.47401388441422465
+      },
+      "extra_correct_for_70": 79,
+      "as_issued": 0
+    },
+    {
+      "season": "2025",
+      "kind": "spread",
+      "evidence_level": "observed",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 934,
+      "completed": 934,
+      "selected": 391,
+      "graded": 391,
+      "correct": 197,
+      "wrong": 194,
+      "accuracy": 0.5038363171355499,
+      "wilson95": [
+        0.45448228704545324,
+        0.5531156992677377
+      ],
+      "direct": 207,
+      "fallback": 184,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 391,
+        "brier": 0.24801122741261283
+      },
+      "vs_market": {
+        "graded": 391,
+        "gate_correct": 197,
+        "reference_correct": 198,
+        "both_correct": 185,
+        "gate_only": 12,
+        "reference_only": 13,
+        "both_wrong": 181,
+        "net": -1,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.02466949184079787,
+          0.022512088250301678
+        ],
+        "mcnemar_exact": 1.0
+      },
+      "vs_incumbent": {
+        "graded": 391,
+        "gate_correct": 197,
+        "reference_correct": 206,
+        "both_correct": 105,
+        "gate_only": 92,
+        "reference_only": 101,
+        "both_wrong": 93,
+        "net": -9,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.0990569688650038,
+          0.04870327842888818
+        ],
+        "mcnemar_exact": 0.5648284358631892
+      },
+      "extra_correct_for_70": 77,
+      "as_issued": 0
+    },
+    {
+      "season": "2025",
+      "kind": "total",
+      "evidence_level": "certified",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 934,
+      "completed": 934,
+      "selected": 202,
+      "graded": 202,
+      "correct": 111,
+      "wrong": 91,
+      "accuracy": 0.5495049504950495,
+      "wilson95": [
+        0.48060554898727054,
+        0.6165566073372324
+      ],
+      "direct": 136,
+      "fallback": 66,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 202,
+        "brier": 0.24789324369382978
+      },
+      "vs_market": {
+        "graded": 202,
+        "gate_correct": 111,
+        "reference_correct": 114,
+        "both_correct": 108,
+        "gate_only": 3,
+        "reference_only": 6,
+        "both_wrong": 85,
+        "net": -3,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.0447777926510943,
+          0.01235084456841776
+        ],
+        "mcnemar_exact": 0.5078125
+      },
+      "vs_incumbent": {
+        "graded": 202,
+        "gate_correct": 111,
+        "reference_correct": 104,
+        "both_correct": 58,
+        "gate_only": 53,
+        "reference_only": 46,
+        "both_wrong": 45,
+        "net": 7,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.008299619640387276,
+          0.08676758439224729
+        ],
+        "mcnemar_exact": 0.546713483598813
+      },
+      "extra_correct_for_70": 31,
+      "as_issued": 0
+    },
+    {
+      "season": "2025",
+      "kind": "total",
+      "evidence_level": "certified",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 934,
+      "completed": 934,
+      "selected": 202,
+      "graded": 202,
+      "correct": 112,
+      "wrong": 90,
+      "accuracy": 0.5544554455445545,
+      "wilson95": [
+        0.48553302133434256,
+        0.6213453506226108
+      ],
+      "direct": 136,
+      "fallback": 66,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 202,
+        "brier": 0.24747830904352872
+      },
+      "vs_market": {
+        "graded": 202,
+        "gate_correct": 112,
+        "reference_correct": 114,
+        "both_correct": 102,
+        "gate_only": 10,
+        "reference_only": 12,
+        "both_wrong": 78,
+        "net": -2,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.06145466265577997,
+          0.029663539144471333
+        ],
+        "mcnemar_exact": 0.8318119049072266
+      },
+      "vs_incumbent": {
+        "graded": 202,
+        "gate_correct": 112,
+        "reference_correct": 104,
+        "both_correct": 58,
+        "gate_only": 54,
+        "reference_only": 46,
+        "both_wrong": 44,
+        "net": 8,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.026599300261690748,
+          0.1079354926100959
+        ],
+        "mcnemar_exact": 0.4841184136072915
+      },
+      "extra_correct_for_70": 30,
+      "as_issued": 0
+    },
+    {
+      "season": "2025",
+      "kind": "total",
+      "evidence_level": "observed",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 934,
+      "completed": 934,
+      "selected": 356,
+      "graded": 356,
+      "correct": 196,
+      "wrong": 160,
+      "accuracy": 0.550561797752809,
+      "wilson95": [
+        0.49862305299135834,
+        0.6014210056281865
+      ],
+      "direct": 180,
+      "fallback": 176,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 356,
+        "brier": 0.24525052939191583
+      },
+      "vs_market": {
+        "graded": 356,
+        "gate_correct": 196,
+        "reference_correct": 199,
+        "both_correct": 192,
+        "gate_only": 4,
+        "reference_only": 7,
+        "both_wrong": 153,
+        "net": -3,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.026145933783349406,
+          0.008929908041060728
+        ],
+        "mcnemar_exact": 0.548828125
+      },
+      "vs_incumbent": {
+        "graded": 356,
+        "gate_correct": 196,
+        "reference_correct": 186,
+        "both_correct": 112,
+        "gate_only": 84,
+        "reference_only": 74,
+        "both_wrong": 86,
+        "net": 10,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.03258658942438062,
+          0.09836226926552212
+        ],
+        "mcnemar_exact": 0.47410617678563144
+      },
+      "extra_correct_for_70": 54,
+      "as_issued": 0
+    },
+    {
+      "season": "2025",
+      "kind": "total",
+      "evidence_level": "observed",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 934,
+      "completed": 934,
+      "selected": 356,
+      "graded": 356,
+      "correct": 196,
+      "wrong": 160,
+      "accuracy": 0.550561797752809,
+      "wilson95": [
+        0.49862305299135834,
+        0.6014210056281865
+      ],
+      "direct": 180,
+      "fallback": 176,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 356,
+        "brier": 0.24485971336282814
+      },
+      "vs_market": {
+        "graded": 356,
+        "gate_correct": 196,
+        "reference_correct": 199,
+        "both_correct": 184,
+        "gate_only": 12,
+        "reference_only": 15,
+        "both_wrong": 145,
+        "net": -3,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.039438846517842234,
+          0.015982191780821914
+        ],
+        "mcnemar_exact": 0.7011080384254456
+      },
+      "vs_incumbent": {
+        "graded": 356,
+        "gate_correct": 196,
+        "reference_correct": 186,
+        "both_correct": 111,
+        "gate_only": 85,
+        "reference_only": 75,
+        "both_wrong": 85,
+        "net": 10,
+        "week_blocks": 21,
+        "delta_ci95": [
+          -0.04271994739321608,
+          0.10424844539448098
+        ],
+        "mcnemar_exact": 0.47688215872526735
+      },
+      "extra_correct_for_70": 54,
+      "as_issued": 0
+    },
+    {
+      "season": "2026",
+      "kind": "spread",
+      "evidence_level": "certified",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 949,
+      "completed": 901,
+      "selected": 621,
+      "graded": 621,
+      "correct": 306,
+      "wrong": 315,
+      "accuracy": 0.4927536231884058,
+      "wilson95": [
+        0.45359801287536167,
+        0.5319983334090441
+      ],
+      "direct": 596,
+      "fallback": 25,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 621,
+        "brier": 0.2497271142613598
+      },
+      "vs_market": {
+        "graded": 621,
+        "gate_correct": 306,
+        "reference_correct": 315,
+        "both_correct": 295,
+        "gate_only": 11,
+        "reference_only": 20,
+        "both_wrong": 295,
+        "net": -9,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.03387370811149389,
+          0.001440922190201729
+        ],
+        "mcnemar_exact": 0.14961278438568115
+      },
+      "vs_incumbent": {
+        "graded": 621,
+        "gate_correct": 306,
+        "reference_correct": 314,
+        "both_correct": 149,
+        "gate_only": 157,
+        "reference_only": 165,
+        "both_wrong": 150,
+        "net": -8,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.04980955270165503,
+          0.01940492343477417
+        ],
+        "mcnemar_exact": 0.6965301132098048
+      },
+      "extra_correct_for_70": 129,
+      "as_issued": 0
+    },
+    {
+      "season": "2026",
+      "kind": "spread",
+      "evidence_level": "certified",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 949,
+      "completed": 901,
+      "selected": 621,
+      "graded": 621,
+      "correct": 316,
+      "wrong": 305,
+      "accuracy": 0.5088566827697263,
+      "wilson95": [
+        0.46960409352189425,
+        0.5480003721304988
+      ],
+      "direct": 596,
+      "fallback": 25,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 621,
+        "brier": 0.2500160828285072
+      },
+      "vs_market": {
+        "graded": 621,
+        "gate_correct": 316,
+        "reference_correct": 315,
+        "both_correct": 266,
+        "gate_only": 50,
+        "reference_only": 49,
+        "both_wrong": 256,
+        "net": 1,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.023956187303848894,
+          0.022391965294301416
+        ],
+        "mcnemar_exact": 1.0
+      },
+      "vs_incumbent": {
+        "graded": 621,
+        "gate_correct": 316,
+        "reference_correct": 314,
+        "both_correct": 156,
+        "gate_only": 160,
+        "reference_only": 158,
+        "both_wrong": 147,
+        "net": 2,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.03538287498088324,
+          0.03740350306509812
+        ],
+        "mcnemar_exact": 0.9552920171590328
+      },
+      "extra_correct_for_70": 119,
+      "as_issued": 0
+    },
+    {
+      "season": "2026",
+      "kind": "spread",
+      "evidence_level": "observed",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 949,
+      "completed": 901,
+      "selected": 897,
+      "graded": 897,
+      "correct": 455,
+      "wrong": 442,
+      "accuracy": 0.5072463768115942,
+      "wilson95": [
+        0.4745680841547846,
+        0.5398628680096713
+      ],
+      "direct": 839,
+      "fallback": 58,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 897,
+        "brier": 0.24839661679030267
+      },
+      "vs_market": {
+        "graded": 897,
+        "gate_correct": 455,
+        "reference_correct": 458,
+        "both_correct": 435,
+        "gate_only": 20,
+        "reference_only": 23,
+        "both_wrong": 419,
+        "net": -3,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.017333333333333333,
+          0.01015287123691637
+        ],
+        "mcnemar_exact": 0.7607916425613439
+      },
+      "vs_incumbent": {
+        "graded": 897,
+        "gate_correct": 455,
+        "reference_correct": 446,
+        "both_correct": 217,
+        "gate_only": 238,
+        "reference_only": 229,
+        "both_wrong": 213,
+        "net": 9,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.025752513590224662,
+          0.050541731054752466
+        ],
+        "mcnemar_exact": 0.7112791931697753
+      },
+      "extra_correct_for_70": 173,
+      "as_issued": 0
+    },
+    {
+      "season": "2026",
+      "kind": "spread",
+      "evidence_level": "observed",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 949,
+      "completed": 901,
+      "selected": 897,
+      "graded": 897,
+      "correct": 459,
+      "wrong": 438,
+      "accuracy": 0.5117056856187291,
+      "wilson95": [
+        0.4790138734735505,
+        0.5442976646382627
+      ],
+      "direct": 839,
+      "fallback": 58,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 897,
+        "brier": 0.2487496959113333
+      },
+      "vs_market": {
+        "graded": 897,
+        "gate_correct": 459,
+        "reference_correct": 458,
+        "both_correct": 389,
+        "gate_only": 70,
+        "reference_only": 69,
+        "both_wrong": 369,
+        "net": 1,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.018907621446798962,
+          0.021563652411683343
+        ],
+        "mcnemar_exact": 1.0
+      },
+      "vs_incumbent": {
+        "graded": 897,
+        "gate_correct": 459,
+        "reference_correct": 446,
+        "both_correct": 225,
+        "gate_only": 234,
+        "reference_only": 221,
+        "both_wrong": 217,
+        "net": 13,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.022795627396906104,
+          0.05613897437460005
+        ],
+        "mcnemar_exact": 0.5737768203185604
+      },
+      "extra_correct_for_70": 169,
+      "as_issued": 0
+    },
+    {
+      "season": "2026",
+      "kind": "total",
+      "evidence_level": "certified",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 949,
+      "completed": 901,
+      "selected": 559,
+      "graded": 559,
+      "correct": 273,
+      "wrong": 286,
+      "accuracy": 0.4883720930232558,
+      "wilson95": [
+        0.4471554170051303,
+        0.5297474926930315
+      ],
+      "direct": 502,
+      "fallback": 57,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 559,
+        "brier": 0.25005817922705736
+      },
+      "vs_market": {
+        "graded": 559,
+        "gate_correct": 273,
+        "reference_correct": 271,
+        "both_correct": 252,
+        "gate_only": 21,
+        "reference_only": 19,
+        "both_wrong": 267,
+        "net": 2,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.0237701107607729,
+          0.03015456068219885
+        ],
+        "mcnemar_exact": 0.8746293123804207
+      },
+      "vs_incumbent": {
+        "graded": 559,
+        "gate_correct": 273,
+        "reference_correct": 258,
+        "both_correct": 135,
+        "gate_only": 138,
+        "reference_only": 123,
+        "both_wrong": 163,
+        "net": 15,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.023152777777777776,
+          0.07578391720346689
+        ],
+        "mcnemar_exact": 0.38621172101798695
+      },
+      "extra_correct_for_70": 119,
+      "as_issued": 0
+    },
+    {
+      "season": "2026",
+      "kind": "total",
+      "evidence_level": "certified",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "official_fixtures": 949,
+      "completed": 901,
+      "selected": 559,
+      "graded": 559,
+      "correct": 278,
+      "wrong": 281,
+      "accuracy": 0.49731663685152055,
+      "wilson95": [
+        0.45602840869751243,
+        0.538641493540525
+      ],
+      "direct": 502,
+      "fallback": 57,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 559,
+        "brier": 0.2500471558696279
+      },
+      "vs_market": {
+        "graded": 559,
+        "gate_correct": 278,
+        "reference_correct": 271,
+        "both_correct": 221,
+        "gate_only": 57,
+        "reference_only": 50,
+        "both_wrong": 231,
+        "net": 7,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.03045962361181921,
+          0.054676136257408324
+        ],
+        "mcnemar_exact": 0.5620926850537895
+      },
+      "vs_incumbent": {
+        "graded": 559,
+        "gate_correct": 278,
+        "reference_correct": 258,
+        "both_correct": 138,
+        "gate_only": 140,
+        "reference_only": 120,
+        "both_wrong": 161,
+        "net": 20,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.0048364075537988575,
+          0.07858546168958742
+        ],
+        "mcnemar_exact": 0.23860723561044284
+      },
+      "extra_correct_for_70": 114,
+      "as_issued": 0
+    },
+    {
+      "season": "2026",
+      "kind": "total",
+      "evidence_level": "observed",
+      "policy": "primary_half_native",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 949,
+      "completed": 901,
+      "selected": 892,
+      "graded": 892,
+      "correct": 439,
+      "wrong": 453,
+      "accuracy": 0.492152466367713,
+      "wilson95": [
+        0.4594483356801453,
+        0.5249238990918088
+      ],
+      "direct": 752,
+      "fallback": 140,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 892,
+        "brier": 0.24974694409606
+      },
+      "vs_market": {
+        "graded": 892,
+        "gate_correct": 439,
+        "reference_correct": 444,
+        "both_correct": 415,
+        "gate_only": 24,
+        "reference_only": 29,
+        "both_wrong": 424,
+        "net": -5,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.02244063668484786,
+          0.009912235874115936
+        ],
+        "mcnemar_exact": 0.5831321542611763
+      },
+      "vs_incumbent": {
+        "graded": 892,
+        "gate_correct": 439,
+        "reference_correct": 422,
+        "both_correct": 232,
+        "gate_only": 207,
+        "reference_only": 190,
+        "both_wrong": 263,
+        "net": 17,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.003458678227444471,
+          0.04617162630297734
+        ],
+        "mcnemar_exact": 0.42199987246007603
+      },
+      "extra_correct_for_70": 186,
+      "as_issued": 0
+    },
+    {
+      "season": "2026",
+      "kind": "total",
+      "evidence_level": "observed",
+      "policy": "secondary_neighbors_only",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "official_fixtures": 949,
+      "completed": 901,
+      "selected": 892,
+      "graded": 892,
+      "correct": 440,
+      "wrong": 452,
+      "accuracy": 0.49327354260089684,
+      "wilson95": [
+        0.4605635391922266,
+        0.5260412334694484
+      ],
+      "direct": 752,
+      "fallback": 140,
+      "missing": 0,
+      "unsettled_or_void": 0,
+      "inverted_neighbor_slopes": 0,
+      "brier": {
+        "n": 892,
+        "brier": 0.24986345988723352
+      },
+      "vs_market": {
+        "graded": 892,
+        "gate_correct": 440,
+        "reference_correct": 444,
+        "both_correct": 373,
+        "gate_only": 67,
+        "reference_only": 71,
+        "both_wrong": 381,
+        "net": -4,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -0.0309664222560251,
+          0.020947449363567947
+        ],
+        "mcnemar_exact": 0.7985445343004947
+      },
+      "vs_incumbent": {
+        "graded": 892,
+        "gate_correct": 440,
+        "reference_correct": 422,
+        "both_correct": 232,
+        "gate_only": 208,
+        "reference_only": 190,
+        "both_wrong": 262,
+        "net": 18,
+        "week_blocks": 15,
+        "delta_ci95": [
+          -2.390057361376537e-05,
+          0.042159957510776704
+        ],
+        "mcnemar_exact": 0.3941677448504902
+      },
+      "extra_correct_for_70": 185,
+      "as_issued": 0
+    }
+  ],
+  "selection": "Provisional, 2024 has no authentic grades; all five annual weight choices unavailable",
+  "evidence": "2025 held-out; 2026 retrospective and selection-exposed. Zero original as-issued choices."
+}

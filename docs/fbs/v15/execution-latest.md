@@ -1,6 +1,6 @@
 # Latest verified FBS production run
 
-V162 finished December 7 at 1:08:05 p.m. Pacific. The public board contains 39 hash-verified files covering all 949 season fixtures and slots, including 901 completed games. The run finished all 76 feature-removal comparisons. Its 2025 source expansion encountered 25 rate-limited requests affecting 411 candidate contracts.
+V162 finished December 7 at 1:08:05 p.m. Pacific. The public board contains 39 hash-verified files covering all 949 season fixtures and slots, including 901 completed games. The run finished all 76 feature-removal comparisons. Its 2025 source expansion encountered 25 rate-limited requests affecting 411 candidate contracts. All 25 succeeded in a subsequent source check. The recovered responses added zero exact-cutoff pairs.
 
 | Production evidence | Value |
 |---|---|
@@ -15,3 +15,5 @@ V162 finished December 7 at 1:08:05 p.m. Pacific. The public board contains 39 h
 [Feature-removal results and native coverage](research/v162-production/README.md) · [Production file digests](current/sync-receipt.json) · [2026 validation scorecards](current/README.md) · [All fixtures](current/season.csv) · [Current pregame picks](forward/week.md)
 
 [Previous V161 production record](https://github.com/alvaromendizabal/sports-edge-lab/blob/2b1587c25d467b77cab1151cf75c50bb33370183/docs/fbs/v15/execution-latest.md) · [Original V162 package qualification](research/v162-qualification/README.md) · [V156–V158 recovery history](../v14/owner-status.md)
+
+[V163 qualification on updated native targets and guarded owner handoff](research/v163-qualification/README.md) · [New native rival proof](research/v163-native-proof/README.md)

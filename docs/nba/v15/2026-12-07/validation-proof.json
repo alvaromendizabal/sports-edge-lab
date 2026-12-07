@@ -47,6 +47,44 @@
   },
   "first_2026_27_due": "2026-10-20T18:45:00Z",
   "production_return": {
+    "run_id": "20261207T211548.337467Z-f4d09b",
+    "started_at_utc": "2026-12-07T21:15:48.337444Z",
+    "package_sha256": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+    "status": "completed_available_work_verified",
+    "return_manifest_sha256": "c0f8558b6edbe705fa45b5c39f161f60e91820fc7ce92f9a3afc6eb765efb178",
+    "return_verified_files": 61,
+    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+    "saved_policy_decisions": 54598,
+    "reprice": {
+      "input_id": "b5801e97fc9dd76ad92a99def1e6e9fb032cac1df1ec3691f9e111639bd7e158",
+      "new_fits": 0,
+      "original_replay_issue_utc": "2026-12-07T21:15:58.746214Z",
+      "reused": false
+    },
+    "research": {
+      "computed_utc": "2026-12-07T21:16:09.456739+00:00",
+      "decision_sha256": "4c3214105bd520f029e572d898c4b09202f2161c652e55c47a8197f5c803c763",
+      "decisions": 24024,
+      "fitted_weekly_panels": 178,
+      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+      "new_fits": 178,
+      "new_tasks": 30,
+      "reused_fits": 0,
+      "reused_tasks": 0,
+      "scored_comparisons": 73,
+      "status": "completed_available_registered_comparisons",
+      "task_count": 30
+    }
+  },
+  "latest_fixture_check": {
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207211942",
+    "observed_utc": "2026-12-07T21:19:47.243941+00:00",
+    "request_start_utc": "2026-12-07T21:19:42.073101+00:00",
+    "http_date": "Mon, 07 Dec 2026 21:19:46 GMT",
+    "sha256": "bf1eea30d9ca6982aaf1c659a99f3cac94fd91317047ac62e1b2c9b98abdc8bf"
+  },
+  "production_return_2035": {
     "run_id": "20261207T203512.388595Z-1e41ee",
     "files": 40,
     "manifest_sha256": "f6fef8c0e7ffe3d17bdd673b1c5f328cd1fa7452fd84f062d68a86a5bbe70140",
@@ -60,11 +98,25 @@
     "matched_original_issue_rows": 40,
     "issue_clock_note": "The dated ledger retains its original publication and replay clocks. The 20:35 production computation matched side, probabilities, target, mode, grade and original pre-cutoff clocks."
   },
-  "latest_fixture_check": {
-    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json?check=20261207205135",
-    "observed_utc": "2026-12-07T20:51:41.136574+00:00",
-    "request_start_utc": "2026-12-07T20:51:35.863909+00:00",
-    "http_date": "Mon, 07 Dec 2026 20:51:39 GMT",
-    "sha256": "5e80f15ad67d53fc571f728b7cbaf534c9326828b3ad13252d59449bbf69dfeb"
+  "production_return_2058": {
+    "run_id": "20261207T205758.905124Z-f1a468",
+    "started_at_utc": "2026-12-07T20:57:58.905094Z",
+    "manifest_sha256": "1247d45f6bc743b8cdf65ebd320bd5f74dcb3ca98b1ec04f64c5912cabd4dda6",
+    "status": "partial_science_verified",
+    "files": 57,
+    "package_sha256": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
+    "target_seal_sha256": "80a94db2f194ad6f6194134956c3a37ce2e3770b286f027c39a6430b0d00137c",
+    "replayed_at_utc": "2026-12-07T20:58:10.704151Z",
+    "policy_rows": 54598,
+    "fixture_tasks": {
+      "new": 0,
+      "reused": 336,
+      "total": 336
+    },
+    "verified_transfer_decisions": 18869,
+    "failed": 0,
+    "blocked": 0,
+    "execution": "completed_available_work",
+    "elapsed_seconds": 25.701
   }
 }
