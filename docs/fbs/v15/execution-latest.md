@@ -16,3 +16,9 @@ V161 completed December 7, 2026 at 12:41:30 p.m. Pacific. The 35-member public b
 [Production scorecards](current/README.md) · [35 checked file digests](current/sync-receipt.json) · [All fixtures](current/season.csv) · [Latest pregame picks and quote clocks](forward/week.md) · [Weekly control switch](current/weekly-switch-scorecards.json) · [Neighbor transfer](current/v161-neighbor-scorecards.json) · [Two-point transfer](current/v161-transfer-scorecards.json)
 
 [V160 production record](research/v160/production-record.md) · [V156–V158 recovery history](../v14/owner-status.md)
+
+## Supplemental validation after the production run
+
+The later held-week classifier scored 294/558 on certified totals versus 270/558 for the shorter-payout control. A separate historical check opened all 2,065 decisive rival and missing-winner ticker records and added zero exact-cutoff pairs.
+
+[New weekly classifier scorecards and uncertainty](research/held-week-panel-20261207/README.md) · [Historical batch findings](research/native-batch-20261207/README.md)

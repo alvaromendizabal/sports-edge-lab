@@ -160,6 +160,16 @@ def block(data,prefix):
         for m in data["tests"]:
             if m["evidence_level"] == "observed": continue
             lines.append(f'- {m["kind"].title()} · {count_pct(m["correct"],m["graded"])}. Matched model {m["matched_model_correct"]}/{m["matched_n"]}, Kalshi {m["matched_market_correct"]}/{m["matched_n"]}.')
+    panel = BOARD / "research/held-week-panel-20261207/scorecards.csv"
+    if panel.is_file():
+        sample = [r for r in rows(panel) if (r["season"], r["market"], r["population"], r["policy"]) ==
+                  (data["year"], "total", "certified", "sport_calibration")]
+        if sample and int(sample[0]["matched_n"]):
+            r = sample[0]
+            lines += ["", f"[December 7 held-week classifier study]({prefix}research/held-week-panel-20261207/README.md). "
+                      f"On {r['season']} certified totals the score-distribution classifier got "
+                      f"{r['matched_model_correct']}/{r['matched_n']} right. The matched Kalshi control got {r['kalshi_correct']}/{r['matched_n']} right. "
+                      f"Independently issued grades for this classifier: {r['as_issued']}."]
     lines+=["",f"[Held-week tests, uncertainty and transfer results]({prefix}research/v160/README.md) · [Live dashboard]({HOST}) · [Season scorecards]({prefix}current/README.md) · [Every fixture]({prefix}current/season.csv) · [Forward issues]({prefix}forward/week.csv) · [Proof and coverage gaps]({prefix}current/coverage-gaps.csv.gz)","<!-- /FBS_V15_VALIDATION -->"]
     return "\n".join(lines)
 

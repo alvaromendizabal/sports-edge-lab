@@ -25,6 +25,8 @@ No FBS-involved game is scheduled for 2026-12-07.
 - Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.
 - Total · 277/558 (49.6%). Matched model 277/558, Kalshi 270/558.
 
+[December 7 held-week classifier study](v15/research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
+
 [Held-week tests, uncertainty and transfer results](v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Season scorecards](v15/current/README.md) · [Every fixture](v15/current/season.csv) · [Forward issues](v15/forward/week.csv) · [Proof and coverage gaps](v15/current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
