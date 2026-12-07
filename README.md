@@ -1,3 +1,13 @@
+<!-- SHARED_V15_OWNER_PROTOCOL -->
+## V15 · Full-season Kalshi spreads and totals
+
+**[Project master and short execution prompts](protocols/v15/README.md)** · [Paste-ready prompts for each project](protocols/v15/short-prompts.md) · [Season coverage and upcoming boards](protocols/v15/status.md)
+
+The shared research target now uses the highest lower payout at T−15 with no payout floor or cap. Each competition tracks 70% spread accuracy and 70% total accuracy separately. The first NFL search on all 191 completed games found original-direction leaders at **106/191 spreads and 107/191 totals**. A same-season totals training fit reached **139/191**, while an earlier-week replay of that method scored **102/191**. [Measured results](protocols/v15/evidence/nfl-saved-model-regrade.md) · [Overfitting comparison](protocols/v15/evidence/nfl-training-fit.md) · [Cross-project tests](protocols/v15/transfer.md)
+
+The dated boards below retain their original targets and results while their owner releases migrate.
+<!-- /SHARED_V15_OWNER_PROTOCOL -->
+
 <!-- NCAA_V14_CURRENT -->
 ## NCAA Division I basketball · 2026–27 season results and picks
 

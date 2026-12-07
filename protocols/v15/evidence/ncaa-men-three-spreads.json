@@ -1,0 +1,142 @@
+{
+  "title": "NCAA Division I men, bounded V15 no-floor regrade of three previously verified spreads",
+  "registered_population": "All three men\u2019s games with verified spread targets on the Dec 6 V14 board. This is a targeted selection-exposed sample. No other game is classified by this audit.",
+  "season": "2026\u201327",
+  "completed_at_prior_snapshot": 1990,
+  "games_rechecked": 3,
+  "outcome_use": "After native-menu selection; retained forecasts and final settlements were known from the prior season board.",
+  "matched_result": {
+    "retained_saved_margin_correct": 2,
+    "control_correct": 0,
+    "graded": 3,
+    "direct": 3,
+    "registered_fallback": 0,
+    "missing": 0,
+    "forecasts_with_verified_historical_input_clocks": 0,
+    "graded_as_issued_by_cutoff": 0,
+    "wilson95_saved_margin": [
+      0.2076596008020477,
+      0.9385080552796037
+    ]
+  },
+  "rule": "Maximize the lower gross payout, then the other gross payout, then use ascending canonical ticker. Exact bids and asks are from the minute ending at the cutoff. At a missing strike, enclosing exchange-hour YES ask and complementary YES bid ranges bound the most favorable possible competing ranking.",
+  "prior_grades": "https://github.com/alvaromendizabal/sports-edge-lab/blob/bdaa20c6f8d44d38b823903041b3fa0f413ee742/docs/ncaa/v14/current/README.md",
+  "games": [
+    {
+      "cutoff": "2026-12-06T21:45:00Z",
+      "exact": 19,
+      "game_id": "ncaam:ncaa:contest:6650703",
+      "menu": 20,
+      "native_result": "YES",
+      "official_source": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22contestDate%22%3A%222026%2F12%2F06%22%2C%22division%22%3A1%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MBB%22%7D",
+      "previous": "KXNCAAMBSPREAD-26DEC06MIZZKU-KU6",
+      "rivals": [],
+      "schedule_sha256": "063449e240ee83d0dcf6224d53c719731917b270a201684e0c0abc25259ff2f1",
+      "selected_quote": {
+        "NO": "Missouri +5.5",
+        "YES": "Kansas -5.5"
+      },
+      "selected_ranking": [
+        "100/51",
+        "2",
+        "KXNCAAMBSPREAD-26DEC06MIZZKU-KU6"
+      ],
+      "status": "selected",
+      "teams": [
+        "Kansas",
+        "Missouri"
+      ],
+      "winner": "KXNCAAMBSPREAD-26DEC06MIZZKU-KU6",
+      "prior_target_id": "V14_T15_MIN186_UNCAPPED_R1",
+      "interval_rivals_eliminated": 1,
+      "winning_native_asks": {
+        "no": "51/100",
+        "yes": "1/2"
+      },
+      "native_response_sha256": [
+        "0334797ca068fd46915c8535ed9411edf806089d448bb2b87edb7695cf092ba5",
+        "50699ea1db13415ea46ec367dcfa58decd9660083271c5dc061561f38337fbac",
+        "145f049cc5b15e24a9c84c4d3e099b68076b4e2ffa6dbeee2a98f84b05c6923a",
+        "8328417b3da35e68fe5171386d152cc5daada9071940c116d3fd4fbf771d789e"
+      ]
+    },
+    {
+      "cutoff": "2026-11-20T02:45:00Z",
+      "exact": 12,
+      "game_id": "ncaam:ncaa:contest:6651718",
+      "menu": 12,
+      "native_result": "YES",
+      "official_source": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22contestDate%22%3A%222026%2F11%2F19%22%2C%22division%22%3A1%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MBB%22%7D",
+      "previous": "KXNCAAMBSPREAD-26NOV19ETAMCAL-CAL15",
+      "rivals": [],
+      "schedule_sha256": "b24a3e036821b36d14c02d897fc312845142d846e27c2239910773ddf849d2db",
+      "selected_quote": {
+        "NO": "East Texas A&M +14.5",
+        "YES": "California -14.5"
+      },
+      "selected_ranking": [
+        "100/53",
+        "25/12",
+        "KXNCAAMBSPREAD-26NOV19ETAMCAL-CAL15"
+      ],
+      "status": "selected",
+      "teams": [
+        "East Texas A&M",
+        "California"
+      ],
+      "winner": "KXNCAAMBSPREAD-26NOV19ETAMCAL-CAL15",
+      "prior_target_id": "V14_T15_MIN186_UNCAPPED_R1",
+      "interval_rivals_eliminated": 0,
+      "winning_native_asks": {
+        "no": "53/100",
+        "yes": "12/25"
+      },
+      "native_response_sha256": [
+        "2da4a60a69d8d96f555d85fc06ef3423e5da511cccd81d52afe65ede34e2e785",
+        "50699ea1db13415ea46ec367dcfa58decd9660083271c5dc061561f38337fbac",
+        "652ff687b89e206f42e3d5cb9a84ecb7c88d92d138accaec2868337aca5c2760"
+      ]
+    },
+    {
+      "cutoff": "2026-11-23T21:45:00Z",
+      "exact": 18,
+      "game_id": "ncaam:ncaa:contest:6660664",
+      "menu": 21,
+      "native_result": "NO",
+      "official_source": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22contestDate%22%3A%222026%2F11%2F23%22%2C%22division%22%3A1%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MBB%22%7D",
+      "previous": "KXNCAAMBSPREAD-26NOV23WASHBYU-BYU11",
+      "rivals": [],
+      "schedule_sha256": "9c8daf5bc80d0e4b876641cb7551d6b2517ea18b0dd62ed085f330d1b8dd1400",
+      "selected_quote": {
+        "NO": "Washington +10.5",
+        "YES": "BYU -10.5"
+      },
+      "selected_ranking": [
+        "100/51",
+        "2",
+        "KXNCAAMBSPREAD-26NOV23WASHBYU-BYU11"
+      ],
+      "status": "selected",
+      "teams": [
+        "Washington",
+        "BYU"
+      ],
+      "winner": "KXNCAAMBSPREAD-26NOV23WASHBYU-BYU11",
+      "prior_target_id": "V14_T15_MIN186_UNCAPPED_R1",
+      "interval_rivals_eliminated": 3,
+      "winning_native_asks": {
+        "no": "1/2",
+        "yes": "51/100"
+      },
+      "native_response_sha256": [
+        "f84b8aca7f3ba792e91fe4bdba376f03ae39400731cebfe8aa9a657ce78c9593",
+        "50699ea1db13415ea46ec367dcfa58decd9660083271c5dc061561f38337fbac",
+        "0585dac734be8474fa2fcfee981430ebeedff0424521077dbabb3ca9c8724a94",
+        "57e34b4deaf346951c5678ed53dd60def36fcdf3f269534fcaa3f1282f09afd0",
+        "3dd00fa3fe1a8a9c33e7e795ef83e11ac235352356488a65b38f80ddecc6df77",
+        "41f0612785d3312e25f2b73b79fecd5cf2f8da77c92fa97588038659b9b6ba54"
+      ]
+    }
+  ],
+  "private_evidence_sha256": "eb95e34519456091aba61c9cfcc059d7a35fab3043e855d23546363e5ec2bef8"
+}
