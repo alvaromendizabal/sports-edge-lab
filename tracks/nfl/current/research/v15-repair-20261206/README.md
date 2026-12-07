@@ -18,7 +18,7 @@ A whole-menu best was proven on 177 spreads and 174 totals. Under this stricter 
 
 ## Newly fitted challengers
 
-A bounded comparison fitted 99 earlier-week models across winners, spreads and totals. For each market, three predeclared settings were trained with fold-specific scaling. Settings for a held week were chosen only on still-earlier validation weeks. In weeks 5–13 the selected challengers scored 83/126 winners versus 88/126 for Kalshi, 65/127 observed spreads versus 64/127, and 68/127 totals versus 69/127. These denominators exclude the four-week warmup. [New-model validation and uncertainty](frontier-validation.md) · [All compared settings](frontier-trials.csv)
+A bounded comparison fitted 99 earlier-week models across winners, spreads and totals. For each market, three predeclared settings were trained with fold-specific scaling. Settings for a held week were chosen only on still-earlier validation weeks. In weeks 5–13 the selected challengers scored 83/126 winners versus 88/126 for Kalshi, 65/127 observed spreads versus 64/127, and 68/127 totals versus 69/127. These denominators exclude the four-week warmup. The full registration contains 1,188 fold evaluations on the 191-final basis. Identical training windows reduce these to 918 distinct model fits before considering previously saved checkpoints. [New-model validation and uncertainty](frontier-validation.md) · [All compared settings](frontier-trials.csv)
 
 ## Independent 2025 validation
 

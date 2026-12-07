@@ -1,5 +1,7 @@
 # NFL winner, spread and total picks
 
+**A later market check found the Buffalo–Green Bay spread and total.** [Open the 6:31 p.m. Pacific board for all 27 games](../v15-repair-20261206/upcoming.md). This 5:57 p.m. snapshot preserves the earlier issue and its original coverage.
+
 December 6–13, 2026, Pacific, plus Monday, December 14. This snapshot includes all 28 scheduled games across those dates. NFL.com last checked at Dec 6 5:57 PM PT. The three Kalshi catalogs were retrieved at Dec 6 5:57 PM PT.
 
 Each percentage is a rounded probability from a saved forecast. Winner probabilities condition on the game having a winner. The 11 completed games use retrospective side replays. Houston–Pittsburgh uses a late pregame issue. Subsequent games use early forecasts. Historical validation is reported separately. The [row-level board](weekly-picks.csv) gives each source clock, issue class, cutoff, market ticker and source digest.
