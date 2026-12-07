@@ -1,27 +1,19 @@
 <!-- NFL_V14_CURRENT -->
-## NFL · 2026 season on Kalshi
+## NFL · 2026 Kalshi validation and upcoming picks
 
-**[No payout floor · all 191 completed games](research/t15-no-floor-20261206/README.md)** · [Every fixture and both sides](research/t15-no-floor-20261206/all-fixtures.csv)
+[Validation scorecard](research/v15-validation-20261206/README.md) · [Fixture coverage](research/v15-validation-20261206/all-fixtures.csv) · [Picks and T−15 deadlines](research/v15-validation-20261206/upcoming.md)
 
-At T−15 the highest observed two-sided spread scored **103/191 (53.93%)** and the highest observed total scored **102/191 (53.40%)** using the saved policies. Kalshi's entire-menu best pair could be proven on 177 spreads (98 correct) and 174 totals (94 correct). The winner policy stands at **133/190 (70.00%)**, with one tied game. [Matched controls and uncertainty](research/t15-no-floor-20261206/scores.csv)
+Track winners, spreads and totals separately. Compare the fixed shorter-payout control with policies evaluated on chronologically held-out games. Through December 6, the chronological policy including its registered warmup fallback graded **125/190 winners (65.8%), 94/191 observed spreads (49.2%) and 105/191 observed totals (55.0%)**. Kalshi’s shorter-payout side graded 129/190, 99/191 and 101/191 on the same games. One NFL tie is ungraded for winners. The market-wide best pair was certified on 177 spreads and 174 totals. Earlier inspection of 2026 results informed policy design. Independent forecast accuracy has its own record.
 
-### Earlier 1.86× payout-floor study
-
-**[Season scorecard through 189 verified finals](research/r11-20261206/season-to-date.md)** · [December 6–14 picks](research/r11-20261206/upcoming.md)
-
-Through 189 verified finals as of December 6 at 4:16 p.m. Pacific, the retrospective policies recorded **132/188 winners (70.21%), 84/143 spreads (58.74%) and 90/164 totals (54.88%)**. The totals inversion diagnostic scored 104/164 (63.41%).
-
-[Current owner results and downloads](research/owner-latest/) · [All games and three-market coverage](research/owner-latest/all-games.csv) · [Upcoming T−15 deadlines](research/owner-latest/next-seven-days.csv) · [Model previews at observed lines](research/owner-latest/retained-input-model-preview.csv)
-
-[December 6 results from 1,760 comparisons, Kalshi benchmarks and game-by-game grades](research/r11-20261206/season-results.md)
-
-[Historical target coverage and verified 2025 spread](research/r11-20261206/historical-validation.md)
-
-[December 6–14 picks for all 28 games, including signed lines and T−15 deadlines](research/r11-20261206/upcoming.md)
-
-[Sunday cutoff results and settled contract example](research/r11-20261206/sunday-cutoff-evidence.md)
-
+[Earlier target studies and owner results at the preceding revision](https://github.com/alvaromendizabal/sports-edge-lab/blob/b678307d3b5a1e44d17453da9ccb5ef3da6a2753/tracks/nfl/current/README.md)
 <!-- END_NFL_V14_CURRENT -->
+
+## Earlier releases
+
+The dated reports below use their original targets, issue clocks and selection methods. Several include exploratory policies selected after inspecting that season. Use the linked validation scorecard above for current V15 performance.
+
+<details>
+<summary>Browse earlier forecasts, owner status and historical results</summary>
 
 ## December 6, 11:56 a.m.: 20 new game forecasts and 34 native-line model previews
 
@@ -467,11 +459,4 @@ The snapshot validator checks unique game identities, finite nullable values, pr
 
 Browser checks on the live Site are separate from this structural/data validation. Source publication, deployment and research refresh are different events.
 
-
-
-
-
-
-
-
-
+</details>
