@@ -35,23 +35,35 @@ def tm(v):
     return t.strftime("%I:%M %p").lstrip("0")
 def cell(v):
     return str(v).replace("|","\\|").replace("\n"," ")
-def raw_board(r):
+def raw_board(r,asof):
     side=r.get('spread_pick')
     preview=r.get('spread_preview_pick')
     tot=r.get('total_pick')
+    ended=r.get('status') in ('completed','in_progress')
+    passed=bool(r.get('cutoff') and dt.datetime.fromisoformat(r['cutoff'].replace('Z','+00:00'))<=asof)
+    if r['status'] in ('postponed','canceled','cancelled','removed_from_current_schedule'):
+        return 'No active pick','No active pick'
     if side:spread=f"{side} {float(r['spread_handicap']):+g}"
-    elif preview:spread=f"{preview} {float(r['spread_preview_handicap']):+g} (preview)"
+    elif preview and not passed:spread=f"{preview} {float(r['spread_preview_handicap']):+g} (preview)"
     elif r.get('spread_status')=='PROVEN_NO_ELIGIBLE_PAIR':spread="No qualifying pair"
-    elif r.get('status') in ('completed','in_progress'):spread="Unresolved"
-    else:spread="Line pending"
+    elif passed or ended:spread="Unresolved at cutoff"
+    elif r.get('home_fair_handicap') not in ('',None):
+        spread=f"{r['home']} {float(r['home_fair_handicap']):+.2f} fair (line pending)"
+    else:spread="Line pending" 
     total=f"{tot} {number(r.get('total_line'))}" if tot and r.get('total_line') is not None else "Line pending"
-    if tot and r.get('total_status')=='native_preview':total+=" (preview)"
+    if tot and r.get('total_status')=='advance_preview':
+        total+=" (earlier preview)" if passed else " (preview)"
+    elif tot and r.get('total_status')=='native_listed_median_reference':
+        total+=" (listed reference)"
+    elif total=='Line pending' and not ended and not passed and r.get('predicted_total') not in ('',None):
+        total=f"Over below {float(r['predicted_total']):.2f}, Under otherwise (line pending)" 
     if r.get('status') in ('completed','in_progress') and total=="Line pending":total="Unresolved"
     return spread,total
-def day_page(league,day,games,folder):
-    name=NAMES[league]; lines=[f"# {name}’s college basketball · {day}","",f"[Season scorecard](../../README.md) · [Full week](../../upcoming.md) · [Download {name.lower()}’s week](../week.csv)","",f"{len(games)} official fixtures. All times Pacific. The deadline is exactly 15 minutes before scheduled tip. Projected points appear in away–home order. The full-precision forecast, issue clock and contract ticker are in the CSV.","","When a line is pending, the projected score gives the conditional selection. Choose the side whose projected points plus its signed handicap exceed its opponent’s projected points. For a native total, choose Over when the projected total exceeds the line and Under otherwise. A preview uses the displayed observation time in the CSV. The exact V14 spread still needs a qualifying complete menu at the deadline.","","| T−15 PT | Away at home | Status | Winner | Projected points | Spread | Total | Projected total |","|---|---|---|---|---:|---|---|---:|"]
+def day_page(league,day,games,folder,asof):
+    name=NAMES[league]; lines=[f"# {name}’s college basketball · {day}","",f"[Season scorecard](../../README.md) · [Full week](../../upcoming.md) · [Download {name.lower()}’s week](../week.csv)","",f"{len(games)} official fixtures. All times Pacific. The deadline is exactly 15 minutes before scheduled tip. Projected points appear in away–home order. The full-precision forecast, issue clock and contract ticker are in the CSV.","","A fair handicap is the model’s threshold. Take the named home team when its offered handicap is higher, or the away team when lower. When a line is pending, the projected score gives the conditional selection. Choose the side whose projected points plus its signed handicap exceed its opponent’s projected points. For a native total, choose Over when the projected total exceeds the line and Under otherwise. A preview uses the displayed observation time in the CSV. The exact V14 spread still needs a qualifying complete menu at the deadline.","","| T−15 PT | Away at home | Status | Winner | Projected points | Spread | Total | Projected total |","|---|---|---|---|---:|---|---|---:|"]
     for r in sorted(games,key=lambda r:(r.get('scheduled_start') or '9999',r['game_id'])):
-        win=r.get('winner_pick'); sp,to=raw_board(r)
+        win=r.get('winner_pick'); sp,to=raw_board(r,asof)
+        if r['status'] in ('postponed','canceled','cancelled','removed_from_current_schedule'):win='No active pick'
         status=r['status'].replace('_',' ')
         if r.get('forecast_timing')=='retrospective_replay' or str(r.get('forecast_timing','')).startswith('retrospective'):status+=" · replay"
         vals=(tm(r.get('cutoff')),f"{r['away']} at {r['home']}",status,val(win),number(r.get('predicted_away_score'))+'–'+number(r.get('predicted_home_score')),sp,to,number(r.get('predicted_total')))
@@ -67,7 +79,7 @@ def main(root):
         if len({r['game_id'] for r in week})!=len(week):raise ValueError('Duplicate weekly fixture')
         byday=defaultdict(list)
         for r in week:byday[r.get('date_pacific') or r['source_date']].append(r)
-        for day,g in byday.items():day_page(l,day,g,folder);dates[day][l]=len(g)
+        for day,g in byday.items():day_page(l,day,g,folder,dt.datetime.fromisoformat(a['as_of_utc'].replace('Z','+00:00')));dates[day][l]=len(g)
         counts[l]=len(week)
         cov=js(folder/'coverage.json');mu=a['metrics']
         summary[l]=a,cov
