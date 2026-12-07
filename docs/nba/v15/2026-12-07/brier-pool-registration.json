@@ -1,0 +1,14 @@
+{
+  "id": "NBA_V15_FBS_PAST_BRIER_POOL_R1",
+  "parents": [
+    "FBS_V15_CHRONOLOGICAL_TEAM_SCORES_AND_POOLS_R1",
+    "NFL_V15_FBS_PAST_BRIER_POOL_R1"
+  ],
+  "registration_utc": "2026-12-07T20:42:09.014388+00:00",
+  "population": "2024\u201325 and 2025\u201326 held-out validation; 2026\u201327 selection-exposed replay. Winner and both V15 evidence levels for spreads and totals reported separately. Original issues receive no credit.",
+  "expert": "Time-qualified raw NBA histogram gradient boosting CDF with fold-specific fits: c69b9a46 for signed margin/winner, 33e7c00f for combined score. Other expert is normalized paired purchase asks.",
+  "method": "Freeze at the first exact cutoff of each Pacific Monday\u2013Sunday evaluation week. Use only common direct sport/market predictions with independently verified native settlement time strictly earlier than this cutoff, in the same season and target. Weight each expert by reciprocal mean Brier loss with eight pseudo-observations of 0.25 each. Equal weights at zero history. Compare expanding and trailing 42 days of native settlements; no changing of contenders or thresholds. Missing sport inputs fall back to native control. Force YES only above 0.5, exact tie NO.",
+  "trials": 2,
+  "exposure": "All prior incumbent aggregates and existing donor results public before registration. New NBA pool outcomes had not yet been evaluated. No promotion.",
+  "metrics": "Wilson intervals, matched discordances and paired date blocks, Brier, direct/fallback counts."
+}

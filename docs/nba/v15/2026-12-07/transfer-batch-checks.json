@@ -1,0 +1,47 @@
+{
+  "source": "20:35 NBA owner production return",
+  "module_sha256": "fb6559bcc6ad2c52ae7cff775286f80f46ce1bd3fea7a270f937cf2c8653f973",
+  "validation": [
+    {
+      "computed_utc": "2026-12-07T20:44:13.784650+00:00",
+      "decision_sha256": "42acdf5b23fafffdb3571ecab92e0c3527066f426fffdc449c5afa2c5f81e66d",
+      "decisions": 18869,
+      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+      "new_fits": 0,
+      "new_tasks": 15,
+      "reused_tasks": 0,
+      "scored_comparisons": 58,
+      "status": "completed_available_registered_comparisons",
+      "task_count": 15
+    },
+    {
+      "computed_utc": "2026-12-07T20:44:15.324022+00:00",
+      "decision_sha256": "42acdf5b23fafffdb3571ecab92e0c3527066f426fffdc449c5afa2c5f81e66d",
+      "decisions": 18869,
+      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+      "new_fits": 0,
+      "new_tasks": 0,
+      "reused_tasks": 15,
+      "scored_comparisons": 58,
+      "status": "completed_available_registered_comparisons",
+      "task_count": 15
+    },
+    {
+      "computed_utc": "2026-12-07T20:44:16.820089+00:00",
+      "decision_sha256": "f1ca4f0616b2db3edd922487b2a815bcc4b6a26d19771fd185dfa71ec418eec6",
+      "decisions": 12436,
+      "historical_cdf_gate_status": "Earlier-fold strike-only probabilities cannot establish original distribution medians",
+      "issue_class": "Retrospective registered comparisons; original owner declarations retained separately",
+      "new_fits": 0,
+      "new_tasks": 5,
+      "reused_tasks": 10,
+      "scored_comparisons": 58,
+      "status": "completed_available_registered_comparisons",
+      "task_count": 15
+    }
+  ],
+  "original_comparison_reproduction": "Both last-ten arms matched every prior seasonal population, model/control grade and direct/fallback count. All four CDF-gate populations matched.",
+  "input_integrity": "All 15 season/target blocks cached by inputs, return fingerprints, code and registrations; cold and warm decision ledgers matched byte-for-byte."
+}

@@ -1,0 +1,156 @@
+{
+  "first_publication_commit": "3fe3ff985ee759ac5cae2eb41cafc4065020edb8",
+  "first_publication_sha256": {
+    "upcoming.csv": "d7e37d22a9379d91a74f27465cb0de5168df3ebf805c8848fae00a01b26de171",
+    "upcoming-markets.csv": "4ac925ea6b7f7033ca1accb606b148de95ba7fd1a3e37da0eac94e79e8219a9d",
+    "upcoming.md": "f33f708af095e98903a59390734a9c4a57316cc46f43095f4fd7b0f817f517de",
+    "following-week.csv": "14862b74696576dc94fbcece6171c5684d05f49c8ad9031bad38084b3af25180",
+    "following-week-markets.csv": "33935f171298afbc9ae09ff0368ea991e066ab0810d0ab061fd40cb8ec62d5b2",
+    "following-week.md": "4438f0f8abadd82e643623eca0046d9acf4f047e639b4893ab17ef17c23c1be4",
+    "pregame-observations.json": "ab1ed4f88126ad77fa5a554e858717ea7f80e1beaaf7efd8db681c17c2d1bcfe"
+  },
+  "snapshot_windows": {
+    "upcoming": {
+      "public_rows": 45,
+      "markets": 135,
+      "production_counts": {
+        "winner": 24,
+        "spread": 6,
+        "total": 6
+      },
+      "production_issued_range": [
+        "2026-12-07T20:35:19.279093+00:00",
+        "2026-12-07T20:35:30.844931+00:00"
+      ],
+      "verification": {
+        "2013z_to_2035z": {
+          "matched": 36,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 12,
+          "probability_changes": 0
+        },
+        "2035z_to_2041z": {
+          "matched": 36,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 4,
+          "probability_changes": 0
+        },
+        "2041z_to_2051z": {
+          "matched": 36,
+          "ticker_changes": 0,
+          "pick_changes": 0,
+          "paired_price_changes": 6,
+          "change_rows": [
+            {
+              "game_id": "0022601214",
+              "market": "winner",
+              "old_pick": "Chicago Bulls",
+              "new_pick": "Chicago Bulls",
+              "old_yes": "0.5800",
+              "new_yes": "0.5900",
+              "old_no": "0.4300",
+              "new_no": "0.4200"
+            },
+            {
+              "game_id": "0022601214",
+              "market": "total",
+              "old_pick": "Under 228.5",
+              "new_pick": "Under 228.5",
+              "old_yes": "0.5000",
+              "new_yes": "0.4900",
+              "old_no": "0.5100",
+              "new_no": "0.5200"
+            },
+            {
+              "game_id": "0022601230",
+              "market": "spread",
+              "old_pick": "Memphis Grizzlies +7.5",
+              "new_pick": "Memphis Grizzlies +7.5",
+              "old_yes": "0.5100",
+              "new_yes": "0.5100",
+              "old_no": "0.5100",
+              "new_no": "0.5000"
+            },
+            {
+              "game_id": "0022601227",
+              "market": "winner",
+              "old_pick": "Philadelphia 76ers",
+              "new_pick": "Philadelphia 76ers",
+              "old_yes": "0.6800",
+              "new_yes": "0.7200",
+              "old_no": "0.3400",
+              "new_no": "0.2900"
+            },
+            {
+              "game_id": "0022601223",
+              "market": "winner",
+              "old_pick": "Denver Nuggets",
+              "new_pick": "Denver Nuggets",
+              "old_yes": "0.5300",
+              "new_yes": "0.5200",
+              "old_no": "0.4800",
+              "new_no": "0.4900"
+            },
+            {
+              "game_id": "0022601224",
+              "market": "winner",
+              "old_pick": "Los Angeles Lakers",
+              "new_pick": "Los Angeles Lakers",
+              "old_yes": "0.8300",
+              "new_yes": "0.8400",
+              "old_no": "0.1900",
+              "new_no": "0.1800"
+            }
+          ]
+        }
+      },
+      "production_board_sha256": "213a183f70cc436e4d060fce702c6a8262b932dc61d37aeece9079fe785caa72"
+    },
+    "following-week": {
+      "public_rows": 55,
+      "markets": 165,
+      "production_counts": {
+        "winner": 0,
+        "spread": 0,
+        "total": 0
+      },
+      "production_issued_range": null,
+      "verification": {
+        "2013z_to_2035z": {
+          "matched": 0,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 0,
+          "probability_changes": 0
+        },
+        "2035z_to_2041z": {
+          "matched": 0,
+          "contract_changes": 0,
+          "pick_changes": 0,
+          "pair_price_changes": 0,
+          "probability_changes": 0
+        },
+        "2041z_to_2051z": {
+          "matched": 0,
+          "ticker_changes": 0,
+          "pick_changes": 0,
+          "paired_price_changes": 0,
+          "change_rows": []
+        }
+      },
+      "production_board_sha256": "a4b58ffe6e5610d1b0a5e0ea3055d97d4a57fdd621c15e521c2efa38a057e572"
+    }
+  },
+  "archived_2041_sha256": {
+    "upcoming.csv": "caf7c40a22cf12b9cacf311b86f267b8a96dcf1d3ce0defb7f3d87f6284d649e",
+    "upcoming-markets.csv": "bfc993116815f3861577a3de493e5755eacc689e587cd1bc73c5a887e893c46a",
+    "upcoming.md": "0da318f3a818bb83b8c425fb8439e211d86a2a5909336c271e379be02238cf56",
+    "following-week.csv": "e18df6401903799caeb3d3c0af0eb379c22666e31f392f9e50ea99da450a4f9e",
+    "following-week-markets.csv": "bbacaf6daabe7af0e9931b30a004918333ce5a6f688b291c8acdeb074351ab2b",
+    "following-week.md": "d0f382319c21ab0b8ed53458c112ae4be52a28e62c47ce47c46123485ca49011",
+    "pregame-observations.json": "0d312da1608737e01bf847721b51c4bb5a974db6bc67370f06ca1835dd9d1d55"
+  },
+  "final_issue_asof_utc": "2026-12-07T20:51:43.041940+00:00"
+}
