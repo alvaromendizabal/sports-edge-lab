@@ -15,3 +15,5 @@ The picks board covers all 28 games from December 6 through the following Monday
 [Sunday cutoff evidence and grades](sunday-cutoff-evidence.md) · [Benchmark disagreements](market-and-model-errors.md) · [Original 180-game results](season-results.md) · [Verified owner tables](../owner-latest/) · [Historical validation coverage](historical-validation.md) · [Challengers frozen for forward evaluation](challenger-freeze.json)
 
 [Additional saved spread and total models](saved-family-recovery.md) · [Reproduce the sealed Sunday decisions](replay-tools/README.md)
+
+[R12 qualification and owner launch command](next-run.md)
