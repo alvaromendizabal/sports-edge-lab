@@ -1,5 +1,10 @@
 """Publish a verified forward snapshot on the current main branch with a fast-forward push."""
+import gzip
+import hashlib
+import io
 import json
+import re
+from urllib.parse import urlsplit
 from datetime import datetime,timezone
 from pathlib import Path
 import subprocess
@@ -15,6 +20,36 @@ def clock(d):
         if d.get(field):return stamp(d[field])
     raise ValueError('Unrecognized status clock')
 
+def source_receipts(value):
+    if isinstance(value,list):
+        for entry in value:yield from source_receipts(entry)
+    elif isinstance(value,dict):
+        if all(k in value for k in ('url','sha256','bytes','observed_utc')):
+            yield value
+        else:
+            for entry in value.values():yield from source_receipts(entry)
+
+
+def public_raw(changes):
+    # The project ignores raw directories. Admit only locally collected, named
+    # public responses actually referenced by the staged fixture evidence.
+    files={}
+    for name,body in changes.items():
+        if name.suffix!='.json' or len(name.parts)<7 or not name.parts[4].isdigit() or name.parts[5] not in ('preview','capture','settlement'):continue
+        root=Path(*name.parts[:6])/'raw'
+        for ref in source_receipts(json.loads(body)):
+            u=urlsplit(ref['url']);h=ref['sha256'];n=ref['bytes']
+            if u.scheme!='https' or u.netloc not in ('api.elections.kalshi.com','site.api.espn.com') or not re.fullmatch('[0-9a-f]{64}',h) or type(n)!=int or not 0<n<=16<<20:continue
+            p=root/(h+'.json.gz')
+            if p in files or not p.exists():continue
+            if p.is_symlink():raise ValueError('Unexpected public raw symlink')
+            blob=p.read_bytes()
+            with gzip.GzipFile(fileobj=io.BytesIO(blob)) as stream:raw=stream.read(n+1)
+            if len(raw)!=n or hashlib.sha256(raw).hexdigest()!=h:raise ValueError('Corrupt public source receipt '+h)
+            files[p]=blob
+    return files
+
+
 def publish(message):
     entries=git('diff','--cached','--name-only','-z').stdout.split(b'\0')
     changes={}
@@ -24,6 +59,7 @@ def publish(message):
         if name.parts[:3] not in [('docs','fbs','v14'),('docs','fbs','v15')] or name.parts[3]!='forward' or '..' in name.parts:raise ValueError('Unexpected publication path')
         changes[name]=name.read_bytes()
     if not changes:return
+    extra=public_raw(changes);changes.update(extra)
     # The generated data is retained in memory for retries. Only the transient Actions checkout is reset.
     git('reset','--hard','HEAD')
     for attempt in range(5):
@@ -48,6 +84,7 @@ def publish(message):
             name.parent.mkdir(parents=True,exist_ok=True);name.write_bytes(b)
         subprocess.run([sys.executable,'tools/fbs/v15/weekly_board.py'],check=True)
         git('add','--','docs/fbs/v14/forward','docs/fbs/v15/forward')
+        if extra:git('add','-f','--',*(str(name) for name in extra))
         if not git('diff','--cached','--name-only').stdout.strip():return
         git('commit','-m',message)
         if git('push','origin','HEAD:main',check=False).returncode==0:return

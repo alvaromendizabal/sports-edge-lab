@@ -72,6 +72,24 @@ def ranked(game,kind,rows,clocks,stamp,ref,roster,absent,preview,event):
         output[view]=t
     return output
 
+def bind_team8(tape,targets,mode,out,seal,prior):
+    from team8_forward import fixture_law, prediction
+    release_path=ROOT/'docs/fbs/v15/research/v160/forward-freeze.json'
+    team8_law=fixture_law(release_path.read_bytes(),tape)
+    team8={}
+    preview=mode=='preview'
+    for key,t in targets.items():
+        if t.get('status')!='selected' or not team8_law:continue
+        old=prior.get('team8_picks',{}).get(key)
+        if old and not preview and old['target_sha256']==t['target_sha256']:
+            if immutable(out,hash_bytes(encode(old)))!=old or immutable(out,old['target_seal'])['targets'][key]!=t:
+                raise ValueError('Prior Team8 immutable issue changed')
+            team8[key]=old;continue
+        pick=prediction(team8_law,t,mode,now().isoformat(),seal)
+        if pick:
+            record(out,pick);team8[key]=pick
+    return team8
+
 def issue(game,src,out,mode):
     fb=game.read_bytes(); tape=json.loads(fb);cut=utc(tape['cutoff_utc']);kick=utc(tape['scheduled_start_utc'])
     if kick-cut!=timedelta(seconds=900):raise ValueError('Wrong scheduled decision clock')
@@ -144,7 +162,8 @@ def issue(game,src,out,mode):
         if preview and ts>=cut:raise ValueError('Challenger preview crossed cutoff')
         c.update(issued_utc=ts.isoformat(),target_seal=seal,release=release,issue_category='early_quote_preview' if preview else 'late_pregame_issue' if ts<kick else 'retrospective_replay')
         record(out,c);challengers[key]=c
-    d=dict(schema='fbs.v15.forward.v1',competition='FBS',game_id=tape['game_id'],home=tape['home'],away=tape['away'],mode=mode,scheduled_start_utc=schedule,cutoff_utc=tape['cutoff_utc'],forecast_sha256=hash_bytes(fb),score_precommitted_utc=tape['score_precommitted_utc'],issued_utc=now().isoformat(),source_report_sha256=docref,targets=targets,picks=picks,challenger_picks=challengers)
+    team8=bind_team8(tape,targets,mode,out,seal,prior)
+    d=dict(schema='fbs.v15.forward.v1',competition='FBS',game_id=tape['game_id'],home=tape['home'],away=tape['away'],mode=mode,scheduled_start_utc=schedule,cutoff_utc=tape['cutoff_utc'],forecast_sha256=hash_bytes(fb),score_precommitted_utc=tape['score_precommitted_utc'],issued_utc=now().isoformat(),source_report_sha256=docref,targets=targets,picks=picks,challenger_picks=challengers,team8_picks=team8)
     d['report_sha256']=record(out,d);atomic(out/'latest.json',encode(d));atomic(out/'README.md',report(d).encode());return d
 
 def report(d):
@@ -155,6 +174,9 @@ def report(d):
     for key,p in d.get('challenger_picks',{}).items():
         label=p.get('pick') or d['targets'][key][p['side'].lower()+'_label'];prob=float(Fraction(p['pick_probability_exact']))
         lines.append(f"| {key.replace('_',' ')} · frozen reversal challenger | {label} | {prob:.1%} | {d['targets'][key].get('yes_ask','—')} / {d['targets'][key].get('no_ask','—')} | {utc(d['targets'][key]['quote_utc']).astimezone(PT):%b %d %I:%M:%S %p} |")
+    for key,p in d.get('team8_picks',{}).items():
+        t=d['targets'][key]
+        lines.append(f"| {key.replace('_',' ')} · Team8 | {p['pick']} | {p['pick_probability']:.1%} | {t.get('yes_ask','—')} / {t.get('no_ask','—')} | {utc(p['quote_utc']).astimezone(PT):%b %d %I:%M:%S %p} |")
     lines+=['','Each market uses its own verified native quote clock. The early preview is issued before the final T−15 menu is known.','', '[Decision and receipt hashes](latest.json)','']
     return '\n'.join(lines)
 
@@ -174,6 +196,12 @@ def settle(src,out):
             ch=cap['challenger_picks'][name]
             if immutable(src,hash_bytes(encode(ch)))!=ch or immutable(src,ch['target_seal'])['targets'][name]!=t:raise ValueError('Challenger seal or issue changed')
             a['challenger']=settle_challenger(ch,t,dict(game_id=t['game_id'],target_id=t['target_id'],ticker=t['ticker'],target_sha256=t['target_sha256'],settlement_status=a['status'],result=a.get('native_result')))
+        if name in cap.get('team8_picks',{}):
+            from team8_forward import grade
+            team8=cap['team8_picks'][name]
+            if immutable(src,hash_bytes(encode(team8)))!=team8 or immutable(src,team8['target_seal'])['targets'][name]!=t:
+                raise ValueError('Team8 immutable issue or target seal mismatch')
+            a['team8']=grade(team8,t,dict(a,game_id=t['game_id'],ticker=t['ticker'],target_id=t['target_id'],target_sha256=t['target_sha256']))
         rows[name]=dict(a,market_receipt=ref,target_sha256=t['target_sha256'],issue_category=p['issue_category'])
     d=dict(schema='fbs.v15.settlement.v1',game_id=cap['game_id'],fixture_receipt=score_ref,assessed_utc=now().isoformat(),grades=rows)
     d['report_sha256']=record(out,d);atomic(out/'latest.json',encode(d))

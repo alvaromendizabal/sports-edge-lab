@@ -10,7 +10,7 @@ from settle_forward import snapshot
 
 def refresh(folder,season,now):
     day=now.astimezone(ZoneInfo('America/Los_Angeles')).date()
-    rows=[];lines=['# FBS picks · today and the next seven days','',f'Updated {now.isoformat()}. All deadlines use Pacific time.','','| Date | Game | Market | Primary pick | Model probability | Deadline (PT) | Status |','|---|---|---|---|---:|---|---|']
+    rows=[];lines=['# FBS picks · today and the next seven days','',f'Updated {now.isoformat()}. All deadlines use Pacific time.','','| Date | Game | Market | Primary pick | Model probability | Team8 pick | Deadline (PT) | Status |','|---|---|---|---|---:|---|---|---|']
     with season.open() as f:fixtures=list(csv.DictReader(f))
     for i in range(8):
         date=day+timedelta(days=i);count=0
@@ -32,10 +32,11 @@ def refresh(folder,season,now):
                 if (settlement/'latest.json').exists():
                     result=snapshot(settlement).get('grades',{}).get(key,{})
                     if result.get('target_sha256')==t.get('target_sha256'):grade=result.get('native_result','')
-                row=dict(competition='FBS',game_id=gid,date_pt=datept,away=game['away'],home=game['home'],kind=kind,cutoff_utc=cut,cutoff_pt=c,issue_category=status,issued_utc=p.get('issued_utc'),quote_utc=t.get('quote_utc') if t.get('ticker') else None,pick=p.get('pick'),model_probability=p.get('pick_probability'),ticker=t.get('ticker'),target_id=t.get('target_id'),target_sha256=t.get('target_sha256'),challenger_pick=ch.get('pick'),challenger_probability=ch.get('pick_probability'),settlement_result=grade)
+                team8=d.get('team8_picks',{}).get(key,{})
+                row=dict(competition='FBS',game_id=gid,date_pt=datept,away=game['away'],home=game['home'],kind=kind,cutoff_utc=cut,cutoff_pt=c,issue_category=status,issued_utc=p.get('issued_utc'),quote_utc=t.get('quote_utc') if t.get('ticker') else None,pick=p.get('pick'),model_probability=p.get('pick_probability'),ticker=t.get('ticker'),target_id=t.get('target_id'),target_sha256=t.get('target_sha256'),challenger_pick=ch.get('pick'),challenger_probability=ch.get('pick_probability'),settlement_result=grade,team8_pick=team8.get('pick'),team8_probability=team8.get('pick_probability'),team8_issued_utc=team8.get('issued_utc'),team8_issue_category=team8.get('issue_category'))
                 rows.append(row);prob=f"{p['pick_probability']:.1%}" if p else '—'
-                lines.append(f"| {date} | {game['away']} vs. {game['home']} | {kind} | {p.get('pick','pending')} | {prob} | {c} | {status} |")
-        if not count:lines.append(f'| {date} | No scheduled FBS game | | | | | |')
+                lines.append(f"| {date} | {game['away']} vs. {game['home']} | {kind} | {p.get('pick','pending')} | {prob} | {team8.get('pick','—')} | {c} | {status} |")
+        if not count:lines.append(f'| {date} | No scheduled FBS game | | | | | | |')
     lines+=['','[Issue clocks, primary and challenger picks](week.csv) · [Season validation](../current/README.md) · [All fixtures and future slots](../current/season.csv)','']
     atomic(folder/'week.md','\n'.join(lines).encode())
     buf=io.StringIO(newline='');w=csv.DictWriter(buf,fieldnames=list(rows[0]) if rows else ['competition','game_id','date_pt','kind','pick','issue_category']);w.writeheader();w.writerows(rows);atomic(folder/'week.csv',buf.getvalue().encode())

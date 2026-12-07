@@ -31,6 +31,19 @@ def count_pct(correct, count):
     return f"{correct}/{count} ({100*int(correct)/int(count):.1f}%)" if int(count) else "Unavailable"
 
 
+def latest_issue(old, new):
+    if not old:
+        return dict(new)
+    def priority(issue):
+        final_at_cutoff = issue.get("issue_category") in {"as_issued","at_cutoff","t15_as_issued"}
+        return final_at_cutoff, instant(issue["issued_utc"])
+    if priority(new) < priority(old):
+        return old
+    same_issue = (instant(old["issued_utc"]) == instant(new["issued_utc"])
+                  and old.get("ticker") == new.get("ticker") and old.get("pick") == new.get("pick"))
+    return {**(old if same_issue else {}), **{k:v for k,v in new.items() if v}}
+
+
 def load_board():
     receipt = json.loads((CURRENT / "sync-receipt.json").read_text())
     season = rows(CURRENT / "season.csv")
@@ -76,12 +89,7 @@ def load_board():
             key = (issue["game_id"], issue["kind"])
             if key[0] not in by_game or not issue.get("issued_utc") or not issue.get("pick"):
                 continue
-            old = issues.get(key,{})
-            # Preserve final capture precedence over later previews and preserve original issue clocks.
-            def order(x):
-                return (x.get("issue_category","") in ("as_issued","at_cutoff","t15_as_issued"), x.get("issued_utc",""))
-            if order(issue) >= order(old):
-                issues[key] = {**old, **{k:v for k,v in issue.items() if v}}
+            issues[key] = latest_issue(issues.get(key), issue)
     if issues:
         anchor = max(anchor, max(instant(i["issued_utc"]).date() for i in issues.values()))
     anchor = max(anchor, datetime.now(PACIFIC).date())
@@ -120,6 +128,11 @@ def load_board():
             f = next((f for f in forecasts["fixtures"] if f["game_id"]==g["id"] and f["cutoff_utc"]==g["cutoff"]),{})
             g["transfer"] = {market:{k:call[k] for k in ("pick","pick_probability","issue_class") if k in call} for market,call in f.get("picks",{}).items()}
             g["transfer_issued"] = f.get("as_of_utc","")
+            latest = [issues.get((g["id"],m), {}) for m in MARKETS]
+            if all(i.get("team8_pick") and i.get("team8_issued_utc") and i.get("team8_probability") for i in latest):
+                g["transfer"] = {m:{"pick":i["team8_pick"], "pick_probability":i["team8_probability"], "issue_class":i.get("team8_issue_category",""),"issued_utc":i["team8_issued_utc"]} for m,i in zip(MARKETS,latest)}
+                g["transfer_issued"] = max((i["team8_issued_utc"] for i in latest), key=instant)
+
     return {"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
 
 
@@ -140,7 +153,8 @@ def block(data,prefix):
     for g in data["week"]:
         picks=[p["pick"]+" "+pct(p["model_probability"]) if p["pick"] else "Pending" for p in g["picks"]]
         category=", ".join(dict.fromkeys(p["issue_category"].replace("_"," ") for p in g["picks"] if p["issue_category"]))
-        lines.append(f'| {g["away"]} vs {g["home"]} | {instant(g["cutoff"]):%b %d, %I:%M %p %Z} | '+" | ".join(picks)+" | "+(category or "Pending")+" |")
+        deadline = instant(g["cutoff"]).strftime("%b %d, %I:%M %p %Z") if g["cutoff"] else "Time pending"
+        lines.append(f'| {g["away"] or "TBD"} vs {g["home"] or "TBD"} | {deadline} | '+" | ".join(picks)+" | "+(category or "Pending")+" |")
     if data["tests"]:
         lines += ["", "**" + data["analysis_label"] + "** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.", ""]
         for m in data["tests"]:

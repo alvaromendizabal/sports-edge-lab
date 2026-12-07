@@ -35,6 +35,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --hard FETCH_HEAD
+            python tools/fbs/v15/test_dashboard.py
             python tools/fbs/v15/dashboard.py
             git add README.md docs/fbs/README.md docs/fbs/v15/README.md tracks/ncaaf/README.md docs/fbs/v15/dashboard-data.json
             git diff --cached --quiet && exit 0

@@ -2,6 +2,8 @@
 
 V159 remains the newest verified completed production owner. Its immutable manifest is `3d32123b774d8641c0b165b46782793e514ed2a8321a1bdec077d6a599c3cf41`. That run took 4,204 seconds and completed 29 target and grading passes. The 16-second V153 log in the earlier report belongs to a prior saved-model regrade.
 
+V156 supplied the earlier completed owner baseline. V157 stopped while restoring an auxiliary cache member. V158 recovered all 2,681 auxiliary task slots in qualification and subsequently completed its production run in 7,116 seconds. The later V159 owner is the production source for the records here. [Preserved V156–V158 recovery evidence](../../../v14/owner-status.md)
+
 V160 completed bounded qualification on the existing FBS owner Space. Its main invocation is reserved for the owner. The public production and qualification pointers use separate namespaces.
 
 | Check | Observed result |

@@ -6,7 +6,16 @@ on:
       - '.github/workflows/fbs-army-navy-t15.yml'
       - 'tools/fbs/v14/capture_board.py'
       - 'tools/fbs/v14/preview_board.py'
-      - 'tools/fbs/v15/*.py'
+      - 'tools/fbs/v15/forward.py'
+      - 'tools/fbs/v15/forward_total_challenger.py'
+      - 'tools/fbs/v15/team8_forward.py'
+      - 'tools/fbs/v15/test_team8_forward.py'
+      - 'tools/fbs/v15/cutoff_repair.py'
+      - 'tools/fbs/v15/test_cutoff_repair.py'
+      - 'tools/fbs/v15/push_forward.py'
+      - 'tools/fbs/v15/weekly_board.py'
+      - 'protocols/v15/reference/selector.py'
+      - 'docs/fbs/v15/research/v160/forward-freeze.json'
       - 'docs/fbs/v15/forward/401862844/challenger-law.json'
       - 'tools/fbs/v14/forward_challenger_lookup.py'
       - 'tools/fbs/v14/settle_forward.py'
@@ -42,6 +51,7 @@ jobs:
           python -m py_compile tools/fbs/v14/*.py tools/fbs/v15/*.py
           python tools/fbs/v15/forward.py --help
           python tools/fbs/v15/test_cutoff_repair.py
+          python tools/fbs/v15/test_team8_forward.py
           python tools/fbs/v14/capture_board.py --help
       - name: Probe all three public catalogs after collector changes
         if: github.event_name == 'push'
