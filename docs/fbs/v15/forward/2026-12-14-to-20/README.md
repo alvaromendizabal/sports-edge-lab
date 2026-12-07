@@ -1,5 +1,7 @@
 # Bowl and CFP pregame picks for December 14–20
 
+[Latest December 7 native quotes for the full season, including December 14–20](../pregame-20261207T231038Z-d55676c8/README.md) · [Earlier verified source edition](../pregame-20261207T230921Z-bc9ce6d1/README.md)
+
 [Latest December 7 native quotes for the full season, including December 14–20](../pregame-20261207T230428Z-220f8bcf/README.md) · [Earlier verified source edition](../pregame-20261207T230200Z-4ac75887/README.md)
 
 The December 7 native market check found all nine outright markets and four CFP spreads. Five bowl spreads and all nine totals had no matching open event in their Kalshi series. All nine games are scheduled. The first kickoff is Tuesday, December 15.
@@ -23,3 +25,5 @@ Quote and decision times are December 7, Pacific. The event response establishes
 [Issued picks, clocks and gaps](pregame-20261207.csv) · [Original team-only forecasts](team-only-20261207.md) · [Fixture and cutoff times](fixtures.csv) · [Frozen forecast receipt](forecast-receipt.json) · [Season ledger](../../current/season.csv)
 
 [Later December 7 issue for all 41 named upcoming games, with updated quotes](../postseason-20261207/README.md)
+
+[Guarded FBS V165 qualification](../../research/v165-qualification/README.md)

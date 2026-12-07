@@ -2,7 +2,7 @@
 
 [Latest verified production owner and full season picks](../owner-runs/README.md)
 
-Updated 2026-12-07T23:13:08.584639+00:00. All deadlines use Pacific time.
+Updated 2026-12-07T23:16:39.158004+00:00. All deadlines use Pacific time.
 
 | Date | Game | Market | Primary pick | Model probability | Buy ask | Quote (PT) | Issued (PT) | Team8 pick | T−15 (PT) | Status |
 |---|---|---|---|---:|---:|---|---|---|---|---|

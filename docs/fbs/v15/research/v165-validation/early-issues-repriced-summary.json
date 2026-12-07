@@ -1,0 +1,134 @@
+{
+  "cards": 64,
+  "leaders": [
+    {
+      "kind": "spread",
+      "proof": "certified",
+      "recipes": 13,
+      "best": {
+        "release": "V075",
+        "source_recipe_sha256": "0cd09eedb75fa00c0cbd366b1b6167076bc7d4d77e85d6f3daaec35811e31414",
+        "kind": "spread",
+        "proof": "certified",
+        "graded": 658,
+        "correct": 328,
+        "matched": 658,
+        "matched_model": 328,
+        "matched_kalshi": 331,
+        "direct": 110,
+        "direct_correct": 61,
+        "fixed_fallback": 548,
+        "model_only": 171,
+        "kalshi_only": 174
+      }
+    },
+    {
+      "kind": "spread",
+      "proof": "observed",
+      "recipes": 13,
+      "best": {
+        "release": "V075",
+        "source_recipe_sha256": "0cd09eedb75fa00c0cbd366b1b6167076bc7d4d77e85d6f3daaec35811e31414",
+        "kind": "spread",
+        "proof": "observed",
+        "graded": 897,
+        "correct": 446,
+        "matched": 897,
+        "matched_model": 446,
+        "matched_kalshi": 458,
+        "direct": 150,
+        "direct_correct": 84,
+        "fixed_fallback": 747,
+        "model_only": 228,
+        "kalshi_only": 240
+      }
+    },
+    {
+      "kind": "total",
+      "proof": "certified",
+      "recipes": 13,
+      "best": {
+        "release": "V079",
+        "source_recipe_sha256": "7e5758778d1d0c2bae486acd23cda3b4a947c41ed4f1a10c17a3629393cb8f71",
+        "kind": "total",
+        "proof": "certified",
+        "graded": 606,
+        "correct": 287,
+        "matched": 606,
+        "matched_model": 287,
+        "matched_kalshi": 300,
+        "direct": 66,
+        "direct_correct": 39,
+        "fixed_fallback": 540,
+        "model_only": 139,
+        "kalshi_only": 152
+      }
+    },
+    {
+      "kind": "total",
+      "proof": "observed",
+      "recipes": 13,
+      "best": {
+        "release": "V075",
+        "source_recipe_sha256": "a3644e0e429c6c08e5b32d0dd3bfaf2752ed7e5dce3735efc07bf0c8a928b423",
+        "kind": "total",
+        "proof": "observed",
+        "graded": 892,
+        "correct": 425,
+        "matched": 892,
+        "matched_model": 425,
+        "matched_kalshi": 444,
+        "direct": 150,
+        "direct_correct": 80,
+        "fixed_fallback": 742,
+        "model_only": 195,
+        "kalshi_only": 214
+      }
+    },
+    {
+      "kind": "winner",
+      "proof": "established",
+      "recipes": 12,
+      "best": {
+        "release": "V079",
+        "source_recipe_sha256": "e23d8e62c1baf4391769fb12104aa50951a87d67ab0f86c043a43dcdac55680a",
+        "kind": "winner",
+        "proof": "established",
+        "graded": 901,
+        "correct": 671,
+        "matched": 780,
+        "matched_model": 559,
+        "matched_kalshi": 591,
+        "direct": 95,
+        "direct_correct": 76,
+        "fixed_fallback": 806,
+        "model_only": 37,
+        "kalshi_only": 69
+      }
+    }
+  ],
+  "verified_direct_archive_source_sha256": "929db40c4e5b8bc622640d4f0c0312b4283d09d6946210201a3f6e19545e4a1d",
+  "private_input": {
+    "V15_SOURCE_SCHEDULE.json": "1ead6eb032c7c09b930ef636f3cbb3a552e0e6f9dc4bdc7fa4d5b577a2741a55",
+    "VALIDATION_HEADLINES.csv": "385d846e705a6eeb2cfd5cf3a55de098c50ac4861bfa4ec82ed1c846057c61a4",
+    "VALIDATION_PICKS.csv.gz": "fc61066b26424a8de270d26114b5eb00a6782a95b92d816bf576204a4dca6ded",
+    "settlements.jsonl": "eb28d55e7aa6b542100087d2309c94c4c6e3ba2467f62c51809d41dfaafd2cd9",
+    "targets.jsonl": "c950385914681c4a93b349f46b6b09afab5a1c2c7df0cfed771c3d3b72ae1802"
+  },
+  "classification": "Original, pregame scalar forecasts retrospectively priced at held contracts, with same-contract fixed fallback. Zero recorded original V15 exact-contract-side issues. Validation selection is retrospective.",
+  "source_coverage_limit": {
+    "seed_registry_models": 269,
+    "seed_models_with_2026_rows": 265,
+    "early_scalar_forecasts": 4902,
+    "v074_classifications": {
+      "V074/FUTURE_ISSUED": 420,
+      "V074/LATER_FITTED_RECONSTRUCTION": 102897,
+      "V074/MISSING_OR_UNQUALIFIED": 444,
+      "V074/ORIGINAL_ISSUED": 6,
+      "V074/all_2026": 103767,
+      "V075/issued": 19786,
+      "V079/issued": 3186
+    },
+    "published_issues": 0
+  }
+}

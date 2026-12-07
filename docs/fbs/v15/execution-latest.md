@@ -17,3 +17,5 @@ The SageMaker owner verified its S3 return and handed the ten-file GitHub export
 [V164 production results](research/v164-production/README.md) · [All 52 verified board file digests](current/sync-receipt.json) · [Owner export and digests](owner-runs/42f91c669bfaf408619367000b8ab6880052f6be3c626ce8b408345e32c2bedf/README.md) · [All fixtures](current/season.csv) · [Latest pregame picks](forward/week.md) · [All named postseason games](forward/postseason-20261207/README.md)
 
 [V164 qualification](research/v164-qualification/README.md) · [V163 production](research/v163-production/README.md) · [V156–V158 recovery](../v14/owner-status.md)
+
+[V165 guarded package and qualification](research/v165-qualification/README.md)

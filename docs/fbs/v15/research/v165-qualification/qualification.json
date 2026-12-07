@@ -1,0 +1,639 @@
+{
+  "actual_billed_usd": null,
+  "all_upcoming": {
+    "fixtures": 48,
+    "issued_by_market": {
+      "spread": 5,
+      "total": 1,
+      "winner": 41
+    },
+    "named_markets": 123,
+    "with_no_pick": 97
+  },
+  "archive_regrade": [
+    {
+      "correct": 341,
+      "direct": 91,
+      "graded": 658,
+      "kind": "spread",
+      "matched": 658,
+      "matched_kalshi": 331,
+      "matched_model": 341,
+      "proof": "certified",
+      "source_policy": "v104/T60/score_frontier/linear/margin/combined/add_venue_contrasts/raw",
+      "source_timing": "checkpoint-time-qualified",
+      "study": "five model panel campaigns"
+    },
+    {
+      "correct": 298,
+      "direct": 86,
+      "graded": 606,
+      "kind": "total",
+      "matched": 606,
+      "matched_kalshi": 300,
+      "matched_model": 298,
+      "proof": "certified",
+      "source_policy": "v090/A_SOURCE_ABLATIONS/extra_trees/total/combined/without_betrivers/raw",
+      "source_timing": "checkpoint-time-qualified",
+      "study": "five model panel campaigns"
+    },
+    {
+      "correct": 340,
+      "direct": 52,
+      "graded": 658,
+      "kind": "spread",
+      "matched": 658,
+      "matched_kalshi": 331,
+      "matched_model": 340,
+      "proof": "certified",
+      "source_policy": "v118/T60/tensorflow/margin/without_raw/balanced/direct_cdf/fixed_half_blend",
+      "source_timing": "possessed",
+      "study": "seven distribution campaigns"
+    },
+    {
+      "correct": 297,
+      "direct": 54,
+      "graded": 606,
+      "kind": "total",
+      "matched": 606,
+      "matched_kalshi": 300,
+      "matched_model": 297,
+      "proof": "certified",
+      "source_policy": "v118/T60/xgboost/total/base_core/expressive/point_residual/integer_residual",
+      "source_timing": "possessed",
+      "study": "seven distribution campaigns"
+    }
+  ],
+  "bound_proofs": [
+    {
+      "chosen_quote_utc": "2025-11-22T18:45:00+00:00",
+      "cutoff_utc": "2025-11-22T18:45:00+00:00",
+      "game_id": "401752774",
+      "kind": "total",
+      "new_menu_sha256": "d6ed877d5bf0eeb0743bc513669e082a37383d4c87878da9a6f82e9f54ce49de",
+      "prior_menu_sha256": "ac036447fa235e15b05a083a230cebf5175a733fb5860977e0bdb6b7b6ea4797",
+      "quote_source_sha256": "82b90a80afe272f628f42bbca13313d9ee020796836ed1c47571a80ec0991e3e",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25NOV22MERAUB-50"
+    },
+    {
+      "chosen_quote_utc": "2025-11-08T19:45:00+00:00",
+      "cutoff_utc": "2025-11-08T19:45:00+00:00",
+      "game_id": "401762505",
+      "kind": "spread",
+      "new_menu_sha256": "68553a5a6ceb1ee13650637285e8ab6b83cdc60e161c3a34dc1595e64632cef3",
+      "prior_menu_sha256": "4b61d6de4c6084ca38cfd247091dd8f268670bc48718de66d2f2f1d1f239371d",
+      "quote_source_sha256": "bf137f32456eb1d2996da0fefb79a2dc8cdf2a269049cdd881a831723d678c00",
+      "season": "2025",
+      "ticker": "KXNCAAFSPREAD-25NOV08TLSAFAU-FAU3"
+    },
+    {
+      "chosen_quote_utc": "2025-11-08T19:45:00+00:00",
+      "cutoff_utc": "2025-11-08T19:45:00+00:00",
+      "game_id": "401762505",
+      "kind": "total",
+      "new_menu_sha256": "ce1ec4d6c10972a96700f061406bc69193804f606f8db99ae759e6d2f69fec23",
+      "prior_menu_sha256": "e6d89f6615e7c02401583c61381409ec46ea7c05e9f4dea4495fccb345da712c",
+      "quote_source_sha256": "e7c6bf539f6b6069f62e9910f001066a1344c05f6442e6fb3d7af664475d73f3",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25NOV08TLSAFAU-62"
+    },
+    {
+      "chosen_quote_utc": "2026-10-25T02:00:00+00:00",
+      "cutoff_utc": "2026-10-25T02:00:00+00:00",
+      "game_id": "401856837",
+      "kind": "total",
+      "new_menu_sha256": "b94fb1641b0bb2342bd36de95b5c0a4c41bb2b1fb5ee4d7d9ea15f66e5825289",
+      "prior_menu_sha256": "8120f59023fd30649e8e9271dc95f43983996c0623c888d0cb6cda768f1da665",
+      "quote_source_sha256": "ec4e8f9f7ecf19b0245b815efef31c86f8665c074cf8f3c1273fc53a7b8454a3",
+      "season": "2026",
+      "ticker": "KXNCAAFTOTAL-26OCT24HOUUTAH-58"
+    },
+    {
+      "chosen_quote_utc": "2025-09-20T20:00:00+00:00",
+      "cutoff_utc": "2025-09-20T20:00:00+00:00",
+      "game_id": "401752712",
+      "kind": "total",
+      "new_menu_sha256": "7d039b1dd09891cd53603e277339b19a1f49b43ae08c7aa151feffa13baf3b1d",
+      "prior_menu_sha256": "c5798264081454bee2a9a252824cbd6c47d632064e6df8f99453aad6f80c8505",
+      "quote_source_sha256": "d352651311f2958fa9c18c4bfecc31def8f6c2a4ae6dcad9ed4089a7c6edc80b",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25SEP20NIUMSST-49"
+    },
+    {
+      "chosen_quote_utc": "2025-09-21T02:00:00+00:00",
+      "cutoff_utc": "2025-09-21T02:00:00+00:00",
+      "game_id": "401756897",
+      "kind": "total",
+      "new_menu_sha256": "21ff602ff96f31639b7c272ef6ee2da031a9bd127ee68ff54c6628ba860c96d5",
+      "prior_menu_sha256": "226a8e17701d225782650bd9549cbf199658f28ea2f3f942f733c078346016fe",
+      "quote_source_sha256": "aaa5b850b8b39598de7892d452b5ab8702234bcc1c2085421f95561fef3eb9a3",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25SEP20WYOCOLO-44"
+    },
+    {
+      "chosen_quote_utc": "2025-08-29T00:45:00+00:00",
+      "cutoff_utc": "2025-08-29T00:45:00+00:00",
+      "game_id": "401752796",
+      "kind": "total",
+      "new_menu_sha256": "c5656e6b611d057186140a48d593737ae46daff4f94750bee3ab6d74bd3e4c8d",
+      "prior_menu_sha256": "391ef96721968fb299e4484b26a459dc79b14951cf58bbce69d9096196c851ff",
+      "quote_source_sha256": "7e143a6e8a7fd45d85d44b0c7de8cdc1b6456ba0de25a8cbf557069bd1065bd3",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25AUG28NEBCIN-51"
+    },
+    {
+      "chosen_quote_utc": "2025-08-28T22:45:00+00:00",
+      "cutoff_utc": "2025-08-28T22:45:00+00:00",
+      "game_id": "401754373",
+      "kind": "total",
+      "new_menu_sha256": "18a52562e12a09765a8ce3ea039c07b1c12d63ff3f1c6d4e968e20b6c5b36068",
+      "prior_menu_sha256": "8443edc94b353f4ecdb493a13245390a9c52f5d448a3bb6976fac0829dc340e7",
+      "quote_source_sha256": "dcc1d1206102974154786758a8034debb51288b7a78a58c67d9f9f4ad75eb83e",
+      "season": "2025",
+      "ticker": "KXNCAAFTOTAL-25AUG28ECUNCST-61"
+    },
+    {
+      "chosen_quote_utc": "2025-10-25T22:45:00+00:00",
+      "cutoff_utc": "2025-10-25T22:45:00+00:00",
+      "game_id": "401761638",
+      "kind": "spread",
+      "new_menu_sha256": "b58b6377ceecdc794c84a6bd3d7d0b4671854065825313cb42857b4bb8164482",
+      "prior_menu_sha256": "c42ac80fe034f9a65a6e1d39346012657409b19079380ae23b5d28d5b122a3eb",
+      "quote_source_sha256": "14af9c85bb6bd698eea2b03643db51734d264e62039b99f46e2b7fda9675ec5e",
+      "season": "2025",
+      "ticker": "KXNCAAFSPREAD-25OCT25ULLTROY-TROY7"
+    }
+  ],
+  "cached_extended_transfers": true,
+  "cached_transfers": true,
+  "cached_weekly_switch": true,
+  "challenger_preview": {
+    "spread": "Army +1.5",
+    "total": "Over 37.5",
+    "winner": "Army"
+  },
+  "cold": {
+    "elapsed_seconds": 75.84,
+    "estimated_usd": 0.018054,
+    "exit_code": 75,
+    "max_admission": 4,
+    "peak_active_workers": 4,
+    "s3_operations": 376
+  },
+  "cold_work": {
+    "archive_pool": {
+      "base_refits": 0,
+      "completed": 7,
+      "ensemble_methods": 6,
+      "held_decisions": 3276315,
+      "new": 0,
+      "original_spread_policies": 1485,
+      "registered": 7,
+      "remaining": 0,
+      "reused": 7
+    },
+    "archived_cards": {
+      "changed_cohort_cards": 0,
+      "eligible": 39232,
+      "registered": 39232
+    },
+    "attribution": {
+      "completed": 76,
+      "new": 0,
+      "registered": 76,
+      "remaining": 0,
+      "reused": 76
+    },
+    "base_grade_reused": false,
+    "batch_source": {
+      "batches": 412,
+      "changed_menus": 0,
+      "failed_batches": 0,
+      "live_requests": 0,
+      "requested_tickers": 5248,
+      "reused_requests": 412,
+      "successful_batches": 412,
+      "unverified_candidates": 0
+    },
+    "direct_votes": {
+      "base_refits": 0,
+      "evaluated": 45,
+      "new": 0,
+      "registered": 45,
+      "remaining": 0,
+      "reused": 45
+    },
+    "envelope_proof": {
+      "changed_menus": 0,
+      "newly_certified_this_invocation": 0,
+      "retained_certified_tickers": 9
+    },
+    "exact_close_negative_receipts_rebound": 0,
+    "gate_and_neighbors_reused": true,
+    "historical_portfolios": {
+      "base_refits": 0,
+      "evaluated": 60,
+      "new": 0,
+      "registered": 60,
+      "remaining": 0,
+      "reused": 60
+    },
+    "logit_panel_reused": true,
+    "new_batch_source_changes": 0,
+    "postseason": {
+      "base_refits": 0,
+      "evaluated": 75,
+      "held_decisions": 86385,
+      "new": 0,
+      "registered": 75,
+      "remaining": 0,
+      "reused": 75
+    },
+    "score_transport": {
+      "anchor_tasks": 30,
+      "completed_fold_studies": 1980,
+      "completed_owner_tasks": 80,
+      "held_decisions": 63360,
+      "new_anchor_tasks": 0,
+      "new_owner_tasks": 0,
+      "owner_tasks_remaining": 0,
+      "registered_owner_tasks": 80,
+      "reused_anchor_tasks": 30,
+      "reused_owner_tasks": 80
+    },
+    "source": {
+      "live": 0,
+      "reused": 1375
+    },
+    "team_scores_reused": false,
+    "telemetry": {
+      "admitted_workers": 4,
+      "completed_fits": 12,
+      "failed_fits": 0,
+      "fit_worker_cpu_seconds": 0.005185,
+      "peak_simultaneous_fits": 1,
+      "peak_simultaneous_workers": 4,
+      "registered_task_fit_counts": {},
+      "s3_operations": 357,
+      "s3_wait_seconds": 14.917561,
+      "source_worker_elapsed_seconds": 7.310085
+    },
+    "tick_grid": {
+      "added": 105,
+      "certificates": 105
+    },
+    "weekly_switch_reused": true
+  },
+  "deploy_key": {
+    "ref": "refs/heads/main",
+    "remote_head_at_test": "9434eba95a1432af6d03cd695bcbd49d96264c79",
+    "remote_mutations": 0,
+    "repo": "alvaromendizabal/sports-edge-lab",
+    "userauth": true,
+    "write_transport_dry_run": true
+  },
+  "gate_pregrade_seal": "697172d45e2242381cdb75c56facd7ef02feada8ab3c2de3496010dbaa5a68dd",
+  "leaders": [
+    {
+      "additional_for_70": 0,
+      "best_sources": [
+        "dk_bias_saved_cdf",
+        "dk_graph_saved_cdf",
+        "native_calibration"
+      ],
+      "comparable_scorecards": 122,
+      "correct": 704,
+      "exposure": "retrospective 2026 selection",
+      "graded": 901,
+      "kind": "winner",
+      "matched_kalshi": 591,
+      "matched_model_high": 593,
+      "matched_model_low": 592,
+      "matched_n": 780,
+      "proof": "established"
+    },
+    {
+      "additional_for_70": 107,
+      "best_sources": [
+        "joint_margin_a57b871ec2a9",
+        "same-contract frozen joint_margin_a57b871ec2a9"
+      ],
+      "comparable_scorecards": 1680,
+      "correct": 354,
+      "exposure": "retrospective 2026 selection",
+      "graded": 658,
+      "kind": "spread",
+      "matched_kalshi": 331,
+      "matched_model_high": 354,
+      "matched_model_low": 354,
+      "matched_n": 658,
+      "proof": "certified"
+    },
+    {
+      "additional_for_70": 113,
+      "best_sources": [
+        "same-contract frozen earlier_season_ridge_market_classifier",
+        "tree20_local160"
+      ],
+      "comparable_scorecards": 133,
+      "correct": 312,
+      "exposure": "retrospective 2026 selection",
+      "graded": 606,
+      "kind": "total",
+      "matched_kalshi": 300,
+      "matched_model_high": 312,
+      "matched_model_low": 312,
+      "matched_n": 606,
+      "proof": "certified"
+    },
+    {
+      "additional_for_70": 146,
+      "best_sources": [
+        "joint_margin_21be93b59987"
+      ],
+      "comparable_scorecards": 1615,
+      "correct": 482,
+      "exposure": "retrospective 2026 selection",
+      "graded": 897,
+      "kind": "spread",
+      "matched_kalshi": 458,
+      "matched_model_high": 482,
+      "matched_model_low": 482,
+      "matched_n": 897,
+      "proof": "observed"
+    },
+    {
+      "additional_for_70": 163,
+      "best_sources": [
+        "opposite_score_edge"
+      ],
+      "comparable_scorecards": 99,
+      "correct": 462,
+      "exposure": "retrospective 2026 selection",
+      "graded": 892,
+      "kind": "total",
+      "matched_kalshi": 444,
+      "matched_model_high": 462,
+      "matched_model_low": 462,
+      "matched_n": 892,
+      "proof": "observed"
+    }
+  ],
+  "live_preview": {
+    "spread": {
+      "issued_utc": "2026-12-07T23:10:37.299238+00:00",
+      "model_id": "ridge2020_local160",
+      "model_probability": 0.5124223602484472,
+      "pick": "Army +1.5",
+      "quote_utc": "2026-12-07T23:10:37+00:00",
+      "source_asof_utc": "2026-12-06T00:56:20.965062Z",
+      "ticker": "KXNCAAFSPREAD-26DEC12NAVYARMY-NAVY2"
+    },
+    "total": {
+      "issued_utc": "2026-12-07T23:10:37.391236+00:00",
+      "model_id": "ridge2020_local160",
+      "model_probability": 0.8167701863354038,
+      "pick": "Over 37.5",
+      "quote_utc": "2026-12-07T23:10:37+00:00",
+      "source_asof_utc": "2026-12-06T00:56:20.965062Z",
+      "ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY-38"
+    },
+    "winner": {
+      "issued_utc": "2026-12-07T23:10:37.191357+00:00",
+      "model_id": "ridge2020_local160",
+      "model_probability": 0.5093167701863354,
+      "pick": "Navy",
+      "quote_utc": "2026-12-07T23:10:37+00:00",
+      "source_asof_utc": "2026-12-06T00:56:20.965062Z",
+      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY"
+    }
+  },
+  "lock_exit": 73,
+  "logit_panel_decisions": 35796,
+  "logit_panel_weekly_fits": 850,
+  "main_started_by_preparation": false,
+  "maximum_progress_gap_seconds": 4.927309,
+  "measured_fit_cpu_seconds": 0.005185,
+  "missing_model_fallback_tested": true,
+  "native_batch_source": {
+    "batches": 398,
+    "changed_menus": 0,
+    "live_requests": 0,
+    "outcomes": {
+      "no exact minute": 1138,
+      "no returned ticker": 3914,
+      "repeats existing side": 1
+    },
+    "requested_tickers": 5053,
+    "reused_requests": 398
+  },
+  "native_no_on_tie_tested": true,
+  "neighbor_decisions": 8504,
+  "neighbor_pregrade_seal": "463557256c942c89d1e2a0f7e06b334ac1ae6ca9cf09739d40f66bd9b25244be",
+  "original_historical_model_refits": 0,
+  "part_bytes": [
+    35478586
+  ],
+  "private_members": 92,
+  "production_manifest": "42f91c669bfaf408619367000b8ab6880052f6be3c626ce8b408345e32c2bedf",
+  "production_source": "V164",
+  "public_members": 66,
+  "qualification_board_sha256": "7100207808e18708b3213f573f292a0b50f98fa31be26b90c7a89dd03f232c0e",
+  "qualification_manifest": "aeed85176b7842a7010e536c1d545dff1fd281219424c5d7bebad064310c97b6",
+  "qualified": true,
+  "reattached_research": {
+    "context": "a0583d9c0f56558e098fddcf979a1e4ec7e02be7c117006b4e17b4ea12fb75c5",
+    "files": 10524,
+    "identity": "00278bd49d51641996677cffd90c7aae2885d0c89518e4138e2c4006cfddb0c2",
+    "status": {
+      "2024 without verified market": 2724,
+      "graded": 7800
+    }
+  },
+  "receipt_sha256": "d8c6bb513038d67b0f1f5343985c0c3d3503cac09b60c6725dceb1131bf14c3d",
+  "registered_weekly_portfolios": {
+    "base_refits": 0,
+    "evaluated": 60,
+    "new": 0,
+    "registered": 60,
+    "remaining": 0,
+    "reused": 60
+  },
+  "rejected_guards": {
+    "cost": 2,
+    "wall": 2,
+    "workers": 2
+  },
+  "release": {
+    "app": "sports_edge_lab_fbs_v165_4c0fa5bad9dc.pyz",
+    "app_sha256": "4c0fa5bad9dcdf6e475a3e9febc435f85dde115c8f5f906c10732f62617f47f3",
+    "guard": "FBS_V165_LAUNCH_4c0fa5bad9dc.sh",
+    "guard_sha256": "ea9b90558e38ef89363d165a8b7ad6f7f63ea57074da79adcbdb737020a197ff"
+  },
+  "restore_groups": 3,
+  "resume": {
+    "elapsed_seconds": 54.947,
+    "estimated_usd": 0.01308,
+    "exit_code": 0,
+    "max_admission": 4,
+    "peak_active_workers": 4,
+    "s3_operations": 372
+  },
+  "resume_work": {
+    "archive_pool": {
+      "base_refits": 0,
+      "completed": 7,
+      "ensemble_methods": 6,
+      "held_decisions": 3276315,
+      "new": 0,
+      "original_spread_policies": 1485,
+      "registered": 7,
+      "remaining": 0,
+      "reused": 7
+    },
+    "archived_cards": {
+      "changed_cohort_cards": 0,
+      "eligible": 39232,
+      "registered": 39232
+    },
+    "attribution": {
+      "completed": 76,
+      "new": 0,
+      "registered": 76,
+      "remaining": 0,
+      "reused": 76
+    },
+    "base_grade_reused": true,
+    "batch_source": {
+      "batches": 398,
+      "changed_menus": 0,
+      "failed_batches": 0,
+      "live_requests": 0,
+      "requested_tickers": 5053,
+      "reused_requests": 398,
+      "successful_batches": 398,
+      "unverified_candidates": 0
+    },
+    "direct_votes": {
+      "base_refits": 0,
+      "evaluated": 45,
+      "new": 0,
+      "registered": 45,
+      "remaining": 0,
+      "reused": 45
+    },
+    "envelope_proof": {
+      "changed_menus": 0,
+      "newly_certified_this_invocation": 0,
+      "retained_certified_tickers": 9
+    },
+    "exact_close_negative_receipts_rebound": 0,
+    "gate_and_neighbors_reused": true,
+    "historical_portfolios": {
+      "base_refits": 0,
+      "evaluated": 60,
+      "new": 0,
+      "registered": 60,
+      "remaining": 0,
+      "reused": 60
+    },
+    "logit_panel_reused": true,
+    "new_batch_source_changes": 0,
+    "postseason": {
+      "base_refits": 0,
+      "evaluated": 75,
+      "held_decisions": 86385,
+      "new": 0,
+      "registered": 75,
+      "remaining": 0,
+      "reused": 75
+    },
+    "score_transport": {
+      "anchor_tasks": 30,
+      "completed_fold_studies": 1980,
+      "completed_owner_tasks": 80,
+      "held_decisions": 63360,
+      "new_anchor_tasks": 0,
+      "new_owner_tasks": 0,
+      "owner_tasks_remaining": 0,
+      "registered_owner_tasks": 80,
+      "reused_anchor_tasks": 30,
+      "reused_owner_tasks": 80
+    },
+    "source": {
+      "live": 0,
+      "reused": 1270
+    },
+    "team_scores_reused": true,
+    "telemetry": {
+      "admitted_workers": 4,
+      "completed_fits": 0,
+      "failed_fits": 0,
+      "fit_worker_cpu_seconds": 0.0,
+      "peak_simultaneous_fits": 0,
+      "peak_simultaneous_workers": 4,
+      "registered_task_fit_counts": {},
+      "s3_operations": 347,
+      "s3_wait_seconds": 13.257627,
+      "source_worker_elapsed_seconds": 3.580211
+    },
+    "tick_grid": {
+      "added": 0,
+      "certificates": 105
+    },
+    "weekly_switch_reused": true
+  },
+  "saved_incumbent_reprices": 5760,
+  "schema": "fbs.v165.owner-qualification.1",
+  "scientific_qualification_scope": "Complete census and source queue; 76 feature-removal tasks, 110 earlier score-distribution tasks, 1,485 spread policies and six ensemble methods, 60 held-week archive portfolios, 75 postseason comparisons, 45 direct expert votes, and matched archival regrades.",
+  "score_transport": {
+    "anchor_tasks": 30,
+    "completed_fold_studies": 1980,
+    "completed_owner_tasks": 80,
+    "held_decisions": 63360,
+    "new_anchor_tasks": 0,
+    "new_owner_tasks": 0,
+    "owner_tasks_remaining": 0,
+    "registered_owner_tasks": 80,
+    "reused_anchor_tasks": 30,
+    "reused_owner_tasks": 80
+  },
+  "season_coverage": {
+    "completed": 901,
+    "spread": 658,
+    "spread_observed": 897,
+    "total": 606,
+    "total_observed": 892,
+    "winner": 901,
+    "winner_matched": 780
+  },
+  "selected_real_fixture": {
+    "spread": {
+      "cutoff_utc": "2026-12-05T00:45:00+00:00",
+      "game_id": "401869533",
+      "target_sha256": "0e678a74004d9136e2aed8b1739a9ca11efbb321c8ddea8668257eea9f5bbec1",
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH2"
+    },
+    "total": {
+      "cutoff_utc": "2026-12-05T00:45:00+00:00",
+      "game_id": "401869533",
+      "target_sha256": "ed783d7904c407ee8a4fa61fed85a21116a1470780984251cfd9d59dbe5b06f6",
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-63"
+    },
+    "winner": {
+      "cutoff_utc": "2026-12-05T00:45:00+00:00",
+      "game_id": "401869533",
+      "target_sha256": "efc8689e24bd3d81a87e73bf2bfb07b8f73505e5bbcff77d0e0ef960d55579d0",
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH"
+    }
+  },
+  "source_jobs": 1270,
+  "source_queue": 1270,
+  "space_s3_matching": true,
+  "v165_production_pointer_absent": true,
+  "verified_substages": 25,
+  "verified_utc": "2026-12-07T23:10:57.910142+00:00",
+  "weekly_freezes": 144,
+  "weekly_switch_result_sha256": "6cd897931e291425a5bebb896ceb0f85494118eadfe576283b7baef0c3f9135a"
+}

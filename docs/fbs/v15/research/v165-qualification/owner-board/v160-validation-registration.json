@@ -1,0 +1,26 @@
+{
+  "schema": "fbs.validation.v160.registration.1",
+  "registration_id": "FBS_V15_CHRONOLOGICAL_TEAM_SCORES_AND_POOLS_R1",
+  "registered_utc": "2026-12-07T04:23:35.285821+00:00",
+  "competition": "FBS",
+  "donor": "NFL_V15_NCAAW_NCAAM_EMPIRICAL_TAIL_R1",
+  "scope": "winner, spread and total; established, market-wide certified, and best observed separately; 2024, 2025, 2026 season labels",
+  "hypothesis": "Team-by-team recent scoring tails and opponent-specific points adjustments can improve cutoff side or probability relative to the fixed FBS saved score distribution and identical-game native shorter-payout control. A nonpositive same-row correct difference supplies no evidence of a gain for the receiving population.",
+  "exposure": "Earlier 2026 FBS results and donor studies already seen. New held-week predictions use only strictly earlier input and settlement clocks. 2026 comparisons are retrospective, design/selection-exposed. No training-set accuracy.",
+  "score_history": "Use verified completed FBS-involved score rows matching both team names, official final score and at least one agreeing timestamped binary native settlement. Score from a prior game is admitted only after the latest confirming settlement and seven days after scheduled kickoff. All predictors and tuners freeze each ISO week at Monday 00:00 UTC. Team scores are deduplicated by native fixture binding; FBS/FCS stays in full scope. Held game cannot enter its own history.",
+  "recipes": {
+    "team8": "Use max 8 previous games for each named team; margin positively oriented to the selected native YES team; total uses combined score. Both teams must have a usable score. Pool both empirical tails, with 5 pseudo-games at the latest 272-game league tail. Min 24 prior league games. YES iff p>0.5. League winner ties excluded; native spread/total predicates GT or GE operate on exact thresholds, ties resolved in accordance with their exact terms.",
+    "team8_half_ask": "Equal-weight probability pool of team8 and native YES ask/(YES ask+NO ask). Missing either input triggers the registered fallback.",
+    "points8": "Latest 8 games per team, at most 365 days old; shrink each team mean offensive/defensive points deviation with 4 neutral baseline games. Match team offense and opponent defense, add a venue home scoring coefficient learned on earlier scores; neutral games have zero home advantage. At least 48 league scores and 2 earlier scores per team, otherwise fallback. Use tempo distribution from latest 272 earlier league combined-score residuals about the league mean. Signed margin residuals use the earlier oriented league margin centered on its mean. No fitted scalar on a current outcome.",
+    "points8_opponent": "Paired alteration of points8: four Jacobi passes on previous opponents' offensive and defensive effects. Every other setting, shrinkage and score dispersion is identical.",
+    "past_expanding_pool": "Exponentially weighted average of four probabilities (fixed saved ridge/local160, team8, points8_opponent, and native normalized ask). Predict each held week with weights exp(-16 * mean Brier loss) using strictly earlier native settlements on common direct-probability rows, separately by lane. Min 32 earlier common examples and both outcome classes, else equal weights. Omit unavailable base arm for prediction, renormalize; less than two predictions -> fallback.",
+    "past42day_pool": "Same probability pool, preceding 42 days of settled verification only, retaining equal weights on insufficient history."
+  },
+  "weights": "Primary historical annual accuracy 50:50 2024/25, then probability-matched weighted Brier, stable ID; sensitivities 40:60, 30:70, 20:80, 10:90 without refitting. Missing a validation season leaves provisional historical choice.",
+  "fallback": "On every sealed contract any missing direct input uses the higher verified native paired ask, native NO when equal. For unpriced outright wins only, use named home side with no invented probability. Native control is ungraded without the pair. Same fallback across all six contenders.",
+  "trial_count": 6,
+  "bootstrap_seed": 160,
+  "resamples": 1000,
+  "uncertainty": "Wilson 95% each, same-week paired block bootstrap differences against gross control with at least 5 weeks; matched Brier denominators explicit. Full validation-only rows and proof/missing/input controls preserved.",
+  "donor_registration_sha256": "20f61d7b216c8842334e7d9e09deaaa064a017cda172c72e16d4c5b965f499e7"
+}

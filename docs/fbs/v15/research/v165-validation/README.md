@@ -41,3 +41,11 @@ The local transfer tests the NCAA women’s last-four postseason idea against FB
 The highest count within these postseason policies was selected after viewing the held results. The expanded frozen-model table and other research families have separate comparisons. The missing 2024 native targets still prevent a canonical two-season historical ranking.
 
 [Full transfer study](postseason/README.md) · [All postseason scorecards and paired uncertainty](postseason/postseason-scorecards.csv) · [Historical clock evidence](postseason/postseason-source-audit.json) · [Last completed production return](../../execution-latest.md) · [Dated weekly picks](../../forward/week.md) · [V156–V158 recovery](../../../v14/owner-status.md)
+
+## Coverage of earlier research
+
+The retained winner audit covered 7,992 policies on 901 completed fixtures. Another 64 scorecards reprice original pregame scalar forecasts against the current held contracts. The scalar cohort has zero original V15 exact-contract-side issues.
+
+Of 269 registered V074 model states, 265 have 2026 rows. The source classifies 102,897 V074 rows as later-fitted reconstructions and 444 as missing or unqualified. The 2,724 retained 2024 files have no native FBS contracts for grading. These timing, target and archive gaps limit the historical claim.
+
+[Winner and observed-contract archive audit](retained-winner-and-observed-archive-audit.json) · [Early issue sources, coverage and timing](early-issues-repriced-summary.json) · [64 repriced early-issue scorecards](early-issues-repriced-scorecards.csv) · [Verified package and production handoff](../v165-qualification/README.md)

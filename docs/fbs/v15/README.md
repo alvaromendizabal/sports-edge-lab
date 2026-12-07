@@ -37,7 +37,7 @@ No FBS-involved game is scheduled for 2026-12-07.
 - Spread · 309/621 (49.8%). Matched model 309/621, Kalshi 315/621.
 - Total · 277/559 (49.6%). Matched model 277/559, Kalshi 271/559.
 
-**V165 expanded source validation** · [Updated coverage, scorecards and native proof](research/v165-validation/README.md)
+**V165 qualification validation** · [Updated coverage, scorecards and native proof](research/v165-qualification/README.md)
 
 | Market | Fixed model | Matched model / Kalshi | Unresolved finals |
 |---|---:|---:|---:|

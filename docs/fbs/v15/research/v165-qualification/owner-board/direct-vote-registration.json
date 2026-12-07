@@ -1,0 +1,42 @@
+{
+  "id": "FBS_V165_ARCHIVE_DIRECT_FAMILY_VOTE_R1",
+  "registered_utc": "2026-12-07T22:48:51.141674+00:00",
+  "calendar": "2026 FBS exact scheduled start minus 900 seconds; use original retained row identities and native direction",
+  "archive_sha256": "535e8e2c9400833bcbbc50e882156930daa133d596869e5ea7760ec374863645",
+  "source": "V164 authenticated checkpoint-qualified decision flag in the recovered archive, same eligibility bits as V164. Historical contract binding is retrospective.",
+  "adaptation": "Use only available checkpoint-qualified predictions within each model family, then give every family one vote. This removes fixed fallback ballots previously cast for absent experts and removes the prior 50-game selection threshold for unweighted votes.",
+  "groups": [
+    "raw",
+    "calibrated",
+    "all"
+  ],
+  "methods": [
+    "family_majority",
+    "family_unanimity",
+    "flat_majority"
+  ],
+  "targets": [
+    [
+      "winner",
+      "established"
+    ],
+    [
+      "spread",
+      "certified"
+    ],
+    [
+      "total",
+      "certified"
+    ],
+    [
+      "spread",
+      "observed"
+    ],
+    [
+      "total",
+      "observed"
+    ]
+  ],
+  "vote_rule": "Within a family require more than half of directly available members to favor a side; a tied family has no vote. Majority requires strict majority of voting families; unanimity requires at least two voting families and their full agreement. Flat ablation treats all directly available experts with equal weight. Every tie or no quorum takes the pre-existing fixed fallback. Only actual non-tied consensus counts as direct.",
+  "limits": "45 2026 scorecards, no fitted thresholds or current outcome selection, keep full denominator, direct-only matched control, Wilson intervals and paired disagreement. One side per target. Methods designed after seeing prior season summaries."
+}
