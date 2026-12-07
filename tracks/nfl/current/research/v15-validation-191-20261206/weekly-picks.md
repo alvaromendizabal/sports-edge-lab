@@ -1,5 +1,7 @@
 # NFL winner, spread and total picks
 
+The 7:20 p.m. Pacific verification found the same 81 named directions on the 27 fixtures for December 6–13. The refreshed file preserves actual observation and issue clocks. [7:20 p.m. board and prices](weekly-picks-1920.csv)
+
 December 6–13, 2026, Pacific, plus Monday, December 14. This snapshot includes all 28 scheduled games across those dates. NFL.com last checked at Dec 6 7:06 PM PT. The three native Kalshi catalogs were retrieved at Dec 6 7:06 PM PT.
 
 Each percentage is a rounded probability from a saved forecast. Winner probabilities condition on the game having a winner. The 11 completed games use retrospective side replays. Houston–Pittsburgh uses a late pregame issue. Subsequent games use early forecasts. The CSV records both native purchase asks, both exact gross payouts, the smaller payout and the matched Kalshi side. The registered 70% goals are measured separately on settled held-out games. The [row-level board](weekly-picks.csv) gives each source clock, issue class, cutoff, market ticker and source digest.

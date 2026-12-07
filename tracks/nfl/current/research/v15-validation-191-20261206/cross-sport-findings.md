@@ -17,3 +17,5 @@ Nine independent 2025 grades now cover five fixtures. Both NFL variants scored 4
 Inputs used thirteen time-stamped NFL score snapshots for the 2026 walk-forward evaluation. Reversing all settlement labels from Week 7 onward left every decision fingerprint unchanged. Altering the official scores of Week 7 left the earlier score inputs and Week 7 inputs unchanged. These tests cover leakage and the impact of future revisions on the computed decisions. The weekly schedule and source clocks are in the fold ledger.
 
 [Scores and uncertainty](transfer-validation.csv) · [Fold and source witnesses](transfer-frozen-weeks.csv)
+
+**7:20 p.m. Pacific historical update.** The on-Space acceptance expanded the 2025 sample to 11 distinct native grades across seven fixtures. The transferred NFL recipes and separate NFL scoring/rest challenger each scored 6/7 winners, 2/2 spreads and 0/2 totals, versus Kalshi’s 6/7, 2/2 and 1/2. Four winner forecasts were direct and three used their registered fallback. Earlier samples on this page retain their original denominators. [Latest historical rows](historical-backfill.csv) · [Independent market checks](historical-backfill.json)
