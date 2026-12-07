@@ -20,6 +20,15 @@ The shared research target now uses the highest lower payout at T−15 with no p
 The dated boards below retain their original targets and results while their owner releases migrate.
 <!-- /SHARED_V15_OWNER_PROTOCOL -->
 
+<!-- NBA_V15_CURRENT -->
+## NBA · 2026–27 validation and picks
+
+Across 333 completed games, the shorter native payout scored **221/333 outright, 180/333 spreads and 187/333 totals** on the highest observed pairs. On market-wide certified lines it scored **144/254 spreads and 136/245 totals**.
+
+[December 6 validation scorecard](docs/nba/v15/2026-12-06/README.md) · [Every completed fixture](docs/nba/v15/2026-12-06/completed-fixtures.csv) · [December 6–13 picks and cutoffs](docs/nba/v15/2026-12-06/upcoming.md) · [Historical validation](docs/nba/v15/2026-12-06/history/README.md)
+<!-- /NBA_V15_CURRENT -->
+
+
 <!-- NCAA_V14_CURRENT -->
 ## Archived V14 NCAA season scorecard · December 6, 2026
 
@@ -356,7 +365,7 @@ a narrow missing-clock checkpoint repair.
 |---|---|---|
 | NFL | [Week 12 and Thanksgiving](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/thanksgiving/) · [Public dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [Evidence](tracks/nfl/README.md) | N194 covers 109 scheduled and 163 completed games with separately dated model, market and contest evidence. |
 | NCAA FBS | [2026 season results](docs/fbs/v14/current/README.md) · [Upcoming picks](docs/fbs/v14/current/upcoming.md) · [Track](tracks/ncaaf/README.md) | Updated after verified owner returns. The board covers outright winners, full-game spreads and totals with per-market coverage and decision times. |
-| NBA | [Featured spread scoreboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/) · [NBA data and weekly forecasts](docs/nba/season-accuracy/) | December 4, 2026. Featured T−60 spread verified for 0/325 finals. The alternate midpoint scored 171/325. The seven-day board covers 25 named fixtures and two pending Cup slots. |
+| NBA | [V15 validation and picks](docs/nba/v15/2026-12-06/README.md) · [Featured spread scoreboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/) · [NBA data and weekly forecasts](docs/nba/season-accuracy/) | December 4, 2026. Featured T−60 spread verified for 0/325 finals. The alternate midpoint scored 171/325. The seven-day board covers 25 named fixtures and two pending Cup slots. |
 | NCAA basketball | [Open dashboards](https://alvaro-ncaa-research-review.alv-mendizabal.chatgpt.site/) · [Men's evidence](tracks/ncaam/README.md) · [Women's evidence](tracks/ncaaw/README.md) · [Runnable contracts](examples/ncaa_review/README.md) | Separate historical selections, current execution gaps and three-provider qualification |
 
 Each track has its own scientific ownership and update history. Shared infrastructure and navigation changes are coordinated through a scoped PR. [Contribution and ownership rules](CONTRIBUTING.md) · [Security](SECURITY.md) · [Public-use scope](docs/PUBLICATION_BOUNDARY.md)

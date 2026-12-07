@@ -1,0 +1,6 @@
+target_id,market,official_finals,selected_settled,at_least_one_observed_pair,no_pair,certified_selections,paired_graded,unresolved_on_this_tier,leader,leader_correct,leader_wrong,leader_accuracy,leader_ci95,market_correct,needed_70
+winner,Winner,333,333,333,0,,333,0,shorter_gross_buy_ask_payout,221,112,0.6636636636636637,61.1%–71.2%,221,13
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,Spread · observed,333,333,333,0,254,333,0,shorter_gross_buy_ask_payout,180,153,0.5405405405405406,48.7%–59.3%,180,54
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,Spread · certified,333,254,333,0,254,254,79,shorter_gross_buy_ask_payout,144,110,0.5669291338582677,50.5%–62.6%,144,34
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,Total · observed,333,333,333,0,245,333,0,shorter_gross_buy_ask_payout,187,146,0.5615615615615616,50.8%–61.4%,187,47
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,Total · certified,333,245,333,0,245,245,88,shorter_gross_buy_ask_payout,136,109,0.5551020408163265,49.3%–61.6%,136,36

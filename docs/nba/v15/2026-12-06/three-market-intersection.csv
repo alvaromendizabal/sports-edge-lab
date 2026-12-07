@@ -1,0 +1,4 @@
+market,policy,joint_fixture_count,correct,wrong,graded,accuracy,ci95
+winner,shorter_gross_buy_ask_payout,333,221,112,333,0.6636636636636637,61.1%–71.2%
+spread,shorter_gross_buy_ask_payout,333,180,153,333,0.5405405405405406,48.7%–59.3%
+total,shorter_gross_buy_ask_payout,333,187,146,333,0.5615615615615616,50.8%–61.4%

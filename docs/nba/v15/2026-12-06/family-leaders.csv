@@ -1,0 +1,22 @@
+target_id,market,policy_id,family,fixture_finals,paired_population,correct,wrong,graded,matched_control_correct,model_only_correct,control_only_correct,paired_net,accuracy,ci95,direct,fallback,missing,brier,brier_rows,more_correct_for_70,registered_trials
+winner,Winner,shorter_gross_buy_ask_payout,pure_market,333,333,221,112,333,221,0,0,0,0.6636636636636637,61.1%–71.2%,333,0,0,0.20499774181546226,333,13,26
+winner,Winner,saved_nba_home_win_probability,saved_winner_projection,333,333,217,116,333,221,20,24,-4,0.6516516516516516,59.9%–70.1%,325,8,0,0.22911786998649958,333,17,26
+winner,Winner,c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_calibrated,trained_sport_only,333,333,218,115,333,221,26,29,-3,0.6546546546546547,60.2%–70.4%,333,0,0,0.22567469132961224,333,16,26
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,Spread · observed,fixed_half_huber_raw_half_normalized_paired_asks,hybrid,333,333,165,168,333,180,63,78,-15,0.4954954954954955,44.2%–54.9%,333,0,0,0.25465019251470905,333,69,30
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,Spread · observed,shorter_gross_buy_ask_payout,pure_market,333,333,180,153,333,180,0,0,0,0.5405405405405406,48.7%–59.3%,333,0,0,0.24897680334340602,333,54,30
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,Spread · observed,us_nondraftkings_sportsbook_median,pure_sportsbook,333,333,179,154,333,180,0,1,-1,0.5375375375375375,48.4%–59.0%,13,320,0,,324,55,30
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,Spread · observed,c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_point,trained_sport_only,333,333,172,161,333,180,76,84,-8,0.5165165165165165,46.3%–57.0%,333,0,0,,0,62,30
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,Spread · observed,1e8ed1d59afecab7e51d7fc604979712498b4c981ec6e134caa1546d6811e110_calibrated,trained_sport_plus_market,333,333,178,155,333,180,4,6,-2,0.5345345345345346,48.1%–58.7%,16,317,0,0.2513301016184775,333,56,30
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,Spread · certified,fixed_half_huber_raw_half_normalized_paired_asks,hybrid,333,254,128,126,254,144,50,66,-16,0.5039370078740157,44.3%–56.5%,254,0,0,0.25558313850853454,254,50,30
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,Spread · certified,shorter_gross_buy_ask_payout,pure_market,333,254,144,110,254,144,0,0,0,0.5669291338582677,50.5%–62.6%,254,0,0,0.24823694125580545,254,34,30
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,Spread · certified,us_nondraftkings_sportsbook_median,pure_sportsbook,333,254,143,111,254,144,0,1,-1,0.562992125984252,50.2%–62.3%,10,244,0,,246,35,30
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,Spread · certified,c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_point,trained_sport_only,333,254,132,122,254,144,57,69,-12,0.5196850393700787,45.8%–58.0%,254,0,0,,0,46,30
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,Spread · certified,1e8ed1d59afecab7e51d7fc604979712498b4c981ec6e134caa1546d6811e110_calibrated,trained_sport_plus_market,333,254,142,112,254,144,3,5,-2,0.5590551181102362,49.8%–61.9%,13,241,0,0.2511691196561255,254,36,30
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,Total · observed,total_half_raw_half_market_inverted,hybrid,333,333,170,163,333,187,89,106,-17,0.5105105105105106,45.7%–56.4%,333,0,0,0.25977035629035033,333,64,48
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,Total · observed,shorter_gross_buy_ask_payout,pure_market,333,333,187,146,333,187,0,0,0,0.5615615615615616,50.8%–61.4%,333,0,0,0.248688215567014,333,47,48
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,Total · observed,total_point_inverted,saved_total_projection,333,333,171,162,333,187,84,100,-16,0.5135135135135135,46.0%–56.7%,333,0,0,,0,63,48
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,Total · observed,7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_total_point,trained_sport_only,333,333,177,156,333,187,76,86,-10,0.5315315315315315,47.8%–58.4%,333,0,0,,0,57,48
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,Total · certified,total_half_raw_half_market,hybrid,333,245,127,118,245,136,49,58,-9,0.5183673469387755,45.6%–58.0%,245,0,0,0.24983095906397632,245,45,48
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,Total · certified,shorter_gross_buy_ask_payout,pure_market,333,245,136,109,245,136,0,0,0,0.5551020408163265,49.3%–61.6%,245,0,0,0.24996094972161792,245,36,48
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,Total · certified,saved_nba_total_point,saved_total_projection,333,245,125,120,245,136,49,60,-11,0.5102040816326531,44.8%–57.2%,245,0,0,,0,47,48
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,Total · certified,33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_total_calibrated,trained_sport_only,333,245,134,111,245,136,57,59,-2,0.5469387755102041,48.4%–60.8%,245,0,0,0.2625058869763672,245,38,48

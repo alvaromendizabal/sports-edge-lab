@@ -1,0 +1,68 @@
+{
+  "target_ledger_sha256": "9e749b257e6c9a7e9ef597be47953c78bc322ee08a59dc8b404122c405d0e125",
+  "official_snapshot": {
+    "url": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json",
+    "retrieved_at_utc": "2026-12-07T02:07:14.771441+00:00",
+    "sha256": "14c766bb9754e6a7ea1b1803475d443e2a853b287fe219c60a977ae57024d2d3",
+    "server_date": "Mon, 07 Dec 2026 02:07:14 GMT"
+  },
+  "evidence_method": "Same scheduled cutoff, exact purchase-ask claimants and terms in both evaluations. The first uses only exact minute-end books and their genuine one-sided bounds. The second additionally uses the native YES ask and bid period minima/maxima over the enclosing finished clock hour solely to rule out a competing ticker. NO ask = 1 - YES bid gives NO low/high from reversed YES-bid extrema. Crossed or unproven boundary sentinels drop out. No trade extrema or interval-only pair can be selected.",
+  "results": {
+    "completed": {
+      "spread": {
+        "fixtures": 333,
+        "observed_exact_pairs_selected": 333,
+        "minute_only_certified": 7,
+        "minute_only_unresolved": 326,
+        "including_interval_bounds_certified": 254,
+        "including_interval_bounds_unresolved": 79,
+        "added_by_interval_bounds": 247,
+        "market_control_correct_on_added": 140,
+        "market_control_graded_on_added": 247,
+        "lost_certified": 0,
+        "remaining_consequential_rivals": 165
+      },
+      "total": {
+        "fixtures": 333,
+        "observed_exact_pairs_selected": 333,
+        "minute_only_certified": 12,
+        "minute_only_unresolved": 321,
+        "including_interval_bounds_certified": 245,
+        "including_interval_bounds_unresolved": 88,
+        "added_by_interval_bounds": 233,
+        "market_control_correct_on_added": 132,
+        "market_control_graded_on_added": 233,
+        "lost_certified": 0,
+        "remaining_consequential_rivals": 225
+      }
+    },
+    "all_due": {
+      "spread": {
+        "fixtures": 336,
+        "observed_exact_pairs_selected": 336,
+        "minute_only_certified": 7,
+        "minute_only_unresolved": 329,
+        "including_interval_bounds_certified": 257,
+        "including_interval_bounds_unresolved": 79,
+        "added_by_interval_bounds": 250,
+        "market_control_correct_on_added": 140,
+        "market_control_graded_on_added": 247,
+        "lost_certified": 0,
+        "remaining_consequential_rivals": 165
+      },
+      "total": {
+        "fixtures": 336,
+        "observed_exact_pairs_selected": 336,
+        "minute_only_certified": 13,
+        "minute_only_unresolved": 323,
+        "including_interval_bounds_certified": 248,
+        "including_interval_bounds_unresolved": 88,
+        "added_by_interval_bounds": 235,
+        "market_control_correct_on_added": 132,
+        "market_control_graded_on_added": 233,
+        "lost_certified": 0,
+        "remaining_consequential_rivals": 225
+      }
+    }
+  }
+}
