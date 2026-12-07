@@ -2,6 +2,8 @@
 
 Deliver a **dated, independently verifiable return** for each competition, market, target and issue class. The status of an executable, a research estimate and a public board are three independent facts.
 
+**NFL validation acceptance.** Admit a prediction to accuracy reporting only when its evaluation game was excluded throughout model fitting, feature selection, calibration, blending and policy selection. Establish source publication, cutoff, settlement and decision clocks. Each held-out table carries its exposure class, cohort, matched Kalshi benchmark and graded denominator. A zero independently issued denominator remains unavailable. Keep model development diagnostics private.
+
 | Deliverable | Evidence required in the same return |
 | --- | --- |
 | Official fixture census | One row per scheduled fixture through the season including postseason as played, with completed, upcoming, unresolved, rescheduled and canceled states. Reconcile unique game IDs against official coverage. Record known but undated fixtures and unannounced postseason separately. |

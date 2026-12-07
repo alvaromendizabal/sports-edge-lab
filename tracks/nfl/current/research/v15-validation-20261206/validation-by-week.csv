@@ -1,0 +1,66 @@
+market,week,population,coverage,graded,correct,control_correct,model_only,control_only,issue
+winner,1,verified winner,16,16,12,12,0,0,retrospective earlier-week validation
+winner,2,verified winner,16,16,11,11,0,0,retrospective earlier-week validation
+winner,3,verified winner,16,16,9,9,0,0,retrospective earlier-week validation
+winner,4,verified winner,16,16,9,9,0,0,retrospective earlier-week validation
+winner,5,verified winner,15,14,8,9,1,2,retrospective earlier-week validation
+winner,6,verified winner,14,14,6,7,0,1,retrospective earlier-week validation
+winner,7,verified winner,14,14,10,10,1,1,retrospective earlier-week validation
+winner,8,verified winner,14,14,9,11,0,2,retrospective earlier-week validation
+winner,9,verified winner,15,15,14,14,0,0,retrospective earlier-week validation
+winner,10,verified winner,14,14,10,10,0,0,retrospective earlier-week validation
+winner,11,verified winner,13,13,8,9,0,1,retrospective earlier-week validation
+winner,12,verified winner,16,16,11,11,0,0,retrospective earlier-week validation
+winner,13,verified winner,12,12,8,7,1,0,retrospective earlier-week validation
+spread,1,best observed,16,16,9,9,0,0,retrospective earlier-week validation
+spread,1,proven market-wide best,15,15,9,9,0,0,retrospective earlier-week validation
+spread,2,best observed,16,16,9,9,0,0,retrospective earlier-week validation
+spread,2,proven market-wide best,13,13,6,6,0,0,retrospective earlier-week validation
+spread,3,best observed,16,16,9,9,0,0,retrospective earlier-week validation
+spread,3,proven market-wide best,15,15,8,8,0,0,retrospective earlier-week validation
+spread,4,best observed,16,16,8,8,0,0,retrospective earlier-week validation
+spread,4,proven market-wide best,14,14,6,6,0,0,retrospective earlier-week validation
+spread,5,best observed,15,15,7,8,1,2,retrospective earlier-week validation
+spread,5,proven market-wide best,14,14,7,8,1,2,retrospective earlier-week validation
+spread,6,best observed,14,14,8,6,2,0,retrospective earlier-week validation
+spread,6,proven market-wide best,12,12,8,6,2,0,retrospective earlier-week validation
+spread,7,best observed,14,14,8,7,2,1,retrospective earlier-week validation
+spread,7,proven market-wide best,14,14,8,7,2,1,retrospective earlier-week validation
+spread,8,best observed,14,14,5,8,2,5,retrospective earlier-week validation
+spread,8,proven market-wide best,14,14,5,8,2,5,retrospective earlier-week validation
+spread,9,best observed,15,15,4,6,1,3,retrospective earlier-week validation
+spread,9,proven market-wide best,12,12,3,5,1,3,retrospective earlier-week validation
+spread,10,best observed,14,14,9,4,6,1,retrospective earlier-week validation
+spread,10,proven market-wide best,14,14,9,4,6,1,retrospective earlier-week validation
+spread,11,best observed,13,13,4,10,1,7,retrospective earlier-week validation
+spread,11,proven market-wide best,13,13,4,10,1,7,retrospective earlier-week validation
+spread,12,best observed,16,16,10,11,0,1,retrospective earlier-week validation
+spread,12,proven market-wide best,16,16,10,11,0,1,retrospective earlier-week validation
+spread,13,best observed,12,12,4,4,0,0,retrospective earlier-week validation
+spread,13,proven market-wide best,11,11,3,3,0,0,retrospective earlier-week validation
+total,1,best observed,16,16,6,6,0,0,retrospective earlier-week validation
+total,1,proven market-wide best,12,12,4,4,0,0,retrospective earlier-week validation
+total,2,best observed,16,16,11,11,0,0,retrospective earlier-week validation
+total,2,proven market-wide best,15,15,10,10,0,0,retrospective earlier-week validation
+total,3,best observed,16,16,8,8,0,0,retrospective earlier-week validation
+total,3,proven market-wide best,16,16,8,8,0,0,retrospective earlier-week validation
+total,4,best observed,16,16,7,7,0,0,retrospective earlier-week validation
+total,4,proven market-wide best,14,14,6,6,0,0,retrospective earlier-week validation
+total,5,best observed,15,15,8,6,5,3,retrospective earlier-week validation
+total,5,proven market-wide best,13,13,6,5,4,3,retrospective earlier-week validation
+total,6,best observed,14,14,9,11,2,4,retrospective earlier-week validation
+total,6,proven market-wide best,13,13,8,10,2,4,retrospective earlier-week validation
+total,7,best observed,14,14,9,7,4,2,retrospective earlier-week validation
+total,7,proven market-wide best,14,14,9,7,4,2,retrospective earlier-week validation
+total,8,best observed,14,14,6,5,4,3,retrospective earlier-week validation
+total,8,proven market-wide best,14,14,6,5,4,3,retrospective earlier-week validation
+total,9,best observed,15,15,8,11,3,6,retrospective earlier-week validation
+total,9,proven market-wide best,12,12,5,9,2,6,retrospective earlier-week validation
+total,10,best observed,14,14,9,5,5,1,retrospective earlier-week validation
+total,10,proven market-wide best,12,12,8,3,5,0,retrospective earlier-week validation
+total,11,best observed,13,13,6,4,4,2,retrospective earlier-week validation
+total,11,proven market-wide best,13,13,6,4,4,2,retrospective earlier-week validation
+total,12,best observed,16,16,10,11,4,5,retrospective earlier-week validation
+total,12,proven market-wide best,15,15,9,10,4,5,retrospective earlier-week validation
+total,13,best observed,12,12,8,9,0,1,retrospective earlier-week validation
+total,13,proven market-wide best,11,11,7,8,0,1,retrospective earlier-week validation

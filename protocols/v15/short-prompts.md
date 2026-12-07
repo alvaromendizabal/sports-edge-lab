@@ -5,7 +5,7 @@ Use the combined NCAA prompt for a shared basketball owner, or the individual pr
 ## NFL
 
 ```text
-Resume my existing NFL project using the V15 NFL owner master (https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v15/nfl/owner.md) and its linked shared rules. Start from the newest verified owner state and the 191-final no-floor ledger. At T−15 choose the single spread and total with the highest lower gross payout, no floor or cap. Aim for 70% separately on winners, spreads and totals. Reprice saved forecasts first, test registered NFL and cross-sport challengers, and publish matched accuracy, all missing games, and picks for today and the next seven days to GitHub. Keep best-observed and proven-best results explicit. Prepare, qualify and upload the guarded executable. I launch the main run.
+Resume my NFL owner project under the V15 NFL master at https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v15/nfl/owner.md. Use the no-floor highest lower-payout native pair at T−15. Report validation only for winners, spreads and totals, against the fixed shorter-payout control on the same contracts. Freeze each weekly policy using earlier settled games. Report observed and certified populations, original issue clocks, independent forward coverage, all fixtures, and picks for today and the next seven days. Reuse verified work, pursue 70% separately, publish verified boards and qualify the owner package. I launch the main run.
 ```
 
 ## FBS college football

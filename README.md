@@ -13,11 +13,9 @@ The December 6 V15 return covers 6,085 announced men’s fixtures and 5,785 wome
 <!-- SHARED_V15_OWNER_PROTOCOL -->
 ## V15 · Full-season Kalshi spreads and totals
 
-**[Project master and short execution prompts](protocols/v15/README.md)** · [Paste-ready prompts for each project](protocols/v15/short-prompts.md) · [Season coverage and upcoming boards](protocols/v15/status.md)
+**[Project masters](protocols/v15/README.md)** · [Paste-ready prompts](protocols/v15/short-prompts.md) · [Competition status](protocols/v15/status.md)
 
-The shared research target now uses the highest lower payout at T−15 with no payout floor or cap. Each competition tracks 70% spread accuracy and 70% total accuracy separately. The first NFL search on all 191 completed games found original-direction leaders at **106/191 spreads and 107/191 totals**. A same-season totals training fit reached **139/191**, while an earlier-week replay of that method scored **102/191**. [Measured results](protocols/v15/evidence/nfl-saved-model-regrade.md) · [Overfitting comparison](protocols/v15/evidence/nfl-training-fit.md) · [Cross-project tests](protocols/v15/transfer.md)
-
-The dated boards below retain their original targets and results while their owner releases migrate.
+Select the contract with the highest lower payout at T−15. Each competition tracks 70% spread accuracy and 70% total accuracy separately. The NFL scorecard reports held-out validation, its matched market control, target coverage and the timing of upcoming picks. The 2026 replay uses earlier settlements and retains its prior design exposure. [NFL scorecard and weekly picks](tracks/nfl/current/research/v15-validation-20261206/README.md) · [Cross-project comparisons](protocols/v15/transfer.md)
 <!-- /SHARED_V15_OWNER_PROTOCOL -->
 
 <!-- NBA_V15_CURRENT -->
@@ -40,22 +38,11 @@ The V14 spread target was the full-game Kalshi line selected at T−15, with bot
 <!-- /NCAA_V14_CURRENT -->
 
 <!-- NFL_V14_CURRENT -->
-## NFL · 2026 season on Kalshi
+## NFL · 2026 Kalshi validation and upcoming picks
 
-**[Season scorecard through 187 verified finals](tracks/nfl/current/research/r11-20261206/season-to-date.md)** · [December 6–14 picks](tracks/nfl/current/research/r11-20261206/upcoming.md)
+[Validation scorecard](tracks/nfl/current/research/v15-validation-20261206/README.md) · [Fixture coverage](tracks/nfl/current/research/v15-validation-20261206/all-fixtures.csv) · [Picks and T−15 deadlines](tracks/nfl/current/research/v15-validation-20261206/upcoming.md)
 
-Through 187 verified finals, the retrospective policies recorded **131/186 winners (70.43%), 83/141 spreads (58.87%) and 89/162 totals (54.94%)**. The totals inversion diagnostic scored 103/162 (63.58%).
-
-[Current owner results and downloads](tracks/nfl/current/research/owner-latest/) · [All games and three-market coverage](tracks/nfl/current/research/owner-latest/all-games.csv) · [Upcoming T−15 deadlines](tracks/nfl/current/research/owner-latest/next-seven-days.csv) · [Model previews at observed lines](tracks/nfl/current/research/owner-latest/retained-input-model-preview.csv)
-
-[December 6 results from 1,760 comparisons, Kalshi benchmarks and game-by-game grades](tracks/nfl/current/research/r11-20261206/season-results.md)
-
-[Historical target coverage and verified 2025 spread](tracks/nfl/current/research/r11-20261206/historical-validation.md)
-
-[December 6–14 picks for all 28 games, including signed lines and T−15 deadlines](tracks/nfl/current/research/r11-20261206/upcoming.md)
-
-[Sunday cutoff results and settled contract example](tracks/nfl/current/research/r11-20261206/sunday-cutoff-evidence.md)
-
+Track winners, spreads and totals separately. Compare the fixed shorter-payout control with policies evaluated on chronologically held-out games. Through December 6, the chronological policy including its registered warmup fallback graded **125/190 winners (65.8%), 94/191 observed spreads (49.2%) and 105/191 observed totals (55.0%)**. Kalshi’s shorter-payout side graded 129/190, 99/191 and 101/191 on the same games. One NFL tie is ungraded for winners. The market-wide best pair was certified on 177 spreads and 174 totals. Earlier inspection of 2026 results informed policy design. Independent forecast accuracy has its own record.
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->
