@@ -1,3 +1,11 @@
+<!-- NCAA_V15_CURRENT -->
+## NCAA basketball · 2026–27 validation and picks
+
+[Shared scorecard](../../docs/ncaa/v15/current/README.md) · [Men’s winners, spreads, totals and daily boards](../../docs/ncaa/v15/current/ncaam/README.md) · [Women’s winners, spreads, totals and daily boards](../../docs/ncaa/v15/current/ncaaw/README.md) · [Historical validation](../../docs/ncaa/v15/current/historical.md)
+
+The December 6 V15 return covers 6,085 announced men’s fixtures and 5,785 women’s fixtures. Each competition reports saved pregame forecasts, chronological validation, shorter-payout controls and source gaps. Each market retains its own denominator and original issue clocks.
+<!-- /NCAA_V15_CURRENT -->
+
 # Starting evidence for the five competitions
 
 December 6, 2026, Pacific. The NFL snapshot already grades the new no-floor rule. Three previously verified men’s college basketball spreads have also been independently reconstructed under V15. FBS, NBA and both college basketball competitions have prior-target measurements and reusable forecasts. The following table records the starting snapshot. Bounded V15 regrades are documented below. Snapshot denominators count completed fixtures as of the date shown. Each market keeps its own denominator.

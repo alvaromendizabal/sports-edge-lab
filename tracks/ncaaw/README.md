@@ -1,9 +1,17 @@
+<!-- NCAA_V15_CURRENT -->
+## NCAA basketball · 2026–27 validation and picks
+
+[Shared scorecard](../../docs/ncaa/v15/current/README.md) · [Men’s winners, spreads, totals and daily boards](../../docs/ncaa/v15/current/ncaam/README.md) · [Women’s winners, spreads, totals and daily boards](../../docs/ncaa/v15/current/ncaaw/README.md) · [Historical validation](../../docs/ncaa/v15/current/historical.md)
+
+The December 6 V15 return covers 6,085 announced men’s fixtures and 5,785 women’s fixtures. Each competition reports saved pregame forecasts, chronological validation, shorter-payout controls and source gaps. Each market retains its own denominator and original issue clocks.
+<!-- /NCAA_V15_CURRENT -->
+
 <!-- NCAA_V14_CURRENT -->
-## NCAA women’s basketball · 2026–27 season results and picks
+## Archived V14 NCAA season scorecard · December 6, 2026
 
 **[Winner, spread and totals scorecard](../../docs/ncaa/v14/current/README.md)** · **[Today and the next seven days](../../docs/ncaa/v14/current/upcoming.md)** · [Men’s data](../../docs/ncaa/v14/current/ncaam/README.md) · [Women’s data](../../docs/ncaa/v14/current/ncaaw/README.md)
 
-The active spread target is the full-game Kalshi line selected at T−15, with both gross payouts at least 1.86. The season scorecard separates original issues, saved forecasts, retrospective replays and unresolved fixtures.
+The V14 spread target was the full-game Kalshi line selected at T−15, with both gross payouts at least 1.86. The season scorecard separates original issues, saved forecasts, retrospective replays and unresolved fixtures.
 
 **December 6 season-to-date replay.** Women’s saved models graded 1,009/1,276 outright winners and 762/1,267 listed central totals. Exact V14 spread accuracy is unavailable with zero verified eligible games.
 <!-- /NCAA_V14_CURRENT -->

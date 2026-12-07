@@ -159,7 +159,10 @@ def report(d):
     return '\n'.join(lines)
 
 def settle(src,out):
-    cap=snapshot(src); source=Source(out);scores,score_ref=official_score(source,cap); rows={}
+    cap=snapshot(src)
+    if cap.get('mode')!='capture':raise ValueError('Settlement requires a cutoff capture')
+    if any(t.get('status')=='selected' and utc(t['quote_utc'])!=utc(cap['cutoff_utc']) for t in cap['targets'].values()):raise ValueError('Selection lacks an exact cutoff clock')
+    source=Source(out);scores,score_ref=official_score(source,cap); rows={}
     for name,t in cap['targets'].items():
         if t['status']!='selected':continue
         p=cap['picks'][name]

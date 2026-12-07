@@ -1,0 +1,490 @@
+{
+  "inputs": "Only women\u2019s score releases from earlier local dates before prediction, with women\u2019s own online empirical residual scale. Each matched fixture has the same native selected pair. No refits or male parameters.",
+  "issue_verification": {
+    "direct_original_saved_points": "Original publication time and stored feature time are no later than the deadline; fixture IDs, teams and tip must match. V15 contract selection and side repricing are computed later.",
+    "excluded_after_game_archive": "No training accuracy published. Current archive retrospective point rows with unverified inputs remain excluded.",
+    "women_second_validation": "Women\u2019s second-season winner-validation gap is unresolved for that previous owner policy."
+  },
+  "league": "ncaaw",
+  "lineup_transfer": {
+    "local_training_examples_admitted": 0,
+    "receipt_hashes": {
+      "1c1eb8f5ce900cbc9fc83e7f9c34a777c6c386efae59fc3ebad3fdbb05e2c3b7": {
+        "availability_or_lineup_names": 0,
+        "members_scanned": 3
+      },
+      "91d07cd1eb854742dda1b96fbf569825464f30893ffe5e7efa02e6437159387b": {
+        "availability_or_lineup_names": 0,
+        "members_scanned": 10
+      },
+      "93d12bbb792314c1a13b944c12c21fd50baa363c1ed90a9ec381cbd10ddd8aa8": {
+        "availability_or_lineup_names": 0,
+        "members_scanned": 67
+      }
+    },
+    "status": "No separately timestamped availability, roster-continuity or lineup inputs identified in the recovered women\u2019s issue packages; no matched validation estimate for this feature. Earlier known inputs must be recovered independently."
+  },
+  "prior_score_tail_diagnostics": {
+    "projected_high_total": {
+      "False": {
+        "candidate_correct": 87,
+        "candidate_only_correct": 9,
+        "candidate_policy": "earlier_date_score_shrink5",
+        "correct_picks_delta": -19,
+        "paired_graded": 144,
+        "reference_correct": 106,
+        "reference_only_correct": 28,
+        "reference_policy": "T15_shorter_native"
+      },
+      "True": {
+        "candidate_correct": 107,
+        "candidate_only_correct": 27,
+        "candidate_policy": "earlier_date_score_shrink5",
+        "correct_picks_delta": -2,
+        "paired_graded": 174,
+        "reference_correct": 109,
+        "reference_only_correct": 29,
+        "reference_policy": "T15_shorter_native"
+      }
+    },
+    "projected_large_margin": {
+      "False": {
+        "candidate_correct": 91,
+        "candidate_only_correct": 14,
+        "candidate_policy": "earlier_date_score_shrink5",
+        "correct_picks_delta": -21,
+        "paired_graded": 160,
+        "reference_correct": 112,
+        "reference_only_correct": 35,
+        "reference_policy": "T15_shorter_native"
+      },
+      "True": {
+        "candidate_correct": 103,
+        "candidate_only_correct": 22,
+        "candidate_policy": "earlier_date_score_shrink5",
+        "correct_picks_delta": 0,
+        "paired_graded": 158,
+        "reference_correct": 103,
+        "reference_only_correct": 22,
+        "reference_policy": "T15_shorter_native"
+      }
+    }
+  },
+  "registered_trials": [
+    "timely_saved_points",
+    "T15_shorter_native",
+    "earlier_date_score_shrink5",
+    "earlier_date_score_shrink2",
+    "earlier_date_score_shrink10",
+    "issued_else_market",
+    "score5_else_market",
+    "reverse_score5_total_else_market",
+    "score5_plus_market_close"
+  ],
+  "season": "2026-27",
+  "selection_exposed": true,
+  "studies": [
+    {
+      "disposition": "do not promote, preserve result",
+      "historical_persistence": "Unavailable on both earlier seasons for these policies",
+      "market": "total",
+      "per_target": {
+        "certified": {
+          "candidate_correct": 28,
+          "candidate_only_correct": 28,
+          "candidate_policy": "reverse_score5_total_else_market",
+          "correct_picks_delta": 4,
+          "paired_graded": 52,
+          "reference_correct": 24,
+          "reference_only_correct": 24,
+          "reference_policy": "score5_else_market"
+        },
+        "observed": {
+          "candidate_correct": 124,
+          "candidate_only_correct": 124,
+          "candidate_policy": "reverse_score5_total_else_market",
+          "correct_picks_delta": -70,
+          "paired_graded": 318,
+          "reference_correct": 194,
+          "reference_only_correct": 194,
+          "reference_policy": "score5_else_market"
+        }
+      },
+      "study": "NFL inversion of total direction"
+    },
+    {
+      "disposition": "do not promote, preserve result",
+      "historical_persistence": "Unavailable on both earlier seasons for these policies",
+      "market": "spread",
+      "per_target": {
+        "certified": {
+          "candidate_correct": 37,
+          "candidate_only_correct": 15,
+          "candidate_policy": "score5_else_market",
+          "correct_picks_delta": 1,
+          "paired_graded": 65,
+          "reference_correct": 36,
+          "reference_only_correct": 14,
+          "reference_policy": "T15_shorter_native"
+        },
+        "observed": {
+          "candidate_correct": 148,
+          "candidate_only_correct": 45,
+          "candidate_policy": "score5_else_market",
+          "correct_picks_delta": -36,
+          "paired_graded": 280,
+          "reference_correct": 184,
+          "reference_only_correct": 81,
+          "reference_policy": "T15_shorter_native"
+        }
+      },
+      "study": "NBA/men shared signed-score projection, locally estimated margin"
+    },
+    {
+      "disposition": "do not promote, preserve result",
+      "historical_persistence": "Unavailable on both earlier seasons for these policies",
+      "market": "total",
+      "per_target": {
+        "certified": {
+          "candidate_correct": 24,
+          "candidate_only_correct": 11,
+          "candidate_policy": "score5_else_market",
+          "correct_picks_delta": -1,
+          "paired_graded": 52,
+          "reference_correct": 25,
+          "reference_only_correct": 12,
+          "reference_policy": "T15_shorter_native"
+        },
+        "observed": {
+          "candidate_correct": 194,
+          "candidate_only_correct": 36,
+          "candidate_policy": "score5_else_market",
+          "correct_picks_delta": -21,
+          "paired_graded": 318,
+          "reference_correct": 215,
+          "reference_only_correct": 57,
+          "reference_policy": "T15_shorter_native"
+        }
+      },
+      "study": "NBA/men shared signed-score projection, locally estimated sum"
+    },
+    {
+      "disposition": "retain for forward validation",
+      "historical_persistence": "Unavailable on both earlier seasons for these policies",
+      "market": "spread",
+      "per_target": {
+        "certified": {
+          "candidate_correct": 37,
+          "candidate_only_correct": 1,
+          "candidate_policy": "score5_plus_market_close",
+          "correct_picks_delta": 0,
+          "paired_graded": 65,
+          "reference_correct": 37,
+          "reference_only_correct": 1,
+          "reference_policy": "score5_else_market"
+        },
+        "observed": {
+          "candidate_correct": 154,
+          "candidate_only_correct": 12,
+          "candidate_policy": "score5_plus_market_close",
+          "correct_picks_delta": 6,
+          "paired_graded": 280,
+          "reference_correct": 148,
+          "reference_only_correct": 6,
+          "reference_policy": "score5_else_market"
+        }
+      },
+      "study": "Uncertainty near line, use market within 2 points"
+    },
+    {
+      "disposition": "retain for forward validation",
+      "historical_persistence": "Unavailable on both earlier seasons for these policies",
+      "market": "total",
+      "per_target": {
+        "certified": {
+          "candidate_correct": 26,
+          "candidate_only_correct": 3,
+          "candidate_policy": "score5_plus_market_close",
+          "correct_picks_delta": 2,
+          "paired_graded": 52,
+          "reference_correct": 24,
+          "reference_only_correct": 1,
+          "reference_policy": "score5_else_market"
+        },
+        "observed": {
+          "candidate_correct": 199,
+          "candidate_only_correct": 14,
+          "candidate_policy": "score5_plus_market_close",
+          "correct_picks_delta": 5,
+          "paired_graded": 318,
+          "reference_correct": 194,
+          "reference_only_correct": 9,
+          "reference_policy": "score5_else_market"
+        }
+      },
+      "study": "Uncertainty near line, use market within 2 points"
+    },
+    {
+      "disposition": "do not promote, preserve result",
+      "historical_persistence": "Unavailable on both earlier seasons for these policies",
+      "market": "spread",
+      "per_target": {
+        "certified": {
+          "candidate_correct": 41,
+          "candidate_only_correct": 10,
+          "candidate_policy": "issued_else_market",
+          "correct_picks_delta": 5,
+          "paired_graded": 65,
+          "reference_correct": 36,
+          "reference_only_correct": 5,
+          "reference_policy": "T15_shorter_native"
+        },
+        "observed": {
+          "candidate_correct": 176,
+          "candidate_only_correct": 22,
+          "candidate_policy": "issued_else_market",
+          "correct_picks_delta": -8,
+          "paired_graded": 280,
+          "reference_correct": 184,
+          "reference_only_correct": 30,
+          "reference_policy": "T15_shorter_native"
+        }
+      },
+      "study": "Saved point projections repriced before refitting"
+    },
+    {
+      "disposition": "retain for forward validation",
+      "historical_persistence": "Unavailable on both earlier seasons for these policies",
+      "market": "total",
+      "per_target": {
+        "certified": {
+          "candidate_correct": 28,
+          "candidate_only_correct": 5,
+          "candidate_policy": "issued_else_market",
+          "correct_picks_delta": 3,
+          "paired_graded": 52,
+          "reference_correct": 25,
+          "reference_only_correct": 2,
+          "reference_policy": "T15_shorter_native"
+        },
+        "observed": {
+          "candidate_correct": 220,
+          "candidate_only_correct": 12,
+          "candidate_policy": "issued_else_market",
+          "correct_picks_delta": 5,
+          "paired_graded": 318,
+          "reference_correct": 215,
+          "reference_only_correct": 7,
+          "reference_policy": "T15_shorter_native"
+        }
+      },
+      "study": "Saved point projections repriced before refitting"
+    },
+    {
+      "disposition": "diagnostic; calibration remains league-specific",
+      "market": "spread",
+      "per_target": {
+        "certified": {
+          "full": {
+            "candidate_correct": 39,
+            "candidate_only_correct": 2,
+            "candidate_policy": "earlier_date_score_shrink2",
+            "correct_picks_delta": 2,
+            "paired_graded": 65,
+            "reference_correct": 37,
+            "reference_only_correct": 0,
+            "reference_policy": "earlier_date_score_shrink5"
+          },
+          "sparse_either_team_under_three": {
+            "candidate_correct": 6,
+            "candidate_only_correct": 0,
+            "candidate_policy": "earlier_date_score_shrink2",
+            "correct_picks_delta": 0,
+            "paired_graded": 12,
+            "reference_correct": 6,
+            "reference_only_correct": 0,
+            "reference_policy": "earlier_date_score_shrink5"
+          }
+        },
+        "observed": {
+          "full": {
+            "candidate_correct": 160,
+            "candidate_only_correct": 13,
+            "candidate_policy": "earlier_date_score_shrink2",
+            "correct_picks_delta": 12,
+            "paired_graded": 280,
+            "reference_correct": 148,
+            "reference_only_correct": 1,
+            "reference_policy": "earlier_date_score_shrink5"
+          },
+          "sparse_either_team_under_three": {
+            "candidate_correct": 44,
+            "candidate_only_correct": 2,
+            "candidate_policy": "earlier_date_score_shrink2",
+            "correct_picks_delta": 2,
+            "paired_graded": 76,
+            "reference_correct": 42,
+            "reference_only_correct": 0,
+            "reference_policy": "earlier_date_score_shrink5"
+          }
+        }
+      },
+      "study": "Women\u2019s own prior-score pooling strength 2 versus 5"
+    },
+    {
+      "disposition": "diagnostic; calibration remains league-specific",
+      "market": "total",
+      "per_target": {
+        "certified": {
+          "full": {
+            "candidate_correct": 25,
+            "candidate_only_correct": 2,
+            "candidate_policy": "earlier_date_score_shrink2",
+            "correct_picks_delta": 1,
+            "paired_graded": 52,
+            "reference_correct": 24,
+            "reference_only_correct": 1,
+            "reference_policy": "earlier_date_score_shrink5"
+          },
+          "sparse_either_team_under_three": {
+            "candidate_correct": 8,
+            "candidate_only_correct": 0,
+            "candidate_policy": "earlier_date_score_shrink2",
+            "correct_picks_delta": -1,
+            "paired_graded": 19,
+            "reference_correct": 9,
+            "reference_only_correct": 1,
+            "reference_policy": "earlier_date_score_shrink5"
+          }
+        },
+        "observed": {
+          "full": {
+            "candidate_correct": 196,
+            "candidate_only_correct": 8,
+            "candidate_policy": "earlier_date_score_shrink2",
+            "correct_picks_delta": 2,
+            "paired_graded": 318,
+            "reference_correct": 194,
+            "reference_only_correct": 6,
+            "reference_policy": "earlier_date_score_shrink5"
+          },
+          "sparse_either_team_under_three": {
+            "candidate_correct": 52,
+            "candidate_only_correct": 1,
+            "candidate_policy": "earlier_date_score_shrink2",
+            "correct_picks_delta": -4,
+            "paired_graded": 96,
+            "reference_correct": 56,
+            "reference_only_correct": 5,
+            "reference_policy": "earlier_date_score_shrink5"
+          }
+        }
+      },
+      "study": "Women\u2019s own prior-score pooling strength 2 versus 5"
+    },
+    {
+      "disposition": "diagnostic; calibration remains league-specific",
+      "market": "spread",
+      "per_target": {
+        "certified": {
+          "full": {
+            "candidate_correct": 37,
+            "candidate_only_correct": 1,
+            "candidate_policy": "earlier_date_score_shrink10",
+            "correct_picks_delta": 0,
+            "paired_graded": 65,
+            "reference_correct": 37,
+            "reference_only_correct": 1,
+            "reference_policy": "earlier_date_score_shrink5"
+          },
+          "sparse_either_team_under_three": {
+            "candidate_correct": 6,
+            "candidate_only_correct": 0,
+            "candidate_policy": "earlier_date_score_shrink10",
+            "correct_picks_delta": 0,
+            "paired_graded": 12,
+            "reference_correct": 6,
+            "reference_only_correct": 0,
+            "reference_policy": "earlier_date_score_shrink5"
+          }
+        },
+        "observed": {
+          "full": {
+            "candidate_correct": 148,
+            "candidate_only_correct": 6,
+            "candidate_policy": "earlier_date_score_shrink10",
+            "correct_picks_delta": 0,
+            "paired_graded": 280,
+            "reference_correct": 148,
+            "reference_only_correct": 6,
+            "reference_policy": "earlier_date_score_shrink5"
+          },
+          "sparse_either_team_under_three": {
+            "candidate_correct": 42,
+            "candidate_only_correct": 2,
+            "candidate_policy": "earlier_date_score_shrink10",
+            "correct_picks_delta": 0,
+            "paired_graded": 76,
+            "reference_correct": 42,
+            "reference_only_correct": 2,
+            "reference_policy": "earlier_date_score_shrink5"
+          }
+        }
+      },
+      "study": "Women\u2019s own prior-score pooling strength 10 versus 5"
+    },
+    {
+      "disposition": "diagnostic; calibration remains league-specific",
+      "market": "total",
+      "per_target": {
+        "certified": {
+          "full": {
+            "candidate_correct": 24,
+            "candidate_only_correct": 0,
+            "candidate_policy": "earlier_date_score_shrink10",
+            "correct_picks_delta": 0,
+            "paired_graded": 52,
+            "reference_correct": 24,
+            "reference_only_correct": 0,
+            "reference_policy": "earlier_date_score_shrink5"
+          },
+          "sparse_either_team_under_three": {
+            "candidate_correct": 9,
+            "candidate_only_correct": 0,
+            "candidate_policy": "earlier_date_score_shrink10",
+            "correct_picks_delta": 0,
+            "paired_graded": 19,
+            "reference_correct": 9,
+            "reference_only_correct": 0,
+            "reference_policy": "earlier_date_score_shrink5"
+          }
+        },
+        "observed": {
+          "full": {
+            "candidate_correct": 190,
+            "candidate_only_correct": 3,
+            "candidate_policy": "earlier_date_score_shrink10",
+            "correct_picks_delta": -4,
+            "paired_graded": 318,
+            "reference_correct": 194,
+            "reference_only_correct": 7,
+            "reference_policy": "earlier_date_score_shrink5"
+          },
+          "sparse_either_team_under_three": {
+            "candidate_correct": 55,
+            "candidate_only_correct": 0,
+            "candidate_policy": "earlier_date_score_shrink10",
+            "correct_picks_delta": -1,
+            "paired_graded": 96,
+            "reference_correct": 56,
+            "reference_only_correct": 1,
+            "reference_policy": "earlier_date_score_shrink5"
+          }
+        }
+      },
+      "study": "Women\u2019s own prior-score pooling strength 10 versus 5"
+    }
+  ],
+  "tail_definition": "Projected total above earlier league mean or absolute projected margin at least 10. Possessions per game were not available in this clocked input, so the high-total split measures projected scoring, not possession tempo.",
+  "validation_as_of": "2026-12-07T02:09:29.369226Z"
+}
