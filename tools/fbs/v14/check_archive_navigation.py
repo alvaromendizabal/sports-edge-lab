@@ -1,4 +1,5 @@
 """Verify the V14 entry points and stage the archived page versions for their original review suite."""
+import hashlib
 from html.parser import HTMLParser
 from pathlib import Path
 import shutil
@@ -39,7 +40,22 @@ def main():
     for relative in PAGES:
         entry = root / relative
         shutil.copyfile(entry.with_name("archive-before-v157.html"), entry)
-    print(f"Verified {len(PAGES)} live entry points and staged their original pages for the legacy tests.")
+    # These readers also check the original Markdown bytes after removing older dated notices.
+    readmes = {
+        "docs/fbs/README.md": ("<!-- FBS_V129_CURRENT_STATUS_BEGIN -->", "9e1d6c1c78230ac340cc93c968ba8a9c8156c1c2"),
+        "tracks/ncaaf/README.md": ("<!-- FBS_V077_OWNER_REVIEW_START -->", "4da8d8117dc257b54abd7e736336a6a73c1c2af8"),
+    }
+    for relative, (boundary, blob_id) in readmes.items():
+        path = root / relative
+        intro, separator, historical = path.read_text().partition(boundary)
+        if not separator or "current/README.md" not in intro or "current/upcoming.md" not in intro:
+            raise ValueError(f"Missing current and archived navigation in {relative}")
+        raw = (separator + historical).encode()
+        computed = hashlib.sha1(b"blob " + str(len(raw)).encode() + bytes([0]) + raw).hexdigest()
+        if computed != blob_id:
+            raise ValueError(f"Archived research history changed in {relative}")
+        path.write_bytes(raw)
+    print(f"Verified {len(PAGES)} live HTML entries and {len(readmes)} Markdown indexes; staged their original content for the legacy tests.")
 
 
 if __name__ == "__main__":
