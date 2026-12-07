@@ -83,7 +83,7 @@ def refresh(folder,season,now):
                 rows.append(row);prob=f"{p['pick_probability']:.1%}" if p else '—'
                 lines.append(f"| {date} | {game['away']} vs. {game['home']} | {kind} | {p.get('pick','pending')} | {prob} | {format(float(price), '.2f') if price else '—'} | {pacific_clock(t.get('quote_utc'))} | {pacific_clock(p.get('issued_utc'))} | {team8.get('pick','—')} | {c} | {status} |")
         if not count:lines.append(f'| {date} | No scheduled FBS game | | | | | | | | | |')
-    lines+=['','[Issue clocks, primary and challenger picks](week.csv) · [Season validation](../current/README.md) · [All fixtures and future slots](../current/season.csv)','']
+    lines+=['','[Issue clocks, primary and challenger picks](week.csv) · [Latest verified owner export](../owner-runs/README.md) · [Season validation](../current/README.md) · [All fixtures and future slots](../current/season.csv)','']
     atomic(folder/'week.md','\n'.join(lines).encode())
     buf=io.StringIO(newline='');w=csv.DictWriter(buf,fieldnames=list(rows[0]) if rows else ['competition','game_id','date_pt','kind','pick','issue_category']);w.writeheader();w.writerows(rows);atomic(folder/'week.csv',buf.getvalue().encode())
 if __name__=='__main__':

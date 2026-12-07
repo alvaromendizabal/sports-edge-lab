@@ -1,0 +1,41 @@
+{
+  "calendar_postseason_fixtures": 859,
+  "date_policy": "Each retained bowl score must match the official ESPN final and a dated ESPN recap, timestamped closing play, earlier public box-score commit, or earlier public archive revision explicitly matching both teams and scores. A contemporaneous source clock is an event fact. This method had no original FBS V15 side issues.",
+  "game_witnesses_sha256": "c92d0edd128ffbb0543237432440ffc8db063b74414d79e245fdc7b1a71b589e",
+  "official_score_sources_sha256": "4c6d5e0492ca55ec41725138974d512a5359312bf630b9b69da0306cf702a058",
+  "recap_types": {
+    "ESPN timestamped final-period closing play with both authenticated final scores": 51,
+    "dated public article revision recording both school names and final scores on the same game line, matched to the official ESPN final": 6,
+    "pregame Git commit of the complete historical postseason box score, corroborated against ESPN": 15,
+    "published ESPN game recap containing the exact final score": 284
+  },
+  "recaps_needed": 356,
+  "recaps_read": 356,
+  "registered_utc": "2026-12-07T22:45:05.123645+00:00",
+  "regular_source_commits": [
+    "5579d3ab4ca13c21d59808119ef4e4339fd2060d",
+    "935eed66a08c95822992fd182495848ac4303f96"
+  ],
+  "source_calendar_seasons": [
+    2002,
+    2025
+  ],
+  "unresolved_team_aliases": [
+    "Saint Francis",
+    "TBD"
+  ],
+  "v164_economic_seals_sha256": "cad5852a79b0beefceff66fd7bfe1c4ccb4921aede2be3f752719fca51ce9d13",
+  "v164_selected_targets": 5655,
+  "published_sources": {
+    "official_historical_schedule": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
+    "historical_box_score": "https://github.com/sportsdataverse/cfbfastR-data/blob/5579d3ab4ca13c21d59808119ef4e4339fd2060d/schedules/cfb_games_info.csv",
+    "2025_vintage_regular_schedule": "https://github.com/sportsdataverse/cfbfastR-data/tree/5579d3ab4ca13c21d59808119ef4e4339fd2060d/schedules/csv",
+    "2026_vintage_regular_schedule": "https://github.com/sportsdataverse/cfbfastR-data/tree/935eed66a08c95822992fd182495848ac4303f96/schedules/csv",
+    "past_article_revisions": [
+      "https://en.wikipedia.org/w/index.php?oldid=1295458918",
+      "https://en.wikipedia.org/w/index.php?oldid=1296237962",
+      "https://en.wikipedia.org/w/index.php?oldid=1296252024",
+      "https://en.wikipedia.org/w/index.php?oldid=1298190624"
+    ]
+  }
+}
