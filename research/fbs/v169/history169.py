@@ -73,7 +73,7 @@ def valid_clock(t,m):
         timestamp(t['schedule_known_at_utc'])<=timestamp(t['cutoff_utc']) and
         (timestamp(t['scheduled_start_utc'])-timestamp(t['cutoff_utc'])).total_seconds()==900)
 
-def audit_exact(m,meta,progress=None):
+def audit_exact(m,meta,exclusions,progress=None):
     targets=[t for t in map(json.loads,m['targets.jsonl'].splitlines()) if str(t['season'])==YEAR and t['evidence_level']=='certified' and t['kind'] in MARKETS and t['fixture_status']=='completed']
     menus={(x['game_id'],x['kind']):x for x in map(json.loads,gzip.decompress(m['menus.jsonl.gz']).splitlines()) if str(x['season'])==YEAR and x['kind'] in MARKETS}
     choices=collections.defaultdict(list)
@@ -96,7 +96,8 @@ def audit_exact(m,meta,progress=None):
             continue
         valid=bool(market and valid_clock(t,market))
         labels=[c['ticker'] for c in market.get('members',[])]
-        if len(labels)!=len(set(labels)) or (market.get('catalog_count') is not None and market['catalog_count']!=len(labels)):
+        if (len(labels)!=len(set(labels)) or market.get('catalog_count',0)<len(labels) or
+                market.get('open_count',0)!=sum(c['state']!='no_offer' for c in market.get('members',[]))):
             valid=False
         inc=min((rowrank(c) for c in market.get('members',[]) if c['state']=='exact'),default=None)
         if inc:
@@ -136,6 +137,10 @@ def audit_exact(m,meta,progress=None):
                         if inc and newrank>=inc:
                             reason='cent-grid price bound cannot beat incumbent including both tie breaks'
                     facts[k+'/authenticated rival grids']+=1
+            x=exclusions.get(tick)
+            if not reason and valid and inc and x and x['game_id']==t['game_id'] and x['kind']==k and x['cutoff_utc']==t['cutoff_utc'] and x['menu_sha256']==t['menu_sha256'] and x['observed_ticker']==inc[2] and x['before']==c['possible_rank'] and triples(x['after'])>=inc:
+                reason='retained authenticated native rival exclusion, bound to the unchanged menu'
+                newrank=triples(x['after'])
             if reason:
                 excluded.append(tick)
             else:
@@ -170,7 +175,18 @@ def audit_exact(m,meta,progress=None):
                         cards[k,p]['certain wrong']+=1-max(by)
                         cards[k,p]['ambiguous']+=max(by)-min(by)
         if progress:progress.step(False)
-    return dict(rule=RANK_RULE,empirical_decision='No observed provider quote can certify an exact native market without a verified source clock and exhaustive competing ticker bounds.',input_sha256={n:sha(m[n]) for n in ('targets.jsonl','menus.jsonl.gz','V167_POSSIBLE_NATIVE_CONTRACTS.csv.gz')},facts=dict(sorted(facts.items())),probability_free_pregrade_seal=sha(canonical(rows)),outcome_bounds_on_unresolved=[dict(kind=k,policy=p,**dict(v)) for (k,p),v in sorted(cards.items())]),rows,proof
+    original=json.loads(m['V167_NATIVE_OUTCOME_BOUNDS.json'])['scorecards']
+    season=[]
+    for entry in original:
+        k,p=entry['kind'],entry['policy'];v=cards[k,p]
+        # Missing an incumbent leaves both outcomes possible even for a settled contract.
+        agnostic=entry['unresolved']-v['covered']+v['ambiguous']
+        lo=entry['certified_correct']+v['certain correct']
+        hi=lo+agnostic
+        if lo<entry['minimum_correct'] or hi>entry['maximum_correct']:
+            raise ValueError('Narrowed identified set expanded policy outcome bounds')
+        season.append(dict(kind=k,policy=p,completed=entry['completed'],certified=entry['certified'],certified_correct=entry['certified_correct'],unresolved=entry['unresolved'],certain_correct_without_identified_strike=v['certain correct'],certain_wrong_without_identified_strike=v['certain wrong'],ambiguous=agnostic,prior_minimum_correct=entry['minimum_correct'],prior_maximum_correct=entry['maximum_correct'],minimum_correct=lo,maximum_correct=hi,resolved_additional_policy_outcomes=entry['ambiguous']-agnostic))
+    return dict(rule=RANK_RULE,empirical_decision='No observed provider quote can certify an exact native market without a verified source clock and exhaustive competing ticker bounds.',input_sha256={n:sha(m[n]) for n in ('targets.jsonl','menus.jsonl.gz','V167_POSSIBLE_NATIVE_CONTRACTS.csv.gz')},facts=dict(sorted(facts.items())),whole_season_score_bounds=season,probability_free_pregrade_seal=sha(canonical(rows)),outcome_bounds_on_unresolved=[dict(kind=k,policy=p,**dict(v)) for (k,p),v in sorted(cards.items())]),rows,proof
 
 def provider_audit(m,loaded_witnesses,progress=None):
     import observed168 as o
@@ -268,16 +284,22 @@ def provider_audit(m,loaded_witnesses,progress=None):
                 r.update(fixed_side=d['side'],fixed_direct=d['direct'],forecast_utc=d['forecast_utc'])
             picks.append(dict(game_id=r['game_id'],kind=r['kind'],ticker=x['ticker'],policy=d['policy_id'],direct=d['direct'],side=d['side'],control=x['control_side'],result=val if ok else '',forecast_utc=d['forecast_utc']))
         outputs.append(r)
-    summary=dict(primary_counts=dict(sorted(full_counts.items())),source_requests=len(audit['source_requests']),verified_paid_featured_snapshots=loaded_witnesses['earlier_source_counts'],original_primary_missing=dict(collections.Counter(r['kind'] for r in prior.values() if r['status']!='selected')),earlier_additional=dict(collections.Counter(r['kind'] for r in outputs)),pregrade_sha256=sealed,settlement_coverage=dict(collections.Counter(r['settlement_status'] for r in outputs)),scorecards=[dict(market=k,policy=p,**dict(v)) for (k,p),v in sorted(cards.items())],frozen_score_law_sha256=law,source_scope='Earlier supplemental rows use featured availability only and annotate their older timestamps. The nearest native and provider primary studies retain their original contracts.',validation_only=True,base_refits=0)
-    return summary,outputs,picks
+    # Include the no-offer search denominator for each named missing market.
+    coverage=[v for v in loaded_witnesses.get('searched',[]) if (v['game_id'],v['kind']) in prior and prior[v['game_id'],v['kind']]['status']!='selected' and timestamp(v['cutoff_utc'])==timestamp(prior[v['game_id'],v['kind']]['cutoff_utc'])]
+    earlier_coverage={}
+    for k in MARKETS:
+        rr=[v for v in coverage if v['kind']==k]
+        earlier_coverage[k]=dict(missing_fixtures_checked=len(rr),with_earlier_event=sum(x['earlier_event_snapshots']>0 for x in rr),earlier_event_snapshots=sum(x['earlier_event_snapshots'] for x in rr),with_answered_book=sum(x['with_any_kalshi_market'] for x in rr),archived_requested_market_snapshots=sum(x['with_requested_market'] for x in rr),eligible_outcomes=sum(x['eligible_outcomes'] for x in rr))
+    summary=dict(earlier_coverage=earlier_coverage,primary_counts=dict(sorted(full_counts.items())),source_requests=len(audit['source_requests']),verified_paid_featured_snapshots=loaded_witnesses['earlier_source_counts'],original_primary_missing=dict(collections.Counter(r['kind'] for r in prior.values() if r['status']!='selected')),earlier_additional=dict(collections.Counter(r['kind'] for r in outputs)),pregrade_sha256=sealed,settlement_coverage=dict(collections.Counter(r['settlement_status'] for r in outputs)),scorecards=[dict(market=k,policy=p,**dict(v)) for (k,p),v in sorted(cards.items())],frozen_score_law_sha256=law,source_scope='Earlier supplemental rows use featured availability only and annotate their older timestamps. The nearest native and provider primary studies retain their original contracts.',validation_only=True,base_refits=0)
+    return summary,outputs,picks,coverage
 
 def audit(m,witnesses,progress=None):
     w=json.loads(gzip.decompress(witnesses))
     if w.get('rule_bundle_sha256')!=RULE_BUNDLE_SHA:
         raise ValueError('Wrong native tick semantics witness')
-    exact,gaps,competitors=audit_exact(m,w['metadata'],progress=progress)
-    provider,earlier,picks=provider_audit(m,w)
+    exact,gaps,competitors=audit_exact(m,w['metadata'],w.get('exclusions',{}),progress=progress)
+    provider,earlier,picks,coverage=provider_audit(m,w)
     return {'V169_T15_GAP_AUDIT.json':canonical(exact),'V169_T15_GAPS.csv.gz':makecsv(gaps),
         'V169_T15_POSSIBLE_COMPETITORS.csv.gz':makecsv(competitors),
         'V169_PROVIDER_RANK_AUDIT.json':canonical(provider),'V169_PROVIDER_EARLIER.csv.gz':makecsv(earlier),
-        'V169_PROVIDER_EARLIER_DECISIONS.csv.gz':makecsv(picks)}
+        'V169_PROVIDER_EARLIER_DECISIONS.csv.gz':makecsv(picks),'V169_PROVIDER_EARLIER_COVERAGE.csv.gz':makecsv(coverage)}
