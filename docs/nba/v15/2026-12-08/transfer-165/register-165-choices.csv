@@ -1,0 +1,136 @@
+panel,market,arm,method,selected,regular_n,regular_accuracy,playoffs_n,playoffs_accuracy
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,regular season,control,0,1025,107/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,regular season,fixed_curve,1,1025,108/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,regular season,robust_curve,0,1025,106/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,regular season,fixed_half,0,1025,534/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,regular season,robust_half,0,1025,529/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,playoffs,control,1,1025,107/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,playoffs,fixed_curve,0,1025,108/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,playoffs,robust_curve,0,1025,106/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,playoffs,fixed_half,0,1025,534/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,playoffs,robust_half,0,1025,529/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,equal cohorts,control,0,1025,107/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,equal cohorts,fixed_curve,1,1025,108/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,equal cohorts,robust_curve,0,1025,106/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,equal cohorts,fixed_half,0,1025,534/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,spread,equal cohorts,robust_half,0,1025,529/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,regular season,control,0,1025,107/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,regular season,fixed_curve,1,1025,108/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,regular season,robust_curve,0,1025,106/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,regular season,fixed_half,0,1025,534/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,regular season,robust_half,0,1025,529/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,playoffs,control,1,1025,107/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,playoffs,fixed_curve,0,1025,108/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,playoffs,robust_curve,0,1025,106/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,playoffs,fixed_half,0,1025,534/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,playoffs,robust_half,0,1025,529/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,equal cohorts,control,0,1025,107/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,equal cohorts,fixed_curve,1,1025,108/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,equal cohorts,robust_curve,0,1025,106/205,43,23/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,equal cohorts,fixed_half,0,1025,534/1025,43,21/43
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,spread,equal cohorts,robust_half,0,1025,529/1025,43,21/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,regular season,control,0,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,regular season,fixed_curve,1,1020,189/340,43,21/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,regular season,robust_curve,0,1020,557/1020,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,regular season,fixed_half,0,1020,11/20,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,regular season,robust_half,0,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,playoffs,control,1,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,playoffs,fixed_curve,0,1020,189/340,43,21/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,playoffs,robust_curve,0,1020,557/1020,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,playoffs,fixed_half,0,1020,11/20,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,playoffs,robust_half,0,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,equal cohorts,control,0,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,equal cohorts,fixed_curve,0,1020,189/340,43,21/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,equal cohorts,robust_curve,0,1020,557/1020,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,equal cohorts,fixed_half,1,1020,11/20,43,22/43
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,total,equal cohorts,robust_half,0,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,regular season,control,0,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,regular season,fixed_curve,1,1020,189/340,43,21/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,regular season,robust_curve,0,1020,557/1020,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,regular season,fixed_half,0,1020,11/20,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,regular season,robust_half,0,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,playoffs,control,1,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,playoffs,fixed_curve,0,1020,189/340,43,21/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,playoffs,robust_curve,0,1020,557/1020,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,playoffs,fixed_half,0,1020,11/20,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,playoffs,robust_half,0,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,equal cohorts,control,0,1020,93/170,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,equal cohorts,fixed_curve,0,1020,189/340,43,21/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,equal cohorts,robust_curve,0,1020,557/1020,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,equal cohorts,fixed_half,1,1020,11/20,43,22/43
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,total,equal cohorts,robust_half,0,1020,93/170,43,22/43
+displayed winner,winner,regular season,control,0,1053,725/1053,3,2/3
+displayed winner,winner,regular season,fixed_curve,0,1053,724/1053,3,2/3
+displayed winner,winner,regular season,robust_curve,0,1053,724/1053,3,2/3
+displayed winner,winner,regular season,fixed_half,1,1053,242/351,3,2/3
+displayed winner,winner,regular season,robust_half,0,1053,725/1053,3,2/3
+displayed winner,winner,playoffs,control,1,1053,725/1053,3,2/3
+displayed winner,winner,playoffs,fixed_curve,0,1053,724/1053,3,2/3
+displayed winner,winner,playoffs,robust_curve,0,1053,724/1053,3,2/3
+displayed winner,winner,playoffs,fixed_half,0,1053,242/351,3,2/3
+displayed winner,winner,playoffs,robust_half,0,1053,725/1053,3,2/3
+displayed winner,winner,equal cohorts,control,0,1053,725/1053,3,2/3
+displayed winner,winner,equal cohorts,fixed_curve,0,1053,724/1053,3,2/3
+displayed winner,winner,equal cohorts,robust_curve,0,1053,724/1053,3,2/3
+displayed winner,winner,equal cohorts,fixed_half,1,1053,242/351,3,2/3
+displayed winner,winner,equal cohorts,robust_half,0,1053,725/1053,3,2/3
+positive size spread,spread,regular season,control,0,1025,107/205,43,23/43
+positive size spread,spread,regular season,fixed_curve,1,1025,108/205,43,23/43
+positive size spread,spread,regular season,robust_curve,0,1025,106/205,43,23/43
+positive size spread,spread,regular season,fixed_half,0,1025,534/1025,43,21/43
+positive size spread,spread,regular season,robust_half,0,1025,529/1025,43,21/43
+positive size spread,spread,playoffs,control,1,1025,107/205,43,23/43
+positive size spread,spread,playoffs,fixed_curve,0,1025,108/205,43,23/43
+positive size spread,spread,playoffs,robust_curve,0,1025,106/205,43,23/43
+positive size spread,spread,playoffs,fixed_half,0,1025,534/1025,43,21/43
+positive size spread,spread,playoffs,robust_half,0,1025,529/1025,43,21/43
+positive size spread,spread,equal cohorts,control,0,1025,107/205,43,23/43
+positive size spread,spread,equal cohorts,fixed_curve,1,1025,108/205,43,23/43
+positive size spread,spread,equal cohorts,robust_curve,0,1025,106/205,43,23/43
+positive size spread,spread,equal cohorts,fixed_half,0,1025,534/1025,43,21/43
+positive size spread,spread,equal cohorts,robust_half,0,1025,529/1025,43,21/43
+positive size total,total,regular season,control,0,1020,93/170,43,22/43
+positive size total,total,regular season,fixed_curve,1,1020,189/340,43,21/43
+positive size total,total,regular season,robust_curve,0,1020,557/1020,43,22/43
+positive size total,total,regular season,fixed_half,0,1020,11/20,43,22/43
+positive size total,total,regular season,robust_half,0,1020,93/170,43,22/43
+positive size total,total,playoffs,control,1,1020,93/170,43,22/43
+positive size total,total,playoffs,fixed_curve,0,1020,189/340,43,21/43
+positive size total,total,playoffs,robust_curve,0,1020,557/1020,43,22/43
+positive size total,total,playoffs,fixed_half,0,1020,11/20,43,22/43
+positive size total,total,playoffs,robust_half,0,1020,93/170,43,22/43
+positive size total,total,equal cohorts,control,0,1020,93/170,43,22/43
+positive size total,total,equal cohorts,fixed_curve,0,1020,189/340,43,21/43
+positive size total,total,equal cohorts,robust_curve,0,1020,557/1020,43,22/43
+positive size total,total,equal cohorts,fixed_half,1,1020,11/20,43,22/43
+positive size total,total,equal cohorts,robust_half,0,1020,93/170,43,22/43
+positive size winner,winner,regular season,control,0,1053,725/1053,3,2/3
+positive size winner,winner,regular season,fixed_curve,0,1053,724/1053,3,2/3
+positive size winner,winner,regular season,robust_curve,0,1053,724/1053,3,2/3
+positive size winner,winner,regular season,fixed_half,1,1053,242/351,3,2/3
+positive size winner,winner,regular season,robust_half,0,1053,725/1053,3,2/3
+positive size winner,winner,playoffs,control,1,1053,725/1053,3,2/3
+positive size winner,winner,playoffs,fixed_curve,0,1053,724/1053,3,2/3
+positive size winner,winner,playoffs,robust_curve,0,1053,724/1053,3,2/3
+positive size winner,winner,playoffs,fixed_half,0,1053,242/351,3,2/3
+positive size winner,winner,playoffs,robust_half,0,1053,725/1053,3,2/3
+positive size winner,winner,equal cohorts,control,0,1053,725/1053,3,2/3
+positive size winner,winner,equal cohorts,fixed_curve,0,1053,724/1053,3,2/3
+positive size winner,winner,equal cohorts,robust_curve,0,1053,724/1053,3,2/3
+positive size winner,winner,equal cohorts,fixed_half,1,1053,242/351,3,2/3
+positive size winner,winner,equal cohorts,robust_half,0,1053,725/1053,3,2/3
+winner,winner,regular season,control,0,1053,725/1053,3,2/3
+winner,winner,regular season,fixed_curve,0,1053,724/1053,3,2/3
+winner,winner,regular season,robust_curve,0,1053,724/1053,3,2/3
+winner,winner,regular season,fixed_half,1,1053,242/351,3,2/3
+winner,winner,regular season,robust_half,0,1053,725/1053,3,2/3
+winner,winner,playoffs,control,1,1053,725/1053,3,2/3
+winner,winner,playoffs,fixed_curve,0,1053,724/1053,3,2/3
+winner,winner,playoffs,robust_curve,0,1053,724/1053,3,2/3
+winner,winner,playoffs,fixed_half,0,1053,242/351,3,2/3
+winner,winner,playoffs,robust_half,0,1053,725/1053,3,2/3
+winner,winner,equal cohorts,control,0,1053,725/1053,3,2/3
+winner,winner,equal cohorts,fixed_curve,0,1053,724/1053,3,2/3
+winner,winner,equal cohorts,robust_curve,0,1053,724/1053,3,2/3
+winner,winner,equal cohorts,fixed_half,1,1053,242/351,3,2/3
+winner,winner,equal cohorts,robust_half,0,1053,725/1053,3,2/3

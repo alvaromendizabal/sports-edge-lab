@@ -1,0 +1,3 @@
+game_id,away,home,cutoff_utc,listed,inspected,exact_pairs,inspected_tickers,native_source,reason
+0022601214,Brooklyn Nets,Chicago Bulls,2026-12-08T00:45:00Z,2,2,0,KXNBAGAME-26DEC07BKNCHI-BKN | KXNBAGAME-26DEC07BKNCHI-CHI,57ba4a016d5868fcd37797d7ebcc8b67d4d728c0af57d835e4593399a573d0b3,Matched bilateral control missing on original winner; inspect both team books
+0022601215,Golden State Warriors,New Orleans Pelicans,2026-12-08T00:45:00Z,2,2,0,KXNBAGAME-26DEC07GSWNOP-GSW | KXNBAGAME-26DEC07GSWNOP-NOP,546a3e1dbe65098e67653ef761a1de0afde600da5189c32a23a0ac63a9364945,Matched bilateral control missing on original winner; inspect both team books

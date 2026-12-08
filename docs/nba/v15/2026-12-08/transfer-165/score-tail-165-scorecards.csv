@@ -1,0 +1,28 @@
+study,selection,season,panel,method,correct,graded,kalshi_correct,model_only,kalshi_only,both_correct,both_wrong,wilson_low,wilson_high,needed_for_70,direct,market_fallback,issue_class,direct_tail,original_vote
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,pure_score_tail,147,259,148,0,1,147,111,0.5066798838930828,0.6264802353553665,35,1,258,retrospective,1,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,half_tail_half_market,147,259,148,0,1,147,111,0.5066798838930828,0.6264802353553665,35,1,258,retrospective,1,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,original_deployed_else_half_tail,147,259,148,0,1,147,111,0.5066798838930828,0.6264802353553665,35,1,258,retrospective,0,1
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,pure_score_tail,182,338,184,0,2,182,154,0.4851809618894357,0.590877688485204,55,2,336,retrospective,2,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,half_tail_half_market,182,338,184,0,2,182,154,0.4851809618894357,0.590877688485204,55,2,336,retrospective,2,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,original_deployed_else_half_tail,182,338,184,0,2,182,154,0.4851809618894357,0.590877688485204,55,2,336,retrospective,0,2
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,pure_score_tail,72,126,72,0,0,72,54,0.4841686100117482,0.6544619950622235,17,0,126,retrospective,0,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,half_tail_half_market,72,126,72,0,0,72,54,0.4841686100117482,0.6544619950622235,17,0,126,retrospective,0,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,original_deployed_else_half_tail,72,126,72,0,0,72,54,0.4841686100117482,0.6544619950622235,17,0,126,retrospective,0,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,pure_score_tail,193,338,193,1,1,192,144,0.5177354676723975,0.6226805022500144,44,2,336,retrospective,2,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,half_tail_half_market,193,338,193,1,1,192,144,0.5177354676723975,0.6226805022500144,44,2,336,retrospective,2,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,original_deployed_else_half_tail,193,338,193,1,1,192,144,0.5177354676723975,0.6226805022500144,44,2,336,retrospective,0,2
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,displayed winner,pure_score_tail,225,340,226,0,1,225,114,0.6099178599925469,0.7099970228062799,13,4,336,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,displayed winner,half_tail_half_market,225,340,226,0,1,225,114,0.6099178599925469,0.7099970228062799,13,4,336,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,displayed winner,original_deployed_else_half_tail,225,340,226,0,1,225,114,0.6099178599925469,0.7099970228062799,13,4,336,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,positive size spread,pure_score_tail,181,340,183,1,3,180,156,0.4792517338825351,0.5847312426772301,57,4,336,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,positive size spread,half_tail_half_market,181,340,183,1,3,180,156,0.4792517338825351,0.5847312426772301,57,4,336,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,positive size spread,original_deployed_else_half_tail,181,340,183,1,3,180,156,0.4792517338825351,0.5847312426772301,57,4,336,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,positive size total,pure_score_tail,193,340,194,1,2,192,145,0.5145224956989659,0.6192600916532708,45,4,336,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,positive size total,half_tail_half_market,193,340,194,1,2,192,145,0.5145224956989659,0.6192600916532708,45,4,336,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,positive size total,original_deployed_else_half_tail,193,340,194,1,2,192,145,0.5145224956989659,0.6192600916532708,45,4,336,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,positive size winner,pure_score_tail,224,337,225,0,1,224,112,0.612678620747348,0.7129859870267714,12,4,333,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,positive size winner,half_tail_half_market,224,337,225,0,1,224,112,0.612678620747348,0.7129859870267714,12,4,333,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,positive size winner,original_deployed_else_half_tail,224,337,225,0,1,224,112,0.612678620747348,0.7129859870267714,12,4,333,retrospective,4,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,winner,pure_score_tail,224,338,225,0,1,224,113,0.6107417519197954,0.7110448458190654,13,2,336,retrospective,2,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,winner,half_tail_half_market,224,338,225,0,1,224,113,0.6107417519197954,0.7110448458190654,13,2,336,retrospective,2,0
+FBS/NCAA binary-witnessed score tail,fixed,2026-27,winner,original_deployed_else_half_tail,224,338,225,0,1,224,113,0.6107417519197954,0.7110448458190654,13,2,336,retrospective,0,2
