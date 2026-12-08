@@ -50,3 +50,9 @@ The separate historical return records that 2024–25 predated the native spread
 The outright study evaluates winners on the announced schedule without a quote requirement. The men’s T−5-day home-designation control scored 1,514/2,005. Nine finals lacked a tip, and four of the 2,005 had source-dated proof of the schedule or an original issue at that deadline.
 
 [All-game outright winner comparison and feature sets](outright-winners.csv) · [Men’s outright game rows](ncaam-outright-winner-games.csv.gz) · [Women’s outright game rows](ncaaw-outright-winner-games.csv.gz) · [Calendar coverage](calendar-method.json) · [Official daily response receipts](official-page-receipts.csv) · [Subscriber and issue counts](weekly-receipt.json) · [New final and original picks](new-final-original-issues.csv)
+
+## Qualified owner and checkpoint replay
+
+The newest signed men’s and women’s checkpoints reproduced all 115 model configurations and every field in the 1,914 weekly market records. The completed-game ledgers include both gross payouts where recovered and the original feature and forecast clocks where supplied. The replay added paired price details to 16 rows and a more specific missing-input explanation to six rows.
+
+[Release qualification, launcher and executable hashes](owner-release.json) · [Checkpoint identities, row changes and comparison hashes](checkpoint-replay.json)

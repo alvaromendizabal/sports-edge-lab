@@ -1,0 +1,54 @@
+{
+  "project": "NCAA Division I men’s and women’s basketball",
+  "season": "2026–27",
+  "release_sha256": "9c9eb589ec140740c76c4ccb27c8b565fbe76795a67dba2e3848d9a8edd3d62c",
+  "executable_bytes": 34091710,
+  "launcher": "RUN_NCAA.sh",
+  "launcher_sha256": "0adb5fdbcaa55f6abefe200228155080eddadd256cf7acfca834dfa40a7395ff",
+  "qualification_time_utc": "2026-12-08T23:07:44.799152+00:00",
+  "cloud_readback_time_utc": "2026-12-08T23:09:23.393914+00:00",
+  "executable_and_launcher_checked_in_space_and_s3": true,
+  "qualification_manifest_sha256": "463c01694ef196629a6fe472697b98a9a92223bb4163cd8fb2d147aef2b05f9c",
+  "current_prepared_release_sha256": "9c9eb589ec140740c76c4ccb27c8b565fbe76795a67dba2e3848d9a8edd3d62c",
+  "operator_main_run_launched_by_this_preparation": false,
+  "qualification_cases": [
+    "combined start",
+    "combined warm",
+    "interrupt",
+    "combined resume",
+    "men",
+    "women",
+    "combined production checkpoint replay"
+  ],
+  "live_terminal": {
+    "first_line_seconds": 0.705,
+    "qualification_elapsed_seconds": 770.527,
+    "stage_lines_received_while_running": 402,
+    "examples": [
+      {
+        "elapsed_s": 17.5,
+        "line": "22:55:11 UTC  NCAAW  2/8 Restore verified returns and source caches  ›  2/2 read recovered completed tasks"
+      },
+      {
+        "elapsed_s": 17.504,
+        "line": "22:55:11 UTC  NCAAW  2/8 Restore verified returns and source caches  ›  2/2 read recovered completed tasks"
+      },
+      {
+        "elapsed_s": 17.508,
+        "line": "22:55:11 UTC  NCAAW  3/8 Recover signed forecasts and policies  ›  1/4 recover signed fitted models and original score issues"
+      },
+      {
+        "elapsed_s": 17.512,
+        "line": "22:55:11 UTC  NCAAW  3/8 Recover signed forecasts and policies  ›  1/4 recover signed fitted models and original score issues"
+      }
+    ],
+    "launcher_readiness_first_line_seconds": 0.03
+  },
+  "scorecard_commit": "fb2a5d4cfb8ac4c8771c9568f6effb2a4d19ac3e",
+  "dashboard": "https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/",
+  "checkpoint_replay": "checkpoint-replay.json",
+  "frozen_table_archive_sha256": "934be3e5f825549ea2d87c6d1d420d34eb4821659f62cc72cce0265147b4a42a",
+  "portable_owner_dashboard_sha256": "7d270947f763ca11bcac26fd0dda4e044121e09053237081c769def136de53be",
+  "terminal_scorecards_sha256": "978514bd626d6f4cc0ea6c7fe1da86507f4a5a07216d0988780df773e9559d8f",
+  "verified_object_receipt_sha256": "57a61fcfe2742a030ca10f6c059ef6776595bed588d4e056c4a9beabba28c183"
+}
