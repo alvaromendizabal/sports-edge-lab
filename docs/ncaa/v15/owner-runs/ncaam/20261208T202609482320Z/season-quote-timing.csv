@@ -1,0 +1,10 @@
+league,market,quote_timing,graded,correct,kalshi_correct,weekly_correct,model_only,control_only,min_lead_seconds,median_lead_seconds,max_lead_seconds,original_graded,original_correct,kalshi_on_original
+ncaam,spread,All eligible quotes,1541,875,854,865,76,55,0.0,0.0,264.0,6,4,2
+ncaam,spread,Observed over 1 through 5 minutes,352,182,183,178,8,9,263.0,264.0,264.0,0,0,0
+ncaam,spread,Verified exact T-15,1189,693,671,687,68,46,0.0,0.0,0.0,6,4,2
+ncaam,total,All eligible quotes,1605,900,881,877,107,88,0.0,0.0,264.0,14,4,6
+ncaam,total,Observed over 1 through 5 minutes,399,220,201,203,107,88,263.0,264.0,264.0,0,0,0
+ncaam,total,Verified exact T-15,1206,680,680,674,0,0,0.0,0.0,0.0,14,4,6
+ncaam,winner,All eligible quotes,1454,1061,1054,1045,10,3,0.0,0.0,264.0,54,40,42
+ncaam,winner,Observed over 1 through 5 minutes,636,470,468,463,2,0,204.0,264.0,264.0,0,0,0
+ncaam,winner,Verified exact T-15,818,591,586,582,8,3,0.0,0.0,0.0,54,40,42
