@@ -42,6 +42,8 @@ The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Ka
 
 [NFL 203 correction tested on FBS](research/2026-12-08-nfl203-score-correction/README.md) · The eight-game team scoring forecast picked 470/901 spreads against 462/901 for its market-only calibration. On the same 901 totals, it fell five calls behind that comparison.
 
+[NBA weekly family election tested on FBS](research/2026-12-08-nba-weekly-family-election/README.md) · The weekly selector picked 677/890 winners, 433/901 spreads and 451/901 totals. The 2025-fixed choices scored 682, 440 and 451 on the same markets.
+
 **Pregame picks · Pacific dates**
 
 [Open the rolling board for today and the next seven days](forward/week.md). It shows each available winner, spread and total with its model probability, gross payout, quote time and issue time. Missing markets remain visible beside each game. [Download the current picks](forward/week.csv) · [December 8 edition issued at 11:44 a.m. Pacific](forward/v178/editions/9b1a0edf3b8d941069c1a9ffd71502bb653201f864c5ba238a1df799548b0d3e/README.md)
