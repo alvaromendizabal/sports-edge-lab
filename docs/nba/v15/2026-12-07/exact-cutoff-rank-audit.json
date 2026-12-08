@@ -1,0 +1,62 @@
+{
+  "scope": "Expanded exact-T\u221215 menu across every 2026\u201327 NBA final at the source cutoff. No model training or current-season model selection in this audit.",
+  "target_rows": 1680,
+  "market_menus": 1008,
+  "markets": {
+    "winner": {
+      "menus": 336,
+      "listed": 672,
+      "exact_pairs": 672,
+      "graded_observed": 336,
+      "control_correct_observed": 223
+    },
+    "spread": {
+      "menus": 336,
+      "listed": 11760,
+      "exact_pairs": 6904,
+      "graded_observed": 336,
+      "control_correct_observed": 182,
+      "graded_proof": 258,
+      "control_correct_proof": 147
+    },
+    "total": {
+      "menus": 336,
+      "listed": 53236,
+      "exact_pairs": 8683,
+      "graded_observed": 336,
+      "control_correct_observed": 192,
+      "graded_proof": 126,
+      "control_correct_proof": 72
+    }
+  },
+  "series": {
+    "KXNBAGAME": {
+      "listed": 672,
+      "exact_pairs": 672
+    },
+    "KXNBASPREAD": {
+      "listed": 11088,
+      "exact_pairs": 6617
+    },
+    "KXNBAWINMARGIN": {
+      "listed": 672,
+      "exact_pairs": 287
+    },
+    "KXNBATOTAL": {
+      "listed": 9744,
+      "exact_pairs": 5458
+    },
+    "KXNBATOTALPRECISE": {
+      "listed": 43492,
+      "exact_pairs": 3225
+    }
+  },
+  "input_sha256": {
+    "targets.jsonl.gz": "25520d59e7e489aa124074c2fae49cf606f2df246dd806f97acfd02e299260b1",
+    "shareable/all-games.md": "569944166fa3bb8b6afb6e97f95a4717bf6c4abc7f4bc128a663e1be0f509e4b",
+    "shareable/exact-cutoff-strikes.csv.gz": "e04afbb1db3440ebb59c30d92a4486ff8ed8933485e620fa84db1689f86e34f0",
+    "shareable/season-market-coverage.csv": "a85edb1738a0c01e021a022e8f158043e0d9868f54cb0beffa56d70e13d4c559"
+  },
+  "ranking": "Maximize the smaller of the two gross returns, then the other gross return; native ticker breaks exact ties. Positive paired purchase asks and exact cutoff clocks were checked individually.",
+  "grades": "All selected contract outcomes were independently replayed against the official home and away final scores."
+}

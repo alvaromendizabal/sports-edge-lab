@@ -6,6 +6,22 @@ The official 2026–27 season ledger contains **336 finals**. Every final has a 
 
 The **3:22 p.m. Pacific production run** verified 149/149 files, 47 public exports and 24 substages. Its original board is preserved separately. The earlier **3:28:08 p.m. Pacific** issue covered 45 fixtures from December 7–14. All four games tonight have a winner, spread and total pick. There are 24 executable winners, six spreads and six totals; the remaining 99 of 135 market slots identify an absent listing or a Cup fixture awaiting its teams. The following 55 fixtures have 165 missing native market slots. [Latest board, original per-side quotes and issue clocks](upcoming.md) · [December 14–20](following-week.md) · [Original production return](../owner-runs/20261207T232225.266007Z-b5cbad/README.md) · [Earlier prices](pregame-history/README.md)
 
+## Corrected full-season results at exact T−15
+
+Across 336 completed 2026–27 games, two additional economically equivalent series brought the native menu to **65,668 strikes**. Historical sources verified **16,259** paired purchase asks at exactly 15 minutes before scheduled tip. All 336 games have a matched winner, spread and total. The smaller gross payout was maximized across both sides, with no floor or cap. The spread was proven best in 258 fixtures and the total in 126. Comparisons selected after inspecting the season are retrospective.
+
+| Target | Best tested | Matched Kalshi | Direct / fallback | Model-only / market-only | Correct still needed for 70% |
+|---|---:|---:|---:|---:|---:|
+| Winner | 230/336 (68.5%) | 223/336 | 110 / 226 | 17 / 10 | 6 |
+| Spread · proven best | 153/258 (59.3%) | 147/258 | 258 / 0 | 60 / 54 | 28 |
+| Spread · best observed | 195/336 (58.0%) | 182/336 | 336 / 0 | 82 / 69 | 41 |
+| Total · proven best | 74/126 (58.7%) | 72/126 | 126 / 0 | 30 / 28 | 15 |
+| Total · best observed | 200/336 (59.5%) | 192/336 | 110 / 226 | 28 / 20 | 36 |
+
+Five best-observed total contracts changed when the alternate series entered the menu. The best-observed spread contract stayed the same in every fixture. Exact paired quotes covered 672/672 winner contracts, 6,904/11,760 spread contracts and 8,683/53,236 totals. Missing or bounded quotes still leave 164 spread rivals and 11,905 total rivals capable of changing first place. The base model scored 220/336 on winners, 145/258 and 180/336 on proven and observed spreads, and 70/126 and 180/336 on proven and observed totals. The held decisions provide no new independently issued grades.
+
+[Every official game](all-games.md) · [All 65,668 strikes and payout ranks](exact-cutoff-strikes.csv.gz) · [1,680 selected or unresolved target rows](expanded-exact-cutoff-contracts.csv.gz) · [Matched winners, spreads and totals](expanded-matched-scorecard.csv) · [Season coverage](season-market-coverage.csv) · [Independent payout and settlement replay](exact-cutoff-rank-audit.json) · [Studio vs. independent source comparison](expanded-studio-reconciliation.json)
+
 ## Native market coverage and picks
 
 The 3:50:29 p.m. Pacific issue covers **45 fixtures through December 14**. It publishes all 12 sides for tonight’s four games, with **24 winner, six spread and six total contracts** across eight days. Of the 99 open inputs, 96 fixture-markets have no matching listing across the six inspected series and three await the NBA Cup final’s two teams. The following week has 55 fixtures and 165 missing offers. The two windows overlap on December 14. Conditional sport-only outlooks on 38 assigned spreads and 38 assigned totals give each model’s line threshold and forecast clock.
