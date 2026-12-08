@@ -74,6 +74,21 @@ def build(args):
             row['owner_status']=row['status']
             row['owner_scheduled_start']=row.get('scheduled_start','')
             fixtures[row['game_id']]=row
+    for league, week_file in [('ncaam',getattr(args,'men_week',None)),('ncaaw',getattr(args,'women_week',None))]:
+        if not week_file:continue
+        seen=set()
+        for row in rows(week_file):
+            gid=row['game_id']
+            if gid in seen or gid not in fixtures or row['league']!=league:
+                raise ValueError('Quote issue overlay has a duplicate or unknown fixture')
+            seen.add(gid)
+            fixture=fixtures[gid]
+            if any(fixture.get(k,'')!=row.get(k,'') for k in ('home','away','scheduled_start')):
+                raise ValueError('Quote issue overlay differs from owner fixture identity')
+            for key_,value in row.items():
+                if key_.startswith('pregame_'):
+                    fixture[key_]=value
+            if row.get('as_of_utc'):fixture['market_board_as_of_utc']=row['as_of_utc']
     refresh=rows(args.official) if args.official else []
     for r in refresh:
         gid=r['game_id']
@@ -183,6 +198,31 @@ def build(args):
         if nearer:
             e['candidate_game_ids']=joined(nearer | set(filter(None,e['candidate_game_ids'].split(' | '))))
             e['join_basis']='same named teams on a nearby date; reschedule identity unverified'
+    milestone_file = getattr(args,'milestones',None)
+    if milestone_file:
+        by_ticker = {event['event_ticker']:event for event in events}
+        reviewed = set()
+        for record in rows(milestone_file):
+            ticker = record['event_ticker']
+            if ticker in reviewed or ticker not in by_ticker:
+                raise ValueError('Duplicate or unknown milestone event')
+            reviewed.add(ticker)
+            event = by_ticker[ticker]
+            if event['league'] != record['league'] or event['market'] != record['market']:
+                raise ValueError('Milestone division or market differs from event')
+            gid = record['official_game_id']
+            if gid:
+                fixture = fixtures[gid]
+                if (not record['milestone_id'] or not record['source_sha256'] or
+                    record['official_away'] != fixture['away'] or record['official_home'] != fixture['home'] or
+                    stamp(record['official_tip_utc']) != stamp(fixture['scheduled_start']) or
+                    stamp(record['milestone_start_utc']) != stamp(fixture['scheduled_start']) or
+                    fixture['league'] != record['league'] or
+                    (event['game_id'] and event['game_id'] != gid)):
+                    raise ValueError('Conflicting milestone and official fixture identity')
+                event['game_id'] = gid
+                event['join_basis'] = 'native milestone and official fixture share both registered teams and exact start'
+                event['candidate_game_ids'] = gid
     assert len(events)==len({e['event_ticker'] for e in events})
     evidence_rows=defaultdict(list)
     for e in events:
@@ -299,6 +339,9 @@ def build(args):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for flag in ('men-fixtures','women-fixtures','catalog','evidence','out'):p.add_argument('--'+flag,required=True,type=Path)
+    p.add_argument('--men-week',type=Path,help='Optional newer issued men’s Kalshi week CSV')
+    p.add_argument('--women-week',type=Path,help='Optional newer issued women’s Kalshi week CSV')
+    p.add_argument('--milestones',type=Path,help='Dated output of reconcile_milestones.py')
     p.add_argument('--official',type=Path,help='Optional dated official eight-day refresh CSV')
     p.add_argument('--season',default='2026-27')
     print(json.dumps(build(p.parse_args()),indent=2))
