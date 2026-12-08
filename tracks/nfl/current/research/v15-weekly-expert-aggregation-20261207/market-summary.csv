@@ -1,0 +1,7 @@
+market,population,weekly_correct,graded,control_correct,best_correct,best_accuracy,extra_correct_for_70,best_observed
+winner,observed,126,192,130,134,0.69791667,1,Archived settings with alternate prices
+winner,certified,125,191,129,133,0.69633508,1,winner|T15_WINNER/N205/margin/all_no_market/xgboost/compact/empirical/cdf_beta|1/2|2/5|ORIGINAL
+spread,observed,95,193,100,114,0.59067358,22,Archived settings with alternate prices
+spread,certified,86,178,91,103,0.57865169,22,Archived settings with alternate prices
+total,observed,105,193,101,112,0.58031088,24,Weekly calibrated probability blends
+total,certified,92,175,89,101,0.57714286,22,Weekly calibrated probability blends
