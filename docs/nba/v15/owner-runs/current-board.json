@@ -1,18 +1,18 @@
 {
-  "board_generated_utc": "2026-12-08T00:49:53.077091+00:00",
+  "board_generated_utc": "2026-12-08T01:03:03.759614+00:00",
   "day": "2026-12-07",
   "sha256": {
-    "following-week-markets.csv": "8cdaa2701116c6592da34e5a470a1a2e3f561e9ac5e70197d353664861e38b4a",
-    "following-week.csv": "9fe7949f88de69d8b9047a87dff89bb35f40d78b9e58f1dbb59a361583586040",
-    "following-week.md": "44ddc60162aeee5e530527a5eec6e9e9a60ab28469a2de40023ea63e5f5bc58a",
-    "pregame-all-strikes.csv": "512e7c68319015e6958dbd738485cc5afbc52f8338ea3dba4c1ca44f60026265",
-    "pregame-discovery-summary.json": "b1884fee221ddb1a6b27cb1a083e2c0e40b512457dd647d534e788f27b35f2a7",
-    "pregame-market-discovery.csv": "1f1b16dee09085ef722e40cbd32b56853553096a868d3a37510d86d60fcc7942",
-    "upcoming-markets.csv": "71f15d002ba15297ed1fd92836673876f64e7744469f61acc57eaf35eaad5b1d",
-    "upcoming.csv": "b44631b8749afa69bee451449850eed5a6a4af12568c6fa5b95a5b186d643d4b",
-    "upcoming.md": "46142e76ca0599aaa4ed910a8ec12efcfd647578e209d2989845c832f985fe3b"
+    "following-week-markets.csv": "7ef57cf66965b0d04ab002a4efb97d03138a27113692bf2f9a245fb0b8aa7a48",
+    "following-week.csv": "98ebe8810051c0c712f495d3a1404fabbfe2b6c7443e8dba38aa92475960507c",
+    "following-week.md": "d6ba3bcc3418520e944119cdbc2d9c482b22367bbb86eacf11667e988726f10f",
+    "pregame-all-strikes.csv": "c4ac2b16e66b16a6903e9d40923004b6030f869169417f1b3c615ac9f1c77d52",
+    "pregame-discovery-summary.json": "c3d7a39be3f7ff5ff47c97107cda93a4b00f310992b83b2913bfc52a97af5ca6",
+    "pregame-market-discovery.csv": "554db484768cc439111fa0745964b57d470e276bd24d3f799c07bf7f531d6594",
+    "upcoming-markets.csv": "6ad3bc4296dd4a4f1019b9d0f5d8c88f2378c22178a2daf29c11520bcba8ab86",
+    "upcoming.csv": "5bcb5c5988bebf14d93859d190acf55bc0f2ae34d0beb187692058e1f0a691a9",
+    "upcoming.md": "8a7ff59ac7f8c92cb4afa8c11e19cba35eb4721ac9746a382124cce6aa6f18f0"
   },
-  "source": "20261208T004920.597456Z-ec9c39",
+  "source": "issue",
   "summaries": {
     "following-week": {
       "current": 0,
@@ -22,11 +22,11 @@
       "slots": 165
     },
     "upcoming": {
-      "current": 30,
-      "fixtures": 43,
-      "last_known": 0,
+      "current": 6,
+      "fixtures": 41,
+      "last_known": 18,
       "missing": 99,
-      "slots": 129
+      "slots": 123
     }
   }
 }

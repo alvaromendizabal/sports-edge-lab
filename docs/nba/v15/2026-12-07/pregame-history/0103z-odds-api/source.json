@@ -1,0 +1,155 @@
+{
+  "source": "The Odds API",
+  "bookmakers": [
+    "kalshi"
+  ],
+  "raw_capture_sha256": "10f5dccd9441fe88589c5545316f0b28673e08585dae796daca69c565983b5fb",
+  "source_parent": "07fd7a4b8af9e71368f9a08a152e77761c51f0d251fd1eb3ddafa35d9a89631f",
+  "board_issued_utc": "2026-12-08T01:03:03.759614+00:00",
+  "markets": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "source_receipts": [
+    {
+      "headers": {
+        "Date": "Tue, 08 Dec 2026 01:02:24 GMT",
+        "x-requests-last": "3",
+        "x-requests-remaining": "4771253",
+        "x-requests-used": "228747"
+      },
+      "http": 200,
+      "observed_utc": "2026-12-08T01:02:24.171609+00:00",
+      "query": {
+        "bookmakers": "kalshi",
+        "includeBetLimits": "true",
+        "includeLinks": "true",
+        "includeSids": "true",
+        "markets": "h2h,spreads,totals",
+        "oddsFormat": "decimal"
+      },
+      "raw_sha256": "78f915cd6270e3fb1cab79bed53c00d086e24ba1f66c20dd82acf3c68a364603",
+      "requested_utc": "2026-12-08T01:02:24.024332+00:00",
+      "route": "sports/basketball_nba/odds"
+    },
+    {
+      "headers": {
+        "Date": "Tue, 08 Dec 2026 01:02:24 GMT",
+        "x-requests-last": "0",
+        "x-requests-remaining": "4771253",
+        "x-requests-used": "228747"
+      },
+      "http": 200,
+      "observed_utc": "2026-12-08T01:02:24.295631+00:00",
+      "query": {},
+      "raw_sha256": "bbb0433504392db04c11bfee354765f9f9d09ea30cbae45a6b02e67dd407c9c2",
+      "requested_utc": "2026-12-08T01:02:24.172235+00:00",
+      "route": "sports/basketball_nba/events"
+    },
+    {
+      "headers": {
+        "Date": "Tue, 08 Dec 2026 01:02:24 GMT",
+        "x-requests-last": "5",
+        "x-requests-remaining": "4771233",
+        "x-requests-used": "228767"
+      },
+      "http": 200,
+      "observed_utc": "2026-12-08T01:02:24.495555+00:00",
+      "query": {
+        "bookmakers": "kalshi",
+        "includeBetLimits": "true",
+        "includeLinks": "true",
+        "includeSids": "true",
+        "markets": "h2h,spreads,totals,alternate_spreads,alternate_totals",
+        "oddsFormat": "decimal"
+      },
+      "raw_sha256": "a79e62dced85d81a6d1ac5873bf8cd3c2b8d2b6065fa796fe19c2f9211223ba1",
+      "requested_utc": "2026-12-08T01:02:24.297129+00:00",
+      "route": "sports/basketball_nba/events/d227a4aed470de9d15141e0e5fd3191e/odds"
+    },
+    {
+      "headers": {
+        "Date": "Tue, 08 Dec 2026 01:02:24 GMT",
+        "x-requests-last": "5",
+        "x-requests-remaining": "4771238",
+        "x-requests-used": "228762"
+      },
+      "http": 200,
+      "observed_utc": "2026-12-08T01:02:24.499304+00:00",
+      "query": {
+        "bookmakers": "kalshi",
+        "includeBetLimits": "true",
+        "includeLinks": "true",
+        "includeSids": "true",
+        "markets": "h2h,spreads,totals,alternate_spreads,alternate_totals",
+        "oddsFormat": "decimal"
+      },
+      "raw_sha256": "7cd9a4ad0e1fdfa9505c6a70ac612d11a7e812908797a854a8bf6d9f16e09248",
+      "requested_utc": "2026-12-08T01:02:24.296829+00:00",
+      "route": "sports/basketball_nba/events/c3b57d1696c9a70238a581ec77f73205/odds"
+    },
+    {
+      "headers": {
+        "Date": "Tue, 08 Dec 2026 01:02:24 GMT",
+        "x-requests-last": "5",
+        "x-requests-remaining": "4771243",
+        "x-requests-used": "228757"
+      },
+      "http": 200,
+      "observed_utc": "2026-12-08T01:02:24.417551+00:00",
+      "query": {
+        "bookmakers": "kalshi",
+        "includeBetLimits": "true",
+        "includeLinks": "true",
+        "includeSids": "true",
+        "markets": "h2h,spreads,totals,alternate_spreads,alternate_totals",
+        "oddsFormat": "decimal"
+      },
+      "raw_sha256": "d829192fdb80001b1962ab33bcf9bcf551a661540713a8ee32f40648e259d90e",
+      "requested_utc": "2026-12-08T01:02:24.296542+00:00",
+      "route": "sports/basketball_nba/events/a7a7abf6dcc5b365e26e34e4205f08db/odds"
+    },
+    {
+      "headers": {
+        "Date": "Tue, 08 Dec 2026 01:02:24 GMT",
+        "x-requests-last": "5",
+        "x-requests-remaining": "4771248",
+        "x-requests-used": "228752"
+      },
+      "http": 200,
+      "observed_utc": "2026-12-08T01:02:24.412284+00:00",
+      "query": {
+        "bookmakers": "kalshi",
+        "includeBetLimits": "true",
+        "includeLinks": "true",
+        "includeSids": "true",
+        "markets": "h2h,spreads,totals,alternate_spreads,alternate_totals",
+        "oddsFormat": "decimal"
+      },
+      "raw_sha256": "72e3e0d3176cc3c667d071d9ccf27d420f197b93b34bb33da907b63ab2dda7b3",
+      "requested_utc": "2026-12-08T01:02:24.296221+00:00",
+      "route": "sports/basketball_nba/events/47d21aa0e127c074ea66dd811163731b/odds"
+    }
+  ],
+  "schedule": "Official NBA tip. Provider-listed time may differ by at most 15 minutes; both teams and native SIDs must match.",
+  "source_scope": "Latest paired provider prices; absence on this feed does not exclude venue listings.",
+  "games": 45,
+  "slots": 135,
+  "remaining": 41,
+  "current": 6,
+  "last_known": 18,
+  "frozen": 12,
+  "missing": 99,
+  "published_six_main": {
+    "id": 53631849507,
+    "before": "182e4b861fb8a994e4d0744deb3233288a83ff29",
+    "after": "264d5e9e80bc70df2ba5c60076704b1ba60f7ea4",
+    "ref": "refs/heads/main",
+    "timestamp": "2026-12-08T00:59:20Z",
+    "activity_type": "push"
+  },
+  "provider_pairs": 120
+}

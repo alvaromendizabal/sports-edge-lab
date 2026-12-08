@@ -1,0 +1,14 @@
+{
+  "source_archive_sha256": "63ed3d046540890fa135d8909e7e2cd753fa4fcda8fecf03e661435820b62998",
+  "issue_sha256": "fdd142b7701c6548153baa9109f7a017ad6825c44990ad72054e39d2089b3788",
+  "source_readback": "3cb6f49a83250a50e2c757f77550de08d42a810447cc3da3651fc76ebbc2fa99",
+  "github_public_ref_event": {
+    "id": 53631849507,
+    "before": "182e4b861fb8a994e4d0744deb3233288a83ff29",
+    "after": "264d5e9e80bc70df2ba5c60076704b1ba60f7ea4",
+    "ref": "refs/heads/main",
+    "timestamp": "2026-12-08T00:59:20Z",
+    "activity_type": "push"
+  },
+  "record_url": "https://api.github.com/repos/alvaromendizabal/sports-edge-lab/activity?ref=refs%2Fheads%2Fmain&activity_type=direct_push&per_page=40"
+}

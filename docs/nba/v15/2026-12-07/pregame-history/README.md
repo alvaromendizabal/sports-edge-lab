@@ -1,5 +1,8 @@
 # December 7 NBA pregame snapshots
 
+- [01:03 UTC · current provider board, both windows and 135-slot slate](0103z-odds-api/upcoming.md) · [Source receipt](0103z-odds-api/source.json)
+- [00:59 UTC · six provider picks issued before 01:00 tip](0059z-odds-api/issue.json) · [GitHub push clock](0059z-odds-api/source.json)
+
 | Issue | December 7–14 | December 14–20 |
 |---|---|---|
 | 20:13 UTC publication | [Fixtures](2013z/upcoming.csv) · [Markets](2013z/upcoming-markets.csv) | [Fixtures](2013z/following-week.csv) · [Markets](2013z/following-week-markets.csv) |

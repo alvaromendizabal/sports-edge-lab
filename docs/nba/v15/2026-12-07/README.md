@@ -1,10 +1,8 @@
 # NBA validation and picks · December 7, 2026
 
-The complete eight-day slate contains **45 fixtures and 135 market slots**. The **4:31:06 p.m. Pacific** edition publishes 30 current native picks across 43 fixtures still before scheduled tip. Miami–Indiana and Charlotte–Toronto retain six genuinely public pregame originals. The other 99 slots give the specific missing inputs. The live board includes native quote and computation times for every side. [Complete 45-game slate](full-eight-day-slate.csv) · [Picks for 43 remaining fixtures](upcoming.md) · [Six frozen originals](started-game-originals.md) · [Following 55 fixtures](following-week.md)
+The **5:03:03 p.m. Pacific** board covers all **45 official fixtures and 135 market slots** for December 7–14. Across 41 games still ahead at issue, The Odds API’s Kalshi feed supplied **6 latest-priced picks**. Another **18 winner picks** retain the previously published price and time. The other **99 slots** give the specific missing inputs. Four games that reached tip retain **12 public pregame originals**. [Complete slate](full-eight-day-slate.csv) · [Current prices and gaps](upcoming.md) · [Frozen originals](started-game-originals.md) · [Provider receipt](pregame-history/0103z-odds-api/source.json)
 
-[Current owner scorecard](owner-scorecard.md) · [Every completed game](all-games.md) · [Current owner run archive](../owner-runs/README.md) · [Qualified launch command](#owner-release-and-progress)
-
-GitHub published the new board on main at **00:41:07 UTC on December 8**. Individual quote and issue times appear on each market row. The six frozen sides were already public at 23:54:26 UTC on December 7. [Publication clocks and original commits](pregame-history/0031z/github-publication.json)
+[Current owner scorecard](owner-scorecard.md) · [Every completed game](all-games.md) · [Owner release and progress](#owner-release-and-progress)
 
 ## Corrected full-season results at exact T−15
 
