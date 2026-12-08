@@ -52,3 +52,5 @@ The owner repriced the saved NBA forecasts, reviewed 5,808 archived model ledger
 The feature inventory names seven families needing additional NBA inputs or qualification. Those include possession and free-throw reconciliation, availability and minutes, five-player stints, and historical event clocks. The donor table documents register entries through 117 and identifies the methods with actual NBA receiver grades.
 
 [Registered receiving methods and donor coverage](market-receivers.md) · [99 new or recovered receiving scorecards](market-receiver-scorecards.csv) · [Specific feature inputs](feature-input-gaps.csv)
+
+[74 receiving scorecards, the independent payout audit and the NBA applicability of the FBS weather result](postfreeze-340.md)
