@@ -1,0 +1,12 @@
+{
+  "registration": "290073a0123bbd1d5cc7cef2293c72025a158ed1",
+  "scorecards": 24,
+  "contract_calls": 2312,
+  "weekly_freezes": 156,
+  "outputs": {
+    "weekly-stack-scores.csv": "bdff45d71908c97d342ad0da8a5856f56910ef4c3c02a35888de891aef610f3e",
+    "weekly-stack-held.csv": "ec71df950eefb2ae56a621b9d639c438011fdf8af13eccd020d339061bb9ff19",
+    "weekly-stack-freezes.csv": "1d159b27bd5cc84d5660f15b1034122084a1376c9ddc643e95b9ac2cc0a33f51"
+  },
+  "exposure": "Weekly held validation; selection-exposed study with no forward issue"
+}

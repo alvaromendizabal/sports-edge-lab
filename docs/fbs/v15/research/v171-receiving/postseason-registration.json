@@ -1,0 +1,9 @@
+{
+  "id": "FBS_V171_NCAA_PAIRED_POSTSEASON_ADDENDUM",
+  "parent": "FBS_V171_NFL_MENU_RATINGS_TIME_R1",
+  "source_commit": "4c6d8ddbde4fc7e52f1e1315738a393d5262766f",
+  "source_path": "docs/ncaa/v15/research/2026-12-07-late/receiver.py",
+  "note": "Final source comparison found the signed NCAA paired postseason construction differs from the retained NFL postseason test. Freeze this distinct receiving test before opening new paired postseason outputs.",
+  "policies": "Grade four-history mean, four-history within-team paired empirical offense/defense, attack-only, defense-only, two-history paired empirical, and the four-history paired distribution blended 50/50 with normalized Kalshi probability. For each home/away score-vector pair use (home points scored + away points conceded)/2, (away scored + home conceded)/2. Winner condition on untied simulations; tied winner probability uses market, binary even probabilities take NO. Retain all direct/fallback counts. Replay the three paired residual policies from V170 using NCAA winner-tie-to-control convention.",
+  "timing": "Original hash-checked prior FBS playoff/bowl scores frozen before Monday Pacific. Causal last-ten paired residuals use only previously score-confirmed and native-settled records after 48 hours. All signed 2025/26 comparison rows. Record the regular-season-only subset separately for the two prior-tournament-to-regular-season ledger entries. No model promotions or independent issues."
+}
