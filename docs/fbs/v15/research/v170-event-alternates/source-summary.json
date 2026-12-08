@@ -1,0 +1,33 @@
+{
+  "bookmaker": "kalshi",
+  "changed_combined_targets": 0,
+  "credits": 0,
+  "fixture_markets": 407,
+  "fixtures": 271,
+  "initial_minutes_before_cutoff": [
+    0,
+    5,
+    15,
+    30,
+    60,
+    360
+  ],
+  "market_gaps": {
+    "spread": 271,
+    "total": 136
+  },
+  "markets": "only missing event-level standard and alternate families, joined per game",
+  "new": 1614,
+  "paired_contracts_recovered": 0,
+  "production_sha256": "8e9e0ed301d1c4bbfce6bf40a8a796ade07754a125359b8041548ff8dfd52ee6",
+  "proof_scope": "Six event-specific snapshots per fixture. Intervening unsampled timestamps remain open. Each event request queried all and only the missing market families.",
+  "request_count": 1626,
+  "return_status": {
+    "200": 1626
+  },
+  "reused": 12,
+  "source_receipts_unique_hashes": 1626,
+  "source_rows_with_any_eligible_kalshi_offer": 0,
+  "source_sha256": "def151be527b675041ae7c601617099f87775e54d107d39f976e33f76cc79f90",
+  "supplemental_five_minute_fill_requests": 0
+}

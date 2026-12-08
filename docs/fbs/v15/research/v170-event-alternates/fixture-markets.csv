@@ -1,0 +1,408 @@
+away,cutoff_utc,event_id,final_request_disposition,game_id,home,kind,latest_selected_quote_utc,latest_selected_snapshot_utc,recovered_ticker,requests,selection_count
+East Carolina,2026-09-05T15:45:00+00:00,b10ebab18213ecdc575885bfa874b98d,No Kalshi outcomes in latest requested provider snapshot,401856634,Alabama,spread,,,,6,0
+North Alabama,2026-09-05T20:00:00+00:00,244ad71a1e9f6afa8001cc674aec1558,No Kalshi outcomes in latest requested provider snapshot,401856635,Arkansas,spread,,,,6,0
+Florida Atlantic,2026-09-05T23:30:00+00:00,247137e181f9ff51165c0283d6d56987,No Kalshi outcomes in latest requested provider snapshot,401856637,Florida,spread,,,,6,0
+Tennessee State,2026-09-05T18:45:00+00:00,6a210786327aaa1d1d7565f7b119f094,No Kalshi outcomes in latest requested provider snapshot,401856658,Georgia,spread,,,,6,0
+Tennessee State,2026-09-05T18:45:00+00:00,6a210786327aaa1d1d7565f7b119f094,No Kalshi outcomes in latest requested provider snapshot,401856658,Georgia,total,,,,6,0
+Youngstown State,2026-09-05T16:45:00+00:00,6ba4c2cb4e23d19069d00b47716c95c9,No Kalshi outcomes in latest requested provider snapshot,401856659,Kentucky,spread,,,,6,0
+Youngstown State,2026-09-05T16:45:00+00:00,6ba4c2cb4e23d19069d00b47716c95c9,No Kalshi outcomes in latest requested provider snapshot,401856659,Kentucky,total,,,,6,0
+UL Monroe,2026-09-05T23:15:00+00:00,61a35dab6017f6f7de74fab10707197c,No Kalshi outcomes in latest requested provider snapshot,401856662,Mississippi State,spread,,,,6,0
+Arkansas-Pine Bluff,2026-09-03T23:45:00+00:00,64cf9eedef7f4c7a764860a59f3c4329,No Kalshi outcomes in latest requested provider snapshot,401856663,Missouri,spread,,,,6,0
+UTEP,2026-09-04T23:45:00+00:00,7356f9bad07c48fc6b78f52e38c85c11,No Kalshi outcomes in latest requested provider snapshot,401856664,Oklahoma,spread,,,,6,0
+Kent State,2026-09-05T16:30:00+00:00,994c7280c9e8dcb041c260eb2c767d4d,No Kalshi outcomes in latest requested provider snapshot,401856665,South Carolina,spread,,,,6,0
+Kent State,2026-09-05T16:30:00+00:00,994c7280c9e8dcb041c260eb2c767d4d,No Kalshi outcomes in latest requested provider snapshot,401856665,South Carolina,total,,,,6,0
+Furman,2026-09-05T19:15:00+00:00,c87470467f02dc3279d33b69db9bae63,No Kalshi outcomes in latest requested provider snapshot,401856666,Tennessee,spread,,,,6,0
+Texas State,2026-09-05T19:15:00+00:00,932e0ced2b1a1ae5694574642bb186ae,No Kalshi outcomes in latest requested provider snapshot,401856667,Texas,spread,,,,6,0
+Texas State,2026-09-05T19:15:00+00:00,932e0ced2b1a1ae5694574642bb186ae,No Kalshi outcomes in latest requested provider snapshot,401856667,Texas,total,,,,6,0
+Missouri State,2026-09-05T22:45:00+00:00,19db717a66097e6d3fb887ae8cf3aaae,No Kalshi outcomes in latest requested provider snapshot,401856668,Texas A&M,spread,,,,6,0
+Missouri State,2026-09-05T22:45:00+00:00,19db717a66097e6d3fb887ae8cf3aaae,No Kalshi outcomes in latest requested provider snapshot,401856668,Texas A&M,total,,,,6,0
+Austin Peay,2026-09-05T22:45:00+00:00,d7c91dabe6e413cca1b7d0d6d8dc7a15,No Kalshi outcomes in latest requested provider snapshot,401856669,Vanderbilt,spread,,,,6,0
+Southern Miss,2026-09-12T23:30:00+00:00,0a6b6423d89be9817a0c8cd830e8cc0d,No Kalshi outcomes in latest requested provider snapshot,401856671,Auburn,spread,,,,6,0
+Campbell,2026-09-12T21:15:00+00:00,7365ef8b298cbbef18e7d367fc33d0da,No Kalshi outcomes in latest requested provider snapshot,401856672,Florida,spread,,,,6,0
+Western Kentucky,2026-09-12T16:30:00+00:00,43ee6255542faa05e9b9853cb1c6289e,No Kalshi outcomes in latest requested provider snapshot,401856673,Georgia,spread,,,,6,0
+Charlotte,2026-09-12T23:30:00+00:00,964916986927738c0d73842de1dd51bd,No Kalshi outcomes in latest requested provider snapshot,401856676,Ole Miss,spread,,,,6,0
+Towson,2026-09-12T22:45:00+00:00,bb92c7cb2dc05cd3f9a68f5b5d468549,No Kalshi outcomes in latest requested provider snapshot,401856680,South Carolina,spread,,,,6,0
+Ohio State,2026-09-12T23:15:00+00:00,08c34029ecc85b4a6d519f90f9082e56,No Kalshi outcomes in latest requested provider snapshot,401856682,Texas,spread,,,,6,0
+Ohio State,2026-09-12T23:15:00+00:00,08c34029ecc85b4a6d519f90f9082e56,No Kalshi outcomes in latest requested provider snapshot,401856682,Texas,total,,,,6,0
+Arizona State,2026-09-12T15:45:00+00:00,cad3845e3f9f9e746c4bbf45487eed02,No Kalshi outcomes in latest requested provider snapshot,401856683,Texas A&M,spread,,,,6,0
+Arizona State,2026-09-12T15:45:00+00:00,cad3845e3f9f9e746c4bbf45487eed02,No Kalshi outcomes in latest requested provider snapshot,401856683,Texas A&M,total,,,,6,0
+Delaware,2026-09-12T20:00:00+00:00,04d0c72553f17ebc22509fb1b5926600,No Kalshi outcomes in latest requested provider snapshot,401856684,Vanderbilt,spread,,,,6,0
+Florida State,2026-09-19T19:15:00+00:00,a85cea77fbd44d9135461815777f6a9c,No Kalshi outcomes in latest requested provider snapshot,401856685,Alabama,spread,,,,6,0
+Florida State,2026-09-19T19:15:00+00:00,a85cea77fbd44d9135461815777f6a9c,No Kalshi outcomes in latest requested provider snapshot,401856685,Alabama,total,,,,6,0
+Georgia,2026-09-19T15:45:00+00:00,01e9c4d460a55375a75d025e2b1ddbf5,No Kalshi outcomes in latest requested provider snapshot,401856686,Arkansas,spread,,,,6,0
+Troy,2026-09-19T22:45:00+00:00,69164d1b806f25a76cdb6268e19d4365,No Kalshi outcomes in latest requested provider snapshot,401856689,Missouri,spread,,,,6,0
+Kennesaw State,2026-09-19T23:30:00+00:00,cc6953f45fe5acfc853fdf5e5e28a0e7,No Kalshi outcomes in latest requested provider snapshot,401856692,Tennessee,spread,,,,6,0
+Kennesaw State,2026-09-19T23:30:00+00:00,cc6953f45fe5acfc853fdf5e5e28a0e7,No Kalshi outcomes in latest requested provider snapshot,401856692,Tennessee,total,,,,6,0
+UTSA,2026-09-19T23:45:00+00:00,6059b05ef23d08d9033bd7b5fe38e5d0,No Kalshi outcomes in latest requested provider snapshot,401856693,Texas,spread,,,,6,0
+NC State,2026-09-19T16:30:00+00:00,2e9835b129f8b8055d4a24f736547363,No Kalshi outcomes in latest requested provider snapshot,401856695,Vanderbilt,spread,,,,6,0
+NC State,2026-09-19T16:30:00+00:00,2e9835b129f8b8055d4a24f736547363,No Kalshi outcomes in latest requested provider snapshot,401856695,Vanderbilt,total,,,,6,0
+Vanderbilt,2026-10-03T16:30:00+00:00,46e1be6476ed577d1b5194b46b27c643,No Kalshi outcomes in latest requested provider snapshot,401856705,Georgia,spread,,,,6,0
+McNeese,2026-10-03T23:30:00+00:00,833bd3a9f5a0da5b303a6a4304e2c6a3,No Kalshi outcomes in latest requested provider snapshot,401856706,LSU,spread,,,,6,0
+The Citadel,2026-10-17T16:45:00+00:00,8ce4565fe6dda2fbac6a893844519dcf,No Kalshi outcomes in latest requested provider snapshot,401856725,Texas A&M,spread,,,,6,0
+Chattanooga,2026-11-21T18:45:00+00:00,f45e59db6a335d4ffd3741f83a45327a,No Kalshi outcomes in latest requested provider snapshot,401856746,Alabama,spread,,,,6,0
+Samford,2026-11-21T20:15:00+00:00,89cbfaa2179c40fb894d2460061bce34,No Kalshi outcomes in latest requested provider snapshot,401856747,Auburn,spread,,,,6,0
+Wofford,2026-11-21T16:45:00+00:00,79d5d7992b8c0600feda74e2225553fe,No Kalshi outcomes in latest requested provider snapshot,401856749,Ole Miss,spread,,,,6,0
+Tennessee Tech,2026-11-21T17:45:00+00:00,e4bb95111547a00a8c70a0459ffbd861,No Kalshi outcomes in latest requested provider snapshot,401856750,Mississippi State,spread,,,,6,0
+Arkansas,2026-11-21T20:15:00+00:00,c3b7f980521e9fb576ce8dbd49a9f7de,No Kalshi outcomes in latest requested provider snapshot,401856755,Texas,spread,,,,6,0
+Georgia Tech,2026-11-28T20:15:00+00:00,483beae9e865229fff02f961536b181e,No Kalshi outcomes in latest requested provider snapshot,401856760,Georgia,spread,,,,6,0
+Bethune-Cookman,2026-09-03T22:45:00+00:00,d9f49d1967af91e2aade42979e8c65c8,No Kalshi outcomes in latest requested provider snapshot,401856767,UCF,spread,,,,6,0
+Idaho,2026-09-04T00:45:00+00:00,86e3c86de584357bb263fa4ae819ed30,No Kalshi outcomes in latest requested provider snapshot,401856768,Utah,spread,,,,6,0
+Long Island University,2026-09-04T23:45:00+00:00,604ae01f960f7be32aeb554f733be590,No Kalshi outcomes in latest requested provider snapshot,401856769,Kansas,spread,,,,6,0
+Abilene Christian,2026-09-05T22:45:00+00:00,0c4c84793ee16b40df982640f76a4d9b,No Kalshi outcomes in latest requested provider snapshot,401856770,Texas Tech,spread,,,,6,0
+Nicholls,2026-09-05T22:45:00+00:00,b4077e17d5393758cd18778ca067bd0a,No Kalshi outcomes in latest requested provider snapshot,401856771,Kansas State,spread,,,,6,0
+Nicholls,2026-09-05T22:45:00+00:00,b4077e17d5393758cd18778ca067bd0a,No Kalshi outcomes in latest requested provider snapshot,401856771,Kansas State,total,,,,6,0
+Oklahoma State,2026-09-05T19:30:00+00:00,2da3627714934ad966d548980bb69658,No Kalshi outcomes in latest requested provider snapshot,401856772,Tulsa,spread,,,,6,0
+Oklahoma State,2026-09-05T19:30:00+00:00,2da3627714934ad966d548980bb69658,No Kalshi outcomes in latest requested provider snapshot,401856772,Tulsa,total,,,,6,0
+Northern Arizona,2026-09-06T01:15:00+00:00,020f07f6edd4f49bb1db1eab439f57dd,No Kalshi outcomes in latest requested provider snapshot,401856773,Arizona,spread,,,,6,0
+Morgan State,2026-09-06T01:45:00+00:00,4239b7c310247c5b1c1a5e975fc6d53f,No Kalshi outcomes in latest requested provider snapshot,401856774,Arizona State,spread,,,,6,0
+Morgan State,2026-09-06T01:45:00+00:00,4239b7c310247c5b1c1a5e975fc6d53f,No Kalshi outcomes in latest requested provider snapshot,401856774,Arizona State,total,,,,6,0
+Utah Tech,2026-09-05T23:45:00+00:00,6fda1c04dbc63f6c24f795f05e32d11b,No Kalshi outcomes in latest requested provider snapshot,401856775,BYU,spread,,,,6,0
+Oregon State,2026-09-05T15:45:00+00:00,4289d82f1cd4747962ff68c9098c6dcc,No Kalshi outcomes in latest requested provider snapshot,401856778,Houston,spread,,,,6,0
+Oregon State,2026-09-05T15:45:00+00:00,4289d82f1cd4747962ff68c9098c6dcc,No Kalshi outcomes in latest requested provider snapshot,401856778,Houston,total,,,,6,0
+Southeast Missouri State,2026-09-05T16:45:00+00:00,0e7a154b072a69dce76b6403f608b476,No Kalshi outcomes in latest requested provider snapshot,401856779,Iowa State,spread,,,,6,0
+Southeast Missouri State,2026-09-05T16:45:00+00:00,0e7a154b072a69dce76b6403f608b476,No Kalshi outcomes in latest requested provider snapshot,401856779,Iowa State,total,,,,6,0
+Coastal Carolina,2026-09-05T15:45:00+00:00,185883640e8f90f283915ddadb0230a3,No Kalshi outcomes in latest requested provider snapshot,401856780,West Virginia,spread,,,,6,0
+Washington State,2026-09-12T15:45:00+00:00,3b3054849b678fcfa0b6a5a9994557bf,No Kalshi outcomes in latest requested provider snapshot,401856781,Kansas State,spread,,,,6,0
+Washington State,2026-09-12T15:45:00+00:00,3b3054849b678fcfa0b6a5a9994557bf,No Kalshi outcomes in latest requested provider snapshot,401856781,Kansas State,total,,,,6,0
+Oregon,2026-09-12T15:45:00+00:00,d652c7bc0594f13ef0a2a04e31ef5666,No Kalshi outcomes in latest requested provider snapshot,401856782,Oklahoma State,spread,,,,6,0
+Oregon,2026-09-12T15:45:00+00:00,d652c7bc0594f13ef0a2a04e31ef5666,No Kalshi outcomes in latest requested provider snapshot,401856782,Oklahoma State,total,,,,6,0
+Texas Tech,2026-09-12T23:15:00+00:00,f0d4ea035d6edfabda0c2b298c7d42d2,No Kalshi outcomes in latest requested provider snapshot,401856783,Oregon State,spread,,,,6,0
+Texas Tech,2026-09-12T23:15:00+00:00,f0d4ea035d6edfabda0c2b298c7d42d2,No Kalshi outcomes in latest requested provider snapshot,401856783,Oregon State,total,,,,6,0
+Prairie View A&M,2026-09-12T23:45:00+00:00,e504ddd061f2cf04d44baab9917e6a89,No Kalshi outcomes in latest requested provider snapshot,401856784,Baylor,spread,,,,6,0
+Weber State,2026-09-12T19:15:00+00:00,f33d69b70bdc14e4182a474c2cc29419,No Kalshi outcomes in latest requested provider snapshot,401856785,Colorado,spread,,,,6,0
+Weber State,2026-09-12T19:15:00+00:00,f33d69b70bdc14e4182a474c2cc29419,No Kalshi outcomes in latest requested provider snapshot,401856785,Colorado,total,,,,6,0
+Western Carolina,2026-09-12T22:45:00+00:00,3f05bfa200e747e1c2702776c675b7f9,No Kalshi outcomes in latest requested provider snapshot,401856786,Cincinnati,spread,,,,6,0
+Southern,2026-09-12T22:45:00+00:00,a0f7a9ba7824f73795a26ad4429c2b62,No Kalshi outcomes in latest requested provider snapshot,401856787,Houston,spread,,,,6,0
+Iowa State,2026-09-12T23:21:00+00:00,0633819fa9e60ac71609cd40e1596b1b,No Kalshi outcomes in latest requested provider snapshot,401856788,Iowa,spread,,,,6,0
+Iowa State,2026-09-12T23:21:00+00:00,0633819fa9e60ac71609cd40e1596b1b,No Kalshi outcomes in latest requested provider snapshot,401856788,Iowa,total,,,,6,0
+Grambling,2026-09-12T23:45:00+00:00,9b246ebb525b38decbb86a8e6f23c76f,No Kalshi outcomes in latest requested provider snapshot,401856789,TCU,spread,,,,6,0
+Grambling,2026-09-12T23:45:00+00:00,9b246ebb525b38decbb86a8e6f23c76f,No Kalshi outcomes in latest requested provider snapshot,401856789,TCU,total,,,,6,0
+UT Martin,2026-09-12T16:45:00+00:00,c3281cee9975bf6d8ed8106826279caf,No Kalshi outcomes in latest requested provider snapshot,401856791,West Virginia,spread,,,,6,0
+UT Martin,2026-09-12T16:45:00+00:00,c3281cee9975bf6d8ed8106826279caf,No Kalshi outcomes in latest requested provider snapshot,401856791,West Virginia,total,,,,6,0
+Tulane,2026-09-19T15:45:00+00:00,72215c37435df22c87999aa675c675ca,No Kalshi outcomes in latest requested provider snapshot,401856792,Kansas State,spread,,,,6,0
+Tulane,2026-09-19T15:45:00+00:00,72215c37435df22c87999aa675c675ca,No Kalshi outcomes in latest requested provider snapshot,401856792,Kansas State,total,,,,6,0
+Northern Illinois,2026-09-20T02:15:00+00:00,93de8127b5d37170dff2b88deca0b95e,No Kalshi outcomes in latest requested provider snapshot,401856793,Arizona,spread,,,,6,0
+BYU,2026-09-19T23:15:00+00:00,d3b7a8be0f6c9e50f7afd4005990228b,No Kalshi outcomes in latest requested provider snapshot,401856795,Colorado State,spread,,,,6,0
+BYU,2026-09-19T23:15:00+00:00,d3b7a8be0f6c9e50f7afd4005990228b,No Kalshi outcomes in latest requested provider snapshot,401856795,Colorado State,total,,,,6,0
+Bowling Green,2026-09-19T15:45:00+00:00,9a69dbd474c6181a4c51f397b9b25d38,No Kalshi outcomes in latest requested provider snapshot,401856798,Iowa State,spread,,,,6,0
+Bowling Green,2026-09-19T15:45:00+00:00,9a69dbd474c6181a4c51f397b9b25d38,No Kalshi outcomes in latest requested provider snapshot,401856798,Iowa State,total,,,,6,0
+Arkansas State,2026-09-19T23:45:00+00:00,a64b980a572375c0cc1adba3c3fc2811,No Kalshi outcomes in latest requested provider snapshot,401856799,TCU,spread,,,,6,0
+Arkansas State,2026-09-19T23:45:00+00:00,a64b980a572375c0cc1adba3c3fc2811,No Kalshi outcomes in latest requested provider snapshot,401856799,TCU,total,,,,6,0
+Georgia State,2026-09-19T22:45:00+00:00,4a9e833f32775e201ee648c51840df85,No Kalshi outcomes in latest requested provider snapshot,401856800,UCF,spread,,,,6,0
+Georgia State,2026-09-19T22:45:00+00:00,4a9e833f32775e201ee648c51840df85,No Kalshi outcomes in latest requested provider snapshot,401856800,UCF,total,,,,6,0
+Utah State,2026-09-19T19:15:00+00:00,9a94b95365b9c78fbfb612ce4c859eda,No Kalshi outcomes in latest requested provider snapshot,401856801,Utah,spread,,,,6,0
+Utah State,2026-09-19T19:15:00+00:00,9a94b95365b9c78fbfb612ce4c859eda,No Kalshi outcomes in latest requested provider snapshot,401856801,Utah,total,,,,6,0
+Murray State,2026-09-19T22:45:00+00:00,6c41bd5edc806bb66ae3038c8bfa3df0,No Kalshi outcomes in latest requested provider snapshot,401856803,Oklahoma State,spread,,,,6,0
+Murray State,2026-09-19T22:45:00+00:00,6c41bd5edc806bb66ae3038c8bfa3df0,No Kalshi outcomes in latest requested provider snapshot,401856803,Oklahoma State,total,,,,6,0
+Arizona,2026-09-26T23:15:00+00:00,b8ee197b0b6ebb070f0f4b4a94a31bae,No Kalshi outcomes in latest requested provider snapshot,401856804,Washington State,spread,,,,6,0
+Arizona,2026-09-26T23:15:00+00:00,b8ee197b0b6ebb070f0f4b4a94a31bae,No Kalshi outcomes in latest requested provider snapshot,401856804,Washington State,total,,,,6,0
+Sam Houston,2026-09-26T15:45:00+00:00,5c60d6ce348eae3327bc83534dd7522b,No Kalshi outcomes in latest requested provider snapshot,401856805,Texas Tech,spread,,,,6,0
+Arizona State,2026-09-19T15:45:00+00:00,a317e3ffe5919c8bff3b9b303054f1b3,No Kalshi outcomes in latest requested provider snapshot,401856812,Kansas,spread,,,,6,0
+Arizona State,2026-09-19T15:45:00+00:00,a317e3ffe5919c8bff3b9b303054f1b3,No Kalshi outcomes in latest requested provider snapshot,401856812,Kansas,total,,,,6,0
+Kansas State,2026-09-26T22:45:00+00:00,058628758b85b178ffc5fa09416f3991,No Kalshi outcomes in latest requested provider snapshot,401856814,Cincinnati,spread,,,,6,0
+Kansas State,2026-09-26T22:45:00+00:00,058628758b85b178ffc5fa09416f3991,No Kalshi outcomes in latest requested provider snapshot,401856814,Cincinnati,total,,,,6,0
+Utah,2026-09-26T19:15:00+00:00,0dcea769daace0b6c76434589c639b11,No Kalshi outcomes in latest requested provider snapshot,401856816,Iowa State,spread,,,,6,0
+Utah,2026-09-26T19:15:00+00:00,0dcea769daace0b6c76434589c639b11,No Kalshi outcomes in latest requested provider snapshot,401856816,Iowa State,total,,,,6,0
+Oklahoma State,2026-09-26T22:45:00+00:00,6c95114d806556a04a0d719e62c042d7,No Kalshi outcomes in latest requested provider snapshot,401856881,West Virginia,spread,,,,6,0
+Oklahoma State,2026-09-26T22:45:00+00:00,6c95114d806556a04a0d719e62c042d7,No Kalshi outcomes in latest requested provider snapshot,401856881,West Virginia,total,,,,6,0
+NC State,2026-08-29T19:15:00+00:00,123a238486098cc9e8f71fea0cf4e7b0,No Kalshi outcomes in latest requested provider snapshot,401858202,Virginia,spread,,,,6,0
+NC State,2026-08-29T19:15:00+00:00,123a238486098cc9e8f71fea0cf4e7b0,No Kalshi outcomes in latest requested provider snapshot,401858202,Virginia,total,,,,6,0
+Akron,2026-09-03T22:45:00+00:00,f089e3d943a34a9c4fe1808568b96529,No Kalshi outcomes in latest requested provider snapshot,401858204,Wake Forest,spread,,,,6,0
+Miami,2026-09-05T00:45:00+00:00,5f92cc707afed4249e1e935dbbeacb5e,No Kalshi outcomes in latest requested provider snapshot,401858206,Stanford,spread,,,,6,0
+New Hampshire,2026-09-05T15:45:00+00:00,f7c217b83839dba1c4df08e372851916,No Kalshi outcomes in latest requested provider snapshot,401858208,Syracuse,spread,,,,6,0
+VMI,2026-09-05T23:15:00+00:00,516f500b559017bc6c6f127259da99f1,No Kalshi outcomes in latest requested provider snapshot,401858211,Virginia Tech,spread,,,,6,0
+SMU,2026-09-07T23:15:00+00:00,a570687d47661da4982cfd885cdb4a44,No Kalshi outcomes in latest requested provider snapshot,401858212,Florida State,spread,,,,6,0
+SMU,2026-09-07T23:15:00+00:00,a570687d47661da4982cfd885cdb4a44,No Kalshi outcomes in latest requested provider snapshot,401858212,Florida State,total,,,,6,0
+Florida A&M,2026-09-10T23:45:00+00:00,18dec56516beb8daed598bc5c7a6872d,No Kalshi outcomes in latest requested provider snapshot,401858213,Miami,spread,,,,6,0
+Villanova,2026-09-11T22:45:00+00:00,340ecb016288a69dfc2227500f14bc46,No Kalshi outcomes in latest requested provider snapshot,401858215,Louisville,spread,,,,6,0
+East Tennessee State,2026-09-12T15:45:00+00:00,287a959c0717526161988214cb4e01ce,No Kalshi outcomes in latest requested provider snapshot,401858218,North Carolina,spread,,,,6,0
+East Tennessee State,2026-09-12T15:45:00+00:00,287a959c0717526161988214cb4e01ce,No Kalshi outcomes in latest requested provider snapshot,401858218,North Carolina,total,,,,6,0
+Georgia Southern,2026-09-12T23:15:00+00:00,a8283159aa27932e7a640f6158b2ca98,No Kalshi outcomes in latest requested provider snapshot,401858219,Clemson,spread,,,,6,0
+Norfolk State,2026-09-11T22:45:00+00:00,d70ad98172b9cd2090eb75ff32866e04,No Kalshi outcomes in latest requested provider snapshot,401858220,Virginia,spread,,,,6,0
+Norfolk State,2026-09-11T22:45:00+00:00,d70ad98172b9cd2090eb75ff32866e04,No Kalshi outcomes in latest requested provider snapshot,401858220,Virginia,total,,,,6,0
+Richmond,2026-09-11T22:45:00+00:00,b008dac7f2b726219adf07d9857e2c66,No Kalshi outcomes in latest requested provider snapshot,401858222,NC State,spread,,,,6,0
+Richmond,2026-09-11T22:45:00+00:00,b008dac7f2b726219adf07d9857e2c66,No Kalshi outcomes in latest requested provider snapshot,401858222,NC State,total,,,,6,0
+UC Davis,2026-09-12T19:45:00+00:00,e00feee7bbead345df02792e1dc79972,No Kalshi outcomes in latest requested provider snapshot,401858223,SMU,spread,,,,6,0
+Maine,2026-09-19T17:45:00+00:00,08a2eb7afbd58ee7a8fb47bb4142eded,No Kalshi outcomes in latest requested provider snapshot,401858227,Boston College,spread,,,,6,0
+Mercer,2026-09-19T15:45:00+00:00,3514404f321e9cf55f11222c8e36233b,No Kalshi outcomes in latest requested provider snapshot,401858228,Georgia Tech,spread,,,,6,0
+Wagner,2026-09-19T19:15:00+00:00,da8ba06d8ff130fdd0e8944b7a1ddff5,No Kalshi outcomes in latest requested provider snapshot,401858233,California,spread,,,,6,0
+Bucknell,2026-09-26T15:45:00+00:00,0224670d32f98caf247dd7d7ffaa6ee6,No Kalshi outcomes in latest requested provider snapshot,401858236,Pittsburgh,spread,,,,6,0
+Central Arkansas,2026-09-26T18:45:00+00:00,752cd9cc9331543601fd37f21b8c7430,No Kalshi outcomes in latest requested provider snapshot,401858237,Florida State,spread,,,,6,0
+Central Arkansas,2026-09-26T18:45:00+00:00,752cd9cc9331543601fd37f21b8c7430,No Kalshi outcomes in latest requested provider snapshot,401858237,Florida State,total,,,,6,0
+Central Michigan,2026-09-26T22:15:00+00:00,1f0c9cd1941cbfe5c5ca28fa42e387d8,No Kalshi outcomes in latest requested provider snapshot,401858238,Miami,spread,,,,6,0
+Delaware,2026-09-26T21:45:00+00:00,ce4578738432ad6327f4e3a4909ddcb5,No Kalshi outcomes in latest requested provider snapshot,401858239,Virginia,spread,,,,6,0
+Missouri State,2026-09-27T00:45:00+00:00,4d76388c84fc859e6bae8ff267266872,No Kalshi outcomes in latest requested provider snapshot,401858241,SMU,spread,,,,6,0
+Missouri State,2026-09-27T00:45:00+00:00,4d76388c84fc859e6bae8ff267266872,No Kalshi outcomes in latest requested provider snapshot,401858241,SMU,total,,,,6,0
+William & Mary,2026-09-26T19:15:00+00:00,e7aa82b55e371e67938eb4c52562f155,No Kalshi outcomes in latest requested provider snapshot,401858244,Duke,spread,,,,6,0
+Notre Dame,2026-10-03T15:45:00+00:00,2b8db5053d533b488c0d76f49382d219,No Kalshi outcomes in latest requested provider snapshot,401858250,North Carolina,spread,,,,6,0
+Stanford,2026-10-10T19:15:00+00:00,496f20b5a45e727fdc2d07915ab0f865,No Kalshi outcomes in latest requested provider snapshot,401858257,Notre Dame,spread,,,,6,0
+Charleston Southern,2026-10-17T15:45:00+00:00,bdcdf3154bdeea4c2920375945d3f010,No Kalshi outcomes in latest requested provider snapshot,401858261,Clemson,spread,,,,6,0
+Elon,2026-10-17T23:15:00+00:00,c4c9cbe2a4507d3f1235f7ca9e424a19,No Kalshi outcomes in latest requested provider snapshot,401858262,Stanford,spread,,,,6,0
+Florida State,2026-10-17T22:45:00+00:00,33f259d8951535f271a8df5c790a832e,No Kalshi outcomes in latest requested provider snapshot,401858263,Miami,spread,,,,6,0
+Pittsburgh,2026-10-24T15:45:00+00:00,2d125f14eca5c6eb1417f126cafde7c0,No Kalshi outcomes in latest requested provider snapshot,401858274,Miami,spread,,,,6,0
+Merrimack,2026-11-07T20:15:00+00:00,db87d6d1c7367ec043155f226c12ebbc,No Kalshi outcomes in latest requested provider snapshot,401858290,Wake Forest,spread,,,,6,0
+Boston College,2026-11-14T20:15:00+00:00,1daaf8ba9d71d56b9657b450f3df7861,No Kalshi outcomes in latest requested provider snapshot,401858294,Notre Dame,spread,,,,6,0
+Wake Forest,2026-11-21T16:45:00+00:00,ffbcf81433c3067468208b6d5b91aa83,No Kalshi outcomes in latest requested provider snapshot,401858310,Georgia Tech,spread,,,,6,0
+Boston College,2026-11-28T16:45:00+00:00,f670302d6ba6369545091e20bac24107,No Kalshi outcomes in latest requested provider snapshot,401858311,Miami,spread,,,,6,0
+Eastern Illinois,2026-09-03T23:45:00+00:00,e746bf44bc7bb95a7686770723882d70,No Kalshi outcomes in latest requested provider snapshot,401858422,Minnesota,spread,,,,6,0
+Massachusetts,2026-09-03T21:45:00+00:00,e564afb0a5ab84ab43befa56bdb90522,No Kalshi outcomes in latest requested provider snapshot,401858423,Rutgers,spread,,,,6,0
+UAB,2026-09-04T00:45:00+00:00,1697069330d0343bdf7930ac0b0c3863,No Kalshi outcomes in latest requested provider snapshot,401858424,Illinois,spread,,,,6,0
+North Texas,2026-09-05T15:45:00+00:00,e599d006aed0025ea9182d6763be6fd7,No Kalshi outcomes in latest requested provider snapshot,401858425,Indiana,spread,,,,6,0
+Northern Illinois,2026-09-05T20:00:00+00:00,261e6183f68405cd431bbdbd0c31eefa,No Kalshi outcomes in latest requested provider snapshot,401858426,Iowa,spread,,,,6,0
+Hampton,2026-09-05T23:45:00+00:00,c0467c7438f70a7ccf0c5a0a0b95a4f9,No Kalshi outcomes in latest requested provider snapshot,401858427,Maryland,spread,,,,6,0
+Western Michigan,2026-09-05T23:15:00+00:00,965fa47588c773e6753d409fc1020dec,No Kalshi outcomes in latest requested provider snapshot,401858428,Michigan,spread,,,,6,0
+Toledo,2026-09-04T23:45:00+00:00,05c2e060c97c538faeee8237a0bd60f0,No Kalshi outcomes in latest requested provider snapshot,401858429,Michigan State,spread,,,,6,0
+Toledo,2026-09-04T23:45:00+00:00,05c2e060c97c538faeee8237a0bd60f0,No Kalshi outcomes in latest requested provider snapshot,401858429,Michigan State,total,,,,6,0
+Ohio,2026-09-05T15:45:00+00:00,0b8f9bbc0bf1b04a819f0113922998b0,No Kalshi outcomes in latest requested provider snapshot,401858430,Nebraska,spread,,,,6,0
+South Dakota State,2026-09-05T23:45:00+00:00,7062c81b2c402a10362f42c8c30f72f4,No Kalshi outcomes in latest requested provider snapshot,401858431,Northwestern,spread,,,,6,0
+South Dakota State,2026-09-05T23:45:00+00:00,7062c81b2c402a10362f42c8c30f72f4,No Kalshi outcomes in latest requested provider snapshot,401858431,Northwestern,total,,,,6,0
+Ball State,2026-09-05T16:15:00+00:00,9bb89639201454f186964f5b86365760,No Kalshi outcomes in latest requested provider snapshot,401858432,Ohio State,spread,,,,6,0
+Ball State,2026-09-05T16:15:00+00:00,9bb89639201454f186964f5b86365760,No Kalshi outcomes in latest requested provider snapshot,401858432,Ohio State,total,,,,6,0
+Boise State,2026-09-05T19:15:00+00:00,ac175733be9ad7061abab75fe080d18a,No Kalshi outcomes in latest requested provider snapshot,401858433,Oregon,spread,,,,6,0
+Boise State,2026-09-05T19:15:00+00:00,ac175733be9ad7061abab75fe080d18a,No Kalshi outcomes in latest requested provider snapshot,401858433,Oregon,total,,,,6,0
+Marshall,2026-09-05T19:15:00+00:00,3b70c72dad6ee188202de37cf3218811,No Kalshi outcomes in latest requested provider snapshot,401858434,Penn State,spread,,,,6,0
+Marshall,2026-09-05T19:15:00+00:00,3b70c72dad6ee188202de37cf3218811,No Kalshi outcomes in latest requested provider snapshot,401858434,Penn State,total,,,,6,0
+Indiana State,2026-09-04T22:45:00+00:00,c424c1d6579f60f93c37698cc82f2ceb,No Kalshi outcomes in latest requested provider snapshot,401858435,Purdue,spread,,,,6,0
+Indiana State,2026-09-04T22:45:00+00:00,c424c1d6579f60f93c37698cc82f2ceb,No Kalshi outcomes in latest requested provider snapshot,401858435,Purdue,total,,,,6,0
+Fresno State,2026-09-05T00:45:00+00:00,a77e0c42754f1a99ae4fbea861a78408,No Kalshi outcomes in latest requested provider snapshot,401858436,USC,spread,,,,6,0
+Fresno State,2026-09-05T00:45:00+00:00,a77e0c42754f1a99ae4fbea861a78408,No Kalshi outcomes in latest requested provider snapshot,401858436,USC,total,,,,6,0
+Washington State,2026-09-06T19:45:00+00:00,36c2a063d7a55e85488fbe0e89015686,No Kalshi outcomes in latest requested provider snapshot,401858437,Washington,spread,,,,6,0
+Washington State,2026-09-06T19:45:00+00:00,36c2a063d7a55e85488fbe0e89015686,No Kalshi outcomes in latest requested provider snapshot,401858437,Washington,total,,,,6,0
+Howard,2026-09-12T15:45:00+00:00,a50cf094d107e92ff579fba17969676c,No Kalshi outcomes in latest requested provider snapshot,401858439,Indiana,spread,,,,6,0
+Eastern Michigan,2026-09-12T19:15:00+00:00,db05b8a09b0efd8546a13a2cb5e457fc,No Kalshi outcomes in latest requested provider snapshot,401858440,Michigan State,spread,,,,6,0
+Eastern Michigan,2026-09-12T19:15:00+00:00,db05b8a09b0efd8546a13a2cb5e457fc,No Kalshi outcomes in latest requested provider snapshot,401858440,Michigan State,total,,,,6,0
+Bowling Green,2026-09-12T22:45:00+00:00,5cc49501cef64287d2f6b5afe9526a16,No Kalshi outcomes in latest requested provider snapshot,401858441,Nebraska,spread,,,,6,0
+Penn State,2026-09-12T15:45:00+00:00,eee54863c6c50d585de1919f1fca51e5,No Kalshi outcomes in latest requested provider snapshot,401858442,Temple,spread,,,,6,0
+Penn State,2026-09-12T15:45:00+00:00,eee54863c6c50d585de1919f1fca51e5,No Kalshi outcomes in latest requested provider snapshot,401858442,Temple,total,,,,6,0
+San Diego State,2026-09-12T23:00:00+00:00,14620ae05bec8eaa19ca94156c71dff2,No Kalshi outcomes in latest requested provider snapshot,401858443,UCLA,spread,,,,6,0
+San Diego State,2026-09-12T23:00:00+00:00,14620ae05bec8eaa19ca94156c71dff2,No Kalshi outcomes in latest requested provider snapshot,401858443,UCLA,total,,,,6,0
+Louisiana,2026-09-13T02:45:00+00:00,91ba0aefe833f0543aa43843374916f4,No Kalshi outcomes in latest requested provider snapshot,401858445,USC,spread,,,,6,0
+Utah State,2026-09-12T19:15:00+00:00,2186fba5726dbd7fee2ce72477bdaa2b,No Kalshi outcomes in latest requested provider snapshot,401858446,Washington,spread,,,,6,0
+Utah State,2026-09-12T19:15:00+00:00,2186fba5726dbd7fee2ce72477bdaa2b,No Kalshi outcomes in latest requested provider snapshot,401858446,Washington,total,,,,6,0
+Western Illinois,2026-09-12T23:00:00+00:00,4b5c8f26ca8a1537fb412ee845b8ea99,No Kalshi outcomes in latest requested provider snapshot,401858447,Wisconsin,spread,,,,6,0
+Southern Illinois,2026-09-19T17:45:00+00:00,578e82a8bc67101e9eba884729ffcc69,No Kalshi outcomes in latest requested provider snapshot,401858448,Illinois,spread,,,,6,0
+Western Kentucky,2026-09-19T19:45:00+00:00,f459decff5e212a417df01fead33b180,No Kalshi outcomes in latest requested provider snapshot,401858449,Indiana,spread,,,,6,0
+UTEP,2026-09-19T19:15:00+00:00,f9b0ff34657875b54ee16b8254168159,No Kalshi outcomes in latest requested provider snapshot,401858450,Michigan,spread,,,,6,0
+Akron,2026-09-19T15:45:00+00:00,5bc9efd5f27827a26c1cf8744bb8c2b1,No Kalshi outcomes in latest requested provider snapshot,401858451,Minnesota,spread,,,,6,0
+North Dakota,2026-09-19T23:00:00+00:00,55699549855efd1bed7b9d6ae1c7aded,No Kalshi outcomes in latest requested provider snapshot,401858452,Nebraska,spread,,,,6,0
+Michigan State,2026-09-19T23:15:00+00:00,7e3b8cd721f0817d0a6c3111221e8a91,No Kalshi outcomes in latest requested provider snapshot,401858453,Notre Dame,spread,,,,6,0
+Michigan State,2026-09-19T23:15:00+00:00,7e3b8cd721f0817d0a6c3111221e8a91,No Kalshi outcomes in latest requested provider snapshot,401858453,Notre Dame,total,,,,6,0
+Kent State,2026-09-19T15:45:00+00:00,6eee31d7778965a3e617f10146619c1d,No Kalshi outcomes in latest requested provider snapshot,401858454,Ohio State,spread,,,,6,0
+Kent State,2026-09-19T15:45:00+00:00,6eee31d7778965a3e617f10146619c1d,No Kalshi outcomes in latest requested provider snapshot,401858454,Ohio State,total,,,,6,0
+Portland State,2026-09-19T02:15:00+00:00,5658a82b80479ea42281da7d3e3e1337,No Kalshi outcomes in latest requested provider snapshot,401858455,Oregon,spread,,,,6,0
+Portland State,2026-09-19T02:15:00+00:00,5658a82b80479ea42281da7d3e3e1337,No Kalshi outcomes in latest requested provider snapshot,401858455,Oregon,total,,,,6,0
+Buffalo,2026-09-19T15:45:00+00:00,36baf28c66c363255bb0cd88b6aaf914,No Kalshi outcomes in latest requested provider snapshot,401858456,Penn State,spread,,,,6,0
+Buffalo,2026-09-19T15:45:00+00:00,36baf28c66c363255bb0cd88b6aaf914,No Kalshi outcomes in latest requested provider snapshot,401858456,Penn State,total,,,,6,0
+USC,2026-09-19T19:15:00+00:00,8b31d45a11a98ec8e6a9a9a5368a1bf4,No Kalshi outcomes in latest requested provider snapshot,401858457,Rutgers,spread,,,,6,0
+Eastern Washington,2026-09-19T23:00:00+00:00,e68b359be33a1855ff582d9dde87faac,No Kalshi outcomes in latest requested provider snapshot,401858459,Washington,spread,,,,6,0
+Eastern Michigan,2026-09-19T16:15:00+00:00,bd7ae9e585a6595f7d308d45e1bf35e3,No Kalshi outcomes in latest requested provider snapshot,401858460,Wisconsin,spread,,,,6,0
+Northwestern,2026-09-25T23:45:00+00:00,775ad63a769838c1e1da423293c9c60d,No Kalshi outcomes in latest requested provider snapshot,401858461,Indiana,spread,,,,6,0
+Nebraska,2026-09-26T20:45:00+00:00,023386f1b92db2259c7d52b2f244182f,No Kalshi outcomes in latest requested provider snapshot,401858464,Michigan State,spread,,,,6,0
+Nebraska,2026-09-26T20:45:00+00:00,023386f1b92db2259c7d52b2f244182f,No Kalshi outcomes in latest requested provider snapshot,401858464,Michigan State,total,,,,6,0
+Illinois,2026-09-26T15:45:00+00:00,6de44361bd6b6afc20b9bbefcc219f2a,No Kalshi outcomes in latest requested provider snapshot,401858465,Ohio State,spread,,,,6,0
+Illinois,2026-09-26T15:45:00+00:00,6de44361bd6b6afc20b9bbefcc219f2a,No Kalshi outcomes in latest requested provider snapshot,401858465,Ohio State,total,,,,6,0
+Wisconsin,2026-09-26T20:45:00+00:00,9c5cf55e5371dd6178da97dcaef2bff5,No Kalshi outcomes in latest requested provider snapshot,401858466,Penn State,spread,,,,6,0
+Wisconsin,2026-09-26T20:45:00+00:00,9c5cf55e5371dd6178da97dcaef2bff5,No Kalshi outcomes in latest requested provider snapshot,401858466,Penn State,total,,,,6,0
+Notre Dame,2026-09-26T17:45:00+00:00,bf2cffa30d89eb2ce1b4d0f91561f66d,No Kalshi outcomes in latest requested provider snapshot,401858467,Purdue,spread,,,,6,0
+Howard,2026-09-25T22:45:00+00:00,36f0cf10805eed69c78f80697f766cc0,No Kalshi outcomes in latest requested provider snapshot,401858468,Rutgers,spread,,,,6,0
+Northern Iowa,2026-09-19T19:45:00+00:00,1d773c6e9934d12970ba222e96ec4c80,No Kalshi outcomes in latest requested provider snapshot,401858471,Iowa,spread,,,,6,0
+Indiana,2026-10-03T23:45:00+00:00,9dcccf34095cde7b0fe36250bb5be6f6,No Kalshi outcomes in latest requested provider snapshot,401858477,Rutgers,spread,,,,6,0
+Ball State,2026-10-10T16:15:00+00:00,71ed0e11bb0f2e5149ac4821fcde4599,No Kalshi outcomes in latest requested provider snapshot,401858482,Northwestern,spread,,,,6,0
+Maryland,2026-10-10T20:00:00+00:00,031164b8d704599d8023a3e104f9a6c0,No Kalshi outcomes in latest requested provider snapshot,401858483,Ohio State,spread,,,,6,0
+Nevada,2026-10-31T20:00:00+00:00,630ed6c8993fda8943e528a465e55518,No Kalshi outcomes in latest requested provider snapshot,401858508,UCLA,spread,,,,6,0
+Rutgers,2026-11-21T20:15:00+00:00,3a5bb507e8305c5de6aa0b6c1e43e638,No Kalshi outcomes in latest requested provider snapshot,401858532,Penn State,spread,,,,6,0
+Purdue,2026-11-28T23:45:00+00:00,7f3768e75aa0ea31e6a30cff6cf631be,No Kalshi outcomes in latest requested provider snapshot,401858538,Indiana,spread,,,,6,0
+Rice,2026-09-12T19:15:00+00:00,2be7c621008f4d4147868ababc385a6c,No Kalshi outcomes in latest requested provider snapshot,401859184,Notre Dame,spread,,,,6,0
+Notre Dame,2026-10-31T15:45:00+00:00,e916f49c82de2ce0b1844ee9f6deccfa,No Kalshi outcomes in latest requested provider snapshot,401859185,Navy,spread,,,,6,0
+Wyoming,2026-09-05T21:45:00+00:00,ddf45575d5d07af2872a07618f9f7867,No Kalshi outcomes in latest requested provider snapshot,401860878,Colorado State,spread,,,,6,0
+Wyoming,2026-09-05T21:45:00+00:00,ddf45575d5d07af2872a07618f9f7867,No Kalshi outcomes in latest requested provider snapshot,401860878,Colorado State,total,,,,6,0
+Portland State,2026-09-06T01:15:00+00:00,2d361438c10dddccfd25146090dae71a,No Kalshi outcomes in latest requested provider snapshot,401860879,San Diego State,spread,,,,6,0
+Portland State,2026-09-06T01:15:00+00:00,2d361438c10dddccfd25146090dae71a,No Kalshi outcomes in latest requested provider snapshot,401860879,San Diego State,total,,,,6,0
+Idaho State,2026-09-05T22:45:00+00:00,e6624a0cd664a38cde2f68f865e0536f,No Kalshi outcomes in latest requested provider snapshot,401860880,Utah State,spread,,,,6,0
+Idaho State,2026-09-05T22:45:00+00:00,e6624a0cd664a38cde2f68f865e0536f,No Kalshi outcomes in latest requested provider snapshot,401860880,Utah State,total,,,,6,0
+Memphis,2026-09-12T21:45:00+00:00,c46b118e570bf1fa1b2724f1fd7e4b24,No Kalshi outcomes in latest requested provider snapshot,401860881,Boise State,spread,,,,6,0
+Memphis,2026-09-12T21:45:00+00:00,c46b118e570bf1fa1b2724f1fd7e4b24,No Kalshi outcomes in latest requested provider snapshot,401860881,Boise State,total,,,,6,0
+Southern Utah,2026-09-12T22:45:00+00:00,14bc81696f296c5d32ac03e798aa6293,No Kalshi outcomes in latest requested provider snapshot,401860882,Colorado State,spread,,,,6,0
+Southern Utah,2026-09-12T22:45:00+00:00,14bc81696f296c5d32ac03e798aa6293,No Kalshi outcomes in latest requested provider snapshot,401860882,Colorado State,total,,,,6,0
+Sacramento State,2026-09-13T02:15:00+00:00,b1298d12169731a56fba3b484f27c005,No Kalshi outcomes in latest requested provider snapshot,401860883,Fresno State,spread,,,,6,0
+Sacramento State,2026-09-13T02:15:00+00:00,b1298d12169731a56fba3b484f27c005,No Kalshi outcomes in latest requested provider snapshot,401860883,Fresno State,total,,,,6,0
+UTSA,2026-09-12T19:15:00+00:00,08c5bac0240cbc3ba996fb55a75504f2,No Kalshi outcomes in latest requested provider snapshot,401860884,Texas State,spread,,,,6,0
+UTSA,2026-09-12T19:15:00+00:00,08c5bac0240cbc3ba996fb55a75504f2,No Kalshi outcomes in latest requested provider snapshot,401860884,Texas State,total,,,,6,0
+South Dakota,2026-09-20T01:45:00+00:00,6d109b8538a3588ad21a393896d32efc,No Kalshi outcomes in latest requested provider snapshot,401860885,Boise State,spread,,,,6,0
+South Dakota,2026-09-20T01:45:00+00:00,6d109b8538a3588ad21a393896d32efc,No Kalshi outcomes in latest requested provider snapshot,401860885,Boise State,total,,,,6,0
+Montana,2026-09-20T02:45:00+00:00,381e5c97af94a83e03eae0ac6f11ed38,No Kalshi outcomes in latest requested provider snapshot,401860886,Oregon State,spread,,,,6,0
+Montana,2026-09-20T02:45:00+00:00,381e5c97af94a83e03eae0ac6f11ed38,No Kalshi outcomes in latest requested provider snapshot,401860886,Oregon State,total,,,,6,0
+James Madison,2026-09-20T01:45:00+00:00,0cdf27f150204b8512bca1e2d7cce051,No Kalshi outcomes in latest requested provider snapshot,401860887,San Diego State,spread,,,,6,0
+James Madison,2026-09-20T01:45:00+00:00,0cdf27f150204b8512bca1e2d7cce051,No Kalshi outcomes in latest requested provider snapshot,401860887,San Diego State,total,,,,6,0
+Fresno State,2026-09-20T02:45:00+00:00,f6db4e789ff9341a9c94befc751c5f53,No Kalshi outcomes in latest requested provider snapshot,401860888,San José State,spread,,,,6,0
+Fresno State,2026-09-20T02:45:00+00:00,f6db4e789ff9341a9c94befc751c5f53,No Kalshi outcomes in latest requested provider snapshot,401860888,San José State,total,,,,6,0
+North Texas,2026-09-19T15:45:00+00:00,b0cd2e8beaf0dc333daa592a0d3d5c3a,No Kalshi outcomes in latest requested provider snapshot,401860889,Texas State,spread,,,,6,0
+North Texas,2026-09-19T15:45:00+00:00,b0cd2e8beaf0dc333daa592a0d3d5c3a,No Kalshi outcomes in latest requested provider snapshot,401860889,Texas State,total,,,,6,0
+Duquesne,2026-09-19T19:15:00+00:00,8bdb9d65119df877f2e2ec632d28fef1,No Kalshi outcomes in latest requested provider snapshot,401860890,Washington State,spread,,,,6,0
+Duquesne,2026-09-19T19:15:00+00:00,8bdb9d65119df877f2e2ec632d28fef1,No Kalshi outcomes in latest requested provider snapshot,401860890,Washington State,total,,,,6,0
+Rice,2026-09-27T01:45:00+00:00,271438149d3f0afb2ff01736101b5e20,No Kalshi outcomes in latest requested provider snapshot,401860891,Fresno State,spread,,,,6,0
+Rice,2026-09-27T01:45:00+00:00,271438149d3f0afb2ff01736101b5e20,No Kalshi outcomes in latest requested provider snapshot,401860891,Fresno State,total,,,,6,0
+Incarnate Word,2026-09-26T21:45:00+00:00,ed1c259773ba7494570a1611b44adb30,No Kalshi outcomes in latest requested provider snapshot,401860892,Texas State,spread,,,,6,0
+Incarnate Word,2026-09-26T21:45:00+00:00,ed1c259773ba7494570a1611b44adb30,No Kalshi outcomes in latest requested provider snapshot,401860892,Texas State,total,,,,6,0
+San Diego State,2026-09-26T15:45:00+00:00,e257aae5483bbfc89e2c570fc9304e1c,No Kalshi outcomes in latest requested provider snapshot,401860893,Toledo,spread,,,,6,0
+San Diego State,2026-09-26T15:45:00+00:00,e257aae5483bbfc89e2c570fc9304e1c,No Kalshi outcomes in latest requested provider snapshot,401860893,Toledo,total,,,,6,0
+Troy,2026-09-26T23:15:00+00:00,dbc89703b51acf3b8818134a1a2a0dc2,No Kalshi outcomes in latest requested provider snapshot,401860894,Utah State,spread,,,,6,0
+Troy,2026-09-26T23:15:00+00:00,dbc89703b51acf3b8818134a1a2a0dc2,No Kalshi outcomes in latest requested provider snapshot,401860894,Utah State,total,,,,6,0
+Oregon State,2026-09-27T00:45:00+00:00,a48c4a759a03a93bf42e23d2f8bf769e,No Kalshi outcomes in latest requested provider snapshot,401860895,UTEP,spread,,,,6,0
+Oregon State,2026-09-27T00:45:00+00:00,a48c4a759a03a93bf42e23d2f8bf769e,No Kalshi outcomes in latest requested provider snapshot,401860895,UTEP,total,,,,6,0
+Colorado State,2026-09-26T15:45:00+00:00,fb1e2c999364a411be347389aec1d827,No Kalshi outcomes in latest requested provider snapshot,401860896,UTSA,spread,,,,6,0
+Colorado State,2026-09-26T15:45:00+00:00,fb1e2c999364a411be347389aec1d827,No Kalshi outcomes in latest requested provider snapshot,401860896,UTSA,total,,,,6,0
+Boise State,2026-09-26T19:15:00+00:00,f0985218c2ed146bb0295c4e9c4a0dd7,No Kalshi outcomes in latest requested provider snapshot,401860897,Western Michigan,spread,,,,6,0
+Boise State,2026-09-26T19:15:00+00:00,f0985218c2ed146bb0295c4e9c4a0dd7,No Kalshi outcomes in latest requested provider snapshot,401860897,Western Michigan,total,,,,6,0
+Boise State,2026-11-28T22:45:00+00:00,fc256824e407a09580ec73661749dc2e,No Kalshi outcomes in latest requested provider snapshot,401860926,Colorado State,spread,,,,6,0
+Arkansas State,2026-09-05T22:45:00+00:00,57c73afe255c44ef3e19b52dc9557ea8,No Kalshi outcomes in latest requested provider snapshot,401862695,Memphis,spread,,,,6,0
+Arkansas State,2026-09-05T22:45:00+00:00,57c73afe255c44ef3e19b52dc9557ea8,No Kalshi outcomes in latest requested provider snapshot,401862695,Memphis,total,,,,6,0
+Towson,2026-09-05T19:15:00+00:00,fc7e0d9b83e3da0d637ba983b9eed9d5,No Kalshi outcomes in latest requested provider snapshot,401862696,Navy,spread,,,,6,0
+Houston Christian,2026-09-05T22:45:00+00:00,34c23c88d29703e3b8a3b0b9d29a7c31,No Kalshi outcomes in latest requested provider snapshot,401862697,Rice,spread,,,,6,0
+UT Rio Grande Valley,2026-09-05T19:15:00+00:00,2f1711e252f72bdbcfbce991ce7fd442,No Kalshi outcomes in latest requested provider snapshot,401862700,UTSA,spread,,,,6,0
+Bryant,2026-09-05T15:45:00+00:00,4deedbb327684841cd9aad6ffb77c3fc,No Kalshi outcomes in latest requested provider snapshot,401862701,Army,spread,,,,6,0
+UT Martin,2026-09-19T22:45:00+00:00,36bb6ea150432c9958bd533c49b06f23,No Kalshi outcomes in latest requested provider snapshot,401862772,Memphis,spread,,,,6,0
+UT Martin,2026-09-19T22:45:00+00:00,36bb6ea150432c9958bd533c49b06f23,No Kalshi outcomes in latest requested provider snapshot,401862772,Memphis,total,,,,6,0
+East Texas A&M,2026-09-19T23:45:00+00:00,0fff6569a000494c8821a53d886df670,No Kalshi outcomes in latest requested provider snapshot,401862775,Tulsa,spread,,,,6,0
+Delaware State,2026-09-19T22:45:00+00:00,d72de7a6a2387f86edc530bbe90a7664,No Kalshi outcomes in latest requested provider snapshot,401862777,South Florida,spread,,,,6,0
+Delaware State,2026-09-19T22:45:00+00:00,d72de7a6a2387f86edc530bbe90a7664,No Kalshi outcomes in latest requested provider snapshot,401862777,South Florida,total,,,,6,0
+North Carolina Central,2026-09-26T19:45:00+00:00,e3228af38572d15da53fab3ec97742a2,No Kalshi outcomes in latest requested provider snapshot,401862781,East Carolina,spread,,,,6,0
+Houston Christian,2026-09-26T23:15:00+00:00,bbaf150e48844a489d679cb09de02aa9,No Kalshi outcomes in latest requested provider snapshot,401862783,North Texas,spread,,,,6,0
+Texas Southern,2026-10-03T21:45:00+00:00,b3c132063b4d14cf750801c633237b9e,No Kalshi outcomes in latest requested provider snapshot,401862790,Florida Atlantic,spread,,,,6,0
+Samford,2026-10-03T19:15:00+00:00,3086203ed472e204ff7f3ba6241bb43c,No Kalshi outcomes in latest requested provider snapshot,401862793,UAB,spread,,,,6,0
+Charlotte,2026-10-10T19:15:00+00:00,2168132b20b82bf78e08f1787b6f83cc,No Kalshi outcomes in latest requested provider snapshot,401862796,North Texas,spread,,,,6,0
+Charlotte,2026-10-17T16:45:00+00:00,f10a59f9dd66cb1aa169a293326449d9,No Kalshi outcomes in latest requested provider snapshot,401862803,Temple,spread,,,,6,0
+Merrimack,2026-09-03T22:45:00+00:00,99279326548a5f5399cc9a2efe27a057,No Kalshi outcomes in latest requested provider snapshot,401864424,Delaware,spread,,,,6,0
+West Georgia,2026-09-03T22:45:00+00:00,018e668269a3b5dc4055758ca86b1062,No Kalshi outcomes in latest requested provider snapshot,401864425,Kennesaw State,spread,,,,6,0
+West Georgia,2026-09-03T22:45:00+00:00,018e668269a3b5dc4055758ca86b1062,No Kalshi outcomes in latest requested provider snapshot,401864425,Kennesaw State,total,,,,6,0
+San José State,2026-08-29T18:45:00+00:00,3313dcc5e91f9a2dda995a5e36e55f52,No Kalshi outcomes in latest requested provider snapshot,401864494,USC,spread,,,,6,0
+San José State,2026-08-29T18:45:00+00:00,3313dcc5e91f9a2dda995a5e36e55f52,No Kalshi outcomes in latest requested provider snapshot,401864494,USC,total,,,,6,0
+San José State,2026-09-04T22:15:00+00:00,171952045c3039d592807265d36b60d0,No Kalshi outcomes in latest requested provider snapshot,401864495,Eastern Michigan,spread,,,,6,0
+San José State,2026-09-04T22:15:00+00:00,171952045c3039d592807265d36b60d0,No Kalshi outcomes in latest requested provider snapshot,401864495,Eastern Michigan,total,,,,6,0
+Duquesne,2026-09-05T16:45:00+00:00,ce384d78c826a2fee9787dec17269464,No Kalshi outcomes in latest requested provider snapshot,401864496,Air Force,spread,,,,6,0
+Fordham,2026-09-05T19:15:00+00:00,3d0ba3d979787ef14b6fb75e65455672,No Kalshi outcomes in latest requested provider snapshot,401864499,North Dakota State,spread,,,,6,0
+Fordham,2026-09-05T19:15:00+00:00,3d0ba3d979787ef14b6fb75e65455672,No Kalshi outcomes in latest requested provider snapshot,401864499,North Dakota State,total,,,,6,0
+Montana State,2026-09-13T02:15:00+00:00,6dd5d1c466d25617a69c046beb258b00,No Kalshi outcomes in latest requested provider snapshot,401864500,Nevada,spread,,,,6,0
+Montana State,2026-09-13T02:15:00+00:00,6dd5d1c466d25617a69c046beb258b00,No Kalshi outcomes in latest requested provider snapshot,401864500,Nevada,total,,,,6,0
+North Dakota State,2026-09-13T01:45:00+00:00,7a78c246bb38d32c3238724e57051b15,No Kalshi outcomes in latest requested provider snapshot,401864502,Air Force,spread,,,,6,0
+North Dakota State,2026-09-13T01:45:00+00:00,7a78c246bb38d32c3238724e57051b15,No Kalshi outcomes in latest requested provider snapshot,401864502,Air Force,total,,,,6,0
+Illinois State,2026-09-12T22:45:00+00:00,e3a48977017a29c2cb502a1137854747,No Kalshi outcomes in latest requested provider snapshot,401864503,Northern Illinois,spread,,,,6,0
+Illinois State,2026-09-12T22:45:00+00:00,e3a48977017a29c2cb502a1137854747,No Kalshi outcomes in latest requested provider snapshot,401864503,Northern Illinois,total,,,,6,0
+Cal Poly,2026-09-13T00:45:00+00:00,a323953025cbf4302d4aa87270f9505a,No Kalshi outcomes in latest requested provider snapshot,401864504,San José State,spread,,,,6,0
+Cal Poly,2026-09-13T00:45:00+00:00,a323953025cbf4302d4aa87270f9505a,No Kalshi outcomes in latest requested provider snapshot,401864504,San José State,total,,,,6,0
+Texas Southern,2026-09-13T00:45:00+00:00,e61b38634c2ba45e99bdba191ef5dea1,No Kalshi outcomes in latest requested provider snapshot,401864505,UTEP,spread,,,,6,0
+Northern Colorado,2026-09-12T19:45:00+00:00,b5a47219e2e4b7efe0908d3441469559,No Kalshi outcomes in latest requested provider snapshot,401864506,Wyoming,spread,,,,6,0
+North Dakota State,2026-09-20T02:15:00+00:00,0c7583234f964dbb7d9803a27d6b6dae,No Kalshi outcomes in latest requested provider snapshot,401864507,Sacramento State,spread,,,,6,0
+North Dakota State,2026-09-20T02:15:00+00:00,0c7583234f964dbb7d9803a27d6b6dae,No Kalshi outcomes in latest requested provider snapshot,401864507,Sacramento State,total,,,,6,0
+Northern Illinois,2026-09-26T17:45:00+00:00,24fb2d1fd0598bde048322b6463e0c78,No Kalshi outcomes in latest requested provider snapshot,401864511,Georgia State,spread,,,,6,0
+Northern Illinois,2026-09-26T17:45:00+00:00,24fb2d1fd0598bde048322b6463e0c78,No Kalshi outcomes in latest requested provider snapshot,401864511,Georgia State,total,,,,6,0
+UTEP,2026-10-03T19:45:00+00:00,e7e3e3bfc3fd7fca7550ecf48cb78666,No Kalshi outcomes in latest requested provider snapshot,401864514,New Mexico,spread,,,,6,0
+Northern Illinois,2026-11-01T02:15:00+00:00,1d5b8007f5249010b9c501138e25ac74,No Kalshi outcomes in latest requested provider snapshot,401864530,UNLV,spread,,,,6,0
+UTEP,2026-10-31T19:15:00+00:00,c17c8f9e12ffe066cf601c96090fcb14,No Kalshi outcomes in latest requested provider snapshot,401864531,North Dakota State,spread,,,,6,0
+Northern Illinois,2026-11-21T20:45:00+00:00,cc2b1d4b7378697dc11c744aeb015af9,No Kalshi outcomes in latest requested provider snapshot,401864543,North Dakota State,spread,,,,6,0
+UTEP,2026-11-21T00:45:00+00:00,9cf7e21a18746ad426fd1d901bdd0a88,No Kalshi outcomes in latest requested provider snapshot,401864545,Air Force,spread,,,,6,0
+New Mexico State,2026-08-29T22:45:00+00:00,9bbc04340f2b3f77756a22bc44e1a4a4,No Kalshi outcomes in latest requested provider snapshot,401864570,Florida State,spread,,,,6,0
+New Mexico State,2026-08-29T22:45:00+00:00,9bbc04340f2b3f77756a22bc44e1a4a4,No Kalshi outcomes in latest requested provider snapshot,401864570,Florida State,total,,,,6,0
+App State,2026-09-12T15:45:00+00:00,6dbd3546b178b91878131862fd719e1e,No Kalshi outcomes in latest requested provider snapshot,401864571,East Carolina,spread,,,,6,0
+App State,2026-09-12T15:45:00+00:00,6dbd3546b178b91878131862fd719e1e,No Kalshi outcomes in latest requested provider snapshot,401864571,East Carolina,total,,,,6,0
+App State,2026-09-26T23:15:00+00:00,d4cee1a13bc1d87828ec7809d56b9496,No Kalshi outcomes in latest requested provider snapshot,401864572,NC State,spread,,,,6,0
+App State,2026-09-26T23:15:00+00:00,d4cee1a13bc1d87828ec7809d56b9496,No Kalshi outcomes in latest requested provider snapshot,401864572,NC State,total,,,,6,0
+Charlotte,2026-09-19T21:45:00+00:00,3db3de2fb9101f01f676c1f319837667,No Kalshi outcomes in latest requested provider snapshot,401864574,App State,spread,,,,6,0
+Charlotte,2026-09-19T21:45:00+00:00,3db3de2fb9101f01f676c1f319837667,No Kalshi outcomes in latest requested provider snapshot,401864574,App State,total,,,,6,0
+Jacksonville State,2026-08-29T21:15:00+00:00,b9d8d9eeb4afdebe9f91de7f8253eb07,No Kalshi outcomes in latest requested provider snapshot,401864577,North Dakota State,spread,,,,6,0
+Jacksonville State,2026-08-29T21:15:00+00:00,b9d8d9eeb4afdebe9f91de7f8253eb07,No Kalshi outcomes in latest requested provider snapshot,401864577,North Dakota State,total,,,,6,0
+New Mexico State,2026-09-13T03:45:00Z,baa1d54d3e3162e5a550681144369eee,No Kalshi outcomes in latest requested provider snapshot,401864578,Hawai'i,spread,,,,6,0
+New Mexico State,2026-09-13T03:45:00Z,baa1d54d3e3162e5a550681144369eee,No Kalshi outcomes in latest requested provider snapshot,401864578,Hawai'i,total,,,,6,0
+New Mexico,2026-09-26T19:15:00+00:00,9fe2a7b54748dc10ff57743cdd1b041c,No Kalshi outcomes in latest requested provider snapshot,401864579,New Mexico State,spread,,,,6,0
+New Mexico,2026-09-26T19:15:00+00:00,9fe2a7b54748dc10ff57743cdd1b041c,No Kalshi outcomes in latest requested provider snapshot,401864579,New Mexico State,total,,,,6,0
+Mercyhurst,2026-09-12T19:45:00+00:00,d71b8c6e0faec78e166823b1b3fa22b0,No Kalshi outcomes in latest requested provider snapshot,401865252,New Mexico,spread,,,,6,0
+Sacramento State,2026-08-29T22:15:00+00:00,7fd4a16a262295143f08276821b259a4,No Kalshi outcomes in latest requested provider snapshot,401866408,Eastern Michigan,spread,,,,6,0
+Sacramento State,2026-08-29T22:15:00+00:00,7fd4a16a262295143f08276821b259a4,No Kalshi outcomes in latest requested provider snapshot,401866408,Eastern Michigan,total,,,,6,0
+UAlbany,2026-09-03T22:45:00+00:00,2f02052c3228ed6d9dc2e8ff8cdf5cdd,No Kalshi outcomes in latest requested provider snapshot,401866409,Buffalo,spread,,,,6,0
+UAlbany,2026-09-03T22:45:00+00:00,2f02052c3228ed6d9dc2e8ff8cdf5cdd,No Kalshi outcomes in latest requested provider snapshot,401866409,Buffalo,total,,,,6,0
+Tarleton State,2026-09-05T15:45:00+00:00,de634e2b9f72c5df734fcb741f2dc061,No Kalshi outcomes in latest requested provider snapshot,401866410,Bowling Green,spread,,,,6,0
+Tarleton State,2026-09-05T15:45:00+00:00,de634e2b9f72c5df734fcb741f2dc061,No Kalshi outcomes in latest requested provider snapshot,401866410,Bowling Green,total,,,,6,0
+Mississippi Valley State,2026-09-06T01:45:00+00:00,29cb5ab7b872568cd54873777ff226ff,No Kalshi outcomes in latest requested provider snapshot,401866411,Sacramento State,spread,,,,6,0
+Mississippi Valley State,2026-09-06T01:45:00+00:00,29cb5ab7b872568cd54873777ff226ff,No Kalshi outcomes in latest requested provider snapshot,401866411,Sacramento State,total,,,,6,0
+Robert Morris,2026-09-12T19:15:00+00:00,0c68f1ebc9e9f2bc6a8fb51e072e35b9,No Kalshi outcomes in latest requested provider snapshot,401866412,Akron,spread,,,,6,0
+Stony Brook,2026-09-12T17:45:00+00:00,50ca382289647d24354223aa3512c02f,No Kalshi outcomes in latest requested provider snapshot,401866413,Ball State,spread,,,,6,0
+Stony Brook,2026-09-12T17:45:00+00:00,50ca382289647d24354223aa3512c02f,No Kalshi outcomes in latest requested provider snapshot,401866413,Ball State,total,,,,6,0
+Colgate,2026-09-12T16:45:00+00:00,6e373e2da501d8104f2162d0e2ca6e2d,No Kalshi outcomes in latest requested provider snapshot,401866415,Central Michigan,spread,,,,6,0
+Wofford,2026-09-12T15:45:00+00:00,f84668c3813a8bed98f8cf0bc3c31a00,No Kalshi outcomes in latest requested provider snapshot,401866416,Kent State,spread,,,,6,0
+Wofford,2026-09-12T15:45:00+00:00,f84668c3813a8bed98f8cf0bc3c31a00,No Kalshi outcomes in latest requested provider snapshot,401866416,Kent State,total,,,,6,0
+Holy Cross,2026-09-12T16:45:00+00:00,2a658c30f1df6cbb619b57193bb781a2,No Kalshi outcomes in latest requested provider snapshot,401866417,Miami (OH),spread,,,,6,0
+Jacksonville State,2026-09-12T21:45:00+00:00,3cff947fac86cab5c41d4f7c0e9393ce,No Kalshi outcomes in latest requested provider snapshot,401866418,Ohio,spread,,,,6,0
+Jacksonville State,2026-09-12T21:45:00+00:00,3cff947fac86cab5c41d4f7c0e9393ce,No Kalshi outcomes in latest requested provider snapshot,401866418,Ohio,total,,,,6,0
+Central Connecticut,2026-09-12T19:15:00+00:00,28bb2aa99c25784abd9be51bba32c472,No Kalshi outcomes in latest requested provider snapshot,401866419,Toledo,spread,,,,6,0
+Central Connecticut,2026-09-12T19:15:00+00:00,28bb2aa99c25784abd9be51bba32c472,No Kalshi outcomes in latest requested provider snapshot,401866419,Toledo,total,,,,6,0
+Sacred Heart,2026-09-12T19:15:00+00:00,f85969d656d1cafcfc4e60290a25bb09,No Kalshi outcomes in latest requested provider snapshot,401866420,Massachusetts,spread,,,,6,0
+Monmouth,2026-09-12T22:15:00+00:00,604e4daf4bc676f524753f47cad8c6e7,No Kalshi outcomes in latest requested provider snapshot,401866421,Western Michigan,spread,,,,6,0
+Ball State,2026-09-19T19:45:00+00:00,089e1a60578160dd6828794656461ba5,No Kalshi outcomes in latest requested provider snapshot,401866422,Liberty,spread,,,,6,0
+Ball State,2026-09-19T19:45:00+00:00,089e1a60578160dd6828794656461ba5,No Kalshi outcomes in latest requested provider snapshot,401866422,Liberty,total,,,,6,0
+Stonehill,2026-09-19T19:15:00+00:00,a25ab1dfd8fdb11a06a6a4b5c707d266,No Kalshi outcomes in latest requested provider snapshot,401866424,Massachusetts,spread,,,,6,0
+Ball State,2026-09-26T15:45:00+00:00,a14ae60e9aac7b91d0acbdae745873b4,No Kalshi outcomes in latest requested provider snapshot,401866425,Kent State,spread,,,,6,0
+Ball State,2026-09-26T15:45:00+00:00,a14ae60e9aac7b91d0acbdae745873b4,No Kalshi outcomes in latest requested provider snapshot,401866425,Kent State,total,,,,6,0
+Robert Morris,2026-09-26T19:15:00+00:00,cb572f5b26d6a57bdac171baff0aec1c,No Kalshi outcomes in latest requested provider snapshot,401866426,Buffalo,spread,,,,6,0
+Lindenwood,2026-09-26T16:45:00+00:00,145de4ffc7429aeb39cab1b17c223743,No Kalshi outcomes in latest requested provider snapshot,401866427,Eastern Michigan,spread,,,,6,0
+Stonehill,2026-09-26T19:15:00+00:00,de2c67844370661f124fd07aef585366,No Kalshi outcomes in latest requested provider snapshot,401866428,Ohio,spread,,,,6,0
+Massachusetts,2026-09-27T00:45:00+00:00,dc2fd7526ea0bba9adc09a5627b637bf,No Kalshi outcomes in latest requested provider snapshot,401866429,Sacramento State,spread,,,,6,0
+Massachusetts,2026-09-27T00:45:00+00:00,dc2fd7526ea0bba9adc09a5627b637bf,No Kalshi outcomes in latest requested provider snapshot,401866429,Sacramento State,total,,,,6,0
+Toledo,2026-11-04T23:45:00+00:00,7db0ce3fddd5c735e599b1085c9b5cef,No Kalshi outcomes in latest requested provider snapshot,401866457,Sacramento State,spread,,,,6,0
+North Carolina A&T,2026-09-04T22:45:00+00:00,d500b645ddca0f63d4d383778b3d5b21,No Kalshi outcomes in latest requested provider snapshot,401866623,Georgia State,spread,,,,6,0
+North Carolina A&T,2026-09-04T22:45:00+00:00,d500b645ddca0f63d4d383778b3d5b21,No Kalshi outcomes in latest requested provider snapshot,401866623,Georgia State,total,,,,6,0
+Maine,2026-09-05T19:15:00+00:00,9d83b5d81e825f63cd4bbb1f75f1a508,No Kalshi outcomes in latest requested provider snapshot,401866627,App State,spread,,,,6,0
+Maine,2026-09-05T19:15:00+00:00,9d83b5d81e825f63cd4bbb1f75f1a508,No Kalshi outcomes in latest requested provider snapshot,401866627,App State,total,,,,6,0
+Louisiana Tech,2026-09-12T23:15:00+00:00,f64dfff0ca497539e1d013801cca92af,No Kalshi outcomes in latest requested provider snapshot,401867796,LSU,spread,,,,6,0
+Murray State,2026-09-05T22:45:00+00:00,ac175ca7938ed96d7f3831a9fa2e9270,No Kalshi outcomes in latest requested provider snapshot,401867866,Middle Tennessee,spread,,,,6,0
+Murray State,2026-09-05T22:45:00+00:00,ac175ca7938ed96d7f3831a9fa2e9270,No Kalshi outcomes in latest requested provider snapshot,401867866,Middle Tennessee,total,,,,6,0
+Long Island University,2026-09-26T21:45:00+00:00,520a355fd43b2cfb7aed527eee4345e0,No Kalshi outcomes in latest requested provider snapshot,401867909,Florida International,spread,,,,6,0
+Wagner,2026-09-12T15:45:00+00:00,e2280b63997737273801521da2ded119,No Kalshi outcomes in latest requested provider snapshot,401867929,James Madison,spread,,,,6,0
+Norfolk State,2026-09-05T21:45:00+00:00,6dfe38a40bc077f3c10d6aa9333f512d,No Kalshi outcomes in latest requested provider snapshot,401867973,Old Dominion,spread,,,,6,0
+Norfolk State,2026-09-05T21:45:00+00:00,6dfe38a40bc077f3c10d6aa9333f512d,No Kalshi outcomes in latest requested provider snapshot,401867973,Old Dominion,total,,,,6,0
+Fordham,2026-09-12T23:15:00+00:00,cea07bdd5d8942d1055a1de8ba1fef33,No Kalshi outcomes in latest requested provider snapshot,401868008,Coastal Carolina,spread,,,,6,0
+Eastern Kentucky,2026-09-05T22:45:00+00:00,f918d3d3ebf6112ff1362c0f48465204,No Kalshi outcomes in latest requested provider snapshot,401868140,Jacksonville State,spread,,,,6,0
+Eastern Kentucky,2026-09-05T22:45:00+00:00,f918d3d3ebf6112ff1362c0f48465204,No Kalshi outcomes in latest requested provider snapshot,401868140,Jacksonville State,total,,,,6,0
+Charleston Southern,2026-09-05T22:45:00+00:00,1107b27a3395b91cf33c3475755ed37f,No Kalshi outcomes in latest requested provider snapshot,401868170,Georgia Southern,spread,,,,6,0
+Gardner-Webb,2026-09-12T15:45:00+00:00,6ab72601a536ccfdbc30904c90644d1a,No Kalshi outcomes in latest requested provider snapshot,401868187,Liberty,spread,,,,6,0
+Gardner-Webb,2026-09-26T19:15:00+00:00,3085dd56723d1a49474711989dcda5bd,No Kalshi outcomes in latest requested provider snapshot,401868188,Marshall,spread,,,,6,0
+West Georgia,2026-09-12T22:45:00+00:00,e65c9341bd5b03632dccdd856859b009,No Kalshi outcomes in latest requested provider snapshot,401868241,Arkansas State,spread,,,,6,0
+West Georgia,2026-09-12T22:45:00+00:00,e65c9341bd5b03632dccdd856859b009,No Kalshi outcomes in latest requested provider snapshot,401868241,Arkansas State,total,,,,6,0
+Alabama State,2026-09-12T19:45:00+00:00,aaed4df3af7a4c8e62da2bda808e49da,No Kalshi outcomes in latest requested provider snapshot,401868326,Troy,spread,,,,6,0
+Alabama State,2026-09-12T19:45:00+00:00,aaed4df3af7a4c8e62da2bda808e49da,No Kalshi outcomes in latest requested provider snapshot,401868326,Troy,total,,,,6,0
+Alcorn State,2026-09-05T20:45:00+00:00,3da928fcc2533b3638a7a05f8cce5d12,No Kalshi outcomes in latest requested provider snapshot,401868356,Southern Miss,spread,,,,6,0
+Alcorn State,2026-09-05T20:45:00+00:00,3da928fcc2533b3638a7a05f8cce5d12,No Kalshi outcomes in latest requested provider snapshot,401868356,Southern Miss,total,,,,6,0
+Northwestern State,2026-09-05T23:15:00+00:00,6def2370b6493e65be537864869f5f20,No Kalshi outcomes in latest requested provider snapshot,401869129,Louisiana Tech,spread,,,,6,0
+Northwestern State,2026-09-05T23:15:00+00:00,6def2370b6493e65be537864869f5f20,No Kalshi outcomes in latest requested provider snapshot,401869129,Louisiana Tech,total,,,,6,0
+Kennesaw State,2026-09-26T22:45:00+00:00,77c3435e651e2d615870c2c25c8dbf71,No Kalshi outcomes in latest requested provider snapshot,401869931,Arkansas State,spread,,,,6,0
+Kennesaw State,2026-09-26T22:45:00+00:00,77c3435e651e2d615870c2c25c8dbf71,No Kalshi outcomes in latest requested provider snapshot,401869931,Arkansas State,total,,,,6,0
+Georgia Southern,2026-09-19T22:45:00+00:00,60c8d1fde1467bde9f2a20b5d4cb7c90,No Kalshi outcomes in latest requested provider snapshot,401869948,Jacksonville State,spread,,,,6,0
+Georgia Southern,2026-09-19T22:45:00+00:00,60c8d1fde1467bde9f2a20b5d4cb7c90,No Kalshi outcomes in latest requested provider snapshot,401869948,Jacksonville State,total,,,,6,0
+Georgia State,2026-09-12T22:45:00+00:00,c9c138c45cb4d0e8a39f962795671ffb,No Kalshi outcomes in latest requested provider snapshot,401869955,Kennesaw State,spread,,,,6,0
+Georgia State,2026-09-12T22:45:00+00:00,c9c138c45cb4d0e8a39f962795671ffb,No Kalshi outcomes in latest requested provider snapshot,401869955,Kennesaw State,total,,,,6,0
+Mercyhurst,2026-09-26T22:45:00+00:00,4d7e7ede70991b52414228a5fd0b303d,No Kalshi outcomes in latest requested provider snapshot,401870745,Western Kentucky,spread,,,,6,0
+Nicholls,2026-09-19T22:45:00+00:00,0ce2e66203e1c66f3f2687fdccd37408,No Kalshi outcomes in latest requested provider snapshot,401870764,Sam Houston,spread,,,,6,0
+Nicholls,2026-09-19T22:45:00+00:00,0ce2e66203e1c66f3f2687fdccd37408,No Kalshi outcomes in latest requested provider snapshot,401870764,Sam Houston,total,,,,6,0
+Mercyhurst,2026-09-06T00:45:00+00:00,5df98ab50cf92b2a49fd7ad6f5d98b67,No Kalshi outcomes in latest requested provider snapshot,401870790,New Mexico State,spread,,,,6,0
+Mercyhurst,2026-09-06T00:45:00+00:00,5df98ab50cf92b2a49fd7ad6f5d98b67,No Kalshi outcomes in latest requested provider snapshot,401870790,New Mexico State,total,,,,6,0
+Liberty,2026-11-08T00:45:00+00:00,2dd995baa931f5b063cb50ddbe821d74,No Kalshi outcomes in latest requested provider snapshot,401870795,New Mexico State,spread,,,,6,0
+Liberty,2026-11-08T00:45:00+00:00,2dd995baa931f5b063cb50ddbe821d74,No Kalshi outcomes in latest requested provider snapshot,401870795,New Mexico State,total,,,,6,0
+New Mexico State,2026-11-14T19:45:00+00:00,8a0a3acc1b435727e1e571600aecb68f,No Kalshi outcomes in latest requested provider snapshot,401870796,Missouri State,spread,,,,6,0
+New Mexico State,2026-11-14T19:45:00+00:00,8a0a3acc1b435727e1e571600aecb68f,No Kalshi outcomes in latest requested provider snapshot,401870796,Missouri State,total,,,,6,0
+Lindenwood,2026-09-12T22:45:00+00:00,dd26f75c6a8efab5ecb852bbfa85ef6c,No Kalshi outcomes in latest requested provider snapshot,401871046,Missouri State,spread,,,,6,0
+Lindenwood,2026-09-12T22:45:00+00:00,dd26f75c6a8efab5ecb852bbfa85ef6c,No Kalshi outcomes in latest requested provider snapshot,401871046,Missouri State,total,,,,6,0
+Marshall,2026-09-19T22:15:00+00:00,fa9113ed354c9a40e487f5b923b4238f,No Kalshi outcomes in latest requested provider snapshot,401871047,Missouri State,spread,,,,6,0
+Marshall,2026-09-19T22:15:00+00:00,fa9113ed354c9a40e487f5b923b4238f,No Kalshi outcomes in latest requested provider snapshot,401871047,Missouri State,total,,,,6,0
+Middle Tennessee,2026-09-26T22:45:00+00:00,fe0fb2e29062d93898ebdd583329194d,No Kalshi outcomes in latest requested provider snapshot,401871048,Jacksonville State,spread,,,,6,0
+Middle Tennessee,2026-09-26T22:45:00+00:00,fe0fb2e29062d93898ebdd583329194d,No Kalshi outcomes in latest requested provider snapshot,401871048,Jacksonville State,total,,,,6,0
+Western Kentucky,2026-10-01T23:45:00+00:00,b0998b3474fea9dee080784b8da01048,No Kalshi outcomes in latest requested provider snapshot,401871049,New Mexico State,spread,,,,6,0
+Western Kentucky,2026-10-01T23:45:00+00:00,b0998b3474fea9dee080784b8da01048,No Kalshi outcomes in latest requested provider snapshot,401871049,New Mexico State,total,,,,6,0
+Jacksonville State,2026-10-28T23:45:00+00:00,cf6c89492427cb54521b70e7c5dc5993,No Kalshi outcomes in latest requested provider snapshot,401871057,New Mexico State,spread,,,,6,0
+Jacksonville State,2026-10-28T23:45:00+00:00,cf6c89492427cb54521b70e7c5dc5993,No Kalshi outcomes in latest requested provider snapshot,401871057,New Mexico State,total,,,,6,0
+New Mexico State,2026-10-07T23:15:00+00:00,9aa0a267b153a6cc0d6c3e5746e78213,No Kalshi outcomes in latest requested provider snapshot,401871066,Florida International,spread,,,,6,0
+New Mexico State,2026-10-07T23:15:00+00:00,9aa0a267b153a6cc0d6c3e5746e78213,No Kalshi outcomes in latest requested provider snapshot,401871066,Florida International,total,,,,6,0
+New Mexico State,2026-10-21T23:45:00+00:00,b04425f83695783f343344ca6d33261c,No Kalshi outcomes in latest requested provider snapshot,401871070,Sam Houston,spread,,,,6,0
+New Mexico State,2026-10-21T23:45:00+00:00,b04425f83695783f343344ca6d33261c,No Kalshi outcomes in latest requested provider snapshot,401871070,Sam Houston,total,,,,6,0
+Delaware,2026-11-21T19:45:00+00:00,96d5698a996feb547e098ba4b2178c0c,No Kalshi outcomes in latest requested provider snapshot,401871077,New Mexico State,spread,,,,6,0
+Delaware,2026-11-21T19:45:00+00:00,96d5698a996feb547e098ba4b2178c0c,No Kalshi outcomes in latest requested provider snapshot,401871077,New Mexico State,total,,,,6,0
+New Mexico State,2026-11-28T18:45:00+00:00,200466f41d944b2706e404635298ebf6,No Kalshi outcomes in latest requested provider snapshot,401871083,Middle Tennessee,spread,,,,6,0
+New Mexico State,2026-11-28T18:45:00+00:00,200466f41d944b2706e404635298ebf6,No Kalshi outcomes in latest requested provider snapshot,401871083,Middle Tennessee,total,,,,6,0
