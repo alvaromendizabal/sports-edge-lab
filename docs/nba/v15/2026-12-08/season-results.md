@@ -66,4 +66,4 @@ The game ID preserves leading zeros. Each market has its own issue state and tim
 
 ## Latest production execution
 
-The December 8 production journal recorded all 30 substages complete, zero remaining, and verified GitHub publication. It contains 718 events over 245.413 seconds. The slowest substage, cross-sport validation, took 62.253 seconds. [Actual terminal progress by stage and substage](actual-run-1118/README.md)
+The December 8 owner ran from 12:22:38 to 12:26:56 p.m. Pacific. Its timed execution took 261.209 seconds. All five stages and 30 substages completed, with 201 activities, 765 journal entries and zero logged failures. The return verified 165 GitHub files. [Explore the full progress journal](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#progress) · [Production shareable outputs](../owner-runs/20261208T202238.547884Z-3163cf/shareable/)
