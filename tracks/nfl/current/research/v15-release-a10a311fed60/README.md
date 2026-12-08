@@ -1,5 +1,7 @@
 # NFL owner release after the Dallas–Seattle final
 
+[Download the verified offline dashboard, all 16 card images, 993-grade ledger and Python driver](https://github.com/alvaromendizabal/sports-edge-lab/raw/refs/heads/main/tracks/nfl/current/research/v15-release-a10a311fed60/NFL_V15_Week13_Validation_and_Cards.zip) · [Verify the dashboard ZIP checksum](board-bundle-sha256.txt)
+
 [2026 validation on every completed fixture](../v15-weekly-expert-aggregation-20261207/README.md) · [Weekly cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Cold qualification log](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/qualified-release/cold-progress.html) · [Warm qualification log](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/qualified-release/warm-progress.html)
 
 Run the installed command in your NFL owner SageMaker terminal.
