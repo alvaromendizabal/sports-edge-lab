@@ -1,3 +1,7 @@
+## FBS owner and results · December 8, 2026
+
+[Launch V178](v15/owner-runs/v178-qualified/README.md) · [All-season winner comparison and model audit](v15/research/2026-12-08-complete-season-v178/README.md) · [Every signed model leader](v15/research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Latest pregame picks](v15/forward/week.md)
+
 ## FBS season and owner launch · December 8, 2026
 
 [Launch the qualified V177 executable](v15/owner-runs/v177-qualified/README.md) · [2026 model leaders and signed game grades](v15/research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Current pregame picks](v15/forward/week.md)

@@ -1,0 +1,11 @@
+registered_model,role,original_team_correct,original_team_graded,same_games_two_sided_model_correct,same_games_two_sided_graded,same_games_two_sided_kalshi_correct,trade_only_model_correct,trade_only_graded,trade_only_kalshi_correct,mixed_reference_correct,mixed_reference_graded,issue_status
+joint_margin_b3b59c676851,ungated archived football component,675,901,664,890,692,11,11,11,703,901,retrospective directional replay
+native_calibration,archived unconditional team model,704,901,693,890,692,11,11,11,703,901,retrospective directional replay
+ridge2020/half_book_margin/192,archived unconditional team model,704,901,693,890,692,11,11,11,703,901,retrospective directional replay
+trees2020_global,ungated archived football component,672,901,661,890,692,11,11,11,703,901,retrospective directional replay
+trees2020_local160,ungated archived football component,678,901,667,890,692,11,11,11,703,901,retrospective directional replay
+trees2020_point,ungated archived football component,675,901,664,890,692,11,11,11,703,901,retrospective directional replay
+v153_qual_mask_joint148_football_extra_trees_since_2020_original,ungated archived football component,675,901,664,890,692,11,11,11,703,901,retrospective directional replay
+v153_qual_mask_joint148_football_ridge_since_2020_mask_form,ungated archived football component,653,901,642,890,692,11,11,11,703,901,retrospective directional replay
+v153_qual_ridge_margin_2020_controls_graph_common_opponents,ungated archived football component,665,901,654,890,692,11,11,11,703,901,retrospective directional replay
+v153_qual_ridge_margin_2020_controls_graph_without_venue_flag,ungated archived football component,668,901,657,890,692,11,11,11,703,901,retrospective directional replay

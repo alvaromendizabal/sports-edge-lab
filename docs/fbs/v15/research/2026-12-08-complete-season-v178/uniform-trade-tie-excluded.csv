@@ -1,0 +1,3 @@
+model,model_correct,graded,kalshi_correct,model_only,kalshi_only,half_dollar_excluded
+native_calibration,703,895,698,11,6,6
+ridge2020/half_book_margin/192,699,895,698,15,14,6
