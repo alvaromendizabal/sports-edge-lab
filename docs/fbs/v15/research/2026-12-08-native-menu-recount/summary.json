@@ -1,0 +1,30 @@
+{
+  "production_manifest_sha256": "d08b9c95773682d975bff56d0dfbe3d22e4f90ee949094fe7c1ee0ce87140516",
+  "scope": "2026 FBS completed spread and total menus",
+  "ranking_disagreements": 0,
+  "certification_disagreements": 0,
+  "markets": {
+    "spread": {
+      "below_old_floor": 143,
+      "first_rank_tied": 88,
+      "both_ranks_tied": 79,
+      "terms": 26322,
+      "eligible_two_sided": 12973,
+      "fixtures": 901,
+      "observed": 897,
+      "certified": 658,
+      "without_certification": 243
+    },
+    "total": {
+      "below_old_floor": 134,
+      "first_rank_tied": 104,
+      "both_ranks_tied": 94,
+      "terms": 17113,
+      "eligible_two_sided": 8199,
+      "fixtures": 901,
+      "observed": 892,
+      "certified": 606,
+      "without_certification": 295
+    }
+  }
+}

@@ -1,0 +1,25 @@
+panel,market,portfolio,prior_only,weekly_only,prior_correct,weekly_correct,graded
+latest available including cached native,spread,three FBS families,183,188,442,447,899
+latest available including cached native,spread,five archive curves,68,59,462,453,899
+latest available including cached native,total,three FBS families,194,210,431,447,900
+latest available including cached native,total,five archive curves,26,16,446,436,900
+latest available including cached native,winner,three FBS families,5,7,673,675,874
+latest available including cached native,winner,five archive curves,6,4,677,675,874
+native certified or established,spread,three FBS families,129,150,318,339,658
+native certified or established,spread,five archive curves,64,55,333,324,658
+native certified or established,total,three FBS families,131,115,310,294,606
+native certified or established,total,five archive curves,18,17,306,305,606
+native certified or established,winner,three FBS families,5,7,587,589,780
+native certified or established,winner,five archive curves,6,4,591,589,780
+native observed,spread,three FBS families,183,188,440,445,897
+native observed,spread,five archive curves,68,59,460,451,897
+native observed,total,three FBS families,194,209,429,444,892
+native observed,total,five archive curves,25,16,444,435,892
+provider observed,spread,three FBS families,114,118,314,318,630
+provider observed,spread,five archive curves,128,141,314,327,630
+provider observed,total,three FBS families,146,160,383,397,765
+provider observed,total,five archive curves,19,17,383,381,765
+provider observed,winner,three FBS families,9,12,576,579,765
+provider observed,winner,five archive curves,3,1,579,577,765
+native expanded exact winner,winner,three FBS families,5,7,616,618,816
+native expanded exact winner,winner,five archive curves,6,4,620,618,816

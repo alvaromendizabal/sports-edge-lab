@@ -1,0 +1,361 @@
+panel,market,portfolio,freeze_utc,earlier_settled,held,weekly_warmup,adaptive_uses_weekly,earlier_weekly_correct,earlier_full_prior_correct
+latest available including cached native,spread,three FBS families,2026-08-24T07:00:00+00:00,0,8,True,False,0,0
+latest available including cached native,spread,three FBS families,2026-08-31T07:00:00+00:00,8,90,True,False,8,6
+latest available including cached native,spread,three FBS families,2026-09-07T07:00:00+00:00,98,87,False,True,48,41
+latest available including cached native,spread,three FBS families,2026-09-14T07:00:00+00:00,185,75,False,True,95,87
+latest available including cached native,spread,three FBS families,2026-09-21T07:00:00+00:00,260,70,False,True,138,125
+latest available including cached native,spread,three FBS families,2026-09-28T07:00:00+00:00,330,58,False,True,172,159
+latest available including cached native,spread,three FBS families,2026-10-05T07:00:00+00:00,388,58,False,True,194,185
+latest available including cached native,spread,three FBS families,2026-10-12T07:00:00+00:00,446,62,False,True,225,213
+latest available including cached native,spread,three FBS families,2026-10-19T07:00:00+00:00,508,56,False,True,260,247
+latest available including cached native,spread,three FBS families,2026-10-26T07:00:00+00:00,564,56,False,True,292,275
+latest available including cached native,spread,three FBS families,2026-11-02T08:00:00+00:00,620,63,False,True,319,301
+latest available including cached native,spread,three FBS families,2026-11-09T08:00:00+00:00,683,67,False,True,338,329
+latest available including cached native,spread,three FBS families,2026-11-16T08:00:00+00:00,750,70,False,True,379,361
+latest available including cached native,spread,three FBS families,2026-11-23T08:00:00+00:00,820,69,False,True,407,402
+latest available including cached native,spread,three FBS families,2026-11-30T08:00:00+00:00,889,10,False,True,443,437
+latest available including cached native,spread,five archive curves,2026-08-24T07:00:00+00:00,0,8,True,False,0,0
+latest available including cached native,spread,five archive curves,2026-08-31T07:00:00+00:00,8,90,True,False,8,3
+latest available including cached native,spread,five archive curves,2026-09-07T07:00:00+00:00,98,87,False,False,48,51
+latest available including cached native,spread,five archive curves,2026-09-14T07:00:00+00:00,185,75,False,False,100,104
+latest available including cached native,spread,five archive curves,2026-09-21T07:00:00+00:00,260,70,False,False,130,134
+latest available including cached native,spread,five archive curves,2026-09-28T07:00:00+00:00,330,58,False,False,165,171
+latest available including cached native,spread,five archive curves,2026-10-05T07:00:00+00:00,388,58,False,False,204,210
+latest available including cached native,spread,five archive curves,2026-10-12T07:00:00+00:00,446,62,False,False,236,242
+latest available including cached native,spread,five archive curves,2026-10-19T07:00:00+00:00,508,56,False,False,264,270
+latest available including cached native,spread,five archive curves,2026-10-26T07:00:00+00:00,564,56,False,False,290,296
+latest available including cached native,spread,five archive curves,2026-11-02T08:00:00+00:00,620,63,False,False,313,319
+latest available including cached native,spread,five archive curves,2026-11-09T08:00:00+00:00,683,67,False,False,343,355
+latest available including cached native,spread,five archive curves,2026-11-16T08:00:00+00:00,750,70,False,False,376,388
+latest available including cached native,spread,five archive curves,2026-11-23T08:00:00+00:00,820,69,False,False,409,420
+latest available including cached native,spread,five archive curves,2026-11-30T08:00:00+00:00,889,10,False,False,446,456
+latest available including cached native,total,three FBS families,2026-08-24T07:00:00+00:00,0,8,True,False,0,0
+latest available including cached native,total,three FBS families,2026-08-31T07:00:00+00:00,8,90,True,False,5,3
+latest available including cached native,total,three FBS families,2026-09-07T07:00:00+00:00,98,87,False,True,52,41
+latest available including cached native,total,three FBS families,2026-09-14T07:00:00+00:00,185,74,False,True,91,85
+latest available including cached native,total,three FBS families,2026-09-21T07:00:00+00:00,259,71,False,True,128,115
+latest available including cached native,total,three FBS families,2026-09-28T07:00:00+00:00,330,59,False,True,165,150
+latest available including cached native,total,three FBS families,2026-10-05T07:00:00+00:00,389,58,False,True,189,175
+latest available including cached native,total,three FBS families,2026-10-12T07:00:00+00:00,447,62,False,True,217,198
+latest available including cached native,total,three FBS families,2026-10-19T07:00:00+00:00,509,56,False,True,248,233
+latest available including cached native,total,three FBS families,2026-10-26T07:00:00+00:00,565,56,False,True,276,258
+latest available including cached native,total,three FBS families,2026-11-02T08:00:00+00:00,621,63,False,True,304,281
+latest available including cached native,total,three FBS families,2026-11-09T08:00:00+00:00,684,67,False,True,338,310
+latest available including cached native,total,three FBS families,2026-11-16T08:00:00+00:00,751,70,False,True,378,344
+latest available including cached native,total,three FBS families,2026-11-23T08:00:00+00:00,821,69,False,True,407,383
+latest available including cached native,total,three FBS families,2026-11-30T08:00:00+00:00,890,10,False,True,443,423
+latest available including cached native,total,five archive curves,2026-08-24T07:00:00+00:00,0,8,True,False,0,0
+latest available including cached native,total,five archive curves,2026-08-31T07:00:00+00:00,8,90,True,False,5,5
+latest available including cached native,total,five archive curves,2026-09-07T07:00:00+00:00,98,87,False,False,52,52
+latest available including cached native,total,five archive curves,2026-09-14T07:00:00+00:00,185,74,False,False,94,94
+latest available including cached native,total,five archive curves,2026-09-21T07:00:00+00:00,259,71,False,False,129,129
+latest available including cached native,total,five archive curves,2026-09-28T07:00:00+00:00,330,59,False,False,162,162
+latest available including cached native,total,five archive curves,2026-10-05T07:00:00+00:00,389,58,False,False,193,193
+latest available including cached native,total,five archive curves,2026-10-12T07:00:00+00:00,447,62,False,False,223,223
+latest available including cached native,total,five archive curves,2026-10-19T07:00:00+00:00,509,56,False,False,252,252
+latest available including cached native,total,five archive curves,2026-10-26T07:00:00+00:00,565,56,False,False,282,286
+latest available including cached native,total,five archive curves,2026-11-02T08:00:00+00:00,621,63,False,False,306,310
+latest available including cached native,total,five archive curves,2026-11-09T08:00:00+00:00,684,67,False,False,339,344
+latest available including cached native,total,five archive curves,2026-11-16T08:00:00+00:00,751,70,False,False,369,374
+latest available including cached native,total,five archive curves,2026-11-23T08:00:00+00:00,821,69,False,False,399,409
+latest available including cached native,total,five archive curves,2026-11-30T08:00:00+00:00,890,10,False,False,429,439
+latest available including cached native,winner,three FBS families,2026-08-24T07:00:00+00:00,0,7,True,False,0,0
+latest available including cached native,winner,three FBS families,2026-08-31T07:00:00+00:00,7,80,True,False,5,5
+latest available including cached native,winner,three FBS families,2026-09-07T07:00:00+00:00,87,79,False,False,78,78
+latest available including cached native,winner,three FBS families,2026-09-14T07:00:00+00:00,166,68,False,False,147,148
+latest available including cached native,winner,three FBS families,2026-09-21T07:00:00+00:00,234,70,False,False,206,207
+latest available including cached native,winner,three FBS families,2026-09-28T07:00:00+00:00,304,59,False,False,266,267
+latest available including cached native,winner,three FBS families,2026-10-05T07:00:00+00:00,363,58,False,False,313,313
+latest available including cached native,winner,three FBS families,2026-10-12T07:00:00+00:00,421,62,False,False,352,353
+latest available including cached native,winner,three FBS families,2026-10-19T07:00:00+00:00,483,56,False,False,393,393
+latest available including cached native,winner,three FBS families,2026-10-26T07:00:00+00:00,539,56,False,True,427,426
+latest available including cached native,winner,three FBS families,2026-11-02T08:00:00+00:00,595,63,False,True,472,470
+latest available including cached native,winner,three FBS families,2026-11-09T08:00:00+00:00,658,67,False,True,516,512
+latest available including cached native,winner,three FBS families,2026-11-16T08:00:00+00:00,725,70,False,True,562,558
+latest available including cached native,winner,three FBS families,2026-11-23T08:00:00+00:00,795,69,False,True,614,611
+latest available including cached native,winner,three FBS families,2026-11-30T08:00:00+00:00,864,10,False,True,667,665
+latest available including cached native,winner,five archive curves,2026-08-24T07:00:00+00:00,0,7,True,False,0,0
+latest available including cached native,winner,five archive curves,2026-08-31T07:00:00+00:00,7,80,True,False,5,5
+latest available including cached native,winner,five archive curves,2026-09-07T07:00:00+00:00,87,79,False,False,78,78
+latest available including cached native,winner,five archive curves,2026-09-14T07:00:00+00:00,166,68,False,False,148,148
+latest available including cached native,winner,five archive curves,2026-09-21T07:00:00+00:00,234,70,False,True,208,207
+latest available including cached native,winner,five archive curves,2026-09-28T07:00:00+00:00,304,59,False,True,268,267
+latest available including cached native,winner,five archive curves,2026-10-05T07:00:00+00:00,363,58,False,False,311,311
+latest available including cached native,winner,five archive curves,2026-10-12T07:00:00+00:00,421,62,False,True,350,349
+latest available including cached native,winner,five archive curves,2026-10-19T07:00:00+00:00,483,56,False,False,391,392
+latest available including cached native,winner,five archive curves,2026-10-26T07:00:00+00:00,539,56,False,False,428,429
+latest available including cached native,winner,five archive curves,2026-11-02T08:00:00+00:00,595,63,False,False,473,474
+latest available including cached native,winner,five archive curves,2026-11-09T08:00:00+00:00,658,67,False,False,517,519
+latest available including cached native,winner,five archive curves,2026-11-16T08:00:00+00:00,725,70,False,False,563,565
+latest available including cached native,winner,five archive curves,2026-11-23T08:00:00+00:00,795,69,False,False,615,617
+latest available including cached native,winner,five archive curves,2026-11-30T08:00:00+00:00,864,10,False,False,667,669
+native certified or established,spread,three FBS families,2026-08-24T07:00:00+00:00,0,7,True,False,0,0
+native certified or established,spread,three FBS families,2026-08-31T07:00:00+00:00,7,67,True,False,7,5
+native certified or established,spread,three FBS families,2026-09-07T07:00:00+00:00,74,66,False,True,40,33
+native certified or established,spread,three FBS families,2026-09-14T07:00:00+00:00,140,53,False,True,77,63
+native certified or established,spread,three FBS families,2026-09-21T07:00:00+00:00,193,54,False,True,104,92
+native certified or established,spread,three FBS families,2026-09-28T07:00:00+00:00,247,42,False,True,130,118
+native certified or established,spread,three FBS families,2026-10-05T07:00:00+00:00,289,41,False,True,153,137
+native certified or established,spread,three FBS families,2026-10-12T07:00:00+00:00,330,40,False,True,177,153
+native certified or established,spread,three FBS families,2026-10-19T07:00:00+00:00,370,42,False,True,201,176
+native certified or established,spread,three FBS families,2026-10-26T07:00:00+00:00,412,45,False,True,227,194
+native certified or established,spread,three FBS families,2026-11-02T08:00:00+00:00,457,38,False,True,250,218
+native certified or established,spread,three FBS families,2026-11-09T08:00:00+00:00,495,49,False,True,262,231
+native certified or established,spread,three FBS families,2026-11-16T08:00:00+00:00,544,51,False,True,288,260
+native certified or established,spread,three FBS families,2026-11-23T08:00:00+00:00,595,53,False,True,306,288
+native certified or established,spread,three FBS families,2026-11-30T08:00:00+00:00,648,10,False,True,335,313
+native certified or established,spread,five archive curves,2026-08-24T07:00:00+00:00,0,7,True,False,0,0
+native certified or established,spread,five archive curves,2026-08-31T07:00:00+00:00,7,67,True,False,7,2
+native certified or established,spread,five archive curves,2026-09-07T07:00:00+00:00,74,66,False,False,40,40
+native certified or established,spread,five archive curves,2026-09-14T07:00:00+00:00,140,53,False,False,76,78
+native certified or established,spread,five archive curves,2026-09-21T07:00:00+00:00,193,54,False,False,96,97
+native certified or established,spread,five archive curves,2026-09-28T07:00:00+00:00,247,42,False,False,122,125
+native certified or established,spread,five archive curves,2026-10-05T07:00:00+00:00,289,41,False,False,139,149
+native certified or established,spread,five archive curves,2026-10-12T07:00:00+00:00,330,40,False,False,163,173
+native certified or established,spread,five archive curves,2026-10-19T07:00:00+00:00,370,42,False,False,181,191
+native certified or established,spread,five archive curves,2026-10-26T07:00:00+00:00,412,45,False,False,202,212
+native certified or established,spread,five archive curves,2026-11-02T08:00:00+00:00,457,38,False,False,220,230
+native certified or established,spread,five archive curves,2026-11-09T08:00:00+00:00,495,49,False,False,237,250
+native certified or established,spread,five archive curves,2026-11-16T08:00:00+00:00,544,51,False,False,262,271
+native certified or established,spread,five archive curves,2026-11-23T08:00:00+00:00,595,53,False,False,289,299
+native certified or established,spread,five archive curves,2026-11-30T08:00:00+00:00,648,10,False,False,317,327
+native certified or established,total,three FBS families,2026-08-24T07:00:00+00:00,0,5,True,False,0,0
+native certified or established,total,three FBS families,2026-08-31T07:00:00+00:00,5,65,True,False,3,4
+native certified or established,total,three FBS families,2026-09-07T07:00:00+00:00,70,46,False,True,34,32
+native certified or established,total,three FBS families,2026-09-14T07:00:00+00:00,116,42,False,False,52,52
+native certified or established,total,three FBS families,2026-09-21T07:00:00+00:00,158,51,False,False,75,77
+native certified or established,total,three FBS families,2026-09-28T07:00:00+00:00,209,39,False,True,103,99
+native certified or established,total,three FBS families,2026-10-05T07:00:00+00:00,248,40,False,False,117,122
+native certified or established,total,three FBS families,2026-10-12T07:00:00+00:00,288,43,False,False,140,142
+native certified or established,total,three FBS families,2026-10-19T07:00:00+00:00,331,39,False,False,163,166
+native certified or established,total,three FBS families,2026-10-26T07:00:00+00:00,370,40,False,False,184,185
+native certified or established,total,three FBS families,2026-11-02T08:00:00+00:00,410,43,False,False,204,205
+native certified or established,total,three FBS families,2026-11-09T08:00:00+00:00,453,44,False,False,224,229
+native certified or established,total,three FBS families,2026-11-16T08:00:00+00:00,497,45,False,False,244,254
+native certified or established,total,three FBS families,2026-11-23T08:00:00+00:00,542,54,False,False,263,273
+native certified or established,total,three FBS families,2026-11-30T08:00:00+00:00,596,10,False,False,289,304
+native certified or established,total,five archive curves,2026-08-24T07:00:00+00:00,0,5,True,False,0,0
+native certified or established,total,five archive curves,2026-08-31T07:00:00+00:00,5,65,True,False,3,3
+native certified or established,total,five archive curves,2026-09-07T07:00:00+00:00,70,46,False,False,34,34
+native certified or established,total,five archive curves,2026-09-14T07:00:00+00:00,116,42,False,False,52,53
+native certified or established,total,five archive curves,2026-09-21T07:00:00+00:00,158,51,False,False,74,77
+native certified or established,total,five archive curves,2026-09-28T07:00:00+00:00,209,39,False,False,102,105
+native certified or established,total,five archive curves,2026-10-05T07:00:00+00:00,248,40,False,False,122,125
+native certified or established,total,five archive curves,2026-10-12T07:00:00+00:00,288,43,False,False,145,148
+native certified or established,total,five archive curves,2026-10-19T07:00:00+00:00,331,39,False,False,168,171
+native certified or established,total,five archive curves,2026-10-26T07:00:00+00:00,370,40,False,False,188,191
+native certified or established,total,five archive curves,2026-11-02T08:00:00+00:00,410,43,False,False,210,213
+native certified or established,total,five archive curves,2026-11-09T08:00:00+00:00,453,44,False,False,232,234
+native certified or established,total,five archive curves,2026-11-16T08:00:00+00:00,497,45,False,False,254,256
+native certified or established,total,five archive curves,2026-11-23T08:00:00+00:00,542,54,False,False,272,275
+native certified or established,total,five archive curves,2026-11-30T08:00:00+00:00,596,10,False,False,298,299
+native certified or established,winner,three FBS families,2026-08-24T07:00:00+00:00,0,7,True,False,0,0
+native certified or established,winner,three FBS families,2026-08-31T07:00:00+00:00,7,61,True,False,5,5
+native certified or established,winner,three FBS families,2026-09-07T07:00:00+00:00,68,57,False,False,59,59
+native certified or established,winner,three FBS families,2026-09-14T07:00:00+00:00,125,57,False,False,106,107
+native certified or established,winner,three FBS families,2026-09-21T07:00:00+00:00,182,66,False,False,155,156
+native certified or established,winner,three FBS families,2026-09-28T07:00:00+00:00,248,55,False,False,211,212
+native certified or established,winner,three FBS families,2026-10-05T07:00:00+00:00,303,55,False,False,254,254
+native certified or established,winner,three FBS families,2026-10-12T07:00:00+00:00,358,58,False,False,292,293
+native certified or established,winner,three FBS families,2026-10-19T07:00:00+00:00,416,53,False,False,329,329
+native certified or established,winner,three FBS families,2026-10-26T07:00:00+00:00,469,49,False,True,360,359
+native certified or established,winner,three FBS families,2026-11-02T08:00:00+00:00,518,58,False,True,399,397
+native certified or established,winner,three FBS families,2026-11-09T08:00:00+00:00,576,63,False,True,440,436
+native certified or established,winner,three FBS families,2026-11-16T08:00:00+00:00,639,65,False,True,483,479
+native certified or established,winner,three FBS families,2026-11-23T08:00:00+00:00,704,66,False,True,530,527
+native certified or established,winner,three FBS families,2026-11-30T08:00:00+00:00,770,10,False,True,581,579
+native certified or established,winner,five archive curves,2026-08-24T07:00:00+00:00,0,7,True,False,0,0
+native certified or established,winner,five archive curves,2026-08-31T07:00:00+00:00,7,61,True,False,5,5
+native certified or established,winner,five archive curves,2026-09-07T07:00:00+00:00,68,57,False,False,59,59
+native certified or established,winner,five archive curves,2026-09-14T07:00:00+00:00,125,57,False,False,107,107
+native certified or established,winner,five archive curves,2026-09-21T07:00:00+00:00,182,66,False,True,157,156
+native certified or established,winner,five archive curves,2026-09-28T07:00:00+00:00,248,55,False,True,213,212
+native certified or established,winner,five archive curves,2026-10-05T07:00:00+00:00,303,55,False,False,252,252
+native certified or established,winner,five archive curves,2026-10-12T07:00:00+00:00,358,58,False,True,290,289
+native certified or established,winner,five archive curves,2026-10-19T07:00:00+00:00,416,53,False,False,327,328
+native certified or established,winner,five archive curves,2026-10-26T07:00:00+00:00,469,49,False,False,361,362
+native certified or established,winner,five archive curves,2026-11-02T08:00:00+00:00,518,58,False,False,400,401
+native certified or established,winner,five archive curves,2026-11-09T08:00:00+00:00,576,63,False,False,441,443
+native certified or established,winner,five archive curves,2026-11-16T08:00:00+00:00,639,65,False,False,484,486
+native certified or established,winner,five archive curves,2026-11-23T08:00:00+00:00,704,66,False,False,531,533
+native certified or established,winner,five archive curves,2026-11-30T08:00:00+00:00,770,10,False,False,581,583
+native observed,spread,three FBS families,2026-08-24T07:00:00+00:00,0,8,True,False,0,0
+native observed,spread,three FBS families,2026-08-31T07:00:00+00:00,8,90,True,False,8,6
+native observed,spread,three FBS families,2026-09-07T07:00:00+00:00,98,87,False,True,48,41
+native observed,spread,three FBS families,2026-09-14T07:00:00+00:00,185,74,False,True,95,87
+native observed,spread,three FBS families,2026-09-21T07:00:00+00:00,259,70,False,True,137,124
+native observed,spread,three FBS families,2026-09-28T07:00:00+00:00,329,58,False,True,171,158
+native observed,spread,three FBS families,2026-10-05T07:00:00+00:00,387,58,False,True,193,184
+native observed,spread,three FBS families,2026-10-12T07:00:00+00:00,445,62,False,True,224,212
+native observed,spread,three FBS families,2026-10-19T07:00:00+00:00,507,56,False,True,259,246
+native observed,spread,three FBS families,2026-10-26T07:00:00+00:00,563,56,False,True,291,274
+native observed,spread,three FBS families,2026-11-02T08:00:00+00:00,619,63,False,True,318,300
+native observed,spread,three FBS families,2026-11-09T08:00:00+00:00,682,67,False,True,337,328
+native observed,spread,three FBS families,2026-11-16T08:00:00+00:00,749,69,False,True,378,360
+native observed,spread,three FBS families,2026-11-23T08:00:00+00:00,818,69,False,True,405,400
+native observed,spread,three FBS families,2026-11-30T08:00:00+00:00,887,10,False,True,441,435
+native observed,spread,five archive curves,2026-08-24T07:00:00+00:00,0,8,True,False,0,0
+native observed,spread,five archive curves,2026-08-31T07:00:00+00:00,8,90,True,False,8,3
+native observed,spread,five archive curves,2026-09-07T07:00:00+00:00,98,87,False,False,48,51
+native observed,spread,five archive curves,2026-09-14T07:00:00+00:00,185,74,False,False,100,104
+native observed,spread,five archive curves,2026-09-21T07:00:00+00:00,259,70,False,False,129,133
+native observed,spread,five archive curves,2026-09-28T07:00:00+00:00,329,58,False,False,164,170
+native observed,spread,five archive curves,2026-10-05T07:00:00+00:00,387,58,False,False,203,209
+native observed,spread,five archive curves,2026-10-12T07:00:00+00:00,445,62,False,False,235,241
+native observed,spread,five archive curves,2026-10-19T07:00:00+00:00,507,56,False,False,263,269
+native observed,spread,five archive curves,2026-10-26T07:00:00+00:00,563,56,False,False,289,295
+native observed,spread,five archive curves,2026-11-02T08:00:00+00:00,619,63,False,False,312,318
+native observed,spread,five archive curves,2026-11-09T08:00:00+00:00,682,67,False,False,342,354
+native observed,spread,five archive curves,2026-11-16T08:00:00+00:00,749,69,False,False,375,387
+native observed,spread,five archive curves,2026-11-23T08:00:00+00:00,818,69,False,False,407,418
+native observed,spread,five archive curves,2026-11-30T08:00:00+00:00,887,10,False,False,444,454
+native observed,total,three FBS families,2026-08-24T07:00:00+00:00,0,8,True,False,0,0
+native observed,total,three FBS families,2026-08-31T07:00:00+00:00,8,90,True,False,5,3
+native observed,total,three FBS families,2026-09-07T07:00:00+00:00,98,87,False,True,52,41
+native observed,total,three FBS families,2026-09-14T07:00:00+00:00,185,72,False,True,91,85
+native observed,total,three FBS families,2026-09-21T07:00:00+00:00,257,71,False,True,128,115
+native observed,total,three FBS families,2026-09-28T07:00:00+00:00,328,58,False,True,165,150
+native observed,total,three FBS families,2026-10-05T07:00:00+00:00,386,58,False,True,189,175
+native observed,total,three FBS families,2026-10-12T07:00:00+00:00,444,62,False,True,217,198
+native observed,total,three FBS families,2026-10-19T07:00:00+00:00,506,56,False,True,248,233
+native observed,total,three FBS families,2026-10-26T07:00:00+00:00,562,55,False,True,276,258
+native observed,total,three FBS families,2026-11-02T08:00:00+00:00,617,60,False,True,303,281
+native observed,total,three FBS families,2026-11-09T08:00:00+00:00,677,67,False,True,335,308
+native observed,total,three FBS families,2026-11-16T08:00:00+00:00,744,69,False,True,375,342
+native observed,total,three FBS families,2026-11-23T08:00:00+00:00,813,69,False,True,404,381
+native observed,total,three FBS families,2026-11-30T08:00:00+00:00,882,10,False,True,440,421
+native observed,total,five archive curves,2026-08-24T07:00:00+00:00,0,8,True,False,0,0
+native observed,total,five archive curves,2026-08-31T07:00:00+00:00,8,90,True,False,5,5
+native observed,total,five archive curves,2026-09-07T07:00:00+00:00,98,87,False,False,52,52
+native observed,total,five archive curves,2026-09-14T07:00:00+00:00,185,72,False,False,94,94
+native observed,total,five archive curves,2026-09-21T07:00:00+00:00,257,71,False,False,129,129
+native observed,total,five archive curves,2026-09-28T07:00:00+00:00,328,58,False,False,162,162
+native observed,total,five archive curves,2026-10-05T07:00:00+00:00,386,58,False,False,193,193
+native observed,total,five archive curves,2026-10-12T07:00:00+00:00,444,62,False,False,223,223
+native observed,total,five archive curves,2026-10-19T07:00:00+00:00,506,56,False,False,252,252
+native observed,total,five archive curves,2026-10-26T07:00:00+00:00,562,55,False,False,282,286
+native observed,total,five archive curves,2026-11-02T08:00:00+00:00,617,60,False,False,306,310
+native observed,total,five archive curves,2026-11-09T08:00:00+00:00,677,67,False,False,338,342
+native observed,total,five archive curves,2026-11-16T08:00:00+00:00,744,69,False,False,368,372
+native observed,total,five archive curves,2026-11-23T08:00:00+00:00,813,69,False,False,398,407
+native observed,total,five archive curves,2026-11-30T08:00:00+00:00,882,10,False,False,428,437
+provider observed,spread,three FBS families,2026-08-24T07:00:00+00:00,0,3,True,False,0,0
+provider observed,spread,three FBS families,2026-08-31T07:00:00+00:00,3,20,True,False,3,2
+provider observed,spread,three FBS families,2026-09-07T07:00:00+00:00,23,22,True,False,12,10
+provider observed,spread,three FBS families,2026-09-14T07:00:00+00:00,45,28,False,True,24,21
+provider observed,spread,three FBS families,2026-09-21T07:00:00+00:00,73,32,False,True,37,33
+provider observed,spread,three FBS families,2026-09-28T07:00:00+00:00,105,51,False,True,57,49
+provider observed,spread,three FBS families,2026-10-05T07:00:00+00:00,156,53,False,True,85,78
+provider observed,spread,three FBS families,2026-10-12T07:00:00+00:00,209,57,False,False,107,107
+provider observed,spread,three FBS families,2026-10-19T07:00:00+00:00,266,54,False,True,136,133
+provider observed,spread,three FBS families,2026-10-26T07:00:00+00:00,320,51,False,True,161,155
+provider observed,spread,three FBS families,2026-11-02T08:00:00+00:00,371,60,False,True,181,177
+provider observed,spread,three FBS families,2026-11-09T08:00:00+00:00,431,65,False,True,213,201
+provider observed,spread,three FBS families,2026-11-16T08:00:00+00:00,496,60,False,True,250,236
+provider observed,spread,three FBS families,2026-11-23T08:00:00+00:00,556,64,False,True,282,272
+provider observed,spread,three FBS families,2026-11-30T08:00:00+00:00,620,10,False,True,313,309
+provider observed,spread,five archive curves,2026-08-24T07:00:00+00:00,0,3,True,False,0,0
+provider observed,spread,five archive curves,2026-08-31T07:00:00+00:00,3,20,True,False,3,1
+provider observed,spread,five archive curves,2026-09-07T07:00:00+00:00,23,22,True,False,12,10
+provider observed,spread,five archive curves,2026-09-14T07:00:00+00:00,45,28,False,True,24,22
+provider observed,spread,five archive curves,2026-09-21T07:00:00+00:00,73,32,False,True,35,34
+provider observed,spread,five archive curves,2026-09-28T07:00:00+00:00,105,51,False,True,56,51
+provider observed,spread,five archive curves,2026-10-05T07:00:00+00:00,156,53,False,True,82,79
+provider observed,spread,five archive curves,2026-10-12T07:00:00+00:00,209,57,False,True,107,104
+provider observed,spread,five archive curves,2026-10-19T07:00:00+00:00,266,54,False,True,140,132
+provider observed,spread,five archive curves,2026-10-26T07:00:00+00:00,320,51,False,True,165,159
+provider observed,spread,five archive curves,2026-11-02T08:00:00+00:00,371,60,False,True,191,181
+provider observed,spread,five archive curves,2026-11-09T08:00:00+00:00,431,65,False,True,219,209
+provider observed,spread,five archive curves,2026-11-16T08:00:00+00:00,496,60,False,True,256,242
+provider observed,spread,five archive curves,2026-11-23T08:00:00+00:00,556,64,False,True,292,274
+provider observed,spread,five archive curves,2026-11-30T08:00:00+00:00,620,10,False,True,322,311
+provider observed,total,three FBS families,2026-08-24T07:00:00+00:00,0,3,True,False,0,0
+provider observed,total,three FBS families,2026-08-31T07:00:00+00:00,3,54,True,False,2,2
+provider observed,total,three FBS families,2026-09-07T07:00:00+00:00,57,52,False,False,27,27
+provider observed,total,three FBS families,2026-09-14T07:00:00+00:00,109,46,False,False,53,55
+provider observed,total,three FBS families,2026-09-21T07:00:00+00:00,155,48,False,False,72,77
+provider observed,total,three FBS families,2026-09-28T07:00:00+00:00,203,58,False,False,91,101
+provider observed,total,three FBS families,2026-10-05T07:00:00+00:00,261,57,False,False,121,130
+provider observed,total,three FBS families,2026-10-12T07:00:00+00:00,318,62,False,False,152,161
+provider observed,total,three FBS families,2026-10-19T07:00:00+00:00,380,55,False,False,187,190
+provider observed,total,three FBS families,2026-10-26T07:00:00+00:00,435,55,False,False,214,218
+provider observed,total,three FBS families,2026-11-02T08:00:00+00:00,490,62,False,True,246,243
+provider observed,total,three FBS families,2026-11-09T08:00:00+00:00,552,66,False,True,280,276
+provider observed,total,three FBS families,2026-11-16T08:00:00+00:00,618,69,False,True,326,310
+provider observed,total,three FBS families,2026-11-23T08:00:00+00:00,687,68,False,True,354,347
+provider observed,total,three FBS families,2026-11-30T08:00:00+00:00,755,10,False,True,394,377
+provider observed,total,five archive curves,2026-08-24T07:00:00+00:00,0,3,True,False,0,0
+provider observed,total,five archive curves,2026-08-31T07:00:00+00:00,3,54,True,False,2,2
+provider observed,total,five archive curves,2026-09-07T07:00:00+00:00,57,52,False,False,27,27
+provider observed,total,five archive curves,2026-09-14T07:00:00+00:00,109,46,False,False,55,55
+provider observed,total,five archive curves,2026-09-21T07:00:00+00:00,155,48,False,False,77,77
+provider observed,total,five archive curves,2026-09-28T07:00:00+00:00,203,58,False,False,101,101
+provider observed,total,five archive curves,2026-10-05T07:00:00+00:00,261,57,False,False,130,130
+provider observed,total,five archive curves,2026-10-12T07:00:00+00:00,318,62,False,False,161,161
+provider observed,total,five archive curves,2026-10-19T07:00:00+00:00,380,55,False,False,190,190
+provider observed,total,five archive curves,2026-10-26T07:00:00+00:00,435,55,False,False,218,218
+provider observed,total,five archive curves,2026-11-02T08:00:00+00:00,490,62,False,True,246,243
+provider observed,total,five archive curves,2026-11-09T08:00:00+00:00,552,66,False,False,276,276
+provider observed,total,five archive curves,2026-11-16T08:00:00+00:00,618,69,False,False,309,310
+provider observed,total,five archive curves,2026-11-23T08:00:00+00:00,687,68,False,False,345,347
+provider observed,total,five archive curves,2026-11-30T08:00:00+00:00,755,10,False,False,375,377
+provider observed,winner,three FBS families,2026-08-24T07:00:00+00:00,0,3,True,False,0,0
+provider observed,winner,three FBS families,2026-08-31T07:00:00+00:00,3,54,True,False,1,1
+provider observed,winner,three FBS families,2026-09-07T07:00:00+00:00,57,52,False,False,52,52
+provider observed,winner,three FBS families,2026-09-14T07:00:00+00:00,109,46,False,False,97,98
+provider observed,winner,three FBS families,2026-09-21T07:00:00+00:00,155,48,False,False,136,137
+provider observed,winner,three FBS families,2026-09-28T07:00:00+00:00,203,58,False,False,177,178
+provider observed,winner,three FBS families,2026-10-05T07:00:00+00:00,261,57,False,False,221,222
+provider observed,winner,three FBS families,2026-10-12T07:00:00+00:00,318,62,False,False,259,261
+provider observed,winner,three FBS families,2026-10-19T07:00:00+00:00,380,55,False,False,299,301
+provider observed,winner,three FBS families,2026-10-26T07:00:00+00:00,435,55,False,True,335,333
+provider observed,winner,three FBS families,2026-11-02T08:00:00+00:00,490,62,False,True,378,376
+provider observed,winner,three FBS families,2026-11-09T08:00:00+00:00,552,66,False,True,422,416
+provider observed,winner,three FBS families,2026-11-16T08:00:00+00:00,618,69,False,True,466,462
+provider observed,winner,three FBS families,2026-11-23T08:00:00+00:00,687,68,False,True,519,514
+provider observed,winner,three FBS families,2026-11-30T08:00:00+00:00,755,10,False,True,571,568
+provider observed,winner,five archive curves,2026-08-24T07:00:00+00:00,0,3,True,False,0,0
+provider observed,winner,five archive curves,2026-08-31T07:00:00+00:00,3,54,True,False,1,1
+provider observed,winner,five archive curves,2026-09-07T07:00:00+00:00,57,52,False,False,52,52
+provider observed,winner,five archive curves,2026-09-14T07:00:00+00:00,109,46,False,False,98,98
+provider observed,winner,five archive curves,2026-09-21T07:00:00+00:00,155,48,False,False,136,136
+provider observed,winner,five archive curves,2026-09-28T07:00:00+00:00,203,58,False,False,177,177
+provider observed,winner,five archive curves,2026-10-05T07:00:00+00:00,261,57,False,False,219,220
+provider observed,winner,five archive curves,2026-10-12T07:00:00+00:00,318,62,False,False,256,257
+provider observed,winner,five archive curves,2026-10-19T07:00:00+00:00,380,55,False,False,299,300
+provider observed,winner,five archive curves,2026-10-26T07:00:00+00:00,435,55,False,False,336,337
+provider observed,winner,five archive curves,2026-11-02T08:00:00+00:00,490,62,False,False,380,381
+provider observed,winner,five archive curves,2026-11-09T08:00:00+00:00,552,66,False,False,424,424
+provider observed,winner,five archive curves,2026-11-16T08:00:00+00:00,618,69,False,False,467,469
+provider observed,winner,five archive curves,2026-11-23T08:00:00+00:00,687,68,False,False,518,520
+provider observed,winner,five archive curves,2026-11-30T08:00:00+00:00,755,10,False,False,569,571
+native expanded exact winner,winner,three FBS families,2026-08-24T07:00:00+00:00,0,7,True,False,0,0
+native expanded exact winner,winner,three FBS families,2026-08-31T07:00:00+00:00,7,65,True,False,5,5
+native expanded exact winner,winner,three FBS families,2026-09-07T07:00:00+00:00,72,65,False,False,63,63
+native expanded exact winner,winner,three FBS families,2026-09-14T07:00:00+00:00,137,58,False,False,118,119
+native expanded exact winner,winner,three FBS families,2026-09-21T07:00:00+00:00,195,66,False,False,167,168
+native expanded exact winner,winner,three FBS families,2026-09-28T07:00:00+00:00,261,57,False,False,223,224
+native expanded exact winner,winner,three FBS families,2026-10-05T07:00:00+00:00,318,57,False,False,268,268
+native expanded exact winner,winner,three FBS families,2026-10-12T07:00:00+00:00,375,60,False,False,306,307
+native expanded exact winner,winner,three FBS families,2026-10-19T07:00:00+00:00,435,55,False,False,345,345
+native expanded exact winner,winner,three FBS families,2026-10-26T07:00:00+00:00,490,56,False,True,378,377
+native expanded exact winner,winner,three FBS families,2026-11-02T08:00:00+00:00,546,59,False,True,423,421
+native expanded exact winner,winner,three FBS families,2026-11-09T08:00:00+00:00,605,66,False,True,464,460
+native expanded exact winner,winner,three FBS families,2026-11-16T08:00:00+00:00,671,66,False,True,509,505
+native expanded exact winner,winner,three FBS families,2026-11-23T08:00:00+00:00,737,69,False,True,557,554
+native expanded exact winner,winner,three FBS families,2026-11-30T08:00:00+00:00,806,10,False,True,610,608
+native expanded exact winner,winner,five archive curves,2026-08-24T07:00:00+00:00,0,7,True,False,0,0
+native expanded exact winner,winner,five archive curves,2026-08-31T07:00:00+00:00,7,65,True,False,5,5
+native expanded exact winner,winner,five archive curves,2026-09-07T07:00:00+00:00,72,65,False,False,63,63
+native expanded exact winner,winner,five archive curves,2026-09-14T07:00:00+00:00,137,58,False,False,119,119
+native expanded exact winner,winner,five archive curves,2026-09-21T07:00:00+00:00,195,66,False,True,169,168
+native expanded exact winner,winner,five archive curves,2026-09-28T07:00:00+00:00,261,57,False,True,225,224
+native expanded exact winner,winner,five archive curves,2026-10-05T07:00:00+00:00,318,57,False,False,266,266
+native expanded exact winner,winner,five archive curves,2026-10-12T07:00:00+00:00,375,60,False,True,304,303
+native expanded exact winner,winner,five archive curves,2026-10-19T07:00:00+00:00,435,55,False,False,343,344
+native expanded exact winner,winner,five archive curves,2026-10-26T07:00:00+00:00,490,56,False,False,379,380
+native expanded exact winner,winner,five archive curves,2026-11-02T08:00:00+00:00,546,59,False,False,424,425
+native expanded exact winner,winner,five archive curves,2026-11-09T08:00:00+00:00,605,66,False,False,465,467
+native expanded exact winner,winner,five archive curves,2026-11-16T08:00:00+00:00,671,66,False,False,510,512
+native expanded exact winner,winner,five archive curves,2026-11-23T08:00:00+00:00,737,69,False,False,558,560
+native expanded exact winner,winner,five archive curves,2026-11-30T08:00:00+00:00,806,10,False,False,610,612

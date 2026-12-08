@@ -3,6 +3,8 @@
 
 [Latest verified owner export](../../docs/fbs/v15/owner-runs/README.md) · [Rolling pregame board](../../docs/fbs/v15/forward/week.md)
 
+[Prior-season selections and native agreement on 2026 FBS contracts](../../docs/fbs/v15/research/2026-12-08-prior-portfolio-and-native-agreement/README.md) · [Exact T−15 recount for all 1,802 completed spread and total menus](../../docs/fbs/v15/research/2026-12-08-native-menu-recount/README.md)
+
 As of December 08, 08:57 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Price evidence | Fixed model | Highest observed | Overall leader on matched | Highest matched-only | Kalshi on matched |
