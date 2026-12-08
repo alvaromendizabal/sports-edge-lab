@@ -1,0 +1,18 @@
+{
+  "id": "NBA_V15_FBS_NCAA_PAIRED_POSTSEASON_R1",
+  "source_record": 119,
+  "source": "docs/fbs/v15/research/v171-receiving/postseason-registration.json",
+  "parent": "070d2851817606ae418841daf2fe3279c9a109711935794880804e1e3d600223",
+  "prior_exposure": "Previous frozen NBA and FBS/NCAA results known. Supplemental 2026–27 replay, zero base fits or independent issues.",
+  "roster": "Use exactly the NBA historical NBA playoff workflow and signed timestamp rules used in nba_registry_receivers.py. The most recent 2 or 4 games in official earlier-season playoffs for each team are eligible only when each has scored outcome confirmed by native settlement before the held Monday freeze and at least 48 hours of score maturity. Retain the regular-season receiving schedule. No picking from previously filtered incomplete-history alternatives.",
+  "panel": "Five native target populations and four provider populations of the 05:30 production return. Keep the original graded row, signed target and Kalshi control.",
+  "policies": [
+    "both teams' prior-four scoring and conceding means",
+    "within-team paired four-game empirical score",
+    "four-game scoring attack only",
+    "four-game conceding defense only",
+    "two-game paired scoring and conceding",
+    "equal paired-four probability and market"
+  ],
+  "mapping": "For each home/away game vector pair, project home = (home scored + away conceded)/2, away = (away scored + home conceded)/2. Winner discards tied simulations and uses control for absent or exactly even probability; spread/total even probability casts NO. If inputs are unavailable use the registered control on every row. Report direct, fallback, correct/graded, paired discordance, season roster and the specific evidence gap."
+}

@@ -1,0 +1,123 @@
+{
+  "competition": "FBS",
+  "season": 2026,
+  "checked_utc": "2026-12-08T05:38:40.454681+00:00",
+  "date_range_pt": [
+    "2026-12-07",
+    "2026-12-14"
+  ],
+  "owner_manifest_sha256": "80136227c5735c46492afb60a61249c637faa897494f272b4849ab1d4f54cf69",
+  "owner_upcoming": 48,
+  "espn_schedule": 48,
+  "matching_fixture_ids": 48,
+  "named": 41,
+  "pending_opponents": 7,
+  "all_kickoff_disagreements": [],
+  "NCAA_distinct_games_weeks_15_22": 50,
+  "ESPN_games_in_8day_window": {
+    "401862844": {
+      "fixture": "Navy Midshipmen at Army Black Knights",
+      "kickoff_utc": "2026-12-12T20:00Z",
+      "state": "pre"
+    }
+  },
+  "NCAA_games_in_8day_window": {
+    "6603858": {
+      "fixture": "Army West Point at Navy",
+      "kickoff_utc": "2026-12-12T20:00:00+00:00",
+      "state": "P"
+    }
+  },
+  "sources": [
+    {
+      "schedule": "NCAA week 15",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A15%7D",
+      "checked_utc": "2026-12-08T05:38:40.307478+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 05:38:40 GMT",
+      "sha256": "8bfde27face30e34c63cce17c5f25e06b385786948fc59750a2651552591abb3",
+      "bytes": 962,
+      "returned_fixtures": 1
+    },
+    {
+      "schedule": "NCAA week 16",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A16%7D",
+      "checked_utc": "2026-12-08T05:38:40.274727+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 05:38:40 GMT",
+      "sha256": "61c789793e9cba05f3c158e89e7328f78c62e2aad42d1744bfa8ca1cf3c93b88",
+      "bytes": 12214,
+      "returned_fixtures": 12
+    },
+    {
+      "schedule": "NCAA week 17",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A17%7D",
+      "checked_utc": "2026-12-08T05:38:40.301292+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 05:38:40 GMT",
+      "sha256": "1506150df9d0e4de007fb326e6ee3acef328633ae5ab32eb5b1527b7872af071",
+      "bytes": 15131,
+      "returned_fixtures": 16
+    },
+    {
+      "schedule": "NCAA week 18",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A18%7D",
+      "checked_utc": "2026-12-08T05:38:40.352842+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 05:38:40 GMT",
+      "sha256": "3f5d5378c3d93b4210fbfd25b26a9bc6f3334c2265ba3e711c6030e396027895",
+      "bytes": 19708,
+      "returned_fixtures": 21
+    },
+    {
+      "schedule": "NCAA week 19",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A19%7D",
+      "checked_utc": "2026-12-08T05:38:40.276653+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 05:38:40 GMT",
+      "sha256": "8568926210e1a3a9e957586a6e40cf565d55b0472d60a8a4a0565b550720acb2",
+      "bytes": 25,
+      "returned_fixtures": 0
+    },
+    {
+      "schedule": "NCAA week 20",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A20%7D",
+      "checked_utc": "2026-12-08T05:38:40.276139+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 05:38:40 GMT",
+      "sha256": "8568926210e1a3a9e957586a6e40cf565d55b0472d60a8a4a0565b550720acb2",
+      "bytes": 25,
+      "returned_fixtures": 0
+    },
+    {
+      "schedule": "NCAA week 21",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A21%7D",
+      "checked_utc": "2026-12-08T05:38:40.386695+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 05:38:40 GMT",
+      "sha256": "8568926210e1a3a9e957586a6e40cf565d55b0472d60a8a4a0565b550720acb2",
+      "bytes": 25,
+      "returned_fixtures": 0
+    },
+    {
+      "schedule": "NCAA week 22",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A22%7D",
+      "checked_utc": "2026-12-08T05:38:40.390704+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 05:38:40 GMT",
+      "sha256": "8568926210e1a3a9e957586a6e40cf565d55b0472d60a8a4a0565b550720acb2",
+      "bytes": 25,
+      "returned_fixtures": 0
+    },
+    {
+      "schedule": "ESPN postseason",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=2026&seasontype=3&groups=80&limit=100",
+      "checked_utc": "2026-12-08T05:38:40.451821+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 05:38:40 GMT",
+      "sha256": "34b83ec1f9bb041022a7958bb7d2d1a7829112dff029c1c6baf7752ac83b2a2c",
+      "bytes": 785320,
+      "returned_fixtures": 47
+    },
+    {
+      "schedule": "ESPN Army–Navy week",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=2026&seasontype=2&week=15&groups=80&limit=100",
+      "checked_utc": "2026-12-08T05:38:40.451886+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 05:38:40 GMT",
+      "sha256": "215ade09c4dbf00bb5af7df505ec1511e2b18874d4f4aabce165fae75f5f47e8",
+      "bytes": 22883,
+      "returned_fixtures": 1
+    }
+  ]
+}

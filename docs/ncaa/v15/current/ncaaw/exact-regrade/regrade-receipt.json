@@ -1,12 +1,80 @@
 {
+  "earlier_source_archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
+  "earlier_source_checkpoint": "20261208T041956517826Z",
+  "expanded_earlier_date_winner_policy_results": [
+    {
+      "control_matched_correct": 156,
+      "correct": 353,
+      "graded": 476,
+      "market": "winner_verified",
+      "matched": 196,
+      "model_matched_correct": 131,
+      "policy": "earlier_date_score_shrink10",
+      "prior_correct": 306,
+      "prior_graded": 423
+    },
+    {
+      "control_matched_correct": 156,
+      "correct": 363,
+      "graded": 476,
+      "market": "winner_verified",
+      "matched": 196,
+      "model_matched_correct": 136,
+      "policy": "earlier_date_score_shrink2",
+      "prior_correct": 316,
+      "prior_graded": 423
+    },
+    {
+      "control_matched_correct": 156,
+      "correct": 356,
+      "graded": 476,
+      "market": "winner_verified",
+      "matched": 196,
+      "model_matched_correct": 134,
+      "policy": "earlier_date_score_shrink5",
+      "prior_correct": 309,
+      "prior_graded": 423
+    },
+    {
+      "control_matched_correct": 156,
+      "correct": 356,
+      "graded": 476,
+      "market": "winner_verified",
+      "matched": 196,
+      "model_matched_correct": 134,
+      "policy": "reverse_score5_total_else_market",
+      "prior_correct": 309,
+      "prior_graded": 423
+    },
+    {
+      "control_matched_correct": 156,
+      "correct": 356,
+      "graded": 476,
+      "market": "winner_verified",
+      "matched": 196,
+      "model_matched_correct": 134,
+      "policy": "score5_else_market",
+      "prior_correct": 309,
+      "prior_graded": 423
+    },
+    {
+      "control_matched_correct": 156,
+      "correct": 356,
+      "graded": 476,
+      "market": "winner_verified",
+      "matched": 196,
+      "model_matched_correct": 134,
+      "policy": "score5_plus_market_close",
+      "prior_correct": 309,
+      "prior_graded": 423
+    }
+  ],
+  "finals": 1963,
   "league": "ncaaw",
-  "source_checkpoint": "20261208T041956517826Z",
-  "source_archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
-  "refreshed_score_as_of": "2026-12-08T04:19:50.557584Z",
-  "finals": 1962,
-  "verified_members": 3016,
-  "retained_prior_native_policy_results": 45,
-  "earlier_source_checkpoint": "20261208T034925388483Z",
-  "earlier_source_archive_sha256": "634c39d7921c6c7ba64e945372256a45684dc7d63ee91bb001962acdcb05bbac",
-  "verification": "The signed return and all its members were reopened. All nine native base policies in five evidence groups matched the preceding checkpoint on correct, graded, matched, matched model correct and matched control correct. The annotated ledger additionally identifies recovered schedule witnesses by source clock and digest."
+  "refreshed_score_as_of": "2026-12-08T05:32:34.189028Z",
+  "retained_prior_matched_results": 45,
+  "retained_prior_native_policy_results": 39,
+  "source_archive_sha256": "091c4e379c04d2cd717fff7182e46365a74938fec523a3059ba59cdc2cfad064",
+  "source_checkpoint": "20261208T053240707589Z",
+  "verified_members": 3017
 }

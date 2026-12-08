@@ -1,0 +1,68 @@
+{
+  "v172-frozen-scorecards.csv": {
+    "sha256": "64f1d94b9a85e944341133ed6234bb290e221e1ebaf4f65d5f1efe8f77f970dd",
+    "highest": {
+      "spread": 355,
+      "total": 315
+    }
+  },
+  "v171-late-scorecards.csv": {
+    "sha256": "0f14387fa7714787ab75854e7a3ad4cb0d6163170cc0ee526b5ba0533f27c4cd",
+    "highest": {
+      "spread": 337,
+      "total": 322
+    }
+  },
+  "prior_leaders": {
+    "spread": {
+      "additional_for_70": 106,
+      "best_complete_matched_correct": 355,
+      "best_complete_matched_sources": [
+        "registered archive votes / archive_else_half__joint_margin_a57b871ec2a9"
+      ],
+      "best_sources": [
+        "registered archive votes / archive_else_half__joint_margin_a57b871ec2a9"
+      ],
+      "comparable_scorecards": 1796,
+      "complete_matched_challenger_cards": 278,
+      "correct": 355,
+      "exposure": "retrospective 2026 selection",
+      "graded": 658,
+      "kind": "spread",
+      "matched_kalshi": 331,
+      "matched_model_high": 355,
+      "matched_model_low": 355,
+      "matched_n": 658,
+      "proof": "certified",
+      "registered_full_population_cards": 278
+    },
+    "total": {
+      "additional_for_70": 89,
+      "best_complete_matched_correct": 336,
+      "best_complete_matched_sources": [
+        "family disagreement / earlier_season / pooled_opponents / ridge_2016"
+      ],
+      "best_sources": [
+        "family disagreement / earlier_season / pooled_opponents / ridge_2016"
+      ],
+      "comparable_scorecards": 249,
+      "complete_matched_challenger_cards": 281,
+      "correct": 336,
+      "exposure": "retrospective 2026 selection",
+      "graded": 606,
+      "kind": "total",
+      "matched_kalshi": 300,
+      "matched_model_high": 336,
+      "matched_model_low": 336,
+      "matched_n": 606,
+      "proof": "certified",
+      "registered_full_population_cards": 281
+    }
+  },
+  "source_public_board_sha256": "a8c1832b09b02be7e3971c0bdba93baf0e9cb8b8e01ffe2ee719a7cc1f9a527c",
+  "required": 631,
+  "optimistic_upper": {
+    "spread": 598,
+    "total": 630
+  }
+}

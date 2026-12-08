@@ -1,0 +1,14 @@
+{
+  "held_outcome_flip_week_tests": 68,
+  "reproduced_paired_decisions": 35828,
+  "scorecards": 117,
+  "checked_fitted_score_equations": 180,
+  "maximum_absolute_gradient": 9.605598982886931e-09,
+  "outputs": {
+    "weekly-archive-decisions.jsonl.gz": "7b48f73a161cadad3218b9c903bad5e6873007bc4b9af573b15e4f343c85f16b",
+    "weekly-archive-freezes.jsonl.gz": "9ba9a10b0678752e22854e6e517b72f2728328f2d1e87b13f8ff0fd0de8e91fa",
+    "weekly-archive-scorecards.csv": "1179deaacec6d3f4c39096f199ff8fa7e95b335bc4d8a4fe0c97e4495e265425",
+    "weekly-archive-summary.json": "626eb7b7f15f023f670780b490ca552d99b1673d0cf26a0de3e52695fba0e9d0",
+    "weekly-public-counts.csv": "2932a764dea78484e6e71b0c06220ad98df706b2a3cc9a9984e64a7a88810cbb"
+  }
+}

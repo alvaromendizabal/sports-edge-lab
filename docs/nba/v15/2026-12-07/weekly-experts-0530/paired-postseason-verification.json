@@ -1,0 +1,21 @@
+{
+  "registration": "7d12be10519c32913203c69a67d8ba5dbc81122f",
+  "source_row": 119,
+  "earlier_official_playoffs": {
+    "2024-25": 84,
+    "2025-26": 85
+  },
+  "decisions": 16536,
+  "scorecards": 54,
+  "base_refits": 0,
+  "independent_issues": 0,
+  "input_sha256": {
+    "native historical targets": "95a3c55eb48a589918c7ac39c2c8afaeb52e28c76b91b915f8728878eb88bff7",
+    "official earlier score census": "018f3baf749289e8b2c2deb85aab95a51a76c6484cc4f12c0409bf2efd3b0078"
+  },
+  "output_sha256": {
+    "paired-postseason-scorecards.csv": "011cc71c2353f89ad536deaa529dafd1797a4cd909abfdafd453a636eb369578",
+    "paired-postseason-decisions.jsonl.gz": "099f841229c5a244d274d451ae2b05e9c1749dbf87e23026c611569a1a2bd7a2",
+    "paired-postseason-rosters.json": "53ead73b582479c6cecf402e0de1b8a8442bded46ee09eaad7eef12c660c15d6"
+  }
+}
