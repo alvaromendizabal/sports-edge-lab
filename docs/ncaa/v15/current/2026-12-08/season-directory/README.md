@@ -2,6 +2,8 @@
 
 The full 11:31–11:34 a.m. Pacific NCAA sweep returned **11,877 current fixtures** across 392 date pages. One withdrawn Binghamton–Buffalo game remains in the 11,878-fixture archive. At 11:37 a.m. the six exchange series contained **9,992 season listings**, including **394 open listings on 258 official fixtures**. In total, 9,953 listings map to 3,577 official fixtures. Each of the remaining 39 listings retains its native ID and identity evidence.
 
+The full-season archive study scored **1,451/2,014 men’s winners (72.05%)** and **1,421/1,967 women’s winners (72.24%)** across all 3,981 finals. These are retrospective outright results. On six school-verified November fixtures, the historical subscriber audit recovered 12 men’s and four women’s priced contracts. Each snapshot was 4 minutes 24 seconds before T−15. The 16 prices added no original pre-cutoff tickets or exact-T−15 certifications. [Full-season outright study and all decisions](../../../research/2026-12-08-archive-committees-200/README.md) · [16 recovered historical contracts and matched controls](../../../research/2026-12-08-original-cutoff-issues/school-schedule-reconciliation/README.md) · [157 original sides on selected markets](../../../research/2026-12-08-original-cutoff-issues/README.md)
+
 [Download all 6,089 men’s fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/ncaam-fixtures.csv) · [Download all 5,789 women’s archived fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/ncaaw-fixtures.csv) · [The 11,877 currently listed NCAA fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/current-fixtures.csv) · [Download every announced fixture as CSV](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Every fixture with Kalshi evidence](kalshi-games.csv) · [All 9,992 Kalshi events](kalshi-events.csv) · [All open listings](open-events.csv) · [All 39 unassigned listings](unmatched-events.csv) · [Market evidence and gaps for all 35,634 fixture/market slots](market-evidence.csv.gz)
 
 | Division | Archive | Currently on NCAA schedule | Finals | With matched listing | With open listing |
@@ -24,9 +26,9 @@ The completed-game study lists one contract or a named gap for every official fi
 
 The game-level index contains **3,601 distinct games** and all 9,992 original listings. The men’s index contains 1,829 games (1,815 linked to NCAA fixtures and 14 unassigned). The women’s index contains 1,772 (1,762 linked and 10 unassigned). Each original event ID occurs exactly once across both files. [Every Kalshi game](all-kalshi-games.csv.gz) · [Men’s game index](ncaam-season-all-kalshi-games.csv.gz) · [Women’s game index](ncaaw-season-all-kalshi-games.csv.gz) · [All 39 unassigned listing records](unmatched-events.csv)
 
-## Outright winners on the sport schedule
+## Earlier outright diagnostic and its covered games
 
-This independent diagnostic grades original pregame winner projections or chronological reconstructions from earlier scores against official finals.
+This earlier diagnostic covered 1,564 of the 2,014 men’s finals and 543 of the 1,967 women’s finals. The current full-season archive study above covers every final in both divisions.
 
 | Division | Correct / graded | Original forecasts | Chronological reconstructions | Missing / finals |
 | --- | ---: | ---: | ---: | ---: |
