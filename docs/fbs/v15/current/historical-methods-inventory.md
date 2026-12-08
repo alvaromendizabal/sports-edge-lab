@@ -13,6 +13,7 @@ The registered comparisons below rejoin saved decisions to their signed game and
 | paired-postseason | 93,330 | 93,330 | 0 | 288 |
 | calibrated 2025 feature and vote transfers | 2,353,990 | 2,353,990 | 0 | 3,632 |
 | late NFL rolling error and probability policies | 112,658 | 112,658 | 0 | 143 |
+| NFL team effects, paired score errors and confidence policies | 110,492 | 110,492 | 0 | 154 |
 
 The V172 registration reviewed 131 ledger entries. Its frozen feature selection, calibration and donor vote study produced 3,632 scorecards across 16 panels. Eligibility depends on an archived decision, transferable implementation or dated football input.
 

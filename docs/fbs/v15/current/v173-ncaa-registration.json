@@ -1,0 +1,26 @@
+{
+  "id": "FBS_V173_NCAA_NEIGHBORS_AND_WITNESSED_TEAM_TAIL_R1",
+  "checkpoint": "745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e",
+  "donor_register_blob": "827b91eb961490826fba12bfe12d246507c5dd09",
+  "donor_rows": [
+    139,
+    140,
+    141,
+    142
+  ],
+  "donor_code_commit": "185bdbb",
+  "policies": [
+    "neighbors_only",
+    "half_neighbors",
+    "tail_only",
+    "half_tail",
+    "archived_vote_else_half_neighbors",
+    "archived_vote_else_half_tail"
+  ],
+  "population": "Every signed 2025 and 2026 target in the 16 V172 frozen comparison populations. Price types remain separate. All data already retrospectively exposed; no unique winner or promotion.",
+  "neighbors": "Rank integer economic thresholds on the FBS home margin or total axis. Deduplicate repeated contract/price witnesses, average remaining contracts per threshold. Exclude entire held threshold. Interpolate nearest lower and upper on exact as-of native ladders or the same provider event snapshot with correct held ticker, price and update. Winners interpolate the home winner at integer 1 using that game's contemporaneous spread menu, then flip into the target team's YES orientation. Use each season's own earlier FBS bowl/CFP integer counts plus one per integer, both margin signs. Equal/missing probabilities take held market side.",
+  "tail": "Literal NCAA donor signal (last 8 observations per team, both teams represented, >=24 prior league scores, last 272 league games and five prior pseudo-observations). Current-season records at earliest official kickoff minus 15 minutes in each Pacific ISO week, both native numerical final margin and total witnessed on distinct original source digests before cutoff and >=48h since start, checked against score and team identity on the eligible historical FBS scoreboard edition. If original numeric witness is absent, keep matched market on literal lane. Separately label the football adaptation using a distinct spread and total binary settlement corroborating the dated numerical FBS official final; no borrowing cross-sport fitted coefficients.",
+  "archive": "Count an FBS ridge2020_local160 original signed vote only when independently issued before cutoff on identical target digest and ticker, with both input and original issue clock recorded. Distinguish reconstructed historical sides. Missing original vote goes to the registered half donor/market route.",
+  "selection": "Publish 2025 pre-first-2026-settlement winner among six literal variants by correct, then stable registration order, per matching panel/market. Use 2025 native observed for 2026 subscription and mixed lines; native established for winners. Report 2026 maximum independently as selection-exposed. No base refits or forecasts issued from held outcomes.",
+  "outputs": "All contract/clock/probability/coverage reasons and per-decision routes, matched model and Kalshi counts, certified versus observed, original archive use, double-witness counts, best observed, prior choice, missing direct inputs and direct/fallback counts."
+}

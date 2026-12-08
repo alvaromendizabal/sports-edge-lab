@@ -1,0 +1,132 @@
+season,panel,market,policy,weeks,repetitions,paired_difference,week_bootstrap_95_low,week_bootstrap_95_high,both_correct,both_wrong
+2026,latest available including cached native,spread,team_h84_s8_m1,15,2000,-0.001112,-0.03772,0.033405,315,295
+2026,latest available including cached native,spread,team_h0_s24_m0.5,15,2000,0.015573,-0.011387,0.043207,380,345
+2026,latest available including cached native,spread,points_s8_clip14_center0_m1,15,2000,0.012236,-0.022785,0.047312,323,291
+2026,latest available including cached native,spread,points_s8_clip0_center0_m1,15,2000,0.025584,-0.005204,0.05409,321,277
+2026,latest available including cached native,spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,15,2000,0.031146,-0.010699,0.068688,322,273
+2026,latest available including cached native,spread,select_2025_all,15,2000,-0.020022,-0.04088,0.001197,295,292
+2026,latest available including cached native,spread,select_earlier_weeks_all,15,2000,-0.022247,-0.070106,0.019979,293,292
+2026,latest available including cached native,spread,select_2025_team,15,2000,-0.014461,-0.054424,0.024841,260,252
+2026,latest available including cached native,spread,select_earlier_weeks_team,15,2000,0.0,-0.029808,0.029345,365,344
+2026,latest available including cached native,spread,select_2025_conf,15,2000,-0.020022,-0.04088,0.001197,295,292
+2026,latest available including cached native,spread,select_earlier_weeks_conf,15,2000,-0.022247,-0.070106,0.019979,293,292
+2026,latest available including cached native,spread,select_2025_points,15,2000,0.008899,-0.026584,0.042903,290,261
+2026,latest available including cached native,spread,select_earlier_weeks_points,15,2000,0.016685,-0.013671,0.047185,351,315
+2026,latest available including cached native,total,team_h84_s8_m1,15,2000,0.022222,-0.023615,0.075711,308,296
+2026,latest available including cached native,total,team_h84_s8_m2,15,2000,0.036667,-0.011051,0.089808,292,267
+2026,latest available including cached native,total,points_s8_clip14_center0_m1,15,2000,0.016667,-0.019295,0.052277,310,303
+2026,latest available including cached native,total,points_s24_clip14_center0_m2,15,2000,0.023333,-0.014475,0.06059,318,305
+2026,latest available including cached native,total,conf_0505_curve__v160_points8,15,2000,0.021111,-0.004839,0.045862,346,335
+2026,latest available including cached native,total,select_2025_all,15,2000,-0.016667,-0.06125,0.032469,261,284
+2026,latest available including cached native,total,select_earlier_weeks_all,15,2000,-0.011111,-0.05394,0.033123,261,279
+2026,latest available including cached native,total,select_2025_team,15,2000,0.014444,-0.01126,0.042578,378,373
+2026,latest available including cached native,total,select_earlier_weeks_team,15,2000,0.011111,-0.027458,0.051081,277,275
+2026,latest available including cached native,total,select_2025_conf,15,2000,-0.016667,-0.06125,0.032469,261,284
+2026,latest available including cached native,total,select_earlier_weeks_conf,15,2000,-0.02,-0.059333,0.019766,306,332
+2026,latest available including cached native,total,select_2025_points,15,2000,0.004444,-0.021371,0.03167,343,347
+2026,latest available including cached native,total,select_earlier_weeks_points,15,2000,0.005556,-0.028118,0.044049,316,319
+2026,latest available including cached native,winner,team_h84_s8_m1,15,2000,-0.002288,-0.01603,0.010024,664,186
+2026,latest available including cached native,winner,team_h28_s8_m1,15,2000,0.0,-0.011377,0.010823,668,188
+2026,latest available including cached native,winner,conf_0525_kalshi__trees2020_local160,15,2000,0.003432,-0.005557,0.012444,671,188
+2026,latest available including cached native,winner,select_2025_all,15,2000,-0.004577,-0.018968,0.008792,663,187
+2026,latest available including cached native,winner,select_earlier_weeks_all,15,2000,-0.002288,-0.012904,0.006795,669,191
+2026,latest available including cached native,winner,select_2025_team,15,2000,-0.004577,-0.018968,0.008792,663,187
+2026,latest available including cached native,winner,select_earlier_weeks_team,15,2000,-0.004577,-0.015125,0.005072,668,192
+2026,latest available including cached native,winner,select_2025_conf,15,2000,-0.020595,-0.041501,0.001296,630,168
+2026,latest available including cached native,winner,select_earlier_weeks_conf,15,2000,0.0,-0.006056,0.005103,674,194
+2026,native certified or established,spread,team_h84_s8_m1,15,2000,0.004559,-0.034291,0.043911,227,220
+2026,native certified or established,spread,team_h0_s24_m0.5,15,2000,0.030395,0.001537,0.062007,275,251
+2026,native certified or established,spread,points_s8_clip14_center0_m1,15,2000,0.022796,-0.024576,0.066783,231,212
+2026,native certified or established,spread,points_s8_clip0_center0_m1,15,2000,0.033435,-0.014539,0.081204,230,204
+2026,native certified or established,spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,15,2000,0.042553,0.003204,0.078989,231,199
+2026,native certified or established,spread,select_2025_all,15,2000,-0.019757,-0.051582,0.015326,193,202
+2026,native certified or established,spread,select_earlier_weeks_all,15,2000,0.00152,-0.055321,0.052358,207,202
+2026,native certified or established,spread,select_2025_team,15,2000,0.010638,-0.016426,0.037923,295,284
+2026,native certified or established,spread,select_earlier_weeks_team,15,2000,0.013678,-0.030144,0.048388,252,239
+2026,native certified or established,spread,select_2025_conf,15,2000,-0.019757,-0.051582,0.015326,193,202
+2026,native certified or established,spread,select_earlier_weeks_conf,15,2000,0.00152,-0.055321,0.052358,207,202
+2026,native certified or established,spread,select_2025_points,15,2000,0.027356,-0.015134,0.074832,252,230
+2026,native certified or established,spread,select_earlier_weeks_points,15,2000,0.019757,-0.014378,0.055285,257,240
+2026,native certified or established,total,team_h84_s8_m1,15,2000,0.016502,-0.036224,0.069414,193,189
+2026,native certified or established,total,team_h28_s24_m1,15,2000,0.031353,-0.014525,0.074272,223,210
+2026,native certified or established,total,points_s8_clip14_center0_m1,15,2000,0.019802,-0.029323,0.067314,203,197
+2026,native certified or established,total,points_s24_clip14_center0_m2,15,2000,0.031353,-0.018944,0.078579,208,195
+2026,native certified or established,total,conf_0505_curve__earlier_season_ridge_side_classifier,15,2000,0.033003,-0.001621,0.059643,210,196
+2026,native certified or established,total,select_2025_all,15,2000,0.016502,-0.024077,0.06067,194,190
+2026,native certified or established,total,select_earlier_weeks_all,15,2000,-0.013201,-0.05845,0.025107,212,226
+2026,native certified or established,total,select_2025_team,15,2000,0.014851,-0.019421,0.050382,245,242
+2026,native certified or established,total,select_earlier_weeks_team,15,2000,0.008251,-0.034027,0.049718,181,182
+2026,native certified or established,total,select_2025_conf,15,2000,-0.023102,-0.085487,0.0368,159,179
+2026,native certified or established,total,select_earlier_weeks_conf,15,2000,-0.008251,-0.057596,0.031861,200,211
+2026,native certified or established,total,select_2025_points,15,2000,0.016502,-0.024077,0.06067,194,190
+2026,native certified or established,total,select_earlier_weeks_points,15,2000,0.021452,-0.025957,0.070846,202,195
+2026,native certified or established,winner,team_h84_s8_m1,15,2000,-0.002564,-0.018233,0.011043,578,178
+2026,native certified or established,winner,team_h28_s8_m1,15,2000,0.0,-0.01304,0.012182,582,180
+2026,native certified or established,winner,conf_0525_kalshi__trees2020_local160,15,2000,0.003846,-0.0061,0.014579,585,180
+2026,native certified or established,winner,select_2025_all,15,2000,-0.005128,-0.021511,0.009616,577,179
+2026,native certified or established,winner,select_earlier_weeks_all,15,2000,-0.002564,-0.014323,0.007743,583,183
+2026,native certified or established,winner,select_2025_team,15,2000,-0.005128,-0.021511,0.009616,577,179
+2026,native certified or established,winner,select_earlier_weeks_team,15,2000,-0.005128,-0.016949,0.005832,582,184
+2026,native certified or established,winner,select_2025_conf,15,2000,-0.023077,-0.046098,0.002535,544,160
+2026,native certified or established,winner,select_earlier_weeks_conf,15,2000,0.0,-0.006649,0.005428,588,186
+2026,native observed,spread,team_h84_s8_m1,15,2000,0.0,-0.035363,0.036739,314,295
+2026,native observed,spread,team_h0_s24_m0.5,15,2000,0.016722,-0.010606,0.044633,379,345
+2026,native observed,spread,points_s8_clip14_center0_m1,15,2000,0.014493,-0.023043,0.048182,323,291
+2026,native observed,spread,points_s8_clip0_center0_m1,15,2000,0.027871,-0.004818,0.057307,321,277
+2026,native observed,spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,15,2000,0.031215,-0.009952,0.068367,320,273
+2026,native observed,spread,select_2025_all,15,2000,-0.020067,-0.04157,0.0,293,292
+2026,native observed,spread,select_earlier_weeks_all,15,2000,-0.022297,-0.066669,0.021205,291,292
+2026,native observed,spread,select_2025_team,15,2000,-0.013378,-0.053869,0.026289,259,252
+2026,native observed,spread,select_earlier_weeks_team,15,2000,0.001115,-0.028502,0.029207,364,344
+2026,native observed,spread,select_2025_conf,15,2000,-0.020067,-0.04157,0.0,293,292
+2026,native observed,spread,select_earlier_weeks_conf,15,2000,-0.022297,-0.066669,0.021205,291,292
+2026,native observed,spread,select_2025_points,15,2000,0.011148,-0.02554,0.044767,290,261
+2026,native observed,spread,select_earlier_weeks_points,15,2000,0.017837,-0.016347,0.048161,350,315
+2026,native observed,total,team_h84_s8_m1,15,2000,0.020179,-0.024161,0.070106,306,292
+2026,native observed,total,team_h84_s8_m2,15,2000,0.034753,-0.013199,0.084747,290,263
+2026,native observed,total,points_s8_clip14_center0_m1,15,2000,0.015695,-0.019192,0.052813,310,300
+2026,native observed,total,points_s24_clip14_center0_m2,15,2000,0.022422,-0.013893,0.060418,318,302
+2026,native observed,total,conf_0505_curve__v160_points8,15,2000,0.020179,-0.005781,0.043983,344,330
+2026,native observed,total,select_2025_all,15,2000,-0.016816,-0.063263,0.031056,259,278
+2026,native observed,total,select_earlier_weeks_all,15,2000,-0.012332,-0.05585,0.030231,259,274
+2026,native observed,total,select_2025_team,15,2000,0.013453,-0.014707,0.038981,376,368
+2026,native observed,total,select_earlier_weeks_team,15,2000,0.008969,-0.031766,0.046018,275,271
+2026,native observed,total,select_2025_conf,15,2000,-0.016816,-0.063263,0.031056,259,278
+2026,native observed,total,select_earlier_weeks_conf,15,2000,-0.0213,-0.060696,0.015717,304,327
+2026,native observed,total,select_2025_points,15,2000,0.006726,-0.01772,0.032648,343,341
+2026,native observed,total,select_earlier_weeks_points,15,2000,0.004484,-0.030048,0.041484,316,316
+2026,provider observed,spread,team_h84_s8_m1,15,2000,-0.012698,-0.053146,0.026119,219,197
+2026,provider observed,spread,team_h0_s24_m0.5,15,2000,0.004762,-0.025557,0.033814,268,235
+2026,provider observed,spread,points_s8_clip14_center0_m1,15,2000,0.0,-0.040682,0.032168,216,186
+2026,provider observed,spread,points_s2_clip0_center0_m0.5,15,2000,0.015873,-0.029417,0.057196,217,177
+2026,provider observed,spread,conf_0505_kalshi__dk_bias_saved_cdf,15,2000,0.0,0.0,0.0,330,300
+2026,provider observed,spread,select_2025_all,15,2000,-0.025397,-0.067638,0.017786,202,188
+2026,provider observed,spread,select_earlier_weeks_all,15,2000,-0.015873,-0.041308,0.010123,243,223
+2026,provider observed,spread,select_2025_team,15,2000,-0.02381,-0.068966,0.022569,188,173
+2026,provider observed,spread,select_earlier_weeks_team,15,2000,-0.020635,-0.053409,0.009294,251,234
+2026,provider observed,spread,select_2025_conf,15,2000,-0.025397,-0.067638,0.017786,202,188
+2026,provider observed,spread,select_earlier_weeks_conf,15,2000,-0.004762,-0.012274,0.0,318,291
+2026,provider observed,spread,select_2025_points,15,2000,-0.001587,-0.051662,0.045338,191,162
+2026,provider observed,spread,select_earlier_weeks_points,15,2000,-0.004762,-0.048003,0.031721,227,200
+2026,provider observed,total,team_h84_s8_m1,15,2000,0.016993,-0.026055,0.055492,247,233
+2026,provider observed,total,team_h84_s8_m2,15,2000,0.04183,-0.00856,0.085796,238,205
+2026,provider observed,total,points_s8_clip14_center0_m1,15,2000,0.013072,-0.029024,0.052564,254,243
+2026,provider observed,total,points_s24_clip0_center1_m1,15,2000,0.027451,-0.002446,0.054618,290,268
+2026,provider observed,total,conf_0505_frozen_stack__dk_bias_saved_cdf,15,2000,0.006536,-0.028122,0.04006,265,259
+2026,provider observed,total,select_2025_all,15,2000,0.0,0.0,0.0,383,382
+2026,provider observed,total,select_earlier_weeks_all,15,2000,-0.005229,-0.04598,0.028932,268,271
+2026,provider observed,total,select_2025_team,15,2000,0.031373,0.010368,0.052638,316,291
+2026,provider observed,total,select_earlier_weeks_team,15,2000,0.014379,-0.026353,0.050124,266,254
+2026,provider observed,total,select_2025_conf,15,2000,0.0,0.0,0.0,383,382
+2026,provider observed,total,select_earlier_weeks_conf,15,2000,-0.006536,-0.027869,0.014246,324,328
+2026,provider observed,total,select_2025_points,15,2000,0.018301,-0.007012,0.044968,289,274
+2026,provider observed,total,select_earlier_weeks_points,15,2000,0.011765,-0.026347,0.046789,267,257
+2026,provider observed,winner,team_h84_s8_m1,15,2000,-0.002614,-0.017522,0.010325,568,179
+2026,provider observed,winner,team_h28_s24_m2,15,2000,0.0,-0.010624,0.010148,572,181
+2026,provider observed,winner,conf_0505_frozen_stack__dk_bias_saved_cdf,15,2000,0.006536,-0.002973,0.016305,569,173
+2026,provider observed,winner,select_2025_all,15,2000,-0.002614,-0.019922,0.012838,567,178
+2026,provider observed,winner,select_earlier_weeks_all,15,2000,0.001307,-0.011295,0.013955,568,176
+2026,provider observed,winner,select_2025_team,15,2000,-0.002614,-0.019922,0.012838,567,178
+2026,provider observed,winner,select_earlier_weeks_team,15,2000,-0.007843,-0.022407,0.00608,565,180
+2026,provider observed,winner,select_2025_conf,15,2000,0.0,0.0,0.0,578,187
+2026,provider observed,winner,select_earlier_weeks_conf,15,2000,0.003922,-0.003948,0.012315,572,178

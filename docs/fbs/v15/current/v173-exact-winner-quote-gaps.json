@@ -1,0 +1,14 @@
+{
+  "completed": 901,
+  "missing_exact_winner_control": 85,
+  "contracts_by_evidence": {
+    "YES only": 60,
+    "NO only": 30,
+    "no sides": 80
+  },
+  "games_by_count_of_one_sided_contracts": {
+    "2": 30,
+    "1": 30,
+    "0": 25
+  }
+}

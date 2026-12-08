@@ -1,0 +1,18 @@
+{
+  "id": "FBS_V172_PRIOR_SEASON_ARCHIVE_AND_ALTERNATE_CALIBRATION_R1",
+  "base_commit": "0675ffb80cbed90b3b7ddc60a406ebd8503a6724",
+  "ledger_blob": "7da72ed8c5b4c2216428c8de92d8701f62a8f9e1",
+  "registered_before_v172_scoring": true,
+  "scope": "Validate all eligible signed rows in V171's 2025 and 2026 16-panel archive matrix with no base refits. Reuse original 57 settings. Train each market on its native observed panel, using established for winner. Test identical decisions on all panels with their own signed settlement, contract and Kalshi control.",
+  "signals": [
+    "normalized Kalshi probability from actual same-contract quotes",
+    "previously saved pregame fixed FBS score probability when its contract can be authenticated",
+    "equal within historical project family then equal across families among original direct binary votes; leave individual family out",
+    "new donor postseason median logistic curve from at least two other native or subscription same-clock opposing half-strikes on same event oriented to the home score margin or total, using earlier postseason law; else unavailable",
+    "retained V171 prior and pairwise market curve as additional independently identified alternatives"
+  ],
+  "methods": "Market-offset penalized logistic estimates with fixed feature designs by market: intercept-only, score only, archive only, curve only, full and leave each signal out. Ridge 16 on intercept and scaled coefficients, sensitivity full ridge 4 and 64. Missing model deviation is zero; training scale RMS lower bounded at 0.1. Fit 2026 parameters only on authenticated outcomes from 2025 settled before the first 2026 week. Grade 2025 prequentially using earlier weeks' eligible settlements only. Fixed deterministic fallback on fewer than 25 earlier observations uses the Kalshi side. Also compare calibrated direct family selection on settled 2025 votes and hold fixed in 2026. No thresholds or caps on contract selection.",
+  "donor": "NBA alternate menu and NCAA alternate/archive confirmation. Earlier postseason logistic margin or sum scale MAD/log(3); center-symmetrized margin law. Robust intercept median, target omitted. Also test market-pairwise robust slope with earlier scale and donor confirm fallback for original votes: consensus if available and supporting curve agrees, held control on disagreement, use sole available signal. Test source availability explicitly; never represent an older vendor quote as an exact native menu.",
+  "selection": "2025 eligible prequential correct first, lower Brier then stable policy ID. 2026 is held validation for frozen choices. 2026 maximum is descriptive only. Report correct/graded, Kalshi on same rows, direct, discordants, every panel and comparison. Report no proven-best without independent multiplicity-corrected dominance and evidence over all eligible candidates, plus 70% separately. Late V171 NFL 143 panels and 11 policies must carry over unchanged.",
+  "outputs": "signed decisions, scorecards, fit chronology, source/feature ledger and receiver disposition; if sources or feature identity cannot be authenticated record exact exclusions. Identical score-law, vote and source-checkpoint digests allow replay without refitting the underlying models."
+}

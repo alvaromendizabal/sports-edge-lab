@@ -1,12 +1,12 @@
 # Latest verified FBS production run
 
-V172 published its verified production board for 2026-12-08T06:22:51.860760+00:00. The public return contains 186 checked files.
+V173 published its verified production board for 2026-12-08T15:45:26.364539+00:00. The public return contains 211 checked files.
 
 | Production evidence | Value |
 |---|---|
-| Owner run | `20261208T062223851693Z-68f38d4b` |
-| Executable SHA-256 | `afb53bb3127ae2ff2fea4d6bc87e0d0e57d25c2e8f0cab3a1d693d7b6ca1b166` |
-| Production manifest SHA-256 | `745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e` |
-| Public board SHA-256 | `be357e0a9d4c3b501c9cdc6672ff7cb491cfbb23e9c6fc82d06b7bf0f88527d2` |
+| Owner run | `20261208T154056658093Z-b7920e92` |
+| Executable SHA-256 | `adf8fdb196c10002085b371d4a9ffe33972e1f999f129e18ee51f6d827effe8d` |
+| Production manifest SHA-256 | `fe9aacb771f984c0c1fcb5411029e1749f32250ccfae1be3c16507c5d0da2776` |
+| Public board SHA-256 | `e8604b6446729bf116b189cc2ec6b08b24fe2101630702c1b6d74d80336f4720` |
 
-[Immutable production export](owner-runs/745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e/README.md) · [All public file digests](current/sync-receipt.json) · [Model and Kalshi scorecards](current/README.md) · [Full season](current/season.csv) · [Rolling picks](forward/week.md) · [All upcoming markets](current/all-upcoming.csv) · [V156–V158 recovery](../v14/owner-status.md)
+[Immutable production export](owner-runs/fe9aacb771f984c0c1fcb5411029e1749f32250ccfae1be3c16507c5d0da2776/README.md) · [All public file digests](current/sync-receipt.json) · [Model and Kalshi scorecards](current/README.md) · [Full season](current/season.csv) · [Rolling picks](forward/week.md) · [All upcoming markets](current/all-upcoming.csv) · [V156–V158 recovery](../v14/owner-status.md)
