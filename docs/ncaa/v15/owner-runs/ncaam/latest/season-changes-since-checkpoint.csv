@@ -1,7 +1,0 @@
-league,game_id,market,change,previous_status,current_status,previous_contract,current_contract,previous_snapshot,current_snapshot,previous_pick,current_pick,previous_control,current_control
-ncaam,ncaam:ncaa:contest:6660573,spread,newly graded,missing,graded,,357a70575c2cb9185f1773634d7f1624|spread|9/2,,2026-11-15T16:40:36Z,,NO,,NO
-ncaam,ncaam:ncaa:contest:6660573,total,newly graded,missing,graded,,357a70575c2cb9185f1773634d7f1624|total|275/2,,2026-11-15T16:40:36Z,,YES,,NO
-ncaam,ncaam:ncaa:contest:6660573,winner,newly graded,missing,graded,,357a70575c2cb9185f1773634d7f1624|winner,,2026-11-15T16:40:36Z,,Quinnipiac,,Quinnipiac
-ncaam,ncaam:ncaa:contest:6664110,spread,newly graded,missing,graded,,c12532f69cb63c9a2e000c7d4d4575b6|spread|-11/2,,2026-11-29T03:10:36Z,,YES,,YES
-ncaam,ncaam:ncaa:contest:6664110,total,newly graded,missing,graded,,c12532f69cb63c9a2e000c7d4d4575b6|total|319/2,,2026-11-29T03:10:36Z,,NO,,NO
-ncaam,ncaam:ncaa:contest:6664110,winner,newly graded,missing,graded,,c12532f69cb63c9a2e000c7d4d4575b6|winner,,2026-11-29T03:10:36Z,,Creighton,,Creighton
