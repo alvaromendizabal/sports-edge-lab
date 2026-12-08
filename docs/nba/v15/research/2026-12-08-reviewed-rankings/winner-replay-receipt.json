@@ -1,0 +1,28 @@
+{
+  "rows": 340,
+  "direct": 152,
+  "fallback": 188,
+  "equal_probability_direct": [
+    "0022601206"
+  ],
+  "correct": 237,
+  "kalshi_correct": 226,
+  "source_register_rows": 225,
+  "numerical_quote_clock_checked": true,
+  "three_official_schedules": [
+    {
+      "retrieved_at_utc": "2026-12-05T01:06:34Z",
+      "sha256": "ee22a6643d406821ca6f7770fcf28d9a9cd0e52338623dbef306297958289d9b"
+    },
+    {
+      "retrieved_at_utc": "2026-12-05T04:37:00.682297Z",
+      "sha256": "8d1990d47b3b2a3d3f45e72c48758ff5bbbbdcd2fe6aeb29314249fe1ae9894f"
+    },
+    {
+      "retrieved_at_utc": "2026-12-07T02:07:14.771441+00:00",
+      "sha256": "14c766bb9754e6a7ea1b1803475d443e2a853b287fe219c60a977ae57024d2d3"
+    }
+  ],
+  "source_venue_witness_sha256": "b120d18d725675a54b5b6ddd1ba2c6fb146e578359072294dad17b4415eb8ef3",
+  "output_sha256": "2aae13156685e6553e41b5156e16f74ffd32a7ca9f58057ecc18cd82ce275de6"
+}
