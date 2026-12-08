@@ -1,0 +1,12 @@
+{
+  "all_missing_panel_rows": 304,
+  "certified_decisions_inherited_from_unchanged_observed_calls": 1540,
+  "held_decisions_recounted": 11024,
+  "independently_rebuilt_noncertified_decisions": 9484,
+  "official_fixture_coverage_reconciled": 340,
+  "registered_fixed_policy_scores_recounted": 36,
+  "scorecards_sha256": "56c15d517b358187091f9dafa457db499ff6ee52a438fe18eb8a2fd35a3e5d73",
+  "source_manifest_sha256": "bd067fa8a6da347de88914704d58784cdc6f32f6f21e70dd6b2c929875a6b668",
+  "verified_held_inversion": true,
+  "weekly_locks_independently_rebuilt": 56
+}

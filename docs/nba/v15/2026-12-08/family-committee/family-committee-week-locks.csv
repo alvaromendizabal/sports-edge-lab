@@ -1,0 +1,57 @@
+panel,week_freeze,held,prior_settled,last_earlier_settlement,registered_settings,families,warmed,selected_setting_indices
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2026-10-19T07:00:00Z,43,0,,51472,"confidence,incumbent,points,team",False,{}
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2026-10-26T07:00:00Z,49,43,2026-10-26T03:33:29.996203Z,51472,"confidence,incumbent,points,team",True,"{""confidence"":[17136,0],""incumbent"":[0],""points"":[6,24,30],""team"":[24,11,10]}"
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2026-11-02T08:00:00Z,54,92,2026-11-02T04:37:13.577777Z,51472,"confidence,incumbent,points,team",True,"{""confidence"":[17136,0],""incumbent"":[0],""points"":[2,24,30],""team"":[11,24,6]}"
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2026-11-09T08:00:00Z,51,146,2026-11-09T04:37:07.115372Z,51472,"confidence,incumbent,points,team",True,"{""confidence"":[34272,17136,0],""incumbent"":[0],""points"":[24,31,1],""team"":[11,10,24]}"
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2026-11-16T08:00:00Z,51,197,2026-11-16T04:27:09.578081Z,51472,"confidence,incumbent,points,team",True,"{""confidence"":[34272,17136,0],""incumbent"":[0],""points"":[24,25,30],""team"":[24,25,21]}"
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2026-11-23T08:00:00Z,48,248,2026-11-23T04:02:04.267367Z,51472,"confidence,incumbent,points,team",True,"{""confidence"":[38211,38531,38658],""incumbent"":[0],""points"":[24,25,2],""team"":[24,6,25]}"
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2026-11-30T08:00:00Z,40,296,2026-11-30T04:29:11.430467Z,51472,"confidence,incumbent,points,team",True,"{""confidence"":[17482,17987,18132],""incumbent"":[0],""points"":[24,30,25],""team"":[24,6,25]}"
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2026-12-07T08:00:00Z,2,336,2026-12-07T04:21:34.025423Z,51472,"confidence,incumbent,points,team",True,"{""confidence"":[17482,18132,18190],""incumbent"":[0],""points"":[24,30,25],""team"":[24,6,0]}"
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2026-10-19T07:00:00Z,43,0,,51256,"confidence,incumbent,points,team",False,{}
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2026-10-26T07:00:00Z,49,43,2026-10-26T03:33:34.994619Z,51256,"confidence,incumbent,points,team",True,"{""confidence"":[0,17064],""incumbent"":[0],""points"":[18,6,1],""team"":[12,24,10]}"
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2026-11-02T08:00:00Z,54,92,2026-11-02T04:37:18.507279Z,51256,"confidence,incumbent,points,team",True,"{""confidence"":[0,17064],""incumbent"":[0],""points"":[18,6,30],""team"":[16,17,12]}"
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2026-11-09T08:00:00Z,51,146,2026-11-09T04:37:17.207626Z,51256,"confidence,incumbent,points,team",True,"{""confidence"":[0,17064],""incumbent"":[0],""points"":[18,6,30],""team"":[16,17,12]}"
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2026-11-16T08:00:00Z,51,197,2026-11-16T04:27:14.578798Z,51256,"confidence,incumbent,points,team",True,"{""confidence"":[0,17064],""incumbent"":[0],""points"":[18,6,30],""team"":[15,16,17]}"
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2026-11-23T08:00:00Z,48,248,2026-11-23T04:02:09.207955Z,51256,"confidence,incumbent,points,team",True,"{""confidence"":[2455,3571,3595],""incumbent"":[0],""points"":[18,30,6],""team"":[17,15,16]}"
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2026-11-30T08:00:00Z,40,296,2026-11-30T04:29:11.444003Z,51256,"confidence,incumbent,points,team",True,"{""confidence"":[6164,6260,6490],""incumbent"":[0],""points"":[18,30,6],""team"":[14,17,10]}"
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2026-12-07T08:00:00Z,2,336,2026-12-07T04:21:39.027907Z,51256,"confidence,incumbent,points,team",True,"{""confidence"":[23324,23554,6260],""incumbent"":[0],""points"":[18,30,6],""team"":[15,11,14]}"
+displayed winner,2026-10-19T07:00:00Z,43,0,,352,"confidence,incumbent,team",False,{}
+displayed winner,2026-10-26T07:00:00Z,49,0,,352,"confidence,incumbent,team",False,{}
+displayed winner,2026-11-02T08:00:00Z,54,0,,352,"confidence,incumbent,team",False,{}
+displayed winner,2026-11-09T08:00:00Z,51,0,,352,"confidence,incumbent,team",False,{}
+displayed winner,2026-11-16T08:00:00Z,51,0,,352,"confidence,incumbent,team",False,{}
+displayed winner,2026-11-23T08:00:00Z,48,0,,352,"confidence,incumbent,team",False,{}
+displayed winner,2026-11-30T08:00:00Z,40,0,,352,"confidence,incumbent,team",False,{}
+displayed winner,2026-12-07T08:00:00Z,4,0,,352,"confidence,incumbent,team",False,{}
+positive size spread,2026-10-19T07:00:00Z,43,0,,415,"confidence,incumbent,points,team",False,{}
+positive size spread,2026-10-26T07:00:00Z,49,38,2026-10-26T03:33:29.996203Z,415,"confidence,incumbent,points,team",True,"{""confidence"":[137,20,117],""incumbent"":[0],""points"":[30,6,24],""team"":[24,11,10]}"
+positive size spread,2026-11-02T08:00:00Z,54,81,2026-11-02T04:37:13.577777Z,415,"confidence,incumbent,points,team",True,"{""confidence"":[234,243,257],""incumbent"":[0],""points"":[31,1,24],""team"":[11,10,24]}"
+positive size spread,2026-11-09T08:00:00Z,51,130,2026-11-09T04:37:07.115372Z,415,"confidence,incumbent,points,team",True,"{""confidence"":[258,252,254],""incumbent"":[0],""points"":[24,30,31],""team"":[11,10,18]}"
+positive size spread,2026-11-16T08:00:00Z,51,179,2026-11-16T04:27:09.578081Z,415,"confidence,incumbent,points,team",True,"{""confidence"":[258,24,141],""incumbent"":[0],""points"":[24,30,1],""team"":[10,11,24]}"
+positive size spread,2026-11-23T08:00:00Z,48,221,2026-11-23T04:02:04.267367Z,415,"confidence,incumbent,points,team",True,"{""confidence"":[258,24,252],""incumbent"":[0],""points"":[24,30,25],""team"":[24,25,0]}"
+positive size spread,2026-11-30T08:00:00Z,40,263,2026-11-30T04:29:11.430467Z,415,"confidence,incumbent,points,team",True,"{""confidence"":[24,258,141],""incumbent"":[0],""points"":[30,24,18],""team"":[24,25,6]}"
+positive size spread,2026-12-07T08:00:00Z,4,297,2026-12-07T04:21:34.025423Z,415,"confidence,incumbent,points,team",True,"{""confidence"":[258,24,23],""incumbent"":[0],""points"":[24,30,25],""team"":[6,25,3]}"
+positive size total,2026-10-19T07:00:00Z,43,0,,469,"confidence,incumbent,points,team",False,{}
+positive size total,2026-10-26T07:00:00Z,49,35,2026-10-26T03:33:34.994619Z,469,"confidence,incumbent,points,team",True,"{""confidence"":[1,0,26],""incumbent"":[0],""points"":[6,12,0],""team"":[12,24,10]}"
+positive size total,2026-11-02T08:00:00Z,54,81,2026-11-02T04:37:18.507279Z,469,"confidence,incumbent,points,team",True,"{""confidence"":[1,136,271],""incumbent"":[0],""points"":[12,18,24],""team"":[11,10,16]}"
+positive size total,2026-11-09T08:00:00Z,51,129,2026-11-09T04:35:32.209051Z,469,"confidence,incumbent,points,team",True,"{""confidence"":[136,135,1],""incumbent"":[0],""points"":[6,18,24],""team"":[11,16,10]}"
+positive size total,2026-11-16T08:00:00Z,51,175,2026-11-16T04:27:14.578798Z,469,"confidence,incumbent,points,team",True,"{""confidence"":[139,4,136],""incumbent"":[0],""points"":[6,18,30],""team"":[11,15,16]}"
+positive size total,2026-11-23T08:00:00Z,48,217,2026-11-23T04:02:09.207955Z,469,"confidence,incumbent,points,team",True,"{""confidence"":[139,4,136],""incumbent"":[0],""points"":[6,18,30],""team"":[16,15,22]}"
+positive size total,2026-11-30T08:00:00Z,40,253,2026-11-30T04:29:11.444003Z,469,"confidence,incumbent,points,team",True,"{""confidence"":[139,4,136],""incumbent"":[0],""points"":[18,6,30],""team"":[15,11,14]}"
+positive size total,2026-12-07T08:00:00Z,4,290,2026-12-07T02:41:19.174636Z,469,"confidence,incumbent,points,team",True,"{""confidence"":[139,136,4],""incumbent"":[0],""points"":[6,18,30],""team"":[15,24,6]}"
+positive size winner,2026-10-19T07:00:00Z,43,0,,352,"confidence,incumbent,team",False,{}
+positive size winner,2026-10-26T07:00:00Z,49,0,,352,"confidence,incumbent,team",False,{}
+positive size winner,2026-11-02T08:00:00Z,54,0,,352,"confidence,incumbent,team",False,{}
+positive size winner,2026-11-09T08:00:00Z,51,0,,352,"confidence,incumbent,team",False,{}
+positive size winner,2026-11-16T08:00:00Z,51,0,,352,"confidence,incumbent,team",False,{}
+positive size winner,2026-11-23T08:00:00Z,45,0,,352,"confidence,incumbent,team",False,{}
+positive size winner,2026-11-30T08:00:00Z,40,0,,352,"confidence,incumbent,team",False,{}
+positive size winner,2026-12-07T08:00:00Z,4,0,,352,"confidence,incumbent,team",False,{}
+winner,2026-10-19T07:00:00Z,43,0,,105004,"confidence,incumbent,team",False,{}
+winner,2026-10-26T07:00:00Z,49,43,2026-10-26T03:33:30.109402Z,105004,"confidence,incumbent,team",True,"{""confidence"":[0],""incumbent"":[0],""team"":[1,2,9]}"
+winner,2026-11-02T08:00:00Z,54,92,2026-11-02T04:33:38.677017Z,105004,"confidence,incumbent,team",True,"{""confidence"":[0,69984],""incumbent"":[0],""team"":[1,12,0]}"
+winner,2026-11-09T08:00:00Z,51,146,2026-11-09T04:35:22.154485Z,105004,"confidence,incumbent,team",True,"{""confidence"":[0,69984],""incumbent"":[0],""team"":[1,12,0]}"
+winner,2026-11-16T08:00:00Z,51,197,2026-11-16T04:25:34.669692Z,105004,"confidence,incumbent,team",True,"{""confidence"":[0,69984],""incumbent"":[0],""team"":[12,0,17]}"
+winner,2026-11-23T08:00:00Z,48,248,2026-11-23T04:02:04.517332Z,105004,"confidence,incumbent,team",True,"{""confidence"":[17935,15658,15719],""incumbent"":[0],""team"":[15,0,1]}"
+winner,2026-11-30T08:00:00Z,40,296,2026-11-30T04:27:36.100414Z,105004,"confidence,incumbent,team",True,"{""confidence"":[15705,21753,15747],""incumbent"":[0],""team"":[8,17,1]}"
+winner,2026-12-07T08:00:00Z,2,336,2026-12-07T04:21:29.117483Z,105004,"confidence,incumbent,team",True,"{""confidence"":[17658,22937,25434],""incumbent"":[0],""team"":[8,5,1]}"
