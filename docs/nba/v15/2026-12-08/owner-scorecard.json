@@ -1,0 +1,285 @@
+{
+  "day": "2026-12-08",
+  "official_finals": 340,
+  "report_as_of_utc": "2026-12-08T15:43:24.908326Z",
+  "return_sha256": "db05277b923b48a945808b3f735b60cb90fa1f1b6a4ecb1ebd203d4d30431352",
+  "run_id": "20261208T154120.062439Z-f1b4b6",
+  "scorecard_sha256": "f8e63281157cb7d7533e7ffbd870cee6bc84646860da26b7b4d60cdfae57219b",
+  "scores": [
+    {
+      "additional_correct_for_70pct": "36",
+      "best_tested": {
+        "additional_correct_for_70pct": 27,
+        "changed": 85,
+        "control_only": 39,
+        "correct": 155,
+        "direct": 259,
+        "fallback": 0,
+        "graded": 259,
+        "only": 46,
+        "policy": "fbs132_offset_full_4",
+        "wilson95": [
+          0.5377361537073542,
+          0.6562971629118148
+        ]
+      },
+      "best_with_changed_calls": {
+        "additional_correct_for_70pct": 27,
+        "changed": 85,
+        "control_only": 39,
+        "correct": 155,
+        "direct": 259,
+        "fallback": 0,
+        "graded": 259,
+        "only": 46,
+        "policy": "fbs132_offset_full_4",
+        "wilson95": [
+          0.5377361537073542,
+          0.6562971629118148
+        ]
+      },
+      "completed_scanned": 340,
+      "control_correct": 148,
+      "control_graded": 259,
+      "correct": 146,
+      "direct": 13,
+      "fallback": 246,
+      "grade_states": {
+        "graded": 259,
+        "no_selected_line": 81
+      },
+      "graded": 259,
+      "matched": 259,
+      "matched_control_correct": 148,
+      "proof_scope": "market_wide",
+      "selected_population": 259,
+      "target": "Spread · proven best",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "target_states": {
+        "selected": 259,
+        "unresolved competitors": 79,
+        "unresolved menu": 2
+      },
+      "wrong": 113
+    },
+    {
+      "additional_correct_for_70pct": "55",
+      "best_tested": {
+        "additional_correct_for_70pct": 42,
+        "changed": 153,
+        "control_only": 71,
+        "correct": 195,
+        "direct": 338,
+        "fallback": 0,
+        "graded": 338,
+        "only": 82,
+        "policy": "nfl_team_tail_8_s5_half_market",
+        "wilson95": [
+          0.5236788912514962,
+          0.6284384094977833
+        ]
+      },
+      "best_with_changed_calls": {
+        "additional_correct_for_70pct": 42,
+        "changed": 153,
+        "control_only": 71,
+        "correct": 195,
+        "direct": 338,
+        "fallback": 0,
+        "graded": 338,
+        "only": 82,
+        "policy": "nfl_team_tail_8_s5_half_market",
+        "wilson95": [
+          0.5236788912514962,
+          0.6284384094977833
+        ]
+      },
+      "completed_scanned": 340,
+      "control_correct": 184,
+      "control_graded": 338,
+      "correct": 182,
+      "direct": 16,
+      "fallback": 322,
+      "grade_states": {
+        "graded": 338,
+        "no_selected_line": 2
+      },
+      "graded": 338,
+      "matched": 338,
+      "matched_control_correct": 184,
+      "proof_scope": "observed_pairs",
+      "selected_population": 338,
+      "target": "Spread · best observed",
+      "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "target_states": {
+        "no verified pair observed": 2,
+        "selected": 338
+      },
+      "wrong": 156
+    },
+    {
+      "additional_correct_for_70pct": "19",
+      "best_tested": {
+        "additional_correct_for_70pct": 15,
+        "changed": 24,
+        "control_only": 11,
+        "correct": 74,
+        "direct": 65,
+        "fallback": 61,
+        "graded": 126,
+        "only": 13,
+        "policy": "agree_with_score5_else_market",
+        "wilson95": [
+          0.49999785253375945,
+          0.6694395536677615
+        ]
+      },
+      "best_with_changed_calls": {
+        "additional_correct_for_70pct": 15,
+        "changed": 24,
+        "control_only": 11,
+        "correct": 74,
+        "direct": 65,
+        "fallback": 61,
+        "graded": 126,
+        "only": 13,
+        "policy": "agree_with_score5_else_market",
+        "wilson95": [
+          0.49999785253375945,
+          0.6694395536677615
+        ]
+      },
+      "completed_scanned": 340,
+      "control_correct": 72,
+      "control_graded": 126,
+      "correct": 70,
+      "direct": 126,
+      "fallback": 0,
+      "grade_states": {
+        "graded": 126,
+        "no_selected_line": 214
+      },
+      "graded": 126,
+      "matched": 126,
+      "matched_control_correct": 72,
+      "proof_scope": "market_wide",
+      "selected_population": 126,
+      "target": "Total · proven best",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "target_states": {
+        "selected": 126,
+        "unresolved competitors": 212,
+        "unresolved menu": 2
+      },
+      "wrong": 56
+    },
+    {
+      "additional_correct_for_70pct": "56",
+      "best_tested": {
+        "additional_correct_for_70pct": 35,
+        "changed": 59,
+        "control_only": 25,
+        "correct": 202,
+        "direct": 337,
+        "fallback": 1,
+        "graded": 338,
+        "only": 34,
+        "policy": "archive_best_exposed_missing_half_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478",
+        "wilson95": [
+          0.5445410643888674,
+          0.6485308942544491
+        ]
+      },
+      "best_with_changed_calls": {
+        "additional_correct_for_70pct": 35,
+        "changed": 59,
+        "control_only": 25,
+        "correct": 202,
+        "direct": 337,
+        "fallback": 1,
+        "graded": 338,
+        "only": 34,
+        "policy": "archive_best_exposed_missing_half_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478",
+        "wilson95": [
+          0.5445410643888674,
+          0.6485308942544491
+        ]
+      },
+      "completed_scanned": 340,
+      "control_correct": 193,
+      "control_graded": 338,
+      "correct": 181,
+      "direct": 338,
+      "fallback": 0,
+      "grade_states": {
+        "graded": 338,
+        "no_selected_line": 2
+      },
+      "graded": 338,
+      "matched": 338,
+      "matched_control_correct": 193,
+      "proof_scope": "observed_pairs",
+      "selected_population": 338,
+      "target": "Total · best observed",
+      "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "target_states": {
+        "no verified pair observed": 2,
+        "selected": 338
+      },
+      "wrong": 157
+    },
+    {
+      "additional_correct_for_70pct": "16",
+      "best_tested": {
+        "additional_correct_for_70pct": 4,
+        "changed": 28,
+        "control_only": 10,
+        "correct": 233,
+        "direct": 338,
+        "fallback": 0,
+        "graded": 338,
+        "only": 18,
+        "policy": "archive_best_exposed_missing_curve_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90",
+        "wilson95": [
+          0.6381192238156761,
+          0.736323362644089
+        ]
+      },
+      "best_with_changed_calls": {
+        "additional_correct_for_70pct": 4,
+        "changed": 28,
+        "control_only": 10,
+        "correct": 233,
+        "direct": 338,
+        "fallback": 0,
+        "graded": 338,
+        "only": 18,
+        "policy": "archive_best_exposed_missing_curve_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90",
+        "wilson95": [
+          0.6381192238156761,
+          0.736323362644089
+        ]
+      },
+      "completed_scanned": 340,
+      "control_correct": 225,
+      "control_graded": 338,
+      "correct": 221,
+      "direct": 338,
+      "fallback": 0,
+      "grade_states": {
+        "graded": 340
+      },
+      "graded": 338,
+      "matched": 338,
+      "matched_control_correct": 225,
+      "proof_scope": "fixed_contract",
+      "selected_population": 340,
+      "target": "Winner",
+      "target_id": "winner",
+      "target_states": {
+        "selected": 340
+      },
+      "wrong": 117
+    }
+  ]
+}

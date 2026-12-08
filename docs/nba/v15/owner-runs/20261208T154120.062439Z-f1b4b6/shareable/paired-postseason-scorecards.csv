@@ -1,0 +1,55 @@
+panel,rule,graded,correct,kalshi_correct,direct,fallback,model_only,kalshi_only
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,four_score_means,259,148,148,0,259,0,0
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,four_paired,259,148,148,0,259,0,0
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,four_attack,259,148,148,0,259,0,0
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,four_defense,259,148,148,0,259,0,0
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,two_paired,259,150,148,17,242,5,3
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,four_paired_half_market,259,148,148,0,259,0,0
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,four_score_means,338,184,184,1,337,0,0
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,four_paired,338,184,184,1,337,0,0
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,four_attack,338,184,184,1,337,0,0
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,four_defense,338,184,184,1,337,0,0
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,two_paired,338,187,184,21,317,7,4
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,four_paired_half_market,338,184,184,1,337,0,0
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,four_score_means,126,72,72,0,126,0,0
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,four_paired,126,72,72,0,126,0,0
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,four_attack,126,72,72,0,126,0,0
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,four_defense,126,72,72,0,126,0,0
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,two_paired,126,73,72,11,115,4,3
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,four_paired_half_market,126,72,72,0,126,0,0
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,four_score_means,338,193,193,1,337,0,0
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,four_paired,338,193,193,1,337,0,0
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,four_attack,338,194,193,1,337,1,0
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,four_defense,338,193,193,1,337,0,0
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,two_paired,338,190,193,21,317,5,8
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,four_paired_half_market,338,193,193,1,337,0,0
+displayed winner,four_score_means,340,226,226,1,339,0,0
+displayed winner,four_paired,340,226,226,0,340,0,0
+displayed winner,four_attack,340,226,226,0,340,0,0
+displayed winner,four_defense,340,226,226,1,339,0,0
+displayed winner,two_paired,340,226,226,9,331,1,1
+displayed winner,four_paired_half_market,340,226,226,1,339,0,0
+positive size spread,four_score_means,340,183,183,1,339,0,0
+positive size spread,four_paired,340,183,183,1,339,0,0
+positive size spread,four_attack,340,183,183,1,339,0,0
+positive size spread,four_defense,340,183,183,1,339,0,0
+positive size spread,two_paired,340,184,183,21,319,6,5
+positive size spread,four_paired_half_market,340,183,183,1,339,0,0
+positive size total,four_score_means,340,194,194,1,339,0,0
+positive size total,four_paired,340,194,194,1,339,0,0
+positive size total,four_attack,340,195,194,1,339,1,0
+positive size total,four_defense,340,194,194,1,339,0,0
+positive size total,two_paired,340,192,194,21,319,5,7
+positive size total,four_paired_half_market,340,194,194,1,339,0,0
+positive size winner,four_score_means,337,225,225,1,336,0,0
+positive size winner,four_paired,337,225,225,0,337,0,0
+positive size winner,four_attack,337,225,225,0,337,0,0
+positive size winner,four_defense,337,225,225,1,336,0,0
+positive size winner,two_paired,337,225,225,9,328,1,1
+positive size winner,four_paired_half_market,337,225,225,1,336,0,0
+winner,four_score_means,338,225,225,1,337,0,0
+winner,four_paired,338,225,225,0,338,0,0
+winner,four_attack,338,225,225,0,338,0,0
+winner,four_defense,338,225,225,1,337,0,0
+winner,two_paired,338,225,225,9,329,1,1
+winner,four_paired_half_market,338,225,225,1,337,0,0
