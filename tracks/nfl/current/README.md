@@ -1,3 +1,9 @@
+## NFL · December 8–15, 2026
+
+[Weekly game cards](upcoming-game-cards/README.md) · [Interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Validation and owner progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/validation-and-progress.html) · [Qualified owner](research/v15-release-7178b26c80e7/README.md)
+
+The weekly-frozen rules scored 137/191 winners, 103/192 spreads and 111/192 totals on verified exact-T−15 contracts. The shorter-payout controls scored 129/191, 99/192 and 101/192 on the same contracts. All 15 upcoming fixtures have saved winner, spread and total picks with their original quote and issue clocks.
+
 ## NFL · December 7 validation and pregame picks
 
 [Historical validation at or before T−15 and all 762 completed fixtures](research/v15-settled-contract-validation-20261207/README.md) · [Separate exact native verification](research/v15-at-or-before-t15-20261207/exact-native-verification.csv)
