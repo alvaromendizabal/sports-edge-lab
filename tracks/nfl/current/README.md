@@ -1,14 +1,14 @@
 ## NFL · December 7 validation and pregame picks
 
-[Historical validation at or before T−15 and all 762 completed fixtures](research/v15-at-or-before-t15-20261207/README.md) · [Separate exact native verification](research/v15-at-or-before-t15-20261207/exact-native-verification.csv)
+[Historical validation at or before T−15 and all 762 completed fixtures](research/v15-settled-contract-validation-20261207/README.md) · [Separate exact native verification](research/v15-at-or-before-t15-20261207/exact-native-verification.csv)
 
-[Qualified NFL owner package, command and progress](research/v15-release-f532f1e3410b/README.md) · [Ten-policy historical comparison](research/v15-asof-policy-transfer-20261207/README.md) · [Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+[Qualified NFL owner package, command and progress](research/v15-release-19c5b59a9ca4/README.md) · [Archive and cross-sport comparisons](research/v15-archive-representatives-20261207/README.md) · [Ten-policy historical comparison](research/v15-asof-policy-transfer-20261207/README.md) · [Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
 [Archived 2026 validation using the nearest pregame market state](research/v15-nearest-pregame-20261207/README.md). All 192 finals have an observation at the 15-minute reference, yielding 575 binary grades and one winner tie.
 
 [Open all upcoming NFL game cards](upcoming-game-cards/README.md)
 
-The latest strict-cutoff study has **888 observed grades** across 762 completed fixtures. The 2025 held-out model scored 84/138 winners, 47/95 spreads and 44/80 totals. The 2026 weekly policy scored 125/191, 94/192 and 105/192. The original 45 forward commitments have zero binary settlements in the checked return.
+The latest strict-cutoff study has **988 observed grades** across 762 completed fixtures. The 2025 held-out model scored 84/138 winners, 73/145 spreads and 68/130 totals. The 2026 weekly policy scored 125/191, 94/192 and 105/192. The original 45 forward commitments have zero binary settlements in the checked return.
 
 ### Earlier December 7 afternoon update
 

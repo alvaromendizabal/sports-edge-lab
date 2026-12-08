@@ -1,0 +1,95 @@
+{
+  "bytes": 13891512,
+  "independent_private_s3_get": true,
+  "matches_owner_home": true,
+  "package": "NFL_V15_T15_THREE_MARKET_19c5b59a9ca4.pyz",
+  "production_launch_performed": false,
+  "production_pointer_after": "20261208T005332Z-916ccb40bf",
+  "production_pointer_before": "20261208T005332Z-916ccb40bf",
+  "production_processes_after": 0,
+  "production_processes_before": 0,
+  "qualification_receipt_sha256": "9142d96703f516d3f07b59e014fe82dcf2e5e7dc8970548fdaf9a3bc960c0667",
+  "runs": {
+    "cold": {
+      "archive": {
+        "new": 382,
+        "reused": 0
+      },
+      "board_fixture_count": 16,
+      "console_sha256": "8ef103c872c9e7920c8afd23e988c958f2ce66882be9385fd21237353165c14d",
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T02:18:31.659719+00:00",
+      "initially_nonempty_cache": false,
+      "manifest_sha256": "7bd746ce440596edd0642b2cf32eac40bc5a32466c33f05fa05c39482af9de23",
+      "part_sha256": [
+        "0d7dd3e34829743c01fffdcfc2b77ab060dc8c4be42787591cc5022783c5b981"
+      ],
+      "returned_files_sha256_verified": 3490,
+      "run_id": "20261208T021711Z-3a3670c701",
+      "science": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 408,
+        "failed": 0,
+        "new": 62,
+        "reused": 346,
+        "tasks": 408
+      },
+      "started_utc": "2026-12-08T02:17:11.379191+00:00",
+      "status": "BOUNDED_QUALIFICATION_PASSED",
+      "tasks": {
+        "blocked": 39,
+        "deferred": 636,
+        "done": 1009,
+        "failed": 0,
+        "new": 448,
+        "reused": 561,
+        "tasks": 1684
+      },
+      "tree_sha256": "fbfb8c89c047b347188ee9086fcf0f21e1020aa3d080ace6804bdd6662a7129f",
+      "verified_stages": 7,
+      "verified_steps": 32
+    },
+    "warm": {
+      "archive": {
+        "new": 0,
+        "reused": 382
+      },
+      "board_fixture_count": 16,
+      "console_sha256": "182c4640d28dfab3b8c603369123c9d853074220c54d507039a32f64d56ebd8d",
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T02:19:19.325857+00:00",
+      "initially_nonempty_cache": true,
+      "manifest_sha256": "27c441907a600a22d051ffe90f5a3181c9b6e16a12eb07dbb1eb3d95a3df23d0",
+      "part_sha256": [
+        "eefec0606b777886b14ee57009981b972ca9897728f1f2b92b21dbd4f813e033"
+      ],
+      "returned_files_sha256_verified": 3490,
+      "run_id": "20261208T021832Z-2f71bce87a",
+      "science": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 408,
+        "failed": 0,
+        "new": 3,
+        "reused": 405,
+        "tasks": 408
+      },
+      "started_utc": "2026-12-08T02:18:32.029867+00:00",
+      "status": "BOUNDED_QUALIFICATION_PASSED",
+      "tasks": {
+        "blocked": 39,
+        "deferred": 636,
+        "done": 1009,
+        "failed": 0,
+        "new": 6,
+        "reused": 1003,
+        "tasks": 1684
+      },
+      "tree_sha256": "4357942a42e030e9239fb3fd77a4abc968d0d4cd62422dc6f2db57136c496660",
+      "verified_stages": 7,
+      "verified_steps": 32
+    }
+  },
+  "sha256": "19c5b59a9ca4daeae0f52ba11c15869b7b918181afa967e832255f59859ca168"
+}

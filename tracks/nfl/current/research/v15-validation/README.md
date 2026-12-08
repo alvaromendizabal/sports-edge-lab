@@ -1,10 +1,10 @@
 # NFL V15 validation
 
-[Latest-at-or-before T−15 historical scorecard](../v15-at-or-before-t15-20261207/README.md) · [Archived nearest-pregame historical scorecard](../v15-nearest-pregame-20261207/README.md) · [All three seasons and missing evidence](../v15-at-or-before-t15-20261207/README.md#every-fixture-and-original-clock) · [Live NFL game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+[Latest-at-or-before T−15 historical scorecard](../v15-settled-contract-validation-20261207/README.md) · [Archived nearest-pregame historical scorecard](../v15-nearest-pregame-20261207/README.md) · [All three seasons and missing evidence](../v15-settled-contract-validation-20261207/missing-fixture-markets.csv) · [Live NFL game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
-The primary rule chooses the latest verified paired snapshot at or before the 15-minute reference. The historical ledger covers all 762 completed fixtures and records 888 matched grades. The exact native verification is reported separately. For 2026 all 192 completed fixtures already had a native state at that instant. The registered weekly selector scored 125/191 winners, 94/192 observed spreads and 105/192 observed totals against shorter-payout controls of 129, 99 and 101.
+The primary rule chooses the latest verified paired snapshot at or before the 15-minute reference. The historical ledger covers all 762 completed fixtures and records 988 matched grades. The exact native verification is reported separately. For 2026 all 192 completed fixtures already had a native state at that instant. The registered weekly selector scored 125/191 winners, 94/192 observed spreads and 105/192 observed totals against shorter-payout controls of 129, 99 and 101.
 
-[Qualified owner command and progress example](../v15-release-f532f1e3410b/README.md) · [Ten-policy transfer study](../v15-asof-policy-transfer-20261207/README.md) · [GitHub game-card deck](../../upcoming-game-cards/README.md) · [2024 fixture grades](../v15-at-or-before-t15-20261207/coverage-2024.csv) · [2025 fixture grades](../v15-at-or-before-t15-20261207/coverage-2025.csv) · [2026 fixture grades](../v15-at-or-before-t15-20261207/coverage-2026.csv)
+[Qualified owner command and progress example](../v15-release-19c5b59a9ca4/README.md) · [Ten-policy transfer study](../v15-asof-policy-transfer-20261207/README.md) · [GitHub game-card deck](../../upcoming-game-cards/README.md) · [All fixtures, original clocks and missing markets](../v15-settled-contract-validation-20261207/README.md) · [Archive and cross-sport model comparisons](../v15-archive-representatives-20261207/README.md)
 
 ## Earlier exact-time retrospective report
 
