@@ -1,0 +1,48 @@
+{
+  "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22contestDate%22%3A%222026%2F12%2F08%22%2C%22division%22%3A1%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22WBB%22%7D",
+  "observed_at": "2026-12-08T17:34:24.429612+00:00",
+  "sha256": "25995ae1e2e6d96e1e72f6ea8cae2ce1921fed90fa85a66967cde67e5431cd6b",
+  "source_http_date": "Tue, 08 Dec 2026 17:34:24 GMT",
+  "game": {
+    "id": "ncaaw:ncaa:contest:6646742",
+    "native_id": "6646742",
+    "teams": {
+      "home": {
+        "id": "ncaaw:ncaa:team:seoname:bucknell",
+        "label": "Bucknell",
+        "aliases": [
+          "Bucknell"
+        ],
+        "score": 79,
+        "conference": "patriot",
+        "division": null,
+        "native_token": "bucknell"
+      },
+      "away": {
+        "id": "ncaaw:ncaa:team:seoname:susquehanna",
+        "label": "Susquehanna",
+        "aliases": [
+          "Susquehanna"
+        ],
+        "score": 24,
+        "conference": "landmark",
+        "division": null,
+        "native_token": "susquehanna"
+      }
+    },
+    "day": "2026-12-08",
+    "tip": "2026-12-08T16:00:00Z",
+    "status": "completed",
+    "raw_state": "final",
+    "source_context": {
+      "championship_id": null,
+      "bracket_id": null,
+      "is_championship": false,
+      "round": null,
+      "round_number": null,
+      "stage": 1,
+      "display": "FINAL"
+    }
+  },
+  "original_priced_issues": 0
+}
