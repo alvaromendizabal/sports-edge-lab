@@ -1,7 +1,7 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-[Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
+[V176 guarded launch and native qualification](research/2026-12-08-v176-release/README.md) · [Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
 
 [Prior-season selections and native agreement on 2026 FBS contracts](research/2026-12-08-prior-portfolio-and-native-agreement/README.md) · [Exact T−15 recount for all 1,802 completed spread and total menus](research/2026-12-08-native-menu-recount/README.md)
 

@@ -1,0 +1,33 @@
+{
+  "release": "FBS V176",
+  "executable_sha256": "e9a841e447557080704cb7edc062642e7981ea705caf94ce2c3a90b7b57f242e",
+  "executable_bytes": 49483,
+  "launcher_sha256": "aff06158e90388021bbfae167e6184398cd9ddafa8f80356b01a3de066bdfa59",
+  "interpreter_sha256": "cd43cdbc52d7b28d008c4a7c10a93116eee7be297315118ddaf243b97ce1949f",
+  "native_certificate_sha256": "f356e9ad6670bd4d3dfff33a67d4100f00fbc51085e952f38443f56192f0980a",
+  "qualified_at_utc": "2026-12-08T17:24:41.927481+00:00",
+  "owner_edition_sha256": "d08b9c95773682d975bff56d0dfbe3d22e4f90ee949094fe7c1ee0ce87140516",
+  "qualifying_space": "FBS owner",
+  "production_markers_unchanged": true,
+  "main_launched": false,
+  "cold_checkpoint_exit": 75,
+  "empty_directory_resume_exit": 0,
+  "identical_study_objects": 7,
+  "scorecards": {
+    "restored-ballots": 36,
+    "original-weekly": 36,
+    "committee": 120,
+    "prior-portfolio": 168,
+    "native-agreement": 144,
+    "phase-selection": 36,
+    "monday-residual": 92
+  },
+  "total_scorecards": 632,
+  "parent_fractional_budget_accepted": true,
+  "parent_recovery_test": {
+    "valid_current_result_accepted_after_nonzero": true,
+    "prior_result_rejected_after_nonzero": true
+  },
+  "s3_upload_and_byte_readback": true,
+  "native_launcher_check": true
+}
