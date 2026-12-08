@@ -1,0 +1,51 @@
+{
+  "ncaam": {
+    "season_games": 6089,
+    "withdrawn": 0,
+    "finals": 2014,
+    "statuses": {
+      "upcoming": 4075,
+      "completed": 2014
+    },
+    "calendar_response_pages": 196,
+    "calendar_first_utc": "2026-12-08T22:36:55.768336+00:00",
+    "calendar_last_utc": "2026-12-08T22:38:50.938222+00:00",
+    "schedule_changes": {},
+    "kalshi_games": 1862,
+    "kalshi_listings": 5253,
+    "unmatched_kalshi_games": 14,
+    "kalshi_open_listings": 304,
+    "listing_source_modes": {
+      "KXNCAAMBGAME": "updated listings and full open series",
+      "KXNCAAMBSPREAD": "updated listings and full open series",
+      "KXNCAAMBTOTAL": "updated listings and full open series"
+    }
+  },
+  "ncaaw": {
+    "season_games": 5788,
+    "withdrawn": 1,
+    "finals": 1968,
+    "statuses": {
+      "completed": 1968,
+      "postponed": 3,
+      "in_progress": 1,
+      "upcoming": 3816
+    },
+    "calendar_response_pages": 196,
+    "calendar_first_utc": "2026-12-08T22:36:55.743257+00:00",
+    "calendar_last_utc": "2026-12-08T22:38:51.030181+00:00",
+    "schedule_changes": {
+      "in_progress \u2192 completed": 1,
+      "upcoming \u2192 in_progress": 1
+    },
+    "kalshi_games": 1788,
+    "kalshi_listings": 4831,
+    "unmatched_kalshi_games": 10,
+    "kalshi_open_listings": 179,
+    "listing_source_modes": {
+      "KXNCAAWBGAME": "updated listings and full open series",
+      "KXNCAAWBSPREAD": "updated listings and full open series",
+      "KXNCAAWBTOTAL": "updated listings and full open series"
+    }
+  }
+}
