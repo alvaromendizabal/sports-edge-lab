@@ -1,0 +1,23 @@
+{
+  "preceding_season_fit_rows": 85,
+  "preexisting_game_rows": 1436,
+  "expanded_game_rows": 1437,
+  "policies": 38,
+  "new_game_votes": {
+    "Auburn": 13,
+    "West Virginia": 25
+  },
+  "old_ballots_reproduced": 54568,
+  "earlier_rows_with_any_changed_vote": 0,
+  "earlier_rows_with_any_changed_route": 0,
+  "new_full_panel_decisions": 54606,
+  "three_prior_fits_unchanged": true,
+  "all_weekly_choices_unchanged": false,
+  "last_week_sign_inversion_passed": true,
+  "distinct_prior_fit_parameters_verified": [
+    "stack_full",
+    "stack_forecast",
+    "stack_residual"
+  ],
+  "new_original_issues": 0
+}

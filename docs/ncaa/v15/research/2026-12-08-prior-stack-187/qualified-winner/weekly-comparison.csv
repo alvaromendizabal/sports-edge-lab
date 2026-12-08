@@ -1,0 +1,8 @@
+lock_utc,prior_earlier_results,current_earlier_results,old_weekly_residual_stack,new_weekly_residual_stack,old_weekly_curve,new_weekly_curve,old_fixed_or_weekly,new_fixed_or_weekly
+2026-10-26T07:00:00+00:00,0,0,residual_0d_8_2,residual_0d_8_2,fixed,fixed,fixed,fixed
+2026-11-02T08:00:00+00:00,1,1,residual_0d_8_2,residual_0d_8_2,fixed,fixed,fixed,fixed
+2026-11-09T08:00:00+00:00,223,223,residual_0d_2_1,residual_0d_2_1,fixed,fixed,fixed,fixed
+2026-11-16T08:00:00+00:00,441,441,residual_0d_2_1,residual_0d_2_1,market,market,fixed,fixed
+2026-11-23T08:00:00+00:00,662,662,stack_forecast,stack_forecast,fixed,fixed,fixed,fixed
+2026-11-30T08:00:00+00:00,917,917,kalshi,kalshi,fixed,fixed,fixed,fixed
+2026-12-07T08:00:00+00:00,1415,1416,stack_forecast,residual_28d_8_0.5,market,market,fixed,fixed
