@@ -1,0 +1,56 @@
+{
+  "all_retained_market_fragments": 596,
+  "all_target_fixture_count": 1852,
+  "all_unique_paired_distinct": 36,
+  "crosswalk_native_listings": 12,
+  "current_scorecard": "https://github.com/alvaromendizabal/sports-edge-lab/blob/a8317e67ac1dac64e803e62a6e57089b45044491/docs/ncaa/v15/research/2026-12-08-through-213/README.md",
+  "directory_captures": 61,
+  "directory_distinct": 1385,
+  "directory_observations": 1598,
+  "directory_target_fixtures": 0,
+  "earlier_distinct_within_target": 0,
+  "extra_valid_missing_outside_50": 0,
+  "fifty_fixture_markets": 63,
+  "fragment_paired_distinct": 36,
+  "fragment_paired_records": 55,
+  "fragment_reselection_vs_original": {
+    "(False, False)": 541,
+    "(True, True)": 55
+  },
+  "full_archive_sha256": "b1ad3bb749710d91f827f1a79b6769f4ee5875cf4bc0debce55a8f061faec2ee",
+  "full_raw_bound_missing_records": {
+    "other missing": 390,
+    "target group": 39
+  },
+  "full_raw_event_occurrences": 2946,
+  "full_raw_identity_outcomes": {
+    "('ncaam', 'unresolved')": 4
+  },
+  "full_raw_kalshi_event_occurrences": 2853,
+  "full_raw_paired_observations_outside_fragments": 0,
+  "full_raw_paired_records_on_missing": 54,
+  "inputs": {
+    "near_evening_markets": "1e4fc0d3453d66e8dbdeba8f7e4ee216c03fa731031ad8a862944cf06cb4423a",
+    "preprice_day_menus": "fc2d2a1d40aeae22bae2293d8f301319ea8fc143cc1737d14c524e8957514558",
+    "reduce_day_markets": "d2aaa49cef1b2abbe0da1f54a6c066ef7a0884269aa694d67a592ecaa9bb5658",
+    "reduce_evening_markets": "f501105d06a95a26384f2916ec7aaf35ca1de3a0c57f68f34659fa80d48f500d"
+  },
+  "native_coverage_or_clock_note": "Unresolved event identities are not proof a game was unlisted. Sport-wide captures are core markets. Only an event-level complete-response receipt carries alternates.",
+  "new_subscriber_requests": 0,
+  "official_postponement_notices": 4,
+  "reschedules_tied_to_official_game_id": 2,
+  "snapshot_claims": 152,
+  "sourcepack_raw_bodies": 55,
+  "target_cells": 5379,
+  "target_groups": {
+    "all returned subscriber events are bound to other fixtures": 3453,
+    "eligible subscriber bulk snapshot returned zero events": 1926
+  },
+  "target_observation_dispositions": {
+    "later than official or provider T\u221215": 21,
+    "no consistent named winner price at the latest market clock": 9,
+    "no verified opposing pair in the latest provider snapshot": 9
+  },
+  "target_observation_distinct_cells": 35,
+  "target_observation_distinct_games": 18
+}
