@@ -1,0 +1,225 @@
+{
+  "base_refits": 0,
+  "cache_key": "a9cc53becd9638df4d389e76f78406d04802458fa34d72c55a78f11f0bcad521",
+  "held_decisions": 208996,
+  "independent_issues": 0,
+  "input_sha256": {
+    "assets/historical_neighbor_inputs.jsonl.gz": "62428581788c0d0f3544a90f21e15ff4e9151f7d08a4a21715c43d9f7cccb2e6",
+    "assets/validation/decisions.jsonl.gz": "48c33c58d0fefeb321a28f29869720daa3895fe0e46b80307b4a71b73570406c",
+    "assets/validation/targets.jsonl.gz": "95a3c55eb48a589918c7ac39c2c8afaeb52e28c76b91b915f8728878eb88bff7",
+    "assets/validation_official_games.json": "018f3baf749289e8b2c2deb85aab95a51a76c6484cc4f12c0409bf2efd3b0078",
+    "odds_snapshot_displayed_winner_fixtures.csv": "5ffa7a0d411070e24aec355677944d18e44b51730511ffe5bfa9742ac47678eb",
+    "odds_snapshot_displayed_winner_saved_decisions.csv.gz": "0947cc4d88aa56b594952e0e6f93d573d68ab9bc96ee02e7a3c7ba531f7993a4",
+    "odds_snapshot_fixtures.csv": "2c53a1c3ae1da4fb1cdfcb16da3694a2d7786ce1d4c9e759f0e8d5f05ca37035",
+    "odds_snapshot_saved_decisions.csv.gz": "2e2b27334cf26222e8253ddcfcd397eac7150931cc003e0eac2d0e1c71a528db",
+    "odds_snapshot_strikes.csv.gz": "7a280f86f4da6c283f42eab91380366df512ca822418e95072c0e074bda87dcd",
+    "settlement_ledger.jsonl.gz": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+    "shareable/exact-cutoff-strikes.csv.gz": "42224cabce911f4f6aa397ffc25b21b933677de9d354002d7df19069f0f64118",
+    "target_manifest.jsonl.gz": "92f3949c4c01b3f89b5a2da5e2a960dc58934865599ef6fa7dea40d0fe7944f7",
+    "v15_frozen_picks.jsonl.gz": "859007a22c568919107f77fbd5f00f6b9f71f36fe358c4db36b1c63eb6b0630d"
+  },
+  "paired_postseason": {
+    "base_refits": 0,
+    "decisions": 16536,
+    "earlier_official_playoffs": {
+      "2024-25": 84,
+      "2025-26": 85
+    },
+    "independent_issues": 0,
+    "input_sha256": {
+      "native historical targets": "95a3c55eb48a589918c7ac39c2c8afaeb52e28c76b91b915f8728878eb88bff7",
+      "official earlier score census": "018f3baf749289e8b2c2deb85aab95a51a76c6484cc4f12c0409bf2efd3b0078"
+    },
+    "output_sha256": {
+      "paired-postseason-decisions.jsonl.gz": "0b322f17a6075a092d8e7f74da315eee812b6098e5c071220d03f8d85caf7842",
+      "paired-postseason-rosters.json": "53ead73b582479c6cecf402e0de1b8a8442bded46ee09eaad7eef12c660c15d6",
+      "shareable/paired-postseason-scorecards.csv": "011cc71c2353f89ad536deaa529dafd1797a4cd909abfdafd453a636eb369578"
+    },
+    "registration": "7d12be10519c32913203c69a67d8ba5dbc81122f",
+    "scorecards": 54,
+    "source_row": 119
+  },
+  "prior_season": {
+    "all_decisions": 420011,
+    "base_refits": 0,
+    "data": {
+      "2024-25/winner": {
+        "matched": 68,
+        "settled_before_open": 68,
+        "with_curves": 0,
+        "with_saved_scores": 68
+      },
+      "2025-26/spread": {
+        "matched": 1071,
+        "settled_before_open": 1071,
+        "with_curves": 878,
+        "with_saved_scores": 1071
+      },
+      "2025-26/total": {
+        "matched": 1066,
+        "settled_before_open": 1066,
+        "with_curves": 896,
+        "with_saved_scores": 1066
+      },
+      "2025-26/winner": {
+        "matched": 1060,
+        "settled_before_open": 1060,
+        "with_curves": 874,
+        "with_saved_scores": 1060
+      }
+    },
+    "fit_receipts": 1854,
+    "forecast_identity_counts": {
+      "spread": 12,
+      "total": 12,
+      "winner": 12
+    },
+    "held_decisions": 192460,
+    "held_high": {
+      "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": {
+        "brier": 0.24548507782732853,
+        "correct": 155,
+        "direct_or_fitted": 259,
+        "fallback": 0,
+        "graded": 259,
+        "high": "offset_full_4",
+        "kalshi_correct": 148,
+        "kalshi_only": 39,
+        "model_only": 46,
+        "wilson_high": 0.6562971629118134,
+        "wilson_low": 0.5377361537073558
+      },
+      "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": {
+        "brier": 0.24707347016229836,
+        "correct": 194,
+        "direct_or_fitted": 338,
+        "fallback": 0,
+        "graded": 338,
+        "high": "offset_full_4",
+        "kalshi_correct": 184,
+        "kalshi_only": 54,
+        "model_only": 64,
+        "wilson_high": 0.6255604039617418,
+        "wilson_low": 0.5207062313741041
+      },
+      "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": {
+        "brier": 0.25008252453794294,
+        "correct": 72,
+        "direct_or_fitted": 0,
+        "fallback": 126,
+        "graded": 126,
+        "high": "33e7c00f_point",
+        "kalshi_correct": 72,
+        "kalshi_only": 0,
+        "model_only": 0,
+        "wilson_high": 0.6544619950622212,
+        "wilson_low": 0.4841686100117506
+      },
+      "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": {
+        "brier": 0.2481731923368209,
+        "correct": 193,
+        "direct_or_fitted": 337,
+        "fallback": 1,
+        "graded": 338,
+        "high": "robust_curve",
+        "kalshi_correct": 193,
+        "kalshi_only": 23,
+        "model_only": 23,
+        "wilson_high": 0.622680502250013,
+        "wilson_low": 0.5177354676723991
+      },
+      "displayed winner": {
+        "brier": 0.2036527310056241,
+        "correct": 228,
+        "direct_or_fitted": 340,
+        "fallback": 0,
+        "graded": 340,
+        "high": "offset_omit_archive_16",
+        "kalshi_correct": 226,
+        "kalshi_only": 0,
+        "model_only": 2,
+        "wilson_high": 0.7183972097469894,
+        "wilson_low": 0.6189675757499554
+      },
+      "positive size spread": {
+        "brier": 0.24811346502672468,
+        "correct": 196,
+        "direct_or_fitted": 340,
+        "fallback": 0,
+        "graded": 340,
+        "high": "offset_only_curve_16",
+        "kalshi_correct": 183,
+        "kalshi_only": 51,
+        "model_only": 64,
+        "wilson_high": 0.6278507440127766,
+        "wilson_low": 0.5233817460375779
+      },
+      "positive size total": {
+        "brier": 0.24935845108512913,
+        "correct": 195,
+        "direct_or_fitted": 340,
+        "fallback": 0,
+        "graded": 340,
+        "high": "robust_curve",
+        "kalshi_correct": 194,
+        "kalshi_only": 29,
+        "model_only": 30,
+        "wilson_high": 0.6249890595054682,
+        "wilson_low": 0.5204267963121804
+      },
+      "positive size winner": {
+        "brier": 0.2028477866129468,
+        "correct": 227,
+        "direct_or_fitted": 337,
+        "fallback": 0,
+        "graded": 337,
+        "high": "offset_omit_archive_16",
+        "kalshi_correct": 225,
+        "kalshi_only": 0,
+        "model_only": 2,
+        "wilson_high": 0.7214520647596996,
+        "wilson_low": 0.6218160353265345
+      },
+      "winner": {
+        "brier": 0.2031556210947419,
+        "correct": 227,
+        "direct_or_fitted": 338,
+        "fallback": 0,
+        "graded": 338,
+        "high": "offset_omit_archive_16",
+        "kalshi_correct": 225,
+        "kalshi_only": 0,
+        "model_only": 2,
+        "wilson_high": 0.719491047702317,
+        "wilson_low": 0.6198475462768455
+      }
+    },
+    "held_recipes_by_market": {
+      "spread": 71,
+      "total": 67,
+      "winner": 71
+    },
+    "primary_weights": "d4c111193dba5bcdae0c21a300f1ba02531409f0",
+    "prospective": 0,
+    "registration": "47fd38590dda6bb790e007206239c804560a1afd",
+    "scales": {
+      "2024-25": 0,
+      "2025-26": 63,
+      "2026-27": 106
+    },
+    "scorecards": 907,
+    "sha256": {
+      "fbs-132-decisions.json.gz": "8a2793f69ec894f2c47ee6983079d427d0a22b2ff4931ced9928d44aa93770d8",
+      "fbs-132-locks.json.gz": "d932f6c44c527383f7132ef4eb81e240df528d6de3325cb66c98d48d89686317",
+      "shareable/fbs-132-frozen.csv": "4c7457b95c4b17bc5ee80a1f21f70b302edf9ac0382493509715d2c3e165d53a",
+      "shareable/fbs-132-scorecards.csv": "66996855905d6c0235d4d31b76ede98feededcb2b45c539776231c2233dece82"
+    }
+  },
+  "register_through": 132,
+  "registrations": [
+    "7d12be10519c32913203c69a67d8ba5dbc81122f",
+    "47fd38590dda6bb790e007206239c804560a1afd",
+    "d4c111193dba5bcdae0c21a300f1ba02531409f0"
+  ],
+  "scorecards": 961
+}

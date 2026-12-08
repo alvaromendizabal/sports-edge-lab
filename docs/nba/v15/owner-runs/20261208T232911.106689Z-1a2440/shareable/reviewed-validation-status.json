@@ -1,0 +1,104 @@
+{
+  "current_additions_or_revisions": [],
+  "current_graded_contracts": 1020,
+  "current_matched": {
+    "spread": 340,
+    "total": 340,
+    "winner": 340
+  },
+  "fixed_comparison_games": {
+    "spread": 340,
+    "total": 340,
+    "winner": 340
+  },
+  "frozen_cross_project_rechecks": {
+    "221-222-law": {
+      "correct": 6885,
+      "frozen_decisions": 12240,
+      "matched_kalshi_correct": 7272,
+      "regraded": 12240
+    },
+    "221-222-roster": {
+      "correct": 587,
+      "frozen_decisions": 1020,
+      "matched_kalshi_correct": 606,
+      "regraded": 1020
+    },
+    "223-225": {
+      "correct": 7804,
+      "frozen_decisions": 13586,
+      "matched_kalshi_correct": 8031,
+      "regraded": 13586
+    },
+    "register-220": {
+      "correct": 7222,
+      "frozen_decisions": 13260,
+      "matched_kalshi_correct": 7878,
+      "regraded": 13260
+    }
+  },
+  "frozen_model_review_date_pt": "2026-12-08",
+  "official_finals_in_run": 340,
+  "prospective_latest_pregame": {
+    "spread": {
+      "correct_by_cutoff": 0,
+      "correct_on_issued_contract": 0,
+      "correct_on_same_season_contract": 0,
+      "graded_on_same_season_contract": 0,
+      "graded_original_issues": 0,
+      "kalshi_correct_by_cutoff": 0,
+      "kalshi_correct_on_issued_contract": 0,
+      "kalshi_correct_on_same_season_contract": 0,
+      "same_contract_issued_by_cutoff": 0
+    },
+    "total": {
+      "correct_by_cutoff": 0,
+      "correct_on_issued_contract": 0,
+      "correct_on_same_season_contract": 0,
+      "graded_on_same_season_contract": 0,
+      "graded_original_issues": 0,
+      "kalshi_correct_by_cutoff": 0,
+      "kalshi_correct_on_issued_contract": 0,
+      "kalshi_correct_on_same_season_contract": 0,
+      "same_contract_issued_by_cutoff": 0
+    },
+    "winner": {
+      "correct_by_cutoff": 0,
+      "correct_on_issued_contract": 0,
+      "correct_on_same_season_contract": 0,
+      "graded_on_same_season_contract": 0,
+      "graded_original_issues": 0,
+      "kalshi_correct_by_cutoff": 0,
+      "kalshi_correct_on_issued_contract": 0,
+      "kalshi_correct_on_same_season_contract": 0,
+      "same_contract_issued_by_cutoff": 0
+    }
+  },
+  "reviewed_markets": [
+    {
+      "correct": 237,
+      "graded": 340,
+      "kalshi_correct": 226,
+      "market": "winner",
+      "model_id": "venue_paired_score_probability",
+      "name": "Paired team scores from Kalshi-settled games"
+    },
+    {
+      "correct": 196,
+      "graded": 340,
+      "kalshi_correct": 185,
+      "market": "spread",
+      "model_id": "nfl_team_tail_8_s5_half_market",
+      "name": "NFL team-margin tail with a half-market blend"
+    },
+    {
+      "correct": 204,
+      "graded": 340,
+      "kalshi_correct": 195,
+      "market": "total",
+      "model_id": "missing_half_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478",
+      "name": "XGBoost, rest only, half-menu fallback"
+    }
+  ],
+  "scope": "frozen reviewed validation"
+}

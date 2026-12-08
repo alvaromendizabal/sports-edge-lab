@@ -1,0 +1,20 @@
+{
+  "archived_members": 48,
+  "base_refits": 0,
+  "canonical_promotions": 0,
+  "coefficient_fits": 24,
+  "cohort_exposure": "Previously inspected current-season aggregate results; retrospective validation only.",
+  "completed_fixtures": 340,
+  "current_season": "2026-27",
+  "held_decisions": 16320,
+  "independent_original_issues": 0,
+  "missing_contracts": 0,
+  "proven_predictive_champion": null,
+  "recorded_gate": "A stored early-outlook issue and its input clock must both be at or before T\u2212120.",
+  "registration": "NBA_V15_CONTINUOUS_120_PRIOR_RECEIVER_V1",
+  "scorecards": 48,
+  "selected_contracts": 1020,
+  "source_register_through": 200,
+  "support_rule": "All eight signed continuous inputs must pass the stated clock gate. Residual-only has independent support.",
+  "training_season": "2025-26"
+}

@@ -1,0 +1,37 @@
+{
+  "base_refits": 0,
+  "cards": 42,
+  "decisions": 14280,
+  "frozen_register_through": 208,
+  "independent_new_issues": 0,
+  "last_held_week_reversal_direction_changes": 0,
+  "prior_season": "2025-26",
+  "proven_predictive_best": null,
+  "support": {
+    "spread": {
+      "held_family_probability_rows": 338,
+      "held_rows": 340,
+      "held_t120_numerical": 338,
+      "prior_family_probability_rows": 1071,
+      "prior_rows": 1071,
+      "prior_t120_numerical": 1071
+    },
+    "total": {
+      "held_family_probability_rows": 338,
+      "held_rows": 340,
+      "held_t120_numerical": 338,
+      "prior_family_probability_rows": 1066,
+      "prior_rows": 1066,
+      "prior_t120_numerical": 1066
+    },
+    "winner": {
+      "held_family_probability_rows": 338,
+      "held_rows": 340,
+      "held_t120_numerical": 338,
+      "prior_family_probability_rows": 1060,
+      "prior_rows": 1060,
+      "prior_t120_numerical": 1060
+    }
+  },
+  "validation_season": "2026-27"
+}
