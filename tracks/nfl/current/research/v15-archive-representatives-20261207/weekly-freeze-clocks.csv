@@ -1,0 +1,261 @@
+market,population,policy,week,freeze_utc,latest_eligible_prior_settlement_utc,earlier_settled_rows,held_graded
+winner,observed,expanding Brier pool,1,2026-09-10T00:05:00+00:00,,0,16
+winner,observed,42-day Brier pool,1,2026-09-10T00:05:00+00:00,,0,16
+winner,observed,earlier accuracy vote,1,2026-09-10T00:05:00+00:00,,0,16
+winner,observed,Brier and vote agreement,1,2026-09-10T00:05:00+00:00,,0,16
+winner,observed,expanding Brier pool,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16
+winner,observed,42-day Brier pool,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16
+winner,observed,earlier accuracy vote,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16
+winner,observed,Brier and vote agreement,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16
+winner,observed,expanding Brier pool,3,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16
+winner,observed,42-day Brier pool,3,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16
+winner,observed,earlier accuracy vote,3,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16
+winner,observed,Brier and vote agreement,3,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16
+winner,observed,expanding Brier pool,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16
+winner,observed,42-day Brier pool,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16
+winner,observed,earlier accuracy vote,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16
+winner,observed,Brier and vote agreement,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16
+winner,observed,expanding Brier pool,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14
+winner,observed,42-day Brier pool,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14
+winner,observed,earlier accuracy vote,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14
+winner,observed,Brier and vote agreement,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14
+winner,observed,expanding Brier pool,6,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14
+winner,observed,42-day Brier pool,6,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14
+winner,observed,earlier accuracy vote,6,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14
+winner,observed,Brier and vote agreement,6,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14
+winner,observed,expanding Brier pool,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14
+winner,observed,42-day Brier pool,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,91,14
+winner,observed,earlier accuracy vote,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14
+winner,observed,Brier and vote agreement,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14
+winner,observed,expanding Brier pool,8,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14
+winner,observed,42-day Brier pool,8,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,90,14
+winner,observed,earlier accuracy vote,8,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14
+winner,observed,Brier and vote agreement,8,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14
+winner,observed,expanding Brier pool,9,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15
+winner,observed,42-day Brier pool,9,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,88,15
+winner,observed,earlier accuracy vote,9,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15
+winner,observed,Brier and vote agreement,9,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15
+winner,observed,expanding Brier pool,10,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14
+winner,observed,42-day Brier pool,10,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,87,14
+winner,observed,earlier accuracy vote,10,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14
+winner,observed,Brier and vote agreement,10,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14
+winner,observed,expanding Brier pool,11,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13
+winner,observed,42-day Brier pool,11,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,85,13
+winner,observed,earlier accuracy vote,11,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13
+winner,observed,Brier and vote agreement,11,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13
+winner,observed,expanding Brier pool,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16
+winner,observed,42-day Brier pool,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,84,16
+winner,observed,earlier accuracy vote,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16
+winner,observed,Brier and vote agreement,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16
+winner,observed,expanding Brier pool,13,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13
+winner,observed,42-day Brier pool,13,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,86,13
+winner,observed,earlier accuracy vote,13,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13
+winner,observed,Brier and vote agreement,13,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13
+spread,observed,expanding Brier pool,1,2026-09-10T00:05:00+00:00,,0,16
+spread,observed,42-day Brier pool,1,2026-09-10T00:05:00+00:00,,0,16
+spread,observed,earlier accuracy vote,1,2026-09-10T00:05:00+00:00,,0,16
+spread,observed,Brier and vote agreement,1,2026-09-10T00:05:00+00:00,,0,16
+spread,observed,expanding Brier pool,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16
+spread,observed,42-day Brier pool,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16
+spread,observed,earlier accuracy vote,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16
+spread,observed,Brier and vote agreement,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16
+spread,observed,expanding Brier pool,3,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16
+spread,observed,42-day Brier pool,3,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16
+spread,observed,earlier accuracy vote,3,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16
+spread,observed,Brier and vote agreement,3,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16
+spread,observed,expanding Brier pool,4,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16
+spread,observed,42-day Brier pool,4,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16
+spread,observed,earlier accuracy vote,4,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16
+spread,observed,Brier and vote agreement,4,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16
+spread,observed,expanding Brier pool,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15
+spread,observed,42-day Brier pool,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15
+spread,observed,earlier accuracy vote,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15
+spread,observed,Brier and vote agreement,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15
+spread,observed,expanding Brier pool,6,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14
+spread,observed,42-day Brier pool,6,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14
+spread,observed,earlier accuracy vote,6,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14
+spread,observed,Brier and vote agreement,6,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14
+spread,observed,expanding Brier pool,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14
+spread,observed,42-day Brier pool,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,92,14
+spread,observed,earlier accuracy vote,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14
+spread,observed,Brier and vote agreement,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14
+spread,observed,expanding Brier pool,8,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14
+spread,observed,42-day Brier pool,8,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,91,14
+spread,observed,earlier accuracy vote,8,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14
+spread,observed,Brier and vote agreement,8,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14
+spread,observed,expanding Brier pool,9,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15
+spread,observed,42-day Brier pool,9,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,89,15
+spread,observed,earlier accuracy vote,9,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15
+spread,observed,Brier and vote agreement,9,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15
+spread,observed,expanding Brier pool,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14
+spread,observed,42-day Brier pool,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,88,14
+spread,observed,earlier accuracy vote,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14
+spread,observed,Brier and vote agreement,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14
+spread,observed,expanding Brier pool,11,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13
+spread,observed,42-day Brier pool,11,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,86,13
+spread,observed,earlier accuracy vote,11,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13
+spread,observed,Brier and vote agreement,11,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13
+spread,observed,expanding Brier pool,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16
+spread,observed,42-day Brier pool,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,84,16
+spread,observed,earlier accuracy vote,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16
+spread,observed,Brier and vote agreement,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16
+spread,observed,expanding Brier pool,13,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13
+spread,observed,42-day Brier pool,13,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,86,13
+spread,observed,earlier accuracy vote,13,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13
+spread,observed,Brier and vote agreement,13,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13
+spread,exact native certified,expanding Brier pool,1,2026-09-10T00:05:00+00:00,,0,15
+spread,exact native certified,42-day Brier pool,1,2026-09-10T00:05:00+00:00,,0,15
+spread,exact native certified,earlier accuracy vote,1,2026-09-10T00:05:00+00:00,,0,15
+spread,exact native certified,Brier and vote agreement,1,2026-09-10T00:05:00+00:00,,0,15
+spread,exact native certified,expanding Brier pool,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,15,13
+spread,exact native certified,42-day Brier pool,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,15,13
+spread,exact native certified,earlier accuracy vote,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,15,13
+spread,exact native certified,Brier and vote agreement,2,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,15,13
+spread,exact native certified,expanding Brier pool,3,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,28,15
+spread,exact native certified,42-day Brier pool,3,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,28,15
+spread,exact native certified,earlier accuracy vote,3,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,28,15
+spread,exact native certified,Brier and vote agreement,3,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,28,15
+spread,exact native certified,expanding Brier pool,4,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,43,14
+spread,exact native certified,42-day Brier pool,4,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,43,14
+spread,exact native certified,earlier accuracy vote,4,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,43,14
+spread,exact native certified,Brier and vote agreement,4,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,43,14
+spread,exact native certified,expanding Brier pool,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,57,14
+spread,exact native certified,42-day Brier pool,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,57,14
+spread,exact native certified,earlier accuracy vote,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,57,14
+spread,exact native certified,Brier and vote agreement,5,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,57,14
+spread,exact native certified,expanding Brier pool,6,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,71,12
+spread,exact native certified,42-day Brier pool,6,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,71,12
+spread,exact native certified,earlier accuracy vote,6,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,71,12
+spread,exact native certified,Brier and vote agreement,6,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,71,12
+spread,exact native certified,expanding Brier pool,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,83,14
+spread,exact native certified,42-day Brier pool,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,82,14
+spread,exact native certified,earlier accuracy vote,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,83,14
+spread,exact native certified,Brier and vote agreement,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,83,14
+spread,exact native certified,expanding Brier pool,8,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,97,14
+spread,exact native certified,42-day Brier pool,8,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,82,14
+spread,exact native certified,earlier accuracy vote,8,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,97,14
+spread,exact native certified,Brier and vote agreement,8,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,97,14
+spread,exact native certified,expanding Brier pool,9,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,111,12
+spread,exact native certified,42-day Brier pool,9,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,83,12
+spread,exact native certified,earlier accuracy vote,9,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,111,12
+spread,exact native certified,Brier and vote agreement,9,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,111,12
+spread,exact native certified,expanding Brier pool,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,123,14
+spread,exact native certified,42-day Brier pool,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,80,14
+spread,exact native certified,earlier accuracy vote,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,123,14
+spread,exact native certified,Brier and vote agreement,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,123,14
+spread,exact native certified,expanding Brier pool,11,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,137,13
+spread,exact native certified,42-day Brier pool,11,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,80,13
+spread,exact native certified,earlier accuracy vote,11,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,137,13
+spread,exact native certified,Brier and vote agreement,11,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,137,13
+spread,exact native certified,expanding Brier pool,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,150,16
+spread,exact native certified,42-day Brier pool,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,79,16
+spread,exact native certified,earlier accuracy vote,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,150,16
+spread,exact native certified,Brier and vote agreement,12,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,150,16
+spread,exact native certified,expanding Brier pool,13,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,166,12
+spread,exact native certified,42-day Brier pool,13,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,83,12
+spread,exact native certified,earlier accuracy vote,13,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,166,12
+spread,exact native certified,Brier and vote agreement,13,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,166,12
+total,observed,expanding Brier pool,1,2026-09-10T00:05:00+00:00,,0,16
+total,observed,42-day Brier pool,1,2026-09-10T00:05:00+00:00,,0,16
+total,observed,earlier accuracy vote,1,2026-09-10T00:05:00+00:00,,0,16
+total,observed,Brier and vote agreement,1,2026-09-10T00:05:00+00:00,,0,16
+total,observed,expanding Brier pool,2,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16
+total,observed,42-day Brier pool,2,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16
+total,observed,earlier accuracy vote,2,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16
+total,observed,Brier and vote agreement,2,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16
+total,observed,expanding Brier pool,3,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16
+total,observed,42-day Brier pool,3,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16
+total,observed,earlier accuracy vote,3,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16
+total,observed,Brier and vote agreement,3,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16
+total,observed,expanding Brier pool,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16
+total,observed,42-day Brier pool,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16
+total,observed,earlier accuracy vote,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16
+total,observed,Brier and vote agreement,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16
+total,observed,expanding Brier pool,5,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15
+total,observed,42-day Brier pool,5,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15
+total,observed,earlier accuracy vote,5,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15
+total,observed,Brier and vote agreement,5,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15
+total,observed,expanding Brier pool,6,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14
+total,observed,42-day Brier pool,6,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14
+total,observed,earlier accuracy vote,6,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14
+total,observed,Brier and vote agreement,6,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14
+total,observed,expanding Brier pool,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14
+total,observed,42-day Brier pool,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,92,14
+total,observed,earlier accuracy vote,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14
+total,observed,Brier and vote agreement,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14
+total,observed,expanding Brier pool,8,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14
+total,observed,42-day Brier pool,8,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,91,14
+total,observed,earlier accuracy vote,8,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14
+total,observed,Brier and vote agreement,8,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14
+total,observed,expanding Brier pool,9,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15
+total,observed,42-day Brier pool,9,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,89,15
+total,observed,earlier accuracy vote,9,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15
+total,observed,Brier and vote agreement,9,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15
+total,observed,expanding Brier pool,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14
+total,observed,42-day Brier pool,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,88,14
+total,observed,earlier accuracy vote,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14
+total,observed,Brier and vote agreement,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14
+total,observed,expanding Brier pool,11,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13
+total,observed,42-day Brier pool,11,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,86,13
+total,observed,earlier accuracy vote,11,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13
+total,observed,Brier and vote agreement,11,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13
+total,observed,expanding Brier pool,12,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16
+total,observed,42-day Brier pool,12,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,84,16
+total,observed,earlier accuracy vote,12,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16
+total,observed,Brier and vote agreement,12,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16
+total,observed,expanding Brier pool,13,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13
+total,observed,42-day Brier pool,13,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,86,13
+total,observed,earlier accuracy vote,13,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13
+total,observed,Brier and vote agreement,13,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13
+total,exact native certified,expanding Brier pool,1,2026-09-10T00:05:00+00:00,,0,12
+total,exact native certified,42-day Brier pool,1,2026-09-10T00:05:00+00:00,,0,12
+total,exact native certified,earlier accuracy vote,1,2026-09-10T00:05:00+00:00,,0,12
+total,exact native certified,Brier and vote agreement,1,2026-09-10T00:05:00+00:00,,0,12
+total,exact native certified,expanding Brier pool,2,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,12,15
+total,exact native certified,42-day Brier pool,2,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,12,15
+total,exact native certified,earlier accuracy vote,2,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,12,15
+total,exact native certified,Brier and vote agreement,2,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,12,15
+total,exact native certified,expanding Brier pool,3,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,27,16
+total,exact native certified,42-day Brier pool,3,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,27,16
+total,exact native certified,earlier accuracy vote,3,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,27,16
+total,exact native certified,Brier and vote agreement,3,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,27,16
+total,exact native certified,expanding Brier pool,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,43,14
+total,exact native certified,42-day Brier pool,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,43,14
+total,exact native certified,earlier accuracy vote,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,43,14
+total,exact native certified,Brier and vote agreement,4,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,43,14
+total,exact native certified,expanding Brier pool,5,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,57,13
+total,exact native certified,42-day Brier pool,5,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,57,13
+total,exact native certified,earlier accuracy vote,5,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,57,13
+total,exact native certified,Brier and vote agreement,5,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,57,13
+total,exact native certified,expanding Brier pool,6,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,70,13
+total,exact native certified,42-day Brier pool,6,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,70,13
+total,exact native certified,earlier accuracy vote,6,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,70,13
+total,exact native certified,Brier and vote agreement,6,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,70,13
+total,exact native certified,expanding Brier pool,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,83,14
+total,exact native certified,42-day Brier pool,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,83,14
+total,exact native certified,earlier accuracy vote,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,83,14
+total,exact native certified,Brier and vote agreement,7,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,83,14
+total,exact native certified,expanding Brier pool,8,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,97,14
+total,exact native certified,42-day Brier pool,8,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,85,14
+total,exact native certified,earlier accuracy vote,8,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,97,14
+total,exact native certified,Brier and vote agreement,8,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,97,14
+total,exact native certified,expanding Brier pool,9,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,111,12
+total,exact native certified,42-day Brier pool,9,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,84,12
+total,exact native certified,earlier accuracy vote,9,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,111,12
+total,exact native certified,Brier and vote agreement,9,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,111,12
+total,exact native certified,expanding Brier pool,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,123,12
+total,exact native certified,42-day Brier pool,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,80,12
+total,exact native certified,earlier accuracy vote,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,123,12
+total,exact native certified,Brier and vote agreement,10,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,123,12
+total,exact native certified,expanding Brier pool,11,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,135,13
+total,exact native certified,42-day Brier pool,11,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,78,13
+total,exact native certified,earlier accuracy vote,11,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,135,13
+total,exact native certified,Brier and vote agreement,11,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,135,13
+total,exact native certified,expanding Brier pool,12,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,148,15
+total,exact native certified,42-day Brier pool,12,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,78,15
+total,exact native certified,earlier accuracy vote,12,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,148,15
+total,exact native certified,Brier and vote agreement,12,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,148,15
+total,exact native certified,expanding Brier pool,13,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,163,12
+total,exact native certified,42-day Brier pool,13,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,80,12
+total,exact native certified,earlier accuracy vote,13,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,163,12
+total,exact native certified,Brier and vote agreement,13,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,163,12
