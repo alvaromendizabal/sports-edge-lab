@@ -1,0 +1,13 @@
+{
+  "ordinary_decisions_recounted": 290360,
+  "archive_decisions_recounted": 1835490,
+  "scorecards_recounted": 3280,
+  "distinct_signed_targets_crosschecked": 7733,
+  "files": {
+    "v171-receiving-scorecards.csv": "60dec3076257b1d4272ed5e09a49559cae4a6e3fa92d800336c97b0a437d12b5",
+    "v171-receiving-decisions.csv.gz": "fcebd396a7827d5d83824c10a06edc4e406ed9ba1921f535459fa37b503a756f",
+    "v171-archive-votes.zip": "445e80708b077cffe4b8d3aee43c974ceb04dd209a494c32aa5b1ab8d3a7e480",
+    "v171-market-components.csv.gz": "6f7a34927736b136ddcd9758089100688201a77a4d45c1ad67d92c6611c1f7fa"
+  },
+  "source_manifest": "c85841f658545c9165292b3376e7ade6b445a94e9bdbfd3772b2066b9e7a6e6c"
+}
