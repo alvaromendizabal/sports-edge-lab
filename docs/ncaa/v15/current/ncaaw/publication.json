@@ -19,8 +19,8 @@
   },
   "files": {
     "README.md": {
-      "bytes": 1558,
-      "sha256": "d1e97ddfbbe93f185bf8402ef57225ff5247544fffa67101b042880b76c09633"
+      "bytes": 1666,
+      "sha256": "26bbea5c4ff57b8d65c984baafce9301f426eac6307954a16721d75073568577"
     },
     "board-2026-12-07.md": {
       "bytes": 3938,
@@ -117,6 +117,107 @@
     "week.csv": {
       "bytes": 166417,
       "sha256": "84132c6b37e396001125a28034c2d7590800394d95638de672ea293151ed97f4"
+    },
+    "exact-regrade/README.md": {
+      "bytes": 884,
+      "sha256": "eef36bfd6d052dab538e15b81d87d64a92620f883044bf2ff353386f26f9f348"
+    },
+    "exact-regrade/coverage.json": {
+      "bytes": 81724,
+      "sha256": "02727e1bc56c80996578c95785aa4d970c22dc7f304caa370bf69376ae1e6e80"
+    },
+    "exact-regrade/fixtures.csv.gz": {
+      "bytes": 748298,
+      "sha256": "f9492af4eeb87607ac7ccb9748a47ee913470aca566cae0469f799a655bef0e9"
+    },
+    "exact-regrade/matched.csv": {
+      "bytes": 13437,
+      "sha256": "405dabb8757afd1f02a4e31bdcb03ce71dcd017132759e4e091e157ff0416738"
+    },
+    "exact-regrade/regrade-receipt.json": {
+      "bytes": 2445,
+      "sha256": "d4b5eea627e3477497ee69910fe7705a48271fdf6f895aa1d665abf310be4000"
+    },
+    "exact-regrade/target_examples.json": {
+      "bytes": 583,
+      "sha256": "a9f110fd5674fa62c7e996708a5b746b4038e4f69e11bf6f73aebcdc28e33a4d"
+    },
+    "exact-regrade/validation.csv": {
+      "bytes": 7348,
+      "sha256": "39b45f7a9a101dcbd62a605bbb8c95e4389313b4118e71e0f4ecc71835ad8e2a"
+    },
+    "exact-regrade/validation_rows.csv.gz": {
+      "bytes": 189971,
+      "sha256": "19c72440a233f26dea9a3c1df2afc38f6cc28ac81b2174d4fd8e924573c6e50d"
     }
+  },
+  "exact_regrade": {
+    "league": "ncaaw",
+    "prior_as_of": "2026-12-08T01:27:46.884568Z",
+    "baseline_complete_fixtures": 1948,
+    "baseline_verified_policy_scorecards": 45,
+    "prior_return_sha256": "8f107e45d0618218779a26992b8b848bf1422b21a15269b09358aaa40bfe0bd4",
+    "owner_pyz_sha256": "cba6c189168d68c55f74ea7d07184524f9857db950d6e4b987ffe6fe3ebd2b41",
+    "refreshed_fixture_input_sha256": "f1a5a09a2e223278fd24536f50c64635ac1c444952ea665bc919da55fb84ae76",
+    "refreshed_score_as_of": "2026-12-08T02:11:07.881298Z",
+    "fixtures": 5786,
+    "finals": 1958,
+    "prior_capture_archive_sha256": [
+      "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d"
+    ],
+    "previously_captured_market_records_reconciled": [
+      {
+        "game_id": "ncaaw:ncaa:contest:6648109",
+        "market": "winner",
+        "ticker": "KXNCAAWBGAME-26DEC07CHSILL"
+      },
+      {
+        "game_id": "ncaaw:ncaa:contest:6645985",
+        "market": "winner",
+        "ticker": "KXNCAAWBGAME-26DEC07CHSOGASO"
+      },
+      {
+        "game_id": "ncaaw:ncaa:contest:6665462",
+        "market": "winner",
+        "ticker": "KXNCAAWBGAME-26DEC07PVLAM"
+      },
+      {
+        "game_id": "ncaaw:ncaa:contest:6648109",
+        "market": "spread",
+        "ticker": "KXNCAAWBSPREAD-26DEC07CHSILL-ILL41",
+        "seal": "f7cb4e6831643bf682b4e60d20fdb493c7eeb96f244c202db4b72054c3a08947"
+      },
+      {
+        "game_id": "ncaaw:ncaa:contest:6645985",
+        "market": "spread",
+        "ticker": "KXNCAAWBSPREAD-26DEC07CHSOGASO-GASO27",
+        "seal": "50f896ac7d69e95468c923d4ca3082865f726cd6f5512449902716e37b7e0ec3"
+      },
+      {
+        "game_id": "ncaaw:ncaa:contest:6665462",
+        "market": "spread",
+        "ticker": "KXNCAAWBSPREAD-26DEC07PVLAM-LAM23",
+        "seal": "98c1acaf5af95be65904b2b5daa959f2c5200ed102474ab9791c7e392b79ffd9"
+      },
+      {
+        "game_id": "ncaaw:ncaa:contest:6648109",
+        "market": "total",
+        "ticker": "KXNCAAWBTOTAL-26DEC07CHSILL-150",
+        "seal": "c30e5b4cca5a3b6d9fceb655cdf39c2de84e9b55e34197396561cb6b267ee8eb"
+      },
+      {
+        "game_id": "ncaaw:ncaa:contest:6645985",
+        "market": "total",
+        "ticker": "KXNCAAWBTOTAL-26DEC07CHSOGASO-130",
+        "seal": "b4f7e0f2e48508903ed2d586bf11428a4a92006cc5f7b590d5867300e7e83b07"
+      },
+      {
+        "game_id": "ncaaw:ncaa:contest:6665462",
+        "market": "total",
+        "ticker": "KXNCAAWBTOTAL-26DEC07PVLAM-121",
+        "seal": "000fd19f35ad4b38fb746f10f254960cfa64724a6284896fd4802ea0344ebf33"
+      }
+    ],
+    "new_quote_requests": 0
   }
 }

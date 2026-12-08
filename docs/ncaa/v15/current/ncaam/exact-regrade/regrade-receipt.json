@@ -1,0 +1,17 @@
+{
+  "league": "ncaam",
+  "prior_as_of": "2026-12-08T01:27:46.884558Z",
+  "baseline_complete_fixtures": 1995,
+  "baseline_verified_policy_scorecards": 45,
+  "prior_return_sha256": "32b82a96c5368ca8be516ed48d6ff62c82dc1e66e5cca2ad170eb7f185f527cb",
+  "owner_pyz_sha256": "cba6c189168d68c55f74ea7d07184524f9857db950d6e4b987ffe6fe3ebd2b41",
+  "refreshed_fixture_input_sha256": "071e31774c2c120f76edc0ade70c52fe11e3d0252341f449e57b8fb0b8995fe7",
+  "refreshed_score_as_of": "2026-12-08T02:11:09.007649Z",
+  "fixtures": 6087,
+  "finals": 2003,
+  "prior_capture_archive_sha256": [
+    "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d"
+  ],
+  "previously_captured_market_records_reconciled": [],
+  "new_quote_requests": 0
+}

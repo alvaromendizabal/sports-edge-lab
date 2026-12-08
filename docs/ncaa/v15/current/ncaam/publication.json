@@ -19,8 +19,8 @@
   },
   "files": {
     "README.md": {
-      "bytes": 1669,
-      "sha256": "c3b2d0c2a3697464a6f64713d42734a25a66eb072bf479dd22635642c46ae79e"
+      "bytes": 1777,
+      "sha256": "e6fb7bae9215516e858e36660a2757f25343b2674962bbc0fdad769857f29b4e"
     },
     "board-2026-12-07.md": {
       "bytes": 4348,
@@ -117,6 +117,55 @@
     "week.csv": {
       "bytes": 207829,
       "sha256": "073e96317cbb5b08bd7f8ba81c41da59676aa3e9b8dcecbb24f250cfc94bd4a8"
+    },
+    "exact-regrade/README.md": {
+      "bytes": 889,
+      "sha256": "096a00e1ab90eeca6a51de59d8b7b399d6b42d682294a641dc1d18d3d9f5d7bf"
+    },
+    "exact-regrade/coverage.json": {
+      "bytes": 81866,
+      "sha256": "8f0ff85c1f3592a83057250a518cc0c27a2bc5b0cce2b36e59a16f326e59caa9"
+    },
+    "exact-regrade/fixtures.csv.gz": {
+      "bytes": 959347,
+      "sha256": "297b090b2d266f28a6f14a9453d81744982efdc8dc98e42fba049f9cb89cc258"
+    },
+    "exact-regrade/matched.csv": {
+      "bytes": 13763,
+      "sha256": "78d5ed3889fab5d62e224a4ad18c11599619215626b841d536890bb63ccf44df"
+    },
+    "exact-regrade/regrade-receipt.json": {
+      "bytes": 732,
+      "sha256": "4d3d33b2852c22e3455de67ef8e9b901b6bb68c43034a62023a557356a2aafa3"
+    },
+    "exact-regrade/target_examples.json": {
+      "bytes": 572,
+      "sha256": "50f7a84db3ae872e715c22503b10dd1927895dace10fe3b9a2353cec0f2f376b"
+    },
+    "exact-regrade/validation.csv": {
+      "bytes": 7591,
+      "sha256": "1f287a67bd2f1177c295ed12cb98b742b024938f77f71b06094df4819c2100c5"
+    },
+    "exact-regrade/validation_rows.csv.gz": {
+      "bytes": 353659,
+      "sha256": "85283919c01a0fa0b768ce2594638d4258fc999c7911b5eea03c5c374513d1b5"
     }
+  },
+  "exact_regrade": {
+    "league": "ncaam",
+    "prior_as_of": "2026-12-08T01:27:46.884558Z",
+    "baseline_complete_fixtures": 1995,
+    "baseline_verified_policy_scorecards": 45,
+    "prior_return_sha256": "32b82a96c5368ca8be516ed48d6ff62c82dc1e66e5cca2ad170eb7f185f527cb",
+    "owner_pyz_sha256": "cba6c189168d68c55f74ea7d07184524f9857db950d6e4b987ffe6fe3ebd2b41",
+    "refreshed_fixture_input_sha256": "071e31774c2c120f76edc0ade70c52fe11e3d0252341f449e57b8fb0b8995fe7",
+    "refreshed_score_as_of": "2026-12-08T02:11:09.007649Z",
+    "fixtures": 6087,
+    "finals": 2003,
+    "prior_capture_archive_sha256": [
+      "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d"
+    ],
+    "previously_captured_market_records_reconciled": [],
+    "new_quote_requests": 0
   }
 }
