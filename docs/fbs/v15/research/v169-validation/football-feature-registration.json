@@ -1,0 +1,22 @@
+{
+  "id": "FBS_V169_DATED_ROSTER_PLAY_ABLATIONS_R1",
+  "registered_utc": "2026-12-08 02:01:41 UTC",
+  "scope": "2025 earlier-week development validation and locked 2026 evaluation; existing 2026 results known to researchers",
+  "hypothesis": "Team-level prior-season play volume, explosive scrimmage plays and observed offseason roster continuity could improve the fixed football score probabilities on the identical held contract. Roster movements are measured from actual athlete IDs on dated editions, independently of recruit ratings or subsequent playing time.",
+  "inputs": [
+    "Pace: prior-season eligible scrimmage plays per team-game on offense and allowed on defense.",
+    "Explosiveness: share of rushes or passes gaining at least 20 yards on offense and allowed on defense.",
+    "Roster retention: share of this year’s identified listed athletes also on the same team last year.",
+    "QB continuity: share of listed QBs with prior same-team QB membership.",
+    "Observed incoming transfers: share of listed current athletes seen at a different prior team. Two-sided participation required."
+  ],
+  "baseline": "Frozen ridge2020_local160 football probability evaluated on the selected signed contract. Outcome-free sources and calibration receive the same game clock. Use the archived side whenever a probability, paired team source, or qualified target is absent. Keep every eligible contract in the denominator and identify each fallback.",
+  "recipes": "Strength-8 ridge correction to the baseline log odds, estimated by penalized logistic likelihood from authenticated earlier 2025 settlements only. Fit additive sum and signed difference across teams (oriented home/away to the YES team). Use all available components, a no-context calibration, roster only, play only, each single component, and remove each component in turn. Compare intercept/common calibration on identical direct populations. Scale using training sample only. If a source group is entirely unusable, publish that result and separately evaluate the supported groups. Freeze recipe once per market on 2025 rolling-week held predictions with minimum 40 prior rows; highest correct, most direct, simplest then lexical. Fit each frozen full-2025 recipe once; no football base refits. Report 2026 retrospective leader and 2025-selected policy separately. Certified, combined and subscription-only 2026 cohorts; all known signed contracts independently checked. Use 2025 native observed model development pool. No 2026 labels enter a fit, scaling decision, or recipe choice.",
+  "source_editions": {
+    "2025_prior": "5579d3ab4ca13c21d59808119ef4e4339fd2060d",
+    "2025_rosters": "2de7d0d7b743b7da44b3c06df7e810940b9ce941",
+    "2026_prior": "935eed66a08c95822992fd182495848ac4303f96",
+    "2026_rosters": "9f09c631665855ab9e1d9f174ee03a93518dffaa"
+  },
+  "report": "Matched model/control counts and paired intervals; comparisons use earlier public source editions only. Independently issued sample remains zero."
+}
