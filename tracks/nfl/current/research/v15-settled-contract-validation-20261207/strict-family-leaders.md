@@ -1,5 +1,8 @@
 # 2026 NFL validation by model family
 
+**Archived before the Dallas–Seattle final.** [Open the current 993-grade validation, all 193 completed 2026 fixtures and six independent policy calls](../v15-weekly-expert-aggregation-20261207/README.md) · [Qualified owner launch](../v15-release-a10a311fed60/README.md)
+
+
 The best eligible comparisons scored **133/191 winners (69.6%)**, **113/192 spreads (58.9%)** and **109/192 totals (56.8%)** across the observed 2026 contracts. The best observed result in each column was selected after retrospective comparison. The historical board has zero independently issued, settled grades and no proven-best policy.
 
 | 2026 market and evidence | Frozen weekly incumbent | Matched Kalshi control | Best eligible comparison | More correct to reach 70% |

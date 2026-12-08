@@ -1,8 +1,8 @@
 # NFL owner master prompt · V15
 
-[Qualified owner command and 35-substage progress guide](../../../tracks/nfl/current/research/v15-release-d1b2d62f902f/README.md) · [Published game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+[Qualified owner command and 38-substage progress guide](../../../tracks/nfl/current/research/v15-release-a10a311fed60/README.md) · [Current 993-grade validation and six independent calls](../../../tracks/nfl/current/research/v15-weekly-expert-aggregation-20261207/README.md) · [Published game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
-[990-grade historical scorecard and every fixture](../../../tracks/nfl/current/research/v15-settled-contract-validation-20261207/README.md) · [Archive and cross-sport validation](../../../tracks/nfl/current/research/v15-archive-representatives-20261207/README.md) · [Archived nearest-pregame historical scorecard](../../../tracks/nfl/current/research/v15-nearest-pregame-20261207/README.md) · [Current game cards](../../../tracks/nfl/current/upcoming-game-cards/README.md) · [Dated exact-T−15 research and both pregame boards](../../../tracks/nfl/current/research/v15-20261207-1322/README.md) · [Newest verified production receipt](../../../tracks/nfl/current/research/v15-validation/sync-receipt.json)
+[Archived 990-grade historical scorecard and every fixture](../../../tracks/nfl/current/research/v15-settled-contract-validation-20261207/README.md) · [Archive and cross-sport validation](../../../tracks/nfl/current/research/v15-archive-representatives-20261207/README.md) · [Archived nearest-pregame historical scorecard](../../../tracks/nfl/current/research/v15-nearest-pregame-20261207/README.md) · [Current game cards](../../../tracks/nfl/current/upcoming-game-cards/README.md) · [Dated exact-T−15 research and both pregame boards](../../../tracks/nfl/current/research/v15-20261207-1322/README.md) · [Newest verified production receipt](../../../tracks/nfl/current/research/v15-validation/sync-receipt.json)
 
 Resume my existing NFL project. Measure winner, full-game spread and full-game total accuracy separately across the official 2026 NFL regular season and postseason as played, including January and February 2027. My goal is **70% in each market**. Show the full season ledger and every game scheduled today and over the next seven days, in Pacific time. Apply the [shared master](../master.md) and retain the [exact-cutoff specification](../target.md) for the separate exact audit.
 
@@ -60,7 +60,7 @@ Resume the December 6 7:02 p.m. Pacific return or any newer verified NFL return.
 
 Keep the 191-final report as a regression cohort. The [192-final edition](../../../tracks/nfl/current/research/v15-validation-192-20261206/README.md) reconciles the next final to its sealed contract and independent settlement. Carry every registered policy forward when fixtures change. Give the original side issue and separately labeled historical replay for each new final. Resume any newer verified production or partial return before acquiring more data.
 
-## Qualified strict T−15 owner invocation
+## Archived strict T−15 owner invocation
 
 The executable completed cold and warm qualification in the owner Space. You launch production using the checksum-verified command. It allows up to 42 workers, $200 in compute and 1,380 minutes. The terminal prints all seven stages, 32 substages and named work counters. Open `progress.html` in the invocation directory for the live stage and substage view.
 

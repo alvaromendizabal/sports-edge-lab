@@ -1,5 +1,8 @@
 # NFL settled-contract validation
 
+**Archived before the Dallas–Seattle final.** [Open the current 993-grade validation, all 193 completed 2026 fixtures and six independent policy calls](../v15-weekly-expert-aggregation-20261207/README.md) · [Qualified owner launch](../v15-release-a10a311fed60/README.md)
+
+
 The registered 2026 policy scored **125/191 winners (65.4%)**, **94/192 spreads (49.0%)** and **105/192 totals (54.7%)**. The fixed shorter-payout control scored 129, 99 and 101 on those same contracts. All 192 completed fixtures supplied spread and total grades. The Giants–Washington tie on October 11 accounts for the one ungraded winner.
 
 ![Observed accuracy for winner, spread and total against the same-contract Kalshi control in 2025 and 2026. The dashed line marks 70 percent.](registered-accuracy.png)
