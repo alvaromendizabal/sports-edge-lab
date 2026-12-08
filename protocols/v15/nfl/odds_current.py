@@ -85,8 +85,8 @@ def _side(o,f,m,t,c,ev,market_sid):
     elif _bind_team(o['name'],f['teams'])!=c[side+'_team'] or (m=='spread' and Fraction(str(o['point']))!=Fraction(c[side+'_handicap'])):
         raise ValueError('Provider team or handicap differs from native terms')
     val = Fraction(str(o['price']))
-    if val<=1:
-        raise ValueError('Expected decimal gross payout above one')
+    if val<1:
+        raise ValueError('Expected decimal gross payout of at least one')
     return side,val
 
 
