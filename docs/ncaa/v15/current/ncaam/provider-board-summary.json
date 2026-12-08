@@ -24,40 +24,45 @@
   "espn_source_sha256": "66578a939c004f36b39057c1bcf90d5a6445f2632f28f7013ec6fba442510591",
   "upcoming_counts": {
     "winner": {
-      "latest pregame provider quote": 33,
+      "latest pregame provider quote": 38,
       "unpriced winner forecast": 212,
-      "last known pregame issue": 54
+      "last known pregame issue": 49
     },
     "spread": {
-      "latest pregame provider quote": 25,
-      "missing": 272,
-      "last known pregame issue": 2
+      "latest pregame provider quote": 29,
+      "missing": 269,
+      "last known pregame issue": 1
     },
     "total": {
-      "latest pregame provider quote": 37,
-      "missing": 261,
-      "last known pregame issue": 1
+      "latest pregame provider quote": 43,
+      "missing": 256
     }
   },
   "strictly_pregame_count": 299,
   "strictly_pregame_picks": {
     "winner": {
-      "latest pregame provider quote": 33,
+      "latest pregame provider quote": 38,
       "unpriced winner forecast": 212,
-      "last known pregame issue": 54
+      "last known pregame issue": 49
     },
     "spread": {
-      "latest pregame provider quote": 25,
-      "missing": 272,
-      "last known pregame issue": 2
+      "latest pregame provider quote": 29,
+      "missing": 269,
+      "last known pregame issue": 1
     },
     "total": {
-      "latest pregame provider quote": 37,
-      "missing": 261,
-      "last known pregame issue": 1
+      "latest pregame provider quote": 43,
+      "missing": 256
     }
   },
   "previous_published_commit": "aa38c531bcc02bc4974290d025667195166672d2",
   "source_receipts_sha256": "17157dbe1a593b3e5de00c722ea27f47df80eaba0d4d853437168bb31255f171",
-  "census_and_board_inputs_sha256": "aef354a50d268202ca7bb2f3adc5d98a4e6cacd728b70d720595f40d97563fd8"
+  "census_and_board_inputs_sha256": "aef354a50d268202ca7bb2f3adc5d98a4e6cacd728b70d720595f40d97563fd8",
+  "additional_issue_utc": "2026-12-08T02:58:06.227968Z",
+  "scoped_join_event_count": 6,
+  "additional_selections": {
+    "winner": 5,
+    "spread": 4,
+    "total": 6
+  }
 }
