@@ -1,6 +1,6 @@
 # NFL upcoming game cards · December 7–14, 2026
 
-[Open the interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../research/v15-at-or-before-t15-20261207/README.md)
+[Open the interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../research/v15-settled-contract-validation-20261207/README.md)
 
 At 5:47:31 PM PT, the saved forecasts were repriced against 306 verified spread pairs and 228 total pairs across 14 upcoming games. The board issued 24 paired picks and displays 13 newly checked team YES offers. Both sides of a selected spread or total share the same contract. The saved model kept every prior selection.
 
@@ -198,9 +198,9 @@ Each entry shows the registered model’s correct/graded count followed by the f
 | Market | Observed | Exact native | Certified |
 |---|---|---|---|
 | Winner | 84/138 · 94/138 | 84/138 · 94/138 | 84/138 · 94/138 |
-| Spread | 47/95 · 46/95 | 23/47 · 24/47 | 21/41 · 22/41 |
-| Total | 44/80 · 42/80 | 17/32 · 19/32 | 17/31 · 18/31 |
+| Spread | 73/145 · 76/145 | 23/47 · 24/47 | 21/41 · 22/41 |
+| Total | 68/130 · 67/130 | 17/32 · 19/32 | 17/31 · 18/31 |
 
-The 2026 ledger covers all 192 completed games, including one tied winner. In 2025, 209 of 285 fixtures supplied at least one eligible paired grade. The 2024 ledger accounts for all 285 fixtures and has zero qualifying grades.
+The 2026 ledger covers all 192 completed games, including one tied winner. Recovering settlement terms added 50 paired spread grades and 50 paired total grades in 2025. The completed sample now spans 231 of 285 fixtures. The 2024 ledger accounts for all 285 fixtures and has zero qualifying grades.
 
-The independent forward cohort contains 45 original market decisions across 15 games and zero graded settlements in this return. The 70% research track reports its own model selections and evidence. [Fixture coverage and original clocks](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-at-or-before-t15-20261207/README.md) · [Scorecard CSV](validation.csv) · [70% research and policy transfer](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-asof-policy-transfer-20261207/README.md).
+The independent forward cohort contains 45 original market decisions across 15 games and zero graded settlements in this return. The 70% research track reports its own model selections and evidence. [Season census and recovered settlement terms](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-settled-contract-validation-20261207/README.md) · [2026 rechecks of archived NFL and cross-sport policies](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-archive-representatives-20261207/README.md) · [Original issue clocks](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-at-or-before-t15-20261207/README.md) · [Scorecard CSV](validation.csv) · [70% research and policy transfer](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-asof-policy-transfer-20261207/README.md).
