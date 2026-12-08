@@ -1,5 +1,9 @@
 # 337-game NBA validation · December 7, 2026
 
+[1,685 exact target outcomes across all 337 finals](exact-target-outcomes.csv)
+
+[Current matched scorecard · 337 finals](matched-scorecard.md) · [Download matched results and uncertainty](matched-scorecard.csv)
+
 Indiana’s 138–110 win over Miami was the 337th official final. The three other December 7 games were still live at the 6:53:34 p.m. Pacific census. They contribute another 61 exact quote pairs across 332 listed contracts in the season archive. The table below includes only official finals.
 
 | Market | Finals | Listed contracts | Exact two-sided quotes | Missing exact pairs | Unresolved rivals | Proven best fixtures |
@@ -33,3 +37,5 @@ At the 6:53 p.m. Pacific pregame issue, the unrestricted NBA directory and the D
 The 100 intake records are individually classified against the pinned source register. The three release studies produced **435 aggregate scorecards** across 225 held-receiver procedures, 36 representative procedures and 174 procedures in the new intake study. Nine additional rows check registered family-vote results. [100 intake dispositions](cross-project-intake.csv) · [225 held-receiver scorecards](held-receiver-scorecards.csv) · [36 representative scorecards](representative-scorecards.csv) · [9 family-vote checks](family-vote-checks.csv)
 
 The intake study reports 174 procedure-level results and 50,677 held decisions on saved NBA inputs. The shared football and college methods use NBA forecasts, scores and original native contracts as their inputs. Dated native settlements corroborate team scores. Independent first publication of every score before each earlier weekly cutoff remains unverified. The results are retrospective and carry the timing and fallback qualifications in the study. [Receiving methods, populations and matched controls](receiving-study.md) · [174 aggregate procedure scorecards](receiving-method-scorecards.csv)
+
+[Qualified guarded release](../qualified-ab55b1d0977d.md) · [Aggregate receiving result recorded in shared register](https://github.com/alvaromendizabal/sports-edge-lab/pull/661)

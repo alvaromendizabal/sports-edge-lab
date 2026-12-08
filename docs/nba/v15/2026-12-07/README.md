@@ -1,12 +1,14 @@
 # NBA validation and picks · December 7, 2026
 
+[1,685 exact target outcomes across all 337 finals](validation-0246/exact-target-outcomes.csv)
+
 [Latest pregame board](../owner-runs/current-board.md) · [December 7–14 picks, clocks and missing inputs](full-eight-day-slate.csv) · [337-game validation, Miami settlement and registered receiving tests](validation-0246/README.md)
 
 The archived [6:53 p.m. Pacific edition](pregame-history/0253z-odds-api/README.md) recorded 6 new picks, 18 previously priced winners, 12 frozen pre-tip originals and 99 missing selections. The [5:03 p.m. edition](pregame-history/0103z-odds-api/source.json) remains available.
 
-[Current owner scorecard](owner-scorecard.md) · [Every completed game](all-games.md) · [Owner release and progress](#owner-release-and-progress)
+[Current 337-final matched scorecard](validation-0246/matched-scorecard.md) · [All 337 completed games](validation-0246/completed-fixture-coverage.csv) · [Qualified owner release and launch command](qualified-ab55b1d0977d.md)
 
-## Corrected full-season results at exact T−15
+## Earlier 336-game validation at exact T−15
 
 Across 336 completed 2026–27 games, two additional economically equivalent series brought the native menu to **65,668 strikes**. Historical sources verified **16,259** paired purchase asks at exactly 15 minutes before scheduled tip. All 336 games have a matched winner, spread and total. The smaller gross payout was maximized across both sides, with no floor or cap. The spread was proven best in 258 fixtures and the total in 126. Comparisons selected after inspecting the season are retrospective.
 
@@ -143,7 +145,7 @@ The earlier **3:02:11 p.m. Pacific issue** contains 44 named winner forecasts an
 
 At 3:00 p.m. Pacific, the signed Miami–Indiana score distributions reached their original input time. The 2:59 issue used the earlier paired-score forecast. At 3:02 the owner priced **Miami +3.5 at 67.5%** using the newly eligible Huber distribution and **Under 234.5 at 59.3%** using the signed total distribution. It issued Miami’s winner pick at **64.3%** using the separately registered paired-score method. The original 2:59 values and each version’s input, native quote, method and issue times are preserved. [Per-market model and quote identities](upcoming-markets.csv) · [Model eligibility transition](pregame-history/2302z/forecast-transition.json) · [Six independently repriced decisions](pregame-history/2302z/independent-prices.json)
 
-## Owner release and progress
+## Earlier qualified release · 80cfada589d0
 
 The installed owner release is **qualified** on the user’s SageMaker Space. Cold, warm and interrupted/resumed runs each verified **209/209 return files** and **27/27 steps across five stages**. The cold run took 168.617 seconds, the warm run 92.313 seconds, and the resumed run 106.786 seconds. Seven fixed-clock tests passed. The qualification used isolated runs. The previous production return is still the 23:22 UTC user-launched run with manifest `c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805`.
 
