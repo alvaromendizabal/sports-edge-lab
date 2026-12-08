@@ -1,133 +1,56 @@
-# NFL Week 4
+# NFL Week 4 · 2026
 
-[All 18 weeks](../weekly-results.md) · [Season fixture ledger](../season-fixture-census.csv)
+16 fixtures. [Season dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [All weeks](../weekly-results.md)
 
-The week-frozen pick and the reviewed model each use the same native contract as the Kalshi control. The last column gives the settled selection. Individual source and issue clocks are in the [historical ledger](../model-comparison-games.csv).
+| Game and final score | Market | Week-frozen policy | N231 reconstructed mean | Fixed Kalshi | Best reviewed setting | Settled side |
+|---|---|---|---|---|---|---|
+| PIT 24 at CLE 27 | Winner | PIT ✗ | PIT ✗ | PIT ✗ | PIT ✗ | CLE |
+| PIT 24 at CLE 27 | Spread | PIT -2.5 ✗ | CLE 5/2 ✓ | PIT -2.5 ✗ | PIT -2.5 ✗ | CLE +2.5 |
+| PIT 24 at CLE 27 | Total | Under 37.5 ✗ | Over 75/2 ✓ | Over 37.5 ✓ | Over 37.5 ✓ | Over 37.5 |
+| IND 30 at WAS 13 | Winner | IND ✓ | IND ✓ | IND ✓ | IND ✓ | IND |
+| IND 30 at WAS 13 | Spread | WAS +4.5 ✗ | WAS 9/2 ✗ | IND -4.5 ✓ | WAS +4.5 ✗ | IND -4.5 |
+| IND 30 at WAS 13 | Total | Over 46.5 ✗ | Under 93/2 ✓ | Over 46.5 ✗ | Over 46.5 ✗ | Under 46.5 |
+| ARI 24 at NYG 36 | Winner | NYG ✓ | NYG ✓ | ARI ✗ | NYG ✓ | NYG |
+| ARI 24 at NYG 36 | Spread | NYG +2.5 ✓ | NYG 5/2 ✓ | NYG +2.5 ✓ | NYG +2.5 ✓ | NYG +2.5 |
+| ARI 24 at NYG 36 | Total | Under 44.5 ✗ | Over 89/2 ✓ | Under 44.5 ✗ | Over 44.5 ✓ | Over 44.5 |
+| DAL 34 at HOU 30 | Winner | DAL ✓ | HOU ✗ | HOU ✗ | DAL ✓ | DAL |
+| DAL 34 at HOU 30 | Spread | DAL +2.5 ✓ | HOU -5/2 ✗ | HOU -2.5 ✗ | DAL +2.5 ✓ | DAL +2.5 |
+| DAL 34 at HOU 30 | Total | Over 48.5 ✓ | Under 97/2 ✗ | Over 48.5 ✓ | Over 48.5 ✓ | Over 48.5 |
+| GB 17 at TB 14 | Winner | GB ✓ | TB ✗ | GB ✓ | GB ✓ | GB |
+| GB 17 at TB 14 | Spread | TB +2.5 ✗ | TB 5/2 ✗ | GB -2.5 ✓ | TB +2.5 ✗ | GB -2.5 |
+| GB 17 at TB 14 | Total | Under 37.5 ✓ | Over 75/2 ✗ | Over 37.5 ✗ | Under 37.5 ✓ | Under 37.5 |
+| JAX 22 at CIN 17 | Winner | JAX ✓ | CIN ✗ | CIN ✗ | JAX ✓ | JAX |
+| JAX 22 at CIN 17 | Spread | JAX +2.5 ✓ | JAX 5/2 ✓ | CIN -2.5 ✗ | JAX +2.5 ✓ | JAX +2.5 |
+| JAX 22 at CIN 17 | Total | Over 51.5 ✗ | Under 103/2 ✓ | Over 51.5 ✗ | Over 51.5 ✗ | Under 51.5 |
+| LA 24 at PHI 20 | Winner | LA ✓ | LA ✓ | LA ✓ | LA ✓ | LA |
+| LA 24 at PHI 20 | Spread | PHI +3.5 ✗ | PHI 7/2 ✗ | PHI +3.5 ✗ | LA -3.5 ✓ | LA -3.5 |
+| LA 24 at PHI 20 | Total | Under 42.5 ✗ | Over 85/2 ✓ | Over 42.5 ✓ | Over 42.5 ✓ | Over 42.5 |
+| NE 29 at BUF 26 | Winner | BUF ✗ | BUF ✗ | BUF ✗ | BUF ✗ | NE |
+| NE 29 at BUF 26 | Spread | NE +6.5 ✓ | BUF -13/2 ✗ | BUF -6.5 ✗ | NE +6.5 ✓ | NE +6.5 |
+| NE 29 at BUF 26 | Total | Over 49.5 ✓ | Under 99/2 ✗ | Under 49.5 ✗ | Over 49.5 ✓ | Over 49.5 |
+| NYJ 12 at CHI 23 | Winner | CHI ✓ | CHI ✓ | CHI ✓ | CHI ✓ | CHI |
+| NYJ 12 at CHI 23 | Spread | CHI -3.5 ✓ | CHI -7/2 ✓ | NYJ +3.5 ✗ | CHI -3.5 ✓ | CHI -3.5 |
+| NYJ 12 at CHI 23 | Total | Under 43.5 ✓ | Over 87/2 ✗ | Under 43.5 ✓ | Under 43.5 ✓ | Under 43.5 |
+| TEN 18 at BAL 24 | Winner | BAL ✓ | BAL ✓ | BAL ✓ | BAL ✓ | BAL |
+| TEN 18 at BAL 24 | Spread | TEN +11.5 ✓ | BAL -23/2 ✗ | TEN +11.5 ✓ | TEN +11.5 ✓ | TEN +11.5 |
+| TEN 18 at BAL 24 | Total | Under 42.5 ✓ | Over 85/2 ✗ | Under 42.5 ✓ | Under 42.5 ✓ | Under 42.5 |
+| MIA 10 at MIN 15 | Winner | MIN ✓ | MIN ✓ | MIN ✓ | MIN ✓ | MIN |
+| MIA 10 at MIN 15 | Spread | MIA +9.5 ✓ | MIN -19/2 ✗ | MIN -9.5 ✗ | MIA +9.5 ✓ | MIA +9.5 |
+| MIA 10 at MIN 15 | Total | Under 38.5 ✓ | Over 77/2 ✗ | Over 38.5 ✗ | Over 38.5 ✗ | Under 38.5 |
+| DEN 14 at SF 24 | Winner | SF ✓ | SF ✓ | SF ✓ | SF ✓ | SF |
+| DEN 14 at SF 24 | Spread | SF -2.5 ✓ | SF -5/2 ✓ | SF -2.5 ✓ | SF -2.5 ✓ | SF -2.5 |
+| DEN 14 at SF 24 | Total | Over 48.5 ✗ | Over 97/2 ✗ | Over 48.5 ✗ | Over 48.5 ✗ | Under 48.5 |
+| KC 30 at LV 27 | Winner | KC ✓ | KC ✓ | KC ✓ | KC ✓ | KC |
+| KC 30 at LV 27 | Spread | LV +4.5 ✓ | LV 9/2 ✓ | KC -4.5 ✗ | LV +4.5 ✓ | LV +4.5 |
+| KC 30 at LV 27 | Total | Over 47.5 ✓ | Under 95/2 ✗ | Under 47.5 ✗ | Over 47.5 ✓ | Over 47.5 |
+| LAC 23 at SEA 30 | Winner | SEA ✓ | SEA ✓ | SEA ✓ | SEA ✓ | SEA |
+| LAC 23 at SEA 30 | Spread | LAC +7.5 ✓ | SEA -15/2 ✗ | LAC +7.5 ✓ | LAC +7.5 ✓ | LAC +7.5 |
+| LAC 23 at SEA 30 | Total | Under 42.5 ✗ | Over 85/2 ✓ | Over 42.5 ✓ | Over 42.5 ✓ | Over 42.5 |
+| DET 26 at CAR 32 | Winner | DET ✗ | DET ✗ | DET ✗ | DET ✗ | CAR |
+| DET 26 at CAR 32 | Spread | CAR +4.5 ✓ | DET -9/2 ✗ | CAR +4.5 ✓ | CAR +4.5 ✓ | CAR +4.5 |
+| DET 26 at CAR 32 | Total | Over 52.5 ✓ | Under 105/2 ✗ | Under 52.5 ✗ | Over 52.5 ✓ | Over 52.5 |
+| ATL 45 at NO 24 | Winner | ATL ✓ | NO ✗ | NO ✗ | ATL ✓ | ATL |
+| ATL 45 at NO 24 | Spread | ATL +1.5 ✓ | NO -3/2 ✗ | ATL +1.5 ✓ | ATL +1.5 ✓ | ATL +1.5 |
+| ATL 45 at NO 24 | Total | Over 47.5 ✓ | Under 95/2 ✗ | Over 47.5 ✓ | Over 47.5 ✓ | Over 47.5 |
 
-## Pittsburgh Steelers 24 at Cleveland Browns 27
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | PIT | PIT | PIT | CLE | Market-wide certified |
-| spread | PIT -2.5 | PIT -2.5 | PIT -2.5 | CLE +2.5 | Market-wide certified |
-| total | Under 37.5 | Over 37.5 | Over 37.5 | Over 37.5 | Market-wide certified |
-
-## Indianapolis Colts 30 at Washington Commanders 13
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | IND | IND | IND | IND | Market-wide certified |
-| spread | WAS +4.5 | IND -4.5 | WAS +4.5 | IND -4.5 | Market-wide certified |
-| total | Over 46.5 | Over 46.5 | Over 46.5 | Under 46.5 | Market-wide certified |
-
-## Arizona Cardinals 24 at New York Giants 36
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | NYG | ARI | NYG | NYG | Market-wide certified |
-| spread | NYG +2.5 | NYG +2.5 | NYG +2.5 | NYG +2.5 | Market-wide certified |
-| total | Under 44.5 | Under 44.5 | Over 44.5 | Over 44.5 | Market-wide certified |
-
-## Dallas Cowboys 34 at Houston Texans 30
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | DAL | HOU | DAL | DAL | Market-wide certified |
-| spread | DAL +2.5 | HOU -2.5 | DAL +2.5 | DAL +2.5 | Market-wide certified |
-| total | Over 48.5 | Over 48.5 | Over 48.5 | Over 48.5 | Market-wide certified |
-
-## Green Bay Packers 17 at Tampa Bay Buccaneers 14
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | GB | GB | GB | GB | Market-wide certified |
-| spread | TB +2.5 | GB -2.5 | TB +2.5 | GB -2.5 | Market-wide certified |
-| total | Under 37.5 | Over 37.5 | Under 37.5 | Under 37.5 | Market-wide certified |
-
-## Jacksonville Jaguars 22 at Cincinnati Bengals 17
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | JAX | CIN | JAX | JAX | Market-wide certified |
-| spread | JAX +2.5 | CIN -2.5 | JAX +2.5 | JAX +2.5 | Market-wide certified |
-| total | Over 51.5 | Over 51.5 | Over 51.5 | Under 51.5 | Market-wide certified |
-
-## Los Angeles Rams 24 at Philadelphia Eagles 20
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | LA | LA | LA | LA | Market-wide certified |
-| spread | PHI +3.5 | PHI +3.5 | LA -3.5 | LA -3.5 | Market-wide certified |
-| total | Under 42.5 | Over 42.5 | Over 42.5 | Over 42.5 | Market-wide certified |
-
-## New England Patriots 29 at Buffalo Bills 26
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | BUF | BUF | BUF | NE | Market-wide certified |
-| spread | NE +6.5 | BUF -6.5 | NE +6.5 | NE +6.5 | Market-wide certified |
-| total | Over 49.5 | Under 49.5 | Over 49.5 | Over 49.5 | Market-wide certified |
-
-## New York Jets 12 at Chicago Bears 23
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | CHI | CHI | CHI | CHI | Market-wide certified |
-| spread | CHI -3.5 | NYJ +3.5 | CHI -3.5 | CHI -3.5 | Market-wide certified |
-| total | Under 43.5 | Under 43.5 | Under 43.5 | Under 43.5 | Market-wide certified |
-
-## Tennessee Titans 18 at Baltimore Ravens 24
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | BAL | BAL | BAL | BAL | Market-wide certified |
-| spread | TEN +11.5 | TEN +11.5 | TEN +11.5 | TEN +11.5 | Market-wide certified |
-| total | Under 42.5 | Under 42.5 | Under 42.5 | Under 42.5 | Market-wide certified |
-
-## Miami Dolphins 10 at Minnesota Vikings 15
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | MIN | MIN | MIN | MIN | Market-wide certified |
-| spread | MIA +9.5 | MIN -9.5 | MIA +9.5 | MIA +9.5 | Market-wide certified |
-| total | Under 38.5 | Over 38.5 | Over 38.5 | Under 38.5 | Market-wide certified |
-
-## Denver Broncos 14 at San Francisco 49ers 24
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | SF | SF | SF | SF | Market-wide certified |
-| spread | SF -2.5 | SF -2.5 | SF -2.5 | SF -2.5 | Native exact observed |
-| total | Over 48.5 | Over 48.5 | Over 48.5 | Under 48.5 | Market-wide certified |
-
-## Kansas City Chiefs 30 at Las Vegas Raiders 27
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | KC | KC | KC | KC | Market-wide certified |
-| spread | LV +4.5 | KC -4.5 | LV +4.5 | LV +4.5 | Market-wide certified |
-| total | Over 47.5 | Under 47.5 | Over 47.5 | Over 47.5 | Native exact observed |
-
-## Los Angeles Chargers 23 at Seattle Seahawks 30
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | SEA | SEA | SEA | SEA | Market-wide certified |
-| spread | LAC +7.5 | LAC +7.5 | LAC +7.5 | LAC +7.5 | Native exact observed |
-| total | Under 42.5 | Over 42.5 | Over 42.5 | Over 42.5 | Native exact observed |
-
-## Detroit Lions 26 at Carolina Panthers 32
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | DET | DET | DET | CAR | Market-wide certified |
-| spread | CAR +4.5 | CAR +4.5 | CAR +4.5 | CAR +4.5 | Market-wide certified |
-| total | Over 52.5 | Under 52.5 | Over 52.5 | Over 52.5 | Market-wide certified |
-
-## Atlanta Falcons 45 at New Orleans Saints 24
-
-| Market | Week-frozen | Kalshi | Reviewed model | Settled side | Quote scope |
-|---|---|---|---|---|---|
-| winner | ATL | NO | ATL | ATL | Market-wide certified |
-| spread | ATL +1.5 | ATL +1.5 | ATL +1.5 | ATL +1.5 | Market-wide certified |
-| total | Over 47.5 | Over 47.5 | Over 47.5 | Over 47.5 | Market-wide certified |
+[Historical picks, clocks, signed contract and population flags](../2026-model-comparison-by-game.csv) · [Current prospects and quote times](../current-model-comparison.csv) · [Season market inventory](../season-market-census.csv)

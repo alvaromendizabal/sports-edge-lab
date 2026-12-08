@@ -1,0 +1,17 @@
+{
+  "verified_utc": "2026-12-08T20:38:48.251453+00:00",
+  "historical_paid_queries": 20,
+  "http_200": 19,
+  "http_404": 1,
+  "credits": 660,
+  "fixtures": 15,
+  "market_snapshot_checks": 30,
+  "all_distinct_held_selections": 17,
+  "eligible_pairs": 0,
+  "lac_lv_historical_snapshots": 5,
+  "s3_verified_source_archives": [
+    "e7a3189137d4e751f397239e7bef4e98840d061dbffa7afedc25b29ba80ee32c",
+    "09b701f9b4572e91fb26943511ff9c814a2002742d01e32e80a34e357a20582c"
+  ],
+  "rows_sha256": "8c24b8ef6e375d5b83256004b68bd11911b4f8ec5aac8f0c3afc85023e0d2d8a"
+}

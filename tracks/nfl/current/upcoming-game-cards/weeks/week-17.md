@@ -1,24 +1,24 @@
-# NFL Week 17
+# NFL Week 17 · 2026
 
-[All 18 weeks](../weekly-results.md) · [Season fixture ledger](../season-fixture-census.csv)
+16 fixtures. [Season dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [All weeks](../weekly-results.md)
 
-| Game | Projected score | Latest winner | Latest spread | Latest total | New totals challenger |
-|---|---|---|---|---|---|
-| BAL at CIN | 20.1 – 28.5 | No paired issue | No paired issue | No paired issue | No paired issue |
-| BUF at MIA | 25.4 – 17.3 | No paired issue | No paired issue | No paired issue | No paired issue |
-| IND at CLE | 19.2 – 22.4 | No paired issue | No paired issue | No paired issue | No paired issue |
-| MIN at NYJ | 20.4 – 19.6 | No paired issue | No paired issue | No paired issue | No paired issue |
-| NO at ATL | 20.3 – 21.2 | No paired issue | No paired issue | No paired issue | No paired issue |
-| NYG at DAL | 25.6 – 29.6 | No paired issue | No paired issue | No paired issue | No paired issue |
-| PIT at TEN | 24.6 – 20.9 | No paired issue | No paired issue | No paired issue | No paired issue |
-| SEA at CAR | 22.1 – 23.3 | No paired issue | No paired issue | No paired issue | No paired issue |
-| LV at ARI | 23.4 – 21.4 | No paired issue | No paired issue | No paired issue | No paired issue |
-| DET at CHI | 25.2 – 26.5 | No paired issue | No paired issue | No paired issue | No paired issue |
-| PHI at SF | 19.2 – 28.5 | No paired issue | No paired issue | No paired issue | No paired issue |
-| HOU at GB | 23.9 – 22.1 | No paired issue | No paired issue | No paired issue | No paired issue |
-| DEN at NE | 21.4 – 24.0 | No paired issue | No paired issue | No paired issue | No paired issue |
-| KC at LAC | 23.3 – 16.8 | No paired issue | No paired issue | No paired issue | No paired issue |
-| LA at TB | 22.8 – 21.1 | No paired issue | No paired issue | No paired issue | No paired issue |
-| WAS at JAX | 19.4 – 28.2 | No paired issue | No paired issue | No paired issue | No paired issue |
+| Game | Kickoff · UTC | Projected score | Paid winner market | Spread / total offers |
+|---|---|---|---|---|
+| DEN at NE |  | 21.4 – 24.0 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| KC at LAC |  | 23.3 – 16.8 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| LA at TB |  | 22.8 – 21.1 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| WAS at JAX |  | 19.4 – 28.2 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| BAL at CIN | 2027-01-01T01:15:00+00:00 | 20.1 – 28.5 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| BUF at MIA | 2027-01-03T18:00:00+00:00 | 25.4 – 17.3 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| IND at CLE | 2027-01-03T18:00:00+00:00 | 19.2 – 22.4 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| MIN at NYJ | 2027-01-03T18:00:00+00:00 | 20.4 – 19.6 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| NO at ATL | 2027-01-03T18:00:00+00:00 | 20.3 – 21.2 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| NYG at DAL | 2027-01-03T18:00:00+00:00 | 25.6 – 29.6 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| PIT at TEN | 2027-01-03T18:00:00+00:00 | 24.6 – 20.9 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| SEA at CAR | 2027-01-03T18:00:00+00:00 | 22.1 – 23.3 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| LV at ARI | 2027-01-03T21:05:00+00:00 | 23.4 – 21.4 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| DET at CHI | 2027-01-03T21:25:00+00:00 | 25.2 – 26.5 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| PHI at SF | 2027-01-04T01:20:00+00:00 | 19.2 – 28.5 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
+| HOU at GB | 2027-01-05T01:15:00+00:00 | 23.9 – 22.1 | Outside current provider event inventory | Outside current provider event inventory / Outside current provider event inventory |
 
-[Current prices, quote and issue times](../week-picks.csv) · [Source status for all future IDs](../latest-provider-checks.csv)
+[Historical picks, clocks, signed contract and population flags](../2026-model-comparison-by-game.csv) · [Current prospects and quote times](../current-model-comparison.csv) · [Season market inventory](../season-market-census.csv)
