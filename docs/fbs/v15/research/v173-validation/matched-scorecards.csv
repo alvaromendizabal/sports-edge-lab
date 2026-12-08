@@ -1,0 +1,10 @@
+season,market,evidence,completed,graded,missing,fixed_correct,best_observed_correct,best_wrong,kalshi_correct,kalshi_wrong,accuracy_pct,wilson95_low_pct,wilson95_high_pct,additional_correct_for_70_on_this_cohort,unique_proven_best
+2026,winner,Observed incl. retained native,901,874,27,644,680,194,677,197,77.8,74.93,80.43,0,no
+2026,spread,Observed incl. retained native,901,899,2,447,488,411,460,439,54.28,51.01,57.51,142,no
+2026,total,Observed incl. retained native,901,900,1,426,479,421,446,454,53.22,49.96,56.46,151,no
+2026,winner,Verified exact T−15,901,816,85,587,623,193,620,196,76.35,73.31,79.14,0,no
+2026,spread,Verified exact T−15,901,658,243,330,359,299,331,327,54.56,50.74,58.33,102,no
+2026,total,Verified exact T−15,901,606,295,284,336,270,300,306,55.45,51.47,59.36,89,no
+2026,winner,The Odds API Kalshi only,901,765,136,559,583,182,578,187,76.21,73.07,79.09,0,no
+2026,spread,The Odds API Kalshi only,901,630,271,312,340,290,330,300,53.97,50.06,57.82,101,no
+2026,total,The Odds API Kalshi only,901,765,136,364,415,350,383,382,54.25,50.71,57.75,121,no

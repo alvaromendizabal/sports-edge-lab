@@ -1,0 +1,49 @@
+{
+  "newest_verified_production": "745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e",
+  "v156_production": {
+    "sha256": "a0205bfb1fe828b0cef0630239fc9921ae5cfe2fd6f35004db2cea3e81c131c2",
+    "status": "VERIFIED_RESUMABLE",
+    "verified_logical_files": 47,
+    "verified_parts": [
+      "b815504949f91fe83fed9b75d62e39cab323bd3797886fe4dfb2afda743736db"
+    ]
+  },
+  "v157_stopped_production": {
+    "error": "FileNotFoundError",
+    "missing_auxiliary_task": "00d52a5f95f8b7b133771b030dc4bb711fc2f6564b14b26654282f0103f552a2",
+    "preserved_original_files": {
+      "COMPLETED_STAGES.json": "676e97aa1db6fd5d6344445b57b7e88a0b4d3806b88bee70f708a11f5e2eae95",
+      "FAILURE.json": "fe28f5aaacf723b8207ebe97cbf74c136dc41cb980f7f241812d942c045df36e",
+      "PROGRESS.json": "b874ae6dcf07313b41ab40fc1271f0d7778dac3ad23e16ef773a9d72fe911cdc"
+    },
+    "run": "20261207T000013154965Z-93ea668a",
+    "utc": "2026-12-07T00:01:17.652594+00:00"
+  },
+  "v158_completed_production": {
+    "sha256": "218636ae8809de2332608822968410f18996c53cab159ad70f426069d03e5deb",
+    "status": "VERIFIED_RESUMABLE",
+    "verified_logical_files": 70,
+    "verified_parts": [
+      "454b521599405f449eb01693e8bc6b8442f4c941c51d7178b454ffff1834f6bf"
+    ]
+  },
+  "v158_qualification": {
+    "auxiliary_task_slots": 2681,
+    "sha256": "443984bf1b169ad93cf9ed31afb4189233e3ccb1e66de7fc4985282be3e4344f",
+    "status": "VERIFIED_RESUMABLE",
+    "unresolved_journal_bodies": 0,
+    "verified_logical_files": 70,
+    "verified_parts": [
+      "6310bceed021684b076b7fe09b2c1421e435692b2639b7c0ebfe7fefb826181b"
+    ]
+  },
+  "v172_completed_production": {
+    "sha256": "745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e",
+    "status": "FINISHED_VERIFIED_WITH_COVERAGE_GAPS",
+    "verified_logical_files": 227,
+    "verified_parts": [
+      "25b6dd77c12deeb58903f3fc485b2a9af979b501a656ea23e9ac0aca9c6a21db"
+    ]
+  },
+  "verified_utc": "2026-12-08T06:44:31.513585+00:00"
+}
