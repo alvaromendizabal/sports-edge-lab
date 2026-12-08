@@ -1,0 +1,16 @@
+{
+  "id": "FBS_V171_PREGAME_AIRPORT_FORECAST_R1",
+  "scope": "Held 2025 and 2026 FBS games on same signed observed and certified targets. Evaluate weather information without fitting again on held 2026 outcomes. All 2026 line targets retained. No base model refits.",
+  "inputs": "Pregame official scheduled kickoff and team IDs, schedule editions with named venue published before game cutoff, static pre-2025 venue coordinates and evidence the venue is outdoors. Nearest US TAF station with an archive beginning before the game, within 50 km. Wind, gust or steady wind, and forecast precipitation at kickoff. Only an issued forecast bulletin available by T−15 qualifies. Prefer latest noncancelled forecast valid at scheduled kickoff. Preserve coverage and fallback for every unsupported row.",
+  "test": "Saved FBS scoring-law residual calibration with separate total and home-margin targets. Under identical eligible 2025 matchups, fit standardized ridge coefficients for venue-near prevailing wind, gust increment, and precipitation; separate no-wind, no-gust and no-precipitation ablations plus intercept-only and fixed baseline. Use predefined ridge strength 32 (penalty in standardized exposure units), intercept unpenalized. For 2025 evaluate on rolling weeks only with at least 50 earlier directly covered and settled fixtures; for 2026 lock the completed earlier-season estimates. Use margin/total corrections to shift the saved local empirical scoring distributions and reprice per contract, keeping missing inputs on the original frozen side. Include incumbent, weather-corrected and corrected-total-only margin-independent winner/spread when meaningful. Record pairwise changes, direct/fallback, matched control and unrecoverable game/market gaps. Reproduce the fixed decisions before comparisons.",
+  "limits": "No 2026 weather/model/score relationship is used to select policies. No stadium observation is implied by an airport forecast. A retractable or unknown roof, unconfirmed venue, unavailable forecast, or expired source clock uses the saved fixed forecast.",
+  "candidate_families": [
+    "unchanged fixed forecast",
+    "intercept only",
+    "all weather features",
+    "wind omitted",
+    "gust increment omitted",
+    "precipitation omitted"
+  ],
+  "prior_production": "c85841f658545c9165292b3376e7ade6b445a94e9bdbfd3772b2066b9e7a6e6c"
+}
