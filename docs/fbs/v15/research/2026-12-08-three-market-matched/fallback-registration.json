@@ -1,0 +1,22 @@
+{
+  "id": "FBS_V179_NCAA201_202_FALLBACK_ON_UNPRICED_WINNERS_R1",
+  "inputs": {
+    "football_receiving_tape": "7125b9aaa58deab2ad9ad95bde6d1bf58186ab99",
+    "original_unconditional_FBS_directions": "a99c3247c830a980219442fc31d63faa3a594ad5",
+    "original_fixtures_and_controls": "57cd4d1a27dd48843982c975a4a364b09161494f",
+    "price_source": "45eb3f473b1452bdbe50f726a66e86bc08daab76"
+  },
+  "scope": "Receiving adaptation from NCAA register 201 and 202. Use the named NFL-derived forecast-only prior stack at fixtures on which the recorded V178 paired head has a signed decision. When no paired head exists, select the archived FBS ridge2020/half_book_margin/192 team direction (separate arm: native_calibration). Use official designated home if the archived direction is absent. Compare to a head/home ablation, the two unconditional sources alone, and designated home on every fixture. Gate each arm using only recorded inputs and presence, never correctness. The NCAA transfers the fixed-schedule fallback structure. The priced head remains market-aware. The two fallback sources can embed market features. This is a new availability-conditional policy. No claim of original issue or new independent validation.",
+  "panels": [
+    "All 901 official outright outcomes, no paired control imputed. A separate uniform positive-volume trade comparator is labeled.",
+    "All 890 original two-sided wagerable head observations, using original same-contract grades and Kalshi direction.",
+    "Eleven without two-sided prices, same official outcomes, no paired comparison. Report whether designated home made the same choices as the other fallbacks."
+  ],
+  "freeze": "Prior scorecards, parent leaders, 11 gap results, and designated home rule already published. New policy is selection-exposed. No promotion.",
+  "source_register_through": 203,
+  "source_rows_tested": [
+    201,
+    202
+  ],
+  "out_of_scope": "Full NFL 203 fit requires signed season-frozen 2025/26 FBS score-law probabilities, time-qualified control prices, analogous family probability vectors and outcome chronology. NFL counts do not count as an FBS result."
+}

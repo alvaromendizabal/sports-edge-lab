@@ -38,15 +38,13 @@ Across all graded outright outcomes the highest record was 704/901.
 
 The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
-**Picks · 2026-12-08 through 2026-12-15, Pacific**
+**All 901 outright decisions** · The NFL-derived preseason stack with an archived FBS team fallback scored 706/901 (78.36%) in a December 8 retrospective test. Picking the designated home team whenever the winner pair was missing gave the same result. On the 890 priced games the stack scored 695/890 against Kalshi’s 692/890. [All 901 directions and same-fixture winner, spread and total comparisons](research/2026-12-08-three-market-matched/README.md)
 
-No FBS-involved game is scheduled for 2026-12-08.
+**Pregame picks · Pacific dates**
 
-| Game | T−15 Pacific | Winner | Spread | Total | Issue |
-|---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | Army +1.5 51.2% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | Over 37.5 81.9% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | live pair |
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | live pair |
+[Open the rolling board for today and the next seven days](forward/week.md). It shows each available winner, spread and total with its model probability, gross payout, quote time and issue time. Missing markets remain visible beside each game. [Download the current picks](forward/week.csv) · [December 8 edition issued at 11:44 a.m. Pacific](forward/v178/editions/9b1a0edf3b8d941069c1a9ffd71502bb653201f864c5ba238a1df799548b0d3e/README.md)
+
+[How close were the historical quotes to T−15?](research/2026-12-08-price-clock-audit/README.md) Every one of the 901 completed fixtures has a spread and total priced within five minutes at or before T−15. The most recent known winner quotes span a wider range, and 11 games lack a two-sided winner price.
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
