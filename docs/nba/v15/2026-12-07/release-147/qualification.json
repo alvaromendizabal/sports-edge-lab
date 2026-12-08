@@ -1,0 +1,410 @@
+{
+  "bytes": 262082079,
+  "completion": {
+    "cold": {
+      "aggregate_files": {
+        "late-nfl-summary.json": "74984a49b20c3e6ce52d0bb1135d3d254920ea00d25e4d0a956a2529c9037d82",
+        "late-nfl-validation.csv": "8e0c909eb8c1d9f74a64f6655bbe9e5d60a72fad930a7643a41144640f5c29ca",
+        "matched-scorecard.csv": "510d56e14aa59d23d075b70e51e348b86912f0c26f3638b88d946f5b45360925",
+        "provider-matched-leaders.csv": "d422f6fa0acefe51ab1780cb0e007f59ba4a655386dffa0fb973be51e997d7f1"
+      },
+      "elapsed": 188.13,
+      "exact": [
+        [
+          "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+          "155",
+          "259"
+        ],
+        [
+          "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+          "195",
+          "338"
+        ],
+        [
+          "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+          "74",
+          "126"
+        ],
+        [
+          "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+          "202",
+          "338"
+        ],
+        [
+          "winner",
+          "233",
+          "338"
+        ]
+      ],
+      "files": 288,
+      "heartbeats": 18,
+      "held": 90546281,
+      "input_rows_matching_archived_return": {
+        "eligible_original_conditions.jsonl.gz": 968,
+        "fixture_census.jsonl.gz": 1231,
+        "settlement_ledger.jsonl.gz": 1700,
+        "target_manifest.jsonl.gz": 1700
+      },
+      "journal_sha256": "13f88f9500a95371f09abd4544019937dd5ec0a3b9414af0182c2e176d8776fc",
+      "manifest": "bdf3efb565720b3d64dfdb799400e78849f6b2f4ac9ee4092523766fbbdef6fe",
+      "new_scorecards": 312063,
+      "provider": [
+        [
+          "positive size spread",
+          "196",
+          "340"
+        ],
+        [
+          "positive size total",
+          "203",
+          "340"
+        ],
+        [
+          "positive size winner",
+          "232",
+          "337"
+        ],
+        [
+          "displayed winner",
+          "233",
+          "340"
+        ]
+      ],
+      "registered_findings": 147,
+      "run": "20261208T064045.977099Z-fbcb81",
+      "steps": 30,
+      "subscribed_pregame_examples": [
+        {
+          "game_id": "0022601229",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "winner",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T00:00:00Z",
+          "side": "Atlanta Hawks",
+          "source_sha256": "abf0e10d691a077043413c74d54a25d099cbe36d9f41585a8651bda12a75a040"
+        },
+        {
+          "game_id": "0022601229",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "spread",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T00:00:00Z",
+          "side": "Atlanta Hawks +5.5",
+          "source_sha256": "abf0e10d691a077043413c74d54a25d099cbe36d9f41585a8651bda12a75a040"
+        },
+        {
+          "game_id": "0022601229",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "total",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T00:00:00Z",
+          "side": "Under 216.5",
+          "source_sha256": "abf0e10d691a077043413c74d54a25d099cbe36d9f41585a8651bda12a75a040"
+        },
+        {
+          "game_id": "0022601230",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "winner",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T02:30:00Z",
+          "side": "San Antonio Spurs",
+          "source_sha256": "0b367372e2115a363d05e655f092048bc3fb67b6c949afd937de833ac5d1813f"
+        },
+        {
+          "game_id": "0022601230",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "spread",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T02:30:00Z",
+          "side": "Memphis Grizzlies +8.5",
+          "source_sha256": "0b367372e2115a363d05e655f092048bc3fb67b6c949afd937de833ac5d1813f"
+        },
+        {
+          "game_id": "0022601230",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "total",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T02:30:00Z",
+          "side": "Over 218.5",
+          "source_sha256": "0b367372e2115a363d05e655f092048bc3fb67b6c949afd937de833ac5d1813f"
+        }
+      ],
+      "transcript_sha256": "5132be43eca9fc983b7e5a1f83ab9181096fcae01ffdfa130a2724687dfb2bef"
+    },
+    "resume": {
+      "aggregate_files": {
+        "late-nfl-summary.json": "1e2112020cff8c62caac8d1f1a729ef67e7392e554422d0d698d817535e5600a",
+        "late-nfl-validation.csv": "46321527cb1edb02ed20379094467e87d75d21fbcb0e81f78dfc245558c98185",
+        "matched-scorecard.csv": "70fb73412c7b458b64cfcefb5c975fe82ed60fd99964460f61ddf353bb1a8d6a",
+        "provider-matched-leaders.csv": "3152ef57504d91002c4947277d0130a52096a7dc6ea6320017ce3057e5244cf1"
+      },
+      "elapsed": 104.958,
+      "exact": [
+        [
+          "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+          "7",
+          "7"
+        ],
+        [
+          "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+          "7",
+          "7"
+        ],
+        [
+          "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+          "1",
+          "1"
+        ],
+        [
+          "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+          "6",
+          "7"
+        ],
+        [
+          "winner",
+          "7",
+          "7"
+        ]
+      ],
+      "files": 288,
+      "heartbeats": 10,
+      "held": 1876893,
+      "journal_sha256": "5f25d57528627c9b85fac5a7e8c34b6046fc7b676d16616038270740ac92badc",
+      "manifest": "b28e5b1194304bececf423ef8caf03dfc12dca2be870ca3b620cabc17139178f",
+      "new_scorecards": 312063,
+      "provider": [
+        [
+          "positive size spread",
+          "7",
+          "7"
+        ],
+        [
+          "positive size total",
+          "6",
+          "7"
+        ],
+        [
+          "positive size winner",
+          "7",
+          "7"
+        ],
+        [
+          "displayed winner",
+          "7",
+          "7"
+        ]
+      ],
+      "registered_findings": 147,
+      "run": "20261208T064543.474626Z-da7108",
+      "steps": 30,
+      "subscribed_pregame_examples": [
+        {
+          "game_id": "0022601229",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "winner",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T00:00:00Z",
+          "side": "Atlanta Hawks",
+          "source_sha256": "abf0e10d691a077043413c74d54a25d099cbe36d9f41585a8651bda12a75a040"
+        },
+        {
+          "game_id": "0022601229",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "spread",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T00:00:00Z",
+          "side": "Atlanta Hawks +5.5",
+          "source_sha256": "abf0e10d691a077043413c74d54a25d099cbe36d9f41585a8651bda12a75a040"
+        },
+        {
+          "game_id": "0022601229",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "total",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T00:00:00Z",
+          "side": "Under 216.5",
+          "source_sha256": "abf0e10d691a077043413c74d54a25d099cbe36d9f41585a8651bda12a75a040"
+        },
+        {
+          "game_id": "0022601230",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "winner",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T02:30:00Z",
+          "side": "San Antonio Spurs",
+          "source_sha256": "0b367372e2115a363d05e655f092048bc3fb67b6c949afd937de833ac5d1813f"
+        },
+        {
+          "game_id": "0022601230",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "spread",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T02:30:00Z",
+          "side": "Memphis Grizzlies +8.5",
+          "source_sha256": "0b367372e2115a363d05e655f092048bc3fb67b6c949afd937de833ac5d1813f"
+        },
+        {
+          "game_id": "0022601230",
+          "issue_utc": "2026-12-08T05:30:47.886682+00:00",
+          "market": "total",
+          "quote_utc": "2026-12-08T05:30:45Z",
+          "scheduled_start_utc": "2026-12-09T02:30:00Z",
+          "side": "Over 218.5",
+          "source_sha256": "0b367372e2115a363d05e655f092048bc3fb67b6c949afd937de833ac5d1813f"
+        }
+      ],
+      "transcript_sha256": "a9d77a5d998f9c8be6e02e8e8b221e88038688da80ceacaa581307ea06ae23b9"
+    },
+    "warm": {
+      "aggregate_files": {
+        "late-nfl-summary.json": "74984a49b20c3e6ce52d0bb1135d3d254920ea00d25e4d0a956a2529c9037d82",
+        "late-nfl-validation.csv": "8e0c909eb8c1d9f74a64f6655bbe9e5d60a72fad930a7643a41144640f5c29ca",
+        "matched-scorecard.csv": "510d56e14aa59d23d075b70e51e348b86912f0c26f3638b88d946f5b45360925",
+        "provider-matched-leaders.csv": "d422f6fa0acefe51ab1780cb0e007f59ba4a655386dffa0fb973be51e997d7f1"
+      },
+      "elapsed": 70.703,
+      "exact": [
+        [
+          "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+          "155",
+          "259"
+        ],
+        [
+          "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+          "195",
+          "338"
+        ],
+        [
+          "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+          "74",
+          "126"
+        ],
+        [
+          "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+          "202",
+          "338"
+        ],
+        [
+          "winner",
+          "233",
+          "338"
+        ]
+      ],
+      "files": 288,
+      "heartbeats": 7,
+      "held": 90546281,
+      "input_rows_matching_archived_return": {
+        "eligible_original_conditions.jsonl.gz": 968,
+        "fixture_census.jsonl.gz": 1231,
+        "settlement_ledger.jsonl.gz": 1700,
+        "target_manifest.jsonl.gz": 1700
+      },
+      "journal_sha256": "e6c282b5934e4b2aeba7e2f6ecb18021a4022bf6cc0e9d2de56a87c7e62bf64f",
+      "manifest": "1455ddb3e869df557e4866d788328211e73617f8e3f8bc6255e6260a53b3b036",
+      "new_scorecards": 312063,
+      "provider": [
+        [
+          "positive size spread",
+          "196",
+          "340"
+        ],
+        [
+          "positive size total",
+          "203",
+          "340"
+        ],
+        [
+          "positive size winner",
+          "232",
+          "337"
+        ],
+        [
+          "displayed winner",
+          "233",
+          "340"
+        ]
+      ],
+      "registered_findings": 147,
+      "run": "20261208T064431.202319Z-45a2dd",
+      "steps": 30,
+      "subscribed_pregame_examples": [
+        {
+          "game_id": "0022601229",
+          "issue_utc": "2026-12-08T05:40:40.190669+00:00",
+          "market": "winner",
+          "quote_utc": "2026-12-08T05:40:14Z",
+          "scheduled_start_utc": "2026-12-09T00:00:00Z",
+          "side": "Atlanta Hawks",
+          "source_sha256": "ba6be2c7c1f517d4e6a55198d577aa8f3657665ce52f122a4abce8b057be53e8"
+        },
+        {
+          "game_id": "0022601229",
+          "issue_utc": "2026-12-08T05:40:40.190669+00:00",
+          "market": "spread",
+          "quote_utc": "2026-12-08T05:40:14Z",
+          "scheduled_start_utc": "2026-12-09T00:00:00Z",
+          "side": "Atlanta Hawks +5.5",
+          "source_sha256": "ba6be2c7c1f517d4e6a55198d577aa8f3657665ce52f122a4abce8b057be53e8"
+        },
+        {
+          "game_id": "0022601229",
+          "issue_utc": "2026-12-08T05:40:40.190669+00:00",
+          "market": "total",
+          "quote_utc": "2026-12-08T05:40:14Z",
+          "scheduled_start_utc": "2026-12-09T00:00:00Z",
+          "side": "Under 216.5",
+          "source_sha256": "ba6be2c7c1f517d4e6a55198d577aa8f3657665ce52f122a4abce8b057be53e8"
+        },
+        {
+          "game_id": "0022601230",
+          "issue_utc": "2026-12-08T05:40:40.190669+00:00",
+          "market": "winner",
+          "quote_utc": "2026-12-08T05:40:14Z",
+          "scheduled_start_utc": "2026-12-09T02:30:00Z",
+          "side": "San Antonio Spurs",
+          "source_sha256": "1f9e4c4de9481e06d19f5b3d1d3b53b44b2f106f721a05a76da437eaf3db5999"
+        },
+        {
+          "game_id": "0022601230",
+          "issue_utc": "2026-12-08T05:40:40.190669+00:00",
+          "market": "spread",
+          "quote_utc": "2026-12-08T05:40:14Z",
+          "scheduled_start_utc": "2026-12-09T02:30:00Z",
+          "side": "Memphis Grizzlies +8.5",
+          "source_sha256": "1f9e4c4de9481e06d19f5b3d1d3b53b44b2f106f721a05a76da437eaf3db5999"
+        },
+        {
+          "game_id": "0022601230",
+          "issue_utc": "2026-12-08T05:40:40.190669+00:00",
+          "market": "total",
+          "quote_utc": "2026-12-08T05:40:14Z",
+          "scheduled_start_utc": "2026-12-09T02:30:00Z",
+          "side": "Over 218.5",
+          "source_sha256": "1f9e4c4de9481e06d19f5b3d1d3b53b44b2f106f721a05a76da437eaf3db5999"
+        }
+      ],
+      "transcript_sha256": "783b8ab07cbd9cf5ca9870cb4750a74c9e6e2b6112cf0a3ed5e9247f1deb0074"
+    }
+  },
+  "controlled_interruption": {
+    "completed": 4,
+    "journal_sha256": "10c4796437095b721634bc07ea6a8b536a82c5560d404fc8afd2c085ad0a22d1",
+    "remaining": 3,
+    "restored_in": "resume",
+    "total": 7
+  },
+  "executable_sha256": "4e4087fc8147cd8817d033a9135b21c9bec51287d65b16ca91e6c21514526339",
+  "launcher_acceptance": {
+    "independent_install_cases": 6,
+    "independent_upload_cases": 7,
+    "install_receipt_sha256": "fdd9f4eb82a28efa28e1f9f83222b2dda33db21f9dc4368cdd2660d714e1864a",
+    "upload_receipt_sha256": "eaece1ca467c90bbb924ab046d3456194836b81756ed7a037a961ccdc52e1cd4"
+  },
+  "launcher_sha256": "29e5ed92589414d2de588c5e1a82ffba261767b2bc82a83b145da279c1ffd809",
+  "main_launched": false,
+  "new_coverage_file": "transfer-147/register-001-147.csv",
+  "owner": "NBA V15",
+  "prior_verified_source_manifest": "070d2851817606ae418841daf2fe3279c9a109711935794880804e1e3d600223",
+  "production_return_used_for_public_contract_crosscheck": "1bcc99870eef8338dfe261b3c3b26446c5238e34dfef9df57b73a84755c9aa13",
+  "qualification_environment": "Actual Python zipapp entrypoint, isolated S3 emulator and signed saved NBA target/settlement and fixture checkpoint. Two original subscription response batches replayed at their original clocks. This receipt does not attest to a fresh SageMaker or AWS account run."
+}
