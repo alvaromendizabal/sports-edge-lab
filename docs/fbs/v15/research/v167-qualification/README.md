@@ -30,3 +30,5 @@ cd /home/sagemaker-user && echo "651d83292d1b5101927cd9a690f1548868fb119a292f422
 | Prior V166 production manifest | `dba15a616efa664e0430037c36164d0df27f6d5116af80f4ad680785a44b166a` |
 
 [Machine-readable qualification summary](qualification.json) · [Full 2026 source coverage and matched scorecards](../v167-validation/README.md) · [Historical method inventory](../v167-validation/final-audit/README.md) · [Exact native source audit](../v167-validation/final-audit/native-source-reconciliation.md) · [Latest pregame picks](../../forward/week.md) · [Production receipt](../../execution-latest.md)
+
+The installed V167 publisher reproduced and reread 120 files, including 97 rolling views, against a fresh local Git remote. Repeating the publication returned the identical commit. The 20,152,989-byte private delivery archive was independently downloaded and verified with SHA-256 `7bf98a0b858318a38cec04e513ab0c9832be94b6cc6f2ef991277f519f8a6463`. [Publisher test receipt](publisher-tests.json) · [All 41 named fixtures with both venues](../../forward/pregame-20261208T000239Z/README.md)
