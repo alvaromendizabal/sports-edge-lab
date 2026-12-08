@@ -1,5 +1,7 @@
 # Weekly archive votes and calibrated market prices on 340 NBA finals
 
+[All 132 registered cross-sport findings and their NBA dispositions](register-001-132.csv). The register links each original finding to its NBA comparison, coverage audit or specific missing input. It includes 75 entries tested on NBA contracts and 30 that share a previously tested procedure. Four more have partial NBA grades, four lack required inputs, four have sport-specific designs, 14 document quotes or schedules, and one records an existing implementation. Each entry represents one registered finding. Several refer to the same method.
+
 The prespecified market-offset policy picked **228/338 winners**, three more than Kalshi’s **225/338** on the same exact contracts. On the best-observed exact spread it picked **182/338** against **184/338**. On the best-observed exact total it picked **189/338** against **193/338**. These are retrospective validation results. The wider project’s selection-exposed leaders remain 233/338 winners, 195/338 spreads and 202/338 totals.
 
 | 2026–27 evidence and market | Kalshi | Primary weekly expert | Primary market offset | Highest in these 13 recipes |
@@ -30,7 +32,7 @@ The two-game rule picked **187/338 best-observed spreads**, correcting seven mar
 
 [Postseason registration](paired-playoff-registration.json) · [All 54 matched scorecards](paired-postseason-scorecards.csv) · [Source and output hashes](paired-postseason-verification.json)
 
-On the October 20 Boston–Detroit selected spread, the two-game rule chose NO on Boston and corrected the market's YES call. It lost a market-correct call on the October 21 Golden State–Lakers spread by choosing NO on the Lakers. The same trace preserves all eleven observed-spread changes. The 54 postseason cards are an independently registered study accompanying this edition. The packaged weekly module computes the first 117 cards.
+On the October 20 Boston–Detroit selected spread, the two-game rule chose NO on Boston and corrected the market's YES call. It lost a market-correct call on the October 21 Golden State–Lakers spread by choosing NO on the Lakers. The same trace preserves all eleven observed-spread changes. The 54 postseason cards are an independently registered study accompanying this edition. The weekly archive module computes 117 scorecards. Release `5f0af512d68f` also integrates the 54 paired-postseason scorecards and the 907 prior-season archive and alternate-price scorecards in a separate receiving module. At publication of this register, final release qualification was pending.
 
 **Register entry 119, updated disposition.** The paired home-offense/away-defense construction now has NBA grades from the same signed fixture ledger. The FBS opponent-and-venue rating fits still require NBA coefficients and season-held score predictions matching that registration. The local paired postseason replay source SHA-256 is `044fc78d86a6f7f08f181aa441786ae675758e81c1767623a62cd8b9a307a0e9`. Its verification object records the digests of both historical inputs, every current signed decision and the team histories.
 
