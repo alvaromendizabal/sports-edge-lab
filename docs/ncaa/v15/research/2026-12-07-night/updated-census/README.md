@@ -15,3 +15,5 @@ The three added decisions were before-cutoff provider observations. They add zer
 [Men’s eight scorecards](ncaam-blend-scorecards.csv) · [Women’s eight scorecards](ncaaw-blend-scorecards.csv) · [Men’s individual decisions and clocks](ncaam-blend-decisions.csv.gz) · [Women’s individual decisions and clocks](ncaaw-blend-decisions.csv.gz) · [Input hashes, forecast-family support and recount](audit.json)
 
 The refreshed archive exports repair the common-direct subset for 5,718 men’s and 3,590 women’s candidate scorecards with no matched direct calls. The correction leaves each original full-population matched score intact. [Men’s corrected archive](ncaam-archive-scorecards-corrected.csv.gz) · [Women’s corrected archive](ncaaw-archive-scorecards-corrected.csv.gz)
+
+[Five later NFL donor entries, NCAA receiving results and outstanding evidence](donor-updates.md)
