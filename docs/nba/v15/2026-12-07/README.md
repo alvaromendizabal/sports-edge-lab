@@ -4,9 +4,13 @@
 
 **340 completed games · December 7–14 Pacific**
 
-[Current validation and matched scorecard](validation-0417/README.md) · [Every completed fixture and missing quote](validation-0417/completed-fixtures.csv) · [Eight-day game-by-game picks](pregame-history/0426z-odds-api/README.md)
+[Latest winner, spread and total picks](upcoming.md) · [All 45 games and 135 market slots, with missing inputs](full-eight-day-slate.csv) · [Current production scorecard](owner-scorecard.md) · [Most recent verified return and season ledger](../owner-runs/README.md)
 
-The 04:26 UTC edition includes 45 games and 135 market slots. All six new selections were quoted at 04:25:58 UTC, issued at 04:26:07 UTC and published on GitHub at 04:28:28 UTC. [Publication receipt](pregame-history/0426z-odds-api/public-main.json)
+[Every completed fixture and its quote coverage](validation-0417/completed-fixtures.csv) · [Matched historical choices and same-season leaders](validation-0417/matched-scorecard.csv) · [Historical methods and feature inputs](validation-0417/market-receivers.md)
+
+## Archived 04:26 UTC pregame issue
+
+The [04:26 UTC edition](pregame-history/0426z-odds-api/README.md) covers 45 games and 135 market slots. Its six new selections were quoted at 04:25:58 UTC, issued at 04:26:07 UTC and published on GitHub at 04:28:28 UTC. [Publication receipt](pregame-history/0426z-odds-api/public-main.json)
 
 ## Earlier 337-game edition
 
