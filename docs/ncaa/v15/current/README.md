@@ -1,6 +1,6 @@
 # NCAA Division I basketball · December 7, 2026
 
-The **10:30 p.m. Pacific issue** covers December 7–14. Each division’s board gives all three picks and original issue and quote clocks, or the missing input for a market. The men’s feed supplied 109 refreshed picks from 43 games. The women’s Kalshi catalog returned zero current events. Their last verified pregame prices are preserved. The two spreads that moved from the 10:25 p.m. signed checkpoint were Loyola Maryland +7.5 to +3.5 and Idaho +1.5 to −1.5.
+The **10:30 p.m. Pacific issue** covers December 7–14. Each division’s board gives every available pick with its original issue time, the quote time where available, and the specific missing input for each remaining market. The men’s feed supplied 109 refreshed picks from 43 games. The women’s Kalshi catalog returned zero current events. Their last verified pregame prices are preserved. The two spreads that moved from the 10:25 p.m. signed checkpoint were Loyola Maryland +7.5 to +3.5 and Idaho +1.5 to −1.5.
 
 | Division | Season fixtures | Finals | December 7–14 | Upcoming | Priced winner / spread / total |
 |---|---:|---:|---|---:|---:|
@@ -26,7 +26,7 @@ The contract selector maximizes the smaller gross payout across both executable 
 | Women | Total | Certified | 71/1,963 | 44/71 | 40/71 | 62.0% | 4 / 0 | 6 |
 | Women | Total | Best observed | 377/1,963 | 259/377 | 254/377 | 68.7% | 12 / 7 | 5 |
 
-The newest signed evidence adds 19 earlier-provider pairs. That raises observed provider coverage to 3,777 men’s and 630 women’s priced game–markets. The six provider cohorts and all ten native cohorts account for **9,054 matched rows and 22,762 specifically identified gaps** across 3,977 finals. Some markets belong to multiple evidence classes. [All 16 paired scorecards and intervals](paired-validation-dec07/leaders.csv) · [All controls and contract IDs](paired-validation-dec07/cohorts.csv.gz) · [Every missing game, market and evidence class](paired-validation-dec07/missing-games.csv.gz) · [Six native contract examples](native-contract-examples.csv)
+The newest signed evidence adds 19 earlier-provider pairs. That raises observed provider coverage to 3,777 men’s and 630 women’s priced game–markets. The six provider cohorts and all ten native cohorts account for **9,054 matched rows and 22,762 specifically identified gaps** across 3,977 finals. Some markets belong to multiple evidence classes. [All 16 paired scorecards and intervals](paired-validation-dec07/leaders.csv) · [All controls and contract IDs](paired-validation-dec07/cohorts.csv.gz) · [Every missing game, market and evidence class](paired-validation-dec07/missing-games.csv.gz) · [Missing-input counts by reason](paired-validation-dec07/missing-reasons.csv) · [Six native contract examples](native-contract-examples.csv)
 
 ## Historical model and transfer checks
 
@@ -39,3 +39,9 @@ A separate test chose curves using only 2025–26 results and then applied the c
 ## Shared owner release
 
 The replacement restores completed-game issues after a refresh, retains a verified winner settlement when an unchanged tip acquires a new schedule witness, and updates the combined progress display while both workers run. All seven qualification scenarios passed. The full-size replay processed 1,945/1,945 men’s and 799/799 women’s provider tasks with zero failed or remaining. The live owner reader verified all 323 priced entries on the merged boards. [Launch command, SHA-256 and progress display](launch.md) · [Qualification receipt](release.json) · [Newest signed production checkpoints](recovery.json) · [GitHub readback](verification.json)
+
+## Actual pregame decisions on the 38 finals in this issue
+
+The 20 men’s finals had 18/20 correct original winners, 11/17 spreads and 10/17 totals. The 18 women’s finals had 16/18 correct original winners, 6/16 spreads and 12/16 totals. At the original issue price, the men’s spread comparison was 11/17 against Kalshi’s 10/17 and the women’s spread comparison was 6/16 against 10/16. All 90 priced original issues have matched controls in the issue-time audit. These grades use actual pregame terms at their own source clocks. [All 114 decision slots](as-issued-results-dec07-2230.csv) · [Issued, priced and correct counts](as-issued-scorecards-dec07-2230.csv)
+
+The complementary winner-market audit examined 26,670 native objects. It recovered zero additional bilateral exact-cutoff winner controls among 2,963 unpaired winner fixtures. The paired native winner populations remain 818 men’s and 196 women’s. Thirty-eight earlier-provider winner gap descriptions now identify the missing two-sided quote after schedule evidence was recovered. [Winner price and method audit](../research/2026-12-07-nfl-market-residuals/register-closeout.md) · [Missing inputs by market](paired-validation-dec07/missing-reasons.csv)

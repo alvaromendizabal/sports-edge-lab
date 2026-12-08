@@ -419,7 +419,7 @@
     "evidence": "provider_observed",
     "full_control_population": 1251,
     "control_correct": 924,
-    "complete_comparison_records": 1532,
+    "complete_comparison_records": 1560,
     "models_tied": 2,
     "top": [
       {
@@ -531,7 +531,7 @@
     "evidence": "provider_observed",
     "full_control_population": 180,
     "control_correct": 154,
-    "complete_comparison_records": 613,
+    "complete_comparison_records": 641,
     "models_tied": 1,
     "top": [
       {
