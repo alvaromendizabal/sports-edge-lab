@@ -26,7 +26,7 @@ Across 3,981 completed fixtures, the updated six panels contain **5,863 matched 
 
 Both winner panels reached 70%. The observed spread and total leaders in each division remain below 70%. Exact-cutoff certified women’s spreads scored **62/102** versus **55/102**, and certified totals scored **47/71** versus **40/71**. The required prior-season validation has yet to establish a predictive champion. [All six current scorecards, proof tiers, weekly elections and every missing game](../research/2026-12-08-all-final-games/README.md) · [Earlier signed 10:33–10:34 production comparison](2026-12-08/quotes-1039/validation.md) · [Previous 10:00 validation and 81 recovered controls](2026-12-08/control-recoveries.md)
 
-The entry 195 receiver tested 36 calibration scorecards. Its feature audit separately enumerates 1,897 paired-feature comparisons. [Entry 195 original and transferred methods, replay eligibility and evidence by division](../research/2026-12-08-live-cutoff-and-transfer-195/README.md)
+The entry 195 receiver tested 36 calibration scorecards. The feature audit registered 1,241 men’s and 656 women’s feature-pair recipes. Ninety distinct men’s games had overlapping direct forecasts. Women had no eligible two-forecast overlap. [Entry 195 original and transferred methods, replay eligibility and evidence by division](../research/2026-12-08-live-cutoff-and-transfer-195/README.md)
 
 ## December 8 as-issued results
 
@@ -86,7 +86,9 @@ The recovered-price study reconstructed 13 men’s decisions by applying earlier
 
 ## Shared owner release
 
-The shared all-games release passed seven of seven SageMaker cases, with 12 division returns, 39 packaged tests and 296 verified payload members. Its fresh production-checkpoint replay completed 2,152/2,152 men’s tasks and 859/859 women’s tasks. The authenticated release, guarded launcher and saved scorecard all passed readback at 10:25:59 AM Pacific. The owner subsequently launched this release and both division returns completed. [Release SHA-256, case-by-case results, eight logged stages and readiness proof](2026-12-08/shared-owner-release-190.md)
+The new shared owner passed 7/7 actual qualification runs with 12 division returns, 43 packaged tests and 318 verified members. The guarded executable and shared launch pointers passed readback at 11:09:08 AM Pacific. Its signed production-checkpoint replay completed 2,152/2,152 men’s and 860/860 women’s provider tasks. The next production run is reserved for the owner. [Release digests, logged stages, offline inspection and readiness proof](2026-12-08/shared-owner-season-comparisons.md)
+
+The preceding shared all-games release passed seven of seven SageMaker cases, with 12 division returns, 39 packaged tests and 296 verified payload members. Its fresh production-checkpoint replay completed 2,152/2,152 men’s tasks and 859/859 women’s tasks. The authenticated release, guarded launcher and saved scorecard all passed readback at 10:25:59 AM Pacific. The owner subsequently launched this release and both division returns completed. [Release SHA-256, case-by-case results, eight logged stages and readiness proof](2026-12-08/shared-owner-release-190.md)
 
 The preceding qualified release completed the owner-launched production run at 10:00 a.m. Pacific. Both divisions returned independently with no failed or remaining provider tasks. [Men’s signed manifest](../owner-runs/ncaam/20261208T180059242682Z/publication.json) · [Women’s signed manifest](../owner-runs/ncaaw/20261208T180024139294Z/publication.json) · [Prior release record](2026-12-08/shared-owner-release-187.md)
 
