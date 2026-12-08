@@ -1,6 +1,6 @@
 # NFL upcoming game cards · December 7–14, 2026
 
-[Run the owner](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-5d1e412a546e/README.md) · [Run progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/production-task-dispositions/) · [Open the interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../research/v15-weekly-expert-aggregation-20261207/README.md) · [All 272 regular-season fixtures](../research/v15-settled-contract-validation-20261207/season-fixtures-2026.csv)
+[Run the owner](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-7178b26c80e7/README.md) · [Run progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/production-task-dispositions/) · [Open the interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../research/v15-weekly-expert-aggregation-20261207/README.md) · [All 272 regular-season fixtures](season-fixtures-2026.csv)
 
 Issued 10:36:10 PM PT. All 45 upcoming markets have named picks. The paid Kalshi event refresh returned 15/15 fixtures, with 360 paired spreads and 266 paired totals. The owner repriced 28 lines. Indianapolis–Philadelphia moved to Over 41.5. Chargers–Raiders carries the last verified pair and its original issue clock. [Previous 9:45 p.m. board](prior-issues/20261208T054508Z.csv).
 
@@ -20,19 +20,21 @@ Across registered studies, the best observed winner scored 139/192 (72.4%). The 
 | Spread | 116/193 (60.1%) | 100/193 (51.8%) | 108/178 (60.7%) | 91/178 (51.1%) |
 | Total | 112/193 (58.0%) | 101/193 (52.3%) | 101/175 (57.7%) | 89/175 (50.9%) |
 
+**Reversed totals diagnostic.** The direction was proposed after reviewing 2026. The setting with the most correct after review scored 122/193 (63.21%). The earlier-week chooser scored 106/193 (54.92%). Each faced Kalshi at 101/193 (52.33%). On 175 certified contracts, the corresponding records were 110/175 and 95/175, against 89/175. Independent forward grades for this diagnostic are zero. [NFL gamebook study and validation files](https://github.com/alvaromendizabal/sports-edge-lab/tree/main/tracks/nfl/current/research/v15-gamebook-profiles-20261207/).
+
 Six independent pre-cutoff decisions settled across three Dallas–Seattle contracts. Saved selections were 3/3, frozen selections 1/3 and the control 2/3. All six are observed. Certified forward grades are zero. [Settlement and quote evidence](dallas-settlement/README.md) · [Weekly model validation](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-weekly-expert-aggregation-20261207/README.md)
 
 ## Production progress
 
-The 10:21 p.m. Pacific owner run completed 7/7 stages, 41/41 substages and 29,086/29,086 scientific tasks in 7 min 12 sec. It verified 6,733/6,733 files. Runnable work remaining is zero. The 29,687 completed tasks and 675 source dispositions account for all 30,362. [All substage clocks](production-task-dispositions/index.html) · [Every source disposition](production-task-dispositions/tasks.csv) · [27 additional historical snapshots](historical-archive-checks.csv).
+The 10:21 p.m. Pacific owner run completed 7/7 stages, 41/41 substages and 29,086/29,086 scientific tasks in 7 min 12 sec. It verified 6,733/6,733 files. Runnable work remaining is zero. The 29,687 completed tasks and 675 source dispositions account for all 30,362. [All substage clocks](production-task-dispositions/index.html) · [Every source disposition](production-task-dispositions/tasks.csv) · [27 earlier archive checks](historical-archive-checks.csv) · [Six recovered 2024 provider event IDs and original clocks](historical-provider-identities.csv) · [86 earlier 2025 winner snapshots](historical-2025-winner-checks.csv). Of those 86 snapshots, 85 contained a Kalshi book and none supplied an opposing pair on a single winner contract.
 
 ### Run the qualified owner
 
 ```bash
-cd /home/sagemaker-user && printf '%s  %s\n' e9a464ee8e824e3175ef953286b92b10d80d512def19c25204e147cdd9422069 nfl_v15_5d1e412a546e.py | sha256sum -c - && python3 -u nfl_v15_5d1e412a546e.py --run-owner
+cd /home/sagemaker-user && printf '%s  %s\n' a2acda9cbf79421ad864ca603a7e3a5e4295f26097ef76f281ba84fe1e1884e3 nfl_v15_7178b26c80e7.py | sha256sum -c - && python3 -u nfl_v15_7178b26c80e7.py --run-owner
 ```
 
-Cold and warm each completed 41/41 substages, 27,448/27,448 scientific tasks and 3,574/3,574 verified files. Warm reused 27,445 scientific results and reported zero execution failures. [All 41 warm substages and timings](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/qualified-release/warm-progress.html) · [Guarded executable](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-5d1e412a546e/README.md).
+Cold and warm each completed 45/45 substages and 27,756/27,756 scientific tasks. Both verified 3,610/3,610 files. Warm reused 27,753 scientific results. Execution failures were zero. [Warm substage timings](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/qualified-release/warm-progress.html) · [Guarded executable](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-7178b26c80e7/README.md).
 
 ## Monday, December 7
 
