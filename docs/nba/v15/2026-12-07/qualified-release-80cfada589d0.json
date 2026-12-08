@@ -1,0 +1,57 @@
+{
+  "as_issued_native_receipt": "8721c051c7c3c0ade7ab5525f7e240cd2dd9934b0325ef20aff169019d2c93bb",
+  "executable_sha256": "80cfada589d0cdd7720362ecfe81e67e9a42a8a698835c7074a5d9d07f087722",
+  "fixed_clock_checks": 7,
+  "launcher": "RUN_NBA_V15_80cfada589d0.sh",
+  "launcher_sha256": "1e60df472e574ace7c86add9b635fb4a143d9162a670c798bdbc3c884e7ba3db",
+  "main_launched": false,
+  "parent_owner_return": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
+  "private_original_qualification_sha256": "2e60719ccf5f7054c9c36c837427b95b5ff474111ef8c170ce03669d51bf28ab",
+  "production_package_sha256": "d4f8495844411e6682a944de2830013b619abf5f3bb6a1850ede198b07732bc6",
+  "qualified": true,
+  "tests": {
+    "cold": {
+      "completed_steps": 27,
+      "elapsed_seconds": 168.617,
+      "journal_sha256": "33b6540ec6521e0f31799ea70ffb22a3ed54a33bb03f7c6ef2f3d1efcd3340e6",
+      "manifest_sha256": "141298b7fd7c87991c42f5c0984ead04eb1a1c4712f317192518d0702c29a719",
+      "progress_events": 327,
+      "source_tasks": {
+        "new": 336,
+        "reused": 0,
+        "source_deferred": 0,
+        "total": 336
+      },
+      "verified_files": 209
+    },
+    "resume": {
+      "completed_steps": 27,
+      "elapsed_seconds": 106.786,
+      "journal_sha256": "dc10ae311d0b7631f184dad9ed700ca399b345ace44fde8a054a51b53dfba585",
+      "manifest_sha256": "2f847b764d518854d1e3a08e513e03bd1558cc7690b74c16a0e351d930c78579",
+      "progress_events": 292,
+      "source_tasks": {
+        "new": 3,
+        "reused": 4,
+        "source_deferred": 0,
+        "total": 7
+      },
+      "verified_files": 209
+    },
+    "warm": {
+      "completed_steps": 27,
+      "elapsed_seconds": 92.313,
+      "journal_sha256": "b943a9135d1fdfdc00827195a929588a41288b8438aa9badf4c5711410b70278",
+      "manifest_sha256": "34aff3b8e5644c02b1cded6c6bdfddd1051a89643a801f4a84e6de5621adce5a",
+      "progress_events": 276,
+      "source_tasks": {
+        "new": 0,
+        "reused": 336,
+        "source_deferred": 0,
+        "total": 336
+      },
+      "verified_files": 209
+    }
+  },
+  "verified_space_and_s3": true
+}

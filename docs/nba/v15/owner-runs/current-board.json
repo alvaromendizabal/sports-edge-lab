@@ -1,18 +1,18 @@
 {
-  "board_generated_utc": "2026-12-07T23:50:29.741945+00:00",
+  "board_generated_utc": "2026-12-08T00:31:06.541838+00:00",
   "day": "2026-12-07",
   "sha256": {
-    "following-week-markets.csv": "437dad678b4e6763741896cc757748236c7e038cd40f58471350ffce764498aa",
-    "following-week.csv": "5081998d8be023d1b15ba3f6d9f580b5d700eba77ea3925d7e4127fdf9936210",
-    "following-week.md": "2a1ddbef6bd2b99785bbdb5f4f7327865115c266748984029fc3085006e74771",
-    "pregame-all-strikes.csv": "d37b749efa7af81646f50d51c0c6c3400fc67fb0f311cd2f15b8ad41c5274e15",
-    "pregame-discovery-summary.json": "a777f43365d617608efa1c74e725728981349f7f0982743b27ecc68d5d83d513",
-    "pregame-market-discovery.csv": "6a89fab306a548ed7a6c959958a73869f0df167e58eea1164c6ebe77b5f531a6",
-    "upcoming-markets.csv": "08959f44d8f007b4a1c0f9079211db7b1d2b9fb977bfc33254e02a7484fdcdf9",
-    "upcoming.csv": "6cca6780b166af3d9ec5db505cd3c5a1e7acec3f9f185f29f2a485adcc305053",
-    "upcoming.md": "26eaf17f1e2c0b81c035bd2cb58a464971078856a4536de8763a860a36a3a7ae"
+    "following-week-markets.csv": "ff90f97aa5bd09395810c878c607de237e48d343ee1c76889fcf417b60bff70d",
+    "following-week.csv": "3ddff2dd2a6ac8a15b6fdd224261502ca2e0650bb0e09919e85c1855cf92f9ef",
+    "following-week.md": "816174adb50e769804234c670991c270b1cd476e4751a0d8427f6992831d27a5",
+    "pregame-all-strikes.csv": "58700ad16912f155e1046ce45a11a2c5918cda96925893f28ef758e227a72ce5",
+    "pregame-discovery-summary.json": "928b6884f967b44f96ba6070d63542e5932ddc61d4d2aca38fff8435eb41c778",
+    "pregame-market-discovery.csv": "b7505dea56c4d4899686a823683a85d7bc244a5a2dc229a6892cac616faa35d5",
+    "upcoming-markets.csv": "3736d6c54cbe1a1e0d4adcc53989d809a493f6d3b44b9c95e2beda8342ca873d",
+    "upcoming.csv": "30a9deef3ffcc40cdd2379b6dabe4b5e13c11ae7e486425f2eaa7e03daa41da7",
+    "upcoming.md": "f8204fb3886e4f09a26daffb15806be5a318549d469cb65bac6093e467093bfa"
   },
-  "source": "9df0af5c628804993fa5ed7319654fc8145baadf68ac37236f609ca6c67fb99b",
+  "source": "8721c051c7c3c0ade7ab5525f7e240cd2dd9934b0325ef20aff169019d2c93bb",
   "summaries": {
     "following-week": {
       "current": 0,
@@ -22,11 +22,11 @@
       "slots": 165
     },
     "upcoming": {
-      "current": 36,
-      "fixtures": 45,
+      "current": 30,
+      "fixtures": 43,
       "last_known": 0,
       "missing": 99,
-      "slots": 135
+      "slots": 129
     }
   }
 }

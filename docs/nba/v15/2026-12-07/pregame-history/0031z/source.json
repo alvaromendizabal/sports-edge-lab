@@ -1,0 +1,39 @@
+{
+  "as_of_utc": "2026-12-08T00:31:06.541838+00:00",
+  "current_github_publication": "See the earliest main commit in the GitHub history of this original edition.",
+  "current_picks": 30,
+  "depth": {
+    "all_queried_strikes": 1676,
+    "excluded_from_current": [
+      "0022601213"
+    ],
+    "removed_after_reaching_tip": 328,
+    "scheduled_fixture_markets_at_issue": 261,
+    "scheduled_strikes_at_board_issue": 1348,
+    "window_slots_before_completed_scan": 264
+  },
+  "eight_day_fixtures": 45,
+  "eight_day_slots": 135,
+  "files_reconstructed": 16,
+  "following_fixtures": 55,
+  "frozen_fixtures": [
+    "0022601212",
+    "0022601213"
+  ],
+  "frozen_prestart_originals": 6,
+  "live_fixtures": 43,
+  "missing": 99,
+  "original_2350_commit_upper_utc": "2026-12-07T23:52:03Z",
+  "original_manifest_sha256": "8721c051c7c3c0ade7ab5525f7e240cd2dd9934b0325ef20aff169019d2c93bb",
+  "positive_depth_levels": 30538,
+  "positive_pairs": 950,
+  "preceding_public_issue_sha256": "9df0af5c628804993fa5ed7319654fc8145baadf68ac37236f609ca6c67fb99b",
+  "previous_github_merge_utc": "2026-12-07T23:54:26Z",
+  "previous_public_board_commit": "bba963f3d7f2fa13b272f9b01121d5844d5dc3ca",
+  "private_commit_upper_utc": "2026-12-08T00:33:30Z",
+  "qualification_receipt_sha256": "2e60719ccf5f7054c9c36c837427b95b5ff474111ef8c170ce03669d51bf28ab",
+  "scheduled_market_slots": 129,
+  "source_calculation_package_sha256": "80cfada589d0cdd7720362ecfe81e67e9a42a8a698835c7074a5d9d07f087722",
+  "source_owner_return_sha256": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
+  "target_id": "NBA_V15_OWNER_R1"
+}

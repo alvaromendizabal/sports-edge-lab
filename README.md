@@ -71,7 +71,7 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 
 Across **336 finals**, the best tested winner, observed spread and observed total were **230/336, 195/336 and 200/336** versus Kalshi’s 223/336, 182/336 and 192/336 on the same contracts. On proven-best lines the spread was 153/258 against 147/258 and the total was 74/126 against 72/126. This retrospective expanded menu covers 65,668 strikes. The observed spread and total need 41 and 36 more correct calls, respectively, for 70%.
 
-[Current pregame issues](docs/nba/v15/owner-runs/current-board.md) · [Full dated report](docs/nba/v15/2026-12-07/README.md) · [Every completed game](docs/nba/v15/2026-12-07/all-games.md) · [Every exact-cutoff strike and missing rival](docs/nba/v15/2026-12-07/exact-cutoff-strikes.csv.gz) · [Every upcoming strike](docs/nba/v15/2026-12-07/pregame-all-strikes.csv)
+[Complete 45-game slate with six frozen pre-tip issues](docs/nba/v15/2026-12-07/full-eight-day-slate.csv) · [Current pregame issues](docs/nba/v15/owner-runs/current-board.md) · [Full dated report](docs/nba/v15/2026-12-07/README.md) · [Every completed game](docs/nba/v15/2026-12-07/all-games.md) · [Every exact-cutoff strike and missing rival](docs/nba/v15/2026-12-07/exact-cutoff-strikes.csv.gz) · [Every upcoming strike](docs/nba/v15/2026-12-07/pregame-all-strikes.csv)
 <!-- /NBA_V15_CURRENT -->
 
 
