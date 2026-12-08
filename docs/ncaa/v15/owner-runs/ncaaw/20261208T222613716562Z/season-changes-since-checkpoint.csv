@@ -1,0 +1,4 @@
+league,game_id,market,change,previous_status,current_status,previous_contract,current_contract,previous_snapshot,current_snapshot,previous_pick,current_pick,previous_control,current_control
+ncaaw,ncaaw:ncaa:contest:6648188,spread,new final,,missing,,,,,,,,
+ncaaw,ncaaw:ncaa:contest:6648188,total,new final,,missing,,,,,,,,
+ncaaw,ncaaw:ncaa:contest:6648188,winner,new final,,missing,,,,,,,,

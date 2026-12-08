@@ -1,6 +1,6 @@
 # NCAA Division I women · 2026–27 validation
 
-Schedule and results through December 8, 2026 at 2:23 PM Pacific. The ledger contains **5,789 announced fixtures**, including **1,968 completed games**. Unassigned postseason matchups enter the ledger when announced.
+Schedule and results through December 8, 2026 at 2:25 PM Pacific. The ledger contains **5,789 announced fixtures**, including **1,968 completed games**. Unassigned postseason matchups enter the ledger when announced.
 
 ## Saved forecasts at the V15 line
 
@@ -8,11 +8,11 @@ The score forecast existed before the cutoff. The spread and total sides below a
 
 | Market | Finals with target | Settled & verified | Finals without grade | Saved correct/graded | 95% Wilson interval | Matched correct, model vs Kalshi / n | Model-only / Kalshi-only | More correct for 70% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Winner | 1572 | 1558 | 410 | 114/143 (79.7%) | 72.4–85.5% | 62 vs 63 / 87 | 3 / 4 | 0 |
-| Spread · certified | 101 | 100 | 1868 | 23/34 (67.6%) | 50.8–80.9% | 23 vs 18 / 34 | 10 / 5 | 1 |
-| Spread · best observed | 374 | 373 | 1595 | 76/127 (59.8%) | 51.1–68.0% | 76 vs 85 / 127 | 24 / 33 | 13 |
-| Total · certified | 71 | 70 | 1898 | 14/22 (63.6%) | 43.0–80.3% | 14 vs 11 / 22 | 5 / 2 | 2 |
-| Total · best observed | 377 | 376 | 1592 | 95/133 (71.4%) | 63.2–78.4% | 95 vs 90 / 133 | 12 / 7 | 0 |
+| Winner | 1572 | 1559 | 409 | 115/144 (79.9%) | 72.6–85.6% | 63 vs 64 / 88 | 3 / 4 | 0 |
+| Spread · certified | 102 | 102 | 1866 | 24/36 (66.7%) | 50.3–79.8% | 24 vs 19 / 36 | 10 / 5 | 2 |
+| Spread · best observed | 374 | 374 | 1594 | 76/128 (59.4%) | 50.7–67.5% | 76 vs 85 / 128 | 24 / 33 | 14 |
+| Total · certified | 71 | 71 | 1897 | 14/23 (60.9%) | 40.8–77.8% | 14 vs 11 / 23 | 5 / 2 | 3 |
+| Total · best observed | 377 | 377 | 1591 | 95/134 (70.9%) | 62.7–77.9% | 95 vs 90 / 134 | 12 / 7 | 0 |
 
 ## Validation with broader coverage
 
@@ -20,26 +20,26 @@ All rows below use the same selected contract for that game. The nine registered
 
 | Market | Policy | Matched model correct/graded | Matched 95% Wilson interval | Kalshi on same contracts | Model-only / Kalshi-only | All model grades | All direct / fallback / missing |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Winner | Original score with market fallback | 154/195 (79.0%) | 72.7–84.1% | 155/195 | 3 / 4 | 206/251 (82.1%) | 143 / 108 / 1307 |
-| Winner | Earlier-game score model | 133/195 (68.2%) | 61.4–74.3% | 155/195 | 15 / 37 | 371/496 (74.8%) | 496 / 0 / 1062 |
-| Winner | Shorter Kalshi payout | 155/195 (79.5%) | 73.3–84.6% | 155/195 | 0 / 0 | 155/195 (79.5%) | 195 / 0 / 1363 |
-| Winner | Score and market hybrid | 133/195 (68.2%) | 61.4–74.3% | 155/195 | 15 / 37 | 371/496 (74.8%) | 496 / 0 / 1062 |
-| Spread · certified | Original score with market fallback | 59/100 (59.0%) | 49.2–68.1% | 54/100 | 10 / 5 | 59/100 (59.0%) | 34 / 66 / 0 |
-| Spread · certified | Earlier-game score model | 55/100 (55.0%) | 45.2–64.4% | 54/100 | 24 / 23 | 55/100 (55.0%) | 100 / 0 / 0 |
-| Spread · certified | Shorter Kalshi payout | 54/100 (54.0%) | 44.3–63.4% | 54/100 | 0 / 0 | 54/100 (54.0%) | 100 / 0 / 0 |
-| Spread · certified | Score and market hybrid | 55/100 (55.0%) | 45.2–64.4% | 54/100 | 23 / 22 | 55/100 (55.0%) | 96 / 4 / 0 |
-| Spread · best observed | Original score with market fallback | 239/373 (64.1%) | 59.1–68.8% | 248/373 | 24 / 33 | 239/373 (64.1%) | 127 / 246 / 0 |
-| Spread · best observed | Earlier-game score model | 193/373 (51.7%) | 46.7–56.8% | 248/373 | 54 / 109 | 193/373 (51.7%) | 373 / 0 / 0 |
-| Spread · best observed | Shorter Kalshi payout | 248/373 (66.5%) | 61.6–71.1% | 248/373 | 0 / 0 | 248/373 (66.5%) | 373 / 0 / 0 |
-| Spread · best observed | Score and market hybrid | 199/373 (53.4%) | 48.3–58.4% | 248/373 | 48 / 97 | 199/373 (53.4%) | 341 / 32 / 0 |
-| Total · certified | Original score with market fallback | 43/70 (61.4%) | 49.7–72.0% | 40/70 | 5 / 2 | 43/70 (61.4%) | 22 / 48 / 0 |
-| Total · certified | Earlier-game score model | 34/70 (48.6%) | 37.2–60.0% | 40/70 | 14 / 20 | 34/70 (48.6%) | 70 / 0 / 0 |
-| Total · certified | Shorter Kalshi payout | 40/70 (57.1%) | 45.5–68.1% | 40/70 | 0 / 0 | 40/70 (57.1%) | 70 / 0 / 0 |
-| Total · certified | Score and market hybrid | 36/70 (51.4%) | 40.0–62.8% | 40/70 | 13 / 17 | 36/70 (51.4%) | 56 / 14 / 0 |
-| Total · best observed | Original score with market fallback | 259/376 (68.9%) | 64.0–73.4% | 254/376 | 12 / 7 | 259/376 (68.9%) | 133 / 243 / 0 |
-| Total · best observed | Earlier-game score model | 232/376 (61.7%) | 56.7–66.5% | 254/376 | 43 / 65 | 232/376 (61.7%) | 376 / 0 / 0 |
-| Total · best observed | Shorter Kalshi payout | 254/376 (67.6%) | 62.7–72.1% | 254/376 | 0 / 0 | 254/376 (67.6%) | 376 / 0 / 0 |
-| Total · best observed | Score and market hybrid | 235/376 (62.5%) | 57.5–67.2% | 254/376 | 31 / 50 | 235/376 (62.5%) | 303 / 73 / 0 |
+| Winner | Original score with market fallback | 155/196 (79.1%) | 72.9–84.2% | 156/196 | 3 / 4 | 207/252 (82.1%) | 144 / 108 / 1307 |
+| Winner | Earlier-game score model | 134/196 (68.4%) | 61.6–74.5% | 156/196 | 15 / 37 | 372/497 (74.8%) | 497 / 0 / 1062 |
+| Winner | Shorter Kalshi payout | 156/196 (79.6%) | 73.4–84.6% | 156/196 | 0 / 0 | 156/196 (79.6%) | 196 / 0 / 1363 |
+| Winner | Score and market hybrid | 134/196 (68.4%) | 61.6–74.5% | 156/196 | 15 / 37 | 372/497 (74.8%) | 497 / 0 / 1062 |
+| Spread · certified | Original score with market fallback | 60/102 (58.8%) | 49.1–67.9% | 55/102 | 10 / 5 | 60/102 (58.8%) | 36 / 66 / 0 |
+| Spread · certified | Earlier-game score model | 55/102 (53.9%) | 44.3–63.3% | 55/102 | 24 / 24 | 55/102 (53.9%) | 102 / 0 / 0 |
+| Spread · certified | Shorter Kalshi payout | 55/102 (53.9%) | 44.3–63.3% | 55/102 | 0 / 0 | 55/102 (53.9%) | 102 / 0 / 0 |
+| Spread · certified | Score and market hybrid | 55/102 (53.9%) | 44.3–63.3% | 55/102 | 23 / 23 | 55/102 (53.9%) | 98 / 4 / 0 |
+| Spread · best observed | Original score with market fallback | 239/374 (63.9%) | 58.9–68.6% | 248/374 | 24 / 33 | 239/374 (63.9%) | 128 / 246 / 0 |
+| Spread · best observed | Earlier-game score model | 193/374 (51.6%) | 46.5–56.6% | 248/374 | 54 / 109 | 193/374 (51.6%) | 374 / 0 / 0 |
+| Spread · best observed | Shorter Kalshi payout | 248/374 (66.3%) | 61.4–70.9% | 248/374 | 0 / 0 | 248/374 (66.3%) | 374 / 0 / 0 |
+| Spread · best observed | Score and market hybrid | 199/374 (53.2%) | 48.1–58.2% | 248/374 | 48 / 97 | 199/374 (53.2%) | 342 / 32 / 0 |
+| Total · certified | Original score with market fallback | 43/71 (60.6%) | 48.9–71.1% | 40/71 | 5 / 2 | 43/71 (60.6%) | 23 / 48 / 0 |
+| Total · certified | Earlier-game score model | 34/71 (47.9%) | 36.7–59.3% | 40/71 | 14 / 20 | 34/71 (47.9%) | 71 / 0 / 0 |
+| Total · certified | Shorter Kalshi payout | 40/71 (56.3%) | 44.8–67.3% | 40/71 | 0 / 0 | 40/71 (56.3%) | 71 / 0 / 0 |
+| Total · certified | Score and market hybrid | 36/71 (50.7%) | 39.3–62.0% | 40/71 | 13 / 17 | 36/71 (50.7%) | 57 / 14 / 0 |
+| Total · best observed | Original score with market fallback | 259/377 (68.7%) | 63.9–73.2% | 254/377 | 12 / 7 | 259/377 (68.7%) | 134 / 243 / 0 |
+| Total · best observed | Earlier-game score model | 232/377 (61.5%) | 56.5–66.3% | 254/377 | 43 / 65 | 232/377 (61.5%) | 377 / 0 / 0 |
+| Total · best observed | Shorter Kalshi payout | 254/377 (67.4%) | 62.5–71.9% | 254/377 | 0 / 0 | 254/377 (67.4%) | 377 / 0 / 0 |
+| Total · best observed | Score and market hybrid | 235/377 (62.3%) | 57.3–67.1% | 254/377 | 31 / 50 | 235/377 (62.3%) | 304 / 73 / 0 |
 
 [All policy scores and fixed-denominator goals](validation.csv) · [Matched three-market and common-row comparisons](matched.csv) · [Every policy decision](validation_rows.csv.gz) · [Coverage and missing reasons](coverage.json)
 
@@ -49,14 +49,14 @@ The two additional comparisons retain each league’s fitted residual distributi
 
 | Market | Policy | Matched model correct/graded | Matched 95% Wilson interval | Kalshi on same contracts | All model grades | All direct / fallback / missing | Direct Brier |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Spread · certified | Saved distribution | 23/34 (67.6%) | 50.8–80.9% | 18/34 | 23/34 (67.6%) | 34 / 0 / 66 | 0.233239 |
-| Spread · certified | Saved distribution with market fallback | 59/100 (59.0%) | 49.2–68.1% | 54/100 | 59/100 (59.0%) | 34 / 66 / 0 | 0.233239 |
-| Spread · best observed | Saved distribution | 75/125 (60.0%) | 51.2–68.2% | 83/125 | 75/125 (60.0%) | 125 / 0 / 248 | 0.258447 |
-| Spread · best observed | Saved distribution with market fallback | 240/373 (64.3%) | 59.4–69.0% | 248/373 | 240/373 (64.3%) | 125 / 248 / 0 | 0.258447 |
-| Total · certified | Saved distribution | 12/22 (54.5%) | 34.7–73.1% | 11/22 | 12/22 (54.5%) | 22 / 0 / 48 | 0.242678 |
-| Total · certified | Saved distribution with market fallback | 41/70 (58.6%) | 46.9–69.4% | 40/70 | 41/70 (58.6%) | 22 / 48 / 0 | 0.242678 |
-| Total · best observed | Saved distribution | 88/131 (67.2%) | 58.7–74.6% | 89/131 | 88/131 (67.2%) | 131 / 0 / 245 | 0.203092 |
-| Total · best observed | Saved distribution with market fallback | 253/376 (67.3%) | 62.4–71.8% | 254/376 | 253/376 (67.3%) | 131 / 245 / 0 | 0.203092 |
+| Spread · certified | Saved distribution | 24/36 (66.7%) | 50.3–79.8% | 19/36 | 24/36 (66.7%) | 36 / 0 / 66 | 0.242983 |
+| Spread · certified | Saved distribution with market fallback | 60/102 (58.8%) | 49.1–67.9% | 55/102 | 60/102 (58.8%) | 36 / 66 / 0 | 0.242983 |
+| Spread · best observed | Saved distribution | 75/126 (59.5%) | 50.8–67.7% | 83/126 | 75/126 (59.5%) | 126 / 0 / 248 | 0.261539 |
+| Spread · best observed | Saved distribution with market fallback | 240/374 (64.2%) | 59.2–68.9% | 248/374 | 240/374 (64.2%) | 126 / 248 / 0 | 0.261539 |
+| Total · certified | Saved distribution | 12/23 (52.2%) | 33.0–70.8% | 11/23 | 12/23 (52.2%) | 23 / 0 / 48 | 0.251383 |
+| Total · certified | Saved distribution with market fallback | 41/71 (57.7%) | 46.2–68.5% | 40/71 | 41/71 (57.7%) | 23 / 48 / 0 | 0.251383 |
+| Total · best observed | Saved distribution | 88/132 (66.7%) | 58.3–74.1% | 89/132 | 88/132 (66.7%) | 132 / 0 / 245 | 0.204909 |
+| Total · best observed | Saved distribution with market fallback | 253/377 (67.1%) | 62.2–71.7% | 254/377 | 253/377 (67.1%) | 132 / 245 / 0 | 0.204909 |
 
 ## Pacific game boards
 
@@ -67,3 +67,7 @@ Next scheduled T−15 is Tue Dec 8, 2:45 PM Pacific for Loyola Maryland at Georg
 [Eight-day board and original issue clocks](week.csv) · [Full fixture ledger](fixtures.csv.gz) · [Native contract examples](target_examples.json) · [Historical validation](https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/ncaa/v15/research) · [Both competitions](https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/ncaa/v15/current)
 
 [Five reviewed policies for each market](reviewed-top-five.csv) · [Issued selections, decision times and missing inputs](reviewed-board.csv) · [Every reviewed grade](reviewed-grades.csv.gz)
+
+## Full season and registered validation
+
+[Weekly choices and their preceding training weeks](season-weekly-elections.csv) · [Listed games with and without an admissible price](season-market-counts.csv) · [Direct and fallback scores by model family](season-family-leaders.csv) · [Every final with scores, model picks, controls and listing IDs](season-game-comparisons.csv.gz) · [Outright forecast replays for all completed games](season-outright-all.csv.gz) · [Season model leaders](closest-season-leaders.csv) · [One game per market, all finals](closest-season-fixtures.csv.gz) · [All same-contract challenger scorecards](closest-season-scorecards.csv.gz) · [Every Kalshi game](season-all-kalshi-games.csv.gz) · [Calendar date receipts](official-calendar-audit.csv) · [All fixtures and listings](season-fixtures.csv.gz) · [Every exchange event](season-kalshi-events.csv.gz) · [Unmatched events](season-unmatched-events.csv.gz) · [Market evidence](season-market-evidence.csv.gz) · [Registered scorecards](validated_research.csv) · [Receiver tests through 187](registered_187.csv) · [All matched contracts and missing inputs](validation-populations.csv.gz) · [Every excluded game](validation-missing.csv.gz) · [Coverage by population](validation-populations.json) · [Recovered provider evidence](recovered_provider_ledger.csv.gz) · [Repricing before new requests](first-repricing.json)
