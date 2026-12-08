@@ -1,0 +1,30 @@
+{
+  "adversarial_calls_unchanged": 924,
+  "checked_scorecards": 132,
+  "checked_weekly_freezes": 78,
+  "fixture_scores_perturbed": 14,
+  "independent_new_issues_graded": 0,
+  "individually_checked_decisions": 12716,
+  "reconciled_weekly_count_rows": 1716,
+  "registered_recipes": 11,
+  "schedule_panels": 2,
+  "score_head_fits": 30,
+  "scores_mutated_week": 13,
+  "ungraded": [
+    {
+      "game_id": "2026_05_NYG_WAS",
+      "market": "winner",
+      "reason": "tied ungraded",
+      "status": "tied ungraded"
+    }
+  ],
+  "unique_contracts": 578,
+  "weekly_counts_sha256": "74a2eb3fca4f9c9d57918a50a84d0e7def813bb565ce7868b4dc443774413318",
+  "years_held": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ]
+}
