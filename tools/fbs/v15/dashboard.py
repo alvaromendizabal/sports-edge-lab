@@ -1,6 +1,8 @@
 """Build the public FBS landing pages from the verified public board."""
 import csv
+import gzip
 import hashlib
+import io
 import json
 import re
 from datetime import datetime, timedelta
@@ -64,7 +66,100 @@ def production_source(board, current):
         digest = {"bytes": len(body), "sha256": hashlib.sha256(body).hexdigest()}
         if digest != pointer["files"][name]:
             raise ValueError(f"Owner export failed verification: {name}")
-    return edition, {"manifest_sha256": manifest, "source_as_of_utc": pointer["as_of_utc"]}
+    return edition, {"manifest_sha256": manifest, "source_as_of_utc": pointer["as_of_utc"],
+                     "files": pointer["files"], "board_members": pointer.get("board_members", {})}
+
+
+def verified_member(folder, manifest, name):
+    expected = manifest.get("files", {}).get(name)
+    if expected is None:
+        return None
+    body = (folder / name).read_bytes()
+    if expected != {"bytes": len(body), "sha256": hashlib.sha256(body).hexdigest()}:
+        raise ValueError(f"Incorrect published FBS member {name}")
+    return body
+
+
+def owner_scorecards(folder, receipt):
+    def read(name):
+        body = verified_member(folder, receipt, name)
+        if body is None and name in receipt.get("board_members", {}) and (CURRENT / name).is_file():
+            candidate = (CURRENT / name).read_bytes()
+            ref = receipt["board_members"][name]
+            if len(candidate) == ref["bytes"] and hashlib.sha256(candidate).hexdigest() == ref["sha256"]:
+                body = candidate
+        return json.loads(body) if body is not None else None
+
+    fields = ("market", "proof", "evidence_level", "graded", "matched", "completed", "fixed_matched",
+              "best_complete_matched_correct", "kalshi", "best_correct")
+    cards = [{key: row[key] for key in fields} for row in read("held-season-scorecard.json") or []]
+    exact = read("v173-exact-winner-scorecard.json")
+    extensions = {}
+    scope = read("v173-scope.json") or {}
+    if scope.get("applies_to_current_inputs"):
+        for key, name in (("winner", "v173-winner-extension-readback.json"), ("ncaa", "v173-ncaa-readback.json")):
+            result = read(name) or {}
+            if result.get("status") == "current":
+                extensions[key] = result
+    return {"scorecards": cards, "exact_winner_control": exact, "registered_extensions": extensions}
+
+
+def scorecard_table(data):
+    rows = ["| Market | Price evidence | Fixed model on matched | Highest on matched | Kalshi on matched | Missing of all finals |",
+            "|---|---|---:|---:|---:|---:|"]
+    exact = data.get("exact_winner_control")
+    if exact and exact["completed"] == data["complete"] and exact.get("saved_card_population_current"):
+        n = exact["graded"]
+        best = exact["best_observed_correct"]
+        for panel in data["registered_extensions"].get("winner", {}).get("panels", []):
+            if (panel["graded"], panel["matched"], panel["kalshi_correct"]) == (n, n, exact["kalshi_correct"]):
+                best = max(best, panel["best_correct"])
+        rows.append(f'| Winner | Verified exact T−15 | {exact["fixed_correct"]}/{n} | {best}/{n} | {exact["kalshi_correct"]}/{n} | {exact["missing"]} |')
+    for card in sorted(data["scorecards"], key=lambda r: r["evidence_level"] != "certified"):
+        n = card["matched"]
+        rows.append(f'| {card["market"].title()} | {card["proof"]} | {card["fixed_matched"]}/{n} | '
+                    f'{card["best_complete_matched_correct"]}/{n} | {card["kalshi"]}/{n} | {card["completed"] - n} |')
+    return rows
+
+
+def display_pick(pick):
+    if not pick["pick"]:
+        return pick.get("reason") or "No verified issue"
+    text = pick["pick"] + " " + pct(pick["model_probability"])
+    for label, field in (("quoted", "quote_utc"), ("issued", "issued_utc")):
+        if pick.get(field):
+            text += f" · {label} {instant(pick[field]):%b %d %H:%M:%S %Z}"
+    return text
+
+
+def fixture_target(row, kind, prefix, combined=False):
+    legacy = [row[prefix + suffix] for suffix in ("_status", "_fixed_pick", "_fixed_correct", "_control_correct")]
+    key = kind + "_combined_"
+    if not combined or row["status"] != "completed" or key + "ticker" not in row:
+        return legacy
+    ticker, side, result, control = [row[key + field] for field in ("ticker", "fixed_side", "result", "control_side")]
+    if not ticker:
+        return ["unresolved", "", "", ""]
+    def grade(call):
+        return str(call == result) if call in ("YES", "NO") and result in ("YES", "NO") else ""
+    # The signed team/line from an older book is valid only for the same contract and call.
+    label = side + " · " + ticker if side else ""
+    if (ticker == row.get(prefix + "_ticker") and grade(side) and legacy[2] == grade(side) and legacy[1]):
+        label = legacy[1]
+    return ["selected", label, grade(side), grade(control)]
+
+
+def exact_fixture_target(row, companion):
+    if row["status"] != "completed":
+        return [row["winner_status"], "", "", ""]
+    if not companion or companion["source"] not in ("original", "opposing"):
+        return ["unresolved", "", "", ""]
+    if (companion["original_ticker"] != row["winner_ticker"]
+            or instant(companion["cutoff_utc"]) != instant(row["cutoff_utc"])
+            or instant(companion["quote_utc"]) != instant(row["cutoff_utc"])
+            or companion["control_correct"] not in ("0","1")):
+        raise ValueError("Exact winner contract or quote clock differs from the fixture")
+    return ["selected", row["winner_fixed_pick"], row["winner_fixed_correct"], str(companion["control_correct"] == "1")]
 
 
 def load_board():
@@ -73,6 +168,24 @@ def load_board():
     headlines = rows(source_dir / "validation-headlines.csv")
     coverage = rows(source_dir / "coverage.csv")
     verified = receipt["source_as_of_utc"]
+    scorecards = owner_scorecards(source_dir, receipt)
+    exact = scorecards.get("exact_winner_control") or {}
+    companion_rows = {}
+    member = "winner-companion-rows.csv.gz"
+    signature = exact.get("source_rows_sha256")
+    if signature and exact.get("saved_card_population_current"):
+        # Some immutable editions contain only summaries. The current mirror can
+        # supply the row file when its digest matches the exact scorecard.
+        path = source_dir / member
+        if not path.is_file():
+            path = CURRENT / member
+        if path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == signature:
+            with gzip.open(path, "rt", newline="") as stream:
+                for row in csv.DictReader(stream):
+                    if row["competition"] == "FBS" and str(row["season"]) == str(exact["season"]):
+                        if row["game_id"] in companion_rows:
+                            raise ValueError("Duplicate exact winner fixture")
+                        companion_rows[row["game_id"]] = row
     anchor = instant(verified).date()
     by_game = {}
     games = []
@@ -82,14 +195,17 @@ def load_board():
             raise ValueError(f"Duplicate fixture {gid}")
         start = row["scheduled_start_utc"]
         date = instant(start).date().isoformat() if start else row["date_pt"]
-        selections = []
-        for prefix in ("winner", "spread_certified", "total_certified", "spread_observed", "total_observed"):
-            status = row[prefix + "_status"]
-            pick = row[prefix + "_fixed_pick"]
-            correct = row[prefix + "_fixed_correct"]
-            selections.append([status, pick, correct, row[prefix + "_control_correct"]])
+        selections = [fixture_target(row, prefix.split("_")[0], prefix, prefix in ("winner", "spread_observed", "total_observed"))
+                      for prefix in ("winner", "spread_certified", "total_certified", "spread_observed", "total_observed")]
+        if companion_rows:
+            selections.append(exact_fixture_target(row, companion_rows.get(gid)))
         games.append([date, row["away"], row["home"], row["status"], row["round"], row["away_score"], row["home_score"], selections])
         by_game[gid] = (row, date)
+    if companion_rows:
+        selected = [g[7][5] for g in games if g[3] == "completed" and g[7][5][0] == "selected"]
+        if (len(selected), sum(t[2] == "True" for t in selected), sum(t[3] == "True" for t in selected)) != (
+                exact["graded"], exact["fixed_correct"], exact["kalshi_correct"]):
+            raise ValueError("Exact winner fixture grades differ from the owner scorecard")
     season_labels = {str(r["season"]) for r in season}
     if len(season_labels) != 1:
         raise ValueError("Mixed fixture seasons")
@@ -131,8 +247,37 @@ def load_board():
             if source.name == "all-upcoming.csv":
                 issue = {**issue, "model_probability": issue["probability"], "issue_category": issue["status"]}
             issues[key] = latest_issue(issues.get(key), issue)
-    if issues:
-        anchor = max(anchor, max(instant(i["issued_utc"]).date() for i in issues.values()))
+    # The subscription export carries a disposition for every fixture-market.
+    # Its current row can also retire a previous issue after a verified closure.
+    provider_body = verified_member(source_dir, receipt, "kalshi-provider-pregame.csv")
+    if provider_body is not None:
+        for row in csv.DictReader(io.StringIO(provider_body.decode("utf-8-sig"))):
+            key = (row["game_id"], row["kind"])
+            if key[0] not in by_game:
+                continue
+            fixture = by_game[key[0]][0]
+            if row["kickoff_utc"] != fixture["scheduled_start_utc"]:
+                if not row["kickoff_utc"] or not fixture["scheduled_start_utc"] or instant(row["kickoff_utc"]) != instant(fixture["scheduled_start_utc"]):
+                    continue
+            if fixture["status"] != "upcoming":
+                continue
+            # A newer subscription issue can arrive between a production commit
+            # and its next refresh. Keep its original quote and issue clocks.
+            prior = issues.get(key, {})
+            if (prior.get("source") == "The Odds API / Kalshi" and prior.get("issued_utc")
+                    and instant(prior["issued_utc"]) > instant(row["checked_utc"])):
+                continue
+            update = {**row, "model_probability": row["probability"],
+                      "issue_category": row["source"] or row["provider_current_status"]}
+            if (prior.get("pick") and prior.get("ticker") == row["ticker"]
+                    and prior.get("issued_utc") and row["issued_utc"]
+                    and instant(prior["issued_utc"]) == instant(row["issued_utc"])
+                    and prior["pick"] == row["pick"]):
+                update = {**prior, **update}
+            issues[key] = update
+    issued_dates = [instant(i["issued_utc"]).date() for i in issues.values() if i.get("issued_utc")]
+    if issued_dates:
+        anchor = max(anchor, max(issued_dates))
     anchor = max(anchor, datetime.now(PACIFIC).date())
     end = anchor + timedelta(days=7)
     week = []
@@ -141,7 +286,7 @@ def load_board():
         picks = []
         for market in MARKETS:
             issue = issues.get((gid,market),{})
-            keys = "pick model_probability issue_category quote_utc issued_utc ticker challenger_pick challenger_probability".split()
+            keys = "pick model_probability issue_category quote_utc issued_utc ticker challenger_pick challenger_probability reason".split()
             picks.append({k:issue.get(k,"") for k in keys})
         week.append({"id":gid,"date":date,"away":g["away"],"home":g["home"],"cutoff":g["cutoff_utc"],"kickoff":g["scheduled_start_utc"],"status":g["status"],"picks":picks})
     study_dir = BOARD / "research/v160"
@@ -187,30 +332,40 @@ def load_board():
                              "report":path.parent.relative_to(BOARD).as_posix()+"/README.md"}
             break
 
-    return {"production_path":source_dir.relative_to(BOARD).as_posix(),"qualification":qualification,"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
+    return {**scorecards, "production_path":source_dir.relative_to(BOARD).as_posix(),"qualification":qualification,"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
 
 
 def block(data,prefix):
     lines=["<!-- FBS_V15_VALIDATION -->", f'## FBS football · {data["year"]} season validation', "",
            f'[Latest verified owner export]({prefix}owner-runs/README.md) · [Rolling pregame board]({prefix}forward/week.md)', "",
-           f'As of {instant(data["verified"]):%B %d, %I:%M %p %Z}, the owner has {data["complete"]} completed games, {data["future"]} scheduled games with named teams and {data["open"]} open postseason slots.',"",
-           "| Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |",
-           "|---|---:|---:|---:|---:|"]
-    for m in data["metrics"]:
-        if m["evidence_level"]=="observed":continue
-        lines.append(f'| {m["kind"].title()} | {count_pct(m["correct"],m["graded"])} | {count_pct(m["matched_model_correct"],m["matched_n"])} | {count_pct(m["matched_market_correct"],m["matched_n"])} | {m["unresolved"]} |')
-    lines+=["","Spreads and totals use the certified T−15 pair with the highest lower gross payout. Season records above use retrospective cutoff-valid predictions.", "",
-            f'**Picks · {data["start"]} through {data["end"]}, Pacific**', ""]
+           f'As of {instant(data["verified"]):%B %d, %I:%M %p %Z}, the owner has {data["complete"]} completed games, {data["future"]} scheduled games with named teams and {data["open"]} open postseason slots.',""]
+    if data.get("scorecards"):
+        lines.extend(scorecard_table(data))
+        lines.extend(["", "Each comparison grades the same games and contracts. Highest scores use retrospective 2026 selection. Independent evidence has yet to establish a best model."])
+        winner = next((card for card in data["scorecards"] if card["market"] == "winner"), None)
+        if winner:
+            lines.extend(["", f'Across all graded outright outcomes the highest record was {winner["best_correct"]}/{winner["graded"]}.'])
+        for panel in data["registered_extensions"].get("winner", {}).get("panels", []):
+            lines.extend(["", f'The preseason winner rule scored {panel["prior_selected"]}/{panel["graded"]}, the weekly rule scored {panel["weekly"]}/{panel["graded"]}, and Kalshi scored {panel["kalshi_correct"]}/{panel["matched"]}.'])
+    else:
+        lines.extend(["| Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |",
+                      "|---|---:|---:|---:|---:|"])
+        for m in data["metrics"]:
+            if m["evidence_level"] == "observed":
+                continue
+            lines.append(f'| {m["kind"].title()} | {count_pct(m["correct"],m["graded"])} | {count_pct(m["matched_model_correct"],m["matched_n"])} | {count_pct(m["matched_market_correct"],m["matched_n"])} | {m["unresolved"]} |')
+        lines.extend(["", "Spreads and totals use the certified T−15 pair with the highest lower gross payout."])
+    lines.extend(["", f'**Picks · {data["start"]} through {data["end"]}, Pacific**', ""])
     if all(g["date"]!=data["start"] for g in data["week"]):
         lines += [f'No FBS-involved game is scheduled for {data["start"]}.', ""]
     if data["week"]:
         lines+=["| Game | T−15 Pacific | Winner | Spread | Total | Issue |","|---|---|---|---|---|---|"]
     for g in data["week"]:
-        picks=[p["pick"]+" "+pct(p["model_probability"]) if p["pick"] else "Pending" for p in g["picks"]]
-        category=", ".join(dict.fromkeys(p["issue_category"].replace("_"," ") for p in g["picks"] if p["issue_category"]))
+        picks=[display_pick(p) for p in g["picks"]]
+        category=", ".join(dict.fromkeys(p["issue_category"].replace("_"," ") for p in g["picks"] if p["issue_category"] and p["pick"]))
         deadline = instant(g["cutoff"]).strftime("%b %d, %I:%M %p %Z") if g["cutoff"] else "Time pending"
         lines.append(f'| {g["away"] or "TBD"} vs {g["home"] or "TBD"} | {deadline} | '+" | ".join(picks)+" | "+(category or "Pending")+" |")
-    if any("best_matched_low" in m for m in data["metrics"]):
+    if not data.get("scorecards") and any("best_matched_low" in m for m in data["metrics"]):
         lines += ["", "**Highest comparable 2026 validation scores**. Rankings used 2026 outcomes.", "",
                   "| Market | Correct / graded | Matched model / Kalshi | Matched games |",
                   "|---|---:|---:|---:|"]
