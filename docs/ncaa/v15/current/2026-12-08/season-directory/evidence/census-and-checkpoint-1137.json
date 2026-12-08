@@ -41,8 +41,8 @@
     "observed_historical_provider_quotes": 5121
   },
   "release_sources": {
-    "official_row_clocks": "evidence/official-date-receipts-1132.csv. The 16 latest archived week-date receipts and the individually dated earlier archived pages for the rest supply all publicly reproducible hash witnesses.",
-    "native_row_clocks": "The signed owner imports at 19:20 and 19:21 UTC supply the underlying record-specific observation times. The 19:37 independent six-series census confirms the same category counts.",
+    "official_row_clocks": "All 392 original date receipts from the 11:31\u201311:34 Pacific full sweep are available in full-season-pages-1131.csv. Full normalized observations are in full-season-official-1131.csv.gz.",
+    "native_row_clocks": "All six 11:37 Pacific event-series receipts and precise observation times are in catalog-update-1131.json. Original signed 11:20 and 11:21 data remain in catalog-update-1121.json.",
     "quoted_issue": "2026-12-08T19:32:57.057894Z",
     "quoted_issue_commit": "b76f60ea4468cfef7d29b0928450f616408d7ab2",
     "native_return_commits": {

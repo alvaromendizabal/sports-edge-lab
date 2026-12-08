@@ -1,0 +1,85 @@
+[
+  {
+    "publisher_source": "louisville",
+    "source_url": "https://gocards.com/news/2026/11/26/womens-basketball-no-3-cardinals-return-home-to-host-akron",
+    "final_url": "https://gocards.com/news/2026/11/26/womens-basketball-no-3-cardinals-return-home-to-host-akron",
+    "source_sha256": "b3e2d4004684fa96c2424516601cd73900e17bb36c1a94be89126d269e2ffb17",
+    "source_bytes": 536263,
+    "fetched_utc": "2026-12-08T20:02:29.767006+00:00",
+    "http_date": "Tue, 08 Dec 2026 20:02:29 GMT",
+    "origin_published_date": "2026-11-26",
+    "scheduled_utc": "2026-11-27T17:00:00Z"
+  },
+  {
+    "publisher_source": "akron",
+    "source_url": "https://gozips.com/news/2026/11/26/womens-basketball-zips-hit-the-road-to-play-no-3-louisville-on-black-friday",
+    "final_url": "https://gozips.com/news/2026/11/26/womens-basketball-zips-hit-the-road-to-play-no-3-louisville-on-black-friday",
+    "source_sha256": "50d33f20b9e649f5c21f8a6e63c731881da9dbeba2b9af736de236f7ea43b8ca",
+    "source_bytes": 388368,
+    "fetched_utc": "2026-12-08T20:02:28.447917+00:00",
+    "http_date": "Tue, 08 Dec 2026 20:02:28 GMT",
+    "origin_published_date": "2026-11-26",
+    "scheduled_utc": "2026-11-27T17:00:00Z"
+  },
+  {
+    "publisher_source": "arizona-pregame",
+    "source_url": "https://arizonawildcats.com/news/2026/11/1/womens-basketball-arizona-opens-2026-27-season-against-stanford-in-las-vegas",
+    "final_url": "https://arizonawildcats.com/gameday/womens-basketball-vs-stanford/wbball/2905/",
+    "source_sha256": "0386ef2b5997d18e4020ca15d09b3407d6b3c3bea3717248c61c2ec85ff669b3",
+    "source_bytes": 186974,
+    "fetched_utc": "2026-12-08T20:02:36.192194+00:00",
+    "http_date": "Tue, 08 Dec 2026 20:02:35 GMT",
+    "origin_published_date": "2026-11-01",
+    "scheduled_utc": "2026-11-02T18:30:00Z"
+  },
+  {
+    "publisher_source": "arizona-archive",
+    "source_url": "https://arizonawildcats.com/archives?path=wbball",
+    "final_url": "https://arizonawildcats.com/archives?path=wbball",
+    "source_sha256": "abddb2909928bcdf01a615963dd950fcffce3e0680a96f2af8e2bf03a90b91d9",
+    "source_bytes": 685511,
+    "fetched_utc": "2026-12-08T20:02:28.351950+00:00",
+    "http_date": "Tue, 08 Dec 2026 20:02:27 GMT",
+    "origin_published_date": "2026-11-01",
+    "scheduled_utc": "2026-11-02T18:30:00Z"
+  },
+  {
+    "publisher_source": "arizona-game-notes",
+    "source_url": "https://arizonawildcats.com/documents/download/2026/11/1/AZWBB_G1_STAN.pdf",
+    "final_url": "https://arizonawildcats.com/documents/download/2026/11/1/AZWBB_G1_STAN.pdf",
+    "source_sha256": "5a52de8f8562656e1547201c272cabd6b741772a14ea2211815286fe607ea41e",
+    "source_bytes": 4601082,
+    "fetched_utc": "2026-12-08T20:02:28.905651+00:00",
+    "http_date": "Tue, 08 Dec 2026 20:02:27 GMT",
+    "origin_published_date": "2026-11-01",
+    "scheduled_utc": "2026-11-02T18:30:00Z"
+  },
+  {
+    "game_id": "ncaam:ncaa:contest:6650819",
+    "publisher": "duquesne",
+    "article_url": "https://goduquesne.com/news/2026/11/23/mens-basketball-duquesne-wraps-sunshine-slam-vs-hpu",
+    "resolved_url": "https://goduquesne.com/news/2026/11/23/mens-basketball-duquesne-wraps-sunshine-slam-vs-hpu",
+    "source_http_date": "Tue, 08 Dec 2026 19:59:51 GMT",
+    "received_utc": "2026-12-08T19:59:52.547602+00:00",
+    "source_bytes": 976099,
+    "source_sha256": "0cd608b3446657bc048efae21dc35be8acf4d93167a0c08fab35ac5cfdfa9fd1",
+    "publication_date": "2026-11-23",
+    "local_tip": "7:30 p.m. Eastern",
+    "tip_utc": "2026-11-25T00:30:00Z",
+    "disposition": "Two dated school previews disagree. No dated superseding schedule in these sources."
+  },
+  {
+    "game_id": "ncaam:ncaa:contest:6650819",
+    "publisher": "high-point",
+    "article_url": "https://highpointpanthers.com/news/2026/11/23/mens-basketball-high-point-travels-south-for-sunshine-slam-in-daytona-beach.aspx",
+    "resolved_url": "https://highpointpanthers.com/news/2026/11/23/mens-basketball-high-point-travels-south-for-sunshine-slam-in-daytona-beach.aspx",
+    "source_http_date": "Tue, 08 Dec 2026 19:59:53 GMT",
+    "received_utc": "2026-12-08T19:59:54.580100+00:00",
+    "source_bytes": 589223,
+    "source_sha256": "72ec629a107b2129f3ddf8b60b8ee3990a86049da686d3de1a177e54e5fc3a9f",
+    "publication_date": "2026-11-23",
+    "local_tip": "8:15 p.m. Eastern",
+    "tip_utc": "2026-11-25T01:15:00Z",
+    "disposition": "Two dated school previews disagree. No dated superseding schedule in these sources."
+  }
+]
