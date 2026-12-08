@@ -1,0 +1,12 @@
+{
+  "held_rows": 16184,
+  "new_base_model_fits": 0,
+  "outputs": {
+    "team-residual-freezes.csv": "703ab21e0689ca7e9d188234354f7e64a64ea9887dc8d8e2080b39483c45fba5",
+    "team-residual-held.csv.gz": "873cbc75893542473d42768c46c4b93a2f3b84bd5fc7ff26230d8aed16565f78",
+    "team-residual-scores.csv": "b91799534d3d2446c0c42efc736766fb43533f0c18be1615304a53158c267cec"
+  },
+  "registration": "2f46e8becfc8fe6de8b96c01831bdb07b01296c5",
+  "scorecards": 168,
+  "weekly_freezes": 39
+}
