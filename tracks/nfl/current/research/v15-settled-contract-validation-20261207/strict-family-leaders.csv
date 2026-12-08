@@ -37,3 +37,24 @@ season,market,population,comparison,classification,correct,graded,matched_kalshi
 2026,total,exact native certified,"Separate-team totals, 5 pseudo-games",registered primary,82,175,89,0.4685714285714286,41,0,False,separate-team totals scorecards
 2026,total,exact native certified,"Separate-team totals, 2 pseudo-games",registered sensitivity,83,175,89,0.4742857142857143,40,0,False,separate-team totals scorecards
 2026,total,exact native certified,"Separate-team totals, 10 pseudo-games",registered sensitivity,83,175,89,0.4742857142857143,40,0,False,separate-team totals scorecards
+2026,winner,observed,Same-game signed-margin transfer / Other market,registered retrospective receiving policy,130,191,129,0.6806283,4,0,False,../v15-cross-market-margin-20261207/validation.csv
+2026,winner,observed,Same-game signed-margin transfer / Equal blend,registered retrospective receiving policy,130,191,129,0.6806283,4,0,False,../v15-cross-market-margin-20261207/validation.csv
+2026,spread,observed,Same-game signed-margin transfer / Other market,registered retrospective receiving policy,107,192,99,0.5572917,28,0,False,../v15-cross-market-margin-20261207/validation.csv
+2026,spread,observed,Same-game signed-margin transfer / Equal blend,registered retrospective receiving policy,106,192,99,0.5520833,29,0,False,../v15-cross-market-margin-20261207/validation.csv
+2026,spread,certified,Same-game signed-margin transfer / Other market,registered retrospective receiving policy,97,178,91,0.5449438,28,0,False,../v15-cross-market-margin-20261207/validation.csv
+2026,spread,certified,Same-game signed-margin transfer / Equal blend,registered retrospective receiving policy,95,178,91,0.5337079,30,0,False,../v15-cross-market-margin-20261207/validation.csv
+2026,winner,observed,NBA paired score errors / all paired score errors,registered retrospective receiving policy,115,191,129,0.6020942408376964,19,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,winner,observed,NBA paired score errors / 160 comparable score errors,registered retrospective receiving policy,117,191,129,0.612565445026178,17,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,winner,observed,NBA paired score errors / comparable errors with half Kalshi,registered retrospective receiving policy,126,191,129,0.6596858638743456,8,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,spread,observed,NBA paired score errors / all paired score errors,registered retrospective receiving policy,90,192,99,0.46875,45,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,spread,observed,NBA paired score errors / 160 comparable score errors,registered retrospective receiving policy,90,192,99,0.46875,45,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,spread,observed,NBA paired score errors / comparable errors with half Kalshi,registered retrospective receiving policy,92,192,99,0.4791666666666667,43,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,spread,certified,NBA paired score errors / all paired score errors,registered retrospective receiving policy,86,178,91,0.48314606741573035,39,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,spread,certified,NBA paired score errors / 160 comparable score errors,registered retrospective receiving policy,86,178,91,0.48314606741573035,39,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,spread,certified,NBA paired score errors / comparable errors with half Kalshi,registered retrospective receiving policy,88,178,91,0.4943820224719101,37,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,total,observed,NBA paired score errors / all paired score errors,registered retrospective receiving policy,86,192,101,0.4479166666666667,49,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,total,observed,NBA paired score errors / 160 comparable score errors,registered retrospective receiving policy,86,192,101,0.4479166666666667,49,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,total,observed,NBA paired score errors / comparable errors with half Kalshi,registered retrospective receiving policy,83,192,101,0.4322916666666667,52,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,total,certified,NBA paired score errors / all paired score errors,registered retrospective receiving policy,80,175,89,0.45714285714285713,43,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,total,certified,NBA paired score errors / 160 comparable score errors,registered retrospective receiving policy,80,175,89,0.45714285714285713,43,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
+2026,total,certified,NBA paired score errors / comparable errors with half Kalshi,registered retrospective receiving policy,77,175,89,0.44,46,0,False,../v15-nba-score-residuals-20261207/scorecards.csv
