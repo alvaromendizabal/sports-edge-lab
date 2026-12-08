@@ -1,7 +1,7 @@
 {
-  "verified_utc": "2026-12-08T19:34:52.401958+00:00",
-  "capture_sha256": "716e9f04919cc87a0d6666fcff53a1dba4dce384e2bd2a1f2766a4395e4f8316",
-  "week_csv_sha256": "212b63af2f73847d10267a0f14c130c4dbca5e1cd90245981b1405dd019adff1",
+  "verified_utc": "2026-12-08T20:30:05.744094+00:00",
+  "capture_sha256": "01d0df13f0f6f8c001c8c12690e6ff59be5f64bdb1326bd0262933d4329ab76a",
+  "week_csv_sha256": "4cddda35ad7d1c408e1cb0e8112d5f1176385586e6a31327259b5d9b50403b3a",
   "retained_prior_issues": 17,
   "current_same_ticker_quotes_repriced": 28,
   "weekly_fixtures": 15,
@@ -12,7 +12,7 @@
   "checked_all_ranked_pairs": true,
   "quote_and_issue_clocks_checked": true,
   "original_score_and_challenger_files_unchanged": true,
-  "archived_event_404": 64,
+  "archived_event_404": 58,
   "paid_requests": 80,
-  "paid_credits": 70
+  "paid_credits": 75
 }
