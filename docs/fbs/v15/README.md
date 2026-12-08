@@ -1,6 +1,14 @@
+## December 7 FBS validation and pregame picks
+
+The season board covers all 949 fixtures and postseason slots. On the best observed contract, the highest held-game model results are 704/901 winners, 483/899 spreads and 478/900 totals. On identical matched games those models called 678/874 winners, 483/899 spreads and 478/900 totals. Kalshi called 677/874, 460/899 and 446/900 respectively. The qualified exact-time subsets comprise 658 spreads and 606 totals.
+
+The V169 study added 252 scorecards from dated football plays and rosters and earlier-settled cross-sport comparisons. The feature rule selected on 2025 results raised the fixed model’s total from 426/900 to 440/900. The new proof narrows the fixed model's highest possible exact-target season score to 495/901 spreads and 487/901 totals.
+
+[V169 validation and proof](research/v169-validation/README.md) · [Every missing matched game](research/v168-provider-validation/missing-matched-games.csv) · [December 7–14 picks with both quote and issue times](forward/pregame-20261208T020905Z-kalshi/README.md) · [Production run receipts](owner-runs/README.md)
+
 ## V168 validation on The Odds API’s Kalshi prices
 
-The December 7 research edition includes 901 completed games, 41 named upcoming games and seven postseason slots awaiting opponents. Combining the subscription observations with saved native prices yielded 874 matched winners, 899 spreads and 900 totals. The proven market-wide exact-T−15 populations remain 658 spreads and 606 totals. V168 qualified on the FBS Space. V167 is the most recent completed main run.
+The December 7 research edition includes 901 completed games, 41 named upcoming games and seven postseason slots awaiting opponents. Combining the subscription observations with saved native prices yielded 874 matched winners, 899 spreads and 900 totals. The proven market-wide exact-T−15 populations remain 658 spreads and 606 totals. V168 finished all 21 production substages on December 7 at 5:44 p.m. Pacific.
 
 [Compare fixed, best-observed and proven-target scorecards](research/v168-provider-validation/README.md) · [Every missing matched game](research/v168-provider-validation/missing-matched-games.csv) · [Historical methods and cross-sport tests](research/v168-provider-validation/historical-methods.md) · [December 7–14 picks and issue times](forward/pregame-20261208T010302Z-kalshi/README.md) · [Executable verification and 21-substage progress](research/v168-provider-validation/qualification.json)
 
@@ -94,4 +102,4 @@ The fixed model, weekly earlier-settled selection, highest observed 2026 validat
 
 [All 41 named fixtures with native and DraftKings picks, quoted and issued December 7 at 4:02 p.m. Pacific](forward/pregame-20261208T000239Z/README.md)
 
-[Latest Kalshi subscription check, all upcoming markets and fixture-level picks](forward/pregame-20261208T010302Z-kalshi/README.md)
+[December 7 subscription edition at 5:03 p.m. Pacific](forward/pregame-20261208T010302Z-kalshi/README.md)
