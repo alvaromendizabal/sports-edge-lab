@@ -1,0 +1,21 @@
+{
+  "recovered_source_sha256": "19232c31e7d35cc34f412cdf65329227893855a3372d0d9cbd1ce3acf7b4a865",
+  "capsule_digests": {
+    "data/projection-input.json.gz": "6f7a4be8b36afba6adceb5dcce03858b277b50d56023bfc6254c9dac3653444c",
+    "data/n231-heldout.zip": "ea22ecefce6d858c66cc7f29432f44ac0b7b69925599f459c34b1ede16d5841f",
+    "data/frozen-original-pmfs.json.gz": "19232c31e7d35cc34f412cdf65329227893855a3372d0d9cbd1ce3acf7b4a865",
+    "data/void-source.json": "550ea4d491f82cc91175a8fedabe8c1c63be82ea594b8d0e711ee12e2ee72555"
+  },
+  "base_model_fits": 0,
+  "model_matrices_perfectly_reproduced": 2,
+  "prior_source_issue_per_game": false,
+  "source_evaluation": "Retrospective same-fit test matrix, separately issued 13-game PMF clocks attached",
+  "all_games": 193,
+  "matched_by_market": {
+    "winner": 192,
+    "spread": 193,
+    "total": 193
+  },
+  "near_half_probability_count": 0,
+  "new_held_policy_issues": 0
+}
