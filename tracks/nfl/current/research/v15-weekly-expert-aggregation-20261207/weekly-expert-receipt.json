@@ -1,0 +1,30 @@
+{
+  "registration": "4da0063d0227c1e266c344974df6f701b26b151f",
+  "archived_opinions_sha256": "243b58c9488a42b342875b1cf8abde8c73d5d4b7c7d399a4f2838fdd0f7c904b",
+  "market_sources": {
+    "winner": {
+      "registered_settings": 320,
+      "sources_including_control": 17,
+      "held": 192
+    },
+    "spread": {
+      "registered_settings": 400,
+      "sources_including_control": 21,
+      "held": 193
+    },
+    "total": {
+      "registered_settings": 160,
+      "sources_including_control": 9,
+      "held": 193
+    }
+  },
+  "scorecards": 54,
+  "weekly_freezes": 351,
+  "contract_calls": 5202,
+  "outputs": {
+    "weekly-expert-scores.csv": "d81c05e9948b361526ebe1c1b1c1144f85b7423f7a991eece4441099cc2bc609",
+    "weekly-expert-freezes.csv": "bd4dd84ef3f8441c2df0b74b3c1559f2b367bee50f5c38d327d358063bcd3c5d",
+    "weekly-expert-held.csv": "a95f2e60be65226e0a8af23ce1b71cf58ac81c96d93401d9ccbd2ea17839716f"
+  },
+  "exposure": "2026 held weekly; hypothesis selection exposed; no original prospective issue"
+}
