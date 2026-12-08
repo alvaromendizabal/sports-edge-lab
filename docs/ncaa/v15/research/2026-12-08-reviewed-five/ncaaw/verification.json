@@ -1,0 +1,81 @@
+{
+  "league": "ncaaw",
+  "run": "20261208T212157878713Z",
+  "frozen_game_markets": 5901,
+  "held_grades": 1279,
+  "checked_base_cards": 41237,
+  "checked_priced_committee_cards": 1471,
+  "checked_additional_policies": 42,
+  "independent_live_route_recount": {
+    "winner": {
+      "match": 322
+    },
+    "spread": {
+      "match": 438
+    },
+    "total": {
+      "match": 519
+    }
+  },
+  "top_five_direction_vectors": {
+    "winner": [
+      "23eede8da27b056650e4997ba96e4eef7a0151db2376555230ac05b9fda1b611",
+      "8a136f4fa7ce871c3b1b9a403bc813670f8259201a6710b075fe3487ca56c909",
+      "5cd0ce9bfbbb16f2a45a069c7d114b6fa22a0313810012391c6b456e2ecbc8a3",
+      "d5cfa944984e61b2ada9835f23194b1bdeb79c422b691812efdcff25152ab6a8",
+      "bb3d574a8ae524627ca40ddd2c1dc51f836ac7f363b40896fb1d682e57a6024d"
+    ],
+    "spread": [
+      "977bf252a3b36f7e5abd294953fc5ad7993ee334ec13eb0972231c5f959f99d7",
+      "60b5159e0fc65fd0db0b33e6f6fa4f092847911be565968399cc7324b3ada151",
+      "dab8bff3a7802661417d8702ed25e11946c191ab4ccd87b4c21e846c2e833b98",
+      "7727ef156d56f53fd2e57c1b47948964485f2f3b81323f7aa2e7b879213f1fbb",
+      "0d1eadff208b1ce04a6facadaccf838f4b7fe98928cbcb9496bfee198ea68ab0"
+    ],
+    "total": [
+      "c69923a976adfdd73accf3760c89d1f326020e162152e0ae2b2d494228259812",
+      "ecfe822ad6aef6185bdf59744d1941207e634484f4d944d5a453382cbd3159e5",
+      "cbcc53920f055cf36f4fd75f8e1e49da8075eb1d5de17dd0553aba3ed0d1a039",
+      "9a93c057ba3725c96b1c73c6a8c9a2272bd85c87bb8ea8e7b34930a02a91b253",
+      "a2ff7ae591d93b20b2c579ebfac84d3a5e37d6a524a543f75072ad4c7a6aa9f6"
+    ]
+  },
+  "ranked_policy_id": {
+    "winner": {
+      "checked_base": 14403,
+      "committee_settings": 513,
+      "transfer213": 9,
+      "transfer215": 5,
+      "exact_rank_one_agreement": true,
+      "graded": 322,
+      "tied_base_at_lead": 56
+    },
+    "spread": {
+      "checked_base": 13501,
+      "committee_settings": 482,
+      "transfer213": 9,
+      "transfer215": 5,
+      "exact_rank_one_agreement": true,
+      "graded": 438,
+      "tied_base_at_lead": 5
+    },
+    "total": {
+      "checked_base": 13333,
+      "committee_settings": 476,
+      "transfer213": 9,
+      "transfer215": 5,
+      "exact_rank_one_agreement": true,
+      "graded": 519,
+      "tied_base_at_lead": 2
+    }
+  },
+  "timely_original_score_pairs": 176,
+  "mean_absolute_errors": {
+    "absolute_home_error": 9.76626,
+    "absolute_away_error": 9.11174,
+    "absolute_margin_error": 14.38941,
+    "absolute_total_error": 11.8074
+  },
+  "prospective_issues": 70,
+  "changed_existing_sides": 11
+}
