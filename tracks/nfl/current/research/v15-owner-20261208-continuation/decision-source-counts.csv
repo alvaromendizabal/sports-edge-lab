@@ -1,0 +1,38 @@
+population,market,policy_role,actual_input,graded,correct,control_correct
+certified,spread,reviewed,Alternate-price curve with market,43,26,24
+certified,spread,reviewed,Direct archived forecast,135,82,67
+certified,spread,weekly,Alternate-price curve with market,14,9,9
+certified,spread,weekly,Direct archived forecast,89,51,45
+certified,spread,weekly,Fixed Kalshi,71,33,33
+certified,spread,weekly,Weekly probability stack,4,3,4
+certified,total,reviewed,Fixed Kalshi,27,14,14
+certified,total,reviewed,Weekly probability stack,148,87,75
+certified,total,weekly,Fixed Kalshi,27,14,14
+certified,total,weekly,Weekly probability stack,148,87,75
+certified,winner,reviewed,Team residual adjustment,191,138,129
+certified,winner,weekly,Team residual adjustment,191,137,129
+exact,spread,reviewed,Alternate-price curve with market,48,30,28
+exact,spread,reviewed,Direct archived forecast,144,85,71
+exact,spread,weekly,Alternate-price curve with market,14,9,9
+exact,spread,weekly,Direct archived forecast,93,51,46
+exact,spread,weekly,Fixed Kalshi,81,40,40
+exact,spread,weekly,Weekly probability stack,4,3,4
+exact,total,reviewed,Fixed Kalshi,32,17,17
+exact,total,reviewed,Weekly probability stack,160,94,84
+exact,total,weekly,Fixed Kalshi,32,17,17
+exact,total,weekly,Weekly probability stack,160,94,84
+exact,winner,reviewed,Team residual adjustment,191,138,129
+exact,winner,weekly,Team residual adjustment,191,137,129
+observed,spread,reviewed,Alternate-price curve with market,48,30,28
+observed,spread,reviewed,Direct archived forecast,144,85,71
+observed,spread,reviewed,Fixed Kalshi,1,1,1
+observed,spread,weekly,Alternate-price curve with market,14,9,9
+observed,spread,weekly,Direct archived forecast,93,51,46
+observed,spread,weekly,Fixed Kalshi,82,41,41
+observed,spread,weekly,Weekly probability stack,4,3,4
+observed,total,reviewed,Fixed Kalshi,32,17,17
+observed,total,reviewed,Weekly probability stack,161,95,84
+observed,total,weekly,Fixed Kalshi,32,17,17
+observed,total,weekly,Weekly probability stack,161,95,84
+observed,winner,reviewed,Team residual adjustment,192,139,130
+observed,winner,weekly,Team residual adjustment,192,138,130

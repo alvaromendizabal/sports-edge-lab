@@ -1,0 +1,10 @@
+market,population,graded,weekly_correct,reviewed_correct,control_correct
+spread,Certified,178,96,108,91
+spread,Exact,192,103,115,99
+spread,Observed,193,104,116,100
+total,Certified,175,101,101,89
+total,Exact,192,111,111,101
+total,Observed,193,112,112,101
+winner,Certified,191,137,138,129
+winner,Exact,191,137,138,129
+winner,Observed,192,138,139,130
