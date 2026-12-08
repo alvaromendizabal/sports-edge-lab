@@ -1,0 +1,17 @@
+league,market,evidence,family,policy,correct,graded,kalshi_correct,model_only,kalshi_only,direct,direct_correct,fallback,fallback_correct,missing,shortfall_to_70,weekly_best_correct,weekly_best_family
+ncaam,winner,verified,confidence,best_reviewed__market/0.7/b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea,591,818,586,8,3,33,26,785,565,1196,0,586,confidence
+ncaam,winner,provider_observed,confidence,best_reviewed__market/0.8/b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea,932,1251,924,10,2,61,53,1190,879,763,0,924,confidence
+ncaam,spread,certified,confidence,best_reviewed__curve/0.55/7c56f436d539a4793e4719f7aba7a7c31a666718d2fcd89d64b9a3f2736b085b,113,198,100,23,10,165,102,33,11,1816,26,103,points
+ncaam,spread,observed,confidence,best_reviewed__stack16/0.7/33e1196f1dbeb2c2daf90a413815c41b0a91512c4ce8a41b94c7194fa80b07d4,687,1189,671,113,97,951,552,238,135,825,146,671,points
+ncaam,spread,provider_observed,confidence,best_reviewed__market/0.525/33e1196f1dbeb2c2daf90a413815c41b0a91512c4ce8a41b94c7194fa80b07d4,628,1128,620,12,4,41,30,1087,598,886,162,616,points
+ncaam,total,certified,confidence,best_reviewed__curve/0.505/paired 467503c89046d74a811c738ec7387c1b0ad148ba0a4918f997bf497b0a56ec9d 12cce764d542470d1b654c51c8203614c990c57b59cbca4dc4d1ee5c74123af2,104,189,99,8,3,187,103,2,1,1825,29,101,points
+ncaam,total,observed,confidence,best_reviewed__market/0.505/6c8a36e68df2abbef9ac296bede158f6ef8ede54eb45aa17e63b25218cbccd63,688,1206,680,8,0,16,13,1190,675,808,157,678,confidence
+ncaam,total,provider_observed,team,best_reviewed__28/24/1,717,1359,710,84,77,1209,648,150,69,655,235,708,team
+ncaaw,winner,verified,confidence,best_reviewed__market/0.6/3f2d0599cab5b631ed6ab91f9a94485d60148783f6fd27e2cc3aa44e9ea02ddd,160,196,156,4,0,9,6,187,154,1767,0,156,team
+ncaaw,winner,provider_observed,confidence,best_reviewed__market/0.55/188d18d322a08271fab9130f1133d6516a20c236e8fdeca83203b63562451f3b,156,180,154,2,0,2,2,178,154,1783,0,154,team
+ncaaw,spread,certified,confidence,best_reviewed__market/0.6/50493d3d45e76b5d974b529815f627e63fce294f5ddddb6e054adb9a2e6551b4,59,102,55,7,3,19,13,83,46,1861,13,55,points
+ncaaw,spread,observed,confidence,best_reviewed__market/0.55/50493d3d45e76b5d974b529815f627e63fce294f5ddddb6e054adb9a2e6551b4,251,374,248,8,5,24,15,350,236,1589,11,249,points
+ncaaw,spread,provider_observed,confidence,best_reviewed__market/0.55/1d8191a5b2c8941857cc1ba2b05e085d23f591a862592e64d30b1d0178b5478f,93,153,90,5,2,16,9,137,84,1810,15,90,points
+ncaaw,total,certified,team,best_reviewed__0/2/1,44,71,40,13,9,41,23,30,21,1892,6,40,confidence
+ncaaw,total,observed,confidence,best_reviewed__market/0.6/085ea4b70dc493ddea03a1fead414970cce5dd75379ce5f33146f7f44eb1a17a,259,377,254,7,2,33,24,344,235,1586,5,255,points
+ncaaw,total,provider_observed,team,best_reviewed__28/24/2,154,263,147,11,4,215,126,48,28,1700,31,152,team

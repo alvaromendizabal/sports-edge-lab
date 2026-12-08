@@ -1,6 +1,6 @@
 {
   "announced": 6087,
-  "as_of": "2026-12-08T05:41:12.253505Z",
+  "as_of": "2026-12-08T06:30:09.709941Z",
   "census": {
     "completed": 2014,
     "upcoming": 4073
@@ -23,7 +23,7 @@
       "winner": 37
     },
     "fresh_quote_range_utc": [
-      "2026-12-08T05:36:17Z"
+      "2026-12-08T06:29:11Z"
     ],
     "matched_current_games": 43,
     "missing_current_or_prior_price": {
@@ -32,18 +32,25 @@
       "winner": 212
     },
     "new_finals": [],
+    "numeric_payouts_with_original_issue": 208,
+    "older_signed_numeric_payouts_recovered": {
+      "spread": 17,
+      "total": 17,
+      "winner": 14
+    },
     "prior_prices_kept": {
       "spread": 1,
       "winner": 50
     },
     "provider_graded_counts": {
-      "spread": 1133,
-      "total": 1380,
-      "winner": 1250
+      "spread": 1137,
+      "total": 1385,
+      "winner": 1255
     },
-    "provider_selected": 3763,
-    "provider_specific_gaps": 2279,
+    "provider_selected": 3777,
+    "provider_specific_gaps": 2265,
     "quote_credits": 190,
+    "recovered_provider_contracts": 14,
     "requests": {
       "bulk": 1,
       "catalog": 1,
@@ -51,18 +58,18 @@
     },
     "restored_owner_issues": 109,
     "sha256": {
-      "fixtures.csv.gz": "a1678ad6bed83e34b629e044bdaceaeca166a6091677b20c0ffde72835a811ed",
-      "following-week.csv": "c3fcbb5c1f8486fa0524a109350154ab736aba9606f74338d3080594fb885495",
-      "week.csv": "da0aa335daf1b8f5671e01076a1ddd4c6a4f9182386e64dba353bec159f7b84b"
+      "fixtures.csv.gz": "d1776161c84ea6520da34f4863c2a37c78699f06fe1ce7ec25952030057a50ca",
+      "following-week.csv": "6f16168cb385180f6cc6e5a716017d9c7cbda42fed8bca693782546173df5c5b",
+      "week.csv": "a12142eccbe061fd7d68ca5b101618064eb03ee643acc65b315c4f46d1f4df94"
     },
     "side_or_line_changed": {
-      "spread": 0,
-      "total": 1,
+      "spread": 2,
+      "total": 0,
       "winner": 0
     },
-    "signed_members": 4549,
-    "source_owner": "20261208T053311708984Z",
-    "source_owner_archive_sha256": "18055a9209c58be02ec849716aa8e837a8d07e7b0067d9812c6b0c76f20e959d",
+    "signed_members": 4659,
+    "source_owner": "20261208T062524495438Z",
+    "source_owner_archive_sha256": "10ae66bb2d15190c759dc4dec68599aaa635871ed85b49ac716274fd25c5d364",
     "unbound_events": [],
     "upcoming": 299,
     "upcoming_counts": {
@@ -92,9 +99,9 @@
     }
   },
   "league": "ncaam",
-  "owner_run_id": "20261208T053311708984Z",
-  "source_owner_archive_sha256": "18055a9209c58be02ec849716aa8e837a8d07e7b0067d9812c6b0c76f20e959d",
-  "source_receipts_sha256": "8a59231cd96d04442d133f10a4dbb8b3ba6500c0d3a6eb6ae11eca89a4df5969",
+  "owner_run_id": "20261208T062524495438Z",
+  "source_owner_archive_sha256": "10ae66bb2d15190c759dc4dec68599aaa635871ed85b49ac716274fd25c5d364",
+  "source_receipts_sha256": "31956e9980ff357d71a63caf5cc8b189110a144c27e372574224802fa1700c07",
   "status": {
     "completed": 20,
     "upcoming": 299

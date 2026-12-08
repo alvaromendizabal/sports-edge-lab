@@ -1,0 +1,16 @@
+[
+  {
+    "division": "ncaam",
+    "scorecards": 32,
+    "decisions": 29352,
+    "freezes": 180,
+    "decisions_sha256": "090a24ac0a7df06c380b74107374b09d9689e3bec0a9b5363a9f07c8f8efc96c"
+  },
+  {
+    "division": "ncaaw",
+    "scorecards": 32,
+    "decisions": 6864,
+    "freezes": 184,
+    "decisions_sha256": "56c3d2d0219cfb5f14b432a8b1350fbc366c7b8e30c941269618de4c7c254aa6"
+  }
+]

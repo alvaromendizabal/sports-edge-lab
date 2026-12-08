@@ -62,7 +62,7 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 
 The December 7 validation includes **340/340 completed games**. On the 338 exact T−15 games with matched two-sided prices, the earlier-season choices scored 225 winners, 161 observed spreads and 193 observed totals. Kalshi scored 225, 184 and 193 on those contracts. The highest same-season results were 233, 195 and 202 respectively. On market-wide proven lines the same-season highs were 155/259 spreads and 74/126 totals, against Kalshi’s 148/259 and 72/126. [Matched scorecards and earlier-season selections](docs/nba/v15/README.md)
 
-The 9:40 p.m. Pacific board covers **45/45 games and 135/135 market slots**. It has six new selections, 18 prior selections, 12 pre-tip originals for completed games and 99 specific missing inputs. The six new quotes are from 05:40:14 UTC and the model issued them at 05:40:39 UTC on December 8. [All games and missing inputs](docs/nba/v15/2026-12-07/full-eight-day-slate.csv) · [Archived board and original clocks](docs/nba/v15/2026-12-07/pregame-history/0540z-odds-api/README.md)
+The 10:23 p.m. Pacific edition on December 7 covers **45/45 games and 135/135 market slots**. It has six new selections, 18 prior selections, 12 original pregame selections for completed games, and 99 specific missing inputs. The six quotes were timestamped 06:22:32 UTC and issued at 06:23:00 UTC on December 8. [Newest published board](docs/nba/v15/owner-runs/current-board.md) · [All games and missing inputs](docs/nba/v15/2026-12-07/full-eight-day-slate.csv) · [10:23 p.m. edition and original clocks](docs/nba/v15/2026-12-07/pregame-history/0623z-odds-api/README.md)
 <!-- /NBA_V15_CURRENT -->
 
 

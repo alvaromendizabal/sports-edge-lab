@@ -1,0 +1,73 @@
+{
+  "registration_commit": "c3bab9790be36ac3813370e2de25af3f8c170590",
+  "checked_register_commit": "22ddfc4155d1124cf2fefff0019e392183c46a83",
+  "checked_register_entries": 132,
+  "checked_register_blob": "b76076c6e5eec668b18b1eeebfb2e58a2864cc25",
+  "signed_source_native_sha256": "1d274a99f5edf6c501e86fd10d02abf21b131a58e01b88ad57f5facee46b1ceb",
+  "divisions": {
+    "ncaam": {
+      "signed_checkpoint": "20261208T062524495438Z",
+      "signed_archive_sha256": "10ae66bb2d15190c759dc4dec68599aaa635871ed85b49ac716274fd25c5d364",
+      "historical_provider_observed_excluded_from_native_fit": {
+        "regular": {
+          "winner": 112,
+          "spread": 102,
+          "total": 110
+        },
+        "tournament": {
+          "winner": 39,
+          "spread": 35,
+          "total": 41
+        }
+      },
+      "native_eligible": {
+        "winner": 1,
+        "spread": 1,
+        "total": 1
+      },
+      "verified_final_count": 2014,
+      "source_sha256": {
+        "validation_rows.csv.gz": "90a24719754bc36dc4d684f013301ac0131356686b031e6f6f2a6115b42799d7",
+        "provider-targets.csv": "9e48c4d4df6409d0bdeffe4980a4a542e2b8ed5bf6c8d649929b889872abf1dc",
+        "validation-rows.csv.gz": "b84253ee7738b24fec979124eedfb363ddf194be194f690d1f998983a0d205f9"
+      }
+    },
+    "ncaaw": {
+      "signed_checkpoint": "20261208T062455897707Z",
+      "signed_archive_sha256": "eec2e53ca7e0bcc008130479661ba97d1d256168074fb8b53a26ffb5117f4b99",
+      "historical_provider_observed_excluded_from_native_fit": {
+        "regular": {
+          "winner": 19
+        },
+        "tournament": {
+          "winner": 54,
+          "spread": 36,
+          "total": 64
+        }
+      },
+      "native_eligible": {
+        "winner": 1,
+        "spread": 1,
+        "total": 1
+      },
+      "verified_final_count": 1963,
+      "source_sha256": {
+        "validation_rows.csv.gz": "48ee2c9d4228c5ecf9c7363ae7e5069aec2cad9acd2f3efddf82983f5335a362",
+        "provider-targets.csv": "ba0421b68945a739c75a240fd1107f9c68dfb9e9e7b07bbaee46451f9021985d",
+        "validation-rows.csv.gz": "a7e6eaa9c87b1397c30e8ef51179d6c50d4d51264df1f47cd344b6ac1f8f966b"
+      }
+    }
+  },
+  "scorecards": 16,
+  "held_paired_rows": 9054,
+  "missing_fixture_market_evidence_rows": 22762,
+  "new_base_refits": 0,
+  "prospective_decisions": 0,
+  "proven_best": null,
+  "published_sha256": {
+    "missing.csv.gz": "08b0a891c5c51b0ab5a6c92ac5a7269ff0da2bbc1a055b25188f69b62c0b04e0",
+    "held-decisions.csv.gz": "adda93379c884fd4f917cc4d6b8efa1a2c75b558b7d40c1e2709e67d24091aa8",
+    "scorecards.csv": "cc6b0577aaff4ad7116a5264d1f87d511875fcaa05cf5ec1f86c3747387289c1",
+    "historical-selector.csv": "01fa3f94ce977de9fb4be6ba2b9eafeab432bef26a4936864c79f264f0218f10"
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "registration": "4c7aefccfc2eb72f93defd722764a4e869ad3191",
+  "production_owner_manifest_sha256": "745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e",
+  "saved_score_law_sha256": "e7b4906873df58feceee4150cc9741b92ed56554b1873e237f7893953962ca4f",
+  "completed": 901,
+  "policy": "ridge2020_local160",
+  "archived_decisions_checked": {
+    "native_winner": 901,
+    "subscription_winner": 765,
+    "native_spread": 658,
+    "native_total": 606,
+    "subscription_total": 765,
+    "subscription_spread": 630
+  },
+  "native_original_vs_common_schedule_vintage": [
+    {
+      "game_id": "401856784",
+      "away": "Prairie View A&M",
+      "home": "Baylor",
+      "kind": "winner",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401856784",
+      "away": "Prairie View A&M",
+      "home": "Baylor",
+      "kind": "spread",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401856784",
+      "away": "Prairie View A&M",
+      "home": "Baylor",
+      "kind": "total",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401856788",
+      "away": "Iowa State",
+      "home": "Iowa",
+      "kind": "winner",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401856788",
+      "away": "Iowa State",
+      "home": "Iowa",
+      "kind": "spread",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401856788",
+      "away": "Iowa State",
+      "home": "Iowa",
+      "kind": "total",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401858502",
+      "away": "Wisconsin",
+      "home": "Iowa",
+      "kind": "winner",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401858502",
+      "away": "Wisconsin",
+      "home": "Iowa",
+      "kind": "spread",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401858502",
+      "away": "Wisconsin",
+      "home": "Iowa",
+      "kind": "total",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401858536",
+      "away": "Nebraska",
+      "home": "Iowa",
+      "kind": "winner",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401858536",
+      "away": "Nebraska",
+      "home": "Iowa",
+      "kind": "spread",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401858536",
+      "away": "Nebraska",
+      "home": "Iowa",
+      "kind": "total",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401864513",
+      "away": "San Jos\u00e9 State",
+      "home": "Hawai'i",
+      "kind": "winner",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401864513",
+      "away": "San Jos\u00e9 State",
+      "home": "Hawai'i",
+      "kind": "spread",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401864513",
+      "away": "San Jos\u00e9 State",
+      "home": "Hawai'i",
+      "kind": "total",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401864578",
+      "away": "New Mexico State",
+      "home": "Hawai'i",
+      "kind": "winner",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401864578",
+      "away": "New Mexico State",
+      "home": "Hawai'i",
+      "kind": "spread",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": true,
+      "correct_delta": 1
+    },
+    {
+      "game_id": "401864578",
+      "away": "New Mexico State",
+      "home": "Hawai'i",
+      "kind": "total",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401869546",
+      "away": "Louisiana Tech",
+      "home": "Georgia Southern",
+      "kind": "winner",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": true,
+      "correct_delta": 1
+    },
+    {
+      "game_id": "401869546",
+      "away": "Louisiana Tech",
+      "home": "Georgia Southern",
+      "kind": "spread",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401869546",
+      "away": "Louisiana Tech",
+      "home": "Georgia Southern",
+      "kind": "total",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401874049",
+      "away": "North Dakota State",
+      "home": "New Mexico",
+      "kind": "winner",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401874049",
+      "away": "North Dakota State",
+      "home": "New Mexico",
+      "kind": "spread",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": false,
+      "correct_delta": 0
+    },
+    {
+      "game_id": "401874049",
+      "away": "North Dakota State",
+      "home": "New Mexico",
+      "kind": "total",
+      "strict_has_law": false,
+      "archived_method": "direct",
+      "side_changed": true,
+      "correct_delta": -1
+    }
+  ],
+  "panels": {
+    "winner": {
+      "all": {
+        "graded": 707,
+        "native_fixed": 502,
+        "native_kalshi": 522,
+        "provider_fixed": 502,
+        "provider_kalshi": 521,
+        "direct": 702,
+        "fallback": 5,
+        "changed_winning_side": 0,
+        "changed_model_side": 0,
+        "changed_control_side": 5,
+        "native_fixed_only": 37,
+        "native_kalshi_only": 57,
+        "provider_fixed_only": 37,
+        "provider_kalshi_only": 56,
+        "median_absolute_line_change": null
+      },
+      "equivalent outright settlement on different order books": {
+        "graded": 707,
+        "native_fixed": 502,
+        "native_kalshi": 522,
+        "provider_fixed": 502,
+        "provider_kalshi": 521,
+        "direct": 702,
+        "fallback": 5,
+        "changed_winning_side": 0,
+        "changed_model_side": 0,
+        "changed_control_side": 5,
+        "native_fixed_only": 37,
+        "native_kalshi_only": 57,
+        "provider_fixed_only": 37,
+        "provider_kalshi_only": 56,
+        "median_absolute_line_change": null
+      }
+    },
+    "spread": {
+      "all": {
+        "graded": 451,
+        "native_fixed": 229,
+        "native_kalshi": 228,
+        "provider_fixed": 228,
+        "provider_kalshi": 234,
+        "direct": 446,
+        "fallback": 5,
+        "changed_winning_side": 0,
+        "changed_model_side": 1,
+        "changed_control_side": 28,
+        "native_fixed_only": 119,
+        "native_kalshi_only": 118,
+        "provider_fixed_only": 114,
+        "provider_kalshi_only": 120,
+        "median_absolute_line_change": 0.0
+      },
+      "different strike": {
+        "graded": 18,
+        "native_fixed": 11,
+        "native_kalshi": 10,
+        "provider_fixed": 10,
+        "provider_kalshi": 9,
+        "direct": 18,
+        "fallback": 0,
+        "changed_winning_side": 0,
+        "changed_model_side": 1,
+        "changed_control_side": 17,
+        "native_fixed_only": 5,
+        "native_kalshi_only": 4,
+        "provider_fixed_only": 5,
+        "provider_kalshi_only": 4,
+        "median_absolute_line_change": 1.0
+      },
+      "identical native contract": {
+        "graded": 433,
+        "native_fixed": 218,
+        "native_kalshi": 218,
+        "provider_fixed": 218,
+        "provider_kalshi": 225,
+        "direct": 428,
+        "fallback": 5,
+        "changed_winning_side": 0,
+        "changed_model_side": 0,
+        "changed_control_side": 11,
+        "native_fixed_only": 114,
+        "native_kalshi_only": 114,
+        "provider_fixed_only": 109,
+        "provider_kalshi_only": 116,
+        "median_absolute_line_change": 0.0
+      }
+    },
+    "total": {
+      "all": {
+        "graded": 517,
+        "native_fixed": 241,
+        "native_kalshi": 265,
+        "provider_fixed": 241,
+        "provider_kalshi": 263,
+        "direct": 511,
+        "fallback": 6,
+        "changed_winning_side": 0,
+        "changed_model_side": 0,
+        "changed_control_side": 42,
+        "native_fixed_only": 108,
+        "native_kalshi_only": 132,
+        "provider_fixed_only": 108,
+        "provider_kalshi_only": 130,
+        "median_absolute_line_change": 0.0
+      },
+      "different strike": {
+        "graded": 20,
+        "native_fixed": 10,
+        "native_kalshi": 10,
+        "provider_fixed": 10,
+        "provider_kalshi": 11,
+        "direct": 20,
+        "fallback": 0,
+        "changed_winning_side": 0,
+        "changed_model_side": 0,
+        "changed_control_side": 17,
+        "native_fixed_only": 5,
+        "native_kalshi_only": 5,
+        "provider_fixed_only": 5,
+        "provider_kalshi_only": 6,
+        "median_absolute_line_change": 1.0
+      },
+      "identical native contract": {
+        "graded": 497,
+        "native_fixed": 231,
+        "native_kalshi": 255,
+        "provider_fixed": 231,
+        "provider_kalshi": 252,
+        "direct": 491,
+        "fallback": 6,
+        "changed_winning_side": 0,
+        "changed_model_side": 0,
+        "changed_control_side": 25,
+        "native_fixed_only": 103,
+        "native_kalshi_only": 127,
+        "provider_fixed_only": 103,
+        "provider_kalshi_only": 124,
+        "median_absolute_line_change": 0.0
+      }
+    }
+  }
+}

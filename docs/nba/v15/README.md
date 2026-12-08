@@ -4,7 +4,7 @@
 
 ## December 7–14 Pacific
 
-The eight-day schedule contains **45 games and 135 winner, spread and total slots**. The 9:40 p.m. December 7 edition has six fresh selections, 18 earlier published selections, 12 frozen pregame originals from completed games, and 99 specific missing inputs. [All games, clocks and missing inputs](2026-12-07/full-eight-day-slate.csv) · [9:40 p.m. edition](2026-12-07/pregame-history/0540z-odds-api/README.md)
+The 10:23 p.m. Pacific edition on December 7 covers **45 games and 135 winner, spread and total slots**. It includes six current picks, 18 earlier published selections, 12 frozen selections from completed games and 99 specific missing inputs. [Newest issued board and clocks](owner-runs/current-board.md) · [All 135 slots](2026-12-07/full-eight-day-slate.csv) · [10:23 p.m. edition](2026-12-07/pregame-history/0623z-odds-api/README.md)
 
 ## Completed 2026–27 games
 

@@ -1,0 +1,21 @@
+{
+  "manifest_sha256": "745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e",
+  "registration_commit": "fc07312cbc8de86a521dc0048b2f70b5b4751481",
+  "expanded_decisions_recounted": 1282752,
+  "scorecards_recounted": 1572,
+  "matched_official_scores": 816,
+  "archived_legacy_cards_checked": 8079,
+  "distinct_games": 816,
+  "original_games": 780,
+  "complementary_games": 36,
+  "missing_games": 85,
+  "kalshi_correct": 620,
+  "model_correct": 623,
+  "fixed_prior_selection_correct": 616,
+  "files": {
+    "v173-winner-extension-decisions.zip": "612d8b064eef56d298787309d8a1ef5485e9590da0d80313725d4c02429de66d",
+    "v173-winner-extension-registration.json": "fb6d0592e3e7789f2aeab728f5121f8a89b8a90dff938698a9194a208582ccba",
+    "v173-winner-extension-scorecards.csv": "1964dcf6943e3551496d5ecd9cc9bb78b66998130f8bfee0fb1f087f31b5becf",
+    "v173-winner-extension.json": "6087134fb80f17975662c2bdb1b32884e8795cf68a1b06c254bd53af0790fc19"
+  }
+}

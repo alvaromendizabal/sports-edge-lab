@@ -1,0 +1,145 @@
+season,panel,kind,source,policy,correct,graded,kalshi_correct,direct,archived,fallback,model_only,kalshi_only,wilson95_low,wilson95_high
+2025,native certified or established,spread,literal,archived_vote_else_half_neighbors,118,237,125,156,0,81,5,12,0.434778,0.56107
+2025,native certified or established,spread,literal,archived_vote_else_half_tail,125,237,125,0,0,237,0,0,0.463935,0.590042
+2025,native certified or established,spread,literal,half_neighbors,118,237,125,156,0,81,5,12,0.434778,0.56107
+2025,native certified or established,spread,literal,half_tail,125,237,125,0,0,237,0,0,0.463935,0.590042
+2025,native certified or established,spread,literal,neighbors_only,119,237,125,157,0,80,16,22,0.43893,0.565222
+2025,native certified or established,spread,literal,tail_only,125,237,125,0,0,237,0,0,0.463935,0.590042
+2025,native certified or established,spread,official_binary,archived_vote_else_half_tail,118,237,125,156,0,81,30,37,0.434778,0.56107
+2025,native certified or established,spread,official_binary,half_tail,118,237,125,156,0,81,30,37,0.434778,0.56107
+2025,native certified or established,spread,official_binary,tail_only,118,237,125,156,0,81,34,41,0.434778,0.56107
+2025,native certified or established,total,literal,archived_vote_else_half_neighbors,116,215,120,141,0,74,6,10,0.4728,0.604882
+2025,native certified or established,total,literal,archived_vote_else_half_tail,120,215,120,0,0,215,0,0,0.491315,0.622923
+2025,native certified or established,total,literal,half_neighbors,116,215,120,141,0,74,6,10,0.4728,0.604882
+2025,native certified or established,total,literal,half_tail,120,215,120,0,0,215,0,0,0.491315,0.622923
+2025,native certified or established,total,literal,neighbors_only,120,215,120,140,0,75,14,14,0.491315,0.622923
+2025,native certified or established,total,literal,tail_only,120,215,120,0,0,215,0,0,0.491315,0.622923
+2025,native certified or established,total,official_binary,archived_vote_else_half_tail,113,215,120,144,0,71,29,36,0.458973,0.591292
+2025,native certified or established,total,official_binary,half_tail,113,215,120,144,0,71,29,36,0.458973,0.591292
+2025,native certified or established,total,official_binary,tail_only,114,215,120,144,0,71,32,38,0.463576,0.595828
+2025,native certified or established,winner,literal,archived_vote_else_half_neighbors,371,505,371,134,0,371,0,0,0.694479,0.771285
+2025,native certified or established,winner,literal,archived_vote_else_half_tail,371,505,371,0,0,505,0,0,0.694479,0.771285
+2025,native certified or established,winner,literal,half_neighbors,371,505,371,134,0,371,0,0,0.694479,0.771285
+2025,native certified or established,winner,literal,half_tail,371,505,371,0,0,505,0,0,0.694479,0.771285
+2025,native certified or established,winner,literal,neighbors_only,372,505,371,134,0,371,1,0,0.696535,0.773159
+2025,native certified or established,winner,literal,tail_only,371,505,371,0,0,505,0,0,0.694479,0.771285
+2025,native certified or established,winner,official_binary,archived_vote_else_half_tail,377,505,371,257,0,248,8,2,0.706832,0.782515
+2025,native certified or established,winner,official_binary,half_tail,377,505,371,257,0,248,8,2,0.706832,0.782515
+2025,native certified or established,winner,official_binary,tail_only,357,505,371,257,0,248,27,41,0.665789,0.744948
+2025,native observed,spread,literal,archived_vote_else_half_neighbors,193,391,198,206,0,185,7,12,0.444354,0.542982
+2025,native observed,spread,literal,archived_vote_else_half_tail,198,391,198,0,0,391,0,0,0.457018,0.555646
+2025,native observed,spread,literal,half_neighbors,193,391,198,206,0,185,7,12,0.444354,0.542982
+2025,native observed,spread,literal,half_tail,198,391,198,0,0,391,0,0,0.457018,0.555646
+2025,native observed,spread,literal,neighbors_only,194,391,198,206,0,185,24,28,0.446884,0.545518
+2025,native observed,spread,literal,tail_only,198,391,198,0,0,391,0,0,0.457018,0.555646
+2025,native observed,spread,official_binary,archived_vote_else_half_tail,194,391,198,240,0,151,44,48,0.446884,0.545518
+2025,native observed,spread,official_binary,half_tail,194,391,198,240,0,151,44,48,0.446884,0.545518
+2025,native observed,spread,official_binary,tail_only,193,391,198,239,0,152,50,55,0.444354,0.542982
+2025,native observed,total,literal,archived_vote_else_half_neighbors,197,356,199,180,0,176,8,10,0.501432,0.60417
+2025,native observed,total,literal,archived_vote_else_half_tail,199,356,199,0,0,356,0,0,0.507055,0.609663
+2025,native observed,total,literal,half_neighbors,197,356,199,180,0,176,8,10,0.501432,0.60417
+2025,native observed,total,literal,half_tail,199,356,199,0,0,356,0,0,0.507055,0.609663
+2025,native observed,total,literal,neighbors_only,201,356,199,179,0,177,17,15,0.512685,0.61515
+2025,native observed,total,literal,tail_only,199,356,199,0,0,356,0,0,0.507055,0.609663
+2025,native observed,total,official_binary,archived_vote_else_half_tail,185,356,199,222,0,134,35,49,0.467832,0.571074
+2025,native observed,total,official_binary,half_tail,185,356,199,222,0,134,35,49,0.467832,0.571074
+2025,native observed,total,official_binary,tail_only,183,356,199,222,0,134,42,58,0.462254,0.565536
+2026,latest available including cached native,spread,literal,archived_vote_else_half_neighbors,453,899,460,841,0,58,41,48,0.471263,0.53649
+2026,latest available including cached native,spread,literal,archived_vote_else_half_tail,478,899,460,402,0,497,106,88,0.499018,0.564116
+2026,latest available including cached native,spread,literal,half_neighbors,453,899,460,841,0,58,41,48,0.471263,0.53649
+2026,latest available including cached native,spread,literal,half_tail,478,899,460,402,0,497,106,88,0.499018,0.564116
+2026,latest available including cached native,spread,literal,neighbors_only,440,899,460,839,0,60,76,96,0.45687,0.522085
+2026,latest available including cached native,spread,literal,tail_only,475,899,460,402,0,497,111,96,0.495682,0.560806
+2026,latest available including cached native,spread,official_binary,archived_vote_else_half_tail,444,899,460,729,0,170,161,177,0.461296,0.52652
+2026,latest available including cached native,spread,official_binary,half_tail,444,899,460,729,0,170,161,177,0.461296,0.52652
+2026,latest available including cached native,spread,official_binary,tail_only,440,899,460,729,0,170,171,191,0.45687,0.522085
+2026,latest available including cached native,total,literal,archived_vote_else_half_neighbors,431,900,446,755,0,145,41,56,0.446411,0.511546
+2026,latest available including cached native,total,literal,archived_vote_else_half_tail,424,900,446,402,0,498,76,98,0.438692,0.503776
+2026,latest available including cached native,total,literal,half_neighbors,431,900,446,755,0,145,41,56,0.446411,0.511546
+2026,latest available including cached native,total,literal,half_tail,424,900,446,402,0,498,76,98,0.438692,0.503776
+2026,latest available including cached native,total,literal,neighbors_only,435,900,446,750,0,150,90,101,0.450826,0.515983
+2026,latest available including cached native,total,literal,tail_only,429,900,446,402,0,498,81,98,0.444205,0.509327
+2026,latest available including cached native,total,official_binary,archived_vote_else_half_tail,431,900,446,729,0,171,144,159,0.446411,0.511546
+2026,latest available including cached native,total,official_binary,half_tail,431,900,446,729,0,171,144,159,0.446411,0.511546
+2026,latest available including cached native,total,official_binary,tail_only,429,900,446,729,0,171,164,181,0.444205,0.509327
+2026,latest available including cached native,winner,literal,archived_vote_else_half_neighbors,676,874,677,627,0,247,0,1,0.744542,0.799975
+2026,latest available including cached native,winner,literal,archived_vote_else_half_tail,662,874,677,400,0,474,23,38,0.727933,0.784688
+2026,latest available including cached native,winner,literal,half_neighbors,676,874,677,627,0,247,0,1,0.744542,0.799975
+2026,latest available including cached native,winner,literal,half_tail,662,874,677,400,0,474,23,38,0.727933,0.784688
+2026,latest available including cached native,winner,literal,neighbors_only,673,874,677,627,0,247,1,5,0.740978,0.796704
+2026,latest available including cached native,winner,literal,tail_only,626,874,677,400,0,474,44,95,0.685463,0.745138
+2026,latest available including cached native,winner,official_binary,archived_vote_else_half_tail,668,874,677,722,0,152,22,31,0.735045,0.791246
+2026,latest available including cached native,winner,official_binary,half_tail,668,874,677,722,0,152,22,31,0.735045,0.791246
+2026,latest available including cached native,winner,official_binary,tail_only,617,874,677,722,0,152,57,117,0.674895,0.735202
+2026,native certified or established,spread,literal,archived_vote_else_half_neighbors,323,658,331,633,0,25,33,41,0.452848,0.529021
+2026,native certified or established,spread,literal,archived_vote_else_half_tail,340,658,331,285,0,373,76,67,0.478549,0.554692
+2026,native certified or established,spread,literal,half_neighbors,323,658,331,633,0,25,33,41,0.452848,0.529021
+2026,native certified or established,spread,literal,half_tail,340,658,331,285,0,373,76,67,0.478549,0.554692
+2026,native certified or established,spread,literal,neighbors_only,309,658,331,631,0,27,58,80,0.431759,0.507804
+2026,native certified or established,spread,literal,tail_only,338,658,331,285,0,373,78,71,0.47552,0.551677
+2026,native certified or established,spread,official_binary,archived_vote_else_half_tail,324,658,331,534,0,124,123,130,0.454357,0.530534
+2026,native certified or established,spread,official_binary,half_tail,324,658,331,534,0,124,123,130,0.454357,0.530534
+2026,native certified or established,spread,official_binary,tail_only,325,658,331,534,0,124,131,137,0.455866,0.532046
+2026,native certified or established,total,literal,archived_vote_else_half_neighbors,298,606,300,540,0,66,37,39,0.452123,0.531479
+2026,native certified or established,total,literal,archived_vote_else_half_tail,287,606,300,282,0,324,56,69,0.434135,0.513392
+2026,native certified or established,total,literal,half_neighbors,298,606,300,540,0,66,37,39,0.452123,0.531479
+2026,native certified or established,total,literal,half_tail,287,606,300,282,0,324,56,69,0.434135,0.513392
+2026,native certified or established,total,literal,neighbors_only,303,606,300,539,0,67,77,74,0.460317,0.539683
+2026,native certified or established,total,literal,tail_only,288,606,300,282,0,324,57,69,0.435768,0.515039
+2026,native certified or established,total,official_binary,archived_vote_else_half_tail,280,606,300,500,0,106,98,118,0.422716,0.501855
+2026,native certified or established,total,official_binary,half_tail,280,606,300,500,0,106,98,118,0.422716,0.501855
+2026,native certified or established,total,official_binary,tail_only,279,606,300,500,0,106,108,129,0.421086,0.500205
+2026,native certified or established,winner,literal,archived_vote_else_half_neighbors,590,780,591,598,0,182,0,1,0.725078,0.78523
+2026,native certified or established,winner,literal,archived_vote_else_half_tail,577,780,591,374,0,406,23,37,0.707829,0.769308
+2026,native certified or established,winner,literal,half_neighbors,590,780,591,598,0,182,0,1,0.725078,0.78523
+2026,native certified or established,winner,literal,half_tail,577,780,591,374,0,406,23,37,0.707829,0.769308
+2026,native certified or established,winner,literal,neighbors_only,587,780,591,598,0,182,1,5,0.721092,0.781561
+2026,native certified or established,winner,literal,tail_only,545,780,591,374,0,406,43,89,0.66561,0.729879
+2026,native certified or established,winner,official_binary,archived_vote_else_half_tail,579,780,591,679,0,101,19,31,0.710479,0.771761
+2026,native certified or established,winner,official_binary,half_tail,579,780,591,679,0,101,19,31,0.710479,0.771761
+2026,native certified or established,winner,official_binary,tail_only,530,780,591,679,0,101,54,115,0.645926,0.711289
+2026,native observed,spread,literal,archived_vote_else_half_neighbors,451,897,458,839,0,58,41,48,0.470125,0.535425
+2026,native observed,spread,literal,archived_vote_else_half_tail,476,897,458,401,0,496,106,88,0.497937,0.563117
+2026,native observed,spread,literal,half_neighbors,451,897,458,839,0,58,41,48,0.470125,0.535425
+2026,native observed,spread,literal,half_tail,476,897,458,401,0,496,106,88,0.497937,0.563117
+2026,native observed,spread,literal,neighbors_only,438,897,458,837,0,60,76,96,0.455702,0.520986
+2026,native observed,spread,literal,tail_only,473,897,458,401,0,496,111,96,0.494595,0.559799
+2026,native observed,spread,official_binary,archived_vote_else_half_tail,443,897,458,727,0,170,161,176,0.461246,0.526543
+2026,native observed,spread,official_binary,half_tail,443,897,458,727,0,170,161,176,0.461246,0.526543
+2026,native observed,spread,official_binary,tail_only,439,897,458,727,0,170,171,190,0.456811,0.522098
+2026,native observed,total,literal,archived_vote_else_half_neighbors,429,892,444,747,0,145,40,55,0.448305,0.513742
+2026,native observed,total,literal,archived_vote_else_half_tail,422,892,444,397,0,495,75,97,0.440515,0.505904
+2026,native observed,total,literal,half_neighbors,429,892,444,747,0,145,40,55,0.448305,0.513742
+2026,native observed,total,literal,half_tail,422,892,444,397,0,495,75,97,0.440515,0.505904
+2026,native observed,total,literal,neighbors_only,433,892,444,742,0,150,89,100,0.452761,0.518216
+2026,native observed,total,literal,tail_only,427,892,444,397,0,495,80,97,0.446079,0.511503
+2026,native observed,total,official_binary,archived_vote_else_half_tail,425,892,444,721,0,171,140,159,0.443853,0.509264
+2026,native observed,total,official_binary,half_tail,425,892,444,721,0,171,140,159,0.443853,0.509264
+2026,native observed,total,official_binary,tail_only,424,892,444,721,0,171,159,179,0.44274,0.508144
+2026,provider observed,spread,literal,archived_vote_else_half_neighbors,323,630,330,629,0,1,26,33,0.473709,0.551534
+2026,provider observed,spread,literal,archived_vote_else_half_tail,340,630,330,360,0,270,94,84,0.500639,0.578245
+2026,provider observed,spread,literal,half_neighbors,323,630,330,629,0,1,26,33,0.473709,0.551534
+2026,provider observed,spread,literal,half_tail,340,630,330,360,0,270,94,84,0.500639,0.578245
+2026,provider observed,spread,literal,neighbors_only,310,630,330,630,0,0,53,73,0.453192,0.531032
+2026,provider observed,spread,literal,tail_only,339,630,330,360,0,270,99,90,0.499052,0.576677
+2026,provider observed,spread,official_binary,archived_vote_else_half_tail,311,630,330,599,0,31,134,153,0.454767,0.532611
+2026,provider observed,spread,official_binary,half_tail,311,630,330,599,0,31,134,153,0.454767,0.532611
+2026,provider observed,spread,official_binary,tail_only,308,630,330,599,0,31,142,164,0.450041,0.527872
+2026,provider observed,total,literal,archived_vote_else_half_neighbors,373,765,383,765,0,0,39,49,0.452312,0.522976
+2026,provider observed,total,literal,archived_vote_else_half_tail,373,765,383,385,0,380,85,95,0.452312,0.522976
+2026,provider observed,total,literal,half_neighbors,373,765,383,765,0,0,39,49,0.452312,0.522976
+2026,provider observed,total,literal,half_tail,373,765,383,385,0,380,85,95,0.452312,0.522976
+2026,provider observed,total,literal,neighbors_only,373,765,383,762,0,3,94,104,0.452312,0.522976
+2026,provider observed,total,literal,tail_only,377,765,383,385,0,380,89,95,0.457507,0.528185
+2026,provider observed,total,official_binary,archived_vote_else_half_tail,378,765,383,659,0,106,144,149,0.458807,0.529487
+2026,provider observed,total,official_binary,half_tail,378,765,383,659,0,106,144,149,0.458807,0.529487
+2026,provider observed,total,official_binary,tail_only,375,765,383,659,0,106,159,167,0.454909,0.525581
+2026,provider observed,winner,literal,archived_vote_else_half_neighbors,579,765,578,629,0,136,2,1,0.72523,0.785929
+2026,provider observed,winner,literal,archived_vote_else_half_tail,568,765,578,385,0,380,23,33,0.71034,0.772204
+2026,provider observed,winner,literal,half_neighbors,579,765,578,629,0,136,2,1,0.72523,0.785929
+2026,provider observed,winner,literal,half_tail,568,765,578,385,0,380,23,33,0.71034,0.772204
+2026,provider observed,winner,literal,neighbors_only,578,765,578,629,0,136,2,2,0.723874,0.784683
+2026,provider observed,winner,literal,tail_only,534,765,578,385,0,380,44,88,0.664582,0.729517
+2026,provider observed,winner,official_binary,archived_vote_else_half_tail,574,765,578,659,0,106,22,26,0.718456,0.779696
+2026,provider observed,winner,official_binary,half_tail,574,765,578,659,0,106,22,26,0.718456,0.779696
+2026,provider observed,winner,official_binary,tail_only,532,765,578,659,0,106,55,101,0.661902,0.726994

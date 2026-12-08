@@ -1,0 +1,8 @@
+{
+  "id": "FBS_V173_NFL_EXACT_WINNER_EXTENSION_R1",
+  "parent": "3c325d8bde43ab10c87c3b18e0068daef6595902",
+  "status": "registered_before_816_comparisons",
+  "target": "All 816 paired 2026 native winner fixtures, 780 original plus 36 complementary. Inspect the remaining 85 of 901 separately for usable pregame team opinions and unavailable paired-control counts.",
+  "policy": "Keep the three NFL mechanisms' existing settings. Map saved football winner-team calls onto the complementary ticker's authenticated team orientation. Replay normalized confidence and team-residual corrections using that actual two-sided native book. Treat an unavailable alternate-curve or calibrated-stack component as a market fallback and quantify it. Never import a provider market side onto a different native contract. Existing earlier-season-selected policy and weekly selection rule stay fixed. Evaluate all 8,079 archived legacy scorecards on the same 816 through their existing verified receipt.",
+  "goals": "Publish correct/graded, matched control, direct and fallback counts, eligible all-901 fixed team calls, per-panel retrospective best and prior-season choice. A comparison on all 901 requires authentic market controls."
+}

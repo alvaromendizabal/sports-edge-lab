@@ -1,0 +1,17 @@
+league,market,evidence,historical_game,ticker,prior_native_games,prior_actual,prior_control,prior_half_market_curve,earlier_exact_native_games,eligible_original_forecast_objects,chosen
+ncaam,spread,certified,6534656,KXNCAAMBSPREAD-26APR04ILLCONN-ILL2,1,NO,NO,NO,0,0,kalshi
+ncaam,spread,observed,6534656,KXNCAAMBSPREAD-26APR04ILLCONN-ILL2,1,NO,NO,NO,0,0,kalshi
+ncaam,spread,provider_observed,6534656,KXNCAAMBSPREAD-26APR04ILLCONN-ILL2,1,NO,NO,NO,0,0,kalshi
+ncaam,total,certified,6534656,KXNCAAMBTOTAL-26APR04ILLCONN-139,1,NO,NO,NO,0,0,kalshi
+ncaam,total,observed,6534656,KXNCAAMBTOTAL-26APR04ILLCONN-139,1,NO,NO,NO,0,0,kalshi
+ncaam,total,provider_observed,6534656,KXNCAAMBTOTAL-26APR04ILLCONN-139,1,NO,NO,NO,0,0,kalshi
+ncaam,winner,provider_observed,6534656,KXNCAAMBGAME-26APR04ILLCONN-CONN,1,YES,NO,NO,0,0,kalshi
+ncaam,winner,verified,6534656,KXNCAAMBGAME-26APR04ILLCONN-CONN,1,YES,NO,NO,0,0,kalshi
+ncaaw,spread,certified,6534724,KXNCAAWBSPREAD-26APR03SCARCONN-CONN6,1,NO,YES,YES,0,0,kalshi
+ncaaw,spread,observed,6534724,KXNCAAWBSPREAD-26APR03SCARCONN-CONN6,1,NO,YES,YES,0,0,kalshi
+ncaaw,spread,provider_observed,6534724,KXNCAAWBSPREAD-26APR03SCARCONN-CONN6,1,NO,YES,YES,0,0,kalshi
+ncaaw,total,certified,6534724,KXNCAAWBTOTAL-26APR03SCARCONN-136,1,NO,YES,YES,0,0,kalshi
+ncaaw,total,observed,6534724,KXNCAAWBTOTAL-26APR03SCARCONN-136,1,NO,YES,YES,0,0,kalshi
+ncaaw,total,provider_observed,6534724,KXNCAAWBTOTAL-26APR03SCARCONN-136,1,NO,YES,YES,0,0,kalshi
+ncaaw,winner,provider_observed,6534724,KXNCAAWBGAME-26APR03SCARCONN-CONN,1,NO,YES,YES,0,0,kalshi
+ncaaw,winner,verified,6534724,KXNCAAWBGAME-26APR03SCARCONN-CONN,1,NO,YES,YES,0,0,kalshi

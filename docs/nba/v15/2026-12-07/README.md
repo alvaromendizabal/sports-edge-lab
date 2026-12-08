@@ -10,7 +10,7 @@
 
 ## December 7 evening update
 
-The NBA census at 9:40 p.m. Pacific included 340 finals and 45 fixtures across December 7–14. The 9:40 p.m. board accounts for all 135 market slots. It has six fresh selections, 18 earlier selections, 12 pre-tip selections preserved for games that have started, and specific missing inputs for the remaining 99. [Published picks and quote clocks](pregame-history/0540z-odds-api/README.md)
+The 10:23 p.m. Pacific edition on December 7 included 340 finals and 45 fixtures across December 7–14. Its 135 market slots comprise six fresh selections, 18 earlier selections, 12 original pregame selections for completed games and 99 specific missing inputs. [Newest published board](../owner-runs/current-board.md) · [10:23 p.m. picks, quote clocks and coverage](pregame-history/0623z-odds-api/README.md)
 
 All 340 finals had observed subscription spread and total prices. The latest subscription snapshot was 263 or 264 seconds before the cutoff. Archived exact T−15 prices supported a matched comparison on 338 games. Across the 66,328 listed native contracts, 16,409 had an exact two-sided purchase price, 49,605 had a bound alone, and 314 lacked an exact pair and a bound. An independent reranking from the two prices reproduced all 680 subscription spread and total choices and all 676 exact best-observed choices. [Every completed fixture](validation-0417/completed-fixtures.csv) · [Every subscription game-market and clock](validation-0417/subscription-coverage.csv) · [Individual missing native prices](validation-0417/missing-native-quotes.csv.gz)
 

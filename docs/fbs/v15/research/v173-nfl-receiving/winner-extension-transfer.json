@@ -1,0 +1,28 @@
+{
+  "id": "FBS_V173_NFL_EXACT_WINNER_EXTENSION_R1",
+  "type": "receiving_validation_extension",
+  "origin": [
+    "FBS",
+    "NFL"
+  ],
+  "receiver": "FBS",
+  "parent_id": "FBS_V15_NFL_TEAM_ERROR_AND_CONFIDENCE_R1",
+  "registration_commit": "fc07312cbc8de86a521dc0048b2f70b5b4751481",
+  "source_manifest": "745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e",
+  "signed_winner_games": 816,
+  "completed": 901,
+  "missing_exact_two_sided": 85,
+  "best_observed_correct": 623,
+  "selected_2025_correct": 616,
+  "held_week_correct": 618,
+  "matched_control_correct": 620,
+  "legacy_registered_cards": 8079,
+  "legacy_best_paired_correct": 621,
+  "held_decisions": 1282752,
+  "scorecards": 1572,
+  "receipt_sha256": "1964dcf6943e3551496d5ecd9cc9bb78b66998130f8bfee0fb1f087f31b5becf",
+  "base_refits": 0,
+  "proven_best": null,
+  "canonical_promotion": false,
+  "public_report": "docs/fbs/v15/research/v173-nfl-receiving/winner-extension.md"
+}

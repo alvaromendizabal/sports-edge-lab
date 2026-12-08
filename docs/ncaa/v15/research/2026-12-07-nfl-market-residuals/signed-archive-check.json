@@ -1,0 +1,14 @@
+{
+  "ncaam": {
+    "checked": 9286,
+    "disagreements": 0,
+    "sealed_owner_archive_sha256": "10ae66bb2d15190c759dc4dec68599aaa635871ed85b49ac716274fd25c5d364",
+    "signed_source_scorecards_gz_sha256": "442104d28deb279555be59db9f1bbc8a0c56f8652296bc4afd82158dbb153b72"
+  },
+  "ncaaw": {
+    "checked": 3836,
+    "disagreements": 0,
+    "sealed_owner_archive_sha256": "eec2e53ca7e0bcc008130479661ba97d1d256168074fb8b53a26ffb5117f4b99",
+    "signed_source_scorecards_gz_sha256": "15f30e39a1e794fed388fb22846de8674ce6669a81247cd88dcec9a41b043e9a"
+  }
+}

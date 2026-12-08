@@ -1,0 +1,15 @@
+{
+  "registration": "0a7c242f5f7492bdda539f082baf2100dfffb4ae",
+  "manifest": "745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e",
+  "numeric_exact_score_witness_games": 203,
+  "binary_settlement_corroborated_games": 1211,
+  "distinct_source_documents": 405,
+  "verified_freezes": 72,
+  "contract_source_rows_replayed": 20740,
+  "nonmissing_neighbor_probabilities_reproduced": 16876,
+  "nonmissing_tail_probabilities_reproduced": 12350,
+  "archive_labels": "literal exact numerical margins and totals with distinct native sources; separately labeled dated official-score plus two binary market outcomes",
+  "original_pregame_issue_rows": 0,
+  "decision_tape_sha256": "1ff8da77c32dc0bb811471145661000af52fbb031610730c1211b572981d76cc",
+  "procedure": "Independent raw package and ladder parsers, exact integer native outcome constraints, verified earlier official numerical scores, separate two-binary-receipt control, team sample and league pooling, leave-held-level-out nearest bracketing and bowl-mass interpolation."
+}
