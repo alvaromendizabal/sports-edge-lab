@@ -76,3 +76,6 @@ Recomputing the NFL 199 residuals on the expanded live price cohort gave the res
 | Women | Total | 318 | 318 | 326 | 517 |
 
 [Men's 36 residual scorecards](signed-1121/ncaam/archive-residual-cards.csv) · [Men's complete ballots](signed-1121/ncaam/archive-residual-votes.csv.gz) · [Men’s weekly locks](signed-1121/ncaam/archive-residual-locks.csv) · [Women's 36 residual scorecards](signed-1121/ncaaw/archive-residual-cards.csv) · [Women's complete ballots](signed-1121/ncaaw/archive-residual-votes.csv.gz) · [Women’s weekly locks](signed-1121/ncaaw/archive-residual-locks.csv)
+
+
+The men's outright leader used a PyTorch margin model with 193 features after dropping efficiency inputs. On the 83 games where it both supplied the direction and faced a priced control, it scored 70 vs 64 for Kalshi. The women's ExtraTrees winner used all 204 inputs and scored 34 vs 30 on 46 directly covered, priced games. The men's spread leader added availability features and scored 56 vs 46 on its 85 directly covered games. The men's paired TensorFlow total scored 48 vs 48 on 86. The women's calibrated spread blend scored 41 vs 41 on 65, and its ExtraTrees total scored 52 vs 47 on 69. Broader denominators and fallback contributions appear above. [Eight selected original objects, feature arms, training windows and hashes](leader-model-origins.csv)
