@@ -1,6 +1,6 @@
 # NCAA Division I men · 2026–27 validation
 
-Schedule and results through December 7, 2026 at 7:49 PM Pacific. The ledger contains **6,087 announced fixtures**, including **2,013 completed games**. Unassigned postseason matchups enter the ledger when announced.
+Schedule and results through December 7, 2026 at 8:18 PM Pacific. The ledger contains **6,087 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
 
 ## Saved forecasts at the V15 line
 
@@ -8,11 +8,11 @@ The score forecast existed before the cutoff. The spread and total sides below a
 
 | Market | Finals with target | Settled & verified | Finals without grade | Saved correct/graded | 95% Wilson interval | Matched correct, model vs Kalshi / n | Model-only / Kalshi-only | More correct for 70% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Winner | 1560 | 1548 | 465 | 109/156 (69.9%) | 62.3–76.5% | 79 vs 86 / 119 | 6 / 13 | 1 |
-| Spread · certified | 198 | 198 | 1815 | 50/90 (55.6%) | 45.3–65.4% | 50 vs 50 / 90 | 18 / 18 | 13 |
-| Spread · best observed | 1189 | 1189 | 824 | 88/152 (57.9%) | 49.9–65.5% | 88 vs 86 / 152 | 31 / 29 | 19 |
-| Total · certified | 189 | 189 | 1824 | 17/40 (42.5%) | 28.5–57.8% | 17 vs 23 / 40 | 9 / 15 | 11 |
-| Total · best observed | 1206 | 1206 | 807 | 65/153 (42.5%) | 34.9–50.4% | 65 vs 81 / 153 | 29 / 45 | 43 |
+| Winner | 1561 | 1548 | 466 | 109/156 (69.9%) | 62.3–76.5% | 79 vs 86 / 119 | 6 / 13 | 1 |
+| Spread · certified | 198 | 198 | 1816 | 50/90 (55.6%) | 45.3–65.4% | 50 vs 50 / 90 | 18 / 18 | 13 |
+| Spread · best observed | 1189 | 1189 | 825 | 88/152 (57.9%) | 49.9–65.5% | 88 vs 86 / 152 | 31 / 29 | 19 |
+| Total · certified | 189 | 189 | 1825 | 17/40 (42.5%) | 28.5–57.8% | 17 vs 23 / 40 | 9 / 15 | 11 |
+| Total · best observed | 1206 | 1206 | 808 | 65/153 (42.5%) | 34.9–50.4% | 65 vs 81 / 153 | 29 / 45 | 43 |
 
 ## Validation with broader coverage
 
