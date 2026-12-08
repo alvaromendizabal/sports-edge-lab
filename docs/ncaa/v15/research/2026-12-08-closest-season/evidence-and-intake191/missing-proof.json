@@ -1,0 +1,71 @@
+{
+  "ncaam": {
+    "source_return": "bbe69be9d8beb94ad59c5ec330eddf287f7f0813784187ecdbffbeb6cb35a03c",
+    "verified_cache_directory_sha256": "78f11af23d99a1f5945c61b515e6c8a1a6804b9f1f219ed0a13cdb153fbf6afe",
+    "historical_bulk_requests": 507,
+    "historical_event_requests": 1633,
+    "verified_unique_response_bodies": 2140,
+    "named_missing": 1460,
+    "by_primary_cause": {
+      "eligible subscriber bulk snapshot returned zero events": 91,
+      "identified subscriber event lacks verified opposing price pair": 140,
+      "all returned subscriber events are bound to other fixtures": 1041,
+      "nonempty subscriber snapshot has no verified identity for this fixture": 63,
+      "named winner pair conflicts across contemporaneous sources": 8,
+      "signed historical evaluation absent": 3,
+      "contemporaneous scheduled-tip witness unavailable": 15,
+      "equal-payout winner lacks verified native NO team": 1,
+      "official and provider tip clocks conflict beyond verified tolerance": 16,
+      "bulk returned fixtures but no Kalshi market on any fixture": 3,
+      "identified candidate in bulk lacks quote for target market": 5,
+      "identified subscriber event has no quote for this market": 74
+    },
+    "by_catalog_link": {
+      "no confirmed full-game market series event in dated catalog": 1116,
+      "linked full-game market series event": 344
+    },
+    "generic_native_audit": {
+      "no confirmed full-game market series event in dated catalog": 1113,
+      "linked full-game market series event": 99
+    },
+    "generic_body_states": {
+      "zero events": 91,
+      "nonempty, with Kalshi markets": 1118,
+      "events but no Kalshi markets": 3
+    }
+  },
+  "ncaaw": {
+    "source_return": "65826cf2b3732f38f852715837d7db13f3250edea4b5bcd148dd29ef330a9ce6",
+    "verified_cache_directory_sha256": "602a827bf17b831c7fe196fcb3af6adb920914a39e5278d38c7126f2c2c10339",
+    "historical_bulk_requests": 502,
+    "historical_event_requests": 353,
+    "verified_unique_response_bodies": 854,
+    "named_missing": 4629,
+    "by_primary_cause": {
+      "eligible subscriber bulk snapshot returned zero events": 1838,
+      "all returned subscriber events are bound to other fixtures": 2412,
+      "identified subscriber event lacks verified opposing price pair": 108,
+      "official and provider tip clocks conflict beyond verified tolerance": 28,
+      "nonempty subscriber snapshot has no verified identity for this fixture": 154,
+      "named winner pair conflicts across contemporaneous sources": 3,
+      "equal-payout winner lacks verified native NO team": 1,
+      "bulk returned fixtures but no Kalshi market on any fixture": 3,
+      "identified subscriber event has no quote for this market": 80,
+      "identified candidate in bulk lacks quote for target market": 1,
+      "contemporaneous scheduled-tip witness unavailable": 1
+    },
+    "by_catalog_link": {
+      "linked full-game market series event": 3356,
+      "no confirmed full-game market series event in dated catalog": 1273
+    },
+    "generic_native_audit": {
+      "linked full-game market series event": 3164,
+      "no confirmed full-game market series event in dated catalog": 1253
+    },
+    "generic_body_states": {
+      "zero events": 1838,
+      "nonempty, with Kalshi markets": 2576,
+      "events but no Kalshi markets": 3
+    }
+  }
+}

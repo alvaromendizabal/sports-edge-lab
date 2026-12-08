@@ -57,3 +57,5 @@ The original-side column requires the same native ticker, an originally saved si
 - **Women.** [Full model/market scoreboard](ncaaw/closest-season-scorecards.csv.gz) · [All completed fixture-markets, prices, selections, missing inputs and issue clocks](ncaaw/closest-season-fixtures.csv.gz) · [Three leaders, exact and certified ranks, ties and uncertainty](ncaaw/closest-season-leaders.csv) · [Machine-readable summary](ncaaw/closest-season.json)
 
 [Signed transfer study through 187](../2026-12-08-prior-stack-187/README.md) · [Added West Virginia observation](../2026-12-08-prior-stack-187/qualified-winner/README.md) · [Original feature-pair study](../2026-12-07-paired-features/README.md) · [NCAA owner instructions](../../../../../protocols/v15/ncaa/owner.md) · [Shared donor register](../../../../../protocols/v15/transfer-ledger.jsonl)
+
+[Verified cause for every exclusion, entry 191 receiving tests, and 200 additional signed model and transfer checks](evidence-and-intake191/README.md)

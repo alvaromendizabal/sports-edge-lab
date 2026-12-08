@@ -1,0 +1,7 @@
+league,market,earlier_season_fit_rows,latest_prior_outcome,intercept,quadratic_penalty,fixed_grid_election
+ncaam,winner,85,2026-04-05T04:44:01+00:00,0.0821803863448932,8,residual_0d_8_2
+ncaam,spread,71,2026-04-05T04:44:01+00:00,0.15376530209743375,8,residual_0d_2_0.5
+ncaam,total,80,2026-04-05T04:44:01+00:00,-0.20681400290509525,8,residual_28d_8_0.5
+ncaaw,winner,57,2026-04-06T04:09:27+00:00,0.0001647010529470253,8,residual_84d_2_2
+ncaaw,spread,25,2026-04-06T04:09:27+00:00,0.03195990646179608,8,residual_0d_2_2
+ncaaw,total,47,2026-04-06T04:09:27+00:00,-0.0034970957048192433,8,residual_0d_8_2
