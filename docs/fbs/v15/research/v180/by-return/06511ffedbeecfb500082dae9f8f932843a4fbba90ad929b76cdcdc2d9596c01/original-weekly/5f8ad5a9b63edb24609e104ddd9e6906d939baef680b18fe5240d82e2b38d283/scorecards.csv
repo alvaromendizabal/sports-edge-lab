@@ -1,0 +1,37 @@
+scope,market,panel,portfolio,policy,correct,graded,kalshi_correct,missing,direct,fallback,model_only,kalshi_only
+scorecards,spread,latest available including cached native,,mandatory weekly,447,899,460,2,775,124,140,153
+scorecards,spread,latest available including cached native,,control unless earlier leader exceeds control,447,899,460,2,775,124,140,153
+scorecards,spread,latest available including cached native,,full-panel selection-exposed best component,488,899,460,2,747,152,166,138
+scorecards,total,latest available including cached native,,mandatory weekly,447,900,446,1,790,110,158,157
+scorecards,total,latest available including cached native,,control unless earlier leader exceeds control,447,900,446,1,790,110,158,157
+scorecards,total,latest available including cached native,,full-panel selection-exposed best component,479,900,446,1,887,13,187,154
+scorecards,winner,latest available including cached native,,mandatory weekly,675,874,677,27,462,412,6,8
+scorecards,winner,latest available including cached native,,control unless earlier leader exceeds control,676,874,677,27,315,559,5,6
+scorecards,winner,latest available including cached native,,full-panel selection-exposed best component,680,874,677,27,41,833,9,6
+scorecards,spread,native certified or established,,mandatory weekly,339,658,331,243,566,92,115,107
+scorecards,spread,native certified or established,,control unless earlier leader exceeds control,339,658,331,243,566,92,115,107
+scorecards,spread,native certified or established,,full-panel selection-exposed best component,359,658,331,243,575,83,128,100
+scorecards,total,native certified or established,,mandatory weekly,294,606,300,295,535,71,75,81
+scorecards,total,native certified or established,,control unless earlier leader exceeds control,294,606,300,295,535,71,75,81
+scorecards,total,native certified or established,,full-panel selection-exposed best component,320,606,300,295,603,3,110,90
+scorecards,winner,native certified or established,,mandatory weekly,589,780,591,121,411,369,6,8
+scorecards,winner,native certified or established,,control unless earlier leader exceeds control,590,780,591,121,297,483,5,6
+scorecards,winner,native certified or established,,full-panel selection-exposed best component,594,780,591,121,41,739,9,6
+scorecards,spread,native observed,,mandatory weekly,445,897,458,4,774,123,140,153
+scorecards,spread,native observed,,control unless earlier leader exceeds control,445,897,458,4,774,123,140,153
+scorecards,spread,native observed,,full-panel selection-exposed best component,486,897,458,4,747,150,166,138
+scorecards,total,native observed,,mandatory weekly,444,892,444,9,782,110,157,157
+scorecards,total,native observed,,control unless earlier leader exceeds control,444,892,444,9,782,110,157,157
+scorecards,total,native observed,,full-panel selection-exposed best component,475,892,444,9,879,13,185,154
+scorecards,spread,provider observed,,mandatory weekly,318,630,330,271,525,105,54,66
+scorecards,spread,provider observed,,control unless earlier leader exceeds control,318,630,330,271,525,105,54,66
+scorecards,spread,provider observed,,full-panel selection-exposed best component,340,630,330,271,611,19,123,113
+scorecards,total,provider observed,,mandatory weekly,397,765,383,136,686,79,160,146
+scorecards,total,provider observed,,control unless earlier leader exceeds control,397,765,383,136,686,79,160,146
+scorecards,total,provider observed,,full-panel selection-exposed best component,415,765,383,136,752,13,177,145
+scorecards,winner,provider observed,,mandatory weekly,579,765,578,136,705,60,11,10
+scorecards,winner,provider observed,,control unless earlier leader exceeds control,579,765,578,136,607,158,10,9
+scorecards,winner,provider observed,,full-panel selection-exposed best component,583,765,578,136,765,0,14,9
+scorecards,winner,native expanded exact winner,,mandatory weekly,618,816,620,85,428,388,6,8
+scorecards,winner,native expanded exact winner,,control unless earlier leader exceeds control,619,816,620,85,305,511,5,6
+scorecards,winner,native expanded exact winner,,full-panel selection-exposed best component,623,816,620,85,41,775,9,6

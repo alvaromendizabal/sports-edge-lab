@@ -1,0 +1,6 @@
+panel,market,family,model,track,direct,fallback,correct,graded,kalshi_correct,model_only,kalshi_only,both_correct,both_wrong,accuracy,wilson95_low,wilson95_high,additional_for_70
+latest eligible paired price at or before T-15,winner,registered V173 market confidence,conf_0525_kalshi__trees2020_local160,registered V173,,0,695,890,692,9,6,686,189,0.7808989,0.752548,0.806835,0
+latest eligible paired price at or before T-15,winner,registered V173 market confidence,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,registered V173,,0,695,890,692,11,8,684,187,0.7808989,0.752548,0.806835,0
+latest eligible paired price at or before T-15,spread,registered V173 market confidence,conf_0525_kalshi__joint_margin_a57b871ec2a9,registered V173,,2,488,901,460,166,138,322,275,0.5416204,0.508978,0.57391,143
+latest eligible paired price at or before T-15,total,registered V173 team residual,team_h84_s8_m2,registered V173,,13,480,901,447,187,154,293,267,0.5327414,0.500093,0.565111,151
+latest eligible paired price at or before T-15,winner,NFL 187 market offset and preceding-season stack,forecast-only preseason stack,prior season calibration or preceding settled week,,,695,890,692,13,10,682,185,0.7808989,0.752548,0.806835,0
