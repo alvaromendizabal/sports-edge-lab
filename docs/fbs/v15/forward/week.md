@@ -17,14 +17,24 @@ Owner board dated 2026-12-08T01:44:02.618486+00:00. Quote and issue clocks use P
 
 [Exact clocks and forecast records](week.csv) · [Latest production and all upcoming games](../owner-runs/README.md) · [Season census](../current/season.csv)
 
-## The Odds API · Kalshi
+## Current subscription and saved native prices
 
-The December 7 check at 5:44:02 p.m. Pacific matched all 41 named upcoming games. The live feed returned zero two-sided winner, spread or total pairs. The latest subscribed Army–Navy offers below retain their original quote and issue times. The table above uses the later saved direct Kalshi quotes.
+The Odds API subscription check completed Dec 07 18:09:05.688121 PST. All price requests specified `bookmakers=kalshi`. The checked fixture list includes 41 named games and 7 postseason slots waiting for opponents.
 
-| Market | Subscribed pick | Model probability | Quoted Pacific | Issued Pacific |
-|---|---|---:|---|---|
-| Winner | Navy | 50.94% | Dec 7, 12:15:58 p.m. | Dec 7, 5:03:02.456310 p.m. |
-| Spread | Army +1.5 | 51.25% | Dec 7, 12:15:58 p.m. | Dec 7, 5:03:02.456310 p.m. |
-| Total | Over 36.5 | 83.75% | Dec 7, 12:15:58 p.m. | Dec 7, 5:03:02.456310 p.m. |
+| Date Pacific | Fixture | Market | Latest verified pick | Quote Pacific | Issue Pacific | Subscribed pick | Subscribed quote Pacific | Subscribed issue Pacific |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 | No scheduled FBS game | | | | | | | |
+| 2026-12-08 | No scheduled FBS game | | | | | | | |
+| 2026-12-09 | No scheduled FBS game | | | | | | | |
+| 2026-12-10 | No scheduled FBS game | | | | | | | |
+| 2026-12-11 | No scheduled FBS game | | | | | | | |
+| 2026-12-12 | Navy at Army | winner | Navy (50.9%) | Dec 07 16:49:29.000000 PST | Dec 07 16:49:29.785628 PST | Navy (50.9%) | Dec 07 12:15:58.000000 PST | Dec 07 17:03:02.456310 PST |
+| 2026-12-12 | Navy at Army | spread | Army +1.5 (51.2%) | Dec 07 16:49:29.000000 PST | Dec 07 16:49:29.906171 PST | Army +1.5 (51.2%) | Dec 07 12:15:58.000000 PST | Dec 07 17:03:02.456310 PST |
+| 2026-12-12 | Navy at Army | total | Over 37.5 (81.7%) | Dec 07 16:49:29.000000 PST | Dec 07 16:49:30.038738 PST | Over 36.5 (83.8%) | Dec 07 12:15:58.000000 PST | Dec 07 17:03:02.456310 PST |
+| 2026-12-13 | No scheduled FBS game | | | | | | | |
+| 2026-12-14 | No scheduled FBS game | | | | | | | |
 
-[Every upcoming game, both sources and missing markets](../owner-runs/7f5e3477b4fdb7fe43d65c618945b7c5bba2ad238f0f4e16eeec3ef48a548433/kalshi-provider-pregame.csv) · [Subscription receipts](../owner-runs/7f5e3477b4fdb7fe43d65c618945b7c5bba2ad238f0f4e16eeec3ef48a548433/provider-only-sources.json)
+The latest verified pick uses the newest eligible pregame price. The subscription columns retain the latest two-sided Kalshi observation delivered by The Odds API, including historical observations. A refresh with an empty response retains the original quote and side-issue times. Each available spread and total maximizes the lower of its two gross payouts across the available contracts.
+
+[Every upcoming fixture and market, both source times and missing reason](pregame-20261208T020905Z-kalshi/all-upcoming.csv) · [This week as CSV](pregame-20261208T020905Z-kalshi/week.csv) · [Source counts](pregame-20261208T020905Z-kalshi/source-summary.json) · [Weekly target and decision evidence](pregame-20261208T020905Z-kalshi/weekly-issues.json)
+
