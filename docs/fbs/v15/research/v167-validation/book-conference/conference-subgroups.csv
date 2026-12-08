@@ -1,0 +1,26 @@
+kind,proof,context,games,direct,matched,matched_prior_model,matched_kalshi,prior_model_correct,full_correct,removal_correct,without_sportsbook_correct
+spread,certified,different conferences,123,123,123,57,64,57,57,60,57
+spread,certified,home FBS only,76,76,76,34,38,34,33,37,32
+spread,certified,independent,17,17,17,12,8,12,12,12,11
+spread,certified,missing,32,0,32,19,16,19,19,19,19
+spread,certified,same conference,410,410,410,211,205,211,206,213,200
+spread,observed,different conferences,160,160,160,72,83,72,76,80,76
+spread,observed,home FBS only,114,114,114,56,60,56,58,63,53
+spread,observed,independent,23,23,23,15,11,15,15,16,13
+spread,observed,missing,34,0,34,19,18,19,19,19,19
+spread,observed,same conference,566,566,566,288,286,288,285,292,273
+total,certified,different conferences,104,104,104,49,42,49,48,47,50
+total,certified,home FBS only,65,65,65,33,33,33,36,36,31
+total,certified,independent,16,16,16,9,9,9,9,9,9
+total,certified,missing,29,0,29,15,13,15,15,15,15
+total,certified,same conference,392,392,392,182,203,182,172,183,185
+total,observed,different conferences,158,158,158,72,72,72,78,72,77
+total,observed,home FBS only,115,115,115,63,62,63,62,61,58
+total,observed,independent,23,23,23,12,12,12,12,12,11
+total,observed,missing,35,0,35,17,15,17,17,17,17
+total,observed,same conference,561,561,561,264,283,264,250,267,265
+winner,established,different conferences,161,161,141,122,123,140,140,140,127
+winner,established,home FBS only,115,115,48,44,46,111,111,111,111
+winner,established,independent,23,23,18,14,16,19,19,19,18
+winner,established,missing,35,0,30,22,23,27,27,27,27
+winner,established,same conference,567,567,543,377,383,396,396,399,382

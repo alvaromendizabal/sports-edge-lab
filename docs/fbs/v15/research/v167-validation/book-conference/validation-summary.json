@@ -1,0 +1,411 @@
+{
+  "annual_decisions": 328263,
+  "base_fits": 0,
+  "conference_sources": {
+    "2022": {
+      "fbs_programs": 131,
+      "published": "2022-07-13T16:53:08Z",
+      "revision": 1097983173,
+      "source_sha256": "ddc49a1c8e91e19bc2f9ff417d4c513649b0269ebdff6311ba35cc8965b50827",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1097983173"
+    },
+    "2023": {
+      "fbs_programs": 133,
+      "published": "2023-04-11T01:26:35Z",
+      "revision": 1149245194,
+      "source_sha256": "b66be1573ae55b883b19037bd2e409e443a2b37dee5d7a44ffe556e914269ce4",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1149245194"
+    },
+    "2024": {
+      "fbs_programs": 134,
+      "published": "2024-07-25T00:35:31Z",
+      "revision": 1236489155,
+      "source_sha256": "1c084c07583075d402a15f3bcaa9e3eae2eebd5bb9983dd6fe9d665860999c60",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1236489155"
+    },
+    "2025": {
+      "fbs_programs": 136,
+      "published": "2025-07-19T12:57:33Z",
+      "revision": 1301374733,
+      "source_sha256": "984837b38552604848e0867fc46870ab40ce2a90d4a64307e7cd4112e61edfcb",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1301374733"
+    },
+    "2026": {
+      "fbs_programs": 138,
+      "published": "2026-07-14T13:58:02Z",
+      "revision": 1364099737,
+      "source_sha256": "27148b9210cc21749a0d9cce482336b224fb2e9a47c0d2108296c21aa6d0558a",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364099737"
+    }
+  },
+  "current_contracts_sha256": "ca621e4ec931a2399dd70100dfbe9d4f9ce2835bb26e846a6ff3d75b5a982113",
+  "decisions_sha256": "03186a4b564d2ae65985801e62273482363b3abd7c6e90c197e50520acb2bc43",
+  "exposure": "Recipe registration used known V166 headline results; 2026 maxima exploratory. Prior-season choice frozen separately. DraftKings handicap supplies features only and cannot certify a Kalshi target.",
+  "folds": [
+    {
+      "calibration_count": 1667,
+      "calibration_ids_sha256": "09bbf843e32871ec9276229ed97635bb068db4cfe0207bd47525e9fdf7cdf0af",
+      "earliest_grid_epoch": 1755961200,
+      "fit_key": "18d164f774b1bed285683cd3246b59c1f9c5aea5ca28ab8367c10d58797df012",
+      "latest_calibration_score_epoch": 1738024200,
+      "model": "ridge2020",
+      "model_sha256": "cf8e8ec2f6f6bef3e1dcd1ce4157ab89eca61b491e48b4a40bab437ff5c38513",
+      "scales": [
+        17.313605228559346,
+        7.188917622074804,
+        14.0,
+        8.052244588603827
+      ],
+      "season": 2025,
+      "train_cutoff_epoch": 1738024200
+    },
+    {
+      "calibration_count": 1704,
+      "calibration_ids_sha256": "35b3bcb19bd4a009238e4c3cceebc0532df58b66097d21212080a919eff9a13f",
+      "earliest_grid_epoch": 1788015600,
+      "fit_key": "9d96f73dd463280a27fe8ea1a58cf60742cb0fb3666a1cc9e719a50244c5b9e7",
+      "latest_calibration_score_epoch": 1769473800,
+      "model": "ridge2020",
+      "model_sha256": "7f3599020519ed0545d4167bbc32619d9c7d39d03cc5625aa77b3b6458ab691c",
+      "scales": [
+        16.648016938185275,
+        6.897202035817493,
+        14.0,
+        7.789089479901051
+      ],
+      "season": 2026,
+      "train_cutoff_epoch": 1769473800
+    },
+    {
+      "calibration_count": 1667,
+      "calibration_ids_sha256": "09bbf843e32871ec9276229ed97635bb068db4cfe0207bd47525e9fdf7cdf0af",
+      "earliest_grid_epoch": 1755961200,
+      "fit_key": "d1c6754926aa99f239690545586d945d65b7c2d0e3e99c1456d3ee664700752b",
+      "latest_calibration_score_epoch": 1738024200,
+      "model": "ridge2016",
+      "model_sha256": "9fda7131994ce16e4c08bbadd61954439bc9340adb3bcf91d2e93ab7d39226d6",
+      "scales": [
+        17.81152057086117,
+        7.269144372270311,
+        14.0,
+        8.185768562191669
+      ],
+      "season": 2025,
+      "train_cutoff_epoch": 1738024200
+    },
+    {
+      "calibration_count": 1704,
+      "calibration_ids_sha256": "35b3bcb19bd4a009238e4c3cceebc0532df58b66097d21212080a919eff9a13f",
+      "earliest_grid_epoch": 1788015600,
+      "fit_key": "b4a90d50474e6b66018b1f58fc2a011061776c878fb2068065f8a939228749ae",
+      "latest_calibration_score_epoch": 1769473800,
+      "model": "ridge2016",
+      "model_sha256": "df5c045ce28963b1084e65cd21f575ef8291731c07d0f8c0664d498e3c8fc756",
+      "scales": [
+        16.648220598120517,
+        6.913421660651245,
+        14.0,
+        8.015995821083909
+      ],
+      "season": 2026,
+      "train_cutoff_epoch": 1769473800
+    },
+    {
+      "calibration_count": 1667,
+      "calibration_ids_sha256": "09bbf843e32871ec9276229ed97635bb068db4cfe0207bd47525e9fdf7cdf0af",
+      "earliest_grid_epoch": 1755961200,
+      "fit_key": "ff2870f2acde9373d939b82388d68edf565ac622cd2e552307adde0aa7aa6f75",
+      "latest_calibration_score_epoch": 1738024200,
+      "model": "trees2020",
+      "model_sha256": "6e85e78e9684f5637a6d604079c27aa8bfa22525f9ee995fe48fc1327475794b",
+      "scales": [
+        17.291893614765662,
+        8.389552185521758,
+        14.0,
+        8.659523989165175
+      ],
+      "season": 2025,
+      "train_cutoff_epoch": 1738024200
+    },
+    {
+      "calibration_count": 1704,
+      "calibration_ids_sha256": "35b3bcb19bd4a009238e4c3cceebc0532df58b66097d21212080a919eff9a13f",
+      "earliest_grid_epoch": 1788015600,
+      "fit_key": "8e987d14f3f100091515abf73dfd1e49c8d121073196e01a0ac56c9398f3bc9e",
+      "latest_calibration_score_epoch": 1769473800,
+      "model": "trees2020",
+      "model_sha256": "0632cc15b48bf4898155a0a453e355a6fb868310f594dccd07cfecfa68c28d2e",
+      "scales": [
+        16.508533374887634,
+        7.796113046072257,
+        14.0,
+        8.851475842118917
+      ],
+      "season": 2026,
+      "train_cutoff_epoch": 1769473800
+    }
+  ],
+  "id": "FBS_V167_BOOK_AND_CONFERENCE_RESIDUALS_R1",
+  "independently_issued": 0,
+  "input_sha256": {
+    "VALIDATION_PICKS.csv.gz": "4131a66e8d02f1d11cd5d8d4b6ed81862c61e30d6ea05c652a64e1a2b75e0362",
+    "settlements.jsonl": "a70b0b063c367798ed796ff16e5124baa13eeaebd42b249bc19743a4336f631d",
+    "targets.jsonl": "c917b598c5cddeeda6af8a028c6d906ed1eaa3a9cfadc9165fefd38523f16f66"
+  },
+  "prior_selected": [
+    {
+      "chosen": "ridge2016/drop_disagreement/64",
+      "correct": 333,
+      "direct": 626,
+      "direct_correct": 314,
+      "eligible_past": 237,
+      "fallback": 32,
+      "fixed_correct": 330,
+      "fixed_only_vs_model": 60,
+      "freeze_utc": "2026-08-24T00:00:00+00:00",
+      "graded": 658,
+      "kalshi_only": 165,
+      "kind": "spread",
+      "matched_kalshi": 331,
+      "matched_model": 333,
+      "matched_n": 658,
+      "model_only": 167,
+      "model_only_vs_fixed": 63,
+      "past_correct": 138,
+      "proof": "certified",
+      "wilson95": [
+        0.4679538992398401,
+        0.5441335877155024
+      ],
+      "wrong": 325
+    },
+    {
+      "chosen": "ridge2016/drop_disagreement/64",
+      "correct": 450,
+      "direct": 863,
+      "direct_correct": 431,
+      "eligible_past": 391,
+      "fallback": 34,
+      "fixed_correct": 446,
+      "fixed_only_vs_model": 82,
+      "freeze_utc": "2026-08-24T00:00:00+00:00",
+      "graded": 897,
+      "kalshi_only": 227,
+      "kind": "spread",
+      "matched_kalshi": 458,
+      "matched_model": 450,
+      "matched_n": 897,
+      "model_only": 219,
+      "model_only_vs_fixed": 86,
+      "past_correct": 218,
+      "proof": "observed",
+      "wilson95": [
+        0.4690144852257256,
+        0.5343157345045334
+      ],
+      "wrong": 447
+    },
+    {
+      "chosen": "ridge2016/all/64",
+      "correct": 288,
+      "direct": 577,
+      "direct_correct": 273,
+      "eligible_past": 215,
+      "fallback": 29,
+      "fixed_correct": 284,
+      "fixed_only_vs_model": 67,
+      "freeze_utc": "2026-08-24T00:00:00+00:00",
+      "graded": 606,
+      "kalshi_only": 150,
+      "kind": "total",
+      "matched_kalshi": 300,
+      "matched_model": 288,
+      "matched_n": 606,
+      "model_only": 138,
+      "model_only_vs_fixed": 71,
+      "past_correct": 123,
+      "proof": "certified",
+      "wilson95": [
+        0.4357683250751394,
+        0.5150385615901035
+      ],
+      "wrong": 318
+    },
+    {
+      "chosen": "ridge2016/drop_sportsbook/64",
+      "correct": 428,
+      "direct": 857,
+      "direct_correct": 411,
+      "eligible_past": 356,
+      "fallback": 35,
+      "fixed_correct": 422,
+      "fixed_only_vs_model": 75,
+      "freeze_utc": "2026-08-24T00:00:00+00:00",
+      "graded": 892,
+      "kalshi_only": 201,
+      "kind": "total",
+      "matched_kalshi": 444,
+      "matched_model": 428,
+      "matched_n": 892,
+      "model_only": 185,
+      "model_only_vs_fixed": 81,
+      "past_correct": 202,
+      "proof": "observed",
+      "wilson95": [
+        0.4471919234181517,
+        0.5126223945668731
+      ],
+      "wrong": 464
+    },
+    {
+      "chosen": "ridge2020/all/192",
+      "correct": 693,
+      "direct": 866,
+      "direct_correct": 666,
+      "eligible_past": 606,
+      "fallback": 35,
+      "fixed_correct": 670,
+      "fixed_only_vs_model": 15,
+      "freeze_utc": "2026-08-24T00:00:00+00:00",
+      "graded": 901,
+      "kalshi_only": 33,
+      "kind": "winner",
+      "matched_kalshi": 591,
+      "matched_model": 579,
+      "matched_n": 780,
+      "model_only": 21,
+      "model_only_vs_fixed": 38,
+      "past_correct": 466,
+      "proof": "established",
+      "wilson95": [
+        0.740523105967502,
+        0.7954823956284511
+      ],
+      "wrong": 208
+    }
+  ],
+  "recipe_count": 57,
+  "registration_sha256": "72a58bc827cd0837fc3b3df491d70f21f5771b03f26cfdeef414e30b3ff0b462",
+  "retrospective": [
+    {
+      "chosen": "ridge2020/drop_score/64",
+      "correct": 351,
+      "direct": 626,
+      "direct_correct": 332,
+      "fallback": 32,
+      "fixed_correct": 330,
+      "fixed_only_vs_model": 103,
+      "graded": 658,
+      "kalshi_only": 148,
+      "kind": "spread",
+      "matched_kalshi": 331,
+      "matched_model": 351,
+      "matched_n": 658,
+      "model_only": 168,
+      "model_only_vs_fixed": 124,
+      "proof": "certified",
+      "selection": "2026 retrospective",
+      "wilson95": [
+        0.49523271141907055,
+        0.5712484668353133
+      ],
+      "wrong": 307
+    },
+    {
+      "chosen": "ridge2020/drop_score/64",
+      "correct": 475,
+      "direct": 863,
+      "direct_correct": 456,
+      "fallback": 34,
+      "fixed_correct": 446,
+      "fixed_only_vs_model": 137,
+      "graded": 897,
+      "kalshi_only": 206,
+      "kind": "spread",
+      "matched_kalshi": 458,
+      "matched_model": 475,
+      "matched_n": 897,
+      "model_only": 223,
+      "model_only_vs_fixed": 166,
+      "proof": "observed",
+      "selection": "2026 retrospective",
+      "wilson95": [
+        0.4968229350606259,
+        0.562010946840617
+      ],
+      "wrong": 422
+    },
+    {
+      "chosen": "ridge2020/drop_score/64",
+      "correct": 309,
+      "direct": 577,
+      "direct_correct": 294,
+      "fallback": 29,
+      "fixed_correct": 284,
+      "fixed_only_vs_model": 56,
+      "graded": 606,
+      "kalshi_only": 145,
+      "kind": "total",
+      "matched_kalshi": 300,
+      "matched_model": 309,
+      "matched_n": 606,
+      "model_only": 154,
+      "model_only_vs_fixed": 81,
+      "proof": "certified",
+      "selection": "2026 retrospective",
+      "wilson95": [
+        0.47016288638082915,
+        0.5495143589530737
+      ],
+      "wrong": 297
+    },
+    {
+      "chosen": "ridge2020/book_margin/64",
+      "correct": 453,
+      "direct": 857,
+      "direct_correct": 436,
+      "fallback": 35,
+      "fixed_correct": 422,
+      "fixed_only_vs_model": 77,
+      "graded": 892,
+      "kalshi_only": 200,
+      "kind": "total",
+      "matched_kalshi": 444,
+      "matched_model": 453,
+      "matched_n": 892,
+      "model_only": 209,
+      "model_only_vs_fixed": 108,
+      "proof": "observed",
+      "selection": "2026 retrospective",
+      "wilson95": [
+        0.4750761009081921,
+        0.5405516643198538
+      ],
+      "wrong": 439
+    },
+    {
+      "chosen": "ridge2020/half_book_margin/192",
+      "correct": 704,
+      "direct": 866,
+      "direct_correct": 677,
+      "fallback": 35,
+      "fixed_correct": 670,
+      "fixed_only_vs_model": 24,
+      "graded": 901,
+      "kalshi_only": 14,
+      "kind": "winner",
+      "matched_kalshi": 591,
+      "matched_model": 590,
+      "matched_n": 780,
+      "model_only": 13,
+      "model_only_vs_fixed": 58,
+      "proof": "established",
+      "selection": "2026 retrospective",
+      "wilson95": [
+        0.7532018514108203,
+        0.8071173018039184
+      ],
+      "wrong": 197
+    }
+  ]
+}

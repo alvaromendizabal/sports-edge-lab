@@ -83,3 +83,5 @@ The fixed model, weekly earlier-settled selection, highest observed 2026 validat
 [December 7 pregame source refresh at 23:51:29 UTC](forward/pregame-20261207T235129Z-04646dec/README.md)
 
 [All 41 named games with DraftKings-line picks at 23:54:39 UTC](forward/pregame-20261207T235439Z-draftkings/README.md)
+
+[2026 historical validation on The Odds API and native Kalshi](research/v167-validation/README.md)

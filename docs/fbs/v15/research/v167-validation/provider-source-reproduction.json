@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "148c52f1aeca2cfda5b34af7aca7ad36f6d276909cec7506feb410708842384c",
+  "file_receipts_verified": 1496,
+  "local_isolated_reproduction": true,
+  "original_provider_responses": 742,
+  "remaining_commands": 0,
+  "reproduced_901_provider_fixture_matches": true,
+  "verified_data_products": 8
+}

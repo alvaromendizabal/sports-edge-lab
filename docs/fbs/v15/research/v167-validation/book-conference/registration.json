@@ -1,0 +1,71 @@
+{
+  "cohort": "One common historical neighbor pool per model/year with dated nonmissing DK spread. Missing current model, identity, or bookmaker calls use the unchanged fixed side. Missing school in preseason FBS table carries an unknown classification, never automatically FCS.",
+  "donors": [
+    "FBS_V161_NATIVE_NEIGHBOR_DISAGREEMENT_R1",
+    "FBS V148 frozen football score residual bootstrap",
+    "NFL and NBA paired feature-removal rule; receiver estimates its own historical scale"
+  ],
+  "features": "Football projected total and margin, absolute DK implied home margin, signed DK minus model home margin, same named conference/home FBS-only/away FBS-only/two distinct conferences/independent/unknown stratum. Scale each numeric axis by earlier empirical IQR with minimum one point. One mismatch on conference context contributes 1 to squared distance. Equal distances break by historical game ID. No labeled current fixture scores enter input.",
+  "id": "FBS_V167_BOOK_AND_CONFERENCE_RESIDUALS_R1",
+  "lanes": [
+    [
+      "winner",
+      "established"
+    ],
+    [
+      "spread",
+      "certified"
+    ],
+    [
+      "total",
+      "certified"
+    ],
+    [
+      "spread",
+      "observed"
+    ],
+    [
+      "total",
+      "observed"
+    ]
+  ],
+  "methods": [
+    "historical_global",
+    "score_only",
+    "all",
+    "drop_score",
+    "drop_favorite",
+    "drop_disagreement",
+    "drop_conference",
+    "drop_sportsbook",
+    "book_margin",
+    "half_book_margin"
+  ],
+  "methods_detail": "historical_global uses every admissible earlier residual. score_only uses only projected margin and total. all uses both score axes, favorite axis, disagreement axis and conference context. Each drop removes its named axes with same K and historical eligibility. book_margin and half_book_margin additionally replace the center home margin with 100% or 50% DK margin, preserving the football projected total. Recompute historical residuals using the same center. Draw paired home/away errors from earlier games, round each team score to nearest integer, clip each at zero, evaluate native terms; P(YES)=0.5 selects NO.",
+  "metrics": "Annual correct, matched fixed/native-control, discordance, direct/fallback, Wilson interval; paired full-vs-drop using identical earlier rows and held rows. Cohort breakdown plus first changed games and prospective parameters. 2026 maximization is retrospective and selection-exposed.",
+  "models": [
+    "ridge2020",
+    "ridge2016",
+    "trees2020"
+  ],
+  "owner_manifest": "dba15a616efa664e0430037c36164d0df27f6d5116af80f4ad680785a44b166a",
+  "primary": [
+    "ridge2020",
+    "all",
+    192
+  ],
+  "prior_selection": "Per market and proof select highest 2025 correct among registered arms on identical contracts using only recorded settlements strictly before the first 2026 held week. Tie chooses the primary arm then simpler methods in registered order, then larger k, then model order. No 2024 qualified contracts; this selection is a sensitivity.",
+  "purpose": "Validate saved football score laws using a genuinely pregame DraftKings main spread and dated preseason conference membership. Reprice each already sealed outright, spread and total. No base model refits or original issue claims.",
+  "registered_utc": "2026-12-07T23:53:34.240413+00:00",
+  "sizes": [
+    64,
+    192
+  ],
+  "source": {
+    "dk_panel": "edc26e5671295a35eb66f9ee46989c2ef8bbc53014cb2cb24c37d3c04e43c89e",
+    "identities": "517298b515ac1ff612ff2caf817ccbf267aed307c97479b7df0872fcfacbb520",
+    "memberships": "Latest Wikipedia revision at or before August 1 of each target year, current (not future) affiliations only, audited alias mapping and publisher revision ID/date. Unresolved names isolated.",
+    "scores": "e7b4906873df58feceee4150cc9741b92ed56554b1873e237f7893953962ca4f"
+  },
+  "training": "For year Y, use forecasts and results for Y-2 and Y-1. Require saved fit trained before its target year, pregame projection features and bookmaker snapshot prior to the scoring cutoff, and earlier official game time plus seven days before held season. Align by game ID, teams, source clocks, original model identities and completed game score. No 2026 outcomes used in 2026 neighbor selection."
+}

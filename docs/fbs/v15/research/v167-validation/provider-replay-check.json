@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "Raw provider event and market clocks; verified football home/away orientation",
+    "Full native matched controls and frozen common fallback",
+    "Both earlier sportsbook sides as a signed handicap, with sportsbook pushes retained",
+    "All scores, matched denominators, ties and side/conditional/push probabilities on 123 pregame picks"
+  ],
+  "equal_price_pairs_checked": 406,
+  "future_offers_from_original_raw_verified": 123,
+  "games": 901,
+  "historical_raw_archive_sha256": "148c52f1aeca2cfda5b34af7aca7ad36f6d276909cec7506feb410708842384c",
+  "issued_board_sha256": "5888892c1938bf75ca710f3c158a8fedb2c3f8cd4a7ead3b289e7f6752dd65ff",
+  "main_started": false,
+  "native_decisions": 11862,
+  "owner": "FBS",
+  "production_manifest": "dba15a616efa664e0430037c36164d0df27f6d5116af80f4ad680785a44b166a",
+  "score_tape_sha256": "a5e9ce8676ab4d287cbe187d07f0084b6e7c9191d372264bf78c5b9dc9ada493",
+  "signed_spread_coincidences_checked": 5283,
+  "sportsbook_decisions": 7839,
+  "sportsbook_push_decisions": 42,
+  "validation_scorecards_sha256": "b4ac662e3a96cb105c6f3b7b516a964842070efcbc1907bc0b64b05d7612b47e",
+  "vendor_sha256": "56d70c2bac5ea8fcda0c8fda4027668628a74fcad5bb88d90dde3c66b1843de4",
+  "verified_cards": 24,
+  "verified_utc": "2026-12-08T00:00:05.389694+00:00"
+}

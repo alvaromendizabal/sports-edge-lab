@@ -10,3 +10,5 @@ V166 published its verified production board for 2026-12-07T23:43:40.866760+00:0
 | Public board SHA-256 | `cfbbe1e3ca26f18b3b86df882399adae9b7d23955a397f79db49144f52391a6a` |
 
 [Immutable production export](owner-runs/dba15a616efa664e0430037c36164d0df27f6d5116af80f4ad680785a44b166a/README.md) · [All public file digests](current/sync-receipt.json) · [Model and Kalshi scorecards](current/README.md) · [Full season](current/season.csv) · [Rolling picks](forward/week.md) · [All upcoming markets](current/all-upcoming.csv) · [V156–V158 recovery](../v14/owner-status.md)
+
+[Additional V167 source and validation evidence](research/v167-validation/README.md)

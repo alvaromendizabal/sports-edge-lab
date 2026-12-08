@@ -1,0 +1,357 @@
+{
+  "decisions_sha256": "03186a4b564d2ae65985801e62273482363b3abd7c6e90c197e50520acb2bc43",
+  "direct_decisions": 312303,
+  "expanded_winner": {
+    "ridge2016/all/192": {
+      "correct": 693,
+      "expanded_control": 620,
+      "expanded_model": 610,
+      "expanded_n": 816
+    },
+    "ridge2016/all/64": {
+      "correct": 697,
+      "expanded_control": 620,
+      "expanded_model": 614,
+      "expanded_n": 816
+    },
+    "ridge2016/book_margin/192": {
+      "correct": 701,
+      "expanded_control": 620,
+      "expanded_model": 618,
+      "expanded_n": 816
+    },
+    "ridge2016/book_margin/64": {
+      "correct": 697,
+      "expanded_control": 620,
+      "expanded_model": 614,
+      "expanded_n": 816
+    },
+    "ridge2016/drop_conference/192": {
+      "correct": 698,
+      "expanded_control": 620,
+      "expanded_model": 615,
+      "expanded_n": 816
+    },
+    "ridge2016/drop_conference/64": {
+      "correct": 694,
+      "expanded_control": 620,
+      "expanded_model": 612,
+      "expanded_n": 816
+    },
+    "ridge2016/drop_disagreement/192": {
+      "correct": 667,
+      "expanded_control": 620,
+      "expanded_model": 584,
+      "expanded_n": 816
+    },
+    "ridge2016/drop_disagreement/64": {
+      "correct": 673,
+      "expanded_control": 620,
+      "expanded_model": 590,
+      "expanded_n": 816
+    },
+    "ridge2016/drop_favorite/192": {
+      "correct": 701,
+      "expanded_control": 620,
+      "expanded_model": 618,
+      "expanded_n": 816
+    },
+    "ridge2016/drop_favorite/64": {
+      "correct": 699,
+      "expanded_control": 620,
+      "expanded_model": 616,
+      "expanded_n": 816
+    },
+    "ridge2016/drop_score/192": {
+      "correct": 696,
+      "expanded_control": 620,
+      "expanded_model": 613,
+      "expanded_n": 816
+    },
+    "ridge2016/drop_score/64": {
+      "correct": 692,
+      "expanded_control": 620,
+      "expanded_model": 609,
+      "expanded_n": 816
+    },
+    "ridge2016/drop_sportsbook/192": {
+      "correct": 669,
+      "expanded_control": 620,
+      "expanded_model": 586,
+      "expanded_n": 816
+    },
+    "ridge2016/drop_sportsbook/64": {
+      "correct": 668,
+      "expanded_control": 620,
+      "expanded_model": 585,
+      "expanded_n": 816
+    },
+    "ridge2016/half_book_margin/192": {
+      "correct": 702,
+      "expanded_control": 620,
+      "expanded_model": 619,
+      "expanded_n": 816
+    },
+    "ridge2016/half_book_margin/64": {
+      "correct": 702,
+      "expanded_control": 620,
+      "expanded_model": 619,
+      "expanded_n": 816
+    },
+    "ridge2016/historical_global/0": {
+      "correct": 667,
+      "expanded_control": 620,
+      "expanded_model": 584,
+      "expanded_n": 816
+    },
+    "ridge2016/score_only/192": {
+      "correct": 671,
+      "expanded_control": 620,
+      "expanded_model": 588,
+      "expanded_n": 816
+    },
+    "ridge2016/score_only/64": {
+      "correct": 667,
+      "expanded_control": 620,
+      "expanded_model": 585,
+      "expanded_n": 816
+    },
+    "ridge2020/all/192": {
+      "correct": 693,
+      "expanded_control": 620,
+      "expanded_model": 610,
+      "expanded_n": 816
+    },
+    "ridge2020/all/64": {
+      "correct": 694,
+      "expanded_control": 620,
+      "expanded_model": 611,
+      "expanded_n": 816
+    },
+    "ridge2020/book_margin/192": {
+      "correct": 700,
+      "expanded_control": 620,
+      "expanded_model": 617,
+      "expanded_n": 816
+    },
+    "ridge2020/book_margin/64": {
+      "correct": 701,
+      "expanded_control": 620,
+      "expanded_model": 618,
+      "expanded_n": 816
+    },
+    "ridge2020/drop_conference/192": {
+      "correct": 696,
+      "expanded_control": 620,
+      "expanded_model": 613,
+      "expanded_n": 816
+    },
+    "ridge2020/drop_conference/64": {
+      "correct": 689,
+      "expanded_control": 620,
+      "expanded_model": 607,
+      "expanded_n": 816
+    },
+    "ridge2020/drop_disagreement/192": {
+      "correct": 666,
+      "expanded_control": 620,
+      "expanded_model": 583,
+      "expanded_n": 816
+    },
+    "ridge2020/drop_disagreement/64": {
+      "correct": 674,
+      "expanded_control": 620,
+      "expanded_model": 591,
+      "expanded_n": 816
+    },
+    "ridge2020/drop_favorite/192": {
+      "correct": 696,
+      "expanded_control": 620,
+      "expanded_model": 613,
+      "expanded_n": 816
+    },
+    "ridge2020/drop_favorite/64": {
+      "correct": 693,
+      "expanded_control": 620,
+      "expanded_model": 611,
+      "expanded_n": 816
+    },
+    "ridge2020/drop_score/192": {
+      "correct": 700,
+      "expanded_control": 620,
+      "expanded_model": 617,
+      "expanded_n": 816
+    },
+    "ridge2020/drop_score/64": {
+      "correct": 694,
+      "expanded_control": 620,
+      "expanded_model": 611,
+      "expanded_n": 816
+    },
+    "ridge2020/drop_sportsbook/192": {
+      "correct": 665,
+      "expanded_control": 620,
+      "expanded_model": 582,
+      "expanded_n": 816
+    },
+    "ridge2020/drop_sportsbook/64": {
+      "correct": 676,
+      "expanded_control": 620,
+      "expanded_model": 593,
+      "expanded_n": 816
+    },
+    "ridge2020/half_book_margin/192": {
+      "correct": 704,
+      "expanded_control": 620,
+      "expanded_model": 621,
+      "expanded_n": 816
+    },
+    "ridge2020/half_book_margin/64": {
+      "correct": 702,
+      "expanded_control": 620,
+      "expanded_model": 619,
+      "expanded_n": 816
+    },
+    "ridge2020/historical_global/0": {
+      "correct": 662,
+      "expanded_control": 620,
+      "expanded_model": 579,
+      "expanded_n": 816
+    },
+    "ridge2020/score_only/192": {
+      "correct": 673,
+      "expanded_control": 620,
+      "expanded_model": 590,
+      "expanded_n": 816
+    },
+    "ridge2020/score_only/64": {
+      "correct": 667,
+      "expanded_control": 620,
+      "expanded_model": 585,
+      "expanded_n": 816
+    },
+    "trees2020/all/192": {
+      "correct": 690,
+      "expanded_control": 620,
+      "expanded_model": 607,
+      "expanded_n": 816
+    },
+    "trees2020/all/64": {
+      "correct": 687,
+      "expanded_control": 620,
+      "expanded_model": 604,
+      "expanded_n": 816
+    },
+    "trees2020/book_margin/192": {
+      "correct": 698,
+      "expanded_control": 620,
+      "expanded_model": 615,
+      "expanded_n": 816
+    },
+    "trees2020/book_margin/64": {
+      "correct": 699,
+      "expanded_control": 620,
+      "expanded_model": 616,
+      "expanded_n": 816
+    },
+    "trees2020/drop_conference/192": {
+      "correct": 696,
+      "expanded_control": 620,
+      "expanded_model": 613,
+      "expanded_n": 816
+    },
+    "trees2020/drop_conference/64": {
+      "correct": 693,
+      "expanded_control": 620,
+      "expanded_model": 611,
+      "expanded_n": 816
+    },
+    "trees2020/drop_disagreement/192": {
+      "correct": 669,
+      "expanded_control": 620,
+      "expanded_model": 586,
+      "expanded_n": 816
+    },
+    "trees2020/drop_disagreement/64": {
+      "correct": 670,
+      "expanded_control": 620,
+      "expanded_model": 588,
+      "expanded_n": 816
+    },
+    "trees2020/drop_favorite/192": {
+      "correct": 689,
+      "expanded_control": 620,
+      "expanded_model": 606,
+      "expanded_n": 816
+    },
+    "trees2020/drop_favorite/64": {
+      "correct": 694,
+      "expanded_control": 620,
+      "expanded_model": 611,
+      "expanded_n": 816
+    },
+    "trees2020/drop_score/192": {
+      "correct": 697,
+      "expanded_control": 620,
+      "expanded_model": 614,
+      "expanded_n": 816
+    },
+    "trees2020/drop_score/64": {
+      "correct": 695,
+      "expanded_control": 620,
+      "expanded_model": 612,
+      "expanded_n": 816
+    },
+    "trees2020/drop_sportsbook/192": {
+      "correct": 673,
+      "expanded_control": 620,
+      "expanded_model": 590,
+      "expanded_n": 816
+    },
+    "trees2020/drop_sportsbook/64": {
+      "correct": 672,
+      "expanded_control": 620,
+      "expanded_model": 589,
+      "expanded_n": 816
+    },
+    "trees2020/half_book_margin/192": {
+      "correct": 692,
+      "expanded_control": 620,
+      "expanded_model": 609,
+      "expanded_n": 816
+    },
+    "trees2020/half_book_margin/64": {
+      "correct": 689,
+      "expanded_control": 620,
+      "expanded_model": 606,
+      "expanded_n": 816
+    },
+    "trees2020/historical_global/0": {
+      "correct": 671,
+      "expanded_control": 620,
+      "expanded_model": 588,
+      "expanded_n": 816
+    },
+    "trees2020/score_only/192": {
+      "correct": 671,
+      "expanded_control": 620,
+      "expanded_model": 588,
+      "expanded_n": 816
+    },
+    "trees2020/score_only/64": {
+      "correct": 671,
+      "expanded_control": 620,
+      "expanded_model": 589,
+      "expanded_n": 816
+    }
+  },
+  "fallback_decisions": 15960,
+  "inputs": {
+    "VALIDATION_PICKS.csv.gz": "4131a66e8d02f1d11cd5d8d4b6ed81862c61e30d6ea05c652a64e1a2b75e0362",
+    "settlements.jsonl": "a70b0b063c367798ed796ff16e5124baa13eeaebd42b249bc19743a4336f631d",
+    "targets.jsonl": "c917b598c5cddeeda6af8a028c6d906ed1eaa3a9cfadc9165fefd38523f16f66"
+  },
+  "verified_decisions": 328263,
+  "verified_folds": 6,
+  "verified_scorecards": 570
+}
