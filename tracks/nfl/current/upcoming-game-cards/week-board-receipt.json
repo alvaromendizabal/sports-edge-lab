@@ -17,5 +17,17 @@
   "report": "Public rows from the verified paid snapshot. Derived cards retain the earlier model issue time.",
   "week_picks_sha256": "1aecf1c9efc6472095aa29f81f6bceacae1ee61716c930322112dc33de2c4bdf",
   "refresh_check_utc": "2026-12-08T15:52:19Z",
-  "refresh_status": "AWS reauthentication required before provider request"
+  "refresh_status": "AWS reauthentication required before provider request",
+  "projected_scores": 15,
+  "original_forecast_sources": {
+    "Saved margin and total distributions": 14,
+    "Registered score and rest model": 1
+  },
+  "offer_status": {
+    "Earlier pair \u00b7 newer team YES": 14,
+    "Paired prices observed": 28,
+    "Earlier pair \u00b7 latest menu absent": 3
+  },
+  "score_projection_sha256": "b1a23dc86bf8a73e7aa5c41e6c3dff3aa984721cb012076ab1255cc007c046b4",
+  "offer_status_sha256": "160f028c9ad69122917febae7ae10b43ee8131416aa24ae2845b98b19a5c66db"
 }
