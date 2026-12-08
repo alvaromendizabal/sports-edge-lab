@@ -1,0 +1,34 @@
+{
+  "base_refits": 0,
+  "held_decisions": 112446,
+  "independent_issues": 0,
+  "native_membership": {
+    "missing lower or upper same-cutoff native pair": 964,
+    "no matching immutable native target digest": 2810,
+    "verified exact native bracket": 8720
+  },
+  "native_selected_targets": 3053,
+  "output_sha256": {
+    "decisions.csv.gz": "e1eedbb7fe82e8d0e1ed5de75212c9e3bf5c48068196ed4850af3a82775a4bd1",
+    "membership.csv": "15c04dfd6ae70a91a2b5423a7389005b5b1542915258bb60118e54553fdb0098",
+    "native-bracket-gaps.csv": "0a9ded6eb25c0b5111a3a94959440a5d8b73a03caf1f769c72c6a811cd4aeaa5",
+    "scorecards.csv": "7d3abeea6e0098c756f01b817be52354ca9dd14a0449a8945383c1bf2266cc51",
+    "weekly-locks.csv": "41c672611bbb550fc03a3cc14ab7d63d70e8a03d57a9eeb5ab97db822a01ffe3"
+  },
+  "panel_source_contracts": 12494,
+  "proven_best": null,
+  "registration_sha256": "6462a5c1577b85784cd0ab6391057b3554fb2ef11200266cc24f298b8b927415",
+  "retained_tail_prior_witness_pairs": 1211,
+  "scorecards": 144,
+  "settlements_sha256": "a2f42d432e99214d83664150aa4a640f8dec88063a4a4584e63a154970df30f9",
+  "source_menu_digests": 1898,
+  "source_sha256": {
+    "menus.jsonl.gz": "04083d73c6b6cd081510327d264e75f3a58a2803150daf9315c2765915138ba6",
+    "targets.jsonl": "c917b598c5cddeeda6af8a028c6d906ed1eaa3a9cfadc9165fefd38523f16f66",
+    "v173-ncaa-decisions.csv.gz": "1ff8da77c32dc0bb811471145661000af52fbb031610730c1211b572981d76cc",
+    "v173-ncaa-proof.json": "525a18d73bd0e54d95c7af4d79ce54ed1e604d4b58ba35d670583c4500364612",
+    "v173-ncaa-registration.json": "2f94ce8dc4be8d7acbda4a5380f153f854af8d5ad34da984e5a3996d4baf54c1"
+  },
+  "study": "FBS_V176_NATIVE_BRACKET_TAIL_AGREEMENT_R1",
+  "weekly_locks": 240
+}

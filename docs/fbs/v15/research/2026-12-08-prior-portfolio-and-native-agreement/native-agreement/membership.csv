@@ -1,0 +1,17 @@
+panel,market,score_witness,graded,verified_native_brackets,signed_tails,both_direct_components,agreeing_direct
+latest available including cached native,spread,literal,899,839,402,374,189
+latest available including cached native,spread,official_binary,899,839,729,685,358
+latest available including cached native,total,literal,900,752,402,335,185
+latest available including cached native,total,official_binary,900,752,729,611,319
+native certified or established,spread,literal,658,633,285,274,135
+native certified or established,spread,official_binary,658,633,534,516,259
+native certified or established,total,literal,606,545,282,258,139
+native certified or established,total,official_binary,606,545,500,454,231
+native observed,spread,literal,897,839,401,374,189
+native observed,spread,official_binary,897,839,727,685,358
+native observed,total,literal,892,752,397,335,185
+native observed,total,official_binary,892,752,721,611,319
+provider observed,spread,literal,630,0,360,0,0
+provider observed,spread,official_binary,630,0,599,0,0
+provider observed,total,literal,765,0,385,0,0
+provider observed,total,official_binary,765,0,659,0,0

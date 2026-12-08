@@ -1,0 +1,241 @@
+panel,market,score_witness,freeze,earlier_settled,held,selected_arm
+latest available including cached native,spread,literal,2026-08-29T15:45:00+00:00,0,8,market
+latest available including cached native,spread,literal,2026-09-03T21:45:00+00:00,8,90,market
+latest available including cached native,spread,literal,2026-09-07T23:15:00+00:00,98,87,market
+latest available including cached native,spread,literal,2026-09-17T23:15:00+00:00,185,75,market
+latest available including cached native,spread,literal,2026-09-24T23:15:00+00:00,260,70,market
+latest available including cached native,spread,literal,2026-10-01T23:45:00+00:00,330,58,market
+latest available including cached native,spread,literal,2026-10-06T23:45:00+00:00,388,58,half signed tail
+latest available including cached native,spread,literal,2026-10-13T22:45:00+00:00,446,62,half signed tail
+latest available including cached native,spread,literal,2026-10-20T22:45:00+00:00,508,56,half signed tail
+latest available including cached native,spread,literal,2026-10-27T22:45:00+00:00,564,56,half signed tail
+latest available including cached native,spread,literal,2026-11-03T23:45:00+00:00,620,63,half signed tail
+latest available including cached native,spread,literal,2026-11-10T23:45:00+00:00,683,67,half signed tail
+latest available including cached native,spread,literal,2026-11-17T22:45:00+00:00,750,70,signed tail
+latest available including cached native,spread,literal,2026-11-24T23:45:00+00:00,820,69,half signed tail
+latest available including cached native,spread,literal,2026-12-04T22:45:00+00:00,889,10,half signed tail
+latest available including cached native,spread,official_binary,2026-08-29T15:45:00+00:00,0,8,market
+latest available including cached native,spread,official_binary,2026-09-03T21:45:00+00:00,8,90,market
+latest available including cached native,spread,official_binary,2026-09-07T23:15:00+00:00,98,87,market
+latest available including cached native,spread,official_binary,2026-09-17T23:15:00+00:00,185,75,market
+latest available including cached native,spread,official_binary,2026-09-24T23:15:00+00:00,260,70,market
+latest available including cached native,spread,official_binary,2026-10-01T23:45:00+00:00,330,58,market
+latest available including cached native,spread,official_binary,2026-10-06T23:45:00+00:00,388,58,market
+latest available including cached native,spread,official_binary,2026-10-13T22:45:00+00:00,446,62,market
+latest available including cached native,spread,official_binary,2026-10-20T22:45:00+00:00,508,56,market
+latest available including cached native,spread,official_binary,2026-10-27T22:45:00+00:00,564,56,market
+latest available including cached native,spread,official_binary,2026-11-03T23:45:00+00:00,620,63,market
+latest available including cached native,spread,official_binary,2026-11-10T23:45:00+00:00,683,67,market
+latest available including cached native,spread,official_binary,2026-11-17T22:45:00+00:00,750,70,market
+latest available including cached native,spread,official_binary,2026-11-24T23:45:00+00:00,820,69,market
+latest available including cached native,spread,official_binary,2026-12-04T22:45:00+00:00,889,10,market
+latest available including cached native,total,literal,2026-08-29T15:45:00+00:00,0,8,market
+latest available including cached native,total,literal,2026-09-03T21:45:00+00:00,8,90,market
+latest available including cached native,total,literal,2026-09-07T23:15:00+00:00,98,87,market
+latest available including cached native,total,literal,2026-09-17T23:15:00+00:00,185,74,market
+latest available including cached native,total,literal,2026-09-24T23:15:00+00:00,259,71,direct bracket and tail agreement
+latest available including cached native,total,literal,2026-10-01T23:45:00+00:00,330,59,verified native bracket
+latest available including cached native,total,literal,2026-10-06T23:45:00+00:00,389,58,signed tail
+latest available including cached native,total,literal,2026-10-13T22:45:00+00:00,447,62,market
+latest available including cached native,total,literal,2026-10-20T22:45:00+00:00,509,56,market
+latest available including cached native,total,literal,2026-10-27T22:45:00+00:00,565,56,market
+latest available including cached native,total,literal,2026-11-03T23:45:00+00:00,621,63,market
+latest available including cached native,total,literal,2026-11-10T23:45:00+00:00,684,67,market
+latest available including cached native,total,literal,2026-11-17T22:45:00+00:00,751,70,market
+latest available including cached native,total,literal,2026-11-24T23:45:00+00:00,821,69,market
+latest available including cached native,total,literal,2026-12-04T22:45:00+00:00,890,10,market
+latest available including cached native,total,official_binary,2026-08-29T15:45:00+00:00,0,8,market
+latest available including cached native,total,official_binary,2026-09-03T21:45:00+00:00,8,90,market
+latest available including cached native,total,official_binary,2026-09-07T23:15:00+00:00,98,87,market
+latest available including cached native,total,official_binary,2026-09-17T23:15:00+00:00,185,74,signed tail
+latest available including cached native,total,official_binary,2026-09-24T23:15:00+00:00,259,71,signed tail
+latest available including cached native,total,official_binary,2026-10-01T23:45:00+00:00,330,59,signed tail
+latest available including cached native,total,official_binary,2026-10-06T23:45:00+00:00,389,58,signed tail
+latest available including cached native,total,official_binary,2026-10-13T22:45:00+00:00,447,62,half signed tail
+latest available including cached native,total,official_binary,2026-10-20T22:45:00+00:00,509,56,signed tail
+latest available including cached native,total,official_binary,2026-10-27T22:45:00+00:00,565,56,market
+latest available including cached native,total,official_binary,2026-11-03T23:45:00+00:00,621,63,market
+latest available including cached native,total,official_binary,2026-11-10T23:45:00+00:00,684,67,market
+latest available including cached native,total,official_binary,2026-11-17T22:45:00+00:00,751,70,market
+latest available including cached native,total,official_binary,2026-11-24T23:45:00+00:00,821,69,market
+latest available including cached native,total,official_binary,2026-12-04T22:45:00+00:00,890,10,market
+native certified or established,spread,literal,2026-08-29T15:45:00+00:00,0,7,market
+native certified or established,spread,literal,2026-09-03T21:45:00+00:00,7,67,market
+native certified or established,spread,literal,2026-09-07T23:15:00+00:00,74,66,market
+native certified or established,spread,literal,2026-09-17T23:15:00+00:00,140,53,market
+native certified or established,spread,literal,2026-09-24T23:15:00+00:00,193,54,market
+native certified or established,spread,literal,2026-10-01T23:45:00+00:00,247,42,market
+native certified or established,spread,literal,2026-10-06T23:45:00+00:00,289,41,half signed tail
+native certified or established,spread,literal,2026-10-13T22:45:00+00:00,330,40,half signed tail
+native certified or established,spread,literal,2026-10-20T22:45:00+00:00,370,42,half signed tail
+native certified or established,spread,literal,2026-10-27T22:45:00+00:00,412,45,half signed tail
+native certified or established,spread,literal,2026-11-03T23:45:00+00:00,457,38,half signed tail
+native certified or established,spread,literal,2026-11-10T23:45:00+00:00,495,49,half signed tail
+native certified or established,spread,literal,2026-11-17T22:45:00+00:00,544,51,half signed tail
+native certified or established,spread,literal,2026-11-24T23:45:00+00:00,595,53,half signed tail
+native certified or established,spread,literal,2026-12-04T22:45:00+00:00,648,10,half signed tail
+native certified or established,spread,official_binary,2026-08-29T15:45:00+00:00,0,7,market
+native certified or established,spread,official_binary,2026-09-03T21:45:00+00:00,7,67,market
+native certified or established,spread,official_binary,2026-09-07T23:15:00+00:00,74,66,market
+native certified or established,spread,official_binary,2026-09-17T23:15:00+00:00,140,53,market
+native certified or established,spread,official_binary,2026-09-24T23:15:00+00:00,193,54,market
+native certified or established,spread,official_binary,2026-10-01T23:45:00+00:00,247,42,market
+native certified or established,spread,official_binary,2026-10-06T23:45:00+00:00,289,41,signed tail
+native certified or established,spread,official_binary,2026-10-13T22:45:00+00:00,330,40,signed tail
+native certified or established,spread,official_binary,2026-10-20T22:45:00+00:00,370,42,market
+native certified or established,spread,official_binary,2026-10-27T22:45:00+00:00,412,45,market
+native certified or established,spread,official_binary,2026-11-03T23:45:00+00:00,457,38,market
+native certified or established,spread,official_binary,2026-11-10T23:45:00+00:00,495,49,market
+native certified or established,spread,official_binary,2026-11-17T22:45:00+00:00,544,51,market
+native certified or established,spread,official_binary,2026-11-24T23:45:00+00:00,595,53,market
+native certified or established,spread,official_binary,2026-12-04T22:45:00+00:00,648,10,market
+native certified or established,total,literal,2026-08-29T15:45:00+00:00,0,5,market
+native certified or established,total,literal,2026-09-03T21:45:00+00:00,5,65,market
+native certified or established,total,literal,2026-09-07T23:15:00+00:00,70,46,market
+native certified or established,total,literal,2026-09-17T23:15:00+00:00,116,42,market
+native certified or established,total,literal,2026-09-25T19:45:00+00:00,158,51,verified native bracket
+native certified or established,total,literal,2026-10-01T23:45:00+00:00,209,39,verified native bracket
+native certified or established,total,literal,2026-10-06T23:45:00+00:00,248,40,verified native bracket
+native certified or established,total,literal,2026-10-13T22:45:00+00:00,288,43,verified native bracket
+native certified or established,total,literal,2026-10-20T22:45:00+00:00,331,39,verified native bracket
+native certified or established,total,literal,2026-10-27T22:45:00+00:00,370,40,market
+native certified or established,total,literal,2026-11-03T23:45:00+00:00,410,43,verified native bracket
+native certified or established,total,literal,2026-11-10T23:45:00+00:00,453,44,market
+native certified or established,total,literal,2026-11-17T22:45:00+00:00,497,45,market
+native certified or established,total,literal,2026-11-24T23:45:00+00:00,542,54,verified native bracket
+native certified or established,total,literal,2026-12-04T22:45:00+00:00,596,10,verified native bracket
+native certified or established,total,official_binary,2026-08-29T15:45:00+00:00,0,5,market
+native certified or established,total,official_binary,2026-09-03T21:45:00+00:00,5,65,market
+native certified or established,total,official_binary,2026-09-07T23:15:00+00:00,70,46,market
+native certified or established,total,official_binary,2026-09-17T23:15:00+00:00,116,42,signed tail
+native certified or established,total,official_binary,2026-09-25T19:45:00+00:00,158,51,verified native bracket
+native certified or established,total,official_binary,2026-10-01T23:45:00+00:00,209,39,verified native bracket
+native certified or established,total,official_binary,2026-10-06T23:45:00+00:00,248,40,verified native bracket
+native certified or established,total,official_binary,2026-10-13T22:45:00+00:00,288,43,verified native bracket
+native certified or established,total,official_binary,2026-10-20T22:45:00+00:00,331,39,verified native bracket
+native certified or established,total,official_binary,2026-10-27T22:45:00+00:00,370,40,market
+native certified or established,total,official_binary,2026-11-03T23:45:00+00:00,410,43,verified native bracket
+native certified or established,total,official_binary,2026-11-10T23:45:00+00:00,453,44,market
+native certified or established,total,official_binary,2026-11-17T22:45:00+00:00,497,45,market
+native certified or established,total,official_binary,2026-11-24T23:45:00+00:00,542,54,verified native bracket
+native certified or established,total,official_binary,2026-12-04T22:45:00+00:00,596,10,verified native bracket
+native observed,spread,literal,2026-08-29T15:45:00+00:00,0,8,market
+native observed,spread,literal,2026-09-03T21:45:00+00:00,8,90,market
+native observed,spread,literal,2026-09-07T23:15:00+00:00,98,87,market
+native observed,spread,literal,2026-09-17T23:15:00+00:00,185,74,market
+native observed,spread,literal,2026-09-24T23:15:00+00:00,259,70,market
+native observed,spread,literal,2026-10-01T23:45:00+00:00,329,58,market
+native observed,spread,literal,2026-10-06T23:45:00+00:00,387,58,half signed tail
+native observed,spread,literal,2026-10-13T22:45:00+00:00,445,62,half signed tail
+native observed,spread,literal,2026-10-20T22:45:00+00:00,507,56,half signed tail
+native observed,spread,literal,2026-10-27T22:45:00+00:00,563,56,half signed tail
+native observed,spread,literal,2026-11-03T23:45:00+00:00,619,63,half signed tail
+native observed,spread,literal,2026-11-10T23:45:00+00:00,682,67,half signed tail
+native observed,spread,literal,2026-11-17T22:45:00+00:00,749,69,signed tail
+native observed,spread,literal,2026-11-24T23:45:00+00:00,818,69,half signed tail
+native observed,spread,literal,2026-12-04T22:45:00+00:00,887,10,half signed tail
+native observed,spread,official_binary,2026-08-29T15:45:00+00:00,0,8,market
+native observed,spread,official_binary,2026-09-03T21:45:00+00:00,8,90,market
+native observed,spread,official_binary,2026-09-07T23:15:00+00:00,98,87,market
+native observed,spread,official_binary,2026-09-17T23:15:00+00:00,185,74,market
+native observed,spread,official_binary,2026-09-24T23:15:00+00:00,259,70,market
+native observed,spread,official_binary,2026-10-01T23:45:00+00:00,329,58,market
+native observed,spread,official_binary,2026-10-06T23:45:00+00:00,387,58,market
+native observed,spread,official_binary,2026-10-13T22:45:00+00:00,445,62,market
+native observed,spread,official_binary,2026-10-20T22:45:00+00:00,507,56,market
+native observed,spread,official_binary,2026-10-27T22:45:00+00:00,563,56,market
+native observed,spread,official_binary,2026-11-03T23:45:00+00:00,619,63,market
+native observed,spread,official_binary,2026-11-10T23:45:00+00:00,682,67,market
+native observed,spread,official_binary,2026-11-17T22:45:00+00:00,749,69,market
+native observed,spread,official_binary,2026-11-24T23:45:00+00:00,818,69,market
+native observed,spread,official_binary,2026-12-04T22:45:00+00:00,887,10,market
+native observed,total,literal,2026-08-29T15:45:00+00:00,0,8,market
+native observed,total,literal,2026-09-03T21:45:00+00:00,8,90,market
+native observed,total,literal,2026-09-07T23:15:00+00:00,98,87,market
+native observed,total,literal,2026-09-17T23:15:00+00:00,185,72,market
+native observed,total,literal,2026-09-24T23:15:00+00:00,257,71,direct bracket and tail agreement
+native observed,total,literal,2026-10-01T23:45:00+00:00,328,58,verified native bracket
+native observed,total,literal,2026-10-06T23:45:00+00:00,386,58,market
+native observed,total,literal,2026-10-13T22:45:00+00:00,444,62,market
+native observed,total,literal,2026-10-20T22:45:00+00:00,506,56,market
+native observed,total,literal,2026-10-27T22:45:00+00:00,562,55,market
+native observed,total,literal,2026-11-03T23:45:00+00:00,617,60,market
+native observed,total,literal,2026-11-10T23:45:00+00:00,677,67,market
+native observed,total,literal,2026-11-17T22:45:00+00:00,744,69,market
+native observed,total,literal,2026-11-24T23:45:00+00:00,813,69,market
+native observed,total,literal,2026-12-04T22:45:00+00:00,882,10,market
+native observed,total,official_binary,2026-08-29T15:45:00+00:00,0,8,market
+native observed,total,official_binary,2026-09-03T21:45:00+00:00,8,90,market
+native observed,total,official_binary,2026-09-07T23:15:00+00:00,98,87,market
+native observed,total,official_binary,2026-09-17T23:15:00+00:00,185,72,signed tail
+native observed,total,official_binary,2026-09-24T23:15:00+00:00,257,71,signed tail
+native observed,total,official_binary,2026-10-01T23:45:00+00:00,328,58,verified native bracket
+native observed,total,official_binary,2026-10-06T23:45:00+00:00,386,58,market
+native observed,total,official_binary,2026-10-13T22:45:00+00:00,444,62,market
+native observed,total,official_binary,2026-10-20T22:45:00+00:00,506,56,signed tail
+native observed,total,official_binary,2026-10-27T22:45:00+00:00,562,55,market
+native observed,total,official_binary,2026-11-03T23:45:00+00:00,617,60,market
+native observed,total,official_binary,2026-11-10T23:45:00+00:00,677,67,market
+native observed,total,official_binary,2026-11-17T22:45:00+00:00,744,69,market
+native observed,total,official_binary,2026-11-24T23:45:00+00:00,813,69,market
+native observed,total,official_binary,2026-12-04T22:45:00+00:00,882,10,market
+provider observed,spread,literal,2026-08-29T15:45:00+00:00,0,3,market
+provider observed,spread,literal,2026-09-03T23:45:00+00:00,3,20,market
+provider observed,spread,literal,2026-09-11T23:15:00+00:00,23,22,market
+provider observed,spread,literal,2026-09-17T23:15:00+00:00,45,28,market
+provider observed,spread,literal,2026-09-24T23:15:00+00:00,73,32,market
+provider observed,spread,literal,2026-10-02T00:45:00+00:00,105,51,market
+provider observed,spread,literal,2026-10-06T23:45:00+00:00,156,53,half signed tail
+provider observed,spread,literal,2026-10-13T22:45:00+00:00,209,57,half signed tail
+provider observed,spread,literal,2026-10-20T22:45:00+00:00,266,54,half signed tail
+provider observed,spread,literal,2026-10-27T22:45:00+00:00,320,51,half signed tail
+provider observed,spread,literal,2026-11-03T23:45:00+00:00,371,60,half signed tail
+provider observed,spread,literal,2026-11-10T23:45:00+00:00,431,65,half signed tail
+provider observed,spread,literal,2026-11-17T22:45:00+00:00,496,60,signed tail
+provider observed,spread,literal,2026-11-24T23:45:00+00:00,556,64,half signed tail
+provider observed,spread,literal,2026-12-04T22:45:00+00:00,620,10,half signed tail
+provider observed,spread,official_binary,2026-08-29T15:45:00+00:00,0,3,market
+provider observed,spread,official_binary,2026-09-03T23:45:00+00:00,3,20,market
+provider observed,spread,official_binary,2026-09-11T23:15:00+00:00,23,22,market
+provider observed,spread,official_binary,2026-09-17T23:15:00+00:00,45,28,market
+provider observed,spread,official_binary,2026-09-24T23:15:00+00:00,73,32,market
+provider observed,spread,official_binary,2026-10-02T00:45:00+00:00,105,51,market
+provider observed,spread,official_binary,2026-10-06T23:45:00+00:00,156,53,market
+provider observed,spread,official_binary,2026-10-13T22:45:00+00:00,209,57,market
+provider observed,spread,official_binary,2026-10-20T22:45:00+00:00,266,54,market
+provider observed,spread,official_binary,2026-10-27T22:45:00+00:00,320,51,market
+provider observed,spread,official_binary,2026-11-03T23:45:00+00:00,371,60,market
+provider observed,spread,official_binary,2026-11-10T23:45:00+00:00,431,65,market
+provider observed,spread,official_binary,2026-11-17T22:45:00+00:00,496,60,market
+provider observed,spread,official_binary,2026-11-24T23:45:00+00:00,556,64,market
+provider observed,spread,official_binary,2026-12-04T22:45:00+00:00,620,10,market
+provider observed,total,literal,2026-08-29T15:45:00+00:00,0,3,market
+provider observed,total,literal,2026-09-03T21:45:00+00:00,3,54,market
+provider observed,total,literal,2026-09-10T23:45:00+00:00,57,52,market
+provider observed,total,literal,2026-09-17T23:15:00+00:00,109,46,market
+provider observed,total,literal,2026-09-24T23:15:00+00:00,155,48,signed tail
+provider observed,total,literal,2026-10-02T00:45:00+00:00,203,58,signed tail
+provider observed,total,literal,2026-10-06T23:45:00+00:00,261,57,signed tail
+provider observed,total,literal,2026-10-13T22:45:00+00:00,318,62,signed tail
+provider observed,total,literal,2026-10-20T22:45:00+00:00,380,55,signed tail
+provider observed,total,literal,2026-10-27T22:45:00+00:00,435,55,signed tail
+provider observed,total,literal,2026-11-03T23:45:00+00:00,490,62,signed tail
+provider observed,total,literal,2026-11-10T23:45:00+00:00,552,66,market
+provider observed,total,literal,2026-11-17T22:45:00+00:00,618,69,market
+provider observed,total,literal,2026-11-24T23:45:00+00:00,687,68,market
+provider observed,total,literal,2026-12-04T22:45:00+00:00,755,10,market
+provider observed,total,official_binary,2026-08-29T15:45:00+00:00,0,3,market
+provider observed,total,official_binary,2026-09-03T21:45:00+00:00,3,54,market
+provider observed,total,official_binary,2026-09-10T23:45:00+00:00,57,52,market
+provider observed,total,official_binary,2026-09-17T23:15:00+00:00,109,46,signed tail
+provider observed,total,official_binary,2026-09-24T23:15:00+00:00,155,48,signed tail
+provider observed,total,official_binary,2026-10-02T00:45:00+00:00,203,58,signed tail
+provider observed,total,official_binary,2026-10-06T23:45:00+00:00,261,57,half signed tail
+provider observed,total,official_binary,2026-10-13T22:45:00+00:00,318,62,half signed tail
+provider observed,total,official_binary,2026-10-20T22:45:00+00:00,380,55,signed tail
+provider observed,total,official_binary,2026-10-27T22:45:00+00:00,435,55,half signed tail
+provider observed,total,official_binary,2026-11-03T23:45:00+00:00,490,62,half signed tail
+provider observed,total,official_binary,2026-11-10T23:45:00+00:00,552,66,market
+provider observed,total,official_binary,2026-11-17T22:45:00+00:00,618,69,market
+provider observed,total,official_binary,2026-11-24T23:45:00+00:00,687,68,market
+provider observed,total,official_binary,2026-12-04T22:45:00+00:00,755,10,market

@@ -1,0 +1,15 @@
+{
+  "owner_manifest_sha256": "d08b9c95773682d975bff56d0dfbe3d22e4f90ee949094fe7c1ee0ce87140516",
+  "verified_public_bundle_sha256": "1a249ee3083e9b48732d1adf5a42d7fbb9d752ea2fc464001180e5e110bf97fe",
+  "run_id": "20261208T165633615357Z-c26fe2f7",
+  "as_of_utc": "2026-12-08T16:57:20.733667+00:00",
+  "registry_commit": "dbb24a3cf7e00fb46f5e6cffd03bdd260d2bc9b7",
+  "registry_rows": 185,
+  "new_donor_rows": [
+    183,
+    184,
+    185
+  ],
+  "recovered_2024_official_fixtures": 919,
+  "verified_priced_2024_native_targets": 0
+}

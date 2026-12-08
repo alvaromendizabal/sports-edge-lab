@@ -1,0 +1,145 @@
+panel,market,portfolio,rule,correct,graded,kalshi_correct,wrong,model_only,kalshi_only,direct,fallback,wilson95_low,wilson95_high,more_for_70,missing_from_901
+latest available including cached native,spread,literal,market,460,899,460,439,0,0,0,899,0.479024,0.544236,170,2
+latest available including cached native,spread,literal,signed tail,475,899,460,424,111,96,402,497,0.495682,0.560806,155,2
+latest available including cached native,spread,literal,half signed tail,478,899,460,421,106,88,402,497,0.499018,0.564116,152,2
+latest available including cached native,spread,literal,archived else half tail,478,899,460,421,106,88,402,497,0.499018,0.564116,152,2
+latest available including cached native,spread,literal,verified native bracket,440,899,460,459,76,96,839,60,0.45687,0.522085,190,2
+latest available including cached native,spread,literal,half verified native bracket,453,899,460,446,41,48,839,60,0.471263,0.53649,177,2
+latest available including cached native,spread,literal,archived else half native bracket,453,899,460,446,41,48,839,60,0.471263,0.53649,177,2
+latest available including cached native,spread,literal,direct bracket and tail agreement,457,899,460,442,23,26,189,710,0.475697,0.540917,173,2
+latest available including cached native,spread,literal,earlier weekly choice,469,899,460,430,93,84,352,547,0.489014,0.554183,161,2
+latest available including cached native,spread,official_binary,market,460,899,460,439,0,0,0,899,0.479024,0.544236,170,2
+latest available including cached native,spread,official_binary,signed tail,440,899,460,459,171,191,729,170,0.45687,0.522085,190,2
+latest available including cached native,spread,official_binary,half signed tail,444,899,460,455,161,177,729,170,0.461296,0.52652,186,2
+latest available including cached native,spread,official_binary,archived else half tail,444,899,460,455,161,177,729,170,0.461296,0.52652,186,2
+latest available including cached native,spread,official_binary,verified native bracket,440,899,460,459,76,96,839,60,0.45687,0.522085,190,2
+latest available including cached native,spread,official_binary,half verified native bracket,453,899,460,446,41,48,839,60,0.471263,0.53649,177,2
+latest available including cached native,spread,official_binary,archived else half native bracket,453,899,460,446,41,48,839,60,0.471263,0.53649,177,2
+latest available including cached native,spread,official_binary,direct bracket and tail agreement,450,899,460,449,34,44,358,541,0.467939,0.533168,180,2
+latest available including cached native,spread,official_binary,earlier weekly choice,460,899,460,439,0,0,0,899,0.479024,0.544236,170,2
+latest available including cached native,total,literal,market,446,900,446,454,0,0,0,900,0.462979,0.52817,184,1
+latest available including cached native,total,literal,signed tail,429,900,446,471,81,98,402,498,0.444205,0.509327,201,1
+latest available including cached native,total,literal,half signed tail,424,900,446,476,76,98,402,498,0.438692,0.503776,206,1
+latest available including cached native,total,literal,archived else half tail,424,900,446,476,76,98,402,498,0.438692,0.503776,206,1
+latest available including cached native,total,literal,verified native bracket,435,900,446,465,89,100,752,148,0.450826,0.515983,195,1
+latest available including cached native,total,literal,half verified native bracket,431,900,446,469,40,55,752,148,0.446411,0.511546,199,1
+latest available including cached native,total,literal,archived else half native bracket,431,900,446,469,40,55,752,148,0.446411,0.511546,199,1
+latest available including cached native,total,literal,direct bracket and tail agreement,436,900,446,464,16,26,185,715,0.45193,0.517091,194,1
+latest available including cached native,total,literal,earlier weekly choice,436,900,446,464,8,18,83,817,0.45193,0.517091,194,1
+latest available including cached native,total,official_binary,market,446,900,446,454,0,0,0,900,0.462979,0.52817,184,1
+latest available including cached native,total,official_binary,signed tail,429,900,446,471,164,181,729,171,0.444205,0.509327,201,1
+latest available including cached native,total,official_binary,half signed tail,431,900,446,469,144,159,729,171,0.446411,0.511546,199,1
+latest available including cached native,total,official_binary,archived else half tail,431,900,446,469,144,159,729,171,0.446411,0.511546,199,1
+latest available including cached native,total,official_binary,verified native bracket,435,900,446,465,89,100,752,148,0.450826,0.515983,195,1
+latest available including cached native,total,official_binary,half verified native bracket,431,900,446,469,40,55,752,148,0.446411,0.511546,199,1
+latest available including cached native,total,official_binary,archived else half native bracket,431,900,446,469,40,55,752,148,0.446411,0.511546,199,1
+latest available including cached native,total,official_binary,direct bracket and tail agreement,427,900,446,473,29,48,319,581,0.441999,0.507107,203,1
+latest available including cached native,total,official_binary,earlier weekly choice,432,900,446,468,77,91,362,538,0.447514,0.512656,198,1
+native certified or established,spread,literal,market,331,658,331,327,0,0,0,658,0.46493,0.541114,130,243
+native certified or established,spread,literal,signed tail,338,658,331,320,78,71,285,373,0.47552,0.551677,123,243
+native certified or established,spread,literal,half signed tail,340,658,331,318,76,67,285,373,0.478549,0.554692,121,243
+native certified or established,spread,literal,archived else half tail,340,658,331,318,76,67,285,373,0.478549,0.554692,121,243
+native certified or established,spread,literal,verified native bracket,309,658,331,349,58,80,633,25,0.431759,0.507804,152,243
+native certified or established,spread,literal,half verified native bracket,323,658,331,335,33,41,633,25,0.452848,0.529021,138,243
+native certified or established,spread,literal,archived else half native bracket,323,658,331,335,33,41,633,25,0.452848,0.529021,138,243
+native certified or established,spread,literal,direct bracket and tail agreement,326,658,331,332,16,21,135,523,0.457376,0.533558,135,243
+native certified or established,spread,literal,earlier weekly choice,333,658,331,325,66,64,250,408,0.467954,0.544134,128,243
+native certified or established,spread,official_binary,market,331,658,331,327,0,0,0,658,0.46493,0.541114,130,243
+native certified or established,spread,official_binary,signed tail,325,658,331,333,131,137,534,124,0.455866,0.532046,136,243
+native certified or established,spread,official_binary,half signed tail,324,658,331,334,123,130,534,124,0.454357,0.530534,137,243
+native certified or established,spread,official_binary,archived else half tail,324,658,331,334,123,130,534,124,0.454357,0.530534,137,243
+native certified or established,spread,official_binary,verified native bracket,309,658,331,349,58,80,633,25,0.431759,0.507804,152,243
+native certified or established,spread,official_binary,half verified native bracket,323,658,331,335,33,41,633,25,0.452848,0.529021,138,243
+native certified or established,spread,official_binary,archived else half native bracket,323,658,331,335,33,41,633,25,0.452848,0.529021,138,243
+native certified or established,spread,official_binary,direct bracket and tail agreement,319,658,331,339,23,35,259,399,0.446815,0.522966,142,243
+native certified or established,spread,official_binary,earlier weekly choice,323,658,331,335,14,22,81,577,0.452848,0.529021,138,243
+native certified or established,total,literal,market,300,606,300,306,0,0,0,606,0.455399,0.534762,125,295
+native certified or established,total,literal,signed tail,288,606,300,318,57,69,282,324,0.435768,0.515039,137,295
+native certified or established,total,literal,half signed tail,287,606,300,319,56,69,282,324,0.434135,0.513392,138,295
+native certified or established,total,literal,archived else half tail,287,606,300,319,56,69,282,324,0.434135,0.513392,138,295
+native certified or established,total,literal,verified native bracket,303,606,300,303,77,74,545,61,0.460317,0.539683,122,295
+native certified or established,total,literal,half verified native bracket,298,606,300,308,37,39,545,61,0.452123,0.531479,127,295
+native certified or established,total,literal,archived else half native bracket,298,606,300,308,37,39,545,61,0.452123,0.531479,127,295
+native certified or established,total,literal,direct bracket and tail agreement,296,606,300,310,14,18,139,467,0.448849,0.528195,129,295
+native certified or established,total,literal,earlier weekly choice,293,606,300,313,35,42,293,313,0.44394,0.523264,132,295
+native certified or established,total,official_binary,market,300,606,300,306,0,0,0,606,0.455399,0.534762,125,295
+native certified or established,total,official_binary,signed tail,279,606,300,327,108,129,500,106,0.421086,0.500205,146,295
+native certified or established,total,official_binary,half signed tail,280,606,300,326,98,118,500,106,0.422716,0.501855,145,295
+native certified or established,total,official_binary,archived else half tail,280,606,300,326,98,118,500,106,0.422716,0.501855,145,295
+native certified or established,total,official_binary,verified native bracket,303,606,300,303,77,74,545,61,0.460317,0.539683,122,295
+native certified or established,total,official_binary,half verified native bracket,298,606,300,308,37,39,545,61,0.452123,0.531479,127,295
+native certified or established,total,official_binary,archived else half native bracket,298,606,300,308,37,39,545,61,0.452123,0.531479,127,295
+native certified or established,total,official_binary,direct bracket and tail agreement,288,606,300,318,24,36,231,375,0.435768,0.515039,137,295
+native certified or established,total,official_binary,earlier weekly choice,289,606,300,317,40,51,328,278,0.437402,0.516685,136,295
+native observed,spread,literal,market,458,897,458,439,0,0,0,897,0.477902,0.543189,170,4
+native observed,spread,literal,signed tail,473,897,458,424,111,96,401,496,0.494595,0.559799,155,4
+native observed,spread,literal,half signed tail,476,897,458,421,106,88,401,496,0.497937,0.563117,152,4
+native observed,spread,literal,archived else half tail,476,897,458,421,106,88,401,496,0.497937,0.563117,152,4
+native observed,spread,literal,verified native bracket,438,897,458,459,76,96,839,58,0.455702,0.520986,190,4
+native observed,spread,literal,half verified native bracket,451,897,458,446,41,48,839,58,0.470125,0.535425,177,4
+native observed,spread,literal,archived else half native bracket,451,897,458,446,41,48,839,58,0.470125,0.535425,177,4
+native observed,spread,literal,direct bracket and tail agreement,455,897,458,442,23,26,189,708,0.474568,0.539863,173,4
+native observed,spread,literal,earlier weekly choice,467,897,458,430,93,84,351,546,0.487913,0.553159,161,4
+native observed,spread,official_binary,market,458,897,458,439,0,0,0,897,0.477902,0.543189,170,4
+native observed,spread,official_binary,signed tail,439,897,458,458,171,190,727,170,0.456811,0.522098,189,4
+native observed,spread,official_binary,half signed tail,443,897,458,454,161,176,727,170,0.461246,0.526543,185,4
+native observed,spread,official_binary,archived else half tail,443,897,458,454,161,176,727,170,0.461246,0.526543,185,4
+native observed,spread,official_binary,verified native bracket,438,897,458,459,76,96,839,58,0.455702,0.520986,190,4
+native observed,spread,official_binary,half verified native bracket,451,897,458,446,41,48,839,58,0.470125,0.535425,177,4
+native observed,spread,official_binary,archived else half native bracket,451,897,458,446,41,48,839,58,0.470125,0.535425,177,4
+native observed,spread,official_binary,direct bracket and tail agreement,448,897,458,449,34,44,358,539,0.466794,0.532096,180,4
+native observed,spread,official_binary,earlier weekly choice,458,897,458,439,0,0,0,897,0.477902,0.543189,170,4
+native observed,total,literal,market,444,892,444,448,0,0,0,892,0.465026,0.530509,181,9
+native observed,total,literal,signed tail,427,892,444,465,80,97,397,495,0.446079,0.511503,198,9
+native observed,total,literal,half signed tail,422,892,444,470,75,97,397,495,0.440515,0.505904,203,9
+native observed,total,literal,archived else half tail,422,892,444,470,75,97,397,495,0.440515,0.505904,203,9
+native observed,total,literal,verified native bracket,433,892,444,459,89,100,752,140,0.452761,0.518216,192,9
+native observed,total,literal,half verified native bracket,429,892,444,463,40,55,752,140,0.448305,0.513742,196,9
+native observed,total,literal,archived else half native bracket,429,892,444,463,40,55,752,140,0.448305,0.513742,196,9
+native observed,total,literal,direct bracket and tail agreement,434,892,444,458,16,26,185,707,0.453875,0.519335,191,9
+native observed,total,literal,earlier weekly choice,436,892,444,456,2,10,55,837,0.456104,0.521571,189,9
+native observed,total,official_binary,market,444,892,444,448,0,0,0,892,0.465026,0.530509,181,9
+native observed,total,official_binary,signed tail,424,892,444,468,159,179,721,171,0.44274,0.508144,201,9
+native observed,total,official_binary,half signed tail,425,892,444,467,140,159,721,171,0.443853,0.509264,200,9
+native observed,total,official_binary,archived else half tail,425,892,444,467,140,159,721,171,0.443853,0.509264,200,9
+native observed,total,official_binary,verified native bracket,433,892,444,459,89,100,752,140,0.452761,0.518216,192,9
+native observed,total,official_binary,half verified native bracket,429,892,444,463,40,55,752,140,0.448305,0.513742,196,9
+native observed,total,official_binary,archived else half native bracket,429,892,444,463,40,55,752,140,0.448305,0.513742,196,9
+native observed,total,official_binary,direct bracket and tail agreement,425,892,444,467,29,48,319,573,0.443853,0.509264,200,9
+native observed,total,official_binary,earlier weekly choice,423,892,444,469,35,56,226,666,0.441627,0.507024,202,9
+provider observed,spread,literal,market,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,spread,literal,signed tail,339,630,330,291,99,90,360,270,0.499052,0.576677,102,271
+provider observed,spread,literal,half signed tail,340,630,330,290,94,84,360,270,0.500639,0.578245,101,271
+provider observed,spread,literal,archived else half tail,340,630,330,290,94,84,360,270,0.500639,0.578245,101,271
+provider observed,spread,literal,verified native bracket,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,spread,literal,half verified native bracket,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,spread,literal,archived else half native bracket,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,spread,literal,direct bracket and tail agreement,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,spread,literal,earlier weekly choice,333,630,330,297,81,78,318,312,0.489537,0.56726,108,271
+provider observed,spread,official_binary,market,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,spread,official_binary,signed tail,308,630,330,322,142,164,599,31,0.450041,0.527872,133,271
+provider observed,spread,official_binary,half signed tail,311,630,330,319,134,153,599,31,0.454767,0.532611,130,271
+provider observed,spread,official_binary,archived else half tail,311,630,330,319,134,153,599,31,0.454767,0.532611,130,271
+provider observed,spread,official_binary,verified native bracket,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,spread,official_binary,half verified native bracket,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,spread,official_binary,archived else half native bracket,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,spread,official_binary,direct bracket and tail agreement,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,spread,official_binary,earlier weekly choice,330,630,330,300,0,0,0,630,0.484784,0.562546,111,271
+provider observed,total,literal,market,383,765,383,382,0,0,0,765,0.465308,0.535993,153,136
+provider observed,total,literal,signed tail,377,765,383,388,89,95,385,380,0.457507,0.528185,159,136
+provider observed,total,literal,half signed tail,373,765,383,392,85,95,385,380,0.452312,0.522976,163,136
+provider observed,total,literal,archived else half tail,373,765,383,392,85,95,385,380,0.452312,0.522976,163,136
+provider observed,total,literal,verified native bracket,383,765,383,382,0,0,0,765,0.465308,0.535993,153,136
+provider observed,total,literal,half verified native bracket,383,765,383,382,0,0,0,765,0.465308,0.535993,153,136
+provider observed,total,literal,archived else half native bracket,383,765,383,382,0,0,0,765,0.465308,0.535993,153,136
+provider observed,total,literal,direct bracket and tail agreement,383,765,383,382,0,0,0,765,0.465308,0.535993,153,136
+provider observed,total,literal,earlier weekly choice,372,765,383,393,39,50,198,567,0.451014,0.521673,164,136
+provider observed,total,official_binary,market,383,765,383,382,0,0,0,765,0.465308,0.535993,153,136
+provider observed,total,official_binary,signed tail,375,765,383,390,159,167,659,106,0.454909,0.525581,161,136
+provider observed,total,official_binary,half signed tail,378,765,383,387,144,149,659,106,0.458807,0.529487,158,136
+provider observed,total,official_binary,archived else half tail,378,765,383,387,144,149,659,106,0.458807,0.529487,158,136
+provider observed,total,official_binary,verified native bracket,383,765,383,382,0,0,0,765,0.465308,0.535993,153,136
+provider observed,total,official_binary,half verified native bracket,383,765,383,382,0,0,0,765,0.465308,0.535993,153,136
+provider observed,total,official_binary,archived else half native bracket,383,765,383,382,0,0,0,765,0.465308,0.535993,153,136
+provider observed,total,official_binary,direct bracket and tail agreement,383,765,383,382,0,0,0,765,0.465308,0.535993,153,136
+provider observed,total,official_binary,earlier weekly choice,372,765,383,393,92,103,421,344,0.451014,0.521673,164,136

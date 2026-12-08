@@ -1,0 +1,1803 @@
+game_id,away,home,market,cutoff_utc,native_menu_complete,native_listings,exact_pairs,unresolved_rivals,observed,certified,observed_line,lower_payout
+401856766,North Carolina,TCU,spread,2026-08-29T15:45:00+00:00,True,31,28,0,True,True,TCU -7.5,1.9608
+401856766,North Carolina,TCU,total,2026-08-29T15:45:00+00:00,True,19,11,0,True,True,Over 46.5,1.9608
+401864494,San José State,USC,spread,2026-08-29T18:45:00+00:00,True,16,12,0,True,True,USC -38.5,1.8868
+401864494,San José State,USC,total,2026-08-29T18:45:00+00:00,True,19,13,0,True,True,Over 61.5,1.9231
+401858202,NC State,Virginia,spread,2026-08-29T19:15:00+00:00,True,29,15,0,True,True,Virginia -3.5,1.9231
+401858202,NC State,Virginia,total,2026-08-29T19:15:00+00:00,True,19,4,2,True,False,Over 51.5,1.8868
+401864577,Jacksonville State,North Dakota State,spread,2026-08-29T21:15:00+00:00,True,31,13,2,True,False,North Dakota State -6.5,1.8519
+401864577,Jacksonville State,North Dakota State,total,2026-08-29T21:15:00+00:00,True,19,9,0,True,True,Over 46.5,1.9608
+401866408,Sacramento State,Eastern Michigan,spread,2026-08-29T22:15:00+00:00,True,32,20,0,True,True,Eastern Michigan -8.5,1.9608
+401866408,Sacramento State,Eastern Michigan,total,2026-08-29T22:15:00+00:00,True,19,6,3,True,False,Over 52.5,1.9231
+401858201,Hawai'i,Stanford,spread,2026-08-29T22:45:00+00:00,True,29,12,0,True,True,Stanford -4.5,1.9608
+401858201,Hawai'i,Stanford,total,2026-08-29T22:45:00+00:00,True,19,4,0,True,True,Over 48.5,1.9608
+401864570,New Mexico State,Florida State,spread,2026-08-29T22:45:00+00:00,True,20,10,0,True,True,Florida State -31.5,1.9231
+401864570,New Mexico State,Florida State,total,2026-08-29T22:45:00+00:00,True,19,4,1,True,False,Over 54.5,1.9231
+401862693,Memphis,UNLV,spread,2026-08-30T01:45:00+00:00,True,31,16,0,True,True,UNLV -4.5,1.9608
+401862693,Memphis,UNLV,total,2026-08-30T01:45:00+00:00,True,19,10,0,True,True,Over 55.5,1.9608
+401858423,Massachusetts,Rutgers,spread,2026-09-03T21:45:00+00:00,True,31,15,0,True,True,Rutgers -30.5,1.9231
+401858423,Massachusetts,Rutgers,total,2026-09-03T21:45:00+00:00,True,19,11,0,True,True,Over 54.5,1.9231
+401856767,Bethune-Cookman,UCF,spread,2026-09-03T22:45:00+00:00,True,29,10,0,True,True,UCF -45.5,1.8182
+401856767,Bethune-Cookman,UCF,total,2026-09-03T22:45:00+00:00,True,19,11,0,True,True,Over 58.5,1.9231
+401858204,Akron,Wake Forest,spread,2026-09-03T22:45:00+00:00,True,30,16,0,True,True,Wake Forest -27.5,1.9231
+401858204,Akron,Wake Forest,total,2026-09-03T22:45:00+00:00,True,19,19,0,True,True,Over 50.5,1.9608
+401864424,Merrimack,Delaware,spread,2026-09-03T22:45:00+00:00,True,22,16,0,True,True,Delaware -33.5,1.8519
+401864424,Merrimack,Delaware,total,2026-09-03T22:45:00+00:00,True,19,7,0,True,True,Over 56.5,1.9608
+401864425,West Georgia,Kennesaw State,spread,2026-09-03T22:45:00+00:00,True,37,21,0,True,True,Kennesaw State -21.5,1.9608
+401864425,West Georgia,Kennesaw State,total,2026-09-03T22:45:00+00:00,True,19,11,0,True,True,Over 49.5,1.9608
+401866409,UAlbany,Buffalo,spread,2026-09-03T22:45:00+00:00,True,28,20,0,True,True,Buffalo -17.5,1.8868
+401866409,UAlbany,Buffalo,total,2026-09-03T22:45:00+00:00,True,19,13,0,True,True,Over 47.5,1.9231
+401856663,Arkansas-Pine Bluff,Missouri,spread,2026-09-03T23:45:00+00:00,True,19,11,0,True,True,Missouri -54.5,1.8519
+401856663,Arkansas-Pine Bluff,Missouri,total,2026-09-03T23:45:00+00:00,True,19,7,0,True,True,Over 61.5,1.8868
+401856776,Colorado,Georgia Tech,spread,2026-09-03T23:45:00+00:00,True,31,29,0,True,True,Georgia Tech -6.5,1.9608
+401856776,Colorado,Georgia Tech,total,2026-09-03T23:45:00+00:00,True,19,15,0,True,True,Over 52.5,1.9231
+401858422,Eastern Illinois,Minnesota,spread,2026-09-03T23:45:00+00:00,True,16,9,0,True,True,Minnesota -43.5,1.9231
+401858422,Eastern Illinois,Minnesota,total,2026-09-03T23:45:00+00:00,True,19,7,0,True,True,Over 52.5,1.9608
+401856768,Idaho,Utah,spread,2026-09-04T00:45:00+00:00,True,22,15,0,True,True,Utah -35.5,1.8182
+401856768,Idaho,Utah,total,2026-09-04T00:45:00+00:00,True,19,10,0,True,True,Over 60.5,1.9231
+401858424,UAB,Illinois,spread,2026-09-04T00:45:00+00:00,True,22,8,0,True,True,Illinois -24.5,1.8182
+401858424,UAB,Illinois,total,2026-09-04T00:45:00+00:00,True,19,3,0,True,True,Over 54.5,1.9231
+401864495,San José State,Eastern Michigan,spread,2026-09-04T22:15:00+00:00,True,29,17,0,True,True,Eastern Michigan -1.5,1.9608
+401864495,San José State,Eastern Michigan,total,2026-09-04T22:15:00+00:00,True,19,11,1,True,False,Over 54.5,1.8868
+401858435,Indiana State,Purdue,spread,2026-09-04T22:45:00+00:00,True,19,8,0,True,True,Purdue -34.5,1.8519
+401858435,Indiana State,Purdue,total,2026-09-04T22:45:00+00:00,True,19,3,0,True,True,Over 56.5,1.9231
+401866623,North Carolina A&T,Georgia State,spread,2026-09-04T22:45:00+00:00,True,23,17,0,True,True,Georgia State -28.5,1.9608
+401866623,North Carolina A&T,Georgia State,total,2026-09-04T22:45:00+00:00,True,19,3,3,True,False,Over 55.5,1.6667
+401856664,UTEP,Oklahoma,spread,2026-09-04T23:45:00+00:00,True,18,16,0,True,True,Oklahoma -41.5,1.8868
+401856664,UTEP,Oklahoma,total,2026-09-04T23:45:00+00:00,True,19,17,0,True,True,Over 51.5,1.9231
+401856769,Long Island University,Kansas,spread,2026-09-04T23:45:00+00:00,True,17,10,0,True,True,Kansas -45.5,1.8519
+401856769,Long Island University,Kansas,total,2026-09-04T23:45:00+00:00,True,19,14,0,True,True,Over 56.5,1.9231
+401858429,Toledo,Michigan State,spread,2026-09-04T23:45:00+00:00,True,32,31,0,True,True,Michigan State -9.5,1.8519
+401858429,Toledo,Michigan State,total,2026-09-04T23:45:00+00:00,True,19,9,0,True,True,Over 48.5,1.9231
+401858206,Miami,Stanford,spread,2026-09-05T00:45:00+00:00,True,26,23,0,True,True,Miami -24.5,1.9608
+401858206,Miami,Stanford,total,2026-09-05T00:45:00+00:00,True,19,19,0,True,True,Over 47.5,1.8519
+401858436,Fresno State,USC,spread,2026-09-05T00:45:00+00:00,True,30,12,0,True,True,USC -21.5,1.9231
+401858436,Fresno State,USC,total,2026-09-05T00:45:00+00:00,True,19,11,0,True,True,Over 51.5,1.9608
+401856634,East Carolina,Alabama,spread,2026-09-05T15:45:00+00:00,True,24,16,0,True,True,Alabama -27.5,1.8519
+401856634,East Carolina,Alabama,total,2026-09-05T15:45:00+00:00,True,19,5,0,True,True,Over 52.5,1.9608
+401856778,Oregon State,Houston,spread,2026-09-05T15:45:00+00:00,True,25,22,0,True,True,Houston -21.5,1.8868
+401856778,Oregon State,Houston,total,2026-09-05T15:45:00+00:00,True,19,19,0,True,True,Over 50.5,1.9231
+401856780,Coastal Carolina,West Virginia,spread,2026-09-05T15:45:00+00:00,True,26,23,0,True,True,West Virginia -20.5,1.8868
+401856780,Coastal Carolina,West Virginia,total,2026-09-05T15:45:00+00:00,True,19,19,0,True,True,Over 54.5,1.9608
+401858208,New Hampshire,Syracuse,spread,2026-09-05T15:45:00+00:00,True,23,7,0,True,True,Syracuse -35.5,1.9231
+401858208,New Hampshire,Syracuse,total,2026-09-05T15:45:00+00:00,True,19,5,0,True,True,Over 56.5,1.9231
+401858425,North Texas,Indiana,spread,2026-09-05T15:45:00+00:00,True,18,8,0,True,True,Indiana -40.5,1.9608
+401858425,North Texas,Indiana,total,2026-09-05T15:45:00+00:00,True,19,10,0,True,True,Over 56.5,1.9231
+401858430,Ohio,Nebraska,spread,2026-09-05T15:45:00+00:00,True,24,13,0,True,True,Nebraska -23.5,1.8868
+401858430,Ohio,Nebraska,total,2026-09-05T15:45:00+00:00,True,19,19,0,True,True,Over 47.5,1.9608
+401861962,Lafayette,UConn,spread,2026-09-05T15:45:00+00:00,True,28,26,0,True,True,UConn -21.5,1.9231
+401861962,Lafayette,UConn,total,2026-09-05T15:45:00+00:00,True,19,5,0,True,True,Over 50.5,1.8182
+401862701,Bryant,Army,spread,2026-09-05T15:45:00+00:00,True,21,8,0,True,True,Army -36.5,1.9608
+401862701,Bryant,Army,total,2026-09-05T15:45:00+00:00,True,19,19,0,True,True,Over 51.5,1.9231
+401866410,Tarleton State,Bowling Green,spread,2026-09-05T15:45:00+00:00,True,29,10,0,True,True,Bowling Green -2.5,1.9608
+401866410,Tarleton State,Bowling Green,total,2026-09-05T15:45:00+00:00,True,19,18,0,True,True,Over 49.5,1.9608
+401869960,Liberty,James Madison,spread,2026-09-05T15:45:00+00:00,True,31,7,0,True,True,James Madison -6.5,1.9231
+401869960,Liberty,James Madison,total,2026-09-05T15:45:00+00:00,True,19,18,0,True,True,Over 50.5,1.9231
+401858207,Miami (OH),Pittsburgh,spread,2026-09-05T16:15:00+00:00,True,30,4,4,True,False,Pittsburgh -16.5,1.9231
+401858207,Miami (OH),Pittsburgh,total,2026-09-05T16:15:00+00:00,True,19,4,2,True,False,Over 47.5,1.9608
+401858432,Ball State,Ohio State,spread,2026-09-05T16:15:00+00:00,True,15,7,1,True,False,Ohio State -50.5,1.9608
+401858432,Ball State,Ohio State,total,2026-09-05T16:15:00+00:00,True,19,8,0,True,True,Over 55.5,1.9608
+401856665,Kent State,South Carolina,spread,2026-09-05T16:30:00+00:00,True,20,13,0,True,True,South Carolina -35.5,1.9231
+401856665,Kent State,South Carolina,total,2026-09-05T16:30:00+00:00,True,19,6,2,True,False,Over 53.5,1.9231
+401856659,Youngstown State,Kentucky,spread,2026-09-05T16:45:00+00:00,True,25,6,0,True,True,Kentucky -23.5,1.9231
+401856659,Youngstown State,Kentucky,total,2026-09-05T16:45:00+00:00,True,19,3,8,True,False,Over 54.5,1.4286
+401856779,Southeast Missouri State,Iowa State,spread,2026-09-05T16:45:00+00:00,True,21,9,0,True,True,Iowa State -30.5,1.8868
+401856779,Southeast Missouri State,Iowa State,total,2026-09-05T16:45:00+00:00,True,19,5,7,True,False,Over 48.5,1.5873
+401864496,Duquesne,Air Force,spread,2026-09-05T16:45:00+00:00,True,20,4,6,True,False,Air Force -38.5,1.3889
+401864496,Duquesne,Air Force,total,2026-09-05T16:45:00+00:00,True,19,9,0,True,True,Over 56.5,1.8868
+401862698,Rhode Island,Temple,spread,2026-09-05T17:45:00+00:00,True,31,12,0,True,True,Temple -14.5,1.8868
+401862698,Rhode Island,Temple,total,2026-09-05T17:45:00+00:00,True,19,5,1,True,False,Over 50.5,1.8868
+401856658,Tennessee State,Georgia,spread,2026-09-05T18:45:00+00:00,True,18,9,0,True,True,Georgia -48.5,1.9231
+401856658,Tennessee State,Georgia,total,2026-09-05T18:45:00+00:00,True,19,10,0,True,True,Over 55.5,1.9608
+401856636,Baylor,Auburn,spread,2026-09-05T19:15:00+00:00,True,31,11,3,True,False,Auburn -6.5,1.8868
+401856636,Baylor,Auburn,total,2026-09-05T19:15:00+00:00,True,19,7,1,True,False,Over 58.5,1.9608
+401856666,Furman,Tennessee,spread,2026-09-05T19:15:00+00:00,True,17,8,0,True,True,Tennessee -48.5,1.8519
+401856666,Furman,Tennessee,total,2026-09-05T19:15:00+00:00,True,19,6,5,True,False,Over 66.5,1.9608
+401856667,Texas State,Texas,spread,2026-09-05T19:15:00+00:00,True,23,17,2,True,False,Texas -30.5,1.8519
+401856667,Texas State,Texas,total,2026-09-05T19:15:00+00:00,True,19,4,2,True,False,Over 61.5,1.9608
+401856777,Boston College,Cincinnati,spread,2026-09-05T19:15:00+00:00,True,34,14,2,True,False,Cincinnati -7.5,1.8868
+401856777,Boston College,Cincinnati,total,2026-09-05T19:15:00+00:00,True,19,9,4,True,False,Over 51.5,1.9608
+401858209,Tulane,Duke,spread,2026-09-05T19:15:00+00:00,True,31,8,0,True,True,Duke -9.5,1.9608
+401858209,Tulane,Duke,total,2026-09-05T19:15:00+00:00,True,19,9,1,True,False,Over 52.5,1.8868
+401858433,Boise State,Oregon,spread,2026-09-05T19:15:00+00:00,True,26,19,2,True,False,Oregon -24.5,1.8868
+401858433,Boise State,Oregon,total,2026-09-05T19:15:00+00:00,True,19,15,0,True,True,Over 52.5,1.9608
+401858434,Marshall,Penn State,spread,2026-09-05T19:15:00+00:00,True,25,16,0,True,True,Penn State -23.5,1.9608
+401858434,Marshall,Penn State,total,2026-09-05T19:15:00+00:00,True,19,9,1,True,False,Over 53.5,1.9608
+401862694,The Citadel,Charlotte,spread,2026-09-05T19:15:00+00:00,True,32,14,0,True,True,Charlotte -20.5,1.9608
+401862694,The Citadel,Charlotte,total,2026-09-05T19:15:00+00:00,True,19,5,0,True,True,Over 48.5,1.9231
+401862696,Towson,Navy,spread,2026-09-05T19:15:00+00:00,True,21,7,2,True,False,Navy -30.5,1.8182
+401862696,Towson,Navy,total,2026-09-05T19:15:00+00:00,True,19,2,2,True,False,Over 51.5,1.9231
+401862700,UT Rio Grande Valley,UTSA,spread,2026-09-05T19:15:00+00:00,True,23,9,3,True,False,UTSA -28.5,1.8868
+401862700,UT Rio Grande Valley,UTSA,total,2026-09-05T19:15:00+00:00,True,19,3,5,True,False,Over 60.5,1.8868
+401864499,Fordham,North Dakota State,spread,2026-09-05T19:15:00+00:00,True,19,3,2,True,False,North Dakota State -41.5,1.8868
+401864499,Fordham,North Dakota State,total,2026-09-05T19:15:00+00:00,True,19,6,3,True,False,Over 54.5,1.9231
+401866627,Maine,App State,spread,2026-09-05T19:15:00+00:00,True,31,6,3,True,False,App State -21.5,1.8868
+401866627,Maine,App State,total,2026-09-05T19:15:00+00:00,True,19,5,3,True,False,Over 52.5,1.8868
+401856772,Oklahoma State,Tulsa,spread,2026-09-05T19:30:00+00:00,True,33,27,0,True,True,Oklahoma State -13.5,1.9608
+401856772,Oklahoma State,Tulsa,total,2026-09-05T19:30:00+00:00,True,19,19,0,True,True,Over 58.5,1.9231
+401856635,North Alabama,Arkansas,spread,2026-09-05T20:00:00+00:00,True,19,17,0,True,True,Arkansas -40.5,1.9231
+401856635,North Alabama,Arkansas,total,2026-09-05T20:00:00+00:00,True,19,19,0,True,True,Over 62.5,1.9231
+401858426,Northern Illinois,Iowa,spread,2026-09-05T20:00:00+00:00,True,22,20,0,True,True,Iowa -31.5,1.9231
+401858426,Northern Illinois,Iowa,total,2026-09-05T20:00:00+00:00,True,19,19,0,True,True,Over 44.5,1.9231
+401868356,Alcorn State,Southern Miss,spread,2026-09-05T20:45:00+00:00,True,26,9,2,True,False,Southern Miss -21.5,1.7241
+401868356,Alcorn State,Southern Miss,total,2026-09-05T20:45:00+00:00,True,19,2,0,True,True,Over 51.5,1.9231
+401860878,Wyoming,Colorado State,spread,2026-09-05T21:45:00+00:00,True,29,8,0,True,True,Colorado State -2.5,1.8868
+401860878,Wyoming,Colorado State,total,2026-09-05T21:45:00+00:00,True,19,10,0,True,True,Over 45.5,1.9231
+401867973,Norfolk State,Old Dominion,spread,2026-09-05T21:45:00+00:00,True,18,1,7,True,False,Old Dominion -51.5,1.2821
+401867973,Norfolk State,Old Dominion,total,2026-09-05T21:45:00+00:00,True,19,2,0,True,True,Over 53.5,1.8519
+401856668,Missouri State,Texas A&M,spread,2026-09-05T22:45:00+00:00,True,17,7,0,True,True,Texas A&M -38.5,1.9231
+401856668,Missouri State,Texas A&M,total,2026-09-05T22:45:00+00:00,True,19,6,0,True,True,Over 53.5,1.9608
+401856669,Austin Peay,Vanderbilt,spread,2026-09-05T22:45:00+00:00,True,22,14,0,True,True,Vanderbilt -30.5,1.8182
+401856669,Austin Peay,Vanderbilt,total,2026-09-05T22:45:00+00:00,True,19,5,0,True,True,Over 56.5,1.8519
+401856770,Abilene Christian,Texas Tech,spread,2026-09-05T22:45:00+00:00,True,18,7,0,True,True,Texas Tech -45.5,1.9608
+401856770,Abilene Christian,Texas Tech,total,2026-09-05T22:45:00+00:00,True,19,4,0,True,True,Over 60.5,1.9608
+401856771,Nicholls,Kansas State,spread,2026-09-05T22:45:00+00:00,True,19,5,0,True,True,Kansas State -41.5,1.9231
+401856771,Nicholls,Kansas State,total,2026-09-05T22:45:00+00:00,True,19,6,0,True,True,Over 55.5,1.8868
+401860880,Idaho State,Utah State,spread,2026-09-05T22:45:00+00:00,True,34,11,0,True,True,Utah State -14.5,1.8868
+401860880,Idaho State,Utah State,total,2026-09-05T22:45:00+00:00,True,19,7,0,True,True,Over 58.5,1.9231
+401862695,Arkansas State,Memphis,spread,2026-09-05T22:45:00+00:00,True,31,18,0,True,True,Memphis -10.5,1.9608
+401862695,Arkansas State,Memphis,total,2026-09-05T22:45:00+00:00,True,19,4,0,True,True,Over 53.5,1.8519
+401862697,Houston Christian,Rice,spread,2026-09-05T22:45:00+00:00,True,23,4,0,True,True,Rice -23.5,1.9231
+401862697,Houston Christian,Rice,total,2026-09-05T22:45:00+00:00,True,19,4,0,True,True,Over 47.5,1.9608
+401862699,Florida International,South Florida,spread,2026-09-05T22:45:00+00:00,True,31,8,0,True,True,South Florida -14.5,1.9608
+401862699,Florida International,South Florida,total,2026-09-05T22:45:00+00:00,True,19,4,0,True,True,Over 52.5,1.9231
+401867866,Murray State,Middle Tennessee,spread,2026-09-05T22:45:00+00:00,True,27,4,0,True,True,Middle Tennessee -21.5,1.9231
+401867866,Murray State,Middle Tennessee,total,2026-09-05T22:45:00+00:00,True,19,4,0,True,True,Over 54.5,1.8519
+401868140,Eastern Kentucky,Jacksonville State,spread,2026-09-05T22:45:00+00:00,True,27,7,1,True,False,Jacksonville State -23.5,1.9231
+401868140,Eastern Kentucky,Jacksonville State,total,2026-09-05T22:45:00+00:00,True,19,7,0,True,True,Over 52.5,1.8868
+401868170,Charleston Southern,Georgia Southern,spread,2026-09-05T22:45:00+00:00,True,25,5,0,True,True,Georgia Southern -30.5,1.8519
+401868170,Charleston Southern,Georgia Southern,total,2026-09-05T22:45:00+00:00,True,19,5,0,True,True,Over 51.5,1.9231
+401868316,SE Louisiana,South Alabama,spread,2026-09-05T22:45:00+00:00,True,34,10,0,True,True,South Alabama -13.5,1.9231
+401868316,SE Louisiana,South Alabama,total,2026-09-05T22:45:00+00:00,True,19,4,0,True,True,Over 53.5,1.9608
+401870763,Sam Houston,Troy,spread,2026-09-05T22:45:00+00:00,True,27,8,0,True,True,Troy -16.5,1.9608
+401870763,Sam Houston,Troy,total,2026-09-05T22:45:00+00:00,True,19,4,0,True,True,Over 53.5,1.9231
+401856660,Clemson,LSU,spread,2026-09-05T23:15:00+00:00,True,42,20,0,True,True,LSU -9.5,1.8868
+401856660,Clemson,LSU,total,2026-09-05T23:15:00+00:00,True,19,11,0,True,True,Over 49.5,1.8868
+401856662,UL Monroe,Mississippi State,spread,2026-09-05T23:15:00+00:00,True,23,11,2,True,False,Mississippi State -28.5,1.9231
+401856662,UL Monroe,Mississippi State,total,2026-09-05T23:15:00+00:00,True,19,3,6,True,False,Over 52.5,1.8182
+401858211,VMI,Virginia Tech,spread,2026-09-05T23:15:00+00:00,True,15,3,5,True,False,Virginia Tech -54.5,1.9608
+401858211,VMI,Virginia Tech,total,2026-09-05T23:15:00+00:00,True,19,1,6,True,False,Over 60.5,1.9608
+401858428,Western Michigan,Michigan,spread,2026-09-05T23:15:00+00:00,True,24,12,0,True,True,Michigan -27.5,1.9231
+401858428,Western Michigan,Michigan,total,2026-09-05T23:15:00+00:00,True,19,6,0,True,True,Over 49.5,1.9608
+401869129,Northwestern State,Louisiana Tech,spread,2026-09-05T23:15:00+00:00,True,20,9,2,True,False,Louisiana Tech -44.5,1.9231
+401869129,Northwestern State,Louisiana Tech,total,2026-09-05T23:15:00+00:00,True,19,9,6,True,False,Over 56.5,1.9231
+401856637,Florida Atlantic,Florida,spread,2026-09-05T23:30:00+00:00,True,25,13,1,True,False,Florida -26.5,1.9231
+401856637,Florida Atlantic,Florida,total,2026-09-05T23:30:00+00:00,True,19,5,0,True,True,Over 59.5,1.9608
+401856775,Utah Tech,BYU,spread,2026-09-05T23:45:00+00:00,True,16,8,0,True,True,BYU -51.5,1.9608
+401856775,Utah Tech,BYU,total,2026-09-05T23:45:00+00:00,True,19,11,1,True,False,Over 61.5,1.9231
+401858427,Hampton,Maryland,spread,2026-09-05T23:45:00+00:00,True,15,5,0,True,True,Maryland -45.5,1.9608
+401858427,Hampton,Maryland,total,2026-09-05T23:45:00+00:00,True,19,11,0,True,True,Over 56.5,1.9608
+401858431,South Dakota State,Northwestern,spread,2026-09-05T23:45:00+00:00,True,31,14,0,True,True,Northwestern -13.5,1.8868
+401858431,South Dakota State,Northwestern,total,2026-09-05T23:45:00+00:00,True,19,3,0,True,True,Over 49.5,1.9608
+401869142,Lamar,Louisiana,spread,2026-09-05T23:45:00+00:00,True,27,19,0,True,True,Louisiana -20.5,1.9608
+401869142,Lamar,Louisiana,total,2026-09-05T23:45:00+00:00,True,19,6,0,True,True,Over 48.5,1.9608
+401870790,Mercyhurst,New Mexico State,spread,2026-09-06T00:45:00+00:00,True,21,7,1,True,False,New Mexico State -30.5,1.8519
+401870790,Mercyhurst,New Mexico State,total,2026-09-06T00:45:00+00:00,True,19,3,0,True,True,Over 52.5,1.9608
+401856773,Northern Arizona,Arizona,spread,2026-09-06T01:15:00+00:00,True,20,14,0,True,True,Arizona -33.5,1.9231
+401856773,Northern Arizona,Arizona,total,2026-09-06T01:15:00+00:00,True,19,9,2,True,False,Over 59.5,1.9231
+401860879,Portland State,San Diego State,spread,2026-09-06T01:15:00+00:00,True,19,10,3,True,False,San Diego State -38.5,1.9608
+401860879,Portland State,San Diego State,total,2026-09-06T01:15:00+00:00,True,19,12,2,True,False,Over 60.5,1.9231
+401856774,Morgan State,Arizona State,spread,2026-09-06T01:45:00+00:00,True,24,7,0,True,True,Arizona State -43.5,1.9231
+401856774,Morgan State,Arizona State,total,2026-09-06T01:45:00+00:00,True,19,5,0,True,True,Over 52.5,1.9608
+401864497,UNLV,Hawai'i,spread,2026-09-06T01:45:00+00:00,True,30,14,0,True,True,UNLV -2.5,1.9608
+401864497,UNLV,Hawai'i,total,2026-09-06T01:45:00+00:00,True,19,10,0,True,True,Over 54.5,1.9231
+401864498,Central Michigan,New Mexico,spread,2026-09-06T01:45:00+00:00,True,36,14,1,True,False,New Mexico -11.5,1.9608
+401864498,Central Michigan,New Mexico,total,2026-09-06T01:45:00+00:00,True,19,9,0,True,True,Over 47.5,1.9608
+401866411,Mississippi Valley State,Sacramento State,spread,2026-09-06T01:45:00+00:00,True,19,6,0,True,True,Sacramento State -38.5,1.9608
+401866411,Mississippi Valley State,Sacramento State,total,2026-09-06T01:45:00+00:00,True,19,4,0,True,True,Over 55.5,1.9231
+401858210,UCLA,California,spread,2026-09-06T02:15:00+00:00,True,28,11,0,True,True,UCLA -2.5,1.9231
+401858210,UCLA,California,total,2026-09-06T02:15:00+00:00,True,19,5,3,True,False,Over 53.5,1.9231
+401864432,Western Kentucky,Nevada,spread,2026-09-06T02:15:00+00:00,True,34,7,6,True,False,Nevada -1.5,1.8868
+401864432,Western Kentucky,Nevada,total,2026-09-06T02:15:00+00:00,True,19,12,3,True,False,Over 50.5,1.8868
+401858437,Washington State,Washington,spread,2026-09-06T19:45:00+00:00,True,24,9,0,True,True,Washington -23.5,1.8868
+401858437,Washington State,Washington,total,2026-09-06T19:45:00+00:00,True,19,12,0,True,True,Over 51.5,1.9608
+401856661,Louisville,Ole Miss,spread,2026-09-06T23:15:00+00:00,True,31,20,1,True,False,Ole Miss -6.5,1.8868
+401856661,Louisville,Ole Miss,total,2026-09-06T23:15:00+00:00,True,19,16,0,True,True,Over 54.5,1.9231
+401858438,Wisconsin,Notre Dame,spread,2026-09-06T23:15:00+00:00,True,25,24,0,True,True,Notre Dame -21.5,1.9608
+401858438,Wisconsin,Notre Dame,total,2026-09-06T23:15:00+00:00,True,19,16,0,True,True,Over 46.5,1.9608
+401858212,SMU,Florida State,spread,2026-09-07T23:15:00+00:00,True,29,28,0,True,True,SMU -2.5,1.8519
+401858212,SMU,Florida State,total,2026-09-07T23:15:00+00:00,True,19,16,0,True,True,Over 54.5,1.9608
+401858213,Florida A&M,Miami,spread,2026-09-10T23:45:00+00:00,True,25,13,0,True,True,Miami -60.5,1.9231
+401858213,Florida A&M,Miami,total,2026-09-10T23:45:00+00:00,True,19,7,0,True,True,Over 66.5,1.8868
+401858215,Villanova,Louisville,spread,2026-09-11T22:45:00+00:00,True,17,17,0,True,True,Louisville -38.5,1.9231
+401858215,Villanova,Louisville,total,2026-09-11T22:45:00+00:00,True,19,18,0,True,True,Over 56.5,1.9608
+401858220,Norfolk State,Virginia,spread,2026-09-11T22:45:00+00:00,True,18,16,0,True,True,Virginia -45.5,1.8519
+401858220,Norfolk State,Virginia,total,2026-09-11T22:45:00+00:00,True,19,14,0,True,True,Over 55.5,1.9231
+401858222,Richmond,NC State,spread,2026-09-11T22:45:00+00:00,True,25,19,0,True,True,NC State -33.5,1.9608
+401858222,Richmond,NC State,total,2026-09-11T22:45:00+00:00,True,19,17,0,True,True,Over 50.5,1.9608
+401858214,Rutgers,Boston College,spread,2026-09-11T23:15:00+00:00,True,34,21,1,True,False,Boston College -2.5,1.8519
+401858214,Rutgers,Boston College,total,2026-09-11T23:15:00+00:00,True,19,6,1,True,False,Over 53.5,1.9608
+401856678,Missouri,Kansas,spread,2026-09-11T23:45:00+00:00,True,31,28,0,True,True,Missouri -4.5,1.9608
+401856678,Missouri,Kansas,total,2026-09-11T23:45:00+00:00,True,19,14,0,True,True,Over 51.5,1.9608
+401856679,Oklahoma,Michigan,spread,2026-09-12T15:45:00+00:00,True,26,17,0,True,True,Oklahoma -4.5,1.9231
+401856679,Oklahoma,Michigan,total,2026-09-12T15:45:00+00:00,True,19,10,0,True,True,Over 43.5,1.9608
+401856683,Arizona State,Texas A&M,spread,2026-09-12T15:45:00+00:00,True,31,13,0,True,True,Texas A&M -14.5,1.9608
+401856683,Arizona State,Texas A&M,total,2026-09-12T15:45:00+00:00,True,19,6,0,True,True,Over 51.5,1.9231
+401856781,Washington State,Kansas State,spread,2026-09-12T15:45:00+00:00,True,27,15,0,True,True,Kansas State -17.5,1.9231
+401856781,Washington State,Kansas State,total,2026-09-12T15:45:00+00:00,True,19,14,0,True,True,Over 49.5,1.8519
+401856782,Oregon,Oklahoma State,spread,2026-09-12T15:45:00+00:00,True,30,14,0,True,True,Oregon -23.5,1.9231
+401856782,Oregon,Oklahoma State,total,2026-09-12T15:45:00+00:00,True,19,7,0,True,True,Over 55.5,1.9231
+401858218,East Tennessee State,North Carolina,spread,2026-09-12T15:45:00+00:00,True,17,7,0,True,True,North Carolina -35.5,1.9231
+401858218,East Tennessee State,North Carolina,total,2026-09-12T15:45:00+00:00,True,19,10,0,True,True,Over 54.5,1.9231
+401858221,Old Dominion,Virginia Tech,spread,2026-09-12T15:45:00+00:00,True,35,21,0,True,True,Virginia Tech -17.5,1.8868
+401858221,Old Dominion,Virginia Tech,total,2026-09-12T15:45:00+00:00,True,19,6,1,True,False,Over 49.5,1.7544
+401858224,Wake Forest,Purdue,spread,2026-09-12T15:45:00+00:00,True,29,14,0,True,True,Wake Forest -2.5,1.9231
+401858224,Wake Forest,Purdue,total,2026-09-12T15:45:00+00:00,True,19,5,0,True,True,Over 51.5,1.9231
+401858439,Howard,Indiana,spread,2026-09-12T15:45:00+00:00,True,16,4,0,True,True,Indiana -57.5,1.9231
+401858439,Howard,Indiana,total,2026-09-12T15:45:00+00:00,True,19,9,0,True,True,Over 66.5,1.9608
+401858442,Penn State,Temple,spread,2026-09-12T15:45:00+00:00,True,24,14,0,True,True,Penn State -24.5,1.9231
+401858442,Penn State,Temple,total,2026-09-12T15:45:00+00:00,True,19,10,0,True,True,Over 50.5,1.9608
+401862702,South Florida,Army,spread,2026-09-12T15:45:00+00:00,True,26,5,0,True,True,Army -3.5,1.8868
+401862702,South Florida,Army,total,2026-09-12T15:45:00+00:00,True,19,3,0,True,True,Over 44.5,1.8182
+401864571,App State,East Carolina,spread,2026-09-12T15:45:00+00:00,True,33,19,0,True,True,East Carolina -6.5,1.9608
+401864571,App State,East Carolina,total,2026-09-12T15:45:00+00:00,True,19,16,0,True,True,Over 55.5,1.9608
+401866416,Wofford,Kent State,spread,2026-09-12T15:45:00+00:00,True,31,5,1,True,False,Kent State -10.5,1.8868
+401866416,Wofford,Kent State,total,2026-09-12T15:45:00+00:00,True,19,1,15,True,False,Over 29.5,1.1111
+401867929,Wagner,James Madison,spread,2026-09-12T15:45:00+00:00,True,16,2,0,True,True,James Madison -45.5,1.9608
+401867929,Wagner,James Madison,total,2026-09-12T15:45:00+00:00,True,19,4,1,True,False,Over 55.5,1.8868
+401868187,Gardner-Webb,Liberty,spread,2026-09-12T15:45:00+00:00,True,23,1,0,True,True,Liberty -30.5,1.8519
+401868187,Gardner-Webb,Liberty,total,2026-09-12T15:45:00+00:00,True,19,2,10,True,False,Over 46.5,1.3333
+401856673,Western Kentucky,Georgia,spread,2026-09-12T16:30:00+00:00,True,22,13,1,True,False,Georgia -39.5,1.8868
+401856673,Western Kentucky,Georgia,total,2026-09-12T16:30:00+00:00,True,19,17,2,True,False,Over 55.5,1.9231
+401856791,UT Martin,West Virginia,spread,2026-09-12T16:45:00+00:00,True,18,3,4,True,False,West Virginia -35.5,1.5385
+401856791,UT Martin,West Virginia,total,2026-09-12T16:45:00+00:00,True,19,8,4,True,False,Over 59.5,1.6949
+401866415,Colgate,Central Michigan,spread,2026-09-12T16:45:00+00:00,True,26,8,4,True,False,Central Michigan -23.5,1.5873
+401866415,Colgate,Central Michigan,total,2026-09-12T16:45:00+00:00,True,19,6,9,True,False,Over 57.5,1.3699
+401866417,Holy Cross,Miami (OH),spread,2026-09-12T16:45:00+00:00,True,20,18,0,True,True,Miami (OH) -30.5,1.9608
+401866417,Holy Cross,Miami (OH),total,2026-09-12T16:45:00+00:00,True,19,9,2,True,False,Over 49.5,1.7544
+401866413,Stony Brook,Ball State,spread,2026-09-12T17:45:00+00:00,True,28,5,2,True,False,Ball State -14.5,1.8182
+401866413,Stony Brook,Ball State,total,2026-09-12T17:45:00+00:00,True,19,2,5,True,False,Over 57.5,1.5625
+401856674,Alabama,Kentucky,spread,2026-09-12T19:15:00+00:00,True,32,23,0,True,True,Alabama -9.5,1.9231
+401856674,Alabama,Kentucky,total,2026-09-12T19:15:00+00:00,True,19,7,3,True,False,Over 47.5,1.9231
+401856677,Mississippi State,Minnesota,spread,2026-09-12T19:15:00+00:00,True,35,24,1,True,False,Minnesota -1.5,1.8868
+401856677,Mississippi State,Minnesota,total,2026-09-12T19:15:00+00:00,True,19,16,2,True,False,Over 54.5,1.9231
+401856785,Weber State,Colorado,spread,2026-09-12T19:15:00+00:00,True,21,13,0,True,True,Colorado -38.5,1.9608
+401856785,Weber State,Colorado,total,2026-09-12T19:15:00+00:00,True,19,15,1,True,False,Over 56.5,1.8868
+401856790,UCF,Pittsburgh,spread,2026-09-12T19:15:00+00:00,True,32,24,1,True,False,Pittsburgh -7.5,1.8519
+401856790,UCF,Pittsburgh,total,2026-09-12T19:15:00+00:00,True,19,14,0,True,True,Over 55.5,1.9608
+401856810,Arizona,BYU,spread,2026-09-12T19:15:00+00:00,True,31,21,0,True,True,BYU -6.5,1.8519
+401856810,Arizona,BYU,total,2026-09-12T19:15:00+00:00,True,19,8,1,True,False,Over 49.5,1.9231
+401858216,California,Syracuse,spread,2026-09-12T19:15:00+00:00,True,28,14,2,True,False,Syracuse -3.5,1.8868
+401858216,California,Syracuse,total,2026-09-12T19:15:00+00:00,True,19,6,4,True,False,Over 56.5,1.9231
+401858217,Duke,Illinois,spread,2026-09-12T19:15:00+00:00,True,31,18,4,True,False,Illinois -6.5,1.9608
+401858217,Duke,Illinois,total,2026-09-12T19:15:00+00:00,True,19,14,2,True,False,Over 51.5,1.9231
+401858440,Eastern Michigan,Michigan State,spread,2026-09-12T19:15:00+00:00,True,27,25,0,True,True,Michigan State -16.5,1.8868
+401858440,Eastern Michigan,Michigan State,total,2026-09-12T19:15:00+00:00,True,19,15,1,True,False,Over 50.5,1.8519
+401858444,Maryland,UConn,spread,2026-09-12T19:15:00+00:00,True,33,17,3,True,False,Maryland -9.5,1.7544
+401858444,Maryland,UConn,total,2026-09-12T19:15:00+00:00,True,19,15,1,True,False,Over 53.5,1.8519
+401858446,Utah State,Washington,spread,2026-09-12T19:15:00+00:00,True,23,19,0,True,True,Washington -27.5,1.8868
+401858446,Utah State,Washington,total,2026-09-12T19:15:00+00:00,True,19,15,0,True,True,Over 55.5,1.9608
+401859184,Rice,Notre Dame,spread,2026-09-12T19:15:00+00:00,True,18,12,1,True,False,Notre Dame -44.5,1.9231
+401859184,Rice,Notre Dame,total,2026-09-12T19:15:00+00:00,True,19,13,3,True,False,Over 54.5,1.9231
+401860884,UTSA,Texas State,spread,2026-09-12T19:15:00+00:00,True,26,15,0,True,True,Texas State -2.5,1.9608
+401860884,UTSA,Texas State,total,2026-09-12T19:15:00+00:00,True,19,13,2,True,False,Over 64.5,1.8182
+401862708,UL Monroe,UAB,spread,2026-09-12T19:15:00+00:00,True,31,24,0,True,True,UAB -9.5,1.9608
+401862708,UL Monroe,UAB,total,2026-09-12T19:15:00+00:00,True,19,17,0,True,True,Over 53.5,1.9231
+401866412,Robert Morris,Akron,spread,2026-09-12T19:15:00+00:00,True,21,14,2,True,False,Akron -24.5,1.7857
+401866412,Robert Morris,Akron,total,2026-09-12T19:15:00+00:00,True,19,9,1,True,False,Over 46.5,1.9608
+401866419,Central Connecticut,Toledo,spread,2026-09-12T19:15:00+00:00,True,18,15,0,True,True,Toledo -35.5,1.8868
+401866419,Central Connecticut,Toledo,total,2026-09-12T19:15:00+00:00,True,19,11,2,True,False,Over 51.5,1.8182
+401866420,Sacred Heart,Massachusetts,spread,2026-09-12T19:15:00+00:00,True,25,21,0,True,True,Massachusetts -23.5,1.9608
+401866420,Sacred Heart,Massachusetts,total,2026-09-12T19:15:00+00:00,True,19,9,5,True,False,Over 52.5,1.8519
+401862705,UNLV,North Texas,spread,2026-09-12T19:30:00+00:00,True,35,25,0,True,True,UNLV -2.5,1.8868
+401862705,UNLV,North Texas,total,2026-09-12T19:30:00+00:00,True,19,6,1,True,False,Over 58.5,1.9231
+401858223,UC Davis,SMU,spread,2026-09-12T19:45:00+00:00,True,29,7,0,True,True,SMU -33.5,1.8182
+401858223,UC Davis,SMU,total,2026-09-12T19:45:00+00:00,True,19,3,1,True,False,Over 59.5,1.9231
+401864506,Northern Colorado,Wyoming,spread,2026-09-12T19:45:00+00:00,True,24,8,0,True,True,Wyoming -23.5,1.9231
+401864506,Northern Colorado,Wyoming,total,2026-09-12T19:45:00+00:00,True,19,4,0,True,True,Over 44.5,1.8868
+401865252,Mercyhurst,New Mexico,spread,2026-09-12T19:45:00+00:00,True,17,2,3,True,False,New Mexico -48.5,1.4925
+401865252,Mercyhurst,New Mexico,total,2026-09-12T19:45:00+00:00,True,19,7,1,True,False,Over 53.5,1.8519
+401868326,Alabama State,Troy,spread,2026-09-12T19:45:00+00:00,True,25,4,0,True,True,Troy -23.5,1.9608
+401868326,Alabama State,Troy,total,2026-09-12T19:45:00+00:00,True,19,1,9,True,False,Over 59.5,1.4085
+401856684,Delaware,Vanderbilt,spread,2026-09-12T20:00:00+00:00,True,24,24,0,True,True,Vanderbilt -20.5,1.8868
+401856684,Delaware,Vanderbilt,total,2026-09-12T20:00:00+00:00,True,19,19,0,True,True,Over 54.5,1.9608
+401856672,Campbell,Florida,spread,2026-09-12T21:15:00+00:00,True,17,9,2,True,False,Florida -51.5,1.8868
+401856672,Campbell,Florida,total,2026-09-12T21:15:00+00:00,True,19,4,3,True,False,Over 66.5,1.9231
+401860881,Memphis,Boise State,spread,2026-09-12T21:45:00+00:00,True,31,24,0,True,True,Boise State -9.5,1.9608
+401860881,Memphis,Boise State,total,2026-09-12T21:45:00+00:00,True,19,14,0,True,True,Over 54.5,1.9231
+401866414,Buffalo,Florida International,spread,2026-09-12T21:45:00+00:00,True,33,20,1,True,False,Florida International -10.5,1.8868
+401866414,Buffalo,Florida International,total,2026-09-12T21:45:00+00:00,True,19,14,0,True,True,Over 47.5,1.9608
+401866418,Jacksonville State,Ohio,spread,2026-09-12T21:45:00+00:00,True,27,14,0,True,True,Ohio -1.5,1.9608
+401866418,Jacksonville State,Ohio,total,2026-09-12T21:45:00+00:00,True,19,13,0,True,True,Over 50.5,1.8868
+401866421,Monmouth,Western Michigan,spread,2026-09-12T22:15:00+00:00,True,21,8,0,True,True,Western Michigan -30.5,1.9231
+401866421,Monmouth,Western Michigan,total,2026-09-12T22:15:00+00:00,True,19,11,3,True,False,Over 54.5,1.9231
+401856680,Towson,South Carolina,spread,2026-09-12T22:45:00+00:00,True,17,9,0,True,True,South Carolina -45.5,1.8182
+401856680,Towson,South Carolina,total,2026-09-12T22:45:00+00:00,True,19,9,0,True,True,Over 57.5,1.9231
+401856681,Tennessee,Georgia Tech,spread,2026-09-12T22:45:00+00:00,True,33,17,0,True,True,Tennessee -11.5,1.9231
+401856681,Tennessee,Georgia Tech,total,2026-09-12T22:45:00+00:00,True,19,11,1,True,False,Over 56.5,1.8868
+401856786,Western Carolina,Cincinnati,spread,2026-09-12T22:45:00+00:00,True,19,8,0,True,True,Cincinnati -35.5,1.9608
+401856786,Western Carolina,Cincinnati,total,2026-09-12T22:45:00+00:00,True,19,10,0,True,True,Over 61.5,1.9608
+401856787,Southern,Houston,spread,2026-09-12T22:45:00+00:00,True,18,7,0,True,True,Houston -51.5,1.9231
+401856787,Southern,Houston,total,2026-09-12T22:45:00+00:00,True,19,9,2,True,False,Over 60.5,1.8519
+401858441,Bowling Green,Nebraska,spread,2026-09-12T22:45:00+00:00,True,23,14,0,True,True,Nebraska -30.5,1.9608
+401858441,Bowling Green,Nebraska,total,2026-09-12T22:45:00+00:00,True,19,9,0,True,True,Over 50.5,1.8519
+401860882,Southern Utah,Colorado State,spread,2026-09-12T22:45:00+00:00,True,26,8,0,True,True,Colorado State -20.5,1.9608
+401860882,Southern Utah,Colorado State,total,2026-09-12T22:45:00+00:00,True,19,11,2,True,False,Over 58.5,1.8182
+401862707,Tulsa,Sam Houston,spread,2026-09-12T22:45:00+00:00,True,31,17,0,True,True,Tulsa -11.5,1.9231
+401862707,Tulsa,Sam Houston,total,2026-09-12T22:45:00+00:00,True,19,10,0,True,True,Over 51.5,1.9231
+401864503,Illinois State,Northern Illinois,spread,2026-09-12T22:45:00+00:00,True,31,11,0,True,True,Illinois State -2.5,1.8519
+401864503,Illinois State,Northern Illinois,total,2026-09-12T22:45:00+00:00,True,19,3,1,True,False,Over 47.5,1.8868
+401864575,South Alabama,Tulane,spread,2026-09-12T22:45:00+00:00,True,31,16,0,True,True,Tulane -9.5,1.9608
+401864575,South Alabama,Tulane,total,2026-09-12T22:45:00+00:00,True,19,7,2,True,False,Over 51.5,1.7241
+401868241,West Georgia,Arkansas State,spread,2026-09-12T22:45:00+00:00,True,21,8,1,True,False,Arkansas State -30.5,1.7857
+401868241,West Georgia,Arkansas State,total,2026-09-12T22:45:00+00:00,True,19,7,0,True,True,Over 56.5,1.9608
+401869955,Georgia State,Kennesaw State,spread,2026-09-12T22:45:00+00:00,True,35,12,0,True,True,Kennesaw State -7.5,1.9608
+401869955,Georgia State,Kennesaw State,total,2026-09-12T22:45:00+00:00,True,19,8,3,True,False,Over 57.5,1.7544
+401871045,Middle Tennessee,Marshall,spread,2026-09-12T22:45:00+00:00,True,27,11,0,True,True,Marshall -11.5,1.8868
+401871045,Middle Tennessee,Marshall,total,2026-09-12T22:45:00+00:00,True,19,6,0,True,True,Over 55.5,1.9608
+401871046,Lindenwood,Missouri State,spread,2026-09-12T22:45:00+00:00,True,26,14,0,True,True,Missouri State -16.5,1.9608
+401871046,Lindenwood,Missouri State,total,2026-09-12T22:45:00+00:00,True,19,9,1,True,False,Over 52.5,1.9231
+401858443,San Diego State,UCLA,spread,2026-09-12T23:00:00+00:00,True,32,31,0,True,True,UCLA -13.5,1.9231
+401858443,San Diego State,UCLA,total,2026-09-12T23:00:00+00:00,True,19,19,0,True,True,Over 52.5,1.8182
+401858447,Western Illinois,Wisconsin,spread,2026-09-12T23:00:00+00:00,True,20,18,0,True,True,Wisconsin -41.5,1.8182
+401858447,Western Illinois,Wisconsin,total,2026-09-12T23:00:00+00:00,True,19,19,0,True,True,Over 52.5,1.9608
+401856682,Ohio State,Texas,spread,2026-09-12T23:15:00+00:00,True,31,25,0,True,True,Texas -2.5,1.9608
+401856682,Ohio State,Texas,total,2026-09-12T23:15:00+00:00,True,19,19,0,True,True,Over 50.5,1.9231
+401856783,Texas Tech,Oregon State,spread,2026-09-12T23:15:00+00:00,True,25,15,0,True,True,Texas Tech -24.5,1.8519
+401856783,Texas Tech,Oregon State,total,2026-09-12T23:15:00+00:00,True,19,12,1,True,False,Over 52.5,1.9231
+401856788,Iowa State,Iowa,spread,2026-09-12T23:21:00+00:00,True,31,26,0,True,True,Iowa -14.5,1.8868
+401856788,Iowa State,Iowa,total,2026-09-12T23:21:00+00:00,True,19,13,0,True,True,Over 42.5,1.9608
+401858219,Georgia Southern,Clemson,spread,2026-09-12T23:15:00+00:00,True,23,20,0,True,True,Clemson -20.5,1.8868
+401858219,Georgia Southern,Clemson,total,2026-09-12T23:15:00+00:00,True,19,18,0,True,True,Over 54.5,1.9608
+401862703,Navy,Florida Atlantic,spread,2026-09-12T23:15:00+00:00,True,37,24,2,True,False,Navy -4.5,1.9608
+401862703,Navy,Florida Atlantic,total,2026-09-12T23:15:00+00:00,True,19,13,0,True,True,Over 59.5,1.9608
+401867796,Louisiana Tech,LSU,spread,2026-09-12T23:15:00+00:00,True,22,20,0,True,True,LSU -35.5,1.9608
+401867796,Louisiana Tech,LSU,total,2026-09-12T23:15:00+00:00,True,19,18,0,True,True,Over 55.5,1.9608
+401868008,Fordham,Coastal Carolina,spread,2026-09-12T23:15:00+00:00,True,20,19,0,True,True,Coastal Carolina -35.5,1.9231
+401868008,Fordham,Coastal Carolina,total,2026-09-12T23:15:00+00:00,True,19,14,1,True,False,Over 53.5,1.9231
+401856671,Southern Miss,Auburn,spread,2026-09-12T23:30:00+00:00,True,22,12,0,True,True,Auburn -33.5,1.8868
+401856671,Southern Miss,Auburn,total,2026-09-12T23:30:00+00:00,True,19,11,0,True,True,Over 56.5,1.9231
+401856676,Charlotte,Ole Miss,spread,2026-09-12T23:30:00+00:00,True,16,10,0,True,True,Ole Miss -45.5,1.8868
+401856676,Charlotte,Ole Miss,total,2026-09-12T23:30:00+00:00,True,19,15,0,True,True,Over 59.5,1.9231
+401856789,Grambling,TCU,spread,2026-09-12T23:45:00+00:00,True,17,5,1,True,False,TCU -45.5,1.8519
+401856789,Grambling,TCU,total,2026-09-12T23:45:00+00:00,True,19,8,0,True,True,Over 56.5,1.9608
+401856784,Prairie View A&M,Baylor,spread,2026-09-12T23:45:00+00:00,True,16,3,0,True,True,Baylor -35.5,1.8519
+401856784,Prairie View A&M,Baylor,total,2026-09-12T23:45:00+00:00,True,19,2,0,True,True,Over 55.5,1.9608
+401864504,Cal Poly,San José State,spread,2026-09-13T00:45:00+00:00,True,27,5,2,True,False,San José State -23.5,1.8182
+401864504,Cal Poly,San José State,total,2026-09-13T00:45:00+00:00,True,19,4,0,True,True,Over 58.5,1.9608
+401864505,Texas Southern,UTEP,spread,2026-09-13T00:45:00+00:00,True,21,12,0,True,True,UTEP -27.5,1.8519
+401864505,Texas Southern,UTEP,total,2026-09-13T00:45:00+00:00,True,19,4,6,True,False,Over 57.5,1.6393
+401864502,North Dakota State,Air Force,spread,2026-09-13T01:45:00+00:00,True,32,10,0,True,True,North Dakota State -1.5,1.9608
+401864502,North Dakota State,Air Force,total,2026-09-13T01:45:00+00:00,True,19,2,0,True,True,Over 48.5,1.9608
+401856670,Arkansas,Utah,spread,2026-09-13T02:00:00+00:00,True,39,31,0,True,True,Utah -13.5,1.9231
+401856670,Arkansas,Utah,total,2026-09-13T02:00:00+00:00,True,19,19,0,True,True,Over 55.5,1.9608
+401860883,Sacramento State,Fresno State,spread,2026-09-13T02:15:00+00:00,True,31,15,0,True,True,Fresno State -17.5,1.9608
+401860883,Sacramento State,Fresno State,total,2026-09-13T02:15:00+00:00,True,19,2,2,True,False,Over 43.5,1.8868
+401864500,Montana State,Nevada,spread,2026-09-13T02:15:00+00:00,True,33,14,3,True,False,Montana State -4.5,1.9231
+401864500,Montana State,Nevada,total,2026-09-13T02:15:00+00:00,True,19,5,3,True,False,Over 51.5,1.9608
+401858445,Louisiana,USC,spread,2026-09-13T02:45:00+00:00,True,22,7,0,True,True,USC -30.5,1.9231
+401858445,Louisiana,USC,total,2026-09-13T02:45:00+00:00,True,19,4,0,True,True,Over 58.5,1.9608
+401864578,New Mexico State,Hawai'i,spread,2026-09-13T03:45:00+00:00,True,33,18,0,True,True,Hawai'i -7.5,1.9231
+401864578,New Mexico State,Hawai'i,total,2026-09-13T03:45:00+00:00,True,19,10,0,True,True,Over 50.5,1.9608
+401858225,Syracuse,Pittsburgh,spread,2026-09-17T23:15:00+00:00,True,33,24,0,True,True,Pittsburgh -10.5,1.9608
+401858225,Syracuse,Pittsburgh,total,2026-09-17T23:15:00+00:00,True,19,19,0,True,True,Over 51.5,1.9608
+401858226,Miami,Wake Forest,spread,2026-09-18T23:15:00+00:00,True,26,20,0,True,True,Miami -20.5,1.9231
+401858226,Miami,Wake Forest,total,2026-09-18T23:15:00+00:00,True,19,16,1,True,False,Over 55.5,1.9231
+401856811,Houston,Texas Tech,spread,2026-09-18T23:45:00+00:00,True,33,20,0,True,True,Texas Tech -7.5,1.9608
+401856811,Houston,Texas Tech,total,2026-09-18T23:45:00+00:00,True,19,12,0,True,True,Over 52.5,1.9608
+401858455,Portland State,Oregon,spread,2026-09-19T02:15:00+00:00,True,18,7,2,True,False,Oregon -58.5,1.9231
+401858455,Portland State,Oregon,total,2026-09-19T02:15:00+00:00,True,19,8,3,True,False,Over 72.5,1.8182
+401869940,Coastal Carolina,Delaware,spread,2026-09-19T15:15:00+00:00,True,29,7,7,True,False,Delaware -5.5,1.9608
+401869940,Coastal Carolina,Delaware,total,2026-09-19T15:15:00+00:00,True,19,4,3,True,False,Over 56.5,1.9608
+401856686,Georgia,Arkansas,spread,2026-09-19T15:45:00+00:00,True,25,12,0,True,True,Georgia -24.5,1.9231
+401856686,Georgia,Arkansas,total,2026-09-19T15:45:00+00:00,True,19,9,0,True,True,Over 54.5,1.9608
+401856792,Tulane,Kansas State,spread,2026-09-19T15:45:00+00:00,True,26,8,0,True,True,Kansas State -20.5,1.9608
+401856792,Tulane,Kansas State,total,2026-09-19T15:45:00+00:00,True,19,5,1,True,False,Over 50.5,1.9231
+401856798,Bowling Green,Iowa State,spread,2026-09-19T15:45:00+00:00,True,27,5,0,True,True,Iowa State -23.5,1.9608
+401856798,Bowling Green,Iowa State,total,2026-09-19T15:45:00+00:00,True,19,5,0,True,True,Over 42.5,1.8868
+401856812,Arizona State,Kansas,spread,2026-09-19T15:45:00+00:00,True,30,4,0,True,True,Arizona State -5.5,1.9608
+401856812,Arizona State,Kansas,total,2026-09-19T15:45:00+00:00,True,19,6,0,True,True,Over 51.5,1.8868
+401858228,Mercer,Georgia Tech,spread,2026-09-19T15:45:00+00:00,True,16,2,0,True,True,Georgia Tech -38.5,1.9231
+401858228,Mercer,Georgia Tech,total,2026-09-19T15:45:00+00:00,True,19,2,0,True,True,Over 58.5,1.8519
+401858229,North Carolina,Clemson,spread,2026-09-19T15:45:00+00:00,True,32,11,0,True,True,Clemson -2.5,1.8182
+401858229,North Carolina,Clemson,total,2026-09-19T15:45:00+00:00,True,19,3,0,True,True,Over 45.5,1.8182
+401858451,Akron,Minnesota,spread,2026-09-19T15:45:00+00:00,True,21,3,0,True,True,Minnesota -23.5,1.9231
+401858451,Akron,Minnesota,total,2026-09-19T15:45:00+00:00,True,19,6,0,True,True,Over 48.5,1.9608
+401858454,Kent State,Ohio State,spread,2026-09-19T15:45:00+00:00,True,17,3,0,True,True,Ohio State -52.5,1.9608
+401858454,Kent State,Ohio State,total,2026-09-19T15:45:00+00:00,True,19,6,0,True,True,Over 58.5,1.9608
+401858456,Buffalo,Penn State,spread,2026-09-19T15:45:00+00:00,True,19,5,0,True,True,Penn State -39.5,1.9608
+401858456,Buffalo,Penn State,total,2026-09-19T15:45:00+00:00,True,19,7,0,True,True,Over 48.5,1.9608
+401860889,North Texas,Texas State,spread,2026-09-19T15:45:00+00:00,True,31,8,0,True,True,Texas State -2.5,1.8519
+401860889,North Texas,Texas State,total,2026-09-19T15:45:00+00:00,True,19,6,0,True,True,Over 62.5,1.9608
+401858460,Eastern Michigan,Wisconsin,spread,2026-09-19T16:15:00+00:00,True,24,9,6,True,False,Wisconsin -23.5,1.9608
+401858460,Eastern Michigan,Wisconsin,total,2026-09-19T16:15:00+00:00,True,19,6,2,True,False,Over 45.5,1.7857
+401856695,NC State,Vanderbilt,spread,2026-09-19T16:30:00+00:00,True,32,12,3,True,False,Vanderbilt -3.5,1.8519
+401856695,NC State,Vanderbilt,total,2026-09-19T16:30:00+00:00,True,19,6,0,True,True,Over 50.5,1.9608
+401864508,Wyoming,Central Michigan,spread,2026-09-19T16:45:00+00:00,True,30,8,0,True,True,Wyoming -1.5,1.9231
+401864508,Wyoming,Central Michigan,total,2026-09-19T16:45:00+00:00,True,19,3,0,True,True,Over 40.5,1.8868
+401858227,Maine,Boston College,spread,2026-09-19T17:45:00+00:00,True,22,4,2,True,False,Boston College -39.5,1.7544
+401858227,Maine,Boston College,total,2026-09-19T17:45:00+00:00,True,19,6,0,True,True,Over 54.5,1.9608
+401858448,Southern Illinois,Illinois,spread,2026-09-19T17:45:00+00:00,True,16,2,1,True,False,Illinois -35.5,1.8519
+401858448,Southern Illinois,Illinois,total,2026-09-19T17:45:00+00:00,True,19,3,0,True,True,Over 55.5,1.9608
+401862774,Temple,Toledo,spread,2026-09-19T18:45:00+00:00,True,29,0,29,False,False,,
+401862774,Temple,Toledo,total,2026-09-19T18:45:00+00:00,True,19,0,19,False,False,,
+401856685,Florida State,Alabama,spread,2026-09-19T19:15:00+00:00,True,30,17,0,True,True,Alabama -17.5,1.8868
+401856685,Florida State,Alabama,total,2026-09-19T19:15:00+00:00,True,19,6,0,True,True,Over 50.5,1.9608
+401856694,Kentucky,Texas A&M,spread,2026-09-19T19:15:00+00:00,True,36,15,1,True,False,Texas A&M -15.5,1.8868
+401856694,Kentucky,Texas A&M,total,2026-09-19T19:15:00+00:00,True,19,12,0,True,True,Over 48.5,1.9231
+401856797,Miami (OH),Cincinnati,spread,2026-09-19T19:15:00+00:00,True,34,2,9,True,False,Cincinnati -14.5,1.9608
+401856797,Miami (OH),Cincinnati,total,2026-09-19T19:15:00+00:00,True,19,3,5,True,False,Over 49.5,1.8868
+401856801,Utah State,Utah,spread,2026-09-19T19:15:00+00:00,True,23,4,0,True,True,Utah -26.5,1.9608
+401856801,Utah State,Utah,total,2026-09-19T19:15:00+00:00,True,19,4,2,True,False,Over 55.5,1.9231
+401858230,SMU,Louisville,spread,2026-09-19T19:15:00+00:00,True,27,10,2,True,False,Louisville -2.5,1.8868
+401858230,SMU,Louisville,total,2026-09-19T19:15:00+00:00,True,19,7,2,True,False,Over 57.5,1.9231
+401858233,Wagner,California,spread,2026-09-19T19:15:00+00:00,True,15,1,11,True,False,California -38.5,1.0753
+401858233,Wagner,California,total,2026-09-19T19:15:00+00:00,True,19,1,5,True,False,Over 64.5,1.8868
+401858450,UTEP,Michigan,spread,2026-09-19T19:15:00+00:00,True,21,4,5,True,False,Michigan -33.5,1.8519
+401858450,UTEP,Michigan,total,2026-09-19T19:15:00+00:00,True,19,2,4,True,False,Over 48.5,1.9608
+401858457,USC,Rutgers,spread,2026-09-19T19:15:00+00:00,True,23,10,0,True,True,USC -21.5,1.9608
+401858457,USC,Rutgers,total,2026-09-19T19:15:00+00:00,True,19,13,0,True,True,Over 58.5,1.9608
+401860890,Duquesne,Washington State,spread,2026-09-19T19:15:00+00:00,True,17,5,2,True,False,Washington State -38.5,1.8868
+401860890,Duquesne,Washington State,total,2026-09-19T19:15:00+00:00,True,19,3,1,True,False,Over 51.5,1.9231
+401866424,Stonehill,Massachusetts,spread,2026-09-19T19:15:00+00:00,True,18,2,14,True,False,Massachusetts -41.5,1.2821
+401866424,Stonehill,Massachusetts,total,2026-09-19T19:15:00+00:00,True,19,1,8,True,False,Over 48.5,1.7544
+401858231,Stanford,Duke,spread,2026-09-19T19:45:00+00:00,True,33,14,0,True,True,Duke -9.5,1.9231
+401858231,Stanford,Duke,total,2026-09-19T19:45:00+00:00,True,19,7,1,True,False,Over 50.5,1.8868
+401858449,Western Kentucky,Indiana,spread,2026-09-19T19:45:00+00:00,True,17,2,0,True,True,Indiana -44.5,1.9231
+401858449,Western Kentucky,Indiana,total,2026-09-19T19:45:00+00:00,True,19,4,0,True,True,Over 59.5,1.9608
+401858471,Northern Iowa,Iowa,spread,2026-09-19T19:45:00+00:00,True,18,4,0,True,True,Iowa -38.5,1.7544
+401858471,Northern Iowa,Iowa,total,2026-09-19T19:45:00+00:00,True,19,2,0,True,True,Over 48.5,1.9608
+401866422,Ball State,Liberty,spread,2026-09-19T19:45:00+00:00,True,34,3,1,True,False,Liberty -14.5,1.8868
+401866422,Ball State,Liberty,total,2026-09-19T19:45:00+00:00,True,19,4,5,True,False,Over 55.5,1.4493
+401867804,Louisiana Tech,Baylor,spread,2026-09-19T19:45:00+00:00,True,27,1,1,True,False,Baylor -20.5,1.8868
+401867804,Louisiana Tech,Baylor,total,2026-09-19T19:45:00+00:00,True,19,3,14,True,False,Over 65.5,1.1494
+401856691,Mississippi State,South Carolina,spread,2026-09-19T20:00:00+00:00,True,33,29,0,True,True,South Carolina -3.5,1.9231
+401856691,Mississippi State,South Carolina,total,2026-09-19T20:00:00+00:00,True,19,19,0,True,True,Over 58.5,1.9231
+401868317,SE Louisiana,UL Monroe,spread,2026-09-19T20:15:00+00:00,True,34,23,0,True,True,UL Monroe -9.5,1.9608
+401868317,SE Louisiana,UL Monroe,total,2026-09-19T20:15:00+00:00,True,19,8,2,True,False,Over 48.5,1.9608
+401862710,East Carolina,Old Dominion,spread,2026-09-19T21:45:00+00:00,True,29,16,0,True,True,Old Dominion -2.5,1.9231
+401862710,East Carolina,Old Dominion,total,2026-09-19T21:45:00+00:00,True,19,14,0,True,True,Over 48.5,1.9231
+401862771,Florida International,Florida Atlantic,spread,2026-09-19T21:45:00+00:00,True,32,30,0,True,True,Florida Atlantic -4.5,1.9231
+401862771,Florida International,Florida Atlantic,total,2026-09-19T21:45:00+00:00,True,19,16,0,True,True,Over 62.5,1.9608
+401864574,Charlotte,App State,spread,2026-09-19T21:45:00+00:00,True,26,15,0,True,True,App State -16.5,1.9608
+401864574,Charlotte,App State,total,2026-09-19T21:45:00+00:00,True,19,16,0,True,True,Over 52.5,1.9231
+401871047,Marshall,Missouri State,spread,2026-09-19T22:15:00+00:00,True,29,6,6,True,False,Marshall -3.5,1.9231
+401871047,Marshall,Missouri State,total,2026-09-19T22:15:00+00:00,True,19,3,6,True,False,Over 54.5,1.8519
+401856687,Florida,Auburn,spread,2026-09-19T22:45:00+00:00,True,32,10,0,True,True,Florida -2.5,1.9608
+401856687,Florida,Auburn,total,2026-09-19T22:45:00+00:00,True,19,12,0,True,True,Over 53.5,1.9231
+401856689,Troy,Missouri,spread,2026-09-19T22:45:00+00:00,True,23,7,0,True,True,Missouri -27.5,1.9231
+401856689,Troy,Missouri,total,2026-09-19T22:45:00+00:00,True,19,6,1,True,False,Over 49.5,1.8868
+401856800,Georgia State,UCF,spread,2026-09-19T22:45:00+00:00,True,27,5,0,True,True,UCF -17.5,1.9231
+401856800,Georgia State,UCF,total,2026-09-19T22:45:00+00:00,True,19,4,1,True,False,Over 50.5,1.9231
+401856803,Murray State,Oklahoma State,spread,2026-09-19T22:45:00+00:00,True,13,8,0,True,True,Oklahoma State -54.5,1.7857
+401856803,Murray State,Oklahoma State,total,2026-09-19T22:45:00+00:00,True,19,10,0,True,True,Over 70.5,1.9231
+401861963,UConn,Southern Miss,spread,2026-09-19T22:45:00+00:00,True,33,8,0,True,True,UConn -3.5,1.8868
+401861963,UConn,Southern Miss,total,2026-09-19T22:45:00+00:00,True,19,3,0,True,True,Over 54.5,1.9608
+401862772,UT Martin,Memphis,spread,2026-09-19T22:45:00+00:00,True,17,7,0,True,True,Memphis -33.5,1.9231
+401862772,UT Martin,Memphis,total,2026-09-19T22:45:00+00:00,True,19,13,0,True,True,Over 58.5,1.9231
+401862773,Western Michigan,Rice,spread,2026-09-19T22:45:00+00:00,True,31,13,0,True,True,Western Michigan -9.5,1.9231
+401862773,Western Michigan,Rice,total,2026-09-19T22:45:00+00:00,True,19,4,2,True,False,Over 47.5,1.6393
+401862777,Delaware State,South Florida,spread,2026-09-19T22:45:00+00:00,True,19,2,0,True,True,South Florida -37.5,1.9608
+401862777,Delaware State,South Florida,total,2026-09-19T22:45:00+00:00,True,19,6,0,True,True,Over 60.5,1.9608
+401864443,Nevada,Middle Tennessee,spread,2026-09-19T22:45:00+00:00,True,31,19,0,True,True,Nevada -3.5,1.9231
+401864443,Nevada,Middle Tennessee,total,2026-09-19T22:45:00+00:00,True,19,5,1,True,False,Over 50.5,1.9231
+401866423,Ohio,South Alabama,spread,2026-09-19T22:45:00+00:00,True,31,14,0,True,True,South Alabama -6.5,1.9231
+401866423,Ohio,South Alabama,total,2026-09-19T22:45:00+00:00,True,19,4,1,True,False,Over 51.5,1.7857
+401869948,Georgia Southern,Jacksonville State,spread,2026-09-19T22:45:00+00:00,True,29,7,0,True,True,Jacksonville State -3.5,1.9231
+401869948,Georgia Southern,Jacksonville State,total,2026-09-19T22:45:00+00:00,True,19,5,0,True,True,Over 51.5,1.9231
+401870764,Nicholls,Sam Houston,spread,2026-09-19T22:45:00+00:00,True,32,4,2,True,False,Sam Houston -18.5,1.8182
+401870764,Nicholls,Sam Houston,total,2026-09-19T22:45:00+00:00,True,19,2,1,True,False,Over 50.5,1.9231
+401858452,North Dakota,Nebraska,spread,2026-09-19T23:00:00+00:00,True,23,23,0,True,True,Nebraska -27.5,1.9608
+401858452,North Dakota,Nebraska,total,2026-09-19T23:00:00+00:00,True,19,19,0,True,True,Over 56.5,1.9231
+401858459,Eastern Washington,Washington,spread,2026-09-19T23:00:00+00:00,True,18,12,0,True,True,Washington -41.5,1.7857
+401858459,Eastern Washington,Washington,total,2026-09-19T23:00:00+00:00,True,19,15,0,True,True,Over 58.5,1.9608
+401856688,LSU,Ole Miss,spread,2026-09-19T23:15:00+00:00,True,32,19,0,True,True,LSU -2.5,1.8868
+401856688,LSU,Ole Miss,total,2026-09-19T23:15:00+00:00,True,19,10,0,True,True,Over 58.5,1.9608
+401856690,New Mexico,Oklahoma,spread,2026-09-19T23:15:00+00:00,True,26,4,5,True,False,Oklahoma -21.5,1.9231
+401856690,New Mexico,Oklahoma,total,2026-09-19T23:15:00+00:00,True,19,8,0,True,True,Over 44.5,1.8519
+401856795,BYU,Colorado State,spread,2026-09-19T23:15:00+00:00,True,28,4,0,True,True,BYU -17.5,1.9608
+401856795,BYU,Colorado State,total,2026-09-19T23:15:00+00:00,True,19,4,0,True,True,Over 54.5,1.9608
+401856796,Colorado,Northwestern,spread,2026-09-19T23:15:00+00:00,True,34,6,2,True,False,Northwestern -3.5,1.9608
+401856796,Colorado,Northwestern,total,2026-09-19T23:15:00+00:00,True,19,4,4,True,False,Over 47.5,1.8868
+401856802,West Virginia,Virginia,spread,2026-09-19T23:15:00+00:00,True,33,12,0,True,True,Virginia -10.5,1.9608
+401856802,West Virginia,Virginia,total,2026-09-19T23:15:00+00:00,True,19,7,4,True,False,Over 51.5,1.9608
+401858232,Virginia Tech,Maryland,spread,2026-09-19T23:15:00+00:00,True,30,7,0,True,True,Virginia Tech -2.5,1.9608
+401858232,Virginia Tech,Maryland,total,2026-09-19T23:15:00+00:00,True,19,2,2,True,False,Over 52.5,1.9231
+401858453,Michigan State,Notre Dame,spread,2026-09-19T23:15:00+00:00,True,21,10,0,True,True,Notre Dame -29.5,1.9231
+401858453,Michigan State,Notre Dame,total,2026-09-19T23:15:00+00:00,True,19,4,2,True,False,Over 51.5,1.9231
+401856692,Kennesaw State,Tennessee,spread,2026-09-19T23:30:00+00:00,True,17,7,0,True,True,Tennessee -35.5,1.9608
+401856692,Kennesaw State,Tennessee,total,2026-09-19T23:30:00+00:00,True,19,6,0,True,True,Over 60.5,1.9608
+401856693,UTSA,Texas,spread,2026-09-19T23:45:00+00:00,True,21,6,0,True,True,Texas -29.5,1.9608
+401856693,UTSA,Texas,total,2026-09-19T23:45:00+00:00,True,19,3,0,True,True,Over 58.5,1.9608
+401856799,Arkansas State,TCU,spread,2026-09-19T23:45:00+00:00,True,25,3,0,True,True,TCU -17.5,1.8868
+401856799,Arkansas State,TCU,total,2026-09-19T23:45:00+00:00,True,19,5,1,True,False,Over 55.5,1.8868
+401862775,East Texas A&M,Tulsa,spread,2026-09-19T23:45:00+00:00,True,17,2,1,True,False,Tulsa -42.5,1.8519
+401862775,East Texas A&M,Tulsa,total,2026-09-19T23:45:00+00:00,True,19,3,1,True,False,Over 56.5,1.9231
+401862776,UAB,Louisiana,spread,2026-09-19T23:45:00+00:00,True,32,8,0,True,True,Louisiana -6.5,1.8519
+401862776,UAB,Louisiana,total,2026-09-19T23:45:00+00:00,True,19,5,0,True,True,Over 55.5,1.9608
+401860885,South Dakota,Boise State,spread,2026-09-20T01:45:00+00:00,True,25,4,0,True,True,Boise State -27.5,1.9231
+401860885,South Dakota,Boise State,total,2026-09-20T01:45:00+00:00,True,19,2,0,True,True,Over 60.5,1.9231
+401860887,James Madison,San Diego State,spread,2026-09-20T01:45:00+00:00,True,30,9,0,True,True,San Diego State -2.5,1.9608
+401860887,James Madison,San Diego State,total,2026-09-20T01:45:00+00:00,True,19,5,0,True,True,Over 46.5,1.9608
+401856793,Northern Illinois,Arizona,spread,2026-09-20T02:15:00+00:00,True,20,1,19,True,False,Arizona -10.5,1.0638
+401856793,Northern Illinois,Arizona,total,2026-09-20T02:15:00+00:00,True,19,0,19,False,False,,
+401864507,North Dakota State,Sacramento State,spread,2026-09-20T02:15:00+00:00,True,23,7,0,True,True,North Dakota State -24.5,1.9608
+401864507,North Dakota State,Sacramento State,total,2026-09-20T02:15:00+00:00,True,19,0,19,False,False,,
+401858458,Purdue,UCLA,spread,2026-09-20T02:45:00+00:00,True,33,8,0,True,True,UCLA -13.5,1.8868
+401858458,Purdue,UCLA,total,2026-09-20T02:45:00+00:00,True,19,4,0,True,True,Over 52.5,1.9608
+401860886,Montana,Oregon State,spread,2026-09-20T02:45:00+00:00,True,40,5,0,True,True,Oregon State -17.5,1.8868
+401860886,Montana,Oregon State,total,2026-09-20T02:45:00+00:00,True,19,3,1,True,False,Over 56.5,1.9231
+401860888,Fresno State,San José State,spread,2026-09-20T02:45:00+00:00,True,31,4,0,True,True,Fresno State -4.5,1.9231
+401860888,Fresno State,San José State,total,2026-09-20T02:45:00+00:00,True,19,5,0,True,True,Over 48.5,1.9231
+401869941,Liberty,Coastal Carolina,spread,2026-09-24T23:15:00+00:00,True,28,19,0,True,True,Liberty -2.5,1.9608
+401869941,Liberty,Coastal Carolina,total,2026-09-24T23:15:00+00:00,True,19,5,2,True,False,Over 51.5,1.8182
+401862779,Army,Temple,spread,2026-09-25T19:45:00+00:00,True,29,11,0,True,True,Army -3.5,1.9231
+401862779,Army,Temple,total,2026-09-25T19:45:00+00:00,True,19,5,0,True,True,Over 48.5,1.9608
+401858468,Howard,Rutgers,spread,2026-09-25T22:45:00+00:00,True,18,3,0,True,True,Rutgers -41.5,1.9608
+401858468,Howard,Rutgers,total,2026-09-25T22:45:00+00:00,True,19,3,0,True,True,Over 57.5,1.9608
+401862778,Navy,UAB,spread,2026-09-25T22:45:00+00:00,True,31,10,0,True,True,Navy -6.5,1.9608
+401862778,Navy,UAB,total,2026-09-25T22:45:00+00:00,True,19,10,0,True,True,Over 49.5,1.8519
+401858461,Northwestern,Indiana,spread,2026-09-25T23:45:00+00:00,True,24,14,0,True,True,Indiana -20.5,1.9608
+401858461,Northwestern,Indiana,total,2026-09-25T23:45:00+00:00,True,19,10,0,True,True,Over 49.5,1.9231
+401858234,Clemson,California,spread,2026-09-26T02:15:00+00:00,True,26,14,0,True,True,Clemson -2.5,1.9231
+401858234,Clemson,California,total,2026-09-26T02:15:00+00:00,True,19,14,1,True,False,Over 51.5,1.9231
+401856704,Texas,Tennessee,spread,2026-09-26T15:45:00+00:00,True,32,18,0,True,True,Texas -4.5,1.9231
+401856704,Texas,Tennessee,total,2026-09-26T15:45:00+00:00,True,19,11,0,True,True,Over 54.5,1.9608
+401856805,Sam Houston,Texas Tech,spread,2026-09-26T15:45:00+00:00,True,18,13,0,True,True,Texas Tech -33.5,1.8519
+401856805,Sam Houston,Texas Tech,total,2026-09-26T15:45:00+00:00,True,19,18,0,True,True,Over 56.5,1.9608
+401856813,Colorado,Baylor,spread,2026-09-26T15:45:00+00:00,True,31,7,0,True,True,Baylor -9.5,1.9231
+401856813,Colorado,Baylor,total,2026-09-26T15:45:00+00:00,True,19,5,0,True,True,Over 54.5,1.9608
+401858236,Bucknell,Pittsburgh,spread,2026-09-26T15:45:00+00:00,True,15,7,0,True,True,Pittsburgh -54.5,1.9608
+401858236,Bucknell,Pittsburgh,total,2026-09-26T15:45:00+00:00,True,19,9,0,True,True,Over 62.5,1.8868
+401858242,Virginia Tech,Boston College,spread,2026-09-26T15:45:00+00:00,True,31,9,0,True,True,Virginia Tech -14.5,1.9608
+401858242,Virginia Tech,Boston College,total,2026-09-26T15:45:00+00:00,True,19,14,0,True,True,Over 45.5,1.9231
+401858243,Wake Forest,Louisville,spread,2026-09-26T15:45:00+00:00,True,31,18,0,True,True,Louisville -11.5,1.9608
+401858243,Wake Forest,Louisville,total,2026-09-26T15:45:00+00:00,True,19,5,0,True,True,Over 57.5,1.9608
+401858465,Illinois,Ohio State,spread,2026-09-26T15:45:00+00:00,True,21,14,0,True,True,Ohio State -24.5,1.8519
+401858465,Illinois,Ohio State,total,2026-09-26T15:45:00+00:00,True,19,6,0,True,True,Over 53.5,1.9231
+401860893,San Diego State,Toledo,spread,2026-09-26T15:45:00+00:00,True,36,7,2,True,False,Toledo -3.5,1.7857
+401860893,San Diego State,Toledo,total,2026-09-26T15:45:00+00:00,True,19,5,0,True,True,Over 50.5,1.9608
+401860896,Colorado State,UTSA,spread,2026-09-26T15:45:00+00:00,True,34,24,0,True,True,UTSA -13.5,1.8868
+401860896,Colorado State,UTSA,total,2026-09-26T15:45:00+00:00,True,19,10,0,True,True,Over 57.5,1.9608
+401864512,UNLV,Akron,spread,2026-09-26T15:45:00+00:00,True,33,4,0,True,True,UNLV -13.5,1.9608
+401864512,UNLV,Akron,total,2026-09-26T15:45:00+00:00,True,19,2,6,True,False,Over 49.5,1.6393
+401866425,Ball State,Kent State,spread,2026-09-26T15:45:00+00:00,True,31,6,0,True,True,Kent State -2.5,1.9608
+401866425,Ball State,Kent State,total,2026-09-26T15:45:00+00:00,True,19,19,0,True,True,Over 50.5,1.9231
+401864576,South Alabama,Kentucky,spread,2026-09-26T16:30:00+00:00,True,25,5,0,True,True,Kentucky -20.5,1.9231
+401864576,South Alabama,Kentucky,total,2026-09-26T16:30:00+00:00,True,19,19,0,True,True,Over 54.5,1.9608
+401866427,Lindenwood,Eastern Michigan,spread,2026-09-26T16:45:00+00:00,True,22,2,1,True,False,Eastern Michigan -23.5,1.8868
+401866427,Lindenwood,Eastern Michigan,total,2026-09-26T16:45:00+00:00,True,19,3,0,True,True,Over 53.5,1.9608
+401858462,UCLA,Maryland,spread,2026-09-26T17:15:00+00:00,True,40,8,0,True,True,UCLA -2.5,1.9608
+401858462,UCLA,Maryland,total,2026-09-26T17:15:00+00:00,True,19,5,3,True,False,Over 55.5,1.9608
+401858467,Notre Dame,Purdue,spread,2026-09-26T17:45:00+00:00,True,24,16,0,True,True,Notre Dame -27.5,1.9608
+401858467,Notre Dame,Purdue,total,2026-09-26T17:45:00+00:00,True,19,11,0,True,True,Over 56.5,1.9231
+401864511,Northern Illinois,Georgia State,spread,2026-09-26T17:45:00+00:00,True,32,16,0,True,True,Georgia State -9.5,1.9608
+401864511,Northern Illinois,Georgia State,total,2026-09-26T17:45:00+00:00,True,19,8,0,True,True,Over 56.5,1.9608
+401858237,Central Arkansas,Florida State,spread,2026-09-26T18:45:00+00:00,True,16,12,0,True,True,Florida State -45.5,1.9231
+401858237,Central Arkansas,Florida State,total,2026-09-26T18:45:00+00:00,True,19,16,0,True,True,Over 62.5,1.9608
+401864510,Hawai'i,Wyoming,spread,2026-09-26T18:45:00+00:00,True,31,16,0,True,True,Hawai'i -1.5,1.9231
+401864510,Hawai'i,Wyoming,total,2026-09-26T18:45:00+00:00,True,19,19,0,True,True,Over 44.5,1.9231
+401856699,Ole Miss,Florida,spread,2026-09-26T19:15:00+00:00,True,30,19,1,True,False,Florida -3.5,1.9231
+401856699,Ole Miss,Florida,total,2026-09-26T19:15:00+00:00,True,19,11,1,True,False,Over 59.5,1.9231
+401856700,Oklahoma,Georgia,spread,2026-09-26T19:15:00+00:00,True,35,27,0,True,True,Georgia -11.5,1.9608
+401856700,Oklahoma,Georgia,total,2026-09-26T19:15:00+00:00,True,19,12,0,True,True,Over 42.5,1.8182
+401856815,TCU,UCF,spread,2026-09-26T19:15:00+00:00,True,29,16,1,True,False,TCU -4.5,1.8519
+401856815,TCU,UCF,total,2026-09-26T19:15:00+00:00,True,19,8,3,True,False,Over 49.5,1.8182
+401856816,Utah,Iowa State,spread,2026-09-26T19:15:00+00:00,True,33,17,3,True,False,Utah -7.5,1.9231
+401856816,Utah,Iowa State,total,2026-09-26T19:15:00+00:00,True,19,11,1,True,False,Over 47.5,1.8868
+401858244,William & Mary,Duke,spread,2026-09-26T19:15:00+00:00,True,16,13,0,True,True,Duke -43.5,1.9608
+401858244,William & Mary,Duke,total,2026-09-26T19:15:00+00:00,True,19,8,4,True,False,Over 62.5,1.8519
+401858463,Iowa,Michigan,spread,2026-09-26T19:15:00+00:00,True,29,17,0,True,True,Michigan -5.5,1.9608
+401858463,Iowa,Michigan,total,2026-09-26T19:15:00+00:00,True,19,11,0,True,True,Over 39.5,1.9231
+401860897,Boise State,Western Michigan,spread,2026-09-26T19:15:00+00:00,True,35,10,4,True,False,Boise State -7.5,1.9231
+401860897,Boise State,Western Michigan,total,2026-09-26T19:15:00+00:00,True,19,8,1,True,False,Over 50.5,1.9608
+401861970,UConn,Miami (OH),spread,2026-09-26T19:15:00+00:00,True,29,15,3,True,False,Miami (OH) -2.5,1.9608
+401861970,UConn,Miami (OH),total,2026-09-26T19:15:00+00:00,True,19,7,0,True,True,Over 52.5,1.9608
+401864579,New Mexico,New Mexico State,spread,2026-09-26T19:15:00+00:00,True,34,16,0,True,True,New Mexico -11.5,1.9608
+401864579,New Mexico,New Mexico State,total,2026-09-26T19:15:00+00:00,True,19,8,5,True,False,Over 51.5,1.6129
+401866426,Robert Morris,Buffalo,spread,2026-09-26T19:15:00+00:00,True,23,17,0,True,True,Buffalo -28.5,1.9608
+401866426,Robert Morris,Buffalo,total,2026-09-26T19:15:00+00:00,True,19,5,3,True,False,Over 46.5,1.9608
+401866428,Stonehill,Ohio,spread,2026-09-26T19:15:00+00:00,True,20,8,1,True,False,Ohio -33.5,1.8868
+401866428,Stonehill,Ohio,total,2026-09-26T19:15:00+00:00,True,19,7,4,True,False,Over 52.5,1.8519
+401868188,Gardner-Webb,Marshall,spread,2026-09-26T19:15:00+00:00,True,26,12,3,True,False,Marshall -24.5,1.9608
+401868188,Gardner-Webb,Marshall,total,2026-09-26T19:15:00+00:00,True,19,5,6,True,False,Over 55.5,1.8868
+401856806,Houston,Georgia Southern,spread,2026-09-26T19:45:00+00:00,True,25,4,0,True,True,Houston -17.5,1.9231
+401856806,Houston,Georgia Southern,total,2026-09-26T19:45:00+00:00,True,19,6,1,True,False,Over 56.5,1.9231
+401862781,North Carolina Central,East Carolina,spread,2026-09-26T19:45:00+00:00,True,23,2,1,True,False,East Carolina -35.5,1.8182
+401862781,North Carolina Central,East Carolina,total,2026-09-26T19:45:00+00:00,True,19,4,1,True,False,Over 55.5,1.7857
+401856698,Vanderbilt,Auburn,spread,2026-09-26T20:00:00+00:00,True,31,31,0,True,True,Auburn -10.5,1.8868
+401856698,Vanderbilt,Auburn,total,2026-09-26T20:00:00+00:00,True,19,19,0,True,True,Over 54.5,1.9608
+401858464,Nebraska,Michigan State,spread,2026-09-26T20:45:00+00:00,True,32,7,0,True,True,Nebraska -6.5,1.9231
+401858464,Nebraska,Michigan State,total,2026-09-26T20:45:00+00:00,True,19,3,0,True,True,Over 49.5,1.9231
+401858466,Wisconsin,Penn State,spread,2026-09-26T20:45:00+00:00,True,33,12,0,True,True,Penn State -9.5,1.8868
+401858466,Wisconsin,Penn State,total,2026-09-26T20:45:00+00:00,True,19,5,0,True,True,Over 43.5,1.9231
+401862785,South Florida,Bowling Green,spread,2026-09-26T20:45:00+00:00,True,31,6,0,True,True,South Florida -17.5,1.9608
+401862785,South Florida,Bowling Green,total,2026-09-26T20:45:00+00:00,True,19,8,0,True,True,Over 48.5,1.9608
+401858239,Delaware,Virginia,spread,2026-09-26T21:45:00+00:00,True,27,20,0,True,True,Virginia -20.5,1.9231
+401858239,Delaware,Virginia,total,2026-09-26T21:45:00+00:00,True,19,18,0,True,True,Over 53.5,1.8868
+401860892,Incarnate Word,Texas State,spread,2026-09-26T21:45:00+00:00,True,22,10,0,True,True,Texas State -30.5,1.9231
+401860892,Incarnate Word,Texas State,total,2026-09-26T21:45:00+00:00,True,19,5,0,True,True,Over 67.5,1.8868
+401867909,Long Island University,Florida International,spread,2026-09-26T21:45:00+00:00,True,19,17,0,True,True,Florida International -35.5,1.8519
+401867909,Long Island University,Florida International,total,2026-09-26T21:45:00+00:00,True,19,11,0,True,True,Over 53.5,1.9231
+401869961,James Madison,Old Dominion,spread,2026-09-26T21:45:00+00:00,True,33,25,0,True,True,James Madison -6.5,1.8519
+401869961,James Madison,Old Dominion,total,2026-09-26T21:45:00+00:00,True,19,19,0,True,True,Over 43.5,1.9608
+401858238,Central Michigan,Miami,spread,2026-09-26T22:15:00+00:00,True,17,13,0,True,True,Miami -41.5,1.9608
+401858238,Central Michigan,Miami,total,2026-09-26T22:15:00+00:00,True,19,16,0,True,True,Over 52.5,1.9608
+401862780,Louisiana,Charlotte,spread,2026-09-26T22:15:00+00:00,True,31,11,0,True,True,Louisiana -9.5,1.9608
+401862780,Louisiana,Charlotte,total,2026-09-26T22:15:00+00:00,True,19,8,2,True,False,Over 49.5,1.9231
+401856696,South Carolina,Alabama,spread,2026-09-26T22:45:00+00:00,True,37,17,0,True,True,Alabama -11.5,1.9231
+401856696,South Carolina,Alabama,total,2026-09-26T22:45:00+00:00,True,19,10,0,True,True,Over 53.5,1.9608
+401856814,Kansas State,Cincinnati,spread,2026-09-26T22:45:00+00:00,True,31,10,0,True,True,Kansas State -5.5,1.9231
+401856814,Kansas State,Cincinnati,total,2026-09-26T22:45:00+00:00,True,19,5,0,True,True,Over 55.5,1.9231
+401856881,Oklahoma State,West Virginia,spread,2026-09-26T22:45:00+00:00,True,27,13,0,True,True,West Virginia -1.5,1.9608
+401856881,Oklahoma State,West Virginia,total,2026-09-26T22:45:00+00:00,True,19,9,0,True,True,Over 60.5,1.9608
+401862784,Southern Miss,Tulane,spread,2026-09-26T22:45:00+00:00,True,30,6,0,True,True,Tulane -17.5,1.9608
+401862784,Southern Miss,Tulane,total,2026-09-26T22:45:00+00:00,True,19,4,0,True,True,Over 52.5,1.9608
+401869931,Kennesaw State,Arkansas State,spread,2026-09-26T22:45:00+00:00,True,29,24,0,True,True,Arkansas State -6.5,1.9608
+401869931,Kennesaw State,Arkansas State,total,2026-09-26T22:45:00+00:00,True,19,9,0,True,True,Over 53.5,1.9231
+401870745,Mercyhurst,Western Kentucky,spread,2026-09-26T22:45:00+00:00,True,20,7,0,True,True,Western Kentucky -41.5,1.8519
+401870745,Mercyhurst,Western Kentucky,total,2026-09-26T22:45:00+00:00,True,19,7,0,True,True,Over 58.5,1.9608
+401871048,Middle Tennessee,Jacksonville State,spread,2026-09-26T22:45:00+00:00,True,31,15,0,True,True,Jacksonville State -7.5,1.8868
+401871048,Middle Tennessee,Jacksonville State,total,2026-09-26T22:45:00+00:00,True,19,8,0,True,True,Over 51.5,1.9608
+401856702,Texas A&M,LSU,spread,2026-09-26T23:15:00+00:00,True,36,21,0,True,True,LSU -8.5,1.9608
+401856702,Texas A&M,LSU,total,2026-09-26T23:15:00+00:00,True,19,6,0,True,True,Over 52.5,1.9608
+401856804,Arizona,Washington State,spread,2026-09-26T23:15:00+00:00,True,34,22,1,True,False,Arizona -11.5,1.9608
+401856804,Arizona,Washington State,total,2026-09-26T23:15:00+00:00,True,19,7,0,True,True,Over 47.5,1.9608
+401858469,Oregon,USC,spread,2026-09-26T23:15:00+00:00,True,27,22,0,True,True,Oregon -3.5,1.9608
+401858469,Oregon,USC,total,2026-09-26T23:15:00+00:00,True,19,17,0,True,True,Over 61.5,1.8868
+401860894,Troy,Utah State,spread,2026-09-26T23:15:00+00:00,True,26,20,2,True,False,Utah State -2.5,1.8868
+401860894,Troy,Utah State,total,2026-09-26T23:15:00+00:00,True,19,12,5,True,False,Over 49.5,1.7857
+401862783,Houston Christian,North Texas,spread,2026-09-26T23:15:00+00:00,True,17,0,16,False,False,,
+401862783,Houston Christian,North Texas,total,2026-09-26T23:15:00+00:00,True,19,6,0,True,True,Over 60.5,1.9608
+401864572,App State,NC State,spread,2026-09-26T23:15:00+00:00,True,34,19,5,True,False,NC State -13.5,1.9608
+401864572,App State,NC State,total,2026-09-26T23:15:00+00:00,True,19,11,2,True,False,Over 55.5,1.9231
+401856703,Missouri,Mississippi State,spread,2026-09-26T23:30:00+00:00,True,31,25,0,True,True,Mississippi State -3.5,1.9608
+401856703,Missouri,Mississippi State,total,2026-09-26T23:30:00+00:00,True,19,16,0,True,True,Over 58.5,1.9608
+401856697,Tulsa,Arkansas,spread,2026-09-26T23:45:00+00:00,True,33,10,0,True,True,Arkansas -6.5,1.8519
+401856697,Tulsa,Arkansas,total,2026-09-26T23:45:00+00:00,True,19,3,0,True,True,Over 50.5,1.9231
+401862782,Florida Atlantic,UL Monroe,spread,2026-09-26T23:45:00+00:00,True,34,9,1,True,False,Florida Atlantic -11.5,1.9231
+401862782,Florida Atlantic,UL Monroe,total,2026-09-26T23:45:00+00:00,True,19,4,1,True,False,Over 57.5,1.8868
+401858241,Missouri State,SMU,spread,2026-09-27T00:45:00+00:00,True,24,14,0,True,True,SMU -30.5,1.9231
+401858241,Missouri State,SMU,total,2026-09-27T00:45:00+00:00,True,19,3,0,True,True,Over 60.5,1.9608
+401860895,Oregon State,UTEP,spread,2026-09-27T00:45:00+00:00,True,33,8,0,True,True,Oregon State -11.5,1.9608
+401860895,Oregon State,UTEP,total,2026-09-27T00:45:00+00:00,True,19,8,0,True,True,Over 55.5,1.9231
+401866429,Massachusetts,Sacramento State,spread,2026-09-27T00:45:00+00:00,True,34,28,0,True,True,Massachusetts -5.5,1.9231
+401866429,Massachusetts,Sacramento State,total,2026-09-27T00:45:00+00:00,True,19,13,0,True,True,Over 49.5,1.9608
+401860891,Rice,Fresno State,spread,2026-09-27T01:45:00+00:00,True,32,16,0,True,True,Fresno State -12.5,1.9608
+401860891,Rice,Fresno State,total,2026-09-27T01:45:00+00:00,True,19,5,0,True,True,Over 43.5,1.9608
+401858240,Georgia Tech,Stanford,spread,2026-09-27T02:15:00+00:00,True,29,17,1,True,False,Georgia Tech -2.5,1.8182
+401858240,Georgia Tech,Stanford,total,2026-09-27T02:15:00+00:00,True,19,6,0,True,True,Over 48.5,1.9608
+401864509,Air Force,Nevada,spread,2026-09-27T02:15:00+00:00,True,29,9,1,True,False,Air Force -5.5,1.9608
+401864509,Air Force,Nevada,total,2026-09-27T02:15:00+00:00,True,19,2,9,True,False,Over 56.5,1.4706
+401858470,Minnesota,Washington,spread,2026-09-27T02:45:00+00:00,True,33,22,0,True,True,Washington -11.5,1.9608
+401858470,Minnesota,Washington,total,2026-09-27T02:45:00+00:00,True,19,12,0,True,True,Over 45.5,1.9608
+401871049,Western Kentucky,New Mexico State,spread,2026-10-01T23:45:00+00:00,True,31,17,0,True,True,New Mexico State -1.5,1.9608
+401871049,Western Kentucky,New Mexico State,total,2026-10-01T23:45:00+00:00,True,13,7,0,True,True,Over 56.5,1.8868
+401862786,North Texas,Tulsa,spread,2026-10-02T00:45:00+00:00,True,31,13,0,True,True,North Texas -2.5,1.8868
+401862786,North Texas,Tulsa,total,2026-10-02T00:45:00+00:00,True,19,6,0,True,True,Over 56.5,1.9608
+401858245,Pittsburgh,Virginia Tech,spread,2026-10-02T22:45:00+00:00,True,31,29,0,True,True,Virginia Tech -1.5,1.9608
+401858245,Pittsburgh,Virginia Tech,total,2026-10-02T22:45:00+00:00,True,19,14,0,True,True,Over 54.5,1.9231
+401871050,Liberty,Delaware,spread,2026-10-02T22:45:00+00:00,True,34,27,0,True,True,Liberty -7.5,1.8868
+401871050,Liberty,Delaware,total,2026-10-02T22:45:00+00:00,True,19,17,0,True,True,Over 51.5,1.9608
+401858476,Penn State,Northwestern,spread,2026-10-02T23:45:00+00:00,True,38,26,0,True,True,Penn State -2.5,1.8868
+401858476,Penn State,Northwestern,total,2026-10-02T23:45:00+00:00,True,19,14,0,True,True,Over 47.5,1.9231
+401862787,Memphis,Charlotte,spread,2026-10-03T14:45:00+00:00,True,30,21,0,True,True,Memphis -17.5,1.8519
+401862787,Memphis,Charlotte,total,2026-10-03T14:45:00+00:00,True,19,6,0,True,True,Over 52.5,1.8519
+401856707,Alabama,Mississippi State,spread,2026-10-03T15:45:00+00:00,True,35,29,0,True,True,Alabama -5.5,1.9608
+401856707,Alabama,Mississippi State,total,2026-10-03T15:45:00+00:00,True,19,13,0,True,True,Over 62.5,1.9608
+401856807,Middle Tennessee,Kansas,spread,2026-10-03T15:45:00+00:00,True,32,19,0,True,True,Kansas -20.5,1.8868
+401856807,Middle Tennessee,Kansas,total,2026-10-03T15:45:00+00:00,True,19,3,0,True,True,Over 50.5,1.9231
+401856819,UCF,Houston,spread,2026-10-03T15:45:00+00:00,True,32,29,0,True,True,Houston -10.5,1.9231
+401856819,UCF,Houston,total,2026-10-03T15:45:00+00:00,True,19,5,0,True,True,Over 50.5,1.9231
+401856822,West Virginia,Iowa State,spread,2026-10-03T15:45:00+00:00,True,28,24,0,True,True,Iowa State -2.5,1.8519
+401856822,West Virginia,Iowa State,total,2026-10-03T15:45:00+00:00,True,19,7,0,True,True,Over 53.5,1.9608
+401858246,Boston College,SMU,spread,2026-10-03T15:45:00+00:00,True,25,16,0,True,True,SMU -21.5,1.9608
+401858246,Boston College,SMU,total,2026-10-03T15:45:00+00:00,True,19,7,0,True,True,Over 55.5,1.9231
+401858250,Notre Dame,North Carolina,spread,2026-10-03T15:45:00+00:00,True,25,23,0,True,True,Notre Dame -21.5,1.8868
+401858250,Notre Dame,North Carolina,total,2026-10-03T15:45:00+00:00,True,19,6,0,True,True,Over 45.5,1.8519
+401858251,Stanford,Wake Forest,spread,2026-10-03T15:45:00+00:00,True,37,28,0,True,True,Wake Forest -14.5,1.9608
+401858251,Stanford,Wake Forest,total,2026-10-03T15:45:00+00:00,True,19,9,0,True,True,Over 54.5,1.9608
+401858252,Syracuse,UConn,spread,2026-10-03T15:45:00+00:00,True,33,20,0,True,True,Syracuse -6.5,1.9608
+401858252,Syracuse,UConn,total,2026-10-03T15:45:00+00:00,True,19,3,0,True,True,Over 51.5,1.9608
+401858474,Michigan,Minnesota,spread,2026-10-03T15:45:00+00:00,True,31,21,0,True,True,Michigan -6.5,1.9608
+401858474,Michigan,Minnesota,total,2026-10-03T15:45:00+00:00,True,19,4,0,True,True,Over 41.5,1.9608
+401862791,Navy,Air Force,spread,2026-10-03T15:45:00+00:00,True,28,8,0,True,True,Air Force -2.5,1.8519
+401862791,Navy,Air Force,total,2026-10-03T15:45:00+00:00,True,19,3,0,True,True,Over 45.5,1.9608
+401858479,Michigan State,Wisconsin,spread,2026-10-03T16:15:00+00:00,True,32,15,4,True,False,Wisconsin -7.5,1.9608
+401858479,Michigan State,Wisconsin,total,2026-10-03T16:15:00+00:00,True,19,5,0,True,True,Over 43.5,1.9608
+401856705,Vanderbilt,Georgia,spread,2026-10-03T16:30:00+00:00,True,23,8,0,True,True,Georgia -24.5,1.8868
+401856705,Vanderbilt,Georgia,total,2026-10-03T16:30:00+00:00,True,19,7,1,True,False,Over 48.5,1.8182
+401866432,Western Michigan,Buffalo,spread,2026-10-03T16:45:00+00:00,True,31,4,0,True,True,Western Michigan -11.5,1.8868
+401866432,Western Michigan,Buffalo,total,2026-10-03T16:45:00+00:00,True,19,1,0,True,True,Over 45.5,1.9608
+401866431,Toledo,Ball State,spread,2026-10-03T17:45:00+00:00,True,27,6,0,True,True,Toledo -20.5,1.9231
+401866431,Toledo,Ball State,total,2026-10-03T17:45:00+00:00,True,19,3,1,True,False,Over 52.5,1.9231
+401856708,Florida,Missouri,spread,2026-10-03T19:15:00+00:00,True,29,17,0,True,True,Florida -5.5,1.9231
+401856708,Florida,Missouri,total,2026-10-03T19:15:00+00:00,True,19,14,0,True,True,Over 57.5,1.9608
+401856710,Auburn,Tennessee,spread,2026-10-03T19:15:00+00:00,True,31,17,1,True,False,Tennessee -5.5,1.9231
+401856710,Auburn,Tennessee,total,2026-10-03T19:15:00+00:00,True,19,4,5,True,False,Over 54.5,1.8519
+401858247,California,UNLV,spread,2026-10-03T19:15:00+00:00,True,26,12,5,True,False,UNLV -1.5,1.8868
+401858247,California,UNLV,total,2026-10-03T19:15:00+00:00,True,19,12,0,True,True,Over 52.5,1.9608
+401858248,Louisville,NC State,spread,2026-10-03T19:15:00+00:00,True,31,15,0,True,True,Louisville -5.5,1.9608
+401858248,Louisville,NC State,total,2026-10-03T19:15:00+00:00,True,19,9,1,True,False,Over 54.5,1.7857
+401858253,Virginia,Florida State,spread,2026-10-03T19:15:00+00:00,True,28,13,4,True,False,Virginia -1.5,1.8868
+401858253,Virginia,Florida State,total,2026-10-03T19:15:00+00:00,True,19,18,0,True,True,Over 51.5,1.9231
+401858473,Ohio State,Iowa,spread,2026-10-03T19:15:00+00:00,True,31,20,0,True,True,Ohio State -14.5,1.9608
+401858473,Ohio State,Iowa,total,2026-10-03T19:15:00+00:00,True,19,11,0,True,True,Over 45.5,1.9231
+401862793,Samford,UAB,spread,2026-10-03T19:15:00+00:00,True,23,0,20,False,False,,
+401862793,Samford,UAB,total,2026-10-03T19:15:00+00:00,True,19,1,5,True,False,Over 54.5,1.9231
+401864515,Wyoming,North Dakota State,spread,2026-10-03T19:15:00+00:00,True,27,5,4,True,False,North Dakota State -16.5,1.8519
+401864515,Wyoming,North Dakota State,total,2026-10-03T19:15:00+00:00,True,19,2,6,True,False,Over 45.5,1.8182
+401866430,Akron,Central Michigan,spread,2026-10-03T19:15:00+00:00,True,33,10,2,True,False,Central Michigan -6.5,1.8868
+401866430,Akron,Central Michigan,total,2026-10-03T19:15:00+00:00,True,19,0,19,False,False,,
+401866433,Eastern Michigan,Massachusetts,spread,2026-10-03T19:15:00+00:00,True,31,7,4,True,False,Massachusetts -5.5,1.9608
+401866433,Eastern Michigan,Massachusetts,total,2026-10-03T19:15:00+00:00,True,19,2,6,True,False,Over 50.5,1.8182
+401866434,Ohio,Kent State,spread,2026-10-03T19:15:00+00:00,True,29,3,4,True,False,Ohio -3.5,1.9608
+401866434,Ohio,Kent State,total,2026-10-03T19:15:00+00:00,True,19,1,3,True,False,Over 50.5,1.9608
+401866477,Bowling Green,Miami (OH),spread,2026-10-03T19:15:00+00:00,True,31,6,3,True,False,Miami (OH) -10.5,1.9608
+401866477,Bowling Green,Miami (OH),total,2026-10-03T19:15:00+00:00,True,19,7,3,True,False,Over 41.5,1.9608
+401869956,Old Dominion,Georgia State,spread,2026-10-03T19:15:00+00:00,True,30,23,0,True,True,Georgia State -2.5,1.9231
+401869956,Old Dominion,Georgia State,total,2026-10-03T19:15:00+00:00,True,19,9,6,True,False,Over 52.5,1.9231
+401869962,Marshall,James Madison,spread,2026-10-03T19:30:00+00:00,True,32,12,0,True,True,James Madison -14.5,1.9608
+401869962,Marshall,James Madison,total,2026-10-03T19:30:00+00:00,True,19,6,1,True,False,Over 55.5,1.9231
+401858475,Maryland,Nebraska,spread,2026-10-03T19:45:00+00:00,True,32,8,0,True,True,Nebraska -14.5,1.8868
+401858475,Maryland,Nebraska,total,2026-10-03T19:45:00+00:00,True,19,7,0,True,True,Over 52.5,1.9231
+401864514,UTEP,New Mexico,spread,2026-10-03T19:45:00+00:00,True,28,8,0,True,True,New Mexico -23.5,1.9608
+401864514,UTEP,New Mexico,total,2026-10-03T19:45:00+00:00,True,19,2,0,True,True,Over 47.5,1.9231
+401856709,Kentucky,South Carolina,spread,2026-10-03T20:00:00+00:00,True,30,29,0,True,True,South Carolina -2.5,1.9608
+401856709,Kentucky,South Carolina,total,2026-10-03T20:00:00+00:00,True,19,19,0,True,True,Over 52.5,1.9608
+401858472,Purdue,Illinois,spread,2026-10-03T20:00:00+00:00,True,31,31,0,True,True,Illinois -9.5,1.8868
+401858472,Purdue,Illinois,total,2026-10-03T20:00:00+00:00,True,19,19,0,True,True,Over 61.5,1.9231
+401860899,Oregon State,Colorado State,spread,2026-10-03T21:45:00+00:00,True,35,21,0,True,True,Oregon State -6.5,1.8868
+401860899,Oregon State,Colorado State,total,2026-10-03T21:45:00+00:00,True,19,8,0,True,True,Over 60.5,1.9231
+401862790,Texas Southern,Florida Atlantic,spread,2026-10-03T21:45:00+00:00,True,18,6,0,True,True,Florida Atlantic -45.5,1.8868
+401862790,Texas Southern,Florida Atlantic,total,2026-10-03T21:45:00+00:00,True,19,7,0,True,True,Over 62.5,1.9608
+401856711,Arkansas,Texas A&M,spread,2026-10-03T22:45:00+00:00,True,33,5,0,True,True,Texas A&M -13.5,1.9231
+401856711,Arkansas,Texas A&M,total,2026-10-03T22:45:00+00:00,True,19,8,0,True,True,Over 50.5,1.9608
+401856818,BYU,TCU,spread,2026-10-03T22:45:00+00:00,True,31,26,0,True,True,BYU -5.5,1.9608
+401856818,BYU,TCU,total,2026-10-03T22:45:00+00:00,True,19,7,0,True,True,Over 47.5,1.8519
+401862788,UTSA,Rice,spread,2026-10-03T22:45:00+00:00,True,31,3,0,True,True,UTSA -11.5,1.9231
+401862788,UTSA,Rice,total,2026-10-03T22:45:00+00:00,True,19,5,0,True,True,Over 56.5,1.9608
+401869942,Georgia Southern,Coastal Carolina,spread,2026-10-03T22:45:00+00:00,True,31,10,1,True,False,Georgia Southern -2.5,1.8868
+401869942,Georgia Southern,Coastal Carolina,total,2026-10-03T22:45:00+00:00,True,19,4,0,True,True,Over 53.5,1.9608
+401871089,UL Monroe,South Alabama,spread,2026-10-03T22:45:00+00:00,True,32,13,0,True,True,South Alabama -13.5,1.9608
+401871089,UL Monroe,South Alabama,total,2026-10-03T22:45:00+00:00,True,19,2,2,True,False,Over 57.5,1.8868
+401856821,Texas Tech,Colorado,spread,2026-10-03T23:15:00+00:00,True,32,23,1,True,False,Texas Tech -13.5,1.9231
+401856821,Texas Tech,Colorado,total,2026-10-03T23:15:00+00:00,True,19,15,0,True,True,Over 50.5,1.9608
+401858249,Miami,Clemson,spread,2026-10-03T23:15:00+00:00,True,27,21,0,True,True,Miami -14.5,1.9608
+401858249,Miami,Clemson,total,2026-10-03T23:15:00+00:00,True,19,12,1,True,False,Over 49.5,1.8868
+401858478,Washington,USC,spread,2026-10-03T23:15:00+00:00,True,31,17,0,True,True,USC -7.5,1.9231
+401858478,Washington,USC,total,2026-10-03T23:15:00+00:00,True,19,9,2,True,False,Over 57.5,1.9608
+401860898,Utah State,Boise State,spread,2026-10-03T23:15:00+00:00,True,26,4,4,True,False,Boise State -17.5,1.8519
+401860898,Utah State,Boise State,total,2026-10-03T23:15:00+00:00,True,19,4,4,True,False,Over 51.5,1.9231
+401862792,Temple,South Florida,spread,2026-10-03T23:15:00+00:00,True,31,9,1,True,False,South Florida -5.5,1.9608
+401862792,Temple,South Florida,total,2026-10-03T23:15:00+00:00,True,19,2,2,True,False,Over 50.5,1.9608
+401869842,Army,Louisiana Tech,spread,2026-10-03T23:15:00+00:00,True,29,7,2,True,False,Army -1.5,1.8868
+401869842,Army,Louisiana Tech,total,2026-10-03T23:15:00+00:00,True,19,2,5,True,False,Over 46.5,1.9608
+401856706,McNeese,LSU,spread,2026-10-03T23:30:00+00:00,True,17,7,0,True,True,LSU -54.5,1.9608
+401856706,McNeese,LSU,total,2026-10-03T23:30:00+00:00,True,19,10,0,True,True,Over 62.5,1.9231
+401858477,Indiana,Rutgers,spread,2026-10-03T23:45:00+00:00,True,27,10,0,True,True,Indiana -24.5,1.9608
+401858477,Indiana,Rutgers,total,2026-10-03T23:45:00+00:00,True,19,12,0,True,True,Over 56.5,1.9608
+401869932,Arkansas State,Louisiana,spread,2026-10-03T23:45:00+00:00,True,31,9,0,True,True,Louisiana -5.5,1.9608
+401869932,Arkansas State,Louisiana,total,2026-10-03T23:45:00+00:00,True,19,4,0,True,True,Over 49.5,1.9608
+401860921,Fresno State,Washington State,spread,2026-10-04T01:15:00+00:00,True,30,15,2,True,False,Washington State -2.5,1.9608
+401860921,Fresno State,Washington State,total,2026-10-04T01:15:00+00:00,True,19,15,0,True,True,Over 44.5,1.8868
+401856817,Baylor,Arizona State,spread,2026-10-04T02:15:00+00:00,True,37,13,2,True,False,Arizona State -3.5,1.8868
+401856817,Baylor,Arizona State,total,2026-10-04T02:15:00+00:00,True,19,3,7,True,False,Over 50.5,1.8519
+401860900,Texas State,San Diego State,spread,2026-10-04T02:15:00+00:00,True,33,11,0,True,True,Texas State -9.5,1.8868
+401860900,Texas State,San Diego State,total,2026-10-04T02:15:00+00:00,True,19,9,2,True,False,Over 57.5,1.9608
+401856820,Cincinnati,Arizona,spread,2026-10-04T02:45:00+00:00,True,36,32,0,True,True,Arizona -7.5,1.8868
+401856820,Cincinnati,Arizona,total,2026-10-04T02:45:00+00:00,True,19,14,0,True,True,Over 55.5,1.9231
+401864513,San José State,Hawai'i,spread,2026-10-04T03:45:00+00:00,True,29,16,0,True,True,Hawai'i -2.5,1.9608
+401864513,San José State,Hawai'i,total,2026-10-04T03:45:00+00:00,True,19,5,0,True,True,Over 52.5,1.8519
+401871090,Southern Miss,Troy,spread,2026-10-06T23:45:00+00:00,True,35,10,0,True,True,Troy -9.5,1.9231
+401871090,Southern Miss,Troy,total,2026-10-06T23:45:00+00:00,True,19,11,0,True,True,Over 51.5,1.9608
+401871051,Jacksonville State,Kennesaw State,spread,2026-10-07T22:45:00+00:00,True,29,27,0,True,True,Jacksonville State -2.5,1.8519
+401871051,Jacksonville State,Kennesaw State,total,2026-10-07T22:45:00+00:00,True,19,14,0,True,True,Over 48.5,1.9231
+401871066,New Mexico State,Florida International,spread,2026-10-07T23:15:00+00:00,True,29,24,0,True,True,Florida International -6.5,1.8519
+401871066,New Mexico State,Florida International,total,2026-10-07T23:15:00+00:00,True,19,13,0,True,True,Over 45.5,1.8868
+401870766,Sam Houston,Liberty,spread,2026-10-08T22:45:00+00:00,True,35,11,0,True,True,Liberty -13.5,1.9608
+401870766,Sam Houston,Liberty,total,2026-10-08T22:45:00+00:00,True,19,8,0,True,True,Over 52.5,1.9608
+401871052,Missouri State,Western Kentucky,spread,2026-10-08T22:45:00+00:00,True,29,21,0,True,True,Missouri State -1.5,1.9608
+401871052,Missouri State,Western Kentucky,total,2026-10-08T22:45:00+00:00,True,19,3,0,True,True,Over 56.5,1.9608
+401862794,South Florida,UTSA,spread,2026-10-08T23:15:00+00:00,True,31,9,3,True,False,UTSA -5.5,1.9231
+401862794,South Florida,UTSA,total,2026-10-08T23:15:00+00:00,True,19,3,0,True,True,Over 49.5,1.9608
+401869933,South Alabama,Arkansas State,spread,2026-10-08T23:15:00+00:00,True,30,11,2,True,False,Arkansas State -3.5,1.8868
+401869933,South Alabama,Arkansas State,total,2026-10-08T23:15:00+00:00,True,19,12,0,True,True,Over 59.5,1.9608
+401858254,Florida State,Louisville,spread,2026-10-09T22:45:00+00:00,True,34,27,0,True,True,Louisville -4.5,1.9231
+401858254,Florida State,Louisville,total,2026-10-09T22:45:00+00:00,True,19,16,0,True,True,Over 60.5,1.9608
+401858487,Iowa,Washington,spread,2026-10-10T00:45:00+00:00,True,34,16,0,True,True,Washington -2.5,1.8519
+401858487,Iowa,Washington,total,2026-10-10T00:45:00+00:00,True,19,11,0,True,True,Over 40.5,1.9231
+401860922,Washington State,Utah State,spread,2026-10-10T00:45:00+00:00,True,28,24,0,True,True,Utah State -3.5,1.9231
+401860922,Washington State,Utah State,total,2026-10-10T00:45:00+00:00,True,19,19,0,True,True,Over 44.5,1.8868
+401864519,Wyoming,San José State,spread,2026-10-10T00:45:00+00:00,True,31,31,0,True,True,San José State -3.5,1.9231
+401864519,Wyoming,San José State,total,2026-10-10T00:45:00+00:00,True,19,18,0,True,True,Over 43.5,1.9231
+401856826,Iowa State,BYU,spread,2026-10-10T02:00:00+00:00,True,31,31,0,True,True,BYU -11.5,1.9608
+401856826,Iowa State,BYU,total,2026-10-10T02:00:00+00:00,True,19,19,0,True,True,Over 45.5,1.8519
+401856716,Texas A&M,Missouri,spread,2026-10-10T15:45:00+00:00,True,30,18,0,True,True,Missouri -4.5,1.9608
+401856716,Texas A&M,Missouri,total,2026-10-10T15:45:00+00:00,True,19,10,0,True,True,Over 50.5,1.9608
+401856823,Arizona,West Virginia,spread,2026-10-10T15:45:00+00:00,True,32,17,0,True,True,Arizona -3.5,1.9608
+401856823,Arizona,West Virginia,total,2026-10-10T15:45:00+00:00,True,19,16,0,True,True,Over 61.5,1.9608
+401856824,UCF,Oklahoma State,spread,2026-10-10T15:45:00+00:00,True,31,10,0,True,True,Oklahoma State -10.5,1.9231
+401856824,UCF,Oklahoma State,total,2026-10-10T15:45:00+00:00,True,19,8,0,True,True,Over 53.5,1.9608
+401858256,North Carolina,Pittsburgh,spread,2026-10-10T15:45:00+00:00,True,29,18,0,True,True,Pittsburgh -3.5,1.9608
+401858256,North Carolina,Pittsburgh,total,2026-10-10T15:45:00+00:00,True,19,6,0,True,True,Over 47.5,1.9608
+401858260,Wake Forest,NC State,spread,2026-10-10T15:45:00+00:00,True,32,12,0,True,True,Wake Forest -3.5,1.9608
+401858260,Wake Forest,NC State,total,2026-10-10T15:45:00+00:00,True,19,9,0,True,True,Over 56.5,1.9231
+401858481,Indiana,Nebraska,spread,2026-10-10T15:45:00+00:00,True,31,20,0,True,True,Indiana -9.5,1.9231
+401858481,Indiana,Nebraska,total,2026-10-10T15:45:00+00:00,True,19,11,0,True,True,Over 48.5,1.9608
+401862795,Tulane,Army,spread,2026-10-10T15:45:00+00:00,True,29,29,0,True,True,Army -5.5,1.9608
+401862795,Tulane,Army,total,2026-10-10T15:45:00+00:00,True,19,19,0,True,True,Over 48.5,1.9608
+401866436,Sacramento State,Bowling Green,spread,2026-10-10T15:45:00+00:00,True,35,31,0,True,True,Bowling Green -9.5,1.9231
+401866436,Sacramento State,Bowling Green,total,2026-10-10T15:45:00+00:00,True,19,19,0,True,True,Over 41.5,1.8519
+401858482,Ball State,Northwestern,spread,2026-10-10T16:15:00+00:00,True,19,9,1,True,False,Northwestern -35.5,1.8868
+401858482,Ball State,Northwestern,total,2026-10-10T16:15:00+00:00,True,19,7,0,True,True,Over 53.5,1.9608
+401856714,South Carolina,Florida,spread,2026-10-10T16:30:00+00:00,True,37,28,0,True,True,Florida -10.5,1.9608
+401856714,South Carolina,Florida,total,2026-10-10T16:30:00+00:00,True,19,15,0,True,True,Over 59.5,1.9608
+401862797,Rice,East Carolina,spread,2026-10-10T16:45:00+00:00,True,32,18,0,True,True,East Carolina -9.5,1.9231
+401862797,Rice,East Carolina,total,2026-10-10T16:45:00+00:00,True,19,1,2,True,False,Over 49.5,1.6949
+401869843,Old Dominion,App State,spread,2026-10-10T16:45:00+00:00,True,32,11,0,True,True,App State -9.5,1.9231
+401869843,Old Dominion,App State,total,2026-10-10T16:45:00+00:00,True,19,3,0,True,True,Over 46.5,1.9231
+401866440,Miami (OH),Massachusetts,spread,2026-10-10T17:45:00+00:00,True,29,8,1,True,False,Miami (OH) -5.5,1.8868
+401866440,Miami (OH),Massachusetts,total,2026-10-10T17:45:00+00:00,True,19,7,0,True,True,Over 44.5,1.9608
+401856717,Texas,Oklahoma,spread,2026-10-10T19:15:00+00:00,True,31,19,0,True,True,Texas -7.5,1.9231
+401856717,Texas,Oklahoma,total,2026-10-10T19:15:00+00:00,True,19,9,1,True,False,Over 40.5,1.9231
+401856718,Ole Miss,Vanderbilt,spread,2026-10-10T19:15:00+00:00,True,37,8,0,True,True,Ole Miss -9.5,1.9608
+401856718,Ole Miss,Vanderbilt,total,2026-10-10T19:15:00+00:00,True,19,7,2,True,False,Over 55.5,1.8868
+401856825,Houston,Kansas State,spread,2026-10-10T19:15:00+00:00,True,35,11,2,True,False,Kansas State -2.5,1.9608
+401856825,Houston,Kansas State,total,2026-10-10T19:15:00+00:00,True,19,19,0,True,True,Over 54.5,1.8868
+401858255,Duke,Georgia Tech,spread,2026-10-10T19:15:00+00:00,True,31,6,4,True,False,Duke -4.5,1.9608
+401858255,Duke,Georgia Tech,total,2026-10-10T19:15:00+00:00,True,19,3,0,True,True,Over 45.5,1.9608
+401858257,Stanford,Notre Dame,spread,2026-10-10T19:15:00+00:00,True,21,9,0,True,True,Notre Dame -38.5,1.8519
+401858257,Stanford,Notre Dame,total,2026-10-10T19:15:00+00:00,True,19,7,3,True,False,Over 55.5,1.9231
+401858259,Virginia Tech,California,spread,2026-10-10T19:15:00+00:00,True,32,8,3,True,False,Virginia Tech -9.5,1.8868
+401858259,Virginia Tech,California,total,2026-10-10T19:15:00+00:00,True,19,12,3,True,False,Over 52.5,1.9231
+401858480,Illinois,Michigan State,spread,2026-10-10T19:15:00+00:00,True,31,5,2,True,False,Illinois -2.5,1.8868
+401858480,Illinois,Michigan State,total,2026-10-10T19:15:00+00:00,True,19,7,1,True,False,Over 49.5,1.8519
+401858484,UCLA,Oregon,spread,2026-10-10T19:15:00+00:00,True,32,14,0,True,True,Oregon -10.5,1.9231
+401858484,UCLA,Oregon,total,2026-10-10T19:15:00+00:00,True,19,11,2,True,False,Over 58.5,1.8868
+401862796,Charlotte,North Texas,spread,2026-10-10T19:15:00+00:00,True,26,8,0,True,True,North Texas -27.5,1.9608
+401862796,Charlotte,North Texas,total,2026-10-10T19:15:00+00:00,True,19,8,0,True,True,Over 57.5,1.9231
+401862799,Tulsa,Navy,spread,2026-10-10T19:15:00+00:00,True,31,6,5,True,False,Navy -2.5,1.8519
+401862799,Tulsa,Navy,total,2026-10-10T19:15:00+00:00,True,19,1,8,True,False,Over 48.5,1.8519
+401866435,Eastern Michigan,Akron,spread,2026-10-10T19:15:00+00:00,True,29,5,4,True,False,Eastern Michigan -5.5,1.9608
+401866435,Eastern Michigan,Akron,total,2026-10-10T19:15:00+00:00,True,19,1,5,True,False,Over 51.5,1.9608
+401866437,Buffalo,Toledo,spread,2026-10-10T19:15:00+00:00,True,31,2,17,True,False,Toledo -27.5,1.4085
+401866437,Buffalo,Toledo,total,2026-10-10T19:15:00+00:00,True,19,4,5,True,False,Over 54.5,1.9608
+401866438,Central Michigan,Ohio,spread,2026-10-10T19:15:00+00:00,True,32,8,0,True,True,Ohio -2.5,1.9608
+401866438,Central Michigan,Ohio,total,2026-10-10T19:15:00+00:00,True,19,3,4,True,False,Over 43.5,1.7544
+401866439,Kent State,Western Michigan,spread,2026-10-10T19:15:00+00:00,True,31,5,3,True,False,Western Michigan -13.5,1.8868
+401866439,Kent State,Western Michigan,total,2026-10-10T19:15:00+00:00,True,19,4,4,True,False,Over 41.5,1.7857
+401861964,UConn,Temple,spread,2026-10-10T19:30:00+00:00,True,29,12,3,True,False,Temple -3.5,1.9231
+401861964,UConn,Temple,total,2026-10-10T19:30:00+00:00,True,19,9,0,True,True,Over 55.5,1.9608
+401856713,Tennessee,Arkansas,spread,2026-10-10T20:00:00+00:00,True,31,31,0,True,True,Tennessee -13.5,1.9231
+401856713,Tennessee,Arkansas,total,2026-10-10T20:00:00+00:00,True,19,19,0,True,True,Over 52.5,1.8868
+401858483,Maryland,Ohio State,spread,2026-10-10T20:00:00+00:00,True,17,17,0,True,True,Ohio State -33.5,1.8519
+401858483,Maryland,Ohio State,total,2026-10-10T20:00:00+00:00,True,19,19,0,True,True,Over 56.5,1.9608
+401860902,San Diego State,Oregon State,spread,2026-10-10T21:45:00+00:00,True,36,17,0,True,True,Oregon State -14.5,1.9608
+401860902,San Diego State,Oregon State,total,2026-10-10T21:45:00+00:00,True,19,10,0,True,True,Over 52.5,1.9608
+401856715,LSU,Kentucky,spread,2026-10-10T22:45:00+00:00,True,31,8,0,True,True,LSU -9.5,1.9608
+401856715,LSU,Kentucky,total,2026-10-10T22:45:00+00:00,True,19,9,0,True,True,Over 50.5,1.9608
+401862798,UAB,Memphis,spread,2026-10-10T22:45:00+00:00,True,32,6,0,True,True,Memphis -15.5,1.9608
+401862798,UAB,Memphis,total,2026-10-10T22:45:00+00:00,True,19,3,1,True,False,Over 53.5,1.8182
+401864517,Nevada,UTEP,spread,2026-10-10T22:45:00+00:00,True,31,5,0,True,True,Nevada -9.5,1.9231
+401864517,Nevada,UTEP,total,2026-10-10T22:45:00+00:00,True,19,1,0,True,True,Over 47.5,1.8868
+401864518,North Dakota State,UNLV,spread,2026-10-10T22:45:00+00:00,True,29,10,0,True,True,North Dakota State -2.5,1.9231
+401864518,North Dakota State,UNLV,total,2026-10-10T22:45:00+00:00,True,19,6,0,True,True,Over 47.5,1.9231
+401869943,Coastal Carolina,Marshall,spread,2026-10-10T22:45:00+00:00,True,33,28,0,True,True,Marshall -4.5,1.9608
+401869943,Coastal Carolina,Marshall,total,2026-10-10T22:45:00+00:00,True,19,19,0,True,True,Over 57.5,1.9608
+401856712,Georgia,Alabama,spread,2026-10-10T23:15:00+00:00,True,29,28,0,True,True,Alabama -2.5,1.9608
+401856712,Georgia,Alabama,total,2026-10-10T23:15:00+00:00,True,19,19,0,True,True,Over 51.5,1.9231
+401858258,Syracuse,Virginia,spread,2026-10-10T23:15:00+00:00,True,31,9,5,True,False,Virginia -11.5,1.7544
+401858258,Syracuse,Virginia,total,2026-10-10T23:15:00+00:00,True,19,4,4,True,False,Over 48.5,1.9231
+401858485,USC,Penn State,spread,2026-10-10T23:15:00+00:00,True,29,10,0,True,True,Penn State -1.5,1.8868
+401858485,USC,Penn State,total,2026-10-10T23:15:00+00:00,True,19,15,0,True,True,Over 55.5,1.8519
+401864516,Air Force,Northern Illinois,spread,2026-10-10T23:15:00+00:00,True,33,3,6,True,False,Air Force -7.5,1.8519
+401864516,Air Force,Northern Illinois,total,2026-10-10T23:15:00+00:00,True,19,2,5,True,False,Over 47.5,1.8519
+401869949,James Madison,Georgia Southern,spread,2026-10-10T23:15:00+00:00,True,31,8,0,True,True,James Madison -7.5,1.8868
+401869949,James Madison,Georgia Southern,total,2026-10-10T23:15:00+00:00,True,19,8,2,True,False,Over 52.5,1.8182
+401869965,Louisiana,Louisiana Tech,spread,2026-10-10T23:15:00+00:00,True,29,10,4,True,False,Louisiana Tech -3.5,1.8519
+401869965,Louisiana,Louisiana Tech,total,2026-10-10T23:15:00+00:00,True,19,2,7,True,False,Over 51.5,1.6667
+401856827,Kansas,Utah,spread,2026-10-10T23:45:00+00:00,True,33,13,0,True,True,Utah -14.5,1.9231
+401856827,Kansas,Utah,total,2026-10-10T23:45:00+00:00,True,19,2,0,True,True,Over 49.5,1.9608
+401858486,Minnesota,Purdue,spread,2026-10-10T23:45:00+00:00,True,33,17,0,True,True,Minnesota -2.5,1.9231
+401858486,Minnesota,Purdue,total,2026-10-10T23:45:00+00:00,True,19,13,0,True,True,Over 49.5,1.9608
+401856808,Hawai'i,Arizona State,spread,2026-10-11T02:15:00+00:00,True,27,14,0,True,True,Arizona State -20.5,1.9231
+401856808,Hawai'i,Arizona State,total,2026-10-11T02:15:00+00:00,True,19,19,0,True,True,Over 51.5,1.9231
+401860901,Boise State,Fresno State,spread,2026-10-11T02:15:00+00:00,True,31,8,2,True,False,Boise State -9.5,1.9231
+401860901,Boise State,Fresno State,total,2026-10-11T02:15:00+00:00,True,19,3,7,True,False,Over 47.5,1.8868
+401871067,Delaware,Middle Tennessee,spread,2026-10-13T22:45:00+00:00,True,26,14,0,True,True,Delaware -1.5,1.9231
+401871067,Delaware,Middle Tennessee,total,2026-10-13T22:45:00+00:00,True,19,11,0,True,True,Over 48.5,1.9231
+401871053,Florida International,Jacksonville State,spread,2026-10-13T23:45:00+00:00,True,30,7,0,True,True,Jacksonville State -2.5,1.8519
+401871053,Florida International,Jacksonville State,total,2026-10-13T23:45:00+00:00,True,19,9,0,True,True,Over 44.5,1.9231
+401871054,Kennesaw State,Missouri State,spread,2026-10-14T23:15:00+00:00,True,29,18,0,True,True,Kennesaw State -2.5,1.9231
+401871054,Kennesaw State,Missouri State,total,2026-10-14T23:15:00+00:00,True,19,14,1,True,False,Over 52.5,1.9231
+401871068,Western Kentucky,Sam Houston,spread,2026-10-14T23:45:00+00:00,True,29,22,0,True,True,Sam Houston -1.5,1.8868
+401871068,Western Kentucky,Sam Houston,total,2026-10-14T23:45:00+00:00,True,19,13,0,True,True,Over 53.5,1.9231
+401862800,East Carolina,UAB,spread,2026-10-15T23:15:00+00:00,True,31,10,6,True,False,East Carolina -5.5,1.9231
+401862800,East Carolina,UAB,total,2026-10-15T23:15:00+00:00,True,19,10,2,True,False,Over 50.5,1.8519
+401869950,Georgia Southern,Old Dominion,spread,2026-10-15T23:15:00+00:00,True,31,8,4,True,False,Georgia Southern -3.5,1.8519
+401869950,Georgia Southern,Old Dominion,total,2026-10-15T23:15:00+00:00,True,19,11,0,True,True,Over 45.5,1.8519
+401860923,Colorado State,Texas State,spread,2026-10-15T23:45:00+00:00,True,38,16,0,True,True,Texas State -14.5,1.9231
+401860923,Colorado State,Texas State,total,2026-10-15T23:45:00+00:00,True,19,6,0,True,True,Over 69.5,1.9608
+401862801,Memphis,Tulane,spread,2026-10-16T23:15:00+00:00,True,33,17,0,True,True,Memphis -6.5,1.8868
+401862801,Memphis,Tulane,total,2026-10-16T23:15:00+00:00,True,19,8,1,True,False,Over 55.5,1.9608
+401858493,Washington,Purdue,spread,2026-10-16T23:45:00+00:00,True,29,20,0,True,True,Purdue -3.5,1.8519
+401858493,Washington,Purdue,total,2026-10-16T23:45:00+00:00,True,19,16,0,True,True,Over 50.5,1.9608
+401869844,App State,Coastal Carolina,spread,2026-10-16T23:45:00+00:00,True,26,18,0,True,True,App State -1.5,1.8868
+401869844,App State,Coastal Carolina,total,2026-10-16T23:45:00+00:00,True,19,7,0,True,True,Over 48.5,1.9231
+401856720,Mississippi State,LSU,spread,2026-10-17T15:45:00+00:00,True,38,16,0,True,True,LSU -17.5,1.9608
+401856720,Mississippi State,LSU,total,2026-10-17T15:45:00+00:00,True,19,5,0,True,True,Over 57.5,1.8519
+401856724,Florida,Texas,spread,2026-10-17T15:45:00+00:00,True,34,24,0,True,True,Texas -11.5,1.9231
+401856724,Florida,Texas,total,2026-10-17T15:45:00+00:00,True,19,13,0,True,True,Over 51.5,1.9231
+401856829,Cincinnati,West Virginia,spread,2026-10-17T15:45:00+00:00,True,29,5,0,True,True,West Virginia -1.5,1.9608
+401856829,Cincinnati,West Virginia,total,2026-10-17T15:45:00+00:00,True,19,7,0,True,True,Over 63.5,1.9231
+401856830,Kansas,Kansas State,spread,2026-10-17T15:45:00+00:00,True,32,9,0,True,True,Kansas State -2.5,1.8519
+401856830,Kansas,Kansas State,total,2026-10-17T15:45:00+00:00,True,19,7,0,True,True,Over 55.5,1.9608
+401858261,Charleston Southern,Clemson,spread,2026-10-17T15:45:00+00:00,True,16,3,0,True,True,Clemson -43.5,1.8868
+401858261,Charleston Southern,Clemson,total,2026-10-17T15:45:00+00:00,True,19,3,0,True,True,Over 54.5,1.8868
+401858267,Pittsburgh,Boston College,spread,2026-10-17T15:45:00+00:00,True,31,19,0,True,True,Pittsburgh -6.5,1.9608
+401858267,Pittsburgh,Boston College,total,2026-10-17T15:45:00+00:00,True,19,9,0,True,True,Over 43.5,1.8868
+401858268,Virginia,SMU,spread,2026-10-17T15:45:00+00:00,True,31,6,0,True,True,SMU -9.5,1.8868
+401858268,Virginia,SMU,total,2026-10-17T15:45:00+00:00,True,19,3,0,True,True,Over 52.5,1.8868
+401858488,Ohio State,Indiana,spread,2026-10-17T15:45:00+00:00,True,29,22,0,True,True,Ohio State -2.5,1.9608
+401858488,Ohio State,Indiana,total,2026-10-17T15:45:00+00:00,True,19,18,0,True,True,Over 49.5,1.9608
+401858491,Northwestern,Michigan State,spread,2026-10-17T15:45:00+00:00,True,31,16,0,True,True,Northwestern -7.5,1.9608
+401858491,Northwestern,Michigan State,total,2026-10-17T15:45:00+00:00,True,19,10,0,True,True,Over 49.5,1.9608
+401862802,Florida Atlantic,Army,spread,2026-10-17T15:45:00+00:00,True,33,14,0,True,True,Army -1.5,1.9608
+401862802,Florida Atlantic,Army,total,2026-10-17T15:45:00+00:00,True,19,7,0,True,True,Over 55.5,1.9231
+401866441,Ball State,Bowling Green,spread,2026-10-17T15:45:00+00:00,True,31,2,1,True,False,Bowling Green -6.5,1.9231
+401866441,Ball State,Bowling Green,total,2026-10-17T15:45:00+00:00,True,19,7,1,True,False,Over 45.5,1.9231
+401869957,Georgia State,James Madison,spread,2026-10-17T15:45:00+00:00,True,35,15,0,True,True,James Madison -7.5,1.9231
+401869957,Georgia State,James Madison,total,2026-10-17T15:45:00+00:00,True,19,10,0,True,True,Over 57.5,1.9231
+401858489,Rutgers,Maryland,spread,2026-10-17T16:15:00+00:00,True,29,7,1,True,False,Maryland -5.5,1.9231
+401858489,Rutgers,Maryland,total,2026-10-17T16:15:00+00:00,True,19,11,0,True,True,Over 56.5,1.9231
+401856725,The Citadel,Texas A&M,spread,2026-10-17T16:45:00+00:00,True,15,2,0,True,True,Texas A&M -45.5,1.9608
+401856725,The Citadel,Texas A&M,total,2026-10-17T16:45:00+00:00,True,19,4,3,True,False,Over 54.5,1.7544
+401862803,Charlotte,Temple,spread,2026-10-17T16:45:00+00:00,True,27,17,0,True,True,Temple -17.5,1.9231
+401862803,Charlotte,Temple,total,2026-10-17T16:45:00+00:00,True,19,7,0,True,True,Over 47.5,1.9608
+401866442,Massachusetts,Buffalo,spread,2026-10-17T16:45:00+00:00,True,29,14,0,True,True,Buffalo -6.5,1.9231
+401866442,Massachusetts,Buffalo,total,2026-10-17T16:45:00+00:00,True,19,4,0,True,True,Over 42.5,1.9231
+401866443,Western Michigan,Central Michigan,spread,2026-10-17T17:15:00+00:00,True,32,7,2,True,False,Western Michigan -7.5,1.9608
+401866443,Western Michigan,Central Michigan,total,2026-10-17T17:15:00+00:00,True,19,2,3,True,False,Over 43.5,1.9608
+401856719,Auburn,Georgia,spread,2026-10-17T19:15:00+00:00,True,31,16,1,True,False,Georgia -18.5,1.9231
+401856719,Auburn,Georgia,total,2026-10-17T19:15:00+00:00,True,19,4,3,True,False,Over 49.5,1.9231
+401856721,Missouri,Ole Miss,spread,2026-10-17T19:15:00+00:00,True,34,20,1,True,False,Ole Miss -3.5,1.9231
+401856721,Missouri,Ole Miss,total,2026-10-17T19:15:00+00:00,True,19,19,0,True,True,Over 57.5,1.9231
+401856723,Alabama,Tennessee,spread,2026-10-17T19:15:00+00:00,True,32,10,2,True,False,Alabama -7.5,1.9608
+401856723,Alabama,Tennessee,total,2026-10-17T19:15:00+00:00,True,19,6,3,True,False,Over 50.5,1.9231
+401856828,Arizona State,Texas Tech,spread,2026-10-17T19:15:00+00:00,True,36,6,2,True,False,Texas Tech -16.5,1.8868
+401856828,Arizona State,Texas Tech,total,2026-10-17T19:15:00+00:00,True,19,2,4,True,False,Over 49.5,1.9231
+401858264,Georgia Tech,Virginia Tech,spread,2026-10-17T19:15:00+00:00,True,33,9,5,True,False,Virginia Tech -9.5,1.9231
+401858264,Georgia Tech,Virginia Tech,total,2026-10-17T19:15:00+00:00,True,19,15,0,True,True,Over 55.5,1.9231
+401858266,North Carolina,Duke,spread,2026-10-17T19:15:00+00:00,True,31,9,4,True,False,Duke -2.5,1.8519
+401858266,North Carolina,Duke,total,2026-10-17T19:15:00+00:00,True,19,7,0,True,True,Over 46.5,1.9608
+401858490,Penn State,Michigan,spread,2026-10-17T19:15:00+00:00,True,31,4,4,True,False,Michigan -5.5,1.9231
+401858490,Penn State,Michigan,total,2026-10-17T19:15:00+00:00,True,19,4,1,True,False,Over 43.5,1.9231
+401864522,Northern Illinois,Wyoming,spread,2026-10-17T19:15:00+00:00,True,32,6,4,True,False,Wyoming -7.5,1.8868
+401864522,Northern Illinois,Wyoming,total,2026-10-17T19:15:00+00:00,True,19,2,11,True,False,Over 52.5,1.2987
+401864524,UNLV,Air Force,spread,2026-10-17T19:15:00+00:00,True,30,29,0,True,True,UNLV -1.5,1.9608
+401864524,UNLV,Air Force,total,2026-10-17T19:15:00+00:00,True,19,19,0,True,True,Over 48.5,1.9608
+401866444,Toledo,Eastern Michigan,spread,2026-10-17T19:15:00+00:00,True,32,16,1,True,False,Toledo -7.5,1.9608
+401866444,Toledo,Eastern Michigan,total,2026-10-17T19:15:00+00:00,True,19,9,0,True,True,Over 51.5,1.9608
+401866478,Akron,Miami (OH),spread,2026-10-17T19:15:00+00:00,True,31,5,10,True,False,Miami (OH) -7.5,1.8519
+401866478,Akron,Miami (OH),total,2026-10-17T19:15:00+00:00,True,19,6,3,True,False,Over 47.5,1.9231
+401862805,Tulsa,Rice,spread,2026-10-17T20:15:00+00:00,True,29,23,1,True,False,Tulsa -4.5,1.9608
+401862805,Tulsa,Rice,total,2026-10-17T20:15:00+00:00,True,19,15,0,True,True,Over 46.5,1.9608
+401869966,Troy,Louisiana,spread,2026-10-17T20:45:00+00:00,True,33,12,0,True,True,Louisiana -3.5,1.8519
+401869966,Troy,Louisiana,total,2026-10-17T20:45:00+00:00,True,19,6,0,True,True,Over 49.5,1.9608
+401860903,Washington State,Oregon State,spread,2026-10-17T21:45:00+00:00,True,36,11,0,True,True,Oregon State -17.5,1.8519
+401860903,Washington State,Oregon State,total,2026-10-17T21:45:00+00:00,True,19,6,0,True,True,Over 52.5,1.9608
+401856726,Arkansas,Vanderbilt,spread,2026-10-17T22:45:00+00:00,True,31,10,0,True,True,Vanderbilt -5.5,1.9608
+401856726,Arkansas,Vanderbilt,total,2026-10-17T22:45:00+00:00,True,19,4,2,True,False,Over 49.5,1.8519
+401856832,TCU,Baylor,spread,2026-10-17T22:45:00+00:00,True,33,13,0,True,True,Baylor -3.5,1.9231
+401856832,TCU,Baylor,total,2026-10-17T22:45:00+00:00,True,19,11,0,True,True,Over 50.5,1.9608
+401858263,Florida State,Miami,spread,2026-10-17T22:45:00+00:00,True,27,9,0,True,True,Miami -20.5,1.9608
+401858263,Florida State,Miami,total,2026-10-17T22:45:00+00:00,True,19,9,0,True,True,Over 56.5,1.9608
+401862806,Kent State,South Florida,spread,2026-10-17T22:45:00+00:00,True,25,13,0,True,True,South Florida -20.5,1.9608
+401862806,Kent State,South Florida,total,2026-10-17T22:45:00+00:00,True,19,3,1,True,False,Over 46.5,1.9231
+401864520,Nevada,North Dakota State,spread,2026-10-17T22:45:00+00:00,True,32,6,0,True,True,North Dakota State -13.5,1.8868
+401864520,Nevada,North Dakota State,total,2026-10-17T22:45:00+00:00,True,19,3,0,True,True,Over 41.5,1.8519
+401869934,Arkansas State,Southern Miss,spread,2026-10-17T22:45:00+00:00,True,31,9,0,True,True,Arkansas State -5.5,1.9231
+401869934,Arkansas State,Southern Miss,total,2026-10-17T22:45:00+00:00,True,19,7,0,True,True,Over 61.5,1.9608
+401856722,Kentucky,Oklahoma,spread,2026-10-17T23:15:00+00:00,True,31,22,0,True,True,Oklahoma -6.5,1.8519
+401856722,Kentucky,Oklahoma,total,2026-10-17T23:15:00+00:00,True,19,11,0,True,True,Over 43.5,1.9231
+401856809,Notre Dame,BYU,spread,2026-10-17T23:15:00+00:00,True,32,29,0,True,True,Notre Dame -10.5,1.9608
+401856809,Notre Dame,BYU,total,2026-10-17T23:15:00+00:00,True,19,16,0,True,True,Over 47.5,1.9231
+401856831,Oklahoma State,Houston,spread,2026-10-17T23:15:00+00:00,True,30,17,1,True,False,Houston -3.5,1.9231
+401856831,Oklahoma State,Houston,total,2026-10-17T23:15:00+00:00,True,19,15,0,True,True,Over 62.5,1.9608
+401858262,Elon,Stanford,spread,2026-10-17T23:15:00+00:00,True,19,2,4,True,False,Stanford -33.5,1.8868
+401858262,Elon,Stanford,total,2026-10-17T23:15:00+00:00,True,19,6,5,True,False,Over 56.5,1.9231
+401858265,Louisville,Syracuse,spread,2026-10-17T23:15:00+00:00,True,31,5,9,True,False,Louisville -14.5,1.9608
+401858265,Louisville,Syracuse,total,2026-10-17T23:15:00+00:00,True,19,2,7,True,False,Over 57.5,1.8519
+401858494,Wisconsin,UCLA,spread,2026-10-17T23:15:00+00:00,True,29,10,2,True,False,UCLA -1.5,1.9231
+401858494,Wisconsin,UCLA,total,2026-10-17T23:15:00+00:00,True,19,7,1,True,False,Over 42.5,1.9608
+401862804,Navy,UTSA,spread,2026-10-17T23:45:00+00:00,True,31,14,0,True,True,UTSA -5.5,1.9608
+401862804,Navy,UTSA,total,2026-10-17T23:45:00+00:00,True,19,12,0,True,True,Over 54.5,1.9231
+401871091,Louisiana Tech,UL Monroe,spread,2026-10-17T23:45:00+00:00,True,31,4,0,True,True,Louisiana Tech -13.5,1.9608
+401871091,Louisiana Tech,UL Monroe,total,2026-10-17T23:45:00+00:00,True,19,15,0,True,True,Over 55.5,1.9608
+401864523,San José State,UTEP,spread,2026-10-18T00:45:00+00:00,True,32,6,2,True,False,San José State -7.5,1.8182
+401864523,San José State,UTEP,total,2026-10-18T00:45:00+00:00,True,19,5,0,True,True,Over 45.5,1.9608
+401866445,Ohio,Sacramento State,spread,2026-10-18T01:45:00+00:00,True,36,16,0,True,True,Ohio -17.5,1.9608
+401866445,Ohio,Sacramento State,total,2026-10-18T01:45:00+00:00,True,19,5,0,True,True,Over 47.5,1.8868
+401856833,Utah,Colorado,spread,2026-10-18T02:00:00+00:00,True,33,32,0,True,True,Utah -15.5,1.9608
+401856833,Utah,Colorado,total,2026-10-18T02:00:00+00:00,True,19,19,0,True,True,Over 49.5,1.9608
+401858269,Wake Forest,California,spread,2026-10-18T02:15:00+00:00,True,39,13,0,True,True,Wake Forest -10.5,1.9608
+401858269,Wake Forest,California,total,2026-10-18T02:15:00+00:00,True,19,14,2,True,False,Over 53.5,1.9231
+401860904,Fresno State,San Diego State,spread,2026-10-18T02:15:00+00:00,True,32,31,0,True,True,Fresno State -6.5,1.9608
+401860904,Fresno State,San Diego State,total,2026-10-18T02:15:00+00:00,True,19,19,0,True,True,Over 46.5,1.9608
+401864521,New Mexico,Hawai'i,spread,2026-10-18T02:15:00+00:00,True,31,11,4,True,False,New Mexico -14.5,1.9231
+401864521,New Mexico,Hawai'i,total,2026-10-18T02:15:00+00:00,True,19,8,4,True,False,Over 44.5,1.7857
+401858492,Nebraska,Oregon,spread,2026-10-18T02:45:00+00:00,True,31,16,0,True,True,Oregon -6.5,1.9608
+401858492,Nebraska,Oregon,total,2026-10-18T02:45:00+00:00,True,19,10,0,True,True,Over 51.5,1.9231
+401871055,Middle Tennessee,Florida International,spread,2026-10-20T22:45:00+00:00,True,31,15,0,True,True,Florida International -10.5,1.8868
+401871055,Middle Tennessee,Florida International,total,2026-10-20T22:45:00+00:00,True,19,8,0,True,True,Over 46.5,1.9608
+401871069,Missouri State,Delaware,spread,2026-10-20T22:45:00+00:00,True,32,29,0,True,True,Delaware -2.5,1.8868
+401871069,Missouri State,Delaware,total,2026-10-20T22:45:00+00:00,True,19,19,0,True,True,Over 54.5,1.9231
+401871092,South Alabama,Marshall,spread,2026-10-20T23:15:00+00:00,True,29,13,0,True,True,South Alabama -1.5,1.9231
+401871092,South Alabama,Marshall,total,2026-10-20T23:15:00+00:00,True,19,6,5,True,False,Over 64.5,1.8182
+401871070,New Mexico State,Sam Houston,spread,2026-10-21T23:45:00+00:00,True,30,12,0,True,True,New Mexico State -3.5,1.8519
+401871070,New Mexico State,Sam Houston,total,2026-10-21T23:45:00+00:00,True,19,17,0,True,True,Over 46.5,1.9608
+401869845,James Madison,App State,spread,2026-10-22T22:45:00+00:00,True,32,19,0,True,True,James Madison -11.5,1.9231
+401869845,James Madison,App State,total,2026-10-22T22:45:00+00:00,True,19,13,0,True,True,Over 56.5,1.9608
+401871056,Liberty,Kennesaw State,spread,2026-10-22T22:45:00+00:00,True,35,15,0,True,True,Liberty -9.5,1.9608
+401871056,Liberty,Kennesaw State,total,2026-10-22T22:45:00+00:00,True,19,11,0,True,True,Over 50.5,1.9608
+401862807,East Carolina,Memphis,spread,2026-10-22T23:15:00+00:00,True,31,14,0,True,True,Memphis -10.5,1.9608
+401862807,East Carolina,Memphis,total,2026-10-22T23:15:00+00:00,True,19,8,1,True,False,Over 55.5,1.9231
+401858271,Duke,Virginia,spread,2026-10-23T22:45:00+00:00,True,29,10,0,True,True,Virginia -2.5,1.9608
+401858271,Duke,Virginia,total,2026-10-23T22:45:00+00:00,True,19,10,0,True,True,Over 47.5,1.9608
+401861965,Massachusetts,UConn,spread,2026-10-23T22:45:00+00:00,True,33,14,0,True,True,UConn -13.5,1.9608
+401861965,Massachusetts,UConn,total,2026-10-23T22:45:00+00:00,True,19,8,0,True,True,Over 53.5,1.9608
+401862808,Army,Tulsa,spread,2026-10-24T00:15:00+00:00,True,28,9,0,True,True,Army -1.5,1.9608
+401862808,Army,Tulsa,total,2026-10-24T00:15:00+00:00,True,19,11,4,True,False,Over 52.5,1.9231
+401864525,Air Force,Wyoming,spread,2026-10-24T00:45:00+00:00,True,32,18,0,True,True,Air Force -6.5,1.9608
+401864525,Air Force,Wyoming,total,2026-10-24T00:45:00+00:00,True,19,14,0,True,True,Over 46.5,1.9608
+401858272,NC State,Stanford,spread,2026-10-24T02:15:00+00:00,True,32,12,5,True,False,NC State -7.5,1.9608
+401858272,NC State,Stanford,total,2026-10-24T02:15:00+00:00,True,19,13,0,True,True,Over 54.5,1.9608
+401856728,LSU,Auburn,spread,2026-10-24T15:45:00+00:00,True,35,14,0,True,True,LSU -7.5,1.8868
+401856728,LSU,Auburn,total,2026-10-24T15:45:00+00:00,True,19,9,0,True,True,Over 52.5,1.9608
+401856840,Texas Tech,Cincinnati,spread,2026-10-24T15:45:00+00:00,True,35,10,0,True,True,Texas Tech -11.5,1.9608
+401856840,Texas Tech,Cincinnati,total,2026-10-24T15:45:00+00:00,True,19,7,0,True,True,Over 57.5,1.9231
+401856841,West Virginia,TCU,spread,2026-10-24T15:45:00+00:00,True,31,6,0,True,True,TCU -10.5,1.9608
+401856841,West Virginia,TCU,total,2026-10-24T15:45:00+00:00,True,19,6,0,True,True,Over 58.5,1.9608
+401858270,California,SMU,spread,2026-10-24T15:45:00+00:00,True,27,13,0,True,True,SMU -17.5,1.8868
+401858270,California,SMU,total,2026-10-24T15:45:00+00:00,True,19,6,0,True,True,Over 55.5,1.9608
+401858274,Pittsburgh,Miami,spread,2026-10-24T15:45:00+00:00,True,24,17,0,True,True,Miami -20.5,1.9608
+401858274,Pittsburgh,Miami,total,2026-10-24T15:45:00+00:00,True,19,11,0,True,True,Over 51.5,1.8519
+401858496,Indiana,Michigan,spread,2026-10-24T15:45:00+00:00,True,31,19,0,True,True,Indiana -7.5,1.9231
+401858496,Indiana,Michigan,total,2026-10-24T15:45:00+00:00,True,19,11,0,True,True,Over 43.5,1.9231
+401858498,Rutgers,Northwestern,spread,2026-10-24T15:45:00+00:00,True,29,13,0,True,True,Northwestern -14.5,1.9231
+401858498,Rutgers,Northwestern,total,2026-10-24T15:45:00+00:00,True,19,3,0,True,True,Over 58.5,1.9231
+401862809,Rice,Florida Atlantic,spread,2026-10-24T15:45:00+00:00,True,32,19,0,True,True,Florida Atlantic -9.5,1.9231
+401862809,Rice,Florida Atlantic,total,2026-10-24T15:45:00+00:00,True,19,5,0,True,True,Over 56.5,1.8519
+401866450,Western Michigan,Toledo,spread,2026-10-24T15:45:00+00:00,True,32,12,0,True,True,Toledo -2.5,1.9231
+401866450,Western Michigan,Toledo,total,2026-10-24T15:45:00+00:00,True,19,9,0,True,True,Over 47.5,1.9608
+401856834,Baylor,Kansas,spread,2026-10-24T16:45:00+00:00,True,26,7,0,True,True,Kansas -1.5,1.9231
+401856834,Baylor,Kansas,total,2026-10-24T16:45:00+00:00,True,19,15,0,True,True,Over 54.5,1.9231
+401866446,Akron,Kent State,spread,2026-10-24T16:45:00+00:00,True,30,4,0,True,True,Kent State -2.5,1.8519
+401866446,Akron,Kent State,total,2026-10-24T16:45:00+00:00,True,19,3,7,True,False,Over 42.5,1.5385
+401866476,Miami (OH),Central Michigan,spread,2026-10-24T16:45:00+00:00,True,27,2,0,True,True,Miami (OH) -3.5,1.9608
+401866476,Miami (OH),Central Michigan,total,2026-10-24T16:45:00+00:00,True,19,1,17,True,False,Over 22.5,1.0753
+401858495,Oregon,Illinois,spread,2026-10-24T18:45:00+00:00,True,32,4,0,True,True,Oregon -10.5,1.9608
+401858495,Oregon,Illinois,total,2026-10-24T18:45:00+00:00,True,19,5,0,True,True,Over 49.5,1.9231
+401856727,Texas A&M,Alabama,spread,2026-10-24T19:15:00+00:00,True,32,15,1,True,False,Alabama -13.5,1.9231
+401856727,Texas A&M,Alabama,total,2026-10-24T19:15:00+00:00,True,19,10,0,True,True,Over 49.5,1.9231
+401856730,Oklahoma,Mississippi State,spread,2026-10-24T19:15:00+00:00,True,31,8,3,True,False,Oklahoma -1.5,1.9231
+401856730,Oklahoma,Mississippi State,total,2026-10-24T19:15:00+00:00,True,19,3,3,True,False,Over 48.5,1.9608
+401856731,Tennessee,South Carolina,spread,2026-10-24T19:15:00+00:00,True,30,29,0,True,True,South Carolina -2.5,1.9608
+401856731,Tennessee,South Carolina,total,2026-10-24T19:15:00+00:00,True,19,5,5,True,False,Over 50.5,1.9608
+401856835,BYU,UCF,spread,2026-10-24T19:15:00+00:00,True,31,31,0,True,True,BYU -7.5,1.9608
+401856835,BYU,UCF,total,2026-10-24T19:15:00+00:00,True,19,19,0,True,True,Over 43.5,1.9231
+401858273,Boston College,Georgia Tech,spread,2026-10-24T19:15:00+00:00,True,34,21,2,True,False,Georgia Tech -6.5,1.9608
+401858273,Boston College,Georgia Tech,total,2026-10-24T19:15:00+00:00,True,19,8,0,True,True,Over 50.5,1.9608
+401858497,Iowa,Minnesota,spread,2026-10-24T19:15:00+00:00,True,29,8,1,True,False,Iowa -7.5,1.9608
+401858497,Iowa,Minnesota,total,2026-10-24T19:15:00+00:00,True,19,13,0,True,True,Over 40.5,1.9608
+401858499,Michigan State,UCLA,spread,2026-10-24T19:15:00+00:00,True,33,31,0,True,True,UCLA -16.5,1.9608
+401858499,Michigan State,UCLA,total,2026-10-24T19:15:00+00:00,True,19,19,0,True,True,Over 42.5,1.9231
+401862810,North Texas,Navy,spread,2026-10-24T19:15:00+00:00,True,30,13,1,True,False,North Texas -3.5,1.8868
+401862810,North Texas,Navy,total,2026-10-24T19:15:00+00:00,True,19,13,1,True,False,Over 60.5,1.9608
+401864526,Hawai'i,Northern Illinois,spread,2026-10-24T19:15:00+00:00,True,36,10,2,True,False,Hawai'i -2.5,1.8519
+401864526,Hawai'i,Northern Illinois,total,2026-10-24T19:15:00+00:00,True,19,11,0,True,True,Over 49.5,1.9608
+401866447,Sacramento State,Ball State,spread,2026-10-24T19:15:00+00:00,True,31,16,1,True,False,Ball State -14.5,1.9231
+401866447,Sacramento State,Ball State,total,2026-10-24T19:15:00+00:00,True,19,8,1,True,False,Over 51.5,1.9231
+401866448,Bowling Green,Buffalo,spread,2026-10-24T19:15:00+00:00,True,29,8,5,True,False,Buffalo -2.5,1.8182
+401866448,Bowling Green,Buffalo,total,2026-10-24T19:15:00+00:00,True,19,7,3,True,False,Over 43.5,1.9608
+401856839,Kansas State,Arizona State,spread,2026-10-24T19:30:00+00:00,True,29,22,0,True,True,Arizona State -1.5,1.8868
+401856839,Kansas State,Arizona State,total,2026-10-24T19:30:00+00:00,True,19,5,0,True,True,Over 51.5,1.9608
+401866449,Eastern Michigan,Ohio,spread,2026-10-24T19:45:00+00:00,True,31,4,0,True,True,Ohio -10.5,1.9608
+401866449,Eastern Michigan,Ohio,total,2026-10-24T19:45:00+00:00,True,19,2,3,True,False,Over 47.5,1.8182
+401871094,UL Monroe,Troy,spread,2026-10-24T19:45:00+00:00,True,27,6,0,True,True,Troy -13.5,1.9608
+401871094,UL Monroe,Troy,total,2026-10-24T19:45:00+00:00,True,19,5,2,True,False,Over 49.5,1.8519
+401864528,San José State,Nevada,spread,2026-10-24T20:45:00+00:00,True,30,6,0,True,True,Nevada -5.5,1.9608
+401864528,San José State,Nevada,total,2026-10-24T20:45:00+00:00,True,19,1,5,True,False,Over 48.5,1.6949
+401869967,Louisiana,Southern Miss,spread,2026-10-24T20:45:00+00:00,True,31,6,1,True,False,Louisiana -11.5,1.9231
+401869967,Louisiana,Southern Miss,total,2026-10-24T20:45:00+00:00,True,19,3,0,True,True,Over 52.5,1.9608
+401871093,Old Dominion,Louisiana Tech,spread,2026-10-24T20:45:00+00:00,True,35,2,0,True,True,Louisiana Tech -13.5,1.9608
+401871093,Old Dominion,Louisiana Tech,total,2026-10-24T20:45:00+00:00,True,19,8,0,True,True,Over 43.5,1.9608
+401860907,Boise State,Washington State,spread,2026-10-24T21:45:00+00:00,True,27,27,0,True,True,Boise State -14.5,1.9608
+401860907,Boise State,Washington State,total,2026-10-24T21:45:00+00:00,True,19,19,0,True,True,Over 52.5,1.9608
+401860905,San Diego State,Colorado State,spread,2026-10-24T22:15:00+00:00,True,31,29,0,True,True,San Diego State -1.5,1.9231
+401860905,San Diego State,Colorado State,total,2026-10-24T22:15:00+00:00,True,19,19,0,True,True,Over 57.5,1.9608
+401856836,Colorado,Oklahoma State,spread,2026-10-24T22:45:00+00:00,True,31,26,0,True,True,Oklahoma State -13.5,1.9608
+401856836,Colorado,Oklahoma State,total,2026-10-24T22:45:00+00:00,True,19,10,0,True,True,Over 55.5,1.9608
+401858276,Virginia Tech,Clemson,spread,2026-10-24T22:45:00+00:00,True,29,29,0,True,True,Clemson -2.5,1.8519
+401858276,Virginia Tech,Clemson,total,2026-10-24T22:45:00+00:00,True,19,19,0,True,True,Over 50.5,1.9608
+401869935,Georgia State,Arkansas State,spread,2026-10-24T22:45:00+00:00,True,28,26,0,True,True,Georgia State -2.5,1.9608
+401869935,Georgia State,Arkansas State,total,2026-10-24T22:45:00+00:00,True,19,7,5,True,False,Over 55.5,1.6949
+401856729,Vanderbilt,Kentucky,spread,2026-10-24T23:15:00+00:00,True,31,31,0,True,True,Kentucky -10.5,1.9608
+401856729,Vanderbilt,Kentucky,total,2026-10-24T23:15:00+00:00,True,19,19,0,True,True,Over 51.5,1.9231
+401856732,Ole Miss,Texas,spread,2026-10-24T23:15:00+00:00,True,34,29,0,True,True,Texas -3.5,1.8519
+401856732,Ole Miss,Texas,total,2026-10-24T23:15:00+00:00,True,19,19,0,True,True,Over 54.5,1.9608
+401856838,Iowa State,Arizona,spread,2026-10-24T23:15:00+00:00,True,33,12,4,True,False,Arizona -11.5,1.9608
+401856838,Iowa State,Arizona,total,2026-10-24T23:15:00+00:00,True,19,4,4,True,False,Over 52.5,1.8519
+401858275,Syracuse,North Carolina,spread,2026-10-24T23:15:00+00:00,True,31,5,3,True,False,North Carolina -7.5,1.9608
+401858275,Syracuse,North Carolina,total,2026-10-24T23:15:00+00:00,True,19,3,1,True,False,Over 48.5,1.8519
+401858500,USC,Wisconsin,spread,2026-10-24T23:15:00+00:00,True,30,9,2,True,False,USC -2.5,1.9608
+401858500,USC,Wisconsin,total,2026-10-24T23:15:00+00:00,True,19,6,0,True,True,Over 50.5,1.9608
+401860906,Utah State,Texas State,spread,2026-10-24T23:15:00+00:00,True,33,14,3,True,False,Texas State -14.5,1.9608
+401860906,Utah State,Texas State,total,2026-10-24T23:15:00+00:00,True,19,8,0,True,True,Over 59.5,1.9608
+401862811,UTSA,Tulane,spread,2026-10-24T23:45:00+00:00,True,33,3,0,True,True,UTSA -2.5,1.8519
+401862811,UTSA,Tulane,total,2026-10-24T23:45:00+00:00,True,19,1,4,True,False,Over 54.5,1.7857
+401864527,North Dakota State,New Mexico,spread,2026-10-25T01:45:00+00:00,True,30,6,0,True,True,New Mexico -4.5,1.9608
+401864527,North Dakota State,New Mexico,total,2026-10-25T01:45:00+00:00,True,19,6,0,True,True,Over 40.5,1.8519
+401856837,Houston,Utah,spread,2026-10-25T02:00:00+00:00,True,31,31,0,True,True,Utah -6.5,1.9608
+401856837,Houston,Utah,total,2026-10-25T02:00:00+00:00,True,19,18,0,True,True,Over 57.5,1.9608
+401871071,Delaware,Western Kentucky,spread,2026-10-27T22:45:00+00:00,True,30,20,0,True,True,Western Kentucky -2.5,1.9608
+401871071,Delaware,Western Kentucky,total,2026-10-27T22:45:00+00:00,True,19,10,0,True,True,Over 55.5,1.9608
+401871072,Sam Houston,Missouri State,spread,2026-10-27T23:45:00+00:00,True,31,9,0,True,True,Missouri State -5.5,1.9608
+401871072,Sam Houston,Missouri State,total,2026-10-27T23:45:00+00:00,True,19,7,0,True,True,Over 51.5,1.9608
+401871058,Kennesaw State,Middle Tennessee,spread,2026-10-28T22:45:00+00:00,True,32,14,0,True,True,Kennesaw State -1.5,1.9231
+401871058,Kennesaw State,Middle Tennessee,total,2026-10-28T22:45:00+00:00,True,19,8,0,True,True,Over 49.5,1.9608
+401871057,Jacksonville State,New Mexico State,spread,2026-10-28T23:45:00+00:00,True,32,7,0,True,True,Jacksonville State -3.5,1.8519
+401871057,Jacksonville State,New Mexico State,total,2026-10-28T23:45:00+00:00,True,19,8,0,True,True,Over 50.5,1.9608
+401862812,Florida Atlantic,North Texas,spread,2026-10-29T23:15:00+00:00,True,33,32,0,True,True,North Texas -14.5,1.9608
+401862812,Florida Atlantic,North Texas,total,2026-10-29T23:15:00+00:00,True,19,18,0,True,True,Over 79.5,1.9231
+401869963,Troy,James Madison,spread,2026-10-29T23:15:00+00:00,True,27,17,0,True,True,James Madison -17.5,1.9608
+401869963,Troy,James Madison,total,2026-10-29T23:15:00+00:00,True,19,10,1,True,False,Over 51.5,1.9231
+401862813,Tulane,Charlotte,spread,2026-10-30T22:45:00+00:00,True,31,17,0,True,True,Tulane -7.5,1.9608
+401862813,Tulane,Charlotte,total,2026-10-30T22:45:00+00:00,True,19,13,0,True,True,Over 47.5,1.9608
+401856844,Baylor,UCF,spread,2026-10-30T23:15:00+00:00,True,37,12,0,True,True,Baylor -2.5,1.9608
+401856844,Baylor,UCF,total,2026-10-30T23:15:00+00:00,True,19,11,0,True,True,Over 49.5,1.9608
+401866451,Kent State,Sacramento State,spread,2026-10-31T02:15:00+00:00,True,32,16,1,True,False,Kent State -7.5,1.9231
+401866451,Kent State,Sacramento State,total,2026-10-31T02:15:00+00:00,True,19,13,0,True,True,Over 47.5,1.9231
+401856842,Arizona,Texas Tech,spread,2026-10-31T15:45:00+00:00,True,31,12,0,True,True,Texas Tech -3.5,1.9231
+401856842,Arizona,Texas Tech,total,2026-10-31T15:45:00+00:00,True,19,19,0,True,True,Over 54.5,1.9608
+401858277,California,NC State,spread,2026-10-31T15:45:00+00:00,True,33,8,0,True,True,NC State -9.5,1.9608
+401858277,California,NC State,total,2026-10-31T15:45:00+00:00,True,19,1,0,True,True,Over 56.5,1.9608
+401858278,SMU,Syracuse,spread,2026-10-31T15:45:00+00:00,True,31,17,0,True,True,SMU -7.5,1.9231
+401858278,SMU,Syracuse,total,2026-10-31T15:45:00+00:00,True,19,6,0,True,True,Over 58.5,1.9231
+401858279,Boston College,Duke,spread,2026-10-31T15:45:00+00:00,True,40,16,0,True,True,Duke -7.5,1.8868
+401858279,Boston College,Duke,total,2026-10-31T15:45:00+00:00,True,19,7,0,True,True,Over 49.5,1.9608
+401858502,Wisconsin,Iowa,spread,2026-10-31T15:55:00+00:00,True,36,17,0,True,True,Iowa -2.5,1.9231
+401858502,Wisconsin,Iowa,total,2026-10-31T15:55:00+00:00,True,19,4,0,True,True,Over 34.5,1.8182
+401858503,Illinois,Maryland,spread,2026-10-31T15:45:00+00:00,True,30,13,0,True,True,Illinois -2.5,1.8519
+401858503,Illinois,Maryland,total,2026-10-31T15:45:00+00:00,True,19,9,0,True,True,Over 53.5,1.9231
+401859185,Notre Dame,Navy,spread,2026-10-31T15:45:00+00:00,True,20,11,0,True,True,Notre Dame -30.5,1.8868
+401859185,Notre Dame,Navy,total,2026-10-31T15:45:00+00:00,True,19,10,0,True,True,Over 54.5,1.9608
+401862816,UAB,South Florida,spread,2026-10-31T15:45:00+00:00,True,31,8,0,True,True,South Florida -7.5,1.9231
+401862816,UAB,South Florida,total,2026-10-31T15:45:00+00:00,True,19,5,3,True,False,Over 44.5,1.8868
+401866452,Bowling Green,Western Michigan,spread,2026-10-31T15:45:00+00:00,True,31,9,0,True,True,Western Michigan -14.5,1.9231
+401866452,Bowling Green,Western Michigan,total,2026-10-31T15:45:00+00:00,True,19,2,0,True,True,Over 44.5,1.9608
+401858507,Michigan,Rutgers,spread,2026-10-31T16:15:00+00:00,True,31,17,0,True,True,Michigan -16.5,1.9608
+401858507,Michigan,Rutgers,total,2026-10-31T16:15:00+00:00,True,19,11,0,True,True,Over 47.5,1.9608
+401856735,Auburn,Ole Miss,spread,2026-10-31T16:30:00+00:00,True,32,12,0,True,True,Ole Miss -10.5,1.9231
+401856735,Auburn,Ole Miss,total,2026-10-31T16:30:00+00:00,True,19,10,1,True,False,Over 58.5,1.9231
+401871096,Marshall,Old Dominion,spread,2026-10-31T16:45:00+00:00,True,31,3,0,True,True,Marshall -2.5,1.8868
+401871096,Marshall,Old Dominion,total,2026-10-31T16:45:00+00:00,True,19,3,1,True,False,Over 45.5,1.9231
+401856846,Kansas State,Colorado,spread,2026-10-31T17:45:00+00:00,True,31,13,0,True,True,Colorado -3.5,1.9231
+401856846,Kansas State,Colorado,total,2026-10-31T17:45:00+00:00,True,19,6,0,True,True,Over 46.5,1.9608
+401869944,Coastal Carolina,Georgia State,spread,2026-10-31T17:45:00+00:00,True,36,9,0,True,True,Georgia State -3.5,1.9231
+401869944,Coastal Carolina,Georgia State,total,2026-10-31T17:45:00+00:00,True,19,2,0,True,True,Over 56.5,1.9231
+401861966,UConn,Air Force,spread,2026-10-31T18:45:00+00:00,True,31,7,0,True,True,Air Force -1.5,1.9231
+401861966,UConn,Air Force,total,2026-10-31T18:45:00+00:00,True,19,3,0,True,True,Over 52.5,1.9231
+401862815,Temple,East Carolina,spread,2026-10-31T18:45:00+00:00,True,29,2,1,True,False,East Carolina -4.5,1.8868
+401862815,Temple,East Carolina,total,2026-10-31T18:45:00+00:00,True,19,0,19,False,False,,
+401871097,Louisiana Tech,South Alabama,spread,2026-10-31T18:45:00+00:00,True,30,3,0,True,True,Louisiana Tech -6.5,1.9608
+401871097,Louisiana Tech,South Alabama,total,2026-10-31T18:45:00+00:00,True,19,2,0,True,True,Over 58.5,1.9231
+401858283,Stanford,Louisville,spread,2026-10-31T19:00:00+00:00,True,25,25,0,True,True,Louisville -21.5,1.9231
+401858283,Stanford,Louisville,total,2026-10-31T19:00:00+00:00,True,19,19,0,True,True,Over 60.5,1.9231
+401856734,Florida,Georgia,spread,2026-10-31T19:15:00+00:00,True,34,10,0,True,True,Georgia -11.5,1.9608
+401856734,Florida,Georgia,total,2026-10-31T19:15:00+00:00,True,19,5,1,True,False,Over 56.5,1.9608
+401856843,Arizona State,BYU,spread,2026-10-31T19:15:00+00:00,True,31,23,0,True,True,BYU -16.5,1.8868
+401856843,Arizona State,BYU,total,2026-10-31T19:15:00+00:00,True,19,11,0,True,True,Over 46.5,1.9231
+401856845,Kansas,TCU,spread,2026-10-31T19:15:00+00:00,True,30,8,3,True,False,TCU -6.5,1.9608
+401856845,Kansas,TCU,total,2026-10-31T19:15:00+00:00,True,19,6,2,True,False,Over 46.5,1.9231
+401858501,Minnesota,Indiana,spread,2026-10-31T19:15:00+00:00,True,27,15,1,True,False,Indiana -20.5,1.9231
+401858501,Minnesota,Indiana,total,2026-10-31T19:15:00+00:00,True,19,12,0,True,True,Over 41.5,1.8868
+401858505,Northwestern,Oregon,spread,2026-10-31T19:15:00+00:00,True,29,8,3,True,False,Oregon -4.5,1.9231
+401858505,Northwestern,Oregon,total,2026-10-31T19:15:00+00:00,True,19,7,3,True,False,Over 46.5,1.7857
+401860910,Colorado State,Utah State,spread,2026-10-31T19:15:00+00:00,True,33,10,0,True,True,Utah State -9.5,1.9608
+401860910,Colorado State,Utah State,total,2026-10-31T19:15:00+00:00,True,19,6,5,True,False,Over 62.5,1.7241
+401864531,UTEP,North Dakota State,spread,2026-10-31T19:15:00+00:00,True,24,22,0,True,True,North Dakota State -23.5,1.9231
+401864531,UTEP,North Dakota State,total,2026-10-31T19:15:00+00:00,True,19,19,0,True,True,Over 44.5,1.9231
+401871059,Florida International,Liberty,spread,2026-10-31T19:15:00+00:00,True,39,14,3,True,False,Liberty -13.5,1.9231
+401871059,Florida International,Liberty,total,2026-10-31T19:15:00+00:00,True,19,6,3,True,False,Over 46.5,1.8868
+401871095,Southern Miss,UL Monroe,spread,2026-10-31T19:15:00+00:00,True,31,3,5,True,False,Southern Miss -3.5,1.9231
+401871095,Southern Miss,UL Monroe,total,2026-10-31T19:15:00+00:00,True,19,3,6,True,False,Over 55.5,1.8182
+401856848,Utah,Cincinnati,spread,2026-10-31T19:30:00+00:00,True,37,20,1,True,False,Utah -7.5,1.9231
+401856848,Utah,Cincinnati,total,2026-10-31T19:30:00+00:00,True,19,17,0,True,True,Over 56.5,1.9231
+401858284,Virginia,Wake Forest,spread,2026-10-31T19:30:00+00:00,True,37,6,4,True,False,Wake Forest -11.5,1.8868
+401858284,Virginia,Wake Forest,total,2026-10-31T19:30:00+00:00,True,19,3,5,True,False,Over 48.5,1.9231
+401864529,New Mexico,San José State,spread,2026-10-31T19:45:00+00:00,True,31,8,0,True,True,New Mexico -14.5,1.9231
+401864529,New Mexico,San José State,total,2026-10-31T19:45:00+00:00,True,19,7,0,True,True,Over 42.5,1.9231
+401856736,South Carolina,Oklahoma,spread,2026-10-31T20:00:00+00:00,True,34,29,0,True,True,Oklahoma -3.5,1.9231
+401856736,South Carolina,Oklahoma,total,2026-10-31T20:00:00+00:00,True,19,19,0,True,True,Over 44.5,1.9608
+401858506,Purdue,Penn State,spread,2026-10-31T20:00:00+00:00,True,31,31,0,True,True,Penn State -10.5,1.9608
+401858506,Purdue,Penn State,total,2026-10-31T20:00:00+00:00,True,19,19,0,True,True,Over 56.5,1.9608
+401858508,Nevada,UCLA,spread,2026-10-31T20:00:00+00:00,True,23,23,0,True,True,UCLA -21.5,1.9608
+401858508,Nevada,UCLA,total,2026-10-31T20:00:00+00:00,True,19,19,0,True,True,Over 43.5,1.9608
+401869846,App State,Georgia Southern,spread,2026-10-31T22:15:00+00:00,True,31,11,4,True,False,Georgia Southern -6.5,1.9231
+401869846,App State,Georgia Southern,total,2026-10-31T22:15:00+00:00,True,19,2,6,True,False,Over 53.5,1.8182
+401856847,Oklahoma State,Iowa State,spread,2026-10-31T22:45:00+00:00,True,31,8,0,True,True,Oklahoma State -9.5,1.9231
+401856847,Oklahoma State,Iowa State,total,2026-10-31T22:45:00+00:00,True,19,9,0,True,True,Over 58.5,1.9608
+401858280,Clemson,Florida State,spread,2026-10-31T22:45:00+00:00,True,32,29,0,True,True,Florida State -5.5,1.9231
+401858280,Clemson,Florida State,total,2026-10-31T22:45:00+00:00,True,19,19,0,True,True,Over 50.5,1.9608
+401860909,Washington State,San Diego State,spread,2026-10-31T22:45:00+00:00,True,29,11,0,True,True,San Diego State -2.5,1.9231
+401860909,Washington State,San Diego State,total,2026-10-31T22:45:00+00:00,True,19,3,0,True,True,Over 47.5,1.9231
+401856737,Mississippi State,Texas,spread,2026-10-31T23:15:00+00:00,True,25,11,0,True,True,Texas -20.5,1.9608
+401856737,Mississippi State,Texas,total,2026-10-31T23:15:00+00:00,True,19,11,2,True,False,Over 49.5,1.9231
+401858281,Georgia Tech,Pittsburgh,spread,2026-10-31T23:15:00+00:00,True,33,17,0,True,True,Pittsburgh -9.5,1.9608
+401858281,Georgia Tech,Pittsburgh,total,2026-10-31T23:15:00+00:00,True,19,11,1,True,False,Over 54.5,1.9231
+401858282,Miami,North Carolina,spread,2026-10-31T23:15:00+00:00,True,27,15,0,True,True,Miami -13.5,1.9608
+401858282,Miami,North Carolina,total,2026-10-31T23:15:00+00:00,True,19,14,0,True,True,Over 51.5,1.9231
+401858509,Ohio State,USC,spread,2026-10-31T23:15:00+00:00,True,34,20,0,True,True,Ohio State -6.5,1.9608
+401858509,Ohio State,USC,total,2026-10-31T23:15:00+00:00,True,19,17,1,True,False,Over 50.5,1.9231
+401856733,Missouri,Arkansas,spread,2026-10-31T23:30:00+00:00,True,31,9,0,True,True,Missouri -10.5,1.9608
+401856733,Missouri,Arkansas,total,2026-10-31T23:30:00+00:00,True,19,6,0,True,True,Over 48.5,1.9231
+401858504,Washington,Nebraska,spread,2026-10-31T23:45:00+00:00,True,31,16,0,True,True,Nebraska -7.5,1.9608
+401858504,Washington,Nebraska,total,2026-10-31T23:45:00+00:00,True,19,2,0,True,True,Over 50.5,1.9608
+401862814,Army,Memphis,spread,2026-10-31T23:45:00+00:00,True,31,6,0,True,True,Memphis -6.5,1.9608
+401862814,Army,Memphis,total,2026-10-31T23:45:00+00:00,True,19,5,0,True,True,Over 59.5,1.9608
+401860908,Texas State,Boise State,spread,2026-11-01T01:45:00+00:00,True,35,10,0,True,True,Boise State -10.5,1.9231
+401860908,Texas State,Boise State,total,2026-11-01T01:45:00+00:00,True,19,13,0,True,True,Over 64.5,1.9608
+401864530,Northern Illinois,UNLV,spread,2026-11-01T02:15:00+00:00,True,24,7,6,True,False,UNLV -21.5,1.9608
+401864530,Northern Illinois,UNLV,total,2026-11-01T02:15:00+00:00,True,19,5,0,True,True,Over 56.5,1.9608
+401860924,Oregon State,Fresno State,spread,2026-11-01T02:45:00+00:00,True,36,17,0,True,True,Oregon State -6.5,1.9608
+401860924,Oregon State,Fresno State,total,2026-11-01T02:45:00+00:00,True,19,10,0,True,True,Over 56.5,1.9608
+401866453,Ohio,Akron,spread,2026-11-03T23:45:00+00:00,True,31,29,0,True,True,Ohio -11.5,1.9231
+401866453,Ohio,Akron,total,2026-11-03T23:45:00+00:00,True,19,10,0,True,True,Over 52.5,1.9231
+401866454,Buffalo,Miami (OH),spread,2026-11-04T00:45:00+00:00,True,31,18,0,True,True,Miami (OH) -6.5,1.9231
+401866454,Buffalo,Miami (OH),total,2026-11-04T00:45:00+00:00,True,19,11,0,True,True,Over 44.5,1.8868
+401866455,Ball State,Massachusetts,spread,2026-11-04T23:45:00+00:00,True,29,10,0,True,True,Massachusetts -2.5,1.9608
+401866455,Ball State,Massachusetts,total,2026-11-04T23:45:00+00:00,True,19,6,0,True,True,Over 48.5,1.9231
+401866457,Toledo,Sacramento State,spread,2026-11-04T23:45:00+00:00,True,24,10,0,True,True,Toledo -24.5,1.9608
+401866457,Toledo,Sacramento State,total,2026-11-04T23:45:00+00:00,True,19,4,0,True,True,Over 52.5,1.9608
+401866456,Central Michigan,Eastern Michigan,spread,2026-11-05T00:15:00+00:00,True,35,8,4,True,False,Central Michigan -2.5,1.8868
+401866456,Central Michigan,Eastern Michigan,total,2026-11-05T00:15:00+00:00,True,19,3,0,True,True,Over 44.5,1.9608
+401862817,UTSA,Florida Atlantic,spread,2026-11-06T00:15:00+00:00,True,40,7,2,True,False,UTSA -7.5,1.8519
+401862817,UTSA,Florida Atlantic,total,2026-11-06T00:15:00+00:00,True,19,6,2,True,False,Over 72.5,1.9231
+401869964,James Madison,Southern Miss,spread,2026-11-06T00:45:00+00:00,True,33,8,0,True,True,James Madison -13.5,1.9608
+401869964,James Madison,Southern Miss,total,2026-11-06T00:45:00+00:00,True,19,8,1,True,False,Over 57.5,1.8868
+401858288,Virginia Tech,SMU,spread,2026-11-06T23:45:00+00:00,True,33,19,0,True,True,SMU -5.5,1.9231
+401858288,Virginia Tech,SMU,total,2026-11-06T23:45:00+00:00,True,19,13,0,True,True,Over 56.5,1.9608
+401862818,South Florida,East Carolina,spread,2026-11-07T00:15:00+00:00,True,26,26,0,True,True,East Carolina -1.5,1.9231
+401862818,South Florida,East Carolina,total,2026-11-07T00:15:00+00:00,True,19,19,0,True,True,Over 40.5,1.8519
+401858510,Nebraska,Illinois,spread,2026-11-07T00:45:00+00:00,True,33,21,0,True,True,Nebraska -4.5,1.9608
+401858510,Nebraska,Illinois,total,2026-11-07T00:45:00+00:00,True,19,15,0,True,True,Over 52.5,1.9608
+401864533,New Mexico,Nevada,spread,2026-11-07T01:45:00+00:00,True,34,13,0,True,True,New Mexico -9.5,1.8868
+401864533,New Mexico,Nevada,total,2026-11-07T01:45:00+00:00,True,19,9,0,True,True,Over 38.5,1.9608
+401856855,TCU,Arizona,spread,2026-11-07T03:00:00+00:00,True,32,32,0,True,True,Arizona -5.5,1.9231
+401856855,TCU,Arizona,total,2026-11-07T03:00:00+00:00,True,19,19,0,True,True,Over 46.5,1.9231
+401856743,Texas,Missouri,spread,2026-11-07T16:45:00+00:00,True,29,16,0,True,True,Texas -2.5,1.9608
+401856743,Texas,Missouri,total,2026-11-07T16:45:00+00:00,True,19,12,0,True,True,Over 43.5,1.7857
+401856849,BYU,Utah,spread,2026-11-07T16:45:00+00:00,True,31,23,0,True,True,Utah -4.5,1.9608
+401856849,BYU,Utah,total,2026-11-07T16:45:00+00:00,True,19,11,0,True,True,Over 50.5,1.9608
+401856853,Iowa State,Baylor,spread,2026-11-07T16:45:00+00:00,True,31,10,0,True,True,Baylor -9.5,1.9231
+401856853,Iowa State,Baylor,total,2026-11-07T16:45:00+00:00,True,19,5,0,True,True,Over 50.5,1.8868
+401858285,Clemson,Syracuse,spread,2026-11-07T16:45:00+00:00,True,29,14,0,True,True,Clemson -1.5,1.9608
+401858285,Clemson,Syracuse,total,2026-11-07T16:45:00+00:00,True,19,8,0,True,True,Over 50.5,1.9608
+401858289,Florida State,Boston College,spread,2026-11-07T16:45:00+00:00,True,31,14,0,True,True,Florida State -5.5,1.9608
+401858289,Florida State,Boston College,total,2026-11-07T16:45:00+00:00,True,19,1,0,True,True,Over 53.5,1.9608
+401858292,North Carolina,UConn,spread,2026-11-07T16:45:00+00:00,True,31,10,0,True,True,North Carolina -7.5,1.9231
+401858292,North Carolina,UConn,total,2026-11-07T16:45:00+00:00,True,19,7,0,True,True,Over 55.5,1.9608
+401858512,UCLA,Minnesota,spread,2026-11-07T16:45:00+00:00,True,31,15,0,True,True,UCLA -3.5,1.9608
+401858512,UCLA,Minnesota,total,2026-11-07T16:45:00+00:00,True,19,9,0,True,True,Over 38.5,1.9608
+401862822,Tulsa,Tulane,spread,2026-11-07T16:45:00+00:00,True,41,8,0,True,True,Tulsa -2.5,1.8519
+401862822,Tulsa,Tulane,total,2026-11-07T16:45:00+00:00,True,19,11,0,True,True,Over 50.5,1.9608
+401858286,Duke,NC State,spread,2026-11-07T17:15:00+00:00,True,36,27,2,True,False,Duke -4.5,1.9231
+401858286,Duke,NC State,total,2026-11-07T17:15:00+00:00,True,19,18,0,True,True,Over 53.5,1.9608
+401858515,Maryland,Purdue,spread,2026-11-07T17:15:00+00:00,True,31,31,0,True,True,Purdue -5.5,1.9608
+401858515,Maryland,Purdue,total,2026-11-07T17:15:00+00:00,True,19,19,0,True,True,Over 56.5,1.9231
+401856738,Arkansas,Auburn,spread,2026-11-07T17:30:00+00:00,True,31,27,2,True,False,Auburn -10.5,1.9608
+401856738,Arkansas,Auburn,total,2026-11-07T17:30:00+00:00,True,19,19,0,True,True,Over 53.5,1.9231
+401856854,Oklahoma State,Kansas State,spread,2026-11-07T17:45:00+00:00,True,39,13,1,True,False,Oklahoma State -6.5,1.8519
+401856854,Oklahoma State,Kansas State,total,2026-11-07T17:45:00+00:00,True,19,9,1,True,False,Over 63.5,1.9231
+401869945,Old Dominion,Coastal Carolina,spread,2026-11-07T17:45:00+00:00,True,33,13,0,True,True,Coastal Carolina -6.5,1.9231
+401869945,Old Dominion,Coastal Carolina,total,2026-11-07T17:45:00+00:00,True,19,13,0,True,True,Over 43.5,1.9231
+401869927,Georgia State,App State,spread,2026-11-07T19:15:00+00:00,True,31,10,4,True,False,App State -6.5,1.9231
+401869927,Georgia State,App State,total,2026-11-07T19:15:00+00:00,True,19,0,19,False,False,,
+401856744,Texas A&M,South Carolina,spread,2026-11-07T19:45:00+00:00,True,29,13,0,True,True,South Carolina -6.5,1.8868
+401856744,Texas A&M,South Carolina,total,2026-11-07T19:45:00+00:00,True,19,8,0,True,True,Over 52.5,1.9608
+401869936,UL Monroe,Arkansas State,spread,2026-11-07T19:45:00+00:00,True,31,7,0,True,True,Arkansas State -14.5,1.9231
+401869936,UL Monroe,Arkansas State,total,2026-11-07T19:45:00+00:00,True,19,3,0,True,True,Over 53.5,1.9231
+401871073,Delaware,Kennesaw State,spread,2026-11-07T19:45:00+00:00,True,29,23,0,True,True,Delaware -1.5,1.9231
+401871073,Delaware,Kennesaw State,total,2026-11-07T19:45:00+00:00,True,19,17,0,True,True,Over 55.5,1.8519
+401856740,Alabama,LSU,spread,2026-11-07T20:15:00+00:00,True,31,25,0,True,True,LSU -5.5,1.9231
+401856740,Alabama,LSU,total,2026-11-07T20:15:00+00:00,True,19,16,0,True,True,Over 53.5,1.9231
+401856851,Cincinnati,Houston,spread,2026-11-07T20:15:00+00:00,True,32,12,3,True,False,Houston -9.5,1.9231
+401856851,Cincinnati,Houston,total,2026-11-07T20:15:00+00:00,True,19,8,0,True,True,Over 60.5,1.9231
+401858290,Merrimack,Wake Forest,spread,2026-11-07T20:15:00+00:00,True,19,9,1,True,False,Wake Forest -45.5,1.8868
+401858290,Merrimack,Wake Forest,total,2026-11-07T20:15:00+00:00,True,19,11,0,True,True,Over 55.5,1.8868
+401858514,Oregon,Ohio State,spread,2026-11-07T20:15:00+00:00,True,37,16,1,True,False,Ohio State -7.5,1.9608
+401858514,Oregon,Ohio State,total,2026-11-07T20:15:00+00:00,True,19,14,0,True,True,Over 44.5,1.9231
+401858516,Penn State,Washington,spread,2026-11-07T20:15:00+00:00,True,34,15,1,True,False,Washington -2.5,1.9608
+401858516,Penn State,Washington,total,2026-11-07T20:15:00+00:00,True,19,8,2,True,False,Over 46.5,1.9231
+401862819,Charlotte,UAB,spread,2026-11-07T20:15:00+00:00,True,31,23,0,True,True,UAB -7.5,1.9608
+401862819,Charlotte,UAB,total,2026-11-07T20:15:00+00:00,True,19,17,0,True,True,Over 46.5,1.8868
+401862820,Temple,Navy,spread,2026-11-07T20:15:00+00:00,True,35,31,0,True,True,Navy -7.5,1.9231
+401862820,Temple,Navy,total,2026-11-07T20:15:00+00:00,True,19,19,0,True,True,Over 55.5,1.9608
+401869951,Marshall,Georgia Southern,spread,2026-11-07T20:15:00+00:00,True,36,8,5,True,False,Georgia Southern -7.5,1.8868
+401869951,Marshall,Georgia Southern,total,2026-11-07T20:15:00+00:00,True,19,14,1,True,False,Over 54.5,1.9608
+401871076,Western Kentucky,Middle Tennessee,spread,2026-11-07T20:15:00+00:00,True,27,16,3,True,False,Western Kentucky -2.5,1.9608
+401871076,Western Kentucky,Middle Tennessee,total,2026-11-07T20:15:00+00:00,True,19,14,2,True,False,Over 52.5,1.9608
+401856850,UCF,Kansas,spread,2026-11-07T20:30:00+00:00,True,30,9,0,True,True,Kansas -5.5,1.9231
+401856850,UCF,Kansas,total,2026-11-07T20:30:00+00:00,True,19,7,3,True,False,Over 48.5,1.9608
+401862821,Rice,North Texas,spread,2026-11-07T20:45:00+00:00,True,27,11,0,True,True,North Texas -14.5,1.9608
+401862821,Rice,North Texas,total,2026-11-07T20:45:00+00:00,True,19,13,0,True,True,Over 65.5,1.9608
+401864534,Northern Illinois,San José State,spread,2026-11-07T20:45:00+00:00,True,31,2,12,True,False,San José State -3.5,1.3889
+401864534,Northern Illinois,San José State,total,2026-11-07T20:45:00+00:00,True,19,5,0,True,True,Over 52.5,1.9608
+401871074,Missouri State,Florida International,spread,2026-11-07T20:45:00+00:00,True,29,2,5,True,False,Florida International -7.5,1.6393
+401871074,Missouri State,Florida International,total,2026-11-07T20:45:00+00:00,True,19,0,19,False,False,,
+401871098,Louisiana Tech,Troy,spread,2026-11-07T20:45:00+00:00,True,31,6,0,True,True,Louisiana Tech -6.5,1.8519
+401871098,Louisiana Tech,Troy,total,2026-11-07T20:45:00+00:00,True,19,1,0,True,True,Over 48.5,1.9608
+401856742,Vanderbilt,Mississippi State,spread,2026-11-07T21:00:00+00:00,True,32,29,0,True,True,Mississippi State -2.5,1.8868
+401856742,Vanderbilt,Mississippi State,total,2026-11-07T21:00:00+00:00,True,19,19,0,True,True,Over 48.5,1.9608
+401858517,Rutgers,Wisconsin,spread,2026-11-07T21:00:00+00:00,True,27,27,0,True,True,Wisconsin -20.5,1.8519
+401858517,Rutgers,Wisconsin,total,2026-11-07T21:00:00+00:00,True,19,19,0,True,True,Over 45.5,1.9231
+401869968,South Alabama,Louisiana,spread,2026-11-07T21:45:00+00:00,True,30,5,1,True,False,Louisiana -7.5,1.8519
+401869968,South Alabama,Louisiana,total,2026-11-07T21:45:00+00:00,True,19,0,19,False,False,,
+401860911,Boise State,Colorado State,spread,2026-11-07T22:45:00+00:00,True,27,27,0,True,True,Boise State -14.5,1.9231
+401860911,Boise State,Colorado State,total,2026-11-07T22:45:00+00:00,True,19,17,0,True,True,Over 69.5,1.9608
+401856745,Kentucky,Tennessee,spread,2026-11-07T23:00:00+00:00,True,31,29,0,True,True,Tennessee -6.5,1.9231
+401856745,Kentucky,Tennessee,total,2026-11-07T23:00:00+00:00,True,19,19,0,True,True,Over 48.5,1.9231
+401871075,Sam Houston,Jacksonville State,spread,2026-11-07T23:45:00+00:00,True,33,6,2,True,False,Jacksonville State -17.5,1.8182
+401871075,Sam Houston,Jacksonville State,total,2026-11-07T23:45:00+00:00,True,19,4,3,True,False,Over 48.5,1.7241
+401856741,Georgia,Ole Miss,spread,2026-11-08T00:15:00+00:00,True,37,19,1,True,False,Georgia -3.5,1.9608
+401856741,Georgia,Ole Miss,total,2026-11-08T00:15:00+00:00,True,19,9,3,True,False,Over 56.5,1.9608
+401856852,Colorado,Arizona State,spread,2026-11-08T00:15:00+00:00,True,32,21,2,True,False,Arizona State -3.5,1.8519
+401856852,Colorado,Arizona State,total,2026-11-08T00:15:00+00:00,True,19,14,2,True,False,Over 47.5,1.7241
+401858287,Louisville,Georgia Tech,spread,2026-11-08T00:15:00+00:00,True,34,9,3,True,False,Louisville -14.5,1.9608
+401858287,Louisville,Georgia Tech,total,2026-11-08T00:15:00+00:00,True,19,1,4,True,False,Over 61.5,1.9608
+401858291,Miami,Notre Dame,spread,2026-11-08T00:15:00+00:00,True,33,17,0,True,True,Notre Dame -7.5,1.8868
+401858291,Miami,Notre Dame,total,2026-11-08T00:15:00+00:00,True,19,6,2,True,False,Over 54.5,1.9608
+401858511,Michigan State,Michigan,spread,2026-11-08T00:15:00+00:00,True,33,27,1,True,False,Michigan -14.5,1.9608
+401858511,Michigan State,Michigan,total,2026-11-08T00:15:00+00:00,True,19,8,0,True,True,Over 39.5,1.9608
+401858513,Iowa,Northwestern,spread,2026-11-08T00:15:00+00:00,True,33,15,1,True,False,Iowa -2.5,1.8519
+401858513,Iowa,Northwestern,total,2026-11-08T00:15:00+00:00,True,19,5,0,True,True,Over 42.5,1.9608
+401862823,Air Force,Army,spread,2026-11-08T00:15:00+00:00,True,29,29,0,True,True,Army -3.5,1.9608
+401862823,Air Force,Army,total,2026-11-08T00:15:00+00:00,True,19,19,0,True,True,Over 43.5,1.9608
+401856739,Oklahoma,Florida,spread,2026-11-08T00:30:00+00:00,True,29,12,0,True,True,Florida -4.5,1.9231
+401856739,Oklahoma,Florida,total,2026-11-08T00:30:00+00:00,True,19,3,0,True,True,Over 46.5,1.9608
+401870795,Liberty,New Mexico State,spread,2026-11-08T00:45:00+00:00,True,31,29,0,True,True,Liberty -14.5,1.8868
+401870795,Liberty,New Mexico State,total,2026-11-08T00:45:00+00:00,True,19,13,0,True,True,Over 46.5,1.9231
+401856856,West Virginia,Texas Tech,spread,2026-11-08T02:15:00+00:00,True,32,27,0,True,True,Texas Tech -15.5,1.9608
+401856856,West Virginia,Texas Tech,total,2026-11-08T02:15:00+00:00,True,19,14,1,True,False,Over 69.5,1.8868
+401860913,Fresno State,Utah State,spread,2026-11-08T02:15:00+00:00,True,32,13,1,True,False,Utah State -1.5,1.8868
+401860913,Fresno State,Utah State,total,2026-11-08T02:15:00+00:00,True,19,3,6,True,False,Over 45.5,1.9608
+401864532,Hawai'i,UTEP,spread,2026-11-08T02:15:00+00:00,True,31,7,5,True,False,Hawai'i -6.5,1.8519
+401864532,Hawai'i,UTEP,total,2026-11-08T02:15:00+00:00,True,19,4,2,True,False,Over 48.5,1.9608
+401860912,Texas State,Oregon State,spread,2026-11-08T03:15:00+00:00,True,41,14,3,True,False,Oregon State -5.5,1.9231
+401860912,Texas State,Oregon State,total,2026-11-08T03:15:00+00:00,True,19,11,1,True,False,Over 70.5,1.8182
+401864535,Wyoming,UNLV,spread,2026-11-08T03:15:00+00:00,True,36,22,3,True,False,UNLV -2.5,1.8519
+401864535,Wyoming,UNLV,total,2026-11-08T03:15:00+00:00,True,19,10,2,True,False,Over 52.5,1.8519
+401866458,Western Michigan,Akron,spread,2026-11-10T23:45:00+00:00,True,32,14,0,True,True,Western Michigan -14.5,1.9608
+401866458,Western Michigan,Akron,total,2026-11-10T23:45:00+00:00,True,19,14,0,True,True,Over 50.5,1.8868
+401866459,Kent State,Bowling Green,spread,2026-11-10T23:45:00+00:00,True,30,21,0,True,True,Bowling Green -3.5,1.9231
+401866459,Kent State,Bowling Green,total,2026-11-10T23:45:00+00:00,True,19,9,0,True,True,Over 40.5,1.7857
+401866460,Ohio,Miami (OH),spread,2026-11-11T00:45:00+00:00,True,30,24,0,True,True,Ohio -1.5,1.8868
+401866460,Ohio,Miami (OH),total,2026-11-11T00:45:00+00:00,True,19,12,0,True,True,Over 47.5,1.9608
+401866461,Buffalo,Ball State,spread,2026-11-12T00:15:00+00:00,True,29,19,0,True,True,Buffalo -1.5,1.8868
+401866461,Buffalo,Ball State,total,2026-11-12T00:15:00+00:00,True,19,11,1,True,False,Over 53.5,1.9608
+401866462,Sacramento State,Central Michigan,spread,2026-11-12T00:15:00+00:00,True,31,19,1,True,False,Central Michigan -17.5,1.8868
+401866462,Sacramento State,Central Michigan,total,2026-11-12T00:15:00+00:00,True,19,6,3,True,False,Over 42.5,1.9608
+401866463,Massachusetts,Toledo,spread,2026-11-12T00:15:00+00:00,True,35,17,0,True,True,Toledo -13.5,1.8868
+401866463,Massachusetts,Toledo,total,2026-11-12T00:15:00+00:00,True,19,5,2,True,False,Over 51.5,1.9231
+401862824,Memphis,South Florida,spread,2026-11-13T00:45:00+00:00,True,34,25,0,True,True,Memphis -4.5,1.9608
+401862824,Memphis,South Florida,total,2026-11-13T00:45:00+00:00,True,19,8,0,True,True,Over 50.5,1.9231
+401869969,Louisiana,UL Monroe,spread,2026-11-13T01:45:00+00:00,True,31,9,0,True,True,Louisiana -9.5,1.9231
+401869969,Louisiana,UL Monroe,total,2026-11-13T01:45:00+00:00,True,19,9,0,True,True,Over 47.5,1.9608
+401858293,Florida State,Pittsburgh,spread,2026-11-13T23:45:00+00:00,True,29,25,0,True,True,Pittsburgh -2.5,1.8868
+401858293,Florida State,Pittsburgh,total,2026-11-13T23:45:00+00:00,True,19,13,0,True,True,Over 51.5,1.9231
+401858526,Illinois,UCLA,spread,2026-11-14T01:45:00+00:00,True,32,16,0,True,True,UCLA -10.5,1.8868
+401858526,Illinois,UCLA,total,2026-11-14T01:45:00+00:00,True,19,9,0,True,True,Over 48.5,1.9231
+401856860,Houston,Colorado,spread,2026-11-14T03:00:00+00:00,True,33,31,0,True,True,Houston -7.5,1.9608
+401856860,Houston,Colorado,total,2026-11-14T03:00:00+00:00,True,19,19,0,True,True,Over 51.5,1.8519
+401856859,Cincinnati,Iowa State,spread,2026-11-14T16:45:00+00:00,True,34,24,0,True,True,Iowa State -2.5,1.9608
+401856859,Cincinnati,Iowa State,total,2026-11-14T16:45:00+00:00,True,19,14,0,True,True,Over 56.5,1.8519
+401858296,Duke,Miami,spread,2026-11-14T16:45:00+00:00,True,32,23,0,True,True,Miami -13.5,1.8868
+401858296,Duke,Miami,total,2026-11-14T16:45:00+00:00,True,19,16,0,True,True,Over 55.5,1.9608
+401858300,Syracuse,NC State,spread,2026-11-14T16:45:00+00:00,True,31,8,0,True,True,Syracuse -2.5,1.9231
+401858300,Syracuse,NC State,total,2026-11-14T16:45:00+00:00,True,19,9,0,True,True,Over 54.5,1.9231
+401858301,Wake Forest,SMU,spread,2026-11-14T16:45:00+00:00,True,42,21,0,True,True,SMU -2.5,1.9608
+401858301,Wake Forest,SMU,total,2026-11-14T16:45:00+00:00,True,19,13,0,True,True,Over 59.5,1.9231
+401858520,Wisconsin,Maryland,spread,2026-11-14T16:45:00+00:00,True,31,19,0,True,True,Wisconsin -7.5,1.9231
+401858520,Wisconsin,Maryland,total,2026-11-14T16:45:00+00:00,True,19,8,0,True,True,Over 41.5,1.8868
+401858522,Northwestern,Ohio State,spread,2026-11-14T16:45:00+00:00,True,31,23,0,True,True,Ohio State -14.5,1.9231
+401858522,Northwestern,Ohio State,total,2026-11-14T16:45:00+00:00,True,19,7,0,True,True,Over 45.5,1.9608
+401861967,James Madison,UConn,spread,2026-11-14T16:45:00+00:00,True,32,19,0,True,True,James Madison -4.5,1.9608
+401861967,James Madison,UConn,total,2026-11-14T16:45:00+00:00,True,19,6,0,True,True,Over 55.5,1.9608
+401858297,Georgia Tech,Clemson,spread,2026-11-14T17:15:00+00:00,True,34,5,3,True,False,Clemson -16.5,1.9231
+401858297,Georgia Tech,Clemson,total,2026-11-14T17:15:00+00:00,True,19,7,3,True,False,Over 48.5,1.9231
+401858525,Nebraska,Rutgers,spread,2026-11-14T17:15:00+00:00,True,35,6,1,True,False,Nebraska -16.5,1.9231
+401858525,Nebraska,Rutgers,total,2026-11-14T17:15:00+00:00,True,19,3,3,True,False,Over 51.5,1.9608
+401856889,Alabama,Vanderbilt,spread,2026-11-14T17:30:00+00:00,True,26,23,0,True,True,Alabama -14.5,1.9608
+401856889,Alabama,Vanderbilt,total,2026-11-14T17:30:00+00:00,True,19,11,0,True,True,Over 46.5,1.8182
+401862825,East Carolina,Charlotte,spread,2026-11-14T17:45:00+00:00,True,31,11,0,True,True,East Carolina -10.5,1.9608
+401862825,East Carolina,Charlotte,total,2026-11-14T17:45:00+00:00,True,19,15,0,True,True,Over 45.5,1.9231
+401862829,UAB,Temple,spread,2026-11-14T17:45:00+00:00,True,31,4,1,True,False,Temple -1.5,1.9231
+401862829,UAB,Temple,total,2026-11-14T17:45:00+00:00,True,19,3,2,True,False,Over 50.5,1.7857
+401869937,Arkansas State,Coastal Carolina,spread,2026-11-14T17:45:00+00:00,True,26,6,0,True,True,Coastal Carolina -1.5,1.9231
+401869937,Arkansas State,Coastal Carolina,total,2026-11-14T17:45:00+00:00,True,19,6,0,True,True,Over 54.5,1.9608
+401856862,Kansas State,TCU,spread,2026-11-14T18:45:00+00:00,True,32,9,0,True,True,TCU -14.5,1.8868
+401856862,Kansas State,TCU,total,2026-11-14T18:45:00+00:00,True,19,4,0,True,True,Over 44.5,1.9608
+401870769,Kennesaw State,Sam Houston,spread,2026-11-14T18:45:00+00:00,True,32,12,0,True,True,Kennesaw State -7.5,1.9608
+401870769,Kennesaw State,Sam Houston,total,2026-11-14T18:45:00+00:00,True,19,4,2,True,False,Over 43.5,1.8868
+401856888,Tennessee,Texas A&M,spread,2026-11-14T19:45:00+00:00,True,30,22,0,True,True,Tennessee -1.5,1.9231
+401856888,Tennessee,Texas A&M,total,2026-11-14T19:45:00+00:00,True,19,8,0,True,True,Over 44.5,1.9231
+401870796,New Mexico State,Missouri State,spread,2026-11-14T19:45:00+00:00,True,26,7,0,True,True,Missouri State -1.5,1.8868
+401870796,New Mexico State,Missouri State,total,2026-11-14T19:45:00+00:00,True,19,6,0,True,True,Over 49.5,1.9608
+401871060,Florida International,Delaware,spread,2026-11-14T19:45:00+00:00,True,31,10,1,True,False,Delaware -4.5,1.8868
+401871060,Florida International,Delaware,total,2026-11-14T19:45:00+00:00,True,19,7,0,True,True,Over 54.5,1.9231
+401856861,Kansas,West Virginia,spread,2026-11-14T20:15:00+00:00,True,35,11,2,True,False,West Virginia -2.5,1.9608
+401856861,Kansas,West Virginia,total,2026-11-14T20:15:00+00:00,True,19,10,0,True,True,Over 68.5,1.9608
+401856883,Missouri,Georgia,spread,2026-11-14T20:15:00+00:00,True,37,29,0,True,True,Georgia -16.5,1.9231
+401856883,Missouri,Georgia,total,2026-11-14T20:15:00+00:00,True,19,16,2,True,False,Over 48.5,1.9231
+401858294,Boston College,Notre Dame,spread,2026-11-14T20:15:00+00:00,True,21,9,0,True,True,Notre Dame -30.5,1.8519
+401858294,Boston College,Notre Dame,total,2026-11-14T20:15:00+00:00,True,19,5,2,True,False,Over 51.5,1.9231
+401858295,California,Virginia,spread,2026-11-14T20:15:00+00:00,True,31,11,0,True,True,Virginia -11.5,1.9608
+401858295,California,Virginia,total,2026-11-14T20:15:00+00:00,True,19,5,1,True,False,Over 46.5,1.9608
+401858518,USC,Indiana,spread,2026-11-14T20:15:00+00:00,True,31,17,2,True,False,Indiana -9.5,1.9231
+401858518,USC,Indiana,total,2026-11-14T20:15:00+00:00,True,19,5,5,True,False,Over 51.5,1.9608
+401858523,Michigan,Oregon,spread,2026-11-14T20:15:00+00:00,True,33,15,0,True,True,Oregon -9.5,1.9608
+401858523,Michigan,Oregon,total,2026-11-14T20:15:00+00:00,True,19,3,4,True,False,Over 39.5,1.9231
+401864536,Nevada,Northern Illinois,spread,2026-11-14T20:15:00+00:00,True,35,13,4,True,False,Nevada -6.5,1.9608
+401864536,Nevada,Northern Illinois,total,2026-11-14T20:15:00+00:00,True,19,8,1,True,False,Over 47.5,1.8868
+401869952,Georgia Southern,Georgia State,spread,2026-11-14T20:15:00+00:00,True,29,7,11,True,False,Georgia Southern -10.5,1.5385
+401869952,Georgia Southern,Georgia State,total,2026-11-14T20:15:00+00:00,True,19,5,5,True,False,Over 55.5,1.9231
+401870752,Jacksonville State,Western Kentucky,spread,2026-11-14T20:15:00+00:00,True,31,10,1,True,False,Jacksonville State -7.5,1.9231
+401870752,Jacksonville State,Western Kentucky,total,2026-11-14T20:15:00+00:00,True,19,5,0,True,True,Over 52.5,1.9608
+401871061,Middle Tennessee,Liberty,spread,2026-11-14T20:15:00+00:00,True,25,12,0,True,True,Liberty -21.5,1.9608
+401871061,Middle Tennessee,Liberty,total,2026-11-14T20:15:00+00:00,True,19,5,1,True,False,Over 53.5,1.9608
+401860916,Fresno State,Texas State,spread,2026-11-14T20:45:00+00:00,True,31,14,0,True,True,Texas State -10.5,1.9608
+401860916,Fresno State,Texas State,total,2026-11-14T20:45:00+00:00,True,19,12,0,True,True,Over 60.5,1.9608
+401856886,Auburn,Mississippi State,spread,2026-11-14T21:00:00+00:00,True,37,29,0,True,True,Auburn -2.5,1.8519
+401856886,Auburn,Mississippi State,total,2026-11-14T21:00:00+00:00,True,19,19,0,True,True,Over 51.5,1.9608
+401862828,Tulane,Rice,spread,2026-11-14T21:15:00+00:00,True,27,11,0,True,True,Rice -3.5,1.9231
+401862828,Tulane,Rice,total,2026-11-14T21:15:00+00:00,True,19,4,4,True,False,Over 49.5,1.9608
+401871099,Southern Miss,Louisiana Tech,spread,2026-11-14T21:45:00+00:00,True,32,4,1,True,False,Louisiana Tech -16.5,1.8519
+401871099,Southern Miss,Louisiana Tech,total,2026-11-14T21:45:00+00:00,True,19,1,0,True,True,Over 55.5,1.9231
+401856857,Arizona State,UCF,spread,2026-11-14T22:15:00+00:00,True,31,25,0,True,True,UCF -3.5,1.9608
+401856857,Arizona State,UCF,total,2026-11-14T22:15:00+00:00,True,19,10,1,True,False,Over 46.5,1.8868
+401858521,Washington,Michigan State,spread,2026-11-14T22:15:00+00:00,True,29,22,1,True,False,Washington -2.5,1.8868
+401858521,Washington,Michigan State,total,2026-11-14T22:15:00+00:00,True,19,10,1,True,False,Over 43.5,1.9231
+401860914,Oregon State,Boise State,spread,2026-11-14T22:45:00+00:00,True,34,32,0,True,True,Boise State -16.5,1.9608
+401860914,Oregon State,Boise State,total,2026-11-14T22:45:00+00:00,True,19,19,0,True,True,Over 66.5,1.9608
+401869928,App State,Marshall,spread,2026-11-14T22:45:00+00:00,True,29,29,0,True,True,Marshall -1.5,1.9608
+401869928,App State,Marshall,total,2026-11-14T22:45:00+00:00,True,19,19,0,True,True,Over 54.5,1.9608
+401856884,Florida,Kentucky,spread,2026-11-14T23:00:00+00:00,True,29,29,0,True,True,Kentucky -2.5,1.8519
+401856884,Florida,Kentucky,total,2026-11-14T23:00:00+00:00,True,19,19,0,True,True,Over 52.5,1.9608
+401856858,Baylor,BYU,spread,2026-11-14T23:45:00+00:00,True,34,14,0,True,True,BYU -9.5,1.9608
+401856858,Baylor,BYU,total,2026-11-14T23:45:00+00:00,True,19,12,0,True,True,Over 49.5,1.9608
+401858298,Louisville,North Carolina,spread,2026-11-14T23:45:00+00:00,True,29,11,0,True,True,Louisville -3.5,1.9608
+401858298,Louisville,North Carolina,total,2026-11-14T23:45:00+00:00,True,19,6,0,True,True,Over 58.5,1.8868
+401858524,Minnesota,Penn State,spread,2026-11-14T23:45:00+00:00,True,37,12,0,True,True,Penn State -11.5,1.9231
+401858524,Minnesota,Penn State,total,2026-11-14T23:45:00+00:00,True,19,4,0,True,True,Over 42.5,1.9608
+401864538,San José State,Air Force,spread,2026-11-14T23:45:00+00:00,True,32,2,3,True,False,Air Force -11.5,1.7857
+401864538,San José State,Air Force,total,2026-11-14T23:45:00+00:00,True,19,12,0,True,True,Over 50.5,1.9231
+401871100,Troy,South Alabama,spread,2026-11-14T23:45:00+00:00,True,29,3,0,True,True,South Alabama -2.5,1.8519
+401871100,Troy,South Alabama,total,2026-11-14T23:45:00+00:00,True,19,1,0,True,True,Over 55.5,1.9608
+401862826,Florida Atlantic,Tulsa,spread,2026-11-15T00:00:00+00:00,True,31,29,0,True,True,Tulsa -6.5,1.9231
+401862826,Florida Atlantic,Tulsa,total,2026-11-15T00:00:00+00:00,True,19,19,0,True,True,Over 72.5,1.9608
+401856885,Texas,LSU,spread,2026-11-15T00:15:00+00:00,True,29,27,0,True,True,LSU -4.5,1.9231
+401856885,Texas,LSU,total,2026-11-15T00:15:00+00:00,True,19,10,0,True,True,Over 47.5,1.9231
+401858299,Stanford,Virginia Tech,spread,2026-11-15T00:15:00+00:00,True,37,5,1,True,False,Virginia Tech -17.5,1.9608
+401858299,Stanford,Virginia Tech,total,2026-11-15T00:15:00+00:00,True,19,3,3,True,False,Over 57.5,1.9231
+401858519,Purdue,Iowa,spread,2026-11-15T00:15:00+00:00,True,27,15,1,True,False,Iowa -17.5,1.8182
+401858519,Purdue,Iowa,total,2026-11-15T00:15:00+00:00,True,19,8,2,True,False,Over 47.5,1.9231
+401864539,UNLV,New Mexico,spread,2026-11-15T00:15:00+00:00,True,33,19,0,True,True,New Mexico -20.5,1.8868
+401864539,UNLV,New Mexico,total,2026-11-15T00:15:00+00:00,True,19,5,0,True,True,Over 46.5,1.9608
+401856882,South Carolina,Arkansas,spread,2026-11-15T00:30:00+00:00,True,35,31,0,True,True,South Carolina -6.5,1.8519
+401856882,South Carolina,Arkansas,total,2026-11-15T00:30:00+00:00,True,19,17,0,True,True,Over 51.5,1.9608
+401862827,North Texas,UTSA,spread,2026-11-15T01:45:00+00:00,True,28,21,0,True,True,North Texas -2.5,1.8868
+401862827,North Texas,UTSA,total,2026-11-15T01:45:00+00:00,True,19,19,0,True,True,Over 75.5,1.9231
+401856863,Texas Tech,Oklahoma State,spread,2026-11-15T02:15:00+00:00,True,36,29,0,True,True,Oklahoma State -3.5,1.8868
+401856863,Texas Tech,Oklahoma State,total,2026-11-15T02:15:00+00:00,True,19,19,0,True,True,Over 73.5,1.9231
+401860915,Utah State,San Diego State,spread,2026-11-15T02:15:00+00:00,True,31,9,2,True,False,Utah State -3.5,1.8868
+401860915,Utah State,San Diego State,total,2026-11-15T02:15:00+00:00,True,19,3,4,True,False,Over 43.5,1.8868
+401864540,Wyoming,UTEP,spread,2026-11-15T02:45:00+00:00,True,31,7,0,True,True,Wyoming -7.5,1.8519
+401864540,Wyoming,UTEP,total,2026-11-15T02:45:00+00:00,True,19,12,0,True,True,Over 41.5,1.9608
+401856864,Utah,Arizona,spread,2026-11-15T03:15:00+00:00,True,26,13,1,True,False,Utah -2.5,1.9608
+401856864,Utah,Arizona,total,2026-11-15T03:15:00+00:00,True,19,6,1,True,False,Over 55.5,1.9231
+401860917,Colorado State,Washington State,spread,2026-11-15T03:15:00+00:00,True,31,4,3,True,False,Washington State -7.5,1.9231
+401860917,Colorado State,Washington State,total,2026-11-15T03:15:00+00:00,True,19,4,2,True,False,Over 63.5,1.9608
+401864537,North Dakota State,Hawai'i,spread,2026-11-15T03:45:00+00:00,True,32,18,0,True,True,North Dakota State -7.5,1.9608
+401864537,North Dakota State,Hawai'i,total,2026-11-15T03:45:00+00:00,True,19,9,0,True,True,Over 40.5,1.9608
+401856887,Ole Miss,Oklahoma,spread,2026-11-15T17:45:00+00:00,True,29,12,0,True,True,Oklahoma -2.5,1.9608
+401856887,Ole Miss,Oklahoma,total,2026-11-15T17:45:00+00:00,True,19,11,0,True,True,Over 48.5,1.9608
+401866465,Eastern Michigan,Western Michigan,spread,2026-11-17T22:45:00+00:00,True,35,30,0,True,True,Western Michigan -17.5,1.9608
+401866465,Eastern Michigan,Western Michigan,total,2026-11-17T22:45:00+00:00,True,19,19,0,True,True,Over 45.5,1.9608
+401866464,Ball State,Ohio,spread,2026-11-17T23:45:00+00:00,True,32,21,0,True,True,Ohio -10.5,1.9231
+401866464,Ball State,Ohio,total,2026-11-17T23:45:00+00:00,True,19,17,0,True,True,Over 50.5,1.9608
+401866466,Miami (OH),Kent State,spread,2026-11-17T23:45:00+00:00,True,32,20,0,True,True,Miami (OH) -9.5,1.8868
+401866466,Miami (OH),Kent State,total,2026-11-17T23:45:00+00:00,True,19,15,0,True,True,Over 45.5,1.9231
+401866467,Akron,Massachusetts,spread,2026-11-18T23:45:00+00:00,True,32,27,0,True,True,Massachusetts -3.5,1.8519
+401866467,Akron,Massachusetts,total,2026-11-18T23:45:00+00:00,True,19,16,0,True,True,Over 46.5,1.9608
+401866469,Central Michigan,Buffalo,spread,2026-11-19T00:15:00+00:00,True,32,11,1,True,False,Buffalo -2.5,1.9231
+401866469,Central Michigan,Buffalo,total,2026-11-19T00:15:00+00:00,True,19,17,0,True,True,Over 46.5,1.9231
+401862830,Rice,Temple,spread,2026-11-20T00:15:00+00:00,True,29,18,1,True,False,Temple -2.5,1.9231
+401862830,Rice,Temple,total,2026-11-20T00:15:00+00:00,True,19,17,0,True,True,Over 51.5,1.8868
+401856869,Iowa State,UCF,spread,2026-11-20T22:45:00+00:00,True,32,26,0,True,True,Iowa State -1.5,1.9608
+401856869,Iowa State,UCF,total,2026-11-20T22:45:00+00:00,True,19,18,0,True,True,Over 49.5,1.8868
+401858303,Clemson,Duke,spread,2026-11-21T00:15:00+00:00,True,32,32,0,True,True,Duke -11.5,1.9231
+401858303,Clemson,Duke,total,2026-11-21T00:15:00+00:00,True,19,15,1,True,False,Over 42.5,1.8182
+401866468,Bowling Green,Toledo,spread,2026-11-21T00:15:00+00:00,True,32,8,0,True,True,Toledo -16.5,1.8868
+401866468,Bowling Green,Toledo,total,2026-11-21T00:15:00+00:00,True,19,8,0,True,True,Over 45.5,1.9608
+401858529,Oregon,Michigan State,spread,2026-11-21T00:45:00+00:00,True,35,16,0,True,True,Oregon -17.5,1.8868
+401858529,Oregon,Michigan State,total,2026-11-21T00:45:00+00:00,True,19,6,0,True,True,Over 42.5,1.9231
+401864545,UTEP,Air Force,spread,2026-11-21T00:45:00+00:00,True,29,23,0,True,True,Air Force -21.5,1.9608
+401864545,UTEP,Air Force,total,2026-11-21T00:45:00+00:00,True,19,5,0,True,True,Over 48.5,1.9231
+401864542,New Mexico,Wyoming,spread,2026-11-21T01:45:00+00:00,True,32,31,0,True,True,New Mexico -9.5,1.9231
+401864542,New Mexico,Wyoming,total,2026-11-21T01:45:00+00:00,True,19,15,0,True,True,Over 37.5,1.8868
+401856748,Vanderbilt,Florida,spread,2026-11-21T16:45:00+00:00,True,32,22,0,True,True,Florida -13.5,1.9608
+401856748,Vanderbilt,Florida,total,2026-11-21T16:45:00+00:00,True,19,9,0,True,True,Over 47.5,1.9231
+401856749,Wofford,Ole Miss,spread,2026-11-21T16:45:00+00:00,True,17,4,0,True,True,Ole Miss -49.5,1.9231
+401856749,Wofford,Ole Miss,total,2026-11-21T16:45:00+00:00,True,19,10,0,True,True,Over 58.5,1.8868
+401856866,BYU,Kansas,spread,2026-11-21T16:45:00+00:00,True,31,13,0,True,True,BYU -4.5,1.9608
+401856866,BYU,Kansas,total,2026-11-21T16:45:00+00:00,True,19,12,0,True,True,Over 46.5,1.9231
+401856867,Colorado,Cincinnati,spread,2026-11-21T16:45:00+00:00,True,29,29,0,True,True,Cincinnati -3.5,1.8868
+401856867,Colorado,Cincinnati,total,2026-11-21T16:45:00+00:00,True,19,9,0,True,True,Over 56.5,1.9608
+401858309,Syracuse,Boston College,spread,2026-11-21T16:45:00+00:00,True,29,3,0,True,True,Syracuse -1.5,1.8182
+401858309,Syracuse,Boston College,total,2026-11-21T16:45:00+00:00,True,19,4,0,True,True,Over 52.5,1.9608
+401858310,Wake Forest,Georgia Tech,spread,2026-11-21T16:45:00+00:00,True,28,16,0,True,True,Wake Forest -21.5,1.8868
+401858310,Wake Forest,Georgia Tech,total,2026-11-21T16:45:00+00:00,True,19,9,0,True,True,Over 56.5,1.9608
+401858530,Northwestern,Minnesota,spread,2026-11-21T16:45:00+00:00,True,29,20,0,True,True,Northwestern -2.5,1.8868
+401858530,Northwestern,Minnesota,total,2026-11-21T16:45:00+00:00,True,19,15,0,True,True,Over 42.5,1.9231
+401858531,Ohio State,Nebraska,spread,2026-11-21T16:45:00+00:00,True,30,28,0,True,True,Ohio State -3.5,1.9608
+401858531,Ohio State,Nebraska,total,2026-11-21T16:45:00+00:00,True,19,15,0,True,True,Over 42.5,1.9608
+401858533,Wisconsin,Purdue,spread,2026-11-21T16:45:00+00:00,True,34,14,0,True,True,Wisconsin -4.5,1.9608
+401858533,Wisconsin,Purdue,total,2026-11-21T16:45:00+00:00,True,19,6,1,True,False,Over 45.5,1.8868
+401862831,East Carolina,Army,spread,2026-11-21T16:45:00+00:00,True,31,12,0,True,True,Army -4.5,1.9608
+401862831,East Carolina,Army,total,2026-11-21T16:45:00+00:00,True,19,8,0,True,True,Over 45.5,1.9608
+401862834,Memphis,Navy,spread,2026-11-21T16:45:00+00:00,True,29,29,0,True,True,Memphis -2.5,1.9608
+401862834,Memphis,Navy,total,2026-11-21T16:45:00+00:00,True,19,14,0,True,True,Over 67.5,1.9231
+401862835,North Texas,Tulane,spread,2026-11-21T16:45:00+00:00,True,31,5,0,True,True,North Texas -7.5,1.9608
+401862835,North Texas,Tulane,total,2026-11-21T16:45:00+00:00,True,19,3,1,True,False,Over 56.5,1.9231
+401858305,North Carolina,Virginia,spread,2026-11-21T17:15:00+00:00,True,30,8,5,True,False,Virginia -1.5,1.8182
+401858305,North Carolina,Virginia,total,2026-11-21T17:15:00+00:00,True,19,5,0,True,True,Over 41.5,1.9231
+401856750,Tennessee Tech,Mississippi State,spread,2026-11-21T17:45:00+00:00,True,22,5,0,True,True,Mississippi State -30.5,1.8519
+401856750,Tennessee Tech,Mississippi State,total,2026-11-21T17:45:00+00:00,True,19,9,0,True,True,Over 57.5,1.9608
+401856868,Houston,West Virginia,spread,2026-11-21T17:45:00+00:00,True,31,13,0,True,True,Houston -6.5,1.9608
+401856868,Houston,West Virginia,total,2026-11-21T17:45:00+00:00,True,19,10,0,True,True,Over 71.5,1.9608
+401871080,Western Kentucky,Liberty,spread,2026-11-21T17:45:00+00:00,True,35,14,0,True,True,Liberty -17.5,1.9608
+401871080,Western Kentucky,Liberty,total,2026-11-21T17:45:00+00:00,True,19,13,0,True,True,Over 53.5,1.9608
+401856746,Chattanooga,Alabama,spread,2026-11-21T18:45:00+00:00,True,15,4,0,True,True,Alabama -48.5,1.8868
+401856746,Chattanooga,Alabama,total,2026-11-21T18:45:00+00:00,True,19,3,0,True,True,Over 56.5,1.9608
+401862832,Charlotte,Tulsa,spread,2026-11-21T18:45:00+00:00,True,26,11,0,True,True,Tulsa -21.5,1.9231
+401862832,Charlotte,Tulsa,total,2026-11-21T18:45:00+00:00,True,19,2,1,True,False,Over 50.5,1.8868
+401871079,Missouri State,Jacksonville State,spread,2026-11-21T18:45:00+00:00,True,34,15,0,True,True,Jacksonville State -11.5,1.9608
+401871079,Missouri State,Jacksonville State,total,2026-11-21T18:45:00+00:00,True,19,5,0,True,True,Over 52.5,1.9608
+401871081,Middle Tennessee,Sam Houston,spread,2026-11-21T18:45:00+00:00,True,31,21,0,True,True,Middle Tennessee -5.5,1.9608
+401871081,Middle Tennessee,Sam Houston,total,2026-11-21T18:45:00+00:00,True,19,1,17,True,False,Over 29.5,1.087
+401858527,Iowa,Illinois,spread,2026-11-21T19:15:00+00:00,True,31,14,1,True,False,Iowa -7.5,1.9608
+401858527,Iowa,Illinois,total,2026-11-21T19:15:00+00:00,True,19,7,1,True,False,Over 42.5,1.9608
+401862833,South Florida,Florida Atlantic,spread,2026-11-21T19:15:00+00:00,True,32,13,1,True,False,South Florida -1.5,1.9231
+401862833,South Florida,Florida Atlantic,total,2026-11-21T19:15:00+00:00,True,19,7,2,True,False,Over 63.5,1.9608
+401869929,UL Monroe,App State,spread,2026-11-21T19:15:00+00:00,True,31,2,10,True,False,App State -9.5,1.5873
+401869929,UL Monroe,App State,total,2026-11-21T19:15:00+00:00,True,19,7,2,True,False,Over 50.5,1.9608
+401869946,Coastal Carolina,Louisiana,spread,2026-11-21T19:45:00+00:00,True,33,4,21,True,False,Coastal Carolina -4.5,1.1494
+401869946,Coastal Carolina,Louisiana,total,2026-11-21T19:45:00+00:00,True,19,5,1,True,False,Over 49.5,1.8868
+401871077,Delaware,New Mexico State,spread,2026-11-21T19:45:00+00:00,True,31,15,0,True,True,Delaware -2.5,1.9608
+401871077,Delaware,New Mexico State,total,2026-11-21T19:45:00+00:00,True,19,6,1,True,False,Over 53.5,1.9231
+401871078,Florida International,Kennesaw State,spread,2026-11-21T19:45:00+00:00,True,32,7,1,True,False,Kennesaw State -2.5,1.9231
+401871078,Florida International,Kennesaw State,total,2026-11-21T19:45:00+00:00,True,19,7,2,True,False,Over 45.5,1.8519
+401856747,Samford,Auburn,spread,2026-11-21T20:15:00+00:00,True,18,4,2,True,False,Auburn -48.5,1.9231
+401856747,Samford,Auburn,total,2026-11-21T20:15:00+00:00,True,19,4,5,True,False,Over 59.5,1.8868
+401856754,LSU,Tennessee,spread,2026-11-21T20:15:00+00:00,True,27,24,0,True,True,LSU -1.5,1.9608
+401856754,LSU,Tennessee,total,2026-11-21T20:15:00+00:00,True,19,5,0,True,True,Over 45.5,1.9608
+401856755,Arkansas,Texas,spread,2026-11-21T20:15:00+00:00,True,27,24,0,True,True,Texas -17.5,1.8868
+401856755,Arkansas,Texas,total,2026-11-21T20:15:00+00:00,True,19,15,0,True,True,Over 46.5,1.9608
+401856871,Texas Tech,Baylor,spread,2026-11-21T20:15:00+00:00,True,30,8,1,True,False,Texas Tech -5.5,1.9608
+401856871,Texas Tech,Baylor,total,2026-11-21T20:15:00+00:00,True,19,13,0,True,True,Over 57.5,1.9231
+401858304,NC State,Florida State,spread,2026-11-21T20:15:00+00:00,True,35,5,5,True,False,Florida State -10.5,1.9608
+401858304,NC State,Florida State,total,2026-11-21T20:15:00+00:00,True,19,3,0,True,True,Over 56.5,1.9608
+401858528,UCLA,Michigan,spread,2026-11-21T20:15:00+00:00,True,31,16,0,True,True,UCLA -3.5,1.9231
+401858528,UCLA,Michigan,total,2026-11-21T20:15:00+00:00,True,19,5,0,True,True,Over 36.5,1.9231
+401858532,Rutgers,Penn State,spread,2026-11-21T20:15:00+00:00,True,24,3,2,True,False,Penn State -24.5,1.8868
+401858532,Rutgers,Penn State,total,2026-11-21T20:15:00+00:00,True,19,2,4,True,False,Over 49.5,1.8182
+401858535,Indiana,Washington,spread,2026-11-21T20:15:00+00:00,True,31,5,0,True,True,Indiana -9.5,1.9608
+401858535,Indiana,Washington,total,2026-11-21T20:15:00+00:00,True,19,9,5,True,False,Over 44.5,1.9231
+401861968,Old Dominion,UConn,spread,2026-11-21T20:15:00+00:00,True,31,7,9,True,False,UConn -13.5,1.8182
+401861968,Old Dominion,UConn,total,2026-11-21T20:15:00+00:00,True,19,9,3,True,False,Over 47.5,1.8868
+401856752,Texas A&M,Oklahoma,spread,2026-11-21T20:30:00+00:00,True,31,29,0,True,True,Oklahoma -6.5,1.8868
+401856752,Texas A&M,Oklahoma,total,2026-11-21T20:30:00+00:00,True,19,16,0,True,True,Over 37.5,1.8519
+401864543,Northern Illinois,North Dakota State,spread,2026-11-21T20:45:00+00:00,True,24,5,0,True,True,North Dakota State -25.5,1.9608
+401864543,Northern Illinois,North Dakota State,total,2026-11-21T20:45:00+00:00,True,19,9,0,True,True,Over 46.5,1.9231
+401869953,Georgia Southern,Troy,spread,2026-11-21T20:45:00+00:00,True,35,8,0,True,True,Georgia Southern -8.5,1.9608
+401869953,Georgia Southern,Troy,total,2026-11-21T20:45:00+00:00,True,19,2,3,True,False,Over 45.5,1.7857
+401869958,Georgia State,Marshall,spread,2026-11-21T20:45:00+00:00,True,26,19,0,True,True,Marshall -2.5,1.8519
+401869958,Georgia State,Marshall,total,2026-11-21T20:45:00+00:00,True,19,10,0,True,True,Over 56.5,1.9608
+401871101,South Alabama,Southern Miss,spread,2026-11-21T20:45:00+00:00,True,29,21,0,True,True,South Alabama -4.5,1.9608
+401871101,South Alabama,Southern Miss,total,2026-11-21T20:45:00+00:00,True,19,10,0,True,True,Over 64.5,1.9608
+401860920,Washington State,Texas State,spread,2026-11-21T22:45:00+00:00,True,33,31,0,True,True,Texas State -14.5,1.9231
+401860920,Washington State,Texas State,total,2026-11-21T22:45:00+00:00,True,19,19,0,True,True,Over 61.5,1.9231
+401858534,Maryland,USC,spread,2026-11-21T23:00:00+00:00,True,27,27,0,True,True,USC -20.5,1.8519
+401858534,Maryland,USC,total,2026-11-21T23:00:00+00:00,True,19,19,0,True,True,Over 57.5,1.9608
+401856865,Arizona,Kansas State,spread,2026-11-21T23:45:00+00:00,True,31,15,0,True,True,Arizona -10.5,1.9231
+401856865,Arizona,Kansas State,total,2026-11-21T23:45:00+00:00,True,19,1,1,True,False,Over 54.5,1.9231
+401858302,Virginia Tech,Miami,spread,2026-11-21T23:45:00+00:00,True,27,11,0,True,True,Miami -21.5,1.9231
+401858302,Virginia Tech,Miami,total,2026-11-21T23:45:00+00:00,True,19,6,0,True,True,Over 61.5,1.9608
+401864544,UNLV,San José State,spread,2026-11-21T23:45:00+00:00,True,29,5,0,True,True,UNLV -5.5,1.9608
+401864544,UNLV,San José State,total,2026-11-21T23:45:00+00:00,True,19,5,1,True,False,Over 47.5,1.8868
+401869938,Arkansas State,Louisiana Tech,spread,2026-11-21T23:45:00+00:00,True,31,19,0,True,True,Louisiana Tech -14.5,1.9231
+401869938,Arkansas State,Louisiana Tech,total,2026-11-21T23:45:00+00:00,True,19,0,19,False,False,,
+401856751,Kentucky,Missouri,spread,2026-11-22T00:15:00+00:00,True,32,23,0,True,True,Missouri -4.5,1.9231
+401856751,Kentucky,Missouri,total,2026-11-22T00:15:00+00:00,True,19,14,2,True,False,Over 49.5,1.9608
+401856753,Georgia,South Carolina,spread,2026-11-22T00:15:00+00:00,True,32,13,1,True,False,Georgia -15.5,1.9608
+401856753,Georgia,South Carolina,total,2026-11-22T00:15:00+00:00,True,19,6,1,True,False,Over 51.5,1.9608
+401858306,Pittsburgh,Louisville,spread,2026-11-22T00:15:00+00:00,True,33,26,0,True,True,Louisville -10.5,1.9608
+401858306,Pittsburgh,Louisville,total,2026-11-22T00:15:00+00:00,True,19,14,0,True,True,Over 50.5,1.9608
+401858307,SMU,Notre Dame,spread,2026-11-22T00:15:00+00:00,True,27,4,1,True,False,Notre Dame -20.5,1.9608
+401858307,SMU,Notre Dame,total,2026-11-22T00:15:00+00:00,True,19,15,0,True,True,Over 55.5,1.9231
+401858308,Stanford,California,spread,2026-11-22T00:15:00+00:00,True,33,4,3,True,False,Stanford -2.5,1.9231
+401858308,Stanford,California,total,2026-11-22T00:15:00+00:00,True,19,3,5,True,False,Over 57.5,1.7857
+401860918,Colorado State,Fresno State,spread,2026-11-22T00:15:00+00:00,True,26,0,26,False,False,,
+401860918,Colorado State,Fresno State,total,2026-11-22T00:15:00+00:00,True,19,11,1,True,False,Over 68.5,1.8868
+401862836,UTSA,UAB,spread,2026-11-22T00:45:00+00:00,True,31,10,0,True,True,UTSA -3.5,1.9231
+401862836,UTSA,UAB,total,2026-11-22T00:45:00+00:00,True,19,5,0,True,True,Over 48.5,1.8868
+401856872,Utah,TCU,spread,2026-11-22T01:45:00+00:00,True,34,13,0,True,True,Utah -7.5,1.9231
+401856872,Utah,TCU,total,2026-11-22T01:45:00+00:00,True,19,3,0,True,True,Over 46.5,1.9608
+401860925,San Diego State,Boise State,spread,2026-11-22T02:15:00+00:00,True,27,14,0,True,True,Boise State -20.5,1.9608
+401860925,San Diego State,Boise State,total,2026-11-22T02:15:00+00:00,True,19,6,3,True,False,Over 60.5,1.9231
+401856870,Oklahoma State,Arizona State,spread,2026-11-22T03:00:00+00:00,True,32,29,0,True,True,Oklahoma State -3.5,1.8868
+401856870,Oklahoma State,Arizona State,total,2026-11-22T03:00:00+00:00,True,19,19,0,True,True,Over 60.5,1.8519
+401860919,Utah State,Oregon State,spread,2026-11-22T03:15:00+00:00,True,32,10,4,True,False,Oregon State -6.5,1.8868
+401860919,Utah State,Oregon State,total,2026-11-22T03:15:00+00:00,True,19,3,0,True,True,Over 51.5,1.9608
+401864541,Hawai'i,Nevada,spread,2026-11-22T03:15:00+00:00,True,30,12,2,True,False,Nevada -6.5,1.8519
+401864541,Hawai'i,Nevada,total,2026-11-22T03:15:00+00:00,True,19,3,3,True,False,Over 40.5,1.9231
+401866470,Kent State,Eastern Michigan,spread,2026-11-24T23:45:00+00:00,True,31,24,0,True,True,Eastern Michigan -6.5,1.9608
+401866470,Kent State,Eastern Michigan,total,2026-11-24T23:45:00+00:00,True,19,11,0,True,True,Over 45.5,1.9231
+401866471,Miami (OH),Western Michigan,spread,2026-11-24T23:45:00+00:00,True,33,30,0,True,True,Western Michigan -4.5,1.9608
+401866471,Miami (OH),Western Michigan,total,2026-11-24T23:45:00+00:00,True,19,13,0,True,True,Over 42.5,1.7544
+401856879,TCU,Texas Tech,spread,2026-11-27T00:45:00+00:00,True,36,13,0,True,True,Texas Tech -13.5,1.8868
+401856879,TCU,Texas Tech,total,2026-11-27T00:45:00+00:00,True,19,5,0,True,True,Over 45.5,1.8868
+401856762,Mississippi State,Ole Miss,spread,2026-11-27T16:45:00+00:00,True,27,13,0,True,True,Ole Miss -17.5,1.9608
+401856762,Mississippi State,Ole Miss,total,2026-11-27T16:45:00+00:00,True,19,7,0,True,True,Over 57.5,1.9608
+401862840,Tulsa,UTSA,spread,2026-11-27T16:45:00+00:00,True,32,16,0,True,True,Tulsa -1.5,1.9608
+401862840,Tulsa,UTSA,total,2026-11-27T16:45:00+00:00,True,19,5,0,True,True,Over 55.5,1.9231
+401866472,Buffalo,Akron,spread,2026-11-27T16:45:00+00:00,True,31,18,0,True,True,Buffalo -7.5,1.8868
+401866472,Buffalo,Akron,total,2026-11-27T16:45:00+00:00,True,19,2,0,True,True,Over 50.5,1.9608
+401866473,Toledo,Ohio,spread,2026-11-27T16:45:00+00:00,True,33,11,0,True,True,Toledo -3.5,1.9608
+401866473,Toledo,Ohio,total,2026-11-27T16:45:00+00:00,True,19,4,0,True,True,Over 44.5,1.9231
+401858536,Nebraska,Iowa,spread,2026-11-27T16:45:00+00:00,True,31,29,0,True,True,Iowa -3.5,1.9608
+401858536,Nebraska,Iowa,total,2026-11-27T16:45:00+00:00,True,19,13,0,True,True,Over 40.5,1.9608
+401869930,App State,South Alabama,spread,2026-11-27T19:45:00+00:00,True,30,26,0,True,True,South Alabama -3.5,1.8519
+401869930,App State,South Alabama,total,2026-11-27T19:45:00+00:00,True,19,10,0,True,True,Over 56.5,1.9231
+401856759,Florida,Florida State,spread,2026-11-27T20:15:00+00:00,True,31,24,0,True,True,Florida -6.5,1.9608
+401856759,Florida,Florida State,total,2026-11-27T20:15:00+00:00,True,19,19,0,True,True,Over 54.5,1.9231
+401862838,Temple,Memphis,spread,2026-11-27T20:15:00+00:00,True,27,26,0,True,True,Memphis -20.5,1.9231
+401862838,Temple,Memphis,total,2026-11-27T20:15:00+00:00,True,19,9,1,True,False,Over 65.5,1.9231
+401864549,North Dakota State,San José State,spread,2026-11-27T20:15:00+00:00,True,34,13,0,True,True,North Dakota State -9.5,1.9608
+401864549,North Dakota State,San José State,total,2026-11-27T20:15:00+00:00,True,19,8,2,True,False,Over 40.5,1.8868
+401864546,Air Force,New Mexico,spread,2026-11-27T21:15:00+00:00,True,31,4,6,True,False,New Mexico -7.5,1.9231
+401864546,Air Force,New Mexico,total,2026-11-27T21:15:00+00:00,True,19,3,4,True,False,Over 43.5,1.9231
+401856756,Texas,Texas A&M,spread,2026-11-28T00:15:00+00:00,True,31,30,0,True,True,Texas -10.5,1.8519
+401856756,Texas,Texas A&M,total,2026-11-28T00:15:00+00:00,True,19,17,0,True,True,Over 41.5,1.9608
+401858544,Minnesota,Wisconsin,spread,2026-11-28T00:15:00+00:00,True,35,21,0,True,True,Wisconsin -9.5,1.9231
+401858544,Minnesota,Wisconsin,total,2026-11-28T00:15:00+00:00,True,19,10,1,True,False,Over 36.5,1.9231
+401856880,West Virginia,Utah,spread,2026-11-28T01:45:00+00:00,True,36,27,0,True,True,Utah -24.5,1.9608
+401856880,West Virginia,Utah,total,2026-11-28T01:45:00+00:00,True,19,19,0,True,True,Over 65.5,1.9608
+401856761,Louisville,Kentucky,spread,2026-11-28T16:45:00+00:00,True,28,26,0,True,True,Louisville -2.5,1.8182
+401856761,Louisville,Kentucky,total,2026-11-28T16:45:00+00:00,True,19,11,0,True,True,Over 53.5,1.9608
+401858311,Boston College,Miami,spread,2026-11-28T16:45:00+00:00,True,25,6,0,True,True,Miami -24.5,1.9608
+401858311,Boston College,Miami,total,2026-11-28T16:45:00+00:00,True,19,8,0,True,True,Over 55.5,1.9608
+401858313,NC State,North Carolina,spread,2026-11-28T16:45:00+00:00,True,35,20,0,True,True,North Carolina -5.5,1.9608
+401858313,NC State,North Carolina,total,2026-11-28T16:45:00+00:00,True,19,11,0,True,True,Over 52.5,1.9608
+401858314,Notre Dame,Syracuse,spread,2026-11-28T16:45:00+00:00,True,31,25,0,True,True,Notre Dame -24.5,1.8868
+401858314,Notre Dame,Syracuse,total,2026-11-28T16:45:00+00:00,True,19,11,0,True,True,Over 54.5,1.9231
+401858540,Michigan,Ohio State,spread,2026-11-28T16:45:00+00:00,True,38,21,0,True,True,Ohio State -10.5,1.9608
+401858540,Michigan,Ohio State,total,2026-11-28T16:45:00+00:00,True,19,12,0,True,True,Over 37.5,1.9608
+401861969,UConn,Wyoming,spread,2026-11-28T16:45:00+00:00,True,29,18,0,True,True,UConn -3.5,1.9231
+401861969,UConn,Wyoming,total,2026-11-28T16:45:00+00:00,True,19,14,0,True,True,Over 44.5,1.9608
+401862842,Navy,Charlotte,spread,2026-11-28T16:45:00+00:00,True,32,15,0,True,True,Navy -15.5,1.9231
+401862842,Navy,Charlotte,total,2026-11-28T16:45:00+00:00,True,19,6,0,True,True,Over 51.5,1.9608
+401866474,Central Michigan,Ball State,spread,2026-11-28T16:45:00+00:00,True,29,11,0,True,True,Central Michigan -3.5,1.8868
+401866474,Central Michigan,Ball State,total,2026-11-28T16:45:00+00:00,True,19,5,2,True,False,Over 50.5,1.8519
+401869954,Louisiana Tech,Georgia Southern,spread,2026-11-28T16:45:00+00:00,True,33,13,0,True,True,Georgia Southern -1.5,1.9608
+401869954,Louisiana Tech,Georgia Southern,total,2026-11-28T16:45:00+00:00,True,19,11,0,True,True,Over 52.5,1.9608
+401858537,Illinois,Northwestern,spread,2026-11-28T17:15:00+00:00,True,29,15,1,True,False,Northwestern -4.5,1.9608
+401858537,Illinois,Northwestern,total,2026-11-28T17:15:00+00:00,True,19,6,1,True,False,Over 47.5,1.9608
+401856758,LSU,Arkansas,spread,2026-11-28T17:30:00+00:00,True,32,15,2,True,False,LSU -14.5,1.9608
+401856758,LSU,Arkansas,total,2026-11-28T17:30:00+00:00,True,19,16,1,True,False,Over 50.5,1.8868
+401862837,Florida Atlantic,East Carolina,spread,2026-11-28T17:45:00+00:00,True,35,17,0,True,True,East Carolina -2.5,1.8519
+401862837,Florida Atlantic,East Carolina,total,2026-11-28T17:45:00+00:00,True,19,11,1,True,False,Over 57.5,1.8519
+401870804,Kennesaw State,Western Kentucky,spread,2026-11-28T17:45:00+00:00,True,27,6,2,True,False,Kennesaw State -4.5,1.8182
+401870804,Kennesaw State,Western Kentucky,total,2026-11-28T17:45:00+00:00,True,19,10,0,True,True,Over 54.5,1.9608
+401871102,Marshall,UL Monroe,spread,2026-11-28T17:45:00+00:00,True,29,14,0,True,True,Marshall -6.5,1.8868
+401871102,Marshall,UL Monroe,total,2026-11-28T17:45:00+00:00,True,19,10,0,True,True,Over 50.5,1.9608
+401871103,Southern Miss,Old Dominion,spread,2026-11-28T17:45:00+00:00,True,31,23,1,True,False,Old Dominion -3.5,1.9231
+401871103,Southern Miss,Old Dominion,total,2026-11-28T17:45:00+00:00,True,19,8,0,True,True,Over 48.5,1.9608
+401856875,UCF,Colorado,spread,2026-11-28T18:45:00+00:00,True,35,10,0,True,True,Colorado -2.5,1.9608
+401856875,UCF,Colorado,total,2026-11-28T18:45:00+00:00,True,19,8,0,True,True,Over 45.5,1.9608
+401856878,Kansas State,Iowa State,spread,2026-11-28T18:45:00+00:00,True,32,29,0,True,True,Iowa State -6.5,1.9608
+401856878,Kansas State,Iowa State,total,2026-11-28T18:45:00+00:00,True,19,17,0,True,True,Over 51.5,1.9231
+401862841,Army,Rice,spread,2026-11-28T18:45:00+00:00,True,31,4,1,True,False,Army -4.5,1.9231
+401862841,Army,Rice,total,2026-11-28T18:45:00+00:00,True,19,9,1,True,False,Over 47.5,1.7857
+401869947,Coastal Carolina,James Madison,spread,2026-11-28T18:45:00+00:00,True,37,6,0,True,True,James Madison -17.5,1.9608
+401869947,Coastal Carolina,James Madison,total,2026-11-28T18:45:00+00:00,True,19,6,0,True,True,Over 54.5,1.9608
+401869959,Louisiana,Georgia State,spread,2026-11-28T18:45:00+00:00,True,29,17,0,True,True,Louisiana -3.5,1.9231
+401869959,Louisiana,Georgia State,total,2026-11-28T18:45:00+00:00,True,19,9,3,True,False,Over 56.5,1.7857
+401871063,Liberty,Missouri State,spread,2026-11-28T18:45:00+00:00,True,31,24,0,True,True,Liberty -20.5,1.8868
+401871063,Liberty,Missouri State,total,2026-11-28T18:45:00+00:00,True,19,14,0,True,True,Over 52.5,1.9231
+401871082,Sam Houston,Florida International,spread,2026-11-28T18:45:00+00:00,True,31,6,1,True,False,Florida International -13.5,1.9231
+401871082,Sam Houston,Florida International,total,2026-11-28T18:45:00+00:00,True,19,6,0,True,True,Over 41.5,1.9608
+401871083,New Mexico State,Middle Tennessee,spread,2026-11-28T18:45:00+00:00,True,33,10,1,True,False,Middle Tennessee -4.5,1.8182
+401871083,New Mexico State,Middle Tennessee,total,2026-11-28T18:45:00+00:00,True,19,3,0,True,True,Over 51.5,1.9608
+401856764,South Carolina,Clemson,spread,2026-11-28T19:45:00+00:00,True,29,13,0,True,True,South Carolina -7.5,1.8868
+401856764,South Carolina,Clemson,total,2026-11-28T19:45:00+00:00,True,19,6,1,True,False,Over 43.5,1.9608
+401858317,Virginia,Virginia Tech,spread,2026-11-28T19:45:00+00:00,True,33,27,0,True,True,Virginia Tech -1.5,1.9608
+401858317,Virginia,Virginia Tech,total,2026-11-28T19:45:00+00:00,True,19,15,0,True,True,Over 48.5,1.8182
+401869939,Troy,Arkansas State,spread,2026-11-28T19:45:00+00:00,True,29,7,0,True,True,Arkansas State -3.5,1.9608
+401869939,Troy,Arkansas State,total,2026-11-28T19:45:00+00:00,True,19,11,0,True,True,Over 47.5,1.9608
+401856760,Georgia Tech,Georgia,spread,2026-11-28T20:15:00+00:00,True,23,15,0,True,True,Georgia -36.5,1.8868
+401856760,Georgia Tech,Georgia,total,2026-11-28T20:15:00+00:00,True,19,14,1,True,False,Over 55.5,1.9231
+401856876,Cincinnati,BYU,spread,2026-11-28T20:15:00+00:00,True,32,25,0,True,True,BYU -17.5,1.9608
+401856876,Cincinnati,BYU,total,2026-11-28T20:15:00+00:00,True,19,18,0,True,True,Over 53.5,1.9608
+401858312,Duke,Wake Forest,spread,2026-11-28T20:15:00+00:00,True,32,29,0,True,True,Wake Forest -14.5,1.9231
+401858312,Duke,Wake Forest,total,2026-11-28T20:15:00+00:00,True,19,19,0,True,True,Over 54.5,1.8868
+401858316,SMU,Stanford,spread,2026-11-28T20:15:00+00:00,True,31,27,1,True,False,SMU -7.5,1.8868
+401858316,SMU,Stanford,total,2026-11-28T20:15:00+00:00,True,19,17,0,True,True,Over 59.5,1.9608
+401858539,Penn State,Maryland,spread,2026-11-28T20:15:00+00:00,True,34,27,1,True,False,Penn State -9.5,1.9608
+401858539,Penn State,Maryland,total,2026-11-28T20:15:00+00:00,True,19,16,1,True,False,Over 45.5,1.8182
+401858543,USC,UCLA,spread,2026-11-28T20:15:00+00:00,True,39,30,0,True,True,USC -4.5,1.9608
+401858543,USC,UCLA,total,2026-11-28T20:15:00+00:00,True,19,17,0,True,True,Over 45.5,1.9231
+401862839,Tulane,South Florida,spread,2026-11-28T20:15:00+00:00,True,31,23,0,True,True,South Florida -6.5,1.8868
+401862839,Tulane,South Florida,total,2026-11-28T20:15:00+00:00,True,19,19,0,True,True,Over 45.5,1.9608
+401864550,UTEP,Northern Illinois,spread,2026-11-28T20:15:00+00:00,True,33,22,1,True,False,Northern Illinois -4.5,1.9231
+401864550,UTEP,Northern Illinois,total,2026-11-28T20:15:00+00:00,True,19,12,0,True,True,Over 50.5,1.9231
+401866475,Massachusetts,Bowling Green,spread,2026-11-28T20:15:00+00:00,True,27,22,0,True,True,Bowling Green -3.5,1.9608
+401866475,Massachusetts,Bowling Green,total,2026-11-28T20:15:00+00:00,True,19,17,0,True,True,Over 38.5,1.8868
+401871062,Jacksonville State,Delaware,spread,2026-11-28T20:15:00+00:00,True,32,25,2,True,False,Delaware -2.5,1.8519
+401871062,Jacksonville State,Delaware,total,2026-11-28T20:15:00+00:00,True,19,18,0,True,True,Over 57.5,1.9231
+401862843,UAB,North Texas,spread,2026-11-28T20:45:00+00:00,True,32,18,0,True,True,North Texas -2.5,1.9231
+401862843,UAB,North Texas,total,2026-11-28T20:45:00+00:00,True,19,5,0,True,True,Over 46.5,1.8519
+401856763,Oklahoma,Missouri,spread,2026-11-28T21:00:00+00:00,True,31,26,0,True,True,Missouri -1.5,1.9231
+401856763,Oklahoma,Missouri,total,2026-11-28T21:00:00+00:00,True,19,19,0,True,True,Over 42.5,1.9231
+401858542,Michigan State,Rutgers,spread,2026-11-28T21:00:00+00:00,True,27,26,0,True,True,Michigan State -2.5,1.9608
+401858542,Michigan State,Rutgers,total,2026-11-28T21:00:00+00:00,True,19,19,0,True,True,Over 46.5,1.8868
+401860926,Boise State,Colorado State,spread,2026-11-28T22:45:00+00:00,True,25,24,0,True,True,Boise State -21.5,1.9231
+401860926,Boise State,Colorado State,total,2026-11-28T22:45:00+00:00,True,19,19,0,True,True,Over 77.5,1.9608
+401856877,Kansas,Oklahoma State,spread,2026-11-28T23:00:00+00:00,True,31,31,0,True,True,Oklahoma State -5.5,1.9608
+401856877,Kansas,Oklahoma State,total,2026-11-28T23:00:00+00:00,True,19,19,0,True,True,Over 66.5,1.8519
+401860929,San Diego State,Washington State,spread,2026-11-28T23:15:00+00:00,True,30,18,2,True,False,Washington State -3.5,1.9231
+401860929,San Diego State,Washington State,total,2026-11-28T23:15:00+00:00,True,19,9,0,True,True,Over 46.5,1.9231
+401856765,Tennessee,Vanderbilt,spread,2026-11-28T23:45:00+00:00,True,33,31,0,True,True,Tennessee -13.5,1.8868
+401856765,Tennessee,Vanderbilt,total,2026-11-28T23:45:00+00:00,True,19,19,0,True,True,Over 42.5,1.9608
+401858538,Purdue,Indiana,spread,2026-11-28T23:45:00+00:00,True,27,10,0,True,True,Indiana -23.5,1.9231
+401858538,Purdue,Indiana,total,2026-11-28T23:45:00+00:00,True,19,6,0,True,True,Over 53.5,1.9231
+401856757,Auburn,Alabama,spread,2026-11-29T00:15:00+00:00,True,32,20,2,True,False,Alabama -13.5,1.9231
+401856757,Auburn,Alabama,total,2026-11-29T00:15:00+00:00,True,19,11,0,True,True,Over 53.5,1.9608
+401858315,Pittsburgh,California,spread,2026-11-29T00:15:00+00:00,True,33,17,1,True,False,Pittsburgh -9.5,1.9231
+401858315,Pittsburgh,California,total,2026-11-29T00:15:00+00:00,True,19,7,1,True,False,Over 46.5,1.9231
+401858541,Washington,Oregon,spread,2026-11-29T00:15:00+00:00,True,34,29,0,True,True,Oregon -13.5,1.9608
+401858541,Washington,Oregon,total,2026-11-29T00:15:00+00:00,True,19,19,0,True,True,Over 51.5,1.9608
+401856873,Arizona State,Arizona,spread,2026-11-29T01:45:00+00:00,True,38,14,0,True,True,Arizona -9.5,1.9608
+401856873,Arizona State,Arizona,total,2026-11-29T01:45:00+00:00,True,19,14,0,True,True,Over 52.5,1.9608
+401864548,Nevada,UNLV,spread,2026-11-29T01:45:00+00:00,True,31,13,0,True,True,UNLV -3.5,1.9608
+401864548,Nevada,UNLV,total,2026-11-29T01:45:00+00:00,True,19,3,0,True,True,Over 44.5,1.9608
+401856874,Baylor,Houston,spread,2026-11-29T02:15:00+00:00,True,31,29,0,True,True,Houston -3.5,1.8519
+401856874,Baylor,Houston,total,2026-11-29T02:15:00+00:00,True,19,14,0,True,True,Over 57.5,1.9608
+401860928,Texas State,Utah State,spread,2026-11-29T02:15:00+00:00,True,35,13,5,True,False,Texas State -7.5,1.8182
+401860928,Texas State,Utah State,total,2026-11-29T02:15:00+00:00,True,19,3,2,True,False,Over 52.5,1.9608
+401860927,Oregon State,Fresno State,spread,2026-11-29T02:45:00+00:00,True,34,10,0,True,True,Fresno State -1.5,1.9608
+401860927,Oregon State,Fresno State,total,2026-11-29T02:45:00+00:00,True,19,17,0,True,True,Over 59.5,1.9608
+401864547,Sacramento State,Hawai'i,spread,2026-11-29T03:45:00+00:00,True,31,7,0,True,True,Hawai'i -13.5,1.9608
+401864547,Sacramento State,Hawai'i,total,2026-11-29T03:45:00+00:00,True,19,4,0,True,True,Over 39.5,1.9608
+401869535,Jacksonville State,Liberty,spread,2026-12-04T22:45:00+00:00,True,31,31,0,True,True,Liberty -11.5,1.9608
+401869535,Jacksonville State,Liberty,total,2026-12-04T22:45:00+00:00,True,19,13,0,True,True,Over 50.5,1.9231
+401869546,Louisiana Tech,Georgia Southern,spread,2026-12-04T23:51:00+00:00,True,33,28,0,True,True,Georgia Southern -3.5,1.9608
+401869546,Louisiana Tech,Georgia Southern,total,2026-12-04T23:51:00+00:00,True,19,10,0,True,True,Over 50.5,1.9608
+401869533,Texas Tech,Utah,spread,2026-12-05T00:45:00+00:00,True,31,22,0,True,True,Utah -1.5,1.9608
+401869533,Texas Tech,Utah,total,2026-12-05T00:45:00+00:00,True,19,12,0,True,True,Over 62.5,1.9231
+401869542,San Diego State,Boise State,spread,2026-12-05T00:45:00+00:00,True,33,16,0,True,True,Boise State -17.5,1.9231
+401869542,San Diego State,Boise State,total,2026-12-05T00:45:00+00:00,True,19,9,0,True,True,Over 56.5,1.8868
+401874049,North Dakota State,New Mexico,spread,2026-12-05T01:55:00+00:00,True,31,19,0,True,True,New Mexico -9.5,1.9608
+401874049,North Dakota State,New Mexico,total,2026-12-05T01:55:00+00:00,True,19,7,0,True,True,Over 38.5,1.8182
+401858318,Wake Forest,Miami,spread,2026-12-05T16:45:00+00:00,True,30,25,0,True,True,Miami -3.5,1.8519
+401858318,Wake Forest,Miami,total,2026-12-05T16:45:00+00:00,True,19,16,0,True,True,Over 58.5,1.9608
+401869536,Toledo,Buffalo,spread,2026-12-05T16:45:00+00:00,True,33,20,0,True,True,Toledo -7.5,1.9231
+401869536,Toledo,Buffalo,total,2026-12-05T16:45:00+00:00,True,19,13,0,True,True,Over 48.5,1.9231
+401869545,Texas,Georgia,spread,2026-12-05T20:45:00+00:00,True,37,26,0,True,True,Georgia -7.5,1.9608
+401869545,Texas,Georgia,total,2026-12-05T20:45:00+00:00,True,19,13,0,True,True,Over 43.5,1.9231
+401869532,North Texas,UTSA,spread,2026-12-06T00:45:00+00:00,True,31,26,0,True,True,UTSA -4.5,1.9608
+401869532,North Texas,UTSA,total,2026-12-06T00:45:00+00:00,True,19,14,0,True,True,Over 57.5,1.9608
+401869534,UCLA,Indiana,spread,2026-12-06T00:45:00+00:00,True,31,25,0,True,True,Indiana -14.5,1.8868
+401869534,UCLA,Indiana,total,2026-12-06T00:45:00+00:00,True,19,12,0,True,True,Over 40.5,1.9231

@@ -1,0 +1,19 @@
+{
+  "checked_fields": [
+    "correct",
+    "graded",
+    "kalshi_correct",
+    "model_only",
+    "kalshi_only"
+  ],
+  "held_scores_read_from_private_rows": 132748,
+  "matching_public_scorecards": 168,
+  "rules": 7,
+  "unique_panel_games": {
+    "latest available including cached native": 5346,
+    "native certified or established": 4088,
+    "native expanded exact winner": 1632,
+    "native observed": 3578,
+    "provider observed": 4320
+  }
+}

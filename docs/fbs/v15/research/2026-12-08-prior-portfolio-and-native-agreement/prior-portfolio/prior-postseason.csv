@@ -1,0 +1,11 @@
+panel,market,portfolio,rule,correct,graded,kalshi_correct,wrong,model_only,kalshi_only,direct,fallback,wilson95_low,wilson95_high,more_for_70,eligible_prior,first_postseason_cutoff,last_eligible_prior_settlement
+native certified or established,spread,three FBS families,earlier regular-season election on later postseason,20,32,17,12,7,4,31,1,0.452544,0.770661,3,205,2025-12-14T00:45:00+00:00,2025-12-13T23:56:14.021326+00:00
+native certified or established,spread,five archive curves,earlier regular-season election on later postseason,18,32,17,14,4,3,31,1,0.393256,0.718347,5,205,2025-12-14T00:45:00+00:00,2025-12-13T23:56:14.021326+00:00
+native certified or established,total,three FBS families,earlier regular-season election on later postseason,18,35,17,17,4,3,35,0,0.355688,0.670058,7,180,2025-12-14T00:45:00+00:00,2025-12-13T23:56:05.398171+00:00
+native certified or established,total,five archive curves,earlier regular-season election on later postseason,17,35,17,18,0,0,35,0,0.329942,0.644312,8,180,2025-12-14T00:45:00+00:00,2025-12-13T23:56:05.398171+00:00
+native certified or established,winner,three FBS families,earlier regular-season election on later postseason,27,44,27,17,1,1,44,0,0.466236,0.742788,4,461,2025-12-14T00:45:00+00:00,2025-12-13T23:35:08.744144+00:00
+native certified or established,winner,five archive curves,earlier regular-season election on later postseason,27,44,27,17,0,0,40,4,0.466236,0.742788,4,461,2025-12-14T00:45:00+00:00,2025-12-13T23:35:08.744144+00:00
+native observed,spread,three FBS families,earlier regular-season election on later postseason,24,43,19,19,9,4,41,2,0.411076,0.695667,7,348,2025-12-14T00:45:00+00:00,2025-12-13T23:56:14.021326+00:00
+native observed,spread,five archive curves,earlier regular-season election on later postseason,22,43,19,21,7,4,41,2,0.367523,0.653826,9,348,2025-12-14T00:45:00+00:00,2025-12-13T23:56:14.021326+00:00
+native observed,total,three FBS families,earlier regular-season election on later postseason,23,43,19,20,7,3,23,20,0.389156,0.674889,8,313,2025-12-14T00:45:00+00:00,2025-12-13T23:56:05.398171+00:00
+native observed,total,five archive curves,earlier regular-season election on later postseason,19,43,19,24,0,0,43,0,0.304333,0.588924,12,313,2025-12-14T00:45:00+00:00,2025-12-13T23:56:05.398171+00:00
