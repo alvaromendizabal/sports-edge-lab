@@ -1,0 +1,19 @@
+{
+  "id": "NCAA_V15_DEC08_NATIVE_MONDAY_RECEIVING_R1",
+  "parents": [
+    166,
+    167
+  ],
+  "receiver": [
+    "NCAAM",
+    "NCAAW"
+  ],
+  "outcome_exposure": "2026–27 was previously reviewed. Retrospective receiving replay, no independently issued side.",
+  "registration_before_new_receiving_scores": true,
+  "baseline": "shorter gross payout on the identical selected contract, preserve native NO tie decisions",
+  "populations": "all 16 paid-provider / native winner, exact observed and certified spread and total panels from the signed Dec 7 22:30 PT paired validation ledger. Compare latest signed Dec 8 owner native contracts row by row. Keep missing numeric held prices or orientation on matched market fallback; every matched case stays in its denominator.",
+  "fit": "Separate team residuals by league and market. Use only earlier-Pacific-week, strictly pre-Monday-00:00-Pacific hashed native settlement/probability records; deduplicate exact/certified identities; validate hashes, outcome, cutoff, team and probability orientation. Use latest published native winner witnesses with matched same-team price, native observed-line plus same-ticker FBS173 settlement witnesses, and earlier eligible semifinal evidence if both odds and settlement clock/hash verifiable. Earlier provider-only observations ineligible for training. Preserve every omitted prior and reason.",
+  "receiver166": "27 preregistered NFL preset combinations (half-life 0/28/84, prior mass 2/8/24, multiplier .5/1/2) and weekly selector. Use primary 84/8/1 until 32 eligible current native decisions in prior settled weeks are available, break equal scores with primary then original preset order; current native winners for selector only. Report independent direct/fallback. Reuse prior NCAA provider results only if clock/identity and all choices match.",
+  "receiver167": "one preset (84/8/1) for spread and total; assigning opposite signs for spread and same signs for total. Price residual adjustment uses half-sum or half-difference as specified by donor; ties or missing evidence use matched Kalshi control. No threshold search or fit.",
+  "verification": "perturb held-week outcomes and recheck relevant freeze and predictions. For pre-Monday provider quotes keep frozen control if preceding local Monday. Report every fixed policy and selector, direct/fallback, correct/graded, Kalshi, paired disagreement, Wilson interval and shortfall to 70%. No champion promotion."
+}
