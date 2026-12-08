@@ -1,0 +1,33 @@
+{
+  "experiment_id": "NCAA_V15_ARCHIVED_COMPONENT_ABLATIONS_20261207_R1",
+  "registration_utc": "2026-12-08 01:49:13 UTC",
+  "receivers": [
+    "ncaam",
+    "ncaaw"
+  ],
+  "season": "2026-27",
+  "markets": [
+    "winner",
+    "spread",
+    "total"
+  ],
+  "source": "League-local, previously fitted discrete margin and total residual laws and signed pregame fixture-specific component pivots, preserved with both component receipt and input clocks. No refitting or cross-league transfer of weights.",
+  "policies": [
+    "deployed_mix_calibrated",
+    "deployed_mix_point",
+    "equal_mix_calibrated",
+    "component_1_calibrated",
+    "component_1_point",
+    "component_2_calibrated and component_2_point when a second authenticated component exists",
+    "agree_with_score5_else_market",
+    "two_point_gate_else_market"
+  ],
+  "rules": "Test the saved mixture and the point comparator, its component ablations and equal-weight blend on a common contract. For winners, map away-minus-home margins below zero to home and split zero probability mass equally for the binary win probability. Exactly 0.5 chooses home. A native spread YES requires signed margin strictly over strike; total YES requires strictly over threshold. Exactly 0.5 picks native YES. With no admissible forecast use the fixed observed shorter-payout side where a verified control exists, else retain missing. Also report direct-only grades on identical comparison rows. The agreement method requires agreement of the calibrated mixture with local earlier_date_score_shrink5. The two-point gate uses the control when the saved weighted point is within two basketball points of the native strike (zero margin for winners). Hold all settings fixed.",
+  "exposure": "Methods proposed after earlier 2026–27 results; retrospective current-season validation on frozen targets. New trials do not enter the historically selected registry. No selection using these results for the same games.",
+  "donors": [
+    "NFL_V15_TWO_MODEL_AGREEMENT_20261207_R1",
+    "NFL_V15_NCAAW_TWO_POINT_GATE_R1",
+    "FBS_V164_HISTORICAL_POLICY_REPRICE_AND_ENSEMBLE_R1"
+  ],
+  "metric": "Wins and losses, direct/fallback/missing, shorter-payout paired cells, Wilson 95%, direct-only Brier for calibrated probabilities, exact denominator, source and time receipts; structural duplicates identified. Archive census by signed receipt and unique prediction bytes; capture timing, qualification, family, feature arm/selection, calibration and prediction-object disposition."
+}
