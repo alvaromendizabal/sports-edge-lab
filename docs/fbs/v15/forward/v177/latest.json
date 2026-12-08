@@ -8,9 +8,9 @@
     "alternate_spreads",
     "alternate_totals"
   ],
-  "checked_utc": "2026-12-08T18:36:11.749523+00:00",
+  "checked_utc": "2026-12-08T18:42:20.251967+00:00",
   "source_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
-  "raw_receipt_sha256": "e6472b3dbdbdc7e0eda0431f6e54c51a477160279ab0dc95c31d032a3c29b8d6",
+  "raw_receipt_sha256": "7e240effce36e9c3a95a77772071c573fffead5360f7986d2b78e5207d01bfae",
   "catalog_sha256": "615d8b769343d29ef7bf0e1b6206838b7433230e76bdfb7a64434209e2e83dad",
   "event_menus": 49,
   "event_menus_reused": 0,
@@ -21,6 +21,6 @@
   "missing_live_in_window": 5,
   "start_date_pt": "2026-12-08",
   "end_date_pt": "2026-12-15",
-  "sha256": "d6cd9abc99bd42c650bc8d9b6dc71c7197a0b5ce33ed1c998d4c69861a74255b",
-  "immutable_path": "docs/fbs/v15/forward/v177/editions/d6cd9abc99bd42c650bc8d9b6dc71c7197a0b5ce33ed1c998d4c69861a74255b/"
+  "sha256": "6ccc31e71d85c29fa934935df080913171e49a47345c64242ceeb5184a7fa7eb",
+  "immutable_path": "docs/fbs/v15/forward/v177/editions/6ccc31e71d85c29fa934935df080913171e49a47345c64242ceeb5184a7fa7eb/"
 }

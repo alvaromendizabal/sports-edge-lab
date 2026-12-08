@@ -1,0 +1,58 @@
+{
+  "checked_utc": "2026-12-08T18:43:56.085850+00:00",
+  "early_alias_dropped": [
+    "6679715"
+  ],
+  "espn_pages": 3,
+  "ncaa_duplicate_current_quarterfinal_ids": [
+    {
+      "game_id": "401874321",
+      "ncaa_ids": [
+        "6677596",
+        "6679710"
+      ]
+    },
+    {
+      "game_id": "401874342",
+      "ncaa_ids": [
+        "6677597",
+        "6679711"
+      ]
+    },
+    {
+      "game_id": "401874320",
+      "ncaa_ids": [
+        "6677598",
+        "6679712"
+      ]
+    },
+    {
+      "game_id": "401874299",
+      "ncaa_ids": [
+        "6677599",
+        "6679714"
+      ]
+    }
+  ],
+  "ncaa_finals": 901,
+  "ncaa_listings": 950,
+  "ncaa_pages": 22,
+  "ncaa_upcoming_listings": 49,
+  "official_cfp_slots_pending": 7,
+  "official_fbs_games": 949,
+  "official_finals": 901,
+  "official_future_named": 41,
+  "older_embedded_ncaa_rows": 914,
+  "older_ncaa_added": 36,
+  "older_ncaa_changed": 6,
+  "older_ncaa_removed": 0,
+  "receipt_sha256": "9f9e77c83409e9f4bc621e777740c5b8f62ce7605fff07bb66a64773c9e5804f",
+  "source_errors": [],
+  "unchanged_espn_projections": 3,
+  "unique_ncaa_pregame_fixtures": 45,
+  "upcoming_espn_only_ids": [
+    "401874300",
+    "401874301",
+    "401874322"
+  ]
+}
