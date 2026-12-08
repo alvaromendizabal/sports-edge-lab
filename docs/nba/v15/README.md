@@ -1,5 +1,11 @@
 # NBA V15
 
+## December 8–15, 2026 · Pacific
+
+The December 8 census contains **1,231 official season slots**, including 340 finals. The 8:15 a.m. board covers all 43 games in the eight-day window, with six newly priced selections, 18 earlier winner issues and 105 market slots with specific missing inputs. The season download has one winner, spread and total row for each official fixture.
+
+[All 3,693 fixture-market rows](2026-12-08/season-markets.csv.gz) · [Coverage and exact-clock gaps](2026-12-08/season-coverage-0815.md) · [All picks and quote times](2026-12-08/upcoming.md) · [Subscription and exchange listing reconciliation](2026-12-08/provider-listing-review-0815.md) · [Prior-season portfolio validation](2026-12-08/prior-portfolio/README.md)
+
 [Launch the newest verified NBA owner](launch.md) · [Latest pregame board with quote and issue times](owner-runs/current-board.md) · [Last verified production run and season ledger](owner-runs/README.md) · [December 7 validation, picks and launch instructions](2026-12-07/README.md)
 
 The replacement owner passed cold and warm 340-game runs and a seven-game interrupted restart, with 30 steps and 288 verified files per return. [Release and qualification](2026-12-07/qualified-4e4087fc8147.md) · [Research coverage through finding 147](2026-12-07/transfer-147/README.md)
