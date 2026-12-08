@@ -6,9 +6,11 @@ Run this command from any directory in the NCAA SageMaker Space. The installed l
 bash ~/sports-edge-lab/projects/ncaa_basketball/releases/v15_t15_maximin/RUN_CURRENT_V15.sh
 ```
 
-The qualified executable is 2,136,481 bytes. Its SHA-256 is `dcab038cfa16486a705c1395c9da27ddd9903a7b2a59145d0bc8107d6542b03f`. To check the installed release without starting a main run, add `--verify-only`. The separate pinned download launcher can restore the executable on a fresh project Space using the project’s private release store.
+The qualified executable is 2,194,540 bytes. Its SHA-256 is `7be0eb8f0ca8ee2aa9ececd3a371e9ec8ea467f0273e4f21dae673b64b9e2af0`. Add `--verify-only` to verify the installed release. The launcher can recover missing or damaged launcher and executable files from the project release store.
 
-All seven SageMaker scenarios passed, including cold and warm combined starts, interruption, resume, men only, women only and a production-sized combined replay. A separate read-only restore used the latest signed production checkpoints and verified 89,914 source files for men and 66,147 for women. Counts were 6,087 men’s and 5,786 women’s fixtures, including 2,014 and 1,962 completed games. The owner controls the next main launch. [Release and qualification evidence](release.json)
+The previous owner completed its work but lost older priced picks when a provider refresh returned empty. This release recovers issued picks from the signed checkpoint and the most recent published eight-day ledger, checks the fixture, price and clocks, and labels retained prices as last known. A newer executable quote takes precedence. An identical side, contract, quote and payout keep the earliest recorded side-issue clock. The forecast issue time identifies the score model update. The daily pages show the date, time and timezone for both the quote and issue.
+
+All seven SageMaker qualification scenarios passed. The combined full-size qualification restored the latest authenticated production checkpoints and replayed 1,945 men's and 799 women's provider work items with zero new paid requests. Those checkpoints cover 2,014 and 1,963 completed games. The separate launcher checks exercised missing files, tampered files and an unrelated working directory. The owner launches the next main run. [Release and qualification evidence](release.json)
 
 | Stage | Work reported by each division |
 |---|---|
@@ -16,7 +18,7 @@ All seven SageMaker scenarios passed, including cold and warm combined starts, i
 | 2/8 | Restore signed return members, source files and completed tasks |
 | 3/8 | Recover saved forecasts, fitted models and original issue times |
 | 4/8 | Reconcile official fixtures, score clocks and authenticated schedule witnesses |
-| 5/8 | Replay cached menus, refresh current picks and recover eligible historical alternate lines |
+| 5/8 | 5.1 replay cached receipts, 5.2 refresh the current Kalshi menu, 5.3 publish original issue clocks, 5.4 recover historical alternatives |
 | 6/8 | Validate forecasts and challengers against Kalshi on matched games and contracts |
 | 7/8 | Finalize scores, back up sources, verify the immutable return and deliver public files to GitHub |
 | 8/8 | Verify the owner pointer and reconstruct return contents in qualification |

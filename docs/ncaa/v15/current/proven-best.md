@@ -6,8 +6,8 @@ A certified contract has sufficient exact-T−15 evidence to prove that its smal
 |---|---|---:|---:|---:|---:|
 | Men | Spread | 198/2,014 | 112/198 | 100/198 | 27 |
 | Men | Total | 189/2,014 | 108/189 | 99/189 | 25 |
-| Women | Spread | 102/1,962 | 60/102 | 55/102 | 12 |
-| Women | Total | 71/1,962 | 43/71 | 40/71 | 7 |
+| Women | Spread | 102/1,963 | 60/102 | 55/102 | 12 |
+| Women | Total | 71/1,963 | 43/71 | 40/71 | 7 |
 
 Neither division has a proven two-season spread or total model champion. The required 2024–25 denominator is zero because these Kalshi products were first listed in November 2025. Winners have a separate historical evidence requirement, and earlier coverage also does not establish a two-season winner champion. The empirical 2026–27 winner leaders were correct on 591 of 818 matched men’s games and 160 of 196 matched women’s games. All other grades and market coverage remain visible by evidence class.
 

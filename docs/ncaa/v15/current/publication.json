@@ -1,12 +1,13 @@
 {
   "date_pacific": "2026-12-07",
-  "issued_at": "2026-12-08T04:29:31.764569Z",
+  "issued_at": "2026-12-08T05:41:12.253505Z",
   "scope": "2026–27 NCAA Division I men and women",
-  "board_receipt": "pregame-refresh-dec07-2026.json",
+  "board_receipt": "pregame-refresh-dec07-2136.json",
   "coverage_and_hashes": "verification.json",
   "owner_return_receipts": "recovery.json",
   "release_qualification": "release.json",
   "paired_validation": "paired-validation-dec07/README.md",
   "project_forecast_validation": "validation-2026-12-07-2020/README.md",
-  "previous_edition": "https://github.com/alvaromendizabal/sports-edge-lab/blob/75411048158f3e55de48de17c5cac01a62d5f28b/docs/ncaa/v15/current/publication.json"
+  "previous_edition": "https://github.com/alvaromendizabal/sports-edge-lab/blob/243ab0c67890f0261d38bf9ad50fab6796d7996c/docs/ncaa/v15/current/publication.json",
+  "historical_receiving_validation": "../research/2026-12-07-historical-curves/README.md"
 }
