@@ -1,0 +1,36 @@
+league,published_family,complete_pre_monday_scorecards
+ncaam,FBS binary score-tail sensitivities,24
+ncaam,FBS prior-season frozen selector,8
+ncaam,Frozen components,45
+ncaam,Historical alternate-curve selector,24
+ncaam,NBA native-only team residual,28
+ncaam,NCAA archived opinions and NFL alternate-line transfer,272
+ncaam,NFL and FBS receiving policies,506
+ncaam,Native policies,44
+ncaam,Native team score tails,2
+ncaam,Nearest-strike and score-tail validation,48
+ncaam,Postseason score & paired-score error transfers,64
+ncaam,Provider policies,24
+ncaam,Separate team total tails,6
+ncaam,Signed forecast archive,9286
+ncaam,Signed provider scoring,6
+ncaam,Transfer panel,28
+ncaam,Weekly expert validation,72
+ncaam,Weekly market-offset stack,32
+ncaaw,FBS binary score-tail sensitivities,24
+ncaaw,FBS prior-season frozen selector,8
+ncaaw,Frozen components,35
+ncaaw,Historical alternate-curve selector,24
+ncaaw,NBA native-only team residual,28
+ncaaw,NCAA archived opinions and NFL alternate-line transfer,272
+ncaaw,NFL and FBS receiving policies,506
+ncaaw,Native policies,44
+ncaaw,Nearest-strike and score-tail validation,48
+ncaaw,Postseason score & paired-score error transfers,64
+ncaaw,Provider policies,24
+ncaaw,Separate team total tails,6
+ncaaw,Signed forecast archive,3836
+ncaaw,Signed provider scoring,6
+ncaaw,Transfer panel,28
+ncaaw,Weekly expert validation,72
+ncaaw,Weekly market-offset stack,32

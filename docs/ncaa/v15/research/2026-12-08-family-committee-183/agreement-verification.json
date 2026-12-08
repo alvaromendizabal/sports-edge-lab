@@ -1,0 +1,22 @@
+{
+  "canonical_promotions": 0,
+  "donor_registration": "tracks/nfl/current/research/v15-owner-repair-20261208/witnessed-tail/registration.json",
+  "fixed_and_weekly_decisions": 59481,
+  "frozen_intake": 183,
+  "held": 6609,
+  "ncaa_registration": "7979ab4bef95e187f71a131ea493032533745044",
+  "output_sha256": {
+    "agreement-held.csv.gz": "63b2b787d2c89f80d36580e3d14dead8b96fc323eea6faa3d3155a10173d30c1",
+    "agreement-locks.csv": "18a0d1626ae24fae4eda1be743d370454cd9920a05b06b78b7a70d254be42834",
+    "agreement-scorecards.csv": "1f534b7ce216b431913f9d79ad86d6aaec3af73a83e66e443674615e344222d0"
+  },
+  "prospective_issues": 0,
+  "scorecards": 108,
+  "source_sha256": {
+    "research/2026-12-07-expanded-provider-cohort/neighbors/ncaam-decisions.csv.gz": "1aa902c850edbe863003c9ec844bc9d72898479b91f08120338115cd31f49021",
+    "research/2026-12-07-expanded-provider-cohort/neighbors/ncaaw-decisions.csv.gz": "476ca5ad01e6d5d965ed5e97909e871ea87564f877742958546798f2da8ed727",
+    "research/2026-12-07-fbs173-binary-score-tail/ncaam-decisions.csv.gz": "83e3690706f583cc1b929c9b909a30ceea733652ac0c7f54f6489ae126c01612",
+    "research/2026-12-07-fbs173-binary-score-tail/ncaaw-decisions.csv.gz": "a6571c5e1db4fbbafcb9df4a257c9d0ecf48489103cdd3ef0988c67b0769d21a",
+    "research/2026-12-07-nfl-market-residuals/held-contracts.csv.gz": "958e5b3a9fc81e47103af34d49678d815fdef458dd23b6a9c22e00d8180db0d9"
+  }
+}

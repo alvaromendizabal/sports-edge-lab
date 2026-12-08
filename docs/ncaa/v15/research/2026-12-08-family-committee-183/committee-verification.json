@@ -1,0 +1,34 @@
+{
+  "base_refits": 0,
+  "canonical_promotions": 0,
+  "certified_projection_exclusions": [],
+  "eligible_rows": 9054,
+  "frozen_register": 183,
+  "held_outcome_flip_unchanged": true,
+  "independent_new_issues": 0,
+  "inputs_sha256": {
+    "held-comparison.csv.gz": "9dd6014988af261e33a89dec0b62c444817bdb0b2000c4ee837015a454777093",
+    "held-contracts.csv.gz": "958e5b3a9fc81e47103af34d49678d815fdef458dd23b6a9c22e00d8180db0d9",
+    "ncaam-spread-observed.npz": "676e4cbe68f6306ea26525d589402fee163286284bcd3459889c9ed1e0b4a9c0",
+    "ncaam-spread-provider_observed.npz": "0d522b137f17496f1e61a4c6c8c8772480d3d7e8dca91439ef1b2f60d89fd9f5",
+    "ncaam-total-observed.npz": "99d6dcb1d86c16460ac910b9d83c611ee19e6bdfed43ce87f9aa5389005b1dc7",
+    "ncaam-total-provider_observed.npz": "1f61de7c911f0db6165234fc9439733084c152e49a0f0d0e3abe674940f7697a",
+    "ncaam-winner-provider_observed.npz": "1b2825a06b55aa9f85326fe591798ef740b61a2905e18ec5a02d7f3ea0410012",
+    "ncaam-winner-verified.npz": "2a7805da93248e756793b1c21229ee4d0d47fcca06a97ebdc2376b05b8371ccd",
+    "ncaaw-spread-observed.npz": "9cb218d5350f65124da89df82d17d379c1ae42ece4cd69cbd79647c26e173df1",
+    "ncaaw-spread-provider_observed.npz": "b767bc4e5ccecba5d5d6ee0269d1dce5c81a769b14685d60da01eaab3176fcd1",
+    "ncaaw-total-observed.npz": "324c254f5bb134e8928727e3be1f56c3f7be00bfe2788a8c149fd41f16d96e28",
+    "ncaaw-total-provider_observed.npz": "b6e3191f20e4e43c883339a1f911f6d0e7fbb632babcce6aaf4148863e3ebf27",
+    "ncaaw-winner-provider_observed.npz": "cbcecf9b50b1b94719613378d4c53915b29640a4d4cd6d47a03e639d8f64b00a",
+    "ncaaw-winner-verified.npz": "1d0ed3d1f795bef675549efc3b262bb9a4470dd599305ffdf10a5e12772c714b"
+  },
+  "outputs_sha256": {
+    "committee-scorecards.csv": "21e30c7873c02e331c504ea5ad7fb8e7fde168c1382beb4e89e8d89fb39534b8",
+    "held-decisions.csv.gz": "fd15c391a92b534a9e4f5aa39f5dc45b617caa9cb94b98a6a3f5392a06059728",
+    "weekly-elections.csv": "9a11205a2734ef5baff4c43212fd1517b2b119b4da73fc3c3852ce95a9a1620c"
+  },
+  "policy_decisions": 36216,
+  "registration": "7f679277259141075f8105d2fe154e0b97c3d902",
+  "source_scorecards": 64,
+  "weekly_locks": 69
+}

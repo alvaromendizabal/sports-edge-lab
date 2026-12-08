@@ -1,0 +1,32 @@
+{
+  "canonical_promotions": 0,
+  "dated_prior_unique_market_rows": 365,
+  "earlier_fixed_candidates": [
+    "kalshi",
+    "fixed_curve",
+    "adaptive_curve",
+    "half_fixed_market",
+    "half_adaptive_market"
+  ],
+  "held_policy_decisions": 18108,
+  "held_rows": 9054,
+  "independent_issues": 0,
+  "input_sha256": {
+    "research/2026-12-07-2230-repricing/ncaam-decisions.csv.gz": "aa0ced716f19d967d67a385bcf5434aee3f6901c5407d01016265fc00f7f46a3",
+    "research/2026-12-07-2230-repricing/ncaaw-decisions.csv.gz": "6b6b6a473366593569789f5cf7ac6ae2d3949f67073f7002ba098e7bf4c99909",
+    "research/2026-12-07-2230-repricing/study.json": "2c621db4fd4d6243749d4e9d9861a1508ca055d7d9893171af2232314071b863",
+    "research/2026-12-07-historical-curves/decisions.csv.gz": "dc81eb1eee01592006bb8faead7fb0d5d3535f5d115829ebe3646ad268f67f33",
+    "research/2026-12-07-nfl-market-residuals/held-contracts.csv.gz": "958e5b3a9fc81e47103af34d49678d815fdef458dd23b6a9c22e00d8180db0d9",
+    "research/2026-12-08-fbs-intake-176/historical-outcome-clocks.csv.gz": "b9653b7b4b74c88163e0be3b089ee6981b5579ec572f6f779d925575882443f1"
+  },
+  "new_fixed_prior_choices": 12,
+  "output_sha256": {
+    "prior-elections.csv": "b762e0415997b6840e9129d2c3e84dfa920282e8f8a82516627bcfcb522793af",
+    "prior-held-decisions.csv.gz": "0602eaa48b73c2e2447b74d86d8ec547972dc124762d340d5703af24167efd23",
+    "prior-scorecards.csv": "af12f9495e150035650dc7d092fa6a95a24d5d7b3674ff93ea679f65f7a4526c"
+  },
+  "prior_scope": "Historical signed regular and tournament samples. Overlapping native semifinal sensitivity is a separate source class and was already tested.",
+  "prior_unique_market_rows": 564,
+  "registration": "7f679277259141075f8105d2fe154e0b97c3d902",
+  "scorecards": 32
+}
