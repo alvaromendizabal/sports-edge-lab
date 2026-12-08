@@ -1,0 +1,55 @@
+{
+  "production_manifest": "c85841f658545c9165292b3376e7ade6b445a94e9bdbfd3772b2066b9e7a6e6c",
+  "s3_key": "tracks/ncaaf/derived/fbs_v171/preparation/historical-subscription/sha256/c1557bab130631838ebce42f9b7d689b14b98475289c154a459428441e1e2666/check.json",
+  "selected": [],
+  "per_game": [
+    {
+      "game_id": "401862783",
+      "counts": {
+        "200": 1359,
+        "404": 658
+      },
+      "cached": 95,
+      "credits": 0,
+      "start": "2026-09-19T23:15:00Z",
+      "end": "2026-09-26T23:15:00Z",
+      "unique": 2017,
+      "rows": 0,
+      "away": "Houston Christian",
+      "home": "North Texas",
+      "market": "spread"
+    },
+    {
+      "game_id": "401862793",
+      "counts": {
+        "200": 1099,
+        "404": 918
+      },
+      "cached": 94,
+      "credits": 0,
+      "start": "2026-09-26T19:15:00Z",
+      "end": "2026-10-03T19:15:00Z",
+      "unique": 2017,
+      "rows": 0,
+      "away": "Samford",
+      "home": "UAB",
+      "market": "spread"
+    },
+    {
+      "game_id": "401864507",
+      "counts": {
+        "200": 1838,
+        "404": 179
+      },
+      "cached": 104,
+      "credits": 0,
+      "start": "2026-09-13T02:15:00Z",
+      "end": "2026-09-20T02:15:00Z",
+      "unique": 2017,
+      "rows": 0,
+      "away": "North Dakota State",
+      "home": "Sacramento State",
+      "market": "total"
+    }
+  ]
+}
