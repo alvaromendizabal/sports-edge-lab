@@ -1,11 +1,23 @@
 {
   "README.md": {
-    "bytes": 10005,
-    "sha256": "45a69cdae2bf817db9563d9fcbf6741a55a41c287b6ea6490532dcf948a60536"
+    "bytes": 11883,
+    "sha256": "a59a60b2a71c43cce48df591668524c51f8b975d771bed890300ee8180a11577"
   },
   "counts.json": {
     "bytes": 1458,
     "sha256": "8e81ca466237bd65200a92383defc1c1462ad5b5b0fbae50eae22f94e31eea41"
+  },
+  "evidence/all-recovered-provider-cutoffs.csv.gz": {
+    "bytes": 125042,
+    "sha256": "c7c148232f0acc7114fb24f1b5adc4d52309c03cd46e799d61404fb4766cd455"
+  },
+  "evidence/cache-inventory-receipt.json": {
+    "bytes": 1078,
+    "sha256": "dd7bcacc9d9a5a8073f2d15c02e4f1998b172737f9bf2588de6a1f8c9ee788f2"
+  },
+  "evidence/cache-reconstructed-grades.csv": {
+    "bytes": 4376,
+    "sha256": "f921204becf14d53e61793ae2d6ace30dd45c4b4a1515504b89a025c90dec776"
   },
   "evidence/catalog-events.csv.gz": {
     "bytes": 728591,
@@ -52,20 +64,20 @@
     "sha256": "009f02a382a90d8a0ff6449569d7d5c16d1143742b7e33bf7c39b76bc781e326"
   },
   "fixtures.csv": {
-    "bytes": 3043532,
-    "sha256": "4488d58cd6c0111ebf3e851f6ffecc117bd93a7bc57a3f84ddbbc18a9ef9368c"
+    "bytes": 3043452,
+    "sha256": "2de98833933ba220ab000d0dd2ae7162127adf554ea793507a5101795123a932"
   },
   "kalshi-events.csv": {
-    "bytes": 2970636,
-    "sha256": "7ef08b5be39e6509ea605c6ad02c347b21cab137d4be8ea481238aae2a962140"
+    "bytes": 2968780,
+    "sha256": "df3c6e06fb0037fbef7e192437df253ffddf1e31dee6425462d369b4aa2d13eb"
   },
   "kalshi-games.csv": {
-    "bytes": 1081961,
-    "sha256": "8cad2a35f5b25858aef1857fa3a6e96576ee92e974b6eb69f6a3bfcb7bd090be"
+    "bytes": 1081954,
+    "sha256": "5952073073ecd77b627cb01e5233dd6083c00cb1a711d5ed4948de07fa8f7c28"
   },
   "market-evidence.csv.gz": {
-    "bytes": 521929,
-    "sha256": "bc7fc15ea044eb790db166083489bcea0dde307b31efb50abd55874264dbd1bf"
+    "bytes": 551853,
+    "sha256": "872c9d9097decf37cb3eea3a86da14e97239295c3bb7b671c2484cf7c2aee96a"
   },
   "milestone-market-evidence.csv": {
     "bytes": 8151,
