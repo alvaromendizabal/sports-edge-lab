@@ -1,0 +1,64 @@
+summary,panel,method,setting,name,role,correct,graded,kalshi,model_only,kalshi_only,primary_input,alternative_model_fallback,market_fallback
+weekly,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,143_team_market_residual,27,earlier_week_selector,weekly,138,259,148,37,47,253,0,6
+highest,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,143_team_market_residual,3,"(0, 8, 0.5)",sensitivity,148,259,148,34,34,253,0,6
+primary,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,143_team_market_residual,22,"(84, 8, 1.0)",primary,138,259,148,42,52,253,0,6
+weekly,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,145_preseason_point_error,36,earlier_week_selector,weekly,138,259,148,33,43,259,0,0
+highest,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,145_preseason_point_error,24,"(24, False, True, 0.5)",sensitivity,141,259,148,30,37,259,0,0
+primary,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,145_preseason_point_error,22,"(8, True, False, 1.0)",primary,133,259,148,41,56,259,0,0
+weekly,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,144_archived_confidence,51408,earlier_week_selector,weekly,137,259,148,18,29,30,160,69
+highest,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,144_archived_confidence,996,control|0.505|896505f31473803ecd63defc3089df1d8804f39fe7bc3842713590ecbb32b00f|tensorflow_mlp,sensitivity,150,259,148,8,6,30,0,229
+weekly,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,143_team_market_residual,27,earlier_week_selector,weekly,184,338,184,51,51,330,0,8
+highest,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,143_team_market_residual,24,"(84, 24, 0.5)",sensitivity,193,338,184,36,27,330,0,8
+primary,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,143_team_market_residual,22,"(84, 8, 1.0)",primary,183,338,184,66,67,330,0,8
+weekly,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,145_preseason_point_error,36,earlier_week_selector,weekly,174,338,184,47,57,338,0,0
+highest,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,145_preseason_point_error,24,"(24, False, True, 0.5)",sensitivity,178,338,184,40,46,338,0,0
+primary,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,145_preseason_point_error,22,"(8, True, False, 1.0)",primary,171,338,184,53,66,338,0,0
+weekly,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,144_archived_confidence,51408,earlier_week_selector,weekly,168,338,184,38,54,67,228,43
+highest,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,144_archived_confidence,17482,half_curve|0.505|34ca875a0c506402a57d190f92e469695eedddb360a7f8df0cdf54d9f92a5861|tensorflow_mlp,sensitivity,191,338,184,41,34,38,300,0
+weekly,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,143_team_market_residual,27,earlier_week_selector,weekly,68,126,72,25,29,121,0,5
+highest,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,143_team_market_residual,10,"(28, 2, 1.0)",sensitivity,74,126,72,25,23,121,0,5
+primary,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,143_team_market_residual,22,"(84, 8, 1.0)",primary,66,126,72,23,29,121,0,5
+weekly,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,145_preseason_point_error,36,earlier_week_selector,weekly,63,126,72,17,26,126,0,0
+highest,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,145_preseason_point_error,18,"(8, True, True, 0.5)",sensitivity,70,126,72,16,18,126,0,0
+primary,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,145_preseason_point_error,22,"(8, True, False, 1.0)",primary,58,126,72,18,32,126,0,0
+weekly,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,144_archived_confidence,51192,earlier_week_selector,weekly,72,126,72,0,0,0,0,126
+highest,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,144_archived_confidence,0,control|0.505|0015c33327a45bdf139970f8875dfa2a743512bb164a368b502b0826c9df28a0|tensorflow_mlp,sensitivity,72,126,72,0,0,0,0,126
+weekly,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,143_team_market_residual,27,earlier_week_selector,weekly,171,338,193,48,70,324,0,14
+highest,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,143_team_market_residual,15,"(28, 24, 0.5)",sensitivity,183,338,193,26,36,324,0,14
+primary,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,143_team_market_residual,22,"(84, 8, 1.0)",primary,171,338,193,52,74,324,0,14
+weekly,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,145_preseason_point_error,36,earlier_week_selector,weekly,176,338,193,39,56,338,0,0
+highest,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,145_preseason_point_error,18,"(8, True, True, 0.5)",sensitivity,180,338,193,38,51,338,0,0
+primary,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,145_preseason_point_error,22,"(8, True, False, 1.0)",primary,159,338,193,45,79,338,0,0
+weekly,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,144_archived_confidence,51192,earlier_week_selector,weekly,192,338,193,13,14,67,2,269
+highest,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,144_archived_confidence,23324,half_curve|0.55|5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478|xgboost,sensitivity,202,338,193,34,25,109,228,1
+weekly,displayed winner,143_team_market_residual,27,earlier_week_selector,weekly,228,340,226,5,3,340,0,0
+highest,displayed winner,143_team_market_residual,2,"(0, 2, 2.0)",sensitivity,232,340,226,16,10,340,0,0
+primary,displayed winner,143_team_market_residual,22,"(84, 8, 1.0)",primary,228,340,226,5,3,340,0,0
+weekly,displayed winner,144_archived_confidence,324,earlier_week_selector,weekly,226,340,226,0,0,0,0,340
+highest,displayed winner,144_archived_confidence,29,control|0.525|b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_point|signed sport-only point,sensitivity,230,340,226,8,4,26,0,314
+weekly,positive size spread,143_team_market_residual,27,earlier_week_selector,weekly,175,340,183,50,58,334,0,6
+highest,positive size spread,143_team_market_residual,6,"(0, 24, 0.5)",sensitivity,188,340,183,42,37,334,0,6
+primary,positive size spread,143_team_market_residual,22,"(84, 8, 1.0)",primary,176,340,183,61,68,334,0,6
+weekly,positive size spread,145_preseason_point_error,36,earlier_week_selector,weekly,177,340,183,42,48,340,0,0
+highest,positive size spread,145_preseason_point_error,1,"(2, False, True, 1.0)",sensitivity,182,340,183,61,62,340,0,0
+primary,positive size spread,145_preseason_point_error,22,"(8, True, False, 1.0)",primary,177,340,183,54,60,340,0,0
+weekly,positive size spread,144_archived_confidence,351,earlier_week_selector,weekly,182,340,183,47,48,108,166,66
+highest,positive size spread,144_archived_confidence,258,offset16|0.515|nba_mean_calibrated_2901b1f4_b6789cd8|registered equal-weight pair blend,sensitivity,195,340,183,69,57,154,163,23
+weekly,positive size total,143_team_market_residual,27,earlier_week_selector,weekly,172,340,194,54,76,328,0,12
+highest,positive size total,143_team_market_residual,6,"(0, 24, 0.5)",sensitivity,186,340,194,38,46,328,0,12
+primary,positive size total,143_team_market_residual,22,"(84, 8, 1.0)",primary,178,340,194,55,71,328,0,12
+weekly,positive size total,145_preseason_point_error,36,earlier_week_selector,weekly,172,340,194,37,59,340,0,0
+highest,positive size total,145_preseason_point_error,30,"(24, True, True, 0.5)",sensitivity,181,340,194,31,44,340,0,0
+primary,positive size total,145_preseason_point_error,22,"(8, True, False, 1.0)",primary,166,340,194,47,75,340,0,0
+weekly,positive size total,144_archived_confidence,405,earlier_week_selector,weekly,194,340,194,6,6,11,189,140
+highest,positive size total,144_archived_confidence,139,half_curve|0.505|7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_point|signed sport-only point,sensitivity,198,340,194,12,8,12,328,0
+weekly,positive size winner,143_team_market_residual,27,earlier_week_selector,weekly,227,337,225,5,3,337,0,0
+highest,positive size winner,143_team_market_residual,2,"(0, 2, 2.0)",sensitivity,231,337,225,16,10,337,0,0
+primary,positive size winner,143_team_market_residual,22,"(84, 8, 1.0)",primary,227,337,225,5,3,337,0,0
+weekly,positive size winner,144_archived_confidence,324,earlier_week_selector,weekly,225,337,225,0,0,0,0,337
+highest,positive size winner,144_archived_confidence,29,control|0.525|b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_point|signed sport-only point,sensitivity,229,337,225,8,4,26,0,311
+weekly,winner,143_team_market_residual,27,earlier_week_selector,weekly,222,338,225,3,6,338,0,0
+highest,winner,143_team_market_residual,8,"(0, 24, 2.0)",sensitivity,229,338,225,9,5,338,0,0
+primary,winner,143_team_market_residual,22,"(84, 8, 1.0)",primary,224,338,225,5,6,338,0,0
+weekly,winner,144_archived_confidence,104976,earlier_week_selector,weekly,223,338,225,4,6,22,0,316
+highest,winner,144_archived_confidence,17658,control|0.6|896505f31473803ecd63defc3089df1d8804f39fe7bc3842713590ecbb32b00f|tensorflow_mlp,sensitivity,233,338,225,10,2,30,0,308

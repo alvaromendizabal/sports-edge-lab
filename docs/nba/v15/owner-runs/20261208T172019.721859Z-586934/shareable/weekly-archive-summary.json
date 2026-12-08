@@ -1,0 +1,108 @@
+{
+  "decisions": 35828,
+  "independent_issues": 0,
+  "new_base_fits": 0,
+  "offset_fits": 180,
+  "panels": {
+    "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": {
+      "best_within_receiver": 142,
+      "graded": 259,
+      "market": 148,
+      "primary_offset": 134,
+      "primary_vote": 141,
+      "prior_original_settings": 1904,
+      "usable_settlement_clocks": 259
+    },
+    "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": {
+      "best_within_receiver": 182,
+      "graded": 338,
+      "market": 184,
+      "primary_offset": 182,
+      "primary_vote": 178,
+      "prior_original_settings": 1904,
+      "usable_settlement_clocks": 338
+    },
+    "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": {
+      "best_within_receiver": 72,
+      "graded": 126,
+      "market": 72,
+      "primary_offset": 69,
+      "primary_vote": 72,
+      "prior_original_settings": 1896,
+      "usable_settlement_clocks": 126
+    },
+    "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": {
+      "best_within_receiver": 192,
+      "graded": 338,
+      "market": 193,
+      "primary_offset": 189,
+      "primary_vote": 192,
+      "prior_original_settings": 1896,
+      "usable_settlement_clocks": 338
+    },
+    "displayed winner": {
+      "best_within_receiver": 226,
+      "graded": 340,
+      "market": 226,
+      "primary_offset": 226,
+      "primary_vote": 223,
+      "prior_original_settings": 12,
+      "usable_settlement_clocks": 0
+    },
+    "positive size spread": {
+      "best_within_receiver": 179,
+      "graded": 340,
+      "market": 183,
+      "primary_offset": 179,
+      "primary_vote": 163,
+      "prior_original_settings": 13,
+      "usable_settlement_clocks": 299
+    },
+    "positive size total": {
+      "best_within_receiver": 186,
+      "graded": 340,
+      "market": 194,
+      "primary_offset": 174,
+      "primary_vote": 180,
+      "prior_original_settings": 15,
+      "usable_settlement_clocks": 292
+    },
+    "positive size winner": {
+      "best_within_receiver": 225,
+      "graded": 337,
+      "market": 225,
+      "primary_offset": 225,
+      "primary_vote": 222,
+      "prior_original_settings": 12,
+      "usable_settlement_clocks": 0
+    },
+    "winner": {
+      "best_within_receiver": 231,
+      "graded": 338,
+      "market": 225,
+      "primary_offset": 228,
+      "primary_vote": 223,
+      "prior_original_settings": 3888,
+      "usable_settlement_clocks": 338
+    }
+  },
+  "register_through": 131,
+  "registration": "77b3c17faff45b2c251d66b3560a1de9d7ba1d20",
+  "rules": [
+    "expanding_eta_0",
+    "expanding_eta_0.125",
+    "expanding_eta_0.25",
+    "expanding_eta_0.5",
+    "four_week_eta_0",
+    "four_week_eta_0.125",
+    "four_week_eta_0.25",
+    "four_week_eta_0.5",
+    "earlier_week_selector",
+    "offset_l2_1",
+    "offset_l2_4",
+    "offset_l2_16",
+    "offset_l2_64"
+  ],
+  "scorecards": 117,
+  "weekly_panel_freezes": 68
+}
