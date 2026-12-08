@@ -7,6 +7,8 @@ Men’s and women’s results use separate fixture ledgers and policy registries
 | Men | 6,087 / 2,003 | 319 | [Daily boards](ncaam/README.md) · [Picks and clocks](ncaam/picks-with-times.md) | [All fixture rows](ncaam/fixtures.csv.gz) | [Validation and gaps](ncaam/exact-regrade/README.md) | [Matched scorecard](ncaam/provider-scorecard.md) |
 | Women | 5,786 / 1,958 | 279 | [Daily boards](ncaaw/README.md) · [Picks and clocks](ncaaw/picks-with-times.md) | [All fixture rows](ncaaw/fixtures.csv.gz) | [Validation and gaps](ncaaw/exact-regrade/README.md) | [Matched scorecard](ncaaw/provider-scorecard.md) |
 
+[SHA-256-guarded shared launch and stage guide](launch.md) · [Release qualification](release.json) · [Delivery verification](verification.json)
+
 ## Original forecasts repriced on native T−15 evidence
 
 Coverage counts are settled targets among completed games. Certified spread and total rows require proof that the chosen contract maximized the smaller of the two gross payouts across the whole eligible market. Best-observed rows include certified games and retain the strongest verified pair where the full menu could not be established. In the matched column, the first number is the saved model’s correct count, the second is Kalshi’s, and the denominator is identical. Neither payout floor nor cap was applied.
@@ -26,18 +28,20 @@ Coverage counts are settled targets among completed games. Certified spread and 
 
 ## Kalshi through The Odds API
 
-New requests used the existing subscription with `bookmakers=kalshi`. There were 498 men’s and 500 women’s bulk historical request times, followed by 1,583 and 326 event-level requests covering primary and alternate markets. For each fixture the study uses the latest eligible provider snapshot at or before the established T−15 cutoff. Its quote clock can precede T−15. These observations add no newly certified exact-cutoff prices. Named complementary half-point contracts carry official-score outcomes. Equal-price controls require known native NO orientation.
+New requests used the existing subscription with `bookmakers=kalshi`. There were 506 men’s and 500 women’s bulk historical request times, with 1,590 and 326 event-level requests covering primary and alternate markets. For each fixture the study uses the latest eligible provider snapshot at or before the established T−15 cutoff. Its quote clock can precede T−15. These observations add no newly certified exact-cutoff prices. Named complementary half-point contracts carry official-score outcomes. Equal-price controls require known native NO orientation.
 
 | Division | Market | Paired targets | Timely saved forecast correct / graded | Saved vs Kalshi / matched | Kalshi on all price-resolved controls |
 |---|---|---:|---:|---:|---:|
-| Men | Winner | 1,108 | 104/154 | 104 vs 108 / 152 | 809/1,104 |
-| Men | Spread | 981 | 84/146 | 84 vs 74 / 144 | 539/973 |
-| Men | Total | 1,193 | 69/158 | 67 vs 87 / 156 | 607/1,172 |
+| Men | Winner | 1,115 | 104/154 | 104 vs 108 / 152 | 813/1,111 |
+| Men | Spread | 988 | 84/146 | 84 vs 74 / 144 | 540/980 |
+| Men | Total | 1,200 | 69/158 | 67 vs 87 / 156 | 611/1,179 |
 | Women | Winner | 149 | 21/26 | 21 vs 21 / 26 | 128/149 |
 | Women | Spread | 130 | 11/25 | 11 vs 12 / 25 | 73/126 |
 | Women | Total | 213 | 22/32 | 22 vs 17 / 32 | 105/193 |
 
 [Men’s selected provider targets](ncaam/provider-targets.csv) · [Men’s missing games and inputs](ncaam/provider-gaps.csv.gz) · [Women’s selected provider targets](ncaaw/provider-targets.csv) · [Women’s missing games and inputs](ncaaw/provider-gaps.csv.gz)
+
+**Schedule repair.** Pregame school publications resolved eight historical men’s tip times. Seven games yielded a winner, spread and total selection. Those 21 provider targets are included above. The dated target and source tables explain the unresolved Liberty–High Point minute and the missing Bethesda–Hawaiʻi market. [School schedule evidence and incremental results](ncaam/school-tip-recovery/README.md)
 
 ## What the model archive showed
 
@@ -46,6 +50,8 @@ New requests used the existing subscription with `bookmakers=kalshi`. There were
 The audit verified 6,485 distinct signed forecast files. Of the 3,487 covering 2026–27, 1,027 men’s and 73 women’s standalone files supplied a direct graded decision, with 18 more men’s and one women’s paired team-score recipe. The archive comparison covered feature selection and ablations, saved fits, calibrated predictions, blends and family ensembles. A separate frozen-component comparison tested residual distributions, single components, weighted and equal blends, agreement rules and a two-point gate. Each receiver kept its own cutoffs and contracts. Current-season rankings are selection-exposed. The evidence has yet to establish a two-holdout-season predictive winner for either division.
 
 [Best archive and matched-control results](../research/2026-12-07-evening/results.md) · [Recovered historical receipts](../research/2026-12-07-evening/recovery-audit.md) · [Earlier weekly transfer results](../research/2026-12-07/README.md)
+
+The independent two-season tournament study accounts for 268 games across four brackets. The 2024–25 spread and total products were unlisted. In 2025–26, historical provider observations supported 35 men’s spreads and 41 totals, and 36 women’s spreads and 64 totals. Each prior season has its own fixture accounting, clock checks and control results. [Historical tournament scorecards](../research/2026-12-07/historical-tournament/README.md)
 
 ## Why games have no certified grade
 

@@ -22,17 +22,17 @@
     "league": "ncaam",
     "market": "winner",
     "evidence": "provider_observed",
-    "full_control_population": 1104,
-    "control_correct": 809,
+    "full_control_population": 1111,
+    "control_correct": 813,
     "eligible_comparison_records": 717,
     "models_tied": 1,
     "top": [
       {
         "source": "Signed forecast archive",
         "policy": "frontier_7e966dcc62899e3eb61e33ad",
-        "n": 1104,
-        "c": 817,
-        "control": 809,
+        "n": 1111,
+        "c": 821,
+        "control": 813,
         "direct": 74
       }
     ]
@@ -79,25 +79,25 @@
     "league": "ncaam",
     "market": "spread",
     "evidence": "provider_observed",
-    "full_control_population": 973,
-    "control_correct": 539,
+    "full_control_population": 980,
+    "control_correct": 540,
     "eligible_comparison_records": 369,
     "models_tied": 2,
     "top": [
       {
         "source": "Provider policies",
         "policy": "issued_else_market",
-        "n": 973,
-        "c": 549,
-        "control": 539,
+        "n": 980,
+        "c": 550,
+        "control": 540,
         "direct": 146
       },
       {
         "source": "Provider policies",
         "policy": "frozen_residual_else_market",
-        "n": 973,
-        "c": 549,
-        "control": 539,
+        "n": 980,
+        "c": 550,
+        "control": 540,
         "direct": 143
       }
     ]
@@ -176,18 +176,18 @@
     "league": "ncaam",
     "market": "total",
     "evidence": "provider_observed",
-    "full_control_population": 1172,
-    "control_correct": 607,
+    "full_control_population": 1179,
+    "control_correct": 611,
     "eligible_comparison_records": 364,
     "models_tied": 1,
     "top": [
       {
         "source": "Provider policies",
         "policy": "T15_shorter_native",
-        "n": 1172,
-        "c": 607,
-        "control": 607,
-        "direct": 1172
+        "n": 1179,
+        "c": 611,
+        "control": 611,
+        "direct": 1179
       }
     ]
   },

@@ -7,13 +7,13 @@ The comparison includes registered native policies, frozen distributions, archiv
 | Market | Evidence | Best correct / matched | Kalshi correct / matched | Extra correct for 70% | Example leading policy |
 |---|---|---:|---:|---:|---|
 | Winner | Verified native winner | 591/818 (72.2%) | 586/818 | 0 | frontier 7e966dcc62899e3eb61e33ad |
-| Winner | Last provider snapshot by T−15 | 817/1,104 (74.0%) | 809/1,104 | 0 | frontier 7e966dcc62899e3eb61e33ad |
+| Winner | Last provider snapshot by T−15 | 821/1,111 (73.9%) | 813/1,111 | 0 | frontier 7e966dcc62899e3eb61e33ad |
 | Spread | Certified native maximin | 108/198 (54.5%) | 100/198 | 31 | agree with score5 else market |
 | Spread | Best observed native at T−15 | 683/1,189 (57.4%) | 671/1,189 | 150 | agree with score5 else market |
-| Spread | Last provider snapshot by T−15 | 549/973 (56.4%) | 539/973 | 133 | issued else market |
+| Spread | Last provider snapshot by T−15 | 550/980 (56.1%) | 540/980 | 136 | issued else market |
 | Total | Certified native maximin | 108/189 (57.1%) | 99/189 | 25 | earlier date score shrink10 |
 | Total | Best observed native at T−15 | 683/1,206 (56.6%) | 680/1,206 | 162 | frontier 49982d7ab21da54b75634b16 |
-| Total | Last provider snapshot by T−15 | 607/1,172 (51.8%) | 607/1,172 | 214 | T15 shorter native |
+| Total | Last provider snapshot by T−15 | 611/1,179 (51.8%) | 611/1,179 | 215 | T15 shorter native |
 
 ## Women
 

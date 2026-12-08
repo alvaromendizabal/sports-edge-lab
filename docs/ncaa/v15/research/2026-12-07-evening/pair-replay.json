@@ -1,22 +1,23 @@
 {
   "rule": "Maximize lower gross, then other gross, then lexicographically smallest native ticker. Independent pairing of both provider outcome IDs under the latest eligible observation.",
   "provider_archive_sha256": "fb40c05a3eab1037b8186eab3c144fe0cb8dbbf16f293536dd1b34bd8acef425",
+  "school_schedule_addendum_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
   "divisions": [
     {
       "league": "ncaam",
       "checked": {
-        "completed total": 1193,
-        "completed spread": 981,
+        "completed total": 1200,
+        "completed spread": 988,
         "issued spread": 24,
         "issued total": 35
       },
       "disagreements": 0,
       "cases": [],
       "source_markets": {
-        "total totals": 1081,
+        "total totals": 1088,
         "total alternate_totals": 112,
-        "spread spreads": 939,
-        "spread alternate_spreads": 42,
+        "spread spreads": 945,
+        "spread alternate_spreads": 43,
         "spread upcoming": 24,
         "total upcoming": 35
       },

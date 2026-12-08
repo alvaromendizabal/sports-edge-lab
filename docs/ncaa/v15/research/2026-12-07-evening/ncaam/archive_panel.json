@@ -62,14 +62,14 @@
     },
     {
       "comparison": "shared_control_population",
-      "correct": 546,
+      "correct": 547,
       "coverage": "provider_observed",
       "eligible_models": 361,
       "example": "frontier_a4b0cced1dc130264b179d85",
       "example_direct": 63,
-      "graded": 973,
+      "graded": 980,
       "market": "spread",
-      "matched_control": 539,
+      "matched_control": 540,
       "tied": 1
     },
     {
@@ -134,14 +134,14 @@
     },
     {
       "comparison": "shared_control_population",
-      "correct": 606,
+      "correct": 610,
       "coverage": "provider_observed",
       "eligible_models": 355,
       "example": "frontier_fa527f8537f8953a83f67f9e",
       "example_direct": 65,
-      "graded": 1172,
+      "graded": 1179,
       "market": "total",
-      "matched_control": 607,
+      "matched_control": 611,
       "tied": 2
     },
     {
@@ -158,14 +158,14 @@
     },
     {
       "comparison": "shared_control_population",
-      "correct": 817,
+      "correct": 821,
       "coverage": "provider_observed",
       "eligible_models": 710,
       "example": "frontier_7e966dcc62899e3eb61e33ad",
       "example_direct": 74,
-      "graded": 1104,
+      "graded": 1111,
       "market": "winner",
-      "matched_control": 809,
+      "matched_control": 813,
       "tied": 1
     },
     {

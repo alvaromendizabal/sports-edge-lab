@@ -14,13 +14,13 @@
       "2026-12-14"
     ],
     "board_count": 319,
-    "provider_targets": 3282,
-    "provider_specific_gap_rows": 2727,
+    "provider_targets": 3303,
+    "provider_specific_gap_rows": 2706,
     "all_final_game_market_pairs": 6009,
     "exact_policy_scorecards": 53,
     "board_sha256": "a7565f93d62d9affdc3f9d870275f65563cc17dbcc8dc2ca6db8024255160368",
-    "fixture_sha256": "aeec2a9d38d03d2f84b75ca9984e1244732c291722d2c018eb7b1179552e5a32",
-    "provider_sha256": "d8554ad036fd1e61d971f8a5c469931e4cb39498cd78191472cfa8f07876a334",
+    "fixture_sha256": "ddfa7a94398d7edbc5731163971d428a37f693aba5af724b38e779596b9844e5",
+    "provider_sha256": "4aecbe363b1aacb83397ccd16ab4862b7aff3225e5252e9be8df0c182a24ff17",
     "exact_scorecard_sha256": "1f287a67bd2f1177c295ed12cb98b742b024938f77f71b06094df4819c2100c5"
   },
   {

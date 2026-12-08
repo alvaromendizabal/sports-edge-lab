@@ -17,11 +17,11 @@ Each row compares the leading archive policy against Kalshi on identical contrac
 |---|---|---|---:|---:|---:|---:|
 | Men | spread | Native certified maximin | 105/198 (53.0%) | 100/198 | 56 | 2 |
 | Men | spread | Native best-observed pair at T−15 | 679/1,189 (57.1%) | 671/1,189 | 80 | 1 |
-| Men | spread | Latest provider observation by T−15 | 546/973 (56.1%) | 539/973 | 63 | 1 |
+| Men | spread | Latest provider observation by T−15 | 547/980 (55.8%) | 540/980 | 63 | 1 |
 | Men | total | Native certified maximin | 98/189 (51.9%) | 99/189 | 23 | 1 |
 | Men | total | Native best-observed pair at T−15 | 683/1,206 (56.6%) | 680/1,206 | 67 | 3 |
-| Men | total | Latest provider observation by T−15 | 606/1,172 (51.7%) | 607/1,172 | 65 | 2 |
-| Men | winner | Latest provider observation by T−15 | 817/1,104 (74.0%) | 809/1,104 | 74 | 1 |
+| Men | total | Latest provider observation by T−15 | 610/1,179 (51.7%) | 611/1,179 | 65 | 2 |
+| Men | winner | Latest provider observation by T−15 | 821/1,111 (73.9%) | 813/1,111 | 74 | 1 |
 | Men | winner | Native verified winner | 591/818 (72.2%) | 586/818 | 78 | 1 |
 | Women | spread | Native certified maximin | 59/102 (57.8%) | 55/102 | 19 | 5 |
 | Women | spread | Native best-observed pair at T−15 | 248/374 (66.3%) | 248/374 | 65 | 2 |
