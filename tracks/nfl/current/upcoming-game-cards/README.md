@@ -1,8 +1,10 @@
 # NFL upcoming game cards · December 7–14, 2026
 
-[Run the owner](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-d1b2d62f902f/README.md) · [Run progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/production-task-dispositions/) · [Open the interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../research/v15-weekly-expert-aggregation-20261207/README.md) · [All 272 regular-season fixtures](../research/v15-settled-contract-validation-20261207/season-fixtures-2026.csv)
+[Run the owner](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-a10a311fed60/README.md) · [Run progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/production-task-dispositions/) · [Open the interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../research/v15-weekly-expert-aggregation-20261207/README.md) · [All 272 regular-season fixtures](../research/v15-settled-contract-validation-20261207/season-fixtures-2026.csv)
 
 The 8:29:13 PM PT issue used 333 spread pairs and 247 total pairs across 15 verified future event responses. 26 picks have a freshly verified two-sided pair, and 14 winners have a separately timestamped team YES quote. Each card keeps the original quote and side-issue times.
+
+[Download the Week 13 validation and cards ZIP](https://github.com/alvaromendizabal/sports-edge-lab/raw/refs/heads/main/tracks/nfl/current/research/v15-release-a10a311fed60/NFL_V15_Week13_Validation_and_Cards.zip). The 50-file download includes every card image, validation counts, source code and quote clocks. SHA-256 `f89a99944c11f205c297ff7ca0c443b18f504208702c53928a42da17dda8a92d`.
 
 ## Validation on settled contracts
 
@@ -21,10 +23,10 @@ Six independent pre-cutoff decisions settled across three Dallas–Seattle contr
 ### Run the qualified owner
 
 ```bash
-bash /home/sagemaker-user/launch-nfl-v15-d1b2d62f902f.sh
+python3 /home/sagemaker-user/nfl_v15_a10a311fed60.py --run-owner
 ```
 
-Cold and warm qualification each completed 35/35 substages and 3,391/3,391 model tasks. [All 35 timings and stage totals](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/qualified-release/warm-progress.html) · [Guarded release](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-d1b2d62f902f/README.md)
+Cold and warm qualification completed 38/38 substages, 3,588/3,588 scientific jobs and 3,547/3,547 verified files each. The warm run reused 3,585 scientific results with zero failures. [Cold and warm qualification summary](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/qualified-release/warm-progress.html) · [Guarded owner guide](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-a10a311fed60/README.md)
 
 ## Monday, December 7
 
