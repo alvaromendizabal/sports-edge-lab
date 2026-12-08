@@ -24,6 +24,8 @@ The two-season winner nomination also scored 225/338. The qualified earlier hist
 
 ## Every missing game and quote
 
+The 1,700 target rows include 1,401 selected, settled contracts and 299 unresolved target rows. No selected contract was awaiting settlement or void in this census. The scorecard CSV reports correct, wrong and matched counts, plus 95% Wilson intervals for each model and for Kalshi. These intervals describe uncertainty within each observed population. Same-season model selection adds uncertainty beyond those intervals.
+
 Brooklyn at Chicago and Golden State at New Orleans both finished on December 7. Their native winner contracts settled, and both lack a verified two-sided winner price at T−15. Their spread and total menus also lack verified exact cutoff pairs. The subscription has earlier spread and total snapshots for both games.
 
 Across all 340 fixtures, native records established 16,409 exact two-sided prices among 66,328 listed contracts. The exact menu comparison could certify 259/340 spread lines and 126/340 total lines. The contract-level missing-price file includes the named rivals and indicates which could change first place. The games without a verified native menu appear separately in the fixture table.
