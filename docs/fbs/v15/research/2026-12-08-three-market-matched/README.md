@@ -1,4 +1,12 @@
-# Three FBS markets on identical fixtures
+# FBS 2026 football decisions on common fixtures
+
+All 901 FBS-involved finals had an outright outcome. A December 8 retrospective policy combining the NFL-derived preseason stack with an archived FBS football forecast scored **706/901 (78.36%)**. For the 890 available two-sided markets, the policy preserved each recorded stack decision, scoring **695/890** against **692/890** for Kalshi. On the other 11, the archived ridge and native-calibrated forecasts both supplied direct directions. All 11 picked the designated home team and were correct. A designated-home fallback on those 11 produced exactly the same decisions. The designated-home fallback matched every call from the two fitted football fallbacks. The two archived unconditional models alone scored 704/901.
+
+Across the full schedule, 703/901 reference directions were correct, including 11 derived only from last positive-volume trades. The historical paired-price control has 890 decisions. Selection used previously exposed 2026 results and the new policy has zero independently issued grades. Its 11 fallback calls are a reconstruction, with no historical issue assigned to the new policy. This receiving test applies the fixed-denominator fallback structure in NCAA entries 201 and 202. The paired NFL-derived head and archived FBS fallbacks retain their own inputs and model identities.
+
+[Registration](fallback-registration.json) · [All 901 directions](fallback-winner-calls.csv) · [Three panels and six policies](fallback-winner-scorecards.csv) · [Python reproduction](fallback_winners.py)
+
+## Three FBS markets on identical fixtures
 
 Of the 901 completed FBS games, 890 have a verified winner, spread and total at or before T−15. The stricter intersection has 471 games with a two-sided winner at the cutoff and two market-wide certified lines. Holding the models fixed across both groups makes the effect of the coverage restriction visible.
 

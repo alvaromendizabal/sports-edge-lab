@@ -1,0 +1,19 @@
+panel,policy,correct,graded,reference_correct,model_only,reference_only,reference_evidence
+all finals,stack_then_ridge,706,901,703,13,10,890 paired reference directions plus 11 trade-only directions
+all finals,stack_then_native,706,901,703,13,10,890 paired reference directions plus 11 trade-only directions
+all finals,stack_then_home,706,901,703,13,10,890 paired reference directions plus 11 trade-only directions
+all finals,ridge_pick,704,901,703,15,14,890 paired reference directions plus 11 trade-only directions
+all finals,native_pick,704,901,703,12,11,890 paired reference directions plus 11 trade-only directions
+all finals,home,583,901,703,80,200,890 paired reference directions plus 11 trade-only directions
+two-sided pre-cutoff,stack_then_ridge,695,890,692,13,10,two-sided asks
+two-sided pre-cutoff,stack_then_native,695,890,692,13,10,two-sided asks
+two-sided pre-cutoff,stack_then_home,695,890,692,13,10,two-sided asks
+two-sided pre-cutoff,ridge_pick,693,890,692,15,14,two-sided asks
+two-sided pre-cutoff,native_pick,693,890,692,12,11,two-sided asks
+two-sided pre-cutoff,home,572,890,692,80,200,two-sided asks
+missing opposing asks,stack_then_ridge,11,11,11,0,0,last positive-volume trade only
+missing opposing asks,stack_then_native,11,11,11,0,0,last positive-volume trade only
+missing opposing asks,stack_then_home,11,11,11,0,0,last positive-volume trade only
+missing opposing asks,ridge_pick,11,11,11,0,0,last positive-volume trade only
+missing opposing asks,native_pick,11,11,11,0,0,last positive-volume trade only
+missing opposing asks,home,11,11,11,0,0,last positive-volume trade only

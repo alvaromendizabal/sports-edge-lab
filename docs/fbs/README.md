@@ -52,9 +52,11 @@ Across all graded outright outcomes the highest record was 704/901.
 
 The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
+**All 901 outright decisions** · The NFL-derived preseason stack with an archived FBS team fallback scored 706/901 (78.36%) in a December 8 retrospective test. Picking the designated home team whenever the winner pair was missing gave the same result. On the 890 priced games the stack scored 695/890 against Kalshi’s 692/890. [All 901 directions and same-fixture winner, spread and total comparisons](v15/research/2026-12-08-three-market-matched/README.md)
+
 **Pregame picks · Pacific dates**
 
-[Open the rolling board for today and the next seven days](v15/forward/week.md). It shows each available winner, spread and total with its model probability, gross payout, quote time and issue time. Missing markets remain visible beside each game. [Download the current picks](v15/forward/week.csv) · [December 8 edition issued at 11:34 a.m. Pacific](v15/forward/v178/editions/18f90c968509fc6bcbed1e9639577052e384b79d9d82d3fa0a252011d9e62f46/README.md)
+[Open the rolling board for today and the next seven days](v15/forward/week.md). It shows each available winner, spread and total with its model probability, gross payout, quote time and issue time. Missing markets remain visible beside each game. [Download the current picks](v15/forward/week.csv) · [December 8 edition issued at 11:44 a.m. Pacific](v15/forward/v178/editions/9b1a0edf3b8d941069c1a9ffd71502bb653201f864c5ba238a1df799548b0d3e/README.md)
 
 [How close were the historical quotes to T−15?](v15/research/2026-12-08-price-clock-audit/README.md) Every one of the 901 completed fixtures has a spread and total priced within five minutes at or before T−15. The most recent known winner quotes span a wider range, and 11 games lack a two-sided winner price.
 
