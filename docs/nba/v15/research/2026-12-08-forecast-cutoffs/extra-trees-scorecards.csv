@@ -1,0 +1,55 @@
+market,population,lane,method,model_id,feature_arm,correct,graded,kalshi_correct,reviewed_leader_correct,model_only,kalshi_only,direct,direct_correct,fallback,wilson95_low,wilson95_high
+winner,closest,chronological_archive,ordinary,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,214,340,226,237,26,38,319,203,21,0.576897,0.679035
+winner,closest,chronological_archive,inverse,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,127,340,226,237,78,177,319,116,21,0.323792,0.426093
+winner,closest,chronological_archive,earlier-week orientation,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,214,340,226,237,26,38,319,203,21,0.576897,0.679035
+winner,exact,chronological_archive,ordinary,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,213,338,225,237,26,38,319,203,19,0.577518,0.679911
+winner,exact,chronological_archive,inverse,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,126,338,225,237,78,177,319,116,19,0.322932,0.42549
+winner,exact,chronological_archive,earlier-week orientation,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,213,338,225,237,26,38,319,203,19,0.577518,0.679911
+winner,certified,chronological_archive,ordinary,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,213,338,225,237,26,38,319,203,19,0.577518,0.679911
+winner,certified,chronological_archive,inverse,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,126,338,225,237,78,177,319,116,19,0.322932,0.42549
+winner,certified,chronological_archive,earlier-week orientation,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,213,338,225,237,26,38,319,203,19,0.577518,0.679911
+winner,closest,recorded_by_t120,ordinary,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,226,340,226,237,9,9,110,65,230,0.612932,0.712799
+winner,closest,recorded_by_t120,inverse,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,206,340,226,237,36,56,110,45,230,0.553035,0.656364
+winner,closest,recorded_by_t120,earlier-week orientation,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,226,340,226,237,9,9,110,65,230,0.612932,0.712799
+winner,exact,recorded_by_t120,ordinary,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,225,338,225,237,9,9,110,65,228,0.613775,0.713862
+winner,exact,recorded_by_t120,inverse,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,205,338,225,237,36,56,110,45,228,0.553511,0.657113
+winner,exact,recorded_by_t120,earlier-week orientation,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,225,338,225,237,9,9,110,65,228,0.613775,0.713862
+winner,certified,recorded_by_t120,ordinary,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,225,338,225,237,9,9,110,65,228,0.613775,0.713862
+winner,certified,recorded_by_t120,inverse,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,205,338,225,237,36,56,110,45,228,0.553511,0.657113
+winner,certified,recorded_by_t120,earlier-week orientation,aa5a70a6517aaae424a5972dabca863ece0ceb243bae060cd303e96606013748,BASKETBALL_ONLY,225,338,225,237,9,9,110,65,228,0.613775,0.713862
+spread,closest,chronological_archive,ordinary,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,173,340,185,196,71,83,319,159,21,0.455884,0.561566
+spread,closest,chronological_archive,inverse,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,174,340,185,196,77,88,319,160,21,0.458798,0.564468
+spread,closest,chronological_archive,earlier-week orientation,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,169,340,185,196,73,89,319,155,21,0.444243,0.54994
+spread,exact,chronological_archive,ordinary,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,172,338,184,195,71,83,319,159,19,0.455781,0.561771
+spread,exact,chronological_archive,inverse,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,173,338,184,195,77,88,319,160,19,0.458712,0.56469
+spread,exact,chronological_archive,earlier-week orientation,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,168,338,184,195,73,89,319,155,19,0.444072,0.550077
+spread,certified,chronological_archive,ordinary,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,127,259,148,151,51,72,242,116,17,0.430053,0.550924
+spread,certified,chronological_archive,inverse,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,137,259,148,151,54,65,242,126,17,0.468188,0.588881
+spread,certified,chronological_archive,earlier-week orientation,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,130,259,148,151,50,68,242,119,17,0.441456,0.562348
+spread,closest,recorded_by_t120,ordinary,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,175,340,185,196,18,28,110,57,230,0.461715,0.567368
+spread,closest,recorded_by_t120,inverse,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,171,340,185,196,25,39,110,53,230,0.45006,0.555757
+spread,closest,recorded_by_t120,earlier-week orientation,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,168,340,185,196,16,33,110,50,230,0.441338,0.547029
+spread,exact,recorded_by_t120,ordinary,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,174,338,184,195,18,28,110,57,228,0.461646,0.567607
+spread,exact,recorded_by_t120,inverse,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,170,338,184,195,25,39,110,53,228,0.449923,0.555928
+spread,exact,recorded_by_t120,earlier-week orientation,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,167,338,184,195,16,33,110,50,228,0.441149,0.547149
+spread,certified,recorded_by_t120,ordinary,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,132,259,148,151,10,26,86,42,173,0.449076,0.569947
+spread,certified,recorded_by_t120,inverse,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,134,259,148,151,18,32,86,44,173,0.45671,0.577531
+spread,certified,recorded_by_t120,earlier-week orientation,cc284da9bf69b06bb3b3d35800f45ee0ac816bddb05cb732bce8bd147406c34f,BASKETBALL_ONLY,132,259,148,151,11,27,86,42,173,0.449076,0.569947
+total,closest,chronological_archive,ordinary,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,174,340,195,204,66,87,319,162,21,0.458798,0.564468
+total,closest,chronological_archive,inverse,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,169,340,195,204,70,96,319,157,21,0.444243,0.54994
+total,closest,chronological_archive,earlier-week orientation,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,173,340,195,204,63,85,319,161,21,0.455884,0.561566
+total,exact,chronological_archive,ordinary,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,172,338,193,202,66,87,319,162,19,0.455781,0.561771
+total,exact,chronological_archive,inverse,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,167,338,193,202,70,96,319,157,19,0.441149,0.547149
+total,exact,chronological_archive,earlier-week orientation,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,171,338,193,202,63,85,319,161,19,0.452851,0.558851
+total,certified,chronological_archive,ordinary,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,66,126,72,71,26,32,126,66,0,0.437197,0.609013
+total,certified,chronological_archive,inverse,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,60,126,72,71,28,40,126,60,0,0.390987,0.562803
+total,certified,chronological_archive,earlier-week orientation,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,66,126,72,71,26,32,126,66,0,0.437197,0.609013
+total,closest,recorded_by_t120,ordinary,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,187,340,195,204,24,32,110,52,230,0.496854,0.602029
+total,closest,recorded_by_t120,inverse,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,193,340,195,204,26,28,110,58,230,0.514522,0.61926
+total,closest,recorded_by_t120,earlier-week orientation,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,181,340,195,204,20,34,110,46,230,0.479252,0.584731
+total,exact,recorded_by_t120,ordinary,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,185,338,193,202,24,32,110,52,228,0.494037,0.599574
+total,exact,recorded_by_t120,inverse,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,191,338,193,202,26,28,110,58,228,0.5118,0.616915
+total,exact,recorded_by_t120,earlier-week orientation,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,179,338,193,202,20,34,110,46,228,0.476342,0.582165
+total,certified,recorded_by_t120,ordinary,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,72,126,72,71,0,0,0,0,126,0.484169,0.654462
+total,certified,recorded_by_t120,inverse,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,72,126,72,71,0,0,0,0,126,0.484169,0.654462
+total,certified,recorded_by_t120,earlier-week orientation,6ab8be383dfe4ad411b6c2a598d62beeac0b0cf26eff0a3e78d0c670738312b5,BASKETBALL_ONLY,72,126,72,71,0,0,0,0,126,0.484169,0.654462
