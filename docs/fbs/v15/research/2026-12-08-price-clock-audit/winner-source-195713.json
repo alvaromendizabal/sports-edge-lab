@@ -1,0 +1,21 @@
+{
+  "as_of_utc": "2026-12-08T19:57:13Z",
+  "private_report_sha256": "e296f878f5aa2aa4090d342a279ad1fefbdf14f7ba6633aa1d0dd5e321084372",
+  "completed_final_24h_windows": 11,
+  "completed_full_listing_windows": 6,
+  "missing_winner_fixtures": 11,
+  "checkpoint_files_hash_verified": 52,
+  "observation_sources": {
+    "direct_http_attempts": 44677,
+    "reused_observations": 642
+  },
+  "observation_status_counts": {
+    "http_200": 26009,
+    "http_404": 19302,
+    "http_429": 8
+  },
+  "http_429_later_checked_same_fixture_timestamp": 8,
+  "kalshi_bookmakers_in_successful_observations": 0,
+  "verified_two_sided_winner_pairs_recovered": 0,
+  "incremental_subscription_credits": 0
+}

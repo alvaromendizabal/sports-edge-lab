@@ -1,0 +1,13 @@
+market,policy,prior_n,prior_direct
+winner,intercept,505,0
+winner,ridge2020_local160,505,4
+winner,v160_points8,505,362
+winner,v160_points8_opponent,505,362
+spread,intercept,391,0
+spread,ridge2020_local160,391,1
+spread,v160_points8,391,333
+spread,v160_points8_opponent,391,333
+total,intercept,356,0
+total,ridge2020_local160,356,3
+total,v160_points8,356,313
+total,v160_points8_opponent,356,313
