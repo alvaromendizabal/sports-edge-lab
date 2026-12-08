@@ -1,0 +1,34 @@
+{
+  "study": "FBS_V169_NFL_ARCHIVE_REPRESENTATIVES_R1",
+  "registered_utc": "2026-12-08 02:19:21 UTC",
+  "competition": "FBS",
+  "source_study": "NFL_V15_FBS_NBA_ARCHIVE_REPRESENTATIVES_R1",
+  "source_registration_blob": "19d18f52d2d86e1f37c68f254d9e0a3a21b56edc",
+  "source_chain": [
+    "FBS_V164_HISTORICAL_POLICY_REPRICE_AND_ENSEMBLE_R1",
+    "NBA_V15_FBS_V164_ARCHIVE_POOL_R1",
+    "NFL_V15_FBS_NBA_ARCHIVE_REPRESENTATIVES_R1"
+  ],
+  "owner_manifest": "7f5e3477b4fdb7fe43d65c618945b7c5bba2ad238f0f4e16eeec3ef48a548433",
+  "input": "VALIDATION_PICKS.csv.gz; 2026 winner established with both native cutoff asks, and separate certified/observed spread and total cohorts. Only matched settled native contracts. Every archived side and probability uses its exact target SHA, source-available time, native signed terms and prices.",
+  "family_rules": [
+    "Football ridge score and its V153 feature removals, both training horizons",
+    "Football extra trees score and its V153 feature removals",
+    "V153 ridge margin covariate variants",
+    "V148 signed-margin archive (one shared archive family for these ID-coded heads)",
+    "V154 earlier drafted-market bias and graph score CDFs",
+    "Earlier-season ridge classifiers, with/without market",
+    "Football joint-score and Kalshi probability blends",
+    "Original and calibrated football tree totals q45 head"
+  ],
+  "eligible_experts": "Accuracy uses original-direction frozen experts in those eight prespecified families. Exclude the pure market control, nested earlier-week router, and explicitly reversed q45. Brier uses only the original six market-free global/local160 football score-law probabilities and the earlier season ridge sport-side classifier at a 0.5 boundary; point forecasts, alternate decision thresholds and explicit market features are outside this Brier comparison. Input tapes are retained without calibration or refitting.",
+  "freeze": "Monday 00:00 UTC each FBS owner week, before any target cutoff that week. Eligible history is same market and evidence cohort, earlier UTC weeks and native settlement strictly before the freeze. Use available matched prior seasons plus earlier 2026. Current direct input must be available at or before the exact cutoff.",
+  "variants": [
+    "expanding Brier within-family representatives, inverse smoothed Brier pool across selected direct families",
+    "same rule on settlements in the last 42 days",
+    "expanding direct correctness ranking, one vote from each available selected family",
+    "require agreement of both direct expanding pools before overriding the native shorter-paying control"
+  ],
+  "methods": "Require 25 earlier direct observations per expert. Smooth Brier with (sum squared error + 2)/(n+8). Smooth correctness with (number correct + 4)/(n+8). Rank within each family, break ties by the ascending archived policy ID. Preselect one representative per family and use it only where direct on the current game; absent support falls back to native higher-ask control, ties NO. Brier decision uses >0.5, vote ties select NO. For the agreement rule, otherwise use the matched market. Compare to fixed ridge2020_local160 and market.",
+  "reporting": "Correct/graded, paired model-only/control-only and Wilson 95% intervals, direct/fallback, weekly freeze/last settlement, outcome-free decision seal, exact decision-tape duplicates on identical denominators, 0 base fits. Prior 2026 project results are known; research-only comparison with no independent model promotion."
+}
