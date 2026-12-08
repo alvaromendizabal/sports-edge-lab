@@ -1,0 +1,12 @@
+{
+  "id": "NBA_V15_NCAA_201_202_ORIGINAL_COMPONENT_R1",
+  "source_rows": [
+    201,
+    202
+  ],
+  "fixed_before_grading_original_component": true,
+  "first_component_model": "registered_prior_paired_nba_scores_v1",
+  "eligibility": "Production policy rows must carry as_issued_conditional/direct/yes or no, a matching game ID and ticker, immutable receipt and the same issue and input clocks as an original condition. Verify original tip, cutoff, both outcome labels, stored side, and information ≤ issue ≤ commit ≤ cutoff. Require original numeric probability and NBA sport-only score law. Deduplicate certified/observed versions. Use latest admissible issue by commit timestamp. Any simultaneous conflicting original ref falls back.",
+  "fallback": "Published 201/202 two-stage sport-only linear forecast then home-side or under cold default. Do not use the market price for the choice.",
+  "comparison": "Every matched game/contract separately. Verify every original selected member and report source support. Program was designed after aggregate previous project results were reported."
+}
