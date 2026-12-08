@@ -1,0 +1,44 @@
+{
+  "id": "NCAA_V15_WEEKLY_ORIGINAL_EXPERT_RECEIVER_R1",
+  "source_registration": "https://github.com/alvaromendizabal/sports-edge-lab/blob/4da0063d0227c1e266c344974df6f701b26b151f/tracks/nfl/current/research/v15-weekly-expert-aggregation-20261207/registration.md",
+  "intake_watermark": "90b30ffc8fec51dff05f2c8a1b1c1ae08907294e",
+  "matched_inputs": "3dedda359cb739a2719ad71027568fe3bd9d007a",
+  "prior_result_exposure": "Earlier 2026–27 season results and the first alternate receiver are publicly known. This is retrospective.",
+  "scope": "All eight paired winner, spread and total evidence populations per division. One decision per original target on every policy. Exact NCAA native settlement timestamp, result, ticker and official game identity bind training. An earlier provider record may use the identical native strike settlement only when all keys/side match. Unknown settlement stays in held evaluation and never enters training.",
+  "families": {
+    "deployed_mix": [
+      "deployed_mix_calibrated",
+      "deployed_mix_point",
+      "agree_with_score5_else_market",
+      "two_point_gate_else_market"
+    ],
+    "equal_mix": [
+      "equal_mix_calibrated"
+    ],
+    "component_1": [
+      "component_1_calibrated",
+      "component_1_point"
+    ],
+    "component_2": [
+      "component_2_calibrated",
+      "component_2_point"
+    ],
+    "prior_tournament": [
+      "prior_four_means",
+      "prior_four_paired",
+      "prior_four_attack",
+      "prior_four_defense",
+      "prior_two_paired"
+    ],
+    "paired_score_errors": [
+      "score_residuals_all",
+      "score_residuals_nearest160",
+      "score_residuals_half_market"
+    ],
+    "market": [
+      "shorter_payout"
+    ]
+  },
+  "availability_rule": "Retain fixed family membership prospectively: all listed market-specific families enter equally, suppress only component_2 for women because that division has no second component in the prior production registry. All other missing or unbound expert inputs cast the fixed control vote even if never previously direct. This fixed rule governs the replay and supersedes the generic zero-support note in scope.",
+  "recipe": "Fixed donor eta 0, 0.125, 0.25, 0.5 crossed with expanding or four-calendar-week half-life. Primary expanding 0.25. Mass initially 1 per family divided by its registered settings; market adds a family. Freeze Monday midnight Pacific strictly before current tips. Only prior-week native contract settlements strictly before freeze may influence weights. Use the original numeric majority with exact/numerical ties to control. Additional selector uses 25 earlier settlement-bound grades, maximum prior correct from these eight issued policies, primary-first ties followed by fixed registration order (expanding rates first, then discounted rates). Common full cohorts and direct/fallback for every rule. No refits, waiting or changes to live picks."
+}
