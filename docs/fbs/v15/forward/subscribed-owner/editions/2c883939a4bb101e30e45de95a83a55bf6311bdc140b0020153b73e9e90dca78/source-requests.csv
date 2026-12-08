@@ -1,0 +1,12 @@
+endpoint,markets,date_parameter,bookmakers,retrieved_utc,source_sha256,reused,credits
+sports/americanfootball_ncaaf/events,,,,2026-12-08T06:48:12.236693+00:00,615d8b769343d29ef7bf0e1b6206838b7433230e76bdfb7a64434209e2e83dad,False,0
+sports/americanfootball_ncaaf/odds,"h2h,spreads,totals",,kalshi,2026-12-08T06:48:12.736701+00:00,60d8fc8c436d8ff6eca7b140d46235214ebe3f94cf897d9fff08e05c5685a368,False,3
+historical/sports/americanfootball_ncaaf/odds,"h2h,spreads,totals",2026-12-08T06:30:59Z,kalshi,2026-12-08T06:41:01.775649+00:00,1e28742c78c4811fd44dbc15b5327d491a84e2eaa47c12f4268f1380c528eff6,True,0
+historical/sports/americanfootball_ncaaf/odds,"h2h,spreads,totals",2026-12-08T06:35:59Z,kalshi,2026-12-08T06:41:01.845287+00:00,ccbe440da27cb864e61495b99fead5282a5f8647376b226753862d2d85234946,True,0
+historical/sports/americanfootball_ncaaf/odds,"h2h,spreads,totals",2026-12-08T06:40:59Z,kalshi,2026-12-08T06:41:01.800170+00:00,2f2a62a49a881afdcd5f7c6797183c9cf4d9aa3f394cfd46ed4315c96f2b6697,True,0
+historical/sports/americanfootball_ncaaf/odds,"h2h,spreads,totals",2026-12-08T06:45:59Z,kalshi,2026-12-08T06:46:19.957145+00:00,9eddfb6d064ddef432e31ae360ee1808430e507c5e12cf1ad8ffdec56a0691d3,True,0
+sports/americanfootball_ncaaf/events/ea19c798fc1f9c5f8c38a3a60be9448f/odds,"h2h,spreads,totals,alternate_spreads,alternate_totals",,kalshi,2026-12-08T06:48:13.223348+00:00,1386bb78828a5e7b7e7b2789b7b679306933eeea9e2d27344ac629eb0d3d5740,False,0
+historical/sports/americanfootball_ncaaf/events/ea19c798fc1f9c5f8c38a3a60be9448f/odds,"h2h,spreads,totals,alternate_spreads,alternate_totals",2026-12-08T06:30:59Z,kalshi,2026-12-08T06:41:02.545756+00:00,65b2b0678fb1facbf7a821977e8fe37dbdbd091ca1ef9ed0ecd08f288fa4e6a6,True,0
+historical/sports/americanfootball_ncaaf/events/ea19c798fc1f9c5f8c38a3a60be9448f/odds,"h2h,spreads,totals,alternate_spreads,alternate_totals",2026-12-08T06:35:59Z,kalshi,2026-12-08T06:41:02.911453+00:00,8bdd74664f8a953e5e824146b261894a5e97465f901d3631bf2fed890a5adbda,True,0
+historical/sports/americanfootball_ncaaf/events/ea19c798fc1f9c5f8c38a3a60be9448f/odds,"h2h,spreads,totals,alternate_spreads,alternate_totals",2026-12-08T06:40:59Z,kalshi,2026-12-08T06:41:03.239405+00:00,e3d66ac2cb5a4614c20760d881b409721dbe1c34669eff5376dcedb6d76bc6a5,True,0
+historical/sports/americanfootball_ncaaf/events/ea19c798fc1f9c5f8c38a3a60be9448f/odds,"h2h,spreads,totals,alternate_spreads,alternate_totals",2026-12-08T06:45:59Z,kalshi,2026-12-08T06:46:20.582708+00:00,65c662a1e94812519803ee89049924983db9dc575154beeb20fb449eb6221a25,True,0
