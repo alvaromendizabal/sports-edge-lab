@@ -15,9 +15,11 @@ The historical choice used the earlier season. The current-season high used the 
 | Exact market | Earlier-season choice | Kalshi | Current-season high |
 |---|---:|---:|---:|
 | Winner | 225/338 | 225/338 | 233/338 |
-| Spread · proven best line | 147/259 | 148/259 | 153/259 |
+| Spread · proven best line | 147/259 | 148/259 | 155/259 |
 | Spread · best observed line | 161/338 | 184/338 | 195/338 |
 | Total · proven best line | 64/126 | 72/126 | 74/126 |
 | Total · best observed line | 193/338 | 193/338 | 202/338 |
+
+The later NBA replay of the FBS prior-season calibration raised the same-season certified spread high to **155/259**. Its setting chosen solely from 2025–26 scored **130/259** on those games. The production scorecard issued at 9:32 p.m. Pacific used the earlier research register and recorded 153/259. The later result is retrospective. [Newest receiving tests and earlier-season choices](2026-12-07/weekly-experts-0530/README.md)
 
 [Historical feature and ensemble validation](2026-12-07/validation-0417/market-receivers.md) · [New NBA tests of weekly weights, calibration and paired playoff scores](2026-12-07/weekly-experts-0530/README.md) · [Grades of original public pregame picks](2026-12-07/validation-0417/original-pregame.md)
