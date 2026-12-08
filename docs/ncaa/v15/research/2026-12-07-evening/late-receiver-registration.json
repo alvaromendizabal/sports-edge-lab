@@ -1,0 +1,29 @@
+{
+  "id": "NCAA_V15_NFL_SEPARATE_TEAM_TOTALS_RECEIVER_20261207",
+  "registered_utc": "2026-12-08 02:31:08 UTC",
+  "donor": "NFL_V15_FBS_V166_SEPARATE_TEAM_TOTALS_R1",
+  "leagues": [
+    "ncaam",
+    "ncaaw"
+  ],
+  "markets": [
+    "native total certified",
+    "native total observed"
+  ],
+  "preregistered_strengths": [
+    5,
+    2,
+    10
+  ],
+  "rule": "Each division uses only NCAA games whose two signed teams, latest verified scored total native settlement, and point scores match a dated stored score or official-score witness. Source maturity is the latest of that witness, the confirmed target settlement, and the scheduled start plus 48 hours. Freeze at Monday midnight Pacific for held week. Require at least 24 earlier league games and one earlier game for each team. For the current signed total compute league frequency strictly over strike, shrink each team’s last eight observed game rates separately toward league with pseudo-count strength, then average rates equally. YES iff over 1/2, ties NO. Missing support uses the shorter-payout control on the same contract. No fits or prospective issues. Compare on all retained certified/observed targets, disclose direct support, control-only/model-only and Brier.",
+  "additional_intake": [
+    {
+      "id": "FBS_V169_EARLIER_WEEK_DISAGREEMENT_CALIBRATION_R1_RECEIVING_VALIDATION",
+      "scope": "New FBS receiver applied a 2025-selected source policy to the 2026 FBS book. Both NCAA receivers have no selected 2025 local policy on common two-year evidence. The local signed weekly disagreement comparison has separate 2026 results."
+    },
+    {
+      "id": "FBS_V169_NFL_ARCHIVE_REPRESENTATIVES_R1_RECEIVING_VALIDATION",
+      "scope": "FBS replay of previously assessed NFL representative pool. NCAA paired probability pool, vote and agreement results are published under the receiver panel and component comparison. Exact donor representative selection additionally requires eligible league-specific direct historical controls by family before each fold."
+    }
+  ]
+}
