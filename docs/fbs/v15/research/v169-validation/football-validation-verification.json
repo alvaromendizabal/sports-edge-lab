@@ -1,0 +1,16 @@
+{
+  "all_full_cards_recounted": 252,
+  "held_decisions_recounted": 196700,
+  "independent_javascript_policy_replays": 117,
+  "production_manifest": "7f5e3477b4fdb7fe43d65c618945b7c5bba2ad238f0f4e16eeec3ef48a548433",
+  "raw_plays_prior_2025": 135073,
+  "raw_plays_prior_2026": 179828,
+  "scientific_inputs_sha256": {
+    "disagreement-registration.json": "55573287331debb1a6c14b7889806513cf3ca21bf6c008e4baf34cc92e1f3c59",
+    "football-feature-registration.json": "5d392b3bc07628f992f268a17bc2207d6c2b1f0541c132ad5e6502bc8dd95da5",
+    "play_features169.py": "7d911de398a0277dbbef698f7575b6998ecdd656947ed3350262a5d2d148fae9",
+    "public/feature-context169.json": "29ddbb8225767a9c72af0ba02a73adf7f8dd3895e72995effc4d1d4c91d3da2a"
+  },
+  "source_files_reconstructed": 6,
+  "team_aggregates_independently_checked": true
+}

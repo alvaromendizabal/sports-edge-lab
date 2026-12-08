@@ -1,0 +1,27 @@
+{
+  "exposure": "retrospective design after earlier 2026 results; each week used only previously settled contracts",
+  "held_2026": "Fixed-default strength eight: winner 693/901, matched 667/874 vs Kalshi 677; spread 444/899 vs 460; total 437/900 vs 446. Independent recreation of all 117 input-reference and disagreement cards. Retained as research.",
+  "id": "FBS_V169_EARLIER_WEEK_DISAGREEMENT_CALIBRATION_R1_RECEIVING_VALIDATION",
+  "independently_issued_outcomes": 0,
+  "markets": [
+    "winner",
+    "spread",
+    "total"
+  ],
+  "new_base_model_fits": 0,
+  "origin": [
+    "NBA",
+    "NFL",
+    "FBS"
+  ],
+  "parent_ids": [
+    "FBS_V168_NBA_FULL_EARLIER_SEASON_SINGLE_CHOICE_OBSERVED_KALSHI_R1",
+    "FBS_V15_EARLIER_SETTLED_FOUR_POLICY_SWITCH_R1"
+  ],
+  "proof": "docs/fbs/v15/research/v169-validation/README.md",
+  "receiver": "FBS",
+  "registration_sha256": "55573287331debb1a6c14b7889806513cf3ca21bf6c008e4baf34cc92e1f3c59",
+  "results_sha256": "8d0effebcd70500450a44dcf54aa79bb7cc964f0aa22bfda01a68a31953d9fd6",
+  "source_code_sha256": "7d911de398a0277dbbef698f7575b6998ecdd656947ed3350262a5d2d148fae9",
+  "type": "receiving_validation"
+}

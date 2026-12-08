@@ -1,0 +1,55 @@
+population,market,comparison,direct_intersection,full_correct,comparison_correct,full_only,comparison_only
+exact native / established winner,spread,calibration,652,327,316,60,49
+exact native / established winner,spread,remove pace,652,327,321,28,22
+exact native / established winner,spread,remove explosive,652,327,326,32,31
+exact native / established winner,spread,remove retention,652,327,332,3,8
+exact native / established winner,spread,remove quarterbacks,652,327,317,25,15
+exact native / established winner,spread,remove incoming,652,327,322,11,6
+exact native / established winner,total,calibration,602,289,298,83,92
+exact native / established winner,total,remove pace,602,289,278,27,16
+exact native / established winner,total,remove explosive,602,289,297,31,39
+exact native / established winner,total,remove retention,602,289,290,29,30
+exact native / established winner,total,remove quarterbacks,602,289,286,22,19
+exact native / established winner,total,remove incoming,602,289,285,15,11
+exact native / established winner,winner,calibration,894,651,659,25,33
+exact native / established winner,winner,remove pace,894,651,650,5,4
+exact native / established winner,winner,remove explosive,894,651,662,19,30
+exact native / established winner,winner,remove retention,894,651,669,6,24
+exact native / established winner,winner,remove quarterbacks,894,651,663,6,18
+exact native / established winner,winner,remove incoming,894,651,655,13,17
+latest available including cached native,spread,calibration,892,454,440,84,70
+latest available including cached native,spread,remove pace,892,454,449,37,32
+latest available including cached native,spread,remove explosive,892,454,447,45,38
+latest available including cached native,spread,remove retention,892,454,458,5,9
+latest available including cached native,spread,remove quarterbacks,892,454,444,34,24
+latest available including cached native,spread,remove incoming,892,454,449,12,7
+latest available including cached native,total,calibration,893,439,431,131,123
+latest available including cached native,total,remove pace,893,439,438,36,35
+latest available including cached native,total,remove explosive,893,439,436,53,50
+latest available including cached native,total,remove retention,893,439,426,54,41
+latest available including cached native,total,remove quarterbacks,893,439,432,35,28
+latest available including cached native,total,remove incoming,893,439,437,19,17
+latest available including cached native,winner,calibration,893,652,658,27,33
+latest available including cached native,winner,remove pace,893,652,650,6,4
+latest available including cached native,winner,remove explosive,893,652,662,20,30
+latest available including cached native,winner,remove retention,893,652,668,8,24
+latest available including cached native,winner,remove quarterbacks,893,652,664,6,18
+latest available including cached native,winner,remove incoming,893,652,655,13,16
+provider observed,spread,calibration,623,315,303,63,51
+provider observed,spread,remove pace,623,315,307,27,19
+provider observed,spread,remove explosive,623,315,312,32,29
+provider observed,spread,remove retention,623,315,319,3,7
+provider observed,spread,remove quarterbacks,623,315,305,32,22
+provider observed,spread,remove incoming,623,315,314,7,6
+provider observed,total,calibration,757,371,369,111,109
+provider observed,total,remove pace,757,371,366,33,28
+provider observed,total,remove explosive,757,371,373,46,48
+provider observed,total,remove retention,757,371,365,42,36
+provider observed,total,remove quarterbacks,757,371,362,32,23
+provider observed,total,remove incoming,757,371,367,16,12
+provider observed,winner,calibration,757,535,547,20,32
+provider observed,winner,remove pace,757,535,535,4,4
+provider observed,winner,remove explosive,757,535,547,16,28
+provider observed,winner,remove retention,757,535,553,5,23
+provider observed,winner,remove quarterbacks,757,535,547,6,18
+provider observed,winner,remove incoming,757,535,543,9,17
