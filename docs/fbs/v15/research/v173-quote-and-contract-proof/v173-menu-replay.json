@@ -1,0 +1,55 @@
+{
+  "completed": 901,
+  "subscription_records_reconstructed": 2703,
+  "subscription_selected": {
+    "winner": 765,
+    "spread": 630,
+    "total": 765
+  },
+  "native_replay_rows": {
+    "certified spread": 658,
+    "observed spread": 897,
+    "certified total": 606,
+    "observed total": 892
+  },
+  "native_replay_counts": {
+    "selected native rows": 1264,
+    "two-sided rivals including selected": 16857
+  },
+  "pair_order": "Highest lower gross payout, then higher remaining gross payout, then ticker in ascending order. No bounds.",
+  "witness": {
+    "fixture": "Texas Tech at Utah",
+    "game_id": "401869533",
+    "kickoff_utc": "2026-12-05T01:00:00Z",
+    "cutoff_utc": "2026-12-05T00:45:00+00:00",
+    "native_catalog": 31,
+    "native_states": {
+      "exact": 22,
+      "missing": 7,
+      "no_offer": 2
+    },
+    "native_selected": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH2",
+    "native_label": "Utah -1.5",
+    "native_other": "Texas Tech +1.5",
+    "native_yes_ask": "0.5000",
+    "native_no_ask": "0.5100",
+    "native_selected_lower_gross_payout": "100/51",
+    "provider_selected": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH2",
+    "provider_paired": 29,
+    "provider_snapshot_utc": "2026-12-05T00:40:36Z",
+    "provider_real_quote_utc": "2026-12-05T00:40:26Z",
+    "provider_yes_gross": "2.0",
+    "provider_no_gross": "1.96",
+    "native_sha256": "0e678a74004d9136e2aed8b1739a9ca11efbb321c8ddea8668257eea9f5bbec1",
+    "provider_sha256": "e433058d5822b7e8d63cecaa33567e51ddf4a1f3717a9e304307df8d1520b62f",
+    "verified_native_settlement": "NO",
+    "settlement_source_sha256": "660040aa6a1d867688116e5621ef3f3c44f25dfc70d1ecdfae23170eac9377bd",
+    "official_score": "Texas Tech 33, Utah 34",
+    "winning_selection": "Texas Tech +1.5",
+    "missing_contracts_with_noncompeting_price_bounds": 7
+  },
+  "excluded_provider_records": {
+    "unpaired or conflicting sides": 617,
+    "all offers have zero available size": 11
+  }
+}
