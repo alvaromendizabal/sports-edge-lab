@@ -1,0 +1,132 @@
+{
+  "ncaam": {
+    "prior": {
+      "prior_games": 125,
+      "latest_prior_score": "2026-04-05T04:44:01+00:00",
+      "sha256": "7c560be6c823f0e78f1cd2cd0f95a5274fe5cd6c39b72d7d2a2c1a987bdb09ca"
+    },
+    "training_sources": [
+      {
+        "week": "(2026, 45)",
+        "freeze": "2026-11-02T10:45:00+00:00",
+        "native_score_games": 0,
+        "latest_score_available_at": "",
+        "source_set_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "week": "(2026, 46)",
+        "freeze": "2026-11-09T15:45:00+00:00",
+        "native_score_games": 205,
+        "latest_score_available_at": "2026-11-07T05:49:22.053388+00:00",
+        "source_set_sha256": "db7e4833b3706a761e0847994ce74c90e6a3e892ece66232ca14108f478e16e1"
+      },
+      {
+        "week": "(2026, 47)",
+        "freeze": "2026-11-16T15:45:00+00:00",
+        "native_score_games": 448,
+        "latest_score_available_at": "2026-11-14T05:49:19.613384+00:00",
+        "source_set_sha256": "e9ea56e5299197d932c6e2b0da08c3da0738108d02fc0da6bd8fd4d030e3b40e"
+      },
+      {
+        "week": "(2026, 48)",
+        "freeze": "2026-11-23T15:45:00+00:00",
+        "native_score_games": 704,
+        "latest_score_available_at": "2026-11-21T05:15:24.147946+00:00",
+        "source_set_sha256": "f78c08c993cda1025945670ce42f44bf98f9babadb30087f3044deae353edc0a"
+      },
+      {
+        "week": "(2026, 49)",
+        "freeze": "2026-11-30T16:45:00+00:00",
+        "native_score_games": 962,
+        "latest_score_available_at": "2026-11-28T07:03:35.846969+00:00",
+        "source_set_sha256": "e3f801e4702ff79f8b3bbb92edab7c476052e6172130e2af194b10b9d144c077"
+      },
+      {
+        "week": "(2026, 50)",
+        "freeze": "2026-12-07T15:45:00+00:00",
+        "native_score_games": 1195,
+        "latest_score_available_at": "2026-12-05T03:59:39.008227+00:00",
+        "source_set_sha256": "5a6560a8e2d46434997fdddf9df32d066232f217379c9b674e48e8cc1fca4d94"
+      }
+    ],
+    "verified_provider_receipts": {
+      "verified_receipts": 1996
+    },
+    "native_lookup_counts": {
+      "original": 1059,
+      "FileNotFoundError": 1336,
+      "unrecovered": 319,
+      "authenticated_duplicate": 1017,
+      "additional_raw_provider_objects": 9
+    },
+    "completed_fixtures": 2014,
+    "graded_contract_cohorts": 7338,
+    "coverage_gap_rows": 8774,
+    "fixture_rows": 6087
+  },
+  "ncaaw": {
+    "prior": {
+      "prior_games": 114,
+      "latest_prior_score": "2026-04-06T04:09:27+00:00",
+      "sha256": "78704c97ab9d9de838edef22efe869efc5ac4d26417a170eb45622602a28a9ec"
+    },
+    "training_sources": [
+      {
+        "week": "(2026, 45)",
+        "freeze": "2026-11-02T15:15:00+00:00",
+        "native_score_games": 0,
+        "latest_score_available_at": "",
+        "source_set_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "week": "(2026, 46)",
+        "freeze": "2026-11-09T15:45:00+00:00",
+        "native_score_games": 149,
+        "latest_score_available_at": "2026-11-07T04:47:52.051867+00:00",
+        "source_set_sha256": "06c47333e94879d8d0a569c9124f212bf1616576d6cc69d68fc236476446a062"
+      },
+      {
+        "week": "(2026, 47)",
+        "freeze": "2026-11-16T15:45:00+00:00",
+        "native_score_games": 284,
+        "latest_score_available_at": "2026-11-14T04:53:49.563937+00:00",
+        "source_set_sha256": "12813d13cdc1682bb093ce30cc2eac90dfbba08398b4cfb08bcffcb688a01315"
+      },
+      {
+        "week": "(2026, 48)",
+        "freeze": "2026-11-23T15:45:00+00:00",
+        "native_score_games": 473,
+        "latest_score_available_at": "2026-11-21T06:09:54.195975+00:00",
+        "source_set_sha256": "14f58699a522a1be65a618e94fcb8ef779e579e1a453e3d333c97c80137e769b"
+      },
+      {
+        "week": "(2026, 49)",
+        "freeze": "2026-11-30T21:45:00+00:00",
+        "native_score_games": 780,
+        "latest_score_available_at": "2026-11-29T00:19:55.850423+00:00",
+        "source_set_sha256": "d4ddc47eca4b389ed452c1c28ca9eccc23411ef19075ff86d013e7c10a65a177"
+      },
+      {
+        "week": "(2026, 50)",
+        "freeze": "2026-12-07T15:45:00+00:00",
+        "native_score_games": 981,
+        "latest_score_available_at": "2026-12-05T04:14:14.013386+00:00",
+        "source_set_sha256": "e02186611fe193d5f91b07f0d0f95594a488f55a23e79f2aea710211f4d1a482"
+      }
+    ],
+    "verified_provider_receipts": {
+      "verified_receipts": 492
+    },
+    "native_lookup_counts": {
+      "FileNotFoundError": 584,
+      "unrecovered": 118,
+      "original": 166,
+      "authenticated_duplicate": 467,
+      "additional_raw_provider_objects": 6
+    },
+    "completed_fixtures": 1963,
+    "graded_contract_cohorts": 1716,
+    "coverage_gap_rows": 13988,
+    "fixture_rows": 5786
+  }
+}

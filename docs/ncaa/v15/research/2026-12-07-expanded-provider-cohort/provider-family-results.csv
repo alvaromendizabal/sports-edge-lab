@@ -1,0 +1,25 @@
+division,market,family,tied_policies,correct,graded,kalshi_correct,model_only,kalshi_only
+ncaam,winner,Neighbors and tails,archived_vote_else_half_neighbors | half_neighbors,923,1251,924,2,3
+ncaam,winner,Weekly expert selection,expanding_0 | expanding_0.125 | expanding_0.25 | expanding_0.5 | discount4_0 | discount4_0.125 | discount4_0.25 | discount4_0.5 | prior_settled_selector,924,1251,924,0,0
+ncaam,winner,Weekly market offset,1 | 4 | 16 | 64,924,1251,924,0,0
+ncaam,winner,FBS frozen selector,shorter_payout,924,1251,924,0,0
+ncaam,spread,Neighbors and tails,neighbors_only,621,1128,620,90,89
+ncaam,spread,Weekly expert selection,expanding_0 | expanding_0.125 | expanding_0.25 | expanding_0.5 | discount4_0 | discount4_0.125 | discount4_0.25 | discount4_0.5 | prior_settled_selector,620,1128,620,0,0
+ncaam,spread,Weekly market offset,64,630,1128,620,44,34
+ncaam,spread,FBS frozen selector,shorter_payout,620,1128,620,0,0
+ncaam,total,Neighbors and tails,archived_vote_else_half_neighbors | half_neighbors,722,1359,710,61,49
+ncaam,total,Weekly expert selection,expanding_0.125,711,1359,710,1,0
+ncaam,total,Weekly market offset,64,680,1359,710,86,116
+ncaam,total,FBS frozen selector,shorter_payout,710,1359,710,0,0
+ncaaw,winner,Neighbors and tails,archived_vote_else_half_neighbors | half_neighbors | neighbors_only,154,180,154,0,0
+ncaaw,winner,Weekly expert selection,expanding_0 | expanding_0.125 | expanding_0.25 | expanding_0.5 | discount4_0 | discount4_0.125 | discount4_0.25 | discount4_0.5 | prior_settled_selector,154,180,154,0,0
+ncaaw,winner,Weekly market offset,1 | 4 | 16 | 64,154,180,154,0,0
+ncaaw,winner,FBS frozen selector,prior_four_means,155,180,154,1,0
+ncaaw,spread,Neighbors and tails,tail_only,92,153,90,27,25
+ncaaw,spread,Weekly expert selection,expanding_0 | expanding_0.125 | expanding_0.25 | expanding_0.5 | discount4_0 | discount4_0.125 | discount4_0.25 | discount4_0.5 | prior_settled_selector,90,153,90,0,0
+ncaaw,spread,Weekly market offset,1 | 4 | 16 | 64,90,153,90,0,0
+ncaaw,spread,FBS frozen selector,prior_four_means,89,153,90,0,1
+ncaaw,total,Neighbors and tails,tail_only,153,263,147,40,34
+ncaaw,total,Weekly expert selection,expanding_0 | expanding_0.125 | expanding_0.25 | expanding_0.5 | discount4_0 | discount4_0.125 | discount4_0.25 | discount4_0.5 | prior_settled_selector,147,263,147,0,0
+ncaaw,total,Weekly market offset,64,147,263,147,0,0
+ncaaw,total,FBS frozen selector,shorter_payout,147,263,147,0,0
