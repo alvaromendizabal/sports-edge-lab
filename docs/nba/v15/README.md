@@ -1,8 +1,12 @@
 # NBA V15
 
-## December 8–15, 2026 · Pacific
+## December 8 · all games and model results
 
-For December 8, the full-season validation covers **340/340 winners, 340/340 spreads and 340/340 totals**. Best observed policies scored **234, 196 and 204** on the closest available price. Matched Kalshi scored **226, 185 and 195**. The separate subscription-only two-sided comparison also covers every game. The latest board used 10:06:46 a.m. Pacific quotes and issued six refreshed picks at 10:06:49. [All games, both leaderboards and exact-only results](2026-12-08/all-season-scorecard.md) · [The 1,231-game season table](2026-12-08/season-markets-1006.csv.gz) · [Subscription-only results](2026-12-08/subscription-positive/README.md) · [Latest picks and quote times](owner-runs/current-board.md) · [Qualified R7.1 owner](launch.md)
+**[Browse every NBA game and its three graded picks](2026-12-08/games/README.md)** · [Latest picks and missing prices](2026-12-08/upcoming.md) · [All season-listed Kalshi events](2026-12-08/season-event-census/README.md) · [Owner launch](launch.md)
+
+The census contains 1,231 fixtures, 340 finals and 891 scheduled games. Every final has a winner, spread and total graded against the shorter-payout Kalshi side on the identical contract. The best season-observed models scored **234/340 winners (68.82%), 196/340 spreads (57.65%) and 204/340 totals (60.00%)**. Kalshi scored 226, 185 and 195. The policies chosen on the preceding NBA season scored 226, 162 and 195. [Dated scorecard and exact-cutoff evidence](2026-12-08/README.md)
+
+All 1,558 in-season venue events matched official game IDs. The 10:39:56 a.m. Pacific subscription quotes supported six fresh picks issued at 10:40:19. Eighteen earlier issues retain their clocks, and 105 market rows give their missing inputs. The newest historical-model test added 18 scorecards and 640 feature ablations. Its full model scored 229 winners, 192 spreads and 161 totals on the 340 finals. [Every model comparison and ablation](2026-12-08/registered-194/README.md) · [Full eight-day slate](2026-12-08/full-eight-day-slate.csv)
 
 ### 09:55 Pacific market update
 

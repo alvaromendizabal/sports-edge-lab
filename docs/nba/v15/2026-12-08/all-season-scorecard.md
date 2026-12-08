@@ -10,7 +10,7 @@
 
 The closest-price comparison uses 338 verified exact-T−15 native prices and two earlier positive-size Kalshi quotes per market. Brooklyn at Chicago and Golden State at New Orleans use their original 00:40:27 UTC quote before the 00:45 UTC cutoff. The subscription-only comparison uses The Odds API’s historical Kalshi quotes, including earlier simultaneous positive-size pairs for three winners. Each model faces Kalshi on identical contracts within its own column pair. The closest-price leaders are 4, 42 and 34 correct calls short of 70%, respectively. The standings are retrospective.
 
-[Closest-price model identities, frozen results and uncertainty](closest-matched/README.md) · [All 1,020 selections](closest-matched/closest-all-games.csv.gz) · [Subscription-only comparison](subscription-positive/README.md) · [190 transfer dispositions](closest-matched/register-190-audit.csv) · [10:06 a.m. Pacific pregame board and quote times](upcoming.md)
+[Closest-price model identities, frozen results and uncertainty](closest-matched/README.md) · [All 1,020 selections](closest-matched/closest-all-games.csv.gz) · [Subscription-only comparison](subscription-positive/README.md) · [194 transfer dispositions and the new NBA tests](registered-194/README.md) · [10:40 a.m. Pacific pregame board and quote times](upcoming.md) · [Browse all games and their matched side selections](games/README.md)
 
 ## Exact T−15 observed and certified contracts
 
