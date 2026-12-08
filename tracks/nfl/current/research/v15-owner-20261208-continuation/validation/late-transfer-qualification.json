@@ -1,0 +1,45 @@
+{
+  "checked_utc": "2026-12-08T20:02:22.668674+00:00",
+  "research_only": true,
+  "model_issues": 0,
+  "source_sha256": "c5b5f32f00df2d9a7bc4a16d14dc9ffaa741158d2112ea0eccca71a28e922c40",
+  "launcher_sha256": "3619d47d1c12384b59942c2918787b14e39ccc3b81c2f44b6d9f8d4ee6ae83ee",
+  "owner_sha256": "37e3655a799d1702c195d86378619b42f3a93b087c2a61fcb545d29d0616a1e8",
+  "votes_sha256": "9ede3e8e0720de164d52e96be150588a8119ec9586ff27e1b0af9d2df3554b4d",
+  "input_scope": "Exactly 2026 signed contracts at registration cutoff, input hashes required",
+  "fresh_run": 0,
+  "warm_same_directory": 0,
+  "modified_owner_rejected": true,
+  "modified_votes_rejected": true,
+  "any_invalid_input_outputs": false,
+  "summary": [
+    "3/3 markets | 578 signed game-markets | 39 weekly locks | 141 scorecards",
+    "winner | best 120/192 | market 130/192",
+    "spread | best 106/193 | market 100/193",
+    "total | best 85/193 | market 101/193"
+  ],
+  "output": {
+    "sport-fallback-cards.csv": {
+      "sha256": "bcbe577f06d38f52aceb52c95d3143b434dc41e6b50086ecd368ac0cebf2b7bc",
+      "published_git_blob": "bf03f3b702d62fcaabdb29bf61a145e906abaec5"
+    },
+    "sport-fallback-order.json": {
+      "sha256": "20ebf644b1bddede7c18f2de49fc5129d6731c8ea88acee309711fc6fa367ff1",
+      "published_git_blob": "10c50edd59732547de710aba3c71c91376c899aa"
+    },
+    "sport-fallback-votes.csv.gz": {
+      "sha256": "b70f8f5a8378eb9d3603b76779e21b479e9cc5c5049e58f816a0c58ecde0fa34",
+      "published_git_blob": "35cc39809e30676b8737f4e6ac7e48f82eedadcc"
+    },
+    "sport-fallback-weekly.csv": {
+      "sha256": "9889815ead5684b07fc2bb1f9ece4133648217b44e8ae48616b8fde00fa22d6c",
+      "published_git_blob": "bbb8ad92e535416b1f9918dc66968290ec017934"
+    }
+  },
+  "registration_merge": "6ed28f8f4f5b4d807f25e6c60a4e735c6f5dfa05",
+  "registration_utc": "2026-12-08T19:45:38Z",
+  "register_at_freeze_blob": "b114259b1bd7ea395b1174cabed6cd0fdbbda85e",
+  "results_merge": "a9d396124c2dc33a188913c079924d64ef7cf7dc",
+  "private_s3_source_readback": true,
+  "private_s3_launcher_readback": true
+}
