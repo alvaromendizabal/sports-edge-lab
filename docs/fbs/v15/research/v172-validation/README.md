@@ -33,3 +33,9 @@ For each game the spread and total selectors maximize the smaller gross purchase
 Across all 901 completed games the 70% target requires 631 correct in each market. More exact price evidence alone can take the current frozen spread portfolio to at most 598/901 and the total portfolio to at most 630/901. New forecasting methods can produce different results. Conditional upper bounds for missing contracts are excluded from reported accuracy.
 
 [Whole-season proof and every fixture bound](../v172-coverage/bounds/README.md) · [Eight-day picks with issue and quote clocks](../../forward/week.md) · [Every forward source gap](../v172-upcoming-sources/README.md) · [Forward line and payout replay](../v172-upcoming-line-replay/README.md)
+
+## Subscription checks completed after the initial handoff table
+
+All 27 games missing from the broad winner comparison matched subscription event IDs. Across 54,636 individual event/time queries, 48,409 responses contained no Kalshi winner outcomes and 6,227 returned HTTP 404. The search incurred zero reported credits and added zero eligible pairs. Across the other 516 subscription-only winner, spread and total gaps, a separate seven-offset search and the retained batch responses also yielded zero new price pairs. The scorecards above therefore retain their original denominators.
+
+[Every missing winner and its search window](../v172-coverage/winner-history/winner-history.md) · [Other completed-game subscription searches](../v172-earlier-subscription/README.md) · [Guarded launch](launch.md) · [Qualification, all stage counts and V156–V158 recovery](release-progress.md)
