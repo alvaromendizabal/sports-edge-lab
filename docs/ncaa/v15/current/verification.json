@@ -43,7 +43,12 @@
     "observed_latest_board_utc": "2026-12-08T03:07:11.773405Z",
     "latest_census_finals": 2011,
     "latest_provider_gaps": 2275,
-    "last_market_correction_utc": "2026-12-08T03:14:28.825730Z"
+    "last_market_correction_utc": "2026-12-08T03:14:28.825730Z",
+    "cross_endpoint_comparison_in_full_paid_cache": {
+      "no_source_difference_after_combining": true,
+      "eligible_scheduled_cutoffs_queried": 2010,
+      "exact_observed_provider_quotes": 0
+    }
   },
   {
     "league": "ncaaw",
@@ -87,6 +92,11 @@
     "observed_latest_board_utc": "2026-12-08T03:05:56.795861Z",
     "latest_census_finals": 1961,
     "latest_provider_gaps": 5258,
-    "last_market_correction_utc": null
+    "last_market_correction_utc": null,
+    "cross_endpoint_comparison_in_full_paid_cache": {
+      "no_source_difference_after_combining": true,
+      "eligible_scheduled_cutoffs_queried": 1961,
+      "exact_observed_provider_quotes": 0
+    }
   }
 ]
