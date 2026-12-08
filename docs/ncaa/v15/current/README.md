@@ -43,6 +43,10 @@ Of the 6,064 historical game-markets missing a matched comparison, 3,453 had eli
 
 [Download the 30 comparable policy records](../dashboard/reviewed-top-five.csv) · [Search the 30 feature profiles](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/features.html) · [Fitted feature names in original order](../research/2026-12-08-reviewed-five/feature-dictionary.csv) · [Feature and decision inputs for every ranked policy](../research/2026-12-08-reviewed-five/ranked-feature-bindings.csv)
 
+## Current shared owner release
+
+The newly uploaded executable passed 52/52 package tests, seven real SageMaker scenarios and 32 independent comparisons. Its first live progress panel arrived after 3.05 seconds. The owner launches the next main run. [Timing, SHA-256 and release verification](2026-12-08/reviewed-live-owner.md)
+
 ## Previous qualified shared owner release
 
 The executable qualified in 7/7 real scenarios with 26/26 replay table comparisons and 47/47 package tests. The digest-guarded launcher and executable are installed in the shared Space, with readback at 1:01:52 PM Pacific. [Verified handoff, all stages and digests](2026-12-08/weekly-dashboard-owner.md) · [Verification receipt](2026-12-08/weekly-dashboard-owner-verification.json)

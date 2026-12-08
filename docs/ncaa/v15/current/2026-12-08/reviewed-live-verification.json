@@ -1,0 +1,47 @@
+{
+  "executable_sha256": "6944f82ba748191645e79bb47c6c3454544afed823e74999d2baf9b09d8f6eff",
+  "launcher_sha256": "8f50eee448eaefaba4527f3e3da5a2fb5c48c8d81a51b1c4383ce022d95737e7",
+  "user_launcher_sha256": "191b478d748ead947349c46dec4e11c48aad257d0147d5e82628270e3f9b7560",
+  "user_launcher_name": "RUN_NCAA_REVIEWED.sh",
+  "user_launcher_verification": {
+    "signed_status_regressions": 8,
+    "verified_commands": [
+      "--verify-only",
+      "--check-ready",
+      "--scorecard"
+    ]
+  },
+  "qualified_at": "2026-12-08T22:18:59.556900+00:00",
+  "promoted_at": "2026-12-08T22:19:06.687230+00:00",
+  "qualification_receipt_sha256": "932581dcecd0cd5aef90bb57fbee3e845c316772da02082675d19aba24d91033",
+  "package_tests": 52,
+  "checked_package_members": 382,
+  "scenarios": 7,
+  "verified_table_comparisons": 32,
+  "first_live_panel_seconds": 3.046,
+  "observed_progress_lines": 1104,
+  "largest_observed_stage_gap_seconds": 11.994,
+  "qualification_elapsed_seconds": 612.675,
+  "owner_main_launched": false,
+  "sources": [
+    {
+      "division": "ncaam",
+      "checkpoint": "20261208T212251237860Z"
+    },
+    {
+      "division": "ncaaw",
+      "checkpoint": "20261208T212157878713Z"
+    }
+  ],
+  "dashboard": {
+    "public_url": "https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/",
+    "standalone_sha256": "c18f61d723cfd2f15f6564a3f430aaf82b337987f5a6f65478527d18cf18c13b",
+    "feature_guide_sha256": "63765ce30a1bfc067b6be8522201eb2a78d7fecb0fed160715f65d0b1e9160fd",
+    "source_data_sha256": "afbb0499696b722c2bc449cb62946f9682814b79d3b012e2de038fb1e6138072",
+    "hosted_edition": 4,
+    "verified_weekly_pages": 42,
+    "verified_model_profiles": 30,
+    "bundle_files_verified_before_release": 47,
+    "additional_rank_download_verified": true
+  }
+}
