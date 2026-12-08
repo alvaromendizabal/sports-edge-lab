@@ -1,0 +1,11 @@
+market,model,cohort,model_correct,graded,kalshi_correct
+spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,certified native same contract,359,658,331
+spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,quote at cutoff,486,897,458
+total,team_h84_s8_m2,certified native same contract,316,606,300
+total,team_h84_s8_m2,quote at cutoff,475,892,444
+winner,conf_0525_kalshi__trees2020_local160,certified native same contract,594,780,591
+winner,conf_0525_kalshi__trees2020_local160,quote at cutoff,623,816,620
+winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,certified native same contract,594,780,591
+winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,quote at cutoff,623,816,620
+winner,forecast-only preseason stack,certified native same contract,593,780,591
+winner,forecast-only preseason stack,quote at cutoff,623,816,620
