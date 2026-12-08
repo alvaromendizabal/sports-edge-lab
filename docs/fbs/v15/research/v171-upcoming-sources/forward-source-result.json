@@ -27,13 +27,13 @@
   },
   "sources_sha256": "6193f9c7d82d09a9e310683b6be24e2d48c22c54ca52d6badceb859163c40f1a",
   "latest_live_check": {
-    "archive_through_utc": "2026-12-08T04:20:59Z",
-    "checked_utc": "2026-12-08T04:21:28.327825+00:00",
+    "archive_through_utc": "2026-12-08T04:30:59+00:00",
+    "checked_utc": "2026-12-08T04:34:52.528519+00:00",
     "counts_by_market_status": {
       "awaiting participants": 21,
       "no reported live pair": 123
     },
-    "credits_used": 33,
+    "credits_used": 3,
     "errors": [],
     "matched_schedule_events": 41,
     "named": 41,
@@ -46,11 +46,11 @@
       "winner": 0
     },
     "request_groups": [
-      44,
-      44
+      45,
+      45
     ],
-    "requests_new": 85,
-    "requests_reused": 0,
+    "requests_new": 43,
+    "requests_reused": 84,
     "shown": {
       "spread": 5,
       "total": 1,
@@ -72,5 +72,13 @@
     "named": 41,
     "pending_opponents": 7,
     "all_kickoff_disagreements": []
+  },
+  "retained_issue_readback": {
+    "earlier_edition": "ad9b92a8660aace4bce4040ea1140a4ff4afae08877047de67ab99a29c7c79dd",
+    "latest_edition": "ca86c5dd46c053109818c1b9846b2bc1b4a5a8d7bd65542f7b3891f970ebbd2d",
+    "fixture_market_rows": 144,
+    "matched_selections": 47,
+    "changed_originals": 0,
+    "both_clocks_before_kickoff": 47
   }
 }

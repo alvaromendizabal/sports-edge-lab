@@ -1,10 +1,16 @@
 # FBS upcoming market coverage
 
-The Odds API reported 41 of 41 named FBS games. The current check finished Dec 07 at 08:21:28 PM PST. All prices were requested with `bookmakers=kalshi`. Both standard and alternate spread and total markets were included.
+The Odds API reported 41 of 41 named FBS games. The current check finished Dec 07 at 08:34:52 PM PST. All prices were requested with `bookmakers=kalshi`. Both standard and alternate spread and total markets were included.
 
 The dated board has 41 winner picks, five spreads and one total. At the time of the check the subscription returned zero live two-sided pairs. The latest usable saved observations retain their original quote and issue times.
 
-[Current weekly picks and original clocks](../../forward/subscribed-owner/editions/ad9b92a8660aace4bce4040ea1140a4ff4afae08877047de67ab99a29c7c79dd/README.md)
+[Current weekly picks and original clocks](../../forward/subscribed-owner/editions/ca86c5dd46c053109818c1b9846b2bc1b4a5a8d7bd65542f7b3891f970ebbd2d/README.md)
+
+## Subscription refresh and saved picks
+
+The 8:34 p.m. Pacific refresh completed 45/45 request groups, reused 84 subscription receipts and made 43 new requests using three credits. The archive was checked through 8:30:59 p.m. Pacific. The source returned no current paired market on the 41 named fixtures. The two dated boards agree on all 47 available subscription picks, native tickers, probabilities, quote and issue times, and source receipt hashes. All 47 quotes and issues preceded kickoff. The original issue times remain visible after the refresh.
+
+[All 47 retained subscription selections](retained-issue-recheck.csv) · [Source requests and credits](../../forward/subscribed-owner/editions/ca86c5dd46c053109818c1b9846b2bc1b4a5a8d7bd65542f7b3891f970ebbd2d/source-requests.csv)
 
 ## Earlier event-level books
 
