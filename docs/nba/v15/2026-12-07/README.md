@@ -8,6 +8,14 @@
 
 [Every completed fixture and its quote coverage](validation-0417/completed-fixtures.csv) · [Matched historical choices and same-season leaders](validation-0417/matched-scorecard.csv) · [Historical methods and feature inputs](validation-0417/market-receivers.md)
 
+## December 7 evening update
+
+The NBA census at 9:40 p.m. Pacific included 340 finals and 45 fixtures across December 7–14. The 9:40 p.m. board accounts for all 135 market slots. It has six fresh selections, 18 earlier selections, 12 pre-tip selections preserved for games that have started, and specific missing inputs for the remaining 99. [Published picks and quote clocks](pregame-history/0540z-odds-api/README.md)
+
+All 340 finals had observed subscription spread and total prices. The latest subscription snapshot was 263 or 264 seconds before the cutoff. Archived exact T−15 prices supported a matched comparison on 338 games. Across the 66,328 listed native contracts, 16,409 had an exact two-sided purchase price, 49,605 had a bound alone, and 314 lacked an exact pair and a bound. An independent reranking from the two prices reproduced all 680 subscription spread and total choices and all 676 exact best-observed choices. [Every completed fixture](validation-0417/completed-fixtures.csv) · [Every subscription game-market and clock](validation-0417/subscription-coverage.csv) · [Individual missing native prices](validation-0417/missing-native-quotes.csv.gz)
+
+The weekly archived-model and calibration study assessed 117 scorecards using 35,828 held decisions and no new base-model fits. Its prespecified market-offset winner scored 228/338 against 225/338 for Kalshi. Its observed spread scored 182/338 against 184/338, and its observed total scored 189/338 against 193/338. [Registered procedures, controls and weekly verification](weekly-experts-0530/README.md)
+
 ## Archived 04:26 UTC pregame issue
 
 The [04:26 UTC edition](pregame-history/0426z-odds-api/README.md) covers 45 games and 135 market slots. Its six new selections were quoted at 04:25:58 UTC, issued at 04:26:07 UTC and published on GitHub at 04:28:28 UTC. [Publication receipt](pregame-history/0426z-odds-api/public-main.json)
