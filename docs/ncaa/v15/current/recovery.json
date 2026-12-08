@@ -1,38 +1,55 @@
 {
+  "report_date_pacific": "2026-12-07",
   "science_recovery": {
     "ncaam": {
-      "science_as_of_utc": "2026-12-07T19:49:35.649080+00:00",
-      "production_executable_sha256": "41fbc6bda6047a63e027841fff4034bf1789dee614fb6829990fd1b8555e5410",
-      "receipt_sha256": "7f94434491357540353124fc9498a33686ca65084fe9206e2abfcfcc071a2575",
-      "archive_sha256": "f31ec3a16a47d1a9bd093e694e9db8b2a133e07d70455d4807b02ef52e3d26d4",
-      "archive_members_excluding_manifest": 3672,
-      "production_fixture_count": 6085,
-      "production_finals": 1995,
-      "predecessor_ids": {
-        "canonical": "run_20261204T213552Z_25387db0",
-        "exploratory": "run_20261204T213552Z_25387db0",
-        "v14": "20261207T000826126169Z"
+      "run_id": "20261208T012753647637Z",
+      "receipt_sha256": "7244ddf8bb08d89a2161ecb2cbb0afce68fd4f314f99fd0eb40e52ac5fe9fa42",
+      "production_archive_sha256": "32b82a96c5368ca8be516ed48d6ff62c82dc1e66e5cca2ad170eb7f185f527cb",
+      "verified_members": 4102,
+      "earlier_official_finals": 1995,
+      "current_announced": 6087,
+      "current_finals": 2003,
+      "board_issued_at": "2026-12-08T02:03:35Z",
+      "native_regraded_at": "2026-12-08T02:11:09.007649Z",
+      "provider_graded_at": "2026-12-08T02:28:48.696031Z",
+      "provider_targets": {
+        "total": 1200,
+        "winner": 1115,
+        "spread": 988
       },
-      "excluded_historical_points_with_unverified_input_times": 1938
+      "native_baseline_card_count": 45
     },
     "ncaaw": {
-      "science_as_of_utc": "2026-12-07T19:49:35.649107+00:00",
-      "production_executable_sha256": "41fbc6bda6047a63e027841fff4034bf1789dee614fb6829990fd1b8555e5410",
-      "receipt_sha256": "3ba76eae030f03dbe43814d3877f5ea83f6160fb85da6279c5785de6cd3d904d",
-      "archive_sha256": "88da73de74001415ce588d606feaec7259f5df5764ddca3a30073d8293594142",
-      "archive_members_excluding_manifest": 2835,
-      "production_fixture_count": 5786,
-      "production_finals": 1946,
-      "predecessor_ids": {
-        "canonical": "run_20261204T215050Z_33dbdddc",
-        "exploratory": "run_20261204T215050Z_33dbdddc",
-        "v14": "20261207T000925444994Z"
+      "run_id": "20261208T012802343016Z",
+      "receipt_sha256": "85213f426c5f5fcfd6d7b2ff8bdd27bb4a27986a1f6ec47242617214c2e08ae6",
+      "production_archive_sha256": "8f107e45d0618218779a26992b8b848bf1422b21a15269b09358aaa40bfe0bd4",
+      "verified_members": 2993,
+      "earlier_official_finals": 1948,
+      "current_announced": 5786,
+      "current_finals": 1958,
+      "board_issued_at": "2026-12-08T02:03:39Z",
+      "native_regraded_at": "2026-12-08T02:11:07.881298Z",
+      "provider_graded_at": "2026-12-08T02:14:29.494085Z",
+      "provider_targets": {
+        "winner": 149,
+        "spread": 130,
+        "total": 213
       },
-      "excluded_historical_points_with_unverified_input_times": 1884
+      "native_baseline_card_count": 45
     }
   },
-  "private_primary_supplement_sha256": "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d",
-  "private_addendum_sha256": "7cd14ef1a3fa65f4df9c4731da0be16e9e85b8e7b4b1bfe0e54380b8b9681094",
-  "verified_public_science_commit": "87cc0887cffa2f2ca652e22ad037e0cab638f4e7",
-  "public_file_readback": "Verified 50 division files against Git objects and the public SHA-256 inventory."
+  "forecast_audit": "docs/ncaa/v15/research/2026-12-07-evening/recovery-audit.md",
+  "archive_validation_return": {
+    "sha256": "7f24ff2841998d8fe38511728357a61a5e9df2eee5fcd1f6d777ea5a8994398f",
+    "bytes": 4312012,
+    "members": 27,
+    "check": "per-member SHA and private cloud round-trip",
+    "sealed_at": "2026-12-08T02:33:34.930047+00:00"
+  },
+  "prior_provider_and_original_issue_archive_sha256": "fb40c05a3eab1037b8186eab3c144fe0cb8dbbf16f293536dd1b34bd8acef425",
+  "school_schedule_evidence_archive_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
+  "historical_tournament_evidence_sha256": "9c5ea84bd9cf3a9f780286608138c91fdfb377c77ab939487a867d59c6967bc8",
+  "earlier_native_supplement_sha256": "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d",
+  "public_return_sha256": "f3bee870f3d85ecf706f626169592304670afe631f678f94747c94af864c21f8",
+  "main_run_launched": false
 }

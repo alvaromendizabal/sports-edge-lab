@@ -11,7 +11,7 @@ Men’s and women’s results use separate fixture ledgers and policy registries
 
 ## Original forecasts repriced on native T−15 evidence
 
-Coverage counts are settled targets among completed games. Certified spread and total rows require proof that the chosen contract maximized the smaller of the two gross payouts across the whole eligible market. Best-observed rows include certified games and retain the strongest verified pair where the full menu could not be established. In the matched column, the first number is the saved model’s correct count, the second is Kalshi’s, and the denominator is identical. Neither payout floor nor cap was applied.
+Coverage counts are settled targets among completed games. Certified spread and total rows require proof that the chosen contract maximized the smaller of the two gross payouts across the whole eligible market. Best-observed rows include certified games and retain the strongest verified pair where the full menu could not be established. In the matched column, the first number is the saved model’s correct count, the second is Kalshi’s, and the denominator is identical. The selector maximized the smaller payout without a floor or cap. [Men’s contract examples](ncaam/target_examples.json) · [Women’s contract examples](ncaaw/target_examples.json).
 
 | Division | Target | Target coverage / finals | Saved correct / graded | Saved vs Kalshi / matched | More correct for 70% on saved cohort |
 |---|---|---:|---:|---:|---:|
@@ -28,7 +28,7 @@ Coverage counts are settled targets among completed games. Certified spread and 
 
 ## Kalshi through The Odds API
 
-New requests used the existing subscription with `bookmakers=kalshi`. There were 506 men’s and 500 women’s bulk historical request times, with 1,590 and 326 event-level requests covering primary and alternate markets. For each fixture the study uses the latest eligible provider snapshot at or before the established T−15 cutoff. Its quote clock can precede T−15. These observations add no newly certified exact-cutoff prices. Named complementary half-point contracts carry official-score outcomes. Equal-price controls require known native NO orientation.
+New requests used the existing subscription with `bookmakers=kalshi`. There were 506 men’s and 500 women’s bulk historical request times, with 1,590 and 326 event-level requests covering primary and alternate markets. For each fixture the study uses the latest eligible provider snapshot at or before the established T−15 cutoff. Its quote clock can precede T−15. These observations add no newly certified exact-cutoff prices. An independent replay reproduced all 2,531 selected historical spread and total pairs and all 59 newly quoted pregame pairs. Named complementary half-point contracts carry official-score outcomes. Equal-price controls require known native NO orientation.
 
 | Division | Market | Paired targets | Timely saved forecast correct / graded | Saved vs Kalshi / matched | Kalshi on all price-resolved controls |
 |---|---|---:|---:|---:|---:|
@@ -40,6 +40,8 @@ New requests used the existing subscription with `bookmakers=kalshi`. There were
 | Women | Total | 213 | 22/32 | 22 vs 17 / 32 | 105/193 |
 
 [Men’s selected provider targets](ncaam/provider-targets.csv) · [Men’s missing games and inputs](ncaam/provider-gaps.csv.gz) · [Women’s selected provider targets](ncaaw/provider-targets.csv) · [Women’s missing games and inputs](ncaaw/provider-gaps.csv.gz)
+
+At 6:36:55 p.m. Pacific, qualification had five more men’s official finals. Their 14 observed selections add five winners, four spreads and five totals. That brings the later men’s coverage to 1,120 winners, 992 spreads and 1,205 totals. The later selections have individual outcomes, controls and clocks. [Five later finals](later-finals/README.md).
 
 **Schedule repair.** Pregame school publications resolved eight historical men’s tip times. Seven games yielded a winner, spread and total selection. Those 21 provider targets are included above. The dated target and source tables explain the unresolved Liberty–High Point minute and the missing Bethesda–Hawaiʻi market. [School schedule evidence and incremental results](ncaam/school-tip-recovery/README.md)
 

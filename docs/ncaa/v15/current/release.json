@@ -1,5 +1,9 @@
 {
-  "bytes": 2107490,
+  "additive_inputs_sha256": {
+    "school_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
+    "tournament_sha256": "9c5ea84bd9cf3a9f780286608138c91fdfb377c77ab939487a867d59c6967bc8"
+  },
+  "bytes": 2113506,
   "controlled_tests": [
     "before cutoff",
     "inside fifteen minutes",
@@ -14,8 +18,10 @@
   ],
   "historical": "Existing native exact-cutoff evidence and provider as-of observations are graded separately.",
   "main_launched": false,
-  "private_qualification_sha256": "e284e97d078cce3be741155478f0edaa1a364428beebe7781d47c6418ad45753",
-  "qualified_at": "2026-12-08T02:27:48.853912+00:00",
+  "parent_release_sha256": "8bca56ba1b7d1c3257c2f41e0221247460a4c7301bbf3dc8048195f4f69dae56",
+  "private_qualification_sha256": "5e7de14787e91ae989e509d83e65b2850b058d5ca519108d11e393a3a8a6bd0b",
+  "qualification_credit_ceiling": 0,
+  "qualified_at": "2026-12-08T02:40:17.076770+00:00",
   "real_entrypoints": [
     "cold combined",
     "warm combined",
@@ -30,32 +36,69 @@
     "executable_members": "studies/receiver_transfer",
     "recomputed_in_normal_run": false
   },
-  "release_sha256": "8bca56ba1b7d1c3257c2f41e0221247460a4c7301bbf3dc8048195f4f69dae56",
-  "reproducible_build_input_sha256": "b25ce963ce01a47ccb4d06bcba5240159a04d278fc5f3614c8cfd82a414c5903",
+  "release_sha256": "92929f407fe5c2ee96c914c986d6ea063d9e4a96e067c9d2865dad861b8eaf4d",
+  "reproducible_build_input_sha256": "4430112a6eca91ea036961633b6b698d1a6b4f9e726407aada11961eed303c86",
   "scenarios": {
     "cold": {
       "ncaam": {
-        "archive_sha256": "31ab820e133edab4875a7de121b3569c7662de5a156a5e89e0f6ac752187e2ff",
+        "archive_sha256": "eb4f99a71254a0be6cb30770bf8867f466702eb9e88dc2b106f0b1c0e624534c",
         "fresh_native_requests": 0,
+        "historic_targets_by_season": {
+          "2024-25": {
+            "spread": 0,
+            "total": 0,
+            "winner": 0
+          },
+          "2025-26": {
+            "spread": 35,
+            "total": 41,
+            "winner": 39
+          }
+        },
         "model_history_scorecards": 45,
         "paid_source_replay": {
-          "spread": 983,
-          "total": 1196,
-          "winner": 1111
+          "spread": 992,
+          "total": 1205,
+          "winner": 1120
         },
         "provider_requests": 1,
         "provider_reuses": 5,
         "reconciled_prior_native_markets": 0,
-        "reconstructed_members": 137,
+        "reconstructed_members": 139,
         "registered_archive_scorecards": 9286,
         "registered_forecast_objects": 2497,
+        "school_tip_replay": {
+          "conflicted_schedules": 1,
+          "eligible_schedules": 8,
+          "joined_events": 7,
+          "rows_by_market": {
+            "spread": 7,
+            "total": 7,
+            "winner": 7
+          },
+          "source_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
+          "verified_market_rows": 21
+        },
         "signed_identity_fixtures": 63,
         "signed_identity_legs": 64,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "verified_historical_companion_games": 268
       },
       "ncaaw": {
-        "archive_sha256": "b7959452a2c108100b42b7ea34dc3032f818539db9b753bc2a4379778d2a7304",
+        "archive_sha256": "fdbbfe5b576a5f6bf02ef0c8c9c6bc193b82530652bd505ef029a84a6143d5ad",
         "fresh_native_requests": 0,
+        "historic_targets_by_season": {
+          "2024-25": {
+            "spread": 0,
+            "total": 0,
+            "winner": 0
+          },
+          "2025-26": {
+            "spread": 36,
+            "total": 64,
+            "winner": 54
+          }
+        },
         "model_history_scorecards": 35,
         "paid_source_replay": {
           "spread": 130,
@@ -63,90 +106,179 @@
           "winner": 149
         },
         "provider_requests": 1,
-        "provider_reuses": 3,
+        "provider_reuses": 2,
         "reconciled_prior_native_markets": 9,
-        "reconstructed_members": 43,
+        "reconstructed_members": 44,
         "registered_archive_scorecards": 3836,
         "registered_forecast_objects": 990,
         "signed_identity_fixtures": 26,
         "signed_identity_legs": 26,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "verified_historical_companion_games": 268
       }
     },
     "interrupt": {
       "ncaam": {
-        "archive_sha256": "858de6b62ed1d831740dd1a78bd6969886ddb6e7cbbc0b0d0abc6e2fd5a7b585",
+        "archive_sha256": "536ace1afa211ecce10a869968420670f63fc21d48049476037cb86764272920",
         "fresh_native_requests": 0,
+        "historic_targets_by_season": {
+          "2024-25": {
+            "spread": 0,
+            "total": 0,
+            "winner": 0
+          },
+          "2025-26": {
+            "spread": 35,
+            "total": 41,
+            "winner": 39
+          }
+        },
         "model_history_scorecards": 45,
         "provider_requests": 0,
         "provider_reuses": 0,
         "reconciled_prior_native_markets": 0,
-        "reconstructed_members": 43,
+        "reconstructed_members": 45,
         "registered_archive_scorecards": 5716,
         "registered_forecast_objects": 2497,
         "signed_identity_fixtures": 63,
         "signed_identity_legs": 64,
-        "state": "INTERRUPTED_RESUMABLE"
+        "state": "INTERRUPTED_RESUMABLE",
+        "verified_historical_companion_games": 268
       },
       "ncaaw": {
-        "archive_sha256": "75c8ae1d773dfb80143998a9fb1a42f6c0fe5ea2fc506fb092c0ced64cbb0872",
+        "archive_sha256": "5c6f8890d8f5f6f82bc08721052042554d0131126121e6c379fa148fa49331b3",
         "fresh_native_requests": 0,
+        "historic_targets_by_season": {
+          "2024-25": {
+            "spread": 0,
+            "total": 0,
+            "winner": 0
+          },
+          "2025-26": {
+            "spread": 36,
+            "total": 64,
+            "winner": 54
+          }
+        },
         "model_history_scorecards": 35,
         "provider_requests": 0,
         "provider_reuses": 1,
         "reconciled_prior_native_markets": 9,
-        "reconstructed_members": 42,
+        "reconstructed_members": 43,
         "registered_archive_scorecards": 2389,
         "registered_forecast_objects": 990,
         "signed_identity_fixtures": 26,
         "signed_identity_legs": 26,
-        "state": "INTERRUPTED_RESUMABLE"
+        "state": "INTERRUPTED_RESUMABLE",
+        "verified_historical_companion_games": 268
       }
     },
     "men": {
       "ncaam": {
-        "archive_sha256": "361400fe1ea33e96d19ecacc617b74eedae6e65b1fcfa0d5a04cda8c10dd7f61",
+        "archive_sha256": "1ecfe200cbaa198e7f83aaed8353bdc8697cf5852d8f5e18ab553ad64721025b",
         "fresh_native_requests": 0,
+        "historic_targets_by_season": {
+          "2024-25": {
+            "spread": 0,
+            "total": 0,
+            "winner": 0
+          },
+          "2025-26": {
+            "spread": 35,
+            "total": 41,
+            "winner": 39
+          }
+        },
         "model_history_scorecards": 45,
         "paid_source_replay": {
-          "spread": 983,
-          "total": 1196,
-          "winner": 1111
+          "spread": 992,
+          "total": 1205,
+          "winner": 1120
         },
         "provider_requests": 0,
         "provider_reuses": 6,
         "reconciled_prior_native_markets": 0,
-        "reconstructed_members": 137,
+        "reconstructed_members": 139,
         "registered_archive_scorecards": 9286,
         "registered_forecast_objects": 2497,
+        "school_tip_replay": {
+          "conflicted_schedules": 1,
+          "eligible_schedules": 8,
+          "joined_events": 7,
+          "rows_by_market": {
+            "spread": 7,
+            "total": 7,
+            "winner": 7
+          },
+          "source_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
+          "verified_market_rows": 21
+        },
         "signed_identity_fixtures": 63,
         "signed_identity_legs": 64,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "verified_historical_companion_games": 268
       }
     },
     "resume": {
       "ncaam": {
-        "archive_sha256": "b53b7c960a65de7feff061776caccd82e0ea1023e18854f7f5ef4fcec1cbe3b0",
+        "archive_sha256": "cbb3cfc068bcc900f7acd6877dfa4414a1066d3853e33c1d2e08c65a83559cd7",
         "fresh_native_requests": 0,
+        "historic_targets_by_season": {
+          "2024-25": {
+            "spread": 0,
+            "total": 0,
+            "winner": 0
+          },
+          "2025-26": {
+            "spread": 35,
+            "total": 41,
+            "winner": 39
+          }
+        },
         "model_history_scorecards": 45,
         "paid_source_replay": {
-          "spread": 983,
-          "total": 1196,
-          "winner": 1111
+          "spread": 992,
+          "total": 1205,
+          "winner": 1120
         },
         "provider_requests": 1,
         "provider_reuses": 5,
         "reconciled_prior_native_markets": 0,
-        "reconstructed_members": 137,
+        "reconstructed_members": 139,
         "registered_archive_scorecards": 9286,
         "registered_forecast_objects": 2497,
+        "school_tip_replay": {
+          "conflicted_schedules": 1,
+          "eligible_schedules": 8,
+          "joined_events": 7,
+          "rows_by_market": {
+            "spread": 7,
+            "total": 7,
+            "winner": 7
+          },
+          "source_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
+          "verified_market_rows": 21
+        },
         "signed_identity_fixtures": 63,
         "signed_identity_legs": 64,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "verified_historical_companion_games": 268
       },
       "ncaaw": {
-        "archive_sha256": "bfb9cd8494c7e0c90a4f51769d7fae6201553a89adf4c88b928c1dfcf300ab95",
+        "archive_sha256": "4fe30b5867f126bda9de79561204c048881bb02ef39ea0e3e0515782b9437107",
         "fresh_native_requests": 0,
+        "historic_targets_by_season": {
+          "2024-25": {
+            "spread": 0,
+            "total": 0,
+            "winner": 0
+          },
+          "2025-26": {
+            "spread": 36,
+            "total": 64,
+            "winner": 54
+          }
+        },
         "model_history_scorecards": 35,
         "paid_source_replay": {
           "spread": 130,
@@ -154,39 +286,77 @@
           "winner": 149
         },
         "provider_requests": 1,
-        "provider_reuses": 3,
+        "provider_reuses": 2,
         "reconciled_prior_native_markets": 9,
-        "reconstructed_members": 43,
+        "reconstructed_members": 44,
         "registered_archive_scorecards": 3836,
         "registered_forecast_objects": 990,
         "signed_identity_fixtures": 26,
         "signed_identity_legs": 26,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "verified_historical_companion_games": 268
       }
     },
     "warm": {
       "ncaam": {
-        "archive_sha256": "20fed6fe8c362aa12c0ff0ceacda5871d0e40976232cf57e2f5839d4433bec11",
+        "archive_sha256": "eb08d76ff6a7f46970502ea0a3d6c95429e844b981326dec3a333652e1e8bda3",
         "fresh_native_requests": 0,
+        "historic_targets_by_season": {
+          "2024-25": {
+            "spread": 0,
+            "total": 0,
+            "winner": 0
+          },
+          "2025-26": {
+            "spread": 35,
+            "total": 41,
+            "winner": 39
+          }
+        },
         "model_history_scorecards": 45,
         "paid_source_replay": {
-          "spread": 983,
-          "total": 1196,
-          "winner": 1111
+          "spread": 992,
+          "total": 1205,
+          "winner": 1120
         },
         "provider_requests": 0,
         "provider_reuses": 6,
         "reconciled_prior_native_markets": 0,
-        "reconstructed_members": 137,
+        "reconstructed_members": 139,
         "registered_archive_scorecards": 9286,
         "registered_forecast_objects": 2497,
+        "school_tip_replay": {
+          "conflicted_schedules": 1,
+          "eligible_schedules": 8,
+          "joined_events": 7,
+          "rows_by_market": {
+            "spread": 7,
+            "total": 7,
+            "winner": 7
+          },
+          "source_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
+          "verified_market_rows": 21
+        },
         "signed_identity_fixtures": 63,
         "signed_identity_legs": 64,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "verified_historical_companion_games": 268
       },
       "ncaaw": {
-        "archive_sha256": "890507daa457d6ce7081829f68a905d02734e98e38f1808e6c9f2c4203a3aee1",
+        "archive_sha256": "7dee71e9917a9113551e182617b8da64520f85dde18d97f8dcc4cce808e72e33",
         "fresh_native_requests": 0,
+        "historic_targets_by_season": {
+          "2024-25": {
+            "spread": 0,
+            "total": 0,
+            "winner": 0
+          },
+          "2025-26": {
+            "spread": 36,
+            "total": 64,
+            "winner": 54
+          }
+        },
         "model_history_scorecards": 35,
         "paid_source_replay": {
           "spread": 130,
@@ -194,20 +364,33 @@
           "winner": 149
         },
         "provider_requests": 0,
-        "provider_reuses": 4,
+        "provider_reuses": 3,
         "reconciled_prior_native_markets": 9,
-        "reconstructed_members": 43,
+        "reconstructed_members": 44,
         "registered_archive_scorecards": 3836,
         "registered_forecast_objects": 990,
         "signed_identity_fixtures": 26,
         "signed_identity_legs": 26,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "verified_historical_companion_games": 268
       }
     },
     "women": {
       "ncaaw": {
-        "archive_sha256": "be77445ced745cd760ddcbc56d54b7514287a68f63cae105b6ee4bfe6b694f8b",
+        "archive_sha256": "cb65d79a9e6055262f5ab663bc46fad9e73b2361aa122598666b9402ab23aeb9",
         "fresh_native_requests": 0,
+        "historic_targets_by_season": {
+          "2024-25": {
+            "spread": 0,
+            "total": 0,
+            "winner": 0
+          },
+          "2025-26": {
+            "spread": 36,
+            "total": 64,
+            "winner": 54
+          }
+        },
         "model_history_scorecards": 35,
         "paid_source_replay": {
           "spread": 130,
@@ -215,14 +398,15 @@
           "winner": 149
         },
         "provider_requests": 0,
-        "provider_reuses": 4,
+        "provider_reuses": 3,
         "reconciled_prior_native_markets": 9,
-        "reconstructed_members": 43,
+        "reconstructed_members": 44,
         "registered_archive_scorecards": 3836,
         "registered_forecast_objects": 990,
         "signed_identity_fixtures": 26,
         "signed_identity_legs": 26,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "verified_historical_companion_games": 268
       }
     }
   },
