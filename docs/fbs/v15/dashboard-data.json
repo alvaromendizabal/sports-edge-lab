@@ -63927,8 +63927,8 @@
         {
           "pick": "Navy",
           "reason": "",
-          "quote_utc": "2026-12-08T19:34:15Z",
-          "issued_utc": "2026-12-08T19:34:26.551510+00:00",
+          "quote_utc": "2026-12-08T19:44:26Z",
+          "issued_utc": "2026-12-08T19:44:46.755283+00:00",
           "model_probability": 0.5094,
           "issue_category": "live_pair",
           "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY",
@@ -63939,8 +63939,8 @@
           "no_gross_exact": "91/50",
           "yes_label": "Army Black Knights",
           "no_label": "Navy Midshipmen",
-          "source_sha256": "54625d67de83e46490b9b46c86b175f6f8009346fca4e25482775a5a6cb169e2",
-          "snapshot_utc": "2026-12-08T19:34:17.272551+00:00",
+          "source_sha256": "9278ab50ebf4f8764858f6b52970b764dd1f85cfd8699f95fcd88d4741bc0875",
+          "snapshot_utc": "2026-12-08T19:44:33.937390+00:00",
           "gross_payout": 1.82,
           "forecast_utc": "2026-12-06T00:56:20.965062Z",
           "model_id": "ridge2020_local160"
@@ -63948,8 +63948,8 @@
         {
           "pick": "Army +1.5",
           "reason": "",
-          "quote_utc": "2026-12-08T19:34:15Z",
-          "issued_utc": "2026-12-08T19:34:26.551510+00:00",
+          "quote_utc": "2026-12-08T19:44:26Z",
+          "issued_utc": "2026-12-08T19:44:46.755283+00:00",
           "model_probability": 0.5125,
           "issue_category": "live_pair",
           "ticker": "KXNCAAFSPREAD-26DEC12NAVYARMY-NAVY2",
@@ -63960,8 +63960,8 @@
           "no_gross_exact": "51/25",
           "yes_label": "Navy Midshipmen -1.5",
           "no_label": "Army Black Knights +1.5",
-          "source_sha256": "54625d67de83e46490b9b46c86b175f6f8009346fca4e25482775a5a6cb169e2",
-          "snapshot_utc": "2026-12-08T19:34:17.272551+00:00",
+          "source_sha256": "9278ab50ebf4f8764858f6b52970b764dd1f85cfd8699f95fcd88d4741bc0875",
+          "snapshot_utc": "2026-12-08T19:44:33.937390+00:00",
           "gross_payout": 2.04,
           "forecast_utc": "2026-12-06T00:56:20.965062Z",
           "model_id": "ridge2020_local160"
@@ -63969,8 +63969,8 @@
         {
           "pick": "Over 37.5",
           "reason": "",
-          "quote_utc": "2026-12-08T19:34:15Z",
-          "issued_utc": "2026-12-08T19:34:26.551510+00:00",
+          "quote_utc": "2026-12-08T19:44:26Z",
+          "issued_utc": "2026-12-08T19:44:46.755283+00:00",
           "model_probability": 0.8187,
           "issue_category": "live_pair",
           "ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY-38",
@@ -63981,8 +63981,8 @@
           "no_gross_exact": "189/100",
           "yes_label": "Over 37.5",
           "no_label": "Under 37.5",
-          "source_sha256": "54625d67de83e46490b9b46c86b175f6f8009346fca4e25482775a5a6cb169e2",
-          "snapshot_utc": "2026-12-08T19:34:17.272551+00:00",
+          "source_sha256": "9278ab50ebf4f8764858f6b52970b764dd1f85cfd8699f95fcd88d4741bc0875",
+          "snapshot_utc": "2026-12-08T19:44:33.937390+00:00",
           "gross_payout": 2.08,
           "forecast_utc": "2026-12-06T00:56:20.965062Z",
           "model_id": "ridge2020_local160"
@@ -64003,8 +64003,8 @@
         {
           "pick": "Kennesaw State",
           "reason": "",
-          "quote_utc": "2026-12-08T19:34:15Z",
-          "issued_utc": "2026-12-08T19:34:26.551510+00:00",
+          "quote_utc": "2026-12-08T19:44:26Z",
+          "issued_utc": "2026-12-08T19:44:46.755283+00:00",
           "model_probability": 0.5371,
           "issue_category": "live_pair",
           "ticker": "KXNCAAFGAME-26DEC15KENNTLSA-KENN",
@@ -64015,8 +64015,8 @@
           "no_gross_exact": "137/100",
           "yes_label": "Kennesaw State Owls",
           "no_label": "Tulsa Golden Hurricane",
-          "source_sha256": "07e248842a45f960ed6d11948318a8ae6105219dd6ede6622168c9024d9b8719",
-          "snapshot_utc": "2026-12-08T19:34:17.056164+00:00",
+          "source_sha256": "ed7c0e110dab2d584e076d9136ca16a0add3e54daf614ee482d0b938ec9ddbd2",
+          "snapshot_utc": "2026-12-08T19:44:33.930336+00:00",
           "gross_payout": 3.33,
           "forecast_utc": "2026-12-07T23:22:45.615877+00:00",
           "model_id": "v160_team8"
@@ -64053,8 +64053,8 @@
         {
           "pick": "Buffalo",
           "reason": "",
-          "quote_utc": "2026-12-08T19:34:15Z",
-          "issued_utc": "2026-12-08T19:34:26.551510+00:00",
+          "quote_utc": "2026-12-08T19:44:26Z",
+          "issued_utc": "2026-12-08T19:44:46.755283+00:00",
           "model_probability": 0.5371,
           "issue_category": "live_pair",
           "ticker": "KXNCAAFGAME-26DEC15UNTBUFF-BUFF",
@@ -64065,8 +64065,8 @@
           "no_gross_exact": "5/4",
           "yes_label": "Buffalo Bulls",
           "no_label": "North Texas Mean Green",
-          "source_sha256": "01b1feb5a98e80ca51f2cab8a3ec667d78bb51d387b2b034fea0531fc0306f79",
-          "snapshot_utc": "2026-12-08T19:34:17.147498+00:00",
+          "source_sha256": "51c1df6d83fd5171453cb4f6fb6d9c7dc6a7575c43cb084b54a7ae0a71b55e7f",
+          "snapshot_utc": "2026-12-08T19:44:33.929081+00:00",
           "gross_payout": 4.55,
           "forecast_utc": "2026-12-07T23:22:45.615877+00:00",
           "model_id": "v160_team8"
@@ -64232,6 +64232,6 @@
     ],
     "verified_owner_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01"
   },
-  "forward_verified": "2026-12-08T19:34:19.219359+00:00",
-  "pregame_issued_utc": "2026-12-08T19:34:26.551510+00:00"
+  "forward_verified": "2026-12-08T19:44:36.504143+00:00",
+  "pregame_issued_utc": "2026-12-08T19:44:46.755283+00:00"
 }
