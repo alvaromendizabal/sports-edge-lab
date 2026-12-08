@@ -55,3 +55,7 @@ V156’s production manifest and its 47 logical files were reconstructed and reh
 | V171 production manifest used for V172 | `80136227c5735c46492afb60a61249c637faa897494f272b4849ab1d4f54cf69` |
 
 [Historical owner recovery record](../../../v14/owner-status.md) · [V172 accuracy and coverage](README.md)
+
+## Qualification with the completed winner search
+
+The same guarded executable then restored 54,636 subscription lookup receipts and verified their 27 fixture summaries. It finished all 28 substages in 34 seconds with zero failed, blocked or deferred tasks. The final return contained 227 verified private files and the board contained 186 verified public files. The supplemental acceptance receipt has SHA-256 `d8441abb316412cc9f00cb0569ae20d46a4f78277300a508dac69795038405e6`. The qualified return manifest has SHA-256 `a36be07f6ed4719d9edc58c3cd816560afd321714e03554836f94d367dd180ec`.
