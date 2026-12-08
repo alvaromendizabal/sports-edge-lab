@@ -1,0 +1,37 @@
+market,lane,policy,panel,correct,kalshi_correct,graded,model_only,kalshi_only
+winner,chronological at 120 minutes,fixed 2025 design,observed,687,692,890,11,16
+winner,chronological at 120 minutes,fixed 2025 design,exact,614,620,816,10,16
+winner,chronological at 120 minutes,three-design majority,observed,687,692,890,11,16
+winner,chronological at 120 minutes,three-design majority,exact,614,620,816,10,16
+winner,chronological at 120 minutes,weekly design,observed,691,692,890,13,14
+winner,chronological at 120 minutes,weekly design,exact,619,620,816,13,14
+winner,recorded by 120 minutes,fixed 2025 design,observed,687,692,890,11,16
+winner,recorded by 120 minutes,fixed 2025 design,exact,614,620,816,10,16
+winner,recorded by 120 minutes,three-design majority,observed,687,692,890,11,16
+winner,recorded by 120 minutes,three-design majority,exact,614,620,816,10,16
+winner,recorded by 120 minutes,weekly design,observed,691,692,890,13,14
+winner,recorded by 120 minutes,weekly design,exact,619,620,816,13,14
+spread,chronological at 120 minutes,fixed 2025 design,observed,479,460,901,224,205
+spread,chronological at 120 minutes,fixed 2025 design,exact,346,331,658,167,152
+spread,chronological at 120 minutes,three-design majority,observed,462,460,901,149,147
+spread,chronological at 120 minutes,three-design majority,exact,336,331,658,119,114
+spread,chronological at 120 minutes,weekly design,observed,472,460,901,209,197
+spread,chronological at 120 minutes,weekly design,exact,342,331,658,157,146
+spread,recorded by 120 minutes,fixed 2025 design,observed,480,460,901,225,205
+spread,recorded by 120 minutes,fixed 2025 design,exact,347,331,658,168,152
+spread,recorded by 120 minutes,three-design majority,observed,462,460,901,149,147
+spread,recorded by 120 minutes,three-design majority,exact,336,331,658,119,114
+spread,recorded by 120 minutes,weekly design,observed,473,460,901,210,197
+spread,recorded by 120 minutes,weekly design,exact,343,331,658,158,146
+total,chronological at 120 minutes,fixed 2025 design,observed,449,447,901,169,167
+total,chronological at 120 minutes,fixed 2025 design,exact,306,300,606,129,123
+total,chronological at 120 minutes,three-design majority,observed,450,447,901,168,165
+total,chronological at 120 minutes,three-design majority,exact,306,300,606,128,122
+total,chronological at 120 minutes,weekly design,observed,442,447,901,166,171
+total,chronological at 120 minutes,weekly design,exact,303,300,606,130,127
+total,recorded by 120 minutes,fixed 2025 design,observed,449,447,901,169,167
+total,recorded by 120 minutes,fixed 2025 design,exact,306,300,606,129,123
+total,recorded by 120 minutes,three-design majority,observed,450,447,901,168,165
+total,recorded by 120 minutes,three-design majority,exact,306,300,606,128,122
+total,recorded by 120 minutes,weekly design,observed,444,447,901,168,171
+total,recorded by 120 minutes,weekly design,exact,303,300,606,130,127
