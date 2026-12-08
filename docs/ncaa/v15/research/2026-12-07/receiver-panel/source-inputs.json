@@ -1,0 +1,14 @@
+{
+  "ncaam": {
+    "components": "401fac8bc4acbb810f6eeb002c20004c2bed18cefd32459f58313dcee05d55a9",
+    "native_rows": "85283919c01a0fa0b768ce2594638d4258fc999c7911b5eea03c5c374513d1b5",
+    "native_fixture_ledger": "297b090b2d266f28a6f14a9453d81744982efdc8dc98e42fba049f9cb89cc258",
+    "settlement_receipts": "838df152bd697d3cbbdd974f87eed6154d6447b05336da4ec1e1b42dbb854ead"
+  },
+  "ncaaw": {
+    "components": "9121e4791e745f96e893f08eb9a509132ca87f5c5098fd8c8ea32f5cf41cd17f",
+    "native_rows": "19c72440a233f26dea9a3c1df2afc38f6cc28ac81b2174d4fd8e924573c6e50d",
+    "native_fixture_ledger": "f9492af4eeb87607ac7ccb9748a47ee913470aca566cae0469f799a655bef0e9",
+    "settlement_receipts": "21990d9f97457e3d4d2607c5b694ad5312c92de966075f9b28060b2fcc502fde"
+  }
+}
