@@ -1,0 +1,104 @@
+{
+  "validation": {
+    "full_official_sweep": {
+      "division_date_pages": 392,
+      "earliest_observed_utc": "2026-12-08T19:31:51Z",
+      "latest_observed_utc": "2026-12-08T19:34:33Z",
+      "clock_precision": "whole-second observation bounds",
+      "current_fixtures": 11877,
+      "archived_withdrawals": 1,
+      "finals": {
+        "ncaam": 2014,
+        "ncaaw": 1967
+      }
+    },
+    "independent_listing_check": {
+      "six_series": 6,
+      "incremental_and_open_pages": 12,
+      "observation_utc": [
+        "2026-12-08T19:37:16Z",
+        "2026-12-08T19:37:29Z"
+      ],
+      "clock_precision": "whole-second observation bounds",
+      "all_year": 29258,
+      "season": 9992,
+      "open": 394,
+      "game_identities": 3601
+    },
+    "priced_slots_by_division": {
+      "ncaam": {
+        "winner": 87,
+        "spread": 31,
+        "total": 44
+      },
+      "ncaaw": {
+        "winner": 68,
+        "spread": 4,
+        "total": 7
+      }
+    },
+    "market_evidence_rows": 35634,
+    "observed_historical_provider_quotes": 5121
+  },
+  "release_sources": {
+    "official_row_clocks": "evidence/official-date-receipts-1132.csv. The 16 latest archived week-date receipts and the individually dated earlier archived pages for the rest supply all publicly reproducible hash witnesses.",
+    "native_row_clocks": "The signed owner imports at 19:20 and 19:21 UTC supply the underlying record-specific observation times. The 19:37 independent six-series census confirms the same category counts.",
+    "quoted_issue": "2026-12-08T19:32:57.057894Z",
+    "quoted_issue_commit": "b76f60ea4468cfef7d29b0928450f616408d7ab2",
+    "native_return_commits": {
+      "ncaam": "3962133634720f0e4fb6fea140b94434959bebf7",
+      "ncaaw": "0ddf1911157b278281cd7cf84b4174b90c76b92a"
+    },
+    "prior_directory_commit": "5c49b342c0e8f0d37d8bc70cb6019f524c09e576",
+    "signed_input_checks": {
+      "ncaam/season-fixtures.csv.gz": {
+        "bytes": 252369,
+        "sha256": "c1c1d78bbdbbe040431afeb07e867eb91252fd194f926fea42fc4bebfd1e331b"
+      },
+      "ncaam/season-kalshi-events.csv.gz": {
+        "bytes": 225699,
+        "sha256": "265ba61cf58f3aa5b9869c7db321653c685a891b98cd88806bbdb5aec19f11e3"
+      },
+      "ncaam/season-all-kalshi-games.csv.gz": {
+        "bytes": 56280,
+        "sha256": "fd725bc125a1c496f40a2ceb108ac269d01199c8c3ded60d533710f982b305c9"
+      },
+      "ncaam/season-open-events.csv.gz": {
+        "bytes": 9724,
+        "sha256": "e6cd611b7cb7bb096e714fee899b165babdb3b043700229fbe64d3f6a3241dff"
+      },
+      "ncaam/season-unmatched-events.csv.gz": {
+        "bytes": 1293,
+        "sha256": "ba05416d89913d2f841547e29d3ca45c66b96934b9102567389e49eec29a918c"
+      },
+      "ncaam/season-market-evidence.csv.gz": {
+        "bytes": 367711,
+        "sha256": "44b7db1be2208714fb4e96acf11cfa67f9a3648ca49238698d0e4f87788fac2b"
+      },
+      "ncaaw/season-fixtures.csv.gz": {
+        "bytes": 243380,
+        "sha256": "b68813c6223dbb672c0d230400a0a5772a7730d7a4622c6a697b2e6283879906"
+      },
+      "ncaaw/season-kalshi-events.csv.gz": {
+        "bytes": 205421,
+        "sha256": "c510207a42e1621b799d3853d35051a7a2e121a18ea184c9290c5fef7d743f67"
+      },
+      "ncaaw/season-all-kalshi-games.csv.gz": {
+        "bytes": 54784,
+        "sha256": "33fde71c94a34ed25a248249da00b5377b46749a591e5cedaabd35d5fcba81d0"
+      },
+      "ncaaw/season-open-events.csv.gz": {
+        "bytes": 6805,
+        "sha256": "094bd01bde20fc1fffae4bc985d817cc2dc043de7ca43687bf8947e4a94f6725"
+      },
+      "ncaaw/season-unmatched-events.csv.gz": {
+        "bytes": 968,
+        "sha256": "dd8dae6dc884cd1e7c1096ab51e237a978244630702afae1597a0fbc94351b11"
+      },
+      "ncaaw/season-market-evidence.csv.gz": {
+        "bytes": 184671,
+        "sha256": "ea2fb80d73edb6610810a1b6d1e4f5adf9ecbb3db5f3f38f5ead9a224b01e726"
+      }
+    }
+  }
+}
