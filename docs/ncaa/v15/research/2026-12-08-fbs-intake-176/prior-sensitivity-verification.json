@@ -1,0 +1,20 @@
+{
+  "canonical_promotions": 0,
+  "changed_choices": 2,
+  "decisions": 2515,
+  "prospective_issues": 0,
+  "registration": "540a88826cddc7156446066c0ed9ce2706023138",
+  "result_sha256": {
+    "dated-prior-spread-decisions.csv.gz": "e88d5c8e996436a70c2cfc1d5ba80683bc43e209a2aebb4af13362aedb008712",
+    "dated-prior-spread-sensitivity.csv": "5b56081a736a32dddc573df8ff75151fd0d33bb43795e78e6f726f520461bd80"
+  },
+  "reused_choices": 16,
+  "scores": 3,
+  "source_sha256": {
+    "cohorts.csv.gz": "d8dac5c0691e56b162aaa4558d39710c87502ef73edcf68d127cad0a83475cf6",
+    "current-decisions.csv.gz": "16e079fa885f308ca9fe3ca9b5fa9afb6a48547b8d6b24c58a205ac9ce7fad09",
+    "ncaam-decisions.csv.gz": "aa0ced716f19d967d67a385bcf5434aee3f6901c5407d01016265fc00f7f46a3",
+    "prior-selection-check.csv": "e6ff642c1b311bf8964b143662bcb3ad5a6c935240ca1185ccf755c6ceaadcad",
+    "study.json": "2c621db4fd4d6243749d4e9d9861a1508ca055d7d9893171af2232314071b863"
+  }
+}

@@ -1,0 +1,22 @@
+market,policy,population,exposure,correct,graded,kalshi_correct,model_only,kalshi_only,both_correct,both_wrong,wilson95_low,wilson95_high,additional_correct_for_70
+spread,"Archive confidence, earlier-week NFL selector",exact_native,earlier-settled weekly setting selection; reviewed season,103,192,99,22,18,81,71,0.465899,0.605587,32
+spread,"Archive confidence, earlier-week NFL selector",marketwide_certified,earlier-settled weekly setting selection; reviewed season,96,178,91,22,17,74,65,0.466043,0.610947,29
+spread,"Archive confidence, earlier-week NFL selector",observed,earlier-settled weekly setting selection; reviewed season,104,193,100,22,18,82,71,0.46846,0.607744,32
+spread,"Archived Huber/Ridge confidence, reviewed leader",exact_native,retrospective setting selection,115,192,99,45,29,70,48,0.528348,0.665687,20
+spread,"Archived Huber/Ridge confidence, reviewed leader",marketwide_certified,retrospective setting selection,108,178,91,44,27,64,43,0.533453,0.67552,17
+spread,"Archived Huber/Ridge confidence, reviewed leader",observed,retrospective setting selection,116,193,100,45,29,71,48,0.530628,0.667501,20
+total,"Inverted totals, best reviewed diagnostic",exact_native,diagnostic direction proposed after 2026 review,122,192,101,57,36,65,34,0.565298,0.700223,13
+total,"Inverted totals, best reviewed diagnostic",marketwide_certified,diagnostic direction proposed after 2026 review,110,175,89,53,32,57,33,0.55494,0.696679,13
+total,"Inverted totals, best reviewed diagnostic",observed,diagnostic direction proposed after 2026 review,122,193,101,57,36,65,35,0.56213,0.696961,14
+total,"Inverted totals, earlier-week diagnostic",exact_native,diagnostic direction proposed after 2026 review,106,192,101,32,27,74,59,0.481408,0.620715,29
+total,"Inverted totals, earlier-week diagnostic",marketwide_certified,diagnostic direction proposed after 2026 review,95,175,89,31,25,64,55,0.468921,0.614952,28
+total,"Inverted totals, earlier-week diagnostic",observed,diagnostic direction proposed after 2026 review,106,193,101,32,27,74,60,0.478746,0.617778,30
+total,"Weekly probability stack, primary penalty 16",exact_native,preregistered penalty; weekly fits; previously reviewed season,111,192,101,48,38,63,43,0.507409,0.645776,24
+total,"Weekly probability stack, primary penalty 16",marketwide_certified,preregistered penalty; weekly fits; previously reviewed season,101,175,89,46,34,55,40,0.503065,0.647907,22
+total,"Weekly probability stack, primary penalty 16",observed,preregistered penalty; weekly fits; previously reviewed season,112,193,101,49,38,63,43,0.509784,0.647703,24
+winner,"Team residual, earlier-week NFL selector",exact_native,earlier-settled weekly setting selection; reviewed season,137,191,129,9,1,128,53,0.649618,0.77637,0
+winner,"Team residual, earlier-week NFL selector",marketwide_certified,earlier-settled weekly setting selection; reviewed season,137,191,129,9,1,128,53,0.649618,0.77637,0
+winner,"Team residual, earlier-week NFL selector",observed,earlier-settled weekly setting selection; reviewed season,138,192,130,9,1,129,53,0.651344,0.777575,0
+winner,"Team residual, fixed reviewed leader",exact_native,retrospective setting selection,138,191,129,11,2,127,51,0.655102,0.78115,0
+winner,"Team residual, fixed reviewed leader",marketwide_certified,retrospective setting selection,138,191,129,11,2,127,51,0.655102,0.78115,0
+winner,"Team residual, fixed reviewed leader",observed,retrospective setting selection,139,192,130,11,2,128,51,0.656802,0.782329,0

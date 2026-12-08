@@ -1,0 +1,28 @@
+{"at": "2026-12-08T16:26:00.033405+00:00", "done": 40, "remaining": 0, "stage": 1, "status": "verified", "substage": "Verify release assets", "total": 40}
+{"at": "2026-12-08T16:26:00.034037+00:00", "done": 0, "remaining": 1, "stage": 1, "status": "running", "substage": "Restore latest owner checkpoint", "total": 1}
+{"at": "2026-12-08T16:26:00.039434+00:00", "done": 1, "remaining": 0, "stage": 1, "status": "embedded, previously audited projection", "substage": "Restore latest owner checkpoint", "total": 1}
+{"at": "2026-12-08T16:26:00.040000+00:00", "done": 0, "remaining": 39, "stage": 2, "status": "running", "substage": "Check 39 weekly policy locks", "total": 39}
+{"at": "2026-12-08T16:26:00.154622+00:00", "done": 39, "remaining": 0, "stage": 2, "status": "verified", "substage": "Check 39 weekly policy locks", "total": 39}
+{"at": "2026-12-08T16:26:00.155207+00:00", "done": 9, "remaining": 0, "stage": 2, "status": "verified", "substage": "Recount nine matched cohorts", "total": 9}
+{"at": "2026-12-08T16:26:00.460157+00:00", "done": 15, "remaining": 0, "stage": 3, "status": "reviewed", "substage": "Verify saved inputs", "total": 15}
+{"at": "2026-12-08T16:26:00.467987+00:00", "done": 6, "remaining": 9, "stage": 3, "status": "running", "substage": "Paid event menus", "total": 15}
+{"at": "2026-12-08T16:26:00.477919+00:00", "done": 14, "remaining": 1, "stage": 3, "status": "running", "substage": "Paid event menus", "total": 15}
+{"at": "2026-12-08T16:26:00.480313+00:00", "done": 15, "remaining": 0, "stage": 3, "status": "reviewed", "substage": "Paid event menus", "total": 15}
+{"at": "2026-12-08T16:26:00.535097+00:00", "done": 45, "remaining": 0, "stage": 3, "status": "reviewed", "substage": "Score all fixture markets", "total": 45}
+{"at": "2026-12-08T16:26:00.548579+00:00", "done": 0, "remaining": 1, "stage": 3, "status": "running", "substage": "Recover historical snapshots", "total": 1}
+{"at": "2026-12-08T16:26:00.563608+00:00", "done": 1, "remaining": 0, "stage": 3, "status": "source disposition recorded", "substage": "Recover historical snapshots", "total": 1}
+{"at": "2026-12-08T16:26:00.564199+00:00", "done": 0, "remaining": 1, "stage": 4, "status": "running", "substage": "week-frozen-committee", "total": 1}
+{"at": "2026-12-08T16:26:00.565120+00:00", "done": 0, "remaining": 1, "stage": 4, "status": "running", "substage": "eleven-registered-approaches", "total": 1}
+{"at": "2026-12-08T16:26:00.565821+00:00", "done": 0, "remaining": 1, "stage": 4, "status": "running", "substage": "reprice-signed-saved-forecasts", "total": 1}
+{"at": "2026-12-08T16:26:00.566381+00:00", "done": 0, "remaining": 1, "stage": 4, "status": "running", "substage": "registered-lines-transfer", "total": 1}
+{"at": "2026-12-08T16:26:00.567158+00:00", "done": 0, "remaining": 1, "stage": 4, "status": "running", "substage": "native-score-receiver", "total": 1}
+{"at": "2026-12-08T16:26:00.627386+00:00", "done": 1, "remaining": 0, "stage": 4, "status": "reused", "substage": "eleven-registered-approaches", "total": 1}
+{"at": "2026-12-08T16:26:00.642378+00:00", "done": 1, "remaining": 0, "stage": 4, "status": "reused", "substage": "registered-lines-transfer", "total": 1}
+{"at": "2026-12-08T16:26:00.646734+00:00", "done": 1, "remaining": 0, "stage": 4, "status": "reused", "substage": "week-frozen-committee", "total": 1}
+{"at": "2026-12-08T16:26:00.649674+00:00", "done": 1, "remaining": 0, "stage": 4, "status": "reused", "substage": "reprice-signed-saved-forecasts", "total": 1}
+{"at": "2026-12-08T16:26:00.652140+00:00", "done": 1, "remaining": 0, "stage": 4, "status": "reused", "substage": "native-score-receiver", "total": 1}
+{"at": "2026-12-08T16:26:00.653864+00:00", "done": 0, "remaining": 1, "stage": 5, "status": "running", "substage": "Prepare publication request", "total": 1}
+{"at": "2026-12-08T16:26:00.661566+00:00", "done": 6, "remaining": 0, "stage": 5, "status": "read back", "substage": "Prepare publication request", "total": 6}
+{"at": "2026-12-08T16:26:00.662724+00:00", "done": 0, "remaining": 1, "stage": 5, "status": "running", "substage": "Verify return files", "total": 1}
+{"at": "2026-12-08T16:26:00.682799+00:00", "done": 47, "remaining": 0, "stage": 5, "status": "verified", "substage": "Verify return files", "total": 47}
+{"at": "2026-12-08T16:26:00.683786+00:00", "done": 1, "remaining": 0, "stage": 5, "status": "qualified_with_source_exceptions", "substage": "Save the isolated return", "total": 1}

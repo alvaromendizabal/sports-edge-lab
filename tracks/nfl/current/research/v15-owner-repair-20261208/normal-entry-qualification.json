@@ -1,0 +1,15 @@
+{
+  "mode": "isolated local normal-entry test; paid HTTP replaced with fixtures; private live market disabled",
+  "app_sha256": "3c74ec19236324eb88ba0be14181b93ddf091f3c6d52125bb85605df224684d6",
+  "guard_cli_accepted": true,
+  "fixture_event_responses": 14,
+  "fixture_new_issue_path": 25,
+  "max_concurrent_http": 4,
+  "event_list_requests": 1,
+  "historical_late_snapshot_graded": 0,
+  "historical_request_count": 1,
+  "receipt_verified_files": 30,
+  "finished_studies": 3,
+  "real_provider_network_calls": 0,
+  "owner_sagemaker_production_started": false
+}
