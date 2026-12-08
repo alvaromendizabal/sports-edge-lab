@@ -17,3 +17,5 @@ The provider scorecard uses the most recent Kalshi observation returned at or be
 - Alabama St. at Oklahoma — scheduled start has passed; no new pregame issue.
 
 The season ledger uses `winner_validation_quote_utc` for the native validation snapshot. The weekly board uses `winner_quote_utc` for the quote linked to its displayed issue. An unpriced original forecast retains its original issue time and gives the missing-price reason.
+
+[Eight recovered school tip times and seven additional priced games](school-tip-recovery/README.md)

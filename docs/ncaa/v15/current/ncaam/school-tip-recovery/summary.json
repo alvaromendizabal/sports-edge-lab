@@ -1,0 +1,354 @@
+{
+  "graded_as_of": "2026-12-08T02:28:48.696031Z",
+  "official_clocks_recovered": 8,
+  "conflicted_clocks": 1,
+  "grouped_kalshi_bulk_responses": 8,
+  "kalshi_event_responses": 7,
+  "provider_target_additions": {
+    "winner": 7,
+    "spread": 7,
+    "total": 7
+  },
+  "certified_native_target_additions": 0,
+  "existing_source_rows_unchanged": true,
+  "preserved_selection_controls": true,
+  "incremental_scores": {
+    "winner": {
+      "T15_shorter_native": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 4,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 4,
+        "paired_control": 4
+      },
+      "earlier_date_score_shrink10": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 5,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 5,
+        "paired_control": 4
+      },
+      "earlier_date_score_shrink2": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 5,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 5,
+        "paired_control": 4
+      },
+      "earlier_date_score_shrink5": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 5,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 5,
+        "paired_control": 4
+      },
+      "frozen_residual_distribution": {
+        "eligible": 0,
+        "graded": 0,
+        "correct": 0,
+        "direct": 0,
+        "fallback": 0,
+        "paired": 0,
+        "paired_correct": 0,
+        "paired_control": 0
+      },
+      "frozen_residual_else_market": {
+        "eligible": 0,
+        "graded": 0,
+        "correct": 0,
+        "direct": 0,
+        "fallback": 0,
+        "paired": 0,
+        "paired_correct": 0,
+        "paired_control": 0
+      },
+      "issued_else_market": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 4,
+        "direct": 0,
+        "fallback": 7,
+        "paired": 7,
+        "paired_correct": 4,
+        "paired_control": 4
+      },
+      "reverse_score5_total_else_market": {
+        "eligible": 0,
+        "graded": 0,
+        "correct": 0,
+        "direct": 0,
+        "fallback": 0,
+        "paired": 0,
+        "paired_correct": 0,
+        "paired_control": 0
+      },
+      "score5_else_market": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 5,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 5,
+        "paired_control": 4
+      },
+      "score5_plus_market_close": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 5,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 5,
+        "paired_control": 4
+      },
+      "timely_saved_points": {
+        "eligible": 7,
+        "graded": 0,
+        "correct": 0,
+        "direct": 0,
+        "fallback": 0,
+        "paired": 0,
+        "paired_correct": 0,
+        "paired_control": 0
+      }
+    },
+    "spread": {
+      "T15_shorter_native": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 1,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 1,
+        "paired_control": 1
+      },
+      "earlier_date_score_shrink10": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 6,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 6,
+        "paired_control": 1
+      },
+      "earlier_date_score_shrink2": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 6,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 6,
+        "paired_control": 1
+      },
+      "earlier_date_score_shrink5": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 6,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 6,
+        "paired_control": 1
+      },
+      "frozen_residual_distribution": {
+        "eligible": 7,
+        "graded": 0,
+        "correct": 0,
+        "direct": 0,
+        "fallback": 0,
+        "paired": 0,
+        "paired_correct": 0,
+        "paired_control": 0
+      },
+      "frozen_residual_else_market": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 1,
+        "direct": 0,
+        "fallback": 7,
+        "paired": 7,
+        "paired_correct": 1,
+        "paired_control": 1
+      },
+      "issued_else_market": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 1,
+        "direct": 0,
+        "fallback": 7,
+        "paired": 7,
+        "paired_correct": 1,
+        "paired_control": 1
+      },
+      "reverse_score5_total_else_market": {
+        "eligible": 0,
+        "graded": 0,
+        "correct": 0,
+        "direct": 0,
+        "fallback": 0,
+        "paired": 0,
+        "paired_correct": 0,
+        "paired_control": 0
+      },
+      "score5_else_market": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 6,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 6,
+        "paired_control": 1
+      },
+      "score5_plus_market_close": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 3,
+        "direct": 4,
+        "fallback": 3,
+        "paired": 7,
+        "paired_correct": 3,
+        "paired_control": 1
+      },
+      "timely_saved_points": {
+        "eligible": 7,
+        "graded": 0,
+        "correct": 0,
+        "direct": 0,
+        "fallback": 0,
+        "paired": 0,
+        "paired_correct": 0,
+        "paired_control": 0
+      }
+    },
+    "total": {
+      "T15_shorter_native": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 4,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 4,
+        "paired_control": 4
+      },
+      "earlier_date_score_shrink10": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 5,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 5,
+        "paired_control": 4
+      },
+      "earlier_date_score_shrink2": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 4,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 4,
+        "paired_control": 4
+      },
+      "earlier_date_score_shrink5": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 4,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 4,
+        "paired_control": 4
+      },
+      "frozen_residual_distribution": {
+        "eligible": 7,
+        "graded": 0,
+        "correct": 0,
+        "direct": 0,
+        "fallback": 0,
+        "paired": 0,
+        "paired_correct": 0,
+        "paired_control": 0
+      },
+      "frozen_residual_else_market": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 4,
+        "direct": 0,
+        "fallback": 7,
+        "paired": 7,
+        "paired_correct": 4,
+        "paired_control": 4
+      },
+      "issued_else_market": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 4,
+        "direct": 0,
+        "fallback": 7,
+        "paired": 7,
+        "paired_correct": 4,
+        "paired_control": 4
+      },
+      "reverse_score5_total_else_market": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 3,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 3,
+        "paired_control": 4
+      },
+      "score5_else_market": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 4,
+        "direct": 7,
+        "fallback": 0,
+        "paired": 7,
+        "paired_correct": 4,
+        "paired_control": 4
+      },
+      "score5_plus_market_close": {
+        "eligible": 7,
+        "graded": 7,
+        "correct": 5,
+        "direct": 6,
+        "fallback": 1,
+        "paired": 7,
+        "paired_correct": 5,
+        "paired_control": 4
+      },
+      "timely_saved_points": {
+        "eligible": 7,
+        "graded": 0,
+        "correct": 0,
+        "direct": 0,
+        "fallback": 0,
+        "paired": 0,
+        "paired_correct": 0,
+        "paired_control": 0
+      }
+    }
+  },
+  "frozen_receipts_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865"
+}

@@ -20,8 +20,8 @@
   },
   "files": {
     "README.md": {
-      "bytes": 2138,
-      "sha256": "8b17d5c7dbd2e19eeb00d1c5ee109c73d60c7c677b94b7ed414ed5fdfd581219"
+      "bytes": 2239,
+      "sha256": "05554400a9dbe6e74068bca94b627184621d57525f63473a53fb9547db507336"
     },
     "board-2026-12-07.md": {
       "bytes": 4348,
@@ -92,8 +92,8 @@
       "sha256": "85283919c01a0fa0b768ce2594638d4258fc999c7911b5eea03c5c374513d1b5"
     },
     "fixtures.csv.gz": {
-      "bytes": 1210226,
-      "sha256": "aeec2a9d38d03d2f84b75ca9984e1244732c291722d2c018eb7b1179552e5a32"
+      "bytes": 1213118,
+      "sha256": "ddfa7a94398d7edbc5731163971d428a37f693aba5af724b38e779596b9844e5"
     },
     "following-week.csv": {
       "bytes": 156117,
@@ -108,36 +108,36 @@
       "sha256": "add17dbd8d9107be2bea7a6aa4c23a7154f735334b799a57605ba5d0272d5a1e"
     },
     "provider-gaps.csv.gz": {
-      "bytes": 32864,
-      "sha256": "ba50065b1662dd9e98f1aaf15992a0a890128adda9eb53dbf5c51061bc95e30e"
+      "bytes": 32668,
+      "sha256": "2fabef30d1a9f0131275bb0f4da39a1aaa8d309cae00201ddba4856d4ba83771"
     },
     "provider-identity-receipts.csv": {
       "bytes": 27603,
       "sha256": "8cde7c6231a8245328a5f4ac52ab483908514f8fa8d85955019dc94c9dbf8b23"
     },
     "provider-receipts.csv.gz": {
-      "bytes": 142445,
-      "sha256": "901fbb9e0ee05a9bb1c5d7755cfb38248aaf81639c179dba74a5784312f5337b"
+      "bytes": 143463,
+      "sha256": "177ab4667991bb699f4f8f7c768d487ae46d776193bd299e5eb73b1aab659471"
     },
     "provider-scorecard.json": {
-      "bytes": 21509,
-      "sha256": "375c731602d58e866526bd85e3bed81b04ba272db828ef31baf9d04dea4476f9"
+      "bytes": 22276,
+      "sha256": "0a97c986b344598557c2f829ca5e29e45645087681b65cdeebe7b81ef4201f40"
     },
     "provider-scorecard.md": {
       "bytes": 1404,
-      "sha256": "af8f9664de45329fa20743718d1df2f0a17f3f58a1524311e7c0db7963b755ff"
+      "sha256": "d1f8b5c31ff9e3c4d3ba71d349f62f797550623bf3281f0cf20bfcdbb975d8af"
     },
     "provider-targets.csv": {
-      "bytes": 1801650,
-      "sha256": "d8554ad036fd1e61d971f8a5c469931e4cb39498cd78191472cfa8f07876a334"
+      "bytes": 1813057,
+      "sha256": "4aecbe363b1aacb83397ccd16ab4862b7aff3225e5252e9be8df0c182a24ff17"
     },
     "provider-validation-rows.csv.gz": {
-      "bytes": 512948,
-      "sha256": "5a0a1df72b51f7c1c92e243cb22d2c033a85c987325ea6bb000e03b21f252ddb"
+      "bytes": 516309,
+      "sha256": "c173404f30576d3e6553f1dbfe5c1657f2045ec20b589fe34550c28ca4bea898"
     },
     "provider-validation.csv": {
-      "bytes": 3493,
-      "sha256": "ecc6b8ec78d8f228f62386f85365a914c50e2b49b6d244c05168057bbb4dd678"
+      "bytes": 3489,
+      "sha256": "3d6727ac50519d69510efe6fc82cf459fd60ce2be9fe47118566d43348f19cf2"
     },
     "target_examples.json": {
       "bytes": 572,
@@ -154,6 +154,34 @@
     "week.csv": {
       "bytes": 208602,
       "sha256": "a7565f93d62d9affdc3f9d870275f65563cc17dbcc8dc2ca6db8024255160368"
+    },
+    "school-tip-recovery/README.md": {
+      "bytes": 1792,
+      "sha256": "075c53f8ea5260ab0331b514134d7ec165c536978c3965137984d7408de05cac"
+    },
+    "school-tip-recovery/summary.json": {
+      "bytes": 8269,
+      "sha256": "3f19120f51575433e99b5ea6b2c0d4522e9d29fb4796efd127592de9bc6f9f1e"
+    },
+    "school-tip-recovery/witnesses.json": {
+      "bytes": 5445,
+      "sha256": "89aa4a9eaef1e5b9ff7f1dbc8ec01cd401201df66ab114034973cee0d64d8254"
+    },
+    "school-tip-recovery/bindings.json": {
+      "bytes": 4939,
+      "sha256": "4d660689af7d63bef59bc293e9b45115cd43078d3cf91480260dad09141c8d3b"
+    },
+    "school-tip-recovery/policy-decisions.csv.gz": {
+      "bytes": 4050,
+      "sha256": "caf9f78dd472133c051061edcde55dc2dfabdd032b5e69e713014f64671d9cb3"
+    },
+    "school-tip-recovery/provider-targets.csv": {
+      "bytes": 11924,
+      "sha256": "c68420509cfa7c17d0954a9b05b9d3da145c8e8d2cddd4865b533cfd3931a605"
+    },
+    "school-tip-recovery/schedules.csv": {
+      "bytes": 3546,
+      "sha256": "8c1c63793c85d7a813b381b6a62954818a95f727ae9551c81a384fd6eb23b785"
     }
   },
   "refreshed_exact_run": {
@@ -164,5 +192,11 @@
     "prior_capture_sha256": [
       "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d"
     ]
+  },
+  "school_tip_recovery": {
+    "frozen_receipts_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
+    "as_of": "2026-12-08T02:28:48.696031Z",
+    "new_provider_games": 7,
+    "new_native_certificates": 0
   }
 }
