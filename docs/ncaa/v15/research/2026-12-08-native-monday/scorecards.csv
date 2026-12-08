@@ -1,0 +1,125 @@
+league,market,evidence,policy,correct,graded,kalshi_correct,direct,fallback,model_only,kalshi_only,both_correct,both_wrong,wilson_low,wilson_high,extra_correct_for_70
+ncaam,spread,certified,fixed native line residual,96,198,100,162,36,27,31,69,71,0.41619,0.55408,43
+ncaam,spread,observed,fixed native line residual,636,1189,671,939,250,102,137,534,416,0.50649,0.5631,197
+ncaam,spread,provider_observed,fixed native line residual,581,1128,620,913,215,122,161,459,386,0.4859,0.54414,209
+ncaam,total,certified,fixed native line residual,99,189,99,155,34,33,33,66,57,0.45284,0.59383,34
+ncaam,total,observed,fixed native line residual,666,1206,680,953,253,129,143,537,397,0.52405,0.58009,179
+ncaam,total,provider_observed,fixed native line residual,692,1359,710,1070,289,182,200,510,467,0.48263,0.53571,260
+ncaam,winner,provider_observed,winner preset 0,927,1251,924,265,986,8,5,919,319,0.71602,0.76452,0
+ncaam,winner,provider_observed,winner preset 1,927,1251,924,265,986,13,10,914,314,0.71602,0.76452,0
+ncaam,winner,provider_observed,winner preset 2,921,1251,924,265,986,21,24,900,306,0.71109,0.75988,0
+ncaam,winner,provider_observed,winner preset 3,924,1251,924,265,986,3,3,921,324,0.71356,0.7622,0
+ncaam,winner,provider_observed,winner preset 4,924,1251,924,265,986,5,5,919,322,0.71356,0.7622,0
+ncaam,winner,provider_observed,winner preset 5,926,1251,924,265,986,9,7,917,318,0.7152,0.76375,0
+ncaam,winner,provider_observed,winner preset 6,923,1251,924,265,986,0,1,923,327,0.71274,0.76143,0
+ncaam,winner,provider_observed,winner preset 7,923,1251,924,265,986,2,3,921,325,0.71274,0.76143,0
+ncaam,winner,provider_observed,winner preset 8,925,1251,924,265,986,5,4,920,322,0.71438,0.76297,0
+ncaam,winner,provider_observed,winner preset 9,926,1251,924,265,986,7,5,919,320,0.7152,0.76375,0
+ncaam,winner,provider_observed,winner preset 10,925,1251,924,265,986,11,10,914,316,0.71438,0.76297,0
+ncaam,winner,provider_observed,winner preset 11,924,1251,924,265,986,20,20,904,307,0.71356,0.7622,0
+ncaam,winner,provider_observed,winner preset 12,924,1251,924,265,986,3,3,921,324,0.71356,0.7622,0
+ncaam,winner,provider_observed,winner preset 13,924,1251,924,265,986,5,5,919,322,0.71356,0.7622,0
+ncaam,winner,provider_observed,winner preset 14,926,1251,924,265,986,8,6,918,319,0.7152,0.76375,0
+ncaam,winner,provider_observed,winner preset 15,923,1251,924,265,986,0,1,923,327,0.71274,0.76143,0
+ncaam,winner,provider_observed,winner preset 16,922,1251,924,265,986,1,3,921,326,0.71192,0.76065,0
+ncaam,winner,provider_observed,winner preset 17,924,1251,924,265,986,3,3,921,324,0.71356,0.7622,0
+ncaam,winner,provider_observed,winner preset 18,927,1251,924,265,986,8,5,919,319,0.71602,0.76452,0
+ncaam,winner,provider_observed,winner preset 19,927,1251,924,265,986,13,10,914,314,0.71602,0.76452,0
+ncaam,winner,provider_observed,winner preset 20,923,1251,924,265,986,21,22,902,306,0.71274,0.76143,0
+ncaam,winner,provider_observed,winner preset 21,924,1251,924,265,986,3,3,921,324,0.71356,0.7622,0
+ncaam,winner,provider_observed,winner preset 22,924,1251,924,265,986,5,5,919,322,0.71356,0.7622,0
+ncaam,winner,provider_observed,winner preset 23,926,1251,924,265,986,9,7,917,318,0.7152,0.76375,0
+ncaam,winner,provider_observed,winner preset 24,923,1251,924,265,986,0,1,923,327,0.71274,0.76143,0
+ncaam,winner,provider_observed,winner preset 25,922,1251,924,265,986,1,3,921,326,0.71192,0.76065,0
+ncaam,winner,provider_observed,winner preset 26,925,1251,924,265,986,5,4,920,322,0.71438,0.76297,0
+ncaam,winner,provider_observed,weekly native winner selector,924,1251,924,265,986,5,5,919,322,0.71356,0.7622,0
+ncaam,winner,verified,winner preset 0,590,818,586,206,612,6,2,584,226,0.68957,0.75091,0
+ncaam,winner,verified,winner preset 1,592,818,586,206,612,11,5,581,221,0.69208,0.75326,0
+ncaam,winner,verified,winner preset 2,587,818,586,206,612,16,15,571,216,0.68579,0.74738,0
+ncaam,winner,verified,winner preset 3,588,818,586,206,612,2,0,586,230,0.68705,0.74856,0
+ncaam,winner,verified,winner preset 4,587,818,586,206,612,3,2,584,229,0.68579,0.74738,0
+ncaam,winner,verified,winner preset 5,591,818,586,206,612,8,3,583,224,0.69082,0.75208,0
+ncaam,winner,verified,winner preset 6,586,818,586,206,612,0,0,586,232,0.68454,0.7462,0
+ncaam,winner,verified,winner preset 7,587,818,586,206,612,1,0,586,231,0.68579,0.74738,0
+ncaam,winner,verified,winner preset 8,589,818,586,206,612,3,0,586,229,0.68831,0.74973,0
+ncaam,winner,verified,winner preset 9,589,818,586,206,612,5,2,584,227,0.68831,0.74973,0
+ncaam,winner,verified,winner preset 10,590,818,586,206,612,9,5,581,223,0.68957,0.75091,0
+ncaam,winner,verified,winner preset 11,589,818,586,206,612,15,12,574,217,0.68831,0.74973,0
+ncaam,winner,verified,winner preset 12,587,818,586,206,612,1,0,586,231,0.68579,0.74738,0
+ncaam,winner,verified,winner preset 13,588,818,586,206,612,3,1,585,229,0.68705,0.74856,0
+ncaam,winner,verified,winner preset 14,590,818,586,206,612,6,2,584,226,0.68957,0.75091,0
+ncaam,winner,verified,winner preset 15,586,818,586,206,612,0,0,586,232,0.68454,0.7462,0
+ncaam,winner,verified,winner preset 16,587,818,586,206,612,1,0,586,231,0.68579,0.74738,0
+ncaam,winner,verified,winner preset 17,588,818,586,206,612,2,0,586,230,0.68705,0.74856,0
+ncaam,winner,verified,winner preset 18,590,818,586,206,612,6,2,584,226,0.68957,0.75091,0
+ncaam,winner,verified,winner preset 19,592,818,586,206,612,11,5,581,221,0.69208,0.75326,0
+ncaam,winner,verified,winner preset 20,590,818,586,206,612,16,12,574,216,0.68957,0.75091,0
+ncaam,winner,verified,winner preset 21,587,818,586,206,612,1,0,586,231,0.68579,0.74738,0
+ncaam,winner,verified,winner preset 22,587,818,586,206,612,3,2,584,229,0.68579,0.74738,0
+ncaam,winner,verified,winner preset 23,591,818,586,206,612,7,2,584,225,0.69082,0.75208,0
+ncaam,winner,verified,winner preset 24,586,818,586,206,612,0,0,586,232,0.68454,0.7462,0
+ncaam,winner,verified,winner preset 25,587,818,586,206,612,1,0,586,231,0.68579,0.74738,0
+ncaam,winner,verified,winner preset 26,589,818,586,206,612,3,0,586,229,0.68831,0.74973,0
+ncaam,winner,verified,weekly native winner selector,587,818,586,206,612,3,2,584,229,0.68579,0.74738,0
+ncaaw,spread,certified,fixed native line residual,54,102,55,67,35,4,5,50,43,0.43325,0.62344,18
+ncaaw,spread,observed,fixed native line residual,241,374,248,238,136,8,15,233,118,0.59463,0.69121,21
+ncaaw,spread,provider_observed,fixed native line residual,87,153,90,108,45,10,13,77,53,0.48942,0.64447,21
+ncaaw,total,certified,fixed native line residual,44,71,40,46,25,10,6,34,21,0.50342,0.72373,6
+ncaaw,total,observed,fixed native line residual,241,377,254,237,140,12,25,229,111,0.5896,0.6861,23
+ncaaw,total,provider_observed,fixed native line residual,150,263,147,160,103,28,25,122,88,0.50993,0.62873,35
+ncaaw,winner,provider_observed,winner preset 0,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 1,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 2,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 3,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 4,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 5,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 6,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 7,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 8,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 9,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 10,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 11,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 12,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 13,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 14,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 15,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 16,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 17,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 18,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 19,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 20,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 21,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 22,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 23,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 24,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 25,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,winner preset 26,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,provider_observed,weekly native winner selector,154,180,154,8,172,0,0,154,26,0.79677,0.89948,0
+ncaaw,winner,verified,winner preset 0,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 1,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 2,157,196,156,19,177,1,0,156,39,0.73958,0.85089,0
+ncaaw,winner,verified,winner preset 3,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 4,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 5,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 6,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 7,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 8,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 9,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 10,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 11,157,196,156,19,177,1,0,156,39,0.73958,0.85089,0
+ncaaw,winner,verified,winner preset 12,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 13,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 14,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 15,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 16,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 17,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 18,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 19,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 20,157,196,156,19,177,1,0,156,39,0.73958,0.85089,0
+ncaaw,winner,verified,winner preset 21,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 22,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 23,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 24,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 25,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,winner preset 26,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
+ncaaw,winner,verified,weekly native winner selector,156,196,156,19,177,0,0,156,40,0.73406,0.8464,0
