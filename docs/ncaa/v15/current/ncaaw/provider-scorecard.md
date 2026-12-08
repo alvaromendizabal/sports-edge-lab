@@ -1,13 +1,13 @@
-# Women’s observed Kalshi prices from The Odds API
+# Provider-observed validation · Division I women
 
-5,786 announced fixtures and 1,958 finals. 826 historical responses covered 500 distinct requested T−15 timestamps. 269 matched fixtures had an event-level response that requested alternate lines. Each target retained the latest eligible provider snapshot, both opposing labels and its original update time. The two gross payouts reflect displayed provider prices.
+The verified production return graded 1960 official finals at 2026-12-08T02:47:05.539059Z. Every market uses the latest available The Odds API Kalshi snapshot at or before its scheduled T−15. Primary and alternate menus are included. The two-sided provider quote precedes the cutoff on every selected line. The control chose the shorter binary payout on exactly the same games and contracts.
 
-| Market | Targets | Saved forecast correct / graded | Model vs shorter payout on matched rows | Full resolved leader |
-|---|---:|---:|---:|---|
-| winner | 149 | 21/26 | 21 vs 21 / 26 | T15_shorter_native · 128/149 |
-| spread | 130 | 11/25 | 11 vs 12 / 25 | score5_plus_market_close · 75/130 |
-| total | 213 | 22/32 | 22 vs 17 / 32 | earlier_date_score_shrink5 · 123/213 |
+| Market | Provider targets | Saved forecasts correct / graded | Saved vs. Kalshi correct / matched | Kalshi correct / full matched |
+|---|---:|---:|---:|---:|
+| Winner | 179 | 21/26 | 21 vs. 21 / 26 | 153/179 |
+| Spread | 157 | 12/26 | 12 vs. 13 / 26 | 89/152 |
+| Total | 289 | 24/35 | 24 vs. 20 / 35 | 144/260 |
 
-Each market uses its own denominator. Full resolved leaders were selected on the current season. The [registered policy scorecard](provider-validation.csv) includes direct and fallback support, disagreement counts, 95% Wilson intervals and the number of additional correct picks needed for 70%.
+625 selected contracts and 5,255 specific missing inputs account for all 5,880 completed game–market combinations.
 
-[Selected provider targets and clocks](provider-targets.csv) · [Matched rows](provider-validation-rows.csv.gz) · [All missing fixtures and inputs](provider-gaps.csv.gz) · [Source receipt hashes](provider-receipts.csv.gz) · [Three-market common rows](provider-scorecard.json)
+[Every selected contract and its clocks](provider-targets.csv) · [Every missing input](provider-gaps.csv.gz) · [All registered policy results](provider-validation.csv) · [Game-level decisions](provider-validation-rows.csv.gz)

@@ -1,13 +1,13 @@
-# Women’s exact-cutoff validation
+# Exact T−15 regrade · ncaaw
 
-1,958 completed fixtures. This replay verified 45 prior policy scorecards before joining the official results to existing exchange targets. No new native quotes were requested.
+1,960 finished games in verified owner return `20261208T024711989863Z`. All 45 earlier base policy results agree on correct, graded, matched, model correct on matched, and control correct on matched. Each game retains its pregame quote and forecast issue clocks. Certified maximin requires coverage of all eligible native contracts. Best observed includes the strongest authenticated opposing pair where the entire native menu could not be proven.
 
-| Market | Verified grades | Saved model | Model vs market on identical rows | Extra correct needed for 70% |
+| Market | Graded targets | Finals missing | Saved forecast correct / graded | Saved vs. control correct / matched |
 |---|---:|---:|---:|---:|
-| spread certified | 102 | 24/36 | 24 vs 19 / 36 | 2 |
-| spread observed | 374 | 76/128 | 76 vs 85 / 128 | 14 |
-| total certified | 71 | 14/23 | 14 vs 11 / 23 | 3 |
-| total observed | 377 | 95/134 | 95 vs 90 / 134 | 0 |
-| winner verified | 1559 | 115/144 | 63 vs 64 / 88 | 0 |
+| Spread Certified | 102 | 1,858 | 24/36 | 24 vs. 19 / 36 |
+| Spread Observed | 374 | 1,586 | 76/128 | 76 vs. 85 / 128 |
+| Total Certified | 71 | 1,889 | 14/23 | 14 vs. 11 / 23 |
+| Total Observed | 377 | 1,583 | 95/134 | 95 vs. 90 / 134 |
+| Winner Verified | 1,559 | 401 | 115/144 | 63 vs. 64 / 88 |
 
-[All registered policies and uncertainty](validation.csv) · [Matched three-market rows](matched.csv) · [Every fixture and source gap](fixtures.csv.gz) · [Original issues, controls and coverage](coverage.json) · [Regrade receipt](regrade-receipt.json)
+[Game-by-game native target, missing input and clocks](fixtures.csv.gz) · [Matched controls](matched.csv) · [All policies](validation.csv) · [Game-level decisions](validation_rows.csv.gz) · [Target examples](target_examples.json) · [Verified checkpoint](regrade-receipt.json)
