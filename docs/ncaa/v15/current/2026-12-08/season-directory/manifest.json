@@ -1,19 +1,19 @@
 {
   "README.md": {
-    "bytes": 17040,
-    "sha256": "19baf377edc5c8d0a01e1a7af272596f435a9eab95f0258d599201e359519d0e"
+    "bytes": 18023,
+    "sha256": "137efe272861b82bb2871dee138345bbf62d30fb879f48cc679bf4a8dc971628"
   },
   "all-kalshi-games.csv.gz": {
-    "bytes": 109664,
-    "sha256": "7cd99ae920de377be9943356c7dda6b6f86f40ae37a8dcf60a617fac6ea8d528"
+    "bytes": 110375,
+    "sha256": "94c9164c96b79628ca41527f378988a81a37888727b54e6ff883d7d22fc1b379"
   },
   "counts.json": {
-    "bytes": 1434,
-    "sha256": "60041e6083189d2eb094ac2b93b936fe5d0f7cf576f2e856b3a0503841033eb4"
+    "bytes": 1460,
+    "sha256": "42d46ff360e9db2dc24c90aa6ac15283f8d0c9b74aa92f8de8ff9c541d8f6a14"
   },
   "current-fixtures.csv": {
-    "bytes": 4842482,
-    "sha256": "4b12123ded98f3d86e4e573e4edf88127f1f56bec7e902b2735fe1b63b760ace"
+    "bytes": 4842972,
+    "sha256": "edc51484fd3df90ed9a24b72c765e2e207956917536bab33c80d86fae1839521"
   },
   "evidence/additional-subscriber-cutoff-prices-1057.csv.gz": {
     "bytes": 2128,
@@ -47,6 +47,10 @@
     "bytes": 778016,
     "sha256": "e1b6a704e78e86e77908c207f739da3d96c1a234e461c2b23440fe0f3dfe0e7e"
   },
+  "evidence/catalog-events-1110.csv.gz": {
+    "bytes": 779233,
+    "sha256": "46c4fc98cfa44dc2964f7f8da55d3ee210e348c889ed7d9ab5c9e0c54c83432d"
+  },
   "evidence/catalog-events.csv.gz": {
     "bytes": 728591,
     "sha256": "80ed7a196acc7d2c613a7479ef6a91901623cc42dde91aebf99b75beef9e7578"
@@ -71,6 +75,10 @@
     "bytes": 6136,
     "sha256": "ab52dc764ac0ceb729fb0ff54b60aab2f345c1cbdbde39057b26ae269a864b1d"
   },
+  "evidence/catalog-update-1110.json": {
+    "bytes": 6142,
+    "sha256": "0078736f655b59d9a1e5de23c80c35d91fc7322ce28b9e3d58d78c9e2e66edab"
+  },
   "evidence/full-season-official-1009.csv.gz": {
     "bytes": 365484,
     "sha256": "fad96ee82b643c92d103295771547412d85f8ef70f63b9bd666bd8a829e0c102"
@@ -78,6 +86,10 @@
   "evidence/full-season-official-1040.csv.gz": {
     "bytes": 365477,
     "sha256": "c53761f959b6b9c344aa3eb0cc4f5048e4ad23c24f61f44fe708f17b7d148c30"
+  },
+  "evidence/full-season-official-1111.csv.gz": {
+    "bytes": 365488,
+    "sha256": "3a4954b6af8c48dfc9337b26763e9e368cf3701b4336a52f0793713fdb6fab3b"
   },
   "evidence/full-season-official.csv.gz": {
     "bytes": 365277,
@@ -91,6 +103,10 @@
     "bytes": 183375,
     "sha256": "cb686f4e50ee854266dc29dbe4e920cb6e4f34bd4bf549ab2b682a45ea65830e"
   },
+  "evidence/full-season-pages-1111.csv": {
+    "bytes": 183375,
+    "sha256": "c20c1291c3e3bcf845196f48bc07fffb191402ee96140a5305e3e0ad374a7d28"
+  },
   "evidence/full-season-pages.csv": {
     "bytes": 183375,
     "sha256": "f3cc472d19c0e956bb96e13ccda03cd5eb6448e0fb48d6972a6be03f4bb87e77"
@@ -103,6 +119,10 @@
     "bytes": 2543,
     "sha256": "b59e37f1e6bb537fb78d6e9dd4ace00f6b0aa069d57361d9ec1bf89a2e549a95"
   },
+  "evidence/full-season-reconciliation-1111.csv": {
+    "bytes": 2800,
+    "sha256": "5846ab5acd89ec45ee99ff7885c1ee370c7d216649d8e2e2cefb7c9c2a9831a5"
+  },
   "evidence/full-season-reconciliation.csv": {
     "bytes": 7738,
     "sha256": "c81748681040c0d0f9b37e12d4f2e2fdd32a2dafd1862f073cee1f6b5c90f5e8"
@@ -114,6 +134,10 @@
   "evidence/full-season-summary-1040.json": {
     "bytes": 1030,
     "sha256": "d2ffd7840875713dc4439ebae0743de26fb91757630840115f5ea31fc4376553"
+  },
+  "evidence/full-season-summary-1111.json": {
+    "bytes": 1078,
+    "sha256": "f641725d72fca51d6b0da531f733fc86f28ec36697f9a8ad57cf7160905a27ea"
   },
   "evidence/full-season-summary.json": {
     "bytes": 1120,
@@ -196,20 +220,20 @@
     "sha256": "3e639dc207c984d0630458a6e14e7d796a0be946d2a325f640f74ca02584faba"
   },
   "fixtures.csv": {
-    "bytes": 4842887,
-    "sha256": "dc57b46072ade655c6878efc61c87b5f31a421c525eaa11b3a245c52554a69f6"
+    "bytes": 4843377,
+    "sha256": "d942605f4eba79168a77beded5cdf874856c60f8099c60b3d812b41b2e91f473"
   },
   "kalshi-events.csv": {
-    "bytes": 2977063,
-    "sha256": "b41774f54907d978a3167e1b26078019e5415153e2081734ad8bf6e70bcdf0d7"
+    "bytes": 2987525,
+    "sha256": "8901d92d7408d290a7489964f414e7035c8a86471662afb108b869c191bc35cf"
   },
   "kalshi-games.csv": {
-    "bytes": 1634959,
-    "sha256": "b31447555627aa63868354b7b2181b0a9ec56bb690b9c4bcb545accc0ef470f6"
+    "bytes": 1647371,
+    "sha256": "89fd4726a91e8be6b064328a6c2e1f5bc5c684b9c711d522088ae45bddcb0256"
   },
   "market-evidence.csv.gz": {
-    "bytes": 554361,
-    "sha256": "b4587081d75e65b397104855777fdf1da2fc2d6ed1dbd379b5460b355029fd98"
+    "bytes": 554525,
+    "sha256": "acd3df9f1b26c302713392ea3abc3790b778430faf3a9adb8907367f7e83fbde"
   },
   "milestone-market-evidence.csv": {
     "bytes": 8151,
@@ -224,8 +248,8 @@
     "sha256": "c3f0358d81004e71256ea2e097a507af93ad8238ad4d358de53d583a44b26e98"
   },
   "months/ncaam-2026-12.csv": {
-    "bytes": 428174,
-    "sha256": "94b97e2cd1cd43eec27e3fa6ed90ed463e9f748b1faf4f6d6d2bb971a80a0e67"
+    "bytes": 427860,
+    "sha256": "b7985539ae576a24d4410414513af349fd970044cd344cea32dd45b087f88d40"
   },
   "months/ncaam-2027-01.csv": {
     "bytes": 496391,
@@ -244,8 +268,8 @@
     "sha256": "7ae2a49b6aa77c5d1581d797cafb0b86ba7996a810b8d0df017912a60757379c"
   },
   "months/ncaaw-2026-12.csv": {
-    "bytes": 388986,
-    "sha256": "3867b5a88b9d5b8746ce802d7477f6ee877360f87dffe5fa86889a060608733b"
+    "bytes": 388634,
+    "sha256": "6a9f404602f5f49f7263cc5806b6eba1898e6ec6834839c8039f519d5a4f6d0d"
   },
   "months/ncaaw-2027-01.csv": {
     "bytes": 488386,
@@ -260,12 +284,12 @@
     "sha256": "cf1a299cee0f0fb0f564e6452e574fda907771da9aa487c6a56d0e672fc374bd"
   },
   "ncaam-fixtures.csv": {
-    "bytes": 2489311,
-    "sha256": "6334a436ef40305038e19403c0f6405daad154c1c7770e75492ae11a498f88dd"
+    "bytes": 2489473,
+    "sha256": "941e413170e2fdc6556b1a6222ae9c1b08f1a57fec17a2480366468a8cbe5081"
   },
   "ncaam-season-all-kalshi-games.csv.gz": {
-    "bytes": 55847,
-    "sha256": "5d9ae2f53bf99a1372a600a1b8d0cd9a40a550e2c0e5ebceae98dad5960dba50"
+    "bytes": 56183,
+    "sha256": "9cee3976526675f1e6727860b09ffe4a56f8c472f1544d2edc4d3336136c5220"
   },
   "ncaam-season-outright.csv.gz": {
     "bytes": 51832,
@@ -276,12 +300,12 @@
     "sha256": "b46e1a0d798b1e0a2c326d2186847b51c193a0ee4f1d3cab8776a6671d94d3f9"
   },
   "ncaaw-fixtures.csv": {
-    "bytes": 2354210,
-    "sha256": "72c23ad7c431490634a5f5349b6f1f3cee612a8a8cd799b71ea0faeb8361d86e"
+    "bytes": 2354538,
+    "sha256": "470fd42fd0492fadeb41f5af58607062ffdbd771b60b958a833dad20d81cd470"
   },
   "ncaaw-season-all-kalshi-games.csv.gz": {
-    "bytes": 54409,
-    "sha256": "87bf6d5cfd5ee66292d63fbfe119c44b2da7abeca8e575d557395224c582a5cd"
+    "bytes": 54784,
+    "sha256": "9fcacd1d3f115c20084d0043e6752ff1707f6f04b0d5a7e98cbb0be46279b91c"
   },
   "ncaaw-season-outright.csv.gz": {
     "bytes": 51088,
@@ -292,8 +316,8 @@
     "sha256": "add5c1e0ecbd342a78c85a9f0ea7426b375e04173f1f3d2dd9a0d0149a13489a"
   },
   "open-events.csv": {
-    "bytes": 115272,
-    "sha256": "2c79e3bef8e941de6b271d2cf93eb34f5f84434d7dad66cf5feddc3fae075175"
+    "bytes": 125734,
+    "sha256": "d98ba7f1678f5b279afef9c400a33f9ef57b3ba8c84a0c015559381bc84a03d6"
   },
   "scripts/apply_checked_provider.py": {
     "bytes": 2332,
