@@ -1,6 +1,6 @@
 # NBA V15
 
-[Latest pregame board with quote and issue times](owner-runs/current-board.md) · [Last verified production run and season ledger](owner-runs/README.md) · [December 7 validation, picks and launch instructions](2026-12-07/README.md)
+[Launch the newest verified NBA owner](launch.md) · [Latest pregame board with quote and issue times](owner-runs/current-board.md) · [Last verified production run and season ledger](owner-runs/README.md) · [December 7 validation, picks and launch instructions](2026-12-07/README.md)
 
 ## December 7–14 Pacific
 
