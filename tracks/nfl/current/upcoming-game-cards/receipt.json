@@ -1,5 +1,5 @@
 {
-  "published_issue_utc": "2026-12-08T00:27:40.912083+00:00",
+  "published_issue_utc": "2026-12-08T00:46:52.897993+00:00",
   "provider": "The Odds API",
   "bookmaker": "Kalshi",
   "market_keys": [
@@ -18,16 +18,19 @@
   "provider_spread_pairs": 360,
   "provider_total_pairs": 266,
   "scope": "latest pregame; excluded from historical accuracy",
-  "raw_return_sha256": "48a52bd0fdcd2cd3667b1881a3d522e40df8af93421e11456ea5746cbe527fd0",
+  "raw_return_sha256": "99d35ed3756bedd8fac2c42a0403b76f107f303af90f94027f497950f15a9e4c",
   "h2h_lay_probe_sha256": "ea182618643c5afd36a3060376c7cb9038986e24d3e88d00a38768e1d4f033ab",
   "prior_board_commit": "3370dc044c77ccf66f6e2beeeaaf11c50860c75f",
-  "provider_last_update_from": "2026-12-08T00:24:19Z",
-  "provider_last_update_to": "2026-12-08T00:24:20Z",
-  "requests_from_utc": "2026-12-08T00:24:31.028672+00:00",
-  "requests_to_utc": "2026-12-08T00:24:31.798595+00:00",
-  "replayed_rows_sha256": "2efeeb3addfdcbf91f844464e8d3f06fd4bbf6218d5ecac26ccab334d8e2ad1d",
-  "previous_issue_utc": "2026-12-08T00:03:12.317224+00:00",
-  "changed_saved_picks_since_previous": 0,
+  "provider_last_update_from": "2026-12-08T00:42:40Z",
+  "provider_last_update_to": "2026-12-08T00:42:40Z",
+  "requests_from_utc": "2026-12-08T00:42:53.847205+00:00",
+  "requests_to_utc": "2026-12-08T00:42:54.797303+00:00",
+  "replayed_rows_sha256": "3de37b454f90a6f564f020eeb3ab0b75cea0729ce6b33198a7582c4a69e2be5b",
+  "previous_issue_utc": "2026-12-08T00:27:40.912083+00:00",
+  "changed_saved_picks_since_previous": 3,
   "source_note": "Rounded decimal offers from provider. Unbound rival sides keep market-wide ranks open.",
-  "floor_check": "Five valid alternate spread sides with displayed decimal gross payout 1.00 included. All selected rows reproduced on their original issue clocks."
+  "floor_check": "Five valid alternate spread sides with displayed decimal gross payout 1.00 included. All selected rows reproduced on their original issue clocks.",
+  "previous_board_commit": "fbdde28adc28b1c0271f8a09819a09ccebf21409",
+  "source_qualification_preview_issued_utc": "2026-12-08T00:42:55.289782+00:00",
+  "public_board_origin": "Independent repricing of verified saved NFL distributions and the previously frozen leader policy. Paid source bytes were already held from a bounded acceptance run."
 }
