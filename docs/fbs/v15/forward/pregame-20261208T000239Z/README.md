@@ -55,3 +55,5 @@ Quote and issue clocks below use December 7 Pacific time in 24-hour format. When
 | 2027-01-02 | Memphis at Louisiana Tech | Louisiana Tech | Louisiana Tech -2.5 | Under 59.5 | 16:01:33 | 16:02:39.040753 |
 | 2027-01-02 | Ohio at North Dakota State | North Dakota State | Ohio +10 | Over 44.5 | 16:01:33 | 16:02:39.040753 |
 | 2027-01-02 | Iowa State at LSU | LSU | Iowa State +6.5 | Over 52.5 | 16:01:33 | 16:02:39.040753 |
+
+[Complete Navy–Army native issue, contract hashes and challenger clocks](navy-army-issue.json)
