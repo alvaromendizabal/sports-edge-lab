@@ -1,0 +1,149 @@
+{
+  "numerical_replay": {
+    "ncaam/transfer213-locks.csv": {
+      "count_different_double_values": {
+        "prior_intercept": 42,
+        "coef": 85
+      },
+      "max_absolute_difference_by_field": {
+        "prior_intercept": 5.551115123125783e-17,
+        "coef": 4.996003610813204e-16
+      },
+      "largest": {
+        "week": "2026-12-07T08:00:00+00:00",
+        "market": "spread",
+        "policy": "weekly joint",
+        "field": "coef",
+        "index": 5,
+        "local": 0.20954807990207852,
+        "sagemaker": 0.20954807990207902,
+        "absolute_difference": 4.996003610813204e-16
+      },
+      "absolute_tolerance": 1e-13,
+      "qualified_sha256": "2c40cf848dd2ccf8d8b4a7a4226b87dcc521a76fa5909dc491226d84af55007b",
+      "published_sha256": "0868df7a68f533e96d44eadaa79cdf4d866d00f701eed49757876c369060d49f",
+      "qualified_key": "projects/ncaa_basketball/releases/v15_t15_maximin/186a37650a7f2ea03500a04cdce2ee4c2252d15aa86eb9819f9840413bd2e455/qualification-comparison/ncaam-transfer213-locks.csv"
+    },
+    "ncaaw/transfer213-locks.csv": {
+      "count_different_double_values": {
+        "prior_intercept": 42,
+        "coef": 80
+      },
+      "max_absolute_difference_by_field": {
+        "prior_intercept": 2.0383000842727483e-17,
+        "coef": 2.636779683484747e-16
+      },
+      "largest": {
+        "week": "2026-12-07T08:00:00+00:00",
+        "market": "winner",
+        "policy": "weekly joint",
+        "field": "coef",
+        "index": 3,
+        "local": -0.09277130343315984,
+        "sagemaker": -0.0927713034331601,
+        "absolute_difference": 2.636779683484747e-16
+      },
+      "absolute_tolerance": 1e-13,
+      "qualified_sha256": "ffd72168aabe2b1ab8074c7f6d74028bd9cf7dd0857ec9917d4f8cc8f908bc02",
+      "published_sha256": "cb99211c34298d020c14065a8db9a196d7aebd77555d6663610b51280cc15666",
+      "qualified_key": "projects/ncaa_basketball/releases/v15_t15_maximin/186a37650a7f2ea03500a04cdce2ee4c2252d15aa86eb9819f9840413bd2e455/qualification-comparison/ncaaw-transfer213-locks.csv"
+    }
+  },
+  "date": "2026-12-08",
+  "promotion_at": "2026-12-08T21:01:52.883504+00:00",
+  "qualification_at": "2026-12-08T21:00:48.017863+00:00",
+  "executable_sha256": "186a37650a7f2ea03500a04cdce2ee4c2252d15aa86eb9819f9840413bd2e455",
+  "executable_bytes": 26677018,
+  "launcher_sha256": "d881ee1b91918a6053d4fbf1e37a34e55ddec5b6ebe1b0ced2a46ad2d0765225",
+  "dashboard_sha256": "31c0e2cd77eaa8833a88b4709c010c5f373fd6c66490ec99110063a8b9ca2a24",
+  "season_tables_sha256": "2fb0e13fd29806be772b068ab62d9ac4d19c05c449484392b759222db999142c",
+  "qualification_receipt_sha256": "34548d7322a7c801c0c9c26c90699b8159e7515951981e91b433282cf793b6bb",
+  "handoff_sha256": "eaea5693d1a9ab25e0bcc37b147e747c010c7db059b343292f834728daa9306f",
+  "package_tests": 47,
+  "checked_members": 353,
+  "shared_pointers_verified": true,
+  "main_launched": false,
+  "scenarios": [
+    [
+      "combined start",
+      2
+    ],
+    [
+      "combined warm",
+      2
+    ],
+    [
+      "interrupt",
+      2
+    ],
+    [
+      "combined resume",
+      2
+    ],
+    [
+      "men",
+      1
+    ],
+    [
+      "women",
+      1
+    ],
+    [
+      "combined production checkpoint replay",
+      2
+    ]
+  ],
+  "signed_production_inputs": [
+    {
+      "league": "ncaam",
+      "run": "20261208T202609482320Z",
+      "return_sha": "c9d6f822728f506236dea8daec3cc9b3c41288f1a5013ae3c3c366c7fc3c5dda",
+      "receipt_sha256": "4adb17548b3965e60d78f567fde5d2bd9c9bbbb8c65bb357b37f01538a7c3f7a"
+    },
+    {
+      "league": "ncaaw",
+      "run": "20261208T202542324316Z",
+      "return_sha": "5a256a27bd1c8c8ade551c4d1df7ac4da40a0fb85f27442d4fdb8773ab190652",
+      "receipt_sha256": "b168efa782366497b8e90fba2a3cf6052b677a3fd04a0b28a8d4c52898ce1149"
+    }
+  ],
+  "verified_table_rows": {
+    "ncaam/unified-season-leaders.csv": 3,
+    "ncaam/unified-season-games.csv": 6042,
+    "ncaam/season-game-comparisons.csv": 6042,
+    "ncaam/season-outright-all.csv": 2014,
+    "ncaam/season-all-kalshi-games.csv": 1843,
+    "ncaam/season-kalshi-events.csv": 5230,
+    "ncaam/closest-season-leaders.csv": 3,
+    "ncaam/archive-committee-cards.csv": 5026,
+    "ncaam/season-original-issues.csv": 92,
+    "ncaam/season-original-comparison.csv": 6042,
+    "ncaam/transfer213-cards.csv": 81,
+    "ncaam/transfer213-votes.csv": 4600,
+    "ncaam/transfer213-locks.csv": 63,
+    "ncaaw/unified-season-leaders.csv": 3,
+    "ncaaw/unified-season-games.csv": 5901,
+    "ncaaw/season-game-comparisons.csv": 5901,
+    "ncaaw/season-outright-all.csv": 1967,
+    "ncaaw/season-all-kalshi-games.csv": 1781,
+    "ncaaw/season-kalshi-events.csv": 4817,
+    "ncaaw/closest-season-leaders.csv": 3,
+    "ncaaw/archive-committee-cards.csv": 1984,
+    "ncaaw/season-original-issues.csv": 65,
+    "ncaaw/season-original-comparison.csv": 5901,
+    "ncaaw/transfer213-cards.csv": 81,
+    "ncaaw/transfer213-votes.csv": 1279,
+    "ncaaw/transfer213-locks.csv": 63
+  },
+  "matched_game_markets": 5879,
+  "missing_game_markets": 6064,
+  "exact_quote_games_markets": 4160,
+  "earlier_quote_game_markets": 1719,
+  "priced_board_slots": 272,
+  "named_board_gaps": 1642,
+  "archived_fixtures": 11878,
+  "current_fixtures": 11877,
+  "paired_score_projections": 11862,
+  "kalshi_listings": 10047,
+  "kalshi_games": 3624
+}
