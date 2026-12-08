@@ -87,3 +87,5 @@ The fixed model, weekly earlier-settled selection, highest observed 2026 validat
 [V167 guarded qualification and launch](research/v167-qualification/README.md) · [79-entry historical methods audit](research/v167-validation/final-audit/README.md) · [Fresh native-source reconciliation](research/v167-validation/final-audit/native-source-reconciliation.md)
 
 [All 41 named fixtures with native and DraftKings picks, quoted and issued December 7 at 4:02 p.m. Pacific](forward/pregame-20261208T000239Z/README.md)
+
+[Latest Kalshi subscription check, all upcoming markets and fixture-level picks](forward/pregame-20261208T010302Z-kalshi/README.md)
