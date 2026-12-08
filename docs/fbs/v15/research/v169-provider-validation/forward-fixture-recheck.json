@@ -1,0 +1,909 @@
+{
+  "competition": "FBS",
+  "season": 2026,
+  "checked_utc": "2026-12-08T02:13:08.635032+00:00",
+  "date_range_pt": [
+    "2026-12-07",
+    "2026-12-14"
+  ],
+  "owner_manifest_sha256": "7f5e3477b4fdb7fe43d65c618945b7c5bba2ad238f0f4e16eeec3ef48a548433",
+  "owner_upcoming": 48,
+  "espn_schedule": 48,
+  "matching_fixture_ids": 48,
+  "named": 41,
+  "pending_opponents": 7,
+  "all_kickoff_disagreements": [],
+  "NCAA_distinct_games_weeks_15_22": 50,
+  "ESPN_games_in_8day_window": {
+    "401862844": {
+      "fixture": "Navy Midshipmen at Army Black Knights",
+      "kickoff_utc": "2026-12-12T20:00Z",
+      "state": "pre"
+    }
+  },
+  "NCAA_games_in_8day_window": {
+    "6603858": {
+      "fixture": "Navy at Army West Point",
+      "kickoff_utc": "2026-12-12T20:00:00+00:00",
+      "state": "P"
+    }
+  },
+  "sources": [
+    {
+      "schedule": "NCAA week 15",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A15%7D",
+      "checked_utc": "2026-12-08T02:13:04.617059+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 02:13:04 GMT",
+      "sha256": "8bfde27face30e34c63cce17c5f25e06b385786948fc59750a2651552591abb3",
+      "bytes": 962,
+      "returned_fixtures": 1
+    },
+    {
+      "schedule": "NCAA week 16",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A16%7D",
+      "checked_utc": "2026-12-08T02:13:04.654825+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 02:13:04 GMT",
+      "sha256": "61c789793e9cba05f3c158e89e7328f78c62e2aad42d1744bfa8ca1cf3c93b88",
+      "bytes": 12214,
+      "returned_fixtures": 12
+    },
+    {
+      "schedule": "NCAA week 17",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A17%7D",
+      "checked_utc": "2026-12-08T02:13:04.766169+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 02:13:04 GMT",
+      "sha256": "1506150df9d0e4de007fb326e6ee3acef328633ae5ab32eb5b1527b7872af071",
+      "bytes": 15131,
+      "returned_fixtures": 16
+    },
+    {
+      "schedule": "NCAA week 18",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A18%7D",
+      "checked_utc": "2026-12-08T02:13:04.702151+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 02:13:04 GMT",
+      "sha256": "3f5d5378c3d93b4210fbfd25b26a9bc6f3334c2265ba3e711c6030e396027895",
+      "bytes": 19708,
+      "returned_fixtures": 21
+    },
+    {
+      "schedule": "NCAA week 19",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A19%7D",
+      "checked_utc": "2026-12-08T02:13:04.504019+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 02:13:04 GMT",
+      "sha256": "8568926210e1a3a9e957586a6e40cf565d55b0472d60a8a4a0565b550720acb2",
+      "bytes": 25,
+      "returned_fixtures": 0
+    },
+    {
+      "schedule": "NCAA week 20",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A20%7D",
+      "checked_utc": "2026-12-08T02:13:04.534053+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 02:13:04 GMT",
+      "sha256": "8568926210e1a3a9e957586a6e40cf565d55b0472d60a8a4a0565b550720acb2",
+      "bytes": 25,
+      "returned_fixtures": 0
+    },
+    {
+      "schedule": "NCAA week 21",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A21%7D",
+      "checked_utc": "2026-12-08T02:13:08.635032+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 02:13:08 GMT",
+      "sha256": "8568926210e1a3a9e957586a6e40cf565d55b0472d60a8a4a0565b550720acb2",
+      "bytes": 25,
+      "returned_fixtures": 0
+    },
+    {
+      "schedule": "NCAA week 22",
+      "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22division%22%3A11%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22MFB%22%2C%22week%22%3A22%7D",
+      "checked_utc": "2026-12-08T02:13:08.599516+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 02:13:08 GMT",
+      "sha256": "8568926210e1a3a9e957586a6e40cf565d55b0472d60a8a4a0565b550720acb2",
+      "bytes": 25,
+      "returned_fixtures": 0
+    },
+    {
+      "schedule": "ESPN postseason",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=2026&seasontype=3&groups=80&limit=100",
+      "checked_utc": "2026-12-08T02:13:08.109471+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 02:13:07 GMT",
+      "sha256": "9870799648fdec7cccdbb062ed2045a4fb9bbcf82b85f7e7a9e87aa5f8362891",
+      "bytes": 785301,
+      "returned_fixtures": 47
+    },
+    {
+      "schedule": "ESPN Army\u2013Navy week",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=2026&seasontype=2&week=15&groups=80&limit=100",
+      "checked_utc": "2026-12-08T02:13:07.979769+00:00",
+      "response_server_date": "Tue, 08 Dec 2026 02:13:07 GMT",
+      "sha256": "15f5af72d17ad7a1ae112dc3ed2ff06efc6b6a227d65dd2bb3c47d6c62052318",
+      "bytes": 22883,
+      "returned_fixtures": 1
+    }
+  ],
+  "reconciliation": {
+    "distinct_upcoming_fixtures": 48,
+    "NCAA_distinct_fixtures_from_50_records": 45,
+    "fixtures_with_two_NCAA_listings": 5,
+    "additional_scheduled_CFP_semifinal_and_final_slots_in_ESPN": 3,
+    "team_and_kickoff_comparison": "Compared all team labels, dates, entries and known participants against the 48 owner/ESPN fixtures. Five pairs of NCAA IDs cover one fixture apiece. The last three ESPN slots are the semifinals and national final."
+  },
+  "fixtures": [
+    {
+      "owner_game_id": "401862844",
+      "fixture": "NAVY VS ARMY",
+      "kickoff_utc": "2026-12-12T20:00Z",
+      "ncaa_records": [
+        {
+          "id": "6603858",
+          "teams": [
+            "Army West Point",
+            "Navy"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874403",
+      "fixture": "KENN VS TLSA",
+      "kickoff_utc": "2026-12-15T22:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679716",
+          "teams": [
+            "Tulsa",
+            "Kennesaw St."
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874404",
+      "fixture": "BUFF VS UNT",
+      "kickoff_utc": "2026-12-16T02:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679701",
+          "teams": [
+            "Buffalo",
+            "North Texas"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401932016",
+      "fixture": "USA VS FRES",
+      "kickoff_utc": "2026-12-17T00:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679717",
+          "teams": [
+            "Fresno St.",
+            "South Alabama"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874405",
+      "fixture": "CONN @ FAU",
+      "kickoff_utc": "2026-12-18T16:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679718",
+          "teams": [
+            "Fla. Atlantic",
+            "UConn"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874406",
+      "fixture": "CIN VS ALA",
+      "kickoff_utc": "2026-12-18T19:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679719",
+          "teams": [
+            "Alabama",
+            "Cincinnati"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874295",
+      "fixture": "IU @ BYU",
+      "kickoff_utc": "2026-12-19T01:00Z",
+      "ncaa_records": [
+        {
+          "id": "6677591",
+          "teams": [
+            "BYU",
+            "Indiana"
+          ],
+          "round": "First Round"
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874296",
+      "fixture": "IOWA @ TENN",
+      "kickoff_utc": "2026-12-19T17:00Z",
+      "ncaa_records": [
+        {
+          "id": "6677592",
+          "teams": [
+            "Tennessee",
+            "Iowa"
+          ],
+          "round": "First Round"
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874297",
+      "fixture": "BOIS @ TEX",
+      "kickoff_utc": "2026-12-19T20:30Z",
+      "ncaa_records": [
+        {
+          "id": "6677588",
+          "teams": [
+            "Boise St.",
+            "Texas"
+          ],
+          "round": "First Round"
+        },
+        {
+          "id": "6679715",
+          "teams": [
+            "Texas",
+            "Boise St."
+          ],
+          "round": ""
+        }
+      ],
+      "state": "two NCAA listings, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874298",
+      "fixture": "TTU @ MIA",
+      "kickoff_utc": "2026-12-20T00:30Z",
+      "ncaa_records": [
+        {
+          "id": "6677595",
+          "teams": [
+            "Miami (FL)",
+            "Texas Tech"
+          ],
+          "round": "First Round"
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874407",
+      "fixture": "APP VS MTSU",
+      "kickoff_utc": "2026-12-21T16:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679720",
+          "teams": [
+            "Middle Tenn.",
+            "App State"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874408",
+      "fixture": "WMU VS TXST",
+      "kickoff_utc": "2026-12-21T19:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679721",
+          "teams": [
+            "Texas St.",
+            "Western Mich."
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874409",
+      "fixture": "DEL VS M-OH",
+      "kickoff_utc": "2026-12-22T18:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679722",
+          "teams": [
+            "Miami (OH)",
+            "Delaware"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874410",
+      "fixture": "TOL VS GASO",
+      "kickoff_utc": "2026-12-22T22:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679700",
+          "teams": [
+            "Ga. Southern",
+            "Toledo"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874411",
+      "fixture": "ASU VS WASH",
+      "kickoff_utc": "2026-12-23T01:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679723",
+          "teams": [
+            "Washington",
+            "Arizona St."
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874412",
+      "fixture": "UL VS JXST",
+      "kickoff_utc": "2026-12-23T19:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679724",
+          "teams": [
+            "Jacksonville St.",
+            "Louisiana"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874413",
+      "fixture": "UTSA VS AFA",
+      "kickoff_utc": "2026-12-23T22:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679725",
+          "teams": [
+            "Air Force",
+            "UTSA"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401915245",
+      "fixture": "STAN VS ORST",
+      "kickoff_utc": "2026-12-24T00:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679693",
+          "teams": [
+            "Oregon St.",
+            "Stanford"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874414",
+      "fixture": "LIB VS UNM",
+      "kickoff_utc": "2026-12-24T02:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679726",
+          "teams": [
+            "New Mexico",
+            "Liberty"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874415",
+      "fixture": "WYO VS TULN",
+      "kickoff_utc": "2026-12-24T19:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679727",
+          "teams": [
+            "Tulane",
+            "Wyoming"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874416",
+      "fixture": "SDSU VS UNLV",
+      "kickoff_utc": "2026-12-25T00:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679728",
+          "teams": [
+            "UNLV",
+            "San Diego St."
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874417",
+      "fixture": "UVA VS NU",
+      "kickoff_utc": "2026-12-26T17:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679729",
+          "teams": [
+            "Northwestern",
+            "Virginia"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874418",
+      "fixture": "JMU VS PITT",
+      "kickoff_utc": "2026-12-26T19:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679713",
+          "teams": [
+            "Pittsburgh",
+            "James Madison"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874419",
+      "fixture": "ILL VS UNC",
+      "kickoff_utc": "2026-12-26T20:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679730",
+          "teams": [
+            "North Carolina",
+            "Illinois"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874420",
+      "fixture": "MRSH VS CMU",
+      "kickoff_utc": "2026-12-26T22:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679731",
+          "teams": [
+            "Central Mich.",
+            "Marshall"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874422",
+      "fixture": "MINN VS UCF",
+      "kickoff_utc": "2026-12-27T00:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679732",
+          "teams": [
+            "UCF",
+            "Minnesota"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874423",
+      "fixture": "ARMY VS VT",
+      "kickoff_utc": "2026-12-28T19:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679733",
+          "teams": [
+            "Virginia Tech",
+            "Army West Point"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401915453",
+      "fixture": "DUKE VS ARIZ",
+      "kickoff_utc": "2026-12-28T22:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679734",
+          "teams": [
+            "Arizona",
+            "Duke"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874424",
+      "fixture": "ECU VS SC",
+      "kickoff_utc": "2026-12-29T19:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679735",
+          "teams": [
+            "South Carolina",
+            "East Carolina"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874425",
+      "fixture": "OKST VS CLEM",
+      "kickoff_utc": "2026-12-29T22:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679691",
+          "teams": [
+            "Clemson",
+            "Oklahoma St."
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874426",
+      "fixture": "HOU VS ORE",
+      "kickoff_utc": "2026-12-30T02:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679736",
+          "teams": [
+            "Oregon",
+            "Houston"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874427",
+      "fixture": "LOU VS AUB",
+      "kickoff_utc": "2026-12-30T16:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679737",
+          "teams": [
+            "Auburn",
+            "Louisville"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874428",
+      "fixture": "PSU VS UK",
+      "kickoff_utc": "2026-12-30T20:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679695",
+          "teams": [
+            "Kentucky",
+            "Penn St."
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874299",
+      "fixture": "TBD VS UTAH",
+      "kickoff_utc": "2026-12-31T00:30Z",
+      "ncaa_records": [
+        {
+          "id": "6677599",
+          "teams": [
+            "Utah"
+          ],
+          "round": "Quarterfinals"
+        },
+        {
+          "id": "6679714",
+          "teams": [
+            "Utah",
+            "TBA"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "two NCAA listings, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874429",
+      "fixture": "FLA VS NEB",
+      "kickoff_utc": "2026-12-31T17:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679690",
+          "teams": [
+            "Nebraska",
+            "Florida"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874396",
+      "fixture": "SMU VS UCLA",
+      "kickoff_utc": "2026-12-31T19:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679738",
+          "teams": [
+            "UCLA",
+            "SMU"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874430",
+      "fixture": "USC VS MISS",
+      "kickoff_utc": "2026-12-31T20:45Z",
+      "ncaa_records": [
+        {
+          "id": "6679692",
+          "teams": [
+            "Ole Miss",
+            "Southern California"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874431",
+      "fixture": "BAY VS MIZ",
+      "kickoff_utc": "2027-01-01T00:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679739",
+          "teams": [
+            "Missouri",
+            "Baylor"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874320",
+      "fixture": "TBD VS ND",
+      "kickoff_utc": "2027-01-01T17:00Z",
+      "ncaa_records": [
+        {
+          "id": "6677598",
+          "teams": [
+            "Notre Dame"
+          ],
+          "round": "Quarterfinals"
+        },
+        {
+          "id": "6679712",
+          "teams": [
+            "Notre Dame",
+            "TBA"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "two NCAA listings, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874342",
+      "fixture": "TBD VS UGA",
+      "kickoff_utc": "2027-01-01T21:00Z",
+      "ncaa_records": [
+        {
+          "id": "6677597",
+          "teams": [
+            "Georgia"
+          ],
+          "round": "Quarterfinals"
+        },
+        {
+          "id": "6679711",
+          "teams": [
+            "Georgia",
+            "TBA"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "two NCAA listings, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874321",
+      "fixture": "TBD VS WAKE",
+      "kickoff_utc": "2027-01-02T01:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679710",
+          "teams": [
+            "Wake Forest",
+            "TBA"
+          ],
+          "round": ""
+        },
+        {
+          "id": "6677596",
+          "teams": [
+            "Wake Forest"
+          ],
+          "round": "Quarterfinals"
+        }
+      ],
+      "state": "two NCAA listings, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874432",
+      "fixture": "OU VS WIS",
+      "kickoff_utc": "2027-01-02T17:00Z",
+      "ncaa_records": [
+        {
+          "id": "6679740",
+          "teams": [
+            "Wisconsin",
+            "Oklahoma"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874433",
+      "fixture": "MEM VS LT",
+      "kickoff_utc": "2027-01-02T20:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679741",
+          "teams": [
+            "Louisiana Tech",
+            "Memphis"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401923399",
+      "fixture": "OHIO VS NDSU",
+      "kickoff_utc": "2027-01-02T21:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679696",
+          "teams": [
+            "North Dakota St.",
+            "Ohio"
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874395",
+      "fixture": "ISU VS LSU",
+      "kickoff_utc": "2027-01-03T00:30Z",
+      "ncaa_records": [
+        {
+          "id": "6679742",
+          "teams": [
+            "LSU",
+            "Iowa St."
+          ],
+          "round": ""
+        }
+      ],
+      "state": "one NCAA listing, matching teams and kickoff"
+    },
+    {
+      "owner_game_id": "401874300",
+      "fixture": "TBD VS TBD",
+      "kickoff_utc": "2027-01-15T00:30Z",
+      "ncaa_records": [],
+      "state": "pending postseason slot, listed by ESPN and owner"
+    },
+    {
+      "owner_game_id": "401874301",
+      "fixture": "TBD VS TBD",
+      "kickoff_utc": "2027-01-16T00:30Z",
+      "ncaa_records": [],
+      "state": "pending postseason slot, listed by ESPN and owner"
+    },
+    {
+      "owner_game_id": "401874322",
+      "fixture": "TBD VS TBD",
+      "kickoff_utc": "2027-01-26T00:30Z",
+      "ncaa_records": [],
+      "state": "pending postseason slot, listed by ESPN and owner"
+    }
+  ]
+}
