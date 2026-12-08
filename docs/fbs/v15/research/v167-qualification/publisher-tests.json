@@ -1,0 +1,10 @@
+{
+  "scope": "Offline Git transport using the installed V167 executable, 86-member public owner board, seeded project navigation and a fresh local Git remote",
+  "release_sha256": "dc9a38bed64742a0c653af84d25ddf9dc2fe62005a585259374faaf661881747",
+  "public_board_sha256": "72fe623a34e9e9b6a398d80984ad65fe5ae4caa52ccf24174902fb8173fb60a2",
+  "members": 86,
+  "rendered_and_verified_files": 120,
+  "rolling_files": 97,
+  "rerun_same_commit": true,
+  "external_git_push": false
+}
