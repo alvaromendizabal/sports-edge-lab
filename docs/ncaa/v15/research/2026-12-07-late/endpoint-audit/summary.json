@@ -1,0 +1,112 @@
+{
+  "source": "Verified 7:07 p.m. Pacific full-shape qualification snapshot, both cached historical endpoints.",
+  "production_match_scope": "02:47 UTC production plus one 03:06 UTC women\u2019s qualification final",
+  "zero_new_quote_calls": true,
+  "weekday_pacific": "2026-12-07",
+  "scope": "Every completed game and market with eligible schedule evidence. Exact request at official T\u221215 returns last at-or-before provider snapshot. For equal snapshots union two-sided primary and alternate contracts from both endpoints.",
+  "divisions": {
+    "ncaam": {
+      "finals": 2011,
+      "audited_rows": 6033,
+      "unique_matched_control_contracts_by_type": {
+        "winner": 1248,
+        "spread": 1132,
+        "total": 1378
+      },
+      "both_endpoints_with_two_sides": 3758,
+      "full_only_two_sides": 0,
+      "standalone_results_differ": 186,
+      "newly_found_bulk_only_market_pairs": 0,
+      "exact_t15_certifications_added": 0,
+      "before_earlier_snapshot_in_selected_market_group": 0,
+      "full_final_extraction": {
+        "league": "ncaam",
+        "finals": 2011,
+        "audited_market_rows": 6033,
+        "cached_receipts": {
+          "full_event_receipts": 1628,
+          "primary_bulk_receipts": 506
+        },
+        "source_pack_sha256": "becd185f8aba14f5fea21a126156e5e8415044132dfdbca4bac8bf46d6b152af",
+        "summary": {
+          "selected_winner": 1248,
+          "primary_bulk_only_winner": 0,
+          "changed_winner": 0,
+          "new_winner": 0,
+          "removed_winner": 0,
+          "selected_spread": 1132,
+          "primary_bulk_only_spread": 0,
+          "changed_spread": 0,
+          "new_spread": 0,
+          "removed_spread": 0,
+          "selected_total": 1378,
+          "primary_bulk_only_total": 0,
+          "changed_total": 0,
+          "new_total": 0,
+          "removed_total": 0,
+          "both_observation_types_winner": 1248,
+          "standalone_bulk_full_differ_winner": 0,
+          "earlier_snapshot_records_excluded_winner": 0,
+          "both_observation_types_spread": 1132,
+          "standalone_bulk_full_differ_spread": 61,
+          "earlier_snapshot_records_excluded_spread": 0,
+          "both_observation_types_total": 1378,
+          "standalone_bulk_full_differ_total": 125,
+          "earlier_snapshot_records_excluded_total": 0
+        }
+      }
+    },
+    "ncaaw": {
+      "finals": 1961,
+      "audited_rows": 5883,
+      "unique_matched_control_contracts_by_type": {
+        "winner": 179,
+        "spread": 157,
+        "total": 289
+      },
+      "both_endpoints_with_two_sides": 585,
+      "full_only_two_sides": 40,
+      "standalone_results_differ": 80,
+      "newly_found_bulk_only_market_pairs": 0,
+      "exact_t15_certifications_added": 0,
+      "before_earlier_snapshot_in_selected_market_group": 0,
+      "full_final_extraction": {
+        "league": "ncaaw",
+        "finals": 1961,
+        "audited_market_rows": 5883,
+        "cached_receipts": {
+          "full_event_receipts": 353,
+          "primary_bulk_receipts": 500
+        },
+        "source_pack_sha256": "f8039264bb39ff78e6f967ff160a36f1dba916c680a178085d28c4cbec53efc5",
+        "summary": {
+          "selected_winner": 179,
+          "primary_bulk_only_winner": 0,
+          "changed_winner": 0,
+          "new_winner": 0,
+          "removed_winner": 0,
+          "selected_spread": 157,
+          "primary_bulk_only_spread": 0,
+          "changed_spread": 0,
+          "new_spread": 0,
+          "removed_spread": 0,
+          "selected_total": 289,
+          "primary_bulk_only_total": 0,
+          "changed_total": 0,
+          "new_total": 0,
+          "removed_total": 0,
+          "both_observation_types_winner": 179,
+          "standalone_bulk_full_differ_winner": 0,
+          "earlier_snapshot_records_excluded_winner": 0,
+          "both_observation_types_spread": 140,
+          "standalone_bulk_full_differ_spread": 20,
+          "earlier_snapshot_records_excluded_spread": 0,
+          "both_observation_types_total": 266,
+          "standalone_bulk_full_differ_total": 60,
+          "earlier_snapshot_records_excluded_total": 0
+        }
+      }
+    }
+  },
+  "ranking": "Highest smaller gross payout, then highest other payout, then ascending native ticker. For each complementary line group use freshest eligible quote within given snapshot. Exclude conflicting simultaneous prices. Native exact certificate never inferred from a provider record."
+}

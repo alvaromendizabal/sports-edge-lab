@@ -1,0 +1,11 @@
+{
+  "sha256": "a439db64303e2969f05b0a2e1c04e5a94f1a669d4e637d9496fad688b7c34ae0",
+  "bytes": 5758390,
+  "key": "projects/ncaa_basketball/v15/immutable_research_inputs/a439db64303e2969f05b0a2e1c04e5a94f1a669d4e637d9496fad688b7c34ae0/ncaa_historical_endpoint_audit.zip",
+  "name": "ncaa_historical_endpoint_audit.zip",
+  "summary": "summary.json",
+  "game_market_rows": 11916,
+  "source_receipts": 2987,
+  "verified_targets": 4383,
+  "historical_selection_changes": 0
+}
