@@ -28,6 +28,10 @@ Both winners exceeded 70%. The highest season-wide spread and total results were
 
 At the earlier 10:00 a.m. assessment there were 9,821 matched rows across the eight overlapping source populations after 81 provider-control recoveries. Those 81 added 29 distinct season decisions. [All six scorecards, every selected contract or missing game, and original issue times](../research/2026-12-08-closest-season/README.md) · [Both corrected source-population ledgers, 81 recoveries and five unresolved winner controls](2026-12-08/control-recoveries.md)
 
+## December 8 as-issued results
+
+Four women’s games and zero men’s games had finished. Six originally priced picks across two of those games could be scored. Women’s original selections went 1/2 in each market. The opposing prices on the identical native contracts gave model versus Kalshi results of **0/1 versus 1/1 for winners, 1/2 versus 2/2 for spreads and 1/2 versus 1/2 for totals**. Stony Brook’s winning forecast had two distinct team-win instruments, so it enters only the separately labeled same-game winner comparison (1/2 model versus 2/2 Kalshi in total). The other two finals have a specific unpriced gap in each market. [All 12 entries, prices, original issues, scores and paired controls](2026-12-08/quotes-1039/dec08-original-market-grades.md)
+
 ## December 7 as-issued results
 
 Only decisions with both an original pregame model issue and a Kalshi control on the same game and contract enter this table. The control uses the quote at the original issue. The retrospective exact-T−15 comparisons appear in the season table below.
