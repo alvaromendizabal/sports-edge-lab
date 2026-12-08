@@ -13,3 +13,5 @@
 | [Run progress](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#progress) | Five stages, 30 substages and 767 recorded events in the 1:31 p.m. Pacific production run. Step totals, remaining work, workers and timing are preserved. |
 
 [Download the offline dashboard ZIP](nba-season-offline.zip) · [View the eight-day reviewed board](../2026-12-08/upcoming.md) · [All scheduled point projections](../reviewed/2026-12-08/season-projections.csv.gz) · [Historical forecast and grade ledger](../2026-12-08/all-games-and-results.csv)
+
+The model leaderboard has a dated validation population. We tested the next-return update with a 341st final and a revised price contract. The new fixture stayed on the board, the changed contract awaited a new grade, and the other matched grades retained their original comparisons. Each 50/50 winner projection also names the signed-contract tie rule. [All historical decisions and source-clock checks](../research/2026-12-08-reviewed-rankings/serving-parity.md)
