@@ -1,5 +1,7 @@
 # NCAA Division I basketball · December 7, 2026
 
+**After an owner run, open the automatically updated [men’s live board index](ncaam/latest-owner.md) or [women’s live board index](ncaaw/latest-owner.md).** Each opens that division’s newest signed issue, eight daily boards and full-season scorecard. The time-stamped December 7 preparation issue is below.
+
 The 8:29 p.m. Pacific issue contains every December 7–14 fixture. The season ledgers cover **6,087 men’s games and 5,786 women’s games**, including **2,014 and 1,962 finals**. Each dated board displays the last available pregame side and its original issue clock, or the specific missing market.
 
 | Division | Eight-day issue | Announced season | Latest signed owner scorecard |
@@ -41,3 +43,7 @@ For men, 1,241 feature editions matched a comparable all-source edition. On 1,45
 The 196 recovered pregame schedule witnesses are visible in both season ledgers. Each has a timestamp, source hash and outstanding contract evidence. The shared release includes the same recovery in the normal grading path. [Men’s latest signed owner handoff](ncaam/latest-owner.md) · [Women’s latest signed owner handoff](ncaaw/latest-owner.md) · [All current paired cohorts and individual gaps](paired-validation-dec07/README.md) · [Independent audit of this issue’s prices](pregame-offer-audit-dec07-2026.csv)
 
 [Season, quote and board checksum readback](verification.json) · [Two-season historical eligibility](historical.md)
+
+[Proven contract selections and the two-season model champion status](proven-best.md)
+
+Seven additional donor records were reviewed independently for men and women after the original 117-entry freeze. Two weekly NFL policies added 208 scorecards and 117,455 decisions. Neither changed a full-population leader. The subsequent FBS receipt covered the same two donor procedures. [Weekly expert and market-offset validation](../research/2026-12-07-alternate-lines/intake/weekly-replay/README.md) · [Later FBS receipt](../research/2026-12-07-alternate-lines/intake/later-fbs-result.md)
