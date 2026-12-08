@@ -42,6 +42,8 @@ The live counter includes the stage, step and activity. For example, activity `1
 
 The certificate records 250 verified executable members and 566 distinct verified return parts across the four cases. The completed runs verified their final progress journals from S3. The console shows the stage and substage, overall steps completed and remaining, and counts for the current activity. The owner finishes after it saves and publishes the available work.
 
+The separate AWS installation test restored the executable and launcher from an empty directory, verified both SHA-256 values, repaired a deliberately damaged launcher, and ran the guarded `--help` entry point with exit code zero. The production run starts when you run the command above.
+
 The interrupted December 8 invocation had published its 04:18 UTC board before the error. It also left verified stage outputs for 340 official finals. This release preserves those prior results, reprices saved inputs first and grades models against the shorter-payout side on the same contracts. The 340 winners included two without an exact two-sided cutoff price. The comparable base-model result is 221/338 against Kalshi’s 225/338. All 340 settled winners remain in the season ledger.
 
 | Artifact | SHA-256 |
