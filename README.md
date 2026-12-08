@@ -58,7 +58,7 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 <!-- NBA_V15_CURRENT -->
 ## NBA · December 7 validation and pregame picks
 
-[Live NBA board and quote times](docs/nba/v15/owner-runs/current-board.md) · [Latest verified production return](docs/nba/v15/owner-runs/README.md) · [NBA V15 results, missing data and research](docs/nba/v15/README.md)
+[Launch the verified NBA owner](docs/nba/v15/launch.md) · [Live NBA board and quote times](docs/nba/v15/owner-runs/current-board.md) · [Latest verified production return](docs/nba/v15/owner-runs/README.md) · [NBA V15 results, missing data and research](docs/nba/v15/README.md)
 
 The December 7 validation includes **340/340 completed games**. On the 338 exact T−15 games with matched two-sided prices, the earlier-season choices scored 225 winners, 161 observed spreads and 193 observed totals. Kalshi scored 225, 184 and 193 on those contracts. The highest same-season results were 233, 195 and 202 respectively. On market-wide proven lines the same-season highs were 155/259 spreads and 74/126 totals, against Kalshi’s 148/259 and 72/126. [Matched scorecards and earlier-season selections](docs/nba/v15/README.md)
 
