@@ -1,16 +1,10 @@
 # NBA V15
 
-**[Open the NBA season dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/)** · [Browse by week](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#games) · [Compare performance](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#performance) · [Run progress](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#progress)
+**[Open NBA Game Center](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/)** · [Weekly games](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#games) · [Top-five model comparison](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#models) · [All 1,231 games](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/nba/v15/2026-12-08/all-games-and-results.csv) · [Download the standalone dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/nba-game-center.html)
 
-The December 8 dashboard covers **1,231 fixtures across 25 weeks**. All 340 finals show the model pick, Kalshi pick and settlement for winner, spread and total. The score archive includes 16 original pregame projections and 324 reconstructions from dated inputs. A separate forward pass produced scores for 890 scheduled matchups. The remaining Cup slot awaits its participants. The 12:36:52 p.m. Pacific issue covers all 43 fixtures from December 8–15. [Every week on GitHub](2026-12-08/weeks/README.md) · [Updated fixture CSV](2026-12-08/all-games-and-results.csv) · [Cross-sport validation](research/2026-12-08-fbs-return/README.md)
+The reviewed policies for winners, spreads and totals achieved 237/340, 196/340 and 204/340 against matched Kalshi counts of 226/340, 185/340 and 195/340. They now issue the forward projections. The Game Center provides every game, feature descriptions, current and earlier quote times, and paired comparisons of model disagreements.
 
-## Current season results · December 8
-
-**Winner leader improved to 235/340 (69.12%)**. Two weekly probability corrections tied, compared with 226/340 for Kalshi. The best spread model scored 196/340 (57.65%) against 185/340. Three total models tied at 204/340 (60.00%) against 195/340. All comparisons are retrospective on the same games and contracts. No model has established predictive superiority.
-
-**[All 1,231 games, three matched grades per final and the latest available picks](2026-12-08/all-games-and-results.csv)** · [Model names, proof and evidence gaps](2026-12-08/season-results.md) · [Latest eight-day board, issued at 11:58 a.m. Pacific](2026-12-08/upcoming.md)
-
-[Launch the qualified R10.1 owner](launch.md) · [Release verification](2026-12-08/release-ee09e90cf965.md) · [30 steps, 16 nested studies and actual counters](2026-12-08/progress-ee09e90cf965.md)
+[December 8 season scorecard](2026-12-08/season-results.md) · [This week and next week's picks](2026-12-08/upcoming.md) · [Qualified owner command](launch.md)
 
 ## Earlier December 8 edition · before transfer 208
 
