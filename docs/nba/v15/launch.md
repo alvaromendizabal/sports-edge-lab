@@ -1,6 +1,22 @@
 # Launch the verified NBA V15 owner
 
-Run this command in your SageMaker terminal from any directory. It installs and starts owner `4e4087fc8147`, which includes the research register through finding 147.
+## December 8 release
+
+Use the December 8 owner package from the private handoff. In the SageMaker terminal, run the following from the directory containing `NBA-V15-Owner-896812f8f122.pyz`. The SHA-256 check must pass before Python starts the owner.
+
+```bash
+p=NBA-V15-Owner-896812f8f122.pyz &&
+printf '%s  %s\n' 896812f8f122c62a872a199107f856b81f5cea763bfda37cfedfc4c6c7652523 "$p" | sha256sum --check --strict - &&
+python3 -I -u "$p" --cores auto --max-workers 42 --max-compute-cost-usd 200
+```
+
+The owner recovers verified fixtures, refreshes the eight-day pregame board with The Odds API’s Kalshi feed, reprices saved NBA forecasts and validates registered challengers. Stage and substage counts show completed and remaining work. The owner publishes available results and exits.
+
+[December 8 release and qualification](2026-12-08/release-896812f8f122.md) · [Latest pregame picks](owner-runs/current-board.md) · [Common-game validation](2026-12-08/common-games/README.md) · [Cross-sport validation](2026-12-08/transfer-165/README.md)
+
+## Previous release from December 7
+
+The December 7 command installed and started owner `4e4087fc8147`, which includes the research register through finding 147.
 
 ```bash
 curl -fsSL --retry 2 'https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/ddaa8cd6643d84ba8ac57771fe9ea239744ece46/docs/nba/v15/releases/2026-12-07/NBA-V15-4e4087fc8147.pyz' -o /tmp/nba-v15-147.pyz &&
@@ -12,7 +28,7 @@ The launcher verifies the GitHub download, reconstructs the full executable from
 
 The earlier candidate failed when a one-game total produced a Boolean count. The replacement passed the same interrupted seven-game restart and two full 340-game runs. Each completed 30/30 steps and read back 288/288 return files in isolated qualification. [Qualification evidence and environment](2026-12-07/qualified-4e4087fc8147.md) · [Test receipts](2026-12-07/release-147/qualification.json)
 
-## Progress during the run
+### Progress in the December 7 owner
 
 | Stage | Steps shown in the console |
 |---|---|
