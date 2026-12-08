@@ -47,7 +47,7 @@ The historical responses were taken 263 or 264 seconds before exact T−15. The 
 | Spread with positive size | 193/340 | 183/340 |
 | Total with positive size | 203/340 | 194/340 |
 
-All 340 games had displayed winner prices. Three lacked positive size on both sides. The subscription supplied positive-size spread and total pairs for all 340 games. Every listed line in the provider response was paired in 104 spread menus and 76 total menus. These counts describe the provider’s returned menu. Each snapshot row records its clock, the next available clock, pair coverage and a specific gap.
+All 340 games had displayed winner prices. Dallas at Phoenix, Phoenix at New Orleans and Orlando at Detroit lacked positive displayed size on both sides. All three subscription snapshots were taken 264 seconds before the cutoff. [Their displayed winner tickers, quote clocks and source receipts](displayed-winner-gaps.csv) The subscription supplied positive-size spread and total pairs for all 340 games. Every listed line in the provider response was paired in 104 spread menus and 76 total menus. These counts describe the provider’s returned menu. Each snapshot row records its clock, the next available clock, pair coverage and a specific gap.
 
 [All 1,020 subscription game-markets and clocks](subscription-coverage.csv) · [Frozen and same-season subscription scorecards](subscription-scorecard.csv)
 
