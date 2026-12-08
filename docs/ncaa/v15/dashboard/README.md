@@ -11,6 +11,8 @@ Choose Men or Women, a week, and any game to see the score projection, reviewed 
 
 [Search feature names and model inputs on the public site](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/features.html)
 
+[Download the 30 comparable model records (CSV)](reviewed-top-five.csv)
+
 ## Five reviewed policies per market
 
 Each rank compares distinct predictions on the same game-level contracts. The season leaders were selected retrospectively using forecasts and market inputs available by their decision times.
