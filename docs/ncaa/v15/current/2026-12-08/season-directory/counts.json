@@ -6,29 +6,29 @@
       "upcoming": 4073,
       "completed": 2014
     },
-    "market_evidence": 1783,
-    "matched_games": 1783,
+    "market_evidence": 1785,
+    "matched_games": 1785,
     "open_games": 115,
-    "unavailable": 4304,
-    "unresolved_unlisted_games": 142,
+    "unavailable": 4302,
+    "unresolved_unlisted_games": 115,
     "event_types": {
       "winner": {
         "all": 1798,
         "open": 115,
-        "linked": 1779,
-        "unmatched": 19
+        "linked": 1784,
+        "unmatched": 14
       },
       "spread": {
         "all": 1677,
         "open": 44,
-        "linked": 1670,
-        "unmatched": 7
+        "linked": 1672,
+        "unmatched": 5
       },
       "total": {
         "all": 1677,
         "open": 44,
-        "linked": 1670,
-        "unmatched": 7
+        "linked": 1672,
+        "unmatched": 5
       }
     },
     "undecodable_tickers": []
