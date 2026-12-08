@@ -1,0 +1,37 @@
+season,market,policy,gate,complete_inputs,graded_rows
+2025,winner,all four prior nominees,chronological T120,0,505
+2026,winner,all four prior nominees,chronological T120,0,890
+2025,winner,all four prior nominees,original member issue T120,0,505
+2026,winner,all four prior nominees,original member issue T120,0,890
+2025,winner,three pure sport families,chronological T120,1,505
+2026,winner,three pure sport families,chronological T120,1,890
+2025,winner,three pure sport families,original member issue T120,0,505
+2026,winner,three pure sport families,original member issue T120,0,890
+2025,winner,two pure sport families,chronological T120,362,505
+2026,winner,two pure sport families,chronological T120,747,890
+2025,winner,two pure sport families,original member issue T120,0,505
+2026,winner,two pure sport families,original member issue T120,0,890
+2025,spread,all four prior nominees,chronological T120,0,391
+2026,spread,all four prior nominees,chronological T120,0,901
+2025,spread,all four prior nominees,original member issue T120,0,391
+2026,spread,all four prior nominees,original member issue T120,0,901
+2025,spread,three pure sport families,chronological T120,1,391
+2026,spread,three pure sport families,chronological T120,1,901
+2025,spread,three pure sport families,original member issue T120,0,391
+2026,spread,three pure sport families,original member issue T120,0,901
+2025,spread,two pure sport families,chronological T120,333,391
+2026,spread,two pure sport families,chronological T120,773,901
+2025,spread,two pure sport families,original member issue T120,0,391
+2026,spread,two pure sport families,original member issue T120,0,901
+2025,total,all four prior nominees,chronological T120,0,356
+2026,total,all four prior nominees,chronological T120,0,901
+2025,total,all four prior nominees,original member issue T120,0,356
+2026,total,all four prior nominees,original member issue T120,0,901
+2025,total,three pure sport families,chronological T120,1,356
+2026,total,three pure sport families,chronological T120,1,901
+2025,total,three pure sport families,original member issue T120,0,356
+2026,total,three pure sport families,original member issue T120,0,901
+2025,total,two pure sport families,chronological T120,313,356
+2026,total,two pure sport families,chronological T120,766,901
+2025,total,two pure sport families,original member issue T120,0,356
+2026,total,two pure sport families,original member issue T120,0,901

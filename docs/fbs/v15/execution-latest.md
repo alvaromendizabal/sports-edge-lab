@@ -1,3 +1,5 @@
+[V179 is qualified for the next owner launch](owner-runs/v179-qualified/README.md). Its cold run saved a checkpoint and its resumed run exited successfully. The production receipt below records V178.
+
 <!-- FBS_V178_EXECUTION -->
 # Latest verified FBS production run
 

@@ -1,7 +1,7 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-[Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
+[Launch qualified V179](owner-runs/v179-qualified/README.md) · [Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
 
 As of December 08, 09:33 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
@@ -43,6 +43,8 @@ The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Ka
 [NFL 203 correction tested on FBS](research/2026-12-08-nfl203-score-correction/README.md) · The eight-game team scoring forecast picked 470/901 spreads against 462/901 for its market-only calibration. On the same 901 totals, it fell five calls behind that comparison.
 
 [NBA weekly family election tested on FBS](research/2026-12-08-nba-weekly-family-election/README.md) · The weekly selector picked 677/890 winners, 433/901 spreads and 451/901 totals. The 2025-fixed choices scored 682, 440 and 451 on the same markets.
+
+[NBA continuous-family median tested on FBS](research/2026-12-08-nba-continuous-family-median/README.md) · Two published football families supplied timely inputs on 747 winners, 773 spreads and 766 totals. The four-family requirement had zero direct decisions. This separate supplement follows V179 qualification.
 
 **Pregame picks · Pacific dates**
 

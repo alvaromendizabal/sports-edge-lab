@@ -1,0 +1,37 @@
+market,policy,gate,panel,correct,kalshi_correct,graded,direct
+winner,all four prior nominees,chronological T120,observed,692,692,890,0
+winner,all four prior nominees,chronological T120,exact,620,620,816,0
+winner,all four prior nominees,original member issue T120,observed,692,692,890,0
+winner,all four prior nominees,original member issue T120,exact,620,620,816,0
+winner,three pure sport families,chronological T120,observed,691,692,890,1
+winner,three pure sport families,chronological T120,exact,619,620,816,1
+winner,three pure sport families,original member issue T120,observed,692,692,890,0
+winner,three pure sport families,original member issue T120,exact,620,620,816,0
+winner,two pure sport families,chronological T120,observed,615,692,890,747
+winner,two pure sport families,chronological T120,exact,543,620,816,724
+winner,two pure sport families,original member issue T120,observed,692,692,890,0
+winner,two pure sport families,original member issue T120,exact,620,620,816,0
+spread,all four prior nominees,chronological T120,observed,460,460,901,0
+spread,all four prior nominees,chronological T120,exact,331,331,658,0
+spread,all four prior nominees,original member issue T120,observed,460,460,901,0
+spread,all four prior nominees,original member issue T120,exact,331,331,658,0
+spread,three pure sport families,chronological T120,observed,460,460,901,1
+spread,three pure sport families,chronological T120,exact,331,331,658,1
+spread,three pure sport families,original member issue T120,observed,460,460,901,0
+spread,three pure sport families,original member issue T120,exact,331,331,658,0
+spread,two pure sport families,chronological T120,observed,439,460,901,773
+spread,two pure sport families,chronological T120,exact,316,331,658,572
+spread,two pure sport families,original member issue T120,observed,460,460,901,0
+spread,two pure sport families,original member issue T120,exact,331,331,658,0
+total,all four prior nominees,chronological T120,observed,447,447,901,0
+total,all four prior nominees,chronological T120,exact,300,300,606,0
+total,all four prior nominees,original member issue T120,observed,447,447,901,0
+total,all four prior nominees,original member issue T120,exact,300,300,606,0
+total,three pure sport families,chronological T120,observed,447,447,901,1
+total,three pure sport families,chronological T120,exact,300,300,606,1
+total,three pure sport families,original member issue T120,observed,447,447,901,0
+total,three pure sport families,original member issue T120,exact,300,300,606,0
+total,two pure sport families,chronological T120,observed,422,447,901,766
+total,two pure sport families,chronological T120,exact,282,300,606,534
+total,two pure sport families,original member issue T120,observed,447,447,901,0
+total,two pure sport families,original member issue T120,exact,300,300,606,0
