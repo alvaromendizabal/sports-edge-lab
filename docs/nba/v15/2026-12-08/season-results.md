@@ -16,6 +16,12 @@ The December 8, 11:58 a.m. Pacific edition contains 340 finals and 891 scheduled
 
 Both winning methods fit on prior settled weeks and used Kalshi during the first 43 games. The family-only version changed 17 Kalshi picks and won 13 of those disagreements. The full version changed 31 and won 20. They disagree on 16 games. The earlier basketball-only PyTorch model scored 234/340. Across 20,000 resamples of the 47 Pacific game dates, the descriptive 95% interval for the family-only lift was +0.32 to +4.72 percentage points. The full model’s interval was −0.65 to +6.10 points. Both intervals follow model selection on this season, and neither represents independently issued live picks. [Paired comparison](winner-paired-uncertainty.csv) **Predictive superiority remains unproven.** Earlier-season nominees scored 226, 162 and 195 across these same 340 games. The published pregame board has four settled, matched issues per market. Those picks scored 2/4, 2/4 and 1/4 against Kalshi’s 3/4, 4/4 and 3/4. [Full model definitions, ties and paired uncertainty](closest-matched/README.md)
 
+## Winner result under a different historical source rule
+
+A separately registered NBA score-distribution challenger reached **238/340 (70.00%)** on winners against Kalshi's **226/340 (66.47%)**. It made 152 direct decisions from scores recovered using time-stamped Kalshi settlements. On the other 188 games it used Kalshi's side. The direct decisions scored 100/152 against 88/152. The same rule scored 225/340 using official NBA score timestamps (262 direct decisions) and 219/340 using ESPN final-action timestamps (253 direct decisions). These retrospective results measure sensitivity to the historical inputs. The two corrections fitted on prior weeks remain the primary archive leaders at 235/340.
+
+[See both historical input rules and their matched decisions on the dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#performance?cohort=witness) · [Score projection audit on GitHub](../research/2026-12-08-fbs-return/projection-performance.md)
+
 ## Decisions that differed from Kalshi
 
 The representative family-only winner policy agreed with Kalshi on 323 games. In the other 17 games, it was right 13 times. On spreads it was right on 83 of 155 disagreements. On totals the representative tied leader was right on 34 of 59 disagreements. The baseline and model share the same outcome on all other picks. [All 231 disagreements with prices, dates and results](model-kalshi-disagreements.csv)
