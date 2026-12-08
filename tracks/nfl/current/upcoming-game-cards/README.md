@@ -4,6 +4,8 @@
 
 The 8:29:13 PM PT issue used 333 spread pairs and 247 total pairs across 15 verified future event responses. 26 picks have a freshly verified two-sided pair, and 14 winners have a separately timestamped team YES quote. Each card keeps the original quote and side-issue times.
 
+[Download the Week 13 validation and cards ZIP](https://github.com/alvaromendizabal/sports-edge-lab/raw/refs/heads/main/tracks/nfl/current/research/v15-release-a10a311fed60/NFL_V15_Week13_Validation_and_Cards.zip). The 50-file download includes every card image, validation counts, source code and quote clocks. SHA-256 `f89a99944c11f205c297ff7ca0c443b18f504208702c53928a42da17dda8a92d`.
+
 ## Validation on settled contracts
 
 | Market | Best observed | Matched Kalshi | Best certified | Matched Kalshi |
