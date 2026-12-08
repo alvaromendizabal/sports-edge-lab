@@ -9,6 +9,8 @@ Choose Men or Women, a week, and any game to see the score projection, reviewed 
 | Men | 6,089 | 2,014 | 344 | 83 / 47 / 61 | Dec 8 1:37:34 PM |
 | Women | 5,788 | 1,967 | 294 | 65 / 1 / 4 | Dec 8 1:37:34 PM |
 
+[Search feature names and model inputs on the public site](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/features.html)
+
 ## Five reviewed policies per market
 
 Each rank compares distinct predictions on the same game-level contracts. The season leaders were selected retrospectively using forecasts and market inputs available by their decision times.
