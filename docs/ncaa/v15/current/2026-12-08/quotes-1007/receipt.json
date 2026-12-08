@@ -1,0 +1,113 @@
+{
+  "provider": "The Odds API",
+  "bookmakers": "kalshi",
+  "requested_markets": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "cutoff_rule": "Latest available pregame quote; new sides strictly before tip.",
+  "source_board_commit": "16d447128f99d2ddef40d2011e0820e9b0689668",
+  "season": "2026-27",
+  "earliest_provider_request": "2026-12-08T18:06:49.154744Z",
+  "latest_provider_receipt": "2026-12-08T18:06:51.631008Z",
+  "request_count": 51,
+  "requests_from_cache": 0,
+  "credited_cost_on_51_receipts": 207,
+  "derived_snapshot_sha256": "ca52f7871380256291b7a06e185cc6ae837dc3cc8fdcb2a2957c596c78a5a1f8",
+  "divisions": {
+    "ncaam": {
+      "fixtures": 344,
+      "source_owner_edition": "20261208T180059242682Z",
+      "source_week_sha256": "6faa72e0fe37e95f1e983b7d541e73e05d0f797ff0f593e05f0acc149f940be6",
+      "edition_week_sha256": "b3676361693eddc1e45700bfd497999354eb2f3689f06d25ba8032ff293e4b7f",
+      "event_menus": 43,
+      "status": {
+        "upcoming": 344
+      },
+      "markets": {
+        "winner": {
+          "fresh": 36,
+          "missing": 257,
+          "retained": 51
+        },
+        "spread": {
+          "fresh": 29,
+          "missing": 314,
+          "retained": 1
+        },
+        "total": {
+          "fresh": 43,
+          "missing": 301
+        }
+      },
+      "issues": {
+        "winner": {
+          "new_decision_issue": 36
+        },
+        "spread": {
+          "new_decision_issue": 29
+        },
+        "total": {
+          "new_decision_issue": 43
+        }
+      },
+      "missing_market_reasons": {
+        "modeled winner price missing": 5,
+        "no verified opposing pair in the latest provider snapshot": 13,
+        "No event for this fixture in either current provider listing or Kalshi bulk response.": 833
+      }
+    },
+    "ncaaw": {
+      "fixtures": 294,
+      "source_owner_edition": "20261208T180024139294Z",
+      "source_week_sha256": "bbf34deb6501fe90c985270c463374202d252d4142d6d082d46f5ac477c42258",
+      "edition_week_sha256": "bb677266b7e67600c5ac0abddd911e3e5909b26188daa72416a3acec96668fc4",
+      "event_menus": 4,
+      "status": {
+        "completed": 2,
+        "in_progress": 2,
+        "upcoming": 290
+      },
+      "markets": {
+        "winner": {
+          "missing": 226,
+          "original_priced": 2,
+          "retained": 65,
+          "fresh": 1
+        },
+        "spread": {
+          "missing": 290,
+          "original_priced": 2,
+          "retained": 1,
+          "fresh": 1
+        },
+        "total": {
+          "missing": 287,
+          "original_priced": 2,
+          "retained": 1,
+          "fresh": 4
+        }
+      },
+      "issues": {
+        "winner": {
+          "new_decision_issue": 1
+        },
+        "spread": {
+          "new_decision_issue": 1
+        },
+        "total": {
+          "new_decision_issue": 4
+        }
+      },
+      "missing_market_reasons": {
+        "No event for this fixture in either current provider listing or Kalshi bulk response.": 776,
+        "modeled winner price missing": 3,
+        "no verified opposing pair in the latest provider snapshot": 3
+      }
+    }
+  },
+  "as_of_utc": "2026-12-08T18:07:28.338250Z"
+}
