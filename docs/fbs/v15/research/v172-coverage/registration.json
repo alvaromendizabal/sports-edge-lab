@@ -1,0 +1,8 @@
+{
+  "id": "FBS_V172_WINNER_COVERAGE_AND_FULL_SEASON_BOUNDS_R1",
+  "production_manifest": "80136227c5735c46492afb60a61249c637faa897494f272b4849ab1d4f54cf69",
+  "winner_recovery": "For each of the 27 earlier unpaired winner controls, scan the original FBS event using The Odds API bookmaker kalshi and h2h, backwards in five-minute increments over seven pre-cutoff days or through the first qualifying paired clock. Reuse verified signed responses. Search events by teams and contemporaneous schedule, including cases where a cached lookup lacks an ID. No forecasts or scores enter pair selection. Rank only genuine complementary observations. Record exact-native and observed provider cohorts separately. Deduplicate any newly paired games against the older ledger.",
+  "exact_full_season_bounds": "Freeze the published 2026 V171 portfolio decisions on the signed 658 spread / 606 total contracts. Bound fixed-policy full-season correct counts by allowing every one of the 243 or 295 open fixtures to be correct. Reconstruct every possible exact-cutoff contract under prior signed bounds where available. Test whether the highest certified total policy at 336/606 already has a forced miss on every eligible contract of at least one open fixture. Only tighten its upper bound if every feasible outcome and every feasible policy/control choice agree that it missed. Unverifiable decisions are treated as potentially correct. Record policy dependence on earlier-market coverage. These are bounds for frozen calls, not extrapolated accuracy. Preserve original V156–V158 evidence.",
+  "exposure": "V171 held scores and the previously published leaders were known before this proof. No new base fits or production promotion.",
+  "source_time": "2026-12-08T05:35:00Z"
+}
