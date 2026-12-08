@@ -1,0 +1,23 @@
+# NBA V15
+
+[Latest pregame board with quote and issue times](owner-runs/current-board.md) · [Last verified production run and season ledger](owner-runs/README.md) · [December 7 validation, picks and launch instructions](2026-12-07/README.md)
+
+## December 7–14 Pacific
+
+The eight-day schedule contains **45 games and 135 winner, spread and total slots**. The 9:40 p.m. December 7 edition has six fresh selections, 18 earlier published selections, 12 frozen pregame originals from completed games, and 99 specific missing inputs. [All games, clocks and missing inputs](2026-12-07/full-eight-day-slate.csv) · [9:40 p.m. edition](2026-12-07/pregame-history/0540z-odds-api/README.md)
+
+## Completed 2026–27 games
+
+All **340 NBA finals** appear in the season ledger. The subscription archive has observed spread and total selections for all 340. At exact T−15, 338 games have two-sided prices for a matched winner, spread and total comparison. The source archive proves the market-wide best line for 259 spreads and 126 totals. [Matched scorecard](2026-12-07/owner-scorecard.md) · [Fixture-by-fixture coverage](2026-12-07/validation-0417/completed-fixtures.csv) · [Earlier subscription prices and clocks](2026-12-07/validation-0417/subscription-coverage.csv) · [Missing native prices](2026-12-07/validation-0417/missing-native-quotes.csv.gz)
+
+The historical choice used the earlier season. The current-season high used the 2026–27 results to compare recipes. Accuracy below is correct picks divided by graded contracts on identical games.
+
+| Exact market | Earlier-season choice | Kalshi | Current-season high |
+|---|---:|---:|---:|
+| Winner | 225/338 | 225/338 | 233/338 |
+| Spread · proven best line | 147/259 | 148/259 | 153/259 |
+| Spread · best observed line | 161/338 | 184/338 | 195/338 |
+| Total · proven best line | 64/126 | 72/126 | 74/126 |
+| Total · best observed line | 193/338 | 193/338 | 202/338 |
+
+[Historical feature and ensemble validation](2026-12-07/validation-0417/market-receivers.md) · [New NBA tests of weekly weights, calibration and paired playoff scores](2026-12-07/weekly-experts-0530/README.md) · [Grades of original public pregame picks](2026-12-07/validation-0417/original-pregame.md)
