@@ -1,0 +1,12 @@
+game_id,away,home,cutoff_utc,latest_positive_trade_bar_utc,signed_original_head_votes,heads_checked,ungated_team_calls,ungated_team_correct,identical_original_ticker_count,team_payoff_equivalent_complement_count,unconditional_original_directions,unconditional_original_correct,trade_control_correct
+401856658,Tennessee State,Georgia,2026-09-05T18:45:00+00:00,2026-09-05T18:00:00+00:00,0,12,8,8,8,0,2,2,1
+401856668,Missouri State,Texas A&M,2026-09-05T22:45:00+00:00,2026-09-05T22:00:00+00:00,0,12,8,8,8,0,2,2,1
+401856789,Grambling,TCU,2026-09-12T23:45:00+00:00,2026-09-12T23:00:00+00:00,0,12,8,8,8,0,2,2,1
+401856803,Murray State,Oklahoma State,2026-09-19T22:45:00+00:00,2026-09-19T22:00:00+00:00,0,12,8,8,8,0,2,2,1
+401858220,Norfolk State,Virginia,2026-09-11T22:45:00+00:00,2026-09-11T22:45:00+00:00,0,12,8,8,8,0,2,2,1
+401858237,Central Arkansas,Florida State,2026-09-26T18:45:00+00:00,2026-09-26T18:00:00+00:00,0,12,8,8,8,0,2,2,1
+401858432,Ball State,Ohio State,2026-09-05T16:15:00+00:00,2026-09-05T15:00:00+00:00,0,12,8,8,8,0,2,2,1
+401858454,Kent State,Ohio State,2026-09-19T15:45:00+00:00,2026-09-19T15:00:00+00:00,0,12,8,8,8,0,2,2,1
+401858455,Portland State,Oregon,2026-09-19T02:15:00+00:00,2026-09-19T01:00:00+00:00,0,12,8,8,8,0,2,2,1
+401858456,Buffalo,Penn State,2026-09-19T15:45:00+00:00,2026-09-19T15:00:00+00:00,0,12,8,8,8,0,2,2,1
+401862777,Delaware State,South Florida,2026-09-19T22:45:00+00:00,2026-09-19T20:00:00+00:00,0,12,8,8,8,0,2,2,1

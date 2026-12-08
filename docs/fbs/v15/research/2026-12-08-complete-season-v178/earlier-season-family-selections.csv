@@ -1,0 +1,44 @@
+market,family,selected_2025_policy,earlier_source_correct,earlier_source_graded,earlier_priced_model_correct,earlier_priced_kalshi_correct,earlier_priced_graded,held_2026_model_correct,held_2026_kalshi_correct,held_2026_graded,held_2026_direct,held_common_fallback,selection_basis
+winner,football feature and scoring policies / established,joint_margin_d9eb3e276103,469,606,376,371,505,679,692,890,880,10,ranked using original earlier-season results and protected tie rule
+winner,team scoring and graph transfers / established,v160_past42day_pool,464,606,373,371,505,683,692,890,874,16,ranked using original earlier-season results and protected tie rule
+winner,NFL and basketball disagreement gates / established,registered close-band switch,460,606,368,371,505,659,692,890,890,0,ranked using original earlier-season results and protected tie rule
+winner,held-week calibrated models and feature removals / established,native_calibration,468,606,376,371,505,693,692,890,890,0,ranked using original earlier-season results and protected tie rule
+winner,registered score distribution transport / established,stack_local160_disagreement_gate,465,606,373,371,505,673,692,890,890,0,ranked using original earlier-season results and protected tie rule
+winner,postseason football transfers / established,bowl4_market_equal,454,606,362,371,505,660,692,890,592,298,ranked using original earlier-season results and protected tie rule
+winner,six archive ensembles / established,accuracy_select_vote,472,606,380,371,505,677,692,890,890,0,ranked using original earlier-season results and protected tie rule
+winner,NBA full earlier-season single choice,football / joint_margin_d9eb3e276103,469,606,376,371,505,679,692,890,880,10,ranked using original earlier-season results and protected tie rule
+spread,"1,485 repriced signed-margin policies","s157:3,0,1:6:3:disagree_gross",229,391,229,198,391,465,460,901,901,0,ranked using original earlier-season results and protected tie rule
+spread,football feature and scoring policies / certified,joint_margin_14f9034d5b83,134,237,134,125,237,447,460,901,648,253,ranked using original earlier-season results and protected tie rule
+spread,football feature and scoring policies / observed,joint_margin_14f9034d5b83,221,391,221,198,391,449,460,901,887,14,ranked using original earlier-season results and protected tie rule
+spread,team scoring and graph transfers / certified,ridge2020_local160,126,237,126,125,237,448,460,901,658,243,ranked using original earlier-season results and protected tie rule
+spread,team scoring and graph transfers / observed,v160_team8_half_ask,211,391,211,198,391,445,460,901,863,38,ranked using original earlier-season results and protected tie rule
+spread,NFL and basketball disagreement gates / certified,registered close-band switch,128,237,128,125,237,438,460,901,658,243,ranked using original earlier-season results and protected tie rule
+spread,NFL and basketball disagreement gates / observed,registered close-band switch,210,391,210,198,391,445,460,901,897,4,ranked using original earlier-season results and protected tie rule
+spread,native-neighbor transfers / certified,secondary_neighbors_only,123,237,123,125,237,451,460,901,633,268,ranked using original earlier-season results and protected tie rule
+spread,native-neighbor transfers / observed,secondary_neighbors_only,197,391,197,198,391,463,460,901,839,62,ranked using original earlier-season results and protected tie rule
+spread,held-week calibrated models and feature removals / certified,sport_calibration,126,237,126,125,237,445,460,901,658,243,ranked using original earlier-season results and protected tie rule
+spread,held-week calibrated models and feature removals / observed,sport_calibration,209,391,209,198,391,445,460,901,897,4,ranked using original earlier-season results and protected tie rule
+spread,registered score distribution transport / certified,equal_global,129,237,129,125,237,451,460,901,658,243,ranked using original earlier-season results and protected tie rule
+spread,registered score distribution transport / observed,equal_global,207,391,207,198,391,456,460,901,897,4,ranked using original earlier-season results and protected tie rule
+spread,postseason football transfers / certified,bowl4_points,128,237,128,125,237,443,460,901,455,446,ranked using original earlier-season results and protected tie rule
+spread,postseason football transfers / observed,bowl4_on_postseason,208,391,208,198,391,448,460,901,0,901,ranked using original earlier-season results and protected tie rule
+spread,six archive ensembles / certified,agreement,126,237,126,125,237,448,460,901,323,578,ranked using original earlier-season results and protected tie rule
+spread,six archive ensembles / observed,agreement,203,391,203,198,391,448,460,901,431,470,ranked using original earlier-season results and protected tie rule
+spread,NBA full earlier-season single choice,football / joint_margin_14f9034d5b83,221,391,221,198,391,449,460,901,887,14,ranked using original earlier-season results and protected tie rule
+total,football feature and scoring policies / certified,trees2020_point,122,215,122,120,215,449,447,901,606,295,ranked using original earlier-season results and protected tie rule
+total,football feature and scoring policies / observed,score_native_blend_25,202,356,202,199,356,427,447,901,892,9,ranked using original earlier-season results and protected tie rule
+total,team scoring and graph transfers / certified,shorter_gross_ask_payout,120,215,120,120,215,443,447,901,606,295,ranked using original earlier-season results and protected tie rule
+total,team scoring and graph transfers / observed,shorter_gross_ask_payout,199,356,199,199,356,449,447,901,892,9,ranked using original earlier-season results and protected tie rule
+total,NFL and basketball disagreement gates / certified,registered close-band switch,121,215,121,120,215,426,447,901,606,295,ranked using original earlier-season results and protected tie rule
+total,NFL and basketball disagreement gates / observed,registered close-band switch,203,356,203,199,356,431,447,901,892,9,ranked using original earlier-season results and protected tie rule
+total,native-neighbor transfers / certified,primary_half_native,117,215,117,120,215,447,447,901,545,356,ranked using original earlier-season results and protected tie rule
+total,native-neighbor transfers / observed,primary_half_native,196,356,196,199,356,452,447,901,752,149,ranked using original earlier-season results and protected tie rule
+total,held-week calibrated models and feature removals / certified,adjacent_increment,121,215,121,120,215,446,447,901,606,295,ranked using original earlier-season results and protected tie rule
+total,held-week calibrated models and feature removals / observed,sport_native,193,356,193,199,356,441,447,901,892,9,ranked using original earlier-season results and protected tie rule
+total,registered score distribution transport / certified,stack_local160_disagreement_gate,120,215,120,120,215,436,447,901,606,295,ranked using original earlier-season results and protected tie rule
+total,registered score distribution transport / observed,stack_local160_market_half,200,356,200,199,356,435,447,901,892,9,ranked using original earlier-season results and protected tie rule
+total,postseason football transfers / certified,bowl4_agreement,116,215,116,120,215,433,447,901,267,634,ranked using original earlier-season results and protected tie rule
+total,postseason football transfers / observed,bowl4_market_equal,196,356,196,199,356,428,447,901,621,280,ranked using original earlier-season results and protected tie rule
+total,six archive ensembles / certified,agreement,119,215,119,120,215,427,447,901,399,502,ranked using original earlier-season results and protected tie rule
+total,six archive ensembles / observed,agreement,201,356,201,199,356,427,447,901,556,345,ranked using original earlier-season results and protected tie rule
+total,NBA full earlier-season single choice,football / score_native_blend_25,202,356,202,199,356,427,447,901,892,9,ranked using original earlier-season results and protected tie rule

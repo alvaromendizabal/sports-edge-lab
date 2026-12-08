@@ -1,0 +1,28 @@
+{
+  "absent_source_market_contrasts": 15,
+  "base_refits": 0,
+  "comparisons_by_market": {
+    "spread": {
+      "better": 5,
+      "equal": 0,
+      "scored": 15,
+      "worse": 10
+    },
+    "total": {
+      "better": 0,
+      "equal": 0,
+      "scored": 0,
+      "worse": 0
+    },
+    "winner": {
+      "better": 3,
+      "equal": 0,
+      "scored": 15,
+      "worse": 12
+    }
+  },
+  "contrasts": 30,
+  "original_arm_scorecards_reproduced": 36,
+  "original_issues": 0,
+  "previous_method_cells_reconciled": 18
+}

@@ -1,0 +1,23 @@
+{
+  "base_refits": 0,
+  "contrasts": 90,
+  "markets": {
+    "spread": {
+      "better": 15,
+      "tied": 1,
+      "worse": 14
+    },
+    "total": {
+      "better": 16,
+      "tied": 0,
+      "worse": 14
+    },
+    "winner": {
+      "better": 12,
+      "tied": 1,
+      "worse": 17
+    }
+  },
+  "original_arm_scorecards_reproduced": 108,
+  "original_issues": 0
+}

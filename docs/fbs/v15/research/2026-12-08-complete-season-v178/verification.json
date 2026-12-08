@@ -1,0 +1,33 @@
+{
+  "all_scorecards": 288,
+  "base_forecast_refits": 0,
+  "comparative_proven_best": null,
+  "final_week_inversion_checks": {
+    "spread": 40,
+    "total": 40,
+    "winner": 40
+  },
+  "new_candidates": 4,
+  "new_primary_votes": 10768,
+  "new_scorecards": 36,
+  "original_inputs_sha256": {
+    "settlements.jsonl": "a70b0b063c367798ed796ff16e5124baa13eeaebd42b249bc19743a4336f631d",
+    "targets.jsonl": "c917b598c5cddeeda6af8a028c6d906ed1eaa3a9cfadc9165fefd38523f16f66"
+  },
+  "prior": {
+    "spread": 391,
+    "total": 356,
+    "winner": 505
+  },
+  "prior_calibration_fits": 3,
+  "prospective_graded": 0,
+  "registration_id": "FBS_V178_NCAA193_194_RESTRICTED_PRESEASON_R1",
+  "season_inputs_sha256": {
+    "187-prior.csv": "8c5a2865f056bb0b7bdf327a3040560014c554d0bbd2bf0e63d3d93bb657c4e5",
+    "187-scorecards.csv": "2e28853f2cb83f0ac2ffaa361e185cb93e72e5fb63e1809be4ad6008db12fb75",
+    "fixture-prices.csv": "cc9c58b607c8b16a2b6f4cd23f1ae934768fe0d3d7883c314e4076f068d50684",
+    "private-187-decisions.csv.gz": "0a56792992d20b4eea16af3766599fcfcc108896a7f161e5708fc93ddcd2c0bf"
+  },
+  "source_component_votes_recounted": 75376,
+  "source_scorecards_reproduced": 252
+}

@@ -1,0 +1,27 @@
+market,model,correct,graded,kalshi_correct,model_only,kalshi_only,net_accuracy_points,resampled_pacific_weeks,paired_week_bootstrap_95_low_points,paired_week_bootstrap_95_high_points,paired_exact_unadjusted_p,prospective_graded
+winner,prior-only offset intercept,692,890,692,13,13,0.0,15,-1.014,0.943,1.0,0
+winner,prior-only fixed residual,691,890,692,8,9,-0.1124,15,-1.544,1.233,1.0,0
+winner,weekly residual stack and intercept,688,890,692,3,7,-0.4494,15,-1.537,0.501,0.34375,0
+winner,weekly market and residual grid,690,890,692,3,5,-0.2247,15,-1.208,0.647,0.726562,0
+spread,prior-only offset intercept,462,901,460,146,144,0.222,15,-4.178,4.369,0.953187,0
+spread,prior-only fixed residual,447,901,460,185,198,-1.4428,15,-5.556,2.817,0.539818,0
+spread,weekly residual stack and intercept,446,901,460,112,126,-1.5538,15,-4.245,0.983,0.399465,0
+spread,weekly market and residual grid,462,901,460,96,94,0.222,15,-2.847,3.144,0.942191,0
+total,prior-only offset intercept,461,901,447,190,176,1.5538,15,-2.671,5.963,0.496861,0
+total,prior-only fixed residual,462,901,447,84,69,1.6648,15,-1.017,4.271,0.257634,0
+total,weekly residual stack and intercept,449,901,447,170,168,0.222,15,-3.661,4.32,0.956633,0
+total,weekly market and residual grid,454,901,447,165,158,0.7769,15,-3.002,4.607,0.738552,0
+spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,488,901,460,166,138,3.1077,15,-1.048,6.8,0.121346,0
+total,team_h84_s8_m2,480,901,447,187,154,3.6626,15,-0.949,8.944,0.082963,0
+winner,archive_confirm__joint_margin_b3b59c676851,695,890,692,5,2,0.3371,15,-0.363,0.892,0.453125,0
+winner,archive_confirm__trees2020_global,695,890,692,5,2,0.3371,15,-0.363,0.892,0.453125,0
+winner,archive_confirm__trees2020_local160,695,890,692,5,2,0.3371,15,-0.363,0.892,0.453125,0
+winner,archive_confirm__trees2020_point,695,890,692,5,2,0.3371,15,-0.363,0.892,0.453125,0
+winner,archive_confirm__v153_qual_mask_joint148_football_extra_trees_since_2020_original,695,890,692,5,2,0.3371,15,-0.363,0.892,0.453125,0
+winner,archive_confirm__v153_qual_ridge_margin_2020_controls_graph_common_opponents,695,890,692,5,2,0.3371,15,-0.236,0.85,0.453125,0
+winner,archive_confirm__v153_qual_ridge_margin_2020_controls_graph_without_venue_flag,695,890,692,5,2,0.3371,15,-0.236,0.85,0.453125,0
+winner,conf_0525_curve__trees2020_local160,695,890,692,9,6,0.3371,15,-0.502,1.276,0.607239,0
+winner,conf_0525_curve__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,695,890,692,11,8,0.3371,15,-0.521,1.345,0.647606,0
+winner,conf_0525_kalshi__trees2020_local160,695,890,692,9,6,0.3371,15,-0.502,1.276,0.607239,0
+winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,695,890,692,11,8,0.3371,15,-0.521,1.345,0.647606,0
+winner,forecast-only preseason stack,695,890,692,13,10,0.3371,15,-0.592,1.324,0.677639,0

@@ -1,5 +1,7 @@
 # FBS 2026 held-game validation
 
+[Launch V178](../owner-runs/v178-qualified/README.md) · [All-season winner comparison and model audit](../research/2026-12-08-complete-season-v178/README.md) · [Every signed model leader](../research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Latest pregame picks](../forward/week.md)
+
 <!-- FBS_ACTIVE_COMPARISON -->
 **Latest two-sided prices at or before T−15**
 

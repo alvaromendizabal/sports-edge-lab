@@ -1,0 +1,45 @@
+model,model_role,reference,correct,graded,kalshi_correct,both_correct,model_only,kalshi_only,both_wrong,independently_issued
+native_calibration,unconditional archived team direction,uniform last trade,704,901,703,692,12,11,186,0
+native_calibration,unconditional archived team direction,"two-sided first, then 11 last trades",704,901,703,692,12,11,186,0
+ridge2020/half_book_margin/192,unconditional archived team direction,uniform last trade,704,901,703,689,15,14,183,0
+ridge2020/half_book_margin/192,unconditional archived team direction,"two-sided first, then 11 last trades",704,901,703,689,15,14,183,0
+joint_margin_b3b59c676851,ungated archived football component,uniform last trade,675,901,703,635,40,68,158,0
+joint_margin_b3b59c676851,ungated archived football component,"two-sided first, then 11 last trades",675,901,703,635,40,68,158,0
+trees2020_global,ungated archived football component,uniform last trade,672,901,703,632,40,71,158,0
+trees2020_global,ungated archived football component,"two-sided first, then 11 last trades",672,901,703,632,40,71,158,0
+trees2020_local160,ungated archived football component,uniform last trade,678,901,703,639,39,64,159,0
+trees2020_local160,ungated archived football component,"two-sided first, then 11 last trades",678,901,703,639,39,64,159,0
+trees2020_point,ungated archived football component,uniform last trade,675,901,703,635,40,68,158,0
+trees2020_point,ungated archived football component,"two-sided first, then 11 last trades",675,901,703,635,40,68,158,0
+v153_qual_mask_joint148_football_extra_trees_since_2020_original,ungated archived football component,uniform last trade,675,901,703,635,40,68,158,0
+v153_qual_mask_joint148_football_extra_trees_since_2020_original,ungated archived football component,"two-sided first, then 11 last trades",675,901,703,635,40,68,158,0
+v153_qual_mask_joint148_football_ridge_since_2020_mask_form,ungated archived football component,uniform last trade,653,901,703,606,47,97,151,0
+v153_qual_mask_joint148_football_ridge_since_2020_mask_form,ungated archived football component,"two-sided first, then 11 last trades",653,901,703,606,47,97,151,0
+v153_qual_ridge_margin_2020_controls_graph_common_opponents,ungated archived football component,uniform last trade,665,901,703,625,40,78,158,0
+v153_qual_ridge_margin_2020_controls_graph_common_opponents,ungated archived football component,"two-sided first, then 11 last trades",665,901,703,625,40,78,158,0
+v153_qual_ridge_margin_2020_controls_graph_without_venue_flag,ungated archived football component,uniform last trade,668,901,703,628,40,75,158,0
+v153_qual_ridge_margin_2020_controls_graph_without_venue_flag,ungated archived football component,"two-sided first, then 11 last trades",668,901,703,628,40,75,158,0
+archive_confirm__joint_margin_b3b59c676851,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,690,5,2,193,0
+archive_confirm__joint_margin_b3b59c676851,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,690,5,2,193,0
+archive_confirm__trees2020_global,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,690,5,2,193,0
+archive_confirm__trees2020_global,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,690,5,2,193,0
+archive_confirm__trees2020_local160,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,690,5,2,193,0
+archive_confirm__trees2020_local160,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,690,5,2,193,0
+archive_confirm__trees2020_point,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,690,5,2,193,0
+archive_confirm__trees2020_point,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,690,5,2,193,0
+archive_confirm__v153_qual_mask_joint148_football_extra_trees_since_2020_original,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,690,5,2,193,0
+archive_confirm__v153_qual_mask_joint148_football_extra_trees_since_2020_original,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,690,5,2,193,0
+archive_confirm__v153_qual_ridge_margin_2020_controls_graph_common_opponents,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,690,5,2,193,0
+archive_confirm__v153_qual_ridge_margin_2020_controls_graph_common_opponents,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,690,5,2,193,0
+archive_confirm__v153_qual_ridge_margin_2020_controls_graph_without_venue_flag,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,690,5,2,193,0
+archive_confirm__v153_qual_ridge_margin_2020_controls_graph_without_venue_flag,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,690,5,2,193,0
+conf_0525_curve__trees2020_local160,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,686,9,6,189,0
+conf_0525_curve__trees2020_local160,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,686,9,6,189,0
+conf_0525_curve__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,684,11,8,187,0
+conf_0525_curve__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,684,11,8,187,0
+conf_0525_kalshi__trees2020_local160,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,686,9,6,189,0
+conf_0525_kalshi__trees2020_local160,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,686,9,6,189,0
+conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,684,11,8,187,0
+conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,684,11,8,187,0
+forecast-only preseason stack,conditional two-sided policy; restricted to originally feasible panel,uniform last trade,695,890,692,682,13,10,185,0
+forecast-only preseason stack,conditional two-sided policy; restricted to originally feasible panel,"two-sided first, then 11 last trades",695,890,692,682,13,10,185,0

@@ -1,0 +1,19 @@
+market,policy,FBS_model_correct,FBS_matching_Kalshi_correct,graded,source
+winner,original forecast,659,692,890,prior signed FBS #187 comparison
+winner,forecast-only preseason stack,695,692,890,prior signed FBS #187 comparison
+winner,residual-only preseason stack,687,692,890,prior signed FBS #187 comparison
+winner,full preseason stack,687,692,890,prior signed FBS #187 comparison
+winner,weekly residual stack and intercept,688,692,890,new FBS #193–194 vote recount
+winner,weekly market and residual grid,690,692,890,new FBS #193–194 vote recount
+spread,original forecast,448,460,901,prior signed FBS #187 comparison
+spread,forecast-only preseason stack,452,460,901,prior signed FBS #187 comparison
+spread,residual-only preseason stack,468,460,901,prior signed FBS #187 comparison
+spread,full preseason stack,487,460,901,prior signed FBS #187 comparison
+spread,weekly residual stack and intercept,446,460,901,new FBS #193–194 vote recount
+spread,weekly market and residual grid,462,460,901,new FBS #193–194 vote recount
+total,original forecast,427,447,901,prior signed FBS #187 comparison
+total,forecast-only preseason stack,453,447,901,prior signed FBS #187 comparison
+total,residual-only preseason stack,449,447,901,prior signed FBS #187 comparison
+total,full preseason stack,454,447,901,prior signed FBS #187 comparison
+total,weekly residual stack and intercept,449,447,901,new FBS #193–194 vote recount
+total,weekly market and residual grid,454,447,901,new FBS #193–194 vote recount

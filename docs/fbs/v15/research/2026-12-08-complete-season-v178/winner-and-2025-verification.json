@@ -1,0 +1,82 @@
+{
+  "all_census": 901,
+  "component_direct": 7198,
+  "component_registered_price_fallback": 10,
+  "forecast_offset_team_stack_gap_count": 11,
+  "forward_receipt_intersections": {
+    "V15_FORWARD.json": {
+      "completed_census_intersection": 0,
+      "fixture_ids": 1,
+      "trade_only_intersection": 0
+    },
+    "V160_FORWARD_ISSUES.json": {
+      "completed_census_intersection": 0,
+      "fixture_ids": 1,
+      "trade_only_intersection": 0
+    },
+    "V165_PRIOR_PUBLIC_ISSUES.csv": {
+      "completed_census_intersection": 0,
+      "fixture_ids": 48,
+      "trade_only_intersection": 0
+    },
+    "V168_FORWARD_PAIRS.json": {
+      "completed_census_intersection": 0,
+      "fixture_ids": 41,
+      "trade_only_intersection": 0
+    },
+    "forward-receipt.json": {
+      "completed_census_intersection": 0,
+      "fixture_ids": 1,
+      "trade_only_intersection": 0
+    }
+  },
+  "historical_inputs_at_or_before_cutoff": 7208,
+  "independently_issued_full_season_heads": 0,
+  "missing_head_by_game_slots": 132,
+  "original_fitted_heads": 0,
+  "original_raw_team_component_models": 8,
+  "paired": 890,
+  "raw_team_votes": 7208,
+  "retrospective_conditional_heads": 12,
+  "signed_winner_matrix_indexes": {
+    "v171-archive-votes.zip / latest available including cached native": {
+      "graded": 874,
+      "trade_only_intersection": 0
+    },
+    "v171-archive-votes.zip / native certified or established": {
+      "graded": 780,
+      "trade_only_intersection": 0
+    },
+    "v171-archive-votes.zip / provider observed": {
+      "graded": 765,
+      "trade_only_intersection": 0
+    },
+    "v173-nfl-all-decisions.zip / latest available including cached native": {
+      "graded": 874,
+      "trade_only_intersection": 0
+    },
+    "v173-nfl-all-decisions.zip / native certified or established": {
+      "graded": 780,
+      "trade_only_intersection": 0
+    },
+    "v173-nfl-all-decisions.zip / provider observed": {
+      "graded": 765,
+      "trade_only_intersection": 0
+    },
+    "v173-winner-extension-decisions.zip / native expanded exact winner": {
+      "graded": 816,
+      "trade_only_intersection": 0
+    }
+  },
+  "source_sha256": {
+    "fbs-v177-science/output/locked-all-season-winner-votes.csv": "8a56eb402cf2586d159674f5cbd29d2452e2f160730184249df6bd3b25fae353",
+    "fbs-v177-science/survivors/all-leading-game-decisions.csv.gz": "871ed99dd805aaec069d2ffd0390c9128556c24bd0bb2073da374adaac422250",
+    "fbs-v177-science/survivors/canonical-leaders.csv": "42b111cea3bc01fb66da50888a3201eecf806340247b50ec78463de26c02cceb",
+    "owner-v177/latest-private.zip": "5ae3ddc29705a767637b2b87efa108f392232ea69b4aecd4407c11613540a113",
+    "root-v177/trade-only-winners.csv": "212651a0e18656e33891cc92b8d11e7ff5bff3d1a8980db994923a7a024cf939"
+  },
+  "trade_only": 11,
+  "trade_only_component_votes": 88,
+  "underlying_directions_on_payoff_equivalent_complement": 296,
+  "verified_independent_settlements": 7208
+}

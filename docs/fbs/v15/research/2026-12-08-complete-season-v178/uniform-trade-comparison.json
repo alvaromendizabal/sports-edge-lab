@@ -1,0 +1,14 @@
+{
+  "all_reference_correct": 703,
+  "conditional_heads": 12,
+  "conditional_policy_new_missing_imputations": 0,
+  "coverage": 901,
+  "different_reference_team": 0,
+  "differing_mixed_only_correct": 0,
+  "differing_trade_only_correct": 0,
+  "equal_reference_team": 901,
+  "half_dollar_no_tiebreak_correct": 5,
+  "half_dollar_trade_no_tiebreak": 6,
+  "uniform_data_interpretation": "last executed price during last retained positive-volume bar; period end at or before model cutoff; no executable spread or guaranteed simultaneous offer",
+  "uniform_reference_source_sha256": "7aae50bf13d1f0f4758f907f484c5cd314455cdc7c081b9e74b1742b2f10a19d"
+}
