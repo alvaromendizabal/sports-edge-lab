@@ -1,0 +1,9 @@
+{
+  "all_frozen_and_exposed_cards_recounted": true,
+  "certified_common": 114,
+  "comparison": "Independent archived NBA native target/settlement ledgers, direct binary grading from official points, independent fixture-set and count reconstruction",
+  "native_settlement_archive_sha256": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+  "native_target_archive_sha256": "4cade5a749fda0da8fdd88229b0c26db322b0de455e4071f3b7cfe67f1111f74",
+  "native_targets": 1700,
+  "observed_common": 338
+}

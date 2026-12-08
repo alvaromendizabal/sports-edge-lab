@@ -1,0 +1,38 @@
+league,market,evidence,source,policy,correct,graded,kalshi_correct,direct,fallback,model_only,kalshi_only
+ncaam,spread,certified,NFL and FBS receiving policies,confidence / best_reviewed__curve/0.55/7c56f436d539a4793e4719f7aba7a7c31a666718d2fcd89d64b9a3f2736b085b,113,198,100,165,33,23,10
+ncaam,spread,observed,NCAA archived opinions and NFL alternate-line transfer,agree_with_score5_else_market__else_half_curve,693,1189,671,959,230,68,46
+ncaam,spread,provider_observed,Provider policies,issued_else_market,632,1128,620,151,977,36,24
+ncaam,spread,provider_observed,Provider policies,frozen_residual_else_market,632,1128,620,148,980,36,24
+ncaam,total,certified,Native policies,earlier_date_score_shrink5,108,189,99,189,0,49,40
+ncaam,total,certified,Native policies,earlier_date_score_shrink10,108,189,99,189,0,50,41
+ncaam,total,certified,Native policies,score5_else_market,108,189,99,189,0,49,40
+ncaam,total,observed,NFL and FBS receiving policies,confidence / best_reviewed__market/0.505/6c8a36e68df2abbef9ac296bede158f6ef8ede54eb45aa17e63b25218cbccd63,688,1206,680,16,1190,8,0
+ncaam,total,provider_observed,Nearest-strike and score-tail validation,archived_vote_else_half_neighbors,722,1359,710,1359,0,61,49
+ncaam,total,provider_observed,Nearest-strike and score-tail validation,half_neighbors,722,1359,710,1359,0,61,49
+ncaam,winner,provider_observed,Signed forecast archive,frontier_7e966dcc62899e3eb61e33ad,932,1251,924,76,1175,10,2
+ncaam,winner,provider_observed,NFL and FBS receiving policies,confidence / best_reviewed__market/0.8/b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea,932,1251,924,61,1190,10,2
+ncaam,winner,verified,December 8 NFL Monday receiver,winner preset 1,592,818,586,206,612,11,5
+ncaam,winner,verified,December 8 NFL Monday receiver,winner preset 19,592,818,586,206,612,11,5
+ncaaw,spread,certified,Nearest-strike and score-tail validation,archived_vote_else_half_neighbors,61,102,55,61,41,12,6
+ncaaw,spread,certified,Nearest-strike and score-tail validation,neighbors_only,61,102,55,27,75,8,2
+ncaaw,spread,observed,NFL and FBS receiving policies,confidence / best_reviewed__market/0.55/50493d3d45e76b5d974b529815f627e63fce294f5ddddb6e054adb9a2e6551b4,251,374,248,24,350,8,5
+ncaaw,spread,provider_observed,Signed forecast archive,frontier_be02abd0dc0a0d2da88a0f19,93,153,90,16,137,5,2
+ncaaw,spread,provider_observed,Signed forecast archive,frontier_4f5f7869229cc68a0a3fecc5__integer_residual,93,153,90,16,137,5,2
+ncaaw,spread,provider_observed,Signed forecast archive,frontier_4f5f7869229cc68a0a3fecc5,93,153,90,16,137,5,2
+ncaaw,spread,provider_observed,NFL and FBS receiving policies,confidence / best_reviewed__market/0.55/1d8191a5b2c8941857cc1ba2b05e085d23f591a862592e64d30b1d0178b5478f,93,153,90,16,137,5,2
+ncaaw,total,certified,NFL and FBS receiving policies,team / best_reviewed__0/2/1,44,71,40,41,30,13,9
+ncaaw,total,certified,NFL and FBS receiving policies,team / 0/2/1,44,71,40,41,30,13,9
+ncaaw,total,certified,NFL and FBS receiving policies,team / 0/2/2,44,71,40,41,30,13,9
+ncaaw,total,certified,NFL and FBS receiving policies,confidence / best_reviewed__stack16/0.6/35cfc8e936681d97fba3341a6455cb0ba0cd9a3a1212cc58bd936126712740c8,44,71,40,39,32,4,0
+ncaaw,total,certified,December 8 NFL Monday receiver,fixed native line residual,44,71,40,46,25,10,6
+ncaaw,total,observed,Signed forecast archive,frontier_be02abd0dc0a0d2da88a0f19,259,377,254,68,309,7,2
+ncaaw,total,observed,Signed forecast archive,frontier_be02abd0dc0a0d2da88a0f19,259,377,254,68,309,7,2
+ncaaw,total,observed,Signed forecast archive,frontier_be02abd0dc0a0d2da88a0f19__integer_residual,259,377,254,68,309,7,2
+ncaaw,total,observed,Native policies,issued_else_market,259,377,254,134,243,12,7
+ncaaw,total,observed,Transfer panel,earlier_disagreement_route,259,377,254,299,78,12,7
+ncaaw,total,observed,NFL and FBS receiving policies,confidence / best_reviewed__market/0.6/085ea4b70dc493ddea03a1fead414970cce5dd75379ce5f33146f7f44eb1a17a,259,377,254,33,344,7,2
+ncaaw,total,provider_observed,NFL and FBS receiving policies,team / best_reviewed__28/24/2,154,263,147,215,48,11,4
+ncaaw,total,provider_observed,NFL and FBS receiving policies,team / 28/24/2,154,263,147,215,48,11,4
+ncaaw,winner,provider_observed,Postseason score & paired-score error transfers,prior_four_attack,157,180,154,9,171,3,0
+ncaaw,winner,verified,Signed forecast archive,frontier_be02abd0dc0a0d2da88a0f19,160,196,156,43,153,4,0
+ncaaw,winner,verified,NFL and FBS receiving policies,confidence / best_reviewed__market/0.6/3f2d0599cab5b631ed6ab91f9a94485d60148783f6fd27e2cc3aa44e9ea02ddd,160,196,156,9,187,4,0

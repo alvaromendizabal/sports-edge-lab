@@ -1,0 +1,17 @@
+league,market,evidence,completed,matched,missing,correct,kalshi_correct,additional_correct_for_70,best_tied_records,eligible_records
+ncaam,spread,certified,2014,198,1816,113,100,26,1,1243
+ncaam,spread,observed,2014,1189,825,693,671,140,1,1243
+ncaam,spread,provider_observed,2014,1128,886,632,620,158,2,1228
+ncaam,total,certified,2014,189,1825,108,99,25,3,1243
+ncaam,total,observed,2014,1206,808,688,680,157,1,1243
+ncaam,total,provider_observed,2014,1359,655,722,710,230,2,1225
+ncaam,winner,provider_observed,2014,1251,763,932,924,0,2,1592
+ncaam,winner,verified,2014,818,1196,592,586,0,2,1572
+ncaaw,spread,certified,1963,102,1861,61,55,11,2,640
+ncaaw,spread,observed,1963,374,1589,251,248,11,1,640
+ncaaw,spread,provider_observed,1963,153,1810,93,90,15,4,627
+ncaaw,total,certified,1963,71,1892,44,40,6,5,637
+ncaaw,total,observed,1963,377,1586,259,254,5,6,637
+ncaaw,total,provider_observed,1963,263,1700,154,147,31,2,622
+ncaaw,winner,provider_observed,1963,180,1783,157,154,0,1,673
+ncaaw,winner,verified,1963,196,1767,160,156,0,2,651

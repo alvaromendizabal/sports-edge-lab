@@ -1,0 +1,35 @@
+{
+  "base_refits": 0,
+  "canonical_promotions": 0,
+  "independent_policy_issues": 0,
+  "intake_cutoff": 168,
+  "output_sha256": {
+    "freezes.csv": "3600a99122116c25b601b4fc50300fcebffda212fc9480b4a69f4613f39fa964",
+    "held-comparison.csv.gz": "9dd6014988af261e33a89dec0b62c444817bdb0b2000c4ee837015a454777093",
+    "scorecards.csv": "55a262a0aad232a008e9de6490cd2787cc5142c940733778d9a5294d25325467"
+  },
+  "previous_components": "Signed NCAA family ballots were reused. Held-week outcomes flipped with no effect on any weekly choice.",
+  "registration": "e7e0bbdead4ec94d95b6b058ae0bfac388201b47",
+  "sources": {
+    "cohorts.csv.gz": "d8dac5c0691e56b162aaa4558d39710c87502ef73edcf68d127cad0a83475cf6",
+    "fbs-decisions.csv.gz": "d062ede4f165670afac7a7da0dbb5aca4299b4880577d3b733c9b22fa5fa9533",
+    "held-contracts.csv.gz": "958e5b3a9fc81e47103af34d49678d815fdef458dd23b6a9c22e00d8180db0d9",
+    "ncaam-spread-certified.npz": "b7dbcb04c9d9c9e13431282764c62fbcf0361243e9ab6e09b730494b892a1beb",
+    "ncaam-spread-observed.npz": "676e4cbe68f6306ea26525d589402fee163286284bcd3459889c9ed1e0b4a9c0",
+    "ncaam-spread-provider_observed.npz": "0d522b137f17496f1e61a4c6c8c8772480d3d7e8dca91439ef1b2f60d89fd9f5",
+    "ncaam-total-certified.npz": "f205a67d2520fe7f6efda8467158c01d1fbc234f5499c86d326681f471307088",
+    "ncaam-total-observed.npz": "99d6dcb1d86c16460ac910b9d83c611ee19e6bdfed43ce87f9aa5389005b1dc7",
+    "ncaam-total-provider_observed.npz": "1f61de7c911f0db6165234fc9439733084c152e49a0f0d0e3abe674940f7697a",
+    "ncaam-winner-provider_observed.npz": "1b2825a06b55aa9f85326fe591798ef740b61a2905e18ec5a02d7f3ea0410012",
+    "ncaam-winner-verified.npz": "2a7805da93248e756793b1c21229ee4d0d47fcca06a97ebdc2376b05b8371ccd",
+    "ncaaw-spread-certified.npz": "fb098a42a40d921211fa2062d1f2678d1413fa7962f3cd87c89f7e8fabbfbc04",
+    "ncaaw-spread-observed.npz": "9cb218d5350f65124da89df82d17d379c1ae42ece4cd69cbd79647c26e173df1",
+    "ncaaw-spread-provider_observed.npz": "b767bc4e5ccecba5d5d6ee0269d1dce5c81a769b14685d60da01eaab3176fcd1",
+    "ncaaw-total-certified.npz": "046484e7928ee722d2a36cb4caa7db3ff7ab8ea0e90d16658ffdbbfa315e564d",
+    "ncaaw-total-observed.npz": "324c254f5bb134e8928727e3be1f56c3f7be00bfe2788a8c149fd41f16d96e28",
+    "ncaaw-total-provider_observed.npz": "b6e3191f20e4e43c883339a1f911f6d0e7fbb632babcce6aaf4148863e3ebf27",
+    "ncaaw-winner-provider_observed.npz": "cbcecf9b50b1b94719613378d4c53915b29640a4d4cd6d47a03e639d8f64b00a",
+    "ncaaw-winner-verified.npz": "1d0ed3d1f795bef675549efc3b262bb9a4470dd599305ffdf10a5e12772c714b"
+  },
+  "verified_matched_rows": 9054
+}

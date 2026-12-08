@@ -1,0 +1,56 @@
+{
+  "prior_target_clocks_checked": 1704,
+  "first_2026_cutoff": "2026-08-29T15:45:00+00:00",
+  "panels": [
+    {
+      "panel": "native certified or established",
+      "market": "spread",
+      "prior_regular_targets": 205,
+      "last_regular_settlement": "2025-12-13T23:56:14.021326+00:00",
+      "first_postseason_cutoff": "2025-12-14T00:45:00+00:00",
+      "postseason_targets": 32,
+      "last_postseason_settlement": "2026-01-20T05:07:01.626517+00:00"
+    },
+    {
+      "panel": "native certified or established",
+      "market": "total",
+      "prior_regular_targets": 180,
+      "last_regular_settlement": "2025-12-13T23:56:05.398171+00:00",
+      "first_postseason_cutoff": "2025-12-14T00:45:00+00:00",
+      "postseason_targets": 35,
+      "last_postseason_settlement": "2026-01-20T05:10:31.104042+00:00"
+    },
+    {
+      "panel": "native certified or established",
+      "market": "winner",
+      "prior_regular_targets": 461,
+      "last_regular_settlement": "2025-12-13T23:35:08.744144+00:00",
+      "first_postseason_cutoff": "2025-12-14T00:45:00+00:00",
+      "postseason_targets": 44,
+      "last_postseason_settlement": "2026-01-10T04:15:52.443206+00:00"
+    },
+    {
+      "panel": "native observed",
+      "market": "spread",
+      "prior_regular_targets": 348,
+      "last_regular_settlement": "2025-12-13T23:56:14.021326+00:00",
+      "first_postseason_cutoff": "2025-12-14T00:45:00+00:00",
+      "postseason_targets": 43,
+      "last_postseason_settlement": "2026-01-20T05:07:01.626517+00:00"
+    },
+    {
+      "panel": "native observed",
+      "market": "total",
+      "prior_regular_targets": 313,
+      "last_regular_settlement": "2025-12-13T23:56:05.398171+00:00",
+      "first_postseason_cutoff": "2025-12-14T00:45:00+00:00",
+      "postseason_targets": 43,
+      "last_postseason_settlement": "2026-01-20T05:10:31.104042+00:00"
+    }
+  ],
+  "source_digest": {
+    "v160-validation-picks.csv.gz": "d215fb1600bf55ed92e6bcb3fb23e39b41d131401f4026255d780a029987dcd7",
+    "2025-supplemental-saved-model-picks.csv": "8c2ca7a838777afadca041f6d0a1690ba58c0a07842704a9762c6f73c1786f75",
+    "v171-ncaa-decisions.csv.gz": "00077ecbbcd0e56248f6b3b135f4c74e09b2d157e5ca91d422332093e79201fc"
+  }
+}
