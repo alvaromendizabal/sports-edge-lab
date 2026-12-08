@@ -1,0 +1,732 @@
+{
+  "completed_stages": 7,
+  "completed_steps": 47,
+  "elapsed_seconds": 131,
+  "run_id": "20261208T172525Z-badf667763",
+  "stages": [
+    {
+      "complete": 3,
+      "name": "Recover",
+      "remaining": 0,
+      "steps": [
+        {
+          "counters": {},
+          "elapsed_seconds": 1,
+          "key": "owner",
+          "name": "Locate owner and verify launch scope",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Historical checkpoint members": {
+              "done": 4637,
+              "left": 0,
+              "measured_eta_seconds": 0,
+              "name": "Historical checkpoint members",
+              "total": 4637
+            },
+            "Review members": {
+              "done": 6769,
+              "left": 0,
+              "measured_eta_seconds": 0,
+              "name": "Review members",
+              "total": 6769
+            },
+            "Saved scientific checkpoints": {
+              "done": 18,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Saved scientific checkpoints",
+              "total": 18
+            }
+          },
+          "elapsed_seconds": 33,
+          "key": "restore",
+          "name": "Restore verified return and checkpoints",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 1,
+          "key": "rules",
+          "name": "Verify pinned rulebooks",
+          "status": "completed"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "complete": 3,
+      "name": "Establish targets",
+      "remaining": 0,
+      "steps": [
+        {
+          "counters": {
+            "Archived targets": {
+              "done": 382,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Archived targets",
+              "total": 382
+            }
+          },
+          "elapsed_seconds": 0,
+          "key": "archive",
+          "name": "Replay archived native selections",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 1,
+          "key": "inputs",
+          "name": "Verify schedule seed, source and validation inputs",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Fixture census": {
+              "done": 272,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Fixture census",
+              "total": 272
+            }
+          },
+          "elapsed_seconds": 5,
+          "key": "schedule",
+          "name": "Refresh official fixture census",
+          "status": "completed"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "complete": 2,
+      "name": "Issue previews",
+      "remaining": 0,
+      "steps": [
+        {
+          "counters": {
+            "Saved game-market forecasts checked": {
+              "done": 579,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Saved game-market forecasts checked",
+              "total": 579
+            }
+          },
+          "elapsed_seconds": 1,
+          "key": "reprice",
+          "name": "Reprice original forecasts on matching contracts",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Dated picks": {
+              "done": 45,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Dated picks",
+              "total": 45
+            },
+            "Full provider event menus": {
+              "done": 15,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Full provider event menus",
+              "total": 15
+            },
+            "Prior provider event IDs checked": {
+              "done": 64,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Prior provider event IDs checked",
+              "total": 64
+            }
+          },
+          "elapsed_seconds": 1,
+          "key": "previews",
+          "name": "Capture current Kalshi quotes from The Odds API and issue picks",
+          "status": "completed"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "complete": 3,
+      "name": "Recover evidence",
+      "remaining": 0,
+      "steps": [
+        {
+          "counters": {
+            "Native recovery": {
+              "done": 0,
+              "left": 34,
+              "measured_eta_seconds": null,
+              "name": "Native recovery",
+              "total": 34
+            }
+          },
+          "elapsed_seconds": 1,
+          "key": "native",
+          "name": "Recover pregame snapshots and paired contracts",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Historical jobs reviewed": {
+              "done": 219,
+              "left": 636,
+              "measured_eta_seconds": null,
+              "name": "Historical jobs reviewed",
+              "total": 855
+            },
+            "Provider event menus": {
+              "done": 757,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Provider event menus",
+              "total": 757
+            }
+          },
+          "elapsed_seconds": 51,
+          "key": "history",
+          "name": "Finish prior-season quote and grading queues",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 1,
+          "key": "close",
+          "name": "Refresh fixture status and seal target manifest",
+          "status": "completed"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "complete": 8,
+      "name": "Grade",
+      "remaining": 0,
+      "steps": [
+        {
+          "counters": {},
+          "elapsed_seconds": 0,
+          "key": "grade",
+          "name": "Grade observed and certified contracts",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 0,
+          "key": "epa",
+          "name": "Evaluate preseason EPA",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Board fixtures": {
+              "done": 15,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Board fixtures",
+              "total": 15
+            }
+          },
+          "elapsed_seconds": 0,
+          "key": "boards",
+          "name": "Reconcile fixture and forward boards",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "All official and listing-only fixtures": {
+              "done": 321,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "All official and listing-only fixtures",
+              "total": 321
+            },
+            "Game-market dispositions": {
+              "done": 963,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Game-market dispositions",
+              "total": 963
+            },
+            "Named upcoming scoring forecasts": {
+              "done": 79,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Named upcoming scoring forecasts",
+              "total": 79
+            }
+          },
+          "elapsed_seconds": 1,
+          "key": "season_catalog",
+          "name": "Reconcile all official games, provider events and native listings",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 0,
+          "key": "fits",
+          "name": "Verify chronological model and team fits",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 1,
+          "key": "compact",
+          "name": "Replay compact challenger",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 0,
+          "key": "transfer",
+          "name": "Grade registered transfer",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 0,
+          "key": "multiyear",
+          "name": "Grade multiyear forecast",
+          "status": "completed"
+        }
+      ],
+      "total": 8
+    },
+    {
+      "complete": 8,
+      "name": "Check policies",
+      "remaining": 0,
+      "steps": [
+        {
+          "counters": {},
+          "elapsed_seconds": 0,
+          "key": "leaders_forward",
+          "name": "Grade frozen independent forward picks",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 1,
+          "key": "saved_weekly",
+          "name": "Evaluate saved weekly rules",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Saved settings": {
+              "done": 1040,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Saved settings",
+              "total": 1040
+            }
+          },
+          "elapsed_seconds": 0,
+          "key": "policy_audit",
+          "name": "Compare saved settings, ablations and cross-sport votes",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 0,
+          "key": "qb_error",
+          "name": "Evaluate quarterback error correction",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 1,
+          "key": "qb",
+          "name": "Evaluate quarterback model",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 0,
+          "key": "native_curve",
+          "name": "Evaluate native price curve",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 0,
+          "key": "fbs_pool",
+          "name": "Evaluate registered FBS pool",
+          "status": "completed"
+        },
+        {
+          "counters": {},
+          "elapsed_seconds": 0,
+          "key": "close_gate",
+          "name": "Evaluate registered close-game rule",
+          "status": "completed"
+        }
+      ],
+      "total": 8
+    },
+    {
+      "complete": 20,
+      "name": "Publish",
+      "remaining": 0,
+      "steps": [
+        {
+          "counters": {},
+          "elapsed_seconds": 4,
+          "key": "checkpoint",
+          "name": "Preserve science and native evidence",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Fixture markets reviewed": {
+              "done": 2289,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Fixture markets reviewed",
+              "total": 2289
+            }
+          },
+          "elapsed_seconds": 1,
+          "key": "scorecard",
+          "name": "Reconcile three-market results and task counts",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Transfer markets": {
+              "done": 3,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Transfer markets",
+              "total": 3
+            }
+          },
+          "elapsed_seconds": 0,
+          "key": "subscription_ensembles",
+          "name": "Validate direct family votes and weekly market offsets",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Archive ensemble markets": {
+              "done": 3,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Archive ensemble markets",
+              "total": 3
+            }
+          },
+          "elapsed_seconds": 0,
+          "key": "archive_representatives",
+          "name": "Validate four registered archived-family policies",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Opponent score comparisons": {
+              "done": 75,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Opponent score comparisons",
+              "total": 75
+            },
+            "opponent-scores scorecards": {
+              "done": 75,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "opponent-scores scorecards",
+              "total": 75
+            }
+          },
+          "elapsed_seconds": 2,
+          "key": "opponent_scores",
+          "name": "Validate weekly opponent-adjusted score models",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "menu-consensus scorecards": {
+              "done": 4458,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "menu-consensus scorecards",
+              "total": 4458
+            }
+          },
+          "elapsed_seconds": 2,
+          "key": "menu_consensus",
+          "name": "Validate alternate Kalshi prices on the same contracts",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "quote-timing scorecards": {
+              "done": 30,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "quote-timing scorecards",
+              "total": 30
+            }
+          },
+          "elapsed_seconds": 0,
+          "key": "quote_timing",
+          "name": "Validate earlier paid prices against the selected cutoff pair",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "weekly-experts scorecards": {
+              "done": 54,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "weekly-experts scorecards",
+              "total": 54
+            }
+          },
+          "elapsed_seconds": 0,
+          "key": "weekly_experts",
+          "name": "Aggregate archived opinions with weekly evidence",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "probability-stack scorecards": {
+              "done": 24,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "probability-stack scorecards",
+              "total": 24
+            }
+          },
+          "elapsed_seconds": 1,
+          "key": "probability_stack",
+          "name": "Fit weekly probability blends from earlier settlements",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Schedule transport phases": {
+              "done": 4,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Schedule transport phases",
+              "total": 4
+            },
+            "Whole-season fits": {
+              "done": 30,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Whole-season fits",
+              "total": 30
+            },
+            "schedule-heads scorecards": {
+              "done": 132,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "schedule-heads scorecards",
+              "total": 132
+            }
+          },
+          "elapsed_seconds": 5,
+          "key": "schedule_heads",
+          "name": "Validate three cross-sport schedule model heads",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Market evaluations": {
+              "done": 3,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Market evaluations",
+              "total": 3
+            },
+            "source-confidence scorecards": {
+              "done": 47694,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "source-confidence scorecards",
+              "total": 47694
+            }
+          },
+          "elapsed_seconds": 2,
+          "key": "source_confidence",
+          "name": "Reprice saved directions by confidence in the same Kalshi contract",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Market evaluations": {
+              "done": 3,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Market evaluations",
+              "total": 3
+            },
+            "team-residual scorecards": {
+              "done": 168,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "team-residual scorecards",
+              "total": 168
+            }
+          },
+          "elapsed_seconds": 1,
+          "key": "team_residual",
+          "name": "Calibrate each team using outcomes settled before the weekly lock",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Airport forecast contract coverage": {
+              "done": 579,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Airport forecast contract coverage",
+              "total": 579
+            },
+            "airport-taf scorecards": {
+              "done": 72,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "airport-taf scorecards",
+              "total": 72
+            }
+          },
+          "elapsed_seconds": 0,
+          "key": "airport_taf",
+          "name": "Validate dated airport forecasts with held-season score predictions",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "point-residual held scorecards": {
+              "done": 148,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "point-residual held scorecards",
+              "total": 148
+            }
+          },
+          "elapsed_seconds": 1,
+          "key": "points_prior",
+          "name": "Test preseason point errors on matched spreads and totals",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Prior-season decisions repriced": {
+              "done": 578,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Prior-season decisions repriced",
+              "total": 578
+            },
+            "late-receivers held scorecards": {
+              "done": 117,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "late-receivers held scorecards",
+              "total": 117
+            }
+          },
+          "elapsed_seconds": 0,
+          "key": "late_receivers",
+          "name": "Test FBS frozen calibration and NBA playoff score methods",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "joint-score held scorecards": {
+              "done": 171,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "joint-score held scorecards",
+              "total": 171
+            }
+          },
+          "elapsed_seconds": 4,
+          "key": "joint_scores",
+          "name": "Validate alternate spread and total prices jointly",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "drive-profile held scorecards": {
+              "done": 414,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "drive-profile held scorecards",
+              "total": 414
+            }
+          },
+          "elapsed_seconds": 2,
+          "key": "drive_profile",
+          "name": "Validate opponent-adjusted play-style forecasts",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Registered continuation studies": {
+              "done": 5,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Registered continuation studies",
+              "total": 5
+            }
+          },
+          "elapsed_seconds": 3,
+          "key": "registered_receivers",
+          "name": "Replay five registered challenger programs on current contracts",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Public artifacts": {
+              "done": 33,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Public artifacts",
+              "total": 33
+            }
+          },
+          "elapsed_seconds": 1,
+          "key": "project",
+          "name": "Verify strict validation, fixture census and weekly publication",
+          "status": "completed"
+        },
+        {
+          "counters": {
+            "Archive files": {
+              "done": 3651,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Archive files",
+              "total": 3651
+            },
+            "Verify files": {
+              "done": 3651,
+              "left": 0,
+              "measured_eta_seconds": null,
+              "name": "Verify files",
+              "total": 3651
+            }
+          },
+          "elapsed_seconds": 2,
+          "key": "return",
+          "name": "Write and verify return",
+          "status": "completed"
+        }
+      ],
+      "total": 20
+    }
+  ],
+  "total_stages": 7,
+  "total_steps": 47
+}

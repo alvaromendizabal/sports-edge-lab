@@ -12,6 +12,8 @@ bash /home/sagemaker-user/launch-nfl-owner-fd00fa44de57.sh
 
 Executable SHA-256 `fd00fa44de5794bbad74e614a87aed5b3ca093c9b3a3dfbcefbaec1a726afc85`. [Guarded launch script](launch-full-owner.sh) · [Manifest and installed filename](release-manifest.json) · [Execution source](source/) · [Qualification evidence](proof/)
 
+Both cold and warm qualified on the real Space using this release. Each completed 7/7 stages and 47/47 substages, reconstructed all 3,651 archived files and preserved 993/993 signed historical settlements. The cold run took 131.4 seconds. The warm run took 70.1 seconds and reused 27,757 of 27,761 bounded science jobs. Ten deterministic output files were byte-identical. Both qualifications spent zero paid credits. [Cold and warm readback](proof/cold-warm.json) · [Actual visual progress log](proof/progress.html) · [One-byte corruption rejection](proof/corrupt-launch-rejected.json)
+
 The earlier production invocation completed 29,394/29,394 registered science tasks. Its public card view stopped at seven days. A separate cold run identified an equal-time quote replay that could discard the two verified Dallas–Seattle settlements. The new owner preserves the signed quote and settlement when the ticker and market state match. Its first repricing pass covers the saved 579 market selections. The next stage batches the five subscription markets per event, reuses archived receipts, checks previously observed event IDs beyond the current catalog, and records distinct source dispositions. New forecasts and pick issues receive real timestamps. [Earlier launch diagnosis](proof/original-launch-diagnosis.json) · [2026 grades with source and issue clocks](graded-2026-game-markets.csv)
 
 ## Validation against the shorter-payout side

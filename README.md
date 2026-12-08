@@ -85,13 +85,13 @@ The V14 spread target was the full-game Kalshi line selected at T−15, with bot
 <!-- /NCAA_V14_CURRENT -->
 
 <!-- NFL_V14_CURRENT -->
-## NFL · December 8–15, 2026
+## NFL · 2026 season and December 8–15 picks
 
-[Weekly cards and every issue time](tracks/nfl/current/upcoming-game-cards/README.md) · [Live dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Verified launch command](tracks/nfl/current/research/v15-owner-repair-20261208/README.md) · [Season validation and coverage gaps](tracks/nfl/current/research/v15-validation-20261208/README.md)
+[Full-season dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [This week’s cards and original issue times](tracks/nfl/current/upcoming-game-cards/README.md) · [SHA-256-guarded owner launcher](tracks/nfl/current/research/v15-full-season-20261208/README.md) · [All fixtures and exchange listings](tracks/nfl/current/season-2026/README.md)
 
-All 15 upcoming games have saved winner, signed spread and total picks. The latest verified paid capture finished December 8 at 8:38:35 a.m. Pacific. Across 193 finals, the weekly-frozen rules scored 137/191 winners, 103/192 spreads and 111/192 totals on exact-T−15 contracts. The matched shorter-payout controls were 129/191, 99/192 and 101/192. Three earlier Dallas–Seattle pairs and the Giants–Washington winner tie appear separately.
+The season view lists all 272 regular-season and 49 preseason games, 13 unassigned postseason slots, 273 exchange-listed games and 12,604 native winner, spread and total contracts. All 79 upcoming games have score projections. The weekly board has 45 paired issues with source and issue clocks. The latest paid sweep priced 28 spreads and totals. Seventeen picks retain their earlier two-sided quotes.
 
-The complete native launcher passed bounded qualification on the owner Space. The new paid and challenger campaign separately passed 16/16 private substages cold and warm. The current board has 28 newly paired picks issued at 8:41:19 a.m. Pacific and 17 earlier paired issues. The new cross-sport replay accounts for 176 source registrations and tested 23,913 compatible archived candidates. [All signed standings](tracks/nfl/current/research/v15-owner-repair-20261208/verified-nfl-reference-standings.csv) · [Quote availability for each game and market](tracks/nfl/current/upcoming-game-cards/offer-status.csv)
+On exact-T−15 contracts, the earlier-settled policies scored 137/191 winners, 103/192 spreads and 111/192 totals. The same-contract shorter-payout controls scored 129/191, 99/192 and 101/192. Both new registered cross-sport comparisons preserved the previous leaders. [Scorecards, missing games and 185 source-register dispositions](tracks/nfl/current/research/v15-full-season-20261208/validation/README.md) · [Production stages and subtotals](tracks/nfl/current/research/v15-full-season-20261208/production-progress/README.md)
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->

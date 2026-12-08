@@ -1,0 +1,114 @@
+{
+  "public/latest-native-ledger-binding.json": {
+    "changed_kickoff": 0,
+    "eligible": 994,
+    "examined": 2289,
+    "original_settlement_receipts_retained": 993,
+    "reused_without_newer_source": 0,
+    "source_run": "20261208T165233Z-64f3ef1970",
+    "source_sha256": "d94ad0b0eb2b277072d79487a2091290a5836f44b1c4135f5379e9f58da96fa9"
+  },
+  "public/pre-fit-saved-repricing.json": {
+    "dispositions": {
+      "Repriced original signed selection": 579
+    },
+    "new_fits": 0,
+    "new_issues": 0,
+    "new_market_calls": 0,
+    "reviewed": 579,
+    "rows_sha256": "e0c4f6af7ed4467c22039b250d93b062c7bc4b50a9a8d84c4d9a8420224e70e5",
+    "source_ledger_sha256": "d94ad0b0eb2b277072d79487a2091290a5836f44b1c4135f5379e9f58da96fa9",
+    "source_run": "20261208T165233Z-64f3ef1970"
+  },
+  "public/registered-continuation/prior-year-custody.json": {
+    "absent_fixture_markets": [],
+    "additional_fixture_markets": [],
+    "additional_graded": [],
+    "delta_prior": [],
+    "matching_graded": 993,
+    "newest_graded": 993,
+    "same_study_inputs": true,
+    "sealed_graded": 993
+  },
+  "publication": {
+    "destination": "tracks/nfl/current/research/v15-full-season-20261208",
+    "files": {
+      "latest-native-ledger-binding.json": {
+        "bytes": 267,
+        "sha256": "04539be58715a822b0ea1885ffc68bab87461a086eb893eaca802e75552c81a6"
+      },
+      "pre-fit-saved-repricing.json": {
+        "bytes": 353,
+        "sha256": "2118e5dbe4bc50d8e72e831c837c2211f6989744cdfd4fbc4bee1eb05cb4a606"
+      },
+      "registered-continuation/exceptions.csv": {
+        "bytes": 49,
+        "sha256": "12dcc4738bce1280ddac1e71786100e753609162b7bae394a66bb1da3aa3bb97"
+      },
+      "registered-continuation/prior-year-custody.json": {
+        "bytes": 203,
+        "sha256": "ec4980c1d675d7f7a37e66f444738f7cab6c4bcdb39da4520859d6d9b3e263a4"
+      },
+      "registered-continuation/prior-year-scorecards.csv": {
+        "bytes": 37036,
+        "sha256": "c91682d97c459d320361e9da43b220c081136a538646d4472ecc4a34470c321a"
+      },
+      "registered-continuation/prior-year-weekly-locks.csv": {
+        "bytes": 9997,
+        "sha256": "ec405deec4357239e9121498ac5fdeb3a02560b071766a41613f0643b31072ae"
+      },
+      "registered-continuation/receipt.json": {
+        "bytes": 1433,
+        "sha256": "34251452aa132997464a86e102f55b1243015958e1d16a386542f15b68357e6a"
+      },
+      "registered-continuation/validation.csv": {
+        "bytes": 10087,
+        "sha256": "5a000a0c5507a35aa94df988d1a5a66582a143f5dd3305914f8cd2743e9e92fa"
+      },
+      "season-census/all-upcoming-score-projections.csv": {
+        "bytes": 21351,
+        "sha256": "4685bb6a9221b06632a426358682c5c0376b1d4ac3bab37defe476c30e7ecd00"
+      },
+      "season-census/all-upcoming-score-receipt.json": {
+        "bytes": 658,
+        "sha256": "8e24abc2f558376d844bf8acfd8dc519b44e3ec36125cd430dc3e4deb14873ac"
+      },
+      "season-census/archived-event-id-checks.csv": {
+        "bytes": 17120,
+        "sha256": "c8ef0cb16ed7cf14636acc9576945868595df0cb118cceaaec3956d630831e22"
+      },
+      "season-census/provider-events.csv": {
+        "bytes": 4970,
+        "sha256": "32c4a66892d7b061a2abe39f65d35f41108d96bd5a63934897509b45e7353a4d"
+      },
+      "season-census/season-census-receipt.json": {
+        "bytes": 1958,
+        "sha256": "8012e9cff88ce5b97d78d3a12b1a4a1c8097f9f9694386dc095432b1a4aa84da"
+      },
+      "season-census/season-fixture-census.csv": {
+        "bytes": 124606,
+        "sha256": "c0bfa5ac7cb84413fc3507bbdf78187e1c29482b4218920efb0d5fbf6b9c8d7f"
+      },
+      "season-census/season-market-census.csv": {
+        "bytes": 221053,
+        "sha256": "5ff124356fd193a4cad74aa551fded3e1d41d207f02033c26678d07b37d68cd3"
+      },
+      "season-census/season-picks.csv": {
+        "bytes": 96612,
+        "sha256": "2df28edd7f4b8419e3e6ded87765fa20692b84ec68594c3a572ecaa16e8e843d"
+      },
+      "season-census/unmatched-provider-events.csv": {
+        "bytes": 143,
+        "sha256": "2b9aeb345d9e5e020ceaba209aa5076d624c77c35dfaab74e9ef6483430ce520"
+      }
+    },
+    "qualification_only": true,
+    "sha256": "9bb864aa7ec5338b5b8de2d2b5507256810ed1f85e7ef52aac31cebbc3a16643",
+    "status": "QUALIFICATION_ONLY"
+  },
+  "run_id": "20261208T172525Z-badf667763",
+  "s3_return": {
+    "reconstruction_verified": true,
+    "scope": "qualification"
+  }
+}
