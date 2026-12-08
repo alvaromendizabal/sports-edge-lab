@@ -1,0 +1,19 @@
+{
+  "games": 26,
+  "fixture_markets": 31,
+  "individually_checked_rivals": 45,
+  "source_return": "20261208T165233Z-64f3ef1970",
+  "native_owner": "7178b26c80e7",
+  "distinct_cutoff_requests": 26,
+  "reused_five_market_frames": 102,
+  "fresh_paid_requests": 0,
+  "fresh_credits": 0,
+  "latest_rivals_with_raw_pairs": 41,
+  "earlier_rivals_with_any_raw_pair": 42,
+  "native_exact_proofs": 0,
+  "new_certified": 0,
+  "distinct_game_at_exact_provider_timestamp": 0,
+  "latest_reference_lag_seconds": [
+    264
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "run": "20261208T165233Z-64f3ef1970",
+  "stages": 7,
+  "substages": 45,
+  "invocation": {
+    "blocked": 49,
+    "deferred": 626,
+    "done": 29995,
+    "failed": 0,
+    "new": 27354,
+    "reused": 2641,
+    "tasks": 30670
+  },
+  "scientific_tasks": {
+    "blocked": 0,
+    "deferred": 0,
+    "done": 29394,
+    "failed": 0,
+    "new": 27351,
+    "reused": 2043,
+    "tasks": 29394
+  },
+  "new_fits": 488,
+  "return_files_verified": 6769,
+  "last_progress_in_inner_archive": {
+    "complete": false,
+    "completed_in_stage": 18,
+    "completed_stages": 6,
+    "completed_steps": 44,
+    "concurrent_counters": {},
+    "elapsed_seconds": 540,
+    "failed": false,
+    "next_substage": null,
+    "percent_complete": 97.8,
+    "remaining_in_stage": 1,
+    "remaining_stages": 1,
+    "remaining_steps": 1,
+    "stage": "Publish",
+    "stage_index": 7,
+    "stage_total": 7,
+    "step": "Write and verify return",
+    "step_id": "return",
+    "step_index": 19,
+    "steps_in_stage": 19,
+    "total_steps": 45,
+    "units": null
+  },
+  "final_return_sha256": "6c530c9bdcbf5123d87f53ee302466c5914e7816c92a384941994cbbf41324e3",
+  "per_stage": [
+    {
+      "stage": "Restore previous return",
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 0,
+      "reused": 1,
+      "tasks": 1
+    },
+    {
+      "stage": "Archive contract selection",
+      "blocked": 0,
+      "deferred": 0,
+      "done": 382,
+      "failed": 0,
+      "new": 0,
+      "reused": 382,
+      "tasks": 382
+    },
+    {
+      "stage": "Check official schedule",
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 0,
+      "reused": 1,
+      "tasks": 1
+    },
+    {
+      "stage": "Issue game cards",
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 1,
+      "reused": 0,
+      "tasks": 1
+    },
+    {
+      "stage": "Verify historical menus",
+      "blocked": 34,
+      "deferred": 0,
+      "done": 0,
+      "failed": 0,
+      "new": 0,
+      "reused": 0,
+      "tasks": 34
+    },
+    {
+      "stage": "Historical sources and registered challengers",
+      "blocked": 15,
+      "deferred": 626,
+      "done": 29608,
+      "failed": 0,
+      "new": 27351,
+      "reused": 2257,
+      "tasks": 30249
+    },
+    {
+      "stage": "Validate matched grades",
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 1,
+      "reused": 0,
+      "tasks": 1
+    },
+    {
+      "stage": "Write and verify return",
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 1,
+      "reused": 0,
+      "tasks": 1
+    }
+  ]
+}

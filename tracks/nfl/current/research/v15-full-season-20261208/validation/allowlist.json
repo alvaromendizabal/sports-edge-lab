@@ -1,0 +1,50 @@
+{
+  "public": [
+    "README.md",
+    "all-fixtures-2026.csv",
+    "all-missing-by-population.csv",
+    "all-ungraded.csv",
+    "allowlist.json",
+    "bracket-locks.csv",
+    "bracket-proofs.csv",
+    "bracket-registration.json",
+    "bracket-scores.csv",
+    "bracket-verification.json",
+    "bracket_replay_base.py",
+    "challenger-inventory-185.csv",
+    "held-votes.csv",
+    "missing-orientation.csv",
+    "policy-order.json",
+    "prepare.py",
+    "prior-elections.csv",
+    "registered-source-files.csv",
+    "registration-notes.txt",
+    "registration.json",
+    "replay.py",
+    "rival-source-audit.csv",
+    "rival-source-summary.json",
+    "scorecards.csv",
+    "signed-reference-standings.csv",
+    "study-summary.json",
+    "transfer-entry.json",
+    "verification.json",
+    "verify-bracket.py",
+    "verify-rivals.py",
+    "verify_live.py",
+    "weekly-locks.csv"
+  ],
+  "private_only": [
+    "evidence.json.gz",
+    "original-bracket-evidence.json.gz",
+    "stack-fit.json",
+    "private-mirror/2026-asof-scoring-ledger.csv",
+    "native-previous.pyz",
+    "native-current.pyz",
+    "current-native-return.zip"
+  ],
+  "unpublished_working_files": [
+    "register-study.py",
+    "register-tail.jsonl"
+  ],
+  "notes": "Public held-vote ledger contains decisions, clocks and contract identities only. Keep paid raw responses, normalized price pairs and fitted coefficients in the private replay. No credential is included."
+}
