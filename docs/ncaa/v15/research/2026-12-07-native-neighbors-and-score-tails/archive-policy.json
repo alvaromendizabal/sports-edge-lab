@@ -1,0 +1,6 @@
+{
+  "archive_vote": "deployed_mix_calibrated",
+  "matched_archive_control": "original saved deployed_mix_calibrated side with matched market fallback",
+  "tie": "same-contract Kalshi control",
+  "sides": "Native YES/NO on spreads or totals and fixture team side on winners. NFL focal-team target bound to native YES team, including away-team native predicates. Weekly histories use native_final_margin_and_total with two settlement hashes and final-score agreement."
+}
