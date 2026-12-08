@@ -1,34 +1,34 @@
 {
-  "run": "20261208T053001Z-f0491341bb",
-  "finished_utc": "2026-12-08T05:36:05.625666+00:00",
-  "elapsed_seconds": 364,
+  "run": "20261208T062122Z-629683e3b9",
+  "finished_utc": "2026-12-08T06:28:34.638447+00:00",
+  "elapsed_seconds": 432,
   "stages": [
     7,
     7
   ],
   "substages": [
-    38,
-    38
+    41,
+    41
   ],
   "production": {
     "blocked": 49,
     "deferred": 626,
-    "done": 5827,
+    "done": 29687,
     "failed": 0,
-    "new": 3241,
-    "reused": 2586,
-    "tasks": 6502
+    "new": 27046,
+    "reused": 2641,
+    "tasks": 30362
   },
   "science": {
     "blocked": 0,
     "deferred": 0,
-    "done": 5226,
+    "done": 29086,
     "failed": 0,
-    "new": 3238,
-    "reused": 1988,
-    "tasks": 5226
+    "new": 27043,
+    "reused": 2043,
+    "tasks": 29086
   },
-  "archive_members": 6706,
+  "archive_members": 6733,
   "source_dispositions_with_observed_grade": 235,
   "source_dispositions_without_observed_grade": 440,
   "execution_failures": 0
