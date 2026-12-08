@@ -1,6 +1,6 @@
 # Division I women · picks with quote and issue times
 
-Edition 2026-12-08T06:23:19.371792Z. All displayed game and quote clocks are Pacific. The CSV retains UTC timestamps.
+Edition 2026-12-08T06:24:49.086511Z. All displayed game and quote clocks are Pacific. The CSV retains UTC timestamps.
 
 [12-07 (18)](board-2026-12-07.md) · [12-08 (25)](board-2026-12-08.md) · [12-09 (44)](board-2026-12-09.md) · [12-10 (28)](board-2026-12-10.md) · [12-11 (14)](board-2026-12-11.md) · [12-12 (50)](board-2026-12-12.md) · [12-13 (82)](board-2026-12-13.md) · [12-14 (18)](board-2026-12-14.md)
 
