@@ -32,6 +32,8 @@ The N231 archive recovered from both original fitted models covers 193/193 games
 
 Thirteen games retain original pregame probability distributions. On those 13 the original N231 forecast got 8 winners, 4 spreads and 8 totals correct. The control had identical counts. One completed game also has independent pre-cutoff side issues on all three observed contracts, Dallas–Seattle. The primary won all three, the frozen rule won the winner, and Kalshi won the winner and spread. Independent exact and certified contract grades stand at zero. Same-season retrospective selection does not establish a forward performance guarantee.
 
+A separately registered diagnostic deliberately reverses the Extra Trees totals prediction. It scored 122/193 observed, 122/192 exact (63.54%), and 110/175 certified, against 101/193, 101/192 and 89/175 for the control. The registration designates it as a negative control. It has no original prospective totals issues on this evaluation. [Diagnostic registration and counts](totals-negative-control.csv)
+
 The latest project and cross-sport review includes registered methods through entry 213, earlier-season calibration and feature blocks, blending, completeness and fallback ablations, committees and settled-week elections. The new receiver comparison generated 351 scorecards. Its strongest observed counts were 131/192, 102/193 and 113/193. The archived N231 comparison adds 83 scorecards covering the 2025 and 2026 observations and forecast variants. The 70% target is reached for reviewed winners. At the current exact denominator, spreads would need 20 more correct calls and totals 17.
 
 [Validation results and evidence](validation/README.md) · [All weekly results](../../upcoming-game-cards/weekly-results.md) · [Original paid lookback for 17 retained picks](../../upcoming-game-cards/held-pair-historical-lookback.csv)
@@ -44,7 +46,7 @@ The fixture board lists 272 named regular-season and 49 preseason fixtures, plus
 
 The 12:07 p.m. production return completed all 48 substages and 29,402/29,402 science jobs. It repriced the 579 completed market records. The old 152/786 counter counted resolved rows of the 2025 archive. There were 262 additional fixtures with three markets apiece. Of the other 634 rows, six had evidence gaps and 628 lacked a grade from that archive. This stage had zero live quote jobs. The new progress display shows the number examined, number resolved and paid-provider work independently. It also records probe counts, remaining work, cache hits and failed transport attempts.
 
-[History and progress](history-progress.html) · [Release manifest and SHA-256](release-manifest.json) · [Launcher](launch-nfl-owner-7171cda3955c.sh)
+[History and progress](history-progress.html) · [Completed 49-step progress view](terminal-progress.html) · [Release manifest and SHA-256](release-manifest.json) · [Launcher](launch-nfl-owner-7171cda3955c.sh)
 
 Both bounded native qualifications completed 7/7 stages, 49/49 substages, 11/11 registered studies and 27,767/27,767 scientific jobs. Warm replay reused all 11 registered studies. All six compared output hashes matched. Both runs used the saved paid capture with zero live requests and preserved the production checkpoint. [Native cold and warm qualification](native-qualification.json) · [Launcher and input-change tests](input-change-tests.json)
 
