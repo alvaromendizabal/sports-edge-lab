@@ -1,10 +1,10 @@
 {
   "day": "2026-12-08",
   "official_finals": 340,
-  "report_as_of_utc": "2026-12-08T15:43:24.908326Z",
-  "return_sha256": "db05277b923b48a945808b3f735b60cb90fa1f1b6a4ecb1ebd203d4d30431352",
-  "run_id": "20261208T154120.062439Z-f1b4b6",
-  "scorecard_sha256": "f8e63281157cb7d7533e7ffbd870cee6bc84646860da26b7b4d60cdfae57219b",
+  "report_as_of_utc": "2026-12-08T16:17:35.855393Z",
+  "return_sha256": "52848fe387979e6109ab4e50162d7a3324832bc2de8349df8e7068b0057ba0bf",
+  "run_id": "20261208T161521.737379Z-779a32",
+  "scorecard_sha256": "e82f2cafe95d9b248042545ff2b22c86ba57088e6d84d498f0ba50c92ef93915",
   "scores": [
     {
       "additional_correct_for_70pct": "36",

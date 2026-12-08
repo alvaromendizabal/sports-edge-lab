@@ -1,0 +1,11 @@
+target_id,held_season,training_season,status,preselected,prior_correct,prior_graded,held_correct,held_graded,matched_market,direct,fallback,model_only,market_only
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,2025-26,2024-25,no earlier target population with direct anchors,,,,,,,,,,
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,2026-27,2025-26,evaluated,earlier_week/best_opponent/extra_trees,96,179,148,259,148,259,0,28,28
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2025-26,2024-25,no earlier target population with direct anchors,,,,,,,,,,
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2026-27,2025-26,evaluated,earlier_week/best_opponent/huber,558,1071,185,338,184,338,0,50,49
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,2025-26,2024-25,no earlier target population with direct anchors,,,,,,,,,,
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,2026-27,2025-26,evaluated,earlier_season/best_opponent/V160 past,109,198,64,126,72,126,0,3,11
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2025-26,2024-25,no earlier target population with direct anchors,,,,,,,,,,
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2026-27,2025-26,evaluated,earlier_week/pooled_opponents/V160 points8,568,1066,185,338,193,338,0,19,27
+winner,2025-26,2024-25,evaluated,earlier_season/best_opponent/V160 past,36,68,723,1060,730,1060,0,31,38
+winner,2026-27,2025-26,evaluated,earlier_season/best_opponent/huber,726,1060,221,338,225,338,0,20,24

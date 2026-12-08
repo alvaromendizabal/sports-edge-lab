@@ -1,0 +1,18 @@
+season,market,scope,method,correct,graded,timing_lane,direct,fallback,matched_provider_control_correct,model_only_correct,control_only_correct,matched_native_exact_control_correct
+2026-27,spread,all positive-size,nba_fbs_team8_half_ask,193,340,pre-cutoff sources,340,0,183,90,80,
+2026-27,spread,all provider-listed contracts paired,b101_510b114914ec954a9da11791bf0b9d959934a6f0c5490cb21b32e1590f297ec2_chronological_archive,60,104,chronological_archive,103,1,44,33,17,
+2026-27,spread,different ticker from native exact observed,nba_fbs_points8_opponent,27,39,pre-cutoff sources,39,0,18,14,5,
+2026-27,spread,native exact proven fixture,nba_fbs_team8_half_ask,150,259,pre-cutoff sources,259,0,143,66,59,
+2026-27,spread,same ticker as native exact observed,b101_b136fd0936e3aa20ce8ca826bfb8df4b1c17986ca86e6c7981171baf39d11906_chronological_archive,168,299,chronological_archive,282,17,164,73,69,163
+2026-27,spread,same ticker as native exact proven,shorter_gross_buy_ask_payout,136,237,pre-cutoff sources,237,0,136,0,0,136
+2026-27,spread,selected canonical provider line,b101_b136fd0936e3aa20ce8ca826bfb8df4b1c17986ca86e6c7981171baf39d11906_chronological_archive,162,283,chronological_archive,266,17,151,70,59,
+2026-27,total,all positive-size,b101_6de7414e7261bdcc7ed4f85942dfa0b026bdf24c48b02e1297b8ceb569bf77c9_recorded_pregame,203,340,recorded_pregame,110,230,194,34,25,
+2026-27,total,all provider-listed contracts paired,b101_d3da7e3ba273c61af2c0c81516420623feb79c7d7bddb6d5d9cf03aaed7d37ef_chronological_archive,52,76,chronological_archive,75,1,48,18,14,
+2026-27,total,different ticker from native exact observed,b101_ae599a56c1075e88516538aa57119cf7f5788a6a587dfa6a9c0cd0e066a6746b_chronological_archive,31,46,chronological_archive,44,2,26,14,9,
+2026-27,total,native exact proven fixture,b101_0a608ed8ac566daf0f74e105e1f6f57f0722ae1cb37d6b6bf4b169c9a7e3f2eb_chronological_archive,74,126,chronological_archive,126,0,73,29,28,
+2026-27,total,same ticker as native exact observed,b101_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478_recorded_pregame,174,292,recorded_pregame,92,200,166,27,19,165
+2026-27,total,same ticker as native exact proven,b101_0a608ed8ac566daf0f74e105e1f6f57f0722ae1cb37d6b6bf4b169c9a7e3f2eb_chronological_archive,71,122,chronological_archive,122,0,71,28,28,70
+2026-27,total,selected canonical provider line,b101_6de7414e7261bdcc7ed4f85942dfa0b026bdf24c48b02e1297b8ceb569bf77c9_recorded_pregame,186,299,recorded_pregame,96,203,174,29,17,
+2026-27,winner,all positive-size,b101_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90_recorded_pregame,232,337,recorded_pregame,107,230,225,16,9,
+2026-27,winner,all provider-listed contracts paired,b101_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90_recorded_pregame,232,337,recorded_pregame,107,230,225,16,9,
+2026-27,winner,same ticker as native exact observed,b101_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90_recorded_pregame,232,337,recorded_pregame,107,230,225,16,9,224
