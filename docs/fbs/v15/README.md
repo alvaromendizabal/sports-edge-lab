@@ -1,3 +1,9 @@
+## FBS V172 qualified handoff and December 7 picks
+
+The V172 package passed all 28 qualification substages using V171’s verified production return. Across 901 completed games, the highest observed matched models scored 680/874 winners, 485/899 spreads and 478/900 totals. Kalshi scored 677/874, 460/899 and 446/900 on the same contracts. The football winner model with the highest overall accuracy scored 704/901. The December 7–14 board includes the original quote and issue times for Navy at Army.
+
+[Launch V172](research/v172-validation/launch.md) · [Validation, every fixture and all coverage gaps](research/v172-validation/README.md) · [Whole-season 70% proof](research/v172-coverage/bounds/README.md) · [Current picks](forward/week.md)
+
 ## FBS V171 qualification and December 7 validation
 
 The best observed 2026 results were 704/901 winners, 484/899 spreads and 478/900 totals. On contracts with a proven strongest payout at exact T−15, the leaders scored 355/658 spreads and 336/606 totals. The best complete matched winner policy scored 680/874 against Kalshi’s 677/874.
