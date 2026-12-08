@@ -1,13 +1,13 @@
 file,endpoint,scope,observed_utc,sha256,events,terminal
-KXNBAGAME/page-001.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.291681+00:00,2ee2957fd889d81abad84e0ebcc2584b800ba24865902b7ff52e8da87ab6a042,200,False
-KXNBAGAME/page-002.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.392965+00:00,ce4f21882dbde979c52519677e653ef00bc93a676a1305ff4f8e5603cee8b4ec,200,False
-KXNBAGAME/page-003.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.491468+00:00,b166429ffea199ade55423b4c79fdc6bc81dcfad91302e7b915912f32feb1d77,27,True
-KXNBASPREAD/page-001.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.290172+00:00,72794846e4b0e3dcb457f4f3a7dcd75b9af4c076893caff42ea2bd6ccbf7e912,200,False
-KXNBASPREAD/page-002.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.395325+00:00,99dc06538368412d71b3a1c107da3282078365cc0ae5a6578adfa112efda94bc,200,False
-KXNBASPREAD/page-003.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.484711+00:00,68cbc29171f02e10a0f7fa93c6bba0f8ad5abb63f992288b518378904a5dcfbd,9,True
-KXNBATOTAL/page-001.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.345932+00:00,bfa4379b67b8ebb701337a7aff56577f95c9de74f0a478f6b3842cd3f3d49ca4,200,False
-KXNBATOTAL/page-002.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.494221+00:00,a2948ae2aba977728fcbbe235260df05d3487a90d12f3be0a2c0810fb90189a9,200,False
-KXNBATOTAL/page-003.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.606005+00:00,056d6693bd5a0729b40086d6eca1b61ec3655ab3c3a76fd4571db3a3628b8b5d,9,True
-KXNBATOTALPRECISE/page-001.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.358210+00:00,fbc4c499939694bf45aab223f964b3caf8738baf99dff66dbda33d719a7145d2,172,True
-KXNBAWINMARGIN/page-001.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.288415+00:00,04c7bb21dce1cee1de648bb8e0e7f2db6b66ce32ee9e7a70c83dcae00ba5e9e7,200,False
-KXNBAWINMARGIN/page-002.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T18:42:47.392217+00:00,a29bb35c34fbb2e3ed3201be0f3a1e007c46edc630b02b86b8da1e2cef98111a,142,True
+KXNBAGAME/page-001.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.840921+00:00,2ee2957fd889d81abad84e0ebcc2584b800ba24865902b7ff52e8da87ab6a042,200,False
+KXNBAGAME/page-002.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.938799+00:00,ce4f21882dbde979c52519677e653ef00bc93a676a1305ff4f8e5603cee8b4ec,200,False
+KXNBAGAME/page-003.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:15.022623+00:00,b166429ffea199ade55423b4c79fdc6bc81dcfad91302e7b915912f32feb1d77,27,True
+KXNBASPREAD/page-001.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.711732+00:00,72794846e4b0e3dcb457f4f3a7dcd75b9af4c076893caff42ea2bd6ccbf7e912,200,False
+KXNBASPREAD/page-002.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.822137+00:00,99dc06538368412d71b3a1c107da3282078365cc0ae5a6578adfa112efda94bc,200,False
+KXNBASPREAD/page-003.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.903255+00:00,68cbc29171f02e10a0f7fa93c6bba0f8ad5abb63f992288b518378904a5dcfbd,9,True
+KXNBATOTAL/page-001.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.653479+00:00,bfa4379b67b8ebb701337a7aff56577f95c9de74f0a478f6b3842cd3f3d49ca4,200,False
+KXNBATOTAL/page-002.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.753717+00:00,a2948ae2aba977728fcbbe235260df05d3487a90d12f3be0a2c0810fb90189a9,200,False
+KXNBATOTAL/page-003.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.839695+00:00,056d6693bd5a0729b40086d6eca1b61ec3655ab3c3a76fd4571db3a3628b8b5d,9,True
+KXNBATOTALPRECISE/page-001.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.673775+00:00,fbc4c499939694bf45aab223f964b3caf8738baf99dff66dbda33d719a7145d2,172,True
+KXNBAWINMARGIN/page-001.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.626180+00:00,04c7bb21dce1cee1de648bb8e0e7f2db6b66ce32ee9e7a70c83dcae00ba5e9e7,200,False
+KXNBAWINMARGIN/page-002.json,https://api.elections.kalshi.com/trade-api/v2/events,all lifecycle states,2026-12-08T19:34:14.804765+00:00,a29bb35c34fbb2e3ed3201be0f3a1e007c46edc630b02b86b8da1e2cef98111a,142,True
