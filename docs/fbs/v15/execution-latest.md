@@ -1,3 +1,18 @@
+<!-- FBS_V179_EXECUTION -->
+# Latest verified FBS production run
+
+V179 run a7c10c274d7d4727813cfc1741ad7c5c checked the subscribed Kalshi markets at 2026-12-08T20:22:41.065203+00:00. It evaluated 9 registered studies, including 9 restored from verified checkpoints.
+
+[Current pregame board](forward/week.md) · [This run’s signed validation and source counts](owner-runs/v179/a7c10c274d7d4727813cfc1741ad7c5c/execution.json) · [Registered full-season bounds](research/2026-12-08-observed-before-cutoff/registered-bounds/)
+
+| Market | Model correct / graded | Kalshi correct / graded | Missing |
+|---|---:|---:|---:|
+| Spread | 488/901 | 460/901 | 0 |
+| Total | 480/901 | 447/901 | 0 |
+| Winner | 695/890 | 692/890 | 11 |
+
+<!-- END_FBS_V179_EXECUTION -->
+
 [V179 is qualified for the next owner launch](owner-runs/v179-qualified/README.md). Its cold run saved a checkpoint and its resumed run exited successfully. The production receipt below records V178.
 
 <!-- FBS_V178_EXECUTION -->

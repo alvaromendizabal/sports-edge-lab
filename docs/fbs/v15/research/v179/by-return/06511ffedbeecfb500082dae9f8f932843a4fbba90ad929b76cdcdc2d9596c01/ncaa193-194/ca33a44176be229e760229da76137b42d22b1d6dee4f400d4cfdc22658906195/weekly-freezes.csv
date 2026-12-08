@@ -1,0 +1,46 @@
+market,freeze_utc,held,eligible_previous_settlements,last_eligible_settlement,grid_fixed,reduced_choice,restricted_grid_choice
+winner,2026-08-24T07:00:00+00:00,8,0,,team residual 28d/2/0.5,team residual 28d/2/0.5,team residual 28d/2/0.5
+winner,2026-08-31T07:00:00+00:00,87,8,2026-08-30T05:42:41.228705+00:00,team residual 28d/2/0.5,team residual 28d/2/0.5,team residual 28d/2/0.5
+winner,2026-09-07T07:00:00+00:00,85,95,2026-09-07T03:46:15.787000+00:00,team residual 28d/2/0.5,team residual 28d/2/0.5,team residual 28d/2/0.5
+winner,2026-09-14T07:00:00+00:00,70,180,2026-09-13T07:37:08.458044+00:00,team residual 28d/2/0.5,team residual 28d/2/0.5,team residual 28d/2/0.5
+winner,2026-09-21T07:00:00+00:00,70,250,2026-09-20T06:42:24.599278+00:00,team residual 28d/2/0.5,team residual 28d/2/0.5,team residual 28d/2/0.5
+winner,2026-09-28T07:00:00+00:00,59,320,2026-09-27T06:47:06.552153+00:00,team residual 28d/2/0.5,team residual 28d/2/0.5,team residual 28d/2/0.5
+winner,2026-10-05T07:00:00+00:00,58,379,2026-10-04T07:17:07.201196+00:00,team residual 28d/2/0.5,team residual 28d/2/0.5,team residual 28d/2/0.5
+winner,2026-10-12T07:00:00+00:00,62,437,2026-10-11T06:36:58.702975+00:00,team residual 28d/2/0.5,team residual 28d/2/0.5,team residual 28d/2/0.5
+winner,2026-10-19T07:00:00+00:00,56,499,2026-10-18T06:48:27.192043+00:00,team residual 28d/2/0.5,team residual 28d/8/0.5,team residual 28d/8/0.5
+winner,2026-10-26T07:00:00+00:00,56,555,2026-10-25T05:58:32.665904+00:00,team residual 28d/2/0.5,prior-only offset intercept,control
+winner,2026-11-02T08:00:00+00:00,63,611,2026-11-01T06:37:03.657750+00:00,team residual 28d/2/0.5,control,control
+winner,2026-11-09T08:00:00+00:00,67,674,2026-11-08T07:17:17.117240+00:00,team residual 28d/2/0.5,control,control
+winner,2026-11-16T08:00:00+00:00,70,741,2026-11-15T21:22:24.762574+00:00,team residual 28d/2/0.5,control,control
+winner,2026-11-23T08:00:00+00:00,69,811,2026-11-22T07:28:24.387129+00:00,team residual 28d/2/0.5,control,control
+winner,2026-11-30T08:00:00+00:00,10,880,2026-11-29T07:26:51.008814+00:00,team residual 28d/2/0.5,team residual 28d/8/1,team residual 28d/8/1
+spread,2026-08-24T07:00:00+00:00,8,0,,team residual 84d/2/2,team residual 84d/2/2,team residual 84d/2/2
+spread,2026-08-31T07:00:00+00:00,90,8,2026-08-30T05:48:41.156248+00:00,team residual 84d/2/2,team residual 84d/2/2,team residual 84d/2/2
+spread,2026-09-07T07:00:00+00:00,87,98,2026-09-07T03:48:45.578243+00:00,team residual 84d/2/2,residual-only preseason stack,team residual 28d/8/0.5
+spread,2026-09-14T07:00:00+00:00,75,185,2026-09-13T07:38:28.424830+00:00,team residual 84d/2/2,prior-only offset intercept,team residual 28d/2/1
+spread,2026-09-21T07:00:00+00:00,71,260,2026-09-20T06:48:34.521135+00:00,team residual 84d/2/2,residual-only preseason stack,team residual 28d/24/0.5
+spread,2026-09-28T07:00:00+00:00,59,331,2026-09-27T06:48:26.459804+00:00,team residual 84d/2/2,residual-only preseason stack,team residual 28d/24/0.5
+spread,2026-10-05T07:00:00+00:00,58,390,2026-10-04T07:18:27.125762+00:00,team residual 84d/2/2,residual-only preseason stack,team residual 84d/24/0.5
+spread,2026-10-12T07:00:00+00:00,62,448,2026-10-11T06:38:23.670457+00:00,team residual 84d/2/2,residual-only preseason stack,team residual 84d/24/0.5
+spread,2026-10-19T07:00:00+00:00,56,510,2026-10-18T06:48:26.827137+00:00,team residual 84d/2/2,residual-only preseason stack,team residual 28d/24/0.5
+spread,2026-10-26T07:00:00+00:00,56,566,2026-10-25T05:58:27.435128+00:00,team residual 84d/2/2,team residual 28d/24/0.5,team residual 28d/24/0.5
+spread,2026-11-02T08:00:00+00:00,63,622,2026-11-01T06:38:23.564223+00:00,team residual 84d/2/2,residual-only preseason stack,team residual 0d/24/0.5
+spread,2026-11-09T08:00:00+00:00,67,685,2026-11-08T07:18:27.064070+00:00,team residual 84d/2/2,team residual 0d/24/0.5,team residual 0d/24/0.5
+spread,2026-11-16T08:00:00+00:00,70,752,2026-11-15T21:23:54.581071+00:00,team residual 84d/2/2,team residual 0d/24/0.5,team residual 0d/24/0.5
+spread,2026-11-23T08:00:00+00:00,69,822,2026-11-22T07:28:24.121987+00:00,team residual 84d/2/2,team residual 0d/24/0.5,team residual 0d/24/0.5
+spread,2026-11-30T08:00:00+00:00,10,891,2026-11-29T07:28:25.858369+00:00,team residual 84d/2/2,team residual 0d/24/0.5,team residual 0d/24/0.5
+total,2026-08-24T07:00:00+00:00,8,0,,team residual 84d/24/0.5,team residual 84d/24/0.5,team residual 84d/24/0.5
+total,2026-08-31T07:00:00+00:00,90,8,2026-08-30T05:48:41.117939+00:00,team residual 84d/24/0.5,team residual 84d/24/0.5,team residual 84d/24/0.5
+total,2026-09-07T07:00:00+00:00,87,98,2026-09-07T03:03:55.539155+00:00,team residual 84d/24/0.5,team residual 0d/8/2,team residual 0d/8/2
+total,2026-09-14T07:00:00+00:00,75,185,2026-09-13T07:38:28.410536+00:00,team residual 84d/24/0.5,prior-only offset intercept,team residual 84d/24/0.5
+total,2026-09-21T07:00:00+00:00,71,260,2026-09-20T06:48:34.531714+00:00,team residual 84d/24/0.5,team residual 28d/2/2,team residual 28d/2/2
+total,2026-09-28T07:00:00+00:00,59,331,2026-09-27T06:48:26.465522+00:00,team residual 84d/24/0.5,team residual 28d/2/2,team residual 28d/2/2
+total,2026-10-05T07:00:00+00:00,58,390,2026-10-04T07:18:37.140302+00:00,team residual 84d/24/0.5,team residual 28d/2/2,team residual 28d/2/2
+total,2026-10-12T07:00:00+00:00,62,448,2026-10-11T06:38:23.648615+00:00,team residual 84d/24/0.5,team residual 28d/2/2,team residual 28d/2/2
+total,2026-10-19T07:00:00+00:00,56,510,2026-10-18T06:48:26.780900+00:00,team residual 84d/24/0.5,team residual 28d/2/2,team residual 28d/2/2
+total,2026-10-26T07:00:00+00:00,56,566,2026-10-25T05:58:32.367081+00:00,team residual 84d/24/0.5,team residual 28d/2/2,team residual 28d/2/2
+total,2026-11-02T08:00:00+00:00,63,622,2026-11-01T06:38:18.528968+00:00,team residual 84d/24/0.5,team residual 28d/2/2,team residual 28d/2/2
+total,2026-11-09T08:00:00+00:00,67,685,2026-11-08T07:18:37.072935+00:00,team residual 84d/24/0.5,team residual 28d/8/2,team residual 28d/8/2
+total,2026-11-16T08:00:00+00:00,70,752,2026-11-15T21:23:29.575234+00:00,team residual 84d/24/0.5,team residual 84d/8/2,team residual 84d/8/2
+total,2026-11-23T08:00:00+00:00,69,822,2026-11-22T07:28:24.144750+00:00,team residual 84d/24/0.5,team residual 28d/24/1,team residual 28d/24/1
+total,2026-11-30T08:00:00+00:00,10,891,2026-11-29T07:28:30.864657+00:00,team residual 84d/24/0.5,team residual 28d/24/1,team residual 28d/24/1

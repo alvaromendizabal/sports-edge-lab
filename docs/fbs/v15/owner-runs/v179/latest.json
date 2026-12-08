@@ -1,0 +1,109 @@
+{
+  "completed": 901,
+  "matched": {
+    "spread": {
+      "best": 488,
+      "control": 460,
+      "missing": 0,
+      "paired": 901
+    },
+    "total": {
+      "best": 480,
+      "control": 447,
+      "missing": 0,
+      "paired": 901
+    },
+    "winner": {
+      "best": 695,
+      "control": 692,
+      "missing": 11,
+      "paired": 890
+    }
+  },
+  "lead_counts": {
+    "spread": 1,
+    "total": 1,
+    "winner": 12
+  },
+  "scope": "registered bounds and newly tested methods",
+  "new_study": {
+    "registration_id": "FBS_V178_NCAA193_194_RESTRICTED_PRESEASON_R1",
+    "new_candidates": 4,
+    "new_scorecards": 36,
+    "new_primary_votes": 10768,
+    "prospective_graded": 0
+  },
+  "source_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
+  "source_owner_as_of_utc": "2026-12-08T17:33:51.542863+00:00",
+  "quote_checked_utc": "2026-12-08T20:22:41.065203+00:00",
+  "forward": {
+    "live pair": 43,
+    "no reported pair": 76,
+    "last known pair": 4,
+    "awaiting participants": 21
+  },
+  "prior_verified_v178_run": "1376b90fb3df43eca746af861b475b46",
+  "prior_verified_v178_commit": "61ce7d2ed232a9075d22c2cef0699b6ae01de857",
+  "active_forward_missing_reference": [],
+  "proven_best": null,
+  "owner_run_id": "a7c10c274d7d4727813cfc1741ad7c5c",
+  "owner_executable_sha256": "154ca02e7e130128944c666d9632802c177d2b433558347902baf514895f094f",
+  "request_utc": "2026-12-08T20:22:24.144201+00:00",
+  "validated_studies": 9,
+  "restored_studies": 9,
+  "provider_event_menus": 49,
+  "provider_credits": 53,
+  "provider_errors": 0,
+  "subscribed_historical_audit": {
+    "candidate_rows": 0,
+    "checked_fixture_slots": 912,
+    "checked_requests": 170,
+    "checkpoints_verified": 2,
+    "errors": 0,
+    "fixture_count": 11,
+    "phase": "provider-anomaly",
+    "planned_fixture_slots": 50082,
+    "planned_time_slots": 11270,
+    "provider_calls_by_receiver": 0,
+    "provider_credits_in_saved_audit": 1090,
+    "report_sha256": "4206d1c9b21659bb803f955ca0315fec7404d448b3f8e992874a841698d4cc1f",
+    "unverified_fixture_ids": [],
+    "updated": "2026-12-08T18:52:55.189931+00:00",
+    "verified_candidates": 0,
+    "per_event_archive": {
+      "key": "tracks/ncaaf/derived/fbs_v179/source/missing-winner-event-history/reports/b1e3099e888b1e13d3f3eeae8024d793f3e1bfdf28328c0af8ee7fc76223a6ea.json",
+      "phase": "listing-window-enumerated",
+      "as_of": "2026-12-08T20:24:36.669601+00:00",
+      "requests": 49457,
+      "credits": 0,
+      "tiles": 60,
+      "http_404": 21092,
+      "intervals_without_pair": 28999,
+      "verified_candidates": 0,
+      "pending_candidate_ids": [],
+      "fixtures": 11,
+      "enumerated_listing_windows": 11,
+      "remaining_nominal_slots": 0
+    }
+  },
+  "dated_replay_outputs": {
+    "cohort-membership.csv": "dce486e49afdcc3268f41729641bd09ac61beced",
+    "fallback-winner-calls.csv": "9d746349ec87c2f1012fd318d3df2de2c3f16bbe",
+    "fallback-winner-scorecards.csv": "ad86bb04d7679d264692ab9eb69039dd083ef06d",
+    "nba204/2025-nominations.csv": "ae44f0845d1f3962606e4d73370aa2369f67624b",
+    "nba204/scorecards.csv": "c5422e39da0766d3a7630567936a72afa4bbfd9f",
+    "nba204/signed-choices.csv": "daa6f25ef2c7b03d6bcf6383391df1b9c62706db",
+    "nba204/verification.json": "357b0046e1e52e762298da66e83e479ef0cfb1b8",
+    "nba204/weekly-locks.csv": "c5ca121bf7351c3cf28fdb671b496a89cda9c076",
+    "nfl203/2025-fit-parameters.csv": "37578259b24a2fd6d90591233ac3649007b40c30",
+    "nfl203/scorecards.csv": "57c19801d1d2b838600b85fef6ac8d6bc174c129",
+    "nfl203/signed-choices.csv": "8b1d23767274d11db8178471a036f132fcbd7ff2",
+    "scorecards.csv": "b1e9aa5d2f85b0402abb883d12f1f9cb3e1bfe34"
+  },
+  "historical_acquisition": {
+    "state": "returned",
+    "exit": 0,
+    "previous_report": "tracks/ncaaf/derived/fbs_v178/source/missing-winner-event-history/reports/7ce9c3572774f5855689a05ed303537bffe99d07da0a9c97f3e991f167cf6588.json",
+    "report": "tracks/ncaaf/derived/fbs_v179/source/missing-winner-event-history/reports/b1e3099e888b1e13d3f3eeae8024d793f3e1bfdf28328c0af8ee7fc76223a6ea.json"
+  }
+}

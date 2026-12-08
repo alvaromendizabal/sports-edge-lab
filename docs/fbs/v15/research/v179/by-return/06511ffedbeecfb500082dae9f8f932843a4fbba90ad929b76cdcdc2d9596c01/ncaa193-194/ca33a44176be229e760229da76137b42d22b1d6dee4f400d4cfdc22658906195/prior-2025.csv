@@ -1,0 +1,7 @@
+market,policy,earlier_week_replay_2025_correct,applied_back_to_2025_correct,prior_graded,prior_kalshi_correct,chosen_prior_component,latest_training_settlement,first_held_freeze
+winner,prior-only offset intercept,,373,505,371,penalized intercept-only fit,2026-01-10T04:15:52.443206+00:00,2026-08-24T07:00:00+00:00
+winner,prior-only fixed residual,378,,505,371,team residual 28d/2/0.5,2026-01-10T04:15:52.443206+00:00,2026-08-24T07:00:00+00:00
+spread,prior-only offset intercept,,200,391,198,penalized intercept-only fit,2026-01-20T05:07:01.626517+00:00,2026-08-24T07:00:00+00:00
+spread,prior-only fixed residual,204,,391,198,team residual 84d/2/2,2026-01-20T05:07:01.626517+00:00,2026-08-24T07:00:00+00:00
+total,prior-only offset intercept,,186,356,199,penalized intercept-only fit,2026-01-20T05:10:31.104042+00:00,2026-08-24T07:00:00+00:00
+total,prior-only fixed residual,196,,356,199,team residual 84d/24/0.5,2026-01-20T05:10:31.104042+00:00,2026-08-24T07:00:00+00:00
