@@ -108,7 +108,7 @@
     "evidence": "certified",
     "full_control_population": 189,
     "control_correct": 99,
-    "eligible_comparison_records": 380,
+    "eligible_comparison_records": 383,
     "models_tied": 3,
     "top": [
       {
@@ -143,7 +143,7 @@
     "evidence": "observed",
     "full_control_population": 1206,
     "control_correct": 680,
-    "eligible_comparison_records": 380,
+    "eligible_comparison_records": 383,
     "models_tied": 3,
     "top": [
       {
@@ -652,7 +652,7 @@
     "evidence": "certified",
     "full_control_population": 71,
     "control_correct": 40,
-    "eligible_comparison_records": 46,
+    "eligible_comparison_records": 49,
     "models_tied": 7,
     "top": [
       {
@@ -719,7 +719,7 @@
     "evidence": "observed",
     "full_control_population": 377,
     "control_correct": 254,
-    "eligible_comparison_records": 46,
+    "eligible_comparison_records": 49,
     "models_tied": 5,
     "top": [
       {

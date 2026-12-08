@@ -51,7 +51,7 @@ The audit verified 6,485 distinct signed forecast files. Of the 3,487 covering 2
 
 [Best archive and matched-control results](../research/2026-12-07-evening/results.md) · [Recovered historical receipts](../research/2026-12-07-evening/recovery-audit.md) · [Earlier weekly transfer results](../research/2026-12-07/README.md)
 
-The independent two-season tournament study accounts for 268 games across four brackets. The 2024–25 spread and total products were unlisted. In 2025–26, historical provider observations supported 35 men’s spreads and 41 totals, and 36 women’s spreads and 64 totals. Each prior season has its own fixture accounting, clock checks and control results. [Historical tournament scorecards](../research/2026-12-07/historical-tournament/README.md)
+The receiver panel added 56 comparisons across both divisions. The separately registered NFL separate-team total rule added 12 more, with five-game shrinkage as its primary setting. [Separate-team total test](../research/2026-12-07-evening/separate-team-totals/README.md). The independent two-season tournament study accounts for 268 games across four brackets. The 2024–25 spread and total products were unlisted. In 2025–26, historical provider observations supported 35 men’s spreads and 41 totals, and 36 women’s spreads and 64 totals. Each prior season has its own fixture accounting, clock checks and control results. [Historical tournament scorecards](../research/2026-12-07/historical-tournament/README.md)
 
 ## Why games have no certified grade
 
@@ -68,4 +68,4 @@ The independent two-season tournament study accounts for 268 games across four b
 | Women | Certified total | 1,887 | as-of schedule witness missing (1,504), market-wide choice unresolved (306), no verified two-sided cutoff quote (54), native event/menu mapping unavailable (23) |
 | Women | Best-observed total | 1,581 | as-of schedule witness missing (1,504), no verified two-sided cutoff quote (54), native event/menu mapping unavailable (23) |
 
-Every ungraded game retains its identifier and evidence gap in the linked ledgers. The available NCAA schedules include announced fixtures and named postseason games. Newly announced games and unresolved tournament slots can change the census.
+The school-source repair identifies the proven start for eight games counted as missing a tip in the exact archive. The associated new provider snapshots still precede the required exact price clock. Every ungraded game retains its identifier and evidence gap in the linked ledgers. The available NCAA schedules include announced fixtures and named postseason games. Newly announced games and unresolved tournament slots can change the census.
