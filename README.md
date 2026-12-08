@@ -13,11 +13,33 @@ The full-season ledgers cover 6,087 men’s games and 5,786 women’s games. The
 
 As of December 08, 09:33 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
+<!-- FBS_ACTIVE_COMPARISON -->
+**Latest two-sided prices at or before T−15**
+
+| Market | Fixed on matched | Highest observed on matched | Kalshi on matched | Missing finals | Extra correct for 70% (highest) |
+|---|---:|---:|---:|---:|---:|
+| Winner | 659/890 | 695/890 | 692/890 | 11 | 0 |
+| Spread | 448/901 | 488/901 | 460/901 | 0 | 143 |
+| Total | 427/901 | 480/901 | 447/901 | 0 | 151 |
+
+Three winner methods tied at 695/890. Two use registered confidence rules on the archived tree and football ridge forecasts. The third is the forecast-only preseason stack transferred from NFL register entry 187. Its calibration used only 2025 FBS outcomes. The tie was observed in 2026 validation.
+
+The highest observed policies were ranked on 2026 outcomes. Independent validation has yet to establish a best model.
+
+In a separate all-901 outright comparison, the two original model leaders each scored 704/901. Kalshi scored 703/901 when 11 positive-volume last trades supplemented the 890 two-sided controls.
+
+[All 4,472 signed leader picks and grades](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/named-game-results.csv) · [Every official fixture and active market status](docs/fbs/v15/current/season-active.csv) · [Validation and missing games](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/README.md)
+
+**V173 locked decisions and exact-price proof**
+
+The following table preserves the contracts in the December 8 production checkpoint.
+<!-- /FBS_ACTIVE_COMPARISON -->
+
 | Market | Price evidence | Fixed model | Highest observed | Overall leader on matched | Highest matched-only | Kalshi on matched |
 |---|---|---:|---:|---:|---:|---:|
-| Winner | Latest observed at or before T−15 | 670/901 | 704/901 | 678/874 | 680/874 | 677/874 |
-| Spread | Latest observed at or before T−15 | 447/899 | 488/899 | 488/899 | 488/899 | 460/899 |
-| Total | Latest observed at or before T−15 | 426/900 | 479/900 | 479/900 | 479/900 | 446/900 |
+| Winner | V173 locked observed | 670/901 | 704/901 | 678/874 | 680/874 | 677/874 |
+| Spread | V173 locked observed | 447/899 | 488/899 | 488/899 | 488/899 | 460/899 |
+| Total | V173 locked observed | 426/900 | 479/900 | 479/900 | 479/900 | 446/900 |
 | Spread | Market-wide best proven at exact T−15 | 330/658 | 359/658 | 359/658 | 359/658 | 331/658 |
 | Total | Market-wide best proven at exact T−15 | 284/606 | 336/606 | 336/606 | 336/606 | 300/606 |
 
@@ -46,7 +68,7 @@ No FBS-involved game is scheduled for 2026-12-08.
 
 [Production feature-removal comparisons](docs/fbs/v15/current/held-week-ablations.json) · 76 of 76 completed on held weeks. The last recorded comparison computed 0 and reused 76.
 
-[Held-week tests, uncertainty and transfer results](docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](docs/fbs/v15/owner-runs/README.md) · [Season scorecards](docs/fbs/v15/current/README.md) · [Every fixture](docs/fbs/v15/current/season.csv) · [Forward issues](docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](docs/fbs/v15/current/coverage-gaps.csv.gz)
+[Held-week tests, uncertainty and transfer results](docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](docs/fbs/v15/owner-runs/README.md) · [Season scorecards](docs/fbs/v15/current/README.md) · [Every fixture](docs/fbs/v15/current/season-active.csv) · [Forward issues](docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](docs/fbs/v15/current/coverage-gaps.csv.gz)
 
 [Current subscription prices, latest issue times and all remaining fixtures](docs/fbs/v15/forward/20261208T174425Z/README.md)
 <!-- /FBS_V15_VALIDATION -->

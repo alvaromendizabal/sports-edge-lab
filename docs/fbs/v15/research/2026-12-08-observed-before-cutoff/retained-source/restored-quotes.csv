@@ -1,0 +1,35 @@
+game_id,kind,away,home,cutoff,prior_quote_utc,close_utc,pregame_earlier_seconds,observed_tickers,yes_label,no_label,native_result,official_result,kalshi_pick,kalshi_correct
+401856771,winner,Nicholls,Kansas State,2026-09-05T22:45:00+00:00,,2026-09-05T19:00:00+00:00,13500,1,Kansas State,Nicholls,YES,YES,YES,1
+401856774,winner,Morgan State,Arizona State,2026-09-06T01:45:00+00:00,,2026-09-03T23:00:00+00:00,182700,1,Arizona State,Morgan State,YES,YES,YES,1
+401856791,winner,UT Martin,West Virginia,2026-09-12T16:45:00+00:00,,2026-09-10T01:00:00+00:00,229500,1,West Virginia,UT Martin,YES,YES,YES,1
+401856793,total,Northern Illinois,Arizona,2026-09-20T02:15:00+00:00,2026-09-20T02:10:30Z,2026-09-20T02:14:00+00:00,60,4,Over 50.5,Under 50.5,YES,YES,NO,0
+401858446,winner,Utah State,Washington,2026-09-12T19:15:00+00:00,,2026-09-12T19:14:00+00:00,60,1,Washington,Utah State,YES,YES,YES,1
+401860879,winner,Portland State,San Diego State,2026-09-06T01:15:00+00:00,,2026-09-05T19:00:00+00:00,22500,1,San Diego State,Portland State,YES,YES,YES,1
+401860890,winner,Duquesne,Washington State,2026-09-19T19:15:00+00:00,,2026-09-19T19:14:00+00:00,60,1,Washington State,Duquesne,YES,YES,YES,1
+401862772,winner,UT Martin,Memphis,2026-09-19T22:45:00+00:00,,2026-09-19T22:00:00+00:00,2700,1,Memphis,UT Martin,YES,YES,YES,1
+401862783,spread,Houston Christian,North Texas,2026-09-26T23:15:00+00:00,,2026-09-26T23:14:00+00:00,60,5,North Texas -38.5,Houston Christian +38.5,YES,YES,NO,0
+401862793,spread,Samford,UAB,2026-10-03T19:15:00+00:00,,2026-10-03T19:12:00+00:00,180,7,UAB -30.5,Samford +30.5,NO,NO,YES,0
+401862815,total,Temple,East Carolina,2026-10-31T18:45:00+00:00,2026-10-31T18:40:25Z,2026-10-31T18:44:00+00:00,60,1,Over 51.5,Under 51.5,NO,NO,YES,0
+401864494,winner,San José State,USC,2026-08-29T18:45:00+00:00,,2026-08-29T16:00:00+00:00,9900,1,USC,San José State,YES,YES,YES,1
+401864498,winner,Central Michigan,New Mexico,2026-09-06T01:45:00+00:00,2026-09-06T01:40:15Z,2026-09-06T01:44:00+00:00,60,1,New Mexico,Central Michigan,YES,YES,YES,1
+401864499,winner,Fordham,North Dakota State,2026-09-05T19:15:00+00:00,,2026-09-05T03:00:00+00:00,58500,1,North Dakota State,Fordham,YES,YES,YES,1
+401864504,winner,Cal Poly,San José State,2026-09-13T00:45:00+00:00,,2026-09-13T00:00:00+00:00,2700,1,San José State,Cal Poly,YES,YES,YES,1
+401864507,total,North Dakota State,Sacramento State,2026-09-20T02:15:00+00:00,,2026-09-20T02:14:00+00:00,60,4,Over 51.5,Under 51.5,NO,NO,NO,1
+401864522,winner,Northern Illinois,Wyoming,2026-10-17T19:15:00+00:00,2026-10-17T19:10:22Z,2026-10-17T19:14:00+00:00,60,2,Wyoming,Northern Illinois,YES,YES,YES,1
+401866411,winner,Mississippi Valley State,Sacramento State,2026-09-06T01:45:00+00:00,,2026-09-05T19:00:00+00:00,24300,1,Sacramento State,Mississippi Valley State,YES,YES,YES,1
+401866413,winner,Stony Brook,Ball State,2026-09-12T17:45:00+00:00,,2026-09-12T17:00:00+00:00,2700,1,Ball State,Stony Brook,YES,YES,YES,1
+401866424,winner,Stonehill,Massachusetts,2026-09-19T19:15:00+00:00,2026-09-19T19:10:15Z,2026-09-19T19:14:00+00:00,60,1,Massachusetts,Stonehill,YES,YES,YES,1
+401866430,total,Akron,Central Michigan,2026-10-03T19:15:00+00:00,2026-10-03T19:10:04Z,2026-10-03T19:14:00+00:00,60,4,Over 47.5,Under 47.5,YES,YES,NO,0
+401866476,winner,Miami (OH),Central Michigan,2026-10-24T16:45:00+00:00,2026-10-24T16:40:30Z,2026-10-24T16:44:00+00:00,60,1,Miami (OH),Central Michigan,YES,YES,YES,1
+401867973,winner,Norfolk State,Old Dominion,2026-09-05T21:45:00+00:00,,2026-09-05T19:00:00+00:00,9900,1,Old Dominion,Norfolk State,YES,YES,YES,1
+401869129,winner,Northwestern State,Louisiana Tech,2026-09-05T23:15:00+00:00,,2026-09-03T23:00:00+00:00,173700,1,Louisiana Tech,Northwestern State,YES,YES,YES,1
+401869927,total,Georgia State,App State,2026-11-07T19:15:00+00:00,2026-11-07T19:10:13Z,2026-11-07T19:14:00+00:00,60,2,Over 52.5,Under 52.5,YES,YES,YES,1
+401869938,total,Arkansas State,Louisiana Tech,2026-11-21T23:45:00+00:00,2026-11-21T23:40:25Z,2026-11-21T23:44:00+00:00,60,1,Over 54.5,Under 54.5,NO,NO,YES,0
+401869953,winner,Georgia Southern,Troy,2026-11-21T20:45:00+00:00,2026-11-21T20:40:21Z,2026-11-21T20:44:00+00:00,60,2,Troy,Georgia Southern,NO,NO,NO,1
+401869955,winner,Georgia State,Kennesaw State,2026-09-12T22:45:00+00:00,,2026-09-12T22:44:00+00:00,60,1,Kennesaw State,Georgia State,NO,NO,YES,0
+401871046,winner,Lindenwood,Missouri State,2026-09-12T22:45:00+00:00,,2026-09-12T22:44:00+00:00,60,1,Missouri State,Lindenwood,YES,YES,YES,1
+401871074,total,Missouri State,Florida International,2026-11-07T20:45:00+00:00,2026-11-07T20:40:20Z,2026-11-07T20:44:00+00:00,60,1,Over 49.5,Under 49.5,NO,NO,NO,1
+401871074,winner,Missouri State,Florida International,2026-11-07T20:45:00+00:00,2026-11-07T20:40:20Z,2026-11-07T20:44:00+00:00,60,2,Florida International,Missouri State,YES,YES,YES,1
+401871075,winner,Sam Houston,Jacksonville State,2026-11-07T23:45:00+00:00,2026-11-07T23:40:27Z,2026-11-07T23:44:00+00:00,60,2,Jacksonville State,Sam Houston,YES,YES,YES,1
+401871076,winner,Western Kentucky,Middle Tennessee,2026-11-07T20:15:00+00:00,2026-11-07T20:10:30Z,2026-11-07T20:14:00+00:00,60,2,Middle Tennessee,Western Kentucky,YES,YES,NO,0
+401871100,winner,Troy,South Alabama,2026-11-14T23:45:00+00:00,2026-11-14T23:40:33Z,2026-11-14T23:44:00+00:00,60,2,South Alabama,Troy,YES,YES,YES,1

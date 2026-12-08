@@ -1,0 +1,44 @@
+market,family,policy,matched_model,matched_n,matched_kalshi,direct,common_fallback,registered_control_fallback,model_only,kalshi_only
+winner,football feature and scoring policies / established,joint_margin_d9eb3e276103,679,890,692,880,10,0,28,41
+winner,team scoring and graph transfers / established,v160_past42day_pool,683,890,692,874,16,0,22,31
+winner,NFL and basketball disagreement gates / established,registered close-band switch,659,890,692,890,0,0,39,72
+winner,held-week calibrated models and feature removals / established,native_calibration,693,890,692,890,0,0,12,11
+winner,registered score distribution transport / established,stack_local160_disagreement_gate,673,890,692,890,0,0,31,50
+winner,postseason football transfers / established,bowl4_market_equal,660,890,692,592,298,0,39,71
+winner,six archive ensembles / established,accuracy_select_vote,677,890,692,890,0,0,23,38
+winner,NBA full earlier-season single choice,football / joint_margin_d9eb3e276103,679,890,692,880,10,0,28,41
+spread,"1,485 repriced signed-margin policies","s157:3,0,1:6:3:disagree_gross",465,901,460,901,0,0,171,166
+spread,football feature and scoring policies / certified,joint_margin_14f9034d5b83,447,901,460,648,253,0,215,228
+spread,football feature and scoring policies / observed,joint_margin_14f9034d5b83,449,901,460,887,14,0,217,228
+spread,team scoring and graph transfers / certified,ridge2020_local160,448,901,460,658,243,0,230,242
+spread,team scoring and graph transfers / observed,v160_team8_half_ask,445,901,460,863,38,0,207,222
+spread,NFL and basketball disagreement gates / certified,registered close-band switch,438,901,460,658,243,0,178,200
+spread,NFL and basketball disagreement gates / observed,registered close-band switch,445,901,460,897,4,0,163,178
+spread,native-neighbor transfers / certified,secondary_neighbors_only,451,901,460,633,268,0,122,131
+spread,native-neighbor transfers / observed,secondary_neighbors_only,463,901,460,839,62,0,87,84
+spread,held-week calibrated models and feature removals / certified,sport_calibration,445,901,460,658,243,0,226,241
+spread,held-week calibrated models and feature removals / observed,sport_calibration,445,901,460,897,4,0,219,234
+spread,registered score distribution transport / certified,equal_global,451,901,460,658,243,0,230,239
+spread,registered score distribution transport / observed,equal_global,456,901,460,897,4,0,231,235
+spread,postseason football transfers / certified,bowl4_points,443,901,460,455,446,0,236,253
+spread,postseason football transfers / observed,bowl4_on_postseason,448,901,460,0,901,0,230,242
+spread,six archive ensembles / certified,agreement,448,901,460,323,578,0,230,242
+spread,six archive ensembles / observed,agreement,448,901,460,431,470,0,230,242
+spread,NBA full earlier-season single choice,football / joint_margin_14f9034d5b83,449,901,460,887,14,0,217,228
+total,football feature and scoring policies / certified,trees2020_point,449,901,447,606,295,0,207,205
+total,football feature and scoring policies / observed,score_native_blend_25,427,901,447,892,9,0,130,150
+total,team scoring and graph transfers / certified,shorter_gross_ask_payout,443,901,447,606,295,0,58,62
+total,team scoring and graph transfers / observed,shorter_gross_ask_payout,449,901,447,892,9,0,3,1
+total,NFL and basketball disagreement gates / certified,registered close-band switch,426,901,447,606,295,0,132,153
+total,NFL and basketball disagreement gates / observed,registered close-band switch,431,901,447,892,9,0,113,129
+total,native-neighbor transfers / certified,primary_half_native,447,901,447,545,356,0,95,95
+total,native-neighbor transfers / observed,primary_half_native,452,901,447,752,149,0,58,53
+total,held-week calibrated models and feature removals / certified,adjacent_increment,446,901,447,606,295,0,183,184
+total,held-week calibrated models and feature removals / observed,sport_native,441,901,447,892,9,0,149,155
+total,registered score distribution transport / certified,stack_local160_disagreement_gate,436,901,447,606,295,0,159,170
+total,registered score distribution transport / observed,stack_local160_market_half,435,901,447,892,9,0,162,174
+total,postseason football transfers / certified,bowl4_agreement,433,901,447,267,634,0,190,204
+total,postseason football transfers / observed,bowl4_market_equal,428,901,447,621,280,0,193,212
+total,six archive ensembles / certified,agreement,427,901,447,399,502,0,196,216
+total,six archive ensembles / observed,agreement,427,901,447,556,345,0,196,216
+total,NBA full earlier-season single choice,football / score_native_blend_25,427,901,447,892,9,0,130,150

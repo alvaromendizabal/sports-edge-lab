@@ -1,0 +1,77 @@
+[
+  {
+    "market": "winner",
+    "returned_snapshot": {
+      "eligible_games": 890,
+      "at_cutoff": 816,
+      "one_to_five_minutes_before_or_equal": 62,
+      "under_or_equal_5m_total": 878,
+      "over_5m_under_or_equal_1h": 3,
+      "over_1h_under_or_equal_24h": 6,
+      "over_24h": 3,
+      "p50_seconds": 0.0,
+      "max_seconds": 229500
+    },
+    "quote": {
+      "eligible_games": 890,
+      "at_cutoff": 816,
+      "one_to_five_minutes_before_or_equal": 60,
+      "under_or_equal_5m_total": 876,
+      "over_5m_under_or_equal_1h": 5,
+      "over_1h_under_or_equal_24h": 6,
+      "over_24h": 3,
+      "p50_seconds": 0.0,
+      "max_seconds": 229500
+    }
+  },
+  {
+    "market": "spread",
+    "returned_snapshot": {
+      "eligible_games": 901,
+      "at_cutoff": 897,
+      "one_to_five_minutes_before_or_equal": 4,
+      "under_or_equal_5m_total": 901,
+      "over_5m_under_or_equal_1h": 0,
+      "over_1h_under_or_equal_24h": 0,
+      "over_24h": 0,
+      "p50_seconds": 0,
+      "max_seconds": 264
+    },
+    "quote": {
+      "eligible_games": 901,
+      "at_cutoff": 897,
+      "one_to_five_minutes_before_or_equal": 4,
+      "under_or_equal_5m_total": 901,
+      "over_5m_under_or_equal_1h": 0,
+      "over_1h_under_or_equal_24h": 0,
+      "over_24h": 0,
+      "p50_seconds": 0,
+      "max_seconds": 282
+    }
+  },
+  {
+    "market": "total",
+    "returned_snapshot": {
+      "eligible_games": 901,
+      "at_cutoff": 892,
+      "one_to_five_minutes_before_or_equal": 9,
+      "under_or_equal_5m_total": 901,
+      "over_5m_under_or_equal_1h": 0,
+      "over_1h_under_or_equal_24h": 0,
+      "over_24h": 0,
+      "p50_seconds": 0,
+      "max_seconds": 264
+    },
+    "quote": {
+      "eligible_games": 901,
+      "at_cutoff": 892,
+      "one_to_five_minutes_before_or_equal": 9,
+      "under_or_equal_5m_total": 901,
+      "over_5m_under_or_equal_1h": 0,
+      "over_1h_under_or_equal_24h": 0,
+      "over_24h": 0,
+      "p50_seconds": 0,
+      "max_seconds": 284
+    }
+  }
+]

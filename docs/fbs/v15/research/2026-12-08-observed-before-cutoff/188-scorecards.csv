@@ -1,0 +1,61 @@
+panel,market,policy,correct,graded,kalshi_correct,incumbent_correct,model_only,kalshi_only,families,settings,absent_settlement_clocks
+latest available including cached native,spread,one representative per family,455,899,460,440,64,69,4,1603,0
+latest available including cached native,spread,three distinct settings per family,460,899,460,440,70,70,4,1603,0
+latest available including cached native,spread,three earlier-leading families,462,899,460,440,87,85,4,1603,0
+latest available including cached native,spread,two-thirds override of incumbent,440,899,460,440,147,167,4,1603,0
+latest available including cached native,spread,original weekly incumbent,440,899,460,440,147,167,4,1603,0
+latest available including cached native,total,one representative per family,438,900,446,436,103,111,4,1603,0
+latest available including cached native,total,three distinct settings per family,439,900,446,436,99,106,4,1603,0
+latest available including cached native,total,three earlier-leading families,449,900,446,436,134,131,4,1603,0
+latest available including cached native,total,two-thirds override of incumbent,436,900,446,436,175,185,4,1603,0
+latest available including cached native,total,original weekly incumbent,436,900,446,436,175,185,4,1603,0
+latest available including cached native,winner,one representative per family,673,874,677,675,3,7,3,1567,0
+latest available including cached native,winner,three distinct settings per family,673,874,677,675,2,6,3,1567,0
+latest available including cached native,winner,three earlier-leading families,673,874,677,675,3,7,3,1567,0
+latest available including cached native,winner,two-thirds override of incumbent,673,874,677,675,3,7,3,1567,0
+latest available including cached native,winner,original weekly incumbent,675,874,677,675,6,8,3,1567,0
+native certified or established,spread,one representative per family,325,658,331,332,64,70,4,1603,0
+native certified or established,spread,three distinct settings per family,326,658,331,332,65,70,4,1603,0
+native certified or established,spread,three earlier-leading families,328,658,331,332,96,99,4,1603,0
+native certified or established,spread,two-thirds override of incumbent,332,658,331,332,125,124,4,1603,0
+native certified or established,spread,original weekly incumbent,332,658,331,332,125,124,4,1603,0
+native certified or established,total,one representative per family,298,606,300,292,58,60,4,1603,0
+native certified or established,total,three distinct settings per family,293,606,300,292,55,62,4,1603,0
+native certified or established,total,three earlier-leading families,315,606,300,292,98,83,4,1603,0
+native certified or established,total,two-thirds override of incumbent,292,606,300,292,80,88,4,1603,0
+native certified or established,total,original weekly incumbent,292,606,300,292,80,88,4,1603,0
+native certified or established,winner,one representative per family,587,780,591,589,3,7,3,1567,0
+native certified or established,winner,three distinct settings per family,587,780,591,589,2,6,3,1567,0
+native certified or established,winner,three earlier-leading families,587,780,591,589,3,7,3,1567,0
+native certified or established,winner,two-thirds override of incumbent,587,780,591,589,3,7,3,1567,0
+native certified or established,winner,original weekly incumbent,589,780,591,589,6,8,3,1567,0
+native observed,spread,one representative per family,456,897,458,438,67,69,4,1603,0
+native observed,spread,three distinct settings per family,459,897,458,438,71,70,4,1603,0
+native observed,spread,three earlier-leading families,464,897,458,438,90,84,4,1603,0
+native observed,spread,two-thirds override of incumbent,438,897,458,438,147,167,4,1603,0
+native observed,spread,original weekly incumbent,438,897,458,438,147,167,4,1603,0
+native observed,total,one representative per family,435,892,444,433,102,111,4,1603,0
+native observed,total,three distinct settings per family,436,892,444,433,98,106,4,1603,0
+native observed,total,three earlier-leading families,446,892,444,433,133,131,4,1603,0
+native observed,total,two-thirds override of incumbent,433,892,444,433,174,185,4,1603,0
+native observed,total,original weekly incumbent,433,892,444,433,174,185,4,1603,0
+provider observed,spread,one representative per family,333,630,330,320,35,32,4,1603,0
+provider observed,spread,three distinct settings per family,325,630,330,320,47,52,4,1603,0
+provider observed,spread,three earlier-leading families,333,630,330,320,35,32,4,1603,0
+provider observed,spread,two-thirds override of incumbent,322,630,330,320,72,80,4,1603,0
+provider observed,spread,original weekly incumbent,320,630,330,320,77,87,4,1603,0
+provider observed,total,one representative per family,383,765,383,379,52,52,4,1603,0
+provider observed,total,three distinct settings per family,397,765,383,379,59,45,4,1603,0
+provider observed,total,three earlier-leading families,393,765,383,379,86,76,4,1603,0
+provider observed,total,two-thirds override of incumbent,375,765,383,379,104,112,4,1603,0
+provider observed,total,original weekly incumbent,379,765,383,379,111,115,4,1603,0
+provider observed,winner,one representative per family,576,765,578,579,8,10,3,1567,0
+provider observed,winner,three distinct settings per family,576,765,578,579,6,8,3,1567,0
+provider observed,winner,three earlier-leading families,576,765,578,579,8,10,3,1567,0
+provider observed,winner,two-thirds override of incumbent,576,765,578,579,8,10,3,1567,0
+provider observed,winner,original weekly incumbent,579,765,578,579,11,10,3,1567,0
+native expanded exact winner,winner,one representative per family,616,816,620,618,3,7,3,1567,0
+native expanded exact winner,winner,three distinct settings per family,617,816,620,618,3,6,3,1567,0
+native expanded exact winner,winner,three earlier-leading families,616,816,620,618,3,7,3,1567,0
+native expanded exact winner,winner,two-thirds override of incumbent,616,816,620,618,3,7,3,1567,0
+native expanded exact winner,winner,original weekly incumbent,618,816,620,618,6,8,3,1567,0

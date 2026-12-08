@@ -1,8 +1,11 @@
+import csv
 import hashlib
 import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
+from dashboard import attach_active
 from dashboard import display_pick, exact_fixture_target, fixture_target, latest_issue, owner_scorecards, scorecard_table
 
 class DashboardIssueTests(unittest.TestCase):
@@ -70,6 +73,39 @@ class PublishedScorecardTests(unittest.TestCase):
             (folder / "v173-scope.json").write_text("{}")
             with self.assertRaisesRegex(ValueError, "Incorrect published FBS member"):
                 winner_row()
+
+    def test_active_fixture_rows_match_owner_and_signed_scorecard(self):
+        fixtures = [dict(game_id="1", home="Home", away="Away", status="completed", cutoff_utc="T",
+                         home_score="10", away_score="3")]
+        data = {"manifest": "current", "games": [[] for _ in fixtures]}
+        row = dict(fixtures[0])
+        markets = ("winner", "spread", "total")
+        for market in markets:
+            for name, value in {"status": "selected", "fixed_pick": "Home", "fixed_correct": "1",
+                                "kalshi_correct": "0"}.items():
+                row[market + "_active_" + name] = value
+        with tempfile.TemporaryDirectory() as tmp, patch("dashboard.CURRENT", Path(tmp)):
+            ledger = Path(tmp) / "season-active.csv"
+            summary = Path(tmp) / "active-comparison.json"
+            with ledger.open("w", newline="") as stream:
+                writer = csv.DictWriter(stream, list(row))
+                writer.writeheader()
+                writer.writerow(row)
+            score = {"verified_owner_manifest": "older", "fixture_count": 1,
+                     "fixture_ledger_sha256": hashlib.sha256(ledger.read_bytes()).hexdigest(),
+                     "scorecards": [{"market": m, "graded": 1, "fixed": 1, "kalshi": 0} for m in markets]}
+            summary.write_text(json.dumps(score))
+            attach_active(data, fixtures)
+            self.assertNotIn("active", data)
+            data["games"] = [[None] * 8]
+            score["verified_owner_manifest"] = "current"
+            summary.write_text(json.dumps(score))
+            attach_active(data, fixtures)
+            self.assertEqual(data["games"][0][8][0], ["selected", "Home", "True", "False"])
+            score["scorecards"][0]["fixed"] = 0
+            summary.write_text(json.dumps(score))
+            with self.assertRaisesRegex(ValueError, "grades differ"):
+                attach_active(data, fixtures)
 
     def test_quote_issue_and_source_gap_survive_render(self):
         pick = {"pick": "Away +3.5", "model_probability": "0.6",
