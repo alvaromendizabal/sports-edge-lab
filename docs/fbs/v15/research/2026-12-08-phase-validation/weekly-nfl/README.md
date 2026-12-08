@@ -21,3 +21,7 @@ The available training evidence comprised 780 original outright contracts, 897 b
 Across 45 weekly market freezes the replay produced 74,987 held decisions and 92 scorecards. These totals count the same fixture repeatedly across policies and quote cohorts. This study produced zero independently issued forecasts. The signed component reports had previously exposed 2026 outcomes. The 2025–26 NBA and NCAA samples and the donor's NFL results contributed zero football grades.
 
 [Matched scorecards, route counts and 95% intervals](scorecards.csv) · [Verification and source hashes](verification.json) · [Independent recount and held-week perturbation](independent-recount.json) · [Shared register dispositions](register-review.csv)
+
+[Exact inputs for the remaining cross-family replay and per-family counts](portfolio-inputs.md)
+
+A separate clock check joined all 1,704 earlier FBS phase-selection targets to their actual settlement clocks. In every one of the five comparison panels, the last regular-season selection game settled before the first 2025 postseason target. Every 2025 postseason target settled before the first 2026 cutoff. [Season and postseason clock checks](phase-clock-readback.json)
