@@ -1,0 +1,28 @@
+[
+  {
+    "width": 390,
+    "fixtures": 16,
+    "market_rows": 48,
+    "verified_views": [
+      "saved",
+      "leader"
+    ],
+    "market_details": "pass",
+    "date_navigation": "pass",
+    "horizontal_overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "fixtures": 16,
+    "market_rows": 48,
+    "verified_views": [
+      "saved",
+      "leader"
+    ],
+    "market_details": "pass",
+    "date_navigation": "pass",
+    "horizontal_overflow": false,
+    "errors": []
+  }
+]
