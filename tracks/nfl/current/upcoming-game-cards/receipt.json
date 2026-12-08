@@ -1,7 +1,9 @@
 {
-  "published_issue_utc": "2026-12-08T00:46:52.897993+00:00",
+  "published_issue_utc": "2026-12-08T01:12:01.986044+00:00",
   "provider": "The Odds API",
   "bookmaker": "Kalshi",
+  "fixtures": 16,
+  "fixture_markets": 48,
   "market_keys": [
     "h2h",
     "spreads",
@@ -9,28 +11,29 @@
     "alternate_spreads",
     "alternate_totals"
   ],
-  "fixtures": 16,
-  "fixture_markets": 48,
   "provider_paired_picks": 28,
   "provider_winner_distinct_yes_quotes": 15,
   "last_paired_issues_retained": 18,
   "pending_lines": 2,
-  "provider_spread_pairs": 360,
-  "provider_total_pairs": 266,
-  "scope": "latest pregame; excluded from historical accuracy",
-  "raw_return_sha256": "99d35ed3756bedd8fac2c42a0403b76f107f303af90f94027f497950f15a9e4c",
-  "h2h_lay_probe_sha256": "ea182618643c5afd36a3060376c7cb9038986e24d3e88d00a38768e1d4f033ab",
-  "prior_board_commit": "3370dc044c77ccf66f6e2beeeaaf11c50860c75f",
-  "provider_last_update_from": "2026-12-08T00:42:40Z",
-  "provider_last_update_to": "2026-12-08T00:42:40Z",
-  "requests_from_utc": "2026-12-08T00:42:53.847205+00:00",
-  "requests_to_utc": "2026-12-08T00:42:54.797303+00:00",
-  "replayed_rows_sha256": "3de37b454f90a6f564f020eeb3ab0b75cea0729ce6b33198a7582c4a69e2be5b",
-  "previous_issue_utc": "2026-12-08T00:27:40.912083+00:00",
-  "changed_saved_picks_since_previous": 3,
-  "source_note": "Rounded decimal offers from provider. Unbound rival sides keep market-wide ranks open.",
-  "floor_check": "Five valid alternate spread sides with displayed decimal gross payout 1.00 included. All selected rows reproduced on their original issue clocks.",
-  "previous_board_commit": "fbdde28adc28b1c0271f8a09819a09ccebf21409",
-  "source_qualification_preview_issued_utc": "2026-12-08T00:42:55.289782+00:00",
-  "public_board_origin": "Independent repricing of verified saved NFL distributions and the previously frozen leader policy. Paid source bytes were already held from a bounded acceptance run."
+  "provider_pairs": {
+    "spread": 360,
+    "total": 266
+  },
+  "scope": "Latest pregame, outside historical grade",
+  "raw_return_sha256": "42ca09bd3004e9321eaa4622b5ced274917ceb3512ada1d63016c2534d444c3c",
+  "previous_board_commit": "817b97aeec802fd3acb888dd2150f23a3420c1b9",
+  "received_utc_min": "2026-12-08T01:09:51.679338+00:00",
+  "received_utc_max": "2026-12-08T01:09:52.274096+00:00",
+  "provider_last_update_from": "2026-12-08T01:09:39Z",
+  "provider_last_update_to": "2026-12-08T01:09:40Z",
+  "changed_saved_picks": [
+    {
+      "game_id": "2026_14_MIN_NE",
+      "market": "spread",
+      "previous": "NE +4.5",
+      "latest": "NE +5.5"
+    }
+  ],
+  "sealed_rows_sha256": "0de8bcad93b8ce49299a1a602ee64b494cdafe9b8971a96beaa1662cfffbe0fe",
+  "csv_sha256": "a2bb740670a2a6cfd6c0674e3d4efafa6be16ad923debf473ca083f69eac36ee"
 }
