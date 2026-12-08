@@ -2,6 +2,13 @@
 
 ## December 8–15, 2026 · Pacific
 
+### 09:55 Pacific market update
+
+The 09:55:26 issue covers all 43 games and 129 market slots. The subscription returned 97 qualifying pairs and six fresh selections from quotes updated at 09:55:08. The Atlanta–Boston total moved to 216.5 and the Memphis spread moved to +9.5. Eighteen priced picks retain earlier clocks. Each of the other 105 slots names the missing quote.
+
+[Full season CSV](2026-12-08/season-markets-0955.csv.gz) · [All venue listings and gaps](2026-12-08/season-coverage-0955.md) · [Immutable 09:55 board](owner-runs/20261208T175525.369126Z-5a445282/pregame/receipt.json)
+
+
 The R6 owner completed **30/30 steps** on the NBA SageMaker Space. The installed launcher now finds the qualified release from any directory. Each production return publishes the full fixture-by-market season table, and the longest validation step shows progress through ten named studies. [Launch instructions](launch.md) · [Qualification, recovery and release hashes](2026-12-08/release-5a3a64d68184.md) · [Registered challengers through entry 187](2026-12-08/family-committee/README.md)
 
 The R5 owner restored all five exact T−15 grades lost in a clean qualification of the previous candidate. The release has 338 matched grades in each market and market-wide proof for 259 spreads and 126 totals. [R5 qualification and SHA-256](2026-12-08/release-6edf1cd85eca.md) · [Launch the verified owner](launch.md)
@@ -35,5 +42,6 @@ The historical choice used the earlier season. The current-season high used the 
 The later NBA replay of the FBS prior-season calibration raised the same-season certified spread high to **155/259**. Its setting chosen solely from 2025–26 scored **130/259** on those games. The production scorecard issued at 9:32 p.m. Pacific used the earlier research register and recorded 153/259. The later result is retrospective. [Newest receiving tests and earlier-season choices](2026-12-07/weekly-experts-0530/README.md)
 
 [Historical feature and ensemble validation](2026-12-07/validation-0417/market-receivers.md) · [New NBA tests of weekly weights, calibration and paired playoff scores](2026-12-07/weekly-experts-0530/README.md) · [Grades of original public pregame picks](2026-12-07/validation-0417/original-pregame.md)
+
 
 
