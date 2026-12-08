@@ -1,8 +1,8 @@
 # NFL owner production progress and evidence
 
-December 7, 2026 · owner-launched 6:40 p.m. Pacific return
+December 7, 2026 · owner-launched 6:58 p.m. Pacific return
 
-**7/7 stages and 32/32 substages finished in 4 minutes 37 seconds.** The run completed all 2,046 scientific tasks and fit 53 new estimators. Across 3,322 registered jobs it completed 2,647 (2,582 reused and 65 new), recorded 49 evidence gaps and deferred 626 native-source jobs. Execution failures were 0.
+**7/7 stages and 32/32 substages finished in 3 minutes 36 seconds.** The run completed all 2,046 scientific tasks with 2,043 reused results and 3 newly completed tasks. Across 3,322 registered jobs it completed 2,647 (2,640 reused and 7 new), recorded 49 evidence gaps and deferred 626 native-source jobs. Execution failures were 0.
 
 | Stage task group | Done / total | Reused | New | Evidence gaps | Deferred |
 |---|---:|---:|---:|---:|---:|
@@ -10,7 +10,7 @@ December 7, 2026 · owner-launched 6:40 p.m. Pacific return
 | Schedule | 1/1 | 0 | 1 | 0 | 0 |
 | Archived selection | 382/382 | 382 | 0 | 0 | 0 |
 | Native source | 0/34 | 0 | 0 | 34 | 0 |
-| Historical and challengers | 2260/2901 | 2199 | 61 | 15 | 626 |
+| Historical and challengers | 2260/2901 | 2257 | 3 | 15 | 626 |
 | Validate | 1/1 | 0 | 1 | 0 | 0 |
 | Board | 1/1 | 0 | 1 | 0 | 0 |
 | Verified return | 1/1 | 0 | 1 | 0 | 0 |
@@ -41,7 +41,7 @@ Of all 675 open jobs, 232 already have grades, 440 are ungraded historical fixtu
 | Substage | Progress | Elapsed |
 |---|---:|---:|
 | Locate owner and verify launch scope | 1/3 | 1s |
-| Restore verified return and checkpoints | 2/3 | 8s |
+| Restore verified return and checkpoints | 2/3 | 17s |
 | Verify pinned rulebooks | 3/3 | 0s |
 
 ### 2. Establish targets · 3/3
@@ -57,27 +57,27 @@ Of all 675 open jobs, 232 already have grades, 440 are ungraded historical fixtu
 | Substage | Progress | Elapsed |
 |---|---:|---:|
 | Reprice original forecasts on matching contracts | 1/2 | 1s |
-| Capture current Kalshi quotes from The Odds API and issue picks | 2/2 | 2s |
+| Capture current Kalshi quotes from The Odds API and issue picks | 2/2 | 1s |
 
 ### 4. Recover evidence · 3/3
 
 | Substage | Progress | Elapsed |
 |---|---:|---:|
-| Recover pregame snapshots and paired contracts | 1/3 | 0s |
-| Finish prior-season quote and grading queues | 2/3 | 254s |
+| Recover pregame snapshots and paired contracts | 1/3 | 1s |
+| Finish prior-season quote and grading queues | 2/3 | 184s |
 | Refresh fixture status and seal target manifest | 3/3 | 0s |
 
 ### 5. Grade · 7/7
 
 | Substage | Progress | Elapsed |
 |---|---:|---:|
-| Grade observed and certified contracts | 1/7 | 0s |
+| Grade observed and certified contracts | 1/7 | 1s |
 | Evaluate preseason EPA | 2/7 | 0s |
 | Reconcile fixture and forward boards | 3/7 | 0s |
 | Verify chronological model and team fits | 4/7 | 2s |
 | Replay compact challenger | 5/7 | 0s |
-| Grade registered transfer | 6/7 | 1s |
-| Grade multiyear forecast | 7/7 | 0s |
+| Grade registered transfer | 6/7 | 0s |
+| Grade multiyear forecast | 7/7 | 1s |
 
 ### 6. Check policies · 8/8
 
@@ -86,19 +86,19 @@ Of all 675 open jobs, 232 already have grades, 440 are ungraded historical fixtu
 | Grade frozen independent forward picks | 1/8 | 0s |
 | Evaluate saved weekly rules | 2/8 | 0s |
 | Compare saved settings, ablations and cross-sport votes | 3/8 | 0s |
-| Evaluate quarterback error correction | 4/8 | 1s |
+| Evaluate quarterback error correction | 4/8 | 0s |
 | Evaluate quarterback model | 5/8 | 0s |
-| Evaluate native price curve | 6/8 | 0s |
+| Evaluate native price curve | 6/8 | 1s |
 | Evaluate registered FBS pool | 7/8 | 0s |
-| Evaluate registered close-game rule | 8/8 | 1s |
+| Evaluate registered close-game rule | 8/8 | 0s |
 
 ### 7. Publish · 6/6
 
 | Substage | Progress | Elapsed |
 |---|---:|---:|
 | Preserve science and native evidence | 1/6 | 1s |
-| Reconcile three-market results and task counts | 2/6 | 0s |
+| Reconcile three-market results and task counts | 2/6 | 1s |
 | Validate direct family votes and weekly market offsets | 3/6 | 0s |
-| Validate four registered archived-family policies | 4/6 | 1s |
+| Validate four registered archived-family policies | 4/6 | 0s |
 | Verify strict validation, fixture census and weekly publication | 5/6 | 0s |
 | Write and verify return | 6/6 | 2s |

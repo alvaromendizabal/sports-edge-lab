@@ -1,9 +1,8 @@
 {
-  "edition_issue_utc": "2026-12-08T02:40:20.347800+00:00",
+  "edition_issue_utc": "2026-12-08T03:51:14.576378+00:00",
   "verified_fixture_cards": 16,
   "saved_panels": 16,
   "frozen_panels": 16,
   "exported_png_cards": 16,
-  "unchanged_layout_css_sha256": "419da93fcf011a5bbad929c2c044f1f18c49333681ff2a35445ae8084058132c",
-  "original_viewport_check": "https://github.com/alvaromendizabal/sports-edge-lab/blob/1863891d5567d57541465edde50885f57981df4a/tracks/nfl/current/upcoming-game-cards/browser-check.json"
+  "unchanged_dallas_image_sha256": "5dc3ed191f4331f358982633739b79d3079a58923229b607fb301d4837c3f63c"
 }

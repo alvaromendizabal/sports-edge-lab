@@ -1,5 +1,5 @@
 {
-  "published_issue_utc": "2026-12-08T02:40:20.347800+00:00",
+  "published_issue_utc": "2026-12-08T03:51:14.576378+00:00",
   "provider": "The Odds API",
   "bookmaker": "Kalshi",
   "requested_markets": [
@@ -22,21 +22,40 @@
     "spread": 306,
     "total": 228
   },
-  "changed_saved_picks": [],
-  "raw_return_sha256": "8ba79bb360fb6fe50a9286edf8016d32257183ad809c698be2e4b39ed7d1b0e0",
-  "sealed_rows_sha256": "a2ef99a7b59af97bcd38c1d4d8e0fb930f3e47ffc86f0e548de5b62f3cfd87d4",
-  "csv_sha256": "977e4e2c1f1a0b5fdaccef4d106593a7268c0abe3485852baa0e3571a9cc9158",
+  "changed_saved_picks": [
+    {
+      "game_id": "2026_14_NO_CAR",
+      "market": "spread",
+      "prior": "CAR -5.5",
+      "current": "NO +6.5"
+    }
+  ],
+  "raw_return_sha256": "40263a06d1ee00f778cd139666b16be7fb89ffd0833f1b53a4f945e9662a9558",
+  "sealed_rows_sha256": "ec9b50d204dbe12b59b9170cbb56a2426f4e8eebfff0f18baf58a77658c77780",
+  "csv_sha256": "fbd7bf27e6d317e092ef2a76e61e41f9290e77e01f0dc2ea0f094000e783d3ec",
   "retained_source_fixtures": [
     "2026_14_NYG_SEA"
   ],
   "frozen_pregame_fixture": "2026_13_DAL_SEA",
   "frozen_pregame_issue_utc": "2026-12-08T01:12:01.986044+00:00",
-  "source_invocation": "20261208T024007Z-49f5001f67",
+  "source_invocation": "20261208T035101Z-a5bfbb3c2f",
   "coverage": "All 16 official fixtures and original pregame clocks. The upcoming cards are outside historical accuracy.",
-  "previous_board_commit": "17a4d42a65a524af438d38648553dd4959275200",
-  "official_fixture_status_source": "verified NFL owner schedule in same invocation",
+  "previous_board_commit": "5d0a763336422434e130e01243b7028b6c14a7f7",
+  "prior_production_invocation": "20261208T025813Z-ea065a8da7",
+  "production_manifest_sha256": "c299368466acfa188786b9d1c1918c7ac67e64c2ebe81bb53f96ed5622526703",
+  "prior_production_issue_utc": "2026-12-08T02:58:35.075610+00:00",
+  "prior_production_csv_sha256": "46f72ce7fc97fe3a86ac35f14d6b43f15877fe1d661f912f68b05b13dab73e39",
+  "official_fixture_status_source": "NFL.com official Week 13 and 14 schedules",
+  "official_fixture_status_checked_utc": "2026-12-08T03:51:14.298242+00:00",
+  "official_fixture_status_archive_sha256": "a7b358ea32369aa5ce17ec4d08e816402a61aa3132b705177b0e1d0caa1b33bf",
   "official_completed": 192,
   "official_in_progress": 1,
   "official_scheduled": 79,
-  "official_fixtures": 272
+  "official_fixtures": 272,
+  "missing_event_direct_lookup": {
+    "result": "EVENT_NOT_FOUND",
+    "http_status": 404,
+    "received_utc": "2026-12-08T03:53:10.942463+00:00",
+    "archive_sha256": "dad78fe63020f12d5ee5847296ede7369c030baa9f4414b3f53e6c95f98d873e"
+  }
 }
