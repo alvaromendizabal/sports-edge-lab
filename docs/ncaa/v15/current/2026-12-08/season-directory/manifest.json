@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 12643,
-    "sha256": "512cec11138b09f5fd374a569648b24dcee22f57b5da949d0553f4be8715036a"
+    "bytes": 13018,
+    "sha256": "405acad71e42d403e21cbbf1e1fc55a9e92ead0c48722fc8854ae87a4929d5da"
   },
   "counts.json": {
     "bytes": 1458,
@@ -71,6 +71,10 @@
     "bytes": 1179,
     "sha256": "87f58622ad3383a0893414611172678fe911d9b2c74e2659603f23a5bf93a257"
   },
+  "evidence/recovered-provider-cutoffs-0916.csv.gz": {
+    "bytes": 126148,
+    "sha256": "551831564b9093566d214953dae3a9aece37a78b490c7fceaa64f2b048c00ffb"
+  },
   "evidence/recovered-provider-cutoffs.csv": {
     "bytes": 5982,
     "sha256": "9c934d01269b690d620ae2d3e7bb04b456feb9646922f2914d2b8707c5a2bbe8"
@@ -79,21 +83,41 @@
     "bytes": 33174,
     "sha256": "009f02a382a90d8a0ff6449569d7d5c16d1143742b7e33bf7c39b76bc781e326"
   },
+  "expanded-menus/README.md": {
+    "bytes": 2607,
+    "sha256": "ac270458413d68b142d9b038f0d20cc6282c9a79b97cab54daf08ffb42df9ff7"
+  },
+  "expanded-menus/expanded-menus.csv": {
+    "bytes": 7993,
+    "sha256": "256e30233e2fe5d22563c4ec3f452b7832a2831ca6bf8fb3d91107ec98d877c8"
+  },
+  "expanded-menus/pass-four-source-observations.csv": {
+    "bytes": 12900,
+    "sha256": "7f9d12676af327ffb18bf9632682560755dce8ffbc00905e5017ef7f446fa4d7"
+  },
+  "expanded-menus/provider-receipts.csv": {
+    "bytes": 1570,
+    "sha256": "1cfcd32ad940723b1fcac0f20d6bf64ba3832cf66b9d5e0f350e1fc4b7c7d54e"
+  },
+  "expanded-menus/schedule-witnesses.csv": {
+    "bytes": 2088,
+    "sha256": "3e639dc207c984d0630458a6e14e7d796a0be946d2a325f640f74ca02584faba"
+  },
   "fixtures.csv": {
     "bytes": 3043561,
     "sha256": "e1ac5ab5ab1654965ae4cea8160d2a826c7153b201dbe5d31aade1e99679d366"
   },
   "kalshi-events.csv": {
-    "bytes": 2969424,
-    "sha256": "5259d52d4d59635fc36cdb61de4b71667377e23d1e2748b2c3885529c88f82b2"
+    "bytes": 2969400,
+    "sha256": "6f0193aa5bfb10a5eba7a34f95bae9a2186c6ed118868e03d5564fce82a54000"
   },
   "kalshi-games.csv": {
     "bytes": 1081990,
     "sha256": "46351d7dd05cac2a036fdef6c0f09978714ac6774d4a84d874d989b90ebe2965"
   },
   "market-evidence.csv.gz": {
-    "bytes": 552266,
-    "sha256": "823c5a8dda5b914b5ad7a6b9eabf8905fb2e4f5da4f69489c110eb9861ab9b55"
+    "bytes": 552609,
+    "sha256": "42d55bc8e5c1819cf5fd9c59cb88719e3ef22854008cf00ef2835f3a51541329"
   },
   "milestone-market-evidence.csv": {
     "bytes": 8151,
