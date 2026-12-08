@@ -14,13 +14,13 @@ As of December 08, 09:33 AM PST, the owner has 901 completed games, 41 scheduled
 | Spread | 448/901 | 488/901 | 460/901 | 0 | 143 |
 | Total | 427/901 | 480/901 | 447/901 | 0 | 151 |
 
-Three winner methods tied at 695/890. Two use registered confidence rules on the archived tree and football ridge forecasts. The third is the forecast-only preseason stack transferred from NFL register entry 187. Its calibration used only 2025 FBS outcomes. The tie was observed in 2026 validation.
+Twelve registered winner settings tied at 695/890. Seven archive-confirmation settings, four confidence settings and the forecast-only preseason stack produced five distinct sets of picks. The stack was calibrated on 2025 FBS outcomes. All 65 previously unresolved comparisons that could have tied or exceeded a leader have been graded.
 
 The highest observed policies were ranked on 2026 outcomes. Independent validation has yet to establish a best model.
 
 In a separate all-901 outright comparison, the two original model leaders each scored 704/901. Kalshi scored 703/901 when 11 positive-volume last trades supplemented the 890 two-sided controls.
 
-[All 4,472 signed leader picks and grades](research/2026-12-08-observed-before-cutoff/named-game-results.csv) · [Every official fixture and active market status](current/season-active.csv) · [Validation and missing games](research/2026-12-08-observed-before-cutoff/README.md)
+[All 14 leading settings and the completed comparison](research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [All 12,482 signed leader picks and grades](research/2026-12-08-observed-before-cutoff/registered-bounds/all-leading-game-decisions.csv.gz) · [Every official fixture and active market status](current/season-active.csv) · [Validation and missing games](research/2026-12-08-observed-before-cutoff/README.md)
 
 **V173 locked decisions and exact-price proof**
 

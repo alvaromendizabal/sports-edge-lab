@@ -1,0 +1,7 @@
+market,source,fully_scored_new_panel,previously_possible_ties_or_better,ties_after_repricing,higher_after_repricing,remaining_original_settings_bounded,largest_unreplayed_ceiling,remaining_possible_ties,known_best
+winner,V171,177,33,7,0,0,,0,695
+winner,V173,1539,30,4,0,6,694,0,695
+spread,V171,177,0,0,0,0,,0,488
+spread,V173,1539,2,1,0,44,485,0,488
+total,V171,177,0,0,0,0,,0,480
+total,V173,1539,0,0,0,44,472,0,480
