@@ -1,0 +1,64 @@
+# Division I basketball · 2026–27 fixture and Kalshi directory
+
+The official ledgers contain **11,874 announced fixtures**. Across all six Kalshi full-game series, the exchange returned **9,930 distinct 2026–27 event listings**. Of these, 9,882 listings match 3,521 official fixtures. All 338 listings in the open-event queries map to 206 official games. Multiple markets can refer to the same game. The remaining 48 event listings are individually identified in the unmatched file.
+
+[Download all 11,874 official fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Download every official game with Kalshi evidence (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/kalshi-games.csv) · [Download every individual listing, including unmatched events (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/kalshi-events.csv)
+
+[338 open event records](open-events.csv) · [Every unresolved exchange event](unmatched-events.csv) · [Market evidence, quote times, original issues and gaps for all 35,622 fixture/market combinations](market-evidence.csv.gz) · [Eight-day men’s priced picks](../ncaam.md) · [Eight-day women’s priced picks](../ncaaw.md)
+
+| Division | Official fixtures | Finals | With a matched listing | No verified matchup listing | Matched games with an open event |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Men | 6,087 | 2,014 | 1,783 | 4,304 | 115 |
+| Women | 5,787 | 1,963 | 1,738 | 4,049 | 91 |
+
+| Division and market | All exchange events | Linked to official fixture | Unmatched | Open in scan |
+| --- | ---: | ---: | ---: | ---: |
+| Men · winner | 1,798 | 1,779 | 19 | 115 |
+| Men · spread | 1,677 | 1,670 | 7 | 44 |
+| Men · total | 1,677 | 1,670 | 7 | 44 |
+| Women · winner | 1,748 | 1,738 | 10 | 91 |
+| Women · spread | 1,371 | 1,370 | 1 | 22 |
+| Women · total | 1,659 | 1,655 | 4 | 22 |
+
+## Browse the full schedule by Pacific month
+
+| Division | Announced fixtures by month |
+| --- | --- |
+| Men | [2026-10 (8)](months/ncaam-2026-10.csv) · [2026-11 (1,646)](months/ncaam-2026-11.csv) · [2026-12 (1,325)](months/ncaam-2026-12.csv) · [2027-01 (1,563)](months/ncaam-2027-01.csv) · [2027-02 (1,342)](months/ncaam-2027-02.csv) · [2027-03 (203)](months/ncaam-2027-03.csv) |
+| Women | [2026-11 (1,625)](months/ncaaw-2026-11.csv) · [2026-12 (1,202)](months/ncaaw-2026-12.csv) · [2027-01 (1,536)](months/ncaaw-2027-01.csv) · [2027-02 (1,318)](months/ncaaw-2027-02.csv) · [2027-03 (106)](months/ncaaw-2027-03.csv) |
+
+## Observation times and coverage
+
+Both official D-I season ledgers were verified against their December 8, 7:43 a.m. Pacific owner manifests. A fresh check of the men’s and women’s eight-day NCAA scoreboards at 8:28 a.m. found the same 638 fixtures. Four women’s games had started. Their saved pregame decisions retain their original issue times. Named opponents and announced fixtures enter the ledger under their NCAA contest IDs. Unassigned future tournament matchups have no fixture row. [Men’s season owner return](../../../owner-runs/ncaam/20261208T154356296288Z/publication.json) · [Women’s season owner return](../../../owner-runs/ncaaw/20261208T154313870858Z/publication.json) · [Dated official scoreboard observations](evidence/official-refresh.csv.gz)
+
+Kalshi’s public event metadata was retrieved between 8:26:49 and 8:28:27 a.m. Pacific. All-status and open-event scans exhausted their cursors for men’s and women’s winner, spread and total series. The 155 responses returned 29,196 events across all years in the all-status queries. Event-ticker dates select the July 2026–June 2027 season. All returned tickers had a readable date. The listing scan did not request nested markets. A positive listing identifies a market, while quote availability and a verified cutoff price each require their own evidence. [Every request, page count, response date and SHA-256](evidence/catalog-pages.csv) · [All-year event identity snapshot](evidence/catalog-events.csv.gz)
+
+The eight-day price snapshot remains dated at 7:41:54 a.m. Pacific for men and 7:41:39 for women. Retained earlier issues keep their own quote clocks. Fixture-file price columns refer to the published pick’s observed price. The detailed market file records exact-cutoff, earlier-provider and original issue times separately. Newly found event identities provide no historical price, new issued prediction or additional validation grade. [Paired scorecards and historical source coverage](../../README.md)
+
+## Reading the CSV files
+
+The primary key is the division-specific NCAA game ID. Each populated native event ID also appears independently in the exchange file. Games with no verified listing include both visibly absent date-level listings and genuinely unresolved identities. The listing columns use the following values.
+
+| Listing value | Meaning at the recorded scan |
+| --- | --- |
+| open | The linked event was present in the open-series response. The game may already have started. |
+| listed | The all-status response contains the event. It was outside the open result. |
+| earlier | A saved native or historical Kalshi record identified the game and market. |
+| none_on_date | No event for this matchup matched in the full series scan on its recorded schedule dates. |
+| unresolved | At least one unassigned event in that series shares the date or has an unknown date. |
+| no_date | The official fixture lacks a usable date for a listing check. |
+
+For spreads and totals, **certified** requires full-menu maximin proof at exact T−15 and **observed_exact** identifies a verified pair at exact T−15. Eligible earlier provider snapshots retain a separate quote time. Winner records distinguish verified settlement, verified settlement plus paired cutoff price, and an observed price with unverified outcome. Blank prices indicate that a price for the applicable pick was unavailable in the saved return. Columns ending in `_gross` contain gross decimal payout or its exact rational representation. The detailed file names missing inputs and the separate source of a score-only winner forecast.
+
+Identity joins use recorded native event and fixture IDs, both named opponents on the dated official schedule, or a companion series on the same date with the same named teams. The team aliases include links corroborated after games using dated team identities or the official final score, opposing identity and schedule. These retrospective joins serve the directory. A nearby-date match without conclusive rescheduling evidence is listed with its candidate fixture IDs. [Event identity records](kalshi-events.csv) · [Unmatched event evidence](unmatched-events.csv)
+
+## Reproduce the directory
+
+The Python scripts use the standard library. The first command rebuilds the all-status and open metadata snapshot. The second uses the saved metadata with the two owner fixture CSVs and the included historical evidence.
+
+```sh
+python scripts/fetch_catalog.py --output fresh-catalog
+python scripts/build_directory.py --men-fixtures ncaam-fixtures.csv.gz --women-fixtures ncaaw-fixtures.csv.gz --catalog evidence/catalog-events.csv.gz --evidence evidence --official evidence/official-refresh.csv.gz --out reproduced
+```
+
+[SHA-256 hashes and file sizes](manifest.json) · [Listing acquisition](scripts/fetch_catalog.py) · [Fixture and market join](scripts/build_directory.py)

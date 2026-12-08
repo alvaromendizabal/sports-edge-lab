@@ -1,0 +1,114 @@
+{
+  "README.md": {
+    "bytes": 7599,
+    "sha256": "65172d4deac04afb75a2c1fe9395c551be3c533c17f8b7e8ac13b1cc956c2310"
+  },
+  "counts.json": {
+    "bytes": 1458,
+    "sha256": "16cb6fecb6885745df4cbf40b9c6643c99e3fc9e36802d9a6bd55a05e06b64dc"
+  },
+  "evidence/catalog-events.csv.gz": {
+    "bytes": 728591,
+    "sha256": "80ed7a196acc7d2c613a7479ef6a91901623cc42dde91aebf99b75beef9e7578"
+  },
+  "evidence/catalog-pages.csv": {
+    "bytes": 45286,
+    "sha256": "f601fc20c5cbcdbfdbca109fbbb290166ded0b08a92b51a39fd2bdb3fea74ec1"
+  },
+  "evidence/normalized-name-aliases.json": {
+    "bytes": 2138,
+    "sha256": "c920bcdd4ed0b33bc2b72a55dec1e908fde12e6c98d0d54396a520439bde2ee1"
+  },
+  "evidence/official-refresh.csv.gz": {
+    "bytes": 12410,
+    "sha256": "4edc0229bbdc24db7adcb7df76220ba9951839af2a5dc410373bf9c097926308"
+  },
+  "evidence/prior-bindings.csv.gz": {
+    "bytes": 83272,
+    "sha256": "a7f56b1a7a1544ebed47de97caf268a2ef44bc897e4e9637663a1add2456015d"
+  },
+  "evidence/provider-observations.csv.gz": {
+    "bytes": 230255,
+    "sha256": "d055354163d52d96cb3c35723501534fe241b56d9795dda00996996933c1501c"
+  },
+  "evidence/team-aliases.csv.gz": {
+    "bytes": 33174,
+    "sha256": "009f02a382a90d8a0ff6449569d7d5c16d1143742b7e33bf7c39b76bc781e326"
+  },
+  "fixtures.csv": {
+    "bytes": 3043184,
+    "sha256": "1ca9bb94cb6015ff67caa2340e1c27de58b75d34654f18876cbb36f1cf0a9775"
+  },
+  "kalshi-events.csv": {
+    "bytes": 2970233,
+    "sha256": "50f89aa4e379331c03f2b6a266dbf376c6f2beea8484e3821207c11b49621eee"
+  },
+  "kalshi-games.csv": {
+    "bytes": 1081234,
+    "sha256": "93bb59464ccd60b2e207508b759c6951841f5745171a32f8a9473222fd6c500c"
+  },
+  "market-evidence.csv.gz": {
+    "bytes": 521074,
+    "sha256": "1091308f3550ad8678dfd6649b7acb79b986ae39886b1618035bffba8550d918"
+  },
+  "months/ncaam-2026-10.csv": {
+    "bytes": 2773,
+    "sha256": "3b3f8d5bfe51508d895066213f424664924b0dcfa6034bd7296b1183e24a1f25"
+  },
+  "months/ncaam-2026-11.csv": {
+    "bytes": 556876,
+    "sha256": "44d72a850e46c0de011ce0b79af2e3d50b3f966eef7fa1e662fb80697058f216"
+  },
+  "months/ncaam-2026-12.csv": {
+    "bytes": 427778,
+    "sha256": "37662bc35e2b3d3865a1d8755943498e0b44c72dc9780213f0dd52767f928d4c"
+  },
+  "months/ncaam-2027-01.csv": {
+    "bytes": 496331,
+    "sha256": "9b2820089fdb3192b335897346521e24c5f766859fd229123383b8bb47f5ad18"
+  },
+  "months/ncaam-2027-02.csv": {
+    "bytes": 425855,
+    "sha256": "a9cdd9d113dfa533d985ee373cd43a5fe3757b57e269bcb0140f9fe74bb5ad42"
+  },
+  "months/ncaam-2027-03.csv": {
+    "bytes": 64565,
+    "sha256": "63d27d6dbf744f7025ce2b31482d2f0b2476c2b37f126072a0ddee998ebc2a19"
+  },
+  "months/ncaaw-2026-11.csv": {
+    "bytes": 547939,
+    "sha256": "7ae2a49b6aa77c5d1581d797cafb0b86ba7996a810b8d0df017912a60757379c"
+  },
+  "months/ncaaw-2026-12.csv": {
+    "bytes": 389081,
+    "sha256": "07b53f540fa224dd7b39597dedc2e173b546728106171b1f004bdd9b4b5d2ba2"
+  },
+  "months/ncaaw-2027-01.csv": {
+    "bytes": 488022,
+    "sha256": "1d2e5c4b469cf191172c1b6124f6d7310a1e41c802f015b56470af684d444568"
+  },
+  "months/ncaaw-2027-02.csv": {
+    "bytes": 418593,
+    "sha256": "14c2980ce73a1ebaa86f09fd812fdeb95d2eb9a98a30c00c4647c4414d97c06a"
+  },
+  "months/ncaaw-2027-03.csv": {
+    "bytes": 34139,
+    "sha256": "cf1a299cee0f0fb0f564e6452e574fda907771da9aa487c6a56d0e672fc374bd"
+  },
+  "open-events.csv": {
+    "bytes": 108780,
+    "sha256": "a6ab0941b7a9e9ccb6c79e98735d480d728bc29148f3385479887f2fe6d368a6"
+  },
+  "scripts/build_directory.py": {
+    "bytes": 18575,
+    "sha256": "2bb0f7ca6a3b7c655f2b529c4c852da2ed0c4899fc67458dc2ae08b21da7e682"
+  },
+  "scripts/fetch_catalog.py": {
+    "bytes": 4196,
+    "sha256": "23ac0361f3e02c2ea0123df2ccc550dc41fd10c48ddc6033815b09dd341e2895"
+  },
+  "unmatched-events.csv": {
+    "bytes": 11739,
+    "sha256": "21bda7dd106da3f83d1b1e9827f79396aec4f156ecc5bdffc15448467542214f"
+  }
+}
