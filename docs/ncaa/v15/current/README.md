@@ -1,5 +1,7 @@
 # NCAA Division I basketball · December 8, 2026
 
+**Full season and Kalshi listings.** The season directory contains all 11,874 announced Division I fixtures and all 9,930 event listings returned by the six full-game series for 2026–27. The 8:26–8:28 a.m. Pacific scan matched 3,521 official games and retained 48 unassigned listing records. All 338 open listings map to 206 official games. Four women’s games on the morning forecast board were in progress at the 8:28 official schedule check. [Download every official fixture as a plain CSV](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Browse by month, market, open event or unmatched listing](2026-12-08/season-directory/README.md)
+
 The December 8 morning owner returns cover **344 men’s fixtures and 294 women’s fixtures** through December 15, Pacific time. The Odds API’s Kalshi observations were stamped 7:41:54 a.m. for men and 7:41:39 a.m. for women. Every quoted decision lists the picked side’s gross payout, the quote time and the original issue time. When a refresh lacked the offer, the board identifies the earlier issue and gives the reason. A winner score preview is available for all 638 fixtures, including 12 with an unverified tip time.
 
 | Division | December 8–15 priced boards | Winner / spread / total with a price | From morning observations | Full-season fixture ledger | Latest owner output |
@@ -33,6 +35,8 @@ The morning owner’s 106 policy scorecards pair every model decision with its K
 The December 8 receiving tests added 140 policy scorecards across 9,054 matched rows, bringing the combined inventory to 15,716 complete comparisons. The NFL methods contributed 124 scorecards and 75,069 decisions. A retrospective men’s winner policy added one correct call to the previous leader. The version that selected its settings before each week scored 587/818, one above the matched market. The new methods tied the women’s certified total leader at 44/71. [NFL method registration, frozen choices and results](../research/2026-12-08-native-monday/README.md)
 
 The NBA weekly selector contributed 16 scorecards. On the broader exact-T−15 spread sample it scored 667/1,189 for men and 236/374 for women, against Kalshi’s 671/1,189 and 248/374. It also trailed on both divisions’ broader totals. All previous leading counts and ties stand through register entry 168. [Updated leaders and coverage across all 16 populations](../research/2026-12-08-nba-weekly-selector/matched-leaders.csv) · [NBA selector results and weekly decisions](../research/2026-12-08-nba-weekly-selector/README.md)
+
+The later register audit through entry 176 reproduced 172 existing scorecards. It recorded 78 additional mixed-clock comparisons and three historical-clock sensitivity checks separately from the 15,716 primary comparisons. All primary leaders held. [Register 176 audit and scorecards](../research/2026-12-08-fbs-intake-176/README.md)
 
 ## What the archive established
 

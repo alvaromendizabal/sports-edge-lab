@@ -1,0 +1,73 @@
+{
+  "ncaam": {
+    "fixtures": 6087,
+    "finals": 2014,
+    "official_status": {
+      "upcoming": 4073,
+      "completed": 2014
+    },
+    "market_evidence": 1783,
+    "matched_games": 1783,
+    "open_games": 115,
+    "unavailable": 4304,
+    "unresolved_unlisted_games": 142,
+    "event_types": {
+      "winner": {
+        "all": 1798,
+        "open": 115,
+        "linked": 1779,
+        "unmatched": 19
+      },
+      "spread": {
+        "all": 1677,
+        "open": 44,
+        "linked": 1670,
+        "unmatched": 7
+      },
+      "total": {
+        "all": 1677,
+        "open": 44,
+        "linked": 1670,
+        "unmatched": 7
+      }
+    },
+    "undecodable_tickers": []
+  },
+  "ncaaw": {
+    "fixtures": 5787,
+    "finals": 1963,
+    "official_status": {
+      "completed": 1963,
+      "postponed": 3,
+      "removed_from_current_schedule": 1,
+      "in_progress": 4,
+      "upcoming": 3816
+    },
+    "market_evidence": 1738,
+    "matched_games": 1738,
+    "open_games": 91,
+    "unavailable": 4049,
+    "unresolved_unlisted_games": 80,
+    "event_types": {
+      "winner": {
+        "all": 1748,
+        "open": 91,
+        "linked": 1738,
+        "unmatched": 10
+      },
+      "spread": {
+        "all": 1371,
+        "open": 22,
+        "linked": 1370,
+        "unmatched": 1
+      },
+      "total": {
+        "all": 1659,
+        "open": 22,
+        "linked": 1655,
+        "unmatched": 4
+      }
+    },
+    "undecodable_tickers": []
+  }
+}
