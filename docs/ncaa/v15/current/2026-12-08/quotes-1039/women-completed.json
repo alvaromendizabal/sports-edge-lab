@@ -1,0 +1,172 @@
+{
+  "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22contestDate%22%3A%222026%2F12%2F08%22%2C%22division%22%3A1%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22WBB%22%7D",
+  "observed_at": "2026-12-08T18:38:45.345593+00:00",
+  "sha256": "7caeaccb05c15f7841d12965a0a11d3001ffd634c291c41cfc975864c8cf7ef3",
+  "source_http_date": "Tue, 08 Dec 2026 18:38:45 GMT",
+  "games": [
+    {
+      "id": "ncaaw:ncaa:contest:6646742",
+      "native_id": "6646742",
+      "teams": {
+        "home": {
+          "id": "ncaaw:ncaa:team:seoname:bucknell",
+          "label": "Bucknell",
+          "aliases": [
+            "Bucknell"
+          ],
+          "score": 79,
+          "conference": "patriot",
+          "division": null,
+          "native_token": "bucknell"
+        },
+        "away": {
+          "id": "ncaaw:ncaa:team:seoname:susquehanna",
+          "label": "Susquehanna",
+          "aliases": [
+            "Susquehanna"
+          ],
+          "score": 24,
+          "conference": "landmark",
+          "division": null,
+          "native_token": "susquehanna"
+        }
+      },
+      "day": "2026-12-08",
+      "tip": "2026-12-08T16:00:00Z",
+      "status": "completed",
+      "raw_state": "final",
+      "source_context": {
+        "championship_id": null,
+        "bracket_id": null,
+        "is_championship": false,
+        "round": null,
+        "round_number": null,
+        "stage": 1,
+        "display": "FINAL"
+      }
+    },
+    {
+      "id": "ncaaw:ncaa:contest:6647474",
+      "native_id": "6647474",
+      "teams": {
+        "home": {
+          "id": "ncaaw:ncaa:team:seoname:norfolk-st",
+          "label": "Norfolk St.",
+          "aliases": [
+            "Norfolk St."
+          ],
+          "score": 74,
+          "conference": "meac",
+          "division": null,
+          "native_token": "norfolk-st"
+        },
+        "away": {
+          "id": "ncaaw:ncaa:team:seoname:chowan",
+          "label": "Chowan",
+          "aliases": [
+            "Chowan"
+          ],
+          "score": 45,
+          "conference": "conference-carolinas",
+          "division": null,
+          "native_token": "chowan"
+        }
+      },
+      "day": "2026-12-08",
+      "tip": "2026-12-08T16:00:00Z",
+      "status": "completed",
+      "raw_state": "final",
+      "source_context": {
+        "championship_id": null,
+        "bracket_id": null,
+        "is_championship": false,
+        "round": null,
+        "round_number": null,
+        "stage": 1,
+        "display": "FINAL"
+      }
+    },
+    {
+      "id": "ncaaw:ncaa:contest:6649190",
+      "native_id": "6649190",
+      "teams": {
+        "home": {
+          "id": "ncaaw:ncaa:team:seoname:fla-atlantic",
+          "label": "Fla. Atlantic",
+          "aliases": [
+            "Fla. Atlantic"
+          ],
+          "score": 60,
+          "conference": "american",
+          "division": null,
+          "native_token": "fla-atlantic"
+        },
+        "away": {
+          "id": "ncaaw:ncaa:team:seoname:stony-brook",
+          "label": "Stony Brook",
+          "aliases": [
+            "Stony Brook"
+          ],
+          "score": 63,
+          "conference": "caa",
+          "division": null,
+          "native_token": "stony-brook"
+        }
+      },
+      "day": "2026-12-08",
+      "tip": "2026-12-08T16:00:00Z",
+      "status": "completed",
+      "raw_state": "final",
+      "source_context": {
+        "championship_id": null,
+        "bracket_id": null,
+        "is_championship": false,
+        "round": null,
+        "round_number": null,
+        "stage": 1,
+        "display": "FINAL"
+      }
+    },
+    {
+      "id": "ncaaw:ncaa:contest:6660964",
+      "native_id": "6660964",
+      "teams": {
+        "home": {
+          "id": "ncaaw:ncaa:team:seoname:cornell",
+          "label": "Cornell",
+          "aliases": [
+            "Cornell"
+          ],
+          "score": 57,
+          "conference": "ivy-league",
+          "division": null,
+          "native_token": "cornell"
+        },
+        "away": {
+          "id": "ncaaw:ncaa:team:seoname:st-bonaventure",
+          "label": "St. Bonaventure",
+          "aliases": [
+            "St. Bonaventure"
+          ],
+          "score": 60,
+          "conference": "atlantic-10",
+          "division": null,
+          "native_token": "st-bonaventure"
+        }
+      },
+      "day": "2026-12-08",
+      "tip": "2026-12-08T16:00:00Z",
+      "status": "completed",
+      "raw_state": "final",
+      "source_context": {
+        "championship_id": null,
+        "bracket_id": null,
+        "is_championship": false,
+        "round": null,
+        "round_number": null,
+        "stage": 1,
+        "display": "FINAL"
+      }
+    }
+  ]
+}
