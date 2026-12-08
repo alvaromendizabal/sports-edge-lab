@@ -1,5 +1,7 @@
 # NCAA Division I basketball · December 7, 2026
 
+**After an owner run, open the automatically updated [men’s live board index](ncaam/latest-owner.md) or [women’s live board index](ncaaw/latest-owner.md).** Each opens that division’s newest signed issue, eight daily boards and full-season scorecard. The time-stamped December 7 preparation issue is below.
+
 The 8:29 p.m. Pacific issue contains every December 7–14 fixture. The season ledgers cover **6,087 men’s games and 5,786 women’s games**, including **2,014 and 1,962 finals**. Each dated board displays the last available pregame side and its original issue clock, or the specific missing market.
 
 | Division | Eight-day issue | Announced season | Latest signed owner scorecard |
