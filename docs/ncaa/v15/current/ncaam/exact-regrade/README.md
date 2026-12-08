@@ -1,13 +1,13 @@
-# Exact T−15 regrade · ncaam
+# Exact T−15 validation · Division I men
 
-2,013 finished games in verified owner return `20261208T034957428898Z`. All 45 earlier base policy results agree on correct, graded, matched, model correct on matched, and control correct on matched. Each game retains its pregame quote and forecast issue clocks. Certified maximin requires coverage of all eligible native contracts. Best observed includes the strongest authenticated opposing pair where the entire native menu could not be proven.
+The return contains 2,014 finals at 2026-12-08T04:20:16.359281Z. Across five target populations, all nine base policies reproduced their preceding signed correct, graded and matched-control results. The five rows below use the original timely score forecast, retrospectively repriced on the selected contract. The published season ledger includes 140 recovered pregame schedule witnesses and every remaining contract gap.
 
-| Market | Graded targets | Finals missing | Saved forecast correct / graded | Saved vs. control correct / matched |
+| Population | Settled and verified | Finals missing a grade | Saved forecast correct / graded | Saved vs. Kalshi correct / matched |
 |---|---:|---:|---:|---:|
-| Spread Certified | 198 | 1,815 | 50/90 | 50 vs. 50 / 90 |
-| Spread Observed | 1,189 | 824 | 88/152 | 88 vs. 86 / 152 |
-| Total Certified | 189 | 1,824 | 17/40 | 17 vs. 23 / 40 |
-| Total Observed | 1,206 | 807 | 65/153 | 65 vs. 81 / 153 |
-| Winner Verified | 1,548 | 465 | 109/156 | 79 vs. 86 / 119 |
+| spread · certified | 198 | 1816 | 50/90 | 50 vs. 50 / 90 |
+| spread · observed | 1189 | 825 | 88/152 | 88 vs. 86 / 152 |
+| total · certified | 189 | 1825 | 17/40 | 17 vs. 23 / 40 |
+| total · observed | 1206 | 808 | 65/153 | 65 vs. 81 / 153 |
+| winner · verified | 1548 | 466 | 109/156 | 79 vs. 86 / 119 |
 
-[Game-by-game native target, missing input and clocks](fixtures.csv.gz) · [Matched controls](matched.csv) · [All policies](validation.csv) · [Game-level decisions](validation_rows.csv.gz) · [Target examples](target_examples.json) · [Verified checkpoint](regrade-receipt.json)
+[Every fixture and original clock](fixtures.csv.gz) · [All native policies](validation.csv) · [Matched decisions](validation_rows.csv.gz) · [Current paired leaders and named gaps](../../paired-validation-dec07/README.md) · [Checkpoint verification](regrade-receipt.json)
