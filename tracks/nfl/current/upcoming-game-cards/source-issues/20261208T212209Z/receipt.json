@@ -1,0 +1,21 @@
+{
+  "latest_provider_completed_utc": "2026-12-08T21:21:32.785609+00:00",
+  "source_launch_utc": "2026-12-08T21:21:30.371999+00:00",
+  "issued_utc": "2026-12-08T21:22:09.693400+00:00",
+  "current_market_menus": 14,
+  "saved_issues_new": 28,
+  "frozen_issues_new": 26,
+  "current_paired_markets": 28,
+  "retained_primary": 17,
+  "earlier_team_yes_sides": 14,
+  "csv_sha256": "10cbaba828b3736738c82a5649ad6517da591262721ea9db1d23de4caed03f5b",
+  "capture_sha256": "b3522118224466bd8e4d2f42c9222e5cb430a30e1c1765211b0294e06de1de8e",
+  "prior_morning_production": "20261208T210007Z-8672b7e357",
+  "all_requests": 80,
+  "successful_requests": 32,
+  "archived_event_404": 48,
+  "credits_charged": 85,
+  "source_job": "NFL owner 20261208T2121Z all-date refresh",
+  "new_strikes_or_sides": [],
+  "projection_scope": "Derived publicly shareable forecast issues. Source response bodies are retained in private owner storage."
+}
