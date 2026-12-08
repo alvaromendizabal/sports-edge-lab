@@ -2,9 +2,11 @@
 
 ## December 8–15, 2026 · Pacific
 
-The December 8 census contains **1,231 season slots**, including 340 finals. At 8:48 a.m. Pacific, The Odds API returned 104 paired Kalshi offers. Six market picks were issued at 8:48:42. The Hawks–Celtics total moved from 216.5 to 218.5. The 43-game board also preserves 18 earlier priced winner picks. Of the 105 remaining market slots, 22 have a standalone winner forecast with its own issue time and no priced contract.
+The R5 owner restored all five exact T−15 grades lost in a clean qualification of the previous candidate. The release has 338 matched grades in each market and market-wide proof for 259 spreads and 126 totals. [R5 qualification and SHA-256](2026-12-08/release-6edf1cd85eca.md) · [Launch the verified owner](launch.md)
 
-[Full season · 3,693 fixture–market rows](2026-12-08/season-markets-0848.csv.gz) · [December 8–15 picks and quote times](2026-12-08/upcoming.md) · [Immutable 8:48 board and checksums](owner-runs/20261208T164841.477677Z-85e2de8c/pregame/receipt.json) · [8:15 census and historical gaps](2026-12-08/season-coverage-0815.md) · [Prior-season model validation](2026-12-08/prior-portfolio/README.md)
+The December 8 census contains **1,231 season slots**, including 340 finals. At 9:04 a.m. Pacific, The Odds API returned 102 paired Kalshi offers. All six current picks used quotes from 9:04:15 and were issued at 9:04:22. The Hawks–Celtics total remained 218.5 after moving from 216.5 on the earlier board. The 43-game board also preserves 18 earlier priced winner picks. Of the 105 remaining market slots, 22 have a standalone winner forecast with its own issue time and no priced contract.
+
+[Full season · 3,693 fixture–market rows](2026-12-08/season-markets-0904.csv.gz) · [December 8–15 picks and quote times](2026-12-08/upcoming.md) · [Immutable 9:04 board and checksums](owner-runs/20261208T170412.517532Z-3976a5/pregame/receipt.json) · [Earlier 8:48 board](owner-runs/20261208T164841.477677Z-85e2de8c/pregame/receipt.json) · [8:15 census and historical gaps](2026-12-08/season-coverage-0815.md) · [Prior-season model validation](2026-12-08/prior-portfolio/README.md)
 
 [Launch the newest verified NBA owner](launch.md) · [Latest pregame board with quote and issue times](owner-runs/current-board.md) · [Last verified production run and season ledger](owner-runs/README.md) · [December 7 validation, picks and launch instructions](2026-12-07/README.md)
 
