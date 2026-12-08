@@ -1,0 +1,11 @@
+division,market,evidence,finals,graded_targets,best_correct,matched,kalshi_correct,model_only_correct,kalshi_only_correct,direct_matched,fallback_matched,additional_correct_for_70
+Men,Winner,Verified,2014,1548,591,818,586,8,3,64,754,0
+Men,Spread,Certified,2014,198,112,198,100,33,21,167,31,27
+Men,Spread,Best observed,2014,1189,693,1189,671,68,46,959,230,140
+Men,Total,Certified,2014,189,108,189,99,49,40,189,0,25
+Men,Total,Best observed,2014,1206,687,1206,680,133,126,620,586,158
+Women,Winner,Verified,1962,1559,160,196,156,4,0,43,153,0
+Women,Spread,Certified,1962,102,60,102,55,10,5,36,66,12
+Women,Spread,Best observed,1962,374,248,374,248,0,0,374,0,14
+Women,Total,Certified,1962,71,43,71,40,5,2,23,48,7
+Women,Total,Best observed,1962,377,259,377,254,12,7,134,243,5

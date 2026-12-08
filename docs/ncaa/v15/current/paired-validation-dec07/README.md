@@ -1,0 +1,20 @@
+# Paired NCAA validation on the December 7 return
+
+The signed men's return contained 2,014 finals and the women's contained 1,962. A separate join by competition, official game, exact contract, cutoff, settlement and Kalshi side recovered 9,035 matched game–contract records across the 16 overlapping populations. Across these cohorts 5,045 complete policy comparisons were reconstructed, including 544 new alternate-line comparisons. The new study made 307,190 decisions. All 544 scorecards also reconciled to their compact decision records.
+
+| Division | Market | T−15 evidence | Graded targets / finals | Leader correct / matched | Kalshi correct / matched | Accuracy | Model only / Kalshi only | More for 70% |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| Men | Winner | Verified | 1,548/2,014 | 591/818 | 586/818 | 72.2% | 8 / 3 | 0 |
+| Men | Spread | Certified | 198/2,014 | 112/198 | 100/198 | 56.6% | 33 / 21 | 27 |
+| Men | Spread | Best observed | 1,189/2,014 | 693/1,189 | 671/1,189 | 58.3% | 68 / 46 | 140 |
+| Men | Total | Certified | 189/2,014 | 108/189 | 99/189 | 57.1% | 49 / 40 | 25 |
+| Men | Total | Best observed | 1,206/2,014 | 687/1,206 | 680/1,206 | 57.0% | 133 / 126 | 158 |
+| Women | Winner | Verified | 1,559/1,962 | 160/196 | 156/196 | 81.6% | 4 / 0 | 0 |
+| Women | Spread | Certified | 102/1,962 | 60/102 | 55/102 | 58.8% | 10 / 5 | 12 |
+| Women | Spread | Best observed | 374/1,962 | 248/374 | 248/374 | 66.3% | 0 / 0 | 14 |
+| Women | Total | Certified | 71/1,962 | 43/71 | 40/71 | 60.6% | 5 / 2 | 7 |
+| Women | Total | Best observed | 377/1,962 | 259/377 | 254/377 | 68.7% | 12 / 7 | 5 |
+
+The men’s new certified spread leader supplied 52 archived votes and 115 curve calls. It used Kalshi for 31 other games. Its best-observed counterpart supplied 90 archived votes and 869 curve calls with 230 fallbacks. Women’s best-observed spread result equals the shorter-payout control itself. Winners achieved 70% on the matched validation sets. No spread or total leader reached 70% on its full native coverage cohort. The same 2026–27 results contributed to model selection. A transferable two-season champion remains unproven.
+
+[Correct/graded counts and paired disagreements](native-scorecards.csv) · [Men’s source scorecard](../../owner-runs/ncaam/latest/README.md) · [Women’s source scorecard](../../owner-runs/ncaaw/latest/README.md) · [Donor and project-method dispositions](../../research/2026-12-07-alternate-lines/intake/README.md)
