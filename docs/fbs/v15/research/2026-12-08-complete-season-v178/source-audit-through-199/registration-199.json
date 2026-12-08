@@ -1,0 +1,8 @@
+{
+  "id":"FBS_V178_NFL199_NATIVE_FOOTBALL_CALIBRATION_COUNTERPARTS_R1",
+  "source_register_through":199,
+  "source_commit":"19e7a0bbc5ea5490a1c8feb67e3e3e410495b5f8",
+  "source_rows":[199],
+  "intake":"Reconcile the four NFL prior-price/residual election rules against the four source FBS 193/194 receivers and four NFL Monday committee rules against the original FBS 188 common signed family tape. Keep their actual FBS populations.",
+  "calibration_diagnostic":"For the distinct controlled calibration comparison in the NFL archive, use original FBS weekly sport_calibration against its own archived base sport probability and original FBS weekly native_calibration against its own archived market input. Hold exact target identity, signed outcome, football base and current case fallback fixed. Enroll all three markets on the refreshed paired population; where the old source row has no weekly_fit or component direction, both comparison settings use the registered common fixed football fallback, with direct/common counts separately. Verify each calibrated total against the original saved reprice. No held tuning, base forecast fit or issue; the original FBS weekly L2=16 differs from the cross-sport market-offset prior L2=8."
+}

@@ -1,0 +1,20 @@
+{
+  "spread": {
+    "gate_fits": 6,
+    "last_week_outcome_inversion_held_votes_in_each_lane": 2703,
+    "unrestricted_comparison_fits": 3,
+    "unrestricted_signed_held_votes_reproduced": 2703
+  },
+  "total": {
+    "gate_fits": 6,
+    "last_week_outcome_inversion_held_votes_in_each_lane": 2703,
+    "unrestricted_comparison_fits": 3,
+    "unrestricted_signed_held_votes_reproduced": 2703
+  },
+  "winner": {
+    "gate_fits": 6,
+    "last_week_outcome_inversion_held_votes_in_each_lane": 2670,
+    "unrestricted_comparison_fits": 3,
+    "unrestricted_signed_held_votes_reproduced": 2670
+  }
+}

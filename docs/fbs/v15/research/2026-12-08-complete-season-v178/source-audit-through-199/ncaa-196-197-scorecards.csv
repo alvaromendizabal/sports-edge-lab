@@ -1,0 +1,28 @@
+market,lane,policy,correct,graded,kalshi_correct,model_only,kalshi_only,both_correct,both_wrong,registered_fallback,prospective_graded
+spread,unrestricted control,full preseason stack,487,901,460,214,187,273,227,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+spread,unrestricted control,forecast-only preseason stack,452,901,460,93,101,359,348,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+spread,unrestricted control,residual-only preseason stack,468,901,460,137,129,331,304,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+spread,chronological at 120 minutes,full preseason stack,479,901,460,224,205,255,217,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+spread,chronological at 120 minutes,forecast-only preseason stack,462,901,460,146,144,316,295,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+spread,chronological at 120 minutes,residual-only preseason stack,468,901,460,137,129,331,304,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+spread,recorded by 120 minutes,full preseason stack,480,901,460,225,205,255,216,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+spread,recorded by 120 minutes,forecast-only preseason stack,462,901,460,146,144,316,295,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+spread,recorded by 120 minutes,residual-only preseason stack,468,901,460,137,129,331,304,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+total,unrestricted control,full preseason stack,454,901,447,170,163,284,284,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+total,unrestricted control,forecast-only preseason stack,453,901,447,150,144,303,304,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+total,unrestricted control,residual-only preseason stack,449,901,447,169,167,280,285,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+total,chronological at 120 minutes,full preseason stack,451,901,447,170,166,281,284,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+total,chronological at 120 minutes,forecast-only preseason stack,460,901,447,189,176,271,265,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+total,chronological at 120 minutes,residual-only preseason stack,449,901,447,169,167,280,285,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+total,recorded by 120 minutes,full preseason stack,454,901,447,173,166,281,281,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+total,recorded by 120 minutes,forecast-only preseason stack,461,901,447,190,176,271,264,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+total,recorded by 120 minutes,residual-only preseason stack,449,901,447,169,167,280,285,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+winner,unrestricted control,full preseason stack,687,890,692,10,15,677,188,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+winner,unrestricted control,forecast-only preseason stack,695,890,692,13,10,682,185,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+winner,unrestricted control,residual-only preseason stack,687,890,692,11,16,676,187,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+winner,chronological at 120 minutes,full preseason stack,687,890,692,11,16,676,187,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+winner,chronological at 120 minutes,forecast-only preseason stack,692,890,692,13,13,679,185,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+winner,chronological at 120 minutes,residual-only preseason stack,687,890,692,11,16,676,187,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+winner,recorded by 120 minutes,full preseason stack,687,890,692,11,16,676,187,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+winner,recorded by 120 minutes,forecast-only preseason stack,692,890,692,13,13,679,185,zero forecast sign; remaining registered features and cutoff midpoint retained,0
+winner,recorded by 120 minutes,residual-only preseason stack,687,890,692,11,16,676,187,zero forecast sign; remaining registered features and cutoff midpoint retained,0

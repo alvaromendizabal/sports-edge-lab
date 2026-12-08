@@ -1,0 +1,29 @@
+{
+  "edition_utc": "2026-12-08T19:08:52.921342+00:00",
+  "phase": "final-24h-enumerated",
+  "fixtures": 11,
+  "final_24h_enumerated": 11,
+  "listing_enumerated": 0,
+  "authenticated_intervals": 3167,
+  "unclocked_http_404": 1,
+  "other_http_or_transport_errors": 0,
+  "native_pairs": 0,
+  "new_http_requests": 2671,
+  "new_credits": 0,
+  "reported_usage_headers": {
+    "reported": 0,
+    "reported_calls": 2671
+  },
+  "reused_signed_owner_intervals": 264,
+  "reused_signed_pilot_intervals": 233,
+  "old_bodies_authenticated": 2119,
+  "bulk_pilot_fixture_observations_authenticated": 912,
+  "bulk_pilot_new_credits": 1090,
+  "checkpoints_verified": 4,
+  "receipt_sha256": "fad335df25217fb89eafa2a9f47c981e2012f0598fb49f6dfc9258b3ad89362a",
+  "program_sha256": "71a5ffaa995c37ddeb6a56fd66ff2a5ad915c86d790d025f0ca3037ba9aac04e",
+  "fixture_register_sha256": "ac42e2dce127a95747ea4c051c27a3079a9c27466086e074298e398e44adc953",
+  "private_original_source_sha256": "6236c303ec2f1d04eb85865705c91521bc32e0479e14dd6a45a8247dffbd1596",
+  "bulk_pilot_receipt_sha256": "4206d1c9b21659bb803f955ca0315fec7404d448b3f8e992874a841698d4cc1f",
+  "bounded_stop": null
+}

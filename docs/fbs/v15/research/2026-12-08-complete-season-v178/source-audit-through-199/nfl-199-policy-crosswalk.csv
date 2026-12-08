@@ -1,0 +1,25 @@
+market,receiving_rule,FBS_prior_record,FBS_correct,FBS_graded,FBS_kalshi_correct,FBS_family_count,FBS_setting_count,cohort
+winner,prior-only offset intercept,193/194 receiving trial published with FBS 198,692,890,692,,,refreshed two-sided observed
+winner,prior-only fixed residual,193/194 receiving trial published with FBS 198,691,890,692,,,refreshed two-sided observed
+winner,weekly residual stack and intercept,193/194 receiving trial published with FBS 198,688,890,692,,,refreshed two-sided observed
+winner,weekly market and residual grid,193/194 receiving trial published with FBS 198,690,890,692,,,refreshed two-sided observed
+spread,prior-only offset intercept,193/194 receiving trial published with FBS 198,462,901,460,,,refreshed two-sided observed
+spread,prior-only fixed residual,193/194 receiving trial published with FBS 198,447,901,460,,,refreshed two-sided observed
+spread,weekly residual stack and intercept,193/194 receiving trial published with FBS 198,446,901,460,,,refreshed two-sided observed
+spread,weekly market and residual grid,193/194 receiving trial published with FBS 198,462,901,460,,,refreshed two-sided observed
+total,prior-only offset intercept,193/194 receiving trial published with FBS 198,461,901,447,,,refreshed two-sided observed
+total,prior-only fixed residual,193/194 receiving trial published with FBS 198,462,901,447,,,refreshed two-sided observed
+total,weekly residual stack and intercept,193/194 receiving trial published with FBS 198,449,901,447,,,refreshed two-sided observed
+total,weekly market and residual grid,193/194 receiving trial published with FBS 198,454,901,447,,,refreshed two-sided observed
+spread,one representative per family,FBS 188 receiving trial published with FBS 192,455,899,460,4,1603,original FBS signed family-tape panel
+spread,three distinct settings per family,FBS 188 receiving trial published with FBS 192,460,899,460,4,1603,original FBS signed family-tape panel
+spread,three earlier-leading families,FBS 188 receiving trial published with FBS 192,462,899,460,4,1603,original FBS signed family-tape panel
+spread,two-thirds override of incumbent,FBS 188 receiving trial published with FBS 192,440,899,460,4,1603,original FBS signed family-tape panel
+total,one representative per family,FBS 188 receiving trial published with FBS 192,438,900,446,4,1603,original FBS signed family-tape panel
+total,three distinct settings per family,FBS 188 receiving trial published with FBS 192,439,900,446,4,1603,original FBS signed family-tape panel
+total,three earlier-leading families,FBS 188 receiving trial published with FBS 192,449,900,446,4,1603,original FBS signed family-tape panel
+total,two-thirds override of incumbent,FBS 188 receiving trial published with FBS 192,436,900,446,4,1603,original FBS signed family-tape panel
+winner,one representative per family,FBS 188 receiving trial published with FBS 192,673,874,677,3,1567,original FBS signed family-tape panel
+winner,three distinct settings per family,FBS 188 receiving trial published with FBS 192,673,874,677,3,1567,original FBS signed family-tape panel
+winner,three earlier-leading families,FBS 188 receiving trial published with FBS 192,673,874,677,3,1567,original FBS signed family-tape panel
+winner,two-thirds override of incumbent,FBS 188 receiving trial published with FBS 192,673,874,677,3,1567,original FBS signed family-tape panel
