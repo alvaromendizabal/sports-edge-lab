@@ -20,11 +20,28 @@ The reviewed winner, spread and total policies issued **261 pregame picks** at 1
 | Men | Total | Saved or prior team scores | 900/1,605 (56.07%) | 881/1,605 | 409 |
 | Women | Winner | Linear margin, 60% market confidence ceiling | 263/322 (81.68%) | 259/322 | 1,645 |
 | Women | Spread | Linear margin, 55% market confidence ceiling | 285/438 (65.07%) | 282/438 | 1,529 |
-| Women | Total | Prior-season team residual | 332/519 (63.97%) | 326/519 | 1,448 |
+| Women | Total | Prior-season election of the saved total | 332/519 (63.97%) | 326/519 | 1,448 |
 
 These six retrospective comparisons use the same games and contracts as the Kalshi control. There are 5,879 matched game-markets, including 4,160 at exactly T−15 and 1,719 earlier. All 6,064 exclusions carry a reason. On the original pre-cutoff issues, the men's model and market scored 40 vs 42 of 54 winners, 11 vs 7 of 16 spreads and 9 vs 12 of 22 totals. The women's results were 39 vs 39 of 47, 1 vs 4 of 6 and 6 vs 6 of 12. Both winner replays reached 70%. No spread or total reached 70%.
 
 [Exact and certified comparisons and every game-level row](../research/2026-12-08-through-213/README.md) · [Which historical feature and model comparisons had direct evidence?](../research/2026-12-08-through-213/historical-methods.md) · [Follow-up on NFL #214 and NBA #215](../research/2026-12-08-through-213/post213/README.md) · [All 157 original decisions and clocks](../research/2026-12-08-original-cutoff-issues/README.md)
+
+## Independently ranked on exact prices and certified menus
+
+Each column ranks the candidates again on the indicated subset. Full-menu certification verifies the spread or total with the highest smaller payout across the two sides. Verified winners have matching game, outcome and executable price evidence.
+
+| Division and market | Best on exact prices | Same-contract Kalshi | Best on certified or verified | Same-contract Kalshi |
+| --- | ---: | ---: | ---: | ---: |
+| Men · Winner | 592/818 | 586/818 | 592/818 | 586/818 |
+| Men · Spread | 693/1,189 | 671/1,189 | 113/198 | 100/198 |
+| Men · Total | 688/1,206 | 680/1,206 | 108/189 | 99/189 |
+| Women · Winner | 160/196 | 156/196 | 160/196 | 156/196 |
+| Women · Spread | 251/374 | 248/374 | 62/102 | 55/102 |
+| Women · Total | 259/377 | 254/377 | 47/71 | 40/71 |
+
+Of the 6,064 historical game-markets missing a matched comparison, 3,453 had eligible subscriber responses containing only other fixtures and 1,926 had responses with zero events. The individual ledgers identify the remaining price, identity, clock and settlement gaps. The weekly dashboard retains the results and team-score projections on all 3,981 finals.
+
+[Search the 30 feature profiles](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/features.html) · [Fitted feature names in original order](../research/2026-12-08-reviewed-five/feature-dictionary.csv) · [Feature and decision inputs for every ranked policy](../research/2026-12-08-reviewed-five/ranked-feature-bindings.csv)
 
 ## Previous qualified shared owner release
 
