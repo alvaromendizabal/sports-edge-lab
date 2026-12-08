@@ -1,0 +1,49 @@
+{
+  "base_refits": 0,
+  "cohorts": [
+    {
+      "cohort": "OBSERVED",
+      "completed": 340,
+      "excluded": 2,
+      "fixture_intersection_sha256": "3bea85db1d0b15c38e583bab0d36d8ab388a692c402fe1f6c94af2d8ce2c1baf",
+      "fully_matched": 338
+    },
+    {
+      "cohort": "CERTIFIED",
+      "completed": 340,
+      "excluded": 226,
+      "fixture_intersection_sha256": "7b62dca41efc554cdd5731740c4cffa50200cac6e42bfad157e9560101c22a33",
+      "fully_matched": 114
+    }
+  ],
+  "completed": 340,
+  "decisions": 20340,
+  "input_sha256": {
+    "b101_all_scorecards.csv.gz": "f87645736d24596b15d36c1726a23f09e32585215fc4542523e1049adb439ef3",
+    "b101_contract_order.csv.gz": "25ae63496028cef62c81a9d6db883ef49a30294965c3f6fd6153a18b3d8351a7",
+    "b101_frozen_choices.csv": "6d81009f3a938ad461307cb2b713652fcabdea35fa9f0095777c68be59455c3e",
+    "fbs-132-decisions.json.gz": "225a354f82a4f92982cd3eb73c21cc346cd4399956010bef3555afd240ca2a0a",
+    "global_historical_choices.csv": "329a6c5118bd59669d997a08b5fd1719d995c55982efc38a92ba183e88ef3397",
+    "global_historical_decisions.jsonl.gz": "4528d2d43a34f7b9d946bc1590305f05295441eafcf585cc643d9f2840debd0e",
+    "market_receiver_archive.csv.gz": "eca15a1c1c76447b7d3562a0004e0411d53728d1c8841bf837ca08cb9dcc8f2c",
+    "nfl_tail_decisions.jsonl.gz": "78acd3bdc0b802d82b5197ab10d7ee5576b4f15e8420bb7980f0c01d6e63a946",
+    "receiver-held-calls.jsonl.gz": "53c7a5c96a8bf02ab1ec2ce47e547b986ef86314d8ccc0a069f6a54cbb799017",
+    "settlement_ledger.jsonl.gz": "76d7ec01f7a92456ae290bf39bb1e6326f3a698d1a70d2ae822f35931e8edafe",
+    "shareable/completed-fixtures.csv": "42b34d18ab0ba6b5b115f0ac1b1c03d40bed2f4d2231050651026e5c2f02500d",
+    "shareable/matched-scorecard.csv": "510d56e14aa59d23d075b70e51e348b86912f0c26f3638b88d946f5b45360925",
+    "target_manifest.jsonl.gz": "a96243cca77084165e4d766aced530fe5bede555d49ace8c31259a92d382b8ef"
+  },
+  "new_forward_issues": 0,
+  "output_sha256": {
+    "cohorts.csv": "d905fe7e537f8a8918f1242503367b968cfc4a72659cd4725f95b78d8a433587",
+    "fixture-coverage.csv": "6431101cced7e99089f4794f63cc12b9a352e2094475ea5f8ecb0b9716bb874c",
+    "summary.csv": "9f64700e5984fd411cbe1dfbda0322aab8fda2af3f4e429357be703d574a42f4",
+    "three-market-results.csv": "41958c50507241a4175bd8228bfabde0e8504a9eb385bf238b1a8bef3ea88684"
+  },
+  "private_output_sha256": {
+    "fixture-coverage-with-target-seals.csv": "a57a9cf27842ffa1930b9cdccbf03959aaefe2f99427a07b904bc6873ed0d51d",
+    "licensed-decision-vectors.csv.gz": "26a3d7a5aee193eca2d04bb8ca8b0d72139525dd44ad8bcf9f115a59f5183d6b"
+  },
+  "scorecards": 90,
+  "season": "2026-27"
+}
