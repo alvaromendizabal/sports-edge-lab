@@ -1,0 +1,29 @@
+{
+  "source_checkpoint": "20261208T200729Z-43fa2fddf6",
+  "paid_capture_utc": "2026-12-08T20:28:29.225554+00:00",
+  "board_signed_utc": "2026-12-08T20:28:56.836936+00:00",
+  "reviewed_totals_signed_utc": "2026-12-08T20:29:26.871935+00:00",
+  "reviewed_spreads_signed_utc": "2026-12-08T20:30:15.817957+00:00",
+  "held_pair_lookback_resolution": 0,
+  "fixtures": 321,
+  "fixture_markets": 963,
+  "upcoming_compared": 45,
+  "historical_compared": 579,
+  "projected_score_heads_verified": 45,
+  "content_sha256": {
+    "index.html": "2a7e55a24b3c0faaded9215fe5511c2b8f19af5933bcf004b36ebca1520e16c8",
+    "dashboard.html": "0187f72d2c241a88e7f9b6b184f63feec72e18f3d5f0b8d1e777c463dce77f92",
+    "historical-picks.html": "0d779ea9ce09b8c4d684486acb05ab5293a2378ec9a931515a7831a6e2dad0e2",
+    "season.html": "12e739b58af63d93f4a7bd6261914b4e7f25722513678769d2fdc1ec5cf7ea58",
+    "week-picks.csv": "4cddda35ad7d1c408e1cb0e8112d5f1176385586e6a31327259b5d9b50403b3a",
+    "week14-frozen-totals.csv": "e5e953f8d7cc21d58a012a81acd4afb63cafe9e81aa3a08afea9152eed80e9a4",
+    "reviewed-winner-spread-issues.csv": "5f1fd1f62dc24bb6629439d23fc30e07aca79fe64f05997479e246dffa3a8981",
+    "current-model-comparison.csv": "dbaebd309e4dd5fae056cbcd74fa603c0525482f99a1ccf2380c4b862e41e116",
+    "2026-model-comparison-by-game.csv": "e636bdbce3cfb64a47455a7bc4fda7bd8c6bae13445d2876f56f3205918240da",
+    "projection-saved-game-audit.csv": "2d9f725e3239fe7a3b23866555595316dda8c0d9141a2e69dcd8a72a4d5babe0",
+    "held-pair-historical-lookback.csv": "8c24b8ef6e375d5b83256004b68bd11911b4f8ec5aac8f0c3afc85023e0d2d8a",
+    "held-pair-historical-lookback.json": "58ffdae7c45dc22f60a029cb1827911f42bef0284c928b2629fce126fb6c2cdd",
+    "README.md": "889c52d338c2b8ebc5e651a890aa0499bcb9bbb8f8e972b930407f3e7cac2837",
+    "weekly-results.md": "d5969148b0ddbe288293410d8419622fa7b6686bf7d4096dacf5512244e64734"
+  }
+}

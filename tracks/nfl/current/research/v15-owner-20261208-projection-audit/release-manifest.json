@@ -1,0 +1,40 @@
+{
+  "name": "NFL_V15_FULL_OWNER_7171cda3955c.pyz",
+  "sha256": "7171cda3955cd41b3de9c906add20b2142b660293c5729507ebfa7631444c9f5",
+  "bytes": 25209718,
+  "parent_sha256": "37e3655a799d1702c195d86378619b42f3a93b087c2a61fcb545d29d0616a1e8",
+  "changed_python_sources": {
+    "campaign.py": "909dd82ebd11807eba6f445febdc01f048a9d4574d2a145c9c916330463b7f12",
+    "history_display.py": "a5ed4d0bc42eb465e6757ac77085945e8540d1f59d435fd0488a8782ce422b0c",
+    "owner_progress.py": "4fd5ca61d440e753f251015b3568f9b73c2b551a1459c898430e1810af680145",
+    "owner_projection.py": "50ebe728fed1eb63fb23c093e4162b45aa6445a3d985484bde4cb7d0f97e0fa7",
+    "owner_run_view.py": "88a4d8dffb68fc4ffb8df3a80afb2f006b61d571dd56327d821e034d4bdd796c",
+    "previous_event_ids.py": "1004381bbb156f930af20e9f2019d2fecf0f3c0d94fc3ffa7f7190fff2200f14",
+    "projection_sources.py": "1e2085142b3a8d96780423b188b8bece34a70ea92cb64294dd00d7388f7f025d",
+    "reviewed_projections.py": "bf63e237787256245290f465f81b50310c602454ff65535266b2102c97af6930",
+    "asof_t15.py": "242715c7b3cbf0d936909fec20e0a0c7510bc8c0771ed6405dfe4d1dca359bca",
+    "historical_expanded.py": "9d63fbe6aebaa88a6f3aaa8e5347f7ad05ec6b7e9b47361fe74aebefdd592dc0",
+    "historical_v15.py": "d18e8a533f1085e1d9fc68fb74bef38b66a16ed355e97c81a6385b2266674836",
+    "nfl_odds_source.py": "0855155b374f24f45c4d2dd6aa9ce716002cdd9cdf08eb943513ae09b78bd9af",
+    "odds_history.py": "f9b895b8c1a754ccb33337afdc65467a277ced17f2c7cac6b644018b6d93ef05",
+    "odds_owner.py": "1ebcb7c0fb43e888bcd70338bdefb1f773403c516c2eb815c470b3f3159d9565"
+  },
+  "members": 298,
+  "launcher": "launch-nfl-owner-7171cda3955c.sh",
+  "launcher_sha256": "f1fc917e12dc4b1f11a2a8a3e8e949a5687b9416524b150f75d96d126ddde6ad",
+  "s3_key": "projects/nfl/v15/three-market/executables/7171cda3955cd41b3de9c906add20b2142b660293c5729507ebfa7631444c9f5/NFL_V15_FULL_OWNER_7171cda3955c.pyz",
+  "launcher_home": "/home/sagemaker-user/launch-nfl-owner-7171cda3955c.sh",
+  "programs": [
+    "committee",
+    "transfer",
+    "phase",
+    "mandatory",
+    "prior-year",
+    "monday-committee",
+    "setting-grid",
+    "prior-law",
+    "sport-fallback",
+    "projection-audit",
+    "n231-heldout"
+  ]
+}

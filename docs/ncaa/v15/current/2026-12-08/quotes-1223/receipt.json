@@ -1,0 +1,28 @@
+{
+  "ncaam": {
+    "games": 344,
+    "priced": {
+      "winner": 87,
+      "priced": 193,
+      "fresh_1223": 169,
+      "spread": 46,
+      "total": 60
+    },
+    "source": "../../../owner-runs/ncaam/20261208T202609482320Z/week.csv",
+    "sha256": "a26632a175f32610343fa09c77561ef59c637f34728da579599e6dc24b1261c4",
+    "run": "20261208T202609482320Z"
+  },
+  "ncaaw": {
+    "games": 294,
+    "priced": {
+      "winner": 68,
+      "priced": 79,
+      "fresh_1223": 6,
+      "spread": 4,
+      "total": 7
+    },
+    "source": "../../../owner-runs/ncaaw/20261208T202542324316Z/week.csv",
+    "sha256": "da8f8a3828dc84abc10ed7cffc5965809bf45b1ca6e4d797f96d5987bfbfb2cb",
+    "run": "20261208T202542324316Z"
+  }
+}

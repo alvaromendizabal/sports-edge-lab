@@ -1,0 +1,19 @@
+market,lane,rank,design,prior_correct,prior_graded,prior_model_support
+winner,chronological T120,1,forecast only,96,138,20
+winner,chronological T120,2,team scoring only,96,138,136
+winner,chronological T120,3,forecast and team scoring,96,138,20
+winner,recorded T120,1,forecast only,94,138,0
+winner,recorded T120,2,team scoring only,94,138,0
+winner,recorded T120,3,forecast and team scoring,94,138,0
+spread,chronological T120,1,team scoring only,81,146,144
+spread,chronological T120,2,forecast only,77,146,20
+spread,chronological T120,3,forecast and team scoring,76,146,20
+spread,recorded T120,1,forecast only,77,146,0
+spread,recorded T120,2,team scoring only,77,146,0
+spread,recorded T120,3,forecast and team scoring,77,146,0
+total,chronological T120,1,team scoring only,78,131,129
+total,chronological T120,2,forecast and team scoring,69,131,20
+total,chronological T120,3,forecast only,67,131,20
+total,recorded T120,1,forecast only,67,131,0
+total,recorded T120,2,team scoring only,67,131,0
+total,recorded T120,3,forecast and team scoring,67,131,0

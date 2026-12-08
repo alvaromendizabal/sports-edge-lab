@@ -1,0 +1,173 @@
+{
+  "divisions": {
+    "ncaam": {
+      "official_current": 6089,
+      "retained_fixtures": 6089,
+      "finals": 2014,
+      "native_listings": 5230,
+      "distinct_kalshi_games": 1843,
+      "open_listings": 281,
+      "open_games": 159,
+      "unmatched_events": 24,
+      "unmatched_game_groups": 14,
+      "added_since_signed_return": [],
+      "withdrawn_since_signed_return": [],
+      "series_pages": 6
+    },
+    "ncaaw": {
+      "official_current": 5788,
+      "retained_fixtures": 5789,
+      "finals": 1967,
+      "native_listings": 4817,
+      "distinct_kalshi_games": 1781,
+      "open_listings": 168,
+      "open_games": 122,
+      "unmatched_events": 15,
+      "unmatched_game_groups": 10,
+      "added_since_signed_return": [],
+      "withdrawn_since_signed_return": [],
+      "series_pages": 6
+    }
+  },
+  "owner_runs": {
+    "ncaam": "20261208T202609482320Z",
+    "ncaaw": "20261208T202542324316Z"
+  },
+  "source_pages": 392,
+  "official_checked_utc": [
+    "2026-12-08T20:34:08.958045+00:00",
+    "2026-12-08T20:36:22.315110+00:00"
+  ],
+  "listing_sources": {
+    "ncaam": {
+      "KXNCAAMBGAME": {
+        "change_pages": [
+          {
+            "count": 14,
+            "observed_at": "2026-12-08T20:36:43+00:00",
+            "sha256": "7273b86dee550bf18af918fdb9c3a7c446108c7d9896f65bb2f706cc630b5199"
+          }
+        ],
+        "last_reconciled": "2026-12-08T20:36:38.841637+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 159,
+            "observed_at": "2026-12-08T20:36:49+00:00",
+            "sha256": "689f4a70ba6135f0b665288a70f46866d3e69bbfddbb5851875066dd8cf397ed"
+          }
+        ]
+      },
+      "KXNCAAMBSPREAD": {
+        "change_pages": [
+          {
+            "count": 17,
+            "observed_at": "2026-12-08T20:36:53+00:00",
+            "sha256": "6d1eb0748f6308f1f388ac070c4b1efcd7783a182b82aa97f3b6560fef437592"
+          }
+        ],
+        "last_reconciled": "2026-12-08T20:36:49.817648+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 61,
+            "observed_at": "2026-12-08T20:36:57+00:00",
+            "sha256": "7765d8f55eb25c35b8c90efa81c8496ed0fb0b2a08248e211aae488f9ec5522c"
+          }
+        ]
+      },
+      "KXNCAAMBTOTAL": {
+        "change_pages": [
+          {
+            "count": 19,
+            "observed_at": "2026-12-08T20:37:01+00:00",
+            "sha256": "5f08c13d98df8bc9a3b787785c7f3a8341ae98239a3ee530733c6bdc49a58aae"
+          }
+        ],
+        "last_reconciled": "2026-12-08T20:36:57.800607+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 61,
+            "observed_at": "2026-12-08T20:37:05+00:00",
+            "sha256": "88ec3a93d272a9882f4289e0e21cc26a7481f3962e21e5a6b1f704fff5efc076"
+          }
+        ]
+      }
+    },
+    "ncaaw": {
+      "KXNCAAWBGAME": {
+        "change_pages": [
+          {
+            "count": 9,
+            "observed_at": "2026-12-08T20:36:43+00:00",
+            "sha256": "e2ba062cf7eb75f86afa0b6da2b26bb224d4229173bda34f4049af19f06ccf3f"
+          }
+        ],
+        "last_reconciled": "2026-12-08T20:36:38.809027+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 122,
+            "observed_at": "2026-12-08T20:36:49+00:00",
+            "sha256": "befb118c606230783e3a06d018835647f05f16963a42838c191898c3307dbd80"
+          }
+        ]
+      },
+      "KXNCAAWBSPREAD": {
+        "change_pages": [
+          {
+            "count": 1,
+            "observed_at": "2026-12-08T20:36:53+00:00",
+            "sha256": "2cb1bb6dd348b1130987d8906dc7b16a604c2870ae23d5a3f81ff6e0881ccc1b"
+          }
+        ],
+        "last_reconciled": "2026-12-08T20:36:49.826165+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 23,
+            "observed_at": "2026-12-08T20:36:57+00:00",
+            "sha256": "3a49396400540c0bcbe1702d794d80ae24b84a14b4d17f8a37af58f1c5f9c969"
+          }
+        ]
+      },
+      "KXNCAAWBTOTAL": {
+        "change_pages": [
+          {
+            "count": 1,
+            "observed_at": "2026-12-08T20:37:01+00:00",
+            "sha256": "987afa68e84da27dc811f0be28af2f41c6b9ee7d26d8adaeacab933bdee0e968"
+          }
+        ],
+        "last_reconciled": "2026-12-08T20:36:57.769870+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 23,
+            "observed_at": "2026-12-08T20:37:05+00:00",
+            "sha256": "ed736a9386190a9a129727a5454e8451be65c2b56710273e153bbf32a2cb8b73"
+          }
+        ]
+      }
+    }
+  },
+  "SHA256": {
+    "ncaaw-season-catalog.json": "61948ddcf3e2c75bfa872dfb6df903e13ccf37f1d542c3629e82ee6c58fc415b",
+    "ncaaw-season-open-events.csv.gz": "254fc5d335fa6f31be742ce90ff55fb05d7b410c8c51b6fdcf7023fded24dd96",
+    "ncaaw-season-unmatched-events.csv.gz": "272d7363e7e29267d906af9688d14b91102ed09f645a08abefbbadc846b7cf0e",
+    "ncaaw-season-market-evidence.csv.gz": "b7e0c343953977be4b9ad15a307985fa973a7e6e6bdbef220042891f7fdf4e7f",
+    "ncaaw-season-all-kalshi-games.csv.gz": "f81f3dd96f8e11621b9b046f64d51dcc70b256129bdaf185ebb1cb0aff7b5054",
+    "ncaaw-season-kalshi-events.csv.gz": "3ec246b5e2125bf683cec76896cf5a071742e886f49932bd876e2f0942dacacf",
+    "ncaaw-season-fixtures.csv.gz": "20831609fc7ee5ec7ff0d84c4b3f9d594cc895ea068330fa40c0260b01799a5b",
+    "ncaam-season-catalog.json": "3b840543b652f9303a6b56f8d19f9a2ede48b983cf8d5f061011c7366c4d07ab",
+    "ncaam-season-open-events.csv.gz": "66dd36e9dfe2707b7db90ad826b200d08c03c982f4a272c9ed80ccb0d148b68e",
+    "ncaam-season-unmatched-events.csv.gz": "f77d40c0c784d7fce73165ae647b8a86f94cb6b27d8ab2e728ec37a6f94a48f0",
+    "ncaam-season-market-evidence.csv.gz": "42ede2dd085732182cc2e4094fd7cca5e71bd76ffb6d1c9b93d776d1a1873f0e",
+    "ncaam-season-all-kalshi-games.csv.gz": "02fdec1a0e297650a2be9a48bee712748f228b06440f9e93a6c2244d3eb5c9ee",
+    "ncaam-season-kalshi-events.csv.gz": "2a1eea24f4a4f86025ef17db01be294dcdaec2ccc53ef8942be8f837c25fa4f8",
+    "ncaam-season-fixtures.csv.gz": "c723a32fd3bb3dd40ea55190da4a7032192b6c3473729070c713e63cda2efeda",
+    "current-official-fixtures.csv.gz": "ab973f974e958a9aab560e0166390f1a05af1f2c26d35d15ea9627f412a7c756",
+    "all-official-pages.csv": "49861b42a3c8274b3ffb00725c67d96fd4191547d34069ff928be944291933e0"
+  }
+}

@@ -8,9 +8,9 @@
     "alternate_spreads",
     "alternate_totals"
   ],
-  "checked_utc": "2026-12-08T20:22:41.065203+00:00",
+  "checked_utc": "2026-12-08T20:36:45.990693+00:00",
   "source_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
-  "raw_receipt_sha256": "59ed288c89ee90f2a55ffe0c4d0459652f5721b8d1f8056bc8aa9481e3af205b",
+  "raw_receipt_sha256": "303fc162559fef8bfa8cfd9496f94f05e38dfa1b515eaf38f25c93efbe60b7c2",
   "catalog_sha256": "615d8b769343d29ef7bf0e1b6206838b7433230e76bdfb7a64434209e2e83dad",
   "event_menus": 49,
   "event_menus_reused": 0,
@@ -23,7 +23,7 @@
   "missing_live_in_window": 4,
   "start_date_pt": "2026-12-08",
   "end_date_pt": "2026-12-15",
-  "remaining_csv_sha256": "5ddcc1ae32c02c151313014c81953014981ae2fccf0f4a520e93dfe4ad430765",
-  "sha256": "87dd307882fdb12fd864d7b114898b60aa029a85a539fb01b6a88ef7bb8ece3f",
-  "immutable_path": "docs/fbs/v15/forward/v179/editions/87dd307882fdb12fd864d7b114898b60aa029a85a539fb01b6a88ef7bb8ece3f/"
+  "remaining_csv_sha256": "2f4a35b8129fa341e45bb21e48f98f47d17892731d959d5c8eba5b2b13d77a97",
+  "sha256": "2494e219e8250a7ca8bd6acf3b410f7ee75a3a8e469bcd685642fb2cbb24f79d",
+  "immutable_path": "docs/fbs/v15/forward/v179/editions/2494e219e8250a7ca8bd6acf3b410f7ee75a3a8e469bcd685642fb2cbb24f79d/"
 }

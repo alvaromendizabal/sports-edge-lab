@@ -4,7 +4,7 @@
 
 All times below are Pacific. The latest paid sweep completed December 8 at 12:28:29 p.m. It covered 79 future event IDs. There are 15 games in the eight-day window. Fourteen supplied paired spreads and totals. The 15 saved winner issues and two LAC–LV line issues retain their earlier paired quotes.
 
-N231 made direct historical calls on 13 graded games in each market. Winners 8/13 (61.5%), spreads 4/13 (30.8%), totals 8/13 (61.5%). With its shorter-payout fallback on all other graded contracts, N231’s full observed policy scored 130/192 winners, 100/193 spreads and 101/193 totals.
+Reconstructed N231 mean-score picks on all observed contracts scored 126/192 winners (65.6%), 95/193 spreads (49.2%) and 94/193 totals (48.7%). The archived fits lack individual pregame issue clocks. The 13 games with original pregame distributions scored 8/13 winners, 4/13 spreads and 8/13 totals. The fixed shorter-payout control scored 130/192, 100/193 and 101/193. Only Dallas–Seattle has an independently issued original N231 side on each of the three graded contracts.
 
 ## MIN at NE · Dec 10, 5:15:00 PM PT
 
@@ -157,3 +157,5 @@ Projected score **PIT 19.4 · JAX 26.6** from **NFL prior-season score-rate/rest
 | Total | Over 39.5 67.1% | Under 39.5 56.3% | Over 39.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
 
 [All model comparisons and clocks](current-model-comparison.csv) · [All 79 provider event checks](latest-provider-checks.csv) · [All historical decisions](model-comparison-games.csv) · [Archive of the first calibrated totals issues](prior-issues/20261208T193722Z/week14-frozen-totals.csv)
+
+[Every historical game, reconstructed N231 score pick, reviewed pick and settlement](2026-model-comparison-by-game.csv) · [Original N231 issued/distribution ledger](projection-saved-game-audit.csv) · [Historical paid lookback for 17 carried picks](held-pair-historical-lookback.csv)
