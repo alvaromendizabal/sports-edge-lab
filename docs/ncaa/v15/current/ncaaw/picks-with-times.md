@@ -1,6 +1,6 @@
 # NCAA Division I women’s picks · December 7–14, 2026
 
-All times are Pacific. The issue at Dec 7 21:41:12 includes every game and every available pregame decision. Earlier prices and unpriced winner forecasts retain their original issue times. [Machine-readable prices and clocks](week.csv) · [Latest signed owner](latest-owner.md)
+All times are Pacific. The issue at Dec 7 22:30:09 includes every game and every available pregame decision. Earlier prices and unpriced winner forecasts retain their original issue times. [Machine-readable prices and clocks](week.csv) · [Latest signed owner](latest-owner.md)
 
 ## 2026-12-07 · 18 games
 
