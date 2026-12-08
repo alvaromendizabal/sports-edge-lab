@@ -46,6 +46,8 @@ The 12:07 p.m. production return completed all 48 substages and 29,402/29,402 sc
 
 [History and progress](history-progress.html) · [Release manifest and SHA-256](release-manifest.json) · [Launcher](launch-nfl-owner-7171cda3955c.sh)
 
+Both bounded native qualifications completed 7/7 stages, 49/49 substages, 11/11 registered studies and 27,767/27,767 scientific jobs. Warm replay reused all 11 registered studies. All six compared output hashes matched. Both runs used the saved paid capture with zero live requests and preserved the production checkpoint. [Native cold and warm qualification](native-qualification.json) · [Launcher and input-change tests](input-change-tests.json)
+
 Run the installed command in the NFL SageMaker owner Space when ready.
 
 ```bash
