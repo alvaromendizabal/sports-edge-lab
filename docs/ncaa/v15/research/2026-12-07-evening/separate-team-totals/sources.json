@@ -1,0 +1,36 @@
+{
+  "registration_commit": "399176eea8595e9714180111032b55fd890e2417",
+  "input_sha256": {
+    "ncaam": {
+      "ncaam.zip": "32b82a96c5368ca8be516ed48d6ff62c82dc1e66e5cca2ad170eb7f185f527cb",
+      "ncaam-settlements.csv.gz": "838df152bd697d3cbbdd974f87eed6154d6447b05336da4ec1e1b42dbb854ead",
+      "fixtures_refreshed.json": "071e31774c2c120f76edc0ade70c52fe11e3d0252341f449e57b8fb0b8995fe7",
+      "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d.zip": "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d",
+      "total.json": "dd00c519b302037a6b5659f355aaf207afdea2e1dfb6bbc34eb468b06751ec82",
+      "validation_assets.json": "1fc75f4a90daa26ebfdf9f733c1d7cd72b9025ee5ae87e5758ebaf9d17408e92",
+      "regrade-receipt.json": "4d3d33b2852c22e3455de67ef8e9b901b6bb68c43034a62023a557356a2aafa3",
+      "fixtures.csv.gz": "ba49d2d3de1ee5bc2604f781620c6bedf1e96b4f9cafae6bafc890aee90e690a",
+      "validation_rows.csv.gz": "85283919c01a0fa0b768ce2594638d4258fc999c7911b5eea03c5c374513d1b5"
+    },
+    "ncaaw": {
+      "ncaaw.zip": "8f107e45d0618218779a26992b8b848bf1422b21a15269b09358aaa40bfe0bd4",
+      "ncaaw-settlements.csv.gz": "21990d9f97457e3d4d2607c5b694ad5312c92de966075f9b28060b2fcc502fde",
+      "fixtures_refreshed.json": "f1a5a09a2e223278fd24536f50c64635ac1c444952ea665bc919da55fb84ae76",
+      "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d.zip": "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d",
+      "total.json": "4f6d93c871eee51a2c66b838dc5248a1dec6ca3ad518002e13fb0ba33e78a0a3",
+      "validation_assets.json": "403993468964b8f123736556f4b8c90dee63f2d85045d92cd678e3c8c43cedaf",
+      "regrade-receipt.json": "d4b5eea627e3477497ee69910fe7705a48271fdf6f895aa1d665abf310be4000",
+      "fixtures.csv.gz": "2b9ccf37ce0b5ffef165d42c7b523ffac5b1cf95ade32cd3fc45b3fed106f34f",
+      "validation_rows.csv.gz": "19c72440a233f26dea9a3c1df2afc38f6cc28ac81b2174d4fd8e924573c6e50d"
+    }
+  },
+  "training_eligible": {
+    "ncaam": 1206,
+    "ncaaw": 377
+  },
+  "training_evidence_gaps": {
+    "ncaam": {},
+    "ncaaw": {}
+  },
+  "original_receiver_sides_issued": 0
+}
