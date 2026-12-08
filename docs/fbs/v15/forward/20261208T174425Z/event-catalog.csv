@@ -1,0 +1,50 @@
+classification,game_id,away,home,kickoff_utc,received_utc,credits,winner_pairs,spread_pairs,total_pairs
+official named game,401862844,Navy Midshipmen,Army Black Knights,2026-12-12T20:00:00Z,2026-12-08T17:43:20.875378+00:00,5,1,19,16
+official named game,401874403,Kennesaw State Owls,Tulsa Golden Hurricane,2026-12-15T22:30:00Z,2026-12-08T17:43:20.711574+00:00,1,0,0,0
+official named game,401874404,North Texas Mean Green,Buffalo Bulls,2026-12-16T02:00:00Z,2026-12-08T17:43:20.736459+00:00,1,1,0,0
+official named game,401932016,South Alabama Jaguars,Fresno State Bulldogs,2026-12-17T00:30:00Z,2026-12-08T17:43:20.837124+00:00,1,1,0,0
+official named game,401874405,UConn Huskies,Florida Atlantic Owls,2026-12-18T16:00:00Z,2026-12-08T17:43:20.730276+00:00,1,1,0,0
+official named game,401874406,Cincinnati Bearcats,Alabama Crimson Tide,2026-12-18T19:30:00Z,2026-12-08T17:43:20.706504+00:00,1,1,0,0
+official named game,401874295,Indiana Hoosiers,BYU Cougars,2026-12-19T01:00:00Z,2026-12-08T17:43:20.788538+00:00,3,1,23,0
+official named game,401874296,Iowa Hawkeyes,Tennessee Volunteers,2026-12-19T17:00:00Z,2026-12-08T17:43:20.942884+00:00,3,1,22,0
+official named game,401874297,Boise State Broncos,Texas Longhorns,2026-12-19T20:30:00Z,2026-12-08T17:43:20.847107+00:00,3,1,20,0
+official named game,401874298,Texas Tech Red Raiders,Miami Hurricanes,2026-12-20T00:30:00Z,2026-12-08T17:43:20.739019+00:00,3,1,29,0
+official named game,401874407,Appalachian State Mountaineers,Middle Tennessee Blue Raiders,2026-12-21T16:00:00Z,2026-12-08T17:43:20.993448+00:00,1,1,0,0
+official named game,401874408,Western Michigan Broncos,Texas State Bobcats,2026-12-21T19:30:00Z,2026-12-08T17:43:21.006118+00:00,1,1,0,0
+official named game,401874409,Delaware Blue Hens,Miami (OH) RedHawks,2026-12-22T18:30:00Z,2026-12-08T17:43:21.113723+00:00,1,1,0,0
+official named game,401874410,Toledo Rockets,Georgia Southern Eagles,2026-12-22T22:00:00Z,2026-12-08T17:43:21.017288+00:00,1,1,0,0
+official named game,401874411,Arizona State Sun Devils,Washington Huskies,2026-12-23T01:30:00Z,2026-12-08T17:43:21.018478+00:00,1,1,0,0
+official named game,401874412,Louisiana Ragin Cajuns,Jacksonville State Gamecocks,2026-12-23T19:00:00Z,2026-12-08T17:43:21.071078+00:00,1,1,0,0
+official named game,401874413,UTSA Roadrunners,Air Force Falcons,2026-12-23T22:30:00Z,2026-12-08T17:43:21.112459+00:00,1,1,0,0
+official named game,401915245,Stanford Cardinal,Oregon State Beavers,2026-12-24T00:30:00Z,2026-12-08T17:43:21.122422+00:00,1,0,0,0
+official named game,401874414,Liberty Flames,New Mexico Lobos,2026-12-24T02:00:00Z,2026-12-08T17:43:21.169119+00:00,1,1,0,0
+official named game,401874415,Wyoming Cowboys,Tulane Green Wave,2026-12-24T19:30:00Z,2026-12-08T17:43:21.199743+00:00,1,1,0,0
+official named game,401874416,San Diego State Aztecs,UNLV Rebels,2026-12-25T00:00:00Z,2026-12-08T17:43:21.290014+00:00,1,0,0,0
+official named game,401874417,Virginia Cavaliers,Northwestern Wildcats,2026-12-26T17:00:00Z,2026-12-08T17:43:21.264029+00:00,1,1,0,0
+official named game,401874418,James Madison Dukes,Pittsburgh Panthers,2026-12-26T19:00:00Z,2026-12-08T17:43:21.299289+00:00,1,1,0,0
+official named game,401874419,Illinois Fighting Illini,North Carolina Tar Heels,2026-12-26T20:30:00Z,2026-12-08T17:43:21.397150+00:00,1,1,0,0
+official named game,401874420,Marshall Thundering Herd,Central Michigan Chippewas,2026-12-26T22:30:00Z,2026-12-08T17:43:21.332914+00:00,1,1,0,0
+official named game,401874422,Minnesota Golden Gophers,UCF Knights,2026-12-27T00:30:00Z,2026-12-08T17:43:21.504235+00:00,1,1,0,0
+official named game,401874423,Army Black Knights,Virginia Tech Hokies,2026-12-28T19:00:00Z,2026-12-08T17:43:21.367657+00:00,1,0,0,0
+official named game,401915453,Duke Blue Devils,Arizona Wildcats,2026-12-28T22:00:00Z,2026-12-08T17:43:21.512490+00:00,1,1,0,0
+official named game,401874424,East Carolina Pirates,South Carolina Gamecocks,2026-12-29T19:00:00Z,2026-12-08T17:43:21.582640+00:00,1,1,0,0
+official named game,401874425,Oklahoma State Cowboys,Clemson Tigers,2026-12-29T22:30:00Z,2026-12-08T17:43:21.436717+00:00,1,1,0,0
+official named game,401874426,Houston Cougars,Oregon Ducks,2026-12-30T02:00:00Z,2026-12-08T17:43:21.510172+00:00,1,1,0,0
+official named game,401874427,Louisville Cardinals,Auburn Tigers,2026-12-30T16:30:00Z,2026-12-08T17:43:21.549546+00:00,1,1,0,0
+official named game,401874428,Penn State Nittany Lions,Kentucky Wildcats,2026-12-30T20:00:00Z,2026-12-08T17:43:21.559051+00:00,1,1,0,0
+conditional quarterfinal opponent,401874299,Miami Hurricanes,Utah Utes,2026-12-31T00:30:00Z,2026-12-08T17:43:21.652497+00:00,0,0,0,0
+conditional quarterfinal opponent,401874299,Texas Tech Red Raiders,Utah Utes,2026-12-31T00:30:00Z,2026-12-08T17:43:21.620679+00:00,0,0,0,0
+official named game,401874429,Florida Gators,Nebraska Cornhuskers,2026-12-31T17:00:00Z,2026-12-08T17:43:21.671107+00:00,1,1,0,0
+official named game,401874396,SMU Mustangs,UCLA Bruins,2026-12-31T19:00:00Z,2026-12-08T17:43:21.721896+00:00,1,1,0,0
+official named game,401874430,USC Trojans,Ole Miss Rebels,2026-12-31T20:45:00Z,2026-12-08T17:43:21.757280+00:00,1,1,0,0
+official named game,401874431,Baylor Bears,Missouri Tigers,2027-01-01T00:30:00Z,2026-12-08T17:43:21.910346+00:00,1,1,0,0
+conditional quarterfinal opponent,401874320,Iowa Hawkeyes,Notre Dame Fighting Irish,2027-01-01T17:00:00Z,2026-12-08T17:43:21.790990+00:00,0,0,0,0
+conditional quarterfinal opponent,401874320,Tennessee Volunteers,Notre Dame Fighting Irish,2027-01-01T17:00:00Z,2026-12-08T17:43:21.785115+00:00,0,0,0,0
+conditional quarterfinal opponent,401874342,BYU Cougars,Georgia Bulldogs,2027-01-01T21:00:00Z,2026-12-08T17:43:21.862910+00:00,0,0,0,0
+conditional quarterfinal opponent,401874342,Indiana Hoosiers,Georgia Bulldogs,2027-01-01T21:00:00Z,2026-12-08T17:43:21.835216+00:00,0,0,0,0
+conditional quarterfinal opponent,401874321,Texas Longhorns,Wake Forest Demon Deacons,2027-01-02T01:00:00Z,2026-12-08T17:43:21.914796+00:00,0,0,0,0
+conditional quarterfinal opponent,401874321,Boise State Broncos,Wake Forest Demon Deacons,2027-01-02T01:00:00Z,2026-12-08T17:43:21.998879+00:00,0,0,0,0
+official named game,401874432,Oklahoma Sooners,Wisconsin Badgers,2027-01-02T17:00:00Z,2026-12-08T17:43:21.908462+00:00,1,1,0,0
+official named game,401874433,Memphis Tigers,Louisiana Tech Bulldogs,2027-01-02T20:30:00Z,2026-12-08T17:43:21.990116+00:00,1,1,0,0
+official named game,401923399,Ohio Bobcats,North Dakota State Bison,2027-01-02T21:30:00Z,2026-12-08T17:43:22.013791+00:00,1,1,0,0
+official named game,401874395,Iowa State Cyclones,LSU Tigers,2027-01-03T00:30:00Z,2026-12-08T17:43:22.083494+00:00,1,1,0,0
