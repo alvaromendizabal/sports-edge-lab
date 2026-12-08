@@ -289,8 +289,8 @@ def draw_progress(v,menu,current,ranks,votes,receipt,q):
     if newqa.is_file():
         qa=obj(newqa);rr=qa.get('runs',[]);cells=[]
         for item in rr:
-            cells.append([enc(item['kind']),enc(item['stages']),enc(item['substages']),enc(item.get('studies','')),enc(item.get('tasks',''))])
-        if cells:cutoff=sec('All-fixture owner qualification',table(['Run','Stages','Substages','Studies','Scientific tasks'],cells)+'<div class="actions">'+dl(qa['url'],'Release and executable guard')+dl(qa['qualification_url'],'Signed verification')+'</div>')+cutoff
+            cells.append([enc(item['kind']),enc(item['stages']),enc(item['substages']),enc(item['outputs']),enc(item['reprices']),enc(item['recorded_events']),enc(item['elapsed_seconds'])])
+        if cells:cutoff=sec('All-fixture owner qualification','<p>Guarded executable SHA-256 <code>'+enc(qa['sha256'])+'</code></p>'+table(['Run','Stages','Substages','Replayed outputs','Signed reprices','Progress events','Seconds'],cells)+'<div class="actions">'+dl(qa['url'],'Release and executable guard')+dl(qa['qualification_url'],'Signed verification')+'</div>')+cutoff
     return doc('progress','Run progress',f'Saved NFL owner checkpoint and publication coverage. Paid source checked {clock(receipt["latest_provider_completed_utc"])}.',cutoff+sec('Earlier qualified owner executable',qbody)+sec('Most recent production checkpoint',previous)+sec('Board and source coverage',tbl)+sec('Historical 2025 expansion',archive)+sec('Execution evidence','<div class="actions">'+dl('latest-source-recovery.json','Verified checkpoint')+dl('latest-provider-checks.csv','79 event checks')+dl('champion-receipt.json','Signed champion issue receipt')+dl('comparison-board-receipt.json','Publication file hashes')+'</div>'))
 
 def write_md(champs,ranked,score,manifest):

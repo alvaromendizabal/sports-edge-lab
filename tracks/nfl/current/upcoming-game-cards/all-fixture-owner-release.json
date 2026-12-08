@@ -1,0 +1,30 @@
+{
+  "qualification_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261208-full-coverage/qualification.json",
+  "runs": [
+    {
+      "elapsed_seconds": 208,
+      "kind": "Cold",
+      "outputs": "118/118",
+      "recorded_events": 292,
+      "reprices": "579/579",
+      "returned_members": 4028,
+      "run_id": "20261208T232314Z-541895d4fe",
+      "stages": "7/7",
+      "substages": "55/55"
+    },
+    {
+      "elapsed_seconds": 67.86,
+      "kind": "Warm",
+      "outputs": "118/118",
+      "recorded_events": 222,
+      "reprices": "579/579",
+      "returned_members": 4028,
+      "run_id": "20261208T233023Z-a303d9b48d",
+      "stages": "7/7",
+      "substages": "55/55"
+    }
+  ],
+  "sha256": "d0d91610cb9b17ed23a2e266445bd10fe526cb0b54f10888a1df85e90499443b",
+  "url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261208-full-coverage/README.md",
+  "verified_at_utc": "2026-12-08T23:31:34.669115+00:00"
+}
