@@ -1,20 +1,20 @@
 {
-  "board_generated_utc": "2026-12-08T19:18:44.619145+00:00",
+  "board_generated_utc": "2026-12-08T19:34:22.197221+00:00",
   "day": "2026-12-08",
   "public_offer_scope": "Issued selections only; coverage counts include all inspected pairs.",
   "sha256": {
-    "following-week-markets.csv": "d8799ba97e5ac79d1cac1a4f43d46f0d958fc83d6f604724145bd8f4fcf50950",
-    "following-week.csv": "c2614b0e949dd840acd1343220da8ee0fb8b61656bbf669858d24161fed34a6d",
-    "following-week.md": "61a759e06c5681b2a49fb510c608d8026f3fcf4f251874903fb875f63d712c62",
-    "full-eight-day-slate.csv": "537412c8db25992ac1ee24b23095e3fafa33bc63cc93fee976d5108a45f1e922",
-    "pregame-discovery-summary.json": "8a35b5aa51645220447b1164135536cf4d7a2ba192ce7e2370d7970114f6f869",
-    "pregame-market-discovery.csv": "2a82157a92ba4883ed8145c88d10c7cfda9896cbaee666a461d138d10ace50c8",
-    "provider-listing-coverage.csv": "93670f8783cb9fa2632f368c620801bed8bbde0fea0bca02b8dba66ddead5a40",
-    "upcoming-markets.csv": "d7238f95205fb8af9fdbf748803edc371f0b2480973117021534f04c147e4dc5",
-    "upcoming.csv": "caac6811cc4a920887028992e720bd175766a42859fdec7b8a61ac438db74768",
-    "upcoming.md": "77262c2ff20389a7dd8a2fb9f98a727fe9cf2c25a8b323e3e09bd61a9fcfe073"
+    "following-week-markets.csv": "ecccdc376c16c65392692148a985c80535a44ef80f1af0dd16899c1bf3b58a9e",
+    "following-week.csv": "bbfd4c1098fb0f40f575df8b245715c8a2b4ebd6407f0f2b2e5aa921573061c2",
+    "following-week.md": "bae14dc72c8da1815af9f620ea77e7e3273be9d1a510e761d47fb30691d0668e",
+    "full-eight-day-slate.csv": "ce2197dc8520e6e8bd3b54e680bb0a8756d97350dc89d0b6f89c7bdc352318b5",
+    "pregame-discovery-summary.json": "268fd6d95b0deea3a92def2c45029e1f437b9586d5bb60232607d8ecbe087af5",
+    "pregame-market-discovery.csv": "c29618312c3fcfeeb16d54b1839d291a2bffaf76ae99e785de08b840de5aa70a",
+    "provider-listing-coverage.csv": "7f6a307913510eb9cf12ca6a25238807ce069a9f6d240daec56cebeec786cbc9",
+    "upcoming-markets.csv": "bd29f2cf46bfa5d6522f536158f957abdd19274e77832c7232db9205efc49864",
+    "upcoming.csv": "d6912593089090e282d826686772d5b1a128621c61e5cfae3ac3600c75e326a7",
+    "upcoming.md": "e9fa07e5cbb9024bf7b8a657b23e44f5d420234023b54bd9b07b1a26f51a72d4"
   },
-  "source": "20261208T191835.730115Z-6aad3b",
+  "source": "20261208T193420.780389Z-e31a1b08",
   "summaries": {
     "following-week": {
       "current": 0,
