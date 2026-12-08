@@ -1,0 +1,10 @@
+division,market,evidence,graded,reviewed_leader_correct,earlier_only_weekly_election_correct,kalshi_correct,direct_received
+ncaam,winner,closest,1454,1062,1045,1054,1158
+ncaam,winner,exact,818,589,582,586,688
+ncaam,winner,certified,818,589,582,586,688
+ncaam,spread,closest,1541,877,865,854,1211
+ncaam,spread,exact,1189,690,687,671,932
+ncaam,spread,certified,198,108,112,100,153
+ncaam,total,closest,1605,900,877,881,397
+ncaam,total,exact,1206,680,674,680,0
+ncaam,total,certified,189,99,96,99,0
