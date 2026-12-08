@@ -8,9 +8,9 @@ Paid quote sweep completed Dec 8, 1:21:32 PM PT. All 79 upcoming event IDs check
 
 | Market | Promoted model | Exact correct / graded | Fixed Kalshi |
 |---|---|---|---|
-| Winner | Team residuals · prior 2 · weight 1.0 | 138/191 | 129/191 |
-| Spread | Huber/Ridge · Alternate-price curve · 0.525 | 115/192 | 99/192 |
-| Total | Inverted Extra Trees · cutoff 9/20 | 122/192 | 101/192 |
+| Winner | Team residuals · prior 2 · multiplier 1.0 | 138/191 | 129/191 |
+| Spread | Huber/Ridge · 75% model / 25% market · alternate curve · gate ≤52.5% | 115/192 | 99/192 |
+| Total | Inverted Extra Trees · 100% model | 122/192 | 101/192 |
 
 ## Minnesota Vikings at New England Patriots · Dec 10, 5:15:00 PM PT
 
@@ -39,7 +39,7 @@ Independent score estimate **CHI 25.7 · MIA 19.1** (N231 raw score distribution
 | Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
 |---|---|---|---|---|---|---|
 | Winner | Team residual · paired winner price · Team-residual model | **CHI** | 1.08× | CHI | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
-| Spread | Huber/Ridge · confidence-gated spread · Signed selection | **CHI -16.5** | 1.85× | CHI -16.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Registered fallback | **CHI -16.5** | 1.85× | CHI -16.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 | Total | Reversed Extra Trees · totals · Model forecast | **Over 42.5** | 1.92× | Over 42.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
 ## Denver Broncos at New York Jets · Dec 13, 10:00:00 AM PT
@@ -69,7 +69,7 @@ Independent score estimate **IND 17.7 · PHI 26.1** (N231 raw score distribution
 | Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
 |---|---|---|---|---|---|---|
 | Winner | Team residual · paired winner price · Team-residual model | **PHI** | 1.64× | PHI | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
-| Spread | Huber/Ridge · confidence-gated spread · Signed selection | **PHI -2.5** | 1.82× | PHI -2.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Registered fallback | **PHI -2.5** | 1.82× | PHI -2.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 | Total | Reversed Extra Trees · totals · Model forecast | **Over 41.5** | 2.00× | Under 41.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
 ## Kansas City Chiefs at Cincinnati Bengals · Dec 13, 10:00:00 AM PT
@@ -139,7 +139,7 @@ Independent score estimate **NYG 17.2 · SEA 25.6** (N231 raw score distribution
 | Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
 |---|---|---|---|---|---|---|
 | Winner | Team residual · paired winner price · Team-residual model | **SEA** | 1.39× | SEA | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
-| Spread | Huber/Ridge · confidence-gated spread · Signed selection | **SEA -6.5** | 1.85× | SEA -6.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Registered fallback | **SEA -6.5** | 1.85× | SEA -6.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 | Total | Reversed Extra Trees · totals · Model forecast | **Under 40.5** | 2.00× | Over 40.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
 ## Buffalo Bills at Green Bay Packers · Dec 13, 5:20:00 PM PT

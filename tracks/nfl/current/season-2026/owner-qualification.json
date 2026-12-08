@@ -1,0 +1,59 @@
+{
+  "checked_at_utc": "2026-12-08T21:41:28.310770+00:00",
+  "sha256": "ad882e1551783133b4810b886cb1d9eceb6319ce2f7a377af9a9996b3f77c7b5",
+  "production_pointer_before": "20261208T210007Z-8672b7e357",
+  "production_pointer_after": "20261208T210007Z-8672b7e357",
+  "qualification_only": true,
+  "runs": [
+    {
+      "kind": "cold",
+      "run_id": "20261208T213746Z-047805e7df",
+      "status": "BOUNDED_QUALIFICATION_PASSED",
+      "elapsed_wall_seconds": 147.38,
+      "stages": {
+        "completed_stages": 7,
+        "completed_steps": 50,
+        "elapsed_seconds": 146,
+        "stage_total": 7,
+        "total_steps": 50
+      },
+      "native_scientific_jobs": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 27769,
+        "failed": 0,
+        "new": 27423,
+        "reused": 346,
+        "tasks": 27769
+      },
+      "extension_studies": 13,
+      "extension_cache_reuse": 0,
+      "signed_reprices": 579
+    },
+    {
+      "kind": "warm",
+      "run_id": "20261208T214014Z-0dcef450d7",
+      "status": "BOUNDED_QUALIFICATION_PASSED",
+      "elapsed_wall_seconds": 71.98,
+      "stages": {
+        "completed_stages": 7,
+        "completed_steps": 50,
+        "elapsed_seconds": 71,
+        "stage_total": 7,
+        "total_steps": 50
+      },
+      "native_scientific_jobs": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 27769,
+        "failed": 0,
+        "new": 3,
+        "reused": 27766,
+        "tasks": 27769
+      },
+      "extension_studies": 13,
+      "extension_cache_reuse": 13,
+      "signed_reprices": 579
+    }
+  ]
+}
