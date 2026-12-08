@@ -1,0 +1,24 @@
+{
+  "owner_sha256": "d1b2d62f902f3160792f1b634c63067511ef3695ba2fcb0e244e9f01296e024f",
+  "tamper_and_staleness_checks": {
+    "rerun_emission_clock_ignored__registered market fallback replay": true,
+    "rerun_emission_clock_ignored__previously issued score law repriced": true,
+    "invalidates_for_forecast_issued_utc": true,
+    "invalidates_for_ticker": true,
+    "invalidates_for_yes_ask": true,
+    "invalidates_for_no_ask": true,
+    "invalidates_for_chosen_side": true,
+    "invalidates_for_yes_label": true,
+    "invalidates_for_scheduled_start_utc": true,
+    "unknown_issue_class_preserves_issued_clock": true,
+    "original_evidence_change_settlement_utc": true,
+    "original_evidence_change_settlement_sha256": true,
+    "original_evidence_change_provider_snapshot_utc": true,
+    "original_evidence_change_earliest_held_cutoff": true,
+    "payload_tampered_cache_rejected": true,
+    "dependency_tampered_cache_rejected": true,
+    "member_tampered_cache_rejected": true
+  },
+  "passed": 17,
+  "total": 17
+}
