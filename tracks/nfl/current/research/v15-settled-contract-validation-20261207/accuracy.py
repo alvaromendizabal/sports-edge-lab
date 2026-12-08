@@ -84,7 +84,7 @@ SOURCE_FILES = {
     'coverage-2025.csv': ('b4f0f5376d29672cf3761a1e833b0a8158f1c54e', 'ca64bf5fcbec596b281870b5d11682e6477dc84433cf9197bca470301ba4719a'),
     'coverage-2026.csv': ('00b208c34ab320dcc17a3656eaf2150c496c98da', '48c7f51e9d5489c918b57022bb0e0b1b9542a89852e551f283759bb3dce7e825'),
     'validation.csv': ('f20fc2b4e5caf9ec1544cdc3e6ad1b8dd01346a6', '1849ec9806eece48d24e294aae2ca8c43d2dbd84a8a83049d1c4f325d4fd2428'),
-    'strict-family-leaders.csv': ('0f151117e130a2fc813af4501b2dc66521018dcf', '568d2fcfc94304aa3bbac8418577fc8d0ca2739dd27be23ec9040a36cbc2a7d7'),
+    'strict-family-leaders.csv': ('3824ea23ef0d68d5865c83deb66dcd703eab5198', '4d6d168f5b0dbbc77db65fd614698cdd235ceb46b06de0cd976f74b0f006794a'),
 }
 
 def load_verified_files(destination):
