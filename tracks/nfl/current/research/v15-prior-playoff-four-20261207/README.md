@@ -1,5 +1,7 @@
 # Prior NFL playoff scores on frozen NFL contracts
 
+The [later 990-contract replay](../v15-transfer-validation-990-20261207/README.md) added two 2025 contracts and reproduced every 2026 score on the enlarged historical ledger.
+
 Thirteen policies adapted the FBS earlier-season bowl study to NFL playoff scores. Among policies that changed at least one decision, the 2026 high was **127/191 winners, 97/192 spreads and 100/192 totals**. Kalshi’s fixed shorter-payout side recorded 129/191, 99/192 and 101/192 on those same contracts. The best certified totals result came from the four most recent games of any type, at **92/175 against 89/175**. These held-week comparisons supplied zero independent forward grades.
 
 | 2026 comparison | Model | Matched Kalshi | Direct model calls |
