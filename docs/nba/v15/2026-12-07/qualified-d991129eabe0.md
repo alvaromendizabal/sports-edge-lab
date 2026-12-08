@@ -19,6 +19,18 @@ SageMaker qualification passed at 05:03 UTC on December 8. Run this block in the
 )
 ```
 
+## Progress on the terminal
+
+| Stage | Work | Steps | Substages in order |
+|---:|---|---:|---|
+| 1/5 | Recover the owner and issue pregame picks | 6 | Release · Recovery · Owner state · Schedule · Pregame prices · Board |
+| 2/5 | Build exact and provider-observed fixture ledgers | 5 | Cutoff books · Original issues · Fixture ledgers · All listed strikes · Provider snapshots |
+| 3/5 | Reprice saved forecasts and validate sides | 4 | Declarations · Exact prices and grades · Checkpoints · Provider prices and grades |
+| 4/5 | Validate saved research and cross-project strategies | 11 | Donor catalog · Registered challengers · Saved model and feature review · Pairs and family votes · Neighboring strikes · Team scoring policies · FBS score policies · Archived ensemble and weekly settings · Earlier-season selections · New receiving studies · Scorecards and picks |
+| 5/5 | Archive, publish and verify the return | 4 | Source archive · Return files · Durable manifest · GitHub publication |
+
+The live counter includes the stage, step and activity. For example, activity `1.1.1` showed **118/157 files verified**, **39 left**, **118 new / 0 reused** and a two-second estimate during clean-start qualification. Finishing the step printed **1/30 overall**, **29 left** and **Recovery** as the next step. Each run also saves a machine-readable progress journal.
+
 ## Qualification
 
 | Verification | Return files | Progress | Elapsed |
