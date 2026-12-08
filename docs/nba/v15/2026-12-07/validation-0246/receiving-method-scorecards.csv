@@ -1,0 +1,175 @@
+season,market,population,procedure,correct,graded,direct,fallback,matched_market_correct,only_procedure_correct,only_market_correct
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_fixed_full_2,141,259,114,145,148,8,15
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_fixed_full_24,134,259,114,145,148,31,45
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_fixed_full_8,142,259,114,145,148,8,14
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_fixed_omit_8,143,259,110,149,148,5,10
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_fixed_pooled_8,143,259,114,145,148,7,12
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_market_full_2,147,259,114,145,148,2,3
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_market_full_24,148,259,114,145,148,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_market_full_8,148,259,114,145,148,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_market_omit_8,148,259,110,149,148,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_market_pooled_8,148,259,114,145,148,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_reference_fixed,117,259,259,0,148,47,78
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_reference_market,148,259,0,259,148,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fbs169_reference_prior,147,259,259,0,148,6,7
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,ncaa_brier_pool_expanding,129,259,228,31,148,44,63
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,ncaa_brier_pool_past42,129,259,228,31,148,44,63
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,ncaa_earlier_disagreement_route,140,259,210,49,148,38,46
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,ncaa_four_family_majority,147,259,15,244,148,2,3
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,ncaa_transport_all,148,259,0,259,148,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,ncaa_transport_nearest160,148,259,0,259,148,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,ncaa_weekly_four_choice,144,259,156,103,148,36,40
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,nfl_residual_all,145,259,228,31,148,54,57
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,nfl_residual_nearest160,147,259,228,31,148,52,53
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,nfl_residual_nearest160_half_market,144,259,228,31,148,48,52
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_fixed_full_2,177,337,199,138,183,21,27
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_fixed_full_24,167,337,199,138,183,51,67
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_fixed_full_8,173,337,199,138,183,29,39
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_fixed_omit_8,177,337,139,198,183,7,13
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_fixed_pooled_8,167,337,199,138,183,38,54
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_market_full_2,180,337,199,138,183,8,11
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_market_full_24,183,337,199,138,183,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_market_full_8,183,337,199,138,183,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_market_omit_8,183,337,139,198,183,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_market_pooled_8,183,337,199,138,183,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_reference_fixed,160,337,337,0,183,68,91
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_reference_market,183,337,0,337,183,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fbs169_reference_prior,160,337,319,18,183,74,97
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,ncaa_brier_pool_expanding,166,337,294,43,183,57,74
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,ncaa_brier_pool_past42,166,337,294,43,183,57,74
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,ncaa_earlier_disagreement_route,180,337,290,47,183,63,66
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,ncaa_four_family_majority,182,337,15,322,183,2,3
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,ncaa_transport_all,183,337,0,337,183,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,ncaa_transport_nearest160,183,337,0,337,183,0,0
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,ncaa_weekly_four_choice,181,337,253,84,183,61,63
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,nfl_residual_all,181,337,294,43,183,73,75
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,nfl_residual_nearest160,186,337,294,43,183,71,68
+2026-27,spread,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,nfl_residual_nearest160_half_market,183,337,294,43,183,65,65
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_fixed_full_2,64,126,61,65,72,14,22
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_fixed_full_24,65,126,61,65,72,29,36
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_fixed_full_8,65,126,61,65,72,23,30
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_fixed_omit_8,68,126,47,79,72,7,11
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_fixed_pooled_8,65,126,61,65,72,29,36
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_market_full_2,68,126,61,65,72,7,11
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_market_full_24,72,126,61,65,72,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_market_full_8,72,126,61,65,72,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_market_omit_8,72,126,47,79,72,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_market_pooled_8,72,126,61,65,72,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_reference_fixed,65,126,126,0,72,29,36
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_reference_market,72,126,0,126,72,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fbs169_reference_prior,64,126,126,0,72,24,32
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,ncaa_brier_pool_expanding,73,126,96,30,72,21,20
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,ncaa_brier_pool_past42,73,126,96,30,72,21,20
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,ncaa_earlier_disagreement_route,73,126,85,41,72,5,4
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,ncaa_four_family_majority,72,126,0,126,72,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,ncaa_separate_team_s10,69,126,96,30,72,18,21
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,ncaa_separate_team_s2,68,126,96,30,72,16,20
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,ncaa_separate_team_s5,68,126,96,30,72,16,20
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,ncaa_transport_all,72,126,0,126,72,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,ncaa_transport_nearest160,72,126,0,126,72,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,ncaa_weekly_four_choice,73,126,20,106,72,5,4
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,nfl_residual_all,71,126,96,30,72,19,20
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,nfl_residual_nearest160,69,126,96,30,72,20,23
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,nfl_residual_nearest160_half_market,67,126,96,30,72,17,22
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,nfl_separate_team_s10,68,126,96,30,72,19,23
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,nfl_separate_team_s2,67,126,96,30,72,16,21
+2026-27,total,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,nfl_separate_team_s5,66,126,96,30,72,16,22
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_fixed_full_2,187,337,135,202,193,8,14
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_fixed_full_24,182,337,135,202,193,18,29
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_fixed_full_8,187,337,135,202,193,8,14
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_fixed_omit_8,187,337,135,202,193,8,14
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_fixed_pooled_8,187,337,135,202,193,8,14
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_market_full_2,193,337,135,202,193,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_market_full_24,193,337,135,202,193,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_market_full_8,193,337,135,202,193,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_market_omit_8,193,337,135,202,193,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_market_pooled_8,193,337,135,202,193,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_reference_fixed,166,337,337,0,193,65,92
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_reference_market,193,337,0,337,193,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fbs169_reference_prior,193,337,0,337,193,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,ncaa_brier_pool_expanding,171,337,294,43,193,55,77
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,ncaa_brier_pool_past42,171,337,294,43,193,55,77
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,ncaa_earlier_disagreement_route,193,337,191,146,193,3,3
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,ncaa_four_family_majority,192,337,14,323,193,2,3
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,ncaa_separate_team_s10,171,337,294,43,193,60,82
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,ncaa_separate_team_s2,164,337,294,43,193,58,87
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,ncaa_separate_team_s5,167,337,294,43,193,56,82
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,ncaa_transport_all,193,337,0,337,193,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,ncaa_transport_nearest160,193,337,0,337,193,0,0
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,ncaa_weekly_four_choice,192,337,1,336,193,0,1
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,nfl_residual_all,168,337,294,43,193,58,83
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,nfl_residual_nearest160,174,337,294,43,193,55,74
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,nfl_residual_nearest160_half_market,175,337,294,43,193,51,69
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,nfl_separate_team_s10,171,337,294,43,193,60,82
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,nfl_separate_team_s2,160,337,294,43,193,55,88
+2026-27,total,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,nfl_separate_team_s5,164,337,294,43,193,55,84
+2026-27,spread,provider spread,fbs169_fixed_full_2,169,337,198,139,181,32,44
+2026-27,spread,provider spread,fbs169_fixed_full_24,167,337,198,139,181,51,65
+2026-27,spread,provider spread,fbs169_fixed_full_8,173,337,198,139,181,31,39
+2026-27,spread,provider spread,fbs169_fixed_omit_8,175,337,135,202,181,9,15
+2026-27,spread,provider spread,fbs169_fixed_pooled_8,172,337,198,139,181,39,48
+2026-27,spread,provider spread,fbs169_market_full_2,174,337,198,139,181,15,22
+2026-27,spread,provider spread,fbs169_market_full_24,181,337,198,139,181,0,0
+2026-27,spread,provider spread,fbs169_market_full_8,181,337,198,139,181,0,0
+2026-27,spread,provider spread,fbs169_market_omit_8,181,337,135,202,181,0,0
+2026-27,spread,provider spread,fbs169_market_pooled_8,181,337,198,139,181,0,0
+2026-27,spread,provider spread,fbs169_reference_fixed,158,337,337,0,181,68,91
+2026-27,spread,provider spread,fbs169_reference_market,181,337,0,337,181,0,0
+2026-27,spread,provider spread,fbs169_reference_prior,157,337,319,18,181,76,100
+2026-27,spread,provider spread,nfl_residual_all,179,337,294,43,181,76,78
+2026-27,spread,provider spread,nfl_residual_nearest160,185,337,294,43,181,76,72
+2026-27,spread,provider spread,nfl_residual_nearest160_half_market,184,337,294,43,181,70,67
+2026-27,total,provider total,fbs169_fixed_full_2,184,337,138,199,192,7,15
+2026-27,total,provider total,fbs169_fixed_full_24,177,337,138,199,192,27,42
+2026-27,total,provider total,fbs169_fixed_full_8,184,337,138,199,192,7,15
+2026-27,total,provider total,fbs169_fixed_omit_8,184,337,138,199,192,7,15
+2026-27,total,provider total,fbs169_fixed_pooled_8,184,337,138,199,192,7,15
+2026-27,total,provider total,fbs169_market_full_2,192,337,138,199,192,0,0
+2026-27,total,provider total,fbs169_market_full_24,192,337,138,199,192,0,0
+2026-27,total,provider total,fbs169_market_full_8,192,337,138,199,192,0,0
+2026-27,total,provider total,fbs169_market_omit_8,192,337,138,199,192,0,0
+2026-27,total,provider total,fbs169_market_pooled_8,192,337,138,199,192,0,0
+2026-27,total,provider total,fbs169_reference_fixed,160,337,337,0,192,64,96
+2026-27,total,provider total,fbs169_reference_market,192,337,0,337,192,0,0
+2026-27,total,provider total,fbs169_reference_prior,192,337,0,337,192,0,0
+2026-27,total,provider total,ncaa_separate_team_s10,172,337,294,43,192,63,83
+2026-27,total,provider total,ncaa_separate_team_s2,165,337,294,43,192,60,87
+2026-27,total,provider total,ncaa_separate_team_s5,166,337,294,43,192,58,84
+2026-27,total,provider total,nfl_residual_all,168,337,294,43,192,61,85
+2026-27,total,provider total,nfl_residual_nearest160,172,337,294,43,192,55,75
+2026-27,total,provider total,nfl_residual_nearest160_half_market,172,337,294,43,192,50,70
+2026-27,total,provider total,nfl_separate_team_s10,171,337,294,43,192,63,84
+2026-27,total,provider total,nfl_separate_team_s2,162,337,294,43,192,58,88
+2026-27,total,provider total,nfl_separate_team_s5,163,337,294,43,192,57,86
+2026-27,winner,provider winner,fbs169_fixed_full_2,217,334,54,280,223,5,11
+2026-27,winner,provider winner,fbs169_fixed_full_24,211,334,54,280,223,15,27
+2026-27,winner,provider winner,fbs169_fixed_full_8,212,334,54,280,223,8,19
+2026-27,winner,provider winner,fbs169_fixed_omit_8,218,334,50,284,223,3,8
+2026-27,winner,provider winner,fbs169_fixed_pooled_8,218,334,54,280,223,5,10
+2026-27,winner,provider winner,fbs169_market_full_2,223,334,54,280,223,2,2
+2026-27,winner,provider winner,fbs169_market_full_24,223,334,54,280,223,0,0
+2026-27,winner,provider winner,fbs169_market_full_8,222,334,54,280,223,0,1
+2026-27,winner,provider winner,fbs169_market_omit_8,223,334,50,284,223,0,0
+2026-27,winner,provider winner,fbs169_market_pooled_8,223,334,54,280,223,0,0
+2026-27,winner,provider winner,fbs169_reference_fixed,210,334,334,0,223,24,37
+2026-27,winner,provider winner,fbs169_reference_market,223,334,0,334,223,0,0
+2026-27,winner,provider winner,fbs169_reference_prior,223,334,334,0,223,12,12
+2026-27,winner,provider winner,nfl_residual_all,208,334,291,43,223,25,40
+2026-27,winner,provider winner,nfl_residual_nearest160,216,334,291,43,223,32,39
+2026-27,winner,provider winner,nfl_residual_nearest160_half_market,222,334,291,43,223,9,10
+2026-27,winner,winner,fbs169_fixed_full_2,218,337,54,283,224,5,11
+2026-27,winner,winner,fbs169_fixed_full_24,212,337,54,283,224,15,27
+2026-27,winner,winner,fbs169_fixed_full_8,213,337,54,283,224,8,19
+2026-27,winner,winner,fbs169_fixed_omit_8,219,337,50,287,224,3,8
+2026-27,winner,winner,fbs169_fixed_pooled_8,219,337,54,283,224,5,10
+2026-27,winner,winner,fbs169_market_full_2,224,337,54,283,224,2,2
+2026-27,winner,winner,fbs169_market_full_24,224,337,54,283,224,0,0
+2026-27,winner,winner,fbs169_market_full_8,223,337,54,283,224,0,1
+2026-27,winner,winner,fbs169_market_omit_8,224,337,50,287,224,0,0
+2026-27,winner,winner,fbs169_market_pooled_8,224,337,54,283,224,0,0
+2026-27,winner,winner,fbs169_reference_fixed,211,337,337,0,224,24,37
+2026-27,winner,winner,fbs169_reference_market,224,337,0,337,224,0,0
+2026-27,winner,winner,fbs169_reference_prior,224,337,337,0,224,12,12
+2026-27,winner,winner,nfl_residual_all,209,337,294,43,224,25,40
+2026-27,winner,winner,nfl_residual_nearest160,217,337,294,43,224,32,39
+2026-27,winner,winner,nfl_residual_nearest160_half_market,224,337,294,43,224,10,10

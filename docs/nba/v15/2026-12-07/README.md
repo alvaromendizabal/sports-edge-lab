@@ -1,6 +1,8 @@
 # NBA validation and picks · December 7, 2026
 
-The **5:03:03 p.m. Pacific** board covers all **45 official fixtures and 135 market slots** for December 7–14. Across 41 games still ahead at issue, The Odds API’s Kalshi feed supplied **6 latest-priced picks**. Another **18 winner picks** retain the previously published price and time. The other **99 slots** give the specific missing inputs. Four games that reached tip retain **12 public pregame originals**. [Complete slate](full-eight-day-slate.csv) · [Current prices and gaps](upcoming.md) · [Frozen originals](started-game-originals.md) · [Provider receipt](pregame-history/0103z-odds-api/source.json)
+[Latest pregame board](../owner-runs/current-board.md) · [December 7–14 picks, clocks and missing inputs](full-eight-day-slate.csv) · [337-game validation, Miami settlement and registered receiving tests](validation-0246/README.md)
+
+The archived [6:53 p.m. Pacific edition](pregame-history/0253z-odds-api/README.md) recorded 6 new picks, 18 previously priced winners, 12 frozen pre-tip originals and 99 missing selections. The [5:03 p.m. edition](pregame-history/0103z-odds-api/source.json) remains available.
 
 [Current owner scorecard](owner-scorecard.md) · [Every completed game](all-games.md) · [Owner release and progress](#owner-release-and-progress)
 

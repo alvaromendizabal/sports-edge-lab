@@ -1,0 +1,107 @@
+{
+  "earlier_return_sha256": "c0f8558b6edbe705fa45b5c39f161f60e91820fc7ce92f9a3afc6eb765efb178",
+  "exact_native_finals_only": {
+    "spread": {
+      "exact_paired": 6938,
+      "listed_strikes": 11795,
+      "remaining_unquoted": 4857,
+      "unresolved_competitors": 164
+    },
+    "total": {
+      "exact_paired": 8736,
+      "listed_strikes": 53527,
+      "remaining_unquoted": 44791,
+      "unresolved_competitors": 12048
+    },
+    "winner": {
+      "exact_paired": 674,
+      "listed_strikes": 674,
+      "remaining_unquoted": 0,
+      "unresolved_competitors": 0
+    }
+  },
+  "exact_native_original_vs_current": {
+    "spread": {
+      "changed_best_observed_contracts": 0,
+      "current_final_count": 337,
+      "current_proven": 259,
+      "initial_proven": 257,
+      "newly_proven": 1,
+      "newly_unresolved": 0,
+      "newly_unresolved_rival_series": {},
+      "original_final_count": 336,
+      "still_proven": 257,
+      "unresolved_throughout": 78
+    },
+    "total": {
+      "changed_best_observed_contracts": 5,
+      "current_final_count": 337,
+      "current_proven": 126,
+      "initial_proven": 248,
+      "newly_proven": 0,
+      "newly_unresolved": 122,
+      "newly_unresolved_rival_series": {
+        "KXNBATOTALPRECISE": 9495
+      },
+      "original_final_count": 336,
+      "still_proven": 126,
+      "unresolved_throughout": 88
+    }
+  },
+  "historical_provider_counts": {
+    "spread": {
+      "complete_returned_offers": 104,
+      "exact_snapshot_games": 0,
+      "returned_pairs": 10379,
+      "source_snapshots": 337
+    },
+    "total": {
+      "complete_returned_offers": 76,
+      "exact_snapshot_games": 0,
+      "returned_pairs": 9090,
+      "source_snapshots": 337
+    },
+    "winner": {
+      "complete_returned_offers": 334,
+      "exact_snapshot_games": 0,
+      "returned_pairs": 334,
+      "source_snapshots": 334
+    }
+  },
+  "newer_return_sha256": "3b077227c4c372bc48f8c025add7d7a10e6019fea53e2d56460b97c2eb2930ab",
+  "official_census_utc": "2026-12-08T02:53:34.205296Z",
+  "official_finals": 337,
+  "public_join_checksums": {
+    "completed_fixture_coverage_sha256": "3b3d8660612ff09e9c05ab97db4b145c719a0301b36d9a9f32d37a65309a13ec",
+    "miami_exact_settlement_sha256": "58aa4531128fa1251fffc9024d7a4138c8d3669e0e12d98b2400e13f2fb1a31e",
+    "miami_original_issues_sha256": "31a8df542df7c204a0284ce684edb4387d057974fd0d8585fc16f9087d6f3d3e"
+  },
+  "upcoming_window_count_audit": {
+    "active_games_already_underway": 3,
+    "daily_board_public_main_utc": "2026-12-08T02:56:13Z",
+    "eight_day_directory_games": 5,
+    "following_week_directory_games": 0,
+    "frozen": 12,
+    "full_market_slots": 135,
+    "last_known": 18,
+    "market_keys_returned": {
+      "alternate_spreads": 2,
+      "alternate_totals": 2,
+      "h2h": 2,
+      "spreads": 2,
+      "totals": 2
+    },
+    "missing_assigned": 96,
+    "missing_unassigned_cup": 3,
+    "named_native_outcome_families": {
+      "KXNBAGAME": 4,
+      "KXNBASPREAD": 136,
+      "KXNBATOTAL": 120
+    },
+    "new": 6,
+    "paired_contracts": 118,
+    "pregame_priced_events": 2,
+    "unfiltered_directory_games": 5,
+    "winner_forecasts_without_executable_offer": 20
+  }
+}
