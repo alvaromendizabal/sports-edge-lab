@@ -1,0 +1,9 @@
+game_id,market_type,timing_lane,named_pick,ticker,quote_observed_utc,issued_at_utc,committed_upper_utc,same_as_exact_target,status,settled_side,correct
+0022601212,spread,latest_pregame,Miami Heat +3.5,KXNBASPREAD-26DEC07MIAIND-IND4,2026-12-07T23:50:12+00:00,2026-12-07T23:50:28.507499+00:00,2026-12-07T23:52:03+00:00,True,graded,yes,False
+0022601212,spread,exact_T15_observed,Miami Heat +4.5,KXNBASPREAD-26DEC07MIAIND-IND5,2026-12-07T23:27:55+00:00,2026-12-07T23:28:08.033264+00:00,2026-12-07T23:31:39+00:00,False,published_contract_differs_from_exact_target,,
+0022601212,spread,exact_T15_certified,Miami Heat +4.5,KXNBASPREAD-26DEC07MIAIND-IND5,2026-12-07T23:27:55+00:00,2026-12-07T23:28:08.033264+00:00,2026-12-07T23:31:39+00:00,False,published_contract_differs_from_exact_target,,
+0022601212,total,latest_pregame,Under 240.5,KXNBATOTALPRECISE-26DEC07MIAIND-241,2026-12-07T23:50:15+00:00,2026-12-07T23:50:28.566257+00:00,2026-12-07T23:52:03+00:00,False,graded,yes,False
+0022601212,total,exact_T15_observed,Under 232.5,KXNBATOTAL-26DEC07MIAIND-233,2026-12-07T23:27:56+00:00,2026-12-07T23:28:08.041607+00:00,2026-12-07T23:31:39+00:00,True,graded,yes,False
+0022601212,total,exact_T15_certified,Under 232.5,KXNBATOTAL-26DEC07MIAIND-233,2026-12-07T23:27:56+00:00,2026-12-07T23:28:08.041607+00:00,2026-12-07T23:31:39+00:00,False,exact_target_unavailable,,
+0022601212,winner,latest_pregame,Miami Heat,KXNBAGAME-26DEC07MIAIND-IND,2026-12-07T23:50:15+00:00,2026-12-07T23:50:28.497757+00:00,2026-12-07T23:52:03+00:00,True,graded,yes,False
+0022601212,winner,exact_T15_winner,Miami Heat,KXNBAGAME-26DEC07MIAIND-IND,2026-12-07T23:27:53+00:00,2026-12-07T23:28:08.026007+00:00,2026-12-07T23:31:39+00:00,True,graded,yes,False
