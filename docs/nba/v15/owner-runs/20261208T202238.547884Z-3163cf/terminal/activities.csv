@@ -1,0 +1,202 @@
+stage,step,study,activity_number,activity,first_utc,last_utc,last_reported_done,last_reported_total,unit,last_event,last_reported_remaining,updates
+1/5,1,0,0,Verify the installed release and protocol files,2026-12-08T20:22:35.188450+00:00,2026-12-08T20:22:35.188450+00:00,0,1,steps,start,1,1
+1/5,1,0,1,Verify package assets and protocols,2026-12-08T20:22:35.496459+00:00,2026-12-08T20:22:37.302267+00:00,172,172,files,complete,0,6
+1/5,2,0,0,Recover the newest verified return and source capsule,2026-12-08T20:22:37.304094+00:00,2026-12-08T20:22:37.304094+00:00,0,1,steps,start,1,1
+1/5,2,0,1,Recover verified source files,2026-12-08T20:22:37.423309+00:00,2026-12-08T20:22:37.880454+00:00,1,1,files,progress,0,2
+1/5,2,0,2,Verify and restore source capsule,2026-12-08T20:22:37.915662+00:00,2026-12-08T20:22:38.395438+00:00,5063,5063,members,complete,0,6
+1/5,3,0,0,Verify owner state and predecessor,2026-12-08T20:22:38.397331+00:00,2026-12-08T20:22:38.397331+00:00,0,1,steps,start,1,1
+1/5,3,0,1,Check predecessor and placement,2026-12-08T20:22:38.406083+00:00,2026-12-08T20:22:38.542219+00:00,2,2,checks,complete,0,3
+1/5,4,0,0,Reconcile the official schedule,2026-12-08T20:22:38.551538+00:00,2026-12-08T20:22:47.084237+00:00,1,1,censuses,complete,0,3
+1/5,5,0,0,Price upcoming games with The Odds API Kalshi offers,2026-12-08T20:22:47.132679+00:00,2026-12-08T20:22:47.132679+00:00,0,1,steps,start,1,1
+1/5,5,0,1,Restore still-scheduled selections from verified prior publications,2026-12-08T20:22:47.279272+00:00,2026-12-08T20:22:47.652537+00:00,5,5,publications,progress,0,5
+1/5,5,0,2,"Read the provider calendar, both date windows and featured Kalshi prices",2026-12-08T20:22:47.874403+00:00,2026-12-08T20:22:48.115041+00:00,4,4,requests,progress,0,5
+1/5,5,0,3,Fetch all five provider markets per matched fixture,2026-12-08T20:22:48.117054+00:00,2026-12-08T20:22:48.474528+00:00,7,7,event requests,progress,0,5
+1/5,5,0,4,Reprice saved NBA forecasts on provider-listed pairs,2026-12-08T20:22:48.946683+00:00,2026-12-08T20:22:49.371015+00:00,255,255,fixture-markets,complete,0,6
+1/5,6,0,0,Save and publish the timestamped pregame board,2026-12-08T20:22:49.373015+00:00,2026-12-08T20:22:49.373015+00:00,0,1,steps,start,1,1
+1/5,6,0,1,Recover immutable pregame publications,2026-12-08T20:22:49.699650+00:00,2026-12-08T20:22:50.534482+00:00,52,52,manifests,progress,0,5
+1/5,6,0,2,Connect to GitHub and read the branch,2026-12-08T20:22:51.066955+00:00,2026-12-08T20:22:52.305857+00:00,1,1,checks,progress,0,2
+1/5,6,0,3,Check the production edition and latest pointer,2026-12-08T20:22:52.307986+00:00,2026-12-08T20:22:55.180935+00:00,1,1,checks,progress,0,2
+1/5,6,0,4,Stage verified NBA files for GitHub,2026-12-08T20:22:55.183105+00:00,2026-12-08T20:22:55.231138+00:00,25,25,files,progress,0,6
+1/5,6,0,5,Build the NBA release tree and commit,2026-12-08T20:22:55.232946+00:00,2026-12-08T20:22:55.257571+00:00,1,1,checks,progress,0,2
+1/5,6,0,6,Push the verified commit to GitHub,2026-12-08T20:22:55.259595+00:00,2026-12-08T20:22:57.602524+00:00,1,1,checks,progress,0,2
+1/5,6,0,7,Open a second connection for publication verification,2026-12-08T20:22:57.604696+00:00,2026-12-08T20:22:58.839997+00:00,1,1,checks,progress,0,2
+1/5,6,0,8,Read back published NBA files from GitHub,2026-12-08T20:22:58.842156+00:00,2026-12-08T20:22:59.908154+00:00,25,25,files,complete,0,7
+2/5,1,0,0,Recover and seal completed-game cutoff evidence,2026-12-08T20:22:59.916407+00:00,2026-12-08T20:22:59.916407+00:00,0,1,steps,start,1,1
+2/5,1,0,1,Resolve the original native archive or verified sealed return,2026-12-08T20:22:59.918176+00:00,2026-12-08T20:22:59.918176+00:00,0,1,archives,start,1,1
+2/5,1,0,2,Verify saved exact-cutoff menu proofs,2026-12-08T20:23:00.808825+00:00,2026-12-08T20:23:02.366127+00:00,1020,1020,menus,progress,0,5
+2/5,1,0,3,Verify current and historical alternate-market catalogs,2026-12-08T20:23:03.363557+00:00,2026-12-08T20:23:03.911584+00:00,42,55,native receipts,progress,13,4
+2/5,1,0,4,Select and seal the exact T−15 contracts for every completed game,2026-12-08T20:23:04.031811+00:00,2026-12-08T20:23:24.562771+00:00,340,340,fixtures,complete,0,21
+2/5,2,0,0,Recover previous public issues and grade eligible originals,2026-12-08T20:23:24.564412+00:00,2026-12-08T20:23:24.564412+00:00,0,1,steps,start,1,1
+2/5,2,0,1,Check original issues against timing lanes,2026-12-08T20:23:24.572199+00:00,2026-12-08T20:23:25.011202+00:00,267,267,fixture-markets,complete,0,6
+2/5,3,0,0,"Save fixture, target and settlement ledgers",2026-12-08T20:23:25.013064+00:00,2026-12-08T20:23:25.320479+00:00,0,1,steps,heartbeat,1,2
+2/5,3,0,1,Verify archived December 7 rival receipts,2026-12-08T20:23:25.446781+00:00,2026-12-08T20:23:25.465400+00:00,82,82,native receipts,progress,0,5
+2/5,3,0,2,"Authenticate native candle, trade and event responses",2026-12-08T20:23:25.485529+00:00,2026-12-08T20:23:25.760475+00:00,1974,1974,source receipts,progress,0,5
+2/5,3,0,3,Compare original blockers with cutoff and nearby evidence,2026-12-08T20:23:25.762346+00:00,2026-12-08T20:23:26.135038+00:00,390,390,rivals,complete,0,6
+2/5,4,0,0,Publish every season fixture and every sealed native strike,2026-12-08T20:23:26.136849+00:00,2026-12-08T20:23:26.136849+00:00,0,1,steps,start,1,1
+2/5,4,0,1,Join every official fixture to its sealed Kalshi menus,2026-12-08T20:23:26.145481+00:00,2026-12-08T20:23:27.647737+00:00,1231,1231,season fixtures,progress,0,6
+2/5,4,0,2,Reconcile open NBA venue event catalogues,2026-12-08T20:23:28.373975+00:00,2026-12-08T20:23:28.490972+00:00,5,5,series,complete,0,6
+2/5,5,0,0,Match provider snapshots at or before each official cutoff,2026-12-08T20:23:28.492890+00:00,2026-12-08T20:23:28.492890+00:00,0,1,steps,start,1,1
+2/5,5,0,1,"Recover Kalshi winners, spreads and totals grouped by cutoff",2026-12-08T20:23:28.498131+00:00,2026-12-08T20:23:28.642973+00:00,214,214,cutoffs,progress,0,5
+2/5,5,0,2,Resolve remaining NBA event identifiers,2026-12-08T20:23:28.653564+00:00,2026-12-08T20:23:28.653564+00:00,0,0,cutoffs,start,0,1
+2/5,5,0,3,Recover alternate Kalshi spreads and totals for matched events,2026-12-08T20:23:28.655697+00:00,2026-12-08T20:23:28.781303+00:00,340,340,events,progress,0,5
+2/5,5,0,4,Check event prices for missing featured Kalshi pairs,2026-12-08T20:23:28.799215+00:00,2026-12-08T20:23:28.885668+00:00,10,10,event requests,complete,0,6
+3/5,1,0,0,Recover pre-cutoff forecast declarations,2026-12-08T20:23:28.887716+00:00,2026-12-08T20:23:28.887716+00:00,0,1,steps,start,1,1
+3/5,1,0,1,Recover original issue bodies and verify their clocks,2026-12-08T20:23:28.937975+00:00,2026-12-08T20:23:28.993503+00:00,44,44,receipts,complete,0,6
+3/5,2,0,0,Reprice saved forecasts and score matched contracts,2026-12-08T20:23:28.995408+00:00,2026-12-08T20:23:28.995408+00:00,0,1,steps,start,1,1
+3/5,2,0,1,Verify saved replay and grade tables,2026-12-08T20:23:29.029173+00:00,2026-12-08T20:23:29.063845+00:00,12,12,files,complete,0,6
+3/5,3,0,0,Save scientific checkpoints and eligible previews,2026-12-08T20:23:29.065696+00:00,2026-12-08T20:23:29.355804+00:00,1,1,checkpoints,complete,0,2
+3/5,4,0,0,Reprice saved forecasts on provider-observed contracts and score matched sides,2026-12-08T20:23:29.357769+00:00,2026-12-08T20:23:29.357769+00:00,0,1,steps,start,1,1
+3/5,4,0,1,"Bind provider event, pair both displayed outcomes and rank eligible lines",2026-12-08T20:23:29.913237+00:00,2026-12-08T20:23:31.497507+00:00,1020,1020,fixture-markets,progress,0,5
+3/5,4,0,2,"Reprice frozen winner, spread and total score laws",2026-12-08T20:23:31.912593+00:00,2026-12-08T20:23:32.817730+00:00,1017,1017,fixture-markets,progress,0,5
+3/5,4,0,3,Reprice additional stored arrays at selected provider lines,2026-12-08T20:23:32.820405+00:00,2026-12-08T20:23:35.323374+00:00,23,23,saved laws,heartbeat,0,6
+3/5,4,0,4,Evaluate registered team-score challengers on held weeks,2026-12-08T20:23:35.525379+00:00,2026-12-08T20:23:36.286676+00:00,6102,6102,challenger decisions,progress,0,5
+3/5,4,0,5,"Compare registered saved-model pairs, NCAA sparse totals and FBS residuals",2026-12-08T20:23:36.571676+00:00,2026-12-08T20:23:37.745748+00:00,3,3,season-market panels,progress,0,4
+3/5,4,0,6,Reprice archived point forecasts using both registered clock lanes,2026-12-08T20:23:38.966446+00:00,2026-12-08T20:23:43.867531+00:00,5808,5808,model ledgers,progress,0,9
+3/5,4,0,7,Evaluate direct-only family voting by market and timing lane,2026-12-08T20:23:43.869620+00:00,2026-12-08T20:23:44.002564+00:00,6,6,panels,progress,0,5
+3/5,4,0,8,"Reprice frozen winner, spread and total score laws",2026-12-08T20:23:45.126072+00:00,2026-12-08T20:23:45.551566+00:00,340,340,fixture-markets,progress,0,6
+3/5,4,0,9,Reprice additional stored arrays at selected provider lines,2026-12-08T20:23:45.554242+00:00,2026-12-08T20:23:47.241293+00:00,23,23,saved laws,progress,0,5
+3/5,4,0,10,Evaluate registered team-score challengers on held weeks,2026-12-08T20:23:47.323186+00:00,2026-12-08T20:23:47.831352+00:00,2040,2040,challenger decisions,progress,0,5
+3/5,4,0,11,"Compare registered saved-model pairs, NCAA sparse totals and FBS residuals",2026-12-08T20:23:48.121692+00:00,2026-12-08T20:23:48.260788+00:00,1,1,season-market panels,progress,0,2
+3/5,4,0,12,Reprice archived point forecasts using both registered clock lanes,2026-12-08T20:23:48.750601+00:00,2026-12-08T20:23:53.566030+00:00,5808,5808,model ledgers,progress,0,9
+3/5,4,0,13,Evaluate direct-only family voting by market and timing lane,2026-12-08T20:23:53.568083+00:00,2026-12-08T20:23:53.635105+00:00,2,2,panels,progress,0,3
+3/5,4,0,14,Recover two-sided winner prices at earlier subscription snapshots,2026-12-08T20:23:54.707996+00:00,2026-12-08T20:23:54.717114+00:00,3,3,games,progress,0,4
+3/5,4,0,15,"Reprice frozen winner, spread and total score laws",2026-12-08T20:23:54.744895+00:00,2026-12-08T20:23:55.178594+00:00,340,340,fixture-markets,progress,0,5
+3/5,4,0,16,Reprice additional stored arrays at selected provider lines,2026-12-08T20:23:55.181048+00:00,2026-12-08T20:23:56.684084+00:00,23,23,saved laws,progress,0,6
+3/5,4,0,17,Evaluate registered team-score challengers on held weeks,2026-12-08T20:23:56.767244+00:00,2026-12-08T20:23:57.289402+00:00,2040,2040,challenger decisions,progress,0,5
+3/5,4,0,18,"Compare registered saved-model pairs, NCAA sparse totals and FBS residuals",2026-12-08T20:23:57.573458+00:00,2026-12-08T20:23:57.876768+00:00,1,1,season-market panels,progress,0,2
+3/5,4,0,19,Reprice archived point forecasts using both registered clock lanes,2026-12-08T20:23:58.355608+00:00,2026-12-08T20:24:02.844374+00:00,5808,5808,model ledgers,progress,0,9
+3/5,4,0,20,Evaluate direct-only family voting by market and timing lane,2026-12-08T20:24:02.847243+00:00,2026-12-08T20:24:03.361601+00:00,2,2,panels,complete,0,4
+4/5,1,0,0,Reconcile the shared findings with NBA validation evidence,2026-12-08T20:24:03.364385+00:00,2026-12-08T20:24:03.364385+00:00,0,1,steps,start,1,1
+4/5,1,0,1,Reconcile each registered cross-project finding,2026-12-08T20:24:03.648242+00:00,2026-12-08T20:24:03.675275+00:00,213,213,donor records,complete,0,6
+4/5,2,0,0,Evaluate preregistered challengers by season and market,2026-12-08T20:24:03.677730+00:00,2026-12-08T20:24:03.677730+00:00,0,1,steps,start,1,1
+4/5,2,1,1,Season and market challengers,2026-12-08T20:24:03.680268+00:00,2026-12-08T20:24:03.680268+00:00,0,1,studies,start,1,1
+4/5,2,1,2,Evaluate or restore season and market comparisons,2026-12-08T20:24:04.321216+00:00,2026-12-08T20:24:06.227928+00:00,30,30,tasks,progress,0,6
+4/5,2,2,3,Weekly selection,2026-12-08T20:24:06.520411+00:00,2026-12-08T20:24:06.520411+00:00,0,1,studies,start,1,1
+4/5,2,2,4,Test the NCAA weekly policy on NBA contracts,2026-12-08T20:24:06.853003+00:00,2026-12-08T20:24:06.916653+00:00,12,12,season-market tasks,progress,0,5
+4/5,2,3,5,Score distributions,2026-12-08T20:24:07.061884+00:00,2026-12-08T20:24:07.061884+00:00,0,1,studies,start,1,1
+4/5,2,3,6,Reprice NBA spreads and totals with prior score errors,2026-12-08T20:24:07.735598+00:00,2026-12-08T20:24:08.742032+00:00,12,12,season-market tasks,complete,0,6
+4/5,3,0,0,"Validate saved model families, features and calibration on identical contracts",2026-12-08T20:24:08.744758+00:00,2026-12-08T20:24:08.744758+00:00,0,1,steps,start,1,1
+4/5,3,1,1,Archived features and calibration,2026-12-08T20:24:08.747138+00:00,2026-12-08T20:24:08.747138+00:00,0,1,studies,start,1,1
+4/5,3,1,2,Restore and reprice frozen NBA score distributions,2026-12-08T20:24:10.199135+00:00,2026-12-08T20:24:10.549398+00:00,23,23,score matrices,progress,0,2
+4/5,3,1,3,"Verify saved feature arms, point scores and calibrations",2026-12-08T20:24:15.272393+00:00,2026-12-08T20:24:16.145890+00:00,15,15,season-market tasks,progress,0,6
+4/5,3,2,4,"5,808-model archive",2026-12-08T20:24:16.748731+00:00,2026-12-08T20:24:16.748731+00:00,0,1,studies,start,1,1
+4/5,3,2,5,"Restore verified B101 scorecards, contract order and per-game sides",2026-12-08T20:24:16.947311+00:00,2026-12-08T20:24:17.479492+00:00,7,7,report files,progress,0,5
+4/5,3,2,6,Reuse verified archived point forecast results,2026-12-08T20:24:17.601925+00:00,2026-12-08T20:24:17.944070+00:00,5808,5808,model ledgers,complete,0,3
+4/5,4,0,0,"Validate saved NBA pairs, NFL agreement and the FBS direct family vote",2026-12-08T20:24:18.058256+00:00,2026-12-08T20:24:18.058256+00:00,0,1,steps,start,1,1
+4/5,4,1,1,Paired policies,2026-12-08T20:24:18.171838+00:00,2026-12-08T20:24:18.171838+00:00,0,1,studies,start,1,1
+4/5,4,1,2,"Replay saved pairs across winner, spread and total",2026-12-08T20:24:19.246092+00:00,2026-12-08T20:24:22.723723+00:00,15,15,season-market tasks,progress,0,7
+4/5,4,2,3,Model-family vote,2026-12-08T20:24:22.749146+00:00,2026-12-08T20:24:22.749146+00:00,0,1,studies,start,1,1
+4/5,4,2,4,Vote among direct archived NBA model families,2026-12-08T20:24:23.348538+00:00,2026-12-08T20:24:23.905278+00:00,30,30,season-target lanes,complete,0,6
+4/5,5,0,0,Test native prices on the two neighboring strikes,2026-12-08T20:24:23.907225+00:00,2026-12-08T20:24:23.907225+00:00,0,1,steps,start,1,1
+4/5,5,1,1,Neighboring strikes,2026-12-08T20:24:23.913770+00:00,2026-12-08T20:24:23.913770+00:00,0,1,studies,start,1,1
+4/5,5,1,2,Check neighboring native strikes on the selected NBA lines,2026-12-08T20:24:24.366844+00:00,2026-12-08T20:24:24.621052+00:00,12,12,season-market tasks,progress,0,5
+4/5,5,2,3,Weekly four-way comparison,2026-12-08T20:24:24.840104+00:00,2026-12-08T20:24:24.840104+00:00,0,1,studies,start,1,1
+4/5,5,2,4,Freeze the four FBS policies on earlier NBA settlements,2026-12-08T20:24:25.286736+00:00,2026-12-08T20:24:25.480135+00:00,4,4,market populations,complete,0,6
+4/5,6,0,0,Test NCAA and NFL team scoring policies on NBA contracts,2026-12-08T20:24:25.482047+00:00,2026-12-08T20:24:25.482047+00:00,0,1,steps,start,1,1
+4/5,6,1,1,Empirical tail,2026-12-08T20:24:25.483746+00:00,2026-12-08T20:24:25.492572+00:00,0,1,studies,heartbeat,1,2
+4/5,6,1,2,Replay earlier team total tails on sealed NBA totals,2026-12-08T20:24:25.703342+00:00,2026-12-08T20:24:25.949707+00:00,6,6,season-market tasks,progress,0,5
+4/5,6,2,3,Score shrinkage,2026-12-08T20:24:26.068246+00:00,2026-12-08T20:24:26.068246+00:00,0,1,studies,start,1,1
+4/5,6,2,4,Reprice NCAA women’s score shrinkage on sealed NBA lines,2026-12-08T20:24:26.305490+00:00,2026-12-08T20:24:26.876894+00:00,12,12,season-market tasks,progress,0,5
+4/5,6,3,5,Team scoring tail,2026-12-08T20:24:27.162365+00:00,2026-12-08T20:24:27.162365+00:00,0,1,studies,start,1,1
+4/5,6,3,6,Apply both NFL score-tail settings on frozen NBA weeks,2026-12-08T20:24:27.617869+00:00,2026-12-08T20:24:28.003587+00:00,15,15,season-market tasks,complete,0,6
+4/5,7,0,0,Validate the FBS earlier-score policies and the fixed opposite-side rule,2026-12-08T20:24:28.005678+00:00,2026-12-08T20:24:28.005678+00:00,0,1,steps,start,1,1
+4/5,7,0,1,Validate the six FBS scoring rules and NBA opposite-edge control,2026-12-08T20:24:29.531688+00:00,2026-12-08T20:24:30.528270+00:00,15,15,season-market tasks,complete,0,6
+4/5,8,0,0,Validate archived ensembles and weekly policies on the selected lines,2026-12-08T20:24:30.530250+00:00,2026-12-08T20:24:30.530250+00:00,0,1,steps,start,1,1
+4/5,8,1,1,Archived FBS ensembles,2026-12-08T20:24:30.540217+00:00,2026-12-08T20:24:30.540217+00:00,0,1,studies,start,1,1
+4/5,8,1,2,Evaluate six earlier-settled FBS ensemble rules,2026-12-08T20:24:33.937352+00:00,2026-12-08T20:24:34.618098+00:00,5,5,NBA populations,progress,0,5
+4/5,8,2,3,Earlier-season routing,2026-12-08T20:24:35.102977+00:00,2026-12-08T20:24:35.102977+00:00,0,1,studies,start,1,1
+4/5,8,2,4,Join fixed NBA families to their signed held contracts,2026-12-08T20:24:35.105341+00:00,2026-12-08T20:24:38.955271+00:00,1,1,panels,progress,0,3
+4/5,8,2,5,Restore verified V166 routing populations,2026-12-08T20:24:38.961385+00:00,2026-12-08T20:24:38.974441+00:00,5,5,populations,progress,0,2
+4/5,8,3,6,FBS margin rules,2026-12-08T20:24:39.081637+00:00,2026-12-08T20:24:39.081637+00:00,0,1,studies,start,1,1
+4/5,8,3,7,"Reprice 1,485 registered FBS margin rules on NBA spreads",2026-12-08T20:24:41.067588+00:00,2026-12-08T20:24:41.174718+00:00,2,2,market proof lanes,progress,0,3
+4/5,8,4,8,NFL weekly settings,2026-12-08T20:24:41.415638+00:00,2026-12-08T20:24:41.415638+00:00,0,1,studies,start,1,1
+4/5,8,4,9,Select fixed NBA score-law mixtures using earlier native settlements,2026-12-08T20:24:43.846409+00:00,2026-12-08T20:24:45.373675+00:00,9,9,season-market grids,complete,0,6
+4/5,9,0,0,"Select winner, spread and total policies using only earlier seasons",2026-12-08T20:24:45.375908+00:00,2026-12-08T20:24:45.375908+00:00,0,1,steps,start,1,1
+4/5,9,1,1,Historical nominees,2026-12-08T20:24:45.388247+00:00,2026-12-08T20:24:45.499865+00:00,0,1,studies,heartbeat,1,2
+4/5,9,1,2,Verify native populations and candidate scorecards,2026-12-08T20:24:45.863439+00:00,2026-12-08T20:24:46.186799+00:00,11,11,score tables,progress,0,2
+4/5,9,1,3,Restore nominations and original held ballots,2026-12-08T20:24:46.188988+00:00,2026-12-08T20:24:46.190821+00:00,23,23,held nominees,progress,0,2
+4/5,9,1,4,Grade frozen cross-family votes and fixed market,2026-12-08T20:24:46.461770+00:00,2026-12-08T20:24:46.836177+00:00,14,14,historical selections,progress,0,5
+4/5,9,2,5,Full historical archive,2026-12-08T20:24:46.894735+00:00,2026-12-08T20:24:46.894735+00:00,0,1,studies,start,1,1
+4/5,9,2,6,Freeze one complete NBA policy using earlier seasons,2026-12-08T20:24:47.910669+00:00,2026-12-08T20:24:48.134063+00:00,15,15,held populations and rules,progress,0,5
+4/5,9,3,7,Earlier provider prices,2026-12-08T20:24:48.155825+00:00,2026-12-08T20:24:48.155825+00:00,0,1,studies,start,1,1
+4/5,9,3,8,Apply archived earlier-season nominees to the provider-priced contracts,2026-12-08T20:24:48.344906+00:00,2026-12-08T20:24:49.276083+00:00,12,12,nomination panels,progress,0,5
+4/5,9,4,9,Provider-priced families,2026-12-08T20:24:49.353525+00:00,2026-12-08T20:24:49.353525+00:00,0,1,studies,start,1,1
+4/5,9,4,10,Verify saved model identities and earlier-season populations,2026-12-08T20:24:49.355552+00:00,2026-12-08T20:24:49.367627+00:00,3,3,source tables,progress,0,4
+4/5,9,4,11,"Read provider decisions, contract order and native selections",2026-12-08T20:24:49.377237+00:00,2026-12-08T20:24:49.605816+00:00,5,5,source tables,progress,0,5
+4/5,9,4,12,Grade frozen family nominees and paired feature additions,2026-12-08T20:24:49.607791+00:00,2026-12-08T20:24:49.683647+00:00,2,2,held price panels,complete,0,4
+4/5,10,0,0,Revalidate the new cross-sport findings on signed NBA games,2026-12-08T20:24:49.685586+00:00,2026-12-08T20:24:49.685586+00:00,0,1,steps,start,1,1
+4/5,10,1,1,Registered comparisons,2026-12-08T20:24:49.717065+00:00,2026-12-08T20:24:49.717065+00:00,0,1,studies,start,1,1
+4/5,10,1,2,Verify the saved inputs to all three receiving studies,2026-12-08T20:24:49.719246+00:00,2026-12-08T20:24:49.750009+00:00,23,23,artifacts,progress,0,5
+4/5,10,1,3,Receiving study 1/3 · college and playoffs,2026-12-08T20:24:49.751929+00:00,2026-12-08T20:24:49.751929+00:00,0,4,products,start,4,1
+4/5,10,1,4,Replay NBA postseason and college component rules,2026-12-08T20:24:50.419159+00:00,2026-12-08T20:24:51.070514+00:00,6398,6398,held contracts,progress,0,5
+4/5,10,1,5,Seal receiving study 1/3,2026-12-08T20:24:51.470101+00:00,2026-12-08T20:24:51.491541+00:00,4,4,products,progress,0,5
+4/5,10,1,6,Receiving study 2/3 · archive representatives,2026-12-08T20:24:51.495554+00:00,2026-12-08T20:24:51.495554+00:00,0,4,products,start,4,1
+4/5,10,1,7,Regrade the four NFL archive representatives on verified NBA panels,2026-12-08T20:24:53.222275+00:00,2026-12-08T20:24:55.053927+00:00,9,9,populations,progress,0,5
+4/5,10,1,8,Seal receiving study 2/3,2026-12-08T20:24:55.150446+00:00,2026-12-08T20:24:55.172396+00:00,4,4,products,progress,0,5
+4/5,10,1,9,Receiving study 3/3 · weekly scores and policies,2026-12-08T20:24:55.176119+00:00,2026-12-08T20:24:55.623971+00:00,0,5,products,heartbeat,5,2
+4/5,10,1,10,Recover signed source forecasts and historical nominations,2026-12-08T20:24:55.636063+00:00,2026-12-08T20:24:58.994355+00:00,4,4,input sets,progress,0,5
+4/5,10,1,11,Reprice registered cross-sport rules on the identical held contracts,2026-12-08T20:24:58.996207+00:00,2026-12-08T20:25:09.643900+00:00,8,8,market populations,progress,0,9
+4/5,10,1,12,Score paired NCAA settings and compare held contracts,2026-12-08T20:25:09.645819+00:00,2026-12-08T20:25:10.488318+00:00,4,4,cohorts,progress,0,5
+4/5,10,1,13,Seal receiving study 3/3,2026-12-08T20:25:10.856485+00:00,2026-12-08T20:25:10.916645+00:00,5,5,products,progress,0,5
+4/5,10,2,14,Market comparisons,2026-12-08T20:25:10.935325+00:00,2026-12-08T20:25:10.935325+00:00,0,1,studies,start,1,1
+4/5,10,2,15,Price exact NBA targets from earlier quotes and simultaneous alternates,2026-12-08T20:25:11.468689+00:00,2026-12-08T20:25:13.026859+00:00,1399,1399,graded contracts,progress,0,5
+4/5,10,2,16,Validate archived original opinions with the alternate menu,2026-12-08T20:25:13.029885+00:00,2026-12-08T20:25:14.053698+00:00,5,5,market populations,progress,0,5
+4/5,10,3,17,Weekly archive,2026-12-08T20:25:14.718411+00:00,2026-12-08T20:25:14.718411+00:00,0,1,studies,start,1,1
+4/5,10,3,18,Verify weekly replay input files,2026-12-08T20:25:14.721503+00:00,2026-12-08T20:25:16.120257+00:00,12,12,inputs,heartbeat,0,6
+4/5,10,3,19,Test weekly archive votes and market calibration,2026-12-08T20:25:16.355870+00:00,2026-12-08T20:25:16.638276+00:00,9,9,market populations,progress,0,5
+4/5,10,4,20,FBS pairs and historical rules,2026-12-08T20:25:16.736428+00:00,2026-12-08T20:25:16.736428+00:00,0,1,studies,start,1,1
+4/5,10,4,21,Verify the two FBS registrations and their NBA evidence,2026-12-08T20:25:16.739305+00:00,2026-12-08T20:25:16.763120+00:00,13,13,signed inputs,progress,0,5
+4/5,10,4,22,Replay within-team postseason scores on NBA contracts,2026-12-08T20:25:17.108974+00:00,2026-12-08T20:25:17.228843+00:00,9,9,matched populations,progress,0,5
+4/5,10,4,23,"Bind earlier NBA scores, alternate prices and current target contracts",2026-12-08T20:25:17.470094+00:00,2026-12-08T20:25:20.905227+00:00,1,1,corpus,progress,0,2
+4/5,10,4,24,Reconstruct earlier-season weekly trials and fit receipts,2026-12-08T20:25:20.907230+00:00,2026-12-08T20:25:21.707967+00:00,4,4,populations,progress,0,5
+4/5,10,4,25,Apply policies frozen on earlier NBA seasons,2026-12-08T20:25:21.713198+00:00,2026-12-08T20:25:22.009434+00:00,9,9,matched populations,progress,0,5
+4/5,10,5,26,NFL earlier-week rules,2026-12-08T20:25:22.101322+00:00,2026-12-08T20:25:22.101322+00:00,0,1,studies,start,1,1
+4/5,10,5,27,Check registered NFL-to-NBA validation inputs,2026-12-08T20:25:22.103335+00:00,2026-12-08T20:25:22.125585+00:00,15,15,files,progress,0,5
+4/5,10,5,28,"Evaluate NBA team residuals, archive confidence and paired point errors",2026-12-08T20:25:24.340253+00:00,2026-12-08T20:25:26.220733+00:00,9,9,market panels,progress,0,6
+4/5,10,6,29,Registered portfolio,2026-12-08T20:25:26.596709+00:00,2026-12-08T20:25:26.596709+00:00,0,1,studies,start,1,1
+4/5,10,6,30,Compare registered NCAA and FBS methods on held NBA contracts,2026-12-08T20:25:26.599629+00:00,2026-12-08T20:25:27.534425+00:00,5,5,steps,progress,0,5
+4/5,10,7,31,Score tail,2026-12-08T20:25:27.564375+00:00,2026-12-08T20:25:27.564375+00:00,0,1,studies,start,1,1
+4/5,10,7,32,Validate three settlement-corroborated score tails,2026-12-08T20:25:28.308509+00:00,2026-12-08T20:25:28.365150+00:00,9,9,matched market panels,progress,0,5
+4/5,10,8,33,Prior-season portfolio,2026-12-08T20:25:28.550765+00:00,2026-12-08T20:25:28.550765+00:00,0,1,studies,start,1,1
+4/5,10,8,34,Reprice archived seasons and freeze cross-family elections,2026-12-08T20:25:28.565462+00:00,2026-12-08T20:25:32.728735+00:00,7,7,steps,progress,0,6
+4/5,10,9,35,Cross-sport family committee,2026-12-08T20:25:32.781317+00:00,2026-12-08T20:25:32.781317+00:00,0,1,studies,start,1,1
+4/5,10,9,36,Validate registered weekly family committees on matched NBA contracts,2026-12-08T20:25:33.044618+00:00,2026-12-08T20:25:33.358867+00:00,9,9,panels,progress,0,5
+4/5,10,10,37,Native bracket and score-tail agreement,2026-12-08T20:25:33.453880+00:00,2026-12-08T20:25:33.453880+00:00,0,1,studies,start,1,1
+4/5,10,10,38,"Grade native bracket, witnessed tail and weekly agreement",2026-12-08T20:25:34.530088+00:00,2026-12-08T20:25:34.988789+00:00,6,6,line panels,progress,0,5
+4/5,10,11,39,"All completed games, closest qualified price and 2025–26 residual-stack replay",2026-12-08T20:25:35.115567+00:00,2026-12-08T20:25:35.115567+00:00,0,1,studies,start,1,1
+4/5,10,11,40,Reprice saved forecasts on each closest eligible contract,2026-12-08T20:25:35.256781+00:00,2026-12-08T20:25:36.313649+00:00,1020,1020,fixture-markets,progress,0,6
+4/5,10,11,41,Reprice additional stored arrays at selected provider lines,2026-12-08T20:25:36.316252+00:00,2026-12-08T20:25:38.573095+00:00,23,23,saved laws,progress,0,5
+4/5,10,11,42,Evaluate registered team-score challengers on held weeks,2026-12-08T20:25:38.810968+00:00,2026-12-08T20:25:39.593655+00:00,6120,6120,challenger decisions,progress,0,5
+4/5,10,11,43,"Compare registered saved-model pairs, NCAA sparse totals and FBS residuals",2026-12-08T20:25:40.098878+00:00,2026-12-08T20:25:41.049919+00:00,3,3,season-market panels,progress,0,4
+4/5,10,11,44,Reprice archived point forecasts using both registered clock lanes,2026-12-08T20:25:42.307262+00:00,2026-12-08T20:25:47.297293+00:00,5808,5808,model ledgers,progress,0,10
+4/5,10,11,45,Evaluate direct-only family voting by market and timing lane,2026-12-08T20:25:47.299098+00:00,2026-12-08T20:25:47.431879+00:00,6,6,panels,progress,0,5
+4/5,10,11,46,"Replay prior-season residuals, unchanged 27 settings and reduced stack",2026-12-08T20:25:47.732306+00:00,2026-12-08T20:25:47.732306+00:00,0,3,markets,start,3,1
+4/5,10,12,47,"Forecast-only controls, prior-ballot elections and paired residuals",2026-12-08T20:25:49.436980+00:00,2026-12-08T20:25:49.436980+00:00,0,1,studies,start,1,1
+4/5,10,12,48,Bind archived NBA directions and exact or earlier contract seals,2026-12-08T20:25:49.451054+00:00,2026-12-08T20:25:51.953497+00:00,4,4,substeps,progress,0,5
+4/5,10,13,49,"Continuous T−120 scores, calibration, blends and ablations",2026-12-08T20:25:51.991947+00:00,2026-12-08T20:25:51.991947+00:00,0,1,studies,start,1,1
+4/5,10,13,50,Validate continuous NBA forecasts and preseason ensembles,2026-12-08T20:25:52.071688+00:00,2026-12-08T20:25:53.923452+00:00,14,14,substeps,progress,0,6
+4/5,10,14,51,Earlier-season family nominees and held-week elections,2026-12-08T20:25:53.946503+00:00,2026-12-08T20:25:53.946503+00:00,0,1,studies,start,1,1
+4/5,10,14,52,Elect historical family nominees and grade each held week,2026-12-08T20:25:55.156718+00:00,2026-12-08T20:25:55.214858+00:00,6,6,market and clock panels,progress,0,5
+4/5,10,15,53,College basketball sport-only score and designated cold-start fallback,2026-12-08T20:25:55.294103+00:00,2026-12-08T20:25:55.294103+00:00,0,1,studies,start,1,1
+4/5,10,15,54,Grade basketball-only forecasts and cold defaults,2026-12-08T20:25:55.451142+00:00,2026-12-08T20:25:55.463266+00:00,1020,1020,contracts,progress,0,5
+4/5,10,16,55,"Held-week family probabilities, signed Huber forecasts and fixed-policy elections",2026-12-08T20:25:55.499365+00:00,2026-12-08T20:25:55.499365+00:00,0,1,studies,start,1,1
+4/5,10,16,56,Validate received probability stacks and family elections through register 208,2026-12-08T20:25:55.587957+00:00,2026-12-08T20:25:59.936945+00:00,5,5,substages,complete,0,7
+4/5,11,0,0,"Write scorecards, picks and missing inputs",2026-12-08T20:25:59.938713+00:00,2026-12-08T20:25:59.938713+00:00,0,1,report sets,start,1,1
+4/5,11,0,1,Name the models and compare their sides on every subscription contract,2026-12-08T20:26:00.523603+00:00,2026-12-08T20:26:00.965977+00:00,3,3,markets,progress,0,4
+4/5,11,0,2,Match expanded model ranks to every held contract,2026-12-08T20:26:01.185078+00:00,2026-12-08T20:26:01.266926+00:00,42,42,model settings,progress,0,5
+4/5,11,0,3,Verify five all-status venue calendars,2026-12-08T20:26:01.452602+00:00,2026-12-08T20:26:01.459367+00:00,12,12,pages,progress,0,5
+4/5,11,0,4,Match venue event identities to the full season,2026-12-08T20:26:01.478835+00:00,2026-12-08T20:26:01.645662+00:00,1759,1759,events,complete,0,6
+5/5,1,0,0,Archive authenticated source objects,2026-12-08T20:26:01.650511+00:00,2026-12-08T20:26:01.650511+00:00,0,1,steps,start,1,1
+5/5,1,0,1,Archive authenticated source cache,2026-12-08T20:26:01.686840+00:00,2026-12-08T20:26:02.841436+00:00,5087,5087,files,complete,0,6
+5/5,2,0,0,Verify returned files and publish the manifest,2026-12-08T20:26:02.845512+00:00,2026-12-08T20:26:02.845512+00:00,0,1,steps,start,1,1
+5/5,2,0,1,Upload and reconstruct return files,2026-12-08T20:26:02.857936+00:00,2026-12-08T20:26:41.888387+00:00,378,378,files,complete,0,43
+5/5,3,0,0,Commit the manifest and verify the durable pointer,2026-12-08T20:26:41.891692+00:00,2026-12-08T20:26:42.066715+00:00,1,1,returns,complete,0,2
+5/5,4,0,0,Publish the public NBA edition and verify its destination,2026-12-08T20:26:42.069759+00:00,2026-12-08T20:26:42.069759+00:00,0,1,editions,start,1,1
+5/5,4,0,1,Connect to GitHub and read the branch,2026-12-08T20:26:42.352068+00:00,2026-12-08T20:26:43.590708+00:00,1,1,checks,progress,0,2
+5/5,4,0,2,Check the production edition and latest pointer,2026-12-08T20:26:43.593642+00:00,2026-12-08T20:26:47.402259+00:00,1,1,checks,progress,0,3
+5/5,4,0,3,Stage verified NBA files for GitHub,2026-12-08T20:26:47.405075+00:00,2026-12-08T20:26:48.198193+00:00,165,165,files,progress,0,5
+5/5,4,0,4,Build the NBA release tree and commit,2026-12-08T20:26:48.200974+00:00,2026-12-08T20:26:48.234058+00:00,1,1,checks,progress,0,2
+5/5,4,0,5,Push the verified commit to GitHub,2026-12-08T20:26:48.236710+00:00,2026-12-08T20:26:51.755078+00:00,1,1,checks,progress,0,2
+5/5,4,0,6,Open a second connection for publication verification,2026-12-08T20:26:51.757842+00:00,2026-12-08T20:26:52.981787+00:00,1,1,checks,progress,0,2
+5/5,4,0,7,Read back published NBA files from GitHub,2026-12-08T20:26:52.984612+00:00,2026-12-08T20:26:56.260769+00:00,165,165,files,progress,0,7
+5/5,4,0,8,Verify the publication receipt,2026-12-08T20:26:56.386580+00:00,2026-12-08T20:26:56.397136+00:00,1,1,editions,exit,0,3
