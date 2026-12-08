@@ -1,0 +1,169 @@
+scope,market,panel,portfolio,policy,correct,graded,kalshi_correct,missing,direct,fallback,model_only,kalshi_only
+scorecards,spread,latest available including cached native,three FBS families,full preceding season,442,899,460,2,886,13,147,165
+scorecards,spread,latest available including cached native,three FBS families,regular season only,442,899,460,2,886,13,147,165
+scorecards,spread,latest available including cached native,three FBS families,postseason only,459,899,460,2,887,12,174,175
+scorecards,spread,latest available including cached native,three FBS families,equal phase weight,454,899,460,2,884,15,151,157
+scorecards,spread,latest available including cached native,three FBS families,"weekly, market warmup",447,899,460,2,775,124,140,153
+scorecards,spread,latest available including cached native,three FBS families,choose prior or weekly on earlier weeks,440,899,460,2,872,27,147,167
+scorecards,spread,latest available including cached native,three FBS families,"full held season maximum, selection-exposed",488,899,460,2,747,152,166,138
+scorecards,spread,latest available including cached native,five archive curves,full preceding season,462,899,460,2,872,27,183,181
+scorecards,spread,latest available including cached native,five archive curves,regular season only,462,899,460,2,872,27,183,181
+scorecards,spread,latest available including cached native,five archive curves,postseason only,461,899,460,2,872,27,198,197
+scorecards,spread,latest available including cached native,five archive curves,equal phase weight,461,899,460,2,872,27,198,197
+scorecards,spread,latest available including cached native,five archive curves,"weekly, market warmup",453,899,460,2,779,120,120,127
+scorecards,spread,latest available including cached native,five archive curves,choose prior or weekly on earlier weeks,462,899,460,2,872,27,183,181
+scorecards,spread,latest available including cached native,five archive curves,"full held season maximum, selection-exposed",469,899,460,2,872,27,124,115
+scorecards,total,latest available including cached native,three FBS families,full preceding season,431,900,446,1,758,142,170,185
+scorecards,total,latest available including cached native,three FBS families,regular season only,431,900,446,1,758,142,170,185
+scorecards,total,latest available including cached native,three FBS families,postseason only,446,900,446,1,843,57,209,209
+scorecards,total,latest available including cached native,three FBS families,equal phase weight,431,900,446,1,758,142,170,185
+scorecards,total,latest available including cached native,three FBS families,"weekly, market warmup",447,900,446,1,790,110,158,157
+scorecards,total,latest available including cached native,three FBS families,choose prior or weekly on earlier weeks,436,900,446,1,878,22,175,185
+scorecards,total,latest available including cached native,three FBS families,"full held season maximum, selection-exposed",479,900,446,1,887,13,187,154
+scorecards,total,latest available including cached native,five archive curves,full preceding season,446,900,446,1,900,0,0,0
+scorecards,total,latest available including cached native,five archive curves,regular season only,446,900,446,1,900,0,0,0
+scorecards,total,latest available including cached native,five archive curves,postseason only,444,900,446,1,838,62,84,86
+scorecards,total,latest available including cached native,five archive curves,equal phase weight,444,900,446,1,838,62,84,86
+scorecards,total,latest available including cached native,five archive curves,"weekly, market warmup",436,900,446,1,788,112,16,26
+scorecards,total,latest available including cached native,five archive curves,choose prior or weekly on earlier weeks,446,900,446,1,900,0,0,0
+scorecards,total,latest available including cached native,five archive curves,"full held season maximum, selection-exposed",450,900,446,1,838,62,89,85
+scorecards,winner,latest available including cached native,three FBS families,full preceding season,673,874,677,27,874,0,10,14
+scorecards,winner,latest available including cached native,three FBS families,regular season only,673,874,677,27,874,0,10,14
+scorecards,winner,latest available including cached native,three FBS families,postseason only,633,874,677,27,328,546,48,92
+scorecards,winner,latest available including cached native,three FBS families,equal phase weight,628,874,677,27,328,546,44,93
+scorecards,winner,latest available including cached native,three FBS families,"weekly, market warmup",675,874,677,27,462,412,6,8
+scorecards,winner,latest available including cached native,three FBS families,choose prior or weekly on earlier weeks,674,874,677,27,549,325,7,10
+scorecards,winner,latest available including cached native,three FBS families,"full held season maximum, selection-exposed",680,874,677,27,41,833,9,6
+scorecards,winner,latest available including cached native,five archive curves,full preceding season,677,874,677,27,820,54,1,1
+scorecards,winner,latest available including cached native,five archive curves,regular season only,677,874,677,27,820,54,1,1
+scorecards,winner,latest available including cached native,five archive curves,postseason only,677,874,677,27,874,0,0,0
+scorecards,winner,latest available including cached native,five archive curves,equal phase weight,677,874,677,27,820,54,1,1
+scorecards,winner,latest available including cached native,five archive curves,"weekly, market warmup",675,874,677,27,752,122,4,6
+scorecards,winner,latest available including cached native,five archive curves,choose prior or weekly on earlier weeks,674,874,677,27,820,54,3,6
+scorecards,winner,latest available including cached native,five archive curves,"full held season maximum, selection-exposed",677,874,677,27,874,0,0,0
+scorecards,spread,native certified or established,three FBS families,full preceding season,318,658,331,243,658,0,125,138
+scorecards,spread,native certified or established,three FBS families,regular season only,316,658,331,243,655,3,105,120
+scorecards,spread,native certified or established,three FBS families,postseason only,325,658,331,243,658,0,119,125
+scorecards,spread,native certified or established,three FBS families,equal phase weight,318,658,331,243,658,0,125,138
+scorecards,spread,native certified or established,three FBS families,"weekly, market warmup",339,658,331,243,566,92,115,107
+scorecards,spread,native certified or established,three FBS families,choose prior or weekly on earlier weeks,332,658,331,243,640,18,125,124
+scorecards,spread,native certified or established,three FBS families,"full held season maximum, selection-exposed",359,658,331,243,575,83,128,100
+scorecards,spread,native certified or established,five archive curves,full preceding season,333,658,331,243,650,8,134,132
+scorecards,spread,native certified or established,five archive curves,regular season only,333,658,331,243,650,8,134,132
+scorecards,spread,native certified or established,five archive curves,postseason only,333,658,331,243,650,8,134,132
+scorecards,spread,native certified or established,five archive curves,equal phase weight,333,658,331,243,650,8,134,132
+scorecards,spread,native certified or established,five archive curves,"weekly, market warmup",324,658,331,243,576,82,70,77
+scorecards,spread,native certified or established,five archive curves,choose prior or weekly on earlier weeks,333,658,331,243,650,8,134,132
+scorecards,spread,native certified or established,five archive curves,"full held season maximum, selection-exposed",339,658,331,243,650,8,93,85
+scorecards,total,native certified or established,three FBS families,full preceding season,310,606,300,295,518,88,116,106
+scorecards,total,native certified or established,three FBS families,regular season only,292,606,300,295,606,0,120,128
+scorecards,total,native certified or established,three FBS families,postseason only,298,606,300,295,604,2,144,146
+scorecards,total,native certified or established,three FBS families,equal phase weight,310,606,300,295,518,88,116,106
+scorecards,total,native certified or established,three FBS families,"weekly, market warmup",294,606,300,295,535,71,75,81
+scorecards,total,native certified or established,three FBS families,choose prior or weekly on earlier weeks,299,606,300,295,534,72,107,108
+scorecards,total,native certified or established,three FBS families,"full held season maximum, selection-exposed",320,606,300,295,603,3,110,90
+scorecards,total,native certified or established,five archive curves,full preceding season,306,606,300,295,585,21,67,61
+scorecards,total,native certified or established,five archive curves,regular season only,300,606,300,295,606,0,0,0
+scorecards,total,native certified or established,five archive curves,postseason only,306,606,300,295,585,21,67,61
+scorecards,total,native certified or established,five archive curves,equal phase weight,306,606,300,295,585,21,67,61
+scorecards,total,native certified or established,five archive curves,"weekly, market warmup",305,606,300,295,517,89,54,49
+scorecards,total,native certified or established,five archive curves,choose prior or weekly on earlier weeks,306,606,300,295,585,21,67,61
+scorecards,total,native certified or established,five archive curves,"full held season maximum, selection-exposed",310,606,300,295,585,21,74,64
+scorecards,winner,native certified or established,three FBS families,full preceding season,587,780,591,121,780,0,10,14
+scorecards,winner,native certified or established,three FBS families,regular season only,587,780,591,121,780,0,10,14
+scorecards,winner,native certified or established,three FBS families,postseason only,547,780,591,121,328,452,48,92
+scorecards,winner,native certified or established,three FBS families,equal phase weight,542,780,591,121,328,452,44,93
+scorecards,winner,native certified or established,three FBS families,"weekly, market warmup",589,780,591,121,411,369,6,8
+scorecards,winner,native certified or established,three FBS families,choose prior or weekly on earlier weeks,588,780,591,121,479,301,7,10
+scorecards,winner,native certified or established,three FBS families,"full held season maximum, selection-exposed",594,780,591,121,41,739,9,6
+scorecards,winner,native certified or established,five archive curves,full preceding season,591,780,591,121,776,4,1,1
+scorecards,winner,native certified or established,five archive curves,regular season only,591,780,591,121,776,4,1,1
+scorecards,winner,native certified or established,five archive curves,postseason only,591,780,591,121,780,0,0,0
+scorecards,winner,native certified or established,five archive curves,equal phase weight,591,780,591,121,776,4,1,1
+scorecards,winner,native certified or established,five archive curves,"weekly, market warmup",589,780,591,121,709,71,4,6
+scorecards,winner,native certified or established,five archive curves,choose prior or weekly on earlier weeks,588,780,591,121,776,4,3,6
+scorecards,winner,native certified or established,five archive curves,"full held season maximum, selection-exposed",591,780,591,121,780,0,0,0
+scorecards,spread,native observed,three FBS families,full preceding season,440,897,458,4,884,13,147,165
+scorecards,spread,native observed,three FBS families,regular season only,440,897,458,4,884,13,147,165
+scorecards,spread,native observed,three FBS families,postseason only,458,897,458,4,885,12,174,174
+scorecards,spread,native observed,three FBS families,equal phase weight,452,897,458,4,882,15,151,157
+scorecards,spread,native observed,three FBS families,"weekly, market warmup",445,897,458,4,774,123,140,153
+scorecards,spread,native observed,three FBS families,choose prior or weekly on earlier weeks,438,897,458,4,871,26,147,167
+scorecards,spread,native observed,three FBS families,"full held season maximum, selection-exposed",486,897,458,4,747,150,166,138
+scorecards,spread,native observed,five archive curves,full preceding season,460,897,458,4,870,27,183,181
+scorecards,spread,native observed,five archive curves,regular season only,460,897,458,4,870,27,183,181
+scorecards,spread,native observed,five archive curves,postseason only,460,897,458,4,870,27,198,196
+scorecards,spread,native observed,five archive curves,equal phase weight,460,897,458,4,870,27,198,196
+scorecards,spread,native observed,five archive curves,"weekly, market warmup",451,897,458,4,777,120,120,127
+scorecards,spread,native observed,five archive curves,choose prior or weekly on earlier weeks,460,897,458,4,870,27,183,181
+scorecards,spread,native observed,five archive curves,"full held season maximum, selection-exposed",467,897,458,4,870,27,124,115
+scorecards,total,native observed,three FBS families,full preceding season,429,892,444,9,758,134,170,185
+scorecards,total,native observed,three FBS families,regular season only,429,892,444,9,758,134,170,185
+scorecards,total,native observed,three FBS families,postseason only,444,892,444,9,843,49,209,209
+scorecards,total,native observed,three FBS families,equal phase weight,429,892,444,9,758,134,170,185
+scorecards,total,native observed,three FBS families,"weekly, market warmup",444,892,444,9,782,110,157,157
+scorecards,total,native observed,three FBS families,choose prior or weekly on earlier weeks,433,892,444,9,870,22,174,185
+scorecards,total,native observed,three FBS families,"full held season maximum, selection-exposed",475,892,444,9,879,13,185,154
+scorecards,total,native observed,five archive curves,full preceding season,444,892,444,9,892,0,0,0
+scorecards,total,native observed,five archive curves,regular season only,444,892,444,9,892,0,0,0
+scorecards,total,native observed,five archive curves,postseason only,442,892,444,9,830,62,83,85
+scorecards,total,native observed,five archive curves,equal phase weight,442,892,444,9,830,62,83,85
+scorecards,total,native observed,five archive curves,"weekly, market warmup",435,892,444,9,780,112,16,25
+scorecards,total,native observed,five archive curves,choose prior or weekly on earlier weeks,444,892,444,9,892,0,0,0
+scorecards,total,native observed,five archive curves,"full held season maximum, selection-exposed",448,892,444,9,830,62,88,84
+scorecards,spread,provider observed,three FBS families,full preceding season,314,630,330,271,630,0,112,128
+scorecards,spread,provider observed,three FBS families,regular season only,314,630,330,271,630,0,112,128
+scorecards,spread,provider observed,three FBS families,postseason only,318,630,330,271,627,3,123,135
+scorecards,spread,provider observed,three FBS families,equal phase weight,314,630,330,271,630,0,112,128
+scorecards,spread,provider observed,three FBS families,"weekly, market warmup",318,630,330,271,525,105,54,66
+scorecards,spread,provider observed,three FBS families,choose prior or weekly on earlier weeks,312,630,330,271,570,60,62,80
+scorecards,spread,provider observed,three FBS families,"full held season maximum, selection-exposed",340,630,330,271,611,19,123,113
+scorecards,spread,provider observed,five archive curves,full preceding season,314,630,330,271,630,0,130,146
+scorecards,spread,provider observed,five archive curves,regular season only,314,630,330,271,630,0,130,146
+scorecards,spread,provider observed,five archive curves,postseason only,313,630,330,271,630,0,120,137
+scorecards,spread,provider observed,five archive curves,equal phase weight,313,630,330,271,630,0,120,137
+scorecards,spread,provider observed,five archive curves,"weekly, market warmup",327,630,330,271,585,45,2,5
+scorecards,spread,provider observed,five archive curves,choose prior or weekly on earlier weeks,325,630,330,271,630,0,12,17
+scorecards,spread,provider observed,five archive curves,"full held season maximum, selection-exposed",330,630,330,271,630,0,0,0
+scorecards,total,provider observed,three FBS families,full preceding season,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,three FBS families,regular season only,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,three FBS families,postseason only,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,three FBS families,equal phase weight,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,three FBS families,"weekly, market warmup",397,765,383,136,686,79,160,146
+scorecards,total,provider observed,three FBS families,choose prior or weekly on earlier weeks,394,765,383,136,272,493,69,58
+scorecards,total,provider observed,three FBS families,"full held season maximum, selection-exposed",415,765,383,136,752,13,177,145
+scorecards,total,provider observed,five archive curves,full preceding season,383,765,383,136,765,0,0,0
+scorecards,total,provider observed,five archive curves,regular season only,383,765,383,136,765,0,0,0
+scorecards,total,provider observed,five archive curves,postseason only,382,765,383,136,765,0,85,86
+scorecards,total,provider observed,five archive curves,equal phase weight,382,765,383,136,765,0,85,86
+scorecards,total,provider observed,five archive curves,"weekly, market warmup",381,765,383,136,708,57,17,19
+scorecards,total,provider observed,five archive curves,choose prior or weekly on earlier weeks,380,765,383,136,765,0,1,4
+scorecards,total,provider observed,five archive curves,"full held season maximum, selection-exposed",388,765,383,136,765,0,48,43
+scorecards,winner,provider observed,three FBS families,full preceding season,576,765,578,136,760,5,9,11
+scorecards,winner,provider observed,three FBS families,regular season only,576,765,578,136,760,5,9,11
+scorecards,winner,provider observed,three FBS families,postseason only,578,765,578,136,0,765,0,0
+scorecards,winner,provider observed,three FBS families,equal phase weight,578,765,578,136,0,765,0,0
+scorecards,winner,provider observed,three FBS families,"weekly, market warmup",579,765,578,136,705,60,11,10
+scorecards,winner,provider observed,three FBS families,choose prior or weekly on earlier weeks,577,765,578,136,762,3,9,10
+scorecards,winner,provider observed,three FBS families,"full held season maximum, selection-exposed",583,765,578,136,765,0,14,9
+scorecards,winner,provider observed,five archive curves,full preceding season,579,765,578,136,630,135,3,2
+scorecards,winner,provider observed,five archive curves,regular season only,579,765,578,136,630,135,3,2
+scorecards,winner,provider observed,five archive curves,postseason only,578,765,578,136,765,0,0,0
+scorecards,winner,provider observed,five archive curves,equal phase weight,579,765,578,136,630,135,3,2
+scorecards,winner,provider observed,five archive curves,"weekly, market warmup",577,765,578,136,678,87,3,4
+scorecards,winner,provider observed,five archive curves,choose prior or weekly on earlier weeks,579,765,578,136,630,135,3,2
+scorecards,winner,provider observed,five archive curves,"full held season maximum, selection-exposed",580,765,578,136,630,135,4,2
+scorecards,winner,native expanded exact winner,three FBS families,full preceding season,616,816,620,85,816,0,10,14
+scorecards,winner,native expanded exact winner,three FBS families,regular season only,616,816,620,85,816,0,10,14
+scorecards,winner,native expanded exact winner,three FBS families,postseason only,573,816,620,85,341,475,49,96
+scorecards,winner,native expanded exact winner,three FBS families,equal phase weight,569,816,620,85,341,475,45,96
+scorecards,winner,native expanded exact winner,three FBS families,"weekly, market warmup",618,816,620,85,428,388,6,8
+scorecards,winner,native expanded exact winner,three FBS families,choose prior or weekly on earlier weeks,617,816,620,85,500,316,7,10
+scorecards,winner,native expanded exact winner,three FBS families,"full held season maximum, selection-exposed",623,816,620,85,41,775,9,6
+scorecards,winner,native expanded exact winner,five archive curves,full preceding season,620,816,620,85,811,5,1,1
+scorecards,winner,native expanded exact winner,five archive curves,regular season only,620,816,620,85,811,5,1,1
+scorecards,winner,native expanded exact winner,five archive curves,postseason only,620,816,620,85,816,0,0,0
+scorecards,winner,native expanded exact winner,five archive curves,equal phase weight,620,816,620,85,811,5,1,1
+scorecards,winner,native expanded exact winner,five archive curves,"weekly, market warmup",618,816,620,85,740,76,4,6
+scorecards,winner,native expanded exact winner,five archive curves,choose prior or weekly on earlier weeks,617,816,620,85,811,5,3,6
+scorecards,winner,native expanded exact winner,five archive curves,"full held season maximum, selection-exposed",620,816,620,85,816,0,0,0

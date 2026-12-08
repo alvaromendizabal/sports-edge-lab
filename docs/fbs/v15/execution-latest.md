@@ -1,3 +1,18 @@
+<!-- FBS_V178_EXECUTION -->
+# Latest verified FBS production run
+
+V178 run 1376b90fb3df43eca746af861b475b46 checked the subscribed Kalshi markets at 2026-12-08T19:34:19.219359+00:00. It evaluated 9 registered studies, including 8 restored from verified checkpoints.
+
+[Current pregame board](forward/week.md) · [This run’s signed validation and source counts](owner-runs/v178/1376b90fb3df43eca746af861b475b46/execution.json) · [Registered full-season bounds](research/2026-12-08-observed-before-cutoff/registered-bounds/)
+
+| Market | Model correct / graded | Kalshi correct / graded | Missing |
+|---|---:|---:|---:|
+| Spread | 488/901 | 460/901 | 0 |
+| Total | 480/901 | 447/901 | 0 |
+| Winner | 695/890 | 692/890 | 11 |
+
+<!-- END_FBS_V178_EXECUTION -->
+
 # Latest verified FBS production run
 
 V177 completed on December 8, 2026 at 10:37:38 a.m. Pacific. The owner run `e5b0c3638c3c41089fea7db0b940c260` restored all eight studies, refreshed 49 provider event menus for 53 subscription credits, and published 30 files. All six stages saved successfully. [Verified V177 publication](https://github.com/alvaromendizabal/sports-edge-lab/commit/831b2e5452aeb9fc4f3b3b64214c7cd2623f2d5e)
