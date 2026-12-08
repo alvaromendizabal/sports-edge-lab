@@ -1,0 +1,24 @@
+{
+  "id": "NCAA_V15_SIGNED_ARCHIVE_PREGAME_GRID_R1",
+  "registered_utc": "2026-12-08 01:53:13 UTC",
+  "source_census": {
+    "ncaam": 2497,
+    "ncaaw": 990
+  },
+  "candidate_universe": "Every unique signed predecessor forecast object for season ending 2027, including base model, fitted feature arm, fitted selection, calibrated outputs and named blend forecasts. All 6,485 retained prediction objects were reopened by digest when identifying these candidates.",
+  "receivers": [
+    "NCAAM",
+    "NCAAW"
+  ],
+  "separate_market_targets": [
+    "winner",
+    "spread",
+    "total"
+  ],
+  "method": "Take the retained point or calibrated probability per recipe ID and file fingerprint. All predecessor fit receipts label the season file unqualified_reconstruction. Admit a row for validation only when the hash-bound saved prediction was committed before the verified historical cutoff, training season ends before 2027, input features precede the recorded forecast cutoff, and the official fixture, orientation and schedule bind. Retrospectively computed earlier rows stay outside performance. A win prediction is P(away); margin is away minus home; total is combined points. For paired team-score recipes sum/subtract only matched source/track/recipe/fixture with both component clocks. Grade each recipient and target separately. Use a fixed shorter-payout fallback for the same selected contract when an archived score is absent. Compare direct on a shared set inside each market; rank full resolved-population competitors separately. Report receipt/row/recipe counts, direct decisions, fallback dependence, fixed market disagreements, Brier for win probabilities and 95% Wilson per metric. No refits, disjoint training seasons, retrospective selection-exposed; no canonical promotion. Distinguish previously saved points from actual issued V15 sides.",
+  "donors": [
+    "FBS_V165_ARCHIVE_DIRECT_FAMILY_VOTE_R1",
+    "FBS_V164_HISTORICAL_POLICY_REPRICE_AND_ENSEMBLE_R1"
+  ],
+  "pooled_policy": "One unweighted vote per base family (exclude calibrations from family vote, use the fraction of calling base files for the local family, majority side; tie or empty falls back to fixed control). No winner/spread/total pooling across divisions. Listed award 'best' is empirical only with thousands of compared files; give number tied."
+}
