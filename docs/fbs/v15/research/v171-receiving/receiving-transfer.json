@@ -1,0 +1,41 @@
+{
+  "id": "FBS_V171_NFL_MENU_RATINGS_TIME_NCAA_PAIRED_R1_RECEIVING_VALIDATION",
+  "type": "receiving_validation",
+  "origin": [
+    "NFL",
+    "NCAAM",
+    "NCAAW",
+    "NBA",
+    "FBS"
+  ],
+  "receiver": "FBS",
+  "parent_ids": [
+    "NCAA_V15_NFL_PRIOR_TOURNAMENT_AND_PAIRED_ERRORS_R1_NCAAM",
+    "NCAA_V15_NFL_PRIOR_TOURNAMENT_AND_PAIRED_ERRORS_R1_NCAAW",
+    "NCAA_V15_PRIOR_TOURNAMENT_FOUR_TO_REGULAR_SEASON_20261207_NCAAM",
+    "NCAA_V15_PRIOR_TOURNAMENT_FOUR_TO_REGULAR_SEASON_20261207_NCAAW",
+    "NBA_V15_REGISTERED_RECEIVER_STUDIES_337_R1",
+    "NFL_V15_OPPONENT_ADJUSTED_SCORE_DISTRIBUTION_R1",
+    "NFL_V15_CONSECUTIVE_PAIRED_OBSERVATIONS_R1",
+    "NFL_V15_FBS_CONDITIONAL_PRICE_GRID_R1",
+    "NFL_V15_ROBUST_ALTERNATE_MENU_R1",
+    "NFL_V15_ARCHIVED_VOTES_WITH_NATIVE_ALTERNATES_R1",
+    "NCAA_V15_FBS_PRIOR_FOUR_EQUAL_MARKET_LOCAL_R1_NCAAM",
+    "NCAA_V15_FBS_PRIOR_FOUR_EQUAL_MARKET_LOCAL_R1_NCAAW",
+    "NCAA_V15_NCAAM_EARLIER_QUOTE_SAME_CONTRACT_RECEIVER_R1",
+    "NCAA_V15_NCAAW_EARLIER_QUOTE_SAME_CONTRACT_RECEIVER_R1"
+  ],
+  "registered_source_ledger_rows": 117,
+  "primary_register_commit": "4f21100e31c1bf3e148265344396f86087cc9409",
+  "supplement_register_commit": "11e856995df8f77f3aba0838050a7e7d2000dda6",
+  "new_base_fits": 0,
+  "new_receiving_ratings_fits": 185,
+  "primary_cards": 3280,
+  "primary_decisions": 2125850,
+  "postseason_cards": 288,
+  "postseason_decisions": 93330,
+  "prospective_grades": 0,
+  "proof": "docs/fbs/v15/research/v171-receiving/README.md",
+  "results_sha256": "60dec3076257b1d4272ed5e09a49559cae4a6e3fa92d800336c97b0a437d12b5",
+  "held_results": "New comparable spread highs of 355/658 vs Kalshi 331 certified and 484/899 vs 460 combined observed. No spread or total reaches 70%. Retrospective portfolio exposed to prior season summaries."
+}
