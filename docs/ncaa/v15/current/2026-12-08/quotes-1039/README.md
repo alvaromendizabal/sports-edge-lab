@@ -18,3 +18,5 @@ The Odds API returned 51 requests with the bookmaker restricted to Kalshi. The 4
 All 16 official date pages returned for December 8–15. Four women’s games had finished before this issue, including Stony Brook 63–60 Florida Atlantic and St. Bonaventure 60–57 Cornell. The 10:40 exchange listing audit identified 358 open events on 226 official games across six series. [Official game statuses and scores](women-completed.json) · [Dated NCAA receipts](official-pages.csv) · [Exchange listing and pregame quote availability](open-market-coverage.csv) · [Six listing series](catalog-update-1038.json)
 
 [Men’s signed 10:34 a.m. owner](../../../owner-runs/ncaam/20261208T183408532255Z/publication.json) · [Women’s signed 10:33 a.m. owner](../../../owner-runs/ncaaw/20261208T183333196743Z/publication.json) · [Previous 10:07 edition](../quotes-1007/README.md) · [Full-season directory](../season-directory/README.md) · [Signed validation and missing fixtures](validation.md)
+
+[December 8 completed games, original pregame picks and paired grades](dec08-original-market-grades.md)
