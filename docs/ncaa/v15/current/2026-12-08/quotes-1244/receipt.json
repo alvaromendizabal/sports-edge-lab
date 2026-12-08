@@ -1,0 +1,140 @@
+{
+  "provider": "The Odds API",
+  "bookmakers": "kalshi",
+  "requested_markets": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "cutoff_rule": "Latest available pregame quote; new sides strictly before tip.",
+  "source_board_commit": "f4c6a97e288456771263a5f1ffc24c2c5cb3ed47",
+  "season": "2026-27",
+  "earliest_provider_request": "2026-12-08T20:43:25.871856+00:00",
+  "latest_provider_receipt": "2026-12-08T20:43:30.132426+00:00",
+  "request_count": 80,
+  "requests_from_cache": 0,
+  "credits_reported_on_receipts": 302,
+  "derived_snapshot_sha256": "e5921bc8ab4f71a70a3448f96519bcede1aebcac308c7cc5c8f66a244e7bbbb3",
+  "divisions": {
+    "ncaam": {
+      "fixtures": 344,
+      "source_owner_edition": "20261208T202609482320Z",
+      "source_week_sha256": "a26632a175f32610343fa09c77561ef59c637f34728da579599e6dc24b1261c4",
+      "edition_week_sha256": "0eea15d6ff82ee68645e54ab5a2409af5fbf2d10014d6a1f8541b901be7ba110",
+      "event_menus": 72,
+      "status": {
+        "upcoming": 344
+      },
+      "markets": {
+        "winner": {
+          "fresh": 64,
+          "missing": 257,
+          "retained": 23
+        },
+        "spread": {
+          "fresh": 45,
+          "missing": 298,
+          "retained": 1
+        },
+        "total": {
+          "fresh": 60,
+          "missing": 284
+        }
+      },
+      "issues": {
+        "winner": {
+          "new_decision_issue": 64
+        },
+        "spread": {
+          "new_decision_issue": 45
+        },
+        "total": {
+          "new_decision_issue": 60
+        }
+      },
+      "missing_market_reasons": {
+        "modeled winner price missing": 5,
+        "no verified opposing pair in the latest provider snapshot": 38,
+        "No event for this fixture in either current provider listing or Kalshi bulk response.": 775
+      }
+    },
+    "ncaaw": {
+      "fixtures": 294,
+      "source_owner_edition": "20261208T202542324316Z",
+      "source_week_sha256": "da8f8a3828dc84abc10ed7cffc5965809bf45b1ca6e4d797f96d5987bfbfb2cb",
+      "edition_week_sha256": "4efc8549c86b966595ba4c85700e42b0e8443f6fcf7214b902a6bb84ea0ff7d9",
+      "event_menus": 4,
+      "status": {
+        "completed": 4,
+        "in_progress": 1,
+        "upcoming": 289
+      },
+      "markets": {
+        "winner": {
+          "missing": 226,
+          "original_priced": 3,
+          "retained": 64,
+          "fresh": 1
+        },
+        "spread": {
+          "missing": 290,
+          "original_priced": 3,
+          "fresh": 1
+        },
+        "total": {
+          "missing": 287,
+          "original_priced": 3,
+          "fresh": 4
+        }
+      },
+      "issues": {
+        "winner": {
+          "new_decision_issue": 1
+        },
+        "spread": {
+          "new_decision_issue": 1
+        },
+        "total": {
+          "new_decision_issue": 4
+        }
+      },
+      "missing_market_reasons": {
+        "No event for this fixture in either current provider listing or Kalshi bulk response.": 776,
+        "modeled winner price missing": 3,
+        "no verified opposing pair in the latest provider snapshot": 3
+      }
+    }
+  },
+  "as_of_utc": "2026-12-08T20:44:38.417948Z",
+  "compared_to_1223": {
+    "ncaam": {
+      "winner": 87,
+      "priced": 193,
+      "started": 0,
+      "issued": 169,
+      "spread": 46,
+      "total": 60,
+      "added": 0,
+      "removed": 0,
+      "changed_priced": 3,
+      "games": 344,
+      "gaps": 839
+    },
+    "ncaaw": {
+      "winner": 68,
+      "priced": 79,
+      "started": 9,
+      "spread": 4,
+      "total": 7,
+      "issued": 6,
+      "games": 294,
+      "gaps": 803
+    }
+  },
+  "source_notes": {
+    "storage": "The complete provider edition is SHA-256-verified in the project S3 account.",
+    "retry": "A preceding acquisition reached its legacy S3 SDK write and did not persist the edition. Its credits could not be measured. The reported credits below are for the successful, persisted receipt set."
+  }
+}
