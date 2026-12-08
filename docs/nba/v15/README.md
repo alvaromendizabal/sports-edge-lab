@@ -1,6 +1,6 @@
 # NBA V15
 
-## December 8, 11:34 a.m. Pacific
+## December 8, 11:58 a.m. Pacific
 
 **[Open the full-season results](2026-12-08/season-results.md)** · **[Download all 1,231 games with their picks and grades in one CSV](2026-12-08/all-games-and-results.csv)** · [Latest eight-day board](2026-12-08/upcoming.md)
 

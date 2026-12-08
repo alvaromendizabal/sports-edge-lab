@@ -2,7 +2,7 @@
 
 **[Download all 1,231 games, contract grades and available picks in one CSV](all-games-and-results.csv)** · [Browse a game by date](games/README.md) · [Open the December 8–15 board](upcoming.md)
 
-The December 8, 11:34 a.m. Pacific edition contains 340 finals and 891 scheduled fixtures. Each final has three grades, with both model and Kalshi evaluated on the same contract. The spread and total maximize the smaller of the two gross payouts in the available menu, without a floor or cap.
+The December 8, 11:58 a.m. Pacific edition contains 340 finals and 891 scheduled fixtures. Each final has three grades, with both model and Kalshi evaluated on the same contract. The spread and total maximize the smaller of the two gross payouts in the available menu, without a floor or cap.
 
 | Market | Best observed model | Model | Kalshi | Correct calls short of 70% |
 |---|---|---:|---:|---:|
@@ -35,7 +35,7 @@ The broader archive includes 5,808 frozen forecasts, 38,852 previously scored se
 
 ## What prices exist
 
-The five venue calendars returned 1,558 in-season events matching 360 games. Every final had winner, spread and total listings. Of the 891 scheduled games, 20 had at least one listed event and 871 had none. In the eight-day board, the subscription returned 103 two-sided pairs across two games, including alternates. Six fresh picks used 11:34:02 a.m. Pacific quotes and were issued at 11:34:21. Eighteen earlier contract picks retain their issue times. Each of the other 105 market slots has its missing input, and 22 have a standalone winner forecast. [Season listing census](season-event-census/README.md) · [All quote and issue times](full-eight-day-slate.csv)
+The 11:34 a.m. Pacific sweep of the five venue calendars returned 1,558 in-season events matching 360 games. Every final had winner, spread and total listings. Of the 891 scheduled games, 20 had at least one listed event and 871 had none. In the eight-day board, the subscription returned 103 two-sided pairs across two games, including alternates. Six fresh picks used 11:58:50 a.m. Pacific quotes and were issued at 11:58:54. Eighteen earlier contract picks retain their issue times. Each of the other 105 market slots has its missing input, and 22 have a standalone winner forecast. [Season listing census](season-event-census/README.md) · [All quote and issue times](full-eight-day-slate.csv)
 
 Of the 340 finals, 338 have verified numerical prices at exact T−15 for all three markets. Brooklyn at Chicago and Golden State at New Orleans use the 00:40:36 UTC subscription snapshot, 4 minutes 24 seconds before the 00:45:00 cutoff. The following snapshot arrived 36 seconds after the cutoff. For 259 spreads and 126 totals, the evidence also proves the best two-sided payout over the entire native menu. The best observed model on those contracts scored 155/259 against 148/259 and 74/126 against 72/126, respectively. [Every winner, spread and total with missing exact-price or market-wide evidence](cutoff-evidence-gaps.csv) · [Original per-strike coverage and proof cohorts](all-season-scorecard.md)
 
