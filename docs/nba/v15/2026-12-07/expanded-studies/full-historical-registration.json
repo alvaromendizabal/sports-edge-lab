@@ -1,0 +1,25 @@
+{
+  "id": "NBA_V15_FULL_EARLIER_SEASON_SINGLE_CHOICE_R1",
+  "registered_utc": "2026-12-08T00:02:25.078459+00:00",
+  "source_tables": [
+    "b101_all_scorecards.csv.gz",
+    "saved_method_validation.csv",
+    "transfer_validation_scores.csv",
+    "weekly_selector_validation.csv",
+    "score_transport_validation.csv",
+    "native_neighbors_validation.csv",
+    "four_way_validation.csv",
+    "pair_policy_validation.csv",
+    "empirical_tail_validation.csv",
+    "womens_score_shrink_validation.csv",
+    "nfl_tail_validation.csv",
+    "global_historical_validation.csv",
+    "direct_family_vote_validation.csv",
+    "fbs_points_validation.csv",
+    "fbs_grid_validation.csv",
+    "nfl_week_grid_settings.csv.gz",
+    "nfl_week_grid_validation.csv",
+    "fbs_archive_pool_validation.csv"
+  ],
+  "method": "For each held season and each native winner/proven/observed target, freeze exactly one policy using only earlier completed NBA seasons. Most recent usable prior season is always reported; also report equal-weight two-prior-season choice when both contain eligible contracts. Do not silently substitute a single year for a requested two-year test. Require a positive direct count, exact game counts, complete direct plus fallback coverage and identical matched market numerator for each training season. Exclude negative, control-only, as-issued-only and inversion diagnostics. Stable identity consists of original table and original method; direct-family vote additionally requires lane, group and rule. Compare original shorter-payout control under its own stable ID and prefer it on a historical tie, then stable identity alphabetically. No current score, market result, direct count or candidate availability used to choose. If the nominee has no authenticated aligned held scorecard, prescribed full-market fallback with a reason. For held results publish policy/control accuracy, direct/market fallback, model-only/control-only, interval, training counts and all ties. All originally signed base B120 representations with stable prior/current counterparts represented via the saved-method review; B101+transfer original procedure families included as listed. New study designed after current-season study results were known. No promotion, original future issue, new model fit or modification of prior global selector."
+}

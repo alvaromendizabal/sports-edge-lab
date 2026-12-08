@@ -1,0 +1,59 @@
+{
+  "new_fits": 0,
+  "independent_issues": 0,
+  "source_package": "80cfada589d0cdd7720362ecfe81e67e9a42a8a698835c7074a5d9d07f087722",
+  "target_manifest_sha256": "8ae26a9fd7ced917200738a44de8f5a1f88dc48d7a84ddee9a3738c801fc9e99",
+  "registration_sha256": "c7cd036d34356034e3c54d1641bc217ce01d5b89a9010ad5cbbf0ea16f1a5308",
+  "frozen_registry_git_blob": "f7925228a606048adc3094b21664c37361226a92",
+  "family_count": 10,
+  "families": [
+    "V160 past",
+    "V160 points8",
+    "V160 team8",
+    "catboost",
+    "extra_trees",
+    "fixed_convex_cdf_blend",
+    "hist_gradient_boosting",
+    "huber",
+    "native_control",
+    "ridge"
+  ],
+  "settings_per_population": 44,
+  "decisions": 221496,
+  "all_scorecards": 506,
+  "grading": "Each policy is regraded separately on its original held native contract, including family removals and paired controls. Forward issue count zero.",
+  "source_coverage": {
+    "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": {
+      "targets": 437,
+      "source_ballots": 21159,
+      "family_ballots": 4279
+    },
+    "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": {
+      "targets": 1407,
+      "source_ballots": 67386,
+      "family_ballots": 13731
+    },
+    "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": {
+      "targets": 324,
+      "source_ballots": 14341,
+      "family_ballots": 2532
+    },
+    "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": {
+      "targets": 1402,
+      "source_ballots": 61506,
+      "family_ballots": 10897
+    },
+    "winner": {
+      "targets": 1464,
+      "source_ballots": 69857,
+      "family_ballots": 14054
+    }
+  },
+  "public_files": {
+    "v166-routing-historical.csv": "cce14bb398b43251299689d11ef3337eb988fa7d4d2d82d8316704755675f247",
+    "v166-routing-ballots.json.gz": "a64030cd019b65983e84a48e46db56fd74e4d03c46cb566a5bebd72d612af87e",
+    "v166-routing-registration.json": "c7cd036d34356034e3c54d1641bc217ce01d5b89a9010ad5cbbf0ea16f1a5308",
+    "v166-routing-validation.csv": "c91e8d059aa85f68e27d25627a6d1001397184fa59d6654244c0a98136c071d2",
+    "v166-routing-freezes.csv": "05e87b773e150446317f107430ec1e7881ad11c48ccc44ece1b78737d141ecee"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "NBA_V15_FBS_V164_ARCHIVE_POOL_R1",
+  "parent": "FBS_V164_HISTORICAL_POLICY_REPRICE_AND_ENSEMBLE_R1",
+  "registered_utc": "2026-12-07T23:56:30.844435+00:00",
+  "donor_source_sha256": "ff810f913771d98ba923b64bd8bcaf6de4d409272da374ab748acde5472076e1",
+  "original_registration_sha256": "ccb029169036a74becfbb9e48048778021688a43807d6ab83e236bd1c9e329c5",
+  "donor_functions": {
+    "run_pool": "6c79226480cb7fe3959689a0379eb026f43f1ec87406b72303427aaa40412c89",
+    "ranked": "e7d6546d2487b6777c084e57db3ef8f4d00fa9e81d5cf3ae1a10aea9b9dfed39",
+    "compare": "f49f448d67c927c6bc41397e6ed71b3f33ecc5064a97aabdc5ffd0ed731b3a51"
+  },
+  "algorithms": {
+    "accuracy_select_vote": "Choose highest earlier direct accuracy per family (25+ observations, eight .5 pseudo-observations). Each selected family gets one vote on current direct inputs. Stable policy-ID tie break, no probability or Brier claim.",
+    "agreement": "Use native side unless the original ridge2020_local160 and independent v160_points8_opponent both supply direct predictions and agree. Return arithmetic mean probability on agreement; otherwise use paired native ask probability, or fixed ridge on unpriced winners.",
+    "all_family_vote": "Equal vote within each saved model family, equal weight across families. Force NO on exact tie. All available direct saved sides participate, including point-only recipes. No probabilistic calibration claimed.",
+    "brier42_all": "Same as brier_all with a trailing 42-day native settlement window.",
+    "brier_all": "Only original calibrated probability experts with at least 25 direct strictly earlier settled rows. Within each family choose smallest earlier Brier score (eight .25 pseudo-observations). Pool selected family representatives by inverse smoothed Brier. Use current direct probability only. Native then fixed fallback.",
+    "brier_market_gate": "Require the brier_all side and the earlier-accuracy-selected family vote to agree before overriding the native control; unpriced winner fallback fixed ridge."
+  },
+  "procedures": [
+    "agreement",
+    "all_family_vote",
+    "brier_all",
+    "brier42_all",
+    "accuracy_select_vote",
+    "brier_market_gate"
+  ],
+  "receiving_population": "Five exact NBA native populations, three season archives. One strictly earlier Monday 00:00 UTC freeze per proof lane/week across all seasons; native settlement strictly before that Monday. Score only exact graded NBA contracts, trace all previously exposed research. Sport-only NBA B120 raw/calibrated physically stored CDFs plus source-qualified native point estimates. Exclude blend point and raw aliases where the original fixed convex blend saved only its calibrated CDF. B120 donors grouped by source estimator family in immutable original inventory. Add six V160 NBA owner score and pool rules under the original three V160 group labels: team8 and team8_half_ask, points8 and points8_opponent, and the two past Brier pools. Exclude fixed opposite-edge negative-direction control and all strategies fitted to current outcomes. For agreement choose the sport-only T\u221260 raw CDF probability from the NBA ridge 31ad878c margin for winner/spread, 6f65d7a8 total; opponent inputs are the registered NBA point8 model. Original football family/library membership remains distinct. All eligible signed NBA inputs receive their actual ticker/cutoff, model lineage, counterpart and original representation. Source direct-only, including fixed fallback using native market and NO on tie. Six named donor operations retain threshold 25, eight pseudo-observations, expanding and recent 42-day windows, probability and accuracy weights. Existing best rankings known at registration; no new model fitting, independent future issue, or promotion.",
+  "original_draft_sha256": "86ecba0a4f143d017da4632b68b17c2e629c4818c36c6cffb5478bf0204655d8"
+}

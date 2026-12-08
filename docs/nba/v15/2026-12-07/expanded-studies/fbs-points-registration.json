@@ -1,0 +1,45 @@
+{
+  "id": "NBA_V15_FBS_CHRONOLOGICAL_TEAM_POINTS_AND_POOLS_R1",
+  "parent_ids": [
+    "FBS_V15_CHRONOLOGICAL_TEAM_SCORES_AND_POOLS_R1",
+    "FBS_V15_EARLIER_SETTLED_LOGIT_PANEL_R1"
+  ],
+  "registered_utc": "2026-12-07T23:29:00.077619+00:00",
+  "return_sha256": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
+  "donor_files": {
+    "v160_science.py": "bebac372e1eb061c63c6f0d398f5f6e19c2b0159db97dfb5562f586d5d9b15bd",
+    "V160_SCIENCE_REGISTRATION.json": "fb110b493b7afd9ae759d888b779358be5bd43d999faa57a4cbc37c71b3d1873",
+    "FBS_LOGIT_PANEL_R1_REGISTRATION.json": "76b330b2ff2eabdd707615b54a8cc89a16f63be3979c67a9220a35e159aa705f",
+    "panel.py": "808ceead6786258663778545b89f9ce734aa427c9b11bddc8983647ff5419564"
+  },
+  "donor_function_sha256": {
+    "ts": "7109d1d9858f0f3d87de4c5039369cb7d9ff900fa12bd455da57f5b858c0e355",
+    "iso": "f685312645bb8fb6d5ca6aa6707eede0ca7239d40df0145c0f39269f48b3a3cf",
+    "week": "62c6a56e6ccb85c688fc3dfcc699b3474efa65bf462fb6c3ffc24a26ca2deb4e",
+    "predicate": "106c5ad9f515028bcb302a53680b59c60438c524ca7a0f0daf57e524baa6f01d",
+    "build_state": "9ecf4d5ce94cf02a4013f87a9bbf2f4bd4e3b81474c8f5c35eb80ee8dd73c1d6",
+    "tail": "b037d717eb2ecab81d799482fb728426b14ce5700793f78704067dcf34e73516",
+    "base_probabilities": "e26e33ecc42bff65c98cb1fd07ca6e9f0651b5a85fa8f34523478e7807db498c",
+    "earlier_weights": "876e4b0f1c56d2d4b98795f11b64aec9424dd97b86f0a3a9f19c09edcf696d32",
+    "pool": "319c45aab27b437c7ab88c4f0399abf809ef094ced0c6e4823238450a3289cbf"
+  },
+  "methods": [
+    "nba_fbs_team8",
+    "nba_fbs_team8_half_ask",
+    "nba_fbs_points8",
+    "nba_fbs_points8_opponent",
+    "nba_fbs_past_expanding_pool",
+    "nba_fbs_past42day_pool",
+    "nba_fbs_opposite_score_edge"
+  ],
+  "scope": "2024–25, 2025–26, and 2026–27 exact T−15 winner and separate certified/observed spread and total. Both pooled rules and the seventh rule read predetermined NBA ridge predictions already used in the NBA weekly-logit registration. All six V160 rule implementations use the same weekly history and only one registered option per rule. Seventh panel control is restricted to spreads and totals as originally registered.",
+  "ridge_mapping": {
+    "winner_spread": "31ad878c0ae84ad856339b04f105946af48b1aa15039870aa3129774cfdda803",
+    "total": "6f65d7a87955130af2bcf5fcb3d85700b5c33f67bdb96a682f89d57d96467632",
+    "basis": "Existing predeclared NBA raw ridge CDF margin and total anchors; direct target-matched row, source clock <= cutoff, archive/season registry lineage, no market-feature inputs. These replace the named football incumbent in the two pools and opposite-edge rule. Local anchors were selected for source identity before scoring the receiver."
+  },
+  "score_source": "Official NBA score + matching exact native outcome, verified receipt and settlement. Each prior game matures at latest authentic confirming settlement or tip+7 days, whichever is later. Strictly precedes Monday 00:00 UTC of held week. Use every locally available grade-valid native season in chronological order; historical direct folds are reconstructed. NBA target exports omit neutral_site; donor handles unknown venue by assigning no home advantage. No retrospective venue inference.",
+  "procedures": "Copied donor team8, half paired ask, points8, four-Jacobi opponent adjustment, and four-input expanding / 42-day earlier settled exp(-16*mean Brier) pool. Strictly earlier-week held contracts and native settlement before Monday train both weights, retain all four-direct common rows. Pool current eligible inputs with renormalization; less than two falls back. Team8 and both Points8 arms enforce original threshold and sample minima. Nominal native terms; P(YES)>0.5 else NO. In offset rule reflect clipped NBA ridge log odds around normalized paired market log odds; missing incumbent returns market. Never issue or grade an untimestamped forecast as original.",
+  "metrics": "Entire eligible graded population, models and control matched, direct/fallback calls, model-only and market-only correct, 95% Wilson/paired uncertainty, Brier, seven-day-mature earlier score counts, direct input clocks and original receipt seals. Frozen choices on prior years with five predefined annual weights under NBA standard; absent line contracts in 2024–25 force provisional rather than two-year choices.",
+  "exposure": "Prior 2026 NBA scorecards and donors are known. New six-arm receiving results and fixed opposite-score-edge results unread at registration. Historical reconstruction, no original issue and no base fit. No automatic promotion."
+}

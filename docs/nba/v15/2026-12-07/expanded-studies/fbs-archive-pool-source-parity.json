@@ -1,0 +1,48 @@
+{
+  "registration_sha256": "a69fc606f310343272894bd53a3b6881a25a9dbba3e564bb597ceb64211f6b49",
+  "actual_donor_program_sha256": "ff810f913771d98ba923b64bd8bcaf6de4d409272da374ab748acde5472076e1",
+  "target_file_sha256": "3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4",
+  "individual_verified": 30204,
+  "weekly_nominations_verified": 197,
+  "contract_populations": 5,
+  "direct_expert_observations": [
+    [
+      "V160 past",
+      10068
+    ],
+    [
+      "V160 points8",
+      9656
+    ],
+    [
+      "V160 team8",
+      9740
+    ],
+    [
+      "catboost",
+      19848
+    ],
+    [
+      "extra_trees",
+      29772
+    ],
+    [
+      "fixed_convex_cdf_blend",
+      8486
+    ],
+    [
+      "hist_gradient_boosting",
+      25458
+    ],
+    [
+      "huber",
+      20274
+    ],
+    [
+      "ridge",
+      100947
+    ]
+  ],
+  "total_direct_observations": 234249,
+  "mismatches": 0
+}

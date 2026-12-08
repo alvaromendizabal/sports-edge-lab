@@ -1,0 +1,20 @@
+{
+  "independent_fbs_program_sha256": "bebac372e1eb061c63c6f0d398f5f6e19c2b0159db97dfb5562f586d5d9b15bd",
+  "fixed_contrast_donor_sha256": "808ceead6786258663778545b89f9ce734aa427c9b11bddc8983647ff5419564",
+  "nba_registration_sha256": "2a113694a47774de5fb7001d61cc4bf89497dd10f6b5e8608062b3218a5ffbe7",
+  "parent_return": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
+  "source_games": 1587,
+  "native_contracts": 5034,
+  "source_ridge_probabilities": 5034,
+  "fully_checked_decisions": 33774,
+  "checked_scorecards": 102,
+  "weekly_market_snapshots": 197,
+  "vote_mismatches": 0,
+  "max_absolute_probability_error": 1.1102230246251565e-16,
+  "earlier_score_and_weight_clocks_strictly_prior": true,
+  "source_foreign_ridge_rows": 0,
+  "issued_forecasts": 0,
+  "refits": 0,
+  "held_ledger_sha256": "d8019f1baf27e062864a04fca3170b1f51826ee554eaf73bfb7ca4ad80d0b6a2",
+  "scorecards_sha256": "e1b72eb88f4d98b5883a0255ad6dc340f52c7b2068ad3721619fde3839b7676f"
+}

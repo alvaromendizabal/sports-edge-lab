@@ -1,0 +1,163 @@
+{
+  "canonical_weights_asset_sha256": "0e4d931893a0362a86ece6b2ea6220704d04499fa59132f8c38227605bbbd550",
+  "earlier_production_manifest": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
+  "expanded_source_sha256": "3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4",
+  "original_donor_checks": {
+    "fbs_archive_pool_source_parity.json": {
+      "actual_donor_program_sha256": "ff810f913771d98ba923b64bd8bcaf6de4d409272da374ab748acde5472076e1",
+      "contract_populations": 5,
+      "direct_expert_observations": [
+        [
+          "V160 past",
+          10068
+        ],
+        [
+          "V160 points8",
+          9656
+        ],
+        [
+          "V160 team8",
+          9740
+        ],
+        [
+          "catboost",
+          19848
+        ],
+        [
+          "extra_trees",
+          29772
+        ],
+        [
+          "fixed_convex_cdf_blend",
+          8486
+        ],
+        [
+          "hist_gradient_boosting",
+          25458
+        ],
+        [
+          "huber",
+          20274
+        ],
+        [
+          "ridge",
+          100947
+        ]
+      ],
+      "individual_verified": 30204,
+      "mismatches": 0,
+      "registration_sha256": "a69fc606f310343272894bd53a3b6881a25a9dbba3e564bb597ceb64211f6b49",
+      "target_file_sha256": "3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4",
+      "total_direct_observations": 234249,
+      "weekly_nominations_verified": 197
+    },
+    "fbs_nfl_grid_parity.json": {
+      "fbs_fixed_scorecards": 5940,
+      "fbs_individual_policy_game_sides": 2738340,
+      "fbs_original_held_prequential_votes": 406,
+      "mismatches": 0,
+      "nba_original_cdf_representations": 56,
+      "nfl_all_setting_individual_decisions_in_grade_totals": 3782720,
+      "nfl_original_donor_weekly_nominations": 532,
+      "nfl_season_market_unrepresented_sport_plus_market_arms": 7,
+      "nfl_weekly_selected_individual_votes": 21862,
+      "registrations": {
+        "fbs_grid_registration.json": "4659e3ec8c80d34a5e5b37d1e4d5a0ac2a946c065dfc0bf1a852172a3b19daed",
+        "nfl_week_grid_registration.json": "ce4bcc9cd3cbe4b9849d1929aa3385645fca5bd176bc9ef2df97ccf0338fcc32"
+      },
+      "source_scripts": {
+        "legacy_grid.py": "64cc6d1a149d1ce82f7a6020a222c6c4da7bd21fc3d28982c2c154d296b938c3",
+        "validation.py": "db525e5d510cc78877800c68b4b4490590303dc4e2543b18a40293e66993a10a"
+      },
+      "target_file_sha256": "3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4"
+    },
+    "fbs_points_source_parity.json": {
+      "checked_scorecards": 102,
+      "earlier_score_and_weight_clocks_strictly_prior": true,
+      "fixed_contrast_donor_sha256": "808ceead6786258663778545b89f9ce734aa427c9b11bddc8983647ff5419564",
+      "fully_checked_decisions": 33774,
+      "held_ledger_sha256": "d8019f1baf27e062864a04fca3170b1f51826ee554eaf73bfb7ca4ad80d0b6a2",
+      "independent_fbs_program_sha256": "bebac372e1eb061c63c6f0d398f5f6e19c2b0159db97dfb5562f586d5d9b15bd",
+      "issued_forecasts": 0,
+      "max_absolute_probability_error": 1.1102230246251565e-16,
+      "native_contracts": 5034,
+      "nba_registration_sha256": "2a113694a47774de5fb7001d61cc4bf89497dd10f6b5e8608062b3218a5ffbe7",
+      "parent_return": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
+      "refits": 0,
+      "scorecards_sha256": "e1b72eb88f4d98b5883a0255ad6dc340f52c7b2068ad3721619fde3839b7676f",
+      "source_foreign_ridge_rows": 0,
+      "source_games": 1587,
+      "source_ridge_probabilities": 5034,
+      "vote_mismatches": 0,
+      "weekly_market_snapshots": 197
+    },
+    "full_historical_source_parity.json": {
+      "independent_integer_scores": "SQLite cross-products of integer same-population wins, no floating comparisons",
+      "matched_missing_populations": 8,
+      "mismatches": 0,
+      "registration_sha256": "261bbd464cf9e95ec2b756ef0ffebdb87a90963ef586b26d50138673b11d49de",
+      "source_file_sha256": "3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4",
+      "verified_held_selections": 7
+    }
+  },
+  "public_files": {
+    "README.md": "ed1c488fa44eb80181aa4a1182745f22de09cdbd561f2c8c79dbd70ec0aa088a",
+    "canonical-prior-season-ranking.csv": "0e4d931893a0362a86ece6b2ea6220704d04499fa59132f8c38227605bbbd550",
+    "capture-verification.json": "355ac5a52e625aead10b1a352da9c18e5215968cd605734f6d7a0315aef79118",
+    "completed-fixtures.csv": "1b50c07d20ed494f4a4257086d3a79e12866d3b499fea384e827100ea7a73794",
+    "earlier-registered-scorecards.zip": "0c9c7b7e60af33c4ff33121505044fde1177dee8d48294180be8d5e51d2b46c6",
+    "exact-cutoff-strikes.csv.gz": "e04afbb1db3440ebb59c30d92a4486ff8ed8933485e620fa84db1689f86e34f0",
+    "fbs-archive-pool-decisions.jsonl.gz": "91733ca542775817489dc0d32935442b4e38dee5b79e8b2647983b9167549407",
+    "fbs-archive-pool-registration.json": "a69fc606f310343272894bd53a3b6881a25a9dbba3e564bb597ceb64211f6b49",
+    "fbs-archive-pool-source-parity.json": "ebb694e9399d9a45d2f9777e8742691408913acf36d8fbeb9653e994075b4f51",
+    "fbs-archive-pool-summary.json": "2fd8b4c9702c3f6d30ba32a1408749b49577a0ab5486e840a6582839df427ded",
+    "fbs-archive-pool-validation.csv": "d626382de0128196f7adf58393e1007f8c08843baad027f623115702f0a49df2",
+    "fbs-archive-pool-weeks.csv": "a1624421d92cbe840c8d70a491642dd829ab84a346fd523e96fe798ddea1cc9a",
+    "fbs-grid-ballots.json.gz": "35c5c198b9e03eba4c851e87a2d51af3d914b0dd6f6e94a4f422a30d061ddc6b",
+    "fbs-grid-historical-choices.csv": "f1282dd39ce87a8b328a498a2980aebf3905dc99300c976f97797bfdfda911fb",
+    "fbs-grid-leaders.csv": "81da2575d6208e18eeb2427f0b08124933dd71f7d6e4369f9fa9a58ee63e03e3",
+    "fbs-grid-registration.json": "4659e3ec8c80d34a5e5b37d1e4d5a0ac2a946c065dfc0bf1a852172a3b19daed",
+    "fbs-grid-summary.json": "69c1eee688d054c1ade75b7bd771770083b43a5eaa0165b33862796003c3edb5",
+    "fbs-grid-validation.csv.gz": "efb431f215a07a4e4b459a6e89694673721ae073007e2e95b1c8141d2e095a57",
+    "fbs-grid-weeks.csv": "3e55f3087c5fb6238e1a8aa9c9f8705044acda7077679e5a90e77385a37b81be",
+    "fbs-nfl-grid-parity.json": "c89274084df9e90fc7eefc027dd6310be1872309914551ca6f417b419216c301",
+    "fbs-points-decisions.jsonl.gz": "d8019f1baf27e062864a04fca3170b1f51826ee554eaf73bfb7ca4ad80d0b6a2",
+    "fbs-points-freezes.csv": "aa564ae33da5cd808017d8dfbf9a68ca3229abe243390718aa1a08c22bca16b5",
+    "fbs-points-historical-choices.csv": "7dfad9afb60bc3fa94d4c0ab7263ce1abc7bde1aae2cff8ebceb669ee37eb822",
+    "fbs-points-registration.json": "2a113694a47774de5fb7001d61cc4bf89497dd10f6b5e8608062b3218a5ffbe7",
+    "fbs-points-source-parity.json": "0fc3b58b59459103da6fecfa1968a106b572f3c56cd56abf0ff8c317de43ceb4",
+    "fbs-points-summary.json": "bb581e38364efe1c349fd746a7b7c296f29513cb79368f76d05f4d3038cec13b",
+    "fbs-points-validation.csv": "e1b72eb88f4d98b5883a0255ad6dc340f52c7b2068ad3721619fde3839b7676f",
+    "full-historical-choices.csv": "20340a28bfbee93a7b39b732cabac94751a11035cf2774c187c576dbdf310ac1",
+    "full-historical-inputs.json": "5be4e9a36ed99b35dd8aa7affe2cf6253ac49aa99cf1047ddcf3ffb2c422397b",
+    "full-historical-registration.json": "261bbd464cf9e95ec2b756ef0ffebdb87a90963ef586b26d50138673b11d49de",
+    "full-historical-source-parity.json": "23dd4c632d5ff0c9b5471eca99809d71f05ba670f15b96b72f5fbd3d65ee2a26",
+    "full-historical-summary.json": "63e4305135723eebd538e325ab44de5db7e0607ba2442e7f7b8c5b81e754340b",
+    "full-historical-validation.csv": "f2c63587dfb8ef8d86f9863d6cd97308233500733f5cd5467c62a04a79bfe149",
+    "independent-scalar-verification.json": "1fb2422431c175d7a2a699e645617d4d3fae1529c8a2f3512e14ae4237edb7eb",
+    "independent_regrade.py": "e729f5c5d8ba1d4c99d919e00fb4cbb34312f05c97e49b0122424ced2c47de29",
+    "nfl-week-grid-decisions.jsonl.gz": "8c57806e9a2b0cef4b34412a79ded9a63d8ef44ae7d405722d37ef2d41f20856",
+    "nfl-week-grid-leaders.csv": "a3005533b75110a6089933ecf6508d377b4fb9d0c80f4086437da660ffafdb5b",
+    "nfl-week-grid-registration.json": "ce4bcc9cd3cbe4b9849d1929aa3385645fca5bd176bc9ef2df97ccf0338fcc32",
+    "nfl-week-grid-settings.csv.gz": "a9fd3c1bd76b777c4f93049dce20ce7b2265602e22515167abd81bda8afc5ad6",
+    "nfl-week-grid-summary.json": "aca31c01aca6cd22145eb694088f528656a8dfa2d3270011806ad05d09312976",
+    "nfl-week-grid-validation.csv": "6ded584e05bf64cbb4cb3d72bdc08a0b6171e716041dba6e470ad2300e68a486",
+    "nfl-week-grid-weeks.csv": "bb833a614c9351da5a04ae83c8bc181ec6de853bf41d89165376c91eb86ddf31",
+    "post-freeze-donor-intake.json": "b0119e81416a7af58bfdf02e05d9f126c443a113f2009cdaf8e476b9f9abbda8",
+    "registry-reconciliation.json": "7f3ccae3f0b6a68f6ce0c0a58b256ef3a0d7ad74bf35a7a228e1f4b088becf17",
+    "scientific-verification.json": "baafaadb8b1c5fca4ffa3324b7be6eb40bc72c79c6c1a1cb75139918f5bd11d5",
+    "season-market-coverage.csv.gz": "977a622e130ff5b6b72afbddf0550f6a5879fbf17a4111c9e120f13f9ae39e15",
+    "target-ledger.csv.gz": "c1f3121f6aeb0325a5857859527f61e1307397107a7a88ee92887331c4715752",
+    "v166-routing-ballots.json.gz": "a64030cd019b65983e84a48e46db56fd74e4d03c46cb566a5bebd72d612af87e",
+    "v166-routing-freezes.csv": "05e87b773e150446317f107430ec1e7881ad11c48ccc44ece1b78737d141ecee",
+    "v166-routing-historical.csv": "cce14bb398b43251299689d11ef3337eb988fa7d4d2d82d8316704755675f247",
+    "v166-routing-registration.json": "c7cd036d34356034e3c54d1641bc217ce01d5b89a9010ad5cbbf0ea16f1a5308",
+    "v166-routing-summary.json": "9e78ffb3cb3d27af78d72c1271a60543d4af90d474ff70667f93b7b86b21cb8f",
+    "v166-routing-validation.csv": "c91e8d059aa85f68e27d25627a6d1001397184fa59d6654244c0a98136c071d2",
+    "v166_routing.py": "3a8dd75185fa45da452c7be464ca3eb43b7d73802806ffe92bb3ab4f671ffe3e"
+  },
+  "scientific_completed_utc": "2026-12-08T00:26:21.201000Z",
+  "scientific_return_sha256": "baafaadb8b1c5fca4ffa3324b7be6eb40bc72c79c6c1a1cb75139918f5bd11d5",
+  "source_science_process": "sports-edge-lab-nba-v15-80cfada5-regrade-r1",
+  "verified_owner_sha256": "80cfada589d0cdd7720362ecfe81e67e9a42a8a698835c7074a5d9d07f087722"
+}

@@ -1,0 +1,78 @@
+{
+  "final_categories": {
+    "donor_specific_design": 4,
+    "implementation_reference": 1,
+    "missing_required_inputs": 3,
+    "nba_method_evaluated": 53,
+    "nba_parent_procedure_evaluated": 2,
+    "nba_repricing_operation": 2,
+    "related_method_only": 1,
+    "target_source_audit": 13
+  },
+  "individually_resolved_total": 79,
+  "initial_registry_rows": 63,
+  "live_snapshot_before_individual_supplement": {
+    "counts": {
+      "awaiting_individual_NBA_review": 4,
+      "donor_specific_design": 4,
+      "implementation_reference": 1,
+      "missing_required_inputs": 2,
+      "nba_method_evaluated": 52,
+      "nba_parent_procedure_evaluated": 1,
+      "nba_repricing_operation": 2,
+      "related_method_only": 1,
+      "target_source_audit": 12
+    },
+    "git_blob_sha1": "f7925228a606048adc3094b21664c37361226a92",
+    "github_read_error": null,
+    "historical_repository_paths": 883,
+    "ledger_sha256": "2d0ba4b16bc37fd791c5226c712b65b14ae2ab65ff15737541fb97e900c62458",
+    "pinned_commit": "7c66c12a5317f8e5b6756f22c8515923c3f9d920",
+    "records": 79,
+    "reviewed_initial": 63,
+    "source": "GitHub main"
+  },
+  "next_runs": "The installed owner re-reads the shared transfer ledger, confirms every previously pinned row remains unchanged, and saves a per-entry transfer_donor_dispositions.csv. Later registrations beyond this 79-row snapshot keep their own inspection status.",
+  "partial": [
+    {
+      "available": "Fixed opposite-score-edge rule and separately validated NBA weekly logit.",
+      "missing": "Six new locally estimated historical panel arms with their source features.",
+      "row": 59
+    }
+  ],
+  "post_freeze_ledger_git_blob": "f7925228a606048adc3094b21664c37361226a92",
+  "release_offline_catalog": {
+    "counts": {
+      "donor_specific_design": 4,
+      "implementation_reference": 1,
+      "missing_required_inputs": 2,
+      "nba_method_evaluated": 50,
+      "nba_parent_procedure_evaluated": 1,
+      "nba_repricing_operation": 2,
+      "related_method_only": 1,
+      "target_source_audit": 12
+    },
+    "git_blob_sha1": "9aee422b7a594dea81eac8b13552aa3df8469127",
+    "github_read_error": null,
+    "historical_repository_paths": 883,
+    "ledger_sha256": "ff392aecfe26acea76f411e71d39fed8f44a0aea36c77311578d12ff86dafeaa",
+    "pinned_commit": "7c66c12a5317f8e5b6756f22c8515923c3f9d920",
+    "records": 73,
+    "reviewed_initial": 63,
+    "source": "reviewed release ledger"
+  },
+  "remaining_gaps": [
+    {
+      "input": "A pre-cutoff NBA lineup event with its fitted target response.",
+      "row": 11
+    },
+    {
+      "input": "Clock-qualified football EPA and an identified NBA possession-level receiver for that football donor.",
+      "row": 40
+    },
+    {
+      "input": "Jointly dated DraftKings spreads, three named frozen score residuals and the preseason FBS membership strata on the historical and held rows.",
+      "row": 79
+    }
+  ]
+}
