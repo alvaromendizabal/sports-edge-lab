@@ -119,7 +119,20 @@ def build(args):
     for b in rows(evidence/'prior-bindings.csv.gz'):
         if b['game_id'] in fixtures:binding[b['event_ticker']].add(b['game_id'])
     hist={}
-    for r in rows(evidence/'provider-observations.csv.gz'):
+    recovered_provider = {}
+    if getattr(args,'recovered_provider',None):
+        for r in rows(args.recovered_provider):
+            gid = r['game_id']
+            marker = (gid,r['market'])
+            if marker in recovered_provider or gid not in fixtures or r['market'] not in MARKETS:
+                raise ValueError('Duplicate or invalid recovered historical market')
+            if stamp(r['cutoff_utc']) != stamp(fixtures[gid]['cutoff_utc']) or stamp(r['provider_snapshot_utc'])>stamp(r['cutoff_utc']):
+                raise ValueError('Recovered provider snapshot falls beyond the owner cutoff')
+            if r['provider_quote_utc'] and stamp(r['provider_quote_utc'])>stamp(r['provider_snapshot_utc']):
+                raise ValueError('Recovered price is later than its source snapshot')
+            recovered_provider[marker] = r
+    prior_provider = rows(evidence/'provider-observations.csv.gz')
+    for r in prior_provider+[r for r in recovered_provider.values() if r['provider_quote_utc']]:
         gid=r['game_id']
         if gid not in fixtures:continue
         if r['ticker']:binding[event_id(r['ticker'])].add(gid)
@@ -199,6 +212,7 @@ def build(args):
             e['candidate_game_ids']=joined(nearer | set(filter(None,e['candidate_game_ids'].split(' | '))))
             e['join_basis']='same named teams on a nearby date; reschedule identity unverified'
     milestone_file = getattr(args,'milestones',None)
+    verified_milestones = []
     if milestone_file:
         by_ticker = {event['event_ticker']:event for event in events}
         reviewed = set()
@@ -223,6 +237,7 @@ def build(args):
                 event['game_id'] = gid
                 event['join_basis'] = 'native milestone and official fixture share both registered teams and exact start'
                 event['candidate_game_ids'] = gid
+                verified_milestones.append(record)
     assert len(events)==len({e['event_ticker'] for e in events})
     evidence_rows=defaultdict(list)
     for e in events:
@@ -321,6 +336,27 @@ def build(args):
     write(out/'unmatched-events.csv',(e for e in events if not e['game_id']),event_fields)
     write(out/'open-events.csv',(e for e in events if e['open_in_scan']=='1'),event_fields)
     write(out/'market-evidence.csv',market_rows,list(market_rows[0]))
+    if verified_milestones:
+        market_by_id = {(row['game_id'],row['market']):row for row in market_rows}
+        recovery = []
+        for milestone in verified_milestones:
+            detail = market_by_id[milestone['official_game_id'],milestone['market']]
+            combined = {key:milestone[key] for key in ('league','market','event_ticker','milestone_id',
+                        'milestone_title','native_game_status','official_game_id','official_tip_utc')}
+            combined.update({key:detail[key] for key in ('exact_cutoff_utc','exact_evidence','exact_quote_utc',
+                            'selected_native_ticker','provider_event_id','provider_snapshot_utc','provider_quote_utc',
+                            'provider_ticker','provider_yes_label','provider_no_label','provider_yes_gross',
+                            'provider_no_gross','provider_source_sha256','missing_input')})
+            found = recovered_provider.get((milestone['official_game_id'],milestone['market']),{})
+            for field in ('evidence','reason','observed_pairs','native_identity_class','team_win_contracts',
+                          'provider_contract_id','requested_markets','provider_received_utc','source_sha256'):
+                combined['recovered_'+field] = found.get(field,'')
+            combined['native_identity_proven_by'] = milestone['basis']
+            combined['milestone_source_utc'] = milestone['observed_utc']
+            combined['milestone_source_sha256'] = milestone['source_sha256']
+            recovery.append(combined)
+        write(out/'milestone-market-evidence.csv',recovery,list(recovery[0]))
+
     months=defaultdict(list)
     for r in official:months[r['league'],r['date_pacific'][:7]].append(r)
     for (league,month),rs in months.items():
@@ -341,6 +377,7 @@ if __name__=='__main__':
     for flag in ('men-fixtures','women-fixtures','catalog','evidence','out'):p.add_argument('--'+flag,required=True,type=Path)
     p.add_argument('--men-week',type=Path,help='Optional newer issued men’s Kalshi week CSV')
     p.add_argument('--women-week',type=Path,help='Optional newer issued women’s Kalshi week CSV')
+    p.add_argument('--recovered-provider',type=Path,help='Additional historical provider observations or documented menu gaps')
     p.add_argument('--milestones',type=Path,help='Dated output of reconcile_milestones.py')
     p.add_argument('--official',type=Path,help='Optional dated official eight-day refresh CSV')
     p.add_argument('--season',default='2026-27')

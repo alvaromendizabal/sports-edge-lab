@@ -1,6 +1,6 @@
 # NCAA Division I basketball · December 8, 2026
 
-**Full season and Kalshi listings.** The season directory contains all 11,874 announced Division I fixtures and all 9,930 event listings returned by the six full-game series for 2026–27. The 8:26–8:28 a.m. Pacific scan and the 8:44 native milestone check linked 9,891 listings to 3,523 official games. The directory retains 39 unassigned records with the source of each identity check. All 338 open listings map to 206 official games. Four women’s games on the morning forecast board were in progress at the 8:28 official schedule check. [Download every official fixture as a plain CSV](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Browse by month, market, open event or unmatched listing](2026-12-08/season-directory/README.md)
+**Full season and Kalshi listings.** The season directory contains all 11,874 announced Division I fixtures and all 9,930 event listings returned by the six full-game series for 2026–27. The 8:26–8:28 a.m. Pacific scan and the 8:44 native milestone check linked 9,891 listings to 3,523 official games. The directory retains 39 unassigned records with the source of each identity check. Cached full-alternate provider menus supplied seven additional earlier price observations across three recovered men’s fixtures. The original forecast register yielded zero as-issued grades on those games. All 338 open listings map to 206 official games. Four women’s games on the morning forecast board were in progress at the 8:28 official schedule check. [Download every official fixture as a plain CSV](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Browse by month, market, open event or unmatched listing](2026-12-08/season-directory/README.md) · [Historical price and validation gaps for the nine recovered listings](2026-12-08/season-directory/milestone-market-evidence.csv)
 
 The 8:44:09 a.m. Pacific edition covers **344 men’s games and 294 women’s games** through December 15. The Odds API’s Kalshi observations supplied 114 fresh pregame decisions. The ledger retains another 119 earlier pregame prices and six original prices on games already underway. All 638 fixtures have a winner score projection. Twelve have an unverified tip time. [Quote receipt, issue history and missing inputs](2026-12-08/quotes-0844/README.md)
 
@@ -28,7 +28,7 @@ Only decisions with both an original pregame model issue and a Kalshi control on
 
 ## 2026–27 validation on identical contracts
 
-The table gives the leading model result observed on each complete matched population through the December 8 receiving tests of NFL register entries 166–167 and NBA entry 168. These policies were compared using current-season outcomes. The December 8 morning return retained all 4,720 matched native game–market–evidence rows. A fixture can appear in multiple markets or evidence classes.
+The table gives the leading model result observed in each complete matched population through the December 8 audit of external register entry 183. These policies were compared using current-season outcomes. The December 8 morning return retained all 4,720 matched native game–market–evidence rows. A fixture can appear in multiple markets or evidence classes.
 
 | Division | Market | Model correct / graded | Kalshi correct / graded | Model accuracy | Finals outside matched set | More correct for 70% |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -38,7 +38,7 @@ The table gives the leading model result observed on each complete matched popul
 | Men | Total, certified | 108/189 | 99/189 | 57.1% | 1,825 | 25 |
 | Men | Total, best observed | 688/1,206 | 680/1,206 | 57.0% | 808 | 157 |
 | Women | Winner, verified | 160/196 | 156/196 | 81.6% | 1,767 | 0 |
-| Women | Spread, certified | 61/102 | 55/102 | 59.8% | 1,861 | 11 |
+| Women | Spread, certified | 62/102 | 55/102 | 60.8% | 1,861 | 10 |
 | Women | Spread, best observed | 251/374 | 248/374 | 67.1% | 1,589 | 11 |
 | Women | Total, certified | 44/71 | 40/71 | 62.0% | 1,892 | 6 |
 | Women | Total, best observed | 259/377 | 254/377 | 68.7% | 1,586 | 5 |
@@ -51,7 +51,13 @@ The December 8 receiving tests added 140 policy scorecards across 9,054 matched 
 
 The NBA weekly selector contributed 16 scorecards. On the broader exact-T−15 spread sample it scored 667/1,189 for men and 236/374 for women, against Kalshi’s 671/1,189 and 248/374. It also trailed on both divisions’ broader totals. All previous leading counts and ties stand through register entry 168. [Updated leaders and coverage across all 16 populations](../research/2026-12-08-nba-weekly-selector/matched-leaders.csv) · [NBA selector results and weekly decisions](../research/2026-12-08-nba-weekly-selector/README.md)
 
-The later register audit through entry 176 reproduced 172 existing scorecards. It recorded 78 additional mixed-clock comparisons and three historical-clock sensitivity checks separately from the 15,716 primary comparisons. All primary leaders held. [Register 176 audit and scorecards](../research/2026-12-08-fbs-intake-176/README.md)
+The later register audit through entry 176 reproduced 172 existing scorecards. It recorded 78 additional mixed-clock comparisons and three historical-clock sensitivity checks separately from the 15,716 primary comparisons. All primary leaders held through entry 176. [Register 176 audit and scorecards](../research/2026-12-08-fbs-intake-176/README.md)
+
+The subsequent family committee and pooled historical portfolio contributed 96 complete scorecards over 54,324 decisions. The audit through register entry 183 added 108 comparisons of the native-bracket and tail policies, including controls. The total is 15,920 complete scorecard records, including repeated controls. The policy that required a native alternate-line bracket raised the women’s certified spread leader from 61/102 to 62/102, against 55/102 for Kalshi. Ten additional correct decisions on those 102 games would reach 70%. [Registration, complete comparisons and coverage through entry 183](../research/2026-12-08-family-committee-183/README.md) · [Updated leaders for all 16 matched populations](../research/2026-12-08-family-committee-183/matched-leaders.csv)
+
+## Shared owner release
+
+The December 8 executable passed all seven SageMaker qualification cases, producing twelve division-level returns. Its uploaded bytes, archive members and shared release pointers were verified. The main run is ready for the owner to launch. [SHA-256 and qualification record](2026-12-08/shared-owner-qualification.md)
 
 ## What the archive established
 
