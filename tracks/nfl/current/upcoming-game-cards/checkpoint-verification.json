@@ -3,6 +3,15 @@
   "part_bytes": 37929316,
   "part_sha256": "31379780d005129303878a457c54d51a8f4e542d4436b7d3814205e505bba78e",
   "run_id": "20261208T224707Z-e0fab89e2b",
+  "run_progress": {
+    "completed_in_stage": 22,
+    "completed_stages": 6,
+    "completed_steps": 51,
+    "stage": "Publish",
+    "stage_steps": null,
+    "stage_total": 7,
+    "total_steps": 52
+  },
   "source_ledger_sha256": "f782528974e508c9f704754c669a8709d6b46cd929101ec4789303f8e86c3206",
   "status": "VERIFIED_PARTIAL_RESUMABLE",
   "verified_members": 10122

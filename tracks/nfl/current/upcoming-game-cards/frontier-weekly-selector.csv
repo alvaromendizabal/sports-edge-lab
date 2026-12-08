@@ -1,0 +1,29 @@
+design,horizon,lane,market,correct,graded,control_correct,direct
+native,T-5d,observed,spread,92,181,81,135
+native,T-5d,exact,spread,0,0,0,0
+native,T-5d,observed,total,93,181,95,135
+native,T-5d,exact,total,0,0,0,0
+native,T-5d,observed,winner,0,0,0,0
+native,T-5d,exact,winner,0,0,0,0
+native,T-1d,observed,spread,85,183,97,118
+native,T-1d,exact,spread,0,0,0,0
+native,T-1d,observed,total,108,183,89,129
+native,T-1d,exact,total,0,0,0,0
+native,T-1h,observed,spread,109,191,110,76
+native,T-1h,exact,spread,38,59,39,16
+native,T-1h,observed,total,111,191,110,71
+native,T-1h,exact,total,47,74,44,16
+native,T-1h,observed,winner,1,1,1,0
+native,T-1h,exact,winner,0,0,0,0
+two-team YES,T-5d,observed,winner,121,183,121,91
+two-team YES,T-5d,exact,winner,0,0,0,0
+two-team YES,T-1d,observed,winner,118,183,122,73
+two-team YES,T-1d,exact,winner,0,0,0,0
+two-team YES,T-1h,observed,winner,120,183,121,135
+two-team YES,T-1h,exact,winner,0,0,0,0
+native,T-15m,observed,spread,104,193,100,92
+native,T-15m,exact,spread,103,192,99,92
+native,T-15m,observed,total,107,193,101,121
+native,T-15m,exact,total,107,192,101,121
+native,T-15m,observed,winner,137,192,130,144
+native,T-15m,exact,winner,136,191,129,143

@@ -8,7 +8,9 @@ T-15m,exact,total,192,101,12056,3600,5,8
 T-5d,observed,spread,181,81,2927,179,5,2
 T-5d,observed,total,181,95,3565,239,5,1
 T-1d,observed,spread,183,97,2927,577,5,8
-T-1d,observed,total,183,89,3565,659,5,6
+T-1d,observed,total,183,89,3565,659,5,13
 T-1h,observed,winner,1,1,2343,2,2,2328
-T-1h,observed,spread,183,98,2927,546,5,8
-T-1h,observed,total,183,105,3565,439,5,2
+T-1h,observed,spread,191,110,2927,748,5,5
+T-1h,exact,spread,59,39,2927,84,5,148
+T-1h,observed,total,191,110,3565,1046,5,1
+T-1h,exact,total,74,44,3565,332,5,3

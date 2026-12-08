@@ -13,11 +13,11 @@ T-5d,observed,total,94,181,95,135
 T-5d,exact,total,0,0,0,0
 T-1d,observed,spread,85,183,97,118
 T-1d,exact,spread,0,0,0,0
-T-1d,observed,total,111,183,89,127
+T-1d,observed,total,108,183,89,129
 T-1d,exact,total,0,0,0,0
 T-1h,observed,winner,1,1,1,0
 T-1h,exact,winner,0,0,0,0
-T-1h,observed,spread,93,183,98,104
-T-1h,exact,spread,0,0,0,0
-T-1h,observed,total,110,183,105,90
-T-1h,exact,total,0,0,0,0
+T-1h,observed,spread,110,191,110,56
+T-1h,exact,spread,39,59,39,0
+T-1h,observed,total,111,191,110,71
+T-1h,exact,total,47,74,44,16

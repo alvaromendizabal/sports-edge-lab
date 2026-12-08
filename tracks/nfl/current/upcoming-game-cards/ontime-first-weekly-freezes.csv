@@ -1,0 +1,157 @@
+horizon,market,week,freeze_utc,earlier_settled,last_training_settlement_utc,candidate,graded_held,status
+T-5d,winner,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,2,2026-09-13T00:10:36Z,2,2026-09-11T03:30:54.380751Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,3,2026-09-20T00:10:36Z,17,2026-09-18T03:34:55.133992Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:29.072400Z,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,5,2026-10-04T00:10:36Z,49,2026-10-02T03:49:24.854029Z,Team residual / 84d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,6,2026-10-11T00:10:36Z,65,2026-10-09T03:24:39.483978Z,Team residual / 84d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,7,2026-10-18T00:10:36Z,79,2026-10-16T03:39:17.969269Z,Team residual / 84d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,8,2026-10-25T00:10:36Z,93,2026-10-23T03:28:49.428859Z,Team residual / 84d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,9,2026-11-01T01:10:36Z,107,2026-10-30T03:33:24.269021Z,Team residual / 84d / 2 / 2,15,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,10,2026-11-08T01:10:36Z,121,2026-11-06T04:13:17.751720Z,F / original / sport 0.5 / YES 0.4,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,11,2026-11-15T01:10:36Z,136,2026-11-13T04:25:30.802824Z,Xbeta / original / sport 0.25 / YES 0.4,13,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,12,2026-11-21T00:55:36Z,150,2026-11-20T04:13:24.731602Z,Team residual / 84d / 2 / 2,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,winner,13,2026-11-29T01:10:36Z,167,2026-11-27T22:59:21.759761Z,Team residual / 84d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,2,2026-09-13T00:10:36Z,2,2026-09-11T03:37:33.783252Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,3,2026-09-20T00:10:36Z,17,2026-09-18T03:33:24.565601Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:28.332144Z,R / original / sport 0.75 / YES 0.45,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,5,2026-10-04T00:10:36Z,49,2026-10-02T03:52:04.254708Z,R / original / sport 0.25 / YES 0.5,15,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,6,2026-10-11T00:10:36Z,65,2026-10-09T03:25:28.704389Z,F / original / sport 0.75 / YES 0.55,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,7,2026-10-18T00:10:36Z,80,2026-10-16T03:37:21.878730Z,R / original / sport 0.25 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,8,2026-10-25T00:10:36Z,94,2026-10-23T03:29:23.711304Z,F / original / sport 0.5 / YES 0.55,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,9,2026-11-01T01:10:36Z,108,2026-10-30T03:47:18.664259Z,R / original / sport 0.25 / YES 0.5,15,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,10,2026-11-08T01:10:36Z,122,2026-11-06T04:11:47.067884Z,R / original / sport 0.25 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,11,2026-11-15T01:10:36Z,137,2026-11-13T04:23:19.723750Z,R / original / sport 0.25 / YES 0.5,13,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,12,2026-11-21T00:55:36Z,151,2026-11-20T04:11:29.162739Z,R / original / sport 0.25 / YES 0.5,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,spread,13,2026-11-29T01:10:36Z,168,2026-11-27T23:05:20.956010Z,Earlier-settled weekly team residual selector,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,2,2026-09-13T00:10:36Z,2,2026-09-11T03:49:23.891760Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,3,2026-09-20T00:10:36Z,17,2026-09-18T02:57:44.573640Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,4,2026-09-27T00:10:36Z,33,2026-09-25T03:14:38.140455Z,F / inverted / sport 1 / YES 0.55,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,5,2026-10-04T00:10:36Z,49,2026-10-02T03:15:43.994668Z,F / inverted / sport 1 / YES 0.55,15,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,6,2026-10-11T00:10:36Z,65,2026-10-09T03:25:28.769974Z,F / inverted / sport 0.25 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,7,2026-10-18T00:10:36Z,80,2026-10-16T03:37:21.918760Z,F / inverted / sport 1 / YES 0.55,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,8,2026-10-25T00:10:36Z,94,2026-10-23T03:22:38.492274Z,F / inverted / sport 0.75 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,9,2026-11-01T01:10:36Z,108,2026-10-30T03:40:23.587397Z,F / inverted / sport 1 / YES 0.45,15,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,10,2026-11-08T01:10:36Z,122,2026-11-06T04:11:37.061384Z,F / inverted / sport 0.75 / YES 0.55,14,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,11,2026-11-15T01:10:36Z,137,2026-11-13T04:23:24.663650Z,F / inverted / sport 1 / YES 0.5,13,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,12,2026-11-21T00:55:36Z,151,2026-11-20T04:11:24.124211Z,F / inverted / sport 1 / YES 0.5,16,Final-week outcome reversal leaves every settled fold unchanged
+T-5d,total,13,2026-11-29T01:10:36Z,168,2026-11-27T23:05:21.101383Z,F / inverted / sport 1 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Team residual / 0d / 2 / 1,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,F / original / sport 0.75 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Team residual / 28d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Team residual / 28d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Team residual / 0d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Team residual / 28d / 2 / 1,15,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Team residual / 28d / 2 / 1,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Team residual / 0d / 2 / 2,13,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Team residual / 0d / 2 / 2,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Team residual / 0d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.563391Z,Team residual / 0d / 24 / 1,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.718595Z,F / original / sport 0.5 / YES 0.5,15,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Xbeta / original / sport 0.5 / YES 0.55 / max price confidence 0.55 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Xbeta / original / sport 0.5 / YES 0.55 / max price confidence 0.55 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Xbeta / original / sport 0.5 / YES 0.55 / max price confidence 0.55 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Xbeta / original / sport 0.5 / YES 0.55 / max price confidence 0.55 / prior logistic,15,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / fixed,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,N202 / original / sport 1 / YES 0.5,13,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.206859Z,N202 / original / sport 0.5 / YES 0.45,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.920425Z,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / fixed,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.511999Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,F / inverted / sport 0.5 / YES 0.5,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:07:37.128280Z,F / inverted / sport 0.5 / YES 0.5,15,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,N202 / inverted / sport 0.75 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,N202 / inverted / sport 0.75 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.053475Z,F / inverted / sport 0.5 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,F / inverted / sport 0.5 / YES 0.5,15,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.65 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.65 / prior logistic,13,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.351007Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.65 / prior logistic,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1d,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.055134Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.7 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Team residual / 0d / 2 / 1,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,F / original / sport 0.75 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Team residual / 28d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Team residual / 28d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Team residual / 0d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Team residual / 28d / 2 / 1,15,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Team residual / 28d / 2 / 1,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Team residual / 0d / 2 / 2,13,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Team residual / 0d / 2 / 2,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Team residual / 0d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.563391Z,Team residual / 0d / 24 / 1,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Xraw / original / sport 0.75 / YES 0.6 / max price confidence 0.525 / alternate half,15,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Xraw / original / sport 0.75 / YES 0.6 / max price confidence 0.525 / fixed,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Xraw / original / sport 0.75 / YES 0.6 / max price confidence 0.525 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Xraw / original / sport 0.75 / YES 0.6 / max price confidence 0.525 / alternate half,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.525 / alternate half,15,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.525 / alternate half,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.525 / alternate half,13,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.525 / alternate half,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.981383Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.525 / alternate half,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,N202 / inverted / sport 0.5 / YES 0.5 / max price confidence 0.515 / fixed,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:36:47.133220Z,N202 / inverted / sport 0.5 / YES 0.5 / max price confidence 0.515 / fixed,15,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.7 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.064825Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.65 / prior logistic,15,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,13,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.304957Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,16,Final-week outcome reversal leaves every settled fold unchanged
+T-1h,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.077698Z,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Team residual / 0d / 2 / 1,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,F / original / sport 0.75 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Team residual / 28d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Team residual / 28d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Team residual / 0d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Team residual / 28d / 2 / 1,15,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Team residual / 28d / 2 / 1,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Team residual / 0d / 2 / 2,13,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Team residual / 0d / 2 / 2,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Team residual / 0d / 2 / 2,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.524466Z,Xbeta / original / sport 0.75 / YES 0.6 / max price confidence 0.525 / alternate half,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Xbeta / original / sport 0.75 / YES 0.6 / max price confidence 0.525 / alternate half,15,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.515 / alternate half,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.801850Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.515 / alternate half,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.515 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.515 / prior logistic,15,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.515 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.725664Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.515 / prior logistic,13,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.515 / prior logistic,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.981383Z,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.515 / prior logistic,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.479758Z,N202 / inverted / sport 1 / YES 0.55 / max price confidence 0.505 / alternate half,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:36:47.148988Z,F / inverted / sport 0.25 / YES 0.5,15,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:27:28.654060Z,N202 / inverted / sport 0.75 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,F / inverted / sport 0.25 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.064825Z,F / inverted / sport 0.75 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,N202 / inverted / sport 0.75 / YES 0.45,15,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,N202 / inverted / sport 0.75 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,N202 / inverted / sport 0.75 / YES 0.45,13,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.304957Z,N202 / inverted / sport 0.75 / YES 0.45,16,Final-week outcome reversal leaves every settled fold unchanged
+T-15m,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.077698Z,N202 / inverted / sport 1 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged

@@ -1,0 +1,117 @@
+horizon,market,candidate,correct,graded,control_correct,direct,later_priced,timely_priced,exact_nominal_prices,independent_graded,role
+T-5d,winner,F,122,192,130,192,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,winner,R,122,192,130,192,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,winner,O,127,192,130,192,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,winner,N202,124,192,130,15,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,winner,N231issued,122,192,130,0,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,winner,N231sealed,122,192,130,0,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,winner,Xraw,126,192,130,15,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,winner,Xbeta,126,192,130,15,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,winner,score trio,125,192,130,192,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,winner,all available median,124,192,130,192,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,spread,F,89,193,89,193,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,spread,R,90,193,89,193,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,spread,O,94,193,89,193,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,spread,N202,86,193,89,15,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,spread,N231issued,89,193,89,0,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,spread,N231sealed,89,193,89,0,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,spread,Xraw,90,193,89,15,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,spread,Xbeta,90,193,89,15,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,spread,score trio,90,193,89,193,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,spread,all available median,90,193,89,193,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,total,F,88,193,99,193,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,total,R,95,193,99,193,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,total,O,96,193,99,193,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,total,N202,88,193,99,15,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,total,N231issued,88,193,99,0,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,total,N231sealed,88,193,99,0,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,total,score trio,94,193,99,193,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,total,all available median,94,193,99,193,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-5d,total,N202 inverted,87,193,99,15,192,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,winner,F,119,192,130,192,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,winner,R,123,192,130,192,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,winner,O,122,192,130,192,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,winner,N202,121,192,130,180,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,winner,N231issued,121,192,130,13,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,winner,N231sealed,119,192,130,0,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,winner,Xraw,122,192,130,180,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,winner,Xbeta,125,192,130,180,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,winner,score trio,124,192,130,192,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,winner,all available median,123,192,130,192,192,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,spread,F,90,193,101,193,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,spread,R,82,193,101,193,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,spread,O,91,193,101,193,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,spread,N202,96,193,101,181,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,spread,N231issued,91,193,101,13,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,spread,N231sealed,90,193,101,0,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,spread,Xraw,92,193,101,181,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,spread,Xbeta,90,193,101,181,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,spread,score trio,85,193,101,193,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,spread,all available median,85,193,101,193,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,total,F,77,193,92,193,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,total,R,95,193,92,193,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,total,O,95,193,92,193,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,total,N202,83,193,92,181,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,total,N231issued,77,193,92,13,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,total,N231sealed,77,193,92,0,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,total,score trio,93,193,92,193,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,total,all available median,91,193,92,193,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1d,total,N202 inverted,106,193,92,181,193,0,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,winner,F,119,192,130,192,191,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,winner,R,123,192,130,192,191,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,winner,O,122,192,130,192,191,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,winner,N202,121,192,130,184,191,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,winner,N231issued,121,192,130,13,191,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,winner,N231sealed,119,192,130,0,191,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,winner,Xraw,122,192,130,181,191,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,winner,Xbeta,125,192,130,181,191,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,winner,score trio,124,192,130,192,191,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,winner,all available median,123,192,130,192,191,1,0,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,spread,F,110,193,110,193,126,67,59,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,spread,R,94,193,110,193,126,67,59,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,spread,O,98,193,110,193,126,67,59,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,spread,N202,106,193,110,185,126,67,59,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,spread,N231issued,108,193,110,13,126,67,59,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,spread,N231sealed,110,193,110,0,126,67,59,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,spread,Xraw,99,193,110,182,126,67,59,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,spread,Xbeta,100,193,110,182,126,67,59,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,spread,score trio,95,193,110,193,126,67,59,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,spread,all available median,99,193,110,193,126,67,59,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,total,F,92,193,109,193,112,81,74,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,total,R,101,193,109,193,112,81,74,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,total,O,105,193,109,193,112,81,74,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,total,N202,96,193,109,185,112,81,74,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,total,N231issued,92,193,109,13,112,81,74,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,total,N231sealed,92,193,109,0,112,81,74,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,total,score trio,100,193,109,193,112,81,74,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,total,all available median,94,193,109,193,112,81,74,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-1h,total,N202 inverted,95,193,109,185,112,81,74,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,winner,F,119,192,130,192,0,192,191,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,winner,R,123,192,130,192,0,192,191,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,winner,O,122,192,130,192,0,192,191,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,winner,N202,120,192,130,192,0,192,191,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,winner,N231issued,121,192,130,13,0,192,191,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,winner,N231sealed,119,192,130,0,0,192,191,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,winner,Xraw,122,192,130,181,0,192,191,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,winner,Xbeta,125,192,130,181,0,192,191,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,winner,score trio,124,192,130,192,0,192,191,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,winner,all available median,122,192,130,192,0,192,191,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,spread,F,87,193,100,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,spread,R,80,193,100,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,spread,O,94,193,100,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,spread,N202,102,193,100,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,spread,N231issued,85,193,100,13,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,spread,N231sealed,87,193,100,0,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,spread,Xraw,85,193,100,182,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,spread,Xbeta,84,193,100,182,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,spread,score trio,85,193,100,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,spread,all available median,86,193,100,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,total,F,80,193,101,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,total,R,97,193,101,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,total,O,93,193,101,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,total,N202,84,193,101,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,total,N231issued,81,193,101,13,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,total,N231sealed,80,193,101,0,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,total,score trio,94,193,101,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,total,all available median,91,193,101,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock
+T-15m,total,N202 inverted,109,193,101,193,0,193,192,0,Sports inputs frozen by nominal deadline; contract and market comparison use actual observed strike and price clock

@@ -56,15 +56,15 @@ T-1h,REG,winner,certified menu,0,0
 T-1h,REG,winner,native settlement confirmed,1,1
 T-1h,REG,winner,official-score derived,0,0
 T-1h,PRE,winner,all observed; separate preseason price benchmark,0,0
-T-1h,REG,spread,all observed,183,98
-T-1h,REG,spread,exact snapshot,0,0
+T-1h,REG,spread,all observed,191,110
+T-1h,REG,spread,exact snapshot,59,39
 T-1h,REG,spread,certified menu,0,0
-T-1h,REG,spread,native settlement confirmed,183,98
+T-1h,REG,spread,native settlement confirmed,191,110
 T-1h,REG,spread,official-score derived,0,0
 T-1h,PRE,spread,all observed; separate preseason price benchmark,0,0
-T-1h,REG,total,all observed,183,105
-T-1h,REG,total,exact snapshot,0,0
+T-1h,REG,total,all observed,191,110
+T-1h,REG,total,exact snapshot,74,44
 T-1h,REG,total,certified menu,0,0
-T-1h,REG,total,native settlement confirmed,183,105
+T-1h,REG,total,native settlement confirmed,191,110
 T-1h,REG,total,official-score derived,0,0
 T-1h,PRE,total,all observed; separate preseason price benchmark,0,0

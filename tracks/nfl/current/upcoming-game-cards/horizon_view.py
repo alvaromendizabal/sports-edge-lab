@@ -1,5 +1,5 @@
 """Render verified cutoff evidence and the forecast calendar from self-contained CSVs."""
-import csv,datetime as dt,json,re
+import csv,datetime as dt,json,re,gzip
 from collections import Counter,defaultdict
 from pathlib import Path
 from html import escape
@@ -15,7 +15,7 @@ def de(v):return escape(str(v if v is not None else ''),quote=True)
 def stamp(s):return s.isoformat().replace('+00:00','Z')
 def rfile(path):
  if not path.is_file():return []
- with path.open(newline='') as f:return list(csv.DictReader(f))
+ with (gzip.open(path,'rt',newline='') if path.suffix=='.gz' else path.open(newline='')) as f:return list(csv.DictReader(f))
 def write(path,rows):
  with path.open('w',newline='') as f:
   w=csv.DictWriter(f,rows[0],lineterminator='\n');w.writeheader();w.writerows(rows)
@@ -36,7 +36,23 @@ def milestone_calendar(data,fixtures,asof):
    result.append(dict(game_id=r['game_id'],week=r['week'],away=r['away'],home=r['home'],kickoff_utc=stamp(kickoff) if kickoff else '',horizon=h,target_utc=stamp(target) if target else '',as_of_utc=asof,cutoff_reached=bool(target and now>=target)))
  assert len(result)==79*4
  write(data/'cutoff-calendar.csv',result);return result
-def read_optional(data,name):return rfile(data/name)
+def read_optional(data,name):
+ original=rfile(data/name)
+ mapping={'cutoffs-top-five.csv':('frontier-top-five.csv',('horizon','lane','market','rank')),'cutoffs-game-picks.csv':('frontier-game-picks.csv.gz',('horizon','lane','market','rank','game_id')),'cutoffs-future.csv':('frontier-future.csv',('horizon','lane','market','rank','game_id')),'cutoffs-weekly.csv':('frontier-weekly.csv',('horizon','lane','market','rank','week')),'cutoffs-weekly-freezes.csv':('frontier-weekly-freezes.csv',('horizon','market','week')),'cutoffs-weekly-selector.csv':('frontier-weekly-selector.csv',('horizon','lane','market')),'team-yes-top-five.csv':('frontier-team-yes-top-five.csv',('horizon','lane','market','rank')),'team-yes-game-picks.csv':('frontier-team-yes-game-picks.csv.gz',('horizon','lane','market','rank','game_id')),'team-yes-future.csv':('frontier-team-yes-future.csv',('horizon','lane','market','rank','game_id'))}
+ if name not in mapping:return original
+ replacement,fields=mapping[name]
+ if not (data/replacement).exists():return original
+ updated={tuple(r.get(k,'') for k in fields):r for r in original}
+ for row in rfile(data/replacement):
+  if row.get('roster','combined')!='combined' or row.get('design') not in ('native' if name.startswith('cutoffs') else 'two-team YES',None):continue
+  key=tuple(row.get(k,'') for k in fields);old=updated.get(key,{})
+  compatible=(not old.get('ticker') or not row.get('ticker') or old['ticker']==row['ticker'])
+  row={**(old if compatible else {}),**row}
+  if name.startswith('team-yes') and row.get('yes_label'):
+   for side,call in [('control_side','shorter_payout_team'),('settled_native_side','result_winner')]:
+    if row.get(side) in ('YES','NO'):row[call]=row[row[side].lower()+'_label']
+  updated[key]=row
+ return list(updated.values())
 def truth(v):return str(v).lower() in ('1','true','yes','correct')
 def n(v):return int(v or 0)
 def get(r,*keys):
@@ -155,7 +171,7 @@ def draw(data,web,fixtures,champs,asof):
   dates.extend(r['issue_utc'] for r in read_optional(data,filename) if r.get('issue_utc'))
  asof=max(dates,key=utc)
  cal=milestone_calendar(data,fixtures,asof);old=compact_rank(data)
- ranks=read_optional(data,'cutoffs-top-five.csv')+read_optional(data,'t15-certified-top-five.csv')
+ ranks=list({(r['horizon'],r['lane'],r['market'],r['rank']):r for r in (read_optional(data,'t15-certified-top-five.csv')+read_optional(data,'cutoffs-top-five.csv'))}.values())
  by_h=defaultdict(list)
  for r in ranks:
   h=hz(r['horizon']);by_h[h].append(r)
@@ -164,7 +180,7 @@ def draw(data,web,fixtures,champs,asof):
  future=read_optional(data,'cutoffs-future.csv')
  delayed=defaultdict(list)
  for r in future:delayed[hz(r['horizon']),r['game_id']].append(r)
- files=['t15-certified-top-five.csv','t15-certified-ranking-census.csv','t15-certified-game-picks.csv.gz','cutoffs-source-per-pick.csv.gz','team-yes-source-per-pick.csv.gz','cutoffs-scores.csv.gz','team-yes-scores.csv.gz','team-yes-weekly-selector.csv','team-yes-weekly-freezes.csv','cutoffs-weekly-selector.csv','cutoffs-feature-coverage.csv','cutoffs-grade-census.csv','team-yes.csv','team-yes-top-five.csv','team-yes-game-picks.csv','team-yes-future.csv','cutoffs-fit-folds.csv','cutoffs-weekly-freezes.csv','cutoffs-raw-coverage.csv','cutoffs-quote-distances.csv','cutoffs-ranking-census.csv','cutoffs-matched-horizons.csv','cutoff-calendar.csv','cutoffs-top-five.csv','cutoffs-game-picks.csv','cutoffs-coverage.csv','cutoffs-future.csv','cutoffs-weekly.csv']
+ files=['frontier-top-five.csv','frontier-future.csv','frontier-weekly-selector.csv','frontier-game-picks.csv.gz','sports-all-games.csv','ontime-first-census.csv','nearest-census.csv','t15-certified-top-five.csv','t15-certified-ranking-census.csv','t15-certified-game-picks.csv.gz','cutoffs-source-per-pick.csv.gz','team-yes-source-per-pick.csv.gz','cutoffs-scores.csv.gz','team-yes-scores.csv.gz','team-yes-weekly-selector.csv','team-yes-weekly-freezes.csv','cutoffs-weekly-selector.csv','cutoffs-feature-coverage.csv','cutoffs-grade-census.csv','team-yes.csv','team-yes-top-five.csv','team-yes-game-picks.csv','team-yes-future.csv','cutoffs-fit-folds.csv','cutoffs-weekly-freezes.csv','cutoffs-raw-coverage.csv','cutoffs-quote-distances.csv','cutoffs-ranking-census.csv','cutoffs-matched-horizons.csv','cutoff-calendar.csv','cutoffs-top-five.csv','cutoffs-game-picks.csv','cutoffs-coverage.csv','cutoffs-future.csv','cutoffs-weekly.csv']
  distances=read_optional(data,'cutoffs-quote-distances.csv')
  weekly=read_optional(data,'cutoffs-weekly.csv')
  locks=read_optional(data,'cutoffs-weekly-freezes.csv');locked_scores=read_optional(data,'cutoffs-weekly-selector.csv')
@@ -297,4 +313,4 @@ def draw(data,web,fixtures,champs,asof):
   out+=web.sec('Upcoming cutoff calendar',web.table(['Fixture','Cutoff (Pacific)','Winner','Spread','Total'],extra,'schedule'))
   out+='</section>'
  js="""const valid=['5d','1d','1h','15m-observed','15m-exact'];function selectHorizon(){const route=valid.includes(location.hash.slice(1))?location.hash.slice(1):'15m-exact';const id=route.startsWith('15m')?'15m':route;const lane=route.endsWith('observed')?'observed':'exact';document.querySelectorAll('[data-panel]').forEach(x=>{x.hidden=x.dataset.panel!==id;if(x.hidden)return;x.querySelectorAll('[data-pop]').forEach(y=>{y.hidden=id==='15m'&&y.dataset.pop!==lane&&!(lane==='exact'&&y.dataset.pop==='certified');});});document.querySelectorAll('[data-href]').forEach(x=>x.setAttribute('aria-current',x.dataset.href===route?'page':'false'));}window.addEventListener('hashchange',selectHorizon);selectHorizon();document.querySelectorAll('.archive-matches input').forEach(input=>input.addEventListener('input',()=>{const term=input.value.trim().toLowerCase();input.closest('details').querySelector('.history-filter').nextElementSibling.querySelectorAll('tbody tr').forEach(row=>row.hidden=!row.cells[0].textContent.toLowerCase().includes(term));}));"""
- return web.doc('cutoffs','Forecast cutoffs','Historical matched contracts and scheduled eligibility at four pregame times. All clocks below are Pacific. '+de('Snapshot '+pt(asof)+' PT.'),out+web.sec('Download the underlying rows',all_downloads),js)
+ return web.doc('cutoffs','Forecast cutoffs','Historical matched contracts and scheduled eligibility at four pregame times. All clocks below are Pacific. '+de('Snapshot '+pt(asof)+' PT.'),'<div class="entry-cutoffs"><a href="coverage.html"><b>All 193 games · on-time, nearest and strict evidence ↗</b></a></div>'+out+web.sec('Download the underlying rows',all_downloads),js)

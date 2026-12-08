@@ -584,200 +584,290 @@ T-1d,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confid
 T-1d,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,11,6,12,5,5,2026-11-16T08:00:00Z
 T-1d,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,12,10,15,11,6,2026-11-23T08:00:00Z
 T-1d,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,13,9,13,9,2,2026-11-30T08:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,1,12,16,9,14,2026-09-07T07:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,2,10,16,9,14,2026-09-14T07:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,3,10,15,7,14,2026-09-21T07:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,4,11,15,9,14,2026-09-28T07:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,5,11,14,6,13,2026-10-05T07:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,6,7,13,7,12,2026-10-12T07:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,7,8,14,6,13,2026-10-19T07:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,8,10,13,7,12,2026-10-26T07:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,9,8,14,5,13,2026-11-02T08:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,10,8,13,4,11,2026-11-09T08:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,11,5,12,7,11,2026-11-16T08:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,12,11,15,6,14,2026-11-23T08:00:00Z
-T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,13,7,13,7,12,2026-11-30T08:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,1,12,16,9,14,2026-09-07T07:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,2,10,16,9,14,2026-09-14T07:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,3,10,15,7,14,2026-09-21T07:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,4,11,15,9,14,2026-09-28T07:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,5,11,14,6,13,2026-10-05T07:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,6,7,13,7,12,2026-10-12T07:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,7,8,14,6,13,2026-10-19T07:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,8,10,13,7,12,2026-10-26T07:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,9,8,14,5,13,2026-11-02T08:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,10,7,13,4,12,2026-11-09T08:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,11,5,12,7,11,2026-11-16T08:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,12,11,15,6,14,2026-11-23T08:00:00Z
-T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,13,8,13,7,13,2026-11-30T08:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,1,12,16,9,14,2026-09-07T07:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,2,10,16,9,14,2026-09-14T07:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,3,10,15,7,14,2026-09-21T07:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,4,11,15,9,14,2026-09-28T07:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,5,11,14,6,13,2026-10-05T07:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,6,7,13,7,12,2026-10-12T07:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,7,8,14,6,13,2026-10-19T07:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,8,10,13,7,12,2026-10-26T07:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,9,7,14,5,13,2026-11-02T08:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,10,7,13,4,12,2026-11-09T08:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,11,5,12,7,11,2026-11-16T08:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,12,11,15,6,14,2026-11-23T08:00:00Z
-T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45,13,8,13,7,13,2026-11-30T08:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,1,12,16,9,14,2026-09-07T07:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,2,10,16,9,14,2026-09-14T07:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,3,10,15,7,14,2026-09-21T07:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,4,11,15,9,14,2026-09-28T07:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,5,11,14,6,13,2026-10-05T07:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,6,7,13,7,12,2026-10-12T07:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,7,8,14,6,13,2026-10-19T07:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,8,10,13,7,12,2026-10-26T07:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,9,7,14,5,13,2026-11-02T08:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,10,8,13,4,11,2026-11-09T08:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,11,5,12,7,11,2026-11-16T08:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,12,11,15,6,14,2026-11-23T08:00:00Z
-T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,13,7,13,7,12,2026-11-30T08:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,1,12,16,9,14,2026-09-07T07:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,2,10,16,9,14,2026-09-14T07:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,3,10,15,7,14,2026-09-21T07:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,4,10,15,9,13,2026-09-28T07:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,5,11,14,6,13,2026-10-05T07:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,6,6,13,7,11,2026-10-12T07:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,7,8,14,6,13,2026-10-19T07:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,8,10,13,7,12,2026-10-26T07:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,9,8,14,5,13,2026-11-02T08:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,10,9,13,4,10,2026-11-09T08:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,11,5,12,7,11,2026-11-16T08:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,12,11,15,6,12,2026-11-23T08:00:00Z
-T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,13,6,13,7,11,2026-11-30T08:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,1,12,16,9,14,2026-09-07T07:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,2,10,16,9,14,2026-09-14T07:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,3,10,15,7,14,2026-09-21T07:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,4,11,15,9,14,2026-09-28T07:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,5,11,14,6,13,2026-10-05T07:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,6,7,13,7,12,2026-10-12T07:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,7,8,14,6,13,2026-10-19T07:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,8,10,13,7,12,2026-10-26T07:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,9,7,14,5,13,2026-11-02T08:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,10,7,13,4,12,2026-11-09T08:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,11,5,12,7,11,2026-11-16T08:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,12,11,15,6,14,2026-11-23T08:00:00Z
+T-1d,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45,13,8,13,7,13,2026-11-30T08:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,1,12,16,9,14,2026-09-07T07:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,2,9,16,9,14,2026-09-14T07:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,3,10,15,7,14,2026-09-21T07:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,4,11,15,9,14,2026-09-28T07:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,5,11,14,6,13,2026-10-05T07:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,6,7,13,7,12,2026-10-12T07:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,7,8,14,6,13,2026-10-19T07:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,8,10,13,7,12,2026-10-26T07:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,9,8,14,5,13,2026-11-02T08:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,10,8,13,4,11,2026-11-09T08:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,11,5,12,7,11,2026-11-16T08:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,12,11,15,6,14,2026-11-23T08:00:00Z
+T-1d,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,13,7,13,7,12,2026-11-30T08:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,1,12,16,9,14,2026-09-07T07:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,2,10,16,9,14,2026-09-14T07:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,3,10,15,7,14,2026-09-21T07:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,4,11,15,9,14,2026-09-28T07:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,5,11,14,6,13,2026-10-05T07:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,6,7,13,7,12,2026-10-12T07:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,7,8,14,6,13,2026-10-19T07:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,8,10,13,7,12,2026-10-26T07:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,9,7,14,5,13,2026-11-02T08:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,10,8,13,4,11,2026-11-09T08:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,11,5,12,7,11,2026-11-16T08:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,12,11,15,6,14,2026-11-23T08:00:00Z
+T-1d,observed,total,3,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,13,7,13,7,12,2026-11-30T08:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,1,12,16,9,14,2026-09-07T07:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,2,9,16,9,14,2026-09-14T07:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,3,10,15,7,14,2026-09-21T07:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,4,11,15,9,14,2026-09-28T07:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,5,11,14,6,13,2026-10-05T07:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,6,7,13,7,12,2026-10-12T07:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,7,8,14,6,13,2026-10-19T07:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,8,10,13,7,12,2026-10-26T07:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,9,8,14,5,13,2026-11-02T08:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,10,7,13,4,12,2026-11-09T08:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,11,5,12,7,11,2026-11-16T08:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,12,11,15,6,14,2026-11-23T08:00:00Z
+T-1d,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,13,8,13,7,13,2026-11-30T08:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,1,12,16,9,14,2026-09-07T07:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,2,10,16,9,14,2026-09-14T07:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,3,10,15,7,14,2026-09-21T07:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,4,11,15,9,14,2026-09-28T07:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,5,11,14,6,13,2026-10-05T07:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,6,7,13,7,12,2026-10-12T07:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,7,8,14,6,13,2026-10-19T07:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,8,9,13,7,12,2026-10-26T07:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,9,8,14,5,13,2026-11-02T08:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,10,8,13,4,11,2026-11-09T08:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,11,4,12,7,11,2026-11-16T08:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,12,11,15,6,14,2026-11-23T08:00:00Z
+T-1d,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,13,7,13,7,12,2026-11-30T08:00:00Z
 T-1h,observed,winner,1,F / original / sport 0.25 / YES 0.4,13,1,1,1,1,2026-11-30T08:00:00Z
 T-1h,observed,winner,2,F / original / sport 0.5 / YES 0.4,13,0,1,1,1,2026-11-30T08:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,1,12,16,9,5,2026-09-07T07:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,2,8,16,8,5,2026-09-14T07:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,3,10,15,10,3,2026-09-21T07:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,4,7,15,7,6,2026-09-28T07:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,5,11,14,10,6,2026-10-05T07:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,6,6,13,5,4,2026-10-12T07:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,7,10,14,6,1,2026-10-19T07:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,8,5,13,7,3,2026-10-26T07:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,9,9,14,5,7,2026-11-02T08:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,10,7,13,9,7,2026-11-09T08:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,11,6,12,7,4,2026-11-16T08:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,12,7,15,9,7,2026-11-23T08:00:00Z
-T-1h,observed,spread,1,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,13,7,13,6,2,2026-11-30T08:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,1,12,16,9,5,2026-09-07T07:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,2,8,16,8,5,2026-09-14T07:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,3,10,15,10,3,2026-09-21T07:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,4,7,15,7,6,2026-09-28T07:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,5,11,14,10,6,2026-10-05T07:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,6,6,13,5,4,2026-10-12T07:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,7,10,14,6,1,2026-10-19T07:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,8,5,13,7,3,2026-10-26T07:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,9,8,14,5,6,2026-11-02T08:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,10,8,13,9,6,2026-11-09T08:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,11,6,12,7,4,2026-11-16T08:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,12,7,15,9,7,2026-11-23T08:00:00Z
-T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / prior logistic,13,7,13,6,2,2026-11-30T08:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,1,12,16,9,5,2026-09-07T07:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,2,7,16,8,5,2026-09-14T07:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,3,10,15,10,3,2026-09-21T07:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,4,8,15,7,6,2026-09-28T07:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,5,11,14,10,6,2026-10-05T07:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,6,6,13,5,4,2026-10-12T07:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,7,10,14,6,1,2026-10-19T07:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,8,5,13,7,3,2026-10-26T07:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,9,8,14,5,6,2026-11-02T08:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,10,8,13,9,6,2026-11-09T08:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,11,6,12,7,4,2026-11-16T08:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,12,7,15,9,7,2026-11-23T08:00:00Z
-T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / prior logistic,13,7,13,6,2,2026-11-30T08:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,1,9,16,9,0,2026-09-07T07:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,2,9,16,8,16,2026-09-14T07:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,3,11,15,10,15,2026-09-21T07:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,4,10,15,7,15,2026-09-28T07:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,5,7,14,10,14,2026-10-05T07:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,6,6,13,5,13,2026-10-12T07:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,7,8,14,6,14,2026-10-19T07:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,8,8,13,7,13,2026-10-26T07:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,9,7,14,5,14,2026-11-02T08:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,10,7,13,9,13,2026-11-09T08:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,11,7,12,7,12,2026-11-16T08:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,12,8,15,9,15,2026-11-23T08:00:00Z
-T-1h,observed,spread,4,Team residual / 28d / 8 / 0.5,13,7,13,6,13,2026-11-30T08:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,1,8,16,9,5,2026-09-07T07:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,2,8,16,8,5,2026-09-14T07:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,3,11,15,10,3,2026-09-21T07:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,4,9,15,7,6,2026-09-28T07:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,5,11,14,10,6,2026-10-05T07:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,6,7,13,5,4,2026-10-12T07:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,7,10,14,6,1,2026-10-19T07:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,8,5,13,7,3,2026-10-26T07:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,9,9,14,5,7,2026-11-02T08:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,10,9,13,9,7,2026-11-09T08:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,11,4,12,7,4,2026-11-16T08:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,12,7,15,9,7,2026-11-23T08:00:00Z
-T-1h,observed,spread,5,N202 / original / sport 0.5 / YES 0.5 / max price confidence 0.515 / prior logistic,13,6,13,6,2,2026-11-30T08:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,1,9,16,7,7,2026-09-07T07:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,2,10,16,13,7,2026-09-14T07:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,3,11,15,7,9,2026-09-21T07:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,4,10,15,8,7,2026-09-28T07:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,5,11,14,6,9,2026-10-05T07:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,6,7,13,8,7,2026-10-12T07:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,7,10,14,9,4,2026-10-19T07:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,8,11,13,7,6,2026-10-26T07:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,9,7,14,9,9,2026-11-02T08:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,10,8,13,5,6,2026-11-09T08:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,11,6,12,7,7,2026-11-16T08:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,12,13,15,11,6,2026-11-23T08:00:00Z
-T-1h,observed,total,1,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / alternate half,13,8,13,8,3,2026-11-30T08:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,1,9,16,7,7,2026-09-07T07:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,2,11,16,13,7,2026-09-14T07:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,3,11,15,7,9,2026-09-21T07:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,4,10,15,8,7,2026-09-28T07:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,5,11,14,6,9,2026-10-05T07:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,6,7,13,8,7,2026-10-12T07:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,7,10,14,9,4,2026-10-19T07:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,8,11,13,7,6,2026-10-26T07:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,9,7,14,9,9,2026-11-02T08:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,10,8,13,5,6,2026-11-09T08:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,11,6,12,7,7,2026-11-16T08:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,12,12,15,11,6,2026-11-23T08:00:00Z
-T-1h,observed,total,2,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / fixed,13,8,13,8,3,2026-11-30T08:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,1,9,16,7,7,2026-09-07T07:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,2,11,16,13,7,2026-09-14T07:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,3,11,15,7,9,2026-09-21T07:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,4,10,15,8,7,2026-09-28T07:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,5,11,14,6,9,2026-10-05T07:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,6,7,13,8,7,2026-10-12T07:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,7,10,14,9,4,2026-10-19T07:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,8,9,13,7,6,2026-10-26T07:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,9,7,14,9,9,2026-11-02T08:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,10,9,13,5,6,2026-11-09T08:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,11,4,12,7,7,2026-11-16T08:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,12,14,15,11,6,2026-11-23T08:00:00Z
-T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.515 / prior logistic,13,8,13,8,3,2026-11-30T08:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,1,12,16,7,14,2026-09-07T07:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,2,11,16,13,14,2026-09-14T07:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,3,10,15,7,14,2026-09-21T07:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,4,11,15,8,14,2026-09-28T07:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,5,11,14,6,13,2026-10-05T07:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,6,7,13,8,12,2026-10-12T07:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,7,8,14,9,13,2026-10-19T07:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,8,9,13,7,12,2026-10-26T07:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,9,7,14,9,14,2026-11-02T08:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,10,6,13,5,13,2026-11-09T08:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,11,6,12,7,12,2026-11-16T08:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,12,12,15,11,15,2026-11-23T08:00:00Z
-T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45,13,8,13,8,13,2026-11-30T08:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,1,11,16,7,13,2026-09-07T07:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,2,11,16,13,14,2026-09-14T07:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,3,10,15,7,14,2026-09-21T07:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,4,10,15,8,13,2026-09-28T07:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,5,11,14,6,13,2026-10-05T07:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,6,7,13,8,11,2026-10-12T07:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,7,7,14,9,12,2026-10-19T07:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,8,9,13,7,12,2026-10-26T07:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,9,6,14,9,13,2026-11-02T08:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,10,7,13,5,12,2026-11-09T08:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,11,6,12,7,12,2026-11-16T08:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,12,14,15,11,13,2026-11-23T08:00:00Z
-T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,13,9,13,8,11,2026-11-30T08:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,1,9,16,9,0,2026-09-07T07:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,2,6,16,8,0,2026-09-14T07:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,3,10,15,10,0,2026-09-21T07:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,4,9,16,8,0,2026-09-28T07:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,5,10,15,10,0,2026-10-05T07:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,6,7,14,4,0,2026-10-12T07:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,7,10,14,9,0,2026-10-19T07:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,8,7,14,7,0,2026-10-26T07:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,9,10,15,8,0,2026-11-02T08:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,10,12,14,11,0,2026-11-09T08:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,11,9,13,9,0,2026-11-16T08:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,12,12,16,11,0,2026-11-23T08:00:00Z
+T-1h,observed,spread,1,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,13,9,13,6,2,2026-11-30T08:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,1,12,16,9,5,2026-09-07T07:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,2,7,16,8,5,2026-09-14T07:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,3,10,15,10,3,2026-09-21T07:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,4,8,16,8,6,2026-09-28T07:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,5,10,15,10,2,2026-10-05T07:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,6,6,14,4,3,2026-10-12T07:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,7,10,14,9,1,2026-10-19T07:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,8,7,14,7,1,2026-10-26T07:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,9,9,15,8,2,2026-11-02T08:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,10,12,14,11,2,2026-11-09T08:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,11,9,13,9,1,2026-11-16T08:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,12,12,16,11,1,2026-11-23T08:00:00Z
+T-1h,observed,spread,2,Xbeta / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,13,8,13,6,2,2026-11-30T08:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,1,12,16,9,5,2026-09-07T07:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,2,6,16,8,5,2026-09-14T07:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,3,10,15,10,3,2026-09-21T07:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,4,9,16,8,6,2026-09-28T07:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,5,10,15,10,2,2026-10-05T07:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,6,6,14,4,3,2026-10-12T07:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,7,10,14,9,1,2026-10-19T07:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,8,7,14,7,1,2026-10-26T07:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,9,9,15,8,2,2026-11-02T08:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,10,12,14,11,2,2026-11-09T08:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,11,9,13,9,1,2026-11-16T08:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,12,12,16,11,1,2026-11-23T08:00:00Z
+T-1h,observed,spread,3,Xbeta / original / sport 0.25 / YES 0.45 / max price confidence 0.515 / alternate half,13,8,13,6,2,2026-11-30T08:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,1,9,16,9,16,2026-09-07T07:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,2,6,16,8,16,2026-09-14T07:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,3,10,15,10,15,2026-09-21T07:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,4,9,16,8,16,2026-09-28T07:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,5,10,15,10,14,2026-10-05T07:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,6,7,14,4,14,2026-10-12T07:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,7,10,14,9,14,2026-10-19T07:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,8,7,14,7,14,2026-10-26T07:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,9,10,15,8,15,2026-11-02T08:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,10,12,14,11,14,2026-11-09T08:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,11,9,13,9,13,2026-11-16T08:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,12,12,16,11,15,2026-11-23T08:00:00Z
+T-1h,observed,spread,4,Half-market alternate-price curve,13,8,13,6,13,2026-11-30T08:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,1,12,16,9,5,2026-09-07T07:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,2,7,16,8,5,2026-09-14T07:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,3,10,15,10,3,2026-09-21T07:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,4,8,16,8,6,2026-09-28T07:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,5,10,15,10,2,2026-10-05T07:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,6,6,14,4,3,2026-10-12T07:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,7,10,14,9,1,2026-10-19T07:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,8,7,14,7,1,2026-10-26T07:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,9,9,15,8,3,2026-11-02T08:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,10,11,14,11,3,2026-11-09T08:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,11,9,13,9,1,2026-11-16T08:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,12,12,16,11,1,2026-11-23T08:00:00Z
+T-1h,observed,spread,5,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,13,8,13,6,2,2026-11-30T08:00:00Z
+T-1h,exact,spread,1,F / original / sport 0.75 / YES 0.5,5,5,8,5,8,2026-10-05T07:00:00Z
+T-1h,exact,spread,1,F / original / sport 0.75 / YES 0.5,6,3,7,3,7,2026-10-12T07:00:00Z
+T-1h,exact,spread,1,F / original / sport 0.75 / YES 0.5,7,5,6,5,6,2026-10-19T07:00:00Z
+T-1h,exact,spread,1,F / original / sport 0.75 / YES 0.5,8,4,8,3,8,2026-10-26T07:00:00Z
+T-1h,exact,spread,1,F / original / sport 0.75 / YES 0.5,9,6,7,6,7,2026-11-02T08:00:00Z
+T-1h,exact,spread,1,F / original / sport 0.75 / YES 0.5,10,5,7,5,7,2026-11-09T08:00:00Z
+T-1h,exact,spread,1,F / original / sport 0.75 / YES 0.5,11,5,7,5,7,2026-11-16T08:00:00Z
+T-1h,exact,spread,1,F / original / sport 0.75 / YES 0.5,12,7,9,7,9,2026-11-23T08:00:00Z
+T-1h,exact,spread,2,F / original / sport 1 / YES 0.5,5,5,8,5,8,2026-10-05T07:00:00Z
+T-1h,exact,spread,2,F / original / sport 1 / YES 0.5,6,3,7,3,7,2026-10-12T07:00:00Z
+T-1h,exact,spread,2,F / original / sport 1 / YES 0.5,7,4,6,5,6,2026-10-19T07:00:00Z
+T-1h,exact,spread,2,F / original / sport 1 / YES 0.5,8,4,8,3,8,2026-10-26T07:00:00Z
+T-1h,exact,spread,2,F / original / sport 1 / YES 0.5,9,6,7,6,7,2026-11-02T08:00:00Z
+T-1h,exact,spread,2,F / original / sport 1 / YES 0.5,10,5,7,5,7,2026-11-09T08:00:00Z
+T-1h,exact,spread,2,F / original / sport 1 / YES 0.5,11,6,7,5,7,2026-11-16T08:00:00Z
+T-1h,exact,spread,2,F / original / sport 1 / YES 0.5,12,7,9,7,9,2026-11-23T08:00:00Z
+T-1h,exact,spread,3,N202 / original / sport 0.25 / YES 0.45,5,5,8,5,8,2026-10-05T07:00:00Z
+T-1h,exact,spread,3,N202 / original / sport 0.25 / YES 0.45,6,3,7,3,7,2026-10-12T07:00:00Z
+T-1h,exact,spread,3,N202 / original / sport 0.25 / YES 0.45,7,5,6,5,6,2026-10-19T07:00:00Z
+T-1h,exact,spread,3,N202 / original / sport 0.25 / YES 0.45,8,3,8,3,8,2026-10-26T07:00:00Z
+T-1h,exact,spread,3,N202 / original / sport 0.25 / YES 0.45,9,7,7,6,7,2026-11-02T08:00:00Z
+T-1h,exact,spread,3,N202 / original / sport 0.25 / YES 0.45,10,5,7,5,7,2026-11-09T08:00:00Z
+T-1h,exact,spread,3,N202 / original / sport 0.25 / YES 0.45,11,5,7,5,7,2026-11-16T08:00:00Z
+T-1h,exact,spread,3,N202 / original / sport 0.25 / YES 0.45,12,7,9,7,9,2026-11-23T08:00:00Z
+T-1h,exact,spread,4,Team residual / 0d / 2 / 1,5,5,8,5,8,2026-10-05T07:00:00Z
+T-1h,exact,spread,4,Team residual / 0d / 2 / 1,6,4,7,3,7,2026-10-12T07:00:00Z
+T-1h,exact,spread,4,Team residual / 0d / 2 / 1,7,4,6,5,6,2026-10-19T07:00:00Z
+T-1h,exact,spread,4,Team residual / 0d / 2 / 1,8,4,8,3,8,2026-10-26T07:00:00Z
+T-1h,exact,spread,4,Team residual / 0d / 2 / 1,9,6,7,6,7,2026-11-02T08:00:00Z
+T-1h,exact,spread,4,Team residual / 0d / 2 / 1,10,5,7,5,7,2026-11-09T08:00:00Z
+T-1h,exact,spread,4,Team residual / 0d / 2 / 1,11,5,7,5,7,2026-11-16T08:00:00Z
+T-1h,exact,spread,4,Team residual / 0d / 2 / 1,12,7,9,7,9,2026-11-23T08:00:00Z
+T-1h,exact,spread,5,N202 / original / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,5,5,8,5,0,2026-10-05T07:00:00Z
+T-1h,exact,spread,5,N202 / original / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,6,3,7,3,0,2026-10-12T07:00:00Z
+T-1h,exact,spread,5,N202 / original / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,7,4,6,5,2,2026-10-19T07:00:00Z
+T-1h,exact,spread,5,N202 / original / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,8,4,8,3,3,2026-10-26T07:00:00Z
+T-1h,exact,spread,5,N202 / original / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,9,7,7,6,1,2026-11-02T08:00:00Z
+T-1h,exact,spread,5,N202 / original / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,10,5,7,5,1,2026-11-09T08:00:00Z
+T-1h,exact,spread,5,N202 / original / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,11,5,7,5,0,2026-11-16T08:00:00Z
+T-1h,exact,spread,5,N202 / original / sport 0.75 / YES 0.45 / max price confidence 0.6 / alternate half,12,7,9,7,0,2026-11-23T08:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,1,12,16,7,14,2026-09-07T07:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,2,11,16,13,14,2026-09-14T07:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,3,10,15,7,14,2026-09-21T07:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,4,9,16,9,7,2026-09-28T07:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,5,10,15,6,9,2026-10-05T07:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,6,7,13,7,7,2026-10-12T07:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,7,10,14,12,8,2026-10-19T07:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,8,8,14,5,6,2026-10-26T07:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,9,9,15,8,7,2026-11-02T08:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,10,8,14,6,6,2026-11-09T08:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,11,9,13,10,7,2026-11-16T08:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,12,12,16,12,7,2026-11-23T08:00:00Z
+T-1h,observed,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic,13,8,14,8,7,2026-11-30T08:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,1,12,16,7,14,2026-09-07T07:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,2,11,16,13,14,2026-09-14T07:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,3,10,15,7,14,2026-09-21T07:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,4,9,16,9,7,2026-09-28T07:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,5,10,15,6,9,2026-10-05T07:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,6,6,13,7,7,2026-10-12T07:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,7,10,14,12,8,2026-10-19T07:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,8,8,14,5,6,2026-10-26T07:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,9,9,15,8,7,2026-11-02T08:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,10,8,14,6,6,2026-11-09T08:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,11,9,13,10,7,2026-11-16T08:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,12,12,16,12,7,2026-11-23T08:00:00Z
+T-1h,observed,total,2,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,13,8,14,8,7,2026-11-30T08:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,1,11,16,7,7,2026-09-07T07:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,2,13,16,13,7,2026-09-14T07:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,3,10,15,7,9,2026-09-21T07:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,4,9,16,9,6,2026-09-28T07:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,5,8,15,6,3,2026-10-05T07:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,6,7,13,7,4,2026-10-12T07:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,7,11,14,12,1,2026-10-19T07:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,8,6,14,5,2,2026-10-26T07:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,9,10,15,8,4,2026-11-02T08:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,10,8,14,6,2,2026-11-09T08:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,11,10,13,10,2,2026-11-16T08:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,12,11,16,12,3,2026-11-23T08:00:00Z
+T-1h,observed,total,3,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / prior logistic,13,8,14,8,2,2026-11-30T08:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,1,12,16,7,14,2026-09-07T07:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,2,10,16,13,14,2026-09-14T07:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,3,10,15,7,14,2026-09-21T07:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,4,9,16,9,7,2026-09-28T07:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,5,10,15,6,9,2026-10-05T07:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,6,6,13,7,7,2026-10-12T07:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,7,10,14,12,8,2026-10-19T07:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,8,8,14,5,6,2026-10-26T07:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,9,9,15,8,7,2026-11-02T08:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,10,8,14,6,6,2026-11-09T08:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,11,9,13,10,7,2026-11-16T08:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,12,12,16,12,7,2026-11-23T08:00:00Z
+T-1h,observed,total,4,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,13,8,14,8,7,2026-11-30T08:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,1,12,16,7,14,2026-09-07T07:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,2,11,16,13,14,2026-09-14T07:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,3,10,15,7,14,2026-09-21T07:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,4,9,16,9,9,2026-09-28T07:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,5,11,15,6,11,2026-10-05T07:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,6,7,13,7,7,2026-10-12T07:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,7,9,14,12,10,2026-10-19T07:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,8,8,14,5,9,2026-10-26T07:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,9,8,15,8,12,2026-11-02T08:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,10,7,14,6,8,2026-11-09T08:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,11,8,13,10,9,2026-11-16T08:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,12,12,16,12,9,2026-11-23T08:00:00Z
+T-1h,observed,total,5,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.6 / prior logistic,13,9,14,8,9,2026-11-30T08:00:00Z
+T-1h,exact,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,4,4,8,4,0,2026-09-28T07:00:00Z
+T-1h,exact,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,5,5,8,3,3,2026-10-05T07:00:00Z
+T-1h,exact,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,6,5,7,5,2,2026-10-12T07:00:00Z
+T-1h,exact,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,7,6,6,5,1,2026-10-19T07:00:00Z
+T-1h,exact,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,8,4,8,3,2,2026-10-26T07:00:00Z
+T-1h,exact,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,9,5,7,5,0,2026-11-02T08:00:00Z
+T-1h,exact,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,10,4,7,4,0,2026-11-09T08:00:00Z
+T-1h,exact,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,11,7,7,5,2,2026-11-16T08:00:00Z
+T-1h,exact,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,12,7,9,6,1,2026-11-23T08:00:00Z
+T-1h,exact,total,1,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,13,4,7,4,0,2026-11-30T08:00:00Z
+T-1h,exact,total,2,N202 / inverted / sport 0.25 / YES 0.45,4,6,8,4,8,2026-09-28T07:00:00Z
+T-1h,exact,total,2,N202 / inverted / sport 0.25 / YES 0.45,5,4,8,3,8,2026-10-05T07:00:00Z
+T-1h,exact,total,2,N202 / inverted / sport 0.25 / YES 0.45,6,5,7,5,7,2026-10-12T07:00:00Z
+T-1h,exact,total,2,N202 / inverted / sport 0.25 / YES 0.45,7,5,6,5,6,2026-10-19T07:00:00Z
+T-1h,exact,total,2,N202 / inverted / sport 0.25 / YES 0.45,8,4,8,3,8,2026-10-26T07:00:00Z
+T-1h,exact,total,2,N202 / inverted / sport 0.25 / YES 0.45,9,3,7,5,7,2026-11-02T08:00:00Z
+T-1h,exact,total,2,N202 / inverted / sport 0.25 / YES 0.45,10,3,7,4,7,2026-11-09T08:00:00Z
+T-1h,exact,total,2,N202 / inverted / sport 0.25 / YES 0.45,11,6,7,5,7,2026-11-16T08:00:00Z
+T-1h,exact,total,2,N202 / inverted / sport 0.25 / YES 0.45,12,9,9,6,9,2026-11-23T08:00:00Z
+T-1h,exact,total,2,N202 / inverted / sport 0.25 / YES 0.45,13,5,7,4,7,2026-11-30T08:00:00Z
+T-1h,exact,total,3,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,4,4,8,4,0,2026-09-28T07:00:00Z
+T-1h,exact,total,3,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,5,4,8,3,3,2026-10-05T07:00:00Z
+T-1h,exact,total,3,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,6,5,7,5,2,2026-10-12T07:00:00Z
+T-1h,exact,total,3,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,7,6,6,5,1,2026-10-19T07:00:00Z
+T-1h,exact,total,3,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,8,4,8,3,2,2026-10-26T07:00:00Z
+T-1h,exact,total,3,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,9,5,7,5,0,2026-11-02T08:00:00Z
+T-1h,exact,total,3,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,10,4,7,4,0,2026-11-09T08:00:00Z
+T-1h,exact,total,3,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,11,7,7,5,2,2026-11-16T08:00:00Z
+T-1h,exact,total,3,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,12,7,9,6,1,2026-11-23T08:00:00Z
+T-1h,exact,total,3,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,13,4,7,4,0,2026-11-30T08:00:00Z
+T-1h,exact,total,4,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.55 / alternate half,4,4,8,4,0,2026-09-28T07:00:00Z
+T-1h,exact,total,4,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.55 / alternate half,5,5,8,3,3,2026-10-05T07:00:00Z
+T-1h,exact,total,4,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.55 / alternate half,6,3,7,5,2,2026-10-12T07:00:00Z
+T-1h,exact,total,4,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.55 / alternate half,7,6,6,5,1,2026-10-19T07:00:00Z
+T-1h,exact,total,4,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.55 / alternate half,8,5,8,3,2,2026-10-26T07:00:00Z
+T-1h,exact,total,4,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.55 / alternate half,9,5,7,5,0,2026-11-02T08:00:00Z
+T-1h,exact,total,4,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.55 / alternate half,10,4,7,4,0,2026-11-09T08:00:00Z
+T-1h,exact,total,4,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.55 / alternate half,11,7,7,5,2,2026-11-16T08:00:00Z
+T-1h,exact,total,4,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.55 / alternate half,12,7,9,6,1,2026-11-23T08:00:00Z
+T-1h,exact,total,4,N202 / inverted / sport 1 / YES 0.45 / max price confidence 0.55 / alternate half,13,4,7,4,0,2026-11-30T08:00:00Z
+T-1h,exact,total,5,N202 / inverted / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,4,4,8,4,0,2026-09-28T07:00:00Z
+T-1h,exact,total,5,N202 / inverted / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,5,4,8,3,3,2026-10-05T07:00:00Z
+T-1h,exact,total,5,N202 / inverted / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,6,5,7,5,2,2026-10-12T07:00:00Z
+T-1h,exact,total,5,N202 / inverted / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,7,6,6,5,1,2026-10-19T07:00:00Z
+T-1h,exact,total,5,N202 / inverted / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,8,4,8,3,2,2026-10-26T07:00:00Z
+T-1h,exact,total,5,N202 / inverted / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,9,5,7,5,0,2026-11-02T08:00:00Z
+T-1h,exact,total,5,N202 / inverted / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,10,4,7,4,0,2026-11-09T08:00:00Z
+T-1h,exact,total,5,N202 / inverted / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,11,6,7,5,2,2026-11-16T08:00:00Z
+T-1h,exact,total,5,N202 / inverted / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,12,7,9,6,1,2026-11-23T08:00:00Z
+T-1h,exact,total,5,N202 / inverted / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,13,4,7,4,0,2026-11-30T08:00:00Z

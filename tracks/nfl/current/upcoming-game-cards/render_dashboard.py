@@ -30,8 +30,8 @@ def timeok(a,b):return bool(a and b) and pt(a)<=pt(b)
 def number(r,*keys,default=0):return next((r[k] for k in keys if k in r and r[k] not in ('',None)),default)
 def item(market,r):return r.get('model_name') or r.get('display_name') or market.title()
 def slim_label(s):return re.sub(r' (at |OR ).*$','',s).strip()
-OPEN={'picks':'index.html','cutoffs':'cutoffs.html','rankings':'rankings.html','weeks':'weeks.html','history':'historical-picks.html','fixtures':'season.html','progress':'progress.html'}
-TABS={'picks':'Latest picks','cutoffs':'Cutoffs','rankings':'Model ranks','weeks':'Weeks','history':'Results','fixtures':'Fixtures','progress':'Run log'}
+OPEN={'picks':'index.html','cutoffs':'cutoffs.html','coverage':'coverage.html','rankings':'rankings.html','weeks':'weeks.html','history':'historical-picks.html','fixtures':'season.html','progress':'progress.html'}
+TABS={'picks':'Latest picks','cutoffs':'Cutoffs','coverage':'193 games','rankings':'Model ranks','weeks':'Weeks','history':'Results','fixtures':'Fixtures','progress':'Run log'}
 def nav(which):return ''.join(f'<a href="{p}"'+(' aria-current="page"' if which==k else '')+'>'+TABS[k]+'</a>' for k,p in OPEN.items())
 def doc(k,title,sub,body,js=''):
     nice=' · ' + enc(title) if title else ''
@@ -58,6 +58,10 @@ def pct_label(r):
     if float(value)>=.999999:return '100% capped model output'
     if 'decision' in basis.lower() or 'inverted' in basis.lower():return pc(value)+' decision score'
     return pc(value)+' side score' if 'fallback' in r.get('decision_source','').lower() or 'score' in basis.lower() or threshold not in ('','0.5','0.50','0.500000','0.500000000') else pc(value)+' model probability'
+def elapsed(earlier,later):
+    seconds=max(0,int((pt(later)-pt(earlier)).total_seconds()))
+    days,rem=divmod(seconds,86400);hours,rem=divmod(rem,3600);mins,secs=divmod(rem,60)
+    return str(days)+'d '+str(hours)+'h' if days else str(hours)+'h '+str(mins)+'m' if hours else str(mins)+'m '+str(secs)+'s'
 def matchup(g):return (' at '.join(CLUB.get(t,t) for t in g.split('_')[-2:]))
 def classify_source(r):
     src=(r.get('decision_source') or '').lower();status=(r.get('status') or '').lower()
@@ -75,6 +79,11 @@ def draw_picks(champs,score,raw,receipt,ranks):
     issue_clocks=[r['issue_utc'] for r in champs if r['issue_utc']]
     latest=max(issue_clocks,key=pt) if issue_clocks else ''
     summary=f'<div class="coverage-line"><span><b>{num}/45</b> selections</span><span><b>{pairs}/45</b> current pairs</span><span><b>15</b> games</span></div>'
+    capture_date=pt(receipt['latest_provider_completed_utc']).date()
+    end=capture_date+dt.timedelta(days=7);total_today=sum(pt(score[g]['start']).date()==capture_date for g in homes)
+    first=next((score[g]['start'] for g in homes if pt(score[g]['start']).date()>=capture_date),None)
+    summary+='<p class="calendar-strip"><b>'+capture_date.strftime('%b %-d')+'–'+end.strftime('%b %-d')+' · Pacific</b> &nbsp; '+str(total_today)+' games today'+(' · next kickoff '+clock(first) if first and total_today==0 else '')+'. Paid board checked '+clock(receipt['latest_provider_completed_utc'])+'.</p>'
+    summary+='<div class="entry-cutoffs"><a href="coverage.html"><b>Explore all 193 completed games ↗</b></a></div>'
     summary+='<div class="entry-cutoffs"><b>Choose a forecast time</b><div class="horiz-nav"><span aria-current="page">Latest pregame</span>'+''.join('<a href="cutoffs.html#'+k+'">'+v+'</a>' for k,v in [('5d','T−5 days'),('1d','T−1 day'),('1h','T−1 hour'),('15m-observed','T−15 nearest'),('15m-exact','Exact T−15')])+'</div><p>Latest picks use the promoted policies from the T−15 season review. The dated cutoff views have their own eligible models and issue histories.</p></div>'
     win='<div class="pickbar">'+search_control(total=15)+'<div class="actions">'+dl('rankings.html','Model records')+dl('champion-picks.csv','Picks CSV')+'</div></div>'
     grouped=defaultdict(list)
@@ -90,7 +99,7 @@ def draw_picks(champs,score,raw,receipt,ranks):
             flags=(' <span class="flag">Earlier pair</span>' if pick and not off else '')
             bench=r.get('fixed_control') or old['last_paired_control']
             val=(enc(pct_label(r)) if pick else 'Awaiting a signed issue')+((' · '+money(r['pick_gross'])+' gross') if pick and r.get('pick_gross') else '')
-            clocks=(f'Quote {clock(r["quote_utc"])}<br>Issue {clock(r["issue_utc"])}' if pick else enc(r['status']))
+            clocks=(f'Quote {clock(r["quote_utc"])}<br>Issue {clock(r["issue_utc"])}<br>Quote {elapsed(r["quote_utc"],r["kickoff_utc"])} before kickoff' if pick else enc(r['status']))
             values.append(f'<section class="selection{" pending" if not pick else ""}"><span class="market">{label[m]}{flags}</span><b class="pick">{enc(pick or "No current pick")}</b><strong class="confidence">{val}</strong><span class="model">{enc(name)}<small class="hist-record">{enc(record_line)} exact</small></span><span class="quote">{clocks}</span><span class="mode">{enc(mode)}</span></section>')
             yes=r.get('model_p_yes');basis=r.get('probability_basis') or '';thresh=r.get('decision_threshold')
             evid=f'YES output {pc(yes)}.' if yes else ''; evid+=' YES/NO decision threshold '+str(thresh)+'.' if thresh else ''
@@ -233,7 +242,7 @@ def draw_progress(v,menu,current,ranks,votes,receipt,q):
         st=r['stages'];jobs=r['native_scientific_jobs']
         results.append([enc(r['kind'].title()+' qualification')+'<small>'+enc(r['run_id'])+'</small>',counts(st['completed_stages'],st['stage_total']),counts(st['completed_steps'],st['total_steps']),counts(r['extension_studies'],13),counts(jobs['done'],jobs['tasks']),f'{r["elapsed_wall_seconds"]:.2f}s<small>{jobs["reused"]:,} reused · {jobs["failed"]} failed</small>'])
     qbody='<p>Both bounded qualification runs completed the verified owner executable. Reviewed '+clock(q['checked_at_utc'])+'.</p>'+table(['Run','Stages','Substages','Studies','Scientific tasks','Duration'],results)+'<div class="actions">'+dl('owner-qualification.json','Cold and warm evidence')+dl(release+'README.md','Owner release and launch instructions')+dl(release+'qualification.json','Signed release qualification')+'</div>'
-    previous='<div class="block"><p>The most recent main owner run <code>'+enc(v['run_id'])+'</code> returned its signed resumable checkpoint after 6/7 stages and 49/50 substages, with 579 signed 2026 contracts repriced. The final saved progress entry covers the return verification step. The two prior owner qualifications used isolated outputs. The owner launches the next main run.</p></div>'
+    previous='<div class="block"><p>The most recent main owner run <code>'+enc(v['run_id'])+'</code> returned its signed resumable checkpoint after '+str(v.get('run_progress',{}).get('completed_stages',6))+'/'+str(v.get('run_progress',{}).get('stage_total') or 7)+' stages and '+str(v.get('run_progress',{}).get('completed_steps',49))+'/'+str(v.get('run_progress',{}).get('total_steps',50))+' substages, with 579 signed 2026 contracts repriced. The final saved progress entry covers the return verification step. The two prior owner qualifications used isolated outputs. The owner launches the next main run.</p></div>'
     archive='<div class="block"><p>The older 2025 expansion covered 262 fixtures, with 152 graded contracts across 786 market slots. Winners contributed 117 grades, spreads 25 and totals 10. A further 628 rows were awaiting source evidence and 6 had documented unresolved outcomes. The original 23-fixture 2025 anchor had 62 grades across its separate 69 slots.</p></div>'
     cutoff=''
     verification=OUT/'cutoffs-verification.json'
@@ -263,6 +272,25 @@ def draw_progress(v,menu,current,ranks,votes,receipt,q):
         qa_table=table(['Owner run','Stages','Substages','Studies','Scientific tasks','Wall time'],qa_rows)
         qa_section=sec('Forecast-cutoff owner release','<div class="block"><p>'+enc(metadata['summary'])+' Verified '+clock(metadata['checked_utc'])+'.</p>'+qa_table+'<p>Executable SHA-256 <code>'+enc(metadata['sha256'])+'</code></p><div class="actions">'+dl(metadata['instructions'],'Owner launch instructions')+dl(metadata['release'],'Guarded executable manifest')+dl(metadata['qualification'],'Native qualification')+dl('forecast-cutoff-release.json','Offline qualification summary')+'</div></div>')
         cutoff=qa_section+cutoff
+    expanded=OUT/'ontime-first-census.csv'
+    if expanded.exists():
+        evidence=rows(expanded);n=sum(int(r['fixtures']) for r in evidence);closest=rows(OUT/'nearest-census.csv')
+        ch=['Game-market slots','Submitted / expected','Scope'];rv=[['Strict cutoff observations','2,895 / 2,895','193 completed regular-season fixtures × 3 markets × 5 cutoff views, including exact.'],['On time first',f'{sum(int(r["paired"]) for r in evidence):,} / {n:,}','Uses later pregame evidence only for gaps.'],['Absolute nearest pregame',f'{sum(int(r["paired"]) for r in closest):,} / {sum(int(r["fixtures"]) for r in closest):,}','Tracks signed differences on the closest recorded quote.'],['Two-team YES coverage','579 / 579','193 completed regular-season fixtures × 3 early times, each with a quote or a gap.']]
+        f=OUT/'frontier-verification.json';extras=''
+        if f.exists():
+            receipt2=obj(f);rv.append(['Registered cross-sport intake',str(receipt2.get('transfer_through',''))+' / '+str(receipt2.get('transfer_through','')),'Registry cutoff for the newly reviewed portfolio.'])
+            extras=dl('frontier-verification.json','Validation evidence and file hashes')
+        source=OUT/'expanded-source-counters.json'
+        if source.exists():
+            ca=obj(source)
+            for nm,r in ca.get('counters',{}).items():rv.append([enc(nm),str(r['done'])+' / '+str(r['total']),enc(r['scope'])])
+        cutoff=sec('All-fixture evidence and research',table(ch,rv)+'<div class="actions">'+dl('coverage.html','Explore all 193 games')+extras+'</div>')+cutoff
+    newqa=OUT/'all-fixture-owner-release.json'
+    if newqa.is_file():
+        qa=obj(newqa);rr=qa.get('runs',[]);cells=[]
+        for item in rr:
+            cells.append([enc(item['kind']),enc(item['stages']),enc(item['substages']),enc(item.get('studies','')),enc(item.get('tasks',''))])
+        if cells:cutoff=sec('All-fixture owner qualification',table(['Run','Stages','Substages','Studies','Scientific tasks'],cells)+'<div class="actions">'+dl(qa['url'],'Release and executable guard')+dl(qa['qualification_url'],'Signed verification')+'</div>')+cutoff
     return doc('progress','Run progress',f'Saved NFL owner checkpoint and publication coverage. Paid source checked {clock(receipt["latest_provider_completed_utc"])}.',cutoff+sec('Earlier qualified owner executable',qbody)+sec('Most recent production checkpoint',previous)+sec('Board and source coverage',tbl)+sec('Historical 2025 expansion',archive)+sec('Execution evidence','<div class="actions">'+dl('latest-source-recovery.json','Verified checkpoint')+dl('latest-provider-checks.csv','79 event checks')+dl('champion-receipt.json','Signed champion issue receipt')+dl('comparison-board-receipt.json','Publication file hashes')+'</div>'))
 
 def write_md(champs,ranked,score,manifest):
@@ -301,6 +329,8 @@ def render(data,output):
     from types import SimpleNamespace
     helper=SimpleNamespace(doc=doc,dl=dl,sec=sec,table=table)
     pages['cutoffs']=horizon_view.draw(OUT,helper,fixture,champs,obj(data/'champion-receipt.json')['as_of_utc'])
+    import fixture_review
+    pages['coverage']=fixture_review.render(OUT,helper)
     for section,page in pages.items():(OUT/OPEN[section]).write_text(page)
     merged=[]
     for ch in champs:
@@ -315,7 +345,7 @@ def render(data,output):
     write_md(champs,ranks,score,manifest)
     report_files=[*OPEN.values(),'README.md','weekly-results.md','weekly-promoted-validation.csv','current-model-comparison.csv','week-picks.csv','2026-model-comparison-by-game.csv','picks.csv'];data_files=['cutoff-calendar.csv','horizon_view.py','preseason-earlier-receipt.json','owner-qualification.json','rank-feature-details.json','champion-picks.csv','champion-receipt.json','rankings.csv','ranked-game-picks.csv','weekly-freezes.csv','source-issues/20261208T212209Z/week-picks.csv','latest-provider-checks.csv','season-market-census.csv']
     manifest['files']={n:sha(OUT/n) for n in report_files}
-    data_files.extend(v.name for pat in ('t15-certified-*','independent-decision-audit.json','cutoff-processing-counters.json','forecast-cutoff-release.json','cutoffs-*.csv','cutoffs-scores.csv.gz','team-yes-scores.csv.gz','cutoffs-source-per-pick.csv.gz','team-yes-source-per-pick.csv.gz','cutoffs-verification.json','team-yes*.csv','team-yes-verification.json','team-winner-registration.json') for v in OUT.glob(pat)); manifest['files'].update({n:sha(OUT/n) for n in data_files});(OUT/'comparison-board-receipt.json').write_text(json.dumps(manifest,indent=2,sort_keys=True)+'\n')
+    data_files.extend(v.name for pat in ('fixture-review*','fixture_review.py','fixture-cutoff-coverage*','nearest-*','frontier-*','sports-all-games*','t15-certified-*','independent-decision-audit.json','cutoff-processing-counters.json','forecast-cutoff-release.json','cutoffs-*.csv','cutoffs-scores.csv.gz','team-yes-scores.csv.gz','cutoffs-source-per-pick.csv.gz','team-yes-source-per-pick.csv.gz','cutoffs-verification.json','team-yes*.csv','team-yes-verification.json','team-winner-registration.json') for v in OUT.glob(pat)); manifest['files'].update({n:sha(OUT/n) for n in data_files});(OUT/'comparison-board-receipt.json').write_text(json.dumps(manifest,indent=2,sort_keys=True)+'\n')
 if __name__=='__main__':
     import argparse
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--data',type=Path,required=True);ap.add_argument('--output',type=Path,required=True);a=ap.parse_args();render(a.data,a.output)
