@@ -36,7 +36,7 @@ The held roster covers archived team and drive feature panels, raw and calibrate
 
 Transfer intake closes at source register 222. New NFL tests use the saved N231 probabilities, independent sport score/rest law, original archived families and earlier-settled market-offset ridge calibration. All 165 common certified fixtures appear once per market. For the strict T−120 three-source receiver, the full archived contributing roster has zero qualifying original issue timestamps. All decisions in that lane follow its market fallback. Nine N231 original forecast clocks qualify per market. Weekly validation checks source availability at each quote and labels reconstructed or recorded inputs. The underlying source receipts preserve the distinction.
 
-[Transfer-by-transfer disposition](donor-intake.json) · [Earlier 195–213 scientific comparison](../../v15-owner-20261208-projection-audit/validation/) · [Preseason EPA decisions](epa-reprice-game-picks.csv) · [Preseason EPA summary](epa-reprice-scorecards.csv)
+[Transfer-by-transfer disposition](donor-intake.json) · [Later register entries and actual weekly nominations](transfer-closure.md) · [Earlier 195–213 scientific comparison](../../v15-owner-20261208-projection-audit/validation/) · [Preseason EPA decisions](epa-reprice-game-picks.csv) · [Preseason EPA summary](epa-reprice-scorecards.csv)
 
 ## Reproduction and audit
 
