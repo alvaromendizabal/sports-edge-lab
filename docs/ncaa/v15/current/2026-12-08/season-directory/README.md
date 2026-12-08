@@ -28,7 +28,7 @@ Eight men’s finals had no tip in the current NCAA date feed. Pregame school an
 
 The 9:36 a.m. market refresh exhausted the listed changes and all open pages for the six Kalshi series against the prior complete inventory. The all-year registry contains 29,207 listings. Ticker dates identify the 2026–27 market season. Metadata establishes listing identity. Source prices, exact-cutoff proof, outcome and an eligible forecast are checked independently. [Six-series page times, counts and SHA-256](evidence/catalog-update-0936.json) · [All-year event registry](evidence/catalog-events-0936.csv.gz) · [Initial 155-page all-status and open scan](evidence/catalog-pages.csv)
 
-The 9:38 a.m. Pacific pregame release supplies the latest priced winner, spread and total or a named missing input for each of the 638 December 8–15 fixtures. [Men’s picks](../quotes-0938/ncaam.md) · [Women’s picks](../quotes-0938/ncaaw.md) · [All completed-game validation rows and missing inputs](../paired-validation-0938/README.md)
+The 9:38 a.m. Pacific pregame release supplies the latest priced winner, spread and total or a named missing input for each of the 638 December 8–15 fixtures. [Men’s picks](../quotes-0938/ncaam.md) · [Women’s picks](../quotes-0938/ncaaw.md) · [Latest 9,740 matched combinations and every missing input](../paired-validation-0956/README.md) · [9,739-row frozen challenger population](../paired-validation-0938/README.md)
 
 ## Browse the full schedule by Pacific month
 
