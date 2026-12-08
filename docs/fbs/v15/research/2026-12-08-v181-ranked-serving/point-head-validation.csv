@@ -1,0 +1,13 @@
+fixture_source,market,evidence,raw_point_correct,deployed_policy_correct,matched_kalshi_correct,graded,directions_different,unpriced_or_outside_cohort
+Matching original kickoff,winner,all paired by cutoff,681,688,685,882,31,11
+Matching original kickoff,winner,certified exact,610,617,614,809,31,84
+Matching original kickoff,spread,all paired by cutoff,477,484,455,893,41,0
+Matching original kickoff,spread,certified exact,350,355,326,650,25,243
+Matching original kickoff,total,all paired by cutoff,429,475,444,893,478,0
+Matching original kickoff,total,certified exact,280,311,297,598,327,295
+Superseded kickoff preview,winner,all paired by cutoff,5,7,7,8,2,0
+Superseded kickoff preview,winner,certified exact,4,6,6,7,2,1
+Superseded kickoff preview,spread,all paired by cutoff,4,4,5,8,2,0
+Superseded kickoff preview,spread,certified exact,4,4,5,8,2,0
+Superseded kickoff preview,total,all paired by cutoff,4,5,3,8,5,0
+Superseded kickoff preview,total,certified exact,4,5,3,8,5,0
