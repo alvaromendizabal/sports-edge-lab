@@ -1,0 +1,88 @@
+[
+  {
+    "season": 2026,
+    "kind": "winner",
+    "proof": "combined_observed",
+    "graded": 901,
+    "correct": 704,
+    "best_sources": [
+      "native_calibration",
+      "ridge2020/half_book_margin/192"
+    ],
+    "matched_n": 874,
+    "overall_leader_matched_model": 678,
+    "best_complete_matched_correct": 680,
+    "matched_kalshi": 677,
+    "additional_for_70": 0,
+    "unique_champion_established": false,
+    "comparison": "Retrospective on held 2026 games"
+  },
+  {
+    "season": 2026,
+    "kind": "spread",
+    "proof": "combined_observed",
+    "graded": 899,
+    "correct": 484,
+    "best_sources": [
+      "archive_else_half__joint_margin_21be93b59987"
+    ],
+    "matched_n": 899,
+    "overall_leader_matched_model": 484,
+    "best_complete_matched_correct": 484,
+    "matched_kalshi": 460,
+    "additional_for_70": 146,
+    "unique_champion_established": false,
+    "comparison": "Retrospective on held 2026 games"
+  },
+  {
+    "season": 2026,
+    "kind": "total",
+    "proof": "combined_observed",
+    "graded": 900,
+    "correct": 478,
+    "best_sources": [
+      "earlier_season/pooled_opponents/ridge_2016"
+    ],
+    "matched_n": 900,
+    "overall_leader_matched_model": 478,
+    "best_complete_matched_correct": 478,
+    "matched_kalshi": 446,
+    "additional_for_70": 152,
+    "unique_champion_established": false,
+    "comparison": "Retrospective on held 2026 games"
+  },
+  {
+    "season": 2026,
+    "kind": "spread",
+    "proof": "certified",
+    "graded": 658,
+    "correct": 355,
+    "best_sources": [
+      "archive_else_half__joint_margin_a57b871ec2a9"
+    ],
+    "matched_n": 658,
+    "overall_leader_matched_model": 355,
+    "best_complete_matched_correct": 355,
+    "matched_kalshi": 331,
+    "additional_for_70": 106,
+    "unique_champion_established": false,
+    "comparison": "Retrospective on held 2026 games"
+  },
+  {
+    "season": 2026,
+    "kind": "total",
+    "proof": "certified",
+    "graded": 606,
+    "correct": 336,
+    "best_sources": [
+      "family disagreement / earlier_season / pooled_opponents / ridge_2016"
+    ],
+    "matched_n": 606,
+    "overall_leader_matched_model": 336,
+    "best_complete_matched_correct": 336,
+    "matched_kalshi": 300,
+    "additional_for_70": 89,
+    "unique_champion_established": false,
+    "comparison": "Retrospective on held 2026 games"
+  }
+]
