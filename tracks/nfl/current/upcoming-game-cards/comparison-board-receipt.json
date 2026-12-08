@@ -1,51 +1,38 @@
 {
-  "source_checkpoint": "20261208T200729Z-43fa2fddf6",
-  "paid_capture_utc": "2026-12-08T20:28:29.225554+00:00",
-  "board_signed_utc": "2026-12-08T20:28:56.836936+00:00",
-  "reviewed_totals_signed_utc": "2026-12-08T20:29:26.871935+00:00",
-  "reviewed_spreads_signed_utc": "2026-12-08T20:30:15.817957+00:00",
-  "held_pair_lookback_resolution": 0,
-  "fixtures": 321,
-  "fixture_markets": 963,
-  "upcoming_compared": 45,
-  "historical_compared": 579,
-  "projected_score_heads_verified": 45,
-  "content_sha256": {
-    "index.html": "8bb21ebeac5b50b4394e7882a1e797ef065b69dcd68147e098ac3b2b80f10c8f",
-    "dashboard.html": "91394e4e3b829a21a836a2b1fbbc8909eb44f9b1f5a1b4587ea559d98b3101a9",
-    "historical-picks.html": "921fe27e908b4f40b936e569c80580b64f3303f910f60b578c696aaa104cadec",
-    "season.html": "12e739b58af63d93f4a7bd6261914b4e7f25722513678769d2fdc1ec5cf7ea58",
-    "week-picks.csv": "4cddda35ad7d1c408e1cb0e8112d5f1176385586e6a31327259b5d9b50403b3a",
-    "week14-frozen-totals.csv": "e5e953f8d7cc21d58a012a81acd4afb63cafe9e81aa3a08afea9152eed80e9a4",
-    "reviewed-winner-spread-issues.csv": "5f1fd1f62dc24bb6629439d23fc30e07aca79fe64f05997479e246dffa3a8981",
-    "current-model-comparison.csv": "e0c792409412db9be2bd3c3d8d37c2f185cb628dc95643dac388f6237cff5797",
-    "2026-model-comparison-by-game.csv": "e13413315ffb0e12faab30ac50f1e8b7aa00fdf7cd0f8adcb7b3ad23bcbf8e8b",
-    "projection-saved-game-audit.csv": "2d9f725e3239fe7a3b23866555595316dda8c0d9141a2e69dcd8a72a4d5babe0",
-    "held-pair-historical-lookback.csv": "8c24b8ef6e375d5b83256004b68bd11911b4f8ec5aac8f0c3afc85023e0d2d8a",
-    "held-pair-historical-lookback.json": "58ffdae7c45dc22f60a029cb1827911f42bef0284c928b2629fce126fb6c2cdd",
-    "README.md": "de9b1b67ca10991f1900cbbcc1deb3d99fc65bb8807fae6d1572b50433c4dd5c",
-    "weekly-results.md": "2f186b3a5eae1097f0db1d1e9bccd12069b951f75de1ab1d53de305b5ae07a6b",
-    "n231-pmf-game-markets.csv": "1423a8e532df2cfaabd725843f8eeafc3cf71b3e17792ee065040f733329179a",
-    "n231-pmf-verification.json": "6bc03bf6f4ba5334bbd7a3a3c85cb2fde2d92bd5a91836cb67d3a02bf3194792",
-    "n231-pmf-scorecards.csv": "99f95fdddad97de5eb4b72d8f570fc192508901a3fb661136111861639ecbf33"
-  },
-  "distribution_replay_scope": "Archived original fitted distributions at signed 2026 contract lines; per-game replay issue clocks unrecorded",
-  "distribution_replay_record_by_market": {
-    "winner": {
-      "correct": 126,
-      "graded": 192
-    },
-    "spread": {
-      "correct": 95,
-      "graded": 193
-    },
-    "total": {
-      "correct": 98,
-      "graded": 193
-    }
-  },
-  "distribution_replay_probabilities": 579,
-  "distribution_replay_binary_grades": 578,
-  "distribution_replay_validation_source": "6bc03bf6f4ba5334bbd7a3a3c85cb2fde2d92bd5a91836cb67d3a02bf3194792",
-  "current_primary_issues_sha256": "4cddda35ad7d1c408e1cb0e8112d5f1176385586e6a31327259b5d9b50403b3a"
+  "latest_run": "20261208T210007Z-8672b7e357",
+  "market_capture_utc": "2026-12-08T21:21:32.785609+00:00",
+  "forecast_source_issued_utc": "2026-12-08T21:22:09.693400+00:00",
+  "fixture_rows": 321,
+  "market_rows": 963,
+  "binary_grades": 578,
+  "matched_week_games": 15,
+  "issued_primary_selections": 45,
+  "picked_on_source_sha256": "10cbaba828b3736738c82a5649ad6517da591262721ea9db1d23de4caed03f5b",
+  "champion_rows_sha256": "b23c9c698bf074eaabbc8db26fc8d8badc7a5ca462b9a38e71ff32c81deee6c9",
+  "ranked_game_rows_sha256": "1234411b1602de7436e5b85a7882e1e3b746141ab80c5b3cd437eeee5ed6a3e6",
+  "top_five_ranks": 15,
+  "role_source": "Highest ranked eligible reviewed setting for each market; earlier-locked selection reported separately.",
+  "files": {
+    "index.html": "d302e67b7449cecd851d648f08f963c3a975aa5be619325619b815b8d7c80831",
+    "rankings.html": "cde7e93da24be565fef064f39ed62212959d3871e2763b14e85344a9538dd2bc",
+    "weeks.html": "ee4407c4d055998d693f6731aa50e4c8e43a930aa5d376ba9fa6efbb7ca3939b",
+    "historical-picks.html": "91bf8f5db8255f0b7e44073384ab67c2fca843d2eb72baccc01940ee5d6c5c2a",
+    "season.html": "1febaac038eef77c2dd42849da8311151018ae3430991506336d0ec6b2944a5b",
+    "progress.html": "ef246c4b37c9f7cc417fed83fb129a6e89933b4a014b0a50f26b903683adb8ce",
+    "README.md": "ae23a99245954bde6252bef475b2bdad02700e52102c127a3d59e7ff15fda85d",
+    "weekly-results.md": "2437ae00e04e5aa31500f07fbed4fa43be74daaf2fc7c19e61e434f0090f7849",
+    "weekly-promoted-validation.csv": "48006fdeb41b8df5d6fbd76f3a333c50bc4c9591f918cc29c1cf503a20b0ed53",
+    "current-model-comparison.csv": "d50be90793a67af0e55015635a37d967d2115ca1181871831058148b30b1e466",
+    "week-picks.csv": "d50be90793a67af0e55015635a37d967d2115ca1181871831058148b30b1e466",
+    "2026-model-comparison-by-game.csv": "e2c85bb83bdc55330da0b6b29d7c619020c9e86b57f8752b3c268dc66e361336",
+    "picks.csv": "d50be90793a67af0e55015635a37d967d2115ca1181871831058148b30b1e466",
+    "champion-picks.csv": "b23c9c698bf074eaabbc8db26fc8d8badc7a5ca462b9a38e71ff32c81deee6c9",
+    "champion-receipt.json": "d9e23caea5b874a61fd8b4edfbda609b17db59fa79ee1c7efa6a6fb116c5f4bf",
+    "rankings.csv": "f8364eb7260de6db4bdb527693f434fd17f44b7f9441b9e38b6a3fe5fff67bb5",
+    "ranked-game-picks.csv": "1234411b1602de7436e5b85a7882e1e3b746141ab80c5b3cd437eeee5ed6a3e6",
+    "weekly-freezes.csv": "6989435fd2467b3654e6bf11b5e5ed1fe9f0f374b3a839b42ea2d3db36bfe234",
+    "source-issues/20261208T212209Z/week-picks.csv": "10cbaba828b3736738c82a5649ad6517da591262721ea9db1d23de4caed03f5b",
+    "latest-provider-checks.csv": "4bc7e56e7db1f41c93d9b3263f8b6d006a8e4def6a7e4185c88706aaaa99ee12",
+    "season-market-census.csv": "59e4c0ab327f9ce7a18087618af69dcd339f8453610bdddd9863bf066c36f6bc"
+  }
 }

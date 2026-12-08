@@ -1,11 +1,11 @@
 {
-  "capture_utc": "2026-12-08T20:26:49.145047+00:00",
+  "capture_utc": "2026-12-08T21:21:13.862793+00:00",
   "catalog_complete_for_series": [
     "KXNFLGAME",
     "KXNFLSPREAD",
     "KXNFLTOTAL"
   ],
-  "separate_milestone_capture_utc": "2026-12-08T20:26:13.275281+00:00",
+  "separate_milestone_capture_utc": "2026-12-08T21:20:27.746613+00:00",
   "all_series_cursors_exhausted": true,
   "regular": {
     "official_games": 272,
@@ -62,7 +62,7 @@
   "all_years_series_event_ids": 1722,
   "all_years_event_suffixes": 609,
   "current_milestones": 273,
-  "linked_events_across_market_types": 16017,
+  "linked_events_across_market_types": 16026,
   "current_scope_unmatched": 0,
   "unmatched_milestones": 0,
   "official_phase_precedence": [

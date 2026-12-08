@@ -1,165 +1,165 @@
-# NFL picks · December 8–15, 2026
+# NFL primary picks · December 8–15, 2026
 
-[Interactive game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Week-by-week results](weekly-results.md) · [Every seasonal contract](season-market-census.csv)
+[Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Model rankings](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/rankings.html) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weeks.html) · [All 193 completed games](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/historical-picks.html)
 
-All times below are Pacific. The latest paid sweep completed December 8 at 12:28:29 p.m. It covered 79 future event IDs. There are 15 games in the eight-day window. Fourteen supplied paired spreads and totals. The 15 saved winner issues and two LAC–LV line issues retain their earlier paired quotes.
+The primary winner, spread and total selections come from the highest-ranked reviewed setting for each market. Their validation uses signed paired contracts. Score estimates have their separately named underlying distributions.
 
-On the selected lines, the reconstructed N231 distributions called 126/192 (65.6%) winners, 95/193 (49.2%) spreads and 98/193 (50.8%) totals correctly. These probabilities reconstruct the fitted model at the signed contract strike. Each reported probability is for the selected side. The archive has no per-game original issue clock for this reconstruction. Pregame distributions issued for 13 games per market have their own clocks.
+Paid quote sweep completed Dec 8, 1:21:32 PM PT. All 79 upcoming event IDs checked.
 
-Reconstructed N231 mean-score picks on all observed contracts scored 126/192 winners (65.6%), 95/193 spreads (49.2%) and 94/193 totals (48.7%). The archived fits lack individual pregame issue clocks. The 13 games with original pregame distributions scored 8/13 winners, 4/13 spreads and 8/13 totals. The fixed shorter-payout control scored 130/192, 100/193 and 101/193. Only Dallas–Seattle has an independently issued original N231 side on each of the three graded contracts.
+| Market | Promoted model | Exact correct / graded | Fixed Kalshi |
+|---|---|---|---|
+| Winner | Team residuals · prior 2 · weight 1.0 | 138/191 | 129/191 |
+| Spread | Huber/Ridge · Alternate-price curve · 0.525 | 115/192 | 99/192 |
+| Total | Inverted Extra Trees · cutoff 9/20 | 122/192 | 101/192 |
 
-## MIN at NE · Dec 10, 5:15:00 PM PT
+## Minnesota Vikings at New England Patriots · Dec 10, 5:15:00 PM PT
 
-Projected score **MIN 21.3 · NE 20.9** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **MIN 21.3 · NE 20.9** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | MIN 51.4% | MIN 68.9% | MIN | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | NE +4.5 63.1% | MIN -4.5 51.1% | MIN -4.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Over 39.5 58.5% | Over 39.5 50.4% | Over 39.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **MIN** | 1.45× | MIN | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **NE +4.5** | 2.00× | MIN -4.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Under 39.5** | 2.00× | Over 39.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## ATL at CLE · Dec 13, 10:00:00 AM PT
+## Atlanta Falcons at Cleveland Browns · Dec 13, 10:00:00 AM PT
 
-Projected score **ATL 18.6 · CLE 22.9** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **ATL 18.6 · CLE 22.9** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | CLE 64.2% | CLE 75.2% | CLE | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | ATL +4.5 50.6% | CLE -4.5 51.7% | CLE -4.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Over 35.5 65.1% | Under 35.5 55.0% | Over 35.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **CLE** | 1.47× | CLE | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **ATL +4.5** | 2.00× | CLE -4.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Under 35.5** | 2.00× | Over 35.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## CHI at MIA · Dec 13, 10:00:00 AM PT
+## Chicago Bears at Miami Dolphins · Dec 13, 10:00:00 AM PT
 
-Projected score **CHI 25.7 · MIA 19.1** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **CHI 25.7 · MIA 19.1** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | CHI 70.8% | CHI 100.0% | CHI | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | MIA +16.5 78.6% | CHI -16.5 52.4% | CHI -16.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Over 42.5 55.4% | Over 42.5 54.4% | Over 42.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **CHI** | 1.08× | CHI | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Signed selection | **CHI -16.5** | 1.85× | CHI -16.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 42.5** | 1.92× | Over 42.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## DEN at NYJ · Dec 13, 10:00:00 AM PT
+## Denver Broncos at New York Jets · Dec 13, 10:00:00 AM PT
 
-Projected score **DEN 23.9 · NYJ 18.1** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **DEN 23.9 · NYJ 18.1** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | DEN 68.8% | DEN 74.2% | DEN | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | DEN -2.5 60.8% | NYJ +2.5 50.1% | DEN -2.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Under 42.5 52.9% | Over 42.5 55.9% | Over 42.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **DEN** | 1.64× | DEN | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **DEN -2.5** | 1.92× | DEN -2.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 42.5** | 1.92× | Over 42.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## HOU at WAS · Dec 13, 10:00:00 AM PT
+## Houston Texans at Washington Commanders · Dec 13, 10:00:00 AM PT
 
-Projected score **HOU 23.4 · WAS 22.2** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **HOU 23.4 · WAS 22.2** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | HOU 54.3% | HOU 54.2% | HOU | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | WAS +2.5 54.0% | WAS +2.5 50.1% | HOU -2.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Over 44.5 53.1% | Over 44.5 53.3% | Over 44.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **HOU** | 1.67× | HOU | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **HOU -2.5** | 1.89× | HOU -2.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 44.5** | 1.92× | Over 44.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## IND at PHI · Dec 13, 10:00:00 AM PT
+## Indianapolis Colts at Philadelphia Eagles · Dec 13, 10:00:00 AM PT
 
-Projected score **IND 17.7 · PHI 26.1** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **IND 17.7 · PHI 26.1** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | PHI 75.6% | PHI 60.6% | PHI | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | PHI -2.5 68.4% | PHI -2.5 52.4% | PHI -2.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Over 41.5 56.1% | Under 41.5 51.5% | Under 41.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **PHI** | 1.64× | PHI | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Signed selection | **PHI -2.5** | 1.82× | PHI -2.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 41.5** | 2.00× | Under 41.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## KC at CIN · Dec 13, 10:00:00 AM PT
+## Kansas City Chiefs at Cincinnati Bengals · Dec 13, 10:00:00 AM PT
 
-Projected score **KC 23.4 · CIN 23.3** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **KC 23.4 · CIN 23.3** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | KC 50.3% | KC 53.5% | KC | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | CIN +2.5 57.9% | KC -2.5 50.3% | KC -2.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Under 47.5 56.1% | Over 47.5 62.5% | Over 47.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **KC** | 1.79× | KC | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **CIN +2.5** | 2.08× | KC -2.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 47.5** | 1.96× | Over 47.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## NO at CAR · Dec 13, 10:00:00 AM PT
+## New Orleans Saints at Carolina Panthers · Dec 13, 10:00:00 AM PT
 
-Projected score **NO 21.6 · CAR 27.8** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **NO 21.6 · CAR 27.8** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | CAR 69.8% | CAR 77.2% | CAR | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | CAR -5.5 52.4% | CAR -5.5 52.0% | CAR -5.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Over 45.5 61.8% | Over 45.5 57.6% | Over 45.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **CAR** | 1.41× | CAR | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **NO +5.5** | 2.00× | CAR -5.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 45.5** | 1.96× | Over 45.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## TB at BAL · Dec 13, 10:00:00 AM PT
+## Tampa Bay Buccaneers at Baltimore Ravens · Dec 13, 10:00:00 AM PT
 
-Projected score **TB 22.4 · BAL 23.1** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **TB 22.4 · BAL 23.1** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | BAL 52.4% | TB 52.1% | BAL | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | TB +2.5 55.8% | TB +2.5 52.6% | TB +2.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Over 43.5 53.0% | Under 43.5 51.9% | Under 43.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **TB** | 2.22× | BAL | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **TB +2.5** | 1.96× | TB +2.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 43.5** | 2.00× | Under 43.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## TEN at DET · Dec 13, 10:00:00 AM PT
+## Tennessee Titans at Detroit Lions · Dec 13, 10:00:00 AM PT
 
-Projected score **TEN 18.0 · DET 33.9** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **TEN 18.0 · DET 33.9** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | DET 89.5% | DET 86.9% | DET | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | DET -9.5 70.0% | DET -9.5 51.2% | TEN +9.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Under 54.5 59.2% | Over 54.5 63.6% | Over 54.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **DET** | 1.23× | DET | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **TEN +9.5** | 1.92× | TEN +9.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 54.5** | 1.96× | Under 54.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## LAC at LV · Dec 13, 1:05:00 PM PT
+## Los Angeles Chargers at Las Vegas Raiders · Dec 13, 1:05:00 PM PT
 
-Projected score **LAC 19.2 · LV 20.7** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **LAC 19.2 · LV 20.7** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | LV 55.0% | LV 69.4% | LV | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | LAC +3.5 56.6% | No current issue | LAC +3.5 | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / — |
-| Total | Under 43.5 66.6% | No current issue | Over 43.5 | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | — / — |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **LV** | 1.56× | LV | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **LAC +3.5** | 1.89× | LAC +3.5 | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 43.5** | 1.89× | Over 43.5 | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
 
-## LA at SF · Dec 13, 1:25:00 PM PT
+## Los Angeles Rams at San Francisco 49ers · Dec 13, 1:25:00 PM PT
 
-Projected score **LA 20.4 · SF 27.1** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **LA 20.4 · SF 27.1** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | SF 71.1% | SF 79.5% | SF | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | SF -6.5 50.5% | LA +6.5 50.4% | LA +6.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Over 46.5 51.4% | Over 46.5 53.3% | Over 46.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **SF** | 1.43× | SF | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **LA +6.5** | 1.92× | LA +6.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 46.5** | 1.96× | Under 46.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## NYG at SEA · Dec 13, 1:25:00 PM PT
+## New York Giants at Seattle Seahawks · Dec 13, 1:25:00 PM PT
 
-Projected score **NYG 17.2 · SEA 25.6** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **NYG 17.2 · SEA 25.6** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | SEA 75.8% | SEA 66.8% | SEA | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | SEA -7.5 53.2% | NYG +7.5 51.1% | NYG +7.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Over 40.5 55.8% | Under 40.5 51.2% | Over 40.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **SEA** | 1.39× | SEA | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Signed selection | **SEA -6.5** | 1.85× | SEA -6.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Under 40.5** | 2.00× | Over 40.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## BUF at GB · Dec 13, 5:20:00 PM PT
+## Buffalo Bills at Green Bay Packers · Dec 13, 5:20:00 PM PT
 
-Projected score **BUF 24.9 · GB 20.2** from **N231 raw score distributions**. Forecast issued Dec 6, 11:54:59 AM PT.
+Independent score estimate **BUF 24.9 · GB 20.2** (N231 raw score distributions).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | BUF 65.5% | BUF 56.5% | BUF | Dec 7, 1:40:56 PM PT / Dec 7, 1:41:11 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | BUF -2.5 57.3% | GB +2.5 51.0% | BUF -2.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Under 49.5 68.0% | Over 49.5 61.8% | Under 49.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **BUF** | 1.72× | BUF | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **BUF -2.5** | 1.96× | BUF -2.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Over 49.5** | 2.04× | Under 49.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-## PIT at JAX · Dec 14, 5:15:00 PM PT
+## Pittsburgh Steelers at Jacksonville Jaguars · Dec 14, 5:15:00 PM PT
 
-Projected score **PIT 19.4 · JAX 26.6** from **NFL prior-season score-rate/rest R1**. Forecast issued Dec 7, 9:45:08 PM PT.
+Independent score estimate **PIT 19.4 · JAX 26.6** (2025 score-rate/rest model).
 
-| Market | Primary selection | Reviewed selection | Fixed Kalshi | Primary quote / issue (PT) | Reviewed quote / issue (PT) |
-|---|---|---|---|---|---|
-| Winner | JAX 73.1% | JAX 72.3% | JAX | Dec 7, 1:40:56 PM PT / Dec 7, 9:45:08 PM PT | Dec 7, 1:40:56 PM PT / Dec 7, 9:47:19 PM PT |
-| Spread | JAX -6.5 51.3% | JAX -6.5 51.8% | JAX -6.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:30:15 PM PT |
-| Total | Over 39.5 67.1% | Under 39.5 56.3% | Over 39.5 | Dec 8, 12:28:09 PM PT / Dec 8, 12:28:56 PM PT | Dec 8, 12:28:09 PM PT / Dec 8, 12:29:26 PM PT |
+| Market | Model / source | Primary pick | Gross payout | Fixed control | Quote (PT) | Issue (PT) |
+|---|---|---|---|---|---|---|
+| Winner | Team residual · paired winner price · Team-residual model | **JAX** | 1.37× | JAX | Dec 7, 1:40:56 PM PT | Dec 8, 1:32:58 PM PT |
+| Spread | Huber/Ridge · confidence-gated spread · Model forecast | **JAX -6.5** | 1.96× | JAX -6.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
+| Total | Reversed Extra Trees · totals · Model forecast | **Under 39.5** | 2.08× | Over 39.5 | Dec 8, 1:21:14 PM PT | Dec 8, 1:32:58 PM PT |
 
-[All model comparisons and clocks](current-model-comparison.csv) · [All 79 provider event checks](latest-provider-checks.csv) · [All historical decisions](model-comparison-games.csv) · [Archive of the first calibrated totals issues](prior-issues/20261208T193722Z/week14-frozen-totals.csv)
-
-[Every historical game, reconstructed N231 score pick, reviewed pick and settlement](2026-model-comparison-by-game.csv) · [Original N231 issued/distribution ledger](projection-saved-game-audit.csv) · [Historical paid lookback for 17 carried picks](held-pair-historical-lookback.csv)
-
-[Reconstructed N231 distribution at each signed contract](n231-pmf-game-markets.csv) · [Accuracy, Brier score and forward support](n231-pmf-scorecards.csv)
+[All primary picks and provenance](champion-picks.csv) · [Top five per market](rankings.csv) · [All weekly results](weekly-results.md) · [Every historical selection and settlement](2026-model-comparison-by-game.csv) · [Issue history](source-issues/20261208T212209Z/week-picks.csv) · [Official fixture-market inventory](season-market-census.csv)

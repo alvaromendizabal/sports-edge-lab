@@ -1,0 +1,10 @@
+{
+  "run_id": "20261208T210007Z-8672b7e357",
+  "manifest_sha256": "b3f6c98e5e7d0830d7b31b72c64c8061656d0b0363018af696f72911aa5835a1",
+  "part_sha256": "8d57a3870d8ca6477736cb2da96920c85dd26f1a7f49f1277bfca70073717288",
+  "bytes": 7636006,
+  "verified_members": 6125,
+  "package_sha256": null,
+  "status": "VERIFIED_PARTIAL_RESUMABLE",
+  "error": null
+}

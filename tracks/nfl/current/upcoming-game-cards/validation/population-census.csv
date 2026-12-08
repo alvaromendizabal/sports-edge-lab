@@ -1,0 +1,13 @@
+market,population,graded,control_correct,missing_from_193
+winner,observed,192,130,1
+winner,exact,191,129,2
+winner,certified,191,129,2
+winner,all_three_certified,165,109,28
+spread,observed,193,100,0
+spread,exact,192,99,1
+spread,certified,178,91,15
+spread,all_three_certified,165,85,28
+total,observed,193,101,0
+total,exact,192,101,1
+total,certified,175,89,18
+total,all_three_certified,165,83,28
