@@ -2,6 +2,8 @@
 
 ## December 8–15, 2026 · Pacific
 
+The R6 owner completed **30/30 steps** on the NBA SageMaker Space. The installed launcher now finds the qualified release from any directory. Each production return publishes the full fixture-by-market season table, and the longest validation step shows progress through ten named studies. [Launch instructions](launch.md) · [Qualification, recovery and release hashes](2026-12-08/release-5a3a64d68184.md) · [Registered challengers through entry 187](2026-12-08/family-committee/README.md)
+
 The R5 owner restored all five exact T−15 grades lost in a clean qualification of the previous candidate. The release has 338 matched grades in each market and market-wide proof for 259 spreads and 126 totals. [R5 qualification and SHA-256](2026-12-08/release-6edf1cd85eca.md) · [Launch the verified owner](launch.md)
 
 The December 8 census contains **1,231 NBA fixture IDs**, including 340 finals. The December 8–15 board covers 43 games. At 9:39:28 a.m. Pacific, The Odds API returned Kalshi quotes for Boston at Atlanta and San Antonio at Memphis. The 9:39 issue covers 94 two-sided candidate pairs, six new picks, 18 retained picks with their original clocks and 105 missing contract prices. Twenty-two of those 105 slots carry a separate winner forecast. At 9:40:21 a.m., the venue calendars showed 28 open venue-series events covering 20 official games.
