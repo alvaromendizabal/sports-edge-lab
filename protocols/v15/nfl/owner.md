@@ -1,6 +1,8 @@
 # NFL owner master prompt · V15
 
-[Qualified execution command and 41-substage progress dashboards](../../../tracks/nfl/current/research/v15-release-5d1e412a546e/README.md) · [Weekly winner calibration, matched spreads and totals, and every fixture](../../../tracks/nfl/current/research/v15-source-confidence-20261207/README.md) · [Published game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+[Qualified execution code, measured accuracy and 45-substage progress](../../../tracks/nfl/current/research/v15-release-7178b26c80e7/README.md) · [All game cards and current picks](../../../tracks/nfl/current/upcoming-game-cards/README.md) · [Live NFL dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+
+[Archived 41-substage executable and progress](../../../tracks/nfl/current/research/v15-release-5d1e412a546e/README.md) · [Weekly winner calibration, matched spreads and totals, and every fixture](../../../tracks/nfl/current/research/v15-source-confidence-20261207/README.md) · [Published game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
 [Previous 38-substage release](../../../tracks/nfl/current/research/v15-release-a10a311fed60/README.md) · [Previous 993-grade validation and six independent calls](../../../tracks/nfl/current/research/v15-weekly-expert-aggregation-20261207/README.md) · [Published game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
