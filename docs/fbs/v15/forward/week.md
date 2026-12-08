@@ -1,6 +1,6 @@
 # FBS picks for today and the next seven days
 
-Checked 2026-12-08T04:34:52.528519+00:00. All quote and issue times below are Pacific.
+Checked 2026-12-08T05:31:03.352746+00:00. All quote and issue times below are Pacific.
 
 | Date | Fixture | Market | Quote source | Pick | Probability | Quoted | Issued |
 |---|---|---|---|---|---:|---|---|
