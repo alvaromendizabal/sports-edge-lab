@@ -32,6 +32,12 @@
       "winner": 212
     },
     "new_finals": [],
+    "numeric_payouts_with_original_issue": 208,
+    "older_signed_numeric_payouts_recovered": {
+      "spread": 17,
+      "total": 17,
+      "winner": 14
+    },
     "prior_prices_kept": {
       "spread": 1,
       "winner": 50
@@ -52,9 +58,9 @@
     },
     "restored_owner_issues": 109,
     "sha256": {
-      "fixtures.csv.gz": "316778216eef6b6cc36d07d49eabff0e5a4886a4e5e6ea6ecf35eacf8097c53a",
+      "fixtures.csv.gz": "d1776161c84ea6520da34f4863c2a37c78699f06fe1ce7ec25952030057a50ca",
       "following-week.csv": "6f16168cb385180f6cc6e5a716017d9c7cbda42fed8bca693782546173df5c5b",
-      "week.csv": "5149790be7ed2e5b2bbc01cebc579e64007da62c188f74d439a128167bd3c98c"
+      "week.csv": "a12142eccbe061fd7d68ca5b101618064eb03ee643acc65b315c4f46d1f4df94"
     },
     "side_or_line_changed": {
       "spread": 2,

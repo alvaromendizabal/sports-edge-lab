@@ -28,6 +28,12 @@
         "winner": 212
       },
       "new_finals": [],
+      "numeric_payouts_with_original_issue": 208,
+      "older_signed_numeric_payouts_recovered": {
+        "spread": 17,
+        "total": 17,
+        "winner": 14
+      },
       "prior_prices_kept": {
         "spread": 1,
         "winner": 50
@@ -48,9 +54,9 @@
       },
       "restored_owner_issues": 109,
       "sha256": {
-        "fixtures.csv.gz": "316778216eef6b6cc36d07d49eabff0e5a4886a4e5e6ea6ecf35eacf8097c53a",
+        "fixtures.csv.gz": "d1776161c84ea6520da34f4863c2a37c78699f06fe1ce7ec25952030057a50ca",
         "following-week.csv": "6f16168cb385180f6cc6e5a716017d9c7cbda42fed8bca693782546173df5c5b",
-        "week.csv": "5149790be7ed2e5b2bbc01cebc579e64007da62c188f74d439a128167bd3c98c"
+        "week.csv": "a12142eccbe061fd7d68ca5b101618064eb03ee643acc65b315c4f46d1f4df94"
       },
       "side_or_line_changed": {
         "spread": 2,
@@ -108,6 +114,12 @@
         "winner": 193
       },
       "new_finals": [],
+      "numeric_payouts_with_original_issue": 115,
+      "older_signed_numeric_payouts_recovered": {
+        "spread": 15,
+        "total": 15,
+        "winner": 9
+      },
       "prior_prices_kept": {
         "spread": 2,
         "total": 3,
@@ -128,9 +140,9 @@
       },
       "restored_owner_issues": 0,
       "sha256": {
-        "fixtures.csv.gz": "dc7de439c12ae8e9f13fb22f05162d315b4b1ab202f3948583c5853b8cad2ada",
+        "fixtures.csv.gz": "b5f4bf8d9ee923c138d61685e5c9038e4a11b45b7992d4ba820e42fcc7c6b9bb",
         "following-week.csv": "2f2e22bcbc364cc6df927d7fb8faf2022fcead5154a4f6e2df8c4b77dca173cb",
-        "week.csv": "293e5bc59c5d056826aaba864e43e05af9f748d6396d547ffccf20c2905d14d6"
+        "week.csv": "82d9c9bc833bfc35370274d26c0513c278e9421d4388fc73856e6b7b02a6cc0a"
       },
       "side_or_line_changed": {},
       "signed_members": 3018,
@@ -178,5 +190,12 @@
   },
   "issue_utc": "2026-12-08T06:30:09.709941Z",
   "new_official_finals": 0,
-  "newly_reported_finals": []
+  "newly_reported_finals": [],
+  "original_numeric_payout_coverage": {
+    "original_receipt_utc_unavailable_among_recovered": 8,
+    "previously_graded_sets_reclassified": 0,
+    "quoted_issue_pairs": 323,
+    "recovered_signed_issue_gross": 87,
+    "verified_numeric_payouts": 323
+  }
 }
