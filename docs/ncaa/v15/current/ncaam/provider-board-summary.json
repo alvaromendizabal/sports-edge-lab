@@ -68,5 +68,21 @@
     "qualification_run_id": "20261208T030806658108Z",
     "qualification_receipt_sha256": "d9b695728fa9c1cd76e316fd33483890da7cd62ff17b86b5be619795a7bc0c09",
     "qualification_return_sha256": "f56c7586cbb87faae62c0ab35d167964bad90212656913ad2550cc057e81c634"
-  }
+  },
+  "last_board_amendment_utc": "2026-12-08T03:14:28.825730Z",
+  "latest_quote_evidence_utc": "2026-12-08T03:06:55+00:00",
+  "corrected_market_issues": [
+    {
+      "game_id": "ncaam:ncaa:contest:6655540",
+      "market": "total",
+      "quote": "2026-12-08T03:06:54Z",
+      "issue": "2026-12-08T03:14:28.825730Z"
+    },
+    {
+      "game_id": "ncaam:ncaa:contest:6655914",
+      "market": "total",
+      "quote": "2026-12-08T03:06:55Z",
+      "issue": "2026-12-08T03:14:28.825730Z"
+    }
+  ]
 }

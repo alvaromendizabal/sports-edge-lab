@@ -114,8 +114,9 @@
       },
       "updated_final": [],
       "source_game_ids_csv": "ncaam/week.csv",
-      "fixture_sha256": "6b32a44ab0a2761575e3f704daec21030f616d9c626210f2167029afe6d19a98",
-      "week_sha256": "7dd58232b074cb5d5ec23c8340103c2206704fac2825ded2ef41e09b37cec811"
+      "fixture_sha256": "6d6882fd3b69b4949b9993006b5c02fbd125327cda616214a26e73991cea0e23",
+      "week_sha256": "8fe26da95ee727a592687599339e1f8a5fbee396040b1931a0f71afc6a9b55c5",
+      "last_amendment_utc": "2026-12-08T03:14:28.825730Z"
     },
     "ncaaw": {
       "as_of": "2026-12-08T03:05:56.795861Z",
@@ -186,5 +187,27 @@
       "week_sha256": "4ee8a6b298d7fdc47540580b7ce1cb099f22a15c11577189ee639ea471eb7a2d"
     }
   },
-  "completion": "Every new quote/side/clock was reconstructed from recorded successful responses. Each source quote clock equals the latest eligible quote among the bulk plus all full-event responses captured in this qualification. Each surviving prior issue retains its earlier quote, side and issue clock."
+  "completion": "All latest Kalshi bulk and event responses were grouped by game, source quote timestamp and market. Every available primary and alternate line was reconstructed independently. The smaller gross payout, then the other payout, then ticker determined the winner. Two original total selections were superseded using their recorded source quotes. The other 108 selections retained their original issues.",
+  "previous_full_shape_issue_commit": "a1445bfdc868fcbd8f83b6744db3c664f75cd751",
+  "complete_menu_amendment_issued_utc": "2026-12-08T03:14:28.825730Z",
+  "full_current_replay": {
+    "fresh_compared": {
+      "winner": 38,
+      "spread": 29,
+      "total": 43
+    },
+    "original_correct": {
+      "winner": 38,
+      "spread": 29,
+      "total": 41
+    },
+    "listed_eligible_pairs": {
+      "spread": 295,
+      "total": 618
+    },
+    "strike_changes": 2,
+    "odds_only_changes": 0,
+    "source_menu_rows_sha256": "ccb2dd95e0f41e2910bbc7e264bf88c154212166af398ddd7949559b53deb3c9",
+    "amendment_receipt_sha256": "898afc1bd4cd1ed1e02b8e4e60e48f378bdd2a863a81767c0a8c812c927fe342"
+  }
 }

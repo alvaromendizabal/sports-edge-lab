@@ -1,0 +1,68 @@
+[
+  {
+    "game_id": "ncaam:ncaa:contest:6655540",
+    "away": "Omaha",
+    "home": "Texas Tech",
+    "market": "total",
+    "quote_time": "2026-12-08T03:06:54Z",
+    "reason": "strike changed",
+    "previous": {
+      "pick": "Over 144.5",
+      "issue": "2026-12-08T03:07:11.466691Z",
+      "yes_gross": "51/25",
+      "no_gross": "37/20",
+      "ticker": "KXNCAAMBTOTAL-26DEC08NEOMTTU-145",
+      "line": "289/2",
+      "source_sha256": "d8dfbac84bd816de84c1eef96934863140dd4fa2a23a61d0d6e54962c82b1253",
+      "received_at": "2026-12-08T03:07:09.264642Z"
+    },
+    "corrected": {
+      "pick": "Over 142.5",
+      "issue": "2026-12-08T03:14:28.825730Z",
+      "yes_gross": "37/20",
+      "no_gross": "52/25",
+      "ticker": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+      "line": "285/2",
+      "source_sha256": "063f648a1d06f2481f913fb2419e65f2a09256700a892bca4d9fdccaaad1f901",
+      "received_at": "2026-12-08T03:07:09.108658Z"
+    },
+    "source_menus": 14,
+    "matched_control_side": "YES",
+    "model_side": "YES",
+    "side_probability": 0.732883,
+    "previous_issue_commit": "a1445bfdc868fcbd8f83b6744db3c664f75cd751"
+  },
+  {
+    "game_id": "ncaam:ncaa:contest:6655914",
+    "away": "Southern Utah",
+    "home": "Washington",
+    "market": "total",
+    "quote_time": "2026-12-08T03:06:55Z",
+    "reason": "strike changed",
+    "previous": {
+      "pick": "Over 151.5",
+      "issue": "2026-12-08T03:07:11.744370Z",
+      "yes_gross": "51/25",
+      "no_gross": "37/20",
+      "ticker": "KXNCAAMBTOTAL-26DEC08SUUWASH-152",
+      "line": "303/2",
+      "source_sha256": "d8dfbac84bd816de84c1eef96934863140dd4fa2a23a61d0d6e54962c82b1253",
+      "received_at": "2026-12-08T03:07:09.264642Z"
+    },
+    "corrected": {
+      "pick": "Over 149.5",
+      "issue": "2026-12-08T03:14:28.825730Z",
+      "yes_gross": "37/20",
+      "no_gross": "51/25",
+      "ticker": "KXNCAAMBTOTAL-26DEC08SUUWASH-150",
+      "line": "299/2",
+      "source_sha256": "284550213147e64a40254c47bf5d13629e8b26e419a9048525e2b7153b087005",
+      "received_at": "2026-12-08T03:07:09.187948Z"
+    },
+    "source_menus": 14,
+    "matched_control_side": "YES",
+    "model_side": "YES",
+    "side_probability": 0.783632,
+    "previous_issue_commit": "a1445bfdc868fcbd8f83b6744db3c664f75cd751"
+  }
+]
