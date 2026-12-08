@@ -1,0 +1,7 @@
+game_id,market_scope,official_kickoff_utc,cutoff_utc,earliest_verified_snapshot_utc,latest_verified_snapshot_utc,prior_snapshots,additional_snapshots,unique_snapshots,kalshi_books_listed,new_spread_grades,new_total_grades
+2025_13_LV_LAC,"winner, spread, total, alternate spreads and alternate totals",2025-11-30T21:25:00+00:00,2025-11-30T21:10:00Z,2025-11-29T21:05:37Z,2025-11-30T21:05:37Z,28,8,36,0,0,0
+2025_14_PHI_LAC,"winner, spread, total, alternate spreads and alternate totals",2025-12-09T01:15:00+00:00,2025-12-09T01:00:00Z,2025-12-08T00:55:37Z,2025-12-09T00:55:37Z,28,8,36,0,0,0
+2025_15_LAC_KC,"winner, spread, total, alternate spreads and alternate totals",2025-12-14T18:00:00+00:00,2025-12-14T17:45:00Z,2025-12-13T17:40:38Z,2025-12-14T17:40:37Z,28,8,36,0,0,0
+2025_16_LAC_DAL,"winner, spread, total, alternate spreads and alternate totals",2025-12-21T18:00:00+00:00,2025-12-21T17:45:00Z,2025-12-20T17:40:37Z,2025-12-21T17:40:38Z,28,8,36,0,0,0
+2025_17_HOU_LAC,"winner, spread, total, alternate spreads and alternate totals",2025-12-27T21:30:00+00:00,2025-12-27T21:15:00Z,2025-12-26T21:10:37Z,2025-12-27T21:10:37Z,28,8,36,0,0,0
+2025_18_LAC_DEN,"winner, spread, total, alternate spreads and alternate totals",2026-01-04T21:25:00+00:00,2026-01-04T21:10:00Z,2026-01-03T21:05:37Z,2026-01-04T21:05:37Z,28,8,36,0,0,0
