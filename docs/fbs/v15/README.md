@@ -1,7 +1,7 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-[Live FBS dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Reviewed policies and weekly top five](research/2026-12-08-v181-ranked-serving/README.md) · [All 949 fixtures by week](weekly/README.md) · [V180 cross-sport results and 217-method register](research/2026-12-08-v180-registered-receivers/README.md) · [Launch qualified V180](owner-runs/v180-qualified/README.md) · [V179 release](owner-runs/v179-qualified/README.md) · [Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
+[Live FBS dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Reviewed policies and weekly top five](research/2026-12-08-v181-ranked-serving/README.md) · [All 949 fixtures by week](weekly/README.md) · [V180 cross-sport results and 217-method register](research/2026-12-08-v180-registered-receivers/README.md) · [Launch qualified V181](owner-runs/v181-qualified/README.md) · [V180 release](owner-runs/v180-qualified/README.md) · [V179 release](owner-runs/v179-qualified/README.md) · [Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
 
 As of December 08, 09:33 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
