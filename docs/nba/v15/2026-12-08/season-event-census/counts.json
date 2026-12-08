@@ -1,0 +1,50 @@
+{
+  "before_season_matchups": 67,
+  "complete_series": 5,
+  "counts_by_series_and_scope": {
+    "KXNBAGAME": {
+      "before season opener": 67,
+      "official final": 340,
+      "official scheduled": 20
+    },
+    "KXNBASPREAD": {
+      "before season opener": 67,
+      "official final": 340,
+      "official scheduled": 2
+    },
+    "KXNBATOTAL": {
+      "before season opener": 67,
+      "official final": 340,
+      "official scheduled": 2
+    },
+    "KXNBATOTALPRECISE": {
+      "official final": 170,
+      "official scheduled": 2
+    },
+    "KXNBAWINMARGIN": {
+      "official final": 340,
+      "official scheduled": 2
+    }
+  },
+  "first_observed": "2026-12-08T18:42:47.288415+00:00",
+  "gross_price_rule": "Maximum smaller two-sided gross payout, then maximum larger payout, then ascending canonical ticker.",
+  "in_season_unmatched": 0,
+  "last_observed": "2026-12-08T18:42:47.606005+00:00",
+  "matched_events": 1558,
+  "new_market_rows": 3693,
+  "official_finals": 340,
+  "official_finals_with_events": 340,
+  "official_games": 1231,
+  "official_games_with_events": 360,
+  "official_scheduled_with_events": 20,
+  "pages": 12,
+  "raw_events": 1759,
+  "raw_series_counts": {
+    "KXNBAGAME": 427,
+    "KXNBASPREAD": 409,
+    "KXNBATOTAL": 409,
+    "KXNBATOTALPRECISE": 172,
+    "KXNBAWINMARGIN": 342
+  },
+  "scheduled": 891
+}
