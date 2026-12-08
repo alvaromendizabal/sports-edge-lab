@@ -1,0 +1,31 @@
+season,market,population,model,rule,correct,graded,matched_control_correct,accuracy,model_only,control_only,earlier_same_ticker_pair,timing_direct,control_fallback,exact_native,wilson95_low,wilson95_high,paired_week95_low,paired_week95_high,additional_correct_for_70,independent_settled_grades,proven_best
+2026,winner,observed,Quote timing,Cutoff control,129,191,129,0.67539267,0,0,0,0,191,191,0.60609848,0.73777084,0.0,0.0,5,0,False
+2026,winner,observed,Quote timing,Earlier paired quote,129,191,129,0.67539267,0,0,0,0,191,191,0.60609848,0.73777084,0.0,0.0,5,0,False
+2026,winner,observed,Quote timing,Equal time average,129,191,129,0.67539267,0,0,0,0,191,191,0.60609848,0.73777084,0.0,0.0,5,0,False
+2026,winner,observed,Quote timing,Continuation,129,191,129,0.67539267,0,0,0,0,191,191,0.60609848,0.73777084,0.0,0.0,5,0,False
+2026,winner,observed,Quote timing,Reversal,129,191,129,0.67539267,0,0,0,0,191,191,0.60609848,0.73777084,0.0,0.0,5,0,False
+2026,winner,observed,Quote timing,Weekly earlier-settled choice,129,191,129,0.67539267,0,0,0,0,191,191,0.60609848,0.73777084,0.0,0.0,5,0,False
+2026,spread,observed,Quote timing,Cutoff control,99,192,99,0.515625,0,0,175,0,192,192,0.445325,0.58531202,0.0,0.0,36,0,False
+2026,spread,observed,Quote timing,Earlier paired quote,101,192,99,0.52604167,3,1,175,17,175,192,0.45559699,0.59546472,-0.01507538,0.04761905,34,0,False
+2026,spread,observed,Quote timing,Equal time average,100,192,99,0.52083333,2,1,175,17,175,192,0.45045726,0.59039211,-0.01507538,0.03157895,35,0,False
+2026,spread,observed,Quote timing,Continuation,98,192,99,0.51041667,1,2,175,17,175,192,0.4402002,0.58022448,-0.03092784,0.01578947,37,0,False
+2026,spread,observed,Quote timing,Reversal,101,192,99,0.52604167,4,2,175,17,175,192,0.45559699,0.59546472,-0.01570681,0.046875,34,0,False
+2026,spread,observed,Quote timing,Weekly earlier-settled choice,98,192,99,0.51041667,0,1,175,5,187,192,0.4402002,0.58022448,-0.01621622,0.0,37,0,False
+2026,spread,certified,Quote timing,Cutoff control,91,178,91,0.51123596,0,0,165,0,178,178,0.4383438,0.58365339,0.0,0.0,34,0,False
+2026,spread,certified,Quote timing,Earlier paired quote,93,178,91,0.52247191,3,1,165,14,164,178,0.44939631,0.59459806,-0.01630435,0.05084746,32,0,False
+2026,spread,certified,Quote timing,Equal time average,92,178,91,0.51685393,2,1,165,14,164,178,0.44386556,0.58913022,-0.01630435,0.03370787,33,0,False
+2026,spread,certified,Quote timing,Continuation,90,178,91,0.50561798,1,2,165,14,164,178,0.43283103,0.57816756,-0.03296703,0.01714286,35,0,False
+2026,spread,certified,Quote timing,Reversal,94,178,91,0.52808989,4,1,165,14,164,178,0.45493607,0.60005689,0.0,0.05142857,31,0,False
+2026,spread,certified,Quote timing,Weekly earlier-settled choice,91,178,91,0.51123596,0,0,165,4,174,178,0.4383438,0.58365339,0.0,0.0,34,0,False
+2026,total,observed,Quote timing,Cutoff control,101,192,101,0.52604167,0,0,174,0,192,192,0.45559699,0.59546472,0.0,0.0,34,0,False
+2026,total,observed,Quote timing,Earlier paired quote,100,192,101,0.52083333,2,3,174,16,176,192,0.45045726,0.59039211,-0.02747253,0.01970443,35,0,False
+2026,total,observed,Quote timing,Equal time average,100,192,101,0.52083333,2,3,174,16,176,192,0.45045726,0.59039211,-0.02747253,0.01970443,35,0,False
+2026,total,observed,Quote timing,Continuation,101,192,101,0.52604167,1,1,174,16,176,192,0.45559699,0.59546472,-0.01578947,0.01530612,34,0,False
+2026,total,observed,Quote timing,Reversal,100,192,101,0.52083333,6,7,174,16,176,192,0.45045726,0.59039211,-0.03645833,0.0257732,35,0,False
+2026,total,observed,Quote timing,Weekly earlier-settled choice,101,192,101,0.52604167,0,0,174,0,192,192,0.45559699,0.59546472,0.0,0.0,34,0,False
+2026,total,certified,Quote timing,Cutoff control,89,175,89,0.50857143,0,0,160,0,175,175,0.4351181,0.58165653,0.0,0.0,34,0,False
+2026,total,certified,Quote timing,Earlier paired quote,88,175,89,0.50285714,2,3,160,14,161,175,0.42951719,0.57607435,-0.0304878,0.02105263,35,0,False
+2026,total,certified,Quote timing,Equal time average,88,175,89,0.50285714,2,3,160,14,161,175,0.42951719,0.57607435,-0.0304878,0.02105263,35,0,False
+2026,total,certified,Quote timing,Continuation,89,175,89,0.50857143,1,1,160,14,161,175,0.4351181,0.58165653,-0.01704545,0.01685393,34,0,False
+2026,total,certified,Quote timing,Reversal,88,175,89,0.50285714,5,6,160,14,161,175,0.42951719,0.57607435,-0.03550296,0.02325581,35,0,False
+2026,total,certified,Quote timing,Weekly earlier-settled choice,89,175,89,0.50857143,0,0,160,0,175,175,0.4351181,0.58165653,0.0,0.0,34,0,False

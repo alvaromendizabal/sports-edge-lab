@@ -1,0 +1,104 @@
+market,family,method,setting,certified_correct,certified_graded,other_fixtures,full_lower_bound,full_upper_bound,full_denominator,needed_for_70_percent,max_possible_remaining_shortfall
+spread,Existing registered comparison,Additional direct votes and weekly offset,,89,178,14,89,103,192,135,32
+spread,Existing registered comparison,NBA and FBS archive representatives,,92,178,14,92,106,192,135,29
+spread,Existing registered comparison,Original-direction fixed settings,,100,178,14,100,114,192,135,21
+spread,Existing registered comparison,Weekly ablations,,91,178,14,91,105,192,135,30
+spread,Existing registered comparison,Registered owner scorecard,,97,178,14,97,111,192,135,24
+total,Existing registered comparison,Additional direct votes and weekly offset,,97,175,17,97,114,192,135,21
+total,Existing registered comparison,NBA and FBS archive representatives,,89,175,17,89,106,192,135,29
+total,Existing registered comparison,Original-direction fixed settings,,95,175,17,95,112,192,135,23
+total,Existing registered comparison,Weekly ablations,,93,175,17,93,110,192,135,25
+total,Existing registered comparison,Registered owner scorecard,,96,175,17,96,113,192,135,22
+spread,Existing registered comparison,Frozen registered NFL weekly incumbent,,86,178,14,86,100,192,135,35
+total,Existing registered comparison,Frozen registered NFL weekly incumbent,,92,175,17,92,109,192,135,26
+total,Existing registered comparison,"Separate-team totals, 5 pseudo-games",,82,175,17,82,99,192,135,36
+total,Existing registered comparison,"Separate-team totals, 2 pseudo-games",,83,175,17,83,100,192,135,35
+total,Existing registered comparison,"Separate-team totals, 10 pseudo-games",,83,175,17,83,100,192,135,35
+spread,Existing registered comparison,Same-game signed-margin transfer / Other market,,97,178,14,97,111,192,135,24
+spread,Existing registered comparison,Same-game signed-margin transfer / Equal blend,,95,178,14,95,109,192,135,26
+spread,Existing registered comparison,NBA paired score errors / all paired score errors,,86,178,14,86,100,192,135,35
+spread,Existing registered comparison,NBA paired score errors / 160 comparable score errors,,86,178,14,86,100,192,135,35
+spread,Existing registered comparison,NBA paired score errors / comparable errors with half Kalshi,,88,178,14,88,102,192,135,33
+total,Existing registered comparison,NBA paired score errors / all paired score errors,,80,175,17,80,97,192,135,38
+total,Existing registered comparison,NBA paired score errors / 160 comparable score errors,,80,175,17,80,97,192,135,38
+total,Existing registered comparison,NBA paired score errors / comparable errors with half Kalshi,,77,175,17,77,94,192,135,41
+spread,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_points,,88,178,14,88,102,192,135,33
+spread,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_distribution,,87,178,14,87,101,192,135,34
+spread,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_offense,,89,178,14,89,103,192,135,32
+spread,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_defense,,85,178,14,85,99,192,135,36
+spread,Existing registered comparison,Prior postseason NFL receiving rule / playoff2_distribution,,83,178,14,83,97,192,135,38
+spread,Existing registered comparison,Prior postseason NFL receiving rule / all4_distribution,,86,178,14,86,100,192,135,35
+spread,Existing registered comparison,Prior postseason NFL receiving rule / all4_points,,84,178,14,84,98,192,135,37
+spread,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_market_equal,,89,178,14,89,103,192,135,32
+spread,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_all4_equal,,89,178,14,89,103,192,135,32
+spread,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_all4_agreement,,87,178,14,87,101,192,135,34
+spread,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_on_postseason,,91,178,14,91,105,192,135,30
+spread,Existing registered comparison,Prior postseason NFL receiving rule / fixed_from_2025,,91,178,14,91,105,192,135,30
+spread,Existing registered comparison,Prior postseason NFL receiving rule / weekly_earlier_graded,,84,178,14,84,98,192,135,37
+total,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_points,,87,175,17,87,104,192,135,31
+total,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_distribution,,88,175,17,88,105,192,135,30
+total,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_offense,,89,175,17,89,106,192,135,29
+total,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_defense,,86,175,17,86,103,192,135,32
+total,Existing registered comparison,Prior postseason NFL receiving rule / playoff2_distribution,,83,175,17,83,100,192,135,35
+total,Existing registered comparison,Prior postseason NFL receiving rule / all4_distribution,,92,175,17,92,109,192,135,26
+total,Existing registered comparison,Prior postseason NFL receiving rule / all4_points,,89,175,17,89,106,192,135,29
+total,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_market_equal,,88,175,17,88,105,192,135,30
+total,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_all4_equal,,89,175,17,89,106,192,135,29
+total,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_all4_agreement,,91,175,17,91,108,192,135,27
+total,Existing registered comparison,Prior postseason NFL receiving rule / playoff4_on_postseason,,89,175,17,89,106,192,135,29
+total,Existing registered comparison,Prior postseason NFL receiving rule / fixed_from_2025,,89,175,17,89,106,192,135,29
+total,Existing registered comparison,Prior postseason NFL receiving rule / weekly_earlier_graded,,82,175,17,82,99,192,135,36
+spread,Menu consensus,Pure curve fallback,spread|football_control/huber_ridge/calibrated|1/2|1/2|ORIGINAL,103,178,14,103,117,192,135,18
+spread,Menu consensus,Pure curve fallback,Earlier-settled weekly selector,94,178,14,94,108,192,135,27
+spread,Menu consensus,Half-market curve fallback,spread|football_control/huber_ridge/calibrated|1/2|1/2|ORIGINAL,102,178,14,102,116,192,135,19
+spread,Menu consensus,Half-market curve fallback,Earlier-settled weekly selector,93,178,14,93,107,192,135,28
+spread,Menu consensus,Require alternate confirmation,spread|football_control/ridge/calibrated|1|1/2|ORIGINAL,97,178,14,97,111,192,135,24
+spread,Menu consensus,Require alternate confirmation,Earlier-settled weekly selector,87,178,14,87,101,192,135,34
+total,Menu consensus,Pure curve fallback,total|football_control/hist_gradient/calibrated|1/2|9/20|ORIGINAL,93,175,17,93,110,192,135,25
+total,Menu consensus,Pure curve fallback,Earlier-settled weekly selector,90,175,17,90,107,192,135,28
+total,Menu consensus,Half-market curve fallback,total|football_control/hist_gradient/calibrated|1/2|9/20|ORIGINAL,94,175,17,94,111,192,135,24
+total,Menu consensus,Half-market curve fallback,Earlier-settled weekly selector,91,175,17,91,108,192,135,27
+total,Menu consensus,Require alternate confirmation,total|football_control/hist_gradient/calibrated|1|3/5|ORIGINAL,89,175,17,89,106,192,135,29
+total,Menu consensus,Require alternate confirmation,Earlier-settled weekly selector,85,175,17,85,102,192,135,33
+spread,Opponent adjustment,Score only,Conventional,75,178,14,75,89,192,135,46
+spread,Opponent adjustment,Equal blend,Conventional,80,178,14,80,94,192,135,41
+spread,Opponent adjustment,One-third score,Conventional,82,178,14,82,96,192,135,39
+spread,Opponent adjustment,Score only,Robust,79,178,14,79,93,192,135,42
+spread,Opponent adjustment,Equal blend,Robust,79,178,14,79,93,192,135,42
+spread,Opponent adjustment,One-third score,Robust,78,178,14,78,92,192,135,43
+spread,Opponent adjustment,Score only,Short robust,82,178,14,82,96,192,135,39
+spread,Opponent adjustment,Equal blend,Short robust,81,178,14,81,95,192,135,40
+spread,Opponent adjustment,One-third score,Short robust,81,178,14,81,95,192,135,40
+spread,Opponent adjustment,Score only,Long robust,82,178,14,82,96,192,135,39
+spread,Opponent adjustment,Equal blend,Long robust,76,178,14,76,90,192,135,45
+spread,Opponent adjustment,One-third score,Long robust,80,178,14,80,94,192,135,41
+spread,Opponent adjustment,Score only,Preseason choice,82,178,14,82,96,192,135,39
+spread,Opponent adjustment,Equal blend,Preseason choice,81,178,14,81,95,192,135,40
+spread,Opponent adjustment,One-third score,Preseason choice,81,178,14,81,95,192,135,40
+total,Opponent adjustment,Score only,Conventional,91,175,17,91,108,192,135,27
+total,Opponent adjustment,Equal blend,Conventional,92,175,17,92,109,192,135,26
+total,Opponent adjustment,One-third score,Conventional,90,175,17,90,107,192,135,28
+total,Opponent adjustment,Score only,Robust,91,175,17,91,108,192,135,27
+total,Opponent adjustment,Equal blend,Robust,92,175,17,92,109,192,135,26
+total,Opponent adjustment,One-third score,Robust,92,175,17,92,109,192,135,26
+total,Opponent adjustment,Score only,Short robust,93,175,17,93,110,192,135,25
+total,Opponent adjustment,Equal blend,Short robust,91,175,17,91,108,192,135,27
+total,Opponent adjustment,One-third score,Short robust,89,175,17,89,106,192,135,29
+total,Opponent adjustment,Score only,Long robust,87,175,17,87,104,192,135,31
+total,Opponent adjustment,Equal blend,Long robust,88,175,17,88,105,192,135,30
+total,Opponent adjustment,One-third score,Long robust,88,175,17,88,105,192,135,30
+total,Opponent adjustment,Score only,Preseason choice,91,175,17,91,108,192,135,27
+total,Opponent adjustment,Equal blend,Preseason choice,92,175,17,92,109,192,135,26
+total,Opponent adjustment,One-third score,Preseason choice,92,175,17,92,109,192,135,26
+spread,Quote timing,Cutoff control,Quote timing,91,178,14,91,105,192,135,30
+spread,Quote timing,Earlier paired quote,Quote timing,93,178,14,93,107,192,135,28
+spread,Quote timing,Equal time average,Quote timing,92,178,14,92,106,192,135,29
+spread,Quote timing,Continuation,Quote timing,90,178,14,90,104,192,135,31
+spread,Quote timing,Reversal,Quote timing,94,178,14,94,108,192,135,27
+spread,Quote timing,Weekly earlier-settled choice,Quote timing,91,178,14,91,105,192,135,30
+total,Quote timing,Cutoff control,Quote timing,89,175,17,89,106,192,135,29
+total,Quote timing,Earlier paired quote,Quote timing,88,175,17,88,105,192,135,30
+total,Quote timing,Equal time average,Quote timing,88,175,17,88,105,192,135,30
+total,Quote timing,Continuation,Quote timing,89,175,17,89,106,192,135,29
+total,Quote timing,Reversal,Quote timing,88,175,17,88,105,192,135,30
+total,Quote timing,Weekly earlier-settled choice,Quote timing,89,175,17,89,106,192,135,29

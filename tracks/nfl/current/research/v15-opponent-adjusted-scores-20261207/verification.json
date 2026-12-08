@@ -1,0 +1,9 @@
+{
+  "verified_scorecards": 105,
+  "verified_decisions": 12075,
+  "perturbed_final_week_scores": 13,
+  "unaffected_held_final_week_picks_and_probabilities": 585,
+  "independently_reconstructed_earlier_pairs": 349,
+  "rejected_wrong_ticker_and_non_earlier_quote_controls": 698,
+  "passed": true
+}
