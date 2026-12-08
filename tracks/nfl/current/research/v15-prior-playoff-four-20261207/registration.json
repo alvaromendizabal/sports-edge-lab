@@ -1,0 +1,26 @@
+{
+  "id": "NFL_V15_FBS_PRIOR_PLAYOFF_FOUR_R1",
+  "parent": "FBS_V165_NCAAM_NCAAW_PRIOR_POSTSEASON_FOUR_R1",
+  "registered_utc": "2026-12-08T02:44:43Z",
+  "donor": "docs/fbs/v15/research/v165-validation/postseason/postseason-registration.json",
+  "source": "Use original NFL cross-history.json.gz scoreboard, clock 2025-12-24T23:45:17Z, and prior-nfl-scores.json.gz scoreboard clock 2026-09-09T23:45:12Z. Use only rows from before held season, made available strictly before the weekly freeze. Recorded regular season ends after Week 17 in 2020 and Week 18 thereafter. Otherwise unpriced history uses matched control. No score/model refits, no venue adjustment. Published regular season plus postseason schedules are required for both teams to have at least two or four histories.",
+  "fixed": [
+    "playoff4_points",
+    "playoff4_distribution",
+    "playoff4_offense",
+    "playoff4_defense",
+    "playoff2_distribution",
+    "all4_distribution",
+    "all4_points",
+    "playoff4_market_equal",
+    "playoff4_all4_equal",
+    "playoff4_all4_agreement",
+    "playoff4_on_postseason"
+  ],
+  "selectors": [
+    "fixed_from_2025",
+    "weekly_earlier_graded"
+  ],
+  "method": "For last-N earlier-season scores per team, use equal mixture of own points scored and opposing points conceded independently for the home and away score distribution. Evaluate exact YES threshold for winner, signed spread and total. Winner distribution drops simulated ties; exact point-method tie selects NO. Unsmoothed probabilities. Ablate offense/defense by keeping only the indicated marginal inputs. Four-game blend or agreement requires both inputs. On disagreement use control; cash-market tie canonical NO. Complete-population fallback is fixed shorter-payout control. For fifth-scope selectors at each freeze select among playoff4_points, playoff4_distribution, playoff4_offense, playoff4_defense, playoff2_distribution (minimum 20 direct earlier rows per policy per scope), rank by all earlier cohort correct/graded then ascending recipe name. First selector uses only 2025 held-season rows and is scored on 2026; fallback for earlier years. Weekly selector uses all strictly earlier settled weeks. Five scopes means winner, observed/certified spread and total; selection and grades kept separate. Independent prospective issues zero. Prior project leaderboard was known when this adaptation was specified.",
+  "target": "Signed prior owner cohort and target SHA from the paired-score study, 2,286-census rows across 2024-26, 988 matched. Bind all original clocks and settlement predicates, freeze every weekly recipe before held outcomes. No independent forward claims. NFL adaptation uses matched control when direct inputs absent; FBS-specific historical ridge and their three-expert Brier combination are unported."
+}
