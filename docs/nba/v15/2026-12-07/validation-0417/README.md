@@ -60,3 +60,5 @@ The feature inventory names seven families needing additional NBA inputs or qual
 [Registered receiving methods and donor coverage](market-receivers.md) · [99 new or recovered receiving scorecards](market-receiver-scorecards.csv) · [Specific feature inputs](feature-input-gaps.csv)
 
 [74 receiving scorecards, the independent payout audit and the NBA applicability of the FBS weather result](postfreeze-340.md)
+
+[Conditional payout bounds across 12,479 unresolved native rivals](conditional-grid-340.md) · [Archive counts and evidence fingerprints](conditional-grid-340.json)

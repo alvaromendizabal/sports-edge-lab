@@ -1,0 +1,142 @@
+{
+  "source": "FBS conditional-price proof, NBA receiver; shared entries 102 and 111",
+  "holding": "2026–27 NBA · 340 official finals",
+  "units": "Number of correct matched Kalshi shorter-payout decisions allowed by the recorded evidence",
+  "previous_study_sha256": "c4692367e3f65ac8210767ecabc6975d08b453d694f860d2673012044aa4cbd0",
+  "previous_return_sha256": "3b077227c4c372bc48f8c025add7d7a10e6019fea53e2d56460b97c2eb2930ab",
+  "retained_source_capsule_sha256": "b7de797d89616c089485dcf13648fba31f95f5d2a1a2a20bf3903002e8a37b90",
+  "retained_source_part_sha256": [
+    "4fb6590f9c93d019a605c847874e8807d808ba4ea2ec41436ea5be55e2f5757d",
+    "a4dcd7bfecddbf837e53537031c6af15d0f5cdfc8de316af4e07b5dbcdb1aa4d"
+  ],
+  "old_public_outcomes_git_blob": "004e22dd8ea4b5da2e17919325a76a6a29c2dca8",
+  "current_public_outcomes_git_blob": "758a71e5d799e3a9e352c5baacf4706a447e6574",
+  "prior_rows_compared": 1685,
+  "current_rows": 1700,
+  "identical_prior_fingerprints": 1685,
+  "identical_tickers_cutoffs_finals_control_and_settlement": 1685,
+  "new_menu_evidence": [
+    {
+      "market": "spread",
+      "game_id": "0022601213",
+      "cutoff_utc": "2026-12-08T00:15:00Z",
+      "selected_ticker": "KXNBASPREAD-26DEC07CHATOR-TOR6",
+      "authenticated_native_manifest": "5f4e17967c83dd9f1464be9c75341765ee0c9ec4e1a7bb3f98603d5b6cd0fc9e",
+      "exact_pairs": 21,
+      "menu_members": 35,
+      "unresolved_rivals": 14,
+      "with_bound": 0,
+      "missing_bound": 14,
+      "unresolved_terms_pinned": 14,
+      "unresolved_lifecycle_pinned": 14,
+      "valid_rank_sha": true,
+      "possible_grades": [
+        0,
+        1
+      ],
+      "possible_cent_grid_grades_with_missing_bounds": [
+        0,
+        1
+      ]
+    },
+    {
+      "market": "total",
+      "game_id": "0022601213",
+      "cutoff_utc": "2026-12-08T00:15:00Z",
+      "selected_ticker": "KXNBATOTAL-26DEC07CHATOR-208",
+      "authenticated_native_manifest": "914220c3710aaf4312266780f13732ff42e2933f71df33a04cf57b9e3bea2e76",
+      "exact_pairs": 38,
+      "menu_members": 291,
+      "unresolved_rivals": 253,
+      "with_bound": 0,
+      "missing_bound": 253,
+      "unresolved_terms_pinned": 253,
+      "unresolved_lifecycle_pinned": 253,
+      "valid_rank_sha": true,
+      "possible_grades": [
+        0,
+        1
+      ],
+      "possible_cent_grid_grades_with_missing_bounds": [
+        0,
+        1
+      ]
+    }
+  ],
+  "unpriced_game_ids": [
+    "0022601214",
+    "0022601215"
+  ],
+  "distinct_unresolved_rivals": {
+    "through_337": 12212,
+    "with_prices_bounded_through_337": 12169,
+    "new_unresolved": 267,
+    "new_bounds": 0,
+    "with_prices_bounded_through_340": 12169,
+    "without_bounds_through_340": 310,
+    "total": 12479
+  },
+  "marketwide_additional_certificates": 0,
+  "conditional_results": [
+    {
+      "market": "Spread",
+      "certified_control_correct": 148,
+      "certified_graded": 259,
+      "price_interval_correct_among_337": [
+        150,
+        224
+      ],
+      "one_cent_correct_among_337": [
+        155,
+        216
+      ],
+      "price_interval_correct_among_338": [
+        150,
+        225
+      ],
+      "one_cent_correct_among_338": [
+        155,
+        217
+      ],
+      "outer_bound_if_all_340_have_a_control": [
+        150,
+        227
+      ],
+      "one_cent_outer_bound_if_all_340_have_a_control": [
+        155,
+        219
+      ]
+    },
+    {
+      "market": "Total",
+      "certified_control_correct": 72,
+      "certified_graded": 126,
+      "price_interval_correct_among_337": [
+        73,
+        283
+      ],
+      "one_cent_correct_among_337": [
+        98,
+        263
+      ],
+      "price_interval_correct_among_338": [
+        73,
+        284
+      ],
+      "one_cent_correct_among_338": [
+        98,
+        264
+      ],
+      "outer_bound_if_all_340_have_a_control": [
+        73,
+        286
+      ],
+      "one_cent_outer_bound_if_all_340_have_a_control": [
+        98,
+        266
+      ]
+    }
+  ],
+  "implementation": "Read the sealed ZIP's central directory and named original gzip members from S3 with byte ranges, checked their decompressed SHA-256 identities, matched the exact incumbent pair, and checked each unresolved rival against native metadata and archived bounds. The original missing-interval policy admits either grade. An unpriced game contributes no observed grade.",
+  "exposure": "Historical price sensitivity; zero newly graded model forecasts or new line certificates."
+}
