@@ -1,0 +1,37 @@
+group,market,model,graded,correct,kalshi,fixed,model_only,kalshi_only
+"cutoff clock agrees, full menu evidence may be incomplete",spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,897,486,458,446,166,138
+"cutoff clock agrees, full menu evidence may be incomplete",total,team_h84_s8_m2,892,475,444,422,185,154
+"cutoff clock agrees, full menu evidence may be incomplete",winner,conf_0525_kalshi__trees2020_local160,816,623,620,587,9,6
+"cutoff clock agrees, full menu evidence may be incomplete",winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,816,623,620,587,11,8
+"cutoff clock agrees, full menu evidence may be incomplete",winner,forecast-only preseason stack,816,623,620,587,13,10
+"exact proof, per market",spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,658,359,331,330,128,100
+"exact proof, per market",total,team_h84_s8_m2,606,316,300,284,132,116
+"exact proof, per market",winner,conf_0525_kalshi__trees2020_local160,816,623,620,587,9,6
+"exact proof, per market",winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,816,623,620,587,11,8
+"exact proof, per market",winner,forecast-only preseason stack,816,623,620,587,13,10
+observed,spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,901,488,460,448,166,138
+observed,total,team_h84_s8_m2,901,480,447,427,187,154
+observed,winner,conf_0525_kalshi__trees2020_local160,890,695,692,659,9,6
+observed,winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,890,695,692,659,11,8
+observed,winner,forecast-only preseason stack,890,695,692,659,13,10
+over five minutes through one hour,winner,conf_0525_kalshi__trees2020_local160,5,5,5,5,0,0
+over five minutes through one hour,winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,5,5,5,5,0,0
+over five minutes through one hour,winner,forecast-only preseason stack,5,5,5,5,0,0
+over one hour,winner,conf_0525_kalshi__trees2020_local160,9,9,9,9,0,0
+over one hour,winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,9,9,9,9,0,0
+over one hour,winner,forecast-only preseason stack,9,9,9,9,0,0
+"same fixtures, three markets exact proof",spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,471,250,239,235,86,75
+"same fixtures, three markets exact proof",total,team_h84_s8_m2,471,248,231,213,106,89
+"same fixtures, three markets exact proof",winner,conf_0525_kalshi__trees2020_local160,471,361,357,340,8,4
+"same fixtures, three markets exact proof",winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,471,362,357,340,10,5
+"same fixtures, three markets exact proof",winner,forecast-only preseason stack,471,362,357,340,11,6
+"same fixtures, three markets observed",spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,890,480,455,446,163,138
+"same fixtures, three markets observed",total,team_h84_s8_m2,890,476,444,421,184,152
+"same fixtures, three markets observed",winner,conf_0525_kalshi__trees2020_local160,890,695,692,659,9,6
+"same fixtures, three markets observed",winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,890,695,692,659,11,8
+"same fixtures, three markets observed",winner,forecast-only preseason stack,890,695,692,659,13,10
+"within five minutes, excluding zero",spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,4,2,2,2,0,0
+"within five minutes, excluding zero",total,team_h84_s8_m2,9,5,3,5,2,0
+"within five minutes, excluding zero",winner,conf_0525_kalshi__trees2020_local160,60,58,58,58,0,0
+"within five minutes, excluding zero",winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,60,58,58,58,0,0
+"within five minutes, excluding zero",winner,forecast-only preseason stack,60,58,58,58,0,0
