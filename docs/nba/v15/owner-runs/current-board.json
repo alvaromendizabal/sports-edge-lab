@@ -1,19 +1,19 @@
 {
-  "board_generated_utc": "2026-12-08T03:48:35.135978+00:00",
+  "board_generated_utc": "2026-12-08T04:18:03.135107+00:00",
   "day": "2026-12-07",
   "sha256": {
-    "following-week-markets.csv": "fc773813a14f6274e8ca18b1c4bd40c8599faab5c26f2d2c25f8dde0dcea844e",
-    "following-week.csv": "e1d4ace0ee06f4f01e402d87c2fd7b53505484f754d0294ac14b42bc8ed4bbec",
-    "following-week.md": "4488d1c1b90bc9e10e60efff1d8811e8e6d947f9aed3b14e27cf4039d3af07d2",
-    "full-eight-day-slate.csv": "b4c96a1166d8c91bbb96d0f58cfafe0f41f8de88b810818c3729a4b1d87d41cc",
-    "pregame-all-strikes.csv": "8fe8a70cb00de1d8aca9606e342d0bf31c3de6b786431b969342a20146591511",
-    "pregame-discovery-summary.json": "e806d13b7767604d3fcef15474f83281560375649e64896eec14a21c12a177ab",
-    "pregame-market-discovery.csv": "a3a3fa91d639f84e57eb1806fabb23ef07fdbff371d820a262a182f41bc4c2dc",
-    "upcoming-markets.csv": "8149a145fc1dccfece801df1eb54d9767618830484a172c652857d85019158cc",
-    "upcoming.csv": "28b0ac2f24cd92ceadf5e38130436e903b8667da2b8b202e0e031a4f256940a0",
-    "upcoming.md": "e55ba7c5b660f326fe6161b30e9bfca5d0012dc2e1c934034742bad953e85d6c"
+    "following-week-markets.csv": "c9cd6b5dad7ea7863a18ba30dc8079243ad3e31d233c3485152c709e5b54a137",
+    "following-week.csv": "3fb42d36953bb09cb021874e62bab10ef23e284c6fbbdb8ac038a98144c63d19",
+    "following-week.md": "8764adfe226c1abaf0f4e8d8219286f8b2a7960488f6924f23ef0aa2ee22c2d1",
+    "full-eight-day-slate.csv": "2f4ac3ef1928fe99d9ca96331880184507970b4b8a7181732540c1430e51d0f7",
+    "pregame-all-strikes.csv": "ef6a0a66ad6f91846f08d437f0eff162d9d4cb14d4abb1d09e02318651d3756d",
+    "pregame-discovery-summary.json": "87ae3be2c4b2385da3ffc5235d3d5f62f3a7d4cc5fca81ec4284c428c8fcc0d0",
+    "pregame-market-discovery.csv": "1b1cf258c1b34350b1b3143f6ccd76816ad751040379b25556e6f46514b1b09c",
+    "upcoming-markets.csv": "dd58426f11874e27d34adf738c057322e17b2012621afec787854ff76055888f",
+    "upcoming.csv": "934799d2bca26432874b0fc313eeaafad8a87be35654aa536da84d523897d9f6",
+    "upcoming.md": "6c32f3e7ccefa4cc3eddb4578e01144c3e8bb2bfb2cb766e7ea55324a38ce44f"
   },
-  "source": "20261208T034825.653532Z-b769c4",
+  "source": "20261208T041753.911265Z-2a7b84",
   "summaries": {
     "following-week": {
       "current": 0,
