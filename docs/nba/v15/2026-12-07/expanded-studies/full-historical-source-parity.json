@@ -1,0 +1,8 @@
+{
+  "verified_held_selections": 7,
+  "matched_missing_populations": 8,
+  "independent_integer_scores": "SQLite cross-products of integer same-population wins, no floating comparisons",
+  "mismatches": 0,
+  "registration_sha256": "261bbd464cf9e95ec2b756ef0ffebdb87a90963ef586b26d50138673b11d49de",
+  "source_file_sha256": "3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4"
+}

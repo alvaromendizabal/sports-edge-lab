@@ -1,0 +1,96 @@
+{
+  "id": "NBA_V15_NFL_EARLIER_WEEK_GRID_R1",
+  "registered_utc": "2026-12-07T23:39:45.979388+00:00",
+  "parent": "V15_TRANSFER_FBS_TO_NFL_EARLIER_WEEK_20261206",
+  "original_source_sha256": "243b58c9488a42b342875b1cf8abde8c73d5d4b7c7d399a4f2838fdd0f7c904b",
+  "source_algorithm_sha256": "db525e5d510cc78877800c68b4b4490590303dc4e2543b18a40293e66993a10a",
+  "source_recipes": {
+    "spread": {
+      "pipelines": [
+        "N205/catboost/cdf_beta",
+        "N205/catboost/identity",
+        "N205/tensorflow/cdf_beta",
+        "N205/tensorflow/identity",
+        "N205/torch/cdf_beta",
+        "N205/torch/identity",
+        "N205/xgboost/cdf_beta",
+        "N205/xgboost/identity",
+        "football_control/extra_trees/calibrated",
+        "football_control/extra_trees/raw",
+        "football_control/hist_gradient/calibrated",
+        "football_control/hist_gradient/raw",
+        "football_control/huber_ridge/calibrated",
+        "football_control/huber_ridge/raw",
+        "football_control/ridge/calibrated",
+        "football_control/ridge/raw",
+        "football_drives/extra_trees/raw",
+        "football_drives/hist_gradient/raw",
+        "football_drives/huber_ridge/raw",
+        "football_drives/ridge/raw"
+      ],
+      "grid_settings": 400
+    },
+    "total": {
+      "pipelines": [
+        "football_control/extra_trees/calibrated",
+        "football_control/extra_trees/raw",
+        "football_control/hist_gradient/calibrated",
+        "football_control/hist_gradient/raw",
+        "football_control/huber_ridge/calibrated",
+        "football_control/huber_ridge/raw",
+        "football_control/ridge/calibrated",
+        "football_control/ridge/raw"
+      ],
+      "grid_settings": 320
+    },
+    "winner": {
+      "pipelines": [
+        "T15_WINNER/N202/margin/football_control/extra_trees/raw",
+        "T15_WINNER/N202/margin/football_control/hist_gradient/raw",
+        "T15_WINNER/N202/margin/football_control/huber_ridge/raw",
+        "T15_WINNER/N202/margin/football_control/ridge/raw",
+        "T15_WINNER/N202/margin/football_drives/extra_trees/raw",
+        "T15_WINNER/N202/margin/football_drives/hist_gradient/raw",
+        "T15_WINNER/N202/margin/football_drives/huber_ridge/raw",
+        "T15_WINNER/N202/margin/football_drives/ridge/raw",
+        "T15_WINNER/N205/margin/all_no_market/catboost/compact/empirical/cdf_beta",
+        "T15_WINNER/N205/margin/all_no_market/catboost/compact/empirical/identity",
+        "T15_WINNER/N205/margin/all_no_market/tensorflow/compact/empirical/cdf_beta",
+        "T15_WINNER/N205/margin/all_no_market/tensorflow/compact/empirical/identity",
+        "T15_WINNER/N205/margin/all_no_market/torch/compact/empirical/cdf_beta",
+        "T15_WINNER/N205/margin/all_no_market/torch/compact/empirical/identity",
+        "T15_WINNER/N205/margin/all_no_market/xgboost/compact/empirical/cdf_beta",
+        "T15_WINNER/N205/margin/all_no_market/xgboost/compact/empirical/identity"
+      ],
+      "grid_settings": 320
+    }
+  },
+  "weights": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "thresholds": [
+    "2/5",
+    "9/20",
+    "1/2",
+    "11/20",
+    "3/5"
+  ],
+  "groups": [
+    "original",
+    "sport_only",
+    "hybrid",
+    "unrestricted",
+    "inverse_total_diagnostic"
+  ],
+  "registration_method": "Use all direct and causally eligible raw or calibrated archived B120 NBA score laws directly supported on the native historical and current contract, with no arbitrary invented mapping for NFL drives or deep heads. Market-sensitive model 1e8ed1d5 is excluded. No sport-plus-market feature pipelines will be admitted without a certified NBA source-clock proof. Explicit NBA law IDs and raw/cal transforms, not donor NFL weights. All available laws \u00d7 4 donor weights \u00d7 5 donor thresholds per market; include inverted total group as a separately reported negative control. Blend direction before market, missing sport source falls back to control regardless of threshold. Strict p>threshold picks native YES, ties NO. Probability for Brier is the blended p on that actual named contract. Endpoints use native YES normalized positive asks.",
+  "eligibility": "Source a direct score-target-matched saved B120 raw/calibrated row. Require known fixture/receipt, original input <= exact cutoff, source-market clock qualified, season/market match, signed current fixture rows or per-fixture saved historical decision row. Only models from original immutable NBA inventory with declared sport-only arms or qualified nonmarket blends, including each signed model under its original ID: never use point-as-probability, native-control-as-expert, missing clocks or earlier unbound score. Blend features indexed by their original qualified component list.",
+  "selection": "Each NBA season starts fresh. Week numbering uses continuous NBA Pacific Monday calendar weeks starting with the first eligible observed cutoff of that NBA season across markets. Train only earlier observed NBA contracts for the same market with native settlement strictly before earliest cutoff in held week. Score same selected contender separately on certified and observed held contract; a different ticker binds its own forecast. First four season weeks take market. Later choose greatest earlier correct then Brier rounded 12 decimals then stable declared ID. Report market, pure-sport weight1, hybrid weights<1, original union, union with market. An inverse-only total diagnostic is excluded from model leaderboards. NBA source nominees and season grouping are local receiver design. Historical/current selection performance descriptive with earlier known research exposure, 0 new fits and actual issues.",
+  "seasons": [
+    "2024-25",
+    "2025-26",
+    "2026-27"
+  ]
+}

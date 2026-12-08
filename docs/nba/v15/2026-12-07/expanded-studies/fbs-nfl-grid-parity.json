@@ -1,0 +1,20 @@
+{
+  "fbs_fixed_scorecards": 5940,
+  "fbs_individual_policy_game_sides": 2738340,
+  "fbs_original_held_prequential_votes": 406,
+  "nfl_all_setting_individual_decisions_in_grade_totals": 3782720,
+  "nfl_weekly_selected_individual_votes": 21862,
+  "nfl_original_donor_weekly_nominations": 532,
+  "nfl_season_market_unrepresented_sport_plus_market_arms": 7,
+  "nba_original_cdf_representations": 56,
+  "source_scripts": {
+    "legacy_grid.py": "64cc6d1a149d1ce82f7a6020a222c6c4da7bd21fc3d28982c2c154d296b938c3",
+    "validation.py": "db525e5d510cc78877800c68b4b4490590303dc4e2543b18a40293e66993a10a"
+  },
+  "target_file_sha256": "3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4",
+  "mismatches": 0,
+  "registrations": {
+    "fbs_grid_registration.json": "4659e3ec8c80d34a5e5b37d1e4d5a0ac2a946c065dfc0bf1a852172a3b19daed",
+    "nfl_week_grid_registration.json": "ce4bcc9cd3cbe4b9849d1929aa3385645fca5bd176bc9ef2df97ccf0338fcc32"
+  }
+}

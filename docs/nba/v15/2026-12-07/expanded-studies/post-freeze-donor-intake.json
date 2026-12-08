@@ -1,43 +1,46 @@
 {
+  "after_frozen_owner_intake": true,
   "ledger_git_blob": "f7925228a606048adc3094b21664c37361226a92",
   "registry_records": 79,
-  "after_frozen_owner_intake": true,
-  "source_snapshot_utc": "2026-12-08T00:09:10.749780Z",
   "rows": [
     {
-      "row": 75,
-      "id": "FBS_V166_EARLIER_DISAGREEMENT_FAMILY_ROUTING_R1",
-      "football_registration_sha256": "346548ec3042deb1e21fd9d32dbebaf707b2e2bca1ae83a7d5f6dc6b6a2cbd33",
-      "disposition": "A separately registered NBA disagreement-routing receiver maps the original earlier-week and earlier-season rules onto the signed NBA source families. The source procedure includes 58 football-specific policies across 13 football family labels. The NBA estimator and source-family mapping are explicit in the registered follow-up. Reviewed after owner source freeze.",
-      "nba_registration_sha256": "c7cd036d34356034e3c54d1641bc217ce01d5b89a9010ad5cbbf0ea16f1a5308",
+      "disposition": "Completed after the released owner freeze. The original FBS four disagreement-routing rules were mapped onto ten directly sourced NBA families. The 221,496 rule decisions include one full-family panel and ten leave-one-family-out cases per rule. Earlier-held winner selection scored 219/336; the highest exposed winner was 223/336. No existing market leader changed.",
+      "evidence": "v166-routing-summary.json",
       "football_document_blob": "ba134309a80d7a9da51d521ae866be6736db1b10",
-      "football_registration_blob": "3a77547188b472dc0c10d6f76106c6e3f0f31dfe"
+      "football_registration_blob": "3a77547188b472dc0c10d6f76106c6e3f0f31dfe",
+      "football_registration_sha256": "346548ec3042deb1e21fd9d32dbebaf707b2e2bca1ae83a7d5f6dc6b6a2cbd33",
+      "historical_selections": "v166-routing-historical.csv",
+      "id": "FBS_V166_EARLIER_DISAGREEMENT_FAMILY_ROUTING_R1",
+      "nba_registration_sha256": "c7cd036d34356034e3c54d1641bc217ce01d5b89a9010ad5cbbf0ea16f1a5308",
+      "results": "v166-routing-validation.csv",
+      "row": 75
     },
     {
-      "row": 76,
-      "id": "FBS_V166_CROSS_REPRESENTATIVE_NATIVE_WINNER_CONTROL_R1",
+      "disposition": "Source coverage control. The completed 336-game 2026\u201327 NBA ledger already had an executable binary control on the canonical winner for every fixture. The opposing-representative fallback adds zero current winner contracts. Three 2025\u201326 historical winner records with settlement lacked an executable original matched control; their opponent prices require a separate verified historical winner archive.",
+      "football_registration_blob": "4e4bae15c8dc2bf26c6011217cf30381659b27fe",
       "football_registration_sha256": "4c4afeafac7f34fa1bb382325e097927c0f97879840b7cd81b9f96f6bdf39c74",
-      "disposition": "Source coverage control. The completed 336-game 2026–27 NBA ledger already had an executable binary control on the canonical winner for every fixture. The opposing-representative fallback adds zero current winner contracts. Three 2025–26 historical winner records with settlement lacked an executable original matched control; their opponent prices require a separate verified historical winner archive.",
-      "football_registration_blob": "4e4bae15c8dc2bf26c6011217cf30381659b27fe"
+      "id": "FBS_V166_CROSS_REPRESENTATIVE_NATIVE_WINNER_CONTROL_R1",
+      "row": 76
     },
     {
-      "row": 77,
-      "id": "FBS_V166_NBA_NCAAM_SEPARATE_TEAM_TOTAL_TAIL_R1",
-      "football_registration_sha256": "5005683f6ba80d577a786232e7f8286a62dbb1dc9f7bdf83ad6a549621d018f5",
       "disposition": "The FBS registration names the existing NBA receiving study NBA_V15_NCAAM_STRICT_EMPIRICAL_TOTAL_TAIL_8_R1 as its direct parent. The NBA archive already contains the original 8-game, separately shrunk per-team rule with 2/5/10 pseudo-games and held exact-native regrades for each proof population. No additional unique procedure is introduced by this return.",
-      "nba_registration_blob": "8452a77f294f1d8bd01af45c54744f147b1a489e"
+      "football_registration_sha256": "5005683f6ba80d577a786232e7f8286a62dbb1dc9f7bdf83ad6a549621d018f5",
+      "id": "FBS_V166_NBA_NCAAM_SEPARATE_TEAM_TOTAL_TAIL_R1",
+      "nba_registration_blob": "8452a77f294f1d8bd01af45c54744f147b1a489e",
+      "row": 77
     },
     {
-      "row": 78,
+      "disposition": "NBA V160 six-rule team and pool receiving study previously published at the original primary-series ledger. The expanded native evidence receives a separate regrade; the older study retains its own prices, issues and denominators.",
       "id": "NBA_V15_FBS_CHRONOLOGICAL_TEAM_POINTS_AND_POOLS_R1_VALIDATION_336",
-      "disposition": "NBA V160 six-rule team and pool receiving study previously published at the original primary-series ledger. The expanded native evidence receives a separate regrade; the older study retains its own prices, issues and denominators."
+      "row": 78
     },
     {
-      "row": 79,
-      "id": "FBS_V167_BOOK_AND_CONFERENCE_RESIDUALS_R1",
-      "football_registration_sha256": "72a58bc827cd0837fc3b3df491d70f21f5771b03f26cfdeef414e30b3ff0b462",
       "disposition": "The complete FBS design requires source-dated DraftKings implied home margin for prior error neighbors and held games, paired residuals from the three named frozen football models and a preseason FBS conference/FBS-vs-FCS membership snapshot. NBA conference convention and reconstructed or later sportsbook prices would be new receiving inputs. The NBA saved-score transport and source-qualified feature-removal scorecards are separate available components. The original FBS source and full paired removal experiment have no exact NBA replay.",
-      "football_registration_blob": "8e40fce2891361dcc2860a779bc428a22419958c"
+      "football_registration_blob": "8e40fce2891361dcc2860a779bc428a22419958c",
+      "football_registration_sha256": "72a58bc827cd0837fc3b3df491d70f21f5771b03f26cfdeef414e30b3ff0b462",
+      "id": "FBS_V167_BOOK_AND_CONFERENCE_RESIDUALS_R1",
+      "row": 79
     }
-  ]
+  ],
+  "source_snapshot_utc": "2026-12-08T00:09:10.749780Z"
 }
