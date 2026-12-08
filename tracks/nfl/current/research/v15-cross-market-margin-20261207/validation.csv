@@ -1,0 +1,7 @@
+season,market,population,policy,correct,graded,control_correct,accuracy,direct,fallback,model_only,control_only,wilson95_low,wilson95_high,additional_correct_for_70,independent_grades,proven_best
+2026,winner,observed,Other market,130,191,129,0.6806283,191,0,1,0,0.611505,0.742629,4,0,False
+2026,winner,observed,Equal blend,130,191,129,0.6806283,191,0,1,0,0.611505,0.742629,4,0,False
+2026,spread,observed,Other market,107,192,99,0.5572917,192,0,48,40,0.486593,0.6257428,28,0,False
+2026,spread,observed,Equal blend,106,192,99,0.5520833,192,0,31,24,0.4814081,0.6207153,29,0,False
+2026,spread,exact native certified,Other market,97,178,91,0.5449438,178,0,43,37,0.4716096,0.6163792,28,0,False
+2026,spread,exact native certified,Equal blend,95,178,91,0.5337079,178,0,26,22,0.4604849,0.6055067,30,0,False

@@ -6,7 +6,15 @@ The owner Space completed **7/7 stages and 32/32 substages** in both cold and wa
 
 ## Launch in the owner Space
 
-The owner starts the main run. This command validates the SHA-256 before starting the executable. The run will use available evidence, save its verified return and exit.
+Run this installed launcher in the owner SageMaker terminal. It checks the full executable digest, starts the owner process with the qualified compute settings, then saves and exits after available work.
+ 
+```bash
+bash /home/sagemaker-user/launch-nfl-v15-19c5b59a9ca4.sh
+```
+
+[Download the launcher](launch-owner.sh) · [Executable and launcher SHA-256](SHA256SUMS.txt)
+
+The expanded command is equivalent.
 
 ```bash
 cd /home/sagemaker-user && \

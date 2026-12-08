@@ -1,0 +1,14 @@
+{
+  "study": "NFL_V15_PAIRED_MARKET_MARGIN_TRANSFER_R1",
+  "status": "retrospective receiving study, specified before scoring",
+  "scope": "All graded 2026 winner and full-game spread contracts. Same-calendar-week fixed rules, shorter-payout control with NO on ties. Totals are outside this signed-margin comparator.",
+  "model": "Estimate a single logistic margin scale from the RMS of away-minus-home final points in the verified signed 2020–2025 preseason score archive, multiplied by sqrt(3)/pi. Use paired reciprocal asks normalized across the two sides for each cited market. Infer the destination market's YES probability by translating the source log-odds through the signed spread threshold on the identical team's margin axis. A YES spread line uses the number of points that its team must win by. Price a win from the spread by adding that threshold divided by scale, and price a spread from the win by subtracting it. Switch orientation for opposite teams.",
+  "policies": [
+    "Other market implied probability",
+    "Equal probability average with the destination market"
+  ],
+  "selection": "No fitting on the held season, no tuning or retrospective choice of weights. Direct predictions require verified target terms, original same-event quotes at the identical pre-cutoff snapshot, matching teams and no post-decision updates. Otherwise use the shorter-payout control. Report every grade, control, direct and fallback counts; observed and certified subsets, no de-duplication across markets. Weekly rule and source fixed before the first eligible cutoff of the held week.",
+  "primary_ledger_sha256": "b5a562d5d871bcd28472efb4635cab63d9658f63fd7e9ae2f3949b40e71bdb02",
+  "preseason_scores_sha256": "b6b4dcc26376f025850406eb07258dca5d806e19d135de9291c0b67a4c16d445",
+  "owner_archive_sha256": "19c5b59a9ca4daeae0f52ba11c15869b7b918181afa967e832255f59859ca168"
+}

@@ -43,3 +43,13 @@ For the enlarged 2025 populations, the model alone was right on 39 spreads and t
 At the verified 6:18 p.m. Pacific return, 192 games were complete, Dallas–Seattle was in progress and 79 were scheduled. The December 7–14 cards cover Dallas and 15 future fixtures. The other 64 future fixtures appear in the season file as schedule only. The league had published kickoff times for 55 of the 79 scheduled games. The 24 open kickoff times stay blank.
 
 The schedule lists the native exact-cutoff target independently of the latest pregame picks or paid pre-cutoff quote. Dallas’s 5:12:01 p.m. spread and total remain visible with their original clocks. [All 816 season fixture-markets](season-fixtures-2026.csv) · [Eight-day game cards](../../upcoming-game-cards/README.md) · [Market-by-market challenger leaders](strict-family-leaders.md) · [Challenger comparison CSV](strict-family-leaders.csv)
+
+## Reproduce the published accuracy
+
+With Python 3 installed, run the following from this directory. The verifier recounts all 27 published accuracy rows from the fixture records and checks the native side, settlement, quote cutoff and original clocks.
+
+```bash
+python3 verify_validation.py
+```
+
+[Download the verifier](verify_validation.py) · [Full three-market comparison](strict-family-leaders.md) · [Winner and spread signed-margin study](../v15-cross-market-margin-20261207/README.md) · [NBA joint score-error study](../v15-nba-score-residuals-20261207/README.md)
