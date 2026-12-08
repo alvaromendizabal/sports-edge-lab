@@ -1,0 +1,36 @@
+# NBA season results and latest picks
+
+**[Download all 1,231 games, contract grades and available picks in one CSV](all-games-and-results.csv)** · [Browse a game by date](games/README.md) · [Open the December 8–15 board](upcoming.md)
+
+The December 8, 11:34 a.m. Pacific edition contains 340 finals and 891 scheduled fixtures. Each final has three grades, with both model and Kalshi evaluated on the same contract. The spread and total maximize the smaller of the two gross payouts in the available menu, without a floor or cap.
+
+| Market | Best observed model | Model | Kalshi | Correct calls short of 70% |
+|---|---|---:|---:|---:|
+| Winner | PyTorch MLP, basketball features excluding the last-10 group, with an alternate-spread-curve fallback | 234/340 (68.82%) | 226/340 (66.47%) | 4 |
+| Spread | NFL team-score tail, blended equally with the NBA market | 196/340 (57.65%) | 185/340 (54.41%) | 42 |
+| Total | Rest-only XGBoost and two linear basketball/market models tied | 204/340 (60.00%) | 195/340 (57.35%) | 34 |
+
+**Proven predictive champion: none.** Earlier-season nominees scored 226, 162 and 195 across these same 340 games. The published pregame board has four settled, matched issues per market. Those picks scored 2/4, 2/4 and 1/4 against Kalshi’s 3/4, 4/4 and 3/4. [Full model definitions, ties and paired uncertainty](closest-matched/README.md)
+
+## New validation
+
+All 49,082 archived policy decisions were repriced first. Every compared probability, vote, grade and lineage field matched the recovered production checkpoint. Two new studies then evaluated 22,440 game-level decisions, including both clock policies and ablations. Both were designed after the season aggregates were visible.
+
+| New method | Winners | Spreads | Totals |
+|---|---:|---:|---:|
+| Weekly election among ten prior-nominated families, archived pregame inputs | 225/340 | 175/340 | 197/340 |
+| Fixed vote among the same ten families, archived pregame inputs | 225/340 | 176/340 | 199/340 |
+| Best result with a direct signal within the new eight-family continuous study, per market | 228/340 | 190/340 | 182/340 |
+| Matched Kalshi control | 226/340 | 185/340 | 195/340 |
+
+The eight-family winner median used recorded forecasts on 110 games and the market on 230. The prior-season fitted spread model used direct inputs on 319. The recorded raw median was the strongest totals variant with any direct contribution. [Weekly elections, family votes and all eight weeks](weekly-family-election/README.md)
+
+## What prices exist
+
+The five venue calendars returned 1,558 in-season events matching 360 games. Every final had winner, spread and total listings. Of the 891 scheduled games, 20 had at least one listed event and 871 had none. In the eight-day board, the subscription returned 103 two-sided pairs across two games, including alternates. Six fresh picks used 11:34:02 a.m. Pacific quotes and were issued at 11:34:21. Eighteen earlier contract picks retain their issue times. Each of the other 105 market slots has its missing input, and 22 have a standalone winner forecast. [Season listing census](season-event-census/README.md) · [All quote and issue times](full-eight-day-slate.csv)
+
+Of the 340 finals, 338 have verified numerical prices at exact T−15 for all three markets. Brooklyn at Chicago and Golden State at New Orleans use the 00:40:36 UTC subscription snapshot, 4 minutes 24 seconds before the 00:45:00 cutoff. The following snapshot arrived 36 seconds after the cutoff. For 259 spreads and 126 totals, the evidence also proves the best two-sided payout over the entire native menu. The best observed model on those contracts scored 155/259 against 148/259 and 74/126 against 72/126, respectively. [Every cutoff exception and proof cohort](all-season-scorecard.md)
+
+## Reading the CSV
+
+The game ID preserves leading zeros. Each market has its own issue state and timestamp. For finals, the model column gives the retrospective season leader. The prior nominee, weekly elected member and fixed family vote have separate columns. For upcoming games the model column contains a genuinely issued contract pick when a price was available. A standalone winner has its own forecast and issue fields. Blank grades belong to unplayed games. Contract asks are in units of a one-dollar payoff. The event columns indicate the venue series in which each fixture was listed.
