@@ -1,0 +1,29 @@
+{
+  "name": "NFL_V15_FULL_OWNER_efea3e23cba9.pyz",
+  "sha256": "efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121",
+  "bytes": 23012918,
+  "parent_sha256": "fd00fa44de5794bbad74e614a87aed5b3ca093c9b3a3dfbcefbaec1a726afc85",
+  "changed_python_sources": {
+    "campaign.py": "08682e190a482a1278f0a2a4a1346ad5317036edda3bbf85aeb47aefa858eafb",
+    "forecast_remaining.py": "0149b51a5b1dcda804aa96dcd38b753a7e6dd71e50d7180c2a15a8074ba6a455",
+    "owner_catalog.py": "c179a22bea58762da9d1766ad225f1a6193c894274bb9c0280846e0966b53c32",
+    "owner_extension.py": "588cf0e6f2f8f81c861e677d595917c5e784126a8a33e78bd56569802e9face0",
+    "owner_progress.py": "83734a33754ea65bab1eabc866c6facb57274f02ec166ef1e8103192f2342e2d",
+    "owner_projection.py": "8445cae1f19c918f9644002d7d03715ed1e5974a2fbe15759de9b4d7d22c293a",
+    "owner_run_view.py": "efae36385bb3d94ebbc851ee85c156579ce912ead449d36d28a82b7d49307b72"
+  },
+  "members": 285,
+  "launcher": "launch-nfl-owner-efea3e23cba9.sh",
+  "launcher_sha256": "46c43f9bdabe8fc6955cb7e1a2ff12354ad175fb6b9053f39ee846099a6a51f8",
+  "s3_key": "projects/nfl/v15/three-market/executables/efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121/NFL_V15_FULL_OWNER_efea3e23cba9.pyz",
+  "launcher_home": "/home/sagemaker-user/launch-nfl-owner-efea3e23cba9.sh",
+  "programs": [
+    "committee",
+    "transfer",
+    "phase",
+    "mandatory",
+    "prior-year",
+    "monday-committee",
+    "setting-grid"
+  ]
+}

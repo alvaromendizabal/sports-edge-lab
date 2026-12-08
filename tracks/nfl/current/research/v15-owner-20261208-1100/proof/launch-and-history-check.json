@@ -1,0 +1,15 @@
+{
+  "sha256": "efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121",
+  "total_members": 285,
+  "hashed_members": 284,
+  "crc_checked": true,
+  "guarded_help_exit": 0,
+  "corrupted_launcher_exit": 1,
+  "rejection": "NFL executable failed SHA-256 verification",
+  "owner_main_started": false,
+  "history_page_viewport_widths": [
+    390,
+    1366
+  ],
+  "week_and_team_filters_passed": true
+}

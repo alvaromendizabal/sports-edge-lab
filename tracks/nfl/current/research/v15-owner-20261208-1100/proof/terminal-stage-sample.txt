@@ -1,0 +1,29 @@
+› 1/7 Recover  │  2/3 Restore verified return and checkpoints
+  ··············  1/47 steps complete  ·  2.1%  ·  46 left  ·  2026-12-08T19:07:25+00:00
+  Stage total      1/3 complete  ·  2 left in Recover
+  Next             Verify pinned rulebooks
+  19:07:25Z  │  1/7 Recover  ·  1/47 steps complete  ·  46 left
+  Resources       26.2 GiB RAM available  ·  0.5% I/O pressure
+  Runtime         00:00:01 elapsed  ·  0/4 workers  ·  $0.00 estimated
+  Review members           ··············  0/6,769  ·  0%  ·  6,769 left
+  Review members           ━━━━━━━━━━━━━━  6,769/6,769  ·  100%  ·  0 left
+
+› 7/7 Publish  │  18/20 Replay seven registered challenger programs on current contracts
+  ━━━━━━━━━━━━━·  44/47 steps complete  ·  93.6%  ·  3 left  ·  2026-12-08T19:08:29+00:00
+  Stage total      17/20 complete  ·  3 left in Publish
+  Next             Verify strict validation, fixture census and weekly publication
+  Registered continuation studies ━━············  1/7  ·  14%  ·  6 left
+  Registered continuation studies ━━━━━━━━━━━━━━  7/7  ·  100%  ·  0 left
+
+› 7/7 Publish  │  19/20 Verify strict validation, fixture census and weekly publication
+  ━━━━━━━━━━━━━·  45/47 steps complete  ·  95.7%  ·  2 left  ·  2026-12-08T19:08:30+00:00
+
+› 7/7 Publish  │  20/20 Write and verify return
+  ━━━━━━━━━━━━━━  46/47 steps complete  ·  97.9%  ·  1 left  ·  2026-12-08T19:08:31+00:00
+  Stage total      19/20 complete  ·  1 left in Publish
+  Archive files            ··············  0/3,667  ·  0%  ·  3,667 left
+  Archive files            ━━━━━━━━━━━━━━  3,667/3,667  ·  100%  ·  0 left
+  Verify files             ··············  0/3,667  ·  0%  ·  3,667 left
+
+  ━━━━━━━━━━━━━━  47/47 steps complete  ·  100.0%  ·  0 left  ·  2026-12-08T19:08:33+00:00
+  BOUNDED_QUALIFICATION_PASSED  ·  15 board fixtures

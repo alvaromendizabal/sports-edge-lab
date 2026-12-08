@@ -1,0 +1,139 @@
+{
+  "bytes": 23012918,
+  "changed_replay_files": [],
+  "checked_at_utc": "2026-12-08T19:08:33.770236+00:00",
+  "identical_replay_files": [
+    "public/asof-t15-exact-verification.csv",
+    "public/asof-t15-ledger.csv",
+    "public/pre-fit-saved-repricing.csv",
+    "public/registered-continuation/prior-year-scorecards.csv",
+    "public/registered-continuation/validation.csv",
+    "public/season-census/all-upcoming-score-projections.csv"
+  ],
+  "launcher": "/home/sagemaker-user/launch-nfl-owner-efea3e23cba9.sh",
+  "launcher_sha256": "46c43f9bdabe8fc6955cb7e1a2ff12354ad175fb6b9053f39ee846099a6a51f8",
+  "owner_space": "sports-edge-lab-dev",
+  "previous_runs_of_exact_package": [],
+  "private_executable": "projects/nfl/v15/three-market/executables/efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121/NFL_V15_FULL_OWNER_efea3e23cba9.pyz",
+  "production_pointer_after": "20261208T165233Z-64f3ef1970",
+  "production_pointer_before": "20261208T165233Z-64f3ef1970",
+  "qualification_only": true,
+  "receipt_key": "projects/nfl/v15/three-market/qualifications/efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121/launch-acceptance/20261208T190724Z-36a6d2b0cf-cold-warm.json",
+  "runs": [
+    {
+      "deterministic_file_hashes": {
+        "public/asof-t15-exact-verification.csv": "f11ae429c3dbffb3d4619d85d1487d293849e52758ede567fe99821897c7c514",
+        "public/asof-t15-ledger.csv": "dbb022ef8982f3a01fcb77001fd6778457b6253b81d61b788c49be4432b51daa",
+        "public/pre-fit-saved-repricing.csv": "e0c4f6af7ed4467c22039b250d93b062c7bc4b50a9a8d84c4d9a8420224e70e5",
+        "public/registered-continuation/prior-year-scorecards.csv": "c91682d97c459d320361e9da43b220c081136a538646d4472ecc4a34470c321a",
+        "public/registered-continuation/validation.csv": "5a000a0c5507a35aa94df988d1a5a66582a143f5dd3305914f8cd2743e9e92fa",
+        "public/season-census/all-upcoming-score-projections.csv": "4685bb6a9221b06632a426358682c5c0376b1d4ac3bab37defe476c30e7ecd00"
+      },
+      "elapsed_wall_seconds": 137.83,
+      "extension_cache_reuse": 0,
+      "extension_studies": 7,
+      "invocation_tasks": {
+        "blocked": 39,
+        "deferred": 636,
+        "done": 28364,
+        "failed": 0,
+        "new": 27748,
+        "reused": 616,
+        "tasks": 29039
+      },
+      "kind": "cold",
+      "log": "/home/sagemaker-user/sports-edge-lab-work/nfl/research/NFL_V15_T15_MAXIMIN/qualification/acceptance-logs/efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121/20261208T190506Z-cold.log",
+      "native_scientific_jobs": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 27763,
+        "failed": 0,
+        "new": 27362,
+        "reused": 401,
+        "tasks": 27763
+      },
+      "paid_source": {
+        "cache_hits": 20,
+        "provider_reported_credits": 0,
+        "remaining": null,
+        "wire_requests": 0
+      },
+      "return_verification": {
+        "manifest_key": "projects/nfl/v15/three-market/qualifications/efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121/returns/20261208T190507Z-622485b3ea/RETURN_PARTS.json",
+        "manifest_sha256": "23053b479f6e98a82041490c74953944d364bfad84080f8abc4624bafd806b18",
+        "members_verified": 3667,
+        "parts_verified": 1
+      },
+      "run_id": "20261208T190507Z-622485b3ea",
+      "scope": "bounded isolated subset",
+      "signed_reprices": 579,
+      "stages": {
+        "completed_stages": 7,
+        "completed_steps": 47,
+        "elapsed_seconds": 137,
+        "stage_total": 7,
+        "total_steps": 47
+      },
+      "status": "BOUNDED_QUALIFICATION_PASSED",
+      "terminal_sha256": "5dcec70e29c4cf3bfef30b24dca826b0cd511f79c868a037d1dd17becce838ff"
+    },
+    {
+      "deterministic_file_hashes": {
+        "public/asof-t15-exact-verification.csv": "f11ae429c3dbffb3d4619d85d1487d293849e52758ede567fe99821897c7c514",
+        "public/asof-t15-ledger.csv": "dbb022ef8982f3a01fcb77001fd6778457b6253b81d61b788c49be4432b51daa",
+        "public/pre-fit-saved-repricing.csv": "e0c4f6af7ed4467c22039b250d93b062c7bc4b50a9a8d84c4d9a8420224e70e5",
+        "public/registered-continuation/prior-year-scorecards.csv": "c91682d97c459d320361e9da43b220c081136a538646d4472ecc4a34470c321a",
+        "public/registered-continuation/validation.csv": "5a000a0c5507a35aa94df988d1a5a66582a143f5dd3305914f8cd2743e9e92fa",
+        "public/season-census/all-upcoming-score-projections.csv": "4685bb6a9221b06632a426358682c5c0376b1d4ac3bab37defe476c30e7ecd00"
+      },
+      "elapsed_wall_seconds": 69.21,
+      "extension_cache_reuse": 7,
+      "extension_studies": 7,
+      "invocation_tasks": {
+        "blocked": 39,
+        "deferred": 636,
+        "done": 28364,
+        "failed": 0,
+        "new": 6,
+        "reused": 28358,
+        "tasks": 29039
+      },
+      "kind": "warm",
+      "log": "/home/sagemaker-user/sports-edge-lab-work/nfl/research/NFL_V15_T15_MAXIMIN/qualification/acceptance-logs/efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121/20261208T190506Z-warm.log",
+      "native_scientific_jobs": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 27763,
+        "failed": 0,
+        "new": 3,
+        "reused": 27760,
+        "tasks": 27763
+      },
+      "paid_source": {
+        "cache_hits": 20,
+        "provider_reported_credits": 0,
+        "remaining": null,
+        "wire_requests": 0
+      },
+      "return_verification": {
+        "manifest_key": "projects/nfl/v15/three-market/qualifications/efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121/returns/20261208T190724Z-36a6d2b0cf/RETURN_PARTS.json",
+        "manifest_sha256": "7eb45af4e2cfd2025935e9e951362775125b727b49443bb8d696258778938662",
+        "members_verified": 3667,
+        "parts_verified": 1
+      },
+      "run_id": "20261208T190724Z-36a6d2b0cf",
+      "scope": "bounded isolated subset",
+      "signed_reprices": 579,
+      "stages": {
+        "completed_stages": 7,
+        "completed_steps": 47,
+        "elapsed_seconds": 68,
+        "stage_total": 7,
+        "total_steps": 47
+      },
+      "status": "BOUNDED_QUALIFICATION_PASSED",
+      "terminal_sha256": "4034371e7d04ba20e4248eb8e6409c10e349d4a6a663535d0679a3a8902740bb"
+    }
+  ],
+  "sha256": "efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121"
+}
