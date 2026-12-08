@@ -26,6 +26,7 @@
 | 23:28:08 UTC refresh | [Board](2328z/upcoming.md) · [Markets](2328z/upcoming-markets.csv) | [Board](2328z/following-week.md) · [Markets](2328z/following-week-markets.csv) |
 | 23:41:06 UTC refresh | [Board](2341z/upcoming.md) · [Markets](2341z/upcoming-markets.csv) | [Board](2341z/following-week.md) · [Markets](2341z/following-week-markets.csv) |
 | 23:50:29 UTC refresh | [Board](2350z/upcoming.md) · [Markets](2350z/upcoming-markets.csv) | [Board](2350z/following-week.md) · [Markets](2350z/following-week-markets.csv) |
+| 00:31:06 UTC December 8 refresh | [Board](0031z/upcoming.md) · [Markets](0031z/upcoming-markets.csv) | [Board](0031z/following-week.md) · [Markets](0031z/following-week-markets.csv) |
 
 Each market retains its observed quote, issue time and as-issued pick. The rows cover the upcoming slate and carry no historical T−15 grade.
 
@@ -52,3 +53,5 @@ Each market retains its observed quote, issue time and as-issued pick. The rows 
 [23:22 production return](2322z/source.json) · [23:28 immutable original issue](2328z/pregame-replay-check.json)
 
 [23:41 original expanded receipt](2341z/source.json) · [23:50 native depth issue](2350z/source.json) · [Independent 2,004-strike replay](2350z/pregame-replay-check.json)
+
+[00:31 current issue and immutable receipt](0031z/source.json) · [All 135 slots including previously issued tips](0031z/full-eight-day-slate.csv)

@@ -1,0 +1,670 @@
+
+NBA V15  ·  QUALIFICATION  ·  5 stages / 27 steps
+────────────────────────────────────────────────────────────────────────
+  1/5  Recover the owner and issue pregame picks  (6 steps)
+       1 Release  ·  2 Recovery  ·  3 Owner state  ·  4 Schedule  ·  5 Pregame prices
+       6 Board
+  2/5  Build the exact T−15 fixture ledgers  (4 steps)
+       1 Cutoff books  ·  2 Original issues  ·  3 Fixture ledgers
+       4 All listed strikes
+  3/5  Reprice saved forecasts and validate sides  (3 steps)
+       1 Declarations  ·  2 Repricing and grades  ·  3 Checkpoints
+  4/5  Validate saved research and cross-project strategies  (10 steps)
+       1 Donor catalog  ·  2 Registered challengers  ·  3 Saved model and feature review
+       4 Pairs and family votes  ·  5 Neighboring strikes  ·  6 Team scoring policies
+       7 FBS score policies  ·  8 Archived ensemble and weekly settings
+       9 Earlier-season selections  ·  10 Scorecards and picks
+  5/5  Archive, publish and verify the return  (4 steps)
+       1 Source archive  ·  2 Return files  ·  3 Durable manifest
+       4 GitHub publication
+
+STAGE 1/5   Recover the owner and issue pregame picks
+  Step 1/6  Verify the installed release and protocol files  ·  0/27 overall complete  ·  27 left
+    1.1  Verify package assets and protocols
+    ··········  0/144 files  ·  144 left  ·  0%  ·  1 active
+    ··········  5/144 files  ·  139 left  ·  3%  ·  5 new / 0 reused  ·  1 active
+    ██········  36/144 files  ·  108 left  ·  25%  ·  36 new / 0 reused  ·  1 active  ·  ETA 4s
+    █████·····  72/144 files  ·  72 left  ·  50%  ·  72 new / 0 reused  ·  1 active  ·  ETA 3s
+    █████·····  85/144 files  ·  59 left  ·  59%  ·  85 new / 0 reused  ·  1 active  ·  ETA 2s
+    ███████···  108/144 files  ·  36 left  ·  75%  ·  108 new / 0 reused  ·  1 active  ·  ETA 1s
+    ██████████  144/144 files  ·  0 left  ·  100%  ·  144 new / 0 reused
+    ✓ Step 1/6  ·  4s  ·  1/27 overall  ·  26 left
+  Step 2/6  Recover the newest verified return and source capsule  ·  1/27 overall complete  ·  26 left
+    ██████████  1/1 steps  ·  0 left  ·  100%
+    ✓ Step 2/6  ·  <1s  ·  2/27 overall  ·  25 left
+  Step 3/6  Verify owner state, native archive and predecessor  ·  2/27 overall complete  ·  25 left
+    3.1  Restore bundled native sources
+    ··········  0/3,598 members  ·  3,598 left  ·  0%  ·  1 active
+    ██········  900/3,598 members  ·  2,698 left  ·  25%  ·  1 active
+    █████·····  1,799/3,598 members  ·  1,799 left  ·  50%  ·  1 active
+    ███████···  2,699/3,598 members  ·  899 left  ·  75%  ·  1 active
+    ██████████  3,598/3,598 members  ·  0 left  ·  100%
+    3.2  Check predecessor, placement and native archive
+    ··········  0/3 checks  ·  3 left  ·  0%  ·  1 active
+    ██████····  2/3 checks  ·  1 left  ·  67%  ·  1 active
+    ██████████  3/3 checks  ·  0 left  ·  100%  ·  verify native archive
+    ✓ Step 3/6  ·  <1s  ·  3/27 overall  ·  24 left
+  Step 4/6  Reconcile the official schedule  ·  3/27 overall complete  ·  24 left
+    ··········  0/1 censuses  ·  1 left  ·  0%  ·  1 active
+    ██████████  1/1 censuses  ·  0 left  ·  100%  ·  1,231 season slots
+    ✓ Step 4/6  ·  <1s  ·  4/27 overall  ·  23 left
+  Step 5/6  Price upcoming winners, spreads and totals  ·  4/27 overall complete  ·  23 left
+    5.1  Observe native pairs on both boards · 44 fixtures today + 7 days / 55 following week / 11 on both
+    ··········  0/264 fixture-markets  ·  264 left  ·  0%  ·  1 active
+    ██········  66/264 fixture-markets  ·  198 left  ·  25%  ·  1 active  ·  22/88 fixtures · 29 current picks · 0 last-known · 37 missing · 0 past tip
+    █████·····  132/264 fixture-markets  ·  132 left  ·  50%  ·  1 active  ·  44/88 fixtures · 33 current picks · 0 last-known · 99 missing · 0 past tip
+    ███████···  198/264 fixture-markets  ·  66 left  ·  75%  ·  1 active  ·  ETA <1s  ·  66/88 fixtures · 33 current picks · 0 last-known · 165 missing · 0 past tip
+    ██████████  264/264 fixture-markets  ·  0 left  ·  100%  ·  88/88 fixtures · 33 current picks · 0 last-known · 231 missing · 0 past tip
+    5.2  Discover full-game series, alternate names and all listing states
+    ··········  0/18 catalog scans  ·  18 left  ·  0%  ·  1 active
+    ██········  5/18 catalog scans  ·  13 left  ·  28%  ·  1 active  ·  KXNBAGAMESPECIALS · inspect_terms · markets · all statuses
+    ████······  8/18 catalog scans  ·  10 left  ·  44%  ·  1 active  ·  ETA 3s  ·  KXNBATOTALPRECISE · inspect_terms · events · all statuses
+    █████·····  9/18 catalog scans  ·  9 left  ·  50%  ·  1 active  ·  ETA 5s  ·  KXNBATOTALPRECISE · inspect_terms · markets · all statuses
+    █████·····  10/18 catalog scans  ·  8 left  ·  56%  ·  1 active  ·  ETA 5s  ·  KXNBAWINMARGIN · inspect_terms · events · all statuses
+    ██████····  12/18 catalog scans  ·  6 left  ·  67%  ·  1 active  ·  ETA 6s  ·  KXNBAWINMARGIN · inspect_terms · markets · all statuses
+    Discover full-game series, alternate names and all listing states  ·  12/18 catalog scans  ·  6 left  ·  here 12s  ·  overall 19s  ·  1 worker  ·  0 queued  ·  20.5 GiB available  ·  estimated cost $0.0045
+    ███████···  14/18 catalog scans  ·  4 left  ·  78%  ·  1 active  ·  ETA 6s  ·  KXNBAGAME · winner · events · all statuses
+    ████████··  15/18 catalog scans  ·  3 left  ·  83%  ·  1 active  ·  ETA 7s  ·  KXNBASPREAD · spread · markets · all statuses
+    ████████··  16/18 catalog scans  ·  2 left  ·  89%  ·  1 active  ·  ETA 5s  ·  KXNBATOTAL · total · events · all statuses
+    ██████████  18/18 catalog scans  ·  0 left  ·  100%  ·  KXNBATOTAL · total · markets · all statuses
+    5.3  Read both sides and sizes throughout the native strike ladder
+    ··········  0/48 orderbook batches  ·  48 left  ·  0%  ·  1 active
+    █·········  9/48 orderbook batches  ·  39 left  ·  19%  ·  1 active  ·  300 native orderbooks · 0022601213 total
+    ██········  12/48 orderbook batches  ·  36 left  ·  25%  ·  1 active  ·  ETA 4s  ·  373 native orderbooks · 0022601214 spread
+    ████······  21/48 orderbook batches  ·  27 left  ·  44%  ·  1 active  ·  ETA 3s  ·  956 native orderbooks · 0022601215 total
+    █████·····  24/48 orderbook batches  ·  24 left  ·  50%  ·  1 active  ·  ETA 3s  ·  996 native orderbooks · 0022601216 winner
+    ██████····  33/48 orderbook batches  ·  15 left  ·  69%  ·  1 active  ·  ETA 2s  ·  1014 native orderbooks · 0022601225 winner
+    ███████···  36/48 orderbook batches  ·  12 left  ·  75%  ·  1 active  ·  ETA 1s  ·  1020 native orderbooks · 0022601228 winner
+    █████████·  45/48 orderbook batches  ·  3 left  ·  94%  ·  1 active  ·  ETA <1s  ·  1553 native orderbooks · 0022601230 total
+    ██████████  48/48 orderbook batches  ·  0 left  ·  100%  ·  1676 native orderbooks · 0022601230 winner
+    5.4  Reconcile each official fixture and price every native strike
+    ··········  0/264 fixture-markets  ·  264 left  ·  0%  ·  1 active
+    ██········  66/264 fixture-markets  ·  198 left  ·  25%  ·  1 active  ·  10 strikes · 10 orderbooks · 5 coherent selections
+    █████·····  132/264 fixture-markets  ·  132 left  ·  50%  ·  1 active  ·  10 strikes · 10 orderbooks · 5 coherent selections
+    ███████···  198/264 fixture-markets  ·  66 left  ·  75%  ·  1 active  ·  10 strikes · 10 orderbooks · 5 coherent selections
+    ██████████  264/264 fixture-markets  ·  0 left  ·  100%  ·  1676 strikes · 1676 orderbooks · 33 coherent selections
+    ✓ Step 5/6  ·  35s  ·  5/27 overall  ·  22 left
+  Step 6/6  Save the timestamped pregame board  ·  5/27 overall complete  ·  22 left
+    ██████████  1/1 steps  ·  0 left  ·  100%  ·  44 fixtures in the eight-day window; native board saved
+  ✓ Stage 1/5 complete  ·  6/27 steps complete  ·  21 left  ·  stage 41s
+
+STAGE 2/5   Build the exact T−15 fixture ledgers
+  Step 1/4  Resolve and seal native cutoff books  ·  6/27 overall complete  ·  21 left
+    1.1  Verify current and historical alternate-market catalogs
+    ··········  0/55 native receipts  ·  55 left  ·  0%  ·  1 active
+    ██········  14/55 native receipts  ·  41 left  ·  25%  ·  1 active  ·  KXNBATOTALPRECISE
+    █████·····  28/55 native receipts  ·  27 left  ·  51%  ·  1 active  ·  ETA <1s  ·  KXNBATOTALPRECISE
+    ███████···  42/55 native receipts  ·  13 left  ·  76%  ·  1 active  ·  ETA <1s  ·  KXNBATOTALPRECISE
+    1.2  Select and seal the exact T−15 contracts for every completed game
+    ··········  0/336 fixtures  ·  336 left  ·  0%  ·  1 active
+    ··········  13/336 fixtures  ·  323 left  ·  4%  ·  13 new / 0 reused  ·  3 active
+    █·········  41/336 fixtures  ·  295 left  ·  12%  ·  41 new / 0 reused  ·  3 active
+    █·········  53/336 fixtures  ·  283 left  ·  16%  ·  53 new / 0 reused  ·  3 active  ·  ETA 17s
+    █·········  65/336 fixtures  ·  271 left  ·  19%  ·  65 new / 0 reused  ·  3 active  ·  ETA 19s
+    ██········  84/336 fixtures  ·  252 left  ·  25%  ·  84 new / 0 reused  ·  ETA 16s
+    ███·······  129/336 fixtures  ·  207 left  ·  38%  ·  129 new / 0 reused  ·  3 active  ·  ETA 10s
+    █████·····  168/336 fixtures  ·  168 left  ·  50%  ·  168 new / 0 reused  ·  ETA 7s
+    ██████····  209/336 fixtures  ·  127 left  ·  62%  ·  209 new / 0 reused  ·  3 active  ·  ETA 4s
+    ██████····  225/336 fixtures  ·  111 left  ·  67%  ·  225 new / 0 reused  ·  3 active  ·  ETA 4s
+    ███████···  237/336 fixtures  ·  99 left  ·  71%  ·  237 new / 0 reused  ·  3 active  ·  ETA 3s
+    ███████···  249/336 fixtures  ·  87 left  ·  74%  ·  249 new / 0 reused  ·  3 active  ·  ETA 4s
+    ███████···  252/336 fixtures  ·  84 left  ·  75%  ·  252 new / 0 reused  ·  ETA 4s
+    ███████···  261/336 fixtures  ·  75 left  ·  78%  ·  261 new / 0 reused  ·  3 active  ·  ETA 4s
+    ████████··  273/336 fixtures  ·  63 left  ·  81%  ·  273 new / 0 reused  ·  3 active  ·  ETA 6s
+    ████████··  285/336 fixtures  ·  51 left  ·  85%  ·  285 new / 0 reused  ·  3 active  ·  ETA 5s
+    ████████··  297/336 fixtures  ·  39 left  ·  88%  ·  297 new / 0 reused  ·  3 active  ·  ETA 4s
+    █████████·  309/336 fixtures  ·  27 left  ·  92%  ·  309 new / 0 reused  ·  3 active  ·  ETA 3s
+    █████████·  321/336 fixtures  ·  15 left  ·  96%  ·  321 new / 0 reused  ·  3 active  ·  ETA 2s
+    █████████·  333/336 fixtures  ·  3 left  ·  99%  ·  333 new / 0 reused  ·  3 active  ·  ETA <1s
+    ██████████  336/336 fixtures  ·  0 left  ·  100%  ·  336 new / 0 reused
+    ✓ Step 1/4  ·  21s  ·  7/27 overall  ·  20 left
+  Step 2/4  Recover previous public issues and grade eligible originals  ·  7/27 overall complete  ·  20 left
+    2.1  Recover immutable pregame publications
+    ··········  0/24 manifests  ·  24 left  ·  0%  ·  1 active
+    ██········  6/24 manifests  ·  18 left  ·  25%  ·  1 active  ·  1602 version-market records recovered
+    █████·····  12/24 manifests  ·  12 left  ·  50%  ·  1 active  ·  ETA 1s  ·  3204 version-market records recovered
+    ███████···  18/24 manifests  ·  6 left  ·  75%  ·  1 active  ·  ETA <1s  ·  4806 version-market records recovered
+    ██████████  24/24 manifests  ·  0 left  ·  100%  ·  6408 version-market records recovered
+    2.2  Check original issues against timing lanes
+    ··········  0/267 fixture-markets  ·  267 left  ·  0%  ·  1 active
+    ██········  67/267 fixture-markets  ·  200 left  ·  25%  ·  1 active  ·  179 timing lanes checked · 0 graded
+    █████·····  134/267 fixture-markets  ·  133 left  ·  50%  ·  1 active  ·  358 timing lanes checked · 0 graded
+    ███████···  201/267 fixture-markets  ·  66 left  ·  75%  ·  1 active  ·  536 timing lanes checked · 0 graded
+    ██████████  267/267 fixture-markets  ·  0 left  ·  100%  ·  712 timing lanes checked · 0 graded
+    ✓ Step 2/4  ·  3s  ·  8/27 overall  ·  19 left
+  Step 3/4  Save fixture, target and settlement ledgers  ·  8/27 overall complete  ·  19 left
+    3.1  Verify archived December 7 rival receipts
+    ··········  0/82 native receipts  ·  82 left  ·  0%  ·  1 active
+    ██········  21/82 native receipts  ·  61 left  ·  26%  ·  0 new / 21 reused  ·  1 active
+    █████·····  41/82 native receipts  ·  41 left  ·  50%  ·  0 new / 41 reused  ·  1 active
+    ███████···  62/82 native receipts  ·  20 left  ·  76%  ·  0 new / 62 reused  ·  1 active
+    ██████████  82/82 native receipts  ·  0 left  ·  100%  ·  0 new / 82 reused
+    3.2  Authenticate native candle, trade and event responses
+    ··········  0/1,974 source receipts  ·  1,974 left  ·  0%  ·  1 active
+    ██········  494/1,974 source receipts  ·  1,480 left  ·  25%  ·  0 new / 494 reused  ·  1 active
+    █████·····  987/1,974 source receipts  ·  987 left  ·  50%  ·  0 new / 987 reused  ·  1 active
+    ███████···  1,481/1,974 source receipts  ·  493 left  ·  75%  ·  0 new / 1,481 reused  ·  1 active
+    ██████████  1,974/1,974 source receipts  ·  0 left  ·  100%  ·  0 new / 1,974 reused
+    3.3  Compare original blockers with cutoff and nearby evidence
+    ··········  0/390 rivals  ·  390 left  ·  0%  ·  1 active
+    ██········  98/390 rivals  ·  292 left  ·  25%  ·  0 new / 98 reused  ·  1 active
+    █████·····  195/390 rivals  ·  195 left  ·  50%  ·  0 new / 195 reused  ·  1 active
+    ███████···  293/390 rivals  ·  97 left  ·  75%  ·  0 new / 293 reused  ·  1 active
+    ██████████  390/390 rivals  ·  0 left  ·  100%  ·  0 new / 390 reused
+    1,680 sealed target rows · 389/390 archived rivals match this ledger
+    ✓ Step 3/4  ·  1s  ·  9/27 overall  ·  18 left
+  Step 4/4  Publish every season fixture and every sealed native strike  ·  9/27 overall complete  ·  18 left
+    4.1  Join every official fixture to its sealed Kalshi menus
+    ··········  0/1,231 season fixtures  ·  1,231 left  ·  0%  ·  1 active
+    ██········  286/1,231 season fixtures  ·  945 left  ·  23%  ·  1 active  ·  49,268 named menu entries
+    ██········  308/1,231 season fixtures  ·  923 left  ·  25%  ·  1 active  ·  ETA 3s  ·  56,484 named menu entries
+    █████·····  616/1,231 season fixtures  ·  615 left  ·  50%  ·  1 active  ·  ETA 1s  ·  65,668 named menu entries
+    ███████···  924/1,231 season fixtures  ·  307 left  ·  75%  ·  1 active  ·  ETA <1s  ·  65,668 named menu entries
+    ██████████  1,231/1,231 season fixtures  ·  0 left  ·  100%  ·  65,668 named menu entries
+    16,259/65,668 listed contracts with exact pairs
+  ✓ Stage 2/5 complete  ·  10/27 steps complete  ·  17 left  ·  stage 27s
+
+STAGE 3/5   Reprice saved forecasts and validate sides
+  Step 1/3  Recover pre-cutoff forecast declarations  ·  10/27 overall complete  ·  17 left
+    1.1  Verify original issue receipts
+    ··········  0/45 receipts  ·  45 left  ·  0%  ·  1 active
+    ██········  12/45 receipts  ·  33 left  ·  27%  ·  1 active
+    █████·····  23/45 receipts  ·  22 left  ·  51%  ·  1 active  ·  ETA <1s
+    ███████···  34/45 receipts  ·  11 left  ·  76%  ·  1 active  ·  ETA <1s
+    ██████████  45/45 receipts  ·  0 left  ·  100%
+    968 eligible declarations
+    ✓ Step 1/3  ·  3s  ·  11/27 overall  ·  16 left
+  Step 2/3  Reprice saved forecasts and score matched contracts  ·  11/27 overall complete  ·  16 left
+    2.1  Reprice frozen score laws on cutoff contracts
+    ··········  0/1,680 target rows  ·  1,680 left  ·  0%  ·  1 active
+    ██········  420/1,680 target rows  ·  1,260 left  ·  25%  ·  1 active
+    █████·····  840/1,680 target rows  ·  840 left  ·  50%  ·  1 active  ·  ETA <1s
+    ███████···  1,260/1,680 target rows  ·  420 left  ·  75%  ·  1 active  ·  ETA <1s
+    ██████████  1,680/1,680 target rows  ·  0 left  ·  100%
+    2.2  Check native settlements against official finals
+    ··········  0/1,680 target rows  ·  1,680 left  ·  0%  ·  1 active
+    ██········  420/1,680 target rows  ·  1,260 left  ·  25%  ·  1 active
+    █████·····  840/1,680 target rows  ·  840 left  ·  50%  ·  1 active
+    ███████···  1,260/1,680 target rows  ·  420 left  ·  75%  ·  1 active
+    ██████████  1,680/1,680 target rows  ·  0 left  ·  100%
+    2.3  Grade issued and reconstructed decisions
+    ··········  0/48,772 policy rows  ·  48,772 left  ·  0%  ·  1 active
+    ██········  12,193/48,772 policy rows  ·  36,579 left  ·  25%  ·  1 active
+    █████·····  24,386/48,772 policy rows  ·  24,386 left  ·  50%  ·  1 active
+    ███████···  36,579/48,772 policy rows  ·  12,193 left  ·  75%  ·  1 active
+    ██████████  48,772/48,772 policy rows  ·  0 left  ·  100%
+    2.4  Compare model and market on matched populations
+    ··········  0/5 populations  ·  5 left  ·  0%  ·  1 active
+    ████······  2/5 populations  ·  3 left  ·  40%  ·  1 active
+    ██████····  3/5 populations  ·  2 left  ·  60%  ·  1 active
+    ████████··  4/5 populations  ·  1 left  ·  80%  ·  1 active
+    ██████████  5/5 populations  ·  0 left  ·  100%
+    2.5  Write grade tables, uncertainty and historical rankings
+    ··········  0/1 report set  ·  1 left  ·  0%  ·  1 active
+    ██████████  1/1 report set  ·  0 left  ·  100%
+    ✓ Step 2/3  ·  4s  ·  12/27 overall  ·  15 left
+  Step 3/3  Save scientific checkpoints and eligible previews  ·  12/27 overall complete  ·  15 left
+    ··········  0/1 checkpoints  ·  1 left  ·  0%  ·  1 active
+    ██████████  1/1 checkpoints  ·  0 left  ·  100%  ·  48,772 policy rows
+  ✓ Stage 3/5 complete  ·  13/27 steps complete  ·  14 left  ·  stage 7s
+
+STAGE 4/5   Validate saved research and cross-project strategies
+  Step 1/10  Reconcile the shared findings with NBA validation evidence  ·  13/27 overall complete  ·  14 left
+    1.1  Reconcile each registered cross-project finding
+    ··········  0/73 donor records  ·  73 left  ·  0%  ·  1 active
+    ██········  19/73 donor records  ·  54 left  ·  26%  ·  1 active  ·  V15_TRANSFER_NFL_TOTAL_DIRECTION_001_NCAAW_OBSERVED
+    █████·····  37/73 donor records  ·  36 left  ·  51%  ·  1 active  ·  NFL_V15_NCAAW_NCAAM_EMPIRICAL_TAIL_R1_HISTORICAL_9
+    ███████···  55/73 donor records  ·  18 left  ·  75%  ·  1 active  ·  NCAA_V15_EARLIER_SETTLED_WEEKLY_R1_NCAAM
+    ██████████  73/73 donor records  ·  0 left  ·  100%  ·  FBS_V165_NCAAM_NCAAW_PRIOR_POSTSEASON_FOUR_R1
+    73 donor records · 883 inventoried repository paths
+    ✓ Step 1/10  ·  <1s  ·  14/27 overall  ·  13 left
+  Step 2/10  Evaluate preregistered challengers by season and market  ·  14/27 overall complete  ·  13 left
+    2.1  Evaluate or restore season and market comparisons
+    ··········  0/30 tasks  ·  30 left  ·  0%  ·  1 active
+    ██········  8/30 tasks  ·  22 left  ·  27%  ·  8 new / 0 reused  ·  2025-26 SPREAD CERTIFIED · registered_gate_and_pool
+    ████······  14/30 tasks  ·  16 left  ·  47%  ·  14 new / 0 reused  ·  ETA 2s  ·  2026-27 TOTAL OBSERVED · registered_gate_and_pool
+    █████·····  15/30 tasks  ·  15 left  ·  50%  ·  15 new / 0 reused  ·  ETA 2s  ·  2026-27 TOTAL CERTIFIED · registered_gate_and_pool
+    ██████····  20/30 tasks  ·  10 left  ·  67%  ·  20 new / 0 reused  ·  59/175 weekly fits  ·  ETA 2s  ·  2025-26 SPREAD OBSERVED · week_held_out_logit
+    ███████···  23/30 tasks  ·  7 left  ·  77%  ·  23 new / 0 reused  ·  93/175 weekly fits  ·  ETA 1s  ·  2025-26 TOTAL CERTIFIED · week_held_out_logit
+    █████████·  29/30 tasks  ·  1 left  ·  97%  ·  29 new / 0 reused  ·  168/175 weekly fits  ·  ETA <1s  ·  2025-26 winner · week_held_out_logit
+    ██████████  30/30 tasks  ·  0 left  ·  100%  ·  30 new / 0 reused  ·  175/175 weekly fits  ·  2026-27 winner · week_held_out_logit
+    2.2  Test the NCAA weekly policy on NBA contracts
+    ··········  0/12 season-market tasks  ·  12 left  ·  0%  ·  1 active
+    ██········  3/12 season-market tasks  ·  9 left  ·  25%  ·  3 new / 0 reused  ·  1 active  ·  2024-25 total certified
+    █████·····  6/12 season-market tasks  ·  6 left  ·  50%  ·  6 new / 0 reused  ·  1 active  ·  2025-26 spread observed
+    ███████···  9/12 season-market tasks  ·  3 left  ·  75%  ·  9 new / 0 reused  ·  1 active  ·  2026-27 spread certified
+    ██████████  12/12 season-market tasks  ·  0 left  ·  100%  ·  12 new / 0 reused  ·  2026-27 total observed
+    2.3  Reprice NBA spreads and totals with prior score errors
+    ··········  0/12 season-market tasks  ·  12 left  ·  0%  ·  1 active
+    ██········  3/12 season-market tasks  ·  9 left  ·  25%  ·  3 new / 0 reused  ·  1 active  ·  2024-25 TOTAL CERTIFIED
+    █████·····  6/12 season-market tasks  ·  6 left  ·  50%  ·  6 new / 0 reused  ·  1 active  ·  2025-26 SPREAD OBSERVED
+    ███████···  9/12 season-market tasks  ·  3 left  ·  75%  ·  9 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2026-27 SPREAD CERTIFIED
+    ██████████  12/12 season-market tasks  ·  0 left  ·  100%  ·  12 new / 0 reused  ·  2026-27 TOTAL OBSERVED
+    37,578 registered challenger decisions
+    ✓ Step 2/10  ·  10s  ·  15/27 overall  ·  12 left
+  Step 3/10  Validate saved model families, features and calibration on identical contracts  ·  15/27 overall complete  ·  12 left
+    3.1  Restore and reprice frozen NBA score distributions
+    ··········  0/23 score matrices  ·  23 left  ·  0%  ·  1 active
+    ██········  6/23 score matrices  ·  17 left  ·  26%  ·  6 new / 0 reused  ·  1 active  ·  11,118 direct held decisions
+    █████·····  12/23 score matrices  ·  11 left  ·  52%  ·  12 new / 0 reused  ·  1 active  ·  ETA 1s  ·  23,640 direct held decisions
+    ███████···  18/23 score matrices  ·  5 left  ·  78%  ·  18 new / 0 reused  ·  1 active  ·  ETA <1s  ·  36,162 direct held decisions
+    ██████████  23/23 score matrices  ·  0 left  ·  100%  ·  23 new / 0 reused  ·  40,338 direct held decisions
+    3.2  Verify saved feature arms, point scores and calibrations
+    ··········  0/15 season-market tasks  ·  15 left  ·  0%  ·  1 active
+    ██········  4/15 season-market tasks  ·  11 left  ·  27%  ·  4 new / 0 reused  ·  1 active  ·  2024-25 TOTAL_MAXIMIN_CERTIFIED_R1
+    █████·····  8/15 season-market tasks  ·  7 left  ·  53%  ·  8 new / 0 reused  ·  1 active  ·  2025-26 SPREAD_MAXIMIN_OBSERVED_R1
+    ███████···  11/15 season-market tasks  ·  4 left  ·  73%  ·  11 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2026-27 winner
+    ████████··  12/15 season-market tasks  ·  3 left  ·  80%  ·  12 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2026-27 SPREAD_MAXIMIN_CERTIFIED_R1
+    ██████████  15/15 season-market tasks  ·  0 left  ·  100%  ·  15 new / 0 reused  ·  2026-27 TOTAL_MAXIMIN_OBSERVED_R1
+    3.3  Validate archived point forecasts on exact NBA contracts
+    ··········  0/5,808 model ledgers  ·  5,808 left  ·  0%  ·  1 active
+    █·········  832/5,808 model ledgers  ·  4,976 left  ·  14%  ·  832 new / 0 reused  ·  1 active  ·  catboost
+    ██········  1,472/5,808 model ledgers  ·  4,336 left  ·  25%  ·  1,472 new / 0 reused  ·  1 active  ·  ETA 6s  ·  lightgbm
+    ███·······  2,176/5,808 model ledgers  ·  3,632 left  ·  37%  ·  2,176 new / 0 reused  ·  1 active  ·  ETA 5s  ·  pytorch_mlp
+    ████······  2,880/5,808 model ledgers  ·  2,928 left  ·  50%  ·  2,880 new / 0 reused  ·  1 active  ·  ETA 4s  ·  sklearn_extra_trees
+    █████·····  2,944/5,808 model ledgers  ·  2,864 left  ·  51%  ·  2,944 new / 0 reused  ·  1 active  ·  ETA 4s  ·  sklearn_extra_trees
+    ██████····  3,648/5,808 model ledgers  ·  2,160 left  ·  63%  ·  3,648 new / 0 reused  ·  1 active  ·  ETA 3s  ·  sklearn_hist_gb
+    ███████···  4,352/5,808 model ledgers  ·  1,456 left  ·  75%  ·  4,352 new / 0 reused  ·  1 active  ·  ETA 2s  ·  sklearn_linear
+    ███████···  4,416/5,808 model ledgers  ·  1,392 left  ·  76%  ·  4,416 new / 0 reused  ·  1 active  ·  ETA 2s  ·  sklearn_linear
+    ████████··  5,120/5,808 model ledgers  ·  688 left  ·  88%  ·  5,120 new / 0 reused  ·  1 active  ·  ETA 1s  ·  tensorflow_mlp
+    ██████████  5,808/5,808 model ledgers  ·  0 left  ·  100%  ·  5,808 new / 0 reused  ·  xgboost
+    3.4  Checkpoint B101 scorecards, contract order and per-game sides
+    ··········  0/7 report files  ·  7 left  ·  0%  ·  1 active
+    ██········  2/7 report files  ·  5 left  ·  29%  ·  2 new / 0 reused  ·  1 active  ·  b101_calibration_contrasts.csv.gz
+    █████·····  4/7 report files  ·  3 left  ·  57%  ·  4 new / 0 reused  ·  1 active  ·  b101_current_leader_picks.csv.gz
+    ████████··  6/7 report files  ·  1 left  ·  86%  ·  6 new / 0 reused  ·  1 active  ·  b101_leaders.csv
+    ██████████  7/7 report files  ·  0 left  ·  100%  ·  7 new / 0 reused  ·  b101_recipe_inventory.csv.gz
+    ✓ Step 3/10  ·  24s  ·  16/27 overall  ·  11 left
+  Step 4/10  Validate saved NBA pairs, NFL agreement and the FBS direct family vote  ·  16/27 overall complete  ·  11 left
+    4.1  Replay saved pairs across winner, spread and total
+    ··········  0/15 season-market tasks  ·  15 left  ·  0%  ·  1 active
+    ██········  4/15 season-market tasks  ·  11 left  ·  27%  ·  4 new / 0 reused  ·  1 active  ·  2024-25 · V15_T15_TOTAL_MAXIMIN_OBSERVED_R1 · 1,632 decisions
+    ████······  7/15 season-market tasks  ·  8 left  ·  47%  ·  7 new / 0 reused  ·  1 active  ·  2025-26 · V15_T15_SPREAD_MAXIMIN_OBSERVED_R1 · 52,776 decisions
+    █████·····  8/15 season-market tasks  ·  7 left  ·  53%  ·  8 new / 0 reused  ·  1 active  ·  ETA 2s  ·  2025-26 · V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1 · 57,072 decisions
+    ██████····  9/15 season-market tasks  ·  6 left  ·  60%  ·  9 new / 0 reused  ·  1 active  ·  ETA 2s  ·  2025-26 · V15_T15_TOTAL_MAXIMIN_OBSERVED_R1 · 82,656 decisions
+    ████████··  12/15 season-market tasks  ·  3 left  ·  80%  ·  12 new / 0 reused  ·  1 active  ·  ETA 1s  ·  2026-27 · V15_T15_SPREAD_MAXIMIN_OBSERVED_R1 · 103,536 decisions
+    ██████████  15/15 season-market tasks  ·  0 left  ·  100%  ·  15 new / 0 reused  ·  2026-27 · V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1 · 120,816 decisions
+    4.2  Vote among direct archived NBA model families
+    ··········  0/30 season-target lanes  ·  30 left  ·  0%  ·  1 active
+    ██········  8/30 season-target lanes  ·  22 left  ·  27%  ·  8 new / 0 reused  ·  1 active  ·  2024-25 · V15_T15_TOTAL_MAXIMIN_OBSERVED_R1 · recorded_pregame
+    █████·····  15/30 season-target lanes  ·  15 left  ·  50%  ·  15 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2025-26 · V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1 · chronological_archive
+    ███████···  23/30 season-target lanes  ·  7 left  ·  77%  ·  23 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2026-27 · V15_T15_SPREAD_MAXIMIN_OBSERVED_R1 · chronological_archive
+    ██████████  30/30 season-target lanes  ·  0 left  ·  100%  ·  30 new / 0 reused  ·  2026-27 · winner · recorded_pregame
+    120,816 saved-model pair decisions · 90,612 family votes
+    ✓ Step 4/10  ·  8s  ·  17/27 overall  ·  10 left
+  Step 5/10  Test native prices on the two neighboring strikes  ·  17/27 overall complete  ·  10 left
+    5.1  Check neighboring native strikes on the selected NBA lines
+    ··········  0/12 season-market tasks  ·  12 left  ·  0%  ·  1 active
+    ██········  3/12 season-market tasks  ·  9 left  ·  25%  ·  3 new / 0 reused  ·  1 active  ·  2024-25 · V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1
+    █████·····  6/12 season-market tasks  ·  6 left  ·  50%  ·  6 new / 0 reused  ·  1 active  ·  2025-26 · V15_T15_SPREAD_MAXIMIN_OBSERVED_R1
+    ███████···  9/12 season-market tasks  ·  3 left  ·  75%  ·  9 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2026-27 · V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1
+    ██████████  12/12 season-market tasks  ·  0 left  ·  100%  ·  12 new / 0 reused  ·  2026-27 · V15_T15_TOTAL_MAXIMIN_OBSERVED_R1
+    5.2  Freeze the four FBS policies on earlier NBA settlements
+    ··········  0/4 market populations  ·  4 left  ·  0%  ·  1 active
+    ██········  1/4 market populations  ·  3 left  ·  25%  ·  1 new / 0 reused  ·  1 active  ·  V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1
+    █████·····  2/4 market populations  ·  2 left  ·  50%  ·  2 new / 0 reused  ·  1 active  ·  V15_T15_SPREAD_MAXIMIN_OBSERVED_R1
+    ███████···  3/4 market populations  ·  1 left  ·  75%  ·  3 new / 0 reused  ·  1 active  ·  V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1
+    ██████████  4/4 market populations  ·  0 left  ·  100%  ·  4 new / 0 reused  ·  V15_T15_TOTAL_MAXIMIN_OBSERVED_R1
+    7,140 neighbor and 3,570 weekly switch decisions
+    ✓ Step 5/10  ·  3s  ·  18/27 overall  ·  9 left
+  Step 6/10  Test NCAA and NFL team scoring policies on NBA contracts  ·  18/27 overall complete  ·  9 left
+    6.1  Replay earlier team total tails on sealed NBA totals
+    ··········  0/6 season-market tasks  ·  6 left  ·  0%  ·  1 active
+    ███·······  2/6 season-market tasks  ·  4 left  ·  33%  ·  2 new / 0 reused  ·  1 active  ·  2024-25 CERTIFIED
+    █████·····  3/6 season-market tasks  ·  3 left  ·  50%  ·  3 new / 0 reused  ·  1 active  ·  2025-26 OBSERVED
+    ████████··  5/6 season-market tasks  ·  1 left  ·  83%  ·  5 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2026-27 OBSERVED
+    ██████████  6/6 season-market tasks  ·  0 left  ·  100%  ·  6 new / 0 reused  ·  2026-27 CERTIFIED
+    6.2  Reprice NCAA women’s score shrinkage on sealed NBA lines
+    ··········  0/12 season-market tasks  ·  12 left  ·  0%  ·  1 active
+    ██········  3/12 season-market tasks  ·  9 left  ·  25%  ·  3 new / 0 reused  ·  1 active  ·  2024-25 TOTAL CERTIFIED
+    █████·····  6/12 season-market tasks  ·  6 left  ·  50%  ·  6 new / 0 reused  ·  1 active  ·  2025-26 SPREAD OBSERVED
+    ███████···  9/12 season-market tasks  ·  3 left  ·  75%  ·  9 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2026-27 SPREAD CERTIFIED
+    ██████████  12/12 season-market tasks  ·  0 left  ·  100%  ·  12 new / 0 reused  ·  2026-27 TOTAL OBSERVED
+    6.3  Apply both NFL score-tail settings on frozen NBA weeks
+    ··········  0/15 season-market tasks  ·  15 left  ·  0%  ·  1 active
+    ██········  4/15 season-market tasks  ·  11 left  ·  27%  ·  4 new / 0 reused  ·  1 active  ·  2024-25 · V15_T15_TOTAL_MAXIMIN_OBSERVED_R1
+    █████·····  8/15 season-market tasks  ·  7 left  ·  53%  ·  8 new / 0 reused  ·  1 active  ·  2025-26 · V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1
+    ████████··  12/15 season-market tasks  ·  3 left  ·  80%  ·  12 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2026-27 · V15_T15_SPREAD_MAXIMIN_OBSERVED_R1
+    ██████████  15/15 season-market tasks  ·  0 left  ·  100%  ·  15 new / 0 reused  ·  2026-27 · V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1
+    10,068 NFL tail, 5,178 empirical tail and 21,420 score shrinkage decisions
+    ✓ Step 6/10  ·  4s  ·  19/27 overall  ·  8 left
+  Step 7/10  Validate the FBS earlier-score policies and the fixed opposite-side rule  ·  19/27 overall complete  ·  8 left
+    7.1  Validate the six FBS scoring rules and NBA opposite-edge control
+    ··········  0/15 season-market tasks  ·  15 left  ·  0%  ·  1 active
+    ██········  4/15 season-market tasks  ·  11 left  ·  27%  ·  4 new / 0 reused  ·  1 active  ·  2024-25 V15_T15_SPREAD_MAXIMIN_OBSERVED_R1 · 0 earlier-week snapshots
+    █████·····  8/15 season-market tasks  ·  7 left  ·  53%  ·  8 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2025-26 V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1 · 27 earlier-week snapshots
+    ████████··  12/15 season-market tasks  ·  3 left  ·  80%  ·  12 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2026-27 V15_T15_TOTAL_MAXIMIN_OBSERVED_R1 · 8 earlier-week snapshots
+    ██████████  15/15 season-market tasks  ·  0 left  ·  100%  ·  15 new / 0 reused  ·  2026-27 V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1 · 4 earlier-week snapshots
+    33,774 decisions on matched NBA contracts
+    ✓ Step 7/10  ·  3s  ·  20/27 overall  ·  7 left
+  Step 8/10  Validate archived ensembles and weekly policies on the selected lines  ·  20/27 overall complete  ·  7 left
+    8.1  Evaluate six earlier-settled FBS ensemble rules
+    ··········  0/5 NBA populations  ·  5 left  ·  0%  ·  1 active
+    ████······  2/5 NBA populations  ·  3 left  ·  40%  ·  2 new / 0 reused  ·  1 active  ·  1,407 graded games · 8,442 ensemble decisions
+    ██████····  3/5 NBA populations  ·  2 left  ·  60%  ·  3 new / 0 reused  ·  1 active  ·  ETA <1s  ·  437 graded games · 2,622 ensemble decisions
+    ████████··  4/5 NBA populations  ·  1 left  ·  80%  ·  4 new / 0 reused  ·  1 active  ·  ETA <1s  ·  1,402 graded games · 8,412 ensemble decisions
+    ██████████  5/5 NBA populations  ·  0 left  ·  100%  ·  5 new / 0 reused  ·  324 graded games · 1,944 ensemble decisions
+    8.2  Reprice 1,485 registered FBS margin rules on NBA spreads
+    ··········  0/2 market proof lanes  ·  2 left  ·  0%  ·  1 active
+    █████·····  1/2 market proof lanes  ·  1 left  ·  50%  ·  1 new / 0 reused  ·  1 active  ·  V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1 · 437 signed NBA spreads
+    ██████████  2/2 market proof lanes  ·  0 left  ·  100%  ·  2 new / 0 reused  ·  V15_T15_SPREAD_MAXIMIN_OBSERVED_R1 · 1,407 signed NBA spreads
+    8.3  Select fixed NBA score-law mixtures using earlier native settlements
+    ··········  0/9 season-market grids  ·  9 left  ·  0%  ·  1 active
+    ███·······  3/9 season-market grids  ·  6 left  ·  33%  ·  3 new / 0 reused  ·  1 active  ·  2024-25 total · 1,080 fixed settings
+    █████·····  5/9 season-market grids  ·  4 left  ·  56%  ·  5 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2025-26 spread · 580 fixed settings
+    ███████···  7/9 season-market grids  ·  2 left  ·  78%  ·  7 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2026-27 winner · 580 fixed settings
+    ██████████  9/9 season-market grids  ·  0 left  ·  100%  ·  9 new / 0 reused  ·  2026-27 total · 1,080 fixed settings
+    ✓ Step 8/10  ·  14s  ·  21/27 overall  ·  6 left
+  Step 9/10  Select winner, spread and total policies using only earlier seasons  ·  21/27 overall complete  ·  6 left
+    9.1  Verify native populations and candidate scorecards
+    ··········  0/11 score tables  ·  11 left  ·  0%  ·  1 active
+    ██········  3/11 score tables  ·  8 left  ·  27%  ·  3 new / 0 reused  ·  1 active  ·  transfer_validation_scores.csv · 69,857 source scorecards
+    █████·····  6/11 score tables  ·  5 left  ·  55%  ·  6 new / 0 reused  ·  1 active  ·  native_neighbors_validation.csv · 69,929 source scorecards
+    ████████··  9/11 score tables  ·  2 left  ·  82%  ·  9 new / 0 reused  ·  1 active  ·  empirical_tail_validation.csv · 70,319 source scorecards
+    ██████████  11/11 score tables  ·  0 left  ·  100%  ·  11 new / 0 reused  ·  nfl_tail_validation.csv · 70,421 source scorecards
+    9.2  Bind historical nominees to native held contracts
+    ··········  0/23 held nominees  ·  23 left  ·  0%  ·  1 active
+    ██████████  23/23 held nominees  ·  0 left  ·  100%  ·  23 new / 0 reused  ·  9,036 source ballots verified
+    9.3  Grade frozen cross-family votes and fixed market
+    ··········  0/14 historical selections  ·  14 left  ·  0%  ·  1 active
+    ██········  4/14 historical selections  ·  10 left  ·  29%  ·  4 new / 0 reused  ·  1 active  ·  2026-27 winner · two_season_history
+    █████·····  7/14 historical selections  ·  7 left  ·  50%  ·  7 new / 0 reused  ·  1 active  ·  2025-26 SPREAD_MAXIMIN_CERTIFIED_R1 · no earlier matched market
+    ███████···  11/14 historical selections  ·  3 left  ·  79%  ·  11 new / 0 reused  ·  1 active  ·  ETA <1s  ·  2025-26 TOTAL_MAXIMIN_CERTIFIED_R1 · no earlier matched market
+    ██████████  14/14 historical selections  ·  0 left  ·  100%  ·  14 new / 0 reused  ·  2026-27 TOTAL_MAXIMIN_OBSERVED_R1 · provisional_2025_26_only
+    9.4  Freeze one complete NBA policy using earlier seasons
+    ··········  0/15 held populations and rules  ·  15 left  ·  0%  ·  1 active
+    ██········  4/15 held populations and rules  ·  11 left  ·  27%  ·  4 new / 0 reused  ·  1 active  ·  2025-26 · V15_T15_TOTAL_MAXIMIN_OBSERVED_R1 · 1 earlier seasons
+    █████·····  8/15 held populations and rules  ·  7 left  ·  53%  ·  8 new / 0 reused  ·  1 active  ·  2026-27 · V15_T15_SPREAD_MAXIMIN_OBSERVED_R1 · 1 earlier seasons
+    ████████··  12/15 held populations and rules  ·  3 left  ·  80%  ·  12 new / 0 reused  ·  1 active  ·  2026-27 · V15_T15_TOTAL_MAXIMIN_OBSERVED_R1 · 1 earlier seasons
+    ██████████  15/15 held populations and rules  ·  0 left  ·  100%  ·  15 new / 0 reused  ·  2026-27 · V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1 · 2 earlier seasons
+    11,388 held policy decisions plus earlier-season method nominations · zero new fits
+    ✓ Step 9/10  ·  7s  ·  22/27 overall  ·  5 left
+  Step 10/10  Write scorecards, picks and missing inputs  ·  22/27 overall complete  ·  5 left
+    ··········  0/1 report sets  ·  1 left  ·  0%  ·  1 active
+    ██████████  1/1 report sets  ·  0 left  ·  100%
+  ✓ Stage 4/5 complete  ·  23/27 steps complete  ·  4 left  ·  stage 1m 13s
+
+STAGE 5/5   Archive, publish and verify the return
+  Step 1/4  Archive authenticated source objects  ·  23/27 overall complete  ·  4 left
+    1.1  Archive authenticated source cache
+    ··········  0/4,646 files  ·  4,646 left  ·  0%  ·  1 active
+    ██········  1,162/4,646 files  ·  3,484 left  ·  25%  ·  1 active
+    █████·····  2,323/4,646 files  ·  2,323 left  ·  50%  ·  1 active
+    ███████···  3,485/4,646 files  ·  1,161 left  ·  75%  ·  1 active
+    ██████████  4,646/4,646 files  ·  0 left  ·  100%
+    ✓ Step 1/4  ·  <1s  ·  24/27 overall  ·  3 left
+  Step 2/4  Verify returned files and publish the manifest  ·  24/27 overall complete  ·  3 left
+    2.1  Upload and reconstruct return files
+    ··········  0/209 files  ·  209 left  ·  0%  ·  1 active
+    ··········  12/209 files  ·  197 left  ·  6%  ·  1 active  ·  direct_family_vote_validation.csv
+    █·········  27/209 files  ·  182 left  ·  13%  ·  1 active  ·  ETA 14s  ·  fbs_grid_summary.json
+    ██········  42/209 files  ·  167 left  ·  20%  ·  1 active  ·  ETA 12s  ·  full_historical_choices.csv
+    ██········  53/209 files  ·  156 left  ·  25%  ·  1 active  ·  ETA 11s  ·  global_historical_validation.csv
+    ███·······  68/209 files  ·  141 left  ·  33%  ·  1 active  ·  ETA 10s  ·  live_board_publication.json
+    ████······  84/209 files  ·  125 left  ·  40%  ·  1 active  ·  ETA 8s  ·  nfl_week_grid_validation.csv
+    ████······  96/209 files  ·  113 left  ·  46%  ·  1 active  ·  ETA 8s  ·  progress-before-publication.jsonl
+    █████·····  105/209 files  ·  104 left  ·  50%  ·  1 active  ·  ETA 8s  ·  saved_historical_input_receipts.json
+    █████·····  119/209 files  ·  90 left  ·  57%  ·  1 active  ·  ETA 7s  ·  score_transport_summary.json
+    ██████····  141/209 files  ·  68 left  ·  67%  ·  1 active  ·  ETA 5s  ·  shareable/full-season-fixtures.csv
+    ███████···  157/209 files  ·  52 left  ·  75%  ·  1 active  ·  ETA 4s  ·  shareable/saved-historical-game-decisions.jsonl.gz
+    ████████··  168/209 files  ·  41 left  ·  80%  ·  1 active  ·  ETA 3s  ·  shareable/transfer-validation.csv
+    ████████··  170/209 files  ·  39 left  ·  81%  ·  1 active  ·  ETA 3s  ·  source/capsule.zip
+    ████████··  177/209 files  ·  32 left  ·  85%  ·  1 active  ·  ETA 3s  ·  transfer_registry.json
+    ████████··  185/209 files  ·  24 left  ·  89%  ·  1 active  ·  ETA 3s  ·  v15_current_leaders.csv
+    █████████·  192/209 files  ·  17 left  ·  92%  ·  1 active  ·  ETA 3s  ·  v15_policy_scores.csv
+    █████████·  202/209 files  ·  7 left  ·  97%  ·  1 active  ·  ETA 1s  ·  weekly_selector_freezes.csv
+    ██████████  209/209 files  ·  0 left  ·  100%  ·  womens_score_shrink_validation.csv
+    ✓ Step 2/4  ·  18s  ·  25/27 overall  ·  2 left
+  Step 3/4  Commit the manifest and verify the durable pointer  ·  25/27 overall complete  ·  2 left
+    ··········  0/1 returns  ·  1 left  ·  0%  ·  1 active
+    ██████████  1/1 returns  ·  0 left  ·  100%  ·  209 files verified · durable pointer advanced
+    ✓ Step 3/4  ·  <1s  ·  26/27 overall  ·  1 left
+  Step 4/4  Publish the public NBA edition and verify its destination  ·  26/27 overall complete  ·  1 left
+    ··········  0/1 editions  ·  1 left  ·  0%  ·  1 active
+    ██████████  1/1 editions  ·  0 left  ·  100%  ·  209 return files verified · GitHub verified_public_export_qualification
+  ✓ Stage 5/5 complete  ·  27/27 steps complete  ·  0 left  ·  stage 19s
+
+SCORECARD   ·   Validated at exact T−15
+  336/336 finals  ·  48,772 saved-policy decisions
+  Target                       Base model       Kalshi   Best tested*
+  Winner                          220/336      223/336        230/336
+  Spread · proven best            145/258      147/258        153/258
+  Spread · best observed          180/336      182/336        195/336
+  Total · proven best              70/126       72/126         74/126
+  Total · best observed           180/336      192/336        200/336
+  * Highest registered recipe on these same-season games; selection-exposed.
+  Spread 70% goal  ·  best recipe changing any side 195/336  ·  41 more correct  ·  Kalshi needs 54
+  Total 70% goal  ·  best recipe changing any side 200/336  ·  36 more correct  ·  Kalshi needs 44
+  Spread · proven best line established  ·  258/336 scanned finals  ·  78 without market-wide proof
+  Total · proven best line established  ·  126/336 scanned finals  ·  210 without market-wide proof
+
+RESEARCH   ·   233/233 registered tasks
+  28,189,714 policy decisions across overlapping studies  ·  43,421 study comparisons  ·  175 new weekly fits / 0 reused
+  NCAA weekly selector  ·  150 weekly freezes across 12 tasks
+  FBS score transport  ·  3 recipes on 40 weekly freezes
+  B101 replay  ·  5,808/5,808 original model ledgers  ·  37 feature sets  ·  24 negative controls
+    Total · proven best 74/126  ·  126 model decisions / 0 market fallbacks
+    Total · best observed 200/336  ·  110 model decisions / 226 market fallbacks
+    Winner 230/336  ·  110 model decisions / 226 market fallbacks
+  Saved-method review  ·  568 scorecards  ·  90 archived feature-ablation comparisons
+  Saved NBA models  ·  34/34 recipes with current direct grades  ·  389 matched contrasts  ·  40,338 additional current decisions  ·  0 refits
+  FBS scoring and pool validation  ·  74/102 scorecards with direct evidence  ·  197 earlier-week market snapshots
+  FBS spread grid  ·  1,485 fixed rules  ·  2,738,340 signed-margin votes
+  NFL earlier-week grid  ·  56 saved NBA laws  ·  532 selector snapshots  ·  21,862 held decisions
+  FBS archive ensembles  ·  6 rules  ·  197 weekly snapshots  ·  30,204 held votes
+  All-family earlier-season choice  ·  14,408 stable source-method identities  ·  7/15 supported held comparisons
+  FBS direct family vote  ·  270 planned scorecards  ·  198 with graded games  ·  135 with direct votes  ·  90,612 decisions
+  Earlier-season selection  ·  11,802 distinct source policies reviewed  ·  11,388 held decisions
+    Winner  ·  majority 219/336  ·  matched market 223/336
+    Spread · proven best  ·  majority 133/258  ·  matched market 147/258
+    Spread · best observed  ·  majority 168/336  ·  matched market 182/336
+    Total · proven best  ·  majority 67/126  ·  matched market 72/126
+    Total · best observed  ·  majority 186/336  ·  matched market 192/336
+
+PICKS   ·   2026-12-07 Pacific   ·   44 fixtures through day seven
+  Season archive  ·  1,231 fixtures  ·  16,259/65,668 listed strikes with exact T−15 pairs
+  43 winner forecasts  ·  executable contracts  23 winner / 5 spread / 5 total
+  33/132 current contract picks  ·  0 last known  ·  99 missing verified picks or offers
+  Spread original board issues at exact T−15  ·  0 graded  ·  accuracy Unavailable
+  Total original board issues at exact T−15  ·  0 graded  ·  accuracy Unavailable
+  Winner original board issues at exact T−15  ·  0 graded  ·  accuracy Unavailable
+
+  2026-12-07 Pacific  ·  3 fixtures  ·  9/9 priced market picks
+  1/44  4:30 PM PT  Charlotte Hornets at Toronto Raptors
+    winner Toronto Raptors  72.0%  $0.68  quote 00:27:17 UTC  issued 00:27:22 UTC
+    spread Toronto Raptors -5.5  54.1%  $0.51  quote 00:27:17 UTC  issued 00:27:22 UTC
+    total  Over 207.5  75.1%  $0.51  quote 00:27:17 UTC  issued 00:27:22 UTC
+  2/44  5:00 PM PT  Brooklyn Nets at Chicago Bulls
+    winner Chicago Bulls  63.6%  $0.54  quote 00:27:18 UTC  issued 00:27:22 UTC
+    spread Chicago Bulls -1.5  72.0%  $0.51  quote 00:27:17 UTC  issued 00:27:22 UTC
+    total  Over 226.5  62.1%  $0.52  quote 00:27:18 UTC  issued 00:27:22 UTC
+  3/44  5:00 PM PT  Golden State Warriors at New Orleans Pelicans
+    winner Golden State Warriors  55.0%  $0.57  quote 00:27:19 UTC  issued 00:27:22 UTC
+    spread New Orleans Pelicans +2.5  56.8%  $0.50  quote 00:27:18 UTC  issued 00:27:22 UTC
+    total  Under 233.5  71.3%  $0.50  quote 00:27:18 UTC  issued 00:27:22 UTC
+
+  2026-12-08 Pacific  ·  2 fixtures  ·  6/6 priced market picks
+  4/44  4:00 PM PT  Boston Celtics at Atlanta Hawks
+    winner Atlanta Hawks  57.2%  $0.38  quote 00:27:21 UTC  issued 00:27:22 UTC
+    spread Atlanta Hawks +4.5  66.7%  $0.52  quote 00:27:20 UTC  issued 00:27:22 UTC
+    total  Over 215.5  50.9%  $0.54  quote 00:27:21 UTC  issued 00:27:22 UTC
+  5/44  6:30 PM PT  San Antonio Spurs at Memphis Grizzlies
+    winner San Antonio Spurs  56.3%  $0.77  quote 00:27:22 UTC  issued 00:27:22 UTC
+    spread Memphis Grizzlies +8.5  64.8%  $0.51  quote 00:27:21 UTC  issued 00:27:22 UTC
+    total  Over 218.5  57.6%  $0.52  quote 00:27:21 UTC  issued 00:27:22 UTC
+
+  2026-12-10 Pacific  ·  13 fixtures  ·  13/39 priced market picks
+  6/44  4:00 PM PT  New York Knicks at Charlotte Hornets
+    winner New York Knicks  71.8%  $0.73  quote 00:27:19 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -5.14. Charlotte Hornets at home handicaps +5.5 or higher, New York Knicks at opposing handicaps -4.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 217.82. At half-point lines, Over 217.5 or lower, Under 218.5 or higher.
+  7/44  4:00 PM PT  Chicago Bulls at Orlando Magic
+    winner Orlando Magic  62.4%  $0.74  quote 00:27:19 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +2.82. Orlando Magic at home handicaps -2.5 or higher, Chicago Bulls at opposing handicaps +3.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 219.87. At half-point lines, Over 219.5 or lower, Under 220.5 or higher.
+  8/44  4:00 PM PT  Indiana Pacers at Washington Wizards
+    winner Indiana Pacers  50.7%  $0.63  quote 00:27:19 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -1.00. Washington Wizards at home handicaps +1.5 or higher, Indiana Pacers at opposing handicaps -0.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 227.01. At half-point lines, Over 226.5 or lower, Under 227.5 or higher.
+  9/44  4:00 PM PT  Detroit Pistons at Philadelphia 76ers
+    winner Philadelphia 76ers  51.0%  $0.67  quote 00:27:20 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -1.29. Philadelphia 76ers at home handicaps +1.5 or higher, Detroit Pistons at opposing handicaps -0.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 218.86. At half-point lines, Over 218.5 or lower, Under 219.5 or higher.
+  10/44  4:30 PM PT  New Orleans Pelicans at Brooklyn Nets
+    winner Brooklyn Nets  60.5%  $0.52  quote 00:27:19 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +1.76. Brooklyn Nets at home handicaps -1.5 or higher, New Orleans Pelicans at opposing handicaps +2.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 225.07. At half-point lines, Over 224.5 or lower, Under 225.5 or higher.
+  11/44  4:30 PM PT  Cleveland Cavaliers at Miami Heat
+    winner Miami Heat  67.7%  $0.61  quote 00:27:19 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +5.25. Miami Heat at home handicaps -4.5 or higher, Cleveland Cavaliers at opposing handicaps +5.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 228.39. At half-point lines, Over 227.5 or lower, Under 228.5 or higher.
+  12/44  5:00 PM PT  Toronto Raptors at Milwaukee Bucks
+    winner Milwaukee Bucks  51.4%  $0.36  quote 00:27:19 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -2.20. Milwaukee Bucks at home handicaps +2.5 or higher, Toronto Raptors at opposing handicaps -1.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 225.14. At half-point lines, Over 224.5 or lower, Under 225.5 or higher.
+  13/44  5:00 PM PT  Portland Trail Blazers at Dallas Mavericks
+    winner Portland Trail Blazers  55.3%  $0.53  quote 00:27:20 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -2.50. Dallas Mavericks at home handicaps +3.5 or higher, Portland Trail Blazers at opposing handicaps -2.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 221.93. At half-point lines, Over 221.5 or lower, Under 222.5 or higher.
+  14/44  6:00 PM PT  Oklahoma City Thunder at Phoenix Suns
+    winner Phoenix Suns  56.7%  $0.44  quote 00:27:19 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +0.02. Phoenix Suns at home handicaps +0.5 or higher, Oklahoma City Thunder at opposing handicaps +0.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 221.81. At half-point lines, Over 221.5 or lower, Under 222.5 or higher.
+  15/44  7:00 PM PT  Denver Nuggets at Golden State Warriors
+    winner Denver Nuggets  51.9%  $0.49  quote 00:27:20 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -2.12. Golden State Warriors at home handicaps +2.5 or higher, Denver Nuggets at opposing handicaps -1.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 219.43. At half-point lines, Over 218.5 or lower, Under 219.5 or higher.
+  16/44  7:00 PM PT  Utah Jazz at Los Angeles Lakers
+    winner Los Angeles Lakers  72.0%  $0.86  quote 00:27:20 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +7.04. Los Angeles Lakers at home handicaps -6.5 or higher, Utah Jazz at opposing handicaps +7.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 223.62. At half-point lines, Over 223.5 or lower, Under 224.5 or higher.
+  17/44  7:00 PM PT  Minnesota Timberwolves at Sacramento Kings
+    winner Minnesota Timberwolves  77.4%  $0.87  quote 00:27:20 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -8.54. Sacramento Kings at home handicaps +9.5 or higher, Minnesota Timberwolves at opposing handicaps -8.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 222.54. At half-point lines, Over 222.5 or lower, Under 223.5 or higher.
+  18/44  7:30 PM PT  Houston Rockets at Los Angeles Clippers
+    winner Houston Rockets  56.0%  $0.82  quote 00:27:20 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -3.39. Los Angeles Clippers at home handicaps +3.5 or higher, Houston Rockets at opposing handicaps -2.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 220.72. At half-point lines, Over 220.5 or lower, Under 221.5 or higher.
+
+  2026-12-11 Pacific  ·  1 fixtures  ·  0/3 priced market picks
+  19/44  5:00 PM PT  TBD at TBD
+    winner Official participants or NBA team codes unassigned
+    spread Official participants or NBA team codes unassigned
+    total  Official participants or NBA team codes unassigned
+
+  2026-12-12 Pacific  ·  8 fixtures  ·  2/24 priced market picks
+  20/44  2:00 PM PT  Milwaukee Bucks at Memphis Grizzlies
+    winner Memphis Grizzlies  57.8%  $0.81  quote 00:27:16 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +2.89. Memphis Grizzlies at home handicaps -2.5 or higher, Milwaukee Bucks at opposing handicaps +3.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 223.61. At half-point lines, Over 223.5 or lower, Under 224.5 or higher.
+  21/44  4:00 PM PT  Charlotte Hornets at Washington Wizards
+    winner Washington Wizards  52.0%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -1.64. Washington Wizards at home handicaps +2.5 or higher, Charlotte Hornets at opposing handicaps -1.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 223.65. At half-point lines, Over 223.5 or lower, Under 224.5 or higher.
+  22/44  4:30 PM PT  Orlando Magic at Philadelphia 76ers
+    winner Philadelphia 76ers  51.0%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -0.75. Philadelphia 76ers at home handicaps +1.5 or higher, Orlando Magic at opposing handicaps -0.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 221.04. At half-point lines, Over 220.5 or lower, Under 221.5 or higher.
+  23/44  5:00 PM PT  Golden State Warriors at Cleveland Cavaliers
+    winner Cleveland Cavaliers  54.5%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +3.25. Cleveland Cavaliers at home handicaps -2.5 or higher, Golden State Warriors at opposing handicaps +3.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 224.26. At half-point lines, Over 223.5 or lower, Under 224.5 or higher.
+  24/44  5:30 PM PT  New York Knicks at Miami Heat
+    winner Miami Heat  62.8%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +3.04. Miami Heat at home handicaps -2.5 or higher, New York Knicks at opposing handicaps +3.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 227.11. At half-point lines, Over 226.5 or lower, Under 227.5 or higher.
+  25/44  6:00 PM PT  Minnesota Timberwolves at Phoenix Suns
+    winner Minnesota Timberwolves  53.0%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -1.68. Phoenix Suns at home handicaps +2.5 or higher, Minnesota Timberwolves at opposing handicaps -1.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 221.97. At half-point lines, Over 221.5 or lower, Under 222.5 or higher.
+  26/44  6:30 PM PT  Denver Nuggets at Utah Jazz
+    winner Utah Jazz  50.7%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +1.93. Utah Jazz at home handicaps -1.5 or higher, Denver Nuggets at opposing handicaps +2.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 226.22. At half-point lines, Over 225.5 or lower, Under 226.5 or higher.
+  27/44  7:00 PM PT  Atlanta Hawks at Portland Trail Blazers
+    winner Atlanta Hawks  52.4%  $0.53  quote 00:27:16 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -0.29. Portland Trail Blazers at home handicaps +0.5 or higher, Atlanta Hawks at opposing handicaps +0.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 219.51. At half-point lines, Over 219.5 or lower, Under 220.5 or higher.
+
+  2026-12-13 Pacific  ·  6 fixtures  ·  3/18 priced market picks
+  28/44  12:00 PM PT  Boston Celtics at Brooklyn Nets
+    winner Boston Celtics  62.6%  $0.75  quote 00:27:16 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -4.46. Brooklyn Nets at home handicaps +4.5 or higher, Boston Celtics at opposing handicaps -3.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 222.11. At half-point lines, Over 221.5 or lower, Under 222.5 or higher.
+  29/44  12:30 PM PT  Toronto Raptors at Oklahoma City Thunder
+    winner Toronto Raptors  50.0%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -0.07. Oklahoma City Thunder at home handicaps +0.5 or higher, Toronto Raptors at opposing handicaps +0.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 225.65. At half-point lines, Over 225.5 or lower, Under 226.5 or higher.
+  30/44  2:00 PM PT  Detroit Pistons at Indiana Pacers
+    winner Detroit Pistons  56.9%  $0.55  quote 00:27:16 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -2.71. Indiana Pacers at home handicaps +3.5 or higher, Detroit Pistons at opposing handicaps -2.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 219.93. At half-point lines, Over 219.5 or lower, Under 220.5 or higher.
+  31/44  3:00 PM PT  Houston Rockets at Chicago Bulls
+    winner Houston Rockets  58.0%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -2.43. Chicago Bulls at home handicaps +2.5 or higher, Houston Rockets at opposing handicaps -1.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 230.08. At half-point lines, Over 229.5 or lower, Under 230.5 or higher.
+  32/44  4:00 PM PT  Los Angeles Clippers at San Antonio Spurs
+    winner San Antonio Spurs  62.7%  $0.78  quote 00:27:16 UTC  issued 00:27:22 UTC
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +5.07. San Antonio Spurs at home handicaps -4.5 or higher, Los Angeles Clippers at opposing handicaps +5.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 223.15. At half-point lines, Over 222.5 or lower, Under 223.5 or higher.
+  33/44  6:00 PM PT  New Orleans Pelicans at Sacramento Kings
+    winner New Orleans Pelicans  62.6%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -3.57. Sacramento Kings at home handicaps +4.5 or higher, New Orleans Pelicans at opposing handicaps -3.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 223.58. At half-point lines, Over 223.5 or lower, Under 224.5 or higher.
+
+  2026-12-14 Pacific  ·  11 fixtures  ·  0/33 priced market picks
+  34/44  4:00 PM PT  Toronto Raptors at Charlotte Hornets
+    winner Toronto Raptors  54.0%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -0.50. Charlotte Hornets at home handicaps +1.5 or higher, Toronto Raptors at opposing handicaps +0.5 or higher. No side at a home handicap of +0.5.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 221.51. At half-point lines, Over 221.5 or lower, Under 222.5 or higher.
+  35/44  4:00 PM PT  Brooklyn Nets at Detroit Pistons
+    winner Detroit Pistons  59.4%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +5.32. Detroit Pistons at home handicaps -4.5 or higher, Brooklyn Nets at opposing handicaps +5.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 221.11. At half-point lines, Over 220.5 or lower, Under 221.5 or higher.
+  36/44  4:00 PM PT  Philadelphia 76ers at Orlando Magic
+    winner Philadelphia 76ers  51.2%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +0.75. Orlando Magic at home handicaps -0.5 or higher, Philadelphia 76ers at opposing handicaps +1.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 221.04. At half-point lines, Over 220.5 or lower, Under 221.5 or higher.
+  37/44  4:30 PM PT  Washington Wizards at Boston Celtics
+    winner Boston Celtics  56.1%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +3.21. Boston Celtics at home handicaps -2.5 or higher, Washington Wizards at opposing handicaps +3.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 220.36. At half-point lines, Over 219.5 or lower, Under 220.5 or higher.
+  38/44  5:00 PM PT  Miami Heat at Chicago Bulls
+    winner Miami Heat  54.6%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -1.64. Chicago Bulls at home handicaps +2.5 or higher, Miami Heat at opposing handicaps -1.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 231.65. At half-point lines, Over 231.5 or lower, Under 232.5 or higher.
+  39/44  5:00 PM PT  Milwaukee Bucks at Dallas Mavericks
+    winner Dallas Mavericks  51.7%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +0.32. Dallas Mavericks at home handicaps +0.5 or higher, Milwaukee Bucks at opposing handicaps +0.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 228.40. At half-point lines, Over 227.5 or lower, Under 228.5 or higher.
+  40/44  5:00 PM PT  Golden State Warriors at Memphis Grizzlies
+    winner Memphis Grizzlies  59.4%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +5.82. Memphis Grizzlies at home handicaps -5.5 or higher, Golden State Warriors at opposing handicaps +6.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 215.61. At half-point lines, Over 215.5 or lower, Under 216.5 or higher.
+  41/44  5:30 PM PT  New York Knicks at Houston Rockets
+    winner Houston Rockets  59.5%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +3.82. Houston Rockets at home handicaps -3.5 or higher, New York Knicks at opposing handicaps +4.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 225.54. At half-point lines, Over 225.5 or lower, Under 226.5 or higher.
+  42/44  6:00 PM PT  Atlanta Hawks at Phoenix Suns
+    winner Atlanta Hawks  54.0%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -1.11. Phoenix Suns at home handicaps +1.5 or higher, Atlanta Hawks at opposing handicaps -0.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 221.04. At half-point lines, Over 220.5 or lower, Under 221.5 or higher.
+  43/44  6:00 PM PT  Minnesota Timberwolves at Utah Jazz
+    winner Minnesota Timberwolves  53.0%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin -1.39. Utah Jazz at home handicaps +1.5 or higher, Minnesota Timberwolves at opposing handicaps -0.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 222.47. At half-point lines, Over 221.5 or lower, Under 222.5 or higher.
+  44/44  7:00 PM PT  New Orleans Pelicans at Los Angeles Lakers
+    winner Los Angeles Lakers  63.8%  issued 00:26:48 UTC  ·  Native event or market catalog could not be exhausted and verified
+    spread Native event or market catalog could not be exhausted and verified  ·  Projected home margin +2.14. Los Angeles Lakers at home handicaps -1.5 or higher, New Orleans Pelicans at opposing handicaps +2.5 or higher.
+    total  Native event or market catalog could not be exhausted and verified  ·  Point forecast 223.36. At half-point lines, Over 222.5 or lower, Under 223.5 or higher.
+
+VERIFIED RETURN   ·   209/209 files  ·  qualification_completed_available_work
+  SHA-256  141298b7fd7c87991c42f5c0984ead04eb1a1c4712f317192518d0702c29a719
+  Report   qualification-run/runs/20261208T002648.060797Z-e72457/owner_report.md
+  GitHub   verified public export qualification
+    Verifying final progress journal  ·  0/1 journals
+    ██████████  1/1 journals  ·  0 left  ·  S3 bytes verified
+────────────────────────────────────────────────────────────────────────
+  COMPLETED  ·  5/5 stages  ·  27/27 steps  ·  2m 48s elapsed
+  Verified progress log  qualification-run/progress/5bab3dda054e421e96f3874cf5ac9f26.jsonl
