@@ -1,6 +1,6 @@
 # NCAA Division I men · 2026–27 validation
 
-Schedule and results through December 7, 2026 at 9:33 PM Pacific. The ledger contains **6,087 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
+Schedule and results through December 7, 2026 at 10:23 PM Pacific. The ledger contains **6,087 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
 
 ## Saved forecasts at the V15 line
 
@@ -8,7 +8,7 @@ The score forecast existed before the cutoff. The spread and total sides below a
 
 | Market | Finals with target | Settled & verified | Finals without grade | Saved correct/graded | 95% Wilson interval | Matched correct, model vs Kalshi / n | Model-only / Kalshi-only | More correct for 70% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Winner | 1561 | 1548 | 466 | 109/156 (69.9%) | 62.3–76.5% | 79 vs 86 / 119 | 6 / 13 | 1 |
+| Winner | 1536 | 1523 | 491 | 109/156 (69.9%) | 62.3–76.5% | 79 vs 86 / 119 | 6 / 13 | 1 |
 | Spread · certified | 198 | 198 | 1816 | 50/90 (55.6%) | 45.3–65.4% | 50 vs 50 / 90 | 18 / 18 | 13 |
 | Spread · best observed | 1189 | 1189 | 825 | 88/152 (57.9%) | 49.9–65.5% | 88 vs 86 / 152 | 31 / 29 | 19 |
 | Total · certified | 189 | 189 | 1825 | 17/40 (42.5%) | 28.5–57.8% | 17 vs 23 / 40 | 9 / 15 | 11 |
@@ -20,10 +20,10 @@ All rows below use the same selected contract for that game. The nine registered
 
 | Market | Policy | Correct/graded | 95% interval | Direct / fallback / missing | Matched control | Model-only / control-only |
 | --- | --- | --- | --- | --- | --- | --- |
-| Winner | Original score with market fallback | 609/855 (71.2%) | 68.1–74.2% | 156 / 699 / 693 | 586/818 | 6 / 13 |
-| Winner | Earlier-game score model | 976/1345 (72.6%) | 70.1–74.9% | 1345 / 0 / 203 | 586/818 | 64 / 100 |
-| Winner | Shorter Kalshi payout | 586/818 (71.6%) | 68.5–74.6% | 818 / 0 / 730 | 586/818 | 0 / 0 |
-| Winner | Score and market hybrid | 976/1345 (72.6%) | 70.1–74.9% | 1345 / 0 / 203 | 586/818 | 64 / 100 |
+| Winner | Original score with market fallback | 609/855 (71.2%) | 68.1–74.2% | 156 / 699 / 668 | 586/818 | 6 / 13 |
+| Winner | Earlier-game score model | 962/1327 (72.5%) | 70.0–74.8% | 1327 / 0 / 196 | 586/818 | 64 / 100 |
+| Winner | Shorter Kalshi payout | 586/818 (71.6%) | 68.5–74.6% | 818 / 0 / 705 | 586/818 | 0 / 0 |
+| Winner | Score and market hybrid | 962/1327 (72.5%) | 70.0–74.8% | 1327 / 0 / 196 | 586/818 | 64 / 100 |
 | Spread · certified | Original score with market fallback | 100/198 (50.5%) | 43.6–57.4% | 90 / 108 / 0 | 100/198 | 18 / 18 |
 | Spread · certified | Earlier-game score model | 102/198 (51.5%) | 44.6–58.4% | 198 / 0 / 0 | 100/198 | 48 / 46 |
 | Spread · certified | Shorter Kalshi payout | 100/198 (50.5%) | 43.6–57.4% | 198 / 0 / 0 | 100/198 | 0 / 0 |
