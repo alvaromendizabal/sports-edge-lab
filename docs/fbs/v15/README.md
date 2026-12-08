@@ -1,3 +1,11 @@
+## FBS V173 qualified owner and December 7 picks
+
+V173 restored the verified V172 production return and completed 33/33 qualification substages on the FBS Space. The new studies replayed saved football forecasts and registered NFL and NCAA methods. On verified exact T−15 price pairs, the highest observed models scored 623/816 winners, 359/658 spreads and 336/606 totals. Kalshi scored 620/816, 331/658 and 300/606 on the identical contracts. The spread rule chosen on 2025 results scored 475/899 on the broader observed panel against Kalshi’s 460/899. Its exact-price result was 338/658 against 331/658.
+
+The eight-day board was checked at 10:48 p.m. Pacific on December 7. Navy at Army is the only fixture through December 14. The latest subscription picks are Navy, Army +1.5 and Over 36.5. The season census includes 901 finals, 41 named upcoming games and seven playoff slots awaiting participants.
+
+[Launch V173 and see all 33 progress steps](research/v173-launch/README.md) · [Validated accuracy, matched comparisons and every missing game](research/v173-validation/README.md) · [Latest picks and issue times](forward/week.md) · [All 41 named-game projections](research/v173-upcoming-sources/game-projections.csv) · [Kalshi subscription search and native price proof](research/v173-quote-and-contract-proof/README.md)
+
 ## FBS V172 qualified handoff and December 7 picks
 
 The V172 package passed all 28 qualification substages using V171’s verified production return. Across 901 completed games, the highest observed matched models scored 680/874 winners, 485/899 spreads and 478/900 totals. Kalshi scored 677/874, 460/899 and 446/900 on the same contracts. The football winner model with the highest overall accuracy scored 704/901. The December 7–14 board includes the original quote and issue times for Navy at Army.
