@@ -6,16 +6,16 @@
       "upcoming": 4075,
       "completed": 2014
     },
-    "market_evidence": 1790,
-    "matched_games": 1790,
-    "open_games": 120,
-    "unavailable": 4299,
+    "market_evidence": 1798,
+    "matched_games": 1798,
+    "open_games": 128,
+    "unavailable": 4291,
     "unresolved_unlisted_games": 115,
     "event_types": {
       "winner": {
-        "all": 1803,
-        "open": 120,
-        "linked": 1789,
+        "all": 1811,
+        "open": 128,
+        "linked": 1797,
         "unmatched": 14
       },
       "spread": {
@@ -35,35 +35,34 @@
   },
   "ncaaw": {
     "fixtures": 5789,
-    "finals": 1965,
+    "finals": 1967,
     "official_status": {
-      "completed": 1965,
+      "completed": 1967,
       "postponed": 3,
       "removed_from_current_schedule": 1,
-      "in_progress": 2,
       "upcoming": 3818
     },
-    "market_evidence": 1745,
-    "matched_games": 1745,
+    "market_evidence": 1747,
+    "matched_games": 1747,
     "open_games": 98,
-    "unavailable": 4044,
+    "unavailable": 4042,
     "unresolved_unlisted_games": 80,
     "event_types": {
       "winner": {
-        "all": 1755,
+        "all": 1757,
         "open": 98,
-        "linked": 1745,
+        "linked": 1747,
         "unmatched": 10
       },
       "spread": {
         "all": 1373,
-        "open": 24,
+        "open": 22,
         "linked": 1372,
         "unmatched": 1
       },
       "total": {
         "all": 1661,
-        "open": 24,
+        "open": 22,
         "linked": 1657,
         "unmatched": 4
       }

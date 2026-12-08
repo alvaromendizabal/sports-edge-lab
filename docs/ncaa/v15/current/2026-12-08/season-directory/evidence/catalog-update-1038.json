@@ -1,0 +1,212 @@
+{
+  "ncaam": {
+    "counts": {
+      "event_types": {
+        "spread": {
+          "all": 1677,
+          "linked": 1672,
+          "open": 44,
+          "unmatched": 5
+        },
+        "total": {
+          "all": 1677,
+          "linked": 1672,
+          "open": 44,
+          "unmatched": 5
+        },
+        "winner": {
+          "all": 1811,
+          "linked": 1797,
+          "open": 128,
+          "unmatched": 14
+        }
+      },
+      "finals": 2014,
+      "fixtures": 6089,
+      "market_evidence": 1798,
+      "matched_games": 1798,
+      "official_status": {
+        "completed": 2014,
+        "upcoming": 4075
+      },
+      "open_games": 128,
+      "unavailable": 4291,
+      "undecodable_tickers": [],
+      "unresolved_unlisted_games": 115
+    },
+    "division": "ncaam",
+    "exchange_game_index": {
+      "linked_game_rows": 1798,
+      "open_game_rows": 128,
+      "rows": 1812,
+      "total_listings": 5165,
+      "unlinked_game_rows": 14
+    },
+    "generated_at": "2026-12-08T18:40:08.630133+00:00",
+    "new_price_source": "The Odds API bookmakers=kalshi",
+    "schedule_date_receipts": {},
+    "source_type": "exchange listing metadata only",
+    "sources": {
+      "KXNCAAMBGAME": {
+        "change_pages": [
+          {
+            "count": 0,
+            "observed_at": "2026-12-08T18:40:15+00:00",
+            "sha256": "911bfc23385421a80349ad4759bd64904153e23f752cc59140f20eb07c201e90"
+          }
+        ],
+        "last_reconciled": "2026-12-08T18:40:09.319736+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 128,
+            "observed_at": "2026-12-08T18:40:22+00:00",
+            "sha256": "c16cec576d0f0e2f0468c63a8f180d0b6ccc61afcb6a33b51e2627eaede19638"
+          }
+        ]
+      },
+      "KXNCAAMBSPREAD": {
+        "change_pages": [
+          {
+            "count": 2,
+            "observed_at": "2026-12-08T18:40:27+00:00",
+            "sha256": "ef256365e229a5438b9b11eccb13203fba1bece7178936a934c679ec4d0bcc22"
+          }
+        ],
+        "last_reconciled": "2026-12-08T18:40:22.278071+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 44,
+            "observed_at": "2026-12-08T18:40:32+00:00",
+            "sha256": "208b2803a0e68c9a6fbd33bb2dfbf075979568d06e224e209359aefd9741dbeb"
+          }
+        ]
+      },
+      "KXNCAAMBTOTAL": {
+        "change_pages": [
+          {
+            "count": 0,
+            "observed_at": "2026-12-08T18:40:36+00:00",
+            "sha256": "911bfc23385421a80349ad4759bd64904153e23f752cc59140f20eb07c201e90"
+          }
+        ],
+        "last_reconciled": "2026-12-08T18:40:32.793885+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 44,
+            "observed_at": "2026-12-08T18:40:40+00:00",
+            "sha256": "29686e37cfa6da83b292521355f8aae2bb0261851c6fa62b7ae596f3712c8f00"
+          }
+        ]
+      }
+    }
+  },
+  "ncaaw": {
+    "counts": {
+      "event_types": {
+        "spread": {
+          "all": 1373,
+          "linked": 1372,
+          "open": 22,
+          "unmatched": 1
+        },
+        "total": {
+          "all": 1661,
+          "linked": 1657,
+          "open": 22,
+          "unmatched": 4
+        },
+        "winner": {
+          "all": 1757,
+          "linked": 1747,
+          "open": 98,
+          "unmatched": 10
+        }
+      },
+      "finals": 1967,
+      "fixtures": 5789,
+      "market_evidence": 1747,
+      "matched_games": 1747,
+      "official_status": {
+        "completed": 1967,
+        "postponed": 3,
+        "removed_from_current_schedule": 1,
+        "upcoming": 3818
+      },
+      "open_games": 98,
+      "unavailable": 4042,
+      "undecodable_tickers": [],
+      "unresolved_unlisted_games": 80
+    },
+    "division": "ncaaw",
+    "exchange_game_index": {
+      "linked_game_rows": 1747,
+      "open_game_rows": 98,
+      "rows": 1757,
+      "total_listings": 4791,
+      "unlinked_game_rows": 10
+    },
+    "generated_at": "2026-12-08T18:40:08.626419+00:00",
+    "new_price_source": "The Odds API bookmakers=kalshi",
+    "schedule_date_receipts": {},
+    "source_type": "exchange listing metadata only",
+    "sources": {
+      "KXNCAAWBGAME": {
+        "change_pages": [
+          {
+            "count": 0,
+            "observed_at": "2026-12-08T18:40:15+00:00",
+            "sha256": "911bfc23385421a80349ad4759bd64904153e23f752cc59140f20eb07c201e90"
+          }
+        ],
+        "last_reconciled": "2026-12-08T18:40:09.139352+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 98,
+            "observed_at": "2026-12-08T18:40:22+00:00",
+            "sha256": "7caf328c5003d0c480070320c173733ab9b0a17dfe5758fd79601c3ba5e84c87"
+          }
+        ]
+      },
+      "KXNCAAWBSPREAD": {
+        "change_pages": [
+          {
+            "count": 1,
+            "observed_at": "2026-12-08T18:40:27+00:00",
+            "sha256": "f885101337198fb5fb121207a4ef91be816667caaab2412cf4e285214794e8a6"
+          }
+        ],
+        "last_reconciled": "2026-12-08T18:40:22.212746+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 22,
+            "observed_at": "2026-12-08T18:40:32+00:00",
+            "sha256": "b38547bd6075353d150fac948c1eb4fb50dc857af4028ec9dc58e25331b370fa"
+          }
+        ]
+      },
+      "KXNCAAWBTOTAL": {
+        "change_pages": [
+          {
+            "count": 0,
+            "observed_at": "2026-12-08T18:40:36+00:00",
+            "sha256": "911bfc23385421a80349ad4759bd64904153e23f752cc59140f20eb07c201e90"
+          }
+        ],
+        "last_reconciled": "2026-12-08T18:40:32.781647+00:00",
+        "mode": "updated listings and full open series",
+        "open_pages": [
+          {
+            "count": 22,
+            "observed_at": "2026-12-08T18:40:40+00:00",
+            "sha256": "5133e151b3e0ec17093d5d5e333a553ffeefe48712a64302cb37143528b54382"
+          }
+        ]
+      }
+    }
+  }
+}
