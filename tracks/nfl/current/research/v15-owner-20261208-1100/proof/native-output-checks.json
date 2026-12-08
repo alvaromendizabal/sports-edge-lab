@@ -1,0 +1,369 @@
+{
+  "qualification_outputs": [
+    {
+      "board_fingerprint": "57548bfffefd62c396f9a62182878920337cb2d4fc378f869265d1ce631ca5b6",
+      "cost_basis": {
+        "actual_bill_claimed": false,
+        "app_arn": "arn:aws:sagemaker:us-west-2:560403859723:app/d-njhxv1erusdc/sports-edge-lab-dev/JupyterLab/default",
+        "app_status": "InService",
+        "exclusions": [
+          "Storage",
+          "S3 requests",
+          "Provider costs",
+          "Time outside invocation"
+        ],
+        "hourly_usd": 0.857,
+        "infrastructure_mutations": 0,
+        "instance_type": "ml.c7i.4xlarge",
+        "observed_at_utc": "2026-12-08T19:05:07.151280+00:00",
+        "price_basis": {
+          "actual_bill_claimed": false,
+          "app_identity_verified_here": false,
+          "bounded_total_response_bytes": 2228224,
+          "catalog_version": "20261208163958",
+          "component": "studio-jupyterlab",
+          "global_catalog_fetched": false,
+          "hourly_usd": 0.857,
+          "http_get_requests": 2,
+          "iam_api_calls": 0,
+          "instance_type": "ml.c7i.4xlarge",
+          "observed_at_utc": "2026-12-08T19:05:07.550922+00:00",
+          "pricing_api_fallback_reason": "AccessDeniedException",
+          "product": {
+            "Automatic Label": "",
+            "Clock Speed": "3.2 GHz",
+            "Component": "studio-jupyterlab",
+            "Compute Type": "Compute Optimized Instances",
+            "Currency": "USD",
+            "Current Generation": "Yes",
+            "DataGenerationTechniques": "",
+            "DataStore StorageType": "",
+            "EffectiveDate": "2026-12-01",
+            "EndingRange": "Inf",
+            "GPU": "0",
+            "GPU Memory": "0",
+            "Group": "",
+            "Group Description": "",
+            "Instance Family": "",
+            "Instance Name": "ml.c7i.4xlarge",
+            "Instance Type": "ml.c7i.4xlarge",
+            "Integration Type": "",
+            "Labeling Task Type": "",
+            "Location": "US West (Oregon)",
+            "Location Type": "AWS Region",
+            "Max throughput/volume": "",
+            "Memory": "32 GiB",
+            "Memory(GB)": "",
+            "Model Description": "",
+            "ModelName": "",
+            "Network Performance": "Up to 12500 Megabit",
+            "OfferTermCode": "JRTCKXETXF",
+            "PEFTType": "",
+            "PartnerAppResourceName": "",
+            "PartnerAppResourceService": "",
+            "PartnerAppResourceType": "",
+            "PartnerAppTier": "",
+            "PartnerAppType": "",
+            "Physical CPU": "Intel Xeon Scalable (Sapphire Rapids)",
+            "Physical GPU": "N/A",
+            "PlatoClassificationType": "",
+            "PlatoInstanceName": "c7i",
+            "PlatoInstanceType": "Studio-JupyterLab",
+            "PriceDescription": "$0.857 per JupyterLab ml.c7i.4xlarge hour in US West (Oregon)",
+            "PricePerUnit": "0.8570000000",
+            "Processor Architecture": "64-bit",
+            "Product Family": "ML Instance",
+            "RateCode": "45WKXTW5C7GV9RAZ.JRTCKXETXF.6YS6EN2CT7",
+            "Region Code": "us-west-2",
+            "RelatedTo": "",
+            "SKU": "45WKXTW5C7GV9RAZ",
+            "ScepterUsageType": "",
+            "StartingRange": "0",
+            "Storage": "EBS only",
+            "Storage Type": "",
+            "Technique": "",
+            "TermType": "OnDemand",
+            "TokenType": "",
+            "Tracking Server Size": "",
+            "Unified Studio Compute": "",
+            "Unit": "Hrs",
+            "V CPU": "16",
+            "Volume Type": "",
+            "Workforce Type": "",
+            "operation": "RunInstance",
+            "serviceCode": "AmazonSageMaker",
+            "serviceName": "Amazon SageMaker",
+            "usage type": "",
+            "usageType": "USW2-Studio:JupyterLab-ml.c7i.4xlarge"
+          },
+          "publication_date": "2026-12-08T16:39:58Z",
+          "region": "us-west-2",
+          "schema": "nfl.v14.public-official-current-list-price.v1",
+          "source_receipts": [
+            {
+              "bytes": 6908,
+              "etag": "\"4d5540f59569081a91ac87e85bbf218b\"",
+              "http_date": "Tue, 08 Dec 2026 19:05:08 GMT",
+              "http_status": 200,
+              "last_modified": "Tue, 08 Dec 2026 16:41:00 GMT",
+              "sha256": "f6ab5c55c412e3f146a8d6fe16284a5f0a47cd11b6a5220e4df11f7ec319e382",
+              "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonSageMaker/current/region_index.json"
+            },
+            {
+              "bytes": 1638695,
+              "etag": "\"fc7aaae50feeea808bd642923358ac7a\"",
+              "http_date": "Tue, 08 Dec 2026 19:05:09 GMT",
+              "http_status": 200,
+              "last_modified": "Tue, 08 Dec 2026 16:40:40 GMT",
+              "sha256": "58e12c4965c1a79efb26dfdf9e43f66e1826092440ba83c7aeeb2b8f5226435e",
+              "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonSageMaker/20261208163958/us-west-2/index.csv"
+            }
+          ],
+          "status": "CURRENT_OFFICIAL_REGIONAL_PUBLIC_LIST_RATE_VERIFIED"
+        },
+        "region": "us-west-2",
+        "schema": "nfl.v14.actual-space-cost/1",
+        "whole_instance_rate_not_divided_by_four": true
+      },
+      "future_distinct_game_markets": 237,
+      "future_score_forecasts_joined": 237,
+      "matched_prior_game_markets": 993,
+      "pending_official_kickoff": 72,
+      "qualified_stage_counts": [
+        7,
+        7,
+        47,
+        47
+      ],
+      "run_id": "20261208T190507Z-622485b3ea",
+      "saved_reprices": 579,
+      "signed_replay_output": {
+        "monday-committee-scorecards.csv": {
+          "rows": 72,
+          "sha256": "6cef6e5edf0b1271e6008aac1bb7194a9bf42495e0c0186e06e3b79277ad786c"
+        },
+        "monday-committee-weekly-locks.csv": {
+          "rows": 39,
+          "sha256": "f60d228bbddf1004133764714040d980f39add1aa6d89fecc128007aafb8a8ea"
+        },
+        "prior-year-scorecards.csv": {
+          "rows": 315,
+          "sha256": "c91682d97c459d320361e9da43b220c081136a538646d4472ecc4a34470c321a"
+        },
+        "prior-year-weekly-locks.csv": {
+          "rows": 101,
+          "sha256": "ec405deec4357239e9121498ac5fdeb3a02560b071766a41613f0643b31072ae"
+        },
+        "setting-grid-matrix-feature-contrasts.csv": {
+          "rows": 1680,
+          "sha256": "fbb8dc99e4b751fcc422eaae51d8620035926e59a2e9632b87d329cf7f311e41"
+        },
+        "setting-grid-matrix-scorecards.csv": {
+          "rows": 3120,
+          "sha256": "e03a6280d154f2e53e82e00a9406f70dd141f291e6115515cdcdb28f0d21396b"
+        },
+        "setting-grid-matrix-week-locks.csv": {
+          "rows": 39,
+          "sha256": "3f84538170d278e455624933020f1b2e1dc064b79f000796213daafb00039872"
+        },
+        "setting-grid-matrix-weekly-selector.csv": {
+          "rows": 9,
+          "sha256": "f08e7a810df7c578dc8d909c5af5f7fb24db7c556e498df6f266630cca0270d5"
+        }
+      },
+      "study_ids": [
+        "committee",
+        "transfer",
+        "phase",
+        "mandatory",
+        "prior-year",
+        "monday-committee",
+        "setting-grid"
+      ]
+    },
+    {
+      "board_fingerprint": "57548bfffefd62c396f9a62182878920337cb2d4fc378f869265d1ce631ca5b6",
+      "cost_basis": {
+        "actual_bill_claimed": false,
+        "app_arn": "arn:aws:sagemaker:us-west-2:560403859723:app/d-njhxv1erusdc/sports-edge-lab-dev/JupyterLab/default",
+        "app_status": "InService",
+        "exclusions": [
+          "Storage",
+          "S3 requests",
+          "Provider costs",
+          "Time outside invocation"
+        ],
+        "hourly_usd": 0.857,
+        "infrastructure_mutations": 0,
+        "instance_type": "ml.c7i.4xlarge",
+        "observed_at_utc": "2026-12-08T19:07:24.984694+00:00",
+        "price_basis": {
+          "actual_bill_claimed": false,
+          "app_identity_verified_here": false,
+          "bounded_total_response_bytes": 2228224,
+          "catalog_version": "20261208163958",
+          "component": "studio-jupyterlab",
+          "global_catalog_fetched": false,
+          "hourly_usd": 0.857,
+          "http_get_requests": 2,
+          "iam_api_calls": 0,
+          "instance_type": "ml.c7i.4xlarge",
+          "observed_at_utc": "2026-12-08T19:07:25.401458+00:00",
+          "pricing_api_fallback_reason": "AccessDeniedException",
+          "product": {
+            "Automatic Label": "",
+            "Clock Speed": "3.2 GHz",
+            "Component": "studio-jupyterlab",
+            "Compute Type": "Compute Optimized Instances",
+            "Currency": "USD",
+            "Current Generation": "Yes",
+            "DataGenerationTechniques": "",
+            "DataStore StorageType": "",
+            "EffectiveDate": "2026-12-01",
+            "EndingRange": "Inf",
+            "GPU": "0",
+            "GPU Memory": "0",
+            "Group": "",
+            "Group Description": "",
+            "Instance Family": "",
+            "Instance Name": "ml.c7i.4xlarge",
+            "Instance Type": "ml.c7i.4xlarge",
+            "Integration Type": "",
+            "Labeling Task Type": "",
+            "Location": "US West (Oregon)",
+            "Location Type": "AWS Region",
+            "Max throughput/volume": "",
+            "Memory": "32 GiB",
+            "Memory(GB)": "",
+            "Model Description": "",
+            "ModelName": "",
+            "Network Performance": "Up to 12500 Megabit",
+            "OfferTermCode": "JRTCKXETXF",
+            "PEFTType": "",
+            "PartnerAppResourceName": "",
+            "PartnerAppResourceService": "",
+            "PartnerAppResourceType": "",
+            "PartnerAppTier": "",
+            "PartnerAppType": "",
+            "Physical CPU": "Intel Xeon Scalable (Sapphire Rapids)",
+            "Physical GPU": "N/A",
+            "PlatoClassificationType": "",
+            "PlatoInstanceName": "c7i",
+            "PlatoInstanceType": "Studio-JupyterLab",
+            "PriceDescription": "$0.857 per JupyterLab ml.c7i.4xlarge hour in US West (Oregon)",
+            "PricePerUnit": "0.8570000000",
+            "Processor Architecture": "64-bit",
+            "Product Family": "ML Instance",
+            "RateCode": "45WKXTW5C7GV9RAZ.JRTCKXETXF.6YS6EN2CT7",
+            "Region Code": "us-west-2",
+            "RelatedTo": "",
+            "SKU": "45WKXTW5C7GV9RAZ",
+            "ScepterUsageType": "",
+            "StartingRange": "0",
+            "Storage": "EBS only",
+            "Storage Type": "",
+            "Technique": "",
+            "TermType": "OnDemand",
+            "TokenType": "",
+            "Tracking Server Size": "",
+            "Unified Studio Compute": "",
+            "Unit": "Hrs",
+            "V CPU": "16",
+            "Volume Type": "",
+            "Workforce Type": "",
+            "operation": "RunInstance",
+            "serviceCode": "AmazonSageMaker",
+            "serviceName": "Amazon SageMaker",
+            "usage type": "",
+            "usageType": "USW2-Studio:JupyterLab-ml.c7i.4xlarge"
+          },
+          "publication_date": "2026-12-08T16:39:58Z",
+          "region": "us-west-2",
+          "schema": "nfl.v14.public-official-current-list-price.v1",
+          "source_receipts": [
+            {
+              "bytes": 6908,
+              "etag": "\"4d5540f59569081a91ac87e85bbf218b\"",
+              "http_date": "Tue, 08 Dec 2026 19:05:08 GMT",
+              "http_status": 200,
+              "last_modified": "Tue, 08 Dec 2026 16:41:00 GMT",
+              "sha256": "f6ab5c55c412e3f146a8d6fe16284a5f0a47cd11b6a5220e4df11f7ec319e382",
+              "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonSageMaker/current/region_index.json"
+            },
+            {
+              "bytes": 1638695,
+              "etag": "\"fc7aaae50feeea808bd642923358ac7a\"",
+              "http_date": "Tue, 08 Dec 2026 19:05:09 GMT",
+              "http_status": 200,
+              "last_modified": "Tue, 08 Dec 2026 16:40:40 GMT",
+              "sha256": "58e12c4965c1a79efb26dfdf9e43f66e1826092440ba83c7aeeb2b8f5226435e",
+              "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonSageMaker/20261208163958/us-west-2/index.csv"
+            }
+          ],
+          "status": "CURRENT_OFFICIAL_REGIONAL_PUBLIC_LIST_RATE_VERIFIED"
+        },
+        "region": "us-west-2",
+        "schema": "nfl.v14.actual-space-cost/1",
+        "whole_instance_rate_not_divided_by_four": true
+      },
+      "future_distinct_game_markets": 237,
+      "future_score_forecasts_joined": 237,
+      "matched_prior_game_markets": 993,
+      "pending_official_kickoff": 72,
+      "qualified_stage_counts": [
+        7,
+        7,
+        47,
+        47
+      ],
+      "run_id": "20261208T190724Z-36a6d2b0cf",
+      "saved_reprices": 579,
+      "signed_replay_output": {
+        "monday-committee-scorecards.csv": {
+          "rows": 72,
+          "sha256": "6cef6e5edf0b1271e6008aac1bb7194a9bf42495e0c0186e06e3b79277ad786c"
+        },
+        "monday-committee-weekly-locks.csv": {
+          "rows": 39,
+          "sha256": "f60d228bbddf1004133764714040d980f39add1aa6d89fecc128007aafb8a8ea"
+        },
+        "prior-year-scorecards.csv": {
+          "rows": 315,
+          "sha256": "c91682d97c459d320361e9da43b220c081136a538646d4472ecc4a34470c321a"
+        },
+        "prior-year-weekly-locks.csv": {
+          "rows": 101,
+          "sha256": "ec405deec4357239e9121498ac5fdeb3a02560b071766a41613f0643b31072ae"
+        },
+        "setting-grid-matrix-feature-contrasts.csv": {
+          "rows": 1680,
+          "sha256": "fbb8dc99e4b751fcc422eaae51d8620035926e59a2e9632b87d329cf7f311e41"
+        },
+        "setting-grid-matrix-scorecards.csv": {
+          "rows": 3120,
+          "sha256": "e03a6280d154f2e53e82e00a9406f70dd141f291e6115515cdcdb28f0d21396b"
+        },
+        "setting-grid-matrix-week-locks.csv": {
+          "rows": 39,
+          "sha256": "3f84538170d278e455624933020f1b2e1dc064b79f000796213daafb00039872"
+        },
+        "setting-grid-matrix-weekly-selector.csv": {
+          "rows": 9,
+          "sha256": "f08e7a810df7c578dc8d909c5af5f7fb24db7c556e498df6f266630cca0270d5"
+        }
+      },
+      "study_ids": [
+        "committee",
+        "transfer",
+        "phase",
+        "mandatory",
+        "prior-year",
+        "monday-committee",
+        "setting-grid"
+      ]
+    }
+  ],
+  "receipt_key": "projects/nfl/v15/three-market/qualifications/efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121/launch-acceptance/20261208T190724Z-36a6d2b0cf-outputs.json",
+  "sha256": "efea3e23cba959bf95f9b6ac81e4c02858e7a1bd88241ec4cf1b51636a33b121",
+  "time_utc": "2026-12-08T19:09:00.281523+00:00"
+}

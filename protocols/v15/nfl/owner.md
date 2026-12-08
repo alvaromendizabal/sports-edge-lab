@@ -1,8 +1,14 @@
 # NFL owner master prompt · V15
 
+[Current SageMaker command, SHA-256 and cold/warm qualification](../../../tracks/nfl/current/research/v15-owner-20261208-1100/README.md) · [All 193 completed games with named sides and settlements](../../../tracks/nfl/current/research/v15-owner-20261208-1100/historical-picks.csv) · [1,040 saved settings and cross-sport validation](../../../tracks/nfl/current/research/v15-owner-20261208-1100/validation/README.md) · [Current eight-day board](../../../tracks/nfl/current/upcoming-game-cards/README.md)
+
+The 11:02 a.m. Pacific board covers 15 games and 45 market decisions. The current owner executable is `efea3e23cba9`. It reprices saved forecasts first, reports every upcoming game-market, and runs seven registered validation programs. The owner launches production.
+
+### Earlier December 8 releases
+
 [Current single owner executable, tested command and SHA-256 receipt](../../../tracks/nfl/current/research/v15-full-season-20261208/README.md) · [All 321 named season games and every native listing](../../../tracks/nfl/current/season-2026/README.md) · [Current picks with quote and issue times](../../../tracks/nfl/current/upcoming-game-cards/README.md) · [185 source-register dispositions and measured accuracy](../../../tracks/nfl/current/research/v15-full-season-20261208/validation/README.md)
 
-The latest release resumes the verified December 8 8:52 a.m. Pacific production return. It preserves signed settlement evidence when an equal-time quote is replayed, reprices saved forecasts before the new quote sweep, and covers the full official schedule plus current and archived provider event IDs. The owner launches the next main invocation.
+The 9:31 a.m. release resumes the verified December 8 8:52 a.m. Pacific production return. It preserves signed settlement evidence when an equal-time quote is replayed, reprices saved forecasts before the new quote sweep, and covers the full official schedule plus current and archived provider event IDs. The owner launches the next main invocation.
 
 [Full owner launcher qualified on SageMaker at 8:44 a.m. Pacific](../../../tracks/nfl/current/research/v15-owner-repair-20261208/README.md) · [Latest 45 issues from the 8:38 a.m. paid capture](../../../tracks/nfl/current/upcoming-game-cards/README.md) · [Current 29,394-task production return](../../../tracks/nfl/current/research/v15-owner-repair-20261208/current-checkpoint/)
 
