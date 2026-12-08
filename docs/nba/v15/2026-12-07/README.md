@@ -18,6 +18,8 @@ The native rule text identifies two additional comparable full-game products. Th
 
 ## Earlier primary-series results
 
+The 23:22 UTC production scorecard certified spreads on 257 fixtures and totals on 248 within the original three native series (winner, spread and total). A second full-game total series and terminal winning-margin spreads add 44,164 comparable listings. The expanded exact-T−15 audit covers 65,668 strikes across 336 completed games. The following primary-series percentages retain their original denominators.
+
 A post-run FBS score-transport study verified 34,621 matched calls under seven rules, with 201 earlier-week freezes and 102 scorecards in the original venue-series population. The new highest primary-series certified spread score was **152/257**, against Kalshi’s 146. The new observed spread score was **193/336**, against 182. Its inclusion leaves the earlier observed 195/336 unchanged. [Receiving study](fbs-points.md) · [Validation tables](fbs-points-validation.csv) · [Independent direct-replay proof](fbs-points-source-parity.json)
 
 ### 2:41 p.m. production and subsequent primary-series comparison

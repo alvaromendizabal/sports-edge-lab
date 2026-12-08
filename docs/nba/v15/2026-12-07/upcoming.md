@@ -15,7 +15,7 @@ Tip 2026-12-07 04:00 PM PST. Winner forecast Miami Heat, 64.3%.
 |---|---|---:|---:|---|---|
 | Winner | Miami Heat | 64.3% | $0.40 | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.497757+00:00 |
 | Spread | Miami Heat +3.5 | 67.5% | $0.49 | 2026-12-07T23:50:12+00:00 | 2026-12-07T23:50:28.507499+00:00 |
-| Total | Under 240.5 | 71.0% | $0.70 | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.566257+00:00 |
+| Total | Under 240.5. Best observed at this quote time: 25 paired, 121/291 listed strikes observed together. | 71.0% | $0.70 | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.566257+00:00 |
 
 ### Charlotte Hornets at Toronto Raptors
 

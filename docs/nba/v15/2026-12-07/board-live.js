@@ -39,6 +39,7 @@
       detail.append(make('strong', r[m + '_pick']));
       detail.append(make('span', [percentage(r[m + '_probability']), prettyPrice(r[m + '_buy_ask'])].filter(Boolean).join(' · '), 'board-number'));
       detail.append(make('small', ['Quote ' + clock(r[m + '_quote_utc']), 'issued ' + clock(r[m + '_issue_utc'])].join(' · ')));
+      if ((r[m + '_status'] || '').startsWith('Best observed at this quote time')) detail.append(make('small', r[m + '_status']));
     } else {
       if (m === 'winner' && r.sport_winner) detail.append(make('strong', [r.sport_winner, percentage(r.sport_win_probability), 'team forecast'].filter(Boolean).join(' · ')));
       detail.append(make('small', r[m + '_status'] || 'Input not recorded for this fixture.'));
