@@ -18,7 +18,7 @@ The representative family-only winner policy agreed with Kalshi on 323 games. In
 
 ## New validation
 
-All 49,082 archived policy decisions were repriced first. Every compared probability, vote, grade and lineage field matched the recovered production checkpoint. Two new studies then evaluated 22,440 game-level decisions, including both clock policies and ablations. Both were designed after the season aggregates were visible.
+All 49,082 archived policy decisions were repriced first. Every compared probability, vote, grade and lineage field matched the recovered production checkpoint. The new validations added 114 full-season scorecards and 38,760 game-level decisions. These comprise 18 family-election comparisons, 48 continuous-forecast comparisons, 42 weekly calibration and NCAA transfer comparisons, and six sports-only or signed-object comparisons. The season aggregates were visible when the tests were designed.
 
 | New method | Winners | Spreads | Totals |
 |---|---:|---:|---:|
