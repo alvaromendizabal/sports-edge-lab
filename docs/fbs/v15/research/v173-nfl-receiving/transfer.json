@@ -1,0 +1,26 @@
+{
+  "id": "FBS_V15_NFL_TEAM_ERROR_AND_CONFIDENCE_R1",
+  "type": "receiving_validation",
+  "origin": [
+    "NFL"
+  ],
+  "receiver": "FBS",
+  "parent_ids": [
+    "NFL_V15_TEAM_MARKET_RESIDUAL_R1",
+    "NFL_V15_PAIRED_SCORE_ERROR_PRIOR_R1",
+    "NFL_V15_FORECAST_DISAGREEMENT_CONFIDENCE_R1"
+  ],
+  "registration_commit": "3c325d8bde43ab10c87c3b18e0068daef6595902",
+  "source_manifest": "745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e",
+  "base_refits": 0,
+  "held_decisions": 16571966,
+  "signed_terms_and_scores": 7733,
+  "scorecards": 25570,
+  "decision_sha256": "ccb99b895553c339d54c6e633b1fc28a7686c5f042b5b15bb48b7ef70e0af280",
+  "scorecards_sha256": "e950cb2f5a810380c4a7564028d1b0b95f27ff7995b417d4a5ac4a7b05311d56",
+  "independent_prospective": 0,
+  "proven_best": null,
+  "canonical_promotion": false,
+  "disposition": "New retrospective broad spread 488/899 vs 460, total 479/900 vs 446, winner 680/874 vs 677. Preseason selectors 442, 431, 673 respectively. Native certified spread 359/658, observed-season ceiling 602/901 for this portfolio; retained total ceiling 630/901.",
+  "public_report": "docs/fbs/v15/research/v173-nfl-receiving/README.md"
+}

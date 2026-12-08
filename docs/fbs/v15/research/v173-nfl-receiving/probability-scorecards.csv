@@ -1,0 +1,865 @@
+season,panel,market,policy,graded,model_brier,kalshi_brier
+2025,native certified or established,spread,team_h84_s8_m1,237,0.2506269570743103,0.24761092070780757
+2025,native certified or established,spread,team_h0_s2_m0.5,237,0.2517002255201413,0.24761092070780757
+2025,native certified or established,spread,team_h0_s2_m1,237,0.26193463083301355,0.24761092070780757
+2025,native certified or established,spread,team_h0_s2_m2,237,0.29965050205894894,0.24761092070780757
+2025,native certified or established,spread,team_h0_s8_m0.5,237,0.24902119995711886,0.24761092070780757
+2025,native certified or established,spread,team_h0_s8_m1,237,0.2517942234533116,0.24761092070780757
+2025,native certified or established,spread,team_h0_s8_m2,237,0.26142850318634187,0.24761092070780757
+2025,native certified or established,spread,team_h0_s24_m0.5,237,0.248103512795509,0.24761092070780757
+2025,native certified or established,spread,team_h0_s24_m1,237,0.24885183112208867,0.24761092070780757
+2025,native certified or established,spread,team_h0_s24_m2,237,0.2511156464918828,0.24761092070780757
+2025,native certified or established,spread,team_h28_s2_m0.5,237,0.25039017351881226,0.24761092070780757
+2025,native certified or established,spread,team_h28_s2_m1,237,0.25716120253130287,0.24761092070780757
+2025,native certified or established,spread,team_h28_s2_m2,237,0.2826678543189551,0.24761092070780757
+2025,native certified or established,spread,team_h28_s8_m0.5,237,0.2481955771470211,0.24761092070780757
+2025,native certified or established,spread,team_h28_s8_m1,237,0.24943433766231843,0.24761092070780757
+2025,native certified or established,spread,team_h28_s8_m2,237,0.2538741709211647,0.24761092070780757
+2025,native certified or established,spread,team_h28_s24_m0.5,237,0.24775199055004646,0.24761092070780757
+2025,native certified or established,spread,team_h28_s24_m1,237,0.2479942059482804,0.24761092070780757
+2025,native certified or established,spread,team_h28_s24_m2,237,0.24878207341273345,0.24761092070780757
+2025,native certified or established,spread,team_h84_s2_m0.5,237,0.2511236488987876,0.24761092070780757
+2025,native certified or established,spread,team_h84_s2_m1,237,0.2597774551883743,0.24761092070780757
+2025,native certified or established,spread,team_h84_s2_m2,237,0.2921979526589215,0.24761092070780757
+2025,native certified or established,spread,team_h84_s8_m0.5,237,0.24861484424542166,0.24761092070780757
+2025,native certified or established,spread,team_h84_s8_m2,237,0.2576757506059116,0.24761092070780757
+2025,native certified or established,spread,team_h84_s24_m0.5,237,0.2479128163709435,0.24761092070780757
+2025,native certified or established,spread,team_h84_s24_m1,237,0.24838839499543122,0.24761092070780757
+2025,native certified or established,spread,team_h84_s24_m2,237,0.24986060112846212,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip14_center0_m1,237,0.24845927709587232,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip0_center0_m0.5,237,0.24852452902777689,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip0_center0_m1,237,0.25334502922761953,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip0_center0_m2,237,0.26937670423626997,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip0_center1_m0.5,237,0.24852452902777689,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip0_center1_m1,237,0.25334502922761953,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip0_center1_m2,237,0.26937670423626997,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip14_center0_m0.5,237,0.2479727085778769,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip14_center0_m1,237,0.2511517247443921,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip14_center0_m2,237,0.26307083984090124,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip14_center1_m0.5,237,0.2479727085778769,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip14_center1_m1,237,0.2511517247443921,0.24761092070780757
+2025,native certified or established,spread,points_s2_clip14_center1_m2,237,0.26307083984090124,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip0_center0_m0.5,237,0.24789921836512258,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip0_center0_m1,237,0.24900990374968915,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip0_center0_m2,237,0.2533067371644951,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip0_center1_m0.5,237,0.24789921836512258,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip0_center1_m1,237,0.24900990374968915,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip0_center1_m2,237,0.2533067371644951,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip14_center0_m0.5,237,0.24774069876940644,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip14_center0_m2,237,0.25144993923710895,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip14_center1_m0.5,237,0.24774069876940644,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip14_center1_m1,237,0.24845927709587232,0.24761092070780757
+2025,native certified or established,spread,points_s8_clip14_center1_m2,237,0.25144993923710895,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip0_center0_m0.5,237,0.2477171868005296,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip0_center0_m1,237,0.24797083740944187,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip0_center0_m2,237,0.24889811079957797,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip0_center1_m0.5,237,0.2477171868005296,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip0_center1_m1,237,0.24797083740944187,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip0_center1_m2,237,0.24889811079957797,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip14_center0_m0.5,237,0.24766626493999405,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip14_center0_m1,237,0.2478269396898059,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip14_center0_m2,237,0.24845252865928064,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip14_center1_m0.5,237,0.24766626493999405,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip14_center1_m1,237,0.2478269396898059,0.24761092070780757
+2025,native certified or established,spread,points_s24_clip14_center1_m2,237,0.24845252865928064,0.24761092070780757
+2025,native certified or established,total,team_h84_s8_m1,215,0.25226454842037516,0.2484940127481237
+2025,native certified or established,total,team_h0_s2_m0.5,215,0.25398237693743314,0.2484940127481237
+2025,native certified or established,total,team_h0_s2_m1,215,0.2648863006589313,0.2484940127481237
+2025,native certified or established,total,team_h0_s2_m2,215,0.29939269453275297,0.2484940127481237
+2025,native certified or established,total,team_h0_s8_m0.5,215,0.2501774536500783,0.2484940127481237
+2025,native certified or established,total,team_h0_s8_m1,215,0.2530273855901616,0.2484940127481237
+2025,native certified or established,total,team_h0_s8_m2,215,0.2622267225847142,0.2484940127481237
+2025,native certified or established,total,team_h0_s24_m0.5,215,0.2490303655125118,0.2484940127481237
+2025,native certified or established,total,team_h0_s24_m1,215,0.24978327611059872,0.2484940127481237
+2025,native certified or established,total,team_h0_s24_m2,215,0.25193877080786903,0.2484940127481237
+2025,native certified or established,total,team_h28_s2_m0.5,215,0.25251660097639334,0.2484940127481237
+2025,native certified or established,total,team_h28_s2_m1,215,0.26024329462675505,0.2484940127481237
+2025,native certified or established,total,team_h28_s2_m2,215,0.28679352194014873,0.2484940127481237
+2025,native certified or established,total,team_h28_s8_m0.5,215,0.2495630686448527,0.2484940127481237
+2025,native certified or established,total,team_h28_s8_m1,215,0.2512040140790035,0.2484940127481237
+2025,native certified or established,total,team_h28_s8_m2,215,0.2562015735595707,0.2484940127481237
+2025,native certified or established,total,team_h28_s24_m0.5,215,0.2488343190277024,0.2484940127481237
+2025,native certified or established,total,team_h28_s24_m1,215,0.2492601459135045,0.2484940127481237
+2025,native certified or established,total,team_h28_s24_m2,215,0.25036836150377934,0.2484940127481237
+2025,native certified or established,total,team_h84_s2_m0.5,215,0.2534294647676685,0.2484940127481237
+2025,native certified or established,total,team_h84_s2_m1,215,0.26304426308108403,0.2484940127481237
+2025,native certified or established,total,team_h84_s2_m2,215,0.29462302590599887,0.2484940127481237
+2025,native certified or established,total,team_h84_s8_m0.5,215,0.24993804596464678,0.2484940127481237
+2025,native certified or established,total,team_h84_s8_m2,215,0.25956496104944793,0.2484940127481237
+2025,native certified or established,total,team_h84_s24_m0.5,215,0.24895815803812787,0.2484940127481237
+2025,native certified or established,total,team_h84_s24_m1,215,0.24957063865191662,0.2484940127481237
+2025,native certified or established,total,team_h84_s24_m2,215,0.25124060585084756,0.2484940127481237
+2025,native certified or established,total,points_s8_clip14_center0_m1,215,0.24955756908081328,0.2484940127481237
+2025,native certified or established,total,points_s2_clip0_center0_m0.5,215,0.24963044948493285,0.2484940127481237
+2025,native certified or established,total,points_s2_clip0_center0_m1,215,0.25453332126669126,0.2484940127481237
+2025,native certified or established,total,points_s2_clip0_center0_m2,215,0.26852636739386687,0.2484940127481237
+2025,native certified or established,total,points_s2_clip0_center1_m0.5,215,0.24869694143200996,0.2484940127481237
+2025,native certified or established,total,points_s2_clip0_center1_m1,215,0.2522402733786394,0.2484940127481237
+2025,native certified or established,total,points_s2_clip0_center1_m2,215,0.26367514896613853,0.2484940127481237
+2025,native certified or established,total,points_s2_clip14_center0_m0.5,215,0.24980564428857213,0.2484940127481237
+2025,native certified or established,total,points_s2_clip14_center0_m1,215,0.25410019786166016,0.2484940127481237
+2025,native certified or established,total,points_s2_clip14_center0_m2,215,0.26712949847186807,0.2484940127481237
+2025,native certified or established,total,points_s2_clip14_center1_m0.5,215,0.2489455738567438,0.2484940127481237
+2025,native certified or established,total,points_s2_clip14_center1_m1,215,0.25192068102293663,0.2484940127481237
+2025,native certified or established,total,points_s2_clip14_center1_m2,215,0.262063651737628,0.2484940127481237
+2025,native certified or established,total,points_s8_clip0_center0_m0.5,215,0.2483436809867003,0.2484940127481237
+2025,native certified or established,total,points_s8_clip0_center0_m1,215,0.24917137833649897,0.2484940127481237
+2025,native certified or established,total,points_s8_clip0_center0_m2,215,0.2530938108498777,0.2484940127481237
+2025,native certified or established,total,points_s8_clip0_center1_m0.5,215,0.2480260086749572,0.2484940127481237
+2025,native certified or established,total,points_s8_clip0_center1_m1,215,0.24837232080480204,0.2484940127481237
+2025,native certified or established,total,points_s8_clip0_center1_m2,215,0.2510294939827088,0.2484940127481237
+2025,native certified or established,total,points_s8_clip14_center0_m0.5,215,0.248661898819149,0.2484940127481237
+2025,native certified or established,total,points_s8_clip14_center0_m2,215,0.25316428137905733,0.2484940127481237
+2025,native certified or established,total,points_s8_clip14_center1_m0.5,215,0.248363682540152,0.2484940127481237
+2025,native certified or established,total,points_s8_clip14_center1_m1,215,0.24880858440738784,0.2484940127481237
+2025,native certified or established,total,points_s8_clip14_center1_m2,215,0.2511777411430948,0.2484940127481237
+2025,native certified or established,total,points_s24_clip0_center0_m0.5,215,0.24827835089964842,0.2484940127481237
+2025,native certified or established,total,points_s24_clip0_center0_m1,215,0.248248208712516,0.2484940127481237
+2025,native certified or established,total,points_s24_clip0_center0_m2,215,0.24871333298623702,0.2484940127481237
+2025,native certified or established,total,points_s24_clip0_center1_m0.5,215,0.2481755920485439,0.2484940127481237
+2025,native certified or established,total,points_s24_clip0_center1_m1,215,0.24800900024213987,0.2484940127481237
+2025,native certified or established,total,points_s24_clip0_center1_m2,215,0.2481092850770059,0.2484940127481237
+2025,native certified or established,total,points_s24_clip14_center0_m0.5,215,0.24846253665466653,0.2484940127481237
+2025,native certified or established,total,points_s24_clip14_center0_m1,215,0.24856773121324008,0.2484940127481237
+2025,native certified or established,total,points_s24_clip14_center0_m2,215,0.24917092278000333,0.2484940127481237
+2025,native certified or established,total,points_s24_clip14_center1_m0.5,215,0.24836518922241618,0.2484940127481237
+2025,native certified or established,total,points_s24_clip14_center1_m1,215,0.24834195133669437,0.2484940127481237
+2025,native certified or established,total,points_s24_clip14_center1_m2,215,0.24860062965949298,0.2484940127481237
+2025,native certified or established,winner,team_h84_s8_m1,505,0.17265867503477916,0.17310432774742482
+2025,native certified or established,winner,team_h0_s2_m0.5,505,0.17316826559490633,0.17310432774742482
+2025,native certified or established,winner,team_h0_s2_m1,505,0.17692964896391605,0.17310432774742482
+2025,native certified or established,winner,team_h0_s2_m2,505,0.19158753780600832,0.17310432774742482
+2025,native certified or established,winner,team_h0_s8_m0.5,505,0.17263782527168553,0.17310432774742482
+2025,native certified or established,winner,team_h0_s8_m1,505,0.17310500420469938,0.17310432774742482
+2025,native certified or established,winner,team_h0_s8_m2,505,0.17666615945313435,0.17310432774742482
+2025,native certified or established,winner,team_h0_s24_m0.5,505,0.1727717145868474,0.17310432774742482
+2025,native certified or established,winner,team_h0_s24_m1,505,0.17262416622933102,0.17310432774742482
+2025,native certified or established,winner,team_h0_s24_m2,505,0.1728762719395884,0.17310432774742482
+2025,native certified or established,winner,team_h28_s2_m0.5,505,0.17250698216566301,0.17310432774742482
+2025,native certified or established,winner,team_h28_s2_m1,505,0.17448972645044253,0.17310432774742482
+2025,native certified or established,winner,team_h28_s2_m2,505,0.18306255508931144,0.17310432774742482
+2025,native certified or established,winner,team_h28_s8_m0.5,505,0.1725001981344239,0.17310432774742482
+2025,native certified or established,winner,team_h28_s8_m1,505,0.1723440457364101,0.17310432774742482
+2025,native certified or established,winner,team_h28_s8_m2,505,0.1733143213724195,0.17310432774742482
+2025,native certified or established,winner,team_h28_s24_m0.5,505,0.1728090395563736,0.17310432774742482
+2025,native certified or established,winner,team_h28_s24_m1,505,0.17258287433794672,0.17310432774742482
+2025,native certified or established,winner,team_h28_s24_m2,505,0.17233721545181915,0.17310432774742482
+2025,native certified or established,winner,team_h84_s2_m0.5,505,0.17284280418186865,0.17310432774742482
+2025,native certified or established,winner,team_h84_s2_m1,505,0.17578510081075704,0.17310432774742482
+2025,native certified or established,winner,team_h84_s2_m2,505,0.1875968093015552,0.17310432774742482
+2025,native certified or established,winner,team_h84_s8_m0.5,505,0.17253576960262712,0.17310432774742482
+2025,native certified or established,winner,team_h84_s8_m2,505,0.17486999555173743,0.17310432774742482
+2025,native certified or established,winner,team_h84_s24_m0.5,505,0.1727715986529478,0.17310432774742482
+2025,native certified or established,winner,team_h84_s24_m1,505,0.1725612485553796,0.17310432774742482
+2025,native certified or established,winner,team_h84_s24_m2,505,0.17250468362994803,0.17310432774742482
+2025,native observed,spread,team_h84_s8_m1,391,0.2508362038258924,0.24819553740848568
+2025,native observed,spread,team_h0_s2_m0.5,391,0.25165359958122513,0.24819553740848568
+2025,native observed,spread,team_h0_s2_m1,391,0.26106368044560574,0.24819553740848568
+2025,native observed,spread,team_h0_s2_m2,391,0.2968572131218236,0.24819553740848568
+2025,native observed,spread,team_h0_s8_m0.5,391,0.24935171229015682,0.24819553740848568
+2025,native observed,spread,team_h0_s8_m1,391,0.2517420277981858,0.24819553740848568
+2025,native observed,spread,team_h0_s8_m2,391,0.2602245146396809,0.24819553740848568
+2025,native observed,spread,team_h0_s24_m0.5,391,0.24861213762273834,0.24819553740848568
+2025,native observed,spread,team_h0_s24_m1,391,0.24925241295346431,0.24819553740848568
+2025,native observed,spread,team_h0_s24_m2,391,0.25120398896433643,0.24819553740848568
+2025,native observed,spread,team_h28_s2_m0.5,391,0.2506284437961303,0.24819553740848568
+2025,native observed,spread,team_h28_s2_m1,391,0.2569148139539828,0.24819553740848568
+2025,native observed,spread,team_h28_s2_m2,391,0.2809561116856114,0.24819553740848568
+2025,native observed,spread,team_h28_s8_m0.5,391,0.24879951159364627,0.24819553740848568
+2025,native observed,spread,team_h28_s8_m1,391,0.2500057371584558,0.24819553740848568
+2025,native observed,spread,team_h28_s8_m2,391,0.2542249424270221,0.24819553740848568
+2025,native observed,spread,team_h28_s24_m0.5,391,0.2483771499836276,0.24819553740848568
+2025,native observed,spread,team_h28_s24_m1,391,0.248650080048046,0.24819553740848568
+2025,native observed,spread,team_h28_s24_m2,391,0.24946989264471225,0.24819553740848568
+2025,native observed,spread,team_h84_s2_m0.5,391,0.25115167702048685,0.24819553740848568
+2025,native observed,spread,team_h84_s2_m1,391,0.2590752408126268,0.24819553740848568
+2025,native observed,spread,team_h84_s2_m2,391,0.28950834815374193,0.24819553740848568
+2025,native observed,spread,team_h84_s8_m0.5,391,0.24905841363859785,0.24819553740848568
+2025,native observed,spread,team_h84_s8_m2,391,0.2571365260720287,0.24819553740848568
+2025,native observed,spread,team_h84_s24_m0.5,391,0.24847683866976342,0.24819553740848568
+2025,native observed,spread,team_h84_s24_m1,391,0.2489111523875592,0.24819553740848568
+2025,native observed,spread,team_h84_s24_m2,391,0.25023881719270513,0.24819553740848568
+2025,native observed,spread,points_s8_clip14_center0_m1,391,0.24795485022131442,0.24819553740848568
+2025,native observed,spread,points_s2_clip0_center0_m0.5,391,0.24852754631540544,0.24819553740848568
+2025,native observed,spread,points_s2_clip0_center0_m1,391,0.25200538373514497,0.24819553740848568
+2025,native observed,spread,points_s2_clip0_center0_m2,391,0.2643584059397085,0.24819553740848568
+2025,native observed,spread,points_s2_clip0_center1_m0.5,391,0.2485275463154054,0.24819553740848568
+2025,native observed,spread,points_s2_clip0_center1_m1,391,0.25200538373514497,0.24819553740848568
+2025,native observed,spread,points_s2_clip0_center1_m2,391,0.2643584059397085,0.24819553740848568
+2025,native observed,spread,points_s2_clip14_center0_m0.5,391,0.2478652246806664,0.24819553740848568
+2025,native observed,spread,points_s2_clip14_center0_m1,391,0.24987885449812097,0.24819553740848568
+2025,native observed,spread,points_s2_clip14_center0_m2,391,0.25862628141328203,0.24819553740848568
+2025,native observed,spread,points_s2_clip14_center1_m0.5,391,0.2478652246806664,0.24819553740848568
+2025,native observed,spread,points_s2_clip14_center1_m1,391,0.24987885449812097,0.24819553740848568
+2025,native observed,spread,points_s2_clip14_center1_m2,391,0.25862628141328203,0.24819553740848568
+2025,native observed,spread,points_s8_clip0_center0_m0.5,391,0.24803554561153143,0.24819553740848568
+2025,native observed,spread,points_s8_clip0_center0_m1,391,0.24852545333449377,0.24819553740848568
+2025,native observed,spread,points_s8_clip0_center0_m2,391,0.251188649471087,0.24819553740848568
+2025,native observed,spread,points_s8_clip0_center1_m0.5,391,0.24803554561153143,0.24819553740848568
+2025,native observed,spread,points_s8_clip0_center1_m1,391,0.24852545333449372,0.24819553740848568
+2025,native observed,spread,points_s8_clip0_center1_m2,391,0.251188649471087,0.24819553740848568
+2025,native observed,spread,points_s8_clip14_center0_m0.5,391,0.24783608701729756,0.24819553740848568
+2025,native observed,spread,points_s8_clip14_center0_m2,391,0.2494821204445586,0.24819553740848568
+2025,native observed,spread,points_s8_clip14_center1_m0.5,391,0.24783608701729756,0.24819553740848568
+2025,native observed,spread,points_s8_clip14_center1_m1,391,0.24795485022131442,0.24819553740848568
+2025,native observed,spread,points_s8_clip14_center1_m2,391,0.2494821204445586,0.24819553740848568
+2025,native observed,spread,points_s24_clip0_center0_m0.5,391,0.24808175689032153,0.24819553740848568
+2025,native observed,spread,points_s24_clip0_center0_m1,391,0.24808246198478912,0.24819553740848568
+2025,native observed,spread,points_s24_clip0_center0_m2,391,0.24841352525960225,0.24819553740848568
+2025,native observed,spread,points_s24_clip0_center1_m0.5,391,0.24808175689032153,0.24819553740848568
+2025,native observed,spread,points_s24_clip0_center1_m1,391,0.24808246198478912,0.24819553740848568
+2025,native observed,spread,points_s24_clip0_center1_m2,391,0.24841352525960225,0.24819553740848568
+2025,native observed,spread,points_s24_clip14_center0_m0.5,391,0.24801555370042674,0.24819553740848568
+2025,native observed,spread,points_s24_clip14_center0_m1,391,0.24791958239482056,0.24819553740848568
+2025,native observed,spread,points_s24_clip14_center0_m2,391,0.24797264479262127,0.24819553740848568
+2025,native observed,spread,points_s24_clip14_center1_m0.5,391,0.24801555370042674,0.24819553740848568
+2025,native observed,spread,points_s24_clip14_center1_m1,391,0.24791958239482056,0.24819553740848568
+2025,native observed,spread,points_s24_clip14_center1_m2,391,0.24797264479262127,0.24819553740848568
+2025,native observed,total,team_h84_s8_m1,356,0.24944878316803745,0.24569285184336098
+2025,native observed,total,team_h0_s2_m0.5,356,0.2511477432288244,0.24569285184336098
+2025,native observed,total,team_h0_s2_m1,356,0.26163247827768604,0.24569285184336098
+2025,native observed,total,team_h0_s2_m2,356,0.2950261801470664,0.24569285184336098
+2025,native observed,total,team_h0_s8_m0.5,356,0.2473260768239872,0.24569285184336098
+2025,native observed,total,team_h0_s8_m1,356,0.2500119995400718,0.24569285184336098
+2025,native observed,total,team_h0_s8_m2,356,0.25854193817861654,0.24569285184336098
+2025,native observed,total,team_h0_s24_m0.5,356,0.24619599448911356,0.24569285184336098
+2025,native observed,total,team_h0_s24_m1,356,0.24689257205714998,0.24569285184336098
+2025,native observed,total,team_h0_s24_m2,356,0.2488660319600743,0.24569285184336098
+2025,native observed,total,team_h28_s2_m0.5,356,0.25001231420033504,0.24569285184336098
+2025,native observed,total,team_h28_s2_m1,356,0.2579692861762922,0.24569285184336098
+2025,native observed,total,team_h28_s2_m2,356,0.2843440229554418,0.24569285184336098
+2025,native observed,total,team_h28_s8_m0.5,356,0.24686837150342983,0.24569285184336098
+2025,native observed,total,team_h28_s8_m1,356,0.24859574540277196,0.24569285184336098
+2025,native observed,total,team_h28_s8_m2,356,0.25370605591927564,0.24569285184336098
+2025,native observed,total,team_h28_s24_m0.5,356,0.2460694433495055,0.24569285184336098
+2025,native observed,total,team_h28_s24_m1,356,0.24652816551722878,0.24569285184336098
+2025,native observed,total,team_h28_s24_m2,356,0.247692001837412,0.24569285184336098
+2025,native observed,total,team_h84_s2_m0.5,356,0.250745578321143,0.24569285184336098
+2025,native observed,total,team_h84_s2_m1,356,0.2602251966572755,0.24569285184336098
+2025,native observed,total,team_h84_s2_m2,356,0.29097399182264716,0.24569285184336098
+2025,native observed,total,team_h84_s8_m0.5,356,0.2471638733063747,0.24569285184336098
+2025,native observed,total,team_h84_s8_m2,356,0.25646026808731026,0.24569285184336098
+2025,native observed,total,team_h84_s24_m0.5,356,0.24615920539458547,0.24569285184336098
+2025,native observed,total,team_h84_s24_m1,356,0.2467612760511458,0.24569285184336098
+2025,native observed,total,team_h84_s24_m2,356,0.24837256868027413,0.24569285184336098
+2025,native observed,total,points_s8_clip14_center0_m1,356,0.24817766526189314,0.24569285184336098
+2025,native observed,total,points_s2_clip0_center0_m0.5,356,0.24907084218787484,0.24569285184336098
+2025,native observed,total,points_s2_clip0_center0_m1,356,0.25560764479036235,0.24569285184336098
+2025,native observed,total,points_s2_clip0_center0_m2,356,0.2716403805148864,0.24569285184336098
+2025,native observed,total,points_s2_clip0_center1_m0.5,356,0.24940066317163104,0.24569285184336098
+2025,native observed,total,points_s2_clip0_center1_m1,356,0.2559857203186311,0.24569285184336098
+2025,native observed,total,points_s2_clip0_center1_m2,356,0.27229714473089295,0.24569285184336098
+2025,native observed,total,points_s2_clip14_center0_m0.5,356,0.24881583021335965,0.24569285184336098
+2025,native observed,total,points_s2_clip14_center0_m1,356,0.2544086390416536,0.24569285184336098
+2025,native observed,total,points_s2_clip14_center0_m2,356,0.2688897619128505,0.24569285184336098
+2025,native observed,total,points_s2_clip14_center1_m0.5,356,0.24917493802098314,0.24569285184336098
+2025,native observed,total,points_s2_clip14_center1_m1,356,0.2547917496404528,0.24569285184336098
+2025,native observed,total,points_s2_clip14_center1_m2,356,0.26921725786066253,0.24569285184336098
+2025,native observed,total,points_s8_clip0_center0_m0.5,356,0.2465698880936006,0.24569285184336098
+2025,native observed,total,points_s8_clip0_center0_m1,356,0.24828232076576923,0.24569285184336098
+2025,native observed,total,points_s8_clip0_center0_m2,356,0.2536201337114577,0.24569285184336098
+2025,native observed,total,points_s8_clip0_center1_m0.5,356,0.24678047810598985,0.24569285184336098
+2025,native observed,total,points_s8_clip0_center1_m1,356,0.24858351400137546,0.24569285184336098
+2025,native observed,total,points_s8_clip0_center1_m2,356,0.25387810302825586,0.24569285184336098
+2025,native observed,total,points_s8_clip14_center0_m0.5,356,0.24662868575439428,0.24569285184336098
+2025,native observed,total,points_s8_clip14_center0_m2,356,0.2528017978949869,0.24569285184336098
+2025,native observed,total,points_s8_clip14_center1_m0.5,356,0.246858172418505,0.24569285184336098
+2025,native observed,total,points_s8_clip14_center1_m1,356,0.2485192705649658,0.24569285184336098
+2025,native observed,total,points_s8_clip14_center1_m2,356,0.25310633031125485,0.24569285184336098
+2025,native observed,total,points_s24_clip0_center0_m0.5,356,0.24590405729074316,0.24569285184336098
+2025,native observed,total,points_s24_clip0_center0_m1,356,0.24627322785239653,0.24569285184336098
+2025,native observed,total,points_s24_clip0_center0_m2,356,0.2474589873576125,0.24569285184336098
+2025,native observed,total,points_s24_clip0_center1_m0.5,356,0.24601284685612648,0.24569285184336098
+2025,native observed,total,points_s24_clip0_center1_m1,356,0.24646621061758597,0.24569285184336098
+2025,native observed,total,points_s24_clip0_center1_m2,356,0.24775176088654316,0.24569285184336098
+2025,native observed,total,points_s24_clip14_center0_m0.5,356,0.24596691575966947,0.24569285184336098
+2025,native observed,total,points_s24_clip14_center0_m1,356,0.24635564018319075,0.24569285184336098
+2025,native observed,total,points_s24_clip14_center0_m2,356,0.24746405645019995,0.24569285184336098
+2025,native observed,total,points_s24_clip14_center1_m0.5,356,0.24608508349146693,0.24569285184336098
+2025,native observed,total,points_s24_clip14_center1_m1,356,0.24656815586913464,0.24569285184336098
+2025,native observed,total,points_s24_clip14_center1_m2,356,0.24779679522553294,0.24569285184336098
+2026,latest available including cached native,spread,team_h84_s8_m1,899,0.25122689756391653,0.2481343565215459
+2026,latest available including cached native,spread,team_h0_s2_m0.5,899,0.2508452814696124,0.2481343565215459
+2026,latest available including cached native,spread,team_h0_s2_m1,899,0.2572111898711686,0.2481343565215459
+2026,latest available including cached native,spread,team_h0_s2_m2,899,0.28054154923697067,0.2481343565215459
+2026,latest available including cached native,spread,team_h0_s8_m0.5,899,0.24919863973802173,0.2481343565215459
+2026,latest available including cached native,spread,team_h0_s8_m1,899,0.25177792594092574,0.2481343565215459
+2026,latest available including cached native,spread,team_h0_s8_m2,899,0.2614815073060182,0.2481343565215459
+2026,latest available including cached native,spread,team_h0_s24_m0.5,899,0.24842842381763483,0.2481343565215459
+2026,latest available including cached native,spread,team_h0_s24_m1,899,0.24916220472634198,0.2481343565215459
+2026,latest available including cached native,spread,team_h0_s24_m2,899,0.2519489073816113,0.2481343565215459
+2026,latest available including cached native,spread,team_h28_s2_m0.5,899,0.250918786760291,0.2481343565215459
+2026,latest available including cached native,spread,team_h28_s2_m1,899,0.2579647331282219,0.2481343565215459
+2026,latest available including cached native,spread,team_h28_s2_m2,899,0.2846018416334979,0.2481343565215459
+2026,latest available including cached native,spread,team_h28_s8_m0.5,899,0.24897807784298628,0.2481343565215459
+2026,latest available including cached native,spread,team_h28_s8_m1,899,0.25070531998833645,0.2481343565215459
+2026,latest available including cached native,spread,team_h28_s8_m2,899,0.2568103667507662,0.2481343565215459
+2026,latest available including cached native,spread,team_h28_s24_m0.5,899,0.24838953121532725,0.2481343565215459
+2026,latest available including cached native,spread,team_h28_s24_m1,899,0.2487974701574506,0.2481343565215459
+2026,latest available including cached native,spread,team_h28_s24_m2,899,0.25007164078672317,0.2481343565215459
+2026,latest available including cached native,spread,team_h84_s2_m0.5,899,0.2509278080930633,0.2481343565215459
+2026,latest available including cached native,spread,team_h84_s2_m1,899,0.2578561650198767,0.2481343565215459
+2026,latest available including cached native,spread,team_h84_s2_m2,899,0.283894902459596,0.2481343565215459
+2026,latest available including cached native,spread,team_h84_s8_m0.5,899,0.24912547551564823,0.2481343565215459
+2026,latest available including cached native,spread,team_h84_s8_m2,899,0.258760650822951,0.2481343565215459
+2026,latest available including cached native,spread,team_h84_s24_m0.5,899,0.24845454525877997,0.2481343565215459
+2026,latest available including cached native,spread,team_h84_s24_m1,899,0.24900275060731028,0.2481343565215459
+2026,latest available including cached native,spread,team_h84_s24_m2,899,0.2507832111382598,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip14_center0_m1,899,0.24921679710305736,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip0_center0_m0.5,899,0.24928991881801132,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip0_center0_m1,899,0.2550930571200525,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip0_center0_m2,899,0.2740175303660097,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip0_center1_m0.5,899,0.24928991881801132,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip0_center1_m1,899,0.2550930571200525,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip0_center1_m2,899,0.2740175303660097,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip14_center0_m0.5,899,0.24927976410601188,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip14_center0_m1,899,0.253860572282877,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip14_center0_m2,899,0.26986579709765385,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip14_center1_m0.5,899,0.24927976410601188,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip14_center1_m1,899,0.253860572282877,0.2481343565215459
+2026,latest available including cached native,spread,points_s2_clip14_center1_m2,899,0.26986579709765385,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip0_center0_m0.5,899,0.24801846917996076,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip0_center0_m1,899,0.2492000605096496,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip0_center0_m2,899,0.25492600521386266,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip0_center1_m0.5,899,0.24801846917996076,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip0_center1_m1,899,0.2492000605096496,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip0_center1_m2,899,0.25492600521386266,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip14_center0_m0.5,899,0.248206720275175,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip14_center0_m2,899,0.2537860141422657,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip14_center1_m0.5,899,0.248206720275175,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip14_center1_m1,899,0.24921679710305736,0.2481343565215459
+2026,latest available including cached native,spread,points_s8_clip14_center1_m2,899,0.2537860141422657,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip0_center0_m0.5,899,0.24792465698469546,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip0_center0_m1,899,0.24797387797210715,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip0_center0_m2,899,0.2488322161121744,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip0_center1_m0.5,899,0.24792465698469546,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip0_center1_m1,899,0.24797387797210715,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip0_center1_m2,899,0.2488322161121744,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip14_center0_m0.5,899,0.24804668972527905,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip14_center0_m1,899,0.24814737409699258,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip14_center0_m2,899,0.2489052210648161,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip14_center1_m0.5,899,0.24804668972527905,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip14_center1_m1,899,0.24814737409699258,0.2481343565215459
+2026,latest available including cached native,spread,points_s24_clip14_center1_m2,899,0.2489052210648161,0.2481343565215459
+2026,latest available including cached native,total,team_h84_s8_m1,900,0.2503721806434473,0.2497243897552504
+2026,latest available including cached native,total,team_h0_s2_m0.5,900,0.2523919095030504,0.2497243897552504
+2026,latest available including cached native,total,team_h0_s2_m1,900,0.25889923559705247,0.2497243897552504
+2026,latest available including cached native,total,team_h0_s2_m2,900,0.28227346032621475,0.2497243897552504
+2026,latest available including cached native,total,team_h0_s8_m0.5,900,0.2507722000120854,0.2497243897552504
+2026,latest available including cached native,total,team_h0_s8_m1,900,0.25337598541689227,0.2497243897552504
+2026,latest available including cached native,total,team_h0_s8_m2,900,0.26325148167042167,0.2497243897552504
+2026,latest available including cached native,total,team_h0_s24_m0.5,900,0.2500007416831929,0.2497243897552504
+2026,latest available including cached native,total,team_h0_s24_m1,900,0.25071962837344386,0.2497243897552504
+2026,latest available including cached native,total,team_h0_s24_m2,900,0.2534850060408712,0.2497243897552504
+2026,latest available including cached native,total,team_h28_s2_m0.5,900,0.2506280691017131,0.2497243897552504
+2026,latest available including cached native,total,team_h28_s2_m1,900,0.25625427508169185,0.2497243897552504
+2026,latest available including cached native,total,team_h28_s2_m2,900,0.2804426394631301,0.2497243897552504
+2026,latest available including cached native,total,team_h28_s8_m0.5,900,0.24939833240488568,0.2497243897552504
+2026,latest available including cached native,total,team_h28_s8_m1,900,0.2500797983031664,0.2497243897552504
+2026,latest available including cached native,total,team_h28_s8_m2,900,0.25446529984566413,0.2497243897552504
+2026,latest available including cached native,total,team_h28_s24_m0.5,900,0.24944563953443638,0.2497243897552504
+2026,latest available including cached native,total,team_h28_s24_m1,900,0.2493432359594227,0.2497243897552504
+2026,latest available including cached native,total,team_h28_s24_m2,900,0.24966746874679677,0.2497243897552504
+2026,latest available including cached native,total,team_h84_s2_m0.5,900,0.2506651132683089,0.2497243897552504
+2026,latest available including cached native,total,team_h84_s2_m1,900,0.2561995873902612,0.2497243897552504
+2026,latest available including cached native,total,team_h84_s2_m2,900,0.2800960448671477,0.2497243897552504
+2026,latest available including cached native,total,team_h84_s8_m0.5,900,0.24941173486814117,0.2497243897552504
+2026,latest available including cached native,total,team_h84_s8_m2,900,0.25611237418130595,0.2497243897552504
+2026,latest available including cached native,total,team_h84_s24_m0.5,900,0.2493834354852079,0.2497243897552504
+2026,latest available including cached native,total,team_h84_s24_m1,900,0.24930878827558162,0.2497243897552504
+2026,latest available including cached native,total,team_h84_s24_m2,900,0.24995841503757754,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip14_center0_m1,900,0.25393527502431185,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip0_center0_m0.5,900,0.2559851090519793,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip0_center0_m1,900,0.2675328169732699,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip0_center0_m2,900,0.2964563290884656,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip0_center1_m0.5,900,0.2559557226697627,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip0_center1_m1,900,0.2672890697874774,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip0_center1_m2,900,0.2954950261029028,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip14_center0_m0.5,900,0.2541514453083619,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip14_center0_m1,900,0.26246906514367113,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip14_center0_m2,900,0.2851337181068853,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip14_center1_m0.5,900,0.254093661529462,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip14_center1_m1,900,0.26211948193451295,0.2497243897552504
+2026,latest available including cached native,total,points_s2_clip14_center1_m2,900,0.28398886165417575,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip0_center0_m0.5,900,0.25189030828943615,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip0_center0_m1,900,0.2557278057748181,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip0_center0_m2,900,0.2672545918380462,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip0_center1_m0.5,900,0.25190930157978264,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip0_center1_m1,900,0.2557046366647296,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip0_center1_m2,900,0.2669775775144795,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip14_center0_m0.5,900,0.2512638591142526,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip14_center0_m2,900,0.2621233729501831,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip14_center1_m0.5,900,0.2512801538547937,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip14_center1_m1,900,0.2538877712554874,0.2497243897552504
+2026,latest available including cached native,total,points_s8_clip14_center1_m2,900,0.26175880227499054,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip0_center0_m0.5,900,0.2504265952657337,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip0_center0_m1,900,0.2514846066128355,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip0_center0_m2,900,0.254605134228542,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip0_center1_m0.5,900,0.2504455627699555,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip0_center1_m1,900,0.25150860201582814,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip0_center1_m2,900,0.25459766011726154,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip14_center0_m0.5,900,0.2502352984238417,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip14_center0_m1,900,0.2509804625372578,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip14_center0_m2,900,0.2531450663972242,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip14_center1_m0.5,900,0.25025652426738143,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip14_center1_m1,900,0.25100454065071626,0.2497243897552504
+2026,latest available including cached native,total,points_s24_clip14_center1_m2,900,0.2531226708754846,0.2497243897552504
+2026,latest available including cached native,winner,team_h84_s8_m1,874,0.15991017244133274,0.15698140889149628
+2026,latest available including cached native,winner,team_h0_s2_m0.5,874,0.15916172016931474,0.15698140889149628
+2026,latest available including cached native,winner,team_h0_s2_m1,874,0.1634064084923045,0.15698140889149628
+2026,latest available including cached native,winner,team_h0_s2_m2,874,0.17565163936993775,0.15698140889149628
+2026,latest available including cached native,winner,team_h0_s8_m0.5,874,0.15820985344533048,0.15698140889149628
+2026,latest available including cached native,winner,team_h0_s8_m1,874,0.1604242798078878,0.15698140889149628
+2026,latest available including cached native,winner,team_h0_s8_m2,874,0.16708105495026604,0.15698140889149628
+2026,latest available including cached native,winner,team_h0_s24_m0.5,874,0.15751828439659366,0.15698140889149628
+2026,latest available including cached native,winner,team_h0_s24_m1,874,0.1583448041157598,0.15698140889149628
+2026,latest available including cached native,winner,team_h0_s24_m2,874,0.16091029192989742,0.15698140889149628
+2026,latest available including cached native,winner,team_h28_s2_m0.5,874,0.1600894817551178,0.15698140889149628
+2026,latest available including cached native,winner,team_h28_s2_m1,874,0.16525613063198896,0.15698140889149628
+2026,latest available including cached native,winner,team_h28_s2_m2,874,0.1794561423770568,0.15698140889149628
+2026,latest available including cached native,winner,team_h28_s8_m0.5,874,0.15811234733465993,0.15698140889149628
+2026,latest available including cached native,winner,team_h28_s8_m1,874,0.15973305318438896,0.15698140889149628
+2026,latest available including cached native,winner,team_h28_s8_m2,874,0.16430713314329196,0.15698140889149628
+2026,latest available including cached native,winner,team_h28_s24_m0.5,874,0.15738842446144605,0.15698140889149628
+2026,latest available including cached native,winner,team_h28_s24_m1,874,0.1578806933320612,0.15698140889149628
+2026,latest available including cached native,winner,team_h28_s24_m2,874,0.15911757223464137,0.15698140889149628
+2026,latest available including cached native,winner,team_h84_s2_m0.5,874,0.15986332701827918,0.15698140889149628
+2026,latest available including cached native,winner,team_h84_s2_m1,874,0.16452717985711182,0.15698140889149628
+2026,latest available including cached native,winner,team_h84_s2_m2,874,0.17718613418855947,0.15698140889149628
+2026,latest available including cached native,winner,team_h84_s8_m0.5,874,0.15816141349753327,0.15698140889149628
+2026,latest available including cached native,winner,team_h84_s8_m2,874,0.1647484761082919,0.15698140889149628
+2026,latest available including cached native,winner,team_h84_s24_m0.5,874,0.15742402957771887,0.15698140889149628
+2026,latest available including cached native,winner,team_h84_s24_m1,874,0.1579842292932559,0.15698140889149628
+2026,latest available including cached native,winner,team_h84_s24_m2,874,0.15945172182607412,0.15698140889149628
+2026,native certified or established,spread,team_h84_s8_m1,658,0.25292480132127704,0.24966338297080717
+2026,native certified or established,spread,team_h0_s2_m0.5,658,0.2521271426836848,0.24966338297080717
+2026,native certified or established,spread,team_h0_s2_m1,658,0.25829703173584295,0.24966338297080717
+2026,native certified or established,spread,team_h0_s2_m2,658,0.28136683764598047,0.24966338297080717
+2026,native certified or established,spread,team_h0_s8_m0.5,658,0.250486093540754,0.24966338297080717
+2026,native certified or established,spread,team_h0_s8_m1,658,0.2528338679051154,0.24966338297080717
+2026,native certified or established,spread,team_h0_s8_m2,658,0.26210460801708224,0.24966338297080717
+2026,native certified or established,spread,team_h0_s24_m0.5,658,0.2498073983978385,0.24966338297080717
+2026,native certified or established,spread,team_h0_s24_m1,658,0.25039126058660804,0.24966338297080717
+2026,native certified or established,spread,team_h0_s24_m2,658,0.2528785252493621,0.24966338297080717
+2026,native certified or established,spread,team_h28_s2_m0.5,658,0.2525738634034196,0.24966338297080717
+2026,native certified or established,spread,team_h28_s2_m1,658,0.2598002627126782,0.24966338297080717
+2026,native certified or established,spread,team_h28_s2_m2,658,0.28709789100959165,0.24966338297080717
+2026,native certified or established,spread,team_h28_s8_m0.5,658,0.2505723799989482,0.24966338297080717
+2026,native certified or established,spread,team_h28_s8_m1,658,0.25236565026989827,0.24966338297080717
+2026,native certified or established,spread,team_h28_s8_m2,658,0.2586050105402256,0.24966338297080717
+2026,native certified or established,spread,team_h28_s24_m0.5,658,0.24994579845169798,0.24966338297080717
+2026,native certified or established,spread,team_h28_s24_m1,658,0.2503801215610342,0.24966338297080717
+2026,native certified or established,spread,team_h28_s24_m2,658,0.25170449066504286,0.24966338297080717
+2026,native certified or established,spread,team_h84_s2_m0.5,658,0.2525906741469528,0.24966338297080717
+2026,native certified or established,spread,team_h84_s2_m1,658,0.2597227424316469,0.24966338297080717
+2026,native certified or established,spread,team_h84_s2_m2,658,0.2864694734153064,0.24966338297080717
+2026,native certified or established,spread,team_h84_s8_m0.5,658,0.25073948116263073,0.24966338297080717
+2026,native certified or established,spread,team_h84_s8_m2,658,0.2606231075390383,0.24966338297080717
+2026,native certified or established,spread,team_h84_s24_m0.5,658,0.25002384917655696,0.24966338297080717
+2026,native certified or established,spread,team_h84_s24_m1,658,0.2506097658182072,0.24966338297080717
+2026,native certified or established,spread,team_h84_s24_m2,658,0.2524579504092094,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip14_center0_m1,658,0.2503147498856714,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip0_center0_m0.5,658,0.2501764405270517,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip0_center0_m1,658,0.25535677505396975,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip0_center0_m2,658,0.2729817645306878,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip0_center1_m0.5,658,0.2501764405270517,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip0_center1_m1,658,0.25535677505396975,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip0_center1_m2,658,0.2729817645306878,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip14_center0_m0.5,658,0.2503431885190866,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip14_center0_m1,658,0.25443461818443697,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip14_center0_m2,658,0.26926193987136826,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip14_center1_m0.5,658,0.2503431885190866,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip14_center1_m1,658,0.25443461818443697,0.24966338297080717
+2026,native certified or established,spread,points_s2_clip14_center1_m2,658,0.26926193987136826,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip0_center0_m0.5,658,0.2492269942692439,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip0_center0_m1,658,0.25012144495180616,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip0_center0_m2,658,0.25532985909320083,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip0_center1_m0.5,658,0.2492269942692439,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip0_center1_m1,658,0.25012144495180616,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip0_center1_m2,658,0.25532985909320083,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip14_center0_m0.5,658,0.24951534345906004,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip14_center0_m2,658,0.2544599538483725,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip14_center1_m0.5,658,0.24951534345906004,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip14_center1_m1,658,0.2503147498856714,0.24966338297080717
+2026,native certified or established,spread,points_s8_clip14_center1_m2,658,0.2544599538483725,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip0_center0_m0.5,658,0.2493073534626106,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip0_center0_m1,658,0.24922040757387504,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip0_center0_m2,658,0.2498343933901997,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip0_center1_m0.5,658,0.24930735346261063,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip0_center1_m1,658,0.24922040757387504,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip0_center1_m2,658,0.2498343933901997,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip14_center0_m0.5,658,0.24947876820570755,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip14_center0_m1,658,0.2494867829684769,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip14_center0_m2,658,0.250069491639413,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip14_center1_m0.5,658,0.24947876820570755,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip14_center1_m1,658,0.2494867829684769,0.24966338297080717
+2026,native certified or established,spread,points_s24_clip14_center1_m2,658,0.250069491639413,0.24966338297080717
+2026,native certified or established,total,team_h84_s8_m1,606,0.2505907761914361,0.24987163704218912
+2026,native certified or established,total,team_h0_s2_m0.5,606,0.2527161793295782,0.24987163704218912
+2026,native certified or established,total,team_h0_s2_m1,606,0.25941556782520747,0.24987163704218912
+2026,native certified or established,total,team_h0_s2_m2,606,0.2835740842049119,0.24987163704218912
+2026,native certified or established,total,team_h0_s8_m0.5,606,0.250956937201763,0.24987163704218912
+2026,native certified or established,total,team_h0_s8_m1,606,0.253620703647418,0.24987163704218912
+2026,native certified or established,total,team_h0_s8_m2,606,0.26368363539697187,0.24987163704218912
+2026,native certified or established,total,team_h0_s24_m0.5,606,0.25015532286219727,0.24987163704218912
+2026,native certified or established,total,team_h0_s24_m1,606,0.25089228446390804,0.24987163704218912
+2026,native certified or established,total,team_h0_s24_m2,606,0.25372603501243723,0.24987163704218912
+2026,native certified or established,total,team_h28_s2_m0.5,606,0.25081559470620596,0.24987163704218912
+2026,native certified or established,total,team_h28_s2_m1,606,0.2564631948275929,0.24987163704218912
+2026,native certified or established,total,team_h28_s2_m2,606,0.28076585528746184,0.24987163704218912
+2026,native certified or established,total,team_h28_s8_m0.5,606,0.249598409505205,0.24987163704218912
+2026,native certified or established,total,team_h28_s8_m1,606,0.25034532876813803,0.24987163704218912
+2026,native certified or established,total,team_h28_s8_m2,606,0.25489960769375536,0.24987163704218912
+2026,native certified or established,total,team_h28_s24_m0.5,606,0.24961531288519845,0.24987163704218912
+2026,native certified or established,total,team_h28_s24_m1,606,0.24953856212745282,0.24987163704218912
+2026,native certified or established,total,team_h28_s24_m2,606,0.24992378080969652,0.24987163704218912
+2026,native certified or established,total,team_h84_s2_m0.5,606,0.2508550391564642,0.24987163704218912
+2026,native certified or established,total,team_h84_s2_m1,606,0.2564385332470671,0.24987163704218912
+2026,native certified or established,total,team_h84_s2_m2,606,0.2806709908519116,0.24987163704218912
+2026,native certified or established,total,team_h84_s8_m0.5,606,0.24958218322866518,0.24987163704218912
+2026,native certified or established,total,team_h84_s8_m2,606,0.2565021024458627,0.24987163704218912
+2026,native certified or established,total,team_h84_s24_m0.5,606,0.24953513602338065,0.24987163704218912
+2026,native certified or established,total,team_h84_s24_m1,606,0.24947200764419544,0.24987163704218912
+2026,native certified or established,total,team_h84_s24_m2,606,0.2501658688046949,0.24987163704218912
+2026,native certified or established,total,points_s8_clip14_center0_m1,606,0.2530565940635852,0.24987163704218912
+2026,native certified or established,total,points_s2_clip0_center0_m0.5,606,0.25489345823822407,0.24987163704218912
+2026,native certified or established,total,points_s2_clip0_center0_m1,606,0.2654179521399043,0.24987163704218912
+2026,native certified or established,total,points_s2_clip0_center0_m2,606,0.2925144190401658,0.24987163704218912
+2026,native certified or established,total,points_s2_clip0_center1_m0.5,606,0.2550100395619236,0.24987163704218912
+2026,native certified or established,total,points_s2_clip0_center1_m1,606,0.26540889265853335,0.24987163704218912
+2026,native certified or established,total,points_s2_clip0_center1_m2,606,0.2918680143854949,0.24987163704218912
+2026,native certified or established,total,points_s2_clip14_center0_m0.5,606,0.25333086582835884,0.24987163704218912
+2026,native certified or established,total,points_s2_clip14_center0_m1,606,0.2608099818679368,0.24987163704218912
+2026,native certified or established,total,points_s2_clip14_center0_m2,606,0.28194908346801967,0.24987163704218912
+2026,native certified or established,total,points_s2_clip14_center1_m0.5,606,0.2534404956374951,0.24987163704218912
+2026,native certified or established,total,points_s2_clip14_center1_m1,606,0.2607285918101469,0.24987163704218912
+2026,native certified or established,total,points_s2_clip14_center1_m2,606,0.2811782961604691,0.24987163704218912
+2026,native certified or established,total,points_s8_clip0_center0_m0.5,606,0.25131904855800136,0.24987163704218912
+2026,native certified or established,total,points_s8_clip0_center0_m1,606,0.254528934923681,0.24987163704218912
+2026,native certified or established,total,points_s8_clip0_center0_m2,606,0.26500466343952517,0.24987163704218912
+2026,native certified or established,total,points_s8_clip0_center1_m0.5,606,0.25142203101443616,0.24987163704218912
+2026,native certified or established,total,points_s8_clip0_center1_m1,606,0.2546583769718912,0.24987163704218912
+2026,native certified or established,total,points_s8_clip0_center1_m2,606,0.2649731166397755,0.24987163704218912
+2026,native certified or established,total,points_s8_clip14_center0_m0.5,606,0.25087383021202897,0.24987163704218912
+2026,native certified or established,total,points_s8_clip14_center0_m2,606,0.26038532341790355,0.24987163704218912
+2026,native certified or established,total,points_s8_clip14_center1_m0.5,606,0.2509872239042512,0.24987163704218912
+2026,native certified or established,total,points_s8_clip14_center1_m1,606,0.25318264562567866,0.24987163704218912
+2026,native certified or established,total,points_s8_clip14_center1_m2,606,0.2602930105787631,0.24987163704218912
+2026,native certified or established,total,points_s24_clip0_center0_m0.5,606,0.2502368462401071,0.24987163704218912
+2026,native certified or established,total,points_s24_clip0_center0_m1,606,0.25097668434543957,0.24987163704218912
+2026,native certified or established,total,points_s24_clip0_center0_m2,606,0.2535178557693726,0.24987163704218912
+2026,native certified or established,total,points_s24_clip0_center1_m0.5,606,0.2502955168928858,0.24987163704218912
+2026,native certified or established,total,points_s24_clip0_center1_m1,606,0.25107702949705235,0.24987163704218912
+2026,native certified or established,total,points_s24_clip0_center1_m2,606,0.2536505228418385,0.24987163704218912
+2026,native certified or established,total,points_s24_clip14_center0_m0.5,606,0.25013571866100487,0.24987163704218912
+2026,native certified or established,total,points_s24_clip14_center0_m1,606,0.25064395684364366,0.24987163704218912
+2026,native certified or established,total,points_s24_clip14_center0_m2,606,0.2523646711946771,0.24987163704218912
+2026,native certified or established,total,points_s24_clip14_center1_m0.5,606,0.25020327009115617,0.24987163704218912
+2026,native certified or established,total,points_s24_clip14_center1_m1,606,0.2507563533477383,0.24987163704218912
+2026,native certified or established,total,points_s24_clip14_center1_m2,606,0.2525014477819729,0.24987163704218912
+2026,native certified or established,winner,team_h84_s8_m1,780,0.17193207012631417,0.16857045145549157
+2026,native certified or established,winner,team_h0_s2_m0.5,780,0.1711185059015316,0.16857045145549157
+2026,native certified or established,winner,team_h0_s2_m1,780,0.17580868881180967,0.16857045145549157
+2026,native certified or established,winner,team_h0_s2_m2,780,0.18897102636512245,0.16857045145549157
+2026,native certified or established,winner,team_h0_s8_m0.5,780,0.17006756155754224,0.16857045145549157
+2026,native certified or established,winner,team_h0_s8_m1,780,0.1725999445366924,0.16857045145549157
+2026,native certified or established,winner,team_h0_s8_m2,780,0.17997916204799302,0.16857045145549157
+2026,native certified or established,winner,team_h0_s24_m0.5,780,0.16925903955814162,0.16857045145549157
+2026,native certified or established,winner,team_h0_s24_m1,780,0.1702510098963532,0.16857045145549157
+2026,native certified or established,winner,team_h0_s24_m2,780,0.17320034512648977,0.16857045145549157
+2026,native certified or established,winner,team_h28_s2_m0.5,780,0.17201567976268045,0.16857045145549157
+2026,native certified or established,winner,team_h28_s2_m1,780,0.17762336313393887,0.16857045145549157
+2026,native certified or established,winner,team_h28_s2_m2,780,0.192972996961066,0.16857045145549157
+2026,native certified or established,winner,team_h28_s8_m0.5,780,0.1698369158475391,0.16857045145549157
+2026,native certified or established,winner,team_h28_s8_m1,780,0.17162207384112782,0.16857045145549157
+2026,native certified or established,winner,team_h28_s8_m2,780,0.17660451241532987,0.16857045145549157
+2026,native certified or established,winner,team_h28_s24_m0.5,780,0.16902927497164108,0.16857045145549157
+2026,native certified or established,winner,team_h28_s24_m1,780,0.1695778697170723,0.16857045145549157
+2026,native certified or established,winner,team_h28_s24_m2,780,0.1709431752679096,0.16857045145549157
+2026,native certified or established,winner,team_h84_s2_m0.5,780,0.17186424427285715,0.16857045145549157
+2026,native certified or established,winner,team_h84_s2_m1,780,0.1770172810577618,0.16857045145549157
+2026,native certified or established,winner,team_h84_s2_m2,780,0.19080047409186024,0.16857045145549157
+2026,native certified or established,winner,team_h84_s8_m0.5,780,0.16994953619856118,0.16857045145549157
+2026,native certified or established,winner,team_h84_s8_m2,780,0.17730803151210014,0.16857045145549157
+2026,native certified or established,winner,team_h84_s24_m0.5,780,0.16909670882500738,0.16857045145549157
+2026,native certified or established,winner,team_h84_s24_m1,780,0.16974740700747243,0.16857045145549157
+2026,native certified or established,winner,team_h84_s24_m2,780,0.17141878622199674,0.16857045145549157
+2026,native observed,spread,team_h84_s8_m1,897,0.251157935588584,0.24815243417732344
+2026,native observed,spread,team_h0_s2_m0.5,897,0.2507204973589429,0.24815243417732344
+2026,native observed,spread,team_h0_s2_m1,897,0.2569280796654809,0.24815243417732344
+2026,native observed,spread,team_h0_s2_m2,897,0.27989457689277303,0.24815243417732344
+2026,native observed,spread,team_h0_s8_m0.5,897,0.24911662798349354,0.24815243417732344
+2026,native observed,spread,team_h0_s8_m1,897,0.2515872887460551,0.24815243417732344
+2026,native observed,spread,team_h0_s8_m2,897,0.2610480111403531,0.24815243417732344
+2026,native observed,spread,team_h0_s24_m0.5,897,0.24839121884382734,0.24815243417732344
+2026,native observed,spread,team_h0_s24_m1,897,0.24906689441079283,0.24815243417732344
+2026,native observed,spread,team_h0_s24_m2,897,0.25172891824610866,0.24815243417732344
+2026,native observed,spread,team_h28_s2_m0.5,897,0.25089680707382506,0.24815243417732344
+2026,native observed,spread,team_h28_s2_m1,897,0.25789034214908146,0.24815243417732344
+2026,native observed,spread,team_h28_s2_m2,897,0.2843850325886897,0.24815243417732344
+2026,native observed,spread,team_h28_s8_m0.5,897,0.24896867076252355,0.24815243417732344
+2026,native observed,spread,team_h28_s8_m1,897,0.2506651118860977,0.24815243417732344
+2026,native observed,spread,team_h28_s8_m2,897,0.2566986077483683,0.24815243417732344
+2026,native observed,spread,team_h28_s24_m0.5,897,0.24839445757621859,0.24815243417732344
+2026,native observed,spread,team_h28_s24_m1,897,0.24878859826839683,0.24815243417732344
+2026,native observed,spread,team_h28_s24_m2,897,0.2500332315326026,0.24815243417732344
+2026,native observed,spread,team_h84_s2_m0.5,897,0.25089148722229415,0.24815243417732344
+2026,native observed,spread,team_h84_s2_m1,897,0.25775410712642566,0.24815243417732344
+2026,native observed,spread,team_h84_s2_m2,897,0.28362685850510727,0.24815243417732344
+2026,native observed,spread,team_h84_s8_m0.5,897,0.2491023000824438,0.24815243417732344
+2026,native observed,spread,team_h84_s8_m2,897,0.2585865154039243,0.24815243417732344
+2026,native observed,spread,team_h84_s24_m0.5,897,0.2484508366026801,0.24815243417732344
+2026,native observed,spread,team_h84_s24_m1,897,0.24897611395054234,0.24815243417732344
+2026,native observed,spread,team_h84_s24_m2,897,0.25070729341378367,0.24815243417732344
+2026,native observed,spread,points_s8_clip14_center0_m1,897,0.24910256354250562,0.24815243417732344
+2026,native observed,spread,points_s2_clip0_center0_m0.5,897,0.2491444268692672,0.24815243417732344
+2026,native observed,spread,points_s2_clip0_center0_m1,897,0.2547799809087476,0.24815243417732344
+2026,native observed,spread,points_s2_clip0_center0_m2,897,0.27339627098878805,0.24815243417732344
+2026,native observed,spread,points_s2_clip0_center1_m0.5,897,0.2491444268692672,0.24815243417732344
+2026,native observed,spread,points_s2_clip0_center1_m1,897,0.2547799809087476,0.24815243417732344
+2026,native observed,spread,points_s2_clip0_center1_m2,897,0.273396270988788,0.24815243417732344
+2026,native observed,spread,points_s2_clip14_center0_m0.5,897,0.24914599428441717,0.24815243417732344
+2026,native observed,spread,points_s2_clip14_center0_m1,897,0.2535689594287058,0.24815243417732344
+2026,native observed,spread,points_s2_clip14_center0_m2,897,0.2692705554096555,0.24815243417732344
+2026,native observed,spread,points_s2_clip14_center1_m0.5,897,0.24914599428441717,0.24815243417732344
+2026,native observed,spread,points_s2_clip14_center1_m1,897,0.2535689594287058,0.24815243417732344
+2026,native observed,spread,points_s2_clip14_center1_m2,897,0.2692705554096555,0.24815243417732344
+2026,native observed,spread,points_s8_clip0_center0_m0.5,897,0.247967891515408,0.24815243417732344
+2026,native observed,spread,points_s8_clip0_center0_m1,897,0.24907994171871398,0.24815243417732344
+2026,native observed,spread,points_s8_clip0_center0_m2,897,0.25466591087931273,0.24815243417732344
+2026,native observed,spread,points_s8_clip0_center1_m0.5,897,0.247967891515408,0.24815243417732344
+2026,native observed,spread,points_s8_clip0_center1_m1,897,0.24907994171871398,0.24815243417732344
+2026,native observed,spread,points_s8_clip0_center1_m2,897,0.2546659108793128,0.24815243417732344
+2026,native observed,spread,points_s8_clip14_center0_m0.5,897,0.24815933234619067,0.24815243417732344
+2026,native observed,spread,points_s8_clip14_center0_m2,897,0.25353567419082673,0.24815243417732344
+2026,native observed,spread,points_s8_clip14_center1_m0.5,897,0.24815933234619067,0.24815243417732344
+2026,native observed,spread,points_s8_clip14_center1_m1,897,0.24910256354250562,0.24815243417732344
+2026,native observed,spread,points_s8_clip14_center1_m2,897,0.25353567419082673,0.24815243417732344
+2026,native observed,spread,points_s24_clip0_center0_m0.5,897,0.2479145200852906,0.24815243417732344
+2026,native observed,spread,points_s24_clip0_center0_m1,897,0.2479354090636251,0.24815243417732344
+2026,native observed,spread,points_s24_clip0_center0_m2,897,0.24873685147216487,0.24815243417732344
+2026,native observed,spread,points_s24_clip0_center1_m0.5,897,0.2479145200852906,0.24815243417732344
+2026,native observed,spread,points_s24_clip0_center1_m1,897,0.2479354090636251,0.24815243417732344
+2026,native observed,spread,points_s24_clip0_center1_m2,897,0.24873685147216487,0.24815243417732344
+2026,native observed,spread,points_s24_clip14_center0_m0.5,897,0.2480375897927402,0.24815243417732344
+2026,native observed,spread,points_s24_clip14_center0_m1,897,0.24811085591447846,0.24815243417732344
+2026,native observed,spread,points_s24_clip14_center0_m2,897,0.24881326651438826,0.24815243417732344
+2026,native observed,spread,points_s24_clip14_center1_m0.5,897,0.2480375897927402,0.24815243417732344
+2026,native observed,spread,points_s24_clip14_center1_m1,897,0.24811085591447846,0.24815243417732344
+2026,native observed,spread,points_s24_clip14_center1_m2,897,0.24881326651438826,0.24815243417732344
+2026,native observed,total,team_h84_s8_m1,892,0.25038702081686365,0.24967470889341445
+2026,native observed,total,team_h0_s2_m0.5,892,0.2523862685969402,0.24967470889341445
+2026,native observed,total,team_h0_s2_m1,892,0.25895356902137645,0.24967470889341445
+2026,native observed,total,team_h0_s2_m2,892,0.2824851433247928,0.24967470889341445
+2026,native observed,total,team_h0_s8_m0.5,892,0.2507627730173507,0.24967470889341445
+2026,native observed,total,team_h0_s8_m1,892,0.2534136726312225,0.24967470889341445
+2026,native observed,total,team_h0_s8_m2,892,0.2634039783287727,0.24967470889341445
+2026,native observed,total,team_h0_s24_m0.5,892,0.24997727904826464,0.24967470889341445
+2026,native observed,total,team_h0_s24_m1,892,0.25072448882181897,0.24967470889341445
+2026,native observed,total,team_h0_s24_m2,892,0.2535528272250402,0.24967470889341445
+2026,native observed,total,team_h28_s2_m0.5,892,0.25062241823550013,0.24967470889341445
+2026,native observed,total,team_h28_s2_m1,892,0.25631187254195453,0.24967470889341445
+2026,native observed,total,team_h28_s2_m2,892,0.28067334258254223,0.24967470889341445
+2026,native observed,total,team_h28_s8_m0.5,892,0.24936815859730235,0.24967470889341445
+2026,native observed,total,team_h28_s8_m1,892,0.25007387210426735,0.24967470889341445
+2026,native observed,total,team_h28_s8_m2,892,0.2545220905274289,0.24967470889341445
+2026,native observed,total,team_h28_s24_m0.5,892,0.2494037890356528,0.24967470889341445
+2026,native observed,total,team_h28_s24_m1,892,0.24931010365055362,0.24967470889341445
+2026,native observed,total,team_h28_s24_m2,892,0.24965443629834322,0.24967470889341445
+2026,native observed,total,team_h84_s2_m0.5,892,0.25066416478413056,0.24967470889341445
+2026,native observed,total,team_h84_s2_m1,892,0.2562592430892582,0.24967470889341445
+2026,native observed,total,team_h84_s2_m2,892,0.28030397060381307,0.24967470889341445
+2026,native observed,total,team_h84_s8_m0.5,892,0.24939213345840577,0.24967470889341445
+2026,native observed,total,team_h84_s8_m2,892,0.25620918391417924,0.24967470889341445
+2026,native observed,total,team_h84_s24_m0.5,892,0.24934808154538515,0.24967470889341445
+2026,native observed,total,team_h84_s24_m1,892,0.24928881251773694,0.24967470889341445
+2026,native observed,total,team_h84_s24_m2,892,0.2499723494235841,0.24967470889341445
+2026,native observed,total,points_s8_clip14_center0_m1,892,0.25377033498857116,0.24967470889341445
+2026,native observed,total,points_s2_clip0_center0_m0.5,892,0.25584195741621835,0.24967470889341445
+2026,native observed,total,points_s2_clip0_center0_m1,892,0.2673073791335381,0.24967470889341445
+2026,native observed,total,points_s2_clip0_center0_m2,892,0.29605939702227785,0.24967470889341445
+2026,native observed,total,points_s2_clip0_center1_m0.5,892,0.25581253504610063,0.24967470889341445
+2026,native observed,total,points_s2_clip0_center1_m1,892,0.2670714210643494,0.24967470889341445
+2026,native observed,total,points_s2_clip0_center1_m2,892,0.29514234809153456,0.24967470889341445
+2026,native observed,total,points_s2_clip14_center0_m0.5,892,0.25397805774748716,0.24967470889341445
+2026,native observed,total,points_s2_clip14_center0_m1,892,0.2621767418215005,0.24967470889341445
+2026,native observed,total,points_s2_clip14_center0_m2,892,0.28461126786889446,0.24967470889341445
+2026,native observed,total,points_s2_clip14_center1_m0.5,892,0.2539197169410144,0.24967470889341445
+2026,native observed,total,points_s2_clip14_center1_m1,892,0.2618334755560247,0.24967470889341445
+2026,native observed,total,points_s2_clip14_center1_m2,892,0.2835017573930958,0.24967470889341445
+2026,native observed,total,points_s8_clip0_center0_m0.5,892,0.2517936086652188,0.24967470889341445
+2026,native observed,total,points_s8_clip0_center0_m1,892,0.25558958976830953,0.24967470889341445
+2026,native observed,total,points_s8_clip0_center0_m2,892,0.2670429157140635,0.24967470889341445
+2026,native observed,total,points_s8_clip0_center1_m0.5,892,0.25181066823002407,0.24967470889341445
+2026,native observed,total,points_s8_clip0_center1_m1,892,0.25556441507704075,0.24967470889341445
+2026,native observed,total,points_s8_clip0_center1_m2,892,0.2667696371192751,0.24967470889341445
+2026,native observed,total,points_s8_clip14_center0_m0.5,892,0.2511553824111315,0.24967470889341445
+2026,native observed,total,points_s8_clip14_center0_m2,892,0.26185071266634674,0.24967470889341445
+2026,native observed,total,points_s8_clip14_center1_m0.5,892,0.2511693115142415,0.24967470889341445
+2026,native observed,total,points_s8_clip14_center1_m1,892,0.2537199933894944,0.24967470889341445
+2026,native observed,total,points_s8_clip14_center1_m2,892,0.2614877835402823,0.24967470889341445
+2026,native observed,total,points_s24_clip0_center0_m0.5,892,0.25035536384361984,0.24967470889341445
+2026,native observed,total,points_s24_clip0_center0_m1,892,0.25139319091300666,0.24967470889341445
+2026,native observed,total,points_s24_clip0_center0_m2,892,0.25447708290538806,0.24967470889341445
+2026,native observed,total,points_s24_clip0_center1_m0.5,892,0.2503731523274882,0.24967470889341445
+2026,native observed,total,points_s24_clip0_center1_m1,892,0.2514151489868355,0.24967470889341445
+2026,native observed,total,points_s24_clip0_center1_m2,892,0.2544668541155517,0.24967470889341445
+2026,native observed,total,points_s24_clip14_center0_m0.5,892,0.2501598888734906,0.24967470889341445
+2026,native observed,total,points_s24_clip14_center0_m1,892,0.2508799229999437,0.24967470889341445
+2026,native observed,total,points_s24_clip14_center0_m2,892,0.2529960005797824,0.24967470889341445
+2026,native observed,total,points_s24_clip14_center1_m0.5,892,0.25017971551532153,0.24967470889341445
+2026,native observed,total,points_s24_clip14_center1_m1,892,0.25090154450069924,0.24967470889341445
+2026,native observed,total,points_s24_clip14_center1_m2,892,0.25297004944470336,0.24967470889341445
+2026,provider observed,spread,team_h84_s8_m1,630,0.2531906412786615,0.2493623552346779
+2026,provider observed,spread,team_h0_s2_m0.5,630,0.25185156873011133,0.2493623552346779
+2026,provider observed,spread,team_h0_s2_m1,630,0.2576616410452856,0.2493623552346779
+2026,provider observed,spread,team_h0_s2_m2,630,0.2792443621348568,0.2493623552346779
+2026,provider observed,spread,team_h0_s8_m0.5,630,0.250452055038376,0.2493623552346779
+2026,provider observed,spread,team_h0_s8_m1,630,0.2530753326248615,0.2493623552346779
+2026,provider observed,spread,team_h0_s8_m2,630,0.2629226211461951,0.2493623552346779
+2026,provider observed,spread,team_h0_s24_m0.5,630,0.2496960538711013,0.2493623552346779
+2026,provider observed,spread,team_h0_s24_m1,630,0.2505020402583543,0.2493623552346779
+2026,provider observed,spread,team_h0_s24_m2,630,0.253530876285349,0.2493623552346779
+2026,provider observed,spread,team_h28_s2_m0.5,630,0.25274308790359085,0.2493623552346779
+2026,provider observed,spread,team_h28_s2_m1,630,0.2603060155800251,0.2493623552346779
+2026,provider observed,spread,team_h28_s2_m2,630,0.287702593160109,0.2493623552346779
+2026,provider observed,spread,team_h28_s8_m0.5,630,0.2504937188880805,0.2493623552346779
+2026,provider observed,spread,team_h28_s8_m1,630,0.25256650149138377,0.2493623552346779
+2026,provider observed,spread,team_h28_s8_m2,630,0.2595363235476925,0.2493623552346779
+2026,provider observed,spread,team_h28_s24_m0.5,630,0.24972818544076006,0.2493623552346779
+2026,provider observed,spread,team_h28_s24_m1,630,0.25026147803579857,0.2493623552346779
+2026,provider observed,spread,team_h28_s24_m2,630,0.25183045039274493,0.2493623552346779
+2026,provider observed,spread,team_h84_s2_m0.5,630,0.25272349809140576,0.2493623552346779
+2026,provider observed,spread,team_h84_s2_m1,630,0.26022321848163216,0.2493623552346779
+2026,provider observed,spread,team_h84_s2_m2,630,0.2873265903189748,0.2493623552346779
+2026,provider observed,spread,team_h84_s8_m0.5,630,0.25066857450586744,0.2493623552346779
+2026,provider observed,spread,team_h84_s8_m2,630,0.26188231732906314,0.2493623552346779
+2026,provider observed,spread,team_h84_s24_m0.5,630,0.24980684215064386,0.2493623552346779
+2026,provider observed,spread,team_h84_s24_m1,630,0.25050941169869995,0.2493623552346779
+2026,provider observed,spread,team_h84_s24_m2,630,0.25268879869108263,0.2493623552346779
+2026,provider observed,spread,points_s8_clip14_center0_m1,630,0.24996017951545468,0.2493623552346779
+2026,provider observed,spread,points_s2_clip0_center0_m0.5,630,0.24948999901927435,0.2493623552346779
+2026,provider observed,spread,points_s2_clip0_center0_m1,630,0.2550640305206357,0.2493623552346779
+2026,provider observed,spread,points_s2_clip0_center0_m2,630,0.27522895057274493,0.2493623552346779
+2026,provider observed,spread,points_s2_clip0_center1_m0.5,630,0.24948999901927438,0.2493623552346779
+2026,provider observed,spread,points_s2_clip0_center1_m1,630,0.2550640305206357,0.2493623552346779
+2026,provider observed,spread,points_s2_clip0_center1_m2,630,0.27522895057274493,0.2493623552346779
+2026,provider observed,spread,points_s2_clip14_center0_m0.5,630,0.2497508526310543,0.2493623552346779
+2026,provider observed,spread,points_s2_clip14_center0_m1,630,0.254169756811857,0.2493623552346779
+2026,provider observed,spread,points_s2_clip14_center0_m2,630,0.27120565952831066,0.2493623552346779
+2026,provider observed,spread,points_s2_clip14_center1_m0.5,630,0.2497508526310543,0.2493623552346779
+2026,provider observed,spread,points_s2_clip14_center1_m1,630,0.254169756811857,0.2493623552346779
+2026,provider observed,spread,points_s2_clip14_center1_m2,630,0.27120565952831066,0.2493623552346779
+2026,provider observed,spread,points_s8_clip0_center0_m0.5,630,0.24880945504748223,0.2493623552346779
+2026,provider observed,spread,points_s8_clip0_center0_m1,630,0.24976897813864715,0.2493623552346779
+2026,provider observed,spread,points_s8_clip0_center0_m2,630,0.2556281519428902,0.2493623552346779
+2026,provider observed,spread,points_s8_clip0_center1_m0.5,630,0.24880945504748223,0.2493623552346779
+2026,provider observed,spread,points_s8_clip0_center1_m1,630,0.24976897813864718,0.2493623552346779
+2026,provider observed,spread,points_s8_clip0_center1_m2,630,0.25562815194289024,0.2493623552346779
+2026,provider observed,spread,points_s8_clip14_center0_m0.5,630,0.24911151646731702,0.2493623552346779
+2026,provider observed,spread,points_s8_clip14_center0_m2,630,0.25465497304024015,0.2493623552346779
+2026,provider observed,spread,points_s8_clip14_center1_m0.5,630,0.24911151646731702,0.2493623552346779
+2026,provider observed,spread,points_s8_clip14_center1_m1,630,0.24996017951545468,0.2493623552346779
+2026,provider observed,spread,points_s8_clip14_center1_m2,630,0.25465497304024015,0.2493623552346779
+2026,provider observed,spread,points_s24_clip0_center0_m0.5,630,0.24898792423517577,0.2493623552346779
+2026,provider observed,spread,points_s24_clip0_center0_m1,630,0.24891592617092356,0.2493623552346779
+2026,provider observed,spread,points_s24_clip0_center0_m2,630,0.24965973533279337,0.2493623552346779
+2026,provider observed,spread,points_s24_clip0_center1_m0.5,630,0.24898792423517577,0.2493623552346779
+2026,provider observed,spread,points_s24_clip0_center1_m1,630,0.24891592617092356,0.2493623552346779
+2026,provider observed,spread,points_s24_clip0_center1_m2,630,0.24965973533279337,0.2493623552346779
+2026,provider observed,spread,points_s24_clip14_center0_m0.5,630,0.2491536005282164,0.2493623552346779
+2026,provider observed,spread,points_s24_clip14_center0_m1,630,0.2491661787050542,0.2493623552346779
+2026,provider observed,spread,points_s24_clip14_center0_m2,630,0.24984518308270492,0.2493623552346779
+2026,provider observed,spread,points_s24_clip14_center1_m0.5,630,0.2491536005282164,0.2493623552346779
+2026,provider observed,spread,points_s24_clip14_center1_m1,630,0.2491661787050542,0.2493623552346779
+2026,provider observed,spread,points_s24_clip14_center1_m2,630,0.24984518308270492,0.2493623552346779
+2026,provider observed,total,team_h84_s8_m1,765,0.24946452588296106,0.24939491158417132
+2026,provider observed,total,team_h0_s2_m0.5,765,0.25145462617353365,0.24939491158417132
+2026,provider observed,total,team_h0_s2_m1,765,0.2571139192602157,0.24939491158417132
+2026,provider observed,total,team_h0_s2_m2,765,0.2787863432723938,0.24939491158417132
+2026,provider observed,total,team_h0_s8_m0.5,765,0.25016513699788084,0.24939491158417132
+2026,provider observed,total,team_h0_s8_m1,765,0.2524983483655504,0.24939491158417132
+2026,provider observed,total,team_h0_s8_m2,765,0.2618537289627693,0.24939491158417132
+2026,provider observed,total,team_h0_s24_m0.5,765,0.2495456754611949,0.24939491158417132
+2026,provider observed,total,team_h0_s24_m1,765,0.25015912338747787,0.24939491158417132
+2026,provider observed,total,team_h0_s24_m2,765,0.2527740713878219,0.24939491158417132
+2026,provider observed,total,team_h28_s2_m0.5,765,0.24941287603636678,0.24939491158417132
+2026,provider observed,total,team_h28_s2_m1,765,0.2543032398513953,0.24939491158417132
+2026,provider observed,total,team_h28_s2_m2,765,0.2779704746462262,0.24939491158417132
+2026,provider observed,total,team_h28_s8_m0.5,765,0.2487039608169359,0.24939491158417132
+2026,provider observed,total,team_h28_s8_m1,765,0.24910005112046393,0.24939491158417132
+2026,provider observed,total,team_h28_s8_m2,765,0.25315335493981017,0.24939491158417132
+2026,provider observed,total,team_h28_s24_m0.5,765,0.24896275317998992,0.24939491158417132
+2026,provider observed,total,team_h28_s24_m1,765,0.24872386621931183,0.24939491158417132
+2026,provider observed,total,team_h28_s24_m2,765,0.2488259066284655,0.24939491158417132
+2026,provider observed,total,team_h84_s2_m0.5,765,0.24954144588879956,0.24939491158417132
+2026,provider observed,total,team_h84_s2_m1,765,0.25441926051739094,0.24939491158417132
+2026,provider observed,total,team_h84_s2_m2,765,0.2778318049620661,0.24939491158417132
+2026,provider observed,total,team_h84_s8_m0.5,765,0.24873663125347786,0.24939491158417132
+2026,provider observed,total,team_h84_s8_m2,765,0.25507884002245756,0.24939491158417132
+2026,provider observed,total,team_h84_s24_m0.5,765,0.2489002535540372,0.24939491158417132
+2026,provider observed,total,team_h84_s24_m1,765,0.24870165365127692,0.24939491158417132
+2026,provider observed,total,team_h84_s24_m2,765,0.24919262822787777,0.24939491158417132
+2026,provider observed,total,points_s8_clip14_center0_m1,765,0.2539625543538695,0.24939491158417132
+2026,provider observed,total,points_s2_clip0_center0_m0.5,765,0.2558697117601535,0.24939491158417132
+2026,provider observed,total,points_s2_clip0_center0_m1,765,0.2679168577256793,0.24939491158417132
+2026,provider observed,total,points_s2_clip0_center0_m2,765,0.29790041862426875,0.24939491158417132
+2026,provider observed,total,points_s2_clip0_center1_m0.5,765,0.2557345133174848,0.24939491158417132
+2026,provider observed,total,points_s2_clip0_center1_m1,765,0.26749500791910147,0.24939491158417132
+2026,provider observed,total,points_s2_clip0_center1_m2,765,0.2967328523514558,0.24939491158417132
+2026,provider observed,total,points_s2_clip14_center0_m0.5,765,0.2541127631180255,0.24939491158417132
+2026,provider observed,total,points_s2_clip14_center0_m1,765,0.2628970142300351,0.24939491158417132
+2026,provider observed,total,points_s2_clip14_center0_m2,765,0.2864649977408194,0.24939491158417132
+2026,provider observed,total,points_s2_clip14_center1_m0.5,765,0.25392450040510123,0.24939491158417132
+2026,provider observed,total,points_s2_clip14_center1_m1,765,0.26230713770586744,0.24939491158417132
+2026,provider observed,total,points_s2_clip14_center1_m2,765,0.28497822372311377,0.24939491158417132
+2026,provider observed,total,points_s8_clip0_center0_m0.5,765,0.2516547404591119,0.24939491158417132
+2026,provider observed,total,points_s8_clip0_center0_m1,765,0.2556915317645728,0.24939491158417132
+2026,provider observed,total,points_s8_clip0_center0_m2,765,0.2678237834109375,0.24939491158417132
+2026,provider observed,total,points_s8_clip0_center1_m0.5,765,0.2516262545171574,0.24939491158417132
+2026,provider observed,total,points_s8_clip0_center1_m1,765,0.25557330023918384,0.24939491158417132
+2026,provider observed,total,points_s8_clip0_center1_m2,765,0.26737373189109825,0.24939491158417132
+2026,provider observed,total,points_s8_clip14_center0_m0.5,765,0.2510783804287487,0.24939491158417132
+2026,provider observed,total,points_s8_clip14_center0_m2,765,0.2627010301373717,0.24939491158417132
+2026,provider observed,total,points_s8_clip14_center1_m0.5,765,0.25103813677087833,0.24939491158417132
+2026,provider observed,total,points_s8_clip14_center1_m1,765,0.25379938429177773,0.24939491158417132
+2026,provider observed,total,points_s8_clip14_center1_m2,765,0.26211071579247963,0.24939491158417132
+2026,provider observed,total,points_s24_clip0_center0_m0.5,765,0.2501339404807288,0.24939491158417132
+2026,provider observed,total,points_s24_clip0_center0_m1,765,0.25125309554101444,0.24939491158417132
+2026,provider observed,total,points_s24_clip0_center0_m2,765,0.25456054926600946,0.24939491158417132
+2026,provider observed,total,points_s24_clip0_center1_m0.5,765,0.2501358592219366,0.24939491158417132
+2026,provider observed,total,points_s24_clip0_center1_m1,765,0.25124168939015107,0.24939491158417132
+2026,provider observed,total,points_s24_clip0_center1_m2,765,0.25447832567401635,0.24939491158417132
+2026,provider observed,total,points_s24_clip14_center0_m0.5,765,0.24996679996390697,0.24939491158417132
+2026,provider observed,total,points_s24_clip14_center0_m1,765,0.25078938440275267,0.24939491158417132
+2026,provider observed,total,points_s24_clip14_center0_m2,765,0.25315180407482124,0.24939491158417132
+2026,provider observed,total,points_s24_clip14_center1_m0.5,765,0.24996793809241774,0.24939491158417132
+2026,provider observed,total,points_s24_clip14_center1_m1,765,0.25077163252762563,0.24939491158417132
+2026,provider observed,total,points_s24_clip14_center1_m2,765,0.2530400841505557,0.24939491158417132
+2026,provider observed,winner,team_h84_s8_m1,765,0.16812770124561638,0.1648172990370497
+2026,provider observed,winner,team_h0_s2_m0.5,765,0.1669050034962126,0.1648172990370497
+2026,provider observed,winner,team_h0_s2_m1,765,0.17091922421374056,0.1648172990370497
+2026,provider observed,winner,team_h0_s2_m2,765,0.18237556421667023,0.1648172990370497
+2026,provider observed,winner,team_h0_s8_m0.5,765,0.16602091580666647,0.1648172990370497
+2026,provider observed,winner,team_h0_s8_m1,765,0.1681442780060366,0.1648172990370497
+2026,provider observed,winner,team_h0_s8_m2,765,0.17451967878429012,0.1648172990370497
+2026,provider observed,winner,team_h0_s24_m0.5,765,0.16536214113115166,0.1648172990370497
+2026,provider observed,winner,team_h0_s24_m1,765,0.1661826280987849,0.1648172990370497
+2026,provider observed,winner,team_h0_s24_m2,765,0.16871199125320294,0.1648172990370497
+2026,provider observed,winner,team_h28_s2_m0.5,765,0.16834255806147663,0.1648172990370497
+2026,provider observed,winner,team_h28_s2_m1,765,0.17417783915985552,0.1648172990370497
+2026,provider observed,winner,team_h28_s2_m2,765,0.18985508571905144,0.1648172990370497
+2026,provider observed,winner,team_h28_s8_m0.5,765,0.16615225511988105,0.1648172990370497
+2026,provider observed,winner,team_h28_s8_m1,765,0.16801222914174962,0.1648172990370497
+2026,provider observed,winner,team_h28_s8_m2,765,0.17320544693708415,0.1648172990370497
+2026,provider observed,winner,team_h28_s24_m0.5,765,0.16530796207488793,0.1648172990370497
+2026,provider observed,winner,team_h28_s24_m1,765,0.1658909228434428,0.1648172990370497
+2026,provider observed,winner,team_h28_s24_m2,765,0.16732988925471592,0.1648172990370497
+2026,provider observed,winner,team_h84_s2_m0.5,765,0.1679799176852871,0.1648172990370497
+2026,provider observed,winner,team_h84_s2_m1,765,0.1731478403793455,0.1648172990370497
+2026,provider observed,winner,team_h84_s2_m2,765,0.18691194262841562,0.1648172990370497
+2026,provider observed,winner,team_h84_s8_m0.5,765,0.16616623777096237,0.1648172990370497
+2026,provider observed,winner,team_h84_s8_m2,765,0.17355326883379826,0.1648172990370497
+2026,provider observed,winner,team_h84_s24_m0.5,765,0.16533549723687233,0.1648172990370497
+2026,provider observed,winner,team_h84_s24_m1,765,0.16598191282452499,0.1648172990370497
+2026,provider observed,winner,team_h84_s24_m2,765,0.16765315130043673,0.1648172990370497

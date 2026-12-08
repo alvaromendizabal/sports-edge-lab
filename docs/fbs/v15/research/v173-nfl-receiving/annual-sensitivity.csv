@@ -1,0 +1,56 @@
+panel,market,past_weight,current_weight,past_panel,prior_correct,prior_graded,held_correct,held_graded,prior_kalshi,held_kalshi,weighted_accuracy,weighted_brier,accuracy_ties,policy
+latest available including cached native,spread,0.5,0.5,native observed,217,391,483,899,198,460,0.54612542,,5,conf_0600_kalshi__joint_margin_a57b871ec2a9
+latest available including cached native,spread,0.4,0.6,native observed,217,391,483,899,198,460,0.54435306,,5,conf_0600_kalshi__joint_margin_a57b871ec2a9
+latest available including cached native,spread,0.3,0.7,native observed,217,391,483,899,198,460,0.5425807,,5,conf_0600_kalshi__joint_margin_a57b871ec2a9
+latest available including cached native,spread,0.2,0.8,native observed,213,391,486,899,198,460,0.54143194,,1,conf_0525_frozen_stack__joint_margin_a57b871ec2a9
+latest available including cached native,spread,0.1,0.9,native observed,207,391,488,899,198,460,0.541484,,1,conf_0525_kalshi__joint_margin_a57b871ec2a9
+latest available including cached native,total,0.5,0.5,native observed,195,356,477,900,199,446,0.5388764,0.2479357,1,team_h28_s24_m1
+latest available including cached native,total,0.4,0.6,native observed,195,356,477,900,199,446,0.53710112,0.24821721,1,team_h28_s24_m1
+latest available including cached native,total,0.3,0.7,native observed,195,356,477,900,199,446,0.53532584,0.24849871,1,team_h28_s24_m1
+latest available including cached native,total,0.2,0.8,native observed,195,356,477,900,199,446,0.53355056,0.24878022,1,team_h28_s24_m1
+latest available including cached native,total,0.1,0.9,native observed,191,356,479,900,199,446,0.53265169,0.25614716,1,team_h84_s8_m2
+latest available including cached native,winner,0.5,0.5,native certified or established,377,505,675,874,371,677,0.75942293,,2,conf_0525_curve__v160_team8
+latest available including cached native,winner,0.4,0.6,native certified or established,374,505,679,874,371,677,0.76237035,,12,conf_0525_curve__earlier_season_ridge_market_classifier
+latest available including cached native,winner,0.3,0.7,native certified or established,374,505,679,874,371,677,0.76599973,,12,conf_0525_curve__earlier_season_ridge_market_classifier
+latest available including cached native,winner,0.2,0.8,native certified or established,374,505,679,874,371,677,0.76962911,,12,conf_0525_curve__earlier_season_ridge_market_classifier
+latest available including cached native,winner,0.1,0.9,native certified or established,371,505,680,874,371,677,0.77369418,,2,conf_0525_curve__v153_qual_mask_joint148_football_ridge_since_2020_mask_form
+native certified or established,spread,0.5,0.5,native certified or established,134,237,356,658,125,331,0.55321714,,1,conf_0515_curve__joint_margin_a57b871ec2a9
+native certified or established,spread,0.4,0.6,native certified or established,134,237,356,658,125,331,0.5507804,,1,conf_0515_curve__joint_margin_a57b871ec2a9
+native certified or established,spread,0.3,0.7,native certified or established,134,237,356,658,125,331,0.54834366,,1,conf_0515_curve__joint_margin_a57b871ec2a9
+native certified or established,spread,0.2,0.8,native certified or established,134,237,356,658,125,331,0.54590692,,1,conf_0515_curve__joint_margin_a57b871ec2a9
+native certified or established,spread,0.1,0.9,native certified or established,126,237,359,658,125,331,0.54419799,,1,conf_0525_kalshi__joint_margin_a57b871ec2a9
+native certified or established,total,0.5,0.5,native certified or established,126,215,310,606,120,300,0.54879883,0.25882458,1,points_s2_clip0_center1_m1
+native certified or established,total,0.4,0.6,native certified or established,124,215,314,606,120,300,0.54158876,0.26024032,1,points_s8_clip0_center0_m2
+native certified or established,total,0.3,0.7,native certified or established,124,215,314,606,120,300,0.53572953,0.26143141,1,points_s8_clip0_center0_m2
+native certified or established,total,0.2,0.8,native certified or established,117,215,320,606,120,300,0.53127945,,1,conf_0505_curve__earlier_season_ridge_side_classifier
+native certified or established,total,0.1,0.9,native certified or established,117,215,320,606,120,300,0.52966613,,1,conf_0505_curve__earlier_season_ridge_side_classifier
+native certified or established,winner,0.5,0.5,native certified or established,377,505,589,780,371,591,0.75083143,,2,conf_0525_curve__v160_team8
+native certified or established,winner,0.4,0.6,native certified or established,374,505,593,780,371,591,0.75239147,,12,conf_0525_curve__earlier_season_ridge_market_classifier
+native certified or established,winner,0.3,0.7,native certified or established,374,505,593,780,371,591,0.75435771,,12,conf_0525_curve__earlier_season_ridge_market_classifier
+native certified or established,winner,0.2,0.8,native certified or established,374,505,593,780,371,591,0.75632394,,12,conf_0525_curve__earlier_season_ridge_market_classifier
+native certified or established,winner,0.1,0.9,native certified or established,371,505,594,780,371,591,0.75884996,,2,conf_0525_curve__v153_qual_mask_joint148_football_ridge_since_2020_mask_form
+native observed,spread,0.5,0.5,native observed,217,391,481,897,198,458,0.54560955,,5,conf_0600_kalshi__joint_margin_a57b871ec2a9
+native observed,spread,0.4,0.6,native observed,217,391,481,897,198,458,0.54373402,,5,conf_0600_kalshi__joint_margin_a57b871ec2a9
+native observed,spread,0.3,0.7,native observed,213,391,485,897,198,458,0.54191094,,1,conf_0525_frozen_stack__joint_margin_a57b871ec2a9
+native observed,spread,0.2,0.8,native observed,213,391,485,897,198,458,0.54150436,,1,conf_0525_frozen_stack__joint_margin_a57b871ec2a9
+native observed,spread,0.1,0.9,native observed,213,391,485,897,198,458,0.54109778,,1,conf_0525_frozen_stack__joint_margin_a57b871ec2a9
+native observed,total,0.5,0.5,native observed,195,356,474,892,199,444,0.53957147,0.24791913,1,team_h28_s24_m1
+native observed,total,0.4,0.6,native observed,195,356,474,892,199,444,0.5379352,0.24819733,1,team_h28_s24_m1
+native observed,total,0.3,0.7,native observed,195,356,474,892,199,444,0.53629894,0.24847552,1,team_h28_s24_m1
+native observed,total,0.2,0.8,native observed,195,356,474,892,199,444,0.53466267,0.24875372,1,team_h28_s24_m1
+native observed,total,0.1,0.9,native observed,195,356,474,892,199,444,0.5330264,0.24903191,1,team_h28_s24_m1
+provider observed,spread,0.5,0.5,native observed,222,391,330,630,198,330,0.54579223,,1,conf_0600_kalshi__joint_margin_14f9034d5b83
+provider observed,spread,0.4,0.6,native observed,222,391,330,630,198,330,0.54139569,,1,conf_0600_kalshi__joint_margin_14f9034d5b83
+provider observed,spread,0.3,0.7,native observed,222,391,330,630,198,330,0.53699915,,1,conf_0600_kalshi__joint_margin_14f9034d5b83
+provider observed,spread,0.2,0.8,native observed,206,391,340,630,198,330,0.53711688,0.24929751,2,points_s2_clip0_center0_m0.5
+provider observed,spread,0.1,0.9,native observed,206,391,340,630,198,330,0.53839971,0.24939375,2,points_s2_clip0_center0_m0.5
+provider observed,total,0.5,0.5,native observed,208,356,388,765,199,383,0.5457296,,1,conf_0525_frozen_stack__ridge2016_global
+provider observed,total,0.4,0.6,native observed,195,356,411,765,199,383,0.54145406,0.24784559,1,team_h28_s24_m1
+provider observed,total,0.3,0.7,native observed,191,356,415,765,199,383,0.54069362,0.25549327,1,team_h84_s8_m2
+provider observed,total,0.2,0.8,native observed,191,356,415,765,199,383,0.5412903,0.25535513,1,team_h84_s8_m2
+provider observed,total,0.1,0.9,native observed,191,356,415,765,199,383,0.54188698,0.25521698,1,team_h84_s8_m2
+provider observed,winner,0.5,0.5,native certified or established,378,505,583,765,371,578,0.75530318,,1,conf_0600_frozen_stack__v153_qual_mask_joint148_football_ridge_since_2016_mask_graph
+provider observed,winner,0.4,0.6,native certified or established,378,505,583,765,371,578,0.75666084,,1,conf_0600_frozen_stack__v153_qual_mask_joint148_football_ridge_since_2016_mask_graph
+provider observed,winner,0.3,0.7,native certified or established,378,505,583,765,371,578,0.75801851,,1,conf_0600_frozen_stack__v153_qual_mask_joint148_football_ridge_since_2016_mask_graph
+provider observed,winner,0.2,0.8,native certified or established,378,505,583,765,371,578,0.75937617,,1,conf_0600_frozen_stack__v153_qual_mask_joint148_football_ridge_since_2016_mask_graph
+provider observed,winner,0.1,0.9,native certified or established,378,505,583,765,371,578,0.76073384,,1,conf_0600_frozen_stack__v153_qual_mask_joint148_football_ridge_since_2016_mask_graph
