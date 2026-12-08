@@ -1,0 +1,342 @@
+# Week 10 · Regular season
+
+[All weeks](README.md) · [Previous week](week-09.md) · [Next week](week-11.md)
+
+2026-11-03 through 2026-11-07 Pacific · 63 fixtures · 63 finals · NCAA schedule.
+
+| Market, same saved model | Latest at or before T−15 | Matched Kalshi | Exact T−15 | Matched Kalshi |
+|---|---:|---:|---:|---:|
+| Winner · Preseason winner stack | 45/63 | 44/63 | 42/59 | 41/59 |
+| Spread · Confidence-gated joint margin | 21/63 | 30/63 | 13/38 | 17/38 |
+| Total · Team scoring residual | 34/63 | 34/63 | 23/43 | 23/43 |
+
+## All games
+
+| Game and kickoff | Final score or status | Projected scores and winner | Winner pick | Signed spread pick | Total pick |
+|---|---|---|---|---|---|
+| Ohio vs. Akron · Nov 3, 16:00:00 PT | 28–20 (away–home) | Ohio 33.3 · Akron 18.0 · Ohio 85.7% | Ohio · correct | Ohio -11.5 · wrong | Over 52.5 · wrong |
+| Buffalo vs. Miami (OH) · Nov 3, 17:00:00 PT | 34–31 (away–home) | Buffalo 20.5 · Miami (OH) 29.2 · Miami (OH) 71.7% | Miami (OH) · wrong | Miami (OH) -6.5 · wrong | Over 44.5 · correct |
+| Ball State vs. Massachusetts · Nov 4, 16:00:00 PT | 30–31 (away–home) | Ball State 23.7 · Massachusetts 29.5 · Massachusetts 58.4% | Massachusetts · correct | Massachusetts -2.5 · wrong | Over 48.5 · correct |
+| Toledo vs. Sacramento State · Nov 4, 16:00:00 PT | 20–17 (away–home) | Toledo 40.2 · Sacramento State 13.5 · Toledo 96.0% | Toledo · correct | Toledo -24.5 · wrong | Over 52.5 · wrong |
+| Central Michigan vs. Eastern Michigan · Nov 4, 16:30:00 PT | 35–7 (away–home) | Central Michigan 23.3 · Eastern Michigan 21.8 · Central Michigan 52.2% | Central Michigan · correct | Eastern Michigan +2.5 · wrong | Under 44.5 · correct |
+| UTSA vs. Florida Atlantic · Nov 5, 16:30:00 PT | 29–60 (away–home) | UTSA 37.0 · Florida Atlantic 30.3 · UTSA 72.7% | UTSA · wrong | Florida Atlantic +7.5 · correct | Over 72.5 · correct |
+| James Madison vs. Southern Miss · Nov 5, 17:00:00 PT | 54–23 (away–home) | James Madison 41.5 · Southern Miss 17.9 · James Madison 92.9% | James Madison · correct | Southern Miss +13.5 · wrong | Over 57.5 · correct |
+| Virginia Tech vs. SMU · Nov 6, 16:00:00 PT | 28–51 (away–home) | Virginia Tech 22.6 · SMU 32.8 · SMU 71.7% | SMU · correct | SMU -5.5 · correct | Under 56.5 · wrong |
+| South Florida vs. East Carolina · Nov 6, 16:30:00 PT | 17–20 (away–home) | South Florida 24.7 · East Carolina 25.0 · South Florida 51.9% | East Carolina · correct | East Carolina -1.5 · correct | Under 40.5 · correct |
+| Nebraska vs. Illinois · Nov 6, 17:00:00 PT | 13–24 (away–home) | Nebraska 27.2 · Illinois 25.3 · Nebraska 60.2% | Nebraska · wrong | Illinois +4.5 · correct | Under 52.5 · correct |
+| New Mexico vs. Nevada · Nov 6, 18:00:00 PT | 31–3 (away–home) | New Mexico 30.6 · Nevada 20.9 · New Mexico 74.5% | New Mexico · correct | Nevada +9.5 · wrong | Under 38.5 · correct |
+| TCU vs. Arizona · Nov 6, 19:15:00 PT | 28–29 (away–home) | TCU 18.0 · Arizona 28.6 · Arizona 74.8% | Arizona · correct | Arizona -5.5 · wrong | Under 46.5 · wrong |
+| Texas vs. Missouri · Nov 7, 09:00:00 PT | 34–20 (away–home) | Texas 23.9 · Missouri 23.6 · Missouri 51.6% | Texas · correct | Missouri +2.5 · wrong | Under 43.5 · wrong |
+| BYU vs. Utah · Nov 7, 09:00:00 PT | 20–28 (away–home) | BYU 21.2 · Utah 29.6 · Utah 69.9% | Utah · correct | Utah -4.5 · correct | Over 50.5 · wrong |
+| Iowa State vs. Baylor · Nov 7, 09:00:00 PT | 31–42 (away–home) | Iowa State 22.2 · Baylor 27.6 · Baylor 65.8% | Baylor · correct | Baylor -9.5 · correct | Under 50.5 · wrong |
+| Clemson vs. Syracuse · Nov 7, 09:00:00 PT | 18–13 (away–home) | Clemson 24.9 · Syracuse 25.3 · Clemson 52.2% | Syracuse · wrong | Syracuse +1.5 · wrong | Over 50.5 · wrong |
+| Florida State vs. Boston College · Nov 7, 09:00:00 PT | 31–24 (away–home) | Florida State 28.1 · Boston College 23.8 · Florida State 60.9% | Florida State · correct | Boston College +5.5 · wrong | Under 53.5 · wrong |
+| North Carolina vs. UConn · Nov 7, 09:00:00 PT | 38–21 (away–home) | North Carolina 25.2 · UConn 29.0 · UConn 55.9% | North Carolina · correct | UConn +7.5 · wrong | Over 55.5 · correct |
+| UCLA vs. Minnesota · Nov 7, 09:00:00 PT | 34–20 (away–home) | UCLA 24.6 · Minnesota 21.7 · UCLA 55.9% | UCLA · correct | Minnesota +3.5 · wrong | Under 38.5 · wrong |
+| Tulsa vs. Tulane · Nov 7, 09:00:00 PT | 60–10 (away–home) | Tulsa 20.7 · Tulane 28.0 · Tulane 70.5% | Tulsa · correct | Tulsa -2.5 · correct | Over 50.5 · correct |
+| Duke vs. NC State · Nov 7, 09:30:00 PT | 41–3 (away–home) | Duke 28.3 · NC State 27.0 · Duke 58.1% | Duke · correct | NC State +4.5 · wrong | Under 53.5 · correct |
+| Maryland vs. Purdue · Nov 7, 09:30:00 PT | 34–29 (away–home) | Maryland 28.3 · Purdue 31.5 · Purdue 52.8% | Purdue · wrong | Purdue -5.5 · wrong | Over 56.5 · correct |
+| Arkansas vs. Auburn · Nov 7, 09:45:00 PT | 23–26 (away–home) | Arkansas 20.1 · Auburn 29.1 · Auburn 71.4% | Auburn · correct | Auburn -10.5 · wrong | Under 53.5 · correct |
+| Oklahoma State vs. Kansas State · Nov 7, 10:00:00 PT | 66–28 (away–home) | Oklahoma State 25.7 · Kansas State 32.2 · Kansas State 60.6% | Oklahoma State · correct | Oklahoma State -6.5 · correct | Over 63.5 · correct |
+| Old Dominion vs. Coastal Carolina · Nov 7, 10:00:00 PT | 21–8 (away–home) | Old Dominion 23.2 · Coastal Carolina 23.6 · Coastal Carolina 53.1% | Coastal Carolina · wrong | Coastal Carolina -6.5 · wrong | Under 43.5 · correct |
+| Georgia State vs. App State · Nov 7, 11:30:00 PT | 39–23 (away–home) | Georgia State 27.2 · App State 32.0 · App State 58.7% | App State · wrong | App State -6.5 · wrong | Over 52.5 · correct |
+| Texas A&amp;M vs. South Carolina · Nov 7, 12:00:00 PT | 9–17 (away–home) | Texas A&amp;M 25.5 · South Carolina 25.4 · Texas A&amp;M 57.8% | South Carolina · correct | South Carolina -6.5 · correct | Over 52.5 · wrong |
+| UL Monroe vs. Arkansas State · Nov 7, 12:00:00 PT | 19–17 (away–home) | UL Monroe 18.5 · Arkansas State 35.0 · Arkansas State 85.4% | Arkansas State · wrong | Arkansas State -14.5 · wrong | Over 53.5 · wrong |
+| Delaware vs. Kennesaw State · Nov 7, 12:00:00 PT | 40–42 (away–home) | Delaware 23.9 · Kennesaw State 29.3 · Kennesaw State 59.9% | Kennesaw State · correct | Kennesaw State +1.5 · correct | Under 55.5 · wrong |
+| Alabama vs. LSU · Nov 7, 12:30:00 PT | 31–13 (away–home) | Alabama 25.4 · LSU 29.1 · LSU 55.3% | LSU · wrong | LSU -5.5 · wrong | Over 53.5 · wrong |
+| Cincinnati vs. Houston · Nov 7, 12:30:00 PT | 24–31 (away–home) | Cincinnati 21.5 · Houston 34.2 · Houston 80.1% | Houston · correct | Houston -9.5 · wrong | Over 60.5 · wrong |
+| Merrimack vs. Wake Forest · Nov 7, 12:30:00 PT | 0–77 (away–home) | Merrimack 1.0 · Wake Forest 52.7 · Wake Forest 99.7% | Wake Forest · correct | Wake Forest -45.5 · correct | Under 55.5 · wrong |
+| Oregon vs. Ohio State · Nov 7, 12:30:00 PT | 41–28 (away–home) | Oregon 18.5 · Ohio State 31.8 · Ohio State 80.4% | Ohio State · wrong | Ohio State -7.5 · wrong | Over 44.5 · correct |
+| Penn State vs. Washington · Nov 7, 12:30:00 PT | 28–25 (away–home) | Penn State 25.9 · Washington 23.8 · Penn State 57.1% | Penn State · correct | Washington -2.5 · wrong | Under 46.5 · wrong |
+| Charlotte vs. UAB · Nov 7, 12:30:00 PT | 12–23 (away–home) | Charlotte 19.0 · UAB 33.4 · UAB 84.2% | UAB · correct | UAB -7.5 · correct | Under 46.5 · correct |
+| Temple vs. Navy · Nov 7, 12:30:00 PT | 35–42 (away–home) | Temple 20.0 · Navy 34.2 · Navy 87.0% | Navy · correct | Navy -7.5 · wrong | Under 55.5 · wrong |
+| Marshall vs. Georgia Southern · Nov 7, 12:30:00 PT | 13–49 (away–home) | Marshall 21.1 · Georgia Southern 30.5 · Georgia Southern 69.9% | Georgia Southern · correct | Marshall +7.5 · wrong | Under 54.5 · wrong |
+| Western Kentucky vs. Middle Tennessee · Nov 7, 12:30:00 PT | 42–51 (away–home) | Western Kentucky 27.2 · Middle Tennessee 24.0 · Western Kentucky 64.0% | Western Kentucky · wrong | Western Kentucky -2.5 · wrong | Over 52.5 · correct |
+| UCF vs. Kansas · Nov 7, 12:45:00 PT | 33–32 (away–home) | UCF 26.2 · Kansas 29.2 · Kansas 53.1% | Kansas · wrong | Kansas -5.5 · wrong | Over 48.5 · correct |
+| Rice vs. North Texas · Nov 7, 13:00:00 PT | 23–52 (away–home) | Rice 20.2 · North Texas 44.9 · North Texas 95.7% | North Texas · correct | North Texas -14.5 · correct | Over 65.5 · correct |
+| Northern Illinois vs. San José State · Nov 7, 13:00:00 PT | 19–30 (away–home) | Northern Illinois 18.2 · San José State 29.9 · San José State 78.9% | San José State · correct | San José State -3.5 · correct | Under 52.5 · correct |
+| Missouri State vs. Florida International · Nov 7, 13:00:00 PT | 20–23 (away–home) | Missouri State 19.0 · Florida International 32.1 · Florida International 79.8% | Florida International · correct | Missouri State +7.5 · correct | Under 49.5 · correct |
+| Louisiana Tech vs. Troy · Nov 7, 13:00:00 PT | 41–17 (away–home) | Louisiana Tech 27.0 · Troy 21.6 · Louisiana Tech 57.1% | Louisiana Tech · correct | Louisiana Tech -6.5 · correct | Under 48.5 · wrong |
+| Vanderbilt vs. Mississippi State · Nov 7, 13:15:00 PT | 25–23 (away–home) | Vanderbilt 25.5 · Mississippi State 30.8 · Mississippi State 59.3% | Mississippi State · wrong | Mississippi State -2.5 · wrong | Over 48.5 · wrong |
+| Rutgers vs. Wisconsin · Nov 7, 13:15:00 PT | 10–31 (away–home) | Rutgers 17.9 · Wisconsin 31.6 · Wisconsin 81.4% | Wisconsin · correct | Rutgers +20.5 · wrong | Over 45.5 · wrong |
+| South Alabama vs. Louisiana · Nov 7, 14:00:00 PT | 26–28 (away–home) | South Alabama 26.3 · Louisiana 32.8 · Louisiana 61.5% | Louisiana · correct | South Alabama +7.5 · correct | Over 56.5 · wrong |
+| Boise State vs. Colorado State · Nov 7, 15:00:00 PT | 64–38 (away–home) | Boise State 42.7 · Colorado State 24.3 · Boise State 87.3% | Boise State · correct | Boise State -14.5 · correct | Over 69.5 · correct |
+| Kentucky vs. Tennessee · Nov 7, 15:15:00 PT | 6–34 (away–home) | Kentucky 20.2 · Tennessee 32.1 · Tennessee 73.3% | Tennessee · correct | Tennessee -6.5 · correct | Under 48.5 · correct |
+| Sam Houston vs. Jacksonville State · Nov 7, 16:00:00 PT | 14–47 (away–home) | Sam Houston 18.5 · Jacksonville State 32.9 · Jacksonville State 82.9% | Jacksonville State · correct | Sam Houston +17.5 · wrong | Under 48.5 · wrong |
+| Georgia vs. Ole Miss · Nov 7, 16:30:00 PT | 42–7 (away–home) | Georgia 28.7 · Ole Miss 29.6 · Georgia 50.9% | Georgia · correct | Ole Miss +3.5 · wrong | Over 56.5 · wrong |
+| Colorado vs. Arizona State · Nov 7, 16:30:00 PT | 10–20 (away–home) | Colorado 22.3 · Arizona State 32.2 · Arizona State 71.4% | Arizona State · correct | Colorado +3.5 · wrong | Over 47.5 · wrong |
+| Louisville vs. Georgia Tech · Nov 7, 16:30:00 PT | 44–17 (away–home) | Louisville 34.2 · Georgia Tech 25.4 · Louisville 74.8% | Louisville · correct | Georgia Tech +14.5 · wrong | Over 61.5 · wrong |
+| Miami vs. Notre Dame · Nov 7, 16:30:00 PT | 24–31 (away–home) | Miami 27.1 · Notre Dame 32.5 · Notre Dame 59.9% | Notre Dame · correct | Notre Dame -7.5 · wrong | Over 54.5 · correct |
+| Michigan State vs. Michigan · Nov 7, 16:30:00 PT | 15–6 (away–home) | Michigan State 15.1 · Michigan 27.8 · Michigan 82.6% | Michigan · wrong | Michigan -14.5 · wrong | Under 39.5 · correct |
+| Iowa vs. Northwestern · Nov 7, 16:30:00 PT | 24–10 (away–home) | Iowa 22.4 · Northwestern 22.8 · Northwestern 55.3% | Iowa · correct | Iowa -2.5 · correct | Under 42.5 · correct |
+| Air Force vs. Army · Nov 7, 16:30:00 PT | 24–21 (away–home) | Air Force 20.7 · Army 32.0 · Army 73.3% | Army · wrong | Army -3.5 · wrong | Over 43.5 · correct |
+| Oklahoma vs. Florida · Nov 7, 16:45:00 PT | 23–7 (away–home) | Oklahoma 23.0 · Florida 27.1 · Florida 61.2% | Florida · wrong | Florida -4.5 · wrong | Under 46.5 · correct |
+| Liberty vs. New Mexico State · Nov 7, 17:00:00 PT | 30–14 (away–home) | Liberty 29.4 · New Mexico State 20.9 · Liberty 68.9% | Liberty · correct | New Mexico State +14.5 · wrong | Under 46.5 · correct |
+| West Virginia vs. Texas Tech · Nov 7, 18:30:00 PT | 48–53 (away–home) | West Virginia 21.0 · Texas Tech 41.1 · Texas Tech 93.5% | Texas Tech · correct | Texas Tech -15.5 · wrong | Over 69.5 · correct |
+| Fresno State vs. Utah State · Nov 7, 18:30:00 PT | 10–17 (away–home) | Fresno State 24.4 · Utah State 21.1 · Fresno State 56.2% | Utah State · correct | Utah State -1.5 · correct | Under 45.5 · correct |
+| Hawai&#x27;i vs. UTEP · Nov 7, 18:30:00 PT | 17–14 (away–home) | Hawai&#x27;i 31.3 · UTEP 19.2 · Hawai&#x27;i 79.2% | Hawai&#x27;i · correct | Hawai&#x27;i -6.5 · wrong | Under 48.5 · correct |
+| Texas State vs. Oregon State · Nov 7, 19:30:00 PT | 42–21 (away–home) | Texas State 27.2 · Oregon State 36.1 · Oregon State 64.3% | Oregon State · wrong | Oregon State -5.5 · wrong | Over 70.5 · wrong |
+| Wyoming vs. UNLV · Nov 7, 19:30:00 PT | 41–35 (away–home) | Wyoming 16.8 · UNLV 28.1 · UNLV 78.9% | UNLV · wrong | UNLV -2.5 · wrong | Under 52.5 · wrong |
+
+<details><summary>Forecast clocks, market quote and issue times, model IDs and exact-pair proof for each game</summary>
+
+| Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
+|---|---|---|---|---|---|
+| Ohio vs. Akron | Score forecast | V148 football ridge, local score distribution | Input Nov 3, 15:00:00 PT | — | archived pregame-input replay |
+| Ohio vs. Akron | Winner | Preseason winner stack | Nov 3, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Ohio vs. Akron | Spread | Confidence-gated joint margin | Nov 3, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Ohio vs. Akron | Total | Team scoring residual | Nov 3, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Buffalo vs. Miami (OH) | Score forecast | V148 football ridge, local score distribution | Input Nov 3, 16:00:00 PT | — | archived pregame-input replay |
+| Buffalo vs. Miami (OH) | Winner | Preseason winner stack | Nov 3, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Buffalo vs. Miami (OH) | Spread | Confidence-gated joint margin | Nov 3, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Buffalo vs. Miami (OH) | Total | Team scoring residual | Nov 3, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Ball State vs. Massachusetts | Score forecast | V148 football ridge, local score distribution | Input Nov 4, 15:00:00 PT | — | archived pregame-input replay |
+| Ball State vs. Massachusetts | Winner | Preseason winner stack | Nov 4, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Ball State vs. Massachusetts | Spread | Confidence-gated joint margin | Nov 4, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Ball State vs. Massachusetts | Total | Team scoring residual | Nov 4, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Toledo vs. Sacramento State | Score forecast | V148 football ridge, local score distribution | Input Nov 4, 15:00:00 PT | — | archived pregame-input replay |
+| Toledo vs. Sacramento State | Winner | Preseason winner stack | Nov 4, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Toledo vs. Sacramento State | Spread | Confidence-gated joint margin | Nov 4, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Toledo vs. Sacramento State | Total | Team scoring residual | Nov 4, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Central Michigan vs. Eastern Michigan | Score forecast | V148 football ridge, local score distribution | Input Nov 4, 15:30:00 PT | — | archived pregame-input replay |
+| Central Michigan vs. Eastern Michigan | Winner | Preseason winner stack | Nov 4, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Central Michigan vs. Eastern Michigan | Spread | Confidence-gated joint margin | Nov 4, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Central Michigan vs. Eastern Michigan | Total | Team scoring residual | Nov 4, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| UTSA vs. Florida Atlantic | Score forecast | V148 football ridge, local score distribution | Input Nov 5, 15:30:00 PT | — | archived pregame-input replay |
+| UTSA vs. Florida Atlantic | Winner | Preseason winner stack | Nov 5, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| UTSA vs. Florida Atlantic | Spread | Confidence-gated joint margin | Nov 5, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| UTSA vs. Florida Atlantic | Total | Team scoring residual | Nov 5, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| James Madison vs. Southern Miss | Score forecast | V148 football ridge, local score distribution | Input Nov 5, 16:00:00 PT | — | archived pregame-input replay |
+| James Madison vs. Southern Miss | Winner | Preseason winner stack | Nov 5, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| James Madison vs. Southern Miss | Spread | Confidence-gated joint margin | Nov 5, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| James Madison vs. Southern Miss | Total | Team scoring residual | Nov 5, 16:45:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Virginia Tech vs. SMU | Score forecast | V148 football ridge, local score distribution | Input Nov 6, 15:00:00 PT | — | archived pregame-input replay |
+| Virginia Tech vs. SMU | Winner | Preseason winner stack | Nov 6, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Virginia Tech vs. SMU | Spread | Confidence-gated joint margin | Nov 6, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Virginia Tech vs. SMU | Total | Team scoring residual | Nov 6, 15:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| South Florida vs. East Carolina | Score forecast | V148 football ridge, local score distribution | Input Nov 6, 15:30:00 PT | — | archived pregame-input replay |
+| South Florida vs. East Carolina | Winner | Preseason winner stack | Nov 6, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| South Florida vs. East Carolina | Spread | Confidence-gated joint margin | Nov 6, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| South Florida vs. East Carolina | Total | Team scoring residual | Nov 6, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Nebraska vs. Illinois | Score forecast | V148 football ridge, local score distribution | Input Nov 6, 16:00:00 PT | — | archived pregame-input replay |
+| Nebraska vs. Illinois | Winner | Preseason winner stack | Nov 6, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Nebraska vs. Illinois | Spread | Confidence-gated joint margin | Nov 6, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Nebraska vs. Illinois | Total | Team scoring residual | Nov 6, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| New Mexico vs. Nevada | Score forecast | V148 football ridge, local score distribution | Input Nov 6, 17:00:00 PT | — | archived pregame-input replay |
+| New Mexico vs. Nevada | Winner | Preseason winner stack | Nov 6, 17:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| New Mexico vs. Nevada | Spread | Confidence-gated joint margin | Nov 6, 17:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| New Mexico vs. Nevada | Total | Team scoring residual | Nov 6, 17:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| TCU vs. Arizona | Score forecast | V148 football ridge, local score distribution | Input Nov 6, 18:15:00 PT | — | archived pregame-input replay |
+| TCU vs. Arizona | Winner | Preseason winner stack | Nov 6, 19:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| TCU vs. Arizona | Spread | Confidence-gated joint margin | Nov 6, 19:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| TCU vs. Arizona | Total | Team scoring residual | Nov 6, 19:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Texas vs. Missouri | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:00:00 PT | — | archived pregame-input replay |
+| Texas vs. Missouri | Winner | Preseason winner stack | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Texas vs. Missouri | Spread | Confidence-gated joint margin | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Texas vs. Missouri | Total | Team scoring residual | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| BYU vs. Utah | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:00:00 PT | — | archived pregame-input replay |
+| BYU vs. Utah | Winner | Preseason winner stack | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| BYU vs. Utah | Spread | Confidence-gated joint margin | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| BYU vs. Utah | Total | Team scoring residual | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Iowa State vs. Baylor | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:00:00 PT | — | archived pregame-input replay |
+| Iowa State vs. Baylor | Winner | Preseason winner stack | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Iowa State vs. Baylor | Spread | Confidence-gated joint margin | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Iowa State vs. Baylor | Total | Team scoring residual | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Clemson vs. Syracuse | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:00:00 PT | — | archived pregame-input replay |
+| Clemson vs. Syracuse | Winner | Preseason winner stack | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Clemson vs. Syracuse | Spread | Confidence-gated joint margin | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Clemson vs. Syracuse | Total | Team scoring residual | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Florida State vs. Boston College | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:00:00 PT | — | archived pregame-input replay |
+| Florida State vs. Boston College | Winner | Preseason winner stack | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Florida State vs. Boston College | Spread | Confidence-gated joint margin | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Florida State vs. Boston College | Total | Team scoring residual | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| North Carolina vs. UConn | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:00:00 PT | — | archived pregame-input replay |
+| North Carolina vs. UConn | Winner | Preseason winner stack | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| North Carolina vs. UConn | Spread | Confidence-gated joint margin | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| North Carolina vs. UConn | Total | Team scoring residual | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| UCLA vs. Minnesota | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:00:00 PT | — | archived pregame-input replay |
+| UCLA vs. Minnesota | Winner | Preseason winner stack | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| UCLA vs. Minnesota | Spread | Confidence-gated joint margin | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| UCLA vs. Minnesota | Total | Team scoring residual | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Tulsa vs. Tulane | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:00:00 PT | — | archived pregame-input replay |
+| Tulsa vs. Tulane | Winner | Preseason winner stack | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Tulsa vs. Tulane | Spread | Confidence-gated joint margin | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Tulsa vs. Tulane | Total | Team scoring residual | Nov 7, 08:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Duke vs. NC State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:30:00 PT | — | archived pregame-input replay |
+| Duke vs. NC State | Winner | Preseason winner stack | Nov 7, 09:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Duke vs. NC State | Spread | Confidence-gated joint margin | Nov 7, 09:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Duke vs. NC State | Total | Team scoring residual | Nov 7, 09:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Maryland vs. Purdue | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:30:00 PT | — | archived pregame-input replay |
+| Maryland vs. Purdue | Winner | Preseason winner stack | Nov 7, 09:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Maryland vs. Purdue | Spread | Confidence-gated joint margin | Nov 7, 09:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Maryland vs. Purdue | Total | Team scoring residual | Nov 7, 09:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Arkansas vs. Auburn | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 08:45:00 PT | — | archived pregame-input replay |
+| Arkansas vs. Auburn | Winner | Preseason winner stack | Nov 7, 09:30:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Arkansas vs. Auburn | Spread | Confidence-gated joint margin | Nov 7, 09:30:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Arkansas vs. Auburn | Total | Team scoring residual | Nov 7, 09:30:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Oklahoma State vs. Kansas State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 09:00:00 PT | — | archived pregame-input replay |
+| Oklahoma State vs. Kansas State | Winner | Preseason winner stack | Nov 7, 09:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Oklahoma State vs. Kansas State | Spread | Confidence-gated joint margin | Nov 7, 09:45:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Oklahoma State vs. Kansas State | Total | Team scoring residual | Nov 7, 09:45:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Old Dominion vs. Coastal Carolina | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 09:00:00 PT | — | archived pregame-input replay |
+| Old Dominion vs. Coastal Carolina | Winner | Preseason winner stack | Nov 7, 09:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Old Dominion vs. Coastal Carolina | Spread | Confidence-gated joint margin | Nov 7, 09:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Old Dominion vs. Coastal Carolina | Total | Team scoring residual | Nov 7, 09:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Georgia State vs. App State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 10:30:00 PT | — | archived pregame-input replay |
+| Georgia State vs. App State | Winner | Preseason winner stack | Nov 7, 11:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Georgia State vs. App State | Spread | Confidence-gated joint margin | Nov 7, 11:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Georgia State vs. App State | Total | Team scoring residual | Nov 7, 11:14:00 PT | Retrospective replay | Market-wide exact proof open · cached native earlier close |
+| Texas A&amp;M vs. South Carolina | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:00:00 PT | — | archived pregame-input replay |
+| Texas A&amp;M vs. South Carolina | Winner | Preseason winner stack | Nov 7, 11:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Texas A&amp;M vs. South Carolina | Spread | Confidence-gated joint margin | Nov 7, 11:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Texas A&amp;M vs. South Carolina | Total | Team scoring residual | Nov 7, 11:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| UL Monroe vs. Arkansas State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:00:00 PT | — | archived pregame-input replay |
+| UL Monroe vs. Arkansas State | Winner | Preseason winner stack | Nov 7, 11:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| UL Monroe vs. Arkansas State | Spread | Confidence-gated joint margin | Nov 7, 11:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| UL Monroe vs. Arkansas State | Total | Team scoring residual | Nov 7, 11:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Delaware vs. Kennesaw State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:00:00 PT | — | archived pregame-input replay |
+| Delaware vs. Kennesaw State | Winner | Preseason winner stack | Nov 7, 11:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Delaware vs. Kennesaw State | Spread | Confidence-gated joint margin | Nov 7, 11:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Delaware vs. Kennesaw State | Total | Team scoring residual | Nov 7, 11:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Alabama vs. LSU | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:30:00 PT | — | archived pregame-input replay |
+| Alabama vs. LSU | Winner | Preseason winner stack | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Alabama vs. LSU | Spread | Confidence-gated joint margin | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Alabama vs. LSU | Total | Team scoring residual | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Cincinnati vs. Houston | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:30:00 PT | — | archived pregame-input replay |
+| Cincinnati vs. Houston | Winner | Preseason winner stack | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Cincinnati vs. Houston | Spread | Confidence-gated joint margin | Nov 7, 12:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Cincinnati vs. Houston | Total | Team scoring residual | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Merrimack vs. Wake Forest | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:30:00 PT | — | archived pregame-input replay |
+| Merrimack vs. Wake Forest | Winner | Preseason winner stack | Nov 7, 12:10:31 PT | Retrospective replay | Market-wide exact proof open · The Odds API Kalshi |
+| Merrimack vs. Wake Forest | Spread | Confidence-gated joint margin | Nov 7, 12:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Merrimack vs. Wake Forest | Total | Team scoring residual | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Oregon vs. Ohio State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:30:00 PT | — | archived pregame-input replay |
+| Oregon vs. Ohio State | Winner | Preseason winner stack | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Oregon vs. Ohio State | Spread | Confidence-gated joint margin | Nov 7, 12:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Oregon vs. Ohio State | Total | Team scoring residual | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Penn State vs. Washington | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:30:00 PT | — | archived pregame-input replay |
+| Penn State vs. Washington | Winner | Preseason winner stack | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native opposing-team book |
+| Penn State vs. Washington | Spread | Confidence-gated joint margin | Nov 7, 12:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Penn State vs. Washington | Total | Team scoring residual | Nov 7, 12:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Charlotte vs. UAB | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:30:00 PT | — | archived pregame-input replay |
+| Charlotte vs. UAB | Winner | Preseason winner stack | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Charlotte vs. UAB | Spread | Confidence-gated joint margin | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Charlotte vs. UAB | Total | Team scoring residual | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Temple vs. Navy | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:30:00 PT | — | archived pregame-input replay |
+| Temple vs. Navy | Winner | Preseason winner stack | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Temple vs. Navy | Spread | Confidence-gated joint margin | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Temple vs. Navy | Total | Team scoring residual | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Marshall vs. Georgia Southern | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:30:00 PT | — | archived pregame-input replay |
+| Marshall vs. Georgia Southern | Winner | Preseason winner stack | Nov 7, 12:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Marshall vs. Georgia Southern | Spread | Confidence-gated joint margin | Nov 7, 12:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Marshall vs. Georgia Southern | Total | Team scoring residual | Nov 7, 12:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Western Kentucky vs. Middle Tennessee | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:30:00 PT | — | archived pregame-input replay |
+| Western Kentucky vs. Middle Tennessee | Winner | Preseason winner stack | Nov 7, 12:14:00 PT | Retrospective replay | Market-wide exact proof open · cached native earlier close |
+| Western Kentucky vs. Middle Tennessee | Spread | Confidence-gated joint margin | Nov 7, 12:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Western Kentucky vs. Middle Tennessee | Total | Team scoring residual | Nov 7, 12:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| UCF vs. Kansas | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 11:45:00 PT | — | archived pregame-input replay |
+| UCF vs. Kansas | Winner | Preseason winner stack | Nov 7, 12:30:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| UCF vs. Kansas | Spread | Confidence-gated joint margin | Nov 7, 12:30:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| UCF vs. Kansas | Total | Team scoring residual | Nov 7, 12:30:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Rice vs. North Texas | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 12:00:00 PT | — | archived pregame-input replay |
+| Rice vs. North Texas | Winner | Preseason winner stack | Nov 7, 12:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Rice vs. North Texas | Spread | Confidence-gated joint margin | Nov 7, 12:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Rice vs. North Texas | Total | Team scoring residual | Nov 7, 12:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Northern Illinois vs. San José State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 12:00:00 PT | — | archived pregame-input replay |
+| Northern Illinois vs. San José State | Winner | Preseason winner stack | Nov 7, 12:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Northern Illinois vs. San José State | Spread | Confidence-gated joint margin | Nov 7, 12:45:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Northern Illinois vs. San José State | Total | Team scoring residual | Nov 7, 12:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Missouri State vs. Florida International | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 12:00:00 PT | — | archived pregame-input replay |
+| Missouri State vs. Florida International | Winner | Preseason winner stack | Nov 7, 12:44:00 PT | Retrospective replay | Market-wide exact proof open · cached native earlier close |
+| Missouri State vs. Florida International | Spread | Confidence-gated joint margin | Nov 7, 12:45:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Missouri State vs. Florida International | Total | Team scoring residual | Nov 7, 12:44:00 PT | Retrospective replay | Market-wide exact proof open · cached native earlier close |
+| Louisiana Tech vs. Troy | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 12:00:00 PT | — | archived pregame-input replay |
+| Louisiana Tech vs. Troy | Winner | Preseason winner stack | Nov 7, 12:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Louisiana Tech vs. Troy | Spread | Confidence-gated joint margin | Nov 7, 12:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Louisiana Tech vs. Troy | Total | Team scoring residual | Nov 7, 12:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Vanderbilt vs. Mississippi State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 12:15:00 PT | — | archived pregame-input replay |
+| Vanderbilt vs. Mississippi State | Winner | Preseason winner stack | Nov 7, 13:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Vanderbilt vs. Mississippi State | Spread | Confidence-gated joint margin | Nov 7, 13:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Vanderbilt vs. Mississippi State | Total | Team scoring residual | Nov 7, 13:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Rutgers vs. Wisconsin | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 12:15:00 PT | — | archived pregame-input replay |
+| Rutgers vs. Wisconsin | Winner | Preseason winner stack | Nov 7, 13:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Rutgers vs. Wisconsin | Spread | Confidence-gated joint margin | Nov 7, 13:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Rutgers vs. Wisconsin | Total | Team scoring residual | Nov 7, 13:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| South Alabama vs. Louisiana | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 13:00:00 PT | — | archived pregame-input replay |
+| South Alabama vs. Louisiana | Winner | Preseason winner stack | Nov 7, 13:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| South Alabama vs. Louisiana | Spread | Confidence-gated joint margin | Nov 7, 13:45:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| South Alabama vs. Louisiana | Total | Team scoring residual | Nov 7, 13:40:16 PT | Retrospective replay | Market-wide exact proof open · The Odds API Kalshi |
+| Boise State vs. Colorado State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 14:00:00 PT | — | archived pregame-input replay |
+| Boise State vs. Colorado State | Winner | Preseason winner stack | Nov 7, 14:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Boise State vs. Colorado State | Spread | Confidence-gated joint margin | Nov 7, 14:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Boise State vs. Colorado State | Total | Team scoring residual | Nov 7, 14:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Kentucky vs. Tennessee | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 14:15:00 PT | — | archived pregame-input replay |
+| Kentucky vs. Tennessee | Winner | Preseason winner stack | Nov 7, 15:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Kentucky vs. Tennessee | Spread | Confidence-gated joint margin | Nov 7, 15:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Kentucky vs. Tennessee | Total | Team scoring residual | Nov 7, 15:00:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Sam Houston vs. Jacksonville State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 15:00:00 PT | — | archived pregame-input replay |
+| Sam Houston vs. Jacksonville State | Winner | Preseason winner stack | Nov 7, 15:44:00 PT | Retrospective replay | Market-wide exact proof open · cached native earlier close |
+| Sam Houston vs. Jacksonville State | Spread | Confidence-gated joint margin | Nov 7, 15:45:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Sam Houston vs. Jacksonville State | Total | Team scoring residual | Nov 7, 15:45:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Georgia vs. Ole Miss | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 15:30:00 PT | — | archived pregame-input replay |
+| Georgia vs. Ole Miss | Winner | Preseason winner stack | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Georgia vs. Ole Miss | Spread | Confidence-gated joint margin | Nov 7, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Georgia vs. Ole Miss | Total | Team scoring residual | Nov 7, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Colorado vs. Arizona State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 15:30:00 PT | — | archived pregame-input replay |
+| Colorado vs. Arizona State | Winner | Preseason winner stack | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Colorado vs. Arizona State | Spread | Confidence-gated joint margin | Nov 7, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Colorado vs. Arizona State | Total | Team scoring residual | Nov 7, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Louisville vs. Georgia Tech | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 15:30:00 PT | — | archived pregame-input replay |
+| Louisville vs. Georgia Tech | Winner | Preseason winner stack | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Louisville vs. Georgia Tech | Spread | Confidence-gated joint margin | Nov 7, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Louisville vs. Georgia Tech | Total | Team scoring residual | Nov 7, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Miami vs. Notre Dame | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 15:30:00 PT | — | archived pregame-input replay |
+| Miami vs. Notre Dame | Winner | Preseason winner stack | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Miami vs. Notre Dame | Spread | Confidence-gated joint margin | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Miami vs. Notre Dame | Total | Team scoring residual | Nov 7, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Michigan State vs. Michigan | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 15:30:00 PT | — | archived pregame-input replay |
+| Michigan State vs. Michigan | Winner | Preseason winner stack | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Michigan State vs. Michigan | Spread | Confidence-gated joint margin | Nov 7, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Michigan State vs. Michigan | Total | Team scoring residual | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Iowa vs. Northwestern | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 15:30:00 PT | — | archived pregame-input replay |
+| Iowa vs. Northwestern | Winner | Preseason winner stack | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Iowa vs. Northwestern | Spread | Confidence-gated joint margin | Nov 7, 16:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Iowa vs. Northwestern | Total | Team scoring residual | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Air Force vs. Army | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 15:30:00 PT | — | archived pregame-input replay |
+| Air Force vs. Army | Winner | Preseason winner stack | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Air Force vs. Army | Spread | Confidence-gated joint margin | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Air Force vs. Army | Total | Team scoring residual | Nov 7, 16:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Oklahoma vs. Florida | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 15:45:00 PT | — | archived pregame-input replay |
+| Oklahoma vs. Florida | Winner | Preseason winner stack | Nov 7, 16:30:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Oklahoma vs. Florida | Spread | Confidence-gated joint margin | Nov 7, 16:30:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Oklahoma vs. Florida | Total | Team scoring residual | Nov 7, 16:30:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Liberty vs. New Mexico State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 16:00:00 PT | — | archived pregame-input replay |
+| Liberty vs. New Mexico State | Winner | Preseason winner stack | Nov 7, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Liberty vs. New Mexico State | Spread | Confidence-gated joint margin | Nov 7, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Liberty vs. New Mexico State | Total | Team scoring residual | Nov 7, 16:45:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| West Virginia vs. Texas Tech | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 17:30:00 PT | — | archived pregame-input replay |
+| West Virginia vs. Texas Tech | Winner | Preseason winner stack | Nov 7, 18:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| West Virginia vs. Texas Tech | Spread | Confidence-gated joint margin | Nov 7, 18:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| West Virginia vs. Texas Tech | Total | Team scoring residual | Nov 7, 18:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Fresno State vs. Utah State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 17:30:00 PT | — | archived pregame-input replay |
+| Fresno State vs. Utah State | Winner | Preseason winner stack | Nov 7, 18:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Fresno State vs. Utah State | Spread | Confidence-gated joint margin | Nov 7, 18:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Fresno State vs. Utah State | Total | Team scoring residual | Nov 7, 18:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Hawai&#x27;i vs. UTEP | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 17:30:00 PT | — | archived pregame-input replay |
+| Hawai&#x27;i vs. UTEP | Winner | Preseason winner stack | Nov 7, 18:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Hawai&#x27;i vs. UTEP | Spread | Confidence-gated joint margin | Nov 7, 18:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Hawai&#x27;i vs. UTEP | Total | Team scoring residual | Nov 7, 18:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Texas State vs. Oregon State | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 18:30:00 PT | — | archived pregame-input replay |
+| Texas State vs. Oregon State | Winner | Preseason winner stack | Nov 7, 19:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Texas State vs. Oregon State | Spread | Confidence-gated joint margin | Nov 7, 19:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Texas State vs. Oregon State | Total | Team scoring residual | Nov 7, 19:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Wyoming vs. UNLV | Score forecast | V148 football ridge, local score distribution | Input Nov 7, 18:30:00 PT | — | archived pregame-input replay |
+| Wyoming vs. UNLV | Winner | Preseason winner stack | Nov 7, 19:15:00 PT | Retrospective replay | Exact proof verified · cached native exact |
+| Wyoming vs. UNLV | Spread | Confidence-gated joint margin | Nov 7, 19:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+| Wyoming vs. UNLV | Total | Team scoring residual | Nov 7, 19:15:00 PT | Retrospective replay | Market-wide exact proof open · cached native exact |
+
+</details>
+
+Selected model and Kalshi each choose a side on the same contract. The projected scores use the score source shown in the clock table. A missing pair remains in the fixture count.
+
+[All weeks](README.md) · [Previous week](week-09.md) · [Next week](week-11.md)
