@@ -8,7 +8,7 @@ The NBA confirmed **340 completed games** at 04:26 UTC on December 8. Each of th
 
 For spread and total, the owner ranks each eligible two-sided contract by the smaller gross return per unit bought on its two sides. It selects the highest value without a payout floor or cap. “Proven best” requires evidence that no eligible rival can displace the selected line. “Best observed” compares verified pairs while recording any unresolved rivals. The winner control is the side with the smaller gross payout.
 
-The historical nomination was chosen using 2025–26. The last model column shows the highest score after examining many registered recipes on 2026–27. Each cell uses the same contracts as its Kalshi comparison.
+The historical nomination was chosen using 2025–26. The base-model column reports the strongest trained-only policy within the owner’s current-season score table. The last model column shows the highest score after examining all eligible registered recipes on 2026–27. Both columns include same-season selection. Each cell uses the same contracts as its Kalshi comparison.
 
 | Target at T−15 | Historical nomination | Base model | Kalshi | Best this season | Additional correct for best to reach 70% |
 |---|---:|---:|---:|---:|---:|
