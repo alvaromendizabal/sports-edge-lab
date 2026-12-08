@@ -1,0 +1,36 @@
+{
+  "board_generated_utc": "2026-12-08T21:53:46.475782+00:00",
+  "day": "2026-12-08",
+  "public_offer_scope": "Issued selections only; coverage counts include all inspected pairs.",
+  "reviewed_issue": "../reviewed/2026-12-08/reviewed-issue.csv",
+  "reviewed_season_projections": "../reviewed/2026-12-08/season-projections.csv.gz",
+  "sha256": {
+    "following-week-markets.csv": "8080a67ba62918c7c81db62d886314027835878915de6b53cb11ddb288782f49",
+    "following-week.csv": "e6a6d7a698ad4baee9e7af5799d4bbb118a70b6f0ca438bd1083a777a095a80d",
+    "following-week.md": "3f9eeb3ee0b2e2b4bae09bfba05df897bf40cde18f3e850724db66bde586cfe1",
+    "full-eight-day-slate.csv": "18366778b436d3b624257014350a6384cce7164e24b80a497a0612d1ce66353f",
+    "pregame-discovery-summary.json": "9fcc77243c2e8ba44900877e34d4f0027066aad9dcaa884099758b4e2cb8251c",
+    "pregame-market-discovery.csv": "a3a9d3b9afdc5eccc643059a22beda4f87ec87ba068615ea07f6861e884f6a4c",
+    "provider-listing-coverage.csv": "6d7517675e3ffaeab501ed430547505ea71141a8ef7232710873e662e6b79aef",
+    "upcoming-markets.csv": "507cf1b9b715342983092ce3d71885790dc27b1c10ac62be0dab573fc6948cb7",
+    "upcoming.csv": "490b8b244036bbabf4691d69807d4eaf11cced8b26915ad0083036e83897e096",
+    "upcoming.md": "8cd4002148c4d2803bf35a3d8d37298fb89075cbc38af381e8958b913165e0cf"
+  },
+  "source": "20261208T214134.310305Z-129b7af0",
+  "summaries": {
+    "following-week": {
+      "current": 0,
+      "fixtures": 55,
+      "last_known": 0,
+      "missing": 165,
+      "slots": 165
+    },
+    "upcoming": {
+      "current": 6,
+      "fixtures": 43,
+      "last_known": 18,
+      "missing": 105,
+      "slots": 129
+    }
+  }
+}
