@@ -1,5 +1,13 @@
 # NFL owner master prompt · V15
 
+## December 8 full-season release for 193 NFL finals
+
+The qualified executable `d0d91610cb9b` resumes production return `20261208T224707Z-e0fab89e2b`. The owner launches the next main run. Cold and warm SageMaker qualifications completed all 7 stages and 55 substages. The separate fully offline replay reproduced all 118 sealed validation outputs.
+
+Every final has a verified pregame native winner, spread and total across four lead-time comparisons when a later pregame observation is permitted. Each row records its signed time difference and original clocks. Strict deadline and exact cutoff results appear alongside same-contract controls. Weekly policies use earlier settled games. The signed live board includes 45 issued winner, spread and total selections for 15 fixtures with their own quote and issue clocks.
+
+[Owner package, launch and validation](../../../tracks/nfl/current/research/v15-owner-20261208-full-coverage/README.md) · [Qualification](../../../tracks/nfl/current/research/v15-owner-20261208-full-coverage/qualification.json) · [Ranked models and features](../../../tracks/nfl/current/research/v15-owner-20261208-full-coverage/NFL_2026_Top_Five_By_Market_and_Cutoff.csv) · [All 193 finals](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/coverage.html) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weeks.html) · [Current picks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+
 ## December 8 release for five pregame cutoffs
 
 The qualified owner package is `caffe014a207`. It resumes the verified December 8 production return `20261208T215116Z-8f4372bd28`, reprices saved forecasts and refreshes due markets. The next main run is owner-launched. Both native qualification runs completed all seven stages and 52 substages.
