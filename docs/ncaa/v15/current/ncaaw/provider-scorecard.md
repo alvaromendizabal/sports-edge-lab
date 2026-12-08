@@ -11,3 +11,5 @@ The verified production return graded 1960 official finals at 2026-12-08T02:47:0
 625 selected contracts and 5,255 specific missing inputs account for all 5,880 completed game–market combinations.
 
 [Every selected contract and its clocks](provider-targets.csv) · [Every missing input](provider-gaps.csv.gz) · [All registered policy results](provider-validation.csv) · [Game-level decisions](provider-validation-rows.csv.gz)
+
+The later 7:06 p.m. Pacific return contained a 74–58 Grand Canyon win. It adds one final and three missing provider inputs. [Original picks, outcomes and cutoff source](../later-finals/2026-12-07-grand-canyon/README.md).
