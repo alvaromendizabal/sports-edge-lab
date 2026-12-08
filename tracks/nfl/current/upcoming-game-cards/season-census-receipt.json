@@ -1,0 +1,36 @@
+{
+  "asof_utc": "2026-12-08T17:16:59.895850+00:00",
+  "inventory_scope": "Complete current NFL provider event index, without time or club filters",
+  "inventory_proven": true,
+  "inventory_receipt_utc": "2026-12-08T17:11:03.429346+00:00",
+  "inventory_sha256": "d019b06e10c8da1dcf5f8221a933c4c87d70e74d80d6cd1c16337c1b057b602b",
+  "official_fixtures": 321,
+  "official_by_phase": {
+    "PRE": 49,
+    "REG": 272
+  },
+  "catalog_events": 15,
+  "matched_catalog_events": 15,
+  "unmatched_catalog_events": 0,
+  "kalshi_books_now": 14,
+  "paid_event_responses": 15,
+  "official_plus_unmatched_rows": 321,
+  "market_rows": 963,
+  "offered_markets": {
+    "winner": 14,
+    "spread": 14,
+    "total": 14
+  },
+  "two_sided_markets": {
+    "spread": 14,
+    "total": 14
+  },
+  "ever_observed_official_games": 273,
+  "source_errors": [],
+  "files": {
+    "season-fixture-census.csv": "137e3de04c022660823653208525254d1e04de810e0d32fcf7ce1875e49f2ed4",
+    "season-market-census.csv": "9f33456e10c1ead7e39d81de4d92024c48d3dc460d37916dc5c76f60e5858f9c",
+    "provider-events.csv": "32c4a66892d7b061a2abe39f65d35f41108d96bd5a63934897509b45e7353a4d",
+    "unmatched-provider-events.csv": "2b9aeb345d9e5e020ceaba209aa5076d624c77c35dfaab74e9ef6483430ce520"
+  }
+}
