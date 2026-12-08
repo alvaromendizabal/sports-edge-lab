@@ -1,0 +1,17 @@
+league,market,evidence,latest_finals,current_graded,current_control,highest_in_new_study,best_policies_new_study,fixed_2025_stack,held_weekly,prior_183_correct,prior_183_control,prior_183_graded,new_methods_max_on_prior_183,old_and_new_native_leader,fixed_n_shortfall_native,missing_from_latest_finals
+ncaam,spread,certified,2014,198,100,101,stack_full|prior_curve_election|weekly_curve_election|earlier_fixed_or_weekly_curve,101,94,113,100,198,101,113,26,1816
+ncaam,spread,observed,2014,1189,671,679,weekly_curve_election,570,648,693,671,1189,679,693,140,825
+ncaam,spread,provider_observed,2014,1302,703,717,saved_forecast,628,697,632,620,1128,632,,,712
+ncaam,total,certified,2014,189,99,101,weekly_curve_election,84,93,108,99,189,101,108,25,1825
+ncaam,total,observed,2014,1206,680,680,kalshi|residual_0d_24_0.5|residual_0d_24_1|prior_curve_election|earlier_fixed_or_weekly_curve|native_previous_season_election,606,671,688,680,1206,680,688,157,808
+ncaam,total,provider_observed,2014,1556,812,812,kalshi|prior_curve_election|earlier_fixed_or_weekly_curve|native_previous_season_election,782,774,722,710,1359,710,,,458
+ncaam,winner,provider_observed,2014,1436,1043,1045,residual_28d_24_2|stack_forecast,1028,1035,932,924,1251,926,,,578
+ncaam,winner,verified,2014,818,586,589,stack_forecast,578,584,592,586,818,589,592,0,1196
+ncaaw,spread,certified,1964,102,55,60,saved_forecast,55,55,62,55,102,60,62,10,1862
+ncaaw,spread,observed,1964,374,248,248,kalshi|residual_28d_24_0.5|stack_forecast|native_previous_season_election,239,231,251,248,374,248,251,11,1590
+ncaaw,spread,provider_observed,1964,191,110,114,residual_0d_24_1,94,102,93,90,153,92,,,1773
+ncaaw,total,certified,1964,71,40,44,residual_0d_2_1|residual_0d_2_2,40,41,44,40,71,44,44,6,1893
+ncaaw,total,observed,1964,377,254,259,saved_forecast|prior_residual_election,230,253,259,254,377,259,259,5,1587
+ncaaw,total,provider_observed,1964,313,173,178,residual_84d_24_0.5,175,165,154,147,263,151,,,1651
+ncaaw,winner,provider_observed,1964,221,185,187,residual_0d_2_0.5|residual_0d_8_1|residual_28d_2_0.5|residual_28d_8_1|residual_28d_8_2|residual_84d_2_0.5|residual_84d_8_1|residual_84d_8_2|residual_84d_24_2|stack_full|stack_residual,187,184,157,154,180,156,,,1743
+ncaaw,winner,verified,1964,196,156,157,residual_0d_2_0.5|residual_0d_8_0.5|residual_0d_8_1|residual_0d_8_2|residual_0d_24_1|residual_0d_24_2|residual_84d_2_1,156,155,160,156,196,157,160,0,1768
