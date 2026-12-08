@@ -63,9 +63,9 @@
     "native_settlement_archive_sha256": "accc2d94395c4230feb886eac978e0130f661d3de7c5600ba10ec913c5f52bed",
     "certified_independent": 0
   },
-  "qualified_next_owner_sha256": "5d1e412a546e218fa119397cd8853be596a08b7438132a8835d28d149ce49c51",
+  "qualified_next_owner_sha256": "7178b26c80e7513a392934e4bc98b0b1730d8681b2f70a1a4a73dd0655c55699",
   "qualified_next_owner_reference": "qualified-release/receipt.json",
-  "qualification_finished_utc": "2026-12-08T05:54:51.989522+00:00",
+  "qualification_finished_utc": "2026-12-08T06:57:17.995253+00:00",
   "previous_board_csv_sha256": "c015b4bf504c2eaf1651fdf4b74cd4f696eac0bfb55d64eac9a6d9d71cfd147a",
   "previous_board_archive": "prior-issues/20261208T054508Z.csv",
   "native_term_verification_archive_sha256": "c66863d0611edec18426748707d1313e5e8c33455c6b73095fd7ad90f4c8ca79",
@@ -91,5 +91,46 @@
   "production_accounted_items": 30362,
   "production_runnable_remaining": 0,
   "production_scientific_tasks": 29086,
-  "historical_archive_checks": "historical-archive-checks.csv"
+  "historical_archive_checks": "historical-archive-checks.csv",
+  "latest_verified_production_manifest_sha256": "d20d52f9018a9b372ad57ce68ca6f57b855c4d34637c0a8db4bac33b2e6b6e1e",
+  "supplemental_2024_historical_provider_identities": {
+    "file": "historical-provider-identities.csv",
+    "events": 6,
+    "verified_paid_snapshots": 6,
+    "kalshi_menus": 0,
+    "source_custody": {
+      "readback": true,
+      "key": "projects/nfl/v15/three-market/provenance/latest-at-or-before/historical-identity/929aabbe00e43510af417334115005597fb7793632f0267125df15e75adf0aae/catalog-2024.zip",
+      "bytes": 26293,
+      "sha256": "929aabbe00e43510af417334115005597fb7793632f0267125df15e75adf0aae"
+    }
+  },
+  "reversed_totals_diagnostic": {
+    "as_reviewed_correct": 122,
+    "weekly_correct": 106,
+    "kalshi_correct": 101,
+    "observed_graded": 193,
+    "certified_as_reviewed_correct": 110,
+    "certified_weekly_correct": 95,
+    "certified_kalshi_correct": 89,
+    "certified_graded": 175,
+    "independent_forward_grades": 0,
+    "study": "https://github.com/alvaromendizabal/sports-edge-lab/tree/main/tracks/nfl/current/research/v15-gamebook-profiles-20261207/"
+  },
+  "supplemental_2025_historical_winners": {
+    "file": "historical-2025-winner-checks.csv",
+    "events": 86,
+    "verified_paid_snapshots": 86,
+    "kalshi_books": 85,
+    "same_ticker_opposing_pairs": 0,
+    "credits": 4250,
+    "source_custody": {
+      "readback": true,
+      "key": "projects/nfl/v15/three-market/provenance/latest-at-or-before/historical-winner/d50e08a8bff7b355c65edd949134826bd3596d7400a6511db460491682e301a7/winner-probe.zip",
+      "bytes": 166657,
+      "sha256": "d50e08a8bff7b355c65edd949134826bd3596d7400a6511db460491682e301a7"
+    }
+  },
+  "all_fixtures_file": "season-fixtures-2026.csv",
+  "driver_sha256": "a2acda9cbf79421ad864ca603a7e3a5e4295f26097ef76f281ba84fe1e1884e3"
 }
