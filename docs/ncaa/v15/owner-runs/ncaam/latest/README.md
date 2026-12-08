@@ -1,6 +1,6 @@
 # NCAA Division I men · 2026–27 validation
 
-Schedule and results through December 8, 2026 at 3:36 PM Pacific. The ledger contains **6,089 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
+Schedule and results through December 8, 2026 at 3:40 PM Pacific. The ledger contains **6,089 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
 
 ## Saved forecasts at the V15 line
 
@@ -66,4 +66,10 @@ Next scheduled T−15 is Tue Dec 8, 3:45 PM Pacific for Mission U. at Lindenwood
 
 [Eight-day board and original issue clocks](week.csv) · [Full fixture ledger](fixtures.csv.gz) · [Native contract examples](target_examples.json) · [Historical validation](https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/ncaa/v15/research) · [Both competitions](https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/ncaa/v15/current)
 
+[Five distinct pick patterns](cutoff-top-five.csv) · [Five ranked configurations including tied picks](cutoff-top-five-configurations.csv) · [All graded and missing games by cutoff](cutoff-fixtures.csv.gz) · [Coverage and controls](cutoff-summary.json)
+
 [Five reviewed policies for each market](reviewed-top-five.csv) · [Issued selections, decision times and missing inputs](reviewed-board.csv) · [Every reviewed grade](reviewed-grades.csv.gz)
+
+## Full season and registered validation
+
+[Weekly choices and their preceding training weeks](season-weekly-elections.csv) · [Listed games with and without an admissible price](season-market-counts.csv) · [Direct and fallback scores by model family](season-family-leaders.csv) · [Every final with scores, model picks, controls and listing IDs](season-game-comparisons.csv.gz) · [Outright forecast replays for all completed games](season-outright-all.csv.gz) · [Season model leaders](closest-season-leaders.csv) · [One game per market, all finals](closest-season-fixtures.csv.gz) · [All same-contract challenger scorecards](closest-season-scorecards.csv.gz) · [Every Kalshi game](season-all-kalshi-games.csv.gz) · [Calendar date receipts](official-calendar-audit.csv) · [All fixtures and listings](season-fixtures.csv.gz) · [Every exchange event](season-kalshi-events.csv.gz) · [Unmatched events](season-unmatched-events.csv.gz) · [Market evidence](season-market-evidence.csv.gz) · [Registered scorecards](validated_research.csv) · [Receiver tests through 187](registered_187.csv) · [All matched contracts and missing inputs](validation-populations.csv.gz) · [Every excluded game](validation-missing.csv.gz) · [Coverage by population](validation-populations.json) · [Recovered provider evidence](recovered_provider_ledger.csv.gz) · [Repricing before new requests](first-repricing.json)
