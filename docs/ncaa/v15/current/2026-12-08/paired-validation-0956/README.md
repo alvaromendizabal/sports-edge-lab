@@ -26,4 +26,6 @@ This policy applies a timely saved score when available and otherwise reconstruc
 | Women | Spread | 96/190 | 109/190 |
 | Women | Total | 171/312 | 173/312 |
 
+The 38 registered winner policies and controls were then replayed on the expanded men’s cohort. The highest reviewed result scored 1,046/1,437 against 1,043/1,437 for Kalshi. The prior-season stack scored 1,029/1,437 and the weekly selector scored 1,036/1,437. Across the 38 entries, 25 picked West Virginia and 13 picked Auburn. The earlier 9,739 frozen contracts retain their original decisions. [Expanded 38-policy winner comparison, original choices and re-evaluation](../../../research/2026-12-08-prior-stack-187/qualified-winner/README.md)
+
 [Replay policy counts and original score coverage](replay-provider-scorecards.csv) · [Frozen 9,739-row register 187 comparison](../../../research/2026-12-08-prior-stack-187/README.md) · [Earlier complete missing-game census and 106 signed-owner scorecards](../paired-validation-0938/README.md) · [Guarded release and case receipt](../shared-owner-release-187.md)
