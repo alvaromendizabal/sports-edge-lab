@@ -605,5 +605,7 @@
       }
     }
   },
+  "production_checkpoint_fixtures": 5786,
+  "rolling_board_source_sha256": "52109a82bccd6ca934d47e402691ad8ac16f9f70b6693f1267bed911a152bb25",
   "verified_members": 3012
 }

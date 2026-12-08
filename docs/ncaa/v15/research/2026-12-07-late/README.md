@@ -54,3 +54,5 @@ The 2024–25 and 2025–26 historical tournament data provided 89 men’s and 7
 | Women | [64 scorecards](ncaaw/scorecards.csv) · [All decisions](ncaaw/validation-rows.csv.gz) | [Freezes](ncaaw/freezes.csv) · [Source clocks](ncaaw/prior-source-scores.csv) | [All archived policies](ncaaw/archive_model_scorecards.csv.gz) · [Coverage and support](ncaaw/archive_panel.json) |
 
 [Registered methods](registration.json) · [Study implementation](receiver.py) · [School and market specificity, source receipt](companion-receipt.json) · [Validation summary](summary.json)
+
+The registry freeze included 100 distinct source records. Each division has a disposition for every source, including methods requiring missing pregame inputs. [200 receiver dispositions](all-source-dispositions.csv) · [Independent earlier regular-season validation](../2026-12-07-regular-season/README.md).

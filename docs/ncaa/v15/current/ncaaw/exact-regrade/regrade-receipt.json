@@ -1,76 +1,37 @@
 {
   "league": "ncaaw",
-  "prior_as_of": "2026-12-08T01:27:46.884568Z",
-  "baseline_complete_fixtures": 1948,
-  "baseline_verified_policy_scorecards": 45,
-  "prior_return_sha256": "8f107e45d0618218779a26992b8b848bf1422b21a15269b09358aaa40bfe0bd4",
-  "owner_pyz_sha256": "cba6c189168d68c55f74ea7d07184524f9857db950d6e4b987ffe6fe3ebd2b41",
-  "refreshed_fixture_input_sha256": "f1a5a09a2e223278fd24536f50c64635ac1c444952ea665bc919da55fb84ae76",
+  "scope": "Native exact T\u221215 validation in the verified current production checkpoint",
+  "source_checkpoint": "20261208T024711989863Z",
+  "source_receipt_sha256": "1e87b036395e1334d82cc01453cb8471f996fd3d80da75344f85a23c40a94c4a",
+  "source_archive_sha256": "e9d80b605c28d5626cf0ce9862a04d256ab90b7bc3cc4de02af59a8f39c69771",
+  "owner_return_created_utc": "2026-12-08T02:47:13.940357+00:00",
   "refreshed_score_as_of": "2026-12-08T02:47:05.539059Z",
+  "owner_pyz_sha256": "92929f407fe5c2ee96c914c986d6ea063d9e4a96e067c9d2865dad861b8eaf4d",
+  "verified_members": 3012,
   "fixtures": 5786,
   "finals": 1960,
-  "prior_capture_archive_sha256": [
-    "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d"
+  "currently_announced_board_fixtures": 5786,
+  "current_production_fixture_input_sha256": "fb79e8671b1b62a5b050ab19ea1b13a78004f6efdb9d6a2156fce49ce33fdf82",
+  "current_exact_fixture_ledger_sha256": "5cc35e36510fabae902b300a0ed435a5a863abf76f4ec2ea896a267f981b3d8f",
+  "current_exact_policy_scorecard_sha256": "39b45f7a9a101dcbd62a605bbb8c95e4389313b4118e71e0f4ecc71835ad8e2a",
+  "current_graded_forecast_issues_and_clocks_sha256": "fd7181be379082703f27c14b0dcc0081c73a731885b6eb15d5c5d83ca2e2f245",
+  "coverage": {
+    "spread_certified": 102,
+    "spread_observed": 374,
+    "total_certified": 71,
+    "total_observed": 377,
+    "winner_verified": 1559
+  },
+  "baseline_complete_fixtures": 1960,
+  "baseline_verified_policy_scorecards": 45,
+  "prior_return_sha256": "e9d80b605c28d5626cf0ce9862a04d256ab90b7bc3cc4de02af59a8f39c69771",
+  "original_issue_clock_fields": [
+    "issue_at",
+    "side_replay_at",
+    "cutoff"
   ],
-  "previously_captured_market_records_reconciled": [
-    {
-      "game_id": "ncaaw:ncaa:contest:6648109",
-      "market": "winner",
-      "ticker": "KXNCAAWBGAME-26DEC07CHSILL"
-    },
-    {
-      "game_id": "ncaaw:ncaa:contest:6645985",
-      "market": "winner",
-      "ticker": "KXNCAAWBGAME-26DEC07CHSOGASO"
-    },
-    {
-      "game_id": "ncaaw:ncaa:contest:6665462",
-      "market": "winner",
-      "ticker": "KXNCAAWBGAME-26DEC07PVLAM"
-    },
-    {
-      "game_id": "ncaaw:ncaa:contest:6648109",
-      "market": "spread",
-      "ticker": "KXNCAAWBSPREAD-26DEC07CHSILL-ILL41",
-      "seal": "f7cb4e6831643bf682b4e60d20fdb493c7eeb96f244c202db4b72054c3a08947"
-    },
-    {
-      "game_id": "ncaaw:ncaa:contest:6645985",
-      "market": "spread",
-      "ticker": "KXNCAAWBSPREAD-26DEC07CHSOGASO-GASO27",
-      "seal": "50f896ac7d69e95468c923d4ca3082865f726cd6f5512449902716e37b7e0ec3"
-    },
-    {
-      "game_id": "ncaaw:ncaa:contest:6665462",
-      "market": "spread",
-      "ticker": "KXNCAAWBSPREAD-26DEC07PVLAM-LAM23",
-      "seal": "98c1acaf5af95be65904b2b5daa959f2c5200ed102474ab9791c7e392b79ffd9"
-    },
-    {
-      "game_id": "ncaaw:ncaa:contest:6648109",
-      "market": "total",
-      "ticker": "KXNCAAWBTOTAL-26DEC07CHSILL-150",
-      "seal": "c30e5b4cca5a3b6d9fceb655cdf39c2de84e9b55e34197396561cb6b267ee8eb"
-    },
-    {
-      "game_id": "ncaaw:ncaa:contest:6645985",
-      "market": "total",
-      "ticker": "KXNCAAWBTOTAL-26DEC07CHSOGASO-130",
-      "seal": "b4f7e0f2e48508903ed2d586bf11428a4a92006cc5f7b590d5867300e7e83b07"
-    },
-    {
-      "game_id": "ncaaw:ncaa:contest:6665462",
-      "market": "total",
-      "ticker": "KXNCAAWBTOTAL-26DEC07PVLAM-121",
-      "seal": "000fd19f35ad4b38fb746f10f254960cfa64724a6284896fd4802ea0344ebf33"
-    }
-  ],
-  "new_quote_requests": 0,
-  "source_checkpoint": "20261208T024711989863Z",
-  "source_archive_sha256": "e9d80b605c28d5626cf0ce9862a04d256ab90b7bc3cc4de02af59a8f39c69771",
-  "retained_prior_native_policy_results": 45,
-  "verified_members": 3012,
-  "earlier_regrade_receipt": {
+  "earlier_reconstruction_comparison": "All 45 earlier native base policy results matched the current five graded/correct/matched fields. The original 6:03 p.m. reconstruction is retained below with its own source and clocks.",
+  "earlier_evening_reconstruction": {
     "league": "ncaaw",
     "prior_as_of": "2026-12-08T01:27:46.884568Z",
     "baseline_complete_fixtures": 1948,
@@ -139,5 +100,9 @@
     ],
     "new_quote_requests": 0
   },
-  "validation": "Reopened and verified every production return member. The 45 base native policy results match the earlier signed cohort in all five count fields. Every current official final appears in the source ledger."
+  "prior_capture_archive_sha256": [
+    "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d"
+  ],
+  "new_native_quote_requests": 0,
+  "selection_exposed": true
 }

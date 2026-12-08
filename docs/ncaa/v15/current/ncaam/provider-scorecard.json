@@ -1,6 +1,6 @@
 {
   "all_fixture_market_pairs": 6033,
-  "announced": 6086,
+  "announced": 6087,
   "as_of_utc": "2026-12-08T02:47:45.354245Z",
   "cohort": "2026-27 retrospective validation with a separate provider observation tier",
   "completed": 2011,
@@ -605,5 +605,7 @@
       }
     }
   },
+  "production_checkpoint_fixtures": 6086,
+  "rolling_board_source_sha256": "f279ffc19626d186fa40c9659bb23302626d893808447e1a2adb89fd6e886a7e",
   "verified_members": 4217
 }

@@ -1,24 +1,37 @@
 {
   "league": "ncaam",
-  "prior_as_of": "2026-12-08T01:27:46.884558Z",
-  "baseline_complete_fixtures": 1995,
-  "baseline_verified_policy_scorecards": 45,
-  "prior_return_sha256": "32b82a96c5368ca8be516ed48d6ff62c82dc1e66e5cca2ad170eb7f185f527cb",
-  "owner_pyz_sha256": "cba6c189168d68c55f74ea7d07184524f9857db950d6e4b987ffe6fe3ebd2b41",
-  "refreshed_fixture_input_sha256": "071e31774c2c120f76edc0ade70c52fe11e3d0252341f449e57b8fb0b8995fe7",
-  "refreshed_score_as_of": "2026-12-08T02:47:45.354245Z",
-  "fixtures": 6087,
-  "finals": 2011,
-  "prior_capture_archive_sha256": [
-    "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d"
-  ],
-  "previously_captured_market_records_reconciled": [],
-  "new_quote_requests": 0,
+  "scope": "Native exact T\u221215 validation in the verified current production checkpoint",
   "source_checkpoint": "20261208T024754325688Z",
+  "source_receipt_sha256": "2c49adb3d47a3d9ab0de9a18c471a0fa83c3fa8cfd7fd3a6b53daddaf3d7b73c",
   "source_archive_sha256": "dd402264f7272f9510c8d34c612a3420c6c104fd264750b7310d6c559db3ced1",
-  "retained_prior_native_policy_results": 45,
+  "owner_return_created_utc": "2026-12-08T02:47:57.173692+00:00",
+  "refreshed_score_as_of": "2026-12-08T02:47:45.354245Z",
+  "owner_pyz_sha256": "92929f407fe5c2ee96c914c986d6ea063d9e4a96e067c9d2865dad861b8eaf4d",
   "verified_members": 4217,
-  "earlier_regrade_receipt": {
+  "fixtures": 6086,
+  "finals": 2011,
+  "currently_announced_board_fixtures": 6087,
+  "current_production_fixture_input_sha256": "d10aac887c0144563be1542e44c57305f0db04f373ff40101c933170a8d9633b",
+  "current_exact_fixture_ledger_sha256": "895063113bde71b6d847e34bef64350d8423c535a4701092928f031321c30ac7",
+  "current_exact_policy_scorecard_sha256": "1f287a67bd2f1177c295ed12cb98b742b024938f77f71b06094df4819c2100c5",
+  "current_graded_forecast_issues_and_clocks_sha256": "d954a91f1ab7790e762cbf95d90930375289c4ebff07200c9ca9d37943f9ef96",
+  "coverage": {
+    "spread_certified": 198,
+    "spread_observed": 1189,
+    "total_certified": 189,
+    "total_observed": 1206,
+    "winner_verified": 1548
+  },
+  "baseline_complete_fixtures": 2011,
+  "baseline_verified_policy_scorecards": 45,
+  "prior_return_sha256": "dd402264f7272f9510c8d34c612a3420c6c104fd264750b7310d6c559db3ced1",
+  "original_issue_clock_fields": [
+    "issue_at",
+    "side_replay_at",
+    "cutoff"
+  ],
+  "earlier_reconstruction_comparison": "All 45 earlier native base policy results matched the current five graded/correct/matched fields. The original 6:03 p.m. reconstruction is retained below with its own source and clocks.",
+  "earlier_evening_reconstruction": {
     "league": "ncaam",
     "prior_as_of": "2026-12-08T01:27:46.884558Z",
     "baseline_complete_fixtures": 1995,
@@ -35,5 +48,9 @@
     "previously_captured_market_records_reconciled": [],
     "new_quote_requests": 0
   },
-  "validation": "Reopened and verified every production return member. The 45 base native policy results match the earlier signed cohort in all five count fields. Every current official final appears in the source ledger."
+  "prior_capture_archive_sha256": [
+    "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d"
+  ],
+  "new_native_quote_requests": 0,
+  "selection_exposed": true
 }
