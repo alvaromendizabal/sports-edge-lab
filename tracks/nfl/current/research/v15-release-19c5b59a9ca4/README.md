@@ -1,12 +1,20 @@
 # NFL owner release · 19c5b59a9ca4
 
-The owner Space completed **7/7 stages and 32/32 substages** in both cold and warm qualification. The private executable is installed in the owner home directory. The bytes retrieved from the private executable store matched the installed file. Production remained on the verified return `20261208T005332Z-916ccb40bf`.
+The owner Space completed **7/7 stages and 32/32 substages** in both cold and warm qualification. The private executable is installed in the owner home directory. The bytes retrieved from the private executable store matched the installed file. The owner subsequently launched production at 6:40 p.m. Pacific on December 7. The resulting checkpoint `20261208T024007Z-49f5001f67` passed all 6,658 returned-file checks. The latest complete-source reconciliation covers 990 graded contracts.
 
 [Open the NFL dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [Upcoming game cards](../../upcoming-game-cards/README.md) · [Validation and every missing game](../v15-settled-contract-validation-20261207/README.md) · [Archive and cross-sport comparisons](../v15-archive-representatives-20261207/README.md)
 
 ## Launch in the owner Space
 
-Run this installed launcher in the owner SageMaker terminal. It checks the full executable digest, starts the owner process with the qualified compute settings, then saves and exits after available work.
+The one-file Python driver is installed in the owner SageMaker Space. The default command prints the 27 verified scorecards, same-contract controls and 2026 leader counts. With `--run-owner`, the driver verifies the model executable and starts the next main run.
+
+```bash
+python3 /home/sagemaker-user/nfl_v15.py --run-owner
+```
+
+To check the full executable hash and exit, run `python3 /home/sagemaker-user/nfl_v15.py --check-owner`. The driver itself has SHA-256 `bcc61d4b588ace2a4ac27eba76907b12dae62468d901bae55bc992d74c7a7781`. A fresh read from private storage matched the installed file. The public grade audit also ran from an empty SageMaker directory and reproduced 990 grades. [Public runnable audit](../v15-settled-contract-validation-20261207/accuracy.py) · [Latest challenger validation](../v15-transfer-validation-990-20261207/README.md)
+
+The original shell launcher provides the same protected main entry.
  
 ```bash
 bash /home/sagemaker-user/launch-nfl-v15-19c5b59a9ca4.sh
