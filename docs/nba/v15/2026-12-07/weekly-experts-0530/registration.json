@@ -1,0 +1,31 @@
+{
+  "id": "NBA_V15_ORIGINAL_EXPERT_AND_MARKET_OFFSET_R1",
+  "register_watermark": 131,
+  "register_blob": "7da72ed8c5b4c2216428c8de92d8701f62a8f9e1",
+  "native_parent": "070d2851817606ae418841daf2fe3279c9a109711935794880804e1e3d600223",
+  "donor_rows": [
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131
+  ],
+  "earlier_public_results_known": true,
+  "independent_issues": 0,
+  "panels": "Five 2026–27 native exact targets, positive-size subscription winner/spread/total, additional displayed subscription winner. Preserve signed selected contract, identity, control, native outcome and full matched populations within the scope of the receiver. All other completed games retain their owner missing-input row.",
+  "originals": "Native original eligible B101 recorded-pregame masks, excluding negative controls, all settings within each estimator family with fixed equal starting family mass. Missing direct opinions cast control. On provider panels use every earlier-season-nominated source family in odds_family_decisions, deduplicate repeated nominee within group, join original provider contract order and signed masks. Include the shorter-payout control once as separate expert. Family mean for offset excludes that separate expert.",
+  "weekly": "Monday midnight Pacific freezes using only earlier weeks with authenticated same-contract settlement strictly before freeze. Use all earlier settled 2026–27 weeks; four-week half-life alternative discounts by calendar week distance. Signed cumulative accuracy excess over control as donor. Expanding and four-week × eta 0,.125,.25,.5. Primary expanding .25. Earlier-settled selection among eight after 25 eligible cases, otherwise primary; ties primary then registration order. Numerical tie in forced side to matched control. Retain all rows with missing settlement clocks for evaluation; exclude them from weekly training.",
+  "offset": "Paired market logit fixed offset. Intercept and four covariates: source-family balanced yes vote less .5; fixed circa-preseason leave-selected-strike-out curve minus market; equal mean of curve, saved prior-paired NBA team-score probability and market minus market, use market in score slot when missing; and first covariate × absolute market logit. First three clipped ±.5. Missing curve gives zero for curve deviations. Pair-normalized p from both asks. Reuse native curve. For provider only use other distinct same-snapshot strikes with valid quotes at or before the selected quote and matched named team/Over axis. Historical fixed NBA scales from prior owner, no new scale fits. May use provider saved score specifically on identical provider target. If absent, score slot = market.",
+  "pricing": "Provider panels are earlier than exact T−15. Only provider binary where both outcomes on the same ticker, same game, cutoff, terms, labels and observed native outcome has an eligible settlement for training. Complementary team-YES winner purchases have no two-sided native settlement witness for this release.",
+  "calibration": "After 25 usable strictly prior rows, fit all coefficients using RMS-scaled covariates (floor .1), penalized log likelihood with penalty 1,4,16 (primary),64 on all coefficients. No base-model refit. Publish individual recipe totals including matched control, discordances, Wilson intervals, earlier-fit and fallback counts and clocks. Replay held label flip checks.",
+  "timing": "Registration precedes scoring this NBA receiver. Some current-season outcomes were already known through prior work. Frozen choices are retrospective and remain separate from canonical release nominations or original public predictions."
+}

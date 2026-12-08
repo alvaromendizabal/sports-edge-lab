@@ -1,0 +1,25 @@
+{
+  "registered_at_utc": "2026-12-08 05:39:21 UTC",
+  "base": "f8a78a2b5c223bf3f216f022d312177d058dfa75",
+  "study": "December 7 NCAA donor receipt recovery and matched validation",
+  "population": "All graded project certified native, observed native and observed provider cohorts independently per league and market at signed checkpoint, including release-eligible supplemental rows. Frozen selected contracts and original forecast clocks. No changes of selection, outcomes, teams, lines or payout rules.",
+  "exposure": "Retrospective on an already exposed validation population. No championship or prospective proof.",
+  "controls": [
+    "same selected contract normalized cheapest-to-win purchase market favorite; retain signed prior control on exact tie",
+    "archived project original vote with matched same-contract market fallback per registered family, including latest underlying issue"
+  ],
+  "families": {
+    "neighbors": "NFL_NATIVE_NEIGHBORS_KEY_NUMBERS_R1 via FBS and NBA. Signed native exact-cutoff menu pairs or original same-snapshot provider pairs for observed cohort only. Map to integer economic threshold on home-margin/total axis, invert away spreads on integer axis, collapse duplicate thresholds by equal vote, exclude held threshold, bracket with nearest surviving levels. Interpolate probabilities by prior-division tournament integer score mass with +1 per integer, both margin signs. Pure interpolation and equal blend with normalized selected price. For winner extend to home margin >=1 using simultaneous signed spread book; match identity and cutoff. Fallback to original market for missing input.",
+    "team_tail": "NFL_TEAM_EMPIRICAL_TAIL_8_S5 via NBA, imported donor signal. Fixed separately at earliest schedule cutoff in each ISO Pacific week: prior numerical scores with authentic native confirmation, causal issue clock before freeze and 48 hours after prior scheduled start. Last 272 division scores, minimum 24; last eight games per team, both represented, and five league pseudo-observations. Calibrate on frozen held economic threshold only. Pure empirical tail and equal blend with normalized selected market. Fallback as above."
+  },
+  "policies": [
+    "neighbors_only",
+    "half_neighbors",
+    "tail_only",
+    "half_tail",
+    "archived_vote_else_half_neighbors",
+    "archived_vote_else_half_tail"
+  ],
+  "decision": "Probability above 0.5 positive, below negative; exact tie reuses original matched market side. Prior saved single-source picks counted only when original issue no later than cutoff. No model fitting or parameter selection.",
+  "outputs": "Per league, market, cohort and policy: correct/graded, matched controls, direct and fallback denomination, paired changes; full held decisions including source times and reasons. Coverage figures use original full fixture denominator, distinct from graded cohorts. Prior registry gaps stay explicit."
+}

@@ -1,0 +1,5 @@
+{
+  "status": "Observation after initial source lookup and first-pass grade. Signed fixture rows sometimes reference a missing local selection object. Same-input recovery is independent of held results and leaves both controls and held policies frozen.",
+  "eligibility": "Look for an independently sealed native receipt for the same fixture ID, league, two teams, rule, target ticker, exact quote and schedule cutoff, active predicates, paired asks on selected contract, and signed schedule. Require original held pick economics and rehash the archived exact-close quote bytes. Use earliest observed matching archive receipt with authenticated menu and held pair; break exact reception ties by checksum. No grading outcome used. Preserve original and recovered seal hashes.",
+  "new_final": "California at LMU adds eight target-cohort gaps, zero new grades."
+}

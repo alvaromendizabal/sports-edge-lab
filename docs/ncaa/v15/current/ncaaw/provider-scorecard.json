@@ -1,11 +1,11 @@
 {
-  "all_fixture_market_pairs": 5886,
+  "all_fixture_market_pairs": 5889,
   "announced": 5786,
-  "as_of_utc": "2026-12-08T04:19:50.557584Z",
+  "as_of_utc": "2026-12-08T05:32:34.189028Z",
   "cohort": "2026-27 retrospective validation with a separate provider observation tier",
-  "completed": 1962,
+  "completed": 1963,
   "eligible_current_original_issues_only": true,
-  "gaps": 5261,
+  "gaps": 5264,
   "independent_forward_grades": 0,
   "league": "ncaaw",
   "observations_with_exact_cutoff": 0,
@@ -14,8 +14,8 @@
     "total": 289,
     "winner": 179
   },
-  "owner_archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
-  "owner_run": "20261208T041956517826Z",
+  "owner_archive_sha256": "091c4e379c04d2cd717fff7182e46365a74938fec523a3059ba59cdc2cfad064",
+  "owner_run": "20261208T053240707589Z",
   "policy_registration": "protocols/v15/ncaa/owner.md",
   "policy_scorecards": {
     "spread": {
@@ -605,5 +605,5 @@
       }
     }
   },
-  "verified_members": 3016
+  "verified_members": 3017
 }

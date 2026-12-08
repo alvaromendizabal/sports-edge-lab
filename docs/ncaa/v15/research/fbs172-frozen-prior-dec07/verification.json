@@ -1,0 +1,74 @@
+{
+  "registration_commit": "c3bab9790be36ac3813370e2de25af3f8c170590",
+  "checked_register_commit": "22ddfc4155d1124cf2fefff0019e392183c46a83",
+  "checked_register_entries": 132,
+  "checked_register_blob": "b76076c6e5eec668b18b1eeebfb2e58a2864cc25",
+  "signed_source_native_sha256": "1d274a99f5edf6c501e86fd10d02abf21b131a58e01b88ad57f5facee46b1ceb",
+  "divisions": {
+    "ncaam": {
+      "signed_checkpoint": "20261208T053311708984Z",
+      "signed_archive_sha256": "18055a9209c58be02ec849716aa8e837a8d07e7b0067d9812c6b0c76f20e959d",
+      "historical_provider_observed_excluded_from_native_fit": {
+        "regular": {
+          "winner": 112,
+          "spread": 102,
+          "total": 110
+        },
+        "tournament": {
+          "winner": 39,
+          "spread": 35,
+          "total": 41
+        }
+      },
+      "native_eligible": {
+        "winner": 1,
+        "spread": 1,
+        "total": 1
+      },
+      "verified_final_count": 2014,
+      "source_sha256": {
+        "validation_rows.csv.gz": "0eef595f896b3d6f62278a1bcb1e0869f0762f2f5cca43a3204aa4d73b42ad67",
+        "provider-targets.csv": "e17699fe4174b8bf7ac5f5ed062e9d5aeac5ed38a77cca14de0aea8a27e599a2",
+        "ncaam-prior.csv.gz": "8c622f32bb60037120bdbdf2166f102cda50d63751e875daccbb350e80c7bd3e"
+      }
+    },
+    "ncaaw": {
+      "signed_checkpoint": "20261208T053240707589Z",
+      "signed_archive_sha256": "091c4e379c04d2cd717fff7182e46365a74938fec523a3059ba59cdc2cfad064",
+      "historical_provider_observed_excluded_from_native_fit": {
+        "regular": {
+          "winner": 19
+        },
+        "tournament": {
+          "winner": 54,
+          "spread": 36,
+          "total": 64
+        }
+      },
+      "native_eligible": {
+        "winner": 1,
+        "spread": 1,
+        "total": 1
+      },
+      "verified_final_count": 1963,
+      "source_sha256": {
+        "validation_rows.csv.gz": "71234fa28465071deb715faf3d957b4649c8ed79bd303ac3d4684138bf3793dd",
+        "provider-targets.csv": "160c5450bbce8836045da8cd08498a8e37a2d06cb86ac28b6c0de2d028002bb4",
+        "ncaaw-prior.csv.gz": "10a910359f2f481a094546b00c4ba7805993f696294399a8c2dfb5ac92ef7736"
+      }
+    }
+  },
+  "scorecards": 16,
+  "held_paired_rows": 9035,
+  "missing_fixture_market_evidence_rows": 22781,
+  "new_base_refits": 0,
+  "prospective_decisions": 0,
+  "proven_best": null,
+  "published_sha256": {
+    "missing.csv.gz": "be2a1d588ff2b816da73729996c1a27e2e7a1f00054dc5e901d42ae5a43269e6",
+    "held-decisions.csv.gz": "656a5b9e573900cd0f659cdecb8c3805741252127abd9332970f6d15885612fe",
+    "scorecards.csv": "071c48bcf38989de3839edf0892848259428d28eb1c70f332f2690c28261226a",
+    "historical-selector.csv": "01fa3f94ce977de9fb4be6ba2b9eafeab432bef26a4936864c79f264f0218f10"
+  },
+  "verification": "A second reader recomputed the six prior choices and 16 held scorecards, checked unique fixture/market/evidence keys in all 31,816 matched and missing cells, and reproduced both directions of paired discordance."
+}

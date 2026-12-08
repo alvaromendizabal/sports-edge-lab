@@ -1,0 +1,105 @@
+{
+  "public_commit": "dd6af1f1d828050ec7e41e02ea9597e977ee1bf0",
+  "committed_utc": "2026-12-08T05:42:31Z",
+  "verified_files": 16,
+  "provider_response_envelopes_verified": 6,
+  "fresh_pick_clocks_verified": 6,
+  "files": [
+    {
+      "path": "docs/nba/v15/2026-12-07/board-status.json",
+      "bytes": 167760,
+      "sha256": "62f6e1946fd921cd98ddae8607c20136250057eed62badb0d6bee77babadb22f",
+      "git_blob_sha": "532525f136acb1a6a547efd4cdc01792191e9663"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/following-week-markets.csv",
+      "bytes": 75075,
+      "sha256": "4bc42066ca22b7358c7ef234e15e38464e07db4b1a6479c19da9827cfd574b82",
+      "git_blob_sha": "a2c926d64289410f3dfcc3247684f16b2c9967ba"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/following-week.csv",
+      "bytes": 33496,
+      "sha256": "0bc08a82ca04fce1aba739e08b6c0d085587f0c61b4e88514690725a0c852854",
+      "git_blob_sha": "35f1f60b48e86c8b95760a154a228007f0b51b78"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/following-week.md",
+      "bytes": 52885,
+      "sha256": "35912cdd2c5bc42cd02101b71429008964668aacb2ec57d716b4a68dd4015569",
+      "git_blob_sha": "494661f802a4834846235ff20080634b206eb269"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/full-eight-day-slate.csv",
+      "bytes": 75023,
+      "sha256": "d3e1bc15d8664f1c210f6696716bf529bf15d4307e631cc35a7a1787ed59e432",
+      "git_blob_sha": "46d037c0aacb477ece8b9d2002bf4b749c497e4c"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/pregame-discovery-summary.json",
+      "bytes": 493,
+      "sha256": "c51d59de698ee75857279366f178d1513bb1adafa00f3c781937328973c3ac50",
+      "git_blob_sha": "295c6cd1d6004192f0129b8fdbc8901af540d23d"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/pregame-history/0540z-odds-api/README.md",
+      "bytes": 1746,
+      "sha256": "a652306e6ad40a19bb167663d2aaf3657588b7ba1e958e9710b2a27f692ef9fd",
+      "git_blob_sha": "e0403b087cb8ec839d46eefb743b9bdfa92093d0"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/pregame-history/0540z-odds-api/full-eight-day-slate.csv",
+      "bytes": 75023,
+      "sha256": "d3e1bc15d8664f1c210f6696716bf529bf15d4307e631cc35a7a1787ed59e432",
+      "git_blob_sha": "46d037c0aacb477ece8b9d2002bf4b749c497e4c"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/pregame-history/0540z-odds-api/source.json",
+      "bytes": 4370,
+      "sha256": "da834fd44e969e203ca99fba7ee6a0df40557a3e61b072146918b3f888e27935",
+      "git_blob_sha": "d1eceb77bdd56c522d95081688a1e760da44893c"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/pregame-history/0540z-odds-api/upcoming-markets.csv",
+      "bytes": 68636,
+      "sha256": "724c25019eb6a953f8a1638f531c2ebe8bd111e9808f33a72c3ffc92384c3aae",
+      "git_blob_sha": "1bef3398e9a4e87cbcf68c25911d5d44fc2da23b"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/pregame-market-discovery.csv",
+      "bytes": 38005,
+      "sha256": "1c2bbca070ed0251c78ceb44706c2e779289022a2e664512f882a9471747f38f",
+      "git_blob_sha": "119c76e754993500e93be6bae792a8b09ad52e69"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/upcoming-markets.csv",
+      "bytes": 68636,
+      "sha256": "724c25019eb6a953f8a1638f531c2ebe8bd111e9808f33a72c3ffc92384c3aae",
+      "git_blob_sha": "1bef3398e9a4e87cbcf68c25911d5d44fc2da23b"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/upcoming.csv",
+      "bytes": 25691,
+      "sha256": "3d0b52f1111b96cafe48b8fe9800dfa51d3968d606fb795e06fc92d0bf0eeb8d",
+      "git_blob_sha": "4ed721ae7c820e95a7bc22865b1c5a7f0053f467"
+    },
+    {
+      "path": "docs/nba/v15/2026-12-07/upcoming.md",
+      "bytes": 38021,
+      "sha256": "e840c6f6e359c16fb048b7083de218ec37b576d211e714072500e9b95a915b4a",
+      "git_blob_sha": "76252383f70b4ff9d1bb35bb62c9b0117db2145d"
+    },
+    {
+      "path": "docs/nba/v15/owner-runs/current-board.json",
+      "bytes": 1398,
+      "sha256": "9e4004147ee93da4861be3fdaf49c4b18954dacdb6fb581e8109ef351b81643f",
+      "git_blob_sha": "d0a86807a07cc0b314f49bb02d17ec611708c949"
+    },
+    {
+      "path": "docs/nba/v15/owner-runs/current-board.md",
+      "bytes": 402,
+      "sha256": "5b3558138f79adf4d44da0c7f50c4d383d3d6f650001b49ae5fa5ce49f2027f6",
+      "git_blob_sha": "6eaadd24521bc09747925d6b955b0c26515dbf72"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "HTTP": {
+    "200": 1882,
+    "404": 1
+  },
+  "all_gaps": {
+    "spread": 271,
+    "total": 136,
+    "winner": 109
+  },
+  "archive_stats": {
+    "bulk_fixture_market_receipts": 9551,
+    "bulk_outcomes": 0
+  },
+  "credits": 0,
+  "frozen_decision_hashes": [],
+  "fully_scanned_sources_for_3_markets": 6051,
+  "missing_event_ids": [],
+  "new_combined_or_exact_claim": false,
+  "new_exact_certifications": 0,
+  "new_subscribed_fixture_markets": {
+    "spread": 0,
+    "total": 0,
+    "winner": 0
+  },
+  "official_completed_fixtures": 901,
+  "offsets_minutes_before_registered_t15": [
+    5,
+    15,
+    30,
+    60,
+    180,
+    360,
+    1440
+  ],
+  "original_featured_response_count": 355,
+  "owner_manifest_sha256": "80136227c5735c46492afb60a61249c637faa897494f272b4849ab1d4f54cf69",
+  "prior_graded": {
+    "spread": 630,
+    "total": 765,
+    "winner": 765
+  },
+  "prior_proven_five_minute_rows_reused": 21,
+  "replay": {
+    "spread": {
+      "fixed_correct": 0,
+      "graded": 0,
+      "kalshi_correct": 0,
+      "remaining_missing_excluding_separate_winner_search": 271
+    },
+    "total": {
+      "fixed_correct": 0,
+      "graded": 0,
+      "kalshi_correct": 0,
+      "remaining_missing_excluding_separate_winner_search": 136
+    },
+    "winner": {
+      "fixed_correct": 0,
+      "graded": 0,
+      "kalshi_correct": 0,
+      "remaining_missing_excluding_separate_winner_search": 109
+    }
+  },
+  "requested_scope": {
+    "spread": 271,
+    "total": 136,
+    "winner": 136
+  },
+  "requests": 1883,
+  "reused_api_cache": 800,
+  "selected": {},
+  "separate_expanded_winner_sweep": [
+    "401856658",
+    "401856668",
+    "401856771",
+    "401856774",
+    "401856789",
+    "401856791",
+    "401856803",
+    "401858220",
+    "401858237",
+    "401858432",
+    "401858446",
+    "401858454",
+    "401858455",
+    "401858456",
+    "401860879",
+    "401860890",
+    "401862772",
+    "401862777",
+    "401864494",
+    "401864499",
+    "401864504",
+    "401866411",
+    "401866413",
+    "401867973",
+    "401869129",
+    "401869955",
+    "401871046"
+  ],
+  "source_sha256": "e01316c588fc15ce2e4d21204d4ac4c351cc20ec482a799be2c3e6e68917a9d2",
+  "source_utc": "2026-12-08T05:49:02.445085+00:00"
+}

@@ -58,11 +58,11 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 <!-- NBA_V15_CURRENT -->
 ## NBA · December 7 validation and pregame picks
 
-All **340 completed games** have fixture, market and coverage records. The highest same-season results on verified exact T−15 contracts were **233/338 winners, 195/338 observed spreads and 202/338 observed totals**. Kalshi scored 225/338, 184/338 and 193/338 on those same contracts. The models chosen using the prior season scored 225/338, 161/338 and 193/338. On market-wide proven lines, the same-season leaders scored 153/259 spreads and 74/126 totals, against Kalshi’s 148/259 and 72/126.
+[Live NBA board and quote times](docs/nba/v15/owner-runs/current-board.md) · [Latest verified production return](docs/nba/v15/owner-runs/README.md) · [NBA V15 results, missing data and research](docs/nba/v15/README.md)
 
-The December 7–14 Pacific board covers **45 games and 135 slots**. It includes six new Kalshi selections, 18 previously published selections, 12 pre-tip originals for games now completed, and 99 entries with a specific missing input. The new prices were observed at 04:25:58 UTC and the model sides were issued at 04:26:07 UTC on December 8.
+The December 7 validation includes **340/340 completed games**. On the 338 exact T−15 games with matched two-sided prices, the earlier-season choices scored 225 winners, 161 observed spreads and 193 observed totals. Kalshi scored 225, 184 and 193 on those contracts. The highest same-season results were 233, 195 and 202 respectively. On market-wide proven lines the same-season highs were 153/259 spreads and 74/126 totals, against Kalshi’s 148/259 and 72/126. [Matched scorecard and all denominators](docs/nba/v15/2026-12-07/owner-scorecard.md)
 
-[Matched scorecards and original issues](docs/nba/v15/2026-12-07/validation-0417/README.md) · [All 340 completed fixtures](docs/nba/v15/2026-12-07/validation-0417/completed-fixtures.csv) · [Every missing native pair or unresolved rival](docs/nba/v15/2026-12-07/validation-0417/missing-native-quotes.csv.gz) · [Eight-day picks and missing inputs](docs/nba/v15/2026-12-07/pregame-history/0426z-odds-api/README.md)
+The 9:40 p.m. Pacific board covers **45/45 games and 135/135 market slots**. It has six new selections, 18 prior selections, 12 pre-tip originals for completed games and 99 specific missing inputs. The six new quotes are from 05:40:14 UTC and the model issued them at 05:40:39 UTC on December 8. [All games and missing inputs](docs/nba/v15/2026-12-07/full-eight-day-slate.csv) · [Archived board and original clocks](docs/nba/v15/2026-12-07/pregame-history/0540z-odds-api/README.md)
 <!-- /NBA_V15_CURRENT -->
 
 

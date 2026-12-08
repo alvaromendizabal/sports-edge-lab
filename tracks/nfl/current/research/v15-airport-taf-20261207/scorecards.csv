@@ -1,0 +1,73 @@
+policy,market,population,graded,correct,control_correct,direct_weather,prediction_ties,accuracy,control_accuracy
+saved receiver,spread,observed,193,85,100,105,0,0.44041451,0.51813472
+saved receiver,spread,verified exact,192,85,99,104,0,0.44270833,0.51562500
+saved receiver,spread,market-wide certified,178,79,91,98,0,0.44382022,0.51123596
+saved receiver,spread,market-wide certified exact,178,79,91,98,0,0.44382022,0.51123596
+outdoor intercept,spread,observed,193,85,100,105,0,0.44041451,0.51813472
+outdoor intercept,spread,verified exact,192,85,99,104,0,0.44270833,0.51562500
+outdoor intercept,spread,market-wide certified,178,79,91,98,0,0.44382022,0.51123596
+outdoor intercept,spread,market-wide certified exact,178,79,91,98,0,0.44382022,0.51123596
+full weather,spread,observed,193,86,100,105,0,0.44559585,0.51813472
+full weather,spread,verified exact,192,86,99,104,0,0.44791667,0.51562500
+full weather,spread,market-wide certified,178,80,91,98,0,0.44943820,0.51123596
+full weather,spread,market-wide certified exact,178,80,91,98,0,0.44943820,0.51123596
+omit wind,spread,observed,193,85,100,105,0,0.44041451,0.51813472
+omit wind,spread,verified exact,192,85,99,104,0,0.44270833,0.51562500
+omit wind,spread,market-wide certified,178,79,91,98,0,0.44382022,0.51123596
+omit wind,spread,market-wide certified exact,178,79,91,98,0,0.44382022,0.51123596
+omit gust,spread,observed,193,86,100,105,0,0.44559585,0.51813472
+omit gust,spread,verified exact,192,86,99,104,0,0.44791667,0.51562500
+omit gust,spread,market-wide certified,178,80,91,98,0,0.44943820,0.51123596
+omit gust,spread,market-wide certified exact,178,80,91,98,0,0.44943820,0.51123596
+omit precipitation,spread,observed,193,87,100,105,0,0.45077720,0.51813472
+omit precipitation,spread,verified exact,192,87,99,104,0,0.45312500,0.51562500
+omit precipitation,spread,market-wide certified,178,81,91,98,0,0.45505618,0.51123596
+omit precipitation,spread,market-wide certified exact,178,81,91,98,0,0.45505618,0.51123596
+saved receiver,total,observed,193,90,101,105,0,0.46632124,0.52331606
+saved receiver,total,verified exact,192,89,101,104,0,0.46354167,0.52604167
+outdoor intercept,total,observed,193,85,101,105,0,0.44041451,0.52331606
+outdoor intercept,total,verified exact,192,84,101,104,0,0.43750000,0.52604167
+full weather,total,observed,193,90,101,105,0,0.46632124,0.52331606
+full weather,total,verified exact,192,89,101,104,0,0.46354167,0.52604167
+omit wind,total,observed,193,90,101,105,0,0.46632124,0.52331606
+omit wind,total,verified exact,192,89,101,104,0,0.46354167,0.52604167
+omit gust,total,observed,193,86,101,105,0,0.44559585,0.52331606
+omit gust,total,verified exact,192,85,101,104,0,0.44270833,0.52604167
+omit precipitation,total,observed,193,91,101,105,0,0.47150259,0.52331606
+omit precipitation,total,verified exact,192,90,101,104,0,0.46875000,0.52604167
+saved receiver,winner,observed,192,120,130,104,0,0.62500000,0.67708333
+saved receiver,winner,verified exact,191,119,129,103,0,0.62303665,0.67539267
+saved receiver,winner,market-wide certified,191,119,129,103,0,0.62303665,0.67539267
+saved receiver,winner,market-wide certified exact,191,119,129,103,0,0.62303665,0.67539267
+outdoor intercept,winner,observed,192,119,130,104,0,0.61979167,0.67708333
+outdoor intercept,winner,verified exact,191,118,129,103,0,0.61780105,0.67539267
+outdoor intercept,winner,market-wide certified,191,118,129,103,0,0.61780105,0.67539267
+outdoor intercept,winner,market-wide certified exact,191,118,129,103,0,0.61780105,0.67539267
+full weather,winner,observed,192,122,130,104,0,0.63541667,0.67708333
+full weather,winner,verified exact,191,121,129,103,0,0.63350785,0.67539267
+full weather,winner,market-wide certified,191,121,129,103,0,0.63350785,0.67539267
+full weather,winner,market-wide certified exact,191,121,129,103,0,0.63350785,0.67539267
+omit wind,winner,observed,192,120,130,104,0,0.62500000,0.67708333
+omit wind,winner,verified exact,191,119,129,103,0,0.62303665,0.67539267
+omit wind,winner,market-wide certified,191,119,129,103,0,0.62303665,0.67539267
+omit wind,winner,market-wide certified exact,191,119,129,103,0,0.62303665,0.67539267
+omit gust,winner,observed,192,122,130,104,0,0.63541667,0.67708333
+omit gust,winner,verified exact,191,121,129,103,0,0.63350785,0.67539267
+omit gust,winner,market-wide certified,191,121,129,103,0,0.63350785,0.67539267
+omit gust,winner,market-wide certified exact,191,121,129,103,0,0.63350785,0.67539267
+omit precipitation,winner,observed,192,122,130,104,0,0.63541667,0.67708333
+omit precipitation,winner,verified exact,191,121,129,103,0,0.63350785,0.67539267
+omit precipitation,winner,market-wide certified,191,121,129,103,0,0.63350785,0.67539267
+omit precipitation,winner,market-wide certified exact,191,121,129,103,0,0.63350785,0.67539267
+saved receiver,total,market-wide certified,175,81,89,97,0,0.46285714,0.50857143
+saved receiver,total,market-wide certified exact,175,81,89,97,0,0.46285714,0.50857143
+outdoor intercept,total,market-wide certified,175,76,89,97,0,0.43428571,0.50857143
+outdoor intercept,total,market-wide certified exact,175,76,89,97,0,0.43428571,0.50857143
+full weather,total,market-wide certified,175,81,89,97,0,0.46285714,0.50857143
+full weather,total,market-wide certified exact,175,81,89,97,0,0.46285714,0.50857143
+omit wind,total,market-wide certified,175,81,89,97,0,0.46285714,0.50857143
+omit wind,total,market-wide certified exact,175,81,89,97,0,0.46285714,0.50857143
+omit gust,total,market-wide certified,175,78,89,97,0,0.44571429,0.50857143
+omit gust,total,market-wide certified exact,175,78,89,97,0,0.44571429,0.50857143
+omit precipitation,total,market-wide certified,175,81,89,97,0,0.46285714,0.50857143
+omit precipitation,total,market-wide certified exact,175,81,89,97,0,0.46285714,0.50857143

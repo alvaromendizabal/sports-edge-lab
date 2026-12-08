@@ -1,0 +1,17 @@
+division,market,evidence,prior_native_training,required_for_offset,model_fits,selector,selector_correct,graded,kalshi_correct,donor_offset_fallback_correct,model_only,kalshi_only,direct_prior_four,unavailable_direct_vote,control_decisions,completed_without_matched_contract
+ncaam,winner,verified,1,25,0,shorter_payout,586,818,586,586,0,0,0,0,818,1196
+ncaam,winner,provider_observed,1,25,0,shorter_payout,920,1246,920,920,0,0,0,0,1246,768
+ncaam,spread,certified,1,25,0,shorter_payout,100,198,100,100,0,0,0,0,198,1816
+ncaam,spread,observed,1,25,0,shorter_payout,671,1189,671,671,0,0,0,0,1189,825
+ncaam,spread,provider_observed,1,25,0,shorter_payout,618,1124,618,618,0,0,0,0,1124,890
+ncaam,total,certified,1,25,0,shorter_payout,99,189,99,99,0,0,0,0,189,1825
+ncaam,total,observed,1,25,0,shorter_payout,680,1206,680,680,0,0,0,0,1206,808
+ncaam,total,provider_observed,1,25,0,shorter_payout,707,1354,707,707,0,0,0,0,1354,660
+ncaaw,winner,verified,1,25,0,prior_four_means,156,196,156,156,0,0,10,186,186,1767
+ncaaw,winner,provider_observed,1,25,0,prior_four_means,154,179,153,153,1,0,9,170,170,1784
+ncaaw,spread,certified,1,25,0,prior_four_means,54,102,55,55,0,1,5,97,97,1861
+ncaaw,spread,observed,1,25,0,prior_four_means,246,374,248,248,0,2,11,363,363,1589
+ncaaw,spread,provider_observed,1,25,0,prior_four_means,88,152,89,89,0,1,8,144,144,1811
+ncaaw,total,certified,1,25,0,shorter_payout,40,71,40,40,0,0,0,0,71,1892
+ncaaw,total,observed,1,25,0,shorter_payout,254,377,254,254,0,0,0,0,377,1586
+ncaaw,total,provider_observed,1,25,0,shorter_payout,144,260,144,144,0,0,0,0,260,1703

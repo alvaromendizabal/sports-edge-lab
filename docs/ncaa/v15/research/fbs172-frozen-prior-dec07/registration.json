@@ -1,0 +1,20 @@
+{
+  "study": "NCAA_V15_FBS172_PRIOR_SEASON_OFFSET_AND_SELECTOR_R1",
+  "donor": "FBS_V172_PRIOR_SEASON_ARCHIVE_AND_ALTERNATE_CALIBRATION_R1",
+  "donor_register_entries": 132,
+  "donor_register_commit": "22ddfc4155d1124cf2fefff0019e392183c46a83",
+  "scope": "Separate 2026–27 Division I men and women. This receiver is registered after general 2026 data exposure and ahead of its joining and replay. No prospective claim.",
+  "rules": [
+    "Reproduce FBS V172's strictly earlier-season fits and fewer-than-25 eligible earlier native training observations fallback to the same-contract shorter-payout control. Count and authenticate 2025–26 native winner, spread and total independently from the project archive. Observed provider evidence is counted separately and cannot train the exact-native donor fit. If any market has at least 25 native observations, fit the signed V172 feature designs with frozen prior-season inputs and report separately any missing group.",
+    "For the prior-season selector, include the two shared routes with independently reconstructible 2025–26 native outputs: the target's own Kalshi control and the archived four-prior tournament points route, using control where a timely original score prediction is unavailable. For each division and market freeze the greater 2025–26 native correct count on common graded targets. Resolve ties in favor of control; no common calibrated probability score exists for all historical routes. Document this limited two-route receiver and its one-game sensitivity.",
+    "Evaluate each frozen selection with the matching prior-four earlier-only points recipe on 2026–27 certified and best-observed native panels, verified winner, and separately the provider-observed panels. Match game, original contract, cutoff, target label, outcome and control to the existing decision records before grading. If no saved points vote exists, take the eligible target control. Publish aggregate correct/graded, Kalshi correct, paired discordances, original direct-vote and fallback counts, every target with a specific missing control or input, and clock/identity digests. Keep the 2026 outcome out of arm selection. Calibrations, constituent curves and archive expert results previously evaluated remain in their named reports."
+  ],
+  "sources": [
+    "/private/native-historical.json: authenticated six prior native market rows",
+    "/private/regular and /private/tournament: earlier provider strata, counted separately",
+    "two December 8 verified 2026–27 signed owner returns",
+    "registered NCAA prior-four receiver decision rows and raw source market grading rows"
+  ],
+  "publication": "Public aggregates, per-contract verification identities and reasons, and source hashes only. No paid raw provider bodies are published.",
+  "canonical_promotion": false
+}
