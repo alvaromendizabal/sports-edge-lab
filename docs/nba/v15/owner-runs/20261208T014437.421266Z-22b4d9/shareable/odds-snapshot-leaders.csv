@@ -1,0 +1,4 @@
+market_type,method,correct,graded,market,season,family,timing_lane,accuracy,direct,fallback,matched_control_correct,model_only_correct,control_only_correct,additional_correct_for_70pct
+spread,nba_fbs_team8_half_ask,192,336,spread,2026-27,signed law or registered team-score policy,pre-cutoff sources,0.5714285714285714,336,0,180,89,77,44
+total,b101_6de7414e7261bdcc7ed4f85942dfa0b026bdf24c48b02e1297b8ceb569bf77c9_recorded_pregame,200,336,total,2026-27,sklearn_linear,recorded_pregame,0.5952380952380952,110,226,191,34,25,36
+winner,b101_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90_recorded_pregame,229,333,winner,2026-27,pytorch_mlp,recorded_pregame,0.6876876876876877,107,226,222,16,9,5
