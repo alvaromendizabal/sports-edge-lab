@@ -1,0 +1,90 @@
+{
+  "url": "https://sdataprod.ncaa.com/?extensions=%7B%22persistedQuery%22%3A%7B%22sha256Hash%22%3A%227287cda610a9326931931080cb3a604828febe6fe3c9016a7e4a36db99efdb7c%22%2C%22version%22%3A1%7D%7D&variables=%7B%22contestDate%22%3A%222026%2F12%2F08%22%2C%22division%22%3A1%2C%22seasonYear%22%3A2026%2C%22sportCode%22%3A%22WBB%22%7D",
+  "observed_at": "2026-12-08T18:06:25.477604+00:00",
+  "sha256": "cff1ed7375eace0336299045a8905b2a9c982fa3c4d5f5bdcea2cfa292ae1834",
+  "source_http_date": "Tue, 08 Dec 2026 18:06:25 GMT",
+  "games": [
+    {
+      "id": "ncaaw:ncaa:contest:6646742",
+      "native_id": "6646742",
+      "teams": {
+        "home": {
+          "id": "ncaaw:ncaa:team:seoname:bucknell",
+          "label": "Bucknell",
+          "aliases": [
+            "Bucknell"
+          ],
+          "score": 79,
+          "conference": "patriot",
+          "division": null,
+          "native_token": "bucknell"
+        },
+        "away": {
+          "id": "ncaaw:ncaa:team:seoname:susquehanna",
+          "label": "Susquehanna",
+          "aliases": [
+            "Susquehanna"
+          ],
+          "score": 24,
+          "conference": "landmark",
+          "division": null,
+          "native_token": "susquehanna"
+        }
+      },
+      "day": "2026-12-08",
+      "tip": "2026-12-08T16:00:00Z",
+      "status": "completed",
+      "raw_state": "final",
+      "source_context": {
+        "championship_id": null,
+        "bracket_id": null,
+        "is_championship": false,
+        "round": null,
+        "round_number": null,
+        "stage": 1,
+        "display": "FINAL"
+      }
+    },
+    {
+      "id": "ncaaw:ncaa:contest:6647474",
+      "native_id": "6647474",
+      "teams": {
+        "home": {
+          "id": "ncaaw:ncaa:team:seoname:norfolk-st",
+          "label": "Norfolk St.",
+          "aliases": [
+            "Norfolk St."
+          ],
+          "score": 74,
+          "conference": "meac",
+          "division": null,
+          "native_token": "norfolk-st"
+        },
+        "away": {
+          "id": "ncaaw:ncaa:team:seoname:chowan",
+          "label": "Chowan",
+          "aliases": [
+            "Chowan"
+          ],
+          "score": 45,
+          "conference": "conference-carolinas",
+          "division": null,
+          "native_token": "chowan"
+        }
+      },
+      "day": "2026-12-08",
+      "tip": "2026-12-08T16:00:00Z",
+      "status": "completed",
+      "raw_state": "final",
+      "source_context": {
+        "championship_id": null,
+        "bracket_id": null,
+        "is_championship": false,
+        "round": null,
+        "round_number": null,
+        "stage": 1,
+        "display": "FINAL"
+      }
+    }
+  ]
+}
