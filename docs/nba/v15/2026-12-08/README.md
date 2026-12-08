@@ -16,7 +16,7 @@ All 340 completed games have an eligible historical pair and a grade for each ma
 | Spread | NFL team-score tail blended with the NBA market | 196 / 144 (57.65%) | 185/340 (54.41%) | 162/340 | 42 |
 | Total | Rest-only XGBoost and two linear market/basketball models tied | 204 / 136 (60.00%) | 195/340 (57.35%) | 195/340 | 34 |
 
-These leaders were selected with 2026–27 results visible. The model chosen using two earlier seasons for winners scored 227/340. Among genuine, published pregame picks with matched settlements, winners scored 2/4 against 3/4, spreads 2/4 against 4/4 and totals 1/4 against 3/4. Predictive superiority remains unproven. [Model identities and paired uncertainty](closest-matched/README.md) · [Subscription-only models and identical-contract controls](subscription-positive/README.md)
+These leaders were selected with 2026–27 results visible. The model chosen using two earlier seasons for winners scored 227/340. Among genuine, published pregame picks with matched settlements, winners scored 2/4 against 3/4, spreads 2/4 against 4/4 and totals 1/4 against 3/4. Predictive superiority remains unproven. [Current model identities and paired uncertainty](season-results.md) · [Subscription-only models and identical-contract controls](subscription-positive/README.md)
 
 ## Historical prices and listings
 
@@ -30,6 +30,6 @@ The owner repriced 49,082 saved forecasts and verified 11 fields per row. That r
 
 ## December 8–15 pregame board
 
-The 10:55:13 a.m. Pacific issue used Kalshi subscription quotes updated at 10:54:53. Across the 43 games, six fresh picks, 18 earlier issues and 105 explicit missing inputs account for every market. [All picks and probabilities](upcoming.md) · [Every quote and issue time](upcoming-markets.csv) · [Following week](following-week.md)
+The 11:58:54 a.m. Pacific issue used 103 two-sided Kalshi subscription quote pairs updated at 11:58:50. Across the 43 games, six fresh picks, 18 earlier issues and 105 explicit missing inputs account for every market. [All picks and probabilities](upcoming.md) · [Every quote and issue time](upcoming-markets.csv) · [Following week](following-week.md)
 
 [Qualified R9 release](release-6097f741fdbe.md) · [All 30 runtime steps and 12 nested studies](progress-6097f741fdbe.md)
