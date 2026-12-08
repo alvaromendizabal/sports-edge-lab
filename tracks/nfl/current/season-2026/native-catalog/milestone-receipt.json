@@ -1,0 +1,14 @@
+{
+  "captured_utc": "2026-12-08T17:12:09.322170+00:00",
+  "filter": "Sports/NFL/football_game; minimum start 2026-03-01 UTC",
+  "items": 273,
+  "pages": [
+    {
+      "response_sha256": "4140ce35a912c992123bd834d5d40c998d1b43df631c405bfae5ec9d514200e6",
+      "server_date": "Tue, 08 Dec 2026 17:12:08 GMT",
+      "rows": 273,
+      "has_next": false
+    }
+  ],
+  "cursor_exhausted": true
+}

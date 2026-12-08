@@ -1,0 +1,78 @@
+{
+  "capture_utc": "2026-12-08T17:11:34.431201+00:00",
+  "catalog_complete_for_series": [
+    "KXNFLGAME",
+    "KXNFLSPREAD",
+    "KXNFLTOTAL"
+  ],
+  "separate_milestone_capture_utc": "2026-12-08T17:12:09.322170+00:00",
+  "all_series_cursors_exhausted": true,
+  "regular": {
+    "official_games": 272,
+    "with_milestone": 224,
+    "with_any_full_game_listing": 224,
+    "games_by_market": {
+      "winner": 224,
+      "spread": 208,
+      "total": 208
+    },
+    "active_games_by_market": {
+      "winner": 31,
+      "spread": 15,
+      "total": 15
+    },
+    "contracts_by_market": {
+      "winner": 448,
+      "spread": 5686,
+      "total": 4230
+    },
+    "active_contracts_by_market": {
+      "winner": 62,
+      "spread": 385,
+      "total": 285
+    }
+  },
+  "preseason": {
+    "official_games": 49,
+    "with_milestone": 49,
+    "with_any_full_game_listing": 49,
+    "games_by_market": {
+      "winner": 49,
+      "spread": 49,
+      "total": 49
+    },
+    "active_games_by_market": {
+      "winner": 0,
+      "spread": 0,
+      "total": 0
+    },
+    "contracts_by_market": {
+      "winner": 98,
+      "spread": 1203,
+      "total": 939
+    },
+    "active_contracts_by_market": {
+      "winner": 0,
+      "spread": 0,
+      "total": 0
+    }
+  },
+  "current_named_fixture_contracts": 12604,
+  "all_season_ticker_keys": 26608,
+  "all_years_series_event_ids": 1722,
+  "all_years_event_suffixes": 609,
+  "current_milestones": 273,
+  "linked_events_across_market_types": 15783,
+  "current_scope_unmatched": 0,
+  "unmatched_milestones": 0,
+  "official_phase_precedence": [
+    {
+      "game_id": "2026_PRE_0_CAR_ARI",
+      "exchange_phase": "REG",
+      "official_phase": "PRE"
+    }
+  ],
+  "kickoff_clock_differences": [],
+  "api_requests_including_archive_cutoff_and_milestones": 43,
+  "prices_used_from_exchange": 0
+}
