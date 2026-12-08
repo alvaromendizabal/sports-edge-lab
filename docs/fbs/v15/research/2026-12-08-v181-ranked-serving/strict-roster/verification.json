@@ -1,0 +1,25 @@
+{
+  "fixtures": 901,
+  "source_model_count": 3,
+  "contracts": 2692,
+  "decisions": 16152,
+  "scorecards": 123,
+  "calibration_rows": {
+    "Joint148 football ridge since 2020": 1853,
+    "Joint148 football extra_trees since 2020": 1853,
+    "Joint148 football ridge since 2016": 1853
+  },
+  "no_refits": true,
+  "new_prospective_grades": 0,
+  "common": {
+    "three_observed": 890,
+    "three_quote_clock_exact": 806,
+    "three_certified": 471,
+    "three_within_five_minutes": 876
+  },
+  "sha256": {
+    "scorecards.csv": "0eca11c01847bbdb573eac4ecea87a98393242f52e14bba0c5b1e7c816402ca8",
+    "every-fixture.csv": "34b0fc52e094d1f4f0031d6a0ada2baa5308b3ef3fa82b1601d6428b71bd61ce",
+    "signed-decisions.csv.gz": "6162c97ce07b3260e697cec592138672c8d684e8019793c7fa006d0d064db0a0"
+  }
+}
