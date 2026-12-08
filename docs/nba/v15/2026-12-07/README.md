@@ -18,6 +18,8 @@ The native rule text identifies two additional comparable full-game products. Th
 
 ## Earlier primary-series results
 
+The expanded historical receiver has recovered all **2,460/2,460 authenticated native source responses**. The source ZIP has SHA-256 `1c87a6f7ebcaae7359869887a5a53415d56b24e33948f32a4500c47e6e2b0b5f`. The candidate executable has SHA-256 `80cfada589d0cdd7720362ecfe81e67e9a42a8a698835c7074a5d9d07f087722`. Release status is **qualification pending** for its cold, warm and interrupted/resumed runs. The most recent qualified production release remains the one recorded in the launch section below.
+
 The 23:22 UTC production scorecard certified spreads on 257 fixtures and totals on 248 within the original three native series (winner, spread and total). A second full-game total series and terminal winning-margin spreads add 44,164 comparable listings. The expanded exact-T−15 audit covers 65,668 strikes across 336 completed games. The following primary-series percentages retain their original denominators.
 
 A post-run FBS score-transport study verified 34,621 matched calls under seven rules, with 201 earlier-week freezes and 102 scorecards in the original venue-series population. The new highest primary-series certified spread score was **152/257**, against Kalshi’s 146. The new observed spread score was **193/336**, against 182. Its inclusion leaves the earlier observed 195/336 unchanged. [Receiving study](fbs-points.md) · [Validation tables](fbs-points-validation.csv) · [Independent direct-replay proof](fbs-points-source-parity.json)
