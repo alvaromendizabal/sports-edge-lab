@@ -1,0 +1,33 @@
+{
+  "league": "ncaam",
+  "panels": [
+    {
+      "panel": "outright",
+      "settings": 1432,
+      "fixture_markets": 2014,
+      "changed_votes": 0,
+      "changed_weekly_locks": 0
+    },
+    {
+      "panel": "winner",
+      "settings": 1432,
+      "fixture_markets": 1454,
+      "changed_votes": 0,
+      "changed_weekly_locks": 0
+    },
+    {
+      "panel": "spread",
+      "settings": 1083,
+      "fixture_markets": 1541,
+      "changed_votes": 0,
+      "changed_weekly_locks": 0
+    },
+    {
+      "panel": "total",
+      "settings": 1079,
+      "fixture_markets": 1605,
+      "changed_votes": 0,
+      "changed_weekly_locks": 0
+    }
+  ]
+}
