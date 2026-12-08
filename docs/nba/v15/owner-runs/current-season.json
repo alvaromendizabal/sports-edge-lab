@@ -1,0 +1,654 @@
+{
+  "base_path": "docs/nba/v15/owner-runs/20261208T202238.547884Z-3163cf/shareable/",
+  "completed": 340,
+  "files": {
+    "all-games-one-row.csv": "2394e7494ebb95262769d396fb09d683cd3885b687259593e896b75cb9d4ff9a",
+    "all-games-source-coverage.csv": "5eff8b575a0b7f8611bad971c798a65cceae157feecff0851570ac37defd5e04",
+    "closest-leaders.csv": "d7353c36a0ee82caffb00eaca87db2f9031326c36d01b80ea37ce2f901b43f0b",
+    "full-season-fixtures.csv": "04538c0cd504e699a9b3450f75ddf90e9ce7e2a92b5862ba8199b8febe2e6452",
+    "season-calendar-games.csv.gz": "45895fe8bb24318c066256956c1bf10a93e2930ccb658ad0c18154d559360ea5",
+    "season-calendar-summary.json": "ac0019f76e7d7f7d254b40f471f03e4a2e78451d5b735e7b51b2b516a6b4bf4b",
+    "season-market-index.json": "1401d61f00993dd9773d7f7562778ad7d74b08ae6a6d8b5bf5ccfc4e93a9c43e",
+    "season-markets.csv.gz": "58d005e254593da415f5e63169e5efefeed16aa9dcd474d2d3a8d1b16f9be570",
+    "season-model-graded-games.csv.gz": "39d586080fc0156bb091808799b41a27364f639c03d32e1df3186c7127d20c0c",
+    "season-model-leaders.csv": "193d48e088cb06b1a67582af9d9339da7e614bb3793725c16537d942b46392e5",
+    "transfer-validation.csv": "4a4fcf33fa98d1c73d84558ae675498f9e129fe73f699d04d23174aba2daab0f"
+  },
+  "fixtures": 1231,
+  "generated_utc": "2026-12-08T20:25:59.940239Z",
+  "owner_sha256": "ee09e90cf96532a43f83ba225abf37a76886e28bda8a8297e5b3f84604fdd3bd",
+  "progress": {
+    "at_utc": "2026-12-08T20:26:56.397136+00:00",
+    "elapsed_seconds": 261.209,
+    "event": "exit",
+    "events": 765,
+    "exit_status": "completed",
+    "failed": 0,
+    "journal_sha256": "e690cd3ce770aa3a321f2eb7a8fd87638ea05765a97e49c69856c2e542c02fff",
+    "stages_complete": 5,
+    "steps": [
+      {
+        "activity": "Verify package assets and protocols",
+        "completed": true,
+        "done": 172,
+        "elapsed_seconds": 2.114,
+        "label": "Verify the installed release and protocol files",
+        "stage": 1,
+        "stage_name": "Recover the owner and issue pregame picks",
+        "step": 1,
+        "total": 172,
+        "unit": "files"
+      },
+      {
+        "activity": "Verify and restore source capsule",
+        "completed": true,
+        "done": 5063,
+        "elapsed_seconds": 1.091,
+        "label": "Recover the newest verified return and source capsule",
+        "stage": 1,
+        "stage_name": "Recover the owner and issue pregame picks",
+        "step": 2,
+        "total": 5063,
+        "unit": "members"
+      },
+      {
+        "activity": "Check predecessor and placement",
+        "completed": true,
+        "done": 2,
+        "elapsed_seconds": 0.145,
+        "label": "Verify owner state and predecessor",
+        "stage": 1,
+        "stage_name": "Recover the owner and issue pregame picks",
+        "step": 3,
+        "total": 2,
+        "unit": "checks"
+      },
+      {
+        "activity": "Reconcile the official schedule",
+        "completed": true,
+        "done": 1,
+        "elapsed_seconds": 8.533,
+        "label": "Reconcile the official schedule",
+        "stage": 1,
+        "stage_name": "Recover the owner and issue pregame picks",
+        "step": 4,
+        "total": 1,
+        "unit": "censuses"
+      },
+      {
+        "activity": "Reprice saved NBA forecasts on provider-listed pairs",
+        "completed": true,
+        "done": 255,
+        "elapsed_seconds": 2.239,
+        "label": "Price upcoming games with The Odds API Kalshi offers",
+        "stage": 1,
+        "stage_name": "Recover the owner and issue pregame picks",
+        "step": 5,
+        "total": 255,
+        "unit": "fixture-markets"
+      },
+      {
+        "activity": "Read back published NBA files from GitHub",
+        "completed": true,
+        "done": 25,
+        "elapsed_seconds": 10.535,
+        "label": "Save and publish the timestamped pregame board",
+        "stage": 1,
+        "stage_name": "Recover the owner and issue pregame picks",
+        "step": 6,
+        "total": 25,
+        "unit": "files"
+      },
+      {
+        "activity": "Select and seal the exact T\u221215 contracts for every completed game",
+        "completed": true,
+        "done": 340,
+        "elapsed_seconds": 24.647,
+        "label": "Recover and seal completed-game cutoff evidence",
+        "stage": 2,
+        "stage_name": "Build exact and provider-observed fixture ledgers",
+        "step": 1,
+        "total": 340,
+        "unit": "fixtures"
+      },
+      {
+        "activity": "Check original issues against timing lanes",
+        "completed": true,
+        "done": 267,
+        "elapsed_seconds": 0.447,
+        "label": "Recover previous public issues and grade eligible originals",
+        "stage": 2,
+        "stage_name": "Build exact and provider-observed fixture ledgers",
+        "step": 2,
+        "total": 267,
+        "unit": "fixture-markets"
+      },
+      {
+        "activity": "Compare original blockers with cutoff and nearby evidence",
+        "completed": true,
+        "done": 390,
+        "elapsed_seconds": 1.122,
+        "label": "Save fixture, target and settlement ledgers",
+        "stage": 2,
+        "stage_name": "Build exact and provider-observed fixture ledgers",
+        "step": 3,
+        "total": 390,
+        "unit": "rivals"
+      },
+      {
+        "activity": "Reconcile open NBA venue event catalogues",
+        "completed": true,
+        "done": 5,
+        "elapsed_seconds": 2.354,
+        "label": "Publish every season fixture and every sealed native strike",
+        "stage": 2,
+        "stage_name": "Build exact and provider-observed fixture ledgers",
+        "step": 4,
+        "total": 5,
+        "unit": "series"
+      },
+      {
+        "activity": "Check event prices for missing featured Kalshi pairs",
+        "completed": true,
+        "done": 10,
+        "elapsed_seconds": 0.393,
+        "label": "Match provider snapshots at or before each official cutoff",
+        "stage": 2,
+        "stage_name": "Build exact and provider-observed fixture ledgers",
+        "step": 5,
+        "total": 10,
+        "unit": "event requests"
+      },
+      {
+        "activity": "Recover original issue bodies and verify their clocks",
+        "completed": true,
+        "done": 44,
+        "elapsed_seconds": 0.106,
+        "label": "Recover pre-cutoff forecast declarations",
+        "stage": 3,
+        "stage_name": "Reprice saved forecasts and validate sides",
+        "step": 1,
+        "total": 44,
+        "unit": "receipts"
+      },
+      {
+        "activity": "Verify saved replay and grade tables",
+        "completed": true,
+        "done": 12,
+        "elapsed_seconds": 0.069,
+        "label": "Reprice saved forecasts and score matched contracts",
+        "stage": 3,
+        "stage_name": "Reprice saved forecasts and validate sides",
+        "step": 2,
+        "total": 12,
+        "unit": "files"
+      },
+      {
+        "activity": "Save scientific checkpoints and eligible previews",
+        "completed": true,
+        "done": 1,
+        "elapsed_seconds": 0.29,
+        "label": "Save scientific checkpoints and eligible previews",
+        "stage": 3,
+        "stage_name": "Reprice saved forecasts and validate sides",
+        "step": 3,
+        "total": 1,
+        "unit": "checkpoints"
+      },
+      {
+        "activity": "Evaluate direct-only family voting by market and timing lane",
+        "completed": true,
+        "done": 2,
+        "elapsed_seconds": 34.004,
+        "label": "Reprice saved forecasts on provider-observed contracts and score matched sides",
+        "stage": 3,
+        "stage_name": "Reprice saved forecasts and validate sides",
+        "step": 4,
+        "total": 2,
+        "unit": "panels"
+      },
+      {
+        "activity": "Reconcile each registered cross-project finding",
+        "completed": true,
+        "done": 213,
+        "elapsed_seconds": 0.311,
+        "label": "Reconcile the shared findings with NBA validation evidence",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 1,
+        "total": 213,
+        "unit": "donor records"
+      },
+      {
+        "activity": "Reprice NBA spreads and totals with prior score errors",
+        "completed": true,
+        "done": 12,
+        "elapsed_seconds": 5.064,
+        "label": "Evaluate preregistered challengers by season and market",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 2,
+        "total": 12,
+        "unit": "season-market tasks"
+      },
+      {
+        "activity": "Reuse verified archived point forecast results",
+        "completed": true,
+        "done": 5808,
+        "elapsed_seconds": 9.199,
+        "label": "Validate saved model families, features and calibration on identical contracts",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 3,
+        "total": 5808,
+        "unit": "model ledgers"
+      },
+      {
+        "activity": "Vote among direct archived NBA model families",
+        "completed": true,
+        "done": 30,
+        "elapsed_seconds": 5.847,
+        "label": "Validate saved NBA pairs, NFL agreement and the FBS direct family vote",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 4,
+        "total": 30,
+        "unit": "season-target lanes"
+      },
+      {
+        "activity": "Freeze the four FBS policies on earlier NBA settlements",
+        "completed": true,
+        "done": 4,
+        "elapsed_seconds": 1.573,
+        "label": "Test native prices on the two neighboring strikes",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 5,
+        "total": 4,
+        "unit": "market populations"
+      },
+      {
+        "activity": "Apply both NFL score-tail settings on frozen NBA weeks",
+        "completed": true,
+        "done": 15,
+        "elapsed_seconds": 2.522,
+        "label": "Test NCAA and NFL team scoring policies on NBA contracts",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 6,
+        "total": 15,
+        "unit": "season-market tasks"
+      },
+      {
+        "activity": "Validate the six FBS scoring rules and NBA opposite-edge control",
+        "completed": true,
+        "done": 15,
+        "elapsed_seconds": 2.523,
+        "label": "Validate the FBS earlier-score policies and the fixed opposite-side rule",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 7,
+        "total": 15,
+        "unit": "season-market tasks"
+      },
+      {
+        "activity": "Select fixed NBA score-law mixtures using earlier native settlements",
+        "completed": true,
+        "done": 9,
+        "elapsed_seconds": 14.844,
+        "label": "Validate archived ensembles and weekly policies on the selected lines",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 8,
+        "total": 9,
+        "unit": "season-market grids"
+      },
+      {
+        "activity": "Grade frozen family nominees and paired feature additions",
+        "completed": true,
+        "done": 2,
+        "elapsed_seconds": 4.308,
+        "label": "Select winner, spread and total policies using only earlier seasons",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 9,
+        "total": 2,
+        "unit": "held price panels"
+      },
+      {
+        "activity": "Validate received probability stacks and family elections through register 208",
+        "completed": true,
+        "done": 5,
+        "elapsed_seconds": 70.251,
+        "label": "Revalidate the new cross-sport findings on signed NBA games",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 10,
+        "total": 5,
+        "unit": "substages"
+      },
+      {
+        "activity": "Match venue event identities to the full season",
+        "completed": true,
+        "done": 1759,
+        "elapsed_seconds": 1.707,
+        "label": "Write scorecards, picks and missing inputs",
+        "stage": 4,
+        "stage_name": "Validate saved research and cross-project strategies",
+        "step": 11,
+        "total": 1759,
+        "unit": "events"
+      },
+      {
+        "activity": "Archive authenticated source cache",
+        "completed": true,
+        "done": 5087,
+        "elapsed_seconds": 1.191,
+        "label": "Archive authenticated source objects",
+        "stage": 5,
+        "stage_name": "Archive, publish and verify the return",
+        "step": 1,
+        "total": 5087,
+        "unit": "files"
+      },
+      {
+        "activity": "Upload and reconstruct return files",
+        "completed": true,
+        "done": 378,
+        "elapsed_seconds": 39.043,
+        "label": "Verify returned files and publish the manifest",
+        "stage": 5,
+        "stage_name": "Archive, publish and verify the return",
+        "step": 2,
+        "total": 378,
+        "unit": "files"
+      },
+      {
+        "activity": "Commit the manifest and verify the durable pointer",
+        "completed": true,
+        "done": 1,
+        "elapsed_seconds": 0.175,
+        "label": "Commit the manifest and verify the durable pointer",
+        "stage": 5,
+        "stage_name": "Archive, publish and verify the return",
+        "step": 3,
+        "total": 1,
+        "unit": "returns"
+      },
+      {
+        "activity": "Verify the publication receipt",
+        "completed": true,
+        "done": 1,
+        "elapsed_seconds": 14.328,
+        "label": "Publish the public NBA edition and verify its destination",
+        "stage": 5,
+        "stage_name": "Archive, publish and verify the return",
+        "step": 4,
+        "total": 1,
+        "unit": "editions"
+      }
+    ],
+    "steps_complete": 30,
+    "steps_remaining": 0,
+    "steps_total": 30,
+    "studies": [
+      {
+        "label": "Season and market challengers",
+        "stage": 4,
+        "step": 2,
+        "studies_total": 3,
+        "study": 1
+      },
+      {
+        "label": "Weekly selection",
+        "stage": 4,
+        "step": 2,
+        "studies_total": 3,
+        "study": 2
+      },
+      {
+        "label": "Score distributions",
+        "stage": 4,
+        "step": 2,
+        "studies_total": 3,
+        "study": 3
+      },
+      {
+        "label": "Archived features and calibration",
+        "stage": 4,
+        "step": 3,
+        "studies_total": 2,
+        "study": 1
+      },
+      {
+        "label": "5,808-model archive",
+        "stage": 4,
+        "step": 3,
+        "studies_total": 2,
+        "study": 2
+      },
+      {
+        "label": "Paired policies",
+        "stage": 4,
+        "step": 4,
+        "studies_total": 2,
+        "study": 1
+      },
+      {
+        "label": "Model-family vote",
+        "stage": 4,
+        "step": 4,
+        "studies_total": 2,
+        "study": 2
+      },
+      {
+        "label": "Neighboring strikes",
+        "stage": 4,
+        "step": 5,
+        "studies_total": 2,
+        "study": 1
+      },
+      {
+        "label": "Weekly four-way comparison",
+        "stage": 4,
+        "step": 5,
+        "studies_total": 2,
+        "study": 2
+      },
+      {
+        "label": "Empirical tail",
+        "stage": 4,
+        "step": 6,
+        "studies_total": 3,
+        "study": 1
+      },
+      {
+        "label": "Score shrinkage",
+        "stage": 4,
+        "step": 6,
+        "studies_total": 3,
+        "study": 2
+      },
+      {
+        "label": "Team scoring tail",
+        "stage": 4,
+        "step": 6,
+        "studies_total": 3,
+        "study": 3
+      },
+      {
+        "label": "Archived FBS ensembles",
+        "stage": 4,
+        "step": 8,
+        "studies_total": 4,
+        "study": 1
+      },
+      {
+        "label": "Earlier-season routing",
+        "stage": 4,
+        "step": 8,
+        "studies_total": 4,
+        "study": 2
+      },
+      {
+        "label": "FBS margin rules",
+        "stage": 4,
+        "step": 8,
+        "studies_total": 4,
+        "study": 3
+      },
+      {
+        "label": "NFL weekly settings",
+        "stage": 4,
+        "step": 8,
+        "studies_total": 4,
+        "study": 4
+      },
+      {
+        "label": "Historical nominees",
+        "stage": 4,
+        "step": 9,
+        "studies_total": 4,
+        "study": 1
+      },
+      {
+        "label": "Full historical archive",
+        "stage": 4,
+        "step": 9,
+        "studies_total": 4,
+        "study": 2
+      },
+      {
+        "label": "Earlier provider prices",
+        "stage": 4,
+        "step": 9,
+        "studies_total": 4,
+        "study": 3
+      },
+      {
+        "label": "Provider-priced families",
+        "stage": 4,
+        "step": 9,
+        "studies_total": 4,
+        "study": 4
+      },
+      {
+        "label": "Registered comparisons",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 1
+      },
+      {
+        "label": "Market comparisons",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 2
+      },
+      {
+        "label": "Weekly archive",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 3
+      },
+      {
+        "label": "FBS pairs and historical rules",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 4
+      },
+      {
+        "label": "NFL earlier-week rules",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 5
+      },
+      {
+        "label": "Registered portfolio",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 6
+      },
+      {
+        "label": "Score tail",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 7
+      },
+      {
+        "label": "Prior-season portfolio",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 8
+      },
+      {
+        "label": "Cross-sport family committee",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 9
+      },
+      {
+        "label": "Native bracket and score-tail agreement",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 10
+      },
+      {
+        "label": "All completed games, closest qualified price and 2025\u201326 residual-stack replay",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 11
+      },
+      {
+        "label": "Forecast-only controls, prior-ballot elections and paired residuals",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 12
+      },
+      {
+        "label": "Continuous T\u2212120 scores, calibration, blends and ablations",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 13
+      },
+      {
+        "label": "Earlier-season family nominees and held-week elections",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 14
+      },
+      {
+        "label": "College basketball sport-only score and designated cold-start fallback",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 15
+      },
+      {
+        "label": "Held-week family probabilities, signed Huber forecasts and fixed-policy elections",
+        "stage": 4,
+        "step": 10,
+        "studies_total": 16,
+        "study": 16
+      }
+    ]
+  },
+  "relative_base": "20261208T202238.547884Z-3163cf/shareable/",
+  "return_manifest_sha256": "223284f8e0de3139d0e85429c3e390b0b4ddb3008b5d4a297964c5ff7f7468b6",
+  "run_id": "20261208T202238.547884Z-3163cf",
+  "schema": "nba.v15.season-dashboard.v1",
+  "season": "2026-27"
+}
