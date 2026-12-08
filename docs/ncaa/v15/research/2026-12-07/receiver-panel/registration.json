@@ -1,0 +1,32 @@
+{
+  "id": "NCAA_V15_RECEIVING_PAIRED_POLICIES_R2",
+  "registered_at": "2026-12-08T02:15:56.387800+00:00",
+  "donor_ledger_sha256": "3a26889ab0765141d3e5b010c5b72d38744b8a0684b29c7ed5e5a7d995008746",
+  "ledger_records": 86,
+  "leagues": [
+    "ncaam",
+    "ncaaw"
+  ],
+  "markets": [
+    "spread",
+    "total"
+  ],
+  "targets": [
+    "certified",
+    "observed"
+  ],
+  "season": "2026-27",
+  "evidence": "Retrospective chronological receiver validation. No base estimator fits or original forward issues. Receivers, markets and target populations tested independently.",
+  "freeze": "Mondays 00:00 Pacific. Train selection and score errors only on identical-cohort earlier cutoffs with verified native settlement strictly before freeze. Minimum 20 for full-cohort choice/residuals, 5 previous eligible disagreements for pair routing, 5 earlier common probabilities for pools. Exclude future or undated model and feature inputs. Binary probability threshold >0.5, exact ties revert to matched shorter payout.",
+  "settings": {
+    "weekly_four_choice": "Choose highest prior settled correct among native control, saved-point-or-market, chronological score5 and frozen residual-or-market. First listed on tie.",
+    "earlier_disagreement_route": "Choose saved-point-or-market versus chronological score5 on disagreements by earlier settled disagreements only. Use native side before five. Equal evidence reverts to native.",
+    "four_family_majority": "Vote native shorter payout, timely saved-point direction, chronological score5 and registered frozen residual; require four actual sides and use native on tie or absent side.",
+    "brier_pool_expanding": "Inverse historical mean Brier plus 0.01 weighted arithmetic pool of eligible calibrated receiver components from saved model-history rows; each candidate needs five earlier matched probability observations. Require at least two distinct probability vectors, use native otherwise.",
+    "brier_pool_past42": "Same pool restricting native settlement to the preceding 42 days.",
+    "single_earlier_season_choice": "One fixed full menu choice using earlier seasons only. No same-season surrogate when independent historical exact native settlement series and per-family held outputs absent.",
+    "transport_all": "Recenter saved point projection by median held score error on earlier settlement-clocked same-market games with a verified timely saved projection and identical native line convention. Native fallback before 20 eligible cases.",
+    "transport_nearest160": "Select up to 160 earlier eligible cases with nearest absolute predicted margin difference plus absolute predicted total difference (unit points); rank tied distances by cutoff then game ID; apply median signed score error."
+  },
+  "outputs": "All same-contract decisions include cutoff, held freeze, effective route and source clock. Summaries give direct/fallback, model-only/control-only, Wilson and 70% gap; no joint achieved claims."
+}
