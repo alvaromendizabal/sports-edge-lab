@@ -1,0 +1,5 @@
+{
+  "parent_registration": "47fd38590dda6bb790e007206239c804560a1afd",
+  "before_scoring": true,
+  "primary_donor_choice": "Use the prior 2025–26 season, correct, then Brier then ID. Also report master canonical earlier two-season equal weight when both annual cohorts exist. Sensitivities for weight on older/newer seasons 40/60 30/70 20/80 10/90. Resolve by weighted accuracy, weighted Brier, ID, no refit across weights. Exact winners have both earlier seasons. 2024–25 lacks matched spread and total populations."
+}
