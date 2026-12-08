@@ -15,9 +15,9 @@
 | Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
 |---|---|---|---|---|---|
 | Navy vs. Army | Score forecast | V148 football ridge, local score distribution | Input Dec 5, 16:56:20 PT | — | earlier frozen forecast · committed Dec 5, 16:56:20 PT |
-| Navy vs. Army | Winner | ridge2020_local160 | Dec 8, 12:36:32 PT | Dec 8, 12:36:59 PT | live pair |
-| Navy vs. Army | Spread | ridge2020_local160 | Dec 8, 12:36:32 PT | Dec 8, 12:36:59 PT | live pair |
-| Navy vs. Army | Total | ridge2020_local160 | Dec 8, 12:36:32 PT | Dec 8, 12:36:59 PT | live pair |
+| Navy vs. Army | Winner | ridge2020_local160 | Dec 8, 13:00:43 PT | Dec 8, 13:01:21 PT | live pair |
+| Navy vs. Army | Spread | ridge2020_local160 | Dec 8, 13:00:43 PT | Dec 8, 13:01:21 PT | live pair |
+| Navy vs. Army | Total | ridge2020_local160 | Dec 8, 13:00:43 PT | Dec 8, 13:01:21 PT | live pair |
 
 </details>
 
