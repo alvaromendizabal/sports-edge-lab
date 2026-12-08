@@ -21,3 +21,5 @@ The five calendars returned 1,759 event IDs across 12 pages through the final cu
 The winner column uses the weekly family-only model from registered study 208. It tied the full weekly model at 235/340 against 226/340 for Kalshi. On the family-only decisions, 13 calls were right only for the model and four only for Kalshi. The full weekly model had 20 and 11, respectively. Each method used 297 fitted decisions and 43 market fallbacks. Both are retrospective validation results. [Every game and selected contract](season-game-markets.csv.gz)
 
 [Machine-readable census](counts.json)
+
+**When earlier scores became available.** All 340 completed fixtures have a dated NBA source for the final score. The NBA game header reports an actual end time for 339. For Golden State at Phoenix on October 24, the end field is unset. The NBA recap naming Phoenix 131 and Golden State 122 was published at 10:37:13 p.m. Pacific. The row records that publication as the latest time by which the score was known. [Official score clocks and source hashes](official-final-score-clocks.csv)
