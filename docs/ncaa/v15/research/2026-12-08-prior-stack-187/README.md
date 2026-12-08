@@ -55,3 +55,5 @@ Run the following from this directory with Python and NumPy.
 ```sh
 python replay.py . /tmp/ncaa-187-replay
 ```
+
+The full qualification replay recovered one additional men’s provider winner, West Virginia at Auburn. Recomputing the same 38 registered rules on 1,437 matched games gave the highest reviewed rule 1,046 correct against 1,043 for the market. One subsequent Monday election changed. [Expanded provider-winner scorecards, every weekly election and all qualified owner scorecards](qualified-winner/README.md)

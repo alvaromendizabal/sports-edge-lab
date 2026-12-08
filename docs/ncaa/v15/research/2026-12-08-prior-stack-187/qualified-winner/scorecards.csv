@@ -1,0 +1,39 @@
+league,market,evidence,policy,correct,graded,kalshi_correct,direct,fallback,model_only,kalshi_only,wilson_low,wilson_high,signed_finals,latest_official_finals,missing_from_signed_finals,missing_from_latest_finals,extra_to_70,original_issues,prior_graded,prior_correct,new_games,added_game_pick,added_game_direct,changed_prior_votes,changed_prior_routes
+ncaam,winner,provider_observed,kalshi,1043,1437,1043,0,1437,0,0,0.7021735,0.7482577,2014,2014,577,577,0,0,1436,1043,1,Auburn,0,0,0
+ncaam,winner,provider_observed,saved_forecast,1040,1437,1043,167,1270,10,13,0.7000373,0.7462297,2014,2014,577,577,0,0,1436,1040,1,Auburn,0,0,0
+ncaam,winner,provider_observed,residual_0d_2_0.5,1037,1437,1043,1308,129,26,32,0.6979018,0.744201,2014,2014,577,577,0,0,1436,1036,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_0d_2_1,1036,1437,1043,1308,129,50,57,0.69719,0.7435247,2014,2014,577,577,0,0,1436,1035,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_0d_2_2,1014,1437,1043,1308,129,78,107,0.6815494,0.7286276,2014,2014,577,577,0,0,1436,1013,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_0d_8_0.5,1041,1437,1043,1308,129,15,17,0.7007493,0.7469058,2014,2014,577,577,0,0,1436,1040,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_0d_8_1,1038,1437,1043,1308,129,24,29,0.6986135,0.7448773,2014,2014,577,577,0,0,1436,1037,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_0d_8_2,1034,1437,1043,1308,129,44,53,0.6957668,0.7421717,2014,2014,577,577,0,0,1436,1033,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_0d_24_0.5,1039,1437,1043,1308,129,3,7,0.6993254,0.7455535,2014,2014,577,577,0,0,1436,1039,1,Auburn,1,0,0
+ncaam,winner,provider_observed,residual_0d_24_1,1038,1437,1043,1308,129,10,15,0.6986135,0.7448773,2014,2014,577,577,0,0,1436,1038,1,Auburn,1,0,0
+ncaam,winner,provider_observed,residual_0d_24_2,1039,1437,1043,1308,129,20,24,0.6993254,0.7455535,2014,2014,577,577,0,0,1436,1038,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_28d_2_0.5,1038,1437,1043,1308,129,19,24,0.6986135,0.7448773,2014,2014,577,577,0,0,1436,1037,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_28d_2_1,1040,1437,1043,1308,129,37,40,0.7000373,0.7462297,2014,2014,577,577,0,0,1436,1039,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_28d_2_2,1018,1437,1043,1308,129,62,87,0.6843907,0.7313386,2014,2014,577,577,0,0,1436,1017,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_28d_8_0.5,1045,1437,1043,1308,129,11,9,0.703598,0.7496094,2014,2014,577,577,0,0,1436,1044,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_28d_8_1,1042,1437,1043,1308,129,18,19,0.7014614,0.7475818,2014,2014,577,577,0,0,1436,1041,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_28d_8_2,1038,1437,1043,1308,129,31,36,0.6986135,0.7448773,2014,2014,577,577,0,0,1436,1037,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_28d_24_0.5,1040,1437,1043,1308,129,2,5,0.7000373,0.7462297,2014,2014,577,577,0,0,1436,1040,1,Auburn,1,0,0
+ncaam,winner,provider_observed,residual_28d_24_1,1041,1437,1043,1308,129,5,7,0.7007493,0.7469058,2014,2014,577,577,0,0,1436,1041,1,Auburn,1,0,0
+ncaam,winner,provider_observed,residual_28d_24_2,1046,1437,1043,1308,129,18,15,0.7043104,0.7502851,2014,2014,577,577,0,0,1436,1045,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_84d_2_0.5,1034,1437,1043,1308,129,18,27,0.6957668,0.7421717,2014,2014,577,577,0,0,1436,1033,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_84d_2_1,1038,1437,1043,1308,129,40,45,0.6986135,0.7448773,2014,2014,577,577,0,0,1436,1037,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_84d_2_2,1014,1437,1043,1308,129,64,93,0.6815494,0.7286276,2014,2014,577,577,0,0,1436,1013,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_84d_8_0.5,1044,1437,1043,1308,129,10,9,0.7028857,0.7489336,2014,2014,577,577,0,0,1436,1043,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_84d_8_1,1036,1437,1043,1308,129,18,25,0.69719,0.7435247,2014,2014,577,577,0,0,1436,1035,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_84d_8_2,1041,1437,1043,1308,129,38,40,0.7007493,0.7469058,2014,2014,577,577,0,0,1436,1040,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,residual_84d_24_0.5,1041,1437,1043,1308,129,3,5,0.7007493,0.7469058,2014,2014,577,577,0,0,1436,1041,1,Auburn,1,0,0
+ncaam,winner,provider_observed,residual_84d_24_1,1042,1437,1043,1308,129,7,8,0.7014614,0.7475818,2014,2014,577,577,0,0,1436,1042,1,Auburn,1,0,0
+ncaam,winner,provider_observed,residual_84d_24_2,1043,1437,1043,1308,129,17,17,0.7021735,0.7482577,2014,2014,577,577,0,0,1436,1042,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,stack_full,1029,1437,1043,1437,0,54,68,0.6922099,0.7387882,2014,2014,577,577,0,0,1436,1028,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,stack_forecast,1045,1437,1043,1437,0,11,9,0.703598,0.7496094,2014,2014,577,577,0,0,1436,1045,1,Auburn,1,0,0
+ncaam,winner,provider_observed,stack_residual,1031,1437,1043,1437,0,51,63,0.6936325,0.7401418,2014,2014,577,577,0,0,1436,1030,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,prior_residual_election,1034,1437,1043,1308,129,44,53,0.6957668,0.7421717,2014,2014,577,577,0,0,1436,1033,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,weekly_stack_election,1036,1437,1043,1019,418,23,30,0.69719,0.7435247,2014,2014,577,577,0,0,1436,1035,1,West Virginia,1,0,0
+ncaam,winner,provider_observed,prior_curve_election,1037,1437,1043,1132,305,6,12,0.6979018,0.744201,2014,2014,577,577,0,0,1436,1037,1,Auburn,0,0,0
+ncaam,winner,provider_observed,weekly_curve_election,1036,1437,1043,922,515,3,10,0.69719,0.7435247,2014,2014,577,577,0,0,1436,1036,1,Auburn,0,0,0
+ncaam,winner,provider_observed,earlier_fixed_or_weekly_curve,1037,1437,1043,1132,305,6,12,0.6979018,0.744201,2014,2014,577,577,0,0,1436,1037,1,Auburn,0,0,0
+ncaam,winner,provider_observed,native_previous_season_election,1043,1437,1043,0,1437,0,0,0.7021735,0.7482577,2014,2014,577,577,0,0,1436,1043,1,Auburn,0,0,0
