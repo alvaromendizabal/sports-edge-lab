@@ -1,21 +1,21 @@
 {
-  "as_of": "2026-12-08T02:47:45.354245+00:00",
+  "as_of": "2026-12-08T03:49:48.147058+00:00",
   "files": {
     "README.md": {
       "bytes": 6680,
-      "sha256": "d4dcb3b61929e8a91017be05f2208aaf9a7ffb9cf5529476e9b9004d702adf7e"
+      "sha256": "7ebe2ce7013bc70732fcde3b7d5dacb832095fa9b3083996aecab97aa268cde8"
     },
     "archive_panel.json": {
       "bytes": 4173,
-      "sha256": "eac5d614006da34edd0a4d4dc0c4928750b6f7f95a26118b97a1a4da9afdb9c4"
+      "sha256": "3376d672a46bfe4a29335e765b44ff61eac9697622f798355f562e29b67f90de"
     },
     "board-2026-12-07.md": {
       "bytes": 4253,
       "sha256": "c8763758cdeebc17d564488425ef9378b57939810ee877d80bab5371a8bf7f1f"
     },
     "board-2026-12-08.md": {
-      "bytes": 14079,
-      "sha256": "d3da7fbe23bebd9fb2ac63858fb7daad4db997cef8a0d0fb0bf8ad3608a94e5d"
+      "bytes": 14622,
+      "sha256": "e77aa9a66da064790dd6ad139c000fe8e1e5b8d39f0cc7d02946ce70345ca432"
     },
     "board-2026-12-09.md": {
       "bytes": 13338,
@@ -30,8 +30,8 @@
       "sha256": "15c26bbb1af59089b7b4adb4683be5edcf34919454769295f6e900e7838154cd"
     },
     "board-2026-12-12.md": {
-      "bytes": 24667,
-      "sha256": "03a5703eaf7a066bbd5523d946fde2e37c78ece85253716b9cb6eaea5a3ad4a5"
+      "bytes": 24791,
+      "sha256": "7cbdf7e42a94e119047f7228f086e8ee35b37ef9c7081084b699db21d15e914e"
     },
     "board-2026-12-13.md": {
       "bytes": 9181,
@@ -42,16 +42,16 @@
       "sha256": "f62feff5189d39d16116a779e8deb4ce264744c6db9bae5160a4a1477250746b"
     },
     "coverage.json": {
-      "bytes": 81900,
-      "sha256": "a2389a185d9a89d8e25d6b9091c236b5e0c7c796bad9e621d5fcdbf7e9fc255c"
+      "bytes": 81866,
+      "sha256": "fa5bccda631eeefd595ed1e131ac8ccd64d02b788e68cf76078916f6bc877f29"
     },
     "fixtures.csv.gz": {
-      "bytes": 962037,
-      "sha256": "895063113bde71b6d847e34bef64350d8423c535a4701092928f031321c30ac7"
+      "bytes": 962083,
+      "sha256": "c6948cb0bf9db89d3bb048728006b8b029f4fa76eae53252dec2d17436a978ae"
     },
     "following-week.csv": {
-      "bytes": 639332,
-      "sha256": "e5495d4a6c9183f1214a821fe4a3242af30a96be44317ef8f4c7d5443bd49ddf"
+      "bytes": 641452,
+      "sha256": "a6b8b2c99487efab50dcba1a44ad0aa94d5d595ffbede00bf813881dd2462748"
     },
     "matched.csv": {
       "bytes": 13763,
@@ -59,11 +59,15 @@
     },
     "model_history.json": {
       "bytes": 24619,
-      "sha256": "3f5caa04086a71140b08989ee1cc33074c438fd624e0f9068a1292ca417a594a"
+      "sha256": "68f4ff99938b659be2a2379185fcf81a9853dceccf8fe0ae57d76f9dd82f007f"
     },
     "provider_validation.json": {
-      "bytes": 2589,
-      "sha256": "a79bad6ca3f080e7775a59867cffd943ba2122ee1da3e2ed4cc546a064289395"
+      "bytes": 2591,
+      "sha256": "65970e3d24c73555856223a197b767e311f59122d58ff942f1d28ee6e8cf442a"
+    },
+    "run-summary.json": {
+      "bytes": 485,
+      "sha256": "8fd086399f512b999de879e8a25857890b69ae0ac3127084629686fac591a353"
     },
     "target_examples.json": {
       "bytes": 572,
@@ -74,16 +78,16 @@
       "sha256": "1f287a67bd2f1177c295ed12cb98b742b024938f77f71b06094df4819c2100c5"
     },
     "validation_rows.csv.gz": {
-      "bytes": 353668,
-      "sha256": "d954a91f1ab7790e762cbf95d90930375289c4ebff07200c9ca9d37943f9ef96"
+      "bytes": 353658,
+      "sha256": "2e3d546bf81a29c2ac3021f5621abdc8a007c4099070f2943f05e1492ad5f55e"
     },
     "week.csv": {
-      "bytes": 763095,
-      "sha256": "2adffd6e952ba4a0e8de1d1b975ea21c92914ed15a1d71bfac05533f2555675c"
+      "bytes": 767098,
+      "sha256": "6a345e006c161d5da993780c976a8c2d9cfbfabde9cfbe663f2c5ba00aac4126"
     }
   },
   "league": "ncaam",
-  "owner_return_sha256": "dd402264f7272f9510c8d34c612a3420c6c104fd264750b7310d6c559db3ced1",
-  "release_sha256": "92929f407fe5c2ee96c914c986d6ea063d9e4a96e067c9d2865dad861b8eaf4d",
-  "run_id": "20261208T024754325688Z"
+  "owner_return_sha256": "eed50d79a8507eb68a6bac314c8a6d5a9a232f6df92cb9c8e4004c50458b81a8",
+  "release_sha256": "30859e98015f90f7389a2055e91ad9c249ca00c666c9ef7fe857f18c49c1d572",
+  "run_id": "20261208T034957428898Z"
 }

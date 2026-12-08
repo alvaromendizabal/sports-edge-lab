@@ -1,0 +1,30 @@
+{
+  "chronological_residual_pairs": {
+    "Conventional": 855,
+    "Long robust": 855,
+    "Robust": 855,
+    "Short robust": 855
+  },
+  "configuration": "971777582e81615d4d4d9cdc19d14787de5a7e9e273c0c8bc2edd225d7714012",
+  "distinct_contracts": 575,
+  "files": {
+    "held-decisions.csv": "6a6f4081335a2928db50a2ee2f94e32b3ccc770be5cc894dda1d37db14b9a4ea",
+    "scorecards.csv": "2fba5c51f368683464a6413aa58c2e3a462718110164bcc5ac8c7a017e4e3607",
+    "weekly-freezes.csv": "b02f405b20d71293d31204ab73cb8ccde7fb43167cc77f8f7f7ac1151db79d41"
+  },
+  "held_calls": 8625,
+  "independent_settled": 0,
+  "original_forecast_class": "retrospective; historical input clocks preserved",
+  "predecessor_sha256": "19c5b59a9ca4daeae0f52ba11c15869b7b918181afa967e832255f59859ca168",
+  "preseason_choices": {
+    "spread": "Short robust",
+    "total": "Robust",
+    "winner": "Short robust"
+  },
+  "preseason_games": 1693,
+  "preseason_score_witness": "2026-09-09T23:45:12Z",
+  "registration": "5f241bf1fb13befd005c2c6a4b836732ab2457a0",
+  "scorecards": 75,
+  "source_ledger_sha256": "ae2933c53333d9bb6697249a677aecd7941745cb3873f2572ea673ddae286218",
+  "weekly_freezes": 13
+}

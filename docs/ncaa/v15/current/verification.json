@@ -1,102 +1,38 @@
-[
-  {
-    "league": "ncaam",
-    "announced": 6087,
-    "completed": 2011,
-    "window_games": 319,
-    "strictly_pregame": 299,
-    "quote_source": "The Odds API \u2014 Kalshi",
-    "board_initial_issue": "2026-12-08T02:52:20Z",
-    "additional_issues": "2026-12-08T02:58:06.227968Z",
-    "eligible_fresh_and_retained": {
-      "winner": {
-        "latest pregame provider quote": 38,
-        "unpriced winner forecast": 212,
-        "last known pregame issue": 49
-      },
-      "spread": {
-        "latest pregame provider quote": 29,
-        "missing": 269,
-        "last known pregame issue": 1
-      },
-      "total": {
-        "latest pregame provider quote": 43,
-        "missing": 256
-      }
+{
+  "date_pacific": "2026-12-07",
+  "verified_sources_utc": {
+    "latest_owner_ncaaw": "2026-12-08T03:49:25Z",
+    "latest_owner_ncaam": "2026-12-08T03:49:57Z",
+    "board_issued": "2026-12-08T03:58:34.809749Z"
+  },
+  "census": {
+    "ncaam": {
+      "announced": 6087,
+      "finals": 2013,
+      "board_fixtures": 319
     },
-    "as_of_validation": "2026-12-08T02:47:45.354245Z",
-    "native_exact": {
-      "spread_certified": 198,
-      "spread_observed": 1189,
-      "total_certified": 189,
-      "total_observed": 1206,
-      "winner_verified": 1548
-    },
-    "provider_observed": {
-      "spread": 1132,
-      "total": 1378,
-      "winner": 1248
-    },
-    "provider_gaps": 2275,
-    "season_file_sha256": "6d6882fd3b69b4949b9993006b5c02fbd125327cda616214a26e73991cea0e23",
-    "rolling_file_sha256": "8fe26da95ee727a592687599339e1f8a5fbee396040b1931a0f71afc6a9b55c5",
-    "observed_latest_board_utc": "2026-12-08T03:07:11.773405Z",
-    "latest_census_finals": 2011,
-    "latest_provider_gaps": 2275,
-    "last_market_correction_utc": "2026-12-08T03:14:28.825730Z",
-    "cross_endpoint_comparison_in_full_paid_cache": {
-      "no_source_difference_after_combining": true,
-      "eligible_scheduled_cutoffs_queried": 2010,
-      "exact_observed_provider_quotes": 0
+    "ncaaw": {
+      "announced": 5786,
+      "finals": 1962,
+      "board_fixtures": 279
     }
   },
-  {
-    "league": "ncaaw",
-    "announced": 5786,
-    "completed": 1960,
-    "window_games": 279,
-    "strictly_pregame": 262,
-    "quote_source": "The Odds API \u2014 Kalshi",
-    "board_initial_issue": "2026-12-08T02:52:20Z",
-    "additional_issues": null,
-    "eligible_fresh_and_retained": {
-      "winner": {
-        "last known pregame issue": 69,
-        "unpriced winner forecast": 193
-      },
-      "spread": {
-        "last known pregame issue": 3,
-        "missing": 259
-      },
-      "total": {
-        "last known pregame issue": 4,
-        "missing": 258
-      }
-    },
-    "as_of_validation": "2026-12-08T02:47:05.539059Z",
-    "native_exact": {
-      "spread_certified": 102,
-      "spread_observed": 374,
-      "total_certified": 71,
-      "total_observed": 377,
-      "winner_verified": 1559
-    },
-    "provider_observed": {
-      "spread": 157,
-      "total": 289,
-      "winner": 179
-    },
-    "provider_gaps": 5255,
-    "season_file_sha256": "f3161153b5edf8f8a5b3c7bf983e4e901f087c86441e8e7bdaa6571d7e3c426e",
-    "rolling_file_sha256": "4ee8a6b298d7fdc47540580b7ce1cb099f22a15c11577189ee639ea471eb7a2d",
-    "observed_latest_board_utc": "2026-12-08T03:05:56.795861Z",
-    "latest_census_finals": 1961,
-    "latest_provider_gaps": 5258,
-    "last_market_correction_utc": null,
-    "cross_endpoint_comparison_in_full_paid_cache": {
-      "no_source_difference_after_combining": true,
-      "eligible_scheduled_cutoffs_queried": 1961,
-      "exact_observed_provider_quotes": 0
-    }
-  }
-]
+  "artifact_hashes": {
+    "ncaam/fixtures.csv.gz": "fca010cf1da22d2db1738f501ab63b7c2a0f2d3fc9859705ca30bf69f9efb31b",
+    "ncaam/week.csv": "1d1c15c91bcf97571fdd41cedf37cd8402248a83f67d5dc0041d2f3128db66e6",
+    "ncaam/following-week.csv": "773d4a58cb847ebb1e275d202fca60e5d066a5d0120cc59d117b0ad090bbedfa",
+    "ncaam/picks-with-times.md": "39e65aae279572edf4c0a20b9d979cbf52390d91bdc67dcef3b26deb2d7acf36",
+    "ncaam/provider-gaps.csv.gz": "183b5623db5e25e75af35b0facde01ac34d868362f5e9dad0d3f7923291648f1",
+    "ncaam/validation.csv": "1f287a67bd2f1177c295ed12cb98b742b024938f77f71b06094df4819c2100c5",
+    "ncaam/exact-regrade/fixtures.csv.gz": "c6948cb0bf9db89d3bb048728006b8b029f4fa76eae53252dec2d17436a978ae",
+    "ncaaw/fixtures.csv.gz": "fbfec3be7758450dc0c9551e6ce46f37766a9cda8e26ae91f08d2a8676a830fb",
+    "ncaaw/week.csv": "23d9a13e4df65bd4ee46a08825f49dacbdc5a710c37e23216ab6204125d6d5f7",
+    "ncaaw/following-week.csv": "cac255af80b366923f43a687dc4f57a8b31c8aa0bb4ede9bf8e2a3089c012aab",
+    "ncaaw/picks-with-times.md": "74400fe6f7d26a28481737faca39c3a4923cf03ef2eac72979ca0404363a2122",
+    "ncaaw/provider-gaps.csv.gz": "91e6c45e0abf6d0c29d42b08a20243a6937b57c790d2c53d4335fef1207cafd0",
+    "ncaaw/validation.csv": "39b45f7a9a101dcbd62a605bbb8c95e4389313b4118e71e0f4ecc71835ad8e2a",
+    "ncaaw/exact-regrade/fixtures.csv.gz": "95c8680d82978658d1c60af0515f45991cbb4357fee6f868b335c95646783252"
+  },
+  "actual_main_launched_in_preparation": false,
+  "prior_verification": "https://github.com/alvaromendizabal/sports-edge-lab/blob/b1cc80f58d59a573acca00fc95635328b9b7bfbc/docs/ncaa/v15/current/verification.json"
+}

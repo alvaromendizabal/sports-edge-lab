@@ -42,8 +42,37 @@
       ],
       "sha256": {
         "week.csv": "1d1c15c91bcf97571fdd41cedf37cd8402248a83f67d5dc0041d2f3128db66e6",
+        "fixtures.csv.gz": "fca010cf1da22d2db1738f501ab63b7c2a0f2d3fc9859705ca30bf69f9efb31b",
+        "following-week.csv": "773d4a58cb847ebb1e275d202fca60e5d066a5d0120cc59d117b0ad090bbedfa"
+      },
+      "as_first_issued_files_sha256": {
+        "week.csv": "1d1c15c91bcf97571fdd41cedf37cd8402248a83f67d5dc0041d2f3128db66e6",
         "fixtures.csv.gz": "005d7968c919f62ad84ff505222ede81682104c0e5608317f47bdd8c27adb824",
         "following-week.csv": "773d4a58cb847ebb1e275d202fca60e5d066a5d0120cc59d117b0ad090bbedfa"
+      },
+      "exact_validation_return": "20261208T034957428898Z",
+      "exact_validation_archive_sha256": "eed50d79a8507eb68a6bac314c8a6d5a9a232f6df92cb9c8e4004c50458b81a8",
+      "signed_members": 4330,
+      "observed_by_t15_targets": {
+        "spread": 1133,
+        "total": 1379,
+        "winner": 1249
+      },
+      "all_provider_gaps": 2278,
+      "native_graded": {
+        "spread_certified": 198,
+        "spread_observed": 1189,
+        "total_certified": 189,
+        "total_observed": 1206,
+        "winner_verified": 1548
+      },
+      "verified_week_issue_clocks": {
+        "winner": 319,
+        "spread": 47,
+        "total": 60
+      },
+      "unpriced_winner_issues_with_unconfirmed_tip": {
+        "winner": 8
       }
     },
     "ncaaw": {
@@ -76,9 +105,48 @@
       ],
       "sha256": {
         "week.csv": "23d9a13e4df65bd4ee46a08825f49dacbdc5a710c37e23216ab6204125d6d5f7",
+        "fixtures.csv.gz": "fbfec3be7758450dc0c9551e6ce46f37766a9cda8e26ae91f08d2a8676a830fb",
+        "following-week.csv": "cac255af80b366923f43a687dc4f57a8b31c8aa0bb4ede9bf8e2a3089c012aab"
+      },
+      "as_first_issued_files_sha256": {
+        "week.csv": "23d9a13e4df65bd4ee46a08825f49dacbdc5a710c37e23216ab6204125d6d5f7",
         "fixtures.csv.gz": "75f9d67f124661a3430d0dbc62326005dac6a2c0d9645c000ca321432c4b6af0",
         "following-week.csv": "cac255af80b366923f43a687dc4f57a8b31c8aa0bb4ede9bf8e2a3089c012aab"
+      },
+      "exact_validation_return": "20261208T034925388483Z",
+      "exact_validation_archive_sha256": "634c39d7921c6c7ba64e945372256a45684dc7d63ee91bb001962acdcb05bbac",
+      "signed_members": 3016,
+      "observed_by_t15_targets": {
+        "spread": 157,
+        "total": 289,
+        "winner": 179
+      },
+      "all_provider_gaps": 5261,
+      "native_graded": {
+        "spread_certified": 102,
+        "spread_observed": 374,
+        "total_certified": 71,
+        "total_observed": 377,
+        "winner_verified": 1559
+      },
+      "verified_week_issue_clocks": {
+        "winner": 279,
+        "spread": 18,
+        "total": 19
+      },
+      "unpriced_winner_issues_with_unconfirmed_tip": {
+        "winner": 1
       }
+    }
+  },
+  "evidence_archives": {
+    "capture.zip": {
+      "bytes": 277212,
+      "sha256": "6d8bca6be021cf59927d2fe69b0167bf0c102e9d856b15c225567ad6b3a078a1"
+    },
+    "historical.zip": {
+      "bytes": 9225,
+      "sha256": "4506ddf87e45c802e01347868dc3aa597d09c42fdc54fa9997b81bd15d0f4ce1"
     }
   }
 }

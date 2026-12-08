@@ -1,5 +1,7 @@
 # Rechecking the NCAA forecast archive and a new tournament-score blend
 
+[Updated 3,975-final census, 128 reproduced transfer comparisons and 16 blended policy results](updated-census/README.md).
+
 The men's and women's registered evaluations reproduced all 128 published scorecards from 72,240 decisions. I checked each method against the same game, contract, cutoff and settlement as its peers, verified the recorded earlier input clock for each direct decision, and reconciled the eight target populations per division against the separate native and subscription ledgers. The archive's 13,122 scorecards also reconciled on graded counts, direct plus fallback counts and both paired disagreement counts. The eight-price populations overlap. A game contributes once to each applicable scorecard.
 
 ## What changed in the archive

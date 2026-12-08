@@ -1,0 +1,31 @@
+season,market,population,rule,configuration,correct,graded,matched_kalshi_correct,accuracy,model_only,control_only,extra_correct_for_70,independent_settled,classification,wilson_low,wilson_high,paired_week_low,paired_week_high
+2026,winner,observed,Pure curve fallback,Saved setting a60a7ac76e939383,132,191,129,0.6910995,9,6,2,0,Best retrospective member,0.622346,0.7523175,-0.0108108,0.046875
+2026,winner,observed,Pure curve fallback,Weekly selector,127,191,129,0.6649215,10,12,7,0,Weekly selector,0.5953127,0.7280271,-0.0572917,0.0466321
+2026,winner,observed,Half-market curve fallback,Saved setting a60a7ac76e939383,133,191,129,0.6963351,9,5,1,0,Best retrospective member,0.6277808,0.7571476,-0.005102,0.0478723
+2026,winner,observed,Half-market curve fallback,Weekly selector,128,191,129,0.6701571,10,11,6,0,Weekly selector,0.6007011,0.7329035,-0.0510204,0.0518135
+2026,winner,observed,Require alternate confirmation,Saved setting 7184aeead2ea8518,130,191,129,0.6806283,1,0,4,0,Best retrospective member,0.611505,0.742629,0.0,0.016129
+2026,winner,observed,Require alternate confirmation,Weekly selector,127,191,129,0.6649215,0,2,7,0,Weekly selector,0.5953127,0.7280271,-0.0255102,0.0
+2026,spread,observed,Pure curve fallback,Saved setting 7fe913c41909bd6a,109,192,99,0.5677083,44,34,26,0,Best retrospective member,0.4969855,0.6357749,-0.0677083,0.1616162
+2026,spread,observed,Pure curve fallback,Weekly selector,103,192,99,0.5364583,37,33,32,0,Weekly selector,0.4658989,0.6055875,-0.0876289,0.1243523
+2026,spread,certified,Pure curve fallback,Saved setting 7fe913c41909bd6a,103,178,91,0.5786517,43,31,22,0,Best retrospective member,0.5052029,0.6487774,-0.0555556,0.1875
+2026,spread,certified,Pure curve fallback,Weekly selector,94,178,91,0.5280899,33,30,31,0,Weekly selector,0.4549361,0.6000569,-0.1022727,0.1388889
+2026,spread,observed,Half-market curve fallback,Saved setting 5818a99ea1648f40,113,192,99,0.5885417,40,26,22,0,Best retrospective member,0.5178627,0.6557471,0.0049261,0.1576087
+2026,spread,observed,Half-market curve fallback,Weekly selector,105,192,99,0.546875,33,27,30,0,Weekly selector,0.4762309,0.6156802,-0.0515464,0.1116751
+2026,spread,certified,Half-market curve fallback,Saved setting 7fe913c41909bd6a,102,178,91,0.5730337,42,31,23,0,Best retrospective member,0.499581,0.6434007,-0.0581395,0.1802326
+2026,spread,certified,Half-market curve fallback,Weekly selector,93,178,91,0.5224719,29,27,32,0,Weekly selector,0.4493963,0.5945981,-0.0677966,0.0924855
+2026,spread,observed,Require alternate confirmation,Saved setting 8af2170c0cc7cdd6,105,192,99,0.546875,22,16,30,0,Best retrospective member,0.4762309,0.6156802,-0.0326087,0.0957447
+2026,spread,observed,Require alternate confirmation,Weekly selector,96,192,99,0.5,12,15,39,0,Weekly selector,0.429973,0.570027,-0.0706522,0.038674
+2026,spread,certified,Require alternate confirmation,Saved setting eaeacd483caca320,97,178,91,0.5449438,20,14,28,0,Best retrospective member,0.4716096,0.6163792,-0.0172414,0.0898876
+2026,spread,certified,Require alternate confirmation,Weekly selector,87,178,91,0.488764,11,15,38,0,Weekly selector,0.4163466,0.5616562,-0.0842697,0.0391061
+2026,total,observed,Pure curve fallback,Saved setting 54785fe6e8997cdb,105,192,101,0.546875,47,43,30,0,Best retrospective member,0.4762309,0.6156802,-0.0740741,0.1122449
+2026,total,observed,Pure curve fallback,Weekly selector,102,192,101,0.53125,39,38,33,0,Weekly selector,0.4607442,0.6005299,-0.0680628,0.0802139
+2026,total,certified,Pure curve fallback,Saved setting 54785fe6e8997cdb,93,175,89,0.5314286,43,39,30,0,Best retrospective member,0.4576155,0.6038915,-0.0842697,0.132948
+2026,total,certified,Pure curve fallback,Weekly selector,90,175,89,0.5142857,37,36,33,0,Weekly selector,0.4407284,0.5872293,-0.0862069,0.1005587
+2026,total,observed,Half-market curve fallback,Saved setting 54785fe6e8997cdb,106,192,101,0.5520833,47,42,29,0,Best retrospective member,0.4814081,0.6207153,-0.0670103,0.1139896
+2026,total,observed,Half-market curve fallback,Weekly selector,103,192,101,0.5364583,39,37,32,0,Weekly selector,0.4658989,0.6055875,-0.0578947,0.0842105
+2026,total,certified,Half-market curve fallback,Saved setting 54785fe6e8997cdb,94,175,89,0.5371429,43,38,29,0,Best retrospective member,0.4632634,0.6094267,-0.0742857,0.1355932
+2026,total,certified,Half-market curve fallback,Weekly selector,91,175,89,0.52,37,35,32,0,Weekly selector,0.446348,0.5927928,-0.0751445,0.1016949
+2026,total,observed,Require alternate confirmation,Saved setting ebd8e8b942b46f67,101,192,101,0.5260417,17,17,34,0,Best retrospective member,0.455597,0.5954647,-0.0824742,0.0824742
+2026,total,observed,Require alternate confirmation,Weekly selector,97,192,101,0.5052083,6,10,38,0,Weekly selector,0.4350829,0.5751295,-0.0625,0.0265957
+2026,total,certified,Require alternate confirmation,Saved setting 86475c32f167a65f,89,175,89,0.5085714,3,3,34,0,Best retrospective member,0.4351181,0.5816565,-0.0222222,0.0233918
+2026,total,certified,Require alternate confirmation,Weekly selector,85,175,89,0.4857143,5,9,38,0,Weekly selector,0.4127707,0.5592716,-0.0734463,0.0304878

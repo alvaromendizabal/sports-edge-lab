@@ -1,0 +1,28 @@
+{
+  "frozen_register_rows": 108,
+  "frozen_register_git_blob": "95f8dd1b8017f1ecd2a339d994a75183ddbae686",
+  "original_rows": 85,
+  "additional_reviewed_rows": 23,
+  "checked_production_return": "20261208T025813Z-ea065a8da7",
+  "production_members": 4816,
+  "season_fittings": [
+    {
+      "training_ended": 2025,
+      "training_games": 1693
+    },
+    {
+      "training_ended": 2024,
+      "training_games": 1408
+    }
+  ],
+  "frontier_weekly_market_checkpoints": 1026,
+  "saved_policy_population_rows": 1760,
+  "archived_official_score_games": 1693,
+  "earliest_scoring_season": 2020,
+  "joint_whole_year_model_tapes_identified": 0,
+  "remaining_exact_donor_ids": [
+    "V15_NCAAM_PRIOR_TOURNAMENT_FOUR_R1",
+    "V15_NCAAW_PRIOR_TOURNAMENT_FOUR_R1",
+    "FBS_V163_HELD_WEEK_SCORE_TRANSPORT_R1"
+  ]
+}

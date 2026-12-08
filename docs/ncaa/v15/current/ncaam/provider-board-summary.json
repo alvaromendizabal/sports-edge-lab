@@ -1,91 +1,31 @@
 {
   "league": "ncaam",
   "as_of": "2026-12-08T03:58:34.809749Z",
-  "owner_run_id": "20261208T024754325688Z",
-  "source_owner_finals": 2011,
-  "announced": 6087,
   "census": {
     "upcoming": 4073,
     "completed": 2013,
     "in progress": 1
   },
-  "week": 319,
-  "following": 298,
-  "new_official_finals": [],
   "status": {
     "completed": 19,
     "in progress": 1,
     "upcoming": 299
   },
+  "announced": 6087,
+  "week": 319,
+  "following": 298,
+  "owner_run_id": "20261208T034957428898Z",
+  "source_owner_finals": 2013,
+  "source_owner_archive_sha256": "eed50d79a8507eb68a6bac314c8a6d5a9a232f6df92cb9c8e4004c50458b81a8",
+  "new_official_finals": [
+    "ncaam:ncaa:contest:6653397",
+    "ncaam:ncaa:contest:6655817"
+  ],
   "provider_requests": {
-    "current|200": 1,
-    "event|200": 43
+    "catalog": 1,
+    "bulk": 1,
+    "event": 43
   },
-  "espn_source_sha256": "66578a939c004f36b39057c1bcf90d5a6445f2632f28f7013ec6fba442510591",
-  "upcoming_counts": {
-    "winner": {
-      "latest pregame provider quote": 38,
-      "unpriced winner forecast": 212,
-      "last known pregame issue": 49
-    },
-    "spread": {
-      "latest pregame provider quote": 29,
-      "missing": 269,
-      "last known pregame issue": 1
-    },
-    "total": {
-      "latest pregame provider quote": 43,
-      "missing": 256
-    }
-  },
-  "strictly_pregame_count": 299,
-  "strictly_pregame_picks": {
-    "winner": {
-      "latest pregame provider quote": 38,
-      "unpriced winner forecast": 212,
-      "last known pregame issue": 49
-    },
-    "spread": {
-      "latest pregame provider quote": 29,
-      "missing": 269,
-      "last known pregame issue": 1
-    },
-    "total": {
-      "latest pregame provider quote": 43,
-      "missing": 256
-    }
-  },
-  "previous_published_commit": "2f210d83f4ec74c7dfcd54e5d4571af280f662c3",
-  "source_receipts_sha256": "b753b36098d2b21494ced171682af60d248d2343480dd3787eb3c905815d025f",
-  "scoped_join_event_count": 6,
-  "original_prior_as_of": "2026-12-08T02:52:20Z",
-  "fresh_price_range_utc": [
-    "2026-12-08T03:06:54+00:00",
-    "2026-12-08T03:06:55+00:00"
-  ],
-  "owner_companion": {
-    "publisher_release_sha256": "7e7b78fcaed9b7155515648ce597717130efabf646c346a0c8a260c190fbb13c",
-    "qualification_run_id": "20261208T030806658108Z",
-    "qualification_receipt_sha256": "d9b695728fa9c1cd76e316fd33483890da7cd62ff17b86b5be619795a7bc0c09",
-    "qualification_return_sha256": "f56c7586cbb87faae62c0ab35d167964bad90212656913ad2550cc057e81c634"
-  },
-  "last_board_amendment_utc": "2026-12-08T03:14:28.825730Z",
-  "latest_quote_evidence_utc": "2026-12-08T03:06:55+00:00",
-  "corrected_market_issues": [
-    {
-      "game_id": "ncaam:ncaa:contest:6655540",
-      "market": "total",
-      "quote": "2026-12-08T03:06:54Z",
-      "issue": "2026-12-08T03:14:28.825730Z"
-    },
-    {
-      "game_id": "ncaam:ncaa:contest:6655914",
-      "market": "total",
-      "quote": "2026-12-08T03:06:55Z",
-      "issue": "2026-12-08T03:14:28.825730Z"
-    }
-  ],
-  "latest_official_finals": 2013,
   "latest_refresh": {
     "announced": 6087,
     "finals": 2013,
@@ -125,8 +65,157 @@
     ],
     "sha256": {
       "week.csv": "1d1c15c91bcf97571fdd41cedf37cd8402248a83f67d5dc0041d2f3128db66e6",
+      "fixtures.csv.gz": "fca010cf1da22d2db1738f501ab63b7c2a0f2d3fc9859705ca30bf69f9efb31b",
+      "following-week.csv": "773d4a58cb847ebb1e275d202fca60e5d066a5d0120cc59d117b0ad090bbedfa"
+    },
+    "as_first_issued_files_sha256": {
+      "week.csv": "1d1c15c91bcf97571fdd41cedf37cd8402248a83f67d5dc0041d2f3128db66e6",
       "fixtures.csv.gz": "005d7968c919f62ad84ff505222ede81682104c0e5608317f47bdd8c27adb824",
       "following-week.csv": "773d4a58cb847ebb1e275d202fca60e5d066a5d0120cc59d117b0ad090bbedfa"
+    },
+    "exact_validation_return": "20261208T034957428898Z",
+    "exact_validation_archive_sha256": "eed50d79a8507eb68a6bac314c8a6d5a9a232f6df92cb9c8e4004c50458b81a8",
+    "signed_members": 4330,
+    "observed_by_t15_targets": {
+      "spread": 1133,
+      "total": 1379,
+      "winner": 1249
+    },
+    "all_provider_gaps": 2278,
+    "native_graded": {
+      "spread_certified": 198,
+      "spread_observed": 1189,
+      "total_certified": 189,
+      "total_observed": 1206,
+      "winner_verified": 1548
+    },
+    "verified_week_issue_clocks": {
+      "winner": 319,
+      "spread": 47,
+      "total": 60
+    },
+    "unpriced_winner_issues_with_unconfirmed_tip": {
+      "winner": 8
     }
-  }
+  },
+  "strictly_pregame_count": 299,
+  "upcoming_counts": {
+    "winner": {
+      "latest pregame provider quote": 37,
+      "unpriced winner forecast": 212,
+      "last known pregame issue": 50
+    },
+    "spread": {
+      "latest pregame provider quote": 29,
+      "missing": 269,
+      "last known pregame issue": 1
+    },
+    "total": {
+      "latest pregame provider quote": 43,
+      "missing": 256
+    }
+  },
+  "strictly_pregame_picks": {
+    "winner": {
+      "latest pregame provider quote": 37,
+      "unpriced winner forecast": 212,
+      "last known pregame issue": 50
+    },
+    "spread": {
+      "latest pregame provider quote": 29,
+      "missing": 269,
+      "last known pregame issue": 1
+    },
+    "total": {
+      "latest pregame provider quote": 43,
+      "missing": 256
+    }
+  },
+  "verified_week_issue_clocks": {
+    "winner": 319,
+    "spread": 47,
+    "total": 60
+  },
+  "unpriced_winner_issues_with_unconfirmed_tip": {
+    "winner": 8
+  },
+  "original_seed_and_prior_publications": {
+    "owner_run_id": "20261208T024754325688Z",
+    "source_owner_finals": 2011,
+    "new_official_finals": [],
+    "provider_requests": {
+      "current|200": 1,
+      "event|200": 43
+    },
+    "espn_source_sha256": "66578a939c004f36b39057c1bcf90d5a6445f2632f28f7013ec6fba442510591",
+    "upcoming_counts": {
+      "winner": {
+        "latest pregame provider quote": 38,
+        "unpriced winner forecast": 212,
+        "last known pregame issue": 49
+      },
+      "spread": {
+        "latest pregame provider quote": 29,
+        "missing": 269,
+        "last known pregame issue": 1
+      },
+      "total": {
+        "latest pregame provider quote": 43,
+        "missing": 256
+      }
+    },
+    "strictly_pregame_count": 299,
+    "strictly_pregame_picks": {
+      "winner": {
+        "latest pregame provider quote": 38,
+        "unpriced winner forecast": 212,
+        "last known pregame issue": 49
+      },
+      "spread": {
+        "latest pregame provider quote": 29,
+        "missing": 269,
+        "last known pregame issue": 1
+      },
+      "total": {
+        "latest pregame provider quote": 43,
+        "missing": 256
+      }
+    },
+    "previous_published_commit": "2f210d83f4ec74c7dfcd54e5d4571af280f662c3",
+    "source_receipts_sha256": "b753b36098d2b21494ced171682af60d248d2343480dd3787eb3c905815d025f",
+    "scoped_join_event_count": 6,
+    "original_prior_as_of": "2026-12-08T02:52:20Z",
+    "fresh_price_range_utc": [
+      "2026-12-08T03:06:54+00:00",
+      "2026-12-08T03:06:55+00:00"
+    ],
+    "owner_companion": {
+      "publisher_release_sha256": "7e7b78fcaed9b7155515648ce597717130efabf646c346a0c8a260c190fbb13c",
+      "qualification_run_id": "20261208T030806658108Z",
+      "qualification_receipt_sha256": "d9b695728fa9c1cd76e316fd33483890da7cd62ff17b86b5be619795a7bc0c09",
+      "qualification_return_sha256": "f56c7586cbb87faae62c0ab35d167964bad90212656913ad2550cc057e81c634"
+    },
+    "last_board_amendment_utc": "2026-12-08T03:14:28.825730Z",
+    "latest_quote_evidence_utc": "2026-12-08T03:06:55+00:00",
+    "corrected_market_issues": [
+      {
+        "game_id": "ncaam:ncaa:contest:6655540",
+        "market": "total",
+        "quote": "2026-12-08T03:06:54Z",
+        "issue": "2026-12-08T03:14:28.825730Z"
+      },
+      {
+        "game_id": "ncaam:ncaa:contest:6655914",
+        "market": "total",
+        "quote": "2026-12-08T03:06:55Z",
+        "issue": "2026-12-08T03:14:28.825730Z"
+      }
+    ],
+    "latest_official_finals": 2013
+  },
+  "source_receipts_sha256": "6d8bca6be021cf59927d2fe69b0167bf0c102e9d856b15c225567ad6b3a078a1",
+  "fresh_price_range_utc": [
+    "2026-12-08T03:55:30Z",
+    "2026-12-08T03:55:30Z"
+  ]
 }

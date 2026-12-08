@@ -1,0 +1,118 @@
+market,rule,week,freeze_utc,prior_graded,latest_prior_settlement_utc,held,configuration
+winner,Pure curve fallback,1,2026-09-10T00:05:00+00:00,0,,16,Fixed Kalshi
+winner,Pure curve fallback,2,2026-09-18T00:00:00+00:00,16,2026-09-15T03:21:19.283583+00:00,16,Fixed Kalshi
+winner,Pure curve fallback,3,2026-09-25T00:00:00+00:00,32,2026-09-22T03:17:29.041617+00:00,16,Saved setting 8850938ca79e5b6e
+winner,Pure curve fallback,4,2026-10-02T00:00:00+00:00,48,2026-09-29T03:17:27.725952+00:00,16,Saved setting a5c5a02aa9e1ab60
+winner,Pure curve fallback,5,2026-10-09T00:00:00+00:00,64,2026-10-06T03:35:57.820756+00:00,14,Saved setting a5c5a02aa9e1ab60
+winner,Pure curve fallback,6,2026-10-16T00:00:00+00:00,78,2026-10-13T03:53:55.667276+00:00,14,Saved setting a5c5a02aa9e1ab60
+winner,Pure curve fallback,7,2026-10-23T00:00:00+00:00,92,2026-10-20T03:27:17.884432+00:00,14,Saved setting a5c5a02aa9e1ab60
+winner,Pure curve fallback,8,2026-10-30T00:00:00+00:00,106,2026-10-27T03:25:05.872032+00:00,14,Saved setting 51eee960cca43374
+winner,Pure curve fallback,9,2026-11-06T01:00:00+00:00,120,2026-11-03T04:30:33.474287+00:00,15,Saved setting c0dd819a86c71b49
+winner,Pure curve fallback,10,2026-11-13T01:00:00+00:00,135,2026-11-10T04:33:27.491118+00:00,14,Saved setting c0dd819a86c71b49
+winner,Pure curve fallback,11,2026-11-20T01:00:00+00:00,149,2026-11-17T04:30:25.686232+00:00,13,Saved setting c0dd819a86c71b49
+winner,Pure curve fallback,12,2026-11-26T00:45:00+00:00,162,2026-11-24T04:25:19.938238+00:00,16,Saved setting c0dd819a86c71b49
+winner,Pure curve fallback,13,2026-12-04T01:00:00+00:00,178,2026-12-01T04:23:21.765104+00:00,13,Saved setting a60a7ac76e939383
+winner,Half-market curve fallback,1,2026-09-10T00:05:00+00:00,0,,16,Fixed Kalshi
+winner,Half-market curve fallback,2,2026-09-18T00:00:00+00:00,16,2026-09-15T03:21:19.283583+00:00,16,Fixed Kalshi
+winner,Half-market curve fallback,3,2026-09-25T00:00:00+00:00,32,2026-09-22T03:17:29.041617+00:00,16,Saved setting 8850938ca79e5b6e
+winner,Half-market curve fallback,4,2026-10-02T00:00:00+00:00,48,2026-09-29T03:17:27.725952+00:00,16,Saved setting a5c5a02aa9e1ab60
+winner,Half-market curve fallback,5,2026-10-09T00:00:00+00:00,64,2026-10-06T03:35:57.820756+00:00,14,Saved setting a5c5a02aa9e1ab60
+winner,Half-market curve fallback,6,2026-10-16T00:00:00+00:00,78,2026-10-13T03:53:55.667276+00:00,14,Saved setting a5c5a02aa9e1ab60
+winner,Half-market curve fallback,7,2026-10-23T00:00:00+00:00,92,2026-10-20T03:27:17.884432+00:00,14,Saved setting a5c5a02aa9e1ab60
+winner,Half-market curve fallback,8,2026-10-30T00:00:00+00:00,106,2026-10-27T03:25:05.872032+00:00,14,Saved setting 51eee960cca43374
+winner,Half-market curve fallback,9,2026-11-06T01:00:00+00:00,120,2026-11-03T04:30:33.474287+00:00,15,Saved setting c0dd819a86c71b49
+winner,Half-market curve fallback,10,2026-11-13T01:00:00+00:00,135,2026-11-10T04:33:27.491118+00:00,14,Saved setting c0dd819a86c71b49
+winner,Half-market curve fallback,11,2026-11-20T01:00:00+00:00,149,2026-11-17T04:30:25.686232+00:00,13,Saved setting c0dd819a86c71b49
+winner,Half-market curve fallback,12,2026-11-26T00:45:00+00:00,162,2026-11-24T04:25:19.938238+00:00,16,Saved setting c0dd819a86c71b49
+winner,Half-market curve fallback,13,2026-12-04T01:00:00+00:00,178,2026-12-01T04:23:21.765104+00:00,13,Saved setting a60a7ac76e939383
+winner,Require alternate confirmation,1,2026-09-10T00:05:00+00:00,0,,16,Fixed Kalshi
+winner,Require alternate confirmation,2,2026-09-18T00:00:00+00:00,16,2026-09-15T03:21:19.283583+00:00,16,Fixed Kalshi
+winner,Require alternate confirmation,3,2026-09-25T00:00:00+00:00,32,2026-09-22T03:17:29.041617+00:00,16,Saved setting 5787531b0d39a861
+winner,Require alternate confirmation,4,2026-10-02T00:00:00+00:00,48,2026-09-29T03:17:27.725952+00:00,16,Saved setting 330c25adb822a9b9
+winner,Require alternate confirmation,5,2026-10-09T00:00:00+00:00,64,2026-10-06T03:35:57.820756+00:00,14,Saved setting 330c25adb822a9b9
+winner,Require alternate confirmation,6,2026-10-16T00:00:00+00:00,78,2026-10-13T03:53:55.667276+00:00,14,Saved setting 330c25adb822a9b9
+winner,Require alternate confirmation,7,2026-10-23T00:00:00+00:00,92,2026-10-20T03:27:17.884432+00:00,14,Saved setting 58f3ef534aff7c65
+winner,Require alternate confirmation,8,2026-10-30T00:00:00+00:00,106,2026-10-27T03:25:05.872032+00:00,14,Saved setting 58f3ef534aff7c65
+winner,Require alternate confirmation,9,2026-11-06T01:00:00+00:00,120,2026-11-03T04:30:33.474287+00:00,15,Saved setting 58f3ef534aff7c65
+winner,Require alternate confirmation,10,2026-11-13T01:00:00+00:00,135,2026-11-10T04:33:27.491118+00:00,14,Saved setting 58f3ef534aff7c65
+winner,Require alternate confirmation,11,2026-11-20T01:00:00+00:00,149,2026-11-17T04:30:25.686232+00:00,13,Saved setting 7184aeead2ea8518
+winner,Require alternate confirmation,12,2026-11-26T00:45:00+00:00,162,2026-11-24T04:25:19.938238+00:00,16,Saved setting 7184aeead2ea8518
+winner,Require alternate confirmation,13,2026-12-04T01:00:00+00:00,178,2026-12-01T04:23:21.765104+00:00,13,Saved setting 7184aeead2ea8518
+spread,Pure curve fallback,1,2026-09-10T00:05:00+00:00,0,,16,Fixed Kalshi
+spread,Pure curve fallback,2,2026-09-18T00:00:00+00:00,16,2026-09-15T03:21:48.512017+00:00,16,Fixed Kalshi
+spread,Pure curve fallback,3,2026-09-25T00:00:00+00:00,32,2026-09-22T03:15:28.426833+00:00,16,Saved setting 4de2ddaa009bfb7d
+spread,Pure curve fallback,4,2026-10-02T00:00:00+00:00,48,2026-09-29T03:19:26.536427+00:00,16,Saved setting 4de2ddaa009bfb7d
+spread,Pure curve fallback,5,2026-10-09T00:00:00+00:00,64,2026-10-06T03:35:27.248015+00:00,15,Saved setting 4de2ddaa009bfb7d
+spread,Pure curve fallback,6,2026-10-16T00:00:00+00:00,79,2026-10-13T03:51:49.678425+00:00,14,Saved setting 4de2ddaa009bfb7d
+spread,Pure curve fallback,7,2026-10-23T00:00:00+00:00,93,2026-10-20T03:27:34.585924+00:00,14,Saved setting 4de2ddaa009bfb7d
+spread,Pure curve fallback,8,2026-10-30T00:00:00+00:00,107,2026-10-27T03:23:15.076226+00:00,14,Saved setting 4de2ddaa009bfb7d
+spread,Pure curve fallback,9,2026-11-06T01:00:00+00:00,121,2026-11-03T04:31:22.438212+00:00,15,Saved setting 49810c7848b753b9
+spread,Pure curve fallback,10,2026-11-13T01:00:00+00:00,136,2026-11-10T04:31:46.475985+00:00,14,Saved setting 7fe913c41909bd6a
+spread,Pure curve fallback,11,2026-11-20T01:00:00+00:00,150,2026-11-17T04:27:19.694342+00:00,13,Saved setting 7fe913c41909bd6a
+spread,Pure curve fallback,12,2026-11-26T00:45:00+00:00,163,2026-11-24T04:25:30.028581+00:00,16,Saved setting 7fe913c41909bd6a
+spread,Pure curve fallback,13,2026-12-04T01:00:00+00:00,179,2026-12-01T04:21:25.925510+00:00,13,Saved setting 7fe913c41909bd6a
+spread,Half-market curve fallback,1,2026-09-10T00:05:00+00:00,0,,16,Fixed Kalshi
+spread,Half-market curve fallback,2,2026-09-18T00:00:00+00:00,16,2026-09-15T03:21:48.512017+00:00,16,Fixed Kalshi
+spread,Half-market curve fallback,3,2026-09-25T00:00:00+00:00,32,2026-09-22T03:15:28.426833+00:00,16,Saved setting 4de2ddaa009bfb7d
+spread,Half-market curve fallback,4,2026-10-02T00:00:00+00:00,48,2026-09-29T03:19:26.536427+00:00,16,Saved setting 4de2ddaa009bfb7d
+spread,Half-market curve fallback,5,2026-10-09T00:00:00+00:00,64,2026-10-06T03:35:27.248015+00:00,15,Saved setting 4de2ddaa009bfb7d
+spread,Half-market curve fallback,6,2026-10-16T00:00:00+00:00,79,2026-10-13T03:51:49.678425+00:00,14,Saved setting 4de2ddaa009bfb7d
+spread,Half-market curve fallback,7,2026-10-23T00:00:00+00:00,93,2026-10-20T03:27:34.585924+00:00,14,Saved setting 4de2ddaa009bfb7d
+spread,Half-market curve fallback,8,2026-10-30T00:00:00+00:00,107,2026-10-27T03:23:15.076226+00:00,14,Saved setting 4de2ddaa009bfb7d
+spread,Half-market curve fallback,9,2026-11-06T01:00:00+00:00,121,2026-11-03T04:31:22.438212+00:00,15,Saved setting 49810c7848b753b9
+spread,Half-market curve fallback,10,2026-11-13T01:00:00+00:00,136,2026-11-10T04:31:46.475985+00:00,14,Saved setting d1a357c876e8947a
+spread,Half-market curve fallback,11,2026-11-20T01:00:00+00:00,150,2026-11-17T04:27:19.694342+00:00,13,Saved setting b633e26c0147f130
+spread,Half-market curve fallback,12,2026-11-26T00:45:00+00:00,163,2026-11-24T04:25:30.028581+00:00,16,Saved setting 85f6ea93243cab1a
+spread,Half-market curve fallback,13,2026-12-04T01:00:00+00:00,179,2026-12-01T04:21:25.925510+00:00,13,Saved setting 5818a99ea1648f40
+spread,Require alternate confirmation,1,2026-09-10T00:05:00+00:00,0,,16,Fixed Kalshi
+spread,Require alternate confirmation,2,2026-09-18T00:00:00+00:00,16,2026-09-15T03:21:48.512017+00:00,16,Fixed Kalshi
+spread,Require alternate confirmation,3,2026-09-25T00:00:00+00:00,32,2026-09-22T03:15:28.426833+00:00,16,Saved setting 41d1502b8fb76ae7
+spread,Require alternate confirmation,4,2026-10-02T00:00:00+00:00,48,2026-09-29T03:19:26.536427+00:00,16,Saved setting e50270827c0470cf
+spread,Require alternate confirmation,5,2026-10-09T00:00:00+00:00,64,2026-10-06T03:35:27.248015+00:00,15,Saved setting 9655edf9d69b940f
+spread,Require alternate confirmation,6,2026-10-16T00:00:00+00:00,79,2026-10-13T03:51:49.678425+00:00,14,Saved setting 8af2170c0cc7cdd6
+spread,Require alternate confirmation,7,2026-10-23T00:00:00+00:00,93,2026-10-20T03:27:34.585924+00:00,14,Saved setting 8af2170c0cc7cdd6
+spread,Require alternate confirmation,8,2026-10-30T00:00:00+00:00,107,2026-10-27T03:23:15.076226+00:00,14,Saved setting 8af2170c0cc7cdd6
+spread,Require alternate confirmation,9,2026-11-06T01:00:00+00:00,121,2026-11-03T04:31:22.438212+00:00,15,Saved setting 7ea1d537c399181a
+spread,Require alternate confirmation,10,2026-11-13T01:00:00+00:00,136,2026-11-10T04:31:46.475985+00:00,14,Saved setting 8af2170c0cc7cdd6
+spread,Require alternate confirmation,11,2026-11-20T01:00:00+00:00,150,2026-11-17T04:27:19.694342+00:00,13,Saved setting 8af2170c0cc7cdd6
+spread,Require alternate confirmation,12,2026-11-26T00:45:00+00:00,163,2026-11-24T04:25:30.028581+00:00,16,Saved setting 8af2170c0cc7cdd6
+spread,Require alternate confirmation,13,2026-12-04T01:00:00+00:00,179,2026-12-01T04:21:25.925510+00:00,13,Saved setting 8af2170c0cc7cdd6
+total,Pure curve fallback,1,2026-09-10T00:05:00+00:00,0,,16,Fixed Kalshi
+total,Pure curve fallback,2,2026-09-18T00:00:00+00:00,16,2026-09-15T03:31:48.488657+00:00,16,Fixed Kalshi
+total,Pure curve fallback,3,2026-09-25T00:00:00+00:00,32,2026-09-22T03:25:28.253412+00:00,16,Saved setting b30ef58324126a59
+total,Pure curve fallback,4,2026-10-02T00:00:00+00:00,48,2026-09-29T03:17:26.475467+00:00,16,Saved setting c7f6edc0cbb5296f
+total,Pure curve fallback,5,2026-10-09T00:00:00+00:00,64,2026-10-06T02:59:37.153096+00:00,15,Saved setting 73d70d4f89d5b901
+total,Pure curve fallback,6,2026-10-16T00:00:00+00:00,79,2026-10-13T03:23:29.624725+00:00,14,Saved setting 73d70d4f89d5b901
+total,Pure curve fallback,7,2026-10-23T00:00:00+00:00,93,2026-10-20T03:27:21.846395+00:00,14,Saved setting 73d70d4f89d5b901
+total,Pure curve fallback,8,2026-10-30T00:00:00+00:00,107,2026-10-27T02:36:45.008538+00:00,14,Saved setting 54785fe6e8997cdb
+total,Pure curve fallback,9,2026-11-06T01:00:00+00:00,121,2026-11-03T04:17:32.395661+00:00,15,Saved setting 73d70d4f89d5b901
+total,Pure curve fallback,10,2026-11-13T01:00:00+00:00,136,2026-11-10T04:31:21.321202+00:00,14,Saved setting 54785fe6e8997cdb
+total,Pure curve fallback,11,2026-11-20T01:00:00+00:00,150,2026-11-17T03:55:29.621741+00:00,13,Saved setting 54785fe6e8997cdb
+total,Pure curve fallback,12,2026-11-26T00:45:00+00:00,163,2026-11-24T04:23:24.130514+00:00,16,Saved setting 54785fe6e8997cdb
+total,Pure curve fallback,13,2026-12-04T01:00:00+00:00,179,2026-12-01T03:29:30.883040+00:00,13,Saved setting 54785fe6e8997cdb
+total,Half-market curve fallback,1,2026-09-10T00:05:00+00:00,0,,16,Fixed Kalshi
+total,Half-market curve fallback,2,2026-09-18T00:00:00+00:00,16,2026-09-15T03:31:48.488657+00:00,16,Fixed Kalshi
+total,Half-market curve fallback,3,2026-09-25T00:00:00+00:00,32,2026-09-22T03:25:28.253412+00:00,16,Saved setting b30ef58324126a59
+total,Half-market curve fallback,4,2026-10-02T00:00:00+00:00,48,2026-09-29T03:17:26.475467+00:00,16,Saved setting c7f6edc0cbb5296f
+total,Half-market curve fallback,5,2026-10-09T00:00:00+00:00,64,2026-10-06T02:59:37.153096+00:00,15,Saved setting 73d70d4f89d5b901
+total,Half-market curve fallback,6,2026-10-16T00:00:00+00:00,79,2026-10-13T03:23:29.624725+00:00,14,Saved setting 73d70d4f89d5b901
+total,Half-market curve fallback,7,2026-10-23T00:00:00+00:00,93,2026-10-20T03:27:21.846395+00:00,14,Saved setting 73d70d4f89d5b901
+total,Half-market curve fallback,8,2026-10-30T00:00:00+00:00,107,2026-10-27T02:36:45.008538+00:00,14,Saved setting 54785fe6e8997cdb
+total,Half-market curve fallback,9,2026-11-06T01:00:00+00:00,121,2026-11-03T04:17:32.395661+00:00,15,Saved setting 73d70d4f89d5b901
+total,Half-market curve fallback,10,2026-11-13T01:00:00+00:00,136,2026-11-10T04:31:21.321202+00:00,14,Saved setting 54785fe6e8997cdb
+total,Half-market curve fallback,11,2026-11-20T01:00:00+00:00,150,2026-11-17T03:55:29.621741+00:00,13,Saved setting 54785fe6e8997cdb
+total,Half-market curve fallback,12,2026-11-26T00:45:00+00:00,163,2026-11-24T04:23:24.130514+00:00,16,Saved setting 54785fe6e8997cdb
+total,Half-market curve fallback,13,2026-12-04T01:00:00+00:00,179,2026-12-01T03:29:30.883040+00:00,13,Saved setting 54785fe6e8997cdb
+total,Require alternate confirmation,1,2026-09-10T00:05:00+00:00,0,,16,Fixed Kalshi
+total,Require alternate confirmation,2,2026-09-18T00:00:00+00:00,16,2026-09-15T03:31:48.488657+00:00,16,Fixed Kalshi
+total,Require alternate confirmation,3,2026-09-25T00:00:00+00:00,32,2026-09-22T03:25:28.253412+00:00,16,Saved setting 101b82f048eef947
+total,Require alternate confirmation,4,2026-10-02T00:00:00+00:00,48,2026-09-29T03:17:26.475467+00:00,16,Saved setting 86475c32f167a65f
+total,Require alternate confirmation,5,2026-10-09T00:00:00+00:00,64,2026-10-06T02:59:37.153096+00:00,15,Saved setting 86475c32f167a65f
+total,Require alternate confirmation,6,2026-10-16T00:00:00+00:00,79,2026-10-13T03:23:29.624725+00:00,14,Saved setting 86475c32f167a65f
+total,Require alternate confirmation,7,2026-10-23T00:00:00+00:00,93,2026-10-20T03:27:21.846395+00:00,14,Saved setting 86475c32f167a65f
+total,Require alternate confirmation,8,2026-10-30T00:00:00+00:00,107,2026-10-27T02:36:45.008538+00:00,14,Saved setting 86475c32f167a65f
+total,Require alternate confirmation,9,2026-11-06T01:00:00+00:00,121,2026-11-03T04:17:32.395661+00:00,15,Saved setting ebd8e8b942b46f67
+total,Require alternate confirmation,10,2026-11-13T01:00:00+00:00,136,2026-11-10T04:31:21.321202+00:00,14,Saved setting ebd8e8b942b46f67
+total,Require alternate confirmation,11,2026-11-20T01:00:00+00:00,150,2026-11-17T03:55:29.621741+00:00,13,Saved setting ebd8e8b942b46f67
+total,Require alternate confirmation,12,2026-11-26T00:45:00+00:00,163,2026-11-24T04:23:24.130514+00:00,16,Saved setting ebd8e8b942b46f67
+total,Require alternate confirmation,13,2026-12-04T01:00:00+00:00,179,2026-12-01T03:29:30.883040+00:00,13,Saved setting ebd8e8b942b46f67

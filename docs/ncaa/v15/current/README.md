@@ -11,7 +11,7 @@ The refresh obtained 37 priced men’s winners, 29 spreads and 43 totals. It che
 
 ## Current-season matched validation
 
-Each row gives the highest observed 2026–27 policy on its full matched population. Kalshi is the shorter-payout control on the identical games and contracts. Certified lines have market-wide proof at T−15. Best-observed lines have verified prices at T−15 and include the certified subset. The intervals are Wilson 95% intervals for the observed record and exclude model-selection uncertainty.
+Each row gives the highest observed 2026–27 policy on its full matched population. Kalshi is the shorter-payout control on the identical games and contracts. Certified lines have market-wide proof at T−15. Best-observed lines have verified prices at T−15 and include the certified subset. The winner leaders supplied 64 direct calls for men and 43 for women. Their other matched calls used the registered fallback. The intervals are Wilson 95% intervals for the observed record and exclude model-selection uncertainty.
 
 | Division | Market and proof | Graded targets / finals | Leader correct / matched | Kalshi correct / matched | Leader accuracy (95% interval) | More correct for 70% |
 |---|---|---:|---:|---:|---:|---:|
@@ -28,9 +28,24 @@ Each row gives the highest observed 2026–27 policy on its full matched populat
 
 The women’s best-observed spread leader ties the Kalshi control. The women’s best-observed total leader needs five more correct calls on the same 377 games. For spreads and totals the exchange’s 2024–25 validation denominator is zero for the identified products. The required two-season weighting cannot establish a historically proven champion. [Historical validation](historical.md) · [2026–27 policy identities and ties](best-observed.json).
 
+## Most recent provider observation by T−15
+
+The independent historical replay selected 4,386 of 11,925 game–market slots. The men's ledger has 3,761 selected and 2,278 missing. The women's ledger has 625 selected and 5,261 missing. Every missing slot has a game and a reason.
+
+| Division | Earlier provider market | Highest observed correct / matched | Kalshi correct / same games |
+|---|---|---:|---:|
+| Men | Winner | 927/1,245 | 919/1,245 |
+| Men | Spread | 630/1,124 | 618/1,124 |
+| Men | Total | 713/1,353 | 707/1,353 |
+| Women | Winner | 156/179 | 153/179 |
+| Women | Spread | 92/152 | 89/152 |
+| Women | Total | 149/260 | 144/260 |
+
+[Policy names, direct decisions and fallback counts](best-observed.md) · [Men’s individual missing markets](ncaam/provider-gaps.csv.gz) · [Women’s individual missing markets](ncaaw/provider-gaps-latest.csv.gz) · [Men’s exact target ledger](ncaam/exact-regrade/fixtures.csv.gz) · [Women’s exact target ledger](ncaaw/exact-regrade/fixtures.csv.gz) · [Matched native and provider regrade on the newest production return](validation-2026-12-07-1949/README.md).
+
 ## Historical forecasts and source recovery
 
-The audit screened all 3,487 signed current-season files from 6,485 distinct saved forecast files. Of these, 1,027 men’s and 73 women’s files had timely inputs for at least one direct graded call. Recounting 128 earlier cross-sport scorecards reproduced all 72,240 decisions. A correction removed fallback-only calls from the shared-direct columns in 9,308 of 13,122 archive comparison records. All full-population correct/graded totals reconciled. The newly registered FBS-derived blend added 16 independent men’s and women’s panels and 9,030 matched decisions. It improved neither division’s spread or total leader. [Family audit, corrected support and transfer scorecards](../research/2026-12-07-night/README.md).
+The audit screened all 3,487 signed current-season files from 6,485 distinct saved forecast files. Of these, 1,027 men’s and 73 women’s files had timely inputs for at least one direct graded call. Recounting 128 earlier cross-sport scorecards reproduced all 72,240 decisions. A correction removed fallback-only calls from the shared-direct columns in 9,308 of 13,122 archive comparison records. All full-population correct/graded totals reconciled. On the newest census the same 128 comparisons covered 72,264 decisions. The newly registered FBS-derived blend covered 16 independent men’s and women’s panels and 9,033 matched decisions, including 113 direct calls. It improved neither division’s spread or total leader. [Family audit, corrected support and transfer scorecards](../research/2026-12-07-night/README.md) · [Blend results on the latest three finals](../research/2026-12-07-night/updated-census/README.md).
 
 Archived provider responses independently establish the scheduled tip before T−15 for 140 men’s and 56 women’s fixtures previously missing that evidence. These rows still need an executable native cutoff pair or other evidence for grading. [Men’s schedule witnesses](../research/2026-12-07-night/ncaam-schedule-witnesses.csv) · [Women’s schedule witnesses](../research/2026-12-07-night/ncaaw-schedule-witnesses.csv) · [Verification](../research/2026-12-07-night/schedule-audit.json).
 
