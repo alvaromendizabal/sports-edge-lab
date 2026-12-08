@@ -81,9 +81,9 @@
     "native_settlement_archive_sha256": "accc2d94395c4230feb886eac978e0130f661d3de7c5600ba10ec913c5f52bed",
     "certified_independent": 0
   },
-  "qualified_next_owner_sha256": "a10a311fed6086a0b9d3d8c3ae636ff4c7a8041244d5da438f4c594fa977ca51",
+  "qualified_next_owner_sha256": "5d1e412a546e218fa119397cd8853be596a08b7438132a8835d28d149ce49c51",
   "qualified_next_owner_reference": "qualified-release/receipt.json",
-  "qualification_finished_utc": "2026-12-08T04:36:49+00:00",
+  "qualification_finished_utc": "2026-12-08T05:54:51.989522+00:00",
   "previous_board_csv_sha256": "f93a5149c59678338debb115d2c452993dbd28f01f199e92774b3f57a4efc844",
   "previous_board_archive": "prior-issues/20261208T042913Z.csv",
   "native_term_verification_archive_sha256": "c66863d0611edec18426748707d1313e5e8c33455c6b73095fd7ad90f4c8ca79",
@@ -101,5 +101,8 @@
     "sha256": "3ff7f24d645a18565e0b3f13bb5bf30f6b7c42438fe5b745ce97f57bc4214410",
     "csv": "week14-challenger-issues.csv",
     "receipt": "week14-issue-receipt.json"
-  }
+  },
+  "latest_verified_production_run": "20261208T053001Z-f0491341bb",
+  "historical_source_coverage": "2026 578/578 binary outcomes; 2025 415/855; 2024 0/855.",
+  "public_grade_file": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-source-confidence-20261207/every-ungraded-game-market.csv"
 }
