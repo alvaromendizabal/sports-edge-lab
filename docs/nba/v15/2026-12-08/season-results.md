@@ -1,5 +1,9 @@
 # NBA season results and latest picks
 
+**[Open the NBA season dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/)** · [Browse by week](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#games) · [Compare performance](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#performance) · [Run progress](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#progress)
+
+The December 8 dashboard covers **1,231 fixtures across 25 weeks**. All 340 finals show the model pick, Kalshi pick and settlement for winner, spread and total. The score archive includes 16 original pregame projections and 324 reconstructions from dated inputs. A separate forward pass produced scores for 890 scheduled matchups. The remaining Cup slot awaits its participants. The 12:36:52 p.m. Pacific issue covers all 43 fixtures from December 8–15. [Every week on GitHub](weeks/README.md) · [Updated fixture CSV](all-games-and-results.csv) · [Cross-sport validation](../research/2026-12-08-fbs-return/README.md)
+
 **[Download all 1,231 games, contract grades and available picks in one CSV](all-games-and-results.csv)** · [Browse a game by date](games/README.md) · [Open the December 8–15 board](upcoming.md)
 
 The December 8, 11:58 a.m. Pacific edition contains 340 finals and 891 scheduled fixtures. Each final has three grades, with both model and Kalshi evaluated on the same contract. The spread and total maximize the smaller of the two gross payouts in the available menu, without a floor or cap.
