@@ -41,6 +41,8 @@ New requests used the existing subscription with `bookmakers=kalshi`. There were
 
 ## What the model archive showed
 
+[Best observed accuracy on the full common control populations](best-observed.md) · [Receiver transfer results and all 86 source records](../research/2026-12-07/receiver-panel/README.md)
+
 The audit verified 6,485 distinct signed forecast files. Of the 3,487 covering 2026–27, 1,027 men’s and 73 women’s standalone files supplied a direct graded decision, with 18 more men’s and one women’s paired team-score recipe. The archive comparison covered feature selection and ablations, saved fits, calibrated predictions, blends and family ensembles. A separate frozen-component comparison tested residual distributions, single components, weighted and equal blends, agreement rules and a two-point gate. Each receiver kept its own cutoffs and contracts. Current-season rankings are selection-exposed. The evidence has yet to establish a two-holdout-season predictive winner for either division.
 
 [Best archive and matched-control results](../research/2026-12-07-evening/results.md) · [Recovered historical receipts](../research/2026-12-07-evening/recovery-audit.md) · [Earlier weekly transfer results](../research/2026-12-07/README.md)
