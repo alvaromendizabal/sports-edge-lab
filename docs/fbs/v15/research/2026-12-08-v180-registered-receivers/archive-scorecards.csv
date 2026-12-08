@@ -1,0 +1,67 @@
+market,policy,panel,correct,kalshi_correct,graded,object_direct,alternate_sport_law,team_history,cold_home_or_under,model_only,kalshi_only
+winner,Football-only fallback,observed,659,692,890,0,882,7,1,39,72
+winner,Football-only fallback,exact,587,620,816,0,809,7,0,39,72
+winner,"2016 ridge, global errors",observed,656,692,890,780,109,0,1,37,73
+winner,"2016 ridge, global errors",exact,584,620,816,780,36,0,0,37,73
+winner,"2016 ridge, local errors",observed,660,692,890,780,109,0,1,42,74
+winner,"2016 ridge, local errors",exact,588,620,816,780,36,0,0,42,74
+winner,"2020 ridge, global errors",observed,654,692,890,780,109,0,1,35,73
+winner,"2020 ridge, global errors",exact,582,620,816,780,36,0,0,35,73
+winner,"2020 ridge, local errors",observed,659,692,890,780,109,0,1,39,72
+winner,"2020 ridge, local errors",exact,587,620,816,780,36,0,0,39,72
+winner,"2020 tree model, global errors",observed,660,692,890,780,109,0,1,39,71
+winner,"2020 tree model, global errors",exact,588,620,816,780,36,0,0,39,71
+winner,"2020 tree model, local errors",observed,667,692,890,780,109,0,1,39,64
+winner,"2020 tree model, local errors",exact,595,620,816,780,36,0,0,39,64
+winner,Team scoring tail,observed,614,692,890,764,125,0,1,57,135
+winner,Team scoring tail,exact,542,620,816,764,52,0,0,57,135
+winner,Team points,observed,591,692,890,724,165,0,1,55,156
+winner,Team points,exact,519,620,816,724,92,0,0,55,156
+winner,Opponent-adjusted team points,observed,616,692,890,724,165,0,1,56,132
+winner,Opponent-adjusted team points,exact,544,620,816,724,92,0,0,56,132
+winner,Earlier-week nominee,observed,666,692,890,712,177,0,1,39,65
+winner,Earlier-week nominee,exact,594,620,816,712,104,0,0,39,65
+spread,Football-only fallback,observed,449,460,901,0,893,7,1,231,242
+spread,Football-only fallback,exact,331,331,658,0,650,7,1,174,174
+spread,"2016 ridge, global errors",observed,443,460,901,897,4,0,0,223,240
+spread,"2016 ridge, global errors",exact,322,331,658,658,0,0,0,164,173
+spread,"2016 ridge, local errors",observed,440,460,901,897,4,0,0,229,249
+spread,"2016 ridge, local errors",exact,321,331,658,658,0,0,0,170,180
+spread,"2020 ridge, global errors",observed,452,460,901,897,4,0,0,228,236
+spread,"2020 ridge, global errors",exact,329,331,658,658,0,0,0,171,173
+spread,"2020 ridge, local errors",observed,448,460,901,897,4,0,0,230,242
+spread,"2020 ridge, local errors",exact,330,331,658,658,0,0,0,173,174
+spread,"2020 tree model, global errors",observed,440,460,901,897,4,0,0,224,244
+spread,"2020 tree model, global errors",exact,323,331,658,658,0,0,0,170,178
+spread,"2020 tree model, local errors",observed,449,460,901,897,4,0,0,228,239
+spread,"2020 tree model, local errors",exact,329,331,658,658,0,0,0,170,172
+spread,Team scoring tail,observed,446,460,901,863,38,0,0,221,235
+spread,Team scoring tail,exact,322,331,658,635,23,0,0,168,177
+spread,Team points,observed,434,460,901,773,127,0,1,221,247
+spread,Team points,exact,315,331,658,572,85,0,1,161,177
+spread,Opponent-adjusted team points,observed,438,460,901,773,127,0,1,227,249
+spread,Opponent-adjusted team points,exact,325,331,658,572,85,0,1,171,177
+spread,Earlier-week nominee,observed,433,460,901,770,131,0,0,218,245
+spread,Earlier-week nominee,exact,316,331,658,567,91,0,0,160,175
+total,Football-only fallback,observed,426,447,901,0,893,7,1,196,217
+total,Football-only fallback,exact,283,300,606,0,598,7,1,138,155
+total,"2016 ridge, global errors",observed,439,447,901,892,9,0,0,196,204
+total,"2016 ridge, global errors",exact,282,300,606,606,0,0,0,133,151
+total,"2016 ridge, local errors",observed,410,447,901,892,9,0,0,186,223
+total,"2016 ridge, local errors",exact,275,300,606,606,0,0,0,128,153
+total,"2020 ridge, global errors",observed,438,447,901,892,9,0,0,199,208
+total,"2020 ridge, global errors",exact,284,300,606,606,0,0,0,137,153
+total,"2020 ridge, local errors",observed,427,447,901,892,9,0,0,196,216
+total,"2020 ridge, local errors",exact,284,300,606,606,0,0,0,138,154
+total,"2020 tree model, global errors",observed,451,447,901,892,9,0,0,208,204
+total,"2020 tree model, global errors",exact,308,300,606,606,0,0,0,149,141
+total,"2020 tree model, local errors",observed,448,447,901,892,9,0,0,218,217
+total,"2020 tree model, local errors",exact,302,300,606,606,0,0,0,149,147
+total,Team scoring tail,observed,418,447,901,858,43,0,0,185,214
+total,Team scoring tail,exact,284,300,606,588,18,0,0,125,141
+total,Team points,observed,454,447,901,766,134,0,1,206,199
+total,Team points,exact,306,300,606,534,71,0,1,143,137
+total,Opponent-adjusted team points,observed,436,447,901,766,134,0,1,194,205
+total,Opponent-adjusted team points,exact,294,300,606,534,71,0,1,137,143
+total,Earlier-week nominee,observed,437,447,901,777,124,0,0,204,214
+total,Earlier-week nominee,exact,301,300,606,526,80,0,0,144,143
