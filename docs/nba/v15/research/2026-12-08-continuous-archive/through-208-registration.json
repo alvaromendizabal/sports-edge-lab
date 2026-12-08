@@ -1,0 +1,16 @@
+{
+  "id": "NBA_V15_SUPPLEMENT_FROZEN_REGISTER_208_R1",
+  "intake_through": 208,
+  "donors": [
+    205,
+    206,
+    207,
+    208
+  ],
+  "status": "Fixed after earlier season analyses but before evaluating these settings. Supplemental receiving research; no automatic promotion.",
+  "source_law": "The nominal T−120 raw Huber NO_MARKET_CORE margin CDF 282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322 supplies winner and spread; total CDF 163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24 supplies totals. These are fixed preexisting NBA distributions. Require directly signed numerical rows, same fingerprint, outcome and ticker, valid input clock ≤ T−120. Original issue support is distinct.",
+  "families": "All saved recipes with exclusively NO_MARKET feature arms and raw or calibrated numeric distribution probabilities directly bound to the selected quote, by T−15. Equal weight across distinct estimator families after averaging available recipe/variant pairs. No missing numerical opinion is fabricated. The two earlier-provider contracts may lack matching native saved forecast rows.",
+  "market": "Normalized two-sided Kalshi ask probability. Prior corrections penalize intercept and standardized slope (ridge 8), score-to-market difference zero if missing. Weekly stack uses 5 registered probability-spread terms with ridge 16, and two one-feature ablations. Warmup is the matched market. Strictly earlier weeks and known settlement before held Monday, minimum 32 from earlier 2026–27 weeks.",
+  "weeks": "Use earlier-only market locks. During three-design panel election, raw NBA source variants and existing 2025–26-fit forecast-only, residual-only and full coefficients from study 203. Rank first on all 2025–26 outcomes (including their fit-sample exposure); ties prefer forecast-only, residual-only, full. Current-week tested policies are preseason fixed, unweighted vote and eligible earlier-settled weekly election, on chronological and recorded gates.",
+  "scope": "Historical market differences and calibration can be assessed for signed NBA probabilities. NFL-specific team/rest distributions and NCAA division weights are not transported. Freeze intake at entry 208."
+}
