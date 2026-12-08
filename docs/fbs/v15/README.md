@@ -4,7 +4,7 @@ The season board covers all 949 fixtures and postseason slots. On the best obser
 
 The V169 study added 252 scorecards from dated football plays and rosters and earlier-settled cross-sport comparisons. The feature rule selected on 2025 results raised the fixed model’s total from 426/900 to 440/900. The new proof narrows the fixed model's highest possible exact-target season score to 495/901 spreads and 487/901 totals.
 
-[V169 validation and proof](research/v169-validation/README.md) · [Every missing matched game](research/v168-provider-validation/missing-matched-games.csv) · [December 7–14 picks with both quote and issue times](forward/pregame-20261208T020905Z-kalshi/README.md) · [Guarded V169 launch and qualification](research/v169-validation/launch.md) · [Production run receipts](owner-runs/README.md)
+[V169 validation and proof](research/v169-validation/README.md) · [Every missing matched game](research/v168-provider-validation/missing-matched-games.csv) · [December 7–14 picks with both quote and issue times](forward/pregame-20261208T020905Z-kalshi/README.md) · [NFL transfer on identical FBS contracts](research/v169-validation/nfl-representatives/README.md) · [Guarded V169 launch and qualification](research/v169-validation/launch.md) · [Production run receipts](owner-runs/README.md)
 
 ## V168 validation on The Odds API’s Kalshi prices
 
