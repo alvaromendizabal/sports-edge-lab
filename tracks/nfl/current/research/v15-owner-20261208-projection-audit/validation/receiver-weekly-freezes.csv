@@ -1,0 +1,79 @@
+market,lane,week,freeze,prior_n,last_prior_settlement,prior_champion,weekly_choice,eligible_current
+winner,chronological T120,1,2026-09-07T07:00:00+00:00,0,,forecast only,forecast only,16
+winner,chronological T120,2,2026-09-14T07:00:00+00:00,15,2026-09-14T03:35:49+00:00,forecast only,forecast only,16
+winner,chronological T120,3,2026-09-21T07:00:00+00:00,31,2026-09-21T04:00:25+00:00,forecast only,forecast only,16
+winner,chronological T120,4,2026-09-28T07:00:00+00:00,47,2026-09-28T04:01:27+00:00,forecast only,team scoring only,16
+winner,chronological T120,5,2026-10-05T07:00:00+00:00,63,2026-10-05T03:47:27+00:00,forecast only,team scoring only,14
+winner,chronological T120,6,2026-10-12T07:00:00+00:00,77,2026-10-12T03:53:19+00:00,forecast only,team scoring only,14
+winner,chronological T120,7,2026-10-19T07:00:00+00:00,91,2026-10-19T03:53:17+00:00,forecast only,team scoring only,14
+winner,chronological T120,8,2026-10-26T07:00:00+00:00,105,2026-10-26T03:23:21+00:00,forecast only,team scoring only,14
+winner,chronological T120,9,2026-11-02T08:00:00+00:00,119,2026-11-02T04:31:19+00:00,forecast only,team scoring only,15
+winner,chronological T120,10,2026-11-09T08:00:00+00:00,134,2026-11-09T04:46:07+00:00,forecast only,team scoring only,14
+winner,chronological T120,11,2026-11-16T08:00:00+00:00,148,2026-11-16T04:31:25+00:00,forecast only,team scoring only,13
+winner,chronological T120,12,2026-11-23T08:00:00+00:00,161,2026-11-23T04:31:25+00:00,forecast only,team scoring only,16
+winner,chronological T120,13,2026-11-30T08:00:00+00:00,177,2026-11-30T04:27:21+00:00,forecast only,team scoring only,14
+winner,recorded T120,1,2026-09-07T07:00:00+00:00,0,,forecast only,forecast only,16
+winner,recorded T120,2,2026-09-14T07:00:00+00:00,15,2026-09-14T03:35:49+00:00,forecast only,forecast only,16
+winner,recorded T120,3,2026-09-21T07:00:00+00:00,31,2026-09-21T04:00:25+00:00,forecast only,forecast only,16
+winner,recorded T120,4,2026-09-28T07:00:00+00:00,47,2026-09-28T04:01:27+00:00,forecast only,forecast only,16
+winner,recorded T120,5,2026-10-05T07:00:00+00:00,63,2026-10-05T03:47:27+00:00,forecast only,forecast only,14
+winner,recorded T120,6,2026-10-12T07:00:00+00:00,77,2026-10-12T03:53:19+00:00,forecast only,forecast only,14
+winner,recorded T120,7,2026-10-19T07:00:00+00:00,91,2026-10-19T03:53:17+00:00,forecast only,forecast only,14
+winner,recorded T120,8,2026-10-26T07:00:00+00:00,105,2026-10-26T03:23:21+00:00,forecast only,forecast only,14
+winner,recorded T120,9,2026-11-02T08:00:00+00:00,119,2026-11-02T04:31:19+00:00,forecast only,forecast only,15
+winner,recorded T120,10,2026-11-09T08:00:00+00:00,134,2026-11-09T04:46:07+00:00,forecast only,forecast only,14
+winner,recorded T120,11,2026-11-16T08:00:00+00:00,148,2026-11-16T04:31:25+00:00,forecast only,forecast only,13
+winner,recorded T120,12,2026-11-23T08:00:00+00:00,161,2026-11-23T04:31:25+00:00,forecast only,forecast only,16
+winner,recorded T120,13,2026-11-30T08:00:00+00:00,177,2026-11-30T04:27:21+00:00,forecast only,forecast only,14
+spread,chronological T120,1,2026-09-07T07:00:00+00:00,0,,team scoring only,team scoring only,16
+spread,chronological T120,2,2026-09-14T07:00:00+00:00,15,2026-09-14T03:33:28+00:00,team scoring only,team scoring only,16
+spread,chronological T120,3,2026-09-21T07:00:00+00:00,31,2026-09-21T03:59:24+00:00,team scoring only,team scoring only,16
+spread,chronological T120,4,2026-09-28T07:00:00+00:00,47,2026-09-28T03:59:26+00:00,team scoring only,team scoring only,16
+spread,chronological T120,5,2026-10-05T07:00:00+00:00,63,2026-10-05T03:47:40+00:00,team scoring only,team scoring only,15
+spread,chronological T120,6,2026-10-12T07:00:00+00:00,78,2026-10-12T03:51:28+00:00,team scoring only,team scoring only,14
+spread,chronological T120,7,2026-10-19T07:00:00+00:00,92,2026-10-19T03:51:41+00:00,team scoring only,team scoring only,14
+spread,chronological T120,8,2026-10-26T07:00:00+00:00,106,2026-10-26T03:21:25+00:00,team scoring only,team scoring only,14
+spread,chronological T120,9,2026-11-02T08:00:00+00:00,120,2026-11-02T04:29:23+00:00,team scoring only,team scoring only,15
+spread,chronological T120,10,2026-11-09T08:00:00+00:00,135,2026-11-09T04:45:22+00:00,team scoring only,team scoring only,14
+spread,chronological T120,11,2026-11-16T08:00:00+00:00,149,2026-11-16T04:29:19+00:00,team scoring only,team scoring only,13
+spread,chronological T120,12,2026-11-23T08:00:00+00:00,162,2026-11-23T04:29:24+00:00,team scoring only,team scoring only,16
+spread,chronological T120,13,2026-11-30T08:00:00+00:00,178,2026-11-30T04:25:25+00:00,team scoring only,team scoring only,14
+spread,recorded T120,1,2026-09-07T07:00:00+00:00,0,,forecast only,forecast only,16
+spread,recorded T120,2,2026-09-14T07:00:00+00:00,15,2026-09-14T03:33:28+00:00,forecast only,forecast only,16
+spread,recorded T120,3,2026-09-21T07:00:00+00:00,31,2026-09-21T03:59:24+00:00,forecast only,forecast only,16
+spread,recorded T120,4,2026-09-28T07:00:00+00:00,47,2026-09-28T03:59:26+00:00,forecast only,forecast only,16
+spread,recorded T120,5,2026-10-05T07:00:00+00:00,63,2026-10-05T03:47:40+00:00,forecast only,forecast only,15
+spread,recorded T120,6,2026-10-12T07:00:00+00:00,78,2026-10-12T03:51:28+00:00,forecast only,forecast only,14
+spread,recorded T120,7,2026-10-19T07:00:00+00:00,92,2026-10-19T03:51:41+00:00,forecast only,forecast only,14
+spread,recorded T120,8,2026-10-26T07:00:00+00:00,106,2026-10-26T03:21:25+00:00,forecast only,forecast only,14
+spread,recorded T120,9,2026-11-02T08:00:00+00:00,120,2026-11-02T04:29:23+00:00,forecast only,forecast only,15
+spread,recorded T120,10,2026-11-09T08:00:00+00:00,135,2026-11-09T04:45:22+00:00,forecast only,forecast only,14
+spread,recorded T120,11,2026-11-16T08:00:00+00:00,149,2026-11-16T04:29:19+00:00,forecast only,forecast only,13
+spread,recorded T120,12,2026-11-23T08:00:00+00:00,162,2026-11-23T04:29:24+00:00,forecast only,forecast only,16
+spread,recorded T120,13,2026-11-30T08:00:00+00:00,178,2026-11-30T04:25:25+00:00,forecast only,forecast only,14
+total,chronological T120,1,2026-09-07T07:00:00+00:00,0,,team scoring only,team scoring only,16
+total,chronological T120,2,2026-09-14T07:00:00+00:00,15,2026-09-14T03:20:28+00:00,team scoring only,team scoring only,16
+total,chronological T120,3,2026-09-21T07:00:00+00:00,31,2026-09-21T02:47:34+00:00,team scoring only,team scoring only,16
+total,chronological T120,4,2026-09-28T07:00:00+00:00,47,2026-09-28T03:29:36+00:00,team scoring only,forecast and team scoring,16
+total,chronological T120,5,2026-10-05T07:00:00+00:00,63,2026-10-05T03:36:47+00:00,team scoring only,forecast and team scoring,15
+total,chronological T120,6,2026-10-12T07:00:00+00:00,78,2026-10-12T03:27:28+00:00,team scoring only,forecast and team scoring,14
+total,chronological T120,7,2026-10-19T07:00:00+00:00,92,2026-10-19T03:51:31+00:00,team scoring only,forecast and team scoring,14
+total,chronological T120,8,2026-10-26T07:00:00+00:00,106,2026-10-26T03:21:35+00:00,team scoring only,forecast and team scoring,14
+total,chronological T120,9,2026-11-02T08:00:00+00:00,120,2026-11-02T04:29:18+00:00,team scoring only,forecast and team scoring,15
+total,chronological T120,10,2026-11-09T08:00:00+00:00,135,2026-11-09T04:35:32+00:00,team scoring only,forecast and team scoring,14
+total,chronological T120,11,2026-11-16T08:00:00+00:00,149,2026-11-16T04:12:34+00:00,team scoring only,forecast and team scoring,13
+total,chronological T120,12,2026-11-23T08:00:00+00:00,162,2026-11-23T04:29:24+00:00,team scoring only,forecast and team scoring,16
+total,chronological T120,13,2026-11-30T08:00:00+00:00,178,2026-11-30T04:25:26+00:00,team scoring only,forecast and team scoring,14
+total,recorded T120,1,2026-09-07T07:00:00+00:00,0,,forecast only,forecast only,16
+total,recorded T120,2,2026-09-14T07:00:00+00:00,15,2026-09-14T03:20:28+00:00,forecast only,forecast only,16
+total,recorded T120,3,2026-09-21T07:00:00+00:00,31,2026-09-21T02:47:34+00:00,forecast only,forecast only,16
+total,recorded T120,4,2026-09-28T07:00:00+00:00,47,2026-09-28T03:29:36+00:00,forecast only,forecast only,16
+total,recorded T120,5,2026-10-05T07:00:00+00:00,63,2026-10-05T03:36:47+00:00,forecast only,forecast only,15
+total,recorded T120,6,2026-10-12T07:00:00+00:00,78,2026-10-12T03:27:28+00:00,forecast only,forecast only,14
+total,recorded T120,7,2026-10-19T07:00:00+00:00,92,2026-10-19T03:51:31+00:00,forecast only,forecast only,14
+total,recorded T120,8,2026-10-26T07:00:00+00:00,106,2026-10-26T03:21:35+00:00,forecast only,forecast only,14
+total,recorded T120,9,2026-11-02T08:00:00+00:00,120,2026-11-02T04:29:18+00:00,forecast only,forecast only,15
+total,recorded T120,10,2026-11-09T08:00:00+00:00,135,2026-11-09T04:35:32+00:00,forecast only,forecast only,14
+total,recorded T120,11,2026-11-16T08:00:00+00:00,149,2026-11-16T04:12:34+00:00,forecast only,forecast only,13
+total,recorded T120,12,2026-11-23T08:00:00+00:00,162,2026-11-23T04:29:24+00:00,forecast only,forecast only,16
+total,recorded T120,13,2026-11-30T08:00:00+00:00,178,2026-11-30T04:25:26+00:00,forecast only,forecast only,14
