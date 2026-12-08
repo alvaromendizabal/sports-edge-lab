@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2026-12-08T02:51:23Z",
+  "source": "SageMaker production return pointers, verified archive receipts, invocation_result.json, provider_acquisition.json, live per-league progress and current prepared release script",
+  "previous_direct_executable_sha256": "92929f407fe5c2ee96c914c986d6ea063d9e4a96e067c9d2865dad861b8eaf4d",
+  "previous_stable_executable_sha256": "c761708c990bfb5d00c8c50f7d59874c3349888e04c79aeef407162cff1cffde",
+  "stable_entry_points": ["RUN_CURRENT_V15.sh","LATEST_PREPARED_RELEASE.json"],
+  "production_study": {
+    "ncaam": {"run_id":"20261208T024754325688Z","receipt_sha256":"2c49adb3d47a3d9ab0de9a18c471a0fa83c3fa8cfd7fd3a6b53daddaf3d7b73c","archive_sha256":"dd402264f7272f9510c8d34c612a3420c6c104fd264750b7310d6c559db3ced1","provider_tasks":1935,"cache_hits":1858,"requests":77,"pending":0,"failed":0,"final_progress_utc":"2026-12-08T02:47:58.641490Z"},
+    "ncaaw": {"run_id":"20261208T024711989863Z","receipt_sha256":"1e87b036395e1334d82cc01453cb8471f996fd3d80da75344f85a23c40a94c4a","archive_sha256":"e9d80b605c28d5626cf0ce9862a04d256ab90b7bc3cc4de02af59a8f39c69771","provider_tasks":797,"cache_hits":768,"requests":29,"pending":0,"failed":0,"final_progress_utc":"2026-12-08T02:47:15.470712Z"}
+  },
+  "confirmed_defects": [
+    "Partially validated historical science caused the executable to report VERIFIED_SCIENTIFIC_PARTIAL on every ordinary exit, including fully drained source queues.",
+    "The stable Space launcher and prepared release pointer continued to resolve a previous digest.",
+    "The production owner published a verified S3 export without a direct GitHub publication receipt.",
+    "The official census silently dropped NCAA contest 6656086 because Northwest Indian lacked an official team token.",
+    "A team-name mismatch prevented six pregame event joins despite named opposing winner instruments.",
+    "The saved receipt census discarded all intermediate progress notifications."
+  ],
+  "distinct_observations": "The latest direct executable invocation recorded 8/8 stages completed and published both verified production checkpoints. Those records do not establish the cause of any different terminal attempt."
+}

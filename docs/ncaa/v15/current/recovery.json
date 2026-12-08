@@ -37,5 +37,12 @@
   },
   "superseding_board_input_archive_sha256": "1b9764425e7b2d68796d842fd6e83dbb25fe6d0ab016ef354a3d1d95f51494dc",
   "superseding_board_issue_commit": "42696ac0281a0cfa44c2772cfd59f7840ab83e33",
-  "cross_endpoint_history_companion_sha256": "a439db64303e2969f05b0a2e1c04e5a94f1a669d4e637d9496fad688b7c34ae0"
+  "cross_endpoint_history_companion_sha256": "a439db64303e2969f05b0a2e1c04e5a94f1a669d4e637d9496fad688b7c34ae0",
+  "final_prepared_release": {
+    "executable_sha256": "30859e98015f90f7389a2055e91ad9c249ca00c666c9ef7fe857f18c49c1d572",
+    "qualification_sha256": "f823dd2a6d0bbc3d07678883a62797245880cb31f38a77c8007da6826d23793a",
+    "installation_receipt_sha256": "9dbbe5f327d8aa1059b2338b9f33187fe0a263b1c94695155ba888930f7620ed",
+    "supersedes_provisional_executable_sha256": "7e7b78fcaed9b7155515648ce597717130efabf646c346a0c8a260c190fbb13c",
+    "public_record": "release.json"
+  }
 }

@@ -1,0 +1,28 @@
+{
+  "release_sha256": "30859e98015f90f7389a2055e91ad9c249ca00c666c9ef7fe857f18c49c1d572",
+  "strictly_qualifying": true,
+  "tests": {
+    "newer non-executable named winner suppresses older price": true,
+    "conflicting same-clock full line cannot reenter via bulk": true,
+    "newer single-leg full primary suppresses older bulk line": true,
+    "older distinct alternate stays eligible alongside newer primary": true,
+    "newer one-leg primary suppresses older alternate at same contract": true,
+    "newer full h2h no longer lists previously priced named winner": true,
+    "verified signed holds both arrival orders and fixed 129/129 rows": true
+  },
+  "frozen": {
+    "winner_withdrawal_and_conflict_tests": true,
+    "unequal_update_single_menu_checked": true,
+    "events": 43,
+    "slots": 129,
+    "priced": 110,
+    "unpriced": 19,
+    "spread_total_pairs": 913,
+    "corrected_tickers": {
+      "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+      "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+    },
+    "arrival_orders": 2,
+    "expected_offers": 951
+  }
+}

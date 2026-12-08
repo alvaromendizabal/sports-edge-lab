@@ -1,9 +1,6 @@
 {
-  "additive_inputs_sha256": {
-    "school_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
-    "tournament_sha256": "9c5ea84bd9cf3a9f780286608138c91fdfb377c77ab939487a867d59c6967bc8"
-  },
-  "bytes": 2113506,
+  "build_inputs_sha256": "39cd443845801a0251cf15c8e6a5c586e9be98d86a7a9bd10245db13640f97b5",
+  "bytes": 2133033,
   "controlled_tests": [
     "before cutoff",
     "inside fifteen minutes",
@@ -16,13 +13,52 @@
     "budget and locking",
     "no floor or cap, deterministic ranking"
   ],
-  "historical": "Existing native exact-cutoff evidence and provider as-of observations are graded separately.",
+  "frozen_regression": {
+    "events": 43,
+    "missing": 19,
+    "new_provider_requests": 0,
+    "paired_spread_and_total_offers": 913,
+    "priced": 110,
+    "slots": 129
+  },
+  "full_normal_pregame_board_readback": {
+    "disagreements": 0,
+    "signed_reference_count": 110,
+    "spread_exact_ticker_both_prices_quote_clock": 29,
+    "total_exact_ticker_both_prices_quote_clock": 43,
+    "winner_exact_ticker_price_quote_clock": 38
+  },
+  "guarded_shell_sha256": "c8b17201d2bf5fabad91bae745a96c54b3c609541a1ad0694d7eba73cfc055cf",
+  "historical_selector_audit": {
+    "available_same_choice": 4383,
+    "bulk_alone_differed": 266,
+    "matched_existing_targets": 4383
+  },
+  "historical_selector_reference_sha256": "3e9c3aed7a218ce406f825dc4e44997511e2e0d3c6d4483c52a0120a214567cb",
+  "independent_raw_selector_challenge": {
+    "groups_passed": 7,
+    "groups_tested": 7,
+    "proof_sha256": "d3a792d587932f2507ecb1c9cae3884d39543612ed98ee6b801a6b7cdcf14275"
+  },
+  "launcher_sha256": "fea68ec25f119232e67f20c3cd5879b7ca1446d812e5344aca3c71e4b1e76d47",
   "main_launched": false,
-  "parent_release_sha256": "8bca56ba1b7d1c3257c2f41e0221247460a4c7301bbf3dc8048195f4f69dae56",
-  "private_qualification_sha256": "5e7de14787e91ae989e509d83e65b2850b058d5ca519108d11e393a3a8a6bd0b",
-  "qualification_credit_ceiling": 0,
-  "qualified_at": "2026-12-08T02:40:17.076770+00:00",
-  "real_entrypoints": [
+  "missing_and_corrupt_executable_recovery_verified": true,
+  "owner_main_launched": false,
+  "parent_release_sha256": "7e7b78fcaed9b7155515648ce597717130efabf646c346a0c8a260c190fbb13c",
+  "parent_sha256": "7e7b78fcaed9b7155515648ce597717130efabf646c346a0c8a260c190fbb13c",
+  "private_qualification_sha256": "f823dd2a6d0bbc3d07678883a62797245880cb31f38a77c8007da6826d23793a",
+  "production_shape": {
+    "compute_ceiling_usd": 200,
+    "cores": "auto",
+    "technical": "Same production acquisition and model-review path, isolated writes, entire latest production checkpoints and all eligible cutoffs.",
+    "time_ceiling_hours": 24,
+    "worker_ceiling": 42
+  },
+  "qualification_provider_credit_ceiling": 0,
+  "qualification_sha256": "f823dd2a6d0bbc3d07678883a62797245880cb31f38a77c8007da6826d23793a",
+  "qualified_at": "2026-12-08T03:27:01.138584+00:00",
+  "qualified_scenarios": [
+    "full production-shaped combined with isolated writes",
     "cold combined",
     "warm combined",
     "SIGTERM combined",
@@ -30,41 +66,72 @@
     "men only",
     "women only"
   ],
-  "receiver_companion_study": {
-    "additional_cells": 56,
-    "commit": "64c07411d9f60240cb27e4487a9876231488810a",
-    "executable_members": "studies/receiver_transfer",
-    "recomputed_in_normal_run": false
+  "real_entrypoints": [
+    "full production-shaped combined with isolated writes",
+    "cold combined",
+    "warm combined",
+    "SIGTERM combined",
+    "resumed combined",
+    "men only",
+    "women only"
+  ],
+  "rebuild_verified": true,
+  "regular_season_companion_reference_sha256": "d28dfb3e063c91a6e84b24032489804fd36be99b1d1687cc15631b39c250b20c",
+  "release_engineering": {
+    "current_markets": "Bind current bookmaker team labels using the same official fixture, exact scheduled start, opposing Kalshi winner tickers and captured native source. Preserve prior priced picks separately when the current market feed has no match.",
+    "official_fixture": "Retain named Division I opponents when the official opponent identifier is absent. Market joins keep separate identity checks.",
+    "previous": "The production queue completed with zero pending or failed provider tasks. It always reported a partial status and the local stable launcher and release pointer selected an older executable.",
+    "progress": "Separate per-division stages, signed receipt and cache-file counts, 12-second heartbeats, queue, source errors, ETA and final human-readable verified returns.",
+    "publication": "The owner saves verified immutable public exports and records the GitHub receipt separately. Each configured publication is verified from main."
   },
-  "release_sha256": "92929f407fe5c2ee96c914c986d6ea063d9e4a96e067c9d2865dad861b8eaf4d",
-  "reproducible_build_input_sha256": "4430112a6eca91ea036961633b6b698d1a6b4f9e726407aada11961eed303c86",
+  "release_sha256": "30859e98015f90f7389a2055e91ad9c249ca00c666c9ef7fe857f18c49c1d572",
+  "reproducible_build_input_sha256": "39cd443845801a0251cf15c8e6a5c586e9be98d86a7a9bd10245db13640f97b5",
+  "same_clock_forward_amendments": {
+    "Omaha at Texas Tech": "total 142.5",
+    "Southern Utah at Washington": "total 149.5",
+    "changed": 2,
+    "unchanged_historical_targets": 4383
+  },
   "scenarios": {
     "cold": {
       "ncaam": {
-        "archive_sha256": "eb4f99a71254a0be6cb30770bf8867f466702eb9e88dc2b106f0b1c0e624534c",
-        "fresh_native_requests": 0,
-        "historic_targets_by_season": {
-          "2024-25": {
-            "spread": 0,
-            "total": 0,
-            "winner": 0
+        "execution": {
+          "announced": 6087,
+          "execution_status": "AVAILABLE_WORK_COMPLETE",
+          "finals": 2011,
+          "provider_tasks": {
+            "completed": 7,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 7,
+            "total": 7
           },
-          "2025-26": {
-            "spread": 35,
-            "total": 41,
-            "winner": 39
-          }
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 41
         },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
         "model_history_scorecards": 45,
-        "paid_source_replay": {
-          "spread": 992,
-          "total": 1205,
-          "winner": 1120
+        "production_input": null,
+        "provider_requests": 0,
+        "provider_reuses": 7,
+        "raw_menu_regression": {
+          "arrival_orders": 2,
+          "corrected_tickers": {
+            "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+            "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+          },
+          "events": 43,
+          "expected_offers": 951,
+          "priced": 110,
+          "slots": 129,
+          "spread_total_pairs": 913,
+          "unequal_update_single_menu_checked": true,
+          "unpriced": 19,
+          "winner_withdrawal_and_conflict_tests": true
         },
-        "provider_requests": 1,
-        "provider_reuses": 5,
-        "reconciled_prior_native_markets": 0,
-        "reconstructed_members": 139,
+        "reconstructed_members": 160,
         "registered_archive_scorecards": 9286,
         "registered_forecast_objects": 2497,
         "school_tip_replay": {
@@ -79,126 +146,310 @@
           "source_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
           "verified_market_rows": 21
         },
+        "scoped_upcoming_event_count": 41,
         "signed_identity_fixtures": 63,
         "signed_identity_legs": 64,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "state": "AVAILABLE_WORK_COMPLETE",
+        "transfer_research": {
+          "decisions": 58552,
+          "direct": 11534,
+          "fallback": 47018,
+          "scorecards": 64
+        },
         "verified_historical_companion_games": 268
       },
       "ncaaw": {
-        "archive_sha256": "fdbbfe5b576a5f6bf02ef0c8c9c6bc193b82530652bd505ef029a84a6143d5ad",
-        "fresh_native_requests": 0,
-        "historic_targets_by_season": {
-          "2024-25": {
-            "spread": 0,
-            "total": 0,
-            "winner": 0
+        "execution": {
+          "announced": 5786,
+          "execution_status": "AVAILABLE_WORK_COMPLETE",
+          "finals": 1961,
+          "provider_tasks": {
+            "completed": 3,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 3,
+            "total": 3
           },
-          "2025-26": {
-            "spread": 36,
-            "total": 64,
-            "winner": 54
-          }
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 0
         },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
         "model_history_scorecards": 35,
-        "paid_source_replay": {
-          "spread": 130,
-          "total": 213,
-          "winner": 149
+        "production_input": null,
+        "provider_requests": 0,
+        "provider_reuses": 3,
+        "raw_menu_regression": {
+          "arrival_orders": 2,
+          "corrected_tickers": {
+            "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+            "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+          },
+          "events": 43,
+          "expected_offers": 951,
+          "priced": 110,
+          "slots": 129,
+          "spread_total_pairs": 913,
+          "unequal_update_single_menu_checked": true,
+          "unpriced": 19,
+          "winner_withdrawal_and_conflict_tests": true
         },
-        "provider_requests": 1,
-        "provider_reuses": 2,
-        "reconciled_prior_native_markets": 9,
-        "reconstructed_members": 44,
+        "reconstructed_members": 48,
         "registered_archive_scorecards": 3836,
         "registered_forecast_objects": 990,
+        "scoped_upcoming_event_count": 0,
         "signed_identity_fixtures": 26,
         "signed_identity_legs": 26,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "state": "AVAILABLE_WORK_COMPLETE",
+        "transfer_research": {
+          "decisions": 13688,
+          "direct": 396,
+          "fallback": 13292,
+          "scorecards": 64
+        },
+        "verified_historical_companion_games": 268
+      }
+    },
+    "full": {
+      "ncaam": {
+        "execution": {
+          "announced": 6087,
+          "execution_status": "AVAILABLE_WORK_COMPLETE",
+          "finals": 2011,
+          "provider_tasks": {
+            "completed": 1941,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 1941,
+            "total": 1941
+          },
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 41
+        },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
+        "model_history_scorecards": 45,
+        "production_input": {
+          "archive_sha256": "dd402264f7272f9510c8d34c612a3420c6c104fd264750b7310d6c559db3ced1",
+          "run_id": "20261208T024754325688Z"
+        },
+        "provider_requests": 0,
+        "provider_reuses": 1941,
+        "raw_menu_regression": {
+          "arrival_orders": 2,
+          "corrected_tickers": {
+            "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+            "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+          },
+          "events": 43,
+          "expected_offers": 951,
+          "priced": 110,
+          "slots": 129,
+          "spread_total_pairs": 913,
+          "unequal_update_single_menu_checked": true,
+          "unpriced": 19,
+          "winner_withdrawal_and_conflict_tests": true
+        },
+        "reconstructed_members": 4333,
+        "registered_archive_scorecards": 9286,
+        "registered_forecast_objects": 2497,
+        "school_tip_replay": {
+          "conflicted_schedules": 1,
+          "eligible_schedules": 8,
+          "joined_events": 7,
+          "rows_by_market": {
+            "spread": 7,
+            "total": 7,
+            "winner": 7
+          },
+          "source_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
+          "verified_market_rows": 21
+        },
+        "scoped_upcoming_event_count": 41,
+        "signed_identity_fixtures": 63,
+        "signed_identity_legs": 64,
+        "state": "AVAILABLE_WORK_COMPLETE",
+        "transfer_research": {
+          "decisions": 58552,
+          "direct": 11534,
+          "fallback": 47018,
+          "scorecards": 64
+        },
+        "verified_historical_companion_games": 268
+      },
+      "ncaaw": {
+        "execution": {
+          "announced": 5786,
+          "execution_status": "AVAILABLE_WORK_COMPLETE",
+          "finals": 1961,
+          "provider_tasks": {
+            "completed": 798,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 798,
+            "total": 798
+          },
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 0
+        },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
+        "model_history_scorecards": 35,
+        "production_input": {
+          "archive_sha256": "e9d80b605c28d5626cf0ce9862a04d256ab90b7bc3cc4de02af59a8f39c69771",
+          "run_id": "20261208T024711989863Z"
+        },
+        "provider_requests": 0,
+        "provider_reuses": 798,
+        "raw_menu_regression": {
+          "arrival_orders": 2,
+          "corrected_tickers": {
+            "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+            "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+          },
+          "events": 43,
+          "expected_offers": 951,
+          "priced": 110,
+          "slots": 129,
+          "spread_total_pairs": 913,
+          "unequal_update_single_menu_checked": true,
+          "unpriced": 19,
+          "winner_withdrawal_and_conflict_tests": true
+        },
+        "reconstructed_members": 3016,
+        "registered_archive_scorecards": 3836,
+        "registered_forecast_objects": 990,
+        "scoped_upcoming_event_count": 0,
+        "signed_identity_fixtures": 26,
+        "signed_identity_legs": 26,
+        "state": "AVAILABLE_WORK_COMPLETE",
+        "transfer_research": {
+          "decisions": 13688,
+          "direct": 396,
+          "fallback": 13292,
+          "scorecards": 64
+        },
         "verified_historical_companion_games": 268
       }
     },
     "interrupt": {
       "ncaam": {
-        "archive_sha256": "536ace1afa211ecce10a869968420670f63fc21d48049476037cb86764272920",
-        "fresh_native_requests": 0,
-        "historic_targets_by_season": {
-          "2024-25": {
-            "spread": 0,
-            "total": 0,
-            "winner": 0
+        "execution": {
+          "announced": 6087,
+          "execution_status": "INTERRUPTED_RESUMABLE",
+          "finals": 2011,
+          "provider_tasks": {
+            "completed": 0,
+            "failed": 0,
+            "remaining": 1,
+            "reused": 0,
+            "total": 1
           },
-          "2025-26": {
-            "spread": 35,
-            "total": 41,
-            "winner": 39
-          }
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 0
         },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
         "model_history_scorecards": 45,
+        "production_input": null,
         "provider_requests": 0,
         "provider_reuses": 0,
-        "reconciled_prior_native_markets": 0,
-        "reconstructed_members": 45,
+        "reconstructed_members": 47,
         "registered_archive_scorecards": 5716,
         "registered_forecast_objects": 2497,
+        "scoped_upcoming_event_count": 0,
         "signed_identity_fixtures": 63,
         "signed_identity_legs": 64,
         "state": "INTERRUPTED_RESUMABLE",
+        "transfer_research": {
+          "decisions": 58552,
+          "direct": 11534,
+          "fallback": 47018,
+          "scorecards": 64
+        },
         "verified_historical_companion_games": 268
       },
       "ncaaw": {
-        "archive_sha256": "5c6f8890d8f5f6f82bc08721052042554d0131126121e6c379fa148fa49331b3",
-        "fresh_native_requests": 0,
-        "historic_targets_by_season": {
-          "2024-25": {
-            "spread": 0,
-            "total": 0,
-            "winner": 0
+        "execution": {
+          "announced": 5786,
+          "execution_status": "INTERRUPTED_RESUMABLE",
+          "finals": 1961,
+          "provider_tasks": {
+            "completed": 1,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 1,
+            "total": 1
           },
-          "2025-26": {
-            "spread": 36,
-            "total": 64,
-            "winner": 54
-          }
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 0
         },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
         "model_history_scorecards": 35,
+        "production_input": null,
         "provider_requests": 0,
         "provider_reuses": 1,
-        "reconciled_prior_native_markets": 9,
-        "reconstructed_members": 43,
+        "reconstructed_members": 46,
         "registered_archive_scorecards": 2389,
         "registered_forecast_objects": 990,
+        "scoped_upcoming_event_count": 0,
         "signed_identity_fixtures": 26,
         "signed_identity_legs": 26,
         "state": "INTERRUPTED_RESUMABLE",
+        "transfer_research": {
+          "decisions": 13688,
+          "direct": 396,
+          "fallback": 13292,
+          "scorecards": 64
+        },
         "verified_historical_companion_games": 268
       }
     },
     "men": {
       "ncaam": {
-        "archive_sha256": "1ecfe200cbaa198e7f83aaed8353bdc8697cf5852d8f5e18ab553ad64721025b",
-        "fresh_native_requests": 0,
-        "historic_targets_by_season": {
-          "2024-25": {
-            "spread": 0,
-            "total": 0,
-            "winner": 0
+        "execution": {
+          "announced": 6087,
+          "execution_status": "AVAILABLE_WORK_COMPLETE",
+          "finals": 2011,
+          "provider_tasks": {
+            "completed": 6,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 6,
+            "total": 6
           },
-          "2025-26": {
-            "spread": 35,
-            "total": 41,
-            "winner": 39
-          }
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 41
         },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
         "model_history_scorecards": 45,
-        "paid_source_replay": {
-          "spread": 992,
-          "total": 1205,
-          "winner": 1120
-        },
+        "production_input": null,
         "provider_requests": 0,
         "provider_reuses": 6,
-        "reconciled_prior_native_markets": 0,
-        "reconstructed_members": 139,
+        "raw_menu_regression": {
+          "arrival_orders": 2,
+          "corrected_tickers": {
+            "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+            "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+          },
+          "events": 43,
+          "expected_offers": 951,
+          "priced": 110,
+          "slots": 129,
+          "spread_total_pairs": 913,
+          "unequal_update_single_menu_checked": true,
+          "unpriced": 19,
+          "winner_withdrawal_and_conflict_tests": true
+        },
+        "reconstructed_members": 160,
         "registered_archive_scorecards": 9286,
         "registered_forecast_objects": 2497,
         "school_tip_replay": {
@@ -213,38 +464,58 @@
           "source_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
           "verified_market_rows": 21
         },
+        "scoped_upcoming_event_count": 41,
         "signed_identity_fixtures": 63,
         "signed_identity_legs": 64,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "state": "AVAILABLE_WORK_COMPLETE",
+        "transfer_research": {
+          "decisions": 58552,
+          "direct": 11534,
+          "fallback": 47018,
+          "scorecards": 64
+        },
         "verified_historical_companion_games": 268
       }
     },
     "resume": {
       "ncaam": {
-        "archive_sha256": "cbb3cfc068bcc900f7acd6877dfa4414a1066d3853e33c1d2e08c65a83559cd7",
-        "fresh_native_requests": 0,
-        "historic_targets_by_season": {
-          "2024-25": {
-            "spread": 0,
-            "total": 0,
-            "winner": 0
+        "execution": {
+          "announced": 6087,
+          "execution_status": "AVAILABLE_WORK_COMPLETE",
+          "finals": 2011,
+          "provider_tasks": {
+            "completed": 6,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 6,
+            "total": 6
           },
-          "2025-26": {
-            "spread": 35,
-            "total": 41,
-            "winner": 39
-          }
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 41
         },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
         "model_history_scorecards": 45,
-        "paid_source_replay": {
-          "spread": 992,
-          "total": 1205,
-          "winner": 1120
+        "production_input": null,
+        "provider_requests": 0,
+        "provider_reuses": 6,
+        "raw_menu_regression": {
+          "arrival_orders": 2,
+          "corrected_tickers": {
+            "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+            "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+          },
+          "events": 43,
+          "expected_offers": 951,
+          "priced": 110,
+          "slots": 129,
+          "spread_total_pairs": 913,
+          "unequal_update_single_menu_checked": true,
+          "unpriced": 19,
+          "winner_withdrawal_and_conflict_tests": true
         },
-        "provider_requests": 1,
-        "provider_reuses": 5,
-        "reconciled_prior_native_markets": 0,
-        "reconstructed_members": 139,
+        "reconstructed_members": 160,
         "registered_archive_scorecards": 9286,
         "registered_forecast_objects": 2497,
         "school_tip_replay": {
@@ -259,70 +530,110 @@
           "source_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
           "verified_market_rows": 21
         },
+        "scoped_upcoming_event_count": 41,
         "signed_identity_fixtures": 63,
         "signed_identity_legs": 64,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "state": "AVAILABLE_WORK_COMPLETE",
+        "transfer_research": {
+          "decisions": 58552,
+          "direct": 11534,
+          "fallback": 47018,
+          "scorecards": 64
+        },
         "verified_historical_companion_games": 268
       },
       "ncaaw": {
-        "archive_sha256": "4fe30b5867f126bda9de79561204c048881bb02ef39ea0e3e0515782b9437107",
-        "fresh_native_requests": 0,
-        "historic_targets_by_season": {
-          "2024-25": {
-            "spread": 0,
-            "total": 0,
-            "winner": 0
+        "execution": {
+          "announced": 5786,
+          "execution_status": "AVAILABLE_WORK_COMPLETE",
+          "finals": 1961,
+          "provider_tasks": {
+            "completed": 3,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 3,
+            "total": 3
           },
-          "2025-26": {
-            "spread": 36,
-            "total": 64,
-            "winner": 54
-          }
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 0
         },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
         "model_history_scorecards": 35,
-        "paid_source_replay": {
-          "spread": 130,
-          "total": 213,
-          "winner": 149
+        "production_input": null,
+        "provider_requests": 0,
+        "provider_reuses": 3,
+        "raw_menu_regression": {
+          "arrival_orders": 2,
+          "corrected_tickers": {
+            "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+            "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+          },
+          "events": 43,
+          "expected_offers": 951,
+          "priced": 110,
+          "slots": 129,
+          "spread_total_pairs": 913,
+          "unequal_update_single_menu_checked": true,
+          "unpriced": 19,
+          "winner_withdrawal_and_conflict_tests": true
         },
-        "provider_requests": 1,
-        "provider_reuses": 2,
-        "reconciled_prior_native_markets": 9,
-        "reconstructed_members": 44,
+        "reconstructed_members": 48,
         "registered_archive_scorecards": 3836,
         "registered_forecast_objects": 990,
+        "scoped_upcoming_event_count": 0,
         "signed_identity_fixtures": 26,
         "signed_identity_legs": 26,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "state": "AVAILABLE_WORK_COMPLETE",
+        "transfer_research": {
+          "decisions": 13688,
+          "direct": 396,
+          "fallback": 13292,
+          "scorecards": 64
+        },
         "verified_historical_companion_games": 268
       }
     },
     "warm": {
       "ncaam": {
-        "archive_sha256": "eb08d76ff6a7f46970502ea0a3d6c95429e844b981326dec3a333652e1e8bda3",
-        "fresh_native_requests": 0,
-        "historic_targets_by_season": {
-          "2024-25": {
-            "spread": 0,
-            "total": 0,
-            "winner": 0
+        "execution": {
+          "announced": 6087,
+          "execution_status": "AVAILABLE_WORK_COMPLETE",
+          "finals": 2011,
+          "provider_tasks": {
+            "completed": 7,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 7,
+            "total": 7
           },
-          "2025-26": {
-            "spread": 35,
-            "total": 41,
-            "winner": 39
-          }
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 41
         },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
         "model_history_scorecards": 45,
-        "paid_source_replay": {
-          "spread": 992,
-          "total": 1205,
-          "winner": 1120
-        },
+        "production_input": null,
         "provider_requests": 0,
-        "provider_reuses": 6,
-        "reconciled_prior_native_markets": 0,
-        "reconstructed_members": 139,
+        "provider_reuses": 7,
+        "raw_menu_regression": {
+          "arrival_orders": 2,
+          "corrected_tickers": {
+            "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+            "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+          },
+          "events": 43,
+          "expected_offers": 951,
+          "priced": 110,
+          "slots": 129,
+          "spread_total_pairs": 913,
+          "unequal_update_single_menu_checked": true,
+          "unpriced": 19,
+          "winner_withdrawal_and_conflict_tests": true
+        },
+        "reconstructed_members": 160,
         "registered_archive_scorecards": 9286,
         "registered_forecast_objects": 2497,
         "school_tip_replay": {
@@ -337,79 +648,126 @@
           "source_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
           "verified_market_rows": 21
         },
+        "scoped_upcoming_event_count": 41,
         "signed_identity_fixtures": 63,
         "signed_identity_legs": 64,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "state": "AVAILABLE_WORK_COMPLETE",
+        "transfer_research": {
+          "decisions": 58552,
+          "direct": 11534,
+          "fallback": 47018,
+          "scorecards": 64
+        },
         "verified_historical_companion_games": 268
       },
       "ncaaw": {
-        "archive_sha256": "7dee71e9917a9113551e182617b8da64520f85dde18d97f8dcc4cce808e72e33",
-        "fresh_native_requests": 0,
-        "historic_targets_by_season": {
-          "2024-25": {
-            "spread": 0,
-            "total": 0,
-            "winner": 0
+        "execution": {
+          "announced": 5786,
+          "execution_status": "AVAILABLE_WORK_COMPLETE",
+          "finals": 1961,
+          "provider_tasks": {
+            "completed": 3,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 3,
+            "total": 3
           },
-          "2025-26": {
-            "spread": 36,
-            "total": 64,
-            "winner": 54
-          }
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 0
         },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
         "model_history_scorecards": 35,
-        "paid_source_replay": {
-          "spread": 130,
-          "total": 213,
-          "winner": 149
-        },
+        "production_input": null,
         "provider_requests": 0,
         "provider_reuses": 3,
-        "reconciled_prior_native_markets": 9,
-        "reconstructed_members": 44,
+        "raw_menu_regression": {
+          "arrival_orders": 2,
+          "corrected_tickers": {
+            "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+            "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+          },
+          "events": 43,
+          "expected_offers": 951,
+          "priced": 110,
+          "slots": 129,
+          "spread_total_pairs": 913,
+          "unequal_update_single_menu_checked": true,
+          "unpriced": 19,
+          "winner_withdrawal_and_conflict_tests": true
+        },
+        "reconstructed_members": 48,
         "registered_archive_scorecards": 3836,
         "registered_forecast_objects": 990,
+        "scoped_upcoming_event_count": 0,
         "signed_identity_fixtures": 26,
         "signed_identity_legs": 26,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "state": "AVAILABLE_WORK_COMPLETE",
+        "transfer_research": {
+          "decisions": 13688,
+          "direct": 396,
+          "fallback": 13292,
+          "scorecards": 64
+        },
         "verified_historical_companion_games": 268
       }
     },
     "women": {
       "ncaaw": {
-        "archive_sha256": "cb65d79a9e6055262f5ab663bc46fad9e73b2361aa122598666b9402ab23aeb9",
-        "fresh_native_requests": 0,
-        "historic_targets_by_season": {
-          "2024-25": {
-            "spread": 0,
-            "total": 0,
-            "winner": 0
+        "execution": {
+          "announced": 5786,
+          "execution_status": "AVAILABLE_WORK_COMPLETE",
+          "finals": 1961,
+          "provider_tasks": {
+            "completed": 3,
+            "failed": 0,
+            "remaining": 0,
+            "reused": 3,
+            "total": 3
           },
-          "2025-26": {
-            "spread": 36,
-            "total": 64,
-            "winner": 54
-          }
+          "schedule_deferred": 0,
+          "schedule_errors": 0,
+          "scoped_pregame_event_ids": 0
         },
+        "fresh_native_requests": 0,
+        "github_status": "qualification_namespace",
         "model_history_scorecards": 35,
-        "paid_source_replay": {
-          "spread": 130,
-          "total": 213,
-          "winner": 149
-        },
+        "production_input": null,
         "provider_requests": 0,
         "provider_reuses": 3,
-        "reconciled_prior_native_markets": 9,
-        "reconstructed_members": 44,
+        "raw_menu_regression": {
+          "arrival_orders": 2,
+          "corrected_tickers": {
+            "ncaam:ncaa:contest:6655540": "KXNCAAMBTOTAL-26DEC08NEOMTTU-143",
+            "ncaam:ncaa:contest:6655914": "KXNCAAMBTOTAL-26DEC08SUUWASH-150"
+          },
+          "events": 43,
+          "expected_offers": 951,
+          "priced": 110,
+          "slots": 129,
+          "spread_total_pairs": 913,
+          "unequal_update_single_menu_checked": true,
+          "unpriced": 19,
+          "winner_withdrawal_and_conflict_tests": true
+        },
+        "reconstructed_members": 48,
         "registered_archive_scorecards": 3836,
         "registered_forecast_objects": 990,
+        "scoped_upcoming_event_count": 0,
         "signed_identity_fixtures": 26,
         "signed_identity_legs": 26,
-        "state": "VERIFIED_SCIENTIFIC_PARTIAL",
+        "state": "AVAILABLE_WORK_COMPLETE",
+        "transfer_research": {
+          "decisions": 13688,
+          "direct": 396,
+          "fallback": 13292,
+          "scorecards": 64
+        },
         "verified_historical_companion_games": 268
       }
     }
   },
-  "season": "2026\u201327",
-  "source": "The Odds API with bookmaker kalshi for all new winner, spread and total quotes, including event alternatives."
+  "scope": "Shared Division I men and women, 2026\u201327",
+  "source": "The Odds API, bookmakers=kalshi, with primary and alternate lines. Existing native exact-cutoff evidence is regraded independently."
 }

@@ -30,7 +30,7 @@ The tables use the 6:47 p.m. production cut of 2,011 men’s and 1,960 women’s
 
 ## Latest provider observation by T−15
 
-A separate replay used the latest eligible The Odds API Kalshi snapshot by each completed game’s cutoff. Independent checking reproduced all 1,427 winners and 2,956 spread and total selections, including 306 selections from alternate menus. All 4,383 selected provider quotes preceded the exact cutoff. The bulk and event-level menus disagreed on the best line 266 times. Rechecking their combined evidence at each cutoff preserved all 4,383 historical selections. [Comparison across every paid response](../research/2026-12-07-late/endpoint-audit/README.md) · [Individual response checks](../research/2026-12-07-late/pair-replay.json).
+A separate replay used the latest eligible The Odds API Kalshi snapshot by each completed game’s cutoff. Independent checking reproduced all 1,427 winners and 2,956 spread and total selections, including 306 selections from alternate menus. Across the latest 3,972 finals and three markets per game, 4,383 of 11,916 slots have a selected provider quote and 7,533 have a recorded source gap. All 4,383 selected provider quotes preceded the exact cutoff. The bulk and event-level menus disagreed on the best line 266 times. Rechecking their combined evidence at each cutoff preserved all 4,383 historical selections. [Comparison across every paid response](../research/2026-12-07-late/endpoint-audit/README.md) · [Individual response checks](../research/2026-12-07-late/pair-replay.json).
 
 | Division | Market | Targets | Saved correct / graded | Saved vs. Kalshi / matched | Kalshi on all resolved controls |
 |---|---|---:|---:|---:|---:|
@@ -41,7 +41,7 @@ A separate replay used the latest eligible The Odds API Kalshi snapshot by each 
 | Women | Spread | 157 | 12/26 | 12 vs. 13 / 26 | 89/152 |
 | Women | Total | 289 | 24/35 | 24 vs. 20 / 35 | 144/260 |
 
-[Men’s selected contracts](ncaam/provider-targets.csv) · [Men’s missing game–market inputs](ncaam/provider-gaps.csv.gz) · [Women’s selected contracts](ncaaw/provider-targets.csv) · [Women’s missing game–market inputs](ncaaw/provider-gaps.csv.gz)
+[Men’s selected contracts](ncaam/provider-targets.csv) · [Men’s missing game–market inputs](ncaam/provider-gaps.csv.gz) · [Women’s selected contracts](ncaaw/provider-targets.csv) · [Women’s missing game–market inputs, including the later final](ncaaw/provider-gaps-latest.csv.gz)
 
 ## Historical models and transferred methods
 
