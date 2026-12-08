@@ -54,5 +54,8 @@
     "control_correct": 2,
     "native_settlement_archive_sha256": "accc2d94395c4230feb886eac978e0130f661d3de7c5600ba10ec913c5f52bed",
     "certified_independent": 0
-  }
+  },
+  "qualified_next_owner_sha256": "a10a311fed6086a0b9d3d8c3ae636ff4c7a8041244d5da438f4c594fa977ca51",
+  "qualified_next_owner_reference": "qualified-release/receipt.json",
+  "qualification_finished_utc": "2026-12-08T04:36:49+00:00"
 }
