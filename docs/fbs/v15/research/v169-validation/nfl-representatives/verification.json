@@ -1,0 +1,10 @@
+{
+  "frozen_selections_replayed": 75,
+  "held_policy_sides_reproduced": 15332,
+  "scorecards_reproduced": 20,
+  "rational_arithmetic_replay": true,
+  "temporal_violations": 0,
+  "base_refits": 0,
+  "scorecards_sha256": "5c560bd5d12a46ad347b9a15c9a7eedbd017fc6e58ec45ff5218291d8262d770",
+  "decisions_sha256": "00d28016f3438920ff69d2613bed4df1130c4de6247c52c53ce8773f841f7ed4"
+}
