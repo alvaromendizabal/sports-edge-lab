@@ -1,9 +1,9 @@
 <!-- NCAA_V15_CURRENT -->
-## NCAA basketball · December 7 scorecards and picks
+## NCAA Division I basketball · December 7 validation and picks
 
-The shared owner covers 6,087 men’s fixtures with 2,011 finals and 5,786 women’s fixtures with 1,960 finals. The December 7–14 Pacific boards list all 598 games, every available pregame pick and its quote and issue times. Separate scorecards compare saved forecasts with Kalshi on identical contracts and report both exact T−15 coverage and provider observations.
+The full-season ledgers cover 6,087 men’s games and 5,786 women’s games. The December 7–14 Pacific boards contain 319 men’s and 279 women’s fixtures. The 7:14 p.m. Pacific edition preserves each market’s issue and quote times. The validation scorecards report exact-cutoff coverage, provider-observed coverage and shorter-payout Kalshi controls on the same games.
 
-[Shared scorecard](docs/ncaa/v15/current/README.md) · [Men’s picks and clocks](docs/ncaa/v15/current/ncaam/picks-with-times.md) · [Women’s picks and clocks](docs/ncaa/v15/current/ncaaw/picks-with-times.md) · [Latest owner return](docs/ncaa/v15/current/recovery.md) · [Signed archive comparisons](docs/ncaa/v15/research/2026-12-07-evening/results.md)
+[Men’s picks and clocks](docs/ncaa/v15/current/ncaam/picks-with-times.md) · [Women’s picks and clocks](docs/ncaa/v15/current/ncaaw/picks-with-times.md) · [Both scorecards and missing games](docs/ncaa/v15/current/README.md) · [Historical methods and results](docs/ncaa/v15/research/2026-12-07-late/README.md) · [Verified launch and progress guide](docs/ncaa/v15/current/launch.md)
 <!-- /NCAA_V15_CURRENT -->
 
 <!-- FBS_V15_VALIDATION -->

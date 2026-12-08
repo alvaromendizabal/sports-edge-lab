@@ -1,9 +1,9 @@
 <!-- NCAA_V15_CURRENT -->
-## NCAA basketball · 2026–27 validation and picks
+## NCAA Division I basketball · December 7 validation and picks
 
-[Shared scorecard](../../docs/ncaa/v15/current/README.md) · [Men’s winners, spreads, totals and daily boards](../../docs/ncaa/v15/current/ncaam/README.md) · [Women’s winners, spreads, totals and daily boards](../../docs/ncaa/v15/current/ncaaw/README.md) · [Historical validation](../../docs/ncaa/v15/current/historical.md)
+The full-season ledgers cover 6,087 men’s games and 5,786 women’s games. The December 7–14 Pacific boards contain 319 men’s and 279 women’s fixtures. The 7:14 p.m. Pacific edition preserves each market’s issue and quote times. The validation scorecards report exact-cutoff coverage, provider-observed coverage and shorter-payout Kalshi controls on the same games.
 
-The December 6 V15 return covers 6,085 announced men’s fixtures and 5,785 women’s fixtures. Each competition reports saved pregame forecasts, chronological validation, shorter-payout controls and source gaps. Each market retains its own denominator and original issue clocks.
+[Men’s picks and clocks](../../docs/ncaa/v15/current/ncaam/picks-with-times.md) · [Women’s picks and clocks](../../docs/ncaa/v15/current/ncaaw/picks-with-times.md) · [Both scorecards and missing games](../../docs/ncaa/v15/current/README.md) · [Historical methods and results](../../docs/ncaa/v15/research/2026-12-07-late/README.md) · [Verified launch and progress guide](../../docs/ncaa/v15/current/launch.md)
 <!-- /NCAA_V15_CURRENT -->
 
 <!-- NCAA_V14_CURRENT -->
