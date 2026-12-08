@@ -1,20 +1,22 @@
 {
-  "board_generated_utc": "2026-12-08T21:31:35.314079+00:00",
+  "board_generated_utc": "2026-12-08T21:53:46.475782+00:00",
   "day": "2026-12-08",
   "public_offer_scope": "Issued selections only; coverage counts include all inspected pairs.",
+  "reviewed_issue": "../reviewed/2026-12-08/reviewed-issue.csv",
+  "reviewed_season_projections": "../reviewed/2026-12-08/season-projections.csv.gz",
   "sha256": {
-    "following-week-markets.csv": "c1946015cea3b2bc98b6e98f8506d9d59f5d26e399243685b273d0b7eaf3bee7",
-    "following-week.csv": "f98b79e9f932772008c6b6a28768344e276c9524fdfcd66e182f6fb54a1d050c",
-    "following-week.md": "a1360dff9e42d92cd7d26cfc083d876951e19245e59908ce57d0ba4c92908945",
-    "full-eight-day-slate.csv": "1ee4e4fa52a82a10145be2ec3913240be2b705c2c415282913df36de88f0e715",
-    "pregame-discovery-summary.json": "98074ece2a18431929332619fd7e66db2c1a175886d4c28cbe2cc10f3a7a2f98",
-    "pregame-market-discovery.csv": "b34263a5b04a2fd133d1e93772adc371a4662da680df7864d1905a402a8f0608",
-    "provider-listing-coverage.csv": "5c477b6923476312e607958d13423a1d3732bd75f48698ed6adce55db529cdb4",
-    "upcoming-markets.csv": "974276b0843d080caee891bf10ead24af400ac7c29715029cc1edcf1d0f4c957",
-    "upcoming.csv": "f6e43a6d17a6772b91dbc3e8d8fd47ec638c1ece8df6f9c52e3784a58545ef3f",
-    "upcoming.md": "fe773817c333910b9d8e4ac5cc23d901728aa5d637eb1e8da1bb777d3522054b"
+    "following-week-markets.csv": "8080a67ba62918c7c81db62d886314027835878915de6b53cb11ddb288782f49",
+    "following-week.csv": "e6a6d7a698ad4baee9e7af5799d4bbb118a70b6f0ca438bd1083a777a095a80d",
+    "following-week.md": "3f9eeb3ee0b2e2b4bae09bfba05df897bf40cde18f3e850724db66bde586cfe1",
+    "full-eight-day-slate.csv": "18366778b436d3b624257014350a6384cce7164e24b80a497a0612d1ce66353f",
+    "pregame-discovery-summary.json": "9fcc77243c2e8ba44900877e34d4f0027066aad9dcaa884099758b4e2cb8251c",
+    "pregame-market-discovery.csv": "a3a9d3b9afdc5eccc643059a22beda4f87ec87ba068615ea07f6861e884f6a4c",
+    "provider-listing-coverage.csv": "6d7517675e3ffaeab501ed430547505ea71141a8ef7232710873e662e6b79aef",
+    "upcoming-markets.csv": "507cf1b9b715342983092ce3d71885790dc27b1c10ac62be0dab573fc6948cb7",
+    "upcoming.csv": "490b8b244036bbabf4691d69807d4eaf11cced8b26915ad0083036e83897e096",
+    "upcoming.md": "8cd4002148c4d2803bf35a3d8d37298fb89075cbc38af381e8958b913165e0cf"
   },
-  "source": "20261208T213124.813624Z-7bc739",
+  "source": "20261208T214134.310305Z-129b7af0",
   "summaries": {
     "following-week": {
       "current": 0,
