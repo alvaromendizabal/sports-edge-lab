@@ -1,0 +1,17 @@
+league,market,evidence,archived_objects,direct_objects,settings,matrix_matches,direct_object_target_votes,maximum_current_correct,best_reviewed_ties,control,graded
+ncaam,spread,certified,1075,361,29025,5746950,18589,113,1,100,198
+ncaam,spread,observed,1075,361,29025,34510725,27279,687,3,671,1189
+ncaam,spread,provider_observed,1075,361,29025,32740200,25911,628,13,620,1128
+ncaam,total,certified,1071,355,28917,5465313,7879,104,3,99,189
+ncaam,total,observed,1071,355,28917,34873902,26421,688,2,680,1206
+ncaam,total,provider_observed,1071,355,28917,39298203,26953,717,2,710,1359
+ncaam,winner,provider_observed,1424,710,38448,48098448,52786,932,4,924,1251
+ncaam,winner,verified,1424,710,38448,31450464,44818,591,6,586,818
+ncaaw,spread,certified,474,23,12798,1305396,472,59,25,55,102
+ncaaw,spread,observed,474,23,12798,4786452,1583,251,5,248,374
+ncaaw,spread,provider_observed,474,23,12798,1958094,407,93,36,90,153
+ncaaw,total,certified,468,23,12636,897156,217,44,15,40,71
+ncaaw,total,observed,468,23,12636,4763772,1677,259,19,254,377
+ncaaw,total,provider_observed,468,23,12636,3323268,531,153,2,147,263
+ncaaw,winner,provider_observed,505,54,13635,2454300,954,156,18,154,180
+ncaaw,winner,verified,505,54,13635,2672460,2448,160,48,156,196
