@@ -1,6 +1,6 @@
 # FBS owner runs
 
-[Launch qualified V180](v180-qualified/README.md) · [V179 release](v179-qualified/README.md) · [V178 release](v178-qualified/README.md) · [All-season winner comparison and model audit](../research/2026-12-08-complete-season-v178/README.md) · [Every signed model leader](../research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Latest pregame picks](../forward/week.md)
+[Launch qualified V181](v181-qualified/README.md) · [V180 release](v180-qualified/README.md) · [V179 release](v179-qualified/README.md) · [V178 release](v178-qualified/README.md) · [All-season winner comparison and model audit](../research/2026-12-08-complete-season-v178/README.md) · [Every signed model leader](../research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Latest pregame picks](../forward/week.md)
 
 [V177 guarded launch and native qualification](v177-qualified/README.md) · [Current whole-season model comparison](../research/2026-12-08-observed-before-cutoff/README.md) · [Published eight-day picks](../forward/week.md)
 
