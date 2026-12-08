@@ -1,0 +1,57 @@
+{
+  "register_cutoff": 187,
+  "source_commit": "e229cb3717df4830a20909f8a122f4000865028e",
+  "registration_commit": "4fedc15d305de073c2c79b5144c2ba4bf7ec55af",
+  "divisions": {
+    "ncaam": {
+      "signed_return": "20261208T173042102030Z",
+      "archive_sha256": "46afa68e9c2abe0e1ec21046762fb6ca7181a6709a0dd56e27b2d32c7d099c85",
+      "public_return": "docs/ncaa/v15/owner-runs/ncaam/20261208T173042102030Z/publication.json",
+      "file_sha256": {
+        "fixtures.csv": "a70a19d0535efc6bc171b5c7bbca9cc49181f676b514b6e86516ea28960f629f",
+        "validation_rows.csv": "6ee753f0976d9b6e7f10d3b97dcc08523c6bff7678cb989c7574e88b51aa9811",
+        "provider_validation_rows.csv": "0ff79aaf35761799da26b1a10f6be23682207f45161b9602210920fce6ba2af2",
+        "selected_native_prices.csv.gz": "8662e7f64fb170311c6bffee47b86963454d6a45021d91d96d44abc9695c76db",
+        "selected_provider_prices.csv.gz": "3a34265738fadd3efac1d754c65e63051fce0e2ea7717e1e6fdeea8f45f08f0f"
+      }
+    },
+    "ncaaw": {
+      "signed_return": "20261208T173009983796Z",
+      "archive_sha256": "e5cc17ac4fb7bad8bb36e728ef9000e78a41f10539bb785c1cf50f1e951fb4fa",
+      "public_return": "docs/ncaa/v15/owner-runs/ncaaw/20261208T173009983796Z/publication.json",
+      "file_sha256": {
+        "fixtures.csv": "e52ae73ab7b71ca4deb80550b66896c6205d46b2deeb79f7f456b802cc6aa9d3",
+        "validation_rows.csv": "04b3b76672e6f96804840a4332a8e287a3e237c0c46407e840866026de4fcca5",
+        "provider_validation_rows.csv": "5e65561688d56b482d4e0c107aed14a4a1880f9c2d6c50cc16278a6af7186bc8",
+        "selected_native_prices.csv.gz": "c7be98c8f5c6b899223c507bf5b4c33c0e46b387ab762a820b5ec79274c2470c",
+        "selected_provider_prices.csv.gz": "1de7165d31a9d8f2a67bc746a17f38bbdf6512041a5ffd69cb18fc0c31c0f16d"
+      }
+    }
+  },
+  "donor_reports": [
+    "docs/fbs/v15/research/2026-12-08-prior-portfolio-and-native-agreement/README.md",
+    "tracks/nfl/current/research/v15-full-season-20261208/validation/README.md"
+  ],
+  "earlier_price_source": "docs/ncaa/v15/research/2026-12-07-historical-curves/README.md",
+  "earlier_clock_source": "docs/ncaa/v15/research/2026-12-08-fbs-intake-176/historical-outcome-clocks.csv.gz",
+  "old_contract_source": "docs/ncaa/v15/current/paired-validation-dec07/cohorts.csv.gz",
+  "new_current_fixture": "ncaaw:ncaa:contest:6646742",
+  "new_final_score": "Bucknell 79\u201324 Susquehanna",
+  "cutoff_utc": "2026-12-08T15:45:00Z",
+  "preceding_provider_snapshot_utc": "2026-12-08T15:40:36Z",
+  "new_gradeable_paired_markets": 0,
+  "normalized_and_result_sha256": {
+    "verification.json": "98daca73fd23bf616be54e745b975ade3fec63bf6bd72d039c62857daaaf4b2b",
+    "held-decisions.csv.gz": "3a457db62ae896be19de58c2cd20de103603eb50ae182076f0de608fbf993d6d",
+    "scorecards.csv": "8c3014b16df2dbdaa7528e894685bb339862ee093655f1a68194a89e935e32bd",
+    "prior-fits.json": "ae6dbf96a4db8461abce91a9c6156135451b808ca902811c7c7ef1e2b949fda5",
+    "matched-leaders.csv": "ac156fc4e3ef39f468f9f36b128dbcf0b1818d243e20773ce5af63c339a78e34",
+    "weekly-locks.csv": "901fc9e5b5742039319cb531b626fa01b44dbda8175dbd32f83d00111c01d913",
+    "replay.py": "9d38ad62d8cece45461893be7f57a66939239fa2f80077f2053877fbe93b83d0",
+    "prior-input.csv.gz": "f0f13b7b9bbfd266923b58ff70776842b4fe97146a9f726720515b36f8c242b0",
+    "registration.json": "e9dfedfc749a806acf5a3e36acb4c523849f9df9e5f759a6b3bde43f60e6f493",
+    "missing.csv.gz": "5568715aae5b47e17cdb3e9acfd4e3953283321f28025099d38269c3bb422d1c",
+    "current-input.csv.gz": "d28c43a1f251196c24c340961c68189ad35cd456ed892a79c93f9a7bb84fae5b",
+    "native-prior-elections.csv": "6c43d1c2a03d22e08cc2e126342c938f37136f43bc63655bf1b446f95fc96c50"
+  }
+}
