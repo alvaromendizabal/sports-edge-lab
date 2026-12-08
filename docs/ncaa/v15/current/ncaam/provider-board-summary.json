@@ -9,12 +9,22 @@
   "latest_refresh": {
     "announced": 6087,
     "board": 319,
+    "certified_and_best_observed_native": {
+      "spread_certified": 198,
+      "spread_observed": 1189,
+      "total_certified": 189,
+      "total_observed": 1206,
+      "winner_verified": 1548
+    },
     "finals": 2014,
     "fresh": {
       "spread": 29,
       "total": 43,
       "winner": 37
     },
+    "fresh_quote_range_utc": [
+      "2026-12-08T06:29:11Z"
+    ],
     "matched_current_games": 43,
     "missing_current_or_prior_price": {
       "spread": 269,
@@ -26,6 +36,13 @@
       "spread": 1,
       "winner": 50
     },
+    "provider_graded_counts": {
+      "spread": 1133,
+      "total": 1380,
+      "winner": 1250
+    },
+    "provider_selected": 3763,
+    "provider_specific_gaps": 2279,
     "quote_credits": 190,
     "requests": {
       "bulk": 1,
@@ -34,7 +51,7 @@
     },
     "restored_owner_issues": 109,
     "sha256": {
-      "fixtures.csv.gz": "6f7c985f527dfc218908a960c9a18f5d735c11d3596e30e0f6799baa0815b761",
+      "fixtures.csv.gz": "e305be9fd7c18ed105d1fc85774feba6705be9a65d872773baef903702e43f76",
       "following-week.csv": "6f16168cb385180f6cc6e5a716017d9c7cbda42fed8bca693782546173df5c5b",
       "week.csv": "5149790be7ed2e5b2bbc01cebc579e64007da62c188f74d439a128167bd3c98c"
     },
@@ -47,12 +64,37 @@
     "source_owner": "20261208T062524495438Z",
     "source_owner_archive_sha256": "10ae66bb2d15190c759dc4dec68599aaa635871ed85b49ac716274fd25c5d364",
     "unbound_events": [],
-    "upcoming": 299
+    "upcoming": 299,
+    "upcoming_counts": {
+      "spread": {
+        "missing_pick": 269,
+        "priced": 30
+      },
+      "total": {
+        "missing_pick": 256,
+        "priced": 43
+      },
+      "winner": {
+        "only_unpriced": 212,
+        "priced": 87
+      }
+    },
+    "verified_schedule_witnesses": {
+      "distinct_source_bodies": 124,
+      "native_grades_added": 0,
+      "unique_fixtures": 140
+    },
+    "verified_weekly_slots": {
+      "fresh_price_and_issue_clocks": 109,
+      "issued_sides": 426,
+      "retained_previously_published_price_and_issue_clocks": 99,
+      "specific_missing_inputs": 531
+    }
   },
   "league": "ncaam",
-  "owner_run_id": "20261208T053311708984Z",
-  "source_owner_archive_sha256": "18055a9209c58be02ec849716aa8e837a8d07e7b0067d9812c6b0c76f20e959d",
-  "source_receipts_sha256": "8a59231cd96d04442d133f10a4dbb8b3ba6500c0d3a6eb6ae11eca89a4df5969",
+  "owner_run_id": "20261208T062524495438Z",
+  "source_owner_archive_sha256": "10ae66bb2d15190c759dc4dec68599aaa635871ed85b49ac716274fd25c5d364",
+  "source_receipts_sha256": "31956e9980ff357d71a63caf5cc8b189110a144c27e372574224802fa1700c07",
   "status": {
     "completed": 20,
     "upcoming": 299
