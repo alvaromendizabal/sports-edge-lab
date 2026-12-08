@@ -1,0 +1,52 @@
+{
+  "historical": {
+    "archive_reprice_card_checks": {
+      "cards": 53016,
+      "graded": 42794639,
+      "matched": 42572942
+    },
+    "different_original_decision_ids_missing_fit_fields": 6768,
+    "direct_pregame_target_decisions": 899869,
+    "direct_timing_unverified_decisions": 16673656,
+    "historical_card_cohorts": {
+      "2025/spread": 3632,
+      "2025/total": 3632,
+      "2026/spread": 15984,
+      "2026/total": 15984
+    },
+    "historical_card_fields": {
+      "without_direct_calls": 6628,
+      "without_fit_sha": 20800,
+      "without_projection_sha": 20800
+    },
+    "historical_direct_sum": 10116468,
+    "historical_panel_individual_cards": 39232,
+    "model_variants_across_checked_artifacts": 9216,
+    "signed_2026_prediction_artifacts": 2700,
+    "verified_book_conference_ablation_cards": 360,
+    "verified_feature_removal_tasks": 76,
+    "verified_prior_football_context_ablations": 54
+  },
+  "registry": {
+    "classes": {
+      "new family-committee FBS replay": 1,
+      "new weekly-selector FBS replay": 4,
+      "original FBS transfer votes regraded": 5,
+      "original component votes regraded": 13,
+      "partial football feature": 2,
+      "prior FBS family or adaptation receipt": 59,
+      "prior FBS source audit": 12,
+      "prior project inventory; cross-sport receiver": 44,
+      "prior registered FBS study": 14,
+      "related earlier FBS method": 12,
+      "source-clock exception": 1,
+      "transfer mechanism validated in FBS": 15
+    },
+    "distinct_ids": 182,
+    "fbs_origin_or_receiver_records": 35,
+    "ledger_sha256": "2625f2393855db0cf5b8d6d677ac05c07092eeb00991c1e035fd4d6e5855f6ea",
+    "other_registration_records": 147,
+    "records": 182,
+    "snapshot_commit": "830ea22cfd8431b89a9cb9f06028ecb2168eb36b"
+  }
+}

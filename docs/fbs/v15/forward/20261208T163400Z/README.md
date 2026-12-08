@@ -60,3 +60,5 @@ The December 8 subscription sweep finished at Dec 8, 8:34:00 AM Pacific. The own
 | Jan 14, 4:30:00 PM | TBD vs TBD | awaiting participants | awaiting participants | awaiting participants |
 | Jan 15, 4:30:00 PM | TBD vs TBD | awaiting participants | awaiting participants | awaiting participants |
 | Jan 25, 4:30:00 PM | TBD vs TBD | awaiting participants | awaiting participants | awaiting participants |
+
+[All 49 subscription listings, including the conditional quarterfinal games](../20261208T164216Z/README.md)

@@ -21,3 +21,9 @@ The NBA registration called for a market warmup before 32 eligible settlements a
 [All matched scorecards](scorecards.csv) · [Weekly lock counts](weeks.csv) · [Registration](registration.json) · [Independent recount and input hashes](verification.json)
 
 [Every missing game in each panel](coverage-gaps.csv) · [Fixture-by-fixture subscription and exact-price evidence](../2026-12-08-historical-transfer/fixture-market-coverage.csv)
+
+## Historical work and the transfer register
+
+The dated register contains 182 entries. The disposition file records the FBS evidence for each. Rechecking the archives covered 9,216 model variants represented in retained artifacts, 76 held-week feature-removal tasks, 360 book and conference ablation cards, and 54 earlier football-context ablations. Row-level recounts from eight earlier datasets are reported alongside the original V173 archive regrade. Some archived decisions lack fit or projection provenance and remain in their original evidence class. Each count has its own denominator.
+
+[Historical validation and evidence limitations](historical-register.md) · [182 transfer dispositions](register-182-dispositions.csv) · [Historical evidence counts](register-182-verification.json) · [Original archive recounts by dataset](original-archive-grade-readback.csv) · [NFL committee tested on FBS contracts](../2026-12-08-football-committee/README.md)
