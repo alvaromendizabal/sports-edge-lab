@@ -18,9 +18,9 @@ Both winning methods fit on prior settled weeks and used Kalshi during the first
 
 ## Winner result under a different historical source rule
 
-A separately registered NBA score-distribution challenger reached **238/340 (70.00%)** on winners against Kalshi's **226/340 (66.47%)**. It made 152 direct decisions from scores recovered using time-stamped Kalshi settlements. On the other 188 games it used Kalshi's side. The direct decisions scored 100/152 against 88/152. The same rule scored 225/340 using official NBA score timestamps (262 direct decisions) and 219/340 using ESPN final-action timestamps (253 direct decisions). These retrospective results measure sensitivity to the historical inputs. The two corrections fitted on prior weeks remain the primary archive leaders at 235/340.
+A separately registered NBA score-distribution challenger reached **237/340 (69.71%)** on winners against Kalshi's **226/340 (66.47%)**. It made 152 direct decisions from scores recovered using time-stamped Kalshi settlements. On the other 188 games it used Kalshi's side. The direct decisions scored 99/152 against 88/152. The same rule scored 224/340 using official NBA score timestamps (262 direct decisions) and 219/340 using ESPN final-action timestamps (253 direct decisions). The earlier 238/340 count changed after the replay used verified HTTP retrieval times for five schedule records. The corrected exchange-source result is one call short of 70%. These retrospective results measure sensitivity to the historical inputs. The two corrections fitted on prior weeks remain the primary archive leaders at 235/340.
 
-[See both historical input rules and their matched decisions on the dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#performance?cohort=witness) · [Score projection audit on GitHub](../research/2026-12-08-fbs-return/projection-performance.md)
+[Compare the three historical input rules and their matched decisions on the dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#performance?cohort=witness) · [Score projection audit on GitHub](../research/2026-12-08-fbs-return/projection-performance.md)
 
 ## Decisions that differed from Kalshi
 
