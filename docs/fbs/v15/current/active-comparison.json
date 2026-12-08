@@ -12,23 +12,85 @@
   "fixture_ledger_sha256": "164cbba71fea73d711649e108500bb2a97a70f019d9096bbe9dea3ef0e2ba341",
   "matched_winner_leaders": [
     {
-      "family": "Registered V173 confidence rule",
-      "fit": "Archived tree forecast and registered confidence rule",
-      "model": "conf_0525_kalshi__trees2020_local160"
+      "family": "V171 archived vote confirmed by prior curve",
+      "model": "archive_confirm__joint_margin_b3b59c676851",
+      "vote_sha256": "4843a11e5191aa5e769085da17169742a2e939907c9a781956c67d42660a1ef7"
     },
     {
-      "family": "Registered V173 confidence rule",
-      "fit": "Archived football ridge forecast and registered confidence rule",
-      "model": "conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form"
+      "family": "V171 archived vote confirmed by prior curve",
+      "model": "archive_confirm__trees2020_global",
+      "vote_sha256": "4843a11e5191aa5e769085da17169742a2e939907c9a781956c67d42660a1ef7"
     },
     {
-      "family": "NFL 187 transfer to FBS",
-      "fit": "Calibration fitted only on 2025 FBS outcomes and held fixed during 2026 validation",
-      "model": "forecast-only preseason stack"
+      "family": "V171 archived vote confirmed by prior curve",
+      "model": "archive_confirm__trees2020_local160",
+      "vote_sha256": "4843a11e5191aa5e769085da17169742a2e939907c9a781956c67d42660a1ef7"
+    },
+    {
+      "family": "V171 archived vote confirmed by prior curve",
+      "model": "archive_confirm__trees2020_point",
+      "vote_sha256": "4843a11e5191aa5e769085da17169742a2e939907c9a781956c67d42660a1ef7"
+    },
+    {
+      "family": "V171 archived vote confirmed by prior curve",
+      "model": "archive_confirm__v153_qual_mask_joint148_football_extra_trees_since_2020_original",
+      "vote_sha256": "4843a11e5191aa5e769085da17169742a2e939907c9a781956c67d42660a1ef7"
+    },
+    {
+      "family": "V171 archived vote confirmed by prior curve",
+      "model": "archive_confirm__v153_qual_ridge_margin_2020_controls_graph_common_opponents",
+      "vote_sha256": "36b390599e9b97032bdb3a20dec25d2f9525d695568054ad12bb81632d45c8d6"
+    },
+    {
+      "family": "V171 archived vote confirmed by prior curve",
+      "model": "archive_confirm__v153_qual_ridge_margin_2020_controls_graph_without_venue_flag",
+      "vote_sha256": "36b390599e9b97032bdb3a20dec25d2f9525d695568054ad12bb81632d45c8d6"
+    },
+    {
+      "family": "registered V173 market confidence",
+      "model": "conf_0525_curve__trees2020_local160",
+      "vote_sha256": "72cc1e699d35ff987e2d194a87e40371f7e6a8389ba5619f622432e201894dde"
+    },
+    {
+      "family": "registered V173 market confidence",
+      "model": "conf_0525_curve__v153_qual_mask_joint148_football_ridge_since_2020_mask_form",
+      "vote_sha256": "c7f3401b34a6ffbdbb5f0d860143a84977111c31e1e7e1cfa61909bd68cf8dca"
+    },
+    {
+      "family": "registered V173 market confidence",
+      "model": "conf_0525_kalshi__trees2020_local160",
+      "vote_sha256": "72cc1e699d35ff987e2d194a87e40371f7e6a8389ba5619f622432e201894dde"
+    },
+    {
+      "family": "registered V173 market confidence",
+      "model": "conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form",
+      "vote_sha256": "c7f3401b34a6ffbdbb5f0d860143a84977111c31e1e7e1cfa61909bd68cf8dca"
+    },
+    {
+      "family": "NFL 187 market offset and preceding-season stack",
+      "model": "forecast-only preseason stack",
+      "vote_sha256": "dbee3aff8496e7b35b06207c8db0d0cd9d76cb82ae047a5c0ba510d9872c212a"
     }
   ],
-  "matched_winner_leaders_explanation": "Three winner methods tied at 695/890. Two use registered confidence rules on the archived tree and football ridge forecasts. The third is the forecast-only preseason stack transferred from NFL register entry 187. Its calibration used only 2025 FBS outcomes. The tie was observed in 2026 validation.",
+  "matched_winner_leaders_explanation": "Twelve registered winner settings tied at 695/890. Seven archive-confirmation settings, four confidence settings and the forecast-only preseason stack produced five distinct sets of picks. The stack was calibrated on 2025 FBS outcomes. All 65 previously unresolved comparisons that could have tied or exceeded a leader have been graded.",
   "proven_best_model": null,
+  "registered_fixed_settings_proof": {
+    "additional_scorecards_with_overlap": 5148,
+    "evidence": "research/2026-12-08-observed-before-cutoff/registered-bounds/README.md",
+    "graded_leader_ballots": 12482,
+    "matched_observed_maxima": {
+      "spread": 488,
+      "total": 480,
+      "winner": 695
+    },
+    "previously_unresolved_contenders_regraded": 65,
+    "prospectively_proven_model": null,
+    "reviewed_initial_candidates": 28269,
+    "spread_settings": 1,
+    "total_settings": 1,
+    "winner_settings": 12,
+    "winner_vote_sequences": 5
+  },
   "scorecards": [
     {
       "additional_for_70": 0,

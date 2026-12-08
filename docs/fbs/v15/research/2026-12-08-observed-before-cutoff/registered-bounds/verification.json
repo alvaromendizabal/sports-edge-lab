@@ -1,0 +1,89 @@
+{
+  "canonical_game_decisions": 12482,
+  "canonical_maxima": {
+    "spread": [
+      488,
+      901,
+      460
+    ],
+    "total": [
+      480,
+      901,
+      447
+    ],
+    "winner": [
+      695,
+      890,
+      692
+    ]
+  },
+  "consistent_sibling_quote_records": 191,
+  "distinct_signed_sibling_tickers": 180,
+  "evidence_scope": "Only fixed historical issue comparisons. No selection-corrected or prospective superiority claim.",
+  "independent_issues": 0,
+  "initial_complete_primary_scorecards": 28269,
+  "models_tied": {
+    "spread": 1,
+    "total": 1,
+    "winner": 12
+  },
+  "new_scored_V171_V173_gates_and_voting_rules": 5148,
+  "original_V171_172_native_robust_probabilities_reproduced": 4821,
+  "original_V172_frozen_full_r64_2026_directions_reproduced": 8666,
+  "original_V173_confidence_calls_reproduced": 5319810,
+  "original_rebound_contenders": 65,
+  "original_signed_mask_checks": 611830,
+  "private_source_fingerprints": {
+    "curve_fit_all.py": "c96509f08f93883f5c5ae6bdbf77b4fa0f6b850119aa6aaf794db21cc1eccf70",
+    "merge_survivors.py": "d0888185d7b96d98a4f37c36a3e97a277ecc5db2daaf66819724188d122b8829",
+    "original171-study.py": "a737541a8949c9919cb5799779bce473eb019cf0fe35bf000e47119f0a8fc166",
+    "private-rebound-scorecards.csv.gz": "74bc177c3dc42f298e8a21386c67ec6c467a723be5301be7e5c76b5161ff7d7f",
+    "rebound.py": "2adc9b82e04949e476884dffd0e703787835b3870bf7b64c32efdf9fd25b2d1a",
+    "sibling-close.csv": "e14b0ffcdf679ada860e6ff73ebb65ace59f79d5d2ec4e8fb190467fe837d2f5",
+    "sibling_scan.py": "c03d8f932b68add647fb0d3163cabcd9bf7a51c3bfef3d5d9a32a0b1461174d0",
+    "slope-certificate.csv": "d995b56e717715c01c9dfdea4c447631a8607bd2b597caf67c8887cf6b7babb2",
+    "stack_check.py": "01f09ed15c4e5257a6a6c7c6412147f34a90e92cdc3558a11ea88b94879861ac",
+    "v171-replay.zip": "b1e0641169a6c62916f2fca8aabdac1c596bce79d3a1de1208627c87cfff081a"
+  },
+  "proven_best": null,
+  "raw_native_source_objects_verified": 22612,
+  "recovered_quote_clocks": 34,
+  "unique_input_terms_sha256s": [
+    "020e730940f61c8b85d8344c2b6a60ae684615217bfafadc6b3caa10eadac63a",
+    "0f580ebc8498ea41ad730576d0c4b6ff96a113bd1792254005386e402043007c",
+    "0fd4dec28c7d5641cca046f895184c5e7a38089f48b613d7664a9b4c4601dc5f",
+    "1a1453bb11e7279941aa1a968b0d84736f7c3b0bd0659f29c27ba6459938dee8",
+    "1bab1dd7c47135debbc2286220bf7d92de12ae6d52cb16d33bd1b171a49396a1",
+    "2be5fb62fd81ded3b5054138808fc77a3129e2c825ca1d653dbb98df8f18c701",
+    "3ef373872a65bb9ddc66e4443be0777fbfd1002f51e2d1bffa01c851d171a52c",
+    "3f31a05914e20c8c43d83ee92d4c72a4b06a58725185a49405015ad2b730eadf",
+    "3fc01ceca3d59ca3b271e02c547f42b09af8ff47f04d3b9658bc1399a7b99e7b",
+    "469fe1807e827167c0e1265a376450e0f805bc0a8ff2303aac3bc9b7ca53e099",
+    "47e74bc34cff19f7475aacee430729db30954756c87e17e148b43468cd32906f",
+    "4cb3a54ed0b672ba6561c9118dff22ac6c3759e8448bd6c2f99347c9adcd6329",
+    "55bd1969029a0df4bda64957271a45ad1c32404ee1aacd3730f92aedcd083eea",
+    "57d934f43ed54334963a5808865a566e35a2d05c3e8c689172f8f2df9f9c6fe2",
+    "748d9579c068548ef2e87bb4c90db13e4eccf38687fa8e5d9413a5bffd7e9d90",
+    "7693e899a21f175ee660233b9b00b2caaf6f9bc19d28e1d9bc9a176b0bbd10b7",
+    "89e20999fd2e7bd482282c5c61fb2e7f281698e4297cd4d6d7313c2bbd1af7f5",
+    "8d7cfcd9550e5e98fbd0e8f8ab85d498840ebeb3ec520db58802c1dc9989734c",
+    "8eb46434a3b5891ac77738113c64ec3d4c203f13bf7c0c92452905787694413a",
+    "94c1c86893b666968e20b4d6640395a15490f7dc295622f55bad26539f898ab4",
+    "9e65fbc3b12a0f528c2eeae112476f7e22b0fd34162eeebf32ef0ba7132c2a51",
+    "a582d61aef7973db4572fa3888bbe3b609bf1a604a4fa169c680af05a8545bdc",
+    "a6f48de7010a5cdfa3ff1d1f57d64401e8b42038c5f8b413e1299bcbe8180bdf",
+    "a824dbcafd0a4df96ec6e82df9869f1629573bddd0d193eeec0e0e7ccd7230ac",
+    "af3784b4fd4d73a7d2926afa679853237ce8bfc4c3b704785224bee897dd0b6b",
+    "cd7b8fc420805af0a0d38bf1c7b0d4773ab28a2130a02ec440a29dd8533e8943",
+    "de29293c0f5e027dd6d2baad7a9274ba21166b5754746b15600c95112b65507d",
+    "e3690cb804ad4c9ebbc0ee005a00c5730da016e85158c4339a352b55e7469100",
+    "ec02d9146b06e56b6161e47f4f749fb3d13116ebf0c0b2d682f0b668a7c9a155",
+    "eda9ab59de897e4fd12a31337ae7fe5c77364d07b6886d05af5896dd13207006",
+    "f319ae8fffefbde49b0a6421c74790932944e6cfed52340aabcf1b9743c7a178",
+    "f4554ebd2c6d16d2c2f544bed1a35c3f9a27348a0965c0b80eb4cf9b7501206d",
+    "fd607096d78b5ac37cb1420db18f66a6ca94fcde06bc2a54af72c74a682b268a",
+    "feac544e0b1e829d059a9051d1c438e8fb18062934cb5da8034b25dd23ccf2f1"
+  ],
+  "unique_issuer_archives": 14,
+  "unique_winner_vote_sequences": 5
+}

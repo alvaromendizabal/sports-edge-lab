@@ -206,7 +206,7 @@ def active_markdown(active, prefix):
     trade = active["all_winner_trade_sensitivity"]
     lines += ["", "The highest observed policies were ranked on 2026 outcomes. Independent validation has yet to establish a best model.",
               "", f'In a separate all-{trade["graded"]} outright comparison, the two original model leaders each scored {trade["both_model_leaders_correct"]}/{trade["graded"]}. Kalshi scored {trade["kalshi_correct"]}/{trade["graded"]} when {trade["supplemental_last_trade_games"]} positive-volume last trades supplemented the {trade["two_sided_games"]} two-sided controls.',
-              "", f"[All signed leader picks and grades]({prefix}research/2026-12-08-observed-before-cutoff/named-game-results.csv) · [Every official fixture and active market status]({prefix}current/season-active.csv) · [Validation and missing games]({prefix}research/2026-12-08-observed-before-cutoff/README.md)"]
+              "", f"[Registered leaders and completed bounds]({prefix}research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [All signed leader picks and grades]({prefix}research/2026-12-08-observed-before-cutoff/registered-bounds/all-leading-game-decisions.csv.gz) · [Every official fixture and active market status]({prefix}current/season-active.csv) · [Validation and missing games]({prefix}research/2026-12-08-observed-before-cutoff/README.md)"]
     return lines
 
 

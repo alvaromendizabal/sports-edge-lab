@@ -1,0 +1,13 @@
+source,table,market,registered_model,correct,graded,kalshi_correct,model_only,kalshi_only,active_changed_rows,unchanged_original_rows,previous_ceiling,previous_contender,complete
+V171,archive_confirm,winner,joint_margin_b3b59c676851,695,890,692,5,2,25,865,697,True,True
+V171,archive_confirm,winner,trees2020_global,695,890,692,5,2,25,865,697,True,True
+V171,archive_confirm,winner,trees2020_local160,695,890,692,5,2,25,865,697,True,True
+V171,archive_confirm,winner,trees2020_point,695,890,692,5,2,25,865,697,True,True
+V171,archive_confirm,winner,v153_qual_mask_joint148_football_extra_trees_since_2020_original,695,890,692,5,2,25,865,697,True,True
+V171,archive_confirm,winner,v153_qual_ridge_margin_2020_controls_graph_common_opponents,695,890,692,5,2,25,865,697,True,True
+V171,archive_confirm,winner,v153_qual_ridge_margin_2020_controls_graph_without_venue_flag,695,890,692,5,2,25,865,697,True,True
+V173,sides,spread,conf_0525_kalshi__joint_margin_a57b871ec2a9,488,901,460,166,138,2,899,,,True
+V173,sides,winner,conf_0525_kalshi__trees2020_local160,695,890,692,9,6,25,865,,,True
+V173,sides,winner,conf_0525_curve__trees2020_local160,695,890,692,9,6,25,865,697,True,True
+V173,sides,winner,conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,695,890,692,11,8,25,865,,,True
+V173,sides,winner,conf_0525_curve__v153_qual_mask_joint148_football_ridge_since_2020_mask_form,695,890,692,11,8,25,865,697,True,True
