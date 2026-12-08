@@ -1,0 +1,69 @@
+{
+  "league": "ncaaw",
+  "as_of": "2026-12-08T02:03:39Z",
+  "owner_run_id": "20261208T012802343016Z",
+  "source_owner_finals": 1948,
+  "announced": 5786,
+  "census": {
+    "completed": 1958,
+    "postponed": 3,
+    "removed_from_current_schedule": 1,
+    "in progress": 4,
+    "upcoming": 3820
+  },
+  "week": 279,
+  "following": 314,
+  "new_official_finals": [
+    "ncaaw:ncaa:contest:6645538",
+    "ncaaw:ncaa:contest:6646026",
+    "ncaaw:ncaa:contest:6646708",
+    "ncaaw:ncaa:contest:6646946",
+    "ncaaw:ncaa:contest:6647198",
+    "ncaaw:ncaa:contest:6647259",
+    "ncaaw:ncaa:contest:6648241",
+    "ncaaw:ncaa:contest:6651687",
+    "ncaaw:ncaa:contest:6651842",
+    "ncaaw:ncaa:contest:6651850"
+  ],
+  "status": {
+    "completed": 13,
+    "in progress": 4,
+    "upcoming": 262
+  },
+  "provider_requests": {
+    "current|200": 1,
+    "historic|200": 326,
+    "history|200": 500
+  },
+  "espn_source_sha256": "ba051d7c627d7ac23fc99a47ef2ddc16ee7e209f813aca3705c74b028e04a923",
+  "upcoming_counts": {
+    "winner": {
+      "last known pregame issue": 69,
+      "unpriced winner forecast": 193
+    },
+    "spread": {
+      "last known pregame issue": 3,
+      "missing": 259
+    },
+    "total": {
+      "last known pregame issue": 4,
+      "missing": 258
+    }
+  },
+  "issuance_closed_or_time_unconfirmed": [],
+  "strictly_pregame_count": 262,
+  "strictly_pregame_picks": {
+    "winner": {
+      "last known pregame issue": 69,
+      "unpriced winner forecast": 193
+    },
+    "spread": {
+      "last known pregame issue": 3,
+      "missing": 259
+    },
+    "total": {
+      "last known pregame issue": 4,
+      "missing": 258
+    }
+  }
+}

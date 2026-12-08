@@ -1,0 +1,122 @@
+{
+  "competition": "ncaaw",
+  "season": "2026\u201327",
+  "owner_run": "20261208T012802343016Z",
+  "owner_archive_sha256": "8f107e45d0618218779a26992b8b848bf1422b21a15269b09358aaa40bfe0bd4",
+  "owner_return_at": "2026-12-08T01:28:04.071060+00:00",
+  "provider_board_as_of": "2026-12-08T02:03:39Z",
+  "native_snapshot_completed": 1948,
+  "current_official_completed": 1958,
+  "announced": 5786,
+  "market_sources": {
+    "new_quote_capture": "The Odds API with bookmakers=kalshi",
+    "provider_cutoff": "latest provider snapshot on or before exact scheduled T\u221215",
+    "native_certification": "previously verified native receipts only"
+  },
+  "preparation_source": {
+    "board": "bedaf6859aeff8af777f4893d97fd52206d8c49f",
+    "provider_study": "69723e233042a565069b187f37e1b8c3261f88f1"
+  },
+  "files": {
+    "README.md": {
+      "bytes": 1558,
+      "sha256": "d1e97ddfbbe93f185bf8402ef57225ff5247544fffa67101b042880b76c09633"
+    },
+    "board-2026-12-07.md": {
+      "bytes": 3938,
+      "sha256": "7e288c8f778904694edce504cea9395df9a471afd07c93ef07e1300a7da78c6d"
+    },
+    "board-2026-12-08.md": {
+      "bytes": 6336,
+      "sha256": "d57843b2a79e3ea383595749ab679ca95db8bc3647153b9ea49dd4e4d6129d6d"
+    },
+    "board-2026-12-09.md": {
+      "bytes": 10878,
+      "sha256": "a96ba3bf0b757d9e3d54eba43b83f147a7423c9da568fcf7d48ebc3d08b83297"
+    },
+    "board-2026-12-10.md": {
+      "bytes": 7057,
+      "sha256": "757de157d10984b8a4e8348cc4b045c605eb53a5c7fe4ea824d33514558b4c9f"
+    },
+    "board-2026-12-11.md": {
+      "bytes": 3723,
+      "sha256": "f1492e97d7f4fbd45d64728c66316d1d5a89b719e96a92e2df91e3c17f6ccd27"
+    },
+    "board-2026-12-12.md": {
+      "bytes": 12052,
+      "sha256": "2723ff30e8113e285a808cf0b70258f70e12170e6515f3255683611763ded0e2"
+    },
+    "board-2026-12-13.md": {
+      "bytes": 19496,
+      "sha256": "ff781242f443666076950a5efa5e05e8ea99ffc99001fadc1e16a77d95c648f9"
+    },
+    "board-2026-12-14.md": {
+      "bytes": 4422,
+      "sha256": "aa79085d17918dacbfdec2310f4189095d8cc5fa5099ebe45fb9c3cb396e88e5"
+    },
+    "coverage.json": {
+      "bytes": 81514,
+      "sha256": "0c9d42210f2b466113a4f95081363c3510b799c14cc794f16be055a506a9fec3"
+    },
+    "fixtures.csv.gz": {
+      "bytes": 827360,
+      "sha256": "7866439dff4bed4102f7c9736137043f728950c4c1b33a0a7032ed0392512ff9"
+    },
+    "following-week.csv": {
+      "bytes": 165043,
+      "sha256": "3ffd055b93e28c6e95efd4781896819aa7334692b5d4f18d74e9795802fc3efb"
+    },
+    "matched.csv": {
+      "bytes": 13414,
+      "sha256": "0113638cc6cc362a7aeb7af981de5cefcdb95c896150e25a4f2c66ea38ced1c9"
+    },
+    "provider-board-summary.json": {
+      "bytes": 1639,
+      "sha256": "b8940d7056e11cf2ffc7c223f3724e857bca90e2850d3090eff3cebe3f5402ad"
+    },
+    "provider-gaps.csv.gz": {
+      "bytes": 60436,
+      "sha256": "521de23f9cfb985fc838c6aca68e85e627495e09056518924c27c837c8e25e6e"
+    },
+    "provider-receipts.csv.gz": {
+      "bytes": 53086,
+      "sha256": "ad7492fcf5d55bd76cbed9f11e9c59177dd154242699a711eddc4eaeb6294afe"
+    },
+    "provider-scorecard.json": {
+      "bytes": 20939,
+      "sha256": "904f49e1dd4799f2d423b2153495b960437c25a6b7fbc77a545d7ab798bfb7ee"
+    },
+    "provider-scorecard.md": {
+      "bytes": 1374,
+      "sha256": "2bd8980ca09bce1b056c955dc112a4a27c5a66adaf2e4680df4470725b72aa13"
+    },
+    "provider-targets.csv": {
+      "bytes": 246741,
+      "sha256": "aa28011ca2a344ef59dc8279d7a026d7e8e2c783802aa3894f54cf6ee8b52af0"
+    },
+    "provider-validation-rows.csv.gz": {
+      "bytes": 75515,
+      "sha256": "169c0dfe24b1155bbac1fb5f5b96179945b85048c0f7958568c84c3230d17433"
+    },
+    "provider-validation.csv": {
+      "bytes": 3252,
+      "sha256": "984e893ac60a50570e163ef630d47a9a5c23247c466804547408dce78ac26e83"
+    },
+    "target_examples.json": {
+      "bytes": 583,
+      "sha256": "a9f110fd5674fa62c7e996708a5b746b4038e4f69e11bf6f73aebcdc28e33a4d"
+    },
+    "validation.csv": {
+      "bytes": 7312,
+      "sha256": "b619857ceb4bed32731edb5c39bb39b1713aad023745096f1652793ecea35231"
+    },
+    "validation_rows.csv.gz": {
+      "bytes": 189506,
+      "sha256": "65d3a1453b211a98a3439b1cc01b1c2fe1bd086c05f94253104c3a283f8d2945"
+    },
+    "week.csv": {
+      "bytes": 166417,
+      "sha256": "84132c6b37e396001125a28034c2d7590800394d95638de672ea293151ed97f4"
+    }
+  }
+}
