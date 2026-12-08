@@ -1,0 +1,9 @@
+cohort,choice,fixtures,none_correct,one_correct,two_correct,all_three_correct
+OBSERVED,exposed full-panel leader,338,13,92,161,72
+OBSERVED,shorter payout,338,19,114,127,78
+OBSERVED,prior best_historical_policy_including_market,338,29,108,149,52
+OBSERVED,frozen B101 50/50,338,29,108,149,52
+CERTIFIED,exposed full-panel leader,114,1,37,59,17
+CERTIFIED,shorter payout,114,8,35,42,29
+CERTIFIED,prior best_historical_policy_including_market,114,10,40,42,22
+CERTIFIED,frozen B101 50/50,114,6,43,53,12
