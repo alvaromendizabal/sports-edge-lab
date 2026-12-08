@@ -13,20 +13,18 @@ The user-launched returns completed at 10:33 a.m. Pacific for women and 10:34 fo
 
 ## Closest available cutoff validation
 
-Across 3,981 completed fixtures, the six signed owner panels contain **5,850 matched and 6,093 missing** decisions out of 11,943. Every model and control is compared on identical games and contracts. Selection on the validation season makes these best-observed figures retrospective. [Current signed leaders, all contracts, and every missing game](2026-12-08/quotes-1039/validation.md)
+Across 3,981 completed fixtures, the updated six panels contain **5,863 matched and 6,080 missing** decisions out of 11,943. The season comparison takes one contract per game and market, uses the closest eligible observed price at or before T−15 and preserves exact-cutoff proof separately. The weekly policy was elected using only outcomes available before its Monday lock. The maximum observed among 141,924 tested policy/market cards is selection-exposed.
 
-| Division | Market | Best observed correct / graded | Matched Kalshi | Accuracy | Missing | Additional correct to reach 70% |
+| Division | Market | Best observed correct / graded | Matched Kalshi | Weekly choice | Missing | Additional correct for 70% |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Men | Winner | 1,058/1,448 | 1,051/1,448 | 73.1% | 566 | 0 |
-| Men | Spread | 870/1,535 | 849/1,535 | 56.7% | 479 | 205 |
-| Men | Total | 899/1,599 | 879/1,599 | 56.2% | 415 | 221 |
-| Women | Winner | 263/320 | 259/320 | 82.2% | 1,647 | 0 |
-| Women | Spread | 284/435 | 281/435 | 65.3% | 1,532 | 21 |
-| Women | Total | 331/513 | 325/513 | 64.5% | 1,454 | 29 |
+| Men | Winner | 1,058/1,450 (73.0%) | 1,051/1,450 | 1,042/1,450 | 564 | 0 |
+| Men | Spread | 871/1,537 (56.7%) | 850/1,537 | 861/1,537 | 477 | 205 |
+| Men | Total | 900/1,601 (56.2%) | 879/1,601 | 877/1,601 | 413 | 221 |
+| Women | Winner | 263/321 (81.9%) | 259/321 | 261/321 | 1,646 | 0 |
+| Women | Spread | 285/437 (65.2%) | 282/437 | 282/437 | 1,530 | 21 |
+| Women | Total | 332/517 (64.2%) | 326/517 | 315/517 | 1,450 | 30 |
 
-Both winners exceeded 70%. The highest season-wide spread and total results were below 70% for each division. On fully certified women's totals at exact T−15, the current retrospective leader scored **47/71** versus **40/71** for Kalshi. The women’s certified spread leader scored **62/102** versus **55/102**. None of these retrospective model leaders has established a prospective accuracy guarantee.
-
-At the earlier 10:00 a.m. assessment there were 9,821 matched rows across the eight overlapping source populations after 81 provider-control recoveries. Those 81 added 29 distinct season decisions. [All six scorecards, every selected contract or missing game, and original issue times](../research/2026-12-08-closest-season/README.md) · [Both corrected source-population ledgers, 81 recoveries and five unresolved winner controls](2026-12-08/control-recoveries.md)
+Both winner panels reached 70%. The observed spread and total leaders in each division remain below 70%. Exact-cutoff certified women’s spreads scored **62/102** versus **55/102**, and certified totals scored **47/71** versus **40/71**. The required prior-season validation has yet to establish a predictive champion. [All six current scorecards, proof tiers, weekly elections and every missing game](../research/2026-12-08-all-final-games/README.md) · [Earlier signed 10:33–10:34 production comparison](2026-12-08/quotes-1039/validation.md) · [Previous 10:00 validation and 81 recovered controls](2026-12-08/control-recoveries.md)
 
 ## December 8 as-issued results
 
