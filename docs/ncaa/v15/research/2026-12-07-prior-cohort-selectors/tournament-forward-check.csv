@@ -1,0 +1,7 @@
+division,market,selected,fixtures,missing,correct,graded,kalshi_correct,accuracy,direct,direct_correct,control_calls,model_only,kalshi_only
+ncaam,winner,fixed_curve,67,29,26,38,25,0.684211,33,21,5,1,0
+ncaam,spread,adaptive_curve,67,33,17,34,17,0.5,34,17,0,5,5
+ncaam,total,kalshi,67,31,16,36,16,0.444444,0,0,36,0,0
+ncaaw,winner,kalshi,67,21,38,46,38,0.826087,0,0,46,0,0
+ncaaw,spread,kalshi,67,39,16,28,16,0.571429,0,0,28,0,0
+ncaaw,total,kalshi,67,15,27,52,27,0.519231,0,0,52,0,0
