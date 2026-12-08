@@ -1,0 +1,353 @@
+cohort,market,study,method,graded,correct,kalshi_correct,model_only,kalshi_only
+all available,winner,208,208/chronological_raw_huber_cdf,340,220,226,21,27
+exact observed,winner,208,208/chronological_raw_huber_cdf,338,219,225,21,27
+all available,winner,208,208/equal_archive_family_probabilities,340,219,226,21,28
+exact observed,winner,208,208/equal_archive_family_probabilities,338,218,225,21,28
+all available,winner,208,208/market_huber_and_archive_mean,340,223,226,15,18
+exact observed,winner,208,208/market_huber_and_archive_mean,338,222,225,15,18
+all available,winner,208,208/prior_intercept,340,226,226,0,0
+exact observed,winner,208,208/prior_intercept,338,225,225,0,0
+all available,winner,208,208/prior_t120_huber_price_correction,340,226,226,1,1
+exact observed,winner,208,208/prior_t120_huber_price_correction,338,225,225,1,1
+all available,winner,208,208/weekly_full,340,235,226,20,11
+exact observed,winner,208,208/weekly_full,338,234,225,20,11
+all available,winner,208,208/weekly_huber_only,340,233,226,12,5
+exact observed,winner,208,208/weekly_huber_only,338,232,225,12,5
+all available,winner,208,208/weekly_family_only,340,235,226,13,4
+exact observed,winner,208,208/weekly_family_only,338,233,225,12,4
+all available,winner,208,206_207/chronological_archive/prior_elected,340,226,226,3,3
+exact observed,winner,208,206_207/chronological_archive/prior_elected,338,225,225,3,3
+all available,winner,208,206_207/chronological_archive/three_majority,340,226,226,3,3
+exact observed,winner,208,206_207/chronological_archive/three_majority,338,225,225,3,3
+all available,winner,208,206_207/chronological_archive/weekly_elected,340,225,226,2,3
+exact observed,winner,208,206_207/chronological_archive/weekly_elected,338,224,225,2,3
+all available,winner,208,206_207/recorded_by_t120/prior_elected,340,226,226,0,0
+exact observed,winner,208,206_207/recorded_by_t120/prior_elected,338,225,225,0,0
+all available,winner,208,206_207/recorded_by_t120/three_majority,340,226,226,0,0
+exact observed,winner,208,206_207/recorded_by_t120/three_majority,338,225,225,0,0
+all available,winner,208,206_207/recorded_by_t120/weekly_elected,340,226,226,0,0
+exact observed,winner,208,206_207/recorded_by_t120/weekly_elected,338,225,225,0,0
+all available,spread,208,208/chronological_raw_huber_cdf,340,162,185,68,91
+exact observed,spread,208,208/chronological_raw_huber_cdf,338,161,184,68,91
+market-wide proof,spread,208,208/chronological_raw_huber_cdf,259,123,148,52,77
+all available,spread,208,208/equal_archive_family_probabilities,340,166,185,69,88
+exact observed,spread,208,208/equal_archive_family_probabilities,338,165,184,69,88
+market-wide proof,spread,208,208/equal_archive_family_probabilities,259,124,148,53,77
+all available,spread,208,208/market_huber_and_archive_mean,340,166,185,65,84
+exact observed,spread,208,208/market_huber_and_archive_mean,338,165,184,65,84
+market-wide proof,spread,208,208/market_huber_and_archive_mean,259,126,148,50,72
+all available,spread,208,208/prior_intercept,340,182,185,69,72
+exact observed,spread,208,208/prior_intercept,338,180,184,68,72
+market-wide proof,spread,208,208/prior_intercept,259,140,148,51,59
+all available,spread,208,208/prior_t120_huber_price_correction,340,185,185,63,63
+exact observed,spread,208,208/prior_t120_huber_price_correction,338,183,184,62,63
+market-wide proof,spread,208,208/prior_t120_huber_price_correction,259,144,148,42,46
+all available,spread,208,208/weekly_full,340,170,185,45,60
+exact observed,spread,208,208/weekly_full,338,170,184,45,59
+market-wide proof,spread,208,208/weekly_full,259,135,148,34,47
+all available,spread,208,208/weekly_huber_only,340,182,185,39,42
+exact observed,spread,208,208/weekly_huber_only,338,180,184,38,42
+market-wide proof,spread,208,208/weekly_huber_only,259,146,148,28,30
+all available,spread,208,208/weekly_family_only,340,191,185,44,38
+exact observed,spread,208,208/weekly_family_only,338,189,184,43,38
+market-wide proof,spread,208,208/weekly_family_only,259,150,148,32,30
+all available,spread,208,206_207/chronological_archive/prior_elected,340,185,185,63,63
+exact observed,spread,208,206_207/chronological_archive/prior_elected,338,184,184,63,63
+market-wide proof,spread,208,206_207/chronological_archive/prior_elected,259,144,148,45,49
+all available,spread,208,206_207/chronological_archive/three_majority,340,186,185,63,62
+exact observed,spread,208,206_207/chronological_archive/three_majority,338,185,184,63,62
+market-wide proof,spread,208,206_207/chronological_archive/three_majority,259,145,148,45,48
+all available,spread,208,206_207/chronological_archive/weekly_elected,340,185,185,63,63
+exact observed,spread,208,206_207/chronological_archive/weekly_elected,338,184,184,63,63
+market-wide proof,spread,208,206_207/chronological_archive/weekly_elected,259,144,148,45,49
+all available,spread,208,206_207/recorded_by_t120/prior_elected,340,182,185,66,69
+exact observed,spread,208,206_207/recorded_by_t120/prior_elected,338,181,184,66,69
+market-wide proof,spread,208,206_207/recorded_by_t120/prior_elected,259,142,148,50,56
+all available,spread,208,206_207/recorded_by_t120/three_majority,340,185,185,0,0
+exact observed,spread,208,206_207/recorded_by_t120/three_majority,338,184,184,0,0
+market-wide proof,spread,208,206_207/recorded_by_t120/three_majority,259,148,148,0,0
+all available,spread,208,206_207/recorded_by_t120/weekly_elected,340,176,185,21,30
+exact observed,spread,208,206_207/recorded_by_t120/weekly_elected,338,175,184,21,30
+market-wide proof,spread,208,206_207/recorded_by_t120/weekly_elected,259,140,148,16,24
+all available,total,208,208/chronological_raw_huber_cdf,340,158,195,66,103
+exact observed,total,208,208/chronological_raw_huber_cdf,338,156,193,66,103
+market-wide proof,total,208,208/chronological_raw_huber_cdf,126,61,72,24,35
+all available,total,208,208/equal_archive_family_probabilities,340,166,195,65,94
+exact observed,total,208,208/equal_archive_family_probabilities,338,164,193,65,94
+market-wide proof,total,208,208/equal_archive_family_probabilities,126,69,72,27,30
+all available,total,208,208/market_huber_and_archive_mean,340,165,195,62,92
+exact observed,total,208,208/market_huber_and_archive_mean,338,163,193,62,92
+market-wide proof,total,208,208/market_huber_and_archive_mean,126,67,72,26,31
+all available,total,208,208/prior_intercept,340,169,195,40,66
+exact observed,total,208,208/prior_intercept,338,168,193,40,65
+market-wide proof,total,208,208/prior_intercept,126,58,72,16,30
+all available,total,208,208/prior_t120_huber_price_correction,340,179,195,47,63
+exact observed,total,208,208/prior_t120_huber_price_correction,338,178,193,47,62
+market-wide proof,total,208,208/prior_t120_huber_price_correction,126,65,72,21,28
+all available,total,208,208/weekly_full,340,166,195,46,75
+exact observed,total,208,208/weekly_full,338,164,193,46,75
+market-wide proof,total,208,208/weekly_full,126,67,72,19,24
+all available,total,208,208/weekly_huber_only,340,176,195,49,68
+exact observed,total,208,208/weekly_huber_only,338,175,193,49,67
+market-wide proof,total,208,208/weekly_huber_only,126,72,72,26,26
+all available,total,208,208/weekly_family_only,340,177,195,50,68
+exact observed,total,208,208/weekly_family_only,338,176,193,50,67
+market-wide proof,total,208,208/weekly_family_only,126,73,72,27,26
+all available,total,208,206_207/chronological_archive/prior_elected,340,168,195,49,76
+exact observed,total,208,206_207/chronological_archive/prior_elected,338,166,193,49,76
+market-wide proof,total,208,206_207/chronological_archive/prior_elected,126,58,72,18,32
+all available,total,208,206_207/chronological_archive/three_majority,340,167,195,46,74
+exact observed,total,208,206_207/chronological_archive/three_majority,338,165,193,46,74
+market-wide proof,total,208,206_207/chronological_archive/three_majority,126,58,72,17,31
+all available,total,208,206_207/chronological_archive/weekly_elected,340,168,195,34,61
+exact observed,total,208,206_207/chronological_archive/weekly_elected,338,166,193,34,61
+market-wide proof,total,208,206_207/chronological_archive/weekly_elected,126,62,72,16,26
+all available,total,208,206_207/recorded_by_t120/prior_elected,340,195,195,0,0
+exact observed,total,208,206_207/recorded_by_t120/prior_elected,338,193,193,0,0
+market-wide proof,total,208,206_207/recorded_by_t120/prior_elected,126,72,72,0,0
+all available,total,208,206_207/recorded_by_t120/three_majority,340,195,195,0,0
+exact observed,total,208,206_207/recorded_by_t120/three_majority,338,193,193,0,0
+market-wide proof,total,208,206_207/recorded_by_t120/three_majority,126,72,72,0,0
+all available,total,208,206_207/recorded_by_t120/weekly_elected,340,195,195,0,0
+exact observed,total,208,206_207/recorded_by_t120/weekly_elected,338,193,193,0,0
+market-wide proof,total,208,206_207/recorded_by_t120/weekly_elected,126,72,72,0,0
+all available,winner,8 families,raw/chronological_archive/eight_family_median_vote,340,208,226,23,41
+exact observed,winner,8 families,raw/chronological_archive/eight_family_median_vote,338,207,225,23,41
+all available,winner,8 families,raw/chronological_archive/preseason_eight_family_offset,340,226,226,3,3
+exact observed,winner,8 families,raw/chronological_archive/preseason_eight_family_offset,338,225,225,3,3
+all available,winner,8 families,raw/chronological_archive/preseason_team_residual_offset,340,226,226,0,0
+exact observed,winner,8 families,raw/chronological_archive/preseason_team_residual_offset,338,225,225,0,0
+all available,winner,8 families,raw/chronological_archive/preseason_eight_family_and_residual_offset,340,226,226,3,3
+exact observed,winner,8 families,raw/chronological_archive/preseason_eight_family_and_residual_offset,338,225,225,3,3
+all available,winner,8 families,raw/recorded_by_t120/eight_family_median_vote,340,226,226,8,8
+exact observed,winner,8 families,raw/recorded_by_t120/eight_family_median_vote,338,225,225,8,8
+all available,winner,8 families,raw/recorded_by_t120/preseason_eight_family_offset,340,226,226,0,0
+exact observed,winner,8 families,raw/recorded_by_t120/preseason_eight_family_offset,338,225,225,0,0
+all available,winner,8 families,raw/recorded_by_t120/preseason_team_residual_offset,340,226,226,0,0
+exact observed,winner,8 families,raw/recorded_by_t120/preseason_team_residual_offset,338,225,225,0,0
+all available,winner,8 families,raw/recorded_by_t120/preseason_eight_family_and_residual_offset,340,226,226,0,0
+exact observed,winner,8 families,raw/recorded_by_t120/preseason_eight_family_and_residual_offset,338,225,225,0,0
+all available,winner,8 families,calibrated/chronological_archive/eight_family_median_vote,340,209,226,24,41
+exact observed,winner,8 families,calibrated/chronological_archive/eight_family_median_vote,338,208,225,24,41
+all available,winner,8 families,calibrated/chronological_archive/preseason_eight_family_offset,340,224,226,2,4
+exact observed,winner,8 families,calibrated/chronological_archive/preseason_eight_family_offset,338,223,225,2,4
+all available,winner,8 families,calibrated/chronological_archive/preseason_team_residual_offset,340,226,226,0,0
+exact observed,winner,8 families,calibrated/chronological_archive/preseason_team_residual_offset,338,225,225,0,0
+all available,winner,8 families,calibrated/chronological_archive/preseason_eight_family_and_residual_offset,340,224,226,2,4
+exact observed,winner,8 families,calibrated/chronological_archive/preseason_eight_family_and_residual_offset,338,223,225,2,4
+all available,winner,8 families,calibrated/recorded_by_t120/eight_family_median_vote,340,228,226,9,7
+exact observed,winner,8 families,calibrated/recorded_by_t120/eight_family_median_vote,338,227,225,9,7
+all available,winner,8 families,calibrated/recorded_by_t120/preseason_eight_family_offset,340,226,226,0,0
+exact observed,winner,8 families,calibrated/recorded_by_t120/preseason_eight_family_offset,338,225,225,0,0
+all available,winner,8 families,calibrated/recorded_by_t120/preseason_team_residual_offset,340,226,226,0,0
+exact observed,winner,8 families,calibrated/recorded_by_t120/preseason_team_residual_offset,338,225,225,0,0
+all available,winner,8 families,calibrated/recorded_by_t120/preseason_eight_family_and_residual_offset,340,226,226,0,0
+exact observed,winner,8 families,calibrated/recorded_by_t120/preseason_eight_family_and_residual_offset,338,225,225,0,0
+all available,spread,8 families,raw/chronological_archive/eight_family_median_vote,340,167,185,70,88
+exact observed,spread,8 families,raw/chronological_archive/eight_family_median_vote,338,166,184,70,88
+market-wide proof,spread,8 families,raw/chronological_archive/eight_family_median_vote,259,125,148,51,74
+all available,spread,8 families,raw/chronological_archive/preseason_eight_family_offset,340,186,185,63,62
+exact observed,spread,8 families,raw/chronological_archive/preseason_eight_family_offset,338,185,184,63,62
+market-wide proof,spread,8 families,raw/chronological_archive/preseason_eight_family_offset,259,145,148,45,48
+all available,spread,8 families,raw/chronological_archive/preseason_team_residual_offset,340,182,185,66,69
+exact observed,spread,8 families,raw/chronological_archive/preseason_team_residual_offset,338,181,184,66,69
+market-wide proof,spread,8 families,raw/chronological_archive/preseason_team_residual_offset,259,142,148,50,56
+all available,spread,8 families,raw/chronological_archive/preseason_eight_family_and_residual_offset,340,185,185,63,63
+exact observed,spread,8 families,raw/chronological_archive/preseason_eight_family_and_residual_offset,338,184,184,63,63
+market-wide proof,spread,8 families,raw/chronological_archive/preseason_eight_family_and_residual_offset,259,144,148,45,49
+all available,spread,8 families,raw/recorded_by_t120/eight_family_median_vote,340,175,185,18,28
+exact observed,spread,8 families,raw/recorded_by_t120/eight_family_median_vote,338,174,184,18,28
+market-wide proof,spread,8 families,raw/recorded_by_t120/eight_family_median_vote,259,134,148,11,25
+all available,spread,8 families,raw/recorded_by_t120/preseason_eight_family_offset,340,185,185,0,0
+exact observed,spread,8 families,raw/recorded_by_t120/preseason_eight_family_offset,338,184,184,0,0
+market-wide proof,spread,8 families,raw/recorded_by_t120/preseason_eight_family_offset,259,148,148,0,0
+all available,spread,8 families,raw/recorded_by_t120/preseason_team_residual_offset,340,182,185,66,69
+exact observed,spread,8 families,raw/recorded_by_t120/preseason_team_residual_offset,338,181,184,66,69
+market-wide proof,spread,8 families,raw/recorded_by_t120/preseason_team_residual_offset,259,142,148,50,56
+all available,spread,8 families,raw/recorded_by_t120/preseason_eight_family_and_residual_offset,340,185,185,0,0
+exact observed,spread,8 families,raw/recorded_by_t120/preseason_eight_family_and_residual_offset,338,184,184,0,0
+market-wide proof,spread,8 families,raw/recorded_by_t120/preseason_eight_family_and_residual_offset,259,148,148,0,0
+all available,spread,8 families,calibrated/chronological_archive/eight_family_median_vote,340,169,185,69,85
+exact observed,spread,8 families,calibrated/chronological_archive/eight_family_median_vote,338,168,184,69,85
+market-wide proof,spread,8 families,calibrated/chronological_archive/eight_family_median_vote,259,124,148,49,73
+all available,spread,8 families,calibrated/chronological_archive/preseason_eight_family_offset,340,190,185,66,61
+exact observed,spread,8 families,calibrated/chronological_archive/preseason_eight_family_offset,338,189,184,66,61
+market-wide proof,spread,8 families,calibrated/chronological_archive/preseason_eight_family_offset,259,149,148,48,47
+all available,spread,8 families,calibrated/chronological_archive/preseason_team_residual_offset,340,182,185,66,69
+exact observed,spread,8 families,calibrated/chronological_archive/preseason_team_residual_offset,338,181,184,66,69
+market-wide proof,spread,8 families,calibrated/chronological_archive/preseason_team_residual_offset,259,142,148,50,56
+all available,spread,8 families,calibrated/chronological_archive/preseason_eight_family_and_residual_offset,340,189,185,66,62
+exact observed,spread,8 families,calibrated/chronological_archive/preseason_eight_family_and_residual_offset,338,188,184,66,62
+market-wide proof,spread,8 families,calibrated/chronological_archive/preseason_eight_family_and_residual_offset,259,147,148,47,48
+all available,spread,8 families,calibrated/recorded_by_t120/eight_family_median_vote,340,171,185,16,30
+exact observed,spread,8 families,calibrated/recorded_by_t120/eight_family_median_vote,338,170,184,16,30
+market-wide proof,spread,8 families,calibrated/recorded_by_t120/eight_family_median_vote,259,130,148,9,27
+all available,spread,8 families,calibrated/recorded_by_t120/preseason_eight_family_offset,340,185,185,0,0
+exact observed,spread,8 families,calibrated/recorded_by_t120/preseason_eight_family_offset,338,184,184,0,0
+market-wide proof,spread,8 families,calibrated/recorded_by_t120/preseason_eight_family_offset,259,148,148,0,0
+all available,spread,8 families,calibrated/recorded_by_t120/preseason_team_residual_offset,340,182,185,66,69
+exact observed,spread,8 families,calibrated/recorded_by_t120/preseason_team_residual_offset,338,181,184,66,69
+market-wide proof,spread,8 families,calibrated/recorded_by_t120/preseason_team_residual_offset,259,142,148,50,56
+all available,spread,8 families,calibrated/recorded_by_t120/preseason_eight_family_and_residual_offset,340,185,185,0,0
+exact observed,spread,8 families,calibrated/recorded_by_t120/preseason_eight_family_and_residual_offset,338,184,184,0,0
+market-wide proof,spread,8 families,calibrated/recorded_by_t120/preseason_eight_family_and_residual_offset,259,148,148,0,0
+all available,total,8 families,raw/chronological_archive/eight_family_median_vote,340,173,195,62,84
+exact observed,total,8 families,raw/chronological_archive/eight_family_median_vote,338,171,193,62,84
+market-wide proof,total,8 families,raw/chronological_archive/eight_family_median_vote,126,67,72,27,32
+all available,total,8 families,raw/chronological_archive/preseason_eight_family_offset,340,169,195,49,75
+exact observed,total,8 families,raw/chronological_archive/preseason_eight_family_offset,338,167,193,49,75
+market-wide proof,total,8 families,raw/chronological_archive/preseason_eight_family_offset,126,58,72,19,33
+all available,total,8 families,raw/chronological_archive/preseason_team_residual_offset,340,163,195,31,63
+exact observed,total,8 families,raw/chronological_archive/preseason_team_residual_offset,338,162,193,31,62
+market-wide proof,total,8 families,raw/chronological_archive/preseason_team_residual_offset,126,61,72,12,23
+all available,total,8 families,raw/chronological_archive/preseason_eight_family_and_residual_offset,340,168,195,49,76
+exact observed,total,8 families,raw/chronological_archive/preseason_eight_family_and_residual_offset,338,166,193,49,76
+market-wide proof,total,8 families,raw/chronological_archive/preseason_eight_family_and_residual_offset,126,58,72,18,32
+all available,total,8 families,raw/recorded_by_t120/eight_family_median_vote,340,182,195,23,36
+exact observed,total,8 families,raw/recorded_by_t120/eight_family_median_vote,338,180,193,23,36
+market-wide proof,total,8 families,raw/recorded_by_t120/eight_family_median_vote,126,72,72,0,0
+all available,total,8 families,raw/recorded_by_t120/preseason_eight_family_offset,340,195,195,0,0
+exact observed,total,8 families,raw/recorded_by_t120/preseason_eight_family_offset,338,193,193,0,0
+market-wide proof,total,8 families,raw/recorded_by_t120/preseason_eight_family_offset,126,72,72,0,0
+all available,total,8 families,raw/recorded_by_t120/preseason_team_residual_offset,340,163,195,31,63
+exact observed,total,8 families,raw/recorded_by_t120/preseason_team_residual_offset,338,162,193,31,62
+market-wide proof,total,8 families,raw/recorded_by_t120/preseason_team_residual_offset,126,61,72,12,23
+all available,total,8 families,raw/recorded_by_t120/preseason_eight_family_and_residual_offset,340,195,195,0,0
+exact observed,total,8 families,raw/recorded_by_t120/preseason_eight_family_and_residual_offset,338,193,193,0,0
+market-wide proof,total,8 families,raw/recorded_by_t120/preseason_eight_family_and_residual_offset,126,72,72,0,0
+all available,total,8 families,calibrated/chronological_archive/eight_family_median_vote,340,173,195,61,83
+exact observed,total,8 families,calibrated/chronological_archive/eight_family_median_vote,338,171,193,61,83
+market-wide proof,total,8 families,calibrated/chronological_archive/eight_family_median_vote,126,68,72,26,30
+all available,total,8 families,calibrated/chronological_archive/preseason_eight_family_offset,340,170,195,48,73
+exact observed,total,8 families,calibrated/chronological_archive/preseason_eight_family_offset,338,168,193,48,73
+market-wide proof,total,8 families,calibrated/chronological_archive/preseason_eight_family_offset,126,52,72,16,36
+all available,total,8 families,calibrated/chronological_archive/preseason_team_residual_offset,340,163,195,31,63
+exact observed,total,8 families,calibrated/chronological_archive/preseason_team_residual_offset,338,162,193,31,62
+market-wide proof,total,8 families,calibrated/chronological_archive/preseason_team_residual_offset,126,61,72,12,23
+all available,total,8 families,calibrated/chronological_archive/preseason_eight_family_and_residual_offset,340,168,195,49,76
+exact observed,total,8 families,calibrated/chronological_archive/preseason_eight_family_and_residual_offset,338,166,193,49,76
+market-wide proof,total,8 families,calibrated/chronological_archive/preseason_eight_family_and_residual_offset,126,51,72,15,36
+all available,total,8 families,calibrated/recorded_by_t120/eight_family_median_vote,340,181,195,23,37
+exact observed,total,8 families,calibrated/recorded_by_t120/eight_family_median_vote,338,179,193,23,37
+market-wide proof,total,8 families,calibrated/recorded_by_t120/eight_family_median_vote,126,72,72,0,0
+all available,total,8 families,calibrated/recorded_by_t120/preseason_eight_family_offset,340,195,195,0,0
+exact observed,total,8 families,calibrated/recorded_by_t120/preseason_eight_family_offset,338,193,193,0,0
+market-wide proof,total,8 families,calibrated/recorded_by_t120/preseason_eight_family_offset,126,72,72,0,0
+all available,total,8 families,calibrated/recorded_by_t120/preseason_team_residual_offset,340,163,195,31,63
+exact observed,total,8 families,calibrated/recorded_by_t120/preseason_team_residual_offset,338,162,193,31,62
+market-wide proof,total,8 families,calibrated/recorded_by_t120/preseason_team_residual_offset,126,61,72,12,23
+all available,total,8 families,calibrated/recorded_by_t120/preseason_eight_family_and_residual_offset,340,195,195,0,0
+exact observed,total,8 families,calibrated/recorded_by_t120/preseason_eight_family_and_residual_offset,338,193,193,0,0
+market-wide proof,total,8 families,calibrated/recorded_by_t120/preseason_eight_family_and_residual_offset,126,72,72,0,0
+all available,winner,194,raw_archived_sport_forecast,340,207,226,22,41
+exact observed,winner,194,raw_archived_sport_forecast,338,206,225,22,41
+all available,winner,194,forecast_only_preseason_stack,340,225,226,1,2
+exact observed,winner,194,forecast_only_preseason_stack,338,224,225,1,2
+all available,winner,194,residual_only_preseason_stack,340,226,226,0,0
+exact observed,winner,194,residual_only_preseason_stack,338,225,225,0,0
+all available,winner,194,full_preseason_stack,340,229,226,6,3
+exact observed,winner,194,full_preseason_stack,338,227,225,5,3
+all available,winner,194,ncaa_weekly_including_intercept,340,223,226,2,5
+exact observed,winner,194,ncaa_weekly_including_intercept,338,222,225,2,5
+all available,winner,194,ncaa_weekly_grid_only,340,223,226,2,5
+exact observed,winner,194,ncaa_weekly_grid_only,338,222,225,2,5
+all available,spread,194,raw_archived_sport_forecast,340,170,185,69,84
+exact observed,spread,194,raw_archived_sport_forecast,338,169,184,69,84
+market-wide proof,spread,194,raw_archived_sport_forecast,259,128,148,51,71
+all available,spread,194,forecast_only_preseason_stack,340,186,185,59,58
+exact observed,spread,194,forecast_only_preseason_stack,338,184,184,58,58
+market-wide proof,spread,194,forecast_only_preseason_stack,259,146,148,43,45
+all available,spread,194,residual_only_preseason_stack,340,182,185,66,69
+exact observed,spread,194,residual_only_preseason_stack,338,181,184,66,69
+market-wide proof,spread,194,residual_only_preseason_stack,259,142,148,50,56
+all available,spread,194,full_preseason_stack,340,192,185,63,56
+exact observed,spread,194,full_preseason_stack,338,190,184,62,56
+market-wide proof,spread,194,full_preseason_stack,259,150,148,45,43
+all available,spread,194,ncaa_weekly_including_intercept,340,187,185,52,50
+exact observed,spread,194,ncaa_weekly_including_intercept,338,186,184,51,49
+market-wide proof,spread,194,ncaa_weekly_including_intercept,259,138,148,34,44
+all available,spread,194,ncaa_weekly_grid_only,340,187,185,52,50
+exact observed,spread,194,ncaa_weekly_grid_only,338,186,184,51,49
+market-wide proof,spread,194,ncaa_weekly_grid_only,259,138,148,34,44
+all available,total,194,raw_archived_sport_forecast,340,170,195,64,89
+exact observed,total,194,raw_archived_sport_forecast,338,168,193,64,89
+market-wide proof,total,194,raw_archived_sport_forecast,126,68,72,28,32
+all available,total,194,forecast_only_preseason_stack,340,178,195,31,48
+exact observed,total,194,forecast_only_preseason_stack,338,177,193,31,47
+market-wide proof,total,194,forecast_only_preseason_stack,126,69,72,13,16
+all available,total,194,residual_only_preseason_stack,340,163,195,31,63
+exact observed,total,194,residual_only_preseason_stack,338,162,193,31,62
+market-wide proof,total,194,residual_only_preseason_stack,126,61,72,12,23
+all available,total,194,full_preseason_stack,340,161,195,43,77
+exact observed,total,194,full_preseason_stack,338,160,193,43,76
+market-wide proof,total,194,full_preseason_stack,126,65,72,20,27
+all available,total,194,ncaa_weekly_including_intercept,340,194,195,7,8
+exact observed,total,194,ncaa_weekly_including_intercept,338,192,193,7,8
+market-wide proof,total,194,ncaa_weekly_including_intercept,126,72,72,6,6
+all available,total,194,ncaa_weekly_grid_only,340,194,195,7,8
+exact observed,total,194,ncaa_weekly_grid_only,338,192,193,7,8
+market-wide proof,total,194,ncaa_weekly_grid_only,126,72,72,6,6
+all available,winner,Weekly election,recorded_pregame/weekly_elected,340,225,226,9,10
+exact observed,winner,Weekly election,recorded_pregame/weekly_elected,338,224,225,9,10
+all available,winner,Weekly election,recorded_pregame/family_majority,340,225,226,8,9
+exact observed,winner,Weekly election,recorded_pregame/family_majority,338,224,225,8,9
+all available,winner,Weekly election,recorded_pregame/historical_champion,340,221,226,6,11
+exact observed,winner,Weekly election,recorded_pregame/historical_champion,338,220,225,6,11
+all available,winner,Weekly election,chronological_archive/weekly_elected,340,211,226,22,37
+exact observed,winner,Weekly election,chronological_archive/weekly_elected,338,210,225,22,37
+all available,winner,Weekly election,chronological_archive/family_majority,340,210,226,22,38
+exact observed,winner,Weekly election,chronological_archive/family_majority,338,209,225,22,38
+all available,winner,Weekly election,chronological_archive/historical_champion,340,205,226,21,42
+exact observed,winner,Weekly election,chronological_archive/historical_champion,338,204,225,21,42
+all available,spread,Weekly election,recorded_pregame/weekly_elected,340,175,185,24,34
+exact observed,spread,Weekly election,recorded_pregame/weekly_elected,338,174,184,24,34
+market-wide proof,spread,Weekly election,recorded_pregame/weekly_elected,259,137,148,16,27
+all available,spread,Weekly election,recorded_pregame/family_majority,340,176,185,21,30
+exact observed,spread,Weekly election,recorded_pregame/family_majority,338,175,184,21,30
+market-wide proof,spread,Weekly election,recorded_pregame/family_majority,259,138,148,14,24
+all available,spread,Weekly election,recorded_pregame/historical_champion,340,171,185,21,35
+exact observed,spread,Weekly election,recorded_pregame/historical_champion,338,170,184,21,35
+market-wide proof,spread,Weekly election,recorded_pregame/historical_champion,259,133,148,14,29
+all available,spread,Weekly election,chronological_archive/weekly_elected,340,174,185,78,89
+exact observed,spread,Weekly election,chronological_archive/weekly_elected,338,173,184,78,89
+market-wide proof,spread,Weekly election,chronological_archive/weekly_elected,259,134,148,57,71
+all available,spread,Weekly election,chronological_archive/family_majority,340,168,185,72,89
+exact observed,spread,Weekly election,chronological_archive/family_majority,338,167,184,72,89
+market-wide proof,spread,Weekly election,chronological_archive/family_majority,259,129,148,52,71
+all available,spread,Weekly election,chronological_archive/historical_champion,340,162,185,74,97
+exact observed,spread,Weekly election,chronological_archive/historical_champion,338,161,184,74,97
+market-wide proof,spread,Weekly election,chronological_archive/historical_champion,259,123,148,53,78
+all available,total,Weekly election,recorded_pregame/weekly_elected,340,197,195,25,23
+exact observed,total,Weekly election,recorded_pregame/weekly_elected,338,195,193,25,23
+market-wide proof,total,Weekly election,recorded_pregame/weekly_elected,126,72,72,0,0
+all available,total,Weekly election,recorded_pregame/family_majority,340,199,195,27,23
+exact observed,total,Weekly election,recorded_pregame/family_majority,338,197,193,27,23
+market-wide proof,total,Weekly election,recorded_pregame/family_majority,126,72,72,0,0
+all available,total,Weekly election,recorded_pregame/historical_champion,340,194,195,26,27
+exact observed,total,Weekly election,recorded_pregame/historical_champion,338,192,193,26,27
+market-wide proof,total,Weekly election,recorded_pregame/historical_champion,126,72,72,0,0
+all available,total,Weekly election,chronological_archive/weekly_elected,340,184,195,68,79
+exact observed,total,Weekly election,chronological_archive/weekly_elected,338,182,193,68,79
+market-wide proof,total,Weekly election,chronological_archive/weekly_elected,126,71,72,29,30
+all available,total,Weekly election,chronological_archive/family_majority,340,186,195,67,76
+exact observed,total,Weekly election,chronological_archive/family_majority,338,184,193,67,76
+market-wide proof,total,Weekly election,chronological_archive/family_majority,126,69,72,28,31
+all available,total,Weekly election,chronological_archive/historical_champion,340,187,195,68,76
+exact observed,total,Weekly election,chronological_archive/historical_champion,338,185,193,68,76
+market-wide proof,total,Weekly election,chronological_archive/historical_champion,126,74,72,30,28
+all available,winner,Sports-only,Sports-only,340,205,226,23,44
+exact observed,winner,Sports-only,Sports-only,338,205,225,23,43
+all available,spread,Sports-only,Sports-only,340,163,185,71,93
+exact observed,spread,Sports-only,Sports-only,338,162,184,70,92
+market-wide proof,spread,Sports-only,Sports-only,259,122,148,52,78
+all available,total,Sports-only,Sports-only,340,164,195,65,96
+exact observed,total,Sports-only,Sports-only,338,163,193,65,95
+market-wide proof,total,Sports-only,Sports-only,126,68,72,28,32
+all available,winner,Signed component,Signed component,340,205,226,23,44
+exact observed,winner,Signed component,Signed component,338,205,225,23,43
+all available,spread,Signed component,Signed component,340,163,185,71,93
+exact observed,spread,Signed component,Signed component,338,162,184,70,92
+market-wide proof,spread,Signed component,Signed component,259,122,148,52,78
+all available,total,Signed component,Signed component,340,164,195,65,96
+exact observed,total,Signed component,Signed component,338,163,193,65,95
+market-wide proof,total,Signed component,Signed component,126,68,72,28,32

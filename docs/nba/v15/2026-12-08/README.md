@@ -1,10 +1,10 @@
 # NBA V15 · December 8, 2026
 
-## December 8, 11:58 a.m. Pacific
+## Current season results · December 8
 
-**[Open the full-season results](season-results.md)** · **[Download all 1,231 games with their picks and grades in one CSV](all-games-and-results.csv)** · [Latest eight-day board](upcoming.md)
+**Winner leader improved to 235/340 (69.12%)**. Two weekly probability corrections tied, compared with 226/340 for Kalshi. The best spread model scored 196/340 (57.65%) against 185/340. Three total models tied at 204/340 (60.00%) against 195/340. All comparisons are retrospective on the same games and contracts. No model has established predictive superiority.
 
-The new weekly family election and continuous archive studies added 22,440 matched validation decisions. A vote among ten historically nominated families scored 199/340 totals against 195/340 for Kalshi. The new eight-family spread model scored 190/340 against 185/340. The current board has six fresh contract picks from 103 two-sided provider quotes and gives a specific missing input wherever a quote is unavailable. [Weekly results by game and family](weekly-family-election/README.md)
+**[All 1,231 games, three matched grades per final and the latest available picks](all-games-and-results.csv)** · [Model names, proof and evidence gaps](season-results.md) · [Latest eight-day board, issued at 11:58 a.m. Pacific](upcoming.md)
 
 **[Browse all 1,231 games and the three picks for each final](games/README.md)** · [Download one row per game](games/all-fixtures.csv) · [Latest pregame picks and missing inputs](upcoming.md)
 
@@ -12,7 +12,7 @@ All 340 completed games have an eligible historical pair and a grade for each ma
 
 | Market | Best observed model | Correct / wrong | Matched Kalshi | Chosen on the preceding NBA season | Additional correct for 70% |
 |---|---|---:|---:|---:|---:|
-| Winner | PyTorch MLP, basketball features with last-10 removed | 234 / 106 (68.82%) | 226/340 (66.47%) | 226/340 | 4 |
+| Winner | Weekly archive-family probability correction, tied with the full version | 235 / 105 (69.12%) | 226/340 (66.47%) | 226/340 | 3 |
 | Spread | NFL team-score tail blended with the NBA market | 196 / 144 (57.65%) | 185/340 (54.41%) | 162/340 | 42 |
 | Total | Rest-only XGBoost and two linear market/basketball models tied | 204 / 136 (60.00%) | 195/340 (57.35%) | 195/340 | 34 |
 
@@ -20,13 +20,13 @@ These leaders were selected with 2026–27 results visible. The model chosen usi
 
 ## Historical prices and listings
 
-Each market has 338 observed native selections at exact T−15. Brooklyn at Chicago and Golden State at New Orleans each used an earlier positive-size Kalshi subscription snapshot, 4 minutes 24 seconds before T−15. The exact-only model scores were 233/338, 195/338 and 202/338, against 225, 184 and 193. Market-wide best payout was proven for 259 spreads and 126 totals. On those cohorts the retrospective leaders scored 155/259 and 74/126, against 148/259 and 72/126. [Dated scorecard and named price gaps](all-season-scorecard.md)
+Each market has 338 observed native selections at exact T−15. Brooklyn at Chicago and Golden State at New Orleans each used an earlier positive-size Kalshi subscription snapshot, 4 minutes 24 seconds before T−15. The exact-only model scores were 234/338, 195/338 and 202/338, against 225, 184 and 193. Market-wide best payout was proven for 259 spreads and 126 totals. On those cohorts the retrospective leaders scored 155/259 and 74/126, against 148/259 and 72/126. [Dated scorecard and named price gaps](all-season-scorecard.md)
 
-The all-status venue census matched 1,558 in-season series events to 360 official games. All 340 finals had a winner, spread and total event. Of the 891 scheduled games, 20 had a winner listing, two had a spread and total listing, and 871 had no listed event in the five series at 10:42 a.m. Pacific. The five historical series supplied 70,500 distinct archived tickers. [Every event and fixture](season-event-census/README.md) · [All 3,693 fixture–market rows](season-event-census/season-game-markets.csv.gz)
+The all-status venue census matched 1,558 in-season series events to 360 official games. All 340 finals had a winner, spread and total event. Of the 891 scheduled games, 20 had a winner listing, two had a spread and total listing, and 871 had no listed event in the five series at 11:34 a.m. Pacific. The five historical series supplied 70,500 distinct archived tickers. [Every event and fixture](season-event-census/README.md) · [All 3,693 fixture–market rows](season-event-census/season-game-markets.csv.gz)
 
-## New model validation
+## Earlier model validation through register 194
 
-The owner repriced 49,082 saved forecasts and verified 11 fields per row. The latest receiving study reviewed the transfer register through entry 194. It added 18 NBA scorecards, 6,120 held decisions, 640 same-game feature ablations and 284 family, feature and calibration summaries. The full FBS adaptation trained on the preceding NBA season scored **229/340 winners, 192/340 spreads and 161/340 totals**. The NCAA weekly election scored 223, 187 and 194. Four source methods still lack their dated NBA inputs. [Results, ablations and transfer dispositions](registered-194/README.md)
+The owner repriced 49,082 saved forecasts and verified 11 fields per row. That receiving study reviewed the transfer register through entry 194. It added 18 NBA scorecards, 6,120 held decisions, 640 same-game feature ablations and 284 family, feature and calibration summaries. The full FBS adaptation trained on the preceding NBA season scored **229/340 winners, 192/340 spreads and 161/340 totals**. The NCAA weekly election scored 223, 187 and 194. Four source methods still lack their dated NBA inputs. [Results, ablations and transfer dispositions](registered-194/README.md)
 
 ## December 8–15 pregame board
 

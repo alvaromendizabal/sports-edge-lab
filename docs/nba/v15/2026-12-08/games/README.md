@@ -1,10 +1,10 @@
 # NBA games and Kalshi contracts · December 8, 2026
 
-## December 8, 11:58 a.m. Pacific
+## Current season results · December 8
 
-**[Open the full-season results](../season-results.md)** · **[Download all 1,231 games with their picks and grades in one CSV](../all-games-and-results.csv)** · [Latest eight-day board](../upcoming.md)
+**Winner leader improved to 235/340 (69.12%)**. Two weekly probability corrections tied, compared with 226/340 for Kalshi. The best spread model scored 196/340 (57.65%) against 185/340. Three total models tied at 204/340 (60.00%) against 195/340. All comparisons are retrospective on the same games and contracts. No model has established predictive superiority.
 
-The new weekly family election and continuous archive studies added 22,440 matched validation decisions. A vote among ten historically nominated families scored 199/340 totals against 195/340 for Kalshi. The new eight-family spread model scored 190/340 against 185/340. The current board has six fresh contract picks from 103 two-sided provider quotes and gives a specific missing input wherever a quote is unavailable. [Weekly results by game and family](../weekly-family-election/README.md)
+**[All 1,231 games, three matched grades per final and the latest available picks](../all-games-and-results.csv)** · [Model names, proof and evidence gaps](../season-results.md) · [Latest eight-day board, issued at 11:58 a.m. Pacific](../upcoming.md)
 
 All **1,231** official 2026–27 fixture IDs appear below. Open a month and click a final score for that game’s three contracts, the model pick, the historically nominated pick, Kalshi’s side and the settlement. All **340 finals have three graded selections**. The other 891 fixtures are scheduled, including one NBA Cup slot with both participants unassigned. Playoff matchups will enter the official ledger as announced. [One row per fixture, with all three markets](all-fixtures.csv) · [December 8–15 pregame board](../upcoming.md)
 
@@ -22,11 +22,11 @@ All **1,231** official 2026–27 fixture IDs appear below. Open a month and clic
 
 | Market | Best observed correct / wrong | 95% Wilson interval | Prior-season policy | Matched Kalshi | Needed for 70% |
 |---|---:|---:|---:|---:|---:|
-| Winner | 234 / 106 (68.82%) | 63.71–73.51% | 226/340 | 226/340 (66.47%) | 4 |
+| Winner | 235 / 105 (69.12%) | 64.02–73.79% | 226/340 | 226/340 (66.47%) | 3 |
 | Spread | 196 / 144 (57.65%) | 52.34–62.79% | 162/340 | 185/340 (54.41%) | 42 |
 | Total | 204 / 136 (60.00%) | 54.71–65.07% | 195/340 | 195/340 (57.35%) | 34 |
 
-The 340-game rankings use 338 exact-cutoff observed contracts and two earlier pairs per market. Brooklyn–Chicago and Golden State–New Orleans used a snapshot 4 minutes 24 seconds before T−15, updated 4 minutes 33 seconds before T−15. The winner leader was a PyTorch MLP with last-10 inputs removed. The spread leader used the NFL team-tail NBA adaptation. XGBoost with rest-only inputs and two linear market/basketball models tied on totals. A winner policy chosen across two prior seasons scored 227/340. The retrospective ranking establishes no predictive champion. [Full models and paired uncertainty](../closest-matched/README.md) · [Subscription-only head-to-heads](../subscription-positive/README.md)
+The 340-game rankings use 338 exact-cutoff observed contracts and two earlier pairs per market. Brooklyn–Chicago and Golden State–New Orleans used a snapshot 4 minutes 24 seconds before T−15, updated 4 minutes 33 seconds before T−15. Two weekly probability corrections tied on winners. The family-only version supplies the displayed game-level picks. The spread leader used the NFL team-tail NBA adaptation. XGBoost with rest-only inputs and two linear market/basketball models tied on totals. A winner policy chosen across two prior seasons scored 227/340. The retrospective ranking establishes no predictive champion. [Full models and paired uncertainty](../closest-matched/README.md) · [Subscription-only head-to-heads](../subscription-positive/README.md)
 
 ## What the retained books cover
 

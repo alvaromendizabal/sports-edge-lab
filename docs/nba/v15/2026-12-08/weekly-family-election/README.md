@@ -1,5 +1,7 @@
 # Weekly NBA archive validation
 
+**Updated overall result.** A later weekly probability study scored 235/340 winners against 226/340 for Kalshi. This report preserves the results of its original comparisons. [Current season leaders and all games](../season-results.md)
+
 A vote among ten historical model families scored **199/340 totals (58.53%)** against **195/340 for Kalshi (57.35%)**. Re-electing a single family each week scored **197/340 totals**, **225/340 winners** and **175/340 spreads**. Both new policies trailed Kalshi on winners and spreads. Neither displaced a season-observed leader.
 
 We froze one member per market and family on 2025–26, including its features, forecast horizon and calibration. Each Monday at midnight Pacific, the election used only earlier identical-contract grades with a witnessed settlement. The minimum was 32. Earlier weeks used the previous season’s champion. Ties used the fixed prior-season rank. A tied family vote or unavailable member opinion used the matched Kalshi side. The test was registered after the original 2026–27 leader scores were visible. It adds zero originally issued picks. [Registered protocol](../research/weekly-family-election-protocol.md)
