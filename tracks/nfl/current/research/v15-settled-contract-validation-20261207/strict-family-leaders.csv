@@ -1,0 +1,39 @@
+season,market,population,comparison,classification,correct,graded,matched_kalshi_correct,accuracy,additional_correct_for_70,independent_forward_graded,proven_best_policy,source
+2026,winner,observed,Additional direct votes and weekly offset,best member within registered family,131,191,129,0.6858638743455497,3,0,False,asof-policy-leaders.csv
+2026,winner,observed,NBA and FBS archive representatives,best member within registered family,131,191,129,0.6858638743455497,3,0,False,asof-policy-leaders.csv
+2026,winner,observed,Original-direction fixed settings,best member within registered family,133,191,129,0.6963350785340314,1,0,False,asof-policy-leaders.csv
+2026,winner,observed,Weekly ablations,best member within registered family,130,191,129,0.680628272251309,4,0,False,asof-policy-leaders.csv
+2026,winner,observed,Registered owner scorecard,best member within registered family,132,191,129,0.6910994764397905,2,0,False,asof-policy-leaders.csv
+2026,spread,observed,Additional direct votes and weekly offset,best member within registered family,94,192,99,0.4895833333333333,41,0,False,asof-policy-leaders.csv
+2026,spread,observed,NBA and FBS archive representatives,best member within registered family,97,192,99,0.5052083333333334,38,0,False,asof-policy-leaders.csv
+2026,spread,observed,Original-direction fixed settings,best member within registered family,106,192,99,0.5520833333333334,29,0,False,asof-policy-leaders.csv
+2026,spread,observed,Weekly ablations,best member within registered family,99,192,99,0.515625,36,0,False,asof-policy-leaders.csv
+2026,spread,observed,Registered owner scorecard,best member within registered family,106,192,99,0.5520833333333334,29,0,False,asof-policy-leaders.csv
+2026,spread,exact native certified,Additional direct votes and weekly offset,best member within registered family,89,178,91,0.5,36,0,False,asof-policy-leaders.csv
+2026,spread,exact native certified,NBA and FBS archive representatives,best member within registered family,92,178,91,0.5168539325842697,33,0,False,asof-policy-leaders.csv
+2026,spread,exact native certified,Original-direction fixed settings,best member within registered family,100,178,91,0.5617977528089888,25,0,False,asof-policy-leaders.csv
+2026,spread,exact native certified,Weekly ablations,best member within registered family,91,178,91,0.5112359550561798,34,0,False,asof-policy-leaders.csv
+2026,spread,exact native certified,Registered owner scorecard,best member within registered family,97,178,91,0.5449438202247191,28,0,False,asof-policy-leaders.csv
+2026,total,observed,Additional direct votes and weekly offset,best member within registered family,109,192,101,0.5677083333333334,26,0,False,asof-policy-leaders.csv
+2026,total,observed,NBA and FBS archive representatives,best member within registered family,102,192,101,0.53125,33,0,False,asof-policy-leaders.csv
+2026,total,observed,Original-direction fixed settings,best member within registered family,107,192,101,0.5572916666666666,28,0,False,asof-policy-leaders.csv
+2026,total,observed,Inverted negative controls,inverted negative control,122,192,101,0.6354166666666666,13,0,False,asof-policy-leaders.csv
+2026,total,observed,Weekly ablations,best member within registered family,106,192,101,0.5520833333333334,29,0,False,asof-policy-leaders.csv
+2026,total,observed,Registered owner scorecard,best member within registered family,107,192,101,0.5572916666666666,28,0,False,asof-policy-leaders.csv
+2026,total,exact native certified,Additional direct votes and weekly offset,best member within registered family,97,175,89,0.5542857142857143,26,0,False,asof-policy-leaders.csv
+2026,total,exact native certified,NBA and FBS archive representatives,best member within registered family,89,175,89,0.5085714285714286,34,0,False,asof-policy-leaders.csv
+2026,total,exact native certified,Original-direction fixed settings,best member within registered family,95,175,89,0.5428571428571428,28,0,False,asof-policy-leaders.csv
+2026,total,exact native certified,Inverted negative controls,inverted negative control,110,175,89,0.6285714285714286,13,0,False,asof-policy-leaders.csv
+2026,total,exact native certified,Weekly ablations,best member within registered family,93,175,89,0.5314285714285715,30,0,False,asof-policy-leaders.csv
+2026,total,exact native certified,Registered owner scorecard,best member within registered family,96,175,89,0.5485714285714286,27,0,False,asof-policy-leaders.csv
+2026,winner,observed,Frozen registered NFL weekly incumbent,held-week registered incumbent,125,191,129,0.6544502617801047,9,0,False,2026 historical validation
+2026,spread,observed,Frozen registered NFL weekly incumbent,held-week registered incumbent,94,192,99,0.4895833333333333,41,0,False,2026 historical validation
+2026,spread,exact native certified,Frozen registered NFL weekly incumbent,held-week registered incumbent,86,178,91,0.48314606741573035,39,0,False,2026 historical validation
+2026,total,observed,Frozen registered NFL weekly incumbent,held-week registered incumbent,105,192,101,0.546875,30,0,False,2026 historical validation
+2026,total,exact native certified,Frozen registered NFL weekly incumbent,held-week registered incumbent,92,175,89,0.5257142857142857,31,0,False,2026 historical validation
+2026,total,observed,"Separate-team totals, 5 pseudo-games",registered primary,91,192,101,0.4739583333333333,44,0,False,separate-team totals scorecards
+2026,total,observed,"Separate-team totals, 2 pseudo-games",registered sensitivity,91,192,101,0.4739583333333333,44,0,False,separate-team totals scorecards
+2026,total,observed,"Separate-team totals, 10 pseudo-games",registered sensitivity,90,192,101,0.46875,45,0,False,separate-team totals scorecards
+2026,total,exact native certified,"Separate-team totals, 5 pseudo-games",registered primary,82,175,89,0.4685714285714286,41,0,False,separate-team totals scorecards
+2026,total,exact native certified,"Separate-team totals, 2 pseudo-games",registered sensitivity,83,175,89,0.4742857142857143,40,0,False,separate-team totals scorecards
+2026,total,exact native certified,"Separate-team totals, 10 pseudo-games",registered sensitivity,83,175,89,0.4742857142857143,40,0,False,separate-team totals scorecards
