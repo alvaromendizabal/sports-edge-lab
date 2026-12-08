@@ -82,9 +82,9 @@ The recovered-price study reconstructed 13 men’s decisions by applying earlier
 
 ## Shared owner release
 
-The December 8 successor passed seven of seven SageMaker cases, returned both division owners on the production-checkpoint replay, and passed 34 packaged tests. Its 273 verified payload members include the full-season calendar and registered challengers through entry 187. At 9:56:56 AM Pacific, the guarded launcher, empty-directory verification and both release pointers passed readback. The owner launched this release. Both divisions completed their user-launched 10:00 a.m. Pacific production run. [Men’s signed production return](../owner-runs/ncaam/20261208T180059242682Z/publication.json) · [Women’s signed production return](../owner-runs/ncaaw/20261208T180024139294Z/publication.json) [Release SHA-256, seven cases, eight logged stages and exact task counts](2026-12-08/shared-owner-release-187.md)
+The shared all-games release passed seven of seven SageMaker cases, with 12 division returns, 39 packaged tests and 296 verified payload members. Its fresh production-checkpoint replay completed 2,152/2,152 men’s tasks and 859/859 women’s tasks. The authenticated release, guarded launcher and saved scorecard all passed readback at 10:25:59 AM Pacific. The owner launches this successor's production run. [Release SHA-256, case-by-case results, eight logged stages and readiness proof](2026-12-08/shared-owner-release-190.md)
 
-The previous qualified build completed its user-launched production run at 9:30 a.m. Pacific. The returns recorded 2,152/2,152 provider tasks for men and 858/858 for women. [Men’s signed manifest](../owner-runs/ncaam/20261208T173042102030Z/publication.json) · [Women’s signed manifest](../owner-runs/ncaaw/20261208T173009983796Z/publication.json) · [Previous release record](2026-12-08/shared-owner-release-0925.md)
+The preceding qualified release completed the owner-launched production run at 10:00 a.m. Pacific. Both divisions returned independently with no failed or remaining provider tasks. [Men’s signed manifest](../owner-runs/ncaam/20261208T180059242682Z/publication.json) · [Women’s signed manifest](../owner-runs/ncaaw/20261208T180024139294Z/publication.json) · [Prior release record](2026-12-08/shared-owner-release-187.md)
 
 ## What the archive established
 
