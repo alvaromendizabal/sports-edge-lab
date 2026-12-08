@@ -61,3 +61,9 @@ For spreads and totals, contract selection maximizes the smaller of the YES and 
 [Men’s recovered input clocks](ncaam-legacy-input-clocks.csv.gz) · [Men’s clock audit](ncaam-legacy-input-clock-audit.json) · [Women’s recovered input clocks](ncaaw-legacy-input-clocks.csv.gz) · [Women’s clock audit](ncaaw-legacy-input-clock-audit.json)
 
 [Prior scorecards and timed picks](https://github.com/alvaromendizabal/sports-edge-lab/tree/fb2a5d4cfb8ac4c8771c9568f6effb2a4d19ac3e/docs/ncaa/v15/current/2026-12-08/cutoff-review) · [Accepted quote and schedule evidence](historical-subscriber-audit.json) · [December 8 schedule changes](current-day-status-changes.csv) · [Eight dated school tips and one timing conflict](school-schedule-clocks.csv)
+
+## Shared owner release
+
+Both divisions passed seven isolated startup, recovery and checkpoint-replay cases. The final comparison reproduced the published ranking for every available division, cutoff, market and configuration. The terminal and the post-run dashboard read the verified results.
+
+[Verified executable, launcher hashes and a live progress sample](owner-release.json) · [Signed checkpoints, before-and-after grade counts and input-clock evidence](checkpoint-replay.json)

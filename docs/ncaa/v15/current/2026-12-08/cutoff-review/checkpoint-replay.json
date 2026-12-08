@@ -1,556 +1,452 @@
 {
-  "published_scorecard_commit": "fb2a5d4cfb8ac4c8771c9568f6effb2a4d19ac3e",
+  "scorecard_edition": "December 8 at 3:16 p.m. Pacific",
+  "public_results_commit": "f1bdadd9b0e15006d6d4ffc386e936c088b89bd0",
+  "earlier_scorecard_commit": "fb2a5d4cfb8ac4c8771c9568f6effb2a4d19ac3e",
+  "observed_data": "Saved price receipts, eligible pregame forecasts and original issue clocks. Selection uses current-season outcomes retrospectively.",
+  "control": "Shorter executable payout on the same chosen contract and fixture.",
+  "weekly": {
+    "as_of": "2026-12-08T23:16:44.661900+00:00",
+    "capture_sha256": "269dad40aa913843e95f09ae32a1600338be18146cb959fea849f0f6d4886f39",
+    "received_through": "2026-12-08T23:11:49.734592+00:00",
+    "requests": 78,
+    "events": 74,
+    "credits": 298,
+    "divisions": {
+      "ncaam": {
+        "fixtures": 344,
+        "slots": 1032,
+        "counts": {
+          "winner": {
+            "earlier reviewed issue": 1,
+            "issued": 83,
+            "missing": 260
+          },
+          "spread": {
+            "missing": 300,
+            "issued": 44
+          },
+          "total": {
+            "earlier reviewed issue": 1,
+            "issued": 45,
+            "missing": 298
+          }
+        },
+        "new_issues": 171,
+        "unchanged_current_issue_clocks": 1,
+        "prior_issue_carried_for_missing_rank_one": 19,
+        "price_origins": {
+          "Current subscriber capture": 151,
+          "Retained earlier quote": 21,
+          "Preserved pregame issue": 2
+        }
+      },
+      "ncaaw": {
+        "fixtures": 294,
+        "slots": 882,
+        "counts": {
+          "winner": {
+            "missing": 226,
+            "earlier issue": 3,
+            "earlier reviewed issue": 4,
+            "issued": 61
+          },
+          "spread": {
+            "missing": 290,
+            "earlier issue": 3,
+            "earlier reviewed issue": 1
+          },
+          "total": {
+            "missing": 287,
+            "earlier issue": 3,
+            "earlier reviewed issue": 1,
+            "issued": 3
+          }
+        },
+        "new_issues": 14,
+        "unchanged_current_issue_clocks": 50,
+        "prior_issue_carried_for_missing_rank_one": 0,
+        "price_origins": {
+          "Current subscriber capture": 3,
+          "Retained earlier quote": 61,
+          "Preserved pregame issue": 15
+        }
+      }
+    }
+  },
   "divisions": {
     "ncaam": {
-      "latest_owner_return": "20261208T222658221128Z",
-      "latest_owner_return_sha256": "8a5febbaf90ccc29b3c7e96633a3201b598c9f0ae30f1a305a2fedb86cc524a0",
-      "previous_owner_return": "20261208T212251237860Z",
-      "previous_owner_return_sha256": "5bc4b710d8f207c966d6be2814cf7f38c0f0dcb3479e5c757f94805a928289bf",
-      "activated_from": "newest production checkpoint replay",
-      "latest_signed_publication": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/ncaa/v15/owner-runs/ncaam/20261208T222658221128Z/publication.json",
-      "earlier_issued_markets_examined": 192,
+      "restored_run": "20261208T222658221128Z",
+      "restored_archive_sha256": "8a5febbaf90ccc29b3c7e96633a3201b598c9f0ae30f1a305a2fedb86cc524a0",
       "prior_issued_markets_omitted": [],
-      "prior_quotes_newer_than_published": [],
-      "same_contract_quote_time_price_conflicts": [],
-      "changes_in_owner_season_ledger": []
+      "total_fixture_market_cutoff_rows": 30210,
+      "graded_rows_with_source_checked_before_cutoff": 13524,
+      "missing_rows_with_reason": 16686,
+      "supplemental_clock_records_joined": 1578,
+      "ranked_configurations": 65,
+      "policy_and_clock_file_sha256": {
+        "cutoff-top-five.csv": "62f0b0c9a6047a85d304496a1c2927a15b6157de36c9e592738a307620d356c6",
+        "cutoff-top-five-configurations.csv": "cbcee4795d623292caaea1abbcd7e738c9f2d9b98cbdf3bc217599fcd53927b1",
+        "legacy-input-clocks.csv.gz": "9b9836916584383de163ca01941a20e9452958650c378f334a6b9ef69132b900",
+        "legacy-input-clock-audit.json": "a2cfeb2bc5bfcfe22bfa89aa11e6db0740c6cb5a917a7ddfdcea2a33c6e96061",
+        "cutoff-deployment-checks.json": "e17492b54f37b67be3b97ca6ea505f94ef028dd872bc97791441dd9d20ef95f2"
+      },
+      "panels": [
+        {
+          "cutoff": "T5D",
+          "market": "winner",
+          "correct": 2,
+          "graded": 4,
+          "kalshi_correct": 2,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 2,
+          "previous_graded": 4
+        },
+        {
+          "cutoff": "T5D",
+          "market": "spread",
+          "correct": null,
+          "graded": 0,
+          "kalshi_correct": null,
+          "certified_correct": null,
+          "certified_graded": 0,
+          "previous_correct": null,
+          "previous_graded": 0
+        },
+        {
+          "cutoff": "T5D",
+          "market": "total",
+          "correct": null,
+          "graded": 0,
+          "kalshi_correct": null,
+          "certified_correct": null,
+          "certified_graded": 0,
+          "previous_correct": null,
+          "previous_graded": 0
+        },
+        {
+          "cutoff": "T1D",
+          "market": "winner",
+          "correct": 646,
+          "graded": 871,
+          "kalshi_correct": 644,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 618,
+          "previous_graded": 830
+        },
+        {
+          "cutoff": "T1D",
+          "market": "spread",
+          "correct": 211,
+          "graded": 385,
+          "kalshi_correct": 208,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 203,
+          "previous_graded": 368
+        },
+        {
+          "cutoff": "T1D",
+          "market": "total",
+          "correct": 239,
+          "graded": 473,
+          "kalshi_correct": 230,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 228,
+          "previous_graded": 452
+        },
+        {
+          "cutoff": "T1H",
+          "market": "winner",
+          "correct": 1047,
+          "graded": 1429,
+          "kalshi_correct": 1040,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 1003,
+          "previous_graded": 1367
+        },
+        {
+          "cutoff": "T1H",
+          "market": "spread",
+          "correct": 696,
+          "graded": 1286,
+          "kalshi_correct": 685,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 674,
+          "previous_graded": 1234
+        },
+        {
+          "cutoff": "T1H",
+          "market": "total",
+          "correct": 823,
+          "graded": 1537,
+          "kalshi_correct": 816,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 790,
+          "previous_graded": 1469
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "winner",
+          "correct": 1054,
+          "graded": 1443,
+          "kalshi_correct": 1046,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 1050,
+          "previous_graded": 1436
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "spread",
+          "correct": 723,
+          "graded": 1312,
+          "kalshi_correct": 709,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 722,
+          "previous_graded": 1305
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "total",
+          "correct": 836,
+          "graded": 1571,
+          "kalshi_correct": 817,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 832,
+          "previous_graded": 1564
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "winner",
+          "correct": 592,
+          "graded": 818,
+          "kalshi_correct": 586,
+          "certified_correct": 592,
+          "certified_graded": 818,
+          "previous_correct": 592,
+          "previous_graded": 818
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "spread",
+          "correct": 693,
+          "graded": 1189,
+          "kalshi_correct": 671,
+          "certified_correct": 112,
+          "certified_graded": 198,
+          "previous_correct": 693,
+          "previous_graded": 1189
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "total",
+          "correct": 688,
+          "graded": 1206,
+          "kalshi_correct": 680,
+          "certified_correct": 100,
+          "certified_graded": 189,
+          "previous_correct": 688,
+          "previous_graded": 1206
+        }
+      ]
     },
     "ncaaw": {
-      "latest_owner_return": "20261208T222613716562Z",
-      "latest_owner_return_sha256": "f5e1bfbda40cf22c2842730969c1d0ac67bc089c83f4d8321b521eaaa1021894",
-      "previous_owner_return": "20261208T212157878713Z",
-      "previous_owner_return_sha256": "32ada71aff50584ef702a4b991885bf5f99fdb7e8081fb1b041e61e51c3797d3",
-      "activated_from": "newest production checkpoint replay",
-      "latest_signed_publication": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/ncaa/v15/owner-runs/ncaaw/20261208T222613716562Z/publication.json",
-      "earlier_issued_markets_examined": 69,
+      "restored_run": "20261208T222613716562Z",
+      "restored_archive_sha256": "f5e1bfbda40cf22c2842730969c1d0ac67bc089c83f4d8321b521eaaa1021894",
       "prior_issued_markets_omitted": [],
-      "prior_quotes_newer_than_published": [],
-      "same_contract_quote_time_price_conflicts": [],
-      "changes_in_owner_season_ledger": [
+      "total_fixture_market_cutoff_rows": 29520,
+      "graded_rows_with_source_checked_before_cutoff": 2420,
+      "missing_rows_with_reason": 27100,
+      "supplemental_clock_records_joined": 372,
+      "ranked_configurations": 50,
+      "policy_and_clock_file_sha256": {
+        "cutoff-top-five.csv": "cf86bdd88148870ecd5dfe476a5bb0bbc34724d69b20e80c746b7085d064e9ee",
+        "cutoff-top-five-configurations.csv": "45292928250a4ef62241f4d430fbf6c0a41477a0c19ccc786578f00c301685a5",
+        "legacy-input-clocks.csv.gz": "449d5f533897bb83fd4d73945251ae1fadbe7d2b228ae08e09e960fdf34f0898",
+        "legacy-input-clock-audit.json": "54cd0ffa0df7b4f7ee771ead9297ae5347c6b9444633d8cbb0c9a9fa8eb40ddb",
+        "cutoff-deployment-checks.json": "1e5f637e613d81e6c3cdf2985e8d3704b3e6680b050c6e6e2ddd3707cffaed8b"
+      },
+      "panels": [
         {
-          "league": "ncaaw",
-          "game_id": "ncaaw:ncaa:contest:6648188",
-          "market": "spread",
-          "change": "new final",
-          "previous_status": "",
-          "current_status": "missing",
-          "previous_contract": "",
-          "current_contract": "",
-          "previous_snapshot": "",
-          "current_snapshot": "",
-          "previous_pick": "",
-          "current_pick": "",
-          "previous_control": "",
-          "current_control": ""
-        },
-        {
-          "league": "ncaaw",
-          "game_id": "ncaaw:ncaa:contest:6648188",
-          "market": "total",
-          "change": "new final",
-          "previous_status": "",
-          "current_status": "missing",
-          "previous_contract": "",
-          "current_contract": "",
-          "previous_snapshot": "",
-          "current_snapshot": "",
-          "previous_pick": "",
-          "current_pick": "",
-          "previous_control": "",
-          "current_control": ""
-        },
-        {
-          "league": "ncaaw",
-          "game_id": "ncaaw:ncaa:contest:6648188",
+          "cutoff": "T5D",
           "market": "winner",
-          "change": "new final",
-          "previous_status": "",
-          "current_status": "missing",
-          "previous_contract": "",
-          "current_contract": "",
-          "previous_snapshot": "",
-          "current_snapshot": "",
-          "previous_pick": "",
-          "current_pick": "",
-          "previous_control": "",
-          "current_control": ""
+          "correct": null,
+          "graded": 0,
+          "kalshi_correct": null,
+          "certified_correct": null,
+          "certified_graded": 0,
+          "previous_correct": null,
+          "previous_graded": 0
+        },
+        {
+          "cutoff": "T5D",
+          "market": "spread",
+          "correct": null,
+          "graded": 0,
+          "kalshi_correct": null,
+          "certified_correct": null,
+          "certified_graded": 0,
+          "previous_correct": null,
+          "previous_graded": 0
+        },
+        {
+          "cutoff": "T5D",
+          "market": "total",
+          "correct": null,
+          "graded": 0,
+          "kalshi_correct": null,
+          "certified_correct": null,
+          "certified_graded": 0,
+          "previous_correct": null,
+          "previous_graded": 0
+        },
+        {
+          "cutoff": "T1D",
+          "market": "winner",
+          "correct": 1,
+          "graded": 1,
+          "kalshi_correct": 1,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 1,
+          "previous_graded": 1
+        },
+        {
+          "cutoff": "T1D",
+          "market": "spread",
+          "correct": null,
+          "graded": 0,
+          "kalshi_correct": null,
+          "certified_correct": null,
+          "certified_graded": 0,
+          "previous_correct": null,
+          "previous_graded": 0
+        },
+        {
+          "cutoff": "T1D",
+          "market": "total",
+          "correct": null,
+          "graded": 0,
+          "kalshi_correct": null,
+          "certified_correct": null,
+          "certified_graded": 0,
+          "previous_correct": null,
+          "previous_graded": 0
+        },
+        {
+          "cutoff": "T1H",
+          "market": "winner",
+          "correct": 186,
+          "graded": 219,
+          "kalshi_correct": 185,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 173,
+          "previous_graded": 204
+        },
+        {
+          "cutoff": "T1H",
+          "market": "spread",
+          "correct": 113,
+          "graded": 193,
+          "kalshi_correct": 111,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 107,
+          "previous_graded": 185
+        },
+        {
+          "cutoff": "T1H",
+          "market": "total",
+          "correct": 172,
+          "graded": 306,
+          "kalshi_correct": 165,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 161,
+          "previous_graded": 285
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "winner",
+          "correct": 188,
+          "graded": 224,
+          "kalshi_correct": 186,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 188,
+          "previous_graded": 224
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "spread",
+          "correct": 115,
+          "graded": 196,
+          "kalshi_correct": 112,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 115,
+          "previous_graded": 196
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "total",
+          "correct": 186,
+          "graded": 334,
+          "kalshi_correct": 180,
+          "certified_correct": 0,
+          "certified_graded": 0,
+          "previous_correct": 186,
+          "previous_graded": 334
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "winner",
+          "correct": 160,
+          "graded": 196,
+          "kalshi_correct": 156,
+          "certified_correct": 160,
+          "certified_graded": 196,
+          "previous_correct": 160,
+          "previous_graded": 196
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "spread",
+          "correct": 251,
+          "graded": 374,
+          "kalshi_correct": 248,
+          "certified_correct": 58,
+          "certified_graded": 102,
+          "previous_correct": 251,
+          "previous_graded": 374
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "total",
+          "correct": 259,
+          "graded": 377,
+          "kalshi_correct": 254,
+          "certified_correct": 43,
+          "certified_graded": 71,
+          "previous_correct": 259,
+          "previous_graded": 377
         }
       ]
     }
   },
-  "graded_replay": {
-    "identical_rank_results": 107,
-    "identical_configuration_results": 115,
-    "identical_weekly_market_records": 1914,
-    "updated_paired_price_rows": 16,
-    "updated_missing_reason_rows": 6,
-    "market_or_pick_changes": 0,
-    "official_result_changes_vs_published_edition": 0,
-    "ranking_hashes": {
-      "ncaam": {
-        "cutoff-top-five.csv": {
-          "published_sha256": "6ed43480769deb741e69ad1d9509507943205c59bb49ad75f1e4361c043805a1",
-          "new_sha256": "6ed43480769deb741e69ad1d9509507943205c59bb49ad75f1e4361c043805a1",
-          "byte_identical": true
-        },
-        "cutoff-top-five-configurations.csv": {
-          "published_sha256": "e5c0c7e64e623893cfee436181b1c3f58e739b727b8ae0058c9b7fa42ff132f7",
-          "new_sha256": "e5c0c7e64e623893cfee436181b1c3f58e739b727b8ae0058c9b7fa42ff132f7",
-          "byte_identical": true
-        },
-        "cutoff-fixtures.csv.gz": {
-          "published_sha256": "c27ed87d89c9c019bdbca755d7b52ef90e00f40fbe84f8c08807000eff99227c",
-          "new_sha256": "fe17927c77073ad01e089294f7a8cd796c94d33dd944dc77effa05f100f8577a",
-          "byte_identical": false,
-          "different_fields": {
-            "yes_team": 12,
-            "no_gross": 12,
-            "yes_gross": 12
-          }
-        }
-      },
-      "ncaaw": {
-        "cutoff-top-five.csv": {
-          "published_sha256": "8dcaf8c54e3adc777c15b699501c38158e59e9095f37fd52605dfa342c74ea40",
-          "new_sha256": "8dcaf8c54e3adc777c15b699501c38158e59e9095f37fd52605dfa342c74ea40",
-          "byte_identical": true
-        },
-        "cutoff-top-five-configurations.csv": {
-          "published_sha256": "3f87a02c4c794844afa5d0ee7d1d964f7e9fbac48b1f17a633d6e5fa1611cd6a",
-          "new_sha256": "3f87a02c4c794844afa5d0ee7d1d964f7e9fbac48b1f17a633d6e5fa1611cd6a",
-          "byte_identical": true
-        },
-        "cutoff-fixtures.csv.gz": {
-          "published_sha256": "0d2b86691280250b4ac805670a262aa5c5db50fe4b11c38d898d96a6f0635e89",
-          "new_sha256": "f605fab7db646358ca61ca8f49ee24d55e8a4df35c57a6fed0dfe8571cf6013d",
-          "byte_identical": false,
-          "different_fields": {
-            "yes_team": 4,
-            "no_gross": 4,
-            "yes_gross": 4,
-            "missing_input": 6
-          }
-        }
-      }
-    },
-    "fixture_field_updates": {
-      "ncaam": [
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6649649",
-            "spread"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "51/25"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "48/25"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Army West Point"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6649649",
-            "total"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "49/25"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "2"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Over"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6649649",
-            "winner"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "52/25"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "189/100"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "New Haven"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6650452",
-            "spread"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "217/100"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "91/50"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Florida"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6650452",
-            "total"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "49/25"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "2"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Over"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6650452",
-            "winner"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "109/100"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "1111/100"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Florida"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6652684",
-            "spread"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "48/25"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "51/25"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Indiana"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6652684",
-            "total"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "51/25"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "48/25"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Over"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6652684",
-            "winner"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "52/25"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "189/100"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Arkansas"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6653422",
-            "spread"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "91/50"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "217/100"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Arkansas St."
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6653422",
-            "total"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "91/50"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "217/100"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Over"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaam:ncaa:contest:6653422",
-            "winner"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "139/50"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "77/50"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Long Beach St."
-            }
-          }
-        }
-      ],
-      "ncaaw": [
-        {
-          "identity": [
-            "EXACT15",
-            "ncaaw:ncaa:contest:6648188",
-            "spread"
-          ],
-          "changes": {
-            "missing_input": {
-              "old": "Exact native quote at T\u221215 unavailable.",
-              "new": "certified native event/menu mapping unavailable | observed native event/menu mapping unavailable | provider_observed provider event or exact two-team identity unverified"
-            }
-          }
-        },
-        {
-          "identity": [
-            "EXACT15",
-            "ncaaw:ncaa:contest:6648188",
-            "total"
-          ],
-          "changes": {
-            "missing_input": {
-              "old": "Exact native quote at T\u221215 unavailable.",
-              "new": "certified native event/menu mapping unavailable | observed native event/menu mapping unavailable | provider_observed provider event or exact two-team identity unverified"
-            }
-          }
-        },
-        {
-          "identity": [
-            "EXACT15",
-            "ncaaw:ncaa:contest:6648188",
-            "winner"
-          ],
-          "changes": {
-            "missing_input": {
-              "old": "Exact native quote at T\u221215 unavailable.",
-              "new": "verified native and official settlement not jointly verified | provider_observed provider event or exact two-team identity unverified"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaaw:ncaa:contest:6647740",
-            "spread"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "37/20"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "213/100"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Stanford"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaaw:ncaa:contest:6647740",
-            "total"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "48/25"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "189/100"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Over"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaaw:ncaa:contest:6647740",
-            "winner"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "147/50"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "147/100"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Arizona"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaaw:ncaa:contest:6648188",
-            "spread"
-          ],
-          "changes": {
-            "missing_input": {
-              "old": "No separately witnessed snapshot in the preceding five minutes in the sealed comparison.",
-              "new": "certified native event/menu mapping unavailable | observed native event/menu mapping unavailable | provider_observed provider event or exact two-team identity unverified"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaaw:ncaa:contest:6648188",
-            "total"
-          ],
-          "changes": {
-            "missing_input": {
-              "old": "No separately witnessed snapshot in the preceding five minutes in the sealed comparison.",
-              "new": "certified native event/menu mapping unavailable | observed native event/menu mapping unavailable | provider_observed provider event or exact two-team identity unverified"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaaw:ncaa:contest:6648188",
-            "winner"
-          ],
-          "changes": {
-            "missing_input": {
-              "old": "No separately witnessed snapshot in the preceding five minutes in the sealed comparison.",
-              "new": "verified native and official settlement not jointly verified | provider_observed provider event or exact two-team identity unverified"
-            }
-          }
-        },
-        {
-          "identity": [
-            "NEAR15",
-            "ncaaw:ncaa:contest:6650972",
-            "total"
-          ],
-          "changes": {
-            "yes_gross": {
-              "old": "",
-              "new": "49/25"
-            },
-            "no_gross": {
-              "old": "",
-              "new": "2"
-            },
-            "yes_team": {
-              "old": "",
-              "new": "Over"
-            }
-          }
-        }
-      ]
-    }
+  "school_schedule_evidence": {
+    "official_school_schedule_notices_used": 8,
+    "men_games_joined_to_provider": 7,
+    "source_role": "As originally scheduled by the school before the applicable horizon.",
+    "uncontested_tip_unavailable_for_men_finals": 1
   }
 }

@@ -1,16 +1,31 @@
 {
-  "project": "NCAA Division I men’s and women’s basketball",
+  "project": "Division I NCAA men’s and women’s basketball",
   "season": "2026–27",
-  "release_sha256": "9c9eb589ec140740c76c4ccb27c8b565fbe76795a67dba2e3848d9a8edd3d62c",
-  "executable_bytes": 34091710,
+  "ready": true,
+  "release_sha256": "5b5c7e1384874e28fe8f07d16beadfd629c9fdf98ee5ed5d4adab8df755680bc",
+  "executable": "ncaa_v15_owner.pyz",
+  "bytes": 34747611,
   "launcher": "RUN_NCAA.sh",
-  "launcher_sha256": "0adb5fdbcaa55f6abefe200228155080eddadd256cf7acfca834dfa40a7395ff",
-  "qualification_time_utc": "2026-12-08T23:07:44.799152+00:00",
-  "cloud_readback_time_utc": "2026-12-08T23:09:23.393914+00:00",
-  "executable_and_launcher_checked_in_space_and_s3": true,
-  "qualification_manifest_sha256": "463c01694ef196629a6fe472697b98a9a92223bb4163cd8fb2d147aef2b05f9c",
-  "current_prepared_release_sha256": "9c9eb589ec140740c76c4ccb27c8b565fbe76795a67dba2e3848d9a8edd3d62c",
-  "operator_main_run_launched_by_this_preparation": false,
+  "launcher_sha256": "824938e62aaa42fca3f9b69428fac5cbd6333a42327c9f7c4622e4d6a2e6e1b3",
+  "qualified_at_utc": "2026-12-08T23:31:09.193907+00:00",
+  "cloud_readback_utc": "2026-12-08T23:31:36.076746+00:00",
+  "executable_and_launcher_verified_in_space_and_s3": true,
+  "both_production_checkpoint_ids_verified": {
+    "ncaam": {
+      "run": "20261208T222658221128Z",
+      "same_as_before_production": true,
+      "sha256": "83fb0de6fbd6527c8f58611258eed36be12cc3c9f60ac3a764ed2226cc568ac9"
+    },
+    "ncaaw": {
+      "run": "20261208T222613716562Z",
+      "same_as_before_production": true,
+      "sha256": "21ae9b3c05f701a5352b6f8070115887907ce00878808fc2db0d636d3faa7f95"
+    }
+  },
+  "user_main_run_launched": false,
+  "scheduler_created": false,
+  "active_qualification_processes": 0,
+  "signed_manifest_sha256": "32a063eb05713f20c962c90fa51c3679a04cbb5798bbf4008a235a6585528892",
   "qualification_cases": [
     "combined start",
     "combined warm",
@@ -20,37 +35,45 @@
     "women",
     "combined production checkpoint replay"
   ],
-  "live_terminal": {
-    "first_line_seconds": 0.705,
-    "qualification_elapsed_seconds": 770.527,
-    "stage_lines_received_while_running": 402,
-    "examples": [
-      {
-        "elapsed_s": 17.5,
-        "line": "22:55:11 UTC  NCAAW  2/8 Restore verified returns and source caches  ›  2/2 read recovered completed tasks"
+  "qualification_comparisons": {
+    "ncaam": {
+      "comparison": {
+        "cutoff-top-five-configurations.csv": 65,
+        "cutoff-top-five.csv": 61
       },
-      {
-        "elapsed_s": 17.504,
-        "line": "22:55:11 UTC  NCAAW  2/8 Restore verified returns and source caches  ›  2/2 read recovered completed tasks"
-      },
-      {
-        "elapsed_s": 17.508,
-        "line": "22:55:11 UTC  NCAAW  3/8 Recover signed forecasts and policies  ›  1/4 recover signed fitted models and original score issues"
-      },
-      {
-        "elapsed_s": 17.512,
-        "line": "22:55:11 UTC  NCAAW  3/8 Recover signed forecasts and policies  ›  1/4 recover signed fitted models and original score issues"
+      "replay_return": "792eb59f900f22841d35b5c0c7e4a8a408f9f5ba002beb1a2063618a84f44030",
+      "source_return": {
+        "archive_sha256": "8a5febbaf90ccc29b3c7e96633a3201b598c9f0ae30f1a305a2fedb86cc524a0",
+        "run_id": "20261208T222658221128Z"
       }
-    ],
-    "launcher_readiness_first_line_seconds": 0.03
+    },
+    "ncaaw": {
+      "comparison": {
+        "cutoff-top-five-configurations.csv": 50,
+        "cutoff-top-five.csv": 46
+      },
+      "replay_return": "a91e9cde6609af59535c2a6785993bcdb149c840ae26b74a8faf9d5e65695955",
+      "source_return": {
+        "archive_sha256": "f5e1bfbda40cf22c2842730969c1d0ac67bc089c83f4d8321b521eaaa1021894",
+        "run_id": "20261208T222613716562Z"
+      }
+    }
   },
-  "scorecard_commit": "fb2a5d4cfb8ac4c8771c9568f6effb2a4d19ac3e",
+  "verified_post_run_export_and_scorecard": true,
+  "frozen_table_sha256": "ae7b0ff2d7069ed72a1ce6a25508986d9f3c9c01bfcdd8b7c1a86af8bb482ebd",
+  "frozen_owner_dashboard_sha256": "ddd74fd131fc07bbb895c28399d549ceef8387ad49fdc8a528bfd9bd6c2ddc00",
+  "verified_terminal_scorecard_sha256": "51e30c4def959e35bf3b3f68d40f5f9d1784a6eb732b8a3fcd3821e3f4cec335",
+  "first_terminal_line_seconds": 0.751,
+  "live_progress_lines_before_worker_exit": 412,
+  "example_progress_from_active_process": "23:23:33 UTC  NCAAM  6/8 Reprice saved forecasts and validate challengers  ›  9/20 closest eligible snapshot and registered methods on every completed fixture\n  ██████····  4,022/6,033 processed  ·  2,011 left  ·  4,022 new  0 reused  0 failed  0 deferred  ·  0/8 workers  ·  2,011 queued  ·  ETA 1s\n",
   "dashboard": "https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/",
-  "checkpoint_replay": "checkpoint-replay.json",
-  "frozen_table_archive_sha256": "934be3e5f825549ea2d87c6d1d420d34eb4821659f62cc72cce0265147b4a42a",
-  "portable_owner_dashboard_sha256": "7d270947f763ca11bcac26fd0dda4e044121e09053237081c769def136de53be",
-  "terminal_scorecards_sha256": "978514bd626d6f4cc0ea6c7fe1da86507f4a5a07216d0988780df773e9559d8f",
-  "verified_object_receipt_sha256": "57a61fcfe2742a030ca10f6c059ef6776595bed588d4e056c4a9beabba28c183",
-  "handoff_status": "Superseded for deployment during reconciliation",
-  "reason": "The qualification replay recovered additional one-day and one-hour observations, and its just-before-T−15 comparison omitted a previously verified set of prices. The scorecards on this page remain the dated December 8 edition. The next prepared release reconciles both sets."
+  "public_dashboard_sha256": "8a90588f446a5595008e20a77cc7d9ab0c8e3d8bb7c443ea4754ad5d34c40077",
+  "scorecard_and_audit_commit": "f1bdadd9b0e15006d6d4ffc386e936c088b89bd0",
+  "checkpoint_and_row_evidence": "checkpoint-replay.json",
+  "source_clock_audits": {
+    "legacy-input-clock-audit.json": "54cd0ffa0df7b4f7ee771ead9297ae5347c6b9444633d8cbb0c9a9fa8eb40ddb",
+    "legacy-input-clocks.csv.gz": "449d5f533897bb83fd4d73945251ae1fadbe7d2b228ae08e09e960fdf34f0898",
+    "school-schedule-clocks.csv": "383d34ba7fc74168fb57896c758728d2685a6df1561226fd021c7cc5fe2b395b"
+  },
+  "cloud_verification_receipt_sha256": "90a7b22470408af6103e2c7fd5a12bbc96fafee0dfdcdcd3015ac4dd49ec0397"
 }
