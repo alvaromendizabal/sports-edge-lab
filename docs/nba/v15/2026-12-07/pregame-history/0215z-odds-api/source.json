@@ -1,0 +1,130 @@
+{
+  "issue_utc": "2026-12-08T02:15:20.912688+00:00",
+  "calculation_sha256": "6b3949688a3a354e7884c47df9823d2f1ac88f73c59d057754d72cdb50d4d84c",
+  "prior_production_sha256": "8910c35e3d9e6b56c00d06e9d104ebc4093a7d644f0dfce3615c3df07b738c04",
+  "source_edition_sha256": "6ee18845c806203cad0b7eb43fb5d5c7b6b5f36d229b26df59e13a2a6fa9ad84",
+  "public_summary_sha256": "afe3ae04657549b56f98f7c86b0454a25a259493a504ba5db0ccee7d33173b3e",
+  "authenticated_provider_source_zip_sha256": "75b7b87ed2fe78223738f29e36c2cf0f7ed6e6f7bdc0f68e1a9aaa33d51e70bc",
+  "source": "The Odds API / Kalshi",
+  "official_census_utc": "2026-12-08T02:13:21.006095Z",
+  "current_picks": [
+    {
+      "game_id": "0022601229",
+      "away_team": "Boston Celtics",
+      "home_team": "Atlanta Hawks",
+      "market": "winner",
+      "model_pick": "Atlanta Hawks",
+      "model_probability": "0.5716269841269841",
+      "selected_outcome_sid": "KXNBAGAME-26DEC08BOSATL-ATL",
+      "yes_label": "Atlanta Hawks",
+      "yes_decimal_odds": "2.7",
+      "no_decimal_odds": "1.56",
+      "quote_utc": "2026-12-08T02:08:14Z",
+      "side_issued_utc": "2026-12-08T02:15:20.313816+00:00",
+      "acquisition_utc": "2026-12-08T02:08:26.683352+00:00"
+    },
+    {
+      "game_id": "0022601229",
+      "away_team": "Boston Celtics",
+      "home_team": "Atlanta Hawks",
+      "market": "spread",
+      "model_pick": "Atlanta Hawks +4.5",
+      "model_probability": "0.667063492063492",
+      "selected_outcome_sid": "KXNBASPREAD-26DEC08BOSATL-BOS5",
+      "yes_label": "Boston Celtics -4.5",
+      "yes_decimal_odds": "1.96",
+      "no_decimal_odds": "1.96",
+      "quote_utc": "2026-12-08T02:08:14Z",
+      "side_issued_utc": "2026-12-08T02:15:20.353637+00:00",
+      "acquisition_utc": "2026-12-08T02:08:26.683352+00:00"
+    },
+    {
+      "game_id": "0022601229",
+      "away_team": "Boston Celtics",
+      "home_team": "Atlanta Hawks",
+      "market": "total",
+      "model_pick": "Under 216.5",
+      "model_probability": "0.501984126984127",
+      "selected_outcome_sid": "KXNBATOTAL-26DEC08BOSATL-217",
+      "yes_label": "Over 216.5",
+      "yes_decimal_odds": "2.0",
+      "no_decimal_odds": "1.92",
+      "quote_utc": "2026-12-08T02:08:14Z",
+      "side_issued_utc": "2026-12-08T02:15:20.397823+00:00",
+      "acquisition_utc": "2026-12-08T02:08:26.683352+00:00"
+    },
+    {
+      "game_id": "0022601230",
+      "away_team": "San Antonio Spurs",
+      "home_team": "Memphis Grizzlies",
+      "market": "winner",
+      "model_pick": "San Antonio Spurs",
+      "model_probability": "0.5628968253968254",
+      "selected_outcome_sid": "KXNBAGAME-26DEC08SASMEM-SAS",
+      "yes_label": "Memphis Grizzlies",
+      "yes_decimal_odds": "4.0",
+      "no_decimal_odds": "1.32",
+      "quote_utc": "2026-12-08T02:08:14Z",
+      "side_issued_utc": "2026-12-08T02:15:20.439386+00:00",
+      "acquisition_utc": "2026-12-08T02:08:26.895287+00:00"
+    },
+    {
+      "game_id": "0022601230",
+      "away_team": "San Antonio Spurs",
+      "home_team": "Memphis Grizzlies",
+      "market": "spread",
+      "model_pick": "Memphis Grizzlies +8.5",
+      "model_probability": "0.6476190476190476",
+      "selected_outcome_sid": "KXNBASPREAD-26DEC08SASMEM-SAS9",
+      "yes_label": "San Antonio Spurs -8.5",
+      "yes_decimal_odds": "1.96",
+      "no_decimal_odds": "2.0",
+      "quote_utc": "2026-12-08T02:08:14Z",
+      "side_issued_utc": "2026-12-08T02:15:20.502115+00:00",
+      "acquisition_utc": "2026-12-08T02:08:26.895287+00:00"
+    },
+    {
+      "game_id": "0022601230",
+      "away_team": "San Antonio Spurs",
+      "home_team": "Memphis Grizzlies",
+      "market": "total",
+      "model_pick": "Over 218.5",
+      "model_probability": "0.575595238095238",
+      "selected_outcome_sid": "KXNBATOTAL-26DEC08SASMEM-219",
+      "yes_label": "Over 218.5",
+      "yes_decimal_odds": "1.92",
+      "no_decimal_odds": "2.0",
+      "quote_utc": "2026-12-08T02:08:14Z",
+      "side_issued_utc": "2026-12-08T02:15:20.571516+00:00",
+      "acquisition_utc": "2026-12-08T02:08:26.895287+00:00"
+    }
+  ],
+  "complete_slate_sha256": "7bced3ac54a2d88df7c02027ca7de4c075503c74773551a4e46f523dd246f82b",
+  "inventory": {
+    "market_keys": [
+      "h2h",
+      "spreads",
+      "alternate_spreads",
+      "totals",
+      "alternate_totals"
+    ],
+    "source_requests": 6,
+    "responses_with_status_200": 6,
+    "credits": 13,
+    "event_directories": [
+      "all available NBA events",
+      "December 7–14 Pacific",
+      "next calendar week"
+    ],
+    "matched_provider_events": [
+      "d227a4aed470de9d15141e0e5fd3191e",
+      "c3b57d1696c9a70238a581ec77f73205"
+    ],
+    "paired_outcomes": 120
+  },
+  "market_slots": 135,
+  "frozen_public_picks": 12,
+  "latest_provider_picks": 6,
+  "previously_issued_winners": 18,
+  "without_executable_quote": 99
+}

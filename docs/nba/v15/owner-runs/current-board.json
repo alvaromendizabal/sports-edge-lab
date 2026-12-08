@@ -1,19 +1,19 @@
 {
-  "board_generated_utc": "2026-12-08T01:44:45.418320+00:00",
+  "board_generated_utc": "2026-12-08T02:15:20.912688+00:00",
   "day": "2026-12-07",
+  "public_offer_scope": "Issued selections and their two named outcome prices. Coverage counts summarize other inspected offers.",
   "sha256": {
-    "following-week-markets.csv": "5a97806fa822b27456a5c756770a25c185655357340e5fbb1aea3895f39e1cc0",
-    "following-week.csv": "2c4e7bf99530c5727dcfe939a50dc39ea866f41aebf1cc6a0412ff672e7a67cb",
-    "following-week.md": "ae9fc03718de1dae196c0a8fb2144ccf5aff5aeef0da736dd8a561f2a4adec85",
-    "full-eight-day-slate.csv": "f634d12d4f32f6964f0b18549d1ebdbc598da58fbc126d25429a32f00f0edae3",
-    "pregame-all-strikes.csv": "2a6a73184b51f69b058b938c62ea21f4da7300024ac1dd65912255b5867ba6b3",
-    "pregame-discovery-summary.json": "99e0014b5a88d2d2bd54c4dc09aa315c9b9dc192410f1c7838fe20a2c1a3f8c0",
-    "pregame-market-discovery.csv": "02bc568985b60b2ca9d5cb1f7302a8d0cc0768bc64ddd8ff38273c49709b5be6",
-    "upcoming-markets.csv": "8c4d68215d4e88b7887ea20d0a6a492579763149cc2e66afe9e64ff1993c2d72",
-    "upcoming.csv": "2de393a8496c9b1c22b718b606c9c8dc5519b9a127a1b33cd32fd1b335c1ff14",
-    "upcoming.md": "e4eec606d17d2d9042b9c943c9e5c1d013c725b8dbef0a679b0981344222e5a1"
+    "following-week-markets.csv": "7a13fa1b4d0f4fe7b8423514bcdaf24c799d7b564ba70818e5d9c03c3cc22f19",
+    "following-week.csv": "dc8e37c64dafdc96fc6d61764108008842bd4f6750e7447cf79d33f836427bda",
+    "following-week.md": "09773b523b22f28558b85bdb014d2e18e13348ca844f6ca868140f03ee67cd51",
+    "full-eight-day-slate.csv": "7bced3ac54a2d88df7c02027ca7de4c075503c74773551a4e46f523dd246f82b",
+    "pregame-discovery-summary.json": "8298b8eba3da97dce7af9908324ac622b4b2a753ebf0b12a3cc342a7e4ae7f99",
+    "pregame-market-discovery.csv": "916682ef26f4bec9b9e250bd16f8fd03d330eadc505d43136c156c757c734a06",
+    "upcoming-markets.csv": "38a65b038cbe8322dfc44c6b2ae099929767060cbce7cf40bf0a19c89e2767d0",
+    "upcoming.csv": "34b8a2f5eaac9ef06bb6aeaa76ff95697fa3fa740945f3fb9563ab5ba3aa99fb",
+    "upcoming.md": "213bc1b86bf3550a4757b17b80e795a05126f262581f09a8d271e6418510fb28"
   },
-  "source": "20261208T014437.421266Z-22b4d9",
+  "source": "standalone The Odds API Kalshi 6b3949688a3a",
   "summaries": {
     "following-week": {
       "current": 0,
