@@ -1,0 +1,188 @@
+{
+  "private_raw_receipt": {
+    "sha256": "9c5ea84bd9cf3a9f780286608138c91fdfb377c77ab939487a867d59c6967bc8",
+    "bytes": 910616,
+    "members": 1089,
+    "readback": "Source archive and receipt compared byte for byte after content-addressed upload."
+  },
+  "parameter_and_scoring_source_commit": "5673fab0ad2b629d4215d18aedbb13f366023e76",
+  "historical_season_census": {
+    "ncaam": {
+      "2024-25": 5764,
+      "2025-26": 5752
+    },
+    "ncaaw": {
+      "2024-25": 5286,
+      "2025-26": 5624
+    }
+  },
+  "observed_tournament_population": 268,
+  "historical_native_exact": {
+    "2024-25": {
+      "spread_completed": 0,
+      "total_completed": 0,
+      "cause": "Native product first listed after November 26, 2025."
+    },
+    "2025-26": {
+      "ncaam": {
+        "registered_exact_native_games": 1,
+        "winner_correct": 0,
+        "spread_correct": 0,
+        "total_correct": 1
+      },
+      "ncaaw": {
+        "registered_exact_native_games": 1,
+        "winner_correct": 1,
+        "spread_correct": 1,
+        "total_correct": 0
+      }
+    }
+  },
+  "annual_weights": {
+    "50/50": null,
+    "40/60": null,
+    "30/70": null,
+    "20/80": null,
+    "10/90": null
+  },
+  "winner_prior_season": {
+    "status": "No checked Kalshi provider quote for the 2024\u201325 tournament. The recovered women\u2019s predecessor has a separate missing validation partition; this replay does not replace a historically issued winner series."
+  },
+  "first_priced_season": "2025-26",
+  "native_certification_from_provider": false,
+  "source_coverage": [
+    {
+      "competition": "ncaam",
+      "season": "2024-25",
+      "market": "winner",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 67,
+      "event_responses_with_any_requested_kalshi_market": 0,
+      "graded_named_targets": 0,
+      "missing_target": 67,
+      "resolved_control": 0
+    },
+    {
+      "competition": "ncaam",
+      "season": "2024-25",
+      "market": "spread",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 67,
+      "event_responses_with_any_requested_kalshi_market": 0,
+      "graded_named_targets": 0,
+      "missing_target": 67,
+      "resolved_control": 0
+    },
+    {
+      "competition": "ncaam",
+      "season": "2024-25",
+      "market": "total",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 67,
+      "event_responses_with_any_requested_kalshi_market": 0,
+      "graded_named_targets": 0,
+      "missing_target": 67,
+      "resolved_control": 0
+    },
+    {
+      "competition": "ncaam",
+      "season": "2025-26",
+      "market": "winner",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 67,
+      "event_responses_with_any_requested_kalshi_market": 66,
+      "graded_named_targets": 39,
+      "missing_target": 28,
+      "resolved_control": 39
+    },
+    {
+      "competition": "ncaam",
+      "season": "2025-26",
+      "market": "spread",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 67,
+      "event_responses_with_any_requested_kalshi_market": 66,
+      "graded_named_targets": 35,
+      "missing_target": 32,
+      "resolved_control": 35
+    },
+    {
+      "competition": "ncaam",
+      "season": "2025-26",
+      "market": "total",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 67,
+      "event_responses_with_any_requested_kalshi_market": 66,
+      "graded_named_targets": 41,
+      "missing_target": 26,
+      "resolved_control": 37
+    },
+    {
+      "competition": "ncaaw",
+      "season": "2024-25",
+      "market": "winner",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 64,
+      "event_responses_with_any_requested_kalshi_market": 0,
+      "graded_named_targets": 0,
+      "missing_target": 67,
+      "resolved_control": 0
+    },
+    {
+      "competition": "ncaaw",
+      "season": "2024-25",
+      "market": "spread",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 64,
+      "event_responses_with_any_requested_kalshi_market": 0,
+      "graded_named_targets": 0,
+      "missing_target": 67,
+      "resolved_control": 0
+    },
+    {
+      "competition": "ncaaw",
+      "season": "2024-25",
+      "market": "total",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 64,
+      "event_responses_with_any_requested_kalshi_market": 0,
+      "graded_named_targets": 0,
+      "missing_target": 67,
+      "resolved_control": 0
+    },
+    {
+      "competition": "ncaaw",
+      "season": "2025-26",
+      "market": "winner",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 67,
+      "event_responses_with_any_requested_kalshi_market": 66,
+      "graded_named_targets": 54,
+      "missing_target": 13,
+      "resolved_control": 54
+    },
+    {
+      "competition": "ncaaw",
+      "season": "2025-26",
+      "market": "spread",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 67,
+      "event_responses_with_any_requested_kalshi_market": 66,
+      "graded_named_targets": 36,
+      "missing_target": 31,
+      "resolved_control": 34
+    },
+    {
+      "competition": "ncaaw",
+      "season": "2025-26",
+      "market": "total",
+      "official_tournament_fixtures": 67,
+      "event_level_provider_responses": 67,
+      "event_responses_with_any_requested_kalshi_market": 66,
+      "graded_named_targets": 64,
+      "missing_target": 3,
+      "resolved_control": 59
+    }
+  ],
+  "direct_forecast_type": "Retrospectively calculated with earlier, clocked numeric results. Source clocks are the later of initial publication and last modification of a historical recap containing the final score, which must agree with both NCAA and the recap header."
+}
