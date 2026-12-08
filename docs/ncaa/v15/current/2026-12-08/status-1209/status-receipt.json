@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-08",
+  "earliest_official_observation_utc": "2026-12-08T20:09:17.491718+00:00",
+  "latest_official_observation_utc": "2026-12-08T20:09:26.029594+00:00",
+  "official_source_pages": 16,
+  "current_signed_prices_as_of": "2026-12-08T19:32:57.057894Z",
+  "underlying_board_commit": "b76f60ea4468cfef7d29b0928450f616408d7ab2",
+  "price_or_pick_changes": 0,
+  "new_paid_quote_receipts_verified": 0,
+  "new_market_issuances": 0,
+  "pregame_price_status": "No subscriber receipt later than 11:32 was verified for this schedule edition. Prices and side issues keep their original clocks.",
+  "leagues": {
+    "ncaam": {
+      "fixtures": 344,
+      "status": {
+        "upcoming": 344
+      },
+      "prices": {
+        "winner": 87,
+        "after_start": 0,
+        "spread": 31,
+        "total": 44
+      },
+      "new_side_issues": 0,
+      "original_board_sha256": "e11dcfecc083f9057a19f3665d6172152a520cd06021994e9f57082234760e6f",
+      "current_file_sha256": "dc7ea7cd9be975a821c4c54e8d16d2e26faa6420d83409170e072f5abca0b91d"
+    },
+    "ncaaw": {
+      "fixtures": 294,
+      "status": {
+        "completed": 4,
+        "in_progress": 1,
+        "upcoming": 289
+      },
+      "prices": {
+        "winner": 68,
+        "after_start": 9,
+        "spread": 4,
+        "total": 7
+      },
+      "new_side_issues": 0,
+      "original_board_sha256": "c6883f4c4bea6b1be4a6682bc2b8b86b826177f4bf900fec19ef39abd615f767",
+      "current_file_sha256": "33ad298eac2e3fd83f822e6b7d25010772bb2826aee25f3d3c4c869dadfad039"
+    }
+  }
+}

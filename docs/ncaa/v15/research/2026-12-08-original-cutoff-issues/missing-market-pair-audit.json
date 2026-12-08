@@ -1,0 +1,194 @@
+{
+  "broad_source_batches": {
+    "cutoff_ladder": {
+      "fixture_markets": 63,
+      "fixtures": 50,
+      "quota": {
+        "in_flight": {
+          "ncaam": 0,
+          "ncaaw": 0
+        },
+        "initial_remaining": 4536983,
+        "latest_remaining": 4525293,
+        "operator_limit": 12000,
+        "requests": {
+          "ncaam": 432,
+          "ncaaw": 109
+        },
+        "used_or_reserved": {
+          "ncaam": 10110,
+          "ncaaw": 1580
+        }
+      },
+      "receipt_sha256": "59d6c6565516996fd1ac009503cd04d9b31f6fb2568f5c4a75c37610f6cf553b"
+    },
+    "near_evening_markets": {
+      "ncaam": {
+        "kalshi_event_book_occurrences": 2418,
+        "validated_snapshot_count": 37
+      },
+      "ncaaw": {
+        "kalshi_event_book_occurrences": 255,
+        "validated_snapshot_count": 38
+      },
+      "receipt_sha256": "1e4fc0d3453d66e8dbdeba8f7e4ee216c03fa731031ad8a862944cf06cb4423a"
+    },
+    "preprice_day_menus": {
+      "ncaam": {
+        "kalshi_event_book_occurrences": 1800,
+        "validated_snapshot_count": 38
+      },
+      "ncaaw": {
+        "kalshi_event_book_occurrences": 260,
+        "validated_snapshot_count": 39
+      },
+      "receipt_sha256": "fc2d2a1d40aeae22bae2293d8f301319ea8fc143cc1737d14c524e8957514558"
+    }
+  },
+  "earlier_cache": {
+    "ncaam": {
+      "receipt_directory_sha256": "afdb29cf33810cbc6d3ee6ee938428626f1623096aa3f02f9b2b31c60ffa0ef6",
+      "request_types": {
+        "event-odds | Kalshi available": 1614,
+        "event-odds | no Kalshi market": 19,
+        "sports-odds | Kalshi available": 478,
+        "sports-odds | no Kalshi market": 3,
+        "sports-odds | zero events": 26
+      },
+      "requests": 2140,
+      "unique_bodies": 2140
+    },
+    "ncaaw": {
+      "receipt_directory_sha256": "4a556e736f3e35461c983d04641894b7535ad3aa2c6d5d79e071b4c03b9f93ef",
+      "request_types": {
+        "event-odds | Kalshi available": 351,
+        "event-odds | no Kalshi market": 3,
+        "sports-odds | Kalshi available": 258,
+        "sports-odds | no Kalshi market": 2,
+        "sports-odds | zero events": 242
+      },
+      "requests": 856,
+      "unique_bodies": 855
+    }
+  },
+  "leagues": {
+    "ncaam": {
+      "bulk_zero_by_pacific_fixture_date": {
+        "2026-11-02": 15,
+        "2026-11-03": 6,
+        "2026-11-04": 3,
+        "2026-11-05": 3,
+        "2026-11-06": 3,
+        "2026-11-07": 9,
+        "2026-11-08": 3,
+        "2026-11-09": 3,
+        "2026-11-13": 3,
+        "2026-11-15": 3,
+        "2026-11-16": 9,
+        "2026-11-17": 3,
+        "2026-11-20": 3,
+        "2026-11-22": 3,
+        "2026-11-30": 3,
+        "2026-12-01": 6,
+        "2026-12-06": 3,
+        "2026-12-07": 7
+      },
+      "graded": 4600,
+      "missing": 1442,
+      "missing_by_market": {
+        "spread": 473,
+        "total": 409,
+        "winner": 560
+      },
+      "reasons": {
+        "all returned subscriber events are bound to other fixtures": 1041,
+        "bulk returned fixtures but no Kalshi market on any fixture": 3,
+        "contemporaneous scheduled-tip witness unavailable": 3,
+        "eligible subscriber bulk snapshot returned zero events": 88,
+        "equal-payout winner lacks verified native NO team": 1,
+        "identified candidate in bulk lacks quote for target market": 5,
+        "identified subscriber event has no quote for this market": 74,
+        "identified subscriber event lacks verified opposing price pair": 140,
+        "named winner pair conflicts across contemporaneous sources": 8,
+        "nonempty subscriber snapshot has no verified identity for this fixture": 63,
+        "official and provider tip clocks conflict beyond verified tolerance": 13,
+        "signed historical evaluation absent": 3
+      },
+      "total_slots": 6042
+    },
+    "ncaaw": {
+      "bulk_zero_by_pacific_fixture_date": {
+        "2026-11-01": 3,
+        "2026-11-02": 108,
+        "2026-11-03": 57,
+        "2026-11-04": 42,
+        "2026-11-05": 123,
+        "2026-11-06": 63,
+        "2026-11-07": 99,
+        "2026-11-08": 48,
+        "2026-11-09": 45,
+        "2026-11-10": 51,
+        "2026-11-11": 99,
+        "2026-11-12": 24,
+        "2026-11-13": 48,
+        "2026-11-14": 60,
+        "2026-11-15": 13,
+        "2026-11-16": 73,
+        "2026-11-17": 16,
+        "2026-11-18": 42,
+        "2026-11-19": 21,
+        "2026-11-20": 45,
+        "2026-11-21": 67,
+        "2026-11-22": 13,
+        "2026-11-23": 48,
+        "2026-11-24": 96,
+        "2026-11-25": 89,
+        "2026-11-26": 15,
+        "2026-11-27": 81,
+        "2026-11-28": 126,
+        "2026-11-29": 3,
+        "2026-11-30": 54,
+        "2026-12-01": 27,
+        "2026-12-02": 71,
+        "2026-12-03": 25,
+        "2026-12-04": 3,
+        "2026-12-05": 8,
+        "2026-12-06": 1,
+        "2026-12-07": 31
+      },
+      "graded": 1279,
+      "missing": 4622,
+      "missing_by_market": {
+        "spread": 1529,
+        "total": 1448,
+        "winner": 1645
+      },
+      "reasons": {
+        "Original issue available but cutoff identity/settlement or native menu unavailable": 3,
+        "all returned subscriber events are bound to other fixtures": 2412,
+        "bulk returned fixtures but no Kalshi market on any fixture": 3,
+        "contemporaneous scheduled-tip witness unavailable": 1,
+        "eligible subscriber bulk snapshot returned zero events": 1838,
+        "equal-payout winner lacks verified native NO team": 1,
+        "identified candidate in bulk lacks quote for target market": 1,
+        "identified subscriber event has no quote for this market": 80,
+        "identified subscriber event lacks verified opposing price pair": 108,
+        "named winner pair conflicts across contemporaneous sources": 3,
+        "nonempty subscriber snapshot has no verified identity for this fixture": 154,
+        "official and provider tip clocks conflict beyond verified tolerance": 18
+      },
+      "total_slots": 5901
+    }
+  },
+  "scope": "Independent reconciliation of the 2,014 men and 1,967 women finals in the corrected 16-addition edition. Pair denotes one official fixture \u00d7 one market. Each absent matched grade receives exactly one primary reason; other lane limitations may co-exist.",
+  "source_sha256": {
+    "ncaam": "f5fab837b4fb4f7a2767b6c1b5adf557e256e3e47674679a5c5f6f3a5f4a4889",
+    "ncaaw": "3c689be0ec7f85b181192cb67da257c9d7d71830c0e706ce2e2c059197e65fbc"
+  },
+  "verified_examples": {
+    "cornell": [
+      "verified native and official settlement not jointly verified | provider_observed provider event or exact two-team identity unverified",
+      "certified native event/menu mapping unavailable | observed native event/menu mapping unavailable | provider_observed provider event or exact two-team identity unverified"
+    ]
+  }
+}
