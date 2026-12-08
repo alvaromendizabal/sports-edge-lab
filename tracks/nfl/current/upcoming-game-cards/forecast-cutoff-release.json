@@ -1,0 +1,37 @@
+{
+  "sha256": "caffe014a207f07ef17d515867876a14d54092ef9227e1d36ea7c5703b895e8d",
+  "launcher_sha256": "1e33eaa160b5ce86b884f06726a63330139679d4914d3a439ef528d73de0f62b",
+  "checked_utc": "2026-12-08T22:44:25.689761+00:00",
+  "summary": "The guard-checked forecast-cutoff package completed both native cold and warm qualification runs. The owner launches the next main run.",
+  "release": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261208-forecast-cutoffs/release-manifest.json",
+  "qualification": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261208-forecast-cutoffs/qualification.json",
+  "instructions": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261208-forecast-cutoffs/README.md",
+  "runs": [
+    {
+      "kind": "cold",
+      "run_id": "20261208T224059Z-9a03f2e972",
+      "seconds": 140.8,
+      "stages": 7,
+      "substages": 52,
+      "scientific_jobs": 27774,
+      "total_jobs": 27774,
+      "reused_jobs": 401,
+      "failed_jobs": 0,
+      "studies": 13
+    },
+    {
+      "kind": "warm",
+      "run_id": "20261208T224321Z-df31e64839",
+      "seconds": 62.93,
+      "stages": 7,
+      "substages": 52,
+      "scientific_jobs": 27774,
+      "total_jobs": 27774,
+      "reused_jobs": 27771,
+      "failed_jobs": 0,
+      "studies": 13
+    }
+  ],
+  "production_pointer": "20261208T215116Z-8f4372bd28",
+  "identical_replay_files": 45
+}

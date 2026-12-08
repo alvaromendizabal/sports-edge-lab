@@ -257,7 +257,12 @@ def draw_progress(v,menu,current,ranks,votes,receipt,q):
     new_release=OUT/'forecast-cutoff-release.json'
     if new_release.is_file():
         metadata=obj(new_release)
-        cutoff+=sec('Forecast-cutoff owner release','<div class="block"><p>'+enc(metadata['summary'])+'</p><div class="actions">'+dl(metadata['release'],'Guarded executable release')+dl(metadata['qualification'],'Native qualification')+'</div></div>')
+        qa_rows=[]
+        for rn in metadata['runs']:
+            qa_rows.append([enc(rn['kind'].title())+'<small>'+enc(rn['run_id'])+'</small>',f'{rn["stages"]}/7',f'{rn["substages"]}/52',str(rn['studies']),f'{rn["scientific_jobs"]:,}/{rn["total_jobs"]:,}',f'{rn["seconds"]:.1f}s<small>{rn["reused_jobs"]:,} reused · {rn["failed_jobs"]} failed</small>'])
+        qa_table=table(['Owner run','Stages','Substages','Studies','Scientific tasks','Wall time'],qa_rows)
+        qa_section=sec('Forecast-cutoff owner release','<div class="block"><p>'+enc(metadata['summary'])+' Verified '+clock(metadata['checked_utc'])+'.</p>'+qa_table+'<p>Executable SHA-256 <code>'+enc(metadata['sha256'])+'</code></p><div class="actions">'+dl(metadata['instructions'],'Owner launch instructions')+dl(metadata['release'],'Guarded executable manifest')+dl(metadata['qualification'],'Native qualification')+dl('forecast-cutoff-release.json','Offline qualification summary')+'</div></div>')
+        cutoff=qa_section+cutoff
     return doc('progress','Run progress',f'Saved NFL owner checkpoint and publication coverage. Paid source checked {clock(receipt["latest_provider_completed_utc"])}.',cutoff+sec('Earlier qualified owner executable',qbody)+sec('Most recent production checkpoint',previous)+sec('Board and source coverage',tbl)+sec('Historical 2025 expansion',archive)+sec('Execution evidence','<div class="actions">'+dl('latest-source-recovery.json','Verified checkpoint')+dl('latest-provider-checks.csv','79 event checks')+dl('champion-receipt.json','Signed champion issue receipt')+dl('comparison-board-receipt.json','Publication file hashes')+'</div>'))
 
 def write_md(champs,ranked,score,manifest):

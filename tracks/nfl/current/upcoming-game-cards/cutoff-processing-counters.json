@@ -3,9 +3,9 @@
   "fixture_slots": 2889,
   "due_events": 739,
   "due_by_horizon": {
-    "T-5d": 255,
     "T-1d": 242,
-    "T-1h": 242
+    "T-1h": 242,
+    "T-5d": 255
   },
   "source_requests": 738,
   "source_cache_hits": 1,
