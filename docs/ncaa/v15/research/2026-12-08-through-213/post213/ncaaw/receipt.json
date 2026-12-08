@@ -1,0 +1,34 @@
+{
+  "league": "ncaaw",
+  "inputs": {
+    "validation_assets.json": "403993468964b8f123736556f4b8c90dee63f2d85045d92cd678e3c8c43cedaf",
+    "unified-season-games.csv.gz": "8d02d5e7736ece31b091979ebdecd3e50af0d2d8a0cd0824b75ae4b21068b563"
+  },
+  "distribution_sha256": "13119be59255be8fc62c3225f070b9b0850516a327707a28607c7385e1ae8dba",
+  "frozen_components_sha256": {
+    "margin": [
+      "3679ef9c1eb03c18125638ed32034e435d43d7aab408f8569de84229d5cf1233"
+    ],
+    "total": [
+      "e73bee7c8d6f326e92152d3d69570797dff2aa752ed7d034d8e66a4c5b86fba4"
+    ]
+  },
+  "policies": [
+    "same-law mean",
+    "same-law median",
+    "same-law probability",
+    "recorded two-recipe median T-120",
+    "recorded three-recipe median T-120"
+  ],
+  "all_finals": 1967,
+  "matched": 1279,
+  "decisions": 6395,
+  "all_three": {
+    "paired": 272,
+    "exact": 164,
+    "strict": 13
+  },
+  "fits": 0,
+  "new_independent_issues": 0,
+  "paid_price_requests": 0
+}

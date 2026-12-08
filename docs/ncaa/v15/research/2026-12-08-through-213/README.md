@@ -1,5 +1,7 @@
 # NCAA scorecards through transfer 213
 
+[Subsequent NFL 214 and NBA 215 receiving results, including all three markets on the same verified fixtures](post213/README.md)
+
 [Which historical features, ablations, ensembles, calibrations and cross-sport methods had enough direct NCAA evidence?](historical-methods.md)
 
 The weekly college score correction took first place on the men's winner and spread panels. It added one correct winner and two correct spreads over the previously published leaders on identical contracts. It fitted a price adjustment each Monday using only settlements already witnessed. Model choice across the whole season is retrospective. There are zero independently issued decisions for the new policies.
