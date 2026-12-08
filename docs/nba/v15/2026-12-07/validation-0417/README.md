@@ -32,6 +32,10 @@ Across all 340 fixtures, native records established 16,409 exact two-sided price
 
 [All completed games](completed-fixtures.csv) · [Every listed contract with a missing pair or unresolved proof](missing-native-quotes.csv.gz) · [Coverage counts](coverage.json)
 
+### Miami at Indiana
+
+Indiana beat Miami 138–110. At the 23:45 UTC cutoff, the winner contract settled for Indiana, the market-wide proven spread settled for Indiana −3.5 and the best-observed total settled for Over 232.5. The archive contained 143 potential rivals that prevented a market-wide certificate for the total. The pre-tip publication had a different total, Under 240.5. Both its original line and its issue time are retained in the originals table. [Contract tickers, settlement clocks and source fingerprints](../validation-0246/miami-exact-settlement.csv) · [Published originals and grades](original-pregame-decisions.csv)
+
 ## The Odds API subscription at or before T−15
 
 The historical responses were taken 263 or 264 seconds before exact T−15. The five requested markets were winner, featured spread, featured total, alternate spreads and alternate totals at Kalshi. The following are retrospective maxima selected on 2026–27 within the subscription analysis.
