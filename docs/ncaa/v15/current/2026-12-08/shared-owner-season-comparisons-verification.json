@@ -1,0 +1,143 @@
+{
+  "executable_sha256": "645980c74c702fc50ef71be869bf92079c6a1a7f9ee958cf66430db82aaba8d7",
+  "executable_bytes": 16680506,
+  "launcher_sha256": "0b7e46d0be8aa57751eaa7d0c300c62715984de6e72e75bc7e1046104f932476",
+  "qualification_receipt_sha256": "ffbda83fe5fdb9b2c3e8d9b042a6b794a32310fd95ca6fd10ff85e114542bd50",
+  "qualified_at": "2026-12-08T19:07:04.173890+00:00",
+  "promoted_at": "2026-12-08T19:09:08.850105+00:00",
+  "verification": {
+    "checked_members": 318,
+    "executable_sha256": "645980c74c702fc50ef71be869bf92079c6a1a7f9ee958cf66430db82aaba8d7",
+    "tests": 43
+  },
+  "main_launched_during_qualification": false,
+  "actual_cases": [
+    {
+      "name": "combined start",
+      "returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T185930867101Z",
+          "archive_sha256": "50b544078efbda4005c32759a0ef82dad87d7aad635577e052bb9428bfc8caf2",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        },
+        {
+          "league": "ncaaw",
+          "reference": "20261208T185855064087Z",
+          "archive_sha256": "dc306cea17d7f5f4ab85f91ece38e5da0d1c1ca870a43b1ef194b202dccea1c3",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    },
+    {
+      "name": "combined warm",
+      "returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T190031740956Z",
+          "archive_sha256": "4e71234f28fdc0bff90ca3543fb49b473625f18c1f283e2d24c5d59eaba9012c",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        },
+        {
+          "league": "ncaaw",
+          "reference": "20261208T190018631792Z",
+          "archive_sha256": "6c022b1cf06bb939195da359dbf5ab4130128c923468604a61cf0e812c0e02cc",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    },
+    {
+      "name": "interrupt",
+      "returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T190131197970Z",
+          "archive_sha256": "ad7714c4dd2275b3b880d31e2fd9d39c8c47f898d52794efa501e828344dc135",
+          "status": "INTERRUPTED_RESUMABLE"
+        },
+        {
+          "league": "ncaaw",
+          "reference": "20261208T190118883217Z",
+          "archive_sha256": "e8cf8acf0c38668fb292310a219b6a17d0d9c5dc1ca44d1dee350714e8eff835",
+          "status": "INTERRUPTED_RESUMABLE"
+        }
+      ]
+    },
+    {
+      "name": "combined resume",
+      "returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T190208619337Z",
+          "archive_sha256": "028eefa0efcc1c9c3f8cb01e9866eda5f567b3273feb7ea5f4816f4db7c887dd",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        },
+        {
+          "league": "ncaaw",
+          "reference": "20261208T190156050094Z",
+          "archive_sha256": "55e415be276ead51fb84a321514d2b5bcfe3ab75709851dfcf313607d3571e23",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    },
+    {
+      "name": "men",
+      "returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T190259654914Z",
+          "archive_sha256": "5aa84eb7f60ebef159bc29f2e121b1e23d3d876d16a857b4338b4d2954fbb520",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    },
+    {
+      "name": "women",
+      "returns": [
+        {
+          "league": "ncaaw",
+          "reference": "20261208T190340734505Z",
+          "archive_sha256": "5eea16f947121516c251c739454f80c983325f982c750c42f37738de05a8ebe9",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    },
+    {
+      "name": "combined production checkpoint replay",
+      "returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T190631231868Z",
+          "archive_sha256": "b5315e41dd69a29f5ec30d196c991a4f319a297870b99395fc97c481e0bbfcbb",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        },
+        {
+          "league": "ncaaw",
+          "reference": "20261208T190538929997Z",
+          "archive_sha256": "923de622c4747deaeee5fb395ed561d29ba70d2bf7eb746cd74d460166e3948e",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    }
+  ],
+  "provider_queues": {
+    "ncaam": {
+      "processed": 2152,
+      "total": 2152,
+      "failed": 0,
+      "remaining": 0
+    },
+    "ncaaw": {
+      "processed": 860,
+      "total": 860,
+      "failed": 0,
+      "remaining": 0
+    }
+  },
+  "checked": {
+    "shared_pointers_verified": true,
+    "empty_directory_verify_only": true,
+    "scorecard_verified": true,
+    "receipt_guard": true
+  }
+}
