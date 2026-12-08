@@ -1,0 +1,25 @@
+market,policy,panel,graded,correct,kalshi_correct,fitted_votes,any_family,frozen_T120,model_only,kalshi_only
+winner,market,observed,890,692,692,0,853,1,0,0
+winner,market,exact,816,620,620,0,780,1,0,0
+winner,weekly family only,observed,890,688,692,795,853,1,5,9
+winner,weekly family only,exact,816,616,620,744,780,1,5,9
+winner,weekly frozen law only,observed,890,690,692,795,853,1,4,6
+winner,weekly frozen law only,exact,816,618,620,744,780,1,4,6
+winner,weekly full,observed,890,688,692,795,853,1,7,11
+winner,weekly full,exact,816,616,620,744,780,1,7,11
+spread,market,observed,901,460,460,0,897,1,0,0
+spread,market,exact,658,331,331,0,658,1,0,0
+spread,weekly family only,observed,901,440,460,803,897,1,134,154
+spread,weekly family only,exact,658,330,331,584,658,1,107,108
+spread,weekly frozen law only,observed,901,455,460,803,897,1,161,166
+spread,weekly frozen law only,exact,658,334,331,584,658,1,120,117
+spread,weekly full,observed,901,439,460,803,897,1,134,155
+spread,weekly full,exact,658,327,331,584,658,1,106,110
+total,market,observed,901,447,447,0,892,1,0,0
+total,market,exact,606,300,300,0,606,1,0,0
+total,weekly family only,observed,901,462,447,803,892,1,136,121
+total,weekly family only,exact,606,300,300,536,606,1,100,100
+total,weekly frozen law only,observed,901,450,447,803,892,1,118,115
+total,weekly frozen law only,exact,606,297,300,536,606,1,86,89
+total,weekly full,observed,901,471,447,803,892,1,151,127
+total,weekly full,exact,606,307,300,536,606,1,107,100

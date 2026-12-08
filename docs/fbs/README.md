@@ -1,6 +1,6 @@
 ## FBS owner and results · December 8, 2026
 
-[All 949 fixtures by week](v15/weekly/README.md) · [Launch qualified V179](v15/owner-runs/v179-qualified/README.md) · [V178 release](v15/owner-runs/v178-qualified/README.md) · [All-season winner comparison and model audit](v15/research/2026-12-08-complete-season-v178/README.md) · [Every signed model leader](v15/research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Latest pregame picks](v15/forward/week.md)
+[All 949 fixtures by week](v15/weekly/README.md) · [V180 cross-sport results and 217-method register](v15/research/2026-12-08-v180-registered-receivers/README.md) · [Launch qualified V180](v15/owner-runs/v180-qualified/README.md) · [V179 release](v15/owner-runs/v179-qualified/README.md) · [V178 release](v15/owner-runs/v178-qualified/README.md) · [All-season winner comparison and model audit](v15/research/2026-12-08-complete-season-v178/README.md) · [Every signed model leader](v15/research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Latest pregame picks](v15/forward/week.md)
 
 ## FBS season and owner launch · December 8, 2026
 

@@ -1,52 +1,53 @@
 # NCAA Division I basketball · December 8, 2026
 
-**12:44 PM Pacific, December 8** · [Current picks for all 638 games](2026-12-08/quotes-1244/README.md) · [Every season fixture and Kalshi listing](2026-12-08/season-1236/README.md). The men’s and women’s boards have 272 priced picks and 1,642 documented market gaps.
+**[Open the weekly dashboard](../dashboard/README.md)** · [This week’s men’s games and projected scores](../dashboard/weeks/2026-12-07-ncaam.md) · [This week’s women’s games and projected scores](../dashboard/weeks/2026-12-07-ncaaw.md) · [Download the interactive dashboard](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/dashboard/dashboard.html)
 
-**Full season and Kalshi listings.** The fresh 392-page NCAA sweep returned 11,877 current fixtures and 11,878 archived fixtures including withdrawn Binghamton–Buffalo. Men have 2,014 finals and women have 1,967. The six Kalshi series contained **9,992 listings**, including 394 open events on 258 official games. In total, 9,953 listings match 3,577 games. The single Kalshi game index contains 3,601 distinct games, including 24 games without a verified NCAA fixture. Their 39 original listings retain their individual IDs. [Download every Kalshi game](2026-12-08/season-directory/all-kalshi-games.csv.gz) [All announced fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Every Kalshi listing, source, date and unmatched event](2026-12-08/season-directory/README.md) · [Validation and every missing game](../research/2026-12-08-all-final-games/README.md)
+The dashboard has weekly projections and results for all **11,877 currently announced fixtures**, one archived withdrawal and all **3,624 Kalshi games** from 10,047 listings. The 39 listings across 24 of those games await a verified NCAA fixture match. The eight-day board covers **638 games**, with 272 priced picks and a specific reason for each of the other 1,642 slots. The latest fresh issues are from 12:44:38 p.m. Pacific.
 
-The **12:09 p.m. Pacific** official check covered all 638 games. The 241 latest priced sides retain their 11:32-or-earlier market quote and issue clocks. The 12:09 check produced zero new side issuances. [Men’s and women’s current boards, all 16 source receipts and exact timestamps](2026-12-08/status-1209/README.md)
+| Division | Current fixtures | Finals | Kalshi game entries | December 8–15 board | Priced winners / spreads / totals |
+| --- | ---: | ---: | ---: | --- | ---: |
+| Men | 6,089 | 2,014 | 1,843 | [344 games and clocks](2026-12-08/quotes-1244/ncaam.md) | 87 / 46 / 60 |
+| Women | 5,788 | 1,967 | 1,781 | [294 games and clocks](2026-12-08/quotes-1244/ncaaw.md) | 68 / 4 / 7 |
 
-The **11:32:57 a.m. Pacific** issue covers **344 men’s and 294 women’s games** through December 15. The Odds API’s Kalshi observations supplied 143 fresh decisions. On the other priced markets, 89 earlier quotes and nine originally issued decisions for started games retain their own clocks. The board names the input missing for each of the 1,673 unpriced entries. [Latest quotes, issue times, changes and source gaps](2026-12-08/quotes-1132/README.md)
-
-**Original pre-cutoff decisions.** The published and signed issue registers contain 157 eligible original sides on the selected contracts. The men’s model and matched Kalshi control scored 40 vs 42 winners out of 54, 11 vs 7 spreads out of 16 and 9 vs 12 totals out of 22. The women’s counts were 39 vs 39 out of 47, 1 vs 4 out of 6 and 6 vs 6 out of 12. Each side has its original issue clock. [All six paired scorecards, exact-cutoff and earlier-observed splits, and every missing final](../research/2026-12-08-original-cutoff-issues/README.md)
-
-| Stage | Substage | Completed / total | Remaining |
-| --- | --- | ---: | ---: |
-| Signed production | Men’s provider queue | 2,180 / 2,180 | 0 |
-| Signed production | Women’s provider queue | 860 / 860 | 0 |
-| Season schedule | NCAA division-date scoreboards | 392 / 392 | 0 |
-| Season listings | Six series, incremental and open pages | 12 / 12 | 0 |
-| Eight-day prices | Subscriber requests, including 75 alternate menus | 79 / 79 | 0 |
-| Eight-day boards | Game-market entries published | 1,914 / 1,914 | 0 |
-| Original-issue audit | Completed game-market entries checked | 11,943 / 11,943 | 0 |
-
-The eight-day board contains 241 prices and 1,673 named missing inputs. The original-issue audit contains 157 matched grades and 11,786 exclusions, each visible in the corresponding game row.
-
-The full-season archive study scored **1,451/2,014 men’s winners (72.05%)** and **1,421/1,967 women’s winners (72.24%)** across all 3,981 finals. These are retrospective outright results. On six school-verified November fixtures, the historical subscriber audit recovered 12 men’s and four women’s priced contracts. Each snapshot was 4 minutes 24 seconds before T−15. The 16 prices added no original pre-cutoff tickets or exact-T−15 certifications. [Full-season outright study and all decisions](../research/2026-12-08-archive-committees-200/README.md) · [16 recovered historical contracts and matched controls](../research/2026-12-08-original-cutoff-issues/school-schedule-reconciliation/README.md) · [157 original sides on selected markets](../research/2026-12-08-original-cutoff-issues/README.md) · [Updated six market scorecards, 5,879 matched cases and all 6,064 missing cells](../research/2026-12-08-archive-committees-200/campus-16/README.md) · [Reasons for unavailable market pairs](../research/2026-12-08-original-cutoff-issues/missing-market-pair-audit.json)
-
-| Division | December 8–15 picks | Priced winner / spread / total | Fresh winner / spread / total | Full-season fixture ledger | Latest owner run |
-| --- | --- | ---: | ---: | --- | --- |
-| Men | [344 fixtures](2026-12-08/status-1209/ncaam.md) | 87 / 31 / 44 | 63 / 30 / 44 | [6,089 fixtures, 2,014 finals](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/ncaam-fixtures.csv) | [Owner scorecard](../owner-runs/ncaam/latest/README.md) |
-| Women | [294 fixtures](2026-12-08/status-1209/ncaaw.md) | 68 / 4 / 7 | 1 / 1 / 4 | [5,789 archived fixtures, 1,967 finals](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/ncaaw-fixtures.csv) | [Owner scorecard](../owner-runs/ncaaw/latest/README.md) |
-
-The user-launched 11:21 a.m. men’s and 11:20 a.m. women’s returns completed 2,180/2,180 and 860/860 provider tasks respectively, with zero failures or remaining tasks. [Men’s return](../owner-runs/ncaam/20261208T192114433274Z/run-summary.json) · [Women’s return](../owner-runs/ncaaw/20261208T192036420807Z/run-summary.json) · [Previous 11:10 board](2026-12-08/quotes-1110/README.md)
+[Full fixture ledgers and all six Kalshi series](2026-12-08/season-1236/README.md) · [Subscribed odds and alternate lines, issues and changes](2026-12-08/quotes-1244/README.md)
 
 ## Closest available cutoff validation
 
-Across 3,981 completed fixtures, the updated six panels contain **5,879 matched and 6,064 missing** decisions out of 11,943. The season comparison takes one contract per game and market, uses the closest eligible observed price at or before T−15 and preserves exact-cutoff proof separately. The weekly policy was elected using only outcomes available before its Monday lock. The maximum observed among 141,924 tested policy/market cards is selection-exposed.
+| Division | Market | Best observed model | Correct / graded | Kalshi correct / graded | Missing finals |
+| --- | --- | --- | ---: | ---: | ---: |
+| Men | Winner | Weekly ridge score correction | 1,062/1,454 (73.04%) | 1,054/1,454 | 560 |
+| Men | Spread | Weekly ridge score correction | 877/1,541 (56.91%) | 854/1,541 | 473 |
+| Men | Total | Saved or prior team scores | 900/1,605 (56.07%) | 881/1,605 | 409 |
+| Women | Winner | Linear margin, 60% market confidence ceiling | 263/322 (81.68%) | 259/322 | 1,645 |
+| Women | Spread | Linear margin, 55% market confidence ceiling | 285/438 (65.07%) | 282/438 | 1,529 |
+| Women | Total | Prior-season team residual | 332/519 (63.97%) | 326/519 | 1,448 |
 
-| Division | Market | Best observed correct / graded | Matched Kalshi | Weekly choice | Missing | Additional correct for 70% |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Men | Winner | 1,061/1,454 (72.97%) | 1,054/1,454 | 1,045/1,454 | 560 | 0 |
-| Men | Spread | 875/1,541 (56.78%) | 854/1,541 | 865/1,541 | 473 | 204 |
-| Men | Total | 900/1,605 (56.07%) | 881/1,605 | 877/1,605 | 409 | 224 |
-| Women | Winner | 263/322 (81.68%) | 259/322 | 261/322 | 1,645 | 0 |
-| Women | Spread | 285/438 (65.07%) | 282/438 | 282/438 | 1,529 | 22 |
-| Women | Total | 332/519 (63.97%) | 326/519 | 316/519 | 1,448 | 32 |
+These six retrospective comparisons use the same games and contracts as the Kalshi control. There are 5,879 matched game-markets, including 4,160 at exactly T−15 and 1,719 earlier. All 6,064 exclusions carry a reason. On the original pre-cutoff issues, the men's model and market scored 40 vs 42 of 54 winners, 11 vs 7 of 16 spreads and 9 vs 12 of 22 totals. The women's results were 39 vs 39 of 47, 1 vs 4 of 6 and 6 vs 6 of 12. Both winner replays reached 70%. No spread or total reached 70%.
 
-Both winner panels reached 70%. The observed spread and total leaders in each division remain below 70%. Exact-cutoff certified women’s spreads scored **62/102** versus **55/102**, and certified totals scored **47/71** versus **40/71**. The required prior-season validation has yet to establish a predictive champion. [All six current scorecards, proof tiers, weekly elections and every missing game](../research/2026-12-08-archive-committees-200/campus-16/README.md) · [Earlier signed 10:33–10:34 production comparison](2026-12-08/quotes-1039/validation.md) · [Previous 10:00 validation and 81 recovered controls](2026-12-08/control-recoveries.md)
+[Exact and certified comparisons and every game-level row](../research/2026-12-08-through-213/README.md) · [Which historical feature and model comparisons had direct evidence?](../research/2026-12-08-through-213/historical-methods.md) · [Follow-up on NFL #214 and NBA #215](../research/2026-12-08-through-213/post213/README.md) · [All 157 original decisions and clocks](../research/2026-12-08-original-cutoff-issues/README.md)
 
-The entry 195 receiver tested 36 calibration scorecards. The feature audit registered 1,241 men’s and 656 women’s feature-pair recipes. Ninety distinct men’s games had overlapping direct forecasts. Women had no eligible two-forecast overlap. [Entry 195 original and transferred methods, replay eligibility and evidence by division](../research/2026-12-08-live-cutoff-and-transfer-195/README.md)
+## Current shared owner release
+
+The executable qualified in 7/7 real scenarios with 26/26 replay table comparisons and 47/47 package tests. The digest-guarded launcher and executable are installed in the shared Space, with readback at 1:01:52 PM Pacific. [Verified handoff, all stages and digests](2026-12-08/weekly-dashboard-owner.md) · [Verification receipt](2026-12-08/weekly-dashboard-owner-verification.json)
+
+| Stage and substage | Complete | Remaining |
+| --- | ---: | ---: |
+| Most recent owner-launched run, stages | 16/16 | 0 |
+| Men’s provider queue | 2,181/2,181 | 0 |
+| Women’s provider queue | 860/860 | 0 |
+| NCAA division-date scoreboards | 392/392 | 0 |
+| Kalshi listing pages | 12/12 | 0 |
+| Subscriber receipt readbacks, including 76 event menus | 80/80 | 0 |
+| Board slots with a pick or named gap | 1,914/1,914 | 0 |
+| Completed game-market rows checked | 11,943/11,943 | 0 |
+| Weekly division pages | 42/42 | 0 |
+| Package tests | 47/47 | 0 |
+| Real release scenarios | 7/7 | 0 |
+| Independently compared replay tables | 26/26 | 0 |
+
+## Previous editions
+
+[Full index before this release, including earlier December 8 boards, controls and sources](https://github.com/alvaromendizabal/sports-edge-lab/blob/a3dbf60f44e4e91f032740c91117c4f5d9624ef9/docs/ncaa/v15/current/README.md)
 
 ## December 8 as-issued results
 
@@ -104,9 +105,9 @@ The 9:56 a.m. production-checkpoint replay recovered West Virginia–Auburn as o
 
 The recovered-price study reconstructed 13 men’s decisions by applying earlier signed score forecasts to the same native contracts. Spreads scored 5/6 against Kalshi’s 3/6 and totals scored 2/7 against 4/7. Women’s additional source rows yielded zero signed, same-contract decisions. These historical reconstructions have their own denominators. [All 13 paired decisions](2026-12-08/season-directory/evidence/cache-reconstructed-grades.csv) · [All 1,017 updated source checks and gaps](2026-12-08/season-directory/evidence/recovered-provider-cutoffs-0916.csv.gz) · [Four additional full menus and their separate market controls](2026-12-08/season-directory/expanded-menus/README.md)
 
-## Shared owner release
+## Earlier shared owner releases
 
-The current shared executable passed **7/7 actual qualification cases** and 43 package tests. Its 12 division returns included both signed production-checkpoint replays. The executable SHA-256 is `09235e129ca08e5cf81e91ba04de0967d89acad731f23d67ef018f2629ab5a89`. Both guarded launch pointers passed independent readback at **12:17:45 p.m. Pacific**. The next main run is reserved for the owner. [Final handoff, executable and launcher digests, 157 original cutoff comparisons and stage logging](2026-12-08/shared-owner-2026-12-08-final.md) · [Machine-readable checks and return digests](2026-12-08/shared-owner-2026-12-08-final-verification.json)
+The preceding shared executable passed **7/7 actual qualification cases** and 43 package tests. Its 12 division returns included both signed production-checkpoint replays. The executable SHA-256 is `09235e129ca08e5cf81e91ba04de0967d89acad731f23d67ef018f2629ab5a89`. Both guarded launch pointers passed independent readback at **12:17:45 p.m. Pacific**. The next main run is reserved for the owner. [Final handoff, executable and launcher digests, 157 original cutoff comparisons and stage logging](2026-12-08/shared-owner-2026-12-08-final.md) · [Machine-readable checks and return digests](2026-12-08/shared-owner-2026-12-08-final-verification.json)
 
 The preceding shared owner passed 7/7 actual qualification runs with 12 division returns, 43 packaged tests and 318 verified members. The guarded executable and shared launch pointers passed readback at 11:09:08 AM Pacific. Its signed production-checkpoint replay completed 2,152/2,152 men’s and 860/860 women’s provider tasks. The owner subsequently launched this release. Both division queues finished. [Earlier release digests and readiness proof](2026-12-08/shared-owner-season-comparisons.md)
 
@@ -121,3 +122,4 @@ The December 7 closeout included 3,487 signed forecasts, 13,122 archive scorecar
 The required two-prior-season evaluation has yet to establish a model champion for either division. The 2024–25 spread and total cohorts contain zero eligible contracts because these products launched in November 2025. Current-season leaders remain selection-exposed. [Prior-season evidence](historical.md) · [Proven contract selections](proven-best.md) · [Best-observed results](best-observed.md)
 
 [December 7 issue with original daily grades and release history](https://github.com/alvaromendizabal/sports-edge-lab/blob/0abfa0df3856121fd0128265041498eb7d31331e/docs/ncaa/v15/current/README.md) · [Original issue and payout records](pregame-quote-issue-verification-dec07-2229.csv) · [Previous as-issued scorecards](as-issued-scorecards-dec07-2230.csv) · [December 7 Space-qualified owner build and launch record](launch.md)
+

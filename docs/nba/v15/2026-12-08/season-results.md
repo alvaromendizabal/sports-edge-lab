@@ -1,10 +1,14 @@
 # NBA season results and latest picks
 
+**[Open the NBA season dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/)** · [Browse by week](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#games) · [Compare performance](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#performance) · [Run progress](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#progress)
+
+The December 8 dashboard covers **1,231 fixtures across 25 weeks**. All 340 finals show the model pick, Kalshi pick and settlement for winner, spread and total. The score archive includes 16 original pregame projections and 324 reconstructions from dated inputs. A separate forward pass produced scores for 890 scheduled matchups. The remaining Cup slot awaits its participants. The 12:36:52 p.m. Pacific issue covers all 43 fixtures from December 8–15. [Every week on GitHub](weeks/README.md) · [Updated fixture CSV](all-games-and-results.csv) · [Cross-sport validation](../research/2026-12-08-fbs-return/README.md)
+
 **[Download all 1,231 games, contract grades and available picks in one CSV](all-games-and-results.csv)** · [Browse a game by date](games/README.md) · [Open the December 8–15 board](upcoming.md)
 
-The December 8, 11:58 a.m. Pacific edition contains 340 finals and 891 scheduled fixtures. Each final has three grades, with both model and Kalshi evaluated on the same contract. The spread and total maximize the smaller of the two gross payouts in the available menu, without a floor or cap.
+The December 8 season census contains 340 finals and 891 scheduled fixtures. Each final has three grades, with both model and Kalshi evaluated on the same contract. The spread and total maximize the smaller of the two gross payouts in the available menu, without a floor or cap.
 
-| Market | Best observed model | Model | Kalshi | Correct calls short of 70% |
+| Market | Primary archive leader | Model | Kalshi | Correct calls short of 70% |
 |---|---|---:|---:|---:|
 | Winner | Weekly market correction using archived family probabilities, tied with its full version | 235/340 (69.12%) | 226/340 (66.47%) | 3 |
 | Spread | NFL team-score tail, blended equally with the NBA market | 196/340 (57.65%) | 185/340 (54.41%) | 42 |
@@ -12,11 +16,21 @@ The December 8, 11:58 a.m. Pacific edition contains 340 finals and 891 scheduled
 
 Both winning methods fit on prior settled weeks and used Kalshi during the first 43 games. The family-only version changed 17 Kalshi picks and won 13 of those disagreements. The full version changed 31 and won 20. They disagree on 16 games. The earlier basketball-only PyTorch model scored 234/340. Across 20,000 resamples of the 47 Pacific game dates, the descriptive 95% interval for the family-only lift was +0.32 to +4.72 percentage points. The full model’s interval was −0.65 to +6.10 points. Both intervals follow model selection on this season, and neither represents independently issued live picks. [Paired comparison](winner-paired-uncertainty.csv) **Predictive superiority remains unproven.** Earlier-season nominees scored 226, 162 and 195 across these same 340 games. The published pregame board has four settled, matched issues per market. Those picks scored 2/4, 2/4 and 1/4 against Kalshi’s 3/4, 4/4 and 3/4. [Full model definitions, ties and paired uncertainty](closest-matched/README.md)
 
+## Winner result under a different historical source rule
+
+A separately registered NBA score-distribution challenger reached **237/340 (69.71%)** on winners against Kalshi's **226/340 (66.47%)**. It made 152 direct decisions from scores recovered using time-stamped Kalshi settlements. On the other 188 games it used Kalshi's side. The direct decisions scored 99/152 against 88/152. The same rule scored 224/340 using official NBA score timestamps (262 direct decisions) and 219/340 using ESPN final-action timestamps (253 direct decisions). The earlier 238/340 count changed after the replay used verified HTTP retrieval times for five schedule records. The corrected exchange-source result is one call short of 70%. These retrospective results measure sensitivity to the historical inputs. The two corrections fitted on prior weeks remain the primary archive leaders at 235/340.
+
+[Compare the three historical input rules and their matched decisions on the dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#performance?cohort=witness) · [Score projection audit on GitHub](../research/2026-12-08-fbs-return/projection-performance.md)
+
+[Every source-specific model and Kalshi decision](../research/2026-12-08-fbs-return/score-source-decisions.csv) · [Weekly and evidence-matched comparisons](../research/2026-12-08-fbs-return/score-source-comparisons.csv)
+
 ## Decisions that differed from Kalshi
 
 The representative family-only winner policy agreed with Kalshi on 323 games. In the other 17 games, it was right 13 times. On spreads it was right on 83 of 155 disagreements. On totals the representative tied leader was right on 34 of 59 disagreements. The baseline and model share the same outcome on all other picks. [All 231 disagreements with prices, dates and results](model-kalshi-disagreements.csv)
 
 ## New validation
+
+The next two register reviews, through entries 213 and 220, added 69 full-season comparisons and 23,460 matched decisions. The comparison across three score sources and three markets above is reported separately. [FBS and concurrent project comparisons](../research/2026-12-08-fbs-return/README.md) · [Score-source comparison](../research/2026-12-08-fbs-return/projection-performance.md)
 
 All 49,082 archived policy decisions were repriced first. Every compared probability, vote, grade and lineage field matched the recovered production checkpoint. The new validations added 114 full-season scorecards and 38,760 game-level decisions. These comprise 18 family-election comparisons, 48 continuous-forecast comparisons, 42 weekly calibration and NCAA transfer comparisons, and six sports-only or signed-object comparisons. The season aggregates were visible when the tests were designed.
 
@@ -40,7 +54,7 @@ A later registered transfer from the NFL added 42 comparisons and 14,280 held ga
 
 ## What prices exist
 
-The 11:34 a.m. Pacific sweep of the five venue calendars returned 1,558 in-season events matching 360 games. Every final had winner, spread and total listings. Of the 891 scheduled games, 20 had at least one listed event and 871 had none. In the eight-day board, the subscription returned 103 two-sided pairs across two games, including alternates. Six fresh picks used 11:58:50 a.m. Pacific quotes and were issued at 11:58:54. Eighteen earlier contract picks retain their issue times. Each of the other 105 market slots has its missing input, and 22 have a standalone winner forecast. [Season listing census](season-event-census/README.md) · [All quote and issue times](full-eight-day-slate.csv)
+The December 8 sweep of the five venue calendars returned 1,558 in-season events matching 360 games. Every final had winner, spread and total listings. Of the 891 scheduled games, 20 had at least one listed event and 871 had none. The latest eight-day subscription capture returned 100 two-sided pairs across two games, including alternates. Six fresh picks used December 8 quotes from 12:36:30 p.m. Pacific and were issued at 12:36:52 p.m. Pacific. Eighteen earlier contract picks retain their issue times. Each of the other 105 market slots has its missing input, and 22 have a standalone winner forecast. [Season listing census](season-event-census/README.md) · [All quote and issue times](full-eight-day-slate.csv)
 
 Of the 340 finals, 338 have verified numerical prices at exact T−15 for all three markets. Brooklyn at Chicago and Golden State at New Orleans use the 00:40:36 UTC subscription snapshot, 4 minutes 24 seconds before the 00:45:00 cutoff. The following snapshot arrived 36 seconds after the cutoff. For 259 spreads and 126 totals, the evidence also proves the best two-sided payout over the entire native menu. The best observed model on those contracts scored 155/259 against 148/259 and 74/126 against 72/126, respectively. [Every winner, spread and total with missing exact-price or market-wide evidence](cutoff-evidence-gaps.csv) · [Original per-strike coverage and proof cohorts](all-season-scorecard.md)
 

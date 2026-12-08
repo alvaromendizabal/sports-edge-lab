@@ -1,5 +1,29 @@
 # Launch the verified NBA V15 owner
 
+## R11 for the NBA SageMaker Space
+
+The installed shortcut follows the prepared release, verifies the launcher and checks the executable's SHA-256 before it starts. From any directory in the NBA Space terminal, run:
+
+```bash
+bash "$HOME/RUN_NBA_V15.sh"
+```
+
+To pin this invocation to R11, run the entire block together:
+
+```bash
+expected=88cf52fdeb19f1bb0875863bf16eae3ca1a02b72bf866c5bc608b94434dd658e
+owner_file="$HOME/sports-edge-lab-work/nba/tools/v15/$expected/nba_v15_owner_r1.pyz"
+printf '%s  %s\n' "$expected" "$owner_file" | sha256sum --check --strict - &&
+  /opt/conda/bin/python -I -u "$owner_file" --cores auto --max-workers 42 --max-compute-cost-usd 200
+```
+
+The owner publishes current pregame picks, then reprices saved score laws and evaluates registered challengers on the season's matched contracts. Its final GitHub update includes all scheduled fixtures, leaderboard and game files, and a measured stage-by-stage progress summary for the dashboard. It saves and exits when the available work is complete.
+
+[Release checks and qualification outcomes](2026-12-08/release-88cf52fdeb19.md) · [Dashboard data and run progress](owner-runs/current-season.json) · [Latest pregame board](owner-runs/current-board.md)
+
+<details>
+<summary>Previous releases</summary>
+
 ## R10.1 for SageMaker
 
 Paste this block into the NBA SageMaker Space terminal from any directory. It checks the installed executable against the prepared release and starts the main run.
@@ -131,5 +155,7 @@ The earlier candidate failed when a one-game total produced a Boolean count. The
 The owner prints completed units, total units, remaining counts and a ten-second resource heartbeat. Each nested activity has a stage, step and substep number. An interruption saves a verified progress journal.
 
 [Latest picks and issue times](owner-runs/current-board.md) · [All completed fixtures and missing quotes](2026-12-07/validation-0417/completed-fixtures.csv) · [Matched accuracy](2026-12-07/release-147/matched-scorecard.csv) · [All 147 registered research findings](2026-12-07/transfer-147/register-001-147.csv)
+
+</details>
 
 </details>

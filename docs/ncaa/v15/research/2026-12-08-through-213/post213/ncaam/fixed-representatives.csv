@@ -1,0 +1,19 @@
+league,market,subset,representative,model_correct,kalshi_correct,graded,model_only,kalshi_only
+ncaam,winner,paired,weekly score,1062,1054,1454,20,12
+ncaam,winner,exact,weekly score,589,586,818,11,8
+ncaam,winner,strict,weekly score,589,586,818,11,8
+ncaam,winner,all_three_paired,weekly score,1034,1027,1426,19,12
+ncaam,winner,all_three_exact,weekly score,561,557,780,11,7
+ncaam,winner,all_three_strict,weekly score,32,31,47,1,0
+ncaam,spread,paired,weekly score,877,854,1541,178,155
+ncaam,spread,exact,weekly score,690,671,1189,130,111
+ncaam,spread,strict,weekly score,108,100,198,29,21
+ncaam,spread,all_three_paired,weekly score,814,795,1426,166,147
+ncaam,spread,all_three_exact,weekly score,459,452,780,85,78
+ncaam,spread,all_three_strict,weekly score,24,25,47,5,6
+ncaam,total,paired,saved_points_else_earlier_scores,900,881,1605,107,88
+ncaam,total,exact,saved_points_else_earlier_scores,680,680,1206,0,0
+ncaam,total,strict,saved_points_else_earlier_scores,99,99,189,0,0
+ncaam,total,all_three_paired,saved_points_else_earlier_scores,790,775,1426,88,73
+ncaam,total,all_three_exact,saved_points_else_earlier_scores,435,435,780,0,0
+ncaam,total,all_three_strict,saved_points_else_earlier_scores,28,28,47,0,0

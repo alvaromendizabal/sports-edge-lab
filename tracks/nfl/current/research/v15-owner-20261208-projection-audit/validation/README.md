@@ -1,5 +1,15 @@
 # How the NFL dashboard’s projected scores performed
 
+The full **integer probability distributions** from both selected model heads have now been reconstructed for every one of the 272 regular-season fixtures. At the 193 completed fixtures' actual Kalshi lines, selecting the higher-probability side gives **126/192 winners (65.63%), 95/193 spreads (49.22%) and 98/193 totals (50.78%)**. The matched Kalshi control scored **130/192, 100/193 and 101/193**. These are historical same-fit predictions. Thirteen games also have separately timestamped live forecasts. [Every original-model probability on all 579 named game markets](n231-pmf-game-markets.csv) · [Probability-model scorecards](n231-pmf-scorecards.csv)
+
+| Probability decisions | Winner | Spread | Total |
+| --- | ---: | ---: | ---: |
+| Latest paired observation at or before T−15 | 126/192 | 95/193 | 98/193 |
+| Exact native T−15 | 125/191 | 94/192 | 97/192 |
+| Certified market-wide exact T−15 | 125/191 | 88/178 | 87/175 |
+
+The original frozen coefficient files and paired source features were recovered. Applying the original inference code reproduced every archived mean, standard deviation and 10th, 50th and 90th percentile over both heads, as well as every win and tie probability in the margin model. The maximum difference across those archived checks was **0.0**. Summing actual discrete probability mass at the signed strike gives the reported directions. Every spread and total strike was a half-point, and zero signed probabilities were within 1e−12 of 50%. All 193 spread and total directions agreed with the archived median rule. The Week 5 Giants–Commanders forecast is displayed with its probability and official tie, with no binary grade. [Reconstruction receipt](n231-pmf-verification.json)
+
 The N231 models behind 14 of the 15 Week 14 scoreboards picked **126/192 winners (65.63%)**, **95/193 spreads (49.22%)** and **94/193 totals (48.70%)** when their archived mean score projections were compared with the actual named contracts. Kalshi’s shorter-payout side scored **130/192**, **100/193** and **101/193** on those same contracts. The recovered winner probabilities also scored 126/192. Comparing the archived integer medians with the strike produced 95/193 spreads and 98/193 totals. The fitted heads and point projections are available for every one of the 193 completed games. The Giants–Commanders Week 5 tie accounts for the single ungraded winner. [All 193 games, projected team points, signed lines and outcomes](n231-archive-game-markets.csv) · [Every scorecard](n231-archive-scorecards.csv)
 
 | Population and decision rule | Winner | Spread | Total |
@@ -14,7 +24,7 @@ The N231 models behind 14 of the 15 Week 14 scoreboards picked **126/192 winners
 | Exact T−15, archived score median at the strike | See winner probabilities above | 94/192 | 97/192 |
 | Certified T−15, archived score median at the strike | See winner probabilities above | 88/178 | 87/175 |
 
-The reconstructed mean total and the median total chose opposite sides on 14 games. The median gained four net correct calls. The saved summaries include the required win, home and tie probabilities for outright forecasts, plus means and quantiles for margin and total. They do not store the full curve at arbitrary spread/total strikes. Reported whole-number medians were compared with the named half-point strikes, without inventing a probability. On the entire played schedule the projected margin had a mean absolute error of **9.78 points** and the projected total **11.34 points**. [Matrix sources and fit identities](n231-source-matrices.csv) · [Calculation receipt](n231-archive-verification.json)
+The reconstructed mean total and the median total chose opposite sides on 14 games. The median gained four net correct calls. The saved summaries include the required win, home and tie probabilities for outright forecasts, plus means and quantiles for margin and total. The compact summaries supported an earlier median check. The separately reconstructed probability matrices provide the full curve at each signed strike. On the entire played schedule the projected margin had a mean absolute error of **9.78 points** and the projected total **11.34 points**. [Matrix sources and fit identities](n231-source-matrices.csv) · [Calculation receipt](n231-archive-verification.json)
 
 ## Which score model appears on the board
 

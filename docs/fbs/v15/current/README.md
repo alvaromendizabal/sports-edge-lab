@@ -1,6 +1,6 @@
 # FBS 2026 held-game validation
 
-[All 949 fixtures by week](../weekly/README.md) · [Launch qualified V179](../owner-runs/v179-qualified/README.md) · [V178 release](../owner-runs/v178-qualified/README.md) · [All-season winner comparison and model audit](../research/2026-12-08-complete-season-v178/README.md) · [Every signed model leader](../research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Latest pregame picks](../forward/week.md)
+[All 949 fixtures by week](../weekly/README.md) · [V180 cross-sport results and 217-method register](../research/2026-12-08-v180-registered-receivers/README.md) · [Launch qualified V180](../owner-runs/v180-qualified/README.md) · [V179 release](../owner-runs/v179-qualified/README.md) · [V178 release](../owner-runs/v178-qualified/README.md) · [All-season winner comparison and model audit](../research/2026-12-08-complete-season-v178/README.md) · [Every signed model leader](../research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Latest pregame picks](../forward/week.md)
 
 <!-- FBS_ACTIVE_COMPARISON -->
 **Latest two-sided prices at or before T−15**
@@ -14,6 +14,8 @@
 Twelve registered winner settings tied at 695/890. Seven archive-confirmation settings, four confidence settings and the forecast-only preseason stack produced five distinct sets of picks. The stack was calibrated on 2025 FBS outcomes. All 65 previously unresolved comparisons that could have tied or exceeded a leader have been graded.
 
 The highest observed policies were ranked on 2026 outcomes. Independent validation has yet to establish a best model.
+
+The registered preseason stack with a saved football fallback scored **706/901** on all outright outcomes. It retained all 890 paired decisions (695 correct) and supplied 11 correct calls on the remaining games. [All 901 directions and evidence](../research/2026-12-08-three-market-matched/README.md)
 
 On all 901 finals, native calibration and `ridge2020/half_book_margin/192` each scored **704/901** on their archived team picks. Kalshi scored **703/901** using the same last-positive-volume-trade rule in every game. The 11 games without opposing winner asks are included in this directional comparison. [All-season validation, source rule and matched disagreements](../research/2026-12-08-complete-season-v178/README.md)
 

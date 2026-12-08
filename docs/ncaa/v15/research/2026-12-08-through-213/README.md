@@ -1,5 +1,9 @@
 # NCAA scorecards through transfer 213
 
+[Subsequent NFL 214 and NBA 215 receiving results, including all three markets on the same verified fixtures](post213/README.md)
+
+[Which historical features, ablations, ensembles, calibrations and cross-sport methods had enough direct NCAA evidence?](historical-methods.md)
+
 The weekly college score correction took first place on the men's winner and spread panels. It added one correct winner and two correct spreads over the previously published leaders on identical contracts. It fitted a price adjustment each Monday using only settlements already witnessed. Model choice across the whole season is retrospective. There are zero independently issued decisions for the new policies.
 
 | Division | Market | Best observed | Same-contract Kalshi | Exact quote, best vs Kalshi | Verified winner or certified full menu, best vs Kalshi |
@@ -32,3 +36,5 @@ At T−120, the NCAA shrink-five scoring forecast and earlier observed forecast-
 | 212–213 | Repriced the 2,497 men's and 990 women's frozen archived objects and allowed canonical-track members committed in time for the receiving forecast. An unambiguous parent rule reunites raw and calibrated archive variants. The complete two-family median required linear plus Extra Trees. The next variants also required PyTorch and histogram gradient boosting. Women's joint support was 62 winners, 85 spreads and 93 totals for two families, and zero for the three- and four-family variants. All 162 aggregate cards retain full denominators with explicit direct and fallback results. The archive labels the previously examined feature objects as unqualified reconstructions. |
 
 Both owners repriced previously saved forecasts before new acquisition, at 20:23:18Z for men and 20:23:10Z for women on December 8. All 5,879 selected two-sided prices, settlement controls, quote clocks, snapshot clocks and identifiers were independently joined back to the original signed rows. There were 6,064 missing game/markets. The verifier recounted the 52,911 held directions and 126 weekly fit records. Flipping the last held week's outcomes changed zero votes in either competition. The issue column identifies any actual earlier college score forecast. The separate receiving-policy issue column is blank for every newly reconstructed comparison. [Frozen receiving registration](registration.md) · [Independent verifier](verify.py) · [Verification results](verification.json)
+
+[Follow-up on all 34 historical subscriber start or schedule-witness discrepancies](historical-clock-audit.md) · [Global NCAA receiving results 216–217](https://github.com/alvaromendizabal/sports-edge-lab/commit/5a961ad4ea082e0e02ef7f0994c4896e4186b2e7)

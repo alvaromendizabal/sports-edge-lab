@@ -30,7 +30,13 @@ The N231 archive recovered from both original fitted models covers 193/193 games
 | Spread | 95/193 · 100/193 | 94/192 · 99/192 | 88/178 · 91/178 |
 | Total | 94/193 · 101/193 | 93/192 · 101/192 | 83/175 · 89/175 |
 
+The two complete fitted distributions have also been recovered for all 272 fixtures. The original inference code reproduces the archived means, standard deviations and quantiles for both outputs and the away-win, home-win and tie probabilities. Pricing the actual native contract from the distribution gives **126/192 winners, 95/193 spreads and 98/193 totals**. On exact prices the counts are 125/191, 94/192 and 97/192, and on certified contracts they are 125/191, 88/178 and 87/175. The extra four observed totals relative to the mean-score rule arise from choosing the side with higher probability at the strike. All played-game probabilities are retrospective reconstructions unless the separate original issue field is populated. [All-game probabilities and actual selections](validation/n231-pmf-game-markets.csv) · [Same-contract scorecards](validation/n231-pmf-scorecards.csv)
+
+The standalone probability-program SHA-256 is `dadf580a71b40f2f17716d07bf5a2451e62f70f4d89e0c7eeb4061c6249019df`. Two runs in the owner Space returned identical files on the signed ledger. The same program runs automatically from the delivered offline replay command. [Probability program qualification](probability-companion-qualification.json)
+
 Thirteen games retain original pregame probability distributions. On those 13 the original N231 forecast got 8 winners, 4 spreads and 8 totals correct. The control had identical counts. One completed game also has independent pre-cutoff side issues on all three observed contracts, Dallas–Seattle. The primary won all three, the frozen rule won the winner, and Kalshi won the winner and spread. Independent exact and certified contract grades stand at zero. Same-season retrospective selection does not establish a forward performance guarantee.
+
+A separately registered diagnostic deliberately reverses the Extra Trees totals prediction. It scored 122/193 observed, 122/192 exact (63.54%), and 110/175 certified, against 101/193, 101/192 and 89/175 for the control. The registration designates it as a negative control. It has no original prospective totals issues on this evaluation. [Diagnostic registration and counts](totals-negative-control.csv)
 
 The latest project and cross-sport review includes registered methods through entry 213, earlier-season calibration and feature blocks, blending, completeness and fallback ablations, committees and settled-week elections. The new receiver comparison generated 351 scorecards. Its strongest observed counts were 131/192, 102/193 and 113/193. The archived N231 comparison adds 83 scorecards covering the 2025 and 2026 observations and forecast variants. The 70% target is reached for reviewed winners. At the current exact denominator, spreads would need 20 more correct calls and totals 17.
 
@@ -38,13 +44,17 @@ The latest project and cross-sport review includes registered methods through en
 
 ## Fixtures and provider availability
 
+[All 272 reconstructed N231 scorelines and all 79 dated upcoming primary forecasts](272-archived-score-projections.csv) are available together. The archive carries a separate per-fixture issue field.
+
 The fixture board lists 272 named regular-season and 49 preseason fixtures, plus 13 postseason slots awaiting participants. The native catalog lists full-game markets for 224 regular-season and 49 preseason games. The exchange inventory covers 12,604 contracts across the named fixtures. At the 12:28 p.m. Pacific paid refresh, 21 upcoming provider event IDs were listed, including six Week 15 games. All 79 outstanding regular-season fixture IDs were checked directly. In the December 8–15 window, 15 games have 45 primary picks. Of the 45, 28 had a current compatible pair and 17 retained earlier original issues. Twenty follow-up historical requests found no newer eligible pair for the retained selections. All 49 preseason paid snapshots were checked at or before the cutoff. None supplied a qualifying Kalshi pair or an archived original preseason model pick.
 
 ## Execution and progress
 
 The 12:07 p.m. production return completed all 48 substages and 29,402/29,402 science jobs. It repriced the 579 completed market records. The old 152/786 counter counted resolved rows of the 2025 archive. There were 262 additional fixtures with three markets apiece. Of the other 634 rows, six had evidence gaps and 628 lacked a grade from that archive. This stage had zero live quote jobs. The new progress display shows the number examined, number resolved and paid-provider work independently. It also records probe counts, remaining work, cache hits and failed transport attempts.
 
-[History and progress](history-progress.html) · [Release manifest and SHA-256](release-manifest.json) · [Launcher](launch-nfl-owner-7171cda3955c.sh)
+[History and progress](history-progress.html) · [Completed 49-step progress view](terminal-progress.html) · [Release manifest and SHA-256](release-manifest.json) · [Launcher](launch-nfl-owner-7171cda3955c.sh)
+
+Both bounded native qualifications completed 7/7 stages, 49/49 substages, 11/11 registered studies and 27,767/27,767 scientific jobs. Warm replay reused all 11 registered studies. All six compared output hashes matched. Both runs used the saved paid capture with zero live requests and preserved the production checkpoint. [Native cold and warm qualification](native-qualification.json) · [Launcher and input-change tests](input-change-tests.json)
 
 Run the installed command in the NFL SageMaker owner Space when ready.
 

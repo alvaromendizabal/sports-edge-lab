@@ -1,0 +1,91 @@
+league,market,policy,subset,correct,graded,kalshi_correct,direct,direct_correct,direct_kalshi,model_only,kalshi_only
+ncaam,winner,same-law mean,paired,1052,1454,1054,165,118,120,9,11
+ncaam,winner,same-law median,paired,1054,1454,1054,165,120,120,8,8
+ncaam,winner,same-law probability,paired,1052,1454,1054,165,118,120,9,11
+ncaam,winner,recorded two-recipe median T-120,paired,1054,1454,1054,153,112,112,8,8
+ncaam,winner,recorded three-recipe median T-120,paired,1054,1454,1054,0,0,0,0,0
+ncaam,winner,same-law mean,exact,582,818,586,116,80,84,6,10
+ncaam,winner,same-law median,exact,585,818,586,116,83,84,6,7
+ncaam,winner,same-law probability,exact,582,818,586,116,80,84,6,10
+ncaam,winner,recorded two-recipe median T-120,exact,586,818,586,105,76,76,7,7
+ncaam,winner,recorded three-recipe median T-120,exact,586,818,586,0,0,0,0,0
+ncaam,winner,same-law mean,strict,582,818,586,116,80,84,6,10
+ncaam,winner,same-law median,strict,585,818,586,116,83,84,6,7
+ncaam,winner,same-law probability,strict,582,818,586,116,80,84,6,10
+ncaam,winner,recorded two-recipe median T-120,strict,586,818,586,105,76,76,7,7
+ncaam,winner,recorded three-recipe median T-120,strict,586,818,586,0,0,0,0,0
+ncaam,winner,same-law mean,all_three_paired,1025,1426,1027,161,114,116,9,11
+ncaam,winner,same-law median,all_three_paired,1027,1426,1027,161,116,116,8,8
+ncaam,winner,same-law probability,all_three_paired,1025,1426,1027,161,114,116,9,11
+ncaam,winner,recorded two-recipe median T-120,all_three_paired,1027,1426,1027,149,108,108,8,8
+ncaam,winner,recorded three-recipe median T-120,all_three_paired,1027,1426,1027,0,0,0,0,0
+ncaam,winner,same-law mean,all_three_exact,554,780,557,114,79,82,6,9
+ncaam,winner,same-law median,all_three_exact,556,780,557,114,81,82,6,7
+ncaam,winner,same-law probability,all_three_exact,554,780,557,114,79,82,6,9
+ncaam,winner,recorded two-recipe median T-120,all_three_exact,557,780,557,103,74,74,7,7
+ncaam,winner,recorded three-recipe median T-120,all_three_exact,557,780,557,0,0,0,0,0
+ncaam,winner,same-law mean,all_three_strict,32,47,31,25,19,18,2,1
+ncaam,winner,same-law median,all_three_strict,33,47,31,25,20,18,2,0
+ncaam,winner,same-law probability,all_three_strict,32,47,31,25,19,18,2,1
+ncaam,winner,recorded two-recipe median T-120,all_three_strict,33,47,31,23,18,16,3,1
+ncaam,winner,recorded three-recipe median T-120,all_three_strict,31,47,31,0,0,0,0,0
+ncaam,spread,same-law mean,paired,861,1541,854,167,98,91,38,31
+ncaam,spread,same-law median,paired,861,1541,854,167,98,91,38,31
+ncaam,spread,same-law probability,paired,861,1541,854,167,98,91,38,31
+ncaam,spread,recorded two-recipe median T-120,paired,860,1541,854,154,91,85,34,28
+ncaam,spread,recorded three-recipe median T-120,paired,854,1541,854,0,0,0,0,0
+ncaam,spread,same-law mean,exact,674,1189,671,149,87,84,32,29
+ncaam,spread,same-law median,exact,674,1189,671,149,87,84,32,29
+ncaam,spread,same-law probability,exact,674,1189,671,149,87,84,32,29
+ncaam,spread,recorded two-recipe median T-120,exact,674,1189,671,136,81,78,29,26
+ncaam,spread,recorded three-recipe median T-120,exact,671,1189,671,0,0,0,0,0
+ncaam,spread,same-law mean,strict,101,198,100,88,49,48,19,18
+ncaam,spread,same-law median,strict,101,198,100,88,49,48,19,18
+ncaam,spread,same-law probability,strict,101,198,100,88,49,48,19,18
+ncaam,spread,recorded two-recipe median T-120,strict,98,198,100,76,41,43,15,17
+ncaam,spread,recorded three-recipe median T-120,strict,100,198,100,0,0,0,0,0
+ncaam,spread,same-law mean,all_three_paired,804,1426,795,161,95,86,37,28
+ncaam,spread,same-law median,all_three_paired,804,1426,795,161,95,86,37,28
+ncaam,spread,same-law probability,all_three_paired,804,1426,795,161,95,86,37,28
+ncaam,spread,recorded two-recipe median T-120,all_three_paired,802,1426,795,149,88,81,33,26
+ncaam,spread,recorded three-recipe median T-120,all_three_paired,795,1426,795,0,0,0,0,0
+ncaam,spread,same-law mean,all_three_exact,450,780,452,114,61,63,23,25
+ncaam,spread,same-law median,all_three_exact,450,780,452,114,61,63,23,25
+ncaam,spread,same-law probability,all_three_exact,450,780,452,114,61,63,23,25
+ncaam,spread,recorded two-recipe median T-120,all_three_exact,449,780,452,103,56,59,20,23
+ncaam,spread,recorded three-recipe median T-120,all_three_exact,452,780,452,0,0,0,0,0
+ncaam,spread,same-law mean,all_three_strict,27,47,25,25,13,11,7,5
+ncaam,spread,same-law median,all_three_strict,27,47,25,25,13,11,7,5
+ncaam,spread,same-law probability,all_three_strict,27,47,25,25,13,11,7,5
+ncaam,spread,recorded two-recipe median T-120,all_three_strict,25,47,25,23,11,11,5,5
+ncaam,spread,recorded three-recipe median T-120,all_three_strict,25,47,25,0,0,0,0,0
+ncaam,total,same-law mean,paired,872,1605,881,172,79,88,38,47
+ncaam,total,same-law median,paired,872,1605,881,172,79,88,38,47
+ncaam,total,same-law probability,paired,872,1605,881,172,79,88,38,47
+ncaam,total,recorded two-recipe median T-120,paired,879,1605,881,159,77,79,38,40
+ncaam,total,recorded three-recipe median T-120,paired,881,1605,881,0,0,0,0,0
+ncaam,total,same-law mean,exact,666,1206,680,150,64,78,29,43
+ncaam,total,same-law median,exact,666,1206,680,150,64,78,29,43
+ncaam,total,same-law probability,exact,666,1206,680,150,64,78,29,43
+ncaam,total,recorded two-recipe median T-120,exact,673,1206,680,137,62,69,29,36
+ncaam,total,recorded three-recipe median T-120,exact,680,1206,680,0,0,0,0,0
+ncaam,total,same-law mean,strict,94,189,99,39,17,22,9,14
+ncaam,total,same-law median,strict,94,189,99,39,17,22,9,14
+ncaam,total,same-law probability,strict,94,189,99,39,17,22,9,14
+ncaam,total,recorded two-recipe median T-120,strict,96,189,99,37,17,20,9,12
+ncaam,total,recorded three-recipe median T-120,strict,99,189,99,0,0,0,0,0
+ncaam,total,same-law mean,all_three_paired,765,1426,775,161,73,83,35,45
+ncaam,total,same-law median,all_three_paired,765,1426,775,161,73,83,35,45
+ncaam,total,same-law probability,all_three_paired,765,1426,775,161,73,83,35,45
+ncaam,total,recorded two-recipe median T-120,all_three_paired,772,1426,775,149,71,74,35,38
+ncaam,total,recorded three-recipe median T-120,all_three_paired,775,1426,775,0,0,0,0,0
+ncaam,total,same-law mean,all_three_exact,422,780,435,114,48,61,22,35
+ncaam,total,same-law median,all_three_exact,422,780,435,114,48,61,22,35
+ncaam,total,same-law probability,all_three_exact,422,780,435,114,48,61,22,35
+ncaam,total,recorded two-recipe median T-120,all_three_exact,428,780,435,103,45,52,22,29
+ncaam,total,recorded three-recipe median T-120,all_three_exact,435,780,435,0,0,0,0,0
+ncaam,total,same-law mean,all_three_strict,24,47,28,25,11,15,7,11
+ncaam,total,same-law median,all_three_strict,24,47,28,25,11,15,7,11
+ncaam,total,same-law probability,all_three_strict,24,47,28,25,11,15,7,11
+ncaam,total,recorded two-recipe median T-120,all_three_strict,26,47,28,23,11,13,7,9
+ncaam,total,recorded three-recipe median T-120,all_three_strict,28,47,28,0,0,0,0,0
