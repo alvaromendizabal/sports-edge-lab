@@ -50,5 +50,7 @@
   "frozen_table_archive_sha256": "934be3e5f825549ea2d87c6d1d420d34eb4821659f62cc72cce0265147b4a42a",
   "portable_owner_dashboard_sha256": "7d270947f763ca11bcac26fd0dda4e044121e09053237081c769def136de53be",
   "terminal_scorecards_sha256": "978514bd626d6f4cc0ea6c7fe1da86507f4a5a07216d0988780df773e9559d8f",
-  "verified_object_receipt_sha256": "57a61fcfe2742a030ca10f6c059ef6776595bed588d4e056c4a9beabba28c183"
+  "verified_object_receipt_sha256": "57a61fcfe2742a030ca10f6c059ef6776595bed588d4e056c4a9beabba28c183",
+  "handoff_status": "Superseded for deployment during reconciliation",
+  "reason": "The qualification replay recovered additional one-day and one-hour observations, and its just-before-T−15 comparison omitted a previously verified set of prices. The scorecards on this page remain the dated December 8 edition. The next prepared release reconciles both sets."
 }

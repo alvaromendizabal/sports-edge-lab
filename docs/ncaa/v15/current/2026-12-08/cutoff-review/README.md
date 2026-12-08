@@ -2,6 +2,8 @@
 
 [Open the interactive college basketball board](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/)
 
+The December 8 scorecards below remain available while the terminal and website are reconciled against an additional set of historical quotes. Exact T−15 results agree on both paths.
+
 The weekly board covers December 8–15 Pacific. Each game has three market entries, with the decision and price clocks or the input still missing. Every listed game can be traced in the full-season ledgers. A cutoff can have fewer than five ranks when fewer than five distinct sets of picks are supported on exactly the same contracts.
 
 | Competition | Official games | Finals | Kalshi games | Kalshi listings | Eight-day fixtures | Current priced picks | Newly issued | Earlier picks in started games | Missing current inputs |
