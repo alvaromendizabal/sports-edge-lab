@@ -1,0 +1,78 @@
+league,market,primary_missing_input,native_listing,missing_fixture_markets
+ncaam,spread,all returned subscriber events are bound to other fixtures,linked full-game market series event,7
+ncaam,spread,all returned subscriber events are bound to other fixtures,no confirmed full-game market series event in dated catalog,340
+ncaam,spread,bulk returned fixtures but no Kalshi market on any fixture,linked full-game market series event,1
+ncaam,spread,contemporaneous scheduled-tip witness unavailable,linked full-game market series event,5
+ncaam,spread,eligible subscriber bulk snapshot returned zero events,linked full-game market series event,5
+ncaam,spread,eligible subscriber bulk snapshot returned zero events,no confirmed full-game market series event in dated catalog,25
+ncaam,spread,identified candidate in bulk lacks quote for target market,linked full-game market series event,1
+ncaam,spread,identified candidate in bulk lacks quote for target market,no confirmed full-game market series event in dated catalog,1
+ncaam,spread,identified subscriber event has no quote for this market,linked full-game market series event,68
+ncaam,spread,identified subscriber event has no quote for this market,no confirmed full-game market series event in dated catalog,1
+ncaam,spread,nonempty subscriber snapshot has no verified identity for this fixture,linked full-game market series event,2
+ncaam,spread,nonempty subscriber snapshot has no verified identity for this fixture,no confirmed full-game market series event in dated catalog,19
+ncaam,spread,official and provider tip clocks conflict beyond verified tolerance,linked full-game market series event,3
+ncaam,spread,signed historical evaluation absent,linked full-game market series event,1
+ncaam,total,all returned subscriber events are bound to other fixtures,linked full-game market series event,7
+ncaam,total,all returned subscriber events are bound to other fixtures,no confirmed full-game market series event in dated catalog,340
+ncaam,total,bulk returned fixtures but no Kalshi market on any fixture,linked full-game market series event,1
+ncaam,total,contemporaneous scheduled-tip witness unavailable,linked full-game market series event,5
+ncaam,total,eligible subscriber bulk snapshot returned zero events,linked full-game market series event,5
+ncaam,total,eligible subscriber bulk snapshot returned zero events,no confirmed full-game market series event in dated catalog,25
+ncaam,total,identified candidate in bulk lacks quote for target market,linked full-game market series event,1
+ncaam,total,identified candidate in bulk lacks quote for target market,no confirmed full-game market series event in dated catalog,1
+ncaam,total,identified subscriber event has no quote for this market,linked full-game market series event,4
+ncaam,total,identified subscriber event has no quote for this market,no confirmed full-game market series event in dated catalog,1
+ncaam,total,nonempty subscriber snapshot has no verified identity for this fixture,linked full-game market series event,2
+ncaam,total,nonempty subscriber snapshot has no verified identity for this fixture,no confirmed full-game market series event in dated catalog,19
+ncaam,total,official and provider tip clocks conflict beyond verified tolerance,linked full-game market series event,3
+ncaam,total,signed historical evaluation absent,linked full-game market series event,1
+ncaam,winner,all returned subscriber events are bound to other fixtures,linked full-game market series event,42
+ncaam,winner,all returned subscriber events are bound to other fixtures,no confirmed full-game market series event in dated catalog,305
+ncaam,winner,bulk returned fixtures but no Kalshi market on any fixture,linked full-game market series event,1
+ncaam,winner,contemporaneous scheduled-tip witness unavailable,linked full-game market series event,5
+ncaam,winner,eligible subscriber bulk snapshot returned zero events,linked full-game market series event,11
+ncaam,winner,eligible subscriber bulk snapshot returned zero events,no confirmed full-game market series event in dated catalog,20
+ncaam,winner,equal-payout winner lacks verified native NO team,linked full-game market series event,1
+ncaam,winner,identified candidate in bulk lacks quote for target market,linked full-game market series event,1
+ncaam,winner,identified subscriber event lacks verified opposing price pair,linked full-game market series event,140
+ncaam,winner,named winner pair conflicts across contemporaneous sources,linked full-game market series event,7
+ncaam,winner,named winner pair conflicts across contemporaneous sources,no confirmed full-game market series event in dated catalog,1
+ncaam,winner,nonempty subscriber snapshot has no verified identity for this fixture,linked full-game market series event,3
+ncaam,winner,nonempty subscriber snapshot has no verified identity for this fixture,no confirmed full-game market series event in dated catalog,18
+ncaam,winner,official and provider tip clocks conflict beyond verified tolerance,linked full-game market series event,10
+ncaam,winner,signed historical evaluation absent,linked full-game market series event,1
+ncaaw,spread,all returned subscriber events are bound to other fixtures,linked full-game market series event,477
+ncaaw,spread,all returned subscriber events are bound to other fixtures,no confirmed full-game market series event in dated catalog,316
+ncaaw,spread,bulk returned fixtures but no Kalshi market on any fixture,linked full-game market series event,1
+ncaaw,spread,contemporaneous scheduled-tip witness unavailable,linked full-game market series event,1
+ncaaw,spread,eligible subscriber bulk snapshot returned zero events,linked full-game market series event,343
+ncaaw,spread,eligible subscriber bulk snapshot returned zero events,no confirmed full-game market series event in dated catalog,260
+ncaaw,spread,identified candidate in bulk lacks quote for target market,linked full-game market series event,1
+ncaaw,spread,identified subscriber event has no quote for this market,linked full-game market series event,59
+ncaaw,spread,identified subscriber event has no quote for this market,no confirmed full-game market series event in dated catalog,18
+ncaaw,spread,nonempty subscriber snapshot has no verified identity for this fixture,linked full-game market series event,27
+ncaaw,spread,nonempty subscriber snapshot has no verified identity for this fixture,no confirmed full-game market series event in dated catalog,25
+ncaaw,spread,official and provider tip clocks conflict beyond verified tolerance,linked full-game market series event,2
+ncaaw,total,all returned subscriber events are bound to other fixtures,linked full-game market series event,613
+ncaaw,total,all returned subscriber events are bound to other fixtures,no confirmed full-game market series event in dated catalog,173
+ncaaw,total,bulk returned fixtures but no Kalshi market on any fixture,linked full-game market series event,1
+ncaaw,total,eligible subscriber bulk snapshot returned zero events,linked full-game market series event,465
+ncaaw,total,eligible subscriber bulk snapshot returned zero events,no confirmed full-game market series event in dated catalog,144
+ncaaw,total,identified subscriber event has no quote for this market,linked full-game market series event,2
+ncaaw,total,identified subscriber event has no quote for this market,no confirmed full-game market series event in dated catalog,1
+ncaaw,total,nonempty subscriber snapshot has no verified identity for this fixture,linked full-game market series event,32
+ncaaw,total,nonempty subscriber snapshot has no verified identity for this fixture,no confirmed full-game market series event in dated catalog,16
+ncaaw,total,official and provider tip clocks conflict beyond verified tolerance,linked full-game market series event,6
+ncaaw,winner,all returned subscriber events are bound to other fixtures,linked full-game market series event,669
+ncaaw,winner,all returned subscriber events are bound to other fixtures,no confirmed full-game market series event in dated catalog,164
+ncaaw,winner,bulk returned fixtures but no Kalshi market on any fixture,linked full-game market series event,1
+ncaaw,winner,eligible subscriber bulk snapshot returned zero events,linked full-game market series event,487
+ncaaw,winner,eligible subscriber bulk snapshot returned zero events,no confirmed full-game market series event in dated catalog,139
+ncaaw,winner,equal-payout winner lacks verified native NO team,linked full-game market series event,1
+ncaaw,winner,identified subscriber event lacks verified opposing price pair,linked full-game market series event,108
+ncaaw,winner,named winner pair conflicts across contemporaneous sources,linked full-game market series event,2
+ncaaw,winner,named winner pair conflicts across contemporaneous sources,no confirmed full-game market series event in dated catalog,1
+ncaaw,winner,nonempty subscriber snapshot has no verified identity for this fixture,linked full-game market series event,38
+ncaaw,winner,nonempty subscriber snapshot has no verified identity for this fixture,no confirmed full-game market series event in dated catalog,16
+ncaaw,winner,official and provider tip clocks conflict beyond verified tolerance,linked full-game market series event,20

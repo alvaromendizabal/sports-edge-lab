@@ -1,0 +1,201 @@
+league,market,policy,correct,graded,kalshi_correct,original_ballots,component_support,control_elsewhere
+ncaam,spread,FBS binary-tail preset 1,852,1535,849,1378,8,1527
+ncaam,spread,FBS binary-tail preset 2,852,1535,849,1378,8,1527
+ncaam,spread,FBS binary-tail preset 3,852,1535,849,1378,8,1527
+ncaam,spread,FBS trained equal selection,846,1535,849,1378,1124,411
+ncaam,spread,FBS trained regular selection,846,1535,849,1378,1124,411
+ncaam,spread,FBS trained tournament selection,849,1535,849,1378,0,1535
+ncaam,spread,NCAA frozen law agree_with_score5_else_market,861,1535,849,1189,90,1445
+ncaam,spread,NCAA frozen law component_1_calibrated,849,1535,849,1189,149,1386
+ncaam,spread,NCAA frozen law component_1_point,849,1535,849,1189,149,1386
+ncaam,spread,NCAA frozen law component_2_calibrated,850,1535,849,1189,149,1386
+ncaam,spread,NCAA frozen law component_2_point,850,1535,849,1189,149,1386
+ncaam,spread,NCAA frozen law deployed_mix_calibrated,852,1535,849,1189,149,1386
+ncaam,spread,NCAA frozen law deployed_mix_point,852,1535,849,1189,149,1386
+ncaam,spread,NCAA frozen law equal_mix_calibrated,853,1535,849,1189,149,1386
+ncaam,spread,NCAA frozen law two_point_gate_else_market,853,1535,849,1189,102,1433
+ncaam,spread,NFL source-specific Monday preset 1,816,1535,849,1378,1076,459
+ncaam,total,FBS binary-tail preset 1,878,1599,879,1421,12,1587
+ncaam,total,FBS binary-tail preset 2,879,1599,879,1421,12,1587
+ncaam,total,FBS binary-tail preset 3,879,1599,879,1421,12,1587
+ncaam,total,FBS trained equal selection,879,1599,879,1421,0,1599
+ncaam,total,FBS trained regular selection,879,1599,879,1421,0,1599
+ncaam,total,FBS trained tournament selection,879,1599,879,1421,0,1599
+ncaam,total,NCAA frozen law agree_with_score5_else_market,869,1599,879,1206,108,1491
+ncaam,total,NCAA frozen law component_1_calibrated,865,1599,879,1206,150,1449
+ncaam,total,NCAA frozen law component_1_point,865,1599,879,1206,150,1449
+ncaam,total,NCAA frozen law component_2_calibrated,867,1599,879,1206,150,1449
+ncaam,total,NCAA frozen law component_2_point,865,1599,879,1206,150,1449
+ncaam,total,NCAA frozen law deployed_mix_calibrated,865,1599,879,1206,150,1449
+ncaam,total,NCAA frozen law deployed_mix_point,865,1599,879,1206,150,1449
+ncaam,total,NCAA frozen law equal_mix_calibrated,866,1599,879,1206,150,1449
+ncaam,total,NCAA frozen law two_point_gate_else_market,867,1599,879,1206,147,1452
+ncaam,total,NFL source-specific Monday preset 1,859,1599,879,1421,1102,497
+ncaam,winner,FBS binary-tail preset 1,1051,1448,1051,1279,12,1436
+ncaam,winner,FBS binary-tail preset 2,1052,1448,1051,1279,12,1436
+ncaam,winner,FBS binary-tail preset 3,1049,1448,1051,1279,113,1335
+ncaam,winner,FBS trained equal selection,1044,1448,1051,1279,1135,313
+ncaam,winner,FBS trained regular selection,1044,1448,1051,1279,1135,313
+ncaam,winner,FBS trained tournament selection,1044,1448,1051,1279,1135,313
+ncaam,winner,NBA winner native residual preset 1,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 10,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 11,1048,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 12,1047,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 13,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 14,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 15,1049,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 16,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 17,1048,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 18,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 19,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 2,1048,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 20,1048,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 21,1045,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 22,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 23,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 24,1049,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 25,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 26,1048,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 27,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 28,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 3,1045,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 4,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 5,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 6,1049,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 7,1050,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 8,1049,1448,1051,461,73,1375
+ncaam,winner,NBA winner native residual preset 9,1050,1448,1051,461,73,1375
+ncaam,winner,NCAA frozen law agree_with_score5_else_market,1051,1448,1051,818,91,1357
+ncaam,winner,NCAA frozen law component_1_calibrated,1046,1448,1051,818,116,1332
+ncaam,winner,NCAA frozen law component_1_point,1046,1448,1051,818,116,1332
+ncaam,winner,NCAA frozen law component_2_calibrated,1050,1448,1051,818,116,1332
+ncaam,winner,NCAA frozen law component_2_point,1050,1448,1051,818,116,1332
+ncaam,winner,NCAA frozen law deployed_mix_calibrated,1047,1448,1051,818,116,1332
+ncaam,winner,NCAA frozen law deployed_mix_point,1047,1448,1051,818,116,1332
+ncaam,winner,NCAA frozen law equal_mix_calibrated,1048,1448,1051,818,116,1332
+ncaam,winner,NCAA frozen law two_point_gate_else_market,1051,1448,1051,818,95,1353
+ncaam,winner,NFL source-specific Monday preset 1,1054,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 10,1053,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 11,1052,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 12,1050,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 13,1051,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 14,1052,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 15,1053,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 16,1050,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 17,1049,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 18,1052,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 19,1054,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 2,1054,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 20,1054,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 21,1049,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 22,1051,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 23,1051,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 24,1054,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 25,1050,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 26,1049,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 27,1053,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 28,1051,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 3,1046,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 4,1052,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 5,1051,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 6,1054,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 7,1050,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 8,1050,1448,1051,1279,277,1171
+ncaam,winner,NFL source-specific Monday preset 9,1053,1448,1051,1279,277,1171
+ncaaw,spread,FBS binary-tail preset 1,280,435,281,397,2,433
+ncaaw,spread,FBS binary-tail preset 2,280,435,281,397,2,433
+ncaaw,spread,FBS binary-tail preset 3,280,435,281,397,2,433
+ncaaw,spread,FBS trained equal selection,281,435,281,397,0,435
+ncaaw,spread,FBS trained regular selection,281,435,281,397,0,435
+ncaaw,spread,FBS trained tournament selection,265,435,281,397,155,280
+ncaaw,spread,NCAA frozen law agree_with_score5_else_market,276,435,281,374,66,369
+ncaaw,spread,NCAA frozen law component_1_calibrated,273,435,281,374,126,309
+ncaaw,spread,NCAA frozen law component_1_point,273,435,281,374,126,309
+ncaaw,spread,NCAA frozen law deployed_mix_calibrated,273,435,281,374,126,309
+ncaaw,spread,NCAA frozen law deployed_mix_point,273,435,281,374,126,309
+ncaaw,spread,NCAA frozen law equal_mix_calibrated,273,435,281,374,126,309
+ncaaw,spread,NCAA frozen law two_point_gate_else_market,274,435,281,374,118,317
+ncaaw,spread,NFL source-specific Monday preset 1,272,435,281,397,252,183
+ncaaw,total,FBS binary-tail preset 1,326,512,325,450,3,509
+ncaaw,total,FBS binary-tail preset 2,326,512,325,450,3,509
+ncaaw,total,FBS binary-tail preset 3,326,512,325,450,3,509
+ncaaw,total,FBS trained equal selection,325,512,325,450,0,512
+ncaaw,total,FBS trained regular selection,325,512,325,450,0,512
+ncaaw,total,FBS trained tournament selection,309,512,325,450,280,232
+ncaaw,total,NCAA frozen law agree_with_score5_else_market,323,512,325,377,107,405
+ncaaw,total,NCAA frozen law component_1_calibrated,324,512,325,377,132,380
+ncaaw,total,NCAA frozen law component_1_point,329,512,325,377,132,380
+ncaaw,total,NCAA frozen law deployed_mix_calibrated,324,512,325,377,132,380
+ncaaw,total,NCAA frozen law deployed_mix_point,329,512,325,377,132,380
+ncaaw,total,NCAA frozen law equal_mix_calibrated,324,512,325,377,132,380
+ncaaw,total,NCAA frozen law two_point_gate_else_market,328,512,325,377,107,405
+ncaaw,total,NFL source-specific Monday preset 1,308,512,325,450,266,246
+ncaaw,winner,FBS binary-tail preset 1,258,319,258,280,1,318
+ncaaw,winner,FBS binary-tail preset 2,258,319,258,280,0,319
+ncaaw,winner,FBS binary-tail preset 3,257,319,258,280,63,256
+ncaaw,winner,FBS trained equal selection,258,319,258,280,0,319
+ncaaw,winner,FBS trained regular selection,258,319,258,280,0,319
+ncaaw,winner,FBS trained tournament selection,258,319,258,280,0,319
+ncaaw,winner,NBA winner native residual preset 1,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 10,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 11,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 12,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 13,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 14,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 15,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 16,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 17,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 18,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 19,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 2,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 20,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 21,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 22,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 23,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 24,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 25,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 26,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 27,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 28,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 3,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 4,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 5,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 6,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 7,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 8,258,319,258,84,2,317
+ncaaw,winner,NBA winner native residual preset 9,258,319,258,84,2,317
+ncaaw,winner,NCAA frozen law agree_with_score5_else_market,255,319,258,196,47,272
+ncaaw,winner,NCAA frozen law component_1_calibrated,254,319,258,196,87,232
+ncaaw,winner,NCAA frozen law component_1_point,254,319,258,196,87,232
+ncaaw,winner,NCAA frozen law deployed_mix_calibrated,254,319,258,196,87,232
+ncaaw,winner,NCAA frozen law deployed_mix_point,254,319,258,196,87,232
+ncaaw,winner,NCAA frozen law equal_mix_calibrated,254,319,258,196,87,232
+ncaaw,winner,NCAA frozen law two_point_gate_else_market,255,319,258,196,72,247
+ncaaw,winner,NFL source-specific Monday preset 1,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 10,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 11,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 12,259,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 13,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 14,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 15,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 16,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 17,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 18,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 19,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 2,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 20,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 21,259,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 22,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 23,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 24,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 25,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 26,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 27,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 28,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 3,259,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 4,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 5,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 6,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 7,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 8,258,319,258,280,20,299
+ncaaw,winner,NFL source-specific Monday preset 9,258,319,258,280,20,299
