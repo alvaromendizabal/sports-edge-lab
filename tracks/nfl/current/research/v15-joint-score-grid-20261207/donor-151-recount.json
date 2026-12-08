@@ -1,0 +1,86 @@
+{
+  "held_calls": 6936,
+  "hold_receipts": [
+    {
+      "arm": "witnessed",
+      "reconciled_held": 2312,
+      "registration": "a5d9b4bccf7d2d06ec355025171c9033b644b119",
+      "scorecards": 36
+    },
+    {
+      "arm": "integer",
+      "reconciled_held": 2312,
+      "registration": "97a97cd622fa99c9f0ff15c57360906527b42409",
+      "scorecards": 36
+    },
+    {
+      "arm": "playoff",
+      "reconciled_held": 2312,
+      "registration": "b197ff55d62e6cf2f3426f38621728bd85e50c1b",
+      "scorecards": 36
+    }
+  ],
+  "incoming_ids": [
+    "FBS_V15_NFL_TEAM_ERROR_AND_CONFIDENCE_R1",
+    "NBA_V15_NFL_TEAM_RESIDUAL_CONFIDENCE_PAIRED_SCORE_RECEIVING_340_R1",
+    "FBS_V173_NFL_EXACT_WINNER_EXTENSION_R1",
+    "FBS_V173_NCAA_NEIGHBORS_AND_WITNESSED_TEAM_TAIL_R1"
+  ],
+  "lock_rows": 117,
+  "new_forward_issues": 0,
+  "reported_best": {
+    "certified": {
+      "spread": [
+        91,
+        178,
+        91
+      ],
+      "total": [
+        94,
+        175,
+        89
+      ],
+      "winner": [
+        130,
+        191,
+        129
+      ]
+    },
+    "exact": {
+      "spread": [
+        99,
+        192,
+        99
+      ],
+      "total": [
+        106,
+        192,
+        101
+      ],
+      "winner": [
+        130,
+        191,
+        129
+      ]
+    },
+    "observed": {
+      "spread": [
+        100,
+        193,
+        100
+      ],
+      "total": [
+        107,
+        193,
+        101
+      ],
+      "winner": [
+        131,
+        192,
+        130
+      ]
+    }
+  },
+  "scorecards": 108,
+  "source_registry_sha": "23db927ebfef924d5ff8b878632a8e7bd1ff2080"
+}

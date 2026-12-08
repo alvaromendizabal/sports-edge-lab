@@ -1,0 +1,114 @@
+{
+  "registration": "16fe8c3dbd420db7d2f58a8532f433e25f6c580e",
+  "source_register_record": 151,
+  "source_registration": "0a7c242f5f7492bdda539f082baf2100dfffb4ae",
+  "source_edition": "12e7d6734a8bdf7aa3cd880676fc1e2143a79931",
+  "policy_order": [
+    "pure_score_tail",
+    "half_score_tail_half_market",
+    "prior_signed_deployed_vote_else_half_tail_half_market"
+  ],
+  "prospective_grade_count": 0,
+  "canonical_promotions": 0,
+  "base_refits": 0,
+  "divisions": {
+    "ncaam": {
+      "held": 7338,
+      "held_cases": 22014,
+      "cards": 24,
+      "prior_triples": 1158,
+      "prior_witness_gaps": 856,
+      "weekly_eligible": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1021
+      ],
+      "full_source_eligible_fixtures": 2014,
+      "native_cache_raw_verified_bodies": 2076,
+      "official_numerical_receipts": 2013,
+      "source_archive_sha256": "10ae66bb2d15190c759dc4dec68599aaa635871ed85b49ac716274fd25c5d364",
+      "cohort_source_sha256": "aa0ced716f19d967d67a385bcf5434aee3f6901c5407d01016265fc00f7f46a3",
+      "direct_per_arm": {
+        "pure_score_tail": [
+          32,
+          0,
+          7306,
+          4392,
+          7338
+        ],
+        "half_score_tail_half_market": [
+          32,
+          0,
+          7306,
+          4394,
+          7338
+        ],
+        "prior_signed_deployed_vote_else_half_tail_half_market": [
+          32,
+          101,
+          7205,
+          4391,
+          7338
+        ]
+      }
+    },
+    "ncaaw": {
+      "held": 1716,
+      "held_cases": 5148,
+      "cards": 24,
+      "prior_triples": 341,
+      "prior_witness_gaps": 1622,
+      "weekly_eligible": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        229
+      ],
+      "full_source_eligible_fixtures": 1963,
+      "native_cache_raw_verified_bodies": 632,
+      "official_numerical_receipts": 1963,
+      "source_archive_sha256": "eec2e53ca7e0bcc008130479661ba97d1d256168074fb8b53a26ffb5117f4b99",
+      "cohort_source_sha256": "6b6b6a473366593569789f5cf7ac6ae2d3949f67073f7002ba098e7bf4c99909",
+      "direct_per_arm": {
+        "pure_score_tail": [
+          9,
+          0,
+          1707,
+          1144,
+          1716
+        ],
+        "half_score_tail_half_market": [
+          8,
+          0,
+          1708,
+          1144,
+          1716
+        ],
+        "prior_signed_deployed_vote_else_half_tail_half_market": [
+          8,
+          63,
+          1645,
+          1143,
+          1716
+        ]
+      }
+    }
+  },
+  "public_digests": {
+    "ncaam-candidate-witnesses.csv.gz": "32ad4fda30e9f2b001f5c4f473f215a5bd19e30a5ec480dcb39567c50492f6de",
+    "ncaam-decisions.csv.gz": "83e3690706f583cc1b929c9b909a30ceea733652ac0c7f54f6489ae126c01612",
+    "ncaam-missing-prior-witnesses.csv.gz": "a56693852ae7ec47f897265d57375085dca18b4857d2afee10ceb8c0bf4ef53d",
+    "ncaam-scorecards.csv": "1caf9154292f64549fbba15e6b457b207f531ff5d7bce18ff58935fb2e4753a9",
+    "ncaam-training-clocks.csv": "4bb0c719e9693b4baf2fd8ccd049b86e6c7559c11edd10a118c31ee2b2d1767b",
+    "ncaaw-candidate-witnesses.csv.gz": "682a60352ca4066dbcd3c56c5617d8f49471c4747ebcd99d6e32330101664d3f",
+    "ncaaw-decisions.csv.gz": "a6571c5e1db4fbbafcb9df4a257c9d0ecf48489103cdd3ef0988c67b0769d21a",
+    "ncaaw-missing-prior-witnesses.csv.gz": "8985b3e9296ff1f454f2ab5a4e9e89fd88fcd11a4698a651d3edb174bf5f565c",
+    "ncaaw-scorecards.csv": "9363cc889c24c491d4f851cc43b2925d2c3f37ad02e0956bf90ec5f0fbce85e0",
+    "ncaaw-training-clocks.csv": "427d3f624992b305a962706c4a3e100831fe0d4a54de712723516aeff6e2c595"
+  }
+}

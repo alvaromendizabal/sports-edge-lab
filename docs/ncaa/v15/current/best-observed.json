@@ -5,7 +5,8 @@
     "evidence": "verified",
     "full_control_population": 818,
     "control_correct": 586,
-    "models_tied": 1,
+    "complete_comparison_records": 1543,
+    "models_tied": 2,
     "top": [
       {
         "source": "Signed forecast archive",
@@ -13,49 +14,28 @@
         "n": 818,
         "c": 591,
         "control": 586,
-        "direct": 78,
-        "archive_objects": [
-          "b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea"
-        ],
+        "model_only": 8,
+        "kalshi_only": 3,
         "matched_direct": 64,
         "matched_fallback": 754,
         "direct_correct_on_matched": 53,
-        "fallback_correct_on_matched": 538
-      }
-    ],
-    "base_inventory_count_at_preceding_issue": 735,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
-  },
-  {
-    "league": "ncaam",
-    "market": "winner",
-    "evidence": "provider_observed",
-    "full_control_population": 1246,
-    "control_correct": 920,
-    "models_tied": 1,
-    "top": [
+        "fallback_correct_on_matched": 538,
+        "archive_object": "b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea"
+      },
       {
-        "source": "Signed forecast archive",
-        "policy": "frontier_7e966dcc62899e3eb61e33ad",
-        "n": 1246,
-        "c": 928,
-        "control": 920,
-        "direct": 78,
-        "archive_objects": [
-          "b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea"
-        ],
-        "matched_direct": 76,
-        "matched_fallback": 1170,
-        "direct_correct_on_matched": 66,
-        "fallback_correct_on_matched": 862
+        "source": "NFL and FBS receiving policies",
+        "policy": "confidence / best_reviewed__market/0.7/b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea",
+        "n": 818,
+        "c": 591,
+        "control": 586,
+        "model_only": 8,
+        "kalshi_only": 3,
+        "matched_direct": 33,
+        "matched_fallback": 785,
+        "direct_correct_on_matched": 26,
+        "fallback_correct_on_matched": 565
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 725,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
   },
   {
     "league": "ncaam",
@@ -63,45 +43,23 @@
     "evidence": "certified",
     "full_control_population": 198,
     "control_correct": 100,
-    "models_tied": 2,
+    "complete_comparison_records": 1241,
+    "models_tied": 1,
     "top": [
       {
-        "source": "NCAA archived opinions and NFL alternate-line transfer",
-        "policy": "agree_with_score5_else_market__else_curve",
+        "source": "NFL and FBS receiving policies",
+        "policy": "confidence / best_reviewed__curve/0.55/7c56f436d539a4793e4719f7aba7a7c31a666718d2fcd89d64b9a3f2736b085b",
         "n": 198,
-        "c": 112,
+        "c": 113,
         "control": 100,
-        "direct": 167,
-        "matched_direct": 167,
-        "matched_fallback": 31,
+        "model_only": 23,
+        "kalshi_only": 10,
+        "matched_direct": 165,
+        "matched_fallback": 33,
         "direct_correct_on_matched": 102,
-        "fallback_correct_on_matched": 10,
-        "curve_calls": 115,
-        "archived_votes": 52,
-        "model_only": 33,
-        "kalshi_only": 21
-      },
-      {
-        "source": "NCAA archived opinions and NFL alternate-line transfer",
-        "policy": "agree_with_score5_else_market__else_half_curve",
-        "n": 198,
-        "c": 112,
-        "control": 100,
-        "direct": 169,
-        "matched_direct": 169,
-        "matched_fallback": 29,
-        "direct_correct_on_matched": 103,
-        "fallback_correct_on_matched": 9,
-        "curve_calls": 117,
-        "archived_votes": 52,
-        "model_only": 24,
-        "kalshi_only": 12
+        "fallback_correct_on_matched": 11
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 394,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
   },
   {
     "league": "ncaam",
@@ -109,6 +67,7 @@
     "evidence": "observed",
     "full_control_population": 1189,
     "control_correct": 671,
+    "complete_comparison_records": 1241,
     "models_tied": 1,
     "top": [
       {
@@ -117,59 +76,14 @@
         "n": 1189,
         "c": 693,
         "control": 671,
-        "direct": 959,
+        "model_only": 68,
+        "kalshi_only": 46,
         "matched_direct": 959,
         "matched_fallback": 230,
         "direct_correct_on_matched": 563,
-        "fallback_correct_on_matched": 130,
-        "curve_calls": 869,
-        "archived_votes": 90,
-        "model_only": 68,
-        "kalshi_only": 46
+        "fallback_correct_on_matched": 130
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 394,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
-  },
-  {
-    "league": "ncaam",
-    "market": "spread",
-    "evidence": "provider_observed",
-    "full_control_population": 1124,
-    "control_correct": 618,
-    "models_tied": 2,
-    "top": [
-      {
-        "source": "Provider policies",
-        "policy": "frozen_residual_else_market",
-        "n": 1124,
-        "c": 630,
-        "control": 618,
-        "direct": 150,
-        "matched_direct": 148,
-        "matched_fallback": 976,
-        "direct_correct_on_matched": 88,
-        "fallback_correct_on_matched": 542
-      },
-      {
-        "source": "Provider policies",
-        "policy": "issued_else_market",
-        "n": 1124,
-        "c": 630,
-        "control": 618,
-        "direct": 153,
-        "matched_direct": 151,
-        "matched_fallback": 973,
-        "direct_correct_on_matched": 90,
-        "fallback_correct_on_matched": 540
-      }
-    ],
-    "base_inventory_count_at_preceding_issue": 377,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
   },
   {
     "league": "ncaam",
@@ -177,6 +91,7 @@
     "evidence": "certified",
     "full_control_population": 189,
     "control_correct": 99,
+    "complete_comparison_records": 1241,
     "models_tied": 3,
     "top": [
       {
@@ -185,7 +100,8 @@
         "n": 189,
         "c": 108,
         "control": 99,
-        "direct": 189,
+        "model_only": 50,
+        "kalshi_only": 41,
         "matched_direct": 189,
         "matched_fallback": 0,
         "direct_correct_on_matched": 108,
@@ -197,7 +113,8 @@
         "n": 189,
         "c": 108,
         "control": 99,
-        "direct": 189,
+        "model_only": 49,
+        "kalshi_only": 40,
         "matched_direct": 189,
         "matched_fallback": 0,
         "direct_correct_on_matched": 108,
@@ -209,17 +126,14 @@
         "n": 189,
         "c": 108,
         "control": 99,
-        "direct": 189,
+        "model_only": 49,
+        "kalshi_only": 40,
         "matched_direct": 189,
         "matched_fallback": 0,
         "direct_correct_on_matched": 108,
         "fallback_correct_on_matched": 0
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 391,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
   },
   {
     "league": "ncaam",
@@ -227,67 +141,23 @@
     "evidence": "observed",
     "full_control_population": 1206,
     "control_correct": 680,
+    "complete_comparison_records": 1241,
     "models_tied": 1,
     "top": [
       {
-        "source": "Postseason score & paired-score error transfers",
-        "policy": "score_residuals_nearest160",
+        "source": "NFL and FBS receiving policies",
+        "policy": "confidence / best_reviewed__market/0.505/6c8a36e68df2abbef9ac296bede158f6ef8ede54eb45aa17e63b25218cbccd63",
         "n": 1206,
-        "c": 687,
+        "c": 688,
         "control": 680,
-        "direct": 620,
-        "matched_direct": 620,
-        "matched_fallback": 586,
-        "direct_correct_on_matched": 345,
-        "fallback_correct_on_matched": 342
+        "model_only": 8,
+        "kalshi_only": 0,
+        "matched_direct": 16,
+        "matched_fallback": 1190,
+        "direct_correct_on_matched": 13,
+        "fallback_correct_on_matched": 675
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 391,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
-  },
-  {
-    "league": "ncaam",
-    "market": "total",
-    "evidence": "provider_observed",
-    "full_control_population": 1354,
-    "control_correct": 707,
-    "models_tied": 2,
-    "top": [
-      {
-        "source": "Nearest-strike and score-tail validation",
-        "policy": "archived_vote_else_half_neighbors",
-        "n": 1354,
-        "c": 719,
-        "control": 707,
-        "direct": 1354,
-        "matched_direct": 1354,
-        "matched_fallback": 0,
-        "direct_correct_on_matched": 719,
-        "fallback_correct_on_matched": 0,
-        "model_only": 61,
-        "kalshi_only": 49
-      },
-      {
-        "source": "Nearest-strike and score-tail validation",
-        "policy": "half_neighbors",
-        "n": 1354,
-        "c": 719,
-        "control": 707,
-        "direct": 1354,
-        "matched_direct": 1354,
-        "matched_fallback": 0,
-        "direct_correct_on_matched": 719,
-        "fallback_correct_on_matched": 0,
-        "model_only": 61,
-        "kalshi_only": 49
-      }
-    ],
-    "base_inventory_count_at_preceding_issue": 372,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
   },
   {
     "league": "ncaaw",
@@ -295,7 +165,8 @@
     "evidence": "verified",
     "full_control_population": 196,
     "control_correct": 156,
-    "models_tied": 1,
+    "complete_comparison_records": 622,
+    "models_tied": 2,
     "top": [
       {
         "source": "Signed forecast archive",
@@ -303,46 +174,28 @@
         "n": 196,
         "c": 160,
         "control": 156,
-        "direct": 73,
-        "archive_objects": [
-          "5bcbaa48e743e062eb7297c80494adcd095979c4f67c756f0740806b38994aba"
-        ],
+        "model_only": 4,
+        "kalshi_only": 0,
         "matched_direct": 43,
         "matched_fallback": 153,
         "direct_correct_on_matched": 32,
-        "fallback_correct_on_matched": 128
-      }
-    ],
-    "base_inventory_count_at_preceding_issue": 77,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
-  },
-  {
-    "league": "ncaaw",
-    "market": "winner",
-    "evidence": "provider_observed",
-    "full_control_population": 179,
-    "control_correct": 153,
-    "models_tied": 1,
-    "top": [
+        "fallback_correct_on_matched": 128,
+        "archive_object": "5bcbaa48e743e062eb7297c80494adcd095979c4f67c756f0740806b38994aba"
+      },
       {
-        "source": "Postseason score & paired-score error transfers",
-        "policy": "prior_four_attack",
-        "n": 179,
-        "c": 156,
-        "control": 153,
-        "direct": 9,
+        "source": "NFL and FBS receiving policies",
+        "policy": "confidence / best_reviewed__market/0.6/3f2d0599cab5b631ed6ab91f9a94485d60148783f6fd27e2cc3aa44e9ea02ddd",
+        "n": 196,
+        "c": 160,
+        "control": 156,
+        "model_only": 4,
+        "kalshi_only": 0,
         "matched_direct": 9,
-        "matched_fallback": 170,
-        "direct_correct_on_matched": 8,
-        "fallback_correct_on_matched": 148
+        "matched_fallback": 187,
+        "direct_correct_on_matched": 6,
+        "fallback_correct_on_matched": 154
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 69,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
   },
   {
     "league": "ncaaw",
@@ -350,6 +203,7 @@
     "evidence": "certified",
     "full_control_population": 102,
     "control_correct": 55,
+    "complete_comparison_records": 638,
     "models_tied": 2,
     "top": [
       {
@@ -358,13 +212,12 @@
         "n": 102,
         "c": 61,
         "control": 55,
-        "direct": 61,
+        "model_only": 12,
+        "kalshi_only": 6,
         "matched_direct": 61,
         "matched_fallback": 41,
         "direct_correct_on_matched": 36,
-        "fallback_correct_on_matched": 25,
-        "model_only": 12,
-        "kalshi_only": 6
+        "fallback_correct_on_matched": 25
       },
       {
         "source": "Nearest-strike and score-tail validation",
@@ -372,19 +225,14 @@
         "n": 102,
         "c": 61,
         "control": 55,
-        "direct": 27,
+        "model_only": 8,
+        "kalshi_only": 2,
         "matched_direct": 27,
         "matched_fallback": 75,
         "direct_correct_on_matched": 18,
-        "fallback_correct_on_matched": 43,
-        "model_only": 8,
-        "kalshi_only": 2
+        "fallback_correct_on_matched": 43
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 54,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
   },
   {
     "league": "ncaaw",
@@ -392,86 +240,23 @@
     "evidence": "observed",
     "full_control_population": 374,
     "control_correct": 248,
+    "complete_comparison_records": 638,
     "models_tied": 1,
     "top": [
       {
-        "source": "Nearest-strike and score-tail validation",
-        "policy": "neighbors_only",
+        "source": "NFL and FBS receiving policies",
+        "policy": "confidence / best_reviewed__market/0.55/50493d3d45e76b5d974b529815f627e63fce294f5ddddb6e054adb9a2e6551b4",
         "n": 374,
-        "c": 249,
+        "c": 251,
         "control": 248,
-        "direct": 200,
-        "matched_direct": 200,
-        "matched_fallback": 174,
-        "direct_correct_on_matched": 127,
-        "fallback_correct_on_matched": 122,
-        "model_only": 14,
-        "kalshi_only": 13
+        "model_only": 8,
+        "kalshi_only": 5,
+        "matched_direct": 24,
+        "matched_fallback": 350,
+        "direct_correct_on_matched": 15,
+        "fallback_correct_on_matched": 236
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 54,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
-  },
-  {
-    "league": "ncaaw",
-    "market": "spread",
-    "evidence": "provider_observed",
-    "full_control_population": 152,
-    "control_correct": 89,
-    "models_tied": 3,
-    "top": [
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19",
-        "n": 152,
-        "c": 92,
-        "control": 89,
-        "direct": 16,
-        "archive_objects": [
-          "1d8191a5b2c8941857cc1ba2b05e085d23f591a862592e64d30b1d0178b5478f"
-        ],
-        "matched_direct": 16,
-        "matched_fallback": 136,
-        "direct_correct_on_matched": 9,
-        "fallback_correct_on_matched": 83
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_4f5f7869229cc68a0a3fecc5__integer_residual",
-        "n": 152,
-        "c": 92,
-        "control": 89,
-        "direct": 16,
-        "archive_objects": [
-          "66431992185bb9d38895588c7bacd913d2d8c1b3f0432dba8b738f3cf6890413"
-        ],
-        "matched_direct": 16,
-        "matched_fallback": 136,
-        "direct_correct_on_matched": 9,
-        "fallback_correct_on_matched": 83
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_4f5f7869229cc68a0a3fecc5",
-        "n": 152,
-        "c": 92,
-        "control": 89,
-        "direct": 16,
-        "archive_objects": [
-          "b3d3e43b13eb1d209429b1cfad38d56d05e50abc7526e7ea8c1d69eb2d8eb26e"
-        ],
-        "matched_direct": 16,
-        "matched_fallback": 136,
-        "direct_correct_on_matched": 9,
-        "fallback_correct_on_matched": 83
-      }
-    ],
-    "base_inventory_count_at_preceding_issue": 39,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
   },
   {
     "league": "ncaaw",
@@ -479,106 +264,62 @@
     "evidence": "certified",
     "full_control_population": 71,
     "control_correct": 40,
-    "models_tied": 7,
+    "complete_comparison_records": 635,
+    "models_tied": 4,
     "top": [
       {
-        "source": "Native policies",
-        "policy": "issued_else_market",
+        "source": "NFL and FBS receiving policies",
+        "policy": "confidence / best_reviewed__stack16/0.6/35cfc8e936681d97fba3341a6455cb0ba0cd9a3a1212cc58bd936126712740c8",
         "n": 71,
-        "c": 43,
+        "c": 44,
         "control": 40,
-        "direct": 23,
-        "matched_direct": 23,
-        "matched_fallback": 48,
-        "direct_correct_on_matched": 14,
-        "fallback_correct_on_matched": 29
+        "model_only": 4,
+        "kalshi_only": 0,
+        "matched_direct": 39,
+        "matched_fallback": 32,
+        "direct_correct_on_matched": 23,
+        "fallback_correct_on_matched": 21
       },
       {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_c358e0ba340936618f29c2e7__integer_residual",
+        "source": "NFL and FBS receiving policies",
+        "policy": "team / 0/2/1",
         "n": 71,
-        "c": 43,
+        "c": 44,
         "control": 40,
-        "direct": 9,
-        "archive_objects": [
-          "35cfc8e936681d97fba3341a6455cb0ba0cd9a3a1212cc58bd936126712740c8"
-        ],
-        "matched_direct": 9,
-        "matched_fallback": 62,
-        "direct_correct_on_matched": 7,
-        "fallback_correct_on_matched": 36
+        "model_only": 13,
+        "kalshi_only": 9,
+        "matched_direct": 41,
+        "matched_fallback": 30,
+        "direct_correct_on_matched": 23,
+        "fallback_correct_on_matched": 21
       },
       {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_8daeca5c8904add115ac5f22__integer_residual",
+        "source": "NFL and FBS receiving policies",
+        "policy": "team / 0/2/2",
         "n": 71,
-        "c": 43,
+        "c": 44,
         "control": 40,
-        "direct": 9,
-        "archive_objects": [
-          "99f1c4b623129023aa4604b685f6a36eb585bc82586ba05eb6df94212e548f70"
-        ],
-        "matched_direct": 9,
-        "matched_fallback": 62,
-        "direct_correct_on_matched": 7,
-        "fallback_correct_on_matched": 36
+        "model_only": 13,
+        "kalshi_only": 9,
+        "matched_direct": 41,
+        "matched_fallback": 30,
+        "direct_correct_on_matched": 23,
+        "fallback_correct_on_matched": 21
       },
       {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_3a2a4eb6675a003e45131d5c__integer_residual",
+        "source": "NFL and FBS receiving policies",
+        "policy": "team / best_reviewed__0/2/1",
         "n": 71,
-        "c": 43,
+        "c": 44,
         "control": 40,
-        "direct": 9,
-        "archive_objects": [
-          "f20c173a5225db8efbfcb6c845135b188e0e7926e588deec8509a9947f3f9887"
-        ],
-        "matched_direct": 9,
-        "matched_fallback": 62,
-        "direct_correct_on_matched": 7,
-        "fallback_correct_on_matched": 36
-      },
-      {
-        "source": "Frozen components",
-        "policy": "component_1_point",
-        "n": 71,
-        "c": 43,
-        "control": 40,
-        "direct": 23,
-        "matched_direct": 23,
-        "matched_fallback": 48,
-        "direct_correct_on_matched": 14,
-        "fallback_correct_on_matched": 29
-      },
-      {
-        "source": "Frozen components",
-        "policy": "deployed_mix_point",
-        "n": 71,
-        "c": 43,
-        "control": 40,
-        "direct": 23,
-        "matched_direct": 23,
-        "matched_fallback": 48,
-        "direct_correct_on_matched": 14,
-        "fallback_correct_on_matched": 29
-      },
-      {
-        "source": "Transfer panel",
-        "policy": "earlier_disagreement_route",
-        "n": 71,
-        "c": 43,
-        "control": 40,
-        "direct": 45,
-        "matched_direct": 0,
-        "matched_fallback": 71,
-        "direct_correct_on_matched": 0,
-        "fallback_correct_on_matched": 43
+        "model_only": 13,
+        "kalshi_only": 9,
+        "matched_direct": 41,
+        "matched_fallback": 30,
+        "direct_correct_on_matched": 23,
+        "fallback_correct_on_matched": 21
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 57,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
   },
   {
     "league": "ncaaw",
@@ -586,7 +327,8 @@
     "evidence": "observed",
     "full_control_population": 377,
     "control_correct": 254,
-    "models_tied": 5,
+    "complete_comparison_records": 635,
+    "models_tied": 6,
     "top": [
       {
         "source": "Native policies",
@@ -594,27 +336,25 @@
         "n": 377,
         "c": 259,
         "control": 254,
-        "direct": 134,
+        "model_only": 12,
+        "kalshi_only": 7,
         "matched_direct": 134,
         "matched_fallback": 243,
         "direct_correct_on_matched": 95,
         "fallback_correct_on_matched": 164
       },
       {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19",
+        "source": "NFL and FBS receiving policies",
+        "policy": "confidence / best_reviewed__market/0.6/085ea4b70dc493ddea03a1fead414970cce5dd75379ce5f33146f7f44eb1a17a",
         "n": 377,
         "c": 259,
         "control": 254,
-        "direct": 68,
-        "archive_objects": [
-          "9a24fa496943b6804c3b79e12037d0f22eaaf595da62dbd4e956107399f5bbc8",
-          "bd9389ebc51d0ec086d8a347346857a76036ffa2ff38660bc3ece365f93059ef"
-        ],
-        "matched_direct": 68,
-        "matched_fallback": 309,
-        "direct_correct_on_matched": 51,
-        "fallback_correct_on_matched": 208
+        "model_only": 7,
+        "kalshi_only": 2,
+        "matched_direct": 33,
+        "matched_fallback": 344,
+        "direct_correct_on_matched": 24,
+        "fallback_correct_on_matched": 235
       },
       {
         "source": "Signed forecast archive",
@@ -622,15 +362,27 @@
         "n": 377,
         "c": 259,
         "control": 254,
-        "direct": 68,
-        "archive_objects": [
-          "9a24fa496943b6804c3b79e12037d0f22eaaf595da62dbd4e956107399f5bbc8",
-          "bd9389ebc51d0ec086d8a347346857a76036ffa2ff38660bc3ece365f93059ef"
-        ],
+        "model_only": 7,
+        "kalshi_only": 2,
         "matched_direct": 68,
         "matched_fallback": 309,
         "direct_correct_on_matched": 51,
-        "fallback_correct_on_matched": 208
+        "fallback_correct_on_matched": 208,
+        "archive_object": "9a24fa496943b6804c3b79e12037d0f22eaaf595da62dbd4e956107399f5bbc8"
+      },
+      {
+        "source": "Signed forecast archive",
+        "policy": "frontier_be02abd0dc0a0d2da88a0f19",
+        "n": 377,
+        "c": 259,
+        "control": 254,
+        "model_only": 7,
+        "kalshi_only": 2,
+        "matched_direct": 68,
+        "matched_fallback": 309,
+        "direct_correct_on_matched": 51,
+        "fallback_correct_on_matched": 208,
+        "archive_object": "bd9389ebc51d0ec086d8a347346857a76036ffa2ff38660bc3ece365f93059ef"
       },
       {
         "source": "Signed forecast archive",
@@ -638,14 +390,13 @@
         "n": 377,
         "c": 259,
         "control": 254,
-        "direct": 68,
-        "archive_objects": [
-          "f8e1644d5912bcf843e6dabe7cf05fa49f4352ba88eb7d3612ac6d3068665c7e"
-        ],
+        "model_only": 7,
+        "kalshi_only": 2,
         "matched_direct": 68,
         "matched_fallback": 309,
         "direct_correct_on_matched": 51,
-        "fallback_correct_on_matched": 208
+        "fallback_correct_on_matched": 208,
+        "archive_object": "f8e1644d5912bcf843e6dabe7cf05fa49f4352ba88eb7d3612ac6d3068665c7e"
       },
       {
         "source": "Transfer panel",
@@ -653,44 +404,252 @@
         "n": 377,
         "c": 259,
         "control": 254,
-        "direct": 299,
-        "matched_direct": 0,
-        "matched_fallback": 377,
-        "direct_correct_on_matched": 0,
-        "fallback_correct_on_matched": 259
+        "model_only": 12,
+        "kalshi_only": 7,
+        "matched_direct": 299,
+        "matched_fallback": 78,
+        "direct_correct_on_matched": 211,
+        "fallback_correct_on_matched": 48
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 57,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
+  },
+  {
+    "league": "ncaam",
+    "market": "winner",
+    "evidence": "provider_observed",
+    "full_control_population": 1251,
+    "control_correct": 924,
+    "complete_comparison_records": 1563,
+    "models_tied": 2,
+    "top": [
+      {
+        "source": "Signed forecast archive",
+        "policy": "frontier_7e966dcc62899e3eb61e33ad",
+        "n": 1251,
+        "c": 932,
+        "control": 924,
+        "model_only": 10,
+        "kalshi_only": 2,
+        "matched_direct": 76,
+        "matched_fallback": 1175,
+        "direct_correct_on_matched": 66,
+        "fallback_correct_on_matched": 866,
+        "archive_object": "b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea"
+      },
+      {
+        "source": "NFL and FBS receiving policies",
+        "policy": "confidence / best_reviewed__market/0.8/b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea",
+        "n": 1251,
+        "c": 932,
+        "control": 924,
+        "model_only": 10,
+        "kalshi_only": 2,
+        "matched_direct": 61,
+        "matched_fallback": 1190,
+        "direct_correct_on_matched": 53,
+        "fallback_correct_on_matched": 879
+      }
+    ]
+  },
+  {
+    "league": "ncaam",
+    "market": "spread",
+    "evidence": "provider_observed",
+    "full_control_population": 1128,
+    "control_correct": 620,
+    "complete_comparison_records": 1226,
+    "models_tied": 2,
+    "top": [
+      {
+        "source": "Provider policies",
+        "policy": "frozen_residual_else_market",
+        "n": 1128,
+        "c": 632,
+        "control": 620,
+        "model_only": 36,
+        "kalshi_only": 24,
+        "matched_direct": 148,
+        "matched_fallback": 980,
+        "direct_correct_on_matched": 88,
+        "fallback_correct_on_matched": 544
+      },
+      {
+        "source": "Provider policies",
+        "policy": "issued_else_market",
+        "n": 1128,
+        "c": 632,
+        "control": 620,
+        "model_only": 36,
+        "kalshi_only": 24,
+        "matched_direct": 151,
+        "matched_fallback": 977,
+        "direct_correct_on_matched": 90,
+        "fallback_correct_on_matched": 542
+      }
+    ]
+  },
+  {
+    "league": "ncaam",
+    "market": "total",
+    "evidence": "provider_observed",
+    "full_control_population": 1359,
+    "control_correct": 710,
+    "complete_comparison_records": 1223,
+    "models_tied": 2,
+    "top": [
+      {
+        "source": "Nearest-strike and score-tail validation",
+        "policy": "archived_vote_else_half_neighbors",
+        "n": 1359,
+        "c": 722,
+        "control": 710,
+        "model_only": 61,
+        "kalshi_only": 49,
+        "matched_direct": 1359,
+        "matched_fallback": 0,
+        "direct_correct_on_matched": 722,
+        "fallback_correct_on_matched": 0
+      },
+      {
+        "source": "Nearest-strike and score-tail validation",
+        "policy": "half_neighbors",
+        "n": 1359,
+        "c": 722,
+        "control": 710,
+        "model_only": 61,
+        "kalshi_only": 49,
+        "matched_direct": 1359,
+        "matched_fallback": 0,
+        "direct_correct_on_matched": 722,
+        "fallback_correct_on_matched": 0
+      }
+    ]
+  },
+  {
+    "league": "ncaaw",
+    "market": "winner",
+    "evidence": "provider_observed",
+    "full_control_population": 180,
+    "control_correct": 154,
+    "complete_comparison_records": 644,
+    "models_tied": 1,
+    "top": [
+      {
+        "source": "Postseason score & paired-score error transfers",
+        "policy": "prior_four_attack",
+        "n": 180,
+        "c": 157,
+        "control": 154,
+        "model_only": 3,
+        "kalshi_only": 0,
+        "matched_direct": 9,
+        "matched_fallback": 171,
+        "direct_correct_on_matched": 8,
+        "fallback_correct_on_matched": 149
+      }
+    ]
+  },
+  {
+    "league": "ncaaw",
+    "market": "spread",
+    "evidence": "provider_observed",
+    "full_control_population": 153,
+    "control_correct": 90,
+    "complete_comparison_records": 625,
+    "models_tied": 4,
+    "top": [
+      {
+        "source": "Signed forecast archive",
+        "policy": "frontier_be02abd0dc0a0d2da88a0f19",
+        "n": 153,
+        "c": 93,
+        "control": 90,
+        "model_only": 5,
+        "kalshi_only": 2,
+        "matched_direct": 16,
+        "matched_fallback": 137,
+        "direct_correct_on_matched": 9,
+        "fallback_correct_on_matched": 84,
+        "archive_object": "1d8191a5b2c8941857cc1ba2b05e085d23f591a862592e64d30b1d0178b5478f"
+      },
+      {
+        "source": "NFL and FBS receiving policies",
+        "policy": "confidence / best_reviewed__market/0.55/1d8191a5b2c8941857cc1ba2b05e085d23f591a862592e64d30b1d0178b5478f",
+        "n": 153,
+        "c": 93,
+        "control": 90,
+        "model_only": 5,
+        "kalshi_only": 2,
+        "matched_direct": 16,
+        "matched_fallback": 137,
+        "direct_correct_on_matched": 9,
+        "fallback_correct_on_matched": 84
+      },
+      {
+        "source": "Signed forecast archive",
+        "policy": "frontier_4f5f7869229cc68a0a3fecc5",
+        "n": 153,
+        "c": 93,
+        "control": 90,
+        "model_only": 5,
+        "kalshi_only": 2,
+        "matched_direct": 16,
+        "matched_fallback": 137,
+        "direct_correct_on_matched": 9,
+        "fallback_correct_on_matched": 84,
+        "archive_object": "b3d3e43b13eb1d209429b1cfad38d56d05e50abc7526e7ea8c1d69eb2d8eb26e"
+      },
+      {
+        "source": "Signed forecast archive",
+        "policy": "frontier_4f5f7869229cc68a0a3fecc5__integer_residual",
+        "n": 153,
+        "c": 93,
+        "control": 90,
+        "model_only": 5,
+        "kalshi_only": 2,
+        "matched_direct": 16,
+        "matched_fallback": 137,
+        "direct_correct_on_matched": 9,
+        "fallback_correct_on_matched": 84,
+        "archive_object": "66431992185bb9d38895588c7bacd913d2d8c1b3f0432dba8b738f3cf6890413"
+      }
+    ]
   },
   {
     "league": "ncaaw",
     "market": "total",
     "evidence": "provider_observed",
-    "full_control_population": 260,
-    "control_correct": 144,
-    "models_tied": 1,
+    "full_control_population": 263,
+    "control_correct": 147,
+    "complete_comparison_records": 620,
+    "models_tied": 2,
     "top": [
       {
-        "source": "Nearest-strike and score-tail validation",
-        "policy": "tail_only",
-        "n": 260,
-        "c": 151,
-        "control": 144,
-        "direct": 175,
-        "matched_direct": 175,
-        "matched_fallback": 85,
-        "direct_correct_on_matched": 102,
-        "fallback_correct_on_matched": 49,
-        "model_only": 40,
-        "kalshi_only": 33
+        "source": "NFL and FBS receiving policies",
+        "policy": "team / 28/24/2",
+        "n": 263,
+        "c": 154,
+        "control": 147,
+        "model_only": 11,
+        "kalshi_only": 4,
+        "matched_direct": 215,
+        "matched_fallback": 48,
+        "direct_correct_on_matched": 126,
+        "fallback_correct_on_matched": 28
+      },
+      {
+        "source": "NFL and FBS receiving policies",
+        "policy": "team / best_reviewed__28/24/2",
+        "n": 263,
+        "c": 154,
+        "control": 147,
+        "model_only": 11,
+        "kalshi_only": 4,
+        "matched_direct": 215,
+        "matched_fallback": 48,
+        "direct_correct_on_matched": 126,
+        "fallback_correct_on_matched": 28
       }
-    ],
-    "base_inventory_count_at_preceding_issue": 40,
-    "additional_preregistered_policy_records": 34,
-    "price_proof_reference": "paired-validation-dec07/README.md",
-    "new_receiving_recipes_this_issue": 7
+    ]
   }
 ]

@@ -1,0 +1,20 @@
+{
+  "by_season": {
+    "2025": 125,
+    "2026": 179
+  },
+  "decisions": 2312,
+  "forward_issues": 0,
+  "freezes": 39,
+  "outputs": {
+    "witnessed-tail-freezes.csv": "c037de43ccf5bc55bc201768f11e51d5097cbaee3f9a63e1ea30f76bab49f0ac",
+    "witnessed-tail-held.csv.gz": "9bbc14192022bf2af98abd7067f75193cf4775e0c725e69b99a59d018cb568c2",
+    "witnessed-tail-scores.csv": "8612b057e89d809b9018a731ef063a00623bf3d5ee7b1c25f55ca60472f51529",
+    "witnessed-tail-source-games.csv": "a4c2002f6b16fe33fa09765224d2b14e8b43fc3c304ad81c2bae8d4ff45440cb"
+  },
+  "registration": "a5d9b4bccf7d2d06ec355025171c9033b644b119",
+  "scorecards": 36,
+  "source_donor": "FBS_V173_NCAA_NEIGHBORS_AND_WITNESSED_TEAM_TAIL_R1",
+  "source_fits": 0,
+  "two_contract_score_witnesses": 304
+}

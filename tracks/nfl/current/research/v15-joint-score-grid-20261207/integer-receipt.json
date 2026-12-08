@@ -1,0 +1,25 @@
+{
+  "by_season": {
+    "2025": 5,
+    "2026": 15
+  },
+  "decisions": 2312,
+  "distinct_source_documents": 966,
+  "dual_ladder_source_games": 20,
+  "forward_issues": 0,
+  "freezes": 39,
+  "inventory_digest": "2bd754d187848d22475a34a5826a81977ae7c55dd1f66ab4d9b5baa82052f5ea",
+  "outputs": {
+    "witnessed-tail-freezes.csv": "6f5ee1234a8477fbd321c97eaf4d6c55d85f1c9ffd7783d236faedbb4b2a8074",
+    "witnessed-tail-held.csv.gz": "9d462c51a5bd47a6a91f499e1dcff12715f23e219c8d0692e3b068e40ab8de99",
+    "witnessed-tail-scores.csv": "5f17e7ad7658deee4bd8cfbee49152c6e37c451cfbdda2b46451555dee4cf187",
+    "witnessed-tail-source-games.csv": "8336f41d7ea8e2a1432146fd1805de3c42d86182734f5cc1cfd8b7827a563be0"
+  },
+  "registration": "97a97cd622fa99c9f0ff15c57360906527b42409",
+  "scorecards": 36,
+  "source_donor": "FBS_V173_NCAA_NEIGHBORS_AND_WITNESSED_TEAM_TAIL_R1",
+  "source_fits": 0,
+  "source_records_scanned": 15882,
+  "two_contract_score_witnesses": 20,
+  "two_settlement_games": 304
+}

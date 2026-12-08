@@ -1,0 +1,16 @@
+{
+  "id": "NCAA_V15_FBS173_BINARY_SCORE_TAIL_R1",
+  "source": "FBS_V173_NCAA_NEIGHBORS_AND_WITNESSED_TEAM_TAIL_R1",
+  "source_registry_entry": 151,
+  "source_registration": "0a7c242f5f7492bdda539f082baf2100dfffb4ae",
+  "registration_utc": "2026-12-08T06:50:14.827Z",
+  "population": "All 9054 held 2026–27 NCAA division/game/market/contract/evidence rows on the frozen December 7 22:30 Pacific edition, with per-division evaluation.",
+  "witness": "Official identity-bound home and away score with dated issue. Require distinct spread and total native markets and distinct original raw catalog/body digests for the same NCAA game, each result agreeing with signed terms and observed official score. Each independently timestamped settlement and official score publication must predate first held cutoff of that Pacific ISO week and at least 48h since tip. Exclude missing clocks, ambiguous identities, contradictory markets, shared digest or missing numerical score. Unchanged native settlement timestamp may come from signed archived market data.",
+  "methods": [
+    "pure_score_tail",
+    "half_score_tail_half_market",
+    "prior_signed_deployed_vote_else_half_tail_half_market"
+  ],
+  "inputs": "Unchanged NCAA empirical score-tail signal from previous 8 games each team, last 272 prior league games, minimum 24 eligible earlier scores, 5 empirical prior observations. When direct signal is missing or exactly tied, use shorter-payout Kalshi control. Original issued deployed vote only on matching contract identity and cutoff.",
+  "grade": "Summarize correct/graded versus identical controls, direct/fallback counts, unique disagreements, training-clock and missing reasons. All exploratory, zero canonical promotions or new independent issues."
+}

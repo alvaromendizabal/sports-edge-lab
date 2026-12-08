@@ -1,0 +1,23 @@
+{
+  "id": "NCAA_V15_PRIOR_COHORT_CURVE_SELECTOR_R1",
+  "registered_utc": "2026-12-08 06:29:41 UTC",
+  "scope": "Independent league and market. Validation-only. All joined targets keep original issue/quote clocks. These candidates are newly registered retrospective evaluations; current-season component results were previously public.",
+  "source_priors": "5a0e7eb3ef487cb6f9f4e35885807af0f155496a",
+  "source_current": "8dacc326fc59efbaee399baaafc832456be36ee6",
+  "choices": [
+    "kalshi",
+    "fixed_curve",
+    "adaptive_curve",
+    "half_fixed_market",
+    "half_adaptive_market"
+  ],
+  "tie": "Choose first listed among tied, using exact fractional accuracy, over identical available games.",
+  "arms": {
+    "regular": "Use 2025-26 regular-season observed matched accuracy only. Validate forward on 2025–26 tournament contracts and all 2026–27 cohorts.",
+    "tournament": "Use only 2025–26 observed tournament matched accuracy, then validate on all 2026–27 cohorts.",
+    "equal": "Use equal weights for 2025–26 regular and tournament accuracy, then validate on all 2026–27 cohorts. If either sample has zero matched games, choose Kalshi."
+  },
+  "evidence": "All 2026–27 verified winner, observed and certified spread/total, and provider winner/spread/total cohorts separately. Every row uses latest sealed contract and its matched control. No new quotes or fits. Omit native two-game prior validation from selection to prevent equal-weight duplication.",
+  "two_prior_season_champion": "Requires separate grades in both 2024–25 and 2025–26. The historical 2024–25 samples have zero eligible contracts.",
+  "deliverables": "48 current-season scorecards, six out-of-time tournament scorecards, full individual held decisions and clock references, per-fixture gap ledger, selection evidence and checks."
+}

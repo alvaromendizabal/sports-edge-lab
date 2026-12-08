@@ -1,14 +1,73 @@
 {
-  "edition_issue_utc": "2026-12-08T04:29:13.928010+00:00",
-  "verified_fixture_cards": 16,
-  "exported_cards": 16,
-  "original_dallas_image_sha256": "5dc3ed191f4331f358982633739b79d3079a58923229b607fb301d4837c3f63c",
-  "responsive": {
-    "390 px index.html": "passed",
-    "390 px production-task-dispositions/index.html": "passed",
-    "390 px dallas-settlement/index.html": "passed",
-    "1220 px index.html": "passed",
-    "1220 px production-task-dispositions/index.html": "passed",
-    "1220 px dallas-settlement/index.html": "passed"
-  }
+  "checked_utc": "2026-12-08T06:59:42.730683+00:00",
+  "checks": [
+    {
+      "entry": "index.html",
+      "viewport": [
+        390,
+        844
+      ],
+      "cards": 16,
+      "switches": [
+        "leader",
+        "team",
+        "saved"
+      ],
+      "jump_verified": true,
+      "images_verified": true,
+      "diagnostic_details": true,
+      "overflow_pixels": 0
+    },
+    {
+      "entry": "upcoming-game-cards/index.html",
+      "viewport": [
+        390,
+        844
+      ],
+      "cards": 16,
+      "switches": [
+        "leader",
+        "team",
+        "saved"
+      ],
+      "jump_verified": true,
+      "images_verified": true,
+      "diagnostic_details": true,
+      "overflow_pixels": 0
+    },
+    {
+      "entry": "index.html",
+      "viewport": [
+        1440,
+        980
+      ],
+      "cards": 16,
+      "switches": [
+        "leader",
+        "team",
+        "saved"
+      ],
+      "jump_verified": true,
+      "images_verified": true,
+      "diagnostic_details": true,
+      "overflow_pixels": 0
+    },
+    {
+      "entry": "upcoming-game-cards/index.html",
+      "viewport": [
+        1440,
+        980
+      ],
+      "cards": 16,
+      "switches": [
+        "leader",
+        "team",
+        "saved"
+      ],
+      "jump_verified": true,
+      "images_verified": true,
+      "diagnostic_details": true,
+      "overflow_pixels": 0
+    }
+  ]
 }

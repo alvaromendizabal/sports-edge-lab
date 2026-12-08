@@ -1,0 +1,29 @@
+{
+  "brackets_sha256": "855386b0f8443b280a2f505e02d3ef0fc3e3dafe094e24e363a40c34db970f03",
+  "by_season": {
+    "2025": 0,
+    "2026": 0
+  },
+  "decisions": 2312,
+  "forward_issues": 0,
+  "freezes": 39,
+  "neighbor_target_rows": 578,
+  "outputs": {
+    "witnessed-tail-freezes.csv": "2472f0f6f007492c36dea053a5bc1e54b906df3d1d13036512c654f107c3534e",
+    "witnessed-tail-held.csv.gz": "b776656d81ca926fcde861a2488e7c030491746958fa18c55dc3418280077899",
+    "witnessed-tail-scores.csv": "bf7866df4f34e80d7e07c939d6a58d766e28a158360211c907ba4ab990c72422",
+    "witnessed-tail-source-games.csv": "a52716014c7fe8af69da70836c322225f642fd22efc1a287d1434cd0587b2b3b"
+  },
+  "postseason_games": 78,
+  "postseason_history_origin": {
+    "blob": "a9304ba1325cc2d1d033ce1ad21771c792c7cb9e",
+    "commit": "83b7ae0d40f99de91d02cf706614736b9d2516ab",
+    "published_utc": "2026-09-09T23:45:12Z",
+    "source_sha256": "6b9e0be79d156cc4ddc80297da4fdc0aea30fd034a3e6416424ae81574e19f11"
+  },
+  "registration": "b197ff55d62e6cf2f3426f38621728bd85e50c1b",
+  "scorecards": 36,
+  "source_donor": "FBS_V173_NCAA_NEIGHBORS_AND_WITNESSED_TEAM_TAIL_R1",
+  "source_fits": 0,
+  "two_contract_score_witnesses": 0
+}

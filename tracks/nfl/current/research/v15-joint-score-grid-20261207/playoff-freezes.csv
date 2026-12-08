@@ -1,0 +1,40 @@
+market,week,freeze_utc,witnessed_prior_scores,earlier_graded,last_prior_maturity,held,choice
+winner,1,2026-09-10T00:05:00+00:00,0,0,,16,Playoff neighbors
+winner,2,2026-09-18T00:00:00+00:00,0,16,,16,Playoff neighbors
+winner,3,2026-09-25T00:00:00+00:00,0,32,,16,Playoff neighbors
+winner,4,2026-10-02T00:00:00+00:00,0,48,,16,Playoff neighbors
+winner,5,2026-10-09T00:00:00+00:00,0,64,,14,Playoff neighbors
+winner,6,2026-10-16T00:00:00+00:00,0,78,,14,Playoff neighbors
+winner,7,2026-10-23T00:00:00+00:00,0,92,,14,Playoff neighbors
+winner,8,2026-10-30T00:00:00+00:00,0,106,,14,Playoff neighbors
+winner,9,2026-11-06T01:00:00+00:00,0,120,,15,Playoff neighbors
+winner,10,2026-11-13T01:00:00+00:00,0,135,,14,Playoff neighbors
+winner,11,2026-11-20T01:00:00+00:00,0,149,,13,Playoff neighbors
+winner,12,2026-11-26T00:45:00+00:00,0,162,,16,Playoff neighbors
+winner,13,2026-12-04T01:00:00+00:00,0,178,,14,Playoff neighbors
+spread,1,2026-09-10T00:05:00+00:00,0,0,,16,Playoff neighbors
+spread,2,2026-09-18T00:00:00+00:00,0,16,,16,Playoff neighbors
+spread,3,2026-09-25T00:00:00+00:00,0,32,,16,Playoff neighbors
+spread,4,2026-10-02T00:00:00+00:00,0,48,,16,Half market and playoff neighbors
+spread,5,2026-10-09T00:00:00+00:00,0,64,,15,Half market and playoff neighbors
+spread,6,2026-10-16T00:00:00+00:00,0,79,,14,Half market and playoff neighbors
+spread,7,2026-10-23T00:00:00+00:00,0,93,,14,Half market and playoff neighbors
+spread,8,2026-10-30T00:00:00+00:00,0,107,,14,Half market and playoff neighbors
+spread,9,2026-11-06T01:00:00+00:00,0,121,,15,Half market and playoff neighbors
+spread,10,2026-11-13T01:00:00+00:00,0,136,,14,Half market and playoff neighbors
+spread,11,2026-11-20T01:00:00+00:00,0,150,,13,Half market and playoff neighbors
+spread,12,2026-11-26T00:45:00+00:00,0,163,,16,Half market and playoff neighbors
+spread,13,2026-12-04T01:00:00+00:00,0,179,,14,Half market and playoff neighbors
+total,1,2026-09-10T00:05:00+00:00,0,0,,16,Playoff neighbors
+total,2,2026-09-18T00:00:00+00:00,0,16,,16,Playoff neighbors
+total,3,2026-09-25T00:00:00+00:00,0,32,,16,Half market and playoff neighbors
+total,4,2026-10-02T00:00:00+00:00,0,48,,16,Half market and playoff neighbors
+total,5,2026-10-09T00:00:00+00:00,0,64,,15,Half market and playoff neighbors
+total,6,2026-10-16T00:00:00+00:00,0,79,,14,Half market and playoff neighbors
+total,7,2026-10-23T00:00:00+00:00,0,93,,14,Half market and playoff neighbors
+total,8,2026-10-30T00:00:00+00:00,0,107,,14,Half market and playoff neighbors
+total,9,2026-11-06T01:00:00+00:00,0,121,,15,Half market and playoff neighbors
+total,10,2026-11-13T01:00:00+00:00,0,136,,14,Half market and playoff neighbors
+total,11,2026-11-20T01:00:00+00:00,0,150,,13,Half market and playoff neighbors
+total,12,2026-11-26T00:45:00+00:00,0,163,,16,Playoff neighbors
+total,13,2026-12-04T01:00:00+00:00,0,179,,14,Playoff neighbors

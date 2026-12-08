@@ -1,0 +1,37 @@
+market,population,rule,correct,graded,matched_kalshi_correct,direct,accuracy,original_archived_available,additional_for_70,wilson_low,wilson_high,paired_week_low,paired_week_high
+winner,observed,Witnessed team tail,130,192,130,0,0.6770833333333334,1,5,0.6080297,0.7391899,0.0,0.0
+winner,exact,Witnessed team tail,129,191,129,0,0.675392670157068,0,5,0.6060985,0.7377708,0.0,0.0
+winner,certified,Witnessed team tail,129,191,129,0,0.675392670157068,0,5,0.6060985,0.7377708,0.0,0.0
+winner,observed,Half market and witnessed tail,130,192,130,0,0.6770833333333334,1,5,0.6080297,0.7391899,0.0,0.0
+winner,exact,Half market and witnessed tail,129,191,129,0,0.675392670157068,0,5,0.6060985,0.7377708,0.0,0.0
+winner,certified,Half market and witnessed tail,129,191,129,0,0.675392670157068,0,5,0.6060985,0.7377708,0.0,0.0
+winner,observed,Original issued side or half blend,130,192,130,1,0.6770833333333334,1,5,0.6080297,0.7391899,0.0,0.0
+winner,exact,Original issued side or half blend,129,191,129,0,0.675392670157068,0,5,0.6060985,0.7377708,0.0,0.0
+winner,certified,Original issued side or half blend,129,191,129,0,0.675392670157068,0,5,0.6060985,0.7377708,0.0,0.0
+winner,observed,Earlier-settled chooser,130,192,130,0,0.6770833333333334,1,5,0.6080297,0.7391899,0.0,0.0
+winner,exact,Earlier-settled chooser,129,191,129,0,0.675392670157068,0,5,0.6060985,0.7377708,0.0,0.0
+winner,certified,Earlier-settled chooser,129,191,129,0,0.675392670157068,0,5,0.6060985,0.7377708,0.0,0.0
+spread,observed,Witnessed team tail,100,193,100,0,0.5181347150259067,1,36,0.4479769,0.5875847,0.0,0.0
+spread,exact,Witnessed team tail,99,192,99,0,0.515625,0,36,0.445325,0.585312,0.0,0.0
+spread,certified,Witnessed team tail,91,178,91,0,0.5112359550561798,0,34,0.4383438,0.5836534,0.0,0.0
+spread,observed,Half market and witnessed tail,100,193,100,0,0.5181347150259067,1,36,0.4479769,0.5875847,0.0,0.0
+spread,exact,Half market and witnessed tail,99,192,99,0,0.515625,0,36,0.445325,0.585312,0.0,0.0
+spread,certified,Half market and witnessed tail,91,178,91,0,0.5112359550561798,0,34,0.4383438,0.5836534,0.0,0.0
+spread,observed,Original issued side or half blend,100,193,100,1,0.5181347150259067,1,36,0.4479769,0.5875847,0.0,0.0
+spread,exact,Original issued side or half blend,99,192,99,0,0.515625,0,36,0.445325,0.585312,0.0,0.0
+spread,certified,Original issued side or half blend,91,178,91,0,0.5112359550561798,0,34,0.4383438,0.5836534,0.0,0.0
+spread,observed,Earlier-settled chooser,100,193,100,0,0.5181347150259067,1,36,0.4479769,0.5875847,0.0,0.0
+spread,exact,Earlier-settled chooser,99,192,99,0,0.515625,0,36,0.445325,0.585312,0.0,0.0
+spread,certified,Earlier-settled chooser,91,178,91,0,0.5112359550561798,0,34,0.4383438,0.5836534,0.0,0.0
+total,observed,Witnessed team tail,101,193,101,0,0.5233160621761658,1,35,0.4530866,0.5926355,0.0,0.0
+total,exact,Witnessed team tail,101,192,101,0,0.5260416666666666,0,34,0.455597,0.5954647,0.0,0.0
+total,certified,Witnessed team tail,89,175,89,0,0.5085714285714286,0,34,0.4351181,0.5816565,0.0,0.0
+total,observed,Half market and witnessed tail,101,193,101,0,0.5233160621761658,1,35,0.4530866,0.5926355,0.0,0.0
+total,exact,Half market and witnessed tail,101,192,101,0,0.5260416666666666,0,34,0.455597,0.5954647,0.0,0.0
+total,certified,Half market and witnessed tail,89,175,89,0,0.5085714285714286,0,34,0.4351181,0.5816565,0.0,0.0
+total,observed,Original issued side or half blend,102,193,101,1,0.5284974093264249,1,34,0.4582037,0.5976789,0.0,0.0159574
+total,exact,Original issued side or half blend,101,192,101,0,0.5260416666666666,0,34,0.455597,0.5954647,0.0,0.0
+total,certified,Original issued side or half blend,89,175,89,0,0.5085714285714286,0,34,0.4351181,0.5816565,0.0,0.0
+total,observed,Earlier-settled chooser,101,193,101,0,0.5233160621761658,1,35,0.4530866,0.5926355,0.0,0.0
+total,exact,Earlier-settled chooser,101,192,101,0,0.5260416666666666,0,34,0.455597,0.5954647,0.0,0.0
+total,certified,Earlier-settled chooser,89,175,89,0,0.5085714285714286,0,34,0.4351181,0.5816565,0.0,0.0

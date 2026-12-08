@@ -1,0 +1,5 @@
+{
+  "method": "Apply NBA record 149 winner calibration to both NCAA provider-observed winner panels using verified native-only historical winner outcomes and same-ticker positive probability/settlement clock. Fit all 27 existing prespecified team presets, with NCAA team-name orientations. Freeze each Pacific Monday 00:00; provider winner observations have no same-ticker native maturity merely by a team winning. Choose preset among earlier settled native held-week winner decisions with at least 32, usual primary (84 days, 8, 1) on warmup and ties. Retain provider contract and control for grading. Future-independent 0.",
+  "timestamp": "2026-12-08 06:48:07 UTC",
+  "donor_record": 149
+}

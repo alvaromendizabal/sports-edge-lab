@@ -1,0 +1,7 @@
+market,population,comparison,setting,correct,graded,accuracy,matched_kalshi_correct,model_only,control_only,additional_for_70,wilson_low,wilson_high,paired_week_low,paired_week_high,independent_issues
+total,observed,Best reviewed diagnostic,total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL,122,193,0.63212435,101,57,36,14,0.5621304,0.6969613,0.0153846,0.2020725,0
+total,observed,Earlier-week diagnostic,Earlier-week selection,106,193,0.5492228,101,32,27,30,0.4787459,0.6177785,-0.0507614,0.1030928,0
+total,native exact,Best reviewed diagnostic,total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL,122,192,0.63541667,101,57,36,13,0.5652983,0.7002226,0.0154639,0.2032967,0
+total,native exact,Earlier-week diagnostic,Earlier-week selection,106,192,0.55208333,101,32,27,29,0.4814081,0.6207153,-0.0510204,0.1036269,0
+total,certified,Best reviewed diagnostic,total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL,110,175,0.62857143,89,53,32,13,0.5549403,0.6966792,0.0178571,0.2209302,0
+total,certified,Earlier-week diagnostic,Earlier-week selection,95,175,0.54285714,89,31,25,28,0.4689207,0.6149525,-0.0514286,0.1206897,0

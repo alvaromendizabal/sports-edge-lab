@@ -2,6 +2,8 @@
 
 [Launch the newest verified NBA owner](launch.md) · [Latest pregame board with quote and issue times](owner-runs/current-board.md) · [Last verified production run and season ledger](owner-runs/README.md) · [December 7 validation, picks and launch instructions](2026-12-07/README.md)
 
+The replacement owner passed cold and warm 340-game runs and a seven-game interrupted restart, with 30 steps and 288 verified files per return. [Release and qualification](2026-12-07/qualified-4e4087fc8147.md) · [Research coverage through finding 147](2026-12-07/transfer-147/README.md)
+
 ## December 7–14 Pacific
 
 The 10:23 p.m. Pacific edition on December 7 covers **45 games and 135 winner, spread and total slots**. It includes six current picks, 18 earlier published selections, 12 frozen selections from completed games and 99 specific missing inputs. [Newest issued board and clocks](owner-runs/current-board.md) · [All 135 slots](2026-12-07/full-eight-day-slate.csv) · [10:23 p.m. edition](2026-12-07/pregame-history/0623z-odds-api/README.md)
