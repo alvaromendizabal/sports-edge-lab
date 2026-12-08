@@ -4,6 +4,20 @@
 
 The **11:32:57 a.m. Pacific** issue covers **344 men’s and 294 women’s games** through December 15. The Odds API’s Kalshi observations supplied 143 fresh decisions. On the other priced markets, 89 earlier quotes and nine originally issued decisions for started games retain their own clocks. The board names the input missing for each of the 1,673 unpriced entries. [Latest quotes, issue times, changes and source gaps](2026-12-08/quotes-1132/README.md)
 
+**Original pre-cutoff decisions.** The published and signed issue registers contain 157 eligible original sides on the selected contracts. The men’s model and matched Kalshi control scored 40 vs 42 winners out of 54, 11 vs 7 spreads out of 16 and 9 vs 12 totals out of 22. The women’s counts were 39 vs 39 out of 47, 1 vs 4 out of 6 and 6 vs 6 out of 12. Each side has its original issue clock. [All six paired scorecards, exact-cutoff and earlier-observed splits, and every missing final](../research/2026-12-08-original-cutoff-issues/README.md)
+
+| Stage | Substage | Completed / total | Remaining |
+| --- | --- | ---: | ---: |
+| Signed production | Men’s provider queue | 2,180 / 2,180 | 0 |
+| Signed production | Women’s provider queue | 860 / 860 | 0 |
+| Season schedule | NCAA division-date scoreboards | 392 / 392 | 0 |
+| Season listings | Six series, incremental and open pages | 12 / 12 | 0 |
+| Eight-day prices | Subscriber requests, including 75 alternate menus | 79 / 79 | 0 |
+| Eight-day boards | Game-market entries published | 1,914 / 1,914 | 0 |
+| Original-issue audit | Completed game-market entries checked | 11,943 / 11,943 | 0 |
+
+The eight-day board contains 241 prices and 1,673 named missing inputs. The original-issue audit contains 157 matched grades and 11,786 exclusions, each visible in the corresponding game row.
+
 The full-season archived-score study reached 1,451/2,014 men’s winners and 1,421/1,967 women’s winners. The selections were evaluated retrospectively. The study also reports prospective issue eligibility and same-contract Kalshi controls for its priced samples. [Archived component tests, all 72 challenger scorecards and missing inputs](../research/2026-12-08-archive-committees-200/README.md)
 
 | Division | December 8–15 picks | Priced winner / spread / total | Fresh winner / spread / total | Full-season fixture ledger | Latest owner run |

@@ -1,73 +1,73 @@
 {
   "ncaam": {
+    "fixtures": 6089,
+    "finals": 2014,
+    "official_status": {
+      "upcoming": 4075,
+      "completed": 2014
+    },
+    "market_evidence": 1815,
+    "matched_games": 1815,
+    "open_games": 145,
+    "unavailable": 4274,
+    "unresolved_unlisted_games": 115,
     "event_types": {
+      "winner": {
+        "all": 1828,
+        "open": 145,
+        "linked": 1814,
+        "unmatched": 14
+      },
       "spread": {
         "all": 1678,
-        "linked": 1673,
         "open": 45,
+        "linked": 1673,
         "unmatched": 5
       },
       "total": {
         "all": 1678,
-        "linked": 1673,
         "open": 45,
+        "linked": 1673,
         "unmatched": 5
-      },
-      "winner": {
-        "all": 1828,
-        "linked": 1814,
-        "open": 145,
-        "unmatched": 14
       }
     },
-    "finals": 2014,
-    "fixtures": 6089,
-    "market_evidence": 1815,
-    "matched_games": 1815,
-    "official_status": {
-      "completed": 2014,
-      "upcoming": 4075
-    },
-    "open_games": 145,
-    "unavailable": 4274,
-    "undecodable_tickers": [],
-    "unresolved_unlisted_games": 115
+    "undecodable_tickers": []
   },
   "ncaaw": {
+    "fixtures": 5789,
+    "finals": 1967,
+    "official_status": {
+      "completed": 1967,
+      "postponed": 3,
+      "removed_from_current_schedule": 1,
+      "in_progress": 1,
+      "upcoming": 3817
+    },
+    "market_evidence": 1762,
+    "matched_games": 1762,
+    "open_games": 113,
+    "unavailable": 4027,
+    "unresolved_unlisted_games": 80,
     "event_types": {
+      "winner": {
+        "all": 1772,
+        "open": 113,
+        "linked": 1762,
+        "unmatched": 10
+      },
       "spread": {
         "all": 1374,
-        "linked": 1373,
         "open": 23,
+        "linked": 1373,
         "unmatched": 1
       },
       "total": {
         "all": 1662,
-        "linked": 1658,
         "open": 23,
+        "linked": 1658,
         "unmatched": 4
-      },
-      "winner": {
-        "all": 1772,
-        "linked": 1762,
-        "open": 113,
-        "unmatched": 10
       }
     },
-    "finals": 1967,
-    "fixtures": 5789,
-    "market_evidence": 1762,
-    "matched_games": 1762,
-    "official_status": {
-      "completed": 1967,
-      "in_progress": 1,
-      "postponed": 3,
-      "removed_from_current_schedule": 1,
-      "upcoming": 3817
-    },
-    "open_games": 113,
-    "unavailable": 4027,
-    "undecodable_tickers": [],
-    "unresolved_unlisted_games": 80
+    "undecodable_tickers": []
   }
 }
