@@ -1,0 +1,16 @@
+{
+  "base_refits": 0,
+  "id": "FBS_V170_CONDITIONAL_TICK_CONTROL_R1_RECEIVING_PROOF",
+  "market": [
+    "spread",
+    "total"
+  ],
+  "origin": "FBS",
+  "parent_id": "FBS_V167_EXACT_STRIKE_IDENTIFIED_SET_R1",
+  "proof": "75 rival controls narrowed; 2 spread and 6 total grades newly fixed across unresolved menus. 3 fixed policies compared jointly to Kalshi. No new market-wide certifications.",
+  "public_report": "docs/fbs/v15/research/v170-validation/cutoff-price-proof/README.md",
+  "receiver": "FBS",
+  "registration": "949d814ee5a7945f9d440b8ee2043a0207f189c4",
+  "result_sha256": "9044efa86dab4ee4de2b6439c42b0d0447c305b6423a7908e67631489d2c2e69",
+  "source": "Retained authenticated native lifecycle, grid, bounds, exact incumbents and settled opponents. All 901 FBS finals."
+}

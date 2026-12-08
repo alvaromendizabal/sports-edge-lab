@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "possible/spread/agreement": 1025,
+    "possible/spread/conflict": 2,
+    "possible/total/agreement": 1294,
+    "spread/certified/agreement": 658,
+    "spread/observed/agreement": 897,
+    "total/certified/agreement": 606,
+    "total/observed/agreement": 892
+  },
+  "conflicts": [
+    {
+      "away": "Western Kentucky",
+      "away_score": "42",
+      "game_id": "401871076",
+      "held_grade": "unresolved",
+      "home": "Middle Tennessee",
+      "home_score": "51",
+      "native_result": "NO",
+      "native_rule": "If Middle Tennessee wins by more than 4.5 points in the Western Kentucky vs Middle Tennessee college football game originally scheduled for Nov 7, 2026, then the market resolves to Yes.",
+      "score_implied_result": "YES",
+      "selected": false,
+      "settled_utc": "2026-11-08T00:24:17.074666Z",
+      "settlement_source_sha256": "02e1af388223d18c094a36451f77bcc626d1ae51fcb365610404b79c2aecc5e8",
+      "ticker": "KXNCAAFSPREAD-26NOV07WKUMTU-MTU5"
+    },
+    {
+      "away": "Western Kentucky",
+      "away_score": "42",
+      "game_id": "401871076",
+      "held_grade": "unresolved",
+      "home": "Middle Tennessee",
+      "home_score": "51",
+      "native_result": "NO",
+      "native_rule": "If Middle Tennessee wins by more than 5.5 points in the Western Kentucky vs Middle Tennessee college football game originally scheduled for Nov 7, 2026, then the market resolves to Yes.",
+      "score_implied_result": "YES",
+      "selected": false,
+      "settled_utc": "2026-11-08T00:24:17.074226Z",
+      "settlement_source_sha256": "02e1af388223d18c094a36451f77bcc626d1ae51fcb365610404b79c2aecc5e8",
+      "ticker": "KXNCAAFSPREAD-26NOV07WKUMTU-MTU6"
+    }
+  ]
+}
