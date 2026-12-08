@@ -4,6 +4,8 @@ The complete eight-day slate contains **45 fixtures and 135 market slots**. The 
 
 [Current owner scorecard](owner-scorecard.md) · [Every completed game](all-games.md) · [Current owner run archive](../owner-runs/README.md) · [Qualified launch command](#owner-release-and-progress)
 
+GitHub published the new board on main at **00:41:07 UTC on December 8**. Individual quote and issue times appear on each market row. The six frozen sides were already public at 23:54:26 UTC on December 7. [Publication clocks and original commits](pregame-history/0031z/github-publication.json)
+
 ## Corrected full-season results at exact T−15
 
 Across 336 completed 2026–27 games, two additional economically equivalent series brought the native menu to **65,668 strikes**. Historical sources verified **16,259** paired purchase asks at exactly 15 minutes before scheduled tip. All 336 games have a matched winner, spread and total. The smaller gross payout was maximized across both sides, with no floor or cap. The spread was proven best in 258 fixtures and the total in 126. Comparisons selected after inspecting the season are retrospective.

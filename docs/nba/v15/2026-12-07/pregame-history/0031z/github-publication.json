@@ -1,0 +1,31 @@
+{
+  "schema": "nba-v15-native-pregame-publication-clock-v1",
+  "board_issue_utc": "2026-12-08T00:31:06.541838Z",
+  "board_sha256": "8721c051c7c3c0ade7ab5525f7e240cd2dd9934b0325ef20aff169019d2c93bb",
+  "verified_immutable_storage_commit_upper_utc": "2026-12-08T00:33:30Z",
+  "github_main_publication_utc": "2026-12-08T00:41:07Z",
+  "github_pull_request": "https://github.com/alvaromendizabal/sports-edge-lab/pull/621",
+  "github_commit": "fc842e745202478cebd84c2a2ca756a009f827ec",
+  "official_day_pacific": "2026-12-07",
+  "fixture_slots": 45,
+  "current_fixture_slots_at_board_clock": 43,
+  "native_current_picks": 30,
+  "earlier_public_picks_frozen": 6,
+  "specific_unpriced_slots": 99,
+  "earlier_issues": {
+    "source_board_utc": "2026-12-07T23:50:29.741945Z",
+    "source_manifest_sha256": "9df0af5c628804993fa5ed7319654fc8145baadf68ac37236f609ca6c67fb99b",
+    "github_main_publication_utc": "2026-12-07T23:54:26Z",
+    "github_commit": "bba963f3d7f2fa13b272f9b01121d5844d5dc3ca",
+    "frozen_games": [
+      "0022601212",
+      "0022601213"
+    ]
+  },
+  "toronto_private_collection_interval_utc": [
+    "2026-12-08T00:29:21Z",
+    "2026-12-08T00:29:29Z"
+  ],
+  "toronto_scheduled_start_utc": "2026-12-08T00:30:00Z",
+  "timing_treatment": "Every new side retains its source quote and per-market computation clocks. Public edition timing is the GitHub main merge clock. For Miami and Toronto the full slate uses the six prior public pregame sides."
+}
