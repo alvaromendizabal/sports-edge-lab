@@ -1,0 +1,185 @@
+{
+  "executable_sha256": "09235e129ca08e5cf81e91ba04de0967d89acad731f23d67ef018f2629ab5a89",
+  "executable_bytes": 24096334,
+  "launcher_sha256": "6bce28e7d18d2d719d79b8f078713921e5fa343709e16c63e87af9f6965cd376",
+  "qualification_receipt_sha256": "6f8705de92475e48668e4ece857309ba08b6eb93d408c9ae5c10f80dcd3a4448",
+  "qualified_at_utc": "2026-12-08T20:17:37.617753+00:00",
+  "promoted_at_utc": "2026-12-08T20:17:45.963890+00:00",
+  "main_launched": false,
+  "package_verification": {
+    "checked_members": 337,
+    "executable_sha256": "09235e129ca08e5cf81e91ba04de0967d89acad731f23d67ef018f2629ab5a89",
+    "tests": 43
+  },
+  "qualified_cases": [
+    {
+      "case": "combined start",
+      "mode": "both",
+      "division_returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T200907833404Z",
+          "archive_sha256": "c4e39cb7fe8af8c498060bd32f30499bf7a5e2612f2c8c148f057b61b4b9fc43",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        },
+        {
+          "league": "ncaaw",
+          "reference": "20261208T200827437961Z",
+          "archive_sha256": "db9dae5155df49db358cdbb01b2338d1339bfd5ad5662827f841cfce6edaaf5c",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    },
+    {
+      "case": "combined warm",
+      "mode": "both",
+      "division_returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T201016981038Z",
+          "archive_sha256": "a68ca284ad0b3427110b36246ac624bfea00618a4a4d52a4c403992f900041d3",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        },
+        {
+          "league": "ncaaw",
+          "reference": "20261208T200956170507Z",
+          "archive_sha256": "455156416da7c9683369348ae98272f256016e189c5efeabebf85f35048319a1",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    },
+    {
+      "case": "interrupt",
+      "mode": "both",
+      "division_returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T201128883055Z",
+          "archive_sha256": "ab7d98837f7057cc53745ff96f0be0226ac37892be8093dacf7a7a17b2e52bba",
+          "status": "INTERRUPTED_RESUMABLE"
+        },
+        {
+          "league": "ncaaw",
+          "reference": "20261208T201112185031Z",
+          "archive_sha256": "a336c4aeb5f25a243d76724c2a12cae07ba23c1eac41586e5380cd77264a7645",
+          "status": "INTERRUPTED_RESUMABLE"
+        }
+      ]
+    },
+    {
+      "case": "combined resume",
+      "mode": "both",
+      "division_returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T201214028956Z",
+          "archive_sha256": "b99f8ce1f6340a2ce2b2028a0f700fb9f593dfcc548004963e6d18275527433b",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        },
+        {
+          "league": "ncaaw",
+          "reference": "20261208T201153281998Z",
+          "archive_sha256": "3695e64a099f6a6521b9a779878bcaa391ce29d9350e1e38001c46adfe36ffd1",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    },
+    {
+      "case": "men",
+      "mode": "men",
+      "division_returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T201310550333Z",
+          "archive_sha256": "ba5858704b40178fffe326b717ea4b6d786d885585dbe26733ac1dadbfc76f2d",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    },
+    {
+      "case": "women",
+      "mode": "women",
+      "division_returns": [
+        {
+          "league": "ncaaw",
+          "reference": "20261208T201354648981Z",
+          "archive_sha256": "dc01228b149e180878246964801efb23a02f5fabba55de306bff3ddd125f3082",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    },
+    {
+      "case": "combined production checkpoint replay",
+      "mode": "both",
+      "division_returns": [
+        {
+          "league": "ncaam",
+          "reference": "20261208T201704384059Z",
+          "archive_sha256": "e9ef8ecac6f85d1c9a598dd09e30e839096e7a0b4fcd8eb0df5eaa8ca5d41961",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        },
+        {
+          "league": "ncaaw",
+          "reference": "20261208T201558206248Z",
+          "archive_sha256": "0e5ef0159b13067a7793a1ab8a9a7c1a3712d7bd674e9e8d935be8d8d9735923",
+          "status": "AVAILABLE_WORK_COMPLETE"
+        }
+      ]
+    }
+  ],
+  "ready_checks": {
+    "empty_directory_verify_only": true,
+    "receipt_guard": true,
+    "scorecard_verified": true,
+    "shared_pointers_verified": true
+  },
+  "actual_full_checkpoint_returns": [
+    {
+      "league": "ncaam",
+      "return_sha": "e9ef8ecac6f85d1c9a598dd09e30e839096e7a0b4fcd8eb0df5eaa8ca5d41961",
+      "input": {
+        "archive_sha256": "27413d4f1e2a2d7b9407a4fde09515c90ee1e6671741be90c54cefcfa792e830",
+        "run_id": "20261208T192114433274Z"
+      },
+      "run": "20261208T201704384059Z"
+    },
+    {
+      "league": "ncaaw",
+      "return_sha": "0e5ef0159b13067a7793a1ab8a9a7c1a3712d7bd674e9e8d935be8d8d9735923",
+      "input": {
+        "archive_sha256": "338b89e40799e71d0a2dea85e1390f17956bcd84ea1d6ca9ce005174fad4729c",
+        "run_id": "20261208T192036420807Z"
+      },
+      "run": "20261208T201558206248Z"
+    }
+  ],
+  "verified_row_counts": {
+    "ncaam/season-game-comparisons.csv": 6042,
+    "ncaam/season-outright-all.csv": 2014,
+    "ncaam/season-all-kalshi-games.csv": 1829,
+    "ncaam/closest-season-leaders.csv": 3,
+    "ncaam/archive-committee-cards.csv": 5026,
+    "ncaaw/season-game-comparisons.csv": 5901,
+    "ncaaw/season-outright-all.csv": 1967,
+    "ncaaw/season-all-kalshi-games.csv": 1772,
+    "ncaaw/closest-season-leaders.csv": 3,
+    "ncaaw/archive-committee-cards.csv": 1984
+  },
+  "full_checkpoint_provider_tasks": {
+    "ncaam": {
+      "completed": 2180,
+      "total": 2180,
+      "remaining": 0,
+      "source_errors": 0
+    },
+    "ncaaw": {
+      "completed": 860,
+      "total": 860,
+      "remaining": 0,
+      "source_errors": 0
+    }
+  },
+  "scorecards_archive_sha256": "4030d4d6cba4b64a82e95b645724da77e4df0bc8130afddd295501a209cb9639",
+  "dashboard_sha256": "fd492170d6c73d5a4784c088da2669112de0d6419bdc2c7368a9ddf458d12ee1",
+  "handoff_file_sha256": "f6ac65713bce49421be45242dccf7d0fc727564a427271b1147049173a06b304"
+}
