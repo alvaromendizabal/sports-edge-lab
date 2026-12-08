@@ -1,0 +1,244 @@
+{
+  "bytes": 13818667,
+  "executable_zip_members": 188,
+  "filename": "NFL_V15_T15_THREE_MARKET_f532f1e3410b.pyz",
+  "main_launched": false,
+  "native_storage_readback": true,
+  "production_pointer_after": "20261208T005332Z-916ccb40bf",
+  "production_pointer_before": "20261208T005332Z-916ccb40bf",
+  "production_processes_after": 0,
+  "production_processes_before": 0,
+  "qualification_receipt_sha256": "f4875c3d0cfdc952a7d92145611069fd2f03acd6848715cf655057280def6a5d",
+  "qualified": true,
+  "runs": {
+    "cold": {
+      "archive": {
+        "new": 382,
+        "reused": 0
+      },
+      "board_fixture_count": 16,
+      "console_sha256": "6236200d03240d99d604e6474a189835648f75a9598cc0c18c84caab0f2d1588",
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T01:31:37.304142+00:00",
+      "history_accounted": 855,
+      "history_deferred": 633,
+      "history_done": 217,
+      "history_failed": 0,
+      "history_missing": 5,
+      "history_new": 0,
+      "history_reused": 217,
+      "initially_nonempty_cache": false,
+      "manifest_sha256": "5c63969bca55d96d60ea5969e1cefb9a3900ba106bd43725317892fcdb3c54d7",
+      "observed_game_market_coverage": [
+        {
+          "fixtures": 285,
+          "graded": 0,
+          "market": "spread",
+          "season": 2024
+        },
+        {
+          "fixtures": 285,
+          "graded": 0,
+          "market": "total",
+          "season": 2024
+        },
+        {
+          "fixtures": 285,
+          "graded": 0,
+          "market": "winner",
+          "season": 2024
+        },
+        {
+          "fixtures": 285,
+          "graded": 95,
+          "market": "spread",
+          "season": 2025
+        },
+        {
+          "fixtures": 285,
+          "graded": 80,
+          "market": "total",
+          "season": 2025
+        },
+        {
+          "fixtures": 285,
+          "graded": 138,
+          "market": "winner",
+          "season": 2025
+        },
+        {
+          "fixtures": 192,
+          "graded": 192,
+          "market": "spread",
+          "season": 2026
+        },
+        {
+          "fixtures": 192,
+          "graded": 192,
+          "market": "total",
+          "season": 2026
+        },
+        {
+          "fixtures": 192,
+          "graded": 191,
+          "market": "winner",
+          "season": 2026
+        }
+      ],
+      "part_sha256": [
+        "67dbc2b021ffc6018b77f6fec9db135ddd869bbf1a3c04c5b0bdd465c41ebcf9"
+      ],
+      "return_members": 3477,
+      "returned_files_sha256_verified": 3477,
+      "run_id": "20261208T013021Z-f17241e94b",
+      "science": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 407,
+        "failed": 0,
+        "new": 58,
+        "reused": 349,
+        "tasks": 407
+      },
+      "science_accounted": 407,
+      "science_done": 407,
+      "science_new": 58,
+      "science_reused": 349,
+      "started_utc": "2026-12-08T01:30:21.202843+00:00",
+      "status": "BOUNDED_QUALIFICATION_PASSED",
+      "tasks": {
+        "blocked": 39,
+        "deferred": 633,
+        "done": 1011,
+        "failed": 0,
+        "new": 444,
+        "reused": 567,
+        "tasks": 1683
+      },
+      "tree_sha256": "d9eeb6bac092c1c7af10c58bc29239e283f3c679bd27aba538054a93a15d5304",
+      "verified_stages": 7,
+      "verified_steps": 31
+    },
+    "warm": {
+      "archive": {
+        "new": 0,
+        "reused": 382
+      },
+      "board_fixture_count": 16,
+      "console_sha256": "ca3d3b4f8ed557a184730e4aebc39d888b74696048fd468fd0ef18d6f486d343",
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T01:32:23.152644+00:00",
+      "history_accounted": 855,
+      "history_deferred": 633,
+      "history_done": 217,
+      "history_failed": 0,
+      "history_missing": 5,
+      "history_new": 0,
+      "history_reused": 217,
+      "initially_nonempty_cache": true,
+      "manifest_sha256": "9112d15a581d0f307f68648e508fba948061422ba77a9db989160ac1ce1720a2",
+      "observed_game_market_coverage": [
+        {
+          "fixtures": 285,
+          "graded": 0,
+          "market": "spread",
+          "season": 2024
+        },
+        {
+          "fixtures": 285,
+          "graded": 0,
+          "market": "total",
+          "season": 2024
+        },
+        {
+          "fixtures": 285,
+          "graded": 0,
+          "market": "winner",
+          "season": 2024
+        },
+        {
+          "fixtures": 285,
+          "graded": 95,
+          "market": "spread",
+          "season": 2025
+        },
+        {
+          "fixtures": 285,
+          "graded": 80,
+          "market": "total",
+          "season": 2025
+        },
+        {
+          "fixtures": 285,
+          "graded": 138,
+          "market": "winner",
+          "season": 2025
+        },
+        {
+          "fixtures": 192,
+          "graded": 192,
+          "market": "spread",
+          "season": 2026
+        },
+        {
+          "fixtures": 192,
+          "graded": 192,
+          "market": "total",
+          "season": 2026
+        },
+        {
+          "fixtures": 192,
+          "graded": 191,
+          "market": "winner",
+          "season": 2026
+        }
+      ],
+      "part_sha256": [
+        "539084a6c5cb9907cbac0b77071173b28043af5562ee1b1034039edc8e348637"
+      ],
+      "return_members": 3476,
+      "returned_files_sha256_verified": 3476,
+      "run_id": "20261208T013138Z-0740b02819",
+      "science": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 407,
+        "failed": 0,
+        "new": 3,
+        "reused": 404,
+        "tasks": 407
+      },
+      "science_accounted": 407,
+      "science_done": 407,
+      "science_new": 3,
+      "science_reused": 404,
+      "started_utc": "2026-12-08T01:31:37.673135+00:00",
+      "status": "BOUNDED_QUALIFICATION_PASSED",
+      "tasks": {
+        "blocked": 39,
+        "deferred": 633,
+        "done": 1011,
+        "failed": 0,
+        "new": 6,
+        "reused": 1005,
+        "tasks": 1683
+      },
+      "tree_sha256": "c6cc774a249898097aeaee8eb14e1a0e83a0f42ffed1604763da48a9421b5fa6",
+      "verified_stages": 7,
+      "verified_steps": 31
+    }
+  },
+  "sha256": "f532f1e3410b2ceac2b14f673aa9e58a6fbc3ff9aff7071cb53be8b61e45ad7c",
+  "targeted_contract_and_clock_regressions": {
+    "passed": 34,
+    "tested": 34
+  },
+  "terminal_excerpt": [
+    "Historical checkpoint members \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501  4,637/4,637  \u00b7  100%  \u00b7  0 left",
+    "\u203a 7/7 Publish  \u2502  5/5 Write and verify return",
+    "\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501  31/31 steps complete  \u00b7  100.0%  \u00b7  0 left  \u00b7  2026-12-08T01:32:23+00:00",
+    "Invocation  1,683/1,683 accounted for  \u00b7  1,011 completed  \u00b7  6 new  \u00b7  1,005 reused  \u00b7  39 evidence gaps  \u00b7  633 deferred  \u00b7  0 failed",
+    "Science     407/407 accounted for  \u00b7  407 completed  \u00b7  3 new  \u00b7  404 reused  \u00b7  0 evidence gaps  \u00b7  0 deferred  \u00b7  0 failed",
+    "History     855/855 accounted for  \u00b7  217 completed  \u00b7  0 new  \u00b7  217 reused  \u00b7  5 evidence gaps  \u00b7  633 deferred  \u00b7  0 failed"
+  ]
+}

@@ -4,7 +4,7 @@
 
 The primary rule chooses the latest verified paired snapshot at or before the 15-minute reference. The historical ledger covers all 762 completed fixtures and records 888 matched grades. The exact native verification is reported separately. For 2026 all 192 completed fixtures already had a native state at that instant. The registered weekly selector scored 125/191 winners, 94/192 observed spreads and 105/192 observed totals against shorter-payout controls of 129, 99 and 101.
 
-[Qualified owner command and progress example](../v15-release-ef4acc6b1310/README.md) · [GitHub game-card deck](../../upcoming-game-cards/README.md) · [2024 fixture grades](../v15-at-or-before-t15-20261207/coverage-2024.csv) · [2025 fixture grades](../v15-at-or-before-t15-20261207/coverage-2025.csv) · [2026 fixture grades](../v15-at-or-before-t15-20261207/coverage-2026.csv)
+[Qualified owner command and progress example](../v15-release-f532f1e3410b/README.md) · [Ten-policy transfer study](../v15-asof-policy-transfer-20261207/README.md) · [GitHub game-card deck](../../upcoming-game-cards/README.md) · [2024 fixture grades](../v15-at-or-before-t15-20261207/coverage-2024.csv) · [2025 fixture grades](../v15-at-or-before-t15-20261207/coverage-2025.csv) · [2026 fixture grades](../v15-at-or-before-t15-20261207/coverage-2026.csv)
 
 ## Earlier exact-time retrospective report
 

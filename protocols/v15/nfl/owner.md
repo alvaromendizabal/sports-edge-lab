@@ -1,6 +1,6 @@
 # NFL owner master prompt · V15
 
-[Earlier qualified nearest-snapshot release and progress guide](../../../tracks/nfl/current/research/v15-release-ef4acc6b1310/README.md) · [Published game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+[Qualified owner command and 31-substage progress guide](../../../tracks/nfl/current/research/v15-release-f532f1e3410b/README.md) · [Published game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
 [Historical scorecard at or before T−15](../../../tracks/nfl/current/research/v15-at-or-before-t15-20261207/README.md) · [Archived nearest-pregame historical scorecard](../../../tracks/nfl/current/research/v15-nearest-pregame-20261207/README.md) · [Current game cards](../../../tracks/nfl/current/upcoming-game-cards/README.md) · [Dated exact-T−15 research and both pregame boards](../../../tracks/nfl/current/research/v15-20261207-1322/README.md) · [Newest verified production receipt](../../../tracks/nfl/current/research/v15-validation/sync-receipt.json)
 
@@ -59,6 +59,16 @@ Exercise the production source queue, target and settlement lookup, forecast fal
 Resume the December 6 7:02 p.m. Pacific return or any newer verified NFL return. Reuse its 972 verified scientific checkpoints when their dependencies match. Report held-out results for the registered selection rule and keep a post-review high score labeled by policy. Account separately for 2026 missing quote evidence and historical source-lock deferrals. [Current validation, missing fixtures and future decisions](../../../tracks/nfl/current/research/v15-validation-191-20261206/README.md)
 
 Keep the 191-final report as a regression cohort. The [192-final edition](../../../tracks/nfl/current/research/v15-validation-192-20261206/README.md) reconciles the next final to its sealed contract and independent settlement. Carry every registered policy forward when fixtures change. Give the original side issue and separately labeled historical replay for each new final. Resume any newer verified production or partial return before acquiring more data.
+
+## Qualified strict T−15 owner invocation
+
+The executable completed cold and warm qualification in the owner Space. You launch production using the checksum-verified command. It allows up to 42 workers, $200 in compute and 1,380 minutes. The terminal prints all seven stages, 31 substages and named work counters.
+
+```bash
+cd /home/sagemaker-user && printf '%s  %s\n' f532f1e3410b2ceac2b14f673aa9e58a6fbc3ff9aff7071cb53be8b61e45ad7c NFL_V15_T15_THREE_MARKET_f532f1e3410b.pyz | sha256sum -c - && python3 -u NFL_V15_T15_THREE_MARKET_f532f1e3410b.pyz --cores auto --max-workers 42 --max-compute-cost-usd 200 --max-wall-minutes 1380
+```
+
+[Qualification receipt, stage map and progress output](../../../tracks/nfl/current/research/v15-release-f532f1e3410b/README.md) · [Newest historical validation](../../../tracks/nfl/current/research/v15-at-or-before-t15-20261207/README.md) · [Matched policy comparisons](../../../tracks/nfl/current/research/v15-asof-policy-transfer-20261207/README.md)
 
 ## Earlier qualified nearest-snapshot invocation · December 7, 2026
 

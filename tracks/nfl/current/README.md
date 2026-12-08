@@ -2,11 +2,15 @@
 
 [Historical validation at or before T−15 and all 762 completed fixtures](research/v15-at-or-before-t15-20261207/README.md) · [Separate exact native verification](research/v15-at-or-before-t15-20261207/exact-native-verification.csv)
 
-[Qualified NFL owner package, command and progress](research/v15-release-ef4acc6b1310/README.md) · [Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+[Qualified NFL owner package, command and progress](research/v15-release-f532f1e3410b/README.md) · [Ten-policy historical comparison](research/v15-asof-policy-transfer-20261207/README.md) · [Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
 [Archived 2026 validation using the nearest pregame market state](research/v15-nearest-pregame-20261207/README.md). All 192 finals have an observation at the 15-minute reference, yielding 575 binary grades and one winner tie.
 
 [Open all upcoming NFL game cards](upcoming-game-cards/README.md)
+
+The latest strict-cutoff study has **888 observed grades** across 762 completed fixtures. The 2025 held-out model scored 84/138 winners, 47/95 spreads and 44/80 totals. The 2026 weekly policy scored 125/191, 94/192 and 105/192. The original 45 forward commitments have zero binary settlements in the checked return.
+
+### Earlier December 7 afternoon update
 
 Across 192 completed 2026 games, the weekly selector scored **125/191 winners, 94/192 spreads and 105/192 totals** against matched Kalshi controls of 129, 99 and 101. The December 7 owner return recovered 18 historical grades, bringing production to 117 matched 2025 game-markets. A subsequent replay recovered six playoff contracts, for 123 graded markets across 68 of 285 games. The two December 7–14 boards use native quotes from 1:40:56 p.m. Pacific.
 
