@@ -9,17 +9,17 @@ The best observed 2026 results were 704/901 winners, 484/899 spreads and 478/900
 
 [Latest verified owner export](v15/owner-runs/README.md) · [Rolling pregame board](v15/forward/week.md)
 
-As of December 07, 08:18 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 09:31 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
-| Market | Price evidence | Fixed model | Highest observed | Leader on matched | Kalshi on matched |
-|---|---|---:|---:|---:|---:|
-| Winner | Latest observed at or before T−15 | 670/901 | 704/901 | 678/874 | 677/874 |
-| Spread | Latest observed at or before T−15 | 447/899 | 483/899 | 483/899 | 460/899 |
-| Total | Latest observed at or before T−15 | 426/900 | 478/900 | 478/900 | 446/900 |
-| Spread | Market-wide best proven at exact T−15 | 330/658 | 354/658 | 354/658 | 331/658 |
-| Total | Market-wide best proven at exact T−15 | 284/606 | 336/606 | 336/606 | 300/606 |
+| Market | Price evidence | Fixed model | Highest observed | Overall leader on matched | Highest matched-only | Kalshi on matched |
+|---|---|---:|---:|---:|---:|---:|
+| Winner | Latest observed at or before T−15 | 670/901 | 704/901 | 678/874 | 680/874 | 677/874 |
+| Spread | Latest observed at or before T−15 | 447/899 | 484/899 | 484/899 | 484/899 | 460/899 |
+| Total | Latest observed at or before T−15 | 426/900 | 478/900 | 478/900 | 478/900 | 446/900 |
+| Spread | Market-wide best proven at exact T−15 | 330/658 | 355/658 | 355/658 | 355/658 | 331/658 |
+| Total | Market-wide best proven at exact T−15 | 284/606 | 336/606 | 336/606 | 336/606 | 300/606 |
 
-Models are ranked retrospectively on 2026 validation. Exact line certification requires proof across every eligible native contract.
+Models are ranked retrospectively on 2026 validation. A unique model champion requires independent confirmation. Exact line certification requires proof across every eligible native contract.
 
 **Picks · 2026-12-07 through 2026-12-14, Pacific**
 

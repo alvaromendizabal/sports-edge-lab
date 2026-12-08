@@ -1,0 +1,10 @@
+{
+  "id": "FBS_V170_NFL_PRIOR_PLAYOFF_FOUR_R1",
+  "donor": "NFL_V15_FBS_PRIOR_PLAYOFF_FOUR_R1",
+  "parents": [
+    "FBS_V165_NCAAM_NCAAW_PRIOR_POSTSEASON_FOUR_R1"
+  ],
+  "scope": "A separate transfer intake following the fixed 99-record primary snapshot. Test 11 static policies and both earlier selection variants listed in NFL registration be62417215bee5e611ddb8538dee415c0cdd560b on signed 2025–2026 FBS targets. Local source is the original authenticated FBS prior-postseason and last-any-game score archive. For each held week, require scope/season-correct archived scores available before Monday Pacific, common native shorter-price fallback; require >=20 direct earlier rows per candidate. No midpoint, no floor/cap, no new odds requests. NBA/NCAA paired portfolio results stay separate.",
+  "market_populations": "Original verified native winner and certified/observed lines; 2026 expanded observed and provider-only prices are additional 2026 market panels. Earlier season 2025 rankings are eligible only within the same market/panel. Zero eligible primary 2024 native contracts. Outcomes never select a canonical rule during the held season.",
+  "metrics": "Correct/graded, paired control, switches, fallback, direct, independent repetition, and full per-target decisions. Selection-exposed historical research."
+}

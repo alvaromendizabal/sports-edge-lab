@@ -1,0 +1,13 @@
+{
+  "status": "verified",
+  "registered_candidates": 6,
+  "fixtures_checked": 1835,
+  "bulletins_checked": 1157,
+  "station_season_requests": 215,
+  "archived_bulletins": 98559,
+  "decision_rows": 62220,
+  "scorecards": 96,
+  "signed_scores_sha256": "b3a30d7be9fb3170708d1cb9bc37517c2cc3c29025fba16a269127480ae040fe",
+  "base_refits": 0,
+  "prospective_grades": 0
+}

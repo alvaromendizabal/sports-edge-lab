@@ -1,0 +1,209 @@
+season,panel,market,policy,correct,graded,kalshi_correct,fixed_correct,direct,direct_correct,fallback,model_only,kalshi_only,wilson95_low,wilson95_high
+2025,native certified or established,spread,all4_distribution,108,237,125,126,229,107,8,54,71,0.3935,0.519305
+2025,native certified or established,spread,all4_points,109,237,125,126,229,108,8,51,67,0.397608,0.523502
+2025,native certified or established,spread,fixed_from_2025,125,237,125,126,0,0,237,0,0,0.463935,0.590042
+2025,native certified or established,spread,playoff2_distribution,123,237,125,126,218,114,19,53,55,0.455582,0.581787
+2025,native certified or established,spread,playoff4_all4_agreement,117,237,125,126,148,74,89,33,41,0.43063,0.556914
+2025,native certified or established,spread,playoff4_all4_equal,121,237,125,126,200,104,37,46,50,0.447247,0.573513
+2025,native certified or established,spread,playoff4_defense,120,237,125,126,200,103,37,48,53,0.443086,0.56937
+2025,native certified or established,spread,playoff4_distribution,121,237,125,126,200,104,37,46,50,0.447247,0.573513
+2025,native certified or established,spread,playoff4_market_equal,121,237,125,126,200,104,37,44,48,0.447247,0.573513
+2025,native certified or established,spread,playoff4_offense,115,237,125,126,200,98,37,46,56,0.422348,0.548587
+2025,native certified or established,spread,playoff4_on_postseason,123,237,125,126,27,15,210,6,8,0.455582,0.581787
+2025,native certified or established,spread,playoff4_points,122,237,125,126,200,105,37,45,48,0.451413,0.577652
+2025,native certified or established,spread,weekly_earlier_graded,117,237,125,126,178,87,59,37,45,0.43063,0.556914
+2025,native certified or established,total,all4_distribution,112,215,120,111,205,108,10,42,50,0.454375,0.586751
+2025,native certified or established,total,all4_points,113,215,120,111,205,109,10,44,51,0.458973,0.591292
+2025,native certified or established,total,fixed_from_2025,120,215,120,111,0,0,215,0,0,0.491315,0.622923
+2025,native certified or established,total,playoff2_distribution,98,215,120,111,199,91,16,40,62,0.390599,0.52258
+2025,native certified or established,total,playoff4_all4_agreement,116,215,120,111,121,61,94,22,26,0.4728,0.604882
+2025,native certified or established,total,playoff4_all4_equal,105,215,120,111,184,89,31,32,47,0.422349,0.554804
+2025,native certified or established,total,playoff4_defense,104,215,120,111,184,88,31,34,50,0.417796,0.550217
+2025,native certified or established,total,playoff4_distribution,107,215,120,111,184,91,31,31,44,0.431471,0.56396
+2025,native certified or established,total,playoff4_market_equal,110,215,120,111,184,94,31,30,40,0.445196,0.577651
+2025,native certified or established,total,playoff4_offense,111,215,120,111,184,95,31,36,45,0.449783,0.582204
+2025,native certified or established,total,playoff4_on_postseason,121,215,120,111,30,16,185,5,4,0.495959,0.627418
+2025,native certified or established,total,playoff4_points,104,215,120,111,184,88,31,32,48,0.417796,0.550217
+2025,native certified or established,total,weekly_earlier_graded,107,215,120,111,164,77,51,32,45,0.431471,0.56396
+2025,native certified or established,winner,all4_distribution,281,505,371,368,473,257,32,61,151,0.512841,0.599178
+2025,native certified or established,winner,all4_points,291,505,371,368,473,267,32,59,139,0.532722,0.618602
+2025,native certified or established,winner,fixed_from_2025,371,505,371,368,0,0,505,0,0,0.694479,0.771285
+2025,native certified or established,winner,playoff2_distribution,283,505,371,368,428,219,77,65,153,0.516812,0.603068
+2025,native certified or established,winner,playoff4_all4_agreement,334,505,371,368,209,116,296,27,64,0.619031,0.701304
+2025,native certified or established,winner,playoff4_all4_equal,299,505,371,368,387,210,118,51,123,0.548678,0.63409
+2025,native certified or established,winner,playoff4_defense,295,505,371,368,387,206,118,60,136,0.540694,0.626352
+2025,native certified or established,winner,playoff4_distribution,293,505,371,368,387,204,118,52,130,0.536707,0.622478
+2025,native certified or established,winner,playoff4_market_equal,359,505,371,368,387,270,118,21,33,0.669877,0.748721
+2025,native certified or established,winner,playoff4_offense,296,505,371,368,387,207,118,54,129,0.542689,0.628287
+2025,native certified or established,winner,playoff4_on_postseason,367,505,371,368,36,18,469,5,9,0.686263,0.763779
+2025,native certified or established,winner,playoff4_points,293,505,371,368,387,204,118,51,129,0.536707,0.622478
+2025,native certified or established,winner,weekly_earlier_graded,295,505,371,368,356,180,149,50,126,0.540694,0.626352
+2025,native observed,spread,all4_distribution,185,391,198,206,377,181,14,90,103,0.424159,0.522655
+2025,native observed,spread,all4_points,181,391,198,206,377,177,14,84,101,0.414093,0.51246
+2025,native observed,spread,fixed_from_2025,198,391,198,206,0,0,391,0,0,0.457018,0.555646
+2025,native observed,spread,playoff2_distribution,199,391,198,206,356,182,35,88,87,0.459554,0.558175
+2025,native observed,spread,playoff4_all4_agreement,192,391,198,206,238,116,153,57,63,0.441825,0.540446
+2025,native observed,spread,playoff4_all4_equal,194,391,198,206,328,161,63,77,81,0.446884,0.545518
+2025,native observed,spread,playoff4_defense,196,391,198,206,328,163,63,79,81,0.451948,0.550584
+2025,native observed,spread,playoff4_distribution,196,391,198,206,328,163,63,82,84,0.451948,0.550584
+2025,native observed,spread,playoff4_market_equal,198,391,198,206,328,165,63,77,77,0.457018,0.555646
+2025,native observed,spread,playoff4_offense,190,391,198,206,328,157,63,84,92,0.436772,0.535369
+2025,native observed,spread,playoff4_on_postseason,201,391,198,206,37,21,354,11,8,0.464631,0.563228
+2025,native observed,spread,playoff4_points,193,391,198,206,328,160,63,77,82,0.444354,0.542982
+2025,native observed,spread,weekly_earlier_graded,190,391,198,206,301,142,90,66,74,0.436772,0.535369
+2025,native observed,total,all4_distribution,184,356,199,186,344,178,12,69,84,0.465042,0.568306
+2025,native observed,total,all4_points,186,356,199,186,344,180,12,71,84,0.470623,0.573841
+2025,native observed,total,fixed_from_2025,199,356,199,186,0,0,356,0,0,0.507055,0.609663
+2025,native observed,total,playoff2_distribution,175,356,199,186,327,158,29,67,91,0.440009,0.543317
+2025,native observed,total,playoff4_all4_agreement,193,356,199,186,195,101,161,36,42,0.490206,0.593164
+2025,native observed,total,playoff4_all4_equal,183,356,199,186,301,151,55,56,72,0.462254,0.565536
+2025,native observed,total,playoff4_defense,181,356,199,186,301,149,55,61,79,0.456683,0.559991
+2025,native observed,total,playoff4_distribution,189,356,199,186,301,157,55,59,69,0.479006,0.582132
+2025,native observed,total,playoff4_market_equal,194,356,199,186,301,162,55,54,59,0.49301,0.595918
+2025,native observed,total,playoff4_offense,191,356,199,186,301,159,55,63,71,0.484603,0.587651
+2025,native observed,total,playoff4_on_postseason,202,356,199,186,37,19,319,7,4,0.515502,0.61789
+2025,native observed,total,playoff4_points,186,356,199,186,301,154,55,58,71,0.470623,0.573841
+2025,native observed,total,weekly_earlier_graded,192,356,199,186,271,140,85,54,61,0.487403,0.590409
+2026,latest available including cached native,spread,all4_distribution,422,899,460,447,899,422,0,203,241,0.436987,0.502094
+2026,latest available including cached native,spread,all4_points,426,899,460,447,899,426,0,214,248,0.441401,0.506541
+2026,latest available including cached native,spread,fixed_from_2025,460,899,460,447,0,0,899,0,0,0.479024,0.544236
+2026,latest available including cached native,spread,playoff2_distribution,429,899,460,447,683,319,216,172,203,0.444713,0.509875
+2026,latest available including cached native,spread,playoff4_all4_agreement,452,899,460,447,452,223,447,118,126,0.470155,0.535383
+2026,latest available including cached native,spread,playoff4_all4_equal,448,899,460,447,627,307,272,158,170,0.465724,0.530953
+2026,latest available including cached native,spread,playoff4_defense,466,899,460,447,627,325,272,166,160,0.485683,0.550868
+2026,latest available including cached native,spread,playoff4_distribution,463,899,460,447,627,322,272,173,170,0.482353,0.547553
+2026,latest available including cached native,spread,playoff4_market_equal,466,899,460,447,627,325,272,165,159,0.485683,0.550868
+2026,latest available including cached native,spread,playoff4_offense,454,899,460,447,627,313,272,164,170,0.472371,0.537597
+2026,latest available including cached native,spread,playoff4_on_postseason,460,899,460,447,0,0,899,0,0,0.479024,0.544236
+2026,latest available including cached native,spread,playoff4_points,458,899,460,447,627,317,272,168,170,0.476806,0.542024
+2026,latest available including cached native,spread,weekly_earlier_graded,467,899,460,447,588,308,311,157,150,0.486793,0.551973
+2026,latest available including cached native,total,all4_distribution,441,900,446,426,900,441,0,202,207,0.457452,0.522633
+2026,latest available including cached native,total,all4_points,432,900,446,426,900,432,0,201,215,0.447514,0.512656
+2026,latest available including cached native,total,fixed_from_2025,446,900,446,426,0,0,900,0,0,0.462979,0.52817
+2026,latest available including cached native,total,playoff2_distribution,451,900,446,426,683,331,217,161,156,0.46851,0.533703
+2026,latest available including cached native,total,playoff4_all4_agreement,445,900,446,426,395,184,505,91,92,0.461873,0.527063
+2026,latest available including cached native,total,playoff4_all4_equal,441,900,446,426,627,291,273,140,145,0.457452,0.522633
+2026,latest available including cached native,total,playoff4_defense,439,900,446,426,627,289,273,155,162,0.455243,0.520417
+2026,latest available including cached native,total,playoff4_distribution,440,900,446,426,627,290,273,150,156,0.456348,0.521525
+2026,latest available including cached native,total,playoff4_market_equal,443,900,446,426,627,293,273,145,148,0.459663,0.524848
+2026,latest available including cached native,total,playoff4_offense,453,900,446,426,627,303,273,152,145,0.470723,0.535915
+2026,latest available including cached native,total,playoff4_on_postseason,446,900,446,426,0,0,900,0,0,0.462979,0.52817
+2026,latest available including cached native,total,playoff4_points,444,900,446,426,627,294,273,148,150,0.460768,0.525955
+2026,latest available including cached native,total,weekly_earlier_graded,433,900,446,426,630,287,270,147,160,0.448618,0.513765
+2026,latest available including cached native,winner,all4_distribution,518,874,677,644,874,518,0,80,239,0.559767,0.624777
+2026,latest available including cached native,winner,all4_points,531,874,677,644,874,531,0,81,227,0.574776,0.639386
+2026,latest available including cached native,winner,fixed_from_2025,677,874,677,644,0,0,874,0,0,0.745731,0.801065
+2026,latest available including cached native,winner,playoff2_distribution,526,874,677,644,678,349,196,86,237,0.568999,0.633771
+2026,latest available including cached native,winner,playoff4_all4_agreement,628,874,677,644,371,234,503,35,84,0.687815,0.747344
+2026,latest available including cached native,winner,playoff4_all4_equal,596,874,677,644,623,374,251,68,149,0.650307,0.711945
+2026,latest available including cached native,winner,playoff4_defense,592,874,677,644,623,370,251,100,185,0.645634,0.707505
+2026,latest available including cached native,winner,playoff4_distribution,570,874,677,644,623,348,251,84,191,0.619994,0.683022
+2026,latest available including cached native,winner,playoff4_market_equal,648,874,677,644,623,426,251,29,58,0.711378,0.769346
+2026,latest available including cached native,winner,playoff4_offense,548,874,677,644,623,326,251,78,207,0.594451,0.658442
+2026,latest available including cached native,winner,playoff4_on_postseason,677,874,677,644,0,0,874,0,0,0.745731,0.801065
+2026,latest available including cached native,winner,playoff4_points,569,874,677,644,623,347,251,82,190,0.618831,0.681907
+2026,latest available including cached native,winner,weekly_earlier_graded,600,874,677,644,586,346,288,89,166,0.654983,0.716382
+2026,native certified or established,spread,all4_distribution,313,658,331,330,658,313,0,158,176,0.437777,0.513873
+2026,native certified or established,spread,all4_points,317,658,331,330,658,317,0,168,182,0.443801,0.519936
+2026,native certified or established,spread,fixed_from_2025,306,658,331,330,500,227,158,125,150,0.427248,0.503248
+2026,native certified or established,spread,playoff2_distribution,306,658,331,330,500,227,158,125,150,0.427248,0.503248
+2026,native certified or established,spread,playoff4_all4_agreement,324,658,331,330,330,163,328,89,96,0.454357,0.530534
+2026,native certified or established,spread,playoff4_all4_equal,323,658,331,330,455,221,203,119,127,0.452848,0.529021
+2026,native certified or established,spread,playoff4_defense,336,658,331,330,455,234,203,124,119,0.472492,0.548661
+2026,native certified or established,spread,playoff4_distribution,331,658,331,330,455,229,203,130,130,0.46493,0.541114
+2026,native certified or established,spread,playoff4_market_equal,331,658,331,330,455,229,203,125,125,0.46493,0.541114
+2026,native certified or established,spread,playoff4_offense,327,658,331,330,455,225,203,127,131,0.458886,0.53507
+2026,native certified or established,spread,playoff4_on_postseason,331,658,331,330,0,0,658,0,0,0.46493,0.541114
+2026,native certified or established,spread,playoff4_points,324,658,331,330,455,222,203,124,131,0.454357,0.530534
+2026,native certified or established,spread,weekly_earlier_graded,329,658,331,330,464,231,194,121,123,0.461907,0.538093
+2026,native certified or established,total,all4_distribution,302,606,300,284,606,302,0,138,136,0.458677,0.538043
+2026,native certified or established,total,all4_points,295,606,300,284,606,295,0,137,142,0.447212,0.526552
+2026,native certified or established,total,fixed_from_2025,297,606,300,284,433,202,173,105,108,0.450486,0.529837
+2026,native certified or established,total,playoff2_distribution,312,606,300,284,469,236,137,115,103,0.475092,0.554424
+2026,native certified or established,total,playoff4_all4_agreement,305,606,300,284,267,129,339,65,60,0.463597,0.542962
+2026,native certified or established,total,playoff4_all4_equal,298,606,300,284,433,203,173,97,99,0.452123,0.531479
+2026,native certified or established,total,playoff4_defense,301,606,300,284,433,206,173,109,108,0.457038,0.536403
+2026,native certified or established,total,playoff4_distribution,299,606,300,284,433,204,173,106,107,0.453761,0.533121
+2026,native certified or established,total,playoff4_market_equal,303,606,300,284,433,208,173,106,103,0.460317,0.539683
+2026,native certified or established,total,playoff4_offense,297,606,300,284,433,202,173,105,108,0.450486,0.529837
+2026,native certified or established,total,playoff4_on_postseason,300,606,300,284,0,0,606,0,0,0.455399,0.534762
+2026,native certified or established,total,playoff4_points,298,606,300,284,433,203,173,102,104,0.452123,0.531479
+2026,native certified or established,total,weekly_earlier_graded,294,606,300,284,449,210,157,104,110,0.445576,0.524908
+2026,native certified or established,winner,all4_distribution,464,780,591,558,780,464,0,78,205,0.560037,0.628777
+2026,native certified or established,winner,all4_points,476,780,591,558,780,476,0,79,194,0.575571,0.643862
+2026,native certified or established,winner,fixed_from_2025,467,780,591,558,592,307,188,76,200,0.563917,0.632551
+2026,native certified or established,winner,playoff2_distribution,447,780,591,558,645,331,135,82,226,0.53809,0.607348
+2026,native certified or established,winner,playoff4_all4_agreement,545,780,591,558,352,220,428,35,81,0.66561,0.729879
+2026,native certified or established,winner,playoff4_all4_equal,510,780,591,558,592,350,188,64,145,0.619779,0.686405
+2026,native certified or established,winner,playoff4_defense,507,780,591,558,592,347,188,96,180,0.615866,0.682664
+2026,native certified or established,winner,playoff4_distribution,487,780,591,558,592,327,188,81,185,0.589841,0.657658
+2026,native certified or established,winner,playoff4_market_equal,563,780,591,558,592,403,188,28,56,0.689318,0.752097
+2026,native certified or established,winner,playoff4_offense,467,780,591,558,592,307,188,76,200,0.563917,0.632551
+2026,native certified or established,winner,playoff4_on_postseason,591,780,591,558,0,0,780,0,0,0.726407,0.786452
+2026,native certified or established,winner,playoff4_points,485,780,591,558,592,325,188,78,184,0.587244,0.655152
+2026,native certified or established,winner,weekly_earlier_graded,501,780,591,558,592,341,188,92,182,0.608048,0.675173
+2026,native observed,spread,all4_distribution,421,897,458,446,897,421,0,203,240,0.436883,0.502063
+2026,native observed,spread,all4_points,425,897,458,446,897,425,0,214,247,0.441307,0.506519
+2026,native observed,spread,fixed_from_2025,428,897,458,446,681,318,216,172,202,0.444627,0.50986
+2026,native observed,spread,playoff2_distribution,428,897,458,446,681,318,216,172,202,0.444627,0.50986
+2026,native observed,spread,playoff4_all4_agreement,451,897,458,446,450,222,447,118,125,0.470125,0.535425
+2026,native observed,spread,playoff4_all4_equal,447,897,458,446,625,306,272,158,169,0.465684,0.530986
+2026,native observed,spread,playoff4_defense,466,897,458,446,625,325,272,166,158,0.4868,0.552052
+2026,native observed,spread,playoff4_distribution,462,897,458,446,625,321,272,173,169,0.48235,0.547622
+2026,native observed,spread,playoff4_market_equal,465,897,458,446,625,324,272,165,158,0.485687,0.550945
+2026,native observed,spread,playoff4_offense,452,897,458,446,625,311,272,164,170,0.471235,0.536535
+2026,native observed,spread,playoff4_on_postseason,458,897,458,446,0,0,897,0,0,0.477902,0.543189
+2026,native observed,spread,playoff4_points,457,897,458,446,625,316,272,168,169,0.476791,0.542081
+2026,native observed,spread,weekly_earlier_graded,461,897,458,446,634,324,263,167,164,0.481238,0.546514
+2026,native observed,total,all4_distribution,440,892,444,422,892,440,0,201,205,0.460564,0.526041
+2026,native observed,total,all4_points,431,892,444,422,892,431,0,200,213,0.450533,0.515979
+2026,native observed,total,fixed_from_2025,447,892,444,422,621,298,271,148,145,0.468375,0.533858
+2026,native observed,total,playoff2_distribution,447,892,444,422,676,328,216,158,155,0.468375,0.533858
+2026,native observed,total,playoff4_all4_agreement,443,892,444,422,395,184,497,91,92,0.46391,0.529392
+2026,native observed,total,playoff4_all4_equal,437,892,444,422,621,288,271,138,145,0.457218,0.522689
+2026,native observed,total,playoff4_defense,435,892,444,422,621,286,271,152,161,0.454989,0.520453
+2026,native observed,total,playoff4_distribution,434,892,444,422,621,285,271,146,156,0.453875,0.519335
+2026,native observed,total,playoff4_market_equal,437,892,444,422,621,288,271,141,148,0.457218,0.522689
+2026,native observed,total,playoff4_offense,447,892,444,422,621,298,271,148,145,0.468375,0.533858
+2026,native observed,total,playoff4_on_postseason,444,892,444,422,0,0,892,0,0,0.465026,0.530509
+2026,native observed,total,playoff4_points,438,892,444,422,621,289,271,144,150,0.458333,0.523806
+2026,native observed,total,weekly_earlier_graded,438,892,444,422,621,289,271,141,147,0.458333,0.523806
+2026,provider observed,spread,all4_distribution,294,630,330,312,630,294,0,145,181,0.42803,0.505708
+2026,provider observed,spread,all4_points,299,630,330,312,630,299,0,154,185,0.435882,0.513632
+2026,provider observed,spread,fixed_from_2025,330,630,330,312,0,0,630,0,0,0.484784,0.562546
+2026,provider observed,spread,playoff2_distribution,301,630,330,312,559,265,71,140,169,0.439026,0.516799
+2026,provider observed,spread,playoff4_all4_agreement,323,630,330,312,361,180,269,93,100,0.473709,0.551534
+2026,provider observed,spread,playoff4_all4_equal,320,630,330,312,524,261,106,130,140,0.468968,0.546808
+2026,provider observed,spread,playoff4_defense,332,630,330,312,524,273,106,133,131,0.487952,0.565689
+2026,provider observed,spread,playoff4_distribution,332,630,330,312,524,273,106,141,139,0.487952,0.565689
+2026,provider observed,spread,playoff4_market_equal,334,630,330,312,524,275,106,134,130,0.491121,0.56883
+2026,provider observed,spread,playoff4_offense,329,630,330,312,524,270,106,142,143,0.483201,0.560974
+2026,provider observed,spread,playoff4_on_postseason,330,630,330,312,0,0,630,0,0,0.484784,0.562546
+2026,provider observed,spread,playoff4_points,328,630,330,312,524,269,106,135,137,0.481618,0.559402
+2026,provider observed,spread,weekly_earlier_graded,326,630,330,312,488,246,142,124,128,0.478453,0.556256
+2026,provider observed,total,all4_distribution,381,765,383,364,765,381,0,180,182,0.462707,0.533391
+2026,provider observed,total,all4_points,381,765,383,364,765,381,0,181,183,0.462707,0.533391
+2026,provider observed,total,fixed_from_2025,383,765,383,364,0,0,765,0,0,0.465308,0.535993
+2026,provider observed,total,playoff2_distribution,391,765,383,364,611,303,154,146,138,0.475722,0.54639
+2026,provider observed,total,playoff4_all4_agreement,382,765,383,364,361,171,404,83,84,0.464007,0.534692
+2026,provider observed,total,playoff4_all4_equal,378,765,383,364,573,269,192,130,135,0.458807,0.529487
+2026,provider observed,total,playoff4_defense,372,765,383,364,573,263,192,136,147,0.451014,0.521673
+2026,provider observed,total,playoff4_distribution,379,765,383,364,573,270,192,135,139,0.460106,0.530789
+2026,provider observed,total,playoff4_market_equal,382,765,383,364,573,273,192,131,132,0.464007,0.534692
+2026,provider observed,total,playoff4_offense,390,765,383,364,573,281,192,141,134,0.474419,0.545091
+2026,provider observed,total,playoff4_on_postseason,383,765,383,364,0,0,765,0,0,0.465308,0.535993
+2026,provider observed,total,playoff4_points,379,765,383,364,573,270,192,129,133,0.460106,0.530789
+2026,provider observed,total,weekly_earlier_graded,380,765,383,364,580,280,185,139,142,0.461406,0.53209
+2026,provider observed,winner,all4_distribution,456,765,578,559,765,456,0,75,197,0.560911,0.630286
+2026,provider observed,winner,all4_points,465,765,578,559,765,465,0,77,190,0.572789,0.641819
+2026,provider observed,winner,fixed_from_2025,578,765,578,559,0,0,765,0,0,0.723874,0.784683
+2026,provider observed,winner,playoff2_distribution,450,765,578,559,611,313,154,81,209,0.553004,0.622585
+2026,provider observed,winner,playoff4_all4_agreement,539,765,578,559,342,217,423,34,73,0.671288,0.735818
+2026,provider observed,winner,playoff4_all4_equal,514,765,578,559,573,347,192,67,131,0.637837,0.704236
+2026,provider observed,winner,playoff4_defense,513,765,578,559,573,346,192,97,162,0.636503,0.702969
+2026,provider observed,winner,playoff4_distribution,487,765,578,559,573,320,192,80,171,0.601914,0.669924
+2026,provider observed,winner,playoff4_market_equal,558,765,578,559,573,391,192,29,49,0.696842,0.759689
+2026,provider observed,winner,playoff4_offense,461,765,578,559,573,294,192,73,190,0.567507,0.636696
+2026,provider observed,winner,playoff4_on_postseason,578,765,578,559,0,0,765,0,0,0.723874,0.784683
+2026,provider observed,winner,playoff4_points,485,765,578,559,573,318,192,78,171,0.599261,0.667374
+2026,provider observed,winner,weekly_earlier_graded,521,765,578,559,547,331,218,95,152,0.647184,0.713098
