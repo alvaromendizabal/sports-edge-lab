@@ -1,0 +1,14 @@
+{
+  "id": "NFL_V15_ROBUST_ALTERNATE_MENU_R1",
+  "scope": "Fixed validation study of winner, spread and total, full 2026 graded schedule with shorter-payout fallback when the required order book is absent. Record earlier seasons separately.",
+  "hypothesis": "Other strikes in the same native Kalshi market offer independent observations of where the game is priced relative to a held strike. A robust fit across the quoted alternate lines could improve on an isolated selected pair.",
+  "timing": "At or before T-15. Use an exact native menu only when its snapshot agrees with the selected contract observation. Seal market features and sides before settlement joins. Unsettled fixtures do not grade. No outcome-dependent tuning. Weekly locks use a preseason reference fixed before the first held 2026 cutoff.",
+  "inputs": "Retain the V15 contract selection. The forecasts use the verified opposing native purchase offers on the same alternate contract. Normalize to its two-sided YES probability. Re-orient opposing team spread strikes to the target YES team; for a winner evaluate its spread menu at zero. Totals use Over orientation. Collapse duplicate numerical strikes by their median probability; exclude the destination strike for spreads and totals. At least two distinct alternate thresholds are required.",
+  "models": [
+    "Use a logistic distribution with slope fixed to prior-season margin/total standard deviation times sqrt(3)/pi. Each alternate implies a center. Use their median.",
+    "Estimate an event-specific scale from median pairwise positive scale across distinct alternate lines. Require at least three strikes and two usable slopes; shrink the estimated scale halfway to the prior after bounding at one half to twice prior. Use the median implied center. Fall back to the first fit when event scale is unidentified."
+  ],
+  "policies": "For both curves test their forecast alone, a 50:50 mixture with the selected contract probability, and a three-way equal mixture of the curve, the selected quote and the corresponding already-saved prior-season score probability on the same ticker. Missing score forecast uses market probability for its one-third. Resolve probability 0.5 as NO. If the curve lacks valid support use the selected shorter-payout side. All six policies face equal denominators. No selection from outcomes; report all trials and paired gains, Wilson and week-block uncertainty.",
+  "boundaries": "Season has prior retrospective design exposure. An independent grade requires a genuine prospective exact-contract issue. No promotion on these results.",
+  "preseason_source_sha256": "b6b4dcc26376f025850406eb07258dca5d806e19d135de9291c0b67a4c16d445"
+}
