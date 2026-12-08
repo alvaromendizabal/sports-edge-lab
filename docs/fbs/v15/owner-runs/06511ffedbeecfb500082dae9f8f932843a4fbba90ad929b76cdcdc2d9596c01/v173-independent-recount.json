@@ -1,0 +1,21 @@
+{
+  "source_manifest_sha256": "745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e",
+  "registration_commit": "3c325d8bde43ab10c87c3b18e0068daef6595902",
+  "signed_targets_from_terms_and_official_points": 7733,
+  "held_decisions_recounted": 16571966,
+  "scorecards_recounted": 25570,
+  "portable_decisions_reconciled": 110492,
+  "portable_scorecards_reconciled": 154,
+  "paired_week_block_intervals": 131,
+  "fold_clocks_verified": 884,
+  "files": {
+    "v173-nfl-all-decisions.zip": "ccb99b895553c339d54c6e633b1fc28a7686c5f042b5b15bb48b7ef70e0af280",
+    "v173-nfl-block-intervals.csv": "01c60f2913d8cad0987598b8be4e320aefe37ddb20aee55ad11f14e704eebca3",
+    "v173-nfl-decisions.csv.gz": "a4912899e6ac2c9ecd1aa17188ad1973750bcc879f732b5428cd6725aa12b777",
+    "v173-nfl-freezes.json": "3850af72be149ea39280295b08054b93035aa3ad18bfda41d8134113fe72de99",
+    "v173-nfl-owner-scorecards.csv": "ba9dd53afdcd7aa2bff7dfe1c8d8b40c21ed887588912d2ee027142a0f8d10fc",
+    "v173-nfl-proof.json": "8369f78e23870dee090f4ae7e3b0fa86e8356f4a43d3fc3a839c5f43e49ef865",
+    "v173-nfl-registration.json": "4fd1ec41f94ea30c64badb412400fcecd87e505f0f1d476f4d910864314e2957",
+    "v173-nfl-scorecards.csv": "e950cb2f5a810380c4a7564028d1b0b95f27ff7995b417d4a5ac4a7b05311d56"
+  }
+}

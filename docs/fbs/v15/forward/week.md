@@ -20,4 +20,4 @@ Checked Dec 08 at 09:33:51 AM PST. All quote and issue times below are Pacific. 
 | 2026-12-15 | Buffalo at North Texas | spread | no reported live pair | — | — | — |
 | 2026-12-15 | Buffalo at North Texas | total | no reported live pair | — | — | — |
 
-[Both sources and issue clocks](week.csv) · [All upcoming fixtures and markets](subscribed-owner/editions/2eeb331eac0566b9bdaf776c6b3f041fb979cff2764d3c15c26cf8014fc7aec2/all-upcoming.csv)
+[Both sources and issue clocks](week.csv) · [All upcoming fixtures and markets](../current/kalshi-provider-pregame.csv)

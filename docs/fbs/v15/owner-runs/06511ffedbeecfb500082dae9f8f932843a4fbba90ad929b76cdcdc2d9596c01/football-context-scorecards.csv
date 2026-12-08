@@ -1,0 +1,253 @@
+population,market,policy,study,correct,graded,direct,fallback,changed_fixed,matched_n,matched_model,matched_kalshi,both_correct,model_only,kalshi_only,both_wrong,wilson_low,wilson_high,paired_weeks,paired_low,paired_high,extra_for_70
+exact native / established winner,spread,calibration,football context,321,658,658,0,119,658,321,331,157,164,174,163,0.449831,0.525994,15,-0.060012,0.024098,140
+exact native / established winner,spread,all available,football context,331,658,652,6,145,658,331,331,165,166,166,161,0.46493,0.541114,15,-0.044626,0.0434,130
+exact native / established winner,spread,roster only,football context,328,658,652,6,126,658,328,331,164,164,167,163,0.460397,0.536582,15,-0.043486,0.035354,133
+exact native / established winner,spread,play only,football context,321,658,658,0,129,658,321,331,164,157,167,170,0.449831,0.525994,15,-0.06088,0.027379,140
+exact native / established winner,spread,pace only,football context,326,658,658,0,130,658,326,331,167,159,164,168,0.457376,0.533558,15,-0.046378,0.025802,135
+exact native / established winner,spread,remove pace,football context,325,658,652,6,127,658,325,331,164,161,167,166,0.455866,0.532046,15,-0.055063,0.032816,136
+exact native / established winner,spread,explosive only,football context,320,658,658,0,114,658,320,331,163,157,168,170,0.448323,0.52448,15,-0.059971,0.024148,141
+exact native / established winner,spread,remove explosive,football context,330,658,652,6,144,658,330,331,171,159,160,168,0.463418,0.539603,15,-0.046359,0.042233,131
+exact native / established winner,spread,retention only,football context,324,658,652,6,108,658,324,331,160,164,171,163,0.454357,0.530534,15,-0.052507,0.025318,137
+exact native / established winner,spread,remove retention,football context,336,658,652,6,142,658,336,331,169,167,162,160,0.472492,0.548661,15,-0.031126,0.045651,125
+exact native / established winner,spread,quarterbacks only,football context,325,658,652,6,107,658,325,331,157,168,174,159,0.455866,0.532046,15,-0.052202,0.030063,136
+exact native / established winner,spread,remove quarterbacks,football context,321,658,652,6,145,658,321,331,165,156,166,171,0.449831,0.525994,15,-0.065233,0.030218,140
+exact native / established winner,spread,incoming only,football context,327,658,652,6,137,658,327,331,168,159,163,168,0.458886,0.53507,15,-0.056569,0.039781,134
+exact native / established winner,spread,remove incoming,football context,326,658,652,6,138,658,326,331,165,161,166,166,0.457376,0.533558,15,-0.05193,0.032169,135
+exact native / established winner,spread,2025-selected context,football context,321,658,652,6,145,658,321,331,165,156,166,171,0.449831,0.525994,15,-0.065233,0.030218,140
+exact native / established winner,spread,Fixed football,input reference,330,658,658,0,0,658,330,331,157,173,174,154,0.463418,0.539603,15,-0.037292,0.030482,131
+exact native / established winner,spread,2025-selected NBA transfer,input reference,329,658,648,10,315,658,329,331,171,158,160,169,0.461907,0.538093,15,-0.063583,0.053953,132
+exact native / established winner,spread,Kalshi with unpaired fixed fallback,input reference,331,658,658,0,347,658,331,331,331,0,0,327,0.46493,0.541114,15,0.0,0.0,130
+exact native / established winner,spread,fixed default / full / prior 2,earlier-settled disagreements,317,658,486,172,351,658,317,331,216,101,115,226,0.443801,0.519936,15,-0.076941,0.027121,144
+exact native / established winner,spread,fixed default / full / prior 8,earlier-settled disagreements,314,658,486,172,296,658,314,331,197,117,134,210,0.439283,0.515389,15,-0.08187,0.024152,147
+exact native / established winner,spread,fixed default / full / prior 24,earlier-settled disagreements,325,658,486,172,67,658,325,331,182,143,149,184,0.455866,0.532046,15,-0.045621,0.023416,136
+exact native / established winner,spread,fixed default / pooled / prior 8,earlier-settled disagreements,317,658,486,172,399,658,317,331,226,91,105,236,0.443801,0.519936,15,-0.064004,0.02577,144
+exact native / established winner,spread,fixed default / omit / prior 8,earlier-settled disagreements,325,658,344,314,295,658,325,331,302,23,29,304,0.455866,0.532046,15,-0.027737,0.002925,136
+exact native / established winner,spread,market default / full / prior 2,earlier-settled disagreements,316,658,486,172,368,658,316,331,224,92,107,235,0.442295,0.518421,15,-0.074853,0.025651,145
+exact native / established winner,spread,market default / full / prior 8,earlier-settled disagreements,313,658,486,172,379,658,313,331,238,75,93,252,0.437777,0.513873,15,-0.075124,0.014462,148
+exact native / established winner,spread,market default / full / prior 24,earlier-settled disagreements,322,658,486,172,344,658,322,331,319,3,12,324,0.451339,0.527508,15,-0.034261,0.0,139
+exact native / established winner,spread,market default / pooled / prior 8,earlier-settled disagreements,325,658,486,172,317,658,325,331,297,28,34,299,0.455866,0.532046,15,-0.030408,0.0,136
+exact native / established winner,spread,market default / omit / prior 8,earlier-settled disagreements,331,658,344,314,347,658,331,331,331,0,0,327,0.46493,0.541114,15,0.0,0.0,130
+exact native / established winner,total,calibration,football context,298,606,606,0,84,606,298,300,149,149,151,157,0.452123,0.531479,15,-0.060499,0.049018,127
+exact native / established winner,total,all available,football context,289,606,602,4,151,606,289,300,160,129,140,177,0.437402,0.516685,15,-0.06894,0.02432,136
+exact native / established winner,total,roster only,football context,298,606,602,4,132,606,298,300,158,140,142,166,0.452123,0.531479,15,-0.059393,0.04635,127
+exact native / established winner,total,play only,football context,299,606,606,0,85,606,299,300,154,145,146,161,0.453761,0.533121,15,-0.060125,0.048496,126
+exact native / established winner,total,pace only,football context,300,606,606,0,90,606,300,300,147,153,153,153,0.455399,0.534762,15,-0.061504,0.05449,125
+exact native / established winner,total,remove pace,football context,278,606,602,4,132,606,278,300,151,127,149,179,0.419457,0.498555,15,-0.087779,0.007265,147
+exact native / established winner,total,explosive only,football context,292,606,606,0,56,606,292,300,152,140,148,166,0.442305,0.52162,15,-0.0722,0.038028,133
+exact native / established winner,total,remove explosive,football context,297,606,602,4,131,606,297,300,156,141,144,165,0.450486,0.529837,15,-0.059069,0.041986,128
+exact native / established winner,total,retention only,football context,294,606,602,4,118,606,294,300,152,142,148,164,0.445576,0.524908,15,-0.066353,0.044518,131
+exact native / established winner,total,remove retention,football context,290,606,602,4,136,606,290,300,153,137,147,169,0.439036,0.51833,15,-0.07665,0.032155,135
+exact native / established winner,total,quarterbacks only,football context,289,606,602,4,129,606,289,300,150,139,150,167,0.437402,0.516685,15,-0.087796,0.039936,136
+exact native / established winner,total,remove quarterbacks,football context,286,606,602,4,144,606,286,300,156,130,144,176,0.432503,0.511745,15,-0.079663,0.024129,139
+exact native / established winner,total,incoming only,football context,285,606,602,4,127,606,285,300,144,141,156,165,0.43087,0.510098,15,-0.083509,0.02935,140
+exact native / established winner,total,remove incoming,football context,285,606,602,4,141,606,285,300,153,132,147,174,0.43087,0.510098,15,-0.072531,0.015701,140
+exact native / established winner,total,2025-selected context,football context,278,606,602,4,132,606,278,300,151,127,149,179,0.419457,0.498555,15,-0.087779,0.007265,147
+exact native / established winner,total,Fixed football,input reference,284,606,606,0,0,606,284,300,146,138,154,168,0.429238,0.50845,15,-0.083908,0.025808,141
+exact native / established winner,total,2025-selected NBA transfer,input reference,286,606,606,0,84,606,286,300,189,97,111,209,0.432503,0.511745,15,-0.083092,0.028575,139
+exact native / established winner,total,Kalshi with unpaired fixed fallback,input reference,300,606,606,0,292,606,300,300,300,0,0,306,0.455399,0.534762,15,0.0,0.0,125
+exact native / established winner,total,fixed default / full / prior 2,earlier-settled disagreements,286,606,289,317,232,606,286,300,263,23,37,283,0.432503,0.511745,15,-0.050782,0.0043,139
+exact native / established winner,total,fixed default / full / prior 8,earlier-settled disagreements,282,606,289,317,180,606,282,300,235,47,65,259,0.425976,0.505153,15,-0.05452,-0.006168,143
+exact native / established winner,total,fixed default / full / prior 24,earlier-settled disagreements,286,606,289,317,126,606,286,300,210,76,90,230,0.432503,0.511745,15,-0.067724,0.018531,139
+exact native / established winner,total,fixed default / pooled / prior 8,earlier-settled disagreements,293,606,289,317,209,606,293,300,255,38,45,268,0.44394,0.523264,15,-0.05237,0.025264,132
+exact native / established winner,total,fixed default / omit / prior 8,earlier-settled disagreements,293,606,289,317,209,606,293,300,255,38,45,268,0.44394,0.523264,15,-0.05237,0.025264,132
+exact native / established winner,total,market default / full / prior 2,earlier-settled disagreements,292,606,289,317,242,606,292,300,271,21,29,285,0.442305,0.52162,15,-0.036508,0.012239,133
+exact native / established winner,total,market default / full / prior 8,earlier-settled disagreements,296,606,289,317,254,606,296,300,279,17,21,289,0.448849,0.528195,15,-0.028668,0.016587,129
+exact native / established winner,total,market default / full / prior 24,earlier-settled disagreements,296,606,289,317,288,606,296,300,296,0,4,306,0.448849,0.528195,15,-0.020691,0.0,129
+exact native / established winner,total,market default / pooled / prior 8,earlier-settled disagreements,298,606,289,317,274,606,298,300,290,8,10,298,0.452123,0.531479,15,-0.010456,0.0,127
+exact native / established winner,total,market default / omit / prior 8,earlier-settled disagreements,298,606,289,317,274,606,298,300,290,8,10,298,0.452123,0.531479,15,-0.010456,0.0,127
+exact native / established winner,winner,calibration,football context,665,901,901,0,15,780,553,591,521,32,70,157,0.708392,0.765725,15,-0.078841,-0.02164,0
+exact native / established winner,winner,all available,football context,657,901,894,7,69,780,548,591,514,34,77,155,0.699246,0.757188,15,-0.082152,-0.029654,0
+exact native / established winner,winner,roster only,football context,668,901,894,7,40,780,559,591,524,35,67,154,0.711825,0.768922,15,-0.068495,-0.014453,0
+exact native / established winner,winner,play only,football context,669,901,901,0,33,780,557,591,522,35,69,154,0.71297,0.769987,15,-0.072226,-0.01759,0
+exact native / established winner,winner,pace only,football context,672,901,901,0,10,780,560,591,525,35,66,154,0.716406,0.773182,15,-0.068005,-0.013663,0
+exact native / established winner,winner,remove pace,football context,656,901,894,7,68,780,547,591,512,35,79,154,0.698104,0.756119,15,-0.082982,-0.031033,0
+exact native / established winner,winner,explosive only,football context,665,901,901,0,35,780,554,591,520,34,71,155,0.708392,0.765725,15,-0.082357,-0.018819,0
+exact native / established winner,winner,remove explosive,football context,668,901,894,7,44,780,560,591,524,36,67,153,0.711825,0.768922,15,-0.066429,-0.014716,0
+exact native / established winner,winner,retention only,football context,668,901,894,7,18,780,557,591,521,36,70,153,0.711825,0.768922,15,-0.075416,-0.013533,0
+exact native / established winner,winner,remove retention,football context,675,901,894,7,47,780,566,591,529,37,62,152,0.719845,0.776375,15,-0.060687,-0.004632,0
+exact native / established winner,winner,quarterbacks only,football context,673,901,894,7,19,780,561,591,528,33,63,156,0.717552,0.774247,15,-0.065569,-0.012592,0
+exact native / established winner,winner,remove quarterbacks,football context,669,901,894,7,55,780,560,591,523,37,68,152,0.71297,0.769987,15,-0.06714,-0.012929,0
+exact native / established winner,winner,incoming only,football context,668,901,894,7,32,780,558,591,521,37,70,152,0.711825,0.768922,15,-0.071897,-0.014355,0
+exact native / established winner,winner,remove incoming,football context,661,901,894,7,53,780,550,591,517,33,74,156,0.703817,0.761458,15,-0.081401,-0.025367,0
+exact native / established winner,winner,2025-selected context,football context,668,901,894,7,32,780,558,591,521,37,70,152,0.711825,0.768922,15,-0.071897,-0.014355,0
+exact native / established winner,winner,Fixed football,input reference,670,901,901,0,0,780,558,591,522,36,69,153,0.714115,0.771053,15,-0.073526,-0.011738,0
+exact native / established winner,winner,2025-selected NBA transfer,input reference,690,901,891,10,80,780,577,591,552,25,39,164,0.737071,0.792304,15,-0.033507,-0.001406,0
+exact native / established winner,winner,Kalshi with unpaired fixed fallback,input reference,703,901,780,121,105,780,591,591,591,0,0,189,0.752048,0.806061,15,0.0,0.0,0
+exact native / established winner,winner,fixed default / full / prior 2,earlier-settled disagreements,692,901,121,780,104,780,581,591,577,4,14,185,0.739372,0.794423,15,-0.024481,-0.002877,0
+exact native / established winner,winner,fixed default / full / prior 8,earlier-settled disagreements,694,901,121,780,90,780,582,591,579,3,12,186,0.741674,0.796541,15,-0.031677,0.0,0
+exact native / established winner,winner,fixed default / full / prior 24,earlier-settled disagreements,678,901,121,780,56,780,566,591,554,12,37,177,0.723286,0.779565,15,-0.053625,-0.015166,0
+exact native / established winner,winner,fixed default / pooled / prior 8,earlier-settled disagreements,688,901,122,779,110,780,576,591,567,9,24,180,0.734771,0.790183,15,-0.03972,-0.003722,0
+exact native / established winner,winner,fixed default / omit / prior 8,earlier-settled disagreements,694,901,101,800,90,780,582,591,579,3,12,186,0.741674,0.796541,15,-0.031677,0.0,0
+exact native / established winner,winner,market default / full / prior 2,earlier-settled disagreements,698,901,121,780,114,780,587,591,585,2,6,187,0.746282,0.800775,15,-0.010739,0.0,0
+exact native / established winner,winner,market default / full / prior 8,earlier-settled disagreements,703,901,121,780,105,780,591,591,591,0,0,189,0.752048,0.806061,15,0.0,0.0,0
+exact native / established winner,winner,market default / full / prior 24,earlier-settled disagreements,703,901,121,780,105,780,591,591,591,0,0,189,0.752048,0.806061,15,0.0,0.0,0
+exact native / established winner,winner,market default / pooled / prior 8,earlier-settled disagreements,703,901,122,779,105,780,591,591,591,0,0,189,0.752048,0.806061,15,0.0,0.0,0
+exact native / established winner,winner,market default / omit / prior 8,earlier-settled disagreements,703,901,101,800,105,780,591,591,591,0,0,189,0.752048,0.806061,15,0.0,0.0,0
+latest available including cached native,spread,calibration,football context,445,899,899,0,158,899,445,460,222,223,238,216,0.462403,0.527629,15,-0.052141,0.014701,185
+latest available including cached native,spread,all available,football context,458,899,892,7,189,899,458,460,232,226,228,213,0.476806,0.542024,15,-0.045063,0.033882,172
+latest available including cached native,spread,roster only,football context,454,899,892,7,163,899,454,460,231,223,229,216,0.472371,0.537597,15,-0.047673,0.028955,176
+latest available including cached native,spread,play only,football context,447,899,899,0,176,899,447,460,230,217,230,222,0.464617,0.529845,15,-0.052158,0.017474,183
+latest available including cached native,spread,pace only,football context,446,899,899,0,167,899,446,460,230,216,230,223,0.46351,0.528737,15,-0.048188,0.012649,184
+latest available including cached native,spread,remove pace,football context,453,899,892,7,170,899,453,460,232,221,228,218,0.471263,0.53649,15,-0.055075,0.029942,177
+latest available including cached native,spread,explosive only,football context,446,899,899,0,153,899,446,460,227,219,233,220,0.46351,0.528737,15,-0.050607,0.015146,184
+latest available including cached native,spread,remove explosive,football context,451,899,892,7,194,899,451,460,237,214,223,225,0.469047,0.534276,15,-0.048955,0.021864,179
+latest available including cached native,spread,retention only,football context,441,899,892,7,142,899,441,460,221,220,239,219,0.457976,0.523194,15,-0.05606,0.008708,189
+latest available including cached native,spread,remove retention,football context,462,899,892,7,189,899,462,460,234,228,226,211,0.481243,0.546447,15,-0.035566,0.03445,168
+latest available including cached native,spread,quarterbacks only,football context,446,899,892,7,133,899,446,460,223,223,237,216,0.46351,0.528737,15,-0.061146,0.022737,184
+latest available including cached native,spread,remove quarterbacks,football context,448,899,892,7,201,899,448,460,233,215,227,224,0.465724,0.530953,15,-0.052312,0.017714,182
+latest available including cached native,spread,incoming only,football context,448,899,892,7,175,899,448,460,229,219,231,220,0.465724,0.530953,15,-0.057581,0.025011,182
+latest available including cached native,spread,remove incoming,football context,453,899,892,7,182,899,453,460,232,221,228,218,0.471263,0.53649,15,-0.052146,0.030178,177
+latest available including cached native,spread,2025-selected context,football context,448,899,892,7,201,899,448,460,233,215,227,224,0.465724,0.530953,15,-0.052312,0.017714,182
+latest available including cached native,spread,Fixed football,input reference,447,899,899,0,0,899,447,460,218,229,242,210,0.464617,0.529845,15,-0.051343,0.018451,183
+latest available including cached native,spread,2025-selected NBA transfer,input reference,448,899,887,12,437,899,448,460,232,216,228,223,0.465724,0.530953,15,-0.057088,0.031509,182
+latest available including cached native,spread,Kalshi with unpaired fixed fallback,input reference,460,899,899,0,471,899,460,460,460,0,0,439,0.479024,0.544236,15,0.0,0.0,170
+latest available including cached native,spread,fixed default / full / prior 2,earlier-settled disagreements,434,899,671,228,463,899,434,460,353,81,107,358,0.450237,0.515427,15,-0.056964,-0.004507,196
+latest available including cached native,spread,fixed default / full / prior 8,earlier-settled disagreements,444,899,671,228,343,899,444,460,298,146,162,293,0.461296,0.52652,15,-0.043481,0.00351,186
+latest available including cached native,spread,fixed default / full / prior 24,earlier-settled disagreements,447,899,671,228,206,899,447,460,304,143,156,296,0.464617,0.529845,15,-0.044932,0.015984,183
+latest available including cached native,spread,fixed default / pooled / prior 8,earlier-settled disagreements,444,899,671,228,667,899,444,460,346,98,114,341,0.461296,0.52652,15,-0.059327,0.027608,186
+latest available including cached native,spread,fixed default / omit / prior 8,earlier-settled disagreements,456,899,467,432,467,899,456,460,456,0,4,439,0.474588,0.539811,15,-0.016199,0.0,174
+latest available including cached native,spread,market default / full / prior 2,earlier-settled disagreements,439,899,671,228,484,899,439,460,366,73,94,366,0.455764,0.520976,15,-0.047144,-0.00099,191
+latest available including cached native,spread,market default / full / prior 8,earlier-settled disagreements,445,899,671,228,534,899,445,460,394,51,66,388,0.462403,0.527629,15,-0.03588,0.002677,185
+latest available including cached native,spread,market default / full / prior 24,earlier-settled disagreements,457,899,671,228,488,899,457,460,450,7,10,432,0.475697,0.540917,15,-0.010322,0.0,173
+latest available including cached native,spread,market default / pooled / prior 8,earlier-settled disagreements,460,899,671,228,471,899,460,460,460,0,0,439,0.479024,0.544236,15,0.0,0.0,170
+latest available including cached native,spread,market default / omit / prior 8,earlier-settled disagreements,460,899,467,432,471,899,460,460,460,0,0,439,0.479024,0.544236,15,0.0,0.0,170
+latest available including cached native,total,calibration,football context,433,900,900,0,125,900,433,446,232,201,214,253,0.448618,0.513765,15,-0.058773,0.020693,197
+latest available including cached native,total,all available,football context,441,900,893,7,231,900,441,446,247,194,199,260,0.457452,0.522633,15,-0.038514,0.022932,189
+latest available including cached native,total,roster only,football context,443,900,893,7,201,900,443,446,244,199,202,255,0.459663,0.524848,15,-0.041238,0.028116,187
+latest available including cached native,total,play only,football context,438,900,900,0,132,900,438,446,235,203,211,251,0.454138,0.519308,15,-0.050665,0.022172,192
+latest available including cached native,total,pace only,football context,440,900,900,0,140,900,440,446,235,205,211,249,0.456348,0.521525,15,-0.055216,0.033628,190
+latest available including cached native,total,remove pace,football context,440,900,893,7,206,900,440,446,241,199,205,255,0.456348,0.521525,15,-0.042613,0.022608,190
+latest available including cached native,total,explosive only,football context,441,900,900,0,91,900,441,446,235,206,211,248,0.457452,0.522633,15,-0.040677,0.023626,189
+latest available including cached native,total,remove explosive,football context,438,900,893,7,200,900,438,446,241,197,205,257,0.454138,0.519308,15,-0.043299,0.020044,192
+latest available including cached native,total,retention only,football context,439,900,893,7,179,900,439,446,239,200,207,254,0.455243,0.520417,15,-0.05478,0.033576,191
+latest available including cached native,total,remove retention,football context,428,900,893,7,198,900,428,446,234,194,212,260,0.443102,0.508217,15,-0.062864,0.013095,202
+latest available including cached native,total,quarterbacks only,football context,431,900,893,7,185,900,431,446,232,199,214,255,0.446411,0.511546,15,-0.055962,0.016162,199
+latest available including cached native,total,remove quarterbacks,football context,434,900,893,7,222,900,434,446,242,192,204,262,0.449722,0.514874,15,-0.048742,0.016287,196
+latest available including cached native,total,incoming only,football context,422,900,893,7,184,900,422,446,225,197,221,257,0.436487,0.501555,15,-0.067551,0.010039,208
+latest available including cached native,total,remove incoming,football context,439,900,893,7,221,900,439,446,239,200,207,254,0.455243,0.520417,15,-0.041359,0.023375,191
+latest available including cached native,total,2025-selected context,football context,440,900,893,7,206,900,440,446,241,199,205,255,0.456348,0.521525,15,-0.042613,0.022608,190
+latest available including cached native,total,Fixed football,input reference,426,900,900,0,0,900,426,446,230,196,216,258,0.440896,0.505997,15,-0.062504,0.009652,204
+latest available including cached native,total,2025-selected NBA transfer,input reference,426,900,892,8,132,900,426,446,296,130,150,324,0.440896,0.505997,15,-0.059527,0.009689,204
+latest available including cached native,total,Kalshi with unpaired fixed fallback,input reference,446,900,900,0,412,900,446,446,446,0,0,454,0.462979,0.52817,15,0.0,0.0,184
+latest available including cached native,total,fixed default / full / prior 2,earlier-settled disagreements,439,900,409,491,303,900,439,446,388,51,58,403,0.455243,0.520417,15,-0.032094,0.016115,191
+latest available including cached native,total,fixed default / full / prior 8,earlier-settled disagreements,437,900,409,491,249,900,437,446,360,77,86,377,0.453034,0.5182,15,-0.03424,0.014315,193
+latest available including cached native,total,fixed default / full / prior 24,earlier-settled disagreements,432,900,409,491,182,900,432,446,324,108,122,346,0.447514,0.512656,15,-0.042865,0.008637,198
+latest available including cached native,total,fixed default / pooled / prior 8,earlier-settled disagreements,443,900,409,491,409,900,443,446,443,0,3,454,0.459663,0.524848,15,-0.012116,0.0,187
+latest available including cached native,total,fixed default / omit / prior 8,earlier-settled disagreements,443,900,409,491,409,900,443,446,443,0,3,454,0.459663,0.524848,15,-0.012116,0.0,187
+latest available including cached native,total,market default / full / prior 2,earlier-settled disagreements,433,900,409,491,327,900,433,446,397,36,49,418,0.448618,0.513765,15,-0.03096,0.002083,197
+latest available including cached native,total,market default / full / prior 8,earlier-settled disagreements,428,900,409,491,346,900,428,446,404,24,42,430,0.443102,0.508217,15,-0.032913,-0.008773,202
+latest available including cached native,total,market default / full / prior 24,earlier-settled disagreements,446,900,409,491,412,900,446,446,446,0,0,454,0.462979,0.52817,15,0.0,0.0,184
+latest available including cached native,total,market default / pooled / prior 8,earlier-settled disagreements,446,900,409,491,412,900,446,446,446,0,0,454,0.462979,0.52817,15,0.0,0.0,184
+latest available including cached native,total,market default / omit / prior 8,earlier-settled disagreements,446,900,409,491,412,900,446,446,446,0,0,454,0.462979,0.52817,15,0.0,0.0,184
+latest available including cached native,winner,calibration,football context,665,901,900,1,15,874,639,677,604,35,73,162,0.708392,0.765725,15,-0.069838,-0.018109,0
+latest available including cached native,winner,all available,football context,659,901,893,8,71,874,633,677,596,37,81,160,0.701531,0.759323,15,-0.075133,-0.026549,0
+latest available including cached native,winner,roster only,football context,668,901,893,8,42,874,642,677,606,36,71,161,0.711825,0.768922,15,-0.067061,-0.014131,0
+latest available including cached native,winner,play only,football context,670,901,900,1,34,874,644,677,606,38,71,159,0.714115,0.771053,15,-0.06242,-0.014581,0
+latest available including cached native,winner,pace only,football context,672,901,900,1,10,874,646,677,608,38,69,159,0.716406,0.773182,15,-0.061607,-0.009096,0
+latest available including cached native,winner,remove pace,football context,657,901,893,8,69,874,631,677,594,37,83,160,0.699246,0.757188,15,-0.076391,-0.029154,0
+latest available including cached native,winner,explosive only,football context,666,901,900,1,36,874,640,677,603,37,74,160,0.709536,0.766791,15,-0.07196,-0.016178,0
+latest available including cached native,winner,remove explosive,football context,669,901,893,8,45,874,643,677,606,37,71,160,0.71297,0.769987,15,-0.065849,-0.013476,0
+latest available including cached native,winner,retention only,football context,669,901,893,8,17,874,643,677,604,39,73,158,0.71297,0.769987,15,-0.067817,-0.009934,0
+latest available including cached native,winner,remove retention,football context,675,901,893,8,49,874,649,677,610,39,67,158,0.719845,0.776375,15,-0.060229,-0.004954,0
+latest available including cached native,winner,quarterbacks only,football context,673,901,893,8,19,874,647,677,611,36,66,161,0.717552,0.774247,15,-0.059406,-0.009268,0
+latest available including cached native,winner,remove quarterbacks,football context,671,901,893,8,57,874,645,677,605,40,72,157,0.715261,0.772118,15,-0.063092,-0.010798,0
+latest available including cached native,winner,incoming only,football context,668,901,893,8,32,874,642,677,603,39,74,158,0.711825,0.768922,15,-0.066819,-0.013868,0
+latest available including cached native,winner,remove incoming,football context,662,901,893,8,56,874,636,677,599,37,78,160,0.70496,0.762525,15,-0.074251,-0.020926,0
+latest available including cached native,winner,2025-selected context,football context,668,901,893,8,32,874,642,677,603,39,74,158,0.711825,0.768922,15,-0.066819,-0.013868,0
+latest available including cached native,winner,Fixed football,input reference,670,901,901,0,0,874,644,677,605,39,72,158,0.714115,0.771053,15,-0.066302,-0.008473,0
+latest available including cached native,winner,2025-selected NBA transfer,input reference,690,901,891,10,80,874,664,677,636,28,41,169,0.737071,0.792304,15,-0.030027,0.002061,0
+latest available including cached native,winner,Kalshi with unpaired fixed fallback,input reference,703,901,874,27,111,874,677,677,677,0,0,197,0.752048,0.806061,15,0.0,0.0,0
+latest available including cached native,winner,fixed default / full / prior 2,earlier-settled disagreements,696,901,125,776,100,874,670,677,668,2,9,195,0.743978,0.798659,15,-0.019997,0.0,0
+latest available including cached native,winner,fixed default / full / prior 8,earlier-settled disagreements,693,901,125,776,95,874,667,677,664,3,13,194,0.740523,0.795482,15,-0.030258,0.0,0
+latest available including cached native,winner,fixed default / full / prior 24,earlier-settled disagreements,676,901,125,776,60,874,650,677,638,12,39,185,0.720992,0.777438,15,-0.050176,-0.014988,0
+latest available including cached native,winner,fixed default / pooled / prior 8,earlier-settled disagreements,686,901,126,775,114,874,660,677,651,9,26,188,0.732472,0.788061,15,-0.03903,-0.003592,0
+latest available including cached native,winner,fixed default / omit / prior 8,earlier-settled disagreements,693,901,107,794,95,874,667,677,664,3,13,194,0.740523,0.795482,15,-0.030258,0.0,0
+latest available including cached native,winner,market default / full / prior 2,earlier-settled disagreements,703,901,125,776,111,874,677,677,677,0,0,197,0.752048,0.806061,15,0.0,0.0,0
+latest available including cached native,winner,market default / full / prior 8,earlier-settled disagreements,703,901,125,776,111,874,677,677,677,0,0,197,0.752048,0.806061,15,0.0,0.0,0
+latest available including cached native,winner,market default / full / prior 24,earlier-settled disagreements,703,901,125,776,111,874,677,677,677,0,0,197,0.752048,0.806061,15,0.0,0.0,0
+latest available including cached native,winner,market default / pooled / prior 8,earlier-settled disagreements,703,901,126,775,111,874,677,677,677,0,0,197,0.752048,0.806061,15,0.0,0.0,0
+latest available including cached native,winner,market default / omit / prior 8,earlier-settled disagreements,703,901,107,794,111,874,677,677,677,0,0,197,0.752048,0.806061,15,0.0,0.0,0
+provider observed,spread,calibration,football context,306,630,625,5,124,630,306,330,162,144,168,156,0.446892,0.52471,15,-0.086806,0.001548,135
+provider observed,spread,all available,football context,317,630,623,7,153,630,317,330,168,149,162,151,0.464231,0.54208,15,-0.081222,0.034154,124
+provider observed,spread,roster only,football context,312,630,623,7,132,630,312,330,167,145,163,155,0.456344,0.53419,15,-0.080901,0.016843,129
+provider observed,spread,play only,football context,309,630,625,5,149,630,309,330,167,142,163,158,0.451616,0.529452,15,-0.08141,0.010844,132
+provider observed,spread,pace only,football context,315,630,625,5,135,630,315,330,171,144,159,156,0.461075,0.538925,15,-0.060321,0.009599,126
+provider observed,spread,remove pace,football context,309,630,623,7,141,630,309,330,168,141,162,159,0.451616,0.529452,15,-0.088488,0.015092,132
+provider observed,spread,explosive only,football context,307,630,625,5,129,630,307,330,167,140,163,160,0.448466,0.526291,15,-0.082051,0.004134,134
+provider observed,spread,remove explosive,football context,314,630,623,7,160,630,314,330,172,142,158,158,0.459498,0.537347,15,-0.076374,0.019204,127
+provider observed,spread,retention only,football context,297,630,623,7,113,630,297,330,157,140,173,160,0.43274,0.510463,15,-0.097713,-0.013448,144
+provider observed,spread,remove retention,football context,321,630,623,7,155,630,321,330,172,149,158,151,0.470548,0.548384,15,-0.069657,0.037608,120
+provider observed,spread,quarterbacks only,football context,304,630,623,7,110,630,304,330,159,145,171,155,0.443744,0.521547,15,-0.093436,0.004562,137
+provider observed,spread,remove quarterbacks,football context,307,630,623,7,165,630,307,330,169,138,161,162,0.448466,0.526291,15,-0.089086,0.013254,134
+provider observed,spread,incoming only,football context,307,630,623,7,147,630,307,330,165,142,165,158,0.448466,0.526291,15,-0.094002,0.012974,134
+provider observed,spread,remove incoming,football context,316,630,623,7,146,630,316,330,169,147,161,153,0.462653,0.540502,15,-0.079588,0.03159,125
+provider observed,spread,2025-selected context,football context,307,630,623,7,165,630,307,330,169,138,161,162,0.448466,0.526291,15,-0.089086,0.013254,134
+provider observed,spread,Fixed football,input reference,312,630,630,0,0,630,312,330,159,153,171,147,0.456344,0.53419,15,-0.071199,0.007228,129
+provider observed,spread,2025-selected NBA transfer,input reference,303,630,565,65,301,630,303,330,163,140,167,160,0.442171,0.519965,15,-0.086595,0.008896,138
+provider observed,spread,Kalshi with unpaired fixed fallback,input reference,330,630,630,0,324,630,330,330,330,0,0,300,0.484784,0.562546,15,0.0,0.0,111
+provider observed,spread,fixed default / full / prior 2,earlier-settled disagreements,318,630,461,169,274,630,318,330,287,31,43,269,0.46581,0.543656,15,-0.057143,0.010405,123
+provider observed,spread,fixed default / full / prior 8,earlier-settled disagreements,306,630,461,169,194,630,306,330,246,60,84,240,0.446892,0.52471,15,-0.075632,-0.010747,135
+provider observed,spread,fixed default / full / prior 24,earlier-settled disagreements,311,630,461,169,15,630,311,330,166,145,164,155,0.454767,0.532611,15,-0.075537,0.007164,130
+provider observed,spread,fixed default / pooled / prior 8,earlier-settled disagreements,302,630,463,167,182,630,302,330,194,108,136,192,0.440598,0.518382,15,-0.074805,-0.016242,139
+provider observed,spread,fixed default / omit / prior 8,earlier-settled disagreements,321,630,321,309,241,630,321,330,284,37,46,263,0.470548,0.548384,15,-0.033072,-0.002637,120
+provider observed,spread,market default / full / prior 2,earlier-settled disagreements,321,630,461,169,277,630,321,330,290,31,40,269,0.470548,0.548384,15,-0.047638,0.015181,120
+provider observed,spread,market default / full / prior 8,earlier-settled disagreements,321,630,461,169,301,630,321,330,307,14,23,286,0.470548,0.548384,15,-0.044551,0.003534,120
+provider observed,spread,market default / full / prior 24,earlier-settled disagreements,330,630,461,169,324,630,330,330,330,0,0,300,0.484784,0.562546,15,0.0,0.0,111
+provider observed,spread,market default / pooled / prior 8,earlier-settled disagreements,330,630,463,167,324,630,330,330,330,0,0,300,0.484784,0.562546,15,0.0,0.0,111
+provider observed,spread,market default / omit / prior 8,earlier-settled disagreements,330,630,321,309,324,630,330,330,330,0,0,300,0.484784,0.562546,15,0.0,0.0,111
+provider observed,total,calibration,football context,372,765,759,6,108,765,372,383,199,173,184,209,0.451014,0.521673,15,-0.046849,0.013907,164
+provider observed,total,all available,football context,374,765,757,8,190,765,374,383,207,167,176,215,0.45361,0.524278,15,-0.040262,0.016419,162
+provider observed,total,roster only,football context,378,765,757,8,166,765,378,383,211,167,172,215,0.458807,0.529487,15,-0.036269,0.019903,158
+provider observed,total,play only,football context,373,765,759,6,103,765,373,383,200,173,183,209,0.452312,0.522976,15,-0.042053,0.011033,163
+provider observed,total,pace only,football context,375,765,759,6,117,765,375,383,202,173,181,209,0.454909,0.525581,15,-0.053141,0.026398,161
+provider observed,total,remove pace,football context,369,765,757,8,161,765,369,383,199,170,184,212,0.44712,0.517762,15,-0.048349,0.008713,167
+provider observed,total,explosive only,football context,376,765,759,6,68,765,376,383,200,176,183,206,0.456208,0.526883,15,-0.037816,0.019615,160
+provider observed,total,remove explosive,football context,376,765,757,8,170,765,376,383,208,168,175,214,0.456208,0.526883,15,-0.035625,0.015019,160
+provider observed,total,retention only,football context,372,765,757,8,150,765,372,383,200,172,183,210,0.451014,0.521673,15,-0.05077,0.020317,164
+provider observed,total,remove retention,football context,368,765,757,8,168,765,368,383,201,167,182,215,0.445823,0.516458,15,-0.054639,0.01081,168
+provider observed,total,quarterbacks only,football context,372,765,757,8,160,765,372,383,203,169,180,213,0.451014,0.521673,15,-0.054167,0.019584,164
+provider observed,total,remove quarterbacks,football context,365,765,757,8,179,765,365,383,202,163,181,219,0.441933,0.512544,15,-0.051823,0.002933,171
+provider observed,total,incoming only,football context,366,765,757,8,158,765,366,383,191,175,192,207,0.443229,0.513849,15,-0.060823,0.015408,170
+provider observed,total,remove incoming,football context,370,765,757,8,176,765,370,383,198,172,185,210,0.448418,0.519066,15,-0.044017,0.009346,166
+provider observed,total,2025-selected context,football context,369,765,757,8,161,765,369,383,199,170,184,212,0.44712,0.517762,15,-0.048349,0.008713,167
+provider observed,total,Fixed football,input reference,364,765,765,0,0,765,364,383,200,164,183,218,0.440636,0.511239,15,-0.057102,0.006778,172
+provider observed,total,2025-selected NBA transfer,input reference,372,765,636,129,80,765,372,383,241,131,142,251,0.451014,0.521673,15,-0.0514,0.0181,164
+provider observed,total,Kalshi with unpaired fixed fallback,input reference,383,765,765,0,347,765,383,383,383,0,0,382,0.465308,0.535993,15,0.0,0.0,153
+provider observed,total,fixed default / full / prior 2,earlier-settled disagreements,377,765,347,418,299,765,377,383,354,23,29,359,0.457507,0.528185,15,-0.024253,0.006813,159
+provider observed,total,fixed default / full / prior 8,earlier-settled disagreements,372,765,347,418,272,765,372,383,340,32,43,350,0.451014,0.521673,15,-0.030795,0.0,164
+provider observed,total,fixed default / full / prior 24,earlier-settled disagreements,365,765,347,418,159,765,365,383,280,85,103,297,0.441933,0.512544,15,-0.042501,-0.003807,171
+provider observed,total,fixed default / pooled / prior 8,earlier-settled disagreements,378,765,348,417,254,765,378,383,331,47,52,335,0.458807,0.529487,15,-0.023718,0.009565,158
+provider observed,total,fixed default / omit / prior 8,earlier-settled disagreements,375,765,345,420,251,765,375,383,331,44,52,338,0.454909,0.525581,15,-0.027423,0.004705,161
+provider observed,total,market default / full / prior 2,earlier-settled disagreements,380,765,347,418,320,765,380,383,366,14,17,368,0.461406,0.53209,15,-0.015291,0.007278,156
+provider observed,total,market default / full / prior 8,earlier-settled disagreements,382,765,347,418,334,765,382,383,376,6,7,376,0.464007,0.534692,15,-0.012005,0.00726,154
+provider observed,total,market default / full / prior 24,earlier-settled disagreements,383,765,347,418,347,765,383,383,383,0,0,382,0.465308,0.535993,15,0.0,0.0,153
+provider observed,total,market default / pooled / prior 8,earlier-settled disagreements,383,765,348,417,347,765,383,383,383,0,0,382,0.465308,0.535993,15,0.0,0.0,153
+provider observed,total,market default / omit / prior 8,earlier-settled disagreements,383,765,345,420,347,765,383,383,383,0,0,382,0.465308,0.535993,15,0.0,0.0,153
+provider observed,winner,calibration,football context,553,765,759,6,14,765,553,578,520,33,58,154,0.690105,0.753419,15,-0.05518,-0.013918,0
+provider observed,winner,all available,football context,541,765,757,8,62,765,541,578,505,36,73,151,0.673972,0.738337,15,-0.072512,-0.024725,0
+provider observed,winner,roster only,football context,553,765,757,8,36,765,553,578,518,35,60,152,0.690105,0.753419,15,-0.060314,-0.009954,0
+provider observed,winner,play only,football context,555,765,759,6,30,765,555,578,518,37,60,150,0.692799,0.755928,15,-0.054056,-0.008073,0
+provider observed,winner,pace only,football context,559,765,759,6,8,765,559,578,523,36,55,151,0.69819,0.760942,15,-0.049617,-0.002395,0
+provider observed,winner,remove pace,football context,541,765,757,8,62,765,541,578,504,37,74,150,0.673972,0.738337,15,-0.071974,-0.025423,0
+provider observed,winner,explosive only,football context,551,765,759,6,32,765,551,578,515,36,63,151,0.687413,0.750909,15,-0.06267,-0.012435,0
+provider observed,winner,remove explosive,football context,553,765,757,8,40,765,553,578,517,36,61,151,0.690105,0.753419,15,-0.059896,-0.009655,0
+provider observed,winner,retention only,football context,555,765,757,8,16,765,555,578,518,37,60,150,0.692799,0.755928,15,-0.055714,-0.006897,0
+provider observed,winner,remove retention,football context,559,765,757,8,42,765,559,578,520,39,58,148,0.69819,0.760942,15,-0.051034,-0.001263,0
+provider observed,winner,quarterbacks only,football context,560,765,757,8,17,765,560,578,525,35,53,152,0.699539,0.762195,15,-0.044243,-0.003789,0
+provider observed,winner,remove quarterbacks,football context,553,765,757,8,48,765,553,578,514,39,64,148,0.690105,0.753419,15,-0.057417,-0.009006,0
+provider observed,winner,incoming only,football context,555,765,757,8,30,765,555,578,518,37,60,150,0.692799,0.755928,15,-0.053986,-0.009197,0
+provider observed,winner,remove incoming,football context,549,765,757,8,48,765,549,578,512,37,66,150,0.684722,0.748397,15,-0.062776,-0.015416,0
+provider observed,winner,2025-selected context,football context,555,765,757,8,30,765,555,578,518,37,60,150,0.692799,0.755928,15,-0.053986,-0.009197,0
+provider observed,winner,Fixed football,input reference,559,765,765,0,0,765,559,578,522,37,56,150,0.69819,0.760942,15,-0.050013,-0.001327,0
+provider observed,winner,2025-selected NBA transfer,input reference,574,765,755,10,69,765,574,578,547,27,31,160,0.718456,0.779696,15,-0.02126,0.012043,0
+provider observed,winner,Kalshi with unpaired fixed fallback,input reference,578,765,765,0,93,765,578,578,578,0,0,187,0.723874,0.784683,15,0.0,0.0,0
+provider observed,winner,fixed default / full / prior 2,earlier-settled disagreements,569,765,102,663,74,765,569,578,561,8,17,179,0.711692,0.773454,15,-0.021991,-0.003249,0
+provider observed,winner,fixed default / full / prior 8,earlier-settled disagreements,566,765,102,663,63,765,566,578,557,9,21,178,0.707638,0.769704,15,-0.027596,-0.005069,0
+provider observed,winner,fixed default / full / prior 24,earlier-settled disagreements,568,765,102,663,33,765,568,578,543,25,35,162,0.71034,0.772204,15,-0.038507,0.012244,0
+provider observed,winner,fixed default / pooled / prior 8,earlier-settled disagreements,568,765,108,657,101,765,568,578,560,8,18,179,0.71034,0.772204,15,-0.023811,-0.002656,0
+provider observed,winner,fixed default / omit / prior 8,earlier-settled disagreements,573,765,91,674,84,765,573,578,571,2,7,185,0.717103,0.778448,15,-0.016583,0.0,0
+provider observed,winner,market default / full / prior 2,earlier-settled disagreements,574,765,102,663,81,765,574,578,567,7,11,180,0.718456,0.779696,15,-0.011564,0.0,0
+provider observed,winner,market default / full / prior 8,earlier-settled disagreements,578,765,102,663,93,765,578,578,578,0,0,187,0.723874,0.784683,15,0.0,0.0,0
+provider observed,winner,market default / full / prior 24,earlier-settled disagreements,578,765,102,663,93,765,578,578,578,0,0,187,0.723874,0.784683,15,0.0,0.0,0
+provider observed,winner,market default / pooled / prior 8,earlier-settled disagreements,578,765,108,657,93,765,578,578,578,0,0,187,0.723874,0.784683,15,0.0,0.0,0
+provider observed,winner,market default / omit / prior 8,earlier-settled disagreements,578,765,91,674,93,765,578,578,578,0,0,187,0.723874,0.784683,15,0.0,0.0,0

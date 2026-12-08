@@ -1,0 +1,54 @@
+{
+  "scope": "Frozen V171 validation decision tapes for 901 completed 2026 FBS fixtures, conditional on extension with one grade per missing game. Re-training or new policies form a different portfolio.",
+  "source_manifest_sha256": "80136227c5735c46492afb60a61249c637faa897494f272b4849ab1d4f54cf69",
+  "registration_commit": "f8a78a2b5c223bf3f216f022d312177d058dfa75",
+  "required_for_70": 631,
+  "spread": {
+    "highest_certified_correct": 355,
+    "graded": 658,
+    "open_games": 243,
+    "optimistic_full_season_max": 598
+  },
+  "total": {
+    "unique_leader": "family disagreement / earlier_season / pooled_opponents / ridge_2016",
+    "highest_certified_correct": 336,
+    "graded": 606,
+    "open_games": 295,
+    "leader_full_season_min": 337,
+    "leader_full_season_max": 630,
+    "other_portfolio_maximum_certified_correct": 335,
+    "others_optimistic_full_season_max": 630,
+    "portfolio_full_season_max": 630
+  },
+  "witness": {
+    "certified": 606,
+    "correct": 336,
+    "exhaustive_games": 286,
+    "open_max": 294,
+    "open_min": 1,
+    "forced_open_losses": 1,
+    "forced_open_wins": 1,
+    "positive_weight_groups": [
+      "native_blends",
+      "native_control",
+      "nfl_total_transfer",
+      "trees_2020"
+    ],
+    "signed_weights": {
+      "native_blends": "2/13",
+      "native_control": "9/109",
+      "nfl_total_transfer": "4/21",
+      "online_pools": "-5/22",
+      "ridge_2020": "0",
+      "team_score_transfer": "-1/17",
+      "trees_2020": "4/25"
+    },
+    "held_families_replayed": 4,
+    "held_family_decisions_checked": 2424,
+    "held_leader_decisions_checked": 606,
+    "open_contract_control_combinations": 1559,
+    "test": "A registered router can flip only for a strictly positive sum of earlier-season dissent weights. Where all positive-weight families agree with the anchor or abstain on every feasible contract and control side, every feasible selection keeps the original side. Other uncertainty is counted optimistically.",
+    "fixture_bounds_sha256": "e8fec2a13ac7911e0d18703c9eb8af7f61a04437f9519ada6d04679d158e3646",
+    "contract_witness_sha256": "5d1490ad0f0d70ec3f8bf5a35c2362461106ac8667fe584c020059857889b776"
+  }
+}
