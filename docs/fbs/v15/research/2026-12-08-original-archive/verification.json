@@ -1,0 +1,31 @@
+{
+  "archived_votes": 17854718,
+  "audited_cards": 27142,
+  "base_refits": 0,
+  "card_rows": 36,
+  "donor_ledger_rows": [
+    168,
+    175,
+    176
+  ],
+  "earlier_control": "shorter payout before 32 settled eligible 2026 same-panel games",
+  "held_2026_candidate_votes": 15073704,
+  "held_2026_target_rows": 9482,
+  "held_decisions_three_rules": 28446,
+  "independent_issues": 0,
+  "input_hashes": {
+    "v173-nfl-all-decisions.zip": "ccb99b895553c339d54c6e633b1fc28a7686c5f042b5b15bb48b7ef70e0af280",
+    "v173-winner-extension-decisions.zip": "612d8b064eef56d298787309d8a1ef5485e9590da0d80313725d4c02429de66d"
+  },
+  "output_sha256": {
+    "private-decisions.csv.gz": "a6e72a34e5ffbcbec0af85e50395e9f4130f787a4e0e98c9b7e13d824261f0d4",
+    "scorecards.csv": "84716d1319ab66bde2e6d5938ae5d36871603b94cdac89bd64803c8d0643c493",
+    "weeks.csv": "5139fb6c28037def080a1d2ef82227f64aa06a4bb5c73ceea0dbf991a4bc08a6"
+  },
+  "promotions": 0,
+  "registration_sha256": "f2466ac7facc39b55e3740fd4da7aa5b1cb61c8402245949a762d30d76da257d",
+  "settlement_witnesses_checked": 11186,
+  "settlements_sha256": "a2f42d432e99214d83664150aa4a640f8dec88063a4a4584e63a154970df30f9",
+  "study": "FBS_V175_NBA168_ORIGINAL_V173_PORTFOLIO_R1",
+  "weekly_election_recounts": 180
+}

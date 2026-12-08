@@ -1,0 +1,28 @@
+{
+  "source": "The Odds API, bookmakers=kalshi",
+  "as_of_utc": "2026-12-08T16:34:00.668447+00:00",
+  "named_fixtures": 41,
+  "unassigned_slots": 7,
+  "unique_events_requested": 41,
+  "total_credits": 53,
+  "request_errors": [],
+  "requests_reused": 0,
+  "markets": {
+    "winner": {
+      "live": 38,
+      "last_known": 3,
+      "without_issue": 0
+    },
+    "spread": {
+      "live": 5,
+      "last_known": 0,
+      "without_issue": 36
+    },
+    "total": {
+      "live": 1,
+      "last_known": 0,
+      "without_issue": 40
+    }
+  },
+  "public_board_sha256": "608e907291daa2ee1828212d19e758b783f2aa1ba30bdd927d054bb721ca862d"
+}

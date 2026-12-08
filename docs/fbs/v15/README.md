@@ -1,7 +1,7 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-[Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
+[Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md) · [December 8 historical transfer, complete quote coverage and native release verification](research/2026-12-08-historical-transfer/README.md)
 
 As of December 08, 07:45 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
@@ -22,13 +22,15 @@ The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Ka
 
 **Picks · 2026-12-08 through 2026-12-15, Pacific**
 
+Checked December 8 at 8:28:11 a.m. Pacific. Five of nine markets returned a two-sided price. [Dated picks, payouts and clocks](forward/20261208T162811Z/README.md)
+
 No FBS-involved game is scheduled for 2026-12-08.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 07:41:21 PST · issued Dec 08 07:45:26 PST | Army +1.5 51.2% · quoted Dec 08 07:41:21 PST · issued Dec 08 07:45:26 PST | Over 37.5 81.9% · quoted Dec 08 07:41:21 PST · issued Dec 08 07:45:26 PST | The Odds API / Kalshi |
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 07:41:21 PST · issued Dec 08 07:45:26 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 07:41:21 PST · issued Dec 08 07:45:26 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 08:27:53 PST · issued Dec 08 08:28:11 PST | Army +1.5 51.2% · quoted Dec 08 08:27:53 PST · issued Dec 08 08:28:11 PST | Over 37.5 81.9% · quoted Dec 08 08:27:53 PST · issued Dec 08 08:28:11 PST | The Odds API / Kalshi |
+| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 08:27:53 PST · issued Dec 08 08:28:11 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 08:27:53 PST · issued Dec 08 08:28:11 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
@@ -42,7 +44,7 @@ No FBS-involved game is scheduled for 2026-12-08.
 [Held-week tests, uncertainty and transfer results](research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](owner-runs/README.md) · [Season scorecards](current/README.md) · [Every fixture](current/season.csv) · [Forward issues](forward/week.csv) · [Proof and coverage gaps](current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
-[December 8 matched validation and cross-sport replay](research/2026-12-08-phase-validation/README.md) · [All December 8–15 picks and source times](research/2026-12-08-phase-validation/picks.md)
+[December 8 matched validation and cross-sport replay](research/2026-12-08-phase-validation/README.md) · [Earlier 7:45 a.m. picks and source times](research/2026-12-08-phase-validation/picks.md)
 
 ## FBS V173 qualified owner and December 7 picks
 
@@ -129,3 +131,7 @@ The fixed model, weekly earlier-settled selection, highest observed 2026 validat
 [All 41 named fixtures with native and DraftKings picks, quoted and issued December 7 at 4:02 p.m. Pacific](forward/pregame-20261208T000239Z/README.md)
 
 [December 7 subscription edition at 5:03 p.m. Pacific](forward/pregame-20261208T010302Z-kalshi/README.md)
+
+[All remaining fixtures, including seven open CFP slots, checked 8:34 a.m. Pacific](forward/20261208T163400Z/README.md)
+
+[Original FBS component decisions, NBA weekly selection and every unmatched game](research/2026-12-08-original-archive/README.md)

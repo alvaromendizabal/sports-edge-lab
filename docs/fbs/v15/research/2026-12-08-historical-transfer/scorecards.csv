@@ -1,0 +1,37 @@
+panel,market,policy,correct,graded,kalshi_correct,wrong,model_only,kalshi_only,direct,fallback,wilson95_low,wilson95_high,more_for_70,completed,missing
+combined,spread,mandatory best prior component,461,899,460,438,147,146,738,161,0.480134,0.545342,169,901,2
+combined,spread,control unless prior winner beats it,461,899,460,438,147,146,738,161,0.480134,0.545342,169,901,2
+combined,spread,historical native primary,459,899,460,440,144,145,887,12,0.477915,0.54313,171,901,2
+combined,total,mandatory best prior component,445,900,446,455,171,172,766,134,0.461873,0.527063,185,901,1
+combined,total,control unless prior winner beats it,445,900,446,455,171,172,766,134,0.461873,0.527063,185,901,1
+combined,total,historical native primary,466,900,446,434,158,138,887,13,0.485126,0.550278,164,901,1
+combined,winner,mandatory best prior component,675,874,677,199,5,7,242,632,0.743354,0.798885,0,901,27
+combined,winner,control unless prior winner beats it,675,874,677,199,5,7,242,632,0.743354,0.798885,0,901,27
+combined,winner,historical native primary,675,874,677,199,11,13,874,0,0.743354,0.798885,0,901,27
+certified,spread,mandatory best prior component,341,658,331,317,114,104,536,122,0.480064,0.556199,120,901,243
+certified,spread,control unless prior winner beats it,341,658,331,317,114,104,536,122,0.480064,0.556199,120,901,243
+certified,spread,historical native primary,334,658,331,324,107,104,649,9,0.469466,0.545643,127,901,243
+certified,total,mandatory best prior component,302,606,300,304,96,94,515,91,0.458677,0.538043,123,901,295
+certified,total,control unless prior winner beats it,302,606,300,304,96,94,515,91,0.458677,0.538043,123,901,295
+certified,total,historical native primary,310,606,300,296,117,107,601,5,0.471805,0.551151,115,901,295
+established,winner,mandatory best prior component,589,780,591,191,5,7,235,545,0.723749,0.784007,0,901,121
+established,winner,control unless prior winner beats it,589,780,591,191,5,7,235,545,0.723749,0.784007,0,901,121
+established,winner,historical native primary,589,780,591,191,11,13,780,0,0.723749,0.784007,0,901,121
+observed,spread,mandatory best prior component,460,897,458,437,147,145,736,161,0.480126,0.545406,168,901,4
+observed,spread,control unless prior winner beats it,460,897,458,437,147,145,736,161,0.480126,0.545406,168,901,4
+observed,spread,historical native primary,458,897,458,439,144,144,885,12,0.477902,0.543189,170,901,4
+observed,total,mandatory best prior component,445,892,444,447,162,161,728,164,0.466142,0.531625,180,901,9
+observed,total,control unless prior winner beats it,445,892,444,447,162,161,728,164,0.466142,0.531625,180,901,9
+observed,total,historical native primary,462,892,444,430,156,138,879,13,0.485139,0.550581,163,901,9
+subscription,spread,mandatory best prior component,303,630,330,327,61,88,526,104,0.442171,0.519965,138,901,271
+subscription,spread,control unless prior winner beats it,303,630,330,327,61,88,526,104,0.442171,0.519965,138,901,271
+subscription,spread,historical native primary,322,630,330,308,103,111,627,3,0.472128,0.549959,119,901,271
+subscription,total,mandatory best prior component,399,765,383,366,169,153,692,73,0.486151,0.556771,137,901,136
+subscription,total,control unless prior winner beats it,399,765,383,366,169,153,692,73,0.486151,0.556771,137,901,136
+subscription,total,historical native primary,396,765,383,369,149,136,752,13,0.482238,0.55288,140,901,136
+subscription,winner,mandatory best prior component,573,765,578,192,6,11,407,358,0.717103,0.778448,0,901,136
+subscription,winner,control unless prior winner beats it,573,765,578,192,5,10,309,456,0.717103,0.778448,0,901,136
+subscription,winner,historical native primary,576,765,578,189,8,10,760,5,0.721164,0.78219,0,901,136
+expanded exact,winner,mandatory best prior component,618,816,620,198,5,7,239,577,0.726778,0.785516,0,901,85
+expanded exact,winner,control unless prior winner beats it,618,816,620,198,5,7,239,577,0.726778,0.785516,0,901,85
+expanded exact,winner,historical native primary,618,816,620,198,11,13,816,0,0.726778,0.785516,0,901,85

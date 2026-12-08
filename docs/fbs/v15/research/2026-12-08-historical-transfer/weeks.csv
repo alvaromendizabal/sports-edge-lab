@@ -1,0 +1,181 @@
+panel,market,freeze_utc,eligible_settled,held,selected_family,earlier_component_correct,earlier_control_correct,late_component_issues_withheld,conditional_market_retained,settlement_witnesses
+combined,spread,2026-08-24T07:00:00+00:00,0,8,market,0,0,0,True,899
+combined,spread,2026-08-31T07:00:00+00:00,8,90,market,8,8,0,True,899
+combined,spread,2026-09-07T07:00:00+00:00,98,87,saved archive confidence,56,48,0,False,899
+combined,spread,2026-09-14T07:00:00+00:00,185,75,saved archive confidence,111,95,0,False,899
+combined,spread,2026-09-21T07:00:00+00:00,260,70,saved archive confidence,154,135,0,False,899
+combined,spread,2026-09-28T07:00:00+00:00,330,58,saved archive confidence,191,170,0,False,899
+combined,spread,2026-10-05T07:00:00+00:00,388,58,saved archive confidence,221,201,0,False,899
+combined,spread,2026-10-12T07:00:00+00:00,446,62,saved archive confidence,258,229,0,False,899
+combined,spread,2026-10-19T07:00:00+00:00,508,56,saved archive confidence,293,265,0,False,899
+combined,spread,2026-10-26T07:00:00+00:00,564,56,saved archive confidence,325,292,0,False,899
+combined,spread,2026-11-02T08:00:00+00:00,620,63,saved archive confidence,351,320,0,False,899
+combined,spread,2026-11-09T08:00:00+00:00,683,67,saved archive confidence,375,350,0,False,899
+combined,spread,2026-11-16T08:00:00+00:00,750,70,saved archive confidence,416,385,0,False,899
+combined,spread,2026-11-23T08:00:00+00:00,820,69,saved archive confidence,443,423,0,False,899
+combined,spread,2026-11-30T08:00:00+00:00,889,10,saved archive confidence,481,454,0,False,899
+combined,total,2026-08-24T07:00:00+00:00,0,8,market,0,0,0,True,900
+combined,total,2026-08-31T07:00:00+00:00,8,90,market,5,5,0,True,900
+combined,total,2026-09-07T07:00:00+00:00,98,87,saved archive confidence,54,52,0,False,900
+combined,total,2026-09-14T07:00:00+00:00,185,74,saved archive confidence,100,94,0,False,900
+combined,total,2026-09-21T07:00:00+00:00,259,71,paired score error,138,129,0,False,900
+combined,total,2026-09-28T07:00:00+00:00,330,59,team price residual,174,162,0,False,900
+combined,total,2026-10-05T07:00:00+00:00,389,58,team price residual,207,193,0,False,900
+combined,total,2026-10-12T07:00:00+00:00,447,62,team price residual,235,223,0,False,900
+combined,total,2026-10-19T07:00:00+00:00,509,56,team price residual,266,252,0,False,900
+combined,total,2026-10-26T07:00:00+00:00,565,56,team price residual,294,286,0,False,900
+combined,total,2026-11-02T08:00:00+00:00,621,63,team price residual,325,310,0,False,900
+combined,total,2026-11-09T08:00:00+00:00,684,67,team price residual,361,344,0,False,900
+combined,total,2026-11-16T08:00:00+00:00,751,70,team price residual,407,374,0,False,900
+combined,total,2026-11-23T08:00:00+00:00,821,69,team price residual,436,409,0,False,900
+combined,total,2026-11-30T08:00:00+00:00,890,10,team price residual,475,439,0,False,900
+combined,winner,2026-08-24T07:00:00+00:00,0,7,market,0,0,0,True,874
+combined,winner,2026-08-31T07:00:00+00:00,7,80,market,5,5,0,True,874
+combined,winner,2026-09-07T07:00:00+00:00,87,79,saved archive confidence,79,78,0,False,874
+combined,winner,2026-09-14T07:00:00+00:00,166,68,saved archive confidence,150,148,0,False,874
+combined,winner,2026-09-21T07:00:00+00:00,234,70,saved archive confidence,210,207,0,False,874
+combined,winner,2026-09-28T07:00:00+00:00,304,59,saved archive confidence,270,267,0,False,874
+combined,winner,2026-10-05T07:00:00+00:00,363,58,team price residual,315,312,0,False,874
+combined,winner,2026-10-12T07:00:00+00:00,421,62,team price residual,354,350,0,False,874
+combined,winner,2026-10-19T07:00:00+00:00,483,56,saved archive confidence,396,393,0,False,874
+combined,winner,2026-10-26T07:00:00+00:00,539,56,saved archive confidence,433,430,0,False,874
+combined,winner,2026-11-02T08:00:00+00:00,595,63,saved archive confidence,478,475,0,False,874
+combined,winner,2026-11-09T08:00:00+00:00,658,67,saved archive confidence,523,519,0,False,874
+combined,winner,2026-11-16T08:00:00+00:00,725,70,saved archive confidence,567,565,0,False,874
+combined,winner,2026-11-23T08:00:00+00:00,795,69,saved archive confidence,620,617,0,False,874
+combined,winner,2026-11-30T08:00:00+00:00,864,10,saved archive confidence,672,669,0,False,874
+certified,spread,2026-08-24T07:00:00+00:00,0,7,market,0,0,0,True,658
+certified,spread,2026-08-31T07:00:00+00:00,7,67,market,7,7,0,True,658
+certified,spread,2026-09-07T07:00:00+00:00,74,66,saved archive confidence,47,40,0,False,658
+certified,spread,2026-09-14T07:00:00+00:00,140,53,saved archive confidence,86,74,0,False,658
+certified,spread,2026-09-21T07:00:00+00:00,193,54,saved archive confidence,113,99,0,False,658
+certified,spread,2026-09-28T07:00:00+00:00,247,42,saved archive confidence,139,125,0,False,658
+certified,spread,2026-10-05T07:00:00+00:00,289,41,saved archive confidence,162,142,0,False,658
+certified,spread,2026-10-12T07:00:00+00:00,330,40,saved archive confidence,187,161,0,False,658
+certified,spread,2026-10-19T07:00:00+00:00,370,42,saved archive confidence,211,188,0,False,658
+certified,spread,2026-10-26T07:00:00+00:00,412,45,saved archive confidence,236,208,0,False,658
+certified,spread,2026-11-02T08:00:00+00:00,457,38,saved archive confidence,259,231,0,False,658
+certified,spread,2026-11-09T08:00:00+00:00,495,49,saved archive confidence,272,248,0,False,658
+certified,spread,2026-11-16T08:00:00+00:00,544,51,saved archive confidence,301,272,0,False,658
+certified,spread,2026-11-23T08:00:00+00:00,595,53,saved archive confidence,324,301,0,False,658
+certified,spread,2026-11-30T08:00:00+00:00,648,10,saved archive confidence,353,325,0,False,658
+certified,total,2026-08-24T07:00:00+00:00,0,5,market,0,0,0,True,606
+certified,total,2026-08-31T07:00:00+00:00,5,65,market,3,3,0,True,606
+certified,total,2026-09-07T07:00:00+00:00,70,46,saved archive confidence,38,34,0,False,606
+certified,total,2026-09-14T07:00:00+00:00,116,42,saved archive confidence,62,52,0,False,606
+certified,total,2026-09-21T07:00:00+00:00,158,51,saved archive confidence,85,73,0,False,606
+certified,total,2026-09-28T07:00:00+00:00,209,39,saved archive confidence,109,97,0,False,606
+certified,total,2026-10-05T07:00:00+00:00,248,40,team price residual,127,120,0,False,606
+certified,total,2026-10-12T07:00:00+00:00,288,43,team price residual,152,141,0,False,606
+certified,total,2026-10-19T07:00:00+00:00,331,39,saved archive confidence,174,163,0,False,606
+certified,total,2026-10-26T07:00:00+00:00,370,40,saved archive confidence,196,186,0,False,606
+certified,total,2026-11-02T08:00:00+00:00,410,43,saved archive confidence,219,205,0,False,606
+certified,total,2026-11-09T08:00:00+00:00,453,44,saved archive confidence,240,228,0,False,606
+certified,total,2026-11-16T08:00:00+00:00,497,45,team price residual,263,248,0,False,606
+certified,total,2026-11-23T08:00:00+00:00,542,54,team price residual,285,271,0,False,606
+certified,total,2026-11-30T08:00:00+00:00,596,10,team price residual,314,293,0,False,606
+established,winner,2026-08-24T07:00:00+00:00,0,7,market,0,0,0,True,780
+established,winner,2026-08-31T07:00:00+00:00,7,61,market,5,5,0,True,780
+established,winner,2026-09-07T07:00:00+00:00,68,57,saved archive confidence,60,59,0,False,780
+established,winner,2026-09-14T07:00:00+00:00,125,57,saved archive confidence,109,107,0,False,780
+established,winner,2026-09-21T07:00:00+00:00,182,66,saved archive confidence,159,156,0,False,780
+established,winner,2026-09-28T07:00:00+00:00,248,55,saved archive confidence,215,212,0,False,780
+established,winner,2026-10-05T07:00:00+00:00,303,55,team price residual,256,253,0,False,780
+established,winner,2026-10-12T07:00:00+00:00,358,58,team price residual,294,290,0,False,780
+established,winner,2026-10-19T07:00:00+00:00,416,53,saved archive confidence,332,329,0,False,780
+established,winner,2026-10-26T07:00:00+00:00,469,49,saved archive confidence,366,363,0,False,780
+established,winner,2026-11-02T08:00:00+00:00,518,58,saved archive confidence,405,402,0,False,780
+established,winner,2026-11-09T08:00:00+00:00,576,63,saved archive confidence,447,443,0,False,780
+established,winner,2026-11-16T08:00:00+00:00,639,65,saved archive confidence,488,486,0,False,780
+established,winner,2026-11-23T08:00:00+00:00,704,66,saved archive confidence,536,533,0,False,780
+established,winner,2026-11-30T08:00:00+00:00,770,10,saved archive confidence,586,583,0,False,780
+observed,spread,2026-08-24T07:00:00+00:00,0,8,market,0,0,0,True,897
+observed,spread,2026-08-31T07:00:00+00:00,8,90,market,8,8,0,True,897
+observed,spread,2026-09-07T07:00:00+00:00,98,87,saved archive confidence,56,48,0,False,897
+observed,spread,2026-09-14T07:00:00+00:00,185,74,saved archive confidence,111,95,0,False,897
+observed,spread,2026-09-21T07:00:00+00:00,259,70,saved archive confidence,153,134,0,False,897
+observed,spread,2026-09-28T07:00:00+00:00,329,58,saved archive confidence,190,169,0,False,897
+observed,spread,2026-10-05T07:00:00+00:00,387,58,saved archive confidence,220,200,0,False,897
+observed,spread,2026-10-12T07:00:00+00:00,445,62,saved archive confidence,257,228,0,False,897
+observed,spread,2026-10-19T07:00:00+00:00,507,56,saved archive confidence,292,264,0,False,897
+observed,spread,2026-10-26T07:00:00+00:00,563,56,saved archive confidence,324,291,0,False,897
+observed,spread,2026-11-02T08:00:00+00:00,619,63,saved archive confidence,350,319,0,False,897
+observed,spread,2026-11-09T08:00:00+00:00,682,67,saved archive confidence,374,349,0,False,897
+observed,spread,2026-11-16T08:00:00+00:00,749,69,saved archive confidence,415,384,0,False,897
+observed,spread,2026-11-23T08:00:00+00:00,818,69,saved archive confidence,442,421,0,False,897
+observed,spread,2026-11-30T08:00:00+00:00,887,10,saved archive confidence,480,452,0,False,897
+observed,total,2026-08-24T07:00:00+00:00,0,8,market,0,0,0,True,892
+observed,total,2026-08-31T07:00:00+00:00,8,90,market,5,5,0,True,892
+observed,total,2026-09-07T07:00:00+00:00,98,87,saved archive confidence,54,52,0,False,892
+observed,total,2026-09-14T07:00:00+00:00,185,72,saved archive confidence,100,94,0,False,892
+observed,total,2026-09-21T07:00:00+00:00,257,71,saved archive confidence,136,129,0,False,892
+observed,total,2026-09-28T07:00:00+00:00,328,58,team price residual,173,162,0,False,892
+observed,total,2026-10-05T07:00:00+00:00,386,58,team price residual,206,193,0,False,892
+observed,total,2026-10-12T07:00:00+00:00,444,62,team price residual,234,223,0,False,892
+observed,total,2026-10-19T07:00:00+00:00,506,56,team price residual,265,252,0,False,892
+observed,total,2026-10-26T07:00:00+00:00,562,55,team price residual,293,286,0,False,892
+observed,total,2026-11-02T08:00:00+00:00,617,60,team price residual,323,310,0,False,892
+observed,total,2026-11-09T08:00:00+00:00,677,67,team price residual,357,342,0,False,892
+observed,total,2026-11-16T08:00:00+00:00,744,69,team price residual,403,372,0,False,892
+observed,total,2026-11-23T08:00:00+00:00,813,69,team price residual,433,407,0,False,892
+observed,total,2026-11-30T08:00:00+00:00,882,10,team price residual,471,437,0,False,892
+subscription,spread,2026-08-24T07:00:00+00:00,0,3,market,0,0,0,True,630
+subscription,spread,2026-08-31T07:00:00+00:00,3,20,market,3,3,0,True,630
+subscription,spread,2026-09-07T07:00:00+00:00,23,22,market,12,12,0,True,630
+subscription,spread,2026-09-14T07:00:00+00:00,45,28,saved archive confidence,26,24,0,False,630
+subscription,spread,2026-09-21T07:00:00+00:00,73,32,paired score error,43,38,0,False,630
+subscription,spread,2026-09-28T07:00:00+00:00,105,51,team price residual,62,59,0,False,630
+subscription,spread,2026-10-05T07:00:00+00:00,156,53,team price residual,90,85,0,False,630
+subscription,spread,2026-10-12T07:00:00+00:00,209,57,team price residual,112,110,0,False,630
+subscription,spread,2026-10-19T07:00:00+00:00,266,54,saved archive confidence,143,143,0,True,630
+subscription,spread,2026-10-26T07:00:00+00:00,320,51,team price residual,171,168,0,False,630
+subscription,spread,2026-11-02T08:00:00+00:00,371,60,paired score error,199,194,0,False,630
+subscription,spread,2026-11-09T08:00:00+00:00,431,65,team price residual,229,222,0,False,630
+subscription,spread,2026-11-16T08:00:00+00:00,496,60,team price residual,266,259,0,False,630
+subscription,spread,2026-11-23T08:00:00+00:00,556,64,team price residual,298,295,0,False,630
+subscription,spread,2026-11-30T08:00:00+00:00,620,10,team price residual,328,325,0,False,630
+subscription,total,2026-08-24T07:00:00+00:00,0,3,market,0,0,0,True,765
+subscription,total,2026-08-31T07:00:00+00:00,3,54,market,2,2,0,True,765
+subscription,total,2026-09-07T07:00:00+00:00,57,52,team price residual,32,27,0,False,765
+subscription,total,2026-09-14T07:00:00+00:00,109,46,team price residual,58,55,0,False,765
+subscription,total,2026-09-21T07:00:00+00:00,155,48,paired score error,87,77,0,False,765
+subscription,total,2026-09-28T07:00:00+00:00,203,58,paired score error,111,101,0,False,765
+subscription,total,2026-10-05T07:00:00+00:00,261,57,team price residual,138,130,0,False,765
+subscription,total,2026-10-12T07:00:00+00:00,318,62,team price residual,170,161,0,False,765
+subscription,total,2026-10-19T07:00:00+00:00,380,55,team price residual,205,190,0,False,765
+subscription,total,2026-10-26T07:00:00+00:00,435,55,team price residual,232,218,0,False,765
+subscription,total,2026-11-02T08:00:00+00:00,490,62,team price residual,264,243,0,False,765
+subscription,total,2026-11-09T08:00:00+00:00,552,66,team price residual,298,276,0,False,765
+subscription,total,2026-11-16T08:00:00+00:00,618,69,team price residual,344,310,0,False,765
+subscription,total,2026-11-23T08:00:00+00:00,687,68,team price residual,372,347,0,False,765
+subscription,total,2026-11-30T08:00:00+00:00,755,10,team price residual,412,377,0,False,765
+subscription,winner,2026-08-24T07:00:00+00:00,0,3,market,0,0,0,True,765
+subscription,winner,2026-08-31T07:00:00+00:00,3,54,market,1,1,0,True,765
+subscription,winner,2026-09-07T07:00:00+00:00,57,52,team price residual,52,52,0,True,765
+subscription,winner,2026-09-14T07:00:00+00:00,109,46,team price residual,98,98,0,True,765
+subscription,winner,2026-09-21T07:00:00+00:00,155,48,team price residual,137,136,0,False,765
+subscription,winner,2026-09-28T07:00:00+00:00,203,58,team price residual,178,177,0,False,765
+subscription,winner,2026-10-05T07:00:00+00:00,261,57,team price residual,223,219,0,False,765
+subscription,winner,2026-10-12T07:00:00+00:00,318,62,team price residual,261,257,0,False,765
+subscription,winner,2026-10-19T07:00:00+00:00,380,55,team price residual,301,300,0,False,765
+subscription,winner,2026-10-26T07:00:00+00:00,435,55,saved archive confidence,338,336,0,False,765
+subscription,winner,2026-11-02T08:00:00+00:00,490,62,saved archive confidence,382,380,0,False,765
+subscription,winner,2026-11-09T08:00:00+00:00,552,66,saved archive confidence,425,422,0,False,765
+subscription,winner,2026-11-16T08:00:00+00:00,618,69,saved archive confidence,470,467,0,False,765
+subscription,winner,2026-11-23T08:00:00+00:00,687,68,saved archive confidence,521,518,0,False,765
+subscription,winner,2026-11-30T08:00:00+00:00,755,10,saved archive confidence,572,570,0,False,765
+expanded exact,winner,2026-08-24T07:00:00+00:00,0,7,market,0,0,0,True,816
+expanded exact,winner,2026-08-31T07:00:00+00:00,7,65,market,5,5,0,True,816
+expanded exact,winner,2026-09-07T07:00:00+00:00,72,65,saved archive confidence,64,63,0,False,816
+expanded exact,winner,2026-09-14T07:00:00+00:00,137,58,saved archive confidence,121,119,0,False,816
+expanded exact,winner,2026-09-21T07:00:00+00:00,195,66,saved archive confidence,171,168,0,False,816
+expanded exact,winner,2026-09-28T07:00:00+00:00,261,57,saved archive confidence,227,224,0,False,816
+expanded exact,winner,2026-10-05T07:00:00+00:00,318,57,team price residual,270,267,0,False,816
+expanded exact,winner,2026-10-12T07:00:00+00:00,375,60,team price residual,308,304,0,False,816
+expanded exact,winner,2026-10-19T07:00:00+00:00,435,55,saved archive confidence,348,345,0,False,816
+expanded exact,winner,2026-10-26T07:00:00+00:00,490,56,saved archive confidence,384,381,0,False,816
+expanded exact,winner,2026-11-02T08:00:00+00:00,546,59,saved archive confidence,429,426,0,False,816
+expanded exact,winner,2026-11-09T08:00:00+00:00,605,66,saved archive confidence,471,467,0,False,816
+expanded exact,winner,2026-11-16T08:00:00+00:00,671,66,saved archive confidence,514,512,0,False,816
+expanded exact,winner,2026-11-23T08:00:00+00:00,737,69,saved archive confidence,563,560,0,False,816
+expanded exact,winner,2026-11-30T08:00:00+00:00,806,10,saved archive confidence,615,612,0,False,816

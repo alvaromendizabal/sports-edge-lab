@@ -1,0 +1,13 @@
+panel,market,policy,correct,graded,kalshi_correct,wrong,model_only,kalshi_only,direct,fallback,wilson95_low,wilson95_high,more_for_70,history
+expanded exact,winner,earlier-week selection,616,816,620,200,5,9,816,0,0.724239,0.783176,0,original outright book
+expanded exact,winner,fixed original setting,618,816,620,198,11,13,816,0,0.726778,0.785516,0,original outright book
+combined,winner,earlier-week selection,673,874,677,201,5,9,874,0,0.740978,0.796704,0,original outright book
+combined,winner,fixed original setting,675,874,677,199,11,13,874,0,0.743354,0.798885,0,original outright book
+subscription,winner,earlier-week selection,574,765,578,191,4,8,760,5,0.718456,0.779696,0,original outright book
+subscription,winner,fixed original setting,576,765,578,189,8,10,760,5,0.721164,0.78219,0,original outright book
+expanded exact,winner,earlier-week selection,616,816,620,200,5,9,816,0,0.724239,0.783176,0,original or verified opposing book
+expanded exact,winner,fixed original setting,617,816,620,199,10,13,816,0,0.725509,0.784346,0,original or verified opposing book
+combined,winner,earlier-week selection,673,874,677,201,5,9,874,0,0.740978,0.796704,0,original or verified opposing book
+combined,winner,fixed original setting,674,874,677,200,10,13,874,0,0.742166,0.797795,0,original or verified opposing book
+subscription,winner,earlier-week selection,575,765,578,190,4,7,760,5,0.71981,0.780943,0,original or verified opposing book
+subscription,winner,fixed original setting,576,765,578,189,8,10,760,5,0.721164,0.78219,0,original or verified opposing book

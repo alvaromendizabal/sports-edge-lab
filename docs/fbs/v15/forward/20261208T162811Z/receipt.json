@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2026-12-08T16:28:11.280693+00:00",
+  "time_zone": "America/Los_Angeles",
+  "source": "The Odds API / Kalshi",
+  "markets": [
+    "winner",
+    "spread",
+    "total",
+    "alternate spreads",
+    "alternate totals"
+  ],
+  "fixtures_checked": 3,
+  "markets_checked": 9,
+  "issued_picks": 5,
+  "missing_pairs": 4,
+  "batched_event_requests": 3,
+  "subscription_credits": 7,
+  "status": "Latest available pregame",
+  "published_picks_sha256": "3933aa948410fc43fad78e0ade38e607867da0a29b1b2005f56951601704905e"
+}

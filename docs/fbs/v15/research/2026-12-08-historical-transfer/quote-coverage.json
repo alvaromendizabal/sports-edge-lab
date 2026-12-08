@@ -1,0 +1,68 @@
+{
+  "production_manifest_sha256": "fe9aacb771f984c0c1fcb5411029e1749f32250ccfae1be3c16507c5d0da2776",
+  "completed": 901,
+  "fixture_markets": 2703,
+  "subscription_gaps": 543,
+  "last_provider_observation_is_exact": 0,
+  "six_hour_rows": 516,
+  "six_hour_fixtures": 271,
+  "additional_winner_rows": 27,
+  "six_hour_source_requests": 19637,
+  "six_hour_new_pairs": 0,
+  "six_hour_receipt_dispositions": {
+    "retained receipt without an eligible offer": 1614,
+    "event returned without requested Kalshi prices": 18022,
+    "event absent at requested archive time": 1
+  },
+  "new_billed_requests_for_this_reconciliation": 0,
+  "counts": {
+    "winner": {
+      "both": 707,
+      "only exact": 109,
+      "only subscription": 58,
+      "neither": 27,
+      "snapshot_lag_seconds_min_median_max": [
+        24.0,
+        264.0,
+        264.0
+      ],
+      "quote_lag_seconds_min_median_max": [
+        38.0,
+        277.0,
+        383.0
+      ]
+    },
+    "spread": {
+      "both": 451,
+      "only exact": 207,
+      "only subscription": 179,
+      "neither": 64,
+      "snapshot_lag_seconds_min_median_max": [
+        24.0,
+        264.0,
+        264.0
+      ],
+      "quote_lag_seconds_min_median_max": [
+        38.0,
+        276.0,
+        383.0
+      ]
+    },
+    "total": {
+      "both": 517,
+      "only exact": 89,
+      "only subscription": 248,
+      "neither": 47,
+      "snapshot_lag_seconds_min_median_max": [
+        24.0,
+        264.0,
+        264.0
+      ],
+      "quote_lag_seconds_min_median_max": [
+        38.0,
+        277.0,
+        383.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "archive_sources": 57,
+  "base_refits": 0,
+  "competition": "FBS",
+  "completed": 901,
+  "confidence_settings": 1539,
+  "graded_target_rows": 9482,
+  "held_decisions": 28446,
+  "market_week_freezes": 180,
+  "paired_score_settings": 3,
+  "prior2025": {
+    "spread": 391,
+    "total": 356,
+    "winner": 505
+  },
+  "prospective_issues": 0,
+  "scorecards": 36,
+  "settings": 1569,
+  "signed_2026_component_votes": 14877258,
+  "study": "FBS_V175_ARCHIVE_MANDATORY_WEEKLY_R1",
+  "team_settings": 27
+}

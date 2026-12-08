@@ -1,0 +1,181 @@
+panel,market,freeze_utc,eligible_settled,held,selected_family,best_earlier_correct,kalshi_earlier_correct
+latest available including cached native,spread,2026-08-24T07:00:00+00:00,0,8,market,0,0
+latest available including cached native,spread,2026-08-31T07:00:00+00:00,8,90,market,8,8
+latest available including cached native,spread,2026-09-07T07:00:00+00:00,98,87,conf,56,48
+latest available including cached native,spread,2026-09-14T07:00:00+00:00,185,75,conf,111,95
+latest available including cached native,spread,2026-09-21T07:00:00+00:00,260,70,conf,154,135
+latest available including cached native,spread,2026-09-28T07:00:00+00:00,330,58,conf,191,170
+latest available including cached native,spread,2026-10-05T07:00:00+00:00,388,58,conf,221,201
+latest available including cached native,spread,2026-10-12T07:00:00+00:00,446,62,conf,258,229
+latest available including cached native,spread,2026-10-19T07:00:00+00:00,508,56,conf,293,265
+latest available including cached native,spread,2026-10-26T07:00:00+00:00,564,56,conf,326,292
+latest available including cached native,spread,2026-11-02T08:00:00+00:00,620,63,conf,353,320
+latest available including cached native,spread,2026-11-09T08:00:00+00:00,683,67,conf,375,350
+latest available including cached native,spread,2026-11-16T08:00:00+00:00,750,70,conf,416,385
+latest available including cached native,spread,2026-11-23T08:00:00+00:00,820,69,conf,446,423
+latest available including cached native,spread,2026-11-30T08:00:00+00:00,889,10,conf,482,454
+latest available including cached native,total,2026-08-24T07:00:00+00:00,0,8,market,0,0
+latest available including cached native,total,2026-08-31T07:00:00+00:00,8,90,market,5,5
+latest available including cached native,total,2026-09-07T07:00:00+00:00,98,87,conf,57,52
+latest available including cached native,total,2026-09-14T07:00:00+00:00,185,74,conf,102,94
+latest available including cached native,total,2026-09-21T07:00:00+00:00,259,71,conf,139,129
+latest available including cached native,total,2026-09-28T07:00:00+00:00,330,59,conf,176,162
+latest available including cached native,total,2026-10-05T07:00:00+00:00,389,58,team,207,193
+latest available including cached native,total,2026-10-12T07:00:00+00:00,447,62,team,235,223
+latest available including cached native,total,2026-10-19T07:00:00+00:00,509,56,team,266,252
+latest available including cached native,total,2026-10-26T07:00:00+00:00,565,56,team,294,286
+latest available including cached native,total,2026-11-02T08:00:00+00:00,621,63,team,325,310
+latest available including cached native,total,2026-11-09T08:00:00+00:00,684,67,team,361,344
+latest available including cached native,total,2026-11-16T08:00:00+00:00,751,70,team,407,374
+latest available including cached native,total,2026-11-23T08:00:00+00:00,821,69,team,436,409
+latest available including cached native,total,2026-11-30T08:00:00+00:00,890,10,team,475,439
+latest available including cached native,winner,2026-08-24T07:00:00+00:00,0,7,market,0,0
+latest available including cached native,winner,2026-08-31T07:00:00+00:00,7,80,market,5,5
+latest available including cached native,winner,2026-09-07T07:00:00+00:00,87,79,team,78,78
+latest available including cached native,winner,2026-09-14T07:00:00+00:00,166,68,team,148,148
+latest available including cached native,winner,2026-09-21T07:00:00+00:00,234,70,team,208,207
+latest available including cached native,winner,2026-09-28T07:00:00+00:00,304,59,team,268,267
+latest available including cached native,winner,2026-10-05T07:00:00+00:00,363,58,team,315,312
+latest available including cached native,winner,2026-10-12T07:00:00+00:00,421,62,team,354,350
+latest available including cached native,winner,2026-10-19T07:00:00+00:00,483,56,team,395,393
+latest available including cached native,winner,2026-10-26T07:00:00+00:00,539,56,conf,431,430
+latest available including cached native,winner,2026-11-02T08:00:00+00:00,595,63,conf,476,475
+latest available including cached native,winner,2026-11-09T08:00:00+00:00,658,67,conf,520,519
+latest available including cached native,winner,2026-11-16T08:00:00+00:00,725,70,conf,566,565
+latest available including cached native,winner,2026-11-23T08:00:00+00:00,795,69,conf,619,617
+latest available including cached native,winner,2026-11-30T08:00:00+00:00,864,10,conf,672,669
+native certified or established,spread,2026-08-24T07:00:00+00:00,0,7,market,0,0
+native certified or established,spread,2026-08-31T07:00:00+00:00,7,67,market,7,7
+native certified or established,spread,2026-09-07T07:00:00+00:00,74,66,conf,47,40
+native certified or established,spread,2026-09-14T07:00:00+00:00,140,53,conf,86,74
+native certified or established,spread,2026-09-21T07:00:00+00:00,193,54,conf,113,99
+native certified or established,spread,2026-09-28T07:00:00+00:00,247,42,conf,140,125
+native certified or established,spread,2026-10-05T07:00:00+00:00,289,41,conf,163,142
+native certified or established,spread,2026-10-12T07:00:00+00:00,330,40,conf,187,161
+native certified or established,spread,2026-10-19T07:00:00+00:00,370,42,conf,212,188
+native certified or established,spread,2026-10-26T07:00:00+00:00,412,45,conf,238,208
+native certified or established,spread,2026-11-02T08:00:00+00:00,457,38,conf,261,231
+native certified or established,spread,2026-11-09T08:00:00+00:00,495,49,conf,273,248
+native certified or established,spread,2026-11-16T08:00:00+00:00,544,51,conf,301,272
+native certified or established,spread,2026-11-23T08:00:00+00:00,595,53,conf,325,301
+native certified or established,spread,2026-11-30T08:00:00+00:00,648,10,conf,354,325
+native certified or established,total,2026-08-24T07:00:00+00:00,0,5,market,0,0
+native certified or established,total,2026-08-31T07:00:00+00:00,5,65,market,3,3
+native certified or established,total,2026-09-07T07:00:00+00:00,70,46,conf,40,34
+native certified or established,total,2026-09-14T07:00:00+00:00,116,42,conf,63,52
+native certified or established,total,2026-09-21T07:00:00+00:00,158,51,conf,86,73
+native certified or established,total,2026-09-28T07:00:00+00:00,209,39,conf,114,97
+native certified or established,total,2026-10-05T07:00:00+00:00,248,40,conf,131,120
+native certified or established,total,2026-10-12T07:00:00+00:00,288,43,conf,154,141
+native certified or established,total,2026-10-19T07:00:00+00:00,331,39,conf,178,163
+native certified or established,total,2026-10-26T07:00:00+00:00,370,40,conf,199,186
+native certified or established,total,2026-11-02T08:00:00+00:00,410,43,conf,221,205
+native certified or established,total,2026-11-09T08:00:00+00:00,453,44,conf,241,228
+native certified or established,total,2026-11-16T08:00:00+00:00,497,45,team,263,248
+native certified or established,total,2026-11-23T08:00:00+00:00,542,54,conf,287,271
+native certified or established,total,2026-11-30T08:00:00+00:00,596,10,team,314,293
+native certified or established,winner,2026-08-24T07:00:00+00:00,0,7,market,0,0
+native certified or established,winner,2026-08-31T07:00:00+00:00,7,61,market,5,5
+native certified or established,winner,2026-09-07T07:00:00+00:00,68,57,team,59,59
+native certified or established,winner,2026-09-14T07:00:00+00:00,125,57,team,107,107
+native certified or established,winner,2026-09-21T07:00:00+00:00,182,66,team,157,156
+native certified or established,winner,2026-09-28T07:00:00+00:00,248,55,team,213,212
+native certified or established,winner,2026-10-05T07:00:00+00:00,303,55,team,256,253
+native certified or established,winner,2026-10-12T07:00:00+00:00,358,58,team,294,290
+native certified or established,winner,2026-10-19T07:00:00+00:00,416,53,team,331,329
+native certified or established,winner,2026-10-26T07:00:00+00:00,469,49,conf,364,363
+native certified or established,winner,2026-11-02T08:00:00+00:00,518,58,conf,403,402
+native certified or established,winner,2026-11-09T08:00:00+00:00,576,63,conf,444,443
+native certified or established,winner,2026-11-16T08:00:00+00:00,639,65,conf,487,486
+native certified or established,winner,2026-11-23T08:00:00+00:00,704,66,conf,535,533
+native certified or established,winner,2026-11-30T08:00:00+00:00,770,10,conf,586,583
+native observed,spread,2026-08-24T07:00:00+00:00,0,8,market,0,0
+native observed,spread,2026-08-31T07:00:00+00:00,8,90,market,8,8
+native observed,spread,2026-09-07T07:00:00+00:00,98,87,conf,56,48
+native observed,spread,2026-09-14T07:00:00+00:00,185,74,conf,111,95
+native observed,spread,2026-09-21T07:00:00+00:00,259,70,conf,153,134
+native observed,spread,2026-09-28T07:00:00+00:00,329,58,conf,191,169
+native observed,spread,2026-10-05T07:00:00+00:00,387,58,conf,221,200
+native observed,spread,2026-10-12T07:00:00+00:00,445,62,conf,258,228
+native observed,spread,2026-10-19T07:00:00+00:00,507,56,conf,293,264
+native observed,spread,2026-10-26T07:00:00+00:00,563,56,conf,326,291
+native observed,spread,2026-11-02T08:00:00+00:00,619,63,conf,353,319
+native observed,spread,2026-11-09T08:00:00+00:00,682,67,conf,375,349
+native observed,spread,2026-11-16T08:00:00+00:00,749,69,conf,416,384
+native observed,spread,2026-11-23T08:00:00+00:00,818,69,conf,445,421
+native observed,spread,2026-11-30T08:00:00+00:00,887,10,conf,481,452
+native observed,total,2026-08-24T07:00:00+00:00,0,8,market,0,0
+native observed,total,2026-08-31T07:00:00+00:00,8,90,market,5,5
+native observed,total,2026-09-07T07:00:00+00:00,98,87,conf,57,52
+native observed,total,2026-09-14T07:00:00+00:00,185,72,conf,102,94
+native observed,total,2026-09-21T07:00:00+00:00,257,71,conf,139,129
+native observed,total,2026-09-28T07:00:00+00:00,328,58,conf,176,162
+native observed,total,2026-10-05T07:00:00+00:00,386,58,team,206,193
+native observed,total,2026-10-12T07:00:00+00:00,444,62,team,234,223
+native observed,total,2026-10-19T07:00:00+00:00,506,56,team,265,252
+native observed,total,2026-10-26T07:00:00+00:00,562,55,team,293,286
+native observed,total,2026-11-02T08:00:00+00:00,617,60,team,323,310
+native observed,total,2026-11-09T08:00:00+00:00,677,67,team,357,342
+native observed,total,2026-11-16T08:00:00+00:00,744,69,team,403,372
+native observed,total,2026-11-23T08:00:00+00:00,813,69,team,433,407
+native observed,total,2026-11-30T08:00:00+00:00,882,10,team,471,437
+provider observed,spread,2026-08-24T07:00:00+00:00,0,3,market,0,0
+provider observed,spread,2026-08-31T07:00:00+00:00,3,20,market,3,3
+provider observed,spread,2026-09-07T07:00:00+00:00,23,22,market,12,12
+provider observed,spread,2026-09-14T07:00:00+00:00,45,28,team,25,24
+provider observed,spread,2026-09-21T07:00:00+00:00,73,32,team,40,38
+provider observed,spread,2026-09-28T07:00:00+00:00,105,51,team,62,59
+provider observed,spread,2026-10-05T07:00:00+00:00,156,53,team,90,85
+provider observed,spread,2026-10-12T07:00:00+00:00,209,57,team,112,110
+provider observed,spread,2026-10-19T07:00:00+00:00,266,54,conf,143,143
+provider observed,spread,2026-10-26T07:00:00+00:00,320,51,team,171,168
+provider observed,spread,2026-11-02T08:00:00+00:00,371,60,team,197,194
+provider observed,spread,2026-11-09T08:00:00+00:00,431,65,team,229,222
+provider observed,spread,2026-11-16T08:00:00+00:00,496,60,team,266,259
+provider observed,spread,2026-11-23T08:00:00+00:00,556,64,points,299,295
+provider observed,spread,2026-11-30T08:00:00+00:00,620,10,points,335,325
+provider observed,total,2026-08-24T07:00:00+00:00,0,3,market,0,0
+provider observed,total,2026-08-31T07:00:00+00:00,3,54,market,2,2
+provider observed,total,2026-09-07T07:00:00+00:00,57,52,team,32,27
+provider observed,total,2026-09-14T07:00:00+00:00,109,46,team,58,55
+provider observed,total,2026-09-21T07:00:00+00:00,155,48,points,80,77
+provider observed,total,2026-09-28T07:00:00+00:00,203,58,team,105,101
+provider observed,total,2026-10-05T07:00:00+00:00,261,57,team,138,130
+provider observed,total,2026-10-12T07:00:00+00:00,318,62,team,170,161
+provider observed,total,2026-10-19T07:00:00+00:00,380,55,team,205,190
+provider observed,total,2026-10-26T07:00:00+00:00,435,55,team,232,218
+provider observed,total,2026-11-02T08:00:00+00:00,490,62,team,264,243
+provider observed,total,2026-11-09T08:00:00+00:00,552,66,team,298,276
+provider observed,total,2026-11-16T08:00:00+00:00,618,69,team,344,310
+provider observed,total,2026-11-23T08:00:00+00:00,687,68,team,372,347
+provider observed,total,2026-11-30T08:00:00+00:00,755,10,team,412,377
+provider observed,winner,2026-08-24T07:00:00+00:00,0,3,market,0,0
+provider observed,winner,2026-08-31T07:00:00+00:00,3,54,market,1,1
+provider observed,winner,2026-09-07T07:00:00+00:00,57,52,team,52,52
+provider observed,winner,2026-09-14T07:00:00+00:00,109,46,team,98,98
+provider observed,winner,2026-09-21T07:00:00+00:00,155,48,team,137,136
+provider observed,winner,2026-09-28T07:00:00+00:00,203,58,team,178,177
+provider observed,winner,2026-10-05T07:00:00+00:00,261,57,team,223,219
+provider observed,winner,2026-10-12T07:00:00+00:00,318,62,team,261,257
+provider observed,winner,2026-10-19T07:00:00+00:00,380,55,conf,303,300
+provider observed,winner,2026-10-26T07:00:00+00:00,435,55,conf,339,336
+provider observed,winner,2026-11-02T08:00:00+00:00,490,62,conf,382,380
+provider observed,winner,2026-11-09T08:00:00+00:00,552,66,conf,426,422
+provider observed,winner,2026-11-16T08:00:00+00:00,618,69,conf,470,467
+provider observed,winner,2026-11-23T08:00:00+00:00,687,68,conf,523,518
+provider observed,winner,2026-11-30T08:00:00+00:00,755,10,conf,575,570
+native expanded exact winner,winner,2026-08-24T07:00:00+00:00,0,7,market,0,0
+native expanded exact winner,winner,2026-08-31T07:00:00+00:00,7,65,market,5,5
+native expanded exact winner,winner,2026-09-07T07:00:00+00:00,72,65,team,63,63
+native expanded exact winner,winner,2026-09-14T07:00:00+00:00,137,58,team,119,119
+native expanded exact winner,winner,2026-09-21T07:00:00+00:00,195,66,team,169,168
+native expanded exact winner,winner,2026-09-28T07:00:00+00:00,261,57,team,225,224
+native expanded exact winner,winner,2026-10-05T07:00:00+00:00,318,57,team,270,267
+native expanded exact winner,winner,2026-10-12T07:00:00+00:00,375,60,team,308,304
+native expanded exact winner,winner,2026-10-19T07:00:00+00:00,435,55,team,347,345
+native expanded exact winner,winner,2026-10-26T07:00:00+00:00,490,56,conf,382,381
+native expanded exact winner,winner,2026-11-02T08:00:00+00:00,546,59,conf,427,426
+native expanded exact winner,winner,2026-11-09T08:00:00+00:00,605,66,conf,468,467
+native expanded exact winner,winner,2026-11-16T08:00:00+00:00,671,66,conf,513,512
+native expanded exact winner,winner,2026-11-23T08:00:00+00:00,737,69,conf,562,560
+native expanded exact winner,winner,2026-11-30T08:00:00+00:00,806,10,conf,615,612
