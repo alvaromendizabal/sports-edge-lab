@@ -1,0 +1,22 @@
+{
+  "id": "NFL_V15_FBS_V166_SEPARATE_TEAM_TOTALS_R1",
+  "registration_commit": "336b7351048d4a3c6e957316587f80dd91e5a21f",
+  "origin": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/v15/research/v166-validation/strict-tail/FBS_STRICT_TAIL_REGISTRATION.json",
+  "nfl_adapter_history_sha256": "8dca6303a48f58032b4d21010e81c006bb6fa187402341c89fec4161945f507c",
+  "nfl_adapter_registration_sha256": "20f61d7b216c8842334e7d9e09deaaa064a017cda172c72e16d4c5b965f499e7",
+  "receiving_code_sha256": "75d8e6447291255f53e567f8f133eb85672cd1afd0a53d01673f2f187e291b19",
+  "strict_ledger_sha256": "b5a562d5d871bcd28472efb4635cab63d9658f63fd7e9ae2f3949b40e71bdb02",
+  "output_sha256": {
+    "held-decisions.csv": "eca1f9c423f6d53d5edc018d02ec35107e2c1fa8116172860baadfe8854eeea4",
+    "scorecards.csv": "33ee0c923a6168c4ab0405e0961976df1fb6ad5b55d4aa209248967de320ff8e",
+    "weekly-freezes.csv": "d97ea7024ff57bf1c782b603b9326f3b47700337cc0574df3514840f08d81729"
+  },
+  "completed_2026_finals": 192,
+  "exact_eligible_total_contracts": 192,
+  "certified_total_contracts": 175,
+  "weekly_freezes": 13,
+  "rational_calculations_checked": 576,
+  "new_model_fits": 0,
+  "selection_exposed": true,
+  "independent_forward_graded": 0
+}
