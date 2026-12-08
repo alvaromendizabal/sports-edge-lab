@@ -13,7 +13,6 @@ The full-season ledgers cover 6,087 men’s games and 5,786 women’s games. The
 
 As of December 08, 09:33 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
-<!-- FBS_ACTIVE_COMPARISON -->
 **Latest two-sided prices at or before T−15**
 
 | Market | Fixed on matched | Highest observed on matched | Kalshi on matched | Missing finals | Extra correct for 70% (highest) |
@@ -28,28 +27,24 @@ The highest observed policies were ranked on 2026 outcomes. Independent validati
 
 In a separate all-901 outright comparison, the two original model leaders each scored 704/901. Kalshi scored 703/901 when 11 positive-volume last trades supplemented the 890 two-sided controls.
 
-[All 14 leading settings and the completed comparison](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [All 12,482 signed leader picks and grades](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/registered-bounds/all-leading-game-decisions.csv.gz) · [Every official fixture and active market status](docs/fbs/v15/current/season-active.csv) · [Validation and missing games](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/README.md)
+[Registered leaders and completed bounds](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [All signed leader picks and grades](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/registered-bounds/all-leading-game-decisions.csv.gz) · [Every official fixture and active market status](docs/fbs/v15/current/season-active.csv) · [Validation and missing games](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/README.md)
 
 **V173 locked decisions and exact-price proof**
 
-The following table preserves the contracts in the December 8 production checkpoint.
-<!-- /FBS_ACTIVE_COMPARISON -->
+| Market | Price evidence | Fixed model on matched | Highest on matched | Kalshi on matched | Missing of all finals |
+|---|---|---:|---:|---:|---:|
+| Winner | Verified exact T−15 | 587/816 | 623/816 | 620/816 | 85 |
+| Spread | Market-wide best proven at exact T−15 | 330/658 | 359/658 | 331/658 | 243 |
+| Total | Market-wide best proven at exact T−15 | 284/606 | 336/606 | 300/606 | 295 |
+| Winner | Latest observed at or before T−15 | 644/874 | 680/874 | 677/874 | 27 |
+| Spread | Latest observed at or before T−15 | 447/899 | 488/899 | 460/899 | 2 |
+| Total | Latest observed at or before T−15 | 426/900 | 479/900 | 446/900 | 1 |
 
-| Market | Price evidence | Fixed model | Highest observed | Overall leader on matched | Highest matched-only | Kalshi on matched |
-|---|---|---:|---:|---:|---:|---:|
-| Winner | V173 locked observed | 670/901 | 704/901 | 678/874 | 680/874 | 677/874 |
-| Spread | V173 locked observed | 447/899 | 488/899 | 488/899 | 488/899 | 460/899 |
-| Total | V173 locked observed | 426/900 | 479/900 | 479/900 | 479/900 | 446/900 |
-| Spread | Market-wide best proven at exact T−15 | 330/658 | 359/658 | 359/658 | 359/658 | 331/658 |
-| Total | Market-wide best proven at exact T−15 | 284/606 | 336/606 | 336/606 | 336/606 | 300/606 |
+Each comparison grades the same games and contracts. Highest scores use retrospective 2026 selection. Independent evidence has yet to establish a best model.
 
-Models are ranked retrospectively on 2026 validation. A unique model champion requires independent confirmation. Exact line certification requires proof across every eligible native contract.
+Across all graded outright outcomes the highest record was 704/901.
 
-At exact T−15, 816/901 winner contracts had a verified two-sided price. The fixed model had 587 correct, the high among 8,079 V166 cards was 621, and Kalshi had 620 on those same games. [All 85 missing winner controls](docs/fbs/v15/current/v173-exact-winner-missing.csv).
-
-The registered NFL winner transfers reached 623/816 on both native team contracts at exact T−15. The method selected before the season scored 616/816, the weekly selection scored 618/816, and Kalshi scored 620/816.
-
-[NCAA methods graded on FBS contracts](docs/fbs/v15/current/v173-ncaa-scorecards.csv).
+The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
 **Picks · 2026-12-08 through 2026-12-15, Pacific**
 
@@ -57,9 +52,9 @@ No FBS-involved game is scheduled for 2026-12-08.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 10:42:00 PST, issued Dec 08 10:44:58 PST | Army +1.5 51.2% · quoted Dec 08 10:42:00 PST, issued Dec 08 10:44:58 PST | Over 37.5 81.9% · quoted Dec 08 10:42:00 PST, issued Dec 08 10:44:58 PST | The Odds API / Kalshi |
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · last known · quoted Dec 08 09:33:15 PST, issued Dec 08 09:33:51 PST | No reported two-sided price | No reported two-sided price | The Odds API / Kalshi |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 10:42:00 PST, issued Dec 08 10:44:58 PST | No reported two-sided price | No reported two-sided price | The Odds API / Kalshi |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | Army +1.5 51.2% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | Over 37.5 81.9% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | live pair |
+| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | live pair |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
@@ -68,11 +63,9 @@ No FBS-involved game is scheduled for 2026-12-08.
 
 [Production feature-removal comparisons](docs/fbs/v15/current/held-week-ablations.json) · 76 of 76 completed on held weeks. The last recorded comparison computed 0 and reused 76.
 
-[Held-week tests, uncertainty and transfer results](docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](docs/fbs/v15/owner-runs/README.md) · [Season scorecards](docs/fbs/v15/current/README.md) · [Every fixture](docs/fbs/v15/current/season-active.csv) · [Forward issues](docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](docs/fbs/v15/current/coverage-gaps.csv.gz)
+[December 7 held-week classifier study](docs/fbs/v15/research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
 
-[Current subscription prices, latest issue times and all remaining fixtures](docs/fbs/v15/forward/20261208T174425Z/README.md)
-
-[10:42 a.m. market check, all 49 event listings and original issue clocks](docs/fbs/v15/forward/v177/editions/6ccc31e71d85c29fa934935df080913171e49a47345c64242ceeb5184a7fa7eb/README.md)
+[Held-week tests, uncertainty and transfer results](docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](docs/fbs/v15/owner-runs/README.md) · [Season scorecards](docs/fbs/v15/current/README.md) · [Every fixture](docs/fbs/v15/current/season.csv) · [Forward issues](docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](docs/fbs/v15/current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
 [FBS full-season fixture ledger](docs/fbs/v15/current/season.csv) · [FBS historical model and source audit](docs/fbs/v15/research/v167-validation/final-audit/README.md)
