@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-08T19:02:23.682237+00:00",
+  "asof_utc": "2026-12-08T19:33:47.397671+00:00",
   "inventory_scope": "Complete current NFL provider event index, without time or club filters",
   "inventory_proven": true,
-  "inventory_receipt_utc": "2026-12-08T19:00:36.076811+00:00",
+  "inventory_receipt_utc": "2026-12-08T19:33:34.509276+00:00",
   "inventory_sha256": "d019b06e10c8da1dcf5f8221a933c4c87d70e74d80d6cd1c16337c1b057b602b",
   "official_fixtures": 321,
   "official_by_phase": {
@@ -30,9 +30,9 @@
   "ever_observed_official_games": 273,
   "source_errors": [],
   "files": {
-    "season-fixture-census.csv": "88b85f0a190b474f3adf74dad25f7de7fa6a2aa081983d569fb586afd744cf40",
-    "season-market-census.csv": "a7105747be6a4f9a6e05cb62bdf890069a8c26c3f91b713ca57424e4576d8c3d",
-    "provider-events.csv": "39d821102b7cc5697bd71ac89eefb9e78cad2924e6ab693c8c60f308591418ab",
+    "season-fixture-census.csv": "7e21eded83e074fac961c25496540adf4d75b16cc39f05ba84b7c8d8d1c6a357",
+    "season-market-census.csv": "f0482083be418b6d6f39c05dd3964ce78372b92b03d06dfe524e1a5159039d3b",
+    "provider-events.csv": "da81c5802d9c2aacf654b1c57071709e9e32513f3a6aa693d03a03a39d7da1ae",
     "unmatched-provider-events.csv": "2b9aeb345d9e5e020ceaba209aa5076d624c77c35dfaab74e9ef6483430ce520"
   }
 }

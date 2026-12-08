@@ -1,5 +1,11 @@
 # NFL 2026 · all games and Kalshi listings
 
+[2026 NFL dashboard with every week, current picks and matched model results](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [All 579 named historical market decisions](paired-game-decisions.csv)
+
+## December 8 refresh at 11:33 a.m. Pacific
+
+After repricing 579 saved selections from the 11:15 a.m. production checkpoint, the paid sweep checked 79 future provider event IDs. Fourteen of 15 current events contained Kalshi books. All 64 other IDs returned HTTP 404. The owner issued 28 two-sided spread and total picks and carried 17 previous issues with their original clocks. The separately frozen totals challenger issued 14 calls at 11:37 a.m. Pacific. The refreshed native listing directory matched all 273 currently or previously listed NFL fixtures and 12,604 distinct season tickers. [Dated paid event checks](latest-provider-checks.csv) · [Subscription capture and prior repricing](latest-source-recovery.json) · [Current picks](../upcoming-game-cards/README.md) · [Challenger picks](../upcoming-game-cards/week14-frozen-totals.csv)
+
 [Open the searchable dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [December 8–15 game cards](../upcoming-game-cards/README.md) · [Historical validation and package](../research/v15-full-season-20261208/README.md)
 
 The official schedule contains 272 regular-season games and 49 named preseason games, including the Hall of Fame game. All 193 regular-season finals have a completed-game market ledger. All 79 remaining regular-season fixtures have a dated score projection. Thirteen postseason bracket slots appear separately until the participants are determined. The 24 upcoming fixtures without a settled kickoff keep that time blank. [All 321 fixtures](season-fixture-census.csv) · [All 963 fixture–market rows](season-market-census.csv) · [79 upcoming scores and issue times](all-upcoming-score-projections.csv) · [Postseason bracket](postseason-slots.csv)

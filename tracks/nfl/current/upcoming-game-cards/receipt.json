@@ -1,34 +1,21 @@
 {
-  "latest_provider_completed_utc": "2026-12-08T19:00:38.046193+00:00",
-  "source_launch_utc": "2026-12-08T19:00:35.929156+00:00",
-  "issued_utc": "2026-12-08T19:02:23.682237+00:00",
+  "latest_provider_completed_utc": "2026-12-08T19:33:37.153221+00:00",
+  "source_launch_utc": "2026-12-08T19:33:34.254050+00:00",
+  "issued_utc": "2026-12-08T19:33:47.397671+00:00",
   "current_market_menus": 14,
   "saved_issues_new": 28,
   "frozen_issues_new": 26,
   "current_paired_markets": 28,
   "retained_primary": 17,
   "earlier_team_yes_sides": 14,
-  "csv_sha256": "8a794ebb1865d12939b7cddac74f98a629d50f26a871cc0775585aa58a79396a",
-  "capture_sha256": "fe5925fabcc24a2a3809b78bee9d811c83b0094d04d1cde939e3f50d92872485",
-  "prior_morning_production": "20261208T165233Z-64f3ef1970",
+  "csv_sha256": "212b63af2f73847d10267a0f14c130c4dbca5e1cd90245981b1405dd019adff1",
+  "capture_sha256": "716e9f04919cc87a0d6666fcff53a1dba4dce384e2bd2a1f2766a4395e4f8316",
+  "prior_morning_production": "20261208T191519Z-b149adc5df",
   "all_requests": 80,
   "successful_requests": 16,
   "archived_event_404": 64,
   "credits_charged": 70,
-  "source_job": "NFL owner 20261208T1900Z all-date refresh",
-  "new_strikes_or_sides": [
-    [
-      "2026_14_CHI_MIA",
-      "total",
-      "Over 43.5",
-      "Over 42.5"
-    ],
-    [
-      "2026_14_PIT_JAX",
-      "total",
-      "Over 40.5",
-      "Over 39.5"
-    ]
-  ],
+  "source_job": "NFL owner 20261208T1932Z all-date refresh",
+  "new_strikes_or_sides": [],
   "projection_scope": "Derived publicly shareable forecast issues. Source response bodies are retained in private owner storage."
 }

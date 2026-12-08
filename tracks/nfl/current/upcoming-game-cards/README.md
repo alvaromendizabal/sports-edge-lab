@@ -1,14 +1,13 @@
 # NFL game cards · December 8–15, 2026
 
-[Completed picks, scores and settlements for all 193 regular-season finals](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/historical-picks.html) · [49 preseason cutoff checks](preseason-full.csv)
+[NFL dashboard and weekly results](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [All completed picks and final scores](historical-picks.csv) · [Full season and every market](season-market-census.csv)
 
-[Weekly validation, Weeks 1–18](weekly-results.md) · [All 321 named fixtures](season-fixture-census.csv) · [Full-season dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/)
+The board resumes the 11:15 a.m. Pacific production run. Its 579 signed selections were repriced before the 11:33 a.m. paid capture. All 79 upcoming provider event IDs were checked. The full native catalog was independently refreshed. [Recovery and source clocks](latest-source-recovery.json) · [Every subscription event check](latest-provider-checks.csv) · [14 independent challenger picks](week14-frozen-totals.csv)
 
-The 11:00 a.m. Pacific sweep checked all 79 future regular-season event IDs. The Odds API returned 15 events, including 14 Kalshi books. All 64 additional NFL IDs returned HTTP 404. The 28 new picks include Chicago–Miami Over 42.5 and Pittsburgh–Jacksonville Over 39.5. Fourteen winners retain an earlier paired issue alongside the latest separate team YES offers. Chargers–Raiders retains its three earlier issues; the paid response contained no current Kalshi book. [Dated event checks](latest-provider-checks.csv) · [Previous 9:14 a.m. issues](prior-issues/20261208T171411Z/week-picks.csv)
 
 No NFL game on Tuesday, December 8. Minnesota Vikings visit the New England Patriots on Thursday, Dec 10 at 5:15 PM PT.
 
-The paid Kalshi sweep finished Dec 8, 11:00:38 AM PT. It returned 15 event responses and 28 usable game-market pairs. 28 saved-model picks were issued against the current menu. 17 retain an earlier paired quote and its original issue time. A separate team YES price is shown where the latest winner menu has no matching NO.
+The paid Kalshi sweep finished Dec 8, 11:33:37 AM PT. It returned 15 event responses and 28 usable game-market pairs. 28 saved-model picks were issued against the current menu. 17 retain an earlier paired quote and its original issue time. A separate team YES price is shown where the latest winner menu has no matching NO.
 
 [Interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 45 picks with quote and issue times](week-picks.csv) · [Full season ledger](season-fixtures-2026.csv) · [Week 14 challenger issues](week14-challenger-issues.csv) · [Run progress](production-task-dispositions/README.md) · [Validation and progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/validation-and-progress.html)
 
@@ -23,8 +22,10 @@ Projected score **MIN 21.3 · NE 20.9**. Original forecast Dec 6, 11:54:59 AM PT
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | MIN | 51.4% | 1.45× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | NE +4.5 | 63.1% | 2.00× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Over 39.5 | 58.5% | 1.96× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | NE +4.5 | 63.1% | 2.00× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Over 39.5 | 58.5% | 1.96× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Over 39.5 · 50.4% · 1.96× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 10, 5:00 PM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_MIN_NE).
 
@@ -39,8 +40,10 @@ Projected score **ATL 18.6 · CLE 22.9**. Original forecast Dec 6, 11:54:59 AM P
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | CLE | 64.2% | 1.47× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | ATL +4.5 | 50.6% | 2.00× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Over 36.5 | 63.6% | 2.08× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | ATL +4.5 | 50.6% | 2.00× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Over 36.5 | 63.6% | 2.08× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Under 36.5 · 58.7% · 1.89× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 9:45 AM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_ATL_CLE).
 
@@ -53,8 +56,10 @@ Projected score **CHI 25.7 · MIA 19.1**. Original forecast Dec 6, 11:54:59 AM P
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | CHI | 70.8% | 1.08× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | MIA +16.5 | 78.6% | 2.13× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Over 42.5 | 55.4% | 1.92× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | MIA +16.5 | 78.6% | 2.13× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Over 42.5 | 55.4% | 1.92× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Over 42.5 · 54.4% · 1.92× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 9:45 AM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_CHI_MIA).
 
@@ -67,8 +72,10 @@ Projected score **DEN 23.9 · NYJ 18.1**. Original forecast Dec 6, 11:54:59 AM P
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | DEN | 68.8% | 1.64× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | DEN -2.5 | 60.8% | 1.96× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Under 42.5 | 52.9% | 2.04× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | DEN -2.5 | 60.8% | 1.96× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Under 42.5 | 52.9% | 2.04× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Over 42.5 · 55.9% · 1.92× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 9:45 AM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_DEN_NYJ).
 
@@ -81,8 +88,10 @@ Projected score **HOU 23.4 · WAS 22.2**. Original forecast Dec 6, 11:54:59 AM P
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | HOU | 54.3% | 1.67× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | WAS +2.5 | 54.0% | 2.00× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Over 44.5 | 53.1% | 1.92× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | WAS +2.5 | 54.0% | 2.04× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Over 44.5 | 53.1% | 1.92× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Over 44.5 · 53.3% · 1.92× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 9:45 AM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_HOU_WAS).
 
@@ -95,8 +104,10 @@ Projected score **IND 17.7 · PHI 26.1**. Original forecast Dec 6, 11:54:59 AM P
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | PHI | 75.6% | 1.64× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | PHI -2.5 | 68.4% | 1.82× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Over 41.5 | 56.1% | 2.00× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | PHI -2.5 | 68.4% | 1.82× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Over 41.5 | 56.1% | 2.00× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Under 41.5 · 51.5% · 1.96× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 9:45 AM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_IND_PHI).
 
@@ -109,8 +120,10 @@ Projected score **KC 23.4 · CIN 23.3**. Original forecast Dec 6, 11:54:59 AM PT
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | KC | 50.3% | 1.79× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | CIN +2.5 | 57.9% | 2.08× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Under 47.5 | 56.1% | 2.00× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | CIN +2.5 | 57.9% | 2.04× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Under 47.5 | 56.1% | 2.00× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Over 47.5 · 62.5% · 1.96× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 9:45 AM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_KC_CIN).
 
@@ -123,8 +136,10 @@ Projected score **NO 21.6 · CAR 27.8**. Original forecast Dec 6, 11:54:59 AM PT
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | CAR | 69.8% | 1.41× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | CAR -5.5 | 52.4% | 1.96× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Over 45.5 | 61.8% | 1.96× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | CAR -5.5 | 52.4% | 1.96× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Over 45.5 | 61.8% | 1.96× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Over 45.5 · 57.6% · 1.96× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 9:45 AM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_NO_CAR).
 
@@ -137,8 +152,10 @@ Projected score **TB 22.4 · BAL 23.1**. Original forecast Dec 6, 11:54:59 AM PT
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | BAL | 52.4% | 1.79× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | TB +2.5 | 55.8% | 1.96× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Over 43.5 | 53.0% | 2.00× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | TB +2.5 | 55.8% | 1.96× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Over 43.5 | 53.0% | 2.00× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Under 43.5 · 51.9% · 1.92× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 9:45 AM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_TB_BAL).
 
@@ -151,8 +168,10 @@ Projected score **TEN 18.0 · DET 33.9**. Original forecast Dec 6, 11:54:59 AM P
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | DET | 89.5% | 1.23× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | DET -9.5 | 70.0% | 2.04× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Under 54.5 | 59.2% | 1.96× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | DET -9.5 | 70.0% | 2.04× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Under 54.5 | 59.2% | 2.00× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Over 54.5 · 63.6% · 1.96× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 9:45 AM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_TEN_DET).
 
@@ -168,6 +187,8 @@ Projected score **LAC 19.2 · LV 20.7**. Original forecast Dec 6, 11:54:59 AM PT
 | Spread | LAC +3.5 | 56.6% | 1.89× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
 | Total | Under 43.5 | 66.6% | 2.00× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
 
+**Calibrated totals challenger** · No current two-sided subscription quote. The challenger has no new issue for this fixture.
+
 Historical reference Dec 13, 12:50 PM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_LAC_LV).
 
 ### Los Angeles Rams at San Francisco 49ers · 1:25 PM PT
@@ -179,8 +200,10 @@ Projected score **LA 20.4 · SF 27.1**. Original forecast Dec 6, 11:54:59 AM PT.
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | SF | 71.1% | 1.43× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | SF -6.5 | 50.5% | 2.04× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Over 46.5 | 51.4% | 1.96× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | SF -6.5 | 50.5% | 2.04× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Over 46.5 | 51.4% | 1.96× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Over 46.5 · 53.3% · 1.96× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 1:10 PM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_LA_SF).
 
@@ -193,8 +216,10 @@ Projected score **NYG 17.2 · SEA 25.6**. Original forecast Dec 6, 11:54:59 AM P
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | SEA | 75.8% | 1.39× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | SEA -7.5 | 53.2% | 2.17× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Over 40.5 | 55.8% | 1.96× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | SEA -7.5 | 53.2% | 2.17× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Over 40.5 | 55.8% | 1.92× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Under 40.5 · 50.3% · 2.00× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 1:10 PM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_NYG_SEA).
 
@@ -207,8 +232,10 @@ Projected score **BUF 24.9 · GB 20.2**. Original forecast Dec 6, 11:54:59 AM PT
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | BUF | 65.5% | 1.72× | Dec 7, 1:40:56 PM | Dec 7, 1:41:11 PM |
-| Spread | BUF -2.5 | 57.3% | 1.96× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Under 48.5 | 66.1% | 2.00× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | BUF -2.5 | 57.3% | 1.96× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Under 49.5 | 68.0% | 1.92× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Over 49.5 · 61.8% · 2.04× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 13, 5:05 PM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_BUF_GB).
 
@@ -223,9 +250,11 @@ Projected score **PIT 19.4 · JAX 26.6**. Original forecast Dec 7, 9:45:08 PM PT
 | Market | Saved pick | Probability | Gross payout | Quote (PT) | Issued (PT) |
 |---|---|---:|---:|---|---|
 | Winner | JAX | 73.1% | 1.37× | Dec 7, 1:40:56 PM | Dec 7, 9:45:08 PM |
-| Spread | JAX -6.5 | 51.3% | 1.96× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
-| Total | Over 39.5 | 67.1% | 1.89× | Dec 8, 11:00:34 AM | Dec 8, 11:02:23 AM |
+| Spread | JAX -6.5 | 51.3% | 1.96× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+| Total | Over 39.5 | 67.1% | 1.89× | Dec 8, 11:32:58 AM | Dec 8, 11:33:47 AM |
+
+**Calibrated totals challenger** · Under 39.5 · 56.3% · 2.08× gross. Quoted Dec 8, 11:32:58 AM PT. Issued Dec 8, 11:37:22 AM PT.
 
 Historical reference Dec 14, 5:00 PM PT. [Frozen leaders, challenger and contract details](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#2026_14_PIT_JAX).
 
-[Latest offer evidence](offer-status.csv) · [Prior 09:01 PT issues](prior-issues/20261208T170105Z/fresh-future-previews.csv) · [Prior-market dashboard rows](prior-issues/20261208T164119Z/week-picks.csv)
+[Latest offer evidence](offer-status.csv) · [Prior 11:22 PT issues](prior-issues/20261208T192228Z/fresh-future-previews.csv) · [Prior-market dashboard rows](prior-issues/20261208T164119Z/week-picks.csv)
