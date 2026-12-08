@@ -63,7 +63,9 @@ The recovered-price study reconstructed 13 men’s decisions by applying earlier
 
 ## Shared owner release
 
-The 9:25 a.m. Pacific shared release passed seven of seven SageMaker qualification cases and 23 packaged tests. All 248 executable members were checked. The strict production-input replays completed 2,152/2,152 provider tasks for men and 858/858 for women. The shared release pointers and clean-directory readiness check passed at 9:26 a.m. Pacific. The owner launched this qualified release. The December 8 production run returned both divisions at 9:30 a.m. Pacific. [Men’s signed manifest](../owner-runs/ncaam/20261208T173042102030Z/publication.json) · [Women’s signed manifest](../owner-runs/ncaaw/20261208T173009983796Z/publication.json) [New release SHA-256, qualification receipt, and all seven cases](2026-12-08/shared-owner-release-0925.md) · [Previous qualified release and completed 8:54 a.m. production run](2026-12-08/shared-owner-qualification.md)
+The December 8 successor passed seven of seven SageMaker cases, returned both division owners on the production-checkpoint replay, and passed 34 packaged tests. Its 273 verified payload members include the full-season calendar and registered challengers through entry 187. At 9:56:56 AM Pacific, the guarded launcher, empty-directory verification and both release pointers passed readback. The owner launches the next main run. [Release SHA-256, seven cases, eight logged stages and exact task counts](2026-12-08/shared-owner-release-187.md)
+
+The previous qualified build completed its user-launched production run at 9:30 a.m. Pacific. The returns recorded 2,152/2,152 provider tasks for men and 858/858 for women. [Men’s signed manifest](../owner-runs/ncaam/20261208T173042102030Z/publication.json) · [Women’s signed manifest](../owner-runs/ncaaw/20261208T173009983796Z/publication.json) · [Previous release record](2026-12-08/shared-owner-release-0925.md)
 
 ## What the archive established
 
