@@ -1,0 +1,115 @@
+{
+  "completed": 901,
+  "conditional_events_with_kalshi_outcomes": 0,
+  "conditional_feed_events": 8,
+  "latest_menu_check_utc": "2026-12-08T18:42:20.251967+00:00",
+  "markets": {
+    "spread": {
+      "active_asof_chosen_source": {
+        "The Odds API Kalshi": 2,
+        "cached native earlier close": 2,
+        "cached native exact": 897
+      },
+      "active_asof_pair": 901,
+      "active_earlier_than_cutoff": 4,
+      "active_quote_at_cutoff": 897,
+      "all_fixtures": 949,
+      "all_fixtures_with_evidenced_listing": 906,
+      "completed_game_count": 901,
+      "completed_native_contract_listings": 26322,
+      "completed_native_listed_games": 901,
+      "completed_subscribed_pair": 630,
+      "completed_subscribed_pair_both_positive_sizes": 630,
+      "completed_subscribed_unknown_size_on_one_side": 0,
+      "exact_certified": 658,
+      "named_listing_at_check": 5,
+      "named_listing_with_a_zero_size_side_no_current_pair": [],
+      "named_live_pair": 5,
+      "named_remaining": 41,
+      "named_retained_earlier_pair": 0,
+      "without_asof_pair": 0
+    },
+    "total": {
+      "active_asof_chosen_source": {
+        "The Odds API Kalshi": 2,
+        "cached native earlier close": 7,
+        "cached native exact": 892
+      },
+      "active_asof_pair": 901,
+      "active_earlier_than_cutoff": 9,
+      "active_quote_at_cutoff": 892,
+      "all_fixtures": 949,
+      "all_fixtures_with_evidenced_listing": 902,
+      "completed_game_count": 901,
+      "completed_native_contract_listings": 17113,
+      "completed_native_listed_games": 901,
+      "completed_subscribed_pair": 765,
+      "completed_subscribed_pair_both_positive_sizes": 765,
+      "completed_subscribed_unknown_size_on_one_side": 0,
+      "exact_certified": 606,
+      "named_listing_at_check": 1,
+      "named_listing_with_a_zero_size_side_no_current_pair": [],
+      "named_live_pair": 1,
+      "named_remaining": 41,
+      "named_retained_earlier_pair": 0,
+      "without_asof_pair": 0
+    },
+    "winner": {
+      "active_asof_chosen_source": {
+        "The Odds API Kalshi": 49,
+        "cached native earlier close": 25,
+        "cached native exact": 780,
+        "cached native opposing-team book": 36
+      },
+      "active_asof_pair": 890,
+      "active_earlier_than_cutoff": 74,
+      "active_quote_at_cutoff": 816,
+      "all_fixtures": 949,
+      "all_fixtures_with_evidenced_listing": 942,
+      "completed_game_count": 901,
+      "completed_native_contract_listings": 1802,
+      "completed_native_listed_games": 901,
+      "completed_subscribed_pair": 765,
+      "completed_subscribed_pair_both_positive_sizes": 720,
+      "completed_subscribed_unknown_size_on_one_side": 45,
+      "exact_certified": 816,
+      "named_listing_at_check": 41,
+      "named_listing_with_a_zero_size_side_no_current_pair": [
+        {
+          "away": "Kennesaw State",
+          "game_id": "401874403",
+          "home": "Tulsa"
+        },
+        {
+          "away": "Cincinnati",
+          "game_id": "401874406",
+          "home": "Alabama"
+        },
+        {
+          "away": "App State",
+          "game_id": "401874407",
+          "home": "Middle Tennessee"
+        },
+        {
+          "away": "Stanford",
+          "game_id": "401915245",
+          "home": "Oregon State"
+        },
+        {
+          "away": "San Diego State",
+          "game_id": "401874416",
+          "home": "UNLV"
+        }
+      ],
+      "named_live_pair": 36,
+      "named_remaining": 41,
+      "named_retained_earlier_pair": 5,
+      "without_asof_pair": 11
+    }
+  },
+  "named_remaining": 41,
+  "official_fixtures": 949,
+  "provider_source_sha256": "7e240effce36e9c3a95a77772071c573fffead5360f7986d2b78e5207d01bfae",
+  "remaining_unresolved_official_slots": 7,
+  "season_archive_hash": "4c60a95503bb868fb5f04d2deae7e40e36d2b760da467a559efa1804400d559a"
+}
