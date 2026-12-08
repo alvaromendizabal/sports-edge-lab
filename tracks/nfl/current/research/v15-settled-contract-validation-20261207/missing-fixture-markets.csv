@@ -1208,8 +1208,6 @@ season,game_id,week,market,official_kickoff_utc,t_minus_15_utc,status,primary_ga
 2025,2025_13_LV_LAC,13,total,2025-11-30T21:25:00+00:00,2025-11-30T21:10:00Z,unavailable,No Kalshi book in checked at-or-before snapshots,
 2025,2025_13_LV_LAC,13,winner,2025-11-30T21:25:00+00:00,2025-11-30T21:10:00Z,unavailable,No Kalshi book in checked at-or-before snapshots,
 2025,2025_13_MIN_SEA,13,winner,2025-11-30T21:05:00+00:00,2025-11-30T20:50:00Z,unavailable,Independent team YES outcomes on distinct contracts; matched NO unavailable,
-2025,2025_13_NYG_NE,13,spread,2025-12-02T01:15:00+00:00,2025-12-02T01:00:00Z,unavailable,No Kalshi book in checked at-or-before snapshots; a post-cutoff menu was excluded,
-2025,2025_13_NYG_NE,13,total,2025-12-02T01:15:00+00:00,2025-12-02T01:00:00Z,unavailable,No Kalshi book in checked at-or-before snapshots; a post-cutoff menu was excluded,
 2025,2025_13_SF_CLE,13,winner,2025-11-30T18:00:00+00:00,2025-11-30T17:45:00Z,unavailable,Independent team YES outcomes on distinct contracts; matched NO unavailable,
 2025,2025_14_CHI_GB,14,winner,2025-12-07T21:25:00+00:00,2025-12-07T21:10:00Z,unavailable,Independent team YES outcomes on distinct contracts; matched NO unavailable,
 2025,2025_14_CIN_BUF,14,winner,2025-12-07T18:00:00+00:00,2025-12-07T17:45:00Z,unavailable,Independent team YES outcomes on distinct contracts; matched NO unavailable,
