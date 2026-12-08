@@ -1,10 +1,12 @@
 {
   "day": "2026-12-07",
   "official_finals": 336,
-  "report_as_of_utc": "2026-12-07T23:23:09.623554Z",
+  "production_report_as_of_utc": "2026-12-07T23:23:09.623554Z",
+  "report_as_of_utc": "2026-12-08T00:16:19Z",
   "return_sha256": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
   "run_id": "20261207T232225.266007Z-b5cbad",
-  "scorecard_sha256": "7d7c05e3da5f0c00ca9db9a7f98b5de1b763079c9a02aed19e9bf01f7c13c6c8",
+  "scope_note": "The 23:22 UTC production scorecard certified spreads on 257 fixtures and totals on 248 within the original three native series (winner, spread and total). A second full-game total series and terminal winning-margin spreads add 44,164 comparable listings. The expanded exact-T−15 audit covers 65,668 strikes across 336 completed games. The following primary-series percentages retain their original denominators.",
+  "scorecard_sha256": "0bb9a97c2cfabaf60b8fa0eeb82bc07a3acce3216e0c7b4188363da655dee75d",
   "scores": [
     {
       "additional_correct_for_70pct": "36",

@@ -1,5 +1,7 @@
 # NBA scorecard · 2026-12-07 Pacific
 
+**Primary-series production scorecard.** The 23:22 UTC production scorecard certified spreads on 257 fixtures and totals on 248 within the original three native series (winner, spread and total). A second full-game total series and terminal winning-margin spreads add 44,164 comparable listings. The expanded exact-T−15 audit covers 65,668 strikes across 336 completed games. The following primary-series percentages retain their original denominators. [Dated market-scope review](README.md#native-market-coverage-and-picks)
+
 Verified production return as of 2026-12-07T23:23:09.623554Z. [Live pregame board](upcoming.md) · [Immutable return](../owner-runs/20261207T232225.266007Z-b5cbad/README.md)
 
 336/336 official finals scanned. The season ledger contains 1231 fixture slots. All scores below use exact T−15 held-game validation. The highest-scoring recipes were compared on current-season results.
