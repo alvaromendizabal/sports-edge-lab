@@ -1,5 +1,7 @@
 # NFL owner master prompt · V15
 
+[Qualified owner command and progress guide](../../../tracks/nfl/current/research/v15-release-ef4acc6b1310/README.md) · [Published game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+
 [Nearest-pregame historical scorecard](../../../tracks/nfl/current/research/v15-nearest-pregame-20261207/README.md) · [Current game cards](../../../tracks/nfl/current/upcoming-game-cards/README.md) · [Dated exact-T−15 research and both pregame boards](../../../tracks/nfl/current/research/v15-20261207-1322/README.md) · [Newest verified production receipt](../../../tracks/nfl/current/research/v15-validation/sync-receipt.json)
 
 Resume my existing NFL project. Measure winner, full-game spread and full-game total accuracy separately across the official 2026 NFL regular season and postseason as played, including January and February 2027. My goal is **70% in each market**. Show the full season ledger and every game scheduled today and over the next seven days, in Pacific time. Apply the [shared master](../master.md) and retain the [exact-cutoff specification](../target.md) for the separate exact audit.
@@ -57,3 +59,13 @@ Exercise the production source queue, target and settlement lookup, forecast fal
 Resume the December 6 7:02 p.m. Pacific return or any newer verified NFL return. Reuse its 972 verified scientific checkpoints when their dependencies match. Report held-out results for the registered selection rule and keep a post-review high score labeled by policy. Account separately for 2026 missing quote evidence and historical source-lock deferrals. [Current validation, missing fixtures and future decisions](../../../tracks/nfl/current/research/v15-validation-191-20261206/README.md)
 
 Keep the 191-final report as a regression cohort. The [192-final edition](../../../tracks/nfl/current/research/v15-validation-192-20261206/README.md) reconciles the next final to its sealed contract and independent settlement. Carry every registered policy forward when fixtures change. Give the original side issue and separately labeled historical replay for each new final. Resume any newer verified production or partial return before acquiring more data.
+
+## Qualified owner invocation · December 7, 2026
+
+The 12,630,985-byte release passed cold and warm qualification on the owner Space. The operator launches production with up to 42 workers, a $200 compute limit and a 1,380-minute wall guard. The guarded command preserves unbuffered reporting.
+
+```bash
+cd /home/sagemaker-user && printf '%s  %s\n' ef4acc6b1310ec2104a2541e0a1948fc58af6d404271de14a8f18562b60592e2 NFL_V15_T15_THREE_MARKET_ef4acc6b1310.pyz | sha256sum -c - && python3 -u NFL_V15_T15_THREE_MARKET_ef4acc6b1310.pyz --cores auto --max-workers 42 --max-compute-cost-usd 200 --max-wall-minutes 1380
+```
+
+[Package qualification, measured counters and progress output](../../../tracks/nfl/current/research/v15-release-ef4acc6b1310/README.md)

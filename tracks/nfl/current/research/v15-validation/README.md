@@ -1,11 +1,13 @@
-# Current NFL V15 validation
+# NFL V15 validation
 
-[2026 historical validation using the nearest pregame market state](../v15-nearest-pregame-20261207/README.md). All 192 finals have an observation at the 15-minute reference, yielding 575 binary grades and one winner tie.
+[Registered nearest-pregame historical scorecard](../v15-nearest-pregame-20261207/README.md) · [Three-season fixture and market ledger](../v15-odds-api-nearest-pregame-20261207/README.md) · [Live NFL game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
-[Open all upcoming NFL game cards](../../upcoming-game-cards/README.md)
+The primary rule chooses the eligible market snapshot nearest to the 15-minute reference and records its actual clock. For 2026 all 192 completed fixtures already had a native state at that instant. The registered weekly selector scored 125/191 winners, 94/192 observed spreads and 105/192 observed totals against shorter-payout controls of 129, 99 and 101.
 
-Across 192 completed 2026 games, the weekly selector scored **125/191 winners, 94/192 spreads and 105/192 totals** against matched Kalshi controls of 129, 99 and 101. The December 7 owner return recovered 18 historical grades, bringing production to 117 matched 2025 game-markets. A subsequent replay recovered six playoff contracts, for 123 graded markets across 68 of 285 games. The two December 7–14 boards use native quotes from 1:40:56 p.m. Pacific.
+[Qualified owner command and progress example](../v15-release-ef4acc6b1310/README.md) · [GitHub game-card deck](../../upcoming-game-cards/README.md) · [2024 fixture grades](../v15-odds-api-nearest-pregame-20261207/coverage-2024.csv) · [2025 fixture grades](../v15-odds-api-nearest-pregame-20261207/coverage-2025.csv) · [2026 fixture grades](../v15-odds-api-nearest-pregame-20261207/coverage-2026.csv)
 
-[Research chapter](../v15-20261207-1322/README.md) · [Saved-model board](../v15-20261207-1341/latest-pregame.md) · [Frozen leader board](../v15-20261207-1341/frozen-leader-pregame.md)
+## Earlier exact-time retrospective report
 
-[Owner progress and verified release](../v15-20261207-1322/owner-progress.md) · [2026 matched post-review leaders](matched-validation.csv) · [Full season](season-fixtures.csv) · [Missing contracts and pending fixtures](missing-games.csv) · [Verified production projection](sync-receipt.json)
+The four-file publication below keeps the figures and source clock of its 1:20 p.m. Pacific production return. Its matched table reports retrospectively selected best policies on the verified exact-time contracts. Later sources, the registered weekly selection and their independent issue clocks are linked above.
+
+[Earlier exact-time best-model table](matched-validation.csv) · [Original full-season fixture file](season-fixtures.csv) · [Original missing contracts and pending fixtures](missing-games.csv) · [Verified production projection](sync-receipt.json) · [Dated production interpretation](../v15-20261207-1322/README.md)
