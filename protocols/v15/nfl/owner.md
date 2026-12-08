@@ -1,5 +1,11 @@
 # NFL owner master prompt · V15
 
+[Qualified owner, guarded launch and run proof](../../../tracks/nfl/current/research/v15-owner-20261208-reviewed-primary/README.md) · [Current primary picks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Top five and all historical decisions](../../../tracks/nfl/current/research/v15-owner-20261208-ranking/validation/) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weeks.html)
+
+The December 8 release `ad882e155178` promotes the three season accuracy leaders to the market picks. All 45 calls have individual quote and issue clocks. The owner resumes the verified 1:00 p.m. interrupted checkpoint and its signed grading ancestry. Both full native qualifications passed 7/7 stages, 50/50 substages, 13/13 registered studies and 27,769/27,769 scientific tasks. The owner launches the next main run.
+
+### Earlier December 8 projection audit
+
 [Current qualified owner, guarded launch and evidence](../../../tracks/nfl/current/research/v15-owner-20261208-projection-audit/README.md) · [All 18 weeks and current picks](../../../tracks/nfl/current/upcoming-game-cards/weekly-results.md) · [Validation on 193 completed games](../../../tracks/nfl/current/research/v15-owner-20261208-projection-audit/validation/README.md)
 
 The December 8 release `7171cda3955c` uses the verified 12:07 p.m. Pacific checkpoint. Cold and warm owner-Space qualifications passed 49/49 substages and all 11 registered studies. The paid board dates cover December 8–15. The dated picks, market evidence and prior results remain identified by their original issue clocks. The owner launches production.

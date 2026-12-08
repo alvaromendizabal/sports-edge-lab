@@ -1,0 +1,42 @@
+{
+  "name": "NFL_V15_FULL_OWNER_ad882e155178.pyz",
+  "sha256": "ad882e1551783133b4810b886cb1d9eceb6319ce2f7a377af9a9996b3f77c7b5",
+  "bytes": 27921106,
+  "parent_sha256": "7171cda3955cd41b3de9c906add20b2142b660293c5729507ebfa7631444c9f5",
+  "changed_python_sources": {
+    "campaign.py": "54f58c0935115f40ca4bf4a723515bba7f92f36dfb23f0ce36feaab7bd64b8f9",
+    "champion_picks.py": "7f98e9317964ccc673f683117a6c56cebe4dc27d54f2cbc2a8734f4b6688ed5e",
+    "champion_rules.py": "5b7fe7037c8e039d46303cee9374a8f423026fa16fbfe4264be491609614d56d",
+    "owner_catalog.py": "99b86f97364bff29c34d3484e0fd41236a703a69a1962d8a2a5d258ea74182d0",
+    "owner_progress.py": "b034250081aacf8e6ca48a80e37ef194b1d5a0a1f400154962e011be4fd0715b",
+    "owner_projection.py": "38c28e38ec6df84c535fc8c36973db67d2e6d63c0b408f6550f029303fc0dad5",
+    "promoted_forward.py": "523e01869435efec5b91a969c5b333639385483a3f0950b321ff979ec3fca844",
+    "asof_t15.py": "f07ca87c67a96af26644bb50cc8ae27df93085dba4551b0d33e4e7ec8fb7aa61",
+    "history_display.py": "54afa053ac7f48fb4a95f490811f9b5378e4cc55742b3a32571cdd3c234db287",
+    "nfl_odds_source.py": "5f116c3aefa05cafe12f75a98ffe98cc5be0b3b4df85c206fe616cdd6e8b78fb",
+    "odds_owner.py": "1bb48a8280ebf70b644287ecddf127736eb2bed879d58877c32c6ebb589d33e7",
+    "owner.py": "cbdf77b4511c953526a5ce975893f854103428961e09293064ef57b003a05d35",
+    "resume_v15.py": "fd287e9e033669d9bec2497167ba8137c3e6ac72cbb7fc416b02cf3bd66d4cb5",
+    "settled_contracts.py": "4ffab847dee923b28803aa970dbcb94565ed56d6e83288ac6146b4a39074ffb5"
+  },
+  "members": 309,
+  "launcher": "launch-nfl-owner-ad882e155178.sh",
+  "launcher_sha256": "0b5cf9e5b7800cc3cabc783de33b8feb12764f8db5c31626a20098f1e4843f84",
+  "s3_key": "projects/nfl/v15/three-market/executables/ad882e1551783133b4810b886cb1d9eceb6319ce2f7a377af9a9996b3f77c7b5/NFL_V15_FULL_OWNER_ad882e155178.pyz",
+  "launcher_home": "/home/sagemaker-user/launch-nfl-owner-ad882e155178.sh",
+  "programs": [
+    "committee",
+    "transfer",
+    "phase",
+    "mandatory",
+    "prior-year",
+    "monday-committee",
+    "setting-grid",
+    "prior-law",
+    "sport-fallback",
+    "projection-audit",
+    "n231-heldout",
+    "original-n231-pmfs",
+    "ranked-primary"
+  ]
+}
