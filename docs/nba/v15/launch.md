@@ -2,6 +2,18 @@
 
 ## Current release · December 8, 2026
 
+Run these lines together in the existing NBA SageMaker terminal. They work from any directory. The installed script reads the current prepared release, checks its qualification receipt and verifies both executables by SHA-256.
+
+```bash
+p="$HOME/RUN_NBA_V15.sh" &&
+printf '%s  %s\n' 575f990e8e49d36d8eaf98bbadcdc0b0994781a66ce3c1f26750b55a7c5e6831 "$p" | sha256sum --check --strict - &&
+bash "$p"
+```
+
+The main run uses automatic CPU selection, up to 42 workers and the $200 compute ceiling. It publishes the pregame board as soon as it is ready, completes available research, saves the return and exits. The preparation below used a separate qualification directory. [R6 qualification and release hashes](2026-12-08/release-5a3a64d68184.md) · [Current picks and prices](owner-runs/current-board.md)
+
+## R5 release · 6edf1cd85eca
+
 Run this in the NBA SageMaker terminal from any directory. The command verifies the installed R5 executable’s complete SHA-256 before starting the main owner run.
 
 ```bash
