@@ -46,8 +46,8 @@
   "prior_production_issue_utc": "2026-12-08T02:58:35.075610+00:00",
   "prior_production_csv_sha256": "46f72ce7fc97fe3a86ac35f14d6b43f15877fe1d661f912f68b05b13dab73e39",
   "official_fixture_status_source": "NFL.com official Week 13 and 14 schedules",
-  "official_fixture_status_checked_utc": "2026-12-08T03:51:14.298242+00:00",
-  "official_fixture_status_archive_sha256": "a7b358ea32369aa5ce17ec4d08e816402a61aa3132b705177b0e1d0caa1b33bf",
+  "official_fixture_status_checked_utc": "2026-12-08T04:08:14.015776+00:00",
+  "official_fixture_status_archive_sha256": "8462e054037d020681f9822e8a214126ea05b80d93416ff218e2c6e83f6294f5",
   "official_completed": 192,
   "official_in_progress": 1,
   "official_scheduled": 79,
@@ -57,5 +57,6 @@
     "http_status": 404,
     "received_utc": "2026-12-08T03:53:10.942463+00:00",
     "archive_sha256": "dad78fe63020f12d5ee5847296ede7369c030baa9f4414b3f53e6c95f98d873e"
-  }
+  },
+  "prior_official_status_checked_utc": "2026-12-08T03:51:14.298242+00:00"
 }

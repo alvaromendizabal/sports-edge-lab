@@ -1,16 +1,24 @@
 # NFL upcoming game cards · December 7–14, 2026
 
-[Run the owner](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-19c5b59a9ca4/README.md#launch-in-the-owner-space) · [Run progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/production-task-dispositions/) · [Open the interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../research/v15-settled-contract-validation-20261207/README.md) · [All 272 regular-season fixtures](../research/v15-settled-contract-validation-20261207/season-fixtures-2026.csv)
+[Run the owner](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-d1b2d62f902f/README.md) · [Run progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/production-task-dispositions/) · [Open the interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../research/v15-settled-contract-validation-20261207/README.md) · [All 272 regular-season fixtures](../research/v15-settled-contract-validation-20261207/season-fixtures-2026.csv)
 
 The 7:51:14 PM PT pregame issue used 306 verified spread pairs and 228 total pairs from 14 remaining fixtures. It contains 24 newly priced paired picks and 13 updated team YES quotes. 1 saved selection changed since the last published board. New Orleans +6.5 replaced Carolina −5.5 on the newly selected contract.
 
-The latest event inventory omitted Giants–Seattle. The last paired spread and total quotes were observed at 5:30:44 p.m. and issued at 5:30:54 p.m. Pittsburgh–Jacksonville has a winner and no eligible spread or total. Dallas–Seattle retains its original pregame card. The spread and total were issued at 5:12:01 p.m. before the 5:15 p.m. kickoff. NFL.com recorded Dallas–Seattle in progress at 7:51:14 p.m. Pacific. [Original 6:40 p.m. edition](https://github.com/alvaromendizabal/sports-edge-lab/blob/5d0a763336422434e130e01243b7028b6c14a7f7/tracks/nfl/current/upcoming-game-cards/README.md).
+The latest event inventory omitted Giants–Seattle. The last paired spread and total quotes were observed at 5:30:44 p.m. and issued at 5:30:54 p.m. Pittsburgh–Jacksonville has a winner and no eligible spread or total. Dallas–Seattle retains its original pregame card. The spread and total were issued at 5:12:01 p.m. before the 5:15 p.m. kickoff. NFL.com recorded Dallas–Seattle in progress at 8:08:14 p.m. Pacific. [Original 6:40 p.m. edition](https://github.com/alvaromendizabal/sports-edge-lab/blob/5d0a763336422434e130e01243b7028b6c14a7f7/tracks/nfl/current/upcoming-game-cards/README.md).
 
 [6:58 p.m. production picks and original clocks](prior-issues/20261208T025835Z.csv)
 
 ### 2026 validation
 
 Best observed across the reviewed full-season policies: winners **133/191 (69.6%)**, spreads **113/192 (58.9%)**, totals **109/192 (56.8%)**. The new alternate-line model reached 113/192 spreads against 99/192 for the matched shorter-payout control. Its earlier-week selector scored 105/192. On the 178 certified spreads the best eligible challenger scored 103/178 against 91/178. Independent settled grades are zero. [Alternate-line validation](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-alternate-menu-20261207/README.md)
+
+### Run the qualified owner
+
+```bash
+bash /home/sagemaker-user/launch-nfl-v15-d1b2d62f902f.sh
+```
+
+Cold and warm qualification each completed 35/35 substages and 3,391/3,391 model tasks. [All 35 timings and stage totals](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/qualified-release/warm-progress.html) · [Guarded release](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-d1b2d62f902f/README.md)
 
 ## Monday, December 7
 
