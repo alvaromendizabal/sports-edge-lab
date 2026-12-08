@@ -1,0 +1,34 @@
+{
+  "game_id": "ncaaw:ncaa:contest:6649539",
+  "provider_event": "0c7eb388cc3ef59754b78c6475b02c93",
+  "source_sha256": "9ec8014164fabbae8113263586d3924e382bcc23a9e55216ceb309ba7092ba8d",
+  "official_tip": "2026-12-09T00:00:00Z",
+  "sport_key": "basketball_wncaab",
+  "school_sources": [
+    "https://utsports.com/sports/womens-basketball/schedule/2026-27",
+    "https://utsports.com/documents/download/2026/10/26/2026-27_Lady_Vol_Record_Book_--_Web_Version.pdf#page=5"
+  ],
+  "ticker_evidence": {
+    "Tennessee": [
+      {
+        "game_id": "ncaaw:ncaa:contest:6647916",
+        "historical_native_team_ticker": "KXNCAAWBGAME-26DEC06GASTTENN-TENN",
+        "native_source_sha256": "b7e53fa5854541c8964820394fcc2ec24a3ce023449ce6dfc23196e6529e0b40"
+      },
+      {
+        "game_id": "ncaaw:ncaa:contest:6650127",
+        "historical_native_team_ticker": "KXNCAAWBGAME-26DEC03TENNVT-TENN",
+        "native_source_sha256": "58f6222700d2b8610029b28c3ed4263a178ac6d6208505625fe3073691524cc5"
+      }
+    ],
+    "N.C. Central": []
+  },
+  "roles": {
+    "Tennessee Volunteers": "Tennessee",
+    "North Carolina Central Eagles": "N.C. Central"
+  },
+  "named_provider_sids": {
+    "North Carolina Central Eagles": "KXNCAAWBGAME-26DEC08NCCUTENN-NCCU",
+    "Tennessee Volunteers": "KXNCAAWBGAME-26DEC08NCCUTENN-TENN"
+  }
+}

@@ -108,13 +108,13 @@ def render(rows, evidence_url):
         days[row["date_pacific"]].append("| " + " | ".join([fixture, *cells]) + " |")
     updated = max(moment(r["as_of_utc"]) for r in rows)
     lines = [f"# NCAA Division I {LEAGUES[league]} · {dates[0]} through {dates[-1]}", "",
-             f"{len(rows):,} fixtures. Owner snapshot {clock(updated.isoformat())} Pacific. All clocks below are Pacific. Projected scores list the visiting team first. Each × value is gross payout per unit staked, rounded to four decimal places. The source ledger retains exact payout ratios and issue timestamps.", "",
-             "| Market | Priced in latest observation | Earlier priced issue retained | Original priced issue on final | Without a priced pick |",
+             f"{len(rows):,} fixtures. Board snapshot {clock(updated.isoformat())} Pacific. All clocks below are Pacific. Projected scores list the visiting team first. Each × value is gross payout per unit staked, rounded to four decimal places. The source ledger retains exact payout ratios and issue timestamps.", "",
+             "| Market | Priced in latest observation | Earlier priced issue retained | Original issue on a started game | Without a priced pick |",
              "| --- | ---: | ---: | ---: | ---: |"]
     for market, c in counts.items():
         lines.append(f"| {market.title()} | {c['quoted']} | {c['retained']} | {c['original']} | {len(rows)-c['quoted']-c['retained']-c['original']} |")
     lines.extend(["", "Upcoming spreads and totals use the largest smaller payout among the observed opposing pairs. The model labels YES and NO refer to the displayed team handicap or total predicate. A retained pick shows its original quote and issue clocks. Completed-game exact-T−15 validation is recorded separately.", "",
-                  f"[Original owner week and exact terms]({evidence_url})", ""])
+                  f"[Source week with exact terms and UTC clocks]({evidence_url})", ""])
     for date, fixtures in days.items():
         lines.extend([f"## {date} · {len(fixtures)} fixtures", "",
                       "| Game and projected score | Winner | Spread | Total |",
