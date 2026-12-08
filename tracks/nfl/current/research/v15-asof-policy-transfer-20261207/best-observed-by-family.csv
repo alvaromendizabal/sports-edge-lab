@@ -1,0 +1,23 @@
+market,population,candidate_group,candidates,best_observed_correct,graded,matched_kalshi_correct,accuracy,additional_correct_for_70,tied_leaders,proven_best_policy
+winner,observed,original-direction saved settings,320,133,191,129,0.696335,1,2,unestablished
+winner,observed,earlier-week selectors and ablations,47,130,191,129,0.680628,4,1,unestablished
+winner,observed,ten additional transferred policies,10,131,191,129,0.685864,3,1,unestablished
+winner,observed,owner scorecard empirical and portfolio programs,,132,191,129,0.691099,2,,unestablished
+spread,observed,original-direction saved settings,400,106,192,99,0.552083,29,1,unestablished
+spread,observed,earlier-week selectors and ablations,47,99,192,99,0.515625,36,2,unestablished
+spread,observed,ten additional transferred policies,10,94,192,99,0.489583,41,1,unestablished
+spread,observed,owner scorecard empirical and portfolio programs,,106,192,99,0.552083,29,,unestablished
+spread,exact native certified,original-direction saved settings,400,100,178,91,0.561798,25,3,unestablished
+spread,exact native certified,earlier-week selectors and ablations,47,91,178,91,0.511236,34,2,unestablished
+spread,exact native certified,ten additional transferred policies,10,89,178,91,0.5,36,1,unestablished
+spread,exact native certified,owner scorecard empirical and portfolio programs,,97,178,91,0.544944,28,,unestablished
+total,observed,original-direction saved settings,160,107,192,101,0.557292,28,2,unestablished
+total,observed,inverted negative controls,160,122,192,101,0.635417,13,1,unestablished
+total,observed,earlier-week selectors and ablations,26,106,192,101,0.552083,29,2,unestablished
+total,observed,ten additional transferred policies,10,109,192,101,0.567708,26,1,unestablished
+total,observed,owner scorecard empirical and portfolio programs,,107,192,101,0.557292,28,,unestablished
+total,exact native certified,original-direction saved settings,160,95,175,89,0.542857,28,2,unestablished
+total,exact native certified,inverted negative controls,160,110,175,89,0.628571,13,1,unestablished
+total,exact native certified,earlier-week selectors and ablations,26,93,175,89,0.531429,30,5,unestablished
+total,exact native certified,ten additional transferred policies,10,97,175,89,0.554286,26,1,unestablished
+total,exact native certified,owner scorecard empirical and portfolio programs,,96,175,89,0.548571,27,,unestablished
