@@ -1,5 +1,13 @@
 # NCAA Division I basketball · December 8, 2026
 
+[Open the 2026–27 NCAA basketball dashboard](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/) · [Men’s and women’s current scorecards and downloads](2026-12-08/cutoff-review/README.md)
+
+The December 8, 2:51 p.m. Pacific edition covers 2,014 men’s finals and 1,968 women’s finals. Select five days, one day, one hour, just before fifteen minutes, or exactly fifteen minutes before tipoff. Each division and market has its own rankings, matched Kalshi control and missing-game ledger. The top-five configuration tables include tied policies, their direct model calls and their fallback counts.
+
+The December 8–15 board contains 638 fixtures. It shows 260 current priced picks, ten preserved issues from games that have started, and the original quote and decision times. One additional men’s spread has an earlier issued pick alongside the latest policy’s missing input. [Men’s weekly board](2026-12-08/cutoff-review/ncaam-week.csv) · [Women’s weekly board](2026-12-08/cutoff-review/ncaaw-week.csv) · [Historical subscriber recovery](2026-12-08/cutoff-review/historical-subscriber-audit.json)
+
+## Earlier December 8 edition
+
 **[Open the public college basketball dashboard](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/)** · [Men’s top five models](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/#d=ncaam&v=models&m=winner) · [Women’s top five models](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/#d=ncaaw&v=models&m=winner) · [All 42 weekly division pages](../dashboard/README.md)
 
 The reviewed winner, spread and total policies issued **261 pregame picks** at 1:37:34 p.m. Pacific, including 44 changes to previous directions. The board preserves nine original picks on games already underway and lists a specific gap for every one of the other 1,644 slots. [All 638 games, prices and issue clocks](2026-12-08/reviewed-1337/README.md)

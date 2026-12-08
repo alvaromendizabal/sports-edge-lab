@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T22:37:27.380171+00:00",
+  "as_of": "2026-12-08T22:51:47.803008+00:00",
   "capture_sha256": "f6d1f291ba38656b3d07173cc586826a672928de0a6aaf2c1d344420818510e1",
   "received_through": "2026-12-08T22:35:09.837362+00:00",
   "requests": 80,
@@ -15,16 +15,19 @@
           "missing": 260
         },
         "spread": {
-          "issued": 47,
-          "missing": 297
+          "missing": 298,
+          "issued": 46
         },
         "total": {
           "issued": 61,
           "missing": 283
         }
       },
+      "new_issues": 188,
+      "unchanged_current_issue_clocks": 3,
+      "prior_issue_carried_for_missing_rank_one": 1,
       "price_origins": {
-        "Current subscriber capture": 171,
+        "Current subscriber capture": 170,
         "Retained earlier quote": 21,
         "Preserved pregame issue": 0
       }
@@ -50,6 +53,9 @@
           "issued": 4
         }
       },
+      "new_issues": 68,
+      "unchanged_current_issue_clocks": 1,
+      "prior_issue_carried_for_missing_rank_one": 0,
       "price_origins": {
         "Current subscriber capture": 6,
         "Retained earlier quote": 63,

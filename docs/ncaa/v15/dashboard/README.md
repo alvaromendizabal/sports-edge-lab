@@ -1,5 +1,13 @@
 # College basketball · 2026–27 dashboard
 
+[Open the 2026–27 NCAA basketball dashboard](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/) · [Men’s and women’s current scorecards and downloads](../current/2026-12-08/cutoff-review/README.md)
+
+The December 8, 2:51 p.m. Pacific edition covers 2,014 men’s finals and 1,968 women’s finals. Select five days, one day, one hour, just before fifteen minutes, or exactly fifteen minutes before tipoff. Each division and market has its own rankings, matched Kalshi control and missing-game ledger. The top-five configuration tables include tied policies, their direct model calls and their fallback counts.
+
+The December 8–15 board contains 638 fixtures. It shows 260 current priced picks, ten preserved issues from games that have started, and the original quote and decision times. One additional men’s spread has an earlier issued pick alongside the latest policy’s missing input. [Men’s weekly board](../current/2026-12-08/cutoff-review/ncaam-week.csv) · [Women’s weekly board](../current/2026-12-08/cutoff-review/ncaaw-week.csv) · [Historical subscriber recovery](../current/2026-12-08/cutoff-review/historical-subscriber-audit.json)
+
+## Earlier December 8 edition
+
 **[Open the shareable, interactive season dashboard](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/)** · [Save a standalone HTML copy](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/dashboard/dashboard.html)
 
 Choose Men or Women, a week, and any game to see the score projection, reviewed winner, spread and total, market control, gross payouts and original issue clocks. The Kalshi directory includes unlinked listings.

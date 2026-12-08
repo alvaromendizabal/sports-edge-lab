@@ -1,0 +1,193 @@
+{
+  "season": "2026\u201327",
+  "through_date_pacific": "2026-12-08",
+  "source": "The Odds API",
+  "bookmakers": "kalshi",
+  "market_keys": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "divisions": {
+    "ncaam": {
+      "season_dates_completed": 38,
+      "season_dates_with_completed_games": 38,
+      "last_date_processed": "2026-11-01",
+      "schedule_scope_games_in_signed_return": 2013,
+      "archive_actual_network_requests": 6391,
+      "provider_reported_or_reserved_credits": 130760,
+      "cached_requests": 0,
+      "unsuccessful_event_lookups": {
+        "Odds API HTTP 404": 2228
+      },
+      "directory_crosscheck": {
+        "cached": 6,
+        "directory_calls": 101,
+        "directory_reported_cost": 4,
+        "errors": {},
+        "full_event_queries": 6,
+        "league": "ncaam",
+        "matched_responses": {
+          "T5D": 6
+        },
+        "returned_directory_rows": 11
+      },
+      "earlier_market_records": 6135,
+      "global_market_proof_claimed_for_provider_observations": false,
+      "earlier_market_export_sha256": "0be91c8a8dc3757f937a00dd5d241cd200978fda1bef6b13a042ae8c1ea4adf0",
+      "offers_before_complete_contract_and_model_checks": {
+        "T5D": {
+          "winner": 4,
+          "spread": 0,
+          "total": 0
+        },
+        "T1D": {
+          "winner": 909,
+          "spread": 423,
+          "total": 532
+        },
+        "T1H": {
+          "winner": 1510,
+          "spread": 1247,
+          "total": 1510
+        }
+      }
+    },
+    "ncaaw": {
+      "season_dates_completed": 38,
+      "season_dates_with_completed_games": 38,
+      "last_date_processed": "2026-11-01",
+      "schedule_scope_games_in_signed_return": 1967,
+      "archive_actual_network_requests": 2578,
+      "provider_reported_or_reserved_credits": 20430,
+      "cached_requests": 0,
+      "unsuccessful_event_lookups": {
+        "Odds API HTTP 404": 732
+      },
+      "directory_crosscheck": {
+        "cached": 1,
+        "directory_calls": 220,
+        "directory_reported_cost": 2,
+        "errors": {
+          "Odds API HTTP 404": 1
+        },
+        "full_event_queries": 2,
+        "league": "ncaaw",
+        "matched_responses": {
+          "T1D": 1
+        },
+        "returned_directory_rows": 3
+      },
+      "earlier_market_records": 769,
+      "global_market_proof_claimed_for_provider_observations": false,
+      "earlier_market_export_sha256": "3e4f2a0f065849d6d4dc4318dc355e45fd33de0f26e4a0b05525946373b0a4c5",
+      "offers_before_complete_contract_and_model_checks": {
+        "T5D": {
+          "winner": 0,
+          "spread": 0,
+          "total": 0
+        },
+        "T1D": {
+          "winner": 1,
+          "spread": 0,
+          "total": 0
+        },
+        "T1H": {
+          "winner": 296,
+          "spread": 176,
+          "total": 296
+        }
+      }
+    }
+  },
+  "upcoming": {
+    "as_of": "2026-12-08T22:37:27.380171+00:00",
+    "capture_sha256": "f6d1f291ba38656b3d07173cc586826a672928de0a6aaf2c1d344420818510e1",
+    "received_through": "2026-12-08T22:35:09.837362+00:00",
+    "requests": 80,
+    "events": 76,
+    "credits": 306,
+    "divisions": {
+      "ncaam": {
+        "fixtures": 344,
+        "slots": 1032,
+        "counts": {
+          "winner": {
+            "issued": 84,
+            "missing": 260
+          },
+          "spread": {
+            "issued": 47,
+            "missing": 297
+          },
+          "total": {
+            "issued": 61,
+            "missing": 283
+          }
+        }
+      },
+      "ncaaw": {
+        "fixtures": 294,
+        "slots": 882,
+        "counts": {
+          "winner": {
+            "missing": 226,
+            "earlier issue": 3,
+            "earlier reviewed issue": 1,
+            "issued": 64
+          },
+          "spread": {
+            "missing": 290,
+            "earlier issue": 3,
+            "issued": 1
+          },
+          "total": {
+            "missing": 287,
+            "earlier issue": 3,
+            "issued": 4
+          }
+        }
+      }
+    }
+  },
+  "new_final_historical_check": [
+    [
+      {
+        "route": "historical/sports/basketball_wncaab/odds",
+        "sha256": "922f06d4db9ee187ca7d931d4eb3de8d521e442181755cdb63acefef60d4a526",
+        "snap": "2026-12-03T18:55:36Z",
+        "events": 0,
+        "hits": 0
+      }
+    ],
+    [
+      {
+        "route": "historical/sports/basketball_wncaab/odds",
+        "sha256": "d7ef4fa1121be7c9672b385f9fb8556f6635863b9a881051ebaeaaa2f98c5035",
+        "snap": "2026-12-07T18:55:36Z",
+        "events": 0,
+        "hits": 0
+      }
+    ],
+    [
+      {
+        "route": "historical/sports/basketball_wncaab/odds",
+        "sha256": "ca0fb45383601e4a05305c3e34b4c7a1de7c1996ffeac912f7baac21ac9363de",
+        "snap": "2026-12-08T17:55:36Z",
+        "events": 0,
+        "hits": 0
+      }
+    ],
+    [
+      {
+        "route": "historical/sports/basketball_wncaab/odds",
+        "sha256": "3997debdc03606b74c6e4d80549bf7b358abe148600f2218a214d7e1445439a4",
+        "snap": "2026-12-08T18:40:36Z",
+        "events": 0,
+        "hits": 0
+      }
+    ]
+  ]
+}
