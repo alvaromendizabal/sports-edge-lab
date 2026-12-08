@@ -15,12 +15,13 @@
   },
   "preparation_source": {
     "board": "bedaf6859aeff8af777f4893d97fd52206d8c49f",
-    "provider_study": "69723e233042a565069b187f37e1b8c3261f88f1"
+    "provider_study": "69723e233042a565069b187f37e1b8c3261f88f1",
+    "per_fixture_native_alias_binding": "db8a0f3d071c3dab778c3c4bfbe7a20497241c24"
   },
   "files": {
     "README.md": {
-      "bytes": 1666,
-      "sha256": "26bbea5c4ff57b8d65c984baafce9301f426eac6307954a16721d75073568577"
+      "bytes": 1753,
+      "sha256": "4fcc12aaf1f5822f7815db6c84cd5081b7aa4fa5d58a1575d97f143f0da5c153"
     },
     "board-2026-12-07.md": {
       "bytes": 3938,
@@ -58,66 +59,6 @@
       "bytes": 81514,
       "sha256": "0c9d42210f2b466113a4f95081363c3510b799c14cc794f16be055a506a9fec3"
     },
-    "fixtures.csv.gz": {
-      "bytes": 827360,
-      "sha256": "7866439dff4bed4102f7c9736137043f728950c4c1b33a0a7032ed0392512ff9"
-    },
-    "following-week.csv": {
-      "bytes": 165043,
-      "sha256": "3ffd055b93e28c6e95efd4781896819aa7334692b5d4f18d74e9795802fc3efb"
-    },
-    "matched.csv": {
-      "bytes": 13414,
-      "sha256": "0113638cc6cc362a7aeb7af981de5cefcdb95c896150e25a4f2c66ea38ced1c9"
-    },
-    "provider-board-summary.json": {
-      "bytes": 1639,
-      "sha256": "b8940d7056e11cf2ffc7c223f3724e857bca90e2850d3090eff3cebe3f5402ad"
-    },
-    "provider-gaps.csv.gz": {
-      "bytes": 60436,
-      "sha256": "521de23f9cfb985fc838c6aca68e85e627495e09056518924c27c837c8e25e6e"
-    },
-    "provider-receipts.csv.gz": {
-      "bytes": 53086,
-      "sha256": "ad7492fcf5d55bd76cbed9f11e9c59177dd154242699a711eddc4eaeb6294afe"
-    },
-    "provider-scorecard.json": {
-      "bytes": 20939,
-      "sha256": "904f49e1dd4799f2d423b2153495b960437c25a6b7fbc77a545d7ab798bfb7ee"
-    },
-    "provider-scorecard.md": {
-      "bytes": 1374,
-      "sha256": "2bd8980ca09bce1b056c955dc112a4a27c5a66adaf2e4680df4470725b72aa13"
-    },
-    "provider-targets.csv": {
-      "bytes": 246741,
-      "sha256": "aa28011ca2a344ef59dc8279d7a026d7e8e2c783802aa3894f54cf6ee8b52af0"
-    },
-    "provider-validation-rows.csv.gz": {
-      "bytes": 75515,
-      "sha256": "169c0dfe24b1155bbac1fb5f5b96179945b85048c0f7958568c84c3230d17433"
-    },
-    "provider-validation.csv": {
-      "bytes": 3252,
-      "sha256": "984e893ac60a50570e163ef630d47a9a5c23247c466804547408dce78ac26e83"
-    },
-    "target_examples.json": {
-      "bytes": 583,
-      "sha256": "a9f110fd5674fa62c7e996708a5b746b4038e4f69e11bf6f73aebcdc28e33a4d"
-    },
-    "validation.csv": {
-      "bytes": 7312,
-      "sha256": "b619857ceb4bed32731edb5c39bb39b1713aad023745096f1652793ecea35231"
-    },
-    "validation_rows.csv.gz": {
-      "bytes": 189506,
-      "sha256": "65d3a1453b211a98a3439b1cc01b1c2fe1bd086c05f94253104c3a283f8d2945"
-    },
-    "week.csv": {
-      "bytes": 166417,
-      "sha256": "84132c6b37e396001125a28034c2d7590800394d95638de672ea293151ed97f4"
-    },
     "exact-regrade/README.md": {
       "bytes": 884,
       "sha256": "eef36bfd6d052dab538e15b81d87d64a92620f883044bf2ff353386f26f9f348"
@@ -149,75 +90,79 @@
     "exact-regrade/validation_rows.csv.gz": {
       "bytes": 189971,
       "sha256": "19c72440a233f26dea9a3c1df2afc38f6cc28ac81b2174d4fd8e924573c6e50d"
+    },
+    "fixtures.csv.gz": {
+      "bytes": 831633,
+      "sha256": "340f83b12992cf74ab91b5c6d1b72d01b9dfca2ab0db127b784a127897b6bb8b"
+    },
+    "following-week.csv": {
+      "bytes": 165043,
+      "sha256": "3ffd055b93e28c6e95efd4781896819aa7334692b5d4f18d74e9795802fc3efb"
+    },
+    "matched.csv": {
+      "bytes": 13414,
+      "sha256": "0113638cc6cc362a7aeb7af981de5cefcdb95c896150e25a4f2c66ea38ced1c9"
+    },
+    "provider-board-summary.json": {
+      "bytes": 1639,
+      "sha256": "b8940d7056e11cf2ffc7c223f3724e857bca90e2850d3090eff3cebe3f5402ad"
+    },
+    "provider-gaps.csv.gz": {
+      "bytes": 60074,
+      "sha256": "6bf2f1570c4f81f4125d6b475058618f73c48b90947e148866e69155cd65523a"
+    },
+    "provider-identity-receipts.csv": {
+      "bytes": 11231,
+      "sha256": "1c505b121bac8025be7f4b1c9b30be5eaadd274772e9b26a2384be5aefc2b109"
+    },
+    "provider-receipts.csv.gz": {
+      "bytes": 53086,
+      "sha256": "c1ad963881bb4490d81c61d6d6b6591cb9fe9d2ef8db3765e7a7932e3051e53e"
+    },
+    "provider-scorecard.json": {
+      "bytes": 20959,
+      "sha256": "1f7de5132b1e93d62a019c67956eaaedc724892dedd67d00acd6b70720d6a165"
+    },
+    "provider-scorecard.md": {
+      "bytes": 1374,
+      "sha256": "d1c56554dc119618e78f9c3b9a295d7e185b1e9e899b2bcb72bb425ee9b4f1e4"
+    },
+    "provider-targets.csv": {
+      "bytes": 271951,
+      "sha256": "b419741823f0bd8e06778a4f7627b7bd5b529bf07c397cf7481f82d7c2c60b8d"
+    },
+    "provider-validation-rows.csv.gz": {
+      "bytes": 83359,
+      "sha256": "bb2e0c0d6eb41c56b9280e970883301a761aab1362e6b57181eece7e898da4de"
+    },
+    "provider-validation.csv": {
+      "bytes": 3268,
+      "sha256": "be5c058b5c398d506a9f85342f1c9b798faf0792d740970fecbba3189694f9ec"
+    },
+    "target_examples.json": {
+      "bytes": 583,
+      "sha256": "a9f110fd5674fa62c7e996708a5b746b4038e4f69e11bf6f73aebcdc28e33a4d"
+    },
+    "validation.csv": {
+      "bytes": 7312,
+      "sha256": "b619857ceb4bed32731edb5c39bb39b1713aad023745096f1652793ecea35231"
+    },
+    "validation_rows.csv.gz": {
+      "bytes": 189506,
+      "sha256": "65d3a1453b211a98a3439b1cc01b1c2fe1bd086c05f94253104c3a283f8d2945"
+    },
+    "week.csv": {
+      "bytes": 166417,
+      "sha256": "84132c6b37e396001125a28034c2d7590800394d95638de672ea293151ed97f4"
     }
   },
-  "exact_regrade": {
-    "league": "ncaaw",
-    "prior_as_of": "2026-12-08T01:27:46.884568Z",
-    "baseline_complete_fixtures": 1948,
-    "baseline_verified_policy_scorecards": 45,
-    "prior_return_sha256": "8f107e45d0618218779a26992b8b848bf1422b21a15269b09358aaa40bfe0bd4",
-    "owner_pyz_sha256": "cba6c189168d68c55f74ea7d07184524f9857db950d6e4b987ffe6fe3ebd2b41",
-    "refreshed_fixture_input_sha256": "f1a5a09a2e223278fd24536f50c64635ac1c444952ea665bc919da55fb84ae76",
-    "refreshed_score_as_of": "2026-12-08T02:11:07.881298Z",
-    "fixtures": 5786,
+  "refreshed_exact_run": {
+    "rows_verified": 45,
     "finals": 1958,
-    "prior_capture_archive_sha256": [
+    "as_of": "2026-12-08T02:11:07.881298Z",
+    "prior_return_sha256": "8f107e45d0618218779a26992b8b848bf1422b21a15269b09358aaa40bfe0bd4",
+    "prior_capture_sha256": [
       "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d"
-    ],
-    "previously_captured_market_records_reconciled": [
-      {
-        "game_id": "ncaaw:ncaa:contest:6648109",
-        "market": "winner",
-        "ticker": "KXNCAAWBGAME-26DEC07CHSILL"
-      },
-      {
-        "game_id": "ncaaw:ncaa:contest:6645985",
-        "market": "winner",
-        "ticker": "KXNCAAWBGAME-26DEC07CHSOGASO"
-      },
-      {
-        "game_id": "ncaaw:ncaa:contest:6665462",
-        "market": "winner",
-        "ticker": "KXNCAAWBGAME-26DEC07PVLAM"
-      },
-      {
-        "game_id": "ncaaw:ncaa:contest:6648109",
-        "market": "spread",
-        "ticker": "KXNCAAWBSPREAD-26DEC07CHSILL-ILL41",
-        "seal": "f7cb4e6831643bf682b4e60d20fdb493c7eeb96f244c202db4b72054c3a08947"
-      },
-      {
-        "game_id": "ncaaw:ncaa:contest:6645985",
-        "market": "spread",
-        "ticker": "KXNCAAWBSPREAD-26DEC07CHSOGASO-GASO27",
-        "seal": "50f896ac7d69e95468c923d4ca3082865f726cd6f5512449902716e37b7e0ec3"
-      },
-      {
-        "game_id": "ncaaw:ncaa:contest:6665462",
-        "market": "spread",
-        "ticker": "KXNCAAWBSPREAD-26DEC07PVLAM-LAM23",
-        "seal": "98c1acaf5af95be65904b2b5daa959f2c5200ed102474ab9791c7e392b79ffd9"
-      },
-      {
-        "game_id": "ncaaw:ncaa:contest:6648109",
-        "market": "total",
-        "ticker": "KXNCAAWBTOTAL-26DEC07CHSILL-150",
-        "seal": "c30e5b4cca5a3b6d9fceb655cdf39c2de84e9b55e34197396561cb6b267ee8eb"
-      },
-      {
-        "game_id": "ncaaw:ncaa:contest:6645985",
-        "market": "total",
-        "ticker": "KXNCAAWBTOTAL-26DEC07CHSOGASO-130",
-        "seal": "b4f7e0f2e48508903ed2d586bf11428a4a92006cc5f7b590d5867300e7e83b07"
-      },
-      {
-        "game_id": "ncaaw:ncaa:contest:6665462",
-        "market": "total",
-        "ticker": "KXNCAAWBTOTAL-26DEC07PVLAM-121",
-        "seal": "000fd19f35ad4b38fb746f10f254960cfa64724a6284896fd4802ea0344ebf33"
-      }
-    ],
-    "new_quote_requests": 0
+    ]
   }
 }

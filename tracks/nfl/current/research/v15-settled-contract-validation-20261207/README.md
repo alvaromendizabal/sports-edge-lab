@@ -2,6 +2,8 @@
 
 The registered 2026 policy scored **125/191 winners (65.4%)**, **94/192 spreads (49.0%)** and **105/192 totals (54.7%)**. The fixed shorter-payout control scored 129, 99 and 101 on those same contracts. All 192 completed fixtures supplied spread and total grades. The Giants–Washington tie on October 11 accounts for the one ungraded winner.
 
+![Observed accuracy for winner, spread and total against the same-contract Kalshi control in 2025 and 2026. The dashed line marks 70 percent.](registered-accuracy.png)
+
 ## Model and matched Kalshi control
 
 | Season | Market | Model, correct/graded | Control, correct/graded | Native exact, model / control | Certified, model / control | More correct for 70% |
@@ -32,4 +34,6 @@ The 2025 settlement review covered 104 previously unavailable fixture-markets. R
 
 [All 2,286 fixture-markets and original issue clocks](fixture-census.csv) · [All 1,298 missing fixture-markets and reasons](missing-fixture-markets.csv) · [2025 recovered fixture-markets](recovered-2025.csv) · [Upcoming cards](../../upcoming-game-cards/README.md)
 
-The underlying forecast issue and original contract issue columns preserve a recorded pregame time where one exists. A blank clock on a retrospective grade means the archive carries no original issue at that level. The 100 recovered rows refer to the existing at-or-before snapshots. Their new evidence resolves settlement terms. Full archived contract observations and clocks for the previous roster remain available individually for [2024](https://github.com/alvaromendizabal/sports-edge-lab/blob/499363b2eab9d50f142e3ed4ab6c04531ac6e1cc/tracks/nfl/current/research/v15-at-or-before-t15-20261207/coverage-2024.csv), [2025](https://github.com/alvaromendizabal/sports-edge-lab/blob/499363b2eab9d50f142e3ed4ab6c04531ac6e1cc/tracks/nfl/current/research/v15-at-or-before-t15-20261207/coverage-2025.csv) and [2026](https://github.com/alvaromendizabal/sports-edge-lab/blob/499363b2eab9d50f142e3ed4ab6c04531ac6e1cc/tracks/nfl/current/research/v15-at-or-before-t15-20261207/coverage-2026.csv). In the two enlarged 2025 samples the model-only and control-only fields are blank pending the verified row-level disagreement counts.
+The underlying forecast issue and original contract issue columns preserve a recorded pregame time where one exists. A blank clock on a retrospective grade means the archive carries no original issue at that level. The 100 recovered rows refer to the existing at-or-before snapshots. Their new evidence resolves settlement terms. Each selected contract, both graded sides, and the observation, forecast and settlement clocks are listed in the season files. [2024 contracts and clocks](coverage-2024.csv) · [2025 contracts and clocks](coverage-2025.csv) · [2026 contracts and clocks](coverage-2026.csv)
+
+For the enlarged 2025 populations, the model alone was right on 39 spreads and the control alone was right on 42. For totals the counts were 33 and 32. All 27 observed, exact and certified score rows reconcile to the game-level sides and native settlements.

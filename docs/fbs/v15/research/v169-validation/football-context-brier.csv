@@ -1,0 +1,136 @@
+population,market,policy,direct_probabilities,model_brier,fixed_brier_same_rows
+exact native / established winner,spread,calibration,658,0.27501964,0.27540675
+exact native / established winner,spread,all available,652,0.27717828,0.27621521
+exact native / established winner,spread,roster only,652,0.27743092,0.27621521
+exact native / established winner,spread,play only,658,0.27338501,0.27540675
+exact native / established winner,spread,pace only,658,0.2749595,0.27540675
+exact native / established winner,spread,remove pace,652,0.27692062,0.27621521
+exact native / established winner,spread,explosive only,658,0.27368025,0.27540675
+exact native / established winner,spread,remove explosive,652,0.27805523,0.27621521
+exact native / established winner,spread,retention only,652,0.27700736,0.27621521
+exact native / established winner,spread,remove retention,652,0.27704548,0.27621521
+exact native / established winner,spread,quarterbacks only,652,0.27710386,0.27621521
+exact native / established winner,spread,remove quarterbacks,652,0.27665748,0.27621521
+exact native / established winner,spread,incoming only,652,0.27717344,0.27621521
+exact native / established winner,spread,remove incoming,652,0.27725916,0.27621521
+exact native / established winner,spread,2025-selected context,652,0.27665748,0.27621521
+exact native / established winner,total,calibration,606,0.26370845,0.26344934
+exact native / established winner,total,all available,602,0.27276901,0.26305603
+exact native / established winner,total,roster only,602,0.2687066,0.26305603
+exact native / established winner,total,play only,606,0.26479484,0.26344934
+exact native / established winner,total,pace only,606,0.2640881,0.26344934
+exact native / established winner,total,remove pace,602,0.27234705,0.26305603
+exact native / established winner,total,explosive only,606,0.26435284,0.26344934
+exact native / established winner,total,remove explosive,602,0.26891061,0.26305603
+exact native / established winner,total,retention only,602,0.26822377,0.26305603
+exact native / established winner,total,remove retention,602,0.2689033,0.26305603
+exact native / established winner,total,quarterbacks only,602,0.26689043,0.26305603
+exact native / established winner,total,remove quarterbacks,602,0.27148171,0.26305603
+exact native / established winner,total,incoming only,602,0.26601149,0.26305603
+exact native / established winner,total,remove incoming,602,0.27231454,0.26305603
+exact native / established winner,total,2025-selected context,602,0.27234705,0.26305603
+exact native / established winner,winner,calibration,901,0.17051681,0.17006993
+exact native / established winner,winner,all available,894,0.17352424,0.17026055
+exact native / established winner,winner,roster only,894,0.17119429,0.17026055
+exact native / established winner,winner,play only,901,0.17197125,0.17006993
+exact native / established winner,winner,pace only,901,0.17071371,0.17006993
+exact native / established winner,winner,remove pace,894,0.17348165,0.17026055
+exact native / established winner,winner,explosive only,901,0.17193103,0.17006993
+exact native / established winner,winner,remove explosive,894,0.17142214,0.17026055
+exact native / established winner,winner,retention only,894,0.17012789,0.17026055
+exact native / established winner,winner,remove retention,894,0.17183488,0.17026055
+exact native / established winner,winner,quarterbacks only,894,0.16980182,0.17026055
+exact native / established winner,winner,remove quarterbacks,894,0.17351823,0.17026055
+exact native / established winner,winner,incoming only,894,0.17054615,0.17026055
+exact native / established winner,winner,remove incoming,894,0.17201968,0.17026055
+exact native / established winner,winner,2025-selected context,894,0.17054615,0.17026055
+latest available including cached native,spread,calibration,899,0.27376827,0.27404826
+latest available including cached native,spread,all available,892,0.27635362,0.27457519
+latest available including cached native,spread,roster only,892,0.27561971,0.27457519
+latest available including cached native,spread,play only,899,0.27320225,0.27404826
+latest available including cached native,spread,pace only,899,0.27460552,0.27404826
+latest available including cached native,spread,remove pace,892,0.27506403,0.27457519
+latest available including cached native,spread,explosive only,899,0.27256498,0.27404826
+latest available including cached native,spread,remove explosive,892,0.27719818,0.27457519
+latest available including cached native,spread,retention only,892,0.27495353,0.27457519
+latest available including cached native,spread,remove retention,892,0.27615796,0.27457519
+latest available including cached native,spread,quarterbacks only,892,0.27562335,0.27457519
+latest available including cached native,spread,remove quarterbacks,892,0.27577887,0.27457519
+latest available including cached native,spread,incoming only,892,0.27556626,0.27457519
+latest available including cached native,spread,remove incoming,892,0.27624913,0.27457519
+latest available including cached native,spread,2025-selected context,892,0.27577887,0.27457519
+latest available including cached native,total,calibration,900,0.26446431,0.2634693
+latest available including cached native,total,all available,893,0.27094186,0.26335629
+latest available including cached native,total,roster only,893,0.26979437,0.26335629
+latest available including cached native,total,play only,900,0.26449245,0.2634693
+latest available including cached native,total,pace only,900,0.26493181,0.2634693
+latest available including cached native,total,remove pace,893,0.27075933,0.26335629
+latest available including cached native,total,explosive only,900,0.26404793,0.2634693
+latest available including cached native,total,remove explosive,893,0.26969509,0.26335629
+latest available including cached native,total,retention only,893,0.26915712,0.26335629
+latest available including cached native,total,remove retention,893,0.26924643,0.26335629
+latest available including cached native,total,quarterbacks only,893,0.2682605,0.26335629
+latest available including cached native,total,remove quarterbacks,893,0.27034209,0.26335629
+latest available including cached native,total,incoming only,893,0.2683626,0.26335629
+latest available including cached native,total,remove incoming,893,0.27003007,0.26335629
+latest available including cached native,total,2025-selected context,893,0.27075933,0.26335629
+latest available including cached native,winner,calibration,900,0.17067499,0.1702588
+latest available including cached native,winner,all available,893,0.17328573,0.17045112
+latest available including cached native,winner,roster only,893,0.17112746,0.17045112
+latest available including cached native,winner,play only,900,0.17208531,0.1702588
+latest available including cached native,winner,pace only,900,0.17090315,0.1702588
+latest available including cached native,winner,remove pace,893,0.17318249,0.17045112
+latest available including cached native,winner,explosive only,900,0.17200754,0.1702588
+latest available including cached native,winner,remove explosive,893,0.17136058,0.17045112
+latest available including cached native,winner,retention only,893,0.17005093,0.17045112
+latest available including cached native,winner,remove retention,893,0.17198946,0.17045112
+latest available including cached native,winner,quarterbacks only,893,0.16997611,0.17045112
+latest available including cached native,winner,remove quarterbacks,893,0.17319178,0.17045112
+latest available including cached native,winner,incoming only,893,0.17073088,0.17045112
+latest available including cached native,winner,remove incoming,893,0.17195185,0.17045112
+latest available including cached native,winner,2025-selected context,893,0.17073088,0.17045112
+provider observed,spread,calibration,625,0.27050651,0.26747858
+provider observed,spread,all available,623,0.27219406,0.26737567
+provider observed,spread,roster only,623,0.27198515,0.26737567
+provider observed,spread,play only,625,0.26938565,0.26747858
+provider observed,spread,pace only,625,0.27087405,0.26747858
+provider observed,spread,remove pace,623,0.27143866,0.26737567
+provider observed,spread,explosive only,625,0.26941359,0.26747858
+provider observed,spread,remove explosive,623,0.27327112,0.26737567
+provider observed,spread,retention only,623,0.270367,0.26737567
+provider observed,spread,remove retention,623,0.27210751,0.26737567
+provider observed,spread,quarterbacks only,623,0.27259747,0.26737567
+provider observed,spread,remove quarterbacks,623,0.27126587,0.26737567
+provider observed,spread,incoming only,623,0.27131581,0.26737567
+provider observed,spread,remove incoming,623,0.27213985,0.26737567
+provider observed,spread,2025-selected context,623,0.27126587,0.26737567
+provider observed,total,calibration,759,0.26473969,0.2640568
+provider observed,total,all available,757,0.27220119,0.2640178
+provider observed,total,roster only,757,0.26988709,0.2640178
+provider observed,total,play only,759,0.26608992,0.2640568
+provider observed,total,pace only,759,0.26622417,0.2640568
+provider observed,total,remove pace,757,0.27135308,0.2640178
+provider observed,total,explosive only,759,0.26449445,0.2640568
+provider observed,total,remove explosive,757,0.27023036,0.2640178
+provider observed,total,retention only,757,0.26955509,0.2640178
+provider observed,total,remove retention,757,0.27041009,0.2640178
+provider observed,total,quarterbacks only,757,0.26724045,0.2640178
+provider observed,total,remove quarterbacks,757,0.27150021,0.2640178
+provider observed,total,incoming only,757,0.26849454,0.2640178
+provider observed,total,remove incoming,757,0.27115548,0.2640178
+provider observed,total,2025-selected context,757,0.27135308,0.2640178
+provider observed,winner,calibration,759,0.17846354,0.17797322
+provider observed,winner,all available,757,0.18182552,0.17740916
+provider observed,winner,roster only,757,0.17876865,0.17740916
+provider observed,winner,play only,759,0.1803026,0.17797322
+provider observed,winner,pace only,759,0.17872109,0.17797322
+provider observed,winner,remove pace,757,0.1817612,0.17740916
+provider observed,winner,explosive only,759,0.18021928,0.17797322
+provider observed,winner,remove explosive,757,0.17906739,0.17740916
+provider observed,winner,retention only,757,0.17771128,0.17740916
+provider observed,winner,remove retention,757,0.17986637,0.17740916
+provider observed,winner,quarterbacks only,757,0.17726548,0.17740916
+provider observed,winner,remove quarterbacks,757,0.18142565,0.17740916
+provider observed,winner,incoming only,757,0.17811934,0.17740916
+provider observed,winner,remove incoming,757,0.18049987,0.17740916
+provider observed,winner,2025-selected context,757,0.17811934,0.17740916

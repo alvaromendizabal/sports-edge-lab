@@ -1,0 +1,163 @@
+season,population,game_id,market,home,away,cutoff_utc,ticker,probability_available,source_groups,missing_groups
+2025,2025 earlier week development,401756847,spread,Kansas,Fresno State,2025-08-23T22:15:00+00:00,KXNCAAFSPREAD-25AUG23FRESKU-KU13,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756847,total,Kansas,Fresno State,2025-08-23T22:15:00+00:00,KXNCAAFTOTAL-25AUG23FRESKU-49,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756847,winner,Kansas,Fresno State,2025-08-23T22:15:00+00:00,KXNCAAFGAME-25AUG23FRESKU-KU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401757218,total,Western Kentucky,Sam Houston,2025-08-23T22:45:00+00:00,KXNCAAFTOTAL-25AUG23SHSUWKU-61,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401757218,winner,Western Kentucky,Sam Houston,2025-08-23T22:45:00+00:00,KXNCAAFGAME-25AUG23SHSUWKU-WKU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754516,total,Hawai'i,Stanford,2025-08-23T23:15:00+00:00,KXNCAAFTOTAL-25AUG23STANHAW-50,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754516,winner,Hawai'i,Stanford,2025-08-23T23:15:00+00:00,KXNCAAFGAME-25AUG23STANHAW-HAW,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762790,winner,Bowling Green,Lafayette,2025-08-28T21:45:00+00:00,KXNCAAFGAME-25AUG28LAFBGSU-BGSU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401757219,winner,Delaware,Delaware State,2025-08-28T22:45:00+00:00,KXNCAAFGAME-25AUG28DSUDEL-DEL,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752674,winner,Missouri,Central Arkansas,2025-08-28T23:15:00+00:00,KXNCAAFGAME-25AUG28CARKMIZZ-MIZZ,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754517,winner,Duke,Elon,2025-08-28T23:15:00+00:00,KXNCAAFGAME-25AUG28ELONDUKE-DUKE,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756876,winner,Oklahoma State,UT Martin,2025-08-28T23:15:00+00:00,KXNCAAFGAME-25AUG28UTMOKST-OKST,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756852,winner,Houston,Stephen F. Austin,2025-08-28T23:45:00+00:00,KXNCAAFGAME-25AUG28SFAHOU-HOU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762430,winner,UAB,Alabama State,2025-08-29T00:15:00+00:00,KXNCAAFGAME-25AUG28ALSTUAB-UAB,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401760357,winner,San Diego State,Stony Brook,2025-08-29T01:45:00+00:00,KXNCAAFGAME-25AUG28STONSDSU-SDSU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401766898,winner,Florida International,Bethune-Cookman,2025-08-29T22:45:00+00:00,KXNCAAFGAME-25AUG29COOKFIU-FIU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752795,winner,Illinois,Western Illinois,2025-08-29T23:15:00+00:00,KXNCAAFGAME-25AUG29WIUILL-ILL,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756854,winner,Kansas,Wagner,2025-08-29T23:15:00+00:00,KXNCAAFGAME-25AUG29WAGKU-KU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754520,winner,Pittsburgh,Duquesne,2025-08-30T15:45:00+00:00,KXNCAAFGAME-25AUG30DUQPITT-PITT,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762434,winner,Navy,VMI,2025-08-30T15:45:00+00:00,KXNCAAFGAME-25AUG30VMINAVY-NAVY,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762792,winner,Kent State,Merrimack,2025-08-30T15:45:00+00:00,KXNCAAFGAME-25AUG30MRMKKENT-KENT,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754518,winner,Boston College,Fordham,2025-08-30T17:45:00+00:00,KXNCAAFGAME-25AUG30FORBC-BC,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756878,winner,West Virginia,Robert Morris,2025-08-30T17:45:00+00:00,KXNCAAFGAME-25AUG30RMUWVU-WVU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754519,winner,Louisville,Eastern Kentucky,2025-08-30T18:45:00+00:00,KXNCAAFGAME-25AUG30EKYLOU-LOU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756853,spread,Iowa State,South Dakota,2025-08-30T19:15:00+00:00,KXNCAAFSPREAD-25AUG30SDAKISU-ISU16,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756853,winner,Iowa State,South Dakota,2025-08-30T19:15:00+00:00,KXNCAAFGAME-25AUG30SDAKISU-ISU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401760359,winner,Air Force,Bucknell,2025-08-30T19:15:00+00:00,KXNCAAFGAME-25AUG30BUCKAFA-AFA,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762793,winner,Northern Illinois,Holy Cross,2025-08-30T19:15:00+00:00,KXNCAAFGAME-25AUG30HCNIU-NIU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752804,spread,Oregon,Montana State,2025-08-30T19:45:00+00:00,KXNCAAFSPREAD-25AUG30MTSTORE-ORE27,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752804,winner,Oregon,Montana State,2025-08-30T19:45:00+00:00,KXNCAAFGAME-25AUG30MTSTORE-ORE,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401757220,winner,Liberty,Maine,2025-08-30T19:45:00+00:00,KXNCAAFGAME-25AUG30MELIB-LIB,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752666,winner,Arkansas,Alabama A&M,2025-08-30T20:00:00+00:00,KXNCAAFGAME-25AUG30AAMUARK-ARK,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762433,winner,Memphis,Chattanooga,2025-08-30T20:15:00+00:00,KXNCAAFGAME-25AUG30CHATMEM-MEM,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752675,spread,Oklahoma,Illinois State,2025-08-30T21:45:00+00:00,KXNCAAFSPREAD-25AUG30ILSTOKLA-OKLA36,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752675,winner,Oklahoma,Illinois State,2025-08-30T21:45:00+00:00,KXNCAAFGAME-25AUG30ILSTOKLA-OKLA,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752799,winner,Iowa,UAlbany,2025-08-30T21:45:00+00:00,KXNCAAFGAME-25AUG30ALBYIOWA-IOWA,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401761590,winner,James Madison,Weber State,2025-08-30T21:45:00+00:00,KXNCAAFGAME-25AUG30WEBJMU-JMU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752668,winner,Florida,Long Island University,2025-08-30T22:45:00+00:00,KXNCAAFGAME-25AUG30LIUFLA-FLA,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752679,winner,Vanderbilt,Charleston Southern,2025-08-30T22:45:00+00:00,KXNCAAFGAME-25AUG30CHSOVAN-VAN,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756855,winner,Kansas State,North Dakota,2025-08-30T22:45:00+00:00,KXNCAAFGAME-25AUG30UNDKSU-KSU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401757222,winner,Middle Tennessee,Austin Peay,2025-08-30T22:45:00+00:00,KXNCAAFGAME-25AUG30PEAYMTU-MTU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401757226,winner,Western Kentucky,North Alabama,2025-08-30T22:45:00+00:00,KXNCAAFGAME-25AUG30UNAWKU-WKU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401761591,winner,Arkansas State,Southeast Missouri State,2025-08-30T22:45:00+00:00,KXNCAAFGAME-25AUG30SEMOARST-ARST,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401761593,winner,South Alabama,Morgan State,2025-08-30T22:45:00+00:00,KXNCAAFGAME-25AUG30MORGUSA-USA,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756877,winner,Texas Tech,Arkansas-Pine Bluff,2025-08-30T23:15:00+00:00,KXNCAAFGAME-25AUG30ARPBTTU-TTU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401757221,winner,Louisiana Tech,SE Louisiana,2025-08-30T23:15:00+00:00,KXNCAAFGAME-25AUG30SELALT-LT,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762435,winner,North Texas,Lamar,2025-08-30T23:45:00+00:00,KXNCAAFGAME-25AUG30LAMUNT-UNT,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762457,winner,Tulsa,Abilene Christian,2025-08-30T23:45:00+00:00,KXNCAAFGAME-25AUG30ACTLSA-TLSA,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754521,winner,SMU,East Texas A&M,2025-08-31T00:45:00+00:00,KXNCAAFGAME-25AUG30TAMCSMU-SMU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401757223,winner,New Mexico State,Bryant,2025-08-31T00:45:00+00:00,KXNCAAFGAME-25AUG30BRYNMSU-NMSU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752947,winner,Washington State,Idaho,2025-08-31T01:45:00+00:00,KXNCAAFGAME-25AUG30IDHOWSU-WSU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756850,winner,Arizona State,Northern Arizona,2025-08-31T01:45:00+00:00,KXNCAAFGAME-25AUG30NAUASU-ASU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752817,winner,Northwestern,Western Illinois,2025-09-05T23:15:00+00:00,KXNCAAFGAME-25SEP05WIUNW-NW,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401760363,winner,Boise State,Eastern Washington,2025-09-06T00:45:00+00:00,KXNCAAFGAME-25SEP05EWUBSU-BSU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752813,winner,Minnesota,Northwestern State,2025-09-06T15:45:00+00:00,KXNCAAFGAME-25SEP06NWSTMINN-MINN,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754621,winner,Florida State,East Texas A&M,2025-09-06T15:45:00+00:00,KXNCAAFGAME-25SEP06TAMCFSU-FSU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754620,winner,Wake Forest,Western Carolina,2025-09-06T17:45:00+00:00,KXNCAAFGAME-25SEP06WCUWAKE-WAKE,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762462,winner,Temple,Howard,2025-09-06T17:45:00+00:00,KXNCAAFGAME-25SEP06HOWTEM-TEM,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401760366,winner,New Mexico,Idaho State,2025-09-06T18:45:00+00:00,KXNCAAFGAME-25SEP06IDSTUNM-UNM,True,explosive|incoming|pace|retention,quarterbacks
+2025,2025 earlier week development,401752685,winner,Georgia,Austin Peay,2025-09-06T19:15:00+00:00,KXNCAAFGAME-25SEP06PEAYUGA-UGA,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752815,winner,Ohio State,Grambling,2025-09-06T19:15:00+00:00,KXNCAAFGAME-25SEP06GRAMOSU-OSU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754622,winner,Georgia Tech,Gardner-Webb,2025-09-06T19:15:00+00:00,KXNCAAFGAME-25SEP06WEBBGT-GT,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401761596,winner,App State,Lindenwood,2025-09-06T19:15:00+00:00,KXNCAAFGAME-25SEP06LINWAPP-APP,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762816,winner,Massachusetts,Bryant,2025-09-06T19:15:00+00:00,KXNCAAFGAME-25SEP06BRYMASS-MASS,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401760365,winner,Nevada,Sacramento State,2025-09-06T20:45:00+00:00,KXNCAAFGAME-25SEP06SACNEV-NEV,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401761602,winner,Southern Miss,Jackson State,2025-09-06T20:45:00+00:00,KXNCAAFGAME-25SEP06JKSTUSM-USM,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754530,winner,California,Texas Southern,2025-09-06T21:45:00+00:00,KXNCAAFGAME-25SEP06TXSOCAL-CAL,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756887,winner,Utah,Cal Poly,2025-09-06T21:45:00+00:00,KXNCAAFGAME-25SEP06CPUTAH-UTAH,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762459,winner,East Carolina,Campbell,2025-09-06T21:45:00+00:00,KXNCAAFGAME-25SEP06CAMPECU-ECU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752691,winner,South Carolina,South Carolina State,2025-09-06T22:45:00+00:00,KXNCAAFGAME-25SEP06SCSTSCAR-SCAR,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754641,winner,Miami,Bethune-Cookman,2025-09-06T22:45:00+00:00,KXNCAAFGAME-25SEP06COOKMIA-MIA,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756886,winner,UCF,North Carolina A&T,2025-09-06T22:45:00+00:00,KXNCAAFGAME-25SEP06NCATUCF-UCF,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401760364,winner,Colorado State,Northern Colorado,2025-09-06T22:45:00+00:00,KXNCAAFGAME-25SEP06UNCOCSU-CSU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762795,winner,Eastern Michigan,Long Island University,2025-09-06T22:45:00+00:00,KXNCAAFGAME-25SEP06LIUEMU-EMU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752819,winner,Purdue,Southern Illinois,2025-09-06T23:15:00+00:00,KXNCAAFGAME-25SEP06SIUPUR-PUR,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401761597,winner,Coastal Carolina,Charleston Southern,2025-09-06T23:15:00+00:00,KXNCAAFGAME-25SEP06CHSOCCAR-CCAR,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401761600,winner,Louisiana,McNeese,2025-09-06T23:45:00+00:00,KXNCAAFGAME-25SEP06MCNSULL-ULL,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401757231,winner,UTEP,UT Martin,2025-09-07T00:45:00+00:00,KXNCAAFGAME-25SEP06UTMUTEP-UTEP,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756879,winner,Arizona,Weber State,2025-09-07T01:45:00+00:00,KXNCAAFGAME-25SEP06WEBARIZ-ARIZ,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752821,winner,Washington,UC Davis,2025-09-07T02:45:00+00:00,KXNCAAFGAME-25SEP06UCDWASH-WASH,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754532,winner,Syracuse,Colgate,2025-09-12T22:45:00+00:00,KXNCAAFGAME-25SEP12COLGSYR-SYR,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754619,winner,Virginia,William & Mary,2025-09-13T15:45:00+00:00,KXNCAAFGAME-25SEP13WMUVA-UVA,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756891,total,Baylor,Samford,2025-09-13T15:45:00+00:00,KXNCAAFTOTAL-25SEP13SAMBAY-62,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756891,winner,Baylor,Samford,2025-09-13T15:45:00+00:00,KXNCAAFGAME-25SEP13SAMBAY-BAY,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762818,winner,Ball State,New Hampshire,2025-09-13T17:45:00+00:00,KXNCAAFGAME-25SEP13UNHBALL-BALL,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401754639,winner,North Carolina,Richmond,2025-09-13T19:15:00+00:00,KXNCAAFGAME-25SEP13RICHUNC-UNC,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756892,winner,Cincinnati,Northwestern State,2025-09-13T19:15:00+00:00,KXNCAAFGAME-25SEP13NWSTCIN-CIN,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762819,winner,Toledo,Morgan State,2025-09-13T19:15:00+00:00,KXNCAAFGAME-25SEP13MORGTOL-TOL,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752701,winner,Mississippi State,Alcorn State,2025-09-13T21:45:00+00:00,KXNCAAFGAME-25SEP13ALCNMSST-MSST,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401757235,winner,Kennesaw State,Merrimack,2025-09-13T21:45:00+00:00,KXNCAAFGAME-25SEP13MRMKKENN-KENN,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401761606,winner,Marshall,Eastern Kentucky,2025-09-13T21:45:00+00:00,KXNCAAFGAME-25SEP13EKYMRSH-MRSH,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762464,winner,Charlotte,Monmouth,2025-09-13T21:45:00+00:00,KXNCAAFGAME-25SEP13MONMCHAR-CHAR,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401761605,winner,Georgia State,Murray State,2025-09-13T22:45:00+00:00,KXNCAAFGAME-25SEP13MURRGAST-GAST,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401762466,winner,Rice,Prairie View A&M,2025-09-13T22:45:00+00:00,KXNCAAFGAME-25SEP13PVRICE-RICE,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401756894,winner,TCU,Abilene Christian,2025-09-13T23:45:00+00:00,KXNCAAFGAME-25SEP13ACTCU-TCU,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752761,winner,Ole Miss,The Citadel,2025-11-08T17:45:00+00:00,KXNCAAFGAME-25NOV08CITMISS-MISS,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752767,spread,Kentucky,Tennessee Tech,2025-11-15T18:15:00+00:00,KXNCAAFSPREAD-25NOV15TNTCUK-UK23,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752767,winner,Kentucky,Tennessee Tech,2025-11-15T18:15:00+00:00,KXNCAAFGAME-25NOV15TNTCUK-UK,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752774,total,Auburn,Mercer,2025-11-22T18:45:00+00:00,KXNCAAFTOTAL-25NOV22MERAUB-50,True,explosive|pace,retention|quarterbacks|incoming
+2025,2025 earlier week development,401752774,winner,Auburn,Mercer,2025-11-22T18:45:00+00:00,KXNCAAFGAME-25NOV22MERAUB-AUB,True,explosive|pace,retention|quarterbacks|incoming
+2026,provider observed,401856766,winner,TCU,North Carolina,2026-08-29T15:45:00+00:00,KXNCAAFGAME-26AUG29UNCTCU-TCU,True,explosive|pace,retention|quarterbacks|incoming
+2026,provider observed,401856784,winner,Baylor,Prairie View A&M,2026-09-12T23:45:00+00:00,KXNCAAFGAME-26SEP12PVBAY-BAY,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401858201,winner,Stanford,Hawai'i,2026-08-29T22:45:00+00:00,KXNCAAFGAME-26AUG29HAWSTAN-STAN,True,explosive|pace,retention|quarterbacks|incoming
+2026,provider observed,401858502,winner,Iowa,Wisconsin,2026-10-31T15:55:00+00:00,KXNCAAFGAME-26OCT30WISIOWA-IOWA,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401858536,winner,Iowa,Nebraska,2026-11-27T16:45:00+00:00,KXNCAAFGAME-26NOV27NEBIOWA-IOWA,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401864513,winner,Hawai'i,San José State,2026-10-04T03:45:00+00:00,KXNCAAFGAME-26OCT04SJSUHAW-HAW,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401869546,winner,Georgia Southern,Louisiana Tech,2026-12-04T23:51:00+00:00,KXNCAAFGAME-26DEC04LTGASO-GASO,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401874049,winner,New Mexico,North Dakota State,2026-12-05T01:55:00+00:00,KXNCAAFGAME-26DEC04NDSUUNM-UNM,False,explosive|incoming|pace|quarterbacks|retention,
+2026,latest available including cached native,401856766,winner,TCU,North Carolina,2026-08-29T15:45:00+00:00,KXNCAAFGAME-26AUG29UNCTCU-TCU,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401856784,winner,Baylor,Prairie View A&M,2026-09-12T23:45:00+00:00,KXNCAAFGAME-26SEP12PVBAY-BAY,False,explosive|incoming|pace|quarterbacks|retention,
+2026,latest available including cached native,401858201,winner,Stanford,Hawai'i,2026-08-29T22:45:00+00:00,KXNCAAFGAME-26AUG29HAWSTAN-STAN,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401858202,winner,Virginia,NC State,2026-08-29T19:15:00+00:00,KXNCAAFGAME-26AUG29NCSTUVA-UVA,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401864494,winner,USC,San José State,2026-08-29T18:45:00+00:00,KXNCAAFGAME-26AUG29SJSUUSC-USC,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401864570,winner,Florida State,New Mexico State,2026-08-29T22:45:00+00:00,KXNCAAFGAME-26AUG29NMSUFSU-FSU,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401864577,winner,North Dakota State,Jacksonville State,2026-08-29T21:15:00+00:00,KXNCAAFGAME-26AUG29JVSTNDSU-NDSU,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401866408,winner,Eastern Michigan,Sacramento State,2026-08-29T22:15:00+00:00,KXNCAAFGAME-26AUG29SACEMU-EMU,True,explosive|pace,retention|quarterbacks|incoming
+2026,provider observed,401856766,spread,TCU,North Carolina,2026-08-29T15:45:00+00:00,KXNCAAFSPREAD-26AUG29UNCTCU-TCU10,True,explosive|pace,retention|quarterbacks|incoming
+2026,provider observed,401858201,spread,Stanford,Hawai'i,2026-08-29T22:45:00+00:00,KXNCAAFSPREAD-26AUG29HAWSTAN-STAN5,True,explosive|pace,retention|quarterbacks|incoming
+2026,provider observed,401858502,spread,Iowa,Wisconsin,2026-10-31T15:55:00+00:00,KXNCAAFSPREAD-26OCT31WISIOWA-IOWA3,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401858536,spread,Iowa,Nebraska,2026-11-27T16:45:00+00:00,KXNCAAFSPREAD-26NOV27NEBIOWA-IOWA4,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401864513,spread,Hawai'i,San José State,2026-10-04T03:45:00+00:00,KXNCAAFSPREAD-26OCT04SJSUHAW-HAW3,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401869546,spread,Georgia Southern,Louisiana Tech,2026-12-04T23:51:00+00:00,KXNCAAFSPREAD-26DEC04LTGASO-GASO4,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401874049,spread,New Mexico,North Dakota State,2026-12-05T01:55:00+00:00,KXNCAAFSPREAD-26DEC04NDSUUNM-UNM10,False,explosive|incoming|pace|quarterbacks|retention,
+2026,latest available including cached native,401856766,spread,TCU,North Carolina,2026-08-29T15:45:00+00:00,KXNCAAFSPREAD-26AUG29UNCTCU-TCU8,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401858201,spread,Stanford,Hawai'i,2026-08-29T22:45:00+00:00,KXNCAAFSPREAD-26AUG29HAWSTAN-STAN5,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401858202,spread,Virginia,NC State,2026-08-29T19:15:00+00:00,KXNCAAFSPREAD-26AUG29NCSTUVA-UVA4,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401864494,spread,USC,San José State,2026-08-29T18:45:00+00:00,KXNCAAFSPREAD-26AUG29SJSUUSC-USC39,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401864570,spread,Florida State,New Mexico State,2026-08-29T22:45:00+00:00,KXNCAAFSPREAD-26AUG29NMSUFSU-FSU32,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401864577,spread,North Dakota State,Jacksonville State,2026-08-29T21:15:00+00:00,KXNCAAFSPREAD-26AUG29JVSTNDSU-NDSU7,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401866408,spread,Eastern Michigan,Sacramento State,2026-08-29T22:15:00+00:00,KXNCAAFSPREAD-26AUG29SACEMU-EMU9,True,explosive|pace,retention|quarterbacks|incoming
+2026,provider observed,401856766,total,TCU,North Carolina,2026-08-29T15:45:00+00:00,KXNCAAFTOTAL-26AUG29UNCTCU-47,True,explosive|pace,retention|quarterbacks|incoming
+2026,provider observed,401856784,total,Baylor,Prairie View A&M,2026-09-12T23:45:00+00:00,KXNCAAFTOTAL-26SEP12PVBAY-56,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401858201,total,Stanford,Hawai'i,2026-08-29T22:45:00+00:00,KXNCAAFTOTAL-26AUG29HAWSTAN-49,True,explosive|pace,retention|quarterbacks|incoming
+2026,provider observed,401858502,total,Iowa,Wisconsin,2026-10-31T15:55:00+00:00,KXNCAAFTOTAL-26OCT31WISIOWA-35,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401858536,total,Iowa,Nebraska,2026-11-27T16:45:00+00:00,KXNCAAFTOTAL-26NOV27NEBIOWA-41,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401864513,total,Hawai'i,San José State,2026-10-04T03:45:00+00:00,KXNCAAFTOTAL-26OCT04SJSUHAW-53,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401869546,total,Georgia Southern,Louisiana Tech,2026-12-04T23:51:00+00:00,KXNCAAFTOTAL-26DEC04LTGASO-51,False,explosive|incoming|pace|quarterbacks|retention,
+2026,provider observed,401874049,total,New Mexico,North Dakota State,2026-12-05T01:55:00+00:00,KXNCAAFTOTAL-26DEC04NDSUUNM-39,False,explosive|incoming|pace|quarterbacks|retention,
+2026,latest available including cached native,401856766,total,TCU,North Carolina,2026-08-29T15:45:00+00:00,KXNCAAFTOTAL-26AUG29UNCTCU-47,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401858201,total,Stanford,Hawai'i,2026-08-29T22:45:00+00:00,KXNCAAFTOTAL-26AUG29HAWSTAN-49,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401858202,total,Virginia,NC State,2026-08-29T19:15:00+00:00,KXNCAAFTOTAL-26AUG29NCSTUVA-52,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401864494,total,USC,San José State,2026-08-29T18:45:00+00:00,KXNCAAFTOTAL-26AUG29SJSUUSC-62,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401864570,total,Florida State,New Mexico State,2026-08-29T22:45:00+00:00,KXNCAAFTOTAL-26AUG29NMSUFSU-55,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401864577,total,North Dakota State,Jacksonville State,2026-08-29T21:15:00+00:00,KXNCAAFTOTAL-26AUG29JVSTNDSU-47,True,explosive|pace,retention|quarterbacks|incoming
+2026,latest available including cached native,401866408,total,Eastern Michigan,Sacramento State,2026-08-29T22:15:00+00:00,KXNCAAFTOTAL-26AUG29SACEMU-53,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401856766,spread,TCU,North Carolina,2026-08-29T15:45:00+00:00,KXNCAAFSPREAD-26AUG29UNCTCU-TCU8,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401856766,total,TCU,North Carolina,2026-08-29T15:45:00+00:00,KXNCAAFTOTAL-26AUG29UNCTCU-47,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401856766,winner,TCU,North Carolina,2026-08-29T15:45:00+00:00,KXNCAAFGAME-26AUG29UNCTCU-TCU,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401864494,spread,USC,San José State,2026-08-29T18:45:00+00:00,KXNCAAFSPREAD-26AUG29SJSUUSC-USC39,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401864494,total,USC,San José State,2026-08-29T18:45:00+00:00,KXNCAAFTOTAL-26AUG29SJSUUSC-62,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401864494,winner,USC,San José State,2026-08-29T18:45:00+00:00,KXNCAAFGAME-26AUG29SJSUUSC-USC,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401858202,spread,Virginia,NC State,2026-08-29T19:15:00+00:00,KXNCAAFSPREAD-26AUG29NCSTUVA-UVA4,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401858202,winner,Virginia,NC State,2026-08-29T19:15:00+00:00,KXNCAAFGAME-26AUG29NCSTUVA-UVA,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401864577,total,North Dakota State,Jacksonville State,2026-08-29T21:15:00+00:00,KXNCAAFTOTAL-26AUG29JVSTNDSU-47,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401864577,winner,North Dakota State,Jacksonville State,2026-08-29T21:15:00+00:00,KXNCAAFGAME-26AUG29JVSTNDSU-NDSU,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401866408,spread,Eastern Michigan,Sacramento State,2026-08-29T22:15:00+00:00,KXNCAAFSPREAD-26AUG29SACEMU-EMU9,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401866408,winner,Eastern Michigan,Sacramento State,2026-08-29T22:15:00+00:00,KXNCAAFGAME-26AUG29SACEMU-EMU,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401858201,spread,Stanford,Hawai'i,2026-08-29T22:45:00+00:00,KXNCAAFSPREAD-26AUG29HAWSTAN-STAN5,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401858201,total,Stanford,Hawai'i,2026-08-29T22:45:00+00:00,KXNCAAFTOTAL-26AUG29HAWSTAN-49,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401858201,winner,Stanford,Hawai'i,2026-08-29T22:45:00+00:00,KXNCAAFGAME-26AUG29HAWSTAN-STAN,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401864570,spread,Florida State,New Mexico State,2026-08-29T22:45:00+00:00,KXNCAAFSPREAD-26AUG29NMSUFSU-FSU32,True,explosive|pace,retention|quarterbacks|incoming
+2026,exact native / established winner,401864570,winner,Florida State,New Mexico State,2026-08-29T22:45:00+00:00,KXNCAAFGAME-26AUG29NMSUFSU-FSU,True,explosive|pace,retention|quarterbacks|incoming
