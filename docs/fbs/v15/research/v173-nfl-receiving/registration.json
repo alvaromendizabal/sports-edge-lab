@@ -1,0 +1,100 @@
+{
+  "id": "FBS_V15_NFL_TEAM_ERROR_AND_CONFIDENCE_R1",
+  "status": "registered_before_receiving_grades",
+  "season": 2026,
+  "checkpoint": "745abef5faaed1351ce84a027739b49c1e7d7862f987fa5cbc4d954ee0e6f82e",
+  "source": {
+    "team": [
+      "NFL_V15_TEAM_MARKET_RESIDUAL_R1",
+      "2f46e8becfc8fe6de8b96c01831bdb07b01296c5"
+    ],
+    "error": [
+      "NFL_V15_PAIRED_SCORE_ERROR_PRIOR_R1",
+      "444609026ea73a37c7c19ae8fd1d86f5a04e4a29"
+    ],
+    "confidence": [
+      "NFL_V15_FORECAST_DISAGREEMENT_CONFIDENCE_R1",
+      "3200203490fa6f5100ab5b1e00133c54a3a64f3f"
+    ]
+  },
+  "scope": "Recover the three NFL mechanisms using signed FBS sides and existing forecast archives. Reprice existing FBS forecast evidence first. Reuse football forecasts without refitting score models. Register and grade receiving adaptations separately for each market and evidence panel.",
+  "team": {
+    "method": "Team-specific actual binary outcome minus normalized market probability on earlier, settled, qualifying native games. Opposite signs for opposing teams in winner and spread, same sign in totals. Center team correction by the two teams' mean directional effects. Add correction to quoted probability. Resolve equality with the market call.",
+    "half_life_days": [
+      "unlimited",
+      28,
+      84
+    ],
+    "prior_mass": [
+      2,
+      8,
+      24
+    ],
+    "multiplier": [
+      0.5,
+      1,
+      2
+    ],
+    "reference": [
+      84,
+      8,
+      1
+    ]
+  },
+  "error": {
+    "method": "Recover market-implied score centers from paired spread and total. Fit shrunk team scoring and conceding residuals from prior eligible completed games; translate market-logit correction into the held spread and total. Follow the 2025 NFL study's fixed pre-2026 train cutoff during 2026; earlier-week analogue during 2025. Retain control if either team lacks training data.",
+    "scales": [
+      8,
+      7
+    ],
+    "prior_mass": [
+      2,
+      8,
+      24
+    ],
+    "clip": [
+      null,
+      14
+    ],
+    "mean_center": [
+      false,
+      true
+    ],
+    "multiplier": [
+      0.5,
+      1,
+      2
+    ],
+    "reference": [
+      8,
+      14,
+      false,
+      1
+    ]
+  },
+  "confidence": {
+    "method": "Route previously issued signed football archive votes only where market confidence is no greater than the registered ceiling, otherwise return control or an available archived alternate curve or prior-season calibrated consensus. Missing archive votes also take that registered fallback.",
+    "ceilings": [
+      0.505,
+      0.515,
+      0.525,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.8,
+      1
+    ],
+    "fallback": [
+      "kalshi",
+      "curve",
+      "frozen_stack"
+    ],
+    "families": "All signed non-control archive votes except the duplicate reverse NFL transfer already excluded in V172."
+  },
+  "evaluation": {
+    "panels": "2025 prior calibration and all populated 2026 eligible native exact, native observed, provider observed and latest-available signed winner, spread and total panels, reported separately. Never pool overlapping panels for accuracy.",
+    "selection": "Preseason policy uses the same market's 2025 prior-panel paired hits on games settled before the first 2026 cutoff; certified uses native certified, otherwise use observed native if available. Break ties by registered order. Also evaluate prior held-week cumulative selection after 32 earlier-settled games using that 2026 panel; use preseason policy until eligible. Label each full-2026 maximum selection exposed.",
+    "proof": "Compare identical contract digests, games and settlements; publish correct/graded, Kalshi correct/graded, model-only, Kalshi-only, direct and fallback counts. Preserve individual audit privately. No project promotion without independent untouched promotion evidence."
+  }
+}
