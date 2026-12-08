@@ -1,5 +1,12 @@
 # NFL game cards · December 8–15, 2026
 
+## Full 2026 season and Kalshi listings
+
+[Browse every official game and market](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/season.html) · [321 named fixtures](season-fixture-census.csv) · [963 game-market rows](season-market-census.csv) · [13 postseason slots](postseason-slots.csv) · [79 future score projections](all-upcoming-score-projections.csv)
+
+The 272-game regular season has 193 finals and 79 upcoming games. Kalshi has listed 224 regular-season games and all 49 preseason games. Of the 31 currently active regular-season winner listings, 15 are in Week 14 and 16 in Week 15. An unfiltered paid NFL inventory returned 15 games, with 14 Kalshi menus. The additional Week 15 subscription event and batched odds queries returned no games at 9:16 a.m. PT. All 16 have genuine score-only projections.
+
+
 No NFL game on Tuesday, December 8. Minnesota Vikings visit the New England Patriots on Thursday, Dec 10 at 5:15 PM PT.
 
 The paid Kalshi sweep finished Dec 8, 9:11:04 AM PT. It returned 15 event responses and 28 usable game-market pairs. 28 saved-model picks were issued against the current menu. 17 retain an earlier paired quote and its original issue time. A separate team YES price is shown where the latest winner menu has no matching NO.

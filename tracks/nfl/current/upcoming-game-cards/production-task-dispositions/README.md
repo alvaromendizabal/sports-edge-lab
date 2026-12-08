@@ -1,3 +1,5 @@
-# Most recent completed NFL owner run
+# Latest owner-run progress
 
-The 10:21 p.m. Pacific owner run completed 7/7 stages, 41/41 substages and 29,086/29,086 scientific jobs. It verified 6,733/6,733 files with zero execution failures. Of 30,362 total jobs, 29,687 finished. All 675 remaining jobs have a recorded source disposition. An independent source supplied an observed grade for 235 of those same game-markets. [All 41 stage and substage clocks](index.html) · [Every source disposition](tasks.csv).
+The December 8 owner run completed all 29,394 registered science tasks, including 27,351 newly executed and 2,043 reused. It recorded 488 new estimator fits. Of all 30,670 tasks, 29,995 finished, 49 had insufficient source evidence and 626 earlier archive requests were deferred. Execution failures were zero. The verified return contains 6,769 files.
+
+[All source task dispositions](tasks.csv) · [Stage counters and run hash](summary.json) · [Interactive stage and substage log](index.html)
