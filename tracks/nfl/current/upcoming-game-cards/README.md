@@ -2,7 +2,7 @@
 
 [Open the interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../research/v15-nearest-pregame-20261207/README.md)
 
-Authenticated Odds API snapshots on December 7 at 4:24:19–20 p.m. Pacific included 355 paired spread and 266 paired total tickers across 14 games. The final picks were issued at 4:27:40 p.m. Los Angeles Chargers–Las Vegas had no Kalshi bookmaker, and Pittsburgh–Jacksonville offered only a winner. The two missing Pittsburgh lines remain open.
+Authenticated Odds API snapshots on December 7 at 4:24:19–20 p.m. Pacific included 360 paired spread and 266 paired total tickers across 14 games. The final picks were issued at 4:27:40 p.m. Los Angeles Chargers–Las Vegas had no Kalshi bookmaker, and Pittsburgh–Jacksonville offered only a winner. The two missing Pittsburgh lines remain open.
 
 Each winner card retains the earlier same-contract pair, with its original quote and issue times. Fifteen winners also have a more recent team YES payout. Those two live team quotes belong to separate native tickers. The independent frozen cohort has zero settled games.
 
@@ -177,3 +177,5 @@ Each winner card retains the earlier same-contract pair, with its original quote
 [Prior 1:41 p.m. Pacific edition](https://github.com/alvaromendizabal/sports-edge-lab/blob/3370dc044c77ccf66f6e2beeeaaf11c50860c75f/tracks/nfl/current/research/v15-20261207-1341/latest-pregame.md) · [The Odds API event markets](https://the-odds-api.com/sports/nfl-odds.html)
 
 The 4:24 p.m. refresh changed zero named selections from the [4:03 p.m. edition](../research/v15-odds-20261207-1603/README.md). Eight historical lookbacks across the two incomplete fixtures found no additional missing sides at 1, 6, 24 or 48 hours. [Capture and coverage receipt](receipt.json)
+
+A complete eligibility check counted five alternate spread outcomes at exactly 1.00× gross. Including those five raised the paired spread count to 360. All selected lines, prices and picks reproduced unchanged.

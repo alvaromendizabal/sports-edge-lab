@@ -15,7 +15,7 @@
   "provider_winner_distinct_yes_quotes": 15,
   "last_paired_issues_retained": 18,
   "pending_lines": 2,
-  "provider_spread_pairs": 355,
+  "provider_spread_pairs": 360,
   "provider_total_pairs": 266,
   "scope": "latest pregame; excluded from historical accuracy",
   "raw_return_sha256": "48a52bd0fdcd2cd3667b1881a3d522e40df8af93421e11456ea5746cbe527fd0",
@@ -25,8 +25,9 @@
   "provider_last_update_to": "2026-12-08T00:24:20Z",
   "requests_from_utc": "2026-12-08T00:24:31.028672+00:00",
   "requests_to_utc": "2026-12-08T00:24:31.798595+00:00",
-  "replayed_rows_sha256": "42721d0d84ef4a7cbd437c328c482d76a4ba65f4070ddd1e931ce01a824ee76b",
+  "replayed_rows_sha256": "2efeeb3addfdcbf91f844464e8d3f06fd4bbf6218d5ecac26ccab334d8e2ad1d",
   "previous_issue_utc": "2026-12-08T00:03:12.317224+00:00",
   "changed_saved_picks_since_previous": 0,
-  "source_note": "Rounded decimal offers from provider. Unbound rival sides keep market-wide ranks open."
+  "source_note": "Rounded decimal offers from provider. Unbound rival sides keep market-wide ranks open.",
+  "floor_check": "Five valid alternate spread sides with displayed decimal gross payout 1.00 included. All selected rows reproduced on their original issue clocks."
 }
