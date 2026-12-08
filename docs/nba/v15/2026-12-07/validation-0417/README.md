@@ -1,5 +1,7 @@
 # NBA validation through December 7, 2026
 
+[Launch the qualified NBA owner in SageMaker](../qualified-d991129eabe0.md) · 4/4 qualification runs passed
+
 The NBA confirmed **340 completed games** at 04:26 UTC on December 8. Each of the 340 fixtures has a winner, spread and total record. The exact-cutoff comparisons have two-sided prices and settled outcomes for **338 games** in all three markets. The subscription archive supplies earlier spread and total snapshots for **340/340 games**.
 
 [December 7–14 picks and issue times](../pregame-history/0426z-odds-api/README.md) · [All 340 completed fixtures and missing inputs](completed-fixtures.csv) · [1,700 exact target and settlement rows](exact-target-outcomes.csv.gz)

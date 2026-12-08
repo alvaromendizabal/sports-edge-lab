@@ -1,5 +1,7 @@
 # NBA validation and picks · December 7, 2026
 
+[Launch the qualified NBA owner in SageMaker](qualified-d991129eabe0.md) · 4/4 qualification runs passed
+
 **340 completed games · December 7–14 Pacific**
 
 [Current validation and matched scorecard](validation-0417/README.md) · [Every completed fixture and missing quote](validation-0417/completed-fixtures.csv) · [Eight-day game-by-game picks](pregame-history/0426z-odds-api/README.md)
