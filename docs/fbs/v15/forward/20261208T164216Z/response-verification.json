@@ -1,0 +1,19 @@
+{
+  "provider": "The Odds API",
+  "bookmaker_for_new_quotes": "kalshi",
+  "season": 2026,
+  "completed_games": 901,
+  "historical_request_records": 1492,
+  "historical_distinct_responses_expected": 1449,
+  "historical_distinct_responses_verified": 1449,
+  "current_event_responses_expected": 49,
+  "current_event_responses_verified": 49,
+  "all_distinct_bodies_sha256_verified": 1498,
+  "additional_historical_responses_recovered_from_original_keys": 693,
+  "new_provider_requests_for_historical_reassembly": 0,
+  "complete_private_archive_bytes": 7938401,
+  "complete_private_archive_sha256": "42ef0c0577b712aed1effbb2d76df1c0bc64a3967f15a4b4e03cdbf338dde7a6",
+  "normalized_historical_kalshi_outcome_rows": 70774,
+  "native_contract_listings": 45237,
+  "interpretation": "Recovery proves original response identity. Exact T−15 and exhaustive-menu proof require the published contract-specific evidence."
+}

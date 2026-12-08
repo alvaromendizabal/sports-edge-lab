@@ -12,3 +12,5 @@ The first 41 IDs match official games with both teams named. The other eight rep
 | Wake Forest | Boise State Broncos or Texas Longhorns |
 
 The [event catalog](event-catalog.csv) gives the official fixture assignment, market availability and check time for each listing. The 41 named games have 38 current two-sided winners, five spreads and one total. Three other winner issues retain their earlier quote and issue times.
+
+The private download was read back by SHA-256 for all 1,449 distinct historical responses referenced by the completed-game edition and all 49 current event responses. Reopening the cache recovered the last 693 historical objects with zero new provider requests. The complete response archive preserves the original snapshot clocks. Unquoted outcomes and unproven exact-cutoff states retain their published coverage status. [Response archive verification](response-verification.json)
