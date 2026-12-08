@@ -1,6 +1,8 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
+[Launch the qualified V177 executable](../../docs/fbs/v15/owner-runs/v177-qualified/README.md) · [2026 model leaders and signed game grades](../../docs/fbs/v15/research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Current pregame picks](../../docs/fbs/v15/forward/week.md)
+
 [Latest verified owner export](../../docs/fbs/v15/owner-runs/README.md) · [Rolling pregame board](../../docs/fbs/v15/forward/week.md)
 
 As of December 08, 09:33 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.

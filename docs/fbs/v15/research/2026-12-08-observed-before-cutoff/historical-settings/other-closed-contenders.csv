@@ -1,0 +1,17 @@
+source,market,registered_model,unchanged_eligible,original_panel_rows,unchanged_correct,potential_new_or_changed,ceiling,possible_tie,possible_unshared_max,full_old_population,final_correct,graded,underlying_component,disposition
+V175 previous-settled archive choices,spread,exposed,899,899,488,2,490,True,True,True,488,901,conf_0525_kalshi__joint_margin_a57b871ec2a9,selection-exposed benchmark alias of already ranked FBS component
+V175 previous-settled archive choices,total,exposed,894,900,476,7,483,True,True,True,480,901,team_h84_s8_m2,selection-exposed benchmark alias of already ranked FBS component
+V175 previous-settled archive choices,winner,exposed,865,874,672,25,697,True,True,True,695,890,conf_0525_kalshi__trees2020_local160,selection-exposed benchmark alias of already ranked FBS component
+V175 small-committee received on alternate panels,winner,three distinct settings per family,865,874,670,25,695,True,False,True,693,890,,registered vote recomputation
+V176 preceding-season portfolios,spread,"three FBS families / full held season maximum, selection-exposed",899,899,488,2,490,True,True,True,488,901,conf_0525_kalshi__joint_margin_a57b871ec2a9,selection-exposed benchmark alias of already ranked FBS component
+V176 preceding-season portfolios,total,"three FBS families / full held season maximum, selection-exposed",894,900,476,7,483,True,True,True,480,901,team_h84_s8_m2,selection-exposed benchmark alias of already ranked FBS component
+V176 preceding-season portfolios,winner,"three FBS families / full held season maximum, selection-exposed",865,874,672,25,697,True,True,True,695,890,conf_0525_kalshi__trees2020_local160,selection-exposed benchmark alias of already ranked FBS component
+v172-frozen,winner,fixed_curve_market_half,865,874,670,25,695,True,False,True,693,890,,registered vote recomputation
+v172-frozen,winner,frozen_archive,865,874,670,25,695,True,False,True,693,890,,registered vote recomputation
+v172-frozen,winner,frozen_minus_score,865,874,670,25,695,True,False,True,693,890,,registered vote recomputation
+v172-frozen,winner,frozen_only_family_earlier_settled,865,874,670,25,695,True,False,True,693,890,,registered vote recomputation
+v172-frozen,winner,frozen_only_family_extra_trees_since_2020,865,874,670,25,695,True,False,True,693,890,,registered vote recomputation
+v172-frozen,winner,frozen_only_family_joint,865,874,670,25,695,True,False,True,693,890,,registered vote recomputation
+v172-frozen,winner,frozen_only_family_v160_pool,865,874,670,25,695,True,False,True,693,890,,registered vote recomputation
+v172-frozen,winner,frozen_retained_pairwise,865,874,670,25,695,True,False,True,693,890,,registered vote recomputation
+v172-frozen,winner,frozen_retained_prior,865,874,670,25,695,True,False,True,693,890,,registered vote recomputation

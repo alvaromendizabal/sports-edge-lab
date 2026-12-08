@@ -1,0 +1,24 @@
+{
+  "additional_potential_contenders": 16,
+  "aliased_comparators": 6,
+  "all_historical_receiving_sources": 15,
+  "competing_settings_regraded": 10,
+  "completed": 901,
+  "core_historical_full_cards": 945,
+  "core_historical_sources": 8,
+  "core_unchanged_decisions": 837270,
+  "entire_V173_original_settings": 4792,
+  "full_cards": 1095,
+  "newly_exact_settings": 94,
+  "prospective_newly_issued_graded": 0,
+  "proven_best": null,
+  "remaining_known_tie_candidates": 0,
+  "source_code_sha256": {
+    "closed_others.py": "d2b130600ab0ba43910edd8675dcbfe6a61b58144628a118a77fc9ef21f9d7c2",
+    "final_choices.py": "c99c6b5cc32784a1ba25d917ec79604b953e0041c14b1c0e5adbf47480cc4090",
+    "other_bounds.py": "87523b712f04ba1924272b6dfa26b95697a299731c32d0ef8e1dad7bd5841069",
+    "verify_legacy_tape.py": "aa86a46932e091fdcc6f2ca1812134ea39a37be9b40c314206538733f30fb73b"
+  },
+  "source_market_groups": 44,
+  "unchanged_decisions": 969981
+}

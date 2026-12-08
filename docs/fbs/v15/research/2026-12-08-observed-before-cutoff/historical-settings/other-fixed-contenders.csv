@@ -1,0 +1,17 @@
+source,market,registered_model,unchanged_eligible,original_panel_rows,unchanged_correct,potential_new_or_changed,ceiling,possible_tie,possible_unshared_max,full_old_population
+V175 previous-settled archive choices,spread,exposed,899,899,488,2,490,True,True,True
+V175 previous-settled archive choices,total,exposed,894,900,476,7,483,True,True,True
+V175 previous-settled archive choices,winner,exposed,865,874,672,25,697,True,True,True
+V175 small-committee received on alternate panels,winner,three distinct settings per family,865,874,670,25,695,True,False,True
+V176 preceding-season portfolios,spread,"three FBS families / full held season maximum, selection-exposed",899,899,488,2,490,True,True,True
+V176 preceding-season portfolios,total,"three FBS families / full held season maximum, selection-exposed",894,900,476,7,483,True,True,True
+V176 preceding-season portfolios,winner,"three FBS families / full held season maximum, selection-exposed",865,874,672,25,697,True,True,True
+v172-frozen,winner,fixed_curve_market_half,865,874,670,25,695,True,False,True
+v172-frozen,winner,frozen_archive,865,874,670,25,695,True,False,True
+v172-frozen,winner,frozen_minus_score,865,874,670,25,695,True,False,True
+v172-frozen,winner,frozen_only_family_earlier_settled,865,874,670,25,695,True,False,True
+v172-frozen,winner,frozen_only_family_extra_trees_since_2020,865,874,670,25,695,True,False,True
+v172-frozen,winner,frozen_only_family_joint,865,874,670,25,695,True,False,True
+v172-frozen,winner,frozen_only_family_v160_pool,865,874,670,25,695,True,False,True
+v172-frozen,winner,frozen_retained_pairwise,865,874,670,25,695,True,False,True
+v172-frozen,winner,frozen_retained_prior,865,874,670,25,695,True,False,True
