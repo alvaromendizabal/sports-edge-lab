@@ -3,7 +3,8 @@ from pathlib import Path
 import csv, gzip, hashlib, io, json
 from datetime import datetime,timedelta
 from collections import defaultdict, Counter
-ROOT=Path(__file__).parent/'out'
+BASE=Path(__file__).resolve().parent
+ROOT=BASE if (BASE/'weather-decisions.csv.gz').exists() else BASE/'out'
 def sha(b):return hashlib.sha256(b).hexdigest()
 def read(n):return (ROOT/n).read_bytes()
 def main():
@@ -40,7 +41,10 @@ def main():
         assert len(rosters[item['freeze_utc']])==item['training_games']
         if item['coefficients']:assert item['training_games']>=50 and dt(item['published_utc'])<dt(item['freeze_utc'])
     assert proof['local_law_replay']['fixed_disagreements']==0
-    source=json.loads((ROOT.parent/'taf-sources.json').read_bytes())
+    registration=j('weather-registration.json')
+    assert registration['id']==proof['registration']
+    source_path=(ROOT/'taf-sources.json') if (ROOT/'taf-sources.json').exists() else ROOT.parent/'taf-sources.json'
+    source=json.loads(source_path.read_bytes())
     assert all('error' not in r and 'sha256' in r for r in source)
     return dict(status='verified',registered_candidates=6,fixtures_checked=len(fixtures),bulletins_checked=len(bulletins),station_season_requests=len(source),archived_bulletins=sum(r['bulletins'] for r in source),decision_rows=len(rr),scorecards=len(cards),signed_scores_sha256=sha(read('weather-decisions.csv.gz')),base_refits=0,prospective_grades=0)
 if __name__=='__main__':
