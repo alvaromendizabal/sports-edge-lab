@@ -1,7 +1,7 @@
 # NBA owner returns
 
-Latest verified production return as of 2026-12-08T05:32:54.289463Z. The board preserves the prices and issue times from that execution.
+Latest verified production return as of 2026-12-08T06:24:51.067032Z. The board preserves the prices and issue times from that execution.
 
-[Scorecard and every fixture](20261208T053040.656110Z-c713c1/README.md) · [Production picks](20261208T053040.656110Z-c713c1/shareable/upcoming.csv) · [NBA research editions](../) · [Verified file hashes](20261208T053040.656110Z-c713c1/receipt.json)
+[Scorecard and every fixture](20261208T062252.803721Z-ad20bc/README.md) · [Production picks](20261208T062252.803721Z-ad20bc/shareable/upcoming.csv) · [NBA research editions](../) · [Verified file hashes](20261208T062252.803721Z-ad20bc/receipt.json)
 
 [Latest pregame picks and quote times](current-board.md)
