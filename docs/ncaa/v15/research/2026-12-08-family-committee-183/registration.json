@@ -1,0 +1,17 @@
+{
+  "id": "NCAA_V15_HELD_FAMILY_VOTE_AND_PRIOR_PORTFOLIO_R1",
+  "intake_cutoff": 183,
+  "source_register_commit": "245ccec517f94c8a73740295e5120a85e2c8ba8c",
+  "donor_182_registration_commit": "28c5cbf65a60328aecfb3f557d6306784a9d926a",
+  "scope": "Each NCAA division, market and source is independent. Retrospective 2026–27 components were previously exposed. No new fit or prospective side. Keep all completed fixtures and named source exclusions in the linked primary register.",
+  "committee": "Use the full observed native cohort for each market, verified native winners, and a separately elected provider cohort. Apply each native line choice unchanged to price-certified rows matching exact game, ticker, cutoff and settlement-side labels. Return explicit misses. Preserve the already registered NBA168 weekly pick as the incumbent. On source rows with quote before the week's lock use market. Lock Monday 00:00 America/Los_Angeles as in registered NCAA weekly studies. Admit prior weeks only when their named settlement is strictly before that lock. Until 32 earlier settled matched rows use the incumbent.",
+  "fixed_families": "One representative per identified saved voting family: team/market residual; archived probability or confidence gated component with its registered market/curve/stack16 fallback; paired score-error where available on lines; previous weekly incumbent (NBA168). Retain signed bit-vectors. Canonical ASCII labels family and numeric source positions with zero padding. Deduplicate identical prior-history predictions within each family, keeping lexicographically first. Rank candidate representatives on all earlier matched correct, then label. Missing NFL-specific gamebook drive/probability/agreement histories cannot yield an identical nine-seat NFL replay.",
+  "policies": [
+    "majority of the highest-ranked representative per available family",
+    "one equal family vote via majority of three best distinct earlier prediction histories, or all available if fewer than three",
+    "three best families by highest earlier correct count, then family label, one best representative each",
+    "override earlier weekly incumbent only when at least two thirds of family representatives disagree with it"
+  ],
+  "ties": "Majority ties use the same-contract fixed shorter-payout side, including within-family ballots. Cap top-three-family count by available families. For each variant report all correct/graded versus Kalshi and incumbent, discordant pairs, Wilson interval, 70% gap and weekly lock inputs. Cross-check swapped held outcomes leave selections unchanged.",
+  "prior_183": "Compare the NBA previous-season fixed portfolio with existing NCAA historical source coverage. Elect on complete preceding-season fixed-setting grades if a complete historical matrix with settings identified on both seasons is available. With incomplete matrices, use separately labeled eligible historical ballot subsets, applied unchanged on common target so no 2026 outcomes select them. Report unavailable archive matrices explicitly and preserve prior curve-only elections. If several historical phases have row-complete setting grades, report full-season, regular, tournament and equal-phase choices, breaking ties by stable family then numeric setting. Separate all cohorts and all previous scorecards."
+}
