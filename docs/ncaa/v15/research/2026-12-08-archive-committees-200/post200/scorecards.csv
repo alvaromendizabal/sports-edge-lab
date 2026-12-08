@@ -1,0 +1,109 @@
+league,market,lane,policy,population,correct,kalshi_correct,graded,model_only,kalshi_only,source_bound
+ncaam,winner,earlier_feature_120m,fixed prior champion,all,1034,1051,1450,55,72,1450
+ncaam,winner,earlier_feature_120m,fixed prior champion,exact,576,586,818,34,44,818
+ncaam,winner,earlier_feature_120m,fixed prior champion,certified,576,586,818,34,44,818
+ncaam,winner,earlier_feature_120m,fixed equal vote,all,1037,1051,1450,48,62,1450
+ncaam,winner,earlier_feature_120m,fixed equal vote,exact,579,586,818,29,36,818
+ncaam,winner,earlier_feature_120m,fixed equal vote,certified,579,586,818,29,36,818
+ncaam,winner,earlier_feature_120m,Monday election,all,1051,1051,1450,12,12,1450
+ncaam,winner,earlier_feature_120m,Monday election,exact,587,586,818,6,5,818
+ncaam,winner,earlier_feature_120m,Monday election,certified,587,586,818,6,5,818
+ncaam,winner,recorded_forecast_120m,fixed prior champion,all,1037,1051,1450,56,70,1450
+ncaam,winner,recorded_forecast_120m,fixed prior champion,exact,578,586,818,33,41,818
+ncaam,winner,recorded_forecast_120m,fixed prior champion,certified,578,586,818,33,41,818
+ncaam,winner,recorded_forecast_120m,fixed equal vote,all,1036,1051,1450,52,67,1450
+ncaam,winner,recorded_forecast_120m,fixed equal vote,exact,577,586,818,30,39,818
+ncaam,winner,recorded_forecast_120m,fixed equal vote,certified,577,586,818,30,39,818
+ncaam,winner,recorded_forecast_120m,Monday election,all,1045,1051,1450,21,27,1450
+ncaam,winner,recorded_forecast_120m,Monday election,exact,582,586,818,11,15,818
+ncaam,winner,recorded_forecast_120m,Monday election,certified,582,586,818,11,15,818
+ncaam,spread,earlier_feature_120m,fixed prior champion,all,771,850,1537,203,282,1537
+ncaam,spread,earlier_feature_120m,fixed prior champion,exact,602,671,1189,149,218,1189
+ncaam,spread,earlier_feature_120m,fixed prior champion,certified,100,100,198,43,43,198
+ncaam,spread,earlier_feature_120m,fixed equal vote,all,773,850,1537,198,275,1537
+ncaam,spread,earlier_feature_120m,fixed equal vote,exact,603,671,1189,147,215,1189
+ncaam,spread,earlier_feature_120m,fixed equal vote,certified,101,100,198,44,43,198
+ncaam,spread,earlier_feature_120m,Monday election,all,791,850,1537,169,228,1537
+ncaam,spread,earlier_feature_120m,Monday election,exact,608,671,1189,121,184,1189
+ncaam,spread,earlier_feature_120m,Monday election,certified,95,100,198,35,40,198
+ncaam,spread,recorded_forecast_120m,fixed prior champion,all,771,850,1537,203,282,1537
+ncaam,spread,recorded_forecast_120m,fixed prior champion,exact,602,671,1189,149,218,1189
+ncaam,spread,recorded_forecast_120m,fixed prior champion,certified,100,100,198,43,43,198
+ncaam,spread,recorded_forecast_120m,fixed equal vote,all,769,850,1537,206,287,1537
+ncaam,spread,recorded_forecast_120m,fixed equal vote,exact,600,671,1189,153,224,1189
+ncaam,spread,recorded_forecast_120m,fixed equal vote,certified,101,100,198,47,46,198
+ncaam,spread,recorded_forecast_120m,Monday election,all,770,850,1537,215,295,1537
+ncaam,spread,recorded_forecast_120m,Monday election,exact,600,671,1189,159,230,1189
+ncaam,spread,recorded_forecast_120m,Monday election,certified,106,100,198,46,40,198
+ncaam,total,earlier_feature_120m,fixed prior champion,all,806,879,1601,303,376,1601
+ncaam,total,earlier_feature_120m,fixed prior champion,exact,601,680,1206,210,289,1206
+ncaam,total,earlier_feature_120m,fixed prior champion,certified,80,99,189,33,52,189
+ncaam,total,earlier_feature_120m,fixed equal vote,all,832,879,1601,276,323,1601
+ncaam,total,earlier_feature_120m,fixed equal vote,exact,646,680,1206,185,219,1206
+ncaam,total,earlier_feature_120m,fixed equal vote,certified,88,99,189,35,46,189
+ncaam,total,earlier_feature_120m,Monday election,all,842,879,1601,273,310,1601
+ncaam,total,earlier_feature_120m,Monday election,exact,651,680,1206,185,214,1206
+ncaam,total,earlier_feature_120m,Monday election,certified,93,99,189,35,41,189
+ncaam,total,recorded_forecast_120m,fixed prior champion,all,819,879,1601,309,369,1601
+ncaam,total,recorded_forecast_120m,fixed prior champion,exact,622,680,1206,221,279,1206
+ncaam,total,recorded_forecast_120m,fixed prior champion,certified,85,99,189,34,48,189
+ncaam,total,recorded_forecast_120m,fixed equal vote,all,836,879,1601,300,343,1601
+ncaam,total,recorded_forecast_120m,fixed equal vote,exact,650,680,1206,208,238,1206
+ncaam,total,recorded_forecast_120m,fixed equal vote,certified,86,99,189,39,52,189
+ncaam,total,recorded_forecast_120m,Monday election,all,835,879,1601,283,327,1601
+ncaam,total,recorded_forecast_120m,Monday election,exact,648,680,1206,193,225,1206
+ncaam,total,recorded_forecast_120m,Monday election,certified,90,99,189,39,48,189
+ncaaw,winner,earlier_feature_120m,fixed prior champion,all,262,259,321,4,1,321
+ncaaw,winner,earlier_feature_120m,fixed prior champion,exact,158,156,196,2,0,196
+ncaaw,winner,earlier_feature_120m,fixed prior champion,certified,158,156,196,2,0,196
+ncaaw,winner,earlier_feature_120m,fixed equal vote,all,262,259,321,4,1,321
+ncaaw,winner,earlier_feature_120m,fixed equal vote,exact,158,156,196,2,0,196
+ncaaw,winner,earlier_feature_120m,fixed equal vote,certified,158,156,196,2,0,196
+ncaaw,winner,earlier_feature_120m,Monday election,all,260,259,321,2,1,321
+ncaaw,winner,earlier_feature_120m,Monday election,exact,158,156,196,2,0,196
+ncaaw,winner,earlier_feature_120m,Monday election,certified,158,156,196,2,0,196
+ncaaw,winner,recorded_forecast_120m,fixed prior champion,all,262,259,321,4,1,321
+ncaaw,winner,recorded_forecast_120m,fixed prior champion,exact,158,156,196,2,0,196
+ncaaw,winner,recorded_forecast_120m,fixed prior champion,certified,158,156,196,2,0,196
+ncaaw,winner,recorded_forecast_120m,fixed equal vote,all,262,259,321,4,1,321
+ncaaw,winner,recorded_forecast_120m,fixed equal vote,exact,158,156,196,2,0,196
+ncaaw,winner,recorded_forecast_120m,fixed equal vote,certified,158,156,196,2,0,196
+ncaaw,winner,recorded_forecast_120m,Monday election,all,260,259,321,2,1,321
+ncaaw,winner,recorded_forecast_120m,Monday election,exact,158,156,196,2,0,196
+ncaaw,winner,recorded_forecast_120m,Monday election,certified,158,156,196,2,0,196
+ncaaw,spread,earlier_feature_120m,fixed prior champion,all,267,282,437,47,62,437
+ncaaw,spread,earlier_feature_120m,fixed prior champion,exact,235,248,374,35,48,374
+ncaaw,spread,earlier_feature_120m,fixed prior champion,certified,58,55,102,19,16,102
+ncaaw,spread,earlier_feature_120m,fixed equal vote,all,273,282,437,25,34,437
+ncaaw,spread,earlier_feature_120m,fixed equal vote,exact,240,248,374,17,25,374
+ncaaw,spread,earlier_feature_120m,fixed equal vote,certified,52,55,102,8,11,102
+ncaaw,spread,earlier_feature_120m,Monday election,all,274,282,437,36,44,437
+ncaaw,spread,earlier_feature_120m,Monday election,exact,244,248,374,26,30,374
+ncaaw,spread,earlier_feature_120m,Monday election,certified,56,55,102,16,15,102
+ncaaw,spread,recorded_forecast_120m,fixed prior champion,all,254,282,437,44,72,437
+ncaaw,spread,recorded_forecast_120m,fixed prior champion,exact,223,248,374,32,57,374
+ncaaw,spread,recorded_forecast_120m,fixed prior champion,certified,47,55,102,14,22,102
+ncaaw,spread,recorded_forecast_120m,fixed equal vote,all,264,282,437,29,47,437
+ncaaw,spread,recorded_forecast_120m,fixed equal vote,exact,233,248,374,21,36,374
+ncaaw,spread,recorded_forecast_120m,fixed equal vote,certified,50,55,102,10,15,102
+ncaaw,spread,recorded_forecast_120m,Monday election,all,272,282,437,16,26,437
+ncaaw,spread,recorded_forecast_120m,Monday election,exact,240,248,374,11,19,374
+ncaaw,spread,recorded_forecast_120m,Monday election,certified,49,55,102,6,12,102
+ncaaw,total,earlier_feature_120m,fixed prior champion,all,295,326,517,36,67,517
+ncaaw,total,earlier_feature_120m,fixed prior champion,exact,222,254,377,19,51,377
+ncaaw,total,earlier_feature_120m,fixed prior champion,certified,34,40,71,5,11,71
+ncaaw,total,earlier_feature_120m,fixed equal vote,all,315,326,517,25,36,517
+ncaaw,total,earlier_feature_120m,fixed equal vote,exact,239,254,377,11,26,377
+ncaaw,total,earlier_feature_120m,fixed equal vote,certified,33,40,71,4,11,71
+ncaaw,total,earlier_feature_120m,Monday election,all,318,326,517,9,17,517
+ncaaw,total,earlier_feature_120m,Monday election,exact,241,254,377,2,15,377
+ncaaw,total,earlier_feature_120m,Monday election,certified,35,40,71,1,6,71
+ncaaw,total,recorded_forecast_120m,fixed prior champion,all,296,326,517,27,57,517
+ncaaw,total,recorded_forecast_120m,fixed prior champion,exact,221,254,377,19,52,377
+ncaaw,total,recorded_forecast_120m,fixed prior champion,certified,40,40,71,5,5,71
+ncaaw,total,recorded_forecast_120m,fixed equal vote,all,320,326,517,7,13,517
+ncaaw,total,recorded_forecast_120m,fixed equal vote,exact,245,254,377,2,11,377
+ncaaw,total,recorded_forecast_120m,fixed equal vote,certified,37,40,71,1,4,71
+ncaaw,total,recorded_forecast_120m,Monday election,all,324,326,517,3,5,517
+ncaaw,total,recorded_forecast_120m,Monday election,exact,252,254,377,1,3,377
+ncaaw,total,recorded_forecast_120m,Monday election,certified,39,40,71,0,1,71

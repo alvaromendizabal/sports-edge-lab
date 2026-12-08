@@ -1,0 +1,13 @@
+league,market,lane,earlier_graded,earlier_correct_full_forecast_residual,prior_rank
+ncaam,winner,earlier_feature_120m,85,64|64|60,stack_full|stack_forecast|stack_residual
+ncaam,winner,recorded_forecast_120m,85,61|59|60,stack_full|stack_residual|stack_forecast
+ncaam,spread,earlier_feature_120m,71,42|39|45,stack_residual|stack_full|stack_forecast
+ncaam,spread,recorded_forecast_120m,71,40|42|45,stack_residual|stack_forecast|stack_full
+ncaam,total,earlier_feature_120m,80,47|45|46,stack_full|stack_residual|stack_forecast
+ncaam,total,recorded_forecast_120m,80,46|46|46,stack_full|stack_forecast|stack_residual
+ncaaw,winner,earlier_feature_120m,57,47|47|47,stack_full|stack_forecast|stack_residual
+ncaaw,winner,recorded_forecast_120m,57,47|47|47,stack_full|stack_forecast|stack_residual
+ncaaw,spread,earlier_feature_120m,25,17|14|16,stack_full|stack_residual|stack_forecast
+ncaaw,spread,recorded_forecast_120m,25,16|15|16,stack_full|stack_residual|stack_forecast
+ncaaw,total,earlier_feature_120m,47,31|26|26,stack_full|stack_forecast|stack_residual
+ncaaw,total,recorded_forecast_120m,47,26|24|26,stack_full|stack_residual|stack_forecast
