@@ -11,11 +11,11 @@ The independent owner returns report 1,945/1,945 provider tasks completed for me
 
 ## 2026–27 validation on identical contracts
 
-The table gives the best model result observed on each full matched population among the comparisons in the December 7 register closeout. These policies were compared using current-season outcomes. The December 8 morning return retained all 4,720 matched native game–market–evidence rows. A fixture can appear in multiple markets or evidence classes.
+The table gives the leading model result observed on each complete matched population through the December 8 receiving tests of NFL register entries 166 and 167. These policies were compared using current-season outcomes. The December 8 morning return retained all 4,720 matched native game–market–evidence rows. A fixture can appear in multiple markets or evidence classes.
 
 | Division | Market | Model correct / graded | Kalshi correct / graded | Model accuracy | Finals outside matched set | More correct for 70% |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Men | Winner, verified | 591/818 | 586/818 | 72.2% | 1,196 | 0 |
+| Men | Winner, verified | 592/818 | 586/818 | 72.4% | 1,196 | 0 |
 | Men | Spread, certified | 113/198 | 100/198 | 57.1% | 1,816 | 26 |
 | Men | Spread, best observed | 693/1,189 | 671/1,189 | 58.3% | 825 | 140 |
 | Men | Total, certified | 108/189 | 99/189 | 57.1% | 1,825 | 25 |
@@ -26,9 +26,11 @@ The table gives the best model result observed on each full matched population a
 | Women | Total, certified | 44/71 | 40/71 | 62.0% | 1,892 | 6 |
 | Women | Total, best observed | 259/377 | 254/377 | 68.7% | 1,586 | 5 |
 
-Certified spread and total selections have market-wide proof of the highest smaller payout at exact T−15. The native best-observed tier includes certified rows and other verified pairs at the cutoff. The separate historical provider tier uses the latest available snapshot at or before cutoff, with its own timestamp. The matched winner controls cover 818 of 1,548 men’s verified winner grades and 196 of 1,559 women’s. The 70% shortfall holds each denominator fixed. [All 16 matched scorecards with confidence intervals, direct and fallback counts](paired-validation-dec07/leaders.csv) · [Every matched contract and control](paired-validation-dec07/cohorts.csv.gz) · [Every missing fixture and input by market](paired-validation-dec07/missing-games.csv.gz)
+Certified spread and total selections have market-wide proof of the highest smaller payout at exact T−15. The native best-observed tier includes certified rows and other verified pairs at the cutoff. The separate historical provider tier uses the latest available snapshot at or before cutoff, with its own timestamp. The matched winner controls cover 818 of 1,548 men’s verified winner grades and 196 of 1,559 women’s. The 70% shortfall holds each denominator fixed. [December 7 baseline for all 16 matched scorecards with confidence intervals, direct and fallback counts](paired-validation-dec07/leaders.csv) · [Every matched contract and control](paired-validation-dec07/cohorts.csv.gz) · [Every missing fixture and input by market](paired-validation-dec07/missing-games.csv.gz)
 
 The morning owner’s 106 policy scorecards pair every model decision with its Kalshi control. For example, the earlier-game winner policy scored 550/818 against Kalshi’s 586/818 for men and 134/196 against 156/196 for women. [All 106 paired scorecards with recomputed Wilson intervals](2026-12-08/paired-owner-policies.md)
+
+The December 8 NCAA receiver tests scored 124 additional policy comparisons and 75,069 held-game decisions on the same 9,054 matched rows. The combined inventory now covers 15,700 complete comparisons. A retrospective men’s winner policy added one correct call to the previous leader. The version that selected its settings before each week scored 587/818, one above the matched market. The new methods tied the women’s certified total leader at 44/71. [Updated leaders and coverage in all 16 populations](../research/2026-12-08-native-monday/matched-leaders.csv) · [Registration, frozen choices and independent results by division](../research/2026-12-08-native-monday/README.md)
 
 ## What the archive established
 
@@ -36,4 +38,4 @@ The December 7 closeout included 3,487 signed forecasts, 13,122 archive scorecar
 
 The required two-prior-season evaluation has yet to establish a model champion for either division. The 2024–25 spread and total cohorts contain zero eligible contracts because these products launched in November 2025. Current-season leaders remain selection-exposed. [Prior-season evidence](historical.md) · [Proven contract selections](proven-best.md) · [Best-observed results](best-observed.md)
 
-[December 7 issue with original daily grades and release history](https://github.com/alvaromendizabal/sports-edge-lab/blob/0abfa0df3856121fd0128265041498eb7d31331e/docs/ncaa/v15/current/README.md) · [Original issue and payout records](pregame-quote-issue-verification-dec07-2229.csv) · [Previous as-issued scorecards](as-issued-scorecards-dec07-2230.csv) · [Owner launch instructions](launch.md)
+[December 7 issue with original daily grades and release history](https://github.com/alvaromendizabal/sports-edge-lab/blob/0abfa0df3856121fd0128265041498eb7d31331e/docs/ncaa/v15/current/README.md) · [Original issue and payout records](pregame-quote-issue-verification-dec07-2229.csv) · [Previous as-issued scorecards](as-issued-scorecards-dec07-2230.csv) · [December 7 Space-qualified owner build and launch record](launch.md)
