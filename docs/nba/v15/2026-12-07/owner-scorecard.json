@@ -1,118 +1,119 @@
 {
   "day": "2026-12-07",
-  "official_finals": 337,
-  "report_as_of_utc": "2026-12-08T02:47:48.804383Z",
-  "return_sha256": "3b077227c4c372bc48f8c025add7d7a10e6019fea53e2d56460b97c2eb2930ab",
-  "run_id": "20261208T024614.297597Z-8f7869",
-  "scorecard_sha256": "040f211dddeddd999665bb9cc3d0c252f8e1bc463f9c50a250ecb53340e9ca67",
+  "official_finals": 340,
+  "report_as_of_utc": "2026-12-08T05:32:54.289463Z",
+  "return_sha256": "070d2851817606ae418841daf2fe3279c9a109711935794880804e1e3d600223",
+  "run_id": "20261208T053040.656110Z-c713c1",
+  "scorecard_sha256": "1c2f97910bea00a37cb64a351b12e1bf0fd08b0badaef296ff79d662858e0a5d",
   "scores": [
     {
       "additional_correct_for_70pct": "36",
       "best_tested": {
-        "additional_correct_for_70pct": 28,
-        "changed": 114,
-        "control_only": 54,
+        "additional_correct_for_70pct": 29,
+        "changed": 115,
+        "control_only": 55,
         "correct": 153,
-        "direct": 258,
+        "direct": 259,
         "fallback": 0,
-        "graded": 258,
+        "graded": 259,
         "only": 60,
         "policy": "nba_fbs_team8_half_ask",
         "wilson95": [
-          0.5321384061135502,
-          0.6511786293787926
+          0.52994981196259,
+          0.6488652053138991
         ]
       },
       "best_with_changed_calls": {
-        "additional_correct_for_70pct": 28,
-        "changed": 114,
-        "control_only": 54,
+        "additional_correct_for_70pct": 29,
+        "changed": 115,
+        "control_only": 55,
         "correct": 153,
-        "direct": 258,
+        "direct": 259,
         "fallback": 0,
-        "graded": 258,
+        "graded": 259,
         "only": 60,
         "policy": "nba_fbs_team8_half_ask",
         "wilson95": [
-          0.5321384061135502,
-          0.6511786293787926
+          0.52994981196259,
+          0.6488652053138991
         ]
       },
-      "completed_scanned": 337,
-      "control_correct": 147,
-      "control_graded": 258,
-      "correct": 145,
+      "completed_scanned": 340,
+      "control_correct": 148,
+      "control_graded": 259,
+      "correct": 146,
       "direct": 13,
-      "fallback": 245,
+      "fallback": 246,
       "grade_states": {
-        "graded": 258,
-        "no_selected_line": 78,
-        "pending": 1
+        "graded": 259,
+        "no_selected_line": 81
       },
-      "graded": 258,
-      "matched": 258,
-      "matched_control_correct": 147,
+      "graded": 259,
+      "matched": 259,
+      "matched_control_correct": 148,
       "proof_scope": "market_wide",
       "selected_population": 259,
       "target": "Spread · proven best",
       "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
       "target_states": {
         "selected": 259,
-        "unresolved competitors": 78
+        "unresolved competitors": 79,
+        "unresolved menu": 2
       },
       "wrong": 113
     },
     {
-      "additional_correct_for_70pct": "56",
+      "additional_correct_for_70pct": "55",
       "best_tested": {
-        "additional_correct_for_70pct": 41,
-        "changed": 151,
-        "control_only": 69,
+        "additional_correct_for_70pct": 42,
+        "changed": 153,
+        "control_only": 71,
         "correct": 195,
-        "direct": 336,
+        "direct": 338,
         "fallback": 0,
-        "graded": 336,
+        "graded": 338,
         "only": 82,
         "policy": "nfl_team_tail_8_s5_half_market",
         "wilson95": [
-          0.5269725888179164,
-          0.6319250341719005
+          0.5236788912514962,
+          0.6284384094977833
         ]
       },
       "best_with_changed_calls": {
-        "additional_correct_for_70pct": 41,
-        "changed": 151,
-        "control_only": 69,
+        "additional_correct_for_70pct": 42,
+        "changed": 153,
+        "control_only": 71,
         "correct": 195,
-        "direct": 336,
+        "direct": 338,
         "fallback": 0,
-        "graded": 336,
+        "graded": 338,
         "only": 82,
         "policy": "nfl_team_tail_8_s5_half_market",
         "wilson95": [
-          0.5269725888179164,
-          0.6319250341719005
+          0.5236788912514962,
+          0.6284384094977833
         ]
       },
-      "completed_scanned": 337,
-      "control_correct": 182,
-      "control_graded": 336,
-      "correct": 180,
+      "completed_scanned": 340,
+      "control_correct": 184,
+      "control_graded": 338,
+      "correct": 182,
       "direct": 16,
-      "fallback": 320,
+      "fallback": 322,
       "grade_states": {
-        "graded": 336,
-        "pending": 1
+        "graded": 338,
+        "no_selected_line": 2
       },
-      "graded": 336,
-      "matched": 336,
-      "matched_control_correct": 182,
+      "graded": 338,
+      "matched": 338,
+      "matched_control_correct": 184,
       "proof_scope": "observed_pairs",
-      "selected_population": 337,
+      "selected_population": 338,
       "target": "Spread · best observed",
       "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
       "target_states": {
-        "selected": 337
+        "no verified pair observed": 2,
+        "selected": 338
       },
       "wrong": 156
     },
@@ -120,14 +121,14 @@
       "additional_correct_for_70pct": "19",
       "best_tested": {
         "additional_correct_for_70pct": 15,
-        "changed": 58,
-        "control_only": 28,
+        "changed": 24,
+        "control_only": 11,
         "correct": 74,
-        "direct": 126,
-        "fallback": 0,
+        "direct": 65,
+        "fallback": 61,
         "graded": 126,
-        "only": 30,
-        "policy": "b101_0a608ed8ac566daf0f74e105e1f6f57f0722ae1cb37d6b6bf4b169c9a7e3f2eb_chronological_archive",
+        "only": 13,
+        "policy": "agree_with_score5_else_market",
         "wilson95": [
           0.49999785253375945,
           0.6694395536677615
@@ -135,20 +136,20 @@
       },
       "best_with_changed_calls": {
         "additional_correct_for_70pct": 15,
-        "changed": 58,
-        "control_only": 28,
+        "changed": 24,
+        "control_only": 11,
         "correct": 74,
-        "direct": 126,
-        "fallback": 0,
+        "direct": 65,
+        "fallback": 61,
         "graded": 126,
-        "only": 30,
-        "policy": "b101_0a608ed8ac566daf0f74e105e1f6f57f0722ae1cb37d6b6bf4b169c9a7e3f2eb_chronological_archive",
+        "only": 13,
+        "policy": "agree_with_score5_else_market",
         "wilson95": [
           0.49999785253375945,
           0.6694395536677615
         ]
       },
-      "completed_scanned": 337,
+      "completed_scanned": 340,
       "control_correct": 72,
       "control_graded": 126,
       "correct": 70,
@@ -156,7 +157,7 @@
       "fallback": 0,
       "grade_states": {
         "graded": 126,
-        "no_selected_line": 211
+        "no_selected_line": 214
       },
       "graded": 126,
       "matched": 126,
@@ -167,117 +168,118 @@
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "target_states": {
         "selected": 126,
-        "unresolved competitors": 211
+        "unresolved competitors": 212,
+        "unresolved menu": 2
       },
       "wrong": 56
     },
     {
       "additional_correct_for_70pct": "56",
       "best_tested": {
-        "additional_correct_for_70pct": 36,
-        "changed": 48,
-        "control_only": 20,
-        "correct": 200,
-        "direct": 110,
-        "fallback": 226,
-        "graded": 336,
-        "only": 28,
-        "policy": "b101_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478_recorded_pregame",
+        "additional_correct_for_70pct": 35,
+        "changed": 59,
+        "control_only": 25,
+        "correct": 202,
+        "direct": 337,
+        "fallback": 1,
+        "graded": 338,
+        "only": 34,
+        "policy": "archive_best_exposed_missing_half_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478",
         "wilson95": [
-          0.5419643223341944,
-          0.6463587863944772
+          0.5445410643888674,
+          0.6485308942544491
         ]
       },
       "best_with_changed_calls": {
-        "additional_correct_for_70pct": 36,
-        "changed": 48,
-        "control_only": 20,
-        "correct": 200,
-        "direct": 110,
-        "fallback": 226,
-        "graded": 336,
-        "only": 28,
-        "policy": "b101_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478_recorded_pregame",
+        "additional_correct_for_70pct": 35,
+        "changed": 59,
+        "control_only": 25,
+        "correct": 202,
+        "direct": 337,
+        "fallback": 1,
+        "graded": 338,
+        "only": 34,
+        "policy": "archive_best_exposed_missing_half_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478",
         "wilson95": [
-          0.5419643223341944,
-          0.6463587863944772
+          0.5445410643888674,
+          0.6485308942544491
         ]
       },
-      "completed_scanned": 337,
-      "control_correct": 192,
-      "control_graded": 336,
-      "correct": 180,
-      "direct": 336,
+      "completed_scanned": 340,
+      "control_correct": 193,
+      "control_graded": 338,
+      "correct": 181,
+      "direct": 338,
       "fallback": 0,
       "grade_states": {
-        "graded": 336,
-        "pending": 1
+        "graded": 338,
+        "no_selected_line": 2
       },
-      "graded": 336,
-      "matched": 336,
-      "matched_control_correct": 192,
+      "graded": 338,
+      "matched": 338,
+      "matched_control_correct": 193,
       "proof_scope": "observed_pairs",
-      "selected_population": 337,
+      "selected_population": 338,
       "target": "Total · best observed",
       "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
       "target_states": {
-        "selected": 337
+        "no verified pair observed": 2,
+        "selected": 338
       },
-      "wrong": 156
+      "wrong": 157
     },
     {
       "additional_correct_for_70pct": "16",
       "best_tested": {
-        "additional_correct_for_70pct": 6,
-        "changed": 27,
+        "additional_correct_for_70pct": 4,
+        "changed": 28,
         "control_only": 10,
-        "correct": 230,
-        "direct": 110,
-        "fallback": 226,
-        "graded": 336,
-        "only": 17,
-        "policy": "b101_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90_recorded_pregame",
+        "correct": 233,
+        "direct": 338,
+        "fallback": 0,
+        "graded": 338,
+        "only": 18,
+        "policy": "archive_best_exposed_missing_curve_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90",
         "wilson95": [
-          0.6329871171061339,
-          0.7318889060556677
+          0.6381192238156761,
+          0.736323362644089
         ]
       },
       "best_with_changed_calls": {
-        "additional_correct_for_70pct": 6,
-        "changed": 27,
+        "additional_correct_for_70pct": 4,
+        "changed": 28,
         "control_only": 10,
-        "correct": 230,
-        "direct": 110,
-        "fallback": 226,
-        "graded": 336,
-        "only": 17,
-        "policy": "b101_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90_recorded_pregame",
+        "correct": 233,
+        "direct": 338,
+        "fallback": 0,
+        "graded": 338,
+        "only": 18,
+        "policy": "archive_best_exposed_missing_curve_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90",
         "wilson95": [
-          0.6329871171061339,
-          0.7318889060556677
+          0.6381192238156761,
+          0.736323362644089
         ]
       },
-      "completed_scanned": 337,
-      "control_correct": 223,
-      "control_graded": 336,
-      "correct": 220,
-      "direct": 336,
+      "completed_scanned": 340,
+      "control_correct": 225,
+      "control_graded": 338,
+      "correct": 221,
+      "direct": 338,
       "fallback": 0,
       "grade_states": {
-        "graded": 336,
-        "pending": 1
+        "graded": 340
       },
-      "graded": 336,
-      "matched": 336,
-      "matched_control_correct": 223,
+      "graded": 338,
+      "matched": 338,
+      "matched_control_correct": 225,
       "proof_scope": "fixed_contract",
-      "selected_population": 337,
+      "selected_population": 340,
       "target": "Winner",
       "target_id": "winner",
       "target_states": {
-        "selected": 337
+        "selected": 340
       },
-      "wrong": 116
+      "wrong": 117
     }
   ]
 }
