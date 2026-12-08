@@ -1,0 +1,37 @@
+panel,market,selection_season,prior_panel,selector,policy,regular_n,postseason_n
+native certified or established,winner,2025,native certified or established,regular,Equal blend of pairwise curve and control,461,44
+native certified or established,winner,2025,native certified or established,postseason,Shorter-payout control,461,44
+native certified or established,winner,2025,native certified or established,equal_phases,Equal blend of pairwise curve and control,461,44
+native certified or established,spread,2025,native certified or established,regular,Pairwise market curve,205,32
+native certified or established,spread,2025,native certified or established,postseason,Pairwise market curve,205,32
+native certified or established,spread,2025,native certified or established,equal_phases,Pairwise market curve,205,32
+native certified or established,total,2025,native certified or established,regular,Shorter-payout control,180,35
+native certified or established,total,2025,native certified or established,postseason,Pairwise market curve,180,35
+native certified or established,total,2025,native certified or established,equal_phases,Pairwise market curve,180,35
+native observed,spread,2025,native observed,regular,Pairwise market curve,348,43
+native observed,spread,2025,native observed,postseason,Earlier-market curve,348,43
+native observed,spread,2025,native observed,equal_phases,Earlier-market curve,348,43
+native observed,total,2025,native observed,regular,Shorter-payout control,313,43
+native observed,total,2025,native observed,postseason,Pairwise market curve,313,43
+native observed,total,2025,native observed,equal_phases,Pairwise market curve,313,43
+latest available including cached native,winner,2025,native certified or established,regular,Equal blend of pairwise curve and control,461,44
+latest available including cached native,winner,2025,native certified or established,postseason,Shorter-payout control,461,44
+latest available including cached native,winner,2025,native certified or established,equal_phases,Equal blend of pairwise curve and control,461,44
+latest available including cached native,spread,2025,native observed,regular,Pairwise market curve,348,43
+latest available including cached native,spread,2025,native observed,postseason,Earlier-market curve,348,43
+latest available including cached native,spread,2025,native observed,equal_phases,Earlier-market curve,348,43
+latest available including cached native,total,2025,native observed,regular,Shorter-payout control,313,43
+latest available including cached native,total,2025,native observed,postseason,Pairwise market curve,313,43
+latest available including cached native,total,2025,native observed,equal_phases,Pairwise market curve,313,43
+provider observed,winner,2025,native certified or established,regular,Equal blend of pairwise curve and control,461,44
+provider observed,winner,2025,native certified or established,postseason,Shorter-payout control,461,44
+provider observed,winner,2025,native certified or established,equal_phases,Equal blend of pairwise curve and control,461,44
+provider observed,spread,2025,native observed,regular,Pairwise market curve,348,43
+provider observed,spread,2025,native observed,postseason,Earlier-market curve,348,43
+provider observed,spread,2025,native observed,equal_phases,Earlier-market curve,348,43
+provider observed,total,2025,native observed,regular,Shorter-payout control,313,43
+provider observed,total,2025,native observed,postseason,Pairwise market curve,313,43
+provider observed,total,2025,native observed,equal_phases,Pairwise market curve,313,43
+exact native winner including opposing contract,winner,2025,native certified or established,regular,Equal blend of pairwise curve and control,461,44
+exact native winner including opposing contract,winner,2025,native certified or established,postseason,Shorter-payout control,461,44
+exact native winner including opposing contract,winner,2025,native certified or established,equal_phases,Equal blend of pairwise curve and control,461,44
