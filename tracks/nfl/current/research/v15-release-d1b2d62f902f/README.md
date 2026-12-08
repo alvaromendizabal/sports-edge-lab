@@ -1,5 +1,7 @@
 # NFL qualified owner release · d1b2d62f902f
 
+**Current owner release.** [Open the postgame release with the guarded command, 38 substages and 993 grades](../v15-release-a10a311fed60/README.md). [Week 13 accuracy and all six independent settled calls](../v15-weekly-expert-aggregation-20261207/README.md)
+
 The release completed **7/7 stages and 35/35 substages** in both SageMaker qualifications. The warm run reused all three cached study groups, including the archive combinations. It verified **4,563 scorecards** against the cold run. Changing a model-relevant input invalidates its study cache. Each run saved and exited without launching the main production owner.
 
 ## Start in the owner SageMaker terminal
