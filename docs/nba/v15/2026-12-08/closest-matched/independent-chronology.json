@@ -1,0 +1,47 @@
+{
+  "last_held_week": "2026-12-07",
+  "reversed_games": {
+    "winner": 4,
+    "spread": 4,
+    "total": 4
+  },
+  "unchanged_fits": 6,
+  "unchanged_donor_policies": 93,
+  "unchanged_weekly_locks": 24,
+  "donor_vote_and_direct_masks_invariant": true,
+  "frozen_native_and_provider_panels_matched": [
+    {
+      "market": "winner",
+      "window": "one earlier season",
+      "native_correct": 225,
+      "native_graded": 338,
+      "earlier_correct": 1,
+      "earlier_graded": 2
+    },
+    {
+      "market": "winner",
+      "window": "two earlier seasons, equally weighted",
+      "native_correct": 225,
+      "native_graded": 338,
+      "earlier_correct": 2,
+      "earlier_graded": 2
+    },
+    {
+      "market": "spread",
+      "window": "one earlier season",
+      "native_correct": 161,
+      "native_graded": 338,
+      "earlier_correct": 1,
+      "earlier_graded": 2
+    },
+    {
+      "market": "total",
+      "window": "one earlier season",
+      "native_correct": 193,
+      "native_graded": 338,
+      "earlier_correct": 2,
+      "earlier_graded": 2
+    }
+  ],
+  "module_sha256": "e3049c78ba6c8c93e1afc168b0369f575928dab340f23b93454705a3b83c4564"
+}

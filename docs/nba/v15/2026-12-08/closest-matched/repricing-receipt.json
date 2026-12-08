@@ -1,0 +1,24 @@
+{
+  "base_model_refits": 0,
+  "changed_forecast_rows": 0,
+  "fixture_rows": 1231,
+  "identical_in_fields": [
+    "game_id",
+    "target_id",
+    "ticker",
+    "policy_id",
+    "mode",
+    "vote",
+    "p_yes",
+    "settled_side",
+    "correct",
+    "issue_type",
+    "lineage_sha256"
+  ],
+  "independently_repriced_forecast_rows": 49082,
+  "package_sha256": "5a3a64d6818434a2d3aa76052d7820648016af0c34ef288f869303bd52383ff4",
+  "production_run": "20261208T174911.758824Z-f947a2",
+  "sealed_original_conditions": 968,
+  "source_policy_sha256": "0a9bf353c20a5c1ae369586e018e7b2dfb109ff4849a98761656e48ee0d07d41",
+  "target_rows": 1700
+}
