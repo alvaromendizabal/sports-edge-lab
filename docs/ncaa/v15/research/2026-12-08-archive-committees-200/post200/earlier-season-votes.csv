@@ -1,0 +1,731 @@
+league,market,lane,game_id,cutoff_utc,settled_utc,positive,actual,kalshi,votes
+ncaam,winner,earlier_feature_120m,6502684,2026-02-07T16:45:00Z,2026-02-07T19:40:02Z,Army West Point,Lafayette,Lafayette,111
+ncaam,winner,earlier_feature_120m,6503658,2026-02-07T16:45:00Z,2026-02-07T19:35:01Z,NC State,NC State,NC State,111
+ncaam,winner,earlier_feature_120m,6504213,2026-02-07T16:45:00Z,2026-02-07T19:44:09Z,Elon,Drexel,Elon,111
+ncaam,winner,earlier_feature_120m,6503048,2026-02-07T17:45:00Z,2026-02-07T20:33:01Z,VMI,ETSU,ETSU,000
+ncaam,winner,earlier_feature_120m,6505175,2026-02-07T17:45:00Z,2026-02-07T20:17:02Z,South Carolina,Missouri,Missouri,000
+ncaam,winner,earlier_feature_120m,6504244,2026-02-07T18:15:00Z,2026-02-07T21:04:02Z,Vermont,Vermont,Vermont,111
+ncaam,winner,earlier_feature_120m,6501770,2026-02-07T18:45:00Z,2026-02-07T23:03:01Z,Columbia,Cornell,Columbia,001
+ncaam,winner,earlier_feature_120m,6502330,2026-02-07T18:45:00Z,2026-02-07T21:49:02Z,Liberty,Liberty,Liberty,111
+ncaam,winner,earlier_feature_120m,6502391,2026-02-07T18:45:00Z,2026-02-07T22:56:02Z,Penn,Penn,Penn,111
+ncaam,winner,earlier_feature_120m,6504307,2026-02-07T18:45:00Z,2026-02-07T21:46:07Z,Fordham,St. Bonaventure,St. Bonaventure,111
+ncaam,winner,earlier_feature_120m,6504569,2026-02-07T18:45:00Z,2026-02-07T23:29:01Z,Winthrop,Winthrop,Winthrop,111
+ncaam,winner,earlier_feature_120m,6505081,2026-02-07T18:45:00Z,2026-02-07T22:28:08Z,Bellarmine,Bellarmine,FGCU,110
+ncaam,winner,earlier_feature_120m,6505100,2026-02-07T18:45:00Z,2026-02-07T23:10:02Z,Presbyterian,Presbyterian,Presbyterian,111
+ncaam,winner,earlier_feature_120m,6505305,2026-02-07T18:45:00Z,2026-02-07T23:00:11Z,Quinnipiac,Quinnipiac,Quinnipiac,111
+ncaam,winner,earlier_feature_120m,6505594,2026-02-07T18:45:00Z,2026-02-07T22:21:02Z,Duquesne,Duquesne,Duquesne,111
+ncaam,winner,earlier_feature_120m,6505966,2026-02-07T18:45:00Z,2026-02-07T23:13:01Z,Manhattan,Manhattan,Sacred Heart,110
+ncaam,winner,earlier_feature_120m,6532086,2026-02-07T18:45:00Z,2026-02-07T22:25:02Z,Rhode Island,Rhode Island,Rhode Island,111
+ncaam,winner,earlier_feature_120m,6532431,2026-02-07T18:45:00Z,2026-02-07T21:45:01Z,UTSA,North Texas,North Texas,000
+ncaam,winner,earlier_feature_120m,6503597,2026-02-07T19:15:00Z,2026-02-07T22:47:02Z,Hampton,Hampton,William & Mary,000
+ncaam,winner,earlier_feature_120m,6504591,2026-02-07T19:45:00Z,2026-02-07T22:41:02Z,Saint Louis,Saint Louis,Saint Louis,111
+ncaam,winner,earlier_feature_120m,6502495,2026-02-07T20:45:00Z,2026-02-08T00:08:02Z,Wofford,Wofford,Wofford,111
+ncaam,winner,earlier_feature_120m,6502498,2026-02-07T20:45:00Z,2026-02-08T00:06:01Z,Queens (NC),Queens (NC),Queens (NC),111
+ncaam,winner,earlier_feature_120m,6502896,2026-02-07T20:45:00Z,2026-02-07T23:39:02Z,Hofstra,Hofstra,Hofstra,111
+ncaam,winner,earlier_feature_120m,6503279,2026-02-07T20:45:00Z,2026-02-07T23:39:07Z,Navy,Navy,Navy,111
+ncaam,winner,earlier_feature_120m,6503389,2026-02-07T20:45:00Z,2026-02-08T00:02:03Z,Bryant,Bryant,Bryant,111
+ncaam,winner,earlier_feature_120m,6503866,2026-02-07T20:45:00Z,2026-02-07T23:42:01Z,Arizona,Arizona,Arizona,111
+ncaam,winner,earlier_feature_120m,6504066,2026-02-07T20:45:00Z,2026-02-07T23:55:01Z,NJIT,NJIT,NJIT,111
+ncaam,winner,earlier_feature_120m,6504928,2026-02-07T20:45:00Z,2026-02-07T23:36:01Z,George Mason,George Mason,George Mason,111
+ncaam,winner,earlier_feature_120m,6505835,2026-02-07T20:45:00Z,2026-02-07T23:13:07Z,Marshall,Miami (OH),Miami (OH),000
+ncaam,winner,earlier_feature_120m,6534839,2026-02-07T20:45:00Z,2026-02-07T23:49:02Z,Louisiana,Louisiana,Louisiana,111
+ncaam,winner,earlier_feature_120m,6505885,2026-02-07T21:15:00Z,2026-02-08T01:25:02Z,UNLV,UNLV,Grand Canyon,000
+ncaam,winner,earlier_feature_120m,6501168,2026-02-07T21:45:00Z,2026-02-08T01:08:03Z,Dartmouth,Harvard,Harvard,001
+ncaam,winner,earlier_feature_120m,6501357,2026-02-07T21:45:00Z,2026-02-08T01:47:02Z,Grambling,Grambling,Grambling,111
+ncaam,winner,earlier_feature_120m,6502951,2026-02-07T21:45:00Z,2026-02-08T00:34:10Z,Bucknell,Colgate,Colgate,000
+ncaam,winner,earlier_feature_120m,6529484,2026-02-07T21:45:00Z,2026-02-08T00:54:09Z,McNeese,McNeese,McNeese,111
+ncaam,winner,earlier_feature_120m,6501090,2026-02-07T22:45:00Z,2026-02-08T02:08:05Z,Southern U.,Southern U.,Southern U.,111
+ncaam,winner,earlier_feature_120m,6503448,2026-02-07T22:45:00Z,2026-02-08T02:02:05Z,Troy,Troy,Akron,000
+ncaam,winner,earlier_feature_120m,6504990,2026-02-07T22:45:00Z,2026-02-08T02:31:03Z,Montana,Montana,Montana,111
+ncaam,winner,earlier_feature_120m,6530951,2026-02-07T22:45:00Z,2026-02-08T01:18:09Z,Oregon St.,Gonzaga,Gonzaga,000
+ncaam,winner,earlier_feature_120m,6531191,2026-02-07T22:45:00Z,2026-02-08T01:58:08Z,Samford,Samford,Mercer,110
+ncaam,winner,earlier_feature_120m,6502003,2026-02-07T23:45:00Z,2026-02-08T02:53:01Z,Iona,Mount St. Mary's,Iona,111
+ncaam,winner,earlier_feature_120m,6504120,2026-02-07T23:45:00Z,2026-02-08T02:52:02Z,Fairfield,Fairfield,Marist,001
+ncaam,winner,earlier_feature_120m,6505817,2026-02-07T23:45:00Z,2026-02-08T02:59:01Z,Rider,Merrimack,Merrimack,000
+ncaam,winner,earlier_feature_120m,6506335,2026-02-08T00:45:00Z,2026-02-08T04:23:02Z,Portland,Portland,Seattle U,000
+ncaam,winner,earlier_feature_120m,6531395,2026-02-08T00:45:00Z,2026-02-08T03:41:01Z,Pepperdine,Pacific,Pacific,000
+ncaam,winner,earlier_feature_120m,6506413,2026-02-08T01:45:00Z,2026-02-08T05:18:01Z,LMU (CA),LMU (CA),LMU (CA),111
+ncaam,winner,earlier_feature_120m,6505260,2026-02-08T04:15:00Z,2026-02-08T06:39:02Z,Saint Mary's (CA),Saint Mary's (CA),Saint Mary's (CA),111
+ncaam,winner,earlier_feature_120m,6534594,2026-03-18T22:25:00Z,2026-03-19T07:29:45Z,Lehigh,Prairie View,Lehigh,111
+ncaam,winner,earlier_feature_120m,6534595,2026-03-19T01:00:00Z,2026-03-19T08:55:04Z,SMU,Miami (OH),SMU,111
+ncaam,winner,earlier_feature_120m,6534597,2026-03-19T16:00:00Z,2026-03-19T22:56:04Z,Ohio St.,TCU,Ohio St.,111
+ncaam,winner,earlier_feature_120m,6534607,2026-03-19T16:25:00Z,2026-03-19T21:52:02Z,Nebraska,Nebraska,Nebraska,111
+ncaam,winner,earlier_feature_120m,6534600,2026-03-19T17:15:00Z,2026-03-19T22:57:02Z,Louisville,Louisville,Louisville,111
+ncaam,winner,earlier_feature_120m,6534614,2026-03-19T17:35:00Z,2026-03-19T22:46:01Z,Wisconsin,High Point,Wisconsin,111
+ncaam,winner,earlier_feature_120m,6534606,2026-03-19T19:00:00Z,2026-03-19T22:48:07Z,Vanderbilt,Vanderbilt,Vanderbilt,111
+ncaam,winner,earlier_feature_120m,6534608,2026-03-19T22:35:00Z,2026-03-20T05:01:01Z,North Carolina,VCU,North Carolina,111
+ncaam,winner,earlier_feature_120m,6534610,2026-03-19T23:20:00Z,2026-03-20T04:38:01Z,Saint Mary's (CA),Texas A&M,Saint Mary's (CA),111
+ncaam,winner,earlier_feature_120m,6534611,2026-03-20T02:00:00Z,2026-03-20T05:23:01Z,Houston,Houston,Houston,111
+ncaam,winner,earlier_feature_120m,6534617,2026-03-20T02:09:00Z,2026-03-20T05:20:05Z,Gonzaga,Gonzaga,Gonzaga,111
+ncaam,winner,earlier_feature_120m,6534626,2026-03-20T16:00:00Z,2026-03-20T21:57:01Z,Kentucky,Kentucky,Kentucky,111
+ncaam,winner,earlier_feature_120m,6534622,2026-03-20T16:25:00Z,2026-03-21T04:34:02Z,Texas Tech,Texas Tech,Texas Tech,111
+ncaam,winner,earlier_feature_120m,6534612,2026-03-20T17:20:00Z,2026-03-21T04:26:01Z,Arizona,Arizona,Arizona,111
+ncaam,winner,earlier_feature_120m,6534605,2026-03-20T22:35:00Z,2026-03-21T04:19:01Z,Clemson,Iowa,Iowa,000
+ncaam,winner,earlier_feature_120m,6534598,2026-03-20T23:10:00Z,2026-03-21T04:28:01Z,St. John's (NY),St. John's (NY),St. John's (NY),111
+ncaam,winner,earlier_feature_120m,6534619,2026-03-20T23:20:00Z,2026-03-21T04:31:03Z,Purdue,Purdue,Purdue,111
+ncaam,winner,earlier_feature_120m,6534599,2026-03-21T01:52:00Z,2026-03-21T05:16:01Z,Kansas,Kansas,Kansas,111
+ncaam,winner,earlier_feature_120m,6534603,2026-03-21T02:16:00Z,2026-03-21T05:57:01Z,UConn,UConn,UConn,111
+ncaam,winner,earlier_feature_120m,6534640,2026-03-21T15:55:00Z,2026-03-21T20:41:01Z,Michigan,Michigan,Michigan,111
+ncaam,winner,earlier_feature_120m,6534635,2026-03-21T21:55:00Z,2026-03-22T02:11:15Z,Houston,Houston,Houston,111
+ncaam,winner,earlier_feature_120m,6534638,2026-03-21T22:55:00Z,2026-03-22T02:20:01Z,Gonzaga,Texas,Gonzaga,111
+ncaam,winner,earlier_feature_120m,6534637,2026-03-22T01:30:00Z,2026-03-22T05:05:01Z,Arkansas,Arkansas,Arkansas,111
+ncaam,winner,earlier_feature_120m,6534639,2026-03-22T15:55:00Z,2026-03-22T19:31:01Z,Purdue,Purdue,Purdue,111
+ncaam,winner,earlier_feature_120m,6534642,2026-03-22T21:55:00Z,2026-03-23T01:59:02Z,Virginia,Tennessee,Tennessee,101
+ncaam,winner,earlier_feature_120m,6534632,2026-03-22T22:55:00Z,2026-03-23T02:53:01Z,Florida,Iowa,Florida,111
+ncaam,winner,earlier_feature_120m,6534631,2026-03-23T00:55:00Z,2026-03-23T04:44:01Z,UConn,UConn,UConn,111
+ncaam,winner,earlier_feature_120m,6534646,2026-03-26T23:15:00Z,2026-03-27T02:02:02Z,Nebraska,Iowa,Nebraska,010
+ncaam,winner,earlier_feature_120m,6534647,2026-03-27T01:50:00Z,2026-03-27T05:47:01Z,Houston,Illinois,Houston,111
+ncaam,winner,earlier_feature_120m,6534648,2026-03-27T01:51:00Z,2026-03-27T05:39:04Z,Arizona,Arizona,Arizona,111
+ncaam,winner,earlier_feature_120m,6534644,2026-03-27T22:55:00Z,2026-03-28T04:55:02Z,Duke,Duke,Duke,111
+ncaam,winner,earlier_feature_120m,6534645,2026-03-28T01:44:00Z,2026-03-28T05:32:01Z,UConn,UConn,UConn,111
+ncaam,winner,earlier_feature_120m,6534653,2026-03-28T21:54:00Z,2026-03-29T02:57:01Z,Illinois,Illinois,Illinois,111
+ncaam,winner,earlier_feature_120m,6534654,2026-03-29T00:44:00Z,2026-03-29T04:55:05Z,Arizona,Arizona,Arizona,111
+ncaam,winner,earlier_feature_120m,6534655,2026-03-29T18:00:00Z,2026-03-29T23:15:16Z,Michigan,Michigan,Michigan,111
+ncaam,winner,earlier_feature_120m,6534652,2026-03-29T20:50:00Z,2026-03-30T01:41:01Z,Duke,UConn,Duke,111
+ncaam,winner,earlier_feature_120m,6534656,2026-04-04T21:54:00Z,2026-04-05T03:51:01Z,UConn,UConn,Illinois,101
+ncaam,winner,earlier_feature_120m,6534657,2026-04-05T01:04:00Z,2026-04-05T04:44:01Z,Arizona,Michigan,Arizona,101
+ncaam,winner,recorded_forecast_120m,6502684,2026-02-07T16:45:00Z,2026-02-07T19:40:02Z,Army West Point,Lafayette,Lafayette,111
+ncaam,winner,recorded_forecast_120m,6503658,2026-02-07T16:45:00Z,2026-02-07T19:35:01Z,NC State,NC State,NC State,111
+ncaam,winner,recorded_forecast_120m,6504213,2026-02-07T16:45:00Z,2026-02-07T19:44:09Z,Elon,Drexel,Elon,111
+ncaam,winner,recorded_forecast_120m,6503048,2026-02-07T17:45:00Z,2026-02-07T20:33:01Z,VMI,ETSU,ETSU,000
+ncaam,winner,recorded_forecast_120m,6505175,2026-02-07T17:45:00Z,2026-02-07T20:17:02Z,South Carolina,Missouri,Missouri,000
+ncaam,winner,recorded_forecast_120m,6504244,2026-02-07T18:15:00Z,2026-02-07T21:04:02Z,Vermont,Vermont,Vermont,111
+ncaam,winner,recorded_forecast_120m,6501770,2026-02-07T18:45:00Z,2026-02-07T23:03:01Z,Columbia,Cornell,Columbia,111
+ncaam,winner,recorded_forecast_120m,6502330,2026-02-07T18:45:00Z,2026-02-07T21:49:02Z,Liberty,Liberty,Liberty,111
+ncaam,winner,recorded_forecast_120m,6502391,2026-02-07T18:45:00Z,2026-02-07T22:56:02Z,Penn,Penn,Penn,111
+ncaam,winner,recorded_forecast_120m,6504307,2026-02-07T18:45:00Z,2026-02-07T21:46:07Z,Fordham,St. Bonaventure,St. Bonaventure,111
+ncaam,winner,recorded_forecast_120m,6504569,2026-02-07T18:45:00Z,2026-02-07T23:29:01Z,Winthrop,Winthrop,Winthrop,111
+ncaam,winner,recorded_forecast_120m,6505081,2026-02-07T18:45:00Z,2026-02-07T22:28:08Z,Bellarmine,Bellarmine,FGCU,000
+ncaam,winner,recorded_forecast_120m,6505100,2026-02-07T18:45:00Z,2026-02-07T23:10:02Z,Presbyterian,Presbyterian,Presbyterian,111
+ncaam,winner,recorded_forecast_120m,6505305,2026-02-07T18:45:00Z,2026-02-07T23:00:11Z,Quinnipiac,Quinnipiac,Quinnipiac,111
+ncaam,winner,recorded_forecast_120m,6505594,2026-02-07T18:45:00Z,2026-02-07T22:21:02Z,Duquesne,Duquesne,Duquesne,111
+ncaam,winner,recorded_forecast_120m,6505966,2026-02-07T18:45:00Z,2026-02-07T23:13:01Z,Manhattan,Manhattan,Sacred Heart,000
+ncaam,winner,recorded_forecast_120m,6532086,2026-02-07T18:45:00Z,2026-02-07T22:25:02Z,Rhode Island,Rhode Island,Rhode Island,111
+ncaam,winner,recorded_forecast_120m,6532431,2026-02-07T18:45:00Z,2026-02-07T21:45:01Z,UTSA,North Texas,North Texas,000
+ncaam,winner,recorded_forecast_120m,6503597,2026-02-07T19:15:00Z,2026-02-07T22:47:02Z,Hampton,Hampton,William & Mary,000
+ncaam,winner,recorded_forecast_120m,6504591,2026-02-07T19:45:00Z,2026-02-07T22:41:02Z,Saint Louis,Saint Louis,Saint Louis,111
+ncaam,winner,recorded_forecast_120m,6502495,2026-02-07T20:45:00Z,2026-02-08T00:08:02Z,Wofford,Wofford,Wofford,111
+ncaam,winner,recorded_forecast_120m,6502498,2026-02-07T20:45:00Z,2026-02-08T00:06:01Z,Queens (NC),Queens (NC),Queens (NC),111
+ncaam,winner,recorded_forecast_120m,6502896,2026-02-07T20:45:00Z,2026-02-07T23:39:02Z,Hofstra,Hofstra,Hofstra,111
+ncaam,winner,recorded_forecast_120m,6503279,2026-02-07T20:45:00Z,2026-02-07T23:39:07Z,Navy,Navy,Navy,111
+ncaam,winner,recorded_forecast_120m,6503389,2026-02-07T20:45:00Z,2026-02-08T00:02:03Z,Bryant,Bryant,Bryant,111
+ncaam,winner,recorded_forecast_120m,6503866,2026-02-07T20:45:00Z,2026-02-07T23:42:01Z,Arizona,Arizona,Arizona,111
+ncaam,winner,recorded_forecast_120m,6504066,2026-02-07T20:45:00Z,2026-02-07T23:55:01Z,NJIT,NJIT,NJIT,111
+ncaam,winner,recorded_forecast_120m,6504928,2026-02-07T20:45:00Z,2026-02-07T23:36:01Z,George Mason,George Mason,George Mason,111
+ncaam,winner,recorded_forecast_120m,6505835,2026-02-07T20:45:00Z,2026-02-07T23:13:07Z,Marshall,Miami (OH),Miami (OH),000
+ncaam,winner,recorded_forecast_120m,6534839,2026-02-07T20:45:00Z,2026-02-07T23:49:02Z,Louisiana,Louisiana,Louisiana,111
+ncaam,winner,recorded_forecast_120m,6505885,2026-02-07T21:15:00Z,2026-02-08T01:25:02Z,UNLV,UNLV,Grand Canyon,000
+ncaam,winner,recorded_forecast_120m,6501168,2026-02-07T21:45:00Z,2026-02-08T01:08:03Z,Dartmouth,Harvard,Harvard,001
+ncaam,winner,recorded_forecast_120m,6501357,2026-02-07T21:45:00Z,2026-02-08T01:47:02Z,Grambling,Grambling,Grambling,111
+ncaam,winner,recorded_forecast_120m,6502951,2026-02-07T21:45:00Z,2026-02-08T00:34:10Z,Bucknell,Colgate,Colgate,000
+ncaam,winner,recorded_forecast_120m,6529484,2026-02-07T21:45:00Z,2026-02-08T00:54:09Z,McNeese,McNeese,McNeese,111
+ncaam,winner,recorded_forecast_120m,6501090,2026-02-07T22:45:00Z,2026-02-08T02:08:05Z,Southern U.,Southern U.,Southern U.,111
+ncaam,winner,recorded_forecast_120m,6503448,2026-02-07T22:45:00Z,2026-02-08T02:02:05Z,Troy,Troy,Akron,000
+ncaam,winner,recorded_forecast_120m,6504990,2026-02-07T22:45:00Z,2026-02-08T02:31:03Z,Montana,Montana,Montana,111
+ncaam,winner,recorded_forecast_120m,6530951,2026-02-07T22:45:00Z,2026-02-08T01:18:09Z,Oregon St.,Gonzaga,Gonzaga,000
+ncaam,winner,recorded_forecast_120m,6531191,2026-02-07T22:45:00Z,2026-02-08T01:58:08Z,Samford,Samford,Mercer,000
+ncaam,winner,recorded_forecast_120m,6502003,2026-02-07T23:45:00Z,2026-02-08T02:53:01Z,Iona,Mount St. Mary's,Iona,111
+ncaam,winner,recorded_forecast_120m,6504120,2026-02-07T23:45:00Z,2026-02-08T02:52:02Z,Fairfield,Fairfield,Marist,111
+ncaam,winner,recorded_forecast_120m,6505817,2026-02-07T23:45:00Z,2026-02-08T02:59:01Z,Rider,Merrimack,Merrimack,000
+ncaam,winner,recorded_forecast_120m,6506335,2026-02-08T00:45:00Z,2026-02-08T04:23:02Z,Portland,Portland,Seattle U,000
+ncaam,winner,recorded_forecast_120m,6531395,2026-02-08T00:45:00Z,2026-02-08T03:41:01Z,Pepperdine,Pacific,Pacific,000
+ncaam,winner,recorded_forecast_120m,6506413,2026-02-08T01:45:00Z,2026-02-08T05:18:01Z,LMU (CA),LMU (CA),LMU (CA),111
+ncaam,winner,recorded_forecast_120m,6505260,2026-02-08T04:15:00Z,2026-02-08T06:39:02Z,Saint Mary's (CA),Saint Mary's (CA),Saint Mary's (CA),111
+ncaam,winner,recorded_forecast_120m,6534594,2026-03-18T22:25:00Z,2026-03-19T07:29:45Z,Lehigh,Prairie View,Lehigh,111
+ncaam,winner,recorded_forecast_120m,6534595,2026-03-19T01:00:00Z,2026-03-19T08:55:04Z,SMU,Miami (OH),SMU,111
+ncaam,winner,recorded_forecast_120m,6534597,2026-03-19T16:00:00Z,2026-03-19T22:56:04Z,Ohio St.,TCU,Ohio St.,111
+ncaam,winner,recorded_forecast_120m,6534607,2026-03-19T16:25:00Z,2026-03-19T21:52:02Z,Nebraska,Nebraska,Nebraska,111
+ncaam,winner,recorded_forecast_120m,6534600,2026-03-19T17:15:00Z,2026-03-19T22:57:02Z,Louisville,Louisville,Louisville,111
+ncaam,winner,recorded_forecast_120m,6534614,2026-03-19T17:35:00Z,2026-03-19T22:46:01Z,Wisconsin,High Point,Wisconsin,111
+ncaam,winner,recorded_forecast_120m,6534606,2026-03-19T19:00:00Z,2026-03-19T22:48:07Z,Vanderbilt,Vanderbilt,Vanderbilt,111
+ncaam,winner,recorded_forecast_120m,6534608,2026-03-19T22:35:00Z,2026-03-20T05:01:01Z,North Carolina,VCU,North Carolina,111
+ncaam,winner,recorded_forecast_120m,6534610,2026-03-19T23:20:00Z,2026-03-20T04:38:01Z,Saint Mary's (CA),Texas A&M,Saint Mary's (CA),111
+ncaam,winner,recorded_forecast_120m,6534611,2026-03-20T02:00:00Z,2026-03-20T05:23:01Z,Houston,Houston,Houston,111
+ncaam,winner,recorded_forecast_120m,6534617,2026-03-20T02:09:00Z,2026-03-20T05:20:05Z,Gonzaga,Gonzaga,Gonzaga,111
+ncaam,winner,recorded_forecast_120m,6534626,2026-03-20T16:00:00Z,2026-03-20T21:57:01Z,Kentucky,Kentucky,Kentucky,111
+ncaam,winner,recorded_forecast_120m,6534622,2026-03-20T16:25:00Z,2026-03-21T04:34:02Z,Texas Tech,Texas Tech,Texas Tech,111
+ncaam,winner,recorded_forecast_120m,6534612,2026-03-20T17:20:00Z,2026-03-21T04:26:01Z,Arizona,Arizona,Arizona,111
+ncaam,winner,recorded_forecast_120m,6534605,2026-03-20T22:35:00Z,2026-03-21T04:19:01Z,Clemson,Iowa,Iowa,000
+ncaam,winner,recorded_forecast_120m,6534598,2026-03-20T23:10:00Z,2026-03-21T04:28:01Z,St. John's (NY),St. John's (NY),St. John's (NY),111
+ncaam,winner,recorded_forecast_120m,6534619,2026-03-20T23:20:00Z,2026-03-21T04:31:03Z,Purdue,Purdue,Purdue,111
+ncaam,winner,recorded_forecast_120m,6534599,2026-03-21T01:52:00Z,2026-03-21T05:16:01Z,Kansas,Kansas,Kansas,111
+ncaam,winner,recorded_forecast_120m,6534603,2026-03-21T02:16:00Z,2026-03-21T05:57:01Z,UConn,UConn,UConn,111
+ncaam,winner,recorded_forecast_120m,6534640,2026-03-21T15:55:00Z,2026-03-21T20:41:01Z,Michigan,Michigan,Michigan,111
+ncaam,winner,recorded_forecast_120m,6534635,2026-03-21T21:55:00Z,2026-03-22T02:11:15Z,Houston,Houston,Houston,111
+ncaam,winner,recorded_forecast_120m,6534638,2026-03-21T22:55:00Z,2026-03-22T02:20:01Z,Gonzaga,Texas,Gonzaga,111
+ncaam,winner,recorded_forecast_120m,6534637,2026-03-22T01:30:00Z,2026-03-22T05:05:01Z,Arkansas,Arkansas,Arkansas,111
+ncaam,winner,recorded_forecast_120m,6534639,2026-03-22T15:55:00Z,2026-03-22T19:31:01Z,Purdue,Purdue,Purdue,111
+ncaam,winner,recorded_forecast_120m,6534642,2026-03-22T21:55:00Z,2026-03-23T01:59:02Z,Virginia,Tennessee,Tennessee,111
+ncaam,winner,recorded_forecast_120m,6534632,2026-03-22T22:55:00Z,2026-03-23T02:53:01Z,Florida,Iowa,Florida,111
+ncaam,winner,recorded_forecast_120m,6534631,2026-03-23T00:55:00Z,2026-03-23T04:44:01Z,UConn,UConn,UConn,111
+ncaam,winner,recorded_forecast_120m,6534646,2026-03-26T23:15:00Z,2026-03-27T02:02:02Z,Nebraska,Iowa,Nebraska,010
+ncaam,winner,recorded_forecast_120m,6534647,2026-03-27T01:50:00Z,2026-03-27T05:47:01Z,Houston,Illinois,Houston,111
+ncaam,winner,recorded_forecast_120m,6534648,2026-03-27T01:51:00Z,2026-03-27T05:39:04Z,Arizona,Arizona,Arizona,111
+ncaam,winner,recorded_forecast_120m,6534644,2026-03-27T22:55:00Z,2026-03-28T04:55:02Z,Duke,Duke,Duke,111
+ncaam,winner,recorded_forecast_120m,6534645,2026-03-28T01:44:00Z,2026-03-28T05:32:01Z,UConn,UConn,UConn,111
+ncaam,winner,recorded_forecast_120m,6534653,2026-03-28T21:54:00Z,2026-03-29T02:57:01Z,Illinois,Illinois,Illinois,111
+ncaam,winner,recorded_forecast_120m,6534654,2026-03-29T00:44:00Z,2026-03-29T04:55:05Z,Arizona,Arizona,Arizona,111
+ncaam,winner,recorded_forecast_120m,6534655,2026-03-29T18:00:00Z,2026-03-29T23:15:16Z,Michigan,Michigan,Michigan,111
+ncaam,winner,recorded_forecast_120m,6534652,2026-03-29T20:50:00Z,2026-03-30T01:41:01Z,Duke,UConn,Duke,111
+ncaam,winner,recorded_forecast_120m,6534656,2026-04-04T21:54:00Z,2026-04-05T03:51:01Z,UConn,UConn,Illinois,101
+ncaam,winner,recorded_forecast_120m,6534657,2026-04-05T01:04:00Z,2026-04-05T04:44:01Z,Arizona,Michigan,Arizona,111
+ncaam,spread,earlier_feature_120m,6502684,2026-02-07T16:45:00Z,2026-02-07T19:40:02Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6503658,2026-02-07T16:45:00Z,2026-02-07T19:35:01Z,YES,NO,YES,011
+ncaam,spread,earlier_feature_120m,6504213,2026-02-07T16:45:00Z,2026-02-07T19:44:09Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6503048,2026-02-07T17:45:00Z,2026-02-07T20:33:01Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6505175,2026-02-07T17:45:00Z,2026-02-07T20:17:02Z,YES,YES,NO,000
+ncaam,spread,earlier_feature_120m,6504244,2026-02-07T18:15:00Z,2026-02-07T21:04:02Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6501770,2026-02-07T18:45:00Z,2026-02-07T23:03:01Z,YES,NO,NO,110
+ncaam,spread,earlier_feature_120m,6502391,2026-02-07T18:45:00Z,2026-02-07T22:56:02Z,YES,NO,NO,001
+ncaam,spread,earlier_feature_120m,6504307,2026-02-07T18:45:00Z,2026-02-07T21:46:07Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6504569,2026-02-07T18:45:00Z,2026-02-07T23:29:01Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6505081,2026-02-07T18:45:00Z,2026-02-07T22:28:08Z,YES,NO,NO,110
+ncaam,spread,earlier_feature_120m,6505594,2026-02-07T18:45:00Z,2026-02-07T22:21:02Z,YES,YES,NO,001
+ncaam,spread,earlier_feature_120m,6505966,2026-02-07T18:45:00Z,2026-02-07T23:13:01Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6532086,2026-02-07T18:45:00Z,2026-02-07T22:25:02Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6532431,2026-02-07T18:45:00Z,2026-02-07T21:45:01Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6503597,2026-02-07T19:15:00Z,2026-02-07T22:47:02Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6502495,2026-02-07T20:45:00Z,2026-02-08T00:08:02Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6502896,2026-02-07T20:45:00Z,2026-02-07T23:39:02Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6503279,2026-02-07T20:45:00Z,2026-02-07T23:39:07Z,YES,YES,YES,011
+ncaam,spread,earlier_feature_120m,6504066,2026-02-07T20:45:00Z,2026-02-07T23:55:01Z,YES,NO,NO,000
+ncaam,spread,earlier_feature_120m,6504928,2026-02-07T20:45:00Z,2026-02-07T23:36:01Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6505835,2026-02-07T20:45:00Z,2026-02-07T23:13:07Z,YES,YES,NO,101
+ncaam,spread,earlier_feature_120m,6534839,2026-02-07T20:45:00Z,2026-02-07T23:49:02Z,YES,YES,NO,001
+ncaam,spread,earlier_feature_120m,6505885,2026-02-07T21:15:00Z,2026-02-08T01:25:02Z,YES,NO,NO,111
+ncaam,spread,earlier_feature_120m,6501168,2026-02-07T21:45:00Z,2026-02-08T01:08:03Z,YES,YES,NO,101
+ncaam,spread,earlier_feature_120m,6501357,2026-02-07T21:45:00Z,2026-02-08T01:47:02Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6502951,2026-02-07T21:45:00Z,2026-02-08T00:34:10Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6501090,2026-02-07T22:45:00Z,2026-02-08T02:08:05Z,YES,YES,NO,011
+ncaam,spread,earlier_feature_120m,6503448,2026-02-07T22:45:00Z,2026-02-08T02:02:05Z,YES,NO,NO,000
+ncaam,spread,earlier_feature_120m,6504990,2026-02-07T22:45:00Z,2026-02-08T02:31:03Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6531191,2026-02-07T22:45:00Z,2026-02-08T01:58:08Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6502003,2026-02-07T23:45:00Z,2026-02-08T02:53:01Z,YES,NO,NO,001
+ncaam,spread,earlier_feature_120m,6504120,2026-02-07T23:45:00Z,2026-02-08T02:52:02Z,YES,NO,NO,001
+ncaam,spread,earlier_feature_120m,6505817,2026-02-07T23:45:00Z,2026-02-08T02:59:01Z,YES,YES,NO,001
+ncaam,spread,earlier_feature_120m,6506335,2026-02-08T00:45:00Z,2026-02-08T04:23:02Z,YES,NO,NO,111
+ncaam,spread,earlier_feature_120m,6531395,2026-02-08T00:45:00Z,2026-02-08T03:41:01Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6506413,2026-02-08T01:45:00Z,2026-02-08T05:18:01Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6505260,2026-02-08T04:15:00Z,2026-02-08T06:39:02Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6534594,2026-03-18T22:25:00Z,2026-03-19T07:29:45Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6534595,2026-03-19T01:00:00Z,2026-03-19T08:55:04Z,YES,NO,YES,011
+ncaam,spread,earlier_feature_120m,6534597,2026-03-19T16:00:00Z,2026-03-19T22:56:04Z,YES,NO,NO,111
+ncaam,spread,earlier_feature_120m,6534607,2026-03-19T16:25:00Z,2026-03-19T21:52:02Z,YES,YES,NO,010
+ncaam,spread,earlier_feature_120m,6534600,2026-03-19T17:15:00Z,2026-03-19T22:57:02Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6534614,2026-03-19T17:35:00Z,2026-03-19T22:46:01Z,YES,NO,NO,000
+ncaam,spread,earlier_feature_120m,6534606,2026-03-19T19:00:00Z,2026-03-19T22:48:07Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6534608,2026-03-19T22:35:00Z,2026-03-20T05:01:01Z,YES,NO,NO,111
+ncaam,spread,earlier_feature_120m,6534610,2026-03-19T23:20:00Z,2026-03-20T04:38:01Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6534626,2026-03-20T16:00:00Z,2026-03-20T21:57:01Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6534622,2026-03-20T16:25:00Z,2026-03-21T04:34:02Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6534605,2026-03-20T22:35:00Z,2026-03-21T04:19:01Z,YES,YES,NO,101
+ncaam,spread,earlier_feature_120m,6534598,2026-03-20T23:10:00Z,2026-03-21T04:28:01Z,YES,YES,NO,001
+ncaam,spread,earlier_feature_120m,6534599,2026-03-21T01:52:00Z,2026-03-21T05:16:01Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6534640,2026-03-21T15:55:00Z,2026-03-21T20:41:01Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6534635,2026-03-21T21:55:00Z,2026-03-22T02:11:15Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6534638,2026-03-21T22:55:00Z,2026-03-22T02:20:01Z,YES,NO,YES,111
+ncaam,spread,earlier_feature_120m,6534637,2026-03-22T01:30:00Z,2026-03-22T05:05:01Z,YES,NO,NO,110
+ncaam,spread,earlier_feature_120m,6534639,2026-03-22T15:55:00Z,2026-03-22T19:31:01Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6534642,2026-03-22T21:55:00Z,2026-03-23T01:59:02Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6534632,2026-03-22T22:55:00Z,2026-03-23T02:53:01Z,YES,NO,NO,001
+ncaam,spread,earlier_feature_120m,6534631,2026-03-23T00:55:00Z,2026-03-23T04:44:01Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6534646,2026-03-26T23:15:00Z,2026-03-27T02:02:02Z,YES,NO,NO,000
+ncaam,spread,earlier_feature_120m,6534647,2026-03-27T01:50:00Z,2026-03-27T05:47:01Z,YES,NO,NO,011
+ncaam,spread,earlier_feature_120m,6534648,2026-03-27T01:51:00Z,2026-03-27T05:39:04Z,YES,YES,NO,111
+ncaam,spread,earlier_feature_120m,6534644,2026-03-27T22:55:00Z,2026-03-28T04:55:02Z,YES,NO,YES,011
+ncaam,spread,earlier_feature_120m,6534645,2026-03-28T01:44:00Z,2026-03-28T05:32:01Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6534653,2026-03-28T21:54:00Z,2026-03-29T02:57:01Z,YES,YES,NO,000
+ncaam,spread,earlier_feature_120m,6534654,2026-03-29T00:44:00Z,2026-03-29T04:55:05Z,YES,YES,YES,011
+ncaam,spread,earlier_feature_120m,6534655,2026-03-29T18:00:00Z,2026-03-29T23:15:16Z,YES,YES,YES,111
+ncaam,spread,earlier_feature_120m,6534652,2026-03-29T20:50:00Z,2026-03-30T01:41:01Z,YES,NO,NO,010
+ncaam,spread,earlier_feature_120m,6534656,2026-04-04T21:54:00Z,2026-04-05T03:51:01Z,YES,NO,NO,100
+ncaam,spread,earlier_feature_120m,6534657,2026-04-05T01:04:00Z,2026-04-05T04:44:01Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6502684,2026-02-07T16:45:00Z,2026-02-07T19:40:02Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6503658,2026-02-07T16:45:00Z,2026-02-07T19:35:01Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6504213,2026-02-07T16:45:00Z,2026-02-07T19:44:09Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6503048,2026-02-07T17:45:00Z,2026-02-07T20:33:01Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6505175,2026-02-07T17:45:00Z,2026-02-07T20:17:02Z,YES,YES,NO,100
+ncaam,spread,recorded_forecast_120m,6504244,2026-02-07T18:15:00Z,2026-02-07T21:04:02Z,YES,YES,NO,001
+ncaam,spread,recorded_forecast_120m,6501770,2026-02-07T18:45:00Z,2026-02-07T23:03:01Z,YES,NO,NO,000
+ncaam,spread,recorded_forecast_120m,6502391,2026-02-07T18:45:00Z,2026-02-07T22:56:02Z,YES,NO,NO,111
+ncaam,spread,recorded_forecast_120m,6504307,2026-02-07T18:45:00Z,2026-02-07T21:46:07Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6504569,2026-02-07T18:45:00Z,2026-02-07T23:29:01Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6505081,2026-02-07T18:45:00Z,2026-02-07T22:28:08Z,YES,NO,NO,100
+ncaam,spread,recorded_forecast_120m,6505594,2026-02-07T18:45:00Z,2026-02-07T22:21:02Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6505966,2026-02-07T18:45:00Z,2026-02-07T23:13:01Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6532086,2026-02-07T18:45:00Z,2026-02-07T22:25:02Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6532431,2026-02-07T18:45:00Z,2026-02-07T21:45:01Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6503597,2026-02-07T19:15:00Z,2026-02-07T22:47:02Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6502495,2026-02-07T20:45:00Z,2026-02-08T00:08:02Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6502896,2026-02-07T20:45:00Z,2026-02-07T23:39:02Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6503279,2026-02-07T20:45:00Z,2026-02-07T23:39:07Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6504066,2026-02-07T20:45:00Z,2026-02-07T23:55:01Z,YES,NO,NO,000
+ncaam,spread,recorded_forecast_120m,6504928,2026-02-07T20:45:00Z,2026-02-07T23:36:01Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6505835,2026-02-07T20:45:00Z,2026-02-07T23:13:07Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6534839,2026-02-07T20:45:00Z,2026-02-07T23:49:02Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6505885,2026-02-07T21:15:00Z,2026-02-08T01:25:02Z,YES,NO,NO,111
+ncaam,spread,recorded_forecast_120m,6501168,2026-02-07T21:45:00Z,2026-02-08T01:08:03Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6501357,2026-02-07T21:45:00Z,2026-02-08T01:47:02Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6502951,2026-02-07T21:45:00Z,2026-02-08T00:34:10Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6501090,2026-02-07T22:45:00Z,2026-02-08T02:08:05Z,YES,YES,NO,011
+ncaam,spread,recorded_forecast_120m,6503448,2026-02-07T22:45:00Z,2026-02-08T02:02:05Z,YES,NO,NO,100
+ncaam,spread,recorded_forecast_120m,6504990,2026-02-07T22:45:00Z,2026-02-08T02:31:03Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6531191,2026-02-07T22:45:00Z,2026-02-08T01:58:08Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6502003,2026-02-07T23:45:00Z,2026-02-08T02:53:01Z,YES,NO,NO,111
+ncaam,spread,recorded_forecast_120m,6504120,2026-02-07T23:45:00Z,2026-02-08T02:52:02Z,YES,NO,NO,101
+ncaam,spread,recorded_forecast_120m,6505817,2026-02-07T23:45:00Z,2026-02-08T02:59:01Z,YES,YES,NO,101
+ncaam,spread,recorded_forecast_120m,6506335,2026-02-08T00:45:00Z,2026-02-08T04:23:02Z,YES,NO,NO,111
+ncaam,spread,recorded_forecast_120m,6531395,2026-02-08T00:45:00Z,2026-02-08T03:41:01Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6506413,2026-02-08T01:45:00Z,2026-02-08T05:18:01Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6505260,2026-02-08T04:15:00Z,2026-02-08T06:39:02Z,YES,YES,NO,011
+ncaam,spread,recorded_forecast_120m,6534594,2026-03-18T22:25:00Z,2026-03-19T07:29:45Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6534595,2026-03-19T01:00:00Z,2026-03-19T08:55:04Z,YES,NO,YES,011
+ncaam,spread,recorded_forecast_120m,6534597,2026-03-19T16:00:00Z,2026-03-19T22:56:04Z,YES,NO,NO,111
+ncaam,spread,recorded_forecast_120m,6534607,2026-03-19T16:25:00Z,2026-03-19T21:52:02Z,YES,YES,NO,010
+ncaam,spread,recorded_forecast_120m,6534600,2026-03-19T17:15:00Z,2026-03-19T22:57:02Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6534614,2026-03-19T17:35:00Z,2026-03-19T22:46:01Z,YES,NO,NO,000
+ncaam,spread,recorded_forecast_120m,6534606,2026-03-19T19:00:00Z,2026-03-19T22:48:07Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6534608,2026-03-19T22:35:00Z,2026-03-20T05:01:01Z,YES,NO,NO,111
+ncaam,spread,recorded_forecast_120m,6534610,2026-03-19T23:20:00Z,2026-03-20T04:38:01Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6534626,2026-03-20T16:00:00Z,2026-03-20T21:57:01Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6534622,2026-03-20T16:25:00Z,2026-03-21T04:34:02Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6534605,2026-03-20T22:35:00Z,2026-03-21T04:19:01Z,YES,YES,NO,101
+ncaam,spread,recorded_forecast_120m,6534598,2026-03-20T23:10:00Z,2026-03-21T04:28:01Z,YES,YES,NO,011
+ncaam,spread,recorded_forecast_120m,6534599,2026-03-21T01:52:00Z,2026-03-21T05:16:01Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6534640,2026-03-21T15:55:00Z,2026-03-21T20:41:01Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6534635,2026-03-21T21:55:00Z,2026-03-22T02:11:15Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6534638,2026-03-21T22:55:00Z,2026-03-22T02:20:01Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6534637,2026-03-22T01:30:00Z,2026-03-22T05:05:01Z,YES,NO,NO,000
+ncaam,spread,recorded_forecast_120m,6534639,2026-03-22T15:55:00Z,2026-03-22T19:31:01Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6534642,2026-03-22T21:55:00Z,2026-03-23T01:59:02Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6534632,2026-03-22T22:55:00Z,2026-03-23T02:53:01Z,YES,NO,NO,111
+ncaam,spread,recorded_forecast_120m,6534631,2026-03-23T00:55:00Z,2026-03-23T04:44:01Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6534646,2026-03-26T23:15:00Z,2026-03-27T02:02:02Z,YES,NO,NO,010
+ncaam,spread,recorded_forecast_120m,6534647,2026-03-27T01:50:00Z,2026-03-27T05:47:01Z,YES,NO,NO,111
+ncaam,spread,recorded_forecast_120m,6534648,2026-03-27T01:51:00Z,2026-03-27T05:39:04Z,YES,YES,NO,111
+ncaam,spread,recorded_forecast_120m,6534644,2026-03-27T22:55:00Z,2026-03-28T04:55:02Z,YES,NO,YES,111
+ncaam,spread,recorded_forecast_120m,6534645,2026-03-28T01:44:00Z,2026-03-28T05:32:01Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6534653,2026-03-28T21:54:00Z,2026-03-29T02:57:01Z,YES,YES,NO,010
+ncaam,spread,recorded_forecast_120m,6534654,2026-03-29T00:44:00Z,2026-03-29T04:55:05Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6534655,2026-03-29T18:00:00Z,2026-03-29T23:15:16Z,YES,YES,YES,111
+ncaam,spread,recorded_forecast_120m,6534652,2026-03-29T20:50:00Z,2026-03-30T01:41:01Z,YES,NO,NO,010
+ncaam,spread,recorded_forecast_120m,6534656,2026-04-04T21:54:00Z,2026-04-05T03:51:01Z,YES,NO,NO,110
+ncaam,spread,recorded_forecast_120m,6534657,2026-04-05T01:04:00Z,2026-04-05T04:44:01Z,YES,YES,NO,111
+ncaam,total,earlier_feature_120m,6502684,2026-02-07T16:45:00Z,2026-02-07T19:40:02Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6503658,2026-02-07T16:45:00Z,2026-02-07T19:35:01Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6504213,2026-02-07T16:45:00Z,2026-02-07T19:44:09Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6503048,2026-02-07T17:45:00Z,2026-02-07T20:33:01Z,YES,YES,YES,010
+ncaam,total,earlier_feature_120m,6505175,2026-02-07T17:45:00Z,2026-02-07T20:17:02Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6504244,2026-02-07T18:15:00Z,2026-02-07T21:04:02Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6501770,2026-02-07T18:45:00Z,2026-02-07T23:03:01Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6502330,2026-02-07T18:45:00Z,2026-02-07T21:49:02Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6502391,2026-02-07T18:45:00Z,2026-02-07T22:56:02Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6504307,2026-02-07T18:45:00Z,2026-02-07T21:46:07Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6504569,2026-02-07T18:45:00Z,2026-02-07T23:29:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6505081,2026-02-07T18:45:00Z,2026-02-07T22:28:08Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6505100,2026-02-07T18:45:00Z,2026-02-07T23:10:02Z,YES,NO,YES,110
+ncaam,total,earlier_feature_120m,6505305,2026-02-07T18:45:00Z,2026-02-07T23:00:11Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6505594,2026-02-07T18:45:00Z,2026-02-07T22:21:02Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6505966,2026-02-07T18:45:00Z,2026-02-07T23:13:01Z,YES,NO,YES,010
+ncaam,total,earlier_feature_120m,6532086,2026-02-07T18:45:00Z,2026-02-07T22:25:02Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6532431,2026-02-07T18:45:00Z,2026-02-07T21:45:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6503597,2026-02-07T19:15:00Z,2026-02-07T22:47:02Z,YES,YES,YES,110
+ncaam,total,earlier_feature_120m,6504591,2026-02-07T19:45:00Z,2026-02-07T22:41:02Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6502498,2026-02-07T20:45:00Z,2026-02-08T00:06:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6502896,2026-02-07T20:45:00Z,2026-02-07T23:39:02Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6503389,2026-02-07T20:45:00Z,2026-02-08T00:02:03Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6503866,2026-02-07T20:45:00Z,2026-02-07T23:42:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6504066,2026-02-07T20:45:00Z,2026-02-07T23:55:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6504928,2026-02-07T20:45:00Z,2026-02-07T23:36:01Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6505835,2026-02-07T20:45:00Z,2026-02-07T23:13:07Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6534839,2026-02-07T20:45:00Z,2026-02-07T23:49:02Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6505885,2026-02-07T21:15:00Z,2026-02-08T01:25:02Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6501168,2026-02-07T21:45:00Z,2026-02-08T01:08:03Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6501357,2026-02-07T21:45:00Z,2026-02-08T01:47:02Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6502951,2026-02-07T21:45:00Z,2026-02-08T00:34:10Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6529484,2026-02-07T21:45:00Z,2026-02-08T00:54:09Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6501090,2026-02-07T22:45:00Z,2026-02-08T02:08:05Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6503448,2026-02-07T22:45:00Z,2026-02-08T02:02:05Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6504990,2026-02-07T22:45:00Z,2026-02-08T02:31:03Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6530951,2026-02-07T22:45:00Z,2026-02-08T01:18:09Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6531191,2026-02-07T22:45:00Z,2026-02-08T01:58:08Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6502003,2026-02-07T23:45:00Z,2026-02-08T02:53:01Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6504120,2026-02-07T23:45:00Z,2026-02-08T02:52:02Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6505817,2026-02-07T23:45:00Z,2026-02-08T02:59:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6506335,2026-02-08T00:45:00Z,2026-02-08T04:23:02Z,YES,NO,YES,110
+ncaam,total,earlier_feature_120m,6531395,2026-02-08T00:45:00Z,2026-02-08T03:41:01Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6506413,2026-02-08T01:45:00Z,2026-02-08T05:18:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6505260,2026-02-08T04:15:00Z,2026-02-08T06:39:02Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6534594,2026-03-18T22:25:00Z,2026-03-19T07:29:45Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6534595,2026-03-19T01:00:00Z,2026-03-19T08:55:04Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6534597,2026-03-19T16:00:00Z,2026-03-19T22:56:04Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6534607,2026-03-19T16:25:00Z,2026-03-19T21:52:02Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6534600,2026-03-19T17:15:00Z,2026-03-19T22:57:02Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6534614,2026-03-19T17:35:00Z,2026-03-19T22:46:01Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6534606,2026-03-19T19:00:00Z,2026-03-19T22:48:07Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6534608,2026-03-19T22:35:00Z,2026-03-20T05:01:01Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6534610,2026-03-19T23:20:00Z,2026-03-20T04:38:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6534611,2026-03-20T02:00:00Z,2026-03-20T05:23:01Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6534617,2026-03-20T02:09:00Z,2026-03-20T05:20:05Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6534626,2026-03-20T16:00:00Z,2026-03-20T21:57:01Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6534622,2026-03-20T16:25:00Z,2026-03-21T04:34:02Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6534612,2026-03-20T17:20:00Z,2026-03-21T04:26:01Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6534605,2026-03-20T22:35:00Z,2026-03-21T04:19:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6534598,2026-03-20T23:10:00Z,2026-03-21T04:28:01Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6534619,2026-03-20T23:20:00Z,2026-03-21T04:31:03Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6534604,2026-03-21T01:28:00Z,2026-03-21T05:02:01Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6534599,2026-03-21T01:52:00Z,2026-03-21T05:16:01Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6534635,2026-03-21T21:55:00Z,2026-03-22T02:11:15Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6534638,2026-03-21T22:55:00Z,2026-03-22T02:20:01Z,YES,NO,YES,000
+ncaam,total,earlier_feature_120m,6534637,2026-03-22T01:30:00Z,2026-03-22T05:05:01Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6534639,2026-03-22T15:55:00Z,2026-03-22T19:31:01Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6534642,2026-03-22T21:55:00Z,2026-03-23T01:59:02Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6534632,2026-03-22T22:55:00Z,2026-03-23T02:53:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6534631,2026-03-23T00:55:00Z,2026-03-23T04:44:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6534646,2026-03-26T23:15:00Z,2026-03-27T02:02:02Z,YES,YES,NO,100
+ncaam,total,earlier_feature_120m,6534647,2026-03-27T01:50:00Z,2026-03-27T05:47:01Z,YES,NO,YES,110
+ncaam,total,earlier_feature_120m,6534648,2026-03-27T01:51:00Z,2026-03-27T05:39:04Z,YES,YES,NO,000
+ncaam,total,earlier_feature_120m,6534644,2026-03-27T22:55:00Z,2026-03-28T04:55:02Z,YES,YES,YES,000
+ncaam,total,earlier_feature_120m,6534654,2026-03-29T00:44:00Z,2026-03-29T04:55:05Z,YES,NO,YES,100
+ncaam,total,earlier_feature_120m,6534655,2026-03-29T18:00:00Z,2026-03-29T23:15:16Z,YES,YES,NO,100
+ncaam,total,earlier_feature_120m,6534652,2026-03-29T20:50:00Z,2026-03-30T01:41:01Z,YES,YES,YES,110
+ncaam,total,earlier_feature_120m,6534656,2026-04-04T21:54:00Z,2026-04-05T03:51:01Z,YES,NO,NO,000
+ncaam,total,earlier_feature_120m,6534657,2026-04-05T01:04:00Z,2026-04-05T04:44:01Z,YES,YES,YES,100
+ncaam,total,recorded_forecast_120m,6502684,2026-02-07T16:45:00Z,2026-02-07T19:40:02Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6503658,2026-02-07T16:45:00Z,2026-02-07T19:35:01Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6504213,2026-02-07T16:45:00Z,2026-02-07T19:44:09Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6503048,2026-02-07T17:45:00Z,2026-02-07T20:33:01Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6505175,2026-02-07T17:45:00Z,2026-02-07T20:17:02Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6504244,2026-02-07T18:15:00Z,2026-02-07T21:04:02Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6501770,2026-02-07T18:45:00Z,2026-02-07T23:03:01Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6502330,2026-02-07T18:45:00Z,2026-02-07T21:49:02Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6502391,2026-02-07T18:45:00Z,2026-02-07T22:56:02Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6504307,2026-02-07T18:45:00Z,2026-02-07T21:46:07Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6504569,2026-02-07T18:45:00Z,2026-02-07T23:29:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6505081,2026-02-07T18:45:00Z,2026-02-07T22:28:08Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6505100,2026-02-07T18:45:00Z,2026-02-07T23:10:02Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6505305,2026-02-07T18:45:00Z,2026-02-07T23:00:11Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6505594,2026-02-07T18:45:00Z,2026-02-07T22:21:02Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6505966,2026-02-07T18:45:00Z,2026-02-07T23:13:01Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6532086,2026-02-07T18:45:00Z,2026-02-07T22:25:02Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6532431,2026-02-07T18:45:00Z,2026-02-07T21:45:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6503597,2026-02-07T19:15:00Z,2026-02-07T22:47:02Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6504591,2026-02-07T19:45:00Z,2026-02-07T22:41:02Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6502498,2026-02-07T20:45:00Z,2026-02-08T00:06:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6502896,2026-02-07T20:45:00Z,2026-02-07T23:39:02Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6503389,2026-02-07T20:45:00Z,2026-02-08T00:02:03Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6503866,2026-02-07T20:45:00Z,2026-02-07T23:42:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6504066,2026-02-07T20:45:00Z,2026-02-07T23:55:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6504928,2026-02-07T20:45:00Z,2026-02-07T23:36:01Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6505835,2026-02-07T20:45:00Z,2026-02-07T23:13:07Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6534839,2026-02-07T20:45:00Z,2026-02-07T23:49:02Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6505885,2026-02-07T21:15:00Z,2026-02-08T01:25:02Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6501168,2026-02-07T21:45:00Z,2026-02-08T01:08:03Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6501357,2026-02-07T21:45:00Z,2026-02-08T01:47:02Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6502951,2026-02-07T21:45:00Z,2026-02-08T00:34:10Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6529484,2026-02-07T21:45:00Z,2026-02-08T00:54:09Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6501090,2026-02-07T22:45:00Z,2026-02-08T02:08:05Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6503448,2026-02-07T22:45:00Z,2026-02-08T02:02:05Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6504990,2026-02-07T22:45:00Z,2026-02-08T02:31:03Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6530951,2026-02-07T22:45:00Z,2026-02-08T01:18:09Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6531191,2026-02-07T22:45:00Z,2026-02-08T01:58:08Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6502003,2026-02-07T23:45:00Z,2026-02-08T02:53:01Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6504120,2026-02-07T23:45:00Z,2026-02-08T02:52:02Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6505817,2026-02-07T23:45:00Z,2026-02-08T02:59:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6506335,2026-02-08T00:45:00Z,2026-02-08T04:23:02Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6531395,2026-02-08T00:45:00Z,2026-02-08T03:41:01Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6506413,2026-02-08T01:45:00Z,2026-02-08T05:18:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6505260,2026-02-08T04:15:00Z,2026-02-08T06:39:02Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6534594,2026-03-18T22:25:00Z,2026-03-19T07:29:45Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6534595,2026-03-19T01:00:00Z,2026-03-19T08:55:04Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534597,2026-03-19T16:00:00Z,2026-03-19T22:56:04Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6534607,2026-03-19T16:25:00Z,2026-03-19T21:52:02Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6534600,2026-03-19T17:15:00Z,2026-03-19T22:57:02Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6534614,2026-03-19T17:35:00Z,2026-03-19T22:46:01Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534606,2026-03-19T19:00:00Z,2026-03-19T22:48:07Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6534608,2026-03-19T22:35:00Z,2026-03-20T05:01:01Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534610,2026-03-19T23:20:00Z,2026-03-20T04:38:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6534611,2026-03-20T02:00:00Z,2026-03-20T05:23:01Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6534617,2026-03-20T02:09:00Z,2026-03-20T05:20:05Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6534626,2026-03-20T16:00:00Z,2026-03-20T21:57:01Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534622,2026-03-20T16:25:00Z,2026-03-21T04:34:02Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6534612,2026-03-20T17:20:00Z,2026-03-21T04:26:01Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534605,2026-03-20T22:35:00Z,2026-03-21T04:19:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6534598,2026-03-20T23:10:00Z,2026-03-21T04:28:01Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6534619,2026-03-20T23:20:00Z,2026-03-21T04:31:03Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534604,2026-03-21T01:28:00Z,2026-03-21T05:02:01Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534599,2026-03-21T01:52:00Z,2026-03-21T05:16:01Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6534635,2026-03-21T21:55:00Z,2026-03-22T02:11:15Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6534638,2026-03-21T22:55:00Z,2026-03-22T02:20:01Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6534637,2026-03-22T01:30:00Z,2026-03-22T05:05:01Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6534639,2026-03-22T15:55:00Z,2026-03-22T19:31:01Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534642,2026-03-22T21:55:00Z,2026-03-23T01:59:02Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534632,2026-03-22T22:55:00Z,2026-03-23T02:53:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6534631,2026-03-23T00:55:00Z,2026-03-23T04:44:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6534646,2026-03-26T23:15:00Z,2026-03-27T02:02:02Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534647,2026-03-27T01:50:00Z,2026-03-27T05:47:01Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6534648,2026-03-27T01:51:00Z,2026-03-27T05:39:04Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534644,2026-03-27T22:55:00Z,2026-03-28T04:55:02Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6534654,2026-03-29T00:44:00Z,2026-03-29T04:55:05Z,YES,NO,YES,000
+ncaam,total,recorded_forecast_120m,6534655,2026-03-29T18:00:00Z,2026-03-29T23:15:16Z,YES,YES,NO,000
+ncaam,total,recorded_forecast_120m,6534652,2026-03-29T20:50:00Z,2026-03-30T01:41:01Z,YES,YES,YES,000
+ncaam,total,recorded_forecast_120m,6534656,2026-04-04T21:54:00Z,2026-04-05T03:51:01Z,YES,NO,NO,000
+ncaam,total,recorded_forecast_120m,6534657,2026-04-05T01:04:00Z,2026-04-05T04:44:01Z,YES,YES,YES,000
+ncaaw,winner,earlier_feature_120m,6515530,2025-12-07T16:45:00Z,2025-12-07T19:20:16Z,Kentucky,Kentucky,Kentucky,111
+ncaaw,winner,earlier_feature_120m,6516370,2025-12-07T16:45:00Z,2025-12-07T19:32:01Z,Michigan,Michigan,Michigan,111
+ncaaw,winner,earlier_feature_120m,6516166,2025-12-07T18:45:00Z,2025-12-07T21:20:00Z,Florida St.,Notre Dame,Notre Dame,000
+ncaaw,winner,earlier_feature_120m,6516980,2025-12-07T18:45:00Z,2025-12-07T21:24:02Z,Northwestern,Ohio St.,Ohio St.,000
+ncaaw,winner,earlier_feature_120m,6517280,2025-12-07T19:45:00Z,2025-12-07T22:02:04Z,UCLA,UCLA,UCLA,111
+ncaaw,winner,earlier_feature_120m,6519710,2025-12-07T19:45:00Z,2025-12-07T22:15:00Z,Baylor,Baylor,Baylor,111
+ncaaw,winner,earlier_feature_120m,6518631,2025-12-07T20:45:00Z,2025-12-08T00:07:01Z,Minnesota,Maryland,Maryland,000
+ncaaw,winner,earlier_feature_120m,6519257,2025-12-08T00:45:00Z,2025-12-08T04:16:00Z,Southern California,Southern California,Southern California,111
+ncaaw,winner,earlier_feature_120m,6518534,2026-01-07T23:15:00Z,2026-01-08T01:52:01Z,Cincinnati,Cincinnati,Iowa St.,000
+ncaaw,winner,earlier_feature_120m,6516981,2026-01-07T23:45:00Z,2026-01-08T02:28:04Z,Illinois,Ohio St.,Illinois,111
+ncaaw,winner,earlier_feature_120m,6517868,2026-01-07T23:45:00Z,2026-01-08T02:41:04Z,West Virginia,Texas Tech,West Virginia,111
+ncaaw,winner,earlier_feature_120m,6519220,2026-01-08T00:15:00Z,2026-01-08T03:29:00Z,TCU,TCU,TCU,111
+ncaaw,winner,earlier_feature_120m,6517884,2026-02-07T17:45:00Z,2026-02-07T20:24:02Z,Penn St.,Michigan St.,Michigan St.,000
+ncaaw,winner,earlier_feature_120m,6517876,2026-02-07T18:45:00Z,2026-02-07T21:30:02Z,West Virginia,West Virginia,West Virginia,111
+ncaaw,winner,earlier_feature_120m,6519912,2026-02-07T18:45:00Z,2026-02-07T21:09:02Z,Nebraska,Maryland,Maryland,000
+ncaaw,winner,earlier_feature_120m,6534661,2026-03-18T22:45:00Z,2026-03-19T01:35:03Z,Nebraska,Nebraska,Nebraska,111
+ncaaw,winner,earlier_feature_120m,6534662,2026-03-19T22:45:00Z,2026-03-20T01:39:05Z,Samford,Southern U.,Southern U.,000
+ncaaw,winner,earlier_feature_120m,6534663,2026-03-20T00:45:00Z,2026-03-20T03:50:02Z,Virginia,Virginia,Virginia,111
+ncaaw,winner,earlier_feature_120m,6534685,2026-03-20T15:15:00Z,2026-03-20T21:17:01Z,Duke,Duke,Duke,111
+ncaaw,winner,earlier_feature_120m,6534677,2026-03-20T15:45:00Z,2026-03-20T20:53:01Z,TCU,TCU,TCU,111
+ncaaw,winner,earlier_feature_120m,6534689,2026-03-20T17:15:00Z,2026-03-20T23:40:01Z,Oregon,Oregon,Oregon,111
+ncaaw,winner,earlier_feature_120m,6534676,2026-03-20T18:15:00Z,2026-03-20T21:36:01Z,Washington,Washington,Washington,111
+ncaaw,winner,earlier_feature_120m,6534666,2026-03-20T18:45:00Z,2026-03-20T22:44:01Z,Maryland,Maryland,Maryland,111
+ncaaw,winner,earlier_feature_120m,6534682,2026-03-20T19:15:00Z,2026-03-21T02:07:01Z,Ole Miss,Ole Miss,Ole Miss,111
+ncaaw,winner,earlier_feature_120m,6534667,2026-03-20T21:15:00Z,2026-03-21T01:54:01Z,North Carolina,North Carolina,North Carolina,111
+ncaaw,winner,earlier_feature_120m,6534683,2026-03-20T21:45:00Z,2026-03-21T01:37:02Z,Minnesota,Minnesota,Minnesota,111
+ncaaw,winner,earlier_feature_120m,6534674,2026-03-20T23:15:00Z,2026-03-21T03:27:01Z,Michigan St.,Michigan St.,Michigan St.,111
+ncaaw,winner,earlier_feature_120m,6534686,2026-03-21T00:15:00Z,2026-03-21T04:43:01Z,Texas Tech,Texas Tech,Texas Tech,111
+ncaaw,winner,earlier_feature_120m,6534675,2026-03-21T01:45:00Z,2026-03-21T05:46:01Z,Oklahoma,Oklahoma,Oklahoma,111
+ncaaw,winner,earlier_feature_120m,6534693,2026-03-21T15:45:00Z,2026-03-21T19:42:01Z,Louisville,Louisville,Louisville,111
+ncaaw,winner,earlier_feature_120m,6534678,2026-03-21T17:15:00Z,2026-03-21T21:07:01Z,Georgia,Virginia,Georgia,111
+ncaaw,winner,earlier_feature_120m,6534668,2026-03-21T17:45:00Z,2026-03-21T22:51:10Z,Notre Dame,Notre Dame,Notre Dame,111
+ncaaw,winner,earlier_feature_120m,6534690,2026-03-21T18:15:00Z,2026-03-21T21:58:02Z,Kentucky,Kentucky,Kentucky,111
+ncaaw,winner,earlier_feature_120m,6534692,2026-03-21T18:15:00Z,2026-03-21T23:08:01Z,Alabama,Alabama,Alabama,111
+ncaaw,winner,earlier_feature_120m,6534673,2026-03-21T19:15:00Z,2026-03-21T23:17:17Z,Clemson,Southern California,Southern California,000
+ncaaw,winner,earlier_feature_120m,6534665,2026-03-21T21:15:00Z,2026-03-22T01:14:07Z,Iowa St.,Syracuse,Iowa St.,111
+ncaaw,winner,earlier_feature_120m,6534681,2026-03-21T23:15:00Z,2026-03-22T03:42:01Z,Oklahoma St.,Oklahoma St.,Oklahoma St.,111
+ncaaw,winner,earlier_feature_120m,6534670,2026-03-22T01:15:00Z,2026-03-22T04:46:01Z,Illinois,Illinois,Illinois,111
+ncaaw,winner,earlier_feature_120m,6534697,2026-03-22T15:45:00Z,2026-03-22T20:06:02Z,North Carolina,North Carolina,North Carolina,111
+ncaaw,winner,earlier_feature_120m,6534707,2026-03-22T18:45:00Z,2026-03-23T03:38:01Z,LSU,LSU,LSU,111
+ncaaw,winner,earlier_feature_120m,6534701,2026-03-22T23:45:00Z,2026-03-23T15:42:01Z,Oklahoma,Oklahoma,Oklahoma,111
+ncaaw,winner,earlier_feature_120m,6534702,2026-03-23T01:45:00Z,2026-03-23T05:27:01Z,TCU,TCU,TCU,111
+ncaaw,winner,earlier_feature_120m,6534710,2026-03-23T15:45:00Z,2026-03-23T19:06:02Z,Louisville,Louisville,Louisville,111
+ncaaw,winner,earlier_feature_120m,6534698,2026-03-23T19:45:00Z,2026-03-23T23:49:02Z,Ohio St.,Notre Dame,Ohio St.,111
+ncaaw,winner,earlier_feature_120m,6534709,2026-03-23T20:45:00Z,2026-03-24T21:48:07Z,West Virginia,Kentucky,West Virginia,111
+ncaaw,winner,earlier_feature_120m,6534699,2026-03-23T22:45:00Z,2026-03-24T02:44:01Z,Vanderbilt,Vanderbilt,Vanderbilt,111
+ncaaw,winner,earlier_feature_120m,6534700,2026-03-23T23:45:00Z,2026-03-24T03:26:01Z,South Carolina,South Carolina,South Carolina,111
+ncaaw,winner,earlier_feature_120m,6534704,2026-03-24T01:45:00Z,2026-03-24T07:40:15Z,UCLA,UCLA,UCLA,111
+ncaaw,winner,earlier_feature_120m,6534713,2026-03-27T18:15:00Z,2026-03-28T00:18:01Z,Vanderbilt,Notre Dame,Vanderbilt,111
+ncaaw,winner,earlier_feature_120m,6534712,2026-03-27T20:45:00Z,2026-03-28T01:05:02Z,UConn,UConn,UConn,111
+ncaaw,winner,earlier_feature_120m,6534716,2026-03-27T23:15:00Z,2026-03-28T15:08:01Z,UCLA,UCLA,UCLA,111
+ncaaw,winner,earlier_feature_120m,6534717,2026-03-28T01:45:00Z,2026-03-28T04:48:01Z,LSU,Duke,LSU,111
+ncaaw,winner,earlier_feature_120m,6534719,2026-03-28T16:15:00Z,2026-03-28T21:44:01Z,Michigan,Michigan,Michigan,111
+ncaaw,winner,earlier_feature_120m,6534718,2026-03-28T18:45:00Z,2026-03-28T22:50:02Z,Texas,Texas,Texas,111
+ncaaw,winner,earlier_feature_120m,6534715,2026-03-28T23:15:00Z,2026-03-29T03:10:02Z,TCU,TCU,TCU,111
+ncaaw,winner,earlier_feature_120m,6534720,2026-03-29T16:45:00Z,2026-03-30T11:30:34Z,UConn,UConn,UConn,111
+ncaaw,winner,earlier_feature_120m,6534725,2026-04-04T01:15:00Z,2026-04-06T04:09:27Z,UCLA,UCLA,Texas,000
+ncaaw,winner,recorded_forecast_120m,6515530,2025-12-07T16:45:00Z,2025-12-07T19:20:16Z,Kentucky,Kentucky,Kentucky,111
+ncaaw,winner,recorded_forecast_120m,6516370,2025-12-07T16:45:00Z,2025-12-07T19:32:01Z,Michigan,Michigan,Michigan,111
+ncaaw,winner,recorded_forecast_120m,6516166,2025-12-07T18:45:00Z,2025-12-07T21:20:00Z,Florida St.,Notre Dame,Notre Dame,000
+ncaaw,winner,recorded_forecast_120m,6516980,2025-12-07T18:45:00Z,2025-12-07T21:24:02Z,Northwestern,Ohio St.,Ohio St.,000
+ncaaw,winner,recorded_forecast_120m,6517280,2025-12-07T19:45:00Z,2025-12-07T22:02:04Z,UCLA,UCLA,UCLA,111
+ncaaw,winner,recorded_forecast_120m,6519710,2025-12-07T19:45:00Z,2025-12-07T22:15:00Z,Baylor,Baylor,Baylor,111
+ncaaw,winner,recorded_forecast_120m,6518631,2025-12-07T20:45:00Z,2025-12-08T00:07:01Z,Minnesota,Maryland,Maryland,000
+ncaaw,winner,recorded_forecast_120m,6519257,2025-12-08T00:45:00Z,2025-12-08T04:16:00Z,Southern California,Southern California,Southern California,111
+ncaaw,winner,recorded_forecast_120m,6518534,2026-01-07T23:15:00Z,2026-01-08T01:52:01Z,Cincinnati,Cincinnati,Iowa St.,000
+ncaaw,winner,recorded_forecast_120m,6516981,2026-01-07T23:45:00Z,2026-01-08T02:28:04Z,Illinois,Ohio St.,Illinois,111
+ncaaw,winner,recorded_forecast_120m,6517868,2026-01-07T23:45:00Z,2026-01-08T02:41:04Z,West Virginia,Texas Tech,West Virginia,111
+ncaaw,winner,recorded_forecast_120m,6519220,2026-01-08T00:15:00Z,2026-01-08T03:29:00Z,TCU,TCU,TCU,111
+ncaaw,winner,recorded_forecast_120m,6517884,2026-02-07T17:45:00Z,2026-02-07T20:24:02Z,Penn St.,Michigan St.,Michigan St.,000
+ncaaw,winner,recorded_forecast_120m,6517876,2026-02-07T18:45:00Z,2026-02-07T21:30:02Z,West Virginia,West Virginia,West Virginia,111
+ncaaw,winner,recorded_forecast_120m,6519912,2026-02-07T18:45:00Z,2026-02-07T21:09:02Z,Nebraska,Maryland,Maryland,000
+ncaaw,winner,recorded_forecast_120m,6534661,2026-03-18T22:45:00Z,2026-03-19T01:35:03Z,Nebraska,Nebraska,Nebraska,111
+ncaaw,winner,recorded_forecast_120m,6534662,2026-03-19T22:45:00Z,2026-03-20T01:39:05Z,Samford,Southern U.,Southern U.,000
+ncaaw,winner,recorded_forecast_120m,6534663,2026-03-20T00:45:00Z,2026-03-20T03:50:02Z,Virginia,Virginia,Virginia,111
+ncaaw,winner,recorded_forecast_120m,6534685,2026-03-20T15:15:00Z,2026-03-20T21:17:01Z,Duke,Duke,Duke,111
+ncaaw,winner,recorded_forecast_120m,6534677,2026-03-20T15:45:00Z,2026-03-20T20:53:01Z,TCU,TCU,TCU,111
+ncaaw,winner,recorded_forecast_120m,6534689,2026-03-20T17:15:00Z,2026-03-20T23:40:01Z,Oregon,Oregon,Oregon,111
+ncaaw,winner,recorded_forecast_120m,6534676,2026-03-20T18:15:00Z,2026-03-20T21:36:01Z,Washington,Washington,Washington,111
+ncaaw,winner,recorded_forecast_120m,6534666,2026-03-20T18:45:00Z,2026-03-20T22:44:01Z,Maryland,Maryland,Maryland,111
+ncaaw,winner,recorded_forecast_120m,6534682,2026-03-20T19:15:00Z,2026-03-21T02:07:01Z,Ole Miss,Ole Miss,Ole Miss,111
+ncaaw,winner,recorded_forecast_120m,6534667,2026-03-20T21:15:00Z,2026-03-21T01:54:01Z,North Carolina,North Carolina,North Carolina,111
+ncaaw,winner,recorded_forecast_120m,6534683,2026-03-20T21:45:00Z,2026-03-21T01:37:02Z,Minnesota,Minnesota,Minnesota,111
+ncaaw,winner,recorded_forecast_120m,6534674,2026-03-20T23:15:00Z,2026-03-21T03:27:01Z,Michigan St.,Michigan St.,Michigan St.,111
+ncaaw,winner,recorded_forecast_120m,6534686,2026-03-21T00:15:00Z,2026-03-21T04:43:01Z,Texas Tech,Texas Tech,Texas Tech,111
+ncaaw,winner,recorded_forecast_120m,6534675,2026-03-21T01:45:00Z,2026-03-21T05:46:01Z,Oklahoma,Oklahoma,Oklahoma,111
+ncaaw,winner,recorded_forecast_120m,6534693,2026-03-21T15:45:00Z,2026-03-21T19:42:01Z,Louisville,Louisville,Louisville,111
+ncaaw,winner,recorded_forecast_120m,6534678,2026-03-21T17:15:00Z,2026-03-21T21:07:01Z,Georgia,Virginia,Georgia,111
+ncaaw,winner,recorded_forecast_120m,6534668,2026-03-21T17:45:00Z,2026-03-21T22:51:10Z,Notre Dame,Notre Dame,Notre Dame,111
+ncaaw,winner,recorded_forecast_120m,6534690,2026-03-21T18:15:00Z,2026-03-21T21:58:02Z,Kentucky,Kentucky,Kentucky,111
+ncaaw,winner,recorded_forecast_120m,6534692,2026-03-21T18:15:00Z,2026-03-21T23:08:01Z,Alabama,Alabama,Alabama,111
+ncaaw,winner,recorded_forecast_120m,6534673,2026-03-21T19:15:00Z,2026-03-21T23:17:17Z,Clemson,Southern California,Southern California,000
+ncaaw,winner,recorded_forecast_120m,6534665,2026-03-21T21:15:00Z,2026-03-22T01:14:07Z,Iowa St.,Syracuse,Iowa St.,111
+ncaaw,winner,recorded_forecast_120m,6534681,2026-03-21T23:15:00Z,2026-03-22T03:42:01Z,Oklahoma St.,Oklahoma St.,Oklahoma St.,111
+ncaaw,winner,recorded_forecast_120m,6534670,2026-03-22T01:15:00Z,2026-03-22T04:46:01Z,Illinois,Illinois,Illinois,111
+ncaaw,winner,recorded_forecast_120m,6534697,2026-03-22T15:45:00Z,2026-03-22T20:06:02Z,North Carolina,North Carolina,North Carolina,111
+ncaaw,winner,recorded_forecast_120m,6534707,2026-03-22T18:45:00Z,2026-03-23T03:38:01Z,LSU,LSU,LSU,111
+ncaaw,winner,recorded_forecast_120m,6534701,2026-03-22T23:45:00Z,2026-03-23T15:42:01Z,Oklahoma,Oklahoma,Oklahoma,111
+ncaaw,winner,recorded_forecast_120m,6534702,2026-03-23T01:45:00Z,2026-03-23T05:27:01Z,TCU,TCU,TCU,111
+ncaaw,winner,recorded_forecast_120m,6534710,2026-03-23T15:45:00Z,2026-03-23T19:06:02Z,Louisville,Louisville,Louisville,111
+ncaaw,winner,recorded_forecast_120m,6534698,2026-03-23T19:45:00Z,2026-03-23T23:49:02Z,Ohio St.,Notre Dame,Ohio St.,111
+ncaaw,winner,recorded_forecast_120m,6534709,2026-03-23T20:45:00Z,2026-03-24T21:48:07Z,West Virginia,Kentucky,West Virginia,111
+ncaaw,winner,recorded_forecast_120m,6534699,2026-03-23T22:45:00Z,2026-03-24T02:44:01Z,Vanderbilt,Vanderbilt,Vanderbilt,111
+ncaaw,winner,recorded_forecast_120m,6534700,2026-03-23T23:45:00Z,2026-03-24T03:26:01Z,South Carolina,South Carolina,South Carolina,111
+ncaaw,winner,recorded_forecast_120m,6534704,2026-03-24T01:45:00Z,2026-03-24T07:40:15Z,UCLA,UCLA,UCLA,111
+ncaaw,winner,recorded_forecast_120m,6534713,2026-03-27T18:15:00Z,2026-03-28T00:18:01Z,Vanderbilt,Notre Dame,Vanderbilt,111
+ncaaw,winner,recorded_forecast_120m,6534712,2026-03-27T20:45:00Z,2026-03-28T01:05:02Z,UConn,UConn,UConn,111
+ncaaw,winner,recorded_forecast_120m,6534716,2026-03-27T23:15:00Z,2026-03-28T15:08:01Z,UCLA,UCLA,UCLA,111
+ncaaw,winner,recorded_forecast_120m,6534717,2026-03-28T01:45:00Z,2026-03-28T04:48:01Z,LSU,Duke,LSU,111
+ncaaw,winner,recorded_forecast_120m,6534719,2026-03-28T16:15:00Z,2026-03-28T21:44:01Z,Michigan,Michigan,Michigan,111
+ncaaw,winner,recorded_forecast_120m,6534718,2026-03-28T18:45:00Z,2026-03-28T22:50:02Z,Texas,Texas,Texas,111
+ncaaw,winner,recorded_forecast_120m,6534715,2026-03-28T23:15:00Z,2026-03-29T03:10:02Z,TCU,TCU,TCU,111
+ncaaw,winner,recorded_forecast_120m,6534720,2026-03-29T16:45:00Z,2026-03-30T11:30:34Z,UConn,UConn,UConn,111
+ncaaw,winner,recorded_forecast_120m,6534725,2026-04-04T01:15:00Z,2026-04-06T04:09:27Z,UCLA,UCLA,Texas,000
+ncaaw,spread,earlier_feature_120m,6534662,2026-03-19T22:45:00Z,2026-03-20T01:39:05Z,YES,YES,YES,111
+ncaaw,spread,earlier_feature_120m,6534663,2026-03-20T00:45:00Z,2026-03-20T03:50:02Z,YES,NO,YES,111
+ncaaw,spread,earlier_feature_120m,6534689,2026-03-20T17:15:00Z,2026-03-20T23:40:01Z,YES,YES,NO,000
+ncaaw,spread,earlier_feature_120m,6534676,2026-03-20T18:15:00Z,2026-03-20T21:36:01Z,YES,YES,YES,111
+ncaaw,spread,earlier_feature_120m,6534682,2026-03-20T19:15:00Z,2026-03-21T02:07:01Z,YES,YES,YES,111
+ncaaw,spread,earlier_feature_120m,6534686,2026-03-21T00:15:00Z,2026-03-21T04:43:01Z,YES,YES,NO,111
+ncaaw,spread,earlier_feature_120m,6534678,2026-03-21T17:15:00Z,2026-03-21T21:07:01Z,YES,NO,YES,111
+ncaaw,spread,earlier_feature_120m,6534668,2026-03-21T17:45:00Z,2026-03-21T22:51:10Z,YES,YES,YES,111
+ncaaw,spread,earlier_feature_120m,6534692,2026-03-21T18:15:00Z,2026-03-21T23:08:01Z,YES,YES,NO,000
+ncaaw,spread,earlier_feature_120m,6534673,2026-03-21T19:15:00Z,2026-03-21T23:17:17Z,YES,NO,YES,011
+ncaaw,spread,earlier_feature_120m,6534665,2026-03-21T21:15:00Z,2026-03-22T01:14:07Z,YES,NO,NO,000
+ncaaw,spread,earlier_feature_120m,6534681,2026-03-21T23:15:00Z,2026-03-22T03:42:01Z,YES,YES,YES,111
+ncaaw,spread,earlier_feature_120m,6534670,2026-03-22T01:15:00Z,2026-03-22T04:46:01Z,YES,YES,YES,111
+ncaaw,spread,earlier_feature_120m,6534697,2026-03-22T15:45:00Z,2026-03-22T20:06:02Z,YES,YES,NO,101
+ncaaw,spread,earlier_feature_120m,6534701,2026-03-22T23:45:00Z,2026-03-23T15:42:01Z,YES,NO,NO,110
+ncaaw,spread,earlier_feature_120m,6534702,2026-03-23T01:45:00Z,2026-03-23T05:27:01Z,YES,NO,NO,000
+ncaaw,spread,earlier_feature_120m,6534710,2026-03-23T15:45:00Z,2026-03-23T19:06:02Z,YES,NO,YES,000
+ncaaw,spread,earlier_feature_120m,6534698,2026-03-23T19:45:00Z,2026-03-23T23:49:02Z,YES,NO,YES,011
+ncaaw,spread,earlier_feature_120m,6534709,2026-03-23T20:45:00Z,2026-03-24T21:48:07Z,YES,NO,NO,111
+ncaaw,spread,earlier_feature_120m,6534699,2026-03-23T22:45:00Z,2026-03-24T02:44:01Z,YES,YES,NO,110
+ncaaw,spread,earlier_feature_120m,6534713,2026-03-27T18:15:00Z,2026-03-28T00:18:01Z,YES,NO,NO,000
+ncaaw,spread,earlier_feature_120m,6534717,2026-03-28T01:45:00Z,2026-03-28T04:48:01Z,YES,NO,NO,110
+ncaaw,spread,earlier_feature_120m,6534719,2026-03-28T16:15:00Z,2026-03-28T21:44:01Z,YES,YES,YES,111
+ncaaw,spread,earlier_feature_120m,6534715,2026-03-28T23:15:00Z,2026-03-29T03:10:02Z,YES,YES,NO,000
+ncaaw,spread,earlier_feature_120m,6534725,2026-04-04T01:15:00Z,2026-04-06T04:09:27Z,YES,NO,NO,000
+ncaaw,spread,recorded_forecast_120m,6534662,2026-03-19T22:45:00Z,2026-03-20T01:39:05Z,YES,YES,YES,111
+ncaaw,spread,recorded_forecast_120m,6534663,2026-03-20T00:45:00Z,2026-03-20T03:50:02Z,YES,NO,YES,111
+ncaaw,spread,recorded_forecast_120m,6534689,2026-03-20T17:15:00Z,2026-03-20T23:40:01Z,YES,YES,NO,000
+ncaaw,spread,recorded_forecast_120m,6534676,2026-03-20T18:15:00Z,2026-03-20T21:36:01Z,YES,YES,YES,111
+ncaaw,spread,recorded_forecast_120m,6534682,2026-03-20T19:15:00Z,2026-03-21T02:07:01Z,YES,YES,YES,111
+ncaaw,spread,recorded_forecast_120m,6534686,2026-03-21T00:15:00Z,2026-03-21T04:43:01Z,YES,YES,NO,111
+ncaaw,spread,recorded_forecast_120m,6534678,2026-03-21T17:15:00Z,2026-03-21T21:07:01Z,YES,NO,YES,111
+ncaaw,spread,recorded_forecast_120m,6534668,2026-03-21T17:45:00Z,2026-03-21T22:51:10Z,YES,YES,YES,111
+ncaaw,spread,recorded_forecast_120m,6534692,2026-03-21T18:15:00Z,2026-03-21T23:08:01Z,YES,YES,NO,000
+ncaaw,spread,recorded_forecast_120m,6534673,2026-03-21T19:15:00Z,2026-03-21T23:17:17Z,YES,NO,YES,011
+ncaaw,spread,recorded_forecast_120m,6534665,2026-03-21T21:15:00Z,2026-03-22T01:14:07Z,YES,NO,NO,000
+ncaaw,spread,recorded_forecast_120m,6534681,2026-03-21T23:15:00Z,2026-03-22T03:42:01Z,YES,YES,YES,111
+ncaaw,spread,recorded_forecast_120m,6534670,2026-03-22T01:15:00Z,2026-03-22T04:46:01Z,YES,YES,YES,111
+ncaaw,spread,recorded_forecast_120m,6534697,2026-03-22T15:45:00Z,2026-03-22T20:06:02Z,YES,YES,NO,111
+ncaaw,spread,recorded_forecast_120m,6534701,2026-03-22T23:45:00Z,2026-03-23T15:42:01Z,YES,NO,NO,100
+ncaaw,spread,recorded_forecast_120m,6534702,2026-03-23T01:45:00Z,2026-03-23T05:27:01Z,YES,NO,NO,000
+ncaaw,spread,recorded_forecast_120m,6534710,2026-03-23T15:45:00Z,2026-03-23T19:06:02Z,YES,NO,YES,010
+ncaaw,spread,recorded_forecast_120m,6534698,2026-03-23T19:45:00Z,2026-03-23T23:49:02Z,YES,NO,YES,111
+ncaaw,spread,recorded_forecast_120m,6534709,2026-03-23T20:45:00Z,2026-03-24T21:48:07Z,YES,NO,NO,111
+ncaaw,spread,recorded_forecast_120m,6534699,2026-03-23T22:45:00Z,2026-03-24T02:44:01Z,YES,YES,NO,000
+ncaaw,spread,recorded_forecast_120m,6534713,2026-03-27T18:15:00Z,2026-03-28T00:18:01Z,YES,NO,NO,000
+ncaaw,spread,recorded_forecast_120m,6534717,2026-03-28T01:45:00Z,2026-03-28T04:48:01Z,YES,NO,NO,000
+ncaaw,spread,recorded_forecast_120m,6534719,2026-03-28T16:15:00Z,2026-03-28T21:44:01Z,YES,YES,YES,111
+ncaaw,spread,recorded_forecast_120m,6534715,2026-03-28T23:15:00Z,2026-03-29T03:10:02Z,YES,YES,NO,000
+ncaaw,spread,recorded_forecast_120m,6534725,2026-04-04T01:15:00Z,2026-04-06T04:09:27Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534661,2026-03-18T22:45:00Z,2026-03-19T01:35:03Z,YES,NO,YES,111
+ncaaw,total,earlier_feature_120m,6534662,2026-03-19T22:45:00Z,2026-03-20T01:39:05Z,YES,YES,NO,000
+ncaaw,total,earlier_feature_120m,6534663,2026-03-20T00:45:00Z,2026-03-20T03:50:02Z,YES,NO,YES,111
+ncaaw,total,earlier_feature_120m,6534685,2026-03-20T15:15:00Z,2026-03-20T21:17:01Z,YES,YES,NO,000
+ncaaw,total,earlier_feature_120m,6534677,2026-03-20T15:45:00Z,2026-03-20T20:53:01Z,YES,NO,YES,111
+ncaaw,total,earlier_feature_120m,6534689,2026-03-20T17:15:00Z,2026-03-20T23:40:01Z,YES,NO,NO,010
+ncaaw,total,earlier_feature_120m,6534676,2026-03-20T18:15:00Z,2026-03-20T21:36:01Z,YES,NO,NO,110
+ncaaw,total,earlier_feature_120m,6534666,2026-03-20T18:45:00Z,2026-03-20T22:44:01Z,YES,YES,YES,111
+ncaaw,total,earlier_feature_120m,6534682,2026-03-20T19:15:00Z,2026-03-21T02:07:01Z,YES,YES,NO,010
+ncaaw,total,earlier_feature_120m,6534695,2026-03-20T21:15:00Z,2026-03-21T02:19:01Z,YES,YES,NO,000
+ncaaw,total,earlier_feature_120m,6534683,2026-03-20T21:45:00Z,2026-03-21T01:37:02Z,YES,YES,NO,000
+ncaaw,total,earlier_feature_120m,6534687,2026-03-20T21:45:00Z,2026-03-21T01:43:03Z,YES,YES,NO,000
+ncaaw,total,earlier_feature_120m,6534674,2026-03-20T23:15:00Z,2026-03-21T03:27:01Z,YES,NO,YES,111
+ncaaw,total,earlier_feature_120m,6534686,2026-03-21T00:15:00Z,2026-03-21T04:43:01Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534675,2026-03-21T01:45:00Z,2026-03-21T05:46:01Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534669,2026-03-21T15:15:00Z,2026-03-21T20:34:03Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534693,2026-03-21T15:45:00Z,2026-03-21T19:42:01Z,YES,YES,YES,111
+ncaaw,total,earlier_feature_120m,6534678,2026-03-21T17:15:00Z,2026-03-21T21:07:01Z,YES,YES,NO,010
+ncaaw,total,earlier_feature_120m,6534668,2026-03-21T17:45:00Z,2026-03-21T22:51:10Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534690,2026-03-21T18:15:00Z,2026-03-21T21:58:02Z,YES,NO,YES,111
+ncaaw,total,earlier_feature_120m,6534692,2026-03-21T18:15:00Z,2026-03-21T23:08:01Z,YES,YES,YES,111
+ncaaw,total,earlier_feature_120m,6534664,2026-03-21T18:45:00Z,2026-03-21T23:45:01Z,YES,YES,YES,111
+ncaaw,total,earlier_feature_120m,6534679,2026-03-21T19:45:00Z,2026-03-22T00:02:01Z,YES,NO,YES,111
+ncaaw,total,earlier_feature_120m,6534665,2026-03-21T21:15:00Z,2026-03-22T01:14:07Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534671,2026-03-21T22:45:00Z,2026-03-22T02:25:01Z,YES,YES,YES,111
+ncaaw,total,earlier_feature_120m,6534681,2026-03-21T23:15:00Z,2026-03-22T03:42:01Z,YES,YES,YES,111
+ncaaw,total,earlier_feature_120m,6534670,2026-03-22T01:15:00Z,2026-03-22T04:46:01Z,YES,NO,NO,010
+ncaaw,total,earlier_feature_120m,6534680,2026-03-22T01:45:00Z,2026-03-22T05:22:01Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534697,2026-03-22T15:45:00Z,2026-03-22T20:06:02Z,YES,YES,YES,111
+ncaaw,total,earlier_feature_120m,6534707,2026-03-22T18:45:00Z,2026-03-23T03:38:01Z,YES,YES,NO,000
+ncaaw,total,earlier_feature_120m,6534701,2026-03-22T23:45:00Z,2026-03-23T15:42:01Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534702,2026-03-23T01:45:00Z,2026-03-23T05:27:01Z,YES,NO,YES,011
+ncaaw,total,earlier_feature_120m,6534710,2026-03-23T15:45:00Z,2026-03-23T19:06:02Z,YES,YES,NO,100
+ncaaw,total,earlier_feature_120m,6534698,2026-03-23T19:45:00Z,2026-03-23T23:49:02Z,YES,YES,NO,100
+ncaaw,total,earlier_feature_120m,6534709,2026-03-23T20:45:00Z,2026-03-24T21:48:07Z,YES,YES,YES,111
+ncaaw,total,earlier_feature_120m,6534696,2026-03-23T21:45:00Z,2026-03-24T01:13:01Z,YES,YES,YES,001
+ncaaw,total,earlier_feature_120m,6534699,2026-03-23T22:45:00Z,2026-03-24T02:44:01Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534700,2026-03-23T23:45:00Z,2026-03-24T03:26:01Z,YES,YES,NO,110
+ncaaw,total,earlier_feature_120m,6534704,2026-03-24T01:45:00Z,2026-03-24T07:40:15Z,YES,YES,NO,110
+ncaaw,total,earlier_feature_120m,6534713,2026-03-27T18:15:00Z,2026-03-28T00:18:01Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534712,2026-03-27T20:45:00Z,2026-03-28T01:05:02Z,YES,NO,YES,010
+ncaaw,total,earlier_feature_120m,6534717,2026-03-28T01:45:00Z,2026-03-28T04:48:01Z,YES,YES,NO,100
+ncaaw,total,earlier_feature_120m,6534719,2026-03-28T16:15:00Z,2026-03-28T21:44:01Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534718,2026-03-28T18:45:00Z,2026-03-28T22:50:02Z,YES,NO,NO,000
+ncaaw,total,earlier_feature_120m,6534715,2026-03-28T23:15:00Z,2026-03-29T03:10:02Z,YES,YES,NO,111
+ncaaw,total,earlier_feature_120m,6534720,2026-03-29T16:45:00Z,2026-03-30T11:30:34Z,YES,NO,YES,001
+ncaaw,total,earlier_feature_120m,6534725,2026-04-04T01:15:00Z,2026-04-06T04:09:27Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534661,2026-03-18T22:45:00Z,2026-03-19T01:35:03Z,YES,NO,YES,111
+ncaaw,total,recorded_forecast_120m,6534662,2026-03-19T22:45:00Z,2026-03-20T01:39:05Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534663,2026-03-20T00:45:00Z,2026-03-20T03:50:02Z,YES,NO,YES,111
+ncaaw,total,recorded_forecast_120m,6534685,2026-03-20T15:15:00Z,2026-03-20T21:17:01Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534677,2026-03-20T15:45:00Z,2026-03-20T20:53:01Z,YES,NO,YES,111
+ncaaw,total,recorded_forecast_120m,6534689,2026-03-20T17:15:00Z,2026-03-20T23:40:01Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534676,2026-03-20T18:15:00Z,2026-03-20T21:36:01Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534666,2026-03-20T18:45:00Z,2026-03-20T22:44:01Z,YES,YES,YES,111
+ncaaw,total,recorded_forecast_120m,6534682,2026-03-20T19:15:00Z,2026-03-21T02:07:01Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534695,2026-03-20T21:15:00Z,2026-03-21T02:19:01Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534683,2026-03-20T21:45:00Z,2026-03-21T01:37:02Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534687,2026-03-20T21:45:00Z,2026-03-21T01:43:03Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534674,2026-03-20T23:15:00Z,2026-03-21T03:27:01Z,YES,NO,YES,111
+ncaaw,total,recorded_forecast_120m,6534686,2026-03-21T00:15:00Z,2026-03-21T04:43:01Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534675,2026-03-21T01:45:00Z,2026-03-21T05:46:01Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534669,2026-03-21T15:15:00Z,2026-03-21T20:34:03Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534693,2026-03-21T15:45:00Z,2026-03-21T19:42:01Z,YES,YES,YES,111
+ncaaw,total,recorded_forecast_120m,6534678,2026-03-21T17:15:00Z,2026-03-21T21:07:01Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534668,2026-03-21T17:45:00Z,2026-03-21T22:51:10Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534690,2026-03-21T18:15:00Z,2026-03-21T21:58:02Z,YES,NO,YES,111
+ncaaw,total,recorded_forecast_120m,6534692,2026-03-21T18:15:00Z,2026-03-21T23:08:01Z,YES,YES,YES,111
+ncaaw,total,recorded_forecast_120m,6534664,2026-03-21T18:45:00Z,2026-03-21T23:45:01Z,YES,YES,YES,111
+ncaaw,total,recorded_forecast_120m,6534679,2026-03-21T19:45:00Z,2026-03-22T00:02:01Z,YES,NO,YES,111
+ncaaw,total,recorded_forecast_120m,6534665,2026-03-21T21:15:00Z,2026-03-22T01:14:07Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534671,2026-03-21T22:45:00Z,2026-03-22T02:25:01Z,YES,YES,YES,111
+ncaaw,total,recorded_forecast_120m,6534681,2026-03-21T23:15:00Z,2026-03-22T03:42:01Z,YES,YES,YES,111
+ncaaw,total,recorded_forecast_120m,6534670,2026-03-22T01:15:00Z,2026-03-22T04:46:01Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534680,2026-03-22T01:45:00Z,2026-03-22T05:22:01Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534697,2026-03-22T15:45:00Z,2026-03-22T20:06:02Z,YES,YES,YES,111
+ncaaw,total,recorded_forecast_120m,6534707,2026-03-22T18:45:00Z,2026-03-23T03:38:01Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534701,2026-03-22T23:45:00Z,2026-03-23T15:42:01Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534702,2026-03-23T01:45:00Z,2026-03-23T05:27:01Z,YES,NO,YES,111
+ncaaw,total,recorded_forecast_120m,6534710,2026-03-23T15:45:00Z,2026-03-23T19:06:02Z,YES,YES,NO,100
+ncaaw,total,recorded_forecast_120m,6534698,2026-03-23T19:45:00Z,2026-03-23T23:49:02Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534709,2026-03-23T20:45:00Z,2026-03-24T21:48:07Z,YES,YES,YES,011
+ncaaw,total,recorded_forecast_120m,6534696,2026-03-23T21:45:00Z,2026-03-24T01:13:01Z,YES,YES,YES,111
+ncaaw,total,recorded_forecast_120m,6534699,2026-03-23T22:45:00Z,2026-03-24T02:44:01Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534700,2026-03-23T23:45:00Z,2026-03-24T03:26:01Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534704,2026-03-24T01:45:00Z,2026-03-24T07:40:15Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534713,2026-03-27T18:15:00Z,2026-03-28T00:18:01Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534712,2026-03-27T20:45:00Z,2026-03-28T01:05:02Z,YES,NO,YES,010
+ncaaw,total,recorded_forecast_120m,6534717,2026-03-28T01:45:00Z,2026-03-28T04:48:01Z,YES,YES,NO,000
+ncaaw,total,recorded_forecast_120m,6534719,2026-03-28T16:15:00Z,2026-03-28T21:44:01Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534718,2026-03-28T18:45:00Z,2026-03-28T22:50:02Z,YES,NO,NO,000
+ncaaw,total,recorded_forecast_120m,6534715,2026-03-28T23:15:00Z,2026-03-29T03:10:02Z,YES,YES,NO,101
+ncaaw,total,recorded_forecast_120m,6534720,2026-03-29T16:45:00Z,2026-03-30T11:30:34Z,YES,NO,YES,111
+ncaaw,total,recorded_forecast_120m,6534725,2026-04-04T01:15:00Z,2026-04-06T04:09:27Z,YES,NO,NO,000
