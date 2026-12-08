@@ -1,0 +1,196 @@
+{
+  "eligible_families": {
+    "spread": 10,
+    "total": 10,
+    "winner": 10
+  },
+  "graded_rows": 6120,
+  "independently_issued": 0,
+  "pricing": "exact observed first, otherwise latest positive pre-cutoff provider snapshot",
+  "prior_season": "2025-26",
+  "protocol_commit": "f7f6d2d8ce82581812e511b45348fa8968384274",
+  "selection_exposed_design": true,
+  "totals": [
+    {
+      "correct": 225,
+      "graded": 340,
+      "kalshi_correct": 226,
+      "kalshi_only": 10,
+      "lane": "recorded_pregame",
+      "market": "winner",
+      "model_only": 9,
+      "policy": "weekly_elected"
+    },
+    {
+      "correct": 225,
+      "graded": 340,
+      "kalshi_correct": 226,
+      "kalshi_only": 9,
+      "lane": "recorded_pregame",
+      "market": "winner",
+      "model_only": 8,
+      "policy": "family_majority"
+    },
+    {
+      "correct": 221,
+      "graded": 340,
+      "kalshi_correct": 226,
+      "kalshi_only": 11,
+      "lane": "recorded_pregame",
+      "market": "winner",
+      "model_only": 6,
+      "policy": "historical_champion"
+    },
+    {
+      "correct": 211,
+      "graded": 340,
+      "kalshi_correct": 226,
+      "kalshi_only": 37,
+      "lane": "chronological_archive",
+      "market": "winner",
+      "model_only": 22,
+      "policy": "weekly_elected"
+    },
+    {
+      "correct": 210,
+      "graded": 340,
+      "kalshi_correct": 226,
+      "kalshi_only": 38,
+      "lane": "chronological_archive",
+      "market": "winner",
+      "model_only": 22,
+      "policy": "family_majority"
+    },
+    {
+      "correct": 205,
+      "graded": 340,
+      "kalshi_correct": 226,
+      "kalshi_only": 42,
+      "lane": "chronological_archive",
+      "market": "winner",
+      "model_only": 21,
+      "policy": "historical_champion"
+    },
+    {
+      "correct": 175,
+      "graded": 340,
+      "kalshi_correct": 185,
+      "kalshi_only": 34,
+      "lane": "recorded_pregame",
+      "market": "spread",
+      "model_only": 24,
+      "policy": "weekly_elected"
+    },
+    {
+      "correct": 176,
+      "graded": 340,
+      "kalshi_correct": 185,
+      "kalshi_only": 30,
+      "lane": "recorded_pregame",
+      "market": "spread",
+      "model_only": 21,
+      "policy": "family_majority"
+    },
+    {
+      "correct": 171,
+      "graded": 340,
+      "kalshi_correct": 185,
+      "kalshi_only": 35,
+      "lane": "recorded_pregame",
+      "market": "spread",
+      "model_only": 21,
+      "policy": "historical_champion"
+    },
+    {
+      "correct": 174,
+      "graded": 340,
+      "kalshi_correct": 185,
+      "kalshi_only": 89,
+      "lane": "chronological_archive",
+      "market": "spread",
+      "model_only": 78,
+      "policy": "weekly_elected"
+    },
+    {
+      "correct": 168,
+      "graded": 340,
+      "kalshi_correct": 185,
+      "kalshi_only": 89,
+      "lane": "chronological_archive",
+      "market": "spread",
+      "model_only": 72,
+      "policy": "family_majority"
+    },
+    {
+      "correct": 162,
+      "graded": 340,
+      "kalshi_correct": 185,
+      "kalshi_only": 97,
+      "lane": "chronological_archive",
+      "market": "spread",
+      "model_only": 74,
+      "policy": "historical_champion"
+    },
+    {
+      "correct": 197,
+      "graded": 340,
+      "kalshi_correct": 195,
+      "kalshi_only": 23,
+      "lane": "recorded_pregame",
+      "market": "total",
+      "model_only": 25,
+      "policy": "weekly_elected"
+    },
+    {
+      "correct": 199,
+      "graded": 340,
+      "kalshi_correct": 195,
+      "kalshi_only": 23,
+      "lane": "recorded_pregame",
+      "market": "total",
+      "model_only": 27,
+      "policy": "family_majority"
+    },
+    {
+      "correct": 194,
+      "graded": 340,
+      "kalshi_correct": 195,
+      "kalshi_only": 27,
+      "lane": "recorded_pregame",
+      "market": "total",
+      "model_only": 26,
+      "policy": "historical_champion"
+    },
+    {
+      "correct": 184,
+      "graded": 340,
+      "kalshi_correct": 195,
+      "kalshi_only": 79,
+      "lane": "chronological_archive",
+      "market": "total",
+      "model_only": 68,
+      "policy": "weekly_elected"
+    },
+    {
+      "correct": 186,
+      "graded": 340,
+      "kalshi_correct": 195,
+      "kalshi_only": 76,
+      "lane": "chronological_archive",
+      "market": "total",
+      "model_only": 67,
+      "policy": "family_majority"
+    },
+    {
+      "correct": 187,
+      "graded": 340,
+      "kalshi_correct": 195,
+      "kalshi_only": 76,
+      "lane": "chronological_archive",
+      "market": "total",
+      "model_only": 68,
+      "policy": "historical_champion"
+    }
+  ],
+  "unsettled_or_missing_results": 0
+}

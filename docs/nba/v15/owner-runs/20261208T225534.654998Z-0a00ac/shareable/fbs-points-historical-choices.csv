@@ -1,0 +1,15 @@
+held_season,target_id,training_years,annual_weights,grade_lane,eligible_methods,chosen_method,correct,graded,matched_market_correct,direct,fallback,model_only_correct,control_only_correct
+2025-26,winner,2024-25,100,single earlier season only,6,nba_fbs_team8_half_ask,729,1060,730,1016,44,36,37
+2026-27,winner,2024-25/2025-26,50/50,two-season historical choice,6,nba_fbs_team8_half_ask,225,338,225,338,0,11,11
+2026-27,winner,2024-25/2025-26,40/60,two-season historical choice,6,nba_fbs_team8_half_ask,225,338,225,338,0,11,11
+2026-27,winner,2024-25/2025-26,30/70,two-season historical choice,6,nba_fbs_team8_half_ask,225,338,225,338,0,11,11
+2026-27,winner,2024-25/2025-26,20/80,two-season historical choice,6,nba_fbs_team8_half_ask,225,338,225,338,0,11,11
+2026-27,winner,2024-25/2025-26,10/90,two-season historical choice,6,nba_fbs_team8_half_ask,225,338,225,338,0,11,11
+2025-26,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,,,no historical contract,0,,,,,,,,
+2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2025-26,100,single earlier season only,7,nba_fbs_team8_half_ask,193,338,184,338,0,82,73
+2025-26,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,,,no historical contract,0,,,,,,,,
+2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,2025-26,100,single earlier season only,7,nba_fbs_opposite_score_edge,143,259,148,259,0,59,64
+2025-26,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,,,no historical contract,0,,,,,,,,
+2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2025-26,100,single earlier season only,7,nba_fbs_opposite_score_edge,173,338,193,338,0,63,83
+2025-26,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,,,no historical contract,0,,,,,,,,
+2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,2025-26,100,single earlier season only,7,nba_fbs_points8,62,126,72,126,0,29,39

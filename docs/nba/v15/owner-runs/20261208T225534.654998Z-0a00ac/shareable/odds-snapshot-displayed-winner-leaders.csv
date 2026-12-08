@@ -1,0 +1,2 @@
+market_type,method,correct,graded,market,season,family,timing_lane,accuracy,direct,fallback,matched_control_correct,model_only_correct,control_only_correct,additional_correct_for_70pct
+winner,b101_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90_recorded_pregame,233,340,winner,2026-27,pytorch_mlp,recorded_pregame,0.6852941176470588,110,230,226,17,10,5

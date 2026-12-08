@@ -1,0 +1,40 @@
+{
+  "base_refits": 0,
+  "canonical_promotion": false,
+  "distinct_panel_games": 2756,
+  "eligible_candidate_setting_decisions": 70752280,
+  "held_policy_decisions": 11024,
+  "holdout_outcome_inversions_verified": true,
+  "inherited_certified_panel_games": 385,
+  "matched_scorecards": 36,
+  "missing_panel_games": 304,
+  "new_independent_prospective_grades": 0,
+  "official_finals": 340,
+  "output_digests": {
+    "family-committee-held.csv.gz": "b9a8e6f621db803ae9cdd74a88eb03ed8d3811215d6dffe32d97ff4807ec2488",
+    "shareable/family-committee-missing.csv": "5d8395299158c07bebe84b0bdf5c7636b1ac89b414e8fb60b911d1b4f8ca3276",
+    "shareable/family-committee-scorecards.csv": "56c15d517b358187091f9dafa457db499ff6ee52a438fe18eb8a2fd35a3e5d73",
+    "shareable/family-committee-week-locks.csv": "c3090abe4c0eed79248ac418138eace3131bf2a339ac78d0a2875ad034b9a1f7"
+  },
+  "proven_best": null,
+  "registered_setting_panel_cells": 209320,
+  "registration": "NBA_V15_NCAA185_WEEKLY_FAMILY_COMMITTEE_R1",
+  "scope": "Three families on winners and four on line markets, including the registered NBA weekly incumbent. The original nine NFL sport-specific seats have no identical NBA source.",
+  "source_digests": {
+    "fixture_census.jsonl.gz": "0f55b603144e65a837cc84205f44b56afb36ade151faa1c96fa4e791692ec2ed",
+    "late-nfl-decisions.zip": "0262802f09117155a3bdce09ce01090c23cf01f9ad4911408d2e90038aba5cea",
+    "odds_snapshot_displayed_winner_fixtures.csv": "5ffa7a0d411070e24aec355677944d18e44b51730511ffe5bfa9742ac47678eb",
+    "odds_snapshot_fixtures.csv": "2c53a1c3ae1da4fb1cdfcb16da3694a2d7786ce1d4c9e759f0e8d5f05ca37035",
+    "register-165-decisions.csv.gz": "de56fe5f2fc475bb16b3aaae699371e8061aa8a135c30e8287e8b77b117a74ba",
+    "registration": "539a298cf2e0ce2619770d8872efca722f23cfd9cf06ee12bb785431d3375add",
+    "settlement_ledger.jsonl.gz": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+    "target_manifest.jsonl.gz": "e1c54516c81e7f8a475605d3ff4814a1cefcd93442f02c5bbbdac09754acdb70"
+  },
+  "source_ledger_entries": [
+    184,
+    185
+  ],
+  "source_registration": "7f679277259141075f8105d2fe154e0b97c3d902",
+  "warmed_locks": 35,
+  "week_locks": 56
+}

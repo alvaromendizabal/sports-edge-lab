@@ -1,0 +1,26 @@
+{
+  "221-222-law": {
+    "correct": 6885,
+    "frozen_decisions": 12240,
+    "matched_kalshi_correct": 7272,
+    "regraded": 12240
+  },
+  "221-222-roster": {
+    "correct": 587,
+    "frozen_decisions": 1020,
+    "matched_kalshi_correct": 606,
+    "regraded": 1020
+  },
+  "223-225": {
+    "correct": 7804,
+    "frozen_decisions": 13586,
+    "matched_kalshi_correct": 8031,
+    "regraded": 13586
+  },
+  "register-220": {
+    "correct": 7222,
+    "frozen_decisions": 13260,
+    "matched_kalshi_correct": 7878,
+    "regraded": 13260
+  }
+}
