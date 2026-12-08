@@ -1,0 +1,84 @@
+{
+  "base_refits": 0,
+  "cache_key": "5de6e5159e1d24abb1d92d96ec16a58bd9ef636884af09ece1d4675609d524c3",
+  "closed": true,
+  "graded_recipe_decisions": 90546281,
+  "input_sha256": {
+    "assets/validation/targets.jsonl.gz": "95a3c55eb48a589918c7ac39c2c8afaeb52e28c76b91b915f8728878eb88bff7",
+    "assets/validation_official_games.json": "018f3baf749289e8b2c2deb85aab95a51a76c6484cc4f12c0409bf2efd3b0078",
+    "b101_all_scorecards.csv.gz": "48882ca7d32d7f6fab0a35698f2e9bc1d669cadcdfe95442350aafb11fb9c99e",
+    "b101_contract_order.csv.gz": "bada16ba84c734cba25386d03a62389028d21ffc57daf6620595ed33f0c4da29",
+    "market_receiver_calls.jsonl.gz": "2b12b7d0ff9e2f5bb0727c36c38f6ca7ca23d23610011278d4dbd953a57d52e6",
+    "odds_family_contract_order.csv.gz": "30a16dbc4b14c1616153eb9fe6feb66312754e08ca4c9a32f97d935aa65fc426",
+    "odds_family_decisions.csv.gz": "3afc23155c2064ccd412e460651da9c2fd0f312673e1fbe64a229e75d949670b",
+    "odds_snapshot_displayed_winner_fixtures.csv": "5ffa7a0d411070e24aec355677944d18e44b51730511ffe5bfa9742ac47678eb",
+    "odds_snapshot_displayed_winner_saved_decisions.csv.gz": "0947cc4d88aa56b594952e0e6f93d573d68ab9bc96ee02e7a3c7ba531f7993a4",
+    "odds_snapshot_fixtures.csv": "2c53a1c3ae1da4fb1cdfcb16da3694a2d7786ce1d4c9e759f0e8d5f05ca37035",
+    "odds_snapshot_saved_decisions.csv.gz": "2e2b27334cf26222e8253ddcfcd397eac7150931cc003e0eac2d0e1c71a528db",
+    "odds_snapshot_strikes.csv.gz": "7a280f86f4da6c283f42eab91380366df512ca822418e95072c0e074bda87dcd",
+    "settlement_ledger.jsonl.gz": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+    "target_manifest.jsonl.gz": "4d0d09d24a7f43e7d0c5ccd8d8a6d2e9c625ab695907a45135a1d61285b77dd7",
+    "weekly-archive-decisions.jsonl.gz": "706d65fd04670f9625acf43e6374a061282bc1357c0688cb60a12496c77dacf2"
+  },
+  "inputs": {
+    "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": {
+      "archived_opinions": 1904,
+      "earlier_market_rows": 1071,
+      "paired_preseason_games": 1048,
+      "settlement_clocks": 259
+    },
+    "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": {
+      "archived_opinions": 1904,
+      "earlier_market_rows": 1071,
+      "paired_preseason_games": 1048,
+      "settlement_clocks": 338
+    },
+    "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": {
+      "archived_opinions": 1896,
+      "earlier_market_rows": 1066,
+      "paired_preseason_games": 1048,
+      "settlement_clocks": 126
+    },
+    "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": {
+      "archived_opinions": 1896,
+      "earlier_market_rows": 1066,
+      "paired_preseason_games": 1048,
+      "settlement_clocks": 338
+    },
+    "displayed winner": {
+      "archived_opinions": 12,
+      "earlier_market_rows": 1060,
+      "paired_preseason_games": 1048,
+      "settlement_clocks": 0
+    },
+    "positive size spread": {
+      "archived_opinions": 13,
+      "earlier_market_rows": 1071,
+      "paired_preseason_games": 1048,
+      "settlement_clocks": 299
+    },
+    "positive size total": {
+      "archived_opinions": 15,
+      "earlier_market_rows": 1066,
+      "paired_preseason_games": 1048,
+      "settlement_clocks": 292
+    },
+    "positive size winner": {
+      "archived_opinions": 12,
+      "earlier_market_rows": 1060,
+      "paired_preseason_games": 1048,
+      "settlement_clocks": 0
+    },
+    "winner": {
+      "archived_opinions": 3888,
+      "earlier_market_rows": 1060,
+      "paired_preseason_games": 1048,
+      "settlement_clocks": 338
+    }
+  },
+  "prospective_grades": 0,
+  "register_through": 147,
+  "registration": "99504a49b15cfb913cf62eabce03d084536a2765",
+  "scorecards": 312063,
+  "weekly_locks": 180
+}

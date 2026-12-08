@@ -1,0 +1,35 @@
+{
+  "base_refits": 0,
+  "complementary_pairs_found": 0,
+  "decisions": 11113,
+  "exposure": "Previously examined 2026-27 season. Held decisions retrospective, design selection-exposed. Zero prospective issues. No refits, no policy promotion.",
+  "independent_issues": 0,
+  "input_sha256": {
+    "assets/validation/targets.jsonl.gz": "95a3c55eb48a589918c7ac39c2c8afaeb52e28c76b91b915f8728878eb88bff7",
+    "assets/validation_official_games.json": "018f3baf749289e8b2c2deb85aab95a51a76c6484cc4f12c0409bf2efd3b0078",
+    "fbs-132-decisions.json.gz": "8a2793f69ec894f2c47ee6983079d427d0a22b2ff4931ced9928d44aa93770d8",
+    "late-nfl-decisions.zip": "0262802f09117155a3bdce09ce01090c23cf01f9ad4911408d2e90038aba5cea",
+    "odds_snapshot_displayed_winner_fixtures.csv": "5ffa7a0d411070e24aec355677944d18e44b51730511ffe5bfa9742ac47678eb",
+    "odds_snapshot_fixtures.csv": "2c53a1c3ae1da4fb1cdfcb16da3694a2d7786ce1d4c9e759f0e8d5f05ca37035",
+    "registration": "08c37d7d47274a3ce41ae593c8368c3e57fd9bcb6fe46aba411d012ff7abd54c",
+    "settlement_ledger.jsonl.gz": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+    "shareable/exact-cutoff-strikes.csv.gz": "42224cabce911f4f6aa397ffc25b21b933677de9d354002d7df19069f0f64118",
+    "shareable/fbs-132-scorecards.csv": "66996855905d6c0235d4d31b76ede98feededcb2b45c539776231c2233dece82",
+    "target_manifest.jsonl.gz": "4d0d09d24a7f43e7d0c5ccd8d8a6d2e9c625ab695907a45135a1d61285b77dd7"
+  },
+  "new_curve_choices": 27,
+  "output_receipt_sha256": {
+    "register-165-decisions.csv.gz": "de56fe5f2fc475bb16b3aaae699371e8061aa8a135c30e8287e8b77b117a74ba",
+    "shareable/register-165-choices.csv": "3d717b4ea6298747605947f2c74b6b550837f45b290e0fc1707df301c70a157a",
+    "shareable/register-165-dispositions.csv": "be2891ea1ee5d09537fb274ef8dad712456d3d627fa5907262d3b869bc223d94",
+    "shareable/register-165-scorecards.csv": "7abacf918008d5147547b8c50e4ffd798c8ee1cc8b1582d1da7b48c3acd01724",
+    "shareable/register-165-weekly-freezes.csv": "89035ba9f155bca0edd178cee6be6fce37e5126459b5099c4410a20875efc390",
+    "shareable/register-165-winner-gaps.csv": "3c0563c607eaaf70fd9ff1356a5b178c96fb27cb8010331829ad87911c609e62"
+  },
+  "register_through": 165,
+  "registration": "NBA_V15_REGISTER_148_165_R1",
+  "registration_sha256": "08c37d7d47274a3ce41ae593c8368c3e57fd9bcb6fe46aba411d012ff7abd54c",
+  "scorecards": 39,
+  "weekly_locks": 68,
+  "winner_games_missing": 2
+}
