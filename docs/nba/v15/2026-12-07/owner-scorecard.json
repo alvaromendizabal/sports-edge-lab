@@ -1,65 +1,63 @@
 {
   "day": "2026-12-07",
   "official_finals": 336,
-  "production_report_as_of_utc": "2026-12-07T23:23:09.623554Z",
-  "report_as_of_utc": "2026-12-08T00:30:13Z",
-  "return_sha256": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
-  "run_id": "20261207T232225.266007Z-b5cbad",
-  "scope_note": "The 23:22 UTC production scorecard certified spreads on 257 fixtures and totals on 248 within the original three native series (winner, spread and total). A second full-game total series and terminal winning-margin spreads add 44,164 comparable listings. The expanded exact-T−15 audit covers 65,668 strikes across 336 completed games. The following primary-series percentages retain their original denominators.",
-  "scorecard_sha256": "8a8e82d9eb465568fd4ff3ead1e8af7cdfb621b8040efb1efda78f1dc71e4529",
+  "report_as_of_utc": "2026-12-08T00:51:34.041219Z",
+  "return_sha256": "07fd7a4b8af9e71368f9a08a152e77761c51f0d251fd1eb3ddafa35d9a89631f",
+  "run_id": "20261208T004920.597456Z-ec9c39",
+  "scorecard_sha256": "9db2ef6c4cbe8994f1a7b1c993cb0ac8e006491540e14408a75076e4875f3b2f",
   "scores": [
     {
       "additional_correct_for_70pct": "36",
       "best_tested": {
-        "additional_correct_for_70pct": 29,
-        "changed": 109,
-        "control_only": 52,
-        "correct": 151,
-        "direct": 257,
+        "additional_correct_for_70pct": 28,
+        "changed": 114,
+        "control_only": 54,
+        "correct": 153,
+        "direct": 258,
         "fallback": 0,
-        "graded": 257,
-        "only": 57,
-        "policy": "nfl_team_tail_8_s5_half_market",
+        "graded": 258,
+        "only": 60,
+        "policy": "nba_fbs_team8_half_ask",
         "wilson95": [
-          0.5265049902725308,
-          0.6460135970849091
+          0.5321384061135502,
+          0.6511786293787926
         ]
       },
       "best_with_changed_calls": {
-        "additional_correct_for_70pct": 29,
-        "changed": 109,
-        "control_only": 52,
-        "correct": 151,
-        "direct": 257,
+        "additional_correct_for_70pct": 28,
+        "changed": 114,
+        "control_only": 54,
+        "correct": 153,
+        "direct": 258,
         "fallback": 0,
-        "graded": 257,
-        "only": 57,
-        "policy": "nfl_team_tail_8_s5_half_market",
+        "graded": 258,
+        "only": 60,
+        "policy": "nba_fbs_team8_half_ask",
         "wilson95": [
-          0.5265049902725308,
-          0.6460135970849091
+          0.5321384061135502,
+          0.6511786293787926
         ]
       },
       "completed_scanned": 336,
-      "control_correct": 146,
-      "control_graded": 257,
-      "correct": 144,
+      "control_correct": 147,
+      "control_graded": 258,
+      "correct": 145,
       "direct": 13,
-      "fallback": 244,
+      "fallback": 245,
       "grade_states": {
-        "graded": 257,
-        "no_selected_line": 79
+        "graded": 258,
+        "no_selected_line": 78
       },
-      "graded": 257,
-      "matched": 257,
-      "matched_control_correct": 146,
+      "graded": 258,
+      "matched": 258,
+      "matched_control_correct": 147,
       "proof_scope": "market_wide",
-      "selected_population": 257,
+      "selected_population": 258,
       "target": "Spread · proven best",
       "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
       "target_states": {
-        "selected": 257,
-        "unresolved competitors": 79
+        "selected": 258,
+        "unresolved competitors": 78
       },
       "wrong": 113
     },
@@ -117,96 +115,96 @@
       "wrong": 156
     },
     {
-      "additional_correct_for_70pct": "37",
+      "additional_correct_for_70pct": "19",
       "best_tested": {
-        "additional_correct_for_70pct": 30,
-        "changed": 120,
-        "control_only": 57,
-        "correct": 144,
-        "direct": 233,
-        "fallback": 15,
-        "graded": 248,
-        "only": 63,
-        "policy": "b101_33581669e793fd0a62fdaf432eec86c41fb27512d775f1f8ef365ecbbb913c74_chronological_archive",
+        "additional_correct_for_70pct": 15,
+        "changed": 58,
+        "control_only": 28,
+        "correct": 74,
+        "direct": 126,
+        "fallback": 0,
+        "graded": 126,
+        "only": 30,
+        "policy": "b101_0a608ed8ac566daf0f74e105e1f6f57f0722ae1cb37d6b6bf4b169c9a7e3f2eb_chronological_archive",
         "wilson95": [
-          0.5184586625617192,
-          0.6403714212033179
+          0.49999785253375945,
+          0.6694395536677615
         ]
       },
       "best_with_changed_calls": {
-        "additional_correct_for_70pct": 30,
-        "changed": 120,
-        "control_only": 57,
-        "correct": 144,
-        "direct": 233,
-        "fallback": 15,
-        "graded": 248,
-        "only": 63,
-        "policy": "b101_33581669e793fd0a62fdaf432eec86c41fb27512d775f1f8ef365ecbbb913c74_chronological_archive",
+        "additional_correct_for_70pct": 15,
+        "changed": 58,
+        "control_only": 28,
+        "correct": 74,
+        "direct": 126,
+        "fallback": 0,
+        "graded": 126,
+        "only": 30,
+        "policy": "b101_0a608ed8ac566daf0f74e105e1f6f57f0722ae1cb37d6b6bf4b169c9a7e3f2eb_chronological_archive",
         "wilson95": [
-          0.5184586625617192,
-          0.6403714212033179
+          0.49999785253375945,
+          0.6694395536677615
         ]
       },
       "completed_scanned": 336,
-      "control_correct": 138,
-      "control_graded": 248,
-      "correct": 137,
-      "direct": 248,
+      "control_correct": 72,
+      "control_graded": 126,
+      "correct": 70,
+      "direct": 126,
       "fallback": 0,
       "grade_states": {
-        "graded": 248,
-        "no_selected_line": 88
+        "graded": 126,
+        "no_selected_line": 210
       },
-      "graded": 248,
-      "matched": 248,
-      "matched_control_correct": 138,
+      "graded": 126,
+      "matched": 126,
+      "matched_control_correct": 72,
       "proof_scope": "market_wide",
-      "selected_population": 248,
+      "selected_population": 126,
       "target": "Total · proven best",
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "target_states": {
-        "selected": 248,
-        "unresolved competitors": 88
+        "selected": 126,
+        "unresolved competitors": 210
       },
-      "wrong": 111
+      "wrong": 56
     },
     {
-      "additional_correct_for_70pct": "57",
+      "additional_correct_for_70pct": "56",
       "best_tested": {
-        "additional_correct_for_70pct": 37,
-        "changed": 54,
-        "control_only": 22,
-        "correct": 199,
+        "additional_correct_for_70pct": 36,
+        "changed": 48,
+        "control_only": 20,
+        "correct": 200,
         "direct": 110,
         "fallback": 226,
         "graded": 336,
-        "only": 32,
-        "policy": "b101_6de7414e7261bdcc7ed4f85942dfa0b026bdf24c48b02e1297b8ceb569bf77c9_recorded_pregame",
+        "only": 28,
+        "policy": "b101_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478_recorded_pregame",
         "wilson95": [
-          0.538962067626199,
-          0.6434759439547018
+          0.5419643223341944,
+          0.6463587863944772
         ]
       },
       "best_with_changed_calls": {
-        "additional_correct_for_70pct": 37,
-        "changed": 54,
-        "control_only": 22,
-        "correct": 199,
+        "additional_correct_for_70pct": 36,
+        "changed": 48,
+        "control_only": 20,
+        "correct": 200,
         "direct": 110,
         "fallback": 226,
         "graded": 336,
-        "only": 32,
-        "policy": "b101_6de7414e7261bdcc7ed4f85942dfa0b026bdf24c48b02e1297b8ceb569bf77c9_recorded_pregame",
+        "only": 28,
+        "policy": "b101_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478_recorded_pregame",
         "wilson95": [
-          0.538962067626199,
-          0.6434759439547018
+          0.5419643223341944,
+          0.6463587863944772
         ]
       },
       "completed_scanned": 336,
-      "control_correct": 189,
+      "control_correct": 192,
       "control_graded": 336,
-      "correct": 179,
+      "correct": 180,
       "direct": 336,
       "fallback": 0,
       "grade_states": {
@@ -214,7 +212,7 @@
       },
       "graded": 336,
       "matched": 336,
-      "matched_control_correct": 189,
+      "matched_control_correct": 192,
       "proof_scope": "observed_pairs",
       "selected_population": 336,
       "target": "Total · best observed",
@@ -222,7 +220,7 @@
       "target_states": {
         "selected": 336
       },
-      "wrong": 157
+      "wrong": 156
     },
     {
       "additional_correct_for_70pct": "16",
@@ -277,62 +275,5 @@
       },
       "wrong": 116
     }
-  ],
-  "expanded_native_review": {
-    "target_rows": 1680,
-    "official_finals": 336,
-    "listed_strikes": 65668,
-    "exact_pairs": 16259,
-    "source_seal_sha256": "3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4",
-    "independent_science_sha256": "baafaadb8b1c5fca4ffa3324b7be6eb40bc72c79c6c1a1cb75139918f5bd11d5",
-    "comparisons": [
-      {
-        "Target": "Winner",
-        "Best tested": "230/336 (68.5%)",
-        "Matched Kalshi": "223/336",
-        "Direct / fallback": "110 / 226",
-        "Model-only / market-only": "17 / 10",
-        "Correct still needed for 70%": "6"
-      },
-      {
-        "Target": "Spread · proven best",
-        "Best tested": "153/258 (59.3%)",
-        "Matched Kalshi": "147/258",
-        "Direct / fallback": "258 / 0",
-        "Model-only / market-only": "60 / 54",
-        "Correct still needed for 70%": "28"
-      },
-      {
-        "Target": "Spread · best observed",
-        "Best tested": "195/336 (58.0%)",
-        "Matched Kalshi": "182/336",
-        "Direct / fallback": "336 / 0",
-        "Model-only / market-only": "82 / 69",
-        "Correct still needed for 70%": "41"
-      },
-      {
-        "Target": "Total · proven best",
-        "Best tested": "74/126 (58.7%)",
-        "Matched Kalshi": "72/126",
-        "Direct / fallback": "126 / 0",
-        "Model-only / market-only": "30 / 28",
-        "Correct still needed for 70%": "15"
-      },
-      {
-        "Target": "Total · best observed",
-        "Best tested": "200/336 (59.5%)",
-        "Matched Kalshi": "192/336",
-        "Direct / fallback": "110 / 226",
-        "Model-only / market-only": "28 / 20",
-        "Correct still needed for 70%": "36"
-      }
-    ],
-    "base_correct_by_table_row": [
-      220,
-      145,
-      180,
-      70,
-      180
-    ]
-  }
+  ]
 }

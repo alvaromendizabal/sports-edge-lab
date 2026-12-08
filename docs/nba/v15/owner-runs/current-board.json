@@ -1,18 +1,18 @@
 {
-  "board_generated_utc": "2026-12-08T00:31:06.541838+00:00",
+  "board_generated_utc": "2026-12-08T00:49:53.077091+00:00",
   "day": "2026-12-07",
   "sha256": {
-    "following-week-markets.csv": "ff90f97aa5bd09395810c878c607de237e48d343ee1c76889fcf417b60bff70d",
-    "following-week.csv": "3ddff2dd2a6ac8a15b6fdd224261502ca2e0650bb0e09919e85c1855cf92f9ef",
-    "following-week.md": "816174adb50e769804234c670991c270b1cd476e4751a0d8427f6992831d27a5",
-    "pregame-all-strikes.csv": "58700ad16912f155e1046ce45a11a2c5918cda96925893f28ef758e227a72ce5",
-    "pregame-discovery-summary.json": "928b6884f967b44f96ba6070d63542e5932ddc61d4d2aca38fff8435eb41c778",
-    "pregame-market-discovery.csv": "b7505dea56c4d4899686a823683a85d7bc244a5a2dc229a6892cac616faa35d5",
-    "upcoming-markets.csv": "3736d6c54cbe1a1e0d4adcc53989d809a493f6d3b44b9c95e2beda8342ca873d",
-    "upcoming.csv": "30a9deef3ffcc40cdd2379b6dabe4b5e13c11ae7e486425f2eaa7e03daa41da7",
-    "upcoming.md": "f8204fb3886e4f09a26daffb15806be5a318549d469cb65bac6093e467093bfa"
+    "following-week-markets.csv": "8cdaa2701116c6592da34e5a470a1a2e3f561e9ac5e70197d353664861e38b4a",
+    "following-week.csv": "9fe7949f88de69d8b9047a87dff89bb35f40d78b9e58f1dbb59a361583586040",
+    "following-week.md": "44ddc60162aeee5e530527a5eec6e9e9a60ab28469a2de40023ea63e5f5bc58a",
+    "pregame-all-strikes.csv": "512e7c68319015e6958dbd738485cc5afbc52f8338ea3dba4c1ca44f60026265",
+    "pregame-discovery-summary.json": "b1884fee221ddb1a6b27cb1a083e2c0e40b512457dd647d534e788f27b35f2a7",
+    "pregame-market-discovery.csv": "1f1b16dee09085ef722e40cbd32b56853553096a868d3a37510d86d60fcc7942",
+    "upcoming-markets.csv": "71f15d002ba15297ed1fd92836673876f64e7744469f61acc57eaf35eaad5b1d",
+    "upcoming.csv": "b44631b8749afa69bee451449850eed5a6a4af12568c6fa5b95a5b186d643d4b",
+    "upcoming.md": "46142e76ca0599aaa4ed910a8ec12efcfd647578e209d2989845c832f985fe3b"
   },
-  "source": "8721c051c7c3c0ade7ab5525f7e240cd2dd9934b0325ef20aff169019d2c93bb",
+  "source": "20261208T004920.597456Z-ec9c39",
   "summaries": {
     "following-week": {
       "current": 0,
