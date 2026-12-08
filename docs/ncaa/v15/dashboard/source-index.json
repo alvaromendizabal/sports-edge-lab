@@ -1,9 +1,30 @@
 {
-  "official_rows": 11878,
-  "score_pairs": 11862,
-  "weekly_pages": 42,
+  "divisions": {
+    "ncaam": {
+      "fixtures": 6089,
+      "board_games": 344,
+      "priced": {
+        "winner": 83,
+        "spread": 47,
+        "total": 61
+      },
+      "finals": 2014
+    },
+    "ncaaw": {
+      "fixtures": 5788,
+      "board_games": 294,
+      "priced": {
+        "winner": 65,
+        "spread": 1,
+        "total": 4
+      },
+      "finals": 1967
+    }
+  },
+  "week_pages": 42,
   "weeks": 21,
-  "division_boards": {
+  "html_sha256": "6d3f2a63c5f3e997b4d4b71e7317103ac7dd5ee1a1ab0eb300c8258825dc7679",
+  "boards": {
     "ncaam": {
       "dates": [
         "2026-12-08",
@@ -15,8 +36,9 @@
         "2026-12-14",
         "2026-12-15"
       ],
-      "asof": "2026-12-08T20:44:38.417948Z",
-      "issue": "2026-12-08T20:44:38.417948Z"
+      "asof": "2026-12-08T21:34:03.298222Z",
+      "issue": "2026-12-08T21:34:03.298222Z",
+      "review_issue": "2026-12-08T21:37:34.463201+00:00"
     },
     "ncaaw": {
       "dates": [
@@ -29,21 +51,10 @@
         "2026-12-14",
         "2026-12-15"
       ],
-      "asof": "2026-12-08T20:44:38.417948Z",
-      "issue": "2026-12-08T20:44:38.417948Z"
+      "asof": "2026-12-08T21:34:03.298222Z",
+      "issue": "2026-12-08T21:34:03.298222Z",
+      "review_issue": "2026-12-08T21:37:34.463201+00:00"
     }
   },
-  "html_sha256": "31c0e2cd77eaa8833a88b4709c010c5f373fd6c66490ec99110063a8b9ca2a24",
-  "inputs": {
-    "ncaam/unified-season-games.csv": "d4d8592de963d7a484b6bc47e57ab298ff62e273c55d5dd5c61ea29e5c04f924",
-    "ncaam/unified-season-leaders.csv": "ec6d5636dedf61164495ed7596a9a4f470d9418dbdc20e54a53f8b93655ccfe4",
-    "ncaam/fixtures.csv": "bd29a64a801e4ae2ff12fcc47c05a554645577771213a4a11062b1ed49616523",
-    "ncaam/week.csv": "a26632a175f32610343fa09c77561ef59c637f34728da579599e6dc24b1261c4",
-    "ncaam/season-all-kalshi-games.csv": "5f100acded3fb4c2fce94aed1105af41e8eeb98de3a832c20607493d3f42f186",
-    "ncaaw/unified-season-games.csv": "22b2489a48f34e4591e31c0eabb3a0df38dd61c39efed20d02fd3484a64cc648",
-    "ncaaw/unified-season-leaders.csv": "42d825cd9852384e65f0a3541117095885b84c875a774d0074b4eadb4121fc2e",
-    "ncaaw/fixtures.csv": "b268c93aa6ac9020b6f3330183334ed0ea848dc821448136266993166c9faa0e",
-    "ncaaw/week.csv": "da8f8a3828dc84abc10ed7cffc5965809bf45b1ca6e4d797f96d5987bfbfb2cb",
-    "ncaaw/season-all-kalshi-games.csv": "af751a59c2fe6b366cc2368f75d444a84e75bc3cb79cf713a6c010866965fbd4"
-  }
+  "inputs": {}
 }
