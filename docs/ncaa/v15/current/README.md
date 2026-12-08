@@ -39,9 +39,9 @@ Each column ranks the candidates again on the indicated subset. Full-menu certif
 | Women · Spread | 251/374 | 248/374 | 62/102 | 55/102 |
 | Women · Total | 259/377 | 254/377 | 47/71 | 40/71 |
 
-Of the 6,064 historical game-markets missing a matched comparison, 3,453 had eligible subscriber responses containing only other fixtures and 1,926 had responses with zero events. The individual ledgers identify the remaining price, identity, clock and settlement gaps. The weekly dashboard retains the results and team-score projections on all 3,981 finals.
+Of the 6,064 historical game-markets missing a matched comparison, 3,453 had eligible subscriber responses containing only other fixtures and 1,926 had responses with zero events. The individual ledgers identify the remaining price, identity, clock and settlement gaps. The weekly dashboard retains all 3,981 finals. Original or reconstructed team-score pairs are available for 2,011 men’s and 1,965 women’s finals. Five other finals have an outright decision without a numerical score pair.
 
-[Search the 30 feature profiles](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/features.html) · [Fitted feature names in original order](../research/2026-12-08-reviewed-five/feature-dictionary.csv) · [Feature and decision inputs for every ranked policy](../research/2026-12-08-reviewed-five/ranked-feature-bindings.csv)
+[Download the 30 comparable policy records](../dashboard/reviewed-top-five.csv) · [Search the 30 feature profiles](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/features.html) · [Fitted feature names in original order](../research/2026-12-08-reviewed-five/feature-dictionary.csv) · [Feature and decision inputs for every ranked policy](../research/2026-12-08-reviewed-five/ranked-feature-bindings.csv)
 
 ## Previous qualified shared owner release
 

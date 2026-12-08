@@ -13,6 +13,8 @@ Choose Men or Women, a week, and any game to see the score projection, reviewed 
 
 [Download the 30 comparable model records (CSV)](reviewed-top-five.csv)
 
+![Weekly board with the men’s market leaders](preview.png)
+
 ## Five reviewed policies per market
 
 Each rank compares distinct predictions on the same game-level contracts. The season leaders were selected retrospectively using forecasts and market inputs available by their decision times.
