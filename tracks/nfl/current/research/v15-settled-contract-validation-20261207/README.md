@@ -42,7 +42,7 @@ For the enlarged 2025 populations, the model alone was right on 39 spreads and t
 
 ## All 272 regular-season fixtures
 
-At the verified 6:40 p.m. Pacific return, 192 games were complete, Dallas–Seattle was in progress and 79 were scheduled. The December 7–14 cards cover Dallas and 15 future fixtures. The other 64 future fixtures appear in the season file as schedule only. The league had published kickoff times for 55 of the 79 scheduled games. The 24 open kickoff times stay blank.
+At the verified 7:51 p.m. Pacific board, 192 games were complete, Dallas–Seattle was in progress and 79 were scheduled. The December 7–14 cards cover Dallas and 15 future fixtures. The other 64 future fixtures appear in the season file as schedule only. The league had published kickoff times for 55 of the 79 scheduled games. The 24 open kickoff times stay blank.
 
 The schedule lists the native exact-cutoff target independently of the latest pregame picks or paid pre-cutoff quote. Dallas’s 5:12:01 p.m. spread and total remain visible with their original clocks. [All 816 season fixture-markets](season-fixtures-2026.csv) · [Eight-day game cards](../../upcoming-game-cards/README.md) · [Market-by-market challenger leaders](strict-family-leaders.md) · [Challenger comparison CSV](strict-family-leaders.csv)
 
@@ -57,3 +57,5 @@ python3 verify_validation.py
 [Download the verifier](verify_validation.py) · [Full three-market comparison](strict-family-leaders.md) · [Winner and spread signed-margin study](../v15-cross-market-margin-20261207/README.md) · [NBA joint score-error study](../v15-nba-score-residuals-20261207/README.md)
 
 The single-file comparison prints frozen-policy, same-contract Kalshi and retrospective leader counts. It reads the verified files in this directory or retrieves the pinned public Git objects when run on its own. The private owner download contains an offline copy with the census embedded. [Download the single-file comparison](accuracy.py)
+
+The latest full-season spread challenger scored 113/192 (58.9%) against the same-contract control at 99/192. Its weekly selector scored 105/192. The other full-season best observed counts are 133/191 winners and 109/192 totals. [All 289 comparisons](strict-family-leaders.csv) · [Held games and alternate-line validation](../v15-alternate-menu-20261207/README.md)
