@@ -1,0 +1,19 @@
+{
+  "aggregate_rows": 195,
+  "all_proof_population_rows": 1413,
+  "deterministic_replay": true,
+  "distinct_matched_contracts": 988,
+  "earlier_only_week_scope_freezes": 170,
+  "independent_forward_graded": 0,
+  "independently_reproduced_decisions": 18369,
+  "late_settlements_flipped": 39,
+  "paired_week_intervals_sha256": "6c8454706ace2c5b492245844ecab8e88da77a102bbf921156d6f4d269bb5737",
+  "registered_recipes": 13,
+  "registration_commit": "be62417215bee5e611ddb8538dee415c0cdd560b",
+  "sha256": {
+    "held-contracts.csv": "84c293bb5070002fc924fab8802bd1bde8bd2898472f1cd24ac6a0f460792d82",
+    "scorecards.csv": "ec06da32c3d4f580e3523eecbaf1ffed71694fd525389128095be6d43088e41e",
+    "weekly-freezes.csv": "85597fff24806896cd7e2ba3c6dfc6a864979cf5e190dd55029ba774b405043b"
+  },
+  "sides_unchanged_after_late_settlement_flip": 18369
+}
