@@ -1,0 +1,3 @@
+away_team,home_team,provider_start_utc,match_state,official_game_id,official_status,official_start_utc,in_issue_window,kalshi_market_keys,first_observation_utc,last_observation_utc
+San Antonio Spurs,Memphis Grizzlies,2026-12-09T02:40:00Z,matched,0022601230,scheduled,2026-12-09T02:30:00Z,True,"[""alternate_spreads"",""alternate_totals"",""h2h"",""spreads"",""totals""]",2026-12-08T19:58:53.274796+00:00,2026-12-08T19:58:53.579967+00:00
+Boston Celtics,Atlanta Hawks,2026-12-09T00:10:00Z,matched,0022601229,scheduled,2026-12-09T00:00:00Z,True,"[""alternate_spreads"",""alternate_totals"",""h2h"",""spreads"",""totals""]",2026-12-08T19:58:53.274796+00:00,2026-12-08T19:58:53.576159+00:00
