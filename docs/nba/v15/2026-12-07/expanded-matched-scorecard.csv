@@ -1,0 +1,6 @@
+target,best_correct,graded,matched_market_correct,direct,market_fallback,model_only_correct,market_only_correct,policy,input_lane,correct_needed_for_70_percent,evaluation,native_source_sha256,base_correct
+Winner,230,336,223,110,226,17,10,B101 dcbc72ad,recorded pregame,6,same-season selection-exposed,3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4,220
+Spread · proven best,153,258,147,258,0,60,54,NBA FBS team8 half ask,reconstructed prior team scores and native quote,28,same-season selection-exposed,3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4,145
+Spread · best observed,195,336,182,336,0,82,69,NFL team tail 8/s5 half market,reconstructed prior team scores and native quote,41,same-season selection-exposed,3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4,180
+Total · proven best,74,126,72,126,0,30,28,B101 0a608ed8,chronological archive,15,same-season selection-exposed,3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4,70
+Total · best observed,200,336,192,110,226,28,20,B101 5042b77c,recorded pregame,36,same-season selection-exposed,3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4,180

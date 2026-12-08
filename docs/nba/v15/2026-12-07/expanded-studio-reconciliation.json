@@ -1,0 +1,60 @@
+{
+  "local_targets": 1680,
+  "studio_targets": 1680,
+  "mismatch_by_field": {
+    "status": 0,
+    "ticker": 0,
+    "yes_ask": 0,
+    "no_ask": 0,
+    "yes_label": 0,
+    "no_label": 0,
+    "strike": 0,
+    "settled_side": 0,
+    "control_side": 0,
+    "grade_status": 0,
+    "marketwide_blockers": 0,
+    "rank": 0
+  },
+  "stage2": {
+    "sha256": "aa20407177b7aa58cd10bbdc69ec6afca1df1cf08894f3b2c171cac438948984",
+    "size": 11828303,
+    "manifests": 1008,
+    "targets": 1680,
+    "run": "20261208T002648.060797Z-e72457"
+  },
+  "coverage": {
+    "exact_pairs": 16259,
+    "finals": 336,
+    "fixtures": 1231,
+    "markets": {
+      "spread": {
+        "consequential": 164,
+        "fixtures": 336,
+        "members": 11760,
+        "missing": 4856,
+        "pairs": 6904,
+        "proven": 258,
+        "selected": 336
+      },
+      "total": {
+        "consequential": 11905,
+        "fixtures": 336,
+        "members": 53236,
+        "missing": 44553,
+        "pairs": 8683,
+        "proven": 126,
+        "selected": 336
+      },
+      "winner": {
+        "consequential": 0,
+        "fixtures": 336,
+        "members": 672,
+        "missing": 0,
+        "pairs": 672,
+        "proven": 0,
+        "selected": 336
+      }
+    },
+    "menu_entries": 65668
+  }
+}
