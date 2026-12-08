@@ -1,0 +1,84 @@
+{
+  "bookmakers": "kalshi",
+  "checked_utc": "2026-12-08T05:39:18.966485+00:00",
+  "continuous_gap_archive": true,
+  "continuous_through_utc": [
+    "2026-12-08T05:35:59+00:00"
+  ],
+  "credits": 0,
+  "fixture_markets": 76,
+  "gap_fixtures": 40,
+  "inherited_event_lookups": 19132,
+  "named_fixtures": 41,
+  "new_five_minute_lookups": 598,
+  "pairs": {},
+  "per_fixture_continuous_from_utc": [
+    "2026-12-02T21:50:59+00:00",
+    "2026-12-06T12:50:59+00:00",
+    "2026-12-06T15:50:59+00:00",
+    "2026-12-06T18:50:59+00:00",
+    "2026-12-06T21:50:59+00:00"
+  ],
+  "production_sha256": "80136227c5735c46492afb60a61249c637faa897494f272b4849ab1d4f54cf69",
+  "requests": 19730,
+  "scope": "Every upcoming missing subscribed market on every named fixture",
+  "source": "The Odds API",
+  "sources_start_checked_utc": "2026-11-30T15:50:59Z",
+  "status": {
+    "200": 17003,
+    "404": 2727
+  },
+  "counts_by_reason": {
+    "no paired eligible observations": 16896,
+    "event unavailable in this historical snapshot": 2727,
+    "different teams or kickoff": 107
+  },
+  "sources_sha256": "d1385eda513dfe4db2c6e2bd0403bce4d2d47b5fde00da2a7b1013479922ee3e",
+  "latest_live_check": {
+    "archive_through_utc": "2026-12-08T05:35:59+00:00",
+    "checked_utc": "2026-12-08T05:37:21.252756+00:00",
+    "counts_by_market_status": {
+      "awaiting participants": 21,
+      "no reported live pair": 123
+    },
+    "credits_used": 63,
+    "errors": [],
+    "matched_schedule_events": 41,
+    "named": 41,
+    "named_market_gaps": 76,
+    "owner_board_sha256": "a8c1832b09b02be7e3971c0bdba93baf0e9cb8b8e01ffe2ee719a7cc1f9a527c",
+    "owner_manifest_sha256": "80136227c5735c46492afb60a61249c637faa897494f272b4849ab1d4f54cf69",
+    "provider_current_two_sided": {
+      "spread": 0,
+      "total": 0,
+      "winner": 0
+    },
+    "request_groups": [
+      45,
+      45
+    ],
+    "requests_new": 127,
+    "requests_reused": 0,
+    "shown": {
+      "spread": 5,
+      "total": 1,
+      "winner": 41
+    },
+    "subscribed_issued": {
+      "spread": 5,
+      "total": 1,
+      "winner": 41
+    },
+    "unassigned_market_rows": 21,
+    "week_end_pacific": "2026-12-14",
+    "week_start_pacific": "2026-12-07"
+  },
+  "official_schedule": {
+    "owner_upcoming": 48,
+    "espn_schedule": 48,
+    "matching_fixture_ids": 48,
+    "named": 41,
+    "pending_opponents": 7,
+    "all_kickoff_disagreements": []
+  }
+}

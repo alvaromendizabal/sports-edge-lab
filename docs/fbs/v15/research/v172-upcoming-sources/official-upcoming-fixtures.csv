@@ -1,0 +1,49 @@
+game_id,kickoff_pacific,away,home,competition,ESPN_name,ESPN_id,NCAA_contest_ids,NCAA_labels,NCAA_status,opponents_assigned
+401862844,2026-12-12T12:00:00-08:00,Navy,Army,,Navy Midshipmen at Army Black Knights,401862844,6603858,Army West Point / Navy,timetable verified by NCAA,True
+401874403,2026-12-15T14:30:00-08:00,Kennesaw State,Tulsa,IS4S Salute to Veterans Bowl,Kennesaw State Owls at Tulsa Golden Hurricane,401874403,6679716,Tulsa / Kennesaw St.,timetable verified by NCAA,True
+401874404,2026-12-15T18:00:00-08:00,Buffalo,North Texas,Frisco Football Classic,Buffalo Bulls at North Texas Mean Green,401874404,6679701,Buffalo / North Texas,timetable verified by NCAA,True
+401932016,2026-12-16T16:30:00-08:00,South Alabama,Fresno State,TransPerfect San Juan Bowl,South Alabama Jaguars at Fresno State Bulldogs,401932016,6679717,Fresno St. / South Alabama,timetable verified by NCAA,True
+401874405,2026-12-18T08:00:00-08:00,UConn,Florida Atlantic,CURE Auto Insurance Boca Raton Bowl,UConn Huskies at Florida Atlantic Owls,401874405,6679718,Fla. Atlantic / UConn,timetable verified by NCAA,True
+401874406,2026-12-18T11:30:00-08:00,Cincinnati,Alabama,Union Home Mortgage Gasparilla Bowl,Cincinnati Bearcats at Alabama Crimson Tide,401874406,6679719,Alabama / Cincinnati,timetable verified by NCAA,True
+401874295,2026-12-18T17:00:00-08:00,Indiana,BYU,College Football Playoff First Round Game,Indiana Hoosiers at BYU Cougars,401874295,6677591,BYU / Indiana,timetable verified by NCAA,True
+401874296,2026-12-19T09:00:00-08:00,Iowa,Tennessee,College Football Playoff First Round Game,Iowa Hawkeyes at Tennessee Volunteers,401874296,6677592,Tennessee / Iowa,timetable verified by NCAA,True
+401874297,2026-12-19T12:30:00-08:00,Boise State,Texas,College Football Playoff First Round Game,Boise State Broncos at Texas Longhorns,401874297,6677588|6679715,Boise St. / Texas|Texas / Boise St.,multiple source records for this one fixture,True
+401874298,2026-12-19T16:30:00-08:00,Texas Tech,Miami,College Football Playoff First Round Game,Texas Tech Red Raiders at Miami Hurricanes,401874298,6677595,Miami (FL) / Texas Tech,timetable verified by NCAA,True
+401874407,2026-12-21T08:00:00-08:00,App State,Middle Tennessee,Myrtle Beach Bowl,App State Mountaineers at Middle Tennessee Blue Raiders,401874407,6679720,Middle Tenn. / App State,timetable verified by NCAA,True
+401874408,2026-12-21T11:30:00-08:00,Western Michigan,Texas State,Famous Idaho Potato Bowl,Western Michigan Broncos at Texas State Bobcats,401874408,6679721,Texas St. / Western Mich.,timetable verified by NCAA,True
+401874409,2026-12-22T10:30:00-08:00,Delaware,Miami (OH),Sanders Grossman Law Puerto Rico Bowl,Delaware Blue Hens at Miami (OH) RedHawks,401874409,6679722,Miami (OH) / Delaware,timetable verified by NCAA,True
+401874410,2026-12-22T14:00:00-08:00,Toledo,Georgia Southern,StaffDNA Cure Bowl,Toledo Rockets at Georgia Southern Eagles,401874410,6679700,Ga. Southern / Toledo,timetable verified by NCAA,True
+401874411,2026-12-22T17:30:00-08:00,Arizona State,Washington,Radiance Technologies Independence Bowl,Arizona State Sun Devils at Washington Huskies,401874411,6679723,Washington / Arizona St.,timetable verified by NCAA,True
+401874412,2026-12-23T11:00:00-08:00,Louisiana,Jacksonville State,AWM New Orleans Bowl,Louisiana Ragin' Cajuns at Jacksonville State Gamecocks,401874412,6679724,Jacksonville St. / Louisiana,timetable verified by NCAA,True
+401874413,2026-12-23T14:30:00-08:00,UTSA,Air Force,Lockheed Martin Armed Forces Bowl,UTSA Roadrunners at Air Force Falcons,401874413,6679725,Air Force / UTSA,timetable verified by NCAA,True
+401915245,2026-12-23T16:30:00-08:00,Stanford,Oregon State,San Diego County Credit Union Poinsettia Bowl,Stanford Cardinal at Oregon State Beavers,401915245,6679693,Oregon St. / Stanford,timetable verified by NCAA,True
+401874414,2026-12-23T18:00:00-08:00,Liberty,New Mexico,Frisco Bowl,Liberty Flames at New Mexico Lobos,401874414,6679726,New Mexico / Liberty,timetable verified by NCAA,True
+401874415,2026-12-24T11:30:00-08:00,Wyoming,Tulane,Isleta New Mexico Bowl,Wyoming Cowboys at Tulane Green Wave,401874415,6679727,Tulane / Wyoming,timetable verified by NCAA,True
+401874416,2026-12-24T16:00:00-08:00,San Diego State,UNLV,Sheraton Hawaiʻi Bowl,San Diego State Aztecs at UNLV Rebels,401874416,6679728,UNLV / San Diego St.,timetable verified by NCAA,True
+401874417,2026-12-26T09:00:00-08:00,Virginia,Northwestern,Bad Boy Mowers Pinstripe Bowl,Virginia Cavaliers at Northwestern Wildcats,401874417,6679729,Northwestern / Virginia,timetable verified by NCAA,True
+401874418,2026-12-26T11:00:00-08:00,James Madison,Pittsburgh,Wasabi Fenway Bowl,James Madison Dukes at Pittsburgh Panthers,401874418,6679713,Pittsburgh / James Madison,timetable verified by NCAA,True
+401874419,2026-12-26T12:30:00-08:00,Illinois,North Carolina,Duke's Mayo Bowl,Illinois Fighting Illini at North Carolina Tar Heels,401874419,6679730,North Carolina / Illinois,timetable verified by NCAA,True
+401874420,2026-12-26T14:30:00-08:00,Marshall,Central Michigan,68 Ventures Bowl,Marshall Thundering Herd at Central Michigan Chippewas,401874420,6679731,Central Mich. / Marshall,timetable verified by NCAA,True
+401874422,2026-12-26T16:30:00-08:00,Minnesota,UCF,Cactus Bowl,Minnesota Golden Gophers at UCF Knights,401874422,6679732,UCF / Minnesota,timetable verified by NCAA,True
+401874423,2026-12-28T11:00:00-08:00,Army,Virginia Tech,Freedom Mortgage Military Bowl,Army Black Knights at Virginia Tech Hokies,401874423,6679733,Virginia Tech / Army West Point,timetable verified by NCAA,True
+401915453,2026-12-28T14:00:00-08:00,Duke,Arizona,The Onion Holiday Bowl,Duke Blue Devils at Arizona Wildcats,401915453,6679734,Arizona / Duke,timetable verified by NCAA,True
+401874424,2026-12-29T11:00:00-08:00,East Carolina,South Carolina,JLab Birmingham Bowl,East Carolina Pirates at South Carolina Gamecocks,401874424,6679735,South Carolina / East Carolina,timetable verified by NCAA,True
+401874425,2026-12-29T14:30:00-08:00,Oklahoma State,Clemson,Pop-Tarts Bowl,Oklahoma State Cowboys at Clemson Tigers,401874425,6679691,Clemson / Oklahoma St.,timetable verified by NCAA,True
+401874426,2026-12-29T18:00:00-08:00,Houston,Oregon,Valero Alamo Bowl,Houston Cougars at Oregon Ducks,401874426,6679736,Oregon / Houston,timetable verified by NCAA,True
+401874427,2026-12-30T08:30:00-08:00,Louisville,Auburn,TaxSlayer Gator Bowl,Louisville Cardinals at Auburn Tigers,401874427,6679737,Auburn / Louisville,timetable verified by NCAA,True
+401874428,2026-12-30T12:00:00-08:00,Penn State,Kentucky,Liberty Mutual Music City Bowl,Penn State Nittany Lions at Kentucky Wildcats,401874428,6679695,Kentucky / Penn St.,timetable verified by NCAA,True
+401874299,2026-12-30T16:30:00-08:00,TBD,Utah,College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl,TBD at Utah Utes,401874299,6677599|6679714,Utah|Utah / TBA,multiple source records for this one fixture,False
+401874429,2026-12-31T09:00:00-08:00,Florida,Nebraska,ReliaQuest Bowl,Florida Gators at Nebraska Cornhuskers,401874429,6679690,Nebraska / Florida,timetable verified by NCAA,True
+401874396,2026-12-31T11:00:00-08:00,SMU,UCLA,Old El Paso Sun Bowl,SMU Mustangs at UCLA Bruins,401874396,6679738,UCLA / SMU,timetable verified by NCAA,True
+401874430,2026-12-31T12:45:00-08:00,USC,Ole Miss,Las Vegas Bowl,USC Trojans at Ole Miss Rebels,401874430,6679692,Ole Miss / Southern California,timetable verified by NCAA,True
+401874431,2026-12-31T16:30:00-08:00,Baylor,Missouri,Kinder's Texas Bowl,Baylor Bears at Missouri Tigers,401874431,6679739,Missouri / Baylor,timetable verified by NCAA,True
+401874320,2027-01-01T09:00:00-08:00,TBD,Notre Dame,College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic,TBD at Notre Dame Fighting Irish,401874320,6677598|6679712,Notre Dame|Notre Dame / TBA,multiple source records for this one fixture,False
+401874342,2027-01-01T13:00:00-08:00,TBD,Georgia,College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl,TBD at Georgia Bulldogs,401874342,6677597|6679711,Georgia|Georgia / TBA,multiple source records for this one fixture,False
+401874321,2027-01-01T17:00:00-08:00,TBD,Wake Forest,College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential,TBD at Wake Forest Demon Deacons,401874321,6679710|6677596,Wake Forest / TBA|Wake Forest,multiple source records for this one fixture,False
+401874432,2027-01-02T09:00:00-08:00,Oklahoma,Wisconsin,Ethos Citrus Bowl,Oklahoma Sooners at Wisconsin Badgers,401874432,6679740,Wisconsin / Oklahoma,timetable verified by NCAA,True
+401874433,2027-01-02T12:30:00-08:00,Memphis,Louisiana Tech,SERVPRO First Responder Bowl,Memphis Tigers at Louisiana Tech Bulldogs,401874433,6679741,Louisiana Tech / Memphis,timetable verified by NCAA,True
+401923399,2027-01-02T13:30:00-08:00,Ohio,North Dakota State,Snoop Dogg Arizona Bowl,Ohio Bobcats at North Dakota State Bison,401923399,6679696,North Dakota St. / Ohio,timetable verified by NCAA,True
+401874395,2027-01-02T16:30:00-08:00,Iowa State,LSU,AutoZone Liberty Bowl,Iowa State Cyclones at LSU Tigers,401874395,6679742,LSU / Iowa St.,timetable verified by NCAA,True
+401874300,2027-01-14T16:30:00-08:00,TBD,TBD,College Football Playoff Semifinal at the Capital One Orange Bowl,TBD at TBD,401874300,,,ESPN playoff slot,False
+401874301,2027-01-15T16:30:00-08:00,TBD,TBD,College Football Playoff Semifinal at the Allstate Sugar Bowl,TBD at TBD,401874301,,,ESPN playoff slot,False
+401874322,2027-01-25T16:30:00-08:00,TBD,TBD,College Football Playoff National Championship Presented by AT&T,TBD at TBD,401874322,,,ESPN playoff slot,False
