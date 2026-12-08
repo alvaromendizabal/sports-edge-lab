@@ -1,6 +1,6 @@
 # NBA games and Kalshi contracts · December 8, 2026
 
-## December 8, 11:34 a.m. Pacific
+## December 8, 11:58 a.m. Pacific
 
 **[Open the full-season results](../season-results.md)** · **[Download all 1,231 games with their picks and grades in one CSV](../all-games-and-results.csv)** · [Latest eight-day board](../upcoming.md)
 
