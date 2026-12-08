@@ -1,0 +1,48 @@
+{
+  "rule": "Maximize lower gross, then other gross, then lexicographically smallest native ticker. Independent pairing of both provider outcome IDs under the latest eligible observation.",
+  "provider_archive_sha256": "fb40c05a3eab1037b8186eab3c144fe0cb8dbbf16f293536dd1b34bd8acef425",
+  "divisions": [
+    {
+      "league": "ncaam",
+      "checked": {
+        "completed total": 1193,
+        "completed spread": 981,
+        "issued spread": 24,
+        "issued total": 35
+      },
+      "disagreements": 0,
+      "cases": [],
+      "source_markets": {
+        "total totals": 1081,
+        "total alternate_totals": 112,
+        "spread spreads": 939,
+        "spread alternate_spreads": 42,
+        "spread upcoming": 24,
+        "total upcoming": 35
+      },
+      "snapshot_equals_cutoff": 0,
+      "quote_equals_cutoff": 0,
+      "median_quote_age_seconds": 277.0,
+      "max_quote_age_seconds": 305.0
+    },
+    {
+      "league": "ncaaw",
+      "checked": {
+        "completed spread": 130,
+        "completed total": 213
+      },
+      "disagreements": 0,
+      "cases": [],
+      "source_markets": {
+        "spread alternate_spreads": 32,
+        "total alternate_totals": 56,
+        "total totals": 157,
+        "spread spreads": 98
+      },
+      "snapshot_equals_cutoff": 0,
+      "quote_equals_cutoff": 0,
+      "median_quote_age_seconds": 275.0,
+      "max_quote_age_seconds": 317.0
+    }
+  ]
+}
