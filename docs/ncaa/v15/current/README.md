@@ -59,7 +59,7 @@ The recovered-price study reconstructed 13 men’s decisions by applying earlier
 
 ## Shared owner release
 
-The December 8 executable passed all seven SageMaker qualification cases, producing twelve division-level returns. Its uploaded bytes, archive members and shared release pointers were verified. The owner-launched production run then published both division returns at 8:54 a.m. Pacific. [SHA-256 and qualification record](2026-12-08/shared-owner-qualification.md)
+The 9:25 a.m. Pacific shared release passed seven of seven SageMaker qualification cases and 23 packaged tests. All 248 executable members were checked. The strict production-input replays completed 2,152/2,152 provider tasks for men and 858/858 for women. The shared release pointers and clean-directory readiness check passed at 9:26 a.m. Pacific. The next production run is reserved for the owner. [New release SHA-256, qualification receipt, and all seven cases](2026-12-08/shared-owner-release-0925.md) · [Previous qualified release and completed 8:54 a.m. production run](2026-12-08/shared-owner-qualification.md)
 
 ## What the archive established
 
