@@ -1,0 +1,7 @@
+panel,prior_season,graded,archived_opinions,fixed_settings,prior_market_games,half_curve_input,offset_trained,stored_paired_score,earlier_paired_games,regular,playoffs,other_competitions
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,2025-26,179,1904,51471,0,179,149,0,0,174,5,0
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,2025-26,1071,1904,51471,0,878,1039,0,0,1025,43,3
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,2025-26,198,1896,51255,0,198,166,0,0,185,13,0
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,2025-26,1066,1896,51255,0,896,1036,0,0,1020,43,3
+winner,2024-25,68,3888,105003,0,0,34,0,0,0,63,5
+winner,2025-26,1060,3888,105003,68,874,1023,0,0,1053,3,4
