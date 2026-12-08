@@ -1,0 +1,41 @@
+{
+  "verifies": [
+    {
+      "study": "v172-frozen",
+      "counts_reconstructed": 2353990,
+      "cards_reconstructed": 3632,
+      "unique_game_contract_panels": 10370,
+      "decision_sha256": "9861eced94407a6cacd5f9b72ae5530235ecf6d546b958933df984659ac00a93",
+      "scorecards_sha256": "64f1d94b9a85e944341133ed6234bb290e221e1ebaf4f65d5f1efe8f77f970dd"
+    },
+    {
+      "study": "v171-late",
+      "counts_reconstructed": 112658,
+      "cards_reconstructed": 143,
+      "unique_game_contract_panels": 8666,
+      "decision_sha256": "92087ce1e9e7f3d723f6ff6df3039d910cbcdc405acb8bf3ac246841db77151e",
+      "scorecards_sha256": "0f14387fa7714787ab75854e7a3ad4cb0d6163170cc0ee526b5ba0533f27c4cd"
+    }
+  ],
+  "inputs": "V171 production return and archive-votes indices; all signed contract IDs, ticker, quote and cutoff, control and outcome verified; exhaustive signed-row recount",
+  "close_counts": {
+    "v172-frozen": {
+      "winner": 593,
+      "spread": 355,
+      "total": 315
+    },
+    "v171-late": {
+      "winner": 591,
+      "spread": 337,
+      "total": 322
+    }
+  },
+  "signed_target_features": 10370,
+  "safe_fit_freezes": 2990,
+  "source_file_hashes": {
+    "replay.py": "12432ec85b50573fb4b307fc588fa7ec25227ae5f0fcca32024032aec791390a",
+    "verify.py": "4f6e7afd3d0171d0395894e4a8232810e84df05b0f1136598ab4542266b8438b",
+    "convert_late.py": "8b978a6cd47d6443162cea6ed076ff55398fdc63b2a4c5d5225d09b957778762",
+    "registration.json": "f182d6172fc8a305f32c83b63dc3d675bdd486f73d5092b920801671ece2c9ab"
+  }
+}

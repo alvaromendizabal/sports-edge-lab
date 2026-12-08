@@ -1,0 +1,6 @@
+competition,kind,evidence_level,completed,selected,unresolved,proven_no_pair,pending,target_id,graded,correct,wrong,matched_n,matched_model_correct,matched_market_correct,direct,fallback,missing,as_issued,late_issues,replays,trials,additional_correct_for_70
+FBS,winner,combined_observed,901,901,0,0,48,FBS_V168_ARCHIVE_KALSHI_SNAPSHOT_REPLAY_R1/winner,901,670,231,874,644,677,901,0,0,0,0,901,1,0
+FBS,spread,combined_observed,901,899,2,0,48,FBS_V168_ARCHIVE_KALSHI_SNAPSHOT_REPLAY_R1/spread,899,447,452,899,447,460,899,0,2,0,0,899,1,183
+FBS,total,combined_observed,901,900,1,0,48,FBS_V168_ARCHIVE_KALSHI_SNAPSHOT_REPLAY_R1/total,900,426,474,900,426,446,900,0,1,0,0,900,1,204
+FBS,spread,certified,901,658,243,0,48,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,658,330,328,658,330,331,658,0,0,0,0,658,1,131
+FBS,total,certified,901,606,295,0,48,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,606,284,322,606,284,300,606,0,0,0,0,606,1,141

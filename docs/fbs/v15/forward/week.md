@@ -23,4 +23,4 @@ Checked Dec 07 at 10:22:51 PM PST. All quote and issue times below are Pacific. 
 | Navy at Army | spread | direct Kalshi, retained owner issue | Army +1.5 | 51.2% | Dec 07 16:49:29.000000 | Dec 07 16:49:29.906171 |
 | Navy at Army | total | direct Kalshi, retained owner issue | Over 37.5 | 81.7% | Dec 07 16:49:29.000000 | Dec 07 16:49:30.038738 |
 
-[Both sources and issue clocks](week.csv) · [All upcoming fixtures and markets](subscribed-owner/editions/ab87cd749b42b9356292c2fcc28a431c34bcab4a2ca680a1935a1970382e74d0/all-upcoming.csv)
+[Both sources and issue clocks](week.csv) · [All upcoming fixtures and markets](../current/kalshi-provider-pregame.csv)

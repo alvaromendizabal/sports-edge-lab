@@ -1,3 +1,25 @@
+# FBS historical validation coverage
+
+The registered comparisons below rejoin saved decisions to their signed game and contract. A changed target keeps the original comparison in the archive. The held 2026 ranks are retrospective.
+
+| Receiving study | Saved decisions | On current contracts | Earlier target | Recounted scorecards |
+|---|---:|---:|---:|---:|
+| nfl-archive | 15,332 | 15,332 | 0 | 20 |
+| ncaa-nfl-replay | 15,993 | 15,993 | 0 | 21 |
+| receiving | 103,700 | 103,700 | 0 | 160 |
+| postseason-addendum | 134,810 | 134,810 | 0 | 208 |
+| registered-117 | 290,360 | 290,360 | 0 | 448 |
+| weather | 62,220 | 62,220 | 0 | 96 |
+| paired-postseason | 93,330 | 93,330 | 0 | 288 |
+| calibrated 2025 feature and vote transfers | 2,353,990 | 2,353,990 | 0 | 3,632 |
+| late NFL rolling error and probability policies | 112,658 | 112,658 | 0 | 143 |
+
+The V172 registration reviewed 131 ledger entries. Its frozen feature selection, calibration and donor vote study produced 3,632 scorecards across 16 panels. Eligibility depends on an archived decision, transferable implementation or dated football input.
+
+[Registered materials](v172-frozen-registration.json) · [All registered FBS and donor scorecards](v172-frozen-scorecards.csv) · [NFL held validation](v171-late-scorecards.csv) · [All-901 portfolio bounds](v172-portfolio-bound-summary.json) · [Provider-only comparison](subscription-only.md)
+
+## Earlier project inventory
+
 # FBS historical methods evaluated against 2026
 
 The December 7 audit uses the 901 completed FBS-involved games in the verified V165 production return. A comparison counts as direct when the saved forecast has a qualifying pregame source and can be applied to the verified football target. Other comparisons report a fixed fallback or keep the missing observation visible. Scorecard counts include repeated evaluations by season, target and source rules.

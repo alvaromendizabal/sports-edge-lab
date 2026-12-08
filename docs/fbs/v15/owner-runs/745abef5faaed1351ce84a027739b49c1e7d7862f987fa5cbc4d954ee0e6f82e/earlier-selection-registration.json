@@ -1,0 +1,19 @@
+{
+  "id": "FBS_V168_NBA_EARLIER_SEASON_SINGLE_CHOICE_R1",
+  "registered_utc": "2026-12-08 01:07:55 UTC",
+  "donor": "NBA_V15_FULL_EARLIER_SEASON_SINGLE_CHOICE_R1_VALIDATION_336",
+  "ledger_delta": [
+    "NBA_V15_FBS_V157_SIGNED_MARGIN_GRID_R1_VALIDATION_336",
+    "NBA_V15_NFL_EARLIER_WEEK_GRID_R1_VALIDATION_336",
+    "NBA_V15_FBS_V164_ARCHIVE_POOL_R1_VALIDATION_336",
+    "NBA_V15_FULL_EARLIER_SEASON_SINGLE_CHOICE_R1_VALIDATION_336",
+    "NBA_V15_FBS_V166_EARLIER_DISAGREEMENT_ROUTING_R1_VALIDATION_336"
+  ],
+  "eligibility": [
+    "2025 winner established",
+    "2025 spread observed",
+    "2025 total observed"
+  ],
+  "selection": "For each market, grade every candidate on exactly the same 2025 settled fixtures in that market. Candidates are registered 2025 football feature/score policies and earlier team scoring/graph transfers with timely saved source inputs. A missing candidate side falls back to the fixed ridge call on that exact line. Include the fixed ridge. Choose highest correct, then highest direct coverage, then lexical source-qualified policy ID. Freeze before the earliest 2026 held week. Apply the one selection to both 2026 populations under the prior registration; if the selected archived decision cannot be transported to the same signed 2026 contract use the registered primary football forecast. Independently report 2026 matched results. Model bases are not refitted.",
+  "known_exposure": "2026 fixed and retrospective results in earlier releases were known. The choice code cannot inspect 2026 labels."
+}
