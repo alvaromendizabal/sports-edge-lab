@@ -1,5 +1,7 @@
 # NFL validation of NBA paired score errors
 
+The [later 990-contract replay](../v15-transfer-validation-990-20261207/README.md) added two 2025 contracts and reproduced every 2026 score on the enlarged historical ledger.
+
 Across 192 completed 2026 NFL fixtures, the strongest of the three registered score-error rules recorded **126/191 winners (66.0%)**, **92/192 spreads (47.9%)** and **86/192 totals (44.8%)**. Kalshi's shorter-payout side scored 129/191, 99/192 and 101/192 on the identical contracts. The comparable-game rule mixed with the market gave the highest winner and spread counts. The two rules using score errors alone tied on totals.
 
 | 2026 policy | Winners | Spreads | Certified spreads | Totals | Certified totals |
