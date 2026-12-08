@@ -17,6 +17,8 @@ The leading outright forecast called 704 of all 901 winners. Ranking forecasts o
 
 An FBS replay tested whether a college basketball method for weighting the previous regular season and postseason could improve football selections. Equal weighting on 2025 data chose a policy that called 333/658 certified spreads against 331/658 for Kalshi and 306/606 certified totals against 300/606. It tied the exact outright control at 620/816. Its totals result reversed on the broader observed population, where it scored 444/900 against 446/900. The replay evaluated 28,446 held decisions across 36 scorecards, reused the archived component predictions, and fit zero new models. [Study and matched comparisons](phase-study.md) · [Complete results](scorecards.csv)
 
+The NFL weekly rule made 313/606 correct exact total calls against Kalshi’s 300/606 and 470/900 on the broader observed total against 446/900. It tied Kalshi on exact spreads and lost four calls on exact winners. Each of the 45 market-week choices used only earlier native settlements. Together, the two studies evaluated **103,433 held decisions in 128 scorecards**, with no new base fits. [NFL weekly results](weekly-nfl/README.md) · [Which registered methods have an FBS test](weekly-nfl/register-review.csv)
+
 The eight-day board has five issued picks across three games. Four spread or total markets lacked a two-sided subscription price. The issued Navy–Army selections were independently reproduced from the frozen forecast, as were both 53.71% December 15 outright probabilities. [Picks, prices and issue times](picks.md)
 
 ## Why complete schedules and complete prices differ

@@ -1,0 +1,24 @@
+{
+  "decisions_sha256": "b376926bb485034ffc31d3a669727e5d9d70eb9538f0578a577a3e7677408ad7",
+  "held_decisions": 74987,
+  "independent_issues": 0,
+  "inputs_sha256": {
+    "provider-observed-targets.csv.gz": "36986be27f5f63de7e96f5f061cc16d75869dd37200a9e41e94aa2b541418449",
+    "season.csv": "1aee974e51a8ae0ed7fdc5493be47b3881b1e247006fb3ea9001dd90131a4739",
+    "targets-and-picks.csv.gz": "d6ad93de14cbbd77e5f4057f39bbe973ba484e857a768b64240b9cdf0a89c782",
+    "v160-validation-picks.csv.gz": "d215fb1600bf55ed92e6bcb3fb23e39b41d131401f4026255d780a029987dcd7",
+    "winner-companion-rows.csv.gz": "2b43b43b05dc122f344b3c7e818fe4b6869981f87dd7562568de9bdae9358f5b"
+  },
+  "proven_best": null,
+  "refits": 0,
+  "scorecards": 92,
+  "scorecards_sha256": "7f3476ef9e3a0393cfa5fe19ab6553180c6c2688da55a3285c20ae8f145efdb7",
+  "source_supplement_sha256": "8c2ca7a838777afadca041f6d0a1690ba58c0a07842704a9762c6f73c1786f75",
+  "training_evidence": {
+    "(2026, 'spread')": 897,
+    "(2026, 'total')": 892,
+    "(2026, 'winner')": 780
+  },
+  "week_locks_sha256": "7b07c279fc69b49781ec4371f993076603dd12b6370a0c282a8610c768afecc7",
+  "weekly_market_locks": 45
+}
