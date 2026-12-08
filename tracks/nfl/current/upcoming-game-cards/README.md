@@ -8,6 +8,8 @@ The board issued at Dec 7, 5:12:01 PM PT. A separate original team forecast or a
 
 ## Monday, December 7
 
+Dallas–Seattle’s pregame card froze at the 5:15 p.m. kickoff. The spread and total were issued at 5:12:01 p.m. Pacific.
+
 ### Dallas Cowboys at Seattle Seahawks · 5:15 PM PT
 
 ![Saved pregame picks for Dallas Cowboys at Seattle Seahawks](games/2026_13_DAL_SEA.png)
@@ -177,3 +179,28 @@ The board issued at Dec 7, 5:12:01 PM PT. A separate original team forecast or a
 [Prior 1:41 p.m. Pacific edition](https://github.com/alvaromendizabal/sports-edge-lab/blob/3370dc044c77ccf66f6e2beeeaaf11c50860c75f/tracks/nfl/current/research/v15-20261207-1341/latest-pregame.md) · [The Odds API event markets](https://the-odds-api.com/sports/nfl-odds.html)
 
 [Previous 4:27 p.m. edition](https://github.com/alvaromendizabal/sports-edge-lab/blob/fbdde28adc28b1c0271f8a09819a09ccebf21409/tracks/nfl/current/upcoming-game-cards/README.md) · [4:03 p.m. edition](../research/v15-odds-20261207-1603/README.md) · [Capture and coverage receipt](receipt.json)
+
+
+## Historical validation
+
+Each entry shows the registered model’s correct/graded count followed by the fixed shorter-payout control on the same contracts. Weekly policy freezes use outcomes already settled before that week. The observed population uses the latest eligible snapshot at or before 15 minutes to kickoff. The two native columns retain only exact-time quotes, with full competing-contract evidence required for certification.
+
+### 2026
+
+| Market | Observed | Exact native | Certified |
+|---|---|---|---|
+| Winner | 125/191 · 129/191 | 125/191 · 129/191 | 125/191 · 129/191 |
+| Spread | 94/192 · 99/192 | 94/192 · 99/192 | 86/178 · 91/178 |
+| Total | 105/192 · 101/192 | 105/192 · 101/192 | 92/175 · 89/175 |
+
+### 2025
+
+| Market | Observed | Exact native | Certified |
+|---|---|---|---|
+| Winner | 84/138 · 94/138 | 84/138 · 94/138 | 84/138 · 94/138 |
+| Spread | 47/95 · 46/95 | 23/47 · 24/47 | 21/41 · 22/41 |
+| Total | 44/80 · 42/80 | 17/32 · 19/32 | 17/31 · 18/31 |
+
+The 2026 ledger covers all 192 completed games, including one tied winner. In 2025, 209 of 285 fixtures supplied at least one eligible paired grade. The 2024 ledger accounts for all 285 fixtures and has zero qualifying grades.
+
+The independent forward cohort contains 45 original market decisions across 15 games and zero graded settlements in this return. The 70% research track reports its own model selections and evidence. [Fixture coverage and original clocks](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-at-or-before-t15-20261207/README.md) · [Scorecard CSV](validation.csv) · [70% research and policy transfer](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-asof-policy-transfer-20261207/README.md).
