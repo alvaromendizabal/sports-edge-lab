@@ -27,3 +27,5 @@ The most recent production checkpoint was `20261208T041414Z-bdd5f2e446`. Its 4,7
 Executable SHA-256 `a10a311fed6086a0b9d3d8c3ae636ff4c7a8041244d5da438f4c594fa977ca51`. Portable driver SHA-256 `845716f95278a11102394d2c7039e6eb5c98e5027beafc303c0859ded2eef2ca`.
 
 [All historical missing fixture-markets](../v15-weekly-expert-aggregation-20261207/missing-games.csv) · [Registered challenger scorecards](../v15-weekly-expert-aggregation-20261207/all-matched-comparisons.csv.gz) · [NCAA five-minute quote supplement](../v15-three-season-held-scores-20261207/ncaa-receiving-results.md)
+
+[Download the verified portable Python execution code](nfl_v15.py)
