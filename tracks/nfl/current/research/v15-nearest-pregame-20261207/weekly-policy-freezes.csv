@@ -1,0 +1,1561 @@
+market,week,policy,freeze_utc,latest_prior_settlement_utc,prior_graded,held_graded,choice
+winner,1,all original,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,estimator only catboost,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit estimator catboost,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,estimator only extra_trees,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit estimator extra_trees,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,estimator only hist_gradient,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit estimator hist_gradient,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,estimator only huber_ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit estimator huber_ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,estimator only ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit estimator ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,estimator only tensorflow,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit estimator tensorflow,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,estimator only torch,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit estimator torch,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,estimator only xgboost,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit estimator xgboost,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,feature source only N205,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit feature source N205,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,feature source only football_control,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit feature source football_control,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,feature source only football_drives,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit feature source football_drives,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,transform only calibrated,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit transform calibrated,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,transform only raw,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,omit transform raw,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,blend sport_only,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,blend hybrid,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+winner,1,"best opponent, all families",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"best opponent, omit catboost",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"best opponent, omit extra_trees",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"best opponent, omit hist_gradient",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"best opponent, omit huber_ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"best opponent, omit ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"best opponent, omit tensorflow",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"best opponent, omit torch",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"best opponent, omit xgboost",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"pooled opponents, all families",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"pooled opponents, omit catboost",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"pooled opponents, omit extra_trees",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"pooled opponents, omit hist_gradient",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"pooled opponents, omit huber_ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"pooled opponents, omit ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"pooled opponents, omit tensorflow",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"pooled opponents, omit torch",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,1,"pooled opponents, omit xgboost",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+winner,2,all original,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,estimator only catboost,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit estimator catboost,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,estimator only extra_trees,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit estimator extra_trees,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,estimator only hist_gradient,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit estimator hist_gradient,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,estimator only huber_ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit estimator huber_ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,estimator only ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit estimator ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,estimator only tensorflow,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit estimator tensorflow,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,estimator only torch,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit estimator torch,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,estimator only xgboost,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit estimator xgboost,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,feature source only N205,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit feature source N205,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,feature source only football_control,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit feature source football_control,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,feature source only football_drives,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit feature source football_drives,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,transform only calibrated,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit transform calibrated,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,transform only raw,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,omit transform raw,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,blend sport_only,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,blend hybrid,2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed_native_market
+winner,2,"best opponent, all families",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"best opponent, omit catboost",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"best opponent, omit extra_trees",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"best opponent, omit hist_gradient",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"best opponent, omit huber_ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"best opponent, omit ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"best opponent, omit tensorflow",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"best opponent, omit torch",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"best opponent, omit xgboost",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"pooled opponents, all families",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"pooled opponents, omit catboost",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"pooled opponents, omit extra_trees",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"pooled opponents, omit hist_gradient",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"pooled opponents, omit huber_ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"pooled opponents, omit ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"pooled opponents, omit tensorflow",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"pooled opponents, omit torch",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,2,"pooled opponents, omit xgboost",2026-09-18T00:00:00+00:00,2026-09-15T03:21:19.283583Z,16,16,fixed control warmup
+winner,3,all original,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,estimator only catboost,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit estimator catboost,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,estimator only extra_trees,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit estimator extra_trees,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,estimator only hist_gradient,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit estimator hist_gradient,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,estimator only huber_ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit estimator huber_ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,estimator only ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit estimator ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,estimator only tensorflow,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit estimator tensorflow,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,estimator only torch,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit estimator torch,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,estimator only xgboost,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit estimator xgboost,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,feature source only N205,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit feature source N205,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,feature source only football_control,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit feature source football_control,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,feature source only football_drives,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit feature source football_drives,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,transform only calibrated,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit transform calibrated,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,transform only raw,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,omit transform raw,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,blend sport_only,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,blend hybrid,2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed_native_market
+winner,3,"best opponent, all families",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"best opponent, omit catboost",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"best opponent, omit extra_trees",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"best opponent, omit hist_gradient",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"best opponent, omit huber_ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"best opponent, omit ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"best opponent, omit tensorflow",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"best opponent, omit torch",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"best opponent, omit xgboost",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"pooled opponents, all families",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"pooled opponents, omit catboost",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"pooled opponents, omit extra_trees",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"pooled opponents, omit hist_gradient",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"pooled opponents, omit huber_ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"pooled opponents, omit ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"pooled opponents, omit tensorflow",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"pooled opponents, omit torch",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,3,"pooled opponents, omit xgboost",2026-09-25T00:00:00+00:00,2026-09-22T03:17:29.041617Z,32,16,fixed control warmup
+winner,4,all original,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,estimator only catboost,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit estimator catboost,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,estimator only extra_trees,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit estimator extra_trees,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,estimator only hist_gradient,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit estimator hist_gradient,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,estimator only huber_ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit estimator huber_ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,estimator only ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit estimator ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,estimator only tensorflow,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit estimator tensorflow,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,estimator only torch,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit estimator torch,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,estimator only xgboost,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit estimator xgboost,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,feature source only N205,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit feature source N205,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,feature source only football_control,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit feature source football_control,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,feature source only football_drives,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit feature source football_drives,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,transform only calibrated,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit transform calibrated,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,transform only raw,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,omit transform raw,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,blend sport_only,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,blend hybrid,2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed_native_market
+winner,4,"best opponent, all families",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"best opponent, omit catboost",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"best opponent, omit extra_trees",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"best opponent, omit hist_gradient",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"best opponent, omit huber_ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"best opponent, omit ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"best opponent, omit tensorflow",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"best opponent, omit torch",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"best opponent, omit xgboost",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"pooled opponents, all families",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"pooled opponents, omit catboost",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"pooled opponents, omit extra_trees",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"pooled opponents, omit hist_gradient",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"pooled opponents, omit huber_ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"pooled opponents, omit ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"pooled opponents, omit tensorflow",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"pooled opponents, omit torch",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,4,"pooled opponents, omit xgboost",2026-10-02T00:00:00+00:00,2026-09-29T03:17:27.725952Z,48,16,fixed control warmup
+winner,5,all original,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,estimator only catboost,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,e9595fdd49c562e5849e7d9b
+winner,5,omit estimator catboost,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,estimator only extra_trees,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,omit estimator extra_trees,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,fc8374253749555f4ca6a450
+winner,5,estimator only hist_gradient,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,fc8374253749555f4ca6a450
+winner,5,omit estimator hist_gradient,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,estimator only huber_ridge,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,6e3b2f8c5ad74e2c271c70be
+winner,5,omit estimator huber_ridge,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,estimator only ridge,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,1a3769b9641ff5ec34b337d4
+winner,5,omit estimator ridge,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,estimator only tensorflow,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,c0dd819a86c71b49c68d3208
+winner,5,omit estimator tensorflow,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,estimator only torch,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,6c618717d0a61eea00936e72
+winner,5,omit estimator torch,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,estimator only xgboost,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,c58b8689cc55c1cb39a1b8d0
+winner,5,omit estimator xgboost,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,feature source only N205,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,c0dd819a86c71b49c68d3208
+winner,5,omit feature source N205,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,feature source only football_control,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,e4e65cb836f6734bdbfd57bb
+winner,5,omit feature source football_control,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,feature source only football_drives,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,omit feature source football_drives,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,e4e65cb836f6734bdbfd57bb
+winner,5,transform only calibrated,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,c58b8689cc55c1cb39a1b8d0
+winner,5,omit transform calibrated,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,transform only raw,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,omit transform raw,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,c58b8689cc55c1cb39a1b8d0
+winner,5,blend sport_only,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,8ecbcb92bd81a2eff024e55d
+winner,5,blend hybrid,2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,a5c5a02aa9e1ab6037ec3ac8
+winner,5,"best opponent, all families",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,best opponent
+winner,5,"best opponent, omit catboost",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,best opponent
+winner,5,"best opponent, omit extra_trees",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,best opponent
+winner,5,"best opponent, omit hist_gradient",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,best opponent
+winner,5,"best opponent, omit huber_ridge",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,best opponent
+winner,5,"best opponent, omit ridge",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,best opponent
+winner,5,"best opponent, omit tensorflow",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,best opponent
+winner,5,"best opponent, omit torch",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,best opponent
+winner,5,"best opponent, omit xgboost",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,best opponent
+winner,5,"pooled opponents, all families",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,pooled opponents
+winner,5,"pooled opponents, omit catboost",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,pooled opponents
+winner,5,"pooled opponents, omit extra_trees",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,pooled opponents
+winner,5,"pooled opponents, omit hist_gradient",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,pooled opponents
+winner,5,"pooled opponents, omit huber_ridge",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,pooled opponents
+winner,5,"pooled opponents, omit ridge",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,pooled opponents
+winner,5,"pooled opponents, omit tensorflow",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,pooled opponents
+winner,5,"pooled opponents, omit torch",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,pooled opponents
+winner,5,"pooled opponents, omit xgboost",2026-10-09T00:00:00+00:00,2026-10-06T03:35:57.820756Z,64,14,pooled opponents
+winner,6,all original,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,estimator only catboost,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,e9595fdd49c562e5849e7d9b
+winner,6,omit estimator catboost,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,estimator only extra_trees,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,a5c5a02aa9e1ab6037ec3ac8
+winner,6,omit estimator extra_trees,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,estimator only hist_gradient,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,omit estimator hist_gradient,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,a5c5a02aa9e1ab6037ec3ac8
+winner,6,estimator only huber_ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,6e3b2f8c5ad74e2c271c70be
+winner,6,omit estimator huber_ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,estimator only ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,1a3769b9641ff5ec34b337d4
+winner,6,omit estimator ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,estimator only tensorflow,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,c0dd819a86c71b49c68d3208
+winner,6,omit estimator tensorflow,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,estimator only torch,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,393278cd92fd47d8ecf6700b
+winner,6,omit estimator torch,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,estimator only xgboost,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,c58b8689cc55c1cb39a1b8d0
+winner,6,omit estimator xgboost,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,feature source only N205,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,393278cd92fd47d8ecf6700b
+winner,6,omit feature source N205,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,feature source only football_control,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,e4e65cb836f6734bdbfd57bb
+winner,6,omit feature source football_control,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,feature source only football_drives,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,omit feature source football_drives,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,393278cd92fd47d8ecf6700b
+winner,6,transform only calibrated,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,6c618717d0a61eea00936e72
+winner,6,omit transform calibrated,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,transform only raw,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,omit transform raw,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,6c618717d0a61eea00936e72
+winner,6,blend sport_only,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,d87ec3916245b61d2bc62810
+winner,6,blend hybrid,2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,fc8374253749555f4ca6a450
+winner,6,"best opponent, all families",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,best opponent
+winner,6,"best opponent, omit catboost",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,best opponent
+winner,6,"best opponent, omit extra_trees",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,best opponent
+winner,6,"best opponent, omit hist_gradient",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,best opponent
+winner,6,"best opponent, omit huber_ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,best opponent
+winner,6,"best opponent, omit ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,best opponent
+winner,6,"best opponent, omit tensorflow",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,best opponent
+winner,6,"best opponent, omit torch",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,best opponent
+winner,6,"best opponent, omit xgboost",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,best opponent
+winner,6,"pooled opponents, all families",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,pooled opponents
+winner,6,"pooled opponents, omit catboost",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,pooled opponents
+winner,6,"pooled opponents, omit extra_trees",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,pooled opponents
+winner,6,"pooled opponents, omit hist_gradient",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,pooled opponents
+winner,6,"pooled opponents, omit huber_ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,pooled opponents
+winner,6,"pooled opponents, omit ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,pooled opponents
+winner,6,"pooled opponents, omit tensorflow",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,pooled opponents
+winner,6,"pooled opponents, omit torch",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,pooled opponents
+winner,6,"pooled opponents, omit xgboost",2026-10-16T00:00:00+00:00,2026-10-13T03:53:55.667276Z,78,14,pooled opponents
+winner,7,all original,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,estimator only catboost,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,35d7cb10529c47e6bc381e65
+winner,7,omit estimator catboost,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,estimator only extra_trees,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,a5c5a02aa9e1ab6037ec3ac8
+winner,7,omit estimator extra_trees,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,estimator only hist_gradient,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,fc8374253749555f4ca6a450
+winner,7,omit estimator hist_gradient,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,estimator only huber_ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,6e3b2f8c5ad74e2c271c70be
+winner,7,omit estimator huber_ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,estimator only ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,2b4614dc76f50e2332259be8
+winner,7,omit estimator ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,estimator only tensorflow,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,db6f707f82b0358b9bd7749c
+winner,7,omit estimator tensorflow,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,estimator only torch,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,omit estimator torch,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,a5c5a02aa9e1ab6037ec3ac8
+winner,7,estimator only xgboost,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,c58b8689cc55c1cb39a1b8d0
+winner,7,omit estimator xgboost,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,feature source only N205,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,omit feature source N205,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,a5c5a02aa9e1ab6037ec3ac8
+winner,7,feature source only football_control,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,8ffb4708da3bc6a1a1111441
+winner,7,omit feature source football_control,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,feature source only football_drives,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,a5c5a02aa9e1ab6037ec3ac8
+winner,7,omit feature source football_drives,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,transform only calibrated,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,fbc2f2521586d8322d3bb84f
+winner,7,omit transform calibrated,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,transform only raw,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,omit transform raw,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,fbc2f2521586d8322d3bb84f
+winner,7,blend sport_only,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,a8afecf308cf8ce5acc1abbd
+winner,7,blend hybrid,2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,393278cd92fd47d8ecf6700b
+winner,7,"best opponent, all families",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,best opponent
+winner,7,"best opponent, omit catboost",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,best opponent
+winner,7,"best opponent, omit extra_trees",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,best opponent
+winner,7,"best opponent, omit hist_gradient",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,best opponent
+winner,7,"best opponent, omit huber_ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,best opponent
+winner,7,"best opponent, omit ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,best opponent
+winner,7,"best opponent, omit tensorflow",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,best opponent
+winner,7,"best opponent, omit torch",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,best opponent
+winner,7,"best opponent, omit xgboost",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,best opponent
+winner,7,"pooled opponents, all families",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,pooled opponents
+winner,7,"pooled opponents, omit catboost",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,pooled opponents
+winner,7,"pooled opponents, omit extra_trees",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,pooled opponents
+winner,7,"pooled opponents, omit hist_gradient",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,pooled opponents
+winner,7,"pooled opponents, omit huber_ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,pooled opponents
+winner,7,"pooled opponents, omit ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,pooled opponents
+winner,7,"pooled opponents, omit tensorflow",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,pooled opponents
+winner,7,"pooled opponents, omit torch",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,pooled opponents
+winner,7,"pooled opponents, omit xgboost",2026-10-23T00:00:00+00:00,2026-10-20T03:27:17.884432Z,92,14,pooled opponents
+winner,8,all original,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,estimator only catboost,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,35d7cb10529c47e6bc381e65
+winner,8,omit estimator catboost,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,estimator only extra_trees,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,a5c5a02aa9e1ab6037ec3ac8
+winner,8,omit estimator extra_trees,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,estimator only hist_gradient,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,fc8374253749555f4ca6a450
+winner,8,omit estimator hist_gradient,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,estimator only huber_ridge,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,7ec0774782fbefcec36ab392
+winner,8,omit estimator huber_ridge,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,estimator only ridge,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,2b4614dc76f50e2332259be8
+winner,8,omit estimator ridge,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,estimator only tensorflow,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,c0dd819a86c71b49c68d3208
+winner,8,omit estimator tensorflow,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,estimator only torch,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,omit estimator torch,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,c0dd819a86c71b49c68d3208
+winner,8,estimator only xgboost,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,a60a7ac76e939383aacab16b
+winner,8,omit estimator xgboost,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,feature source only N205,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,omit feature source N205,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,a5c5a02aa9e1ab6037ec3ac8
+winner,8,feature source only football_control,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,8ffb4708da3bc6a1a1111441
+winner,8,omit feature source football_control,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,feature source only football_drives,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,a5c5a02aa9e1ab6037ec3ac8
+winner,8,omit feature source football_drives,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,transform only calibrated,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,6c618717d0a61eea00936e72
+winner,8,omit transform calibrated,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,transform only raw,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,omit transform raw,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,6c618717d0a61eea00936e72
+winner,8,blend sport_only,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,a8afecf308cf8ce5acc1abbd
+winner,8,blend hybrid,2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,393278cd92fd47d8ecf6700b
+winner,8,"best opponent, all families",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,best opponent
+winner,8,"best opponent, omit catboost",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,best opponent
+winner,8,"best opponent, omit extra_trees",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,best opponent
+winner,8,"best opponent, omit hist_gradient",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,best opponent
+winner,8,"best opponent, omit huber_ridge",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,best opponent
+winner,8,"best opponent, omit ridge",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,best opponent
+winner,8,"best opponent, omit tensorflow",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,best opponent
+winner,8,"best opponent, omit torch",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,best opponent
+winner,8,"best opponent, omit xgboost",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,best opponent
+winner,8,"pooled opponents, all families",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,pooled opponents
+winner,8,"pooled opponents, omit catboost",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,pooled opponents
+winner,8,"pooled opponents, omit extra_trees",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,pooled opponents
+winner,8,"pooled opponents, omit hist_gradient",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,pooled opponents
+winner,8,"pooled opponents, omit huber_ridge",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,pooled opponents
+winner,8,"pooled opponents, omit ridge",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,pooled opponents
+winner,8,"pooled opponents, omit tensorflow",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,pooled opponents
+winner,8,"pooled opponents, omit torch",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,pooled opponents
+winner,8,"pooled opponents, omit xgboost",2026-10-30T00:00:00+00:00,2026-10-27T03:25:05.872032Z,106,14,pooled opponents
+winner,9,all original,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,estimator only catboost,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,35d7cb10529c47e6bc381e65
+winner,9,omit estimator catboost,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,estimator only extra_trees,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,8ffb4708da3bc6a1a1111441
+winner,9,omit estimator extra_trees,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,estimator only hist_gradient,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,dd0b91f78477c8bb96037379
+winner,9,omit estimator hist_gradient,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,estimator only huber_ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,7ec0774782fbefcec36ab392
+winner,9,omit estimator huber_ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,estimator only ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,2b4614dc76f50e2332259be8
+winner,9,omit estimator ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,estimator only tensorflow,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,omit estimator tensorflow,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,a60a7ac76e939383aacab16b
+winner,9,estimator only torch,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,89e4ddea78f54b60a885a296
+winner,9,omit estimator torch,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,estimator only xgboost,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,a60a7ac76e939383aacab16b
+winner,9,omit estimator xgboost,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,feature source only N205,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,omit feature source N205,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,dd0b91f78477c8bb96037379
+winner,9,feature source only football_control,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,8ffb4708da3bc6a1a1111441
+winner,9,omit feature source football_control,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,feature source only football_drives,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,dd0b91f78477c8bb96037379
+winner,9,omit feature source football_drives,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,transform only calibrated,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,ccbcc065754f80f56336b304
+winner,9,omit transform calibrated,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,transform only raw,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,omit transform raw,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,ccbcc065754f80f56336b304
+winner,9,blend sport_only,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,014eb13315e5779a3787d464
+winner,9,blend hybrid,2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,c0dd819a86c71b49c68d3208
+winner,9,"best opponent, all families",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,best opponent
+winner,9,"best opponent, omit catboost",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,best opponent
+winner,9,"best opponent, omit extra_trees",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,best opponent
+winner,9,"best opponent, omit hist_gradient",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,best opponent
+winner,9,"best opponent, omit huber_ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,best opponent
+winner,9,"best opponent, omit ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,best opponent
+winner,9,"best opponent, omit tensorflow",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,best opponent
+winner,9,"best opponent, omit torch",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,best opponent
+winner,9,"best opponent, omit xgboost",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,best opponent
+winner,9,"pooled opponents, all families",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,pooled opponents
+winner,9,"pooled opponents, omit catboost",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,pooled opponents
+winner,9,"pooled opponents, omit extra_trees",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,pooled opponents
+winner,9,"pooled opponents, omit hist_gradient",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,pooled opponents
+winner,9,"pooled opponents, omit huber_ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,pooled opponents
+winner,9,"pooled opponents, omit ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,pooled opponents
+winner,9,"pooled opponents, omit tensorflow",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,pooled opponents
+winner,9,"pooled opponents, omit torch",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,pooled opponents
+winner,9,"pooled opponents, omit xgboost",2026-11-06T01:00:00+00:00,2026-11-03T04:30:33.474287Z,120,15,pooled opponents
+winner,10,all original,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,estimator only catboost,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,35d7cb10529c47e6bc381e65
+winner,10,omit estimator catboost,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,estimator only extra_trees,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,8ffb4708da3bc6a1a1111441
+winner,10,omit estimator extra_trees,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,estimator only hist_gradient,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,dd0b91f78477c8bb96037379
+winner,10,omit estimator hist_gradient,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,estimator only huber_ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,7ec0774782fbefcec36ab392
+winner,10,omit estimator huber_ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,estimator only ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,2b4614dc76f50e2332259be8
+winner,10,omit estimator ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,estimator only tensorflow,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,omit estimator tensorflow,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,a60a7ac76e939383aacab16b
+winner,10,estimator only torch,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,1722e28a759c870936ee7440
+winner,10,omit estimator torch,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,estimator only xgboost,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,a60a7ac76e939383aacab16b
+winner,10,omit estimator xgboost,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,feature source only N205,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,omit feature source N205,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,8ffb4708da3bc6a1a1111441
+winner,10,feature source only football_control,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,8ffb4708da3bc6a1a1111441
+winner,10,omit feature source football_control,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,feature source only football_drives,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,dd0b91f78477c8bb96037379
+winner,10,omit feature source football_drives,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,transform only calibrated,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,a60a7ac76e939383aacab16b
+winner,10,omit transform calibrated,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,transform only raw,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,omit transform raw,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,a60a7ac76e939383aacab16b
+winner,10,blend sport_only,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,014eb13315e5779a3787d464
+winner,10,blend hybrid,2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,c0dd819a86c71b49c68d3208
+winner,10,"best opponent, all families",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,best opponent
+winner,10,"best opponent, omit catboost",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,best opponent
+winner,10,"best opponent, omit extra_trees",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,best opponent
+winner,10,"best opponent, omit hist_gradient",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,best opponent
+winner,10,"best opponent, omit huber_ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,best opponent
+winner,10,"best opponent, omit ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,best opponent
+winner,10,"best opponent, omit tensorflow",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,best opponent
+winner,10,"best opponent, omit torch",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,best opponent
+winner,10,"best opponent, omit xgboost",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,best opponent
+winner,10,"pooled opponents, all families",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,pooled opponents
+winner,10,"pooled opponents, omit catboost",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,pooled opponents
+winner,10,"pooled opponents, omit extra_trees",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,pooled opponents
+winner,10,"pooled opponents, omit hist_gradient",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,pooled opponents
+winner,10,"pooled opponents, omit huber_ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,pooled opponents
+winner,10,"pooled opponents, omit ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,pooled opponents
+winner,10,"pooled opponents, omit tensorflow",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,pooled opponents
+winner,10,"pooled opponents, omit torch",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,pooled opponents
+winner,10,"pooled opponents, omit xgboost",2026-11-13T01:00:00+00:00,2026-11-10T04:33:27.491118Z,135,14,pooled opponents
+winner,11,all original,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,estimator only catboost,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,35d7cb10529c47e6bc381e65
+winner,11,omit estimator catboost,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,estimator only extra_trees,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,8ffb4708da3bc6a1a1111441
+winner,11,omit estimator extra_trees,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,estimator only hist_gradient,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,dd0b91f78477c8bb96037379
+winner,11,omit estimator hist_gradient,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,estimator only huber_ridge,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,7ec0774782fbefcec36ab392
+winner,11,omit estimator huber_ridge,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,estimator only ridge,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,2b4614dc76f50e2332259be8
+winner,11,omit estimator ridge,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,estimator only tensorflow,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,omit estimator tensorflow,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c58b8689cc55c1cb39a1b8d0
+winner,11,estimator only torch,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,1722e28a759c870936ee7440
+winner,11,omit estimator torch,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,estimator only xgboost,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c58b8689cc55c1cb39a1b8d0
+winner,11,omit estimator xgboost,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,feature source only N205,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,omit feature source N205,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,8ffb4708da3bc6a1a1111441
+winner,11,feature source only football_control,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,8ffb4708da3bc6a1a1111441
+winner,11,omit feature source football_control,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,feature source only football_drives,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,dd0b91f78477c8bb96037379
+winner,11,omit feature source football_drives,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,transform only calibrated,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c58b8689cc55c1cb39a1b8d0
+winner,11,omit transform calibrated,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,transform only raw,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,omit transform raw,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c58b8689cc55c1cb39a1b8d0
+winner,11,blend sport_only,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,014eb13315e5779a3787d464
+winner,11,blend hybrid,2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,c0dd819a86c71b49c68d3208
+winner,11,"best opponent, all families",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,best opponent
+winner,11,"best opponent, omit catboost",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,best opponent
+winner,11,"best opponent, omit extra_trees",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,best opponent
+winner,11,"best opponent, omit hist_gradient",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,best opponent
+winner,11,"best opponent, omit huber_ridge",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,best opponent
+winner,11,"best opponent, omit ridge",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,best opponent
+winner,11,"best opponent, omit tensorflow",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,best opponent
+winner,11,"best opponent, omit torch",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,best opponent
+winner,11,"best opponent, omit xgboost",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,best opponent
+winner,11,"pooled opponents, all families",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,pooled opponents
+winner,11,"pooled opponents, omit catboost",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,pooled opponents
+winner,11,"pooled opponents, omit extra_trees",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,pooled opponents
+winner,11,"pooled opponents, omit hist_gradient",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,pooled opponents
+winner,11,"pooled opponents, omit huber_ridge",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,pooled opponents
+winner,11,"pooled opponents, omit ridge",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,pooled opponents
+winner,11,"pooled opponents, omit tensorflow",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,pooled opponents
+winner,11,"pooled opponents, omit torch",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,pooled opponents
+winner,11,"pooled opponents, omit xgboost",2026-11-20T01:00:00+00:00,2026-11-17T04:30:25.686232Z,149,13,pooled opponents
+winner,12,all original,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,estimator only catboost,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,35d7cb10529c47e6bc381e65
+winner,12,omit estimator catboost,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,estimator only extra_trees,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,8ffb4708da3bc6a1a1111441
+winner,12,omit estimator extra_trees,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,estimator only hist_gradient,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,dd0b91f78477c8bb96037379
+winner,12,omit estimator hist_gradient,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,estimator only huber_ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,9cd4323e628d45464157c733
+winner,12,omit estimator huber_ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,estimator only ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,e5156a24c65792cef2fcbdb2
+winner,12,omit estimator ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,estimator only tensorflow,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,c0dd819a86c71b49c68d3208
+winner,12,omit estimator tensorflow,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,estimator only torch,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,1722e28a759c870936ee7440
+winner,12,omit estimator torch,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,estimator only xgboost,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,omit estimator xgboost,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,c0dd819a86c71b49c68d3208
+winner,12,feature source only N205,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,omit feature source N205,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,dd0b91f78477c8bb96037379
+winner,12,feature source only football_control,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,e5156a24c65792cef2fcbdb2
+winner,12,omit feature source football_control,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,feature source only football_drives,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,dd0b91f78477c8bb96037379
+winner,12,omit feature source football_drives,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,transform only calibrated,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,omit transform calibrated,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,aa46c5564657a1e1d13c8479
+winner,12,transform only raw,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,aa46c5564657a1e1d13c8479
+winner,12,omit transform raw,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,blend sport_only,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,014eb13315e5779a3787d464
+winner,12,blend hybrid,2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,a60a7ac76e939383aacab16b
+winner,12,"best opponent, all families",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,best opponent
+winner,12,"best opponent, omit catboost",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,best opponent
+winner,12,"best opponent, omit extra_trees",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,best opponent
+winner,12,"best opponent, omit hist_gradient",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,best opponent
+winner,12,"best opponent, omit huber_ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,best opponent
+winner,12,"best opponent, omit ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,best opponent
+winner,12,"best opponent, omit tensorflow",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,best opponent
+winner,12,"best opponent, omit torch",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,best opponent
+winner,12,"best opponent, omit xgboost",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,best opponent
+winner,12,"pooled opponents, all families",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,pooled opponents
+winner,12,"pooled opponents, omit catboost",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,pooled opponents
+winner,12,"pooled opponents, omit extra_trees",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,pooled opponents
+winner,12,"pooled opponents, omit hist_gradient",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,pooled opponents
+winner,12,"pooled opponents, omit huber_ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,pooled opponents
+winner,12,"pooled opponents, omit ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,pooled opponents
+winner,12,"pooled opponents, omit tensorflow",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,pooled opponents
+winner,12,"pooled opponents, omit torch",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,pooled opponents
+winner,12,"pooled opponents, omit xgboost",2026-11-26T00:45:00+00:00,2026-11-24T04:25:19.938238Z,162,16,pooled opponents
+winner,13,all original,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,estimator only catboost,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,35d7cb10529c47e6bc381e65
+winner,13,omit estimator catboost,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,estimator only extra_trees,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,4618176dfc508c7592b92141
+winner,13,omit estimator extra_trees,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,estimator only hist_gradient,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,dd0b91f78477c8bb96037379
+winner,13,omit estimator hist_gradient,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,estimator only huber_ridge,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,1b43541a3efb82cf1803d0cf
+winner,13,omit estimator huber_ridge,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,estimator only ridge,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,e5156a24c65792cef2fcbdb2
+winner,13,omit estimator ridge,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,estimator only tensorflow,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,ccbcc065754f80f56336b304
+winner,13,omit estimator tensorflow,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,estimator only torch,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,89e4ddea78f54b60a885a296
+winner,13,omit estimator torch,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,estimator only xgboost,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,omit estimator xgboost,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,dd0b91f78477c8bb96037379
+winner,13,feature source only N205,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,omit feature source N205,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,dd0b91f78477c8bb96037379
+winner,13,feature source only football_control,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,1b43541a3efb82cf1803d0cf
+winner,13,omit feature source football_control,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,feature source only football_drives,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,dd0b91f78477c8bb96037379
+winner,13,omit feature source football_drives,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,transform only calibrated,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,omit transform calibrated,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,aa46c5564657a1e1d13c8479
+winner,13,transform only raw,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,aa46c5564657a1e1d13c8479
+winner,13,omit transform raw,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,blend sport_only,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,014eb13315e5779a3787d464
+winner,13,blend hybrid,2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,a60a7ac76e939383aacab16b
+winner,13,"best opponent, all families",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,best opponent
+winner,13,"best opponent, omit catboost",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,best opponent
+winner,13,"best opponent, omit extra_trees",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,best opponent
+winner,13,"best opponent, omit hist_gradient",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,best opponent
+winner,13,"best opponent, omit huber_ridge",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,best opponent
+winner,13,"best opponent, omit ridge",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,best opponent
+winner,13,"best opponent, omit tensorflow",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,best opponent
+winner,13,"best opponent, omit torch",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,best opponent
+winner,13,"best opponent, omit xgboost",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,best opponent
+winner,13,"pooled opponents, all families",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,pooled opponents
+winner,13,"pooled opponents, omit catboost",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,pooled opponents
+winner,13,"pooled opponents, omit extra_trees",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,pooled opponents
+winner,13,"pooled opponents, omit hist_gradient",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,pooled opponents
+winner,13,"pooled opponents, omit huber_ridge",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,pooled opponents
+winner,13,"pooled opponents, omit ridge",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,pooled opponents
+winner,13,"pooled opponents, omit tensorflow",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,pooled opponents
+winner,13,"pooled opponents, omit torch",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,pooled opponents
+winner,13,"pooled opponents, omit xgboost",2026-12-04T01:00:00+00:00,2026-12-01T04:23:21.765104Z,178,13,pooled opponents
+spread,1,all original,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,estimator only catboost,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit estimator catboost,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,estimator only extra_trees,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit estimator extra_trees,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,estimator only hist_gradient,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit estimator hist_gradient,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,estimator only huber_ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit estimator huber_ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,estimator only ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit estimator ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,estimator only tensorflow,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit estimator tensorflow,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,estimator only torch,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit estimator torch,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,estimator only xgboost,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit estimator xgboost,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,feature source only N205,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit feature source N205,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,feature source only football_control,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit feature source football_control,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,feature source only football_drives,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit feature source football_drives,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,transform only calibrated,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit transform calibrated,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,transform only raw,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,omit transform raw,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,blend sport_only,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,blend hybrid,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+spread,1,"best opponent, all families",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"best opponent, omit catboost",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"best opponent, omit extra_trees",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"best opponent, omit hist_gradient",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"best opponent, omit huber_ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"best opponent, omit ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"best opponent, omit tensorflow",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"best opponent, omit torch",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"best opponent, omit xgboost",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"pooled opponents, all families",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"pooled opponents, omit catboost",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"pooled opponents, omit extra_trees",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"pooled opponents, omit hist_gradient",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"pooled opponents, omit huber_ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"pooled opponents, omit ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"pooled opponents, omit tensorflow",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"pooled opponents, omit torch",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,1,"pooled opponents, omit xgboost",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+spread,2,all original,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,estimator only catboost,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit estimator catboost,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,estimator only extra_trees,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit estimator extra_trees,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,estimator only hist_gradient,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit estimator hist_gradient,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,estimator only huber_ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit estimator huber_ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,estimator only ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit estimator ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,estimator only tensorflow,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit estimator tensorflow,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,estimator only torch,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit estimator torch,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,estimator only xgboost,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit estimator xgboost,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,feature source only N205,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit feature source N205,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,feature source only football_control,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit feature source football_control,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,feature source only football_drives,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit feature source football_drives,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,transform only calibrated,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit transform calibrated,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,transform only raw,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,omit transform raw,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,blend sport_only,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,blend hybrid,2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed_native_market
+spread,2,"best opponent, all families",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"best opponent, omit catboost",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"best opponent, omit extra_trees",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"best opponent, omit hist_gradient",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"best opponent, omit huber_ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"best opponent, omit ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"best opponent, omit tensorflow",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"best opponent, omit torch",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"best opponent, omit xgboost",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"pooled opponents, all families",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"pooled opponents, omit catboost",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"pooled opponents, omit extra_trees",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"pooled opponents, omit hist_gradient",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"pooled opponents, omit huber_ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"pooled opponents, omit ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"pooled opponents, omit tensorflow",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"pooled opponents, omit torch",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,2,"pooled opponents, omit xgboost",2026-09-18T00:00:00+00:00,2026-09-15T03:21:48.512017Z,16,16,fixed control warmup
+spread,3,all original,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,estimator only catboost,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit estimator catboost,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,estimator only extra_trees,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit estimator extra_trees,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,estimator only hist_gradient,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit estimator hist_gradient,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,estimator only huber_ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit estimator huber_ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,estimator only ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit estimator ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,estimator only tensorflow,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit estimator tensorflow,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,estimator only torch,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit estimator torch,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,estimator only xgboost,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit estimator xgboost,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,feature source only N205,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit feature source N205,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,feature source only football_control,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit feature source football_control,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,feature source only football_drives,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit feature source football_drives,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,transform only calibrated,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit transform calibrated,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,transform only raw,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,omit transform raw,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,blend sport_only,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,blend hybrid,2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed_native_market
+spread,3,"best opponent, all families",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"best opponent, omit catboost",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"best opponent, omit extra_trees",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"best opponent, omit hist_gradient",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"best opponent, omit huber_ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"best opponent, omit ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"best opponent, omit tensorflow",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"best opponent, omit torch",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"best opponent, omit xgboost",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"pooled opponents, all families",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"pooled opponents, omit catboost",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"pooled opponents, omit extra_trees",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"pooled opponents, omit hist_gradient",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"pooled opponents, omit huber_ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"pooled opponents, omit ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"pooled opponents, omit tensorflow",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"pooled opponents, omit torch",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,3,"pooled opponents, omit xgboost",2026-09-25T00:00:00+00:00,2026-09-22T03:15:28.426833Z,32,16,fixed control warmup
+spread,4,all original,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,estimator only catboost,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit estimator catboost,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,estimator only extra_trees,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit estimator extra_trees,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,estimator only hist_gradient,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit estimator hist_gradient,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,estimator only huber_ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit estimator huber_ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,estimator only ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit estimator ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,estimator only tensorflow,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit estimator tensorflow,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,estimator only torch,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit estimator torch,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,estimator only xgboost,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit estimator xgboost,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,feature source only N205,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit feature source N205,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,feature source only football_control,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit feature source football_control,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,feature source only football_drives,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit feature source football_drives,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,transform only calibrated,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit transform calibrated,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,transform only raw,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,omit transform raw,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,blend sport_only,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,blend hybrid,2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed_native_market
+spread,4,"best opponent, all families",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"best opponent, omit catboost",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"best opponent, omit extra_trees",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"best opponent, omit hist_gradient",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"best opponent, omit huber_ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"best opponent, omit ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"best opponent, omit tensorflow",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"best opponent, omit torch",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"best opponent, omit xgboost",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"pooled opponents, all families",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"pooled opponents, omit catboost",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"pooled opponents, omit extra_trees",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"pooled opponents, omit hist_gradient",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"pooled opponents, omit huber_ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"pooled opponents, omit ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"pooled opponents, omit tensorflow",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"pooled opponents, omit torch",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,4,"pooled opponents, omit xgboost",2026-10-02T00:00:00+00:00,2026-09-29T03:19:26.536427Z,48,16,fixed control warmup
+spread,5,all original,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,estimator only catboost,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,1e95244fef15c052fee1278f
+spread,5,omit estimator catboost,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,estimator only extra_trees,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,1d51eb21cf6ef595f2277888
+spread,5,omit estimator extra_trees,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,estimator only hist_gradient,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,9b9f911bea4cd5154a53b98e
+spread,5,omit estimator hist_gradient,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,estimator only huber_ridge,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,ae5d66e8705838c5e8e2eb28
+spread,5,omit estimator huber_ridge,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,estimator only ridge,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,37eebc5271dbc0b0ed01c2a9
+spread,5,omit estimator ridge,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,estimator only tensorflow,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,638f820e4006bc36f72d5b54
+spread,5,omit estimator tensorflow,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,estimator only torch,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,c9c1acc30d0bf4fd7e1629b9
+spread,5,omit estimator torch,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,estimator only xgboost,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,omit estimator xgboost,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,1e95244fef15c052fee1278f
+spread,5,feature source only N205,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,omit feature source N205,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,1d51eb21cf6ef595f2277888
+spread,5,feature source only football_control,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,1d51eb21cf6ef595f2277888
+spread,5,omit feature source football_control,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,feature source only football_drives,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,9b9f911bea4cd5154a53b98e
+spread,5,omit feature source football_drives,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,transform only calibrated,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,omit transform calibrated,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,5001c75482ec2ea7adeb9f0a
+spread,5,transform only raw,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,5001c75482ec2ea7adeb9f0a
+spread,5,omit transform raw,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,blend sport_only,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,3694544a4c43396ac7168e77
+spread,5,blend hybrid,2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,4de2ddaa009bfb7db8419aa8
+spread,5,"best opponent, all families",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,best opponent
+spread,5,"best opponent, omit catboost",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,best opponent
+spread,5,"best opponent, omit extra_trees",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,best opponent
+spread,5,"best opponent, omit hist_gradient",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,best opponent
+spread,5,"best opponent, omit huber_ridge",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,best opponent
+spread,5,"best opponent, omit ridge",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,best opponent
+spread,5,"best opponent, omit tensorflow",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,best opponent
+spread,5,"best opponent, omit torch",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,best opponent
+spread,5,"best opponent, omit xgboost",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,best opponent
+spread,5,"pooled opponents, all families",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,pooled opponents
+spread,5,"pooled opponents, omit catboost",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,pooled opponents
+spread,5,"pooled opponents, omit extra_trees",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,pooled opponents
+spread,5,"pooled opponents, omit hist_gradient",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,pooled opponents
+spread,5,"pooled opponents, omit huber_ridge",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,pooled opponents
+spread,5,"pooled opponents, omit ridge",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,pooled opponents
+spread,5,"pooled opponents, omit tensorflow",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,pooled opponents
+spread,5,"pooled opponents, omit torch",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,pooled opponents
+spread,5,"pooled opponents, omit xgboost",2026-10-09T00:00:00+00:00,2026-10-06T03:35:27.248015Z,64,15,pooled opponents
+spread,6,all original,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,estimator only catboost,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,1e95244fef15c052fee1278f
+spread,6,omit estimator catboost,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,estimator only extra_trees,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,1d51eb21cf6ef595f2277888
+spread,6,omit estimator extra_trees,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,estimator only hist_gradient,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,d2c32a6cbb64bacd80d8a30c
+spread,6,omit estimator hist_gradient,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,estimator only huber_ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,f5614a5ce44af0c2c9974dd3
+spread,6,omit estimator huber_ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,estimator only ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,eaeacd483caca3208f505aba
+spread,6,omit estimator ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,estimator only tensorflow,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,638f820e4006bc36f72d5b54
+spread,6,omit estimator tensorflow,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,estimator only torch,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,60249842738060c15144b9ef
+spread,6,omit estimator torch,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,estimator only xgboost,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,omit estimator xgboost,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,d2c32a6cbb64bacd80d8a30c
+spread,6,feature source only N205,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,omit feature source N205,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,d2c32a6cbb64bacd80d8a30c
+spread,6,feature source only football_control,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,d2c32a6cbb64bacd80d8a30c
+spread,6,omit feature source football_control,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,feature source only football_drives,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,0f5246a95720afbb273da006
+spread,6,omit feature source football_drives,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,transform only calibrated,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,omit transform calibrated,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,5001c75482ec2ea7adeb9f0a
+spread,6,transform only raw,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,5001c75482ec2ea7adeb9f0a
+spread,6,omit transform raw,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,blend sport_only,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,49810c7848b753b9a99ff6d4
+spread,6,blend hybrid,2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,4de2ddaa009bfb7db8419aa8
+spread,6,"best opponent, all families",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,best opponent
+spread,6,"best opponent, omit catboost",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,best opponent
+spread,6,"best opponent, omit extra_trees",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,best opponent
+spread,6,"best opponent, omit hist_gradient",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,best opponent
+spread,6,"best opponent, omit huber_ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,best opponent
+spread,6,"best opponent, omit ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,best opponent
+spread,6,"best opponent, omit tensorflow",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,best opponent
+spread,6,"best opponent, omit torch",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,best opponent
+spread,6,"best opponent, omit xgboost",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,best opponent
+spread,6,"pooled opponents, all families",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,pooled opponents
+spread,6,"pooled opponents, omit catboost",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,pooled opponents
+spread,6,"pooled opponents, omit extra_trees",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,pooled opponents
+spread,6,"pooled opponents, omit hist_gradient",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,pooled opponents
+spread,6,"pooled opponents, omit huber_ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,pooled opponents
+spread,6,"pooled opponents, omit ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,pooled opponents
+spread,6,"pooled opponents, omit tensorflow",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,pooled opponents
+spread,6,"pooled opponents, omit torch",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,pooled opponents
+spread,6,"pooled opponents, omit xgboost",2026-10-16T00:00:00+00:00,2026-10-13T03:51:49.678425Z,79,14,pooled opponents
+spread,7,all original,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,estimator only catboost,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,1e95244fef15c052fee1278f
+spread,7,omit estimator catboost,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,estimator only extra_trees,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,1d51eb21cf6ef595f2277888
+spread,7,omit estimator extra_trees,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,estimator only hist_gradient,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,d2c32a6cbb64bacd80d8a30c
+spread,7,omit estimator hist_gradient,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,estimator only huber_ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,3199036b07e6c5db8d4dd2a8
+spread,7,omit estimator huber_ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,estimator only ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,37eebc5271dbc0b0ed01c2a9
+spread,7,omit estimator ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,estimator only tensorflow,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,b345c916747c6cd9f844c34f
+spread,7,omit estimator tensorflow,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,estimator only torch,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,60249842738060c15144b9ef
+spread,7,omit estimator torch,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,estimator only xgboost,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,omit estimator xgboost,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,1e95244fef15c052fee1278f
+spread,7,feature source only N205,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,omit feature source N205,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,d2c32a6cbb64bacd80d8a30c
+spread,7,feature source only football_control,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,d2c32a6cbb64bacd80d8a30c
+spread,7,omit feature source football_control,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,feature source only football_drives,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,0f5246a95720afbb273da006
+spread,7,omit feature source football_drives,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,transform only calibrated,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,omit transform calibrated,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,5001c75482ec2ea7adeb9f0a
+spread,7,transform only raw,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,5001c75482ec2ea7adeb9f0a
+spread,7,omit transform raw,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,blend sport_only,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,49810c7848b753b9a99ff6d4
+spread,7,blend hybrid,2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,4de2ddaa009bfb7db8419aa8
+spread,7,"best opponent, all families",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,best opponent
+spread,7,"best opponent, omit catboost",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,best opponent
+spread,7,"best opponent, omit extra_trees",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,best opponent
+spread,7,"best opponent, omit hist_gradient",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,best opponent
+spread,7,"best opponent, omit huber_ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,best opponent
+spread,7,"best opponent, omit ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,best opponent
+spread,7,"best opponent, omit tensorflow",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,best opponent
+spread,7,"best opponent, omit torch",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,best opponent
+spread,7,"best opponent, omit xgboost",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,best opponent
+spread,7,"pooled opponents, all families",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,pooled opponents
+spread,7,"pooled opponents, omit catboost",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,pooled opponents
+spread,7,"pooled opponents, omit extra_trees",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,pooled opponents
+spread,7,"pooled opponents, omit hist_gradient",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,pooled opponents
+spread,7,"pooled opponents, omit huber_ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,pooled opponents
+spread,7,"pooled opponents, omit ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,pooled opponents
+spread,7,"pooled opponents, omit tensorflow",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,pooled opponents
+spread,7,"pooled opponents, omit torch",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,pooled opponents
+spread,7,"pooled opponents, omit xgboost",2026-10-23T00:00:00+00:00,2026-10-20T03:27:34.585924Z,93,14,pooled opponents
+spread,8,all original,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,estimator only catboost,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,1e95244fef15c052fee1278f
+spread,8,omit estimator catboost,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,estimator only extra_trees,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,7ea1d537c399181a084ff08c
+spread,8,omit estimator extra_trees,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,estimator only hist_gradient,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,0e0833d07302fb9227d440d1
+spread,8,omit estimator hist_gradient,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,estimator only huber_ridge,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,7fe913c41909bd6adc05640b
+spread,8,omit estimator huber_ridge,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,estimator only ridge,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,ddbd8e9a54927a173e9af247
+spread,8,omit estimator ridge,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,estimator only tensorflow,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,b345c916747c6cd9f844c34f
+spread,8,omit estimator tensorflow,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,estimator only torch,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,8b8eb9e97591a2cbc5820b75
+spread,8,omit estimator torch,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,estimator only xgboost,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,omit estimator xgboost,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,0e0833d07302fb9227d440d1
+spread,8,feature source only N205,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,omit feature source N205,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,0e0833d07302fb9227d440d1
+spread,8,feature source only football_control,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,0e0833d07302fb9227d440d1
+spread,8,omit feature source football_control,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,feature source only football_drives,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,0f5246a95720afbb273da006
+spread,8,omit feature source football_drives,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,transform only calibrated,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,omit transform calibrated,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,5001c75482ec2ea7adeb9f0a
+spread,8,transform only raw,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,5001c75482ec2ea7adeb9f0a
+spread,8,omit transform raw,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,blend sport_only,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,49810c7848b753b9a99ff6d4
+spread,8,blend hybrid,2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,4de2ddaa009bfb7db8419aa8
+spread,8,"best opponent, all families",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,best opponent
+spread,8,"best opponent, omit catboost",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,best opponent
+spread,8,"best opponent, omit extra_trees",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,best opponent
+spread,8,"best opponent, omit hist_gradient",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,best opponent
+spread,8,"best opponent, omit huber_ridge",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,best opponent
+spread,8,"best opponent, omit ridge",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,best opponent
+spread,8,"best opponent, omit tensorflow",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,best opponent
+spread,8,"best opponent, omit torch",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,best opponent
+spread,8,"best opponent, omit xgboost",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,best opponent
+spread,8,"pooled opponents, all families",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,pooled opponents
+spread,8,"pooled opponents, omit catboost",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,pooled opponents
+spread,8,"pooled opponents, omit extra_trees",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,pooled opponents
+spread,8,"pooled opponents, omit hist_gradient",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,pooled opponents
+spread,8,"pooled opponents, omit huber_ridge",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,pooled opponents
+spread,8,"pooled opponents, omit ridge",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,pooled opponents
+spread,8,"pooled opponents, omit tensorflow",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,pooled opponents
+spread,8,"pooled opponents, omit torch",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,pooled opponents
+spread,8,"pooled opponents, omit xgboost",2026-10-30T00:00:00+00:00,2026-10-27T03:23:15.076226Z,107,14,pooled opponents
+spread,9,all original,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,estimator only catboost,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,b217df2e6db750c13123cf5c
+spread,9,omit estimator catboost,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,estimator only extra_trees,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,7ea1d537c399181a084ff08c
+spread,9,omit estimator extra_trees,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,estimator only hist_gradient,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,d2c32a6cbb64bacd80d8a30c
+spread,9,omit estimator hist_gradient,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,estimator only huber_ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,7fe913c41909bd6adc05640b
+spread,9,omit estimator huber_ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,estimator only ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,cf3f0c5400d37189fbff7121
+spread,9,omit estimator ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,estimator only tensorflow,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,4e06342fa4eea222f77e8698
+spread,9,omit estimator tensorflow,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,estimator only torch,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,60249842738060c15144b9ef
+spread,9,omit estimator torch,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,estimator only xgboost,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,omit estimator xgboost,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,4e06342fa4eea222f77e8698
+spread,9,feature source only N205,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,omit feature source N205,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,d2c32a6cbb64bacd80d8a30c
+spread,9,feature source only football_control,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,d2c32a6cbb64bacd80d8a30c
+spread,9,omit feature source football_control,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,feature source only football_drives,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,0f5246a95720afbb273da006
+spread,9,omit feature source football_drives,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,transform only calibrated,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,4de2ddaa009bfb7db8419aa8
+spread,9,omit transform calibrated,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,transform only raw,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,omit transform raw,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,4de2ddaa009bfb7db8419aa8
+spread,9,blend sport_only,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,49810c7848b753b9a99ff6d4
+spread,9,blend hybrid,2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,4de2ddaa009bfb7db8419aa8
+spread,9,"best opponent, all families",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,best opponent
+spread,9,"best opponent, omit catboost",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,best opponent
+spread,9,"best opponent, omit extra_trees",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,best opponent
+spread,9,"best opponent, omit hist_gradient",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,best opponent
+spread,9,"best opponent, omit huber_ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,best opponent
+spread,9,"best opponent, omit ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,best opponent
+spread,9,"best opponent, omit tensorflow",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,best opponent
+spread,9,"best opponent, omit torch",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,best opponent
+spread,9,"best opponent, omit xgboost",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,best opponent
+spread,9,"pooled opponents, all families",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,pooled opponents
+spread,9,"pooled opponents, omit catboost",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,pooled opponents
+spread,9,"pooled opponents, omit extra_trees",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,pooled opponents
+spread,9,"pooled opponents, omit hist_gradient",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,pooled opponents
+spread,9,"pooled opponents, omit huber_ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,pooled opponents
+spread,9,"pooled opponents, omit ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,pooled opponents
+spread,9,"pooled opponents, omit tensorflow",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,pooled opponents
+spread,9,"pooled opponents, omit torch",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,pooled opponents
+spread,9,"pooled opponents, omit xgboost",2026-11-06T01:00:00+00:00,2026-11-03T04:31:22.438212Z,121,15,pooled opponents
+spread,10,all original,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,estimator only catboost,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,b217df2e6db750c13123cf5c
+spread,10,omit estimator catboost,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,estimator only extra_trees,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7ea1d537c399181a084ff08c
+spread,10,omit estimator extra_trees,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,estimator only hist_gradient,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,0e0833d07302fb9227d440d1
+spread,10,omit estimator hist_gradient,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,estimator only huber_ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,omit estimator huber_ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,cf3f0c5400d37189fbff7121
+spread,10,estimator only ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,cf3f0c5400d37189fbff7121
+spread,10,omit estimator ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,estimator only tensorflow,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,d1a357c876e8947a4352d27e
+spread,10,omit estimator tensorflow,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,estimator only torch,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,85f6ea93243cab1a551ef945
+spread,10,omit estimator torch,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,estimator only xgboost,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,49810c7848b753b9a99ff6d4
+spread,10,omit estimator xgboost,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,feature source only N205,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,d1a357c876e8947a4352d27e
+spread,10,omit feature source N205,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,feature source only football_control,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,omit feature source football_control,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,d1a357c876e8947a4352d27e
+spread,10,feature source only football_drives,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,f5ebda4ca81b9632b613a021
+spread,10,omit feature source football_drives,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,transform only calibrated,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,omit transform calibrated,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,49810c7848b753b9a99ff6d4
+spread,10,transform only raw,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,49810c7848b753b9a99ff6d4
+spread,10,omit transform raw,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,blend sport_only,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,2ef4edd4b7b2985e93010400
+spread,10,blend hybrid,2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,7fe913c41909bd6adc05640b
+spread,10,"best opponent, all families",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,best opponent
+spread,10,"best opponent, omit catboost",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,best opponent
+spread,10,"best opponent, omit extra_trees",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,best opponent
+spread,10,"best opponent, omit hist_gradient",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,best opponent
+spread,10,"best opponent, omit huber_ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,best opponent
+spread,10,"best opponent, omit ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,best opponent
+spread,10,"best opponent, omit tensorflow",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,best opponent
+spread,10,"best opponent, omit torch",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,best opponent
+spread,10,"best opponent, omit xgboost",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,best opponent
+spread,10,"pooled opponents, all families",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,pooled opponents
+spread,10,"pooled opponents, omit catboost",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,pooled opponents
+spread,10,"pooled opponents, omit extra_trees",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,pooled opponents
+spread,10,"pooled opponents, omit hist_gradient",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,pooled opponents
+spread,10,"pooled opponents, omit huber_ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,pooled opponents
+spread,10,"pooled opponents, omit ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,pooled opponents
+spread,10,"pooled opponents, omit tensorflow",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,pooled opponents
+spread,10,"pooled opponents, omit torch",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,pooled opponents
+spread,10,"pooled opponents, omit xgboost",2026-11-13T01:00:00+00:00,2026-11-10T04:31:46.475985Z,136,14,pooled opponents
+spread,11,all original,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,estimator only catboost,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,d788f97f134b69f224bd737b
+spread,11,omit estimator catboost,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,estimator only extra_trees,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,0a16c1d94617b8af2556a7e1
+spread,11,omit estimator extra_trees,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,estimator only hist_gradient,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,6a94f34cf43f7f9e2153d534
+spread,11,omit estimator hist_gradient,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,estimator only huber_ridge,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,omit estimator huber_ridge,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,cf3f0c5400d37189fbff7121
+spread,11,estimator only ridge,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,cf3f0c5400d37189fbff7121
+spread,11,omit estimator ridge,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,estimator only tensorflow,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,aaec274211256da2c05ba24d
+spread,11,omit estimator tensorflow,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,estimator only torch,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,db0562fecb0ba3aa15cc6ac5
+spread,11,omit estimator torch,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,estimator only xgboost,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,5818a99ea1648f400be74ef5
+spread,11,omit estimator xgboost,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,feature source only N205,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,5818a99ea1648f400be74ef5
+spread,11,omit feature source N205,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,feature source only football_control,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,omit feature source football_control,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,5818a99ea1648f400be74ef5
+spread,11,feature source only football_drives,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,41aee75a3b8b4940df805d0e
+spread,11,omit feature source football_drives,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,transform only calibrated,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,omit transform calibrated,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,5486ccc4d00eb954612c75ee
+spread,11,transform only raw,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,5486ccc4d00eb954612c75ee
+spread,11,omit transform raw,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,blend sport_only,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,2ef4edd4b7b2985e93010400
+spread,11,blend hybrid,2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,7fe913c41909bd6adc05640b
+spread,11,"best opponent, all families",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,best opponent
+spread,11,"best opponent, omit catboost",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,best opponent
+spread,11,"best opponent, omit extra_trees",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,best opponent
+spread,11,"best opponent, omit hist_gradient",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,best opponent
+spread,11,"best opponent, omit huber_ridge",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,best opponent
+spread,11,"best opponent, omit ridge",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,best opponent
+spread,11,"best opponent, omit tensorflow",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,best opponent
+spread,11,"best opponent, omit torch",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,best opponent
+spread,11,"best opponent, omit xgboost",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,best opponent
+spread,11,"pooled opponents, all families",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,pooled opponents
+spread,11,"pooled opponents, omit catboost",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,pooled opponents
+spread,11,"pooled opponents, omit extra_trees",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,pooled opponents
+spread,11,"pooled opponents, omit hist_gradient",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,pooled opponents
+spread,11,"pooled opponents, omit huber_ridge",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,pooled opponents
+spread,11,"pooled opponents, omit ridge",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,pooled opponents
+spread,11,"pooled opponents, omit tensorflow",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,pooled opponents
+spread,11,"pooled opponents, omit torch",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,pooled opponents
+spread,11,"pooled opponents, omit xgboost",2026-11-20T01:00:00+00:00,2026-11-17T04:27:19.694342Z,150,13,pooled opponents
+spread,12,all original,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,estimator only catboost,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,d788f97f134b69f224bd737b
+spread,12,omit estimator catboost,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,estimator only extra_trees,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,9b11e8549053749af91c9560
+spread,12,omit estimator extra_trees,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,estimator only hist_gradient,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,8af2170c0cc7cdd6fbc335a0
+spread,12,omit estimator hist_gradient,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,estimator only huber_ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,omit estimator huber_ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,5c2a34d19db7b360a77b2a16
+spread,12,estimator only ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,5c2a34d19db7b360a77b2a16
+spread,12,omit estimator ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,estimator only tensorflow,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,aaec274211256da2c05ba24d
+spread,12,omit estimator tensorflow,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,estimator only torch,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,85f6ea93243cab1a551ef945
+spread,12,omit estimator torch,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,estimator only xgboost,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,5818a99ea1648f400be74ef5
+spread,12,omit estimator xgboost,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,feature source only N205,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,5818a99ea1648f400be74ef5
+spread,12,omit feature source N205,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,feature source only football_control,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,omit feature source football_control,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,5818a99ea1648f400be74ef5
+spread,12,feature source only football_drives,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,41aee75a3b8b4940df805d0e
+spread,12,omit feature source football_drives,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,transform only calibrated,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,omit transform calibrated,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,5486ccc4d00eb954612c75ee
+spread,12,transform only raw,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,5486ccc4d00eb954612c75ee
+spread,12,omit transform raw,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,blend sport_only,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,77ced16e3372733b256d76ae
+spread,12,blend hybrid,2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,7fe913c41909bd6adc05640b
+spread,12,"best opponent, all families",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,best opponent
+spread,12,"best opponent, omit catboost",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,best opponent
+spread,12,"best opponent, omit extra_trees",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,best opponent
+spread,12,"best opponent, omit hist_gradient",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,best opponent
+spread,12,"best opponent, omit huber_ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,best opponent
+spread,12,"best opponent, omit ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,best opponent
+spread,12,"best opponent, omit tensorflow",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,best opponent
+spread,12,"best opponent, omit torch",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,best opponent
+spread,12,"best opponent, omit xgboost",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,best opponent
+spread,12,"pooled opponents, all families",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,pooled opponents
+spread,12,"pooled opponents, omit catboost",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,pooled opponents
+spread,12,"pooled opponents, omit extra_trees",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,pooled opponents
+spread,12,"pooled opponents, omit hist_gradient",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,pooled opponents
+spread,12,"pooled opponents, omit huber_ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,pooled opponents
+spread,12,"pooled opponents, omit ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,pooled opponents
+spread,12,"pooled opponents, omit tensorflow",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,pooled opponents
+spread,12,"pooled opponents, omit torch",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,pooled opponents
+spread,12,"pooled opponents, omit xgboost",2026-11-26T00:45:00+00:00,2026-11-24T04:25:30.028581Z,163,16,pooled opponents
+spread,13,all original,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,estimator only catboost,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,6beca621332faf2c3d08b073
+spread,13,omit estimator catboost,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,estimator only extra_trees,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,9b11e8549053749af91c9560
+spread,13,omit estimator extra_trees,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,estimator only hist_gradient,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,8af2170c0cc7cdd6fbc335a0
+spread,13,omit estimator hist_gradient,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,estimator only huber_ridge,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,omit estimator huber_ridge,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,9b11e8549053749af91c9560
+spread,13,estimator only ridge,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,cf3f0c5400d37189fbff7121
+spread,13,omit estimator ridge,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,estimator only tensorflow,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,20b924139627b8a936833bc4
+spread,13,omit estimator tensorflow,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,estimator only torch,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,85f6ea93243cab1a551ef945
+spread,13,omit estimator torch,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,estimator only xgboost,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,5818a99ea1648f400be74ef5
+spread,13,omit estimator xgboost,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,feature source only N205,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,5818a99ea1648f400be74ef5
+spread,13,omit feature source N205,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,feature source only football_control,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,omit feature source football_control,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,5818a99ea1648f400be74ef5
+spread,13,feature source only football_drives,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,41aee75a3b8b4940df805d0e
+spread,13,omit feature source football_drives,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,transform only calibrated,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,omit transform calibrated,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,5486ccc4d00eb954612c75ee
+spread,13,transform only raw,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,5486ccc4d00eb954612c75ee
+spread,13,omit transform raw,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,blend sport_only,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,77ced16e3372733b256d76ae
+spread,13,blend hybrid,2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,7fe913c41909bd6adc05640b
+spread,13,"best opponent, all families",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,best opponent
+spread,13,"best opponent, omit catboost",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,best opponent
+spread,13,"best opponent, omit extra_trees",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,best opponent
+spread,13,"best opponent, omit hist_gradient",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,best opponent
+spread,13,"best opponent, omit huber_ridge",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,best opponent
+spread,13,"best opponent, omit ridge",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,best opponent
+spread,13,"best opponent, omit tensorflow",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,best opponent
+spread,13,"best opponent, omit torch",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,best opponent
+spread,13,"best opponent, omit xgboost",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,best opponent
+spread,13,"pooled opponents, all families",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,pooled opponents
+spread,13,"pooled opponents, omit catboost",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,pooled opponents
+spread,13,"pooled opponents, omit extra_trees",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,pooled opponents
+spread,13,"pooled opponents, omit hist_gradient",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,pooled opponents
+spread,13,"pooled opponents, omit huber_ridge",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,pooled opponents
+spread,13,"pooled opponents, omit ridge",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,pooled opponents
+spread,13,"pooled opponents, omit tensorflow",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,pooled opponents
+spread,13,"pooled opponents, omit torch",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,pooled opponents
+spread,13,"pooled opponents, omit xgboost",2026-12-04T01:00:00+00:00,2026-12-01T04:21:25.92551Z,179,13,pooled opponents
+total,1,all original,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,estimator only extra_trees,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,omit estimator extra_trees,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,estimator only hist_gradient,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,omit estimator hist_gradient,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,estimator only huber_ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,omit estimator huber_ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,estimator only ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,omit estimator ridge,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,feature source only football_control,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,transform only calibrated,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,omit transform calibrated,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,transform only raw,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,omit transform raw,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,blend sport_only,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,blend hybrid,2026-09-10T00:05:00+00:00,,0,16,fixed_native_market
+total,1,"best opponent, all families",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+total,1,"best opponent, omit extra_trees",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+total,1,"best opponent, omit hist_gradient",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+total,1,"best opponent, omit huber_ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+total,1,"best opponent, omit ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+total,1,"pooled opponents, all families",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+total,1,"pooled opponents, omit extra_trees",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+total,1,"pooled opponents, omit hist_gradient",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+total,1,"pooled opponents, omit huber_ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+total,1,"pooled opponents, omit ridge",2026-09-10T00:05:00+00:00,,0,16,fixed control warmup
+total,2,all original,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,estimator only extra_trees,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,omit estimator extra_trees,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,estimator only hist_gradient,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,omit estimator hist_gradient,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,estimator only huber_ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,omit estimator huber_ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,estimator only ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,omit estimator ridge,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,feature source only football_control,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,transform only calibrated,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,omit transform calibrated,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,transform only raw,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,omit transform raw,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,blend sport_only,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,blend hybrid,2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed_native_market
+total,2,"best opponent, all families",2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed control warmup
+total,2,"best opponent, omit extra_trees",2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed control warmup
+total,2,"best opponent, omit hist_gradient",2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed control warmup
+total,2,"best opponent, omit huber_ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed control warmup
+total,2,"best opponent, omit ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed control warmup
+total,2,"pooled opponents, all families",2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed control warmup
+total,2,"pooled opponents, omit extra_trees",2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed control warmup
+total,2,"pooled opponents, omit hist_gradient",2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed control warmup
+total,2,"pooled opponents, omit huber_ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed control warmup
+total,2,"pooled opponents, omit ridge",2026-09-18T00:00:00+00:00,2026-09-15T03:31:48.488657Z,16,16,fixed control warmup
+total,3,all original,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,estimator only extra_trees,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,omit estimator extra_trees,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,estimator only hist_gradient,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,omit estimator hist_gradient,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,estimator only huber_ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,omit estimator huber_ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,estimator only ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,omit estimator ridge,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,feature source only football_control,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,transform only calibrated,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,omit transform calibrated,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,transform only raw,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,omit transform raw,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,blend sport_only,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,blend hybrid,2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed_native_market
+total,3,"best opponent, all families",2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed control warmup
+total,3,"best opponent, omit extra_trees",2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed control warmup
+total,3,"best opponent, omit hist_gradient",2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed control warmup
+total,3,"best opponent, omit huber_ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed control warmup
+total,3,"best opponent, omit ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed control warmup
+total,3,"pooled opponents, all families",2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed control warmup
+total,3,"pooled opponents, omit extra_trees",2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed control warmup
+total,3,"pooled opponents, omit hist_gradient",2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed control warmup
+total,3,"pooled opponents, omit huber_ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed control warmup
+total,3,"pooled opponents, omit ridge",2026-09-25T00:00:00+00:00,2026-09-22T03:25:28.253412Z,32,16,fixed control warmup
+total,4,all original,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,estimator only extra_trees,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,omit estimator extra_trees,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,estimator only hist_gradient,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,omit estimator hist_gradient,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,estimator only huber_ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,omit estimator huber_ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,estimator only ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,omit estimator ridge,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,feature source only football_control,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,transform only calibrated,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,omit transform calibrated,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,transform only raw,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,omit transform raw,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,blend sport_only,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,blend hybrid,2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed_native_market
+total,4,"best opponent, all families",2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed control warmup
+total,4,"best opponent, omit extra_trees",2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed control warmup
+total,4,"best opponent, omit hist_gradient",2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed control warmup
+total,4,"best opponent, omit huber_ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed control warmup
+total,4,"best opponent, omit ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed control warmup
+total,4,"pooled opponents, all families",2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed control warmup
+total,4,"pooled opponents, omit extra_trees",2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed control warmup
+total,4,"pooled opponents, omit hist_gradient",2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed control warmup
+total,4,"pooled opponents, omit huber_ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed control warmup
+total,4,"pooled opponents, omit ridge",2026-10-02T00:00:00+00:00,2026-09-29T03:17:26.475467Z,48,16,fixed control warmup
+total,5,all original,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,73d70d4f89d5b901f3c809aa
+total,5,estimator only extra_trees,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,37c576c9b39e0c34c984599a
+total,5,omit estimator extra_trees,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,73d70d4f89d5b901f3c809aa
+total,5,estimator only hist_gradient,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,73d70d4f89d5b901f3c809aa
+total,5,omit estimator hist_gradient,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,c7f6edc0cbb5296fa6f958c5
+total,5,estimator only huber_ridge,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,da405640a8d72f14adafcf6a
+total,5,omit estimator huber_ridge,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,73d70d4f89d5b901f3c809aa
+total,5,estimator only ridge,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,c7f6edc0cbb5296fa6f958c5
+total,5,omit estimator ridge,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,73d70d4f89d5b901f3c809aa
+total,5,feature source only football_control,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,73d70d4f89d5b901f3c809aa
+total,5,transform only calibrated,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,c7f6edc0cbb5296fa6f958c5
+total,5,omit transform calibrated,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,73d70d4f89d5b901f3c809aa
+total,5,transform only raw,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,73d70d4f89d5b901f3c809aa
+total,5,omit transform raw,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,c7f6edc0cbb5296fa6f958c5
+total,5,blend sport_only,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,c7f6edc0cbb5296fa6f958c5
+total,5,blend hybrid,2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,73d70d4f89d5b901f3c809aa
+total,5,"best opponent, all families",2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,best opponent
+total,5,"best opponent, omit extra_trees",2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,best opponent
+total,5,"best opponent, omit hist_gradient",2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,best opponent
+total,5,"best opponent, omit huber_ridge",2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,best opponent
+total,5,"best opponent, omit ridge",2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,best opponent
+total,5,"pooled opponents, all families",2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,pooled opponents
+total,5,"pooled opponents, omit extra_trees",2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,pooled opponents
+total,5,"pooled opponents, omit hist_gradient",2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,pooled opponents
+total,5,"pooled opponents, omit huber_ridge",2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,pooled opponents
+total,5,"pooled opponents, omit ridge",2026-10-09T00:00:00+00:00,2026-10-06T02:59:37.153096Z,64,15,pooled opponents
+total,6,all original,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,73d70d4f89d5b901f3c809aa
+total,6,estimator only extra_trees,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,37c576c9b39e0c34c984599a
+total,6,omit estimator extra_trees,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,73d70d4f89d5b901f3c809aa
+total,6,estimator only hist_gradient,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,73d70d4f89d5b901f3c809aa
+total,6,omit estimator hist_gradient,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,37c576c9b39e0c34c984599a
+total,6,estimator only huber_ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,da405640a8d72f14adafcf6a
+total,6,omit estimator huber_ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,73d70d4f89d5b901f3c809aa
+total,6,estimator only ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,86ee1556469da7aa7bcfaf86
+total,6,omit estimator ridge,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,73d70d4f89d5b901f3c809aa
+total,6,feature source only football_control,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,73d70d4f89d5b901f3c809aa
+total,6,transform only calibrated,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,37c576c9b39e0c34c984599a
+total,6,omit transform calibrated,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,73d70d4f89d5b901f3c809aa
+total,6,transform only raw,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,73d70d4f89d5b901f3c809aa
+total,6,omit transform raw,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,37c576c9b39e0c34c984599a
+total,6,blend sport_only,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,c7f6edc0cbb5296fa6f958c5
+total,6,blend hybrid,2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,73d70d4f89d5b901f3c809aa
+total,6,"best opponent, all families",2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,best opponent
+total,6,"best opponent, omit extra_trees",2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,best opponent
+total,6,"best opponent, omit hist_gradient",2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,best opponent
+total,6,"best opponent, omit huber_ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,best opponent
+total,6,"best opponent, omit ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,best opponent
+total,6,"pooled opponents, all families",2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,pooled opponents
+total,6,"pooled opponents, omit extra_trees",2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,pooled opponents
+total,6,"pooled opponents, omit hist_gradient",2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,pooled opponents
+total,6,"pooled opponents, omit huber_ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,pooled opponents
+total,6,"pooled opponents, omit ridge",2026-10-16T00:00:00+00:00,2026-10-13T03:23:29.624725Z,79,14,pooled opponents
+total,7,all original,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,73d70d4f89d5b901f3c809aa
+total,7,estimator only extra_trees,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,63dd268fd7f3bc1a7e7e0130
+total,7,omit estimator extra_trees,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,73d70d4f89d5b901f3c809aa
+total,7,estimator only hist_gradient,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,73d70d4f89d5b901f3c809aa
+total,7,omit estimator hist_gradient,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,63dd268fd7f3bc1a7e7e0130
+total,7,estimator only huber_ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,da405640a8d72f14adafcf6a
+total,7,omit estimator huber_ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,73d70d4f89d5b901f3c809aa
+total,7,estimator only ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,c7f6edc0cbb5296fa6f958c5
+total,7,omit estimator ridge,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,73d70d4f89d5b901f3c809aa
+total,7,feature source only football_control,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,73d70d4f89d5b901f3c809aa
+total,7,transform only calibrated,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,54785fe6e8997cdb4cd2351b
+total,7,omit transform calibrated,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,73d70d4f89d5b901f3c809aa
+total,7,transform only raw,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,73d70d4f89d5b901f3c809aa
+total,7,omit transform raw,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,54785fe6e8997cdb4cd2351b
+total,7,blend sport_only,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,c7f6edc0cbb5296fa6f958c5
+total,7,blend hybrid,2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,73d70d4f89d5b901f3c809aa
+total,7,"best opponent, all families",2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,best opponent
+total,7,"best opponent, omit extra_trees",2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,best opponent
+total,7,"best opponent, omit hist_gradient",2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,best opponent
+total,7,"best opponent, omit huber_ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,best opponent
+total,7,"best opponent, omit ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,best opponent
+total,7,"pooled opponents, all families",2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,pooled opponents
+total,7,"pooled opponents, omit extra_trees",2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,pooled opponents
+total,7,"pooled opponents, omit hist_gradient",2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,pooled opponents
+total,7,"pooled opponents, omit huber_ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,pooled opponents
+total,7,"pooled opponents, omit ridge",2026-10-23T00:00:00+00:00,2026-10-20T03:27:21.846395Z,93,14,pooled opponents
+total,8,all original,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,54785fe6e8997cdb4cd2351b
+total,8,estimator only extra_trees,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,63dd268fd7f3bc1a7e7e0130
+total,8,omit estimator extra_trees,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,54785fe6e8997cdb4cd2351b
+total,8,estimator only hist_gradient,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,54785fe6e8997cdb4cd2351b
+total,8,omit estimator hist_gradient,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,63dd268fd7f3bc1a7e7e0130
+total,8,estimator only huber_ridge,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,da405640a8d72f14adafcf6a
+total,8,omit estimator huber_ridge,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,54785fe6e8997cdb4cd2351b
+total,8,estimator only ridge,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,86ee1556469da7aa7bcfaf86
+total,8,omit estimator ridge,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,54785fe6e8997cdb4cd2351b
+total,8,feature source only football_control,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,54785fe6e8997cdb4cd2351b
+total,8,transform only calibrated,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,54785fe6e8997cdb4cd2351b
+total,8,omit transform calibrated,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,73d70d4f89d5b901f3c809aa
+total,8,transform only raw,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,73d70d4f89d5b901f3c809aa
+total,8,omit transform raw,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,54785fe6e8997cdb4cd2351b
+total,8,blend sport_only,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,9957bc7d2cf0014a8d32e22a
+total,8,blend hybrid,2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,54785fe6e8997cdb4cd2351b
+total,8,"best opponent, all families",2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,best opponent
+total,8,"best opponent, omit extra_trees",2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,best opponent
+total,8,"best opponent, omit hist_gradient",2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,best opponent
+total,8,"best opponent, omit huber_ridge",2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,best opponent
+total,8,"best opponent, omit ridge",2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,best opponent
+total,8,"pooled opponents, all families",2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,pooled opponents
+total,8,"pooled opponents, omit extra_trees",2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,pooled opponents
+total,8,"pooled opponents, omit hist_gradient",2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,pooled opponents
+total,8,"pooled opponents, omit huber_ridge",2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,pooled opponents
+total,8,"pooled opponents, omit ridge",2026-10-30T00:00:00+00:00,2026-10-27T02:36:45.008538Z,107,14,pooled opponents
+total,9,all original,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,73d70d4f89d5b901f3c809aa
+total,9,estimator only extra_trees,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,63dd268fd7f3bc1a7e7e0130
+total,9,omit estimator extra_trees,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,73d70d4f89d5b901f3c809aa
+total,9,estimator only hist_gradient,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,73d70d4f89d5b901f3c809aa
+total,9,omit estimator hist_gradient,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,63dd268fd7f3bc1a7e7e0130
+total,9,estimator only huber_ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,da405640a8d72f14adafcf6a
+total,9,omit estimator huber_ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,73d70d4f89d5b901f3c809aa
+total,9,estimator only ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,86ee1556469da7aa7bcfaf86
+total,9,omit estimator ridge,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,73d70d4f89d5b901f3c809aa
+total,9,feature source only football_control,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,73d70d4f89d5b901f3c809aa
+total,9,transform only calibrated,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,54785fe6e8997cdb4cd2351b
+total,9,omit transform calibrated,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,73d70d4f89d5b901f3c809aa
+total,9,transform only raw,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,73d70d4f89d5b901f3c809aa
+total,9,omit transform raw,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,54785fe6e8997cdb4cd2351b
+total,9,blend sport_only,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,9957bc7d2cf0014a8d32e22a
+total,9,blend hybrid,2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,73d70d4f89d5b901f3c809aa
+total,9,"best opponent, all families",2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,best opponent
+total,9,"best opponent, omit extra_trees",2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,best opponent
+total,9,"best opponent, omit hist_gradient",2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,best opponent
+total,9,"best opponent, omit huber_ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,best opponent
+total,9,"best opponent, omit ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,best opponent
+total,9,"pooled opponents, all families",2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,pooled opponents
+total,9,"pooled opponents, omit extra_trees",2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,pooled opponents
+total,9,"pooled opponents, omit hist_gradient",2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,pooled opponents
+total,9,"pooled opponents, omit huber_ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,pooled opponents
+total,9,"pooled opponents, omit ridge",2026-11-06T01:00:00+00:00,2026-11-03T04:17:32.395661Z,121,15,pooled opponents
+total,10,all original,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,499189a5a80474903cd43cd6
+total,10,estimator only extra_trees,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,63dd268fd7f3bc1a7e7e0130
+total,10,omit estimator extra_trees,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,499189a5a80474903cd43cd6
+total,10,estimator only hist_gradient,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,499189a5a80474903cd43cd6
+total,10,omit estimator hist_gradient,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,63dd268fd7f3bc1a7e7e0130
+total,10,estimator only huber_ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,da405640a8d72f14adafcf6a
+total,10,omit estimator huber_ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,499189a5a80474903cd43cd6
+total,10,estimator only ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,86ee1556469da7aa7bcfaf86
+total,10,omit estimator ridge,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,499189a5a80474903cd43cd6
+total,10,feature source only football_control,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,499189a5a80474903cd43cd6
+total,10,transform only calibrated,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,54785fe6e8997cdb4cd2351b
+total,10,omit transform calibrated,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,499189a5a80474903cd43cd6
+total,10,transform only raw,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,499189a5a80474903cd43cd6
+total,10,omit transform raw,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,54785fe6e8997cdb4cd2351b
+total,10,blend sport_only,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,9957bc7d2cf0014a8d32e22a
+total,10,blend hybrid,2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,499189a5a80474903cd43cd6
+total,10,"best opponent, all families",2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,best opponent
+total,10,"best opponent, omit extra_trees",2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,best opponent
+total,10,"best opponent, omit hist_gradient",2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,best opponent
+total,10,"best opponent, omit huber_ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,best opponent
+total,10,"best opponent, omit ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,best opponent
+total,10,"pooled opponents, all families",2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,pooled opponents
+total,10,"pooled opponents, omit extra_trees",2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,pooled opponents
+total,10,"pooled opponents, omit hist_gradient",2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,pooled opponents
+total,10,"pooled opponents, omit huber_ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,pooled opponents
+total,10,"pooled opponents, omit ridge",2026-11-13T01:00:00+00:00,2026-11-10T04:31:21.321202Z,136,14,pooled opponents
+total,11,all original,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,499189a5a80474903cd43cd6
+total,11,estimator only extra_trees,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,63dd268fd7f3bc1a7e7e0130
+total,11,omit estimator extra_trees,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,499189a5a80474903cd43cd6
+total,11,estimator only hist_gradient,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,499189a5a80474903cd43cd6
+total,11,omit estimator hist_gradient,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,63dd268fd7f3bc1a7e7e0130
+total,11,estimator only huber_ridge,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,431fc79246b72bf77f47c3d1
+total,11,omit estimator huber_ridge,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,499189a5a80474903cd43cd6
+total,11,estimator only ridge,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,86ee1556469da7aa7bcfaf86
+total,11,omit estimator ridge,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,499189a5a80474903cd43cd6
+total,11,feature source only football_control,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,499189a5a80474903cd43cd6
+total,11,transform only calibrated,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,54785fe6e8997cdb4cd2351b
+total,11,omit transform calibrated,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,499189a5a80474903cd43cd6
+total,11,transform only raw,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,499189a5a80474903cd43cd6
+total,11,omit transform raw,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,54785fe6e8997cdb4cd2351b
+total,11,blend sport_only,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,9957bc7d2cf0014a8d32e22a
+total,11,blend hybrid,2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,499189a5a80474903cd43cd6
+total,11,"best opponent, all families",2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,best opponent
+total,11,"best opponent, omit extra_trees",2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,best opponent
+total,11,"best opponent, omit hist_gradient",2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,best opponent
+total,11,"best opponent, omit huber_ridge",2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,best opponent
+total,11,"best opponent, omit ridge",2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,best opponent
+total,11,"pooled opponents, all families",2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,pooled opponents
+total,11,"pooled opponents, omit extra_trees",2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,pooled opponents
+total,11,"pooled opponents, omit hist_gradient",2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,pooled opponents
+total,11,"pooled opponents, omit huber_ridge",2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,pooled opponents
+total,11,"pooled opponents, omit ridge",2026-11-20T01:00:00+00:00,2026-11-17T03:55:29.621741Z,150,13,pooled opponents
+total,12,all original,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,499189a5a80474903cd43cd6
+total,12,estimator only extra_trees,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,63dd268fd7f3bc1a7e7e0130
+total,12,omit estimator extra_trees,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,499189a5a80474903cd43cd6
+total,12,estimator only hist_gradient,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,499189a5a80474903cd43cd6
+total,12,omit estimator hist_gradient,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,63dd268fd7f3bc1a7e7e0130
+total,12,estimator only huber_ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,3f1c844efd6d8cf608427bfa
+total,12,omit estimator huber_ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,499189a5a80474903cd43cd6
+total,12,estimator only ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,86ee1556469da7aa7bcfaf86
+total,12,omit estimator ridge,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,499189a5a80474903cd43cd6
+total,12,feature source only football_control,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,499189a5a80474903cd43cd6
+total,12,transform only calibrated,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,54785fe6e8997cdb4cd2351b
+total,12,omit transform calibrated,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,499189a5a80474903cd43cd6
+total,12,transform only raw,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,499189a5a80474903cd43cd6
+total,12,omit transform raw,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,54785fe6e8997cdb4cd2351b
+total,12,blend sport_only,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,9957bc7d2cf0014a8d32e22a
+total,12,blend hybrid,2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,499189a5a80474903cd43cd6
+total,12,"best opponent, all families",2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,best opponent
+total,12,"best opponent, omit extra_trees",2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,best opponent
+total,12,"best opponent, omit hist_gradient",2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,best opponent
+total,12,"best opponent, omit huber_ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,best opponent
+total,12,"best opponent, omit ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,best opponent
+total,12,"pooled opponents, all families",2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,pooled opponents
+total,12,"pooled opponents, omit extra_trees",2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,pooled opponents
+total,12,"pooled opponents, omit hist_gradient",2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,pooled opponents
+total,12,"pooled opponents, omit huber_ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,pooled opponents
+total,12,"pooled opponents, omit ridge",2026-11-26T00:45:00+00:00,2026-11-24T04:23:24.130514Z,163,16,pooled opponents
+total,13,all original,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,499189a5a80474903cd43cd6
+total,13,estimator only extra_trees,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,63dd268fd7f3bc1a7e7e0130
+total,13,omit estimator extra_trees,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,499189a5a80474903cd43cd6
+total,13,estimator only hist_gradient,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,499189a5a80474903cd43cd6
+total,13,omit estimator hist_gradient,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,63dd268fd7f3bc1a7e7e0130
+total,13,estimator only huber_ridge,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,3f1c844efd6d8cf608427bfa
+total,13,omit estimator huber_ridge,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,499189a5a80474903cd43cd6
+total,13,estimator only ridge,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,86ee1556469da7aa7bcfaf86
+total,13,omit estimator ridge,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,499189a5a80474903cd43cd6
+total,13,feature source only football_control,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,499189a5a80474903cd43cd6
+total,13,transform only calibrated,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,54785fe6e8997cdb4cd2351b
+total,13,omit transform calibrated,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,499189a5a80474903cd43cd6
+total,13,transform only raw,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,499189a5a80474903cd43cd6
+total,13,omit transform raw,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,54785fe6e8997cdb4cd2351b
+total,13,blend sport_only,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,9957bc7d2cf0014a8d32e22a
+total,13,blend hybrid,2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,499189a5a80474903cd43cd6
+total,13,"best opponent, all families",2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,best opponent
+total,13,"best opponent, omit extra_trees",2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,best opponent
+total,13,"best opponent, omit hist_gradient",2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,best opponent
+total,13,"best opponent, omit huber_ridge",2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,best opponent
+total,13,"best opponent, omit ridge",2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,best opponent
+total,13,"pooled opponents, all families",2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,pooled opponents
+total,13,"pooled opponents, omit extra_trees",2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,pooled opponents
+total,13,"pooled opponents, omit hist_gradient",2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,pooled opponents
+total,13,"pooled opponents, omit huber_ridge",2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,pooled opponents
+total,13,"pooled opponents, omit ridge",2026-12-04T01:00:00+00:00,2026-12-01T03:29:30.88304Z,179,13,pooled opponents
