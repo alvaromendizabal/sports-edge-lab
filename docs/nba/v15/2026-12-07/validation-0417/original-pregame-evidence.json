@@ -1,0 +1,13 @@
+{
+  "decisions_verified": 32,
+  "files": {
+    "fixture_census.jsonl.gz": "49745d581450eacb52c44750b08e48c77d3fd349b77623af5560a2b65d80e4ac",
+    "published_pregame_grades.jsonl.gz": "dc3534eafd707f5c491c5ac8233079cf040a50d84e9bedb6f6c382c695ec0524",
+    "published_pregame_versions.jsonl.gz": "2cc30eb3b962f77b0d6b83ca9643ea4ef0b87d69c3decb3e33ecbe8143eebb5d",
+    "settlement_ledger.jsonl.gz": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+    "target_manifest.jsonl.gz": "4cade5a749fda0da8fdd88229b0c26db322b0de455e4071f3b7cfe67f1111f74"
+  },
+  "official_census_utc": "2026-12-08T04:26:05.906104Z",
+  "source_run": "20261208T041753.911265Z-2a7b84",
+  "work": "Released stage outputs reproduced from the original declarations, both sets of official final scores, source contract terms, and Kalshi side on the same line."
+}

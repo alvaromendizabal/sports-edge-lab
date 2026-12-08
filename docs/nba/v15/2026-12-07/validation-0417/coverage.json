@@ -1,0 +1,80 @@
+{
+  "best": {
+    "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": 153,
+    "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": 195,
+    "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": 74,
+    "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": 202,
+    "winner": 233
+  },
+  "exact_native_counts": {
+    "exact_pairs": 16409,
+    "markets": {
+      "spread": {
+        "consequential": 178,
+        "fixtures": 340,
+        "members": 11830,
+        "missing": 4871,
+        "pairs": 6959,
+        "proven": 259,
+        "selected": 338
+      },
+      "total": {
+        "consequential": 12301,
+        "fixtures": 340,
+        "members": 53818,
+        "missing": 45044,
+        "pairs": 8774,
+        "proven": 126,
+        "selected": 338
+      },
+      "winner": {
+        "consequential": 0,
+        "fixtures": 340,
+        "members": 680,
+        "missing": 4,
+        "pairs": 676,
+        "proven": 0,
+        "selected": 340
+      }
+    },
+    "menu_entries": 66328,
+    "sealed_fixtures": 340
+  },
+  "games": 340,
+  "gaps": 49919,
+  "outcomes": 1700,
+  "pair_total": 19967,
+  "provider_coverage": {
+    "spread": {
+      "complete_returned_pairs": 104,
+      "fixtures": 340,
+      "selected": 340
+    },
+    "total": {
+      "complete_returned_pairs": 76,
+      "fixtures": 340,
+      "selected": 340
+    },
+    "winner": {
+      "complete_returned_pairs": 337,
+      "fixtures": 340,
+      "selected": 337
+    }
+  },
+  "provider_snapshot_age": [
+    263.0,
+    264.0
+  ],
+  "provider_stat": {
+    "spread": {
+      "selected": 340
+    },
+    "total": {
+      "selected": 340
+    },
+    "winner": {
+      "missing": 3,
+      "selected": 337
+    }
+  }
+}
