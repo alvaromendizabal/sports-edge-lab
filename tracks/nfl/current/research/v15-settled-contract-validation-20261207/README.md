@@ -53,3 +53,5 @@ python3 verify_validation.py
 ```
 
 [Download the verifier](verify_validation.py) · [Full three-market comparison](strict-family-leaders.md) · [Winner and spread signed-margin study](../v15-cross-market-margin-20261207/README.md) · [NBA joint score-error study](../v15-nba-score-residuals-20261207/README.md)
+
+The single-file comparison prints frozen-policy, same-contract Kalshi and retrospective leader counts. It reads the verified files in this directory or retrieves the pinned public Git objects when run on its own. The private owner download contains an offline copy with the census embedded. [Download the single-file comparison](accuracy.py)
