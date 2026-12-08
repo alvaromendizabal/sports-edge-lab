@@ -1,0 +1,33 @@
+{
+  "run": "20261208T160224Z-4456f9afa8",
+  "status": "VERIFIED_PARTIAL_RESUMABLE",
+  "run_scope": "production",
+  "archive_sha256": "4783ab911fb5daace54b6a5f6ccb47278e7b5fe2b452649031bc3926801e5bd9",
+  "manifest_sha256": "dbbf494975d19bf4bbce2d165cdf9e7015ad7c5471e3d733eb19229e9fe1d61d",
+  "verified_members": 6769,
+  "production_checkpoint_write_utc": "2026-12-08T16:10:49Z",
+  "replaced_checkpoint": "20261208T062122Z-629683e3b9",
+  "contracts_compared": 2289,
+  "changed_ledger_fields": {
+    "acquired_at_or_before_cutoff_snapshots": 354,
+    "official_score_sha256": 1
+  },
+  "final_games": 193,
+  "official_fixtures": 272,
+  "registered_scientific_jobs_complete": true,
+  "native_new_estimator_fits": 541,
+  "native_scientific_task_summary": {
+    "blocked": 0,
+    "deferred": 0,
+    "done": 29394,
+    "failed": 0,
+    "new": 27406,
+    "reused": 1988,
+    "tasks": 29394
+  },
+  "scientific_completion": false,
+  "saved_forecast_replay_sha256": "50bf7c74b3d563b95d757e46d9bcd615ee8ea1d835241028d3eed52d291ba647",
+  "line_transfer_replay_sha256": "a039190a55ecaa9ab8da6818c5e30e2a363484cbed0e234e15c0c84e1027d2a7",
+  "matched_historical_grades_changed": 0,
+  "asof_ledger_sha256": "53a150f7eb6d2510ca95297cb487094233641ce36a892ecbd48eb51d02af4b57"
+}
