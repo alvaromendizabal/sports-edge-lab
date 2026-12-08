@@ -45,6 +45,8 @@ No FBS-involved game is scheduled for 2026-12-07.
 
 [Production feature-removal comparisons](current/held-week-ablations.json) · 76 of 76 completed on held weeks. The last recorded comparison computed 0 and reused 76.
 
+[December 7 held-week classifier study](research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
+
 [Held-week tests, uncertainty and transfer results](research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](owner-runs/README.md) · [Season scorecards](current/README.md) · [Every fixture](current/season.csv) · [Forward issues](forward/week.csv) · [Proof and coverage gaps](current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
