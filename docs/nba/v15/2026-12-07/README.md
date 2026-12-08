@@ -1,12 +1,14 @@
 # NBA validation and picks · December 7, 2026
 
-[Launch the newest verified NBA owner in SageMaker](../launch.md) · [Qualification results](qualified-1f6d34aa7f61.md)
+[Launch the newest verified NBA owner in SageMaker](../launch.md) · [Qualification results](qualified-4e4087fc8147.md)
 
 **340 completed games · December 7–14 Pacific**
 
 [Latest winner, spread and total picks](upcoming.md) · [All 45 games and 135 market slots, with missing inputs](full-eight-day-slate.csv) · [Current production scorecard](owner-scorecard.md) · [Most recent verified return and season ledger](../owner-runs/README.md)
 
 [Every completed fixture and its quote coverage](validation-0417/completed-fixtures.csv) · [Matched historical choices and same-season leaders](validation-0417/matched-scorecard.csv) · [Historical methods and feature inputs](validation-0417/market-receivers.md)
+
+The replacement owner passed cold and warm 340-game runs and a seven-game interrupted restart, with 30 steps and 288 verified files per return. [New release and test receipts](qualified-4e4087fc8147.md) · [Matched exact validation](release-147/matched-scorecard.csv) · [Coverage of all 147 registered findings](transfer-147/register-001-147.csv)
 
 ## December 7 evening update
 
