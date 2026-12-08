@@ -1,0 +1,17 @@
+division,market,evidence,best_correct,matched,kalshi_correct,model_only,kalshi_only
+Men,winner,verified,583,818,586,8,11
+Men,winner,provider_observed,916,1246,920,0,4
+Men,spread,certified,112,198,100,33,21
+Men,spread,observed,693,1189,671,68,46
+Men,spread,provider_observed,621,1124,618,60,57
+Men,total,certified,103,189,99,8,4
+Men,total,observed,682,1206,680,23,21
+Men,total,provider_observed,715,1354,707,26,18
+Women,winner,verified,157,196,156,1,0
+Women,winner,provider_observed,154,179,153,2,1
+Women,spread,certified,60,102,55,12,7
+Women,spread,observed,242,374,248,25,31
+Women,spread,provider_observed,81,152,89,10,18
+Women,total,certified,39,71,40,9,10
+Women,total,observed,249,377,254,15,20
+Women,total,provider_observed,138,260,144,29,35
