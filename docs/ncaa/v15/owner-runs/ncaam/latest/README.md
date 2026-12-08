@@ -1,6 +1,6 @@
 # NCAA Division I men · 2026–27 validation
 
-Schedule and results through December 8, 2026 at 8:54 AM Pacific. The ledger contains **6,087 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
+Schedule and results through December 8, 2026 at 9:28 AM Pacific. The ledger contains **6,087 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
 
 ## Saved forecasts at the V15 line
 
@@ -21,9 +21,9 @@ All rows below use the same selected contract for that game. The nine registered
 | Market | Policy | Matched model correct/graded | Matched 95% Wilson interval | Kalshi on same contracts | Model-only / Kalshi-only | All model grades | All direct / fallback / missing |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Winner | Original score with market fallback | 579/818 (70.8%) | 67.6–73.8% | 586/818 | 6 / 13 | 609/855 (71.2%) | 156 / 699 / 693 |
-| Winner | Earlier-game score model | 550/818 (67.2%) | 63.9–70.4% | 586/818 | 64 / 100 | 983/1352 (72.7%) | 1352 / 0 / 196 |
+| Winner | Earlier-game score model | 550/818 (67.2%) | 63.9–70.4% | 586/818 | 64 / 100 | 1037/1433 (72.4%) | 1433 / 0 / 115 |
 | Winner | Shorter Kalshi payout | 586/818 (71.6%) | 68.5–74.6% | 586/818 | 0 / 0 | 586/818 (71.6%) | 818 / 0 / 730 |
-| Winner | Score and market hybrid | 550/818 (67.2%) | 63.9–70.4% | 586/818 | 64 / 100 | 983/1352 (72.7%) | 1352 / 0 / 196 |
+| Winner | Score and market hybrid | 550/818 (67.2%) | 63.9–70.4% | 586/818 | 64 / 100 | 1037/1433 (72.4%) | 1433 / 0 / 115 |
 | Spread · certified | Original score with market fallback | 100/198 (50.5%) | 43.6–57.4% | 100/198 | 18 / 18 | 100/198 (50.5%) | 90 / 108 / 0 |
 | Spread · certified | Earlier-game score model | 102/198 (51.5%) | 44.6–58.4% | 100/198 | 48 / 46 | 102/198 (51.5%) | 198 / 0 / 0 |
 | Spread · certified | Shorter Kalshi payout | 100/198 (50.5%) | 43.6–57.4% | 100/198 | 0 / 0 | 100/198 (50.5%) | 198 / 0 / 0 |
