@@ -1,0 +1,17 @@
+market,policy,population,graded,correct,kalshi_correct
+winner,Retrospective best team correction,All observed,192,139,130
+winner,Retrospective best team correction,verified native exact grade,191,138,129
+winner,Retrospective best team correction,Native market-wide certified,191,138,129
+winner,Retrospective best team correction,verified native earlier grade,1,1,1
+winner,Earlier-settled team selector,All observed,192,138,130
+winner,Earlier-settled team selector,verified native exact grade,191,137,129
+winner,Earlier-settled team selector,Native market-wide certified,191,137,129
+winner,Earlier-settled team selector,verified native earlier grade,1,1,1
+spread,Best archived Huber/Ridge with half-market fallback,All observed,193,116,100
+spread,Best archived Huber/Ridge with half-market fallback,verified native exact grade,192,115,99
+spread,Best archived Huber/Ridge with half-market fallback,Native market-wide certified,178,108,91
+spread,Best archived Huber/Ridge with half-market fallback,provider-observed matched grade,1,1,1
+total,"Earlier-week probability stack, penalty 16",All observed,193,112,101
+total,"Earlier-week probability stack, penalty 16",verified native exact grade,192,111,101
+total,"Earlier-week probability stack, penalty 16",Native market-wide certified,175,101,89
+total,"Earlier-week probability stack, penalty 16",provider-observed matched grade,1,1,0
