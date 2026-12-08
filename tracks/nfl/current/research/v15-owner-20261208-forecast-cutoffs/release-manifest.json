@@ -1,0 +1,34 @@
+{
+  "name": "NFL_V15_FULL_OWNER_caffe014a207.pyz",
+  "sha256": "caffe014a207f07ef17d515867876a14d54092ef9227e1d36ea7c5703b895e8d",
+  "bytes": 37730922,
+  "launcher": "launch-nfl-owner-caffe014a207.sh",
+  "launcher_sha256": "1e33eaa160b5ce86b884f06726a63330139679d4914d3a439ef528d73de0f62b",
+  "launcher_home": "/home/sagemaker-user/launch-nfl-owner-caffe014a207.sh",
+  "s3_key": "projects/nfl/v15/three-market/executables/caffe014a207f07ef17d515867876a14d54092ef9227e1d36ea7c5703b895e8d/NFL_V15_FULL_OWNER_caffe014a207.pyz",
+  "changed_sources": {
+    "__main__.py": "b07f48873599156974e47efdf50c437ca6478ac084f8b21702da4b7c564f115f",
+    "campaign.py": "b0ad96b0a5b53e3025f890f58c2fd374b140c2834fc37964658b05ca9b80e370",
+    "cutoff_issue_history.py": "7fec7a3f2ccea55b629f702c88b25fab013037174b37c05992bfc10be0c39678",
+    "cutoff_offline.py": "0a631575940cddc266a149be70f3456b71139a8132cc0d446883b9b44fa0c0a0",
+    "cutoff_runtime.py": "35b2f8b79a8551dd4989ed6e6256db6cc64c3f4cf934dd1cf48091b226227f76",
+    "lead_time_comparison.py": "d9666776fa59bf0bb5d8bcbe1957f227494497937812005e524368077399f3a9",
+    "owner_progress.py": "d4fe2274144507d976843e4f75108a6620487d42baae16462048f01604049d41",
+    "owner_projection.py": "9f223e78723039b28af43f8cd689e1f11e0eb2a88e8ab672ea31940cfa06644c",
+    "team_yes_quotes.py": "e856f13e54627d1f4cd1218057986d9c21f84134811f5e3eb8d443614abdf040",
+    "cutoff_book.py": "ee3ec87952b6aa6591c2a2cea62b7afdeb6220c16a259afd090419b73acc8925",
+    "cutoff_report.py": "feb9dfedc4093fbdd990a566213723c1c77d1ee38f1d08ad904823d7f66aad61",
+    "cutoff_sources.py": "55b0b61ed94ecdbebf20848233835a688052473fe2e70e58db12e72dee7647b7",
+    "nfl_odds_source.py": "e9231e2f6547fe3fdd18a4acef7749993b77e0b3d5d83baf9a63b2bd74b7d7f2",
+    "owner_cutoff_capture.py": "c46d05267a2e46a1ed8c9415ad9e6b69473db074d93244dcb67d478d42875aa2"
+  },
+  "source": {
+    "parent_sha256": "ad882e1551783133b4810b886cb1d9eceb6319ce2f7a377af9a9996b3f77c7b5",
+    "latest_owner_run": "20261208T215116Z-8f4372bd28",
+    "latest_manifest_sha256": "1a2e959c107fef53ab34f71c9d818157d8f327d51a036aa30d3e44793b5994a3",
+    "latest_ledger_sha256": "c60862f045de3f70f95180716876b2cb209a95bd5c3c1528d74be245e1322e48",
+    "latest_paid_sha256": "d3fd1f59129168aa4f66f4bb004fcbe5f62b8518ad19bd21a01cefe20cabec56"
+  },
+  "package_members": 322,
+  "cutoff_inputs_sha256": "34046624f3957716eab178cd2116e1475c311556ad9ac422008552f1d4b2ec27"
+}

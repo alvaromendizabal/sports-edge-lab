@@ -1,5 +1,15 @@
 # NFL owner master prompt · V15
 
+## December 8 release for five pregame cutoffs
+
+The qualified owner package is `caffe014a207`. It resumes the verified December 8 production return `20261208T215116Z-8f4372bd28`, reprices saved forecasts and refreshes due markets. The next main run is owner-launched. Both native qualification runs completed all seven stages and 52 substages.
+
+The release compares 2026 validation performance five days, one day, one hour and 15 minutes before kickoff. The latest eligible observation at or before T−15 and the verified exact-T−15 population have separate counts and same-contract controls. Upcoming picks preserve quote and issue times. Historical rows identify contemporaneously issued forecasts and retrospective model decisions. The all-week dashboard also covers upcoming games.
+
+[Release and guarded launch](../../../tracks/nfl/current/research/v15-owner-20261208-forecast-cutoffs/README.md) · [Cold and warm qualification](../../../tracks/nfl/current/research/v15-owner-20261208-forecast-cutoffs/qualification.json) · [Identical contracts across cutoffs](../../../tracks/nfl/current/research/v15-owner-20261208-forecast-cutoffs/cutoffs-matched-horizons.csv) · [Quote ages](../../../tracks/nfl/current/research/v15-owner-20261208-forecast-cutoffs/cutoffs-quote-distances.csv) · [All weeks and upcoming picks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+
+### Previous December 8 release
+
 [Qualified owner, guarded launch and run proof](../../../tracks/nfl/current/research/v15-owner-20261208-reviewed-primary/README.md) · [Current primary picks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Top five and all historical decisions](../../../tracks/nfl/current/research/v15-owner-20261208-ranking/validation/) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weeks.html)
 
 The December 8 release `ad882e155178` promotes the three season accuracy leaders to the market picks. All 45 calls have individual quote and issue clocks. The owner resumes the verified 1:00 p.m. interrupted checkpoint and its signed grading ancestry. Both full native qualifications passed 7/7 stages, 50/50 substages, 13/13 registered studies and 27,769/27,769 scientific tasks. The owner launches the next main run.
