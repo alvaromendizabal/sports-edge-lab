@@ -1,0 +1,19 @@
+{
+  "first_receipt_utc": "2026-12-08T21:34:43.770806+00:00",
+  "last_receipt_utc": "2026-12-08T21:34:44.130242+00:00",
+  "matched_events": 1558,
+  "official_finals_with_events": 340,
+  "official_games": 1231,
+  "official_games_with_events": 360,
+  "pages": 12,
+  "raw_events": 1759,
+  "receipt_state": "fresh observation",
+  "refresh_error": null,
+  "scope_counts": {
+    "before season opener": 201,
+    "official final": 1530,
+    "official scheduled": 28
+  },
+  "series": 5,
+  "source_sha256": "ab5421f0436f3d5ff16a9ad2d594fccb115d572df0fee6219af9c7ef5135f91c"
+}

@@ -1,0 +1,305 @@
+panel,game_id,away_team,home_team,cutoff_utc,reason
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,0022601214,Brooklyn Nets,Chicago Bulls,2026-12-08T00:45:00Z,no verified pair observed
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,0022601215,Golden State Warriors,New Orleans Pelicans,2026-12-08T00:45:00Z,no verified pair observed
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,0022601214,Brooklyn Nets,Chicago Bulls,2026-12-08T00:45:00Z,no verified pair observed
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,0022601215,Golden State Warriors,New Orleans Pelicans,2026-12-08T00:45:00Z,no verified pair observed
+positive size winner,0022600070,Dallas Mavericks,Phoenix Suns,2026-11-28T01:45:00Z,"missing; {""missing positive displayed size"":2}"
+positive size winner,0022600293,Phoenix Suns,New Orleans Pelicans,2026-11-24T00:45:00Z,"missing; {""missing positive displayed size"":2}"
+positive size winner,0022600306,Orlando Magic,Detroit Pistons,2026-11-29T22:45:00Z,"missing; {""missing positive displayed size"":2}"
+winner,0022601214,Brooklyn Nets,Chicago Bulls,2026-12-08T00:45:00Z,No verified two-sided native winner ask pair at exact cutoff; same-contract Kalshi control unavailable
+winner,0022601215,Golden State Warriors,New Orleans Pelicans,2026-12-08T00:45:00Z,No verified two-sided native winner ask pair at exact cutoff; same-contract Kalshi control unavailable
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600003,Oklahoma City Thunder,San Antonio Spurs,2026-10-21T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600004,Minnesota Timberwolves,Miami Heat,2026-10-21T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600007,Denver Nuggets,Oklahoma City Thunder,2026-10-23T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600009,Houston Rockets,San Antonio Spurs,2026-10-24T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600016,Chicago Bulls,Boston Celtics,2026-10-30T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600017,Detroit Pistons,Brooklyn Nets,2026-10-30T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600018,New York Knicks,Philadelphia 76ers,2026-10-30T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600019,Orlando Magic,Toronto Raptors,2026-10-30T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600022,Los Angeles Clippers,Minnesota Timberwolves,2026-10-30T23:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600025,Washington Wizards,Atlanta Hawks,2026-11-06T23:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600027,Philadelphia 76ers,Cleveland Cavaliers,2026-11-07T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600042,Oklahoma City Thunder,Los Angeles Clippers,2026-11-14T03:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600044,Orlando Magic,Brooklyn Nets,2026-11-21T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600045,Indiana Pacers,Cleveland Cavaliers,2026-11-21T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600048,New Orleans Pelicans,Oklahoma City Thunder,2026-11-21T00:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600049,Phoenix Suns,Utah Jazz,2026-11-21T02:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600057,Cleveland Cavaliers,New York Knicks,2026-11-26T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600061,Phoenix Suns,Houston Rockets,2026-11-26T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600065,Milwaukee Bucks,Detroit Pistons,2026-11-28T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600067,Brooklyn Nets,Toronto Raptors,2026-11-28T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600069,Memphis Grizzlies,Minnesota Timberwolves,2026-11-28T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600072,Denver Nuggets,Utah Jazz,2026-11-28T02:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600074,Golden State Warriors,Portland Trail Blazers,2026-11-28T02:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600087,Charlotte Hornets,Brooklyn Nets,2026-10-21T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600088,Chicago Bulls,Toronto Raptors,2026-10-21T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600093,Sacramento Kings,Los Angeles Clippers,2026-10-22T02:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600100,New Orleans Pelicans,Utah Jazz,2026-10-24T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600105,Brooklyn Nets,Cleveland Cavaliers,2026-10-24T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600106,Milwaukee Bucks,Philadelphia 76ers,2026-10-24T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600107,Houston Rockets,Atlanta Hawks,2026-10-25T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600117,Detroit Pistons,Philadelphia 76ers,2026-10-25T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600121,Chicago Bulls,Boston Celtics,2026-10-26T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600122,Dallas Mavericks,Miami Heat,2026-10-26T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600125,Atlanta Hawks,Houston Rockets,2026-10-27T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600136,Orlando Magic,Toronto Raptors,2026-10-28T23:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600143,Los Angeles Lakers,Los Angeles Clippers,2026-10-29T02:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600153,Oklahoma City Thunder,Houston Rockets,2026-11-01T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600156,Los Angeles Clippers,Golden State Warriors,2026-11-02T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600159,Detroit Pistons,Charlotte Hornets,2026-11-03T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600161,Brooklyn Nets,New York Knicks,2026-11-03T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600162,Washington Wizards,Orlando Magic,2026-11-03T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600163,Chicago Bulls,Philadelphia 76ers,2026-11-03T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600167,Boston Celtics,Houston Rockets,2026-11-03T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600168,Utah Jazz,San Antonio Spurs,2026-11-03T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600175,Milwaukee Bucks,Boston Celtics,2026-11-05T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600176,Charlotte Hornets,Brooklyn Nets,2026-11-05T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600177,Chicago Bulls,New York Knicks,2026-11-05T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600178,Indiana Pacers,Memphis Grizzlies,2026-11-05T00:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600181,Minnesota Timberwolves,Houston Rockets,2026-11-05T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600184,Dallas Mavericks,San Antonio Spurs,2026-11-05T02:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600190,Brooklyn Nets,Atlanta Hawks,2026-11-08T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600192,Washington Wizards,Oklahoma City Thunder,2026-11-08T00:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600193,Orlando Magic,Golden State Warriors,2026-11-08T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600196,Philadelphia 76ers,Chicago Bulls,2026-11-08T20:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600199,Brooklyn Nets,Dallas Mavericks,2026-11-09T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600206,Memphis Grizzlies,Toronto Raptors,2026-11-10T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600211,Milwaukee Bucks,New York Knicks,2026-11-11T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600225,Golden State Warriors,Houston Rockets,2026-11-12T02:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600232,Dallas Mavericks,Cleveland Cavaliers,2026-11-15T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600238,Charlotte Hornets,Los Angeles Clippers,2026-11-15T21:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600244,Oklahoma City Thunder,Sacramento Kings,2026-11-16T01:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600248,Philadelphia 76ers,Brooklyn Nets,2026-11-17T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600249,Houston Rockets,Miami Heat,2026-11-17T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600252,Phoenix Suns,Denver Nuggets,2026-11-17T01:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600262,Chicago Bulls,Brooklyn Nets,2026-11-19T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600273,Los Angeles Clippers,San Antonio Spurs,2026-11-20T00:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600278,New Orleans Pelicans,San Antonio Spurs,2026-11-22T00:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600286,Boston Celtics,Golden State Warriors,2026-11-23T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600290,Milwaukee Bucks,Toronto Raptors,2026-11-24T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600291,Brooklyn Nets,Minnesota Timberwolves,2026-11-24T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600301,Philadelphia 76ers,Houston Rockets,2026-11-29T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600310,Los Angeles Clippers,Golden State Warriors,2026-11-30T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600314,Oklahoma City Thunder,Brooklyn Nets,2026-12-01T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600315,Los Angeles Lakers,Houston Rockets,2026-12-01T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600316,Boston Celtics,Dallas Mavericks,2026-12-01T00:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600321,Atlanta Hawks,Miami Heat,2026-12-02T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600323,Toronto Raptors,Houston Rockets,2026-12-02T01:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022600339,Toronto Raptors,San Antonio Spurs,2026-12-03T00:45:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022601213,Charlotte Hornets,Toronto Raptors,2026-12-08T00:15:00Z,unresolved competitors
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022601214,Brooklyn Nets,Chicago Bulls,2026-12-08T00:45:00Z,unresolved menu
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,0022601215,Golden State Warriors,New Orleans Pelicans,2026-12-08T00:45:00Z,unresolved menu
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600003,Oklahoma City Thunder,San Antonio Spurs,2026-10-21T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600004,Minnesota Timberwolves,Miami Heat,2026-10-21T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600007,Denver Nuggets,Oklahoma City Thunder,2026-10-23T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600009,Houston Rockets,San Antonio Spurs,2026-10-24T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600017,Detroit Pistons,Brooklyn Nets,2026-10-30T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600019,Orlando Magic,Toronto Raptors,2026-10-30T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600027,Philadelphia 76ers,Cleveland Cavaliers,2026-11-07T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600034,New York Knicks,Indiana Pacers,2026-11-13T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600035,Milwaukee Bucks,Orlando Magic,2026-11-13T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600036,Cleveland Cavaliers,Miami Heat,2026-11-14T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600037,Atlanta Hawks,Chicago Bulls,2026-11-14T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600038,Memphis Grizzlies,New Orleans Pelicans,2026-11-14T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600039,Utah Jazz,Houston Rockets,2026-11-14T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600040,Golden State Warriors,San Antonio Spurs,2026-11-14T02:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600041,Portland Trail Blazers,Sacramento Kings,2026-11-14T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600042,Oklahoma City Thunder,Los Angeles Clippers,2026-11-14T03:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600043,Charlotte Hornets,Atlanta Hawks,2026-11-20T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600044,Orlando Magic,Brooklyn Nets,2026-11-21T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600045,Indiana Pacers,Cleveland Cavaliers,2026-11-21T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600046,Toronto Raptors,Detroit Pistons,2026-11-21T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600047,Washington Wizards,Chicago Bulls,2026-11-21T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600048,New Orleans Pelicans,Oklahoma City Thunder,2026-11-21T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600049,Phoenix Suns,Utah Jazz,2026-11-21T02:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600050,Houston Rockets,Denver Nuggets,2026-11-21T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600051,Sacramento Kings,Los Angeles Lakers,2026-11-21T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600052,Detroit Pistons,Orlando Magic,2026-11-24T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600053,Boston Celtics,Washington Wizards,2026-11-25T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600054,Dallas Mavericks,Denver Nuggets,2026-11-25T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600055,Miami Heat,Philadelphia 76ers,2026-11-25T21:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600056,Chicago Bulls,Charlotte Hornets,2026-11-25T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600057,Cleveland Cavaliers,New York Knicks,2026-11-26T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600058,Minnesota Timberwolves,Oklahoma City Thunder,2026-11-26T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600059,Los Angeles Clippers,Memphis Grizzlies,2026-11-26T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600060,Brooklyn Nets,Milwaukee Bucks,2026-11-26T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600061,Phoenix Suns,Houston Rockets,2026-11-26T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600062,Sacramento Kings,Golden State Warriors,2026-11-26T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600063,San Antonio Spurs,Portland Trail Blazers,2026-11-26T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600064,Miami Heat,New York Knicks,2026-11-27T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600065,Milwaukee Bucks,Detroit Pistons,2026-11-28T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600066,Philadelphia 76ers,Indiana Pacers,2026-11-28T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600067,Brooklyn Nets,Toronto Raptors,2026-11-28T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600068,Atlanta Hawks,Boston Celtics,2026-11-28T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600069,Memphis Grizzlies,Minnesota Timberwolves,2026-11-28T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600070,Dallas Mavericks,Phoenix Suns,2026-11-28T01:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600071,Los Angeles Lakers,San Antonio Spurs,2026-11-28T02:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600072,Denver Nuggets,Utah Jazz,2026-11-28T02:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600073,New Orleans Pelicans,Los Angeles Clippers,2026-11-28T02:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600074,Golden State Warriors,Portland Trail Blazers,2026-11-28T02:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600087,Charlotte Hornets,Brooklyn Nets,2026-10-21T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600088,Chicago Bulls,Toronto Raptors,2026-10-21T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600091,Dallas Mavericks,Houston Rockets,2026-10-22T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600093,Sacramento Kings,Los Angeles Clippers,2026-10-22T02:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600100,New Orleans Pelicans,Utah Jazz,2026-10-24T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600105,Brooklyn Nets,Cleveland Cavaliers,2026-10-24T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600106,Milwaukee Bucks,Philadelphia 76ers,2026-10-24T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600112,Los Angeles Lakers,Utah Jazz,2026-10-25T20:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600117,Detroit Pistons,Philadelphia 76ers,2026-10-25T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600121,Chicago Bulls,Boston Celtics,2026-10-26T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600122,Dallas Mavericks,Miami Heat,2026-10-26T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600125,Atlanta Hawks,Houston Rockets,2026-10-27T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600128,Brooklyn Nets,Boston Celtics,2026-10-27T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600132,Miami Heat,Atlanta Hawks,2026-10-28T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600136,Orlando Magic,Toronto Raptors,2026-10-28T23:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600142,Oklahoma City Thunder,Dallas Mavericks,2026-10-29T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600151,Cleveland Cavaliers,Milwaukee Bucks,2026-10-31T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600153,Oklahoma City Thunder,Houston Rockets,2026-11-01T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600156,Los Angeles Clippers,Golden State Warriors,2026-11-02T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600159,Detroit Pistons,Charlotte Hornets,2026-11-03T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600160,Atlanta Hawks,Indiana Pacers,2026-11-03T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600161,Brooklyn Nets,New York Knicks,2026-11-03T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600167,Boston Celtics,Houston Rockets,2026-11-03T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600168,Utah Jazz,San Antonio Spurs,2026-11-03T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600176,Charlotte Hornets,Brooklyn Nets,2026-11-05T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600177,Chicago Bulls,New York Knicks,2026-11-05T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600181,Minnesota Timberwolves,Houston Rockets,2026-11-05T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600183,Portland Trail Blazers,Phoenix Suns,2026-11-05T01:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600186,Miami Heat,Los Angeles Clippers,2026-11-05T03:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600190,Brooklyn Nets,Atlanta Hawks,2026-11-08T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600193,Orlando Magic,Golden State Warriors,2026-11-08T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600196,Philadelphia 76ers,Chicago Bulls,2026-11-08T20:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600199,Brooklyn Nets,Dallas Mavericks,2026-11-09T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600206,Memphis Grizzlies,Toronto Raptors,2026-11-10T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600211,Milwaukee Bucks,New York Knicks,2026-11-11T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600214,Miami Heat,Utah Jazz,2026-11-11T01:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600225,Golden State Warriors,Houston Rockets,2026-11-12T02:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600227,Toronto Raptors,Philadelphia 76ers,2026-11-12T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600228,Detroit Pistons,Washington Wizards,2026-11-12T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600229,Dallas Mavericks,Minnesota Timberwolves,2026-11-13T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600230,Charlotte Hornets,Phoenix Suns,2026-11-13T01:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600231,Denver Nuggets,New Orleans Pelicans,2026-11-14T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600232,Dallas Mavericks,Cleveland Cavaliers,2026-11-15T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600233,Detroit Pistons,Miami Heat,2026-11-15T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600234,Brooklyn Nets,Memphis Grizzlies,2026-11-15T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600235,Chicago Bulls,Minnesota Timberwolves,2026-11-15T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600236,Indiana Pacers,Philadelphia 76ers,2026-11-15T17:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600237,Los Angeles Lakers,Phoenix Suns,2026-11-15T20:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600238,Charlotte Hornets,Los Angeles Clippers,2026-11-15T21:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600239,San Antonio Spurs,Utah Jazz,2026-11-15T21:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600240,Dallas Mavericks,Boston Celtics,2026-11-15T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600241,New York Knicks,Toronto Raptors,2026-11-15T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600242,Houston Rockets,Washington Wizards,2026-11-15T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600243,Atlanta Hawks,Milwaukee Bucks,2026-11-16T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600244,Oklahoma City Thunder,Sacramento Kings,2026-11-16T01:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600245,Orlando Magic,Boston Celtics,2026-11-16T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600246,Chicago Bulls,Cleveland Cavaliers,2026-11-16T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600247,Memphis Grizzlies,Washington Wizards,2026-11-16T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600248,Philadelphia 76ers,Brooklyn Nets,2026-11-17T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600249,Houston Rockets,Miami Heat,2026-11-17T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600250,Portland Trail Blazers,Minnesota Timberwolves,2026-11-17T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600251,Golden State Warriors,New Orleans Pelicans,2026-11-17T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600252,Phoenix Suns,Denver Nuggets,2026-11-17T01:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600253,New York Knicks,Toronto Raptors,2026-11-18T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600254,Portland Trail Blazers,Minnesota Timberwolves,2026-11-18T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600255,Detroit Pistons,San Antonio Spurs,2026-11-18T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600256,Charlotte Hornets,Los Angeles Lakers,2026-11-18T03:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600257,Utah Jazz,Los Angeles Clippers,2026-11-18T03:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600258,Memphis Grizzlies,Cleveland Cavaliers,2026-11-18T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600259,Houston Rockets,Indiana Pacers,2026-11-18T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600260,Milwaukee Bucks,Miami Heat,2026-11-18T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600261,Philadelphia 76ers,Orlando Magic,2026-11-18T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600262,Chicago Bulls,Brooklyn Nets,2026-11-19T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600263,Washington Wizards,Toronto Raptors,2026-11-19T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600264,Detroit Pistons,New Orleans Pelicans,2026-11-19T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600265,Atlanta Hawks,Oklahoma City Thunder,2026-11-19T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600266,Boston Celtics,Denver Nuggets,2026-11-19T02:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600267,Golden State Warriors,Dallas Mavericks,2026-11-19T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600268,Utah Jazz,Los Angeles Lakers,2026-11-19T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600269,Phoenix Suns,Sacramento Kings,2026-11-19T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600270,Golden State Warriors,Memphis Grizzlies,2026-11-20T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600271,Portland Trail Blazers,Milwaukee Bucks,2026-11-20T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600272,New York Knicks,Minnesota Timberwolves,2026-11-20T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600273,Los Angeles Clippers,San Antonio Spurs,2026-11-20T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600274,Milwaukee Bucks,Philadelphia 76ers,2026-11-21T17:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600275,Portland Trail Blazers,New York Knicks,2026-11-22T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600276,Los Angeles Clippers,Dallas Mavericks,2026-11-22T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600277,Memphis Grizzlies,Minnesota Timberwolves,2026-11-22T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600278,New Orleans Pelicans,San Antonio Spurs,2026-11-22T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600279,Boston Celtics,Sacramento Kings,2026-11-22T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600280,Detroit Pistons,Atlanta Hawks,2026-11-22T20:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600281,Oklahoma City Thunder,Miami Heat,2026-11-22T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600282,Orlando Magic,Washington Wizards,2026-11-22T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600283,Denver Nuggets,Chicago Bulls,2026-11-22T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600284,Dallas Mavericks,Utah Jazz,2026-11-22T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600285,Indiana Pacers,New York Knicks,2026-11-23T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600286,Boston Celtics,Golden State Warriors,2026-11-23T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600287,Memphis Grizzlies,Charlotte Hornets,2026-11-23T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600288,Portland Trail Blazers,Philadelphia 76ers,2026-11-23T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600289,Oklahoma City Thunder,Indiana Pacers,2026-11-24T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600290,Milwaukee Bucks,Toronto Raptors,2026-11-24T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600291,Brooklyn Nets,Minnesota Timberwolves,2026-11-24T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600292,Cleveland Cavaliers,Chicago Bulls,2026-11-24T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600293,Phoenix Suns,New Orleans Pelicans,2026-11-24T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600294,Los Angeles Clippers,Houston Rockets,2026-11-24T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600295,Utah Jazz,Los Angeles Lakers,2026-11-24T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600296,San Antonio Spurs,Sacramento Kings,2026-11-24T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600297,Orlando Magic,Washington Wizards,2026-11-28T21:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600298,Brooklyn Nets,Charlotte Hornets,2026-11-28T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600299,Indiana Pacers,Chicago Bulls,2026-11-29T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600300,Oklahoma City Thunder,Milwaukee Bucks,2026-11-29T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600301,Philadelphia 76ers,Houston Rockets,2026-11-29T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600302,Los Angeles Lakers,Memphis Grizzlies,2026-11-29T20:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600303,Boston Celtics,San Antonio Spurs,2026-11-29T20:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600304,Phoenix Suns,Utah Jazz,2026-11-29T21:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600305,Miami Heat,Cleveland Cavaliers,2026-11-29T20:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600306,Orlando Magic,Detroit Pistons,2026-11-29T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600307,Atlanta Hawks,New York Knicks,2026-11-29T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600308,Denver Nuggets,Toronto Raptors,2026-11-29T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600309,New Orleans Pelicans,Portland Trail Blazers,2026-11-29T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600310,Los Angeles Clippers,Golden State Warriors,2026-11-30T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600311,Minnesota Timberwolves,Sacramento Kings,2026-11-30T01:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600312,Washington Wizards,Charlotte Hornets,2026-11-30T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600313,Denver Nuggets,Detroit Pistons,2026-11-30T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600314,Oklahoma City Thunder,Brooklyn Nets,2026-12-01T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600315,Los Angeles Lakers,Houston Rockets,2026-12-01T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600316,Boston Celtics,Dallas Mavericks,2026-12-01T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600317,San Antonio Spurs,Milwaukee Bucks,2026-12-01T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600318,New Orleans Pelicans,Sacramento Kings,2026-12-01T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600319,Indiana Pacers,Cleveland Cavaliers,2026-12-01T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600320,Memphis Grizzlies,Philadelphia 76ers,2026-12-01T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600321,Atlanta Hawks,Miami Heat,2026-12-02T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600322,New York Knicks,Chicago Bulls,2026-12-02T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600323,Toronto Raptors,Houston Rockets,2026-12-02T01:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600324,Los Angeles Clippers,Phoenix Suns,2026-12-02T01:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600325,Minnesota Timberwolves,Portland Trail Blazers,2026-12-02T03:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600326,Utah Jazz,Golden State Warriors,2026-12-02T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600327,Memphis Grizzlies,Detroit Pistons,2026-12-02T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600328,Denver Nuggets,Philadelphia 76ers,2026-12-02T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600329,Charlotte Hornets,Boston Celtics,2026-12-03T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600330,Orlando Magic,Dallas Mavericks,2026-12-03T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600331,New York Knicks,Milwaukee Bucks,2026-12-03T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600332,Los Angeles Lakers,New Orleans Pelicans,2026-12-03T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600333,Brooklyn Nets,Oklahoma City Thunder,2026-12-03T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600334,Sacramento Kings,Phoenix Suns,2026-12-03T01:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600335,Minnesota Timberwolves,Los Angeles Clippers,2026-12-03T03:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600336,Indiana Pacers,Atlanta Hawks,2026-12-03T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600337,Washington Wizards,Miami Heat,2026-12-04T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600338,Cleveland Cavaliers,Chicago Bulls,2026-12-04T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600339,Toronto Raptors,San Antonio Spurs,2026-12-03T00:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022600340,Utah Jazz,Portland Trail Blazers,2026-12-04T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601201,Boston Celtics,Detroit Pistons,2026-12-06T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601202,Philadelphia 76ers,Atlanta Hawks,2026-12-04T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601203,San Antonio Spurs,Dallas Mavericks,2026-12-05T02:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601204,Memphis Grizzlies,Portland Trail Blazers,2026-12-06T02:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601205,Phoenix Suns,Houston Rockets,2026-12-06T20:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601206,Milwaukee Bucks,Utah Jazz,2026-12-06T21:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601207,Orlando Magic,Cleveland Cavaliers,2026-12-06T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601208,Washington Wizards,New York Knicks,2026-12-06T22:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601209,Los Angeles Clippers,Minnesota Timberwolves,2026-12-06T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601210,Los Angeles Lakers,Oklahoma City Thunder,2026-12-06T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601211,Sacramento Kings,Denver Nuggets,2026-12-07T01:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601212,Miami Heat,Indiana Pacers,2026-12-07T23:45:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601213,Charlotte Hornets,Toronto Raptors,2026-12-08T00:15:00Z,unresolved competitors
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601214,Brooklyn Nets,Chicago Bulls,2026-12-08T00:45:00Z,unresolved menu
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,0022601215,Golden State Warriors,New Orleans Pelicans,2026-12-08T00:45:00Z,unresolved menu

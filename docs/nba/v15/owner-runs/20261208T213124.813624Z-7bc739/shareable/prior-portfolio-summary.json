@@ -1,0 +1,31 @@
+{
+  "base_score_model_refits": 0,
+  "canonical_promotion": false,
+  "current_provider_elections_pending": "Historical provider-only fixed-member forecast and same-contract matrices unavailable.",
+  "fixed_settings_across_held_panels": 310455,
+  "held_graded_decisions": 7286,
+  "held_policy_scorecards": 25,
+  "historical_fixed_setting_decisions": 247568454,
+  "independent_prospective_issues": 0,
+  "missing_native_panels": [],
+  "proven_best": null,
+  "public_file_digests": {
+    "prior-portfolio-coverage.csv": "3d554cc6b6147f8bb3a1d97399a6f0c2a00ca1f3834c7ee8fa7cec07c4e7173a",
+    "prior-portfolio-scorecards.csv": "1956e5805fe37871789e689244f2cf2ede9f6d5a3861ab5455ddf804177b5be2"
+  },
+  "registration": "NBA_V15_PRIOR_SEASON_NFL_PORTFOLIO_20261208_R1",
+  "scope": "native exact NBA",
+  "source_digests": {
+    "b101_all_scorecards.csv.gz": "48882ca7d32d7f6fab0a35698f2e9bc1d669cadcdfe95442350aafb11fb9c99e",
+    "b101_contract_order.csv.gz": "bada16ba84c734cba25386d03a62389028d21ffc57daf6620595ed33f0c4da29",
+    "historical_neighbor_inputs.jsonl.gz": "62428581788c0d0f3544a90f21e15ff4e9151f7d08a4a21715c43d9f7cccb2e6",
+    "late-nfl-decisions.zip": "0262802f09117155a3bdce09ce01090c23cf01f9ad4911408d2e90038aba5cea",
+    "market_receiver_calls.jsonl.gz": "2b12b7d0ff9e2f5bb0727c36c38f6ca7ca23d23610011278d4dbd953a57d52e6",
+    "settlement_ledger.jsonl.gz": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+    "target_manifest.jsonl.gz": "3dc5494b91ae0cbd166e5bd43f5e87f307f58c4557fb5451f5f3ce2cc907c453",
+    "targets.jsonl.gz": "95a3c55eb48a589918c7ac39c2c8afaeb52e28c76b91b915f8728878eb88bff7",
+    "v15_policy_game_rows.csv.gz": "0a9bf353c20a5c1ae369586e018e7b2dfb109ff4849a98761656e48ee0d07d41",
+    "validation_official_games.json": "018f3baf749289e8b2c2deb85aab95a51a76c6484cc4f12c0409bf2efd3b0078",
+    "weekly-archive-decisions.jsonl.gz": "706d65fd04670f9625acf43e6374a061282bc1357c0688cb60a12496c77dacf2"
+  }
+}
