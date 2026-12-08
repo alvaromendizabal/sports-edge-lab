@@ -3,6 +3,7 @@
     {
       "id": "T15N",
       "minutes": 15,
+      "three_market_matched": 337,
       "markets": {
         "winner": {
           "completed": 340,
@@ -102,7 +103,12 @@
           ],
           "eligible_candidates": 7940,
           "fifth_ties": 14,
-          "proven_best": null
+          "proven_best": null,
+          "common_three_market_score": {
+            "graded": 337,
+            "correct": 232,
+            "kalshi_correct": 225
+          }
         },
         "spread": {
           "completed": 340,
@@ -202,7 +208,12 @@
           ],
           "eligible_candidates": 3976,
           "fifth_ties": 5,
-          "proven_best": null
+          "proven_best": null,
+          "common_three_market_score": {
+            "graded": 337,
+            "correct": 194,
+            "kalshi_correct": 181
+          }
         },
         "total": {
           "completed": 340,
@@ -302,13 +313,19 @@
           ],
           "eligible_candidates": 3965,
           "fifth_ties": 398,
-          "proven_best": null
+          "proven_best": null,
+          "common_three_market_score": {
+            "graded": 337,
+            "correct": 201,
+            "kalshi_correct": 192
+          }
         }
       }
     },
     {
       "id": "T15E",
       "minutes": 15,
+      "three_market_matched": 338,
       "markets": {
         "winner": {
           "completed": 340,
@@ -408,7 +425,12 @@
           ],
           "eligible_candidates": 19707,
           "fifth_ties": 3,
-          "proven_best": null
+          "proven_best": null,
+          "common_three_market_score": {
+            "graded": 338,
+            "correct": 237,
+            "kalshi_correct": 225
+          }
         },
         "spread": {
           "completed": 340,
@@ -508,7 +530,12 @@
           ],
           "eligible_candidates": 9791,
           "fifth_ties": 2,
-          "proven_best": null
+          "proven_best": null,
+          "common_three_market_score": {
+            "graded": 338,
+            "correct": 195,
+            "kalshi_correct": 184
+          }
         },
         "total": {
           "completed": 340,
@@ -608,13 +635,19 @@
           ],
           "eligible_candidates": 9757,
           "fifth_ties": 6,
-          "proven_best": null
+          "proven_best": null,
+          "common_three_market_score": {
+            "graded": 338,
+            "correct": 202,
+            "kalshi_correct": 193
+          }
         }
       }
     },
     {
       "id": "T15P",
       "minutes": 15,
+      "three_market_matched": 114,
       "markets": {
         "winner": {
           "completed": 340,
@@ -714,7 +747,12 @@
           ],
           "eligible_candidates": 19641,
           "fifth_ties": 3,
-          "proven_best": null
+          "proven_best": null,
+          "common_three_market_score": {
+            "graded": 114,
+            "correct": 82,
+            "kalshi_correct": 81
+          }
         },
         "spread": {
           "completed": 340,
@@ -814,7 +852,12 @@
           ],
           "eligible_candidates": 9791,
           "fifth_ties": 3,
-          "proven_best": null
+          "proven_best": null,
+          "common_three_market_score": {
+            "graded": 114,
+            "correct": 60,
+            "kalshi_correct": 61
+          }
         },
         "total": {
           "completed": 340,
@@ -914,7 +957,12 @@
           ],
           "eligible_candidates": 5940,
           "fifth_ties": 10,
-          "proven_best": null
+          "proven_best": null,
+          "common_three_market_score": {
+            "graded": 114,
+            "correct": 65,
+            "kalshi_correct": 64
+          }
         }
       }
     }

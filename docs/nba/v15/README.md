@@ -6,6 +6,12 @@ The reviewed policies for winners, spreads and totals achieved 237/340, 196/340 
 
 [December 8 season scorecard](2026-12-08/season-results.md) · [This week and next week's picks](2026-12-08/upcoming.md) · [Qualified owner command](launch.md)
 
+## December 8 forecast deadlines
+
+Compare the top five for each market at five days, one day, one hour, exactly 15 minutes and the closest earlier snapshot. Each game links its forecast clock, quote and missing inputs. The December 8–15 board has 43 games. At 2:27:47 p.m. Pacific the review issued six picks from 111 opposing pairs, including Atlanta +5.5 and Boston–Atlanta Under 218.5.
+
+[Forecast deadlines and cross-sport validation](research/2026-12-08-forecast-cutoffs/README.md) · [All eight days](2026-12-08/upcoming.md) · [Stage and substage progress](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#progress)
+
 ## Earlier December 8 edition · before transfer 208
 
 **[Browse every NBA game and its three graded picks](2026-12-08/games/README.md)** · [Latest picks and missing prices](2026-12-08/upcoming.md) · [All season-listed Kalshi events](2026-12-08/season-event-census/README.md)

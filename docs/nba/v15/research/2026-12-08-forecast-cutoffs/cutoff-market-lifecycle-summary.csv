@@ -1,0 +1,26 @@
+horizon,market,status,fixtures
+T1D,spread,All archived contracts opened after cutoff,153
+T1D,spread,As-of schedule unverified,4
+T1D,spread,Graded provider pair on live native contract,179
+T1D,spread,Venue contract open; matching positive-size provider pair unverified,4
+T1D,total,All archived contracts opened after cutoff,153
+T1D,total,As-of schedule unverified,4
+T1D,total,Graded provider pair on live native contract,180
+T1D,total,Venue contract open; matching positive-size provider pair unverified,3
+T1D,winner,As-of schedule unverified,4
+T1D,winner,Graded provider pair on live native contract,183
+T1D,winner,Venue contract open; matching positive-size provider pair unverified,153
+T1H,spread,Graded provider pair on live native contract,340
+T1H,total,Graded provider pair on live native contract,340
+T1H,winner,Graded provider pair on live native contract,339
+T1H,winner,Venue contract open; matching positive-size provider pair unverified,1
+T5D,spread,All archived contracts opened after cutoff,315
+T5D,spread,As-of schedule unverified,10
+T5D,spread,Graded provider pair on live native contract,15
+T5D,total,All archived contracts opened after cutoff,315
+T5D,total,As-of schedule unverified,10
+T5D,total,Graded provider pair on live native contract,15
+T5D,winner,All archived contracts opened after cutoff,236
+T5D,winner,As-of schedule unverified,10
+T5D,winner,Graded provider pair on live native contract,20
+T5D,winner,Venue contract open; matching positive-size provider pair unverified,74

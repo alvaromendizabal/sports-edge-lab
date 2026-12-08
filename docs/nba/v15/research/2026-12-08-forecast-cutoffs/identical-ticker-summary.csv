@@ -1,0 +1,10 @@
+horizon,market,fixtures,graded,earlier_correct,exact_correct,same_as_independent_line,missing
+T5D,winner,340,20,12,14,20,320
+T5D,spread,340,15,7,9,6,325
+T5D,total,340,15,6,10,3,325
+T1D,winner,340,183,119,114,183,157
+T1D,spread,340,173,83,92,64,167
+T1D,total,340,159,80,91,53,181
+T1H,winner,340,337,226,225,337,3
+T1H,spread,340,336,177,183,259,4
+T1H,total,340,332,174,188,245,8
