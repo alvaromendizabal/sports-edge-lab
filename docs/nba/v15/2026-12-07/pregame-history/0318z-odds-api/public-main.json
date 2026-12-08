@@ -1,0 +1,16 @@
+{
+  "board_sealed_utc": "2026-12-08T03:18:18.047696+00:00",
+  "github_merge_commit": "4f9c69b9b39885ce0ee0189108209eb9e3f98208",
+  "github_pull_request": 664,
+  "immutable_selection_sha256": "59650b21adae4db7f4f3c4e13bf0aa65bcfca6dee43dc8102d46a02cec62965a",
+  "owner_recovery_readback_sha256": "b378d928a4d4b131d8c9abbf7c1a340a42c9bc08b145e7af82638582bfa4d07b",
+  "public_full_135_slot_table_sha256": "90550998abc07ff858a48ac77c75edbbbda567ae6c9609298b12828d95cb2e64",
+  "public_main_at_utc": "2026-12-08T03:20:24Z",
+  "published_selected_markets_sha256": "b7bc9dfab1294a3ccb6a9a2a6b243c1b3b6214be70f9ab2c798f6f43db61e638",
+  "quote_utc_max": "2026-12-08T03:18:04Z",
+  "quote_utc_min": "2026-12-08T03:18:04Z",
+  "restored_originals": 6,
+  "selected_picks": 6,
+  "side_issue_utc_max": "2026-12-08T03:18:17.761498+00:00",
+  "side_issue_utc_min": "2026-12-08T03:18:17.736060+00:00"
+}
