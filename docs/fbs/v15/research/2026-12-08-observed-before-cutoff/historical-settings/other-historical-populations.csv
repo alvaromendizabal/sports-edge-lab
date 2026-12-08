@@ -1,0 +1,45 @@
+source,market,full,original_subset_only,unchanged_recounted,highest_fixed_vote_ceiling,full_may_equal_or_exceed,full_may_exceed
+V174 earlier-season phase election,spread,3,0,2697,464,0,0
+V174 earlier-season phase election,total,3,0,2682,451,0,0
+V174 earlier-season phase election,winner,3,0,2595,694,0,0
+V174 weekday receiving,spread,1,0,899,457,0,0
+V174 weekday receiving,total,1,0,894,474,0,0
+V174 weekday receiving,winner,28,0,24220,694,0,0
+V175 conditional earlier-week baseline,spread,3,0,2697,463,0,0
+V175 conditional earlier-week baseline,total,3,0,2682,470,0,0
+V175 conditional earlier-week baseline,winner,3,0,2595,692,0,0
+V175 previous-settled archive choices,spread,3,0,2697,490,1,1
+V175 previous-settled archive choices,total,3,0,2682,483,1,1
+V175 previous-settled archive choices,winner,3,0,2595,697,1,1
+V175 small-committee received on alternate panels,spread,5,0,4495,463,0,0
+V175 small-committee received on alternate panels,total,5,0,4470,440,0,0
+V175 small-committee received on alternate panels,winner,5,0,4325,695,1,0
+V176 native agreement,spread,18,0,16182,480,0,0
+V176 native agreement,total,18,0,16092,451,0,0
+V176 preceding-season portfolios,spread,14,0,12586,490,1,1
+V176 preceding-season portfolios,total,14,0,12516,483,1,1
+V176 preceding-season portfolios,winner,14,0,12110,697,1,1
+v170-receiving-receiving,spread,10,0,8990,471,0,0
+v170-receiving-receiving,total,10,0,8940,470,0,0
+v170-receiving-receiving,winner,10,0,8650,694,0,0
+v171-late,spread,13,0,11687,461,0,0
+v171-late,total,13,0,11622,467,0,0
+v171-late,winner,13,0,11245,694,0,0
+v171-ncaa,spread,9,0,8091,468,0,0
+v171-ncaa,total,9,0,8046,455,0,0
+v171-ncaa,winner,9,0,7785,667,0,0
+v171-receiving,spread,28,0,25172,471,0,0
+v171-receiving,total,28,0,25032,455,0,0
+v171-receiving,winner,28,0,24220,694,0,0
+v171-retained-postseason,spread,13,0,11687,469,0,0
+v171-retained-postseason,total,13,0,11622,456,0,0
+v171-retained-postseason,winner,13,0,11245,694,0,0
+v171-weather,spread,6,0,5394,451,0,0
+v171-weather,total,6,0,5364,448,0,0
+v171-weather,winner,6,0,5190,665,0,0
+v172-frozen,spread,227,0,204073,487,0,0
+v172-frozen,total,227,0,202938,471,0,0
+v172-frozen,winner,227,0,196355,695,9,0
+v173-ncaa,spread,9,0,8091,480,0,0
+v173-ncaa,total,9,0,8046,440,0,0
+v173-ncaa,winner,9,0,7785,693,0,0

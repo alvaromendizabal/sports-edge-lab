@@ -1,0 +1,19 @@
+{
+  "original_prior_paired_games": 322,
+  "original_unchanged_vote_matches": {
+    "spread team": 24273,
+    "spread points": 32364,
+    "spread selectors": 7192,
+    "total team": 24138,
+    "total points": 32184,
+    "total selectors": 7152,
+    "winner team": 23355,
+    "winner selectors": 5190
+  },
+  "settings": 175,
+  "top": {
+    "winner": 692,
+    "spread": 483,
+    "total": 468
+  }
+}

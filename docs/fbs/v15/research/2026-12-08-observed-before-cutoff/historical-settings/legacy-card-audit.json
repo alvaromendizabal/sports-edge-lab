@@ -1,0 +1,28 @@
+{
+  "all_keys_exactly_matched": true,
+  "catalog_cards": 39232,
+  "market_results": {
+    "spread": {
+      "best_correct": 461,
+      "graded": 901,
+      "registered_cards": 3384
+    },
+    "total": {
+      "best_correct": 442,
+      "graded": 901,
+      "registered_cards": 3384
+    }
+  },
+  "original_unique_qualified_decisions": 6768,
+  "qualified_archive_repriced": 6768,
+  "raw_archive_sha256": "a5ec602d34e2f9dda8c8ac2ba0c24ae2cb096e82bdc894376c9f85649c4bf590",
+  "restriction": "Original fitted parameters and complete projection file hashes were absent on these source cards. Each signed eligible archived vote was graded on equivalent terms, with the registered common fallback on unmatched targets.",
+  "timing": {
+    "2025 / checkpoint-time-qualified": 3632,
+    "2025 / retrospective source timing unrestricted": 3632,
+    "2026 / checkpoint-time-qualified": 6768,
+    "2026 / retrospective source timing unrestricted": 6768
+  },
+  "unrepresented_original_ids": 0,
+  "without_fit_or_projection_digest": 20800
+}
