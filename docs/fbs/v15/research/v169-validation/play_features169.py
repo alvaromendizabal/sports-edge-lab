@@ -143,11 +143,15 @@ def fit(train,gs):
         if np.max(np.abs(dx))<1e-8:break
     else:raise ArithmeticError('Unconverged regularized calibration')
     return mu,sd,w
-def decision(r,gs,model):
+def calibrated(r,gs,model):
     dat=design(r,gs)
-    if model is None or dat is None:return r['fixed'],False
+    if model is None or dat is None:return None
     x,o=dat;mu,sd,w=model
-    return ('YES' if o+w[0]+((x-mu)/sd)@w[1:]>=0 else 'NO'),True
+    logit=float(o+w[0]+((x-mu)/sd)@w[1:])
+    return 1/(1+math.exp(-min(40,max(-40,logit))))
+def decision(r,gs,model):
+    p=calibrated(r,gs,model)
+    return (yn(p),True) if p is not None else (r['fixed'],False)
 def interval(k,n):
     if not n:return [None,None]
     z=1.959964;mid=(k+z*z/2)/(n+z*z);d=z*math.sqrt(k*(n-k)/n+z*z/4)/(n+z*z)
@@ -191,7 +195,7 @@ def sequential(rows,head,mode,strength):
     return [out[r['game_id']] for r in rows]
 def evaluate(members, forecast_zip, context_bytes, on_progress=None):
     ctx=json.loads(context_bytes);pre,allheld=prepare(members);covariates(ctx,pre+allheld)
-    cards=[];ledger=[];models={};chosen={};cv=[];ablation=[];featurefolds=[];datasets=[]
+    cards=[];ledger=[];models={};chosen={};cv=[];ablation=[];briers=[];featurefolds=[];datasets=[]
     degree=sorted({(r['population'],r['kind']) for r in allheld})
     for label,kind in degree:
         rows=sorted((r for r in allheld if r['population']==label and r['kind']==kind),key=lambda r:(r['cut'],r['game_id']))
@@ -226,7 +230,12 @@ def evaluate(members, forecast_zip, context_bytes, on_progress=None):
         reference_preds={}
         for policy in [*recipes,'2025-selected context']:
             use=chosen[kind] if policy=='2025-selected context' else policy
-            pr=[decision(r,recipes[use],models[kind,use]) for r in rows];reference_preds[policy]=pr
+            probs=[calibrated(r,recipes[use],models[kind,use]) for r in rows]
+            pr=[(yn(p),True) if p is not None else (r['fixed'],False) for r,p in zip(rows,probs)]
+            reference_preds[policy]=pr
+            direct=[(r,p) for r,p in zip(rows,probs) if p is not None]
+            n=len(direct)
+            briers.append(dict(population=label,market=kind,policy=policy,direct_probabilities=n,model_brier=round(sum((p-float(r['result']=='YES'))**2 for r,p in direct)/n,8) if n else None,fixed_brier_same_rows=round(sum((r['prob']-float(r['result']=='YES'))**2 for r,p in direct)/n,8) if n else None))
             add_card(rows,pr,label,kind,policy,'football context',cards,ledger);progress(label+' / '+kind+' / '+policy)
         full=reference_preds['all available']
         for other,pr in reference_preds.items():
@@ -244,4 +253,4 @@ def evaluate(members, forecast_zip, context_bytes, on_progress=None):
     csvbuf=io.StringIO(newline='');w=csv.writer(csvbuf,lineterminator='\n');w.writerow(fields);w.writerows(ledger)
     choices={f'{a} / {b}':max((r for r in cards if r['population']==a and r['market']==b and r['study']!='input reference'),key=lambda r:(r['correct'],r['direct'],r['policy'])) for a,b,_ in datasets}
     stats={'selected_on_2025':chosen,'best_observed_in_new_tests':choices,'active_groups':sorted(available),'base_refits':0,'scorecards':len(cards),'held_decisions':len(ledger),'folds':featurefolds,'eligible_sources':[{k:v for k,v in e.items() if k not in ['teams','_teams','offense','defense','_offense','_defense']} for c in ('roster','plays') for e in ctx.get(c,{}).get('editions',{}).values()],'source_errors':ctx.get('plays',{}).get('errors',{}),'population_coverage':[{ 'population':label,'market':k,'graded':len(rr),'authenticated_prior_learning_clocks':sum(r['settled'] is not None for r in rr),'fixed_probabilities':sum(r['prob'] is not None for r in rr),'group_available':{g:sum(g in r['x'] for r in rr) for g in GROUPS}} for label,k,rr in datasets]}
-    return {'football-context-summary.json':blob(stats),'football-context-scorecards.csv':csvbytes(cards),'football-context-ablations.csv':csvbytes(ablation),'football-prior-selection.json':blob(cv),'football-context-decisions.csv.gz':gzip.compress(csvbuf.getvalue().encode(),mtime=0,compresslevel=6)}
+    return {'football-context-summary.json':blob(stats),'football-context-scorecards.csv':csvbytes(cards),'football-context-ablations.csv':csvbytes(ablation),'football-context-brier.csv':csvbytes(briers),'football-prior-selection.json':blob(cv),'football-context-decisions.csv.gz':gzip.compress(csvbuf.getvalue().encode(),mtime=0,compresslevel=6)}
