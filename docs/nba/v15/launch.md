@@ -1,6 +1,29 @@
 # Launch the verified NBA V15 owner
 
-## December 8 release
+## Current release · December 8, 2026
+
+Run this in the NBA SageMaker terminal from any directory. The command verifies the installed R5 executable’s complete SHA-256 before starting the main owner run.
+
+```bash
+expected=6edf1cd85ecacba25eb26dedd3d9b496d064e8bde16b2f3bf8630663bc0dcbfb &&
+owner="$HOME/sports-edge-lab-work/nba/tools/v15/$expected/nba_v15_owner_r1.pyz" &&
+printf '%s  %s\n' "$expected" "$owner" | sha256sum --check --strict - &&
+/opt/conda/bin/python -I -u "$owner" --cores auto --max-workers 42 --max-compute-cost-usd 200
+```
+
+The owner uses automatic CPU selection, up to 42 workers and a $200 compute ceiling. Stage and substage counters show completed, total and remaining work. The owner saves its return and exits after publishing the available results. [R5 recovery and qualification](2026-12-08/release-6edf1cd85eca.md) · [Latest picks and timestamps](owner-runs/current-board.md) · [Validation on matching contracts](2026-12-08/owner-scorecard.md)
+
+### Recover the installed executable
+
+If installation is needed, the portable Bash command in the private handoff installs and verifies the same owner from any directory. With the supplied launcher file, set `launcher` to its local path and run the following. The launcher verifies the downloaded owner before starting it.
+
+```bash
+launcher=NBA-V15-Launcher-6edf1cd85eca.pyz &&
+printf '%s  %s\n' 15723ff098b2e7f5081143e85f9ef2ec8640b65728395dba9d325060c39f1a57 "$launcher" | sha256sum --check --strict - &&
+/opt/conda/bin/python -I -u "$launcher"
+```
+
+## Earlier December 8 release · 896812f8f122
 
 Use the December 8 owner package from the private handoff. In the SageMaker terminal, run the following from the directory containing `NBA-V15-Owner-896812f8f122.pyz`. The SHA-256 check must pass before Python starts the owner.
 
