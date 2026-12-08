@@ -1,0 +1,11 @@
+{
+  "id": "FBS_V170_CONDITIONAL_TICK_CONTROL_R1",
+  "source_return": "8e9e0ed301d1c4bbfce6bf40a8a796ade07754a125359b8041548ff8dfd52ee6",
+  "pricing": "Rank all two-sided pairs by highest smaller native payout, next-highest other payout, then ascending canonical ticker; cutoff is verified scheduled start minus 900 seconds. Existing native price evidence only.",
+  "hypothesis": "Requiring each candidate cent-price pair to outrank the selected exact incumbent can rule out directions for the shorter-payout Kalshi control even when a competitor can win the ranking. Compute joint feasible model-minus-control outcomes within each ticker before taking the union for each fixture.",
+  "scope": "All 901 completed 2026 games, separate spreads and totals. Replay three frozen validated score laws and Kalshi on the same contracts. Retain fully conservative bounds on any missed book, unknown settlement, or unknown executable pair. No result is used to choose which prices qualify.",
+  "market_control": "YES exactly when the YES buy ask is higher. Equal asks select NO.",
+  "valid_tick_pairs": "For authenticated cent-grid rivals whose bounded lifecycles span cutoff, use retained side intervals, either actual exact-side price, uncrossed native book requiring ask sum at least 1.01, ranking bound and incumbent order. Other rivals retain their earlier feasible sides.",
+  "outputs": "Per fixture, model, possible correct/wrong and model-minus-Kalshi difference. Conservative full-season identified intervals, direct certified counts, and count of additional logically determined controls. No unresolved strike becomes a certified quote.",
+  "issue_class": "Post-settlement audit of market evidence and saved decisions, retrospective; zero base fits or prospective grades."
+}
