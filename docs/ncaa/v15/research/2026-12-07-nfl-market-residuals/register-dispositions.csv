@@ -1,0 +1,13 @@
+division,register_index,donor,disposition,report
+ncaam,143,NFL team-market residuals,"27 presets, primary and prior-settled selector",README.md
+ncaam,144,NFL forecast disagreement and market confidence,Every signed NCAA archive setting × three fallbacks × nine max-confidence gates; held-week chooser,README.md
+ncaam,145,NFL prior team scoring errors,"36 presets, primary and prior-settled selector on all six spread/total panels",README.md
+ncaam,146,NFL adaptation of FBS V172,Existing NCAA FBS V172 preseason selector with prior native anchors and explicit 25-game fit minimum,../fbs172-frozen-prior-dec07/README.md
+ncaam,147,NFL adaptation of NBA paired playoffs,NCAA source already independently received earlier two- and four-tournament-score arms; original receiving report includes own-game pairing and controls,../2026-12-07-night/README.md
+ncaam,148,FBS V173 prior and pooled weekly selectors,Three NFL families and baseline reconsidered using original NCAA prior native semifinal plus held-week cross-family selection,README.md
+ncaaw,143,NFL team-market residuals,"27 presets, primary and prior-settled selector",README.md
+ncaaw,144,NFL forecast disagreement and market confidence,Every signed NCAA archive setting × three fallbacks × nine max-confidence gates; held-week chooser,README.md
+ncaaw,145,NFL prior team scoring errors,"36 presets, primary and prior-settled selector on all six spread/total panels",README.md
+ncaaw,146,NFL adaptation of FBS V172,Existing NCAA FBS V172 preseason selector with prior native anchors and explicit 25-game fit minimum,../fbs172-frozen-prior-dec07/README.md
+ncaaw,147,NFL adaptation of NBA paired playoffs,NCAA source already independently received earlier two- and four-tournament-score arms; original receiving report includes own-game pairing and controls,../2026-12-07-night/README.md
+ncaaw,148,FBS V173 prior and pooled weekly selectors,Three NFL families and baseline reconsidered using original NCAA prior native semifinal plus held-week cross-family selection,README.md

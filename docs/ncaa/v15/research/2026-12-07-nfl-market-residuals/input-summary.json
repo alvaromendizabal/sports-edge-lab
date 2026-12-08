@@ -1,0 +1,36 @@
+{
+  "ncaam": {
+    "added_matched": 14,
+    "owner_run": "20261208T062524495438Z",
+    "owner_archive_sha256": "10ae66bb2d15190c759dc4dec68599aaa635871ed85b49ac716274fd25c5d364",
+    "archive_objects": 2497,
+    "historical_inputs": {
+      "winner": 85,
+      "spread": 71,
+      "total": 80
+    },
+    "prior_paired_games": 66,
+    "historical_exclusions": {
+      "earlier numeric final publication missing": 183,
+      "no same-clock signed price and control": 20
+    },
+    "latest_prior_score": "2026-04-05T04:44:01Z"
+  },
+  "ncaaw": {
+    "added_matched": 5,
+    "owner_run": "20261208T062455897707Z",
+    "owner_archive_sha256": "eec2e53ca7e0bcc008130479661ba97d1d256168074fb8b53a26ffb5117f4b99",
+    "archive_objects": 990,
+    "historical_inputs": {
+      "winner": 57,
+      "total": 47,
+      "spread": 25
+    },
+    "prior_paired_games": 24,
+    "historical_exclusions": {
+      "earlier numeric final publication missing": 16,
+      "no same-clock signed price and control": 28
+    },
+    "latest_prior_score": "2026-04-06T04:09:27Z"
+  }
+}
