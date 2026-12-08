@@ -1,0 +1,9 @@
+panel,method,graded,correct,kalshi_correct,model_only,kalshi_only,direct,market_fallback
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,nba_half_selected_half_neighbors,259,147,148,6,7,259,0
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,nba_neighbors_only,259,149,148,18,17,259,0
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,nba_half_selected_half_neighbors,338,186,184,10,8,338,0
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,nba_neighbors_only,338,193,184,28,19,338,0
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,nba_half_selected_half_neighbors,126,68,72,2,6,123,3
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,nba_neighbors_only,126,69,72,7,10,123,3
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,nba_half_selected_half_neighbors,338,186,193,6,13,333,5
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,nba_neighbors_only,338,182,193,17,28,333,5
