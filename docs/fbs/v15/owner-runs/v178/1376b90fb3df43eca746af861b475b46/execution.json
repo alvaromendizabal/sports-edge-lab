@@ -1,0 +1,74 @@
+{
+  "completed": 901,
+  "matched": {
+    "spread": {
+      "best": 488,
+      "control": 460,
+      "missing": 0,
+      "paired": 901
+    },
+    "total": {
+      "best": 480,
+      "control": 447,
+      "missing": 0,
+      "paired": 901
+    },
+    "winner": {
+      "best": 695,
+      "control": 692,
+      "missing": 11,
+      "paired": 890
+    }
+  },
+  "lead_counts": {
+    "spread": 1,
+    "total": 1,
+    "winner": 12
+  },
+  "scope": "registered bounds and newly tested methods",
+  "new_study": {
+    "registration_id": "FBS_V178_NCAA193_194_RESTRICTED_PRESEASON_R1",
+    "new_candidates": 4,
+    "new_scorecards": 36,
+    "new_primary_votes": 10768,
+    "prospective_graded": 0
+  },
+  "source_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
+  "source_owner_as_of_utc": "2026-12-08T17:33:51.542863+00:00",
+  "quote_checked_utc": "2026-12-08T19:34:19.219359+00:00",
+  "forward": {
+    "live pair": 43,
+    "no reported pair": 76,
+    "last known pair": 4,
+    "awaiting participants": 21
+  },
+  "prior_verified_v177_run": "e5b0c3638c3c41089fea7db0b940c260",
+  "prior_verified_v177_commit": "831b2e5452aeb9fc4f3b3b64214c7cd2623f2d5e",
+  "active_forward_missing_reference": [],
+  "proven_best": null,
+  "owner_run_id": "1376b90fb3df43eca746af861b475b46",
+  "owner_executable_sha256": "2e0ca82ea5c8ce79359b64ccda751d4d3474f4597813922a476a74bf1bf952ed",
+  "request_utc": "2026-12-08T19:34:07.593136+00:00",
+  "validated_studies": 9,
+  "restored_studies": 8,
+  "provider_event_menus": 49,
+  "provider_credits": 53,
+  "provider_errors": 0,
+  "subscribed_historical_audit": {
+    "report_sha256": "4206d1c9b21659bb803f955ca0315fec7404d448b3f8e992874a841698d4cc1f",
+    "phase": "provider-anomaly",
+    "updated": "2026-12-08T18:52:55.189931+00:00",
+    "fixture_count": 11,
+    "checked_requests": 170,
+    "planned_time_slots": 11270,
+    "checked_fixture_slots": 912,
+    "planned_fixture_slots": 50082,
+    "checkpoints_verified": 2,
+    "provider_credits_in_saved_audit": 1090,
+    "errors": 0,
+    "candidate_rows": 0,
+    "verified_candidates": 0,
+    "unverified_fixture_ids": [],
+    "provider_calls_by_receiver": 0
+  }
+}

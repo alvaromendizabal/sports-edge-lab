@@ -26,10 +26,10 @@
       "official scheduled": 2
     }
   },
-  "first_observed": "2026-12-08T18:42:47.288415+00:00",
+  "first_observed": "2026-12-08T19:34:14.626180+00:00",
   "gross_price_rule": "Maximum smaller two-sided gross payout, then maximum larger payout, then ascending canonical ticker.",
   "in_season_unmatched": 0,
-  "last_observed": "2026-12-08T18:42:47.606005+00:00",
+  "last_observed": "2026-12-08T19:34:15.022623+00:00",
   "matched_events": 1558,
   "new_market_rows": 3693,
   "official_finals": 340,

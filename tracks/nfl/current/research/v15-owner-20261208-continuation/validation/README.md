@@ -1,0 +1,29 @@
+# NFL 2026 validation and 14 new Week 14 totals picks
+
+The first model to improve this edition’s ordinary totals lead used an NFL team-score distribution and a correction trained on 2025 Kalshi prices and settlements. It called **118 of 193 completed-game totals correctly (61.14%)**, six more than the previous weekly stack. Kalshi’s shorter-payout side called 101 of the same 193 correctly. The model still needs 18 additional correct calls on this population to reach 70%.
+
+| Market and best ordinary setting | Observed correct / wrong / graded | Matched Kalshi | Observed 95% Wilson interval | Exact T−15 model / control | Market-wide certified model / control |
+|---|---|---|---|---|---|
+| Winner · reviewed team residual | 139 / 53 / 192 (72.40%) | 130/192 | 65.68–78.23% | 138/191 and 129/191 | 138/191 and 129/191 |
+| Spread · reviewed Huber/Ridge confidence | 116 / 77 / 193 (60.10%) | 100/193 | 53.06–66.75% | 115/192 and 99/192 | 108/178 and 91/178 |
+| Total · prior-season price correction | **118 / 75 / 193 (61.14%)** | **101/193** | **54.11–67.74%** | **118/192 and 101/192** | **105/175 and 89/175** |
+
+All 193 games had a paired winner, spread and total. The Giants–Washington tie has no binary winner grade. Dallas–Seattle supplied the three earlier observations. Fourteen exact spreads and 17 exact totals lack proof of the maximum payout across the entire native menu. The earlier-week winner and spread selectors scored 137/191 and 103/192 on exact T−15. No model has proven-best status. The inverse totals diagnostic reached 122/192 with a direction suggested after examining 2026. [Previous ordinary leaders and controlled feature comparisons](../../v15-owner-20261208-1100/validation/README.md) · [All omissions by fixture](../../v15-full-season-20261208/validation/all-missing-by-population.csv)
+
+## What explains the totals gain
+
+The score model trained through 2024 supplied the prior-season calibration inputs. A second model trained through 2025 supplied the 2026 forecasts. Repricing their saved joint distributions reproduced all 575 prior exact 2026 probabilities and 27 direct 2025 probabilities. Signed terms and time-qualified inputs also allowed fresh pricing of all three Dallas–Seattle contracts, plus 16 additional spreads and 17 totals from 2025.
+
+Following the unadjusted model directly got 80/193 totals right. The 2025 fit learned to reduce the probability of Over when the score distribution assigned more weight to Over than the market did. Across 2026 the correction gained 50 games Kalshi missed and lost 33 it called. A market intercept alone got 102/193 right. The calibrated model called 78 of 130 Over picks correctly and 40 of 63 Under picks correctly. Its week-resampled 95% interval for the observed advantage over Kalshi spanned −0.52 to +17.35 percentage points.
+
+Only 20 of 131 priced prior-season totals provided time-witnessed score-model inputs. The other 111 contributed a market offset and zero model signal. A second optimizer reproduced all 578 calibrated 2026 decisions across the three markets. Removing every 2025 total in turn preserved the negative coefficient in all 131 fits. Resulting 2026 scores ranged from 109 to 120 correct out of 193. This post-result sensitivity did not change the fitted policy. Its comparison still carries the exposure of a previously reviewed season.
+
+The saved archive contained 44 sport-only probability variants in eight estimator families. At least one member had a matched, direct forecast on 179/192 winners and 180/193 spreads and totals. The new weekly combination required 32 strictly earlier current-season settlements and froze on Pacific Monday. It called 125/192 winners, 98/193 spreads and 106/193 totals, against 130, 100 and 101 for Kalshi. The preseason correction scored 128/192 winners and 87/193 spreads. The additional NFL comparisons retain the previous winner and spread leaders.
+
+## Original issue clocks and prospective coverage
+
+All 578 reconstructed 2026 score-law inputs passed the T−120 feature-availability gate. Historical independent T−120 issue records for this same fitted member total zero. A separate as-of incumbent had a recorded forecast by T−120 on nine contracts per market. Across older policies six independent calls have settled, all on the same three Dallas–Seattle contracts.
+
+The new totals policy issued 14 pregame picks on December 8 at 11:37:22 a.m. Pacific using the fresh 11:32:58 a.m. paired prices. Its first forward issues all await settlement. Chargers–Raiders had no current paired total. [All 15 upcoming statuses and the 14 prospective picks](week14-totals-issues.csv)
+
+The December 8 production return at 11:15 a.m. Pacific supplied 993 distinct settled game-markets across 2025 and 2026. Thirteen registered rules supplied 117 scorecards and 7,514 held decisions. Reversing the final held week’s outcomes preserved all predictions. The 2024 archive still has no verified pricing for canonical two-season selection. NCAA transfer records 196–197 and FBS record 200 supplied the two-hour gate and earlier-only calibration comparison. FBS 198 and NFL 199 supplied the reference for prior-only elections and matched feature comparisons. [Trial registration published before scoring](registration.json)

@@ -1,0 +1,82 @@
+{
+  "ncaam": {
+    "fixtures": 344,
+    "markets": {
+      "winner": {
+        "fresh": 63,
+        "retained": 24,
+        "original": 0,
+        "older_quote": 0,
+        "priced": 87,
+        "missing": 257,
+        "changed": 0
+      },
+      "spread": {
+        "fresh": 30,
+        "retained": 1,
+        "original": 0,
+        "older_quote": 0,
+        "priced": 31,
+        "missing": 313,
+        "changed": 1
+      },
+      "total": {
+        "fresh": 44,
+        "retained": 0,
+        "original": 0,
+        "older_quote": 0,
+        "priced": 44,
+        "missing": 300,
+        "changed": 1
+      }
+    },
+    "issue_min": "2026-12-08T19:32:57.057894Z",
+    "issue_max": "2026-12-08T19:32:57.057894Z",
+    "quote_min": "2026-12-08T19:32:15Z",
+    "quote_max": "2026-12-08T19:32:16Z",
+    "known_status": {
+      "upcoming": 344
+    }
+  },
+  "ncaaw": {
+    "fixtures": 294,
+    "markets": {
+      "winner": {
+        "fresh": 1,
+        "retained": 64,
+        "original": 3,
+        "older_quote": 0,
+        "priced": 68,
+        "missing": 226,
+        "changed": 0
+      },
+      "spread": {
+        "fresh": 1,
+        "retained": 0,
+        "original": 3,
+        "older_quote": 0,
+        "priced": 4,
+        "missing": 290,
+        "changed": 0
+      },
+      "total": {
+        "fresh": 4,
+        "retained": 0,
+        "original": 3,
+        "older_quote": 0,
+        "priced": 7,
+        "missing": 287,
+        "changed": 0
+      }
+    },
+    "issue_min": "2026-12-08T19:32:57.057894Z",
+    "issue_max": "2026-12-08T19:32:57.057894Z",
+    "quote_min": "2026-12-08T19:32:20Z",
+    "quote_max": "2026-12-08T19:32:20Z",
+    "known_status": {
+      "completed": 4,
+      "in_progress": 1,
+      "upcoming": 289
+    }
+  }
+}

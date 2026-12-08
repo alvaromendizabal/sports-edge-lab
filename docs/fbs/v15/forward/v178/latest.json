@@ -1,0 +1,29 @@
+{
+  "provider": "The Odds API",
+  "bookmakers": "kalshi",
+  "markets": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "checked_utc": "2026-12-08T19:44:36.504143+00:00",
+  "source_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
+  "raw_receipt_sha256": "73e7df88255db32b0519bec2904fca770140edbf790406d8a3d5424d67725209",
+  "catalog_sha256": "615d8b769343d29ef7bf0e1b6206838b7433230e76bdfb7a64434209e2e83dad",
+  "event_menus": 49,
+  "event_menus_reused": 0,
+  "reported_errors": 0,
+  "credits": 53,
+  "retained_references_restored": 0,
+  "incomplete_retained_references": [],
+  "fixtures_in_window": 3,
+  "issued_in_window": 5,
+  "missing_live_in_window": 4,
+  "start_date_pt": "2026-12-08",
+  "end_date_pt": "2026-12-15",
+  "remaining_csv_sha256": "7b37b2724a1d2bab72cb6f936212753b0f84f5b8cb52765b345067405e4ec346",
+  "sha256": "9b1a0edf3b8d941069c1a9ffd71502bb653201f864c5ba238a1df799548b0d3e",
+  "immutable_path": "docs/fbs/v15/forward/v178/editions/9b1a0edf3b8d941069c1a9ffd71502bb653201f864c5ba238a1df799548b0d3e/"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "NBA_V15_NCAA_201_202_SPORT_ONLY_FALLBACK_R1",
+  "upstream_register": [
+    201,
+    202
+  ],
+  "fixed_before_receiving_scores": true,
+  "season": "2026-27",
+  "policy": "For the R9 nominal T−120 raw basketball-only linear score object, keep every published direct forecast direction on the selected target. When the saved score is absent, choose the designated home side at the selected winner/spread contract or under the selected total. Recount sport-only scores and cold-start calls on every fixture. If a committed, cutoff-eligible independent sport-score member can be bound later, report it as a separate additional sensitivity. No selection among sports score arms.",
+  "preserve": [
+    "fixture",
+    "target fingerprint",
+    "market",
+    "Kalshi comparison",
+    "official grade"
+  ],
+  "issue": "Retrospective, no independent new model issues; 22 unpriced forward winner calls are separately recorded and pending settlement."
+}
