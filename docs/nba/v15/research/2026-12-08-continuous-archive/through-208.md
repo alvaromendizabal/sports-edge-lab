@@ -33,3 +33,5 @@ For entry 208, NBA supplied its own signed saved numerical distributions at the 
 Entry 205 returned the NCAA policy that first consults an original score component, then the basketball forecast, then a designated home or under fallback. Its separately registered NBA version had a matched, original, before-cutoff numerical use on two games per market. [All 1,020 original-component decisions](signed-component.md)
 
 The independent verifier rejoined all 14,280 votes to their production ticker, target fingerprint, quote time, cutoff, result and market side. It reproduced every scorecard’s correct count, market count and disagreement totals. The same check reproduced all 16,320 decisions from the preceding continuous-forecast study. The intake closed at record 208. [Independent recount](combined-recount.json)
+
+A separate SciPy trust-region optimizer with independently implemented likelihood, gradient and Hessian reproduced every one of the 14,280 held decisions, including the 16 winner decisions on which the two leading models differed. [Independent numerical verification](through208-independent-optimizer.json)
