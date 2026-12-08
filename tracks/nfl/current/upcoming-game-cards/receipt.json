@@ -92,5 +92,14 @@
   "current_market_menus": 14,
   "source_credits": 70,
   "prior_relative_market_disposition": "The Odds API returned no Kalshi menu for Chargers\u2013Raiders. Original offers and issue clocks are preserved.",
-  "new_forward_policy": "pittsburgh-jacksonville.json"
+  "new_forward_policy": "pittsburgh-jacksonville.json",
+  "independent_week14_challenger": {
+    "issues": 45,
+    "fixtures": 15,
+    "issue": "2026-12-08T05:47:19.575404+00:00",
+    "historical_grades": 0,
+    "sha256": "3ff7f24d645a18565e0b3f13bb5bf30f6b7c42438fe5b745ce97f57bc4214410",
+    "csv": "week14-challenger-issues.csv",
+    "receipt": "week14-issue-receipt.json"
+  }
 }

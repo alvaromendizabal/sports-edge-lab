@@ -8,6 +8,8 @@ For Pittsburgh–Jacksonville, all 27 spread pairs and 19 total pairs matched na
 
 [Download the Week 13 validation and cards ZIP](https://github.com/alvaromendizabal/sports-edge-lab/raw/refs/heads/main/tracks/nfl/current/research/v15-release-a10a311fed60/NFL_V15_Week13_Validation_and_Cards.zip). The earlier 50-file download includes every card image, validation counts, source code and quote clocks. SHA-256 `f89a99944c11f205c297ff7ca0c443b18f504208702c53928a42da17dda8a92d`.
 
+The Week 14 team-residual challenger issued at 9:47:19 p.m. PT, with 45/45 pregame calls. Select **Team-residual challenger** on the dashboard to see each side, price and original quote. [Download 45 calls](week14-challenger-issues.csv) · [Freeze and source receipt](week14-issue-receipt.json).
+
 ## Validation on settled contracts
 
 Across registered studies, the best observed winner scored 139/192 (72.4%). The team-residual policy selected using only earlier settled games scored 138/192 (71.9%), against Kalshi’s 130/192 (67.7%). Its certified record was 137/191 (71.7%), against 129/191 (67.5%). [Validation tables and weekly selections](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-source-confidence-20261207/README.md).
