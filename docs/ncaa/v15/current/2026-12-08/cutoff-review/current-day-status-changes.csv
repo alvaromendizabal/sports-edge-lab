@@ -1,0 +1,6 @@
+league,game_id,away,home,previous_status,current_status,previous_tip,current_tip,observed_at,source_sha256
+ncaam,ncaam:ncaa:contest:6653120,Bucknell,UMBC,upcoming,in_progress,2026-12-08T23:00:00Z,2026-12-08T23:00:00Z,2026-12-08T23:11:31.403168+00:00,354fb477102b3f98c2810f36717730513414e3d165ecbf65956dbcc631b535de
+ncaaw,ncaaw:ncaa:contest:6645716,Loyola Maryland,George Washington,upcoming,in_progress,2026-12-08T23:00:00Z,2026-12-08T23:00:00Z,2026-12-08T23:11:31.317558+00:00,f3a28e1fb2775a6bc5739b70b6897da17085d07839c9ecf72ad3ecc8b59ad09c
+ncaaw,ncaaw:ncaa:contest:6647453,Scranton,Vermont,upcoming,in_progress,2026-12-08T23:00:00Z,2026-12-08T23:00:00Z,2026-12-08T23:11:31.317558+00:00,f3a28e1fb2775a6bc5739b70b6897da17085d07839c9ecf72ad3ecc8b59ad09c
+ncaaw,ncaaw:ncaa:contest:6648462,Seton Hall,Rutgers,upcoming,in_progress,2026-12-08T23:00:00Z,2026-12-08T23:00:00Z,2026-12-08T23:11:31.317558+00:00,f3a28e1fb2775a6bc5739b70b6897da17085d07839c9ecf72ad3ecc8b59ad09c
+ncaaw,ncaaw:ncaa:contest:6662270,Merrimack,Bryant,upcoming,in_progress,2026-12-08T23:00:00Z,2026-12-08T23:00:00Z,2026-12-08T23:11:31.317558+00:00,f3a28e1fb2775a6bc5739b70b6897da17085d07839c9ecf72ad3ecc8b59ad09c

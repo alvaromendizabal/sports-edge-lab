@@ -53,7 +53,234 @@
           "spread": 1247,
           "total": 1510
         }
-      }
+      },
+      "reconciled_census": 2014,
+      "reconciled_panels": [
+        {
+          "cutoff": "T5D",
+          "market": "winner",
+          "finals": 2014,
+          "graded": 4,
+          "certified": 0,
+          "observed": 4,
+          "missing": 2010,
+          "ranked": 1
+        },
+        {
+          "cutoff": "T5D",
+          "market": "spread",
+          "finals": 2014,
+          "graded": 0,
+          "certified": 0,
+          "observed": 0,
+          "missing": 2014,
+          "ranked": 0
+        },
+        {
+          "cutoff": "T5D",
+          "market": "total",
+          "finals": 2014,
+          "graded": 0,
+          "certified": 0,
+          "observed": 0,
+          "missing": 2014,
+          "ranked": 0
+        },
+        {
+          "cutoff": "T1D",
+          "market": "winner",
+          "finals": 2014,
+          "graded": 871,
+          "certified": 0,
+          "observed": 871,
+          "missing": 1143,
+          "ranked": 5
+        },
+        {
+          "cutoff": "T1D",
+          "market": "spread",
+          "finals": 2014,
+          "graded": 385,
+          "certified": 0,
+          "observed": 385,
+          "missing": 1629,
+          "ranked": 5
+        },
+        {
+          "cutoff": "T1D",
+          "market": "total",
+          "finals": 2014,
+          "graded": 473,
+          "certified": 0,
+          "observed": 473,
+          "missing": 1541,
+          "ranked": 5
+        },
+        {
+          "cutoff": "T1H",
+          "market": "winner",
+          "finals": 2014,
+          "graded": 1429,
+          "certified": 0,
+          "observed": 1429,
+          "missing": 585,
+          "ranked": 5
+        },
+        {
+          "cutoff": "T1H",
+          "market": "spread",
+          "finals": 2014,
+          "graded": 1286,
+          "certified": 0,
+          "observed": 1286,
+          "missing": 728,
+          "ranked": 5
+        },
+        {
+          "cutoff": "T1H",
+          "market": "total",
+          "finals": 2014,
+          "graded": 1537,
+          "certified": 0,
+          "observed": 1537,
+          "missing": 477,
+          "ranked": 5
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "winner",
+          "finals": 2014,
+          "graded": 818,
+          "certified": 818,
+          "observed": 818,
+          "missing": 1196,
+          "ranked": 5
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "spread",
+          "finals": 2014,
+          "graded": 1189,
+          "certified": 198,
+          "observed": 1189,
+          "missing": 825,
+          "ranked": 5
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "total",
+          "finals": 2014,
+          "graded": 1206,
+          "certified": 189,
+          "observed": 1206,
+          "missing": 808,
+          "ranked": 5
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "winner",
+          "finals": 2014,
+          "graded": 1443,
+          "certified": 0,
+          "observed": 1443,
+          "missing": 571,
+          "ranked": 5
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "spread",
+          "finals": 2014,
+          "graded": 1312,
+          "certified": 0,
+          "observed": 1312,
+          "missing": 702,
+          "ranked": 5
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "total",
+          "finals": 2014,
+          "graded": 1571,
+          "certified": 0,
+          "observed": 1571,
+          "missing": 443,
+          "ranked": 5
+        }
+      ],
+      "reconciliation_changes": [
+        {
+          "cutoff": "T1D",
+          "market": "winner",
+          "correct": 646,
+          "graded": 871,
+          "previous_correct": 618,
+          "previous_graded": 830
+        },
+        {
+          "cutoff": "T1D",
+          "market": "spread",
+          "correct": 211,
+          "graded": 385,
+          "previous_correct": 203,
+          "previous_graded": 368
+        },
+        {
+          "cutoff": "T1D",
+          "market": "total",
+          "correct": 239,
+          "graded": 473,
+          "previous_correct": 228,
+          "previous_graded": 452
+        },
+        {
+          "cutoff": "T1H",
+          "market": "winner",
+          "correct": 1047,
+          "graded": 1429,
+          "previous_correct": 1003,
+          "previous_graded": 1367
+        },
+        {
+          "cutoff": "T1H",
+          "market": "spread",
+          "correct": 696,
+          "graded": 1286,
+          "previous_correct": 674,
+          "previous_graded": 1234
+        },
+        {
+          "cutoff": "T1H",
+          "market": "total",
+          "correct": 823,
+          "graded": 1537,
+          "previous_correct": 790,
+          "previous_graded": 1469
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "winner",
+          "correct": 1054,
+          "graded": 1443,
+          "previous_correct": 1050,
+          "previous_graded": 1436
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "spread",
+          "correct": 723,
+          "graded": 1312,
+          "previous_correct": 722,
+          "previous_graded": 1305
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "total",
+          "correct": 836,
+          "graded": 1571,
+          "previous_correct": 832,
+          "previous_graded": 1564
+        }
+      ]
     },
     "ncaaw": {
       "season_dates_completed": 38,
@@ -99,33 +326,222 @@
           "spread": 176,
           "total": 296
         }
-      }
+      },
+      "reconciled_census": 1968,
+      "reconciled_panels": [
+        {
+          "cutoff": "T5D",
+          "market": "winner",
+          "finals": 1968,
+          "graded": 0,
+          "certified": 0,
+          "observed": 0,
+          "missing": 1968,
+          "ranked": 0
+        },
+        {
+          "cutoff": "T5D",
+          "market": "spread",
+          "finals": 1968,
+          "graded": 0,
+          "certified": 0,
+          "observed": 0,
+          "missing": 1968,
+          "ranked": 0
+        },
+        {
+          "cutoff": "T5D",
+          "market": "total",
+          "finals": 1968,
+          "graded": 0,
+          "certified": 0,
+          "observed": 0,
+          "missing": 1968,
+          "ranked": 0
+        },
+        {
+          "cutoff": "T1D",
+          "market": "winner",
+          "finals": 1968,
+          "graded": 1,
+          "certified": 0,
+          "observed": 1,
+          "missing": 1967,
+          "ranked": 1
+        },
+        {
+          "cutoff": "T1D",
+          "market": "spread",
+          "finals": 1968,
+          "graded": 0,
+          "certified": 0,
+          "observed": 0,
+          "missing": 1968,
+          "ranked": 0
+        },
+        {
+          "cutoff": "T1D",
+          "market": "total",
+          "finals": 1968,
+          "graded": 0,
+          "certified": 0,
+          "observed": 0,
+          "missing": 1968,
+          "ranked": 0
+        },
+        {
+          "cutoff": "T1H",
+          "market": "winner",
+          "finals": 1968,
+          "graded": 219,
+          "certified": 0,
+          "observed": 219,
+          "missing": 1749,
+          "ranked": 5
+        },
+        {
+          "cutoff": "T1H",
+          "market": "spread",
+          "finals": 1968,
+          "graded": 193,
+          "certified": 0,
+          "observed": 193,
+          "missing": 1775,
+          "ranked": 5
+        },
+        {
+          "cutoff": "T1H",
+          "market": "total",
+          "finals": 1968,
+          "graded": 306,
+          "certified": 0,
+          "observed": 306,
+          "missing": 1662,
+          "ranked": 5
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "winner",
+          "finals": 1968,
+          "graded": 196,
+          "certified": 196,
+          "observed": 196,
+          "missing": 1772,
+          "ranked": 5
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "spread",
+          "finals": 1968,
+          "graded": 374,
+          "certified": 102,
+          "observed": 374,
+          "missing": 1594,
+          "ranked": 5
+        },
+        {
+          "cutoff": "EXACT15",
+          "market": "total",
+          "finals": 1968,
+          "graded": 377,
+          "certified": 71,
+          "observed": 377,
+          "missing": 1591,
+          "ranked": 5
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "winner",
+          "finals": 1968,
+          "graded": 224,
+          "certified": 0,
+          "observed": 224,
+          "missing": 1744,
+          "ranked": 5
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "spread",
+          "finals": 1968,
+          "graded": 196,
+          "certified": 0,
+          "observed": 196,
+          "missing": 1772,
+          "ranked": 5
+        },
+        {
+          "cutoff": "NEAR15",
+          "market": "total",
+          "finals": 1968,
+          "graded": 334,
+          "certified": 0,
+          "observed": 334,
+          "missing": 1634,
+          "ranked": 5
+        }
+      ],
+      "reconciliation_changes": [
+        {
+          "cutoff": "T1H",
+          "market": "winner",
+          "correct": 186,
+          "graded": 219,
+          "previous_correct": 173,
+          "previous_graded": 204
+        },
+        {
+          "cutoff": "T1H",
+          "market": "spread",
+          "correct": 113,
+          "graded": 193,
+          "previous_correct": 107,
+          "previous_graded": 185
+        },
+        {
+          "cutoff": "T1H",
+          "market": "total",
+          "correct": 172,
+          "graded": 306,
+          "previous_correct": 161,
+          "previous_graded": 285
+        }
+      ]
     }
   },
   "upcoming": {
-    "as_of": "2026-12-08T22:37:27.380171+00:00",
-    "capture_sha256": "f6d1f291ba38656b3d07173cc586826a672928de0a6aaf2c1d344420818510e1",
-    "received_through": "2026-12-08T22:35:09.837362+00:00",
-    "requests": 80,
-    "events": 76,
-    "credits": 306,
+    "as_of": "2026-12-08T23:16:44.661900+00:00",
+    "capture_sha256": "269dad40aa913843e95f09ae32a1600338be18146cb959fea849f0f6d4886f39",
+    "received_through": "2026-12-08T23:11:49.734592+00:00",
+    "requests": 78,
+    "events": 74,
+    "credits": 298,
     "divisions": {
       "ncaam": {
         "fixtures": 344,
         "slots": 1032,
         "counts": {
           "winner": {
-            "issued": 84,
+            "earlier reviewed issue": 1,
+            "issued": 83,
             "missing": 260
           },
           "spread": {
-            "issued": 47,
-            "missing": 297
+            "missing": 300,
+            "issued": 44
           },
           "total": {
-            "issued": 61,
-            "missing": 283
+            "earlier reviewed issue": 1,
+            "issued": 45,
+            "missing": 298
           }
+        },
+        "new_issues": 171,
+        "unchanged_current_issue_clocks": 1,
+        "prior_issue_carried_for_missing_rank_one": 19,
+        "price_origins": {
+          "Current subscriber capture": 151,
+          "Retained earlier quote": 21,
+          "Preserved pregame issue": 2
         }
       },
       "ncaaw": {
@@ -135,19 +551,28 @@
           "winner": {
             "missing": 226,
             "earlier issue": 3,
-            "earlier reviewed issue": 1,
-            "issued": 64
+            "earlier reviewed issue": 4,
+            "issued": 61
           },
           "spread": {
             "missing": 290,
             "earlier issue": 3,
-            "issued": 1
+            "earlier reviewed issue": 1
           },
           "total": {
             "missing": 287,
             "earlier issue": 3,
-            "issued": 4
+            "earlier reviewed issue": 1,
+            "issued": 3
           }
+        },
+        "new_issues": 14,
+        "unchanged_current_issue_clocks": 50,
+        "prior_issue_carried_for_missing_rank_one": 0,
+        "price_origins": {
+          "Current subscriber capture": 3,
+          "Retained earlier quote": 61,
+          "Preserved pregame issue": 15
         }
       }
     }
@@ -189,5 +614,7 @@
         "hits": 0
       }
     ]
-  ]
+  ],
+  "previous_weekly_edition_commit": "fb2a5d4cfb8ac4c8771c9568f6effb2a4d19ac3e",
+  "official_schedule_refresh_time_utc": "2026-12-08T23:11:31Z"
 }

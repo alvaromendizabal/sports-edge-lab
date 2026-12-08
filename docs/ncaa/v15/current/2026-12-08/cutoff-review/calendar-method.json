@@ -4,8 +4,9 @@
     "withdrawn": 0,
     "finals": 2014,
     "statuses": {
-      "upcoming": 4075,
-      "completed": 2014
+      "upcoming": 4074,
+      "completed": 2014,
+      "in_progress": 1
     },
     "calendar_response_pages": 196,
     "calendar_first_utc": "2026-12-08T22:36:55.768336+00:00",
@@ -19,7 +20,9 @@
       "KXNCAAMBGAME": "updated listings and full open series",
       "KXNCAAMBSPREAD": "updated listings and full open series",
       "KXNCAAMBTOTAL": "updated listings and full open series"
-    }
+    },
+    "latest_status_refresh_utc": "2026-12-08T23:11:31.403168+00:00",
+    "latest_status_source_sha256": "354fb477102b3f98c2810f36717730513414e3d165ecbf65956dbcc631b535de"
   },
   "ncaaw": {
     "season_games": 5788,
@@ -28,8 +31,8 @@
     "statuses": {
       "completed": 1968,
       "postponed": 3,
-      "in_progress": 1,
-      "upcoming": 3816
+      "in_progress": 5,
+      "upcoming": 3812
     },
     "calendar_response_pages": 196,
     "calendar_first_utc": "2026-12-08T22:36:55.743257+00:00",
@@ -46,6 +49,8 @@
       "KXNCAAWBGAME": "updated listings and full open series",
       "KXNCAAWBSPREAD": "updated listings and full open series",
       "KXNCAAWBTOTAL": "updated listings and full open series"
-    }
+    },
+    "latest_status_refresh_utc": "2026-12-08T23:11:31.317558+00:00",
+    "latest_status_source_sha256": "f3a28e1fb2775a6bc5739b70b6897da17085d07839c9ecf72ad3ecc8b59ad09c"
   }
 }
