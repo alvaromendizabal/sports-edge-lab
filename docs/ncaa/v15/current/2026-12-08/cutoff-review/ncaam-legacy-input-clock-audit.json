@@ -1,0 +1,113 @@
+{
+  "division": "ncaam",
+  "source_sha256": {
+    "NCAA alternate-line public held decisions": "aa0ced716f19d967d67a385bcf5434aee3f6901c5407d01016265fc00f7f46a3",
+    "NFL Monday held decisions": "b34d365b6f59e4e0a81332bd7c831b7a3f48d2054e0dd971dd5126429f280d1d",
+    "NFL Monday fitted week": "54ca141745ad7265d56b9734a7ba17fec7cc13409827ac95fdd5f84e903bf6d3",
+    "NBA 195 held decisions": "392dfd7077ffabecadc9dc317ec4a8b97172c986593463c448d35f7517e59faf",
+    "NBA 195 fitted prior coefficients": "69c3faeacd787d99d622cc131da2763f9e228a2b2fe725a6a00b5fc15e171920",
+    "provider_validation_rows.csv": "28b4227b3bcce2a139839c7b73461475ce6f8b9bf9b0a75e35da387479545df7",
+    "validation_rows.csv": "2995eb64290f36408b2340f5b2334ac05faef1e0ba921174066242049b42fb5c"
+  },
+  "compact_blank_rows": 1578,
+  "recovered": 1578,
+  "evidence": {
+    "NFL Monday held decisions": 206,
+    "NCAA alternate-line public held decisions": 959,
+    "signed forecast, active gated archive object": 16,
+    "provider_validation_rows.csv": 397
+  },
+  "unresolved_by_policy": {},
+  "panels": [
+    {
+      "cutoff": "T5D",
+      "market": "winner",
+      "graded": 4,
+      "leader_input_audited": 4
+    },
+    {
+      "cutoff": "T1D",
+      "market": "winner",
+      "graded": 871,
+      "leader_input_audited": 871
+    },
+    {
+      "cutoff": "T1D",
+      "market": "spread",
+      "graded": 385,
+      "leader_input_audited": 385
+    },
+    {
+      "cutoff": "T1D",
+      "market": "total",
+      "graded": 473,
+      "leader_input_audited": 473
+    },
+    {
+      "cutoff": "T1H",
+      "market": "winner",
+      "graded": 1429,
+      "leader_input_audited": 1429
+    },
+    {
+      "cutoff": "T1H",
+      "market": "spread",
+      "graded": 1286,
+      "leader_input_audited": 1286
+    },
+    {
+      "cutoff": "T1H",
+      "market": "total",
+      "graded": 1537,
+      "leader_input_audited": 1537
+    },
+    {
+      "cutoff": "EXACT15",
+      "market": "winner",
+      "graded": 818,
+      "joint_certified_graded": 818,
+      "joint_certified_correct": 592,
+      "joint_certified_control": 586,
+      "price_certified": 818,
+      "leader_input_audited": 818
+    },
+    {
+      "cutoff": "EXACT15",
+      "market": "spread",
+      "graded": 1189,
+      "joint_certified_graded": 198,
+      "joint_certified_correct": 112,
+      "joint_certified_control": 100,
+      "price_certified": 198,
+      "leader_input_audited": 1189
+    },
+    {
+      "cutoff": "EXACT15",
+      "market": "total",
+      "graded": 1206,
+      "leader_input_audited": 1206,
+      "joint_certified_graded": 189,
+      "joint_certified_correct": 100,
+      "joint_certified_control": 99,
+      "price_certified": 189
+    },
+    {
+      "cutoff": "NEAR15",
+      "market": "winner",
+      "graded": 1443,
+      "leader_input_audited": 1443
+    },
+    {
+      "cutoff": "NEAR15",
+      "market": "spread",
+      "graded": 1312,
+      "leader_input_audited": 1312
+    },
+    {
+      "cutoff": "NEAR15",
+      "market": "total",
+      "graded": 1571,
+      "leader_input_audited": 1571
+    }
+  ]
+}
