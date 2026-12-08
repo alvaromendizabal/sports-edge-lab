@@ -23,7 +23,7 @@ All 49,082 archived policy decisions were repriced first. Every compared probabi
 | Best result with a direct signal within the new eight-family continuous study, per market | 228/340 | 190/340 | 182/340 |
 | Matched Kalshi control | 226/340 | 185/340 | 195/340 |
 
-The eight-family winner median used recorded forecasts on 110 games and the market on 230. The prior-season fitted spread model used direct inputs on 319. The recorded raw median was the strongest totals variant with any direct contribution. [Weekly elections, family votes and all eight weeks](weekly-family-election/README.md)
+The eight-family winner median used recorded forecasts on 110 games and the market on 230. The prior-season fitted spread model used direct inputs on 319. The recorded raw median was the strongest totals variant with any direct contribution. [Weekly elections, family votes and all eight weeks](weekly-family-election/README.md) · [Eight-family calibration, continuous forecasts and 48 matched scorecards](../research/2026-12-08-continuous-archive/README.md)
 
 ## What prices exist
 
