@@ -11,6 +11,23 @@ The 10:07:28 a.m. Pacific pregame edition covers **344 men’s games and 294 wom
 
 The 10:00 a.m. Pacific production returns report 2,152/2,152 provider tasks completed for men and 859/859 for women. The two queues closed with zero failed or remaining tasks. Unpriced slots on the boards identify the missing input, including an unmatched event, an absent opposing quote, an unavailable price for the projected winner or an unverified tip. [Men’s return](../owner-runs/ncaam/20261208T180059242682Z/run-summary.json) · [Women’s return](../owner-runs/ncaaw/20261208T180024139294Z/run-summary.json)
 
+## Closest available cutoff validation
+
+Across 3,979 completed fixtures, each division selects one eligible contract per game and market. The six panels have **5,848 matched and 6,089 missing** decisions out of 11,937. Each displayed model is compared against Kalshi on the same games, contracts and outcomes. The models were selected after observing the validation season.
+
+| Division | Market | Best observed correct / graded | Matched Kalshi | Accuracy | Missing | Additional correct to reach 70% |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Men | Winner | 1,058/1,448 | 1,051/1,448 | 73.1% | 566 | 0 |
+| Men | Spread | 870/1,535 | 849/1,535 | 56.7% | 479 | 205 |
+| Men | Total | 899/1,599 | 879/1,599 | 56.2% | 415 | 221 |
+| Women | Winner | 262/319 | 258/319 | 82.1% | 1,646 | 0 |
+| Women | Spread | 284/435 | 281/435 | 65.3% | 1,530 | 21 |
+| Women | Total | 331/512 | 325/512 | 64.6% | 1,453 | 28 |
+
+Both winners exceeded 70%. The highest season-wide spread and total results were below 70% for each division. On fully certified women's totals at exact T−15, the current retrospective leader scored **47/71** versus **40/71** for Kalshi. The women’s certified spread leader scored **62/102** versus **55/102**. None of these retrospective model leaders has established a prospective accuracy guarantee.
+
+There are 9,821 matched rows across the eight overlapping source populations after 81 provider-control recoveries. Those 81 added 29 distinct season decisions. [All six scorecards, every selected contract or missing game, and original issue times](../research/2026-12-08-closest-season/README.md) · [Both corrected source-population ledgers, 81 recoveries and five unresolved winner controls](2026-12-08/control-recoveries.md)
+
 ## December 7 as-issued results
 
 Only decisions with both an original pregame model issue and a Kalshi control on the same game and contract enter this table. The control uses the quote at the original issue. The retrospective exact-T−15 comparisons appear in the season table below.
@@ -26,9 +43,9 @@ Only decisions with both an original pregame model issue and a Kalshi control on
 
 [Download the as-issued scorecards, paired counts and missing issues](as-issued-scorecards-dec07-2230.csv) · [Original issue clocks and prices](pregame-quote-issue-verification-dec07-2229.csv)
 
-## 2026–27 validation on identical contracts
+## Earlier signed results and matched comparisons
 
-The user-launched 10:00 a.m. Pacific production return enumerates **9,740 matched and 22,092 missing** fixture/population combinations over 3,979 finals. Men have 7,895 matched and 8,217 missing entries. Women have 1,845 matched and 13,875 missing entries after Norfolk State–Chowan finished. [Men’s current matched and missing game ledger](../owner-runs/ncaam/20261208T180059242682Z/validation-populations.csv.gz) · [Women’s current matched and missing game ledger](../owner-runs/ncaaw/20261208T180024139294Z/validation-populations.csv.gz) West Virginia–Auburn added one earlier-provider winner on the men’s side. The original 608 register-187 scorecards remain dated to their frozen 9,739-row input. [Prior 9:56 replay and the one new earlier-provider control](2026-12-08/paired-validation-0956/README.md) · [Original 9,739-row membership](2026-12-08/paired-validation-0938/README.md)
+Before the 81 control recoveries, the user-launched 10:00 a.m. Pacific production return enumerated **9,740 matched and 22,092 missing** fixture/population combinations over 3,979 finals. Men have 7,895 matched and 8,217 missing entries. Women have 1,845 matched and 13,875 missing entries after Norfolk State–Chowan finished. [Men’s current matched and missing game ledger](../owner-runs/ncaam/20261208T180059242682Z/validation-populations.csv.gz) · [Women’s current matched and missing game ledger](../owner-runs/ncaaw/20261208T180024139294Z/validation-populations.csv.gz) West Virginia–Auburn added one earlier-provider winner on the men’s side. The original 608 register-187 scorecards remain dated to their frozen 9,739-row input. [Prior 9:56 replay and the one new earlier-provider control](2026-12-08/paired-validation-0956/README.md) · [Original 9,739-row membership](2026-12-08/paired-validation-0938/README.md)
 
 The table gives the leading model result observed in each complete matched population through the December 8 audit of external register entry 183. These policies were compared using current-season outcomes. The December 8 morning return retained all 4,720 matched native game–market–evidence rows. A fixture can appear in multiple markets or evidence classes.
 

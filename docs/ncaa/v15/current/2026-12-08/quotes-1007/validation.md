@@ -1,5 +1,7 @@
 # Signed production validation · December 8 at 10:00 a.m. Pacific
 
+This page preserves the signed 10:00 a.m. production run. Later contract-rule verification recovered 81 additional matching Kalshi controls. [Corrected membership, both missing lists and 29 newly covered game/markets](../control-recoveries.md)
+
 Both divisions completed the 10:00 a.m. production run. They counted 3,979 official finals across eight evidence populations. Each comparison requires an identified contract, the outcome and an eligible Kalshi control. The cutoff, contract and quote time are preserved. A row can belong to more than one evidence population.
 
 | Division | Finals | Matched | Missing | All game/population combinations |

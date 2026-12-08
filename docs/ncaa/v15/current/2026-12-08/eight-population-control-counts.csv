@@ -1,0 +1,17 @@
+league,market,evidence,signed_matched,after_control_validation,new_controls,missing,fixture_count
+ncaam,spread,certified,198,198,0,1816,2014
+ncaam,spread,observed,1189,1189,0,825,2014
+ncaam,spread,provider_observed,1302,1312,10,702,2014
+ncaam,total,certified,189,189,0,1825,2014
+ncaam,total,observed,1206,1206,0,808,2014
+ncaam,total,provider_observed,1556,1587,31,427,2014
+ncaam,winner,provider_observed,1437,1437,0,577,2014
+ncaam,winner,verified,818,818,0,1196,2014
+ncaaw,spread,certified,102,102,0,1863,1965
+ncaaw,spread,observed,374,374,0,1591,1965
+ncaaw,spread,provider_observed,191,198,7,1767,1965
+ncaaw,total,certified,71,71,0,1894,1965
+ncaaw,total,observed,377,377,0,1588,1965
+ncaaw,total,provider_observed,313,346,33,1619,1965
+ncaaw,winner,provider_observed,221,221,0,1744,1965
+ncaaw,winner,verified,196,196,0,1769,1965

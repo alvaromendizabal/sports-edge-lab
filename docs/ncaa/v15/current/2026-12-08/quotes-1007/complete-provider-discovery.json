@@ -1,0 +1,52 @@
+{
+  "ncaam": {
+    "complete_source_routes": [
+      {
+        "route": "sports/basketball_ncaab/events",
+        "source_sha256": "de981f3713fb4f660a87c0e27ce2c7eb116ba108fe9f589b703564a6513d7991",
+        "source_received_utc": "2026-12-08T18:06:49.277034Z",
+        "events": 43,
+        "matched_pregame_events": 43
+      },
+      {
+        "route": "sports/basketball_ncaab/odds",
+        "source_sha256": "1ed9780910b0d0c463c5896d90d8c678d01dc9f41491f896b6969722fff06896",
+        "source_received_utc": "2026-12-08T18:06:49.509608Z",
+        "events": 43,
+        "matched_pregame_events": 43
+      }
+    ],
+    "unique_discovered_events": 43,
+    "pregame_events_requested_with_alternates": 43,
+    "all_discovered_remaining": []
+  },
+  "ncaaw": {
+    "complete_source_routes": [
+      {
+        "route": "sports/basketball_wncaab/events",
+        "source_sha256": "6b0b651427bbcb30b566aec08b7cb5c7aea18879a6ed96f256a92a75214d25d5",
+        "source_received_utc": "2026-12-08T18:06:49.286772Z",
+        "events": 5,
+        "matched_pregame_events": 4
+      },
+      {
+        "route": "sports/basketball_wncaab/odds",
+        "source_sha256": "4933b35eb357fef26c4a974468d040356bc095f602b9073fd69490db85fa10ba",
+        "source_received_utc": "2026-12-08T18:06:49.303557Z",
+        "events": 5,
+        "matched_pregame_events": 4
+      }
+    ],
+    "unique_discovered_events": 5,
+    "pregame_events_requested_with_alternates": 4,
+    "all_discovered_remaining": [
+      {
+        "id": "ea95821d9e25461550cffc5d5bb5c7fd",
+        "home_team": "Florida Atlantic Owls",
+        "away_team": "Stony Brook Seawolves",
+        "commence_time": "2026-12-08T16:00:00Z",
+        "status": "commence_time_already_passed"
+      }
+    ]
+  }
+}
