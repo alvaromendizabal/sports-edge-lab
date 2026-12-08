@@ -1,0 +1,59 @@
+{
+  "competition": "ncaaw",
+  "season": "2026\u201327",
+  "qualification_run": "20261208T030659580003Z",
+  "receipt_sha256": "eae161646c3984ecaf59eb6ca10f061030b8b89799b0eb013ca553525c505f41",
+  "archive_sha256": "f60bf51469f48f409dc1073c83c175a62d51db067fbfad355c73947593d1a5ba",
+  "verified_members": 3015,
+  "as_of": "2026-12-08T03:06:53.130261Z",
+  "source_game": "ncaaw:ncaa:contest:6646429",
+  "official_result_clock": "2026-12-08T03:05:55.314449Z",
+  "official_source_sha256": "8fbd86613bf30ea50c210bec75fe1e96e3a046e3b0f6102e1b3eae61263eec69",
+  "census_delta": {
+    "before": 1960,
+    "after": 1961
+  },
+  "provider_target_counts": {
+    "spread": 157,
+    "total": 289,
+    "winner": 179
+  },
+  "provider_gaps_before": 5255,
+  "provider_gaps_after": 5258,
+  "native_counts_before_and_after": {
+    "spread_certified": [
+      102,
+      102
+    ],
+    "spread_observed": [
+      374,
+      374
+    ],
+    "total_certified": [
+      71,
+      71
+    ],
+    "total_observed": [
+      377,
+      377
+    ],
+    "winner_verified": [
+      1559,
+      1559
+    ]
+  },
+  "original_issues_correct": {
+    "winner": 1,
+    "spread": 1,
+    "total": 0
+  },
+  "original_issues_graded_per_market": 1,
+  "new_provider_validation_grades": 0,
+  "new_certified_native_grades": 0,
+  "source_body_sha256": "aece012fc8d3197f0fc0d2a3d6bb6f11ee78810681137c6b4f0efdf0b08e0d80",
+  "original_issue_source_commit": "aa38c531bcc02bc4974290d025667195166672d2",
+  "source_body_snapshot": "2026-12-08T00:40:36Z",
+  "source_body_event_count": 0,
+  "provider_received_at": "2026-12-08T01:50:23.073076+00:00",
+  "three_market_rows_sha256": "78549bb701992cb5065b7079f80beb20df0e5ea4b5d68428ff185631a631e3f6"
+}
