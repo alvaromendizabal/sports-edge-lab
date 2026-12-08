@@ -1,0 +1,40 @@
+study,selection,season,panel,method,correct,graded,kalshi_correct,model_only,kalshi_only,both_correct,both_wrong,wilson_low,wilson_high,needed_for_70,direct,market_fallback,issue_class
+NCAA 152/153,regular season,2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fixed_curve,127,259,148,45,66,82,66,0.43005316279170885,0.5509239630299412,55,259,0,retrospective
+NCAA 152/153,playoffs,2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,control,148,259,148,0,0,148,111,0.5105490073767818,0.6302202615430075,34,0,259,retrospective
+NCAA 152/153,equal cohorts,2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,fixed_curve,127,259,148,45,66,82,66,0.43005316279170885,0.5509239630299412,55,259,0,retrospective
+NCAA 152/153,regular season,2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fixed_curve,167,338,184,62,79,105,92,0.441149360565557,0.5471493086075754,70,338,0,retrospective
+NCAA 152/153,playoffs,2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,control,184,338,184,0,0,184,154,0.4910831820176328,0.5966767991838747,53,0,338,retrospective
+NCAA 152/153,equal cohorts,2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fixed_curve,167,338,184,62,79,105,92,0.441149360565557,0.5471493086075754,70,338,0,retrospective
+NCAA 152/153,regular to playoffs,2025-26 playoffs,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,fixed_curve,23,43,23,8,8,15,12,0.38915640472313967,0.6748894229587816,8,,,retrospective
+NCAA 152/153,regular season,2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fixed_curve,70,126,72,8,10,62,46,0.4684260632059607,0.6393977407404616,19,126,0,retrospective
+NCAA 152/153,playoffs,2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,control,72,126,72,0,0,72,54,0.4841686100117482,0.6544619950622235,17,0,126,retrospective
+NCAA 152/153,equal cohorts,2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,fixed_half,71,126,72,4,5,67,50,0.47628657044780054,0.6469406340623964,18,126,0,retrospective
+NCAA 152/153,regular season,2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fixed_curve,189,338,193,23,27,166,122,0.5058712794979054,0.6111420287707712,48,337,1,retrospective
+NCAA 152/153,playoffs,2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,control,193,338,193,0,0,193,145,0.5177354676723975,0.6226805022500144,44,0,338,retrospective
+NCAA 152/153,equal cohorts,2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fixed_half,193,338,193,11,11,182,134,0.5177354676723975,0.6226805022500144,44,337,1,retrospective
+NCAA 152/153,regular to playoffs,2025-26 playoffs,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,fixed_curve,21,43,22,2,3,19,19,0.3461744754671859,0.632476915305507,10,,,retrospective
+NCAA 152/153,regular season,2026-27,displayed winner,fixed_half,226,340,226,0,0,226,114,0.6129322833163269,0.7127992337152058,12,339,1,retrospective
+NCAA 152/153,playoffs,2026-27,displayed winner,control,226,340,226,0,0,226,114,0.6129322833163269,0.7127992337152058,12,0,340,retrospective
+NCAA 152/153,equal cohorts,2026-27,displayed winner,fixed_half,226,340,226,0,0,226,114,0.6129322833163269,0.7127992337152058,12,339,1,retrospective
+NCAA 152/153,regular season,2026-27,positive size spread,fixed_curve,171,340,183,59,71,112,98,0.4500599534276341,0.5557566808050719,67,340,0,retrospective
+NCAA 152/153,playoffs,2026-27,positive size spread,control,183,340,183,0,0,183,157,0.4851118745093435,0.5905043705158336,55,0,340,retrospective
+NCAA 152/153,equal cohorts,2026-27,positive size spread,fixed_curve,171,340,183,59,71,112,98,0.4500599534276341,0.5557566808050719,67,340,0,retrospective
+NCAA 152/153,regular season,2026-27,positive size total,fixed_curve,190,340,194,25,29,165,121,0.5056799732294016,0.6106527114247172,48,340,0,retrospective
+NCAA 152/153,playoffs,2026-27,positive size total,control,194,340,194,0,0,194,146,0.5174737144626316,0.6221255071223111,44,0,340,retrospective
+NCAA 152/153,equal cohorts,2026-27,positive size total,fixed_half,193,340,194,12,13,181,134,0.5145224956989659,0.6192600916532708,45,340,0,retrospective
+NCAA 152/153,regular season,2026-27,positive size winner,fixed_half,225,337,225,0,0,225,112,0.615722214701234,0.7158102238435904,11,336,1,retrospective
+NCAA 152/153,playoffs,2026-27,positive size winner,control,225,337,225,0,0,225,112,0.615722214701234,0.7158102238435904,11,0,337,retrospective
+NCAA 152/153,equal cohorts,2026-27,positive size winner,fixed_half,225,337,225,0,0,225,112,0.615722214701234,0.7158102238435904,11,336,1,retrospective
+NCAA 152/153,regular season,2026-27,winner,fixed_half,225,338,225,0,0,225,113,0.6137748316895993,0.713862431462695,12,338,0,retrospective
+NCAA 152/153,playoffs,2026-27,winner,control,225,338,225,0,0,225,113,0.6137748316895993,0.713862431462695,12,0,338,retrospective
+NCAA 152/153,equal cohorts,2026-27,winner,fixed_half,225,338,225,0,0,225,113,0.6137748316895993,0.713862431462695,12,338,0,retrospective
+NCAA 152/153,regular to playoffs,2025-26 playoffs,winner,fixed_half,2,3,2,0,0,2,1,0.2076596008020477,0.9385080552796037,1,,,retrospective
+FBS weekly portfolio adaptation,earlier settled,2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,across three NFL families,133,259,148,23,38,110,88,0.4528912698330581,0.5737407540166317,49,,,retrospective
+FBS weekly portfolio adaptation,earlier settled,2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,across three NFL families,173,338,184,46,57,127,108,0.4587123684134692,0.5646902932402661,64,,,retrospective
+FBS weekly portfolio adaptation,earlier settled,2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,across three NFL families,72,126,72,14,14,58,40,0.4841686100117482,0.6544619950622235,17,,,retrospective
+FBS weekly portfolio adaptation,earlier settled,2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,across three NFL families,182,338,193,20,31,162,125,0.4851809618894357,0.590877688485204,55,,,retrospective
+FBS weekly portfolio adaptation,earlier settled,2026-27,displayed winner,across three NFL families,226,340,226,0,0,226,114,0.6129322833163269,0.7127992337152058,12,,,retrospective
+FBS weekly portfolio adaptation,earlier settled,2026-27,positive size spread,across three NFL families,181,340,183,43,45,138,114,0.4792517338825351,0.5847312426772301,57,,,retrospective
+FBS weekly portfolio adaptation,earlier settled,2026-27,positive size total,across three NFL families,194,340,194,15,15,179,131,0.5174737144626316,0.6221255071223111,44,,,retrospective
+FBS weekly portfolio adaptation,earlier settled,2026-27,positive size winner,across three NFL families,225,337,225,0,0,225,112,0.615722214701234,0.7158102238435904,11,,,retrospective
+FBS weekly portfolio adaptation,earlier settled,2026-27,winner,across three NFL families,221,338,225,5,9,216,108,0.6016554555993832,0.7025791458991761,16,,,retrospective

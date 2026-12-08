@@ -1,10 +1,54 @@
 {
   "day": "2026-12-08",
+  "matched_season_model_leaders": [
+    {
+      "accuracy": "0.6911764705882353",
+      "comparison": "best observed on identical completed contracts",
+      "correct": "235",
+      "earlier_archive_tied_settings": "0",
+      "graded": "340",
+      "kalshi_correct": "226",
+      "market": "winner",
+      "method": "208/weekly_family_only",
+      "model": "Weekly market-residual model using equally weighted archived family probabilities",
+      "needed_for_70": "3",
+      "predictive_champion": "unproven",
+      "tied_methods": "208/weekly_family_only | 208/weekly_full"
+    },
+    {
+      "accuracy": "0.5764705882352941",
+      "comparison": "best observed on identical completed contracts",
+      "correct": "196",
+      "earlier_archive_tied_settings": "1",
+      "graded": "340",
+      "kalshi_correct": "185",
+      "market": "spread",
+      "method": "nfl_team_tail_8_s5_half_market",
+      "model": "NFL team-scoring tail, half market",
+      "needed_for_70": "42",
+      "predictive_champion": "unproven",
+      "tied_methods": "nfl_team_tail_8_s5_half_market"
+    },
+    {
+      "accuracy": "0.6",
+      "comparison": "best observed on identical completed contracts",
+      "correct": "204",
+      "earlier_archive_tied_settings": "3",
+      "graded": "340",
+      "kalshi_correct": "195",
+      "market": "total",
+      "method": "missing_half_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478",
+      "model": "XGBoost (B095_BB_REST_ONLY, T−60) with half-market curve fallback",
+      "needed_for_70": "34",
+      "predictive_champion": "unproven",
+      "tied_methods": "missing_half_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478"
+    }
+  ],
   "official_finals": 340,
-  "report_as_of_utc": "2026-12-08T19:21:42.783026Z",
-  "return_sha256": "0420c21a6c43506491b7910dc3d34eacac4f1c0adb961953800890870954ec66",
-  "run_id": "20261208T191835.730115Z-6aad3b",
-  "scorecard_sha256": "8f21f20d3ade8c714d58b0b8465d3626ddf848183e3572cfea25759a0478c7a1",
+  "report_as_of_utc": "2026-12-08T20:25:59.940239Z",
+  "return_sha256": "223284f8e0de3139d0e85429c3e390b0b4ddb3008b5d4a297964c5ff7f7468b6",
+  "run_id": "20261208T202238.547884Z-3163cf",
+  "scorecard_sha256": "1c77788bbb5be856de9022d8282adaf771200f7394fceeefd0e8c948683b5ef7",
   "scores": [
     {
       "additional_correct_for_70pct": "36",

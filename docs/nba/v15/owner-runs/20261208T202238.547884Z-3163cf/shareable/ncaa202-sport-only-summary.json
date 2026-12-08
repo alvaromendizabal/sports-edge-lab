@@ -1,0 +1,55 @@
+{
+  "base_refits": 0,
+  "cards": [
+    {
+      "cold": 21,
+      "cold_correct": 9,
+      "correct": 205,
+      "direct": 319,
+      "direct_correct": 196,
+      "graded": 340,
+      "kalshi_correct": 226,
+      "kalshi_only": 44,
+      "market": "winner",
+      "model_only": 23
+    },
+    {
+      "cold": 21,
+      "cold_correct": 7,
+      "correct": 163,
+      "direct": 319,
+      "direct_correct": 156,
+      "graded": 340,
+      "kalshi_correct": 185,
+      "kalshi_only": 93,
+      "market": "spread",
+      "model_only": 71
+    },
+    {
+      "cold": 21,
+      "cold_correct": 6,
+      "correct": 164,
+      "direct": 319,
+      "direct_correct": 158,
+      "graded": 340,
+      "kalshi_correct": 195,
+      "kalshi_only": 96,
+      "market": "total",
+      "model_only": 65
+    }
+  ],
+  "completed_fixtures": 340,
+  "contracts_graded": 1020,
+  "independent_issues": 0,
+  "missing_selected_price_contracts": 0,
+  "proven_predictive_champion": null,
+  "registration": "NBA_V15_NCAA_201_202_SPORT_ONLY_FALLBACK_R1",
+  "tested_stages": [
+    "saved sport forecast",
+    "designated home or under cold fallback"
+  ],
+  "upstream_rows": [
+    201,
+    202
+  ]
+}

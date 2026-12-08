@@ -1,0 +1,546 @@
+earlier_settlements,earliest_cutoff_utc,latest_prior_settlement,market,nomination,reason,season,selector,week
+0,2025-04-15T23:15:00+00:00,,winner,fixed_native_market,warmup,2024-25,original,1
+0,2025-04-15T23:15:00+00:00,,winner,fixed_native_market,warmup,2024-25,sport_only,1
+0,2025-04-15T23:15:00+00:00,,winner,fixed_native_market,warmup,2024-25,hybrid,1
+0,2025-04-15T23:15:00+00:00,,winner,fixed_native_market,warmup,2024-25,unrestricted,1
+8,2025-04-21T23:15:00+00:00,2025-04-20T22:11:55.77783Z,winner,fixed_native_market,warmup,2024-25,original,2
+8,2025-04-21T23:15:00+00:00,2025-04-20T22:11:55.77783Z,winner,fixed_native_market,warmup,2024-25,sport_only,2
+8,2025-04-21T23:15:00+00:00,2025-04-20T22:11:55.77783Z,winner,fixed_native_market,warmup,2024-25,hybrid,2
+8,2025-04-21T23:15:00+00:00,2025-04-20T22:11:55.77783Z,winner,fixed_native_market,warmup,2024-25,unrestricted,2
+23,2025-04-28T23:15:00+00:00,2025-04-28T04:24:44.933538Z,winner,fixed_native_market,warmup,2024-25,original,3
+23,2025-04-28T23:15:00+00:00,2025-04-28T04:24:44.933538Z,winner,fixed_native_market,warmup,2024-25,sport_only,3
+23,2025-04-28T23:15:00+00:00,2025-04-28T04:24:44.933538Z,winner,fixed_native_market,warmup,2024-25,hybrid,3
+23,2025-04-28T23:15:00+00:00,2025-04-28T04:24:44.933538Z,winner,fixed_native_market,warmup,2024-25,unrestricted,3
+34,2025-05-06T01:15:00+00:00,2025-05-05T00:42:37.15477Z,winner,fixed_native_market,warmup,2024-25,original,4
+34,2025-05-06T01:15:00+00:00,2025-05-05T00:42:37.15477Z,winner,fixed_native_market,warmup,2024-25,sport_only,4
+34,2025-05-06T01:15:00+00:00,2025-05-05T00:42:37.15477Z,winner,fixed_native_market,warmup,2024-25,hybrid,4
+34,2025-05-06T01:15:00+00:00,2025-05-05T00:42:37.15477Z,winner,fixed_native_market,warmup,2024-25,unrestricted,4
+44,2025-05-12T23:15:00+00:00,2025-05-12T03:04:44.288257Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,original,5
+44,2025-05-12T23:15:00+00:00,2025-05-12T03:04:44.288257Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_calibrated_1_3/5_original,earlier settled accuracy and Brier,2024-25,sport_only,5
+44,2025-05-12T23:15:00+00:00,2025-05-12T03:04:44.288257Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,hybrid,5
+44,2025-05-12T23:15:00+00:00,2025-05-12T03:04:44.288257Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,unrestricted,5
+51,2025-05-21T00:15:00+00:00,2025-05-17T02:53:06.098379Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,original,6
+51,2025-05-21T00:15:00+00:00,2025-05-17T02:53:06.098379Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_calibrated_1_3/5_original,earlier settled accuracy and Brier,2024-25,sport_only,6
+51,2025-05-21T00:15:00+00:00,2025-05-17T02:53:06.098379Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,hybrid,6
+51,2025-05-21T00:15:00+00:00,2025-05-17T02:53:06.098379Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,unrestricted,6
+57,2025-05-27T00:15:00+00:00,2025-05-26T03:04:30.365455Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,original,7
+57,2025-05-27T00:15:00+00:00,2025-05-26T03:04:30.365455Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_calibrated_1_3/5_original,earlier settled accuracy and Brier,2024-25,sport_only,7
+57,2025-05-27T00:15:00+00:00,2025-05-26T03:04:30.365455Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,hybrid,7
+57,2025-05-27T00:15:00+00:00,2025-05-26T03:04:30.365455Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,unrestricted,7
+62,2025-06-06T00:15:00+00:00,2025-06-01T02:52:42.577269Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,original,8
+62,2025-06-06T00:15:00+00:00,2025-06-01T02:52:42.577269Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_calibrated_1_3/5_original,earlier settled accuracy and Brier,2024-25,sport_only,8
+62,2025-06-06T00:15:00+00:00,2025-06-01T02:52:42.577269Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,hybrid,8
+62,2025-06-06T00:15:00+00:00,2025-06-01T02:52:42.577269Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,unrestricted,8
+64,2025-06-12T00:15:00+00:00,2025-06-09T02:57:27.331214Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,original,9
+64,2025-06-12T00:15:00+00:00,2025-06-09T02:57:27.331214Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_calibrated_1_3/5_original,earlier settled accuracy and Brier,2024-25,sport_only,9
+64,2025-06-12T00:15:00+00:00,2025-06-09T02:57:27.331214Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,hybrid,9
+64,2025-06-12T00:15:00+00:00,2025-06-09T02:57:27.331214Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,unrestricted,9
+66,2025-06-17T00:15:00+00:00,2025-06-14T03:59:51.502537Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,original,10
+66,2025-06-17T00:15:00+00:00,2025-06-14T03:59:51.502537Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_calibrated_1_3/5_original,earlier settled accuracy and Brier,2024-25,sport_only,10
+66,2025-06-17T00:15:00+00:00,2025-06-14T03:59:51.502537Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,hybrid,10
+66,2025-06-17T00:15:00+00:00,2025-06-14T03:59:51.502537Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2024-25,unrestricted,10
+0,2025-10-21T23:15:00+00:00,,winner,fixed_native_market,warmup,2025-26,original,1
+0,2025-10-21T23:15:00+00:00,,winner,fixed_native_market,warmup,2025-26,sport_only,1
+0,2025-10-21T23:15:00+00:00,,winner,fixed_native_market,warmup,2025-26,hybrid,1
+0,2025-10-21T23:15:00+00:00,,winner,fixed_native_market,warmup,2025-26,unrestricted,1
+37,2025-10-27T22:45:00+00:00,2025-10-27T04:09:53.690744Z,winner,fixed_native_market,warmup,2025-26,original,2
+37,2025-10-27T22:45:00+00:00,2025-10-27T04:09:53.690744Z,winner,fixed_native_market,warmup,2025-26,sport_only,2
+37,2025-10-27T22:45:00+00:00,2025-10-27T04:09:53.690744Z,winner,fixed_native_market,warmup,2025-26,hybrid,2
+37,2025-10-27T22:45:00+00:00,2025-10-27T04:09:53.690744Z,winner,fixed_native_market,warmup,2025-26,unrestricted,2
+84,2025-11-03T23:45:00+00:00,2025-11-03T05:29:18.243358Z,winner,fixed_native_market,warmup,2025-26,original,3
+84,2025-11-03T23:45:00+00:00,2025-11-03T05:29:18.243358Z,winner,fixed_native_market,warmup,2025-26,sport_only,3
+84,2025-11-03T23:45:00+00:00,2025-11-03T05:29:18.243358Z,winner,fixed_native_market,warmup,2025-26,hybrid,3
+84,2025-11-03T23:45:00+00:00,2025-11-03T05:29:18.243358Z,winner,fixed_native_market,warmup,2025-26,unrestricted,3
+130,2025-11-10T23:45:00+00:00,2025-11-10T05:13:45.99823Z,winner,fixed_native_market,warmup,2025-26,original,4
+130,2025-11-10T23:45:00+00:00,2025-11-10T05:13:45.99823Z,winner,fixed_native_market,warmup,2025-26,sport_only,4
+130,2025-11-10T23:45:00+00:00,2025-11-10T05:13:45.99823Z,winner,fixed_native_market,warmup,2025-26,hybrid,4
+130,2025-11-10T23:45:00+00:00,2025-11-10T05:13:45.99823Z,winner,fixed_native_market,warmup,2025-26,unrestricted,4
+178,2025-11-17T23:45:00+00:00,2025-11-17T04:48:48.454779Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,5
+178,2025-11-17T23:45:00+00:00,2025-11-17T04:48:48.454779Z,winner,nba_nfl_fixed_ae1d36643278a128f538e56ab5127b2728d0b5629d6291bfe30518336040a535_calibrated_1_2/5_original,earlier settled accuracy and Brier,2025-26,sport_only,5
+178,2025-11-17T23:45:00+00:00,2025-11-17T04:48:48.454779Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,5
+178,2025-11-17T23:45:00+00:00,2025-11-17T04:48:48.454779Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,5
+224,2025-11-24T23:45:00+00:00,2025-11-24T04:03:51.458719Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,6
+224,2025-11-24T23:45:00+00:00,2025-11-24T04:03:51.458719Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,6
+224,2025-11-24T23:45:00+00:00,2025-11-24T04:03:51.458719Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,6
+224,2025-11-24T23:45:00+00:00,2025-11-24T04:03:51.458719Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,6
+270,2025-12-01T23:45:00+00:00,2025-12-01T05:18:55.536583Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,7
+270,2025-12-01T23:45:00+00:00,2025-12-01T05:18:55.536583Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,7
+270,2025-12-01T23:45:00+00:00,2025-12-01T05:18:55.536583Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,7
+270,2025-12-01T23:45:00+00:00,2025-12-01T05:18:55.536583Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,7
+321,2025-12-08T23:45:00+00:00,2025-12-08T03:53:54.556737Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,8
+321,2025-12-08T23:45:00+00:00,2025-12-08T03:53:54.556737Z,winner,nba_nfl_fixed_207aea1d67037bc95c4e368611f0dd9527832b5bf94fa7aa2f7f1db61b04c635_calibrated_1_1/2_original,earlier settled accuracy and Brier,2025-26,sport_only,8
+321,2025-12-08T23:45:00+00:00,2025-12-08T03:53:54.556737Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,8
+321,2025-12-08T23:45:00+00:00,2025-12-08T03:53:54.556737Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,8
+322,2025-12-18T00:45:00+00:00,2025-12-09T02:49:02.456825Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,9
+322,2025-12-18T00:45:00+00:00,2025-12-09T02:49:02.456825Z,winner,nba_nfl_fixed_207aea1d67037bc95c4e368611f0dd9527832b5bf94fa7aa2f7f1db61b04c635_calibrated_1_1/2_original,earlier settled accuracy and Brier,2025-26,sport_only,9
+322,2025-12-18T00:45:00+00:00,2025-12-09T02:49:02.456825Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,9
+322,2025-12-18T00:45:00+00:00,2025-12-09T02:49:02.456825Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,9
+354,2025-12-22T23:45:00+00:00,2025-12-22T06:09:29.402067Z,winner,nba_nfl_fixed_2901b1f4f17f490e8b7347b6f8b934eb4717201189b6858bf54641469c06cf51_calibrated_1/2_9/20_original,earlier settled accuracy and Brier,2025-26,original,10
+354,2025-12-22T23:45:00+00:00,2025-12-22T06:09:29.402067Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,10
+354,2025-12-22T23:45:00+00:00,2025-12-22T06:09:29.402067Z,winner,nba_nfl_fixed_2901b1f4f17f490e8b7347b6f8b934eb4717201189b6858bf54641469c06cf51_calibrated_1/2_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,10
+354,2025-12-22T23:45:00+00:00,2025-12-22T06:09:29.402067Z,winner,nba_nfl_fixed_2901b1f4f17f490e8b7347b6f8b934eb4717201189b6858bf54641469c06cf51_calibrated_1/2_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,10
+401,2025-12-29T23:45:00+00:00,2025-12-29T05:24:49.349098Z,winner,nba_nfl_fixed_2901b1f4f17f490e8b7347b6f8b934eb4717201189b6858bf54641469c06cf51_calibrated_1/2_9/20_original,earlier settled accuracy and Brier,2025-26,original,11
+401,2025-12-29T23:45:00+00:00,2025-12-29T05:24:49.349098Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,11
+401,2025-12-29T23:45:00+00:00,2025-12-29T05:24:49.349098Z,winner,nba_nfl_fixed_2901b1f4f17f490e8b7347b6f8b934eb4717201189b6858bf54641469c06cf51_calibrated_1/2_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,11
+401,2025-12-29T23:45:00+00:00,2025-12-29T05:24:49.349098Z,winner,nba_nfl_fixed_2901b1f4f17f490e8b7347b6f8b934eb4717201189b6858bf54641469c06cf51_calibrated_1/2_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,11
+453,2026-01-05T23:45:00+00:00,2026-01-05T05:34:01.528554Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_raw_1/2_1/2_original,earlier settled accuracy and Brier,2025-26,original,12
+453,2026-01-05T23:45:00+00:00,2026-01-05T05:34:01.528554Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,12
+453,2026-01-05T23:45:00+00:00,2026-01-05T05:34:01.528554Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_raw_1/2_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,12
+453,2026-01-05T23:45:00+00:00,2026-01-05T05:34:01.528554Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_raw_1/2_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,12
+507,2026-01-12T23:45:00+00:00,2026-01-12T05:18:57.957176Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_raw_1/2_1/2_original,earlier settled accuracy and Brier,2025-26,original,13
+507,2026-01-12T23:45:00+00:00,2026-01-12T05:18:57.957176Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,13
+507,2026-01-12T23:45:00+00:00,2026-01-12T05:18:57.957176Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_raw_1/2_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,13
+507,2026-01-12T23:45:00+00:00,2026-01-12T05:18:57.957176Z,winner,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_raw_1/2_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,13
+554,2026-01-19T17:45:00+00:00,2026-01-19T05:02:21.226442Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/2_1/2_original,earlier settled accuracy and Brier,2025-26,original,14
+554,2026-01-19T17:45:00+00:00,2026-01-19T05:02:21.226442Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,14
+554,2026-01-19T17:45:00+00:00,2026-01-19T05:02:21.226442Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/2_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,14
+554,2026-01-19T17:45:00+00:00,2026-01-19T05:02:21.226442Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/2_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,14
+597,2026-01-26T18:15:00+00:00,2026-01-26T04:32:00.127965Z,winner,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,15
+597,2026-01-26T18:15:00+00:00,2026-01-26T04:32:00.127965Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,15
+597,2026-01-26T18:15:00+00:00,2026-01-26T04:32:00.127965Z,winner,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,15
+597,2026-01-26T18:15:00+00:00,2026-01-26T04:32:00.127965Z,winner,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,15
+646,2026-02-02T19:45:00+00:00,2026-02-02T05:11:37.551259Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,16
+646,2026-02-02T19:45:00+00:00,2026-02-02T05:11:37.551259Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,16
+646,2026-02-02T19:45:00+00:00,2026-02-02T05:11:37.551259Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,16
+646,2026-02-02T19:45:00+00:00,2026-02-02T05:11:37.551259Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,16
+695,2026-02-09T23:45:00+00:00,2026-02-08T22:56:06.64826Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,17
+695,2026-02-09T23:45:00+00:00,2026-02-08T22:56:06.64826Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,17
+695,2026-02-09T23:45:00+00:00,2026-02-08T22:56:06.64826Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,17
+695,2026-02-09T23:45:00+00:00,2026-02-08T22:56:06.64826Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,17
+725,2026-02-19T23:45:00+00:00,2026-02-13T05:39:01.690752Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,18
+725,2026-02-19T23:45:00+00:00,2026-02-13T05:39:01.690752Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,18
+725,2026-02-19T23:45:00+00:00,2026-02-13T05:39:01.690752Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,18
+725,2026-02-19T23:45:00+00:00,2026-02-13T05:39:01.690752Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,18
+759,2026-02-23T23:45:00+00:00,2026-02-23T04:51:56.913688Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,19
+759,2026-02-23T23:45:00+00:00,2026-02-23T04:51:56.913688Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,19
+759,2026-02-23T23:45:00+00:00,2026-02-23T04:51:56.913688Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,19
+759,2026-02-23T23:45:00+00:00,2026-02-23T04:51:56.913688Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,19
+804,2026-03-02T23:45:00+00:00,2026-03-02T05:05:26.94489Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,20
+804,2026-03-02T23:45:00+00:00,2026-03-02T05:05:26.94489Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,20
+804,2026-03-02T23:45:00+00:00,2026-03-02T05:05:26.94489Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,20
+804,2026-03-02T23:45:00+00:00,2026-03-02T05:05:26.94489Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,20
+852,2026-03-09T22:45:00+00:00,2026-03-09T04:47:29.014024Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,21
+852,2026-03-09T22:45:00+00:00,2026-03-09T04:47:29.014024Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,21
+852,2026-03-09T22:45:00+00:00,2026-03-09T04:47:29.014024Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,21
+852,2026-03-09T22:45:00+00:00,2026-03-09T04:47:29.014024Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,21
+902,2026-03-16T22:45:00+00:00,2026-03-16T04:35:40.017411Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,22
+902,2026-03-16T22:45:00+00:00,2026-03-16T04:35:40.017411Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,22
+902,2026-03-16T22:45:00+00:00,2026-03-16T04:35:40.017411Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,22
+902,2026-03-16T22:45:00+00:00,2026-03-16T04:35:40.017411Z,winner,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,22
+950,2026-03-23T22:45:00+00:00,2026-03-23T03:57:31.054883Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,23
+950,2026-03-23T22:45:00+00:00,2026-03-23T03:57:31.054883Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,23
+950,2026-03-23T22:45:00+00:00,2026-03-23T03:57:31.054883Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,23
+950,2026-03-23T22:45:00+00:00,2026-03-23T03:57:31.054883Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,23
+990,2026-03-30T22:45:00+00:00,2026-03-30T02:25:38.307072Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,24
+990,2026-03-30T22:45:00+00:00,2026-03-30T02:25:38.307072Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,24
+990,2026-03-30T22:45:00+00:00,2026-03-30T02:25:38.307072Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,24
+990,2026-03-30T22:45:00+00:00,2026-03-30T02:25:38.307072Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,24
+1024,2026-04-06T22:45:00+00:00,2026-04-06T03:43:23.517374Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,25
+1024,2026-04-06T22:45:00+00:00,2026-04-06T03:43:23.517374Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,25
+1024,2026-04-06T22:45:00+00:00,2026-04-06T03:43:23.517374Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,25
+1024,2026-04-06T22:45:00+00:00,2026-04-06T03:43:23.517374Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,25
+1053,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.37805Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,26
+1053,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.37805Z,winner,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,26
+1053,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.37805Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,26
+1053,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.37805Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,26
+0,2025-10-21T23:15:00+00:00,,spread,fixed_native_market,warmup,2025-26,original,1
+0,2025-10-21T23:15:00+00:00,,spread,fixed_native_market,warmup,2025-26,sport_only,1
+0,2025-10-21T23:15:00+00:00,,spread,fixed_native_market,warmup,2025-26,hybrid,1
+0,2025-10-21T23:15:00+00:00,,spread,fixed_native_market,warmup,2025-26,unrestricted,1
+32,2025-10-27T22:45:00+00:00,2025-10-27T04:06:31.463764Z,spread,fixed_native_market,warmup,2025-26,original,2
+32,2025-10-27T22:45:00+00:00,2025-10-27T04:06:31.463764Z,spread,fixed_native_market,warmup,2025-26,sport_only,2
+32,2025-10-27T22:45:00+00:00,2025-10-27T04:06:31.463764Z,spread,fixed_native_market,warmup,2025-26,hybrid,2
+32,2025-10-27T22:45:00+00:00,2025-10-27T04:06:31.463764Z,spread,fixed_native_market,warmup,2025-26,unrestricted,2
+72,2025-11-03T23:45:00+00:00,2025-11-03T05:25:56.179501Z,spread,fixed_native_market,warmup,2025-26,original,3
+72,2025-11-03T23:45:00+00:00,2025-11-03T05:25:56.179501Z,spread,fixed_native_market,warmup,2025-26,sport_only,3
+72,2025-11-03T23:45:00+00:00,2025-11-03T05:25:56.179501Z,spread,fixed_native_market,warmup,2025-26,hybrid,3
+72,2025-11-03T23:45:00+00:00,2025-11-03T05:25:56.179501Z,spread,fixed_native_market,warmup,2025-26,unrestricted,3
+118,2025-11-10T23:45:00+00:00,2025-11-10T05:10:25.765096Z,spread,fixed_native_market,warmup,2025-26,original,4
+118,2025-11-10T23:45:00+00:00,2025-11-10T05:10:25.765096Z,spread,fixed_native_market,warmup,2025-26,sport_only,4
+118,2025-11-10T23:45:00+00:00,2025-11-10T05:10:25.765096Z,spread,fixed_native_market,warmup,2025-26,hybrid,4
+118,2025-11-10T23:45:00+00:00,2025-11-10T05:10:25.765096Z,spread,fixed_native_market,warmup,2025-26,unrestricted,4
+165,2025-11-17T23:45:00+00:00,2025-11-17T04:45:27.240598Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_calibrated_3/4_2/5_original,earlier settled accuracy and Brier,2025-26,original,5
+165,2025-11-17T23:45:00+00:00,2025-11-17T04:45:27.240598Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,5
+165,2025-11-17T23:45:00+00:00,2025-11-17T04:45:27.240598Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_calibrated_3/4_2/5_original,earlier settled accuracy and Brier,2025-26,hybrid,5
+165,2025-11-17T23:45:00+00:00,2025-11-17T04:45:27.240598Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_calibrated_3/4_2/5_original,earlier settled accuracy and Brier,2025-26,unrestricted,5
+210,2025-11-24T23:45:00+00:00,2025-11-24T04:00:32.582217Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_calibrated_3/4_2/5_original,earlier settled accuracy and Brier,2025-26,original,6
+210,2025-11-24T23:45:00+00:00,2025-11-24T04:00:32.582217Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,6
+210,2025-11-24T23:45:00+00:00,2025-11-24T04:00:32.582217Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_calibrated_3/4_2/5_original,earlier settled accuracy and Brier,2025-26,hybrid,6
+210,2025-11-24T23:45:00+00:00,2025-11-24T04:00:32.582217Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_calibrated_3/4_2/5_original,earlier settled accuracy and Brier,2025-26,unrestricted,6
+254,2025-12-01T23:45:00+00:00,2025-12-01T05:15:32.82398Z,spread,nba_nfl_fixed_207aea1d67037bc95c4e368611f0dd9527832b5bf94fa7aa2f7f1db61b04c635_raw_1/2_11/20_original,earlier settled accuracy and Brier,2025-26,original,7
+254,2025-12-01T23:45:00+00:00,2025-12-01T05:15:32.82398Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,7
+254,2025-12-01T23:45:00+00:00,2025-12-01T05:15:32.82398Z,spread,nba_nfl_fixed_207aea1d67037bc95c4e368611f0dd9527832b5bf94fa7aa2f7f1db61b04c635_raw_1/2_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,7
+254,2025-12-01T23:45:00+00:00,2025-12-01T05:15:32.82398Z,spread,nba_nfl_fixed_207aea1d67037bc95c4e368611f0dd9527832b5bf94fa7aa2f7f1db61b04c635_raw_1/2_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,7
+300,2025-12-08T23:45:00+00:00,2025-12-08T03:50:37.400995Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_raw_3/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,8
+300,2025-12-08T23:45:00+00:00,2025-12-08T03:50:37.400995Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,8
+300,2025-12-08T23:45:00+00:00,2025-12-08T03:50:37.400995Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_raw_3/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,8
+300,2025-12-08T23:45:00+00:00,2025-12-08T03:50:37.400995Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_raw_3/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,8
+301,2025-12-18T00:45:00+00:00,2025-12-09T02:46:14.152785Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_raw_3/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,9
+301,2025-12-18T00:45:00+00:00,2025-12-09T02:46:14.152785Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,9
+301,2025-12-18T00:45:00+00:00,2025-12-09T02:46:14.152785Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_raw_3/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,9
+301,2025-12-18T00:45:00+00:00,2025-12-09T02:46:14.152785Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_raw_3/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,9
+331,2025-12-22T23:45:00+00:00,2025-12-22T02:55:49.199255Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,original,10
+331,2025-12-22T23:45:00+00:00,2025-12-22T02:55:49.199255Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,10
+331,2025-12-22T23:45:00+00:00,2025-12-22T02:55:49.199255Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_raw_3/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,10
+331,2025-12-22T23:45:00+00:00,2025-12-22T02:55:49.199255Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,unrestricted,10
+378,2025-12-29T23:45:00+00:00,2025-12-29T05:21:33.333191Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,original,11
+378,2025-12-29T23:45:00+00:00,2025-12-29T05:21:33.333191Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,11
+378,2025-12-29T23:45:00+00:00,2025-12-29T05:21:33.333191Z,spread,nba_nfl_fixed_207aea1d67037bc95c4e368611f0dd9527832b5bf94fa7aa2f7f1db61b04c635_raw_1/2_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,11
+378,2025-12-29T23:45:00+00:00,2025-12-29T05:21:33.333191Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,unrestricted,11
+431,2026-01-05T23:45:00+00:00,2026-01-05T05:30:40.364144Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,original,12
+431,2026-01-05T23:45:00+00:00,2026-01-05T05:30:40.364144Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,12
+431,2026-01-05T23:45:00+00:00,2026-01-05T05:30:40.364144Z,spread,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_raw_1/2_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,12
+431,2026-01-05T23:45:00+00:00,2026-01-05T05:30:40.364144Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,12
+481,2026-01-12T23:45:00+00:00,2026-01-12T05:15:47.635749Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,original,13
+481,2026-01-12T23:45:00+00:00,2026-01-12T05:15:47.635749Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,13
+481,2026-01-12T23:45:00+00:00,2026-01-12T05:15:47.635749Z,spread,nba_nfl_fixed_207aea1d67037bc95c4e368611f0dd9527832b5bf94fa7aa2f7f1db61b04c635_raw_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,13
+481,2026-01-12T23:45:00+00:00,2026-01-12T05:15:47.635749Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,13
+528,2026-01-19T17:45:00+00:00,2026-01-19T05:02:20.907922Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,original,14
+528,2026-01-19T17:45:00+00:00,2026-01-19T05:02:20.907922Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,14
+528,2026-01-19T17:45:00+00:00,2026-01-19T05:02:20.907922Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_raw_1/2_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,14
+528,2026-01-19T17:45:00+00:00,2026-01-19T05:02:20.907922Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,14
+572,2026-01-26T18:15:00+00:00,2026-01-26T04:32:10.018006Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_raw_1/2_11/20_original,earlier settled accuracy and Brier,2025-26,original,15
+572,2026-01-26T18:15:00+00:00,2026-01-26T04:32:10.018006Z,spread,nba_nfl_fixed_8a8ba5fb5660acf9e1d298311d849b106be404bc5c0bebf00a9420dca952f90d_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,15
+572,2026-01-26T18:15:00+00:00,2026-01-26T04:32:10.018006Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_raw_1/2_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,15
+572,2026-01-26T18:15:00+00:00,2026-01-26T04:32:10.018006Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_raw_1/2_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,15
+620,2026-02-02T19:45:00+00:00,2026-02-02T05:11:36.987076Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,original,16
+620,2026-02-02T19:45:00+00:00,2026-02-02T05:11:36.987076Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,16
+620,2026-02-02T19:45:00+00:00,2026-02-02T05:11:36.987076Z,spread,nba_nfl_fixed_282cbc1b92fe6127d4877b250c0b5d9e7488bf6342f1ecd9322a367584396322_raw_1/2_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,16
+620,2026-02-02T19:45:00+00:00,2026-02-02T05:11:36.987076Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,unrestricted,16
+666,2026-02-09T23:45:00+00:00,2026-02-08T22:56:05.969604Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,original,17
+666,2026-02-09T23:45:00+00:00,2026-02-08T22:56:05.969604Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,17
+666,2026-02-09T23:45:00+00:00,2026-02-08T22:56:05.969604Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,hybrid,17
+666,2026-02-09T23:45:00+00:00,2026-02-08T22:56:05.969604Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,unrestricted,17
+689,2026-02-19T23:45:00+00:00,2026-02-13T05:39:00.925779Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,original,18
+689,2026-02-19T23:45:00+00:00,2026-02-13T05:39:00.925779Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1_11/20_original,earlier settled accuracy and Brier,2025-26,sport_only,18
+689,2026-02-19T23:45:00+00:00,2026-02-13T05:39:00.925779Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,hybrid,18
+689,2026-02-19T23:45:00+00:00,2026-02-13T05:39:00.925779Z,spread,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,18
+723,2026-02-23T23:45:00+00:00,2026-02-23T04:51:26.624287Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,original,19
+723,2026-02-23T23:45:00+00:00,2026-02-23T04:51:26.624287Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,19
+723,2026-02-23T23:45:00+00:00,2026-02-23T04:51:26.624287Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,hybrid,19
+723,2026-02-23T23:45:00+00:00,2026-02-23T04:51:26.624287Z,spread,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,19
+769,2026-03-02T23:45:00+00:00,2026-03-02T05:05:07.091941Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,original,20
+769,2026-03-02T23:45:00+00:00,2026-03-02T05:05:07.091941Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,20
+769,2026-03-02T23:45:00+00:00,2026-03-02T05:05:07.091941Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_raw_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,hybrid,20
+769,2026-03-02T23:45:00+00:00,2026-03-02T05:05:07.091941Z,spread,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,20
+817,2026-03-09T22:45:00+00:00,2026-03-09T04:47:08.698092Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,21
+817,2026-03-09T22:45:00+00:00,2026-03-09T04:47:08.698092Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,21
+817,2026-03-09T22:45:00+00:00,2026-03-09T04:47:08.698092Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,21
+817,2026-03-09T22:45:00+00:00,2026-03-09T04:47:08.698092Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,21
+866,2026-03-16T22:45:00+00:00,2026-03-16T04:35:09.720927Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,22
+866,2026-03-16T22:45:00+00:00,2026-03-16T04:35:09.720927Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,22
+866,2026-03-16T22:45:00+00:00,2026-03-16T04:35:09.720927Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,22
+866,2026-03-16T22:45:00+00:00,2026-03-16T04:35:09.720927Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,22
+914,2026-03-23T22:45:00+00:00,2026-03-23T03:57:10.880987Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,23
+914,2026-03-23T22:45:00+00:00,2026-03-23T03:57:10.880987Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,23
+914,2026-03-23T22:45:00+00:00,2026-03-23T03:57:10.880987Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,23
+914,2026-03-23T22:45:00+00:00,2026-03-23T03:57:10.880987Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,23
+961,2026-03-30T22:45:00+00:00,2026-03-30T02:25:15.260862Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,24
+961,2026-03-30T22:45:00+00:00,2026-03-30T02:25:15.260862Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,24
+961,2026-03-30T22:45:00+00:00,2026-03-30T02:25:15.260862Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,24
+961,2026-03-30T22:45:00+00:00,2026-03-30T02:25:15.260862Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,24
+993,2026-04-06T22:45:00+00:00,2026-04-06T04:52:43.542194Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,25
+993,2026-04-06T22:45:00+00:00,2026-04-06T04:52:43.542194Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,25
+993,2026-04-06T22:45:00+00:00,2026-04-06T04:52:43.542194Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,25
+993,2026-04-06T22:45:00+00:00,2026-04-06T04:52:43.542194Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,25
+1025,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.166078Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,26
+1025,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.166078Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,26
+1025,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.166078Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,26
+1025,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.166078Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,26
+1033,2026-04-20T22:45:00+00:00,2026-04-20T01:22:18.943217Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,27
+1033,2026-04-20T22:45:00+00:00,2026-04-20T01:22:18.943217Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,27
+1033,2026-04-20T22:45:00+00:00,2026-04-20T01:22:18.943217Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,27
+1033,2026-04-20T22:45:00+00:00,2026-04-20T01:22:18.943217Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,27
+1046,2026-04-28T01:15:00+00:00,2026-04-27T04:29:10.121263Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,28
+1046,2026-04-28T01:15:00+00:00,2026-04-27T04:29:10.121263Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,28
+1046,2026-04-28T01:15:00+00:00,2026-04-27T04:29:10.121263Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,28
+1046,2026-04-28T01:15:00+00:00,2026-04-27T04:29:10.121263Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,28
+1055,2026-05-05T01:15:00+00:00,2026-05-04T02:43:11.649663Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,29
+1055,2026-05-05T01:15:00+00:00,2026-05-04T02:43:11.649663Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,29
+1055,2026-05-05T01:15:00+00:00,2026-05-04T02:43:11.649663Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,29
+1055,2026-05-05T01:15:00+00:00,2026-05-04T02:43:11.649663Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,29
+1061,2026-05-12T02:15:00+00:00,2026-05-11T02:28:56.175682Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,30
+1061,2026-05-12T02:15:00+00:00,2026-05-11T02:28:56.175682Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,30
+1061,2026-05-12T02:15:00+00:00,2026-05-11T02:28:56.175682Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,30
+1061,2026-05-12T02:15:00+00:00,2026-05-11T02:28:56.175682Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,30
+1065,2026-05-19T23:45:00+00:00,2026-05-18T03:48:51.706649Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_3/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,31
+1065,2026-05-19T23:45:00+00:00,2026-05-18T03:48:51.706649Z,spread,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,31
+1065,2026-05-19T23:45:00+00:00,2026-05-18T03:48:51.706649Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_3/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,31
+1065,2026-05-19T23:45:00+00:00,2026-05-18T03:48:51.706649Z,spread,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_3/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,31
+1067,2026-05-27T00:15:00+00:00,2026-05-25T02:59:51.69023Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,32
+1067,2026-05-27T00:15:00+00:00,2026-05-25T02:59:51.69023Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,32
+1067,2026-05-27T00:15:00+00:00,2026-05-25T02:59:51.69023Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,32
+1067,2026-05-27T00:15:00+00:00,2026-05-25T02:59:51.69023Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,32
+1069,2026-06-09T00:15:00+00:00,2026-05-31T03:02:00.761033Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,34
+1069,2026-06-09T00:15:00+00:00,2026-05-31T03:02:00.761033Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,34
+1069,2026-06-09T00:15:00+00:00,2026-05-31T03:02:00.761033Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,34
+1069,2026-06-09T00:15:00+00:00,2026-05-31T03:02:00.761033Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,34
+0,2025-10-21T23:15:00+00:00,,total,fixed_native_market,warmup,2025-26,original,1
+0,2025-10-21T23:15:00+00:00,,total,fixed_native_market,warmup,2025-26,sport_only,1
+0,2025-10-21T23:15:00+00:00,,total,fixed_native_market,warmup,2025-26,hybrid,1
+0,2025-10-21T23:15:00+00:00,,total,fixed_native_market,warmup,2025-26,unrestricted,1
+0,2025-10-21T23:15:00+00:00,,total,fixed_native_market,warmup,2025-26,inverse_total_diagnostic,1
+30,2025-10-27T22:45:00+00:00,2025-10-27T04:06:23.45089Z,total,fixed_native_market,warmup,2025-26,original,2
+30,2025-10-27T22:45:00+00:00,2025-10-27T04:06:23.45089Z,total,fixed_native_market,warmup,2025-26,sport_only,2
+30,2025-10-27T22:45:00+00:00,2025-10-27T04:06:23.45089Z,total,fixed_native_market,warmup,2025-26,hybrid,2
+30,2025-10-27T22:45:00+00:00,2025-10-27T04:06:23.45089Z,total,fixed_native_market,warmup,2025-26,unrestricted,2
+30,2025-10-27T22:45:00+00:00,2025-10-27T04:06:23.45089Z,total,fixed_native_market,warmup,2025-26,inverse_total_diagnostic,2
+67,2025-11-03T23:45:00+00:00,2025-11-03T05:25:52.991355Z,total,fixed_native_market,warmup,2025-26,original,3
+67,2025-11-03T23:45:00+00:00,2025-11-03T05:25:52.991355Z,total,fixed_native_market,warmup,2025-26,sport_only,3
+67,2025-11-03T23:45:00+00:00,2025-11-03T05:25:52.991355Z,total,fixed_native_market,warmup,2025-26,hybrid,3
+67,2025-11-03T23:45:00+00:00,2025-11-03T05:25:52.991355Z,total,fixed_native_market,warmup,2025-26,unrestricted,3
+67,2025-11-03T23:45:00+00:00,2025-11-03T05:25:52.991355Z,total,fixed_native_market,warmup,2025-26,inverse_total_diagnostic,3
+112,2025-11-10T23:45:00+00:00,2025-11-10T05:10:26.773215Z,total,fixed_native_market,warmup,2025-26,original,4
+112,2025-11-10T23:45:00+00:00,2025-11-10T05:10:26.773215Z,total,fixed_native_market,warmup,2025-26,sport_only,4
+112,2025-11-10T23:45:00+00:00,2025-11-10T05:10:26.773215Z,total,fixed_native_market,warmup,2025-26,hybrid,4
+112,2025-11-10T23:45:00+00:00,2025-11-10T05:10:26.773215Z,total,fixed_native_market,warmup,2025-26,unrestricted,4
+112,2025-11-10T23:45:00+00:00,2025-11-10T05:10:26.773215Z,total,fixed_native_market,warmup,2025-26,inverse_total_diagnostic,4
+160,2025-11-17T23:45:00+00:00,2025-11-17T04:45:27.242519Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,5
+160,2025-11-17T23:45:00+00:00,2025-11-17T04:45:27.242519Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,5
+160,2025-11-17T23:45:00+00:00,2025-11-17T04:45:27.242519Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,5
+160,2025-11-17T23:45:00+00:00,2025-11-17T04:45:27.242519Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,5
+160,2025-11-17T23:45:00+00:00,2025-11-17T04:45:27.242519Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,5
+204,2025-11-24T23:45:00+00:00,2025-11-24T04:00:31.170147Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,6
+204,2025-11-24T23:45:00+00:00,2025-11-24T04:00:31.170147Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,6
+204,2025-11-24T23:45:00+00:00,2025-11-24T04:00:31.170147Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,6
+204,2025-11-24T23:45:00+00:00,2025-11-24T04:00:31.170147Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,6
+204,2025-11-24T23:45:00+00:00,2025-11-24T04:00:31.170147Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,6
+249,2025-12-01T23:45:00+00:00,2025-12-01T05:15:31.419995Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_3/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,7
+249,2025-12-01T23:45:00+00:00,2025-12-01T05:15:31.419995Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,7
+249,2025-12-01T23:45:00+00:00,2025-12-01T05:15:31.419995Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_3/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,7
+249,2025-12-01T23:45:00+00:00,2025-12-01T05:15:31.419995Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_3/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,7
+249,2025-12-01T23:45:00+00:00,2025-12-01T05:15:31.419995Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_calibrated_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,7
+298,2025-12-08T23:45:00+00:00,2025-12-08T03:50:35.357867Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,8
+298,2025-12-08T23:45:00+00:00,2025-12-08T03:50:35.357867Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,8
+298,2025-12-08T23:45:00+00:00,2025-12-08T03:50:35.357867Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,8
+298,2025-12-08T23:45:00+00:00,2025-12-08T03:50:35.357867Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,8
+298,2025-12-08T23:45:00+00:00,2025-12-08T03:50:35.357867Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_calibrated_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,8
+299,2025-12-18T00:45:00+00:00,2025-12-09T02:45:39.183845Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,9
+299,2025-12-18T00:45:00+00:00,2025-12-09T02:45:39.183845Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,9
+299,2025-12-18T00:45:00+00:00,2025-12-09T02:45:39.183845Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,9
+299,2025-12-18T00:45:00+00:00,2025-12-09T02:45:39.183845Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,9
+299,2025-12-18T00:45:00+00:00,2025-12-09T02:45:39.183845Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_calibrated_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,9
+329,2025-12-22T23:45:00+00:00,2025-12-22T02:55:59.497772Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,original,10
+329,2025-12-22T23:45:00+00:00,2025-12-22T02:55:59.497772Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,10
+329,2025-12-22T23:45:00+00:00,2025-12-22T02:55:59.497772Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,hybrid,10
+329,2025-12-22T23:45:00+00:00,2025-12-22T02:55:59.497772Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_9/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,10
+329,2025-12-22T23:45:00+00:00,2025-12-22T02:55:59.497772Z,total,nba_nfl_fixed_338dc4969d85c51c91cbfdf77aca6a61261dddc4493618337c072469f521c47a_calibrated_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,10
+376,2025-12-29T23:45:00+00:00,2025-12-29T05:21:07.773014Z,total,nba_nfl_fixed_33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,11
+376,2025-12-29T23:45:00+00:00,2025-12-29T05:21:07.773014Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,11
+376,2025-12-29T23:45:00+00:00,2025-12-29T05:21:07.773014Z,total,nba_nfl_fixed_33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,11
+376,2025-12-29T23:45:00+00:00,2025-12-29T05:21:07.773014Z,total,nba_nfl_fixed_33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,11
+376,2025-12-29T23:45:00+00:00,2025-12-29T05:21:07.773014Z,total,nba_nfl_fixed_c5097e27b7481a55d9367511943b712c905f10b21997e8a34fd677d3022a900c_calibrated_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,11
+429,2026-01-05T23:45:00+00:00,2026-01-05T05:30:40.203148Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,12
+429,2026-01-05T23:45:00+00:00,2026-01-05T05:30:40.203148Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,12
+429,2026-01-05T23:45:00+00:00,2026-01-05T05:30:40.203148Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,12
+429,2026-01-05T23:45:00+00:00,2026-01-05T05:30:40.203148Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,12
+429,2026-01-05T23:45:00+00:00,2026-01-05T05:30:40.203148Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_calibrated_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,12
+479,2026-01-12T23:45:00+00:00,2026-01-12T05:15:37.663394Z,total,nba_nfl_fixed_33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,13
+479,2026-01-12T23:45:00+00:00,2026-01-12T05:15:37.663394Z,total,nba_nfl_fixed_de454da2870a19c650584b87c5c0a8e3561f42fd1fce6917e4b181a48a8db17a_calibrated_1_1/2_original,earlier settled accuracy and Brier,2025-26,sport_only,13
+479,2026-01-12T23:45:00+00:00,2026-01-12T05:15:37.663394Z,total,nba_nfl_fixed_33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,13
+479,2026-01-12T23:45:00+00:00,2026-01-12T05:15:37.663394Z,total,nba_nfl_fixed_33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,13
+479,2026-01-12T23:45:00+00:00,2026-01-12T05:15:37.663394Z,total,nba_nfl_fixed_c5097e27b7481a55d9367511943b712c905f10b21997e8a34fd677d3022a900c_calibrated_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,13
+526,2026-01-19T17:45:00+00:00,2026-01-19T05:03:00.935591Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,14
+526,2026-01-19T17:45:00+00:00,2026-01-19T05:03:00.935591Z,total,nba_nfl_fixed_de454da2870a19c650584b87c5c0a8e3561f42fd1fce6917e4b181a48a8db17a_calibrated_1_1/2_original,earlier settled accuracy and Brier,2025-26,sport_only,14
+526,2026-01-19T17:45:00+00:00,2026-01-19T05:03:00.935591Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,14
+526,2026-01-19T17:45:00+00:00,2026-01-19T05:03:00.935591Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,14
+526,2026-01-19T17:45:00+00:00,2026-01-19T05:03:00.935591Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_calibrated_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,14
+570,2026-01-26T18:15:00+00:00,2026-01-26T04:31:20.027496Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,15
+570,2026-01-26T18:15:00+00:00,2026-01-26T04:31:20.027496Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,15
+570,2026-01-26T18:15:00+00:00,2026-01-26T04:31:20.027496Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,15
+570,2026-01-26T18:15:00+00:00,2026-01-26T04:31:20.027496Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,15
+570,2026-01-26T18:15:00+00:00,2026-01-26T04:31:20.027496Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,15
+618,2026-02-02T19:45:00+00:00,2026-02-02T05:02:06.957645Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,16
+618,2026-02-02T19:45:00+00:00,2026-02-02T05:02:06.957645Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,16
+618,2026-02-02T19:45:00+00:00,2026-02-02T05:02:06.957645Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,16
+618,2026-02-02T19:45:00+00:00,2026-02-02T05:02:06.957645Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,16
+618,2026-02-02T19:45:00+00:00,2026-02-02T05:02:06.957645Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,16
+664,2026-02-09T23:45:00+00:00,2026-02-08T22:56:05.821507Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,17
+664,2026-02-09T23:45:00+00:00,2026-02-08T22:56:05.821507Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,17
+664,2026-02-09T23:45:00+00:00,2026-02-08T22:56:05.821507Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,17
+664,2026-02-09T23:45:00+00:00,2026-02-08T22:56:05.821507Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,unrestricted,17
+664,2026-02-09T23:45:00+00:00,2026-02-08T22:56:05.821507Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,17
+688,2026-02-19T23:45:00+00:00,2026-02-13T05:39:00.835978Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,18
+688,2026-02-19T23:45:00+00:00,2026-02-13T05:39:00.835978Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,18
+688,2026-02-19T23:45:00+00:00,2026-02-13T05:39:00.835978Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,18
+688,2026-02-19T23:45:00+00:00,2026-02-13T05:39:00.835978Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,18
+688,2026-02-19T23:45:00+00:00,2026-02-13T05:39:00.835978Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,18
+722,2026-02-23T23:45:00+00:00,2026-02-23T04:51:26.332454Z,total,nba_nfl_fixed_33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,original,19
+722,2026-02-23T23:45:00+00:00,2026-02-23T04:51:26.332454Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,19
+722,2026-02-23T23:45:00+00:00,2026-02-23T04:51:26.332454Z,total,nba_nfl_fixed_33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2025-26,hybrid,19
+722,2026-02-23T23:45:00+00:00,2026-02-23T04:51:26.332454Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,19
+722,2026-02-23T23:45:00+00:00,2026-02-23T04:51:26.332454Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,19
+768,2026-03-02T23:45:00+00:00,2026-03-02T05:05:06.861719Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,20
+768,2026-03-02T23:45:00+00:00,2026-03-02T05:05:06.861719Z,total,nba_nfl_fixed_de454da2870a19c650584b87c5c0a8e3561f42fd1fce6917e4b181a48a8db17a_raw_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,20
+768,2026-03-02T23:45:00+00:00,2026-03-02T05:05:06.861719Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,20
+768,2026-03-02T23:45:00+00:00,2026-03-02T05:05:06.861719Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,unrestricted,20
+768,2026-03-02T23:45:00+00:00,2026-03-02T05:05:06.861719Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,20
+814,2026-03-09T22:45:00+00:00,2026-03-09T04:46:58.661636Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,original,21
+814,2026-03-09T22:45:00+00:00,2026-03-09T04:46:58.661636Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1_3/5_original,earlier settled accuracy and Brier,2025-26,sport_only,21
+814,2026-03-09T22:45:00+00:00,2026-03-09T04:46:58.661636Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,hybrid,21
+814,2026-03-09T22:45:00+00:00,2026-03-09T04:46:58.661636Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,unrestricted,21
+814,2026-03-09T22:45:00+00:00,2026-03-09T04:46:58.661636Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,21
+863,2026-03-16T22:45:00+00:00,2026-03-16T04:34:59.725455Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,22
+863,2026-03-16T22:45:00+00:00,2026-03-16T04:34:59.725455Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,22
+863,2026-03-16T22:45:00+00:00,2026-03-16T04:34:59.725455Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,22
+863,2026-03-16T22:45:00+00:00,2026-03-16T04:34:59.725455Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,22
+863,2026-03-16T22:45:00+00:00,2026-03-16T04:34:59.725455Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,22
+910,2026-03-23T22:45:00+00:00,2026-03-23T03:57:00.871977Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,23
+910,2026-03-23T22:45:00+00:00,2026-03-23T03:57:00.871977Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,23
+910,2026-03-23T22:45:00+00:00,2026-03-23T03:57:00.871977Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,23
+910,2026-03-23T22:45:00+00:00,2026-03-23T03:57:00.871977Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,23
+910,2026-03-23T22:45:00+00:00,2026-03-23T03:57:00.871977Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,23
+956,2026-03-30T22:45:00+00:00,2026-03-30T02:25:15.169513Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,24
+956,2026-03-30T22:45:00+00:00,2026-03-30T02:25:15.169513Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,24
+956,2026-03-30T22:45:00+00:00,2026-03-30T02:25:15.169513Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,24
+956,2026-03-30T22:45:00+00:00,2026-03-30T02:25:15.169513Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,24
+956,2026-03-30T22:45:00+00:00,2026-03-30T02:25:15.169513Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,24
+988,2026-04-06T22:45:00+00:00,2026-04-06T04:39:13.536272Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,25
+988,2026-04-06T22:45:00+00:00,2026-04-06T04:39:13.536272Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,25
+988,2026-04-06T22:45:00+00:00,2026-04-06T04:39:13.536272Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,25
+988,2026-04-06T22:45:00+00:00,2026-04-06T04:39:13.536272Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,25
+988,2026-04-06T22:45:00+00:00,2026-04-06T04:39:13.536272Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,25
+1020,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.140578Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,26
+1020,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.140578Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,26
+1020,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.140578Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,26
+1020,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.140578Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,26
+1020,2026-04-14T23:15:00+00:00,2026-04-13T03:09:10.140578Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,26
+1028,2026-04-20T22:45:00+00:00,2026-04-20T01:22:18.881542Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,27
+1028,2026-04-20T22:45:00+00:00,2026-04-20T01:22:18.881542Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,27
+1028,2026-04-20T22:45:00+00:00,2026-04-20T01:22:18.881542Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,27
+1028,2026-04-20T22:45:00+00:00,2026-04-20T01:22:18.881542Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,27
+1028,2026-04-20T22:45:00+00:00,2026-04-20T01:22:18.881542Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,27
+1041,2026-04-28T01:15:00+00:00,2026-04-27T04:29:09.891966Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,28
+1041,2026-04-28T01:15:00+00:00,2026-04-27T04:29:09.891966Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,28
+1041,2026-04-28T01:15:00+00:00,2026-04-27T04:29:09.891966Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,28
+1041,2026-04-28T01:15:00+00:00,2026-04-27T04:29:09.891966Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,28
+1041,2026-04-28T01:15:00+00:00,2026-04-27T04:29:09.891966Z,total,nba_nfl_fixed_163902fa2ae64a1e1bff32120b94367b837a38f26853bce3447749e3120ccc24_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,28
+1050,2026-05-05T01:15:00+00:00,2026-05-04T02:27:13.136442Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,29
+1050,2026-05-05T01:15:00+00:00,2026-05-04T02:27:13.136442Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,29
+1050,2026-05-05T01:15:00+00:00,2026-05-04T02:27:13.136442Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,29
+1050,2026-05-05T01:15:00+00:00,2026-05-04T02:27:13.136442Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,29
+1050,2026-05-05T01:15:00+00:00,2026-05-04T02:27:13.136442Z,total,nba_nfl_fixed_fb53e42851c396f5785a9c864e09c682ad1cbfbb2af911d9c36a5b87c55a2260_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,29
+1056,2026-05-12T02:15:00+00:00,2026-05-11T02:28:56.009276Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,original,30
+1056,2026-05-12T02:15:00+00:00,2026-05-11T02:28:56.009276Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,30
+1056,2026-05-12T02:15:00+00:00,2026-05-11T02:28:56.009276Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_3/5_original,earlier settled accuracy and Brier,2025-26,hybrid,30
+1056,2026-05-12T02:15:00+00:00,2026-05-11T02:28:56.009276Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,30
+1056,2026-05-12T02:15:00+00:00,2026-05-11T02:28:56.009276Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,30
+1060,2026-05-19T23:45:00+00:00,2026-05-18T02:46:51.685142Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,31
+1060,2026-05-19T23:45:00+00:00,2026-05-18T02:46:51.685142Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,31
+1060,2026-05-19T23:45:00+00:00,2026-05-18T02:46:51.685142Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,31
+1060,2026-05-19T23:45:00+00:00,2026-05-18T02:46:51.685142Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,31
+1060,2026-05-19T23:45:00+00:00,2026-05-18T02:46:51.685142Z,total,nba_nfl_fixed_fb53e42851c396f5785a9c864e09c682ad1cbfbb2af911d9c36a5b87c55a2260_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,31
+1062,2026-05-27T00:15:00+00:00,2026-05-25T02:57:21.745293Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,32
+1062,2026-05-27T00:15:00+00:00,2026-05-25T02:57:21.745293Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,32
+1062,2026-05-27T00:15:00+00:00,2026-05-25T02:57:21.745293Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,32
+1062,2026-05-27T00:15:00+00:00,2026-05-25T02:57:21.745293Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,32
+1062,2026-05-27T00:15:00+00:00,2026-05-25T02:57:21.745293Z,total,nba_nfl_fixed_fb53e42851c396f5785a9c864e09c682ad1cbfbb2af911d9c36a5b87c55a2260_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,32
+1064,2026-06-09T00:15:00+00:00,2026-05-31T03:01:50.708781Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,original,34
+1064,2026-06-09T00:15:00+00:00,2026-05-31T03:01:50.708781Z,total,nba_nfl_fixed_7c602629e7fe15773411d687e0547b8d847e0775febbd093d9db2b00d5d19fad_raw_1_9/20_original,earlier settled accuracy and Brier,2025-26,sport_only,34
+1064,2026-06-09T00:15:00+00:00,2026-05-31T03:01:50.708781Z,total,nba_nfl_fixed_362be6c253737fc4815740d2fec13fb6b092a5af604836f8269a3392f096f4eb_calibrated_1/4_1/2_original,earlier settled accuracy and Brier,2025-26,hybrid,34
+1064,2026-06-09T00:15:00+00:00,2026-05-31T03:01:50.708781Z,total,fixed_native_market,earlier settled accuracy and Brier,2025-26,unrestricted,34
+1064,2026-06-09T00:15:00+00:00,2026-05-31T03:01:50.708781Z,total,nba_nfl_fixed_fb53e42851c396f5785a9c864e09c682ad1cbfbb2af911d9c36a5b87c55a2260_raw_1/4_1/2_inverted,earlier settled accuracy and Brier,2025-26,inverse_total_diagnostic,34
+0,2026-10-20T18:45:00+00:00,,winner,fixed_native_market,warmup,2026-27,original,1
+0,2026-10-20T18:45:00+00:00,,winner,fixed_native_market,warmup,2026-27,sport_only,1
+0,2026-10-20T18:45:00+00:00,,winner,fixed_native_market,warmup,2026-27,hybrid,1
+0,2026-10-20T18:45:00+00:00,,winner,fixed_native_market,warmup,2026-27,unrestricted,1
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:30.109402Z,winner,fixed_native_market,warmup,2026-27,original,2
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:30.109402Z,winner,fixed_native_market,warmup,2026-27,sport_only,2
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:30.109402Z,winner,fixed_native_market,warmup,2026-27,hybrid,2
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:30.109402Z,winner,fixed_native_market,warmup,2026-27,unrestricted,2
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:33:38.677017Z,winner,fixed_native_market,warmup,2026-27,original,3
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:33:38.677017Z,winner,fixed_native_market,warmup,2026-27,sport_only,3
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:33:38.677017Z,winner,fixed_native_market,warmup,2026-27,hybrid,3
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:33:38.677017Z,winner,fixed_native_market,warmup,2026-27,unrestricted,3
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:35:22.154485Z,winner,fixed_native_market,warmup,2026-27,original,4
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:35:22.154485Z,winner,fixed_native_market,warmup,2026-27,sport_only,4
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:35:22.154485Z,winner,fixed_native_market,warmup,2026-27,hybrid,4
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:35:22.154485Z,winner,fixed_native_market,warmup,2026-27,unrestricted,4
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:25:34.669692Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,original,5
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:25:34.669692Z,winner,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_raw_1_1/2_original,earlier settled accuracy and Brier,2026-27,sport_only,5
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:25:34.669692Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,hybrid,5
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:25:34.669692Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,unrestricted,5
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:04.517332Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,original,6
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:04.517332Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_raw_1_9/20_original,earlier settled accuracy and Brier,2026-27,sport_only,6
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:04.517332Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,hybrid,6
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:04.517332Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,unrestricted,6
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:27:36.100414Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,original,7
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:27:36.100414Z,winner,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_raw_1_9/20_original,earlier settled accuracy and Brier,2026-27,sport_only,7
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:27:36.100414Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,hybrid,7
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:27:36.100414Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,unrestricted,7
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:29.117483Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,original,8
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:29.117483Z,winner,nba_nfl_fixed_c69b9a4676e899e0dcd4c88a21194c2f95bed0cef0ddeb455e568541c4cf53eb_calibrated_1_1/2_original,earlier settled accuracy and Brier,2026-27,sport_only,8
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:29.117483Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,hybrid,8
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:29.117483Z,winner,nba_nfl_fixed_f217b49fa6ba36534b702bd092b77b2e332bb6e4208a8d387407558b9cf31862_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,unrestricted,8
+0,2026-10-20T18:45:00+00:00,,spread,fixed_native_market,warmup,2026-27,original,1
+0,2026-10-20T18:45:00+00:00,,spread,fixed_native_market,warmup,2026-27,sport_only,1
+0,2026-10-20T18:45:00+00:00,,spread,fixed_native_market,warmup,2026-27,hybrid,1
+0,2026-10-20T18:45:00+00:00,,spread,fixed_native_market,warmup,2026-27,unrestricted,1
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:29.996203Z,spread,fixed_native_market,warmup,2026-27,original,2
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:29.996203Z,spread,fixed_native_market,warmup,2026-27,sport_only,2
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:29.996203Z,spread,fixed_native_market,warmup,2026-27,hybrid,2
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:29.996203Z,spread,fixed_native_market,warmup,2026-27,unrestricted,2
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:37:13.577777Z,spread,fixed_native_market,warmup,2026-27,original,3
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:37:13.577777Z,spread,fixed_native_market,warmup,2026-27,sport_only,3
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:37:13.577777Z,spread,fixed_native_market,warmup,2026-27,hybrid,3
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:37:13.577777Z,spread,fixed_native_market,warmup,2026-27,unrestricted,3
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:37:07.115372Z,spread,fixed_native_market,warmup,2026-27,original,4
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:37:07.115372Z,spread,fixed_native_market,warmup,2026-27,sport_only,4
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:37:07.115372Z,spread,fixed_native_market,warmup,2026-27,hybrid,4
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:37:07.115372Z,spread,fixed_native_market,warmup,2026-27,unrestricted,4
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:27:09.578081Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2026-27,original,5
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:27:09.578081Z,spread,nba_nfl_fixed_ae1d36643278a128f538e56ab5127b2728d0b5629d6291bfe30518336040a535_calibrated_1_2/5_original,earlier settled accuracy and Brier,2026-27,sport_only,5
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:27:09.578081Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2026-27,hybrid,5
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:27:09.578081Z,spread,nba_nfl_fixed_b6789cd86b6b0e99ffbfbff98b364db1c795be03331035243b7267d9e88b9fed_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2026-27,unrestricted,5
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:04.267367Z,spread,nba_nfl_fixed_e75c9cb199ab4ed39185d0ed20355502cb7fae4bfb892c13d42e13d7a32febae_raw_3/4_2/5_original,earlier settled accuracy and Brier,2026-27,original,6
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:04.267367Z,spread,nba_nfl_fixed_ae1d36643278a128f538e56ab5127b2728d0b5629d6291bfe30518336040a535_calibrated_1_2/5_original,earlier settled accuracy and Brier,2026-27,sport_only,6
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:04.267367Z,spread,nba_nfl_fixed_e75c9cb199ab4ed39185d0ed20355502cb7fae4bfb892c13d42e13d7a32febae_raw_3/4_2/5_original,earlier settled accuracy and Brier,2026-27,hybrid,6
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:04.267367Z,spread,nba_nfl_fixed_e75c9cb199ab4ed39185d0ed20355502cb7fae4bfb892c13d42e13d7a32febae_raw_3/4_2/5_original,earlier settled accuracy and Brier,2026-27,unrestricted,6
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:29:11.430467Z,spread,nba_nfl_fixed_e75c9cb199ab4ed39185d0ed20355502cb7fae4bfb892c13d42e13d7a32febae_raw_3/4_2/5_original,earlier settled accuracy and Brier,2026-27,original,7
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:29:11.430467Z,spread,nba_nfl_fixed_ae1d36643278a128f538e56ab5127b2728d0b5629d6291bfe30518336040a535_calibrated_1_2/5_original,earlier settled accuracy and Brier,2026-27,sport_only,7
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:29:11.430467Z,spread,nba_nfl_fixed_e75c9cb199ab4ed39185d0ed20355502cb7fae4bfb892c13d42e13d7a32febae_raw_3/4_2/5_original,earlier settled accuracy and Brier,2026-27,hybrid,7
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:29:11.430467Z,spread,nba_nfl_fixed_e75c9cb199ab4ed39185d0ed20355502cb7fae4bfb892c13d42e13d7a32febae_raw_3/4_2/5_original,earlier settled accuracy and Brier,2026-27,unrestricted,7
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:34.025423Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,original,8
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:34.025423Z,spread,nba_nfl_fixed_bcb0cf4890862ea2d7c58085ffc4a3a42e37909d7bbf50eaa0e1cb8c11c90162_raw_1_1/2_original,earlier settled accuracy and Brier,2026-27,sport_only,8
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:34.025423Z,spread,nba_nfl_fixed_ac5b9ef3b4124d93a7002a43fefbf6a30675d671176a9647821b0a79a7b9b3c8_calibrated_1/4_11/20_original,earlier settled accuracy and Brier,2026-27,hybrid,8
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:34.025423Z,spread,fixed_native_market,earlier settled accuracy and Brier,2026-27,unrestricted,8
+0,2026-10-20T18:45:00+00:00,,total,fixed_native_market,warmup,2026-27,original,1
+0,2026-10-20T18:45:00+00:00,,total,fixed_native_market,warmup,2026-27,sport_only,1
+0,2026-10-20T18:45:00+00:00,,total,fixed_native_market,warmup,2026-27,hybrid,1
+0,2026-10-20T18:45:00+00:00,,total,fixed_native_market,warmup,2026-27,unrestricted,1
+0,2026-10-20T18:45:00+00:00,,total,fixed_native_market,warmup,2026-27,inverse_total_diagnostic,1
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:34.994619Z,total,fixed_native_market,warmup,2026-27,original,2
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:34.994619Z,total,fixed_native_market,warmup,2026-27,sport_only,2
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:34.994619Z,total,fixed_native_market,warmup,2026-27,hybrid,2
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:34.994619Z,total,fixed_native_market,warmup,2026-27,unrestricted,2
+43,2026-10-26T22:45:00+00:00,2026-10-26T03:33:34.994619Z,total,fixed_native_market,warmup,2026-27,inverse_total_diagnostic,2
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:37:18.507279Z,total,fixed_native_market,warmup,2026-27,original,3
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:37:18.507279Z,total,fixed_native_market,warmup,2026-27,sport_only,3
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:37:18.507279Z,total,fixed_native_market,warmup,2026-27,hybrid,3
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:37:18.507279Z,total,fixed_native_market,warmup,2026-27,unrestricted,3
+92,2026-11-02T23:45:00+00:00,2026-11-02T04:37:18.507279Z,total,fixed_native_market,warmup,2026-27,inverse_total_diagnostic,3
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:37:17.207626Z,total,fixed_native_market,warmup,2026-27,original,4
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:37:17.207626Z,total,fixed_native_market,warmup,2026-27,sport_only,4
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:37:17.207626Z,total,fixed_native_market,warmup,2026-27,hybrid,4
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:37:17.207626Z,total,fixed_native_market,warmup,2026-27,unrestricted,4
+146,2026-11-09T23:45:00+00:00,2026-11-09T04:37:17.207626Z,total,fixed_native_market,warmup,2026-27,inverse_total_diagnostic,4
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:27:14.578798Z,total,nba_nfl_fixed_7ecb864f64f472be97e179453ede20fb529b6d78869ed3b9a309b3506f80bb32_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2026-27,original,5
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:27:14.578798Z,total,nba_nfl_fixed_33e7c00f4611f958515e6b48aa15f01cd3e2f8ff85ded965cba3164f01f5f0fa_calibrated_1_1/2_original,earlier settled accuracy and Brier,2026-27,sport_only,5
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:27:14.578798Z,total,nba_nfl_fixed_7ecb864f64f472be97e179453ede20fb529b6d78869ed3b9a309b3506f80bb32_calibrated_1/4_9/20_original,earlier settled accuracy and Brier,2026-27,hybrid,5
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:27:14.578798Z,total,fixed_native_market,earlier settled accuracy and Brier,2026-27,unrestricted,5
+197,2026-11-16T23:45:00+00:00,2026-11-16T04:27:14.578798Z,total,nba_nfl_fixed_de454da2870a19c650584b87c5c0a8e3561f42fd1fce6917e4b181a48a8db17a_calibrated_1/2_11/20_inverted,earlier settled accuracy and Brier,2026-27,inverse_total_diagnostic,5
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:09.207955Z,total,nba_nfl_fixed_6f65d7a87955130af2bcf5fcb3d85700b5c33f67bdb96a682f89d57d96467632_calibrated_1/2_11/20_original,earlier settled accuracy and Brier,2026-27,original,6
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:09.207955Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_raw_1_3/5_original,earlier settled accuracy and Brier,2026-27,sport_only,6
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:09.207955Z,total,nba_nfl_fixed_6f65d7a87955130af2bcf5fcb3d85700b5c33f67bdb96a682f89d57d96467632_calibrated_1/2_11/20_original,earlier settled accuracy and Brier,2026-27,hybrid,6
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:09.207955Z,total,fixed_native_market,earlier settled accuracy and Brier,2026-27,unrestricted,6
+248,2026-11-23T23:45:00+00:00,2026-11-23T04:02:09.207955Z,total,nba_nfl_fixed_de454da2870a19c650584b87c5c0a8e3561f42fd1fce6917e4b181a48a8db17a_calibrated_1/2_11/20_inverted,earlier settled accuracy and Brier,2026-27,inverse_total_diagnostic,6
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:29:11.444003Z,total,nba_nfl_fixed_6f65d7a87955130af2bcf5fcb3d85700b5c33f67bdb96a682f89d57d96467632_calibrated_1/2_11/20_original,earlier settled accuracy and Brier,2026-27,original,7
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:29:11.444003Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_calibrated_1_3/5_original,earlier settled accuracy and Brier,2026-27,sport_only,7
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:29:11.444003Z,total,nba_nfl_fixed_6f65d7a87955130af2bcf5fcb3d85700b5c33f67bdb96a682f89d57d96467632_calibrated_1/2_11/20_original,earlier settled accuracy and Brier,2026-27,hybrid,7
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:29:11.444003Z,total,fixed_native_market,earlier settled accuracy and Brier,2026-27,unrestricted,7
+296,2026-11-30T23:45:00+00:00,2026-11-30T04:29:11.444003Z,total,nba_nfl_fixed_de454da2870a19c650584b87c5c0a8e3561f42fd1fce6917e4b181a48a8db17a_calibrated_1/2_11/20_inverted,earlier settled accuracy and Brier,2026-27,inverse_total_diagnostic,7
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:39.027907Z,total,nba_nfl_fixed_6f65d7a87955130af2bcf5fcb3d85700b5c33f67bdb96a682f89d57d96467632_calibrated_1/2_11/20_original,earlier settled accuracy and Brier,2026-27,original,8
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:39.027907Z,total,nba_nfl_fixed_032791ab8b3f0090eb09beb988427e2d6b781a897a39fd38ea30b94928201b35_raw_1_3/5_original,earlier settled accuracy and Brier,2026-27,sport_only,8
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:39.027907Z,total,nba_nfl_fixed_6f65d7a87955130af2bcf5fcb3d85700b5c33f67bdb96a682f89d57d96467632_calibrated_1/2_11/20_original,earlier settled accuracy and Brier,2026-27,hybrid,8
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:39.027907Z,total,fixed_native_market,earlier settled accuracy and Brier,2026-27,unrestricted,8
+336,2026-12-07T23:45:00+00:00,2026-12-07T04:21:39.027907Z,total,nba_nfl_fixed_de454da2870a19c650584b87c5c0a8e3561f42fd1fce6917e4b181a48a8db17a_calibrated_1/2_11/20_inverted,earlier settled accuracy and Brier,2026-27,inverse_total_diagnostic,8

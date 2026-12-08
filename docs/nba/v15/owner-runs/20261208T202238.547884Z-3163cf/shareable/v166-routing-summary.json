@@ -1,0 +1,62 @@
+{
+  "new_fits": 0,
+  "independent_issues": 0,
+  "input_key": "6b520622122e093878cade65e0712641788d73eecc0bdac4d4a41b0fa1c5906f",
+  "registered_parent_package": "80cfada589d0cdd7720362ecfe81e67e9a42a8a698835c7074a5d9d07f087722",
+  "target_manifest_sha256": "9abf8bacac88491c1055dc6c7f85616a940b72f7473f4586d0f30527ab0e161b",
+  "registration_sha256": "c7cd036d34356034e3c54d1641bc217ce01d5b89a9010ad5cbbf0ea16f1a5308",
+  "frozen_registry_git_blob": "f7925228a606048adc3094b21664c37361226a92",
+  "family_count": 10,
+  "families": [
+    "V160 past",
+    "V160 points8",
+    "V160 team8",
+    "catboost",
+    "extra_trees",
+    "fixed_convex_cdf_blend",
+    "hist_gradient_boosting",
+    "huber",
+    "native_control",
+    "ridge"
+  ],
+  "settings_per_population": 44,
+  "decisions": 221804,
+  "all_scorecards": 506,
+  "grading": "Each policy is regraded separately on its original held native contract, including family removals and paired controls. Forward issue count zero.",
+  "source_coverage": {
+    "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": {
+      "targets": 438,
+      "source_ballots": 21208,
+      "family_ballots": 4289
+    },
+    "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": {
+      "targets": 1409,
+      "source_ballots": 67484,
+      "family_ballots": 13751
+    },
+    "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": {
+      "targets": 324,
+      "source_ballots": 14341,
+      "family_ballots": 2532
+    },
+    "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": {
+      "targets": 1404,
+      "source_ballots": 61596,
+      "family_ballots": 10912
+    },
+    "winner": {
+      "targets": 1466,
+      "source_ballots": 69955,
+      "family_ballots": 14074
+    }
+  },
+  "public_files": {
+    "v166-routing-validation.csv": "41d987fdb75a9dd8aa2d10cbf587f8a9af1aacbc94e75950e112eefb5fe41003",
+    "v166-routing-historical.csv": "9f8711900c24ed9513d27685e3bf16404e1ec344489255140136c376d3a45bf2",
+    "v166-routing-freezes.csv": "05e87b773e150446317f107430ec1e7881ad11c48ccc44ece1b78737d141ecee",
+    "v166-routing-ballots.json.gz": "5869e75a162bbee1fd7fe1b95eda4bf186ace2e0d364f5207dd03c6c3ab6ed27",
+    "v166-routing-registration.json": "c7cd036d34356034e3c54d1641bc217ce01d5b89a9010ad5cbbf0ea16f1a5308"
+  },
+  "cache_origin_target_manifest_sha256": "4cade5a749fda0da8fdd88229b0c26db322b0de455e4071f3b7cfe67f1111f74",
+  "cache_origin_receipt_sha256": "85dc5be81547253df37e6e60e319fb8af29e50b91bea4ae1a937625b9c057a96"
+}
