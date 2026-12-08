@@ -1,5 +1,5 @@
 {
-  "published_issue_utc": "2026-12-08T03:51:14.576378+00:00",
+  "published_issue_utc": "2026-12-08T04:29:13.928010+00:00",
   "provider": "The Odds API",
   "bookmaker": "Kalshi",
   "requested_markets": [
@@ -12,51 +12,47 @@
   "fixtures": 16,
   "fixture_markets": 48,
   "future_fixtures": 15,
-  "verified_new_provider_events": 14,
+  "verified_new_provider_events": 15,
   "saved_picks": 46,
   "frozen_policy_picks": 45,
   "pending_lines": 2,
-  "new_paired_picks": 24,
-  "distinct_team_yes_quotes": 13,
+  "new_paired_picks": 26,
+  "distinct_team_yes_quotes": 14,
   "new_verified_pairs": {
-    "spread": 306,
-    "total": 228
+    "spread": 333,
+    "total": 247
   },
-  "changed_saved_picks": [
-    {
-      "game_id": "2026_14_NO_CAR",
-      "market": "spread",
-      "prior": "CAR -5.5",
-      "current": "NO +6.5"
-    }
-  ],
-  "raw_return_sha256": "40263a06d1ee00f778cd139666b16be7fb89ffd0833f1b53a4f945e9662a9558",
-  "sealed_rows_sha256": "ec9b50d204dbe12b59b9170cbb56a2426f4e8eebfff0f18baf58a77658c77780",
-  "csv_sha256": "fbd7bf27e6d317e092ef2a76e61e41f9290e77e01f0dc2ea0f094000e783d3ec",
-  "retained_source_fixtures": [
-    "2026_14_NYG_SEA"
-  ],
+  "changed_saved_picks": [],
+  "raw_return_sha256": "850a5b139fa4686e9b7c63776a433db5fd24d84634e677df7442e1d3dfd7fe3a",
+  "sealed_rows_sha256": "db92f89011b673762f12a1fe99fb1dcb330c25f28ac51313f9775956f7aa47c8",
+  "csv_sha256": "f93a5149c59678338debb115d2c452993dbd28f01f199e92774b3f57a4efc844",
+  "retained_source_fixtures": [],
   "frozen_pregame_fixture": "2026_13_DAL_SEA",
   "frozen_pregame_issue_utc": "2026-12-08T01:12:01.986044+00:00",
-  "source_invocation": "20261208T035101Z-a5bfbb3c2f",
+  "source_invocation": "20261208T042546Z-card-only",
   "coverage": "All 16 official fixtures and original pregame clocks. The upcoming cards are outside historical accuracy.",
-  "previous_board_commit": "5d0a763336422434e130e01243b7028b6c14a7f7",
-  "prior_production_invocation": "20261208T025813Z-ea065a8da7",
-  "production_manifest_sha256": "c299368466acfa188786b9d1c1918c7ac67e64c2ebe81bb53f96ed5622526703",
-  "prior_production_issue_utc": "2026-12-08T02:58:35.075610+00:00",
-  "prior_production_csv_sha256": "46f72ce7fc97fe3a86ac35f14d6b43f15877fe1d661f912f68b05b13dab73e39",
-  "official_fixture_status_source": "NFL.com official Week 13 and 14 schedules",
-  "official_fixture_status_checked_utc": "2026-12-08T04:08:14.015776+00:00",
-  "official_fixture_status_archive_sha256": "8462e054037d020681f9822e8a214126ea05b80d93416ff218e2c6e83f6294f5",
-  "official_completed": 192,
-  "official_in_progress": 1,
+  "previous_board_commit": "90e2f4c37b6d7f1e80a9e4a8924b46c033b10433",
+  "previous_board_issue_utc": "2026-12-08T03:51:14.576378+00:00",
+  "prior_production_invocation": "20261208T041414Z-bdd5f2e446",
+  "production_manifest_sha256": "6b82e8f6e4befbcc709be30cafd2ac1a3021b07f57c2e6a0bb44b5ad2ae6e063",
+  "prior_production_issue_utc": "2026-12-08T04:14:30.173851+00:00",
+  "prior_production_raw_capture_sha256": "4948ef9b7b000568f8df90c790e540cb667b6f0bfd7ba2599cfdd3c392134076",
+  "official_fixture_status_source": "NFL.com weekly schedules",
+  "official_fixture_status_checked_utc": "2026-12-08T04:20:33.335512+00:00",
+  "official_fixture_status_archive_sha256": "3153c1d9fcb26cc7e02166f23e44f07181012da1a1ddf5d8ef1adda929f0f577",
+  "official_completed": 193,
+  "official_in_progress": 0,
   "official_scheduled": 79,
   "official_fixtures": 272,
-  "missing_event_direct_lookup": {
-    "result": "EVENT_NOT_FOUND",
-    "http_status": 404,
-    "received_utc": "2026-12-08T03:53:10.942463+00:00",
-    "archive_sha256": "dad78fe63020f12d5ee5847296ede7369c030baa9f4414b3f53e6c95f98d873e"
-  },
-  "prior_official_status_checked_utc": "2026-12-08T03:51:14.298242+00:00"
+  "settled_final": {
+    "game": "2026_13_DAL_SEA",
+    "away": 10,
+    "home": 36,
+    "scope": "original latest pregame card and 6 independently settled directions on 3 cutoff contracts",
+    "saved_correct": 3,
+    "frozen_correct": 1,
+    "control_correct": 2,
+    "native_settlement_archive_sha256": "accc2d94395c4230feb886eac978e0130f661d3de7c5600ba10ec913c5f52bed",
+    "certified_independent": 0
+  }
 }
