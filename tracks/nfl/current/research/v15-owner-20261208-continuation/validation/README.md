@@ -44,7 +44,7 @@ The main score-law study froze its challenger list at 19:32:14 UTC on December 8
 
 | Later donor | Disposition for this frozen NFL release |
 | --- | --- |
-| NBA `NBA_V15_CONTINUOUS_120_PRIOR_RECEIVER_V1` | Entered after cutoff. The primary study already tested a prior-year T−120 calibration on the NFL score/rest law. The NBA report used 24 continuous source families. An equivalent NFL vector for every family has not been established. |
+| NBA `NBA_V15_CONTINUOUS_120_PRIOR_RECEIVER_V1` | Entered after cutoff. The primary study already tested a prior-year T−120 calibration on the NFL score/rest law. The NBA report included 24 paired comparisons of raw and calibrated variants. An equivalent NFL vector for every family has not been established. |
 | NBA `NBA_V15_WEEKLY_ARCHIVED_FAMILY_ELECTION_R1` | Entered after cutoff. The NFL supplement already tested an earlier-settled 32-match Monday election. NBA used two timing lanes and a different family roster. Numerical equivalence is unestablished. |
 | NCAA `NCAA_V15_POST200_NBA204_PRIOR_NOMINATED_THREE_FAMILIES_R1_NCAAM` and `NCAA_V15_POST200_NBA204_PRIOR_NOMINATED_THREE_FAMILIES_R1_NCAAW` | Both reports appeared at 19:56:04 UTC. They applied the same three-family design to different college datasets, with full, forecast-only and residual-only prior calibration and separate recorded and chronological timing lanes. The NFL registration did not include this joint procedure. There are zero comparable NFL grades for that specific method in this release. |
 
