@@ -25,6 +25,10 @@ All 49,082 archived policy decisions were repriced first. Every compared probabi
 
 The eight-family winner median used recorded forecasts on 110 games and the market on 230. The prior-season fitted spread model used direct inputs on 319. The recorded raw median was the strongest totals variant with any direct contribution. [Weekly elections, family votes and all eight weeks](weekly-family-election/README.md) · [Eight-family calibration, continuous forecasts and 48 matched scorecards](../research/2026-12-08-continuous-archive/README.md)
 
+The NBA adaptation of the NCAA sports-only rule supplied a basketball-model signal on 319 games and used the registered home/under default on 21. It scored **205/340 winners, 163/340 spreads and 164/340 totals** on the same selected contracts. [The sports-only choices for every game](../research/2026-12-08-continuous-archive/sport-only.md)
+
+The broader archive includes 5,808 frozen forecasts, 38,852 previously scored settings, 640 matched feature ablations and 284 family, feature and calibration comparisons. Four historical donor methods still need source data or a defined NBA equivalent: a timestamped lineup change with its fitted response, an NBA interpretation of football play EPA, dated FBS conference odds and residuals, or signed itinerary and weather exposure. [Feature ablations and the full intake audit](registered-194/README.md)
+
 ## What prices exist
 
 The five venue calendars returned 1,558 in-season events matching 360 games. Every final had winner, spread and total listings. Of the 891 scheduled games, 20 had at least one listed event and 871 had none. In the eight-day board, the subscription returned 103 two-sided pairs across two games, including alternates. Six fresh picks used 11:34:02 a.m. Pacific quotes and were issued at 11:34:21. Eighteen earlier contract picks retain their issue times. Each of the other 105 market slots has its missing input, and 22 have a standalone winner forecast. [Season listing census](season-event-census/README.md) · [All quote and issue times](full-eight-day-slate.csv)
