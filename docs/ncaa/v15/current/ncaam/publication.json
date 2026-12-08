@@ -20,8 +20,8 @@
   },
   "files": {
     "README.md": {
-      "bytes": 2239,
-      "sha256": "05554400a9dbe6e74068bca94b627184621d57525f63473a53fb9547db507336"
+      "bytes": 2832,
+      "sha256": "4914b5c3deba3452ba45ae67d3c9ff04c0b355615db8c0a5e57371bccc6aa968"
     },
     "board-2026-12-07.md": {
       "bytes": 4348,
@@ -56,8 +56,8 @@
       "sha256": "680f3f103957e5796e8a8c29d723f96cf92e43fdca7f60fc4ce156cca7fd7ee8"
     },
     "coverage.json": {
-      "bytes": 81834,
-      "sha256": "5c65ff48118233410969052e8a22d3b14bae5b682d64df1ccd302a35bc1aaf89"
+      "bytes": 81866,
+      "sha256": "8f0ff85c1f3592a83057250a518cc0c27a2bc5b0cce2b36e59a16f326e59caa9"
     },
     "exact-regrade/README.md": {
       "bytes": 889,
@@ -148,8 +148,8 @@
       "sha256": "1f287a67bd2f1177c295ed12cb98b742b024938f77f71b06094df4819c2100c5"
     },
     "validation_rows.csv.gz": {
-      "bytes": 353672,
-      "sha256": "d871690dd0a5b64618991f1fdf110e94eb595aae15e8b43ebe1f3f363a1dfb3b"
+      "bytes": 353659,
+      "sha256": "85283919c01a0fa0b768ce2594638d4258fc999c7911b5eea03c5c374513d1b5"
     },
     "week.csv": {
       "bytes": 208602,
@@ -198,5 +198,17 @@
     "as_of": "2026-12-08T02:28:48.696031Z",
     "new_provider_games": 7,
     "new_native_certificates": 0
+  },
+  "current_native_validation": {
+    "source": "exact-regrade/",
+    "as_of": "2026-12-08T02:11:09.007649Z",
+    "completed": 2003,
+    "files": [
+      "coverage.json",
+      "validation.csv",
+      "validation_rows.csv.gz",
+      "matched.csv",
+      "target_examples.json"
+    ]
   }
 }

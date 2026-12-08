@@ -2,7 +2,7 @@
 
 The latest ledger contains 5,786 announced fixtures and 1,958 finals. Exact T−15 validation replays the preserved native targets against all 1,958 official finals.
 
-[Weekly picks and clocks](week.csv) · [Following Monday–Sunday](following-week.csv) · [Full season](fixtures.csv.gz) · [Matched native validation](exact-regrade/matched.csv) · [Source gaps](exact-regrade/coverage.json) · [Provider-only historical validation](provider-scorecard.json)
+[Weekly picks and clocks](week.csv) · [Following Monday–Sunday](following-week.csv) · [Full season](fixtures.csv.gz) · [Matched native validation](matched.csv) · [Source gaps](coverage.json) · [Provider-only historical validation](provider-scorecard.json)
 
 [2026-12-07](board-2026-12-07.md) · [2026-12-08](board-2026-12-08.md) · [2026-12-09](board-2026-12-09.md) · [2026-12-10](board-2026-12-10.md) · [2026-12-11](board-2026-12-11.md) · [2026-12-12](board-2026-12-12.md) · [2026-12-13](board-2026-12-13.md) · [2026-12-14](board-2026-12-14.md)
 
@@ -13,3 +13,7 @@ The provider scorecard uses the most recent Kalshi observation returned at or be
 [Provider scorecard](provider-scorecard.md) · [All observed lines and quote clocks](provider-targets.csv) · [Registered policies and controls](provider-validation.csv) · [Missing games and inputs](provider-gaps.csv.gz) · [Exact native scorecards](exact-regrade/README.md) · [Native source gaps](exact-regrade/coverage.json) · [Provider team and instrument identity evidence](provider-identity-receipts.csv)
 
 The season ledger uses `winner_validation_quote_utc` for the native validation snapshot. The weekly board uses `winner_quote_utc` for the quote linked to its displayed issue. An unpriced original forecast retains its original issue time and gives the missing-price reason.
+
+## Current native validation files
+
+[Coverage and policy scorecards](coverage.json), [every registered policy](validation.csv), [decisions by contract](validation_rows.csv.gz), [matched controls](matched.csv) and [target examples](target_examples.json) use the verified exact-T−15 regrade. The [regrade receipt](exact-regrade/regrade-receipt.json) identifies its underlying checkpoint and final census. Earlier dated boards and research receipts retain their issue dates. Use [the full-season ledger](fixtures.csv.gz) for the latest joined schedule and [the weekly board](week.csv) for current picks and quote clocks.

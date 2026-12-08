@@ -20,8 +20,8 @@
   },
   "files": {
     "README.md": {
-      "bytes": 2027,
-      "sha256": "858dcb2b693f4a69dbdf3a81862a174660af3b984e14f1cbd19469beced46117"
+      "bytes": 2620,
+      "sha256": "edcf9e135000a955e0bfca5fa247aae77a7cd9bc3ad0a1361288c33995e3af81"
     },
     "board-2026-12-07.md": {
       "bytes": 4390,
@@ -56,8 +56,8 @@
       "sha256": "aa79085d17918dacbfdec2310f4189095d8cc5fa5099ebe45fb9c3cb396e88e5"
     },
     "coverage.json": {
-      "bytes": 81514,
-      "sha256": "0c9d42210f2b466113a4f95081363c3510b799c14cc794f16be055a506a9fec3"
+      "bytes": 81724,
+      "sha256": "02727e1bc56c80996578c95785aa4d970c22dc7f304caa370bf69376ae1e6e80"
     },
     "exact-regrade/README.md": {
       "bytes": 884,
@@ -100,8 +100,8 @@
       "sha256": "3ffd055b93e28c6e95efd4781896819aa7334692b5d4f18d74e9795802fc3efb"
     },
     "matched.csv": {
-      "bytes": 13414,
-      "sha256": "0113638cc6cc362a7aeb7af981de5cefcdb95c896150e25a4f2c66ea38ced1c9"
+      "bytes": 13437,
+      "sha256": "405dabb8757afd1f02a4e31bdcb03ce71dcd017132759e4e091e157ff0416738"
     },
     "provider-board-summary.json": {
       "bytes": 1639,
@@ -144,12 +144,12 @@
       "sha256": "a9f110fd5674fa62c7e996708a5b746b4038e4f69e11bf6f73aebcdc28e33a4d"
     },
     "validation.csv": {
-      "bytes": 7312,
-      "sha256": "b619857ceb4bed32731edb5c39bb39b1713aad023745096f1652793ecea35231"
+      "bytes": 7348,
+      "sha256": "39b45f7a9a101dcbd62a605bbb8c95e4389313b4118e71e0f4ecc71835ad8e2a"
     },
     "validation_rows.csv.gz": {
-      "bytes": 189506,
-      "sha256": "65d3a1453b211a98a3439b1cc01b1c2fe1bd086c05f94253104c3a283f8d2945"
+      "bytes": 189971,
+      "sha256": "19c72440a233f26dea9a3c1df2afc38f6cc28ac81b2174d4fd8e924573c6e50d"
     },
     "week.csv": {
       "bytes": 167292,
@@ -167,6 +167,18 @@
     "prior_return_sha256": "8f107e45d0618218779a26992b8b848bf1422b21a15269b09358aaa40bfe0bd4",
     "prior_capture_sha256": [
       "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d"
+    ]
+  },
+  "current_native_validation": {
+    "source": "exact-regrade/",
+    "as_of": "2026-12-08T02:11:07.881298Z",
+    "completed": 1958,
+    "files": [
+      "coverage.json",
+      "validation.csv",
+      "validation_rows.csv.gz",
+      "matched.csv",
+      "target_examples.json"
     ]
   }
 }
