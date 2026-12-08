@@ -1,11 +1,19 @@
 # NCAA Division I men · 2026–27
 
-The December 7–14 board covers 319 fixtures, including 299 upcoming at the December 7 issue at 8:29:31 p.m. Pacific. The season ledger covers 6,087 announced fixtures and 2,014 finals.
+The 10:30 p.m. Pacific issue on December 7 covers every fixture from December 7 through December 14. The [eight-day board](picks-with-times.md) gives the winner, spread and total for each fixture with the quote and original issue times, gross payout where priced, and the specific missing input for each unavailable market.
 
-The fresh provider capture priced 37 winners, 29 spreads and 43 totals. All 109 source quotes were observed at 8:27:05 p.m. Pacific. The latest board has 87 priced winners, 30 priced spreads and 43 priced totals. The other 212 upcoming games have an unpriced winner forecast.
+The men’s season ledger contains **6,087 announced fixtures and 2,014 finals**. The eight-day board contains 319 games, including 299 upcoming. [Full-season fixture ledger](fixtures.csv.gz) · [Eight-day prices and clocks](week.csv) · [Next calendar week](following-week.csv)
 
-[All picks with quote and issue times](picks-with-times.md) · [Weekly CSV](week.csv) · [Full season](fixtures.csv.gz) · [Following week](following-week.csv)
+| Upcoming market | With a price | With an unpriced forecast | Missing pick |
+|---|---:|---:|---:|
+| Winner | 87 | 212 | 0 |
+| Spread | 30 | 0 | 269 |
+| Total | 43 | 0 | 256 |
 
-[Matched native scorecards](exact-regrade/README.md) · [Earlier provider scorecards](provider-scorecard.md) · [Observed model and Kalshi decisions](provider-validation-rows.csv.gz) · [Every missing provider market](provider-gaps.csv.gz) · [Latest source receipts](../pregame-refresh-dec07-2026.json)
+The men’s Kalshi event catalog and bulk request each returned 43 listings. The refresh obtained 109 new prices, including 29 spreads and 43 totals after counting complete opposing pairs on the alternate menus.
 
-The season and native fixture ledgers include 140 independently verified pregame schedule clocks and raw response hashes. Each affected row specifies the native quote and settlement evidence still needed for a grade.
+All 208 quote and issue clock pairs have numeric gross payouts. This edition recovered 48 older men’s original payouts from signed source records. [Clock and payout audit](../pregame-quote-issue-verification-dec07-2229.csv)
+
+Completed-game validation covers 1,548 verified winner outcomes, 198 certified spreads and 189 certified totals. The wider exact-T−15 observations cover 1,189 spreads and 1,206 totals. The separate earlier-provider tier has 3,777 selected contracts and 2,265 missing game-markets. [Paired controls and policy leaders](../paired-validation-dec07/README.md) · [Exact native scorecards](exact-regrade/README.md) · [Earlier provider scorecards](provider-scorecard.md) · [Every missing provider market](provider-gaps.csv.gz)
+
+[Latest signed owner return](latest-owner.md) · [Launch command and progress stages](../launch.md)

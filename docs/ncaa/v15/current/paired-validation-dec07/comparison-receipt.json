@@ -1,0 +1,27 @@
+{
+  "matched_contract_cohort_rows": 9054,
+  "missing_contract_cohort_rows": 22762,
+  "complete_comparison_records": 15472,
+  "signed_archive_scorecards": 13122,
+  "source_comparison_counts": {
+    "Signed forecast archive": 13122,
+    "Frozen components": 80,
+    "Native policies": 88,
+    "Signed provider scoring": 12,
+    "Native team score tails": 2,
+    "Provider policies": 48,
+    "Postseason score & paired-score error transfers": 128,
+    "Transfer panel": 56,
+    "Separate team total tails": 12,
+    "FBS prior-season frozen selector": 16,
+    "NCAA archived opinions and NFL alternate-line transfer": 544,
+    "Nearest-strike and score-tail validation": 96,
+    "Weekly market-offset stack": 64,
+    "Weekly expert validation": 144,
+    "Historical alternate-curve selector": 48,
+    "NFL and FBS receiving policies": 1012
+  },
+  "cohorts_sha256": "d8dac5c0691e56b162aaa4558d39710c87502ef73edcf68d127cad0a83475cf6",
+  "missing_sha256": "ec1269e6601b86dda52706ab3807a2b842aa3b1cec5fe0ca15735d1385410c76",
+  "comparisons_sha256": "bb487835fdd711feb143d17a0ae56589701c47830d21cea44dc3c78de813ac3e"
+}
