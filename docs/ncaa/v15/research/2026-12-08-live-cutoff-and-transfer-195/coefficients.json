@@ -1,0 +1,830 @@
+[
+  {
+    "league": "ncaam",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 85,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      0.2235294117647059,
+      -0.001445569266113844,
+      0.0010991887185453752,
+      -0.00036171548425559344,
+      1.0
+    ],
+    "scale": [
+      0.7877961902486221,
+      0.01166718078128759,
+      0.01058372036599726,
+      0.002538483951075074,
+      1.0
+    ],
+    "coefficient": [
+      0.09190981552215738,
+      0.1582027562873978,
+      0.1939436071026349,
+      -0.046124452469935344,
+      -0.09505409645066693,
+      0.0
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 85,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      0.2235294117647059
+    ],
+    "scale": [
+      0.7877961902486216
+    ],
+    "coefficient": [
+      0.08935097862214571,
+      0.12554052642819305
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 85,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      -0.001445569266113844
+    ],
+    "scale": [
+      0.011667180781287591
+    ],
+    "coefficient": [
+      0.08452005713760373,
+      0.15018260225316166
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 85,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      0.0,
+      -0.001445569266113844,
+      0.0,
+      -0.00036171548425559344,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      0.01166718078128759,
+      1.0,
+      0.002538483951075074,
+      1.0
+    ],
+    "coefficient": [
+      0.0827285929909005,
+      0.0,
+      0.19596077611870613,
+      0.0,
+      -0.08829522524643305,
+      0.0
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 85,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      0.0
+    ],
+    "scale": [
+      1.0
+    ],
+    "coefficient": [
+      0.08218038634489323,
+      0.0
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 85,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      -0.001445569266113844
+    ],
+    "scale": [
+      0.011667180781287591
+    ],
+    "coefficient": [
+      0.08452005713760373,
+      0.15018260225316166
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 71,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      -0.11267605633802817,
+      -0.0012903386119064212,
+      -0.0010628930819217201,
+      -2.7264856485328974e-05,
+      0.38028169014084506
+    ],
+    "scale": [
+      0.8315825024859438,
+      0.011325510930710034,
+      0.010189407329568622,
+      0.00028191900402103296,
+      0.9248707132046196
+    ],
+    "coefficient": [
+      0.15505894308948043,
+      -0.12522226328846311,
+      -0.05012636725436863,
+      0.14142876519186137,
+      0.2275966407227228,
+      -0.08301105425520008
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 71,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      -0.11267605633802817
+    ],
+    "scale": [
+      0.8315825024859443
+    ],
+    "coefficient": [
+      0.15411260046608263,
+      -0.10490728886460281
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 71,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      -0.0012903386119064214
+    ],
+    "scale": [
+      0.011325510930710034
+    ],
+    "coefficient": [
+      0.15390764001930707,
+      0.0611579990343279
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 71,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      0.0,
+      -0.0012903386119064212,
+      0.0,
+      -2.7264856485328974e-05,
+      0.38028169014084506
+    ],
+    "scale": [
+      1.0,
+      0.011325510930710034,
+      1.0,
+      0.00028191900402103296,
+      0.9248707132046196
+    ],
+    "coefficient": [
+      0.15440557609992556,
+      0.0,
+      -0.06283552431211652,
+      0.0,
+      0.20614238471886273,
+      -0.09167884783991827
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 71,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      0.0
+    ],
+    "scale": [
+      1.0
+    ],
+    "coefficient": [
+      0.15376530209743375,
+      0.0
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 71,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      -0.0012903386119064214
+    ],
+    "scale": [
+      0.011325510930710034
+    ],
+    "coefficient": [
+      0.15390764001930707,
+      0.0611579990343279
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 80,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      0.0625,
+      -0.0013629480309418304,
+      0.001460961842934937,
+      -3.255801362285276e-05,
+      0.0
+    ],
+    "scale": [
+      0.8115378919064716,
+      0.015198747496676235,
+      0.013547469555401096,
+      0.00019709973041159848,
+      1.0
+    ],
+    "coefficient": [
+      -0.20761736295982858,
+      0.10141796105624179,
+      -0.07331702316787005,
+      0.11537096557070334,
+      0.08383072663968691,
+      0.0
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 80,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      0.0625
+    ],
+    "scale": [
+      0.8115378919064716
+    ],
+    "coefficient": [
+      -0.2074570576176795,
+      0.12764651205809083
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 80,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      -0.0013629480309418304
+    ],
+    "scale": [
+      0.015198747496676235
+    ],
+    "coefficient": [
+      -0.2068364553406001,
+      -0.030512425605111974
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 80,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      0.0,
+      -0.0013629480309418304,
+      0.0,
+      -3.255801362285276e-05,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      0.015198747496676235,
+      1.0,
+      0.00019709973041159848,
+      1.0
+    ],
+    "coefficient": [
+      -0.20692673780154444,
+      0.0,
+      -0.06636310021865378,
+      0.0,
+      0.0660150216075862,
+      0.0
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 80,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      0.0
+    ],
+    "scale": [
+      1.0
+    ],
+    "coefficient": [
+      -0.2068140029050953,
+      0.0
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaam",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 80,
+    "latest_prior_result_utc": "2026-04-05T04:44:01+00:00",
+    "mean": [
+      -0.0013629480309418304
+    ],
+    "scale": [
+      0.015198747496676235
+    ],
+    "coefficient": [
+      -0.2068364553406001,
+      -0.030512425605111974
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 57,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.24561403508771928,
+      -0.004688553302249516,
+      0.002364998232782317,
+      -0.0012853502309692249,
+      1.0
+    ],
+    "scale": [
+      0.6006050094253927,
+      0.01190234710860764,
+      0.008699618537802585,
+      0.004001477776798793,
+      1.0
+    ],
+    "coefficient": [
+      0.00540042294478071,
+      -0.015606090537552122,
+      0.13007332449853515,
+      0.0076034501171164115,
+      -0.025248227260270383,
+      0.0
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 57,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.24561403508771928
+    ],
+    "scale": [
+      0.6006050094253925
+    ],
+    "coefficient": [
+      -0.0001733951980225436,
+      -0.0037406554731638183
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 57,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      -0.004688553302249516
+    ],
+    "scale": [
+      0.011902347108607643
+    ],
+    "coefficient": [
+      0.005444129772235757,
+      0.12217717963441957
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 57,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.0,
+      -0.004688553302249516,
+      0.0,
+      -0.0012853502309692249,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      0.01190234710860764,
+      1.0,
+      0.004001477776798793,
+      1.0
+    ],
+    "coefficient": [
+      0.006119151780711899,
+      0.0,
+      0.12901072429397148,
+      0.0,
+      -0.025218870646315856,
+      0.0
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 57,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.0
+    ],
+    "scale": [
+      1.0
+    ],
+    "coefficient": [
+      0.00016470105294703194,
+      0.0
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "winner",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 57,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      -0.004688553302249516
+    ],
+    "scale": [
+      0.011902347108607643
+    ],
+    "coefficient": [
+      0.005444129772235757,
+      0.12217717963441957
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 25,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.0,
+      -0.004847484145031229,
+      -0.0019124172665852801,
+      -0.0002280317156059328,
+      0.76
+    ],
+    "scale": [
+      0.6324555320336759,
+      0.009789133201618014,
+      0.00965779085404878,
+      0.0004947700671338736,
+      0.6499230723708768
+    ],
+    "coefficient": [
+      0.03093699183135657,
+      0.015593768212955335,
+      0.04392295809467681,
+      0.38089187864330076,
+      -0.008607530517566495,
+      0.1512562163839311
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 25,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.0
+    ],
+    "scale": [
+      0.6324555320336759
+    ],
+    "coefficient": [
+      0.032061598176751326,
+      0.13375341256608095
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 25,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      -0.004847484145031229
+    ],
+    "scale": [
+      0.009789133201618014
+    ],
+    "coefficient": [
+      0.031981774200432384,
+      0.09488482863309752
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 25,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.0,
+      -0.004847484145031229,
+      0.0,
+      -0.0002280317156059328,
+      0.76
+    ],
+    "scale": [
+      1.0,
+      0.009789133201618014,
+      1.0,
+      0.0004947700671338736,
+      0.6499230723708768
+    ],
+    "coefficient": [
+      0.03202822035762671,
+      0.0,
+      0.09215491670315852,
+      0.0,
+      0.03805104112605101,
+      0.14812658776296783
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 25,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.0
+    ],
+    "scale": [
+      1.0
+    ],
+    "coefficient": [
+      0.03195990646179605,
+      0.0
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "spread",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 25,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      -0.004847484145031229
+    ],
+    "scale": [
+      0.009789133201618014
+    ],
+    "coefficient": [
+      0.031981774200432384,
+      0.09488482863309752
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 47,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      -0.14893617021276595,
+      0.0010207168514786268,
+      -0.00351157014753351,
+      8.428324344440734e-05,
+      0.0
+    ],
+    "scale": [
+      0.5826835718140067,
+      0.021664966559065905,
+      0.020532076267458704,
+      0.0008728841132076398,
+      1.0
+    ],
+    "coefficient": [
+      -0.0038071840353328568,
+      0.2992864149110211,
+      -0.1618206395764917,
+      -0.23174075813998846,
+      0.2024937686471898,
+      0.0
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 47,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      -0.14893617021276595
+    ],
+    "scale": [
+      0.5826835718140065
+    ],
+    "coefficient": [
+      -0.0038448775000421305,
+      0.20263358138734333
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 47,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.0010207168514786268
+    ],
+    "scale": [
+      0.021664966559065905
+    ],
+    "coefficient": [
+      -0.003559121884796368,
+      -0.03741282004379293
+    ],
+    "lane": "earlier_feature_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_full",
+    "train": 47,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.0,
+      0.0010207168514786268,
+      0.0,
+      8.428324344440734e-05,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      0.021664966559065905,
+      1.0,
+      0.0008728841132076398,
+      1.0
+    ],
+    "coefficient": [
+      -0.0034342375758625626,
+      0.0,
+      -0.1323405786351828,
+      0.0,
+      0.21571051501030333,
+      0.0
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_forecast",
+    "train": 47,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.0
+    ],
+    "scale": [
+      1.0
+    ],
+    "coefficient": [
+      -0.003497095704819238,
+      0.0
+    ],
+    "lane": "recorded_forecast_120m"
+  },
+  {
+    "league": "ncaaw",
+    "market": "total",
+    "evidence": "closest",
+    "model": "stack_residual",
+    "train": 47,
+    "latest_prior_result_utc": "2026-04-06T04:09:27+00:00",
+    "mean": [
+      0.0010207168514786268
+    ],
+    "scale": [
+      0.021664966559065905
+    ],
+    "coefficient": [
+      -0.003559121884796368,
+      -0.03741282004379293
+    ],
+    "lane": "recorded_forecast_120m"
+  }
+]

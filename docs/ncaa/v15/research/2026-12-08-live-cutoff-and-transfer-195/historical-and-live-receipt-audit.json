@@ -1,0 +1,116 @@
+{
+  "ncaam": {
+    "missing": 1460,
+    "candidate_rows": {
+      "winner": 146,
+      "spread": 5,
+      "total": 5
+    },
+    "candidate_games": 146,
+    "candidate_sources": 315,
+    "clock_rejects": 22,
+    "cache_sha": "afdb29cf33810cbc6d3ee6ee938428626f1623096aa3f02f9b2b31c60ffa0ef6",
+    "held_sha": "db451922763698f062ffec77d885815562004dda109812d700b399a571cd1729",
+    "sha_verified_historical_requests": 2140,
+    "distinct_original_historical_bodies": 2140,
+    "distinct_snapshots_replayed": 3,
+    "new_earlier_archive_paired_prices": 0,
+    "saved_live_market_receipts": 0,
+    "saved_live_verification": {},
+    "saved_live_issued_rows": []
+  },
+  "ncaaw": {
+    "missing": 4633,
+    "candidate_rows": {
+      "winner": 109,
+      "spread": 1
+    },
+    "candidate_games": 110,
+    "candidate_sources": 226,
+    "clock_rejects": 30,
+    "cache_sha": "4a556e736f3e35461c983d04641894b7535ad3aa2c6d5d79e071b4c03b9f93ef",
+    "held_sha": "ee53cdfbe44752ea0fbd39cd7dd5ca3d411854e4e3efca708bd3f11fbf25fa2b",
+    "sha_verified_historical_requests": 856,
+    "distinct_original_historical_bodies": 855,
+    "distinct_snapshots_replayed": 6,
+    "new_earlier_archive_paired_prices": 0,
+    "saved_live_market_receipts": 3,
+    "saved_live_verification": {
+      "verified_issued_capture": 3
+    },
+    "saved_live_issued_rows": [
+      {
+        "alternates_requested": true,
+        "contract": "ea95821d9e25461550cffc5d5bb5c7fd|winner",
+        "cutoff_utc": "2026-12-08T15:45:00Z",
+        "game_id": "ncaaw:ncaa:contest:6649190",
+        "league": "ncaaw",
+        "market": "winner",
+        "native_ticker": null,
+        "observed_pairs": 1,
+        "original_historical_reference": {
+          "contract": "ea95821d9e25461550cffc5d5bb5c7fd|winner",
+          "quote_time": "2026-12-08T15:40:24Z",
+          "snapshot_time": "2026-12-08T15:40:36Z",
+          "source_sha256": "9db16eff1b2566de954ddfa381d3ecbce408f9fda2744d95854fd0edebc9e422"
+        },
+        "original_model_side": "Stony Brook",
+        "original_pick": "Stony Brook",
+        "original_side_issued_utc": "2026-12-08T15:41:42.711277Z",
+        "original_side_ticker": "KXNCAAWBGAME-26DEC08STONFAU-STON",
+        "quote_utc": "2026-12-08T15:41:39Z",
+        "received_utc": "2026-12-08T15:41:40.389352Z",
+        "selected_shorter_side": "NO",
+        "source_sha256": "d088ee2968c1779117c40690e773d50fb379b334d7766f20c8ccd450826306aa"
+      },
+      {
+        "alternates_requested": true,
+        "contract": "ea95821d9e25461550cffc5d5bb5c7fd|total|241/2",
+        "cutoff_utc": "2026-12-08T15:45:00Z",
+        "game_id": "ncaaw:ncaa:contest:6649190",
+        "league": "ncaaw",
+        "market": "total",
+        "native_ticker": "KXNCAAWBTOTAL-26DEC08STONFAU-121",
+        "observed_pairs": 11,
+        "original_historical_reference": {
+          "contract": "ea95821d9e25461550cffc5d5bb5c7fd|total|241/2",
+          "quote_time": "2026-12-08T15:40:24Z",
+          "snapshot_time": "2026-12-08T15:40:36Z",
+          "source_sha256": "9db16eff1b2566de954ddfa381d3ecbce408f9fda2744d95854fd0edebc9e422"
+        },
+        "original_model_side": "NO",
+        "original_pick": "Under 120.5",
+        "original_side_issued_utc": "2026-12-08T15:41:42.711277Z",
+        "original_side_ticker": "KXNCAAWBTOTAL-26DEC08STONFAU-121",
+        "quote_utc": "2026-12-08T15:41:39Z",
+        "received_utc": "2026-12-08T15:41:40.389352Z",
+        "selected_shorter_side": "NO",
+        "source_sha256": "d088ee2968c1779117c40690e773d50fb379b334d7766f20c8ccd450826306aa"
+      },
+      {
+        "alternates_requested": true,
+        "contract": "ea95821d9e25461550cffc5d5bb5c7fd|spread|7/2",
+        "cutoff_utc": "2026-12-08T15:45:00Z",
+        "game_id": "ncaaw:ncaa:contest:6649190",
+        "league": "ncaaw",
+        "market": "spread",
+        "native_ticker": "KXNCAAWBSPREAD-26DEC08STONFAU-STON4",
+        "observed_pairs": 9,
+        "original_historical_reference": {
+          "contract": "ea95821d9e25461550cffc5d5bb5c7fd|spread|7/2",
+          "quote_time": "2026-12-08T15:40:24Z",
+          "snapshot_time": "2026-12-08T15:40:36Z",
+          "source_sha256": "9db16eff1b2566de954ddfa381d3ecbce408f9fda2744d95854fd0edebc9e422"
+        },
+        "original_model_side": "YES",
+        "original_pick": "Stony Brook -3.5",
+        "original_side_issued_utc": "2026-12-08T15:41:42.711277Z",
+        "original_side_ticker": "KXNCAAWBSPREAD-26DEC08STONFAU-STON4",
+        "quote_utc": "2026-12-08T15:41:39Z",
+        "received_utc": "2026-12-08T15:41:40.389352Z",
+        "selected_shorter_side": "NO",
+        "source_sha256": "d088ee2968c1779117c40690e773d50fb379b334d7766f20c8ccd450826306aa"
+      }
+    ]
+  }
+}
