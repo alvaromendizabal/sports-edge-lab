@@ -1,6 +1,6 @@
 # NCAA Division I men · 2026–27 validation
 
-Schedule and results through December 7, 2026 at 8:20 PM Pacific. The ledger contains **6,087 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
+Schedule and results through December 7, 2026 at 9:31 PM Pacific. The ledger contains **6,087 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
 
 ## Saved forecasts at the V15 line
 
@@ -21,9 +21,9 @@ All rows below use the same selected contract for that game. The nine registered
 | Market | Policy | Correct/graded | 95% interval | Direct / fallback / missing | Matched control | Model-only / control-only |
 | --- | --- | --- | --- | --- | --- | --- |
 | Winner | Original score with market fallback | 609/855 (71.2%) | 68.1–74.2% | 156 / 699 / 693 | 586/818 | 6 / 13 |
-| Winner | Earlier-game score model | 896/1244 (72.0%) | 69.5–74.4% | 1244 / 0 / 304 | 586/818 | 64 / 100 |
+| Winner | Earlier-game score model | 976/1345 (72.6%) | 70.1–74.9% | 1345 / 0 / 203 | 586/818 | 64 / 100 |
 | Winner | Shorter Kalshi payout | 586/818 (71.6%) | 68.5–74.6% | 818 / 0 / 730 | 586/818 | 0 / 0 |
-| Winner | Score and market hybrid | 896/1244 (72.0%) | 69.5–74.4% | 1244 / 0 / 304 | 586/818 | 64 / 100 |
+| Winner | Score and market hybrid | 976/1345 (72.6%) | 70.1–74.9% | 1345 / 0 / 203 | 586/818 | 64 / 100 |
 | Spread · certified | Original score with market fallback | 100/198 (50.5%) | 43.6–57.4% | 90 / 108 / 0 | 100/198 | 18 / 18 |
 | Spread · certified | Earlier-game score model | 102/198 (51.5%) | 44.6–58.4% | 198 / 0 / 0 | 100/198 | 48 / 46 |
 | Spread · certified | Shorter Kalshi payout | 100/198 (50.5%) | 43.6–57.4% | 198 / 0 / 0 | 100/198 | 0 / 0 |
