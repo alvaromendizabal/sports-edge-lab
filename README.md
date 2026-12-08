@@ -88,9 +88,11 @@ The V14 spread target was the full-game Kalshi line selected at T−15, with bot
 <!-- NFL_V14_CURRENT -->
 ## NFL · December 8–15, 2026
 
-[Weekly cards and every issue time](tracks/nfl/current/upcoming-game-cards/README.md) · [Live dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Verified launch command](tracks/nfl/current/research/v15-recovery-20261208/README.md) · [Season validation and coverage gaps](tracks/nfl/current/research/v15-validation-20261208/README.md)
+[Weekly cards and every issue time](tracks/nfl/current/upcoming-game-cards/README.md) · [Live dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Verified launch command](tracks/nfl/current/research/v15-owner-repair-20261208/README.md) · [Season validation and coverage gaps](tracks/nfl/current/research/v15-validation-20261208/README.md)
 
 All 15 upcoming games have saved winner, signed spread and total picks. The latest verified paid capture finished December 7 at 10:34:55 p.m. Pacific. Across 193 finals, the weekly-frozen rules scored 137/191 winners, 103/192 spreads and 111/192 totals on exact-T−15 contracts. The matched shorter-payout controls were 129/191, 99/192 and 101/192. Three earlier Dallas–Seattle pairs and the Giants–Washington winner tie appear separately.
+
+The standalone owner passed cold and warm qualification across 16/16 private substages. The new cross-sport replay accounts for 176 source registrations and tested 23,913 compatible archived candidates. [All signed standings](tracks/nfl/current/research/v15-owner-repair-20261208/verified-nfl-reference-standings.csv) · [Quote availability for each game and market](tracks/nfl/current/upcoming-game-cards/offer-status.csv)
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->

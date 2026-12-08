@@ -1,5 +1,7 @@
 # NFL owner master prompt · V15
 
+[Current standalone owner executable, guarded command and qualification](../../../tracks/nfl/current/research/v15-owner-repair-20261208/README.md) · [176-entry transfer census and matched validation](../../../tracks/nfl/current/research/v15-owner-repair-20261208/challenger-inventory-176.csv) · [Week 14 dashboard, 15 scores and 45 picks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+
 [December 8 recovery executable and verified launch](../../../tracks/nfl/current/research/v15-recovery-20261208/README.md) · [Exact validation and cross-sport results](../../../tracks/nfl/current/research/v15-validation-20261208/README.md) · [December 8–15 fixture cards](../../../tracks/nfl/current/upcoming-game-cards/README.md)
 
 [Qualified execution code, measured accuracy and 45-substage progress](../../../tracks/nfl/current/research/v15-release-7178b26c80e7/README.md) · [All game cards and current picks](../../../tracks/nfl/current/upcoming-game-cards/README.md) · [Live NFL dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)

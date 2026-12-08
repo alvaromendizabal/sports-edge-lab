@@ -1,5 +1,7 @@
 # NFL V15 execution · December 8
 
+**Archived launcher.** [Use the current standalone executable and SHA-256-guarded command](../v15-owner-repair-20261208/README.md). The new entry point accepts the standard resource flags. The private edition includes its saved model engine.
+
 [Download the guarded executable](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/tracks/nfl/current/research/v15-recovery-20261208/NFL_V15_Owner_Recovery.pyz) · [Game cards](../../upcoming-game-cards/README.md) · [Validation and progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/validation-and-progress.html) · [Validation, gaps and challenger inventory](../v15-validation-20261208/README.md)
 
 ## Launch in SageMaker
