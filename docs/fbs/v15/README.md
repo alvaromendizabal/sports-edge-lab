@@ -1,7 +1,7 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-[Launch qualified V179](owner-runs/v179-qualified/README.md) · [Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
+[All 949 fixtures by week](weekly/README.md) · [Launch qualified V179](owner-runs/v179-qualified/README.md) · [Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
 
 As of December 08, 09:33 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
