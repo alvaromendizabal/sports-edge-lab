@@ -1,0 +1,28 @@
+game_id,away,home,cutoff_utc,event_id,requests,matched_responses,event_unavailable,two_sided_snapshots,latest_valid_snapshot,last_update,control_team,fixed_team,result_team,control_correct,fixed_correct,formerly_unmatched
+401856658,Tennessee State,Georgia,2026-09-05T18:45:00+00:00,6a210786327aaa1d1d7565f7b119f094,82,82,0,0,,,,Georgia,Georgia,,1,True
+401856668,Missouri State,Texas A&M,2026-09-05T22:45:00+00:00,19db717a66097e6d3fb887ae8cf3aaae,82,82,0,0,,,,Texas A&M,Texas A&M,,1,True
+401856771,Nicholls,Kansas State,2026-09-05T22:45:00+00:00,b4077e17d5393758cd18778ca067bd0a,82,82,0,0,,,,Kansas State,Kansas State,,1,True
+401856774,Morgan State,Arizona State,2026-09-06T01:45:00+00:00,4239b7c310247c5b1c1a5e975fc6d53f,82,81,1,0,,,,Arizona State,Arizona State,,1,True
+401856789,Grambling,TCU,2026-09-12T23:45:00+00:00,9b246ebb525b38decbb86a8e6f23c76f,82,81,1,0,,,,TCU,TCU,,1,True
+401856791,UT Martin,West Virginia,2026-09-12T16:45:00+00:00,c3281cee9975bf6d8ed8106826279caf,82,81,1,0,,,,West Virginia,West Virginia,,1,True
+401856803,Murray State,Oklahoma State,2026-09-19T22:45:00+00:00,6c41bd5edc806bb66ae3038c8bfa3df0,82,81,1,0,,,,Oklahoma State,Oklahoma State,,1,True
+401858220,Norfolk State,Virginia,2026-09-11T22:45:00+00:00,d70ad98172b9cd2090eb75ff32866e04,82,82,0,0,,,,Virginia,Virginia,,1,True
+401858237,Central Arkansas,Florida State,2026-09-26T18:45:00+00:00,752cd9cc9331543601fd37f21b8c7430,82,81,1,0,,,,Florida State,Florida State,,1,True
+401858432,Ball State,Ohio State,2026-09-05T16:15:00+00:00,9bb89639201454f186964f5b86365760,82,82,0,0,,,,Ohio State,Ohio State,,1,True
+401858446,Utah State,Washington,2026-09-12T19:15:00+00:00,2186fba5726dbd7fee2ce72477bdaa2b,82,82,0,0,,,,Washington,Washington,,1,True
+401858454,Kent State,Ohio State,2026-09-19T15:45:00+00:00,6eee31d7778965a3e617f10146619c1d,82,81,1,0,,,,Ohio State,Ohio State,,1,True
+401858455,Portland State,Oregon,2026-09-19T02:15:00+00:00,5658a82b80479ea42281da7d3e3e1337,82,81,1,0,,,,Oregon,Oregon,,1,True
+401858456,Buffalo,Penn State,2026-09-19T15:45:00+00:00,36baf28c66c363255bb0cd88b6aaf914,82,81,1,0,,,,Penn State,Penn State,,1,True
+401860879,Portland State,San Diego State,2026-09-06T01:15:00+00:00,2d361438c10dddccfd25146090dae71a,82,81,1,0,,,,San Diego State,San Diego State,,1,True
+401860890,Duquesne,Washington State,2026-09-19T19:15:00+00:00,8bdb9d65119df877f2e2ec632d28fef1,82,81,1,0,,,,Washington State,Washington State,,1,True
+401862772,UT Martin,Memphis,2026-09-19T22:45:00+00:00,36bb6ea150432c9958bd533c49b06f23,82,81,1,0,,,,Memphis,Memphis,,1,True
+401862777,Delaware State,South Florida,2026-09-19T22:45:00+00:00,d72de7a6a2387f86edc530bbe90a7664,82,81,1,0,,,,South Florida,South Florida,,1,True
+401864494,San José State,USC,2026-08-29T18:45:00+00:00,3313dcc5e91f9a2dda995a5e36e55f52,82,82,0,0,,,,USC,USC,,1,True
+401864499,Fordham,North Dakota State,2026-09-05T19:15:00+00:00,3d0ba3d979787ef14b6fb75e65455672,82,82,0,0,,,,North Dakota State,North Dakota State,,1,True
+401864504,Cal Poly,San José State,2026-09-13T00:45:00+00:00,a323953025cbf4302d4aa87270f9505a,82,81,1,0,,,,San José State,San José State,,1,True
+401866411,Mississippi Valley State,Sacramento State,2026-09-06T01:45:00+00:00,29cb5ab7b872568cd54873777ff226ff,82,81,1,0,,,,Sacramento State,Sacramento State,,1,True
+401866413,Stony Brook,Ball State,2026-09-12T17:45:00+00:00,50ca382289647d24354223aa3512c02f,82,81,1,0,,,,Ball State,Ball State,,1,True
+401867973,Norfolk State,Old Dominion,2026-09-05T21:45:00+00:00,6dfe38a40bc077f3c10d6aa9333f512d,82,82,0,0,,,,Old Dominion,Old Dominion,,1,True
+401869129,Northwestern State,Louisiana Tech,2026-09-05T23:15:00+00:00,6def2370b6493e65be537864869f5f20,82,82,0,0,,,,Louisiana Tech,Louisiana Tech,,1,True
+401869955,Georgia State,Kennesaw State,2026-09-12T22:45:00+00:00,c9c138c45cb4d0e8a39f962795671ffb,82,81,1,0,,,,Kennesaw State,Georgia State,,0,True
+401871046,Lindenwood,Missouri State,2026-09-12T22:45:00+00:00,dd26f75c6a8efab5ecb852bbfa85ef6c,82,81,1,0,,,,Missouri State,Missouri State,,1,True
