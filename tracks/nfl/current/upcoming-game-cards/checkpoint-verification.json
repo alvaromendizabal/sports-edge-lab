@@ -1,9 +1,9 @@
 {
-  "run_id": "20261208T215116Z-8f4372bd28",
+  "manifest_sha256": "a6afb98ad491f72b2c6ff43ed6ae97d8beee7535b0c7fa6e98981b180e53b16b",
+  "part_bytes": 37929316,
+  "part_sha256": "31379780d005129303878a457c54d51a8f4e542d4436b7d3814205e505bba78e",
+  "run_id": "20261208T224707Z-e0fab89e2b",
+  "source_ledger_sha256": "f782528974e508c9f704754c669a8709d6b46cd929101ec4789303f8e86c3206",
   "status": "VERIFIED_PARTIAL_RESUMABLE",
-  "manifest_sha256": "1a2e959c107fef53ab34f71c9d818157d8f327d51a036aa30d3e44793b5994a3",
-  "part_sha256": "086bf3ac3f0cbc6d1ebda90399438cbcaab631f197ef97eeabc07cd41d8a1a3b",
-  "verified_members": 6877,
-  "part_bytes": 23521775,
-  "source_ledger_sha256": "c60862f045de3f70f95180716876b2cb209a95bd5c3c1528d74be245e1322e48"
+  "verified_members": 10122
 }

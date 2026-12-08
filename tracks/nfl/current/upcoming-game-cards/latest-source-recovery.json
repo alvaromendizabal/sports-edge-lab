@@ -1,98 +1,97 @@
 {
-  "checked_utc": "2026-12-08T22:13:24.879124+00:00",
-  "owner_checkpoint": "20261208T215116Z-8f4372bd28",
-  "manifest_sha256": "1a2e959c107fef53ab34f71c9d818157d8f327d51a036aa30d3e44793b5994a3",
+  "checked_utc": "2026-12-08T23:03:19.262925+00:00",
   "historical_repricing": {
-    "source_run": "20261208T215116Z-8f4372bd28",
-    "source_ledger_sha256": "c60862f045de3f70f95180716876b2cb209a95bd5c3c1528d74be245e1322e48",
-    "reviewed": 579,
     "dispositions": {
       "Repriced original signed selection": 579
     },
-    "rows_sha256": "e0c4f6af7ed4467c22039b250d93b062c7bc4b50a9a8d84c4d9a8420224e70e5",
     "new_fits": 0,
-    "new_market_calls": 0,
     "new_issues": 0,
-    "revalidated_utc": "2026-12-08T22:13:03.463211+00:00",
-    "recovered_latest_run": "20261208T215116Z-8f4372bd28"
+    "new_market_calls": 0,
+    "recovered_latest_run": "20261208T224707Z-e0fab89e2b",
+    "reviewed": 579,
+    "rows_sha256": "e0c4f6af7ed4467c22039b250d93b062c7bc4b50a9a8d84c4d9a8420224e70e5",
+    "source_ledger_sha256": "f782528974e508c9f704754c669a8709d6b46cd929101ec4789303f8e86c3206",
+    "source_run": "20261208T224707Z-e0fab89e2b"
   },
+  "manifest_sha256": "a6afb98ad491f72b2c6ff43ed6ae97d8beee7535b0c7fa6e98981b180e53b16b",
   "native_inventory": {
+    "all_season_ticker_keys": 26608,
+    "all_series_cursors_exhausted": true,
+    "all_years_event_suffixes": 609,
+    "all_years_series_event_ids": 1722,
+    "api_requests_including_archive_cutoff_and_milestones": 43,
     "capture_utc": "2026-12-08T21:21:13.862793+00:00",
     "catalog_complete_for_series": [
       "KXNFLGAME",
       "KXNFLSPREAD",
       "KXNFLTOTAL"
     ],
-    "separate_milestone_capture_utc": "2026-12-08T21:20:27.746613+00:00",
-    "all_series_cursors_exhausted": true,
-    "regular": {
-      "official_games": 272,
-      "with_milestone": 224,
-      "with_any_full_game_listing": 224,
-      "games_by_market": {
-        "winner": 224,
-        "spread": 208,
-        "total": 208
-      },
-      "active_games_by_market": {
-        "winner": 31,
-        "spread": 15,
-        "total": 15
-      },
-      "contracts_by_market": {
-        "winner": 448,
-        "spread": 5686,
-        "total": 4230
-      },
-      "active_contracts_by_market": {
-        "winner": 62,
-        "spread": 385,
-        "total": 285
-      }
-    },
-    "preseason": {
-      "official_games": 49,
-      "with_milestone": 49,
-      "with_any_full_game_listing": 49,
-      "games_by_market": {
-        "winner": 49,
-        "spread": 49,
-        "total": 49
-      },
-      "active_games_by_market": {
-        "winner": 0,
-        "spread": 0,
-        "total": 0
-      },
-      "contracts_by_market": {
-        "winner": 98,
-        "spread": 1203,
-        "total": 939
-      },
-      "active_contracts_by_market": {
-        "winner": 0,
-        "spread": 0,
-        "total": 0
-      }
-    },
-    "current_named_fixture_contracts": 12604,
-    "all_season_ticker_keys": 26608,
-    "all_years_series_event_ids": 1722,
-    "all_years_event_suffixes": 609,
     "current_milestones": 273,
-    "linked_events_across_market_types": 16026,
+    "current_named_fixture_contracts": 12604,
     "current_scope_unmatched": 0,
-    "unmatched_milestones": 0,
+    "kickoff_clock_differences": [],
+    "linked_events_across_market_types": 16026,
     "official_phase_precedence": [
       {
-        "game_id": "2026_PRE_0_CAR_ARI",
         "exchange_phase": "REG",
+        "game_id": "2026_PRE_0_CAR_ARI",
         "official_phase": "PRE"
       }
     ],
-    "kickoff_clock_differences": [],
-    "api_requests_including_archive_cutoff_and_milestones": 43,
-    "prices_used_from_exchange": 0
+    "preseason": {
+      "active_contracts_by_market": {
+        "spread": 0,
+        "total": 0,
+        "winner": 0
+      },
+      "active_games_by_market": {
+        "spread": 0,
+        "total": 0,
+        "winner": 0
+      },
+      "contracts_by_market": {
+        "spread": 1203,
+        "total": 939,
+        "winner": 98
+      },
+      "games_by_market": {
+        "spread": 49,
+        "total": 49,
+        "winner": 49
+      },
+      "official_games": 49,
+      "with_any_full_game_listing": 49,
+      "with_milestone": 49
+    },
+    "prices_used_from_exchange": 0,
+    "regular": {
+      "active_contracts_by_market": {
+        "spread": 385,
+        "total": 285,
+        "winner": 62
+      },
+      "active_games_by_market": {
+        "spread": 15,
+        "total": 15,
+        "winner": 31
+      },
+      "contracts_by_market": {
+        "spread": 5686,
+        "total": 4230,
+        "winner": 448
+      },
+      "games_by_market": {
+        "spread": 208,
+        "total": 208,
+        "winner": 224
+      },
+      "official_games": 272,
+      "with_any_full_game_listing": 224,
+      "with_milestone": 224
+    },
+    "separate_milestone_capture_utc": "2026-12-08T21:20:27.746613+00:00",
+    "unmatched_milestones": 0
   },
-  "provider_capture_sha256": "d3fd1f59129168aa4f66f4bb004fcbe5f62b8518ad19bd21a01cefe20cabec56"
+  "owner_checkpoint": "20261208T224707Z-e0fab89e2b",
+  "provider_capture_sha256": "64ff376099aae8bea2e62faae489682780d531157666d05ba211ed571babd50c"
 }
