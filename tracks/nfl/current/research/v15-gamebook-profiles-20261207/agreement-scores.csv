@@ -1,0 +1,19 @@
+market,population,comparison,correct,graded,accuracy,matched_kalshi_correct,model_only,control_only,additional_for_70,wilson_low,wilson_high,paired_week_low,paired_week_high,selected,unique_settings
+winner,observed,Best retrospectively observed,134,192,0.69791667,130,10,6,1,0.62961,0.758459,-0.0105263,0.056701,"('Preseason half-market', 'Switch to gamebook model', 0.2, 'winner|T15_WINNER/N205/margin/all_no_market/tensorflow/compact/empirical/cdf_beta|1/4|2/5|ORIGINAL')",1893
+winner,observed,Earlier-settled weekly selector,124,192,0.64583333,130,5,11,11,0.5759295,0.7100161,-0.0483871,-0.0153061,Earlier-settled,1893
+winner,certified,Best retrospectively observed,133,191,0.69633508,129,10,6,1,0.6277808,0.7571476,-0.010582,0.056701,"('Preseason half-market', 'Switch to gamebook model', 0.2, 'winner|T15_WINNER/N205/margin/all_no_market/tensorflow/compact/empirical/cdf_beta|1/4|2/5|ORIGINAL')",1893
+winner,certified,Earlier-settled weekly selector,123,191,0.64397906,129,5,11,11,0.5738477,0.7084331,-0.0483871,-0.0153846,Earlier-settled,1893
+winner,native exact,Best retrospectively observed,133,191,0.69633508,129,10,6,1,0.6277808,0.7571476,-0.010582,0.056701,"('Preseason half-market', 'Switch to gamebook model', 0.2, 'winner|T15_WINNER/N205/margin/all_no_market/tensorflow/compact/empirical/cdf_beta|1/4|2/5|ORIGINAL')",1893
+winner,native exact,Earlier-settled weekly selector,123,191,0.64397906,129,5,11,11,0.5738477,0.7084331,-0.0483871,-0.0153846,Earlier-settled,1893
+spread,observed,Best retrospectively observed,115,193,0.59585492,100,41,26,21,0.5254054,0.6625631,0.0,0.1631579,"('Preseason half-market', 'Confirm, otherwise use fixed market', 0.2, 'spread|N205/xgboost/cdf_beta|1/2|2/5|ORIGINAL')",8050
+spread,observed,Earlier-settled weekly selector,101,193,0.52331606,100,29,28,35,0.4530866,0.5926355,-0.0569948,0.0687831,Earlier-settled,8050
+spread,certified,Best retrospectively observed,104,178,0.58426966,91,49,36,21,0.5108342,0.6541447,-0.0546448,0.1875,"('Preseason half-market', 'Confirm, otherwise use fixed market', 0.2, 'spread|football_control/hist_gradient/calibrated|3/4|9/20|ORIGINAL')",7992
+spread,certified,Earlier-settled weekly selector,88,178,0.49438202,91,25,28,37,0.4218324,0.567169,-0.077381,0.0555556,Earlier-settled,7992
+spread,native exact,Best retrospectively observed,114,192,0.59375,99,41,26,21,0.5231014,0.6607207,0.0,0.1648936,"('Preseason half-market', 'Confirm, otherwise use fixed market', 0.2, 'spread|N205/xgboost/cdf_beta|1/2|2/5|ORIGINAL')",8050
+spread,native exact,Earlier-settled weekly selector,100,192,0.52083333,99,29,28,35,0.4504573,0.5903921,-0.0569948,0.0695187,Earlier-settled,8050
+total,observed,Best retrospectively observed,107,193,0.55440415,101,47,41,29,0.4839001,0.6227848,-0.0618557,0.1157895,"('Fixed market', 'Switch to gamebook model', 0.3, 'total|football_control/hist_gradient/calibrated|1/2|9/20|ORIGINAL')",3031
+total,observed,Earlier-settled weekly selector,96,193,0.49740933,101,31,36,40,0.4276119,0.5673079,-0.0876289,0.0427807,Earlier-settled,3031
+total,certified,Best retrospectively observed,95,175,0.54285714,89,43,37,28,0.4689207,0.6149525,-0.0568182,0.1257485,"('Fixed market', 'Switch to gamebook model', 0.2, 'total|football_control/hist_gradient/calibrated|1/2|9/20|ORIGINAL')",2974
+total,certified,Earlier-settled weekly selector,86,175,0.49142857,89,30,33,37,0.4183435,0.5648819,-0.091954,0.0647059,Earlier-settled,2974
+total,native exact,Best retrospectively observed,107,192,0.55729167,101,47,41,28,0.486593,0.6257428,-0.0625,0.1164021,"('Fixed market', 'Switch to gamebook model', 0.3, 'total|football_control/hist_gradient/calibrated|1/2|9/20|ORIGINAL')",3031
+total,native exact,Earlier-settled weekly selector,96,192,0.5,101,31,36,39,0.429973,0.570027,-0.0880829,0.0430108,Earlier-settled,3031
