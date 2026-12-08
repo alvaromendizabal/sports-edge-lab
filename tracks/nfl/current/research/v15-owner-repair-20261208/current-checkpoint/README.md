@@ -6,4 +6,4 @@ The full queue completed **29,394/29,394 registered scientific tasks**. Of these
 
 All 2,289 historical game-market rows were compared with the earlier return. Across 354 rows, the number of known earlier snapshots changed. The official score-source digest also changed for the Dallas–Seattle winner. Each historical ticker, paired price, quote time, issue clock, eligibility flag, binary outcome and matched control stayed the same. A separate replay using the new ledger reproduced the prior saved-forecast and Monday-line-transfer scorecards byte for byte.
 
-[SHA-256 receipts](reconciliation.json) · [Stage-by-stage counters](stages.json) · [Matched results, including paired wins and losses](../verified-nfl-reference-standings.csv)
+[All 2,289 observed or missing game-markets](all-historical-observations.csv.gz) · [SHA-256 receipts](reconciliation.json) · [Stage-by-stage counters](stages.json) · [Matched results, including paired wins and losses](../verified-nfl-reference-standings.csv)

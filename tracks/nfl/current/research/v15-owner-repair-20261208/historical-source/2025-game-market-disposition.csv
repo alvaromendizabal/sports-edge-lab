@@ -1,0 +1,15 @@
+game_id,market,official_t15_utc,starting_verified_snapshot_utc,earliest_additional_snapshot_utc,latest_additional_snapshot_utc,additional_frames,max_raw_tickers_with_opposing_outcomes,reason,new_provider_grades,new_native_exact_grades,new_independent_pregame_grades
+2025_18_SEA_SF,winner,2026-01-04T00:45:00Z,2026-01-04T00:40:37Z,2026-01-04T00:20:37Z,2026-01-04T00:35:37Z,4,0,team outcomes on separate native tickers,0,0,0
+2025_19_BUF_JAX,winner,2026-01-11T17:45:00Z,2026-01-11T17:40:37Z,2026-01-11T17:20:37Z,2026-01-11T17:35:37Z,4,0,team outcomes on separate native tickers,0,0,0
+2025_19_GB_CHI,winner,2026-01-11T00:45:00Z,2026-01-11T00:40:37Z,2026-01-11T00:20:37Z,2026-01-11T00:35:37Z,4,0,team outcomes on separate native tickers,0,0,0
+2025_19_SF_PHI,winner,2026-01-11T21:15:00Z,2026-01-11T21:10:37Z,2026-01-11T20:50:37Z,2026-01-11T21:05:37Z,4,0,team outcomes on separate native tickers,0,0,0
+2025_20_HOU_NE,winner,2026-01-18T19:45:00Z,2026-01-18T19:40:37Z,2026-01-18T19:20:38Z,2026-01-18T19:35:37Z,4,0,team outcomes on separate native tickers,0,0,0
+2025_20_LA_CHI,winner,2026-01-18T23:15:00Z,2026-01-18T23:10:37Z,2026-01-18T22:50:38Z,2026-01-18T23:05:38Z,4,0,team outcomes on separate native tickers,0,0,0
+2025_20_SF_SEA,winner,2026-01-18T00:45:00Z,2026-01-18T00:40:39Z,2026-01-18T00:20:38Z,2026-01-18T00:35:38Z,4,0,team outcomes on separate native tickers,0,0,0
+2025_21_LA_SEA,spread,2026-01-25T23:15:00Z,2026-01-25T23:10:37Z,2026-01-25T16:05:37Z,2026-01-25T23:05:38Z,85,16,native primary rule identifies divisional round; official game is conference championship,0,0,0
+2025_21_LA_SEA,total,2026-01-25T23:15:00Z,2026-01-25T23:10:37Z,2026-01-25T16:05:37Z,2026-01-25T23:05:38Z,85,9,native primary rule identifies divisional round; official game is conference championship,0,0,0
+2025_21_LA_SEA,winner,2026-01-25T23:15:00Z,2026-01-25T23:10:37Z,2026-01-25T16:05:37Z,2026-01-25T23:05:38Z,85,0,team outcomes on separate native tickers,0,0,0
+2025_21_NE_DEN,spread,2026-01-25T19:45:00Z,2026-01-25T19:40:37Z,2026-01-25T12:35:37Z,2026-01-25T19:35:37Z,85,15,native primary rule identifies divisional round; official game is conference championship,0,0,0
+2025_21_NE_DEN,total,2026-01-25T19:45:00Z,2026-01-25T19:40:37Z,2026-01-25T12:35:37Z,2026-01-25T19:35:37Z,85,9,native primary rule identifies divisional round; official game is conference championship,0,0,0
+2025_21_NE_DEN,winner,2026-01-25T19:45:00Z,2026-01-25T19:40:37Z,2026-01-25T12:35:37Z,2026-01-25T19:35:37Z,85,0,team outcomes on separate native tickers,0,0,0
+2025_22_SEA_NE,winner,2026-02-08T23:15:00+00:00,2026-02-08T23:10:38Z,2026-02-08T22:50:37Z,2026-02-08T23:05:37Z,4,0,team outcomes on separate native tickers,0,0,0

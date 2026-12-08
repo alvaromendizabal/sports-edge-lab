@@ -1,0 +1,39 @@
+{
+  "elapsed_seconds": 121.475,
+  "latest_production_run": "20261208T160224Z-4456f9afa8",
+  "native_s3_key": "projects/nfl/v15/three-market/executables/7178b26c80e7513a392934e4bc98b0b1730d8681b2f70a1a4a73dd0655c55699/NFL_V15_T15_THREE_MARKET_7178b26c80e7.pyz",
+  "native_sha256": "7178b26c80e7513a392934e4bc98b0b1730d8681b2f70a1a4a73dd0655c55699",
+  "owner_space": "sports-edge-lab-dev",
+  "prior_production_run": "20261208T160224Z-4456f9afa8",
+  "qualification_files": {
+    "PUBLICATION.json": "14b657306fab62424bc9f323525470581b060ce7eed14e72226cc7e77374739e",
+    "TERMINAL_STATUS.json": "5401b8fa0193e955b7d52cfa169d4af998d07d238d2b344c4c72a2738affe0c9",
+    "execution-evidence.json": "5394ada31aac2ae233da9344a6f0142767afbdaf495a861428dbf05f724622fc",
+    "remaining-work.json": "76dca97b5ba19d7001a1d50db92ed37e3bdad76c5953dc8db49cbdbdb993a28a"
+  },
+  "qualification_publication": {
+    "reconstruction_verified": true,
+    "scope": "qualification"
+  },
+  "receipt_sha256": "5401b8fa0193e955b7d52cfa169d4af998d07d238d2b344c4c72a2738affe0c9",
+  "recorded_at_utc": "2026-12-08T16:44:32.319626+00:00",
+  "run_id": "20261208T164231Z-86a5c9ad79",
+  "s3_receipt_key": "projects/nfl/v15/three-market/qualifications/7178b26c80e7513a392934e4bc98b0b1730d8681b2f70a1a4a73dd0655c55699/launcher-proof/20261208T164231Z-86a5c9ad79.json",
+  "schema": "nfl.v15.full-queue-launcher.acceptance/1",
+  "scope": "bounded isolated subset",
+  "source_scope": "native bounded subset in qualification namespace",
+  "terminal_status": "BOUNDED_QUALIFICATION_PASSED",
+  "wrapper_args": [
+    "--qualify",
+    "--cores",
+    "4",
+    "--max-workers",
+    "4",
+    "--max-compute-cost-usd",
+    "2",
+    "--max-wall-minutes",
+    "12"
+  ],
+  "wrapper_path": "/home/sagemaker-user/launch-full-owner-7178b26c80e7.sh",
+  "wrapper_sha256": "c985793213d74f2cc090a54612521544c1c5fc6b5913e53a888f4479b4d0819c"
+}

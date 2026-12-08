@@ -1,5 +1,7 @@
 # NFL owner master prompt · V15
 
+[Full owner launcher qualified on SageMaker at 8:44 a.m. Pacific](../../../tracks/nfl/current/research/v15-owner-repair-20261208/README.md) · [Latest 45 issues from the 8:38 a.m. paid capture](../../../tracks/nfl/current/upcoming-game-cards/README.md) · [Current 29,394-task production return](../../../tracks/nfl/current/research/v15-owner-repair-20261208/current-checkpoint/)
+
 [Current standalone owner executable, guarded command and qualification](../../../tracks/nfl/current/research/v15-owner-repair-20261208/README.md) · [176-entry transfer census and matched validation](../../../tracks/nfl/current/research/v15-owner-repair-20261208/challenger-inventory-176.csv) · [Week 14 dashboard, 15 scores and 45 picks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
 [December 8 recovery executable and verified launch](../../../tracks/nfl/current/research/v15-recovery-20261208/README.md) · [Exact validation and cross-sport results](../../../tracks/nfl/current/research/v15-validation-20261208/README.md) · [December 8–15 fixture cards](../../../tracks/nfl/current/upcoming-game-cards/README.md)
