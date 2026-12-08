@@ -1,0 +1,270 @@
+season,market,panel,week,prior_count,earlier_count,prior_choice,weekly_choice,latest_earlier_settlement
+2026,spread,latest available including cached native,2026-08-24T07:00:00Z,0,0,market,market,
+2026,spread,latest available including cached native,2026-08-31T07:00:00Z,0,8,market,market,2026-08-30T05:48:41.156248Z
+2026,spread,latest available including cached native,2026-09-07T07:00:00Z,0,98,market,playoff4_defense,2026-09-07T03:48:45.578243Z
+2026,spread,latest available including cached native,2026-09-14T07:00:00Z,0,185,market,playoff4_defense,2026-09-13T07:38:28.424830Z
+2026,spread,latest available including cached native,2026-09-21T07:00:00Z,0,259,market,playoff4_defense,2026-09-20T06:48:34.521135Z
+2026,spread,latest available including cached native,2026-09-28T07:00:00Z,0,329,market,playoff4_defense,2026-09-27T06:48:26.459804Z
+2026,spread,latest available including cached native,2026-10-05T07:00:00Z,0,387,market,playoff4_defense,2026-10-04T07:18:27.125762Z
+2026,spread,latest available including cached native,2026-10-12T07:00:00Z,0,445,market,playoff4_defense,2026-10-11T06:38:23.670457Z
+2026,spread,latest available including cached native,2026-10-19T07:00:00Z,0,507,market,playoff4_defense,2026-10-18T06:48:26.827137Z
+2026,spread,latest available including cached native,2026-10-26T07:00:00Z,0,563,market,playoff4_defense,2026-10-25T05:58:27.435128Z
+2026,spread,latest available including cached native,2026-11-02T08:00:00Z,0,619,market,playoff4_defense,2026-11-01T06:38:23.564223Z
+2026,spread,latest available including cached native,2026-11-09T08:00:00Z,0,682,market,playoff4_defense,2026-11-08T07:18:27.064070Z
+2026,spread,latest available including cached native,2026-11-16T08:00:00Z,0,749,market,playoff4_defense,2026-11-15T21:23:54.581071Z
+2026,spread,latest available including cached native,2026-11-23T08:00:00Z,0,818,market,playoff4_defense,2026-11-22T07:28:24.121987Z
+2026,spread,latest available including cached native,2026-11-30T08:00:00Z,0,887,market,playoff4_defense,2026-11-29T07:28:25.858369Z
+2026,total,latest available including cached native,2026-08-24T07:00:00Z,0,0,market,market,
+2026,total,latest available including cached native,2026-08-31T07:00:00Z,0,8,market,market,2026-08-30T05:48:41.117939Z
+2026,total,latest available including cached native,2026-09-07T07:00:00Z,0,98,market,playoff2_distribution,2026-09-07T03:03:55.539155Z
+2026,total,latest available including cached native,2026-09-14T07:00:00Z,0,185,market,playoff2_distribution,2026-09-13T07:38:28.410536Z
+2026,total,latest available including cached native,2026-09-21T07:00:00Z,0,257,market,playoff4_points,2026-09-20T06:48:34.531714Z
+2026,total,latest available including cached native,2026-09-28T07:00:00Z,0,328,market,playoff2_distribution,2026-09-27T06:48:26.465522Z
+2026,total,latest available including cached native,2026-10-05T07:00:00Z,0,386,market,playoff2_distribution,2026-10-04T07:18:37.140302Z
+2026,total,latest available including cached native,2026-10-12T07:00:00Z,0,444,market,playoff2_distribution,2026-10-11T06:38:23.648615Z
+2026,total,latest available including cached native,2026-10-19T07:00:00Z,0,506,market,playoff2_distribution,2026-10-18T06:48:26.780900Z
+2026,total,latest available including cached native,2026-10-26T07:00:00Z,0,562,market,playoff2_distribution,2026-10-25T05:58:32.367081Z
+2026,total,latest available including cached native,2026-11-02T08:00:00Z,0,617,market,playoff2_distribution,2026-11-01T06:38:18.528968Z
+2026,total,latest available including cached native,2026-11-09T08:00:00Z,0,677,market,playoff2_distribution,2026-11-08T07:18:37.072935Z
+2026,total,latest available including cached native,2026-11-16T08:00:00Z,0,744,market,playoff4_offense,2026-11-15T21:23:29.575234Z
+2026,total,latest available including cached native,2026-11-23T08:00:00Z,0,813,market,playoff2_distribution,2026-11-22T07:28:24.144750Z
+2026,total,latest available including cached native,2026-11-30T08:00:00Z,0,882,market,playoff4_offense,2026-11-29T07:28:30.864657Z
+2026,winner,latest available including cached native,2026-08-24T07:00:00Z,0,0,market,market,
+2026,winner,latest available including cached native,2026-08-31T07:00:00Z,0,7,market,market,2026-08-30T05:42:41.228705Z
+2026,winner,latest available including cached native,2026-09-07T07:00:00Z,0,83,market,playoff4_defense,2026-09-07T03:46:15.787000Z
+2026,winner,latest available including cached native,2026-09-14T07:00:00Z,0,154,market,playoff4_defense,2026-09-13T07:37:08.458044Z
+2026,winner,latest available including cached native,2026-09-21T07:00:00Z,0,221,market,playoff4_points,2026-09-20T06:42:24.599278Z
+2026,winner,latest available including cached native,2026-09-28T07:00:00Z,0,291,market,playoff4_offense,2026-09-27T06:47:06.552153Z
+2026,winner,latest available including cached native,2026-10-05T07:00:00Z,0,348,market,playoff4_points,2026-10-04T07:17:07.201196Z
+2026,winner,latest available including cached native,2026-10-12T07:00:00Z,0,404,market,playoff4_points,2026-10-11T06:36:58.702975Z
+2026,winner,latest available including cached native,2026-10-19T07:00:00Z,0,464,market,playoff4_defense,2026-10-18T06:48:27.192043Z
+2026,winner,latest available including cached native,2026-10-26T07:00:00Z,0,518,market,playoff4_distribution,2026-10-25T05:58:32.665904Z
+2026,winner,latest available including cached native,2026-11-02T08:00:00Z,0,567,market,playoff4_defense,2026-11-01T06:37:03.657750Z
+2026,winner,latest available including cached native,2026-11-09T08:00:00Z,0,629,market,playoff4_defense,2026-11-08T07:17:17.117240Z
+2026,winner,latest available including cached native,2026-11-16T08:00:00Z,0,693,market,playoff4_defense,2026-11-15T21:22:24.762574Z
+2026,winner,latest available including cached native,2026-11-23T08:00:00Z,0,762,market,playoff4_defense,2026-11-22T07:28:24.387129Z
+2026,winner,latest available including cached native,2026-11-30T08:00:00Z,0,828,market,playoff4_defense,2026-11-29T07:26:51.008814Z
+2025,spread,native certified or established,2025-08-18T07:00:00Z,0,0,market,market,
+2025,spread,native certified or established,2025-08-25T07:00:00Z,0,1,market,market,2025-08-24T02:54:27.804932Z
+2025,spread,native certified or established,2025-09-01T07:00:00Z,0,14,market,market,2025-08-31T05:15:25.569284Z
+2025,spread,native certified or established,2025-09-08T07:00:00Z,0,20,market,market,2025-09-07T00:40:50.468809Z
+2025,spread,native certified or established,2025-09-15T07:00:00Z,0,27,market,playoff4_points,2025-09-14T05:40:31.021742Z
+2025,spread,native certified or established,2025-09-22T07:00:00Z,0,31,market,playoff4_points,2025-09-21T07:05:41.764601Z
+2025,spread,native certified or established,2025-09-29T07:00:00Z,0,34,market,playoff4_defense,2025-09-28T06:00:28.904055Z
+2025,spread,native certified or established,2025-10-06T07:00:00Z,0,36,market,playoff4_defense,2025-10-05T00:16:11.195347Z
+2025,spread,native certified or established,2025-10-13T07:00:00Z,0,53,market,playoff4_points,2025-10-12T07:08:54.229933Z
+2025,spread,native certified or established,2025-10-20T07:00:00Z,0,67,market,playoff4_points,2025-10-19T04:16:10.057848Z
+2025,spread,native certified or established,2025-10-27T07:00:00Z,0,89,market,playoff4_points,2025-10-26T06:45:07.036294Z
+2025,spread,native certified or established,2025-11-03T08:00:00Z,0,110,market,playoff4_defense,2025-11-02T06:50:50.832739Z
+2025,spread,native certified or established,2025-11-10T08:00:00Z,0,135,market,playoff4_defense,2025-11-09T05:45:32.385772Z
+2025,spread,native certified or established,2025-11-17T08:00:00Z,0,170,market,playoff4_defense,2025-11-16T07:45:35.761623Z
+2025,spread,native certified or established,2025-11-24T08:00:00Z,0,175,market,playoff4_defense,2025-11-23T05:40:41.308602Z
+2025,spread,native certified or established,2025-12-08T08:00:00Z,0,204,market,playoff2_distribution,2025-11-30T08:55:41.692560Z
+2025,spread,native certified or established,2025-12-15T08:00:00Z,0,206,market,playoff2_distribution,2025-12-14T06:00:37.046758Z
+2025,spread,native certified or established,2025-12-22T08:00:00Z,0,211,market,playoff2_distribution,2025-12-21T05:46:02.580139Z
+2025,spread,native certified or established,2025-12-29T08:00:00Z,0,221,market,playoff2_distribution,2025-12-28T07:00:51.763293Z
+2025,spread,native certified or established,2026-01-05T08:00:00Z,0,235,market,playoff2_distribution,2026-01-03T06:00:35.187934Z
+2025,spread,native certified or established,2026-01-19T08:00:00Z,0,236,market,playoff2_distribution,2026-01-10T04:50:31.434780Z
+2026,spread,native certified or established,2026-08-24T07:00:00Z,237,237,playoff2_distribution,playoff2_distribution,2026-01-20T05:07:01.626517Z
+2026,spread,native certified or established,2026-08-31T07:00:00Z,237,244,playoff2_distribution,playoff4_points,2026-08-30T05:48:41.156248Z
+2026,spread,native certified or established,2026-09-07T07:00:00Z,237,311,playoff2_distribution,playoff2_distribution,2026-09-07T03:18:35.552796Z
+2026,spread,native certified or established,2026-09-14T07:00:00Z,237,377,playoff2_distribution,playoff2_distribution,2026-09-13T07:38:28.424830Z
+2026,spread,native certified or established,2026-09-21T07:00:00Z,237,430,playoff2_distribution,playoff4_defense,2026-09-20T06:48:34.521135Z
+2026,spread,native certified or established,2026-09-28T07:00:00Z,237,484,playoff2_distribution,playoff4_defense,2026-09-27T06:48:26.459804Z
+2026,spread,native certified or established,2026-10-05T07:00:00Z,237,526,playoff2_distribution,playoff4_defense,2026-10-04T07:18:27.125762Z
+2026,spread,native certified or established,2026-10-12T07:00:00Z,237,567,playoff2_distribution,playoff4_defense,2026-10-11T06:38:23.670457Z
+2026,spread,native certified or established,2026-10-19T07:00:00Z,237,607,playoff2_distribution,playoff4_defense,2026-10-18T06:48:26.827137Z
+2026,spread,native certified or established,2026-10-26T07:00:00Z,237,649,playoff2_distribution,playoff4_defense,2026-10-25T05:58:27.435128Z
+2026,spread,native certified or established,2026-11-02T08:00:00Z,237,694,playoff2_distribution,playoff4_defense,2026-11-01T06:38:23.564223Z
+2026,spread,native certified or established,2026-11-09T08:00:00Z,237,732,playoff2_distribution,playoff4_defense,2026-11-08T06:28:37.068834Z
+2026,spread,native certified or established,2026-11-16T08:00:00Z,237,781,playoff2_distribution,playoff4_defense,2026-11-15T21:23:54.581071Z
+2026,spread,native certified or established,2026-11-23T08:00:00Z,237,832,playoff2_distribution,playoff4_defense,2026-11-22T07:28:24.121987Z
+2026,spread,native certified or established,2026-11-30T08:00:00Z,237,885,playoff2_distribution,playoff4_defense,2026-11-29T07:28:25.858369Z
+2025,total,native certified or established,2025-08-18T07:00:00Z,0,0,market,market,
+2025,total,native certified or established,2025-08-25T07:00:00Z,0,1,market,market,2025-08-24T02:54:14.735126Z
+2025,total,native certified or established,2025-09-01T07:00:00Z,0,5,market,market,2025-08-31T02:10:40.709497Z
+2025,total,native certified or established,2025-09-08T07:00:00Z,0,7,market,market,2025-09-07T00:40:50.529670Z
+2025,total,native certified or established,2025-09-15T07:00:00Z,0,15,market,market,2025-09-14T05:10:36.012283Z
+2025,total,native certified or established,2025-09-22T07:00:00Z,0,21,market,playoff4_offense,2025-09-21T07:05:41.784962Z
+2025,total,native certified or established,2025-09-29T07:00:00Z,0,25,market,playoff4_offense,2025-09-28T06:00:26.499572Z
+2025,total,native certified or established,2025-10-06T07:00:00Z,0,28,market,playoff4_offense,2025-10-05T00:26:26.187738Z
+2025,total,native certified or established,2025-10-13T07:00:00Z,0,44,market,playoff4_distribution,2025-10-12T08:01:23.755944Z
+2025,total,native certified or established,2025-10-20T07:00:00Z,0,57,market,playoff4_distribution,2025-10-19T04:06:25.847414Z
+2025,total,native certified or established,2025-10-27T07:00:00Z,0,77,market,playoff4_distribution,2025-10-26T06:45:07.042439Z
+2025,total,native certified or established,2025-11-03T08:00:00Z,0,97,market,playoff4_distribution,2025-11-02T06:50:52.028494Z
+2025,total,native certified or established,2025-11-10T08:00:00Z,0,123,market,playoff4_offense,2025-11-09T06:40:26.758120Z
+2025,total,native certified or established,2025-11-17T08:00:00Z,0,147,market,playoff4_offense,2025-11-16T07:45:31.555634Z
+2025,total,native certified or established,2025-11-24T08:00:00Z,0,150,market,playoff4_offense,2025-11-23T05:40:39.117752Z
+2025,total,native certified or established,2025-12-08T08:00:00Z,0,179,market,playoff4_offense,2025-11-30T08:55:35.128986Z
+2025,total,native certified or established,2025-12-15T08:00:00Z,0,181,market,playoff4_offense,2025-12-14T06:00:32.691754Z
+2025,total,native certified or established,2025-12-22T08:00:00Z,0,186,market,playoff4_offense,2025-12-21T05:46:02.893606Z
+2025,total,native certified or established,2025-12-29T08:00:00Z,0,197,market,playoff4_offense,2025-12-28T07:06:11.726068Z
+2025,total,native certified or established,2026-01-05T08:00:00Z,0,213,market,playoff4_offense,2026-01-03T06:00:35.089565Z
+2025,total,native certified or established,2026-01-19T08:00:00Z,0,214,market,playoff4_offense,2026-01-10T04:50:41.440435Z
+2026,total,native certified or established,2026-08-24T07:00:00Z,215,215,playoff4_offense,playoff4_offense,2026-01-20T05:10:31.104042Z
+2026,total,native certified or established,2026-08-31T07:00:00Z,215,220,playoff4_offense,playoff4_offense,2026-08-30T05:48:41.117939Z
+2026,total,native certified or established,2026-09-07T07:00:00Z,215,285,playoff4_offense,playoff4_offense,2026-09-07T03:03:55.539155Z
+2026,total,native certified or established,2026-09-14T07:00:00Z,215,331,playoff4_offense,playoff4_offense,2026-09-13T07:38:28.410536Z
+2026,total,native certified or established,2026-09-21T07:00:00Z,215,373,playoff4_offense,playoff4_offense,2026-09-20T06:48:34.531714Z
+2026,total,native certified or established,2026-09-28T07:00:00Z,215,424,playoff4_offense,playoff4_offense,2026-09-27T06:48:26.465522Z
+2026,total,native certified or established,2026-10-05T07:00:00Z,215,463,playoff4_offense,playoff2_distribution,2026-10-04T07:18:37.140302Z
+2026,total,native certified or established,2026-10-12T07:00:00Z,215,503,playoff4_offense,playoff2_distribution,2026-10-11T06:38:23.648615Z
+2026,total,native certified or established,2026-10-19T07:00:00Z,215,546,playoff4_offense,playoff2_distribution,2026-10-18T06:48:26.780900Z
+2026,total,native certified or established,2026-10-26T07:00:00Z,215,585,playoff4_offense,playoff2_distribution,2026-10-25T05:58:32.367081Z
+2026,total,native certified or established,2026-11-02T08:00:00Z,215,625,playoff4_offense,playoff2_distribution,2026-11-01T06:38:18.528968Z
+2026,total,native certified or established,2026-11-09T08:00:00Z,215,668,playoff4_offense,playoff2_distribution,2026-11-08T04:33:42.054583Z
+2026,total,native certified or established,2026-11-16T08:00:00Z,215,712,playoff4_offense,playoff4_offense,2026-11-15T21:23:29.575234Z
+2026,total,native certified or established,2026-11-23T08:00:00Z,215,757,playoff4_offense,playoff4_offense,2026-11-22T07:28:24.144750Z
+2026,total,native certified or established,2026-11-30T08:00:00Z,215,811,playoff4_offense,playoff2_distribution,2026-11-29T07:28:30.864657Z
+2025,winner,native certified or established,2025-08-18T07:00:00Z,0,0,market,market,
+2025,winner,native certified or established,2025-08-25T07:00:00Z,0,2,market,market,2025-08-24T03:57:25.744890Z
+2025,winner,native certified or established,2025-09-01T07:00:00Z,0,63,market,playoff4_offense,2025-09-01T03:20:16.745031Z
+2025,winner,native certified or established,2025-09-08T07:00:00Z,0,101,market,playoff4_offense,2025-09-07T07:53:26.659383Z
+2025,winner,native certified or established,2025-09-15T07:00:00Z,0,130,market,playoff4_offense,2025-09-14T06:10:30.052198Z
+2025,winner,native certified or established,2025-09-22T07:00:00Z,0,138,market,playoff4_offense,2025-09-21T06:00:27.594829Z
+2025,winner,native certified or established,2025-09-29T07:00:00Z,0,146,market,playoff4_offense,2025-09-28T05:40:25.945136Z
+2025,winner,native certified or established,2025-10-06T07:00:00Z,0,151,market,playoff4_distribution,2025-10-05T03:00:48.595300Z
+2025,winner,native certified or established,2025-10-13T07:00:00Z,0,178,market,playoff4_distribution,2025-10-12T07:39:15.834142Z
+2025,winner,native certified or established,2025-10-20T07:00:00Z,0,213,market,playoff4_distribution,2025-10-19T06:26:00.177017Z
+2025,winner,native certified or established,2025-10-27T07:00:00Z,0,257,market,playoff4_distribution,2025-10-26T05:57:32.916137Z
+2025,winner,native certified or established,2025-11-03T08:00:00Z,0,305,market,playoff4_defense,2025-11-02T06:30:53.093299Z
+2025,winner,native certified or established,2025-11-10T08:00:00Z,0,355,market,playoff4_defense,2025-11-09T07:30:26.874221Z
+2025,winner,native certified or established,2025-11-17T08:00:00Z,0,410,market,playoff4_distribution,2025-11-16T07:10:33.277678Z
+2025,winner,native certified or established,2025-11-24T08:00:00Z,0,417,market,playoff4_distribution,2025-11-23T04:25:47.240969Z
+2025,winner,native certified or established,2025-12-08T08:00:00Z,0,460,market,playoff4_offense,2025-11-30T07:15:47.092508Z
+2025,winner,native certified or established,2025-12-15T08:00:00Z,0,462,market,playoff4_offense,2025-12-14T04:45:56.031930Z
+2025,winner,native certified or established,2025-12-22T08:00:00Z,0,472,market,playoff4_offense,2025-12-21T04:40:29.471052Z
+2025,winner,native certified or established,2025-12-29T08:00:00Z,0,488,market,playoff4_offense,2025-12-28T06:10:32.058118Z
+2025,winner,native certified or established,2026-01-05T08:00:00Z,0,504,market,playoff4_offense,2026-01-03T05:21:05.247670Z
+2026,winner,native certified or established,2026-08-24T07:00:00Z,505,505,playoff4_offense,playoff4_offense,2026-01-10T04:15:52.443206Z
+2026,winner,native certified or established,2026-08-31T07:00:00Z,505,512,playoff4_offense,playoff4_defense,2026-08-30T05:42:41.228705Z
+2026,winner,native certified or established,2026-09-07T07:00:00Z,505,573,playoff4_offense,playoff4_offense,2026-09-07T03:46:15.787000Z
+2026,winner,native certified or established,2026-09-14T07:00:00Z,505,630,playoff4_offense,playoff4_defense,2026-09-13T07:37:08.458044Z
+2026,winner,native certified or established,2026-09-21T07:00:00Z,505,687,playoff4_offense,playoff4_offense,2026-09-20T06:42:24.599278Z
+2026,winner,native certified or established,2026-09-28T07:00:00Z,505,753,playoff4_offense,playoff4_offense,2026-09-27T06:47:06.552153Z
+2026,winner,native certified or established,2026-10-05T07:00:00Z,505,808,playoff4_offense,playoff4_offense,2026-10-04T07:17:07.201196Z
+2026,winner,native certified or established,2026-10-12T07:00:00Z,505,863,playoff4_offense,playoff4_defense,2026-10-11T06:36:58.702975Z
+2026,winner,native certified or established,2026-10-19T07:00:00Z,505,921,playoff4_offense,playoff4_defense,2026-10-18T06:48:27.192043Z
+2026,winner,native certified or established,2026-10-26T07:00:00Z,505,974,playoff4_offense,playoff4_defense,2026-10-25T05:58:32.665904Z
+2026,winner,native certified or established,2026-11-02T08:00:00Z,505,1023,playoff4_offense,playoff4_defense,2026-11-01T06:37:03.657750Z
+2026,winner,native certified or established,2026-11-09T08:00:00Z,505,1081,playoff4_offense,playoff4_defense,2026-11-08T07:17:17.117240Z
+2026,winner,native certified or established,2026-11-16T08:00:00Z,505,1144,playoff4_offense,playoff4_defense,2026-11-15T21:22:24.762574Z
+2026,winner,native certified or established,2026-11-23T08:00:00Z,505,1209,playoff4_offense,playoff4_defense,2026-11-22T07:28:24.387129Z
+2026,winner,native certified or established,2026-11-30T08:00:00Z,505,1275,playoff4_offense,playoff4_defense,2026-11-29T07:26:51.008814Z
+2025,spread,native observed,2025-08-18T07:00:00Z,0,0,market,market,
+2025,spread,native observed,2025-08-25T07:00:00Z,0,1,market,market,2025-08-24T02:54:27.804932Z
+2025,spread,native observed,2025-09-01T07:00:00Z,0,22,market,market,2025-08-31T05:15:25.569284Z
+2025,spread,native observed,2025-09-08T07:00:00Z,0,34,market,playoff4_defense,2025-09-07T04:35:36.729472Z
+2025,spread,native observed,2025-09-15T07:00:00Z,0,49,market,playoff4_distribution,2025-09-14T06:35:35.341868Z
+2025,spread,native observed,2025-09-22T07:00:00Z,0,56,market,playoff4_distribution,2025-09-21T07:05:41.764601Z
+2025,spread,native observed,2025-09-29T07:00:00Z,0,62,market,playoff4_defense,2025-09-28T06:00:28.904055Z
+2025,spread,native observed,2025-10-06T07:00:00Z,0,66,market,playoff4_defense,2025-10-05T03:40:46.375590Z
+2025,spread,native observed,2025-10-13T07:00:00Z,0,95,market,playoff4_defense,2025-10-12T08:02:25.961681Z
+2025,spread,native observed,2025-10-20T07:00:00Z,0,127,market,playoff4_defense,2025-10-19T04:16:12.058618Z
+2025,spread,native observed,2025-10-27T07:00:00Z,0,171,market,playoff4_defense,2025-10-26T06:45:07.036294Z
+2025,spread,native observed,2025-11-03T08:00:00Z,0,205,market,playoff4_defense,2025-11-02T06:50:50.832739Z
+2025,spread,native observed,2025-11-10T08:00:00Z,0,245,market,playoff4_defense,2025-11-09T06:40:26.755712Z
+2025,spread,native observed,2025-11-17T08:00:00Z,0,300,market,playoff4_defense,2025-11-16T08:35:34.351956Z
+2025,spread,native observed,2025-11-24T08:00:00Z,0,307,market,playoff4_defense,2025-11-23T05:40:41.308602Z
+2025,spread,native observed,2025-12-08T08:00:00Z,0,347,market,playoff4_defense,2025-11-30T08:55:41.692560Z
+2025,spread,native observed,2025-12-15T08:00:00Z,0,349,market,playoff4_defense,2025-12-14T06:00:37.046758Z
+2025,spread,native observed,2025-12-22T08:00:00Z,0,357,market,playoff4_defense,2025-12-21T05:46:02.580139Z
+2025,spread,native observed,2025-12-29T08:00:00Z,0,373,market,playoff2_distribution,2025-12-28T07:00:51.763293Z
+2025,spread,native observed,2026-01-05T08:00:00Z,0,389,market,playoff2_distribution,2026-01-03T06:00:35.187934Z
+2025,spread,native observed,2026-01-19T08:00:00Z,0,390,market,playoff2_distribution,2026-01-10T04:50:31.434780Z
+2026,spread,native observed,2026-08-24T07:00:00Z,391,391,playoff2_distribution,playoff2_distribution,2026-01-20T05:07:01.626517Z
+2026,spread,native observed,2026-08-31T07:00:00Z,391,399,playoff2_distribution,playoff2_distribution,2026-08-30T05:48:41.156248Z
+2026,spread,native observed,2026-09-07T07:00:00Z,391,489,playoff2_distribution,playoff2_distribution,2026-09-07T03:48:45.578243Z
+2026,spread,native observed,2026-09-14T07:00:00Z,391,576,playoff2_distribution,playoff4_defense,2026-09-13T07:38:28.424830Z
+2026,spread,native observed,2026-09-21T07:00:00Z,391,650,playoff2_distribution,playoff4_defense,2026-09-20T06:48:34.521135Z
+2026,spread,native observed,2026-09-28T07:00:00Z,391,720,playoff2_distribution,playoff4_defense,2026-09-27T06:48:26.459804Z
+2026,spread,native observed,2026-10-05T07:00:00Z,391,778,playoff2_distribution,playoff4_defense,2026-10-04T07:18:27.125762Z
+2026,spread,native observed,2026-10-12T07:00:00Z,391,836,playoff2_distribution,playoff4_defense,2026-10-11T06:38:23.670457Z
+2026,spread,native observed,2026-10-19T07:00:00Z,391,898,playoff2_distribution,playoff4_defense,2026-10-18T06:48:26.827137Z
+2026,spread,native observed,2026-10-26T07:00:00Z,391,954,playoff2_distribution,playoff4_defense,2026-10-25T05:58:27.435128Z
+2026,spread,native observed,2026-11-02T08:00:00Z,391,1010,playoff2_distribution,playoff4_defense,2026-11-01T06:38:23.564223Z
+2026,spread,native observed,2026-11-09T08:00:00Z,391,1073,playoff2_distribution,playoff4_defense,2026-11-08T07:18:27.064070Z
+2026,spread,native observed,2026-11-16T08:00:00Z,391,1140,playoff2_distribution,playoff4_defense,2026-11-15T21:23:54.581071Z
+2026,spread,native observed,2026-11-23T08:00:00Z,391,1209,playoff2_distribution,playoff4_defense,2026-11-22T07:28:24.121987Z
+2026,spread,native observed,2026-11-30T08:00:00Z,391,1278,playoff2_distribution,playoff4_defense,2026-11-29T07:28:25.858369Z
+2025,total,native observed,2025-08-18T07:00:00Z,0,0,market,market,
+2025,total,native observed,2025-08-25T07:00:00Z,0,3,market,market,2025-08-24T03:53:19.765497Z
+2025,total,native observed,2025-09-01T07:00:00Z,0,13,market,market,2025-08-31T05:15:25.529412Z
+2025,total,native observed,2025-09-08T07:00:00Z,0,17,market,market,2025-09-07T01:00:35.668905Z
+2025,total,native observed,2025-09-15T07:00:00Z,0,32,market,playoff4_offense,2025-09-14T05:25:34.081921Z
+2025,total,native observed,2025-09-22T07:00:00Z,0,40,market,playoff4_offense,2025-09-21T07:05:41.784962Z
+2025,total,native observed,2025-09-29T07:00:00Z,0,45,market,playoff4_offense,2025-09-28T06:00:26.499572Z
+2025,total,native observed,2025-10-06T07:00:00Z,0,50,market,playoff4_offense,2025-10-05T03:40:42.374950Z
+2025,total,native observed,2025-10-13T07:00:00Z,0,81,market,playoff4_distribution,2025-10-12T08:01:23.755944Z
+2025,total,native observed,2025-10-20T07:00:00Z,0,112,market,playoff4_distribution,2025-10-19T08:44:24.627039Z
+2025,total,native observed,2025-10-27T07:00:00Z,0,145,market,playoff4_distribution,2025-10-26T06:45:07.042439Z
+2025,total,native observed,2025-11-03T08:00:00Z,0,177,market,playoff4_distribution,2025-11-02T06:50:52.028494Z
+2025,total,native observed,2025-11-10T08:00:00Z,0,214,market,playoff4_distribution,2025-11-09T08:05:31.763849Z
+2025,total,native observed,2025-11-17T08:00:00Z,0,263,market,playoff4_distribution,2025-11-16T08:35:33.343804Z
+2025,total,native observed,2025-11-24T08:00:00Z,0,271,market,playoff4_distribution,2025-11-23T05:40:39.117752Z
+2025,total,native observed,2025-12-08T08:00:00Z,0,312,market,playoff4_offense,2025-11-30T08:55:35.128986Z
+2025,total,native observed,2025-12-15T08:00:00Z,0,314,market,playoff4_offense,2025-12-14T06:00:32.691754Z
+2025,total,native observed,2025-12-22T08:00:00Z,0,322,market,playoff4_offense,2025-12-21T05:46:02.893606Z
+2025,total,native observed,2025-12-29T08:00:00Z,0,338,market,playoff4_offense,2025-12-28T07:06:11.726068Z
+2025,total,native observed,2026-01-05T08:00:00Z,0,354,market,playoff4_offense,2026-01-03T06:00:35.089565Z
+2025,total,native observed,2026-01-19T08:00:00Z,0,355,market,playoff4_offense,2026-01-10T04:50:41.440435Z
+2026,total,native observed,2026-08-24T07:00:00Z,356,356,playoff4_offense,playoff4_offense,2026-01-20T05:10:31.104042Z
+2026,total,native observed,2026-08-31T07:00:00Z,356,364,playoff4_offense,playoff4_offense,2026-08-30T05:48:41.117939Z
+2026,total,native observed,2026-09-07T07:00:00Z,356,454,playoff4_offense,playoff4_offense,2026-09-07T03:03:55.539155Z
+2026,total,native observed,2026-09-14T07:00:00Z,356,541,playoff4_offense,playoff4_offense,2026-09-13T07:38:28.410536Z
+2026,total,native observed,2026-09-21T07:00:00Z,356,613,playoff4_offense,playoff4_distribution,2026-09-20T06:48:34.531714Z
+2026,total,native observed,2026-09-28T07:00:00Z,356,684,playoff4_offense,playoff4_offense,2026-09-27T06:48:26.465522Z
+2026,total,native observed,2026-10-05T07:00:00Z,356,742,playoff4_offense,playoff4_points,2026-10-04T07:18:37.140302Z
+2026,total,native observed,2026-10-12T07:00:00Z,356,800,playoff4_offense,playoff4_points,2026-10-11T06:38:23.648615Z
+2026,total,native observed,2026-10-19T07:00:00Z,356,862,playoff4_offense,playoff4_offense,2026-10-18T06:48:26.780900Z
+2026,total,native observed,2026-10-26T07:00:00Z,356,918,playoff4_offense,playoff4_offense,2026-10-25T05:58:32.367081Z
+2026,total,native observed,2026-11-02T08:00:00Z,356,973,playoff4_offense,playoff4_offense,2026-11-01T06:38:18.528968Z
+2026,total,native observed,2026-11-09T08:00:00Z,356,1033,playoff4_offense,playoff4_offense,2026-11-08T07:18:37.072935Z
+2026,total,native observed,2026-11-16T08:00:00Z,356,1100,playoff4_offense,playoff4_offense,2026-11-15T21:23:29.575234Z
+2026,total,native observed,2026-11-23T08:00:00Z,356,1169,playoff4_offense,playoff4_offense,2026-11-22T07:28:24.144750Z
+2026,total,native observed,2026-11-30T08:00:00Z,356,1238,playoff4_offense,playoff4_offense,2026-11-29T07:28:30.864657Z
+2026,spread,provider observed,2026-08-24T07:00:00Z,0,0,market,market,
+2026,spread,provider observed,2026-08-31T07:00:00Z,0,2,market,market,2026-08-30T05:48:41.156248Z
+2026,spread,provider observed,2026-09-07T07:00:00Z,0,21,market,market,2026-09-07T03:48:45.578243Z
+2026,spread,provider observed,2026-09-14T07:00:00Z,0,40,market,playoff4_offense,2026-09-13T06:03:48.466143Z
+2026,spread,provider observed,2026-09-21T07:00:00Z,0,65,market,playoff4_defense,2026-09-20T06:48:34.521135Z
+2026,spread,provider observed,2026-09-28T07:00:00Z,0,94,market,playoff4_defense,2026-09-27T06:48:26.459804Z
+2026,spread,provider observed,2026-10-05T07:00:00Z,0,143,market,playoff4_points,2026-10-04T07:18:27.125762Z
+2026,spread,provider observed,2026-10-12T07:00:00Z,0,192,market,playoff4_defense,2026-10-11T06:38:23.670457Z
+2026,spread,provider observed,2026-10-19T07:00:00Z,0,245,market,playoff4_points,2026-10-18T06:48:26.827137Z
+2026,spread,provider observed,2026-10-26T07:00:00Z,0,298,market,playoff4_defense,2026-10-25T05:58:27.435128Z
+2026,spread,provider observed,2026-11-02T08:00:00Z,0,346,market,playoff4_defense,2026-11-01T06:38:23.564223Z
+2026,spread,provider observed,2026-11-09T08:00:00Z,0,399,market,playoff4_defense,2026-11-08T07:14:17.069586Z
+2026,spread,provider observed,2026-11-16T08:00:00Z,0,455,market,playoff4_defense,2026-11-15T21:23:54.581071Z
+2026,spread,provider observed,2026-11-23T08:00:00Z,0,509,market,playoff4_defense,2026-11-22T07:28:24.121987Z
+2026,spread,provider observed,2026-11-30T08:00:00Z,0,565,market,playoff4_defense,2026-11-29T07:28:25.858369Z
+2026,total,provider observed,2026-08-24T07:00:00Z,0,0,market,market,
+2026,total,provider observed,2026-08-31T07:00:00Z,0,3,market,market,2026-08-30T05:48:41.117939Z
+2026,total,provider observed,2026-09-07T07:00:00Z,0,51,market,playoff2_distribution,2026-09-07T03:03:55.539155Z
+2026,total,provider observed,2026-09-14T07:00:00Z,0,90,market,playoff2_distribution,2026-09-13T06:18:38.450603Z
+2026,total,provider observed,2026-09-21T07:00:00Z,0,124,market,playoff2_distribution,2026-09-20T06:48:34.531714Z
+2026,total,provider observed,2026-09-28T07:00:00Z,0,165,market,playoff2_distribution,2026-09-27T06:48:26.465522Z
+2026,total,provider observed,2026-10-05T07:00:00Z,0,214,market,playoff2_distribution,2026-10-04T07:18:37.140302Z
+2026,total,provider observed,2026-10-12T07:00:00Z,0,262,market,playoff2_distribution,2026-10-11T03:53:33.656207Z
+2026,total,provider observed,2026-10-19T07:00:00Z,0,314,market,playoff2_distribution,2026-10-18T06:48:26.780900Z
+2026,total,provider observed,2026-10-26T07:00:00Z,0,359,market,playoff2_distribution,2026-10-25T05:58:32.367081Z
+2026,total,provider observed,2026-11-02T08:00:00Z,0,404,market,playoff2_distribution,2026-11-01T06:38:18.528968Z
+2026,total,provider observed,2026-11-09T08:00:00Z,0,458,market,playoff2_distribution,2026-11-08T07:18:37.072935Z
+2026,total,provider observed,2026-11-16T08:00:00Z,0,514,market,playoff4_offense,2026-11-15T21:23:29.575234Z
+2026,total,provider observed,2026-11-23T08:00:00Z,0,570,market,playoff2_distribution,2026-11-22T07:28:24.144750Z
+2026,total,provider observed,2026-11-30T08:00:00Z,0,627,market,playoff2_distribution,2026-11-29T07:28:30.864657Z
+2026,winner,provider observed,2026-08-24T07:00:00Z,0,0,market,market,
+2026,winner,provider observed,2026-08-31T07:00:00Z,0,3,market,market,2026-08-30T05:42:41.228705Z
+2026,winner,provider observed,2026-09-07T07:00:00Z,0,57,market,playoff4_defense,2026-09-07T03:46:15.787000Z
+2026,winner,provider observed,2026-09-14T07:00:00Z,0,109,market,playoff4_defense,2026-09-13T06:17:08.467284Z
+2026,winner,provider observed,2026-09-21T07:00:00Z,0,155,market,playoff4_defense,2026-09-20T06:42:24.599278Z
+2026,winner,provider observed,2026-09-28T07:00:00Z,0,203,market,playoff4_defense,2026-09-27T06:47:06.552153Z
+2026,winner,provider observed,2026-10-05T07:00:00Z,0,261,market,playoff4_defense,2026-10-04T07:17:07.201196Z
+2026,winner,provider observed,2026-10-12T07:00:00Z,0,318,market,playoff4_defense,2026-10-11T06:36:58.702975Z
+2026,winner,provider observed,2026-10-19T07:00:00Z,0,380,market,playoff4_defense,2026-10-18T06:48:27.192043Z
+2026,winner,provider observed,2026-10-26T07:00:00Z,0,435,market,playoff4_defense,2026-10-25T05:58:32.665904Z
+2026,winner,provider observed,2026-11-02T08:00:00Z,0,490,market,playoff4_defense,2026-11-01T06:37:03.657750Z
+2026,winner,provider observed,2026-11-09T08:00:00Z,0,552,market,playoff4_defense,2026-11-08T07:17:17.117240Z
+2026,winner,provider observed,2026-11-16T08:00:00Z,0,618,market,playoff4_defense,2026-11-15T21:22:24.762574Z
+2026,winner,provider observed,2026-11-23T08:00:00Z,0,687,market,playoff4_defense,2026-11-22T07:28:24.387129Z
+2026,winner,provider observed,2026-11-30T08:00:00Z,0,755,market,playoff4_defense,2026-11-29T07:26:51.008814Z
