@@ -1,0 +1,51 @@
+{
+  "registration_commit": "e6ade05c05fd9235c02e04577efdc89c50c6dd91",
+  "capsule_sha256": "6f7a4be8b36afba6adceb5dcce03858b277b50d56023bfc6254c9dac3653444c",
+  "source_return_sha256": "639047055f129875cb39afde8189e716a4f272af30540ac7a0f3e5757b9a2fa3",
+  "score_model": {
+    "margin": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+    "total": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+  },
+  "selected_fit_files": [
+    {
+      "bytes": 467002,
+      "path": "fits/1accfd734c754b0df45eb70ce4fd9bfee0e3dc2bd2d08b3db3b5a7f51ee792a0/FIT.json.gz",
+      "sha256": "45f308fa969a785dc896cf415cc7db951914e88f145974383a0d360dd0a39534"
+    },
+    {
+      "bytes": 1321339,
+      "path": "fits/22f6bfffc63dc90e1536450955530df96065af1bd42ad8e067f6d29f76603a59/FIT.json.gz",
+      "sha256": "7a0fabc5956008e5fa12b7875e52b258b10b7b6eed252866303d1f123bd93f85"
+    }
+  ],
+  "n231_score_error": {
+    "games": 13,
+    "margin_mae": 10.23399784690952,
+    "margin_rmse": 12.329259236176677,
+    "total_mae": 10.481982835490927,
+    "total_rmse": 13.96465514726689
+  },
+  "source_board_sha256": "4cddda35ad7d1c408e1cb0e8112d5f1176385586e6a31327259b5d9b50403b3a",
+  "future_checked": 45,
+  "held_games": 193,
+  "held_market_rows": 578,
+  "ungraded": [
+    {
+      "control_side": "NO",
+      "game_id": "2026_05_NYG_WAS",
+      "market": "winner",
+      "official_kickoff_utc": "2026-10-11T17:00:00Z",
+      "reason": "",
+      "settled_native_side": "TIE",
+      "status": "tied ungraded",
+      "ticker": "KXNFLGAME-26OCT11NYGWAS-NYG",
+      "week": "5"
+    }
+  ],
+  "scorecards": 351,
+  "weekly_locks": 78,
+  "prior_fits": 12,
+  "final_week_reversal_differences": 0,
+  "new_receiver_original_issues": 0,
+  "proven_predictive_best": null
+}

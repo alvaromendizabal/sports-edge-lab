@@ -1,0 +1,352 @@
+market,population,policy,correct,graded,accuracy,kalshi_correct,direct,direct_correct,direct_kalshi_correct,fallback,fallback_correct,model_only_correct,kalshi_only_correct,extra_for_70,wilson_low,wilson_high
+winner,observed,Shorter payout,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,Displayed N231 original law / Kalshi fallback,130,192,0.67708333,130,13,8,8,179,122,0,0,5,0.60802971,0.73918992
+winner,observed,Displayed N231 score means / Kalshi fallback,130,192,0.67708333,130,13,8,8,179,122,0,0,5,0.60802971,0.73918992
+winner,observed,chronological T120 | F raw,119,192,0.61979167,130,192,119,130,0,0,10,21,16,0.54941378,0.68547009
+winner,observed,chronological T120 | R raw,123,192,0.640625,130,192,123,130,0,0,13,20,12,0.57060967,0.70512358
+winner,observed,chronological T120 | O raw,123,192,0.640625,130,192,123,130,0,0,12,19,12,0.57060967,0.70512358
+winner,observed,chronological T120 | Complete median FR,120,192,0.625,130,192,120,130,0,0,8,18,15,0.5547004,0.69039582
+winner,observed,chronological T120 | Complete median FRO,124,192,0.64583333,130,192,124,130,0,0,11,17,11,0.57592947,0.71001611
+winner,observed,chronological T120 | Complete median FRON,129,192,0.671875,130,9,5,6,183,124,0,1,6,0.60265761,0.73434969
+winner,observed,chronological T120 | Signed N231 then eight-game sport fallback,124,192,0.64583333,130,192,124,130,0,0,13,19,11,0.57592947,0.71001611
+winner,observed,chronological T120 | 2025 calibration: forecast only,124,192,0.64583333,130,192,124,130,0,0,9,15,11,0.57592947,0.71001611
+winner,observed,chronological T120 | 2025 calibration: team scoring only,129,192,0.671875,130,192,129,130,0,0,8,9,6,0.60265761,0.73434969
+winner,observed,chronological T120 | 2025 calibration: forecast and team scoring,127,192,0.66145833,130,192,127,130,0,0,11,14,8,0.59194017,0.72464244
+winner,observed,chronological T120 | 2025 calibration: opponent correction only,131,192,0.68229167,130,192,131,130,0,0,9,8,4,0.61341089,0.74402109
+winner,observed,chronological T120 | Fixed prior champion,124,192,0.64583333,130,192,124,130,0,0,9,15,11,0.57592947,0.71001611
+winner,observed,chronological T120 | Three expert majority,126,192,0.65625,130,192,126,130,0,0,10,14,9,0.58659463,0.71977563
+winner,observed,chronological T120 | Monday expert election,128,192,0.66666667,130,192,128,130,0,0,8,10,7,0.59729446,0.72950049
+winner,observed,chronological T120 | Monday logit FRO,131,192,0.68229167,130,144,99,98,48,32,3,2,4,0.61341089,0.74402109
+winner,observed,chronological T120 | Monday logit F,129,192,0.671875,130,144,97,98,48,32,1,2,6,0.60265761,0.73434969
+winner,observed,chronological T120 | Monday logit RO,131,192,0.68229167,130,144,99,98,48,32,2,1,4,0.61341089,0.74402109
+winner,observed,recorded T120 | F raw,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | R raw,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | O raw,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | Complete median FR,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | Complete median FRO,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | Complete median FRON,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | Signed N231 then eight-game sport fallback,130,192,0.67708333,130,9,6,6,183,124,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | 2025 calibration: forecast only,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | 2025 calibration: team scoring only,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | 2025 calibration: forecast and team scoring,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | 2025 calibration: opponent correction only,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | Fixed prior champion,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | Three expert majority,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | Monday expert election,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | Monday logit FRO,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | Monday logit F,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,recorded T120 | Monday logit RO,130,192,0.67708333,130,0,0,0,192,130,0,0,5,0.60802971,0.73918992
+winner,observed,N231 original model only,8,13,0.61538462,8,13,8,8,0,0,0,0,2,0.35522892,0.82290292
+winner,observed,N231 original same-contract side only,1,1,1.0,1,1,1,1,0,0,0,0,0,0.20654931,1.0
+winner,exact_native,Shorter payout,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,Displayed N231 original law / Kalshi fallback,129,191,0.67539267,129,12,7,7,179,122,0,0,5,0.60609848,0.73777084
+winner,exact_native,Displayed N231 score means / Kalshi fallback,129,191,0.67539267,129,12,7,7,179,122,0,0,5,0.60609848,0.73777084
+winner,exact_native,chronological T120 | F raw,119,191,0.62303665,129,191,119,129,0,0,10,20,15,0.55251991,0.68870185
+winner,exact_native,chronological T120 | R raw,122,191,0.63874346,129,191,122,129,0,0,13,20,12,0.56850311,0.70351292
+winner,exact_native,chronological T120 | O raw,122,191,0.63874346,129,191,122,129,0,0,12,19,12,0.56850311,0.70351292
+winner,exact_native,chronological T120 | Complete median FR,120,191,0.62827225,129,191,120,129,0,0,8,17,14,0.55783928,0.69364724
+winner,exact_native,chronological T120 | Complete median FRO,123,191,0.64397906,129,191,123,129,0,0,11,17,11,0.57384772,0.70843307
+winner,exact_native,chronological T120 | Complete median FRON,128,191,0.67015707,129,8,4,5,183,124,0,1,6,0.60070108,0.73290348
+winner,exact_native,chronological T120 | Signed N231 then eight-game sport fallback,123,191,0.64397906,129,191,123,129,0,0,13,19,11,0.57384772,0.70843307
+winner,exact_native,chronological T120 | 2025 calibration: forecast only,123,191,0.64397906,129,191,123,129,0,0,9,15,11,0.57384772,0.70843307
+winner,exact_native,chronological T120 | 2025 calibration: team scoring only,128,191,0.67015707,129,191,128,129,0,0,8,9,6,0.60070108,0.73290348
+winner,exact_native,chronological T120 | 2025 calibration: forecast and team scoring,126,191,0.65968586,129,191,126,129,0,0,11,14,8,0.58993331,0.72314174
+winner,exact_native,chronological T120 | 2025 calibration: opponent correction only,130,191,0.68062827,129,191,130,129,0,0,9,8,4,0.61150503,0.74262905
+winner,exact_native,chronological T120 | Fixed prior champion,123,191,0.64397906,129,191,123,129,0,0,9,15,11,0.57384772,0.70843307
+winner,exact_native,chronological T120 | Three expert majority,125,191,0.65445026,129,191,125,129,0,0,10,14,9,0.58456273,0.71824757
+winner,exact_native,chronological T120 | Monday expert election,127,191,0.66492147,129,191,127,129,0,0,8,10,7,0.59531273,0.72802708
+winner,exact_native,chronological T120 | Monday logit FRO,130,191,0.68062827,129,143,98,97,48,32,3,2,4,0.61150503,0.74262905
+winner,exact_native,chronological T120 | Monday logit F,128,191,0.67015707,129,143,96,97,48,32,1,2,6,0.60070108,0.73290348
+winner,exact_native,chronological T120 | Monday logit RO,130,191,0.68062827,129,143,98,97,48,32,2,1,4,0.61150503,0.74262905
+winner,exact_native,recorded T120 | F raw,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | R raw,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | O raw,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | Complete median FR,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | Complete median FRO,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | Complete median FRON,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | Signed N231 then eight-game sport fallback,129,191,0.67539267,129,8,5,5,183,124,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | 2025 calibration: forecast only,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | 2025 calibration: team scoring only,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | 2025 calibration: forecast and team scoring,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | 2025 calibration: opponent correction only,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | Fixed prior champion,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | Three expert majority,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | Monday expert election,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | Monday logit FRO,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | Monday logit F,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,recorded T120 | Monday logit RO,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,exact_native,N231 original model only,7,12,0.58333333,7,12,7,7,0,0,0,0,2,0.31951131,0.80673969
+winner,exact_native,N231 original same-contract side only,0,0,,0,0,0,0,0,0,0,0,,,
+winner,certified_exact,Shorter payout,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,Displayed N231 original law / Kalshi fallback,129,191,0.67539267,129,12,7,7,179,122,0,0,5,0.60609848,0.73777084
+winner,certified_exact,Displayed N231 score means / Kalshi fallback,129,191,0.67539267,129,12,7,7,179,122,0,0,5,0.60609848,0.73777084
+winner,certified_exact,chronological T120 | F raw,119,191,0.62303665,129,191,119,129,0,0,10,20,15,0.55251991,0.68870185
+winner,certified_exact,chronological T120 | R raw,122,191,0.63874346,129,191,122,129,0,0,13,20,12,0.56850311,0.70351292
+winner,certified_exact,chronological T120 | O raw,122,191,0.63874346,129,191,122,129,0,0,12,19,12,0.56850311,0.70351292
+winner,certified_exact,chronological T120 | Complete median FR,120,191,0.62827225,129,191,120,129,0,0,8,17,14,0.55783928,0.69364724
+winner,certified_exact,chronological T120 | Complete median FRO,123,191,0.64397906,129,191,123,129,0,0,11,17,11,0.57384772,0.70843307
+winner,certified_exact,chronological T120 | Complete median FRON,128,191,0.67015707,129,8,4,5,183,124,0,1,6,0.60070108,0.73290348
+winner,certified_exact,chronological T120 | Signed N231 then eight-game sport fallback,123,191,0.64397906,129,191,123,129,0,0,13,19,11,0.57384772,0.70843307
+winner,certified_exact,chronological T120 | 2025 calibration: forecast only,123,191,0.64397906,129,191,123,129,0,0,9,15,11,0.57384772,0.70843307
+winner,certified_exact,chronological T120 | 2025 calibration: team scoring only,128,191,0.67015707,129,191,128,129,0,0,8,9,6,0.60070108,0.73290348
+winner,certified_exact,chronological T120 | 2025 calibration: forecast and team scoring,126,191,0.65968586,129,191,126,129,0,0,11,14,8,0.58993331,0.72314174
+winner,certified_exact,chronological T120 | 2025 calibration: opponent correction only,130,191,0.68062827,129,191,130,129,0,0,9,8,4,0.61150503,0.74262905
+winner,certified_exact,chronological T120 | Fixed prior champion,123,191,0.64397906,129,191,123,129,0,0,9,15,11,0.57384772,0.70843307
+winner,certified_exact,chronological T120 | Three expert majority,125,191,0.65445026,129,191,125,129,0,0,10,14,9,0.58456273,0.71824757
+winner,certified_exact,chronological T120 | Monday expert election,127,191,0.66492147,129,191,127,129,0,0,8,10,7,0.59531273,0.72802708
+winner,certified_exact,chronological T120 | Monday logit FRO,130,191,0.68062827,129,143,98,97,48,32,3,2,4,0.61150503,0.74262905
+winner,certified_exact,chronological T120 | Monday logit F,128,191,0.67015707,129,143,96,97,48,32,1,2,6,0.60070108,0.73290348
+winner,certified_exact,chronological T120 | Monday logit RO,130,191,0.68062827,129,143,98,97,48,32,2,1,4,0.61150503,0.74262905
+winner,certified_exact,recorded T120 | F raw,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | R raw,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | O raw,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | Complete median FR,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | Complete median FRO,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | Complete median FRON,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | Signed N231 then eight-game sport fallback,129,191,0.67539267,129,8,5,5,183,124,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | 2025 calibration: forecast only,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | 2025 calibration: team scoring only,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | 2025 calibration: forecast and team scoring,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | 2025 calibration: opponent correction only,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | Fixed prior champion,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | Three expert majority,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | Monday expert election,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | Monday logit FRO,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | Monday logit F,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,recorded T120 | Monday logit RO,129,191,0.67539267,129,0,0,0,191,129,0,0,5,0.60609848,0.73777084
+winner,certified_exact,N231 original model only,7,12,0.58333333,7,12,7,7,0,0,0,0,2,0.31951131,0.80673969
+winner,certified_exact,N231 original same-contract side only,0,0,,0,0,0,0,0,0,0,0,,,
+spread,observed,Shorter payout,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,Displayed N231 original law / Kalshi fallback,100,193,0.51813472,100,13,4,4,180,96,2,2,36,0.44797693,0.58758469
+spread,observed,Displayed N231 score means / Kalshi fallback,100,193,0.51813472,100,13,4,4,180,96,2,2,36,0.44797693,0.58758469
+spread,observed,chronological T120 | F raw,87,193,0.4507772,100,193,87,100,0,0,39,52,49,0.38222153,0.52125409
+spread,observed,chronological T120 | R raw,80,193,0.41450777,100,193,80,100,0,0,38,58,56,0.34733565,0.48501674
+spread,observed,chronological T120 | O raw,94,193,0.48704663,100,193,94,100,0,0,44,50,42,0.41747347,0.55712538
+spread,observed,chronological T120 | Complete median FR,87,193,0.4507772,100,193,87,100,0,0,38,51,49,0.38222153,0.52125409
+spread,observed,chronological T120 | Complete median FRO,85,193,0.44041451,100,193,85,100,0,0,40,55,51,0.37221642,0.51093827
+spread,observed,chronological T120 | Complete median FRON,100,193,0.51813472,100,9,2,2,184,98,1,1,36,0.44797693,0.58758469
+spread,observed,chronological T120 | Signed N231 then eight-game sport fallback,82,193,0.42487047,100,193,82,100,0,0,39,57,54,0.35726517,0.49540814
+spread,observed,chronological T120 | 2025 calibration: forecast only,89,193,0.4611399,100,193,89,100,0,0,46,57,47,0.39225648,0.53154006
+spread,observed,chronological T120 | 2025 calibration: team scoring only,93,193,0.48186528,100,193,93,100,0,0,44,51,43,0.41241531,0.55202307
+spread,observed,chronological T120 | 2025 calibration: forecast and team scoring,88,193,0.45595855,100,193,88,100,0,0,41,53,48,0.38723529,0.52640079
+spread,observed,chronological T120 | 2025 calibration: opponent correction only,92,193,0.47668394,100,193,92,100,0,0,42,50,44,0.40736453,0.5469134
+spread,observed,chronological T120 | Fixed prior champion,93,193,0.48186528,100,193,93,100,0,0,44,51,43,0.41241531,0.55202307
+spread,observed,chronological T120 | Three expert majority,88,193,0.45595855,100,193,88,100,0,0,46,58,48,0.38723529,0.52640079
+spread,observed,chronological T120 | Monday expert election,93,193,0.48186528,100,193,93,100,0,0,44,51,43,0.41241531,0.55202307
+spread,observed,chronological T120 | Monday logit FRO,98,193,0.50777202,100,145,71,73,48,27,19,21,38,0.43777968,0.57746101
+spread,observed,chronological T120 | Monday logit F,98,193,0.50777202,100,145,71,73,48,27,18,20,38,0.43777968,0.57746101
+spread,observed,chronological T120 | Monday logit RO,97,193,0.50259067,100,145,70,73,48,27,19,22,39,0.4326921,0.57238813
+spread,observed,recorded T120 | F raw,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | R raw,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | O raw,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | Complete median FR,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | Complete median FRO,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | Complete median FRON,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | Signed N231 then eight-game sport fallback,102,193,0.52849741,100,9,4,2,184,98,2,0,34,0.45820365,0.59767888
+spread,observed,recorded T120 | 2025 calibration: forecast only,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | 2025 calibration: team scoring only,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | 2025 calibration: forecast and team scoring,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | 2025 calibration: opponent correction only,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | Fixed prior champion,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | Three expert majority,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | Monday expert election,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | Monday logit FRO,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | Monday logit F,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,recorded T120 | Monday logit RO,100,193,0.51813472,100,0,0,0,193,100,0,0,36,0.44797693,0.58758469
+spread,observed,N231 original model only,4,13,0.30769231,4,13,4,4,0,0,2,2,6,0.12680704,0.57630657
+spread,observed,N231 original same-contract side only,1,1,1.0,1,1,1,1,0,0,0,0,0,0.20654931,1.0
+spread,exact_native,Shorter payout,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,Displayed N231 original law / Kalshi fallback,99,192,0.515625,99,12,3,3,180,96,2,2,36,0.445325,0.58531202
+spread,exact_native,Displayed N231 score means / Kalshi fallback,99,192,0.515625,99,12,3,3,180,96,2,2,36,0.445325,0.58531202
+spread,exact_native,chronological T120 | F raw,87,192,0.453125,99,192,87,99,0,0,39,51,48,0.38431977,0.52376915
+spread,exact_native,chronological T120 | R raw,80,192,0.41666667,99,192,80,99,0,0,38,57,55,0.34923432,0.4873682
+spread,exact_native,chronological T120 | O raw,94,192,0.48958333,99,192,94,99,0,0,44,49,41,0.41977552,0.5597998
+spread,exact_native,chronological T120 | Complete median FR,87,192,0.453125,99,192,87,99,0,0,38,50,48,0.38431977,0.52376915
+spread,exact_native,chronological T120 | Complete median FRO,85,192,0.44270833,99,192,85,99,0,0,40,54,50,0.37425722,0.51340701
+spread,exact_native,chronological T120 | Complete median FRON,100,192,0.52083333,99,8,2,1,184,98,1,0,35,0.45045726,0.59039211
+spread,exact_native,chronological T120 | Signed N231 then eight-game sport fallback,81,192,0.421875,99,192,81,99,0,0,39,57,54,0.35422352,0.49259134
+spread,exact_native,chronological T120 | 2025 calibration: forecast only,89,192,0.46354167,99,192,89,99,0,0,46,56,46,0.39441251,0.5341011
+spread,exact_native,chronological T120 | 2025 calibration: team scoring only,93,192,0.484375,99,192,93,99,0,0,44,50,42,0.41468798,0.554675
+spread,exact_native,chronological T120 | 2025 calibration: forecast and team scoring,88,192,0.45833333,99,192,88,99,0,0,41,52,47,0.38936238,0.52893889
+spread,exact_native,chronological T120 | 2025 calibration: opponent correction only,92,192,0.47916667,99,192,92,99,0,0,42,49,43,0.40960789,0.54954274
+spread,exact_native,chronological T120 | Fixed prior champion,93,192,0.484375,99,192,93,99,0,0,44,50,42,0.41468798,0.554675
+spread,exact_native,chronological T120 | Three expert majority,88,192,0.45833333,99,192,88,99,0,0,46,57,47,0.38936238,0.52893889
+spread,exact_native,chronological T120 | Monday expert election,93,192,0.484375,99,192,93,99,0,0,44,50,42,0.41468798,0.554675
+spread,exact_native,chronological T120 | Monday logit FRO,97,192,0.50520833,99,144,70,72,48,27,19,21,38,0.43508285,0.57512949
+spread,exact_native,chronological T120 | Monday logit F,97,192,0.50520833,99,144,70,72,48,27,18,20,38,0.43508285,0.57512949
+spread,exact_native,chronological T120 | Monday logit RO,96,192,0.5,99,144,69,72,48,27,19,22,39,0.42997296,0.57002704
+spread,exact_native,recorded T120 | F raw,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | R raw,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | O raw,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | Complete median FR,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | Complete median FRO,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | Complete median FRON,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | Signed N231 then eight-game sport fallback,101,192,0.52604167,99,8,3,1,184,98,2,0,34,0.45559699,0.59546472
+spread,exact_native,recorded T120 | 2025 calibration: forecast only,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | 2025 calibration: team scoring only,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | 2025 calibration: forecast and team scoring,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | 2025 calibration: opponent correction only,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | Fixed prior champion,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | Three expert majority,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | Monday expert election,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | Monday logit FRO,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | Monday logit F,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,recorded T120 | Monday logit RO,99,192,0.515625,99,0,0,0,192,99,0,0,36,0.445325,0.58531202
+spread,exact_native,N231 original model only,3,12,0.25,3,12,3,3,0,0,2,2,6,0.08894167,0.53230533
+spread,exact_native,N231 original same-contract side only,0,0,,0,0,0,0,0,0,0,0,,,
+spread,certified_exact,Shorter payout,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,Displayed N231 original law / Kalshi fallback,92,178,0.51685393,91,11,3,2,167,89,2,1,33,0.44386556,0.58913022
+spread,certified_exact,Displayed N231 score means / Kalshi fallback,92,178,0.51685393,91,11,3,2,167,89,2,1,33,0.44386556,0.58913022
+spread,certified_exact,chronological T120 | F raw,82,178,0.46067416,91,178,82,91,0,0,38,47,43,0.38905254,0.53395732
+spread,certified_exact,chronological T120 | R raw,78,178,0.43820225,91,178,78,91,0,0,38,51,47,0.36738038,0.51163511
+spread,certified_exact,chronological T120 | O raw,91,178,0.51123596,91,178,91,91,0,0,43,43,34,0.4383438,0.58365339
+spread,certified_exact,chronological T120 | Complete median FR,84,178,0.47191011,91,178,84,91,0,0,38,45,41,0.39994311,0.54506393
+spread,certified_exact,chronological T120 | Complete median FRO,83,178,0.46629213,91,178,83,91,0,0,40,48,42,0.3944933,0.53951515
+spread,certified_exact,chronological T120 | Complete median FRON,92,178,0.51685393,91,8,2,1,170,90,1,0,33,0.44386556,0.58913022
+spread,certified_exact,chronological T120 | Signed N231 then eight-game sport fallback,79,178,0.44382022,91,178,79,91,0,0,39,51,46,0.37278472,0.51722936
+spread,certified_exact,chronological T120 | 2025 calibration: forecast only,84,178,0.47191011,91,178,84,91,0,0,45,52,41,0.39994311,0.54506393
+spread,certified_exact,chronological T120 | 2025 calibration: team scoring only,88,178,0.49438202,91,178,88,91,0,0,43,46,37,0.42183244,0.56716897
+spread,certified_exact,chronological T120 | 2025 calibration: forecast and team scoring,85,178,0.47752809,91,178,85,91,0,0,41,47,40,0.40540194,0.55060369
+spread,certified_exact,chronological T120 | 2025 calibration: opponent correction only,86,178,0.48314607,91,178,86,91,0,0,41,46,39,0.41086978,0.55613444
+spread,certified_exact,chronological T120 | Fixed prior champion,88,178,0.49438202,91,178,88,91,0,0,43,46,37,0.42183244,0.56716897
+spread,certified_exact,chronological T120 | Three expert majority,84,178,0.47191011,91,178,84,91,0,0,45,52,41,0.39994311,0.54506393
+spread,certified_exact,chronological T120 | Monday expert election,88,178,0.49438202,91,178,88,91,0,0,43,46,37,0.42183244,0.56716897
+spread,certified_exact,chronological T120 | Monday logit FRO,87,178,0.48876404,91,135,64,68,43,23,17,21,38,0.41634661,0.5616562
+spread,certified_exact,chronological T120 | Monday logit F,88,178,0.49438202,91,135,65,68,43,23,17,20,37,0.42183244,0.56716897
+spread,certified_exact,chronological T120 | Monday logit RO,86,178,0.48314607,91,135,63,68,43,23,17,22,39,0.41086978,0.55613444
+spread,certified_exact,recorded T120 | F raw,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | R raw,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | O raw,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | Complete median FR,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | Complete median FRO,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | Complete median FRON,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | Signed N231 then eight-game sport fallback,93,178,0.52247191,91,8,3,1,170,90,2,0,32,0.44939631,0.59459806
+spread,certified_exact,recorded T120 | 2025 calibration: forecast only,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | 2025 calibration: team scoring only,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | 2025 calibration: forecast and team scoring,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | 2025 calibration: opponent correction only,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | Fixed prior champion,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | Three expert majority,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | Monday expert election,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | Monday logit FRO,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | Monday logit F,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,recorded T120 | Monday logit RO,91,178,0.51123596,91,0,0,0,178,91,0,0,34,0.4383438,0.58365339
+spread,certified_exact,N231 original model only,3,11,0.27272727,2,11,3,2,0,0,2,1,5,0.09746059,0.5656453
+spread,certified_exact,N231 original same-contract side only,0,0,,0,0,0,0,0,0,0,0,,,
+total,observed,Shorter payout,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,Displayed N231 original law / Kalshi fallback,101,193,0.52331606,101,13,8,8,180,93,4,4,35,0.4530866,0.59263547
+total,observed,Displayed N231 score means / Kalshi fallback,101,193,0.52331606,101,13,8,8,180,93,4,4,35,0.4530866,0.59263547
+total,observed,chronological T120 | F raw,80,193,0.41450777,101,193,80,101,0,0,36,57,56,0.34733565,0.48501674
+total,observed,chronological T120 | R raw,97,193,0.50259067,101,193,97,101,0,0,46,50,39,0.4326921,0.57238813
+total,observed,chronological T120 | O raw,93,193,0.48186528,101,193,93,101,0,0,46,54,43,0.41241531,0.55202307
+total,observed,chronological T120 | Complete median FR,89,193,0.4611399,101,193,89,101,0,0,41,53,47,0.39225648,0.53154006
+total,observed,chronological T120 | Complete median FRO,94,193,0.48704663,101,193,94,101,0,0,45,52,42,0.41747347,0.55712538
+total,observed,chronological T120 | Complete median FRON,100,193,0.51813472,101,9,4,5,184,96,3,4,36,0.44797693,0.58758469
+total,observed,chronological T120 | Signed N231 then eight-game sport fallback,98,193,0.50777202,101,193,98,101,0,0,46,49,38,0.43777968,0.57746101
+total,observed,chronological T120 | 2025 calibration: forecast only,106,193,0.5492228,101,193,106,101,0,0,37,32,30,0.47874591,0.61777847
+total,observed,chronological T120 | 2025 calibration: team scoring only,102,193,0.52849741,101,193,102,101,0,0,50,49,34,0.45820365,0.59767888
+total,observed,chronological T120 | 2025 calibration: forecast and team scoring,113,193,0.58549223,101,193,113,101,0,0,40,28,23,0.51498326,0.65266435
+total,observed,chronological T120 | 2025 calibration: opponent correction only,100,193,0.51813472,101,193,100,101,0,0,49,50,36,0.44797693,0.58758469
+total,observed,chronological T120 | Fixed prior champion,102,193,0.52849741,101,193,102,101,0,0,50,49,34,0.45820365,0.59767888
+total,observed,chronological T120 | Three expert majority,111,193,0.57512953,101,193,111,101,0,0,40,30,25,0.50459186,0.64273483
+total,observed,chronological T120 | Monday expert election,102,193,0.52849741,101,193,102,101,0,0,42,41,34,0.45820365,0.59767888
+total,observed,chronological T120 | Monday logit FRO,104,193,0.5388601,101,145,79,76,48,25,33,30,32,0.46845994,0.60774352
+total,observed,chronological T120 | Monday logit F,106,193,0.5492228,101,145,81,76,48,25,34,29,30,0.47874591,0.61777847
+total,observed,chronological T120 | Monday logit RO,102,193,0.52849741,101,145,77,76,48,25,27,26,34,0.45820365,0.59767888
+total,observed,recorded T120 | F raw,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | R raw,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | O raw,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | Complete median FR,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | Complete median FRO,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | Complete median FRON,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | Signed N231 then eight-game sport fallback,101,193,0.52331606,101,9,5,5,184,96,3,3,35,0.4530866,0.59263547
+total,observed,recorded T120 | 2025 calibration: forecast only,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | 2025 calibration: team scoring only,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | 2025 calibration: forecast and team scoring,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | 2025 calibration: opponent correction only,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | Fixed prior champion,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | Three expert majority,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | Monday expert election,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | Monday logit FRO,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | Monday logit F,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,recorded T120 | Monday logit RO,101,193,0.52331606,101,0,0,0,193,101,0,0,35,0.4530866,0.59263547
+total,observed,N231 original model only,8,13,0.61538462,8,13,8,8,0,0,4,4,2,0.35522892,0.82290292
+total,observed,N231 original same-contract side only,1,1,1.0,0,1,1,0,0,0,1,0,0,0.20654931,1.0
+total,exact_native,Shorter payout,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,Displayed N231 original law / Kalshi fallback,100,192,0.52083333,101,12,7,8,180,93,3,4,35,0.45045726,0.59039211
+total,exact_native,Displayed N231 score means / Kalshi fallback,100,192,0.52083333,101,12,7,8,180,93,3,4,35,0.45045726,0.59039211
+total,exact_native,chronological T120 | F raw,80,192,0.41666667,101,192,80,101,0,0,36,57,55,0.34923432,0.4873682
+total,exact_native,chronological T120 | R raw,96,192,0.5,101,192,96,101,0,0,45,50,39,0.42997296,0.57002704
+total,exact_native,chronological T120 | O raw,92,192,0.47916667,101,192,92,101,0,0,45,54,43,0.40960789,0.54954274
+total,exact_native,chronological T120 | Complete median FR,88,192,0.45833333,101,192,88,101,0,0,40,53,47,0.38936238,0.52893889
+total,exact_native,chronological T120 | Complete median FRO,93,192,0.484375,101,192,93,101,0,0,44,52,42,0.41468798,0.554675
+total,exact_native,chronological T120 | Complete median FRON,99,192,0.515625,101,8,3,5,184,96,2,4,36,0.445325,0.58531202
+total,exact_native,chronological T120 | Signed N231 then eight-game sport fallback,97,192,0.50520833,101,192,97,101,0,0,45,49,38,0.43508285,0.57512949
+total,exact_native,chronological T120 | 2025 calibration: forecast only,106,192,0.55208333,101,192,106,101,0,0,37,32,29,0.48140813,0.62071529
+total,exact_native,chronological T120 | 2025 calibration: team scoring only,102,192,0.53125,101,192,102,101,0,0,50,49,33,0.4607442,0.60052985
+total,exact_native,chronological T120 | 2025 calibration: forecast and team scoring,112,192,0.58333333,101,192,112,101,0,0,39,28,23,0.5126318,0.65076568
+total,exact_native,chronological T120 | 2025 calibration: opponent correction only,100,192,0.52083333,101,192,100,101,0,0,49,50,35,0.45045726,0.59039211
+total,exact_native,chronological T120 | Fixed prior champion,102,192,0.53125,101,192,102,101,0,0,50,49,33,0.4607442,0.60052985
+total,exact_native,chronological T120 | Three expert majority,111,192,0.578125,101,192,111,101,0,0,40,30,24,0.50740866,0.64577648
+total,exact_native,chronological T120 | Monday expert election,101,192,0.52604167,101,192,101,101,0,0,41,41,34,0.45559699,0.59546472
+total,exact_native,chronological T120 | Monday logit FRO,104,192,0.54166667,101,144,79,76,48,25,33,30,31,0.47106111,0.61063762
+total,exact_native,chronological T120 | Monday logit F,106,192,0.55208333,101,144,81,76,48,25,34,29,29,0.48140813,0.62071529
+total,exact_native,chronological T120 | Monday logit RO,102,192,0.53125,101,144,77,76,48,25,27,26,33,0.4607442,0.60052985
+total,exact_native,recorded T120 | F raw,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | R raw,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | O raw,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | Complete median FR,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | Complete median FRO,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | Complete median FRON,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | Signed N231 then eight-game sport fallback,100,192,0.52083333,101,8,4,5,184,96,2,3,35,0.45045726,0.59039211
+total,exact_native,recorded T120 | 2025 calibration: forecast only,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | 2025 calibration: team scoring only,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | 2025 calibration: forecast and team scoring,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | 2025 calibration: opponent correction only,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | Fixed prior champion,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | Three expert majority,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | Monday expert election,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | Monday logit FRO,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | Monday logit F,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,recorded T120 | Monday logit RO,101,192,0.52604167,101,0,0,0,192,101,0,0,34,0.45559699,0.59546472
+total,exact_native,N231 original model only,7,12,0.58333333,8,12,7,8,0,0,3,4,2,0.31951131,0.80673969
+total,exact_native,N231 original same-contract side only,0,0,,0,0,0,0,0,0,0,0,,,
+total,certified_exact,Shorter payout,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,Displayed N231 original law / Kalshi fallback,88,175,0.50285714,89,11,6,7,164,82,3,4,35,0.42951719,0.57607435
+total,certified_exact,Displayed N231 score means / Kalshi fallback,88,175,0.50285714,89,11,6,7,164,82,3,4,35,0.42951719,0.57607435
+total,certified_exact,chronological T120 | F raw,74,175,0.42285714,89,175,74,89,0,0,35,50,49,0.35209287,0.49693543
+total,certified_exact,chronological T120 | R raw,89,175,0.50857143,89,175,89,89,0,0,44,44,34,0.4351181,0.58165653
+total,certified_exact,chronological T120 | O raw,84,175,0.48,89,175,84,89,0,0,44,49,39,0.40720723,0.55365196
+total,certified_exact,chronological T120 | Complete median FR,81,175,0.46285714,89,175,81,89,0,0,39,47,42,0.39057332,0.5367366
+total,certified_exact,chronological T120 | Complete median FRO,86,175,0.49142857,89,175,86,89,0,0,43,46,37,0.41834347,0.5648819
+total,certified_exact,chronological T120 | Complete median FRON,87,175,0.49714286,89,8,3,5,167,84,2,4,36,0.42392565,0.57048281
+total,certified_exact,chronological T120 | Signed N231 then eight-game sport fallback,90,175,0.51428571,89,175,90,89,0,0,44,43,33,0.44072838,0.58722934
+total,certified_exact,chronological T120 | 2025 calibration: forecast only,96,175,0.54857143,89,175,96,89,0,0,35,28,27,0.4745875,0.62046876
+total,certified_exact,chronological T120 | 2025 calibration: team scoring only,92,175,0.52571429,89,175,92,89,0,0,47,44,31,0.45197709,0.59834681
+total,certified_exact,chronological T120 | 2025 calibration: forecast and team scoring,103,175,0.58857143,89,175,103,89,0,0,39,25,20,0.51452301,0.65881487
+total,certified_exact,chronological T120 | 2025 calibration: opponent correction only,91,175,0.52,89,175,91,89,0,0,47,45,32,0.44634804,0.59279277
+total,certified_exact,chronological T120 | Fixed prior champion,92,175,0.52571429,89,175,92,89,0,0,47,44,31,0.45197709,0.59834681
+total,certified_exact,chronological T120 | Three expert majority,100,175,0.57142857,89,175,100,89,0,0,38,27,23,0.49734994,0.64243868
+total,certified_exact,chronological T120 | Monday expert election,95,175,0.54285714,89,175,95,89,0,0,41,35,28,0.46892072,0.61495245
+total,certified_exact,chronological T120 | Monday logit FRO,93,175,0.53142857,89,132,71,67,43,22,31,27,30,0.45761554,0.60389146
+total,certified_exact,chronological T120 | Monday logit F,95,175,0.54285714,89,132,73,67,43,22,32,26,28,0.46892072,0.61495245
+total,certified_exact,chronological T120 | Monday logit RO,90,175,0.51428571,89,132,68,67,43,22,24,23,33,0.44072838,0.58722934
+total,certified_exact,recorded T120 | F raw,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | R raw,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | O raw,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | Complete median FR,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | Complete median FRO,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | Complete median FRON,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | Signed N231 then eight-game sport fallback,88,175,0.50285714,89,8,4,5,167,84,2,3,35,0.42951719,0.57607435
+total,certified_exact,recorded T120 | 2025 calibration: forecast only,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | 2025 calibration: team scoring only,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | 2025 calibration: forecast and team scoring,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | 2025 calibration: opponent correction only,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | Fixed prior champion,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | Three expert majority,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | Monday expert election,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | Monday logit FRO,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | Monday logit F,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,recorded T120 | Monday logit RO,89,175,0.50857143,89,0,0,0,175,89,0,0,34,0.4351181,0.58165653
+total,certified_exact,N231 original model only,6,11,0.54545455,7,11,6,7,0,0,3,4,2,0.28009154,0.78728728
+total,certified_exact,N231 original same-contract side only,0,0,,0,0,0,0,0,0,0,0,,,
