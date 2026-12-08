@@ -6,28 +6,28 @@
       "upcoming": 4075,
       "completed": 2014
     },
-    "market_evidence": 1798,
-    "matched_games": 1798,
-    "open_games": 128,
-    "unavailable": 4291,
+    "market_evidence": 1811,
+    "matched_games": 1811,
+    "open_games": 141,
+    "unavailable": 4278,
     "unresolved_unlisted_games": 115,
     "event_types": {
       "winner": {
-        "all": 1811,
-        "open": 128,
-        "linked": 1797,
+        "all": 1824,
+        "open": 141,
+        "linked": 1810,
         "unmatched": 14
       },
       "spread": {
-        "all": 1677,
-        "open": 44,
-        "linked": 1672,
+        "all": 1678,
+        "open": 45,
+        "linked": 1673,
         "unmatched": 5
       },
       "total": {
-        "all": 1677,
-        "open": 44,
-        "linked": 1672,
+        "all": 1678,
+        "open": 45,
+        "linked": 1673,
         "unmatched": 5
       }
     },
@@ -40,30 +40,31 @@
       "completed": 1967,
       "postponed": 3,
       "removed_from_current_schedule": 1,
-      "upcoming": 3818
+      "in_progress": 1,
+      "upcoming": 3817
     },
-    "market_evidence": 1747,
-    "matched_games": 1747,
-    "open_games": 98,
-    "unavailable": 4042,
+    "market_evidence": 1762,
+    "matched_games": 1762,
+    "open_games": 113,
+    "unavailable": 4027,
     "unresolved_unlisted_games": 80,
     "event_types": {
       "winner": {
-        "all": 1757,
-        "open": 98,
-        "linked": 1747,
+        "all": 1772,
+        "open": 113,
+        "linked": 1762,
         "unmatched": 10
       },
       "spread": {
-        "all": 1373,
-        "open": 22,
-        "linked": 1372,
+        "all": 1374,
+        "open": 23,
+        "linked": 1373,
         "unmatched": 1
       },
       "total": {
-        "all": 1661,
-        "open": 22,
-        "linked": 1657,
+        "all": 1662,
+        "open": 23,
+        "linked": 1658,
         "unmatched": 4
       }
     },
