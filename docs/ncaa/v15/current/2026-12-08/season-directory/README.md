@@ -58,6 +58,8 @@ Eight men’s finals had no tip in the current NCAA date feed. Pregame school an
 
 ## Historical quote recovery
 
+The final signed-source reconciliation added 30 earlier subscriber observations to the detailed market-evidence file. Its 5,121 priced subscriber observations now include the latest eligible Stony Brook quote and the primary-campus cutoff recoveries. The other 5,091 observed provider rows retained the same source hash. All 35,634 fixture/market entries and their exact-cutoff evidence classes remain individually recorded. [Thirty additional game/market observations with both gross payouts, quotes, snapshots and hashes](evidence/additional-subscriber-cutoff-prices-1057.csv.gz) · [Complete market evidence](market-evidence.csv.gz) · [Independent model grades and controls](../../../research/2026-12-08-all-final-games/README.md)
+
 The archived and expanded The Odds API menus supplied 684 additional market observations for 252 games across both divisions. The first pass recovered seven prices from nine targeted game/market checks. The second pass checked another 1,007 candidate rows and recovered 667 two-sided prices. Those first 1,016 checks are unique by fixture and market. A third pass obtained four expanded event menus and filled ten previously unavailable prices. It added one previously unexamined spread that remained unavailable. The combined 1,017-row file records each of the 333 remaining gaps. The paid account supplied the original snapshots. The second pass reused 2,990 receipts without another API request.
 
 | Division | Recovered winner prices | Recovered spreads | Recovered totals | Games with an additional price |
@@ -96,6 +98,7 @@ Supply the 10:34 men’s and 10:33 women’s signed owner fixture archives. The 
 python scripts/scan_ncaa_season.py --out fresh-ncaa-pages --start 2026-10-07 --end 2027-04-20
 python scripts/reconcile_official_calendar.py --pages fresh-ncaa-pages --men-fixtures ncaam-fixtures.csv.gz --women-fixtures ncaaw-fixtures.csv.gz --out fresh-calendar
 python scripts/build_directory.py --men-fixtures ncaam-fixtures.csv.gz --women-fixtures ncaaw-fixtures.csv.gz --catalog evidence/catalog-events-1038.csv.gz --official evidence/full-season-official-1040.csv.gz --evidence evidence --men-week ../quotes-1039/ncaam-week.csv --women-week ../quotes-1039/ncaaw-week.csv --milestones evidence/milestone-identities.csv --school-clocks evidence/school-clock-witnesses.csv --recovered-provider evidence/recovered-provider-cutoffs-0916.csv.gz --out reproduced
+python scripts/apply_checked_provider.py --source reproduced/market-evidence.csv --observations evidence/additional-subscriber-cutoff-prices-1057.csv.gz --output reproduced/market-evidence.csv.gz
 ```
 
 [Men’s signed 10:34 source](../../../owner-runs/ncaam/20261208T183408532255Z/publication.json) · [Women’s signed 10:33 source](../../../owner-runs/ncaaw/20261208T183333196743Z/publication.json) · [All published sizes and file hashes](manifest.json)

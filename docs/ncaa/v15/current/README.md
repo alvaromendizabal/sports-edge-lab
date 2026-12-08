@@ -26,6 +26,8 @@ Across 3,981 completed fixtures, the updated six panels contain **5,863 matched 
 
 Both winner panels reached 70%. The observed spread and total leaders in each division remain below 70%. Exact-cutoff certified women’s spreads scored **62/102** versus **55/102**, and certified totals scored **47/71** versus **40/71**. The required prior-season validation has yet to establish a predictive champion. [All six current scorecards, proof tiers, weekly elections and every missing game](../research/2026-12-08-all-final-games/README.md) · [Earlier signed 10:33–10:34 production comparison](2026-12-08/quotes-1039/validation.md) · [Previous 10:00 validation and 81 recovered controls](2026-12-08/control-recoveries.md)
 
+The entry 195 receiver tested 36 calibration scorecards. Its feature audit separately enumerates 1,897 paired-feature comparisons. [Entry 195 original and transferred methods, replay eligibility and evidence by division](../research/2026-12-08-live-cutoff-and-transfer-195/README.md)
+
 ## December 8 as-issued results
 
 Four women’s games and zero men’s games had finished. Six originally priced picks across two of those games could be scored. Women’s original selections went 1/2 in each market. The opposing prices on the identical native contracts gave model versus Kalshi results of **0/1 versus 1/1 for winners, 1/2 versus 2/2 for spreads and 1/2 versus 1/2 for totals**. Stony Brook’s winning forecast had two distinct team-win instruments, so it enters only the separately labeled same-game winner comparison (1/2 model versus 2/2 Kalshi in total). The other two finals have a specific unpriced gap in each market. [All 12 entries, prices, original issues, scores and paired controls](2026-12-08/quotes-1039/dec08-original-market-grades.md)

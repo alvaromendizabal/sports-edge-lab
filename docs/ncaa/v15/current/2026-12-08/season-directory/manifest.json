@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 16108,
-    "sha256": "94b22b2fb8675088907f3608bdf84061064a67326f027dceb841b9304f828306"
+    "bytes": 17040,
+    "sha256": "19baf377edc5c8d0a01e1a7af272596f435a9eab95f0258d599201e359519d0e"
   },
   "all-kalshi-games.csv.gz": {
     "bytes": 109664,
@@ -14,6 +14,10 @@
   "current-fixtures.csv": {
     "bytes": 4842482,
     "sha256": "4b12123ded98f3d86e4e573e4edf88127f1f56bec7e902b2735fe1b63b760ace"
+  },
+  "evidence/additional-subscriber-cutoff-prices-1057.csv.gz": {
+    "bytes": 2128,
+    "sha256": "1378b6ef345df85ffff27542eaeced9f8d3b1fbbde7df6b5c9f2accc741e2f38"
   },
   "evidence/all-recovered-provider-cutoffs.csv.gz": {
     "bytes": 125042,
@@ -204,8 +208,8 @@
     "sha256": "b31447555627aa63868354b7b2181b0a9ec56bb690b9c4bcb545accc0ef470f6"
   },
   "market-evidence.csv.gz": {
-    "bytes": 552897,
-    "sha256": "3032e54197ff70ee209c597a7383f936c748b46cf2e6dab0eb7135e9f137b216"
+    "bytes": 554361,
+    "sha256": "b4587081d75e65b397104855777fdf1da2fc2d6ed1dbd379b5460b355029fd98"
   },
   "milestone-market-evidence.csv": {
     "bytes": 8151,
@@ -290,6 +294,10 @@
   "open-events.csv": {
     "bytes": 115272,
     "sha256": "2c79e3bef8e941de6b271d2cf93eb34f5f84434d7dad66cf5feddc3fae075175"
+  },
+  "scripts/apply_checked_provider.py": {
+    "bytes": 2332,
+    "sha256": "2bccdfbb465ce1f55e27877432aead55a9bf9e9bf9d89eac4592d53aa3518bdd"
   },
   "scripts/build_directory.py": {
     "bytes": 25406,
