@@ -49,3 +49,7 @@ For recorded B101 arms, fixture ID and scheduled tip must agree, the feature cut
 The directional choices of three independent winning models need not imply a unique pair of team points. The team-scoring source, projection issue status and market-selection policy belong in separate fields. Native alternate-menu fallback requires the original fixture, signed line, opposing contract, sufficient other strikes and matching source clock. When those inputs are missing, the verified rule uses its paired-price favorite.
 
 [Reproduction and public file hashes](verification.json) · [Registered receiving extension for 223–225](receiving-223-225-registration.md)
+
+## Latest cross-project comparison
+
+The fixed NBA intake through entry 225 added 44 scorecards and 13,586 matched decisions. The source of the selected spread rule reproduced all 340 original directions. An earlier-settled weekly model election scored 215/340 winners, 173/340 spreads and 180/340 totals. [All 225 dispositions, source point projections and matched decisions](receiving-223-225/README.md)
