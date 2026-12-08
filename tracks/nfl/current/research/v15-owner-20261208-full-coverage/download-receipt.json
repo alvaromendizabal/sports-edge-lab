@@ -1,0 +1,11 @@
+{
+  "bundle": "NFL_2026_All_193_Owner_Release_d0d91610cb9b.zip",
+  "bytes": 113507402,
+  "sha256": "e3b7969daee73a323fe77ad2dd77201e50e2458883f49a7a2e754da84075f2f4",
+  "hashed_members": 148,
+  "dashboard_commit": "42a0f9e60ce8908f0f5b6a61534d402924331fe3",
+  "site_version": 150,
+  "public_routes_checked": 41,
+  "executable_sha256": "d0d91610cb9b17ed23a2e266445bd10fe526cb0b54f10888a1df85e90499443b",
+  "offline_release": "3ce532d537b9609ec3e274bcb4aafc745219d75b079a6d6d8de63d2d88cf0e7f"
+}

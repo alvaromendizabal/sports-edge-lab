@@ -22,7 +22,7 @@ Executable SHA-256 `d0d91610cb9b17ed23a2e266445bd10fe526cb0b54f10888a1df85e90499
 
 The executable includes the full owner queue, 27,105 normalized source frames, authenticated terms, official score evidence, native and two-team price menus, earlier forecast distributions and model code. The release applies the same source checks, full-pair ranking, full-season comparisons and model studies on the owner's normal entry point. Stage logs include completed, total and remaining counts.
 
-The release compares each scored or forecast output to its frozen reference. Native receipts retain the SHA of their regenerated ledger and gzip containers. The source audit verifies all 2,289 game–market identities, every scientific field and the decompressed bytes of each output. The independent offline replay also matches all 118 original reference digests.
+The release compares each scored or forecast output to its frozen reference. Native receipts retain the SHA of their regenerated ledger and gzip containers. The source audit verifies all 2,289 game–market identities, every scientific field and the decompressed bytes of each output. All 579 current-season rows are field-identical to the signed source; the six changed search fields occur on 403 rows from 2025. The independent offline replay also matches all 118 original reference digests.
 
 ## Strict deadline results
 
