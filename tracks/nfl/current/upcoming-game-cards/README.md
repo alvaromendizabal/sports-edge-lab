@@ -26,7 +26,7 @@ Six independent pre-cutoff decisions settled across three Dallas–Seattle contr
 python3 /home/sagemaker-user/nfl_v15_a10a311fed60.py --run-owner
 ```
 
-Cold and warm qualification completed 38/38 substages, 3,588/3,588 scientific jobs and 3,547/3,547 verified files each. The warm run reused 3,585 scientific results with zero failures. [All 38 timings](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/qualified-release/warm-progress.html) · [Guarded owner guide](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-a10a311fed60/README.md)
+Cold and warm qualification completed 38/38 substages, 3,588/3,588 scientific jobs and 3,547/3,547 verified files each. The warm run reused 3,585 scientific results with zero failures. [Cold and warm qualification summary](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/qualified-release/warm-progress.html) · [Guarded owner guide](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-a10a311fed60/README.md)
 
 ## Monday, December 7
 
