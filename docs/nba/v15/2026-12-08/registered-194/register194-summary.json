@@ -1,0 +1,19 @@
+{
+  "base_refits": 0,
+  "canonical_promotions": 0,
+  "completed_fixtures": 340,
+  "family_group_comparisons": 284,
+  "feature_ablation_comparisons": 640,
+  "held_contracts": 1020,
+  "held_decisions": 6120,
+  "independent_original_issues": 0,
+  "locked_evaluation_season": "2026-27",
+  "missing_contracts": 0,
+  "prior_calibration_fits": 9,
+  "proven_predictive_champion": null,
+  "registration": "NBA_V15_FBS192_NCAA193_194_PRIOR_ARCHIVE_R1",
+  "scorecards": 18,
+  "source_register_through": 194,
+  "training_season": "2025-26",
+  "week_market_locks": 24
+}

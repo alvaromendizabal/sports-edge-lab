@@ -1,0 +1,199 @@
+{
+  "previous_production_manifest": "b93d601d0d5831f3cb6f81aef6d375a1c838fbfb40ba80b47815ff09d9694484",
+  "registration_sha256": "8f9f969d4afd88eb018ec4b0e26d18766b67f1c9dee7bb16a7db171912ec0c80",
+  "rows_reconciled_to_sealed_contracts": 6120,
+  "unique_game_markets": 1020,
+  "independently_recounted_scorecards": 18,
+  "last_week": "2026-12-07",
+  "flipped_final_week_games_by_market": {
+    "winner": 4,
+    "spread": 4,
+    "total": 4
+  },
+  "invariant_votes_and_probabilities": 6120,
+  "unchanged_calibration_fits": 9,
+  "unchanged_weekly_locks": 24,
+  "paired_95_method": "Pacific game date block percentile bootstrap; 9,999 draws. Intervals are nominal. Binomial test uses discordant predictions only.",
+  "paired_intervals": [
+    {
+      "market": "winner",
+      "method": "raw_archived_sport_forecast",
+      "paired_block_95_low": -0.0975609756097561,
+      "paired_block_95_high": -0.015288189005743302,
+      "model_only": 22,
+      "kalshi_only": 41,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.022574972673257185
+    },
+    {
+      "market": "winner",
+      "method": "forecast_only_preseason_stack",
+      "paired_block_95_low": -0.013380171039931762,
+      "paired_block_95_high": 0.0061162079510703364,
+      "model_only": 1,
+      "kalshi_only": 2,
+      "blocks": 47,
+      "paired_exact_two_sided": 1.0
+    },
+    {
+      "market": "winner",
+      "method": "residual_only_preseason_stack",
+      "paired_block_95_low": 0.0,
+      "paired_block_95_high": 0.0,
+      "model_only": 0,
+      "kalshi_only": 0,
+      "blocks": 47,
+      "paired_exact_two_sided": 1
+    },
+    {
+      "market": "winner",
+      "method": "full_preseason_stack",
+      "paired_block_95_low": -0.008695652173913044,
+      "paired_block_95_high": 0.026785714285714284,
+      "model_only": 6,
+      "kalshi_only": 3,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.5078125
+    },
+    {
+      "market": "winner",
+      "method": "ncaa_weekly_including_intercept",
+      "paired_block_95_low": -0.025078369905956112,
+      "paired_block_95_high": 0.005988023952095809,
+      "model_only": 2,
+      "kalshi_only": 5,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.453125
+    },
+    {
+      "market": "winner",
+      "method": "ncaa_weekly_grid_only",
+      "paired_block_95_low": -0.024769081186193486,
+      "paired_block_95_high": 0.005988023952095809,
+      "model_only": 2,
+      "kalshi_only": 5,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.453125
+    },
+    {
+      "market": "spread",
+      "method": "raw_archived_sport_forecast",
+      "paired_block_95_low": -0.1221604611224788,
+      "paired_block_95_high": 0.03611278447121818,
+      "model_only": 69,
+      "kalshi_only": 84,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.2576337765467225
+    },
+    {
+      "market": "spread",
+      "method": "forecast_only_preseason_stack",
+      "paired_block_95_low": -0.04956388694793148,
+      "paired_block_95_high": 0.05312655730897008,
+      "model_only": 59,
+      "kalshi_only": 58,
+      "blocks": 47,
+      "paired_exact_two_sided": 1.0
+    },
+    {
+      "market": "spread",
+      "method": "residual_only_preseason_stack",
+      "paired_block_95_low": -0.06757154213036566,
+      "paired_block_95_high": 0.05187694150230168,
+      "model_only": 66,
+      "kalshi_only": 69,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.8634152303019917
+    },
+    {
+      "market": "spread",
+      "method": "full_preseason_stack",
+      "paired_block_95_low": -0.033066590097625526,
+      "paired_block_95_high": 0.0766671991480298,
+      "model_only": 63,
+      "kalshi_only": 56,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.5824937911572253
+    },
+    {
+      "market": "spread",
+      "method": "ncaa_weekly_including_intercept",
+      "paired_block_95_low": -0.06600957393036601,
+      "paired_block_95_high": 0.07855317410553112,
+      "model_only": 52,
+      "kalshi_only": 50,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.9211910492538724
+    },
+    {
+      "market": "spread",
+      "method": "ncaa_weekly_grid_only",
+      "paired_block_95_low": -0.06562733208955224,
+      "paired_block_95_high": 0.07712802590703945,
+      "model_only": 52,
+      "kalshi_only": 50,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.9211910492538724
+    },
+    {
+      "market": "total",
+      "method": "raw_archived_sport_forecast",
+      "paired_block_95_low": -0.13157894736842105,
+      "paired_block_95_high": -0.015288189005743302,
+      "model_only": 64,
+      "kalshi_only": 89,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.051988852826861894
+    },
+    {
+      "market": "total",
+      "method": "forecast_only_preseason_stack",
+      "paired_block_95_low": -0.08881944444444444,
+      "paired_block_95_high": -0.012084592145015106,
+      "model_only": 31,
+      "kalshi_only": 48,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.07116340869529121
+    },
+    {
+      "market": "total",
+      "method": "residual_only_preseason_stack",
+      "paired_block_95_low": -0.13988398931000973,
+      "paired_block_95_high": -0.049078082947459946,
+      "model_only": 31,
+      "kalshi_only": 63,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.001261386598131299
+    },
+    {
+      "market": "total",
+      "method": "full_preseason_stack",
+      "paired_block_95_low": -0.15432098765432098,
+      "paired_block_95_high": -0.04406566464129627,
+      "model_only": 43,
+      "kalshi_only": 77,
+      "blocks": 47,
+      "paired_exact_two_sided": 0.0024468567628141724
+    },
+    {
+      "market": "total",
+      "method": "ncaa_weekly_including_intercept",
+      "paired_block_95_low": -0.0220125786163522,
+      "paired_block_95_high": 0.016449175824175797,
+      "model_only": 7,
+      "kalshi_only": 8,
+      "blocks": 47,
+      "paired_exact_two_sided": 1.0
+    },
+    {
+      "market": "total",
+      "method": "ncaa_weekly_grid_only",
+      "paired_block_95_low": -0.022598870056497175,
+      "paired_block_95_high": 0.016951553272194712,
+      "model_only": 7,
+      "kalshi_only": 8,
+      "blocks": 47,
+      "paired_exact_two_sided": 1.0
+    }
+  ]
+}

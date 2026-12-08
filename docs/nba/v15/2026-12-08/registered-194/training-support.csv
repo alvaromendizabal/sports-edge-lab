@@ -1,0 +1,4 @@
+market,current_chronological_score_rows,current_recorded_score_rows,latest_prior_settlement_utc,member_id,prior_chronological_score_rows,prior_recorded_score_rows,training_rows
+spread,319,110,2026-06-14T03:41:23.814403+00:00,14f87cdef22adb4fd765cc8b38caec39e67e3a71162f66b75dade7a8199374b5,1068,0,1071
+total,319,110,2026-06-14T03:41:23.598651+00:00,5456087f52dea1b98bbc5f89f45c558608a4d50715af4f419ca28ae42ba4f3bb,1063,0,1066
+winner,319,110,2026-04-19T03:22:54.719720+00:00,4dfa1bfac909b8649efc26733fcc28886e9e3b6f4b9874fb293332e3912d923b,1056,0,1060
