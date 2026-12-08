@@ -1,18 +1,9 @@
 {
-  "edition_issue_utc": "2026-12-08T02:18:37.407047+00:00",
-  "viewports": {
-    "390": {
-      "fixture_cards": 16,
-      "saved_panels": 16,
-      "frozen_panels": 16,
-      "horizontal_overflow": false
-    },
-    "1220": {
-      "fixture_cards": 16,
-      "saved_panels": 16,
-      "frozen_panels": 16,
-      "horizontal_overflow": false
-    }
-  },
-  "verified_png_cards": 16
+  "edition_issue_utc": "2026-12-08T02:33:48.612769+00:00",
+  "verified_fixture_cards": 16,
+  "saved_panels": 16,
+  "frozen_panels": 16,
+  "exported_png_cards": 16,
+  "unchanged_layout_css_sha256": "419da93fcf011a5bbad929c2c044f1f18c49333681ff2a35445ae8084058132c",
+  "original_viewport_check": "https://github.com/alvaromendizabal/sports-edge-lab/blob/1863891d5567d57541465edde50885f57981df4a/tracks/nfl/current/upcoming-game-cards/browser-check.json"
 }

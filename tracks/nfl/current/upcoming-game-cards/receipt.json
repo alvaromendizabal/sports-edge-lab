@@ -1,5 +1,5 @@
 {
-  "published_issue_utc": "2026-12-08T02:18:37.407047+00:00",
+  "published_issue_utc": "2026-12-08T02:33:48.612769+00:00",
   "provider": "The Odds API",
   "bookmaker": "Kalshi",
   "requested_markets": [
@@ -22,16 +22,41 @@
     "spread": 306,
     "total": 228
   },
-  "changed_saved_picks": [],
-  "raw_return_sha256": "129b43e4fe56f44eba23321267d6240ea6b55dbb8956f99c5d9a1c7fc939557e",
-  "sealed_rows_sha256": "3945c2185d5d839be7a419c48acb0d83d32eda23dee446fbedecfefdf4ac34a6",
-  "csv_sha256": "d2bba27032315b45274c11466b8ba9c5f2eaecd5cad3f1cd0a516c27ceda2c49",
+  "changed_saved_picks": [
+    {
+      "game_id": "2026_14_IND_PHI",
+      "market": "spread",
+      "prior": "PHI -2.5",
+      "current": "PHI -3.5"
+    },
+    {
+      "game_id": "2026_14_TB_BAL",
+      "market": "spread",
+      "prior": "TB +1.5",
+      "current": "TB +2.5"
+    },
+    {
+      "game_id": "2026_14_NO_CAR",
+      "market": "spread",
+      "prior": "NO +6.5",
+      "current": "CAR -5.5"
+    }
+  ],
+  "raw_return_sha256": "d2e26d96866bc3fb9d694d985905090c4b24d49335506d64588e415e8a81a291",
+  "sealed_rows_sha256": "96aaf265a2951b836cafdef980762b8defd375aca807ecffc30de41e4544c162",
+  "csv_sha256": "93dbb196211b8b65672ad67e3481c72a753030da1aae398a3d580cd206f93963",
   "retained_source_fixtures": [
     "2026_14_NYG_SEA"
   ],
   "frozen_pregame_fixture": "2026_13_DAL_SEA",
   "frozen_pregame_issue_utc": "2026-12-08T01:12:01.986044+00:00",
-  "source_invocation": "20261208T021832Z-2f71bce87a",
+  "source_invocation": "20261208T023341Z-47f0982035",
   "coverage": "All 16 official fixtures and original pregame clocks. The upcoming cards are outside historical accuracy.",
-  "previous_board_commit": "499363b2eab9d50f142e3ed4ab6c04531ac6e1cc"
+  "previous_board_commit": "1863891d5567d57541465edde50885f57981df4a",
+  "official_fixture_status_checked_utc": "2026-12-08T02:33:48.148016+00:00",
+  "official_fixture_status_source": "verified NFL owner schedule in same invocation",
+  "official_completed": 192,
+  "official_in_progress": 1,
+  "official_scheduled": 79,
+  "official_fixtures": 272
 }
