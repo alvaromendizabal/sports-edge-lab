@@ -1,0 +1,63 @@
+horizon,market,source,component,quoted,observed_graded,direct_graded,direct_pending,no_source_grade,earliest_source_utc,latest_source_utc
+T-5d,winner,F,Prior-season fitted score and rest,12,0,0,12,0,2026-12-02T18:00:00Z,2026-12-07T01:15:00Z
+T-5d,winner,R,Earlier eight-game team scoring,12,0,0,12,0,2026-12-02T18:00:00Z,2026-12-07T01:15:00Z
+T-5d,winner,O,Opponent-adjusted eight-game scoring,12,0,0,12,0,2026-12-02T18:00:00Z,2026-12-07T01:15:00Z
+T-5d,winner,N231issued,N231 genuinely issued score law,12,0,0,12,0,2026-12-06T19:52:39.276081Z,2026-12-06T19:52:39.276081Z
+T-5d,winner,N231sealed,N231 archived PMF with independent artifact timestamp,12,0,0,0,0,,
+T-5d,winner,Xraw,N205 original XGBoost raw empirical margin,12,0,0,12,0,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-5d,winner,Xbeta,N205 original XGBoost beta-CDF margin,12,0,0,12,0,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-5d,spread,F,Prior-season fitted score and rest,194,181,181,13,0,2026-01-07T18:00:00Z,2026-12-07T01:15:00Z
+T-5d,spread,R,Earlier eight-game team scoring,194,181,181,13,0,2026-01-07T18:00:00Z,2026-12-07T01:15:00Z
+T-5d,spread,O,Opponent-adjusted eight-game scoring,194,181,181,13,0,2026-01-07T18:00:00Z,2026-12-07T01:15:00Z
+T-5d,spread,N231issued,N231 genuinely issued score law,194,181,0,12,181,2026-12-06T19:52:39.276081Z,2026-12-06T19:52:39.276081Z
+T-5d,spread,N231sealed,N231 archived PMF with independent artifact timestamp,194,181,0,2,181,2026-12-08T20:51:55.897730Z,2026-12-08T20:51:55.897730Z
+T-5d,spread,N202,N202 prior-trained sport model,194,181,14,13,167,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-5d,spread,N202selected,N202 already-selected sport model,194,181,14,13,167,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-5d,spread,Xraw,N205 original XGBoost raw empirical margin,194,181,14,13,167,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-5d,spread,Xbeta,N205 original XGBoost beta-CDF margin,194,181,14,13,167,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-5d,total,F,Prior-season fitted score and rest,194,181,181,13,0,2026-01-07T18:00:00Z,2026-12-07T01:15:00Z
+T-5d,total,R,Earlier eight-game team scoring,194,181,181,13,0,2026-01-07T18:00:00Z,2026-12-07T01:15:00Z
+T-5d,total,O,Opponent-adjusted eight-game scoring,194,181,181,13,0,2026-01-07T18:00:00Z,2026-12-07T01:15:00Z
+T-5d,total,N231issued,N231 genuinely issued score law,194,181,0,12,181,2026-12-06T19:52:39.276081Z,2026-12-06T19:52:39.276081Z
+T-5d,total,N231sealed,N231 archived PMF with independent artifact timestamp,194,181,0,2,181,2026-12-08T20:51:55.897730Z,2026-12-08T20:51:55.897730Z
+T-5d,total,N202,N202 prior-trained sport model,194,181,14,13,167,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-5d,total,N202selected,N202 already-selected sport model,194,181,14,13,167,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-1d,spread,F,Prior-season fitted score and rest,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1d,spread,R,Earlier eight-game team scoring,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1d,spread,O,Opponent-adjusted eight-game scoring,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1d,spread,N231issued,N231 genuinely issued score law,183,183,12,0,171,2026-12-04T22:11:43.214384Z,2026-12-06T19:52:39.276081Z
+T-1d,spread,N231sealed,N231 archived PMF with independent artifact timestamp,183,183,0,0,183,,
+T-1d,spread,N202,N202 prior-trained sport model,183,183,169,0,14,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z
+T-1d,spread,N202selected,N202 already-selected sport model,183,183,25,0,158,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-1d,spread,Xraw,N205 original XGBoost raw empirical margin,183,183,169,0,14,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z
+T-1d,spread,Xbeta,N205 original XGBoost beta-CDF margin,183,183,169,0,14,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z
+T-1d,total,F,Prior-season fitted score and rest,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1d,total,R,Earlier eight-game team scoring,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1d,total,O,Opponent-adjusted eight-game scoring,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1d,total,N231issued,N231 genuinely issued score law,183,183,12,0,171,2026-12-04T22:11:43.214384Z,2026-12-06T19:52:39.276081Z
+T-1d,total,N231sealed,N231 archived PMF with independent artifact timestamp,183,183,0,0,183,,
+T-1d,total,N202,N202 prior-trained sport model,183,183,169,0,14,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z
+T-1d,total,N202selected,N202 already-selected sport model,183,183,25,0,158,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-1h,winner,F,Prior-season fitted score and rest,1,1,1,0,0,2026-12-02T21:25:00Z,2026-12-02T21:25:00Z
+T-1h,winner,R,Earlier eight-game team scoring,1,1,1,0,0,2026-12-02T21:25:00Z,2026-12-02T21:25:00Z
+T-1h,winner,O,Opponent-adjusted eight-game scoring,1,1,1,0,0,2026-12-02T21:25:00Z,2026-12-02T21:25:00Z
+T-1h,winner,N231issued,N231 genuinely issued score law,1,1,1,0,0,2026-12-06T19:52:39.276081Z,2026-12-06T19:52:39.276081Z
+T-1h,winner,N231sealed,N231 archived PMF with independent artifact timestamp,1,1,0,0,1,,
+T-1h,winner,Xraw,N205 original XGBoost raw empirical margin,1,1,1,0,0,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-1h,winner,Xbeta,N205 original XGBoost beta-CDF margin,1,1,1,0,0,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-1h,spread,F,Prior-season fitted score and rest,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1h,spread,R,Earlier eight-game team scoring,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1h,spread,O,Opponent-adjusted eight-game scoring,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1h,spread,N231issued,N231 genuinely issued score law,183,183,12,0,171,2026-12-04T22:11:43.214384Z,2026-12-06T19:52:39.276081Z
+T-1h,spread,N231sealed,N231 archived PMF with independent artifact timestamp,183,183,0,0,183,,
+T-1h,spread,N202,N202 prior-trained sport model,183,183,173,0,10,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z
+T-1h,spread,N202selected,N202 already-selected sport model,183,183,27,0,156,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
+T-1h,spread,Xraw,N205 original XGBoost raw empirical margin,183,183,170,0,13,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z
+T-1h,spread,Xbeta,N205 original XGBoost beta-CDF margin,183,183,170,0,13,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z
+T-1h,total,F,Prior-season fitted score and rest,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1h,total,R,Earlier eight-game team scoring,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1h,total,O,Opponent-adjusted eight-game scoring,183,183,183,0,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z
+T-1h,total,N231issued,N231 genuinely issued score law,183,183,12,0,171,2026-12-04T22:11:43.214384Z,2026-12-06T19:52:39.276081Z
+T-1h,total,N231sealed,N231 archived PMF with independent artifact timestamp,183,183,0,0,183,,
+T-1h,total,N202,N202 prior-trained sport model,183,183,173,0,10,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z
+T-1h,total,N202selected,N202 already-selected sport model,183,183,27,0,156,2026-11-25T02:39:13Z,2026-11-25T02:39:13Z
