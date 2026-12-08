@@ -1,6 +1,6 @@
 # 2026 FBS weekly board
 
-**949 FBS-involved fixtures · 901 completed.** The Odds API’s latest Kalshi menu check was Dec 8, 13:01:08 PT. All dates and kickoffs in these pages are Pacific.
+**949 FBS-involved fixtures · 901 completed.** The Odds API’s latest Kalshi menu check was Dec 8, 13:19:28 PT. All dates and kickoffs in these pages are Pacific.
 
 | Market | Named model | Correct / graded | Accuracy | Fixed incumbent | Kalshi |
 |---|---|---:|---:|---:|---:|
@@ -10,7 +10,7 @@
 
 The all-season outright fallback scored 706/901. Kalshi’s separate all-game directional reference scored 703/901, including 11 trade-only games. The table uses two-sided comparisons on identical contracts.
 
-[Download the interactive HTML](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/fbs/v15/weekly/dashboard.html) · [Every fixture as CSV](fixtures.csv) · [Current pregame picks](../forward/week.md) · [Coverage and model evidence](../current/README.md)
+[Open the live FBS dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Download the interactive HTML](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/fbs/v15/weekly/dashboard.html) · [Every fixture as CSV](fixtures.csv) · [Current pregame picks](../forward/week.md) · [Coverage and model evidence](../current/README.md)
 
 ## Every week
 
@@ -40,3 +40,51 @@ The all-season outright fallback scored 706/901. Kalshi’s separate all-game di
 The NCAA lists its opening weekend and the following slate together in Week 1. NCAA Weeks 16–18 retain their published postseason boundaries. The two CFP semifinals and championship are displayed from the verified ESPN postseason slots. Repeated NCAA listing IDs map back to one canonical fixture.
 
 With exact proof the same three models score 623/816 winners, 359/658 spreads and 316/606 totals. Separately choosing the best observed total policy on that exact panel yields 336/606. Model selection used 2026 outcomes.
+
+## Registered top five
+
+<details><summary>Latest at or before T−15</summary>
+
+| Market | Rank | Model and policy | Correct / graded | Accuracy | Matched Kalshi |
+|---|---:|---|---:|---:|---:|
+| Winner | 1 | Preseason winner stack · <code>forecast-only preseason stack</code> | 695/890 | 78.1% | 692/890 |
+| Winner | 1 | Football tree ensemble · <code>trees2020_point</code> | 695/890 | 78.1% | 692/890 |
+| Winner | 1 | Football ridge model · <code>v153_qual_ridge_margin_2020_controls_graph_common_opponents</code> | 695/890 | 78.1% | 692/890 |
+| Winner | 1 | Confidence-gated football tree ensemble · <code>conf_0525_curve__trees2020_local160</code> | 695/890 | 78.1% | 692/890 |
+| Winner | 1 | Confidence-gated football ridge model · <code>conf_0525_curve__v153_qual_mask_joint148_football_ridge_since_2020_mask_form</code> | 695/890 | 78.1% | 692/890 |
+| Spread | 1 | Confidence-gated joint margin · <code>conf_0525_kalshi__joint_margin_a57b871ec2a9</code> | 488/901 | 54.2% | 460/901 |
+| Spread | 2 | Full Preseason Stack · <code>full preseason stack</code> | 487/901 | 54.1% | 460/901 |
+| Spread | 2 | Confidence-gated joint margin model · <code>conf_0515_frozen_stack__joint_margin_21be93b59987</code> | 487/901 | 54.1% | 460/901 |
+| Spread | 2 | Confidence-gated joint margin model · <code>conf_0525_frozen_stack__joint_margin_a57b871ec2a9</code> | 487/901 | 54.1% | 460/901 |
+| Spread | 5 | Joint margin model · <code>joint_margin_21be93b59987</code> | 484/901 | 53.7% | 460/901 |
+| Total | 1 | Team scoring residual · <code>team_h84_s8_m2</code> | 480/901 | 53.3% | 447/901 |
+| Total | 2 | Team residual adjustment · <code>team residual 28d/24/1</code> | 479/901 | 53.2% | 447/901 |
+| Total | 2 | Historical probability pool · <code>earlier_season/pooled_opponents/ridge_2016</code> | 479/901 | 53.2% | 447/901 |
+| Total | 4 | Team residual adjustment · <code>team residual 28d/8/0.5</code> | 478/901 | 53.1% | 447/901 |
+| Total | 4 | Team residual adjustment · <code>team_h28_s24_m1</code> | 478/901 | 53.1% | 447/901 |
+
+</details>
+
+<details><summary>Verified exact T−15</summary>
+
+| Market | Rank | Model and policy | Correct / graded | Accuracy | Matched Kalshi |
+|---|---:|---|---:|---:|---:|
+| Winner | 1 | Preseason winner stack · <code>forecast-only preseason stack</code> | 623/816 | 76.3% | 620/816 |
+| Winner | 1 | Football tree ensemble · <code>trees2020_point</code> | 623/816 | 76.3% | 620/816 |
+| Winner | 1 | Football ridge model · <code>v153_qual_ridge_margin_2020_controls_graph_common_opponents</code> | 623/816 | 76.3% | 620/816 |
+| Winner | 1 | Confidence-gated football tree ensemble · <code>conf_0525_curve__trees2020_local160</code> | 623/816 | 76.3% | 620/816 |
+| Winner | 1 | Confidence-gated football ridge model · <code>conf_0525_curve__v153_qual_mask_joint148_football_ridge_since_2020_mask_form</code> | 623/816 | 76.3% | 620/816 |
+| Spread | 1 | Confidence-gated joint margin · <code>conf_0525_kalshi__joint_margin_a57b871ec2a9</code> | 359/658 | 54.6% | 331/658 |
+| Spread | 2 | Confidence-gated joint margin model · <code>conf_0525_frozen_stack__joint_margin_a57b871ec2a9</code> | 358/658 | 54.4% | 331/658 |
+| Spread | 3 | Confidence-gated joint margin model · <code>conf_0515_frozen_stack__joint_margin_a57b871ec2a9</code> | 357/658 | 54.3% | 331/658 |
+| Spread | 4 | Confidence-gated joint margin model · <code>conf_0515_curve__joint_margin_a57b871ec2a9</code> | 356/658 | 54.1% | 331/658 |
+| Spread | 5 | Full Preseason Stack · <code>full preseason stack</code> | 355/658 | 54.0% | 331/658 |
+| Total | 1 | Historical probability pool · <code>earlier_season/pooled_opponents/ridge_2016</code> | 336/606 | 55.4% | 300/606 |
+| Total | 2 | Historical probability pool · <code>earlier_week/pooled_opponents/ridge_2020</code> | 331/606 | 54.6% | 300/606 |
+| Total | 3 | Historical probability pool · <code>earlier_week/pooled_opponents/ridge_2016</code> | 330/606 | 54.5% | 300/606 |
+| Total | 4 | Historical probability pool · <code>earlier_season/pooled_opponents/team_score_transfer</code> | 328/606 | 54.1% | 300/606 |
+| Total | 4 | Football ridge model · <code>earlier_week/best_opponent/ridge_2016</code> | 328/606 | 54.1% | 300/606 |
+
+</details>
+
+Each entry represents a distinct full-season set of signed calls. The dashboard gives input features, policy rules, registration aliases and the number tied at fifth. Scores use held 2026 outcomes. [Live FBS dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Whole-season top five](top-five.csv)

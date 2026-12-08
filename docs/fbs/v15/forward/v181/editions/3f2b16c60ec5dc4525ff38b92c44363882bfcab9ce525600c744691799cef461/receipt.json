@@ -1,0 +1,30 @@
+{
+  "bookmakers": "kalshi",
+  "catalog_sha256": "615d8b769343d29ef7bf0e1b6206838b7433230e76bdfb7a64434209e2e83dad",
+  "checked_utc": "2026-12-08T21:19:28.313982+00:00",
+  "credits": 53,
+  "event_menus": 49,
+  "event_menus_reused": 0,
+  "incomplete_retained_references": [],
+  "markets": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "provider": "The Odds API",
+  "raw_receipt_sha256": "a12b13071f550349cde3fc7c580ec449cbe40f6563b707860c98880c0034d46b",
+  "reported_errors": 0,
+  "retained_references_restored": 0,
+  "source_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
+  "ranking_sha256": "cb827599516890462b6f0ac29c63d2bde4a27c27f2b3b670914039f26fb2eb73",
+  "ranked_panel": "observed at or before T-15; same 2026 contracts",
+  "reviewed_issue_time": "2026-12-08T21:40:03.681181+00:00",
+  "fixtures_in_window": 3,
+  "issued_in_window": 5,
+  "missing_live_in_window": 4,
+  "start_date_pt": "2026-12-08",
+  "end_date_pt": "2026-12-15",
+  "remaining_csv_sha256": "f028f873a9f1b25aaf52f67d527b7dbdc8680e0ed428e06f1d9269cbe292a64d"
+}

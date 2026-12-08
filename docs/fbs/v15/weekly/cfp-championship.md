@@ -4,9 +4,14 @@
 
 2027-01-25 through 2027-01-25 Pacific · 1 fixtures · 0 finals · ESPN schedule.
 
+
+## Registered top five
+
+No games in this schedule group have a graded contract yet. [Season rankings and features](top-five.csv) · [Live FBS dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site)
+
 ## All games
 
-| Game and kickoff | Final score or status | Projected scores and winner | Winner pick | Signed spread pick | Total pick |
+| Game and kickoff | Final score or status | Reviewed spread-model points and earlier forecast | Winner pick | Signed spread pick | Total pick |
 |---|---|---|---|---|---|
 | TBD vs. TBD · College Football Playoff National Championship Presented by AT&amp;T · Jan 25, 16:30:00 PT | Open CFP slot | Awaiting named teams | Awaiting teams | Awaiting teams | Awaiting teams |
 
