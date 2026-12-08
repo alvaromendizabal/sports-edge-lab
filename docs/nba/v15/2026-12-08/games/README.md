@@ -1,5 +1,11 @@
 # NBA games and Kalshi contracts · December 8, 2026
 
+## December 8, 11:34 a.m. Pacific
+
+**[Open the full-season results](../season-results.md)** · **[Download all 1,231 games with their picks and grades in one CSV](../all-games-and-results.csv)** · [Latest eight-day board](../upcoming.md)
+
+The new weekly family election and continuous archive studies added 22,440 matched validation decisions. A vote among ten historically nominated families scored 199/340 totals against 195/340 for Kalshi. The new eight-family spread model scored 190/340 against 185/340. The current board has six fresh contract picks from 103 two-sided provider quotes and gives a specific missing input wherever a quote is unavailable. [Weekly results by game and family](../weekly-family-election/README.md)
+
 All **1,231** official 2026–27 fixture IDs appear below. Open a month and click a final score for that game’s three contracts, the model pick, the historically nominated pick, Kalshi’s side and the settlement. All **340 finals have three graded selections**. The other 891 fixtures are scheduled, including one NBA Cup slot with both participants unassigned. Playoff matchups will enter the official ledger as announced. [One row per fixture, with all three markets](all-fixtures.csv) · [December 8–15 pregame board](../upcoming.md)
 
 | Month | Official fixtures | Final results | With archived individual Kalshi listings |
