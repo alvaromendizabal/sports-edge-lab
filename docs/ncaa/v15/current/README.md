@@ -1,19 +1,19 @@
 # NCAA Division I basketball · December 7, 2026
 
-The December 7–14 Pacific board contains 598 fixtures. Initial issue was 6:52:20 p.m. Pacific. Six verified men’s event identities supplied 15 additional decisions at 6:58:06 p.m. Each game lists its picks, original clocks and any missing inputs.
+The December 7–14 Pacific board contains 598 fixtures. The 7:07 p.m. Pacific edition includes new quotes for 43 pregame men’s fixtures. All 913 contemporaneous spread and total pairs were checked across bulk and event-level answers. At 7:14:28 p.m. Pacific the two affected totals were reissued. [Original and amended picks](pregame-issue-amendments.json) · [110 checked decisions and their sources](pregame-selected-offer-audit.csv). The women’s feed returned an empty current book at 7:05:56 p.m. Each game lists its picks, original clocks and any missing inputs.
 
 | Division | Announced / final | Eight-day board | Season ledger | Matched validation |
 |---|---:|---|---|---|
 | Men | 6,087 / 2,011 | [319 games with picks and clocks](ncaam/picks-with-times.md) | [All fixtures](ncaam/fixtures.csv.gz) | [Exact T−15](ncaam/exact-regrade/README.md) · [Provider observations](ncaam/provider-scorecard.md) |
-| Women | 5,786 / 1,960 | [279 games with picks and clocks](ncaaw/picks-with-times.md) | [All fixtures](ncaaw/fixtures.csv.gz) | [Exact T−15](ncaaw/exact-regrade/README.md) · [Provider observations](ncaaw/provider-scorecard.md) |
+| Women | 5,786 / 1,961 | [279 games with picks and clocks](ncaaw/picks-with-times.md) | [All fixtures](ncaaw/fixtures.csv.gz) | [Exact T−15](ncaaw/exact-regrade/README.md) · [Provider observations](ncaaw/provider-scorecard.md) |
 
-The men’s board issued 38 newly priced winners, 29 spreads and 43 totals. The women’s two current requests returned no games. Its board carries 69 priced winners, three spreads and four totals from their original pregame issues. Unpriced winner forecasts are individually identified. [Pregame quote and issue audit](pregame-verification.json).
+The men’s board issued 38 newly priced winners, 29 spreads and 43 totals. The women’s two current requests returned no games. The published women’s board carries 69 priced winners, three spreads and four totals from their original pregame issues. Unpriced winner forecasts are individually identified. [Pregame quote and issue audit](pregame-verification.json).
 
 [Highest observed policies and matched Kalshi results](best-observed.md) · [Guarded executable and stage guide](launch.md) · [Last user-launched return](recovery.md) · [Delivery verification](verification.json)
 
 ## Original forecasts on exact-cutoff evidence
 
-Each market has its own completed-game denominator. Both opposing asks on a native spread or total must be established at T−15. Certification additionally proves the highest smaller gross payout across the entire eligible menu, with the larger payout and then ticker breaking ties. Best-observed includes the certified subset. Selection has no payout floor or cap. The matched column shows model correct versus Kalshi correct on identical games and contracts.
+The tables use the 6:47 p.m. production cut of 2,011 men’s and 1,960 women’s finals. Grand Canyon’s 74–58 win later raised the women’s census to 1,961. It had no authenticated paired quote at T−15. The additional game changes no accuracy numerator or matched denominator. [Original picks, grades and gap](later-finals/2026-12-07-grand-canyon/README.md) · [All missing women’s provider inputs at the latest census](ncaaw/provider-gaps-latest.csv.gz). Both opposing asks on a native spread or total must be established at T−15. Certification additionally proves the highest smaller gross payout across the entire eligible menu, with the larger payout and then ticker breaking ties. Best-observed includes the certified subset. Selection has no payout floor or cap. The matched column shows model correct versus Kalshi correct on identical games and contracts.
 
 | Division | Market | Graded target / finals | Original saved forecast correct / graded | Saved vs. Kalshi / matched |
 |---|---|---:|---:|---:|

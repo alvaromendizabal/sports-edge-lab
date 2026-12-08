@@ -38,8 +38,12 @@
       "winner": 1248
     },
     "provider_gaps": 2275,
-    "season_file_sha256": "d13c1b66074153b4a3bbe88fa938f6ee28f668215928fe5a5fb69ace83dbda7f",
-    "rolling_file_sha256": "580180ef2a754bc10533ab2b72bb7a8f9f81361457a811e2083af0b7ede2b048"
+    "season_file_sha256": "6d6882fd3b69b4949b9993006b5c02fbd125327cda616214a26e73991cea0e23",
+    "rolling_file_sha256": "8fe26da95ee727a592687599339e1f8a5fbee396040b1931a0f71afc6a9b55c5",
+    "observed_latest_board_utc": "2026-12-08T03:07:11.773405Z",
+    "latest_census_finals": 2011,
+    "latest_provider_gaps": 2275,
+    "last_market_correction_utc": "2026-12-08T03:14:28.825730Z"
   },
   {
     "league": "ncaaw",
@@ -78,7 +82,11 @@
       "winner": 179
     },
     "provider_gaps": 5255,
-    "season_file_sha256": "96dbb2fc764ca1a2a2aa8c0f8568c549933f6c7559d069c69cb2c5865df24e15",
-    "rolling_file_sha256": "85db772185eaeaae13e9371bdfc96e4c11c881afd9cf016e40c4903353a87a39"
+    "season_file_sha256": "f3161153b5edf8f8a5b3c7bf983e4e901f087c86441e8e7bdaa6571d7e3c426e",
+    "rolling_file_sha256": "4ee8a6b298d7fdc47540580b7ce1cb099f22a15c11577189ee639ea471eb7a2d",
+    "observed_latest_board_utc": "2026-12-08T03:05:56.795861Z",
+    "latest_census_finals": 1961,
+    "latest_provider_gaps": 5258,
+    "last_market_correction_utc": null
   }
 ]

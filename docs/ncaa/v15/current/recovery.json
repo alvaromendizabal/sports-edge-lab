@@ -26,5 +26,13 @@
   "previous_publication": "aa38c531bcc02bc4974290d025667195166672d2",
   "original_owner_executable": "92929f407fe5c2ee96c914c986d6ea063d9e4a96e067c9d2865dad861b8eaf4d",
   "user_launched_original_main": true,
-  "assistant_launched_main": false
+  "assistant_launched_main": false,
+  "qualifying_snapshot": {
+    "men_full_return_sha256": "4220248fba1ce2e86b8028b6bdad8902a160e3ae850af2905dbb4475176ee413",
+    "women_full_return_sha256": "f60bf51469f48f409dc1073c83c175a62d51db067fbfad355c73947593d1a5ba",
+    "official_finals": {
+      "ncaam": 2011,
+      "ncaaw": 1961
+    }
+  }
 }
