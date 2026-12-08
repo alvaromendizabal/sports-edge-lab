@@ -1,3 +1,9 @@
+## V168 validation on The Odds API’s Kalshi prices
+
+The December 7 research edition includes 901 completed games, 41 named upcoming games and seven postseason slots awaiting opponents. Combining the subscription observations with saved native prices yielded 874 matched winners, 899 spreads and 900 totals. The proven market-wide exact-T−15 populations remain 658 spreads and 606 totals. V168 qualified on the FBS Space. V167 is the most recent completed main run.
+
+[Compare fixed, best-observed and proven-target scorecards](research/v168-provider-validation/README.md) · [Every missing matched game](research/v168-provider-validation/missing-matched-games.csv) · [Historical methods and cross-sport tests](research/v168-provider-validation/historical-methods.md) · [December 7–14 picks and issue times](forward/pregame-20261208T010302Z-kalshi/README.md) · [Executable verification and 21-substage progress](research/v168-provider-validation/qualification.json)
+
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
