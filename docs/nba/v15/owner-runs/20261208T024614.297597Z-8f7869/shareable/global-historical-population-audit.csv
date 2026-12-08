@@ -1,0 +1,90 @@
+season,target_id,source_group,eligibility,scorecards
+2024-25,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,b101,ineligible source lineage or negative control,16
+2024-25,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,b101,no complete native matched population,3808
+2024-25,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,registered_transfers,no complete native matched population,44
+2024-25,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,b101,ineligible source lineage or negative control,16
+2024-25,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,b101,no complete native matched population,3808
+2024-25,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,registered_transfers,no complete native matched population,44
+2024-25,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,b101,ineligible source lineage or negative control,16
+2024-25,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,b101,no complete native matched population,3792
+2024-25,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,registered_transfers,no complete native matched population,47
+2024-25,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,b101,ineligible source lineage or negative control,16
+2024-25,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,b101,no complete native matched population,3792
+2024-25,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,registered_transfers,no complete native matched population,47
+2024-25,winner,b101,eligible,3888
+2024-25,winner,b101,ineligible source lineage or negative control,32
+2024-25,winner,b101,no direct forecast support,3888
+2024-25,winner,registered_transfers,eligible,27
+2024-25,winner,registered_transfers,no direct forecast support,2
+2024-25,winner,saved_nba,eligible,41
+2024-25,winner,saved_nba,market control or conditional original,1
+2024-25,winner,saved_nba,no complete native matched population,6
+2025-26,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,b101,eligible,1904
+2025-26,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,b101,ineligible source lineage or negative control,16
+2025-26,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,b101,no direct forecast support,1904
+2025-26,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,registered_transfers,eligible,41
+2025-26,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,registered_transfers,no complete native matched population,3
+2025-26,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,saved_nba,eligible,41
+2025-26,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,saved_nba,market control or conditional original,1
+2025-26,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,saved_nba,no complete native matched population,6
+2025-26,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,b101,eligible,1904
+2025-26,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,b101,ineligible source lineage or negative control,16
+2025-26,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,b101,no direct forecast support,1904
+2025-26,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,registered_transfers,eligible,41
+2025-26,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,registered_transfers,no complete native matched population,3
+2025-26,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,saved_nba,eligible,41
+2025-26,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,saved_nba,market control or conditional original,1
+2025-26,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,saved_nba,no complete native matched population,6
+2025-26,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,b101,eligible,1896
+2025-26,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,b101,ineligible source lineage or negative control,16
+2025-26,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,b101,no direct forecast support,1896
+2025-26,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,registered_transfers,eligible,47
+2025-26,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,saved_nba,eligible,43
+2025-26,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,saved_nba,market control or conditional original,1
+2025-26,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,saved_nba,no complete native matched population,6
+2025-26,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,b101,eligible,1896
+2025-26,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,b101,ineligible source lineage or negative control,16
+2025-26,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,b101,no direct forecast support,1896
+2025-26,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,registered_transfers,eligible,44
+2025-26,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,registered_transfers,no complete native matched population,3
+2025-26,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,saved_nba,eligible,43
+2025-26,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,saved_nba,market control or conditional original,1
+2025-26,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,saved_nba,no complete native matched population,6
+2025-26,winner,b101,eligible,3888
+2025-26,winner,b101,ineligible source lineage or negative control,32
+2025-26,winner,b101,no direct forecast support,3888
+2025-26,winner,registered_transfers,eligible,29
+2025-26,winner,saved_nba,eligible,41
+2025-26,winner,saved_nba,market control or conditional original,1
+2025-26,winner,saved_nba,no complete native matched population,6
+2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,b101,eligible,3808
+2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,b101,ineligible source lineage or negative control,16
+2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,registered_transfers,eligible,42
+2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,registered_transfers,no complete native matched population,3
+2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,saved_nba,eligible,53
+2026-27,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,saved_nba,market control or conditional original,3
+2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,b101,eligible,3808
+2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,b101,ineligible source lineage or negative control,16
+2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,registered_transfers,eligible,42
+2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,registered_transfers,no complete native matched population,3
+2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,saved_nba,eligible,53
+2026-27,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,saved_nba,market control or conditional original,3
+2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,b101,eligible,1896
+2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,b101,ineligible source lineage or negative control,16
+2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,b101,no direct forecast support,1896
+2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,registered_transfers,eligible,45
+2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,registered_transfers,no complete native matched population,3
+2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,saved_nba,eligible,56
+2026-27,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,saved_nba,market control or conditional original,1
+2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,b101,eligible,3792
+2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,b101,ineligible source lineage or negative control,16
+2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,registered_transfers,eligible,45
+2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,registered_transfers,no complete native matched population,3
+2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,saved_nba,eligible,47
+2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,saved_nba,market control or conditional original,1
+2026-27,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,saved_nba,no complete native matched population,9
+2026-27,winner,b101,eligible,7776
+2026-27,winner,b101,ineligible source lineage or negative control,32
+2026-27,winner,registered_transfers,eligible,29
+2026-27,winner,saved_nba,eligible,49
+2026-27,winner,saved_nba,market control or conditional original,1

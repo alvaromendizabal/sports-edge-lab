@@ -1,0 +1,6 @@
+target_id,market,official_finals,selected,graded,base_correct,control_correct,best_correct,best_policy,model_decisions,market_fallbacks,model_only_correct,control_only_correct,wilson95,additional_correct_for_70pct,evaluation
+V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,Spread · proven best,337,259,258,145,147,153,nba_fbs_team8_half_ask,258,0,60,54,"[0.5321384061135502,0.6511786293787926]",28,same-season selection-exposed
+V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,Spread · best observed,337,337,336,180,182,195,nfl_team_tail_8_s5_half_market,336,0,82,69,"[0.5269725888179164,0.6319250341719005]",41,same-season selection-exposed
+V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,Total · proven best,337,126,126,70,72,74,b101_0a608ed8ac566daf0f74e105e1f6f57f0722ae1cb37d6b6bf4b169c9a7e3f2eb_chronological_archive,126,0,30,28,"[0.49999785253375945,0.6694395536677615]",15,same-season selection-exposed
+V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,Total · best observed,337,337,336,180,192,200,b101_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478_recorded_pregame,110,226,28,20,"[0.5419643223341944,0.6463587863944772]",36,same-season selection-exposed
+winner,Winner,337,337,336,220,223,230,b101_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90_recorded_pregame,110,226,17,10,"[0.6329871171061339,0.7318889060556677]",6,same-season selection-exposed

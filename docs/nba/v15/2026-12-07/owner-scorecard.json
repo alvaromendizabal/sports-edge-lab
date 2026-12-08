@@ -1,10 +1,10 @@
 {
   "day": "2026-12-07",
-  "official_finals": 336,
-  "report_as_of_utc": "2026-12-08T01:46:49.184329Z",
-  "return_sha256": "8910c35e3d9e6b56c00d06e9d104ebc4093a7d644f0dfce3615c3df07b738c04",
-  "run_id": "20261208T014437.421266Z-22b4d9",
-  "scorecard_sha256": "9759eb7f411c2ae599526caa498f5fc42650945b1dcac8d377d32a0354e9aa3c",
+  "official_finals": 337,
+  "report_as_of_utc": "2026-12-08T02:47:48.804383Z",
+  "return_sha256": "3b077227c4c372bc48f8c025add7d7a10e6019fea53e2d56460b97c2eb2930ab",
+  "run_id": "20261208T024614.297597Z-8f7869",
+  "scorecard_sha256": "040f211dddeddd999665bb9cc3d0c252f8e1bc463f9c50a250ecb53340e9ca67",
   "scores": [
     {
       "additional_correct_for_70pct": "36",
@@ -38,7 +38,7 @@
           0.6511786293787926
         ]
       },
-      "completed_scanned": 336,
+      "completed_scanned": 337,
       "control_correct": 147,
       "control_graded": 258,
       "correct": 145,
@@ -46,17 +46,18 @@
       "fallback": 245,
       "grade_states": {
         "graded": 258,
-        "no_selected_line": 78
+        "no_selected_line": 78,
+        "pending": 1
       },
       "graded": 258,
       "matched": 258,
       "matched_control_correct": 147,
       "proof_scope": "market_wide",
-      "selected_population": 258,
+      "selected_population": 259,
       "target": "Spread · proven best",
       "target_id": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
       "target_states": {
-        "selected": 258,
+        "selected": 259,
         "unresolved competitors": 78
       },
       "wrong": 113
@@ -93,24 +94,25 @@
           0.6319250341719005
         ]
       },
-      "completed_scanned": 336,
+      "completed_scanned": 337,
       "control_correct": 182,
       "control_graded": 336,
       "correct": 180,
       "direct": 16,
       "fallback": 320,
       "grade_states": {
-        "graded": 336
+        "graded": 336,
+        "pending": 1
       },
       "graded": 336,
       "matched": 336,
       "matched_control_correct": 182,
       "proof_scope": "observed_pairs",
-      "selected_population": 336,
+      "selected_population": 337,
       "target": "Spread · best observed",
       "target_id": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
       "target_states": {
-        "selected": 336
+        "selected": 337
       },
       "wrong": 156
     },
@@ -146,7 +148,7 @@
           0.6694395536677615
         ]
       },
-      "completed_scanned": 336,
+      "completed_scanned": 337,
       "control_correct": 72,
       "control_graded": 126,
       "correct": 70,
@@ -154,7 +156,7 @@
       "fallback": 0,
       "grade_states": {
         "graded": 126,
-        "no_selected_line": 210
+        "no_selected_line": 211
       },
       "graded": 126,
       "matched": 126,
@@ -165,7 +167,7 @@
       "target_id": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
       "target_states": {
         "selected": 126,
-        "unresolved competitors": 210
+        "unresolved competitors": 211
       },
       "wrong": 56
     },
@@ -201,24 +203,25 @@
           0.6463587863944772
         ]
       },
-      "completed_scanned": 336,
+      "completed_scanned": 337,
       "control_correct": 192,
       "control_graded": 336,
       "correct": 180,
       "direct": 336,
       "fallback": 0,
       "grade_states": {
-        "graded": 336
+        "graded": 336,
+        "pending": 1
       },
       "graded": 336,
       "matched": 336,
       "matched_control_correct": 192,
       "proof_scope": "observed_pairs",
-      "selected_population": 336,
+      "selected_population": 337,
       "target": "Total · best observed",
       "target_id": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
       "target_states": {
-        "selected": 336
+        "selected": 337
       },
       "wrong": 156
     },
@@ -254,24 +257,25 @@
           0.7318889060556677
         ]
       },
-      "completed_scanned": 336,
+      "completed_scanned": 337,
       "control_correct": 223,
       "control_graded": 336,
       "correct": 220,
       "direct": 336,
       "fallback": 0,
       "grade_states": {
-        "graded": 336
+        "graded": 336,
+        "pending": 1
       },
       "graded": 336,
       "matched": 336,
       "matched_control_correct": 223,
       "proof_scope": "fixed_contract",
-      "selected_population": 336,
+      "selected_population": 337,
       "target": "Winner",
       "target_id": "winner",
       "target_states": {
-        "selected": 336
+        "selected": 337
       },
       "wrong": 116
     }
