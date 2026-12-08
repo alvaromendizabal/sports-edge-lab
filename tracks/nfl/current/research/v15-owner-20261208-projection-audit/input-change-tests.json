@@ -1,0 +1,25 @@
+{
+  "changed-projection_audit": {
+    "sealed_cohort_verified": false,
+    "changed_count": 1,
+    "new_eligible_count": 0
+  },
+  "changed-n231_heldout": {
+    "sealed_cohort_verified": false,
+    "changed_count": 1,
+    "new_eligible_count": 0
+  },
+  "added-projection_audit": {
+    "sealed_cohort_verified": true,
+    "changed_count": 0,
+    "new_eligible_count": 1
+  },
+  "added-n231_heldout": {
+    "sealed_cohort_verified": true,
+    "changed_count": 0,
+    "new_eligible_count": 1
+  },
+  "tampered_launcher_target_rejected": true,
+  "original_ledger_sha256": "a715349d85a4370c2175cd327759c04ff7085e2e38777673d237f67a783be074",
+  "owner_sha256": "7171cda3955cd41b3de9c906add20b2142b660293c5729507ebfa7631444c9f5"
+}
