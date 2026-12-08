@@ -1,6 +1,6 @@
 # NFL primary picks · December 8–15, 2026
 
-[Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Model rankings](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/rankings.html) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weeks.html) · [All 193 completed games](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/historical-picks.html)
+[Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Pregame cutoffs, paired controls and all missing fixtures](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/cutoffs.html) · [Model rankings](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/rankings.html) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weeks.html) · [All 193 completed games](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/historical-picks.html)
 
 The primary winner, spread and total selections come from the highest-ranked reviewed setting for each market. Their validation uses signed paired contracts. Score estimates have their separately named underlying distributions.
 

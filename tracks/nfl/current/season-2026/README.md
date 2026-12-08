@@ -1,5 +1,11 @@
 # NFL 2026 · all games and Kalshi listings
 
+[Latest eight-day picks](../upcoming-game-cards/README.md) · [Pregame cutoffs, matched prices and weekly locks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/cutoffs.html) · [All 18 weekly results](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weeks.html) · [Every scheduled cutoff](../upcoming-game-cards/cutoff-calendar.csv)
+
+The December 8 paid refresh at 2:13 p.m. Pacific checked all 79 known future NFL event IDs. The board preserved 17 earlier promoted issues and updated 28 using fresh paired spread and total quotes. Original row-level quote and issue clocks are available for all 45 selections.
+
+### Earlier season reports
+
 [2026 NFL dashboard with every week, current picks and matched model results](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [All 579 named historical market decisions](paired-game-decisions.csv)
 
 ## December 8 refresh at 11:33 a.m. Pacific
