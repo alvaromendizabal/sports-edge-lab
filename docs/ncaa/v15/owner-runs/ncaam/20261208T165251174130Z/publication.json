@@ -1,0 +1,97 @@
+{
+  "as_of": "2026-12-08T16:52:41.648745+00:00",
+  "files": {
+    "README.md": {
+      "bytes": 7457,
+      "sha256": "8c9b0024c643f3c1b6abdb9d64c78e31554aef024da052aa2b8e0abcea099c71"
+    },
+    "archive_panel.json": {
+      "bytes": 4173,
+      "sha256": "9bb4c8fee7a5a010c1ddbf02fbaa25dbb2c841739c2bd5146692334e0f9afe3d"
+    },
+    "board-2026-12-08.md": {
+      "bytes": 20169,
+      "sha256": "4ae497ed4e1f84e33c52f1eeb8b67471517b67f83a8f7b171dc1e3441ef6daad"
+    },
+    "board-2026-12-09.md": {
+      "bytes": 14806,
+      "sha256": "bb86883e61c257aec3b3c2b9869923eec74b18a4ea9bb8344d08bacf3ceda34c"
+    },
+    "board-2026-12-10.md": {
+      "bytes": 5766,
+      "sha256": "f8b0321cc649d179f637c1462339f4cdadac8b5a633e1c926f1993dc151cb441"
+    },
+    "board-2026-12-11.md": {
+      "bytes": 5101,
+      "sha256": "3ac3a92ae8df3597dc71ed15b03c692fa914bda3dff46e5a187d289e9181007f"
+    },
+    "board-2026-12-12.md": {
+      "bytes": 27923,
+      "sha256": "00375d02553c689f67f7400df43ea019a60ae9bc5b8ca5d9d3dc27d8781ab605"
+    },
+    "board-2026-12-13.md": {
+      "bytes": 10745,
+      "sha256": "9b5a323d7d1eca7b3e497af6bde34c1a0ae3011a3136ddc96196016a2bcf4644"
+    },
+    "board-2026-12-14.md": {
+      "bytes": 4218,
+      "sha256": "b0f2d78021d913742d3318926bf0942d47b9005bcfd473139336bf649e34dfc7"
+    },
+    "board-2026-12-15.md": {
+      "bytes": 12341,
+      "sha256": "a067cc01ef6957b573cf2aec43c9cf48cf9a9aa839ebe3170b939c5aeb368d32"
+    },
+    "coverage.json": {
+      "bytes": 81850,
+      "sha256": "38e26208b1eb2cc9e72e655f3dc955fba22d96aada602c15fcdc7c9c10eaddd4"
+    },
+    "fixtures.csv.gz": {
+      "bytes": 999011,
+      "sha256": "c64c0b431727d0a31324692ce1719b0162d0d6defbe618c96aacc32166c067ae"
+    },
+    "following-week.csv": {
+      "bytes": 635701,
+      "sha256": "094c51507d733e0cb4cf84026ec7bb1d9d930fe2b14512138a77baa3ce866678"
+    },
+    "matched.csv": {
+      "bytes": 13763,
+      "sha256": "78d5ed3889fab5d62e224a4ad18c11599619215626b841d536890bb63ccf44df"
+    },
+    "model_history.json": {
+      "bytes": 24619,
+      "sha256": "abacdda96e60f6797beaf610e9e583d3371df860fb6c99e7c648625388186e2b"
+    },
+    "picks-with-times.md": {
+      "bytes": 101551,
+      "sha256": "bd0fdfaf0569f39e503beecd7613f0a7a163465e83fd59813cd1e2c5b17644b4"
+    },
+    "provider_validation.json": {
+      "bytes": 2592,
+      "sha256": "b88ac3bef6464c276ef110aaab4a3b1e50c7289f28c03c65cb9ffcee93a5cec1"
+    },
+    "run-summary.json": {
+      "bytes": 600,
+      "sha256": "0f9ed29e3fd3d9df29f2993508c2d042364040a748d7ca9022e43cd2e1406c0f"
+    },
+    "target_examples.json": {
+      "bytes": 572,
+      "sha256": "50f7a84db3ae872e715c22503b10dd1927895dace10fe3b9a2353cec0f2f376b"
+    },
+    "validation.csv": {
+      "bytes": 7589,
+      "sha256": "f0211478fabbc118e8d675fc9ca6eb7e0e1ea4497c6b7ea475187517722ccd58"
+    },
+    "validation_rows.csv.gz": {
+      "bytes": 355012,
+      "sha256": "6b28b2c69a8d0fb62f0cf2f06ac65ce5981d2fcd984b107f6f732168ccfd1369"
+    },
+    "week.csv": {
+      "bytes": 819605,
+      "sha256": "69cca2bd360058404d7d61849477bfe680d5d4fee6ff74703cba67fca5cc8d58"
+    }
+  },
+  "league": "ncaam",
+  "owner_return_sha256": "5c2f151f4f3742ebb0e26c72465dae9d2a492fb4d8887e19b5cc755947cb252d",
+  "release_sha256": "ebf3831f5b624a99674fd54f9e1b9e6a6b4086492fa4b2a457f7f4f2f8d9d97d",
+  "run_id": "20261208T165251174130Z"
+}
