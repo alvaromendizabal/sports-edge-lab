@@ -1,5 +1,7 @@
 # NFL historical validation · nearest pregame market snapshot
 
+[Open the current interactive game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Read the GitHub game cards](../../upcoming-game-cards/README.md)
+
 The primary scorecard covers **all 192 completed games, all 576 game-markets and 575 binary grades**. For each fixture and market, the closest verified snapshot happened to fall exactly 15 minutes before kickoff. The Giants–Commanders tie accounts for the ungraded outright result. Every final has an observed spread and total.
 
 [All 576 market observations, reference clocks, selected timestamps, tickers and settlements](nearest-pregame-census.csv) · [All 272 regular-season fixtures](../v15-validation/season-fixtures.csv) · [Current pregame game cards](../../upcoming-game-cards/README.md)
@@ -38,4 +40,18 @@ The search examined 1,040 saved settings, including 880 original settings and 16
 
 The FBS-inspired opponent comparison produced 128/191 winners, 94/192 observed spreads for its best-opponent routing and 97/192 for pooled opponents. Both methods scored 101/192 observed totals. Its matched controls scored 129, 99 and 101 respectively. The 70% goal remains open in all three markets. [Matched controls, held-week and fixed original settings, and opponent routing](matched-archive-review.csv)
 
-In the smaller 2025 historical audit, 123 of 855 game-markets across 68 of 285 fixtures have verified native records. Its observed winner, spread and total results were respectively 35/58 against 36, 18/40 against 20, and 12/25 against 16. The corresponding certified spread and total results were 17/35 against 18 and 12/24 against 15. [Full 2025 audit and remaining source gaps](../v15-20261207-1322/post-production-2025-coverage.csv)
+## New source comparison and 2025 return
+
+The later owner return recovered **192 of 855 game-markets across 128 of 285 completed 2025 fixtures**. The 2024-only held-out model scored 74/119 winners against 83/119 for the matched control, 20/42 observed spreads against 20/42 and 16/31 observed totals against 18/31. Among market-wide certified lines, it scored 18/36 spreads against 18/36 and 16/30 totals against 17/30. The remaining 663 rows lack a verified pair in the acquired evidence. The earlier 123-grade edition retains its original scorecard and clocks. [All 1,431 game-market observations for both seasons](all-seasons-nearest-census.csv) · [Matched model and control by season and coverage](nearest-comparison-scores.csv) · [Earlier 2025 edition](../v15-20261207-1322/README.md#post-production-recovery-of-six-2025-playoff-grades)
+
+The independent Odds API source yielded two-sided spread and total grades for **182 of 192 completed 2026 fixtures**, 364 binary grades in total. Its winner entries offered separate team YES tickers without a same-contract NO price. Ten games had no verified paired provider menu on the acquired pregame snapshots. The saved issue was usable directly on 11 games per market and the registered shorter-payout fallback supplied 171.
+
+| Independent provider comparison | Model | Same-contract control | Model only / control only correct | Additional correct for 70% |
+|---|---:|---:|---:|---:|
+| Winner | 0 graded | 0 graded | — | — |
+| Spread | 95/182 (52.2%) | 95/182 | 2 / 2 | 33 |
+| Total | 97/182 (53.3%) | 98/182 | 3 / 4 | 31 |
+
+Across these 364 paired provider market decisions, 358 chosen observations followed the reference by up to 36 seconds, and six preceded it. The oldest available snapshot preceded the reference by 605,062 seconds (seven days and 262 seconds). Every accepted snapshot preceded the official kickoff. The provider snapshot, bookmaker update and original kickoff are listed separately for each selected observation. The native observation at zero distance remains the primary source for all 192 2026 fixtures. [Provider census and actual clocks](provider-only-census.csv) · [Provider uncertainty and matched counts](provider-only-scores.csv) · [Registered primary rule](registered-nearest-scores.csv) · [All 39 market-week freezes](registered-nearest-weekly-freezes.csv)
+
+[December 7–14 interactive game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [GitHub game-card deck](../../upcoming-game-cards/README.md)

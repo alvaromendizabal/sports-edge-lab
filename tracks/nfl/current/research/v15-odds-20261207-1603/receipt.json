@@ -1,0 +1,24 @@
+{
+  "published_issue_utc": "2026-12-08T00:03:12.317224+00:00",
+  "provider": "The Odds API",
+  "bookmaker": "Kalshi",
+  "market_keys": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "fixtures": 16,
+  "fixture_markets": 48,
+  "provider_paired_picks": 28,
+  "provider_winner_distinct_yes_quotes": 15,
+  "last_paired_issues_retained": 18,
+  "pending_lines": 2,
+  "provider_spread_pairs": 355,
+  "provider_total_pairs": 266,
+  "scope": "latest pregame; excluded from historical accuracy",
+  "raw_return_sha256": "19e9c8caf48dddb392451b21071799a694d725984be7e35f95e55b111f08d689",
+  "h2h_lay_probe_sha256": "ea182618643c5afd36a3060376c7cb9038986e24d3e88d00a38768e1d4f033ab",
+  "prior_board_commit": "3370dc044c77ccf66f6e2beeeaaf11c50860c75f"
+}

@@ -1,0 +1,32 @@
+{
+  "published_issue_utc": "2026-12-08T00:27:40.912083+00:00",
+  "provider": "The Odds API",
+  "bookmaker": "Kalshi",
+  "market_keys": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "fixtures": 16,
+  "fixture_markets": 48,
+  "provider_paired_picks": 28,
+  "provider_winner_distinct_yes_quotes": 15,
+  "last_paired_issues_retained": 18,
+  "pending_lines": 2,
+  "provider_spread_pairs": 355,
+  "provider_total_pairs": 266,
+  "scope": "latest pregame; excluded from historical accuracy",
+  "raw_return_sha256": "48a52bd0fdcd2cd3667b1881a3d522e40df8af93421e11456ea5746cbe527fd0",
+  "h2h_lay_probe_sha256": "ea182618643c5afd36a3060376c7cb9038986e24d3e88d00a38768e1d4f033ab",
+  "prior_board_commit": "3370dc044c77ccf66f6e2beeeaaf11c50860c75f",
+  "provider_last_update_from": "2026-12-08T00:24:19Z",
+  "provider_last_update_to": "2026-12-08T00:24:20Z",
+  "requests_from_utc": "2026-12-08T00:24:31.028672+00:00",
+  "requests_to_utc": "2026-12-08T00:24:31.798595+00:00",
+  "replayed_rows_sha256": "42721d0d84ef4a7cbd437c328c482d76a4ba65f4070ddd1e931ce01a824ee76b",
+  "previous_issue_utc": "2026-12-08T00:03:12.317224+00:00",
+  "changed_saved_picks_since_previous": 0,
+  "source_note": "Rounded decimal offers from provider. Unbound rival sides keep market-wide ranks open."
+}
