@@ -1,14 +1,18 @@
-# Frozen original issues for games whose scheduled tip has passed
+# Original public picks for games whose official tip has passed
 
-The six picks below were published on GitHub at **23:54:26 UTC on December 7**, before either scheduled tip. The preceding durable receipt was committed by 23:52:03 UTC. The current board finished at 00:31:06 UTC December 8. Toronto received three additional private pregame calculations at 00:29:21–29 UTC, but their board completed after the 00:30 scheduled tip. The previous public originals are shown below.
+Miami and Toronto were public by 23:54:26 UTC. GitHub recorded the Chicago and New Orleans provider picks on main at 00:59:20 UTC, forty seconds before the scheduled tip. Times below are UTC.
 
-| Game | Market | Frozen pick | Ask | Quote UTC | Side issued UTC |
-|---|---|---|---:|---|---|
-| Miami Heat at Indiana Pacers | Winner | Miami Heat | $0.40 | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.497757+00:00 |
-| Miami Heat at Indiana Pacers | Spread | Miami Heat +3.5 | $0.49 | 2026-12-07T23:50:12+00:00 | 2026-12-07T23:50:28.507499+00:00 |
-| Miami Heat at Indiana Pacers | Total | Under 240.5 | $0.70 | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.566257+00:00 |
-| Charlotte Hornets at Toronto Raptors | Winner | Toronto Raptors | $0.68 | 2026-12-07T23:50:18+00:00 | 2026-12-07T23:50:28.584464+00:00 |
-| Charlotte Hornets at Toronto Raptors | Spread | Toronto Raptors -5.5 | $0.51 | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.604929+00:00 |
-| Charlotte Hornets at Toronto Raptors | Total | Over 207.5 | $0.51 | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.615091+00:00 |
-
-[Preserved 23:50 original edition](pregame-history/2350z/upcoming.md) · [First GitHub publication](https://github.com/alvaromendizabal/sports-edge-lab/pull/611) · [Complete eight-day slate](full-eight-day-slate.csv)
+| Fixture | Market | Pick | Quote | Issued | Public on main |
+|---|---|---|---|---|---|
+| Miami Heat at Indiana Pacers | winner | Miami Heat | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.497757+00:00 | 2026-12-07T23:54:26Z |
+| Miami Heat at Indiana Pacers | spread | Miami Heat +3.5 | 2026-12-07T23:50:12+00:00 | 2026-12-07T23:50:28.507499+00:00 | 2026-12-07T23:54:26Z |
+| Miami Heat at Indiana Pacers | total | Under 240.5 | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.566257+00:00 | 2026-12-07T23:54:26Z |
+| Charlotte Hornets at Toronto Raptors | winner | Toronto Raptors | 2026-12-07T23:50:18+00:00 | 2026-12-07T23:50:28.584464+00:00 | 2026-12-07T23:54:26Z |
+| Charlotte Hornets at Toronto Raptors | spread | Toronto Raptors -5.5 | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.604929+00:00 | 2026-12-07T23:54:26Z |
+| Charlotte Hornets at Toronto Raptors | total | Over 207.5 | 2026-12-07T23:50:15+00:00 | 2026-12-07T23:50:28.615091+00:00 | 2026-12-07T23:54:26Z |
+| Brooklyn Nets at Chicago Bulls | winner | Chicago Bulls | 2026-12-08T00:57:57Z | 2026-12-08T00:59:14.004346+00:00 | 2026-12-08T00:59:20Z |
+| Brooklyn Nets at Chicago Bulls | spread | Chicago Bulls -1.5 | 2026-12-08T00:57:57Z | 2026-12-08T00:59:14.005680+00:00 | 2026-12-08T00:59:20Z |
+| Brooklyn Nets at Chicago Bulls | total | Over 226.5 | 2026-12-08T00:57:57Z | 2026-12-08T00:59:14.006702+00:00 | 2026-12-08T00:59:20Z |
+| Golden State Warriors at New Orleans Pelicans | winner | Golden State Warriors | 2026-12-08T00:57:57Z | 2026-12-08T00:59:14.011312+00:00 | 2026-12-08T00:59:20Z |
+| Golden State Warriors at New Orleans Pelicans | spread | New Orleans Pelicans +3.5 | 2026-12-08T00:57:57Z | 2026-12-08T00:59:14.012651+00:00 | 2026-12-08T00:59:20Z |
+| Golden State Warriors at New Orleans Pelicans | total | Under 233.5 | 2026-12-08T00:57:57Z | 2026-12-08T00:59:14.013423+00:00 | 2026-12-08T00:59:20Z |
