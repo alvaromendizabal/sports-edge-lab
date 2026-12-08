@@ -43,3 +43,5 @@ For men, 1,241 feature editions matched a comparable all-source edition. On 1,45
 The 196 recovered pregame schedule witnesses are visible in both season ledgers. Each has a timestamp, source hash and outstanding contract evidence. The shared release includes the same recovery in the normal grading path. [Men’s latest signed owner handoff](ncaam/latest-owner.md) · [Women’s latest signed owner handoff](ncaaw/latest-owner.md) · [All current paired cohorts and individual gaps](paired-validation-dec07/README.md) · [Independent audit of this issue’s prices](pregame-offer-audit-dec07-2026.csv)
 
 [Season, quote and board checksum readback](verification.json) · [Two-season historical eligibility](historical.md)
+
+[Proven contract selections and the two-season model champion status](proven-best.md)
