@@ -1,0 +1,18 @@
+{
+  "board_generated_utc": "2026-12-08T01:44:45.418320+00:00",
+  "files": {
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/board-status.json": "34aa0c328eea6557c1ae577ae771c674676505163f11aa184d3f6e8729f2fcb5",
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/following-week-markets.csv": "5a97806fa822b27456a5c756770a25c185655357340e5fbb1aea3895f39e1cc0",
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/following-week.csv": "2c4e7bf99530c5727dcfe939a50dc39ea866f41aebf1cc6a0412ff672e7a67cb",
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/following-week.md": "ae9fc03718de1dae196c0a8fb2144ccf5aff5aeef0da736dd8a561f2a4adec85",
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/full-eight-day-slate.csv": "f634d12d4f32f6964f0b18549d1ebdbc598da58fbc126d25429a32f00f0edae3",
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/pregame-all-strikes.csv": "2a6a73184b51f69b058b938c62ea21f4da7300024ac1dd65912255b5867ba6b3",
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/pregame-discovery-summary.json": "99e0014b5a88d2d2bd54c4dc09aa315c9b9dc192410f1c7838fe20a2c1a3f8c0",
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/pregame-market-discovery.csv": "02bc568985b60b2ca9d5cb1f7302a8d0cc0768bc64ddd8ff38273c49709b5be6",
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/upcoming-markets.csv": "8c4d68215d4e88b7887ea20d0a6a492579763149cc2e66afe9e64ff1993c2d72",
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/upcoming.csv": "2de393a8496c9b1c22b718b606c9c8dc5519b9a127a1b33cd32fd1b335c1ff14",
+    "docs/nba/v15/owner-runs/20261208T014437.421266Z-22b4d9/pregame/upcoming.md": "e4eec606d17d2d9042b9c943c9e5c1d013c725b8dbef0a679b0981344222e5a1"
+  },
+  "manifest_sha256": "ca018a0ce3834d8059cd71b643da17125ea12481b0bc1bb8d899f98dc07c94b9",
+  "run_id": "20261208T014437.421266Z-22b4d9"
+}

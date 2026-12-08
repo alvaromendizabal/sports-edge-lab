@@ -1,18 +1,19 @@
 {
-  "board_generated_utc": "2026-12-08T01:03:03.759614+00:00",
+  "board_generated_utc": "2026-12-08T01:44:45.418320+00:00",
   "day": "2026-12-07",
   "sha256": {
-    "following-week-markets.csv": "7ef57cf66965b0d04ab002a4efb97d03138a27113692bf2f9a245fb0b8aa7a48",
-    "following-week.csv": "98ebe8810051c0c712f495d3a1404fabbfe2b6c7443e8dba38aa92475960507c",
-    "following-week.md": "d6ba3bcc3418520e944119cdbc2d9c482b22367bbb86eacf11667e988726f10f",
-    "pregame-all-strikes.csv": "c4ac2b16e66b16a6903e9d40923004b6030f869169417f1b3c615ac9f1c77d52",
-    "pregame-discovery-summary.json": "c3d7a39be3f7ff5ff47c97107cda93a4b00f310992b83b2913bfc52a97af5ca6",
-    "pregame-market-discovery.csv": "554db484768cc439111fa0745964b57d470e276bd24d3f799c07bf7f531d6594",
-    "upcoming-markets.csv": "6ad3bc4296dd4a4f1019b9d0f5d8c88f2378c22178a2daf29c11520bcba8ab86",
-    "upcoming.csv": "5bcb5c5988bebf14d93859d190acf55bc0f2ae34d0beb187692058e1f0a691a9",
-    "upcoming.md": "8a7ff59ac7f8c92cb4afa8c11e19cba35eb4721ac9746a382124cce6aa6f18f0"
+    "following-week-markets.csv": "5a97806fa822b27456a5c756770a25c185655357340e5fbb1aea3895f39e1cc0",
+    "following-week.csv": "2c4e7bf99530c5727dcfe939a50dc39ea866f41aebf1cc6a0412ff672e7a67cb",
+    "following-week.md": "ae9fc03718de1dae196c0a8fb2144ccf5aff5aeef0da736dd8a561f2a4adec85",
+    "full-eight-day-slate.csv": "f634d12d4f32f6964f0b18549d1ebdbc598da58fbc126d25429a32f00f0edae3",
+    "pregame-all-strikes.csv": "2a6a73184b51f69b058b938c62ea21f4da7300024ac1dd65912255b5867ba6b3",
+    "pregame-discovery-summary.json": "99e0014b5a88d2d2bd54c4dc09aa315c9b9dc192410f1c7838fe20a2c1a3f8c0",
+    "pregame-market-discovery.csv": "02bc568985b60b2ca9d5cb1f7302a8d0cc0768bc64ddd8ff38273c49709b5be6",
+    "upcoming-markets.csv": "8c4d68215d4e88b7887ea20d0a6a492579763149cc2e66afe9e64ff1993c2d72",
+    "upcoming.csv": "2de393a8496c9b1c22b718b606c9c8dc5519b9a127a1b33cd32fd1b335c1ff14",
+    "upcoming.md": "e4eec606d17d2d9042b9c943c9e5c1d013c725b8dbef0a679b0981344222e5a1"
   },
-  "source": "issue",
+  "source": "20261208T014437.421266Z-22b4d9",
   "summaries": {
     "following-week": {
       "current": 0,
