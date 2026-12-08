@@ -1,0 +1,2 @@
+game_id,market,evidence,source_status,source_contract,source_native_ticker,source_cutoff_utc,source_outcome,source_kalshi,source_provider_quote_utc,source_provider_snapshot_utc,return_status,return_contract,return_native_ticker,return_cutoff_utc,return_outcome,return_kalshi,return_provider_quote_utc,return_provider_snapshot_utc
+ncaam:ncaa:contest:6652460,winner,provider_observed,missing,,,2026-11-18T04:44:00Z,,,,,matched,e8f832a92172e3b4111a673d4ed242d5|winner,,2026-11-18T04:44:00+00:00,West Virginia,Auburn,2026-11-18T04:40:28+00:00,2026-11-18T04:40:36+00:00
