@@ -1,0 +1,19 @@
+market,lane,season,eligible_games,direct_signed_forecast_inputs,missing_forecast_inputs
+spread,unrestricted control,2025,391,391,0
+spread,unrestricted control,2026,901,901,0
+spread,chronological at 120 minutes,2025,391,1,390
+spread,chronological at 120 minutes,2026,901,1,900
+spread,recorded by 120 minutes,2025,391,0,391
+spread,recorded by 120 minutes,2026,901,0,901
+total,unrestricted control,2025,356,356,0
+total,unrestricted control,2026,901,901,0
+total,chronological at 120 minutes,2025,356,3,353
+total,chronological at 120 minutes,2026,901,1,900
+total,recorded by 120 minutes,2025,356,0,356
+total,recorded by 120 minutes,2026,901,0,901
+winner,unrestricted control,2025,505,505,0
+winner,unrestricted control,2026,890,889,1
+winner,chronological at 120 minutes,2025,505,4,501
+winner,chronological at 120 minutes,2026,890,1,889
+winner,recorded by 120 minutes,2025,505,0,505
+winner,recorded by 120 minutes,2026,890,0,890

@@ -1,0 +1,13 @@
+{
+  "id":"FBS_V178_NCAA196_197_FORECAST_AVAILABILITY_120_R1",
+  "registry_through":197,
+  "source_rows":[196,197],
+  "receiving_record_at_198":"Completed FBS study through donor row 195. Preserve that frozen evidence separately.",
+  "donor_registration_commit":"a722f1d580a22f13d7bfbdb4db912c5a9f9932fc",
+  "source_head":"96f3ff6",
+  "hypothesis":"A strict two-hour-before-kickoff input clock can alter historical forecast contribution while the V15 selected quote remains eligible through T-15. Test the identical NCAA timing-gate design once for FBS using its own archived football direction, market offset and previous-week effects.",
+  "frozen_arms":"Fit the incumbent ridge-penalty-8 logistic full, forecast-only and residual-only feature sets on previous-season 2025 FBS settlements before the first 2026 week. Receive two rules: chronological first-party archived model input available by kickoff minus 120 minutes; same gate plus contemporaneously recorded direction on the identical fixture and contract. A missing direction is a zero feature. Market offset and relative-team residual remain available independently of the forecast input. Recount unrestricted full/forecast-only/residual-only controls and confirm per-game grades reproduce previous FBS 187 signed decisions. Original-issue support must be explicit. Do not substitute retrospective labels, use the last-trade benchmark as a book quote, refit football base models, or change parameters after opening grades.",
+  "population":"Same 890/901/901 matched selected two-sided season contracts. Preserve market-specific source/direction coverage in 2025 and 2026, timing relative to weekly freeze and the registered earlier 32-settlement conditions in their own source. Forecast method here uses the original 187 frozen prior fits; no current-season policy election. Validate final-week score inversion before reporting.",
+  "paired_features":"The NCAA source’s matched baseline with original issue/edition-time diagnostics will be applied to the stored V153 controlled football pairs, reporting retained timestamp agreement, direct support and changed correct/incorrect outcomes. V167 registered target+fitted-archive decision tape records a contract clock but no per-feature original publication clock; expose actual separate support for a strict same-original-edition and source-matched comparison.",
+  "evidence":"Retrospective historical replays, including an already exposed season. No model promotion or original forward grades."
+}

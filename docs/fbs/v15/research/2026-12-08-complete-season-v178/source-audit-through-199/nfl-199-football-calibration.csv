@@ -1,0 +1,7 @@
+market,FBS_archived_overlay,underlying_reference,calibrated_correct,raw_base_correct,graded,same_contract_kalshi_correct,original_calibrated_score_reproduced,archived_calibration_with_missing_base_side,direct_signed_overlay,common_fixed_fallback,calibrated_only,raw_only,net_correct,paired_effect_scope
+winner,sport_calibration,archived model base,657,659,890,692,657,0,890,0,6,8,-2,registered historical calibration overlay and its predictors vs original base on aligned source rows
+winner,native_calibration,archived market base,693,692,890,692,693,110,780,110,9,8,1,registered historical calibration overlay and its predictors vs original base on aligned source rows
+spread,sport_calibration,archived model base,445,448,901,460,445,0,897,4,119,122,-3,registered historical calibration overlay and its predictors vs original base on aligned source rows
+spread,native_calibration,archived market base,464,460,901,460,464,0,897,4,194,190,4,registered historical calibration overlay and its predictors vs original base on aligned source rows
+total,sport_calibration,archived model base,416,427,901,447,416,0,892,9,130,141,-11,registered historical calibration overlay and its predictors vs original base on aligned source rows
+total,native_calibration,archived market base,452,449,901,447,452,0,892,9,79,76,3,registered historical calibration overlay and its predictors vs original base on aligned source rows

@@ -1,0 +1,12 @@
+game_id,date_pacific,away,home,kickoff_utc,cutoff_utc,historical_distinct_subscriber_snapshots,historical_matching_raw_bodies,historical_snapshots_with_kalshi,pilot_fixture_slots_checked,pilot_source_event_present,pilot_covered_from_cache,pilot_paired_offers,native_twin_asks_at_eligible_clocks,latest_positive_volume_trade_available
+401858432,2026-09-05,Ball State,Ohio State,2026-09-05T16:30:00Z,2026-09-05T16:15:00+00:00,39,45,0,18,18,9,0,0,True
+401856658,2026-09-05,Tennessee State,Georgia,2026-09-05T19:00:00Z,2026-09-05T18:45:00+00:00,40,50,0,37,37,12,0,0,True
+401856668,2026-09-05,Missouri State,Texas A&M,2026-09-05T23:00:00Z,2026-09-05T22:45:00+00:00,46,72,0,56,56,14,0,0,True
+401858220,2026-09-11,Norfolk State,Virginia,2026-09-11T23:00:00Z,2026-09-11T22:45:00+00:00,30,36,0,75,37,12,0,0,True
+401856789,2026-09-12,Grambling,TCU,2026-09-13T00:00:00Z,2026-09-12T23:45:00+00:00,37,57,0,94,38,16,0,0,True
+401858455,2026-09-18,Portland State,Oregon,2026-09-19T02:30:00Z,2026-09-19T02:15:00+00:00,25,27,0,113,19,10,0,0,True
+401858454,2026-09-19,Kent State,Ohio State,2026-09-19T16:00:00Z,2026-09-19T15:45:00+00:00,29,48,0,117,38,11,0,0,True
+401858456,2026-09-19,Buffalo,Penn State,2026-09-19T16:00:00Z,2026-09-19T15:45:00+00:00,29,48,0,117,38,11,0,0,True
+401862777,2026-09-19,Delaware State,South Florida,2026-09-19T23:00:00Z,2026-09-19T22:45:00+00:00,49,73,0,95,57,21,0,0,True
+401856803,2026-09-19,Murray State,Oklahoma State,2026-09-19T23:00:00Z,2026-09-19T22:45:00+00:00,49,73,0,95,57,21,0,0,True
+401858237,2026-09-26,Central Arkansas,Florida State,2026-09-26T19:00:00Z,2026-09-26T18:45:00+00:00,23,28,0,95,19,10,0,0,True

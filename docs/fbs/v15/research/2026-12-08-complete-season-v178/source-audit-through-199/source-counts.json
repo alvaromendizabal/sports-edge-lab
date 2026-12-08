@@ -1,0 +1,63 @@
+{
+  "actual_comparable_games_markets": 8,
+  "confirmed_finals_with_any_returned_kalshi": 765,
+  "consolidated_sha256": "587e93175cab15677544f72d386e17ac48a02ae245dac189fb14fa9c9551e52f",
+  "consolidated_source_bytes": 7155125,
+  "dense_bulk_pilot": {
+    "cached_fixture_slots": 147,
+    "checkpoint_tiles": 2,
+    "clock_intervals_checked": 170,
+    "completion_state": "paused at paid bulk-search limit; detailed source follow-up audited separately",
+    "eligible_pairs": 0,
+    "event_absent": 498,
+    "event_present": 414,
+    "fixture_clock_slots_checked": 912,
+    "planned_fixture_clock_slots": 50082,
+    "planned_unique_clock_intervals": 11270,
+    "recorded_provider_credits": 1090,
+    "response_errors": 0,
+    "source_sha256": "4206d1c9b21659bb803f955ca0315fec7404d448b3f8e992874a841698d4cc1f"
+  },
+  "eleven_missing_fixture_snapshot_observations": 396,
+  "eligible_fixture_snapshot_observations": 705,
+  "eligible_observation_cells": 76,
+  "historical_event_observations": 30148,
+  "historical_response_bodies": 2070,
+  "linked_official_finals": 901,
+  "matching_lower_payout_by_market": {
+    "spread": 4,
+    "total": 5,
+    "winner": 6
+  },
+  "original_response_bodies_rehashed": 2119,
+  "other_response_bodies": 49,
+  "provider_event_ids": 907,
+  "same_or_later_offer_candidates": {
+    "spread": 48,
+    "total": 37,
+    "winner": 6
+  },
+  "searched_market_cells": 98,
+  "simultaneous_native": {
+    "at_existing_clock": 6,
+    "changed_two_team_ask_vectors": 1,
+    "control_team_changes": 0,
+    "fixtures_with_individual_team_asks": 27,
+    "hash_verified_original_objects": 22612,
+    "incomplete_exact_winner_snapshots": 85,
+    "missing_pair_upgrades": 0,
+    "single_team_availability_records": 37,
+    "source_packages": 14,
+    "source_sha256": "0466e1bd4b484b0e4c16cc6c75cac1d8c0cf3834460f933fa214464b811d6881",
+    "valid_same_clock_pairs": 6
+  },
+  "smaller_lower_payout_by_market": {
+    "spread": 44,
+    "total": 32
+  },
+  "snapshots_with_kalshi": 53,
+  "source_sha256": "cb5228b862118a026a0eb4a23723a1c6a548c96cff4b2003d89fcf94f1ed6e13",
+  "strictly_later_candidates": 0,
+  "unlinked_event_ids": 6,
+  "with_kalshi": 22211
+}

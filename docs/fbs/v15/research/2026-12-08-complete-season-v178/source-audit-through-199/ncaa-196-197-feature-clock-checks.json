@@ -1,0 +1,17 @@
+{
+  "V167_support": "The packed original per-arm direction tape stores contract cutoff and settlement, plus fitted-fold diagnostics. It has no independent per-arm original publication timestamp. Previously verified matched contrasts remain published with source-controlled semantics.",
+  "both_direct": 26805,
+  "distinct_fixtures_both_by_120_by_market": {
+    "spread": [
+      "401856887"
+    ],
+    "winner": [
+      "401856887"
+    ]
+  },
+  "independent_direct_original_issue_comparisons": 0,
+  "paired_V153_comparisons": 30,
+  "same_input_clock": 26805,
+  "same_input_clock_and_120": 30,
+  "total_V167_feature_contrasts": 90
+}
