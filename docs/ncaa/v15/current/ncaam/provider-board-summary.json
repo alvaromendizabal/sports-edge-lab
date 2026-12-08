@@ -1,36 +1,25 @@
 {
   "league": "ncaam",
-  "as_of": "2026-12-08T02:03:35Z",
-  "owner_run_id": "20261208T012753647637Z",
-  "source_owner_finals": 1995,
+  "as_of": "2026-12-08T02:52:20Z",
+  "owner_run_id": "20261208T024754325688Z",
+  "source_owner_finals": 2011,
   "announced": 6087,
   "census": {
-    "upcoming": 4074,
-    "completed": 2003,
-    "in progress": 10
+    "upcoming": 4073,
+    "completed": 2011,
+    "in progress": 3
   },
   "week": 319,
   "following": 298,
-  "new_official_finals": [
-    "ncaam:ncaa:contest:6649230",
-    "ncaam:ncaa:contest:6650404",
-    "ncaam:ncaa:contest:6651342",
-    "ncaam:ncaa:contest:6652739",
-    "ncaam:ncaa:contest:6654097",
-    "ncaam:ncaa:contest:6654342",
-    "ncaam:ncaa:contest:6654485",
-    "ncaam:ncaa:contest:6654742"
-  ],
+  "new_official_finals": [],
   "status": {
-    "completed": 9,
-    "in progress": 10,
-    "upcoming": 300
+    "completed": 17,
+    "in progress": 3,
+    "upcoming": 299
   },
   "provider_requests": {
     "current|200": 1,
-    "event|200": 44,
-    "historic|200": 1583,
-    "history|200": 498
+    "event|200": 43
   },
   "espn_source_sha256": "66578a939c004f36b39057c1bcf90d5a6445f2632f28f7013ec6fba442510591",
   "upcoming_counts": {
@@ -40,26 +29,16 @@
       "last known pregame issue": 54
     },
     "spread": {
-      "latest pregame provider quote": 24,
-      "missing": 273,
+      "latest pregame provider quote": 25,
+      "missing": 272,
       "last known pregame issue": 2
     },
     "total": {
-      "latest pregame provider quote": 35,
-      "missing": 263,
+      "latest pregame provider quote": 37,
+      "missing": 261,
       "last known pregame issue": 1
     }
   },
-  "issuance_closed_or_time_unconfirmed": [
-    {
-      "game_id": "ncaam:ncaa:contest:6653043",
-      "away": "Alabama St.",
-      "home": "Oklahoma",
-      "official_status": "pregame",
-      "reason": "scheduled start has passed; no new pregame issue",
-      "scheduled_start": "2026-12-08T02:00:00Z"
-    }
-  ],
   "strictly_pregame_count": 299,
   "strictly_pregame_picks": {
     "winner": {
@@ -68,14 +47,17 @@
       "last known pregame issue": 54
     },
     "spread": {
-      "latest pregame provider quote": 24,
-      "missing": 273,
+      "latest pregame provider quote": 25,
+      "missing": 272,
       "last known pregame issue": 2
     },
     "total": {
-      "latest pregame provider quote": 35,
-      "missing": 263,
+      "latest pregame provider quote": 37,
+      "missing": 261,
       "last known pregame issue": 1
     }
-  }
+  },
+  "previous_published_commit": "aa38c531bcc02bc4974290d025667195166672d2",
+  "source_receipts_sha256": "17157dbe1a593b3e5de00c722ea27f47df80eaba0d4d853437168bb31255f171",
+  "census_and_board_inputs_sha256": "aef354a50d268202ca7bb2f3adc5d98a4e6cacd728b70d720595f40d97563fd8"
 }

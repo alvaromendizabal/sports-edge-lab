@@ -1,39 +1,26 @@
 {
   "league": "ncaaw",
-  "as_of": "2026-12-08T02:03:39Z",
-  "owner_run_id": "20261208T012802343016Z",
-  "source_owner_finals": 1948,
+  "as_of": "2026-12-08T02:52:20Z",
+  "owner_run_id": "20261208T024711989863Z",
+  "source_owner_finals": 1960,
   "announced": 5786,
   "census": {
-    "completed": 1958,
+    "completed": 1960,
     "postponed": 3,
     "removed_from_current_schedule": 1,
-    "in progress": 4,
+    "in progress": 2,
     "upcoming": 3820
   },
   "week": 279,
   "following": 314,
-  "new_official_finals": [
-    "ncaaw:ncaa:contest:6645538",
-    "ncaaw:ncaa:contest:6646026",
-    "ncaaw:ncaa:contest:6646708",
-    "ncaaw:ncaa:contest:6646946",
-    "ncaaw:ncaa:contest:6647198",
-    "ncaaw:ncaa:contest:6647259",
-    "ncaaw:ncaa:contest:6648241",
-    "ncaaw:ncaa:contest:6651687",
-    "ncaaw:ncaa:contest:6651842",
-    "ncaaw:ncaa:contest:6651850"
-  ],
+  "new_official_finals": [],
   "status": {
-    "completed": 13,
-    "in progress": 4,
+    "completed": 15,
+    "in progress": 2,
     "upcoming": 262
   },
   "provider_requests": {
-    "current|200": 1,
-    "historic|200": 326,
-    "history|200": 500
+    "current|200": 1
   },
   "espn_source_sha256": "ba051d7c627d7ac23fc99a47ef2ddc16ee7e209f813aca3705c74b028e04a923",
   "upcoming_counts": {
@@ -50,7 +37,6 @@
       "missing": 258
     }
   },
-  "issuance_closed_or_time_unconfirmed": [],
   "strictly_pregame_count": 262,
   "strictly_pregame_picks": {
     "winner": {
@@ -65,5 +51,8 @@
       "last known pregame issue": 4,
       "missing": 258
     }
-  }
+  },
+  "previous_published_commit": "aa38c531bcc02bc4974290d025667195166672d2",
+  "source_receipts_sha256": "17157dbe1a593b3e5de00c722ea27f47df80eaba0d4d853437168bb31255f171",
+  "census_and_board_inputs_sha256": "aef354a50d268202ca7bb2f3adc5d98a4e6cacd728b70d720595f40d97563fd8"
 }
