@@ -18,9 +18,17 @@ The observed spread result needs 41 additional correct calls to reach 70%. The o
 
 [Completed games](completed-fixtures.csv) · [Exact targets and missing inputs](target-ledger.csv.gz) · [Native menu coverage](season-market-coverage.csv.gz) · [Strike-by-strike archive](exact-cutoff-strikes.csv.gz) · [Signed scientific regrade](scientific-verification.json)
 
-## Choices frozen on earlier NBA seasons
+## Canonical prior-season ranking
 
-A separate selector compared 14,408 stable source-table and policy identities across 18 source tables. It selected by accuracy on earlier fully matched native cohorts, gave the fixed shorter-payout control priority on ties, and used a stable policy name for other ties. These are retrospective results from an experiment registered after study-level current-season results were known.
+The owner’s canonical ranking uses equal annual accuracy from 2024–25 and 2025–26. It breaks accuracy ties by lower equally weighted Brier score for probability-complete models, then by stable policy ID. The sensitivity tables apply 40/60, 30/70, 20/80 and 10/90 to the same saved forecasts. The 50/50 winner rank selects the shorter-payout market control on 68 earlier matched games and 1,060 later matched games, with weighted accuracy 64.58% and weighted Brier 0.21782.
+
+Canonical spread and total rankings are provisional. The earlier 2024–25 archive has zero matched native line contracts. The later 2025–26 archive has 179 proven and 1,071 observed spreads, plus 198 proven and 1,066 observed totals. These historical denominators are separate from the expanded 2026–27 census.
+
+[Canonical five-weight rankings and probability scores](canonical-prior-season-ranking.csv)
+
+## Supplemental choices frozen on earlier NBA seasons
+
+A separately registered retrospective selector compared 14,408 stable source-table and policy identities across 18 source tables. It selected by accuracy on earlier fully matched native cohorts, gave the fixed shorter-payout control priority on ties, and used a stable policy name for other ties. These are retrospective results from an experiment registered after study-level current-season results were known.
 
 | Held population | Training seasons | Correct | Matched Kalshi | Direct / fallback |
 |---|---|---:|---:|---:|

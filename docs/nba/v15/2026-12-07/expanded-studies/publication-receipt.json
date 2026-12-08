@@ -1,4 +1,5 @@
 {
+  "canonical_weights_asset_sha256": "0e4d931893a0362a86ece6b2ea6220704d04499fa59132f8c38227605bbbd550",
   "earlier_production_manifest": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
   "expanded_source_sha256": "3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4",
   "original_donor_checks": {
@@ -100,7 +101,8 @@
     }
   },
   "public_files": {
-    "README.md": "f726bf2d4215b019787e9e500cfdbd7665671a660595d042fc2cfbe1a730d26b",
+    "README.md": "ed1c488fa44eb80181aa4a1182745f22de09cdbd561f2c8c79dbd70ec0aa088a",
+    "canonical-prior-season-ranking.csv": "0e4d931893a0362a86ece6b2ea6220704d04499fa59132f8c38227605bbbd550",
     "capture-verification.json": "355ac5a52e625aead10b1a352da9c18e5215968cd605734f6d7a0315aef79118",
     "completed-fixtures.csv": "1b50c07d20ed494f4a4257086d3a79e12866d3b499fea384e827100ea7a73794",
     "earlier-registered-scorecards.zip": "0c9c7b7e60af33c4ff33121505044fde1177dee8d48294180be8d5e51d2b46c6",
