@@ -1,0 +1,23 @@
+{
+  "production_checkpoint": "20261208T025813Z-ea065a8da7",
+  "reconciled_ledger_sha256": "ae2933c53333d9bb6697249a677aecd7941745cb3873f2572ea673ddae286218",
+  "original_settings": 880,
+  "fixed_archive_rules": 3,
+  "fixed_configurations": 2640,
+  "archive_comparison_rows": 4320,
+  "new_curve_rules": 6,
+  "held_curve_decisions": 5940,
+  "checked_archive_windows": 117,
+  "week_13_settlements_reversed": 39,
+  "changed_fixed_alternate_calls": 0,
+  "changed_weekly_archive_selections": 0,
+  "independent_forward_grades": 0,
+  "public_files": {
+    "archive-menu-decisions.csv": "ed3d2ab20bde82f5d25e862fcf686052678aa4e72191be858df0a600984e81bf",
+    "alternate-menu-freezes.csv": "70cbcd853a416ac1d2cbe11378ff9d800e6f0f76d00bf56e54b227d3de78b665",
+    "alternate-menu-scores.csv": "f03ea90d3d8fd1361ec05e2b99f9638a594e6425411cfe75fc68f90180a25574",
+    "archive-menu-freezes.csv": "3ee4088b01305dd1d2dbcfcc3fb929a78c97d0e3a518e4d3e9e9343a2825c687",
+    "archive-menu-settings.csv": "eaa604ed5a17c2e7df89e6ece0ebaec578814a57d0fbc6c2dfd1aff4634163f2",
+    "archive-menu-scores.csv": "e9f8aa970707c4de5e200a588930702a637b405e5a5a13061de2c8872ca3aa2e"
+  }
+}
