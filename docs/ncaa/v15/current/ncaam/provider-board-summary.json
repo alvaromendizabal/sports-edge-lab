@@ -1,6 +1,6 @@
 {
   "league": "ncaam",
-  "as_of": "2026-12-08T02:52:20Z",
+  "as_of": "2026-12-08T03:07:11.773405Z",
   "owner_run_id": "20261208T024754325688Z",
   "source_owner_finals": 2011,
   "announced": 6087,
@@ -55,14 +55,18 @@
       "missing": 256
     }
   },
-  "previous_published_commit": "aa38c531bcc02bc4974290d025667195166672d2",
-  "source_receipts_sha256": "17157dbe1a593b3e5de00c722ea27f47df80eaba0d4d853437168bb31255f171",
-  "census_and_board_inputs_sha256": "aef354a50d268202ca7bb2f3adc5d98a4e6cacd728b70d720595f40d97563fd8",
-  "additional_issue_utc": "2026-12-08T02:58:06.227968Z",
+  "previous_published_commit": "2f210d83f4ec74c7dfcd54e5d4571af280f662c3",
+  "source_receipts_sha256": "b753b36098d2b21494ced171682af60d248d2343480dd3787eb3c905815d025f",
   "scoped_join_event_count": 6,
-  "additional_selections": {
-    "winner": 5,
-    "spread": 4,
-    "total": 6
+  "original_prior_as_of": "2026-12-08T02:52:20Z",
+  "fresh_price_range_utc": [
+    "2026-12-08T03:06:54+00:00",
+    "2026-12-08T03:06:55+00:00"
+  ],
+  "owner_companion": {
+    "publisher_release_sha256": "7e7b78fcaed9b7155515648ce597717130efabf646c346a0c8a260c190fbb13c",
+    "qualification_run_id": "20261208T030806658108Z",
+    "qualification_receipt_sha256": "d9b695728fa9c1cd76e316fd33483890da7cd62ff17b86b5be619795a7bc0c09",
+    "qualification_return_sha256": "f56c7586cbb87faae62c0ab35d167964bad90212656913ad2550cc057e81c634"
   }
 }

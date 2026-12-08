@@ -1,29 +1,94 @@
 {
-  "private_source_archive_sha256": "0504cb7760acd42b011ca9bd36d594dd30cda5c551d1a885d180d757aaf2cae9",
-  "paid_raw_capture_sha256": "17157dbe1a593b3e5de00c722ea27f47df80eaba0d4d853437168bb31255f171",
-  "calendar_dates_pacific": [
-    "2026-12-07",
-    "2026-12-14"
+  "previous_pregame_issue_commits": [
+    "9394a1a9ef779b079f3545428f599bd4e2e7f6fd",
+    "2f210d83f4ec74c7dfcd54e5d4571af280f662c3"
   ],
+  "producer_checkpoint_finals": {
+    "ncaam": 2011,
+    "ncaaw": 1960
+  },
+  "check_scope": "All three markets on each strictly pregame fixture at the immutable preparation cutoff, including current bulk, event requests with alternates, prior published prices and original issues.",
   "bookmakers": "kalshi",
-  "markets": [
-    "h2h",
-    "spreads",
-    "totals",
-    "alternate_spreads",
-    "alternate_totals"
-  ],
+  "full_owner_sha256": "7e7b78fcaed9b7155515648ce597717130efabf646c346a0c8a260c190fbb13c",
+  "previous_inputs_archive_sha256": "0504cb7760acd42b011ca9bd36d594dd30cda5c551d1a885d180d757aaf2cae9",
+  "current_qualification_evidence_sha256": "b753b36098d2b21494ced171682af60d248d2343480dd3787eb3c905815d025f",
   "by_league": {
     "ncaam": {
+      "as_of": "2026-12-08T03:07:11.773405Z",
+      "publisher_release_sha256": "7e7b78fcaed9b7155515648ce597717130efabf646c346a0c8a260c190fbb13c",
+      "qualification_run_id": "20261208T030806658108Z",
+      "qualification_receipt_sha256": "d9b695728fa9c1cd76e316fd33483890da7cd62ff17b86b5be619795a7bc0c09",
+      "qualification_return_sha256": "f56c7586cbb87faae62c0ab35d167964bad90212656913ad2550cc057e81c634",
+      "published_fixtures": 6087,
+      "official_finals": 2011,
       "board_rows": 319,
       "strictly_pregame": 299,
-      "live_catalog_events": 47,
-      "pregame_provider_events": 43,
-      "provider_capture_received_pacific": {
-        "earliest_pacific": "2026-12-07T18:52:08.653438-08:00",
-        "latest_pacific": "2026-12-07T18:52:10.128556-08:00"
+      "fresh_selections": {
+        "winner": 38,
+        "spread": 29,
+        "total": 43
       },
-      "game_count_by_markets_with_any_eligible_pregame_price": {
+      "current_matched_pregame_events": 43,
+      "quotes_utc": {
+        "winner": [
+          "2026-12-08T03:06:54+00:00",
+          "2026-12-08T03:06:55+00:00"
+        ],
+        "spread": [
+          "2026-12-08T03:06:54+00:00",
+          "2026-12-08T03:06:55+00:00"
+        ],
+        "total": [
+          "2026-12-08T03:06:54+00:00",
+          "2026-12-08T03:06:55+00:00"
+        ]
+      },
+      "original_side_issues_utc": {
+        "winner": [
+          "2026-12-08T03:07:11.156494+00:00",
+          "2026-12-08T03:07:11.744370+00:00"
+        ],
+        "spread": [
+          "2026-12-08T03:07:11.156494+00:00",
+          "2026-12-08T03:07:11.744370+00:00"
+        ],
+        "total": [
+          "2026-12-08T03:07:11.156494+00:00",
+          "2026-12-08T03:07:11.744370+00:00"
+        ]
+      },
+      "latest_bulk_and_event_receipts_utc": [
+        "2026-12-08T03:07:09.108658+00:00",
+        "2026-12-08T03:07:11.076316+00:00"
+      ],
+      "priced_on_previous_board": {
+        "winner": 38,
+        "spread": 29,
+        "total": 43
+      },
+      "first_priced": {},
+      "changed_side_or_strike": {
+        "winner": 0,
+        "spread": 1,
+        "total": 5
+      },
+      "market_gap_counts": {
+        "winner": {
+          "No matched Kalshi event in latest provider response.": 248,
+          "Selected winner had no positive-payout quote.": 5,
+          "Official tip unconfirmed and no eligible current quote.": 8
+        },
+        "spread": {
+          "No matched Kalshi event in latest provider response.": 248,
+          "Provider returned no complementary pair for spread.": 14,
+          "Official tip unconfirmed and no eligible current quote.": 8
+        },
+        "total": {
+          "No matched Kalshi event in latest provider response.": 248,
+          "Official tip unconfirmed and no eligible current quote.": 8
+        }
+      },
+      "games_by_any_pregame_prices": {
         "winner,spread,total": 29,
         "none": 207,
         "total": 4,
@@ -31,231 +96,95 @@
         "spread,total": 1,
         "winner": 49
       },
-      "selected_markets": {
+      "issue_classes": {
         "winner": {
-          "fixture_count": 299,
-          "by_status": {
-            "fresh": 38,
-            "unpriced_forecast": 212,
-            "previous_pregame_quote": 49
-          },
-          "fresh_quote_age_vs_prior_checked_where_prior_priced": 38,
-          "reasons_for_no_fresh_price": {
-            "no current Kalshi event for this fixture": 248,
-            "provider fixture matched, selected winner has no positive payout": 5,
-            "official tip unconfirmed, with no matched provider event": 8
-          },
-          "quote_clock_by_status": {
-            "fresh": {
-              "earliest_pacific": "2026-12-07T18:51:51-08:00",
-              "latest_pacific": "2026-12-07T18:52:09-08:00"
-            },
-            "previous_pregame_quote": {
-              "earliest_pacific": "2026-12-07T12:38:02-08:00",
-              "latest_pacific": "2026-12-07T12:38:36-08:00"
-            }
-          },
-          "issue_clock_by_status": {
-            "fresh": {
-              "earliest_pacific": "2026-12-07T18:52:20-08:00",
-              "latest_pacific": "2026-12-07T18:58:06.227968-08:00"
-            },
-            "unpriced_forecast": {
-              "earliest_pacific": "2026-12-04T16:01:49.191180-08:00",
-              "latest_pacific": "2026-12-07T18:03:35-08:00"
-            },
-            "previous_pregame_quote": {
-              "earliest_pacific": "2026-12-07T12:38:02.243601-08:00",
-              "latest_pacific": "2026-12-07T12:38:37.000342-08:00"
-            }
-          },
-          "receipt_clock_by_status": {
-            "fresh": {
-              "earliest_pacific": "2026-12-07T18:52:08.782513-08:00",
-              "latest_pacific": "2026-12-07T18:52:10.128556-08:00"
-            }
-          },
-          "missing_input_game_ids_in_week_csv": 212
+          "latest pregame provider quote": 38,
+          "unpriced winner forecast": 212,
+          "last known pregame issue": 49
         },
         "spread": {
-          "fixture_count": 299,
-          "by_status": {
-            "fresh": 29,
-            "missing_pick": 269,
-            "previous_pregame_quote": 1
-          },
-          "fresh_quote_age_vs_prior_checked_where_prior_priced": 26,
-          "reasons_for_no_fresh_price": {
-            "no current Kalshi event for this fixture": 248,
-            "provider fixture matched, no complementary spread pair": 14,
-            "official tip unconfirmed, with no matched provider event": 8
-          },
-          "quote_clock_by_status": {
-            "fresh": {
-              "earliest_pacific": "2026-12-07T18:51:51-08:00",
-              "latest_pacific": "2026-12-07T18:52:09-08:00"
-            },
-            "previous_pregame_quote": {
-              "earliest_pacific": "2026-12-07T12:37:46-08:00",
-              "latest_pacific": "2026-12-07T12:37:46-08:00"
-            }
-          },
-          "issue_clock_by_status": {
-            "fresh": {
-              "earliest_pacific": "2026-12-07T18:52:20-08:00",
-              "latest_pacific": "2026-12-07T18:58:06.227968-08:00"
-            },
-            "previous_pregame_quote": {
-              "earliest_pacific": "2026-12-07T12:37:46.384558-08:00",
-              "latest_pacific": "2026-12-07T12:37:46.384558-08:00"
-            }
-          },
-          "receipt_clock_by_status": {
-            "fresh": {
-              "earliest_pacific": "2026-12-07T18:52:08.782513-08:00",
-              "latest_pacific": "2026-12-07T18:52:10.128556-08:00"
-            }
-          },
-          "missing_input_game_ids_in_week_csv": 269
+          "latest pregame provider quote": 29,
+          "missing": 269,
+          "last known pregame issue": 1
         },
         "total": {
-          "fixture_count": 299,
-          "by_status": {
-            "fresh": 43,
-            "missing_pick": 256
-          },
-          "fresh_quote_age_vs_prior_checked_where_prior_priced": 38,
-          "reasons_for_no_fresh_price": {
-            "no current Kalshi event for this fixture": 248,
-            "official tip unconfirmed, with no matched provider event": 8
-          },
-          "quote_clock_by_status": {
-            "fresh": {
-              "earliest_pacific": "2026-12-07T18:51:51-08:00",
-              "latest_pacific": "2026-12-07T18:52:09-08:00"
-            }
-          },
-          "issue_clock_by_status": {
-            "fresh": {
-              "earliest_pacific": "2026-12-07T18:52:20-08:00",
-              "latest_pacific": "2026-12-07T18:58:06.227968-08:00"
-            }
-          },
-          "receipt_clock_by_status": {
-            "fresh": {
-              "earliest_pacific": "2026-12-07T18:52:08.776704-08:00",
-              "latest_pacific": "2026-12-07T18:52:10.128556-08:00"
-            }
-          },
-          "missing_input_game_ids_in_week_csv": 256
+          "latest pregame provider quote": 43,
+          "missing": 256
         }
       },
-      "game_level_file": "ncaam/week.csv",
-      "board_csv_sha256": "580180ef2a754bc10533ab2b72bb7a8f9f81361457a811e2083af0b7ede2b048"
+      "updated_final": [],
+      "source_game_ids_csv": "ncaam/week.csv",
+      "fixture_sha256": "6b32a44ab0a2761575e3f704daec21030f616d9c626210f2167029afe6d19a98",
+      "week_sha256": "7dd58232b074cb5d5ec23c8340103c2206704fac2825ded2ef41e09b37cec811"
     },
     "ncaaw": {
+      "as_of": "2026-12-08T03:05:56.795861Z",
+      "publisher_release_sha256": "7e7b78fcaed9b7155515648ce597717130efabf646c346a0c8a260c190fbb13c",
+      "qualification_run_id": null,
+      "qualification_receipt_sha256": "eae161646c3984ecaf59eb6ca10f061030b8b89799b0eb013ca553525c505f41",
+      "qualification_return_sha256": "f60bf51469f48f409dc1073c83c175a62d51db067fbfad355c73947593d1a5ba",
+      "published_fixtures": 5786,
+      "official_finals": 1961,
       "board_rows": 279,
       "strictly_pregame": 262,
-      "live_catalog_events": 0,
-      "pregame_provider_events": 0,
-      "provider_capture_received_pacific": {
-        "earliest_pacific": "2026-12-07T18:52:08.647178-08:00",
-        "latest_pacific": "2026-12-07T18:52:08.647178-08:00"
+      "fresh_selections": {},
+      "current_matched_pregame_events": 0,
+      "quotes_utc": {},
+      "original_side_issues_utc": {},
+      "latest_bulk_and_event_receipts_utc": [
+        "2026-12-08T03:05:56.692561+00:00",
+        "2026-12-08T03:05:56.692561+00:00"
+      ],
+      "priced_on_previous_board": {},
+      "first_priced": {},
+      "changed_side_or_strike": {},
+      "market_gap_counts": {
+        "winner": {
+          "No matched Kalshi event in latest provider response.": 261,
+          "Official tip unconfirmed and no eligible current quote.": 1
+        },
+        "spread": {
+          "No matched Kalshi event in latest provider response.": 261,
+          "Official tip unconfirmed and no eligible current quote.": 1
+        },
+        "total": {
+          "No matched Kalshi event in latest provider response.": 261,
+          "Official tip unconfirmed and no eligible current quote.": 1
+        }
       },
-      "game_count_by_markets_with_any_eligible_pregame_price": {
+      "games_by_any_pregame_prices": {
         "winner,spread,total": 3,
         "none": 193,
         "winner,total": 1,
         "winner": 65
       },
-      "selected_markets": {
+      "issue_classes": {
         "winner": {
-          "fixture_count": 262,
-          "by_status": {
-            "previous_pregame_quote": 69,
-            "unpriced_forecast": 193
-          },
-          "fresh_quote_age_vs_prior_checked_where_prior_priced": 0,
-          "reasons_for_no_fresh_price": {
-            "no current Kalshi event for this fixture": 261,
-            "official tip unconfirmed, with no matched provider event": 1
-          },
-          "quote_clock_by_status": {
-            "previous_pregame_quote": {
-              "earliest_pacific": "2026-12-07T12:39:09-08:00",
-              "latest_pacific": "2026-12-07T12:40:02-08:00"
-            }
-          },
-          "issue_clock_by_status": {
-            "previous_pregame_quote": {
-              "earliest_pacific": "2026-12-07T12:39:09.974834-08:00",
-              "latest_pacific": "2026-12-07T12:40:02.995822-08:00"
-            },
-            "unpriced_forecast": {
-              "earliest_pacific": "2026-12-04T16:01:53.843910-08:00",
-              "latest_pacific": "2026-12-07T18:03:39-08:00"
-            }
-          },
-          "receipt_clock_by_status": {},
-          "missing_input_game_ids_in_week_csv": 193
+          "last known pregame issue": 69,
+          "unpriced winner forecast": 193
         },
         "spread": {
-          "fixture_count": 262,
-          "by_status": {
-            "previous_pregame_quote": 3,
-            "missing_pick": 259
-          },
-          "fresh_quote_age_vs_prior_checked_where_prior_priced": 0,
-          "reasons_for_no_fresh_price": {
-            "no current Kalshi event for this fixture": 261,
-            "official tip unconfirmed, with no matched provider event": 1
-          },
-          "quote_clock_by_status": {
-            "previous_pregame_quote": {
-              "earliest_pacific": "2026-12-07T12:39:10-08:00",
-              "latest_pacific": "2026-12-07T12:39:15-08:00"
-            }
-          },
-          "issue_clock_by_status": {
-            "previous_pregame_quote": {
-              "earliest_pacific": "2026-12-07T12:39:10.617917-08:00",
-              "latest_pacific": "2026-12-07T12:39:15.646049-08:00"
-            }
-          },
-          "receipt_clock_by_status": {},
-          "missing_input_game_ids_in_week_csv": 259
+          "last known pregame issue": 3,
+          "missing": 259
         },
         "total": {
-          "fixture_count": 262,
-          "by_status": {
-            "previous_pregame_quote": 4,
-            "missing_pick": 258
-          },
-          "fresh_quote_age_vs_prior_checked_where_prior_priced": 0,
-          "reasons_for_no_fresh_price": {
-            "no current Kalshi event for this fixture": 261,
-            "official tip unconfirmed, with no matched provider event": 1
-          },
-          "quote_clock_by_status": {
-            "previous_pregame_quote": {
-              "earliest_pacific": "2026-12-07T12:39:11-08:00",
-              "latest_pacific": "2026-12-07T12:39:16-08:00"
-            }
-          },
-          "issue_clock_by_status": {
-            "previous_pregame_quote": {
-              "earliest_pacific": "2026-12-07T12:39:11.277327-08:00",
-              "latest_pacific": "2026-12-07T12:39:16.288516-08:00"
-            }
-          },
-          "receipt_clock_by_status": {},
-          "missing_input_game_ids_in_week_csv": 258
+          "last known pregame issue": 4,
+          "missing": 258
         }
       },
-      "game_level_file": "ncaaw/week.csv",
-      "board_csv_sha256": "85db772185eaeaae13e9371bdfc96e4c11c881afd9cf016e40c4903353a87a39"
+      "updated_final": [
+        {
+          "game_id": "ncaaw:ncaa:contest:6646429",
+          "from": "in progress",
+          "to": "completed",
+          "score_observed_utc": "2026-12-08T03:05:55.314449Z",
+          "source_sha256": "8fbd86613bf30ea50c210bec75fe1e96e3a046e3b0f6102e1b3eae61263eec69"
+        }
+      ],
+      "source_game_ids_csv": "ncaaw/week.csv",
+      "fixture_sha256": "f3161153b5edf8f8a5b3c7bf983e4e901f087c86441e8e7bdaa6571d7e3c426e",
+      "week_sha256": "4ee8a6b298d7fdc47540580b7ce1cb099f22a15c11577189ee639ea471eb7a2d"
     }
   },
-  "fresh_selections": 110,
-  "complete_check": "All fresh quote clocks equal the latest eligible market quote among the current bulk and event-level responses. Every retained prior offer agrees with its original side and issue clock. The per-league CSV gives each game\u2019s missing inputs."
+  "completion": "Every new quote/side/clock was reconstructed from recorded successful responses. Each source quote clock equals the latest eligible quote among the bulk plus all full-event responses captured in this qualification. Each surviving prior issue retains its earlier quote, side and issue clock."
 }
