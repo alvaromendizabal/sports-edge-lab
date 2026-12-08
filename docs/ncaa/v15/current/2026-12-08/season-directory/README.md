@@ -1,10 +1,10 @@
 # Division I basketball · 2026–27 fixture and Kalshi directory
 
-The official ledgers contain **11,874 announced fixtures**. Across all six Kalshi full-game series, the exchange returned **9,930 distinct 2026–27 event listings**. Of these, 9,891 listings match 3,523 official fixtures. All 338 listings in the open-event queries map to 206 official games. Multiple markets can refer to the same game. The remaining 39 event listings are individually identified in the unmatched file.
+The official ledgers contain **11,874 announced fixtures**. Across all six Kalshi full-game series, the exchange returned **9,932 distinct 2026–27 event listings**. Of these, 9,893 listings match 3,523 official fixtures. All 339 listings in the open-event queries map to 206 official games. Multiple markets can refer to the same game. The remaining 39 event listings are individually identified in the unmatched file.
 
 [Download all 11,874 official fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Download every official game with Kalshi evidence (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/kalshi-games.csv) · [Download every individual listing, including unmatched events (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/kalshi-events.csv)
 
-[338 open event records](open-events.csv) · [Every unresolved exchange event](unmatched-events.csv) · [Market evidence, quote times, original issues and gaps for all 35,622 fixture/market combinations](market-evidence.csv.gz) · [Eight-day men’s priced picks](../quotes-0854/ncaam.md) · [Eight-day women’s priced picks](../quotes-0854/ncaaw.md)
+[339 open event records](open-events.csv) · [Every unresolved exchange event](unmatched-events.csv) · [Market evidence, quote times, original issues and gaps for all 35,622 fixture/market combinations](market-evidence.csv.gz) · [Eight-day men’s priced picks](../quotes-0908/ncaam.md) · [Eight-day women’s priced picks](../quotes-0908/ncaaw.md)
 
 | Division | Official fixtures | Finals | With a matched listing | No verified matchup listing | Matched games with an open event |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -17,8 +17,8 @@ The official ledgers contain **11,874 announced fixtures**. Across all six Kalsh
 | Men · spread | 1,677 | 1,672 | 5 | 44 |
 | Men · total | 1,677 | 1,672 | 5 | 44 |
 | Women · winner | 1,748 | 1,738 | 10 | 91 |
-| Women · spread | 1,371 | 1,370 | 1 | 22 |
-| Women · total | 1,659 | 1,655 | 4 | 22 |
+| Women · spread | 1,372 | 1,371 | 1 | 22 |
+| Women · total | 1,660 | 1,656 | 4 | 23 |
 
 ## Browse the full schedule by Pacific month
 
@@ -29,11 +29,13 @@ The official ledgers contain **11,874 announced fixtures**. Across all six Kalsh
 
 ## Observation times and coverage
 
-Both official D-I season ledgers were verified against their December 8, 8:54 a.m. Pacific owner manifests. A fresh check of the men’s and women’s eight-day NCAA scoreboards at 8:28 a.m. found the same 638 fixtures. Four women’s games had started. Their saved pregame decisions retain their original issue times. Named opponents and announced fixtures enter the ledger under their NCAA contest IDs. Unassigned future tournament matchups have no fixture row. [Men’s season owner return](../../../owner-runs/ncaam/20261208T165435008205Z/publication.json) · [Women’s season owner return](../../../owner-runs/ncaaw/20261208T165403782348Z/publication.json) · [Dated official scoreboard observations](evidence/official-refresh.csv.gz)
+Both official D-I season ledgers were verified against their December 8, 8:54 a.m. Pacific owner manifests. The 9:06 a.m. Pacific check of all sixteen men’s and women’s scoreboard pages found the same 638 fixtures, with unchanged opponents, tip times and game statuses. Four women’s games had started. Their saved pregame decisions retain their original issue times. Named opponents and announced fixtures enter the ledger under their NCAA contest IDs. Unassigned future tournament matchups have no fixture row. [Men’s season owner return](../../../owner-runs/ncaam/20261208T165435008205Z/publication.json) · [Women’s season owner return](../../../owner-runs/ncaaw/20261208T165403782348Z/publication.json) · [Official scoreboard observations](evidence/official-refresh-0906.csv.gz) · [Official NCAA date-page source links and hashes](evidence/official-pages-0906.csv)
 
 Kalshi’s public event metadata was retrieved between 8:26:49 and 8:28:27 a.m. Pacific. All-status and open-event scans exhausted their cursors for men’s and women’s winner, spread and total series. The 155 responses returned 29,196 events across all years in the all-status queries. Event-ticker dates select the July 2026–June 2027 season. All returned tickers had a readable date. The listing scan did not request nested markets. A positive listing identifies a market, while quote availability and a verified cutoff price each require their own evidence. [Every request, page count, response date and SHA-256](evidence/catalog-pages.csv) · [All-year event identity snapshot](evidence/catalog-events.csv.gz)
 
-The signed 8:54 a.m. Pacific returns include The Odds API Kalshi quotes at 8:52:10 a.m. for men and 8:52:15 for women. Retained earlier issues keep their own quote clocks. Fixture-file price columns refer to the published pick’s observed price. The detailed market file records exact-cutoff, earlier-provider and original issue times separately. Newly found event identities provide no historical price, new issued prediction or additional validation grade. [Paired scorecards and historical source coverage](../../README.md)
+The shared owner checked all six listing series again between 9:05:22 and 9:05:44 a.m. Pacific. Twelve completed response pages covered changes since the initial scan and the full open list for each series. Women’s Texas Southern–Baylor added a spread and total event to the catalog. Its total entered the open list. The catalog now contains 29,198 events across all years and 9,932 in the season. [Source clocks, page counts and hashes](evidence/catalog-update-0905.json) · [Updated all-year event registry](evidence/catalog-events-0905.csv.gz)
+
+The 9:08:06 a.m. Pacific issuance uses The Odds API Kalshi quotes at 9:07:01–9:07:31 a.m. for men and 9:07:45–9:07:46 for women. Retained earlier issues keep their own quote clocks. Fixture-file price columns refer to the published pick’s observed price. The detailed market file records exact-cutoff, earlier-provider and original issue times separately. Newly found event identities provide no historical price, new issued prediction or additional validation grade. [Paired scorecards and historical source coverage](../../README.md)
 
 ## Historical quote recovery
 
@@ -73,7 +75,7 @@ The Python scripts use the standard library. The first command rebuilds the all-
 
 ```sh
 python scripts/fetch_catalog.py --output fresh-catalog
-python scripts/build_directory.py --men-fixtures ncaam-fixtures.csv.gz --women-fixtures ncaaw-fixtures.csv.gz --catalog evidence/catalog-events.csv.gz --evidence evidence --men-week ../quotes-0854/ncaam-week.csv --women-week ../quotes-0854/ncaaw-week.csv --milestones evidence/milestone-identities.csv --recovered-provider evidence/all-recovered-provider-cutoffs.csv.gz --out reproduced
+python scripts/build_directory.py --men-fixtures ncaam-fixtures.csv.gz --women-fixtures ncaaw-fixtures.csv.gz --catalog evidence/catalog-events-0905.csv.gz --official evidence/official-refresh-0906.csv.gz --evidence evidence --men-week ../quotes-0908/ncaam-week.csv --women-week ../quotes-0908/ncaaw-week.csv --milestones evidence/milestone-identities.csv --recovered-provider evidence/all-recovered-provider-cutoffs.csv.gz --out reproduced
 python scripts/reconcile_milestones.py --fixtures fixtures.csv --events kalshi-events.csv --evidence evidence --unmatched evidence/pre-milestone-unmatched.csv --cache milestone-cache --out milestone-identities-new.csv
 ```
 
