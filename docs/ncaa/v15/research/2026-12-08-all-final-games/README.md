@@ -103,3 +103,5 @@ The December 8 board preserves the original price, instrument and issue time for
 | Rows changed since the checkpoint | [Men](ncaam/season-changes-since-checkpoint.csv) | [Women](ncaaw/season-changes-since-checkpoint.csv) |
 
 [December 8–15 picks and original clocks](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/ncaa/v15/current/2026-12-08/quotes-1039/README.md) · [Full-season fixture and Kalshi directories](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/ncaa/v15/current/2026-12-08/season-directory/README.md)
+
+[Full entry 195 receiving audit, feature families and calibration controls](../2026-12-08-live-cutoff-and-transfer-195/README.md) · [Six original pregame decisions, all strict controls and six unpriced historical issues](../../current/2026-12-08/quotes-1039/dec08-original-market-grades.md)
