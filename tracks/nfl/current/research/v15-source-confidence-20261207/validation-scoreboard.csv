@@ -1,0 +1,7 @@
+season,population,market,best_correct,graded,accuracy,incumbent_correct,matched_kalshi_correct,additional_for_70,model,proven_best_model
+2026,observed,winner,139,192,0.72395833,126,130,0,"Team market residual, 2025–26, no decay, prior 2, multiplier 1",False
+2026,observed,spread,116,193,0.60103627,95,100,20,"Archive calibrated Huber/Ridge, market confidence ≤52.5%, half-market fallback",False
+2026,observed,total,112,193,0.58031088,105,101,24,"Earlier-week market-offset probability calibration, penalty 16",False
+2026,certified,winner,138,191,0.72251309,125,129,0,"Team market residual, 2025–26, no decay, prior 2, multiplier 1",False
+2026,certified,spread,108,178,0.60674157,86,91,17,"Archive calibrated Huber/Ridge, market confidence ≤52.5%, half-market fallback",False
+2026,certified,total,101,175,0.57714286,92,89,22,"Earlier-week market-offset probability calibration, penalty 16",False
