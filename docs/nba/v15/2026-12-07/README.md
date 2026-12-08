@@ -4,6 +4,8 @@
 
 [Latest pregame board](../owner-runs/current-board.md) · [December 7–14 picks, clocks and missing inputs](full-eight-day-slate.csv) · [337-game validation, Miami settlement and registered receiving tests](validation-0246/README.md)
 
+The [7:18 p.m. Pacific board](pregame-history/0318z-odds-api/README.md) records six new selections. Quotes were observed at 03:18:04 UTC, model sides were issued at 03:18:17 UTC, and the picks reached the main branch at 03:20:24 UTC. [Publication receipt](pregame-history/0318z-odds-api/public-main.json)
+
 The archived [6:53 p.m. Pacific edition](pregame-history/0253z-odds-api/README.md) recorded 6 new picks, 18 previously priced winners, 12 frozen pre-tip originals and 99 missing selections. The [5:03 p.m. edition](pregame-history/0103z-odds-api/source.json) remains available.
 
 [Current 337-final matched scorecard](validation-0246/matched-scorecard.md) · [All 337 completed games](validation-0246/completed-fixture-coverage.csv) · [Qualified owner release and launch command](qualified-ab55b1d0977d.md)
