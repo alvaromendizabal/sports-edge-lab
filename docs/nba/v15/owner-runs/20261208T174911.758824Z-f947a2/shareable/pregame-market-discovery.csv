@@ -1,0 +1,256 @@
+game_id,away_team,home_team,market,provider_event_id,paired_strikes,selected_sid,missing_input
+0022601229,Boston Celtics,Atlanta Hawks,winner,d227a4aed470de9d15141e0e5fd3191e,1,KXNBAGAME-26DEC08BOSATL-ATL,
+0022601229,Boston Celtics,Atlanta Hawks,spread,d227a4aed470de9d15141e0e5fd3191e,24,KXNBASPREAD-26DEC08BOSATL-BOS6,
+0022601229,Boston Celtics,Atlanta Hawks,total,d227a4aed470de9d15141e0e5fd3191e,24,KXNBATOTAL-26DEC08BOSATL-217,
+0022601230,San Antonio Spurs,Memphis Grizzlies,winner,c3b57d1696c9a70238a581ec77f73205,1,KXNBAGAME-26DEC08SASMEM-MEM,
+0022601230,San Antonio Spurs,Memphis Grizzlies,spread,c3b57d1696c9a70238a581ec77f73205,29,KXNBASPREAD-26DEC08SASMEM-SAS10,
+0022601230,San Antonio Spurs,Memphis Grizzlies,total,c3b57d1696c9a70238a581ec77f73205,21,KXNBATOTAL-26DEC08SASMEM-219,
+0022601216,New York Knicks,Charlotte Hornets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601216,New York Knicks,Charlotte Hornets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601216,New York Knicks,Charlotte Hornets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601217,Chicago Bulls,Orlando Magic,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601217,Chicago Bulls,Orlando Magic,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601217,Chicago Bulls,Orlando Magic,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601218,Indiana Pacers,Washington Wizards,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601218,Indiana Pacers,Washington Wizards,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601218,Indiana Pacers,Washington Wizards,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601227,Detroit Pistons,Philadelphia 76ers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601227,Detroit Pistons,Philadelphia 76ers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601227,Detroit Pistons,Philadelphia 76ers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601219,New Orleans Pelicans,Brooklyn Nets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601219,New Orleans Pelicans,Brooklyn Nets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601219,New Orleans Pelicans,Brooklyn Nets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601220,Cleveland Cavaliers,Miami Heat,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601220,Cleveland Cavaliers,Miami Heat,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601220,Cleveland Cavaliers,Miami Heat,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601221,Toronto Raptors,Milwaukee Bucks,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601221,Toronto Raptors,Milwaukee Bucks,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601221,Toronto Raptors,Milwaukee Bucks,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601228,Portland Trail Blazers,Dallas Mavericks,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601228,Portland Trail Blazers,Dallas Mavericks,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601228,Portland Trail Blazers,Dallas Mavericks,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601222,Oklahoma City Thunder,Phoenix Suns,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601222,Oklahoma City Thunder,Phoenix Suns,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601222,Oklahoma City Thunder,Phoenix Suns,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601223,Denver Nuggets,Golden State Warriors,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601223,Denver Nuggets,Golden State Warriors,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601223,Denver Nuggets,Golden State Warriors,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601224,Utah Jazz,Los Angeles Lakers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601224,Utah Jazz,Los Angeles Lakers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601224,Utah Jazz,Los Angeles Lakers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601225,Minnesota Timberwolves,Sacramento Kings,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601225,Minnesota Timberwolves,Sacramento Kings,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601225,Minnesota Timberwolves,Sacramento Kings,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601226,Houston Rockets,Los Angeles Clippers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601226,Houston Rockets,Los Angeles Clippers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022601226,Houston Rockets,Los Angeles Clippers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0062600001,,,winner,,0,,Official participants unassigned
+0062600001,,,spread,,0,,Official participants unassigned
+0062600001,,,total,,0,,Official participants unassigned
+0022600341,Milwaukee Bucks,Memphis Grizzlies,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600341,Milwaukee Bucks,Memphis Grizzlies,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600341,Milwaukee Bucks,Memphis Grizzlies,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600342,Charlotte Hornets,Washington Wizards,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600342,Charlotte Hornets,Washington Wizards,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600342,Charlotte Hornets,Washington Wizards,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600343,Orlando Magic,Philadelphia 76ers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600343,Orlando Magic,Philadelphia 76ers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600343,Orlando Magic,Philadelphia 76ers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600344,Golden State Warriors,Cleveland Cavaliers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600344,Golden State Warriors,Cleveland Cavaliers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600344,Golden State Warriors,Cleveland Cavaliers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600345,New York Knicks,Miami Heat,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600345,New York Knicks,Miami Heat,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600345,New York Knicks,Miami Heat,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600346,Minnesota Timberwolves,Phoenix Suns,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600346,Minnesota Timberwolves,Phoenix Suns,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600346,Minnesota Timberwolves,Phoenix Suns,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600347,Denver Nuggets,Utah Jazz,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600347,Denver Nuggets,Utah Jazz,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600347,Denver Nuggets,Utah Jazz,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600348,Atlanta Hawks,Portland Trail Blazers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600348,Atlanta Hawks,Portland Trail Blazers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600348,Atlanta Hawks,Portland Trail Blazers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600349,Boston Celtics,Brooklyn Nets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600349,Boston Celtics,Brooklyn Nets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600349,Boston Celtics,Brooklyn Nets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600350,Toronto Raptors,Oklahoma City Thunder,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600350,Toronto Raptors,Oklahoma City Thunder,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600350,Toronto Raptors,Oklahoma City Thunder,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600351,Detroit Pistons,Indiana Pacers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600351,Detroit Pistons,Indiana Pacers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600351,Detroit Pistons,Indiana Pacers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600352,Houston Rockets,Chicago Bulls,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600352,Houston Rockets,Chicago Bulls,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600352,Houston Rockets,Chicago Bulls,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600353,Los Angeles Clippers,San Antonio Spurs,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600353,Los Angeles Clippers,San Antonio Spurs,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600353,Los Angeles Clippers,San Antonio Spurs,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600354,New Orleans Pelicans,Sacramento Kings,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600354,New Orleans Pelicans,Sacramento Kings,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600354,New Orleans Pelicans,Sacramento Kings,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600355,Toronto Raptors,Charlotte Hornets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600355,Toronto Raptors,Charlotte Hornets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600355,Toronto Raptors,Charlotte Hornets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600356,Brooklyn Nets,Detroit Pistons,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600356,Brooklyn Nets,Detroit Pistons,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600356,Brooklyn Nets,Detroit Pistons,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600357,Philadelphia 76ers,Orlando Magic,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600357,Philadelphia 76ers,Orlando Magic,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600357,Philadelphia 76ers,Orlando Magic,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600358,Washington Wizards,Boston Celtics,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600358,Washington Wizards,Boston Celtics,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600358,Washington Wizards,Boston Celtics,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600359,Miami Heat,Chicago Bulls,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600359,Miami Heat,Chicago Bulls,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600359,Miami Heat,Chicago Bulls,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600360,Milwaukee Bucks,Dallas Mavericks,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600360,Milwaukee Bucks,Dallas Mavericks,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600360,Milwaukee Bucks,Dallas Mavericks,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600361,Golden State Warriors,Memphis Grizzlies,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600361,Golden State Warriors,Memphis Grizzlies,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600361,Golden State Warriors,Memphis Grizzlies,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600362,New York Knicks,Houston Rockets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600362,New York Knicks,Houston Rockets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600362,New York Knicks,Houston Rockets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600363,Atlanta Hawks,Phoenix Suns,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600363,Atlanta Hawks,Phoenix Suns,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600363,Atlanta Hawks,Phoenix Suns,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600364,Minnesota Timberwolves,Utah Jazz,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600364,Minnesota Timberwolves,Utah Jazz,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600364,Minnesota Timberwolves,Utah Jazz,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600365,New Orleans Pelicans,Los Angeles Lakers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600365,New Orleans Pelicans,Los Angeles Lakers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600365,New Orleans Pelicans,Los Angeles Lakers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600366,San Antonio Spurs,Cleveland Cavaliers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600366,San Antonio Spurs,Cleveland Cavaliers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600366,San Antonio Spurs,Cleveland Cavaliers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600367,Denver Nuggets,Portland Trail Blazers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600367,Denver Nuggets,Portland Trail Blazers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600367,Denver Nuggets,Portland Trail Blazers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600368,Washington Wizards,Boston Celtics,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600368,Washington Wizards,Boston Celtics,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600368,Washington Wizards,Boston Celtics,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600369,Los Angeles Clippers,Charlotte Hornets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600369,Los Angeles Clippers,Charlotte Hornets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600369,Los Angeles Clippers,Charlotte Hornets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600370,Phoenix Suns,Detroit Pistons,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600370,Phoenix Suns,Detroit Pistons,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600370,Phoenix Suns,Detroit Pistons,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600371,Golden State Warriors,Indiana Pacers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600371,Golden State Warriors,Indiana Pacers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600371,Golden State Warriors,Indiana Pacers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600372,Cleveland Cavaliers,Orlando Magic,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600372,Cleveland Cavaliers,Orlando Magic,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600372,Cleveland Cavaliers,Orlando Magic,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600373,Dallas Mavericks,Brooklyn Nets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600373,Dallas Mavericks,Brooklyn Nets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600373,Dallas Mavericks,Brooklyn Nets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600374,San Antonio Spurs,Toronto Raptors,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600374,San Antonio Spurs,Toronto Raptors,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600374,San Antonio Spurs,Toronto Raptors,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600375,Utah Jazz,Chicago Bulls,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600375,Utah Jazz,Chicago Bulls,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600375,Utah Jazz,Chicago Bulls,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600376,Miami Heat,Memphis Grizzlies,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600376,Miami Heat,Memphis Grizzlies,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600376,Miami Heat,Memphis Grizzlies,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600377,New York Knicks,New Orleans Pelicans,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600377,New York Knicks,New Orleans Pelicans,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600377,New York Knicks,New Orleans Pelicans,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600378,Sacramento Kings,Oklahoma City Thunder,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600378,Sacramento Kings,Oklahoma City Thunder,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600378,Sacramento Kings,Oklahoma City Thunder,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600379,Milwaukee Bucks,Houston Rockets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600379,Milwaukee Bucks,Houston Rockets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600379,Milwaukee Bucks,Houston Rockets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600380,Los Angeles Lakers,Minnesota Timberwolves,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600380,Los Angeles Lakers,Minnesota Timberwolves,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600380,Los Angeles Lakers,Minnesota Timberwolves,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600381,Portland Trail Blazers,Indiana Pacers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600381,Portland Trail Blazers,Indiana Pacers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600381,Portland Trail Blazers,Indiana Pacers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600382,Dallas Mavericks,Philadelphia 76ers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600382,Dallas Mavericks,Philadelphia 76ers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600382,Dallas Mavericks,Philadelphia 76ers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600383,Atlanta Hawks,Denver Nuggets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600383,Atlanta Hawks,Denver Nuggets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600383,Atlanta Hawks,Denver Nuggets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600384,Oklahoma City Thunder,Charlotte Hornets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600384,Oklahoma City Thunder,Charlotte Hornets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600384,Oklahoma City Thunder,Charlotte Hornets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600385,Los Angeles Clippers,Miami Heat,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600385,Los Angeles Clippers,Miami Heat,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600385,Los Angeles Clippers,Miami Heat,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600386,New York Knicks,Washington Wizards,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600386,New York Knicks,Washington Wizards,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600386,New York Knicks,Washington Wizards,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600387,Utah Jazz,Boston Celtics,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600387,Utah Jazz,Boston Celtics,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600387,Utah Jazz,Boston Celtics,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600388,Orlando Magic,Brooklyn Nets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600388,Orlando Magic,Brooklyn Nets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600388,Orlando Magic,Brooklyn Nets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600389,Cleveland Cavaliers,Detroit Pistons,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600389,Cleveland Cavaliers,Detroit Pistons,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600389,Cleveland Cavaliers,Detroit Pistons,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600390,Golden State Warriors,Toronto Raptors,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600390,Golden State Warriors,Toronto Raptors,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600390,Golden State Warriors,Toronto Raptors,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600391,Houston Rockets,Memphis Grizzlies,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600391,Houston Rockets,Memphis Grizzlies,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600391,Houston Rockets,Memphis Grizzlies,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600392,Phoenix Suns,Milwaukee Bucks,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600392,Phoenix Suns,Milwaukee Bucks,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600392,Phoenix Suns,Milwaukee Bucks,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600393,Los Angeles Lakers,Minnesota Timberwolves,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600393,Los Angeles Lakers,Minnesota Timberwolves,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600393,Los Angeles Lakers,Minnesota Timberwolves,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600394,Sacramento Kings,New Orleans Pelicans,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600394,Sacramento Kings,New Orleans Pelicans,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600394,Sacramento Kings,New Orleans Pelicans,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600395,Chicago Bulls,San Antonio Spurs,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600395,Chicago Bulls,San Antonio Spurs,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600395,Chicago Bulls,San Antonio Spurs,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600396,Portland Trail Blazers,Charlotte Hornets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600396,Portland Trail Blazers,Charlotte Hornets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600396,Portland Trail Blazers,Charlotte Hornets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600397,Orlando Magic,Atlanta Hawks,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600397,Orlando Magic,Atlanta Hawks,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600397,Orlando Magic,Atlanta Hawks,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600398,Chicago Bulls,Dallas Mavericks,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600398,Chicago Bulls,Dallas Mavericks,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600398,Chicago Bulls,Dallas Mavericks,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600399,Los Angeles Lakers,Denver Nuggets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600399,Los Angeles Lakers,Denver Nuggets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600399,Los Angeles Lakers,Denver Nuggets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600400,Washington Wizards,Brooklyn Nets,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600400,Washington Wizards,Brooklyn Nets,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600400,Washington Wizards,Brooklyn Nets,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600401,Houston Rockets,Toronto Raptors,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600401,Houston Rockets,Toronto Raptors,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600401,Houston Rockets,Toronto Raptors,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600402,Phoenix Suns,Memphis Grizzlies,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600402,Phoenix Suns,Memphis Grizzlies,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600402,Phoenix Suns,Memphis Grizzlies,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600403,Utah Jazz,Cleveland Cavaliers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600403,Utah Jazz,Cleveland Cavaliers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600403,Utah Jazz,Cleveland Cavaliers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600404,Sacramento Kings,Miami Heat,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600404,Sacramento Kings,Miami Heat,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600404,Sacramento Kings,Miami Heat,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600405,Oklahoma City Thunder,Atlanta Hawks,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600405,Oklahoma City Thunder,Atlanta Hawks,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600405,Oklahoma City Thunder,Atlanta Hawks,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600406,San Antonio Spurs,New Orleans Pelicans,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600406,San Antonio Spurs,New Orleans Pelicans,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600406,San Antonio Spurs,New Orleans Pelicans,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600407,Detroit Pistons,Boston Celtics,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600407,Detroit Pistons,Boston Celtics,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600407,Detroit Pistons,Boston Celtics,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600408,Golden State Warriors,Milwaukee Bucks,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600408,Golden State Warriors,Milwaukee Bucks,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600408,Golden State Warriors,Milwaukee Bucks,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600409,Indiana Pacers,Los Angeles Clippers,winner,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600409,Indiana Pacers,Los Angeles Clippers,spread,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs
+0022600409,Indiana Pacers,Los Angeles Clippers,total,,0,,No matching The Odds API event in the NBA directory and requested date windows or retained IDs

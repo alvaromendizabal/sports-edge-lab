@@ -1,0 +1,35 @@
+{
+  "base_model_refits": 0,
+  "canonical_promotion": false,
+  "distinct_native_menu_digests_reopened": 676,
+  "earlier_official_games": 2643,
+  "held_policy_decisions": 15669,
+  "independent_new_issues": 0,
+  "matched_line_panel_games": 1741,
+  "official_finals": 340,
+  "output_sha256": {
+    "bracket-tail-held.csv.gz": "a5d05f326c901d4e1abf62aa9b683486dca7e9816e307eb1348be9dda5e3cb30",
+    "shareable/bracket-tail-scorecards.csv": "786c375b729403bf00917ee48b05031d0c3fd9963e663b1e012f2185e532cef8",
+    "shareable/bracket-tail-week-locks.csv": "2f29a1f1ad68f3d45ca3d165b34aea3af81b3663e6bc0a7e65ae84199f256fa9"
+  },
+  "proven_best": null,
+  "registration": "NBA_V15_NCAA185_FBS186_STRICT_BRACKET_TAIL_R1",
+  "scorecards": 54,
+  "source_inputs_sha256": {
+    "available_menu_digests": "06069b5582878e7bd440f835f67c15ed2d55a720f1e9a75d8f499b2c77561965",
+    "earlier_official_scores": "018f3baf749289e8b2c2deb85aab95a51a76c6484cc4f12c0409bf2efd3b0078",
+    "fixture_census.jsonl.gz": "1a0e59cdf338220f36d840fad95ec1e71a0a83349b8509e2686a4c67ba705fd1",
+    "late-nfl-decisions.zip": "0262802f09117155a3bdce09ce01090c23cf01f9ad4911408d2e90038aba5cea",
+    "native_neighbors_decisions.jsonl.gz": "ec395facdffef24cadbdca7807e61cb10d9f4b5082a24a5738071d8275eb1698",
+    "odds_snapshot_displayed_winner_fixtures.csv": "5ffa7a0d411070e24aec355677944d18e44b51730511ffe5bfa9742ac47678eb",
+    "odds_snapshot_fixtures.csv": "2c53a1c3ae1da4fb1cdfcb16da3694a2d7786ce1d4c9e759f0e8d5f05ca37035",
+    "register-165-decisions.csv.gz": "de56fe5f2fc475bb16b3aaae699371e8061aa8a135c30e8287e8b77b117a74ba",
+    "registration": "e777bcead749ee3dc1333f4341b2028b430b7b498e64b463edc519284e02bcb2",
+    "score-tail-165-decisions.csv.gz": "7093855d33af039b086533f76abcecc0333d5de8e268a14b75571140d2051c59",
+    "score-tail-165-witnesses.csv.gz": "49460ed07f4feb784f9ed348ceb25d442be8451797d7a5105445325a58a057b8",
+    "settlement_ledger.jsonl.gz": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+    "target_manifest.jsonl.gz": "ff3844a7b917d22a02808552f0d505cfe50b7188f67ecda3ee619169a080530c"
+  },
+  "source_registry_through": 187,
+  "week_locks": 44
+}
