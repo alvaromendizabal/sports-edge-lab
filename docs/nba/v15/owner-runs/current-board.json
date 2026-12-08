@@ -1,19 +1,19 @@
 {
-  "board_generated_utc": "2026-12-08T05:40:40.190669+00:00",
+  "board_generated_utc": "2026-12-08T06:23:00.402432+00:00",
   "day": "2026-12-07",
   "public_offer_scope": "Issued selections only; coverage counts include all inspected pairs.",
   "sha256": {
-    "following-week-markets.csv": "4bc42066ca22b7358c7ef234e15e38464e07db4b1a6479c19da9827cfd574b82",
-    "following-week.csv": "0bc08a82ca04fce1aba739e08b6c0d085587f0c61b4e88514690725a0c852854",
-    "following-week.md": "35912cdd2c5bc42cd02101b71429008964668aacb2ec57d716b4a68dd4015569",
-    "full-eight-day-slate.csv": "d3e1bc15d8664f1c210f6696716bf529bf15d4307e631cc35a7a1787ed59e432",
-    "pregame-discovery-summary.json": "c51d59de698ee75857279366f178d1513bb1adafa00f3c781937328973c3ac50",
-    "pregame-market-discovery.csv": "1c2bbca070ed0251c78ceb44706c2e779289022a2e664512f882a9471747f38f",
-    "upcoming-markets.csv": "724c25019eb6a953f8a1638f531c2ebe8bd111e9808f33a72c3ffc92384c3aae",
-    "upcoming.csv": "3d0b52f1111b96cafe48b8fe9800dfa51d3968d606fb795e06fc92d0bf0eeb8d",
-    "upcoming.md": "e840c6f6e359c16fb048b7083de218ec37b576d211e714072500e9b95a915b4a"
+    "following-week-markets.csv": "a1be16d1228894323bc6cf055632d89d37199be4e970f097d198242b8d118206",
+    "following-week.csv": "7ce72cc9f1c73d066cbf6f5b0688d05ff2190357f0a3e0ba788d96ed33105672",
+    "following-week.md": "f74811ef967dee155fcd8e43bddf1c999e41ca94ee9df0b23013157778f5f9bc",
+    "full-eight-day-slate.csv": "4a5383a6862ea21e48f7b3533edf45ba2d161c5e69198258224c6d9c1361bbe0",
+    "pregame-discovery-summary.json": "d5489cf8a5aa101e39d61a4564355282e10a85244410064a9ce59b22e479689a",
+    "pregame-market-discovery.csv": "6a87577608d9ad7206096dc8b11d7a5983cc77d29712e7576952e5d13639cffa",
+    "upcoming-markets.csv": "39d18ca568f71e93788264cda89d275e0701c151d07ea5bbb7aa66b7d9982573",
+    "upcoming.csv": "4150f72b2e0ca466f126109e12a33a59961f4a92cf8360550f1ee5a656cd950a",
+    "upcoming.md": "6609d4baa4528a66106971ec6ec2b1eadb7ed829b04e037c854591e2ccd6614b"
   },
-  "source": "20261208T054038125152Z",
+  "source": "20261208T062252.803721Z-ad20bc",
   "summaries": {
     "following-week": {
       "current": 0,
