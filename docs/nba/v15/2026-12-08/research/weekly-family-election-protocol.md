@@ -1,0 +1,8 @@
+# Weekly archive family election for NBA 2026–27
+
+The 2026–27 season aggregates were already visible when this retrospective protocol was written. Its outputs are walk-forward validation. The rule has no original pregame issue claim.
+
+1. For each market, use the 2025–26 observed T−15 native cohort. Nominate one eligible chronological-replay B101 archive member per model family on full-cohort correct count, then on direct coverage and immutable member ID. Require at least one earlier direct decision. Exclude negative controls. Freeze these nominees for the whole 2026–27 evaluation.
+2. Reprice the same saved members on each identical 2026–27 exact-observed or latest pre-cutoff Kalshi contract. Evaluate recorded-pregame and chronological archive availability separately. A member lacking a usable archived value takes the matched Kalshi side.
+3. At each Monday 00:00 America/Los_Angeles lock, count only current-season graded prior games with positively witnessed settlement before lock and a prior cutoff. With fewer than 32 such games, use the earlier season’s champion. Thereafter, elect the nominee with most prior correct, resolving ties with the nomination ranking and member ID. Also evaluate a fixed majority of the nominated families, using the matched Kalshi side on a tie. Kalshi alone is published as a paired control.
+4. Publish all weekly results and the prior observations available at each lock. Do not use the held week to choose a member. Rate each policy across every graded contract. A record from this replay cannot establish a fresh prospective win or a market-wide price optimum.
