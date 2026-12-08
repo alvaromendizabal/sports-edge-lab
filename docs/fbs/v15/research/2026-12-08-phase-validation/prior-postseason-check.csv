@@ -1,0 +1,6 @@
+season,panel,market,selector,policy,census,graded,missing,correct,wrong,kalshi_correct,model_only,kalshi_only,direct,fallback,market_control_component,wilson95_low,wilson95_high,more_for_70_on_graded
+2025,native certified or established,winner,regular,Equal blend of pairwise curve and control,44,44,0,27,17,27,0,0,40,4,0,0.466236,0.742788,4
+2025,native certified or established,spread,regular,Pairwise market curve,32,32,0,18,14,17,4,3,31,1,0,0.393256,0.718347,5
+2025,native certified or established,total,regular,Shorter-payout control,35,35,0,17,18,17,0,0,35,0,1,0.329942,0.644312,8
+2025,native observed,spread,regular,Pairwise market curve,43,43,0,22,21,19,7,4,41,2,0,0.367523,0.653826,9
+2025,native observed,total,regular,Shorter-payout control,43,43,0,19,24,19,0,0,43,0,1,0.304333,0.588924,12
