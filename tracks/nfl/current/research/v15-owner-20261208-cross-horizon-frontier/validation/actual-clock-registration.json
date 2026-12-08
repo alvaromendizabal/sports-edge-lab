@@ -1,0 +1,9 @@
+{
+  "id": "NFL_V15_FIXED_GROUPED_FRONTIER_ACTUAL_OBSERVATION_CLOCK_R1",
+  "parent": "fe48f0d46614a26731ca413a3c0a20a8eb169aea",
+  "new_outcomes_seen": false,
+  "previously_exposed_2026": true,
+  "scope": "Apply the same unaltered new fixed/past-settled forecast settings to two independent receiving panels. Closest actual authenticated pregame quote to nominal time, and latest available at/before nominal first with closest available pregame contract fallback. These are separate from strict primary deadline eligibility and retrospectively target-locked sport-only diagnostics. Each has 193 regular fixtures per market before a winner tie.",
+  "clock": "All sport features, earlier native-market transfer and own prices must be available no later than that row’s actual observed quote, itself strictly before kickoff. Record nominal target, signed delay and actual decision clock. Train and select strictly on earlier NFL weeks whose settlements predate the earliest held quote/weekly lock. Equal observation/game deduplication across nominal windows; each training fixture sums to weight one.",
+  "ranking": "Same immutable parent controls and new candidate configurations, donor 233 fixed original/inverse and past-settled direction. Publish distinct per-market ranked decisions and constituent source coverage for each lane, explicit later-than-nominal counts, control and policy gains, prior-week elections, no independent forward settlements. No new grid tuning based on earlier outcomes."
+}
