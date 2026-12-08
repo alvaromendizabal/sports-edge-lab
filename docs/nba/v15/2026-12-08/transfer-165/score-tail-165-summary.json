@@ -1,0 +1,30 @@
+{
+  "archive_observation_utc": "2026-12-07T02:14:11Z",
+  "base_refits": 0,
+  "corroborated_finals": 333,
+  "dated_official_finals": 333,
+  "decisions": 8268,
+  "denominator_note": "Overlapping market panels and policies; each scorecard uses one held signed contract per game.",
+  "independent_new_issues": 0,
+  "input_sha256": {
+    "dated_official_finals": "9bccebd7b74db6cd5e7573cbd1986e111a1518bd29afec88cdbf3945fd50b61c",
+    "odds_snapshot_displayed_winner_fixtures.csv": "383024217112c11ab878816711c706cbb2d4fd25f29616c4beaad0d4b7ee55cb",
+    "odds_snapshot_fixtures.csv": "ecbd634dc3a9d870325e4283f056a70dd856c5a92eb0239eeb2d1ab0bd05be08",
+    "registration": "768711039308aea628e4890a9602c5ca31838255c0b00151a7345778674d2804",
+    "settlement_ledger.jsonl.gz": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+    "target_manifest.jsonl.gz": "4cade5a749fda0da8fdd88229b0c26db322b0de455e4071f3b7cfe67f1111f74",
+    "v15_frozen_picks.jsonl.gz": "859007a22c568919107f77fbd5f00f6b9f71f36fe358c4db36b1c63eb6b0630d"
+  },
+  "issue_class": "previously exposed retrospective validation; all score histories and sides frozen for their stated clock",
+  "original_deployed_votes": 7,
+  "output_sha256": {
+    "score-tail-165-decisions.csv.gz": "76d190bc044d18ad32272ac256e21e386b7b95108fec80b728fbbb34de3ab970",
+    "score-tail-165-witnesses.csv.gz": "317df686a64da18a88088141b68f424273e49b2251af854a24224bbe371a2522",
+    "shareable/score-tail-165-scorecards.csv": "26e6e2423811348a0d9fdb084a8675a746715f74cb1eb474d7e672cccf23426e",
+    "shareable/score-tail-165-weekly-locks.csv": "14fb864f1fa23dfd96e0e2af18ab0bba74d4459a2ef9f6be85588d954dac563f"
+  },
+  "registration": "NBA_V15_FBS173_CORROBORATED_TAIL_R1",
+  "scoreboard_commit": "9c5a2ccbb510c0ebb8caf4d46fa51045f129ecff",
+  "scorecards": 27,
+  "weeks_with_eligible_history": 1
+}
