@@ -1,0 +1,10 @@
+{
+  "id": "NCAA_V15_FBS169_DATED_PRIOR_OUTCOME_SENSITIVITY_R1",
+  "parent_registration": "c6b26ff2cf9ad2781a60beea7c9d62e95ae75317",
+  "league": "NCAAM",
+  "market": "spread",
+  "reason": "Original prior-phase decision was adaptive for the regular and equally weighted phase arms. Restricting historical choices to a dated official score publication before the phase deadline selects the half-fixed market curve in both. This is the sole changed league/market and the sole new policy evaluation in this audit.",
+  "held": "Freeze the already identified previous-season choice, run the saved 2026–27 signed half-fixed-market votes and original adaptive votes on the same native certified, native observed, and provider panels. Retain control fallback, every contract and direct/fallback. Reuse the 16 unchanged historical selections; do not count their already available decisions twice. One new set of comparative votes per panel serves both changed arms. No retrospective side promotion or new current-season selector fit.",
+  "new_results_read_before_registration": false,
+  "selection_exposure": "Current season and fixed components had previous research exposure. Source availability gates documented; retrospective sensitivity does not establish a two-season historical champion."
+}
