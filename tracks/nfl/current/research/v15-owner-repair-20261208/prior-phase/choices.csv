@@ -1,0 +1,46 @@
+market,selector,candidate,regular_correct,regular_graded,playoff_correct,playoff_graded,criterion,chosen,latest_prior_settlement
+winner,regular season,shorter payout,90,134,4,4,45/67,True,2026-01-05T00:41:10.471091+00:00
+winner,regular season,Preseason scale / Curve,90,134,4,4,45/67,False,2026-01-05T00:41:10.471091+00:00
+winner,regular season,Event scale / Curve,90,134,4,4,45/67,False,2026-01-05T00:41:10.471091+00:00
+winner,regular season,Preseason scale / Half market,90,134,4,4,45/67,False,2026-01-05T00:41:10.471091+00:00
+winner,regular season,Event scale / Half market,90,134,4,4,45/67,False,2026-01-05T00:41:10.471091+00:00
+winner,playoffs,shorter payout,90,134,4,4,1,True,2026-01-18T01:19:34.056201+00:00
+winner,playoffs,Preseason scale / Curve,90,134,4,4,1,False,2026-01-18T01:19:34.056201+00:00
+winner,playoffs,Event scale / Curve,90,134,4,4,1,False,2026-01-18T01:19:34.056201+00:00
+winner,playoffs,Preseason scale / Half market,90,134,4,4,1,False,2026-01-18T01:19:34.056201+00:00
+winner,playoffs,Event scale / Half market,90,134,4,4,1,False,2026-01-18T01:19:34.056201+00:00
+winner,equal phases,shorter payout,90,134,4,4,56/67,True,2026-01-18T01:19:34.056201+00:00
+winner,equal phases,Preseason scale / Curve,90,134,4,4,56/67,False,2026-01-18T01:19:34.056201+00:00
+winner,equal phases,Event scale / Curve,90,134,4,4,56/67,False,2026-01-18T01:19:34.056201+00:00
+winner,equal phases,Preseason scale / Half market,90,134,4,4,56/67,False,2026-01-18T01:19:34.056201+00:00
+winner,equal phases,Event scale / Half market,90,134,4,4,56/67,False,2026-01-18T01:19:34.056201+00:00
+spread,regular season,shorter payout,71,135,6,11,71/135,True,2026-01-05T05:05:59.650001+00:00
+spread,regular season,Preseason scale / Curve,71,135,6,11,71/135,False,2026-01-05T05:05:59.650001+00:00
+spread,regular season,Event scale / Curve,71,135,6,11,71/135,False,2026-01-05T05:05:59.650001+00:00
+spread,regular season,Preseason scale / Half market,71,135,6,11,71/135,False,2026-01-05T05:05:59.650001+00:00
+spread,regular season,Event scale / Half market,71,135,6,11,71/135,False,2026-01-05T05:05:59.650001+00:00
+spread,playoffs,shorter payout,71,135,6,11,6/11,True,2026-02-09T03:38:02.893851+00:00
+spread,playoffs,Preseason scale / Curve,71,135,6,11,6/11,False,2026-02-09T03:38:02.893851+00:00
+spread,playoffs,Event scale / Curve,71,135,6,11,6/11,False,2026-02-09T03:38:02.893851+00:00
+spread,playoffs,Preseason scale / Half market,71,135,6,11,6/11,False,2026-02-09T03:38:02.893851+00:00
+spread,playoffs,Event scale / Half market,71,135,6,11,6/11,False,2026-02-09T03:38:02.893851+00:00
+spread,equal phases,shorter payout,71,135,6,11,1591/2970,True,2026-02-09T03:38:02.893851+00:00
+spread,equal phases,Preseason scale / Curve,71,135,6,11,1591/2970,False,2026-02-09T03:38:02.893851+00:00
+spread,equal phases,Event scale / Curve,71,135,6,11,1591/2970,False,2026-02-09T03:38:02.893851+00:00
+spread,equal phases,Preseason scale / Half market,71,135,6,11,1591/2970,False,2026-02-09T03:38:02.893851+00:00
+spread,equal phases,Event scale / Half market,71,135,6,11,1591/2970,False,2026-02-09T03:38:02.893851+00:00
+total,regular season,shorter payout,61,120,6,11,61/120,True,2026-01-05T05:06:09.387343+00:00
+total,regular season,Preseason scale / Curve,61,120,6,11,61/120,False,2026-01-05T05:06:09.387343+00:00
+total,regular season,Event scale / Curve,61,120,6,11,61/120,False,2026-01-05T05:06:09.387343+00:00
+total,regular season,Preseason scale / Half market,61,120,6,11,61/120,False,2026-01-05T05:06:09.387343+00:00
+total,regular season,Event scale / Half market,61,120,6,11,61/120,False,2026-01-05T05:06:09.387343+00:00
+total,playoffs,shorter payout,61,120,6,11,6/11,True,2026-02-09T03:43:03.722058+00:00
+total,playoffs,Preseason scale / Curve,61,120,6,11,6/11,False,2026-02-09T03:43:03.722058+00:00
+total,playoffs,Event scale / Curve,61,120,6,11,6/11,False,2026-02-09T03:43:03.722058+00:00
+total,playoffs,Preseason scale / Half market,61,120,6,11,6/11,False,2026-02-09T03:43:03.722058+00:00
+total,playoffs,Event scale / Half market,61,120,6,11,6/11,False,2026-02-09T03:43:03.722058+00:00
+total,equal phases,shorter payout,61,120,6,11,1391/2640,True,2026-02-09T03:43:03.722058+00:00
+total,equal phases,Preseason scale / Curve,61,120,6,11,1391/2640,False,2026-02-09T03:43:03.722058+00:00
+total,equal phases,Event scale / Curve,61,120,6,11,1391/2640,False,2026-02-09T03:43:03.722058+00:00
+total,equal phases,Preseason scale / Half market,61,120,6,11,1391/2640,False,2026-02-09T03:43:03.722058+00:00
+total,equal phases,Event scale / Half market,61,120,6,11,1391/2640,False,2026-02-09T03:43:03.722058+00:00

@@ -1,0 +1,37 @@
+market,population,method,timing,correct,graded,kalshi_correct,model_only,kalshi_only,accuracy,wilson_low,wilson_high,paired_week_delta_low,paired_week_delta_high,additional_to_70
+winner,observed,mandatory component,saved held-game component,137,192,130,8,1,0.713542,0.645895,0.772811,0.005618,0.072727,0
+winner,observed,allow market on ties,saved held-game component,137,192,130,8,1,0.713542,0.645895,0.772811,0.005618,0.072727,0
+winner,exact,mandatory component,saved held-game component,136,191,129,8,1,0.712042,0.644143,0.771579,0.005291,0.072539,0
+winner,exact,allow market on ties,saved held-game component,136,191,129,8,1,0.712042,0.644143,0.771579,0.005291,0.072539,0
+winner,certified,mandatory component,saved held-game component,136,191,129,8,1,0.712042,0.644143,0.771579,0.005291,0.072539,0
+winner,certified,allow market on ties,saved held-game component,136,191,129,8,1,0.712042,0.644143,0.771579,0.005291,0.072539,0
+winner,observed,mandatory component,all component parameters frozen by Monday,130,192,130,0,0,0.677083,0.60803,0.73919,0.0,0.0,5
+winner,observed,allow market on ties,all component parameters frozen by Monday,130,192,130,0,0,0.677083,0.60803,0.73919,0.0,0.0,5
+winner,exact,mandatory component,all component parameters frozen by Monday,129,191,129,0,0,0.675393,0.606098,0.737771,0.0,0.0,5
+winner,exact,allow market on ties,all component parameters frozen by Monday,129,191,129,0,0,0.675393,0.606098,0.737771,0.0,0.0,5
+winner,certified,mandatory component,all component parameters frozen by Monday,129,191,129,0,0,0.675393,0.606098,0.737771,0.0,0.0,5
+winner,certified,allow market on ties,all component parameters frozen by Monday,129,191,129,0,0,0.675393,0.606098,0.737771,0.0,0.0,5
+spread,observed,mandatory component,saved held-game component,105,193,100,21,16,0.544041,0.473599,0.612765,-0.057592,0.106796,31
+spread,observed,allow market on ties,saved held-game component,105,193,100,21,16,0.544041,0.473599,0.612765,-0.057592,0.106796,31
+spread,exact,mandatory component,saved held-game component,104,192,99,21,16,0.541667,0.471061,0.610638,-0.057895,0.105263,31
+spread,exact,allow market on ties,saved held-game component,104,192,99,21,16,0.541667,0.471061,0.610638,-0.057895,0.105263,31
+spread,certified,mandatory component,saved held-game component,94,178,91,22,19,0.52809,0.454936,0.600057,-0.081522,0.112426,31
+spread,certified,allow market on ties,saved held-game component,94,178,91,22,19,0.52809,0.454936,0.600057,-0.081522,0.112426,31
+spread,observed,mandatory component,all component parameters frozen by Monday,96,193,100,25,29,0.497409,0.427612,0.567308,-0.081731,0.042328,40
+spread,observed,allow market on ties,all component parameters frozen by Monday,96,193,100,25,29,0.497409,0.427612,0.567308,-0.081731,0.042328,40
+spread,exact,mandatory component,all component parameters frozen by Monday,95,192,99,25,29,0.494792,0.424871,0.564917,-0.080645,0.047619,40
+spread,exact,allow market on ties,all component parameters frozen by Monday,95,192,99,25,29,0.494792,0.424871,0.564917,-0.080645,0.047619,40
+spread,certified,mandatory component,all component parameters frozen by Monday,85,178,91,17,23,0.477528,0.405402,0.550604,-0.106145,0.045455,40
+spread,certified,allow market on ties,all component parameters frozen by Monday,85,178,91,17,23,0.477528,0.405402,0.550604,-0.106145,0.045455,40
+total,observed,mandatory component,saved held-game component,96,193,101,21,26,0.497409,0.427612,0.567308,-0.123457,0.062857,40
+total,observed,allow market on ties,saved held-game component,96,193,101,21,26,0.497409,0.427612,0.567308,-0.123457,0.062857,40
+total,exact,mandatory component,saved held-game component,96,192,101,21,26,0.5,0.429973,0.570027,-0.121053,0.06599,39
+total,exact,allow market on ties,saved held-game component,96,192,101,21,26,0.5,0.429973,0.570027,-0.121053,0.06599,39
+total,certified,mandatory component,saved held-game component,86,175,89,21,24,0.491429,0.418343,0.564882,-0.122093,0.083799,37
+total,certified,allow market on ties,saved held-game component,86,175,89,21,24,0.491429,0.418343,0.564882,-0.122093,0.083799,37
+total,observed,mandatory component,all component parameters frozen by Monday,100,193,101,24,25,0.518135,0.447977,0.587585,-0.08982,0.071429,36
+total,observed,allow market on ties,all component parameters frozen by Monday,100,193,101,24,25,0.518135,0.447977,0.587585,-0.08982,0.071429,36
+total,exact,mandatory component,all component parameters frozen by Monday,100,192,101,24,25,0.520833,0.450457,0.590392,-0.091398,0.074074,35
+total,exact,allow market on ties,all component parameters frozen by Monday,100,192,101,24,25,0.520833,0.450457,0.590392,-0.091398,0.074074,35
+total,certified,mandatory component,all component parameters frozen by Monday,91,175,89,24,22,0.52,0.446348,0.592793,-0.082353,0.098266,32
+total,certified,allow market on ties,all component parameters frozen by Monday,91,175,89,24,22,0.52,0.446348,0.592793,-0.082353,0.098266,32
