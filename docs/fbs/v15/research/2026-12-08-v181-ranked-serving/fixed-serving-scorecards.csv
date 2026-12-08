@@ -1,0 +1,13 @@
+market,cohort,policy,correct,incorrect,graded,matched_kalshi_correct,accuracy,wilson95_low,wilson95_high,direct_correct,direct_graded,fallback_correct,fallback_graded,model_only,kalshi_only,additional_correct_to_70
+winner,all eligible,forecast-only preseason stack,695,195,890,692,0.7808989,0.752548,0.806835,688,882,7,8,13,10,0
+spread,all eligible,conf_0525_kalshi__joint_margin_a57b871ec2a9,488,413,901,460,0.5416204,0.508978,0.57391,400,747,88,154,166,138,143
+total,all eligible,team_h84_s8_m2,480,421,901,447,0.5327414,0.500093,0.565111,473,888,7,13,187,154,151
+winner,selected quote exact T−15,forecast-only preseason stack,623,193,816,620,0.7634804,0.733132,0.79136,617,809,6,7,13,10,0
+spread,selected quote exact T−15,conf_0525_kalshi__joint_margin_a57b871ec2a9,486,411,897,458,0.541806,0.509091,0.574165,400,747,86,150,166,138,142
+total,selected quote exact T−15,team_h84_s8_m2,475,417,892,444,0.5325112,0.499699,0.565045,468,879,7,13,185,154,150
+winner,certified native exact selection,forecast-only preseason stack,623,193,816,620,0.7634804,0.733132,0.79136,617,809,6,7,13,10,0
+spread,certified native exact selection,conf_0525_kalshi__joint_margin_a57b871ec2a9,359,299,658,331,0.5455927,0.507393,0.583263,313,575,46,83,128,100,102
+total,certified native exact selection,team_h84_s8_m2,316,290,606,300,0.5214521,0.48167,0.560964,315,601,1,5,132,116,109
+winner,certified in all three markets,forecast-only preseason stack,362,109,471,357,0.7685775,0.728409,0.8044,356,464,6,7,11,6,0
+spread,certified in all three markets,conf_0525_kalshi__joint_margin_a57b871ec2a9,250,221,471,239,0.5307856,0.485649,0.575424,215,410,35,61,86,75,80
+total,certified in all three markets,team_h84_s8_m2,248,223,471,231,0.5265393,0.481415,0.571234,248,468,0,3,106,89,82

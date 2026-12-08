@@ -1,0 +1,124 @@
+market,policy,panel,correct,kalshi_correct,graded,direct,model_only,kalshi_only
+winner,fixed broad leader,observed,695,692,890,,13,10
+winner,fixed broad leader,market certified,623,620,816,,13,10
+winner,fixed broad leader,all three observed,695,692,890,,13,10
+winner,fixed broad leader,all three clock exact,614,611,806,,13,10
+winner,fixed broad leader,all three market certified,362,357,471,,11,6
+winner,fixed broad leader,all three within five minutes,681,678,876,,13,10
+spread,fixed broad leader,observed,488,460,901,,166,138
+spread,fixed broad leader,market certified,359,331,658,,128,100
+spread,fixed broad leader,all three observed,480,455,890,,163,138
+spread,fixed broad leader,all three clock exact,431,405,806,,151,125
+spread,fixed broad leader,all three market certified,250,239,471,,86,75
+spread,fixed broad leader,all three within five minutes,471,444,876,,162,135
+total,fixed broad leader,observed,480,447,901,,187,154
+total,fixed broad leader,market certified,316,300,606,,132,116
+total,fixed broad leader,all three observed,476,444,890,,184,152
+total,fixed broad leader,all three clock exact,431,400,806,,174,143
+total,fixed broad leader,all three market certified,248,231,471,,106,89
+total,fixed broad leader,all three within five minutes,469,438,876,,183,152
+winner,ridge expectation,observed,657,692,890,882,37,72
+winner,ridge expectation,market certified,585,620,816,809,37,72
+winner,ridge expectation,all three observed,657,692,890,882,37,72
+winner,ridge expectation,all three clock exact,577,611,806,799,37,71
+winner,ridge expectation,all three market certified,339,357,471,464,22,40
+winner,ridge expectation,all three within five minutes,643,678,876,868,37,72
+winner,ridge expectation,direct only,650,685,882,882,37,72
+spread,ridge expectation,observed,447,460,901,893,228,241
+spread,ridge expectation,market certified,324,331,658,650,168,175
+spread,ridge expectation,all three observed,445,455,890,882,226,236
+spread,ridge expectation,all three clock exact,399,405,806,799,206,212
+spread,ridge expectation,all three market certified,230,239,471,464,114,123
+spread,ridge expectation,all three within five minutes,440,444,876,868,225,229
+spread,ridge expectation,direct only,442,455,893,893,228,241
+total,ridge expectation,observed,423,447,901,893,194,218
+total,ridge expectation,market certified,283,300,606,598,133,150
+total,ridge expectation,all three observed,416,444,890,882,189,217
+total,ridge expectation,all three clock exact,371,400,806,799,172,201
+total,ridge expectation,all three market certified,212,231,471,464,97,116
+total,ridge expectation,all three within five minutes,409,438,876,868,186,215
+total,ridge expectation,direct only,420,444,893,893,194,218
+winner,ridge median,observed,659,692,890,882,35,68
+winner,ridge median,market certified,587,620,816,809,35,68
+winner,ridge median,all three observed,659,692,890,882,35,68
+winner,ridge median,all three clock exact,579,611,806,799,35,67
+winner,ridge median,all three market certified,340,357,471,464,22,39
+winner,ridge median,all three within five minutes,645,678,876,868,35,68
+winner,ridge median,direct only,652,685,882,882,35,68
+spread,ridge median,observed,450,460,901,893,228,238
+spread,ridge median,market certified,331,331,658,650,172,172
+spread,ridge median,all three observed,448,455,890,882,226,233
+spread,ridge median,all three clock exact,403,405,806,799,207,209
+spread,ridge median,all three market certified,236,239,471,464,119,122
+spread,ridge median,all three within five minutes,443,444,876,868,225,226
+spread,ridge median,direct only,445,455,893,893,228,238
+total,ridge median,observed,425,447,901,893,189,211
+total,ridge median,market certified,283,300,606,598,132,149
+total,ridge median,all three observed,419,444,890,882,185,210
+total,ridge median,all three clock exact,371,400,806,799,166,195
+total,ridge median,all three market certified,211,231,471,464,95,115
+total,ridge median,all three within five minutes,410,438,876,868,180,208
+total,ridge median,direct only,422,444,893,893,189,211
+winner,ridge settlement probability,observed,659,692,890,882,38,71
+winner,ridge settlement probability,market certified,587,620,816,809,38,71
+winner,ridge settlement probability,all three observed,659,692,890,882,38,71
+winner,ridge settlement probability,all three clock exact,579,611,806,799,38,70
+winner,ridge settlement probability,all three market certified,340,357,471,464,24,41
+winner,ridge settlement probability,all three within five minutes,645,678,876,868,38,71
+winner,ridge settlement probability,direct only,652,685,882,882,38,71
+spread,ridge settlement probability,observed,451,460,901,893,228,237
+spread,ridge settlement probability,market certified,332,331,658,650,172,171
+spread,ridge settlement probability,all three observed,449,455,890,882,226,232
+spread,ridge settlement probability,all three clock exact,404,405,806,799,207,208
+spread,ridge settlement probability,all three market certified,237,239,471,464,119,121
+spread,ridge settlement probability,all three within five minutes,444,444,876,868,225,225
+spread,ridge settlement probability,direct only,446,455,893,893,228,237
+total,ridge settlement probability,observed,424,447,901,893,188,211
+total,ridge settlement probability,market certified,282,300,606,598,131,149
+total,ridge settlement probability,all three observed,418,444,890,882,184,210
+total,ridge settlement probability,all three clock exact,370,400,806,799,165,195
+total,ridge settlement probability,all three market certified,211,231,471,464,95,115
+total,ridge settlement probability,all three within five minutes,409,438,876,868,179,208
+total,ridge settlement probability,direct only,421,444,893,893,188,211
+winner,2 original-model T120 roster,observed,692,692,890,5,0,0
+winner,2 original-model T120 roster,market certified,620,620,816,5,0,0
+winner,2 original-model T120 roster,all three observed,692,692,890,5,0,0
+winner,2 original-model T120 roster,all three clock exact,611,611,806,5,0,0
+winner,2 original-model T120 roster,all three market certified,357,357,471,5,0,0
+winner,2 original-model T120 roster,all three within five minutes,678,678,876,5,0,0
+winner,2 original-model T120 roster,direct only,4,4,5,5,0,0
+spread,2 original-model T120 roster,observed,459,460,901,5,1,2
+spread,2 original-model T120 roster,market certified,330,331,658,5,1,2
+spread,2 original-model T120 roster,all three observed,454,455,890,5,1,2
+spread,2 original-model T120 roster,all three clock exact,404,405,806,5,1,2
+spread,2 original-model T120 roster,all three market certified,238,239,471,5,1,2
+spread,2 original-model T120 roster,all three within five minutes,443,444,876,5,1,2
+spread,2 original-model T120 roster,direct only,3,4,5,5,1,2
+total,2 original-model T120 roster,observed,447,447,901,5,1,1
+total,2 original-model T120 roster,market certified,300,300,606,5,1,1
+total,2 original-model T120 roster,all three observed,444,444,890,5,1,1
+total,2 original-model T120 roster,all three clock exact,400,400,806,5,1,1
+total,2 original-model T120 roster,all three market certified,231,231,471,5,1,1
+total,2 original-model T120 roster,all three within five minutes,438,438,876,5,1,1
+total,2 original-model T120 roster,direct only,4,4,5,5,1,1
+winner,3 original-model T120 roster,observed,692,692,890,5,0,0
+winner,3 original-model T120 roster,market certified,620,620,816,5,0,0
+winner,3 original-model T120 roster,all three observed,692,692,890,5,0,0
+winner,3 original-model T120 roster,all three clock exact,611,611,806,5,0,0
+winner,3 original-model T120 roster,all three market certified,357,357,471,5,0,0
+winner,3 original-model T120 roster,all three within five minutes,678,678,876,5,0,0
+winner,3 original-model T120 roster,direct only,4,4,5,5,0,0
+spread,3 original-model T120 roster,observed,460,460,901,5,1,1
+spread,3 original-model T120 roster,market certified,331,331,658,5,1,1
+spread,3 original-model T120 roster,all three observed,455,455,890,5,1,1
+spread,3 original-model T120 roster,all three clock exact,405,405,806,5,1,1
+spread,3 original-model T120 roster,all three market certified,239,239,471,5,1,1
+spread,3 original-model T120 roster,all three within five minutes,444,444,876,5,1,1
+spread,3 original-model T120 roster,direct only,4,4,5,5,1,1
+total,3 original-model T120 roster,observed,446,447,901,5,0,1
+total,3 original-model T120 roster,market certified,299,300,606,5,0,1
+total,3 original-model T120 roster,all three observed,443,444,890,5,0,1
+total,3 original-model T120 roster,all three clock exact,399,400,806,5,0,1
+total,3 original-model T120 roster,all three market certified,230,231,471,5,0,1
+total,3 original-model T120 roster,all three within five minutes,437,438,876,5,0,1
+total,3 original-model T120 roster,direct only,3,4,5,5,0,1

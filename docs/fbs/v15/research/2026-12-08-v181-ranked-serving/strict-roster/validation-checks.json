@@ -1,0 +1,8 @@
+{
+  "predictions_unchanged_with_every_2026_settlement_reversed": 16152,
+  "input_sha256": "79c38ba191aecd27cd07e68798997154c421624e44d7ad84a0e9bf7fc7b356d0",
+  "registration_sha256": "862c21c11f9224c7fb3c11f2a40cc545e7c93c637dc5d0f1d5ead3a240658671",
+  "original_v148_last_modified_utc": "2026-12-04T23:21:09Z",
+  "source_github_donor_commit": "01800d69c5751d2cf8fb488e315bb1f3e6c3b863",
+  "original_numeric_future_issue_count": 0
+}
