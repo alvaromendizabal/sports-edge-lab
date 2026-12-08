@@ -1,0 +1,54 @@
+{
+  "source_git_register": "d5c0ac04763aa82dd14e96864095f77dbd684b58",
+  "source_records_reviewed": 142,
+  "late_receiving_results": [
+    {
+      "record": 135,
+      "id": "NCAA_V15_PRIOR_SEASONS_ALTERNATE_CURVE_RECEIVER_R1_NCAAM",
+      "source": "docs/ncaa/v15/research/2026-12-07-historical-curves/README.md",
+      "nfl_disposition": "Earlier basketball seasons receive the already-tested NFL alternate-menu family. Their basketball score scales are local."
+    },
+    {
+      "record": 136,
+      "id": "NCAA_V15_PRIOR_SEASONS_ALTERNATE_CURVE_RECEIVER_R1_NCAAW",
+      "source": "docs/ncaa/v15/research/2026-12-07-historical-curves/README.md",
+      "nfl_disposition": "Earlier basketball seasons receive the already-tested NFL alternate-menu family. Their basketball score scales are local."
+    },
+    {
+      "record": 137,
+      "id": "NCAA_V15_FBS172_PRIOR_SEASON_RECEIVER_R1_NCAAM",
+      "source": "docs/ncaa/v15/research/fbs172-frozen-prior-dec07/README.md",
+      "nfl_disposition": "Basketball receiving results for FBS V172. NFL’s independent prior-season selector is graded in this chapter."
+    },
+    {
+      "record": 138,
+      "id": "NCAA_V15_FBS172_PRIOR_SEASON_RECEIVER_R1_NCAAW",
+      "source": "docs/ncaa/v15/research/fbs172-frozen-prior-dec07/README.md",
+      "nfl_disposition": "Basketball receiving results for FBS V172. NFL’s independent prior-season selector is graded in this chapter."
+    },
+    {
+      "record": 139,
+      "id": "NCAA_V15_NATIVE_NEIGHBORS_KEY_NUMBERS_RECEIVER_20261207_NCAAM",
+      "source": "docs/ncaa/v15/research/2026-12-07-native-neighbors-and-score-tails/README.md",
+      "nfl_disposition": "Receives NFL_V15_NATIVE_NEIGHBORS_KEY_NUMBERS_R1, implemented by native_curve_v15.py in the verified NFL executable."
+    },
+    {
+      "record": 140,
+      "id": "NCAA_V15_TEAM_EMPIRICAL_TAIL_8_S5_RECEIVER_20261207_NCAAM",
+      "source": "docs/ncaa/v15/research/2026-12-07-native-neighbors-and-score-tails/README.md",
+      "nfl_disposition": "Receives NFL_TEAM_EMPIRICAL_TAIL_8_S5, implemented by cross_sport_v15.py in the verified NFL executable."
+    },
+    {
+      "record": 141,
+      "id": "NCAA_V15_NATIVE_NEIGHBORS_KEY_NUMBERS_RECEIVER_20261207_NCAAW",
+      "source": "docs/ncaa/v15/research/2026-12-07-native-neighbors-and-score-tails/README.md",
+      "nfl_disposition": "Receives NFL_V15_NATIVE_NEIGHBORS_KEY_NUMBERS_R1, implemented by native_curve_v15.py in the verified NFL executable."
+    },
+    {
+      "record": 142,
+      "id": "NCAA_V15_TEAM_EMPIRICAL_TAIL_8_S5_RECEIVER_20261207_NCAAW",
+      "source": "docs/ncaa/v15/research/2026-12-07-native-neighbors-and-score-tails/README.md",
+      "nfl_disposition": "Receives NFL_TEAM_EMPIRICAL_TAIL_8_S5, implemented by cross_sport_v15.py in the verified NFL executable."
+    }
+  ]
+}

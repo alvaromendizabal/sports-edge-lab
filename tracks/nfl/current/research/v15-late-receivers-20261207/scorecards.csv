@@ -1,0 +1,118 @@
+market,policy,population,graded,correct,control_correct,direct,model_only,control_only
+winner,control,observed,192,130,130,0,0,0
+winner,control,verified exact,191,129,129,0,0,0
+winner,control,market-wide certified,191,129,129,0,0,0
+winner,score,observed,192,122,130,192,14,22
+winner,score,verified exact,191,121,129,191,14,22
+winner,score,market-wide certified,191,121,129,191,14,22
+winner,intercept R16,observed,192,128,130,192,4,6
+winner,intercept R16,verified exact,191,127,129,191,4,6
+winner,intercept R16,market-wide certified,191,127,129,191,4,6
+winner,offset R4,observed,192,129,130,192,8,9
+winner,offset R4,verified exact,191,128,129,191,8,9
+winner,offset R4,market-wide certified,191,128,129,191,8,9
+winner,offset R16,observed,192,128,130,192,4,6
+winner,offset R16,verified exact,191,127,129,191,4,6
+winner,offset R16,market-wide certified,191,127,129,191,4,6
+winner,offset R64,observed,192,125,130,192,1,6
+winner,offset R64,verified exact,191,124,129,191,1,6
+winner,offset R64,market-wide certified,191,124,129,191,1,6
+winner,2025 frozen selector,observed,192,130,130,0,0,0
+winner,2025 frozen selector,verified exact,191,129,129,0,0,0
+winner,2025 frozen selector,market-wide certified,191,129,129,0,0,0
+winner,four means,observed,192,130,130,0,0,0
+winner,four means,verified exact,191,129,129,0,0,0
+winner,four means,market-wide certified,191,129,129,0,0,0
+winner,four paired,observed,192,130,130,0,0,0
+winner,four paired,verified exact,191,129,129,0,0,0
+winner,four paired,market-wide certified,191,129,129,0,0,0
+winner,four attack,observed,192,130,130,0,0,0
+winner,four attack,verified exact,191,129,129,0,0,0
+winner,four attack,market-wide certified,191,129,129,0,0,0
+winner,four defense,observed,192,130,130,0,0,0
+winner,four defense,verified exact,191,129,129,0,0,0
+winner,four defense,market-wide certified,191,129,129,0,0,0
+winner,two paired,observed,192,131,130,13,1,0
+winner,two paired,verified exact,191,130,129,13,1,0
+winner,two paired,market-wide certified,191,130,129,13,1,0
+winner,four paired half market,observed,192,130,130,0,0,0
+winner,four paired half market,verified exact,191,129,129,0,0,0
+winner,four paired half market,market-wide certified,191,129,129,0,0,0
+spread,control,observed,193,100,100,0,0,0
+spread,control,verified exact,192,99,99,0,0,0
+spread,control,market-wide certified,178,91,91,0,0,0
+spread,score,observed,193,90,100,193,40,50
+spread,score,verified exact,192,90,99,192,40,49
+spread,score,market-wide certified,178,83,91,178,36,44
+spread,intercept R16,observed,193,99,100,193,30,31
+spread,intercept R16,verified exact,192,98,99,192,30,31
+spread,intercept R16,market-wide certified,178,92,91,178,29,28
+spread,offset R4,observed,193,83,100,193,34,51
+spread,offset R4,verified exact,192,83,99,192,34,50
+spread,offset R4,market-wide certified,178,78,91,178,33,46
+spread,offset R16,observed,193,84,100,193,31,47
+spread,offset R16,verified exact,192,84,99,192,31,46
+spread,offset R16,market-wide certified,178,79,91,178,30,42
+spread,offset R64,observed,193,97,100,193,19,22
+spread,offset R64,verified exact,192,97,99,192,19,21
+spread,offset R64,market-wide certified,178,91,91,178,19,19
+spread,2025 frozen selector,observed,193,90,100,193,40,50
+spread,2025 frozen selector,verified exact,192,90,99,192,40,49
+spread,2025 frozen selector,market-wide certified,178,83,91,178,36,44
+spread,four means,observed,193,100,100,0,0,0
+spread,four means,verified exact,192,99,99,0,0,0
+spread,four means,market-wide certified,178,91,91,0,0,0
+spread,four paired,observed,193,100,100,0,0,0
+spread,four paired,verified exact,192,99,99,0,0,0
+spread,four paired,market-wide certified,178,91,91,0,0,0
+spread,four attack,observed,193,100,100,0,0,0
+spread,four attack,verified exact,192,99,99,0,0,0
+spread,four attack,market-wide certified,178,91,91,0,0,0
+spread,four defense,observed,193,100,100,0,0,0
+spread,four defense,verified exact,192,99,99,0,0,0
+spread,four defense,market-wide certified,178,91,91,0,0,0
+spread,two paired,observed,193,99,100,13,3,4
+spread,two paired,verified exact,192,98,99,13,3,4
+spread,two paired,market-wide certified,178,91,91,12,3,3
+spread,four paired half market,observed,193,100,100,0,0,0
+spread,four paired half market,verified exact,192,99,99,0,0,0
+spread,four paired half market,market-wide certified,178,91,91,0,0,0
+total,control,observed,193,101,101,0,0,0
+total,control,verified exact,192,101,101,0,0,0
+total,score,observed,193,90,101,193,42,53
+total,score,verified exact,192,90,101,192,42,53
+total,intercept R16,observed,193,104,101,193,28,25
+total,intercept R16,verified exact,192,104,101,192,28,25
+total,offset R4,observed,193,108,101,193,42,35
+total,offset R4,verified exact,192,108,101,192,42,35
+total,offset R16,observed,193,102,101,193,29,28
+total,offset R16,verified exact,192,102,101,192,29,28
+total,offset R64,observed,193,104,101,193,4,1
+total,offset R64,verified exact,192,104,101,192,4,1
+total,2025 frozen selector,observed,193,101,101,0,0,0
+total,2025 frozen selector,verified exact,192,101,101,0,0,0
+total,four means,observed,193,101,101,0,0,0
+total,four means,verified exact,192,101,101,0,0,0
+total,four paired,observed,193,101,101,0,0,0
+total,four paired,verified exact,192,101,101,0,0,0
+total,four attack,observed,193,101,101,0,0,0
+total,four attack,verified exact,192,101,101,0,0,0
+total,four defense,observed,193,101,101,0,0,0
+total,four defense,verified exact,192,101,101,0,0,0
+total,two paired,observed,193,102,101,13,5,4
+total,two paired,verified exact,192,102,101,13,5,4
+total,four paired half market,observed,193,101,101,0,0,0
+total,four paired half market,verified exact,192,101,101,0,0,0
+total,control,market-wide certified,175,89,89,0,0,0
+total,score,market-wide certified,175,82,89,175,40,47
+total,intercept R16,market-wide certified,175,93,89,175,27,23
+total,offset R4,market-wide certified,175,97,89,175,39,31
+total,offset R16,market-wide certified,175,91,89,175,27,25
+total,offset R64,market-wide certified,175,92,89,175,4,1
+total,2025 frozen selector,market-wide certified,175,89,89,0,0,0
+total,four means,market-wide certified,175,89,89,0,0,0
+total,four paired,market-wide certified,175,89,89,0,0,0
+total,four attack,market-wide certified,175,89,89,0,0,0
+total,four defense,market-wide certified,175,89,89,0,0,0
+total,two paired,market-wide certified,175,91,89,10,5,3
+total,four paired half market,market-wide certified,175,89,89,0,0,0
