@@ -9,22 +9,23 @@ The best observed 2026 results were 704/901 winners, 484/899 spreads and 478/900
 
 [Latest verified owner export](v15/owner-runs/README.md) · [Rolling pregame board](v15/forward/week.md)
 
-As of December 08, 07:45 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 08, 08:57 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
-| Market | Price evidence | Fixed model on matched | Highest on matched | Kalshi on matched | Missing of all finals |
-|---|---|---:|---:|---:|---:|
-| Winner | Verified exact T−15 | 587/816 | 623/816 | 620/816 | 85 |
-| Spread | Market-wide best proven at exact T−15 | 330/658 | 359/658 | 331/658 | 243 |
-| Total | Market-wide best proven at exact T−15 | 284/606 | 336/606 | 300/606 | 295 |
-| Winner | Latest observed at or before T−15 | 644/874 | 680/874 | 677/874 | 27 |
-| Spread | Latest observed at or before T−15 | 447/899 | 488/899 | 460/899 | 2 |
-| Total | Latest observed at or before T−15 | 426/900 | 479/900 | 446/900 | 1 |
+| Market | Price evidence | Fixed model | Highest observed | Overall leader on matched | Highest matched-only | Kalshi on matched |
+|---|---|---:|---:|---:|---:|---:|
+| Winner | Latest observed at or before T−15 | 670/901 | 704/901 | 678/874 | 680/874 | 677/874 |
+| Spread | Latest observed at or before T−15 | 447/899 | 488/899 | 488/899 | 488/899 | 460/899 |
+| Total | Latest observed at or before T−15 | 426/900 | 479/900 | 479/900 | 479/900 | 446/900 |
+| Spread | Market-wide best proven at exact T−15 | 330/658 | 359/658 | 359/658 | 359/658 | 331/658 |
+| Total | Market-wide best proven at exact T−15 | 284/606 | 336/606 | 336/606 | 336/606 | 300/606 |
 
-Each comparison grades the same games and contracts. Highest scores use retrospective 2026 selection. Independent evidence has yet to establish a best model.
+Models are ranked retrospectively on 2026 validation. A unique model champion requires independent confirmation. Exact line certification requires proof across every eligible native contract.
 
-Across all graded outright outcomes the highest record was 704/901.
+At exact T−15, 816/901 winner contracts had a verified two-sided price. The fixed model had 587 correct, the high among 8,079 V166 cards was 621, and Kalshi had 620 on those same games. [All 85 missing winner controls](v15/current/v173-exact-winner-missing.csv).
 
-The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
+The registered NFL winner transfers reached 623/816 on both native team contracts at exact T−15. The method selected before the season scored 616/816, the weekly selection scored 618/816, and Kalshi scored 620/816.
+
+[NCAA methods graded on FBS contracts](v15/current/v173-ncaa-scorecards.csv).
 
 **Picks · 2026-12-08 through 2026-12-15, Pacific**
 
@@ -32,9 +33,9 @@ No FBS-involved game is scheduled for 2026-12-08.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 07:41:21 PST · issued Dec 08 07:45:26 PST | Army +1.5 51.2% · quoted Dec 08 07:41:21 PST · issued Dec 08 07:45:26 PST | Over 37.5 81.9% · quoted Dec 08 07:41:21 PST · issued Dec 08 07:45:26 PST | The Odds API / Kalshi |
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 07:41:21 PST · issued Dec 08 07:45:26 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 07:41:21 PST · issued Dec 08 07:45:26 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 08:56:39 PST, issued Dec 08 08:57:20 PST | Army +1.5 51.2% · quoted Dec 08 08:56:39 PST, issued Dec 08 08:57:20 PST | Over 37.5 81.9% · quoted Dec 08 08:56:39 PST, issued Dec 08 08:57:20 PST | The Odds API / Kalshi |
+| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 08:56:39 PST, issued Dec 08 08:57:20 PST | No verified issue | No verified issue | The Odds API / Kalshi |
+| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 08:56:39 PST, issued Dec 08 08:57:20 PST | No verified issue | No verified issue | The Odds API / Kalshi |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
@@ -42,8 +43,6 @@ No FBS-involved game is scheduled for 2026-12-08.
 - Total · 302/606 (49.8%). Matched model 302/606, Kalshi 300/606.
 
 [Production feature-removal comparisons](v15/current/held-week-ablations.json) · 76 of 76 completed on held weeks. The last recorded comparison computed 0 and reused 76.
-
-[December 7 held-week classifier study](v15/research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
 
 [Held-week tests, uncertainty and transfer results](v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](v15/owner-runs/README.md) · [Season scorecards](v15/current/README.md) · [Every fixture](v15/current/season.csv) · [Forward issues](v15/forward/week.csv) · [Proof and coverage gaps](v15/current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->

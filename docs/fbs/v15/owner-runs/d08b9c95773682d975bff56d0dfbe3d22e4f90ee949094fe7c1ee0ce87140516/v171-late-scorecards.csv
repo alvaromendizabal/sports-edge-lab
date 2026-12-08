@@ -1,0 +1,144 @@
+season,panel,market,policy,correct,graded,kalshi_correct,model_only,kalshi_only,direct,fallback,wilson_low,wilson_high,more_for_70
+2026,latest available including cached native,spread,nfl_weekly_exp_0,454,899,460,182,188,897,2,0.472371,0.537597,176
+2026,latest available including cached native,spread,nfl_weekly_exp_0.125,454,899,460,104,110,897,2,0.472371,0.537597,176
+2026,latest available including cached native,spread,nfl_weekly_exp_0.25,439,899,460,111,132,897,2,0.455764,0.520976,191
+2026,latest available including cached native,spread,nfl_weekly_exp_0.5,459,899,460,156,157,897,2,0.477915,0.54313,171
+2026,latest available including cached native,spread,nfl_weekly_four_week_0,454,899,460,182,188,897,2,0.472371,0.537597,176
+2026,latest available including cached native,spread,nfl_weekly_four_week_0.125,447,899,460,111,124,897,2,0.464617,0.529845,183
+2026,latest available including cached native,spread,nfl_weekly_four_week_0.25,451,899,460,97,106,897,2,0.469047,0.534276,179
+2026,latest available including cached native,spread,nfl_weekly_four_week_0.5,442,899,460,112,130,897,2,0.459083,0.524303,188
+2026,latest available including cached native,spread,nfl_weekly_earlier_selector,457,899,460,159,162,897,2,0.475697,0.540917,173
+2026,latest available including cached native,spread,nfl_weekly_offset_1,445,899,460,147,162,801,98,0.462403,0.527629,185
+2026,latest available including cached native,spread,nfl_weekly_offset_4,444,899,460,148,164,801,98,0.461296,0.52652,186
+2026,latest available including cached native,spread,nfl_weekly_offset_16,446,899,460,149,163,801,98,0.46351,0.528737,184
+2026,latest available including cached native,spread,nfl_weekly_offset_64,442,899,460,139,157,801,98,0.459083,0.524303,188
+2026,latest available including cached native,total,nfl_weekly_exp_0,437,900,446,49,58,892,8,0.453034,0.5182,193
+2026,latest available including cached native,total,nfl_weekly_exp_0.125,443,900,446,7,10,892,8,0.459663,0.524848,187
+2026,latest available including cached native,total,nfl_weekly_exp_0.25,440,900,446,26,32,892,8,0.456348,0.521525,190
+2026,latest available including cached native,total,nfl_weekly_exp_0.5,429,900,446,73,90,892,8,0.444205,0.509327,201
+2026,latest available including cached native,total,nfl_weekly_four_week_0,437,900,446,49,58,892,8,0.453034,0.5182,193
+2026,latest available including cached native,total,nfl_weekly_four_week_0.125,438,900,446,11,19,892,8,0.454138,0.519308,192
+2026,latest available including cached native,total,nfl_weekly_four_week_0.25,439,900,446,23,30,892,8,0.455243,0.520417,191
+2026,latest available including cached native,total,nfl_weekly_four_week_0.5,437,900,446,73,82,892,8,0.453034,0.5182,193
+2026,latest available including cached native,total,nfl_weekly_earlier_selector,434,900,446,13,25,892,8,0.449722,0.514874,196
+2026,latest available including cached native,total,nfl_weekly_offset_1,463,900,446,238,221,802,98,0.4818,0.546966,167
+2026,latest available including cached native,total,nfl_weekly_offset_4,452,900,446,232,226,802,98,0.469617,0.534809,178
+2026,latest available including cached native,total,nfl_weekly_offset_16,464,900,446,230,212,802,98,0.482909,0.54807,166
+2026,latest available including cached native,total,nfl_weekly_offset_64,464,900,446,207,189,802,98,0.482909,0.54807,166
+2026,latest available including cached native,winner,nfl_weekly_exp_0,669,874,677,18,26,780,94,0.736231,0.792338,0
+2026,latest available including cached native,winner,nfl_weekly_exp_0.125,675,874,677,5,7,780,94,0.743354,0.798885,0
+2026,latest available including cached native,winner,nfl_weekly_exp_0.25,675,874,677,4,6,780,94,0.743354,0.798885,0
+2026,latest available including cached native,winner,nfl_weekly_exp_0.5,677,874,677,2,2,780,94,0.745731,0.801065,0
+2026,latest available including cached native,winner,nfl_weekly_four_week_0,669,874,677,18,26,780,94,0.736231,0.792338,0
+2026,latest available including cached native,winner,nfl_weekly_four_week_0.125,674,874,677,6,9,780,94,0.742166,0.797795,0
+2026,latest available including cached native,winner,nfl_weekly_four_week_0.25,673,874,677,3,7,780,94,0.740978,0.796704,0
+2026,latest available including cached native,winner,nfl_weekly_four_week_0.5,675,874,677,2,4,780,94,0.743354,0.798885,0
+2026,latest available including cached native,winner,nfl_weekly_earlier_selector,675,874,677,4,6,780,94,0.743354,0.798885,0
+2026,latest available including cached native,winner,nfl_weekly_offset_1,669,874,677,4,12,787,87,0.736231,0.792338,0
+2026,latest available including cached native,winner,nfl_weekly_offset_4,671,874,677,3,9,787,87,0.738604,0.794522,0
+2026,latest available including cached native,winner,nfl_weekly_offset_16,674,874,677,2,5,787,87,0.742166,0.797795,0
+2026,latest available including cached native,winner,nfl_weekly_offset_64,675,874,677,1,3,787,87,0.743354,0.798885,0
+2026,native certified or established,spread,nfl_weekly_exp_0,321,658,331,139,149,658,0,0.449831,0.525994,140
+2026,native certified or established,spread,nfl_weekly_exp_0.125,325,658,331,92,98,658,0,0.455866,0.532046,136
+2026,native certified or established,spread,nfl_weekly_exp_0.25,324,658,331,95,102,658,0,0.454357,0.530534,137
+2026,native certified or established,spread,nfl_weekly_exp_0.5,327,658,331,116,120,658,0,0.458886,0.53507,134
+2026,native certified or established,spread,nfl_weekly_four_week_0,321,658,331,139,149,658,0,0.449831,0.525994,140
+2026,native certified or established,spread,nfl_weekly_four_week_0.125,332,658,331,121,120,658,0,0.466442,0.542624,129
+2026,native certified or established,spread,nfl_weekly_four_week_0.25,329,658,331,92,94,658,0,0.461907,0.538093,132
+2026,native certified or established,spread,nfl_weekly_four_week_0.5,321,658,331,101,111,658,0,0.449831,0.525994,140
+2026,native certified or established,spread,nfl_weekly_earlier_selector,316,658,331,95,110,658,0,0.442295,0.518421,145
+2026,native certified or established,spread,nfl_weekly_offset_1,337,658,331,114,108,584,74,0.474006,0.550169,124
+2026,native certified or established,spread,nfl_weekly_offset_4,329,658,331,108,110,584,74,0.461907,0.538093,132
+2026,native certified or established,spread,nfl_weekly_offset_16,327,658,331,108,112,584,74,0.458886,0.53507,134
+2026,native certified or established,spread,nfl_weekly_offset_64,329,658,331,102,104,584,74,0.461907,0.538093,132
+2026,native certified or established,total,nfl_weekly_exp_0,291,606,300,20,29,606,0,0.44067,0.519975,134
+2026,native certified or established,total,nfl_weekly_exp_0.125,296,606,300,14,18,606,0,0.448849,0.528195,129
+2026,native certified or established,total,nfl_weekly_exp_0.25,291,606,300,25,34,606,0,0.44067,0.519975,134
+2026,native certified or established,total,nfl_weekly_exp_0.5,284,606,300,48,64,606,0,0.429238,0.50845,141
+2026,native certified or established,total,nfl_weekly_four_week_0,291,606,300,20,29,606,0,0.44067,0.519975,134
+2026,native certified or established,total,nfl_weekly_four_week_0.125,295,606,300,11,16,606,0,0.447212,0.526552,130
+2026,native certified or established,total,nfl_weekly_four_week_0.25,294,606,300,18,24,606,0,0.445576,0.524908,131
+2026,native certified or established,total,nfl_weekly_four_week_0.5,297,606,300,32,35,606,0,0.450486,0.529837,128
+2026,native certified or established,total,nfl_weekly_earlier_selector,291,606,300,26,35,606,0,0.44067,0.519975,134
+2026,native certified or established,total,nfl_weekly_offset_1,307,606,300,200,193,536,70,0.466879,0.546239,118
+2026,native certified or established,total,nfl_weekly_offset_4,312,606,300,200,188,536,70,0.475092,0.554424,113
+2026,native certified or established,total,nfl_weekly_offset_16,316,606,300,195,179,536,70,0.48167,0.560964,109
+2026,native certified or established,total,nfl_weekly_offset_64,322,606,300,178,156,536,70,0.49155,0.570762,103
+2026,native certified or established,winner,nfl_weekly_exp_0,583,780,591,18,26,780,0,0.715783,0.776664,0
+2026,native certified or established,winner,nfl_weekly_exp_0.125,589,780,591,5,7,780,0,0.723749,0.784007,0
+2026,native certified or established,winner,nfl_weekly_exp_0.25,589,780,591,4,6,780,0,0.723749,0.784007,0
+2026,native certified or established,winner,nfl_weekly_exp_0.5,591,780,591,2,2,780,0,0.726407,0.786452,0
+2026,native certified or established,winner,nfl_weekly_four_week_0,583,780,591,18,26,780,0,0.715783,0.776664,0
+2026,native certified or established,winner,nfl_weekly_four_week_0.125,588,780,591,6,9,780,0,0.72242,0.782784,0
+2026,native certified or established,winner,nfl_weekly_four_week_0.25,587,780,591,3,7,780,0,0.721092,0.781561,0
+2026,native certified or established,winner,nfl_weekly_four_week_0.5,589,780,591,2,4,780,0,0.723749,0.784007,0
+2026,native certified or established,winner,nfl_weekly_earlier_selector,589,780,591,4,6,780,0,0.723749,0.784007,0
+2026,native certified or established,winner,nfl_weekly_offset_1,582,780,591,4,13,712,68,0.714456,0.775439,0
+2026,native certified or established,winner,nfl_weekly_offset_4,584,780,591,2,9,712,68,0.71711,0.777889,0
+2026,native certified or established,winner,nfl_weekly_offset_16,588,780,591,2,5,712,68,0.72242,0.782784,0
+2026,native certified or established,winner,nfl_weekly_offset_64,590,780,591,1,2,712,68,0.725078,0.78523,0
+2026,native observed,spread,nfl_weekly_exp_0,452,897,458,182,188,897,0,0.471235,0.536535,176
+2026,native observed,spread,nfl_weekly_exp_0.125,452,897,458,104,110,897,0,0.471235,0.536535,176
+2026,native observed,spread,nfl_weekly_exp_0.25,437,897,458,111,132,897,0,0.454594,0.519874,191
+2026,native observed,spread,nfl_weekly_exp_0.5,457,897,458,156,157,897,0,0.476791,0.542081,171
+2026,native observed,spread,nfl_weekly_four_week_0,452,897,458,182,188,897,0,0.471235,0.536535,176
+2026,native observed,spread,nfl_weekly_four_week_0.125,445,897,458,111,124,897,0,0.463465,0.528765,183
+2026,native observed,spread,nfl_weekly_four_week_0.25,449,897,458,97,106,897,0,0.467904,0.533206,179
+2026,native observed,spread,nfl_weekly_four_week_0.5,440,897,458,112,130,897,0,0.457919,0.523209,188
+2026,native observed,spread,nfl_weekly_earlier_selector,455,897,458,159,162,897,0,0.474568,0.539863,173
+2026,native observed,spread,nfl_weekly_offset_1,445,897,458,147,160,799,98,0.463465,0.528765,183
+2026,native observed,spread,nfl_weekly_offset_4,444,897,458,148,162,799,98,0.462356,0.527654,184
+2026,native observed,spread,nfl_weekly_offset_16,446,897,458,149,161,799,98,0.464575,0.529875,182
+2026,native observed,spread,nfl_weekly_offset_64,442,897,458,139,155,799,98,0.460137,0.525432,186
+2026,native observed,total,nfl_weekly_exp_0,435,892,444,49,58,892,0,0.454989,0.520453,190
+2026,native observed,total,nfl_weekly_exp_0.125,441,892,444,7,10,892,0,0.461679,0.527158,184
+2026,native observed,total,nfl_weekly_exp_0.25,438,892,444,26,32,892,0,0.458333,0.523806,187
+2026,native observed,total,nfl_weekly_exp_0.5,427,892,444,73,90,892,0,0.446079,0.511503,198
+2026,native observed,total,nfl_weekly_four_week_0,435,892,444,49,58,892,0,0.454989,0.520453,190
+2026,native observed,total,nfl_weekly_four_week_0.125,436,892,444,11,19,892,0,0.456104,0.521571,189
+2026,native observed,total,nfl_weekly_four_week_0.25,437,892,444,23,30,892,0,0.457218,0.522689,188
+2026,native observed,total,nfl_weekly_four_week_0.5,435,892,444,73,82,892,0,0.454989,0.520453,190
+2026,native observed,total,nfl_weekly_earlier_selector,432,892,444,13,25,892,0,0.451647,0.517098,193
+2026,native observed,total,nfl_weekly_offset_1,457,892,444,232,219,794,98,0.479547,0.545011,168
+2026,native observed,total,nfl_weekly_offset_4,446,892,444,226,224,794,98,0.467258,0.532742,179
+2026,native observed,total,nfl_weekly_offset_16,458,892,444,224,210,794,98,0.480665,0.546125,167
+2026,native observed,total,nfl_weekly_offset_64,458,892,444,201,187,794,98,0.480665,0.546125,167
+2026,provider observed,spread,nfl_weekly_exp_0,330,630,330,0,0,0,630,0.484784,0.562546,111
+2026,provider observed,spread,nfl_weekly_exp_0.125,330,630,330,0,0,0,630,0.484784,0.562546,111
+2026,provider observed,spread,nfl_weekly_exp_0.25,330,630,330,0,0,0,630,0.484784,0.562546,111
+2026,provider observed,spread,nfl_weekly_exp_0.5,330,630,330,0,0,0,630,0.484784,0.562546,111
+2026,provider observed,spread,nfl_weekly_four_week_0,330,630,330,0,0,0,630,0.484784,0.562546,111
+2026,provider observed,spread,nfl_weekly_four_week_0.125,330,630,330,0,0,0,630,0.484784,0.562546,111
+2026,provider observed,spread,nfl_weekly_four_week_0.25,330,630,330,0,0,0,630,0.484784,0.562546,111
+2026,provider observed,spread,nfl_weekly_four_week_0.5,330,630,330,0,0,0,630,0.484784,0.562546,111
+2026,provider observed,spread,nfl_weekly_earlier_selector,330,630,330,0,0,0,630,0.484784,0.562546,111
+2026,provider observed,spread,nfl_weekly_offset_1,306,630,330,73,97,585,45,0.446892,0.52471,135
+2026,provider observed,spread,nfl_weekly_offset_4,302,630,330,54,82,585,45,0.440598,0.518382,139
+2026,provider observed,spread,nfl_weekly_offset_16,313,630,330,36,53,585,45,0.45792,0.535769,128
+2026,provider observed,spread,nfl_weekly_offset_64,327,630,330,11,14,585,45,0.480035,0.557829,114
+2026,provider observed,total,nfl_weekly_exp_0,383,765,383,0,0,0,765,0.465308,0.535993,153
+2026,provider observed,total,nfl_weekly_exp_0.125,383,765,383,0,0,0,765,0.465308,0.535993,153
+2026,provider observed,total,nfl_weekly_exp_0.25,383,765,383,0,0,0,765,0.465308,0.535993,153
+2026,provider observed,total,nfl_weekly_exp_0.5,383,765,383,0,0,0,765,0.465308,0.535993,153
+2026,provider observed,total,nfl_weekly_four_week_0,383,765,383,0,0,0,765,0.465308,0.535993,153
+2026,provider observed,total,nfl_weekly_four_week_0.125,383,765,383,0,0,0,765,0.465308,0.535993,153
+2026,provider observed,total,nfl_weekly_four_week_0.25,383,765,383,0,0,0,765,0.465308,0.535993,153
+2026,provider observed,total,nfl_weekly_four_week_0.5,383,765,383,0,0,0,765,0.465308,0.535993,153
+2026,provider observed,total,nfl_weekly_earlier_selector,383,765,383,0,0,0,765,0.465308,0.535993,153
+2026,provider observed,total,nfl_weekly_offset_1,385,765,383,220,218,708,57,0.46791,0.538594,151
+2026,provider observed,total,nfl_weekly_offset_4,388,765,383,221,216,708,57,0.471815,0.542493,148
+2026,provider observed,total,nfl_weekly_offset_16,401,765,383,214,196,708,57,0.488761,0.559364,135
+2026,provider observed,total,nfl_weekly_offset_64,391,765,383,160,152,708,57,0.475722,0.54639,145
+2026,provider observed,winner,nfl_weekly_exp_0,578,765,578,0,0,0,765,0.723874,0.784683,0
+2026,provider observed,winner,nfl_weekly_exp_0.125,578,765,578,0,0,0,765,0.723874,0.784683,0
+2026,provider observed,winner,nfl_weekly_exp_0.25,578,765,578,0,0,0,765,0.723874,0.784683,0
+2026,provider observed,winner,nfl_weekly_exp_0.5,578,765,578,0,0,0,765,0.723874,0.784683,0
+2026,provider observed,winner,nfl_weekly_four_week_0,578,765,578,0,0,0,765,0.723874,0.784683,0
+2026,provider observed,winner,nfl_weekly_four_week_0.125,578,765,578,0,0,0,765,0.723874,0.784683,0
+2026,provider observed,winner,nfl_weekly_four_week_0.25,578,765,578,0,0,0,765,0.723874,0.784683,0
+2026,provider observed,winner,nfl_weekly_four_week_0.5,578,765,578,0,0,0,765,0.723874,0.784683,0
+2026,provider observed,winner,nfl_weekly_earlier_selector,578,765,578,0,0,0,765,0.723874,0.784683,0
+2026,provider observed,winner,nfl_weekly_offset_1,574,765,578,1,5,708,57,0.718456,0.779696,0
+2026,provider observed,winner,nfl_weekly_offset_4,576,765,578,1,3,708,57,0.721164,0.78219,0
+2026,provider observed,winner,nfl_weekly_offset_16,578,765,578,2,2,708,57,0.723874,0.784683,0
+2026,provider observed,winner,nfl_weekly_offset_64,578,765,578,2,2,708,57,0.723874,0.784683,0
