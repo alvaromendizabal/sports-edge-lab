@@ -1,6 +1,6 @@
 # NCAA Division I women · 2026–27 validation
 
-Schedule and results through December 7, 2026 at 6:47 PM Pacific. The ledger contains **5,786 announced fixtures**, including **1,960 completed games**. Unassigned postseason matchups enter the ledger when announced.
+Schedule and results through December 7, 2026 at 7:49 PM Pacific. The ledger contains **5,786 announced fixtures**, including **1,962 completed games**. Unassigned postseason matchups enter the ledger when announced.
 
 ## Saved forecasts at the V15 line
 
@@ -8,11 +8,11 @@ The score forecast existed before the cutoff. The spread and total sides below a
 
 | Market | Finals with target | Settled & verified | Finals without grade | Saved correct/graded | 95% Wilson interval | Matched correct, model vs Kalshi / n | Model-only / Kalshi-only | More correct for 70% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Winner | 1568 | 1559 | 401 | 115/144 (79.9%) | 72.6–85.6% | 63 vs 64 / 88 | 3 / 4 | 0 |
-| Spread · certified | 102 | 102 | 1858 | 24/36 (66.7%) | 50.3–79.8% | 24 vs 19 / 36 | 10 / 5 | 2 |
-| Spread · best observed | 374 | 374 | 1586 | 76/128 (59.4%) | 50.7–67.5% | 76 vs 85 / 128 | 24 / 33 | 14 |
-| Total · certified | 71 | 71 | 1889 | 14/23 (60.9%) | 40.8–77.8% | 14 vs 11 / 23 | 5 / 2 | 3 |
-| Total · best observed | 377 | 377 | 1583 | 95/134 (70.9%) | 62.7–77.9% | 95 vs 90 / 134 | 12 / 7 | 0 |
+| Winner | 1570 | 1559 | 403 | 115/144 (79.9%) | 72.6–85.6% | 63 vs 64 / 88 | 3 / 4 | 0 |
+| Spread · certified | 102 | 102 | 1860 | 24/36 (66.7%) | 50.3–79.8% | 24 vs 19 / 36 | 10 / 5 | 2 |
+| Spread · best observed | 374 | 374 | 1588 | 76/128 (59.4%) | 50.7–67.5% | 76 vs 85 / 128 | 24 / 33 | 14 |
+| Total · certified | 71 | 71 | 1891 | 14/23 (60.9%) | 40.8–77.8% | 14 vs 11 / 23 | 5 / 2 | 3 |
+| Total · best observed | 377 | 377 | 1585 | 95/134 (70.9%) | 62.7–77.9% | 95 vs 90 / 134 | 12 / 7 | 0 |
 
 ## Validation with broader coverage
 
@@ -60,7 +60,7 @@ The two additional comparisons retain each league’s fitted residual distributi
 
 ## Pacific game boards
 
-Next scheduled T−15 is Mon Dec 7, 7:15 PM Pacific for California at LMU (CA).
+Next scheduled T−15 is Tue Dec 8, 7:45 AM Pacific for Susquehanna at Bucknell, Chowan at Norfolk St., Stony Brook at Fla. Atlantic, St. Bonaventure at Cornell.
 
 [12-07 (18)](board-2026-12-07.md) · [12-08 (25)](board-2026-12-08.md) · [12-09 (44)](board-2026-12-09.md) · [12-10 (28)](board-2026-12-10.md) · [12-11 (14)](board-2026-12-11.md) · [12-12 (50)](board-2026-12-12.md) · [12-13 (82)](board-2026-12-13.md) · [12-14 (18)](board-2026-12-14.md)
 
