@@ -1,0 +1,14 @@
+{
+  "as_of": "2026-12-08T03:02:43.082740+00:00",
+  "sha256": "2f02db5c512fba755d4e4a9441f07ca3101fecf824bf1dac68a14da4903bcc64",
+  "bytes": 21206437,
+  "members": 1823,
+  "dependencies": {
+    "tournament_research.py": "5aba7f0777e5832ddddcfc4666a69e820fada2587703c8c4ed6c110ec71e1cdf",
+    "shared_provider.py": "3312fc994904e28198373847cb7bbc63f12c3c60e7aaed87c7d90be3a6906b2d",
+    "ncaa_v15_owner.pyz": "cba6c189168d68c55f74ea7d07184524f9857db950d6e4b987ffe6fe3ebd2b41"
+  },
+  "api_receipts": 488,
+  "market_provider": "The Odds API, bookmakers=kalshi",
+  "verified_on_space_and_private_s3": true
+}
