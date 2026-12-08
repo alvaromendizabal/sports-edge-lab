@@ -1,18 +1,18 @@
 {
-  "html_sha256": "797210843353784a049703a22fdf146e105ebbf31736446d6b21fe42f3f57a03",
+  "html_sha256": "748a176457151aa41165feafcb3e9d9fa88166d3df419c011bee858658c119f0",
   "productions": {
     "ncaam": {
       "league": "ncaam",
-      "receipt_sha256": "2bb48f0f2408d9e3125f641fd6038185248e627b068395d0baac17b067c4c5e8",
-      "return_sha": "8a5febbaf90ccc29b3c7e96633a3201b598c9f0ae30f1a305a2fedb86cc524a0",
-      "run": "20261208T222658221128Z"
+      "receipt_sha256": "ae2afd4c46dc6b6c5f3715247dec5066d3c7ff57bbc5f65eed9beac9323a8735",
+      "return_sha": "ecd881860827826e70daecabb48e4a96ce86bde1c8203df68fc4bce95a6676d8",
+      "run": "20261208T234055360134Z"
     },
     "ncaaw": {
       "league": "ncaaw",
-      "receipt_sha256": "625536bb74d23b6e23f1cc5774f7cfcb96c1c7f1ea7cdfd0b0bdbd8cd199fd8f",
-      "return_sha": "f5e1bfbda40cf22c2842730969c1d0ac67bc089c83f4d8321b521eaaa1021894",
-      "run": "20261208T222613716562Z"
+      "receipt_sha256": "f0e2a8e72bd7d07efc621857f006addd1d70cd739892fdcbb35c9b1695fdad6e",
+      "return_sha": "94c9c177d251e329354722e1e64372856020c87d3a0f24fdd41504a3d79b788a",
+      "run": "20261208T233810116893Z"
     }
   },
-  "release_sha256": "6944f82ba748191645e79bb47c6c3454544afed823e74999d2baf9b09d8f6eff"
+  "release_sha256": "5b5c7e1384874e28fe8f07d16beadfd629c9fdf98ee5ed5d4adab8df755680bc"
 }
