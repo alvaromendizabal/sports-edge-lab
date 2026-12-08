@@ -1,0 +1,13 @@
+horizon,lane,market,correct,graded,control_correct,direct
+T-5d,observed,winner,127,192,130,128
+T-5d,observed,spread,92,193,89,145
+T-5d,observed,total,95,193,99,145
+T-1d,observed,winner,130,192,130,144
+T-1d,observed,spread,96,193,101,111
+T-1d,observed,total,109,193,92,143
+T-1h,observed,winner,130,192,130,144
+T-1h,observed,spread,109,193,110,67
+T-1h,observed,total,104,193,109,67
+T-15m,observed,winner,130,192,130,144
+T-15m,observed,spread,107,193,100,90
+T-15m,observed,total,106,193,101,134
