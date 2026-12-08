@@ -25,3 +25,7 @@ The qualification started from the verified V170 production return. Saved footba
 [Scorecards](held-season-scorecard.json) · [Leading policies](season-leaders.json) · [Cross-sport methods and prior-season selections](../v171-receiving/README.md) · [Weather and feature removals](../v171-weather/results/README.md) · [Current weekly picks with quote and issue times](../../forward/week.md) · [Qualification](qualification.md) · [Guarded launch](launch.md)
 
 [Retained exact-cutoff price and rival evidence](https://github.com/alvaromendizabal/sports-edge-lab/blob/d9ee32a718c5fe175b8730908fb9bb4fab2968db/docs/fbs/v15/current/v169-t15-gaps.csv.gz) · [Native coverage by fixture](https://github.com/alvaromendizabal/sports-edge-lab/blob/d9ee32a718c5fe175b8730908fb9bb4fab2968db/docs/fbs/v15/current/coverage-gaps.csv.gz)
+
+## NFL methods received after qualification
+
+The separate [NFL receiving study](../v171-late-nfl/README.md) covers the four shared records that followed the V171 research freeze, through registry entry 123. It verified 112,658 held calls on 11 football panels. Its best observed total policy scored 464/900 against Kalshi’s 446/900. Its best certified total policy scored 322/606 against 300/606. The qualified leaders in the table above remain ahead. This supplement preserves the V171 executable and its published SHA-256.
