@@ -1,8 +1,10 @@
 ## NFL · December 7 validation and pregame picks
 
+[Historical validation at or before T−15 and all 762 completed fixtures](research/v15-at-or-before-t15-20261207/README.md) · [Separate exact native verification](research/v15-at-or-before-t15-20261207/exact-native-verification.csv)
+
 [Qualified NFL owner package, command and progress](research/v15-release-ef4acc6b1310/README.md) · [Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
-[2026 historical validation using the nearest pregame market state](research/v15-nearest-pregame-20261207/README.md). All 192 finals have an observation at the 15-minute reference, yielding 575 binary grades and one winner tie.
+[Archived 2026 validation using the nearest pregame market state](research/v15-nearest-pregame-20261207/README.md). All 192 finals have an observation at the 15-minute reference, yielding 575 binary grades and one winner tie.
 
 [Open all upcoming NFL game cards](upcoming-game-cards/README.md)
 
