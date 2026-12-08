@@ -1,0 +1,25 @@
+{
+  "id": "FBS_V182_PREGAME_CLOCK_RECEIVER_R1",
+  "competition": "FBS",
+  "season": 2026,
+  "date_utc": "2026-12-08",
+  "scope": "Retrospective validation on identical selected native contracts by cutoff and market",
+  "scheduled_cutoffs_seconds_before_kickoff": {
+    "t5d": 432000,
+    "t1d": 86400,
+    "t1h": 3600,
+    "near15": 900,
+    "exact": 900
+  },
+  "source_ledger_blob": "494d6f9e3c409768cee335feaf47d754763626e3",
+  "donor_rows_reviewed_through": 230,
+  "source_fit_comparison": {
+    "original_models": 14,
+    "replay_input_commitment": "bb5fcfe4740b389f4f1804b1726b8ebdadf0cd41780c242b15d2beb0262b799c"
+  },
+  "candidate_settings": 189,
+  "eligibility": "A historical quote, snapshot, result for grading, signed native orientation, and eligible as-of features. Each studied rule has the registered fallback when its football inputs are absent. The cutoff feature clock precedes the held fixture.",
+  "target": "Choose the native line with the highest lower gross payout across its two sides, then the largest opposing payout, then ticker. Qualify spread and total independently without payout bounds.",
+  "rank_order": "Correct/graded on the same 2026 games and contracts, with duplicate voting sequences and retrospective selection exposure reported.",
+  "forecast_heads": "Football score means, empirical global and local score distributions, fixed historical probability blends, conditional policies, team residuals, direct/reversed ExtraTrees, earlier-settled weekly nominations and the shorter-ask market control."
+}
