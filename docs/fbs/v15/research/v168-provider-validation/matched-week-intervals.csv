@@ -1,0 +1,223 @@
+population,market,track,family,policy,graded,correct,matched_n,matched_model,matched_kalshi,weeks,bootstrap_replicates,paired_delta_95_low,paired_delta_95_high
+latest available including cached native,spread,2026 selection-exposed family maximum,"1,485 repriced signed-margin policies","s157:3,0,1:9:0:disagree_gross",899,480,899,480,460,15,4000,-0.016129,0.059343
+latest available including cached native,spread,2026 selection-exposed family maximum,NBA full earlier-season single choice,football / joint_margin_14f9034d5b83,899,448,899,448,460,15,4000,-0.058435,0.030669
+latest available including cached native,spread,2026 selection-exposed family maximum,NFL and basketball disagreement gates / certified,registered close-band switch,899,437,899,437,460,15,4000,-0.055216,0.004179
+latest available including cached native,spread,2026 selection-exposed family maximum,NFL and basketball disagreement gates / observed,registered close-band switch,899,444,899,444,460,15,4000,-0.041802,0.006024
+latest available including cached native,spread,2026 selection-exposed family maximum,bookmaker and conference features / certified,ridge2020/drop_score/64,899,468,899,468,460,15,4000,-0.032673,0.050003
+latest available including cached native,spread,2026 selection-exposed family maximum,bookmaker and conference features / observed,ridge2020/drop_score/64,899,476,899,476,460,15,4000,-0.018352,0.054511
+latest available including cached native,spread,2026 selection-exposed family maximum,cross-sport family routing and removals / certified,earlier_week/pooled_opponents/draftkings_score_cdf,899,451,899,451,460,15,4000,-0.036688,0.015721
+latest available including cached native,spread,2026 selection-exposed family maximum,cross-sport family routing and removals / observed,earlier_week/best_opponent/team_score_transfer,899,459,899,459,460,15,4000,-0.031156,0.029003
+latest available including cached native,spread,2026 selection-exposed family maximum,five archived panel releases,v090/B_FOOTBALL_GROUPS/tensorflow/margin/combined/without_cross_team_interactions/raw,899,460,899,460,460,15,4000,-0.042596,0.040434
+latest available including cached native,spread,2026 selection-exposed family maximum,fixed football model,ridge2020_local160,899,447,899,447,460,15,4000,-0.049238,0.017798
+latest available including cached native,spread,2026 selection-exposed family maximum,football feature and scoring policies / certified,joint_margin_a57b871ec2a9,899,471,899,471,460,15,4000,-0.029659,0.05281
+latest available including cached native,spread,2026 selection-exposed family maximum,football feature and scoring policies / observed,joint_margin_21be93b59987,899,483,899,483,460,15,4000,-0.015302,0.06041
+latest available including cached native,spread,2026 selection-exposed family maximum,held-week calibrated models and feature removals / certified,sport_native_42d,899,456,899,456,460,15,4000,-0.036453,0.026993
+latest available including cached native,spread,2026 selection-exposed family maximum,held-week calibrated models and feature removals / observed,sport_native_42d,899,472,899,472,460,15,4000,-0.020024,0.045143
+latest available including cached native,spread,2026 selection-exposed family maximum,historical weekly forecast pools / observed,last_eight_weeks_family_vote/raw_only,899,447,899,447,460,15,4000,-0.049814,0.019138
+latest available including cached native,spread,2026 selection-exposed family maximum,matched Kalshi,higher ask; NO on equal asks,899,460,899,460,460,15,4000,0.0,0.0
+latest available including cached native,spread,2026 selection-exposed family maximum,native-neighbor transfers / certified,secondary_neighbors_only,899,450,899,450,460,15,4000,-0.038509,0.014024
+latest available including cached native,spread,2026 selection-exposed family maximum,native-neighbor transfers / observed,secondary_neighbors_only,899,462,899,462,460,15,4000,-0.019816,0.022811
+latest available including cached native,spread,2026 selection-exposed family maximum,postseason football transfers / certified,bowl4_defense_only,899,454,899,454,460,15,4000,-0.041014,0.028742
+latest available including cached native,spread,2026 selection-exposed family maximum,postseason football transfers / observed,bowl4_defense_only,899,470,899,470,460,15,4000,-0.017046,0.04671
+latest available including cached native,spread,2026 selection-exposed family maximum,registered score distribution transport / certified,equal_global,899,450,899,450,460,15,4000,-0.048811,0.027628
+latest available including cached native,spread,2026 selection-exposed family maximum,registered score distribution transport / observed,equal_global,899,455,899,455,460,15,4000,-0.043153,0.032805
+latest available including cached native,spread,2026 selection-exposed family maximum,seven distribution releases,v118/T60/pytorch/margin/frontier_no_market/conservative/direct_cdf/direct_monotone,899,456,899,456,460,15,4000,-0.050017,0.044376
+latest available including cached native,spread,2026 selection-exposed family maximum,six archive ensembles / certified,agreement,899,447,899,447,460,15,4000,-0.048783,0.019106
+latest available including cached native,spread,2026 selection-exposed family maximum,six archive ensembles / observed,brier_all,899,447,899,447,460,15,4000,-0.046599,0.020519
+latest available including cached native,spread,2026 selection-exposed family maximum,team scoring and graph transfers / certified,shorter_gross_ask_payout,899,448,899,448,460,15,4000,-0.044824,0.014945
+latest available including cached native,spread,2026 selection-exposed family maximum,team scoring and graph transfers / observed,shorter_gross_ask_payout,899,459,899,459,460,15,4000,-0.003465,0.0
+latest available including cached native,spread,chosen on 2025 registered source results,"1,485 repriced signed-margin policies","s157:3,0,1:6:3:disagree_gross",899,464,899,464,460,15,4000,-0.032983,0.040627
+latest available including cached native,spread,chosen on 2025 registered source results,NBA full earlier-season single choice,football / joint_margin_14f9034d5b83,899,448,899,448,460,15,4000,-0.056707,0.030567
+latest available including cached native,spread,chosen on 2025 registered source results,NFL and basketball disagreement gates / certified,registered close-band switch,899,437,899,437,460,15,4000,-0.055557,0.004407
+latest available including cached native,spread,chosen on 2025 registered source results,NFL and basketball disagreement gates / observed,registered close-band switch,899,444,899,444,460,15,4000,-0.041491,0.006501
+latest available including cached native,spread,chosen on 2025 registered source results,football feature and scoring policies / certified,joint_margin_14f9034d5b83,899,446,899,446,460,15,4000,-0.060113,0.023968
+latest available including cached native,spread,chosen on 2025 registered source results,football feature and scoring policies / observed,joint_margin_14f9034d5b83,899,448,899,448,460,15,4000,-0.057292,0.031854
+latest available including cached native,spread,chosen on 2025 registered source results,held-week calibrated models and feature removals / certified,sport_calibration,899,444,899,444,460,15,4000,-0.054366,0.013995
+latest available including cached native,spread,chosen on 2025 registered source results,held-week calibrated models and feature removals / observed,sport_calibration,899,444,899,444,460,15,4000,-0.051039,0.012209
+latest available including cached native,spread,chosen on 2025 registered source results,native-neighbor transfers / certified,secondary_neighbors_only,899,450,899,450,460,15,4000,-0.039649,0.013275
+latest available including cached native,spread,chosen on 2025 registered source results,native-neighbor transfers / observed,secondary_neighbors_only,899,462,899,462,460,15,4000,-0.019729,0.023747
+latest available including cached native,spread,chosen on 2025 registered source results,postseason football transfers / certified,bowl4_points,899,442,899,442,460,15,4000,-0.053611,0.013634
+latest available including cached native,spread,chosen on 2025 registered source results,postseason football transfers / observed,bowl4_on_postseason,899,447,899,447,460,15,4000,-0.04929,0.018794
+latest available including cached native,spread,chosen on 2025 registered source results,registered score distribution transport / certified,equal_global,899,450,899,450,460,15,4000,-0.049008,0.024841
+latest available including cached native,spread,chosen on 2025 registered source results,registered score distribution transport / observed,equal_global,899,455,899,455,460,15,4000,-0.043996,0.034092
+latest available including cached native,spread,chosen on 2025 registered source results,six archive ensembles / certified,agreement,899,447,899,447,460,15,4000,-0.05027,0.018042
+latest available including cached native,spread,chosen on 2025 registered source results,six archive ensembles / observed,agreement,899,447,899,447,460,15,4000,-0.049275,0.018807
+latest available including cached native,spread,chosen on 2025 registered source results,team scoring and graph transfers / certified,ridge2020_local160,899,447,899,447,460,15,4000,-0.049184,0.018753
+latest available including cached native,spread,chosen on 2025 registered source results,team scoring and graph transfers / observed,v160_team8_half_ask,899,444,899,444,460,15,4000,-0.043637,0.007241
+latest available including cached native,total,2026 selection-exposed family maximum,NBA full earlier-season single choice,football / score_native_blend_25,900,426,900,426,446,15,4000,-0.056606,0.009766
+latest available including cached native,total,2026 selection-exposed family maximum,NFL and basketball disagreement gates / certified,registered close-band switch,900,425,900,425,446,15,4000,-0.059629,0.010835
+latest available including cached native,total,2026 selection-exposed family maximum,NFL and basketball disagreement gates / observed,registered close-band switch,900,430,900,430,446,15,4000,-0.050516,0.011878
+latest available including cached native,total,2026 selection-exposed family maximum,bookmaker and conference features / certified,ridge2020/drop_score/64,900,451,900,451,446,15,4000,-0.034053,0.039829
+latest available including cached native,total,2026 selection-exposed family maximum,bookmaker and conference features / observed,ridge2020/book_margin/64,900,457,900,457,446,15,4000,-0.028136,0.050115
+latest available including cached native,total,2026 selection-exposed family maximum,cross-sport family routing and removals / certified,earlier_season/pooled_opponents/ridge_2016,900,478,900,478,446,15,4000,-0.001048,0.066741
+latest available including cached native,total,2026 selection-exposed family maximum,cross-sport family routing and removals / observed,earlier_week/best_opponent/nfl_total_transfer,900,473,900,473,446,15,4000,0.002625,0.057181
+latest available including cached native,total,2026 selection-exposed family maximum,five archived panel releases,v098/T60/A_SOURCE_ABLATIONS/extra_trees/total/combined/without_draftkings/raw,900,441,900,441,446,15,4000,-0.055556,0.043258
+latest available including cached native,total,2026 selection-exposed family maximum,fixed football model,ridge2020_local160,900,426,900,426,446,15,4000,-0.063097,0.010365
+latest available including cached native,total,2026 selection-exposed family maximum,football feature and scoring policies / certified,earlier_season_ridge_market_classifier,900,450,900,450,446,15,4000,-0.03125,0.04196
+latest available including cached native,total,2026 selection-exposed family maximum,football feature and scoring policies / observed,fbs_nfl_tree_total_reversed_q45,900,460,900,460,446,15,4000,-0.016058,0.048088
+latest available including cached native,total,2026 selection-exposed family maximum,held-week calibrated models and feature removals / certified,opposite_score_edge,900,453,900,453,446,15,4000,-0.027307,0.042207
+latest available including cached native,total,2026 selection-exposed family maximum,held-week calibrated models and feature removals / observed,opposite_score_edge,900,466,900,466,446,15,4000,-2.4e-05,0.044755
+latest available including cached native,total,2026 selection-exposed family maximum,historical weekly forecast pools / observed,last_eight_weeks_family_vote/all,900,433,900,433,446,15,4000,-0.060064,0.022338
+latest available including cached native,total,2026 selection-exposed family maximum,matched Kalshi,higher ask; NO on equal asks,900,446,900,446,446,15,4000,0.0,0.0
+latest available including cached native,total,2026 selection-exposed family maximum,native-neighbor transfers / certified,secondary_neighbors_only,900,450,900,450,446,15,4000,-0.035204,0.03916
+latest available including cached native,total,2026 selection-exposed family maximum,native-neighbor transfers / observed,secondary_neighbors_only,900,452,900,452,446,15,4000,-0.029575,0.038532
+latest available including cached native,total,2026 selection-exposed family maximum,postseason football transfers / certified,bowl2_distribution,900,450,900,450,446,15,4000,-0.029268,0.03609
+latest available including cached native,total,2026 selection-exposed family maximum,postseason football transfers / observed,all4_distribution,900,444,900,444,446,15,4000,-0.032769,0.029889
+latest available including cached native,total,2026 selection-exposed family maximum,registered score distribution transport / certified,tree20_local160,900,454,900,454,446,15,4000,-0.040129,0.051481
+latest available including cached native,total,2026 selection-exposed family maximum,registered score distribution transport / observed,tree20_local160,900,457,900,457,446,15,4000,-0.035586,0.056009
+latest available including cached native,total,2026 selection-exposed family maximum,seven distribution releases,v118/T60/catboost/total/frontier_all/expressive/direct_cdf/direct_monotone,900,441,900,441,446,15,4000,-0.05341,0.041081
+latest available including cached native,total,2026 selection-exposed family maximum,six archive ensembles / certified,agreement,900,426,900,426,446,15,4000,-0.061574,0.010484
+latest available including cached native,total,2026 selection-exposed family maximum,six archive ensembles / observed,accuracy_select_vote,900,427,900,427,446,15,4000,-0.056231,0.01236
+latest available including cached native,total,2026 selection-exposed family maximum,team scoring and graph transfers / certified,v160_points8,900,447,900,447,446,15,4000,-0.026471,0.027086
+latest available including cached native,total,2026 selection-exposed family maximum,team scoring and graph transfers / observed,v160_points8,900,452,900,452,446,15,4000,-0.022485,0.036417
+latest available including cached native,total,chosen on 2025 registered source results,NBA full earlier-season single choice,football / score_native_blend_25,900,426,900,426,446,15,4000,-0.059028,0.011206
+latest available including cached native,total,chosen on 2025 registered source results,NFL and basketball disagreement gates / certified,registered close-band switch,900,425,900,425,446,15,4000,-0.058972,0.010358
+latest available including cached native,total,chosen on 2025 registered source results,NFL and basketball disagreement gates / observed,registered close-band switch,900,430,900,430,446,15,4000,-0.051082,0.01289
+latest available including cached native,total,chosen on 2025 registered source results,football feature and scoring policies / certified,trees2020_point,900,448,900,448,446,15,4000,-0.03986,0.041584
+latest available including cached native,total,chosen on 2025 registered source results,football feature and scoring policies / observed,score_native_blend_25,900,426,900,426,446,15,4000,-0.058459,0.009709
+latest available including cached native,total,chosen on 2025 registered source results,held-week calibrated models and feature removals / certified,adjacent_increment,900,445,900,445,446,15,4000,-0.043536,0.037568
+latest available including cached native,total,chosen on 2025 registered source results,held-week calibrated models and feature removals / observed,sport_native,900,440,900,440,446,15,4000,-0.041385,0.025304
+latest available including cached native,total,chosen on 2025 registered source results,native-neighbor transfers / certified,primary_half_native,900,446,900,446,446,15,4000,-0.032224,0.033333
+latest available including cached native,total,chosen on 2025 registered source results,native-neighbor transfers / observed,primary_half_native,900,451,900,451,446,15,4000,-0.018053,0.027134
+latest available including cached native,total,chosen on 2025 registered source results,postseason football transfers / certified,bowl4_agreement,900,432,900,432,446,15,4000,-0.050134,0.013175
+latest available including cached native,total,chosen on 2025 registered source results,postseason football transfers / observed,bowl4_market_equal,900,427,900,427,446,15,4000,-0.062432,0.015385
+latest available including cached native,total,chosen on 2025 registered source results,registered score distribution transport / certified,stack_local160_disagreement_gate,900,435,900,435,446,15,4000,-0.053073,0.026079
+latest available including cached native,total,chosen on 2025 registered source results,registered score distribution transport / observed,stack_local160_market_half,900,434,900,434,446,15,4000,-0.058336,0.030468
+latest available including cached native,total,chosen on 2025 registered source results,six archive ensembles / certified,agreement,900,426,900,426,446,15,4000,-0.060405,0.010802
+latest available including cached native,total,chosen on 2025 registered source results,six archive ensembles / observed,agreement,900,426,900,426,446,15,4000,-0.062578,0.009156
+latest available including cached native,total,chosen on 2025 registered source results,team scoring and graph transfers / certified,shorter_gross_ask_payout,900,442,900,442,446,15,4000,-0.025931,0.017178
+latest available including cached native,total,chosen on 2025 registered source results,team scoring and graph transfers / observed,shorter_gross_ask_payout,900,448,900,448,446,15,4000,0.0,0.005342
+latest available including cached native,winner,2026 selection-exposed family maximum,NBA full earlier-season single choice,football / joint_margin_d9eb3e276103,901,690,874,664,677,15,4000,-0.029959,0.002605
+latest available including cached native,winner,2026 selection-exposed family maximum,NFL and basketball disagreement gates / established,registered close-band switch,901,670,874,644,677,15,4000,-0.066421,-0.008275
+latest available including cached native,winner,2026 selection-exposed family maximum,bookmaker and conference features / established,ridge2020/half_book_margin/192,901,704,874,678,677,15,4000,-0.009472,0.011376
+latest available including cached native,winner,2026 selection-exposed family maximum,cross-sport family routing and removals / established,earlier_week/pooled_opponents/opponent_graph_form,901,698,874,672,677,15,4000,-0.021454,0.006984
+latest available including cached native,winner,2026 selection-exposed family maximum,five archived winner campaigns,v13_market_v090/predictions/v090/B_FOOTBALL_GROUPS/extra_trees/winner/combined/without_venue/calibrated,901,672,874,646,677,15,4000,-0.064966,-0.005679
+latest available including cached native,winner,2026 selection-exposed family maximum,fixed football model,ridge2020_local160,901,670,874,644,677,15,4000,-0.066668,-0.008121
+latest available including cached native,winner,2026 selection-exposed family maximum,football feature and scoring policies / established,shorter_gross_ask_payout,901,703,874,677,677,15,4000,-0.006711,0.005931
+latest available including cached native,winner,2026 selection-exposed family maximum,held-week calibrated models and feature removals / established,native_calibration,901,704,874,678,677,15,4000,-0.01146,0.011669
+latest available including cached native,winner,2026 selection-exposed family maximum,historical weekly forecast pools / established,last_eight_weeks_family_vote/calibrated_only,901,667,874,641,677,15,4000,-0.068871,-0.010134
+latest available including cached native,winner,2026 selection-exposed family maximum,matched Kalshi,higher ask; NO on equal asks,901,703,874,677,677,15,4000,0.0,0.0
+latest available including cached native,winner,2026 selection-exposed family maximum,postseason football transfers / established,bowl4_market_equal,901,671,874,645,677,15,4000,-0.065559,-0.00475
+latest available including cached native,winner,2026 selection-exposed family maximum,registered score distribution transport / established,stack_local160_market_half,901,695,874,669,677,15,4000,-0.02472,0.005441
+latest available including cached native,winner,2026 selection-exposed family maximum,seven archived winner campaigns,288ba505834676f714114ebc83e429c24d7a385756efae42f26c9f1d1952f9f7,901,676,874,650,677,15,4000,-0.063718,0.004102
+latest available including cached native,winner,2026 selection-exposed family maximum,six archive ensembles / established,accuracy_select_vote,901,688,874,662,677,15,4000,-0.035336,0.00232
+latest available including cached native,winner,2026 selection-exposed family maximum,team scoring and graph transfers / established,shorter_gross_ask_payout,901,703,874,677,677,15,4000,-0.006605,0.006227
+latest available including cached native,winner,chosen on 2025 registered source results,NBA full earlier-season single choice,football / joint_margin_d9eb3e276103,901,690,874,664,677,15,4000,-0.030178,0.0025
+latest available including cached native,winner,chosen on 2025 registered source results,NFL and basketball disagreement gates / established,registered close-band switch,901,670,874,644,677,15,4000,-0.065772,-0.008768
+latest available including cached native,winner,chosen on 2025 registered source results,football feature and scoring policies / established,joint_margin_d9eb3e276103,901,690,874,664,677,15,4000,-0.030269,0.002323
+latest available including cached native,winner,chosen on 2025 registered source results,held-week calibrated models and feature removals / established,native_calibration,901,704,874,678,677,15,4000,-0.011294,0.011921
+latest available including cached native,winner,chosen on 2025 registered source results,postseason football transfers / established,bowl4_market_equal,901,671,874,645,677,15,4000,-0.066027,-0.006872
+latest available including cached native,winner,chosen on 2025 registered source results,registered score distribution transport / established,stack_local160_disagreement_gate,901,684,874,658,677,15,4000,-0.040961,-0.003071
+latest available including cached native,winner,chosen on 2025 registered source results,six archive ensembles / established,accuracy_select_vote,901,688,874,662,677,15,4000,-0.03609,0.002458
+latest available including cached native,winner,chosen on 2025 registered source results,team scoring and graph transfers / established,v160_past42day_pool,901,694,874,668,677,15,4000,-0.025002,0.005863
+provider observed,spread,2026 selection-exposed family maximum,"1,485 repriced signed-margin policies","s157:1,0,3:4:-3:disagree_gross",630,339,630,339,330,15,4000,-0.032208,0.057661
+provider observed,spread,2026 selection-exposed family maximum,NBA full earlier-season single choice,football / joint_margin_14f9034d5b83,630,303,630,303,330,15,4000,-0.08689,0.009394
+provider observed,spread,2026 selection-exposed family maximum,NFL and basketball disagreement gates / certified,registered close-band switch,630,307,630,307,330,15,4000,-0.072653,0.001469
+provider observed,spread,2026 selection-exposed family maximum,NFL and basketball disagreement gates / observed,registered close-band switch,630,309,630,309,330,15,4000,-0.064274,-0.001397
+provider observed,spread,2026 selection-exposed family maximum,bookmaker and conference features / certified,ridge2016/drop_score/64,630,331,630,331,330,15,4000,-0.047621,0.051139
+provider observed,spread,2026 selection-exposed family maximum,bookmaker and conference features / observed,trees2020/drop_conference/64,630,333,630,333,330,15,4000,-0.045374,0.048139
+provider observed,spread,2026 selection-exposed family maximum,cross-sport family routing and removals / certified,earlier_week/pooled_opponents/joint_margin,630,316,630,316,330,15,4000,-0.078133,0.027737
+provider observed,spread,2026 selection-exposed family maximum,cross-sport family routing and removals / observed,earlier_week/best_opponent/team_score_transfer,630,318,630,318,330,15,4000,-0.060886,0.01876
+provider observed,spread,2026 selection-exposed family maximum,five archived panel releases,v090/B_FOOTBALL_GROUPS/tensorflow/margin/combined/without_cross_team_interactions/raw,630,325,630,325,330,15,4000,-0.057765,0.034486
+provider observed,spread,2026 selection-exposed family maximum,fixed football model,ridge2020_local160,630,312,630,312,330,15,4000,-0.070914,0.00742
+provider observed,spread,2026 selection-exposed family maximum,football feature and scoring policies / certified,joint_margin_21be93b59987,630,321,630,321,330,15,4000,-0.073053,0.032129
+provider observed,spread,2026 selection-exposed family maximum,football feature and scoring policies / observed,joint_margin_21be93b59987,630,329,630,329,330,15,4000,-0.042367,0.031156
+provider observed,spread,2026 selection-exposed family maximum,held-week calibrated models and feature removals / certified,sport_native_42d,630,317,630,317,330,15,4000,-0.061546,0.017152
+provider observed,spread,2026 selection-exposed family maximum,held-week calibrated models and feature removals / observed,sport_native_42d,630,325,630,325,330,15,4000,-0.052134,0.032932
+provider observed,spread,2026 selection-exposed family maximum,historical weekly forecast pools / observed,last_eight_weeks_family_vote/raw_only,630,313,630,313,330,15,4000,-0.066976,0.008211
+provider observed,spread,2026 selection-exposed family maximum,matched Kalshi,higher ask; NO on equal asks,630,330,630,330,330,15,4000,0.0,0.0
+provider observed,spread,2026 selection-exposed family maximum,native-neighbor transfers / certified,secondary_neighbors_only,630,312,630,312,330,15,4000,-0.066885,0.01022
+provider observed,spread,2026 selection-exposed family maximum,native-neighbor transfers / observed,secondary_neighbors_only,630,323,630,323,330,15,4000,-0.043826,0.019233
+provider observed,spread,2026 selection-exposed family maximum,postseason football transfers / certified,bowl4_defense_only,630,316,630,316,330,15,4000,-0.067568,0.022002
+provider observed,spread,2026 selection-exposed family maximum,postseason football transfers / observed,bowl4_defense_only,630,332,630,332,330,15,4000,-0.037766,0.047809
+provider observed,spread,2026 selection-exposed family maximum,registered score distribution transport / certified,tree20_local160,630,316,630,316,330,15,4000,-0.065109,0.021372
+provider observed,spread,2026 selection-exposed family maximum,registered score distribution transport / observed,tree20_local160,630,319,630,319,330,15,4000,-0.060032,0.024542
+provider observed,spread,2026 selection-exposed family maximum,seven distribution releases,v118/T60/xgboost/margin/without_matchups/balanced/direct_cdf/direct_calibrated,630,321,630,321,330,15,4000,-0.06362,0.034643
+provider observed,spread,2026 selection-exposed family maximum,six archive ensembles / certified,agreement,630,312,630,312,330,15,4000,-0.069107,0.007068
+provider observed,spread,2026 selection-exposed family maximum,six archive ensembles / observed,brier_all,630,312,630,312,330,15,4000,-0.067011,0.014494
+provider observed,spread,2026 selection-exposed family maximum,team scoring and graph transfers / certified,ridge2020_local160,630,312,630,312,330,15,4000,-0.06963,0.008173
+provider observed,spread,2026 selection-exposed family maximum,team scoring and graph transfers / observed,v160_past42day_pool,630,321,630,321,330,15,4000,-0.051037,0.02062
+provider observed,spread,chosen on 2025 registered source results,"1,485 repriced signed-margin policies","s157:3,0,1:6:3:disagree_gross",630,330,630,330,330,15,4000,-0.052802,0.046794
+provider observed,spread,chosen on 2025 registered source results,NBA full earlier-season single choice,football / joint_margin_14f9034d5b83,630,303,630,303,330,15,4000,-0.08669,0.009952
+provider observed,spread,chosen on 2025 registered source results,NFL and basketball disagreement gates / certified,registered close-band switch,630,307,630,307,330,15,4000,-0.071559,0.00289
+provider observed,spread,chosen on 2025 registered source results,NFL and basketball disagreement gates / observed,registered close-band switch,630,309,630,309,330,15,4000,-0.065408,-0.001394
+provider observed,spread,chosen on 2025 registered source results,football feature and scoring policies / certified,joint_margin_14f9034d5b83,630,304,630,304,330,15,4000,-0.091325,0.002822
+provider observed,spread,chosen on 2025 registered source results,football feature and scoring policies / observed,joint_margin_14f9034d5b83,630,303,630,303,330,15,4000,-0.087203,0.009578
+provider observed,spread,chosen on 2025 registered source results,held-week calibrated models and feature removals / certified,sport_calibration,630,314,630,314,330,15,4000,-0.065643,0.010043
+provider observed,spread,chosen on 2025 registered source results,held-week calibrated models and feature removals / observed,sport_calibration,630,308,630,308,330,15,4000,-0.076569,0.0
+provider observed,spread,chosen on 2025 registered source results,native-neighbor transfers / certified,secondary_neighbors_only,630,312,630,312,330,15,4000,-0.06654,0.00842
+provider observed,spread,chosen on 2025 registered source results,native-neighbor transfers / observed,secondary_neighbors_only,630,323,630,323,330,15,4000,-0.043883,0.020272
+provider observed,spread,chosen on 2025 registered source results,postseason football transfers / certified,bowl4_points,630,308,630,308,330,15,4000,-0.075863,0.00452
+provider observed,spread,chosen on 2025 registered source results,postseason football transfers / observed,bowl4_on_postseason,630,312,630,312,330,15,4000,-0.069808,0.008792
+provider observed,spread,chosen on 2025 registered source results,registered score distribution transport / certified,equal_global,630,311,630,311,330,15,4000,-0.075158,0.013374
+provider observed,spread,chosen on 2025 registered source results,registered score distribution transport / observed,equal_global,630,312,630,312,330,15,4000,-0.071731,0.015175
+provider observed,spread,chosen on 2025 registered source results,six archive ensembles / certified,agreement,630,312,630,312,330,15,4000,-0.069623,0.007875
+provider observed,spread,chosen on 2025 registered source results,six archive ensembles / observed,agreement,630,312,630,312,330,15,4000,-0.07023,0.009242
+provider observed,spread,chosen on 2025 registered source results,team scoring and graph transfers / certified,ridge2020_local160,630,312,630,312,330,15,4000,-0.070554,0.008986
+provider observed,spread,chosen on 2025 registered source results,team scoring and graph transfers / observed,v160_team8_half_ask,630,316,630,316,330,15,4000,-0.0616,0.014467
+provider observed,total,2026 selection-exposed family maximum,NBA full earlier-season single choice,football / score_native_blend_25,765,372,765,372,383,15,4000,-0.051386,0.019116
+provider observed,total,2026 selection-exposed family maximum,NFL and basketball disagreement gates / certified,registered close-band switch,765,368,765,368,383,15,4000,-0.05724,0.011738
+provider observed,total,2026 selection-exposed family maximum,NFL and basketball disagreement gates / observed,registered close-band switch,765,368,765,368,383,15,4000,-0.053917,0.010492
+provider observed,total,2026 selection-exposed family maximum,bookmaker and conference features / certified,ridge2020/drop_conference/64,765,389,765,389,383,15,4000,-0.036025,0.051034
+provider observed,total,2026 selection-exposed family maximum,bookmaker and conference features / observed,ridge2020/drop_conference/64,765,397,765,397,383,15,4000,-0.022307,0.055224
+provider observed,total,2026 selection-exposed family maximum,cross-sport family routing and removals / certified,earlier_season/pooled_opponents/ridge_2016,765,412,765,412,383,15,4000,-0.0059,0.078486
+provider observed,total,2026 selection-exposed family maximum,cross-sport family routing and removals / observed,earlier_week/best_opponent/ridge_2016,765,402,765,402,383,15,4000,-0.016089,0.064989
+provider observed,total,2026 selection-exposed family maximum,five archived panel releases,v090/A_SOURCE_ABLATIONS/extra_trees/total/combined/without_betrivers/raw,765,374,765,374,383,15,4000,-0.054851,0.03189
+provider observed,total,2026 selection-exposed family maximum,fixed football model,ridge2020_local160,765,364,765,364,383,15,4000,-0.057514,0.008415
+provider observed,total,2026 selection-exposed family maximum,football feature and scoring policies / certified,earlier_season_ridge_market_classifier,765,391,765,391,383,15,4000,-0.022807,0.042382
+provider observed,total,2026 selection-exposed family maximum,football feature and scoring policies / observed,earlier_season_ridge_market_classifier,765,397,765,397,383,15,4000,-0.005595,0.04023
+provider observed,total,2026 selection-exposed family maximum,held-week calibrated models and feature removals / certified,opposite_score_edge,765,393,765,393,383,15,4000,-0.030151,0.054547
+provider observed,total,2026 selection-exposed family maximum,held-week calibrated models and feature removals / observed,opposite_score_edge,765,396,765,396,383,15,4000,-0.015515,0.050174
+provider observed,total,2026 selection-exposed family maximum,historical weekly forecast pools / observed,weekly_leader/raw_only,765,370,765,370,383,15,4000,-0.055685,0.022333
+provider observed,total,2026 selection-exposed family maximum,matched Kalshi,higher ask; NO on equal asks,765,383,765,383,383,15,4000,0.0,0.0
+provider observed,total,2026 selection-exposed family maximum,native-neighbor transfers / certified,primary_half_native,765,385,765,385,383,15,4000,-0.029041,0.036844
+provider observed,total,2026 selection-exposed family maximum,native-neighbor transfers / observed,primary_half_native,765,383,765,383,383,15,4000,-0.025039,0.027501
+provider observed,total,2026 selection-exposed family maximum,postseason football transfers / certified,all4_distribution,765,384,765,384,383,15,4000,-0.038202,0.044612
+provider observed,total,2026 selection-exposed family maximum,postseason football transfers / observed,all4_points,765,385,765,385,383,15,4000,-0.033533,0.036986
+provider observed,total,2026 selection-exposed family maximum,registered score distribution transport / certified,tree20_local160,765,388,765,388,383,15,4000,-0.032024,0.047133
+provider observed,total,2026 selection-exposed family maximum,registered score distribution transport / observed,tree20_local160,765,391,765,391,383,15,4000,-0.023067,0.046958
+provider observed,total,2026 selection-exposed family maximum,seven distribution releases,v118/T60/lightgbm/total/without_rest_schedule/balanced/direct_cdf/fixed_half_blend,765,378,765,378,383,15,4000,-0.053884,0.047571
+provider observed,total,2026 selection-exposed family maximum,six archive ensembles / certified,accuracy_select_vote,765,365,765,365,383,15,4000,-0.060572,0.013915
+provider observed,total,2026 selection-exposed family maximum,six archive ensembles / observed,brier42_all,765,368,765,368,383,15,4000,-0.053957,0.013088
+provider observed,total,2026 selection-exposed family maximum,team scoring and graph transfers / certified,shorter_gross_ask_payout,765,388,765,388,383,15,4000,-0.019366,0.033094
+provider observed,total,2026 selection-exposed family maximum,team scoring and graph transfers / observed,shorter_gross_ask_payout,765,385,765,385,383,15,4000,-0.015365,0.021477
+provider observed,total,chosen on 2025 registered source results,NBA full earlier-season single choice,football / score_native_blend_25,765,372,765,372,383,15,4000,-0.049763,0.017242
+provider observed,total,chosen on 2025 registered source results,NFL and basketball disagreement gates / certified,registered close-band switch,765,368,765,368,383,15,4000,-0.054669,0.012034
+provider observed,total,chosen on 2025 registered source results,NFL and basketball disagreement gates / observed,registered close-band switch,765,368,765,368,383,15,4000,-0.053807,0.010052
+provider observed,total,chosen on 2025 registered source results,football feature and scoring policies / certified,trees2020_point,765,385,765,385,383,15,4000,-0.037848,0.045059
+provider observed,total,chosen on 2025 registered source results,football feature and scoring policies / observed,score_native_blend_25,765,372,765,372,383,15,4000,-0.049274,0.018629
+provider observed,total,chosen on 2025 registered source results,held-week calibrated models and feature removals / certified,adjacent_increment,765,382,765,382,383,15,4000,-0.03599,0.033675
+provider observed,total,chosen on 2025 registered source results,held-week calibrated models and feature removals / observed,sport_native,765,380,765,380,383,15,4000,-0.031916,0.023747
+provider observed,total,chosen on 2025 registered source results,native-neighbor transfers / certified,primary_half_native,765,385,765,385,383,15,4000,-0.029268,0.037038
+provider observed,total,chosen on 2025 registered source results,native-neighbor transfers / observed,primary_half_native,765,383,765,383,383,15,4000,-0.025,0.027367
+provider observed,total,chosen on 2025 registered source results,postseason football transfers / certified,bowl4_agreement,765,371,765,371,383,15,4000,-0.048885,0.019557
+provider observed,total,chosen on 2025 registered source results,postseason football transfers / observed,bowl4_market_equal,765,367,765,367,383,15,4000,-0.060259,0.016767
+provider observed,total,chosen on 2025 registered source results,registered score distribution transport / certified,stack_local160_disagreement_gate,765,374,765,374,383,15,4000,-0.047622,0.026636
+provider observed,total,chosen on 2025 registered source results,registered score distribution transport / observed,stack_local160_market_half,765,372,765,372,383,15,4000,-0.054392,0.028169
+provider observed,total,chosen on 2025 registered source results,six archive ensembles / certified,agreement,765,365,765,365,383,15,4000,-0.056479,0.008717
+provider observed,total,chosen on 2025 registered source results,six archive ensembles / observed,agreement,765,365,765,365,383,15,4000,-0.057222,0.008274
+provider observed,total,chosen on 2025 registered source results,team scoring and graph transfers / certified,shorter_gross_ask_payout,765,388,765,388,383,15,4000,-0.018802,0.034125
+provider observed,total,chosen on 2025 registered source results,team scoring and graph transfers / observed,shorter_gross_ask_payout,765,385,765,385,383,15,4000,-0.01585,0.021158
+provider observed,winner,2026 selection-exposed family maximum,NBA full earlier-season single choice,football / joint_margin_d9eb3e276103,765,574,765,574,578,15,4000,-0.021312,0.012398
+provider observed,winner,2026 selection-exposed family maximum,NFL and basketball disagreement gates / established,registered close-band switch,765,558,765,558,578,15,4000,-0.050948,-0.001161
+provider observed,winner,2026 selection-exposed family maximum,bookmaker and conference features / established,ridge2016/drop_favorite/192,765,582,765,582,578,15,4000,-0.006832,0.016226
+provider observed,winner,2026 selection-exposed family maximum,cross-sport family routing and removals / established,earlier_week/pooled_opponents/opponent_graph_form,765,578,765,578,578,15,4000,-0.010406,0.010444
+provider observed,winner,2026 selection-exposed family maximum,five archived winner campaigns,v13_market_v090/predictions/v090/B_FOOTBALL_GROUPS/extra_trees/winner/combined/without_venue/calibrated,765,560,765,560,578,15,4000,-0.050297,0.001192
+provider observed,winner,2026 selection-exposed family maximum,fixed football model,ridge2020_local160,765,559,765,559,578,15,4000,-0.049794,0.0
+provider observed,winner,2026 selection-exposed family maximum,football feature and scoring policies / established,score_native_blend_25,765,579,765,579,578,15,4000,-0.010472,0.01253
+provider observed,winner,2026 selection-exposed family maximum,held-week calibrated models and feature removals / established,native_calibration,765,581,765,581,578,15,4000,-0.009472,0.015646
+provider observed,winner,2026 selection-exposed family maximum,historical weekly forecast pools / established,last_eight_weeks_family_vote/calibrated_only,765,555,765,555,578,15,4000,-0.05599,-0.003279
+provider observed,winner,2026 selection-exposed family maximum,matched Kalshi,higher ask; NO on equal asks,765,578,765,578,578,15,4000,0.0,0.0
+provider observed,winner,2026 selection-exposed family maximum,postseason football transfers / established,bowl4_market_equal,765,563,765,563,578,15,4000,-0.045459,0.005875
+provider observed,winner,2026 selection-exposed family maximum,registered score distribution transport / established,stack_local160_market_half,765,574,765,574,578,15,4000,-0.020173,0.006258
+provider observed,winner,2026 selection-exposed family maximum,seven archived winner campaigns,288ba505834676f714114ebc83e429c24d7a385756efae42f26c9f1d1952f9f7,765,564,765,564,578,15,4000,-0.04739,0.00936
+provider observed,winner,2026 selection-exposed family maximum,six archive ensembles / established,accuracy_select_vote,765,570,765,570,578,15,4000,-0.026464,0.005988
+provider observed,winner,2026 selection-exposed family maximum,team scoring and graph transfers / established,shorter_gross_ask_payout,765,579,765,579,578,15,4000,-0.008683,0.011251
+provider observed,winner,chosen on 2025 registered source results,NBA full earlier-season single choice,football / joint_margin_d9eb3e276103,765,574,765,574,578,15,4000,-0.021879,0.012449
+provider observed,winner,chosen on 2025 registered source results,NFL and basketball disagreement gates / established,registered close-band switch,765,558,765,558,578,15,4000,-0.050758,-0.001373
+provider observed,winner,chosen on 2025 registered source results,football feature and scoring policies / established,joint_margin_d9eb3e276103,765,574,765,574,578,15,4000,-0.02095,0.012423
+provider observed,winner,chosen on 2025 registered source results,held-week calibrated models and feature removals / established,native_calibration,765,581,765,581,578,15,4000,-0.009594,0.015504
+provider observed,winner,chosen on 2025 registered source results,postseason football transfers / established,bowl4_market_equal,765,563,765,563,578,15,4000,-0.046414,0.006117
+provider observed,winner,chosen on 2025 registered source results,registered score distribution transport / established,stack_local160_disagreement_gate,765,568,765,568,578,15,4000,-0.030675,0.004706
+provider observed,winner,chosen on 2025 registered source results,six archive ensembles / established,accuracy_select_vote,765,570,765,570,578,15,4000,-0.026787,0.005657
+provider observed,winner,chosen on 2025 registered source results,team scoring and graph transfers / established,v160_past42day_pool,765,573,765,573,578,15,4000,-0.021277,0.0069

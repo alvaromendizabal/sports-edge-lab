@@ -1,0 +1,12 @@
+{
+  "competition": "FBS",
+  "evidence_class": "held 2026, prior-selected on 2025; earlier 2026 research exposure disclosed",
+  "id": "FBS_V168_NBA_FULL_EARLIER_SEASON_SINGLE_CHOICE_OBSERVED_KALSHI_R1",
+  "parent_id": "NBA_V15_FULL_EARLIER_SEASON_SINGLE_CHOICE_R1_VALIDATION_336",
+  "proof": "docs/fbs/v15/research/v168-provider-validation/README.md",
+  "receiving_results_sha256": "7ae83cfcf22ef43ad23d335078f9bedcd3284eb676fdf46b31049aeff97b670e",
+  "registration_sha256": "cb934df38efc2f15f5fedf59235f8e5b972a70b721d19ad58cff9398913bdaa7",
+  "scope": "Separate whole-pool earlier-season selection by market. Latest combined 2026 winner 690/901 (664 vs 677 on 874 matched), spread 448/899 vs 460, total 426/900 vs 446. All three trail their matched Kalshi controls. Retain as research.",
+  "source_code_sha256": "8d3888936f13a2ea13c03a8539e58f9336dd39417f982d8e0e8a838cc3d2bb36",
+  "type": "independent_receiving_validation"
+}

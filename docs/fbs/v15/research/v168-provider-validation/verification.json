@@ -1,0 +1,12 @@
+{
+  "archive_scorecards_checked": 53016,
+  "base_model_refits": 0,
+  "covered_fixture_markets": 2847,
+  "held_model_game_decisions": 42794639,
+  "leader_game_rows_recounted": 178718,
+  "production_ancestor_board": "71308eb1ab2764d32e5fb951989addda22e05eb394207a2039ebe6d838980c5f",
+  "production_ancestor_manifest": "41cffcbc0391dc602f9b773fca25f3de99cab29edcd2f1053aca05c6933f8b30",
+  "reproduced_original_grid_base_decisions": 2160675,
+  "settled_source_targets_checked": 2160,
+  "winning_policies_and_earlier_selections_independently_recounted": 222
+}
