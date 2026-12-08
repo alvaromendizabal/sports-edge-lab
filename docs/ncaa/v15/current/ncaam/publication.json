@@ -20,8 +20,8 @@
   },
   "files": {
     "README.md": {
-      "bytes": 1864,
-      "sha256": "685d7b67dfb4dfe672c043835b21bbf68213a3c4548b71d5a5c8510c13c1b9b0"
+      "bytes": 2138,
+      "sha256": "8b17d5c7dbd2e19eeb00d1c5ee109c73d60c7c677b94b7ed414ed5fdfd581219"
     },
     "board-2026-12-07.md": {
       "bytes": 4348,
@@ -68,8 +68,8 @@
       "sha256": "8f0ff85c1f3592a83057250a518cc0c27a2bc5b0cce2b36e59a16f326e59caa9"
     },
     "exact-regrade/fixtures.csv.gz": {
-      "bytes": 959347,
-      "sha256": "297b090b2d266f28a6f14a9453d81744982efdc8dc98e42fba049f9cb89cc258"
+      "bytes": 961616,
+      "sha256": "ba49d2d3de1ee5bc2604f781620c6bedf1e96b4f9cafae6bafc890aee90e690a"
     },
     "exact-regrade/matched.csv": {
       "bytes": 13763,
@@ -92,8 +92,8 @@
       "sha256": "85283919c01a0fa0b768ce2594638d4258fc999c7911b5eea03c5c374513d1b5"
     },
     "fixtures.csv.gz": {
-      "bytes": 1207344,
-      "sha256": "7d48bd7c6ce77a7d21bc8520ffd607c624ed1d47cb04551b179eb93adf6c5d0b"
+      "bytes": 1210226,
+      "sha256": "aeec2a9d38d03d2f84b75ca9984e1244732c291722d2c018eb7b1179552e5a32"
     },
     "following-week.csv": {
       "bytes": 156117,
@@ -152,8 +152,8 @@
       "sha256": "d871690dd0a5b64618991f1fdf110e94eb595aae15e8b43ebe1f3f363a1dfb3b"
     },
     "week.csv": {
-      "bytes": 207829,
-      "sha256": "073e96317cbb5b08bd7f8ba81c41da59676aa3e9b8dcecbb24f250cfc94bd4a8"
+      "bytes": 208602,
+      "sha256": "a7565f93d62d9affdc3f9d870275f65563cc17dbcc8dc2ca6db8024255160368"
     }
   },
   "refreshed_exact_run": {

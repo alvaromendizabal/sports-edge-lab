@@ -1,0 +1,24 @@
+{
+  "original_forecast_source_sha256": "2de5afe1f8755b9c36a7cdb393c18689180cdf8342a658fbd120bd4716c499a1",
+  "source": "Shared release seeds/ncaaw/validation_assets.json; forecasts have no market price or native quote time. Separate legacy T\u221260 side receipts contain terms and no prices.",
+  "rows": [
+    {
+      "game_id": "ncaaw:ncaa:contest:6645985",
+      "match": "Charleston So. at Ga. Southern",
+      "original_winner": "Ga. Southern",
+      "original_issue_utc": "2026-12-05T00:01:53.843910Z",
+      "original_quote_utc": null,
+      "original_price": null,
+      "validation_quote_utc": "2026-12-07T15:45:00Z"
+    },
+    {
+      "game_id": "ncaaw:ncaa:contest:6665462",
+      "match": "Prairie View at Lamar University",
+      "original_winner": "Lamar University",
+      "original_issue_utc": "2026-12-05T00:01:53.843910Z",
+      "original_quote_utc": null,
+      "original_price": null,
+      "validation_quote_utc": "2026-12-07T16:45:00Z"
+    }
+  ]
+}
