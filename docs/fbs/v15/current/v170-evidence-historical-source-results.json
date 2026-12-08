@@ -1,0 +1,33 @@
+{
+  "provider": "The Odds API",
+  "bookmakers": "kalshi",
+  "history": [
+    {
+      "markets": "combined observed missing spreads and totals",
+      "fixture_markets": 3,
+      "requests": 246,
+      "returned_empty": 243,
+      "event_unavailable": 3,
+      "recovered_pairs": 0,
+      "charged_credits": 0,
+      "private_receipt_sha256": "412c3a6965f03abbe4aed10255ec30d14a453430434fcd29af8682cb0e919964"
+    },
+    {
+      "markets": "unmatched winners",
+      "fixture_markets": 27,
+      "requests": 2214,
+      "recovered_pairs": 0,
+      "charged_credits": 0,
+      "private_receipt_sha256": "388770f7e24a48de169d28ef57d3b70cde7f2450e1883e0eb7cbf862812cc300"
+    },
+    {
+      "markets": "provider spreads and totals lacking pairs",
+      "fixture_markets": 407,
+      "requests": 1626,
+      "reused": 12,
+      "recovered_pairs": 0,
+      "charged_credits": 0,
+      "private_receipt_sha256": "def151be527b675041ae7c601617099f87775e54d107d39f976e33f76cc79f90"
+    }
+  ]
+}

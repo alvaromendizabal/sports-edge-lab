@@ -1,0 +1,22 @@
+{
+  "id": "FBS_V170_NCAA_PAIRED_PORTFOLIO_NFL_SCORE_ERRORS_R1",
+  "registry": {
+    "entries": 99,
+    "git_blob": "ad5151b08742dfcc3960c104f4d2f34a0e505edd",
+    "last": "NFL_V15_NBA_PAIRED_SCORE_RESIDUALS_R1"
+  },
+  "origin": [
+    "NCAA_V15_RECEIVING_PAIRED_POLICIES_R2_NCAAM",
+    "NCAA_V15_NFL_SEPARATE_TEAM_TOTALS_RECEIVER_20261207_NCAAM",
+    "NCAA_V15_RECEIVING_PAIRED_POLICIES_R2_NCAAW",
+    "NCAA_V15_NFL_SEPARATE_TEAM_TOTALS_RECEIVER_20261207_NCAAW",
+    "NCAA_V15_ARCHIVE_FAMILY_VOTE_20261207_R1_NCAAM_SCHOOL_WITNESSES",
+    "NFL_V15_NBA_PAIRED_SCORE_RESIDUALS_R1"
+  ],
+  "scope": "Local FBS adaptation frozen before its results. Reprice original ridge2016, ridge2020 and trees2020 saved score laws first on sealed targets. All 901 final fixtures retained in coverage. Compare on identical matched YES/NO contracts across the combined observations, subscription-only observations, and proven exact native target panels; original established winner control is separate. No new quotes, base fits or prospective issues.",
+  "time": "Use Monday 00:00 America/Los_Angeles freezes. Final scores must match a dated cfbfastR edition published before freeze, agree with the owner final and native settlement, mature by kickoff+48h, and come from earlier games. Frozen published 2026 editions through December 7. 2025 offers no restored weekly scoreboard editions in this test; never train these score-history inputs on unseen prior-year scores. Retain V169 earlier-year selector grades and show 2025 native scorecard or fallback where applicable.",
+  "nba_nfl": "For both clubs use last ten earlier same-season paired scores with four pseudo-games at the league scoring mean. Average the two attacking/defending rates. Build genuine paired margin and total forecast errors only for earlier independently forecast and matured games, minimum 40. All eligible errors, nearest up to 160 using standardized squared Euclidean predicted margin and total, or nearest mixed 50/50 with normalized two executable asks. Use half-count smoothing, no tied winner trials and NO on probability 0.5. Fall back to market if insufficient. Reprice each signed threshold from terms.",
+  "ncaa": "Evaluate seven NCAA receiving policies on identical FBS rows, using the two men/women receiving entries as one rule set. Weekly best of native control, timely average saved team-score points, five-pseudogame earlier score and equal average calibrated local football residual law, earlier-disagreement selector, direct four-way majority, expanding and trailing 42-day inverse-Brier pool on joint direct component probabilities (three local and equal blend, at least 5 earlier joint observations, deduplicate identical histories), and all/nearest160 earlier median-error point correction (20 earlier direct predictions, L1 distance). Earlier settled same-market/population only. Weekly four-choice needs 20 observations; disagreement needs five. Point, calibrated, tied vote and invalid cases follow donor source/control rules. NFL+NCAA forecasts reconstructed on held markets without selecting using 2026 outcomes. Weekly four choice, earlier route, and Brier train only after actual settled-clock evidence. Team-score and two-sided native terms stay local to FBS.",
+  "metrics": "Per method, market and cohort, publish correct/graded, matched Kalshi, fixed, direct, fallback, missing controls, only-model and only-Kalshi wins, 95% Wilson accuracy, weekly folds and decision hashes. No canonical promotion from local retrospective performance.",
+  "carry": "Two identical NCAA separate-team total receivers: locally checked in the V169 93-entry crosswalk. NCAA men's school clock receipt reuses its tested fractional family vote. Previously published earlier FBS source methods preserved; actual score tape reused, no duplicate sport panel count."
+}

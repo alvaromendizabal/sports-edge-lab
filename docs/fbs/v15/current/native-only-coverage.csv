@@ -1,0 +1,6 @@
+competition,kind,evidence_level,completed,selected,unresolved,proven_no_pair,pending,target_id,graded,correct,wrong,matched_n,matched_model_correct,matched_market_correct,direct,fallback,missing,as_issued,late_issues,replays,trials,additional_correct_for_70
+FBS,winner,established,901,901,0,0,48,FBS_NATIVE_WINNER_SETTLEMENT_NO_PRICE_R1,901,670,231,780,558,591,901,0,0,0,0,901,1,0
+FBS,spread,certified,901,658,243,0,48,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,658,330,328,658,330,331,658,0,0,0,0,658,1,131
+FBS,total,certified,901,606,295,0,48,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,606,284,322,606,284,300,606,0,0,0,0,606,1,141
+FBS,spread,observed,901,897,4,0,48,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,897,446,451,897,446,458,897,0,0,0,0,897,1,182
+FBS,total,observed,901,892,9,0,48,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,892,422,470,892,422,444,892,0,0,0,0,892,1,203
