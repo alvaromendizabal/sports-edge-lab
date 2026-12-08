@@ -1,80 +1,63 @@
 # NCAA Division I basketball · December 7, 2026
 
-[Men’s picks for today](ncaam/board-2026-12-07.md) · [Women’s picks for today](ncaaw/board-2026-12-07.md) · [Men’s season ledger](ncaam/fixtures.csv.gz) · [Women’s season ledger](ncaaw/fixtures.csv.gz)
+Men’s and women’s results use separate fixture ledgers and policy registries. The eight Pacific dates from December 7 through December 14 have 598 game rows. Each market shows a pick with its original issue and quote times or the input needed to issue one. The current boards were issued at 6:03:35 p.m. Pacific for men and 6:03:39 p.m. for women. Historical regrading used the official finals available that evening.
 
-## Saved pregame forecasts on exact T−15 targets
+| Division | Announced / final | Games Dec 7–14 | Game-by-game picks and clocks | Full season | Exact T−15 results | Provider-observed results |
+|---|---:|---:|---|---|---|---|
+| Men | 6,087 / 2,003 | 319 | [Daily boards](ncaam/README.md) · [Picks and clocks](ncaam/picks-with-times.md) | [All fixture rows](ncaam/fixtures.csv.gz) | [Validation and gaps](ncaam/exact-regrade/README.md) | [Matched scorecard](ncaam/provider-scorecard.md) |
+| Women | 5,786 / 1,958 | 279 | [Daily boards](ncaaw/README.md) · [Picks and clocks](ncaaw/picks-with-times.md) | [All fixture rows](ncaaw/fixtures.csv.gz) | [Validation and gaps](ncaaw/exact-regrade/README.md) | [Matched scorecard](ncaaw/provider-scorecard.md) |
 
-| League | Market | Evidence | Finals | Verified selection | Settled & checked | Finals without grade | Saved correct / graded | 95% Wilson interval | Saved vs Kalshi correct / matched | More for 70% on saved grades |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Men | Winner | Native winner | 1,995 | 1,377 | 1,376 | 619 | 95/137 (69.3%) | 61.2%–76.4% | 71 vs 77 / 106 | 1 |
-| Men | Spread | Certified | 1,995 | 182 | 182 | 1,813 | 50/89 (56.2%) | 45.8%–66.0% | 50 vs 49 / 89 | 13 |
-| Men | Spread | Best observed | 1,995 | 1,068 | 1,068 | 927 | 78/134 (58.2%) | 49.7%–66.2% | 78 vs 75 / 134 | 16 |
-| Men | Total | Certified | 1,995 | 179 | 179 | 1,816 | 16/39 (41.0%) | 27.1%–56.6% | 16 vs 23 / 39 | 12 |
-| Men | Total | Best observed | 1,995 | 1,093 | 1,093 | 902 | 56/135 (41.5%) | 33.5%–49.9% | 56 vs 71 / 135 | 39 |
-| Women | Winner | Native winner | 1,948 | 1,393 | 1,392 | 556 | 102/128 (79.7%) | 71.9%–85.7% | 56 vs 56 / 78 | 0 |
-| Women | Spread | Certified | 1,948 | 77 | 76 | 1,872 | 24/35 (68.6%) | 52.0%–81.4% | 24 vs 19 / 35 | 1 |
-| Women | Spread | Best observed | 1,948 | 349 | 348 | 1,600 | 69/114 (60.5%) | 51.4%–69.0% | 69 vs 76 / 114 | 11 |
-| Women | Total | Certified | 1,948 | 62 | 61 | 1,887 | 14/22 (63.6%) | 43.0%–80.3% | 14 vs 11 / 22 | 2 |
-| Women | Total | Best observed | 1,948 | 354 | 353 | 1,595 | 87/119 (73.1%) | 64.5%–80.3% | 87 vs 82 / 119 | 0 |
+## Original forecasts repriced on native T−15 evidence
 
-Certified means the market-wide best pair was proven. Best observed selects the strongest authentic pair available and includes certified fixtures. Spreads and totals each select the native ticker with the highest smaller gross payout, with no floor or cap. The control takes the shorter gross payout on that same contract, using native NO on a tie. Repricing a pregame forecast preserves the original forecast clock. Its side record carries the time at which the native contract was attached.
+Coverage counts are settled targets among completed games. Certified spread and total rows require proof that the chosen contract maximized the smaller of the two gross payouts across the whole eligible market. Best-observed rows include certified games and retain the strongest verified pair where the full menu could not be established. In the matched column, the first number is the saved model’s correct count, the second is Kalshi’s, and the denominator is identical. Neither payout floor nor cap was applied.
 
-## All decisions on each resolved population
+| Division | Target | Target coverage / finals | Saved correct / graded | Saved vs Kalshi / matched | More correct for 70% on saved cohort |
+|---|---|---:|---:|---:|---:|
+| Men | Verified winner | 1,548/2,003 | 109/156 (69.9%) | 79 vs 86 / 119 | 1 |
+| Men | Certified spread | 198/2,003 | 50/90 (55.6%) | 50 vs 50 / 90 | 13 |
+| Men | Best-observed spread | 1,189/2,003 | 88/152 (57.9%) | 88 vs 86 / 152 | 19 |
+| Men | Certified total | 189/2,003 | 17/40 (42.5%) | 17 vs 23 / 40 | 11 |
+| Men | Best-observed total | 1,206/2,003 | 65/153 (42.5%) | 65 vs 81 / 153 | 43 |
+| Women | Verified winner | 1,559/1,958 | 115/144 (79.9%) | 63 vs 64 / 88 | 0 |
+| Women | Certified spread | 102/1,958 | 24/36 (66.7%) | 24 vs 19 / 36 | 2 |
+| Women | Best-observed spread | 374/1,958 | 76/128 (59.4%) | 76 vs 85 / 128 | 14 |
+| Women | Certified total | 71/1,958 | 14/23 (60.9%) | 14 vs 11 / 23 | 3 |
+| Women | Best-observed total | 377/1,958 | 95/134 (70.9%) | 95 vs 90 / 134 | 0 |
 
-The table ranks the owner’s registered policies that supplied a decision for every settled target in the row. Some leaders use the fixed control when their forecast is missing. Policy selection used current-season comparisons. The two historical validation years do not yet support a proven winner. Full-season accuracy remains unavailable in both leagues.
+## Kalshi through The Odds API
 
+New requests used the existing subscription with `bookmakers=kalshi`. There were 498 men’s and 500 women’s bulk historical request times, followed by 1,583 and 326 event-level requests covering primary and alternate markets. For each fixture the study uses the latest eligible provider snapshot at or before the established T−15 cutoff. Its quote clock can precede T−15. These observations add no newly certified exact-cutoff prices. Named complementary half-point contracts carry official-score outcomes. Equal-price controls require known native NO orientation.
 
-| League | Market | Evidence | Policy | Correct / graded | 95% Wilson interval | Fixed Kalshi | Model only / control only | Direct / fallback | More for 70% |
-|---|---|---|---|---|---|---|---|---|---|
-| Men | Spread | Certified | `frozen_residual_else_market` | 96/182 (52.7%) | 45.5%–59.9% | 94/182 | 19 / 17 | 87 / 95 | 32 |
-| Men | Spread | Best observed | `frozen_residual_else_market` | 599/1,068 (56.1%) | 53.1%–59.0% | 595/1,068 | 28 / 24 | 131 / 937 | 149 |
-| Men | Total | Certified | `earlier_date_score_shrink10` | 101/179 (56.4%) | 49.1%–63.5% | 92/179 | 48 / 39 | 179 / 0 | 25 |
-| Men | Total | Best observed | `T15_shorter_native` | 611/1,093 (55.9%) | 52.9%–58.8% | 611/1,093 | 0 / 0 | 1093 / 0 | 155 |
-| Women | Spread | Certified | `earlier_date_score_shrink2` | 46/76 (60.5%) | 49.3%–70.8% | 41/76 | 22 / 17 | 76 / 0 | 8 |
-| Women | Spread | Best observed | `T15_shorter_native` | 228/348 (65.5%) | 60.4%–70.3% | 228/348 | 0 / 0 | 348 / 0 | 16 |
-| Women | Total | Certified | `issued_else_market` | 36/61 (59.0%) | 46.5%–70.5% | 33/61 | 5 / 2 | 22 / 39 | 7 |
-| Women | Total | Best observed | `issued_else_market` | 246/353 (69.7%) | 64.7%–74.2% | 241/353 | 12 / 7 | 119 / 234 | 2 |
+| Division | Market | Paired targets | Timely saved forecast correct / graded | Saved vs Kalshi / matched | Kalshi on all price-resolved controls |
+|---|---|---:|---:|---:|---:|
+| Men | Winner | 1,108 | 104/154 | 104 vs 108 / 152 | 809/1,104 |
+| Men | Spread | 981 | 84/146 | 84 vs 74 / 144 | 539/973 |
+| Men | Total | 1,193 | 69/158 | 67 vs 87 / 156 | 607/1,172 |
+| Women | Winner | 149 | 21/26 | 21 vs 21 / 26 | 128/149 |
+| Women | Spread | 130 | 11/25 | 11 vs 12 / 25 | 73/126 |
+| Women | Total | 213 | 22/32 | 22 vs 17 / 32 | 105/193 |
 
-## Games with matched winner, spread and total decisions
+[Men’s selected provider targets](ncaam/provider-targets.csv) · [Men’s missing games and inputs](ncaam/provider-gaps.csv.gz) · [Women’s selected provider targets](ncaaw/provider-targets.csv) · [Women’s missing games and inputs](ncaaw/provider-gaps.csv.gz)
 
-Each cell gives the saved score forecast and the shorter-payout control on the games with all three verified markets and matched decisions. Full validation and larger single-market samples are in the division scorecards.
+## What the model archive showed
 
-| League | Evidence | Winner, saved vs control | Spread, saved vs control | Total, saved vs control |
-|---|---|---|---|---|
-| Men | Certified | 18/26 vs 18/26 | 13/26 vs 12/26 | 11/26 vs 16/26 |
-| Men | Observed | 70/104 vs 75/104 | 56/104 vs 57/104 | 44/104 vs 57/104 |
-| Women | Certified | 6/6 vs 5/6 | 5/6 vs 4/6 | 5/6 vs 4/6 |
-| Women | Observed | 47/64 vs 48/64 | 38/64 vs 44/64 | 43/64 vs 41/64 |
+The audit verified 6,485 distinct signed forecast files. Of the 3,487 covering 2026–27, 1,027 men’s and 73 women’s standalone files supplied a direct graded decision, with 18 more men’s and one women’s paired team-score recipe. The archive comparison covered feature selection and ablations, saved fits, calibrated predictions, blends and family ensembles. A separate frozen-component comparison tested residual distributions, single components, weighted and equal blends, agreement rules and a two-point gate. Each receiver kept its own cutoffs and contracts. Current-season rankings are selection-exposed. The evidence has yet to establish a two-holdout-season predictive winner for either division.
 
-## Upcoming picks and historical issues
+[Best archive and matched-control results](../research/2026-12-07-evening/results.md) · [Recovered historical receipts](../research/2026-12-07-evening/recovery-audit.md) · [Earlier weekly transfer results](../research/2026-12-07/README.md)
 
-[Men’s scorecard](ncaam/README.md) · [Season ledger](ncaam/fixtures.csv.gz) · [Dec 7–14 picks](ncaam/week.csv) · [Dec 14–20 picks](ncaam/following-week.csv) · [Today’s picks](ncaam/board-2026-12-07.md) · [Policy standings](ncaam/leaders.csv) · [Evidence gaps](ncaam/coverage.json) · [Native examples](ncaam/native_evidence.json)
+## Why games have no certified grade
 
-[Women’s scorecard](ncaaw/README.md) · [Season ledger](ncaaw/fixtures.csv.gz) · [Dec 7–14 picks](ncaaw/week.csv) · [Dec 14–20 picks](ncaaw/next-week.csv) · [Today’s picks](ncaaw/board-2026-12-07.md) · [Policy standings](ncaaw/leaders.csv) · [Evidence gaps](ncaaw/coverage.json) · [Native examples](ncaaw/native_evidence.json)
+| Division | Target | Finals missing a grade | Specific evidence missing |
+|---|---|---:|---|
+| Men | Verified winner | 455 | native winner identity missing (441), unknown tip time (9), native and official settlement not jointly verified (5) |
+| Men | Certified spread | 1,805 | market-wide choice unresolved (991), as-of schedule witness missing (699), native event/menu mapping unavailable (50), known native event and schedule; paired ask recovery deferred (44), no verified two-sided cutoff quote (12), unknown tip time (9) |
+| Men | Best-observed spread | 814 | as-of schedule witness missing (699), native event/menu mapping unavailable (50), known native event and schedule; paired ask recovery deferred (44), no verified two-sided cutoff quote (12), unknown tip time (9) |
+| Men | Certified total | 1,814 | market-wide choice unresolved (1,017), as-of schedule witness missing (699), no verified two-sided cutoff quote (45), native event/menu mapping unavailable (44), unknown tip time (9) |
+| Men | Best-observed total | 797 | as-of schedule witness missing (699), no verified two-sided cutoff quote (45), native event/menu mapping unavailable (44), unknown tip time (9) |
+| Women | Verified winner | 399 | native winner identity missing (391), native and official settlement not jointly verified (8) |
+| Women | Certified spread | 1,856 | as-of schedule witness missing (1,504), market-wide choice unresolved (272), native event/menu mapping unavailable (41), no verified two-sided cutoff quote (34), known native event and schedule; paired ask recovery deferred (5) |
+| Women | Best-observed spread | 1,584 | as-of schedule witness missing (1,504), native event/menu mapping unavailable (41), no verified two-sided cutoff quote (34), known native event and schedule; paired ask recovery deferred (5) |
+| Women | Certified total | 1,887 | as-of schedule witness missing (1,504), market-wide choice unresolved (306), no verified two-sided cutoff quote (54), native event/menu mapping unavailable (23) |
+| Women | Best-observed total | 1,581 | as-of schedule witness missing (1,504), no verified two-sided cutoff quote (54), native event/menu mapping unavailable (23) |
 
-Upcoming picks use the latest verified pregame observation. An unpriced winner forecast can appear when a native offer is missing. Each board dates its quote, forecast and issue and gives the specific missing input for each unavailable market. Historical validation uses the evidenced market exactly 900 seconds before scheduled tip. Original later-pregame side issues remain in their own cohort.
-
-Across the two returns there are zero graded spread or total side issues recorded by exact T−15. Later pregame issues on the observed contracts went 1/1 on spreads and 0/1 on totals for the men, and 2/2 on spreads and 2/2 on totals for the women. The full ledgers preserve these clocks. The larger validation tables use retrospective replays.
-
-## Unresolved fixtures
-
-Reasons and individual games are retained in each division’s fixture ledger. No unverified fixture contributes a win or a loss.
-
-| League | Market and evidence | Finals without grade | Owner evidence gaps |
-|---|---|---|---|
-| Men | spread certified | 1813 | market-wide choice unresolved (886), as-of schedule witness missing (788), native event/menu mapping unavailable (70), known native event and schedule; paired ask recovery deferred (52), unknown tip time (9), no verified two-sided cutoff quote (8) |
-| Men | spread observed | 927 | as-of schedule witness missing (788), native event/menu mapping unavailable (70), known native event and schedule; paired ask recovery deferred (52), unknown tip time (9), no verified two-sided cutoff quote (8) |
-| Men | total certified | 1816 | market-wide choice unresolved (914), as-of schedule witness missing (788), native event/menu mapping unavailable (69), no verified two-sided cutoff quote (36), unknown tip time (9) |
-| Men | total observed | 902 | as-of schedule witness missing (788), native event/menu mapping unavailable (69), no verified two-sided cutoff quote (36), unknown tip time (9) |
-| Men | winner verified | 619 | native winner identity missing (609), unknown tip time (9), native and official settlement not jointly verified (1) |
-| Women | spread certified | 1872 | as-of schedule witness missing (1,514), market-wide choice unresolved (272), native event/menu mapping unavailable (47), no verified two-sided cutoff quote (32), known native event and schedule; paired ask recovery deferred (6), native and official settlement not jointly verified (1) |
-| Women | spread observed | 1600 | as-of schedule witness missing (1,514), native event/menu mapping unavailable (47), no verified two-sided cutoff quote (32), known native event and schedule; paired ask recovery deferred (6), native and official settlement not jointly verified (1) |
-| Women | total certified | 1887 | as-of schedule witness missing (1,514), market-wide choice unresolved (292), no verified two-sided cutoff quote (43), native event/menu mapping unavailable (37), native and official settlement not jointly verified (1) |
-| Women | total observed | 1595 | as-of schedule witness missing (1,514), no verified two-sided cutoff quote (43), native event/menu mapping unavailable (37), native and official settlement not jointly verified (1) |
-| Women | winner verified | 556 | native winner identity missing (555), native and official settlement not jointly verified (1) |
-
-## Research and release
-
-The weekly transfer test freezes a league-specific policy using only earlier settlements. At the 11:49 a.m. Pacific return it gained eight correct calls over Kalshi on 179 certified men’s totals, tied Kalshi on 1,093 observed men’s totals, and gained two calls on 74 certified women’s spreads. Its wider women’s spread comparison tied the control. The replay and the later board updates have separate observation times.
-
-[Production recovery and issue clocks](recovery.md) · [Independent transfer tests](../research/2026-12-07/README.md) · [Prior-season validation](historical.md) · [Qualified shared release](release.json) · [Public file hashes](publication.json)
+Every ungraded game retains its identifier and evidence gap in the linked ledgers. The available NCAA schedules include announced fixtures and named postseason games. Newly announced games and unresolved tournament slots can change the census.
