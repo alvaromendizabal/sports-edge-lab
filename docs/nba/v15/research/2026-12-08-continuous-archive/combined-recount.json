@@ -1,0 +1,16 @@
+{
+  "continuous": {
+    "rows": 16320,
+    "cards": 48,
+    "source_sha256": "a45ab9dee86f603026f3224b1fd7205238e69c8d6c0ec27272b769ce32fb6f81",
+    "contract_mismatch": 0,
+    "grade_disagreement": 0
+  },
+  "register208": {
+    "rows": 14280,
+    "cards": 42,
+    "source_sha256": "6a7c5b62a13249784388b31739cee0dce4b59b74210e853efc3ea89520d6ec4f",
+    "contract_mismatch": 0,
+    "grade_disagreement": 0
+  }
+}

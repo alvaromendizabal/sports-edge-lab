@@ -1,0 +1,41 @@
+{
+  "winner": {
+    "correct": 204,
+    "graded": 340,
+    "kalshi_correct": 226,
+    "component": 2,
+    "component_correct": 1,
+    "sport": 319,
+    "sport_correct": 196,
+    "cold": 19,
+    "cold_correct": 7,
+    "model_only": 23,
+    "kalshi_only": 45
+  },
+  "spread": {
+    "correct": 161,
+    "graded": 340,
+    "kalshi_correct": 185,
+    "component": 2,
+    "component_correct": 0,
+    "sport": 319,
+    "sport_correct": 156,
+    "cold": 19,
+    "cold_correct": 5,
+    "model_only": 71,
+    "kalshi_only": 95
+  },
+  "total": {
+    "correct": 165,
+    "graded": 340,
+    "kalshi_correct": 195,
+    "component": 2,
+    "component_correct": 1,
+    "sport": 319,
+    "sport_correct": 158,
+    "cold": 19,
+    "cold_correct": 6,
+    "model_only": 66,
+    "kalshi_only": 96
+  }
+}
