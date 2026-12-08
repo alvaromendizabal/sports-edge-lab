@@ -1,5 +1,11 @@
 # NFL owner master prompt · V15
 
+[Current qualified owner, guarded launch and evidence](../../../tracks/nfl/current/research/v15-owner-20261208-projection-audit/README.md) · [All 18 weeks and current picks](../../../tracks/nfl/current/upcoming-game-cards/weekly-results.md) · [Validation on 193 completed games](../../../tracks/nfl/current/research/v15-owner-20261208-projection-audit/validation/README.md)
+
+The December 8 release `7171cda3955c` uses the verified 12:07 p.m. Pacific checkpoint. Cold and warm owner-Space qualifications passed 49/49 substages and all 11 registered studies. The paid board dates cover December 8–15. The dated picks, market evidence and prior results remain identified by their original issue clocks. The owner launches production.
+
+### Earlier December 8 release
+
 [Current owner executable, launch command and native cold/warm proof](../../../tracks/nfl/current/research/v15-owner-20261208-continuation/README.md) · [December 8–15 board and all 18 weeks](../../../tracks/nfl/current/upcoming-game-cards/weekly-results.md) · [Reviewed models, original clocks and prospective totals issues](../../../tracks/nfl/current/research/v15-owner-20261208-continuation/validation/README.md)
 
 The December 8 release `37e3655a799d` resumes the verified 11:15 a.m. Pacific owner return, runs eight registered replays, and checks all 579 completed fixture-market records. The 11:33 a.m. paid board covers 15 upcoming games. Open the release for the guarded command and all 48 substages. The owner launches production.

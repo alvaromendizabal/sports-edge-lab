@@ -1,0 +1,140 @@
+{
+  "bytes": 25209718,
+  "sha256": "7171cda3955cd41b3de9c906add20b2142b660293c5729507ebfa7631444c9f5",
+  "launcher_sha256": "f1fc917e12dc4b1f11a2a8a3e8e949a5687b9416524b150f75d96d126ddde6ad",
+  "checked_at_utc": "2026-12-08T20:45:53.690593+00:00",
+  "qualification_only": true,
+  "production_pointer_before": "20261208T200729Z-43fa2fddf6",
+  "production_pointer_after": "20261208T200729Z-43fa2fddf6",
+  "changed_replay_files": [],
+  "identical_replay_files": [
+    "public/asof-t15-exact-verification.csv",
+    "public/asof-t15-ledger.csv",
+    "public/pre-fit-saved-repricing.csv",
+    "public/registered-continuation/prior-year-scorecards.csv",
+    "public/registered-continuation/validation.csv",
+    "public/season-census/all-upcoming-score-projections.csv"
+  ],
+  "runs": [
+    {
+      "kind": "cold",
+      "run_id": "20261208T204124Z-5a3f8859b5",
+      "status": "BOUNDED_QUALIFICATION_PASSED",
+      "elapsed_wall_seconds": 164.16,
+      "signed_reprices": 579,
+      "programs": [
+        "committee",
+        "transfer",
+        "phase",
+        "mandatory",
+        "prior-year",
+        "monday-committee",
+        "setting-grid",
+        "prior-law",
+        "sport-fallback",
+        "projection-audit",
+        "n231-heldout"
+      ],
+      "extension_studies": 11,
+      "extension_cache_reuse": 0,
+      "native_scientific_jobs": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 27767,
+        "failed": 0,
+        "new": 27421,
+        "reused": 346,
+        "tasks": 27767
+      },
+      "return_verification": {
+        "manifest_sha256": "f96fc8ce0be2e468f5b523e8064af5f3a7872e0511deccb3a99a5a66aeef1757",
+        "members_verified": 3739,
+        "parts_verified": 1
+      },
+      "terminal_progress_verified": {
+        "recorded_events": 225,
+        "stages": 7,
+        "steps": 49,
+        "total_stages": 7,
+        "total_steps": 49
+      },
+      "terminal_sha256": "8f0c4af4fb02931d34c3fd314f53bb5aa6676db2b13d8a303439ee58d49e0128",
+      "native_history_archive": {
+        "actionable_native_quote_jobs": 0,
+        "archive_missing": 634,
+        "archive_resolved": 152,
+        "archive_rows_assessed": 786,
+        "archive_rows_registered": 786,
+        "live_job_attempts": 0,
+        "quote_mode": "retained native archive",
+        "ready_remaining": 0
+      },
+      "paid_source": {
+        "cache_hits": 26,
+        "provider_reported_credits": 0,
+        "remaining": null,
+        "wire_requests": 0
+      }
+    },
+    {
+      "kind": "warm",
+      "run_id": "20261208T204409Z-aa1ef25bd3",
+      "status": "BOUNDED_QUALIFICATION_PASSED",
+      "elapsed_wall_seconds": 103.7,
+      "signed_reprices": 579,
+      "programs": [
+        "committee",
+        "transfer",
+        "phase",
+        "mandatory",
+        "prior-year",
+        "monday-committee",
+        "setting-grid",
+        "prior-law",
+        "sport-fallback",
+        "projection-audit",
+        "n231-heldout"
+      ],
+      "extension_studies": 11,
+      "extension_cache_reuse": 11,
+      "native_scientific_jobs": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 27767,
+        "failed": 0,
+        "new": 3,
+        "reused": 27764,
+        "tasks": 27767
+      },
+      "return_verification": {
+        "manifest_sha256": "ec1542fbfbb3091a9098405d6bf019289f20c968d1456fb4252e9b4c51a8ea65",
+        "members_verified": 3739,
+        "parts_verified": 1
+      },
+      "terminal_progress_verified": {
+        "recorded_events": 200,
+        "stages": 7,
+        "steps": 49,
+        "total_stages": 7,
+        "total_steps": 49
+      },
+      "terminal_sha256": "3b529990016722e3fb8c0a4cb2aaddbfc336a4a0d2c4eadb8c3942ed337e8e0f",
+      "native_history_archive": {
+        "actionable_native_quote_jobs": 0,
+        "archive_missing": 634,
+        "archive_resolved": 152,
+        "archive_rows_assessed": 786,
+        "archive_rows_registered": 786,
+        "live_job_attempts": 0,
+        "quote_mode": "retained native archive",
+        "ready_remaining": 0
+      },
+      "paid_source": {
+        "cache_hits": 26,
+        "provider_reported_credits": 0,
+        "remaining": null,
+        "wire_requests": 0
+      }
+    }
+  ]
+}
