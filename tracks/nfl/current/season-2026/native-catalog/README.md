@@ -24,3 +24,5 @@ The earlier independently audited 191-game menu archive contained 8,514 spread a
 ## Reproduction
 
 Run `python3 fetch_listing_metadata.py --output cache` and `python3 fetch_milestones.py --output cache` to refresh the identities. Then run `python3 build_listing_census.py --capture cache --fixtures ../official-fixtures.csv --output checked`. Counts will change if the exchange adds listings. The historical lifetime audit accepts the verified private full owner executable and the previously published rival list. The scripts use Python 3.10 or later.
+
+The [all-year matchup index](all-years-native-games.csv) groups the 1,722 series events into 609 date-and-matchup keys. The [all-year contract directory](all-years-native-contracts.csv.gz) includes each of the 26,608 source identities. Generate both from the same capture with `python3 all_years.py --capture cache --output checked`.

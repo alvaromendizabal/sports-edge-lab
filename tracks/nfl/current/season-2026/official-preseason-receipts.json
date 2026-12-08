@@ -1,0 +1,122 @@
+[
+  {
+    "tag": "hof",
+    "source_url": "https://www.nfl.com/schedules/2026/by-week/hall-of-fame-game",
+    "received_utc": "2026-12-08T17:10:17.118210+00:00",
+    "body_sha256": "6a468d5ddc159996269c2b61e37bfe135abfe586e7349d1187e89ea9e9d73c0a",
+    "typed_query": {
+      "enableMediakindForgeVod": false,
+      "enableMediakindMcpVod": false,
+      "includeDriveChart": false,
+      "includeReplays": false,
+      "includeStandings": true,
+      "includeTaggedVideos": false,
+      "season": "2026",
+      "seasonType": "PRE",
+      "week": 0
+    },
+    "placeholder_ids": [],
+    "named_games": 1
+  },
+  {
+    "tag": "pre1",
+    "source_url": "https://www.nfl.com/schedules/2026/by-week/preseason-week-1",
+    "received_utc": "2026-12-08T17:10:21.880583+00:00",
+    "body_sha256": "54c87a26ed69e7b951bdcf852c5204f586e9c0c97eb38104d40cb8fce335a17f",
+    "typed_query": {
+      "enableMediakindForgeVod": false,
+      "enableMediakindMcpVod": false,
+      "includeDriveChart": false,
+      "includeReplays": false,
+      "includeStandings": true,
+      "includeTaggedVideos": false,
+      "season": "2026",
+      "seasonType": "PRE",
+      "week": 1
+    },
+    "placeholder_ids": [],
+    "named_games": 16
+  },
+  {
+    "tag": "pre2",
+    "source_url": "https://www.nfl.com/schedules/2026/by-week/preseason-week-2",
+    "received_utc": "2026-12-08T17:10:21.328646+00:00",
+    "body_sha256": "4dc55d0bd0e54e26d84f9c21fbd30336f7cb4e5befff77e8dd0fb8bc21a41a63",
+    "typed_query": {
+      "enableMediakindForgeVod": false,
+      "enableMediakindMcpVod": false,
+      "includeDriveChart": false,
+      "includeReplays": false,
+      "includeStandings": true,
+      "includeTaggedVideos": false,
+      "season": "2026",
+      "seasonType": "PRE",
+      "week": 2
+    },
+    "placeholder_ids": [],
+    "named_games": 16
+  },
+  {
+    "tag": "pre3",
+    "source_url": "https://www.nfl.com/schedules/2026/by-week/preseason-week-3",
+    "received_utc": "2026-12-08T17:10:21.887886+00:00",
+    "body_sha256": "3ea98cdfd0766a9afd719dc476cd3b3e1bd28afe05e32e5a608a46cb62cf3819",
+    "typed_query": {
+      "enableMediakindForgeVod": false,
+      "enableMediakindMcpVod": false,
+      "includeDriveChart": false,
+      "includeReplays": false,
+      "includeStandings": true,
+      "includeTaggedVideos": false,
+      "season": "2026",
+      "seasonType": "PRE",
+      "week": 3
+    },
+    "placeholder_ids": [],
+    "named_games": 16
+  },
+  {
+    "tag": "post1",
+    "source_url": "https://www.nfl.com/schedules/2026/by-week/wild-card-weekend",
+    "received_utc": "2026-12-08T17:10:17.024204+00:00",
+    "body_sha256": "7df518d868812b63f1a701c167536371c9cb25a81fe21539c11d092021f811f1",
+    "returned_query": [],
+    "named_games": 0
+  },
+  {
+    "tag": "post2",
+    "source_url": "https://www.nfl.com/schedules/2026/by-week/divisional-playoffs",
+    "received_utc": "2026-12-08T17:10:17.088433+00:00",
+    "body_sha256": "4eb226c4cac4d44efa1c0b03fde5bf7f632574f843df2e9b0f2580023d520734",
+    "returned_query": [],
+    "named_games": 0
+  },
+  {
+    "tag": "post3",
+    "source_url": "https://www.nfl.com/schedules/2026/by-week/conference-championships",
+    "received_utc": "2026-12-08T17:10:17.006158+00:00",
+    "body_sha256": "7adc392ce893b11e418cebfa79a68bc0f79ff662e5454eedaae71a7b5b4b75ae",
+    "returned_query": [],
+    "named_games": 0
+  },
+  {
+    "tag": "post4",
+    "source_url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+    "received_utc": "2026-12-08T17:10:21.186381+00:00",
+    "body_sha256": "7b431a1e2a75e0048846b2810d45fdfceadc4e141ef0776f6b3ca36408363019",
+    "returned_query": [
+      {
+        "enableMediakindForgeVod": false,
+        "enableMediakindMcpVod": false,
+        "includeDriveChart": false,
+        "includeReplays": false,
+        "includeStandings": true,
+        "includeTaggedVideos": false,
+        "season": "2026",
+        "seasonType": "REG",
+        "week": 13
+      }
+    ],
+    "named_games": 0
+  }
+]

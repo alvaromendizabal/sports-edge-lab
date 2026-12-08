@@ -1,0 +1,261 @@
+{
+  "scope": "Known paid NFL receipts restored by the two latest locally retained verified production returns and signed historical/qualified archive in the registered NFL owner executable",
+  "checked_utc": "2026-12-08T17:23:05.929977+00:00",
+  "phase": "REG",
+  "scope_of_fixtures": "All scheduled named 2026 NFL fixtures",
+  "official_fixtures": 79,
+  "archived_candidate_event_ids": {
+    "2026_14_MIN_NE": [
+      "01548e41e7ba5318bb25c9bc2a32f73d"
+    ],
+    "2026_14_ATL_CLE": [
+      "f7fba6b1804e02292ee0ce4738484258"
+    ],
+    "2026_14_TB_BAL": [
+      "bec99e2f2b4c80e345731d69ee38d831"
+    ],
+    "2026_14_NO_CAR": [
+      "dcc7b377d3b3ec990304612bbef47d3d"
+    ],
+    "2026_14_CHI_MIA": [
+      "2c6added7199a59f1e9dae8492c29da4"
+    ],
+    "2026_14_KC_CIN": [
+      "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0"
+    ],
+    "2026_14_DEN_NYJ": [
+      "5185ace33aebc87d39074147940f2fa5"
+    ],
+    "2026_14_TEN_DET": [
+      "a31f461ccd92e1072f23ccfae281ae9a"
+    ],
+    "2026_14_HOU_WAS": [
+      "5dc9cb8fba610d682dc670ae4e7d59f3"
+    ],
+    "2026_14_IND_PHI": [
+      "45203f985f8d1567ad19b0617dd267f8"
+    ],
+    "2026_14_LAC_LV": [
+      "484c491dc1dee090d740ba077b7d9709"
+    ],
+    "2026_14_LA_SF": [
+      "6174916c7e2df8d1b80a88cfbd259d44"
+    ],
+    "2026_14_NYG_SEA": [
+      "f5ab9d8455daf9e2a6c4c443fe0cd19f"
+    ],
+    "2026_14_BUF_GB": [
+      "c4877c048defcb80e0ab37c0688f37f6"
+    ],
+    "2026_14_PIT_JAX": [
+      "690e2ee2ed5f0875f7cbaecdc51373f5"
+    ],
+    "2026_15_SF_LAC": [
+      "790af233087803c297861901ffa271d7"
+    ],
+    "2026_15_CHI_BUF": [
+      "784568b1df055bf7eb8780c110d5e910"
+    ],
+    "2026_15_ATL_WAS": [
+      "5931eee49f5f2656a5344e1388a68816"
+    ],
+    "2026_15_BAL_PIT": [
+      "2f4b1899c1c278947920e0254b682d90"
+    ],
+    "2026_15_CIN_CAR": [
+      "000fc688beb4fc004ecdad115d9adb1c"
+    ],
+    "2026_15_CLE_NYG": [
+      "1cb23c83ae4af84cffcdae6b31d06e83"
+    ],
+    "2026_15_MIA_GB": [
+      "99719df35bc2efdcc72096f865ed8841"
+    ],
+    "2026_15_JAX_HOU": [
+      "29211b6e78461220a2833184233f70e5"
+    ],
+    "2026_15_IND_TEN": [
+      "3b696c07ff6a1ef461d023a73db17584"
+    ],
+    "2026_15_NO_TB": [
+      "e15a91cebf3480ff0b93b4fbacb09797"
+    ],
+    "2026_15_NYJ_ARI": [
+      "d8cd12e7684fa2aa39f5b188ef6e62e0"
+    ],
+    "2026_15_DAL_LA": [
+      "77396e9d565860fbfd05779028223a8a"
+    ],
+    "2026_15_DEN_LV": [
+      "9f507007b9c0a7082c1471a5fa841336"
+    ],
+    "2026_15_DET_MIN": [
+      "b34897a0368d570291d44e176c0c2331"
+    ],
+    "2026_16_HOU_PHI": [
+      "3f226ec5402c6ec4d84a59be80c2fa67"
+    ],
+    "2026_16_GB_CHI": [
+      "2828c07018dfafbe96aba205809cc7ac"
+    ],
+    "2026_16_BUF_DEN": [
+      "126f27c71e8130ef87de0d137e833d9b"
+    ],
+    "2026_16_ARI_NO": [
+      "8fd00347b6d77ce384d83cba814430d7"
+    ],
+    "2026_16_TB_ATL": [
+      "bd13d00f06ad222b0a1b6ea4d0add763"
+    ],
+    "2026_16_CLE_BAL": [
+      "0f23afce92c2f0af28973c0a7533763e"
+    ],
+    "2026_16_CAR_PIT": [
+      "74cb0e112d069cdbda1671ae85531f43"
+    ],
+    "2026_16_CIN_IND": [
+      "ca8982dccb6c3ae01525800317287f02"
+    ],
+    "2026_16_TEN_LV": [
+      "29425f5c68826d615277cf9be2b82e00"
+    ],
+    "2026_16_LAC_MIA": [
+      "fe2eb511d4c2da3a8e88b85b4f4e9f7e"
+    ],
+    "2026_16_WAS_MIN": [
+      "cf5cefa5556bcd0156bd394171ef6c8e"
+    ],
+    "2026_16_SF_KC": [
+      "fc7cce3ae7c73cc7151357829e11b6d5"
+    ],
+    "2026_16_JAX_DAL": [
+      "b1c4ec04c3398a9efa25492000858384"
+    ],
+    "2026_16_NYG_DET": [
+      "ca92c191ebf7361ea56f9bbc09a5f51b"
+    ],
+    "2026_17_BAL_CIN": [
+      "be268ce293cf4fad1c0c867a3ca4c257"
+    ],
+    "2026_17_NO_ATL": [
+      "e5dd9cc3fd5452d55c250949e946743d"
+    ],
+    "2026_17_BUF_MIA": [
+      "d9a186d988a3ede2a33e504f4890fe52"
+    ],
+    "2026_17_IND_CLE": [
+      "f2e03f9b857485bb13211ee0f5eb5935"
+    ],
+    "2026_17_NYG_DAL": [
+      "c8945d476449633912cf51a346ac98ca"
+    ],
+    "2026_17_WAS_JAX": [
+      "c96a3e9e40569b4ed5a546dff131c61d"
+    ],
+    "2026_17_LA_TB": [
+      "419106b9bcc9f7ef39cfc2d1ee9a3f87"
+    ],
+    "2026_17_MIN_NYJ": [
+      "bfe51fa0034c9d22a69ffd80e2d717f5"
+    ],
+    "2026_17_PIT_TEN": [
+      "d0ffa5ed13cbd7610f9176041464404a"
+    ],
+    "2026_17_LV_ARI": [
+      "08abdb683fcb6d77f66baed136f47283"
+    ],
+    "2026_17_DET_CHI": [
+      "12089441cea51add4694cdde98b4a5b7"
+    ],
+    "2026_17_KC_LAC": [
+      "67d842cb73300ef923959105698b63bb"
+    ],
+    "2026_17_PHI_SF": [
+      "e7820b1226edbb1ef1fddce6b20f963d"
+    ],
+    "2026_17_HOU_GB": [
+      "37bc346543da471e067b695b862ccfe9"
+    ],
+    "2026_18_ATL_CAR": [
+      "7f809a45bc8baedf0cb0259e7da7cd29"
+    ],
+    "2026_18_PIT_BAL": [
+      "d7da5587a88a7fc35c36b453d3264d5a"
+    ],
+    "2026_18_NYJ_BUF": [
+      "97cbd9ad26dff1af47192120defe112d"
+    ],
+    "2026_18_CHI_MIN": [
+      "d190fb7ea85c33b96a495041dad22142"
+    ],
+    "2026_18_CLE_CIN": [
+      "8c16104c8afc72b583531508b2aa1c33"
+    ],
+    "2026_18_DAL_WAS": [
+      "3f460f14b810d7bf642bdf7b658530c0"
+    ],
+    "2026_18_LAC_DEN": [
+      "71d0d10e384393c1e071c39dd3931c19"
+    ],
+    "2026_18_DET_GB": [
+      "8f81778bbdb984be44e24a3d55a49b4d"
+    ],
+    "2026_18_TEN_HOU": [
+      "9bb63096709ba607443c454d2a813b14"
+    ],
+    "2026_18_JAX_IND": [
+      "bea47af467e217653bba8d69888e4d95"
+    ],
+    "2026_18_LV_KC": [
+      "bb66a6f02c535c0cd8b9c689a5513687"
+    ],
+    "2026_18_TB_NO": [
+      "7b8ce34c0e173e4ff6ccf8e8caa09113"
+    ],
+    "2026_18_PHI_NYG": [
+      "01baed6f9d6482c5d89d37379c7c63c7"
+    ],
+    "2026_18_SF_ARI": [
+      "f1480276ab67dcf60686556ba9336695"
+    ],
+    "2026_15_SEA_PHI": [
+      "171aba127aaad3dcbe32a02fc194eb32"
+    ],
+    "2026_15_NE_KC": [
+      "b2759105c27a25289ea1938f290c50fd"
+    ],
+    "2026_16_LA_SEA": [
+      "f1af9705dbd2bbe4f1555f080ad06ba2"
+    ],
+    "2026_16_NE_NYJ": [
+      "669a7b568c2a64f9a136dadb0eda1da8"
+    ],
+    "2026_17_SEA_CAR": [
+      "b009f04b4f61b264a5163157c3439dc1"
+    ],
+    "2026_17_DEN_NE": [
+      "f62dba1e231083f489c391271a1f171c"
+    ],
+    "2026_18_MIA_NE": [
+      "f370f9410ef82b37bd15d1719434370b"
+    ],
+    "2026_18_SEA_LA": [
+      "dc2d9177b48e6f3962dabb1407aba7d3"
+    ]
+  },
+  "counts": {
+    "unique_paid_bodies": 11256,
+    "unique_inventory_snapshots": 373
+  },
+  "input_sources": {
+    "checkpoint": 4299,
+    "checkpoint-160224": 4299,
+    "data/odds-historical-192.zip": 279,
+    "data/odds-historical-adjacent-001.zip": 706,
+    "data/odds-historical-adjacent-002.zip": 1789,
+    "data/odds-historical-adjacent-003.zip": 2133,
+    "data/odds-historical-adjacent-999.zip": 2,
+    "data/odds-historical-seeds.zip": 6,
+    "data/qualified-paid-capture.zip": 15
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "asof_utc": "2026-12-08T17:16:59.895850+00:00",
+  "asof_utc": "2026-12-08T17:23:16.334424+00:00",
   "inventory_scope": "Complete current NFL provider event index, without time or club filters",
   "inventory_proven": true,
   "inventory_receipt_utc": "2026-12-08T17:11:03.429346+00:00",
@@ -10,6 +10,8 @@
     "REG": 272
   },
   "catalog_events": 15,
+  "additional_direct_events": 0,
+  "archived_direct_checks": 64,
   "matched_catalog_events": 15,
   "unmatched_catalog_events": 0,
   "kalshi_books_now": 14,
@@ -28,9 +30,24 @@
   "ever_observed_official_games": 273,
   "source_errors": [],
   "files": {
-    "season-fixture-census.csv": "137e3de04c022660823653208525254d1e04de810e0d32fcf7ce1875e49f2ed4",
-    "season-market-census.csv": "b993df3ccdbde5bd86c76f020786fa53ad6927ad5463357e5d3226535b2b8ce5",
-    "provider-events.csv": "32c4a66892d7b061a2abe39f65d35f41108d96bd5a63934897509b45e7353a4d",
+    "season-fixture-census.csv": "453f466e4ad8b3674df42cca1154921452df91651bbe88e5b4fe4cd39e90c30f",
+    "season-market-census.csv": "9b423521eb6a69a3e21b524066e535af69ceb93ed43a0e1fbcff5488f4403d22",
+    "provider-events.csv": "42aa1754bf393844f28c8ee3c4cc907bbb3641bbb483c2302291a7b344a3a221",
     "unmatched-provider-events.csv": "2b9aeb345d9e5e020ceaba209aa5076d624c77c35dfaab74e9ef6483430ce520"
-  }
+  },
+  "wire_requests_total": 82,
+  "total_provider_credits": 70,
+  "wire_breakdown": {
+    "unfiltered_event_inventory": 1,
+    "current_event_five_market_responses": 15,
+    "week15_filtered_discovery_and_aggregate": 2,
+    "week15_archived_direct_ids": 16,
+    "weeks16_18_archived_direct_ids": 48
+  },
+  "all_upcoming_checked": 79,
+  "unique_paid_historical_bodies_reviewed": 11256,
+  "legacy_catalog_snapshots_reviewed": 373,
+  "paid_direct_http_404": 64,
+  "archived_direct_credits": 0,
+  "latest_archived_direct_check_utc": "2026-12-08T17:23:16.334424+00:00"
 }

@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-12-08T17:26:12.532411+00:00",
+  "owner_space": "sports-edge-lab-dev",
+  "selection_audit": "Recomputed on native owner Space from SHA-256-verified source bodies, without any gross-payout filter",
+  "verified_fixtures": 15,
+  "unique_event_ids_queried": 79,
+  "verified_extra_direct_and_targeted_receipts": 66,
+  "all_requests": 82,
+  "subscription_credits": 70,
+  "verified_season_rows": 321,
+  "verified_market_rows": 963,
+  "verified_upcoming_forecast_rows": 79,
+  "verified_same_ticker_current_pairs": 28,
+  "verified_prior_issues": 17,
+  "primary_issues": 45,
+  "source_sha256": "9a383cab44695de0593141af14aaf4ff06334b62f7a633118917cea69169bf61",
+  "issue_utc": "2026-12-08T17:14:11.852701+00:00",
+  "board_sha256": "a9b3f76aa220fe2ae0289cf4ba1872bcdef9dbe5625f86c3126e8741eb8e61d0"
+}

@@ -1,0 +1,10 @@
+policy,population,market,correct,kalshi_correct,graded,accuracy,kalshi_accuracy,extra_correct_for_70
+Earlier-settled weekly incumbent,observed,winner,138,130,192,0.71875,0.677083,0
+Earlier-settled weekly incumbent,observed,spread,104,100,193,0.53886,0.518135,32
+Earlier-settled weekly incumbent,observed,total,112,101,193,0.580311,0.523316,24
+Earlier-settled weekly incumbent,exact,winner,137,129,191,0.717277,0.675393,0
+Earlier-settled weekly incumbent,exact,spread,103,99,192,0.536458,0.515625,32
+Earlier-settled weekly incumbent,exact,total,111,101,192,0.578125,0.526042,24
+Earlier-settled weekly incumbent,certified,winner,137,129,191,0.717277,0.675393,0
+Earlier-settled weekly incumbent,certified,spread,96,91,178,0.539326,0.511236,29
+Earlier-settled weekly incumbent,certified,total,101,89,175,0.577143,0.508571,22

@@ -13,7 +13,8 @@ python3 replay_census.py \
   --native-contracts ../native-season-contracts.csv.gz \
   --prior-issues ../week-picks.csv \
   --score-projections ../all-upcoming-score-projections.csv \
+  --direct-receipts ../week15-direct-event-check.json ../week16-18-direct-event-check.json \
   --output ./checked
 ```
 
-Pass archived season and provider aggregate grade ledgers with `--history path1.csv path2.csv` to populate their evidence columns. For live operation, replace `--snapshot` with `--owner-pyz /path/to/qualified-native.pyz --owner-sha256 EXPECTED_HASH --private-cache /private/owner-cache`. The native owner applies its existing subscribed-source credential and credit/backoff controls. `season_paid_pairs.py` decodes same-ticker purchases, sorts the unrounded lower and higher displayed gross payouts, then breaks ties by canonical ticker. `forecast_remaining.py` consumes the original prior-season scoring fit and signed team histories to issue score-only forecasts. `render_season.py` rebuilds the dated season page from exported CSVs and receipts.
+Pass archived season and provider aggregate grade ledgers with `--history path1.csv path2.csv` to populate their evidence columns. For live operation, replace `--snapshot` with `--owner-pyz /path/to/qualified-native.pyz --owner-sha256 EXPECTED_HASH --private-cache /private/owner-cache`. Add `--archived-ids ../archived-future-provider-ids.csv` to check previous event IDs missing from the unfiltered inventory. The native owner applies its existing subscribed-source credential and credit/backoff controls. `season_paid_pairs.py` decodes same-ticker purchases, sorts the unrounded lower and higher displayed gross payouts, then breaks ties by canonical ticker. `forecast_remaining.py` consumes the original prior-season scoring fit and signed team histories to issue score-only forecasts. `render_season.py` rebuilds the dated season page from exported CSVs and receipts.
