@@ -1,5 +1,7 @@
 # Which NBA models scored best across all 340 completed games?
 
+**Updated overall result.** A later weekly probability study scored 235/340 winners against 226/340 for Kalshi. This report preserves the results of its original comparisons. [Current season leaders and all games](../season-results.md)
+
 The highest validation accuracies on the 340 completed 2026–27 fixtures through December 7 were **234/340 for winners (68.82%), 196/340 for spreads (57.65%) and 204/340 for totals (60.00%)**. The matched Kalshi side scored 226, 185 and 195 on those same games, lines and settlements. Reaching 70% requires 238 correct in each market. These leaders remain 4, 42 and 34 correct calls short. No model has established predictive superiority.
 
 | Market | Best observed method | Correct/graded | Matched Kalshi | Model alone correct | Kalshi alone correct | 95% interval for model accuracy |

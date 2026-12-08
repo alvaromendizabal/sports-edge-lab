@@ -1,5 +1,7 @@
 # NBA all-season scorecard supplement · December 8, 2026
 
+**Updated overall result.** A later weekly probability study scored 235/340 winners against 226/340 for Kalshi. This report preserves the results of its original comparisons. [Current season leaders and all games](season-results.md)
+
 ## All 340 completed games, validation only
 
 | Market | Closest available, model | Matched Kalshi | Subscription only, model | Matched Kalshi |

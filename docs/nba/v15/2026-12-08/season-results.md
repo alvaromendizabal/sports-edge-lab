@@ -6,15 +6,15 @@ The December 8, 11:58 a.m. Pacific edition contains 340 finals and 891 scheduled
 
 | Market | Best observed model | Model | Kalshi | Correct calls short of 70% |
 |---|---|---:|---:|---:|
-| Winner | PyTorch MLP, basketball features excluding the last-10 group, with an alternate-spread-curve fallback | 234/340 (68.82%) | 226/340 (66.47%) | 4 |
+| Winner | Weekly market correction using archived family probabilities, tied with its full version | 235/340 (69.12%) | 226/340 (66.47%) | 3 |
 | Spread | NFL team-score tail, blended equally with the NBA market | 196/340 (57.65%) | 185/340 (54.41%) | 42 |
 | Total | Rest-only XGBoost and two linear basketball/market models tied | 204/340 (60.00%) | 195/340 (57.35%) | 34 |
 
-**Proven predictive champion: none.** Earlier-season nominees scored 226, 162 and 195 across these same 340 games. The published pregame board has four settled, matched issues per market. Those picks scored 2/4, 2/4 and 1/4 against Kalshi’s 3/4, 4/4 and 3/4. [Full model definitions, ties and paired uncertainty](closest-matched/README.md)
+Both winning methods fit on prior settled weeks and used Kalshi during the first 43 games. The family-only version changed 17 Kalshi picks and won 13 of those disagreements. The full version changed 31 and won 20. They disagree on 16 games. The earlier basketball-only PyTorch model scored 234/340. Neither new policy has an independently issued prediction in this validation set. **Predictive superiority remains unproven.** Earlier-season nominees scored 226, 162 and 195 across these same 340 games. The published pregame board has four settled, matched issues per market. Those picks scored 2/4, 2/4 and 1/4 against Kalshi’s 3/4, 4/4 and 3/4. [Full model definitions, ties and paired uncertainty](closest-matched/README.md)
 
 ## Decisions that differed from Kalshi
 
-The season leader changed Kalshi’s winner pick on 28 of 340 games and was right on 18 of those 28. On spreads it was right on 83 of 155 disagreements. On totals the representative tied leader was right on 34 of 59 disagreements. The baseline and model share the same outcome on all other picks. [All 242 disagreements with prices, dates and results](model-kalshi-disagreements.csv)
+The representative family-only winner policy agreed with Kalshi on 323 games. In the other 17 games, it was right 13 times. On spreads it was right on 83 of 155 disagreements. On totals the representative tied leader was right on 34 of 59 disagreements. The baseline and model share the same outcome on all other picks. [All 231 disagreements with prices, dates and results](model-kalshi-disagreements.csv)
 
 ## New validation
 
@@ -22,6 +22,7 @@ All 49,082 archived policy decisions were repriced first. Every compared probabi
 
 | New method | Winners | Spreads | Totals |
 |---|---:|---:|---:|
+| Weekly family-probability correction (transfer 208) | **235/340** | 191/340 | 177/340 |
 | Weekly election among ten prior-nominated families, archived pregame inputs | 225/340 | 175/340 | 197/340 |
 | Fixed vote among the same ten families, archived pregame inputs | 225/340 | 176/340 | 199/340 |
 | Best result with a direct signal within the new eight-family continuous study, per market | 228/340 | 190/340 | 182/340 |
@@ -32,6 +33,8 @@ The eight-family winner median used recorded forecasts on 110 games and the mark
 The NBA adaptation of the NCAA sports-only rule supplied a basketball-model signal on 319 games and used the registered home/under default on 21. It scored **205/340 winners, 163/340 spreads and 164/340 totals** on the same selected contracts. [The sports-only choices for every game](../research/2026-12-08-continuous-archive/sport-only.md)
 
 The broader archive includes 5,808 frozen forecasts, 38,852 previously scored settings, 640 matched feature ablations and 284 family, feature and calibration comparisons. Four historical donor methods still need source data or a defined NBA equivalent: a timestamped lineup change with its fitted response, an NBA interpretation of football play EPA, dated FBS conference odds and residuals, or signed itinerary and weather exposure. [Feature ablations and the full intake audit](registered-194/README.md)
+
+A later registered transfer from the NFL added 42 comparisons and 14,280 held game decisions. The group-average probability correction uses a Monday lock and at least 32 earlier settled games. It scores the chosen contract at its observed price. In the exact-only winner subset the full version scores 234/338 against 225/338. The family-only version scores 233/338 and gets both earlier-priced games right. [All 42 settings in the latest transfer](newest-42-scorecards.csv) · [All newly tested methods by evidence tier](new-models-by-evidence.csv) · [All 1,020 selected contracts and named picks](completed-selections.csv)
 
 ## What prices exist
 

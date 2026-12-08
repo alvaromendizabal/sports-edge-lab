@@ -1,32 +1,21 @@
 market,game_id,date_pt,away,home,ticker,season_leader,kalshi,settlement,leader_correct,kalshi_correct,timing,quote_utc,smaller_gross
-winner,0022600050,2026-11-20,Houston Rockets,Denver Nuggets,KXNBAGAME-26NOV20HOUDEN-DEN,Denver Nuggets,Houston Rockets,Denver Nuggets,1,0,native_exact_observed,2026-11-21T02:45:00Z,1.923077
-winner,0022600054,2026-11-24,Dallas Mavericks,Denver Nuggets,KXNBAGAME-26NOV24DALDEN-DEN,Dallas Mavericks,Denver Nuggets,Dallas Mavericks,1,0,native_exact_observed,2026-11-25T02:45:00Z,1.428571
-winner,0022600055,2026-11-25,Miami Heat,Philadelphia 76ers,KXNBAGAME-26NOV25MIAPHI-PHI,Philadelphia 76ers,Miami Heat,Philadelphia 76ers,1,0,native_exact_observed,2026-11-25T21:45:00Z,1.960784
-winner,0022600059,2026-11-25,Los Angeles Clippers,Memphis Grizzlies,KXNBAGAME-26NOV25LACMEM-MEM,Los Angeles Clippers,Memphis Grizzlies,Memphis Grizzlies,0,1,native_exact_observed,2026-11-26T00:45:00Z,1.408451
-winner,0022600063,2026-11-25,San Antonio Spurs,Portland Trail Blazers,KXNBAGAME-26NOV25SASPOR-POR,Portland Trail Blazers,San Antonio Spurs,Portland Trail Blazers,1,0,native_exact_observed,2026-11-26T02:45:00Z,1.694915
-winner,0022600070,2026-11-27,Dallas Mavericks,Phoenix Suns,KXNBAGAME-26NOV27DALPHX-PHX,Dallas Mavericks,Phoenix Suns,Dallas Mavericks,1,0,native_exact_observed,2026-11-28T01:45:00Z,1.639344
-winner,0022600261,2026-11-18,Philadelphia 76ers,Orlando Magic,KXNBAGAME-26NOV18PHIORL-ORL,Philadelphia 76ers,Orlando Magic,Philadelphia 76ers,1,0,native_exact_observed,2026-11-18T23:45:00Z,1.612903
-winner,0022600262,2026-11-18,Chicago Bulls,Brooklyn Nets,KXNBAGAME-26NOV18CHIBKN-BKN,Chicago Bulls,Brooklyn Nets,Chicago Bulls,1,0,native_exact_observed,2026-11-19T00:15:00Z,1.851852
-winner,0022600264,2026-11-18,Detroit Pistons,New Orleans Pelicans,KXNBAGAME-26NOV18DETNOP-NOP,New Orleans Pelicans,Detroit Pistons,Detroit Pistons,0,1,native_exact_observed,2026-11-19T00:45:00Z,1.639344
-winner,0022600266,2026-11-18,Boston Celtics,Denver Nuggets,KXNBAGAME-26NOV18BOSDEN-DEN,Denver Nuggets,Boston Celtics,Denver Nuggets,1,0,native_exact_observed,2026-11-19T02:15:00Z,1.785714
-winner,0022600270,2026-11-19,Golden State Warriors,Memphis Grizzlies,KXNBAGAME-26NOV19GSWMEM-MEM,Golden State Warriors,Memphis Grizzlies,Memphis Grizzlies,0,1,native_exact_observed,2026-11-20T00:45:00Z,1.492537
-winner,0022600275,2026-11-21,Portland Trail Blazers,New York Knicks,KXNBAGAME-26NOV21PORNYK-NYK,New York Knicks,Portland Trail Blazers,New York Knicks,1,0,native_exact_observed,2026-11-22T00:15:00Z,1.851852
-winner,0022600276,2026-11-21,Los Angeles Clippers,Dallas Mavericks,KXNBAGAME-26NOV21LACDAL-DAL,Los Angeles Clippers,Dallas Mavericks,Dallas Mavericks,0,1,native_exact_observed,2026-11-22T00:45:00Z,1.538462
-winner,0022600280,2026-11-22,Detroit Pistons,Atlanta Hawks,KXNBAGAME-26NOV22DETATL-ATL,Atlanta Hawks,Detroit Pistons,Atlanta Hawks,1,0,native_exact_observed,2026-11-22T20:15:00Z,1.785714
-winner,0022600281,2026-11-22,Oklahoma City Thunder,Miami Heat,KXNBAGAME-26NOV22OKCMIA-MIA,Oklahoma City Thunder,Miami Heat,Miami Heat,0,1,native_exact_observed,2026-11-22T22:45:00Z,1.562500
-winner,0022600288,2026-11-23,Portland Trail Blazers,Philadelphia 76ers,KXNBAGAME-26NOV23PORPHI-PHI,Philadelphia 76ers,Portland Trail Blazers,Portland Trail Blazers,0,1,native_exact_observed,2026-11-23T23:45:00Z,1.960784
-winner,0022600293,2026-11-23,Phoenix Suns,New Orleans Pelicans,KXNBAGAME-26NOV23PHXNOP-NOP,New Orleans Pelicans,Phoenix Suns,Phoenix Suns,0,1,native_exact_observed,2026-11-24T00:45:00Z,1.694915
-winner,0022600294,2026-11-23,Los Angeles Clippers,Houston Rockets,KXNBAGAME-26NOV23LACHOU-HOU,Los Angeles Clippers,Houston Rockets,Houston Rockets,0,1,native_exact_observed,2026-11-24T01:15:00Z,1.162791
-winner,0022600299,2026-11-28,Indiana Pacers,Chicago Bulls,KXNBAGAME-26NOV28INDCHI-CHI,Chicago Bulls,Indiana Pacers,Chicago Bulls,1,0,native_exact_observed,2026-11-29T00:45:00Z,1.785714
-winner,0022600304,2026-11-29,Phoenix Suns,Utah Jazz,KXNBAGAME-26NOV29PHXUTA-UTA,Utah Jazz,Phoenix Suns,Utah Jazz,1,0,native_exact_observed,2026-11-29T21:45:00Z,1.562500
+winner,0022600015,2026-10-30,Charlotte Hornets,Washington Wizards,KXNBAGAME-26OCT30CHAWAS-WAS,Washington Wizards,Charlotte Hornets,Washington Wizards,1,0,native_exact_observed,2026-10-30T22:45:00Z,1.960784
+winner,0022600047,2026-11-20,Washington Wizards,Chicago Bulls,KXNBAGAME-26NOV20WASCHI-CHI,Washington Wizards,Chicago Bulls,Washington Wizards,1,0,native_exact_observed,2026-11-21T00:45:00Z,1.818182
+winner,0022600060,2026-11-25,Brooklyn Nets,Milwaukee Bucks,KXNBAGAME-26NOV25BKNMIL-MIL,Brooklyn Nets,Milwaukee Bucks,Brooklyn Nets,1,0,native_exact_observed,2026-11-26T00:45:00Z,1.923077
+winner,0022600073,2026-11-27,New Orleans Pelicans,Los Angeles Clippers,KXNBAGAME-26NOV27NOPLAC-LAC,New Orleans Pelicans,Los Angeles Clippers,New Orleans Pelicans,1,0,native_exact_observed,2026-11-28T02:15:00Z,1.818182
+winner,0022600119,2026-10-26,Washington Wizards,Charlotte Hornets,KXNBAGAME-26OCT26WASCHA-CHA,Washington Wizards,Charlotte Hornets,Charlotte Hornets,0,1,native_exact_observed,2026-10-26T22:45:00Z,1.694915
+winner,0022600131,2026-10-27,Portland Trail Blazers,Los Angeles Lakers,KXNBAGAME-26OCT27PORLAL-LAL,Portland Trail Blazers,Los Angeles Lakers,Portland Trail Blazers,1,0,native_exact_observed,2026-10-28T02:45:00Z,1.886792
+winner,0022600143,2026-10-28,Los Angeles Lakers,Los Angeles Clippers,KXNBAGAME-26OCT28LALLAC-LAC,Los Angeles Lakers,Los Angeles Clippers,Los Angeles Lakers,1,0,native_exact_observed,2026-10-29T02:15:00Z,1.960784
+winner,0022600144,2026-10-29,Cleveland Cavaliers,Atlanta Hawks,KXNBAGAME-26OCT29CLEATL-ATL,Cleveland Cavaliers,Atlanta Hawks,Atlanta Hawks,0,1,native_exact_observed,2026-10-29T23:45:00Z,1.923077
+winner,0022600162,2026-11-02,Washington Wizards,Orlando Magic,KXNBAGAME-26NOV02WASORL-ORL,Washington Wizards,Orlando Magic,Washington Wizards,1,0,native_exact_observed,2026-11-03T00:15:00Z,1.724138
+winner,0022600173,2026-11-04,Philadelphia 76ers,Detroit Pistons,KXNBAGAME-26NOV04PHIDET-DET,Philadelphia 76ers,Detroit Pistons,Philadelphia 76ers,1,0,native_exact_observed,2026-11-04T23:45:00Z,1.785714
+winner,0022600238,2026-11-15,Charlotte Hornets,Los Angeles Clippers,KXNBAGAME-26NOV15CHALAC-LAC,Charlotte Hornets,Los Angeles Clippers,Los Angeles Clippers,0,1,native_exact_observed,2026-11-15T21:15:00Z,1.923077
 winner,0022600305,2026-11-29,Miami Heat,Cleveland Cavaliers,KXNBAGAME-26NOV29MIACLE-CLE,Miami Heat,Cleveland Cavaliers,Miami Heat,1,0,native_exact_observed,2026-11-29T20:15:00Z,1.923077
-winner,0022600308,2026-11-29,Denver Nuggets,Toronto Raptors,KXNBAGAME-26NOV29DENTOR-TOR,Toronto Raptors,Denver Nuggets,Toronto Raptors,1,0,native_exact_observed,2026-11-29T22:45:00Z,1.754386
-winner,0022600310,2026-11-29,Los Angeles Clippers,Golden State Warriors,KXNBAGAME-26NOV29LACGSW-GSW,Los Angeles Clippers,Golden State Warriors,Golden State Warriors,0,1,native_exact_observed,2026-11-30T01:15:00Z,1.724138
-winner,0022600318,2026-11-30,New Orleans Pelicans,Sacramento Kings,KXNBAGAME-26NOV30NOPSAC-SAC,Sacramento Kings,New Orleans Pelicans,New Orleans Pelicans,0,1,native_exact_observed,2026-12-01T02:45:00Z,1.851852
-winner,0022600324,2026-12-01,Los Angeles Clippers,Phoenix Suns,KXNBAGAME-26DEC01LACPHX-PHX,Los Angeles Clippers,Phoenix Suns,Los Angeles Clippers,1,0,native_exact_observed,2026-12-02T01:45:00Z,1.428571
-winner,0022600328,2026-12-02,Denver Nuggets,Philadelphia 76ers,KXNBAGAME-26DEC02DENPHI-PHI,Philadelphia 76ers,Denver Nuggets,Philadelphia 76ers,1,0,native_exact_observed,2026-12-02T23:45:00Z,1.408451
+winner,0022600312,2026-11-30,Washington Wizards,Charlotte Hornets,KXNBAGAME-26NOV30WASCHA-CHA,Washington Wizards,Charlotte Hornets,Charlotte Hornets,0,1,native_exact_observed,2026-11-30T23:45:00Z,1.724138
+winner,0022600319,2026-12-01,Indiana Pacers,Cleveland Cavaliers,KXNBAGAME-26DEC01INDCLE-CLE,Indiana Pacers,Cleveland Cavaliers,Indiana Pacers,1,0,native_exact_observed,2026-12-01T23:45:00Z,1.886792
 winner,0022600330,2026-12-02,Orlando Magic,Dallas Mavericks,KXNBAGAME-26DEC02ORLDAL-DAL,Orlando Magic,Dallas Mavericks,Orlando Magic,1,0,native_exact_observed,2026-12-03T00:45:00Z,1.923077
-winner,0022600331,2026-12-02,New York Knicks,Milwaukee Bucks,KXNBAGAME-26DEC02NYKMIL-MIL,Milwaukee Bucks,New York Knicks,Milwaukee Bucks,1,0,native_exact_observed,2026-12-03T00:45:00Z,1.492537
+winner,0022601210,2026-12-06,Los Angeles Lakers,Oklahoma City Thunder,KXNBAGAME-26DEC06LALOKC-OKC,Los Angeles Lakers,Oklahoma City Thunder,Los Angeles Lakers,1,0,native_exact_observed,2026-12-06T23:45:00Z,1.923077
+winner,0022601214,2026-12-07,Brooklyn Nets,Chicago Bulls,KXNBAGAME-26DEC07BKNCHI-CHI,Brooklyn Nets,Chicago Bulls,Brooklyn Nets,1,0,provider_snapshot_at_or_before_cutoff,2026-12-08T00:40:27Z,1.890000
 spread,0022600001,2026-10-20,Boston Celtics,Detroit Pistons,KXNBASPREAD-26OCT20BOSDET-BOS2,Detroit Pistons +1.5,Boston Celtics -1.5,Detroit Pistons +1.5,1,0,native_exact_observed,2026-10-20T18:45:00Z,1.960784
 spread,0022600002,2026-10-20,Philadelphia 76ers,New York Knicks,KXNBASPREAD-26OCT20PHINYK-NYK5,New York Knicks -4.5,Philadelphia 76ers +4.5,Philadelphia 76ers +4.5,0,1,native_exact_observed,2026-10-20T22:45:00Z,1.960784
 spread,0022600003,2026-10-20,Oklahoma City Thunder,San Antonio Spurs,KXNBASPREAD-26OCT20OKCSAS-OKC2,Oklahoma City Thunder -1.5,San Antonio Spurs +1.5,Oklahoma City Thunder -1.5,1,0,native_exact_observed,2026-10-21T01:15:00Z,1.960784

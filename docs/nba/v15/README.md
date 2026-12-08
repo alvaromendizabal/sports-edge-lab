@@ -1,12 +1,12 @@
 # NBA V15
 
-## December 8, 11:58 a.m. Pacific
+## Current season results · December 8
 
-**[Open the full-season results](2026-12-08/season-results.md)** · **[Download all 1,231 games with their picks and grades in one CSV](2026-12-08/all-games-and-results.csv)** · [Latest eight-day board](2026-12-08/upcoming.md)
+**Winner leader improved to 235/340 (69.12%)**. Two weekly probability corrections tied, compared with 226/340 for Kalshi. The best spread model scored 196/340 (57.65%) against 185/340. Three total models tied at 204/340 (60.00%) against 195/340. All comparisons are retrospective on the same games and contracts. No model has established predictive superiority.
 
-The new weekly family election and continuous archive studies added 22,440 matched validation decisions. A vote among ten historically nominated families scored 199/340 totals against 195/340 for Kalshi. The new eight-family spread model scored 190/340 against 185/340. The current board has six fresh contract picks from 103 two-sided provider quotes and gives a specific missing input wherever a quote is unavailable. [Weekly results by game and family](2026-12-08/weekly-family-election/README.md)
+**[All 1,231 games, three matched grades per final and the latest available picks](2026-12-08/all-games-and-results.csv)** · [Model names, proof and evidence gaps](2026-12-08/season-results.md) · [Latest eight-day board, issued at 11:58 a.m. Pacific](2026-12-08/upcoming.md)
 
-## December 8 · all games and model results
+## Earlier December 8 edition · before transfer 208
 
 **[Browse every NBA game and its three graded picks](2026-12-08/games/README.md)** · [Latest picks and missing prices](2026-12-08/upcoming.md) · [All season-listed Kalshi events](2026-12-08/season-event-census/README.md) · [Launch the qualified R9 owner](launch.md) · [Stages and progress counters](2026-12-08/progress-6097f741fdbe.md)
 
