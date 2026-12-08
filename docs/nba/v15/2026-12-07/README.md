@@ -1,5 +1,13 @@
 # NBA validation and picks · December 7, 2026
 
+**340 completed games · December 7–14 Pacific**
+
+[Current validation and matched scorecard](validation-0417/README.md) · [Every completed fixture and missing quote](validation-0417/completed-fixtures.csv) · [Eight-day game-by-game picks](pregame-history/0426z-odds-api/README.md)
+
+The 04:26 UTC edition includes 45 games and 135 market slots. All six new selections were quoted at 04:25:58 UTC, issued at 04:26:07 UTC and published on GitHub at 04:28:28 UTC. [Publication receipt](pregame-history/0426z-odds-api/public-main.json)
+
+## Earlier 337-game edition
+
 [1,685 exact target outcomes across all 337 finals](validation-0246/exact-target-outcomes.csv)
 
 [Latest pregame board](../owner-runs/current-board.md) · [December 7–14 picks, clocks and missing inputs](full-eight-day-slate.csv) · [337-game validation, Miami settlement and registered receiving tests](validation-0246/README.md)

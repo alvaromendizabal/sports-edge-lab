@@ -1,0 +1,16 @@
+{
+  "base_refits": 0,
+  "id": "FBS_V171_PREGAME_AIRPORT_FORECAST_R1_RECEIVING_RESULT",
+  "market": [
+    "winner",
+    "spread",
+    "total"
+  ],
+  "origin": "FBS",
+  "parent_id": "FBS_V171_PREGAME_AIRPORT_FORECAST_R1",
+  "proof": "215 station-season archive queries; 96 independently checked scorecards across 2025 and 2026; 433/900 observed totals, versus 443/900 with intercept alone and 446/900 Kalshi.",
+  "public_report": "docs/fbs/v15/research/v171-weather/results/README.md",
+  "receiver": "FBS",
+  "registration": "9f1c37ad4018b552e282055930c442333e8aafd6",
+  "result_sha256": "5ab2bb41990355e49d0f878a36396248689fff2e7de202a3427211f773116cc3"
+}

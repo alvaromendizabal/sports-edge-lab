@@ -1,0 +1,100 @@
+population,method,correct,graded,matched_control_correct,direct,fallback,model_only_correct,control_only_correct,wilson95,additional_correct_for_70pct,archived_model_direct,evidence
+Spread · proven best line,clock_control,148,259,148,0,259,0,0,"[0.5105490073767818,0.6302202615430075]",34,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,clock_earlier,148,259,148,254,5,5,5,"[0.5105490073767818,0.6302202615430075]",34,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,clock_half,147,259,148,254,5,4,5,"[0.5066798838930828,0.6264802353553665]",35,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,clock_continuation,148,259,148,2,257,1,1,"[0.5105490073767818,0.6302202615430075]",34,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,clock_reversal,148,259,148,2,257,0,0,"[0.5105490073767818,0.6302202615430075]",34,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,menu_prior_only,129,259,148,259,0,45,64,"[0.43765165631497427,0.5585437688493557]",53,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,menu_prior_half,147,259,148,259,0,29,30,"[0.5066798838930828,0.6264802353553665]",35,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,menu_prior_thirds,143,259,148,259,0,13,18,"[0.49123978076992836,0.6114837397931611]",39,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,menu_adaptive_only,132,259,148,259,0,46,62,"[0.4490760369700587,0.5699468372082911]",50,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,menu_adaptive_half,149,259,148,259,0,26,25,"[0.5144217925257438,0.6339566260653854]",33,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,menu_adaptive_thirds,143,259,148,259,0,11,16,"[0.49123978076992836,0.6114837397931611]",39,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,clock_earlier_settled_weekly,147,259,148,76,183,2,3,"[0.5066798838930828,0.6264802353553665]",35,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,clock_control,184,338,184,0,338,0,0,"[0.4910831820176328,0.5966767991838747]",53,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,clock_earlier,185,338,184,333,5,6,5,"[0.49403707560047616,0.5995735710144652]",52,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,clock_half,184,338,184,333,5,5,5,"[0.4910831820176328,0.5966767991838747]",53,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,clock_continuation,184,338,184,2,336,1,1,"[0.4910831820176328,0.5966767991838747]",53,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,clock_reversal,184,338,184,2,336,0,0,"[0.4910831820176328,0.5966767991838747]",53,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,menu_prior_only,169,338,184,338,0,62,77,"[0.44699635595149445,0.5530036440485055]",68,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,menu_prior_half,188,338,184,338,0,40,36,"[0.5029099272368494,0.6082527156183932]",49,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,menu_prior_thirds,184,338,184,338,0,21,21,"[0.4910831820176328,0.5966767991838747]",53,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,menu_adaptive_only,169,338,184,338,0,60,75,"[0.44699635595149445,0.5530036440485055]",68,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,menu_adaptive_half,188,338,184,338,0,33,29,"[0.5029099272368494,0.6082527156183932]",49,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,menu_adaptive_thirds,181,338,184,338,0,16,19,"[0.4822326299156795,0.5879753550455263]",56,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,clock_earlier_settled_weekly,183,338,184,139,199,2,3,"[0.48813114505210076,0.5937781707359729]",54,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,clock_control,72,126,72,0,126,0,0,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,clock_earlier,73,126,72,126,0,1,0,"[0.49207231903835913,0.6619616865993871]",16,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,clock_half,73,126,72,126,0,1,0,"[0.49207231903835913,0.6619616865993871]",16,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,clock_continuation,72,126,72,0,126,0,0,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,clock_reversal,72,126,72,0,126,0,0,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,menu_prior_only,68,126,72,126,0,8,12,"[0.45276918332225385,0.6242478194966192]",21,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,menu_prior_half,71,126,72,126,0,3,4,"[0.47628657044780054,0.6469406340623964]",18,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,menu_prior_thirds,72,126,72,126,0,2,2,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,menu_adaptive_only,69,126,72,126,0,8,11,"[0.46058696847698255,0.6318334349056653]",20,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,menu_adaptive_half,72,126,72,126,0,3,3,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,menu_adaptive_thirds,72,126,72,126,0,3,3,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,clock_earlier_settled_weekly,72,126,72,0,126,0,0,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · best observed,clock_control,193,338,193,0,338,0,0,"[0.5177354676723975,0.6226805022500144]",44,,exact T-15 retained purchases; retrospective validation
+Total · best observed,clock_earlier,194,338,193,331,7,5,4,"[0.5207062313741027,0.6255604039617433]",43,,exact T-15 retained purchases; retrospective validation
+Total · best observed,clock_half,193,338,193,331,7,4,4,"[0.5177354676723975,0.6226805022500144]",44,,exact T-15 retained purchases; retrospective validation
+Total · best observed,clock_continuation,193,338,193,0,338,0,0,"[0.5177354676723975,0.6226805022500144]",44,,exact T-15 retained purchases; retrospective validation
+Total · best observed,clock_reversal,193,338,193,0,338,0,0,"[0.5177354676723975,0.6226805022500144]",44,,exact T-15 retained purchases; retrospective validation
+Total · best observed,menu_prior_only,190,338,193,337,1,23,26,"[0.5088345055122019,0.6140294681699086]",47,,exact T-15 retained purchases; retrospective validation
+Total · best observed,menu_prior_half,193,338,193,337,1,10,10,"[0.5177354676723975,0.6226805022500144]",44,,exact T-15 retained purchases; retrospective validation
+Total · best observed,menu_prior_thirds,193,338,193,337,1,7,7,"[0.5177354676723975,0.6226805022500144]",44,,exact T-15 retained purchases; retrospective validation
+Total · best observed,menu_adaptive_only,194,338,193,337,1,24,23,"[0.5207062313741027,0.6255604039617433]",43,,exact T-15 retained purchases; retrospective validation
+Total · best observed,menu_adaptive_half,194,338,193,337,1,12,11,"[0.5207062313741027,0.6255604039617433]",43,,exact T-15 retained purchases; retrospective validation
+Total · best observed,menu_adaptive_thirds,190,338,193,337,1,8,11,"[0.5088345055122019,0.6140294681699086]",47,,exact T-15 retained purchases; retrospective validation
+Total · best observed,clock_earlier_settled_weekly,193,338,193,136,202,2,2,"[0.5177354676723975,0.6226805022500144]",44,,exact T-15 retained purchases; retrospective validation
+Winner,clock_control,225,338,225,0,338,0,0,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation
+Winner,clock_earlier,225,338,225,0,338,0,0,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation
+Winner,clock_half,225,338,225,0,338,0,0,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation
+Winner,clock_continuation,225,338,225,0,338,0,0,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation
+Winner,clock_reversal,225,338,225,0,338,0,0,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation
+Winner,menu_prior_only,226,338,225,338,0,1,0,"[0.6168100916648531,0.716677836900875]",11,,exact T-15 retained purchases; retrospective validation
+Winner,menu_prior_half,225,338,225,338,0,0,0,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation
+Winner,menu_prior_thirds,224,338,225,338,0,0,1,"[0.6107417519197954,0.7110448458190654]",13,,exact T-15 retained purchases; retrospective validation
+Winner,menu_adaptive_only,225,338,225,338,0,2,2,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation
+Winner,menu_adaptive_half,225,338,225,338,0,0,0,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation
+Winner,menu_adaptive_thirds,224,338,225,338,0,0,1,"[0.6107417519197954,0.7110448458190654]",13,,exact T-15 retained purchases; retrospective validation
+Winner,clock_earlier_settled_weekly,225,338,225,0,338,0,0,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,archive_weekly_missing_curve,144,259,148,72,187,11,15,"[0.49509436874519397,0.6152383014892354]",38,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,archive_best_exposed_missing_curve_a30a7325c0adbcc962e7e4935a6a3409f529492716da0f81b5df3a8a52008459,132,259,148,259,0,46,62,"[0.4490760369700587,0.5699468372082911]",50,86,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,archive_weekly_missing_half,144,259,148,72,187,10,14,"[0.49509436874519397,0.6152383014892354]",38,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,archive_best_exposed_missing_half_a30a7325c0adbcc962e7e4935a6a3409f529492716da0f81b5df3a8a52008459,147,259,148,259,0,37,38,"[0.5066798838930828,0.6264802353553665]",35,86,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,archive_weekly_confirmation,147,259,148,24,235,4,5,"[0.5066798838930828,0.6264802353553665]",35,,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,archive_best_exposed_confirmation_76ba0f1a0d2fbd0ff045a2bcd02ebd63c92ea154f0040794d483fd161bb0cc77,152,259,148,42,217,10,6,"[0.5260622471869137,0.6451436204182354]",30,86,exact T-15 retained purchases; retrospective validation
+Spread · best observed,archive_weekly_missing_curve,178,338,184,90,248,17,23,"[0.473398717967214,0.5792572707536906]",59,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,archive_best_exposed_missing_curve_51b42aae12748036691b7324002a253bfeabb82fdeeb6af0a1a2582795fa90a1,173,338,184,338,0,67,78,"[0.4587123684134692,0.5646902932402661]",64,110,exact T-15 retained purchases; retrospective validation
+Spread · best observed,archive_weekly_missing_half,179,338,184,90,248,16,21,"[0.4763415100732791,0.5821651440610593]",58,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,archive_best_exposed_missing_half_51b42aae12748036691b7324002a253bfeabb82fdeeb6af0a1a2582795fa90a1,188,338,184,338,0,53,49,"[0.5029099272368494,0.6082527156183932]",49,110,exact T-15 retained purchases; retrospective validation
+Spread · best observed,archive_weekly_confirmation,183,338,184,33,305,6,7,"[0.48813114505210076,0.5937781707359729]",54,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,archive_best_exposed_confirmation_2a51fb517a690ccd9e7e116802ed29343c5cc8f9e0f5c93b1d6dc20a7af9efe3,189,338,184,55,283,13,8,"[0.5058712794979054,0.6111420287707712]",48,110,exact T-15 retained purchases; retrospective validation
+Total · proven best line,archive_weekly_missing_curve,72,126,72,0,126,0,0,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,archive_best_exposed_missing_curve_0015c33327a45bdf139970f8875dfa2a743512bb164a368b502b0826c9df28a0,68,126,72,126,0,8,12,"[0.45276918332225385,0.6242478194966192]",21,0,exact T-15 retained purchases; retrospective validation
+Total · proven best line,archive_weekly_missing_half,72,126,72,0,126,0,0,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,archive_best_exposed_missing_half_0015c33327a45bdf139970f8875dfa2a743512bb164a368b502b0826c9df28a0,71,126,72,126,0,3,4,"[0.47628657044780054,0.6469406340623964]",18,0,exact T-15 retained purchases; retrospective validation
+Total · proven best line,archive_weekly_confirmation,72,126,72,0,126,0,0,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,archive_best_exposed_confirmation_0015c33327a45bdf139970f8875dfa2a743512bb164a368b502b0826c9df28a0,72,126,72,0,126,0,0,"[0.4841686100117482,0.6544619950622235]",17,0,exact T-15 retained purchases; retrospective validation
+Total · best observed,archive_weekly_missing_curve,190,338,193,90,248,20,23,"[0.5088345055122019,0.6140294681699086]",47,,exact T-15 retained purchases; retrospective validation
+Total · best observed,archive_best_exposed_missing_curve_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478,199,338,193,337,1,43,37,"[0.535588598825833,0.639931363577182]",38,110,exact T-15 retained purchases; retrospective validation
+Total · best observed,archive_weekly_missing_half,190,338,193,90,248,19,22,"[0.5088345055122019,0.6140294681699086]",47,,exact T-15 retained purchases; retrospective validation
+Total · best observed,archive_best_exposed_missing_half_5042b77c10461ce89330c84cf9cb43125c34c926d068d6b8da92bbcac94c7478,202,338,193,337,1,34,25,"[0.5445410643888674,0.6485308942544491]",35,110,exact T-15 retained purchases; retrospective validation
+Total · best observed,archive_weekly_confirmation,193,338,193,35,303,2,2,"[0.5177354676723975,0.6226805022500144]",44,,exact T-15 retained purchases; retrospective validation
+Total · best observed,archive_best_exposed_confirmation_0e557cf3ce78139cce7d3f69b555c7d9b0296e4eae881d398c52fced772c0611,197,338,193,57,281,6,2,"[0.5296299203383678,0.6341887112377794]",40,110,exact T-15 retained purchases; retrospective validation
+Winner,archive_weekly_missing_curve,221,338,225,90,248,6,10,"[0.6016554555993832,0.7025791458991761]",16,,exact T-15 retained purchases; retrospective validation
+Winner,archive_best_exposed_missing_curve_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90,233,338,225,338,0,18,10,"[0.6381192238156761,0.736323362644089]",4,110,exact T-15 retained purchases; retrospective validation
+Winner,archive_weekly_missing_half,220,338,225,90,248,5,10,"[0.5986309603597378,0.6997529757253874]",17,,exact T-15 retained purchases; retrospective validation
+Winner,archive_best_exposed_missing_half_dcbc72add41c4bc9ce63ee085b66d2b7301c192c5126454a9be57ee2ce398c90,232,338,225,338,0,17,10,"[0.6350682740054522,0.7335236470408791]",5,110,exact T-15 retained purchases; retrospective validation
+Winner,archive_weekly_confirmation,225,338,225,60,278,0,0,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation
+Winner,archive_best_exposed_confirmation_0020c6562a0f222d5f27a4595402f37fa76952a2c3719985e9b86acff26b74cc,225,338,225,87,251,0,0,"[0.6137748316895993,0.713862431462695]",12,110,exact T-15 retained purchases; retrospective validation
+Spread · proven best line,playoff4_market_equal,148,259,148,0,259,0,0,"[0.5105490073767818,0.6302202615430075]",34,,exact T-15 retained purchases; retrospective validation
+Spread · best observed,playoff4_market_equal,184,338,184,1,337,0,0,"[0.4910831820176328,0.5966767991838747]",53,,exact T-15 retained purchases; retrospective validation
+Total · proven best line,playoff4_market_equal,72,126,72,0,126,0,0,"[0.4841686100117482,0.6544619950622235]",17,,exact T-15 retained purchases; retrospective validation
+Total · best observed,playoff4_market_equal,193,338,193,1,337,0,0,"[0.5177354676723975,0.6226805022500144]",44,,exact T-15 retained purchases; retrospective validation
+paid_displayed_winner,playoff4_market_equal,226,340,226,1,339,0,0,"[0.6129322833163269,0.7127992337152058]",12,,earlier provider capture
+paid_positive_spread,playoff4_market_equal,183,340,183,1,339,0,0,"[0.4851118745093435,0.5905043705158336]",55,,earlier provider capture
+paid_positive_total,playoff4_market_equal,194,340,194,1,339,0,0,"[0.5174737144626316,0.6221255071223111]",44,,earlier provider capture
+paid_positive_winner,playoff4_market_equal,225,337,225,1,336,0,0,"[0.615722214701234,0.7158102238435904]",11,,earlier provider capture
+Winner,playoff4_market_equal,225,338,225,1,337,0,0,"[0.6137748316895993,0.713862431462695]",12,,exact T-15 retained purchases; retrospective validation

@@ -1,0 +1,14 @@
+{
+  "board_sealed_utc": "2026-12-08T04:26:07.585821+00:00",
+  "files_verified": 16,
+  "github_merge_commit": "c5819e7299a681658425552a6ac3d0920b7290bc",
+  "github_pull_request": 676,
+  "issued_utc_max": "2026-12-08T04:26:07.299625+00:00",
+  "issued_utc_min": "2026-12-08T04:26:07.274798+00:00",
+  "owner_recovery_sha256": "06016d22f069f9fed62bf5b153e42b4f8ee0e4e57a590a41b12da331278347fb",
+  "public_bytes_verified": 746878,
+  "public_main_at_utc": "2026-12-08T04:28:28Z",
+  "quote_utc": "2026-12-08T04:25:58Z",
+  "recovered_selections": 6,
+  "source_selection_sha256": "742507a23d1519b421891b47253d390cd39774f431fd9a5f671dd395fd9b6c35"
+}

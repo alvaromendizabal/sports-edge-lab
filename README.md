@@ -58,9 +58,11 @@ The fixed 191-game validation remains explicitly retrospective and selection-exp
 <!-- NBA_V15_CURRENT -->
 ## NBA · December 7 validation and pregame picks
 
-Across **336 finals**, the best tested winner, observed spread and observed total were **230/336, 195/336 and 200/336** versus Kalshi’s 223/336, 182/336 and 192/336 on the same contracts. On proven-best lines the spread was 153/258 against 147/258 and the total was 74/126 against 72/126. This retrospective expanded menu covers 65,668 strikes. The observed spread and total need 41 and 36 more correct calls, respectively, for 70%.
+All **340 completed games** have fixture, market and coverage records. The highest same-season results on verified exact T−15 contracts were **233/338 winners, 195/338 observed spreads and 202/338 observed totals**. Kalshi scored 225/338, 184/338 and 193/338 on those same contracts. The models chosen using the prior season scored 225/338, 161/338 and 193/338. On market-wide proven lines, the same-season leaders scored 153/259 spreads and 74/126 totals, against Kalshi’s 148/259 and 72/126.
 
-[Complete 45-game slate with six frozen pre-tip issues](docs/nba/v15/2026-12-07/full-eight-day-slate.csv) · [Current pregame issues](docs/nba/v15/owner-runs/current-board.md) · [Full dated report](docs/nba/v15/2026-12-07/README.md) · [Every completed game](docs/nba/v15/2026-12-07/all-games.md) · [Every exact-cutoff strike and missing rival](docs/nba/v15/2026-12-07/exact-cutoff-strikes.csv.gz) · [Every upcoming strike](docs/nba/v15/2026-12-07/pregame-all-strikes.csv)
+The December 7–14 Pacific board covers **45 games and 135 slots**. It includes six new Kalshi selections, 18 previously published selections, 12 pre-tip originals for games now completed, and 99 entries with a specific missing input. The new prices were observed at 04:25:58 UTC and the model sides were issued at 04:26:07 UTC on December 8.
+
+[Matched scorecards and original issues](docs/nba/v15/2026-12-07/validation-0417/README.md) · [All 340 completed fixtures](docs/nba/v15/2026-12-07/validation-0417/completed-fixtures.csv) · [Every missing native pair or unresolved rival](docs/nba/v15/2026-12-07/validation-0417/missing-native-quotes.csv.gz) · [Eight-day picks and missing inputs](docs/nba/v15/2026-12-07/pregame-history/0426z-odds-api/README.md)
 <!-- /NBA_V15_CURRENT -->
 
 

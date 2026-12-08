@@ -1,3 +1,9 @@
+## FBS V171 qualification and December 7 validation
+
+The best observed 2026 results were 704/901 winners, 484/899 spreads and 478/900 totals. On contracts with a proven strongest payout at exact T−15, the leaders scored 355/658 spreads and 336/606 totals. The best complete matched winner policy scored 680/874 against Kalshi’s 677/874.
+
+[Launch V171](research/v171-validation/launch.md) · [Matched scorecards and every missing game](research/v171-validation/README.md) · [December 7–14 picks and issue times](forward/week.md)
+
 ## December 7 FBS validation and pregame picks
 
 [Launch the qualified V170 owner](research/v170-validation/launch.md) · [V170 validation on the combined and certified exact-price populations](research/v170-validation/README.md) · [Current eight-day picks and verified quote times](forward/week.md)

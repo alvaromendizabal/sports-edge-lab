@@ -1,0 +1,55 @@
+season,market,population,rule,class_of_rule,correct,graded,matched_kalshi_correct,accuracy,model_only,control_only,additional_correct_for_70,wilson_low,wilson_high,paired_week_low,paired_week_high
+2026,winner,observed,expanding / 0,sensitivity,129,192,130,0.671875,5,6,6,0.6026576,0.7343497,-0.0410256,0.026178
+2026,winner,certified,expanding / 0,sensitivity,128,191,129,0.6701571,5,6,6,0.6007011,0.7329035,-0.0412371,0.026178
+2026,winner,observed,expanding / 0.125,sensitivity,130,192,130,0.6770833,4,4,5,0.6080297,0.7391899,-0.039604,0.0362694
+2026,winner,certified,expanding / 0.125,sensitivity,129,191,129,0.6753927,4,4,5,0.6060985,0.7377708,-0.039604,0.0362694
+2026,winner,observed,expanding / 0.25,primary,126,192,130,0.65625,2,6,9,0.5865946,0.7197756,-0.0552764,0.0105263
+2026,winner,certified,expanding / 0.25,primary,125,191,129,0.6544503,2,6,9,0.5845627,0.7182476,-0.0555556,0.010582
+2026,winner,observed,expanding / 0.5,sensitivity,125,192,130,0.6510417,1,6,10,0.5812578,0.7149002,-0.055,0.0
+2026,winner,certified,expanding / 0.5,sensitivity,124,191,129,0.6492147,1,6,10,0.5792009,0.7133446,-0.0552764,0.0
+2026,winner,observed,four-week half-life / 0,sensitivity,129,192,130,0.671875,5,6,6,0.6026576,0.7343497,-0.0410256,0.026178
+2026,winner,certified,four-week half-life / 0,sensitivity,128,191,129,0.6701571,5,6,6,0.6007011,0.7329035,-0.0412371,0.026178
+2026,winner,observed,four-week half-life / 0.125,sensitivity,130,192,130,0.6770833,5,5,5,0.6080297,0.7391899,-0.04,0.0360825
+2026,winner,certified,four-week half-life / 0.125,sensitivity,129,191,129,0.6753927,5,5,5,0.6060985,0.7377708,-0.040201,0.0360825
+2026,winner,observed,four-week half-life / 0.25,sensitivity,129,192,130,0.671875,4,5,6,0.6026576,0.7343497,-0.0421053,0.0319149
+2026,winner,certified,four-week half-life / 0.25,sensitivity,128,191,129,0.6701571,4,5,6,0.6007011,0.7329035,-0.042328,0.0320856
+2026,winner,observed,four-week half-life / 0.5,sensitivity,128,192,130,0.6666667,3,5,7,0.5972945,0.7295005,-0.0421053,0.0207254
+2026,winner,certified,four-week half-life / 0.5,sensitivity,127,191,129,0.6649215,3,5,7,0.5953127,0.7280271,-0.042328,0.0208333
+2026,winner,observed,Earlier-settled weekly selector,earlier-settled selector,128,192,130,0.6666667,4,6,7,0.5972945,0.7295005,-0.0421053,0.0162162
+2026,winner,certified,Earlier-settled weekly selector,earlier-settled selector,127,191,129,0.6649215,4,6,7,0.5953127,0.7280271,-0.042328,0.0163934
+2026,spread,observed,expanding / 0,sensitivity,93,193,100,0.4818653,21,28,43,0.4124153,0.5520231,-0.0890052,0.0207254
+2026,spread,certified,expanding / 0,sensitivity,84,178,91,0.4719101,21,28,41,0.3999431,0.5450639,-0.0955056,0.0223464
+2026,spread,observed,expanding / 0.125,sensitivity,86,193,100,0.4455959,21,35,50,0.3772152,0.5160999,-0.1319797,-0.0105263
+2026,spread,certified,expanding / 0.125,sensitivity,77,178,91,0.4325843,21,35,48,0.3619852,0.5060317,-0.1412429,-0.0113636
+2026,spread,observed,expanding / 0.25,primary,93,193,100,0.4818653,24,31,43,0.4124153,0.5520231,-0.1088083,0.0406091
+2026,spread,certified,expanding / 0.25,primary,84,178,91,0.4719101,24,31,41,0.3999431,0.5450639,-0.1179775,0.0437158
+2026,spread,observed,expanding / 0.5,sensitivity,94,193,100,0.4870466,28,34,42,0.4174735,0.5571254,-0.1295337,0.0673575
+2026,spread,certified,expanding / 0.5,sensitivity,85,178,91,0.4775281,28,34,40,0.4054019,0.5506037,-0.1373626,0.0734463
+2026,spread,observed,four-week half-life / 0,sensitivity,93,193,100,0.4818653,21,28,43,0.4124153,0.5520231,-0.0890052,0.0207254
+2026,spread,certified,four-week half-life / 0,sensitivity,84,178,91,0.4719101,21,28,41,0.3999431,0.5450639,-0.0955056,0.0223464
+2026,spread,observed,four-week half-life / 0.125,sensitivity,92,193,100,0.4766839,25,33,44,0.4073645,0.5469134,-0.0954774,0.015544
+2026,spread,certified,four-week half-life / 0.125,sensitivity,83,178,91,0.4662921,25,33,42,0.3944933,0.5395151,-0.1028571,0.0167598
+2026,spread,observed,four-week half-life / 0.25,sensitivity,97,193,100,0.5025907,27,30,39,0.4326921,0.5723881,-0.0846561,0.0582011
+2026,spread,certified,four-week half-life / 0.25,sensitivity,88,178,91,0.494382,27,30,37,0.4218324,0.567169,-0.0903955,0.0639535
+2026,spread,observed,four-week half-life / 0.5,sensitivity,96,193,100,0.4974093,28,32,40,0.4276119,0.5673079,-0.0984456,0.0638298
+2026,spread,certified,four-week half-life / 0.5,sensitivity,87,178,91,0.488764,28,32,38,0.4163466,0.5616562,-0.1058201,0.0689655
+2026,spread,observed,Earlier-settled weekly selector,earlier-settled selector,93,193,100,0.4818653,27,34,43,0.4124153,0.5520231,-0.125,0.0582011
+2026,spread,certified,Earlier-settled weekly selector,earlier-settled selector,84,178,91,0.4719101,27,34,41,0.3999431,0.5450639,-0.1355932,0.0635838
+2026,total,observed,expanding / 0,sensitivity,85,193,101,0.4404145,23,39,51,0.3722164,0.5109383,-0.1538462,0.0
+2026,total,certified,expanding / 0,sensitivity,77,175,89,0.44,22,34,46,0.3685271,0.5140504,-0.1468927,0.0290698
+2026,total,observed,expanding / 0.125,sensitivity,86,193,101,0.4455959,21,36,50,0.3772152,0.5160999,-0.1384615,-0.015873
+2026,total,certified,expanding / 0.125,sensitivity,78,175,89,0.4457143,20,31,45,0.3740244,0.5197362,-0.1284916,0.0059524
+2026,total,observed,expanding / 0.25,primary,100,193,101,0.5181347,31,32,36,0.4479769,0.5875847,-0.0773196,0.0684211
+2026,total,certified,expanding / 0.25,primary,90,175,89,0.5142857,29,28,33,0.4407284,0.5872293,-0.0701754,0.0818713
+2026,total,observed,expanding / 0.5,sensitivity,93,193,101,0.4818653,32,40,43,0.4124153,0.5520231,-0.1256281,0.0494505
+2026,total,certified,expanding / 0.5,sensitivity,83,175,89,0.4742857,30,36,40,0.4016532,0.5480229,-0.1257143,0.0666667
+2026,total,observed,four-week half-life / 0,sensitivity,85,193,101,0.4404145,23,39,51,0.3722164,0.5109383,-0.1538462,0.0
+2026,total,certified,four-week half-life / 0,sensitivity,77,175,89,0.44,22,34,46,0.3685271,0.5140504,-0.1468927,0.0290698
+2026,total,observed,four-week half-life / 0.125,sensitivity,86,193,101,0.4455959,23,38,50,0.3772152,0.5160999,-0.1507538,0.010582
+2026,total,certified,four-week half-life / 0.125,sensitivity,78,175,89,0.4457143,22,33,45,0.3740244,0.5197362,-0.1444444,0.0350877
+2026,total,observed,four-week half-life / 0.25,sensitivity,94,193,101,0.4870466,27,34,42,0.4174735,0.5571254,-0.1105528,0.042328
+2026,total,certified,four-week half-life / 0.25,sensitivity,86,175,89,0.4914286,26,29,37,0.4183435,0.5648819,-0.0949721,0.0710059
+2026,total,observed,four-week half-life / 0.5,sensitivity,93,193,101,0.4818653,31,39,43,0.4124153,0.5520231,-0.120603,0.042328
+2026,total,certified,four-week half-life / 0.5,sensitivity,82,175,89,0.4685714,29,36,41,0.3961085,0.5423845,-0.125,0.0517241
+2026,total,observed,Earlier-settled weekly selector,earlier-settled selector,100,193,101,0.5181347,31,32,36,0.4479769,0.5875847,-0.0773196,0.0684211
+2026,total,certified,Earlier-settled weekly selector,earlier-settled selector,90,175,89,0.5142857,29,28,33,0.4407284,0.5872293,-0.0701754,0.0818713

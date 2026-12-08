@@ -1,298 +1,583 @@
 {
-  "target_input_comparison": {
-    "compared_rows": 1360,
-    "different_columns": {
-      "issued_utc": 929
+  "owner_sha256": "a10a311fed6086a0b9d3d8c3ae636ff4c7a8041244d5da438f4c594fa977ca51",
+  "driver_sha256": "845716f95278a11102394d2c7039e6eb5c98e5027beafc303c0859ded2eef2ca",
+  "native_qualification_sha256": "26aa93c3544d00191af14de370022c3484b1826a01674fb22abf59d85d3d0a96",
+  "production_launched": false,
+  "source_checkpoint": "20261208T041414Z-bdd5f2e446",
+  "verified_returns": {
+    "production": {
+      "run_id": "20261208T041414Z-bdd5f2e446",
+      "manifest_sha256": "6b82e8f6e4befbcc709be30cafd2ac1a3021b07f57c2e6a0bb44b5ad2ae6e063",
+      "verified_files": 4716
     },
-    "changed_emission_clock_by_class": {
-      "registered market fallback replay": 871,
-      "previously issued score law repriced": 58
-    },
-    "original_forecast_issue_changes": 0
-  },
-  "cache_regressions": {
-    "owner_sha256": "d1b2d62f902f3160792f1b634c63067511ef3695ba2fcb0e244e9f01296e024f",
-    "tamper_and_staleness_checks": {
-      "rerun_emission_clock_ignored__registered market fallback replay": true,
-      "rerun_emission_clock_ignored__previously issued score law repriced": true,
-      "invalidates_for_forecast_issued_utc": true,
-      "invalidates_for_ticker": true,
-      "invalidates_for_yes_ask": true,
-      "invalidates_for_no_ask": true,
-      "invalidates_for_chosen_side": true,
-      "invalidates_for_yes_label": true,
-      "invalidates_for_scheduled_start_utc": true,
-      "unknown_issue_class_preserves_issued_clock": true,
-      "original_evidence_change_settlement_utc": true,
-      "original_evidence_change_settlement_sha256": true,
-      "original_evidence_change_provider_snapshot_utc": true,
-      "original_evidence_change_earliest_held_cutoff": true,
-      "payload_tampered_cache_rejected": true,
-      "dependency_tampered_cache_rejected": true,
-      "member_tampered_cache_rejected": true
-    },
-    "passed": 17,
-    "total": 17
-  },
-  "verified_study_reuse": {
-    "identical_output_files": 15,
-    "studies_restored_from_cache": 3
-  },
-  "release": "d1b2d62f902f3160792f1b634c63067511ef3695ba2fcb0e244e9f01296e024f",
-  "bytes": 14208780,
-  "public_scope": "Bounded owner acceptance and sanitized return integrity",
-  "production_launch_by_assistant": false,
-  "production_pointer_before": "20261208T025813Z-ea065a8da7",
-  "production_pointer_after": "20261208T025813Z-ea065a8da7",
-  "qualified_utc": "2026-12-08T04:09:04.008188+00:00",
-  "owner_qualification_sha256": "788a4bfeef3f6c7b94eacefcde902c7beeb656b57a77ef27297fdc5be7cac338",
-  "comparison_of_cold_and_warm_output_bytes": {
-    "menu-consensus": {
-      "alternate-menu-freezes.csv": true,
-      "alternate-menu-held.csv": true,
-      "alternate-menu-receipt.json": true,
-      "alternate-menu-scores.csv": true,
-      "archive-menu-freezes.csv": true,
-      "archive-menu-held.csv": true,
-      "archive-menu-receipt.json": true,
-      "archive-menu-scores.csv": true,
-      "archive-menu-settings.csv": true
-    },
-    "opponent-scores": {
-      "held-decisions.csv": true,
-      "scorecards.csv": true,
-      "weekly-freezes.csv": true
-    },
-    "quote-timing": {
-      "held-decisions.csv": true,
-      "scorecards.csv": true,
-      "weekly-freezes.csv": true
-    }
-  },
-  "runs": {
     "cold": {
-      "run": "20261208T040638Z-cae687f98e",
-      "exit": 0,
-      "started_utc": "2026-12-08T04:06:37.742960+00:00",
-      "finished_utc": "2026-12-08T04:08:09.790404+00:00",
-      "verified_stages": 7,
-      "verified_substages": 35,
-      "verified_member_count": 3515,
-      "manifest_sha256": "ef66e0f1b45ef0fcaf4f49374b79af16e1849064c793ad097550cd5a59d56e27",
-      "returned_parts_sha256": [
-        "9c54ec978f4d9abf884970dd01d862fd8ca408c11b339d8e15a4ba7a979d229b"
-      ],
-      "returned_tree_sha256": "66f1c1bfc2d6d94ec49cd108362eda409f5f1e6ddece2c211d7e2df63d663285",
-      "full_task_counts": {
-        "blocked": 39,
-        "deferred": 636,
-        "done": 3992,
-        "failed": 0,
-        "new": 3373,
-        "reused": 619,
-        "tasks": 4667
-      },
-      "scientific_task_counts": {
+      "run_id": "20261208T043353Z-477e507e09",
+      "manifest_sha256": "bb84b2f736e6cf3c54288b057678b3be84bb0b5916ff6625a664b6f66e9e5a63",
+      "verified_files": 3547,
+      "scientific_tasks": {
         "blocked": 0,
         "deferred": 0,
-        "done": 3391,
+        "done": 3588,
         "failed": 0,
-        "new": 2987,
-        "reused": 404,
-        "tasks": 3391
+        "new": 3242,
+        "reused": 346,
+        "tasks": 3588
       },
-      "observed_grades": 990,
-      "registered_comparison_rows": 4563,
-      "best_observed_archive_spread_correct": 113,
-      "additional_paid_requests": 0,
-      "study_details": {
+      "invocation_tasks": {
+        "blocked": 39,
+        "deferred": 636,
+        "done": 4189,
+        "failed": 0,
+        "new": 3628,
+        "reused": 561,
+        "tasks": 4864
+      },
+      "registered_scorecards": 4773,
+      "independent_grades": 6,
+      "observed_grades": 993,
+      "studies": {
         "menu-consensus": {
-          "fingerprint": "c90bde8b4897980b137e5ad399d29288d68f23c2689d8d3413fd4dcd86fa4814",
+          "fingerprint": "b4a97e3ea56a421f8fb971f9b183717052b5c0b35b9d829da187a9543139c0b1",
           "hashes": {
             "alternate-menu-freezes.csv": "70cbcd853a416ac1d2cbe11378ff9d800e6f0f76d00bf56e54b227d3de78b665",
-            "alternate-menu-held.csv": "eefe2e1b76dfe279dc99590c277152707aa9d827078ac355147b6fa6e77dd9fd",
-            "alternate-menu-receipt.json": "532a3f54a8f4dd5e203a934331aec2fb4ed8122d59efa07f6ae853925d24034a",
-            "alternate-menu-scores.csv": "f03ea90d3d8fd1361ec05e2b99f9638a594e6425411cfe75fc68f90180a25574",
-            "archive-menu-freezes.csv": "1474fbec154286496a69fb7c0a2e90e0d060cb66f18225ee8ae34402ab73aeb5",
-            "archive-menu-held.csv": "245b19d841a44beee874ccf36718a4257349f3f708acd2be04f07560753dab0d",
-            "archive-menu-receipt.json": "6240ba59fe9cbdcb0994cc226d19ca9b9d64c48a98ad558d8259d85877756475",
-            "archive-menu-scores.csv": "ed222118a74760b6747cd33b66d24222a29fe995c4da15ceb379f99037c46ee8",
-            "archive-menu-settings.csv": "169f0838fc904bb0c28cdfd1f29bc02a42e900f56e6cbe374b5075355b2b9abe"
+            "alternate-menu-held.csv": "a337df256a2ae18034add040c8d5188fdfac271f799e28c1a6bb754f8aa89ae7",
+            "alternate-menu-receipt.json": "84abca4974acf04a55d2183c30732aafaf3b4b2a146f40eb0fd5e2bdb17dd52a",
+            "alternate-menu-scores.csv": "2a9668608cd77ee7cc9ab53743af87e549783b2c4f41a71eebfe7c00ff5407c9",
+            "archive-menu-freezes.csv": "2b7aa16c6c0003013e71ffadee7cb64f0c9547539a93ab6ea6c90b7a506dd928",
+            "archive-menu-held.csv": "446dcba67ebd5ea296af01a256d40b463b7c0ccf394b877d5eec3ce2b22e5f5b",
+            "archive-menu-receipt.json": "99529641aef42f587ae14289a6bbbdc652d72a0a97f02e9f19b5d3d551b97fcd",
+            "archive-menu-scores.csv": "2f55eb5729af6efe0e51eb7584f199d646c9938f86ad9bcc79fb9269db24ed71",
+            "archive-menu-settings.csv": "eee065ed398757692e416f9a11befcae34b550235302b58ea57307d1c486a6c9"
           },
           "inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
             "season-score-decisions.csv": "b2cb00abe355425e51393a847872d58f62e0e4697377b283a3a053039287c287",
-            "season-targets.csv": "1dde56e1f2522971bcc09a49d41e142e03b3d144748e6d2a9b2e49b72ad297cc"
+            "season-targets.csv": "e28417e6ff1ae03ba9813e73bdca89657823b95d3f8cde1732314bede02d0aad"
           },
           "policies": 2646,
           "reused": false,
           "scientific_inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
             "season-score-decisions.csv": "b2cb00abe355425e51393a847872d58f62e0e4697377b283a3a053039287c287",
-            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+            "season-targets.csv": "bf0805bf486ae3c1acbd3f07f5ac21464de645787a41841131462a12ed025406"
           },
           "scorecards": 4458
         },
         "opponent-scores": {
-          "fingerprint": "256db829ba892cf944ef89e7fe8ebb75194dbf50c320efb6f8bd6d32e477821e",
+          "fingerprint": "864380519818f683e71c2aafa8fa9a73e45c1c993685f48f13b3660b4a97cb5d",
           "hashes": {
-            "held-decisions.csv": "6a6f4081335a2928db50a2ee2f94e32b3ccc770be5cc894dda1d37db14b9a4ea",
-            "scorecards.csv": "2fba5c51f368683464a6413aa58c2e3a462718110164bcc5ac8c7a017e4e3607",
+            "held-decisions.csv": "99dcb6725172c690ce855043c06b51c1365086371354f17f9e3c2188c159b15c",
+            "scorecards.csv": "b051cd5a9abc546813256f33331438ac219629c380d30b5169cb7dc95c09e3f7",
             "weekly-freezes.csv": "b02f405b20d71293d31204ab73cb8ccde7fb43167cc77f8f7f7ac1151db79d41"
           },
           "inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
-            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
-            "extension-fixtures.csv": "80042455a5e62891658ffdb4e447caef0070796edc5fd644e1e0447f85189eae",
-            "season-targets.csv": "1dde56e1f2522971bcc09a49d41e142e03b3d144748e6d2a9b2e49b72ad297cc"
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "extension-fixtures.csv": "f080d6912e2191e44b14f7a75cf37fd60442d33db20db134f46ed31627b56d06",
+            "season-targets.csv": "e28417e6ff1ae03ba9813e73bdca89657823b95d3f8cde1732314bede02d0aad"
           },
           "policies": 15,
           "reused": false,
           "scientific_inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
-            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
-            "extension-fixtures.csv": "80042455a5e62891658ffdb4e447caef0070796edc5fd644e1e0447f85189eae",
-            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "extension-fixtures.csv": "f080d6912e2191e44b14f7a75cf37fd60442d33db20db134f46ed31627b56d06",
+            "season-targets.csv": "bf0805bf486ae3c1acbd3f07f5ac21464de645787a41841131462a12ed025406"
           },
           "scorecards": 75
         },
-        "quote-timing": {
-          "fingerprint": "b951ae75cc81792a79f72e8d34620b5b5fdb6b9ae1befc0e8a817c34121ac98d",
+        "probability-stack": {
+          "fingerprint": "6b5fa89c0a0ff24235a199706f07576a9320e16754226f6bfecf4d60c38688ff",
           "hashes": {
-            "held-decisions.csv": "c93a0d59e1a8671db5f41c01b3b0dfbca9ceb991d8a46f6849170e3c28c532db",
-            "scorecards.csv": "ea3ca896d2f5a6f2b832d68bb9c3dcb17e6db806091dbd4f95a670e6bbab7279",
+            "weekly-stack-freezes.csv": "1d159b27bd5cc84d5660f15b1034122084a1376c9ddc643e95b9ac2cc0a33f51",
+            "weekly-stack-held.csv": "ec71df950eefb2ae56a621b9d639c438011fdf8af13eccd020d339061bb9ff19",
+            "weekly-stack-receipt.json": "a0830228d06bb268521ddd78429c1d157cbdd66f840a36e3ce04fbec485744e1",
+            "weekly-stack-scores.csv": "bdff45d71908c97d342ad0da8a5856f56910ef4c3c02a35888de891aef610f3e"
+          },
+          "inputs": {
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "menu-consensus/alternate-menu-held.csv": "a337df256a2ae18034add040c8d5188fdfac271f799e28c1a6bb754f8aa89ae7"
+          },
+          "policies": 4,
+          "reused": false,
+          "scientific_inputs": {
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "menu-consensus/alternate-menu-held.csv": "a337df256a2ae18034add040c8d5188fdfac271f799e28c1a6bb754f8aa89ae7"
+          },
+          "scorecards": 24
+        },
+        "quote-timing": {
+          "fingerprint": "0a9ba3266f416f78a8b24f370fa5d6bf8fd72d0c36e447105a9ac6a78f8f5f21",
+          "hashes": {
+            "held-decisions.csv": "9e0b89679f6a3df0ca301fc8d15679f9eaba5cc4babf97456da99d64a256bc29",
+            "scorecards.csv": "13d4d27388da7ba9fe629641f83ef7ca279bf2c71f57eccb9303123ec3330baf",
             "weekly-freezes.csv": "6d5035fffbc4cbc51d6bd19b99b9cd8dfcfeb7264b80f5c00a3c9c8ccea181d7"
           },
           "inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
-            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
-            "season-targets.csv": "1dde56e1f2522971bcc09a49d41e142e03b3d144748e6d2a9b2e49b72ad297cc"
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "season-targets.csv": "e28417e6ff1ae03ba9813e73bdca89657823b95d3f8cde1732314bede02d0aad"
           },
           "policies": 6,
           "reused": false,
           "scientific_inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
-            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
-            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "season-targets.csv": "bf0805bf486ae3c1acbd3f07f5ac21464de645787a41841131462a12ed025406"
           },
           "scorecards": 30
+        },
+        "schedule-heads": {
+          "fingerprint": "4b38c39bd4b3cbf0f0996959bdc2f15612989ab657338dcf9d081504d7d4982e",
+          "hashes": {
+            "held-decisions.csv": "36649480ee5b16c750e0e8e6a5318bea5bc543ea819838f5c5addd7f2bd8ffed",
+            "held-season-score-tape.csv.gz": "ea2f76aebd25c889718a3b9e3a2df2798ab95cab33806c8ec238a6444a1bd975",
+            "scorecards.csv": "7cd576673f7f605b3c9e3212a867f36ad93f8a511b6aa508d6ea04a777e93f07",
+            "season-fits.csv": "90020df067cfb35f0a95dd44e31050ceea676f8334b499e3a678aa00e09e1b1f",
+            "verification.json": "ab62983698543135a07a30bc7b98410ba216b6bbfe5cfd36dff222d18e81dfaa",
+            "weekly-freezes.csv": "02731e16f0c9963eb744520f8c8366aba990c5333a7fe1d3311d34e4696800c4"
+          },
+          "inputs": {
+            "../schedule-refresh.json": "1b084c8d8a8f036e607e2b378a2117ada3a6d1cfea4f80f39eae5016a209f5e2",
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "season-targets.csv": "e28417e6ff1ae03ba9813e73bdca89657823b95d3f8cde1732314bede02d0aad"
+          },
+          "policies": 22,
+          "reused": false,
+          "scientific_inputs": {
+            "../schedule-refresh.json": "5343e4e2309cde0227cb0d4e26a524a438ca19cf6b86845bdf5d3de1f7e354e5",
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "season-targets.csv": "bf0805bf486ae3c1acbd3f07f5ac21464de645787a41841131462a12ed025406"
+          },
+          "scorecards": 132
+        },
+        "weekly-experts": {
+          "fingerprint": "977a0159468cc597b2a9b36ab1ee64fb2e6a3220917ccada01575ebf5f484ef9",
+          "hashes": {
+            "weekly-expert-freezes.csv": "bd4dd84ef3f8441c2df0b74b3c1559f2b367bee50f5c38d327d358063bcd3c5d",
+            "weekly-expert-held.csv": "a95f2e60be65226e0a8af23ce1b71cf58ac81c96d93401d9ccbd2ea17839716f",
+            "weekly-expert-receipt.json": "2efdd70274bdc953b392490dc58847393aef1ce1cdad5f3b883808d3079b3eb7",
+            "weekly-expert-scores.csv": "d81c05e9948b361526ebe1c1b1c1144f85b7423f7a991eece4441099cc2bc609"
+          },
+          "inputs": {
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98"
+          },
+          "policies": 9,
+          "reused": false,
+          "scientific_inputs": {
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98"
+          },
+          "scorecards": 54
         }
       },
-      "progress_html_sha256": "89571394e0e3135b42abfc3b5b554fde044a848e66d4ccff72d8d1764231e486",
-      "event_journal_sha256": "f06c00694e30f4595ca0b2c2c19a10b6856cbd53a73053e8b47896f6a49fcd7a",
-      "last_transition_utc": "2026-12-08T04:08:09+00:00"
+      "finished_utc": "2026-12-08T04:35:50.592208+00:00",
+      "verified_substages": 38
     },
     "warm": {
-      "run": "20261208T040810Z-33a958c770",
-      "exit": 0,
-      "started_utc": "2026-12-08T04:08:10.208724+00:00",
-      "finished_utc": "2026-12-08T04:09:03.585296+00:00",
-      "verified_stages": 7,
-      "verified_substages": 35,
-      "verified_member_count": 3515,
-      "manifest_sha256": "3b0aadf23248b677f74f67f448f578c827eb4f38c19ad7c72e6713486975e5c6",
-      "returned_parts_sha256": [
-        "1bf85367d1e6c83d8990ce5a065271c45f746dbf9ac096f738a49a775a231200"
-      ],
-      "returned_tree_sha256": "4da4f0acdb92f71c3ea374cfd0b116de1f21752090655dee5fad8443ca52c3f0",
-      "full_task_counts": {
-        "blocked": 39,
-        "deferred": 636,
-        "done": 3992,
-        "failed": 0,
-        "new": 6,
-        "reused": 3986,
-        "tasks": 4667
-      },
-      "scientific_task_counts": {
+      "run_id": "20261208T043551Z-b4c94ba4de",
+      "manifest_sha256": "7c6892f2152f3814d9d8b454b9b1cf86e101660ec732e756f3ba4ab97db58671",
+      "verified_files": 3547,
+      "scientific_tasks": {
         "blocked": 0,
         "deferred": 0,
-        "done": 3391,
+        "done": 3588,
         "failed": 0,
         "new": 3,
-        "reused": 3388,
-        "tasks": 3391
+        "reused": 3585,
+        "tasks": 3588
       },
-      "observed_grades": 990,
-      "registered_comparison_rows": 4563,
-      "best_observed_archive_spread_correct": 113,
-      "additional_paid_requests": 0,
-      "study_details": {
+      "invocation_tasks": {
+        "blocked": 39,
+        "deferred": 636,
+        "done": 4189,
+        "failed": 0,
+        "new": 6,
+        "reused": 4183,
+        "tasks": 4864
+      },
+      "registered_scorecards": 4773,
+      "independent_grades": 6,
+      "observed_grades": 993,
+      "studies": {
         "menu-consensus": {
-          "fingerprint": "c90bde8b4897980b137e5ad399d29288d68f23c2689d8d3413fd4dcd86fa4814",
+          "fingerprint": "b4a97e3ea56a421f8fb971f9b183717052b5c0b35b9d829da187a9543139c0b1",
           "hashes": {
             "alternate-menu-freezes.csv": "70cbcd853a416ac1d2cbe11378ff9d800e6f0f76d00bf56e54b227d3de78b665",
-            "alternate-menu-held.csv": "eefe2e1b76dfe279dc99590c277152707aa9d827078ac355147b6fa6e77dd9fd",
-            "alternate-menu-receipt.json": "532a3f54a8f4dd5e203a934331aec2fb4ed8122d59efa07f6ae853925d24034a",
-            "alternate-menu-scores.csv": "f03ea90d3d8fd1361ec05e2b99f9638a594e6425411cfe75fc68f90180a25574",
-            "archive-menu-freezes.csv": "1474fbec154286496a69fb7c0a2e90e0d060cb66f18225ee8ae34402ab73aeb5",
-            "archive-menu-held.csv": "245b19d841a44beee874ccf36718a4257349f3f708acd2be04f07560753dab0d",
-            "archive-menu-receipt.json": "6240ba59fe9cbdcb0994cc226d19ca9b9d64c48a98ad558d8259d85877756475",
-            "archive-menu-scores.csv": "ed222118a74760b6747cd33b66d24222a29fe995c4da15ceb379f99037c46ee8",
-            "archive-menu-settings.csv": "169f0838fc904bb0c28cdfd1f29bc02a42e900f56e6cbe374b5075355b2b9abe"
+            "alternate-menu-held.csv": "a337df256a2ae18034add040c8d5188fdfac271f799e28c1a6bb754f8aa89ae7",
+            "alternate-menu-receipt.json": "84abca4974acf04a55d2183c30732aafaf3b4b2a146f40eb0fd5e2bdb17dd52a",
+            "alternate-menu-scores.csv": "2a9668608cd77ee7cc9ab53743af87e549783b2c4f41a71eebfe7c00ff5407c9",
+            "archive-menu-freezes.csv": "2b7aa16c6c0003013e71ffadee7cb64f0c9547539a93ab6ea6c90b7a506dd928",
+            "archive-menu-held.csv": "446dcba67ebd5ea296af01a256d40b463b7c0ccf394b877d5eec3ce2b22e5f5b",
+            "archive-menu-receipt.json": "99529641aef42f587ae14289a6bbbdc652d72a0a97f02e9f19b5d3d551b97fcd",
+            "archive-menu-scores.csv": "2f55eb5729af6efe0e51eb7584f199d646c9938f86ad9bcc79fb9269db24ed71",
+            "archive-menu-settings.csv": "eee065ed398757692e416f9a11befcae34b550235302b58ea57307d1c486a6c9"
           },
           "inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
             "season-score-decisions.csv": "b2cb00abe355425e51393a847872d58f62e0e4697377b283a3a053039287c287",
-            "season-targets.csv": "c37a73689f3499b479ab5fc437471332235f7dfd9b0415a51d4001f5eb2f6009"
+            "season-targets.csv": "13b0362c01c3ee4fbdbaef9f912b489d4684b3c1aaee6fd0cbd770fcc1d864bc"
           },
           "policies": 2646,
           "reused": true,
           "scientific_inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
             "season-score-decisions.csv": "b2cb00abe355425e51393a847872d58f62e0e4697377b283a3a053039287c287",
-            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+            "season-targets.csv": "bf0805bf486ae3c1acbd3f07f5ac21464de645787a41841131462a12ed025406"
           },
           "scorecards": 4458
         },
         "opponent-scores": {
-          "fingerprint": "256db829ba892cf944ef89e7fe8ebb75194dbf50c320efb6f8bd6d32e477821e",
+          "fingerprint": "864380519818f683e71c2aafa8fa9a73e45c1c993685f48f13b3660b4a97cb5d",
           "hashes": {
-            "held-decisions.csv": "6a6f4081335a2928db50a2ee2f94e32b3ccc770be5cc894dda1d37db14b9a4ea",
-            "scorecards.csv": "2fba5c51f368683464a6413aa58c2e3a462718110164bcc5ac8c7a017e4e3607",
+            "held-decisions.csv": "99dcb6725172c690ce855043c06b51c1365086371354f17f9e3c2188c159b15c",
+            "scorecards.csv": "b051cd5a9abc546813256f33331438ac219629c380d30b5169cb7dc95c09e3f7",
             "weekly-freezes.csv": "b02f405b20d71293d31204ab73cb8ccde7fb43167cc77f8f7f7ac1151db79d41"
           },
           "inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
-            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
-            "extension-fixtures.csv": "80042455a5e62891658ffdb4e447caef0070796edc5fd644e1e0447f85189eae",
-            "season-targets.csv": "c37a73689f3499b479ab5fc437471332235f7dfd9b0415a51d4001f5eb2f6009"
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "extension-fixtures.csv": "f080d6912e2191e44b14f7a75cf37fd60442d33db20db134f46ed31627b56d06",
+            "season-targets.csv": "13b0362c01c3ee4fbdbaef9f912b489d4684b3c1aaee6fd0cbd770fcc1d864bc"
           },
           "policies": 15,
           "reused": true,
           "scientific_inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
-            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
-            "extension-fixtures.csv": "80042455a5e62891658ffdb4e447caef0070796edc5fd644e1e0447f85189eae",
-            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "extension-fixtures.csv": "f080d6912e2191e44b14f7a75cf37fd60442d33db20db134f46ed31627b56d06",
+            "season-targets.csv": "bf0805bf486ae3c1acbd3f07f5ac21464de645787a41841131462a12ed025406"
           },
           "scorecards": 75
         },
-        "quote-timing": {
-          "fingerprint": "b951ae75cc81792a79f72e8d34620b5b5fdb6b9ae1befc0e8a817c34121ac98d",
+        "probability-stack": {
+          "fingerprint": "6b5fa89c0a0ff24235a199706f07576a9320e16754226f6bfecf4d60c38688ff",
           "hashes": {
-            "held-decisions.csv": "c93a0d59e1a8671db5f41c01b3b0dfbca9ceb991d8a46f6849170e3c28c532db",
-            "scorecards.csv": "ea3ca896d2f5a6f2b832d68bb9c3dcb17e6db806091dbd4f95a670e6bbab7279",
+            "weekly-stack-freezes.csv": "1d159b27bd5cc84d5660f15b1034122084a1376c9ddc643e95b9ac2cc0a33f51",
+            "weekly-stack-held.csv": "ec71df950eefb2ae56a621b9d639c438011fdf8af13eccd020d339061bb9ff19",
+            "weekly-stack-receipt.json": "a0830228d06bb268521ddd78429c1d157cbdd66f840a36e3ce04fbec485744e1",
+            "weekly-stack-scores.csv": "bdff45d71908c97d342ad0da8a5856f56910ef4c3c02a35888de891aef610f3e"
+          },
+          "inputs": {
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "menu-consensus/alternate-menu-held.csv": "a337df256a2ae18034add040c8d5188fdfac271f799e28c1a6bb754f8aa89ae7"
+          },
+          "policies": 4,
+          "reused": true,
+          "scientific_inputs": {
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "menu-consensus/alternate-menu-held.csv": "a337df256a2ae18034add040c8d5188fdfac271f799e28c1a6bb754f8aa89ae7"
+          },
+          "scorecards": 24
+        },
+        "quote-timing": {
+          "fingerprint": "0a9ba3266f416f78a8b24f370fa5d6bf8fd72d0c36e447105a9ac6a78f8f5f21",
+          "hashes": {
+            "held-decisions.csv": "9e0b89679f6a3df0ca301fc8d15679f9eaba5cc4babf97456da99d64a256bc29",
+            "scorecards.csv": "13d4d27388da7ba9fe629641f83ef7ca279bf2c71f57eccb9303123ec3330baf",
             "weekly-freezes.csv": "6d5035fffbc4cbc51d6bd19b99b9cd8dfcfeb7264b80f5c00a3c9c8ccea181d7"
           },
           "inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
-            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
-            "season-targets.csv": "c37a73689f3499b479ab5fc437471332235f7dfd9b0415a51d4001f5eb2f6009"
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "season-targets.csv": "13b0362c01c3ee4fbdbaef9f912b489d4684b3c1aaee6fd0cbd770fcc1d864bc"
           },
           "policies": 6,
           "reused": true,
           "scientific_inputs": {
-            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
-            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
-            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "season-targets.csv": "bf0805bf486ae3c1acbd3f07f5ac21464de645787a41841131462a12ed025406"
           },
           "scorecards": 30
+        },
+        "schedule-heads": {
+          "fingerprint": "4b38c39bd4b3cbf0f0996959bdc2f15612989ab657338dcf9d081504d7d4982e",
+          "hashes": {
+            "held-decisions.csv": "36649480ee5b16c750e0e8e6a5318bea5bc543ea819838f5c5addd7f2bd8ffed",
+            "held-season-score-tape.csv.gz": "ea2f76aebd25c889718a3b9e3a2df2798ab95cab33806c8ec238a6444a1bd975",
+            "scorecards.csv": "7cd576673f7f605b3c9e3212a867f36ad93f8a511b6aa508d6ea04a777e93f07",
+            "season-fits.csv": "90020df067cfb35f0a95dd44e31050ceea676f8334b499e3a678aa00e09e1b1f",
+            "verification.json": "ab62983698543135a07a30bc7b98410ba216b6bbfe5cfd36dff222d18e81dfaa",
+            "weekly-freezes.csv": "02731e16f0c9963eb744520f8c8366aba990c5333a7fe1d3311d34e4696800c4"
+          },
+          "inputs": {
+            "../schedule-refresh.json": "e617eac32bd9921e058ac7294c8c34bb7cdf15c0a23036cf8bb2da536eef892a",
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "season-targets.csv": "13b0362c01c3ee4fbdbaef9f912b489d4684b3c1aaee6fd0cbd770fcc1d864bc"
+          },
+          "policies": 22,
+          "reused": true,
+          "scientific_inputs": {
+            "../schedule-refresh.json": "5343e4e2309cde0227cb0d4e26a524a438ca19cf6b86845bdf5d3de1f7e354e5",
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+            "asof-t15-primary-folds.csv": "770d3f7dd13dc4bb65749e6c8d896589d6f71edaeb81d5e2089b85578a7cf50b",
+            "season-targets.csv": "bf0805bf486ae3c1acbd3f07f5ac21464de645787a41841131462a12ed025406"
+          },
+          "scorecards": 132
+        },
+        "weekly-experts": {
+          "fingerprint": "977a0159468cc597b2a9b36ab1ee64fb2e6a3220917ccada01575ebf5f484ef9",
+          "hashes": {
+            "weekly-expert-freezes.csv": "bd4dd84ef3f8441c2df0b74b3c1559f2b367bee50f5c38d327d358063bcd3c5d",
+            "weekly-expert-held.csv": "a95f2e60be65226e0a8af23ce1b71cf58ac81c96d93401d9ccbd2ea17839716f",
+            "weekly-expert-receipt.json": "2efdd70274bdc953b392490dc58847393aef1ce1cdad5f3b883808d3079b3eb7",
+            "weekly-expert-scores.csv": "d81c05e9948b361526ebe1c1b1c1144f85b7423f7a991eece4441099cc2bc609"
+          },
+          "inputs": {
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98"
+          },
+          "policies": 9,
+          "reused": true,
+          "scientific_inputs": {
+            "asof-t15-ledger.csv": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98"
+          },
+          "scorecards": 54
         }
       },
-      "progress_html_sha256": "78b62aaeb1e19950aaf55e7be48e20c6ece06f40b1a3a40adba688164a1b83cb",
-      "event_journal_sha256": "6bb29ec74027029dc069d12cc8402e759a588b44290ab09b94537ad735e0e2b2",
-      "last_transition_utc": "2026-12-08T04:09:03+00:00"
+      "finished_utc": "2026-12-08T04:36:49.527342+00:00",
+      "verified_substages": 38
     }
-  }
+  },
+  "public_progress": {
+    "cold-progress.html": {
+      "sha256": "e0c51284a48ce26380b0263c53108b169108b454f08d9653986094a10cc616a8"
+    },
+    "warm-progress.html": {
+      "sha256": "8cb6f688db2b875dd3d8539d230b6eea0e0ae81e0cce353803013136cc7bc31e"
+    }
+  },
+  "verified_study_outputs": 29,
+  "forward_coverage": {
+    "certified_independent_grades": 0,
+    "decision_rows": 96,
+    "eligible_policy_market_directions": 6,
+    "other_fixtures": 15,
+    "scope": "Original production directions on verified as-of targets; observed and native-certified membership recorded separately.",
+    "seed_sha256": "4eabe838dd4529b6a5dc29cb0b1106b39d28a4195e7abf604f1a31a1959c3420",
+    "settled_independent_grades": 6,
+    "settled_on_primary_observation": 6,
+    "unique_eligible_game_markets": 3
+  },
+  "asof_ledger_sha256": "a6d459c14090e6d647e404dc2bbf556db84b0382052af17d4311ac0963c8bf98",
+  "current_validation": [
+    {
+      "season": "2026",
+      "market": "winner",
+      "target_id": "V15_AT_OR_BEFORE_T15_WINNER_R1",
+      "population": "observed",
+      "registered_fixture_markets": "193",
+      "paired": "193",
+      "graded": "192",
+      "correct": "126",
+      "wrong": "66",
+      "matched_control_correct": "130",
+      "control_wrong": "62",
+      "accuracy": "0.65625",
+      "control_accuracy": "0.6770833333333334",
+      "model_only": "3",
+      "control_only": "7",
+      "wilson_lower": "0.5865946346920546",
+      "wilson_upper": "0.7197756321620847",
+      "more_correct_for_70": "9",
+      "native_exact_selected": "191",
+      "same_contract_subscription_selected": "1",
+      "original_pregame_forecast_clocks": "13",
+      "new_independent_forward_issues": "0"
+    },
+    {
+      "season": "2026",
+      "market": "winner",
+      "target_id": "V15_AT_OR_BEFORE_T15_WINNER_R1",
+      "population": "exact native observed",
+      "registered_fixture_markets": "193",
+      "paired": "192",
+      "graded": "191",
+      "correct": "125",
+      "wrong": "66",
+      "matched_control_correct": "129",
+      "control_wrong": "62",
+      "accuracy": "0.6544502617801047",
+      "control_accuracy": "0.675392670157068",
+      "model_only": "3",
+      "control_only": "7",
+      "wilson_lower": "0.5845627310285793",
+      "wilson_upper": "0.7182475659026075",
+      "more_correct_for_70": "9",
+      "native_exact_selected": "191",
+      "same_contract_subscription_selected": "0",
+      "original_pregame_forecast_clocks": "12",
+      "new_independent_forward_issues": "0"
+    },
+    {
+      "season": "2026",
+      "market": "winner",
+      "target_id": "V15_AT_OR_BEFORE_T15_WINNER_R1",
+      "population": "exact native certified",
+      "registered_fixture_markets": "193",
+      "paired": "192",
+      "graded": "191",
+      "correct": "125",
+      "wrong": "66",
+      "matched_control_correct": "129",
+      "control_wrong": "62",
+      "accuracy": "0.6544502617801047",
+      "control_accuracy": "0.675392670157068",
+      "model_only": "3",
+      "control_only": "7",
+      "wilson_lower": "0.5845627310285793",
+      "wilson_upper": "0.7182475659026075",
+      "more_correct_for_70": "9",
+      "native_exact_selected": "191",
+      "same_contract_subscription_selected": "0",
+      "original_pregame_forecast_clocks": "12",
+      "new_independent_forward_issues": "0"
+    },
+    {
+      "season": "2026",
+      "market": "spread",
+      "target_id": "V15_AT_OR_BEFORE_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "population": "observed",
+      "registered_fixture_markets": "193",
+      "paired": "193",
+      "graded": "193",
+      "correct": "95",
+      "wrong": "98",
+      "matched_control_correct": "100",
+      "control_wrong": "93",
+      "accuracy": "0.49222797927461137",
+      "control_accuracy": "0.5181347150259067",
+      "model_only": "15",
+      "control_only": "20",
+      "wilson_lower": "0.4225389902067416",
+      "wilson_upper": "0.5622203180305908",
+      "more_correct_for_70": "41",
+      "native_exact_selected": "192",
+      "same_contract_subscription_selected": "1",
+      "original_pregame_forecast_clocks": "13",
+      "new_independent_forward_issues": "0"
+    },
+    {
+      "season": "2026",
+      "market": "spread",
+      "target_id": "V15_AT_OR_BEFORE_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "population": "exact native observed",
+      "registered_fixture_markets": "193",
+      "paired": "192",
+      "graded": "192",
+      "correct": "94",
+      "wrong": "98",
+      "matched_control_correct": "99",
+      "control_wrong": "93",
+      "accuracy": "0.4895833333333333",
+      "control_accuracy": "0.515625",
+      "model_only": "15",
+      "control_only": "20",
+      "wilson_lower": "0.4197755167844111",
+      "wilson_upper": "0.5597997987586464",
+      "more_correct_for_70": "41",
+      "native_exact_selected": "192",
+      "same_contract_subscription_selected": "0",
+      "original_pregame_forecast_clocks": "12",
+      "new_independent_forward_issues": "0"
+    },
+    {
+      "season": "2026",
+      "market": "spread",
+      "target_id": "V15_AT_OR_BEFORE_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "population": "exact native certified",
+      "registered_fixture_markets": "193",
+      "paired": "178",
+      "graded": "178",
+      "correct": "86",
+      "wrong": "92",
+      "matched_control_correct": "91",
+      "control_wrong": "87",
+      "accuracy": "0.48314606741573035",
+      "control_accuracy": "0.5112359550561798",
+      "model_only": "15",
+      "control_only": "20",
+      "wilson_lower": "0.4108697793828319",
+      "wilson_upper": "0.5561344448523226",
+      "more_correct_for_70": "39",
+      "native_exact_selected": "178",
+      "same_contract_subscription_selected": "0",
+      "original_pregame_forecast_clocks": "11",
+      "new_independent_forward_issues": "0"
+    },
+    {
+      "season": "2026",
+      "market": "total",
+      "target_id": "V15_AT_OR_BEFORE_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "population": "observed",
+      "registered_fixture_markets": "193",
+      "paired": "193",
+      "graded": "193",
+      "correct": "105",
+      "wrong": "88",
+      "matched_control_correct": "101",
+      "control_wrong": "92",
+      "accuracy": "0.5440414507772021",
+      "control_accuracy": "0.5233160621761658",
+      "model_only": "31",
+      "control_only": "27",
+      "wilson_lower": "0.47359920599709054",
+      "wilson_upper": "0.6127647139913585",
+      "more_correct_for_70": "31",
+      "native_exact_selected": "192",
+      "same_contract_subscription_selected": "1",
+      "original_pregame_forecast_clocks": "13",
+      "new_independent_forward_issues": "0"
+    },
+    {
+      "season": "2026",
+      "market": "total",
+      "target_id": "V15_AT_OR_BEFORE_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "population": "exact native observed",
+      "registered_fixture_markets": "193",
+      "paired": "192",
+      "graded": "192",
+      "correct": "105",
+      "wrong": "87",
+      "matched_control_correct": "101",
+      "control_wrong": "91",
+      "accuracy": "0.546875",
+      "control_accuracy": "0.5260416666666666",
+      "model_only": "31",
+      "control_only": "27",
+      "wilson_lower": "0.4762308511643721",
+      "wilson_upper": "0.6156802288918698",
+      "more_correct_for_70": "30",
+      "native_exact_selected": "192",
+      "same_contract_subscription_selected": "0",
+      "original_pregame_forecast_clocks": "12",
+      "new_independent_forward_issues": "0"
+    },
+    {
+      "season": "2026",
+      "market": "total",
+      "target_id": "V15_AT_OR_BEFORE_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "population": "exact native certified",
+      "registered_fixture_markets": "193",
+      "paired": "175",
+      "graded": "175",
+      "correct": "92",
+      "wrong": "83",
+      "matched_control_correct": "89",
+      "control_wrong": "86",
+      "accuracy": "0.5257142857142857",
+      "control_accuracy": "0.5085714285714286",
+      "model_only": "29",
+      "control_only": "26",
+      "wilson_lower": "0.451977087031081",
+      "wilson_upper": "0.5983468147048322",
+      "more_correct_for_70": "31",
+      "native_exact_selected": "175",
+      "same_contract_subscription_selected": "0",
+      "original_pregame_forecast_clocks": "11",
+      "new_independent_forward_issues": "0"
+    }
+  ]
 }

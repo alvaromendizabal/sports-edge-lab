@@ -1,0 +1,134 @@
+{
+  "by_scope": {
+    "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1": {
+      "correct": 145,
+      "direct": 156,
+      "donor": "104/105",
+      "fallback": 103,
+      "graded": 259,
+      "market_only": 38,
+      "matched_control": 148,
+      "method": "paired_all",
+      "model_only": 35,
+      "population": "V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1",
+      "season": "2026-27"
+    },
+    "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1": {
+      "correct": 180,
+      "direct": 192,
+      "donor": "104/105",
+      "fallback": 146,
+      "graded": 338,
+      "market_only": 49,
+      "matched_control": 184,
+      "method": "paired_all",
+      "model_only": 45,
+      "population": "V15_T15_SPREAD_MAXIMIN_OBSERVED_R1",
+      "season": "2026-27"
+    },
+    "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1": {
+      "correct": 72,
+      "direct": 0,
+      "donor": "101",
+      "fallback": 126,
+      "graded": 126,
+      "market_only": 0,
+      "matched_control": 72,
+      "method": "three_law_brier_past42",
+      "model_only": 0,
+      "population": "V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1",
+      "season": "2026-27"
+    },
+    "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1": {
+      "correct": 193,
+      "direct": 0,
+      "donor": "101",
+      "fallback": 338,
+      "graded": 338,
+      "market_only": 0,
+      "matched_control": 193,
+      "method": "three_law_brier_past42",
+      "model_only": 0,
+      "population": "V15_T15_TOTAL_MAXIMIN_OBSERVED_R1",
+      "season": "2026-27"
+    },
+    "provider spread": {
+      "correct": 183,
+      "direct": 297,
+      "donor": "101",
+      "fallback": 43,
+      "graded": 340,
+      "market_only": 70,
+      "matched_control": 183,
+      "method": "nfl_residual_nearest160_half_market",
+      "model_only": 70,
+      "population": "provider spread",
+      "season": "2026-27"
+    },
+    "provider total": {
+      "correct": 194,
+      "direct": 0,
+      "donor": "101",
+      "fallback": 340,
+      "graded": 340,
+      "market_only": 0,
+      "matched_control": 194,
+      "method": "three_law_brier_past42",
+      "model_only": 0,
+      "population": "provider total",
+      "season": "2026-27"
+    },
+    "provider winner": {
+      "correct": 225,
+      "direct": 191,
+      "donor": "104/105",
+      "fallback": 146,
+      "graded": 337,
+      "market_only": 4,
+      "matched_control": 225,
+      "method": "paired_nearest160_half_market",
+      "model_only": 4,
+      "population": "provider winner",
+      "season": "2026-27"
+    },
+    "winner": {
+      "correct": 227,
+      "direct": 295,
+      "donor": "101",
+      "fallback": 43,
+      "graded": 338,
+      "market_only": 10,
+      "matched_control": 225,
+      "method": "nfl_residual_nearest160_half_market",
+      "model_only": 12,
+      "population": "winner",
+      "season": "2026-27"
+    }
+  },
+  "cards": 74,
+  "decisions": 19538,
+  "held_season": "2026-27",
+  "inputs": {
+    "settlement_sha256": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+    "target_sha256": "4cade5a749fda0da8fdd88229b0c26db322b0de455e4071f3b7cfe67f1111f74"
+  },
+  "new_refits": 0,
+  "official_finals": 340,
+  "receipts": {
+    "calendar": {
+      "decisions": 210,
+      "sha256": "b46c1e63fea458908b4224c8c9100b0a5d3a3dfdcc16528c79e8453bfc5d4979"
+    },
+    "pool": {
+      "decisions": 4832,
+      "sha256": "6ce281db1cea635dbdc5dacebc81602a865f7143d7349c1baad610bdb1020c7d"
+    },
+    "residual": {
+      "decisions": 14496,
+      "sha256": "4ecafd6c1876f28c00605802649a4ce436dd059b784a8eb0ffc04be753396b68"
+    }
+  },
+  "registered_source_bundle_sha256": "c4692367e3f65ac8210767ecabc6975d08b453d694f860d2673012044aa4cbd0",
+  "aggregate_sha256": "66942ff5e53725b4171abc57818c2403637bafa537217f9d862e63547a60a8ca",
+  "private_archive_sha256": "ea24e12992b1151129d2cb960f4c6775439a45e37c032f618c0ff60c946e9491"
+}

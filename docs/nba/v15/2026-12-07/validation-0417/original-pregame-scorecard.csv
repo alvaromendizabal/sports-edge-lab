@@ -1,0 +1,9 @@
+market,timing_lane,official_games,graded_model,matched_graded,model_correct,kalshi_correct
+spread,latest_pregame,4,4,4,2,4
+spread,exact_T15_observed,4,1,1,1,1
+spread,exact_T15_certified,4,0,0,0,0
+total,latest_pregame,4,4,4,1,3
+total,exact_T15_observed,4,2,2,1,1
+total,exact_T15_certified,4,0,0,0,0
+winner,latest_pregame,4,4,4,2,3
+winner,exact_T15_winner,4,4,2,1,2

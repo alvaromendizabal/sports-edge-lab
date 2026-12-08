@@ -1,0 +1,8 @@
+feature_family_id,missing_input
+B01,PBP possession-end and score reconciliation is not established by team feature contexts.
+B04,Offensive-rebound continuation/FT-trip event accounting requires qualified PBP.
+B06,"Pregame player availability, returning minutes and replacement lineage not established."
+B07,Validated five-player substitution stints and forward-safe player producers not established.
+B08,Prior period/timeout sequences with source clocks and event accounting not established.
+B09,Overtime/intentional-foul pathway reconciliation requires qualified historical events.
+B10,Existing rest/venue columns may be reused by champions; no new opponent producer is qualified here.
