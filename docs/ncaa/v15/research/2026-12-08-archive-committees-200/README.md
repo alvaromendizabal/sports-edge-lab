@@ -38,3 +38,41 @@ The earlier six posted NCAA source panels supplied identical contract IDs, nativ
 ## FBS 198 positive-volume winner comparison
 
 The archived native search verified 6,905 men's and 6,315 women's candle objects, linked to 1,363 and 1,384 identified home-team winner instruments. A positive-volume closing trade at or before the verified cutoff yielded a direction for 20 men’s and 11 women’s games. The NCAA saved sport-score incumbent and the trade direction each went **12/20** for men. For women the sport-score incumbent went **7/11** and the trade direction **10/11**. All 20 men's games and seven women’s games already had a two-sided quote. Four more women’s games had an earlier trade direction but lacked the eligible two-sided winner control. All 31 had independently witnessed schedules. Five women's candle bars ended at T−15. Zero men's bars ended at T−15. A bar's close time bounds its trade time. Each source is a positive-volume trade on a single named home-team instrument, so this sensitivity adds zero primary two-sided grades. The scan covered the stored multi-ticker responses with native home-winner identifiers. [Every trade direction, payout-side control where available, source clock and digest](fbs198-positive-volume-winners.csv)
+
+
+## Full archive and dated weekly elections
+
+Both returned divisions reproduced these eight panel leaders directly from the SHA-verified numerical forecast archives. The public tables contain 5,026 men's and 1,984 women's source/settings scorecards. Raw and calibrated representations of the same member and repeated markets share games. Each public game key includes a stable bit index, outcome, contract, source digest, signed price clocks, original source score clock and fallback. The vote file records each archived method's direct and positive-side masks. At an unset direct bit, the row's named sport/cold incumbent supplies the side. [Independent checker](verify_archive_200.py)
+
+| Division | Panel | Canonical-track archive best | Exploratory-track archive best | Best canonical-track Monday committee | Best exploratory-track Monday committee | Graded |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Men | Outright, all finals | 1,451 | 1,438 | 1,438 | 1,438 | 2,014 |
+| Men | Winner, paired | 1,017 | 1,004 | 1,004 | 1,004 | 1,450 |
+| Men | Spread | 820 | 814 | 813 | 814 | 1,537 |
+| Men | Total | 867 | 860 | 860 | 860 | 1,601 |
+| Women | Outright, all finals | 1,421 | 1,418 | 1,418 | 1,418 | 1,967 |
+| Women | Winner, paired | 228 | 226 | 226 | 226 | 321 |
+| Women | Spread | 238 | 236 | 236 | 236 | 437 |
+| Women | Total | 314 | 312 | 312 | 312 | 517 |
+
+Committees could nominate only objects already committed by the Monday freeze. They could change incumbent only after 32 released results from earlier weeks. The vote files retain ties, shared support and all fallback cases. Reversing final-week outcomes changed zero source votes, committee votes or nominations in either division. The original archive track named “canonical” includes objects marked “unqualified reconstruction” by their signed inventory. No predictive champion was promoted.
+
+| Division | Settings, game bindings, original clock and paired calibrations | Weekly checks |
+| --- | --- | --- |
+| Men | [5,026 scorecards](signed-1121/ncaam/archive-committee-cards.csv.gz) · [Every game/contract](signed-1121/ncaam/archive-committee-games.csv.gz) · [Every setting's directions](signed-1121/ncaam/archive-committee-votes.csv.gz) · [Raw vs calibration](signed-1121/ncaam/archive-calibration-pairs.csv.gz) | [Weekly nominees and clocks](signed-1121/ncaam/archive-committee-locks.csv.gz) · [Independent recount and 95% intervals](signed-1121/ncaam/recount.json) · [Reversal check](signed-1121/ncaam/held-week-reversal.json) |
+| Women | [1,984 scorecards](signed-1121/ncaaw/archive-committee-cards.csv.gz) · [Every game/contract](signed-1121/ncaaw/archive-committee-games.csv.gz) · [Every setting's directions](signed-1121/ncaaw/archive-committee-votes.csv.gz) · [Raw vs calibration](signed-1121/ncaaw/archive-calibration-pairs.csv.gz) | [Weekly nominees and clocks](signed-1121/ncaaw/archive-committee-locks.csv.gz) · [Independent recount and 95% intervals](signed-1121/ncaaw/recount.json) · [Reversal check](signed-1121/ncaaw/held-week-reversal.json) |
+
+For men, 697 of 1,667 calibration/market comparisons had overlapping direct forecasts from raw and calibrated objects. The analogous women's count was 32 of 148. None of the identified raw/derived originals shared an exact source publication clock. The files retain each parent match, both clocks, ambiguity counts and separate paired results. An association across different original publication times cannot isolate a calibration effect.
+
+Recomputing the NFL 199 residuals on the expanded live price cohort gave the restricted/expanded weekly results below. The earlier-source-only sensitivity above fixes the old residual directions; the dynamic replay recomputes team residuals on eligible earlier settlements of the current panel. It can therefore change later weeks.
+
+| Division | Market | Restricted | Expanded | Matched Kalshi | Graded |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Men | Winner | 1,044 | 1,041 | 1,051 | 1,450 |
+| Men | Spread | 806 | 806 | 850 | 1,537 |
+| Men | Total | 858 | 865 | 879 | 1,601 |
+| Women | Winner | 260 | 260 | 259 | 321 |
+| Women | Spread | 262 | 262 | 282 | 437 |
+| Women | Total | 318 | 318 | 326 | 517 |
+
+[Men's 36 residual scorecards](signed-1121/ncaam/archive-residual-cards.csv) · [Men's complete ballots](signed-1121/ncaam/archive-residual-votes.csv.gz) · [Men’s weekly locks](signed-1121/ncaam/archive-residual-locks.csv) · [Women's 36 residual scorecards](signed-1121/ncaaw/archive-residual-cards.csv) · [Women's complete ballots](signed-1121/ncaaw/archive-residual-votes.csv.gz) · [Women’s weekly locks](signed-1121/ncaaw/archive-residual-locks.csv)
