@@ -15,7 +15,7 @@ Twelve registered winner settings tied at 695/890. Seven archive-confirmation se
 
 The highest observed policies were ranked on 2026 outcomes. Independent validation has yet to establish a best model.
 
-In a separate all-901 outright comparison, the two original model leaders each scored 704/901. Kalshi scored 703/901 when 11 positive-volume last trades supplemented the 890 two-sided controls.
+On all 901 finals, native calibration and `ridge2020/half_book_margin/192` each scored **704/901** on their archived team picks. Kalshi scored **703/901** using the same last-positive-volume-trade rule in every game. The 11 games without opposing winner asks are included in this directional comparison. [All-season validation, source rule and matched disagreements](../research/2026-12-08-complete-season-v178/README.md)
 
 [All 14 leading settings and the completed comparison](../research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [All 12,482 signed leader picks and grades](../research/2026-12-08-observed-before-cutoff/registered-bounds/all-leading-game-decisions.csv.gz) · [Every official fixture and active market status](../current/season-active.csv) · [Validation and missing games](../research/2026-12-08-observed-before-cutoff/README.md)
 

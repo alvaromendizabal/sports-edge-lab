@@ -8,6 +8,16 @@
     "two_sided_control_correct": 692,
     "two_sided_games": 890
   },
+  "all_winner_uniform_last_trade": {
+    "compared_models": {
+      "native_calibration": 704,
+      "ridge2020/half_book_margin/192": 704
+    },
+    "graded": 901,
+    "kalshi_correct": 703,
+    "scorecards_sha256": "e7bf6135bab92439fc169307ce0e650559c8e1679bfec67c8415f1f13a6fb069",
+    "source_sha256": "7aae50bf13d1f0f4758f907f484c5cd314455cdc7c081b9e74b1742b2f10a19d"
+  },
   "fixture_count": 949,
   "fixture_ledger_sha256": "110ecfda7bed297df6f4c8df3312bb40684d81e8f4d985c2a5dff3f75f713591",
   "matched_winner_leaders": [
