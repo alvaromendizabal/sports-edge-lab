@@ -1,5 +1,5 @@
 {
-  "published_issue_utc": "2026-12-08T01:47:31.769728+00:00",
+  "published_issue_utc": "2026-12-08T02:18:37.407047+00:00",
   "provider": "The Odds API",
   "bookmaker": "Kalshi",
   "requested_markets": [
@@ -23,15 +23,15 @@
     "total": 228
   },
   "changed_saved_picks": [],
-  "raw_return_sha256": "691c67095111d463c1ece173e8a411115075c791e31436789314a9ba933cfcd3",
-  "sealed_rows_sha256": "0443d7fdce49b9e55064433c39a56603abae5f9d1d98b53f84b558f8b2165933",
-  "csv_sha256": "6f319b3897c7b9a0713e3dd1fc3d429942d98a0492b37039217fa1e3c18fe27e",
-  "retained_source_rows": "NYG\u2013SEA last pregame provider menu, confirmed missing in latest inventory",
-  "omitted_source_fixture": "2026_14_NYG_SEA",
-  "prior_stable_event_probe": "EVENT_NOT_FOUND",
-  "prior_stable_event_probe_utc": "2026-12-08T01:34:09.572669+00:00",
+  "raw_return_sha256": "129b43e4fe56f44eba23321267d6240ea6b55dbb8956f99c5d9a1c7fc939557e",
+  "sealed_rows_sha256": "3945c2185d5d839be7a419c48acb0d83d32eda23dee446fbedecfefdf4ac34a6",
+  "csv_sha256": "d2bba27032315b45274c11466b8ba9c5f2eaecd5cad3f1cd0a516c27ceda2c49",
+  "retained_source_fixtures": [
+    "2026_14_NYG_SEA"
+  ],
   "frozen_pregame_fixture": "2026_13_DAL_SEA",
   "frozen_pregame_issue_utc": "2026-12-08T01:12:01.986044+00:00",
-  "coverage": "All 16 fixture cards and original clocks. Upcoming previews do not enter historical accuracy.",
-  "previous_board_commit": "fee801cc1023f988d291c9c60fdfbcf0b274cc71"
+  "source_invocation": "20261208T021832Z-2f71bce87a",
+  "coverage": "All 16 official fixtures and original pregame clocks. The upcoming cards are outside historical accuracy.",
+  "previous_board_commit": "499363b2eab9d50f142e3ed4ab6c04531ac6e1cc"
 }
