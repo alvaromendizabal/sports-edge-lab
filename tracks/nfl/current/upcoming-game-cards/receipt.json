@@ -1,5 +1,5 @@
 {
-  "published_issue_utc": "2026-12-08T04:29:13.928010+00:00",
+  "published_issue_utc": "2026-12-08T05:45:08.909347+00:00",
   "provider": "The Odds API",
   "bookmaker": "Kalshi",
   "requested_markets": [
@@ -13,33 +13,59 @@
   "fixture_markets": 48,
   "future_fixtures": 15,
   "verified_new_provider_events": 15,
-  "saved_picks": 46,
+  "saved_picks": 48,
   "frozen_policy_picks": 45,
-  "pending_lines": 2,
-  "new_paired_picks": 26,
+  "pending_lines": 0,
+  "new_paired_picks": 28,
   "distinct_team_yes_quotes": 14,
   "new_verified_pairs": {
-    "spread": 333,
-    "total": 247
+    "spread": 360,
+    "total": 266
   },
-  "changed_saved_picks": [],
-  "raw_return_sha256": "850a5b139fa4686e9b7c63776a433db5fd24d84634e677df7442e1d3dfd7fe3a",
-  "sealed_rows_sha256": "db92f89011b673762f12a1fe99fb1dcb330c25f28ac51313f9775956f7aa47c8",
-  "csv_sha256": "f93a5149c59678338debb115d2c452993dbd28f01f199e92774b3f57a4efc844",
-  "retained_source_fixtures": [],
+  "changed_saved_picks": [
+    {
+      "game_id": "2026_14_MIN_NE",
+      "market": "spread",
+      "before": "NE +5.5",
+      "after": "NE +4.5"
+    },
+    {
+      "game_id": "2026_14_IND_PHI",
+      "market": "total",
+      "before": "Over 41.5",
+      "after": "Over 40.5"
+    },
+    {
+      "game_id": "2026_14_PIT_JAX",
+      "market": "spread",
+      "before": "",
+      "after": "JAX -6.5"
+    },
+    {
+      "game_id": "2026_14_PIT_JAX",
+      "market": "total",
+      "before": "",
+      "after": "Over 40.5"
+    }
+  ],
+  "raw_return_sha256": "4a1417114f1e9d965b4dedacf7aec754a668c9569e63102d1a3131b851a0b9cf",
+  "sealed_rows_sha256": "b6a25306063c4a4e578faea4a74e9d315fd29ba6e61444f053478e6f31a07002",
+  "csv_sha256": "c015b4bf504c2eaf1651fdf4b74cd4f696eac0bfb55d64eac9a6d9d71cfd147a",
+  "retained_source_fixtures": [
+    "2026_14_LAC_LV"
+  ],
   "frozen_pregame_fixture": "2026_13_DAL_SEA",
   "frozen_pregame_issue_utc": "2026-12-08T01:12:01.986044+00:00",
-  "source_invocation": "20261208T042546Z-card-only",
+  "source_invocation": "20261208-owner-refresh-0540",
   "coverage": "All 16 official fixtures and original pregame clocks. The upcoming cards are outside historical accuracy.",
-  "previous_board_commit": "90e2f4c37b6d7f1e80a9e4a8924b46c033b10433",
-  "previous_board_issue_utc": "2026-12-08T03:51:14.576378+00:00",
+  "previous_board_issue_utc": "2026-12-08T04:29:13.928010+00:00",
   "prior_production_invocation": "20261208T041414Z-bdd5f2e446",
   "production_manifest_sha256": "6b82e8f6e4befbcc709be30cafd2ac1a3021b07f57c2e6a0bb44b5ad2ae6e063",
   "prior_production_issue_utc": "2026-12-08T04:14:30.173851+00:00",
   "prior_production_raw_capture_sha256": "4948ef9b7b000568f8df90c790e540cb667b6f0bfd7ba2599cfdd3c392134076",
   "official_fixture_status_source": "NFL.com weekly schedules",
-  "official_fixture_status_checked_utc": "2026-12-08T04:20:33.335512+00:00",
-  "official_fixture_status_archive_sha256": "3153c1d9fcb26cc7e02166f23e44f07181012da1a1ddf5d8ef1adda929f0f577",
+  "official_fixture_status_checked_utc": "2026-12-08T05:40:09.523925+00:00",
+  "official_fixture_status_archive_sha256": "4a1417114f1e9d965b4dedacf7aec754a668c9569e63102d1a3131b851a0b9cf",
   "official_completed": 193,
   "official_in_progress": 0,
   "official_scheduled": 79,
@@ -57,5 +83,14 @@
   },
   "qualified_next_owner_sha256": "a10a311fed6086a0b9d3d8c3ae636ff4c7a8041244d5da438f4c594fa977ca51",
   "qualified_next_owner_reference": "qualified-release/receipt.json",
-  "qualification_finished_utc": "2026-12-08T04:36:49+00:00"
+  "qualification_finished_utc": "2026-12-08T04:36:49+00:00",
+  "previous_board_csv_sha256": "f93a5149c59678338debb115d2c452993dbd28f01f199e92774b3f57a4efc844",
+  "previous_board_archive": "prior-issues/20261208T042913Z.csv",
+  "native_term_verification_archive_sha256": "c66863d0611edec18426748707d1313e5e8c33455c6b73095fd7ad90f4c8ca79",
+  "all_game_cards": 16,
+  "upcoming_picks": 45,
+  "current_market_menus": 14,
+  "source_credits": 70,
+  "prior_relative_market_disposition": "The Odds API returned no Kalshi menu for Chargers\u2013Raiders. Original offers and issue clocks are preserved.",
+  "new_forward_policy": "pittsburgh-jacksonville.json"
 }

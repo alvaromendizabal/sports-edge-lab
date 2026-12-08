@@ -2,16 +2,20 @@
 
 [Run the owner](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-release-a10a311fed60/README.md) · [Run progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/production-task-dispositions/) · [Open the interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../research/v15-weekly-expert-aggregation-20261207/README.md) · [All 272 regular-season fixtures](../research/v15-settled-contract-validation-20261207/season-fixtures-2026.csv)
 
-The 8:29:13 PM PT issue used 333 spread pairs and 247 total pairs across 15 verified future event responses. 26 picks have a freshly verified two-sided pair, and 14 winners have a separately timestamped team YES quote. Each card keeps the original quote and side-issue times.
+All 48 fixture-markets have a pick. At 9:45:08 PM PT, the 15 upcoming games had 45 selections. The latest Kalshi refresh verified 360 spread pairs and 266 total pairs. It supplied 28 newly priced spread and total picks and 14 separately timed winner YES quotes. Chargers–Raiders retains its previous offers and original clocks after the provider returned an empty menu.
 
-[Download the Week 13 validation and cards ZIP](https://github.com/alvaromendizabal/sports-edge-lab/raw/refs/heads/main/tracks/nfl/current/research/v15-release-a10a311fed60/NFL_V15_Week13_Validation_and_Cards.zip). The 50-file download includes every card image, validation counts, source code and quote clocks. SHA-256 `f89a99944c11f205c297ff7ca0c443b18f504208702c53928a42da17dda8a92d`.
+For Pittsburgh–Jacksonville, all 27 spread pairs and 19 total pairs matched native contract terms. A registered NFL score/rest model, fitted on 1,693 games through 2025, issued Jacksonville to win (73.1%), Jacksonville −6.5 (51.3%) and Over 40.5 (64.3%). [Pittsburgh–Jacksonville verification](pittsburgh-jacksonville.json) · [Previous issue](prior-issues/20261208T042913Z.csv).
+
+[Download the Week 13 validation and cards ZIP](https://github.com/alvaromendizabal/sports-edge-lab/raw/refs/heads/main/tracks/nfl/current/research/v15-release-a10a311fed60/NFL_V15_Week13_Validation_and_Cards.zip). The earlier 50-file download includes every card image, validation counts, source code and quote clocks. SHA-256 `f89a99944c11f205c297ff7ca0c443b18f504208702c53928a42da17dda8a92d`.
 
 ## Validation on settled contracts
 
+Across registered studies, the best observed winner scored 139/192 (72.4%). The team-residual policy selected using only earlier settled games scored 138/192 (71.9%), against Kalshi’s 130/192 (67.7%). Its certified record was 137/191 (71.7%), against 129/191 (67.5%). [Validation tables and weekly selections](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-source-confidence-20261207/README.md).
+
 | Market | Best observed | Matched Kalshi | Best certified | Matched Kalshi |
 |---|---:|---:|---:|---:|
-| Winner | 134/192 (69.8%) | 130/192 (67.7%) | 133/191 (69.6%) | 129/191 (67.5%) |
-| Spread | 114/193 (59.1%) | 100/193 (51.8%) | 103/178 (57.9%) | 91/178 (51.1%) |
+| Winner | 139/192 (72.4%) | 130/192 (67.7%) | 138/191 (72.3%) | 129/191 (67.5%) |
+| Spread | 116/193 (60.1%) | 100/193 (51.8%) | 108/178 (60.7%) | 91/178 (51.1%) |
 | Total | 112/193 (58.0%) | 101/193 (52.3%) | 101/175 (57.7%) | 89/175 (50.9%) |
 
 Six independent pre-cutoff decisions settled across three Dallas–Seattle contracts. Saved selections were 3/3, frozen selections 1/3 and the control 2/3. All six are observed. Certified forward grades are zero. [Settlement and quote evidence](dallas-settlement/README.md) · [Weekly model validation](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-weekly-expert-aggregation-20261207/README.md)
@@ -50,9 +54,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | MIN · 51.4% · 1.45× | MIN · 71.7% · 1.45× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.45× at 8:25:38 PM PT |
-| spread | NE +5.5 · 66.1% · 1.92× | NE +5.5 · 50.2% · 1.92× | Quoted 8:25:38 PM PT, issued 8:29:13 PM PT |
-| total | Over 39.5 · 58.5% · 1.96× | Over 39.5 · 58.7% · 1.96× | Quoted 8:25:38 PM PT, issued 8:29:13 PM PT |
+| winner | MIN · 51.4% · 1.45× | MIN · 71.7% · 1.45× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · MIN YES 1.45× at 9:39:45 PM PT |
+| spread | NE +4.5 · 63.1% · 2.04× | MIN -4.5 · 52.8% · 1.92× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
+| total | Over 39.5 · 58.5% · 1.96× | Over 39.5 · 58.7% · 1.96× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
 
 ## Sunday, December 13
 
@@ -62,9 +66,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | CLE · 64.2% · 1.47× | CLE · 75.3% · 1.47× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.47× at 8:27:16 PM PT |
-| spread | ATL +4.5 · 50.6% · 2.00× | CLE -4.5 · 60.7% · 1.96× | Quoted 8:27:16 PM PT, issued 8:29:13 PM PT |
-| total | Over 36.5 · 63.6% · 1.92× | Over 36.5 · 57.9% · 1.92× | Quoted 8:27:16 PM PT, issued 8:29:13 PM PT |
+| winner | BAL · 52.4% · 1.79× | BAL · 53.4% · 1.79× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · BAL YES 1.79× at 9:39:45 PM PT |
+| spread | TB +2.5 · 55.8% · 1.96× | TB +2.5 · 53.1% · 1.96× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
+| total | Over 43.5 · 53.0% · 2.00× | Over 43.5 · 54.9% · 2.00× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
 
 ### Chicago Bears at Miami Dolphins · 10:00 AM PT
 
@@ -72,9 +76,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | CHI · 70.8% · 1.08× | CHI · 99.0% · 1.08× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.08× at 8:28:52 PM PT |
-| spread | MIA +16.5 · 78.6% · 2.08× | CHI -16.5 · 60.2% · 1.85× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
-| total | Over 43.5 · 51.2% · 2.08× | Over 43.5 · 56.0% · 2.08× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
+| winner | CAR · 69.8% · 1.41× | CAR · 74.5% · 1.41× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · CAR YES 1.41× at 9:39:45 PM PT |
+| spread | NO +6.5 · 50.9% · 1.92× | CAR -6.5 · 50.1% · 2.04× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
+| total | Over 45.5 · 61.8% · 1.92× | Over 45.5 · 56.6% · 1.92× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
 
 ### Denver Broncos at New York Jets · 10:00 AM PT
 
@@ -82,9 +86,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | DEN · 68.8% · 1.64× | DEN · 66.2% · 1.64× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.64× at 8:28:52 PM PT |
-| spread | DEN -2.5 · 60.8% · 1.82× | DEN -2.5 · 60.8% · 1.82× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
-| total | Under 42.5 · 52.9% · 1.96× | Over 42.5 · 62.9% · 1.96× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
+| winner | CLE · 64.2% · 1.47× | CLE · 75.3% · 1.47× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · CLE YES 1.47× at 9:39:45 PM PT |
+| spread | ATL +4.5 · 50.6% · 2.00× | CLE -4.5 · 60.7% · 1.96× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
+| total | Over 36.5 · 63.6% · 1.92× | Over 36.5 · 57.9% · 1.92× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
 
 ### Houston Texans at Washington Commanders · 10:00 AM PT
 
@@ -92,9 +96,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | HOU · 54.3% · 1.67× | HOU · 53.1% · 1.67× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.72× at 8:28:52 PM PT |
-| spread | WAS +2.5 · 54.0% · 2.08× | WAS +2.5 · 53.9% · 2.08× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
-| total | Over 44.5 · 53.1% · 1.92× | Over 44.5 · 59.4% · 1.92× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
+| winner | DET · 89.5% · 1.23× | DET · 86.4% · 1.23× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · DET YES 1.23× at 9:39:45 PM PT |
+| spread | DET -9.5 · 70.0% · 2.00× | DET -9.5 · 52.7% · 2.00× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
+| total | Under 54.5 · 59.2% · 2.04× | Over 54.5 · 70.7% · 1.92× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
 
 ### Indianapolis Colts at Philadelphia Eagles · 10:00 AM PT
 
@@ -102,9 +106,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | PHI · 75.6% · 1.64× | PHI · 61.9% · 1.64× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.64× at 8:28:52 PM PT |
-| spread | PHI -3.5 · 65.5% · 2.22× | IND +3.5 · 57.6% · 1.79× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
-| total | Over 41.5 · 56.1% · 2.00× | Over 41.5 · 55.1% · 2.00× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
+| winner | CHI · 70.8% · 1.08× | CHI · 99.0% · 1.08× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · CHI YES 1.08× at 9:39:45 PM PT |
+| spread | MIA +16.5 · 78.6% · 2.08× | CHI -16.5 · 60.2% · 1.85× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
+| total | Over 43.5 · 51.2% · 2.08× | Over 43.5 · 56.0% · 2.08× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
 
 ### Kansas City Chiefs at Cincinnati Bengals · 10:00 AM PT
 
@@ -112,9 +116,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | KC · 50.3% · 1.79× | KC · 58.3% · 1.79× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.72× at 8:28:52 PM PT |
-| spread | CIN +2.5 · 57.9% · 2.04× | KC -2.5 · 51.7% · 1.92× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
-| total | Under 47.5 · 56.1% · 2.08× | Over 47.5 · 71.0% · 1.89× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
+| winner | DEN · 68.8% · 1.64× | DEN · 66.2% · 1.64× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · DEN YES 1.64× at 9:39:45 PM PT |
+| spread | DEN -2.5 · 60.8% · 1.82× | DEN -2.5 · 60.8% · 1.82× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
+| total | Under 42.5 · 52.9% · 2.00× | Over 42.5 · 65.2% · 1.96× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
 
 ### New Orleans Saints at Carolina Panthers · 10:00 AM PT
 
@@ -122,9 +126,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | CAR · 69.8% · 1.41× | CAR · 74.5% · 1.41× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.41× at 8:25:38 PM PT |
-| spread | NO +6.5 · 50.9% · 1.92× | CAR -6.5 · 50.1% · 2.04× | Quoted 8:25:38 PM PT, issued 8:29:13 PM PT |
-| total | Over 45.5 · 61.8% · 1.92× | Over 45.5 · 56.6% · 1.92× | Quoted 8:25:38 PM PT, issued 8:29:13 PM PT |
+| winner | PHI · 75.6% · 1.64× | PHI · 61.9% · 1.64× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · PHI YES 1.64× at 9:41:29 PM PT |
+| spread | PHI -3.5 · 65.5% · 2.22× | IND +3.5 · 57.6% · 1.79× | Quote 9:41:29 PM PT · issued 9:44:34 PM PT |
+| total | Over 40.5 · 58.8% · 1.89× | Over 40.5 · 58.5% · 1.89× | Quote 9:41:29 PM PT · issued 9:44:34 PM PT |
 
 ### Tampa Bay Buccaneers at Baltimore Ravens · 10:00 AM PT
 
@@ -132,9 +136,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | BAL · 52.4% · 1.79× | BAL · 53.4% · 1.79× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.79× at 8:25:38 PM PT |
-| spread | TB +2.5 · 55.8% · 1.92× | TB +2.5 · 53.6% · 1.92× | Quoted 8:25:38 PM PT, issued 8:29:13 PM PT |
-| total | Over 43.5 · 53.0% · 1.96× | Over 43.5 · 54.9% · 1.96× | Quoted 8:25:38 PM PT, issued 8:29:13 PM PT |
+| winner | HOU · 54.3% · 1.67× | HOU · 53.1% · 1.67× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · HOU YES 1.72× at 9:41:29 PM PT |
+| spread | WAS +2.5 · 54.0% · 2.04× | WAS +2.5 · 54.8% · 2.04× | Quote 9:41:29 PM PT · issued 9:44:34 PM PT |
+| total | Over 44.5 · 53.1% · 1.92× | Over 44.5 · 59.4% · 1.92× | Quote 9:41:29 PM PT · issued 9:44:34 PM PT |
 
 ### Tennessee Titans at Detroit Lions · 10:00 AM PT
 
@@ -142,9 +146,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | DET · 89.5% · 1.23× | DET · 86.4% · 1.23× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.23× at 8:28:52 PM PT |
-| spread | DET -9.5 · 70.0% · 2.00× | DET -9.5 · 52.3% · 2.00× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
-| total | Under 54.5 · 59.2% · 2.04× | Over 54.5 · 70.7% · 1.92× | Quoted 8:28:52 PM PT, issued 8:29:13 PM PT |
+| winner | KC · 50.3% · 1.79× | KC · 58.3% · 1.79× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · KC YES 1.72× at 9:39:45 PM PT |
+| spread | CIN +2.5 · 57.9% · 2.08× | KC -2.5 · 52.6% · 1.89× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
+| total | Under 47.5 · 56.1% · 2.08× | Over 47.5 · 71.0% · 1.89× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
 
 ### Los Angeles Chargers at Las Vegas Raiders · 1:05 PM PT
 
@@ -152,9 +156,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | LV · 55.0% · 1.56× | LV · 73.5% · 1.56× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT |
-| spread | LAC +3.5 · 56.6% · 1.89× | LV -3.5 · 58.4% · 2.08× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT |
-| total | Under 43.5 · 66.6% · 2.00× | Over 43.5 · 72.5% · 1.89× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT |
+| winner | LV · 55.0% · 1.56× | LV · 73.5% · 1.56× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT |
+| spread | LAC +3.5 · 56.6% · 1.89× | LV -3.5 · 58.4% · 2.08× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT |
+| total | Under 43.5 · 66.6% · 2.00× | Over 43.5 · 72.5% · 1.89× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT |
 
 ### Los Angeles Rams at San Francisco 49ers · 1:25 PM PT
 
@@ -162,9 +166,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | SF · 71.1% · 1.43× | SF · 77.7% · 1.43× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.39× at 8:29:09 PM PT |
-| spread | SF -6.5 · 50.5% · 1.96× | SF -6.5 · 54.1% · 1.96× | Quoted 8:29:09 PM PT, issued 8:29:13 PM PT |
-| total | Over 46.5 · 51.4% · 1.89× | Over 46.5 · 65.0% · 1.89× | Quoted 8:29:09 PM PT, issued 8:29:13 PM PT |
+| winner | SEA · 75.8% · 1.39× | SEA · 64.8% · 1.39× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · SEA YES 1.35× at 9:39:45 PM PT |
+| spread | SEA -6.5 · 56.5% · 1.82× | NYG +6.5 · 52.5% · 2.13× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
+| total | Over 40.5 · 55.8% · 1.96× | Over 40.5 · 60.3% · 1.96× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
 
 ### New York Giants at Seattle Seahawks · 1:25 PM PT
 
@@ -172,9 +176,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | SEA · 75.8% · 1.39× | SEA · 64.8% · 1.39× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.33× at 8:29:09 PM PT |
-| spread | SEA -6.5 · 56.5% · 1.82× | NYG +6.5 · 52.1% · 2.17× | Quoted 8:29:09 PM PT, issued 8:29:13 PM PT |
-| total | Over 40.5 · 55.8% · 1.96× | Over 40.5 · 60.3% · 1.96× | Quoted 8:29:09 PM PT, issued 8:29:13 PM PT |
+| winner | SF · 71.1% · 1.43× | SF · 77.7% · 1.43× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · SF YES 1.39× at 9:40:34 PM PT |
+| spread | SF -6.5 · 50.5% · 1.96× | SF -6.5 · 54.6% · 1.96× | Quote 9:40:34 PM PT · issued 9:44:34 PM PT |
+| total | Over 46.5 · 51.4% · 1.89× | Over 46.5 · 65.0% · 1.89× | Quote 9:40:34 PM PT · issued 9:44:34 PM PT |
 
 ### Buffalo Bills at Green Bay Packers · 5:20 PM PT
 
@@ -182,9 +186,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | BUF · 65.5% · 1.72× | BUF · 59.8% · 1.72× | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.72× at 8:29:09 PM PT |
-| spread | BUF -2.5 · 57.3% · 1.89× | BUF -2.5 · 56.5% · 1.89× | Quoted 8:29:09 PM PT, issued 8:29:13 PM PT |
-| total | Under 49.5 · 68.0% · 1.96× | Over 49.5 · 71.3% · 2.00× | Quoted 8:29:09 PM PT, issued 8:29:13 PM PT |
+| winner | BUF · 65.5% · 1.72× | BUF · 59.8% · 1.72× | Prior paired quote 1:40:56 PM PT · issued 1:41:11 PM PT · BUF YES 1.72× at 9:39:45 PM PT |
+| spread | BUF -2.5 · 57.3% · 1.89× | BUF -2.5 · 56.5% · 1.89× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
+| total | Under 49.5 · 68.0% · 1.92× | Over 49.5 · 69.1% · 2.00× | Quote 9:39:45 PM PT · issued 9:44:34 PM PT |
 
 ## Monday, December 14
 
@@ -194,9 +198,9 @@ Seattle beat Dallas 36–10. The original saved picks went 3/3, frozen leaders 1
 
 | Market | Saved score model | Frozen leaders | Source and clock (PT) |
 |---|---|---|---|
-| winner | JAX · 1.37× | Pending | Quoted 1:40:56 PM PT, issued 1:41:11 PM PT. Separate team YES 1.37× at 8:29:09 PM PT |
-| spread | Pending | Pending | No same-ticker provider YES/NO offer |
-| total | Pending | Pending | No same-ticker provider YES/NO offer |
+| winner | JAX · 73.1% · 1.37× | No original issue | NFL score/rest model · paired quote 1:40:56 PM PT · issued 9:45:08 PM PT |
+| spread | JAX -6.5 · 51.3% · 1.89× | No original issue | Quote 9:40:34 PM PT · issued 9:44:34 PM PT |
+| total | Over 40.5 · 64.3% · 1.89× | No original issue | Quote 9:40:34 PM PT · issued 9:44:34 PM PT |
 
 [Prior 1:41 p.m. Pacific edition](https://github.com/alvaromendizabal/sports-edge-lab/blob/3370dc044c77ccf66f6e2beeeaaf11c50860c75f/tracks/nfl/current/research/v15-20261207-1341/latest-pregame.md) · [The Odds API event markets](https://the-odds-api.com/sports/nfl-odds.html)
 

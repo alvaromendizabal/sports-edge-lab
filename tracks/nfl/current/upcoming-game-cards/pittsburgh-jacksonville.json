@@ -1,0 +1,101 @@
+{
+  "recipe": "NFL_V15_PRIOR_SEASON_SCORE_RATE_REST_R1",
+  "fit_sha256": "3135334eaf8f6e748dedd55e7713eb3dadbf39391afca1ade33d982b9abfb70d",
+  "model_sha256": "d87612fe871f612dc04ff6cdcb5f97ad8823a7999da7bb2db35f66683f398556",
+  "last_training_season": 2025,
+  "prior_training_games": 1693,
+  "latest_input_utc": "2026-12-08T00:53:45+00:00",
+  "available_settled_2026_games": 180,
+  "source_checked_utc": "2026-12-08T05:44:33.040666+00:00",
+  "game_id": "2026_14_PIT_JAX",
+  "away_home_projection": [
+    19.416151293737368,
+    26.6396577542939
+  ],
+  "probabilities": {
+    "spread": {
+      "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC7",
+      "yes_label": "JAX -6.5",
+      "p_yes": 0.5132821723730815
+    },
+    "total": {
+      "ticker": "KXNFLTOTAL-26DEC14PITJAC-41",
+      "yes_label": "Over 40.5",
+      "p_yes": 0.6431523022432113
+    },
+    "winner": {
+      "ticker": "KXNFLGAME-26DEC14PITJAC-JAC",
+      "selected_team": "JAX",
+      "selected_probability": 0.7313569682151589,
+      "saved_pair_quote_utc": "2026-12-07T21:40:56+00:00",
+      "team_yes_quote_utc": "2026-12-08T05:40:34Z",
+      "forecast_issued_utc": "2026-12-08T05:45:08.809832+00:00"
+    }
+  },
+  "issued_utc": "2026-12-08T05:44:34.496243+00:00",
+  "winner_side_issued_utc": "2026-12-08T05:45:08.909347+00:00",
+  "native_contract_terms": {
+    "spread": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXNFLSPREAD-26DEC14PITJAC?with_nested_markets=true",
+      "status": 200,
+      "received_utc": "2026-12-08T05:42:16.942934+00:00",
+      "sha256": "9bfb55b061c7ca9984c64acd79366c0beeb45bf9009f46bf007b00914c263b3a",
+      "contracts": [
+        "KXNFLSPREAD-26DEC14PITJAC-JAC28",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC24",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC21",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC18",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC17",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC15",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC14",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC11",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC10",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC8",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC7",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC6",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC5",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC4",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC3",
+        "KXNFLSPREAD-26DEC14PITJAC-JAC2",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT2",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT3",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT4",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT5",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT6",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT7",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT8",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT10",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT11",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT14",
+        "KXNFLSPREAD-26DEC14PITJAC-PIT15"
+      ]
+    },
+    "total": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXNFLTOTAL-26DEC14PITJAC?with_nested_markets=true",
+      "status": 200,
+      "received_utc": "2026-12-08T05:42:16.944464+00:00",
+      "sha256": "23448677634c1a8765e532e401bede756a1ac4d4908ccce3a258de45f6fd0cda",
+      "contracts": [
+        "KXNFLTOTAL-26DEC14PITJAC-20",
+        "KXNFLTOTAL-26DEC14PITJAC-23",
+        "KXNFLTOTAL-26DEC14PITJAC-26",
+        "KXNFLTOTAL-26DEC14PITJAC-29",
+        "KXNFLTOTAL-26DEC14PITJAC-32",
+        "KXNFLTOTAL-26DEC14PITJAC-35",
+        "KXNFLTOTAL-26DEC14PITJAC-38",
+        "KXNFLTOTAL-26DEC14PITJAC-39",
+        "KXNFLTOTAL-26DEC14PITJAC-40",
+        "KXNFLTOTAL-26DEC14PITJAC-41",
+        "KXNFLTOTAL-26DEC14PITJAC-42",
+        "KXNFLTOTAL-26DEC14PITJAC-43",
+        "KXNFLTOTAL-26DEC14PITJAC-44",
+        "KXNFLTOTAL-26DEC14PITJAC-47",
+        "KXNFLTOTAL-26DEC14PITJAC-50",
+        "KXNFLTOTAL-26DEC14PITJAC-53",
+        "KXNFLTOTAL-26DEC14PITJAC-56",
+        "KXNFLTOTAL-26DEC14PITJAC-59",
+        "KXNFLTOTAL-26DEC14PITJAC-62"
+      ]
+    }
+  }
+}
