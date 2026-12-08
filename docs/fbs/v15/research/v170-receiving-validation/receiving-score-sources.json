@@ -1,0 +1,226 @@
+{
+  "2025-09-01": {
+    "blob": "f7e1ac84e21ed6e113f5a6ca3c741369c7b61ffd",
+    "commit": "4f2bf67beb63004abdceed52572c9c89482ab1a6",
+    "published_utc": "2025-08-31T16:53:02.000Z",
+    "season": "2025",
+    "sha256": "bd749abb38c9b542e3b27e322aa4e4c2fcdc0864452318779d7bb3cedaca9bb8"
+  },
+  "2025-09-08": {
+    "blob": "f4369bbc550dcb93e329f1d7f7f884700806d00e",
+    "commit": "6426d2a39a90edd93574c26368be7868286f173e",
+    "published_utc": "2025-09-07T21:54:06.000Z",
+    "season": "2025",
+    "sha256": "bc85fa06f60384d0d5b312c80c3296018096333f020cb32281f9bf9f3697752d"
+  },
+  "2025-09-15": {
+    "blob": "7963dec0bef5cbd5063811e4b99f12ad5d0600cb",
+    "commit": "5c986b7a8bbf2ce9d1a201f8f0923baf6f6e72ec",
+    "published_utc": "2025-09-14T07:14:27.000Z",
+    "season": "2025",
+    "sha256": "294eec6fea00a9fef0ca9435d315c89e3ba4b93ef4a272d5d9cadc10ab598590"
+  },
+  "2025-09-22": {
+    "blob": "fe09961837e74eb15816773af557bb29725ec48f",
+    "commit": "7f6a4dc2cce58dc063dc1def70b93600eb1c79c1",
+    "published_utc": "2025-09-21T07:20:10.000Z",
+    "season": "2025",
+    "sha256": "e9cfdbc6d4482ddf3fe93f0776dee52dff27382d242f5cf76ab793c653d2c7b4"
+  },
+  "2025-10-06": {
+    "blob": "0f53dd8a381c5261f154df58637f064ebd014fb8",
+    "commit": "cdaa30230f7eaac10909f35fe3658e48327dc05f",
+    "published_utc": "2025-10-05T10:42:30.000Z",
+    "season": "2025",
+    "sha256": "a0c34d43ced4fedde710c694b16ec4df46f6da46e6376dc064259dfd149a4df7"
+  },
+  "2025-10-13": {
+    "blob": "0f53dd8a381c5261f154df58637f064ebd014fb8",
+    "commit": "cdaa30230f7eaac10909f35fe3658e48327dc05f",
+    "published_utc": "2025-10-05T10:42:30.000Z",
+    "season": "2025",
+    "sha256": "a0c34d43ced4fedde710c694b16ec4df46f6da46e6376dc064259dfd149a4df7"
+  },
+  "2025-10-20": {
+    "blob": "765bbb28ce9407a7bdec6d2ae1b1c1d25681b9c9",
+    "commit": "d51c9bdd3493d19b139cce3ea11965b167c56e26",
+    "published_utc": "2025-10-19T07:18:16.000Z",
+    "season": "2025",
+    "sha256": "c07f7df8110885efedbf1e0f86abc2c897be3bfd2c957aefe082dcbbbb5f8086"
+  },
+  "2025-10-27": {
+    "blob": "3a81345bc9fb5f8ddbaf911517b945694ad639b9",
+    "commit": "f862fedee1d3618bc4df1ec4418d670599aa2645",
+    "published_utc": "2025-10-26T07:19:57.000Z",
+    "season": "2025",
+    "sha256": "008b0a0102e4262808ee5cc4d00e603636658c120a69575277837009cd9dfac9"
+  },
+  "2025-11-03": {
+    "blob": "6e272f754f16d09a001998ccdb0d9afc0ebc3c9d",
+    "commit": "b92eea78508a0b2317f3a3d44df9b5eb0aec623f",
+    "published_utc": "2025-11-02T07:25:07.000Z",
+    "season": "2025",
+    "sha256": "9c63ee02c01aea7b5d336928f26258ec698dca7ca15cebe9d0331f50df451d16"
+  },
+  "2025-11-10": {
+    "blob": "ccc213af2d53cdbaeaeb6f4e9de855c3a894023f",
+    "commit": "69329be4c9ef50b7f5ed8684ca83552d6dbd3c5e",
+    "published_utc": "2025-11-09T09:35:13.000Z",
+    "season": "2025",
+    "sha256": "2d7b8b6a83569148fac82c018e5a9b83c8c87cb4fcd909ccda981f38b0c74e45"
+  },
+  "2025-11-17": {
+    "blob": "89228aa4490343abfc3f9fcb945b8f72013f58cc",
+    "commit": "153e1ec9bbd4ac327bc633b1f449ddfaeea00e12",
+    "published_utc": "2025-11-16T07:29:18.000Z",
+    "season": "2025",
+    "sha256": "a675d9657609504cc4697c6b5fb3f2754faaccee166c94635c804ec6b0291b68"
+  },
+  "2025-11-24": {
+    "blob": "ffe8be938c7b1b4a8ad40652e9997e9bcaeecb84",
+    "commit": "a2c12415745f70dcbd3ec2811eca5e491d25b1d2",
+    "published_utc": "2025-11-23T07:34:52.000Z",
+    "season": "2025",
+    "sha256": "d2683ba5ef2b101c8875653fdac8e9c53ff428ee10b06120d3b142fdbd250295"
+  },
+  "2025-12-01": {
+    "blob": "3f1e9d7634c2a92735b3938f8e6aa87d333a6408",
+    "commit": "6675267af3dc0fd24c1ef0076a0b462fe667a32b",
+    "published_utc": "2025-11-30T07:37:29.000Z",
+    "season": "2025",
+    "sha256": "f3d70d830998e3bd62b2b29bd15495b3e8810484e7427095b9c2a01fb26f10bc"
+  },
+  "2025-12-08": {
+    "blob": "59e89b11642ad8d12012f926458d72e01eb827f7",
+    "commit": "553653a5ff8d77a34e77370358b4beb36f0c5a31",
+    "published_utc": "2025-12-06T17:16:34.000Z",
+    "season": "2025",
+    "sha256": "4685c25e75bb697fb167279a13013d9e0bcd91a7de443ee3adf738a064086cd3"
+  },
+  "2026-01-12": {
+    "blob": "1e5ebd88dccbbab5b8caf606f92a3c1090d17d74",
+    "commit": "49d84f55aba047191e3c3881aa4ecaea1d26e690",
+    "published_utc": "2026-01-11T05:44:42.000Z",
+    "season": "2025",
+    "sha256": "af577180263bff6d3640c42012b348a44a1d93bb9f607b06c82dde5985917ca7"
+  },
+  "2026-01-19": {
+    "blob": "49793c58ae68517d1b82fa85c985ff238305a6f8",
+    "commit": "6e00ca3821a4f5dc7fe8c7e397b54f98cc5d2917",
+    "published_utc": "2026-01-18T05:39:03.000Z",
+    "season": "2025",
+    "sha256": "a818b026b87d969c9d4f25121999ce5e5785c1d74530a68623a7f5c1916910cd"
+  },
+  "2026-01-26": {
+    "blob": "440d56546de4e11c9c93c1103e7615e695235ab2",
+    "commit": "b04a1fbed15db2f5c4ae9f522e4028256fcc0cf1",
+    "published_utc": "2026-01-25T05:50:18.000Z",
+    "season": "2025",
+    "sha256": "6ad2d4bd30e90deeee7bd862d536eb3ca2071e40985ae367044d5df8c22df13b"
+  },
+  "2026-08-31T00:00:00Z": {
+    "blob": "16152c6e20f10f85f0fb0569a48eb20fb18d5c0a",
+    "commit": "40a38b284e4e73bb479b46de260105278d10245c",
+    "published_utc": "2026-08-30T01:56:32Z",
+    "season": "2026",
+    "sha256": "0a67ef1ab46eee03076d9ad9776055732ab030b02307484dc1552a79d2f8b848"
+  },
+  "2026-09-07T00:00:00Z": {
+    "blob": "3f89e9be69dc3de84378a95f8583a57506362b9f",
+    "commit": "82a13d4c102a3565fcce16553edd919b4b7d80f4",
+    "published_utc": "2026-09-06T11:26:32Z",
+    "season": "2026",
+    "sha256": "e5689bdc222fd96f2c5a5ed54aa0ecfe1d479e3d293ed2aab95c9843565088cb"
+  },
+  "2026-09-14T00:00:00Z": {
+    "blob": "faa1b472e15b74a5bb062ff7fd20a8464e63087d",
+    "commit": "98945d1828e3d1819c3f6c244a3f20a455c64b09",
+    "published_utc": "2026-09-13T12:28:00Z",
+    "season": "2026",
+    "sha256": "b1fe7d8c5c217aad8d81ae949e3d19fb9f81afd377b3644b73c6c3d0d5e7e5bf"
+  },
+  "2026-09-21T00:00:00Z": {
+    "blob": "f984e0f1e2ff8ec5875b8d68c4a0d26111b18e31",
+    "commit": "4a1e18be4358fe0cfc495c826ccd5242bfb165bf",
+    "published_utc": "2026-09-20T12:05:33Z",
+    "season": "2026",
+    "sha256": "6ed9d1edb57b0e3b6bcea92bcb24a8d71e4c3ae3605970f14f2c1c65de4c5060"
+  },
+  "2026-09-28T00:00:00Z": {
+    "blob": "83fd0453b322e3e3659fcbcb82ca82115b8e1903",
+    "commit": "a058ce6fff3c6c167ddca28cf461c680ee9d0a44",
+    "published_utc": "2026-09-27T12:44:00Z",
+    "season": "2026",
+    "sha256": "fcfaa5769a3359110bec9878645f17db814ce0d807314dbfc11189d4f0dd2157"
+  },
+  "2026-10-05T00:00:00Z": {
+    "blob": "2c521ba46290429d547c3307ba906f1ede7ff28f",
+    "commit": "0a5534ae80c26d479717f76b2ecc0adfda4044bf",
+    "published_utc": "2026-10-04T13:18:03Z",
+    "season": "2026",
+    "sha256": "d05722efc3e397cfe0e3d6a96ca26bc3479b8a614b3e6a63aed8e760c964f45f"
+  },
+  "2026-10-12T00:00:00Z": {
+    "blob": "b7f02f8a0f5bae3bc459f4cc21de62f044e30232",
+    "commit": "4a10af54dbcb2b66884283e169b1bbda6997fb82",
+    "published_utc": "2026-10-11T13:53:18Z",
+    "season": "2026",
+    "sha256": "9d2be9a3b95ac26b1dd328c842dda55d87b9877df1a68c1284fea4f0b5dad5c5"
+  },
+  "2026-10-19T00:00:00Z": {
+    "blob": "304c99145b857ecba7d9737af09a444312eefa6a",
+    "commit": "eeb0db635e9968cdb2becd5742e3eb87664ee283",
+    "published_utc": "2026-10-18T12:31:04Z",
+    "season": "2026",
+    "sha256": "99bdec286c7a4303f00f365b715264a77684143f6340d7d517bab5c2403a30ef"
+  },
+  "2026-10-26T00:00:00Z": {
+    "blob": "8d291f20adf06a767d7cbbada58c9ce43c9029e6",
+    "commit": "d2270fe2b00b0370a6f13a9add11108beb49536a",
+    "published_utc": "2026-10-24T23:15:34Z",
+    "season": "2026",
+    "sha256": "f5da592070dc32aa06e631599a686efe76b9579e72345886327993e07eac26a0"
+  },
+  "2026-11-02T00:00:00Z": {
+    "blob": "f2ddd11ec0f751210fdc139d801a257fc7fdb057",
+    "commit": "64cafb28118aefbb0c9cb9f6346fd170ed278b3a",
+    "published_utc": "2026-11-01T14:41:24Z",
+    "season": "2026",
+    "sha256": "f810e0a0c7eb68405481503608300df870b052385c5b1e5ae9596e3c6a72e79f"
+  },
+  "2026-11-09T00:00:00Z": {
+    "blob": "3e22e9725fdc8597de2354f7bc64c6e61abcf018",
+    "commit": "0e53236aa99f856760d835f00132bc690f3f6c33",
+    "published_utc": "2026-11-08T14:30:07Z",
+    "season": "2026",
+    "sha256": "7715a622782e52bb1fd03752aa5243002510a38c4a3b2bc4aee72e151878ec71"
+  },
+  "2026-11-16T00:00:00Z": {
+    "blob": "11c56acfabb8ea4d2c1765e85e9703ca0d91bd71",
+    "commit": "5f98fd1dfcf30d01adef7945437dae67fdc5eb91",
+    "published_utc": "2026-11-15T14:53:19Z",
+    "season": "2026",
+    "sha256": "6651506f524a2c1759fde6be6110e8f4a13af4f5046bfba0129019fabe76a50d"
+  },
+  "2026-11-23T00:00:00Z": {
+    "blob": "bfd55b9876876352962810f94211dd6c33b8c909",
+    "commit": "d48ef3c6a28c003e00c79d3fab4b998eb7869638",
+    "published_utc": "2026-11-22T01:20:26Z",
+    "season": "2026",
+    "sha256": "a2594c6509892d20c60623bafd5d3dd61dae58be20ca85ce5d3eec663d8e1931"
+  },
+  "2026-11-30T00:00:00Z": {
+    "blob": "0ebde4d00b2e444481769a891dd1e9c57399a845",
+    "commit": "e615babe02a71a3e165acb3cd7f2a90276a6a1fb",
+    "published_utc": "2026-11-29T01:55:46Z",
+    "season": "2026",
+    "sha256": "ba506c35a4dfb61feff14871f6d67fe5860b540c18b8f7627ae71fd6aee35f88"
+  },
+  "2026-12-07T00:00:00Z": {
+    "blob": "8d68b45b5bee47bc1afb49f802e9580418d7ec25",
+    "commit": "5b619e4d62db06fb1557c5a5c07f083706e8e3db",
+    "published_utc": "2026-12-06T16:44:30Z",
+    "season": "2026",
+    "sha256": "e427720839f16a10c1837c6e4907668a3ea784125cc444ab377149e296593a29"
+  }
+}

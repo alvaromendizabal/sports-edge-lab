@@ -1,0 +1,12 @@
+{
+  "base_refits": 0,
+  "checked_pooled_training_freezes": 269,
+  "decision_file_sha256": "cceb013202436fde63fdb09569e6e0dcd7ae3ef554605ea28e998cc8d9fe8b29",
+  "distinct_contracts_across_overlapping_panels": 10370,
+  "earlier_score_source_freezes": 36,
+  "individual_calls_recounted": 103700,
+  "policy_denominators_identical": true,
+  "price_and_target_members_authenticated": true,
+  "prospective_grades": 0,
+  "scorecards_recounted": 160
+}

@@ -1,0 +1,270 @@
+panel,market,freeze_utc,past_contracts,latest_training_settlement,prior_disagreements,weekly_choice,disagreement_choice,saved_pivot_errors
+latest available including cached native,spread,2026-08-24T07:00:00Z,0,,0,0,0,0
+latest available including cached native,spread,2026-08-31T07:00:00Z,8,2026-08-30T05:48:41.156248Z,3,0,0,0
+latest available including cached native,spread,2026-09-07T07:00:00Z,98,2026-09-07T03:48:45.578243Z,53,0,2,27
+latest available including cached native,spread,2026-09-14T07:00:00Z,185,2026-09-13T07:38:28.424830Z,70,0,2,105
+latest available including cached native,spread,2026-09-21T07:00:00Z,259,2026-09-20T06:48:34.521135Z,90,0,0,186
+latest available including cached native,spread,2026-09-28T07:00:00Z,329,2026-09-27T06:48:26.459804Z,111,0,2,262
+latest available including cached native,spread,2026-10-05T07:00:00Z,387,2026-10-04T07:18:27.125762Z,128,0,2,331
+latest available including cached native,spread,2026-10-12T07:00:00Z,445,2026-10-11T06:38:23.670457Z,147,2,2,395
+latest available including cached native,spread,2026-10-19T07:00:00Z,507,2026-10-18T06:48:26.827137Z,164,2,2,451
+latest available including cached native,spread,2026-10-26T07:00:00Z,563,2026-10-25T05:58:27.435128Z,187,2,2,515
+latest available including cached native,spread,2026-11-02T08:00:00Z,619,2026-11-01T06:38:23.564223Z,206,2,2,568
+latest available including cached native,spread,2026-11-09T08:00:00Z,682,2026-11-08T07:18:27.064070Z,229,0,2,626
+latest available including cached native,spread,2026-11-16T08:00:00Z,749,2026-11-15T21:23:54.581071Z,256,0,2,688
+latest available including cached native,spread,2026-11-23T08:00:00Z,818,2026-11-22T07:28:24.121987Z,288,2,2,756
+latest available including cached native,spread,2026-11-30T08:00:00Z,887,2026-11-29T07:28:25.858369Z,316,2,2,828
+latest available including cached native,total,2026-08-24T07:00:00Z,0,,0,0,0,0
+latest available including cached native,total,2026-08-31T07:00:00Z,8,2026-08-30T05:48:41.117939Z,4,0,0,0
+latest available including cached native,total,2026-09-07T07:00:00Z,98,2026-09-07T03:03:55.539155Z,46,0,2,27
+latest available including cached native,total,2026-09-14T07:00:00Z,185,2026-09-13T07:38:28.410536Z,75,2,2,105
+latest available including cached native,total,2026-09-21T07:00:00Z,257,2026-09-20T06:48:34.531714Z,92,2,2,186
+latest available including cached native,total,2026-09-28T07:00:00Z,328,2026-09-27T06:48:26.465522Z,111,2,2,260
+latest available including cached native,total,2026-10-05T07:00:00Z,386,2026-10-04T07:18:37.140302Z,121,2,2,330
+latest available including cached native,total,2026-10-12T07:00:00Z,444,2026-10-11T06:38:23.648615Z,136,2,2,394
+latest available including cached native,total,2026-10-19T07:00:00Z,506,2026-10-18T06:48:26.780900Z,146,2,2,450
+latest available including cached native,total,2026-10-26T07:00:00Z,562,2026-10-25T05:58:32.367081Z,154,0,2,514
+latest available including cached native,total,2026-11-02T08:00:00Z,617,2026-11-01T06:38:18.528968Z,167,0,2,567
+latest available including cached native,total,2026-11-09T08:00:00Z,677,2026-11-08T07:18:37.072935Z,179,0,2,624
+latest available including cached native,total,2026-11-16T08:00:00Z,744,2026-11-15T21:23:29.575234Z,187,0,2,683
+latest available including cached native,total,2026-11-23T08:00:00Z,813,2026-11-22T07:28:24.144750Z,199,0,2,751
+latest available including cached native,total,2026-11-30T08:00:00Z,882,2026-11-29T07:28:30.864657Z,215,0,2,823
+latest available including cached native,winner,2026-08-24T07:00:00Z,0,,0,0,0,0
+latest available including cached native,winner,2026-08-31T07:00:00Z,7,2026-08-30T05:42:41.228705Z,0,0,0,0
+latest available including cached native,winner,2026-09-07T07:00:00Z,83,2026-09-07T03:46:15.787000Z,5,0,2,26
+latest available including cached native,winner,2026-09-14T07:00:00Z,154,2026-09-13T07:37:08.458044Z,12,0,2,89
+latest available including cached native,winner,2026-09-21T07:00:00Z,221,2026-09-20T06:42:24.599278Z,22,0,1,154
+latest available including cached native,winner,2026-09-28T07:00:00Z,291,2026-09-27T06:47:06.552153Z,43,0,1,224
+latest available including cached native,winner,2026-10-05T07:00:00Z,348,2026-10-04T07:17:07.201196Z,58,0,1,293
+latest available including cached native,winner,2026-10-12T07:00:00Z,404,2026-10-11T06:36:58.702975Z,76,0,1,356
+latest available including cached native,winner,2026-10-19T07:00:00Z,464,2026-10-18T06:48:27.192043Z,97,0,1,410
+latest available including cached native,winner,2026-10-26T07:00:00Z,518,2026-10-25T05:58:32.665904Z,119,0,1,472
+latest available including cached native,winner,2026-11-02T08:00:00Z,567,2026-11-01T06:37:03.657750Z,134,0,1,523
+latest available including cached native,winner,2026-11-09T08:00:00Z,629,2026-11-08T07:17:17.117240Z,157,0,1,574
+latest available including cached native,winner,2026-11-16T08:00:00Z,693,2026-11-15T21:22:24.762574Z,181,0,1,635
+latest available including cached native,winner,2026-11-23T08:00:00Z,762,2026-11-22T07:28:24.387129Z,206,0,1,700
+latest available including cached native,winner,2026-11-30T08:00:00Z,828,2026-11-29T07:26:51.008814Z,230,0,1,772
+native certified or established,spread,2025-08-18T07:00:00Z,0,,0,0,0,0
+native certified or established,spread,2025-08-25T07:00:00Z,1,2025-08-24T02:54:27.804932Z,1,0,0,0
+native certified or established,spread,2025-09-01T07:00:00Z,14,2025-08-31T05:15:25.569284Z,10,0,1,8
+native certified or established,spread,2025-09-08T07:00:00Z,20,2025-09-07T00:40:50.468809Z,10,1,1,14
+native certified or established,spread,2025-09-15T07:00:00Z,27,2025-09-14T05:40:31.021742Z,10,1,1,20
+native certified or established,spread,2025-09-22T07:00:00Z,31,2025-09-21T07:05:41.764601Z,12,1,1,27
+native certified or established,spread,2025-09-29T07:00:00Z,34,2025-09-28T06:00:28.904055Z,13,1,1,31
+native certified or established,spread,2025-10-06T07:00:00Z,36,2025-10-05T00:16:11.195347Z,13,1,1,34
+native certified or established,spread,2025-10-13T07:00:00Z,53,2025-10-12T07:08:54.229933Z,19,1,1,36
+native certified or established,spread,2025-10-20T07:00:00Z,67,2025-10-19T04:16:10.057848Z,24,1,1,56
+native certified or established,spread,2025-10-27T07:00:00Z,89,2025-10-26T06:45:07.036294Z,33,1,1,68
+native certified or established,spread,2025-11-03T08:00:00Z,110,2025-11-02T06:50:50.832739Z,39,1,1,91
+native certified or established,spread,2025-11-10T08:00:00Z,135,2025-11-09T05:45:32.385772Z,49,1,1,114
+native certified or established,spread,2025-11-17T08:00:00Z,170,2025-11-16T07:45:35.761623Z,63,1,1,139
+native certified or established,spread,2025-11-24T08:00:00Z,175,2025-11-23T05:40:41.308602Z,66,1,1,170
+native certified or established,spread,2025-12-08T08:00:00Z,204,2025-11-30T08:55:41.692560Z,79,1,1,204
+native certified or established,spread,2025-12-15T08:00:00Z,206,2025-12-14T06:00:37.046758Z,79,1,1,204
+native certified or established,spread,2025-12-22T08:00:00Z,211,2025-12-21T05:46:02.580139Z,79,1,1,204
+native certified or established,spread,2025-12-29T08:00:00Z,221,2025-12-28T07:00:51.763293Z,80,1,1,204
+native certified or established,spread,2026-01-05T08:00:00Z,235,2026-01-03T06:00:35.187934Z,83,1,1,204
+native certified or established,spread,2026-01-19T08:00:00Z,236,2026-01-10T04:50:31.434780Z,83,1,1,236
+native certified or established,spread,2026-08-24T07:00:00Z,237,2026-01-20T05:07:01.626517Z,84,1,1,236
+native certified or established,spread,2026-08-31T07:00:00Z,244,2026-08-30T05:48:41.156248Z,86,0,1,236
+native certified or established,spread,2026-09-07T07:00:00Z,311,2026-09-07T03:18:35.552796Z,125,0,1,262
+native certified or established,spread,2026-09-14T07:00:00Z,377,2026-09-13T07:38:28.424830Z,138,0,1,316
+native certified or established,spread,2026-09-21T07:00:00Z,430,2026-09-20T06:48:34.521135Z,154,0,1,376
+native certified or established,spread,2026-09-28T07:00:00Z,484,2026-09-27T06:48:26.459804Z,170,0,1,432
+native certified or established,spread,2026-10-05T07:00:00Z,526,2026-10-04T07:18:27.125762Z,182,1,1,485
+native certified or established,spread,2026-10-12T07:00:00Z,567,2026-10-11T06:38:23.670457Z,197,1,1,531
+native certified or established,spread,2026-10-19T07:00:00Z,607,2026-10-18T06:48:26.827137Z,207,1,1,570
+native certified or established,spread,2026-10-26T07:00:00Z,649,2026-10-25T05:58:27.435128Z,224,2,2,613
+native certified or established,spread,2026-11-02T08:00:00Z,694,2026-11-01T06:38:23.564223Z,237,2,2,652
+native certified or established,spread,2026-11-09T08:00:00Z,732,2026-11-08T06:28:37.068834Z,251,2,2,698
+native certified or established,spread,2026-11-16T08:00:00Z,781,2026-11-15T21:23:54.581071Z,273,2,2,736
+native certified or established,spread,2026-11-23T08:00:00Z,832,2026-11-22T07:28:24.121987Z,298,2,2,785
+native certified or established,spread,2026-11-30T08:00:00Z,885,2026-11-29T07:28:25.858369Z,318,2,2,840
+native certified or established,total,2025-08-18T07:00:00Z,0,,0,0,0,0
+native certified or established,total,2025-08-25T07:00:00Z,1,2025-08-24T02:54:14.735126Z,0,0,0,0
+native certified or established,total,2025-09-01T07:00:00Z,5,2025-08-31T02:10:40.709497Z,1,0,0,3
+native certified or established,total,2025-09-08T07:00:00Z,7,2025-09-07T00:40:50.529670Z,1,0,0,5
+native certified or established,total,2025-09-15T07:00:00Z,15,2025-09-14T05:10:36.012283Z,4,0,0,8
+native certified or established,total,2025-09-22T07:00:00Z,21,2025-09-21T07:05:41.784962Z,5,0,2,15
+native certified or established,total,2025-09-29T07:00:00Z,25,2025-09-28T06:00:26.499572Z,5,0,2,21
+native certified or established,total,2025-10-06T07:00:00Z,28,2025-10-05T00:26:26.187738Z,6,0,2,25
+native certified or established,total,2025-10-13T07:00:00Z,44,2025-10-12T08:01:23.755944Z,11,0,2,28
+native certified or established,total,2025-10-20T07:00:00Z,57,2025-10-19T04:06:25.847414Z,14,0,0,47
+native certified or established,total,2025-10-27T07:00:00Z,77,2025-10-26T06:45:07.042439Z,19,0,2,59
+native certified or established,total,2025-11-03T08:00:00Z,97,2025-11-02T06:50:52.028494Z,23,0,1,80
+native certified or established,total,2025-11-10T08:00:00Z,123,2025-11-09T06:40:26.758120Z,25,0,1,102
+native certified or established,total,2025-11-17T08:00:00Z,147,2025-11-16T07:45:31.555634Z,30,0,1,127
+native certified or established,total,2025-11-24T08:00:00Z,150,2025-11-23T05:40:39.117752Z,31,0,1,147
+native certified or established,total,2025-12-08T08:00:00Z,179,2025-11-30T08:55:35.128986Z,34,0,1,179
+native certified or established,total,2025-12-15T08:00:00Z,181,2025-12-14T06:00:32.691754Z,34,0,1,179
+native certified or established,total,2025-12-22T08:00:00Z,186,2025-12-21T05:46:02.893606Z,34,0,1,179
+native certified or established,total,2025-12-29T08:00:00Z,197,2025-12-28T07:06:11.726068Z,35,0,1,179
+native certified or established,total,2026-01-05T08:00:00Z,213,2026-01-03T06:00:35.089565Z,37,0,1,179
+native certified or established,total,2026-01-19T08:00:00Z,214,2026-01-10T04:50:41.440435Z,37,0,1,214
+native certified or established,total,2026-08-24T07:00:00Z,215,2026-01-20T05:10:31.104042Z,37,0,1,214
+native certified or established,total,2026-08-31T07:00:00Z,220,2026-08-30T05:48:41.117939Z,41,0,1,214
+native certified or established,total,2026-09-07T07:00:00Z,285,2026-09-07T03:03:55.539155Z,73,0,2,236
+native certified or established,total,2026-09-14T07:00:00Z,331,2026-09-13T07:38:28.410536Z,89,0,2,290
+native certified or established,total,2026-09-21T07:00:00Z,373,2026-09-20T06:48:34.531714Z,98,0,2,329
+native certified or established,total,2026-09-28T07:00:00Z,424,2026-09-27T06:48:26.465522Z,113,2,2,373
+native certified or established,total,2026-10-05T07:00:00Z,463,2026-10-04T07:18:37.140302Z,120,0,2,425
+native certified or established,total,2026-10-12T07:00:00Z,503,2026-10-11T06:38:23.648615Z,130,0,2,470
+native certified or established,total,2026-10-19T07:00:00Z,546,2026-10-18T06:48:26.780900Z,139,0,2,505
+native certified or established,total,2026-10-26T07:00:00Z,585,2026-10-25T05:58:32.367081Z,145,0,2,550
+native certified or established,total,2026-11-02T08:00:00Z,625,2026-11-01T06:38:18.528968Z,155,0,2,588
+native certified or established,total,2026-11-09T08:00:00Z,668,2026-11-08T04:33:42.054583Z,164,0,2,629
+native certified or established,total,2026-11-16T08:00:00Z,712,2026-11-15T21:23:29.575234Z,168,0,2,670
+native certified or established,total,2026-11-23T08:00:00Z,757,2026-11-22T07:28:24.144750Z,178,0,2,717
+native certified or established,total,2026-11-30T08:00:00Z,811,2026-11-29T07:28:30.864657Z,192,0,2,762
+native certified or established,winner,2025-08-18T07:00:00Z,0,,0,0,0,0
+native certified or established,winner,2025-08-25T07:00:00Z,2,2025-08-24T03:57:25.744890Z,0,0,0,0
+native certified or established,winner,2025-09-01T07:00:00Z,63,2025-09-01T03:20:16.745031Z,7,0,2,28
+native certified or established,winner,2025-09-08T07:00:00Z,101,2025-09-07T07:53:26.659383Z,12,0,2,68
+native certified or established,winner,2025-09-15T07:00:00Z,130,2025-09-14T06:10:30.052198Z,21,0,2,104
+native certified or established,winner,2025-09-22T07:00:00Z,138,2025-09-21T06:00:27.594829Z,21,0,2,130
+native certified or established,winner,2025-09-29T07:00:00Z,146,2025-09-28T05:40:25.945136Z,24,0,2,138
+native certified or established,winner,2025-10-06T07:00:00Z,151,2025-10-05T03:00:48.595300Z,25,0,2,146
+native certified or established,winner,2025-10-13T07:00:00Z,178,2025-10-12T07:39:15.834142Z,36,0,2,151
+native certified or established,winner,2025-10-20T07:00:00Z,213,2025-10-19T06:26:00.177017Z,43,0,1,184
+native certified or established,winner,2025-10-27T07:00:00Z,257,2025-10-26T05:57:32.916137Z,59,0,1,217
+native certified or established,winner,2025-11-03T08:00:00Z,305,2025-11-02T06:30:53.093299Z,74,0,1,262
+native certified or established,winner,2025-11-10T08:00:00Z,355,2025-11-09T07:30:26.874221Z,90,0,1,314
+native certified or established,winner,2025-11-17T08:00:00Z,410,2025-11-16T07:10:33.277678Z,108,0,1,361
+native certified or established,winner,2025-11-24T08:00:00Z,417,2025-11-23T04:25:47.240969Z,109,0,1,410
+native certified or established,winner,2025-12-08T08:00:00Z,460,2025-11-30T07:15:47.092508Z,127,0,1,460
+native certified or established,winner,2025-12-15T08:00:00Z,462,2025-12-14T04:45:56.031930Z,128,0,1,460
+native certified or established,winner,2025-12-22T08:00:00Z,472,2025-12-21T04:40:29.471052Z,130,0,1,460
+native certified or established,winner,2025-12-29T08:00:00Z,488,2025-12-28T06:10:32.058118Z,138,0,1,460
+native certified or established,winner,2026-01-05T08:00:00Z,504,2026-01-03T05:21:05.247670Z,143,0,1,460
+native certified or established,winner,2026-08-24T07:00:00Z,505,2026-01-10T04:15:52.443206Z,143,0,1,505
+native certified or established,winner,2026-08-31T07:00:00Z,512,2026-08-30T05:42:41.228705Z,143,0,1,505
+native certified or established,winner,2026-09-07T07:00:00Z,573,2026-09-07T03:46:15.787000Z,148,0,1,526
+native certified or established,winner,2026-09-14T07:00:00Z,630,2026-09-13T07:37:08.458044Z,155,0,1,578
+native certified or established,winner,2026-09-21T07:00:00Z,687,2026-09-20T06:42:24.599278Z,165,0,1,631
+native certified or established,winner,2026-09-28T07:00:00Z,753,2026-09-27T06:47:06.552153Z,186,0,1,691
+native certified or established,winner,2026-10-05T07:00:00Z,808,2026-10-04T07:17:07.201196Z,201,0,1,756
+native certified or established,winner,2026-10-12T07:00:00Z,863,2026-10-11T06:36:58.702975Z,219,0,1,817
+native certified or established,winner,2026-10-19T07:00:00Z,921,2026-10-18T06:48:27.192043Z,240,0,1,870
+native certified or established,winner,2026-10-26T07:00:00Z,974,2026-10-25T05:58:32.665904Z,261,0,1,930
+native certified or established,winner,2026-11-02T08:00:00Z,1023,2026-11-01T06:37:03.657750Z,276,0,1,980
+native certified or established,winner,2026-11-09T08:00:00Z,1081,2026-11-08T07:17:17.117240Z,298,0,1,1031
+native certified or established,winner,2026-11-16T08:00:00Z,1144,2026-11-15T21:22:24.762574Z,322,0,1,1088
+native certified or established,winner,2026-11-23T08:00:00Z,1209,2026-11-22T07:28:24.387129Z,346,0,1,1152
+native certified or established,winner,2026-11-30T08:00:00Z,1275,2026-11-29T07:26:51.008814Z,370,0,1,1220
+native observed,spread,2025-08-18T07:00:00Z,0,,0,0,0,0
+native observed,spread,2025-08-25T07:00:00Z,1,2025-08-24T02:54:27.804932Z,1,0,0,0
+native observed,spread,2025-09-01T07:00:00Z,22,2025-08-31T05:15:25.569284Z,13,1,1,11
+native observed,spread,2025-09-08T07:00:00Z,34,2025-09-07T04:35:36.729472Z,13,1,1,23
+native observed,spread,2025-09-15T07:00:00Z,49,2025-09-14T06:35:35.341868Z,16,1,0,35
+native observed,spread,2025-09-22T07:00:00Z,56,2025-09-21T07:05:41.764601Z,20,2,2,49
+native observed,spread,2025-09-29T07:00:00Z,62,2025-09-28T06:00:28.904055Z,22,2,2,56
+native observed,spread,2025-10-06T07:00:00Z,66,2025-10-05T03:40:46.375590Z,23,2,2,62
+native observed,spread,2025-10-13T07:00:00Z,95,2025-10-12T08:02:25.961681Z,36,2,2,66
+native observed,spread,2025-10-20T07:00:00Z,127,2025-10-19T04:16:12.058618Z,45,0,2,101
+native observed,spread,2025-10-27T07:00:00Z,171,2025-10-26T06:45:07.036294Z,64,2,2,131
+native observed,spread,2025-11-03T08:00:00Z,205,2025-11-02T06:50:50.832739Z,73,2,2,176
+native observed,spread,2025-11-10T08:00:00Z,245,2025-11-09T06:40:26.755712Z,91,2,2,211
+native observed,spread,2025-11-17T08:00:00Z,300,2025-11-16T08:35:34.351956Z,114,2,2,251
+native observed,spread,2025-11-24T08:00:00Z,307,2025-11-23T05:40:41.308602Z,117,2,2,300
+native observed,spread,2025-12-08T08:00:00Z,347,2025-11-30T08:55:41.692560Z,136,2,2,347
+native observed,spread,2025-12-15T08:00:00Z,349,2025-12-14T06:00:37.046758Z,136,2,2,347
+native observed,spread,2025-12-22T08:00:00Z,357,2025-12-21T05:46:02.580139Z,137,2,2,347
+native observed,spread,2025-12-29T08:00:00Z,373,2025-12-28T07:00:51.763293Z,142,2,2,347
+native observed,spread,2026-01-05T08:00:00Z,389,2026-01-03T06:00:35.187934Z,146,2,2,347
+native observed,spread,2026-01-19T08:00:00Z,390,2026-01-10T04:50:31.434780Z,146,2,2,390
+native observed,spread,2026-08-24T07:00:00Z,391,2026-01-20T05:07:01.626517Z,147,2,2,390
+native observed,spread,2026-08-31T07:00:00Z,399,2026-08-30T05:48:41.156248Z,150,2,2,390
+native observed,spread,2026-09-07T07:00:00Z,489,2026-09-07T03:48:45.578243Z,200,2,2,417
+native observed,spread,2026-09-14T07:00:00Z,576,2026-09-13T07:38:28.424830Z,217,0,2,495
+native observed,spread,2026-09-21T07:00:00Z,650,2026-09-20T06:48:34.521135Z,237,0,2,576
+native observed,spread,2026-09-28T07:00:00Z,720,2026-09-27T06:48:26.459804Z,258,0,2,652
+native observed,spread,2026-10-05T07:00:00Z,778,2026-10-04T07:18:27.125762Z,275,2,2,721
+native observed,spread,2026-10-12T07:00:00Z,836,2026-10-11T06:38:23.670457Z,294,2,2,785
+native observed,spread,2026-10-19T07:00:00Z,898,2026-10-18T06:48:26.827137Z,311,2,2,841
+native observed,spread,2026-10-26T07:00:00Z,954,2026-10-25T05:58:27.435128Z,334,2,2,905
+native observed,spread,2026-11-02T08:00:00Z,1010,2026-11-01T06:38:23.564223Z,353,2,2,958
+native observed,spread,2026-11-09T08:00:00Z,1073,2026-11-08T07:18:27.064070Z,376,2,2,1016
+native observed,spread,2026-11-16T08:00:00Z,1140,2026-11-15T21:23:54.581071Z,403,2,2,1078
+native observed,spread,2026-11-23T08:00:00Z,1209,2026-11-22T07:28:24.121987Z,435,2,2,1146
+native observed,spread,2026-11-30T08:00:00Z,1278,2026-11-29T07:28:25.858369Z,463,2,2,1218
+native observed,total,2025-08-18T07:00:00Z,0,,0,0,0,0
+native observed,total,2025-08-25T07:00:00Z,3,2025-08-24T03:53:19.765497Z,1,0,0,0
+native observed,total,2025-09-01T07:00:00Z,13,2025-08-31T05:15:25.529412Z,4,0,0,7
+native observed,total,2025-09-08T07:00:00Z,17,2025-09-07T01:00:35.668905Z,5,0,2,13
+native observed,total,2025-09-15T07:00:00Z,32,2025-09-14T05:25:34.081921Z,12,0,2,19
+native observed,total,2025-09-22T07:00:00Z,40,2025-09-21T07:05:41.784962Z,13,0,2,32
+native observed,total,2025-09-29T07:00:00Z,45,2025-09-28T06:00:26.499572Z,13,0,2,40
+native observed,total,2025-10-06T07:00:00Z,50,2025-10-05T03:40:42.374950Z,14,0,2,45
+native observed,total,2025-10-13T07:00:00Z,81,2025-10-12T08:01:23.755944Z,22,0,2,50
+native observed,total,2025-10-20T07:00:00Z,112,2025-10-19T08:44:24.627039Z,28,0,2,87
+native observed,total,2025-10-27T07:00:00Z,145,2025-10-26T06:45:07.042439Z,36,0,2,116
+native observed,total,2025-11-03T08:00:00Z,177,2025-11-02T06:50:52.028494Z,42,0,2,150
+native observed,total,2025-11-10T08:00:00Z,214,2025-11-09T08:05:31.763849Z,45,0,2,183
+native observed,total,2025-11-17T08:00:00Z,263,2025-11-16T08:35:33.343804Z,56,0,2,220
+native observed,total,2025-11-24T08:00:00Z,271,2025-11-23T05:40:39.117752Z,57,0,2,263
+native observed,total,2025-12-08T08:00:00Z,312,2025-11-30T08:55:35.128986Z,63,0,2,312
+native observed,total,2025-12-15T08:00:00Z,314,2025-12-14T06:00:32.691754Z,63,0,2,312
+native observed,total,2025-12-22T08:00:00Z,322,2025-12-21T05:46:02.893606Z,63,0,2,312
+native observed,total,2025-12-29T08:00:00Z,338,2025-12-28T07:06:11.726068Z,65,0,2,312
+native observed,total,2026-01-05T08:00:00Z,354,2026-01-03T06:00:35.089565Z,67,0,2,312
+native observed,total,2026-01-19T08:00:00Z,355,2026-01-10T04:50:41.440435Z,67,0,2,355
+native observed,total,2026-08-24T07:00:00Z,356,2026-01-20T05:10:31.104042Z,67,0,2,355
+native observed,total,2026-08-31T07:00:00Z,364,2026-08-30T05:48:41.117939Z,71,0,2,355
+native observed,total,2026-09-07T07:00:00Z,454,2026-09-07T03:03:55.539155Z,113,0,2,382
+native observed,total,2026-09-14T07:00:00Z,541,2026-09-13T07:38:28.410536Z,142,0,2,460
+native observed,total,2026-09-21T07:00:00Z,613,2026-09-20T06:48:34.531714Z,159,2,2,541
+native observed,total,2026-09-28T07:00:00Z,684,2026-09-27T06:48:26.465522Z,178,2,2,615
+native observed,total,2026-10-05T07:00:00Z,742,2026-10-04T07:18:37.140302Z,188,2,2,685
+native observed,total,2026-10-12T07:00:00Z,800,2026-10-11T06:38:23.648615Z,203,0,2,749
+native observed,total,2026-10-19T07:00:00Z,862,2026-10-18T06:48:26.780900Z,213,0,2,805
+native observed,total,2026-10-26T07:00:00Z,918,2026-10-25T05:58:32.367081Z,221,0,2,869
+native observed,total,2026-11-02T08:00:00Z,973,2026-11-01T06:38:18.528968Z,234,0,2,922
+native observed,total,2026-11-09T08:00:00Z,1033,2026-11-08T07:18:37.072935Z,246,0,2,979
+native observed,total,2026-11-16T08:00:00Z,1100,2026-11-15T21:23:29.575234Z,254,0,2,1038
+native observed,total,2026-11-23T08:00:00Z,1169,2026-11-22T07:28:24.144750Z,266,0,2,1106
+native observed,total,2026-11-30T08:00:00Z,1238,2026-11-29T07:28:30.864657Z,282,0,2,1178
+provider observed,spread,2026-08-24T07:00:00Z,0,,0,0,0,0
+provider observed,spread,2026-08-31T07:00:00Z,2,2026-08-30T05:48:41.156248Z,1,0,0,0
+provider observed,spread,2026-09-07T07:00:00Z,21,2026-09-07T03:48:45.578243Z,13,0,2,3
+provider observed,spread,2026-09-14T07:00:00Z,40,2026-09-13T06:03:48.466143Z,13,0,2,23
+provider observed,spread,2026-09-21T07:00:00Z,65,2026-09-20T06:48:34.521135Z,18,3,1,43
+provider observed,spread,2026-09-28T07:00:00Z,94,2026-09-27T06:48:26.459804Z,33,0,1,69
+provider observed,spread,2026-10-05T07:00:00Z,143,2026-10-04T07:18:27.125762Z,47,0,2,98
+provider observed,spread,2026-10-12T07:00:00Z,192,2026-10-11T06:38:23.670457Z,64,2,2,153
+provider observed,spread,2026-10-19T07:00:00Z,245,2026-10-18T06:48:26.827137Z,80,2,2,201
+provider observed,spread,2026-10-26T07:00:00Z,298,2026-10-25T05:58:27.435128Z,102,2,2,255
+provider observed,spread,2026-11-02T08:00:00Z,346,2026-11-01T06:38:23.564223Z,119,2,2,305
+provider observed,spread,2026-11-09T08:00:00Z,399,2026-11-08T07:14:17.069586Z,138,2,2,355
+provider observed,spread,2026-11-16T08:00:00Z,455,2026-11-15T21:23:54.581071Z,161,2,2,408
+provider observed,spread,2026-11-23T08:00:00Z,509,2026-11-22T07:28:24.121987Z,187,2,2,464
+provider observed,spread,2026-11-30T08:00:00Z,565,2026-11-29T07:28:25.858369Z,209,2,2,522
+provider observed,total,2026-08-24T07:00:00Z,0,,0,0,0,0
+provider observed,total,2026-08-31T07:00:00Z,3,2026-08-30T05:48:41.117939Z,3,0,0,0
+provider observed,total,2026-09-07T07:00:00Z,51,2026-09-07T03:03:55.539155Z,24,0,2,15
+provider observed,total,2026-09-14T07:00:00Z,90,2026-09-13T06:18:38.450603Z,36,3,2,55
+provider observed,total,2026-09-21T07:00:00Z,124,2026-09-20T06:48:34.531714Z,47,2,2,92
+provider observed,total,2026-09-28T07:00:00Z,165,2026-09-27T06:48:26.465522Z,60,2,2,129
+provider observed,total,2026-10-05T07:00:00Z,214,2026-10-04T07:18:37.140302Z,67,2,2,168
+provider observed,total,2026-10-12T07:00:00Z,262,2026-10-11T03:53:33.656207Z,81,0,2,223
+provider observed,total,2026-10-19T07:00:00Z,314,2026-10-18T06:48:26.780900Z,90,0,2,270
+provider observed,total,2026-10-26T07:00:00Z,359,2026-10-25T05:58:32.367081Z,97,0,2,323
+provider observed,total,2026-11-02T08:00:00Z,404,2026-11-01T06:38:18.528968Z,107,0,2,364
+provider observed,total,2026-11-09T08:00:00Z,458,2026-11-08T07:18:37.072935Z,117,0,2,411
+provider observed,total,2026-11-16T08:00:00Z,514,2026-11-15T21:23:29.575234Z,124,0,2,466
+provider observed,total,2026-11-23T08:00:00Z,570,2026-11-22T07:28:24.144750Z,135,0,2,523
+provider observed,total,2026-11-30T08:00:00Z,627,2026-11-29T07:28:30.864657Z,148,0,2,580
+provider observed,winner,2026-08-24T07:00:00Z,0,,0,0,0,0
+provider observed,winner,2026-08-31T07:00:00Z,3,2026-08-30T05:42:41.228705Z,0,0,0,0
+provider observed,winner,2026-09-07T07:00:00Z,57,2026-09-07T03:46:15.787000Z,3,0,0,15
+provider observed,winner,2026-09-14T07:00:00Z,109,2026-09-13T06:17:08.467284Z,6,0,2,61
+provider observed,winner,2026-09-21T07:00:00Z,155,2026-09-20T06:42:24.599278Z,12,0,1,111
+provider observed,winner,2026-09-28T07:00:00Z,203,2026-09-27T06:47:06.552153Z,27,0,1,160
+provider observed,winner,2026-10-05T07:00:00Z,261,2026-10-04T07:17:07.201196Z,42,0,1,206
+provider observed,winner,2026-10-12T07:00:00Z,318,2026-10-11T06:36:58.702975Z,61,0,1,270
+provider observed,winner,2026-10-19T07:00:00Z,380,2026-10-18T06:48:27.192043Z,83,0,1,326
+provider observed,winner,2026-10-26T07:00:00Z,435,2026-10-25T05:58:32.665904Z,106,0,1,389
+provider observed,winner,2026-11-02T08:00:00Z,490,2026-11-01T06:37:03.657750Z,120,0,1,441
+provider observed,winner,2026-11-09T08:00:00Z,552,2026-11-08T07:17:17.117240Z,143,0,1,499
+provider observed,winner,2026-11-16T08:00:00Z,618,2026-11-15T21:22:24.762574Z,168,0,1,560
+provider observed,winner,2026-11-23T08:00:00Z,687,2026-11-22T07:28:24.387129Z,192,0,1,627
+provider observed,winner,2026-11-30T08:00:00Z,755,2026-11-29T07:26:51.008814Z,217,0,1,699
