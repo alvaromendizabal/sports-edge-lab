@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "held_scorecards": 25,
+  "held_decisions_recounted": 7286,
+  "matched_cells_from_official_scores": 7286,
+  "historical_fixed_setting_decisions_counted": 247568454,
+  "prior_elections_reproduced": 25,
+  "scorecards_sha256": "1956e5805fe37871789e689244f2cf2ede9f6d5a3861ab5455ddf804177b5be2",
+  "all_paired_counts_reproduced": true,
+  "private_decision_tape_sha256": "44efe8f2303a695f499b302240ec878d4592c3f235030492580a426411ac6c78"
+}
