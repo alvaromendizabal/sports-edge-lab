@@ -1,6 +1,6 @@
 # NCAA Division I men · 2026–27 validation
 
-Schedule and results through December 8, 2026 at 10:31 AM Pacific. The ledger contains **6,089 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
+Schedule and results through December 8, 2026 at 10:33 AM Pacific. The ledger contains **6,089 announced fixtures**, including **2,014 completed games**. Unassigned postseason matchups enter the ledger when announced.
 
 ## Saved forecasts at the V15 line
 
@@ -65,3 +65,7 @@ Next scheduled T−15 is Tue Dec 8, 2:45 PM Pacific for Bucknell at UMBC.
 [12-08 (56)](board-2026-12-08.md) · [12-09 (53)](board-2026-12-09.md) · [12-10 (20)](board-2026-12-10.md) · [12-11 (17)](board-2026-12-11.md) · [12-12 (101)](board-2026-12-12.md) · [12-13 (38)](board-2026-12-13.md) · [12-14 (14)](board-2026-12-14.md) · [12-15 (45)](board-2026-12-15.md)
 
 [Eight-day board and original issue clocks](week.csv) · [Full fixture ledger](fixtures.csv.gz) · [Native contract examples](target_examples.json) · [Historical validation](https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/ncaa/v15/research) · [Both competitions](https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/ncaa/v15/current)
+
+## Full season and registered validation
+
+[Season model leaders](closest-season-leaders.csv) · [One game per market, all finals](closest-season-fixtures.csv.gz) · [All same-contract challenger scorecards](closest-season-scorecards.csv.gz) · [Every Kalshi game](season-all-kalshi-games.csv.gz) · [Calendar date receipts](official-calendar-audit.csv) · [All fixtures and listings](season-fixtures.csv.gz) · [Every exchange event](season-kalshi-events.csv.gz) · [Unmatched events](season-unmatched-events.csv.gz) · [Market evidence](season-market-evidence.csv.gz) · [Registered scorecards](validated_research.csv) · [Receiver tests through 187](registered_187.csv) · [All matched contracts and missing inputs](validation-populations.csv.gz) · [Every excluded game](validation-missing.csv.gz) · [Coverage by population](validation-populations.json) · [Recovered provider evidence](recovered_provider_ledger.csv.gz) · [Repricing before new requests](first-repricing.json)
