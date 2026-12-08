@@ -1,0 +1,35 @@
+{
+  "id": "FBS_V168_ARCHIVE_KALSHI_SNAPSHOT_REPLAY_R1",
+  "registered_utc": "2026-12-08 00:59:57 UTC",
+  "owner": "FBS",
+  "selection": "Freeze before receiving provider target or grading any new target. Historical 2026 results have been viewed in past releases. Maxima on the new cohorts are selection-exposed.",
+  "populations": [
+    "provider observed",
+    "latest available including previously verified native pairs"
+  ],
+  "schedule": "All completed 2026 FBS games. Publish every uncovered market; preserve winner calls without paired controls in combined population.",
+  "fallback": "Frozen ridge2020_local160 on the new known line. Recomputed 1,485 original spread recipes use their registered Kalshi fallback if all three dated margins are unavailable.",
+  "families": [
+    "V157 1,485 original spread recipes repriced from saved home margin using new selected line and new market direction",
+    "Five-panel and seven-distribution archived same-contract calls with qualifying historical issue clocks",
+    "Five-panel and seven-campaign winner calls translated to the selected outright team",
+    "Fixed football models, NFL and basketball gates, source-neighbor policies, held-week calibrated heads, historical portfolio choices, six ensemble methods, postseason transfer policies, book/conference feature removals and cross-sport family routes"
+  ],
+  "archive_rule": "Reuse recorded side only when game, pregame cutoff and signed proposition match; distinguish inputs already collected at T−15 from earlier provider quote. Use the authenticated football result and the control on the new quote. Do not transport a spread or total decision onto a different strike. Reprice saved distributions and margin grid separately. Keep clock-unverified historical calls outside the competitive ranking.",
+  "selection_rule": "Report 2025 selected archived policies with pre-2026 selection and complete 2026 validation separately from highest observed 2026 diagnostics. No 2026 promotions.",
+  "metrics": [
+    "correct",
+    "graded",
+    "direct",
+    "common_fallback",
+    "matched_model",
+    "matched_kalshi",
+    "both_correct",
+    "model_only",
+    "kalshi_only",
+    "both_wrong",
+    "Wilson 95% interval",
+    "correct short of 70%"
+  ],
+  "source_manifest_sha256": "41cffcbc0391dc602f9b773fca25f3de99cab29edcd2f1053aca05c6933f8b30"
+}
