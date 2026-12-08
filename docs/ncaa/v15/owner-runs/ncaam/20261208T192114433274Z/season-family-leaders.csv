@@ -1,0 +1,64 @@
+league,market,policy,family,object_id,correct,graded,kalshi_correct,direct,fallback,model_only,kalshi_only,exact_graded,exact_correct,exact_kalshi,certified_graded,certified_correct,certified_kalshi,both_correct,both_wrong,direct_correct,direct_kalshi_correct,fallback_correct
+ncaam,spread,saved_points_else_earlier_scores,Current saved NCAA owner rows by source,,855,1537,850,346,1191,94,89,1189,671,671,198,100,100,761,593,183,178,672
+ncaam,spread,NCAA frozen law agree_with_score5_else_market,Earlier NCAA fitted distribution laws,,862,1537,850,90,1447,24,12,1189,683,671,198,108,100,838,663,56,44,806
+ncaam,spread,FBS binary-tail preset 1,FBS binary-tail and phase policies,,853,1537,850,8,1529,4,1,1189,671,671,198,100,100,849,683,6,3,847
+ncaam,spread,archive_else_half_native_bracket,FBS bracket and tail,,861,1537,850,59,1478,35,24,1189,682,671,198,104,100,826,652,35,24,826
+ncaam,spread,prior tournament,FBS phase elections,,850,1537,850,0,1537,0,0,1189,671,671,198,100,100,850,687,0,0,850
+ncaam,spread,weekly,FBS weekly selector,,847,1537,850,517,1020,32,35,1189,670,671,198,101,100,815,655,287,290,560
+ncaam,spread,Shorter executable payout,Kalshi control,,850,1537,850,0,1537,0,0,1189,671,671,198,100,100,850,687,0,0,850
+ncaam,spread,195_earlier_feature_120m_stack_forecast,NBA archived forecast calibration transfer 195,,798,1537,850,1537,0,166,218,1189,615,671,198,95,100,632,521,798,850,0
+ncaam,spread,Entry 191 residual_28d_24_0.5,NBA registered residual receiver 191,,844,1537,850,1370,167,29,35,1189,664,671,198,103,100,815,658,750,756,94
+ncaam,spread,local_portfolio_pick,NBA weekly portfolio,,847,1537,850,67,1470,32,35,1189,670,671,198,101,100,815,655,32,35,815
+ncaam,spread,agree_with_score5_else_market__else_half_curve,NCAA components and NFL alternate curves,,871,1537,850,1146,391,76,55,1189,693,671,198,112,100,795,611,664,643,207
+ncaam,spread,NFL source-specific Monday preset 1,NFL archived Monday policy,,817,1537,850,1076,461,119,152,1189,636,671,198,96,100,698,568,570,603,247
+ncaam,spread,fallback_stack16,NFL confidence fallback,,857,1537,850,1095,442,115,108,1189,678,671,198,101,100,742,572,619,612,238
+ncaam,spread,frontier_6cac5964cb7b4b5530681b68 | 0.525 | stack16,NFL confidence gate on signed forecast,33e1196f1dbeb2c2daf90a413815c41b0a91512c4ce8a41b94c7194fa80b07d4,862,1537,850,1095,442,118,106,1189,684,671,198,107,100,744,569,624,612,238
+ncaam,spread,pooled_official_publication,NFL earlier-season ballots,,850,1537,850,1132,405,72,72,1189,673,671,198,101,100,778,615,635,635,215
+ncaam,spread,three_distinct_per_family,NFL family committee,,847,1537,850,1095,442,3,6,1189,668,671,198,99,100,844,684,609,612,238
+ncaam,spread,points__primary,NFL frozen selector or primary,,848,1537,850,155,1382,12,14,1189,671,671,198,103,100,836,675,83,85,765
+ncaam,spread,points preset 1,NFL team/point residual,,854,1537,850,155,1382,20,16,1189,676,671,198,103,100,834,667,89,85,765
+ncaam,spread,native Monday 1,NFL/FBS Monday selections,,815,1537,850,939,598,102,137,1189,636,671,198,96,100,713,585,494,529,321
+ncaam,spread,saved_forecast,Prior-only and weekly receiving policies 187,,856,1537,850,171,1366,37,31,1189,673,671,198,100,100,819,650,100,94,756
+ncaam,spread,frontier_6cac5964cb7b4b5530681b68,Signed forecast archive,33e1196f1dbeb2c2daf90a413815c41b0a91512c4ce8a41b94c7194fa80b07d4,860,1537,850,85,1452,21,11,1189,679,671,198,105,100,839,666,56,46,804
+ncaam,total,saved_points_else_earlier_scores,Current saved NCAA owner rows by source,,900,1601,879,393,1208,107,86,1206,680,680,189,99,99,793,615,220,199,680
+ncaam,total,NCAA frozen law agree_with_score5_else_market,Earlier NCAA fitted distribution laws,,869,1601,879,108,1493,17,27,1206,670,680,189,96,99,852,705,47,57,822
+ncaam,total,FBS trained equal selection,FBS binary-tail and phase policies,,879,1601,879,0,1601,0,0,1206,680,680,189,99,99,879,722,0,0,879
+ncaam,total,pure_native_bracket,FBS bracket and tail,,884,1601,879,23,1578,14,9,1206,685,680,189,99,99,870,708,14,9,870
+ncaam,total,prior equal,FBS phase elections,,879,1601,879,0,1601,0,0,1206,680,680,189,99,99,879,722,0,0,879
+ncaam,total,weekly,FBS weekly selector,,876,1601,879,440,1161,29,32,1206,675,680,189,98,99,847,693,234,237,642
+ncaam,total,Shorter executable payout,Kalshi control,,879,1601,879,0,1601,0,0,1206,680,680,189,99,99,879,722,0,0,879
+ncaam,total,195_earlier_feature_120m_stack_residual,NBA archived forecast calibration transfer 195,,848,1601,879,1601,0,274,305,1206,656,680,189,94,99,574,448,848,879,0
+ncaam,total,Entry 191 residual_28d_24_0.5,NBA registered residual receiver 191,,876,1601,879,1429,172,47,50,1206,675,680,189,98,99,829,675,798,801,78
+ncaam,total,local_portfolio_pick,NBA weekly portfolio,,876,1601,879,73,1528,35,38,1206,675,680,189,98,99,841,687,35,38,841
+ncaam,total,half_fixed_market,NCAA components and NFL alternate curves,,882,1601,879,1379,222,29,26,1206,682,680,189,103,99,853,693,768,765,114
+ncaam,total,NFL source-specific Monday preset 1,NFL archived Monday policy,,859,1601,879,1102,499,148,168,1206,666,680,189,99,99,711,574,595,615,264
+ncaam,total,fallback_curve,NFL confidence fallback,,882,1601,879,1379,222,29,26,1206,682,680,189,103,99,853,693,768,765,114
+ncaam,total,frontier_5019226e986ccc04ef48df36__integer_residual | 0.505 | market,NFL confidence gate on signed forecast,a251edf25534bd59aa5c224adf504319be63662b8ff8403019a66ef2c4d98150,887,1601,879,15,1586,8,0,1206,688,680,189,100,99,879,714,13,5,874
+ncaam,total,pooled_available,NFL earlier-season ballots,,879,1601,879,0,1601,0,0,1206,680,680,189,99,99,879,722,0,0,879
+ncaam,total,three_distinct_per_family,NFL family committee,,876,1601,879,1126,475,1,4,1206,677,680,189,99,99,875,721,620,623,256
+ncaam,total,confidence__weekly_selector,NFL frozen selector or primary,,876,1601,879,453,1148,13,16,1206,680,680,189,99,99,863,709,238,241,638
+ncaam,total,points preset 31,NFL team/point residual,,880,1601,879,160,1441,4,3,1206,680,680,189,100,99,876,718,104,103,776
+ncaam,total,native Monday 1,NFL/FBS Monday selections,,865,1601,879,953,648,129,143,1206,666,680,189,99,99,736,593,524,538,341
+ncaam,total,earlier_fixed_or_weekly_curve,Prior-only and weekly receiving policies 187,,879,1601,879,0,1601,0,0,1206,680,680,189,99,99,879,722,0,0,879
+ncaam,total,frontier_0d3618cedf3febb291845bf3,Signed forecast archive,45b43ed9472c9c2f02676e8375db60789011cb806d21080633fa9b484fae37fc,883,1601,879,72,1529,19,15,1206,683,680,189,94,99,864,703,42,38,841
+ncaam,winner,issued_else_market,Current saved NCAA owner rows by source,,1044,1450,1051,119,1331,6,13,818,579,586,818,579,586,1038,393,79,86,965
+ncaam,winner,NCAA frozen law agree_with_score5_else_market,Earlier NCAA fitted distribution laws,,1051,1450,1051,91,1359,4,4,818,586,586,818,586,586,1047,395,66,66,985
+ncaam,winner,FBS binary-tail preset 2,FBS binary-tail and phase policies,,1052,1450,1051,12,1438,1,0,818,586,586,818,586,586,1051,398,12,11,1040
+ncaam,winner,prior equal,FBS phase elections,,1046,1450,1051,727,723,4,9,818,581,586,818,581,586,1042,395,497,502,549
+ncaam,winner,weekly,FBS weekly selector,,1051,1450,1051,0,1450,0,0,818,586,586,818,586,586,1051,399,0,0,1051
+ncaam,winner,Shorter executable payout,Kalshi control,,1051,1450,1051,0,1450,0,0,818,586,586,818,586,586,1051,399,0,0,1051
+ncaam,winner,195_earlier_feature_120m_stack_forecast,NBA archived forecast calibration transfer 195,,1053,1450,1051,1450,0,12,10,818,589,586,818,589,586,1041,387,1053,1051,0
+ncaam,winner,NBA winner native residual preset 1,NBA archived native winner residuals,,1050,1450,1051,73,1377,2,3,818,586,586,818,586,586,1048,397,56,57,994
+ncaam,winner,Entry 191 residual_28d_24_2,NBA registered residual receiver 191,,1052,1450,1051,1318,132,16,15,818,587,586,818,587,586,1036,383,950,949,102
+ncaam,winner,local_portfolio_pick,NBA weekly portfolio,,1051,1450,1051,0,1450,0,0,818,586,586,818,586,586,1051,399,0,0,1051
+ncaam,winner,half_fixed_market,NCAA components and NFL alternate curves,,1046,1450,1051,1056,394,0,5,818,582,586,818,582,586,1046,399,744,749,302
+ncaam,winner,NFL source-specific Monday preset 1,NFL archived Monday policy,,1054,1450,1051,277,1173,8,5,818,590,586,818,590,586,1046,391,187,184,867
+ncaam,winner,fallback_market,NFL confidence fallback,,1051,1450,1051,0,1450,0,0,818,586,586,818,586,586,1051,399,0,0,1051
+ncaam,winner,frontier_7e966dcc62899e3eb61e33ad | 0.8 | market,NFL confidence gate on signed forecast,b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea,1058,1450,1051,62,1388,10,3,818,591,586,818,591,586,1048,389,52,45,1006
+ncaam,winner,pooled_available,NFL earlier-season ballots,,1044,1450,1051,1135,315,6,13,818,581,586,818,581,586,1038,393,800,807,244
+ncaam,winner,equal_family,NFL family committee,,1051,1450,1051,0,1450,0,0,818,586,586,818,586,586,1051,399,0,0,1051
+ncaam,winner,confidence__weekly_selector,NFL frozen selector or primary,,1051,1450,1051,0,1450,0,0,818,586,586,818,586,586,1051,399,0,0,1051
+ncaam,winner,team preset 20,NFL team/point residual,,1052,1450,1051,701,749,6,5,818,587,586,818,587,586,1046,393,527,526,525
+ncaam,winner,native Monday 2,NFL/FBS Monday selections,,1057,1450,1051,206,1244,11,5,818,592,586,818,592,586,1046,388,135,129,922
+ncaam,winner,stack_forecast,Prior-only and weekly receiving policies 187,,1053,1450,1051,1450,0,12,10,818,589,586,818,589,586,1041,387,1053,1051,0
+ncaam,winner,frontier_7e966dcc62899e3eb61e33ad,Signed forecast archive,b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea,1058,1450,1051,79,1371,10,3,818,591,586,818,591,586,1048,389,67,60,991

@@ -1,0 +1,22 @@
+league,market,weekly_lock,previous_graded,latest_training_result,training_correct,family,policy,object_id,correct,graded,kalshi_correct,direct
+ncaam,winner,2026-10-26T00:00:00-07:00,0,,0,Kalshi control,Shorter executable payout,,0,2,0,0
+ncaam,winner,2026-11-02T00:00:00-08:00,1,2026-11-01T09:38:33.505532-08:00,0,Kalshi control,Shorter executable payout,,213,273,213,0
+ncaam,winner,2026-11-09T00:00:00-08:00,224,2026-11-08T22:34:12.051887-08:00,175,NBA registered residual receiver 191,Entry 191 residual_0d_2_1,,195,266,198,259
+ncaam,winner,2026-11-16T00:00:00-08:00,445,2026-11-15T19:55:19.564043-08:00,338,NBA archived forecast calibration transfer 195,195_earlier_feature_120m_stack_forecast,,189,274,190,274
+ncaam,winner,2026-11-23T00:00:00-08:00,667,2026-11-22T20:39:19.143791-08:00,492,FBS binary-tail and phase policies,FBS trained equal selection,,224,325,229,248
+ncaam,winner,2026-11-30T00:00:00-08:00,926,2026-11-29T18:41:15.901330-08:00,677,NBA archived native winner residuals,NBA winner native residual preset 12,,209,296,209,33
+ncaam,winner,2026-12-07T00:00:00-08:00,1429,2026-12-06T20:22:11.368511-08:00,1042,NFL confidence gate on signed forecast,frontier_7e966dcc62899e3eb61e33ad | 0.8 | market,b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea,12,14,12,2
+ncaam,spread,2026-10-26T00:00:00-07:00,0,,0,Kalshi control,Shorter executable payout,,1,2,1,0
+ncaam,spread,2026-11-02T00:00:00-08:00,1,2026-11-01T09:38:33.505532-08:00,0,Kalshi control,Shorter executable payout,,172,307,172,0
+ncaam,spread,2026-11-09T00:00:00-08:00,266,2026-11-08T22:34:12.051887-08:00,153,NCAA components and NFL alternate curves,half_fixed_market,,169,283,171,205
+ncaam,spread,2026-11-16T00:00:00-08:00,508,2026-11-15T19:53:09.567565-08:00,301,FBS bracket and tail,archive_else_half_native_bracket,,148,289,145,11
+ncaam,spread,2026-11-23T00:00:00-08:00,752,2026-11-22T20:39:19.143791-08:00,428,NCAA components and NFL alternate curves,agree_with_score5_else_market__else_half_curve,,185,334,186,247
+ncaam,spread,2026-11-30T00:00:00-08:00,1027,2026-11-29T19:07:05.899291-08:00,576,NCAA components and NFL alternate curves,agree_with_score5_else_market__else_half_curve,,180,311,170,277
+ncaam,spread,2026-12-07T00:00:00-08:00,1519,2026-12-06T19:11:29.020156-08:00,863,NCAA components and NFL alternate curves,agree_with_score5_else_market__else_half_curve,,6,11,5,11
+ncaam,total,2026-10-26T00:00:00-07:00,0,,0,Kalshi control,Shorter executable payout,,0,2,0,0
+ncaam,total,2026-11-02T00:00:00-08:00,1,2026-11-01T09:38:33.505532-08:00,0,Kalshi control,Shorter executable payout,,181,324,181,0
+ncaam,total,2026-11-09T00:00:00-08:00,277,2026-11-08T22:34:12.051887-08:00,157,NCAA components and NFL alternate curves,fixed_curve,,153,303,160,264
+ncaam,total,2026-11-16T00:00:00-08:00,534,2026-11-15T19:55:19.564043-08:00,299,Current saved NCAA owner rows by source,saved_points_else_earlier_scores,,178,302,173,87
+ncaam,total,2026-11-23T00:00:00-08:00,787,2026-11-22T20:39:19.143791-08:00,449,Current saved NCAA owner rows by source,saved_points_else_earlier_scores,,183,340,186,95
+ncaam,total,2026-11-30T00:00:00-08:00,1064,2026-11-29T19:09:20.899074-08:00,599,Current saved NCAA owner rows by source,saved_points_else_earlier_scores,,172,315,171,31
+ncaam,total,2026-12-07T00:00:00-08:00,1579,2026-12-06T19:13:44.014235-08:00,886,Current saved NCAA owner rows by source,saved_points_else_earlier_scores,,10,15,8,14
