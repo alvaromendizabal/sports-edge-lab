@@ -1,0 +1,14 @@
+{
+  "receiver": "NBA_V15_FBS192_ARCHIVED_FORECAST_NCAA194_BALLOT_R1",
+  "source_entry": 195,
+  "held_season": "2026–27",
+  "training_season": "2025–26 matched NCAA games only, separately by competition and market",
+  "lanes": ["latest forecast input observed by tip minus 120 minutes", "original forecast and feature observed by tip minus 120 minutes"],
+  "models_per_lane": ["centered/scaled ridge logistic offset with full forecast, residual and orientation features", "same offset with forecast only", "same offset with residual only"],
+  "price_and_selection": "Same deduplicated closest-observed cutoff panel. Timing gates apply only to archived forecast inputs, not the contract price. Fitted market offset with missing forecast is a zero forecast feature. Original component support and calibration/fallback support are enumerated independently.",
+  "prior_only": "Fixed L2 penalty 8 and prior weekly 84-day two-team residual with pseudocount 8; model weights fit using earlier-season rows only. No base learner training or tuning on held results.",
+  "cutoff_guard": "Original cutoffs, selected contract ID, observed quote and snapshot, outcome and Kalshi decision matched. Current-week validation outcomes must not alter that week's picks under outcome reversal.",
+  "feature_contrast": "Previously registered nearest-commit baseline recipe, otherwise identical training seasons, family, target, history window and parameter variant. Compare both direct on the exact same market and game. Report commit differences and zero-support games.",
+  "canonical": false,
+  "original_receiver_issues": 0
+}
