@@ -25,7 +25,7 @@ The winner leaders exceed 70% on both matched sets. Women’s best-observed tota
 
 Certified selections include proof that the contract maximized the lower executable payout across the eligible market at the scheduled T−15 cutoff. Best-observed rows include the certified subset and other pairs verified at that cutoff. Provider observations use the latest eligible snapshot at or before T−15. Earlier observations retain their original provider clocks. Each comparison uses the shorter-payout Kalshi control on the same contract. Multiple evidence classes can contain the same game.
 
-The comparison inventory includes **15,528 full-population evaluation records**, of which 13,122 are signed forecast archive scorecards. Source families may share predictions. The full tie list retains their separate evaluation identities. Twenty-eight additional native/provider policy records had direct decisions on only part of their matched population and remain available in their respective source studies.
+The comparison inventory includes **15,576 full-population evaluation records**, of which 13,122 are signed forecast archive scorecards. Source families may share predictions. The full tie list retains their separate evaluation identities. Twenty-eight additional native/provider policy records had direct decisions on only part of their matched population and remain available in their respective source studies.
 
 [16 matched populations, model source, direct and fallback counts](leaders.csv) · [10 native scorecards](native-scorecards.csv) · [All empirical ties](../best-observed.json) · [All complete comparisons](complete-comparisons.csv.gz) · [Every matched contract](cohorts.csv.gz) · [Every missing game and input](missing-games.csv.gz)
 

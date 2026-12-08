@@ -15,15 +15,19 @@
   "registered_2026_receiving_validation": [
     "../research/2026-12-07-nfl-market-residuals/README.md",
     "../research/2026-12-07-expanded-provider-cohort/README.md",
-    "../research/2026-12-07-2230-repricing/README.md"
+    "../research/2026-12-07-2230-repricing/README.md",
+    "../research/2026-12-07-nfl-market-residuals/register-closeout.md",
+    "../research/2026-12-07-fbs173-binary-score-tail/README.md"
   ],
   "matched_contract_cohort_rows": 9054,
   "named_missing_contract_cohort_rows": 22762,
   "observed_price_and_issue_clock_pairs": 323,
   "numeric_payouts_among_upcoming": 233,
   "verified_numeric_payouts": 323,
-  "receiving_receipts_appended": 12,
+  "receiving_receipts_appended": 14,
   "as_issued_results": "as-issued-results-dec07-2230.csv",
   "corrected_named_missing_reasons": 38,
-  "previous_archive_validation": "validation-2026-12-07-2020/README.md"
+  "previous_archive_validation": "validation-2026-12-07-2020/README.md",
+  "complete_paired_scorecard_comparisons": 15576,
+  "comparison_families": 18
 }

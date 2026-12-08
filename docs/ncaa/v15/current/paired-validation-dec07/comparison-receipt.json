@@ -1,7 +1,7 @@
 {
   "matched_contract_cohort_rows": 9054,
   "missing_contract_cohort_rows": 22762,
-  "complete_comparison_records": 15528,
+  "complete_comparison_records": 15576,
   "signed_archive_scorecards": 13122,
   "source_comparison_counts": {
     "Signed forecast archive": 13122,
@@ -20,9 +20,10 @@
     "Weekly expert validation": 144,
     "Historical alternate-curve selector": 48,
     "NFL and FBS receiving policies": 1012,
-    "NBA native-only team residual": 56
+    "NBA native-only team residual": 56,
+    "FBS binary score-tail sensitivities": 48
   },
   "cohorts_sha256": "d8dac5c0691e56b162aaa4558d39710c87502ef73edcf68d127cad0a83475cf6",
   "missing_sha256": "b59e07a0ee55f88d6a4402b277ef4d4650d15cda5a938aa0c1194b6c71d0f682",
-  "comparisons_sha256": "e1288e106adca871f1882044c336bedb97b4144e6508f59fce8bf56385db5b1a"
+  "comparisons_sha256": "ef10268fe5bb2236f9ed69540096ec48561d0e91f83a6c2ecf6d784174065e6c"
 }
