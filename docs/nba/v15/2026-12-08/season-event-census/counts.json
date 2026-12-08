@@ -1,5 +1,6 @@
 {
   "before_season_matchups": 67,
+  "board_utc": "2026-12-08T20:36:52.790084+00:00",
   "complete_series": 5,
   "counts_by_series_and_scope": {
     "KXNBAGAME": {
@@ -26,18 +27,22 @@
       "official scheduled": 2
     }
   },
-  "first_observed": "2026-12-08T19:34:14.626180+00:00",
+  "first_observed": "2026-12-08T20:36:56.745691+00:00",
+  "fresh_board_archive_sha256": "acbbea76a606aa75ea2089663dfcbd4a96601449e6238dd246cdaad17185bccb",
   "gross_price_rule": "Maximum smaller two-sided gross payout, then maximum larger payout, then ascending canonical ticker.",
   "in_season_unmatched": 0,
-  "last_observed": "2026-12-08T19:34:15.022623+00:00",
+  "last_observed": "2026-12-08T20:36:57.091720+00:00",
   "matched_events": 1558,
   "new_market_rows": 3693,
+  "observed_opposing_pairs": 100,
+  "official_census_utc": "2026-12-08T20:36:48.447876Z",
   "official_finals": 340,
   "official_finals_with_events": 340,
   "official_games": 1231,
   "official_games_with_events": 360,
   "official_scheduled_with_events": 20,
   "pages": 12,
+  "raw_calendar_sha256": "d63b7dc3d0fdd483302a671d11a653939334df8980d4e23e576a0d11771e5784",
   "raw_events": 1759,
   "raw_series_counts": {
     "KXNBAGAME": 427,
