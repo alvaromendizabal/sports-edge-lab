@@ -1,0 +1,7 @@
+market,population,correct,graded,kalshi_correct,accuracy,wilson_low,wilson_high,model_only,control_only,both_correct,both_wrong,direct,fallback,additional_correct_for_70,paired_week_delta_low,paired_week_delta_high
+spread,at_or_before,106,193,100,0.549223,0.478746,0.617778,37,31,69,56,193,0,30,-0.031414,0.089947
+spread,exact_native,105,192,99,0.546875,0.476231,0.61568,37,31,68,56,192,0,30,-0.032086,0.089474
+spread,marketwide_certified,99,178,91,0.55618,0.482771,0.627215,36,28,63,51,178,0,26,-0.027778,0.111765
+total,at_or_before,94,193,101,0.487047,0.417473,0.557125,29,36,65,63,190,3,42,-0.121951,0.048913
+total,exact_native,94,192,101,0.489583,0.419776,0.5598,29,36,65,62,189,3,41,-0.125,0.048128
+total,marketwide_certified,86,175,89,0.491429,0.418343,0.564882,29,32,57,57,172,3,37,-0.102273,0.069364

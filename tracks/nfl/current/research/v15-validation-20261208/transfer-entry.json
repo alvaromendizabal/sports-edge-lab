@@ -1,0 +1,36 @@
+{
+  "canonical_promotion": false,
+  "donor_register_entries": [
+    149,
+    162,
+    163
+  ],
+  "earlier_settled_2025_native_winners": 138,
+  "exact_control_correct": 129,
+  "exact_control_only": 1,
+  "exact_correct": 136,
+  "exact_graded": 191,
+  "exact_model_only": 8,
+  "fixed_presets": 27,
+  "id": "NFL_V15_NCAA_NBA_NATIVE_WINNER_MONDAY_20261208_R1",
+  "market": [
+    "winner"
+  ],
+  "observed_control_correct": 130,
+  "observed_correct": 137,
+  "observed_graded": 192,
+  "origin": [
+    "NBA",
+    "NCAAM",
+    "NCAAW"
+  ],
+  "policies": 28,
+  "prospective_graded": 0,
+  "proven_best": null,
+  "receiver": "NFL",
+  "registration_clock_basis": "local immutable-copy creation observed via stat before the receiver ran",
+  "registration_sha256": "d5d1defe4274d4f49425fd516a48a2a2f780d533d907d699ffc971c17c23f660",
+  "registration_utc": "2026-12-08T15:46:03Z",
+  "season": "2026",
+  "weekly_freezes": 14
+}

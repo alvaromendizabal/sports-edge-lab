@@ -85,17 +85,11 @@ The V14 spread target was the full-game Kalshi line selected at T−15, with bot
 <!-- /NCAA_V14_CURRENT -->
 
 <!-- NFL_V14_CURRENT -->
-## NFL · December 7 validation and pregame picks
+## NFL · December 8–15, 2026
 
-[Qualified NFL owner package, command and progress](tracks/nfl/current/research/v15-release-ef4acc6b1310/README.md) · [Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+[Weekly cards and every issue time](tracks/nfl/current/upcoming-game-cards/README.md) · [Live dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Verified launch command](tracks/nfl/current/research/v15-recovery-20261208/README.md) · [Season validation and coverage gaps](tracks/nfl/current/research/v15-validation-20261208/README.md)
 
-[2026 historical validation using the nearest pregame market state](tracks/nfl/current/research/v15-nearest-pregame-20261207/README.md). All 192 finals have an observation at the 15-minute reference, yielding 575 binary grades and one winner tie.
-
-[Open all 16 upcoming NFL game cards, including Dallas at Seattle](tracks/nfl/current/upcoming-game-cards/README.md)
-
-Across 192 completed 2026 games, the weekly selector scored **125/191 winners, 94/192 spreads and 105/192 totals** against matched Kalshi controls of 129, 99 and 101. The December 7 owner return recovered 18 historical grades, bringing production to 117 matched 2025 game-markets. A subsequent replay recovered six playoff contracts, for 123 graded markets across 68 of 285 games. The two December 7–14 boards use native quotes from 1:40:56 p.m. Pacific.
-
-[Research chapter](tracks/nfl/current/research/v15-20261207-1322/README.md) · [Saved-model board](tracks/nfl/current/research/v15-20261207-1341/latest-pregame.md) · [Frozen leader board](tracks/nfl/current/research/v15-20261207-1341/frozen-leader-pregame.md) · [All fixtures](tracks/nfl/current/research/v15-validation/season-fixtures.csv)
+All 15 upcoming games have saved winner, signed spread and total picks. The latest verified paid capture finished December 7 at 10:34:55 p.m. Pacific. Across 193 finals, the weekly-frozen rules scored 137/191 winners, 103/192 spreads and 111/192 totals on exact-T−15 contracts. The matched shorter-payout controls were 129/191, 99/192 and 101/192. Three earlier Dallas–Seattle pairs and the Giants–Washington winner tie appear separately.
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->

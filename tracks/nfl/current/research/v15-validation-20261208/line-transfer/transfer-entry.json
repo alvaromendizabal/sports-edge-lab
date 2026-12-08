@@ -1,0 +1,37 @@
+{
+  "canonical_promotion": false,
+  "donor_register_entries": [
+    143,
+    149,
+    162,
+    163
+  ],
+  "exact_spread_correct": 105,
+  "exact_spread_graded": 192,
+  "exact_spread_kalshi": 99,
+  "exact_total_correct": 94,
+  "exact_total_graded": 192,
+  "exact_total_kalshi": 101,
+  "held_calls": 386,
+  "id": "NFL_V15_NATIVE_ONLY_PACIFIC_MONDAY_LINES_20261208_R1",
+  "market": [
+    "spread",
+    "total"
+  ],
+  "new_base_refits": 0,
+  "origin": [
+    "NFL",
+    "NBA",
+    "NCAAM",
+    "NCAAW"
+  ],
+  "policies_per_market": 1,
+  "prospective_graded": 0,
+  "proven_best": null,
+  "receiver": "NFL",
+  "registration_clock_basis": "checked local registration time before execution",
+  "registration_sha256": "5945f19f097a41bff5810d247631564e5509fdef0a909c0c6371d95c5424872b",
+  "registration_utc": "2026-12-08T15:50:51Z",
+  "season": "2026",
+  "weekly_freezes": 28
+}

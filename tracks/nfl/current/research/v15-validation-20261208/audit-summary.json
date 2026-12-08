@@ -1,0 +1,95 @@
+{
+  "completed_fixtures": 763,
+  "frozen_cross_sport_register_entries": 165,
+  "frozen_cross_sport_register_sha256": "f3207937af1c642a1b2bb0d1159463905a8cdc14ff8355faece24c6a0b994cdc",
+  "game_markets": 2289,
+  "independent_distinct_contracts": 3,
+  "independent_distinct_games": 1,
+  "independent_exact_native_graded": 0,
+  "independent_settled_policy_calls": 6,
+  "monday_frozen_windows": 14,
+  "monday_native_priors_2025": 138,
+  "monday_presets": 27,
+  "other_verified_replays": {
+    "FBS three-model schedule feature ablation": {
+      "scorecards": 132,
+      "weekly_rows": 1716
+    },
+    "Gamebook and archive distributions": {
+      "additional_setting_scorecards": 110880,
+      "changed_final_week_labels": 42,
+      "final_week": 13,
+      "reconstructed_scorecards": 690,
+      "signed_held_decisions": 47286,
+      "unchanged_forecast_records": 45029,
+      "weekly_freezes": 130
+    },
+    "Joint NFL score distributions": {
+      "full_scorecards_recounted": 171,
+      "picks_checked_against_signed_native_ledger": 10982,
+      "price_and_original_clocks_verified": true
+    }
+  },
+  "paired_inputs": 993,
+  "proven_best": null,
+  "public_inputs": {
+    "confidence-held.csv.gz": "e5bb548dd7c7acb234a91a800f94bc7a065a9b0a17b7ee6d7844f5f7695c1d96",
+    "diagnostic-held.csv.gz": "39bd2b9e9b34e1d7225dae7c2b8831266ebdf24e004e25b3128fe6f99e49e421",
+    "donor-registration.json": "a30fb2feb763bdfdf0e5cd37eb80089a7f2546a864f9b1c362ebac697baaafdb",
+    "fixtures.csv": "d11de7866fe8b262e3a960efa8c335ca1f73334f99508242b8590ef9f59c8d36",
+    "late-decisions.csv.gz": "d0f0e06c4ee7da4df0e84d03eb5b7b518bc1acb86bca65886d67c3c500bfd202",
+    "late-freezes.csv": "44fea222d3b9bb740366a954d753ef279ace694fd346762f25ca36fe11680f5f",
+    "late-scorecards.csv": "f1b92a8155b1b4f946ec12eb57ffca8dfd0c056604daf90bf3055d5efd6f6cc1",
+    "ledger.csv.gz": "44c05046b740cf03979db8c21c75fe82c934ddc2623e1fcb59c92024a6ae5a73",
+    "registered-validation.pyz": "0614f1c42d196dbed0addb0f7be13e426786bdd7c8894247bf3cd4699156974a",
+    "registration.json": "d5d1defe4274d4f49425fd516a48a2a2f780d533d907d699ffc971c17c23f660",
+    "settled-forward.csv": "8ad03cfdbb9679275fb837caa70b7f39e79e81fce835f51370f535482fb17871"
+  },
+  "registered_receiver_prior_freezes": 39,
+  "registered_receiver_results": 117,
+  "registered_receiver_signed_decisions": 7514,
+  "replayed_original": {
+    "spread/certified": {
+      "additional_correct_needed_for_70": 17,
+      "best_observed_correct": 108,
+      "graded": 178,
+      "kalshi_correct": 91
+    },
+    "spread/observed": {
+      "additional_correct_needed_for_70": 20,
+      "best_observed_correct": 116,
+      "graded": 193,
+      "kalshi_correct": 100
+    },
+    "total/certified": {
+      "additional_correct_needed_for_70": 22,
+      "best_observed_correct": 101,
+      "graded": 175,
+      "kalshi_correct": 89
+    },
+    "total/observed": {
+      "additional_correct_needed_for_70": 24,
+      "best_observed_correct": 112,
+      "graded": 193,
+      "kalshi_correct": 101
+    },
+    "winner/certified": {
+      "additional_correct_needed_for_70": 0,
+      "best_observed_correct": 138,
+      "earlier_week_selector_correct": 137,
+      "graded": 191,
+      "kalshi_correct": 129
+    },
+    "winner/observed": {
+      "additional_correct_needed_for_70": 0,
+      "best_observed_correct": 139,
+      "earlier_week_selector_correct": 138,
+      "graded": 192,
+      "kalshi_correct": 130
+    }
+  },
+  "season_2026_completed": 193,
+  "season_2026_fixtures": 272,
+  "source_production_manifest_sha256": "d20d52f9018a9b372ad57ce68ca6f57b855c4d34637c0a8db4bac33b2e6b6e1e",
+  "source_production_run": "20261208T062122Z-629683e3b9"
+}

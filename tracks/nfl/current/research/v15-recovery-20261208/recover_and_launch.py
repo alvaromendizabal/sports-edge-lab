@@ -115,7 +115,7 @@ def resolve(home, explicit):
     name = package_name()
     cached = home / ".cache" / "sports-edge-lab" / "nfl" / RELEASE / name
     if explicit is None:
-        locations = [home / name, cached, Path(__file__).resolve().parent / name,
+        locations = [home / name, cached, Path(sys.argv[0]).resolve().parent / name,
                      home / f"NFL_V15_Owner_Deliverables_{RELEASE[:12]}.zip"]
     else:
         locations = [explicit]

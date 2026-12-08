@@ -1,0 +1,115 @@
+season,market,policy,population,exposure,correct,graded,kalshi_correct,accuracy,kalshi_accuracy,wilson95_low,wilson95_high,model_only,kalshi_only,both_correct,both_wrong,additional_correct_for_70
+2025,spread,2024-only archived NFL score replay,exact_native,frozen earlier-season model,23,47,24,0.489362,0.510638,0.352756,0.627575,12,13,11,11,10
+2025,spread,2024-only archived NFL score replay,marketwide_certified,frozen earlier-season model,21,41,22,0.512195,0.536585,0.364845,0.657456,11,12,10,8,8
+2025,spread,2024-only archived NFL score replay,observed,frozen earlier-season model,74,146,77,0.506849,0.527397,0.426624,0.586724,39,42,35,30,29
+2025,total,2024-only archived NFL score replay,exact_native,frozen earlier-season model,17,32,19,0.53125,0.59375,0.364495,0.691306,9,11,8,4,6
+2025,total,2024-only archived NFL score replay,marketwide_certified,frozen earlier-season model,17,31,18,0.548387,0.580645,0.377722,0.708383,9,10,8,4,5
+2025,total,2024-only archived NFL score replay,observed,frozen earlier-season model,69,131,67,0.526718,0.51145,0.441681,0.610232,34,32,35,30,23
+2025,winner,2024-only archived NFL score replay,exact_native,frozen earlier-season model,84,138,94,0.608696,0.681159,0.525382,0.686122,11,21,73,33,13
+2025,winner,2024-only archived NFL score replay,marketwide_certified,frozen earlier-season model,84,138,94,0.608696,0.681159,0.525382,0.686122,11,21,73,33,13
+2025,winner,2024-only archived NFL score replay,observed,frozen earlier-season model,84,138,94,0.608696,0.681159,0.525382,0.686122,11,21,73,33,13
+2026,spread,"Archive confidence, earlier-week NFL selector",exact_native,earlier-settled weekly setting selection; reviewed season,103,192,99,0.536458,0.515625,0.465899,0.605587,22,18,81,71,32
+2026,spread,"Archive confidence, earlier-week NFL selector",marketwide_certified,earlier-settled weekly setting selection; reviewed season,96,178,91,0.539326,0.511236,0.466043,0.610947,22,17,74,65,29
+2026,spread,"Archive confidence, earlier-week NFL selector",observed,earlier-settled weekly setting selection; reviewed season,104,193,100,0.53886,0.518135,0.46846,0.607744,22,18,82,71,32
+2026,spread,"Archived Huber/Ridge confidence, reviewed leader",exact_native,retrospective setting selection,115,192,99,0.598958,0.515625,0.528348,0.665687,45,29,70,48,20
+2026,spread,"Archived Huber/Ridge confidence, reviewed leader",marketwide_certified,retrospective setting selection,108,178,91,0.606742,0.511236,0.533453,0.67552,44,27,64,43,17
+2026,spread,"Archived Huber/Ridge confidence, reviewed leader",observed,retrospective setting selection,116,193,100,0.601036,0.518135,0.530628,0.667501,45,29,71,48,20
+2026,total,"Inverted totals, best reviewed diagnostic",exact_native,diagnostic direction proposed after 2026 review,122,192,101,0.635417,0.526042,0.565298,0.700223,57,36,65,34,13
+2026,total,"Inverted totals, best reviewed diagnostic",marketwide_certified,diagnostic direction proposed after 2026 review,110,175,89,0.628571,0.508571,0.55494,0.696679,53,32,57,33,13
+2026,total,"Inverted totals, best reviewed diagnostic",observed,diagnostic direction proposed after 2026 review,122,193,101,0.632124,0.523316,0.56213,0.696961,57,36,65,35,14
+2026,total,"Inverted totals, earlier-week diagnostic",exact_native,diagnostic direction proposed after 2026 review,106,192,101,0.552083,0.526042,0.481408,0.620715,32,27,74,59,29
+2026,total,"Inverted totals, earlier-week diagnostic",marketwide_certified,diagnostic direction proposed after 2026 review,95,175,89,0.542857,0.508571,0.468921,0.614952,31,25,64,55,28
+2026,total,"Inverted totals, earlier-week diagnostic",observed,diagnostic direction proposed after 2026 review,106,193,101,0.549223,0.523316,0.478746,0.617778,32,27,74,60,30
+2026,total,"Weekly probability stack, primary penalty 16",exact_native,preregistered penalty; weekly fits; previously reviewed season,111,192,101,0.578125,0.526042,0.507409,0.645776,48,38,63,43,24
+2026,total,"Weekly probability stack, primary penalty 16",marketwide_certified,preregistered penalty; weekly fits; previously reviewed season,101,175,89,0.577143,0.508571,0.503065,0.647907,46,34,55,40,22
+2026,total,"Weekly probability stack, primary penalty 16",observed,preregistered penalty; weekly fits; previously reviewed season,112,193,101,0.580311,0.523316,0.509784,0.647703,49,38,63,43,24
+2026,winner,Pacific Monday native winner preset 0,exact_native,registered sensitivity; previously reviewed season,134,191,129,0.701571,0.675393,0.633225,0.761968,6,1,128,56,0
+2026,winner,Pacific Monday native winner preset 0,marketwide_certified,registered sensitivity; previously reviewed season,134,191,129,0.701571,0.675393,0.633225,0.761968,6,1,128,56,0
+2026,winner,Pacific Monday native winner preset 0,observed,registered sensitivity; previously reviewed season,135,192,130,0.703125,0.677083,0.635029,0.763253,6,1,129,56,0
+2026,winner,Pacific Monday native winner preset 1,exact_native,registered sensitivity; previously reviewed season,138,191,129,0.722513,0.675393,0.655102,0.78115,11,2,127,51,0
+2026,winner,Pacific Monday native winner preset 1,marketwide_certified,registered sensitivity; previously reviewed season,138,191,129,0.722513,0.675393,0.655102,0.78115,11,2,127,51,0
+2026,winner,Pacific Monday native winner preset 1,observed,registered sensitivity; previously reviewed season,139,192,130,0.723958,0.677083,0.656802,0.782329,11,2,128,51,0
+2026,winner,Pacific Monday native winner preset 10,exact_native,registered sensitivity; previously reviewed season,133,191,129,0.696335,0.675393,0.627781,0.757148,10,6,123,52,1
+2026,winner,Pacific Monday native winner preset 10,marketwide_certified,registered sensitivity; previously reviewed season,133,191,129,0.696335,0.675393,0.627781,0.757148,10,6,123,52,1
+2026,winner,Pacific Monday native winner preset 10,observed,registered sensitivity; previously reviewed season,134,192,130,0.697917,0.677083,0.62961,0.758459,10,6,124,52,1
+2026,winner,Pacific Monday native winner preset 11,exact_native,registered sensitivity; previously reviewed season,134,191,129,0.701571,0.675393,0.633225,0.761968,17,12,117,45,0
+2026,winner,Pacific Monday native winner preset 11,marketwide_certified,registered sensitivity; previously reviewed season,134,191,129,0.701571,0.675393,0.633225,0.761968,17,12,117,45,0
+2026,winner,Pacific Monday native winner preset 11,observed,registered sensitivity; previously reviewed season,135,192,130,0.703125,0.677083,0.635029,0.763253,17,12,118,45,0
+2026,winner,Pacific Monday native winner preset 12,exact_native,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,2,1,128,60,4
+2026,winner,Pacific Monday native winner preset 12,marketwide_certified,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,2,1,128,60,4
+2026,winner,Pacific Monday native winner preset 12,observed,registered sensitivity; previously reviewed season,131,192,130,0.682292,0.677083,0.613411,0.744021,2,1,129,60,4
+2026,winner,Pacific Monday native winner preset 13,exact_native,registered sensitivity; previously reviewed season,129,191,129,0.675393,0.675393,0.606098,0.737771,2,2,127,60,5
+2026,winner,Pacific Monday native winner preset 13,marketwide_certified,registered sensitivity; previously reviewed season,129,191,129,0.675393,0.675393,0.606098,0.737771,2,2,127,60,5
+2026,winner,Pacific Monday native winner preset 13,observed,registered sensitivity; previously reviewed season,130,192,130,0.677083,0.677083,0.60803,0.73919,2,2,128,60,5
+2026,winner,Pacific Monday native winner preset 14,exact_native,registered sensitivity; previously reviewed season,133,191,129,0.696335,0.675393,0.627781,0.757148,9,5,124,53,1
+2026,winner,Pacific Monday native winner preset 14,marketwide_certified,registered sensitivity; previously reviewed season,133,191,129,0.696335,0.675393,0.627781,0.757148,9,5,124,53,1
+2026,winner,Pacific Monday native winner preset 14,observed,registered sensitivity; previously reviewed season,134,192,130,0.697917,0.677083,0.62961,0.758459,9,5,125,53,1
+2026,winner,Pacific Monday native winner preset 15,exact_native,registered sensitivity; previously reviewed season,129,191,129,0.675393,0.675393,0.606098,0.737771,1,1,128,61,5
+2026,winner,Pacific Monday native winner preset 15,marketwide_certified,registered sensitivity; previously reviewed season,129,191,129,0.675393,0.675393,0.606098,0.737771,1,1,128,61,5
+2026,winner,Pacific Monday native winner preset 15,observed,registered sensitivity; previously reviewed season,130,192,130,0.677083,0.677083,0.60803,0.73919,1,1,129,61,5
+2026,winner,Pacific Monday native winner preset 16,exact_native,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,2,1,128,60,4
+2026,winner,Pacific Monday native winner preset 16,marketwide_certified,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,2,1,128,60,4
+2026,winner,Pacific Monday native winner preset 16,observed,registered sensitivity; previously reviewed season,131,192,130,0.682292,0.677083,0.613411,0.744021,2,1,129,60,4
+2026,winner,Pacific Monday native winner preset 17,exact_native,registered sensitivity; previously reviewed season,129,191,129,0.675393,0.675393,0.606098,0.737771,2,2,127,60,5
+2026,winner,Pacific Monday native winner preset 17,marketwide_certified,registered sensitivity; previously reviewed season,129,191,129,0.675393,0.675393,0.606098,0.737771,2,2,127,60,5
+2026,winner,Pacific Monday native winner preset 17,observed,registered sensitivity; previously reviewed season,130,192,130,0.677083,0.677083,0.60803,0.73919,2,2,128,60,5
+2026,winner,Pacific Monday native winner preset 18,exact_native,registered sensitivity; previously reviewed season,129,191,129,0.675393,0.675393,0.606098,0.737771,3,3,126,59,5
+2026,winner,Pacific Monday native winner preset 18,marketwide_certified,registered sensitivity; previously reviewed season,129,191,129,0.675393,0.675393,0.606098,0.737771,3,3,126,59,5
+2026,winner,Pacific Monday native winner preset 18,observed,registered sensitivity; previously reviewed season,130,192,130,0.677083,0.677083,0.60803,0.73919,3,3,127,59,5
+2026,winner,Pacific Monday native winner preset 19,exact_native,registered sensitivity; previously reviewed season,133,191,129,0.696335,0.675393,0.627781,0.757148,11,7,122,51,1
+2026,winner,Pacific Monday native winner preset 19,marketwide_certified,registered sensitivity; previously reviewed season,133,191,129,0.696335,0.675393,0.627781,0.757148,11,7,122,51,1
+2026,winner,Pacific Monday native winner preset 19,observed,registered sensitivity; previously reviewed season,134,192,130,0.697917,0.677083,0.62961,0.758459,11,7,123,51,1
+2026,winner,Pacific Monday native winner preset 2,exact_native,registered sensitivity; previously reviewed season,133,191,129,0.696335,0.675393,0.627781,0.757148,15,11,118,47,1
+2026,winner,Pacific Monday native winner preset 2,marketwide_certified,registered sensitivity; previously reviewed season,133,191,129,0.696335,0.675393,0.627781,0.757148,15,11,118,47,1
+2026,winner,Pacific Monday native winner preset 2,observed,registered sensitivity; previously reviewed season,134,192,130,0.697917,0.677083,0.62961,0.758459,15,11,119,47,1
+2026,winner,Pacific Monday native winner preset 20,exact_native,registered sensitivity; previously reviewed season,132,191,129,0.691099,0.675393,0.622346,0.752318,17,14,115,45,2
+2026,winner,Pacific Monday native winner preset 20,marketwide_certified,registered sensitivity; previously reviewed season,132,191,129,0.691099,0.675393,0.622346,0.752318,17,14,115,45,2
+2026,winner,Pacific Monday native winner preset 20,observed,registered sensitivity; previously reviewed season,133,192,130,0.692708,0.677083,0.624201,0.753656,17,14,116,45,2
+2026,winner,Pacific Monday native winner preset 21,exact_native,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,2,1,128,60,4
+2026,winner,Pacific Monday native winner preset 21,marketwide_certified,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,2,1,128,60,4
+2026,winner,Pacific Monday native winner preset 21,observed,registered sensitivity; previously reviewed season,131,192,130,0.682292,0.677083,0.613411,0.744021,2,1,129,60,4
+2026,winner,Pacific Monday native winner preset 22,exact_native,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,3,2,127,59,4
+2026,winner,Pacific Monday native winner preset 22,marketwide_certified,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,3,2,127,59,4
+2026,winner,Pacific Monday native winner preset 22,observed,registered sensitivity; previously reviewed season,131,192,130,0.682292,0.677083,0.613411,0.744021,3,2,128,59,4
+2026,winner,Pacific Monday native winner preset 23,exact_native,registered sensitivity; previously reviewed season,133,191,129,0.696335,0.675393,0.627781,0.757148,11,7,122,51,1
+2026,winner,Pacific Monday native winner preset 23,marketwide_certified,registered sensitivity; previously reviewed season,133,191,129,0.696335,0.675393,0.627781,0.757148,11,7,122,51,1
+2026,winner,Pacific Monday native winner preset 23,observed,registered sensitivity; previously reviewed season,134,192,130,0.697917,0.677083,0.62961,0.758459,11,7,123,51,1
+2026,winner,Pacific Monday native winner preset 24,exact_native,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,1,0,129,61,4
+2026,winner,Pacific Monday native winner preset 24,marketwide_certified,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,1,0,129,61,4
+2026,winner,Pacific Monday native winner preset 24,observed,registered sensitivity; previously reviewed season,131,192,130,0.682292,0.677083,0.613411,0.744021,1,0,130,61,4
+2026,winner,Pacific Monday native winner preset 25,exact_native,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,2,1,128,60,4
+2026,winner,Pacific Monday native winner preset 25,marketwide_certified,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,2,1,128,60,4
+2026,winner,Pacific Monday native winner preset 25,observed,registered sensitivity; previously reviewed season,131,192,130,0.682292,0.677083,0.613411,0.744021,2,1,129,60,4
+2026,winner,Pacific Monday native winner preset 26,exact_native,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,3,2,127,59,4
+2026,winner,Pacific Monday native winner preset 26,marketwide_certified,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,3,2,127,59,4
+2026,winner,Pacific Monday native winner preset 26,observed,registered sensitivity; previously reviewed season,131,192,130,0.682292,0.677083,0.613411,0.744021,3,2,128,59,4
+2026,winner,Pacific Monday native winner preset 3,exact_native,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,2,1,128,60,4
+2026,winner,Pacific Monday native winner preset 3,marketwide_certified,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,2,1,128,60,4
+2026,winner,Pacific Monday native winner preset 3,observed,registered sensitivity; previously reviewed season,131,192,130,0.682292,0.677083,0.613411,0.744021,2,1,129,60,4
+2026,winner,Pacific Monday native winner preset 4,exact_native,registered sensitivity; previously reviewed season,134,191,129,0.701571,0.675393,0.633225,0.761968,6,1,128,56,0
+2026,winner,Pacific Monday native winner preset 4,marketwide_certified,registered sensitivity; previously reviewed season,134,191,129,0.701571,0.675393,0.633225,0.761968,6,1,128,56,0
+2026,winner,Pacific Monday native winner preset 4,observed,registered sensitivity; previously reviewed season,135,192,130,0.703125,0.677083,0.635029,0.763253,6,1,129,56,0
+2026,winner,Pacific Monday native winner preset 5,exact_native,registered sensitivity; previously reviewed season,135,191,129,0.706806,0.675393,0.638679,0.766779,11,5,124,51,0
+2026,winner,Pacific Monday native winner preset 5,marketwide_certified,registered sensitivity; previously reviewed season,135,191,129,0.706806,0.675393,0.638679,0.766779,11,5,124,51,0
+2026,winner,Pacific Monday native winner preset 5,observed,registered sensitivity; previously reviewed season,136,192,130,0.708333,0.677083,0.640457,0.768037,11,5,125,51,0
+2026,winner,Pacific Monday native winner preset 6,exact_native,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,1,0,129,61,4
+2026,winner,Pacific Monday native winner preset 6,marketwide_certified,registered sensitivity; previously reviewed season,130,191,129,0.680628,0.675393,0.611505,0.742629,1,0,129,61,4
+2026,winner,Pacific Monday native winner preset 6,observed,registered sensitivity; previously reviewed season,131,192,130,0.682292,0.677083,0.613411,0.744021,1,0,130,61,4
+2026,winner,Pacific Monday native winner preset 7,exact_native,registered sensitivity; previously reviewed season,132,191,129,0.691099,0.675393,0.622346,0.752318,4,1,128,58,2
+2026,winner,Pacific Monday native winner preset 7,marketwide_certified,registered sensitivity; previously reviewed season,132,191,129,0.691099,0.675393,0.622346,0.752318,4,1,128,58,2
+2026,winner,Pacific Monday native winner preset 7,observed,registered sensitivity; previously reviewed season,133,192,130,0.692708,0.677083,0.624201,0.753656,4,1,129,58,2
+2026,winner,Pacific Monday native winner preset 8,exact_native,registered sensitivity; previously reviewed season,135,191,129,0.706806,0.675393,0.638679,0.766779,7,1,128,55,0
+2026,winner,Pacific Monday native winner preset 8,marketwide_certified,registered sensitivity; previously reviewed season,135,191,129,0.706806,0.675393,0.638679,0.766779,7,1,128,55,0
+2026,winner,Pacific Monday native winner preset 8,observed,registered sensitivity; previously reviewed season,136,192,130,0.708333,0.677083,0.640457,0.768037,7,1,129,55,0
+2026,winner,Pacific Monday native winner preset 9,exact_native,registered sensitivity; previously reviewed season,129,191,129,0.675393,0.675393,0.606098,0.737771,2,2,127,60,5
+2026,winner,Pacific Monday native winner preset 9,marketwide_certified,registered sensitivity; previously reviewed season,129,191,129,0.675393,0.675393,0.606098,0.737771,2,2,127,60,5
+2026,winner,Pacific Monday native winner preset 9,observed,registered sensitivity; previously reviewed season,130,192,130,0.677083,0.677083,0.60803,0.73919,2,2,128,60,5
+2026,winner,Pacific Monday native winner selector,exact_native,prior-settled weeks only; new NFL receiving replay; zero independent issues,136,191,129,0.712042,0.675393,0.644143,0.771579,8,1,128,54,0
+2026,winner,Pacific Monday native winner selector,marketwide_certified,prior-settled weeks only; new NFL receiving replay; zero independent issues,136,191,129,0.712042,0.675393,0.644143,0.771579,8,1,128,54,0
+2026,winner,Pacific Monday native winner selector,observed,prior-settled weeks only; new NFL receiving replay; zero independent issues,137,192,130,0.713542,0.677083,0.645895,0.772811,8,1,129,54,0
+2026,winner,"Team residual, earlier-week NFL selector",exact_native,earlier-settled weekly setting selection; reviewed season,137,191,129,0.717277,0.675393,0.649618,0.77637,9,1,128,53,0
+2026,winner,"Team residual, earlier-week NFL selector",marketwide_certified,earlier-settled weekly setting selection; reviewed season,137,191,129,0.717277,0.675393,0.649618,0.77637,9,1,128,53,0
+2026,winner,"Team residual, earlier-week NFL selector",observed,earlier-settled weekly setting selection; reviewed season,138,192,130,0.71875,0.677083,0.651344,0.777575,9,1,129,53,0
+2026,winner,"Team residual, fixed reviewed leader",exact_native,retrospective setting selection,138,191,129,0.722513,0.675393,0.655102,0.78115,11,2,127,51,0
+2026,winner,"Team residual, fixed reviewed leader",marketwide_certified,retrospective setting selection,138,191,129,0.722513,0.675393,0.655102,0.78115,11,2,127,51,0
+2026,winner,"Team residual, fixed reviewed leader",observed,retrospective setting selection,139,192,130,0.723958,0.677083,0.656802,0.782329,11,2,128,51,0

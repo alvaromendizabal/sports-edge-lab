@@ -15,5 +15,7 @@
   "independently_issued_challenger_picks": 45,
   "source_sha256_check": true,
   "report": "Public rows from the verified paid snapshot. Derived cards retain the earlier model issue time.",
-  "week_picks_sha256": "1aecf1c9efc6472095aa29f81f6bceacae1ee61716c930322112dc33de2c4bdf"
+  "week_picks_sha256": "1aecf1c9efc6472095aa29f81f6bceacae1ee61716c930322112dc33de2c4bdf",
+  "refresh_check_utc": "2026-12-08T15:52:19Z",
+  "refresh_status": "AWS reauthentication required before provider request"
 }

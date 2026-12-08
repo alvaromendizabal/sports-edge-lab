@@ -1,0 +1,21 @@
+{
+  "component": "recovery launcher",
+  "checked_utc": "2026-12-08T15:45:45.530850+00:00",
+  "qualified_owner_release": "7178b26c80e7513a392934e4bc98b0b1730d8681b2f70a1a4a73dd0655c55699",
+  "test_owner_sha256": "d1b2d62f902f3160792f1b634c63067511ef3695ba2fcb0e244e9f01296e024f",
+  "test_delivery_sha256": "c5ab6626bb7539e0ab2ebc0918d2636632dd2e0f91012aea891c9c653231f0da",
+  "launcher_sha256": "ddbca285d6b11b4b9023d576e797210462f32810f2205c650e228294b3a210e8",
+  "passed": [
+    "production pins match native receipt",
+    "cold/warm native records each cover 45 substages",
+    "real previous private owner archive resolves locally",
+    "original prior owner independently checks real test executable",
+    "same-size altered explicit executable rejected",
+    "full real private delivery recovers executable without changing damaged original",
+    "warm recovery selects identical cached executable",
+    "owner navigation supports bucket and S3-pointer forms",
+    "paginated S3 fixture skips damaged candidate and verifies the complete second object"
+  ],
+  "main_run_started": false,
+  "note": "Launcher recovery exercised locally with real earlier owner archives and simulated S3 paging. Native cold/warm receipts belong to the pinned owner release."
+}

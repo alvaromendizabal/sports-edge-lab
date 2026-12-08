@@ -1,0 +1,7 @@
+{
+ "id":"NFL_V15_NATIVE_ONLY_PACIFIC_MONDAY_LINES_20261208_R1",
+ "parents":["NFL_V15_TEAM_MARKET_RESIDUAL_R1","NBA_V15_NFL_TEAM_RESIDUAL_CONFIDENCE_PAIRED_SCORE_RECEIVING_340_R1","NCAA_V15_NATIVE_ONLY_WINNER_RESIDUAL_150_CLOSEOUT_NCAAM"],
+ "receiver":"NFL",
+ "scope":"One fixed NFL-native Monday residual preset for spreads and totals, registered after the season had already been studied. No parameter search, new base fit, promotion, or independent historical issuance.",
+ "rule":"Use the NFL team-residual primary (half-life 84 days, prior mass 8, multiplier 1). Freeze native prior evidence Monday 00:00 Pacific of the held kickoff week. Eligible earlier games require the same signed native full-game contract, matched YES/NO prices, known team orientation, dated settlement hash, and a strictly earlier Pacific week. Keep separate spread and total residuals. Spread credits the YES team and debits the NO team. Over totals apply the same sign to both teams. Positive probability is yes_ask/(yes_ask+no_ask). Shrink each team's weighted residual, take the half-sum/difference, then add it to the held contract probability. Equal original prices, absent supported signs, or a corrected 0.5 use the shorter payout control, native NO on ties. Grade every 2026 signed projected contract in its market, preserving the at-or-before, exact, and certified populations. Publish source counts, weekly locks, paired results and a held-out label perturbation."
+}

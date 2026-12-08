@@ -2,9 +2,9 @@
 
 No NFL game on Tuesday, December 8. Minnesota Vikings visit the New England Patriots on Thursday, Dec 10 at 5:15 PM PT.
 
-The latest verified paid capture finished Dec 7, 10:34:55 PM PT. The Odds API returned current Kalshi menus for 14 of 15 games. It supplied 28 paired spread and total prices. Earlier paired prices and their clocks are shown for the other 17 markets.
+The latest verified paid capture finished Dec 7, 10:34:55 PM PT. The Odds API returned current Kalshi menus for 14 of 15 games. It supplied 28 paired spread and total prices. Earlier paired prices and their clocks are shown for the other 17 markets. At Dec 8, 7:52:19 AM PT, the owner connection required sign-in before a fresh paid request.
 
-[Interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 45 picks with quote and issue times](week-picks.csv) · [Full season ledger](season-fixtures-2026.csv) · [Week 14 challenger issues](week14-challenger-issues.csv) · [Run progress](production-task-dispositions/README.md) · [Validation and progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/validation-and-progress.html)
+[Interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 45 picks with quote and issue times](week-picks.csv) · [Full season ledger](season-fixtures-2026.csv) · [Week 14 challenger issues](week14-challenger-issues.csv) · [Owner executable and command](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-recovery-20261208/README.md) · [Run progress](production-task-dispositions/README.md) · [Validation and progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/validation-and-progress.html)
 
 ## Thursday, December 10
 

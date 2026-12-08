@@ -1,0 +1,13 @@
+{
+  "catalog_terms": 8514,
+  "certified_spreads": 177,
+  "certified_totals": 174,
+  "current_selected_tickers_agree": 382,
+  "exact_fixture_count": 191,
+  "independently_ranked_paired_strikes": 5770,
+  "normalized_selection_complete": true,
+  "private_menu_projection_sha256": "f3de64f1c36967ea6946053175acd4f2bed32016cdfc0f5da7636830c5764395",
+  "scope": "The recovered 191-game menu checkpoint. Current 193-game grading additionally includes Houston\u2013Pittsburgh exact source evidence and earlier Dallas\u2013Seattle observations; those two menus are outside this specific independently reranked seed.",
+  "seed_qualified_executable_sha256": "d1b2d62f902f3160792f1b634c63067511ef3695ba2fcb0e244e9f01296e024f",
+  "unresolved_rival_tickers": 45
+}
