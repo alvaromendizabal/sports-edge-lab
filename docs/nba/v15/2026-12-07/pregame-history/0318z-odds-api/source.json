@@ -1,0 +1,113 @@
+{
+  "calculator_sha256": "ab55b1d0977d4d1d70f6df7d807487833fb1ed596778c2ed66db8c7b4f13c9ab",
+  "calendar": {
+    "finals": 337,
+    "live": 3,
+    "source_utc": "2026-12-08T03:05:18.529392Z",
+    "today": [
+      {
+        "away_score": 110,
+        "away_team": "Miami Heat",
+        "date_pt": "2026-12-07",
+        "game_id": "0022601212",
+        "home_score": 138,
+        "home_team": "Indiana Pacers",
+        "scheduled_start_utc": "2026-12-08T00:00:00Z",
+        "status": "final"
+      },
+      {
+        "away_score": 111,
+        "away_team": "Charlotte Hornets",
+        "date_pt": "2026-12-07",
+        "game_id": "0022601213",
+        "home_score": 110,
+        "home_team": "Toronto Raptors",
+        "scheduled_start_utc": "2026-12-08T00:30:00Z",
+        "status": "live"
+      },
+      {
+        "away_score": 107,
+        "away_team": "Brooklyn Nets",
+        "date_pt": "2026-12-07",
+        "game_id": "0022601214",
+        "home_score": 82,
+        "home_team": "Chicago Bulls",
+        "scheduled_start_utc": "2026-12-08T01:00:00Z",
+        "status": "live"
+      },
+      {
+        "away_score": 88,
+        "away_team": "Golden State Warriors",
+        "date_pt": "2026-12-07",
+        "game_id": "0022601215",
+        "home_score": 86,
+        "home_team": "New Orleans Pelicans",
+        "scheduled_start_utc": "2026-12-08T01:00:00Z",
+        "status": "live"
+      }
+    ]
+  },
+  "conditional_winner_outlooks": 20,
+  "following_week": {
+    "current": 0,
+    "fixtures": 55,
+    "last_known": 0,
+    "missing": 165,
+    "slots": 165
+  },
+  "frozen_pre_tip": 12,
+  "inspected_pairs": 117,
+  "market_slots": 135,
+  "official_census_utc": "2026-12-08T03:05:18.529392Z",
+  "original_selection_sha256": "59650b21adae4db7f4f3c4e13bf0aa65bcfca6dee43dc8102d46a02cec62965a",
+  "production_parent_sha256": "3b077227c4c372bc48f8c025add7d7a10e6019fea53e2d56460b97c2eb2930ab",
+  "scope": "The Odds API / Kalshi, featured and alternate markets; issued selections only",
+  "sealed_utc": "2026-12-08T03:18:18.047696+00:00",
+  "source_credits": 13,
+  "source_receipts": [
+    {
+      "http": 200,
+      "observed_utc": "2026-12-08T03:18:17.031274+00:00",
+      "raw_sha256": "1edd4b0a38a1978c72efe176f1b82444c4efaf0ea52efe7f4e84c40d49e428b3",
+      "route": "sports/basketball_nba/events"
+    },
+    {
+      "http": 200,
+      "observed_utc": "2026-12-08T03:18:17.025278+00:00",
+      "raw_sha256": "1edd4b0a38a1978c72efe176f1b82444c4efaf0ea52efe7f4e84c40d49e428b3",
+      "route": "sports/basketball_nba/events"
+    },
+    {
+      "http": 200,
+      "observed_utc": "2026-12-08T03:18:17.026963+00:00",
+      "raw_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "route": "sports/basketball_nba/events"
+    },
+    {
+      "http": 200,
+      "observed_utc": "2026-12-08T03:18:17.026010+00:00",
+      "raw_sha256": "e1c477d7d639dd66e063ff8ffbccf3b1ab8211bf0c64006f60b7982cba3b38e5",
+      "route": "sports/basketball_nba/odds"
+    },
+    {
+      "http": 200,
+      "observed_utc": "2026-12-08T03:18:17.223393+00:00",
+      "raw_sha256": "626d925bae31fac7303a1c4773af64ee2d1e59d0c6f52682ae734a5909363b15",
+      "route": "sports/basketball_nba/events/c3b57d1696c9a70238a581ec77f73205/odds"
+    },
+    {
+      "http": 200,
+      "observed_utc": "2026-12-08T03:18:17.163035+00:00",
+      "raw_sha256": "260f2840faec5ba1e997b236cebb64b9e2a9b6d8a3dc2a3cce4c786a886dfa34",
+      "route": "sports/basketball_nba/events/d227a4aed470de9d15141e0e5fd3191e/odds"
+    }
+  ],
+  "source_requests": 6,
+  "upcoming": {
+    "current": 6,
+    "fixtures": 41,
+    "last_known": 18,
+    "missing": 99,
+    "slots": 123
+  }
+}
