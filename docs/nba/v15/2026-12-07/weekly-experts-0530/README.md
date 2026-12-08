@@ -33,3 +33,7 @@ The two-game rule picked **187/338 best-observed spreads**, correcting seven mar
 On the October 20 Boston–Detroit selected spread, the two-game rule chose NO on Boston and corrected the market's YES call. It lost a market-correct call on the October 21 Golden State–Lakers spread by choosing NO on the Lakers. The same trace preserves all eleven observed-spread changes. The 54 postseason cards are an independently registered study accompanying this edition. The packaged weekly module computes the first 117 cards.
 
 **Register entry 119, updated disposition.** The paired home-offense/away-defense construction now has NBA grades from the same signed fixture ledger. The FBS opponent-and-venue rating fits still require NBA coefficients and season-held score predictions matching that registration. The local paired postseason replay source SHA-256 is `044fc78d86a6f7f08f181aa441786ae675758e81c1767623a62cd8b9a307a0e9`. Its verification object records the digests of both historical inputs, every current signed decision and the team histories.
+
+## Earlier-season NBA validation of transfer 132
+
+The earlier-season archive and alternate-price study added 907 historical and current scorecards, including 627 on 2026–27. On proven-best NBA spreads the selected sensitivity reached 155/259 versus Kalshi’s 148/259. On earlier subscription spreads it reached 196/340 versus 183/340. The policy previously chosen on 1,071 observed spreads yielded 130/259 and 165/340 on those panels. [All results, historical selections and independent checks](fbs-132-results.md)

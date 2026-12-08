@@ -1,0 +1,35 @@
+{
+  "cards_checked": 907,
+  "original_decision_bits_checked": 420011,
+  "all_freezes_checked": 1854,
+  "nonempty_calibrator_receipts": 1750,
+  "maximum_recomputed_score_gradient": 9.974226572451173e-08,
+  "held_panel_recipe_label_perturbations": 627,
+  "frozen_selector_sensitivity_rows_re_elected": 24,
+  "current_cohorts": 9,
+  "signed_original_parent": "070d2851817606ae418841daf2fe3279c9a109711935794880804e1e3d600223",
+  "examples": {
+    "model_only": {
+      "game_id": "0022600021",
+      "ticker": "KXNBASPREAD-26OCT30HOUDAL-HOU6",
+      "cutoff_utc": "2026-10-30T23:45:00Z",
+      "yes_label": "Houston Rockets -5.5",
+      "no_label": "Dallas Mavericks +5.5",
+      "control_side": "yes",
+      "settled_side": "no",
+      "yes_team": "Houston Rockets",
+      "strike": "5.5"
+    },
+    "kalshi_only": {
+      "game_id": "0022600005",
+      "ticker": "KXNBASPREAD-26OCT21GSWLAL-LAL7",
+      "cutoff_utc": "2026-10-22T01:45:00Z",
+      "yes_label": "Los Angeles Lakers -6.5",
+      "no_label": "Golden State Warriors +6.5",
+      "control_side": "yes",
+      "settled_side": "yes",
+      "yes_team": "Los Angeles Lakers",
+      "strike": "6.5"
+    }
+  }
+}
