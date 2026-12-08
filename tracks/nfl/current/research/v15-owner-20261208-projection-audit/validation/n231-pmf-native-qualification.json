@@ -1,0 +1,16 @@
+{
+  "source_proof_sha256": "59cc957a08611e03de8966b1fe89f09e77cafa50c2d2f5366ff0772ae556a5ef",
+  "checked_utc": "2026-12-08T20:51:55.897730+00:00",
+  "executable_sha256": "dadf580a71b40f2f17716d07bf5a2451e62f70f4d89e0c7eeb4061c6249019df",
+  "bytes": 1660512,
+  "native_cold_seconds": 0.2875007419970643,
+  "native_warm_seconds": 0.3070495989995834,
+  "byte_identical": true,
+  "verified_s3_and_runtime_readback": true,
+  "owner_production_unchanged": true,
+  "exact_public_data_sha256": {
+    "n231-pmf-game-markets.csv": "1423a8e532df2cfaabd725843f8eeafc3cf71b3e17792ee065040f733329179a",
+    "n231-pmf-verification.json": "6bc03bf6f4ba5334bbd7a3a3c85cb2fde2d92bd5a91836cb67d3a02bf3194792",
+    "n231-pmf-scorecards.csv": "99f95fdddad97de5eb4b72d8f570fc192508901a3fb661136111861639ecbf33"
+  }
+}
