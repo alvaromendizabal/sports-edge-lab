@@ -1,0 +1,19 @@
+{
+  "registration": "NBA_V15_CONTINUOUS_120_PRIOR_RECEIVER_V1",
+  "source_register_through": 200,
+  "selected_contracts": 1020,
+  "missing_contracts": 0,
+  "scorecards": 48,
+  "archived_members": 48,
+  "completed_fixtures": 340,
+  "held_decisions": 16320,
+  "coefficient_fits": 24,
+  "base_refits": 0,
+  "independent_original_issues": 0,
+  "proven_predictive_champion": null,
+  "canonical_promotions": 0,
+  "fixture_contract_outcome_identity_checks": 16320,
+  "scorecards_recounted": 48,
+  "forecast_rows_independently_repriced": 49082,
+  "verified_production_run": "20261208T191835.730115Z-6aad3b"
+}

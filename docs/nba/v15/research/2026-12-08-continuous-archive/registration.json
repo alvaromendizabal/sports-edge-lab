@@ -1,0 +1,43 @@
+{
+  "id": "NBA_V15_CONTINUOUS_120_PRIOR_RECEIVER_V1",
+  "upstream_register": [
+    196,
+    197,
+    198,
+    199,
+    200
+  ],
+  "description": "Matched retrospective evaluation on every available 2026–27 winner, spread and total contract closest at or before T−15. All previous published aggregate scores for the cohort are selection-exposed. This is a new finite receiving study, not prospective evidence.",
+  "families": [
+    "catboost",
+    "lightgbm",
+    "pytorch_mlp",
+    "sklearn_extra_trees",
+    "sklearn_hist_gb",
+    "sklearn_linear",
+    "tensorflow_mlp",
+    "xgboost"
+  ],
+  "feature_arm": "BASKETBALL_ONLY",
+  "forecast_horizon_minutes": 120,
+  "variants": [
+    "raw",
+    "calibrated"
+  ],
+  "canonical_source_variant": "{family}:BASKETBALL_ONLY:{variant}; stable SHA-keyed archived point vectors only",
+  "lanes": [
+    "chronological_archive",
+    "recorded_by_t120"
+  ],
+  "feature_gate": "Match archived season, game ID, exact tip, input timestamp at or before tip minus 120 minutes, admissible model lineage, finite score and valid numerical flag. Recorded gate additionally requires actual archived issue and source clocks by T−120. The selected market quote is still at or before T−15.",
+  "score_representation": "Winner uses original home-win probability centered on 0.5, spread and total use predicted margin or sum minus selected strike; orient all eight continuous scores toward the selected YES contract.",
+  "held_methods": [
+    "eight_family_median_vote",
+    "preseason_eight_family_offset",
+    "preseason_team_residual_offset",
+    "preseason_eight_family_and_residual_offset"
+  ],
+  "fit": "Three fixed market-offset ridge-logistic fits for each gate, variant and market using known 2025–26 settlements only. Forecast-dependent fits need at least 32 complete training rows and all 8 live-family values. Residual-only uses available team inputs independent of forecast timing. Missing forecast or fit uses matched Kalshi side. Ridge penalty 8, no hyperparameter search. Monday team residual as NBA receiving implementation of the registered 84-day half-life, shrinkage 8, with earlier witnessed settlements only. No refit of archive members.",
+  "comparison": "All 3 markets independently. Show matched count and directions; return exact receipts, supported counts, raw versus calibrated, refits and claims. Any post-hoc winner is best observed only.",
+  "registration_relative_to_evaluation": "Fixed before locally evaluating any registered challenger on the R9 production checkpoint."
+}
