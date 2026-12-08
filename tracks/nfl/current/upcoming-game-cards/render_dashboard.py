@@ -233,7 +233,13 @@ def write_md(champs,ranked,score,manifest):
 
 def render(data,output):
     global OUT
-    OUT=output;OUT.mkdir(exist_ok=True,parents=True)
+    data=data.resolve();OUT=output.resolve()
+    OUT.mkdir(exist_ok=True,parents=True)
+    if data!=OUT:
+        source_files=[source for source in data.rglob('*') if source.is_file() and OUT not in source.parents and '__pycache__' not in source.parts]
+        for source in source_files:
+            if source.is_file():
+                dest=OUT/source.relative_to(data);dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,dest)
     champs=rows(data/'champion-picks.csv');ranks=rows(data/'rankings.csv');ballots=rows(data/'ranked-game-picks.csv');grade=rows(data/'contract-source-grades.csv')
     old={(r['game_id'],r['market']):r for r in rows(data/'saved-score-model-issues.csv')};score={r['game_id']:r for r in rows(data/'score-projections.csv')};fixture=rows(data/'season-fixture-census.csv');receipt=obj(data/'receipt.json')
     assert len(grade)==579 and len(fixture)==321 and len(ranks)==15
