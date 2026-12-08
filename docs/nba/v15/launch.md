@@ -1,6 +1,19 @@
 # Launch the verified NBA V15 owner
 
-## Current release · December 8, 2026
+## Current R9 release · December 8, 2026
+
+Run these three lines together in the existing NBA SageMaker Space, from any directory. They identify the installed R9 executable by its full SHA-256 and start the registered NBA owner after that exact file passes verification.
+
+```bash
+sha=6097f741fdbe5413461d65364cb52470b5cae5b79c2268c993471cba4f8b8914
+p="$HOME/sports-edge-lab-work/nba/tools/v15/$sha/nba_v15_owner_r1.pyz"
+printf '%s  %s\n' "$sha" "$p" | sha256sum --check --strict - &&
+  /opt/conda/bin/python -I -u "$p" --cores auto --max-workers 42 --max-compute-cost-usd 200
+```
+
+R9 recovers the latest verified checkpoint, refreshes and publishes the available pregame board, and reprices the saved forecasts. It runs the registered winner, spread and total comparisons and publishes one row per official game. The terminal shows the current stage, study, completed/total units and remaining work. Its signed return distinguishes the leaders selected on this season, the earlier-season nominations, and genuinely issued picks. It saves and exits when available work finishes. [R9 qualification and hashes](2026-12-08/release-6097f741fdbe.md) · [All 30 steps and 12 nested studies](2026-12-08/progress-6097f741fdbe.md) · [All games and grades](2026-12-08/games/README.md)
+
+## Prior R7.1 release · December 8, 2026
 
 Run the following in the existing NBA SageMaker Space from any directory. The stable script verifies the prepared R7.1 launcher, executable and qualification receipt before the main run starts.
 
