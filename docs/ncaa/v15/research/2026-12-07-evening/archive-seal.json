@@ -1,0 +1,7 @@
+{
+  "sha256": "7f24ff2841998d8fe38511728357a61a5e9df2eee5fcd1f6d777ea5a8994398f",
+  "bytes": 4312012,
+  "members": 27,
+  "check": "per-member SHA and private cloud round-trip",
+  "sealed_at": "2026-12-08T02:33:34.930047+00:00"
+}
