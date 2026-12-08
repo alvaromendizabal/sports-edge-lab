@@ -1,9 +1,9 @@
 # NCAA Division I women · latest owner return
 
-Published edition for 2026-12-08T15:41:42.764549+00:00 UTC.
+Published edition for 2026-12-08T15:43:07.332757+00:00 UTC.
 
-[2026-12-08](../../owner-runs/ncaaw/20261208T154150443637Z/board-2026-12-08.md) · [2026-12-09](../../owner-runs/ncaaw/20261208T154150443637Z/board-2026-12-09.md) · [2026-12-10](../../owner-runs/ncaaw/20261208T154150443637Z/board-2026-12-10.md) · [2026-12-11](../../owner-runs/ncaaw/20261208T154150443637Z/board-2026-12-11.md) · [2026-12-12](../../owner-runs/ncaaw/20261208T154150443637Z/board-2026-12-12.md) · [2026-12-13](../../owner-runs/ncaaw/20261208T154150443637Z/board-2026-12-13.md) · [2026-12-14](../../owner-runs/ncaaw/20261208T154150443637Z/board-2026-12-14.md) · [2026-12-15](../../owner-runs/ncaaw/20261208T154150443637Z/board-2026-12-15.md)
+[2026-12-08](../../owner-runs/ncaaw/20261208T154313870858Z/board-2026-12-08.md) · [2026-12-09](../../owner-runs/ncaaw/20261208T154313870858Z/board-2026-12-09.md) · [2026-12-10](../../owner-runs/ncaaw/20261208T154313870858Z/board-2026-12-10.md) · [2026-12-11](../../owner-runs/ncaaw/20261208T154313870858Z/board-2026-12-11.md) · [2026-12-12](../../owner-runs/ncaaw/20261208T154313870858Z/board-2026-12-12.md) · [2026-12-13](../../owner-runs/ncaaw/20261208T154313870858Z/board-2026-12-13.md) · [2026-12-14](../../owner-runs/ncaaw/20261208T154313870858Z/board-2026-12-14.md) · [2026-12-15](../../owner-runs/ncaaw/20261208T154313870858Z/board-2026-12-15.md)
 
-[Validation scorecard](../../owner-runs/ncaaw/20261208T154150443637Z/README.md) · [Picks and original issue clocks](../../owner-runs/ncaaw/20261208T154150443637Z/week.csv) · [Full-season fixture ledger](../../owner-runs/ncaaw/20261208T154150443637Z/fixtures.csv.gz) · [Verified publication](../../owner-runs/ncaaw/20261208T154150443637Z/publication.json)
+[Validation scorecard](../../owner-runs/ncaaw/20261208T154313870858Z/README.md) · [Picks and original issue clocks](../../owner-runs/ncaaw/20261208T154313870858Z/week.csv) · [Full-season fixture ledger](../../owner-runs/ncaaw/20261208T154313870858Z/fixtures.csv.gz) · [Verified publication](../../owner-runs/ncaaw/20261208T154313870858Z/publication.json)
 
-[All eight days with picks, quote times and original issues](../../owner-runs/ncaaw/20261208T154150443637Z/picks-with-times.md)
+[All eight days with picks, quote times and original issues](../../owner-runs/ncaaw/20261208T154313870858Z/picks-with-times.md)
