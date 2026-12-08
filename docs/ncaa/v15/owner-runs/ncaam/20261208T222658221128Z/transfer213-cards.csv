@@ -1,0 +1,82 @@
+league,market,policy,subset,correct,graded,kalshi_correct,model_only,kalshi_only,wilson_low,wilson_high,signal_direct,direct_correct,direct_kalshi,missing_from_all_finals,extra_correct_for70,original_receiving_issues
+ncaam,winner,prior price intercept,observed,1052,1454,1054,17,19,0.699966,0.7458987,0,0,0,560,0,0
+ncaam,winner,prior price intercept,exact,584,818,586,7,9,0.6820234,0.7438495,0,0,0,1196,0,0
+ncaam,winner,prior price intercept,certified,584,818,586,7,9,0.6820234,0.7438495,0,0,0,1196,0,0
+ncaam,winner,score probability,observed,1006,1454,1054,119,167,0.6676724,0.7150852,1338,918,966,560,12,0
+ncaam,winner,score probability,exact,550,818,586,60,96,0.6394673,0.7036646,768,515,551,1196,23,0
+ncaam,winner,score probability,certified,550,818,586,60,96,0.6394673,0.7036646,768,515,551,1196,23,0
+ncaam,winner,archive-family mean,observed,1056,1454,1054,8,6,0.7027807,0.7485716,91,69,67,560,0,0
+ncaam,winner,archive-family mean,exact,588,818,586,7,5,0.6870501,0.748557,74,56,54,1196,0,0
+ncaam,winner,archive-family mean,certified,588,818,586,7,5,0.6870501,0.748557,74,56,54,1196,0,0
+ncaam,winner,two-family median,observed,1054,1454,1054,6,6,0.7013732,0.7472353,86,65,65,560,0,0
+ncaam,winner,two-family median,exact,586,818,586,5,5,0.6845362,0.7462038,70,52,52,1196,0,0
+ncaam,winner,two-family median,certified,586,818,586,5,5,0.6845362,0.7462038,70,52,52,1196,0,0
+ncaam,winner,three-family median,observed,1052,1454,1054,5,7,0.699966,0.7458987,86,63,65,560,0,0
+ncaam,winner,three-family median,exact,583,818,586,4,7,0.6807674,0.742672,70,49,52,1196,0,0
+ncaam,winner,three-family median,certified,583,818,586,4,7,0.6807674,0.742672,70,49,52,1196,0,0
+ncaam,winner,four-family median,observed,1054,1454,1054,7,7,0.7013732,0.7472353,86,65,65,560,0,0
+ncaam,winner,four-family median,exact,586,818,586,6,6,0.6845362,0.7462038,70,52,52,1196,0,0
+ncaam,winner,four-family median,certified,586,818,586,6,6,0.6845362,0.7462038,70,52,52,1196,0,0
+ncaam,winner,weekly score,observed,1062,1454,1054,20,12,0.7070047,0.7525788,1158,831,825,560,0,0
+ncaam,winner,weekly score,exact,589,818,586,11,8,0.6883075,0.7497332,688,486,484,1196,0,0
+ncaam,winner,weekly score,certified,589,818,586,11,8,0.6883075,0.7497332,688,486,484,1196,0,0
+ncaam,winner,weekly family,observed,1060,1454,1054,21,15,0.7055964,0.7512434,91,65,67,560,0,0
+ncaam,winner,weekly family,exact,589,818,586,12,9,0.6883075,0.7497332,74,53,54,1196,0,0
+ncaam,winner,weekly family,certified,589,818,586,12,9,0.6883075,0.7497332,74,53,54,1196,0,0
+ncaam,winner,weekly joint,observed,1062,1454,1054,20,12,0.7070047,0.7525788,1169,840,834,560,0,0
+ncaam,winner,weekly joint,exact,589,818,586,11,8,0.6883075,0.7497332,698,494,492,1196,0,0
+ncaam,winner,weekly joint,certified,589,818,586,11,8,0.6883075,0.7497332,698,494,492,1196,0,0
+ncaam,spread,prior price intercept,observed,792,1541,854,199,261,0.4889939,0.5388407,0,0,0,473,287,0
+ncaam,spread,prior price intercept,exact,616,1189,671,146,201,0.4896683,0.5463801,0,0,0,825,217,0
+ncaam,spread,prior price intercept,certified,107,198,100,47,40,0.470878,0.6083922,0,0,0,1816,32,0
+ncaam,spread,score probability,observed,812,1541,854,310,352,0.5019666,0.5517606,1410,744,786,473,267,0
+ncaam,spread,score probability,exact,625,1189,671,219,265,0.497232,0.5539064,1080,572,618,825,208,0
+ncaam,spread,score probability,certified,101,198,100,36,35,0.4409442,0.5788733,154,80,79,1816,38,0
+ncaam,spread,archive-family mean,observed,857,1541,854,17,14,0.5312169,0.5807687,82,48,45,473,222,0
+ncaam,spread,archive-family mean,exact,674,1189,671,16,13,0.5385272,0.594768,77,47,44,825,159,0
+ncaam,spread,archive-family mean,certified,100,198,100,9,9,0.4359795,0.5739293,52,28,28,1816,39,0
+ncaam,spread,two-family median,observed,859,1541,854,16,11,0.5325189,0.5820559,77,48,43,473,220,0
+ncaam,spread,two-family median,exact,674,1189,671,14,11,0.5385272,0.594768,72,45,42,825,159,0
+ncaam,spread,two-family median,certified,100,198,100,8,8,0.4359795,0.5739293,48,27,27,1816,39,0
+ncaam,spread,three-family median,observed,858,1541,854,14,10,0.5318679,0.5814123,77,47,43,473,221,0
+ncaam,spread,three-family median,exact,673,1189,671,12,10,0.5376825,0.593936,72,44,42,825,160,0
+ncaam,spread,three-family median,certified,99,198,100,6,7,0.4310216,0.5689784,48,26,27,1816,40,0
+ncaam,spread,four-family median,observed,860,1541,854,18,12,0.53317,0.5826995,77,49,43,473,219,0
+ncaam,spread,four-family median,exact,675,1189,671,16,12,0.539372,0.5955998,72,46,42,825,158,0
+ncaam,spread,four-family median,certified,100,198,100,9,9,0.4359795,0.5739293,48,27,27,1816,39,0
+ncaam,spread,weekly score,observed,877,1541,854,178,155,0.5442447,0.5936335,1211,703,668,473,202,0
+ncaam,spread,weekly score,exact,690,1189,671,130,111,0.5520538,0.608068,932,550,525,825,143,0
+ncaam,spread,weekly score,certified,108,198,100,29,21,0.4758913,0.6132876,153,85,79,1816,31,0
+ncaam,spread,weekly family,observed,875,1541,854,185,164,0.5429412,0.5923478,82,48,45,473,204,0
+ncaam,spread,weekly family,exact,687,1189,671,134,118,0.549516,0.6055759,77,46,44,825,146,0
+ncaam,spread,weekly family,certified,108,198,100,30,22,0.4758913,0.6132876,52,29,28,1816,31,0
+ncaam,spread,weekly joint,observed,875,1541,854,177,156,0.5429412,0.5923478,1211,701,668,473,204,0
+ncaam,spread,weekly joint,exact,690,1189,671,130,111,0.5520538,0.608068,932,550,525,825,143,0
+ncaam,spread,weekly joint,certified,108,198,100,29,21,0.4758913,0.6132876,153,85,79,1816,31,0
+ncaam,total,prior price intercept,observed,840,1605,881,306,347,0.4989032,0.5477142,0,0,0,409,284,0
+ncaam,total,prior price intercept,exact,651,1206,680,212,241,0.5115894,0.5677598,0,0,0,808,194,0
+ncaam,total,prior price intercept,certified,87,189,99,42,54,0.3907565,0.5314594,0,0,0,1825,46,0
+ncaam,total,score probability,observed,875,1605,881,318,324,0.520731,0.569396,1464,792,798,409,249,0
+ncaam,total,score probability,exact,655,1206,680,221,246,0.5149111,0.5710506,1101,591,616,808,190,0
+ncaam,total,score probability,certified,108,189,99,43,34,0.5001454,0.639866,168,96,87,1825,25,0
+ncaam,total,archive-family mean,observed,878,1605,881,20,23,0.5226041,0.5712522,83,42,45,409,246,0
+ncaam,total,archive-family mean,exact,675,1206,680,16,21,0.5315385,0.5874854,76,37,42,808,170,0
+ncaam,total,archive-family mean,certified,95,189,99,5,9,0.4320241,0.5731615,20,10,14,1825,38,0
+ncaam,total,two-family median,observed,879,1605,881,20,22,0.5232286,0.5718709,78,40,42,409,245,0
+ncaam,total,two-family median,exact,676,1206,680,16,20,0.5323707,0.5883063,71,35,39,808,169,0
+ncaam,total,two-family median,certified,95,189,99,5,9,0.4320241,0.5731615,20,10,14,1825,38,0
+ncaam,total,three-family median,observed,879,1605,881,19,21,0.5232286,0.5718709,78,40,42,409,245,0
+ncaam,total,three-family median,exact,675,1206,680,15,20,0.5315385,0.5874854,71,34,39,808,170,0
+ncaam,total,three-family median,certified,95,189,99,5,9,0.4320241,0.5731615,20,10,14,1825,38,0
+ncaam,total,four-family median,observed,880,1605,881,20,21,0.5238531,0.5724895,78,41,42,409,244,0
+ncaam,total,four-family median,exact,676,1206,680,16,20,0.5323707,0.5883063,71,35,39,808,169,0
+ncaam,total,four-family median,certified,95,189,99,5,9,0.4320241,0.5731615,20,10,14,1825,38,0
+ncaam,total,weekly score,observed,842,1605,881,203,242,0.5001492,0.5489544,1258,654,688,409,282,0
+ncaam,total,weekly score,exact,645,1206,680,130,165,0.5066092,0.5628214,951,505,532,808,200,0
+ncaam,total,weekly score,certified,101,189,99,31,29,0.4633006,0.6041123,156,86,82,1825,32,0
+ncaam,total,weekly family,observed,850,1605,881,140,171,0.5051349,0.5539138,83,48,45,409,274,0
+ncaam,total,weekly family,exact,651,1206,680,87,116,0.5115894,0.5677598,76,45,42,808,194,0
+ncaam,total,weekly family,certified,97,189,99,22,24,0.4424186,0.5835094,20,14,14,1825,36,0
+ncaam,total,weekly joint,observed,840,1605,881,202,243,0.4989032,0.5477142,1258,652,688,409,284,0
+ncaam,total,weekly joint,exact,645,1206,680,130,165,0.5066092,0.5628214,951,505,532,808,200,0
+ncaam,total,weekly joint,certified,101,189,99,31,29,0.4633006,0.6041123,156,86,82,1825,32,0
