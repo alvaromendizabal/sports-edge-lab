@@ -71,6 +71,9 @@ def run(seed,quotes,output,assets,ledger,extra=()):
                             side=rec['side']=='YES';rec.update(selected_team=s['away'] if side else s['home'],selected_ticker=s['team_a_ticker' if side else 'team_b_ticker'])
                         rec.update(nominal_target_utc=s['target_utc'],effective_decision_utc=s['quote_utc'],signed_seconds_from_target=s['signed_seconds_from_target'],source_sha256=s['source_sha256'])
                     result['closest-team-'+suffix+'.csv'].append(rec)
+            panel.details.clear();del panel
+            import gc
+            gc.collect()
             print('NFL_PROGRESS '+json.dumps(dict(name='Compare separate paid team YES offers by actual time',done=list(WINDOWS).index(h)+1,total=4)),flush=True)
     for name,values in result.items():
         if values:

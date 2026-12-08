@@ -105,6 +105,9 @@ def run(data,assets,ranking,ledger,output,strategy='nearest'):
                     result[key.replace('cutoffs-',strategy+'-')].extend(values)
                 result[strategy+'-archived-roster.csv'].append(dict(horizon=h,market=m,registered_archived=len(archives[m][1]),
                     same_source_and_time_fixtures=eligible,policies_evaluated=len(panel.config),fixtures=len(rows)))
+                panel.details.clear();del panel
+                import gc
+                gc.collect()
                 n+=1;print('NFL_PROGRESS '+json.dumps(dict(name='Rank closest-pregame model and policy cohorts',done=n,total=len(WINDOWS)*len(MARKETS))),flush=True)
     for name,rows in result.items():
         if rows:save(output/name,rows)
