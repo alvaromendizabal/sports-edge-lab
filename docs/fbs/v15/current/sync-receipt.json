@@ -1,5 +1,5 @@
 {
-  "bundle_sha256": "bc0799eddee4f25677f23aa87e92e8cbf12a0cf2c3a9f715b522ac0ce4ae4e22",
+  "bundle_sha256": "3cd6df6c67413dea1272a24617b31514884c04f8fc70e817d785ad5bfbfdebfe",
   "files": {
     "README.md": {
       "bytes": 947,
@@ -11,7 +11,7 @@
     },
     "all-upcoming.csv": {
       "bytes": 49478,
-      "sha256": "70e0face7090c028c3da383b67b82e2ebdf9922842f1a2d30784f4d851326f6c"
+      "sha256": "598377205fec0e4d62372a81503925fb671c39df0eec4f29fcf9f123204e0d89"
     },
     "archive-earlier-single-choice.json": {
       "bytes": 31707,
@@ -99,7 +99,7 @@
     },
     "early-publication.json": {
       "bytes": 227,
-      "sha256": "09e57f7eb86f8f3513657bdcae70e019d9a8bd23c715832aeeed1986b5f38f6a"
+      "sha256": "3d7050d1b5c511fafb89c154636afb713cbef867fef431a3304e3f884fadc95b"
     },
     "family-routing-registration.json": {
       "bytes": 7325,
@@ -187,11 +187,11 @@
     },
     "kalshi-provider-pregame.csv": {
       "bytes": 60965,
-      "sha256": "e206e49f748d091c5caba72194cc70c69410d3bce0faf2a63ec2db2808b40b67"
+      "sha256": "47221b8da0ee78d6488e887960c2ea31eaf38075510f2fccab5e73dd8505970d"
     },
     "latest-pregame-models.json": {
       "bytes": 150137,
-      "sha256": "e5d646cf152832e25f2085f6bee0462dd23feabb96409101ead8b6f30a73e38b"
+      "sha256": "d75de57789d879115ccd5446d6b9aaa4ac8e665f5e27f2a34c40ed65d88a721a"
     },
     "legacy-distributions-by-release.csv": {
       "bytes": 8516,
@@ -215,7 +215,7 @@
     },
     "native-only-README.md": {
       "bytes": 7763,
-      "sha256": "d7b38e3d0856ca5d117f193dd6cb56fa1689f53d598540d0b9f26180f71e00cb"
+      "sha256": "417dad3e34d9d4044e4f8e6b2a72c9d697d8a93b9feed15e569423a56c12c4d4"
     },
     "native-only-coverage.csv": {
       "bytes": 849,
@@ -255,7 +255,7 @@
     },
     "postseason-and-upcoming.csv": {
       "bytes": 20534,
-      "sha256": "5da0305bbb73e420b60dd5f764425fddf57c6c6fad9d3ac121ebed85bd88c4c6"
+      "sha256": "5cc1924267a85111e484bc160d1988f3ed2c4a8bde7587f6f35076bea25d66bc"
     },
     "postseason-registration.json": {
       "bytes": 5752,
@@ -298,8 +298,8 @@
       "sha256": "36986be27f5f63de7e96f5f061cc16d75869dd37200a9e41e94aa2b541418449"
     },
     "provider-only-sources.json": {
-      "bytes": 843,
-      "sha256": "03ca7a54fd7e7b3e46b817768b21787063ecbf37e8ed788e670a477f211ac8e6"
+      "bytes": 841,
+      "sha256": "ba5a25b1f24a0bfefc918feb2dd60836456eeb941e00782e680d448f697d7c45"
     },
     "provider-rival-quotes.csv.gz": {
       "bytes": 30391,
@@ -327,7 +327,7 @@
     },
     "schedule-sources.json": {
       "bytes": 11073,
-      "sha256": "07d410913cb4b31c0e7560f3ef0f4acd2ebcadfc62af9a6feef9c71020a6e518"
+      "sha256": "8966347d7a6a33b884cf4821342462ba33336db865a4ad71bf11dd699c5e912e"
     },
     "score-transport-registration.json": {
       "bytes": 5976,
@@ -343,7 +343,7 @@
     },
     "season.csv": {
       "bytes": 709838,
-      "sha256": "568817614fc2d5f97d463d44261894ddbd809d0dda6482184501f909afda8cd8"
+      "sha256": "c47b0f31bdc990daa2cebb351a3def45e1eb87b46523207db3911c51c7d5d506"
     },
     "shadow-fallback-summary.json": {
       "bytes": 7176,
@@ -363,7 +363,7 @@
     },
     "subscribed-week.csv": {
       "bytes": 2428,
-      "sha256": "da21771b521f205f1b91cfb5344ffe523d65bbb56df3572148999305daecad65"
+      "sha256": "b6ee999b6ef415e06010f81e18e6c57121c19e1229ad0b2a6d1b75880aedfe3b"
     },
     "subscription-evidence.json": {
       "bytes": 1227,
@@ -578,9 +578,9 @@
       "sha256": "b5f4b7c4c5dce5d25c912579bef337e35708af74289601eadb1f57a588726e37"
     }
   },
-  "manifest_sha256": "97a75dd7a68b3216dc3d1c45dd3da27987f88c0a8564f00ad7c22fcdf7f17c0f",
+  "manifest_sha256": "c85841f658545c9165292b3376e7ade6b445a94e9bdbfd3772b2066b9e7a6e6c",
   "owner_version": "V170",
-  "source_as_of_utc": "2026-12-08T03:48:36.034522+00:00",
+  "source_as_of_utc": "2026-12-08T04:18:04.989416+00:00",
   "verified_production_public_members": 144,
-  "verified_utc": "2026-12-08T03:48:36.034522+00:00"
+  "verified_utc": "2026-12-08T04:18:04.989416+00:00"
 }

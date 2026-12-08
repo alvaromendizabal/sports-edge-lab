@@ -19,7 +19,7 @@ The December 7 research edition includes 901 completed games, 41 named upcoming 
 
 [Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
 
-As of December 07, 07:48 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 08:18 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Price evidence | Fixed model | Highest observed | Leader on matched | Kalshi on matched |
 |---|---|---:|---:|---:|---:|
