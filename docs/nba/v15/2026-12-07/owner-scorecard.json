@@ -2,11 +2,11 @@
   "day": "2026-12-07",
   "official_finals": 336,
   "production_report_as_of_utc": "2026-12-07T23:23:09.623554Z",
-  "report_as_of_utc": "2026-12-08T00:16:19Z",
+  "report_as_of_utc": "2026-12-08T00:30:13Z",
   "return_sha256": "c4d44a7371260947a2d2c9f101878626cbb05461eb4be01517795799efb6f805",
   "run_id": "20261207T232225.266007Z-b5cbad",
   "scope_note": "The 23:22 UTC production scorecard certified spreads on 257 fixtures and totals on 248 within the original three native series (winner, spread and total). A second full-game total series and terminal winning-margin spreads add 44,164 comparable listings. The expanded exact-T−15 audit covers 65,668 strikes across 336 completed games. The following primary-series percentages retain their original denominators.",
-  "scorecard_sha256": "0bb9a97c2cfabaf60b8fa0eeb82bc07a3acce3216e0c7b4188363da655dee75d",
+  "scorecard_sha256": "8a8e82d9eb465568fd4ff3ead1e8af7cdfb621b8040efb1efda78f1dc71e4529",
   "scores": [
     {
       "additional_correct_for_70pct": "36",
@@ -277,5 +277,62 @@
       },
       "wrong": 116
     }
-  ]
+  ],
+  "expanded_native_review": {
+    "target_rows": 1680,
+    "official_finals": 336,
+    "listed_strikes": 65668,
+    "exact_pairs": 16259,
+    "source_seal_sha256": "3c0e872c735bf1d6c24591e70e78e271c52111f2c6b93b6d6c53fd3c9bb44ed4",
+    "independent_science_sha256": "baafaadb8b1c5fca4ffa3324b7be6eb40bc72c79c6c1a1cb75139918f5bd11d5",
+    "comparisons": [
+      {
+        "Target": "Winner",
+        "Best tested": "230/336 (68.5%)",
+        "Matched Kalshi": "223/336",
+        "Direct / fallback": "110 / 226",
+        "Model-only / market-only": "17 / 10",
+        "Correct still needed for 70%": "6"
+      },
+      {
+        "Target": "Spread · proven best",
+        "Best tested": "153/258 (59.3%)",
+        "Matched Kalshi": "147/258",
+        "Direct / fallback": "258 / 0",
+        "Model-only / market-only": "60 / 54",
+        "Correct still needed for 70%": "28"
+      },
+      {
+        "Target": "Spread · best observed",
+        "Best tested": "195/336 (58.0%)",
+        "Matched Kalshi": "182/336",
+        "Direct / fallback": "336 / 0",
+        "Model-only / market-only": "82 / 69",
+        "Correct still needed for 70%": "41"
+      },
+      {
+        "Target": "Total · proven best",
+        "Best tested": "74/126 (58.7%)",
+        "Matched Kalshi": "72/126",
+        "Direct / fallback": "126 / 0",
+        "Model-only / market-only": "30 / 28",
+        "Correct still needed for 70%": "15"
+      },
+      {
+        "Target": "Total · best observed",
+        "Best tested": "200/336 (59.5%)",
+        "Matched Kalshi": "192/336",
+        "Direct / fallback": "110 / 226",
+        "Model-only / market-only": "28 / 20",
+        "Correct still needed for 70%": "36"
+      }
+    ],
+    "base_correct_by_table_row": [
+      220,
+      145,
+      180,
+      70,
+      180
+    ]
+  }
 }

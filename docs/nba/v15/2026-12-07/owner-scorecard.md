@@ -1,5 +1,23 @@
 # NBA scorecard · 2026-12-07 Pacific
 
+## Corrected full-season results at exact T−15
+
+Across 336 completed 2026–27 games, two additional economically equivalent series brought the native menu to **65,668 strikes**. Historical sources verified **16,259** paired purchase asks at exactly 15 minutes before scheduled tip. All 336 games have a matched winner, spread and total. The smaller gross payout was maximized across both sides, with no floor or cap. The spread was proven best in 258 fixtures and the total in 126. Comparisons selected after inspecting the season are retrospective.
+
+| Target | Best tested | Matched Kalshi | Direct / fallback | Model-only / market-only | Correct still needed for 70% |
+|---|---:|---:|---:|---:|---:|
+| Winner | 230/336 (68.5%) | 223/336 | 110 / 226 | 17 / 10 | 6 |
+| Spread · proven best | 153/258 (59.3%) | 147/258 | 258 / 0 | 60 / 54 | 28 |
+| Spread · best observed | 195/336 (58.0%) | 182/336 | 336 / 0 | 82 / 69 | 41 |
+| Total · proven best | 74/126 (58.7%) | 72/126 | 126 / 0 | 30 / 28 | 15 |
+| Total · best observed | 200/336 (59.5%) | 192/336 | 110 / 226 | 28 / 20 | 36 |
+
+Five best-observed total contracts changed when the alternate series entered the menu. The best-observed spread contract stayed the same in every fixture. Exact paired quotes covered 672/672 winner contracts, 6,904/11,760 spread contracts and 8,683/53,236 totals. Missing or bounded quotes still leave 164 spread rivals and 11,905 total rivals capable of changing first place. The base model scored 220/336 on winners, 145/258 and 180/336 on proven and observed spreads, and 70/126 and 180/336 on proven and observed totals. The held decisions provide no new independently issued grades.
+
+[Every official game](all-games.md) · [All 65,668 strikes and payout ranks](exact-cutoff-strikes.csv.gz) · [1,680 selected or unresolved target rows](expanded-exact-cutoff-contracts.csv.gz) · [Matched winners, spreads and totals](expanded-matched-scorecard.csv) · [Season coverage](season-market-coverage.csv) · [Independent payout and settlement replay](exact-cutoff-rank-audit.json) · [Studio vs. independent source comparison](expanded-studio-reconciliation.json)
+
+### Earlier verified production scorecard
+
 **Primary-series production scorecard.** The 23:22 UTC production scorecard certified spreads on 257 fixtures and totals on 248 within the original three native series (winner, spread and total). A second full-game total series and terminal winning-margin spreads add 44,164 comparable listings. The expanded exact-T−15 audit covers 65,668 strikes across 336 completed games. The following primary-series percentages retain their original denominators. [Dated market-scope review](README.md#native-market-coverage-and-picks)
 
 Verified production return as of 2026-12-07T23:23:09.623554Z. [Live pregame board](upcoming.md) · [Immutable return](../owner-runs/20261207T232225.266007Z-b5cbad/README.md)
