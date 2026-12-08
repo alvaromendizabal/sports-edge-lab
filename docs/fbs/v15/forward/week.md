@@ -38,3 +38,6 @@ The latest verified pick uses the newest eligible pregame price. The subscriptio
 
 [Every upcoming fixture and market, both source times and missing reason](pregame-20261208T020905Z-kalshi/all-upcoming.csv) · [This week as CSV](pregame-20261208T020905Z-kalshi/week.csv) · [Source counts](pregame-20261208T020905Z-kalshi/source-summary.json) · [Weekly target and decision evidence](pregame-20261208T020905Z-kalshi/weekly-issues.json)
 
+The subscription matched all 41 named fixtures and returned no two-sided live markets. Its saved observations support 41 winner picks, five spreads and one total. All 48 source checks completed. A separate NCAA and ESPN schedule check at 6:13 p.m. Pacific confirmed all 48 upcoming fixtures and postseason slots.
+
+[48 dated provider request receipts](pregame-20261208T020905Z-kalshi/source-requests.csv) · [Team-by-team schedule reconciliation](../research/v169-provider-validation/forward-fixture-recheck.json)
