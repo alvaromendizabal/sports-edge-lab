@@ -9,12 +9,22 @@
   "latest_refresh": {
     "announced": 6087,
     "board": 319,
+    "certified_and_best_observed_native": {
+      "spread_certified": 198,
+      "spread_observed": 1189,
+      "total_certified": 189,
+      "total_observed": 1206,
+      "winner_verified": 1548
+    },
     "finals": 2014,
     "fresh": {
       "spread": 29,
       "total": 43,
       "winner": 37
     },
+    "fresh_quote_range_utc": [
+      "2026-12-08T05:36:17Z"
+    ],
     "matched_current_games": 43,
     "missing_current_or_prior_price": {
       "spread": 269,
@@ -26,6 +36,13 @@
       "spread": 1,
       "winner": 50
     },
+    "provider_graded_counts": {
+      "spread": 1133,
+      "total": 1380,
+      "winner": 1250
+    },
+    "provider_selected": 3763,
+    "provider_specific_gaps": 2279,
     "quote_credits": 190,
     "requests": {
       "bulk": 1,
@@ -47,12 +64,37 @@
     "source_owner": "20261208T053311708984Z",
     "source_owner_archive_sha256": "18055a9209c58be02ec849716aa8e837a8d07e7b0067d9812c6b0c76f20e959d",
     "unbound_events": [],
-    "upcoming": 299
+    "upcoming": 299,
+    "upcoming_counts": {
+      "spread": {
+        "missing_pick": 269,
+        "priced": 30
+      },
+      "total": {
+        "missing_pick": 256,
+        "priced": 43
+      },
+      "winner": {
+        "only_unpriced": 212,
+        "priced": 87
+      }
+    },
+    "verified_schedule_witnesses": {
+      "distinct_source_bodies": 124,
+      "native_grades_added": 0,
+      "unique_fixtures": 140
+    },
+    "verified_weekly_slots": {
+      "fresh_price_and_issue_clocks": 109,
+      "issued_sides": 426,
+      "retained_previously_published_price_and_issue_clocks": 99,
+      "specific_missing_inputs": 531
+    }
   },
   "league": "ncaam",
-  "owner_run_id": "20261208T042025621143Z",
-  "source_owner_archive_sha256": "cdfc0f4bc4854064d41c0fb6b1bd371276080d0dc2ddea8fb76e4f47e4837dd6",
-  "source_receipts_sha256": "ee609182d50902c3f922f0bb89b94cc58f13d1e27c9a10dc1bcaee88f8faa788",
+  "owner_run_id": "20261208T053311708984Z",
+  "source_owner_archive_sha256": "18055a9209c58be02ec849716aa8e837a8d07e7b0067d9812c6b0c76f20e959d",
+  "source_receipts_sha256": "8a59231cd96d04442d133f10a4dbb8b3ba6500c0d3a6eb6ae11eca89a4df5969",
   "status": {
     "completed": 20,
     "upcoming": 299
@@ -61,16 +103,13 @@
   "upcoming_counts": {
     "spread": {
       "missing_pick": 269,
-      "only_unpriced": 0,
       "priced": 30
     },
     "total": {
       "missing_pick": 256,
-      "only_unpriced": 0,
       "priced": 43
     },
     "winner": {
-      "missing_pick": 0,
       "only_unpriced": 212,
       "priced": 87
     }
