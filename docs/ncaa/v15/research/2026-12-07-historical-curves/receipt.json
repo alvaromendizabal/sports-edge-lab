@@ -1,0 +1,38 @@
+{
+  "source_archives": {
+    "regular": "2f02db5c512fba755d4e4a9441f07ca3101fecf824bf1dac68a14da4903bcc64",
+    "tournament": "9c5ea84bd9cf3a9f780286608138c91fdfb377c77ab939487a867d59c6967bc8"
+  },
+  "prior_recap_archive_sha256": "741c961e84297a70014e31e907c214b2e2660013906513db550f01b0dc1cc3d4",
+  "receiver_sha256": "fe6e5405e66bfaa8937b3c8eeb75f1d404073f14e73f23df1e18ead18f90cc32",
+  "scores_by_scope": [
+    {
+      "league": "ncaam",
+      "season": "2024-25",
+      "games": 0,
+      "latest_prior_source": ""
+    },
+    {
+      "league": "ncaam",
+      "season": "2025-26",
+      "games": 65,
+      "latest_prior_source": "2025-04-08T10:57:03Z"
+    },
+    {
+      "league": "ncaaw",
+      "season": "2024-25",
+      "games": 0,
+      "latest_prior_source": ""
+    },
+    {
+      "league": "ncaaw",
+      "season": "2025-26",
+      "games": 54,
+      "latest_prior_source": "2025-04-07T17:08:09Z"
+    }
+  ],
+  "policy_decisions": 2280,
+  "cards": 120,
+  "missing_games_and_markets": 2565,
+  "new_api_requests": 0
+}

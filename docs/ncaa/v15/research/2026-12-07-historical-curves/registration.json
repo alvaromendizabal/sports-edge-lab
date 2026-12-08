@@ -1,0 +1,14 @@
+{
+  "id": "NCAA_V15_HISTORICAL_ALTERNATE_CURVE_EXTERNAL_REPLAY_R1",
+  "purpose": "Measure whether the published alternate-strike methods travel to an earlier NCAA season on the identical matched Kalshi contracts, with separate men's and women's estimates. Reuse frozen source responses and existing graded cohorts. Previous overall 2026–27 results, aggregate prior-season coverage and score-rule outcomes were public before registration.",
+  "prior_studies": [
+    "2026-12-07-regular-season",
+    "2026-12-07 historical-tournament",
+    "2026-12-07-alternate-lines"
+  ],
+  "source_scope": "All fixtures in the six previously registered regular-season comparison dates and both prior-season tournaments wherever signed quote evidence and numeric results exist. Classify by division/season/cohort/market. Do not pool regular season and tournament results for ranking. Retain absent data and report every game–market.",
+  "methods": "Reprice four previously registered recipes: fixed alternate-line curve, adaptive alternate-line curve, and each blended equally with the selected-market probability. Use only authenticated The Odds API historical Kalshi responses. Reopen each selected target and replay the curve on same-update opposing sibling terms. Wins use the alternative spread strikes at zero. Spreads and totals omit the selected threshold. Native identity, orientation, quote time, schedule and settlement restrictions carry over. Strictly no promotion or new owner policy from these diagnostics.",
+  "scale": "Estimate a separate spread/total scale for each division from verified, score-bearing tournament recaps dated before the start of the season being evaluated, using the existing MAD/log(3) formula and both signs for margins. Require at least 20 distinct games. Do not use 2025–26 or 2026–27 outcomes to estimate the 2025–26 scale. If a timely scale or sibling pair is unavailable, report the shorter-price fallback with specific reason.",
+  "cohorts": "Show the matched control denominator (including all fallbacks), direct support, direct and matched accuracy, model-only and Kalshi-only correct, uncertainty and required improvement for 70%. Forecasts are retrospective with no as-issued side created. Keep native exact-T−15 evidence separate from earlier provider snapshots.",
+  "secondary": "For each previously sealed native historical target, only grade if market identity and cutoff match the held raw snapshot; never relabel as exact based on a provider observation. Test paired control on original eligible row only. Preserve prior source hashes and weather/other sport-independent inputs unchanged."
+}

@@ -1,40 +1,34 @@
 {
   "verified_production_returns": {
     "ncaam": {
-      "run_id": "20261208T042025621143Z",
-      "archive_sha256": "cdfc0f4bc4854064d41c0fb6b1bd371276080d0dc2ddea8fb76e4f47e4837dd6",
-      "verified_archive_members": 4439,
-      "source_files_verified_on_cold_restore": 89914,
+      "run_id": "20261208T053311708984Z",
+      "archive_sha256": "18055a9209c58be02ec849716aa8e837a8d07e7b0067d9812c6b0c76f20e959d",
+      "verified_archive_members": 4549,
       "announced": 6087,
       "finals": 2014,
-      "github_readback": "c28055ab311afc2dd15206d3110f65e1de5b415f",
-      "verified_public_files_including_receipt": 22,
       "provider_tasks": {
         "completed": 1945,
         "total": 1945,
-        "reused": 1899,
+        "reused": 1900,
         "failed": 0,
         "deferred": 0
       },
-      "recovered_schedule_witnesses": 140
+      "schedule_witnesses_in_replay": 140
     },
     "ncaaw": {
-      "run_id": "20261208T041956517826Z",
-      "archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
-      "verified_archive_members": 3016,
-      "source_files_verified_on_cold_restore": 66147,
+      "run_id": "20261208T053240707589Z",
+      "archive_sha256": "091c4e379c04d2cd717fff7182e46365a74938fec523a3059ba59cdc2cfad064",
+      "verified_archive_members": 3017,
       "announced": 5786,
-      "finals": 1962,
-      "github_readback": "414e713a394ffb6b3b1875a4a3a34a7a96355e96",
-      "verified_public_files_including_receipt": 22,
+      "finals": 1963,
       "provider_tasks": {
-        "completed": 798,
-        "total": 798,
+        "completed": 799,
+        "total": 799,
         "reused": 796,
         "failed": 0,
         "deferred": 0
       },
-      "recovered_schedule_witnesses": 56
+      "schedule_witnesses_in_replay": 56
     }
   },
   "next_main_launched": false

@@ -1,12 +1,23 @@
 {
   "date_pacific": "2026-12-07",
-  "issued_at": "2026-12-08T04:29:31.764569Z",
-  "scope": "2026–27 NCAA Division I men and women",
-  "board_receipt": "pregame-refresh-dec07-2026.json",
+  "issued_at": "2026-12-08T05:41:12.253505Z",
+  "scope": "2026\u201327 NCAA Division I men and women",
+  "board_receipt": "pregame-refresh-dec07-2136.json",
   "coverage_and_hashes": "verification.json",
   "owner_return_receipts": "recovery.json",
   "release_qualification": "release.json",
   "paired_validation": "paired-validation-dec07/README.md",
   "project_forecast_validation": "validation-2026-12-07-2020/README.md",
-  "previous_edition": "https://github.com/alvaromendizabal/sports-edge-lab/blob/75411048158f3e55de48de17c5cac01a62d5f28b/docs/ncaa/v15/current/publication.json"
+  "previous_edition": "https://github.com/alvaromendizabal/sports-edge-lab/blob/243ab0c67890f0261d38bf9ad50fab6796d7996c/docs/ncaa/v15/current/publication.json",
+  "historical_receiving_validation": "../research/2026-12-07-historical-curves/README.md",
+  "external_registry_records_at_freeze": 134,
+  "external_registry_git_blob": "f7121199cb2d6ec56925027cc59c94c09c894459",
+  "registered_2026_receiving_validation": [
+    "../research/2026-12-07-native-neighbors-and-score-tails/README.md",
+    "../research/fbs172-frozen-prior-dec07/README.md"
+  ],
+  "matched_contract_cohort_rows": 9035,
+  "named_missing_contract_cohort_rows": 22781,
+  "observed_price_and_issue_clock_pairs": 323,
+  "numeric_payouts_among_upcoming": 233
 }

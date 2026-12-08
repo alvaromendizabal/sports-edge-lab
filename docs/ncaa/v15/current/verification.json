@@ -1,266 +1,41 @@
 {
-  "provider_board_issued_utc": "2026-12-08T04:29:31.764569Z",
-  "verified_edition_tree": "1962080152e04afdadf40e7d102e632a1a0322d1",
+  "provider_board_issued_utc": "2026-12-08T05:41:12.253505Z",
+  "verified_edition_commit": "84cbb0a9242a885cbacd5f28fec8f244f4b5bac4",
   "expected_dated_boards_per_league": 8,
-  "fixture_sha256_verified_against": [
-    "pregame-refresh-dec07-2026.json",
-    "individual provider-board-summary.json"
-  ],
-  "paths": {
-    "ncaam/provider-targets.csv": {
-      "git_blob": "b9a1e64f5b205c7ebf5c715a049f04932f7fe150",
-      "sha256": "e17699fe4174b8bf7ac5f5ed062e9d5aeac5ed38a77cca14de0aea8a27e599a2",
-      "bytes": 2082903,
-      "rows": 3763
-    },
-    "ncaam/provider-gaps.csv.gz": {
-      "git_blob": "6e6563be48bebb8f9a606b7fb167230d3b2859ab",
-      "sha256": "b2e122d1d13bd50d3a380ddb9d1cd55db904557d63acae35dc5ff5435d6e23d2",
-      "bytes": 28554,
-      "rows": 2279
-    },
-    "ncaam/fixtures.csv.gz": {
-      "git_blob": "f61b6d22cace63b8e5ea5a02c6245ea83c7831a6",
-      "sha256": "f275caf7f9c3dd37a7d07797f2c30ac21a65cefdb7e28228442cab9c06c30416",
-      "bytes": 1309607,
+  "leagues": {
+    "ncaam": {
       "rows": 6087,
-      "witnessed": 140,
       "finals": 2014,
-      "uniform_columns": true
-    },
-    "ncaam/exact-regrade/fixtures.csv.gz": {
-      "git_blob": "9108f6a5104c0d325b97e9a084e184c0c06219e9",
-      "sha256": "c4bebd57d011f91de40088d2ab7217acd168ef908b9a8fa4d8c7a068f74bbe43",
-      "bytes": 992873,
-      "rows": 6087,
-      "witnessed": 140,
-      "finals": 2014,
-      "uniform_columns": true
-    },
-    "ncaaw/fixtures.csv.gz": {
-      "git_blob": "f4339358305a1f08ed9005706bbbc60ecbefb4c6",
-      "sha256": "19d4ec8f99ce1bb334b097c96965e4fc7122b99a08584ce4e574086c3a7f37b3",
-      "bytes": 872138,
-      "rows": 5786,
-      "witnessed": 56,
-      "finals": 1962,
-      "uniform_columns": true
-    },
-    "ncaaw/exact-regrade/fixtures.csv.gz": {
-      "git_blob": "b7b77bc8faf764c11d469cc1a8d48870bbdcac12",
-      "sha256": "23107c27a5ef89fc5aa0befe4bbf734fa046bb72f546fe59b4c5186c126618c1",
-      "bytes": 770271,
-      "rows": 5786,
-      "witnessed": 56,
-      "finals": 1962,
-      "uniform_columns": true
-    },
-    "pregame-offer-audit-dec07-2026.csv": {
-      "git_blob": "2ce11142f88cc2fb2e9167a76040048f23090d91",
-      "sha256": "4f5281eff9cb1964095b3d795ea09d5e43b1710b40925c7de3d2156dbb257d92",
-      "bytes": 14526,
-      "rows": 72
-    },
-    "pregame-refresh-dec07-2026.json": {
-      "git_blob": "9d5cdc70672817af5870082944a5e2dccecc7641",
-      "sha256": "f7f7a776becd8bfa12caefbc0603a9c0cc499dd2d462fc41af6958a5404a337c",
-      "bytes": 6067
-    },
-    "ncaaw/provider-validation-rows.csv.gz": {
-      "git_blob": "660a9b0ea5ee588807e28ecd3cd836ddf2ac51e3",
-      "sha256": "31f9c7cfb2af8b0aa9b5a4cf7f5182f7dd0e979c0a8fe0fa767627424afccc2b",
-      "bytes": 68415,
-      "rows": 6181
-    },
-    "ncaaw/provider-validation.csv": {
-      "git_blob": "8090425811a425822f762827c63b20c5dfecdac4",
-      "sha256": "be91bfd5613e7c945f73e9bb6ada718db203d2c76e1693c5cead062f62c1a66f",
-      "bytes": 3281,
-      "rows": 29
-    },
-    "ncaaw/provider-board-summary.json": {
-      "git_blob": "0750d98d060e7c6f62fc1fe3fdb463be2394be99",
-      "sha256": "fa735914484124d23e9d901f04ddb58858c6d786dc5a3d059ad4e746d7eeed3b",
-      "bytes": 3023
-    },
-    "ncaaw/provider-scorecard.json": {
-      "git_blob": "18ec2e3b4010f26c55cf0575aeb9f2ab8c3e6ef0",
-      "sha256": "f4db3eb1dd98e6d656cce9825b7ce8b0854603a536092a56ea2e196e4f4bff15",
-      "bytes": 16730
-    },
-    "ncaam/provider-validation-rows.csv.gz": {
-      "git_blob": "66d958f6cec135225a9b8fe1430f4df4d97401bc",
-      "sha256": "067128527cd5dbc769c25b2d8965ba9a262f1c6336f8cc44624117baa836d9fe",
-      "bytes": 373645,
-      "rows": 36510
-    },
-    "ncaam/provider-validation.csv": {
-      "git_blob": "d7e7357340c4cb20f7ec713118d2c3efe68e29ef",
-      "sha256": "f0c37a0406f7cd099bd641bdd029d99fb46541e22e4d53c2883c64ae484e6fef",
-      "bytes": 3526,
-      "rows": 29
-    },
-    "ncaam/provider-board-summary.json": {
-      "git_blob": "d2a4c74f199280074e6eb860fc811ea7c873013d",
-      "sha256": "404edd968d560294f0cfcadd4790cfd61aa3a145372b269882f8c4d2c6390cac",
-      "bytes": 3137
-    },
-    "ncaam/provider-scorecard.json": {
-      "git_blob": "12a5d5841b8cf3280ee8d8161067b9f303c9e27a",
-      "sha256": "3f1f6503a286bf0b37720c66e1e07fe0e97aaa35de5299b75c2fb1fd90be235b",
-      "bytes": 16978
-    },
-    "ncaam/board-2026-12-07.md": {
-      "git_blob": "22270091297c4ead7e472864d2832b48d2e37bce",
-      "sha256": "13a45d99f98076a08d58e0f3a9a71f462d1ae2da4ba6a399b50c93f57aeb8cdb",
-      "bytes": 7181,
-      "games": 20
-    },
-    "ncaam/board-2026-12-08.md": {
-      "git_blob": "27309a8033adfc6584c43c7fdb19d8556734b08c",
-      "sha256": "5d62d6c84fad823c4a19781ec15546408ef37e2ea1784b48f8367bdef3e86b59",
-      "bytes": 18957,
-      "games": 56
-    },
-    "ncaam/board-2026-12-10.md": {
-      "git_blob": "2b0746ed1d9d65341b29ab97edcd1e3da924c6c5",
-      "sha256": "fa2048d217678bfbee9710e288a4c5967f0e1417e9f615148a79d218a29b66dc",
-      "bytes": 5813,
-      "games": 20
-    },
-    "ncaam/board-2026-12-11.md": {
-      "git_blob": "48d00b2ae8f44f9bb1879438c344081fa38eb90d",
-      "sha256": "12df200543d4f55a88719787d8f7751fe7242e6d5fa4e0ed0206bfa453671aa2",
-      "bytes": 5273,
-      "games": 17
-    },
-    "ncaam/board-2026-12-09.md": {
-      "git_blob": "4788d6cbf817ebc039b510e4234ee94324d51621",
-      "sha256": "467890445cccddae4a9482e1fe88b2c62ad00b06c75b2a115225169474a0fdb8",
-      "bytes": 14965,
-      "games": 53
-    },
-    "ncaam/board-2026-12-13.md": {
-      "git_blob": "82d68ef82f457e1c6d31a0f8295e01747d08e40e",
-      "sha256": "7b07e4020ead2697966a97ad1322d9b548b732c58cdd14ba6d2895708764da30",
-      "bytes": 11467,
-      "games": 38
-    },
-    "ncaam/board-2026-12-14.md": {
-      "git_blob": "3da538d000e43247d9b166d391cdb736e6e1e95a",
-      "sha256": "c4e358a3279c609f23b394cdc386861815360f7a1b096bb910dc7d66ad843c81",
-      "bytes": 4421,
-      "games": 14
-    },
-    "ncaam/board-2026-12-12.md": {
-      "git_blob": "a03e71c6e579afcd708a7031d8ad34bb81eb675b",
-      "sha256": "7fe574556c2d10175459d512dd504792fe93fc1109de6d66d2dd674c4485bfdb",
-      "bytes": 29965,
-      "games": 101
-    },
-    "ncaam/week.csv": {
-      "git_blob": "106303f44e4e0b6d8106afecc4b18241dd8ec5ec",
-      "sha256": "9e9bcaec6941fb74c78993e075c26bd62a551e79a8a01886d16f6ab80d8bad7d",
-      "bytes": 274413,
-      "rows": 319,
-      "daily": {
-        "2026-12-07": 20,
-        "2026-12-08": 56,
-        "2026-12-09": 53,
-        "2026-12-10": 20,
-        "2026-12-11": 17,
-        "2026-12-12": 101,
-        "2026-12-13": 38,
-        "2026-12-14": 14
+      "window": 319,
+      "all_game_markets": {
+        "issue": 426,
+        "paired_quote_issue": 208,
+        "numeric_payout": 160,
+        "gap": 531
+      },
+      "sha256": {
+        "fixtures.csv.gz": "a1678ad6bed83e34b629e044bdaceaeca166a6091677b20c0ffde72835a811ed",
+        "following-week.csv": "c3fcbb5c1f8486fa0524a109350154ab736aba9606f74338d3080594fb885495",
+        "week.csv": "da0aa335daf1b8f5671e01076a1ddd4c6a4f9182386e64dba353bec159f7b84b"
       }
     },
-    "ncaam/following-week.csv": {
-      "git_blob": "4044c6649aff3d5fd0c1135b727e44095d6e6021",
-      "sha256": "6676a61d8e76540b07a4f48eb30ece3a27949047351b0c785a0f8a636f0ee852",
-      "bytes": 180098,
-      "rows": 298
-    },
-    "ncaaw/board-2026-12-09.md": {
-      "git_blob": "3e226f4cbac740f2a2dec44709208ec4479819e1",
-      "sha256": "2aaf20eecd728af1e43dc1cb1db0a8180b755b1a6d2896da7276753b17744579",
-      "bytes": 18443,
-      "games": 44
-    },
-    "ncaaw/board-2026-12-10.md": {
-      "git_blob": "2651af4ceff35da62a976e7b91024d3312b4e72a",
-      "sha256": "dfd1e1e12ca936ec15d790ba47a232902262820322d8abbeff6de7c267f8a453",
-      "bytes": 11936,
-      "games": 28
-    },
-    "ncaaw/board-2026-12-11.md": {
-      "git_blob": "34812f51d319850c98b54d89ab6df46aa775dbb6",
-      "sha256": "667b09d2311c11f2905b7de9335248aa8789c4aae313dff261d17fbc6e65fdbc",
-      "bytes": 6759,
-      "games": 14
-    },
-    "ncaaw/board-2026-12-07.md": {
-      "git_blob": "2bd0446d080844e6455d018f1e02380ac2896cd7",
-      "sha256": "042c604028c1e4a61668376c69d4aa261776e0bb02ee1593e89ea9d0cb622d80",
-      "bytes": 6782,
-      "games": 18
-    },
-    "ncaaw/board-2026-12-08.md": {
-      "git_blob": "3b96896595952834d5550298b4882e2e2889a434",
-      "sha256": "2da6b2d8d30ba1ccb691459d7bdd90698ec92ea5ab3bd05cc3b9da450d7b75af",
-      "bytes": 10762,
-      "games": 25
-    },
-    "ncaaw/board-2026-12-14.md": {
-      "git_blob": "618c91bd67ac104561e757df822430b1cee988a6",
-      "sha256": "ddad78fb1c859e7d45e83e2500dd73d425ae5f243ad41ec5a753e24915874e76",
-      "bytes": 8727,
-      "games": 18
-    },
-    "ncaaw/board-2026-12-13.md": {
-      "git_blob": "b61941a81249a76ca4cc53658c1befd66960f8de",
-      "sha256": "c0421f3a9828bad27bb80a43b5440b31e2517928da12e103d6a47cb97da5d33f",
-      "bytes": 39442,
-      "games": 82
-    },
-    "ncaaw/board-2026-12-12.md": {
-      "git_blob": "bfaf71b8cbb8d64edb204ed546c2625b7c753ba0",
-      "sha256": "d5e3acf62cfe38ab1067b8d39adedf962382f11d5b8fbce2e5ecc7d812129105",
-      "bytes": 24173,
-      "games": 50
-    },
-    "ncaaw/following-week.csv": {
-      "git_blob": "803ee1fe7fe0e96ee84a8ef8497ad55acf28c648",
-      "sha256": "000a4d535aa9e1465ca0c4392f5fb130a257c34bc1e2e779f4e0d8662eb6b91c",
-      "bytes": 185776,
-      "rows": 314
-    },
-    "ncaaw/week.csv": {
-      "git_blob": "9d4b483ef6d0dc758698d18b4c2c11be28d78c19",
-      "sha256": "82922554d5237147b55a17056490974a43f7933b6ce15432e885774b2b91d39c",
-      "bytes": 302905,
-      "rows": 279,
-      "daily": {
-        "2026-12-07": 18,
-        "2026-12-08": 25,
-        "2026-12-09": 44,
-        "2026-12-10": 28,
-        "2026-12-11": 14,
-        "2026-12-12": 50,
-        "2026-12-13": 82,
-        "2026-12-14": 18
+    "ncaaw": {
+      "rows": 5786,
+      "finals": 1963,
+      "window": 279,
+      "all_game_markets": {
+        "issue": 316,
+        "paired_quote_issue": 115,
+        "numeric_payout": 76,
+        "gap": 521
+      },
+      "sha256": {
+        "fixtures.csv.gz": "98121c43724fd86d02eb75763b796d4ca9b93a4c88abef902532a03ecafd9b55",
+        "following-week.csv": "f23f4a4c0549002c1525e60fb648068ee73b159af6fa968c24e0ef81ca9abbc5",
+        "week.csv": "8a0bf7cdc52e9c33a251a31ca893191509c1eb61a8709e2d1b04d9633dcbc274"
       }
-    },
-    "ncaaw/provider-gaps.csv.gz": {
-      "git_blob": "a0499f9d772711dc008d011d776fbbbdcdd4a8b4",
-      "sha256": "91e6c45e0abf6d0c29d42b08a20243a6937b57c790d2c53d4335fef1207cafd0",
-      "bytes": 58660,
-      "rows": 5261
-    },
-    "ncaaw/provider-targets.csv": {
-      "git_blob": "c240c2053933f28854cb9195938cd518430c2658",
-      "sha256": "160c5450bbce8836045da8cd08498a8e37a2d06cb86ac28b6c0de2d028002bb4",
-      "bytes": 347567,
-      "rows": 625
     }
-  }
+  },
+  "paired_rows": 9035,
+  "named_paired_gaps": 22781
 }
