@@ -6,9 +6,11 @@
 
 **[All 1,231 games, three matched grades per final and the latest available picks](2026-12-08/all-games-and-results.csv)** · [Model names, proof and evidence gaps](2026-12-08/season-results.md) · [Latest eight-day board, issued at 11:58 a.m. Pacific](2026-12-08/upcoming.md)
 
+[Launch the qualified R10.1 owner](launch.md) · [Release verification](2026-12-08/release-ee09e90cf965.md) · [30 steps, 16 nested studies and actual counters](2026-12-08/progress-ee09e90cf965.md)
+
 ## Earlier December 8 edition · before transfer 208
 
-**[Browse every NBA game and its three graded picks](2026-12-08/games/README.md)** · [Latest picks and missing prices](2026-12-08/upcoming.md) · [All season-listed Kalshi events](2026-12-08/season-event-census/README.md) · [Launch the qualified R9 owner](launch.md) · [Stages and progress counters](2026-12-08/progress-6097f741fdbe.md)
+**[Browse every NBA game and its three graded picks](2026-12-08/games/README.md)** · [Latest picks and missing prices](2026-12-08/upcoming.md) · [All season-listed Kalshi events](2026-12-08/season-event-census/README.md)
 
 The census contains 1,231 fixtures, 340 finals and 891 scheduled games. Every final has a winner, spread and total graded against the shorter-payout Kalshi side on the identical contract. The best season-observed models scored **234/340 winners (68.82%), 196/340 spreads (57.65%) and 204/340 totals (60.00%)**. Kalshi scored 226, 185 and 195. The policies chosen on the preceding NBA season scored 226, 162 and 195. [Dated scorecard and exact-cutoff evidence](2026-12-08/README.md)
 
@@ -54,6 +56,3 @@ The historical choice used the earlier season. The current-season high used the 
 The later NBA replay of the FBS prior-season calibration raised the same-season certified spread high to **155/259**. Its setting chosen solely from 2025–26 scored **130/259** on those games. The production scorecard issued at 9:32 p.m. Pacific used the earlier research register and recorded 153/259. The later result is retrospective. [Newest receiving tests and earlier-season choices](2026-12-07/weekly-experts-0530/README.md)
 
 [Historical feature and ensemble validation](2026-12-07/validation-0417/market-receivers.md) · [New NBA tests of weekly weights, calibration and paired playoff scores](2026-12-07/weekly-experts-0530/README.md) · [Grades of original public pregame picks](2026-12-07/validation-0417/original-pregame.md)
-
-
-

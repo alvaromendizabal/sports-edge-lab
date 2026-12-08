@@ -32,4 +32,4 @@ The owner repriced 49,082 saved forecasts and verified 11 fields per row. That r
 
 The 11:58:54 a.m. Pacific issue used 103 two-sided Kalshi subscription quote pairs updated at 11:58:50. Across the 43 games, six fresh picks, 18 earlier issues and 105 explicit missing inputs account for every market. [All picks and probabilities](upcoming.md) · [Every quote and issue time](upcoming-markets.csv) · [Following week](following-week.md)
 
-[Qualified R9 release](release-6097f741fdbe.md) · [All 30 runtime steps and 12 nested studies](progress-6097f741fdbe.md)
+[Launch R10.1](../launch.md) · [Release verification](release-ee09e90cf965.md) · [All 30 steps and 16 nested studies](progress-ee09e90cf965.md)

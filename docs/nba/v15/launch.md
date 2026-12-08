@@ -1,6 +1,36 @@
 # Launch the verified NBA V15 owner
 
-## Current R9 release · December 8, 2026
+## R10.1 for SageMaker
+
+Paste this block into the NBA SageMaker Space terminal from any directory. It checks the installed executable against the prepared release and starts the main run.
+
+```bash
+expected=ee09e90cf96532a43f83ba225abf37a76886e28bda8a8297e5b3f84604fdd3bd
+owner_file="$HOME/sports-edge-lab-work/nba/tools/v15/$expected/nba_v15_owner_r1.pyz"
+printf '%s  %s\n' "$expected" "$owner_file" | sha256sum --check --strict - &&
+  /opt/conda/bin/python -I -u "$owner_file" --cores auto --max-workers 42 --max-compute-cost-usd 200
+```
+
+The command uses automatic core selection, up to 42 workers and a $200 compute ceiling. The owner recovers the newest verified return and publishes available pregame picks early. It then compares saved forecasts and registered challengers against the same settled contracts and exits after saving and publishing the available work. The terminal shows the stage, step, study, completed units and remaining work.
+
+The installed shortcut `bash "$HOME/RUN_NBA_V15.sh"` also verified this release after promotion. It follows the current prepared pointer.
+
+If the executable needs to be installed, the private handoff includes `NBA-V15-Run-in-SageMaker-ee09e90cf965.sh`. Run this from the directory containing that file. The script retrieves the pinned launcher through the Space's storage configuration, verifies it and installs the exact owner before starting.
+
+```bash
+script=NBA-V15-Run-in-SageMaker-ee09e90cf965.sh
+printf '%s  %s\n' 556cf96320005a80faadff7ac6cb7ab306317270daa36eac24780c0963e9e067 "$script" | sha256sum --check --strict - &&
+  bash "$script"
+```
+
+[Qualification and checksums](2026-12-08/release-ee09e90cf965.md) · [Five stages, 30 steps and elapsed times](2026-12-08/progress-ee09e90cf965.md) · [235/340 winner result and matched market grades](2026-12-08/season-results.md) · [Current picks](owner-runs/current-board.md)
+
+<details>
+<summary>Earlier release instructions</summary>
+
+These entries document previous releases. The stable launcher resolves the prepared release in effect when it runs.
+
+## R9 release · December 8, 2026
 
 Run these three lines together in the existing NBA SageMaker Space, from any directory. They identify the installed R9 executable by its full SHA-256 and start the registered NBA owner after that exact file passes verification.
 
@@ -101,3 +131,5 @@ The earlier candidate failed when a one-game total produced a Boolean count. The
 The owner prints completed units, total units, remaining counts and a ten-second resource heartbeat. Each nested activity has a stage, step and substep number. An interruption saves a verified progress journal.
 
 [Latest picks and issue times](owner-runs/current-board.md) · [All completed fixtures and missing quotes](2026-12-07/validation-0417/completed-fixtures.csv) · [Matched accuracy](2026-12-07/release-147/matched-scorecard.csv) · [All 147 registered research findings](2026-12-07/transfer-147/register-001-147.csv)
+
+</details>
