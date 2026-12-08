@@ -1,0 +1,50 @@
+{
+  "bookmakers": "kalshi",
+  "credits_across_recovery": 32,
+  "distinct_private_source_archives_verified": 81,
+  "end_utc": "2026-12-08T19:06:54.100359+00:00",
+  "event_menus": 49,
+  "evidence_scope": "Each official preseason fixture checked at the latest available provider snapshot at or before the official kickoff minus 15 minutes. Earlier snapshots were not searched.",
+  "fixture_market_csv_sha256": "a80581e6c24f9788dbec8406668b3cc2525c1621d5f3f8a452310f5be8c0895a",
+  "games_checked": 49,
+  "graded_original_model_picks": 0,
+  "market_keys": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "market_rows_by_disposition": {
+    "Kalshi absent from this paid event response": 147
+  },
+  "markets_checked": 147,
+  "matched_clubs_clock_adjustments": [
+    {
+      "cutoff_utc": "2026-08-14T22:45:00Z",
+      "game_id": "2026_PRE_1_MIA_WAS",
+      "official_kickoff_utc": "2026-08-14T23:00:00+00:00",
+      "provider_kickoff_utc": "2026-08-14T23:08:00Z"
+    },
+    {
+      "cutoff_utc": "2026-08-21T23:15:00Z",
+      "game_id": "2026_PRE_2_CAR_JAX",
+      "official_kickoff_utc": "2026-08-21T23:30:00+00:00",
+      "provider_kickoff_utc": "2026-08-21T23:38:00Z"
+    }
+  ],
+  "official_fixture_count": 49,
+  "paired_game_counts": {
+    "spread": 0,
+    "total": 0,
+    "winner": 0
+  },
+  "population": "Preseason; provider-observed prices; no exact native certification or original model grade",
+  "provider": "The Odds API",
+  "provider_sport_key": "americanfootball_nfl_preseason",
+  "response_index_sha256": "950cad26d47614fe83476eaa488d6f89a8b1b5ca0298dfcd0fc4a3f81e4fbd46",
+  "stop_reason": "",
+  "sweep_start_utc": "2026-12-08T19:06:52.052015+00:00",
+  "total_http_200_across_recovery": 81,
+  "unqueried_game_ids": []
+}

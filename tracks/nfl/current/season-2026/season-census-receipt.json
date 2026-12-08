@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-08T17:23:16.334424+00:00",
+  "asof_utc": "2026-12-08T19:02:23.682237+00:00",
   "inventory_scope": "Complete current NFL provider event index, without time or club filters",
   "inventory_proven": true,
-  "inventory_receipt_utc": "2026-12-08T17:11:03.429346+00:00",
+  "inventory_receipt_utc": "2026-12-08T19:00:36.076811+00:00",
   "inventory_sha256": "d019b06e10c8da1dcf5f8221a933c4c87d70e74d80d6cd1c16337c1b057b602b",
   "official_fixtures": 321,
   "official_by_phase": {
@@ -11,7 +11,7 @@
   },
   "catalog_events": 15,
   "additional_direct_events": 0,
-  "archived_direct_checks": 64,
+  "archived_direct_checks": 79,
   "matched_catalog_events": 15,
   "unmatched_catalog_events": 0,
   "kalshi_books_now": 14,
@@ -30,24 +30,9 @@
   "ever_observed_official_games": 273,
   "source_errors": [],
   "files": {
-    "season-fixture-census.csv": "453f466e4ad8b3674df42cca1154921452df91651bbe88e5b4fe4cd39e90c30f",
-    "season-market-census.csv": "9b423521eb6a69a3e21b524066e535af69ceb93ed43a0e1fbcff5488f4403d22",
-    "provider-events.csv": "42aa1754bf393844f28c8ee3c4cc907bbb3641bbb483c2302291a7b344a3a221",
+    "season-fixture-census.csv": "88b85f0a190b474f3adf74dad25f7de7fa6a2aa081983d569fb586afd744cf40",
+    "season-market-census.csv": "a7105747be6a4f9a6e05cb62bdf890069a8c26c3f91b713ca57424e4576d8c3d",
+    "provider-events.csv": "39d821102b7cc5697bd71ac89eefb9e78cad2924e6ab693c8c60f308591418ab",
     "unmatched-provider-events.csv": "2b9aeb345d9e5e020ceaba209aa5076d624c77c35dfaab74e9ef6483430ce520"
-  },
-  "wire_requests_total": 82,
-  "total_provider_credits": 70,
-  "wire_breakdown": {
-    "unfiltered_event_inventory": 1,
-    "current_event_five_market_responses": 15,
-    "week15_filtered_discovery_and_aggregate": 2,
-    "week15_archived_direct_ids": 16,
-    "weeks16_18_archived_direct_ids": 48
-  },
-  "all_upcoming_checked": 79,
-  "unique_paid_historical_bodies_reviewed": 11256,
-  "legacy_catalog_snapshots_reviewed": 373,
-  "paid_direct_http_404": 64,
-  "archived_direct_credits": 0,
-  "latest_archived_direct_check_utc": "2026-12-08T17:23:16.334424+00:00"
+  }
 }

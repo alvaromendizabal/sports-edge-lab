@@ -1,0 +1,18 @@
+{
+  "verified_utc": "2026-12-08T19:06:25.471927+00:00",
+  "capture_sha256": "fe5925fabcc24a2a3809b78bee9d811c83b0094d04d1cde939e3f50d92872485",
+  "week_csv_sha256": "8a794ebb1865d12939b7cddac74f98a629d50f26a871cc0775585aa58a79396a",
+  "retained_prior_issues": 17,
+  "current_same_ticker_quotes_repriced": 28,
+  "weekly_fixtures": 15,
+  "rendered_cards": 15,
+  "week_rows_checked": 18,
+  "season_fixtures_checked": 321,
+  "contract_rank": "Exact rational lower payout, higher payout, ascending native ticker",
+  "checked_all_ranked_pairs": true,
+  "quote_and_issue_clocks_checked": true,
+  "original_score_and_challenger_files_unchanged": true,
+  "archived_event_404": 64,
+  "paid_requests": 80,
+  "paid_credits": 70
+}
