@@ -1,0 +1,12 @@
+{
+  "sealed_cohort_verified": true,
+  "changed": [],
+  "missing": [],
+  "added": 0,
+  "added_games_markets": [],
+  "sealed_graded": 578,
+  "sealed_ungraded": 1,
+  "ledger_sha256": "a715349d85a4370c2175cd327759c04ff7085e2e38777673d237f67a783be074",
+  "scope": "Sealed historical release. Additional current outcomes are counted for subsequent scientific intake.",
+  "capsule_sha256": "688a790303b2c809990ded47e82dcc6c3744f29aacb7f25497c851b335888c9f"
+}
