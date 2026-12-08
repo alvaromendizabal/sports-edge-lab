@@ -1,6 +1,6 @@
 # Division I women · picks with quote and issue times
 
-Edition 2026-12-08T17:29:59.880069Z. All displayed game and quote clocks are Pacific. The CSV retains UTC timestamps.
+Edition 2026-12-08T17:58:32.588251Z. All displayed game and quote clocks are Pacific. The CSV retains UTC timestamps.
 
 [12-08 (25)](board-2026-12-08.md) · [12-09 (45)](board-2026-12-09.md) · [12-10 (28)](board-2026-12-10.md) · [12-11 (14)](board-2026-12-11.md) · [12-12 (50)](board-2026-12-12.md) · [12-13 (82)](board-2026-12-13.md) · [12-14 (18)](board-2026-12-14.md) · [12-15 (32)](board-2026-12-15.md)
 
@@ -18,7 +18,7 @@ Edition 2026-12-08T17:29:59.880069Z. All displayed game and quote clocks are Pac
 | Fordham at Delaware St. | 2:00 PM | 1:45 PM | 73.4–50.7 | Fordham · 1.1628× gross (87.8%) · issued Dec 7, 12:39:16 PM PT · last known Dec 7, 12:39:16 PM PT | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | Loyola Maryland at George Washington | 3:00 PM | 2:45 PM | 58.6–59.8 | George Washington · 1.1364× gross (69.3%) · issued Dec 7, 12:39:17 PM PT · last known Dec 7, 12:39:17 PM PT | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | Scranton at Vermont | 3:00 PM | 2:45 PM | 56.9–69.9 | Vermont · score forecast · issued Dec 4, 4:01:53 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
-| Seton Hall at Rutgers | 3:00 PM | 2:45 PM | 65.0–65.5 | Rutgers · 1.37× gross (50.7%) · issued Dec 8, 9:28:20 AM PT · observed Dec 8, 9:28:15 AM PT | Seton Hall +6.5 · native NO · 2× gross (59.1%) · issued Dec 8, 9:28:20 AM PT · observed Dec 8, 9:28:15 AM PT | Over 127.5 · native YES · 1.96× gross (55.7%) · issued Dec 8, 9:28:20 AM PT · observed Dec 8, 9:28:15 AM PT |
+| Seton Hall at Rutgers | 3:00 PM | 2:45 PM | 65.0–65.5 | Rutgers · 1.37× gross (50.7%) · issued Dec 8, 9:58:32 AM PT · observed Dec 8, 9:58:16 AM PT | Seton Hall +6.5 · native NO · 2× gross (59.1%) · issued Dec 8, 9:58:32 AM PT · observed Dec 8, 9:58:16 AM PT | Over 127.5 · native YES · 1.96× gross (55.7%) · issued Dec 8, 9:58:32 AM PT · observed Dec 8, 9:58:16 AM PT |
 | Merrimack at Bryant | 3:00 PM | 2:45 PM | 48.4–65.0 | Bryant · 1.0753× gross (98.8%) · issued Dec 7, 12:39:18 PM PT · last known Dec 7, 12:39:18 PM PT | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | Western Ill. at Kansas St. | 3:30 PM | 3:15 PM | 60.4–67.0 | Kansas St. · 1.0204× gross (75.6%) · issued Dec 7, 12:39:19 PM PT · last known Dec 7, 12:39:19 PM PT | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | Furman at UNC Asheville | 3:30 PM | 3:15 PM | 73.5–52.3 | Furman · 1.1111× gross (87.8%) · issued Dec 7, 12:39:19 PM PT · last known Dec 7, 12:39:19 PM PT | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
@@ -26,15 +26,15 @@ Edition 2026-12-08T17:29:59.880069Z. All displayed game and quote clocks are Pac
 | Binghamton at Temple | 3:30 PM | 3:15 PM | 65.1–69.6 | Temple · 1.2195× gross (75.6%) · issued Dec 7, 12:39:21 PM PT · last known Dec 7, 12:39:21 PM PT | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | James Madison at Liberty | 4:00 PM | 3:45 PM | 63.5–55.7 | James Madison · 1.7241× gross (54.8%) · issued Dec 7, 12:39:21 PM PT · last known Dec 7, 12:39:21 PM PT | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | UTRGV at Arizona St. | 4:00 PM | 3:45 PM | 50.7–73.6 | Arizona St. · score forecast · issued Dec 4, 4:01:53 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
-| N.C. Central at Tennessee | 4:00 PM | 3:45 PM | 52.0–103.3 | Tennessee · score forecast · issued Dec 4, 4:01:53 PM PT · modeled winner price missing | no verified opposing pair in the latest provider snapshot | Over 154.5 · native YES · 1.54× gross (51.6%) · issued Dec 8, 9:28:20 AM PT · observed Dec 8, 9:28:15 AM PT |
+| N.C. Central at Tennessee | 4:00 PM | 3:45 PM | 52.0–103.3 | Tennessee · score forecast · issued Dec 4, 4:01:53 PM PT · modeled winner price missing | no verified opposing pair in the latest provider snapshot | Over 154.5 · native YES · 1.61× gross (51.6%) · issued Dec 8, 9:58:32 AM PT · observed Dec 8, 9:58:16 AM PT |
 | Webber Int'l at Bethune-Cookman | 4:00 PM | 3:45 PM | 60.1–61.5 | Bethune-Cookman · score forecast · issued Dec 4, 4:01:53 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | Point U. at Jacksonville St. | 4:00 PM | 3:45 PM | 64.7–63.9 | Point U. · score forecast · issued Dec 6, 4:37:37 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | Roosevelt at Toledo | 4:00 PM | 3:45 PM | 56.6–68.9 | Toledo · score forecast · issued Dec 4, 4:01:53 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | Bradley at South Dakota | 5:00 PM | 4:45 PM | 58.8–67.0 | South Dakota · 1.3889× gross (89.3%) · issued Dec 7, 12:39:23 PM PT · last known Dec 7, 12:39:23 PM PT | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
-| North Dakota at Nebraska | 5:00 PM | 4:45 PM | 51.4–92.1 | Nebraska · score forecast · issued Dec 4, 4:01:53 PM PT · modeled winner price missing | no verified opposing pair in the latest provider snapshot | Under 144.5 · native NO · 1.79× gross (51.9%) · issued Dec 8, 9:28:20 AM PT · observed Dec 8, 9:28:15 AM PT |
+| North Dakota at Nebraska | 5:00 PM | 4:45 PM | 51.4–92.1 | Nebraska · score forecast · issued Dec 4, 4:01:53 PM PT · modeled winner price missing | no verified opposing pair in the latest provider snapshot | Under 144.5 · native NO · 1.79× gross (51.9%) · issued Dec 8, 9:58:32 AM PT · observed Dec 8, 9:58:16 AM PT |
 | Eastern Wash. at Washington St. | 6:00 PM | 5:45 PM | 72.5–61.4 | Eastern Wash. · 3.2258× gross (71.2%) · issued Dec 7, 12:39:24 PM PT · last known Dec 7, 12:39:24 PM PT | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | San Francisco at Sacramento St. | 6:30 PM | 6:15 PM | 72.9–59.7 | San Francisco · 1.5152× gross (71.2%) · issued Dec 7, 12:39:25 PM PT · last known Dec 7, 12:39:25 PM PT | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
-| Grambling at Southern California | 7:00 PM | 6:45 PM | 54.1–99.7 | Southern California · score forecast · issued Dec 4, 4:01:53 PM PT · modeled winner price missing | no verified opposing pair in the latest provider snapshot | Under 154.5 · native NO · 2× gross (51.3%) · issued Dec 8, 9:28:20 AM PT · observed Dec 8, 9:28:15 AM PT |
+| Grambling at Southern California | 7:00 PM | 6:45 PM | 54.1–99.7 | Southern California · score forecast · issued Dec 4, 4:01:53 PM PT · modeled winner price missing | no verified opposing pair in the latest provider snapshot | Under 154.5 · native NO · 2× gross (51.3%) · issued Dec 8, 9:58:32 AM PT · observed Dec 8, 9:58:16 AM PT |
 
 [Issue timestamps, UTC deadlines, prices and settlements](week.csv) · [Validation scorecard](README.md)
 
@@ -331,7 +331,7 @@ Edition 2026-12-08T17:29:59.880069Z. All displayed game and quote clocks are Pac
 | Pacific at UC San Diego | 6:00 PM | 5:45 PM | 64.5–68.7 | UC San Diego · score forecast · issued Dec 6, 8:22:24 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | New Mexico St. at UC Irvine | 6:00 PM | 5:45 PM | 62.4–61.7 | New Mexico St. · score forecast · issued Dec 6, 8:22:24 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | UTEP at CSU Bakersfield | 6:30 PM | 6:15 PM | 65.4–60.4 | UTEP · score forecast · issued Dec 6, 8:22:24 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
-| Bethune-Cookman at Florida | TBD | TBD | 64.3–65.2 | Florida · score forecast · issued Dec 8, 9:28:14 AM PT · official tip unverified | official tip unverified | official tip unverified |
+| Bethune-Cookman at Florida | TBD | TBD | 64.3–65.2 | Florida · score forecast · issued Dec 8, 9:58:26 AM PT · official tip unverified | official tip unverified | official tip unverified |
 
 [Issue timestamps, UTC deadlines, prices and settlements](week.csv) · [Validation scorecard](README.md)
 
@@ -370,9 +370,9 @@ Edition 2026-12-08T17:29:59.880069Z. All displayed game and quote clocks are Pac
 | Montana at Utah | 6:00 PM | 5:45 PM | 66.6–70.8 | Utah · score forecast · issued Dec 7, 6:46:51 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | San Fran. St. at Saint Mary's (CA) | 7:00 PM | 6:45 PM | 66.8–63.2 | San Fran. St. · score forecast · issued Dec 7, 6:46:51 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
 | Willamette at Portland St. | 7:00 PM | 6:45 PM | 65.9–67.0 | Portland St. · score forecast · issued Dec 7, 6:46:51 PM PT · provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market | provider has no uniquely matched Kalshi market |
-| Ole Miss at Norfolk St. | TBD | TBD | 68.2–57.6 | Ole Miss · score forecast · issued Dec 8, 9:28:14 AM PT · official tip unverified | official tip unverified | official tip unverified |
-| Canisius at Wright St. | TBD | TBD | 65.2–65.4 | Wright St. · score forecast · issued Dec 8, 9:28:14 AM PT · official tip unverified | official tip unverified | official tip unverified |
-| Utah Tech at Colorado | TBD | TBD | 65.2–68.6 | Colorado · score forecast · issued Dec 8, 9:28:14 AM PT · official tip unverified | official tip unverified | official tip unverified |
-| Mercyhurst at Minnesota | TBD | TBD | 61.1–67.0 | Minnesota · score forecast · issued Dec 8, 9:28:14 AM PT · official tip unverified | official tip unverified | official tip unverified |
+| Ole Miss at Norfolk St. | TBD | TBD | 68.2–57.6 | Ole Miss · score forecast · issued Dec 8, 9:58:26 AM PT · official tip unverified | official tip unverified | official tip unverified |
+| Canisius at Wright St. | TBD | TBD | 65.2–65.4 | Wright St. · score forecast · issued Dec 8, 9:58:26 AM PT · official tip unverified | official tip unverified | official tip unverified |
+| Utah Tech at Colorado | TBD | TBD | 65.2–68.6 | Colorado · score forecast · issued Dec 8, 9:58:26 AM PT · official tip unverified | official tip unverified | official tip unverified |
+| Mercyhurst at Minnesota | TBD | TBD | 61.1–67.0 | Minnesota · score forecast · issued Dec 8, 9:58:26 AM PT · official tip unverified | official tip unverified | official tip unverified |
 
 [Issue timestamps, UTC deadlines, prices and settlements](week.csv) · [Validation scorecard](README.md)
