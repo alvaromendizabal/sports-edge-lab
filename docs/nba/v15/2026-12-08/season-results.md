@@ -66,4 +66,4 @@ The game ID preserves leading zeros. Each market has its own issue state and tim
 
 ## Latest production execution
 
-The December 8 owner ran from 12:22:38 to 12:26:56 p.m. Pacific. Its timed execution took 261.209 seconds. All five stages and 30 substages completed, with 201 activities, 765 journal entries and zero logged failures. The return verified 165 GitHub files. [Explore the full progress journal](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#progress) · [Production shareable outputs](../owner-runs/20261208T202238.547884Z-3163cf/shareable/)
+The December 8 journal begins at 12:22:35 p.m. Pacific, before the owner assigned its 12:22:38 run ID. It ends at 12:26:56 p.m. Pacific, 261.209 seconds after the first logged step. All five stages and 30 substages completed, with 201 activities, 765 journal entries and zero logged failures. The return verified 165 GitHub files. [Explore the full progress journal](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#progress) · [Production shareable outputs](../owner-runs/20261208T202238.547884Z-3163cf/shareable/)
