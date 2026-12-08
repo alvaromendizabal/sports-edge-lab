@@ -11,7 +11,7 @@ The independent owner returns report 1,945/1,945 provider tasks completed for me
 
 ## 2026–27 validation on identical contracts
 
-The table gives the leading model result observed on each complete matched population through the December 8 receiving tests of NFL register entries 166 and 167. These policies were compared using current-season outcomes. The December 8 morning return retained all 4,720 matched native game–market–evidence rows. A fixture can appear in multiple markets or evidence classes.
+The table gives the leading model result observed on each complete matched population through the December 8 receiving tests of NFL register entries 166–167 and NBA entry 168. These policies were compared using current-season outcomes. The December 8 morning return retained all 4,720 matched native game–market–evidence rows. A fixture can appear in multiple markets or evidence classes.
 
 | Division | Market | Model correct / graded | Kalshi correct / graded | Model accuracy | Finals outside matched set | More correct for 70% |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -30,7 +30,9 @@ Certified spread and total selections have market-wide proof of the highest smal
 
 The morning owner’s 106 policy scorecards pair every model decision with its Kalshi control. For example, the earlier-game winner policy scored 550/818 against Kalshi’s 586/818 for men and 134/196 against 156/196 for women. [All 106 paired scorecards with recomputed Wilson intervals](2026-12-08/paired-owner-policies.md)
 
-The December 8 NCAA receiver tests scored 124 additional policy comparisons and 75,069 held-game decisions on the same 9,054 matched rows. The combined inventory now covers 15,700 complete comparisons. A retrospective men’s winner policy added one correct call to the previous leader. The version that selected its settings before each week scored 587/818, one above the matched market. The new methods tied the women’s certified total leader at 44/71. [Updated leaders and coverage in all 16 populations](../research/2026-12-08-native-monday/matched-leaders.csv) · [Registration, frozen choices and independent results by division](../research/2026-12-08-native-monday/README.md)
+The December 8 receiving tests added 140 policy scorecards across 9,054 matched rows, bringing the combined inventory to 15,716 complete comparisons. The NFL methods contributed 124 scorecards and 75,069 decisions. A retrospective men’s winner policy added one correct call to the previous leader. The version that selected its settings before each week scored 587/818, one above the matched market. The new methods tied the women’s certified total leader at 44/71. [NFL method registration, frozen choices and results](../research/2026-12-08-native-monday/README.md)
+
+The NBA weekly selector contributed 16 scorecards. On the broader exact-T−15 spread sample it scored 667/1,189 for men and 236/374 for women, against Kalshi’s 671/1,189 and 248/374. It also trailed on both divisions’ broader totals. All previous leading counts and ties stand through register entry 168. [Updated leaders and coverage across all 16 populations](../research/2026-12-08-nba-weekly-selector/matched-leaders.csv) · [NBA selector results and weekly decisions](../research/2026-12-08-nba-weekly-selector/README.md)
 
 ## What the archive established
 
