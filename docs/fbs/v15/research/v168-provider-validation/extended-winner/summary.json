@@ -1,0 +1,42 @@
+{
+  "year": 2026,
+  "historical_source": "The Odds API / Kalshi",
+  "market": "h2h",
+  "targeted_existing_gaps": 72,
+  "earlier_pairs": 45,
+  "earlier_pairs_already_in_corrected_primary": 45,
+  "additional_primary_pairs": 0,
+  "remaining_winner_compare_gaps": 27,
+  "population": 901,
+  "matched_winner_games_after_primary_correction": 874,
+  "supplement_fixed_correct_graded": [
+    45,
+    45
+  ],
+  "supplement_kalshi_correct_graded": [
+    45,
+    45
+  ],
+  "quote_lag_before_t15_seconds": [
+    565,
+    599
+  ],
+  "match_columns": [
+    "ticker",
+    "opposite_ticker",
+    "yes_gross",
+    "no_gross",
+    "control_side",
+    "fixed_side",
+    "result"
+  ],
+  "prior_archive_snapshots_scanned": 355,
+  "distinct_grouped_historical_checks": 337,
+  "new_grouped_provider_queries": 303,
+  "reused_prior_edition_grouped_snapshots": 34,
+  "single_event_checks": 189,
+  "single_event_empty": 156,
+  "single_event_not_yet_available": 33,
+  "new_included_subscription_credits_used": 3030,
+  "latest_available_source_retrieval": "2026-12-08T01:11:43.465147+00:00"
+}
