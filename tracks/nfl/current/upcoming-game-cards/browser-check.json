@@ -1,28 +1,18 @@
-[
-  {
-    "width": 390,
-    "fixtures": 16,
-    "market_rows": 48,
-    "verified_views": [
-      "saved",
-      "leader"
-    ],
-    "market_details": "pass",
-    "date_navigation": "pass",
-    "horizontal_overflow": false,
-    "errors": []
+{
+  "edition_issue_utc": "2026-12-08T02:18:37.407047+00:00",
+  "viewports": {
+    "390": {
+      "fixture_cards": 16,
+      "saved_panels": 16,
+      "frozen_panels": 16,
+      "horizontal_overflow": false
+    },
+    "1220": {
+      "fixture_cards": 16,
+      "saved_panels": 16,
+      "frozen_panels": 16,
+      "horizontal_overflow": false
+    }
   },
-  {
-    "width": 1440,
-    "fixtures": 16,
-    "market_rows": 48,
-    "verified_views": [
-      "saved",
-      "leader"
-    ],
-    "market_details": "pass",
-    "date_navigation": "pass",
-    "horizontal_overflow": false,
-    "errors": []
-  }
-]
+  "verified_png_cards": 16
+}

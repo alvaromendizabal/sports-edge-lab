@@ -37,3 +37,9 @@ The 2025 settlement review covered 104 previously unavailable fixture-markets. R
 The underlying forecast issue and original contract issue columns preserve a recorded pregame time where one exists. A blank clock on a retrospective grade means the archive carries no original issue at that level. The 100 recovered rows refer to the existing at-or-before snapshots. Their new evidence resolves settlement terms. Each selected contract, both graded sides, and the observation, forecast and settlement clocks are listed in the season files. [2024 contracts and clocks](coverage-2024.csv) · [2025 contracts and clocks](coverage-2025.csv) · [2026 contracts and clocks](coverage-2026.csv)
 
 For the enlarged 2025 populations, the model alone was right on 39 spreads and the control alone was right on 42. For totals the counts were 33 and 32. All 27 observed, exact and certified score rows reconcile to the game-level sides and native settlements.
+
+## All 272 regular-season fixtures
+
+At the verified 6:18 p.m. Pacific return, 192 games were complete, Dallas–Seattle was in progress and 79 were scheduled. The December 7–14 cards cover Dallas and 15 future fixtures. The other 64 future fixtures appear in the season file as schedule only. The league had published kickoff times for 55 of the 79 scheduled games. The 24 open kickoff times stay blank.
+
+The schedule lists the native exact-cutoff target independently of the latest pregame picks or paid pre-cutoff quote. Dallas’s 5:12:01 p.m. spread and total remain visible with their original clocks. [All 816 season fixture-markets](season-fixtures-2026.csv) · [Eight-day game cards](../../upcoming-game-cards/README.md) · [Market-by-market challenger leaders](strict-family-leaders.md) · [Challenger comparison CSV](strict-family-leaders.csv)
