@@ -1,5 +1,12 @@
 # NFL owner master prompt · V15
 
+[Current owner executable, launch command and native cold/warm proof](../../../tracks/nfl/current/research/v15-owner-20261208-continuation/README.md) · [December 8–15 board and all 18 weeks](../../../tracks/nfl/current/upcoming-game-cards/weekly-results.md) · [Reviewed models, original clocks and prospective totals issues](../../../tracks/nfl/current/research/v15-owner-20261208-continuation/validation/README.md)
+
+The December 8 release `37e3655a799d` resumes the verified 11:15 a.m. Pacific owner return, runs eight registered replays, and checks all 579 completed fixture-market records. The 11:33 a.m. paid board covers 15 upcoming games. Open the release for the guarded command and all 48 substages. The owner launches production.
+
+### Previous 11:02 a.m. Pacific release
+
+
 [Current SageMaker command, SHA-256 and cold/warm qualification](../../../tracks/nfl/current/research/v15-owner-20261208-1100/README.md) · [All 193 completed games with named sides and settlements](../../../tracks/nfl/current/research/v15-owner-20261208-1100/historical-picks.csv) · [1,040 saved settings and cross-sport validation](../../../tracks/nfl/current/research/v15-owner-20261208-1100/validation/README.md) · [Current eight-day board](../../../tracks/nfl/current/upcoming-game-cards/README.md)
 
 The 11:02 a.m. Pacific board covers 15 games and 45 market decisions. The current owner executable is `efea3e23cba9`. It reprices saved forecasts first, reports every upcoming game-market, and runs seven registered validation programs. The owner launches production.
