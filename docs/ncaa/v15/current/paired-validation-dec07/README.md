@@ -20,3 +20,5 @@ The men’s new certified spread leader supplied 52 archived votes and 115 curve
 [Correct/graded counts and paired disagreements](native-scorecards.csv) · [Men’s source scorecard](../../owner-runs/ncaam/latest/README.md) · [Women’s source scorecard](../../owner-runs/ncaaw/latest/README.md) · [Donor and project-method dispositions](../../research/2026-12-07-alternate-lines/intake/README.md)
 
 [9,035 matched games and contracts with source clocks](cohorts.csv.gz) · [22,773 individual missing game and evidence-class records](missing-games.csv.gz)
+
+[All 13,122 archived policy–market scorecards](../validation-2026-12-07-2020/README.md) · [Every one of the 544 alternate-line scorecards with original decision clocks](../../research/2026-12-07-alternate-lines/README.md) · [All 7,292 paired feature comparisons](../../research/2026-12-07-paired-features/README.md) · [All 16 model and control population leaders](leaders.csv)
