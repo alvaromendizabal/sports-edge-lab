@@ -1,19 +1,19 @@
 {
-  "board_generated_utc": "2026-12-08T04:26:07.585821+00:00",
+  "board_generated_utc": "2026-12-08T05:30:47.886682+00:00",
   "day": "2026-12-07",
   "public_offer_scope": "Issued selections only; coverage counts include all inspected pairs.",
   "sha256": {
-    "following-week-markets.csv": "6074c9155ca347a33d66a4687661dc2aa990e979d850536db821caf5bf425443",
-    "following-week.csv": "f3db48018b650de444a43e107e326b85d387cd624c47d3b2a00ad1df0020bda2",
-    "following-week.md": "e49577726373ac2d5690a89d945bde83ce87b57e685e44ef49dbdb819c55a981",
-    "full-eight-day-slate.csv": "8de91352fe6598ba2fbf50894e92946e64e13962ccc70602eca4e4586e796b04",
-    "pregame-discovery-summary.json": "064db785eb795acfa1ce566c74a1422dcded9c4d5b2833309598d50e0002880f",
-    "pregame-market-discovery.csv": "4b066885aeb72241c7e5b68e67122fdebb4f19c4a9f1f4a1e9349bad6cf12f40",
-    "upcoming-markets.csv": "82115e259a739f0ac3e71edf401fca306aeee52a6bc3091e6524fc31f6d40bcd",
-    "upcoming.csv": "cbdc40e467fcace88f9cbac1eb9666b3097362876a4e0ff9a0c9642bcde9f7a8",
-    "upcoming.md": "e622f2ffc77b47828788d9e520706fd93f63378ac18dcd5b98f9ec0d79bfedc6"
+    "following-week-markets.csv": "32317f4c3a89eddfd3c21d6708457d15bc654b2f5939c4f59cfe973419e93f93",
+    "following-week.csv": "9520576e28eb31268f2d12bd907c65e3b27c4dacc2080e8412c33e2bafa38b47",
+    "following-week.md": "97b6540c75e64f248c56b297a8a56a457a81a44cab66258fab186ab09eac8f19",
+    "full-eight-day-slate.csv": "997a7795726081c38c64b8f3c3135bfb6da2e6c4c209e84c6a3f62058bf8c6dc",
+    "pregame-discovery-summary.json": "36d3253b84705463fe30962307e69fca614a1431de0512ee28efd5e4f61c91e8",
+    "pregame-market-discovery.csv": "c565cc6ddd19fd2d81db79939c82941f578d6cc1c86d639a49220d4211229b92",
+    "upcoming-markets.csv": "19a9f3d82006d29371e1eda6569028f2c9abf7b9d666d5db2982623fa9767d6a",
+    "upcoming.csv": "cc01df89163b5aac454cdb5421881fede4dcf9eb0fab1a33220faa822130961c",
+    "upcoming.md": "e91a4bcfc0b710974561cac6dacf74f378b81fd04ecb4567247a348a0ca205f8"
   },
-  "source": "bounded pregame issue ab55b1d0977d / prior 3b077227c4c3",
+  "source": "20261208T053040.656110Z-c713c1",
   "summaries": {
     "following-week": {
       "current": 0,
