@@ -1,0 +1,33 @@
+{
+  "league": "ncaaw",
+  "panels": [
+    {
+      "panel": "outright",
+      "settings": 513,
+      "fixture_markets": 1967,
+      "changed_votes": 0,
+      "changed_weekly_locks": 0
+    },
+    {
+      "panel": "winner",
+      "settings": 513,
+      "fixture_markets": 322,
+      "changed_votes": 0,
+      "changed_weekly_locks": 0
+    },
+    {
+      "panel": "spread",
+      "settings": 482,
+      "fixture_markets": 438,
+      "changed_votes": 0,
+      "changed_weekly_locks": 0
+    },
+    {
+      "panel": "total",
+      "settings": 476,
+      "fixture_markets": 519,
+      "changed_votes": 0,
+      "changed_weekly_locks": 0
+    }
+  ]
+}

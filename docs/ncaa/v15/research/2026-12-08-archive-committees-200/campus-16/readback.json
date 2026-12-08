@@ -1,0 +1,264 @@
+{
+  "signed_inputs": [
+    "20261208T192114433274Z",
+    "20261208T192036420807Z"
+  ],
+  "scope": "independent recalculation on sixteen earlier subscriber observations; separate from machine qualification",
+  "graded": 5879,
+  "eligible_final_market_slots": 11943,
+  "added": 16,
+  "files": [
+    {
+      "division": "ncaam",
+      "file": "archive-residual-locks.csv",
+      "bytes": 3014,
+      "sha256": "46a3363232b609d4a68c7814cec21619fc111904fb5ea5df150914ce3571554b",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "archive-residual-votes.csv.gz",
+      "bytes": 317421,
+      "sha256": "1cf148ae7165daa6c5f03b2561dbfc21eeb9e769620d602312a3800ba54edc5d",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "archive-residual-cards.csv",
+      "bytes": 3135,
+      "sha256": "7c838d796cbe738556a315b34f037531272bd69323945737cde6d7c3130b6d22",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "archive-committees.json",
+      "bytes": 4023,
+      "sha256": "b99177c5850f0d4f2cba399a676d96aaab1a8517af7a017f1970abe7198bfb6d",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "archive-calibration-pairs.csv.gz",
+      "bytes": 157914,
+      "sha256": "ecf421ec1a4972aa9a97420b341eaab00189a7400a8a70c99b466586b9200380",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "archive-committee-locks.csv.gz",
+      "bytes": 7190,
+      "sha256": "7d5db6682e8552570978f0edef3a3d31dc1af6adbb11f5c4b984d3adaa4fa319",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "archive-committee-games.csv.gz",
+      "bytes": 690693,
+      "sha256": "a6f889da35e8f8fda7fcc0405df49ae1c7abd6e5e80d33db53e1a8551feed6a0",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "archive-committee-votes.csv.gz",
+      "bytes": 297897,
+      "sha256": "76bf5bc094725f015b9467b33e9662d07480583c82bd79c20f19dbf0842f6b03",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "archive-committee-cards.csv.gz",
+      "bytes": 360796,
+      "sha256": "b6560819a347167dbbb292c24fdc3d7d27442f5eca1c8fdfd0f60d49b261acc9",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "recount.json",
+      "bytes": 888,
+      "sha256": "fdc79fe2848daffa8c6fccae82c0676dc1a1890da00b45dc2781458e04e1ad75",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "held-week-reversal.json",
+      "bytes": 647,
+      "sha256": "36a18f0d7e4f523ddec6d444e7a30a9d4c26e7613e4691a1f3a3b61afca4abd3",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaam",
+      "file": "closest-season-leaders.csv",
+      "bytes": 2522,
+      "sha256": "974a1b6b2b9ea6e37e8cd36dd5d9ebe6acaa5aeb8b28e9cd27df46364d28d9ce",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaam",
+      "file": "closest-season-scorecards.csv.gz",
+      "bytes": 1236198,
+      "sha256": "31122589333010bf1732dce5266525d67804d6a16e1817026b57cad91a598a02",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaam",
+      "file": "season-game-comparisons.csv.gz",
+      "bytes": 746066,
+      "sha256": "f5fab837b4fb4f7a2767b6c1b5adf557e256e3e47674679a5c5f6f3a5f4a4889",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaam",
+      "file": "season-weekly-elections.csv",
+      "bytes": 3415,
+      "sha256": "cdc87068924da4653795fd709ba51f9ec890f41ace7d29048d81978265332221",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaam",
+      "file": "season-market-counts.csv",
+      "bytes": 636,
+      "sha256": "57efb6925050e53cb13076e3654de116e7b27bd3b98d021ef8b23d3dae37cf35",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaam",
+      "file": "season-family-leaders.csv",
+      "bytes": 9484,
+      "sha256": "482ed53ead879940bb69334dd6e4a46bb8d0d179114c5ed0cf058c57167706de",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaam",
+      "file": "season-outright-all.csv.gz",
+      "bytes": 77183,
+      "sha256": "54191f1dbb3249e6e2a93e99e006b253dc1dfebef816cb1bf6a6d978b1562940",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaaw",
+      "file": "archive-residual-locks.csv",
+      "bytes": 3055,
+      "sha256": "f17eeb507d51d18ade8e32a530ad1e6f1a2beff9ba2312eaca1739094923dffe",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "archive-residual-votes.csv.gz",
+      "bytes": 88543,
+      "sha256": "f0ff948274c1ff824fe9ffd830c8f33a1976d582006ac6a68e4ed30e2eda2dc6",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "archive-residual-cards.csv",
+      "bytes": 3041,
+      "sha256": "dce4dece9d974d2ccd17de47d6b98e99774455b3f9fd8e1c353b06aa3383defe",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "archive-committees.json",
+      "bytes": 3936,
+      "sha256": "bcbd97d5d17ba8b8835b5f1b48755c59ac71a98cf99f861a0c7634ad8689b54a",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "archive-calibration-pairs.csv.gz",
+      "bytes": 5560,
+      "sha256": "2021bd4435b87cfc66ed8168a7a680053f4df46e0bfb08d7883a5f10373df5ad",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "archive-committee-locks.csv.gz",
+      "bytes": 2712,
+      "sha256": "852ba4e22a76987ac19e0c6af8746edc22e0c8d98173d3c92c05a1ecc956f25c",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "archive-committee-games.csv.gz",
+      "bytes": 248095,
+      "sha256": "1783dcd7788fb1f42008635b9feefcbb06e2102409cae85fafa68578de703a0d",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "archive-committee-votes.csv.gz",
+      "bytes": 82869,
+      "sha256": "689603a6c39e048dc7612a9bbc7e20c9ecf12d7479aa54a70fb10108bd2861aa",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "archive-committee-cards.csv.gz",
+      "bytes": 128225,
+      "sha256": "dbf5c15fabc643df04499e433d105981a6300a2f558313fa1f6a01d953afd490",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "recount.json",
+      "bytes": 877,
+      "sha256": "d792c6a3aacc7e22b36e68ac8909985f5918de21d9eff077750e665d0200225f",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "held-week-reversal.json",
+      "bytes": 640,
+      "sha256": "5d7aedab24a743d723c849e835bc986fd6565890627de58587447d4bc982f94e",
+      "independent_normalized_replay_match": null
+    },
+    {
+      "division": "ncaaw",
+      "file": "closest-season-leaders.csv",
+      "bytes": 2681,
+      "sha256": "b4eb26b81fb19d171e0762a440017bcaabdea8ff954d974030bdca61537ee7e9",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaaw",
+      "file": "closest-season-scorecards.csv.gz",
+      "bytes": 353129,
+      "sha256": "60559228593073c1cd00a0f0368514d9c23015efa6a78e45aa0a437fbf7843bd",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaaw",
+      "file": "season-game-comparisons.csv.gz",
+      "bytes": 565179,
+      "sha256": "3c689be0ec7f85b181192cb67da257c9d7d71830c0e706ce2e2c059197e65fbc",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaaw",
+      "file": "season-weekly-elections.csv",
+      "bytes": 3139,
+      "sha256": "43dad1dbba3614a3f8ed736a96ca22c07193cac9c7850173ef3fd3e7f0dd4af7",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaaw",
+      "file": "season-market-counts.csv",
+      "bytes": 613,
+      "sha256": "68c62da67273bc10d115a33892e11e2aa0e71addd8de8009fdfecaeee7b8374b",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaaw",
+      "file": "season-family-leaders.csv",
+      "bytes": 8915,
+      "sha256": "4cc7cf826a149044233a5daec7e4f5b7fb68fe2b050483914e207d4ed5e9b7db",
+      "independent_normalized_replay_match": true
+    },
+    {
+      "division": "ncaaw",
+      "file": "season-outright-all.csv.gz",
+      "bytes": 67609,
+      "sha256": "347ea276bd73b67f07dbbc5e50a1abc9252d95efb2f1292f8ef7b139e773d34e",
+      "independent_normalized_replay_match": true
+    }
+  ]
+}

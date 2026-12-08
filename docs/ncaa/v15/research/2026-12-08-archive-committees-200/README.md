@@ -1,5 +1,7 @@
 # NCAA archived score forecasts on all finals
 
+[Updated all-season scorecards, weekly elections and all missing games after 16 recovered cutoff observations](campus-16/README.md)
+
 The best historical combination of a committed component and the saved NCAA score forecast called **1,451 of 2,014 men's winners (72.05%)** and **1,421 of 1,967 women's winners (72.24%)**. The established outright incumbent called 1,438 and 1,418. The archive component supplied 97 of the men's decisions and 84 of the women's decisions. Three men's games and two women's games needed the registered designated-home default. These are rankings after reviewing the season. The original metadata labels the winning archived objects `unqualified_reconstruction` even where their archive track is called canonical.
 
 | Division | Identical priced contract | Best correct | Kalshi correct | Graded |
