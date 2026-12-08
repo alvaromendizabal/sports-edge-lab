@@ -1,6 +1,8 @@
 # NCAA Division I women · 2026–27
 
-The latest ledger contains 5,786 announced fixtures and 1,961 finals. The production regrade covers 1,960 finals. The subsequent Grand Canyon final added three missing market inputs and left all correct/graded counts unchanged.
+The 7:49 p.m. Pacific owner return verified 5,786 announced fixtures and 1,962 finals. The December 7–14 board covers 279 fixtures. The 7:55 p.m. Kalshi catalog and bulk book returned no women’s events. Among the 261 upcoming fixtures, 68 winners, two spreads and three totals retain a previous priced issue. The board records their original quotes and issue times.
+
+[Matched scores and contract coverage at exact T−15](exact-regrade/README.md) · [Highest observed policies and fallback counts](../best-observed.md) · [Latest historical-model and transfer validation](../validation-2026-12-07-1949/README.md) · [December 7 evening final scores and paid-provider evidence](../later-finals-dec07-1955.csv)
 
 [Weekly picks and clocks](week.csv) · [Following Monday–Sunday](following-week.csv) · [Full season](fixtures.csv.gz) · [Matched native validation](matched.csv) · [Source gaps](coverage.json) · [Provider-only historical validation](provider-scorecard.json)
 
@@ -20,4 +22,4 @@ The season ledger uses `winner_validation_quote_utc` for the native validation s
 
 [All picks with individual clocks](picks-with-times.md) · [Latest signed owner execution](../../owner-runs/ncaaw/latest/README.md) · [Highest observed policies](../best-observed.md)
 
-[Latest final and its original picks](../later-finals/2026-12-07-grand-canyon/README.md) · [All 5,258 missing provider inputs through the latest final](provider-gaps-latest.csv.gz)
+[Grand Canyon’s December 7 final and original picks](../later-finals/2026-12-07-grand-canyon/README.md) · [All 5,261 missing provider inputs through the latest final](provider-gaps-latest.csv.gz)

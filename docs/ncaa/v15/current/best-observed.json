@@ -14,7 +14,14 @@
         "n": 818,
         "c": 591,
         "control": 586,
-        "direct": 78
+        "direct": 78,
+        "archive_objects": [
+          "b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea"
+        ],
+        "matched_direct": 64,
+        "matched_fallback": 754,
+        "direct_correct_on_matched": 53,
+        "fallback_correct_on_matched": 538
       }
     ]
   },
@@ -22,18 +29,25 @@
     "league": "ncaam",
     "market": "winner",
     "evidence": "provider_observed",
-    "full_control_population": 1244,
-    "control_correct": 918,
+    "full_control_population": 1245,
+    "control_correct": 919,
     "eligible_comparison_records": 725,
     "models_tied": 1,
     "top": [
       {
         "source": "Signed forecast archive",
         "policy": "frontier_7e966dcc62899e3eb61e33ad",
-        "n": 1244,
-        "c": 926,
-        "control": 918,
-        "direct": 77
+        "n": 1245,
+        "c": 927,
+        "control": 919,
+        "direct": 78,
+        "archive_objects": [
+          "b5ff6c979d26a5bfdaac868ed4b2387b83d3ac40d23329d6209348facd24bcea"
+        ],
+        "matched_direct": 76,
+        "matched_fallback": 1169,
+        "direct_correct_on_matched": 66,
+        "fallback_correct_on_matched": 861
       }
     ]
   },
@@ -52,7 +66,11 @@
         "n": 198,
         "c": 108,
         "control": 100,
-        "direct": 52
+        "direct": 52,
+        "matched_direct": 52,
+        "matched_fallback": 146,
+        "direct_correct_on_matched": 33,
+        "fallback_correct_on_matched": 75
       }
     ]
   },
@@ -71,7 +89,11 @@
         "n": 1189,
         "c": 683,
         "control": 671,
-        "direct": 90
+        "direct": 90,
+        "matched_direct": 90,
+        "matched_fallback": 1099,
+        "direct_correct_on_matched": 56,
+        "fallback_correct_on_matched": 627
       }
     ]
   },
@@ -79,7 +101,7 @@
     "league": "ncaam",
     "market": "spread",
     "evidence": "provider_observed",
-    "full_control_population": 1123,
+    "full_control_population": 1124,
     "control_correct": 618,
     "eligible_comparison_records": 377,
     "models_tied": 2,
@@ -87,18 +109,26 @@
       {
         "source": "Provider policies",
         "policy": "frozen_residual_else_market",
-        "n": 1123,
-        "c": 629,
+        "n": 1124,
+        "c": 630,
         "control": 618,
-        "direct": 149
+        "direct": 150,
+        "matched_direct": 148,
+        "matched_fallback": 976,
+        "direct_correct_on_matched": 88,
+        "fallback_correct_on_matched": 542
       },
       {
         "source": "Provider policies",
         "policy": "issued_else_market",
-        "n": 1123,
-        "c": 629,
+        "n": 1124,
+        "c": 630,
         "control": 618,
-        "direct": 152
+        "direct": 153,
+        "matched_direct": 151,
+        "matched_fallback": 973,
+        "direct_correct_on_matched": 90,
+        "fallback_correct_on_matched": 540
       }
     ]
   },
@@ -117,7 +147,11 @@
         "n": 189,
         "c": 108,
         "control": 99,
-        "direct": 189
+        "direct": 189,
+        "matched_direct": 189,
+        "matched_fallback": 0,
+        "direct_correct_on_matched": 108,
+        "fallback_correct_on_matched": 0
       },
       {
         "source": "Native policies",
@@ -125,7 +159,11 @@
         "n": 189,
         "c": 108,
         "control": 99,
-        "direct": 189
+        "direct": 189,
+        "matched_direct": 189,
+        "matched_fallback": 0,
+        "direct_correct_on_matched": 108,
+        "fallback_correct_on_matched": 0
       },
       {
         "source": "Native policies",
@@ -133,7 +171,11 @@
         "n": 189,
         "c": 108,
         "control": 99,
-        "direct": 189
+        "direct": 189,
+        "matched_direct": 189,
+        "matched_fallback": 0,
+        "direct_correct_on_matched": 108,
+        "fallback_correct_on_matched": 0
       }
     ]
   },
@@ -152,7 +194,11 @@
         "n": 1206,
         "c": 687,
         "control": 680,
-        "direct": 620
+        "direct": 620,
+        "matched_direct": 620,
+        "matched_fallback": 586,
+        "direct_correct_on_matched": 345,
+        "fallback_correct_on_matched": 342
       }
     ]
   },
@@ -160,7 +206,7 @@
     "league": "ncaam",
     "market": "total",
     "evidence": "provider_observed",
-    "full_control_population": 1352,
+    "full_control_population": 1353,
     "control_correct": 707,
     "eligible_comparison_records": 372,
     "models_tied": 1,
@@ -168,10 +214,14 @@
       {
         "source": "Postseason score & paired-score error transfers",
         "policy": "prior_two_paired",
-        "n": 1352,
+        "n": 1353,
         "c": 713,
         "control": 707,
-        "direct": 26
+        "direct": 26,
+        "matched_direct": 26,
+        "matched_fallback": 1327,
+        "direct_correct_on_matched": 14,
+        "fallback_correct_on_matched": 699
       }
     ]
   },
@@ -190,7 +240,14 @@
         "n": 196,
         "c": 160,
         "control": 156,
-        "direct": 73
+        "direct": 73,
+        "archive_objects": [
+          "5bcbaa48e743e062eb7297c80494adcd095979c4f67c756f0740806b38994aba"
+        ],
+        "matched_direct": 43,
+        "matched_fallback": 153,
+        "direct_correct_on_matched": 32,
+        "fallback_correct_on_matched": 128
       }
     ]
   },
@@ -209,7 +266,11 @@
         "n": 179,
         "c": 156,
         "control": 153,
-        "direct": 9
+        "direct": 9,
+        "matched_direct": 9,
+        "matched_fallback": 170,
+        "direct_correct_on_matched": 8,
+        "fallback_correct_on_matched": 148
       }
     ]
   },
@@ -228,7 +289,11 @@
         "n": 102,
         "c": 60,
         "control": 55,
-        "direct": 36
+        "direct": 36,
+        "matched_direct": 36,
+        "matched_fallback": 66,
+        "direct_correct_on_matched": 24,
+        "fallback_correct_on_matched": 36
       },
       {
         "source": "Native policies",
@@ -236,7 +301,11 @@
         "n": 102,
         "c": 60,
         "control": 55,
-        "direct": 36
+        "direct": 36,
+        "matched_direct": 36,
+        "matched_fallback": 66,
+        "direct_correct_on_matched": 24,
+        "fallback_correct_on_matched": 36
       },
       {
         "source": "Frozen components",
@@ -244,7 +313,11 @@
         "n": 102,
         "c": 60,
         "control": 55,
-        "direct": 36
+        "direct": 36,
+        "matched_direct": 36,
+        "matched_fallback": 66,
+        "direct_correct_on_matched": 24,
+        "fallback_correct_on_matched": 36
       },
       {
         "source": "Frozen components",
@@ -252,7 +325,11 @@
         "n": 102,
         "c": 60,
         "control": 55,
-        "direct": 36
+        "direct": 36,
+        "matched_direct": 36,
+        "matched_fallback": 66,
+        "direct_correct_on_matched": 24,
+        "fallback_correct_on_matched": 36
       },
       {
         "source": "Frozen components",
@@ -260,7 +337,11 @@
         "n": 102,
         "c": 60,
         "control": 55,
-        "direct": 36
+        "direct": 36,
+        "matched_direct": 36,
+        "matched_fallback": 66,
+        "direct_correct_on_matched": 24,
+        "fallback_correct_on_matched": 36
       },
       {
         "source": "Frozen components",
@@ -268,7 +349,11 @@
         "n": 102,
         "c": 60,
         "control": 55,
-        "direct": 36
+        "direct": 36,
+        "matched_direct": 36,
+        "matched_fallback": 66,
+        "direct_correct_on_matched": 24,
+        "fallback_correct_on_matched": 36
       },
       {
         "source": "Frozen components",
@@ -276,7 +361,11 @@
         "n": 102,
         "c": 60,
         "control": 55,
-        "direct": 36
+        "direct": 36,
+        "matched_direct": 36,
+        "matched_fallback": 66,
+        "direct_correct_on_matched": 24,
+        "fallback_correct_on_matched": 36
       },
       {
         "source": "Frozen components",
@@ -284,7 +373,11 @@
         "n": 102,
         "c": 60,
         "control": 55,
-        "direct": 36
+        "direct": 36,
+        "matched_direct": 36,
+        "matched_fallback": 66,
+        "direct_correct_on_matched": 24,
+        "fallback_correct_on_matched": 36
       }
     ]
   },
@@ -303,7 +396,11 @@
         "n": 374,
         "c": 248,
         "control": 248,
-        "direct": 374
+        "direct": 374,
+        "matched_direct": 374,
+        "matched_fallback": 0,
+        "direct_correct_on_matched": 248,
+        "fallback_correct_on_matched": 0
       },
       {
         "source": "Signed forecast archive",
@@ -311,7 +408,14 @@
         "n": 374,
         "c": 248,
         "control": 248,
-        "direct": 65
+        "direct": 65,
+        "archive_objects": [
+          "554a02e9874dee69c6cf10d5add3da2a4ac74a1d3914444f9d77e09fa203f4d8"
+        ],
+        "matched_direct": 65,
+        "matched_fallback": 309,
+        "direct_correct_on_matched": 41,
+        "fallback_correct_on_matched": 207
       },
       {
         "source": "Signed forecast archive",
@@ -319,7 +423,14 @@
         "n": 374,
         "c": 248,
         "control": 248,
-        "direct": 65
+        "direct": 65,
+        "archive_objects": [
+          "58034ef4fafad839fa669945aeaf20253a5f85de7945f479c2dcb6a4b3de038d"
+        ],
+        "matched_direct": 65,
+        "matched_fallback": 309,
+        "direct_correct_on_matched": 41,
+        "fallback_correct_on_matched": 207
       },
       {
         "source": "Transfer panel",
@@ -327,7 +438,11 @@
         "n": 374,
         "c": 248,
         "control": 248,
-        "direct": 0
+        "direct": 0,
+        "matched_direct": 0,
+        "matched_fallback": 374,
+        "direct_correct_on_matched": 0,
+        "fallback_correct_on_matched": 248
       },
       {
         "source": "Transfer panel",
@@ -335,7 +450,11 @@
         "n": 374,
         "c": 248,
         "control": 248,
-        "direct": 0
+        "direct": 0,
+        "matched_direct": 0,
+        "matched_fallback": 374,
+        "direct_correct_on_matched": 0,
+        "fallback_correct_on_matched": 248
       },
       {
         "source": "Transfer panel",
@@ -343,7 +462,11 @@
         "n": 374,
         "c": 248,
         "control": 248,
-        "direct": 0
+        "direct": 0,
+        "matched_direct": 0,
+        "matched_fallback": 374,
+        "direct_correct_on_matched": 0,
+        "fallback_correct_on_matched": 248
       },
       {
         "source": "Transfer panel",
@@ -351,7 +474,11 @@
         "n": 374,
         "c": 248,
         "control": 248,
-        "direct": 3
+        "direct": 3,
+        "matched_direct": 0,
+        "matched_fallback": 374,
+        "direct_correct_on_matched": 0,
+        "fallback_correct_on_matched": 248
       },
       {
         "source": "Transfer panel",
@@ -359,7 +486,11 @@
         "n": 374,
         "c": 248,
         "control": 248,
-        "direct": 3
+        "direct": 3,
+        "matched_direct": 0,
+        "matched_fallback": 374,
+        "direct_correct_on_matched": 0,
+        "fallback_correct_on_matched": 248
       },
       {
         "source": "Postseason score & paired-score error transfers",
@@ -367,7 +498,11 @@
         "n": 374,
         "c": 248,
         "control": 248,
-        "direct": 2
+        "direct": 2,
+        "matched_direct": 2,
+        "matched_fallback": 372,
+        "direct_correct_on_matched": 1,
+        "fallback_correct_on_matched": 247
       }
     ]
   },
@@ -386,7 +521,14 @@
         "n": 152,
         "c": 92,
         "control": 89,
-        "direct": 16
+        "direct": 16,
+        "archive_objects": [
+          "1d8191a5b2c8941857cc1ba2b05e085d23f591a862592e64d30b1d0178b5478f"
+        ],
+        "matched_direct": 16,
+        "matched_fallback": 136,
+        "direct_correct_on_matched": 9,
+        "fallback_correct_on_matched": 83
       },
       {
         "source": "Signed forecast archive",
@@ -394,7 +536,14 @@
         "n": 152,
         "c": 92,
         "control": 89,
-        "direct": 16
+        "direct": 16,
+        "archive_objects": [
+          "66431992185bb9d38895588c7bacd913d2d8c1b3f0432dba8b738f3cf6890413"
+        ],
+        "matched_direct": 16,
+        "matched_fallback": 136,
+        "direct_correct_on_matched": 9,
+        "fallback_correct_on_matched": 83
       },
       {
         "source": "Signed forecast archive",
@@ -402,7 +551,14 @@
         "n": 152,
         "c": 92,
         "control": 89,
-        "direct": 16
+        "direct": 16,
+        "archive_objects": [
+          "b3d3e43b13eb1d209429b1cfad38d56d05e50abc7526e7ea8c1d69eb2d8eb26e"
+        ],
+        "matched_direct": 16,
+        "matched_fallback": 136,
+        "direct_correct_on_matched": 9,
+        "fallback_correct_on_matched": 83
       }
     ]
   },
@@ -421,7 +577,11 @@
         "n": 71,
         "c": 43,
         "control": 40,
-        "direct": 23
+        "direct": 23,
+        "matched_direct": 23,
+        "matched_fallback": 48,
+        "direct_correct_on_matched": 14,
+        "fallback_correct_on_matched": 29
       },
       {
         "source": "Signed forecast archive",
@@ -429,7 +589,14 @@
         "n": 71,
         "c": 43,
         "control": 40,
-        "direct": 9
+        "direct": 9,
+        "archive_objects": [
+          "35cfc8e936681d97fba3341a6455cb0ba0cd9a3a1212cc58bd936126712740c8"
+        ],
+        "matched_direct": 9,
+        "matched_fallback": 62,
+        "direct_correct_on_matched": 7,
+        "fallback_correct_on_matched": 36
       },
       {
         "source": "Signed forecast archive",
@@ -437,7 +604,14 @@
         "n": 71,
         "c": 43,
         "control": 40,
-        "direct": 9
+        "direct": 9,
+        "archive_objects": [
+          "99f1c4b623129023aa4604b685f6a36eb585bc82586ba05eb6df94212e548f70"
+        ],
+        "matched_direct": 9,
+        "matched_fallback": 62,
+        "direct_correct_on_matched": 7,
+        "fallback_correct_on_matched": 36
       },
       {
         "source": "Signed forecast archive",
@@ -445,7 +619,14 @@
         "n": 71,
         "c": 43,
         "control": 40,
-        "direct": 9
+        "direct": 9,
+        "archive_objects": [
+          "f20c173a5225db8efbfcb6c845135b188e0e7926e588deec8509a9947f3f9887"
+        ],
+        "matched_direct": 9,
+        "matched_fallback": 62,
+        "direct_correct_on_matched": 7,
+        "fallback_correct_on_matched": 36
       },
       {
         "source": "Frozen components",
@@ -453,7 +634,11 @@
         "n": 71,
         "c": 43,
         "control": 40,
-        "direct": 23
+        "direct": 23,
+        "matched_direct": 23,
+        "matched_fallback": 48,
+        "direct_correct_on_matched": 14,
+        "fallback_correct_on_matched": 29
       },
       {
         "source": "Frozen components",
@@ -461,7 +646,11 @@
         "n": 71,
         "c": 43,
         "control": 40,
-        "direct": 23
+        "direct": 23,
+        "matched_direct": 23,
+        "matched_fallback": 48,
+        "direct_correct_on_matched": 14,
+        "fallback_correct_on_matched": 29
       },
       {
         "source": "Transfer panel",
@@ -469,7 +658,11 @@
         "n": 71,
         "c": 43,
         "control": 40,
-        "direct": 45
+        "direct": 45,
+        "matched_direct": 0,
+        "matched_fallback": 71,
+        "direct_correct_on_matched": 0,
+        "fallback_correct_on_matched": 43
       }
     ]
   },
@@ -488,7 +681,11 @@
         "n": 377,
         "c": 259,
         "control": 254,
-        "direct": 134
+        "direct": 134,
+        "matched_direct": 134,
+        "matched_fallback": 243,
+        "direct_correct_on_matched": 95,
+        "fallback_correct_on_matched": 164
       },
       {
         "source": "Signed forecast archive",
@@ -496,7 +693,15 @@
         "n": 377,
         "c": 259,
         "control": 254,
-        "direct": 68
+        "direct": 68,
+        "archive_objects": [
+          "9a24fa496943b6804c3b79e12037d0f22eaaf595da62dbd4e956107399f5bbc8",
+          "bd9389ebc51d0ec086d8a347346857a76036ffa2ff38660bc3ece365f93059ef"
+        ],
+        "matched_direct": 68,
+        "matched_fallback": 309,
+        "direct_correct_on_matched": 51,
+        "fallback_correct_on_matched": 208
       },
       {
         "source": "Signed forecast archive",
@@ -504,7 +709,15 @@
         "n": 377,
         "c": 259,
         "control": 254,
-        "direct": 68
+        "direct": 68,
+        "archive_objects": [
+          "9a24fa496943b6804c3b79e12037d0f22eaaf595da62dbd4e956107399f5bbc8",
+          "bd9389ebc51d0ec086d8a347346857a76036ffa2ff38660bc3ece365f93059ef"
+        ],
+        "matched_direct": 68,
+        "matched_fallback": 309,
+        "direct_correct_on_matched": 51,
+        "fallback_correct_on_matched": 208
       },
       {
         "source": "Signed forecast archive",
@@ -512,7 +725,14 @@
         "n": 377,
         "c": 259,
         "control": 254,
-        "direct": 68
+        "direct": 68,
+        "archive_objects": [
+          "f8e1644d5912bcf843e6dabe7cf05fa49f4352ba88eb7d3612ac6d3068665c7e"
+        ],
+        "matched_direct": 68,
+        "matched_fallback": 309,
+        "direct_correct_on_matched": 51,
+        "fallback_correct_on_matched": 208
       },
       {
         "source": "Transfer panel",
@@ -520,7 +740,11 @@
         "n": 377,
         "c": 259,
         "control": 254,
-        "direct": 299
+        "direct": 299,
+        "matched_direct": 0,
+        "matched_fallback": 377,
+        "direct_correct_on_matched": 0,
+        "fallback_correct_on_matched": 259
       }
     ]
   },
@@ -539,7 +763,14 @@
         "n": 260,
         "c": 149,
         "control": 144,
-        "direct": 21
+        "direct": 21,
+        "archive_objects": [
+          "085ea4b70dc493ddea03a1fead414970cce5dd75379ce5f33146f7f44eb1a17a"
+        ],
+        "matched_direct": 21,
+        "matched_fallback": 239,
+        "direct_correct_on_matched": 18,
+        "fallback_correct_on_matched": 131
       },
       {
         "source": "Signed forecast archive",
@@ -547,7 +778,14 @@
         "n": 260,
         "c": 149,
         "control": 144,
-        "direct": 21
+        "direct": 21,
+        "archive_objects": [
+          "6e4622a47284b914b6f4878394de62b7df1a90e2156ec02053f234d0a78d6cab"
+        ],
+        "matched_direct": 21,
+        "matched_fallback": 239,
+        "direct_correct_on_matched": 18,
+        "fallback_correct_on_matched": 131
       },
       {
         "source": "Signed forecast archive",
@@ -555,7 +793,14 @@
         "n": 260,
         "c": 149,
         "control": 144,
-        "direct": 30
+        "direct": 30,
+        "archive_objects": [
+          "registered_fbs_family_vote"
+        ],
+        "matched_direct": 29,
+        "matched_fallback": 231,
+        "direct_correct_on_matched": 21,
+        "fallback_correct_on_matched": 128
       }
     ]
   }

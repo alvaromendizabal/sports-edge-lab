@@ -1,0 +1,213 @@
+{
+  "registration_sha256": "924cccd80122337725c21ca21a9e8d1dac575d4c66abf5bf9ca65d47b3bb8a76",
+  "leagues": [
+    {
+      "division": "ncaam",
+      "recounted_choices": 58576,
+      "recounted_scorecards": 64,
+      "transfer_direct": 11543,
+      "new_scorecards": 8,
+      "new_choices": 7322,
+      "new_direct": 51,
+      "new_fits": 0,
+      "independently_issued_picks": 0,
+      "source_archive_scorecards": 9286,
+      "common_direct_scorecards_corrected": 5718,
+      "families": {
+        "calibration": {
+          "objects": 831,
+          "timely": 356,
+          "directly_scored": 356
+        },
+        "catboost": {
+          "objects": 173,
+          "timely": 73,
+          "directly_scored": 69
+        },
+        "extra_trees": {
+          "objects": 178,
+          "timely": 76,
+          "directly_scored": 72
+        },
+        "hist_gradient": {
+          "objects": 181,
+          "timely": 79,
+          "directly_scored": 75
+        },
+        "lightgbm": {
+          "objects": 175,
+          "timely": 73,
+          "directly_scored": 69
+        },
+        "linear": {
+          "objects": 186,
+          "timely": 84,
+          "directly_scored": 78
+        },
+        "paired catboost": {
+          "objects": 2,
+          "timely": 2,
+          "directly_scored": 2
+        },
+        "paired extra_trees": {
+          "objects": 2,
+          "timely": 2,
+          "directly_scored": 2
+        },
+        "paired hist_gradient": {
+          "objects": 2,
+          "timely": 2,
+          "directly_scored": 2
+        },
+        "paired lightgbm": {
+          "objects": 2,
+          "timely": 2,
+          "directly_scored": 2
+        },
+        "paired linear": {
+          "objects": 1,
+          "timely": 1,
+          "directly_scored": 1
+        },
+        "paired pytorch": {
+          "objects": 2,
+          "timely": 2,
+          "directly_scored": 2
+        },
+        "paired random_forest": {
+          "objects": 2,
+          "timely": 2,
+          "directly_scored": 2
+        },
+        "paired spline_gam": {
+          "objects": 2,
+          "timely": 2,
+          "directly_scored": 2
+        },
+        "paired tensorflow": {
+          "objects": 1,
+          "timely": 1,
+          "directly_scored": 1
+        },
+        "paired xgboost": {
+          "objects": 2,
+          "timely": 2,
+          "directly_scored": 2
+        },
+        "pytorch": {
+          "objects": 171,
+          "timely": 73,
+          "directly_scored": 69
+        },
+        "random_forest": {
+          "objects": 173,
+          "timely": 72,
+          "directly_scored": 68
+        },
+        "spline_gam": {
+          "objects": 171,
+          "timely": 73,
+          "directly_scored": 69
+        },
+        "tensorflow": {
+          "objects": 83,
+          "timely": 35,
+          "directly_scored": 33
+        },
+        "xgboost": {
+          "objects": 175,
+          "timely": 73,
+          "directly_scored": 69
+        }
+      },
+      "input_sha256": {
+        "ncaam-native.csv.gz": "c6948cb0bf9db89d3bb048728006b8b029f4fa76eae53252dec2d17436a978ae",
+        "ncaam-provider.csv": "096226087c7c31f0894a6fdb94130e6b188a815b27b970f58b87253a9738292c",
+        "ncaam-rows.csv.gz": "8c622f32bb60037120bdbdf2166f102cda50d63751e875daccbb350e80c7bd3e",
+        "ncaam-scorecards.csv": "714bc3a9debd2fd43579690349992c66e9c9e24020213d4d029376579866bd21",
+        "ncaam-archive.csv.gz": "dfd7a8a196b241c1a72412823cfa701dfa71bfbd810292328f5982490620cbc7",
+        "ncaam-inventory.csv.gz": "9d043995914fc26ad12d2e65f0ecdf6550897afd859a3371be4710ce2393c577",
+        "validation_assets.json": "1fc75f4a90daa26ebfdf9f733c1d7cd72b9025ee5ae87e5758ebaf9d17408e92"
+      }
+    },
+    {
+      "division": "ncaaw",
+      "recounted_choices": 13688,
+      "recounted_scorecards": 64,
+      "transfer_direct": 396,
+      "new_scorecards": 8,
+      "new_choices": 1711,
+      "new_direct": 62,
+      "new_fits": 0,
+      "independently_issued_picks": 0,
+      "source_archive_scorecards": 3836,
+      "common_direct_scorecards_corrected": 3590,
+      "families": {
+        "calibration": {
+          "objects": 72,
+          "timely": 40,
+          "directly_scored": 40
+        },
+        "catboost": {
+          "objects": 94,
+          "timely": 0,
+          "directly_scored": 0
+        },
+        "extra_trees": {
+          "objects": 113,
+          "timely": 15,
+          "directly_scored": 9
+        },
+        "hist_gradient": {
+          "objects": 114,
+          "timely": 15,
+          "directly_scored": 9
+        },
+        "lightgbm": {
+          "objects": 96,
+          "timely": 0,
+          "directly_scored": 0
+        },
+        "linear": {
+          "objects": 119,
+          "timely": 19,
+          "directly_scored": 12
+        },
+        "paired random_forest": {
+          "objects": 1,
+          "timely": 1,
+          "directly_scored": 1
+        },
+        "pytorch": {
+          "objects": 88,
+          "timely": 0,
+          "directly_scored": 0
+        },
+        "random_forest": {
+          "objects": 103,
+          "timely": 5,
+          "directly_scored": 3
+        },
+        "spline_gam": {
+          "objects": 93,
+          "timely": 0,
+          "directly_scored": 0
+        },
+        "xgboost": {
+          "objects": 98,
+          "timely": 0,
+          "directly_scored": 0
+        }
+      },
+      "input_sha256": {
+        "ncaaw-native.csv.gz": "95c8680d82978658d1c60af0515f45991cbb4357fee6f868b335c95646783252",
+        "ncaaw-provider.csv": "160c5450bbce8836045da8cd08498a8e37a2d06cb86ac28b6c0de2d028002bb4",
+        "ncaaw-rows.csv.gz": "10a910359f2f481a094546b00c4ba7805993f696294399a8c2dfb5ac92ef7736",
+        "ncaaw-scorecards.csv": "5116f303897d0490b785a775f5dc8caec975140d250321547ce61bfa941d8a77",
+        "ncaaw-archive.csv.gz": "7064a00a6661aedf54f93c932d8552f98ef0b3f7113b00692932819335a8709a",
+        "ncaaw-inventory.csv.gz": "2e586d44a0a004985847b6330d9029f98e6bf3edc70fbfcb2c756fca553573d9",
+        "validation_assets.json": "403993468964b8f123736556f4b8c90dee63f2d85045d92cd678e3c8c43cedaf"
+      }
+    }
+  ]
+}

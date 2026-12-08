@@ -1,0 +1,9 @@
+league,market,evidence,graded,correct,market_correct,model_only,market_only,both_correct,both_wrong,direct,fallback,wilson95,additional_correct_for_70,brier_direct,brier_n
+ncaaw,spread,certified,102,54,55,0,1,54,47,5,97,"[0.433248, 0.623441]",18,0.2458652,5
+ncaaw,spread,observed,374,247,248,0,1,247,126,11,363,"[0.611019, 0.706574]",15,0.2204091,11
+ncaaw,spread,provider_observed,152,88,89,0,1,88,63,8,144,"[0.49946, 0.654542]",19,0.2202953,8
+ncaaw,total,certified,71,40,40,0,0,40,31,1,70,"[0.447715, 0.672539]",10,0.5307908,1
+ncaaw,total,observed,377,257,254,3,0,254,120,9,368,"[0.633046, 0.726684]",7,0.2048656,9
+ncaaw,total,provider_observed,260,143,144,2,3,141,114,9,251,"[0.489238, 0.609306]",39,0.2815362,9
+ncaaw,winner,provider_observed,179,153,153,0,0,153,26,9,170,"[0.795682, 0.898909]",0,0.2164653,9
+ncaaw,winner,verified,196,156,156,0,0,156,40,10,186,"[0.734063, 0.846397]",0,0.1851619,10

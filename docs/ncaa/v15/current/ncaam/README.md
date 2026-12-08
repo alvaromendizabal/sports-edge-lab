@@ -1,6 +1,8 @@
 # NCAA Division I men · 2026–27
 
-The latest ledger contains 6,087 announced fixtures and 2,011 finals. Exact T−15 validation replays the preserved native targets against all 2,011 official finals.
+The 7:49 p.m. Pacific owner return verified 6,087 announced fixtures and 2,013 finals. The December 7–14 board covers 319 fixtures. The 7:58 p.m. issue contains 37 newly priced winners, 29 spreads and 43 totals from The Odds API Kalshi market requests. The board records the original forecast time and the quote and issue time for each selection.
+
+[Matched scores and contract coverage at exact T−15](exact-regrade/README.md) · [Highest observed policies and fallback counts](../best-observed.md) · [Latest historical-model and transfer validation](../validation-2026-12-07-1949/README.md) · [December 7 evening final scores and paid-provider evidence](../later-finals-dec07-1955.csv)
 
 [Weekly picks and clocks](week.csv) · [Following Monday–Sunday](following-week.csv) · [Full season](fixtures.csv.gz) · [Matched native validation](matched.csv) · [Source gaps](coverage.json) · [Provider-only historical validation](provider-scorecard.json)
 

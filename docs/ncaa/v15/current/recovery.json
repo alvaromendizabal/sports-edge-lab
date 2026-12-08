@@ -1,48 +1,18 @@
 {
-  "as_of_pacific_date": "2026-12-07",
-  "recovered": {
-    "ncaam": {
-      "verified_run": "20261208T024754325688Z",
-      "archive_sha256": "dd402264f7272f9510c8d34c612a3420c6c104fd264750b7310d6c559db3ced1",
-      "receipt_sha256": "2c49adb3d47a3d9ab0de9a18c471a0fa83c3fa8cfd7fd3a6b53daddaf3d7b73c",
-      "verified_members": 4217,
-      "original_completed": 2011,
-      "source_cutoff": "2026-12-08T02:47:45.354245Z",
-      "original_signed_publication": "../owner-runs/ncaam/20261208T024754325688Z/publication.json"
-    },
+  "verified_production_returns": {
     "ncaaw": {
-      "verified_run": "20261208T024711989863Z",
-      "archive_sha256": "e9d80b605c28d5626cf0ce9862a04d256ab90b7bc3cc4de02af59a8f39c69771",
-      "receipt_sha256": "1e87b036395e1334d82cc01453cb8471f996fd3d80da75344f85a23c40a94c4a",
-      "verified_members": 3012,
-      "original_completed": 1960,
-      "source_cutoff": "2026-12-08T02:47:05.539059Z",
-      "original_signed_publication": "../owner-runs/ncaaw/20261208T024711989863Z/publication.json"
+      "run_id": "20261208T034925388483Z",
+      "verified_public_files_including_receipt": 22,
+      "github_readback": "3d55232b137a74f34a6ed868150cfe63376a00e3",
+      "archive_sha256": "634c39d7921c6c7ba64e945372256a45684dc7d63ee91bb001962acdcb05bbac"
+    },
+    "ncaam": {
+      "run_id": "20261208T034957428898Z",
+      "verified_public_files_including_receipt": 22,
+      "github_readback": "3356524a6e1a59e5e194948bc05c9b10f9f5c47a",
+      "archive_sha256": "eed50d79a8507eb68a6bac314c8a6d5a9a232f6df92cb9c8e4004c50458b81a8"
     }
   },
-  "board_input_archive_sha256": "0504cb7760acd42b011ca9bd36d594dd30cda5c551d1a885d180d757aaf2cae9",
-  "new_receiver_archive_sha256": "888d85a340c9a1096f544205e1eed786551840d6a17d41007a0b984fc927fade",
-  "regular_season_archive_sha256": "2f02db5c512fba755d4e4a9441f07ca3101fecf824bf1dac68a14da4903bcc64",
-  "previous_publication": "aa38c531bcc02bc4974290d025667195166672d2",
-  "original_owner_executable": "92929f407fe5c2ee96c914c986d6ea063d9e4a96e067c9d2865dad861b8eaf4d",
-  "user_launched_original_main": true,
-  "assistant_launched_main": false,
-  "qualifying_snapshot": {
-    "men_full_return_sha256": "4220248fba1ce2e86b8028b6bdad8902a160e3ae850af2905dbb4475176ee413",
-    "women_full_return_sha256": "f60bf51469f48f409dc1073c83c175a62d51db067fbfad355c73947593d1a5ba",
-    "official_finals": {
-      "ncaam": 2011,
-      "ncaaw": 1961
-    }
-  },
-  "superseding_board_input_archive_sha256": "1b9764425e7b2d68796d842fd6e83dbb25fe6d0ab016ef354a3d1d95f51494dc",
-  "superseding_board_issue_commit": "42696ac0281a0cfa44c2772cfd59f7840ab83e33",
-  "cross_endpoint_history_companion_sha256": "a439db64303e2969f05b0a2e1c04e5a94f1a669d4e637d9496fad688b7c34ae0",
-  "final_prepared_release": {
-    "executable_sha256": "30859e98015f90f7389a2055e91ad9c249ca00c666c9ef7fe857f18c49c1d572",
-    "qualification_sha256": "f823dd2a6d0bbc3d07678883a62797245880cb31f38a77c8007da6826d23793a",
-    "installation_receipt_sha256": "9dbbe5f327d8aa1059b2338b9f33187fe0a263b1c94695155ba888930f7620ed",
-    "supersedes_provisional_executable_sha256": "7e7b78fcaed9b7155515648ce597717130efabf646c346a0c8a260c190fbb13c",
-    "public_record": "release.json"
-  }
+  "fresh_board_issued_utc": "2026-12-08T03:58:34.809749Z",
+  "prior_edition": "https://github.com/alvaromendizabal/sports-edge-lab/blob/b1cc80f58d59a573acca00fc95635328b9b7bfbc/docs/ncaa/v15/current/recovery.json"
 }
