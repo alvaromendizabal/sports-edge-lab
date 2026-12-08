@@ -2,14 +2,14 @@
 
 **Full season and Kalshi listings.** The season directory contains all 11,874 announced Division I fixtures and all 9,930 event listings returned by the six full-game series for 2026–27. The 8:26–8:28 a.m. Pacific scan and the 8:44 native milestone check linked 9,891 listings to 3,523 official games. The directory retains 39 unassigned records with the source of each identity check. Cached full-alternate provider menus supplied seven additional earlier price observations across three recovered men’s fixtures. The original forecast register yielded zero as-issued grades on those games. All 338 open listings map to 206 official games. Four women’s games on the morning forecast board were in progress at the 8:28 official schedule check. [Download every official fixture as a plain CSV](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Browse by month, market, open event or unmatched listing](2026-12-08/season-directory/README.md) · [Historical price and validation gaps for the nine recovered listings](2026-12-08/season-directory/milestone-market-evidence.csv)
 
-The 8:44:09 a.m. Pacific edition covers **344 men’s games and 294 women’s games** through December 15. The Odds API’s Kalshi observations supplied 114 fresh pregame decisions. The ledger retains another 119 earlier pregame prices and six original prices on games already underway. All 638 fixtures have a winner score projection. Twelve have an unverified tip time. [Quote receipt, issue history and missing inputs](2026-12-08/quotes-0844/README.md)
+The 8:54 a.m. Pacific owner edition covers **344 men’s games and 294 women’s games** through December 15. The Odds API’s Kalshi observations supplied 113 fresh pregame decisions. The ledger retains another 120 earlier pregame prices and six original prices on games already underway. All 638 fixtures have a winner score projection. Twelve have an unverified tip time. [Quote receipt, issue history and missing inputs](2026-12-08/quotes-0854/README.md)
 
 | Division | December 8–15 picks | Priced winner / spread / total | Fresh winner / spread / total | Full-season fixture ledger | Latest owner run |
 | --- | --- | ---: | ---: | --- | --- |
-| Men | [344 fixtures](2026-12-08/quotes-0844/ncaam.md) | 87 / 30 / 43 | 36 / 29 / 43 | [6,087 fixtures, 2,014 finals](../owner-runs/ncaam/20261208T154356296288Z/fixtures.csv.gz) | [Owner scorecard](../owner-runs/ncaam/latest/README.md) |
-| Women | [294 fixtures](2026-12-08/quotes-0844/ncaaw.md) | 68 / 4 / 7 | 1 / 1 / 4 | [5,787 fixtures, 1,963 finals](../owner-runs/ncaaw/20261208T154313870858Z/fixtures.csv.gz) | [Owner scorecard](../owner-runs/ncaaw/latest/README.md) |
+| Men | [344 fixtures](2026-12-08/quotes-0854/ncaam.md) | 87 / 30 / 43 | 36 / 29 / 43 | [6,087 fixtures, 2,014 finals](../owner-runs/ncaam/20261208T165435008205Z/fixtures.csv.gz) | [Owner scorecard](../owner-runs/ncaam/latest/README.md) |
+| Women | [294 fixtures](2026-12-08/quotes-0854/ncaaw.md) | 68 / 4 / 7 | 1 / 1 / 3 | [5,787 fixtures, 1,963 finals](../owner-runs/ncaaw/20261208T165403782348Z/fixtures.csv.gz) | [Owner scorecard](../owner-runs/ncaaw/latest/README.md) |
 
-The independent owner returns report 1,945/1,945 provider tasks completed for men and 803/803 for women. The two queues closed with zero failed or remaining tasks. Unpriced slots on the boards identify the missing input, including an unmatched event, an absent opposing quote, an unavailable price for the projected winner or an unverified tip. [Men’s return](../owner-runs/ncaam/20261208T154356296288Z/run-summary.json) · [Women’s return](../owner-runs/ncaaw/20261208T154313870858Z/run-summary.json)
+The independent owner returns report 1,945/1,945 provider tasks completed for men and 802/802 for women. The two queues closed with zero failed or remaining tasks. Unpriced slots on the boards identify the missing input, including an unmatched event, an absent opposing quote, an unavailable price for the projected winner or an unverified tip. [Men’s return](../owner-runs/ncaam/20261208T165435008205Z/run-summary.json) · [Women’s return](../owner-runs/ncaaw/20261208T165403782348Z/run-summary.json)
 
 ## December 7 as-issued results
 
@@ -57,7 +57,7 @@ The subsequent family committee and pooled historical portfolio contributed 96 c
 
 ## Shared owner release
 
-The December 8 executable passed all seven SageMaker qualification cases, producing twelve division-level returns. Its uploaded bytes, archive members and shared release pointers were verified. The main run is ready for the owner to launch. [SHA-256 and qualification record](2026-12-08/shared-owner-qualification.md)
+The December 8 executable passed all seven SageMaker qualification cases, producing twelve division-level returns. Its uploaded bytes, archive members and shared release pointers were verified. The owner-launched production run then published both division returns at 8:54 a.m. Pacific. [SHA-256 and qualification record](2026-12-08/shared-owner-qualification.md)
 
 ## What the archive established
 
