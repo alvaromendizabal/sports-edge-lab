@@ -2,6 +2,8 @@
 
 ## December 8–15, 2026 · Pacific
 
+For December 8, the full-season validation covers **340/340 winners, 340/340 spreads and 340/340 totals**. Best observed policies scored **234, 196 and 204** on the closest available price. Matched Kalshi scored **226, 185 and 195**. The separate subscription-only two-sided comparison also covers every game. The latest board used 10:06:46 a.m. Pacific quotes and issued six refreshed picks at 10:06:49. [All games, both leaderboards and exact-only results](2026-12-08/all-season-scorecard.md) · [The 1,231-game season table](2026-12-08/season-markets-1006.csv.gz) · [Subscription-only results](2026-12-08/subscription-positive/README.md) · [Latest picks and quote times](owner-runs/current-board.md) · [Qualified R7.1 owner](launch.md)
+
 ### 09:55 Pacific market update
 
 The 09:55:26 issue covers all 43 games and 129 market slots. The subscription returned 97 qualifying pairs and six fresh selections from quotes updated at 09:55:08. The Atlanta–Boston total moved to 216.5 and the Memphis spread moved to +9.5. Eighteen priced picks retain earlier clocks. Each of the other 105 slots names the missing quote.

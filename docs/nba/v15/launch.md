@@ -2,6 +2,18 @@
 
 ## Current release · December 8, 2026
 
+Run the following in the existing NBA SageMaker Space from any directory. The stable script verifies the prepared R7.1 launcher, executable and qualification receipt before the main run starts.
+
+```bash
+p="$HOME/RUN_NBA_V15.sh" &&
+printf '%s  %s\n' 575f990e8e49d36d8eaf98bbadcdc0b0994781a66ce3c1f26750b55a7c5e6831 "$p" | sha256sum --check --strict - &&
+bash "$p"
+```
+
+R7.1 restores the verified predecessor, prints each stage, study, completed/total count and remaining work, and issues the eight-day board as soon as prices are available. The final terminal tables identify the winning method and matched Kalshi count for each market on all graded games. The executable saves its return and exits. [Qualification and hashes](2026-12-08/release-7e5c8a416bbf.md) · [Full-season validation](2026-12-08/closest-matched/README.md)
+
+## R6 release · 5a3a64d68184
+
 Run these lines together in the existing NBA SageMaker terminal. They work from any directory. The installed script reads the current prepared release, checks its qualification receipt and verifies both executables by SHA-256.
 
 ```bash
