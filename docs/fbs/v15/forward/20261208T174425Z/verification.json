@@ -1,0 +1,47 @@
+{
+  "verified_owner_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
+  "season_ledger_sha256": "35738c68ee80ae5aa9e78c227733c63eeb277ed87a013775d7b70154e3c20b37",
+  "receipt_sha256": "92fde5bccb963966b6c926cc06ff1b730c6c6c7ca07e88273fa21a8b89e03de7",
+  "checked_utc": "2026-12-08T17:43:22.179413+00:00",
+  "issued_utc": "2026-12-08T17:44:25.894193+00:00",
+  "source": "The Odds API",
+  "bookmakers": "kalshi",
+  "market_keys": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "season_fixtures": 949,
+  "completed_fixtures": 901,
+  "new_final_games": 0,
+  "remaining_named": 41,
+  "remaining_undecided": 7,
+  "catalog_size": 49,
+  "catalog_classification": {
+    "official named game": 41,
+    "conditional quarterfinal opponent": 8
+  },
+  "catalog_sha256": "615d8b769343d29ef7bf0e1b6206838b7433230e76bdfb7a64434209e2e83dad",
+  "catalog_utc": "2026-12-08T17:43:20.377930+00:00",
+  "catalog_and_menu_credits": 53,
+  "requests_reused": 0,
+  "prior_catalog_ids_absent": [],
+  "week_games": 3,
+  "week_issues": 5,
+  "market_statuses": {
+    "winner": {
+      "live pair": 37,
+      "last known pair": 4
+    },
+    "spread": {
+      "live pair": 5,
+      "no reported pair": 36
+    },
+    "total": {
+      "live pair": 1,
+      "no reported pair": 40
+    }
+  }
+}
