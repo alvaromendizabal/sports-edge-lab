@@ -1,0 +1,18 @@
+{
+  "id": "NCAA_V15_FBS_INTAKE_THROUGH_176_R1",
+  "division": [
+    "NCAAM",
+    "NCAAW"
+  ],
+  "immutable_register": "28c5cbf65a60328aecfb3f557d6306784a9d926a",
+  "intake_last_entry": 176,
+  "external_entries": [
+    169,
+    174
+  ],
+  "scope": "Compare all six primary exact-native winner/spread/total cohorts independently by league and keep certified and earlier-provider distinctions. Reconcile the FBS returned recipes with local results. Report a secondary, single-decision-per-market-per-completed-fixture combination of the price evidence already verified. Retain exact and earlier source-clock counts and every unpaired game. This is a diagnostic mixed-clock population; no backfill into historical exact records.",
+  "selector": "Before reading derived policy/market results, prefer the exact native verified winner or the exact native best-observed line when matched, then the existing provider-observed target when it is matched. This selects the latest evidence at or before cutoff; in an equal-clock tie use native market identity. The corresponding preselected V15 contract, orientation, quotes and settlement stay together. Use an NCAA fixture ledger as the independent population. Never select a cohort or target according to policy performance. Keep provider cases with unknown native ticker explicitly labeled (including numeric-free market control fallback under known paired provider identity). Do not create new market-wide certification or a per-model coverage change.",
+  "receiving_169": "Reproduce fixed 5-component calibration/no-calibration curve choices by previous regular season, tournament, equal-phase; cross-check native posterior claim against existing NCAA choices (ranked using prior-only eligible sources, tie shorter payout). Run the three predesignated selectors on the new mixed-clock population. Audit earlier 2025–26 phase availability from dated native settlement receipts or, distinctly, dated official score publication. Flag unverified clocks and timing limitations by game; the existing published choices remain retrospective where complete prior outcome availability is unproven.",
+  "receiving_174": "Check the 27 winner presets and pre-Monday selector and the 84/8/1 native residual spread and total against their already independently computed NCAA game-level receipts. Reuse signed sides with original freeze/issue clocks on the mixed population. Retain support restrictions on prior native settlement hashes and clocks. Count only genuinely new mixed-population scorecards.",
+  "counts_and_exposure": "Publish separate provenance, matched source tiers and fixture gaps from the unchanged official cutoff cohort. Show full and matched denominators and gap to 70. Keep direct/fallback, control disagreements and 95% Wilson uncertainty. The held-season results have already been reviewed; zero independent model issues or canonical promotions. No main run and no refits."
+}

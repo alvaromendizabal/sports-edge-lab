@@ -1,0 +1,46 @@
+{
+  "base_refits": 0,
+  "canonical_promotion": false,
+  "confirmed_native_settlement_timestamp_in_prior_provider_export": 0,
+  "exact_and_provider_original_populations": 16,
+  "historical_phase_sample_rows": 564,
+  "independent_receiving_issues": 0,
+  "mixed_supplemental_populations": 6,
+  "named_missing_mixed_game_market_rows": 6726,
+  "original_complete_register_comparisons": 15716,
+  "output_hashes": {
+    "held-targets.csv.gz": "dd96976fe0e1228e0935430e92b35c9956aa6cc518001232319c93bdd5fc3b46",
+    "historical-outcome-clocks.csv.gz": "b9653b7b4b74c88163e0be3b089ee6981b5579ec572f6f779d925575882443f1",
+    "missing.csv.gz": "0724160243bbc6761ca5eb641e6dcbef3371ee71900292a2e5381573b4e46aa5",
+    "prior-selection-check.csv": "e6ff642c1b311bf8964b143662bcb3ad5a6c935240ca1185ccf755c6ceaadcad",
+    "scorecards.csv": "374deec946796fe849a88a79867ac2fbaaa4757d2d6d0f70d80029107d555055"
+  },
+  "prior_scorecards_reconciled": {
+    "curve_cards": 48,
+    "weekly_cards": 124
+  },
+  "register_cutoff": 176,
+  "register_source": "28c5cbf65a60328aecfb3f557d6306784a9d926a",
+  "registration": "c6b26ff2cf9ad2781a60beea7c9d62e95ae75317",
+  "returns": {
+    "ncaam": "20261208T154356296288Z",
+    "ncaaw": "20261208T154313870858Z"
+  },
+  "source_hashes": {
+    "contracts": "d8dac5c0691e56b162aaa4558d39710c87502ef73edcf68d127cad0a83475cf6",
+    "curve_cards": "1ba2ac79ea8da99d3b286383428adff5646682a09a2cadf0487570b75ef099c4",
+    "curve_priors": "dc81eb1eee01592006bb8faead7fb0d5d3535f5d115829ebe3646ad268f67f33",
+    "curves": "16e079fa885f308ca9fe3ca9b5fa9afb6a48547b8d6b24c58a205ac9ce7fad09",
+    "missing": "b59e07a0ee55f88d6a4402b277ef4d4650d15cda5a938aa0c1194b6c71d0f682",
+    "ncaam_fixtures": "f834a1eb72d172f5818c21515b6838b7fa7931b6f4bf1b9678a12f4da2845db8",
+    "ncaaw_fixtures": "83006966caa912d6f6183418c55490a69affffecc16b7220e8d41fbd19d0c460",
+    "prior_clocks": "e92a360b0b35f8c7bb6b487bce59e98424de8e1e11cf03ed616e47862aa0d641",
+    "prior_policies": "cb265f1c81906c83f9c18b5e89b04edb356e5c9453b5b15c36da7922da05100c",
+    "weekly": "b34d365b6f59e4e0a81332bd7c831b7a3f48d2054e0dd971dd5126429f280d1d",
+    "weekly_cards": "06a41b5ea4735b1b04874be93cf54e0ed387903cddc07dabf06ee04a8b77cc09"
+  },
+  "supplemental_decisions": 62913,
+  "supplemental_scorecards": 78,
+  "unique_mixed_game_market_rows": 5205,
+  "witnessed_prior_results": 365
+}

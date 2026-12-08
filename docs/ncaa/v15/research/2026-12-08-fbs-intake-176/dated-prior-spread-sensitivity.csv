@@ -1,0 +1,4 @@
+division,market,evidence,phase_selectors,selected,prior_selector_choice,model_correct,prior_choice_correct,kalshi_correct,graded,finals,missing,direct,fallback,model_only,kalshi_only,changes_vs_prior_choice,wilson95_low,wilson95_high,extra_correct_for_70
+ncaam,spread,certified,regular and equal,half_fixed_market,adaptive_curve,101,102,100,198,2014,1816,163,35,14,13,25,0.440944,0.578873,38
+ncaam,spread,observed,regular and equal,half_fixed_market,adaptive_curve,673,669,671,1189,2014,825,945,244,59,57,108,0.537682,0.593936,160
+ncaam,spread,provider_observed,regular and equal,half_fixed_market,adaptive_curve,613,601,620,1128,2014,886,1126,2,79,86,146,0.514273,0.572311,177
