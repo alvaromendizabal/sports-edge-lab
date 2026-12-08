@@ -1,5 +1,11 @@
 # NBA V15
 
+## December 8, 11:34 a.m. Pacific
+
+**[Open the full-season results](2026-12-08/season-results.md)** · **[Download all 1,231 games with their picks and grades in one CSV](2026-12-08/all-games-and-results.csv)** · [Latest eight-day board](2026-12-08/upcoming.md)
+
+The new weekly family election and continuous archive studies added 22,440 matched validation decisions. A vote among ten historically nominated families scored 199/340 totals against 195/340 for Kalshi. The new eight-family spread model scored 190/340 against 185/340. The current board has six fresh contract picks from 103 two-sided provider quotes and gives a specific missing input wherever a quote is unavailable. [Weekly results by game and family](2026-12-08/weekly-family-election/README.md)
+
 ## December 8 · all games and model results
 
 **[Browse every NBA game and its three graded picks](2026-12-08/games/README.md)** · [Latest picks and missing prices](2026-12-08/upcoming.md) · [All season-listed Kalshi events](2026-12-08/season-event-census/README.md) · [Launch the qualified R9 owner](launch.md) · [Stages and progress counters](2026-12-08/progress-6097f741fdbe.md)
