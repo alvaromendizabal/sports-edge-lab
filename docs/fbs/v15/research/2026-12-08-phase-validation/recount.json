@@ -1,0 +1,38 @@
+{
+  "archived_component_sides": 51850,
+  "completed": 901,
+  "earlier_postseason_checks": 5,
+  "exposure": "Retrospective 2026. Phase choice uses only prior 2025 scores. Components previously exposed to 2026.",
+  "held_decisions": 28446,
+  "held_scorecards": 36,
+  "matched_input_season_panel_game_targets": 10370,
+  "missing_game_panel_markets": 1330,
+  "new_base_fits": 0,
+  "new_independent_issues": 0,
+  "new_quote_requests": 0,
+  "output_sha256": {
+    "coverage-gaps.csv": "52c331ffc3124a7a98a629ca61fd3089f60018bf98d7347494757071dd55ba21",
+    "decisions.csv.gz": "15d0d62c6e64d45366d53df387d8b223e5f064d4ba1c67416123b5efb668525b",
+    "prior-postseason-check.csv": "403ec7c51b45d91acb8a11c435b075cefab3a69ebcb04210db2b9b3ba189e72b",
+    "prior-selections.csv": "d19b54416bbba7ac349df3acdb6238dc1b52a087b8dbd26c7a8a428325c4ee78",
+    "scorecards.csv": "d39f3413f5441d1d9d62815100b848763b45e55713d3eb9ea67364d72449f5c1"
+  },
+  "proven_best": null,
+  "public_output_sha256": {
+    "coverage-gaps.csv": "52c331ffc3124a7a98a629ca61fd3089f60018bf98d7347494757071dd55ba21",
+    "prior-postseason-check.csv": "2607b6c2419b2585a2333651d531f53ac723f8d90f1868d8c15ca0b08814ab51",
+    "prior-selections.csv": "8288dfe67efe1f26dd2103902aee93cd32cd9ce0e11e266edd44e005c61f12cc",
+    "scorecards.csv": "b9767f15f3ea44a49f44d177d91ddb6b53a62e6f706c61dd35a4b0ba652f3135"
+  },
+  "source_bundle_sha256": "e8604b6446729bf116b189cc2ec6b08b24fe2101630702c1b6d74d80336f4720",
+  "source_commit": "0abfa0df3856121fd0128265041498eb7d31331e",
+  "source_sha256": {
+    "provider-observed-targets.csv.gz": "36986be27f5f63de7e96f5f061cc16d75869dd37200a9e41e94aa2b541418449",
+    "season.csv": "1aee974e51a8ae0ed7fdc5493be47b3881b1e247006fb3ea9001dd90131a4739",
+    "targets-and-picks.csv.gz": "d6ad93de14cbbd77e5f4057f39bbe973ba484e857a768b64240b9cdf0a89c782",
+    "v171-ncaa-decisions.csv.gz": "00077ecbbcd0e56248f6b3b135f4c74e09b2d157e5ca91d422332093e79201fc",
+    "v171-receiving-decisions.csv.gz": "fcebd396a7827d5d83824c10a06edc4e406ed9ba1921f535459fa37b503a756f",
+    "winner-companion-rows.csv.gz": "2b43b43b05dc122f344b3c7e818fe4b6869981f87dd7562568de9bdae9358f5b"
+  },
+  "study": "FBS_V174_PRIOR_PHASE_CURVE_SELECTION_R1"
+}
