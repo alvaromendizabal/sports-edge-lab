@@ -1,0 +1,34 @@
+{
+  "id": "FBS_V169_FINAL_FIVE_TRANSFER_CROSSWALK_R1",
+  "freeze_commit": "3e18bac0c460e8576b058e7bc9f619b4ef1af841",
+  "frozen_ledger_rows": 93,
+  "scope": [
+    {
+      "id": "NFL_V15_FBS_V166_SEPARATE_TEAM_TOTALS_R1",
+      "registration_commit": "336b7351048d4a3c6e957316587f80dd91e5a21f"
+    },
+    {
+      "id": "NCAA_V15_ARCHIVE_FAMILY_VOTE_20261207_R1_NCAAM",
+      "registration_commit": "b53e2539d5462b3d1db9e38a79c8449c72c778b5"
+    },
+    {
+      "id": "NCAA_V15_COMPONENT_AGREEMENT_GATE_20261207_R1_NCAAM",
+      "registration_commit": "e4bd6cb61d4e657746d50f0dc2c9784bb21ef2db"
+    },
+    {
+      "id": "NCAA_V15_ARCHIVE_FAMILY_VOTE_20261207_R1_NCAAW",
+      "registration_commit": "b53e2539d5462b3d1db9e38a79c8449c72c778b5"
+    },
+    {
+      "id": "NCAA_V15_COMPONENT_AGREEMENT_GATE_20261207_R1_NCAAW",
+      "registration_commit": "e4bd6cb61d4e657746d50f0dc2c9784bb21ef2db"
+    }
+  ],
+  "cohorts": "2026 held matched established-winner and certified/observed spread and total native target SHA; each recorded once per panel. Validation only. Unavailable input/tied votes fall back to the same contract's higher ask.",
+  "before_scoring": [
+    "Reproduce existing separate-team R1 and distinguish NFL weekly-season-only maturity rule. Translate its last-eight own offense and defense empirical score-tail, pseudo-counts 2,5,10, earlier 2026 same-season games at the previous Monday 00:00 UTC with native settlement before freeze, and minimum 24. Quarantine absent competition-specific inputs.",
+    "One shared FBS raw archive-family fractional vote test for both NCAA archive rows. Each family receives equal weight; each family contributes the mean of its available raw YES/NO calls. Exact tie/empty defaults to market.",
+    "Preserve both shared NCAA component decisions separately. Where compatible signed FBS scores are available, use equal weight for the three saved FBS score-model point forecasts (ridge2016, ridge2020, trees2020), and the corresponding three local160 binary tail probabilities. Gate at absolute difference from native threshold <=2, including winner margin of zero. Agreement gate requires the mixture and the directly computed earlier-date five-game-equivalent score shrinkage reference to agree, otherwise control. Admit analogs separately from literal basketball weights. Do not invent unavailable clocks or inputs."
+  ],
+  "selection": "All registered results including failure and fallback counts, zero refitting, no retrospective promotion. Freeze at 93 rows."
+}
