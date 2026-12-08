@@ -21,3 +21,5 @@ Native historical T−15 cutoff for Navy–Army is December 12 at 11:45 a.m. Pac
 [Previous issues and their original clocks](subscribed-owner/editions/258465bf33d8905ca2c8fda18e17b90883a14d1f5f4ee72653c36213e3716315/week.csv)
 
 [December 8 full-season pregame coverage and all remaining fixtures](20261208T163400Z/README.md)
+
+[All 49 subscription listings, including the conditional quarterfinal games](20261208T164216Z/README.md)

@@ -135,3 +135,5 @@ The fixed model, weekly earlier-settled selection, highest observed 2026 validat
 [All remaining fixtures, including seven open CFP slots, checked 8:34 a.m. Pacific](forward/20261208T163400Z/README.md)
 
 [Original FBS component decisions, NBA weekly selection and every unmatched game](research/2026-12-08-original-archive/README.md)
+
+[All 49 subscription listings and conditional CFP matchups](forward/20261208T164216Z/README.md) · [Historical register and 2026 validation](research/2026-12-08-original-archive/README.md)

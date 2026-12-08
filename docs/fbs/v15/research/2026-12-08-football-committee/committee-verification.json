@@ -1,0 +1,46 @@
+{
+  "base_refits": 0,
+  "counts": {
+    "spread": {
+      "families": 9,
+      "settings": 58,
+      "signed_games": 899
+    },
+    "total": {
+      "families": 9,
+      "settings": 58,
+      "signed_games": 900
+    },
+    "winner": {
+      "families": 9,
+      "settings": 58,
+      "signed_games": 874
+    }
+  },
+  "held_candidate_decisions": 24504,
+  "independent_issues": 0,
+  "matched_panel_contracts": 6126,
+  "output_sha256": {
+    "committee-different-contracts.csv": "d22f5cfd5cf7cf1d545fd62a4c1157194da8e22d4ef194ee241e7ac6a3449340",
+    "committee-private-decisions.csv.gz": "c145af6be221cddbe3ff56c93757bffd0eba51bd7275e164beddf41a4cbe3985",
+    "committee-private-receiving.csv.gz": "ebe99960fc662664530d1c5b3d8718857d7f2a5eb07bdb457f98b157646773ba",
+    "committee-receiving-scorecards.csv": "c5f30557a22d2c2347de85136796fc61d8fc8b4458fea726e92d751fdd675ccd",
+    "committee-scorecards.csv": "53eeb92c66dd8e94c8d896cbfcb7a1c9d4333108a80ae6f69edcb3fbb40bd063",
+    "committee-weeks.csv": "2d8de77069701acaffea7501ac30c698169ae4881834c8deaa362263a5dba6cd"
+  },
+  "receiving_panel_candidate_decisions": 37928,
+  "receiving_panel_scorecards": 60,
+  "receiving_registration_sha256": "816cbacd9b4723558e6a12c93566631a990f2abd8036295209b5c058703635dd",
+  "registration_sha256": "48101876ec88b21da8ad2c802193fad4214f1584edd8feaab83d82c56b192050",
+  "scorecards_including_incumbent": 60,
+  "source_commit": "830ea22cfd8431b89a9cb9f06028ecb2168eb36b",
+  "source_sha256": {
+    "archive": "445e80708b077cffe4b8d3aee43c974ceb04dd209a494c32aa5b1ab8d3a7e480",
+    "extension": "612d8b064eef56d298787309d8a1ef5485e9590da0d80313725d4c02429de66d",
+    "incumbent": "ccb99b895553c339d54c6e633b1fc28a7686c5f042b5b15bb48b7ef70e0af280",
+    "schedule": "92ee34e68feec4e89b36778d08bd6e73568d523f5eb56200d15142ecc3e23d24",
+    "settlements": "a2f42d432e99214d83664150aa4a640f8dec88063a4a4584e63a154970df30f9"
+  },
+  "study": "FBS_V175_NFL182_FAMILY_COMMITTEE_R1",
+  "weekly_freezes": 45
+}

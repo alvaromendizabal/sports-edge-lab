@@ -1,0 +1,37 @@
+{
+  "checked_catalog_utc": "2026-12-08T16:37:46.572968+00:00",
+  "checked_conditional_utc": "2026-12-08T16:42:16.190008+00:00",
+  "source": "The Odds API",
+  "bookmakers": "kalshi",
+  "catalog_events": 49,
+  "distinct_current_market_requests": 49,
+  "named_fixtures": 41,
+  "conditional_listings": 8,
+  "quarterfinal_slots": 4,
+  "semifinal_and_title_slots": 3,
+  "unmatched_feed_events": 0,
+  "conditional_markets_returned": 0,
+  "menu_request_errors": 0,
+  "request_credits": 53,
+  "conditional_credits": 0,
+  "cursor_sha256": "3dda28c33d8288c2dc276e97367bb39990be5eb41d77fae16da5d49259bdd5e1",
+  "conditional_receipt_sha256": "4ee5715f6c191a7518db4bf43aee3b8d0525cd22cc09b34c9ab9647a155d27af",
+  "quarterfinal_opponent_candidates": {
+    "401874299": [
+      "Miami Hurricanes",
+      "Texas Tech Red Raiders"
+    ],
+    "401874320": [
+      "Iowa Hawkeyes",
+      "Tennessee Volunteers"
+    ],
+    "401874342": [
+      "BYU Cougars",
+      "Indiana Hoosiers"
+    ],
+    "401874321": [
+      "Boise State Broncos",
+      "Texas Longhorns"
+    ]
+  }
+}
