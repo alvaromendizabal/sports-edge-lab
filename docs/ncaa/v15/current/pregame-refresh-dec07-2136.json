@@ -1,0 +1,98 @@
+{
+  "capture_archive_sha256": "8a59231cd96d04442d133f10a4dbb8b3ba6500c0d3a6eb6ae11eca89a4df5969",
+  "divisions": {
+    "ncaam": {
+      "announced": 6087,
+      "board": 319,
+      "finals": 2014,
+      "fresh": {
+        "spread": 29,
+        "total": 43,
+        "winner": 37
+      },
+      "matched_current_games": 43,
+      "missing_current_or_prior_price": {
+        "spread": 269,
+        "total": 256,
+        "winner": 212
+      },
+      "new_finals": [],
+      "prior_prices_kept": {
+        "spread": 1,
+        "winner": 50
+      },
+      "quote_credits": 190,
+      "requests": {
+        "bulk": 1,
+        "catalog": 1,
+        "event": 43
+      },
+      "restored_owner_issues": 109,
+      "sha256": {
+        "fixtures.csv.gz": "a1678ad6bed83e34b629e044bdaceaeca166a6091677b20c0ffde72835a811ed",
+        "following-week.csv": "c3fcbb5c1f8486fa0524a109350154ab736aba9606f74338d3080594fb885495",
+        "week.csv": "da0aa335daf1b8f5671e01076a1ddd4c6a4f9182386e64dba353bec159f7b84b"
+      },
+      "side_or_line_changed": {
+        "spread": 0,
+        "total": 1,
+        "winner": 0
+      },
+      "signed_members": 4549,
+      "source_owner": "20261208T053311708984Z",
+      "source_owner_archive_sha256": "18055a9209c58be02ec849716aa8e837a8d07e7b0067d9812c6b0c76f20e959d",
+      "unbound_events": [],
+      "upcoming": 299
+    },
+    "ncaaw": {
+      "announced": 5786,
+      "board": 279,
+      "finals": 1963,
+      "fresh": {},
+      "matched_current_games": 0,
+      "missing_current_or_prior_price": {
+        "spread": 259,
+        "total": 258,
+        "winner": 193
+      },
+      "new_finals": [
+        "ncaaw:ncaa:contest:6649291"
+      ],
+      "prior_prices_kept": {
+        "spread": 2,
+        "total": 3,
+        "winner": 68
+      },
+      "quote_credits": 0,
+      "requests": {
+        "bulk": 1,
+        "catalog": 1
+      },
+      "restored_owner_issues": 0,
+      "sha256": {
+        "fixtures.csv.gz": "98121c43724fd86d02eb75763b796d4ca9b93a4c88abef902532a03ecafd9b55",
+        "following-week.csv": "f23f4a4c0549002c1525e60fb648068ee73b159af6fa968c24e0ef81ca9abbc5",
+        "week.csv": "8a0bf7cdc52e9c33a251a31ca893191509c1eb61a8709e2d1b04d9633dcbc274"
+      },
+      "side_or_line_changed": {},
+      "signed_members": 3017,
+      "source_owner": "20261208T053240707589Z",
+      "source_owner_archive_sha256": "091c4e379c04d2cd717fff7182e46365a74938fec523a3059ba59cdc2cfad064",
+      "unbound_events": [],
+      "upcoming": 261
+    }
+  },
+  "historical_archive_sha256": "2cf6b948c5f7a7a930c089bff97002981aa14c36cc80bb2195a9a220cd13f1fe",
+  "issue_utc": "2026-12-08T05:41:12.253505Z",
+  "newly_reported_finals": [
+    {
+      "away": "California",
+      "away_final": "86",
+      "game_id": "ncaaw:ncaa:contest:6649291",
+      "home": "LMU (CA)",
+      "home_final": "61",
+      "league": "ncaaw",
+      "official_sha256": "c3385f4a9e1ac0d3c5fafd98d5d6e62394baf3490515d1c3b43374b4e63a1f1e"
+    }
+  ]
+}
