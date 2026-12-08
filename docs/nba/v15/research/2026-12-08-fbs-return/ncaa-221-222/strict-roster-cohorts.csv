@@ -1,0 +1,10 @@
+cohort,market,correct,graded,kalshi_correct,direct_correct,direct,direct_kalshi
+all_observed,winner,224,340,226,63,110,65
+all_observed,spread,175,340,185,57,110,67
+all_observed,total,188,340,195,53,110,60
+all_exact,winner,223,338,225,63,110,65
+all_exact,spread,174,338,184,57,110,67
+all_exact,total,186,338,193,53,110,60
+all_proven,winner,81,114,81,0,0,0
+all_proven,spread,61,114,61,0,0,0
+all_proven,total,64,114,64,0,0,0
