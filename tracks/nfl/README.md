@@ -1,5 +1,7 @@
 ## NFL · December 7 validation and pregame picks
 
+[Open all upcoming NFL game cards](current/upcoming-game-cards/README.md)
+
 Across 192 completed 2026 games, the weekly selector scored **125/191 winners, 94/192 spreads and 105/192 totals** against matched Kalshi controls of 129, 99 and 101. The December 7 owner return recovered 18 historical grades, bringing production to 117 matched 2025 game-markets. A subsequent replay recovered six playoff contracts, for 123 graded markets across 68 of 285 games. The two December 7–14 boards use native quotes from 1:40:56 p.m. Pacific.
 
 [Research chapter](current/research/v15-20261207-1322/README.md) · [Saved-model board](current/research/v15-20261207-1341/latest-pregame.md) · [Frozen leader board](current/research/v15-20261207-1341/frozen-leader-pregame.md) · [All fixtures](current/research/v15-validation/season-fixtures.csv)
