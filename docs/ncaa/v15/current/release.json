@@ -1,30 +1,33 @@
 {
-  "build_inputs_sha256": "4f34d391880cf162c1bfc4994f6af4480771c56df485a428d57f3afe20e20253",
-  "bytes": 2133876,
-  "executable_sha256": "3510439435faaca20ecf91bb4161b1b59d36f9ae723a72f4878046ca9d9c38a1",
-  "guarded_shell_sha256": "81d0fcb9bcef96be7beac7ad4e22ac1f72760678631b7fe7c116574e87f29ecb",
-  "launcher_sha256": "658f3eb69dcdeee240a6ca5e1e6f1230f60d46197d7aca38e44095af20ae8bb4",
+  "aws_cli_bootstrap_verified": true,
+  "build_inputs_sha256": "ec1252a6ea728f34614ed5dcb76b86fd48413746d9dcac1628a2374e999f1ff1",
+  "bytes": 2136481,
+  "cold_bootstrap_sha256": "af2b132dcb9cdf7ff0bf2a52bff23e64924557c6655b71d6ea5d4387bc1b1af1",
+  "executable_sha256": "dcab038cfa16486a705c1395c9da27ddd9903a7b2a59145d0bc8107d6542b03f",
+  "guarded_shell_sha256": "c857cbc56533f5c10d4299690adf5b6ab5f8b10cc6c8f9f174aede6817269f99",
+  "launch_proof_sha256": "0bc9aa5c3bed96b90a3270d72c4e9fa466856ddb6d5920e01f10a38005a693f3",
+  "launcher_sha256": "8f1eac1b3d19457d31545be659bac1414c5ec92653a48eda84a5f61f7fc51eea",
   "main_launched": false,
-  "parent_sha256": "30859e98015f90f7389a2055e91ad9c249ca00c666c9ef7fe857f18c49c1d572",
+  "parent_sha256": "3510439435faaca20ecf91bb4161b1b59d36f9ae723a72f4878046ca9d9c38a1",
   "published_previous_completed_owner_returns": [
     {
-      "commit": "3d55232b137a74f34a6ed868150cfe63376a00e3",
-      "files": 22,
-      "latest_advanced": true,
-      "league": "ncaaw",
-      "run_id": "20261208T034925388483Z",
-      "state": "github_readback_verified"
-    },
-    {
-      "commit": "3356524a6e1a59e5e194948bc05c9b10f9f5c47a",
+      "commit": "c28055ab311afc2dd15206d3110f65e1de5b415f",
       "files": 22,
       "latest_advanced": true,
       "league": "ncaam",
-      "run_id": "20261208T034957428898Z",
+      "run_id": "20261208T042025621143Z",
+      "state": "github_readback_verified"
+    },
+    {
+      "commit": "414e713a394ffb6b3b1875a4a3a34a7a96355e96",
+      "files": 22,
+      "latest_advanced": true,
+      "league": "ncaaw",
+      "run_id": "20261208T041956517826Z",
       "state": "github_readback_verified"
     }
   ],
-  "qualification_sha256": "f7866cf03803014a1bdb4387e084fa8b77200fef9e66eb90c514a86ffe05b26d",
+  "qualification_sha256": "f132c1b9a7a67f13bfeee473b3832a9e2787ff4f4751a09ac05d86a71b5cde5f",
   "real_scenarios": [
     "full production-shaped combined with isolated writes",
     "cold combined",
@@ -34,23 +37,87 @@
     "men only",
     "women only"
   ],
-  "verified_from_unrelated_working_directory": true,
-  "verified_missing_and_unexpected_file_restores": true,
-  "function_tests": {
-    "passed": 18,
-    "total": 18
-  },
-  "isolated_full_qualification": {
-    "ncaam": {
-      "provider_tasks": 1941,
-      "reused": 1941,
-      "source_members_reverified": 89801
+  "regressions": {
+    "github-projection-test.json": {
+      "results": [
+        {
+          "dated_board_links": 8,
+          "duplicate_commit_reused": true,
+          "files": 21,
+          "latest_owner_monotonic": true,
+          "league": "ncaam",
+          "older_edition_retained": true
+        },
+        {
+          "dated_board_links": 8,
+          "duplicate_commit_reused": true,
+          "files": 21,
+          "latest_owner_monotonic": true,
+          "league": "ncaaw",
+          "older_edition_retained": true
+        }
+      ],
+      "sha256": "4b6fa6647f0f41f50b22c5a6b58ffde094f180faedba79ccae864efbcf74012f"
     },
-    "ncaaw": {
-      "provider_tasks": 798,
-      "reused": 798,
-      "source_members_reverified": 66128
+    "latest-production-restore.json": {
+      "results": [
+        {
+          "archive_sha256": "cdfc0f4bc4854064d41c0fb6b1bd371276080d0dc2ddea8fb76e4f47e4837dd6",
+          "completed": 2014,
+          "fixture_rows": 6087,
+          "league": "ncaam",
+          "main_launched": false,
+          "restored_issue_keys": 79,
+          "run_id": "20261208T042025621143Z",
+          "s3_writes": 0,
+          "source_files_read_back": 89914,
+          "stored_tasks": 3909
+        },
+        {
+          "archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
+          "completed": 1962,
+          "fixture_rows": 5786,
+          "league": "ncaaw",
+          "main_launched": false,
+          "restored_issue_keys": 46,
+          "run_id": "20261208T041956517826Z",
+          "s3_writes": 0,
+          "source_files_read_back": 66147,
+          "stored_tasks": 2833
+        }
+      ],
+      "sha256": "3b269f3c354bf7c2c2e3ad214c824a81419c099e29f7a8aa47c7ff824ca34761"
+    },
+    "schedule-proof.json": {
+      "results": [
+        {
+          "archive_sha256": "becd185f8aba14f5fea21a126156e5e8415044132dfdbca4bac8bf46d6b152af",
+          "historical_receipts": 2134,
+          "league": "ncaam",
+          "new_requests": 0,
+          "reference_rows": 140,
+          "witnesses": 140
+        },
+        {
+          "archive_sha256": "f8039264bb39ff78e6f967ff160a36f1dba916c680a178085d28c4cbec53efc5",
+          "historical_receipts": 853,
+          "league": "ncaaw",
+          "new_requests": 0,
+          "reference_rows": 56,
+          "witnesses": 56
+        }
+      ],
+      "sha256": "f07f1196889a283ab2712e8586dffb4414b7692a23f3087eb9be90b065375816"
     }
   },
-  "previous_release": "https://github.com/alvaromendizabal/sports-edge-lab/blob/b1cc80f58d59a573acca00fc95635328b9b7bfbc/docs/ncaa/v15/current/release.json"
+  "retrospective_companion": {
+    "fixed_candidates": 34,
+    "live_policy_promoted": false,
+    "paired_comparison_path": "paired-validation-dec07/README.md",
+    "path": "../research/2026-12-07-alternate-lines/",
+    "scorecards": 544
+  },
+  "standalone_entry_sha256": "60c6f0a4b9a2a68b84dd44917549968e91ea647cb894e39ffad3a3a7f585211c",
+  "verified_from_unrelated_working_directory": true,
+  "verified_missing_and_unexpected_file_restores": true
 }
