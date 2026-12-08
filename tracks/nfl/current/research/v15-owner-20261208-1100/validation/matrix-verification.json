@@ -1,0 +1,41 @@
+{
+  "source_tape_sha256": "243b58c9488a42b342875b1cf8abde8c73d5d4b7c7d399a4f2838fdd0f7c904b",
+  "source_evidence_sha256": "00deaa934aca3a49b787a49b4e1975ecddd6e22aca77fbec48a845b6cfc1a863",
+  "source_checkpoint": "6c530c9bdcbf5123d87f53ee302466c5914e7816c92a384941994cbbf41324e3",
+  "markets": {
+    "spread": 400,
+    "total": 320,
+    "winner": 320
+  },
+  "settings": 1040,
+  "ordinary_settings": 880,
+  "fixed_scorecards": 3120,
+  "held_game_decisions": 200400,
+  "signed_contracts": 578,
+  "strictly_matched_tapes": 572,
+  "controlled_contrasts_observed": 560,
+  "controlled_contrast_panels": 1680,
+  "weekly_folds": 39,
+  "weekly_scorecards": 9,
+  "base_refits": 0,
+  "forward_issues": 0,
+  "proven_best": null,
+  "original_issue_clocks": "Legacy binary tapes carry historical replays, without a separately proven issue clock for each archived member.",
+  "registration": {
+    "fit": "Reuse saved decisions trained through 2025. Never fit on the held games. Leave 2024/2025 canonical ranking provisional absent two authentic, differentiated validation seasons.",
+    "negative_control": "One additional NFL total-direction diagnostic runs exactly the same earlier-week selection, limited to previously registered inverse-direction settings. Keep excluded from ordinary model leaders.",
+    "primary": "Fixed shorter native gross payout from both T-900 asks, native NO on equality. Compare at the verified winner contract and separately on all observed and certified maximin spread and total selections.",
+    "schema": "NFL_V15_VALIDATION_R1",
+    "statistics": "Report only temporally held-out evaluation data and the fixed control, per market and population. Include paired correctness and counts, Wilson 95 percent, Brier, direct, fallback, missing, tied fixtures and additional correct for 70 percent. No training accuracy. 2026 was previously exposed at method-design time. No independently untouched or as-issued validation can be inferred from this replay.",
+    "subgroups": "Earlier-week original grid selector overall, plus original sport-only, sport-plus-market, hybrid and unrestricted including the fixed market. Definitions are registered before this replay and are descriptive alternatives, never used to replace the primary selector on held weeks. Sport-only has weight one and a sport-only source law. Hybrid uses both source law and live market input. Preserve source classification. All weeks and weeks five onward shown separately.",
+    "transfer": "FBS earlier-settled-week blend selection, nominated in protocols/v15/nfl/owner.md. Rank only original-direction preexisting policy settings on earlier NFL weeks with native settlement strictly before the first held-week T-900. Rank highest correct, then lowest Brier rounded to 12 decimal places, then ascending stable policy key. Apply one setting for the entire week. Weeks one to four use the fixed market control. Choose on all observed qualifying prior rows; the certified scorecard restricts only the held-out evaluation rows.",
+    "winner": "Include sixteen saved winner laws, R11 threshold and blend grid, original direction only. Normalize win probabilities for the non-tied outcome and use the registered market fallback when time-valid matching law is absent. Preserve ties as ungraded. Match the native ticker and T-900 before reusing a row."
+  },
+  "output_sha256": {
+    "matrix-feature-contrasts.csv": "fbb8dc99e4b751fcc422eaae51d8620035926e59a2e9632b87d329cf7f311e41",
+    "matrix-target-bindings.csv": "166f01ab192062e581ffafa7159364ca711bf02de68359d3a0089e416bc869db",
+    "matrix-week-locks.csv": "3f84538170d278e455624933020f1b2e1dc064b79f000796213daafb00039872",
+    "matrix-weekly-selector.csv": "f08e7a810df7c578dc8d909c5af5f7fb24db7c556e498df6f266630cca0270d5",
+    "matrix-scorecards.csv": "e03a6280d154f2e53e82e00a9406f70dd141f291e6115515cdcdb28f0d21396b"
+  }
+}
