@@ -1,55 +1,30 @@
 {
-  "report_date_pacific": "2026-12-07",
-  "science_recovery": {
+  "as_of_pacific_date": "2026-12-07",
+  "recovered": {
     "ncaam": {
-      "run_id": "20261208T012753647637Z",
-      "receipt_sha256": "7244ddf8bb08d89a2161ecb2cbb0afce68fd4f314f99fd0eb40e52ac5fe9fa42",
-      "production_archive_sha256": "32b82a96c5368ca8be516ed48d6ff62c82dc1e66e5cca2ad170eb7f185f527cb",
-      "verified_members": 4102,
-      "earlier_official_finals": 1995,
-      "current_announced": 6087,
-      "current_finals": 2003,
-      "board_issued_at": "2026-12-08T02:03:35Z",
-      "native_regraded_at": "2026-12-08T02:11:09.007649Z",
-      "provider_graded_at": "2026-12-08T02:28:48.696031Z",
-      "provider_targets": {
-        "total": 1200,
-        "winner": 1115,
-        "spread": 988
-      },
-      "native_baseline_card_count": 45
+      "verified_run": "20261208T024754325688Z",
+      "archive_sha256": "dd402264f7272f9510c8d34c612a3420c6c104fd264750b7310d6c559db3ced1",
+      "receipt_sha256": "2c49adb3d47a3d9ab0de9a18c471a0fa83c3fa8cfd7fd3a6b53daddaf3d7b73c",
+      "verified_members": 4217,
+      "original_completed": 2011,
+      "source_cutoff": "2026-12-08T02:47:45.354245Z",
+      "original_signed_publication": "../owner-runs/ncaam/20261208T024754325688Z/publication.json"
     },
     "ncaaw": {
-      "run_id": "20261208T012802343016Z",
-      "receipt_sha256": "85213f426c5f5fcfd6d7b2ff8bdd27bb4a27986a1f6ec47242617214c2e08ae6",
-      "production_archive_sha256": "8f107e45d0618218779a26992b8b848bf1422b21a15269b09358aaa40bfe0bd4",
-      "verified_members": 2993,
-      "earlier_official_finals": 1948,
-      "current_announced": 5786,
-      "current_finals": 1958,
-      "board_issued_at": "2026-12-08T02:03:39Z",
-      "native_regraded_at": "2026-12-08T02:11:07.881298Z",
-      "provider_graded_at": "2026-12-08T02:14:29.494085Z",
-      "provider_targets": {
-        "winner": 149,
-        "spread": 130,
-        "total": 213
-      },
-      "native_baseline_card_count": 45
+      "verified_run": "20261208T024711989863Z",
+      "archive_sha256": "e9d80b605c28d5626cf0ce9862a04d256ab90b7bc3cc4de02af59a8f39c69771",
+      "receipt_sha256": "1e87b036395e1334d82cc01453cb8471f996fd3d80da75344f85a23c40a94c4a",
+      "verified_members": 3012,
+      "original_completed": 1960,
+      "source_cutoff": "2026-12-08T02:47:05.539059Z",
+      "original_signed_publication": "../owner-runs/ncaaw/20261208T024711989863Z/publication.json"
     }
   },
-  "forecast_audit": "docs/ncaa/v15/research/2026-12-07-evening/recovery-audit.md",
-  "archive_validation_return": {
-    "sha256": "7f24ff2841998d8fe38511728357a61a5e9df2eee5fcd1f6d777ea5a8994398f",
-    "bytes": 4312012,
-    "members": 27,
-    "check": "per-member SHA and private cloud round-trip",
-    "sealed_at": "2026-12-08T02:33:34.930047+00:00"
-  },
-  "prior_provider_and_original_issue_archive_sha256": "fb40c05a3eab1037b8186eab3c144fe0cb8dbbf16f293536dd1b34bd8acef425",
-  "school_schedule_evidence_archive_sha256": "74e451a9c8941087c647eb7eb7dd6310d120b13aaa71d6f06c565ec3e137d865",
-  "historical_tournament_evidence_sha256": "9c5ea84bd9cf3a9f780286608138c91fdfb377c77ab939487a867d59c6967bc8",
-  "earlier_native_supplement_sha256": "17e563dc51aa3fd887db6002229e5d3f030c890ee5fc10783d627dbaf448ae3d",
-  "public_return_sha256": "f3bee870f3d85ecf706f626169592304670afe631f678f94747c94af864c21f8",
-  "main_run_launched": false
+  "board_input_archive_sha256": "0504cb7760acd42b011ca9bd36d594dd30cda5c551d1a885d180d757aaf2cae9",
+  "new_receiver_archive_sha256": "888d85a340c9a1096f544205e1eed786551840d6a17d41007a0b984fc927fade",
+  "regular_season_archive_sha256": "2f02db5c512fba755d4e4a9441f07ca3101fecf824bf1dac68a14da4903bcc64",
+  "previous_publication": "aa38c531bcc02bc4974290d025667195166672d2",
+  "original_owner_executable": "92929f407fe5c2ee96c914c986d6ea063d9e4a96e067c9d2865dad861b8eaf4d",
+  "user_launched_original_main": true,
+  "assistant_launched_main": false
 }

@@ -1,6 +1,6 @@
 # NCAA Division I men · 2026–27
 
-The latest ledger contains 6,087 announced fixtures and 2,003 finals. Exact T−15 validation replays the preserved native targets against all 2,003 official finals.
+The latest ledger contains 6,087 announced fixtures and 2,011 finals. Exact T−15 validation replays the preserved native targets against all 2,011 official finals.
 
 [Weekly picks and clocks](week.csv) · [Following Monday–Sunday](following-week.csv) · [Full season](fixtures.csv.gz) · [Matched native validation](matched.csv) · [Source gaps](coverage.json) · [Provider-only historical validation](provider-scorecard.json)
 
@@ -23,3 +23,5 @@ The season ledger uses `winner_validation_quote_utc` for the native validation s
 ## Current native validation files
 
 [Coverage and policy scorecards](coverage.json), [every registered policy](validation.csv), [decisions by contract](validation_rows.csv.gz), [matched controls](matched.csv) and [target examples](target_examples.json) use the verified exact-T−15 regrade. The [regrade receipt](exact-regrade/regrade-receipt.json) identifies its underlying checkpoint and final census. Earlier dated boards and research receipts retain their issue dates. Use [the full-season ledger](fixtures.csv.gz) for the latest joined schedule and [the weekly board](week.csv) for current picks and quote clocks.
+
+[All picks with individual clocks](picks-with-times.md) · [Latest signed owner execution](../../owner-runs/ncaam/latest/README.md) · [Highest observed policies](../best-observed.md)

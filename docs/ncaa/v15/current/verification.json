@@ -1,50 +1,84 @@
 [
   {
     "league": "ncaam",
-    "official_fixtures": 6087,
-    "completed": 2003,
-    "days": [
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14"
-    ],
-    "board_count": 319,
-    "provider_targets": 3303,
-    "provider_specific_gap_rows": 2706,
-    "all_final_game_market_pairs": 6009,
-    "exact_policy_scorecards": 53,
-    "board_sha256": "a7565f93d62d9affdc3f9d870275f65563cc17dbcc8dc2ca6db8024255160368",
-    "fixture_sha256": "ddfa7a94398d7edbc5731163971d428a37f693aba5af724b38e779596b9844e5",
-    "provider_sha256": "4aecbe363b1aacb83397ccd16ab4862b7aff3225e5252e9be8df0c182a24ff17",
-    "exact_scorecard_sha256": "1f287a67bd2f1177c295ed12cb98b742b024938f77f71b06094df4819c2100c5"
+    "announced": 6087,
+    "completed": 2011,
+    "window_games": 319,
+    "strictly_pregame": 299,
+    "quote_source": "The Odds API \u2014 Kalshi",
+    "board_initial_issue": "2026-12-08T02:52:20Z",
+    "additional_issues": "2026-12-08T02:58:06.227968Z",
+    "eligible_fresh_and_retained": {
+      "winner": {
+        "latest pregame provider quote": 38,
+        "unpriced winner forecast": 212,
+        "last known pregame issue": 49
+      },
+      "spread": {
+        "latest pregame provider quote": 29,
+        "missing": 269,
+        "last known pregame issue": 1
+      },
+      "total": {
+        "latest pregame provider quote": 43,
+        "missing": 256
+      }
+    },
+    "as_of_validation": "2026-12-08T02:47:45.354245Z",
+    "native_exact": {
+      "spread_certified": 198,
+      "spread_observed": 1189,
+      "total_certified": 189,
+      "total_observed": 1206,
+      "winner_verified": 1548
+    },
+    "provider_observed": {
+      "spread": 1132,
+      "total": 1378,
+      "winner": 1248
+    },
+    "provider_gaps": 2275,
+    "season_file_sha256": "d13c1b66074153b4a3bbe88fa938f6ee28f668215928fe5a5fb69ace83dbda7f",
+    "rolling_file_sha256": "580180ef2a754bc10533ab2b72bb7a8f9f81361457a811e2083af0b7ede2b048"
   },
   {
     "league": "ncaaw",
-    "official_fixtures": 5786,
-    "completed": 1958,
-    "days": [
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14"
-    ],
-    "board_count": 279,
-    "provider_targets": 492,
-    "provider_specific_gap_rows": 5382,
-    "all_final_game_market_pairs": 5874,
-    "exact_policy_scorecards": 53,
-    "board_sha256": "4cfd4a1ff6d9e0a694a6e97b27b75ac46d03a0cd8dfe92fb52ec98315cd8f1e1",
-    "fixture_sha256": "4228c5d081be7f4e1d8aed6e832edcce95c1b3350599078da9f5a02af31e392b",
-    "provider_sha256": "b419741823f0bd8e06778a4f7627b7bd5b529bf07c397cf7481f82d7c2c60b8d",
-    "exact_scorecard_sha256": "39b45f7a9a101dcbd62a605bbb8c95e4389313b4118e71e0f4ecc71835ad8e2a"
+    "announced": 5786,
+    "completed": 1960,
+    "window_games": 279,
+    "strictly_pregame": 262,
+    "quote_source": "The Odds API \u2014 Kalshi",
+    "board_initial_issue": "2026-12-08T02:52:20Z",
+    "additional_issues": null,
+    "eligible_fresh_and_retained": {
+      "winner": {
+        "last known pregame issue": 69,
+        "unpriced winner forecast": 193
+      },
+      "spread": {
+        "last known pregame issue": 3,
+        "missing": 259
+      },
+      "total": {
+        "last known pregame issue": 4,
+        "missing": 258
+      }
+    },
+    "as_of_validation": "2026-12-08T02:47:05.539059Z",
+    "native_exact": {
+      "spread_certified": 102,
+      "spread_observed": 374,
+      "total_certified": 71,
+      "total_observed": 377,
+      "winner_verified": 1559
+    },
+    "provider_observed": {
+      "spread": 157,
+      "total": 289,
+      "winner": 179
+    },
+    "provider_gaps": 5255,
+    "season_file_sha256": "96dbb2fc764ca1a2a2aa8c0f8568c549933f6c7559d069c69cb2c5865df24e15",
+    "rolling_file_sha256": "85db772185eaeaae13e9371bdfc96e4c11c881afd9cf016e40c4903353a87a39"
   }
 ]
