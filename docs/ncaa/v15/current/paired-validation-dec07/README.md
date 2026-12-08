@@ -18,3 +18,5 @@ The signed men's return contained 2,014 finals and the women's contained 1,962. 
 The men’s new certified spread leader supplied 52 archived votes and 115 curve calls. It used Kalshi for 31 other games. Its best-observed counterpart supplied 90 archived votes and 869 curve calls with 230 fallbacks. Women’s best-observed spread result equals the shorter-payout control itself. Winners achieved 70% on the matched validation sets. No spread or total leader reached 70% on its full native coverage cohort. The same 2026–27 results contributed to model selection. A transferable two-season champion remains unproven.
 
 [Correct/graded counts and paired disagreements](native-scorecards.csv) · [Men’s source scorecard](../../owner-runs/ncaam/latest/README.md) · [Women’s source scorecard](../../owner-runs/ncaaw/latest/README.md) · [Donor and project-method dispositions](../../research/2026-12-07-alternate-lines/intake/README.md)
+
+[9,035 matched games and contracts with source clocks](cohorts.csv.gz) · [22,773 individual missing game and evidence-class records](missing-games.csv.gz)
