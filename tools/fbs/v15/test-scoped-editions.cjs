@@ -1,0 +1,15 @@
+const assert = require("node:assert/strict"), fs = require("node:fs"), vm = require("node:vm");
+const script = fs.readFileSync(process.argv[2], "utf8").match(/function combineFbsEditions\(current, incoming\) \{[\s\S]*?\n\}/)[0];
+const select = vm.runInNewContext("("+script+")");
+const base={manifest:"a",verified:"2026-12-08T17:33:51Z",forward_verified:"2026-12-08T17:43:22Z",week:["17:43"],active:{winner:695},metrics:["old"]};
+const next={...base,forward_verified:"2026-12-08T18:36:11Z",week:["18:36"]};
+assert.equal(select(base,next).week[0],"18:36");
+assert.equal(select(next,base).week[0],"18:36");
+const history={...base,manifest:"b",verified:"2026-12-08T18:00:00Z",metrics:["new history"]};
+assert.equal(select(next,history).week[0],"18:36");
+assert.equal(select(next,history).metrics[0],"new history");
+const newerProof={...base,validation_verified_utc:"2026-12-08T18:40:00Z",active:{winner:701}};
+assert.equal(select(newerProof,next).active.winner,701);
+assert.equal(select(newerProof,next).week[0],"18:36");
+const noStudy={...next};delete noStudy.active;assert.equal(select(base,noStudy).active.winner,695);
+console.log("Passed same-manifest, stale forward, newer historical, newer study and two-direction merge cases.");

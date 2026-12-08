@@ -229,10 +229,31 @@ async function loadOwner(root){
     return {id:s.game_id,date:s.date_pt,away:s.away,home:s.home,status:s.status,cutoff:s.cutoff_utc,kickoff:s.scheduled_start_utc,picks};
   });
   const counts=status=>season.filter(s=>s.status===status).length;
-  show({version:1,year,verified:pointer.as_of_utc,manifest:pointer.manifest_sha256,production_path:"owner-runs/"+pointer.manifest_sha256,scorecards:cards||[],exact_winner_control:exact,registered_extensions:{winner:extension?.status==="current"?extension:null},metrics,games,week,start,end,complete:counts("completed"),future:counts("upcoming"),open:counts("pending_participants"),tests:[]},"Verified live production owner");
+  show(combineFbsEditions(board,{version:1,year,verified:pointer.as_of_utc,forward_verified:upcoming.reduce((latest,row)=>Date.parse(row.checked_utc)>Date.parse(latest)?row.checked_utc:latest,pointer.as_of_utc),manifest:pointer.manifest_sha256,production_path:"owner-runs/"+pointer.manifest_sha256,scorecards:cards||[],exact_winner_control:exact,registered_extensions:{winner:extension?.status==="current"?extension:null},metrics,games,week,start,end,complete:counts("completed"),future:counts("upcoming"),open:counts("pending_participants"),tests:[]}),"Verified live production owner");
 }
 
-async function start(){try{show(await get("dashboard-data.json"),"Published snapshot")}catch{}try{const live=await get(raw);if(!board||live.verified>board.verified)show(live,"GitHub board")}catch{if(!board)el("status").textContent="The scoreboard is unavailable. Open the GitHub records below."}try{await loadOwner(raw.slice(0,raw.lastIndexOf("/")+1))}catch{}}
+function combineFbsEditions(current, incoming) {
+  if (!current) return incoming;
+  const time = value => Number.isFinite(Date.parse(value)) ? Date.parse(value) : -Infinity;
+  const source = edition => time(edition.verified);
+  const forward = edition => time(edition.forward_verified || edition.verified);
+  const study = edition => time(edition.validation_verified_utc || edition.verified);
+  let history = incoming;
+  if (source(incoming) < source(current) ||
+      (source(incoming) === source(current) && study(incoming) < study(current)) ||
+      (incoming.manifest === current.manifest && !incoming.active && current.active)) {
+    history = current;
+  }
+  const quoted = forward(incoming) >= forward(current) ? incoming : current;
+  const merged = {...history};
+  for (const key of ["week", "start", "end", "forward_verified", "pregame_issued_utc"]) {
+    if (key in quoted) merged[key] = quoted[key];
+    else delete merged[key];
+  }
+  return merged;
+}
+
+async function start(){try{show(await get("dashboard-data.json"),"Published snapshot")}catch{}try{const live=await get(raw);show(combineFbsEditions(board,live),"GitHub board")}catch{if(!board)el("status").textContent="The scoreboard is unavailable. Open the GitHub records below."}try{await loadOwner(raw.slice(0,raw.lastIndexOf("/")+1))}catch{}}
 for(const [name,path] of [["Every registered leader and its proof","research/2026-12-08-observed-before-cutoff/registered-bounds/README.md"],["All 12,482 matched leader picks and grades","research/2026-12-08-observed-before-cutoff/registered-bounds/all-leading-game-decisions.csv.gz"],["Latest matched validation and each gap","research/2026-12-08-observed-before-cutoff/README.md"],["All fixtures and current selected market status","current/season-active.csv"],["2026 FBS transfer validation for register entries 183–185","research/2026-12-08-prior-portfolio-and-native-agreement/README.md"],["Exact T−15 recount of 1,802 completed market menus","research/2026-12-08-native-menu-recount/README.md"],["December 8 historical transfer and release qualification","research/2026-12-08-historical-transfer/README.md"],["December 8 game and quote coverage","research/2026-12-08-historical-transfer/fixture-market-coverage.csv"],["Dated pregame issues","forward/20261208T174425Z/README.md"],["Season validation","current/README.md"],["Model and market scorecards","current/validation-scorecards.csv"],["V173 locked fixture register","current/season.csv"],["Missing rival quotes","current/rival-quote-gaps.csv.gz"],["Texas Tech–Utah proof","current/texas-tech-utah.json"],["Forward issues","forward/week.csv"],["Held-week tests and forward challenger","research/v160/README.md"],["December 7 held-week classifier study","research/held-week-panel-20261207/README.md"],["December 7 native batch proof","research/native-batch-20261207/README.md"],["Latest production run","execution-latest.md"],["Verified owner export","owner-runs/README.md"],["All postseason fixtures and picks","forward/postseason-20261207/README.md"],["V165 guarded package and qualification","research/v165-qualification/README.md"],["V165 registered source and transfer validation","research/v165-validation/README.md"],["V163 qualification and validation","research/v163-qualification/README.md"],["V162 feature-removal validation","research/v162-production/README.md"],["Earlier transfer tests","current/transfer-results.json"]]){const a=node("a",name);a.href=repo+path;el("links").append(a)}
 el("proof").onchange=()=>{page=0;season();qualification();study();fixtures()};["fixtureStatus","market","target","search"].forEach(k=>el(k).oninput=()=>{page=0;fixtures()});el("prev").onclick=()=>{page--;fixtures()};el("next").onclick=()=>{page++;fixtures()};start();
 </script></body></html>

@@ -51,9 +51,9 @@ No FBS-involved game is scheduled for 2026-12-08.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 09:43:09 PST, issued Dec 08 09:44:25 PST | Army +1.5 51.2% · quoted Dec 08 09:43:09 PST, issued Dec 08 09:44:25 PST | Over 37.5 81.9% · quoted Dec 08 09:43:09 PST, issued Dec 08 09:44:25 PST | The Odds API / Kalshi |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 10:42:00 PST, issued Dec 08 10:44:58 PST | Army +1.5 51.2% · quoted Dec 08 10:42:00 PST, issued Dec 08 10:44:58 PST | Over 37.5 81.9% · quoted Dec 08 10:42:00 PST, issued Dec 08 10:44:58 PST | The Odds API / Kalshi |
 | Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · last known · quoted Dec 08 09:33:15 PST, issued Dec 08 09:33:51 PST | No reported two-sided price | No reported two-sided price | The Odds API / Kalshi |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 09:43:09 PST, issued Dec 08 09:44:25 PST | No reported two-sided price | No reported two-sided price | The Odds API / Kalshi |
+| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 10:42:00 PST, issued Dec 08 10:44:58 PST | No reported two-sided price | No reported two-sided price | The Odds API / Kalshi |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
@@ -65,6 +65,8 @@ No FBS-involved game is scheduled for 2026-12-08.
 [Held-week tests, uncertainty and transfer results](research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](owner-runs/README.md) · [Season scorecards](current/README.md) · [Every fixture](current/season-active.csv) · [Forward issues](forward/week.csv) · [Proof and coverage gaps](current/coverage-gaps.csv.gz)
 
 [Current subscription prices, latest issue times and all remaining fixtures](forward/20261208T174425Z/README.md)
+
+[10:42 a.m. market check, all 49 event listings and original issue clocks](forward/v177/editions/6ccc31e71d85c29fa934935df080913171e49a47345c64242ceeb5184a7fa7eb/README.md)
 <!-- /FBS_V15_VALIDATION -->
 
 [December 8 matched validation and cross-sport replay](research/2026-12-08-phase-validation/README.md) · [Earlier 7:45 a.m. picks and source times](research/2026-12-08-phase-validation/picks.md)

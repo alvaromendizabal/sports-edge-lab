@@ -1,0 +1,951 @@
+ncaa_id,game_id,official_status,ncaa_record,ncaa_away,ncaa_home,ncaa_status,ncaa_kickoff_utc,previous_ncaa_away,previous_ncaa_home,previous_ncaa_kickoff_utc,away,home,canonical_kickoff_utc,round,duplicate_current_listing
+6603605,401856788,completed,unchanged listing,Iowa St.,Iowa,final,2026-09-12T23:36:00+00:00,Iowa St.,Iowa,2026-09-12T23:36:00+00:00,Iowa State,Iowa,2026-09-12T23:36:00Z,,False
+6603606,401858426,completed,unchanged listing,NIU,Iowa,final,2026-09-05T20:15:00+00:00,NIU,Iowa,2026-09-05T20:15:00+00:00,Northern Illinois,Iowa,2026-09-05T20:15:00Z,,False
+6603607,401858471,completed,unchanged listing,UNI,Iowa,final,2026-09-19T20:00:00+00:00,UNI,Iowa,2026-09-19T20:00:00+00:00,Northern Iowa,Iowa,2026-09-19T20:00:00Z,,False
+6603608,401858473,completed,unchanged listing,Ohio St.,Iowa,final,2026-10-03T19:30:00+00:00,Ohio St.,Iowa,2026-10-03T19:30:00+00:00,Ohio State,Iowa,2026-10-03T19:30:00Z,,False
+6603609,401858502,completed,unchanged listing,Wisconsin,Iowa,final,2026-10-31T16:10:00+00:00,Wisconsin,Iowa,2026-10-31T16:10:00+00:00,Wisconsin,Iowa,2026-10-31T16:10:00Z,,False
+6603610,401858519,completed,unchanged listing,Purdue,Iowa,final,2026-11-15T00:30:00+00:00,Purdue,Iowa,2026-11-15T00:30:00+00:00,Purdue,Iowa,2026-11-15T00:30:00Z,,False
+6603611,401858536,completed,unchanged listing,Nebraska,Iowa,final,2026-11-27T17:00:00+00:00,Nebraska,Iowa,2026-11-27T17:00:00+00:00,Nebraska,Iowa,2026-11-27T17:00:00Z,,False
+6603612,401856772,completed,unchanged listing,Oklahoma St.,Tulsa,final,2026-09-05T19:45:00+00:00,Oklahoma St.,Tulsa,2026-09-05T19:45:00+00:00,Oklahoma State,Tulsa,2026-09-05T19:45:00Z,,False
+6603613,401862707,completed,unchanged listing,Tulsa,Sam Houston,final,2026-09-12T23:00:00+00:00,Tulsa,Sam Houston,2026-09-12T23:00:00+00:00,Tulsa,Sam Houston,2026-09-12T23:00:00Z,,False
+6603614,401862775,completed,unchanged listing,East Texas A&M,Tulsa,final,2026-09-20T00:00:00+00:00,East Texas A&M,Tulsa,2026-09-20T00:00:00+00:00,East Texas A&M,Tulsa,2026-09-20T00:00:00Z,,False
+6603615,401856697,completed,unchanged listing,Tulsa,Arkansas,final,2026-09-27T00:00:00+00:00,Tulsa,Arkansas,2026-09-27T00:00:00+00:00,Tulsa,Arkansas,2026-09-27T00:00:00Z,,False
+6603616,401862786,completed,unchanged listing,North Texas,Tulsa,final,2026-10-02T01:00:00+00:00,North Texas,Tulsa,2026-10-02T01:00:00+00:00,North Texas,Tulsa,2026-10-02T01:00:00Z,,False
+6603617,401862799,completed,unchanged listing,Tulsa,Navy,final,2026-10-10T19:30:00+00:00,Tulsa,Navy,2026-10-10T19:30:00+00:00,Tulsa,Navy,2026-10-10T19:30:00Z,,False
+6603618,401862805,completed,unchanged listing,Tulsa,Rice,final,2026-10-17T20:30:00+00:00,Tulsa,Rice,2026-10-17T20:30:00+00:00,Tulsa,Rice,2026-10-17T20:30:00Z,,False
+6603619,401862808,completed,unchanged listing,Army West Point,Tulsa,final,2026-10-24T00:30:00+00:00,Army West Point,Tulsa,2026-10-24T00:30:00+00:00,Army,Tulsa,2026-10-24T00:30:00Z,,False
+6603620,401862822,completed,unchanged listing,Tulsa,Tulane,final,2026-11-07T17:00:00+00:00,Tulsa,Tulane,2026-11-07T17:00:00+00:00,Tulsa,Tulane,2026-11-07T17:00:00Z,,False
+6603621,401862826,completed,unchanged listing,Fla. Atlantic,Tulsa,final,2026-11-15T00:15:00+00:00,Fla. Atlantic,Tulsa,2026-11-15T00:15:00+00:00,Florida Atlantic,Tulsa,2026-11-15T00:15:00Z,,False
+6603622,401862832,completed,unchanged listing,Charlotte,Tulsa,final,2026-11-21T19:00:00+00:00,Charlotte,Tulsa,2026-11-21T19:00:00+00:00,Charlotte,Tulsa,2026-11-21T19:00:00Z,,False
+6603623,401862840,completed,unchanged listing,Tulsa,UTSA,final,2026-11-27T17:00:00+00:00,Tulsa,UTSA,2026-11-27T17:00:00+00:00,Tulsa,UTSA,2026-11-27T17:00:00Z,,False
+6603624,401856767,completed,unchanged listing,Bethune-Cookman,UCF,final,2026-09-03T23:00:00+00:00,Bethune-Cookman,UCF,2026-09-03T23:00:00+00:00,Bethune-Cookman,UCF,2026-09-03T23:00:00Z,,False
+6603625,401856790,completed,unchanged listing,UCF,Pittsburgh,final,2026-09-12T19:30:00+00:00,UCF,Pittsburgh,2026-09-12T19:30:00+00:00,UCF,Pittsburgh,2026-09-12T19:30:00Z,,False
+6603626,401856800,completed,unchanged listing,Georgia St.,UCF,final,2026-09-19T23:00:00+00:00,Georgia St.,UCF,2026-09-19T23:00:00+00:00,Georgia State,UCF,2026-09-19T23:00:00Z,,False
+6603627,401856815,completed,unchanged listing,TCU,UCF,final,2026-09-26T19:30:00+00:00,TCU,UCF,2026-09-26T19:30:00+00:00,TCU,UCF,2026-09-26T19:30:00Z,,False
+6603628,401856819,completed,unchanged listing,UCF,Houston,final,2026-10-03T16:00:00+00:00,UCF,Houston,2026-10-03T16:00:00+00:00,UCF,Houston,2026-10-03T16:00:00Z,,False
+6603629,401856824,completed,unchanged listing,UCF,Oklahoma St.,final,2026-10-10T16:00:00+00:00,UCF,Oklahoma St.,2026-10-10T16:00:00+00:00,UCF,Oklahoma State,2026-10-10T16:00:00Z,,False
+6603630,401856835,completed,unchanged listing,BYU,UCF,final,2026-10-24T19:30:00+00:00,BYU,UCF,2026-10-24T19:30:00+00:00,BYU,UCF,2026-10-24T19:30:00Z,,False
+6603631,401856844,completed,unchanged listing,Baylor,UCF,final,2026-10-30T23:30:00+00:00,Baylor,UCF,2026-10-30T23:30:00+00:00,Baylor,UCF,2026-10-30T23:30:00Z,,False
+6603632,401856850,completed,unchanged listing,UCF,Kansas,final,2026-11-07T20:45:00+00:00,UCF,Kansas,2026-11-07T20:45:00+00:00,UCF,Kansas,2026-11-07T20:45:00Z,,False
+6603633,401856857,completed,unchanged listing,Arizona St.,UCF,final,2026-11-14T22:30:00+00:00,Arizona St.,UCF,2026-11-14T22:30:00+00:00,Arizona State,UCF,2026-11-14T22:30:00Z,,False
+6603634,401856869,completed,unchanged listing,Iowa St.,UCF,final,2026-11-20T23:00:00+00:00,Iowa St.,UCF,2026-11-20T23:00:00+00:00,Iowa State,UCF,2026-11-20T23:00:00Z,,False
+6603635,401856875,completed,unchanged listing,UCF,Colorado,final,2026-11-28T19:00:00+00:00,UCF,Colorado,2026-11-28T19:00:00+00:00,UCF,Colorado,2026-11-28T19:00:00Z,,False
+6603636,401864504,completed,unchanged listing,Cal Poly,San Jose St.,final,2026-09-13T01:00:00+00:00,Cal Poly,San Jose St.,2026-09-13T01:00:00+00:00,Cal Poly,San José State,2026-09-13T01:00:00Z,,False
+6603637,401860888,completed,unchanged listing,Fresno St.,San Jose St.,final,2026-09-20T03:00:00+00:00,Fresno St.,San Jose St.,2026-09-20T03:00:00+00:00,Fresno State,San José State,2026-09-20T03:00:00Z,,False
+6603638,401864519,completed,unchanged listing,Wyoming,San Jose St.,final,2026-10-10T01:00:00+00:00,Wyoming,San Jose St.,2026-10-10T01:00:00+00:00,Wyoming,San José State,2026-10-10T01:00:00Z,,False
+6603639,401864529,completed,unchanged listing,New Mexico,San Jose St.,final,2026-10-31T20:00:00+00:00,New Mexico,San Jose St.,2026-10-31T20:00:00+00:00,New Mexico,San José State,2026-10-31T20:00:00Z,,False
+6603640,401864534,completed,unchanged listing,NIU,San Jose St.,final,2026-11-07T21:00:00+00:00,NIU,San Jose St.,2026-11-07T21:00:00+00:00,Northern Illinois,San José State,2026-11-07T21:00:00Z,,False
+6603641,401864544,completed,unchanged listing,UNLV,San Jose St.,final,2026-11-22T00:00:00+00:00,UNLV,San Jose St.,2026-11-22T00:00:00+00:00,UNLV,San José State,2026-11-22T00:00:00Z,,False
+6603642,401864549,completed,unchanged listing,North Dakota St.,San Jose St.,final,2026-11-27T20:30:00+00:00,North Dakota St.,San Jose St.,2026-11-27T20:30:00+00:00,North Dakota State,San José State,2026-11-27T20:30:00Z,,False
+6603643,401856637,completed,unchanged listing,Fla. Atlantic,Florida,final,2026-09-05T23:45:00+00:00,Fla. Atlantic,Florida,2026-09-05T23:45:00+00:00,Florida Atlantic,Florida,2026-09-05T23:45:00Z,,False
+6603644,401856672,completed,unchanged listing,Campbell,Florida,final,2026-09-12T21:30:00+00:00,Campbell,Florida,2026-09-12T21:30:00+00:00,Campbell,Florida,2026-09-12T21:30:00Z,,False
+6603645,401856687,completed,unchanged listing,Florida,Auburn,final,2026-09-19T23:00:00+00:00,Florida,Auburn,2026-09-19T23:00:00+00:00,Florida,Auburn,2026-09-19T23:00:00Z,,False
+6603646,401856699,completed,unchanged listing,Ole Miss,Florida,final,2026-09-26T19:30:00+00:00,Ole Miss,Florida,2026-09-26T19:30:00+00:00,Ole Miss,Florida,2026-09-26T19:30:00Z,,False
+6603647,401856708,completed,unchanged listing,Florida,Missouri,final,2026-10-03T19:30:00+00:00,Florida,Missouri,2026-10-03T19:30:00+00:00,Florida,Missouri,2026-10-03T19:30:00Z,,False
+6603648,401856714,completed,unchanged listing,South Carolina,Florida,final,2026-10-10T16:45:00+00:00,South Carolina,Florida,2026-10-10T16:45:00+00:00,South Carolina,Florida,2026-10-10T16:45:00Z,,False
+6603649,401856724,completed,unchanged listing,Florida,Texas,final,2026-10-17T16:00:00+00:00,Florida,Texas,2026-10-17T16:00:00+00:00,Florida,Texas,2026-10-17T16:00:00Z,,False
+6603650,401856734,completed,unchanged listing,Florida,Georgia,final,2026-10-31T19:30:00+00:00,Florida,Georgia,2026-10-31T19:30:00+00:00,Florida,Georgia,2026-10-31T19:30:00Z,,False
+6603651,401856739,completed,unchanged listing,Oklahoma,Florida,final,2026-11-08T00:45:00+00:00,Oklahoma,Florida,2026-11-08T00:45:00+00:00,Oklahoma,Florida,2026-11-08T00:45:00Z,,False
+6603652,401856884,completed,unchanged listing,Florida,Kentucky,final,2026-11-14T23:15:00+00:00,Florida,Kentucky,2026-11-14T23:15:00+00:00,Florida,Kentucky,2026-11-14T23:15:00Z,,False
+6603653,401856748,completed,unchanged listing,Vanderbilt,Florida,final,2026-11-21T17:02:00+00:00,Vanderbilt,Florida,2026-11-21T17:02:00+00:00,Vanderbilt,Florida,2026-11-21T17:00:00Z,,False
+6603654,401856759,completed,unchanged listing,Florida,Florida St.,final,2026-11-27T20:30:00+00:00,Florida,Florida St.,2026-11-27T20:30:00+00:00,Florida,Florida State,2026-11-27T20:30:00Z,,False
+6603655,401856659,completed,unchanged listing,Youngstown St.,Kentucky,final,2026-09-05T17:00:00+00:00,Youngstown St.,Kentucky,2026-09-05T17:00:00+00:00,Youngstown State,Kentucky,2026-09-05T17:00:00Z,,False
+6603656,401856779,completed,unchanged listing,Southeast Mo. St.,Iowa St.,final,2026-09-05T17:00:00+00:00,Southeast Mo. St.,Iowa St.,2026-09-05T17:00:00+00:00,Southeast Missouri State,Iowa State,2026-09-05T17:00:00Z,,False
+6603657,401856798,completed,unchanged listing,Bowling Green,Iowa St.,final,2026-09-19T16:00:00+00:00,Bowling Green,Iowa St.,2026-09-19T16:00:00+00:00,Bowling Green,Iowa State,2026-09-19T16:00:00Z,,False
+6603658,401856816,completed,unchanged listing,Utah,Iowa St.,final,2026-09-26T19:30:00+00:00,Utah,Iowa St.,2026-09-26T19:30:00+00:00,Utah,Iowa State,2026-09-26T19:30:00Z,,False
+6603659,401856822,completed,unchanged listing,West Virginia,Iowa St.,final,2026-10-03T16:00:00+00:00,West Virginia,Iowa St.,2026-10-03T16:00:00+00:00,West Virginia,Iowa State,2026-10-03T16:00:00Z,,False
+6603660,401856826,completed,unchanged listing,Iowa St.,BYU,final,2026-10-10T02:15:00+00:00,Iowa St.,BYU,2026-10-10T02:15:00+00:00,Iowa State,BYU,2026-10-10T02:15:00Z,,False
+6603661,401856838,completed,unchanged listing,Iowa St.,Arizona,final,2026-10-24T23:30:00+00:00,Iowa St.,Arizona,2026-10-24T23:30:00+00:00,Iowa State,Arizona,2026-10-24T23:30:00Z,,False
+6603662,401856847,completed,unchanged listing,Oklahoma St.,Iowa St.,final,2026-10-31T23:00:00+00:00,Oklahoma St.,Iowa St.,2026-10-31T23:00:00+00:00,Oklahoma State,Iowa State,2026-10-31T23:00:00Z,,False
+6603663,401856853,completed,unchanged listing,Iowa St.,Baylor,final,2026-11-07T17:00:00+00:00,Iowa St.,Baylor,2026-11-07T17:00:00+00:00,Iowa State,Baylor,2026-11-07T17:00:00Z,,False
+6603664,401856859,completed,unchanged listing,Cincinnati,Iowa St.,final,2026-11-14T17:00:00+00:00,Cincinnati,Iowa St.,2026-11-14T17:00:00+00:00,Cincinnati,Iowa State,2026-11-14T17:00:00Z,,False
+6603665,401856878,completed,unchanged listing,Kansas St.,Iowa St.,final,2026-11-28T19:00:00+00:00,Kansas St.,Iowa St.,2026-11-28T19:00:00+00:00,Kansas State,Iowa State,2026-11-28T19:00:00Z,,False
+6603666,401858209,completed,unchanged listing,Tulane,Duke,final,2026-09-05T19:30:00+00:00,Tulane,Duke,2026-09-05T19:30:00+00:00,Tulane,Duke,2026-09-05T19:30:00Z,,False
+6603667,401858217,completed,unchanged listing,Duke,Illinois,final,2026-09-12T19:30:00+00:00,Duke,Illinois,2026-09-12T19:30:00+00:00,Duke,Illinois,2026-09-12T19:30:00Z,,False
+6603668,401858231,completed,unchanged listing,Stanford,Duke,final,2026-09-19T20:00:00+00:00,Stanford,Duke,2026-09-19T20:00:00+00:00,Stanford,Duke,2026-09-19T20:00:00Z,,False
+6603669,401858244,completed,unchanged listing,William & Mary,Duke,final,2026-09-26T19:30:00+00:00,William & Mary,Duke,2026-09-26T19:30:00+00:00,William & Mary,Duke,2026-09-26T19:30:00Z,,False
+6603670,401858255,completed,unchanged listing,Duke,Georgia Tech,final,2026-10-10T19:30:00+00:00,Duke,Georgia Tech,2026-10-10T19:30:00+00:00,Duke,Georgia Tech,2026-10-10T19:30:00Z,,False
+6603671,401858266,completed,unchanged listing,North Carolina,Duke,final,2026-10-17T19:30:00+00:00,North Carolina,Duke,2026-10-17T19:30:00+00:00,North Carolina,Duke,2026-10-17T19:30:00Z,,False
+6603672,401858271,completed,unchanged listing,Duke,Virginia,final,2026-10-23T23:00:00+00:00,Duke,Virginia,2026-10-23T23:00:00+00:00,Duke,Virginia,2026-10-23T23:00:00Z,,False
+6603673,401858279,completed,unchanged listing,Boston College,Duke,final,2026-10-31T16:00:00+00:00,Boston College,Duke,2026-10-31T16:00:00+00:00,Boston College,Duke,2026-10-31T16:00:00Z,,False
+6603674,401858296,completed,unchanged listing,Duke,Miami (FL),final,2026-11-14T17:00:00+00:00,Duke,Miami (FL),2026-11-14T17:00:00+00:00,Duke,Miami,2026-11-14T17:00:00Z,,False
+6603675,401858286,completed,unchanged listing,Duke,NC State,final,2026-11-07T17:30:00+00:00,Duke,NC State,2026-11-07T17:30:00+00:00,Duke,NC State,2026-11-07T17:30:00Z,,False
+6603676,401858303,completed,unchanged listing,Clemson,Duke,final,2026-11-21T00:30:00+00:00,Clemson,Duke,2026-11-21T00:30:00+00:00,Clemson,Duke,2026-11-21T00:30:00Z,,False
+6603677,401858312,completed,unchanged listing,Duke,Wake Forest,final,2026-11-28T20:30:00+00:00,Duke,Wake Forest,2026-11-28T20:30:00+00:00,Duke,Wake Forest,2026-11-28T20:30:00Z,,False
+6603678,401871046,completed,unchanged listing,Lindenwood,Missouri St.,final,2026-09-12T23:00:00+00:00,Lindenwood,Missouri St.,2026-09-12T23:00:00+00:00,Lindenwood,Missouri State,2026-09-12T23:00:00Z,,False
+6603679,401866427,completed,unchanged listing,Lindenwood,Eastern Mich.,final,2026-09-26T17:00:00+00:00,Lindenwood,Eastern Mich.,2026-09-26T17:00:00+00:00,Lindenwood,Eastern Michigan,2026-09-26T17:00:00Z,,False
+6603680,401866411,completed,unchanged listing,Mississippi Val.,Sacramento St.,final,2026-09-06T00:00:00+00:00,Mississippi Val.,Sacramento St.,2026-09-06T00:00:00+00:00,Mississippi Valley State,Sacramento State,2026-09-06T02:00:00Z,,False
+6603681,401858422,completed,unchanged listing,Eastern Ill.,Minnesota,final,2026-09-04T00:00:00+00:00,Eastern Ill.,Minnesota,2026-09-04T00:00:00+00:00,Eastern Illinois,Minnesota,2026-09-04T00:00:00Z,,False
+6603682,401856677,completed,unchanged listing,Mississippi St.,Minnesota,final,2026-09-12T19:30:00+00:00,Mississippi St.,Minnesota,2026-09-12T19:30:00+00:00,Mississippi State,Minnesota,2026-09-12T19:30:00Z,,False
+6603683,401858451,completed,unchanged listing,Akron,Minnesota,final,2026-09-19T16:00:00+00:00,Akron,Minnesota,2026-09-19T16:00:00+00:00,Akron,Minnesota,2026-09-19T16:00:00Z,,False
+6603684,401858470,completed,unchanged listing,Minnesota,Washington,final,2026-09-27T03:00:00+00:00,Minnesota,Washington,2026-09-27T03:00:00+00:00,Minnesota,Washington,2026-09-27T03:00:00Z,,False
+6603685,401858474,completed,unchanged listing,Michigan,Minnesota,final,2026-10-03T16:00:00+00:00,Michigan,Minnesota,2026-10-03T16:00:00+00:00,Michigan,Minnesota,2026-10-03T16:00:00Z,,False
+6603686,401858486,completed,unchanged listing,Minnesota,Purdue,final,2026-10-11T00:00:00+00:00,Minnesota,Purdue,2026-10-11T00:00:00+00:00,Minnesota,Purdue,2026-10-11T00:00:00Z,,False
+6603687,401858497,completed,unchanged listing,Iowa,Minnesota,final,2026-10-24T19:30:00+00:00,Iowa,Minnesota,2026-10-24T19:30:00+00:00,Iowa,Minnesota,2026-10-24T19:30:00Z,,False
+6603688,401858501,completed,unchanged listing,Minnesota,Indiana,final,2026-10-31T19:30:00+00:00,Minnesota,Indiana,2026-10-31T19:30:00+00:00,Minnesota,Indiana,2026-10-31T19:30:00Z,,False
+6603689,401858512,completed,unchanged listing,UCLA,Minnesota,final,2026-11-07T17:00:00+00:00,UCLA,Minnesota,2026-11-07T17:00:00+00:00,UCLA,Minnesota,2026-11-07T17:00:00Z,,False
+6603690,401858524,completed,unchanged listing,Minnesota,Penn St.,final,2026-11-15T00:00:00+00:00,Minnesota,Penn St.,2026-11-15T00:00:00+00:00,Minnesota,Penn State,2026-11-15T00:00:00Z,,False
+6603691,401858530,completed,unchanged listing,Northwestern,Minnesota,final,2026-11-21T17:00:00+00:00,Northwestern,Minnesota,2026-11-21T17:00:00+00:00,Northwestern,Minnesota,2026-11-21T17:00:00Z,,False
+6603692,401858544,completed,unchanged listing,Minnesota,Wisconsin,final,2026-11-28T00:30:00+00:00,Minnesota,Wisconsin,2026-11-28T00:30:00+00:00,Minnesota,Wisconsin,2026-11-28T00:30:00Z,,False
+6603693,401856786,completed,unchanged listing,Western Caro.,Cincinnati,final,2026-09-12T23:00:00+00:00,Western Caro.,Cincinnati,2026-09-12T23:00:00+00:00,Western Carolina,Cincinnati,2026-09-12T23:00:00Z,,False
+6603694,401866413,completed,unchanged listing,Stony Brook,Ball St.,final,2026-09-12T18:00:00+00:00,Stony Brook,Ball St.,2026-09-12T18:00:00+00:00,Stony Brook,Ball State,2026-09-12T18:00:00Z,,False
+6603695,401862696,completed,unchanged listing,Towson,Navy,final,2026-09-05T19:30:00+00:00,Towson,Navy,2026-09-05T19:30:00+00:00,Towson,Navy,2026-09-05T19:30:00Z,,False
+6603696,401856680,completed,unchanged listing,Towson,South Carolina,final,2026-09-12T23:00:00+00:00,Towson,South Carolina,2026-09-12T23:00:00+00:00,Towson,South Carolina,2026-09-12T23:00:00Z,,False
+6603697,401858439,completed,unchanged listing,Howard,Indiana,final,2026-09-12T16:00:00+00:00,Howard,Indiana,2026-09-12T16:00:00+00:00,Howard,Indiana,2026-09-12T16:00:00Z,,False
+6603698,401858468,completed,unchanged listing,Howard,Rutgers,final,2026-09-25T23:00:00+00:00,Howard,Rutgers,2026-09-25T23:00:00+00:00,Howard,Rutgers,2026-09-25T23:00:00Z,,False
+6603699,401856662,completed,unchanged listing,ULM,Mississippi St.,final,2026-09-05T23:30:00+00:00,ULM,Mississippi St.,2026-09-05T23:30:00+00:00,UL Monroe,Mississippi State,2026-09-05T23:30:00Z,,False
+6603700,401862708,completed,unchanged listing,ULM,UAB,final,2026-09-12T19:30:00+00:00,ULM,UAB,2026-09-12T19:30:00+00:00,UL Monroe,UAB,2026-09-12T19:30:00Z,,False
+6603701,401868317,completed,unchanged listing,Southeastern La.,ULM,final,2026-09-19T20:30:00+00:00,Southeastern La.,ULM,2026-09-19T20:30:00+00:00,SE Louisiana,UL Monroe,2026-09-19T20:30:00Z,,False
+6603702,401862782,completed,unchanged listing,Fla. Atlantic,ULM,final,2026-09-27T00:00:00+00:00,Fla. Atlantic,ULM,2026-09-27T00:00:00+00:00,Florida Atlantic,UL Monroe,2026-09-27T00:00:00Z,,False
+6603703,401871089,completed,unchanged listing,ULM,South Alabama,final,2026-10-03T23:00:00+00:00,ULM,South Alabama,2026-10-03T23:00:00+00:00,UL Monroe,South Alabama,2026-10-03T23:00:00Z,,False
+6603704,401871091,completed,unchanged listing,Louisiana Tech,ULM,final,2026-10-18T00:00:00+00:00,Louisiana Tech,ULM,2026-10-18T00:00:00+00:00,Louisiana Tech,UL Monroe,2026-10-18T00:00:00Z,,False
+6603705,401871094,completed,unchanged listing,ULM,Troy,final,2026-10-24T20:00:00+00:00,ULM,Troy,2026-10-24T20:00:00+00:00,UL Monroe,Troy,2026-10-24T20:00:00Z,,False
+6603706,401871095,completed,unchanged listing,Southern Miss.,ULM,final,2026-10-31T19:30:00+00:00,Southern Miss.,ULM,2026-10-31T19:30:00+00:00,Southern Miss,UL Monroe,2026-10-31T19:30:00Z,,False
+6603707,401869936,completed,unchanged listing,ULM,Arkansas St.,final,2026-11-07T20:00:00+00:00,ULM,Arkansas St.,2026-11-07T20:00:00+00:00,UL Monroe,Arkansas State,2026-11-07T20:00:00Z,,False
+6603708,401869969,completed,unchanged listing,Louisiana,ULM,final,2026-11-13T02:00:00+00:00,Louisiana,ULM,2026-11-13T02:00:00+00:00,Louisiana,UL Monroe,2026-11-13T02:00:00Z,,False
+6603709,401869929,completed,unchanged listing,ULM,App State,final,2026-11-21T19:30:00+00:00,ULM,App State,2026-11-21T19:30:00+00:00,UL Monroe,App State,2026-11-21T19:30:00Z,,False
+6603710,401871102,completed,unchanged listing,Marshall,ULM,final,2026-11-28T18:00:00+00:00,Marshall,ULM,2026-11-28T18:00:00+00:00,Marshall,UL Monroe,2026-11-28T18:00:00Z,,False
+6603711,401867973,completed,unchanged listing,Norfolk St.,Old Dominion,final,2026-09-05T23:00:00+00:00,Norfolk St.,Old Dominion,2026-09-05T23:00:00+00:00,Norfolk State,Old Dominion,2026-09-05T22:00:00Z,,False
+6603712,401858220,completed,unchanged listing,Norfolk St.,Virginia,final,2026-09-11T23:00:00+00:00,Norfolk St.,Virginia,2026-09-11T23:00:00+00:00,Norfolk State,Virginia,2026-09-11T23:00:00Z,,False
+6603713,401862693,completed,unchanged listing,Memphis,UNLV,final,2026-08-30T02:00:00+00:00,Memphis,UNLV,2026-08-30T02:00:00+00:00,Memphis,UNLV,2026-08-30T02:00:00Z,,False
+6603714,401862695,completed,unchanged listing,Arkansas St.,Memphis,final,2026-09-05T23:00:00+00:00,Arkansas St.,Memphis,2026-09-05T23:00:00+00:00,Arkansas State,Memphis,2026-09-05T23:00:00Z,,False
+6603715,401860881,completed,unchanged listing,Memphis,Boise St.,final,2026-09-12T22:00:00+00:00,Memphis,Boise St.,2026-09-12T22:00:00+00:00,Memphis,Boise State,2026-09-12T22:00:00Z,,False
+6603716,401862772,completed,unchanged listing,UT Martin,Memphis,final,2026-09-19T23:00:00+00:00,UT Martin,Memphis,2026-09-19T23:00:00+00:00,UT Martin,Memphis,2026-09-19T23:00:00Z,,False
+6603717,401862787,completed,unchanged listing,Memphis,Charlotte,final,2026-10-03T15:00:00+00:00,Memphis,Charlotte,2026-10-03T15:00:00+00:00,Memphis,Charlotte,2026-10-03T15:00:00Z,,False
+6603718,401862798,completed,unchanged listing,UAB,Memphis,final,2026-10-10T23:00:00+00:00,UAB,Memphis,2026-10-10T23:00:00+00:00,UAB,Memphis,2026-10-10T23:00:00Z,,False
+6603719,401862801,completed,unchanged listing,Memphis,Tulane,final,2026-10-16T23:30:00+00:00,Memphis,Tulane,2026-10-16T23:30:00+00:00,Memphis,Tulane,2026-10-16T23:30:00Z,,False
+6603720,401862807,completed,unchanged listing,East Carolina,Memphis,final,2026-10-22T23:30:00+00:00,East Carolina,Memphis,2026-10-22T23:30:00+00:00,East Carolina,Memphis,2026-10-22T23:30:00Z,,False
+6603721,401862814,completed,unchanged listing,Army West Point,Memphis,final,2026-11-01T00:00:00+00:00,Army West Point,Memphis,2026-11-01T00:00:00+00:00,Army,Memphis,2026-11-01T00:00:00Z,,False
+6603722,401862824,completed,unchanged listing,Memphis,South Fla.,final,2026-11-13T01:00:00+00:00,Memphis,South Fla.,2026-11-13T01:00:00+00:00,Memphis,South Florida,2026-11-13T01:00:00Z,,False
+6603723,401862834,completed,unchanged listing,Memphis,Navy,final,2026-11-21T17:00:00+00:00,Memphis,Navy,2026-11-21T17:00:00+00:00,Memphis,Navy,2026-11-21T17:00:00Z,,False
+6603724,401862838,completed,unchanged listing,Temple,Memphis,final,2026-11-27T20:30:00+00:00,Temple,Memphis,2026-11-27T20:30:00+00:00,Temple,Memphis,2026-11-27T20:30:00Z,,False
+6603725,401864575,completed,unchanged listing,South Alabama,Tulane,final,2026-09-12T23:00:00+00:00,South Alabama,Tulane,2026-09-12T23:00:00+00:00,South Alabama,Tulane,2026-09-12T23:00:00Z,,False
+6603726,401856792,completed,unchanged listing,Tulane,Kansas St.,final,2026-09-19T16:00:00+00:00,Tulane,Kansas St.,2026-09-19T16:00:00+00:00,Tulane,Kansas State,2026-09-19T16:00:00Z,,False
+6603727,401862784,completed,unchanged listing,Southern Miss.,Tulane,final,2026-09-26T23:00:00+00:00,Southern Miss.,Tulane,2026-09-26T23:00:00+00:00,Southern Miss,Tulane,2026-09-26T23:00:00Z,,False
+6603728,401862795,completed,unchanged listing,Tulane,Army West Point,final,2026-10-10T16:00:00+00:00,Tulane,Army West Point,2026-10-10T16:00:00+00:00,Tulane,Army,2026-10-10T16:00:00Z,,False
+6603729,401862811,completed,unchanged listing,UTSA,Tulane,final,2026-10-25T00:00:00+00:00,UTSA,Tulane,2026-10-25T00:00:00+00:00,UTSA,Tulane,2026-10-25T00:00:00Z,,False
+6603730,401862813,completed,unchanged listing,Tulane,Charlotte,final,2026-10-30T23:00:00+00:00,Tulane,Charlotte,2026-10-30T23:00:00+00:00,Tulane,Charlotte,2026-10-30T23:00:00Z,,False
+6603731,401862828,completed,unchanged listing,Tulane,Rice,final,2026-11-14T21:30:00+00:00,Tulane,Rice,2026-11-14T21:30:00+00:00,Tulane,Rice,2026-11-14T21:30:00Z,,False
+6603732,401862835,completed,unchanged listing,North Texas,Tulane,final,2026-11-21T17:00:00+00:00,North Texas,Tulane,2026-11-21T17:00:00+00:00,North Texas,Tulane,2026-11-21T17:00:00Z,,False
+6603733,401862839,completed,unchanged listing,Tulane,South Fla.,final,2026-11-28T20:30:00+00:00,Tulane,South Fla.,2026-11-28T20:30:00+00:00,Tulane,South Florida,2026-11-28T20:30:00Z,,False
+6603734,401858424,completed,unchanged listing,UAB,Illinois,final,2026-09-04T01:00:00+00:00,UAB,Illinois,2026-09-04T01:00:00+00:00,UAB,Illinois,2026-09-04T01:00:00Z,,False
+6603735,401862776,completed,unchanged listing,UAB,Louisiana,final,2026-09-20T00:00:00+00:00,UAB,Louisiana,2026-09-20T00:00:00+00:00,UAB,Louisiana,2026-09-20T00:00:00Z,,False
+6603736,401862778,completed,unchanged listing,Navy,UAB,final,2026-09-25T23:00:00+00:00,Navy,UAB,2026-09-25T23:00:00+00:00,Navy,UAB,2026-09-25T23:00:00Z,,False
+6603737,401862793,completed,unchanged listing,Samford,UAB,final,2026-10-03T19:30:00+00:00,Samford,UAB,2026-10-03T19:30:00+00:00,Samford,UAB,2026-10-03T19:30:00Z,,False
+6603738,401862800,completed,unchanged listing,East Carolina,UAB,final,2026-10-15T23:30:00+00:00,East Carolina,UAB,2026-10-15T23:30:00+00:00,East Carolina,UAB,2026-10-15T23:30:00Z,,False
+6603739,401862816,completed,unchanged listing,UAB,South Fla.,final,2026-10-31T16:00:00+00:00,UAB,South Fla.,2026-10-31T16:00:00+00:00,UAB,South Florida,2026-10-31T16:00:00Z,,False
+6603740,401862819,completed,unchanged listing,Charlotte,UAB,final,2026-11-07T20:30:00+00:00,Charlotte,UAB,2026-11-07T20:30:00+00:00,Charlotte,UAB,2026-11-07T20:30:00Z,,False
+6603741,401862829,completed,unchanged listing,UAB,Temple,final,2026-11-14T18:00:00+00:00,UAB,Temple,2026-11-14T18:00:00+00:00,UAB,Temple,2026-11-14T18:00:00Z,,False
+6603742,401862836,completed,unchanged listing,UTSA,UAB,final,2026-11-22T01:00:00+00:00,UTSA,UAB,2026-11-22T01:00:00+00:00,UTSA,UAB,2026-11-22T01:00:00Z,,False
+6603743,401862843,completed,unchanged listing,UAB,North Texas,final,2026-11-28T21:00:00+00:00,UAB,North Texas,2026-11-28T21:00:00+00:00,UAB,North Texas,2026-11-28T21:00:00Z,,False
+6603744,401862697,completed,unchanged listing,Houston Christian,Rice,final,2026-09-05T23:00:00+00:00,Houston Christian,Rice,2026-09-05T23:00:00+00:00,Houston Christian,Rice,2026-09-05T23:00:00Z,,False
+6603745,401862783,completed,unchanged listing,Houston Christian,North Texas,final,2026-09-26T23:30:00+00:00,Houston Christian,North Texas,2026-09-26T23:30:00+00:00,Houston Christian,North Texas,2026-09-26T23:30:00Z,,False
+6603746,401869142,completed,unchanged listing,Lamar University,Louisiana,final,2026-09-06T00:00:00+00:00,Lamar University,Louisiana,2026-09-06T00:00:00+00:00,Lamar,Louisiana,2026-09-06T00:00:00Z,,False
+6603747,401858445,completed,unchanged listing,Louisiana,Southern California,final,2026-09-13T03:00:00+00:00,Louisiana,Southern California,2026-09-13T03:00:00+00:00,Louisiana,USC,2026-09-13T03:00:00Z,,False
+6603748,401862780,completed,unchanged listing,Louisiana,Charlotte,final,2026-09-26T22:30:00+00:00,Louisiana,Charlotte,2026-09-26T22:30:00+00:00,Louisiana,Charlotte,2026-09-26T22:30:00Z,,False
+6603749,401869932,completed,unchanged listing,Arkansas St.,Louisiana,final,2026-10-04T00:00:00+00:00,Arkansas St.,Louisiana,2026-10-04T00:00:00+00:00,Arkansas State,Louisiana,2026-10-04T00:00:00Z,,False
+6603750,401869965,completed,unchanged listing,Louisiana,Louisiana Tech,final,2026-10-10T23:30:00+00:00,Louisiana,Louisiana Tech,2026-10-10T23:30:00+00:00,Louisiana,Louisiana Tech,2026-10-10T23:30:00Z,,False
+6603751,401869966,completed,unchanged listing,Troy,Louisiana,final,2026-10-17T21:00:00+00:00,Troy,Louisiana,2026-10-17T21:00:00+00:00,Troy,Louisiana,2026-10-17T21:00:00Z,,False
+6603752,401869967,completed,unchanged listing,Louisiana,Southern Miss.,final,2026-10-24T21:00:00+00:00,Louisiana,Southern Miss.,2026-10-24T21:00:00+00:00,Louisiana,Southern Miss,2026-10-24T21:00:00Z,,False
+6603753,401869968,completed,unchanged listing,South Alabama,Louisiana,final,2026-11-07T22:00:00+00:00,South Alabama,Louisiana,2026-11-07T22:00:00+00:00,South Alabama,Louisiana,2026-11-07T22:00:00Z,,False
+6603754,401869946,completed,unchanged listing,Coastal Carolina,Louisiana,final,2026-11-21T20:00:00+00:00,Coastal Carolina,Louisiana,2026-11-21T20:00:00+00:00,Coastal Carolina,Louisiana,2026-11-21T20:00:00Z,,False
+6603755,401869959,completed,unchanged listing,Louisiana,Georgia St.,final,2026-11-28T19:00:00+00:00,Louisiana,Georgia St.,2026-11-28T19:00:00+00:00,Louisiana,Georgia State,2026-11-28T19:00:00Z,,False
+6603756,401858434,completed,unchanged listing,Marshall,Penn St.,final,2026-09-05T19:30:00+00:00,Marshall,Penn St.,2026-09-05T19:30:00+00:00,Marshall,Penn State,2026-09-05T19:30:00Z,,False
+6603757,401858442,completed,unchanged listing,Penn St.,Temple,final,2026-09-12T16:00:00+00:00,Penn St.,Temple,2026-09-12T16:00:00+00:00,Penn State,Temple,2026-09-12T16:00:00Z,,False
+6603758,401858456,completed,unchanged listing,Buffalo,Penn St.,final,2026-09-19T16:00:00+00:00,Buffalo,Penn St.,2026-09-19T16:00:00+00:00,Buffalo,Penn State,2026-09-19T16:00:00Z,,False
+6603759,401858466,completed,unchanged listing,Wisconsin,Penn St.,final,2026-09-26T21:00:00+00:00,Wisconsin,Penn St.,2026-09-26T21:00:00+00:00,Wisconsin,Penn State,2026-09-26T21:00:00Z,,False
+6603760,401858476,completed,unchanged listing,Penn St.,Northwestern,final,2026-10-03T00:00:00+00:00,Penn St.,Northwestern,2026-10-03T00:00:00+00:00,Penn State,Northwestern,2026-10-03T00:00:00Z,,False
+6603761,401858485,completed,unchanged listing,Southern California,Penn St.,final,2026-10-10T23:30:00+00:00,Southern California,Penn St.,2026-10-10T23:30:00+00:00,USC,Penn State,2026-10-10T23:30:00Z,,False
+6603762,401858490,completed,unchanged listing,Penn St.,Michigan,final,2026-10-17T19:30:00+00:00,Penn St.,Michigan,2026-10-17T19:30:00+00:00,Penn State,Michigan,2026-10-17T19:30:00Z,,False
+6603763,401858506,completed,unchanged listing,Purdue,Penn St.,final,2026-10-31T20:15:00+00:00,Purdue,Penn St.,2026-10-31T20:15:00+00:00,Purdue,Penn State,2026-10-31T20:15:00Z,,False
+6603764,401858516,completed,unchanged listing,Penn St.,Washington,final,2026-11-07T20:30:00+00:00,Penn St.,Washington,2026-11-07T20:30:00+00:00,Penn State,Washington,2026-11-07T20:30:00Z,,False
+6603765,401858532,completed,unchanged listing,Rutgers,Penn St.,final,2026-11-21T20:30:00+00:00,Rutgers,Penn St.,2026-11-21T20:30:00+00:00,Rutgers,Penn State,2026-11-21T20:30:00Z,,False
+6603766,401858539,completed,unchanged listing,Penn St.,Maryland,final,2026-11-28T20:30:00+00:00,Penn St.,Maryland,2026-11-28T20:30:00+00:00,Penn State,Maryland,2026-11-28T20:30:00Z,,False
+6603767,401856635,completed,unchanged listing,North Ala.,Arkansas,final,2026-09-05T20:15:00+00:00,North Ala.,Arkansas,2026-09-05T20:15:00+00:00,North Alabama,Arkansas,2026-09-05T20:15:00Z,,False
+6603768,401856670,completed,unchanged listing,Arkansas,Utah,final,2026-09-13T02:15:00+00:00,Arkansas,Utah,2026-09-13T02:15:00+00:00,Arkansas,Utah,2026-09-13T02:15:00Z,,False
+6603769,401856686,completed,unchanged listing,Georgia,Arkansas,final,2026-09-19T16:00:00+00:00,Georgia,Arkansas,2026-09-19T16:00:00+00:00,Georgia,Arkansas,2026-09-19T16:00:00Z,,False
+6603770,401856711,completed,unchanged listing,Arkansas,Texas A&M,final,2026-10-03T23:00:00+00:00,Arkansas,Texas A&M,2026-10-03T23:00:00+00:00,Arkansas,Texas A&M,2026-10-03T23:00:00Z,,False
+6603771,401856713,completed,unchanged listing,Tennessee,Arkansas,final,2026-10-10T20:15:00+00:00,Tennessee,Arkansas,2026-10-10T20:15:00+00:00,Tennessee,Arkansas,2026-10-10T20:15:00Z,,False
+6603772,401856726,completed,unchanged listing,Arkansas,Vanderbilt,final,2026-10-17T23:00:00+00:00,Arkansas,Vanderbilt,2026-10-17T23:00:00+00:00,Arkansas,Vanderbilt,2026-10-17T23:00:00Z,,False
+6603773,401856733,completed,unchanged listing,Missouri,Arkansas,final,2026-10-31T23:45:00+00:00,Missouri,Arkansas,2026-10-31T23:45:00+00:00,Missouri,Arkansas,2026-10-31T23:45:00Z,,False
+6603774,401856738,completed,unchanged listing,Arkansas,Auburn,final,2026-11-07T17:45:00+00:00,Arkansas,Auburn,2026-11-07T17:45:00+00:00,Arkansas,Auburn,2026-11-07T17:45:00Z,,False
+6603775,401856882,completed,unchanged listing,South Carolina,Arkansas,final,2026-11-15T00:45:00+00:00,South Carolina,Arkansas,2026-11-15T00:45:00+00:00,South Carolina,Arkansas,2026-11-15T00:45:00Z,,False
+6603776,401856755,completed,unchanged listing,Arkansas,Texas,final,2026-11-21T20:30:00+00:00,Arkansas,Texas,2026-11-21T20:30:00+00:00,Arkansas,Texas,2026-11-21T20:30:00Z,,False
+6603777,401856758,completed,unchanged listing,LSU,Arkansas,final,2026-11-28T17:45:00+00:00,LSU,Arkansas,2026-11-28T17:45:00+00:00,LSU,Arkansas,2026-11-28T17:45:00Z,,False
+6603778,401868170,completed,unchanged listing,Charleston So.,Ga. Southern,final,2026-09-05T23:00:00+00:00,Charleston So.,Ga. Southern,2026-09-05T23:00:00+00:00,Charleston Southern,Georgia Southern,2026-09-05T23:00:00Z,,False
+6603779,401858219,completed,unchanged listing,Ga. Southern,Clemson,final,2026-09-12T23:30:00+00:00,Ga. Southern,Clemson,2026-09-12T23:30:00+00:00,Georgia Southern,Clemson,2026-09-12T23:30:00Z,,False
+6603780,401869948,completed,unchanged listing,Ga. Southern,Jacksonville St.,final,2026-09-19T23:00:00+00:00,Ga. Southern,Jacksonville St.,2026-09-19T23:00:00+00:00,Georgia Southern,Jacksonville State,2026-09-19T23:00:00Z,,False
+6603781,401856806,completed,unchanged listing,Houston,Ga. Southern,final,2026-09-26T20:00:00+00:00,Houston,Ga. Southern,2026-09-26T20:00:00+00:00,Houston,Georgia Southern,2026-09-26T20:00:00Z,,False
+6603782,401869942,completed,unchanged listing,Ga. Southern,Coastal Carolina,final,2026-10-03T23:00:00+00:00,Ga. Southern,Coastal Carolina,2026-10-03T23:00:00+00:00,Georgia Southern,Coastal Carolina,2026-10-03T23:00:00Z,,False
+6603783,401869949,completed,unchanged listing,James Madison,Ga. Southern,final,2026-10-10T23:30:00+00:00,James Madison,Ga. Southern,2026-10-10T23:30:00+00:00,James Madison,Georgia Southern,2026-10-10T23:30:00Z,,False
+6603784,401869950,completed,unchanged listing,Ga. Southern,Old Dominion,final,2026-10-15T23:30:00+00:00,Ga. Southern,Old Dominion,2026-10-15T23:30:00+00:00,Georgia Southern,Old Dominion,2026-10-15T23:30:00Z,,False
+6603785,401869846,completed,unchanged listing,App State,Ga. Southern,final,2026-10-31T22:30:00+00:00,App State,Ga. Southern,2026-10-31T22:30:00+00:00,App State,Georgia Southern,2026-10-31T22:30:00Z,,False
+6603786,401869951,completed,unchanged listing,Marshall,Ga. Southern,final,2026-11-07T20:30:00+00:00,Marshall,Ga. Southern,2026-11-07T20:30:00+00:00,Marshall,Georgia Southern,2026-11-07T20:30:00Z,,False
+6603787,401869952,completed,unchanged listing,Ga. Southern,Georgia St.,final,2026-11-14T20:30:00+00:00,Ga. Southern,Georgia St.,2026-11-14T20:30:00+00:00,Georgia Southern,Georgia State,2026-11-14T20:30:00Z,,False
+6603788,401869953,completed,unchanged listing,Ga. Southern,Troy,final,2026-11-21T21:00:00+00:00,Ga. Southern,Troy,2026-11-21T21:00:00+00:00,Georgia Southern,Troy,2026-11-21T21:00:00Z,,False
+6603789,401869954,completed,unchanged listing,Louisiana Tech,Ga. Southern,final,2026-11-28T17:00:00+00:00,Louisiana Tech,Ga. Southern,2026-11-28T17:00:00+00:00,Louisiana Tech,Georgia Southern,2026-11-28T17:00:00Z,,False
+6603790,401864425,completed,unchanged listing,West Ga.,Kennesaw St.,final,2026-09-03T23:00:00+00:00,West Ga.,Kennesaw St.,2026-09-03T23:00:00+00:00,West Georgia,Kennesaw State,2026-09-03T23:00:00Z,,False
+6603791,401868241,completed,unchanged listing,West Ga.,Arkansas St.,final,2026-09-12T23:00:00+00:00,West Ga.,Arkansas St.,2026-09-12T23:00:00+00:00,West Georgia,Arkansas State,2026-09-12T23:00:00Z,,False
+6603792,401858463,completed,unchanged listing,Iowa,Michigan,final,2026-09-26T19:30:00+00:00,Iowa,Michigan,2026-09-26T19:30:00+00:00,Iowa,Michigan,2026-09-26T19:30:00Z,,False
+6603793,401858487,completed,unchanged listing,Iowa,Washington,final,2026-10-10T01:00:00+00:00,Iowa,Washington,2026-10-10T01:00:00+00:00,Iowa,Washington,2026-10-10T01:00:00Z,,False
+6603794,401858513,completed,unchanged listing,Iowa,Northwestern,final,2026-11-08T00:30:00+00:00,Iowa,Northwestern,2026-11-08T00:30:00+00:00,Iowa,Northwestern,2026-11-08T00:30:00Z,,False
+6603795,401858527,completed,unchanged listing,Iowa,Illinois,final,2026-11-21T19:30:00+00:00,Iowa,Illinois,2026-11-21T19:30:00+00:00,Iowa,Illinois,2026-11-21T19:30:00Z,,False
+6603796,401858431,completed,unchanged listing,South Dakota St.,Northwestern,final,2026-09-06T00:00:00+00:00,South Dakota St.,Northwestern,2026-09-06T00:00:00+00:00,South Dakota State,Northwestern,2026-09-06T00:00:00Z,,False
+6603797,401856796,completed,unchanged listing,Colorado,Northwestern,final,2026-09-19T23:30:00+00:00,Colorado,Northwestern,2026-09-19T23:30:00+00:00,Colorado,Northwestern,2026-09-19T23:30:00Z,,False
+6603798,401858482,completed,unchanged listing,Ball St.,Northwestern,final,2026-10-10T16:30:00+00:00,Ball St.,Northwestern,2026-10-10T16:30:00+00:00,Ball State,Northwestern,2026-10-10T16:30:00Z,,False
+6603799,401858211,completed,unchanged listing,VMI,Virginia Tech,final,2026-09-05T23:30:00+00:00,VMI,Virginia Tech,2026-09-05T23:30:00+00:00,VMI,Virginia Tech,2026-09-05T23:30:00Z,,False
+6603800,401858221,completed,unchanged listing,Old Dominion,Virginia Tech,final,2026-09-12T16:00:00+00:00,Old Dominion,Virginia Tech,2026-09-12T16:00:00+00:00,Old Dominion,Virginia Tech,2026-09-12T16:00:00Z,,False
+6603801,401858232,completed,unchanged listing,Virginia Tech,Maryland,final,2026-09-19T23:30:00+00:00,Virginia Tech,Maryland,2026-09-19T23:30:00+00:00,Virginia Tech,Maryland,2026-09-19T23:30:00Z,,False
+6603802,401858242,completed,unchanged listing,Virginia Tech,Boston College,final,2026-09-26T16:00:00+00:00,Virginia Tech,Boston College,2026-09-26T16:00:00+00:00,Virginia Tech,Boston College,2026-09-26T16:00:00Z,,False
+6603803,401858245,completed,unchanged listing,Pittsburgh,Virginia Tech,final,2026-10-02T23:00:00+00:00,Pittsburgh,Virginia Tech,2026-10-02T23:00:00+00:00,Pittsburgh,Virginia Tech,2026-10-02T23:00:00Z,,False
+6603804,401858259,completed,unchanged listing,Virginia Tech,California,final,2026-10-10T19:30:00+00:00,Virginia Tech,California,2026-10-10T19:30:00+00:00,Virginia Tech,California,2026-10-10T19:30:00Z,,False
+6603805,401858264,completed,unchanged listing,Georgia Tech,Virginia Tech,final,2026-10-17T19:30:00+00:00,Georgia Tech,Virginia Tech,2026-10-17T19:30:00+00:00,Georgia Tech,Virginia Tech,2026-10-17T19:30:00Z,,False
+6603806,401858276,completed,unchanged listing,Virginia Tech,Clemson,final,2026-10-24T23:00:00+00:00,Virginia Tech,Clemson,2026-10-24T23:00:00+00:00,Virginia Tech,Clemson,2026-10-24T23:00:00Z,,False
+6603807,401858288,completed,unchanged listing,Virginia Tech,SMU,final,2026-11-07T00:00:00+00:00,Virginia Tech,SMU,2026-11-07T00:00:00+00:00,Virginia Tech,SMU,2026-11-07T00:00:00Z,,False
+6603808,401858299,completed,unchanged listing,Stanford,Virginia Tech,final,2026-11-15T00:30:00+00:00,Stanford,Virginia Tech,2026-11-15T00:30:00+00:00,Stanford,Virginia Tech,2026-11-15T00:30:00Z,,False
+6603809,401858302,completed,unchanged listing,Virginia Tech,Miami (FL),final,2026-11-22T00:00:00+00:00,Virginia Tech,Miami (FL),2026-11-22T00:00:00+00:00,Virginia Tech,Miami,2026-11-22T00:00:00Z,,False
+6603810,401858317,completed,unchanged listing,Virginia,Virginia Tech,final,2026-11-28T20:00:00+00:00,Virginia,Virginia Tech,2026-11-28T20:00:00+00:00,Virginia,Virginia Tech,2026-11-28T20:00:00Z,,False
+6603811,401856775,completed,unchanged listing,Utah Tech,BYU,final,2026-09-06T00:00:00+00:00,Utah Tech,BYU,2026-09-06T00:00:00+00:00,Utah Tech,BYU,2026-09-06T00:00:00Z,,False
+6603812,401856660,completed,unchanged listing,Clemson,LSU,final,2026-09-05T23:30:00+00:00,Clemson,LSU,2026-09-05T23:30:00+00:00,Clemson,LSU,2026-09-05T23:30:00Z,,False
+6603813,401867796,completed,unchanged listing,Louisiana Tech,LSU,final,2026-09-12T23:30:00+00:00,Louisiana Tech,LSU,2026-09-12T23:30:00+00:00,Louisiana Tech,LSU,2026-09-12T23:30:00Z,,False
+6603814,401856688,completed,unchanged listing,LSU,Ole Miss,final,2026-09-19T23:30:00+00:00,LSU,Ole Miss,2026-09-19T23:30:00+00:00,LSU,Ole Miss,2026-09-19T23:30:00Z,,False
+6603815,401856702,completed,unchanged listing,Texas A&M,LSU,final,2026-09-26T23:30:00+00:00,Texas A&M,LSU,2026-09-26T23:30:00+00:00,Texas A&M,LSU,2026-09-26T23:30:00Z,,False
+6603816,401856706,completed,unchanged listing,McNeese,LSU,final,2026-10-03T23:45:00+00:00,McNeese,LSU,2026-10-03T23:45:00+00:00,McNeese,LSU,2026-10-03T23:45:00Z,,False
+6603817,401856715,completed,unchanged listing,LSU,Kentucky,final,2026-10-10T23:00:00+00:00,LSU,Kentucky,2026-10-10T23:00:00+00:00,LSU,Kentucky,2026-10-10T23:00:00Z,,False
+6603818,401856720,completed,unchanged listing,Mississippi St.,LSU,final,2026-10-17T16:00:00+00:00,Mississippi St.,LSU,2026-10-17T16:00:00+00:00,Mississippi State,LSU,2026-10-17T16:00:00Z,,False
+6603819,401856728,completed,unchanged listing,LSU,Auburn,final,2026-10-24T16:00:00+00:00,LSU,Auburn,2026-10-24T16:00:00+00:00,LSU,Auburn,2026-10-24T16:00:00Z,,False
+6603820,401856740,completed,unchanged listing,Alabama,LSU,final,2026-11-07T20:30:00+00:00,Alabama,LSU,2026-11-07T20:30:00+00:00,Alabama,LSU,2026-11-07T20:30:00Z,,False
+6603821,401856885,completed,unchanged listing,Texas,LSU,final,2026-11-15T00:30:00+00:00,Texas,LSU,2026-11-15T00:30:00+00:00,Texas,LSU,2026-11-15T00:30:00Z,,False
+6603822,401856754,completed,unchanged listing,LSU,Tennessee,final,2026-11-21T20:30:00+00:00,LSU,Tennessee,2026-11-21T20:30:00+00:00,LSU,Tennessee,2026-11-21T20:30:00Z,,False
+6603823,401858428,completed,unchanged listing,Western Mich.,Michigan,final,2026-09-05T23:30:00+00:00,Western Mich.,Michigan,2026-09-05T23:30:00+00:00,Western Michigan,Michigan,2026-09-05T23:30:00Z,,False
+6603824,401866421,completed,unchanged listing,Monmouth,Western Mich.,final,2026-09-12T22:30:00+00:00,Monmouth,Western Mich.,2026-09-12T22:30:00+00:00,Monmouth,Western Michigan,2026-09-12T22:30:00Z,,False
+6603825,401862773,completed,unchanged listing,Western Mich.,Rice,final,2026-09-19T23:00:00+00:00,Western Mich.,Rice,2026-09-19T23:00:00+00:00,Western Michigan,Rice,2026-09-19T23:00:00Z,,False
+6603826,401860897,completed,unchanged listing,Boise St.,Western Mich.,final,2026-09-26T19:30:00+00:00,Boise St.,Western Mich.,2026-09-26T19:30:00+00:00,Boise State,Western Michigan,2026-09-26T19:30:00Z,,False
+6603827,401866432,completed,unchanged listing,Western Mich.,Buffalo,final,2026-10-03T17:00:00+00:00,Western Mich.,Buffalo,2026-10-03T17:00:00+00:00,Western Michigan,Buffalo,2026-10-03T17:00:00Z,,False
+6603828,401866439,completed,unchanged listing,Kent St.,Western Mich.,final,2026-10-10T19:30:00+00:00,Kent St.,Western Mich.,2026-10-10T19:30:00+00:00,Kent State,Western Michigan,2026-10-10T19:30:00Z,,False
+6603829,401866443,completed,unchanged listing,Western Mich.,Central Mich.,final,2026-10-17T17:30:00+00:00,Western Mich.,Central Mich.,2026-10-17T17:30:00+00:00,Western Michigan,Central Michigan,2026-10-17T17:30:00Z,,False
+6603830,401866450,completed,unchanged listing,Western Mich.,Toledo,final,2026-10-24T16:00:00+00:00,Western Mich.,Toledo,2026-10-24T16:00:00+00:00,Western Michigan,Toledo,2026-10-24T16:00:00Z,,False
+6603831,401866452,completed,unchanged listing,Bowling Green,Western Mich.,final,2026-10-31T16:00:00+00:00,Bowling Green,Western Mich.,2026-10-31T16:00:00+00:00,Bowling Green,Western Michigan,2026-10-31T16:00:00Z,,False
+6603832,401866458,completed,unchanged listing,Western Mich.,Akron,final,2026-11-11T00:00:00+00:00,Western Mich.,Akron,2026-11-11T00:00:00+00:00,Western Michigan,Akron,2026-11-11T00:00:00Z,,False
+6603833,401856782,completed,unchanged listing,Oregon,Oklahoma St.,final,2026-09-12T16:00:00+00:00,Oregon,Oklahoma St.,2026-09-12T16:00:00+00:00,Oregon,Oklahoma State,2026-09-12T16:00:00Z,,False
+6603834,401866465,completed,unchanged listing,Eastern Mich.,Western Mich.,final,2026-11-17T23:00:00+00:00,Eastern Mich.,Western Mich.,2026-11-17T23:00:00+00:00,Eastern Michigan,Western Michigan,2026-11-17T23:00:00Z,,False
+6603835,401866471,completed,unchanged listing,Miami (OH),Western Mich.,final,2026-11-25T00:00:00+00:00,Miami (OH),Western Mich.,2026-11-25T00:00:00+00:00,Miami (OH),Western Michigan,2026-11-25T00:00:00Z,,False
+6603836,401856803,completed,unchanged listing,Murray St.,Oklahoma St.,final,2026-09-19T23:00:00+00:00,Murray St.,Oklahoma St.,2026-09-19T23:00:00+00:00,Murray State,Oklahoma State,2026-09-19T23:00:00Z,,False
+6603837,401856881,completed,unchanged listing,Oklahoma St.,West Virginia,final,2026-09-26T23:00:00+00:00,Oklahoma St.,West Virginia,2026-09-26T23:00:00+00:00,Oklahoma State,West Virginia,2026-09-26T23:00:00Z,,False
+6603838,401856831,completed,unchanged listing,Oklahoma St.,Houston,final,2026-10-17T23:30:00+00:00,Oklahoma St.,Houston,2026-10-17T23:30:00+00:00,Oklahoma State,Houston,2026-10-17T23:30:00Z,,False
+6603839,401856836,completed,unchanged listing,Colorado,Oklahoma St.,final,2026-10-24T23:00:00+00:00,Colorado,Oklahoma St.,2026-10-24T23:00:00+00:00,Colorado,Oklahoma State,2026-10-24T23:00:00Z,,False
+6603840,401856854,completed,unchanged listing,Oklahoma St.,Kansas St.,final,2026-11-07T18:00:00+00:00,Oklahoma St.,Kansas St.,2026-11-07T18:00:00+00:00,Oklahoma State,Kansas State,2026-11-07T18:00:00Z,,False
+6603841,401856863,completed,unchanged listing,Texas Tech,Oklahoma St.,final,2026-11-15T02:30:00+00:00,Texas Tech,Oklahoma St.,2026-11-15T02:30:00+00:00,Texas Tech,Oklahoma State,2026-11-15T02:30:00Z,,False
+6603842,401856870,completed,unchanged listing,Oklahoma St.,Arizona St.,final,2026-11-22T03:15:00+00:00,Oklahoma St.,Arizona St.,2026-11-22T03:15:00+00:00,Oklahoma State,Arizona State,2026-11-22T03:15:00Z,,False
+6603843,401856877,completed,unchanged listing,Kansas,Oklahoma St.,final,2026-11-28T23:15:00+00:00,Kansas,Oklahoma St.,2026-11-28T23:15:00+00:00,Kansas,Oklahoma State,2026-11-28T23:15:00Z,,False
+6603844,401862699,completed,unchanged listing,FIU,South Fla.,final,2026-09-05T23:00:00+00:00,FIU,South Fla.,2026-09-05T23:00:00+00:00,Florida International,South Florida,2026-09-05T23:00:00Z,,False
+6603845,401866414,completed,unchanged listing,Buffalo,FIU,final,2026-09-12T22:00:00+00:00,Buffalo,FIU,2026-09-12T22:00:00+00:00,Buffalo,Florida International,2026-09-12T22:00:00Z,,False
+6603846,401862771,completed,unchanged listing,FIU,Fla. Atlantic,final,2026-09-19T22:00:00+00:00,FIU,Fla. Atlantic,2026-09-19T22:00:00+00:00,Florida International,Florida Atlantic,2026-09-19T22:00:00Z,,False
+6603847,401867909,completed,unchanged listing,LIU,FIU,final,2026-09-26T22:00:00+00:00,LIU,FIU,2026-09-26T22:00:00+00:00,Long Island University,Florida International,2026-09-26T22:00:00Z,,False
+6603848,401871066,completed,unchanged listing,New Mexico St.,FIU,final,2026-10-07T23:30:00+00:00,New Mexico St.,FIU,2026-10-07T23:30:00+00:00,New Mexico State,Florida International,2026-10-07T23:30:00Z,,False
+6603849,401871053,completed,unchanged listing,FIU,Jacksonville St.,final,2026-10-14T00:00:00+00:00,FIU,Jacksonville St.,2026-10-14T00:00:00+00:00,Florida International,Jacksonville State,2026-10-14T00:00:00Z,,False
+6603850,401871055,completed,unchanged listing,Middle Tenn.,FIU,final,2026-10-20T23:00:00+00:00,Middle Tenn.,FIU,2026-10-20T23:00:00+00:00,Middle Tennessee,Florida International,2026-10-20T23:00:00Z,,False
+6603851,401871059,completed,unchanged listing,FIU,Liberty,final,2026-10-31T19:30:00+00:00,FIU,Liberty,2026-10-31T19:30:00+00:00,Florida International,Liberty,2026-10-31T19:30:00Z,,False
+6603852,401871074,completed,unchanged listing,Missouri St.,FIU,final,2026-11-07T21:00:00+00:00,Missouri St.,FIU,2026-11-07T21:00:00+00:00,Missouri State,Florida International,2026-11-07T21:00:00Z,,False
+6603853,401871060,completed,unchanged listing,FIU,Delaware,final,2026-11-14T20:00:00+00:00,FIU,Delaware,2026-11-14T20:00:00+00:00,Florida International,Delaware,2026-11-14T20:00:00Z,,False
+6603854,401868140,completed,unchanged listing,Eastern Ky.,Jacksonville St.,final,2026-09-05T22:00:00+00:00,Eastern Ky.,Jacksonville St.,2026-09-05T22:00:00+00:00,Eastern Kentucky,Jacksonville State,2026-09-05T23:00:00Z,,False
+6603855,401871078,completed,unchanged listing,FIU,Kennesaw St.,final,2026-11-21T20:00:00+00:00,FIU,Kennesaw St.,2026-11-21T20:00:00+00:00,Florida International,Kennesaw State,2026-11-21T20:00:00Z,,False
+6603856,401871082,completed,unchanged listing,Sam Houston,FIU,final,2026-11-28T19:00:00+00:00,Sam Houston,FIU,2026-11-28T19:00:00+00:00,Sam Houston,Florida International,2026-11-28T19:00:00Z,,False
+6603857,401862701,completed,unchanged listing,Bryant,Army West Point,final,2026-09-05T16:00:00+00:00,Bryant,Army West Point,2026-09-05T16:00:00+00:00,Bryant,Army,2026-09-05T16:00:00Z,,False
+6603858,401862844,upcoming,unchanged listing,Navy,Army West Point,pre,2026-12-12T20:00:00+00:00,Navy,Army West Point,2026-12-12T20:00:00+00:00,Navy,Army,2026-12-12T20:00:00+00:00,,False
+6603859,401862702,completed,unchanged listing,South Fla.,Army West Point,final,2026-09-12T16:00:00+00:00,South Fla.,Army West Point,2026-09-12T16:00:00+00:00,South Florida,Army,2026-09-12T16:00:00Z,,False
+6603860,401862779,completed,unchanged listing,Army West Point,Temple,final,2026-09-25T20:00:00+00:00,Army West Point,Temple,2026-09-25T20:00:00+00:00,Army,Temple,2026-09-25T20:00:00Z,,False
+6603861,401869842,completed,unchanged listing,Army West Point,Louisiana Tech,final,2026-10-03T23:30:00+00:00,Army West Point,Louisiana Tech,2026-10-03T23:30:00+00:00,Army,Louisiana Tech,2026-10-03T23:30:00Z,,False
+6603862,401862802,completed,unchanged listing,Fla. Atlantic,Army West Point,final,2026-10-17T16:00:00+00:00,Fla. Atlantic,Army West Point,2026-10-17T16:00:00+00:00,Florida Atlantic,Army,2026-10-17T16:00:00Z,,False
+6603863,401862823,completed,unchanged listing,Air Force,Army West Point,final,2026-11-08T00:30:00+00:00,Air Force,Army West Point,2026-11-08T00:30:00+00:00,Air Force,Army,2026-11-08T00:30:00Z,,False
+6603864,401862831,completed,unchanged listing,East Carolina,Army West Point,final,2026-11-21T17:00:00+00:00,East Carolina,Army West Point,2026-11-21T17:00:00+00:00,East Carolina,Army,2026-11-21T17:00:00Z,,False
+6603865,401862841,completed,unchanged listing,Army West Point,Rice,final,2026-11-28T19:00:00+00:00,Army West Point,Rice,2026-11-28T19:00:00+00:00,Army,Rice,2026-11-28T19:00:00Z,,False
+6603866,401858423,completed,unchanged listing,Massachusetts,Rutgers,final,2026-09-03T22:00:00+00:00,Massachusetts,Rutgers,2026-09-03T22:00:00+00:00,Massachusetts,Rutgers,2026-09-03T22:00:00Z,,False
+6603867,401866420,completed,unchanged listing,Sacred Heart,Massachusetts,final,2026-09-12T19:30:00+00:00,Sacred Heart,Massachusetts,2026-09-12T19:30:00+00:00,Sacred Heart,Massachusetts,2026-09-12T19:30:00Z,,False
+6603868,401866424,completed,unchanged listing,Stonehill,Massachusetts,final,2026-09-19T19:30:00+00:00,Stonehill,Massachusetts,2026-09-19T19:30:00+00:00,Stonehill,Massachusetts,2026-09-19T19:30:00Z,,False
+6603869,401866429,completed,unchanged listing,Massachusetts,Sacramento St.,final,2026-09-27T01:00:00+00:00,Massachusetts,Sacramento St.,2026-09-27T01:00:00+00:00,Massachusetts,Sacramento State,2026-09-27T01:00:00Z,,False
+6603870,401866433,completed,unchanged listing,Eastern Mich.,Massachusetts,final,2026-10-03T19:30:00+00:00,Eastern Mich.,Massachusetts,2026-10-03T19:30:00+00:00,Eastern Michigan,Massachusetts,2026-10-03T19:30:00Z,,False
+6603871,401866440,completed,unchanged listing,Miami (OH),Massachusetts,final,2026-10-10T18:00:00+00:00,Miami (OH),Massachusetts,2026-10-10T18:00:00+00:00,Miami (OH),Massachusetts,2026-10-10T18:00:00Z,,False
+6603872,401866442,completed,unchanged listing,Massachusetts,Buffalo,final,2026-10-17T17:00:00+00:00,Massachusetts,Buffalo,2026-10-17T17:00:00+00:00,Massachusetts,Buffalo,2026-10-17T17:00:00Z,,False
+6603873,401861965,completed,unchanged listing,Massachusetts,UConn,final,2026-10-23T23:00:00+00:00,Massachusetts,UConn,2026-10-23T23:00:00+00:00,Massachusetts,UConn,2026-10-23T23:00:00Z,,False
+6603874,401866455,completed,unchanged listing,Ball St.,Massachusetts,final,2026-11-05T00:00:00+00:00,Ball St.,Massachusetts,2026-11-05T00:00:00+00:00,Ball State,Massachusetts,2026-11-05T00:00:00Z,,False
+6603875,401866463,completed,unchanged listing,Massachusetts,Toledo,final,2026-11-12T00:30:00+00:00,Massachusetts,Toledo,2026-11-12T00:30:00+00:00,Massachusetts,Toledo,2026-11-12T00:30:00Z,,False
+6603876,401866467,completed,unchanged listing,Akron,Massachusetts,final,2026-11-19T00:00:00+00:00,Akron,Massachusetts,2026-11-19T00:00:00+00:00,Akron,Massachusetts,2026-11-19T00:00:00Z,,False
+6603877,401866475,completed,unchanged listing,Massachusetts,Bowling Green,final,2026-11-28T20:30:00+00:00,Massachusetts,Bowling Green,2026-11-28T20:30:00+00:00,Massachusetts,Bowling Green,2026-11-28T20:30:00Z,,False
+6603878,401870763,completed,unchanged listing,Sam Houston,Troy,final,2026-09-05T23:00:00+00:00,Sam Houston,Troy,2026-09-05T23:00:00+00:00,Sam Houston,Troy,2026-09-05T23:00:00Z,,False
+6603879,401870764,completed,unchanged listing,Nicholls,Sam Houston,final,2026-09-19T23:00:00+00:00,Nicholls,Sam Houston,2026-09-19T23:00:00+00:00,Nicholls,Sam Houston,2026-09-19T23:00:00Z,,False
+6603880,401856805,completed,unchanged listing,Sam Houston,Texas Tech,final,2026-09-26T16:00:00+00:00,Sam Houston,Texas Tech,2026-09-26T16:00:00+00:00,Sam Houston,Texas Tech,2026-09-26T16:00:00Z,,False
+6603881,401870766,completed,unchanged listing,Sam Houston,Liberty,final,2026-10-08T23:00:00+00:00,Sam Houston,Liberty,2026-10-08T23:00:00+00:00,Sam Houston,Liberty,2026-10-08T23:00:00Z,,False
+6603882,401871068,completed,unchanged listing,Western Ky.,Sam Houston,final,2026-10-15T00:00:00+00:00,Western Ky.,Sam Houston,2026-10-15T00:00:00+00:00,Western Kentucky,Sam Houston,2026-10-15T00:00:00Z,,False
+6603883,401871070,completed,unchanged listing,New Mexico St.,Sam Houston,final,2026-10-22T00:00:00+00:00,New Mexico St.,Sam Houston,2026-10-22T00:00:00+00:00,New Mexico State,Sam Houston,2026-10-22T00:00:00Z,,False
+6603884,401871072,completed,unchanged listing,Sam Houston,Missouri St.,final,2026-10-28T00:00:00+00:00,Sam Houston,Missouri St.,2026-10-28T00:00:00+00:00,Sam Houston,Missouri State,2026-10-28T00:00:00Z,,False
+6603885,401871075,completed,unchanged listing,Sam Houston,Jacksonville St.,final,2026-11-08T00:00:00+00:00,Sam Houston,Jacksonville St.,2026-11-08T00:00:00+00:00,Sam Houston,Jacksonville State,2026-11-08T00:00:00Z,,False
+6603886,401870769,completed,unchanged listing,Kennesaw St.,Sam Houston,final,2026-11-14T19:00:00+00:00,Kennesaw St.,Sam Houston,2026-11-14T19:00:00+00:00,Kennesaw State,Sam Houston,2026-11-14T19:00:00Z,,False
+6603887,401871081,completed,unchanged listing,Middle Tenn.,Sam Houston,final,2026-11-21T19:00:00+00:00,Middle Tenn.,Sam Houston,2026-11-21T19:00:00+00:00,Middle Tennessee,Sam Houston,2026-11-21T19:00:00Z,,False
+6603888,401864499,completed,unchanged listing,Fordham,North Dakota St.,final,2026-09-05T19:30:00+00:00,Fordham,North Dakota St.,2026-09-05T19:30:00+00:00,Fordham,North Dakota State,2026-09-05T19:30:00Z,,False
+6603889,401868008,completed,unchanged listing,Fordham,Coastal Carolina,final,2026-09-12T23:30:00+00:00,Fordham,Coastal Carolina,2026-09-12T23:30:00+00:00,Fordham,Coastal Carolina,2026-09-12T23:30:00Z,,False
+6603890,401864498,completed,unchanged listing,Central Mich.,New Mexico,final,2026-09-06T02:00:00+00:00,Central Mich.,New Mexico,2026-09-06T02:00:00+00:00,Central Michigan,New Mexico,2026-09-06T02:00:00Z,,False
+6603891,401866415,completed,unchanged listing,Colgate,Central Mich.,final,2026-09-12T17:00:00+00:00,Colgate,Central Mich.,2026-09-12T17:00:00+00:00,Colgate,Central Michigan,2026-09-12T17:00:00Z,,False
+6603892,401864508,completed,unchanged listing,Wyoming,Central Mich.,final,2026-09-19T17:00:00+00:00,Wyoming,Central Mich.,2026-09-19T17:00:00+00:00,Wyoming,Central Michigan,2026-09-19T17:00:00Z,,False
+6603893,401858238,completed,unchanged listing,Central Mich.,Miami (FL),final,2026-09-26T22:30:00+00:00,Central Mich.,Miami (FL),2026-09-26T22:30:00+00:00,Central Michigan,Miami,2026-09-26T22:30:00Z,,False
+6603894,401866430,completed,unchanged listing,Akron,Central Mich.,final,2026-10-03T19:30:00+00:00,Akron,Central Mich.,2026-10-03T19:30:00+00:00,Akron,Central Michigan,2026-10-03T19:30:00Z,,False
+6603895,401866438,completed,unchanged listing,Central Mich.,Ohio,final,2026-10-10T19:30:00+00:00,Central Mich.,Ohio,2026-10-10T19:30:00+00:00,Central Michigan,Ohio,2026-10-10T19:30:00Z,,False
+6603896,401866476,completed,unchanged listing,Miami (OH),Central Mich.,final,2026-10-24T17:00:00+00:00,Miami (OH),Central Mich.,2026-10-24T17:00:00+00:00,Miami (OH),Central Michigan,2026-10-24T17:00:00Z,,False
+6603897,401866456,completed,unchanged listing,Central Mich.,Eastern Mich.,final,2026-11-05T00:30:00+00:00,Central Mich.,Eastern Mich.,2026-11-05T00:30:00+00:00,Central Michigan,Eastern Michigan,2026-11-05T00:30:00Z,,False
+6603898,401866462,completed,unchanged listing,Sacramento St.,Central Mich.,final,2026-11-12T00:30:00+00:00,Sacramento St.,Central Mich.,2026-11-12T00:30:00+00:00,Sacramento State,Central Michigan,2026-11-12T00:30:00Z,,False
+6603899,401866469,completed,unchanged listing,Central Mich.,Buffalo,final,2026-11-19T00:30:00+00:00,Central Mich.,Buffalo,2026-11-19T00:30:00+00:00,Central Michigan,Buffalo,2026-11-19T00:30:00Z,,False
+6603900,401866474,completed,unchanged listing,Central Mich.,Ball St.,final,2026-11-28T17:00:00+00:00,Central Mich.,Ball St.,2026-11-28T17:00:00+00:00,Central Michigan,Ball State,2026-11-28T17:00:00Z,,False
+6603901,401864506,completed,unchanged listing,Northern Colo.,Wyoming,final,2026-09-12T20:00:00+00:00,Northern Colo.,Wyoming,2026-09-12T20:00:00+00:00,Northern Colorado,Wyoming,2026-09-12T20:00:00Z,,False
+6603902,401864505,completed,unchanged listing,Texas Southern,UTEP,final,2026-09-13T01:00:00+00:00,Texas Southern,UTEP,2026-09-13T01:00:00+00:00,Texas Southern,UTEP,2026-09-13T01:00:00Z,,False
+6603903,401856664,completed,unchanged listing,UTEP,Oklahoma,final,2026-09-05T00:00:00+00:00,UTEP,Oklahoma,2026-09-05T00:00:00+00:00,UTEP,Oklahoma,2026-09-05T00:00:00Z,,False
+6603904,401858450,completed,unchanged listing,UTEP,Michigan,final,2026-09-19T19:30:00+00:00,UTEP,Michigan,2026-09-19T19:30:00+00:00,UTEP,Michigan,2026-09-19T19:30:00Z,,False
+6603905,401860895,completed,unchanged listing,Oregon St.,UTEP,final,2026-09-27T01:00:00+00:00,Oregon St.,UTEP,2026-09-27T01:00:00+00:00,Oregon State,UTEP,2026-09-27T01:00:00Z,,False
+6603906,401864514,completed,unchanged listing,UTEP,New Mexico,final,2026-10-03T20:00:00+00:00,UTEP,New Mexico,2026-10-03T20:00:00+00:00,UTEP,New Mexico,2026-10-03T20:00:00Z,,False
+6603907,401864517,completed,unchanged listing,Nevada,UTEP,final,2026-10-10T23:00:00+00:00,Nevada,UTEP,2026-10-10T23:00:00+00:00,Nevada,UTEP,2026-10-10T23:00:00Z,,False
+6603908,401864523,completed,unchanged listing,San Jose St.,UTEP,final,2026-10-18T01:00:00+00:00,San Jose St.,UTEP,2026-10-18T01:00:00+00:00,San José State,UTEP,2026-10-18T01:00:00Z,,False
+6603909,401864531,completed,unchanged listing,UTEP,North Dakota St.,final,2026-10-31T19:30:00+00:00,UTEP,North Dakota St.,2026-10-31T19:30:00+00:00,UTEP,North Dakota State,2026-10-31T19:30:00Z,,False
+6603910,401864532,completed,unchanged listing,Hawaii,UTEP,final,2026-11-08T02:30:00+00:00,Hawaii,UTEP,2026-11-08T02:30:00+00:00,Hawai'i,UTEP,2026-11-08T02:30:00Z,,False
+6603911,401864540,completed,unchanged listing,Wyoming,UTEP,final,2026-11-15T03:00:00+00:00,Wyoming,UTEP,2026-11-15T03:00:00+00:00,Wyoming,UTEP,2026-11-15T03:00:00Z,,False
+6603912,401864550,completed,unchanged listing,UTEP,NIU,final,2026-11-28T20:30:00+00:00,UTEP,NIU,2026-11-28T20:30:00+00:00,UTEP,Northern Illinois,2026-11-28T20:30:00Z,,False
+6603913,401868356,completed,unchanged listing,Alcorn,Southern Miss.,final,2026-09-05T21:00:00+00:00,Alcorn,Southern Miss.,2026-09-05T21:00:00+00:00,Alcorn State,Southern Miss,2026-09-05T21:00:00Z,,False
+6603914,401856671,completed,unchanged listing,Southern Miss.,Auburn,final,2026-09-12T23:30:00+00:00,Southern Miss.,Auburn,2026-09-12T23:30:00+00:00,Southern Miss,Auburn,2026-09-12T23:45:00Z,,False
+6603915,401861963,completed,unchanged listing,UConn,Southern Miss.,final,2026-09-19T23:00:00+00:00,UConn,Southern Miss.,2026-09-19T23:00:00+00:00,UConn,Southern Miss,2026-09-19T23:00:00Z,,False
+6603916,401871090,completed,unchanged listing,Southern Miss.,Troy,final,2026-10-07T00:00:00+00:00,Southern Miss.,Troy,2026-10-07T00:00:00+00:00,Southern Miss,Troy,2026-10-07T00:00:00Z,,False
+6603917,401869934,completed,unchanged listing,Arkansas St.,Southern Miss.,final,2026-10-17T23:00:00+00:00,Arkansas St.,Southern Miss.,2026-10-17T23:00:00+00:00,Arkansas State,Southern Miss,2026-10-17T23:00:00Z,,False
+6603918,401869964,completed,unchanged listing,James Madison,Southern Miss.,final,2026-11-06T01:00:00+00:00,James Madison,Southern Miss.,2026-11-06T01:00:00+00:00,James Madison,Southern Miss,2026-11-06T01:00:00Z,,False
+6603919,401871099,completed,unchanged listing,Southern Miss.,Louisiana Tech,final,2026-11-14T22:00:00+00:00,Southern Miss.,Louisiana Tech,2026-11-14T22:00:00+00:00,Southern Miss,Louisiana Tech,2026-11-14T22:00:00Z,,False
+6603920,401871101,completed,unchanged listing,South Alabama,Southern Miss.,final,2026-11-21T21:00:00+00:00,South Alabama,Southern Miss.,2026-11-21T21:00:00+00:00,South Alabama,Southern Miss,2026-11-21T21:00:00Z,,False
+6603921,401871103,completed,unchanged listing,Southern Miss.,Old Dominion,final,2026-11-28T18:00:00+00:00,Southern Miss.,Old Dominion,2026-11-28T18:00:00+00:00,Southern Miss,Old Dominion,2026-11-28T18:00:00Z,,False
+6603922,401860880,completed,unchanged listing,Idaho St.,Utah St.,final,2026-09-05T23:00:00+00:00,Idaho St.,Utah St.,2026-09-05T23:00:00+00:00,Idaho State,Utah State,2026-09-05T23:00:00Z,,False
+6603923,401858262,completed,unchanged listing,Elon,Stanford,final,2026-10-17T23:30:00+00:00,Elon,Stanford,2026-10-17T23:30:00+00:00,Elon,Stanford,2026-10-17T23:30:00Z,,False
+6603924,401856665,completed,unchanged listing,Kent St.,South Carolina,final,2026-09-05T16:45:00+00:00,Kent St.,South Carolina,2026-09-05T16:45:00+00:00,Kent State,South Carolina,2026-09-05T16:45:00Z,,False
+6603925,401856691,completed,unchanged listing,Mississippi St.,South Carolina,final,2026-09-19T20:15:00+00:00,Mississippi St.,South Carolina,2026-09-19T20:15:00+00:00,Mississippi State,South Carolina,2026-09-19T20:15:00Z,,False
+6603926,401856696,completed,unchanged listing,South Carolina,Alabama,final,2026-09-26T23:00:00+00:00,South Carolina,Alabama,2026-09-26T23:00:00+00:00,South Carolina,Alabama,2026-09-26T23:00:00Z,,False
+6603927,401856709,completed,unchanged listing,Kentucky,South Carolina,final,2026-10-03T20:15:00+00:00,Kentucky,South Carolina,2026-10-03T20:15:00+00:00,Kentucky,South Carolina,2026-10-03T20:15:00Z,,False
+6603928,401856731,completed,unchanged listing,Tennessee,South Carolina,final,2026-10-24T19:30:00+00:00,Tennessee,South Carolina,2026-10-24T19:30:00+00:00,Tennessee,South Carolina,2026-10-24T19:30:00Z,,False
+6603929,401856736,completed,unchanged listing,South Carolina,Oklahoma,final,2026-10-31T20:15:00+00:00,South Carolina,Oklahoma,2026-10-31T20:15:00+00:00,South Carolina,Oklahoma,2026-10-31T20:15:00Z,,False
+6603930,401856744,completed,unchanged listing,Texas A&M,South Carolina,final,2026-11-07T20:00:00+00:00,Texas A&M,South Carolina,2026-11-07T20:00:00+00:00,Texas A&M,South Carolina,2026-11-07T20:00:00Z,,False
+6603931,401856753,completed,unchanged listing,Georgia,South Carolina,final,2026-11-22T00:30:00+00:00,Georgia,South Carolina,2026-11-22T00:30:00+00:00,Georgia,South Carolina,2026-11-22T00:30:00Z,,False
+6603932,401856764,completed,unchanged listing,South Carolina,Clemson,final,2026-11-28T20:00:00+00:00,South Carolina,Clemson,2026-11-28T20:00:00+00:00,South Carolina,Clemson,2026-11-28T20:00:00Z,,False
+6603933,401869960,completed,unchanged listing,Liberty,James Madison,final,2026-09-05T16:00:00+00:00,Liberty,James Madison,2026-09-05T16:00:00+00:00,Liberty,James Madison,2026-09-05T16:00:00Z,,False
+6603934,401867929,completed,unchanged listing,Wagner,James Madison,final,2026-09-12T16:00:00+00:00,Wagner,James Madison,2026-09-12T16:00:00+00:00,Wagner,James Madison,2026-09-12T16:00:00Z,,False
+6603935,401860887,completed,unchanged listing,James Madison,San Diego St.,final,2026-09-20T02:00:00+00:00,James Madison,San Diego St.,2026-09-20T02:00:00+00:00,James Madison,San Diego State,2026-09-20T02:00:00Z,,False
+6603936,401869961,completed,unchanged listing,James Madison,Old Dominion,final,2026-09-26T22:00:00+00:00,James Madison,Old Dominion,2026-09-26T22:00:00+00:00,James Madison,Old Dominion,2026-09-26T22:00:00Z,,False
+6603937,401869962,completed,unchanged listing,Marshall,James Madison,final,2026-10-03T19:45:00+00:00,Marshall,James Madison,2026-10-03T19:45:00+00:00,Marshall,James Madison,2026-10-03T19:45:00Z,,False
+6603938,401869957,completed,unchanged listing,Georgia St.,James Madison,final,2026-10-17T16:00:00+00:00,Georgia St.,James Madison,2026-10-17T16:00:00+00:00,Georgia State,James Madison,2026-10-17T16:00:00Z,,False
+6603939,401869845,completed,unchanged listing,James Madison,App State,final,2026-10-22T23:00:00+00:00,James Madison,App State,2026-10-22T23:00:00+00:00,James Madison,App State,2026-10-22T23:00:00Z,,False
+6603940,401869963,completed,unchanged listing,Troy,James Madison,final,2026-10-29T23:30:00+00:00,Troy,James Madison,2026-10-29T23:30:00+00:00,Troy,James Madison,2026-10-29T23:30:00Z,,False
+6603941,401861967,completed,unchanged listing,James Madison,UConn,final,2026-11-14T17:00:00+00:00,James Madison,UConn,2026-11-14T17:00:00+00:00,James Madison,UConn,2026-11-14T17:00:00Z,,False
+6603942,401869947,completed,unchanged listing,Coastal Carolina,James Madison,final,2026-11-28T19:00:00+00:00,Coastal Carolina,James Madison,2026-11-28T19:00:00+00:00,Coastal Carolina,James Madison,2026-11-28T19:00:00Z,,False
+6603943,401860882,completed,unchanged listing,Southern Utah,Colorado St.,final,2026-09-12T23:00:00+00:00,Southern Utah,Colorado St.,2026-09-12T23:00:00+00:00,Southern Utah,Colorado State,2026-09-12T23:00:00Z,,False
+6603944,401856636,completed,unchanged listing,Baylor,Auburn,final,2026-09-05T19:30:00+00:00,Baylor,Auburn,2026-09-05T19:30:00+00:00,Baylor,Auburn,2026-09-05T19:30:00Z,,False
+6603945,401860885,completed,unchanged listing,South Dakota,Boise St.,final,2026-09-20T02:00:00+00:00,South Dakota,Boise St.,2026-09-20T02:00:00+00:00,South Dakota,Boise State,2026-09-20T02:00:00Z,,False
+6603946,401858425,completed,unchanged listing,North Texas,Indiana,final,2026-09-05T16:00:00+00:00,North Texas,Indiana,2026-09-05T16:00:00+00:00,North Texas,Indiana,2026-09-05T16:00:00Z,,False
+6603947,401858449,completed,unchanged listing,Western Ky.,Indiana,final,2026-09-19T20:00:00+00:00,Western Ky.,Indiana,2026-09-19T20:00:00+00:00,Western Kentucky,Indiana,2026-09-19T20:00:00Z,,False
+6603948,401858461,completed,unchanged listing,Northwestern,Indiana,final,2026-09-26T00:00:00+00:00,Northwestern,Indiana,2026-09-26T00:00:00+00:00,Northwestern,Indiana,2026-09-26T00:00:00Z,,False
+6603949,401858477,completed,unchanged listing,Indiana,Rutgers,final,2026-10-04T00:00:00+00:00,Indiana,Rutgers,2026-10-04T00:00:00+00:00,Indiana,Rutgers,2026-10-04T00:00:00Z,,False
+6603950,401858481,completed,unchanged listing,Indiana,Nebraska,final,2026-10-10T16:00:00+00:00,Indiana,Nebraska,2026-10-10T16:00:00+00:00,Indiana,Nebraska,2026-10-10T16:00:00Z,,False
+6603951,401858488,completed,unchanged listing,Ohio St.,Indiana,final,2026-10-17T16:00:00+00:00,Ohio St.,Indiana,2026-10-17T16:00:00+00:00,Ohio State,Indiana,2026-10-17T16:00:00Z,,False
+6603952,401858496,completed,unchanged listing,Indiana,Michigan,final,2026-10-24T16:00:00+00:00,Indiana,Michigan,2026-10-24T16:00:00+00:00,Indiana,Michigan,2026-10-24T16:00:00Z,,False
+6603953,401858518,completed,unchanged listing,Southern California,Indiana,final,2026-11-14T20:30:00+00:00,Southern California,Indiana,2026-11-14T20:30:00+00:00,USC,Indiana,2026-11-14T20:30:00Z,,False
+6603954,401858535,completed,unchanged listing,Indiana,Washington,final,2026-11-21T20:30:00+00:00,Indiana,Washington,2026-11-21T20:30:00+00:00,Indiana,Washington,2026-11-21T20:30:00Z,,False
+6603955,401858538,completed,unchanged listing,Purdue,Indiana,final,2026-11-29T00:00:00+00:00,Purdue,Indiana,2026-11-29T00:00:00+00:00,Purdue,Indiana,2026-11-29T00:00:00Z,,False
+6603956,401864494,completed,unchanged listing,San Jose St.,Southern California,final,2026-08-29T19:00:00+00:00,San Jose St.,Southern California,2026-08-29T19:00:00+00:00,San José State,USC,2026-08-29T19:00:00Z,,False
+6603957,401864495,completed,unchanged listing,San Jose St.,Eastern Mich.,final,2026-09-04T22:30:00+00:00,San Jose St.,Eastern Mich.,2026-09-04T22:30:00+00:00,San José State,Eastern Michigan,2026-09-04T22:30:00Z,,False
+6603958,401864513,completed,unchanged listing,San Jose St.,Hawaii,final,,San Jose St.,Hawaii,,San José State,Hawai'i,2026-10-04T04:00:00Z,,False
+6603959,401864528,completed,unchanged listing,San Jose St.,Nevada,final,2026-10-24T21:00:00+00:00,San Jose St.,Nevada,2026-10-24T21:00:00+00:00,San José State,Nevada,2026-10-24T21:00:00Z,,False
+6603960,401864538,completed,unchanged listing,San Jose St.,Air Force,final,2026-11-15T00:00:00+00:00,San Jose St.,Air Force,2026-11-15T00:00:00+00:00,San José State,Air Force,2026-11-15T00:00:00Z,,False
+6603961,401864570,completed,unchanged listing,New Mexico St.,Florida St.,final,2026-08-29T23:00:00+00:00,New Mexico St.,Florida St.,2026-08-29T23:00:00+00:00,New Mexico State,Florida State,2026-08-29T23:00:00Z,,False
+6603962,401858212,completed,unchanged listing,SMU,Florida St.,final,2026-09-07T23:30:00+00:00,SMU,Florida St.,2026-09-07T23:30:00+00:00,SMU,Florida State,2026-09-07T23:30:00Z,,False
+6603963,401856685,completed,unchanged listing,Florida St.,Alabama,final,2026-09-19T19:30:00+00:00,Florida St.,Alabama,2026-09-19T19:30:00+00:00,Florida State,Alabama,2026-09-19T19:30:00Z,,False
+6603964,401858237,completed,unchanged listing,Central Ark.,Florida St.,final,2026-09-26T19:00:00+00:00,Central Ark.,Florida St.,2026-09-26T19:00:00+00:00,Central Arkansas,Florida State,2026-09-26T19:00:00Z,,False
+6603965,401858253,completed,unchanged listing,Virginia,Florida St.,final,2026-10-03T19:30:00+00:00,Virginia,Florida St.,2026-10-03T19:30:00+00:00,Virginia,Florida State,2026-10-03T19:30:00Z,,False
+6603966,401858254,completed,unchanged listing,Florida St.,Louisville,final,2026-10-09T23:00:00+00:00,Florida St.,Louisville,2026-10-09T23:00:00+00:00,Florida State,Louisville,2026-10-09T23:00:00Z,,False
+6603967,401858263,completed,unchanged listing,Florida St.,Miami (FL),final,2026-10-17T23:00:00+00:00,Florida St.,Miami (FL),2026-10-17T23:00:00+00:00,Florida State,Miami,2026-10-17T23:00:00Z,,False
+6603968,401858280,completed,unchanged listing,Clemson,Florida St.,final,2026-10-31T23:00:00+00:00,Clemson,Florida St.,2026-10-31T23:00:00+00:00,Clemson,Florida State,2026-10-31T23:00:00Z,,False
+6603969,401858289,completed,unchanged listing,Florida St.,Boston College,final,2026-11-07T17:00:00+00:00,Florida St.,Boston College,2026-11-07T17:00:00+00:00,Florida State,Boston College,2026-11-07T17:00:00Z,,False
+6603970,401858293,completed,unchanged listing,Florida St.,Pittsburgh,final,2026-11-14T00:00:00+00:00,Florida St.,Pittsburgh,2026-11-14T00:00:00+00:00,Florida State,Pittsburgh,2026-11-14T00:00:00Z,,False
+6603971,401858304,completed,unchanged listing,NC State,Florida St.,final,2026-11-21T20:30:00+00:00,NC State,Florida St.,2026-11-21T20:30:00+00:00,NC State,Florida State,2026-11-21T20:30:00Z,,False
+6603972,401858459,completed,unchanged listing,Eastern Wash.,Washington,final,2026-09-19T23:15:00+00:00,Eastern Wash.,Washington,2026-09-19T23:15:00+00:00,Eastern Washington,Washington,2026-09-19T23:15:00Z,,False
+6603973,401860883,completed,unchanged listing,Sacramento St.,Fresno St.,final,2026-09-13T02:30:00+00:00,Sacramento St.,Fresno St.,2026-09-13T02:30:00+00:00,Sacramento State,Fresno State,2026-09-13T02:30:00Z,,False
+6603974,401866408,completed,unchanged listing,Sacramento St.,Eastern Mich.,final,2026-08-29T22:30:00+00:00,Sacramento St.,Eastern Mich.,2026-08-29T22:30:00+00:00,Sacramento State,Eastern Michigan,2026-08-29T22:30:00Z,,False
+6603975,401864507,completed,unchanged listing,North Dakota St.,Sacramento St.,final,2026-09-20T02:30:00+00:00,North Dakota St.,Sacramento St.,2026-09-20T02:30:00+00:00,North Dakota State,Sacramento State,2026-09-20T02:30:00Z,,False
+6603976,401866436,completed,unchanged listing,Sacramento St.,Bowling Green,final,2026-10-10T16:00:00+00:00,Sacramento St.,Bowling Green,2026-10-10T16:00:00+00:00,Sacramento State,Bowling Green,2026-10-10T16:00:00Z,,False
+6603977,401866445,completed,unchanged listing,Ohio,Sacramento St.,final,2026-10-18T02:00:00+00:00,Ohio,Sacramento St.,2026-10-18T02:00:00+00:00,Ohio,Sacramento State,2026-10-18T02:00:00Z,,False
+6603978,401866451,completed,unchanged listing,Kent St.,Sacramento St.,final,2026-10-31T02:30:00+00:00,Kent St.,Sacramento St.,2026-10-31T02:30:00+00:00,Kent State,Sacramento State,2026-10-31T02:30:00Z,,False
+6603979,401866457,completed,unchanged listing,Toledo,Sacramento St.,final,2026-11-05T00:00:00+00:00,Toledo,Sacramento St.,2026-11-05T00:00:00+00:00,Toledo,Sacramento State,2026-11-05T00:00:00Z,,False
+6603980,401864547,completed,unchanged listing,Sacramento St.,Hawaii,final,2026-11-29T04:00:00+00:00,Sacramento St.,Hawaii,2026-11-29T04:00:00+00:00,Sacramento State,Hawai'i,2026-11-29T04:00:00Z,,False
+6603981,401866447,completed,unchanged listing,Sacramento St.,Ball St.,final,2026-10-24T19:30:00+00:00,Sacramento St.,Ball St.,2026-10-24T19:30:00+00:00,Sacramento State,Ball State,2026-10-24T19:30:00Z,,False
+6603982,401856770,completed,unchanged listing,Abilene Christian,Texas Tech,final,2026-09-05T23:00:00+00:00,Abilene Christian,Texas Tech,2026-09-05T23:00:00+00:00,Abilene Christian,Texas Tech,2026-09-05T23:00:00Z,,False
+6603983,401858427,completed,unchanged listing,Hampton,Maryland,final,2026-09-06T00:00:00+00:00,Hampton,Maryland,2026-09-06T00:00:00+00:00,Hampton,Maryland,2026-09-06T00:00:00Z,,False
+6603984,401858444,completed,unchanged listing,Maryland,UConn,final,2026-09-12T19:30:00+00:00,Maryland,UConn,2026-09-12T19:30:00+00:00,Maryland,UConn,2026-09-12T19:30:00Z,,False
+6603985,401858462,completed,unchanged listing,UCLA,Maryland,final,2026-09-26T17:30:00+00:00,UCLA,Maryland,2026-09-26T17:30:00+00:00,UCLA,Maryland,2026-09-26T17:30:00Z,,False
+6603986,401866417,completed,unchanged listing,Holy Cross,Miami (OH),final,2026-09-12T17:00:00+00:00,Holy Cross,Miami (OH),2026-09-12T17:00:00+00:00,Holy Cross,Miami (OH),2026-09-12T17:00:00Z,,False
+6603987,401861970,completed,unchanged listing,UConn,Miami (OH),final,2026-09-26T19:30:00+00:00,UConn,Miami (OH),2026-09-26T19:30:00+00:00,UConn,Miami (OH),2026-09-26T19:30:00Z,,False
+6603988,401866477,completed,unchanged listing,Bowling Green,Miami (OH),final,2026-10-03T19:30:00+00:00,Bowling Green,Miami (OH),2026-10-03T19:30:00+00:00,Bowling Green,Miami (OH),2026-10-03T19:30:00Z,,False
+6603989,401866478,completed,unchanged listing,Akron,Miami (OH),final,2026-10-17T19:30:00+00:00,Akron,Miami (OH),2026-10-17T19:30:00+00:00,Akron,Miami (OH),2026-10-17T19:30:00Z,,False
+6603990,401866454,completed,unchanged listing,Buffalo,Miami (OH),final,2026-11-04T01:00:00+00:00,Buffalo,Miami (OH),2026-11-04T01:00:00+00:00,Buffalo,Miami (OH),2026-11-04T01:00:00Z,,False
+6603991,401866460,completed,unchanged listing,Ohio,Miami (OH),final,2026-11-11T01:00:00+00:00,Ohio,Miami (OH),2026-11-11T01:00:00+00:00,Ohio,Miami (OH),2026-11-11T01:00:00Z,,False
+6603992,401858202,completed,unchanged listing,NC State,Virginia,final,2026-08-29T19:30:00+00:00,NC State,Virginia,2026-08-29T19:30:00+00:00,NC State,Virginia,2026-08-29T19:30:00Z,,False
+6603993,401856802,completed,unchanged listing,West Virginia,Virginia,final,2026-09-19T23:30:00+00:00,West Virginia,Virginia,2026-09-19T23:30:00+00:00,West Virginia,Virginia,2026-09-19T23:30:00Z,,False
+6603994,401858239,completed,unchanged listing,Delaware,Virginia,final,2026-09-26T22:00:00+00:00,Delaware,Virginia,2026-09-26T22:00:00+00:00,Delaware,Virginia,2026-09-26T22:00:00Z,,False
+6603995,401858258,completed,unchanged listing,Syracuse,Virginia,final,2026-10-10T23:30:00+00:00,Syracuse,Virginia,2026-10-10T23:30:00+00:00,Syracuse,Virginia,2026-10-10T23:30:00Z,,False
+6603996,401858268,completed,unchanged listing,Virginia,SMU,final,2026-10-17T16:00:00+00:00,Virginia,SMU,2026-10-17T16:00:00+00:00,Virginia,SMU,2026-10-17T16:00:00Z,,False
+6603997,401858284,completed,unchanged listing,Virginia,Wake Forest,final,2026-10-31T19:45:00+00:00,Virginia,Wake Forest,2026-10-31T19:45:00+00:00,Virginia,Wake Forest,2026-10-31T19:45:00Z,,False
+6603998,401858295,completed,unchanged listing,California,Virginia,final,2026-11-14T20:30:00+00:00,California,Virginia,2026-11-14T20:30:00+00:00,California,Virginia,2026-11-14T20:30:00Z,,False
+6603999,401858305,completed,unchanged listing,North Carolina,Virginia,final,2026-11-21T17:30:00+00:00,North Carolina,Virginia,2026-11-21T17:30:00+00:00,North Carolina,Virginia,2026-11-21T17:30:00Z,,False
+6604000,401862698,completed,unchanged listing,Rhode Island,Temple,final,2026-09-05T18:00:00+00:00,Rhode Island,Temple,2026-09-05T18:00:00+00:00,Rhode Island,Temple,2026-09-05T18:00:00Z,,False
+6604001,401866623,completed,unchanged listing,N.C. A&T,Georgia St.,final,2026-09-04T23:00:00+00:00,N.C. A&T,Georgia St.,2026-09-04T23:00:00+00:00,North Carolina A&T,Georgia State,2026-09-04T23:00:00Z,,False
+6604002,401869955,completed,unchanged listing,Georgia St.,Kennesaw St.,final,2026-09-12T23:00:00+00:00,Georgia St.,Kennesaw St.,2026-09-12T23:00:00+00:00,Georgia State,Kennesaw State,2026-09-12T23:00:00Z,,False
+6604003,401864511,completed,unchanged listing,NIU,Georgia St.,final,2026-09-26T18:00:00+00:00,NIU,Georgia St.,2026-09-26T18:00:00+00:00,Northern Illinois,Georgia State,2026-09-26T18:00:00Z,,False
+6604004,401869956,completed,unchanged listing,Old Dominion,Georgia St.,final,2026-10-03T19:30:00+00:00,Old Dominion,Georgia St.,2026-10-03T19:30:00+00:00,Old Dominion,Georgia State,2026-10-03T19:30:00Z,,False
+6604005,401869935,completed,unchanged listing,Georgia St.,Arkansas St.,final,2026-10-24T23:00:00+00:00,Georgia St.,Arkansas St.,2026-10-24T23:00:00+00:00,Georgia State,Arkansas State,2026-10-24T23:00:00Z,,False
+6604006,401869944,completed,unchanged listing,Coastal Carolina,Georgia St.,final,2026-10-31T18:00:00+00:00,Coastal Carolina,Georgia St.,2026-10-31T18:00:00+00:00,Coastal Carolina,Georgia State,2026-10-31T18:00:00Z,,False
+6604007,401869927,completed,unchanged listing,Georgia St.,App State,final,2026-11-07T19:30:00+00:00,Georgia St.,App State,2026-11-07T19:30:00+00:00,Georgia State,App State,2026-11-07T19:30:00Z,,False
+6604008,401869958,completed,unchanged listing,Georgia St.,Marshall,final,2026-11-21T21:00:00+00:00,Georgia St.,Marshall,2026-11-21T21:00:00+00:00,Georgia State,Marshall,2026-11-21T21:00:00Z,,False
+6604009,401871051,completed,unchanged listing,Jacksonville St.,Kennesaw St.,final,2026-10-07T23:00:00+00:00,Jacksonville St.,Kennesaw St.,2026-10-07T23:00:00+00:00,Jacksonville State,Kennesaw State,2026-10-07T23:00:00Z,,False
+6604010,401871056,completed,unchanged listing,Liberty,Kennesaw St.,final,2026-10-22T23:00:00+00:00,Liberty,Kennesaw St.,2026-10-22T23:00:00+00:00,Liberty,Kennesaw State,2026-10-22T23:00:00Z,,False
+6604011,401871073,completed,unchanged listing,Delaware,Kennesaw St.,final,2026-11-07T20:00:00+00:00,Delaware,Kennesaw St.,2026-11-07T20:00:00+00:00,Delaware,Kennesaw State,2026-11-07T20:00:00Z,,False
+6604012,401866416,completed,unchanged listing,Wofford,Kent St.,final,2026-09-12T16:00:00+00:00,Wofford,Kent St.,2026-09-12T16:00:00+00:00,Wofford,Kent State,2026-09-12T16:00:00Z,,False
+6604013,401856749,completed,unchanged listing,Wofford,Ole Miss,final,2026-11-21T17:00:00+00:00,Wofford,Ole Miss,2026-11-21T17:00:00+00:00,Wofford,Ole Miss,2026-11-21T17:00:00Z,,False
+6604014,401856747,completed,unchanged listing,Samford,Auburn,final,2026-11-21T20:30:00+00:00,Samford,Auburn,2026-11-21T20:30:00+00:00,Samford,Auburn,2026-11-21T20:30:00Z,,False
+6604015,401858215,completed,unchanged listing,Villanova,Louisville,final,2026-09-11T23:00:00+00:00,Villanova,Louisville,2026-09-11T23:00:00+00:00,Villanova,Louisville,2026-09-11T23:00:00Z,,False
+6604016,401858218,completed,unchanged listing,ETSU,North Carolina,final,2026-09-12T16:00:00+00:00,ETSU,North Carolina,2026-09-12T16:00:00+00:00,East Tennessee State,North Carolina,2026-09-12T16:00:00Z,,False
+6604017,401858447,completed,unchanged listing,Western Ill.,Wisconsin,final,2026-09-12T23:15:00+00:00,Western Ill.,Wisconsin,2026-09-12T23:15:00+00:00,Western Illinois,Wisconsin,2026-09-12T23:15:00Z,,False
+6604018,401856666,completed,unchanged listing,Furman,Tennessee,final,2026-09-05T19:30:00+00:00,Furman,Tennessee,2026-09-05T19:30:00+00:00,Furman,Tennessee,2026-09-05T19:30:00Z,,False
+6604019,401856681,completed,unchanged listing,Tennessee,Georgia Tech,final,2026-09-12T23:00:00+00:00,Tennessee,Georgia Tech,2026-09-12T23:00:00+00:00,Tennessee,Georgia Tech,2026-09-12T23:00:00Z,,False
+6604020,401858229,completed,unchanged listing,North Carolina,Clemson,final,2026-09-19T16:00:00+00:00,North Carolina,Clemson,2026-09-19T16:00:00+00:00,North Carolina,Clemson,2026-09-19T16:00:00Z,,False
+6604021,401856692,completed,unchanged listing,Kennesaw St.,Tennessee,final,2026-09-19T23:45:00+00:00,Kennesaw St.,Tennessee,2026-09-19T23:45:00+00:00,Kennesaw State,Tennessee,2026-09-19T23:45:00Z,,False
+6604022,401858234,completed,unchanged listing,Clemson,California,final,2026-09-26T02:30:00+00:00,Clemson,California,2026-09-26T02:30:00+00:00,Clemson,California,2026-09-26T02:30:00Z,,False
+6604023,401856704,completed,unchanged listing,Texas,Tennessee,final,2026-09-26T16:00:00+00:00,Texas,Tennessee,2026-09-26T16:00:00+00:00,Texas,Tennessee,2026-09-26T16:00:00Z,,False
+6604024,401858249,completed,unchanged listing,Miami (FL),Clemson,final,2026-10-03T23:30:00+00:00,Miami (FL),Clemson,2026-10-03T23:30:00+00:00,Miami,Clemson,2026-10-03T23:30:00Z,,False
+6604025,401858261,completed,unchanged listing,Charleston So.,Clemson,final,2026-10-17T16:00:00+00:00,Charleston So.,Clemson,2026-10-17T16:00:00+00:00,Charleston Southern,Clemson,2026-10-17T16:00:00Z,,False
+6604026,401856710,completed,unchanged listing,Auburn,Tennessee,final,2026-10-03T19:30:00+00:00,Auburn,Tennessee,2026-10-03T19:30:00+00:00,Auburn,Tennessee,2026-10-03T19:30:00Z,,False
+6604027,401856723,completed,unchanged listing,Alabama,Tennessee,final,2026-10-17T19:30:00+00:00,Alabama,Tennessee,2026-10-17T19:30:00+00:00,Alabama,Tennessee,2026-10-17T19:30:00Z,,False
+6604028,401856745,completed,unchanged listing,Kentucky,Tennessee,final,2026-11-07T23:15:00+00:00,Kentucky,Tennessee,2026-11-07T23:15:00+00:00,Kentucky,Tennessee,2026-11-07T23:15:00Z,,False
+6604029,401858285,completed,unchanged listing,Clemson,Syracuse,final,2026-11-07T17:00:00+00:00,Clemson,Syracuse,2026-11-07T17:00:00+00:00,Clemson,Syracuse,2026-11-07T17:00:00Z,,False
+6604030,401858297,completed,unchanged listing,Georgia Tech,Clemson,final,2026-11-14T17:30:00+00:00,Georgia Tech,Clemson,2026-11-14T17:30:00+00:00,Georgia Tech,Clemson,2026-11-14T17:30:00Z,,False
+6604031,401856888,completed,unchanged listing,Tennessee,Texas A&M,final,2026-11-14T20:00:00+00:00,Tennessee,Texas A&M,2026-11-14T20:00:00+00:00,Tennessee,Texas A&M,2026-11-14T20:00:00Z,,False
+6604032,401856765,completed,unchanged listing,Tennessee,Vanderbilt,final,2026-11-29T00:00:00+00:00,Tennessee,Vanderbilt,2026-11-29T00:00:00+00:00,Tennessee,Vanderbilt,2026-11-29T00:00:00Z,,False
+6604033,401858457,completed,unchanged listing,Southern California,Rutgers,final,2026-09-19T19:30:00+00:00,Southern California,Rutgers,2026-09-19T19:30:00+00:00,USC,Rutgers,2026-09-19T19:30:00Z,,False
+6604034,401858507,completed,unchanged listing,Michigan,Rutgers,final,2026-10-31T16:30:00+00:00,Michigan,Rutgers,2026-10-31T16:30:00+00:00,Michigan,Rutgers,2026-10-31T16:30:00Z,,False
+6604035,401858525,completed,unchanged listing,Nebraska,Rutgers,final,2026-11-14T17:30:00+00:00,Nebraska,Rutgers,2026-11-14T17:30:00+00:00,Nebraska,Rutgers,2026-11-14T17:30:00Z,,False
+6604036,401858542,completed,unchanged listing,Michigan St.,Rutgers,final,2026-11-28T21:15:00+00:00,Michigan St.,Rutgers,2026-11-28T21:15:00+00:00,Michigan State,Rutgers,2026-11-28T21:15:00Z,,False
+6604037,401856784,completed,unchanged listing,Prairie View,Baylor,final,2026-09-13T00:00:00+00:00,Prairie View,Baylor,2026-09-13T00:00:00+00:00,Prairie View A&M,Baylor,2026-09-13T00:00:00Z,,False
+6604038,401867804,completed,unchanged listing,Louisiana Tech,Baylor,final,2026-09-19T20:00:00+00:00,Louisiana Tech,Baylor,2026-09-19T20:00:00+00:00,Louisiana Tech,Baylor,2026-09-19T20:00:00Z,,False
+6604039,401856813,completed,unchanged listing,Colorado,Baylor,final,2026-09-26T16:00:00+00:00,Colorado,Baylor,2026-09-26T16:00:00+00:00,Colorado,Baylor,2026-09-26T16:00:00Z,,False
+6604040,401856817,completed,unchanged listing,Baylor,Arizona St.,final,2026-10-04T02:30:00+00:00,Baylor,Arizona St.,2026-10-04T02:30:00+00:00,Baylor,Arizona State,2026-10-04T02:30:00Z,,False
+6604041,401856832,completed,unchanged listing,TCU,Baylor,final,2026-10-17T23:00:00+00:00,TCU,Baylor,2026-10-17T23:00:00+00:00,TCU,Baylor,2026-10-17T23:00:00Z,,False
+6604042,401856834,completed,unchanged listing,Baylor,Kansas,final,2026-10-24T17:00:00+00:00,Baylor,Kansas,2026-10-24T17:00:00+00:00,Baylor,Kansas,2026-10-24T17:00:00Z,,False
+6604043,401856858,completed,unchanged listing,Baylor,BYU,final,2026-11-15T00:00:00+00:00,Baylor,BYU,2026-11-15T00:00:00+00:00,Baylor,BYU,2026-11-15T00:00:00Z,,False
+6604044,401856871,completed,unchanged listing,Texas Tech,Baylor,final,2026-11-21T20:30:00+00:00,Texas Tech,Baylor,2026-11-21T20:30:00+00:00,Texas Tech,Baylor,2026-11-21T20:30:00Z,,False
+6604045,401856874,completed,unchanged listing,Baylor,Houston,final,2026-11-29T02:30:00+00:00,Baylor,Houston,2026-11-29T02:30:00+00:00,Baylor,Houston,2026-11-29T02:30:00Z,,False
+6604046,401864496,completed,unchanged listing,Duquesne,Air Force,final,2026-09-05T17:00:00+00:00,Duquesne,Air Force,2026-09-05T17:00:00+00:00,Duquesne,Air Force,2026-09-05T17:00:00Z,,False
+6604047,401864502,completed,unchanged listing,North Dakota St.,Air Force,final,2026-09-13T02:00:00+00:00,North Dakota St.,Air Force,2026-09-13T02:00:00+00:00,North Dakota State,Air Force,2026-09-13T02:00:00Z,,False
+6604048,401864509,completed,unchanged listing,Air Force,Nevada,final,2026-09-27T02:30:00+00:00,Air Force,Nevada,2026-09-27T02:30:00+00:00,Air Force,Nevada,2026-09-27T02:30:00Z,,False
+6604049,401862791,completed,unchanged listing,Navy,Air Force,final,2026-10-03T16:00:00+00:00,Navy,Air Force,2026-10-03T16:00:00+00:00,Navy,Air Force,2026-10-03T16:00:00Z,,False
+6604050,401864516,completed,unchanged listing,Air Force,NIU,final,2026-10-10T23:30:00+00:00,Air Force,NIU,2026-10-10T23:30:00+00:00,Air Force,Northern Illinois,2026-10-10T23:30:00Z,,False
+6604051,401864524,completed,unchanged listing,UNLV,Air Force,final,2026-10-17T19:30:00+00:00,UNLV,Air Force,2026-10-17T19:30:00+00:00,UNLV,Air Force,2026-10-17T19:30:00Z,,False
+6604052,401864525,completed,unchanged listing,Air Force,Wyoming,final,2026-10-24T01:00:00+00:00,Air Force,Wyoming,2026-10-24T01:00:00+00:00,Air Force,Wyoming,2026-10-24T01:00:00Z,,False
+6604053,401861966,completed,unchanged listing,UConn,Air Force,final,2026-10-31T19:00:00+00:00,UConn,Air Force,2026-10-31T19:00:00+00:00,UConn,Air Force,2026-10-31T19:00:00Z,,False
+6604054,401864545,completed,unchanged listing,UTEP,Air Force,final,2026-11-21T01:00:00+00:00,UTEP,Air Force,2026-11-21T01:00:00+00:00,UTEP,Air Force,2026-11-21T01:00:00Z,,False
+6604055,401864546,completed,unchanged listing,Air Force,New Mexico,final,2026-11-27T21:30:00+00:00,Air Force,New Mexico,2026-11-27T21:30:00+00:00,Air Force,New Mexico,2026-11-27T21:30:00Z,,False
+6604056,401856769,completed,unchanged listing,LIU,Kansas,final,2026-09-05T00:00:00+00:00,LIU,Kansas,2026-09-05T00:00:00+00:00,Long Island University,Kansas,2026-09-05T00:00:00Z,,False
+6604057,401856678,completed,unchanged listing,Missouri,Kansas,final,2026-09-12T00:00:00+00:00,Missouri,Kansas,2026-09-12T00:00:00+00:00,Missouri,Kansas,2026-09-12T00:00:00Z,,False
+6604058,401856812,completed,unchanged listing,Arizona St.,Kansas,final,2026-09-19T16:00:00+00:00,Arizona St.,Kansas,2026-09-19T16:00:00+00:00,Arizona State,Kansas,2026-09-19T16:00:00Z,,False
+6604059,401856807,completed,unchanged listing,Middle Tenn.,Kansas,final,2026-10-03T16:00:00+00:00,Middle Tenn.,Kansas,2026-10-03T16:00:00+00:00,Middle Tennessee,Kansas,2026-10-03T16:00:00Z,,False
+6604060,401856827,completed,unchanged listing,Kansas,Utah,final,2026-10-11T00:00:00+00:00,Kansas,Utah,2026-10-11T00:00:00+00:00,Kansas,Utah,2026-10-11T00:00:00Z,,False
+6604061,401856830,completed,unchanged listing,Kansas,Kansas St.,final,2026-10-17T16:00:00+00:00,Kansas,Kansas St.,2026-10-17T16:00:00+00:00,Kansas,Kansas State,2026-10-17T16:00:00Z,,False
+6604062,401856845,completed,unchanged listing,Kansas,TCU,final,2026-10-31T19:30:00+00:00,Kansas,TCU,2026-10-31T19:30:00+00:00,Kansas,TCU,2026-10-31T19:30:00Z,,False
+6604063,401856861,completed,unchanged listing,Kansas,West Virginia,final,2026-11-14T20:30:00+00:00,Kansas,West Virginia,2026-11-14T20:30:00+00:00,Kansas,West Virginia,2026-11-14T20:30:00Z,,False
+6604064,401856866,completed,unchanged listing,BYU,Kansas,final,2026-11-21T17:00:00+00:00,BYU,Kansas,2026-11-21T17:00:00+00:00,BYU,Kansas,2026-11-21T17:00:00Z,,False
+6604065,401856778,completed,unchanged listing,Oregon St.,Houston,final,2026-09-05T16:00:00+00:00,Oregon St.,Houston,2026-09-05T16:00:00+00:00,Oregon State,Houston,2026-09-05T16:00:00Z,,False
+6604066,401856787,completed,unchanged listing,Southern U.,Houston,final,2026-09-12T23:00:00+00:00,Southern U.,Houston,2026-09-12T23:00:00+00:00,Southern,Houston,2026-09-12T23:00:00Z,,False
+6604067,401856811,completed,unchanged listing,Houston,Texas Tech,final,2026-09-19T00:00:00+00:00,Houston,Texas Tech,2026-09-19T00:00:00+00:00,Houston,Texas Tech,2026-09-19T00:00:00Z,,False
+6604068,401856825,completed,unchanged listing,Houston,Kansas St.,final,2026-10-10T19:30:00+00:00,Houston,Kansas St.,2026-10-10T19:30:00+00:00,Houston,Kansas State,2026-10-10T19:30:00Z,,False
+6604069,401856837,completed,unchanged listing,Houston,Utah,final,2026-10-25T02:15:00+00:00,Houston,Utah,2026-10-25T02:15:00+00:00,Houston,Utah,2026-10-25T02:15:00Z,,False
+6604070,401856851,completed,unchanged listing,Cincinnati,Houston,final,2026-11-07T20:30:00+00:00,Cincinnati,Houston,2026-11-07T20:30:00+00:00,Cincinnati,Houston,2026-11-07T20:30:00Z,,False
+6604071,401856860,completed,unchanged listing,Houston,Colorado,final,2026-11-14T03:15:00+00:00,Houston,Colorado,2026-11-14T03:15:00+00:00,Houston,Colorado,2026-11-14T03:15:00Z,,False
+6604072,401864424,completed,unchanged listing,Merrimack,Delaware,final,2026-09-03T23:00:00+00:00,Merrimack,Delaware,2026-09-03T23:00:00+00:00,Merrimack,Delaware,2026-09-03T23:00:00Z,,False
+6604073,401856868,completed,unchanged listing,Houston,West Virginia,final,2026-11-21T18:00:00+00:00,Houston,West Virginia,2026-11-21T18:00:00+00:00,Houston,West Virginia,2026-11-21T18:00:00Z,,False
+6604074,401856684,completed,unchanged listing,Delaware,Vanderbilt,final,2026-09-12T20:15:00+00:00,Delaware,Vanderbilt,2026-09-12T20:15:00+00:00,Delaware,Vanderbilt,2026-09-12T20:15:00Z,,False
+6604075,401869940,completed,unchanged listing,Coastal Carolina,Delaware,final,2026-09-19T15:30:00+00:00,Coastal Carolina,Delaware,2026-09-19T15:30:00+00:00,Coastal Carolina,Delaware,2026-09-19T15:30:00Z,,False
+6604076,401871050,completed,unchanged listing,Liberty,Delaware,final,2026-10-02T23:00:00+00:00,Liberty,Delaware,2026-10-02T23:00:00+00:00,Liberty,Delaware,2026-10-02T23:00:00Z,,False
+6604077,401871067,completed,unchanged listing,Delaware,Middle Tenn.,final,2026-10-13T23:00:00+00:00,Delaware,Middle Tenn.,2026-10-13T23:00:00+00:00,Delaware,Middle Tennessee,2026-10-13T23:00:00Z,,False
+6604078,401871069,completed,unchanged listing,Missouri St.,Delaware,final,2026-10-20T23:00:00+00:00,Missouri St.,Delaware,2026-10-20T23:00:00+00:00,Missouri State,Delaware,2026-10-20T23:00:00Z,,False
+6604079,401871071,completed,unchanged listing,Delaware,Western Ky.,final,2026-10-27T23:00:00+00:00,Delaware,Western Ky.,2026-10-27T23:00:00+00:00,Delaware,Western Kentucky,2026-10-27T23:00:00Z,,False
+6604080,401871077,completed,unchanged listing,Delaware,New Mexico St.,final,2026-11-21T20:00:00+00:00,Delaware,New Mexico St.,2026-11-21T20:00:00+00:00,Delaware,New Mexico State,2026-11-21T20:00:00Z,,False
+6604081,401871062,completed,unchanged listing,Jacksonville St.,Delaware,final,2026-11-28T20:30:00+00:00,Jacksonville St.,Delaware,2026-11-28T20:30:00+00:00,Jacksonville State,Delaware,2026-11-28T20:30:00Z,,False
+6604082,401858448,completed,unchanged listing,Southern Ill.,Illinois,final,2026-09-19T18:00:00+00:00,Southern Ill.,Illinois,2026-09-19T18:00:00+00:00,Southern Illinois,Illinois,2026-09-19T18:00:00Z,,False
+6604083,401858465,completed,unchanged listing,Illinois,Ohio St.,final,2026-09-26T16:00:00+00:00,Illinois,Ohio St.,2026-09-26T16:00:00+00:00,Illinois,Ohio State,2026-09-26T16:00:00Z,,False
+6604084,401858472,completed,unchanged listing,Purdue,Illinois,final,2026-10-03T20:15:00+00:00,Purdue,Illinois,2026-10-03T20:15:00+00:00,Purdue,Illinois,2026-10-03T20:15:00Z,,False
+6604085,401858480,completed,unchanged listing,Illinois,Michigan St.,final,2026-10-10T19:30:00+00:00,Illinois,Michigan St.,2026-10-10T19:30:00+00:00,Illinois,Michigan State,2026-10-10T19:30:00Z,,False
+6604086,401858495,completed,unchanged listing,Oregon,Illinois,final,2026-10-24T19:00:00+00:00,Oregon,Illinois,2026-10-24T19:00:00+00:00,Oregon,Illinois,2026-10-24T19:00:00Z,,False
+6604087,401856768,completed,unchanged listing,Idaho,Utah,final,2026-09-04T01:00:00+00:00,Idaho,Utah,2026-09-04T01:00:00+00:00,Idaho,Utah,2026-09-04T01:00:00Z,,False
+6604088,401858503,completed,unchanged listing,Illinois,Maryland,final,2026-10-31T16:00:00+00:00,Illinois,Maryland,2026-10-31T16:00:00+00:00,Illinois,Maryland,2026-10-31T16:00:00Z,,False
+6604089,401858510,completed,unchanged listing,Nebraska,Illinois,final,2026-11-07T01:00:00+00:00,Nebraska,Illinois,2026-11-07T01:00:00+00:00,Nebraska,Illinois,2026-11-07T01:00:00Z,,False
+6604090,401858526,completed,unchanged listing,Illinois,UCLA,final,2026-11-14T02:00:00+00:00,Illinois,UCLA,2026-11-14T02:00:00+00:00,Illinois,UCLA,2026-11-14T02:00:00Z,,False
+6604091,401858537,completed,unchanged listing,Illinois,Northwestern,final,2026-11-28T17:30:00+00:00,Illinois,Northwestern,2026-11-28T17:30:00+00:00,Illinois,Northwestern,2026-11-28T17:30:00Z,,False
+6604092,401856694,completed,unchanged listing,Kentucky,Texas A&M,final,2026-09-19T19:30:00+00:00,Kentucky,Texas A&M,2026-09-19T19:30:00+00:00,Kentucky,Texas A&M,2026-09-19T19:30:00Z,,False
+6604093,401856674,completed,unchanged listing,Alabama,Kentucky,final,2026-09-12T19:30:00+00:00,Alabama,Kentucky,2026-09-12T19:30:00+00:00,Alabama,Kentucky,2026-09-12T19:30:00Z,,False
+6604094,401864576,completed,unchanged listing,South Alabama,Kentucky,final,2026-09-26T16:45:00+00:00,South Alabama,Kentucky,2026-09-26T16:45:00+00:00,South Alabama,Kentucky,2026-09-26T16:45:00Z,,False
+6604095,401856722,completed,unchanged listing,Kentucky,Oklahoma,final,2026-10-17T23:30:00+00:00,Kentucky,Oklahoma,2026-10-17T23:30:00+00:00,Kentucky,Oklahoma,2026-10-17T23:30:00Z,,False
+6604096,401856729,completed,unchanged listing,Vanderbilt,Kentucky,final,2026-10-24T23:30:00+00:00,Vanderbilt,Kentucky,2026-10-24T23:30:00+00:00,Vanderbilt,Kentucky,2026-10-24T23:30:00Z,,False
+6604097,401856751,completed,unchanged listing,Kentucky,Missouri,final,2026-11-22T00:30:00+00:00,Kentucky,Missouri,2026-11-22T00:30:00+00:00,Kentucky,Missouri,2026-11-22T00:30:00Z,,False
+6604098,401856761,completed,unchanged listing,Louisville,Kentucky,final,2026-11-28T17:00:00+00:00,Louisville,Kentucky,2026-11-28T17:00:00+00:00,Louisville,Kentucky,2026-11-28T17:00:00Z,,False
+6604099,401856801,completed,unchanged listing,Utah St.,Utah,final,2026-09-19T19:30:00+00:00,Utah St.,Utah,2026-09-19T19:30:00+00:00,Utah State,Utah,2026-09-19T19:30:00Z,,False
+6604100,401856833,completed,unchanged listing,Utah,Colorado,final,2026-10-18T02:15:00+00:00,Utah,Colorado,2026-10-18T02:15:00+00:00,Utah,Colorado,2026-10-18T02:15:00Z,,False
+6604101,401856848,completed,unchanged listing,Utah,Cincinnati,final,2026-10-31T19:45:00+00:00,Utah,Cincinnati,2026-10-31T19:45:00+00:00,Utah,Cincinnati,2026-10-31T19:45:00Z,,False
+6604102,401856849,completed,unchanged listing,BYU,Utah,final,2026-11-07T17:00:00+00:00,BYU,Utah,2026-11-07T17:00:00+00:00,BYU,Utah,2026-11-07T17:00:00Z,,False
+6604103,401856864,completed,unchanged listing,Utah,Arizona,final,2026-11-15T03:30:00+00:00,Utah,Arizona,2026-11-15T03:30:00+00:00,Utah,Arizona,2026-11-15T03:30:00Z,,False
+6604104,401856872,completed,unchanged listing,Utah,TCU,final,2026-11-22T02:00:00+00:00,Utah,TCU,2026-11-22T02:00:00+00:00,Utah,TCU,2026-11-22T02:00:00Z,,False
+6604105,401856880,completed,unchanged listing,West Virginia,Utah,final,2026-11-28T02:00:00+00:00,West Virginia,Utah,2026-11-28T02:00:00+00:00,West Virginia,Utah,2026-11-28T02:00:00Z,,False
+6604106,401858201,completed,unchanged listing,Hawaii,Stanford,final,2026-08-29T23:00:00+00:00,Hawaii,Stanford,2026-08-29T23:00:00+00:00,Hawai'i,Stanford,2026-08-29T23:00:00Z,,False
+6604107,401858206,completed,unchanged listing,Miami (FL),Stanford,final,2026-09-05T01:00:00+00:00,Miami (FL),Stanford,2026-09-05T01:00:00+00:00,Miami,Stanford,2026-09-05T01:00:00Z,,False
+6604108,401858240,completed,unchanged listing,Georgia Tech,Stanford,final,2026-09-27T02:30:00+00:00,Georgia Tech,Stanford,2026-09-27T02:30:00+00:00,Georgia Tech,Stanford,2026-09-27T02:30:00Z,,False
+6604109,401858251,completed,unchanged listing,Stanford,Wake Forest,final,2026-10-03T16:00:00+00:00,Stanford,Wake Forest,2026-10-03T16:00:00+00:00,Stanford,Wake Forest,2026-10-03T16:00:00Z,,False
+6604110,401858257,completed,unchanged listing,Stanford,Notre Dame,final,2026-10-10T19:30:00+00:00,Stanford,Notre Dame,2026-10-10T19:30:00+00:00,Stanford,Notre Dame,2026-10-10T19:30:00Z,,False
+6604111,401858272,completed,unchanged listing,NC State,Stanford,final,2026-10-24T02:30:00+00:00,NC State,Stanford,2026-10-24T02:30:00+00:00,NC State,Stanford,2026-10-24T02:30:00Z,,False
+6604112,401858283,completed,unchanged listing,Stanford,Louisville,final,2026-10-31T19:15:00+00:00,Stanford,Louisville,2026-10-31T19:15:00+00:00,Stanford,Louisville,2026-10-31T19:15:00Z,,False
+6604113,401858308,completed,unchanged listing,Stanford,California,final,2026-11-22T00:30:00+00:00,Stanford,California,2026-11-22T00:30:00+00:00,Stanford,California,2026-11-22T00:30:00Z,,False
+6604114,401858316,completed,unchanged listing,SMU,Stanford,final,2026-11-28T20:30:00+00:00,SMU,Stanford,2026-11-28T20:30:00+00:00,SMU,Stanford,2026-11-28T20:30:00Z,,False
+6604115,401858438,completed,unchanged listing,Wisconsin,Notre Dame,final,2026-09-06T23:30:00+00:00,Wisconsin,Notre Dame,2026-09-06T23:30:00+00:00,Wisconsin,Notre Dame,2026-09-06T23:30:00Z,,False
+6604116,401859185,completed,unchanged listing,Notre Dame,Navy,final,2026-10-31T16:00:00+00:00,Notre Dame,Navy,2026-10-31T16:00:00+00:00,Notre Dame,Navy,2026-10-31T16:00:00Z,,False
+6604117,401858210,completed,unchanged listing,UCLA,California,final,2026-09-06T02:30:00+00:00,UCLA,California,2026-09-06T02:30:00+00:00,UCLA,California,2026-09-06T02:30:00Z,,False
+6604118,401858443,completed,unchanged listing,San Diego St.,UCLA,final,2026-09-12T23:15:00+00:00,San Diego St.,UCLA,2026-09-12T23:15:00+00:00,San Diego State,UCLA,2026-09-12T23:15:00Z,,False
+6604119,401858458,completed,unchanged listing,Purdue,UCLA,final,2026-09-20T03:00:00+00:00,Purdue,UCLA,2026-09-20T03:00:00+00:00,Purdue,UCLA,2026-09-20T03:00:00Z,,False
+6604120,401858484,completed,unchanged listing,UCLA,Oregon,final,2026-10-10T19:30:00+00:00,UCLA,Oregon,2026-10-10T19:30:00+00:00,UCLA,Oregon,2026-10-10T19:30:00Z,,False
+6604121,401858494,completed,unchanged listing,Wisconsin,UCLA,final,2026-10-17T23:30:00+00:00,Wisconsin,UCLA,2026-10-17T23:30:00+00:00,Wisconsin,UCLA,2026-10-17T23:30:00Z,,False
+6604122,401858499,completed,unchanged listing,Michigan St.,UCLA,final,2026-10-24T19:30:00+00:00,Michigan St.,UCLA,2026-10-24T19:30:00+00:00,Michigan State,UCLA,2026-10-24T19:30:00Z,,False
+6604123,401858508,completed,unchanged listing,Nevada,UCLA,final,2026-10-31T20:15:00+00:00,Nevada,UCLA,2026-10-31T20:15:00+00:00,Nevada,UCLA,2026-10-31T20:15:00Z,,False
+6604124,401858528,completed,unchanged listing,UCLA,Michigan,final,2026-11-21T20:30:00+00:00,UCLA,Michigan,2026-11-21T20:30:00+00:00,UCLA,Michigan,2026-11-21T20:30:00Z,,False
+6604125,401858543,completed,unchanged listing,Southern California,UCLA,final,2026-11-28T20:30:00+00:00,Southern California,UCLA,2026-11-28T20:30:00+00:00,USC,UCLA,2026-11-28T20:30:00Z,,False
+6604126,401856663,completed,unchanged listing,Ark.-Pine Bluff,Missouri,final,2026-09-04T00:00:00+00:00,Ark.-Pine Bluff,Missouri,2026-09-04T00:00:00+00:00,Arkansas-Pine Bluff,Missouri,2026-09-04T00:00:00Z,,False
+6604127,401864577,completed,unchanged listing,Jacksonville St.,North Dakota St.,final,2026-08-29T21:30:00+00:00,Jacksonville St.,North Dakota St.,2026-08-29T21:30:00+00:00,Jacksonville State,North Dakota State,2026-08-29T21:30:00Z,,False
+6604128,401864515,completed,unchanged listing,Wyoming,North Dakota St.,final,2026-10-03T19:30:00+00:00,Wyoming,North Dakota St.,2026-10-03T19:30:00+00:00,Wyoming,North Dakota State,2026-10-03T19:30:00Z,,False
+6604129,401864518,completed,unchanged listing,North Dakota St.,UNLV,final,2026-10-10T23:00:00+00:00,North Dakota St.,UNLV,2026-10-10T23:00:00+00:00,North Dakota State,UNLV,2026-10-10T23:00:00Z,,False
+6604130,401864520,completed,unchanged listing,Nevada,North Dakota St.,final,2026-10-17T23:00:00+00:00,Nevada,North Dakota St.,2026-10-17T23:00:00+00:00,Nevada,North Dakota State,2026-10-17T23:00:00Z,,False
+6604131,401864527,completed,unchanged listing,North Dakota St.,New Mexico,final,2026-10-25T02:00:00+00:00,North Dakota St.,New Mexico,2026-10-25T02:00:00+00:00,North Dakota State,New Mexico,2026-10-25T02:00:00Z,,False
+6604132,401864537,completed,unchanged listing,North Dakota St.,Hawaii,final,2026-11-15T04:00:00+00:00,North Dakota St.,Hawaii,2026-11-15T04:00:00+00:00,North Dakota State,Hawai'i,2026-11-15T04:00:00Z,,False
+6604133,401864543,completed,unchanged listing,NIU,North Dakota St.,final,2026-11-21T21:00:00+00:00,NIU,North Dakota St.,2026-11-21T21:00:00+00:00,Northern Illinois,North Dakota State,2026-11-21T21:00:00Z,,False
+6604134,401862705,completed,unchanged listing,UNLV,North Texas,final,2026-09-12T19:45:00+00:00,UNLV,North Texas,2026-09-12T19:45:00+00:00,UNLV,North Texas,2026-09-12T19:45:00Z,,False
+6604135,401862796,completed,unchanged listing,Charlotte,North Texas,final,2026-10-10T19:30:00+00:00,Charlotte,North Texas,2026-10-10T19:30:00+00:00,Charlotte,North Texas,2026-10-10T19:30:00Z,,False
+6604136,401862812,completed,unchanged listing,Fla. Atlantic,North Texas,final,2026-10-29T23:30:00+00:00,Fla. Atlantic,North Texas,2026-10-29T23:30:00+00:00,Florida Atlantic,North Texas,2026-10-29T23:30:00Z,,False
+6604137,401862821,completed,unchanged listing,Rice,North Texas,final,2026-11-07T21:00:00+00:00,Rice,North Texas,2026-11-07T21:00:00+00:00,Rice,North Texas,2026-11-07T21:00:00Z,,False
+6604138,401859184,completed,unchanged listing,Rice,Notre Dame,final,2026-09-12T19:30:00+00:00,Rice,Notre Dame,2026-09-12T19:30:00+00:00,Rice,Notre Dame,2026-09-12T19:30:00Z,,False
+6604139,401858453,completed,unchanged listing,Michigan St.,Notre Dame,final,2026-09-19T23:30:00+00:00,Michigan St.,Notre Dame,2026-09-19T23:30:00+00:00,Michigan State,Notre Dame,2026-09-19T23:30:00Z,,False
+6604140,401858467,completed,unchanged listing,Notre Dame,Purdue,final,2026-09-26T18:00:00+00:00,Notre Dame,Purdue,2026-09-26T18:00:00+00:00,Notre Dame,Purdue,2026-09-26T18:00:00Z,,False
+6604141,401858250,completed,unchanged listing,Notre Dame,North Carolina,final,2026-10-03T16:00:00+00:00,Notre Dame,North Carolina,2026-10-03T16:00:00+00:00,Notre Dame,North Carolina,2026-10-03T16:00:00Z,,False
+6604142,401856809,completed,unchanged listing,Notre Dame,BYU,final,2026-10-17T23:30:00+00:00,Notre Dame,BYU,2026-10-17T23:30:00+00:00,Notre Dame,BYU,2026-10-17T23:30:00Z,,False
+6604143,401858291,completed,unchanged listing,Miami (FL),Notre Dame,final,2026-11-08T00:30:00+00:00,Miami (FL),Notre Dame,2026-11-08T00:30:00+00:00,Miami,Notre Dame,2026-11-08T00:30:00Z,,False
+6604144,401858294,completed,unchanged listing,Boston College,Notre Dame,final,2026-11-14T20:30:00+00:00,Boston College,Notre Dame,2026-11-14T20:30:00+00:00,Boston College,Notre Dame,2026-11-14T20:30:00Z,,False
+6604145,401858307,completed,unchanged listing,SMU,Notre Dame,final,2026-11-22T00:30:00+00:00,SMU,Notre Dame,2026-11-22T00:30:00+00:00,SMU,Notre Dame,2026-11-22T00:30:00Z,,False
+6604146,401858314,completed,unchanged listing,Notre Dame,Syracuse,final,2026-11-28T17:00:00+00:00,Notre Dame,Syracuse,2026-11-28T17:00:00+00:00,Notre Dame,Syracuse,2026-11-28T17:00:00Z,,False
+6604147,401858475,completed,unchanged listing,Maryland,Nebraska,final,2026-10-03T20:00:00+00:00,Maryland,Nebraska,2026-10-03T20:00:00+00:00,Maryland,Nebraska,2026-10-03T20:00:00Z,,False
+6604148,401858483,completed,unchanged listing,Maryland,Ohio St.,final,2026-10-10T20:15:00+00:00,Maryland,Ohio St.,2026-10-10T20:15:00+00:00,Maryland,Ohio State,2026-10-10T20:15:00Z,,False
+6604149,401858489,completed,unchanged listing,Rutgers,Maryland,final,2026-10-17T16:30:00+00:00,Rutgers,Maryland,2026-10-17T16:30:00+00:00,Rutgers,Maryland,2026-10-17T16:30:00Z,,False
+6604150,401858515,completed,unchanged listing,Maryland,Purdue,final,2026-11-07T17:30:00+00:00,Maryland,Purdue,2026-11-07T17:30:00+00:00,Maryland,Purdue,2026-11-07T17:30:00Z,,False
+6604151,401858520,completed,unchanged listing,Wisconsin,Maryland,final,2026-11-14T17:00:00+00:00,Wisconsin,Maryland,2026-11-14T17:00:00+00:00,Wisconsin,Maryland,2026-11-14T17:00:00Z,,False
+6604152,401858534,completed,unchanged listing,Maryland,Southern California,final,2026-11-21T23:15:00+00:00,Maryland,Southern California,2026-11-21T23:15:00+00:00,Maryland,USC,2026-11-21T23:15:00Z,,False
+6604153,401858223,completed,unchanged listing,UC Davis,SMU,final,2026-09-12T20:00:00+00:00,UC Davis,SMU,2026-09-12T20:00:00+00:00,UC Davis,SMU,2026-09-12T20:00:00Z,,False
+6604154,401858230,completed,unchanged listing,SMU,Louisville,final,2026-09-19T19:30:00+00:00,SMU,Louisville,2026-09-19T19:30:00+00:00,SMU,Louisville,2026-09-19T19:30:00Z,,False
+6604155,401858241,completed,unchanged listing,Missouri St.,SMU,final,2026-09-27T01:00:00+00:00,Missouri St.,SMU,2026-09-27T01:00:00+00:00,Missouri State,SMU,2026-09-27T01:00:00Z,,False
+6604156,401858246,completed,unchanged listing,Boston College,SMU,final,2026-10-03T16:00:00+00:00,Boston College,SMU,2026-10-03T16:00:00+00:00,Boston College,SMU,2026-10-03T16:00:00Z,,False
+6604157,401858270,completed,unchanged listing,California,SMU,final,2026-10-24T16:00:00+00:00,California,SMU,2026-10-24T16:00:00+00:00,California,SMU,2026-10-24T16:00:00Z,,False
+6604158,401858278,completed,unchanged listing,SMU,Syracuse,final,2026-10-31T16:00:00+00:00,SMU,Syracuse,2026-10-31T16:00:00+00:00,SMU,Syracuse,2026-10-31T16:00:00Z,,False
+6604159,401858301,completed,unchanged listing,Wake Forest,SMU,final,2026-11-14T17:00:00+00:00,Wake Forest,SMU,2026-11-14T17:00:00+00:00,Wake Forest,SMU,2026-11-14T17:00:00Z,,False
+6604160,401866627,completed,unchanged listing,Maine,App State,final,2026-09-05T19:30:00+00:00,Maine,App State,2026-09-05T19:30:00+00:00,Maine,App State,2026-09-05T19:30:00Z,,False
+6604161,401858227,completed,unchanged listing,Maine,Boston College,final,2026-09-19T18:00:00+00:00,Maine,Boston College,2026-09-19T18:00:00+00:00,Maine,Boston College,2026-09-19T18:00:00Z,,False
+6604162,401860879,completed,unchanged listing,Portland St.,San Diego St.,final,2026-09-06T01:30:00+00:00,Portland St.,San Diego St.,2026-09-06T01:30:00+00:00,Portland State,San Diego State,2026-09-06T01:30:00Z,,False
+6604163,401858455,completed,unchanged listing,Portland St.,Oregon,final,2026-09-19T02:30:00+00:00,Portland St.,Oregon,2026-09-19T02:30:00+00:00,Portland State,Oregon,2026-09-19T02:30:00Z,,False
+6604164,401864432,completed,unchanged listing,Western Ky.,Nevada,final,2026-09-06T02:30:00+00:00,Western Ky.,Nevada,2026-09-06T02:30:00+00:00,Western Kentucky,Nevada,2026-09-06T02:30:00Z,,False
+6604165,401856673,completed,unchanged listing,Western Ky.,Georgia,final,2026-09-12T16:45:00+00:00,Western Ky.,Georgia,2026-09-12T16:45:00+00:00,Western Kentucky,Georgia,2026-09-12T16:45:00Z,,False
+6604166,401870745,completed,unchanged listing,Mercyhurst,Western Ky.,final,2026-09-26T23:00:00+00:00,Mercyhurst,Western Ky.,2026-09-26T23:00:00+00:00,Mercyhurst,Western Kentucky,2026-09-26T23:00:00Z,,False
+6604167,401871049,completed,unchanged listing,Western Ky.,New Mexico St.,final,2026-10-02T00:00:00+00:00,Western Ky.,New Mexico St.,2026-10-02T00:00:00+00:00,Western Kentucky,New Mexico State,2026-10-02T00:00:00Z,,False
+6604168,401871052,completed,unchanged listing,Missouri St.,Western Ky.,final,2026-10-08T23:00:00+00:00,Missouri St.,Western Ky.,2026-10-08T23:00:00+00:00,Missouri State,Western Kentucky,2026-10-08T23:00:00Z,,False
+6604169,401871076,completed,unchanged listing,Western Ky.,Middle Tenn.,final,2026-11-07T20:30:00+00:00,Western Ky.,Middle Tenn.,2026-11-07T20:30:00+00:00,Western Kentucky,Middle Tennessee,2026-11-07T20:30:00Z,,False
+6604170,401870752,completed,unchanged listing,Jacksonville St.,Western Ky.,final,2026-11-14T20:30:00+00:00,Jacksonville St.,Western Ky.,2026-11-14T20:30:00+00:00,Jacksonville State,Western Kentucky,2026-11-14T20:30:00Z,,False
+6604171,401871080,completed,unchanged listing,Western Ky.,Liberty,final,2026-11-21T18:00:00+00:00,Western Ky.,Liberty,2026-11-21T18:00:00+00:00,Western Kentucky,Liberty,2026-11-21T18:00:00Z,,False
+6604172,401870804,completed,unchanged listing,Kennesaw St.,Western Ky.,final,2026-11-28T18:00:00+00:00,Kennesaw St.,Western Ky.,2026-11-28T18:00:00+00:00,Kennesaw State,Western Kentucky,2026-11-28T18:00:00Z,,False
+6604173,401868316,completed,unchanged listing,Southeastern La.,South Alabama,final,2026-09-05T23:00:00+00:00,Southeastern La.,South Alabama,2026-09-05T23:00:00+00:00,SE Louisiana,South Alabama,2026-09-05T23:00:00Z,,False
+6604174,401860892,completed,unchanged listing,UIW,Texas St.,final,2026-09-26T22:00:00+00:00,UIW,Texas St.,2026-09-26T22:00:00+00:00,Incarnate Word,Texas State,2026-09-26T22:00:00Z,,False
+6604175,401858228,completed,unchanged listing,Mercer,Georgia Tech,final,2026-09-19T16:00:00+00:00,Mercer,Georgia Tech,2026-09-19T16:00:00+00:00,Mercer,Georgia Tech,2026-09-19T16:00:00Z,,False
+6604176,401866418,completed,unchanged listing,Jacksonville St.,Ohio,final,2026-09-12T22:00:00+00:00,Jacksonville St.,Ohio,2026-09-12T22:00:00+00:00,Jacksonville State,Ohio,2026-09-12T22:00:00Z,,False
+6604177,401871048,completed,unchanged listing,Middle Tenn.,Jacksonville St.,final,2026-09-26T23:00:00+00:00,Middle Tenn.,Jacksonville St.,2026-09-26T23:00:00+00:00,Middle Tennessee,Jacksonville State,2026-09-26T23:00:00Z,,False
+6604178,401871057,completed,unchanged listing,Jacksonville St.,New Mexico St.,final,2026-10-29T00:00:00+00:00,Jacksonville St.,New Mexico St.,2026-10-29T00:00:00+00:00,Jacksonville State,New Mexico State,2026-10-29T00:00:00Z,,False
+6604179,401871079,completed,unchanged listing,Missouri St.,Jacksonville St.,final,2026-11-21T19:00:00+00:00,Missouri St.,Jacksonville St.,2026-11-21T19:00:00+00:00,Missouri State,Jacksonville State,2026-11-21T19:00:00Z,,False
+6604180,401862777,completed,unchanged listing,Delaware St.,South Fla.,final,2026-09-19T23:00:00+00:00,Delaware St.,South Fla.,2026-09-19T23:00:00+00:00,Delaware State,South Florida,2026-09-19T23:00:00Z,,False
+6604181,401862694,completed,unchanged listing,The Citadel,Charlotte,final,2026-09-05T19:30:00+00:00,The Citadel,Charlotte,2026-09-05T19:30:00+00:00,The Citadel,Charlotte,2026-09-05T19:30:00Z,,False
+6604182,401856725,completed,unchanged listing,The Citadel,Texas A&M,final,2026-10-17T17:00:00+00:00,The Citadel,Texas A&M,2026-10-17T17:00:00+00:00,The Citadel,Texas A&M,2026-10-17T17:00:00Z,,False
+6604183,401856668,completed,unchanged listing,Missouri St.,Texas A&M,final,2026-09-05T23:00:00+00:00,Missouri St.,Texas A&M,2026-09-05T23:00:00+00:00,Missouri State,Texas A&M,2026-09-05T23:00:00Z,,False
+6604184,401871047,completed,unchanged listing,Marshall,Missouri St.,final,2026-09-19T22:30:00+00:00,Marshall,Missouri St.,2026-09-19T22:30:00+00:00,Marshall,Missouri State,2026-09-19T22:30:00Z,,False
+6604185,401871054,completed,unchanged listing,Kennesaw St.,Missouri St.,final,2026-10-14T23:30:00+00:00,Kennesaw St.,Missouri St.,2026-10-14T23:30:00+00:00,Kennesaw State,Missouri State,2026-10-14T23:30:00Z,,False
+6604186,401870796,completed,unchanged listing,New Mexico St.,Missouri St.,final,2026-11-14T20:00:00+00:00,New Mexico St.,Missouri St.,2026-11-14T20:00:00+00:00,New Mexico State,Missouri State,2026-11-14T20:00:00Z,,False
+6604187,401871063,completed,unchanged listing,Liberty,Missouri St.,final,2026-11-28T19:00:00+00:00,Liberty,Missouri St.,2026-11-28T19:00:00+00:00,Liberty,Missouri State,2026-11-28T19:00:00Z,,False
+6604188,401856679,completed,unchanged listing,Oklahoma,Michigan,final,2026-09-12T16:00:00+00:00,Oklahoma,Michigan,2026-09-12T16:00:00+00:00,Oklahoma,Michigan,2026-09-12T16:00:00Z,,False
+6604189,401856690,completed,unchanged listing,New Mexico,Oklahoma,final,2026-09-19T23:30:00+00:00,New Mexico,Oklahoma,2026-09-19T23:30:00+00:00,New Mexico,Oklahoma,2026-09-19T23:30:00Z,,False
+6604190,401856700,completed,unchanged listing,Oklahoma,Georgia,final,2026-09-26T19:30:00+00:00,Oklahoma,Georgia,2026-09-26T19:30:00+00:00,Oklahoma,Georgia,2026-09-26T19:30:00Z,,False
+6604191,401856717,completed,unchanged listing,Texas,Oklahoma,final,2026-10-10T19:30:00+00:00,Texas,Oklahoma,2026-10-10T19:30:00+00:00,Texas,Oklahoma,2026-10-10T19:30:00Z,,False
+6604192,401856730,completed,unchanged listing,Oklahoma,Mississippi St.,final,2026-10-24T19:30:00+00:00,Oklahoma,Mississippi St.,2026-10-24T19:30:00+00:00,Oklahoma,Mississippi State,2026-10-24T19:30:00Z,,False
+6604193,401856887,completed,unchanged listing,Ole Miss,Oklahoma,final,2026-11-15T18:00:00+00:00,Ole Miss,Oklahoma,2026-11-15T18:00:00+00:00,Ole Miss,Oklahoma,2026-11-15T18:00:00Z,,False
+6604194,401856752,completed,unchanged listing,Texas A&M,Oklahoma,final,2026-11-21T20:45:00+00:00,Texas A&M,Oklahoma,2026-11-21T20:45:00+00:00,Texas A&M,Oklahoma,2026-11-21T20:45:00Z,,False
+6604195,401856763,completed,unchanged listing,Oklahoma,Missouri,final,2026-11-28T21:15:00+00:00,Oklahoma,Missouri,2026-11-28T21:15:00+00:00,Oklahoma,Missouri,2026-11-28T21:15:00Z,,False
+6604196,401860878,completed,unchanged listing,Wyoming,Colorado St.,final,2026-09-05T22:00:00+00:00,Wyoming,Colorado St.,2026-09-05T22:00:00+00:00,Wyoming,Colorado State,2026-09-05T22:00:00Z,,False
+6604197,401856795,completed,unchanged listing,BYU,Colorado St.,final,2026-09-19T23:30:00+00:00,BYU,Colorado St.,2026-09-19T23:30:00+00:00,BYU,Colorado State,2026-09-19T23:30:00Z,,False
+6604198,401860896,completed,unchanged listing,Colorado St.,UTSA,final,2026-09-26T16:00:00+00:00,Colorado St.,UTSA,2026-09-26T16:00:00+00:00,Colorado State,UTSA,2026-09-26T16:00:00Z,,False
+6604199,401860899,completed,unchanged listing,Oregon St.,Colorado St.,final,2026-10-03T22:00:00+00:00,Oregon St.,Colorado St.,2026-10-03T22:00:00+00:00,Oregon State,Colorado State,2026-10-03T22:00:00Z,,False
+6604200,401860923,completed,unchanged listing,Colorado St.,Texas St.,final,2026-10-16T00:00:00+00:00,Colorado St.,Texas St.,2026-10-16T00:00:00+00:00,Colorado State,Texas State,2026-10-16T00:00:00Z,,False
+6604201,401860905,completed,unchanged listing,San Diego St.,Colorado St.,final,2026-10-24T22:30:00+00:00,San Diego St.,Colorado St.,2026-10-24T22:30:00+00:00,San Diego State,Colorado State,2026-10-24T22:30:00Z,,False
+6604202,401860910,completed,unchanged listing,Colorado St.,Utah St.,final,2026-10-31T19:30:00+00:00,Colorado St.,Utah St.,2026-10-31T19:30:00+00:00,Colorado State,Utah State,2026-10-31T19:30:00Z,,False
+6604203,401860911,completed,unchanged listing,Boise St.,Colorado St.,final,2026-11-07T23:00:00+00:00,Boise St.,Colorado St.,2026-11-07T23:00:00+00:00,Boise State,Colorado State,2026-11-07T23:00:00Z,,False
+6604204,401860917,completed,unchanged listing,Colorado St.,Washington St.,final,2026-11-15T03:30:00+00:00,Colorado St.,Washington St.,2026-11-15T03:30:00+00:00,Colorado State,Washington State,2026-11-15T03:30:00Z,,False
+6604205,401860918,completed,unchanged listing,Colorado St.,Fresno St.,final,2026-11-22T00:30:00+00:00,Colorado St.,Fresno St.,2026-11-22T00:30:00+00:00,Colorado State,Fresno State,2026-11-22T00:30:00Z,,False
+6604206,401864497,completed,unchanged listing,UNLV,Hawaii,final,2026-09-06T02:00:00+00:00,UNLV,Hawaii,2026-09-06T02:00:00+00:00,UNLV,Hawai'i,2026-09-06T02:00:00Z,,False
+6604207,401864578,completed,unchanged listing,New Mexico St.,Hawaii,final,2026-09-14T03:59:00+00:00,New Mexico St.,Hawaii,2026-09-14T03:59:00+00:00,New Mexico State,Hawai'i,2026-09-13T04:00:00Z,,False
+6604208,401864510,completed,unchanged listing,Hawaii,Wyoming,final,2026-09-26T19:00:00+00:00,Hawaii,Wyoming,2026-09-26T19:00:00+00:00,Hawai'i,Wyoming,2026-09-26T19:00:00Z,,False
+6604209,401856808,completed,unchanged listing,Hawaii,Arizona St.,final,2026-10-11T02:30:00+00:00,Hawaii,Arizona St.,2026-10-11T02:30:00+00:00,Hawai'i,Arizona State,2026-10-11T02:30:00Z,,False
+6604210,401864521,completed,unchanged listing,New Mexico,Hawaii,final,2026-10-18T02:30:00+00:00,New Mexico,Hawaii,2026-10-18T02:30:00+00:00,New Mexico,Hawai'i,2026-10-18T02:30:00Z,,False
+6604211,401864541,completed,unchanged listing,Hawaii,Nevada,final,2026-11-22T03:30:00+00:00,Hawaii,Nevada,2026-11-22T03:30:00+00:00,Hawai'i,Nevada,2026-11-22T03:30:00Z,,False
+6604212,401862710,completed,unchanged listing,East Carolina,Old Dominion,final,2026-09-19T22:00:00+00:00,East Carolina,Old Dominion,2026-09-19T22:00:00+00:00,East Carolina,Old Dominion,2026-09-19T22:00:00Z,,False
+6604213,401869843,completed,unchanged listing,Old Dominion,App State,final,2026-10-10T17:00:00+00:00,Old Dominion,App State,2026-10-10T17:00:00+00:00,Old Dominion,App State,2026-10-10T17:00:00Z,,False
+6604214,401871093,completed,unchanged listing,Old Dominion,Louisiana Tech,final,2026-10-24T21:00:00+00:00,Old Dominion,Louisiana Tech,2026-10-24T21:00:00+00:00,Old Dominion,Louisiana Tech,2026-10-24T21:00:00Z,,False
+6604215,401871096,completed,unchanged listing,Marshall,Old Dominion,final,2026-10-31T17:00:00+00:00,Marshall,Old Dominion,2026-10-31T17:00:00+00:00,Marshall,Old Dominion,2026-10-31T17:00:00Z,,False
+6604216,401869945,completed,unchanged listing,Old Dominion,Coastal Carolina,final,2026-11-07T18:00:00+00:00,Old Dominion,Coastal Carolina,2026-11-07T18:00:00+00:00,Old Dominion,Coastal Carolina,2026-11-07T18:00:00Z,,False
+6604217,401861968,completed,unchanged listing,Old Dominion,UConn,final,2026-11-21T20:30:00+00:00,Old Dominion,UConn,2026-11-21T20:30:00+00:00,Old Dominion,UConn,2026-11-21T20:30:00Z,,False
+6604218,401856667,completed,unchanged listing,Texas St.,Texas,final,2026-09-05T19:30:00+00:00,Texas St.,Texas,2026-09-05T19:30:00+00:00,Texas State,Texas,2026-09-05T19:30:00Z,,False
+6604219,401860884,completed,unchanged listing,UTSA,Texas St.,final,2026-09-12T19:30:00+00:00,UTSA,Texas St.,2026-09-12T19:30:00+00:00,UTSA,Texas State,2026-09-12T19:30:00Z,,False
+6604220,401860889,completed,unchanged listing,North Texas,Texas St.,final,2026-09-19T16:00:00+00:00,North Texas,Texas St.,2026-09-19T16:00:00+00:00,North Texas,Texas State,2026-09-19T16:00:00Z,,False
+6604221,401860900,completed,unchanged listing,Texas St.,San Diego St.,final,2026-10-04T02:30:00+00:00,Texas St.,San Diego St.,2026-10-04T02:30:00+00:00,Texas State,San Diego State,2026-10-04T02:30:00Z,,False
+6604222,401860906,completed,unchanged listing,Utah St.,Texas St.,final,2026-10-24T23:30:00+00:00,Utah St.,Texas St.,2026-10-24T23:30:00+00:00,Utah State,Texas State,2026-10-24T23:30:00Z,,False
+6604223,401860908,completed,unchanged listing,Texas St.,Boise St.,final,2026-11-01T02:00:00+00:00,Texas St.,Boise St.,2026-11-01T02:00:00+00:00,Texas State,Boise State,2026-11-01T02:00:00Z,,False
+6604224,401860912,completed,unchanged listing,Texas St.,Oregon St.,final,2026-11-08T03:30:00+00:00,Texas St.,Oregon St.,2026-11-08T03:30:00+00:00,Texas State,Oregon State,2026-11-08T03:30:00Z,,False
+6604225,401860916,completed,unchanged listing,Fresno St.,Texas St.,final,2026-11-14T21:00:00+00:00,Fresno St.,Texas St.,2026-11-14T21:00:00+00:00,Fresno State,Texas State,2026-11-14T21:00:00Z,,False
+6604226,401860920,completed,unchanged listing,Washington St.,Texas St.,final,2026-11-21T23:00:00+00:00,Washington St.,Texas St.,2026-11-21T23:00:00+00:00,Washington State,Texas State,2026-11-21T23:00:00Z,,False
+6604227,401858222,completed,unchanged listing,Richmond,NC State,final,2026-09-11T23:00:00+00:00,Richmond,NC State,2026-09-11T23:00:00+00:00,Richmond,NC State,2026-09-11T23:00:00Z,,False
+6604228,401856771,completed,unchanged listing,Nicholls,Kansas St.,final,2026-09-05T23:00:00+00:00,Nicholls,Kansas St.,2026-09-05T23:00:00+00:00,Nicholls,Kansas State,2026-09-05T23:00:00Z,,False
+6604229,401856781,completed,unchanged listing,Washington St.,Kansas St.,final,2026-09-12T16:00:00+00:00,Washington St.,Kansas St.,2026-09-12T16:00:00+00:00,Washington State,Kansas State,2026-09-12T16:00:00Z,,False
+6604230,401856814,completed,unchanged listing,Kansas St.,Cincinnati,final,2026-09-26T23:00:00+00:00,Kansas St.,Cincinnati,2026-09-26T23:00:00+00:00,Kansas State,Cincinnati,2026-09-26T23:00:00Z,,False
+6604231,401856839,completed,unchanged listing,Kansas St.,Arizona St.,final,2026-10-24T19:45:00+00:00,Kansas St.,Arizona St.,2026-10-24T19:45:00+00:00,Kansas State,Arizona State,2026-10-24T19:45:00Z,,False
+6604232,401856846,completed,unchanged listing,Kansas St.,Colorado,final,2026-10-31T18:00:00+00:00,Kansas St.,Colorado,2026-10-31T18:00:00+00:00,Kansas State,Colorado,2026-10-31T18:00:00Z,,False
+6604233,401856862,completed,unchanged listing,Kansas St.,TCU,final,2026-11-14T19:00:00+00:00,Kansas St.,TCU,2026-11-14T19:00:00+00:00,Kansas State,TCU,2026-11-14T19:00:00Z,,False
+6604234,401856865,completed,unchanged listing,Arizona,Kansas St.,final,2026-11-22T00:00:00+00:00,Arizona,Kansas St.,2026-11-22T00:00:00+00:00,Arizona,Kansas State,2026-11-22T00:00:00Z,,False
+6604235,401866409,completed,unchanged listing,UAlbany,Buffalo,final,2026-09-03T23:00:00+00:00,UAlbany,Buffalo,2026-09-03T23:00:00+00:00,UAlbany,Buffalo,2026-09-03T23:00:00Z,,False
+6604236,401862703,completed,unchanged listing,Navy,Fla. Atlantic,final,2026-09-12T23:30:00+00:00,Navy,Fla. Atlantic,2026-09-12T23:30:00+00:00,Navy,Florida Atlantic,2026-09-12T23:30:00Z,,False
+6604237,401862804,completed,unchanged listing,Navy,UTSA,final,2026-10-18T00:00:00+00:00,Navy,UTSA,2026-10-18T00:00:00+00:00,Navy,UTSA,2026-10-18T00:00:00Z,,False
+6604238,401862810,completed,unchanged listing,North Texas,Navy,final,2026-10-24T19:30:00+00:00,North Texas,Navy,2026-10-24T19:30:00+00:00,North Texas,Navy,2026-10-24T19:30:00Z,,False
+6604239,401862820,completed,unchanged listing,Temple,Navy,final,2026-11-07T20:30:00+00:00,Temple,Navy,2026-11-07T20:30:00+00:00,Temple,Navy,2026-11-07T20:30:00Z,,False
+6604240,401862842,completed,unchanged listing,Navy,Charlotte,final,2026-11-28T17:00:00+00:00,Navy,Charlotte,2026-11-28T17:00:00+00:00,Navy,Charlotte,2026-11-28T17:00:00Z,,False
+6604241,401866419,completed,unchanged listing,Central Conn. St.,Toledo,final,2026-09-12T19:30:00+00:00,Central Conn. St.,Toledo,2026-09-12T19:30:00+00:00,Central Connecticut,Toledo,2026-09-12T19:30:00Z,,False
+6604242,401862774,completed,unchanged listing,Temple,Toledo,final,2026-09-19T19:00:00+00:00,Temple,Toledo,2026-09-19T19:00:00+00:00,Temple,Toledo,2026-09-19T19:00:00Z,,False
+6604243,401860893,completed,unchanged listing,San Diego St.,Toledo,final,2026-09-26T16:00:00+00:00,San Diego St.,Toledo,2026-09-26T16:00:00+00:00,San Diego State,Toledo,2026-09-26T16:00:00Z,,False
+6604244,401866437,completed,unchanged listing,Buffalo,Toledo,final,2026-10-10T19:30:00+00:00,Buffalo,Toledo,2026-10-10T19:30:00+00:00,Buffalo,Toledo,2026-10-10T19:30:00Z,,False
+6604245,401866468,completed,unchanged listing,Bowling Green,Toledo,final,2026-11-21T00:30:00+00:00,Bowling Green,Toledo,2026-11-21T00:30:00+00:00,Bowling Green,Toledo,2026-11-21T00:30:00Z,,False
+6604246,401866428,completed,unchanged listing,Stonehill,Ohio,final,2026-09-26T19:30:00+00:00,Stonehill,Ohio,2026-09-26T19:30:00+00:00,Stonehill,Ohio,2026-09-26T19:30:00Z,,False
+6604247,401861964,completed,unchanged listing,UConn,Temple,final,2026-10-10T19:45:00+00:00,UConn,Temple,2026-10-10T19:45:00+00:00,UConn,Temple,2026-10-10T19:45:00Z,,False
+6604248,401862792,completed,unchanged listing,Temple,South Fla.,final,2026-10-03T23:30:00+00:00,Temple,South Fla.,2026-10-03T23:30:00+00:00,Temple,South Florida,2026-10-03T23:30:00Z,,False
+6604249,401862803,completed,unchanged listing,Charlotte,Temple,final,2026-10-17T17:00:00+00:00,Charlotte,Temple,2026-10-17T17:00:00+00:00,Charlotte,Temple,2026-10-17T17:00:00Z,,False
+6604250,401862815,completed,unchanged listing,Temple,East Carolina,final,2026-10-31T19:00:00+00:00,Temple,East Carolina,2026-10-31T19:00:00+00:00,Temple,East Carolina,2026-10-31T19:00:00Z,,False
+6604251,401862830,completed,unchanged listing,Rice,Temple,final,2026-11-20T00:30:00+00:00,Rice,Temple,2026-11-20T00:30:00+00:00,Rice,Temple,2026-11-20T00:30:00Z,,False
+6604252,401856777,completed,unchanged listing,Boston College,Cincinnati,final,2026-09-05T19:30:00+00:00,Boston College,Cincinnati,2026-09-05T19:30:00+00:00,Boston College,Cincinnati,2026-09-05T19:30:00Z,,False
+6604253,401856797,completed,unchanged listing,Miami (OH),Cincinnati,final,2026-09-19T19:30:00+00:00,Miami (OH),Cincinnati,2026-09-19T19:30:00+00:00,Miami (OH),Cincinnati,2026-09-19T19:30:00Z,,False
+6604254,401856820,completed,unchanged listing,Cincinnati,Arizona,final,2026-10-04T03:00:00+00:00,Cincinnati,Arizona,2026-10-04T03:00:00+00:00,Cincinnati,Arizona,2026-10-04T03:00:00Z,,False
+6604255,401856829,completed,unchanged listing,Cincinnati,West Virginia,final,2026-10-17T16:00:00+00:00,Cincinnati,West Virginia,2026-10-17T16:00:00+00:00,Cincinnati,West Virginia,2026-10-17T16:00:00Z,,False
+6604256,401856840,completed,unchanged listing,Texas Tech,Cincinnati,final,2026-10-24T16:00:00+00:00,Texas Tech,Cincinnati,2026-10-24T16:00:00+00:00,Texas Tech,Cincinnati,2026-10-24T16:00:00Z,,False
+6604257,401856867,completed,unchanged listing,Colorado,Cincinnati,final,2026-11-21T17:00:00+00:00,Colorado,Cincinnati,2026-11-21T17:00:00+00:00,Colorado,Cincinnati,2026-11-21T17:00:00Z,,False
+6604258,401856876,completed,unchanged listing,Cincinnati,BYU,final,2026-11-28T20:30:00+00:00,Cincinnati,BYU,2026-11-28T20:30:00+00:00,Cincinnati,BYU,2026-11-28T20:30:00Z,,False
+6604259,401856683,completed,unchanged listing,Arizona St.,Texas A&M,final,2026-09-12T16:00:00+00:00,Arizona St.,Texas A&M,2026-09-12T16:00:00+00:00,Arizona State,Texas A&M,2026-09-12T16:00:00Z,,False
+6604260,401856716,completed,unchanged listing,Texas A&M,Missouri,final,2026-10-10T16:00:00+00:00,Texas A&M,Missouri,2026-10-10T16:00:00+00:00,Texas A&M,Missouri,2026-10-10T16:00:00Z,,False
+6604261,401856727,completed,unchanged listing,Texas A&M,Alabama,final,2026-10-24T19:30:00+00:00,Texas A&M,Alabama,2026-10-24T19:30:00+00:00,Texas A&M,Alabama,2026-10-24T19:30:00Z,,False
+6604262,401856756,completed,unchanged listing,Texas,Texas A&M,final,2026-11-28T00:30:00+00:00,Texas,Texas A&M,2026-11-28T00:30:00+00:00,Texas,Texas A&M,2026-11-28T00:30:00Z,,False
+6604263,401858429,completed,unchanged listing,Toledo,Michigan St.,final,2026-09-05T00:00:00+00:00,Toledo,Michigan St.,2026-09-05T00:00:00+00:00,Toledo,Michigan State,2026-09-05T00:00:00Z,,False
+6604264,401866431,completed,unchanged listing,Toledo,Ball St.,final,2026-10-03T18:00:00+00:00,Toledo,Ball St.,2026-10-03T18:00:00+00:00,Toledo,Ball State,2026-10-03T18:00:00Z,,False
+6604265,401866444,completed,unchanged listing,Toledo,Eastern Mich.,final,2026-10-17T19:30:00+00:00,Toledo,Eastern Mich.,2026-10-17T19:30:00+00:00,Toledo,Eastern Michigan,2026-10-17T19:30:00Z,,False
+6604266,401866473,completed,unchanged listing,Toledo,Ohio,final,2026-11-27T17:00:00+00:00,Toledo,Ohio,2026-11-27T17:00:00+00:00,Toledo,Ohio,2026-11-27T17:00:00Z,,False
+6604267,401862785,completed,unchanged listing,South Fla.,Bowling Green,final,2026-09-26T21:00:00+00:00,South Fla.,Bowling Green,2026-09-26T21:00:00+00:00,South Florida,Bowling Green,2026-09-26T21:00:00Z,,False
+6604268,401862794,completed,unchanged listing,South Fla.,UTSA,final,2026-10-08T23:30:00+00:00,South Fla.,UTSA,2026-10-08T23:30:00+00:00,South Florida,UTSA,2026-10-08T23:30:00Z,,False
+6604269,401862806,completed,unchanged listing,Kent St.,South Fla.,final,2026-10-17T23:00:00+00:00,Kent St.,South Fla.,2026-10-17T23:00:00+00:00,Kent State,South Florida,2026-10-17T23:00:00Z,,False
+6604270,401862833,completed,unchanged listing,South Fla.,Fla. Atlantic,final,2026-11-21T19:30:00+00:00,South Fla.,Fla. Atlantic,2026-11-21T19:30:00+00:00,South Florida,Florida Atlantic,2026-11-21T19:30:00Z,,False
+6604271,401862818,completed,unchanged listing,South Fla.,East Carolina,final,2026-11-07T00:30:00+00:00,South Fla.,East Carolina,2026-11-07T00:30:00+00:00,South Florida,East Carolina,2026-11-07T00:30:00Z,,False
+6604272,401862700,completed,unchanged listing,UTRGV,UTSA,final,2026-09-05T19:30:00+00:00,UTRGV,UTSA,2026-09-05T19:30:00+00:00,UT Rio Grande Valley,UTSA,2026-09-05T19:30:00Z,,False
+6604273,401856693,completed,unchanged listing,UTSA,Texas,final,2026-09-20T00:00:00+00:00,UTSA,Texas,2026-09-20T00:00:00+00:00,UTSA,Texas,2026-09-20T00:00:00Z,,False
+6604274,401862788,completed,unchanged listing,UTSA,Rice,final,2026-10-03T23:00:00+00:00,UTSA,Rice,2026-10-03T23:00:00+00:00,UTSA,Rice,2026-10-03T23:00:00Z,,False
+6604275,401862817,completed,unchanged listing,UTSA,Fla. Atlantic,final,2026-11-06T00:30:00+00:00,UTSA,Fla. Atlantic,2026-11-06T00:30:00+00:00,UTSA,Florida Atlantic,2026-11-06T00:30:00Z,,False
+6604276,401862827,completed,unchanged listing,North Texas,UTSA,final,2026-11-15T02:00:00+00:00,North Texas,UTSA,2026-11-15T02:00:00+00:00,North Texas,UTSA,2026-11-15T02:00:00Z,,False
+6604277,401869941,completed,unchanged listing,Liberty,Coastal Carolina,final,2026-09-24T23:30:00+00:00,Liberty,Coastal Carolina,2026-09-24T23:30:00+00:00,Liberty,Coastal Carolina,2026-09-24T23:30:00Z,,False
+6604278,401869844,completed,unchanged listing,App State,Coastal Carolina,final,2026-10-17T00:00:00+00:00,App State,Coastal Carolina,2026-10-17T00:00:00+00:00,App State,Coastal Carolina,2026-10-17T00:00:00Z,,False
+6604279,401869943,completed,unchanged listing,Coastal Carolina,Marshall,final,2026-10-10T23:00:00+00:00,Coastal Carolina,Marshall,2026-10-10T23:00:00+00:00,Coastal Carolina,Marshall,2026-10-10T23:00:00Z,,False
+6604280,401869937,completed,unchanged listing,Arkansas St.,Coastal Carolina,final,2026-11-14T18:00:00+00:00,Arkansas St.,Coastal Carolina,2026-11-14T18:00:00+00:00,Arkansas State,Coastal Carolina,2026-11-14T18:00:00Z,,False
+6604281,401856780,completed,unchanged listing,Coastal Carolina,West Virginia,final,2026-09-05T16:00:00+00:00,Coastal Carolina,West Virginia,2026-09-05T16:00:00+00:00,Coastal Carolina,West Virginia,2026-09-05T16:00:00Z,,False
+6604282,401866410,completed,unchanged listing,Tarleton St.,Bowling Green,final,2026-09-05T16:00:00+00:00,Tarleton St.,Bowling Green,2026-09-05T16:00:00+00:00,Tarleton State,Bowling Green,2026-09-05T16:00:00Z,,False
+6604283,401858441,completed,unchanged listing,Bowling Green,Nebraska,final,2026-09-12T23:00:00+00:00,Bowling Green,Nebraska,2026-09-12T23:00:00+00:00,Bowling Green,Nebraska,2026-09-12T23:00:00Z,,False
+6604284,401866441,completed,unchanged listing,Ball St.,Bowling Green,final,2026-10-17T16:00:00+00:00,Ball St.,Bowling Green,2026-10-17T16:00:00+00:00,Ball State,Bowling Green,2026-10-17T16:00:00Z,,False
+6604285,401866448,completed,unchanged listing,Bowling Green,Buffalo,final,2026-10-24T19:30:00+00:00,Bowling Green,Buffalo,2026-10-24T19:30:00+00:00,Bowling Green,Buffalo,2026-10-24T19:30:00Z,,False
+6604286,401866459,completed,unchanged listing,Kent St.,Bowling Green,final,2026-11-11T00:00:00+00:00,Kent St.,Bowling Green,2026-11-11T00:00:00+00:00,Kent State,Bowling Green,2026-11-11T00:00:00Z,,False
+6604287,401862781,completed,unchanged listing,N.C. Central,East Carolina,final,2026-09-26T20:00:00+00:00,N.C. Central,East Carolina,2026-09-26T20:00:00+00:00,North Carolina Central,East Carolina,2026-09-26T20:00:00Z,,False
+6604288,401858433,completed,unchanged listing,Boise St.,Oregon,final,2026-09-05T19:30:00+00:00,Boise St.,Oregon,2026-09-05T19:30:00+00:00,Boise State,Oregon,2026-09-05T19:30:00Z,,False
+6604289,401860901,completed,unchanged listing,Boise St.,Fresno St.,final,2026-10-11T02:30:00+00:00,Boise St.,Fresno St.,2026-10-11T02:30:00+00:00,Boise State,Fresno State,2026-10-11T02:30:00Z,,False
+6604290,401860898,completed,unchanged listing,Utah St.,Boise St.,final,2026-10-03T23:30:00+00:00,Utah St.,Boise St.,2026-10-03T23:30:00+00:00,Utah State,Boise State,2026-10-03T23:30:00Z,,False
+6604291,401860907,completed,unchanged listing,Boise St.,Washington St.,final,2026-10-24T22:00:00+00:00,Boise St.,Washington St.,2026-10-24T22:00:00+00:00,Boise State,Washington State,2026-10-24T22:00:00Z,,False
+6604292,401860914,completed,unchanged listing,Oregon St.,Boise St.,final,2026-11-14T23:00:00+00:00,Oregon St.,Boise St.,2026-11-14T23:00:00+00:00,Oregon State,Boise State,2026-11-14T23:00:00Z,,False
+6604293,401860925,completed,unchanged listing,San Diego St.,Boise St.,final,2026-11-22T02:30:00+00:00,San Diego St.,Boise St.,2026-11-22T02:30:00+00:00,San Diego State,Boise State,2026-11-22T02:30:00Z,,False
+6604294,401856634,completed,unchanged listing,East Carolina,Alabama,final,2026-09-05T16:00:00+00:00,East Carolina,Alabama,2026-09-05T16:00:00+00:00,East Carolina,Alabama,2026-09-05T16:00:00Z,,False
+6604295,401869933,completed,unchanged listing,South Alabama,Arkansas St.,final,2026-10-08T23:30:00+00:00,South Alabama,Arkansas St.,2026-10-08T23:30:00+00:00,South Alabama,Arkansas State,2026-10-08T23:30:00Z,,False
+6604296,401864571,completed,unchanged listing,App State,East Carolina,final,2026-09-12T16:00:00+00:00,App State,East Carolina,2026-09-12T16:00:00+00:00,App State,East Carolina,2026-09-12T16:00:00Z,,False
+6604297,401862797,completed,unchanged listing,Rice,East Carolina,final,2026-10-10T17:00:00+00:00,Rice,East Carolina,2026-10-10T17:00:00+00:00,Rice,East Carolina,2026-10-10T17:00:00Z,,False
+6604298,401862825,completed,unchanged listing,East Carolina,Charlotte,final,2026-11-14T18:00:00+00:00,East Carolina,Charlotte,2026-11-14T18:00:00+00:00,East Carolina,Charlotte,2026-11-14T18:00:00Z,,False
+6604299,401862837,completed,unchanged listing,Fla. Atlantic,East Carolina,final,2026-11-28T18:00:00+00:00,Fla. Atlantic,East Carolina,2026-11-28T18:00:00+00:00,Florida Atlantic,East Carolina,2026-11-28T18:00:00Z,,False
+6604300,401856783,completed,unchanged listing,Texas Tech,Oregon St.,final,2026-09-12T23:30:00+00:00,Texas Tech,Oregon St.,2026-09-12T23:30:00+00:00,Texas Tech,Oregon State,2026-09-12T23:30:00Z,,False
+6604301,401860886,completed,unchanged listing,Montana,Oregon St.,final,2026-09-20T03:00:00+00:00,Montana,Oregon St.,2026-09-20T03:00:00+00:00,Montana,Oregon State,2026-09-20T03:00:00Z,,False
+6604302,401860902,completed,unchanged listing,San Diego St.,Oregon St.,final,2026-10-10T22:00:00+00:00,San Diego St.,Oregon St.,2026-10-10T22:00:00+00:00,San Diego State,Oregon State,2026-10-10T22:00:00Z,,False
+6604303,401860903,completed,unchanged listing,Washington St.,Oregon St.,final,2026-10-17T22:00:00+00:00,Washington St.,Oregon St.,2026-10-17T22:00:00+00:00,Washington State,Oregon State,2026-10-17T22:00:00Z,,False
+6604304,401860924,completed,unchanged listing,Oregon St.,Fresno St.,final,2026-11-01T03:00:00+00:00,Oregon St.,Fresno St.,2026-11-01T03:00:00+00:00,Oregon State,Fresno State,2026-11-01T03:00:00Z,,False
+6604305,401860919,completed,unchanged listing,Utah St.,Oregon St.,final,2026-11-22T03:30:00+00:00,Utah St.,Oregon St.,2026-11-22T03:30:00+00:00,Utah State,Oregon State,2026-11-22T03:30:00Z,,False
+6604306,401858511,completed,unchanged listing,Michigan St.,Michigan,final,2026-11-08T00:30:00+00:00,Michigan St.,Michigan,2026-11-08T00:30:00+00:00,Michigan State,Michigan,2026-11-08T00:30:00Z,,False
+6604307,401858523,completed,unchanged listing,Michigan,Oregon,final,2026-11-14T20:30:00+00:00,Michigan,Oregon,2026-11-14T20:30:00+00:00,Michigan,Oregon,2026-11-14T20:30:00Z,,False
+6604308,401858540,completed,unchanged listing,Michigan,Ohio St.,final,2026-11-28T17:00:00+00:00,Michigan,Ohio St.,2026-11-28T17:00:00+00:00,Michigan,Ohio State,2026-11-28T17:00:00Z,,False
+6604309,401869129,completed,unchanged listing,Northwestern St.,Louisiana Tech,final,2026-09-05T23:30:00+00:00,Northwestern St.,Louisiana Tech,2026-09-05T23:30:00+00:00,Northwestern State,Louisiana Tech,2026-09-05T23:30:00Z,,False
+6604310,401860890,completed,unchanged listing,Duquesne,Washington St.,final,2026-09-19T19:30:00+00:00,Duquesne,Washington St.,2026-09-19T19:30:00+00:00,Duquesne,Washington State,2026-09-19T19:30:00Z,,False
+6604311,401858213,completed,unchanged listing,Florida A&M,Miami (FL),final,2026-09-11T00:00:00+00:00,Florida A&M,Miami (FL),2026-09-11T00:00:00+00:00,Florida A&M,Miami,2026-09-11T00:00:00Z,,False
+6604312,401858274,completed,unchanged listing,Pittsburgh,Miami (FL),final,2026-10-24T16:00:00+00:00,Pittsburgh,Miami (FL),2026-10-24T16:00:00+00:00,Pittsburgh,Miami,2026-10-24T16:00:00Z,,False
+6604313,401858311,completed,unchanged listing,Boston College,Miami (FL),final,2026-11-28T17:00:00+00:00,Boston College,Miami (FL),2026-11-28T17:00:00+00:00,Boston College,Miami,2026-11-28T17:00:00Z,,False
+6604314,401858226,completed,unchanged listing,Miami (FL),Wake Forest,final,2026-09-18T23:30:00+00:00,Miami (FL),Wake Forest,2026-09-18T23:30:00+00:00,Miami,Wake Forest,2026-09-18T23:30:00Z,,False
+6604315,401858282,completed,unchanged listing,Miami (FL),North Carolina,final,2026-10-31T23:30:00+00:00,Miami (FL),North Carolina,2026-10-31T23:30:00+00:00,Miami,North Carolina,2026-10-31T23:30:00Z,,False
+6604316,401856766,completed,unchanged listing,North Carolina,TCU,final,2026-08-29T16:00:00+00:00,North Carolina,TCU,2026-08-29T16:00:00+00:00,North Carolina,TCU,2026-08-29T16:00:00Z,,False
+6604317,401856789,completed,unchanged listing,Grambling,TCU,final,2026-09-13T00:00:00+00:00,Grambling,TCU,2026-09-13T00:00:00+00:00,Grambling,TCU,2026-09-13T00:00:00Z,,False
+6604318,401856799,completed,unchanged listing,Arkansas St.,TCU,final,2026-09-20T00:00:00+00:00,Arkansas St.,TCU,2026-09-20T00:00:00+00:00,Arkansas State,TCU,2026-09-20T00:00:00Z,,False
+6604319,401856818,completed,unchanged listing,BYU,TCU,final,2026-10-03T23:00:00+00:00,BYU,TCU,2026-10-03T23:00:00+00:00,BYU,TCU,2026-10-03T23:00:00Z,,False
+6604320,401856841,completed,unchanged listing,West Virginia,TCU,final,2026-10-24T16:00:00+00:00,West Virginia,TCU,2026-10-24T16:00:00+00:00,West Virginia,TCU,2026-10-24T16:00:00Z,,False
+6604321,401856855,completed,unchanged listing,TCU,Arizona,final,2026-11-07T03:15:00+00:00,TCU,Arizona,2026-11-07T03:15:00+00:00,TCU,Arizona,2026-11-07T03:15:00Z,,False
+6604322,401856879,completed,unchanged listing,TCU,Texas Tech,final,2026-11-27T01:00:00+00:00,TCU,Texas Tech,2026-11-27T01:00:00+00:00,TCU,Texas Tech,2026-11-27T01:00:00Z,,False
+6604323,401866412,completed,unchanged listing,Robert Morris,Akron,final,2026-09-12T19:30:00+00:00,Robert Morris,Akron,2026-09-12T19:30:00+00:00,Robert Morris,Akron,2026-09-12T19:30:00Z,,False
+6604324,401866426,completed,unchanged listing,Robert Morris,Buffalo,final,2026-09-26T19:30:00+00:00,Robert Morris,Buffalo,2026-09-26T19:30:00+00:00,Robert Morris,Buffalo,2026-09-26T19:30:00Z,,False
+6604325,401864503,completed,unchanged listing,Illinois St.,NIU,final,2026-09-12T23:00:00+00:00,Illinois St.,NIU,2026-09-12T23:00:00+00:00,Illinois State,Northern Illinois,2026-09-12T23:00:00Z,,False
+6604326,401864522,completed,unchanged listing,NIU,Wyoming,final,2026-10-17T19:30:00+00:00,NIU,Wyoming,2026-10-17T19:30:00+00:00,Northern Illinois,Wyoming,2026-10-17T19:30:00Z,,False
+6604327,401864526,completed,unchanged listing,Hawaii,NIU,final,2026-10-24T19:30:00+00:00,Hawaii,NIU,2026-10-24T19:30:00+00:00,Hawai'i,Northern Illinois,2026-10-24T19:30:00Z,,False
+6604328,401856793,completed,unchanged listing,NIU,Arizona,final,2026-09-20T02:30:00+00:00,NIU,Arizona,2026-09-20T02:30:00+00:00,Northern Illinois,Arizona,2026-09-20T02:30:00Z,,False
+6604329,401864530,completed,unchanged listing,NIU,UNLV,final,2026-11-01T02:30:00+00:00,NIU,UNLV,2026-11-01T02:30:00+00:00,Northern Illinois,UNLV,2026-11-01T02:30:00Z,,False
+6604330,401864536,completed,unchanged listing,Nevada,NIU,final,2026-11-14T20:30:00+00:00,Nevada,NIU,2026-11-14T20:30:00+00:00,Nevada,Northern Illinois,2026-11-14T20:30:00Z,,False
+6604331,401856774,completed,unchanged listing,Morgan St.,Arizona St.,final,2026-09-06T01:00:00+00:00,Morgan St.,Arizona St.,2026-09-06T01:00:00+00:00,Morgan State,Arizona State,2026-09-06T02:00:00Z,,False
+6604332,401858430,completed,unchanged listing,Ohio,Nebraska,final,2026-09-05T16:00:00+00:00,Ohio,Nebraska,2026-09-05T16:00:00+00:00,Ohio,Nebraska,2026-09-05T16:00:00Z,,False
+6604333,401858452,completed,unchanged listing,North Dakota,Nebraska,final,2026-09-19T23:15:00+00:00,North Dakota,Nebraska,2026-09-19T23:15:00+00:00,North Dakota,Nebraska,2026-09-19T23:15:00Z,,False
+6604334,401858464,completed,unchanged listing,Nebraska,Michigan St.,final,2026-09-26T21:00:00+00:00,Nebraska,Michigan St.,2026-09-26T21:00:00+00:00,Nebraska,Michigan State,2026-09-26T21:00:00Z,,False
+6604335,401858492,completed,unchanged listing,Nebraska,Oregon,final,2026-10-18T03:00:00+00:00,Nebraska,Oregon,2026-10-18T03:00:00+00:00,Nebraska,Oregon,2026-10-18T03:00:00Z,,False
+6604336,401858504,completed,unchanged listing,Washington,Nebraska,final,2026-11-01T00:00:00+00:00,Washington,Nebraska,2026-11-01T00:00:00+00:00,Washington,Nebraska,2026-11-01T00:00:00Z,,False
+6604337,401858531,completed,unchanged listing,Ohio St.,Nebraska,final,2026-11-21T17:00:00+00:00,Ohio St.,Nebraska,2026-11-21T17:00:00+00:00,Ohio State,Nebraska,2026-11-21T17:00:00Z,,False
+6604338,401856703,completed,unchanged listing,Missouri,Mississippi St.,final,2026-09-26T23:45:00+00:00,Missouri,Mississippi St.,2026-09-26T23:45:00+00:00,Missouri,Mississippi State,2026-09-26T23:45:00Z,,False
+6604339,401856707,completed,unchanged listing,Alabama,Mississippi St.,final,2026-10-03T16:00:00+00:00,Alabama,Mississippi St.,2026-10-03T16:00:00+00:00,Alabama,Mississippi State,2026-10-03T16:00:00Z,,False
+6604340,401856737,completed,unchanged listing,Mississippi St.,Texas,final,2026-10-31T23:30:00+00:00,Mississippi St.,Texas,2026-10-31T23:30:00+00:00,Mississippi State,Texas,2026-10-31T23:30:00Z,,False
+6604341,401856742,completed,unchanged listing,Vanderbilt,Mississippi St.,final,2026-11-07T21:15:00+00:00,Vanderbilt,Mississippi St.,2026-11-07T21:15:00+00:00,Vanderbilt,Mississippi State,2026-11-07T21:15:00Z,,False
+6604342,401856886,completed,unchanged listing,Auburn,Mississippi St.,final,2026-11-14T21:15:00+00:00,Auburn,Mississippi St.,2026-11-14T21:15:00+00:00,Auburn,Mississippi State,2026-11-14T21:15:00Z,,False
+6604343,401856750,completed,unchanged listing,Tennessee Tech,Mississippi St.,final,2026-11-21T18:00:00+00:00,Tennessee Tech,Mississippi St.,2026-11-21T18:00:00+00:00,Tennessee Tech,Mississippi State,2026-11-21T18:00:00Z,,False
+6604344,401856762,completed,unchanged listing,Mississippi St.,Ole Miss,final,2026-11-27T17:00:00+00:00,Mississippi St.,Ole Miss,2026-11-27T17:00:00+00:00,Mississippi State,Ole Miss,2026-11-27T17:00:00Z,,False
+6604345,401871092,completed,unchanged listing,South Alabama,Marshall,final,2026-10-20T23:30:00+00:00,South Alabama,Marshall,2026-10-20T23:30:00+00:00,South Alabama,Marshall,2026-10-20T23:30:00Z,,False
+6604346,401866423,completed,unchanged listing,Ohio,South Alabama,final,2026-09-19T23:00:00+00:00,Ohio,South Alabama,2026-09-19T23:00:00+00:00,Ohio,South Alabama,2026-09-19T23:00:00Z,,False
+6604347,401871097,completed,unchanged listing,Louisiana Tech,South Alabama,final,2026-10-31T19:00:00+00:00,Louisiana Tech,South Alabama,2026-10-31T19:00:00+00:00,Louisiana Tech,South Alabama,2026-10-31T19:00:00Z,,False
+6604348,401871100,completed,unchanged listing,Troy,South Alabama,final,2026-11-15T00:00:00+00:00,Troy,South Alabama,2026-11-15T00:00:00+00:00,Troy,South Alabama,2026-11-15T00:00:00Z,,False
+6604349,401869930,completed,unchanged listing,App State,South Alabama,final,2026-11-27T20:00:00+00:00,App State,South Alabama,2026-11-27T20:00:00+00:00,App State,South Alabama,2026-11-27T20:00:00Z,,False
+6604350,401856785,completed,unchanged listing,Weber St.,Colorado,final,2026-09-12T19:30:00+00:00,Weber St.,Colorado,2026-09-12T19:30:00+00:00,Weber State,Colorado,2026-09-12T19:30:00Z,,False
+6604351,401858204,completed,unchanged listing,Akron,Wake Forest,final,2026-09-03T23:00:00+00:00,Akron,Wake Forest,2026-09-03T23:00:00+00:00,Akron,Wake Forest,2026-09-03T23:00:00Z,,False
+6604352,401858224,completed,unchanged listing,Wake Forest,Purdue,final,2026-09-12T16:00:00+00:00,Wake Forest,Purdue,2026-09-12T16:00:00+00:00,Wake Forest,Purdue,2026-09-12T16:00:00Z,,False
+6604353,401858243,completed,unchanged listing,Wake Forest,Louisville,final,2026-09-26T16:00:00+00:00,Wake Forest,Louisville,2026-09-26T16:00:00+00:00,Wake Forest,Louisville,2026-09-26T16:00:00Z,,False
+6604354,401858260,completed,unchanged listing,Wake Forest,NC State,final,2026-10-10T16:00:00+00:00,Wake Forest,NC State,2026-10-10T16:00:00+00:00,Wake Forest,NC State,2026-10-10T16:00:00Z,,False
+6604355,401858269,completed,unchanged listing,Wake Forest,California,final,2026-10-18T02:30:00+00:00,Wake Forest,California,2026-10-18T02:30:00+00:00,Wake Forest,California,2026-10-18T02:30:00Z,,False
+6604356,401858290,completed,unchanged listing,Merrimack,Wake Forest,final,2026-11-07T20:30:00+00:00,Merrimack,Wake Forest,2026-11-07T20:30:00+00:00,Merrimack,Wake Forest,2026-11-07T20:30:00Z,,False
+6604357,401858310,completed,unchanged listing,Wake Forest,Georgia Tech,final,2026-11-21T17:00:00+00:00,Wake Forest,Georgia Tech,2026-11-21T17:00:00+00:00,Wake Forest,Georgia Tech,2026-11-21T17:00:00Z,,False
+6604358,401866461,completed,unchanged listing,Buffalo,Ball St.,final,2026-11-12T00:30:00+00:00,Buffalo,Ball St.,2026-11-12T00:30:00+00:00,Buffalo,Ball State,2026-11-12T00:30:00Z,,False
+6604359,401866472,completed,unchanged listing,Buffalo,Akron,final,2026-11-27T17:00:00+00:00,Buffalo,Akron,2026-11-27T17:00:00+00:00,Buffalo,Akron,2026-11-27T17:00:00Z,,False
+6640263,401870790,completed,unchanged listing,Mercyhurst,New Mexico St.,final,2026-09-06T01:00:00+00:00,Mercyhurst,New Mexico St.,2026-09-06T01:00:00+00:00,Mercyhurst,New Mexico State,2026-09-06T01:00:00Z,,False
+6640264,401865252,completed,unchanged listing,Mercyhurst,New Mexico,final,2026-09-12T20:00:00+00:00,Mercyhurst,New Mexico,2026-09-12T20:00:00+00:00,Mercyhurst,New Mexico,2026-09-12T20:00:00Z,,False
+6640269,401868187,completed,unchanged listing,Gardner-Webb,Liberty,final,2026-09-12T16:00:00+00:00,Gardner-Webb,Liberty,2026-09-12T16:00:00+00:00,Gardner-Webb,Liberty,2026-09-12T16:00:00Z,,False
+6640270,401868188,completed,unchanged listing,Gardner-Webb,Marshall,final,2026-09-26T19:30:00+00:00,Gardner-Webb,Marshall,2026-09-26T19:30:00+00:00,Gardner-Webb,Marshall,2026-09-26T19:30:00Z,,False
+6640273,401856669,completed,unchanged listing,Austin Peay,Vanderbilt,final,2026-09-05T23:00:00+00:00,Austin Peay,Vanderbilt,2026-09-05T23:00:00+00:00,Austin Peay,Vanderbilt,2026-09-05T23:00:00Z,,False
+6640287,401867866,completed,unchanged listing,Murray St.,Middle Tenn.,final,2026-09-05T23:00:00+00:00,Murray St.,Middle Tenn.,2026-09-05T23:00:00+00:00,Murray State,Middle Tennessee,2026-09-05T23:00:00Z,,False
+6640297,401856746,completed,unchanged listing,Chattanooga,Alabama,final,2026-11-21T19:00:00+00:00,Chattanooga,Alabama,2026-11-21T19:00:00+00:00,Chattanooga,Alabama,2026-11-21T19:00:00Z,,False
+6640303,401856791,completed,unchanged listing,UT Martin,West Virginia,final,2026-09-12T17:00:00+00:00,UT Martin,West Virginia,2026-09-12T17:00:00+00:00,UT Martin,West Virginia,2026-09-12T17:00:00Z,,False
+6640364,401858208,completed,unchanged listing,New Hampshire,Syracuse,final,2026-09-05T16:00:00+00:00,New Hampshire,Syracuse,2026-09-05T16:00:00+00:00,New Hampshire,Syracuse,2026-09-05T16:00:00Z,,False
+6640397,401858233,completed,unchanged listing,Wagner,California,final,2026-09-19T19:30:00+00:00,Wagner,California,2026-09-19T19:30:00+00:00,Wagner,California,2026-09-19T19:30:00Z,,False
+6640401,401858292,completed,unchanged listing,North Carolina,UConn,final,2026-11-07T17:00:00+00:00,North Carolina,UConn,2026-11-07T17:00:00+00:00,North Carolina,UConn,2026-11-07T17:00:00Z,,False
+6640402,401858256,completed,unchanged listing,North Carolina,Pittsburgh,final,2026-10-10T16:00:00+00:00,North Carolina,Pittsburgh,2026-10-10T16:00:00+00:00,North Carolina,Pittsburgh,2026-10-10T16:00:00Z,,False
+6640403,401858275,completed,unchanged listing,Syracuse,North Carolina,final,2026-10-24T23:30:00+00:00,Syracuse,North Carolina,2026-10-24T23:30:00+00:00,Syracuse,North Carolina,2026-10-24T23:30:00Z,,False
+6640404,401858298,completed,unchanged listing,Louisville,North Carolina,final,2026-11-15T00:00:00+00:00,Louisville,North Carolina,2026-11-15T00:00:00+00:00,Louisville,North Carolina,2026-11-15T00:00:00Z,,False
+6640405,401858313,completed,unchanged listing,NC State,North Carolina,final,2026-11-28T17:00:00+00:00,NC State,North Carolina,2026-11-28T17:00:00+00:00,NC State,North Carolina,2026-11-28T17:00:00Z,,False
+6640428,401868326,completed,unchanged listing,Alabama St.,Troy,final,2026-09-12T20:00:00+00:00,Alabama St.,Troy,2026-09-12T20:00:00+00:00,Alabama State,Troy,2026-09-12T20:00:00Z,,False
+6640441,401858469,completed,unchanged listing,Oregon,Southern California,final,2026-09-26T23:30:00+00:00,Oregon,Southern California,2026-09-26T23:30:00+00:00,Oregon,USC,2026-09-26T23:30:00Z,,False
+6640442,401858478,completed,unchanged listing,Washington,Southern California,final,2026-10-03T23:30:00+00:00,Washington,Southern California,2026-10-03T23:30:00+00:00,Washington,USC,2026-10-03T23:30:00Z,,False
+6640443,401858500,completed,unchanged listing,Southern California,Wisconsin,final,2026-10-24T23:30:00+00:00,Southern California,Wisconsin,2026-10-24T23:30:00+00:00,USC,Wisconsin,2026-10-24T23:30:00Z,,False
+6640444,401858436,completed,unchanged listing,Fresno St.,Southern California,final,2026-09-05T01:00:00+00:00,Fresno St.,Southern California,2026-09-05T01:00:00+00:00,Fresno State,USC,2026-09-05T01:00:00Z,,False
+6640445,401858509,completed,unchanged listing,Ohio St.,Southern California,final,2026-10-31T23:30:00+00:00,Ohio St.,Southern California,2026-10-31T23:30:00+00:00,Ohio State,USC,2026-10-31T23:30:00Z,,False
+6640446,401864572,completed,unchanged listing,App State,NC State,final,2026-09-26T23:30:00+00:00,App State,NC State,2026-09-26T23:30:00+00:00,App State,NC State,2026-09-26T23:30:00Z,,False
+6640447,401858277,completed,unchanged listing,California,NC State,final,2026-10-31T16:00:00+00:00,California,NC State,2026-10-31T16:00:00+00:00,California,NC State,2026-10-31T16:00:00Z,,False
+6640448,401858248,completed,unchanged listing,Louisville,NC State,final,2026-10-03T19:30:00+00:00,Louisville,NC State,2026-10-03T19:30:00+00:00,Louisville,NC State,2026-10-03T19:30:00Z,,False
+6640449,401856695,completed,unchanged listing,NC State,Vanderbilt,final,2026-09-19T16:45:00+00:00,NC State,Vanderbilt,2026-09-19T16:45:00+00:00,NC State,Vanderbilt,2026-09-19T16:45:00Z,,False
+6640450,401858300,completed,unchanged listing,Syracuse,NC State,final,2026-11-14T17:00:00+00:00,Syracuse,NC State,2026-11-14T17:00:00+00:00,Syracuse,NC State,2026-11-14T17:00:00Z,,False
+6640454,401856773,completed,unchanged listing,Northern Ariz.,Arizona,final,2026-09-06T01:30:00+00:00,Northern Ariz.,Arizona,2026-09-06T01:30:00+00:00,Northern Arizona,Arizona,2026-09-06T01:30:00Z,,False
+6640460,401858435,completed,unchanged listing,Indiana St.,Purdue,final,2026-09-04T23:00:00+00:00,Indiana St.,Purdue,2026-09-04T23:00:00+00:00,Indiana State,Purdue,2026-09-04T23:00:00Z,,False
+6640467,401858460,completed,unchanged listing,Eastern Mich.,Wisconsin,final,2026-09-19T16:30:00+00:00,Eastern Mich.,Wisconsin,2026-09-19T16:30:00+00:00,Eastern Michigan,Wisconsin,2026-09-19T16:30:00Z,,False
+6640468,401858236,completed,unchanged listing,Bucknell,Pittsburgh,final,2026-09-26T16:00:00+00:00,Bucknell,Pittsburgh,2026-09-26T16:00:00+00:00,Bucknell,Pittsburgh,2026-09-26T16:00:00Z,,False
+6640469,401870795,completed,unchanged listing,Liberty,New Mexico St.,final,2026-11-08T01:00:00+00:00,Liberty,New Mexico St.,2026-11-08T01:00:00+00:00,Liberty,New Mexico State,2026-11-08T01:00:00Z,,False
+6640470,401858440,completed,unchanged listing,Eastern Mich.,Michigan St.,final,2026-09-12T19:30:00+00:00,Eastern Mich.,Michigan St.,2026-09-12T19:30:00+00:00,Eastern Michigan,Michigan State,2026-09-12T19:30:00Z,,False
+6640471,401866470,completed,unchanged listing,Kent St.,Eastern Mich.,final,2026-11-25T00:00:00+00:00,Kent St.,Eastern Mich.,2026-11-25T00:00:00+00:00,Kent State,Eastern Michigan,2026-11-25T00:00:00Z,,False
+6640472,401866435,completed,unchanged listing,Eastern Mich.,Akron,final,2026-10-10T19:30:00+00:00,Eastern Mich.,Akron,2026-10-10T19:30:00+00:00,Eastern Michigan,Akron,2026-10-10T19:30:00Z,,False
+6640473,401866449,completed,unchanged listing,Eastern Mich.,Ohio,final,2026-10-24T20:00:00+00:00,Eastern Mich.,Ohio,2026-10-24T20:00:00+00:00,Eastern Michigan,Ohio,2026-10-24T20:00:00Z,,False
+6640474,401871083,completed,unchanged listing,New Mexico St.,Middle Tenn.,final,2026-11-28T19:00:00+00:00,New Mexico St.,Middle Tenn.,2026-11-28T19:00:00+00:00,New Mexico State,Middle Tennessee,2026-11-28T19:00:00Z,,False
+6640475,401864579,completed,unchanged listing,New Mexico,New Mexico St.,final,2026-09-26T19:30:00+00:00,New Mexico,New Mexico St.,2026-09-26T19:30:00+00:00,New Mexico,New Mexico State,2026-09-26T19:30:00Z,,False
+6640490,401862790,completed,unchanged listing,Texas Southern,Fla. Atlantic,final,2026-10-03T22:00:00+00:00,Texas Southern,Fla. Atlantic,2026-10-03T22:00:00+00:00,Texas Southern,Florida Atlantic,2026-10-03T22:00:00Z,,False
+6640492,401856658,completed,unchanged listing,Tennessee St.,Georgia,final,2026-09-05T19:00:00+00:00,Tennessee St.,Georgia,2026-09-05T19:00:00+00:00,Tennessee State,Georgia,2026-09-05T19:00:00Z,,False
+6640494,401864500,completed,unchanged listing,Montana St.,Nevada,final,2026-09-13T02:30:00+00:00,Montana St.,Nevada,2026-09-13T02:30:00+00:00,Montana State,Nevada,2026-09-13T02:30:00Z,,False
+6640495,401864512,completed,unchanged listing,UNLV,Akron,final,2026-09-26T16:00:00+00:00,UNLV,Akron,2026-09-26T16:00:00+00:00,UNLV,Akron,2026-09-26T16:00:00Z,,False
+6640496,401864548,completed,unchanged listing,Nevada,UNLV,final,2026-11-29T02:00:00+00:00,Nevada,UNLV,2026-11-29T02:00:00+00:00,Nevada,UNLV,2026-11-29T02:00:00Z,,False
+6640497,401864535,completed,unchanged listing,Wyoming,UNLV,final,2026-11-08T03:30:00+00:00,Wyoming,UNLV,2026-11-08T03:30:00+00:00,Wyoming,UNLV,2026-11-08T03:30:00Z,,False
+6640498,401864539,completed,unchanged listing,UNLV,New Mexico,final,2026-11-15T00:30:00+00:00,UNLV,New Mexico,2026-11-15T00:30:00+00:00,UNLV,New Mexico,2026-11-15T00:30:00Z,,False
+6640499,401858247,completed,unchanged listing,California,UNLV,final,2026-10-03T19:30:00+00:00,California,UNLV,2026-10-03T19:30:00+00:00,California,UNLV,2026-10-03T19:30:00Z,,False
+6640529,401856776,completed,unchanged listing,Colorado,Georgia Tech,final,2026-09-04T00:00:00+00:00,Colorado,Georgia Tech,2026-09-04T00:00:00+00:00,Colorado,Georgia Tech,2026-09-04T00:00:00Z,,False
+6640530,401858432,completed,unchanged listing,Ball St.,Ohio St.,final,2026-09-05T16:30:00+00:00,Ball St.,Ohio St.,2026-09-05T16:30:00+00:00,Ball State,Ohio State,2026-09-05T16:30:00Z,,False
+6640531,401858207,completed,unchanged listing,Miami (OH),Pittsburgh,final,2026-09-05T16:30:00+00:00,Miami (OH),Pittsburgh,2026-09-05T16:30:00+00:00,Miami (OH),Pittsburgh,2026-09-05T16:30:00Z,,False
+6640532,401861962,completed,unchanged listing,Lafayette,UConn,final,2026-09-05T16:00:00+00:00,Lafayette,UConn,2026-09-05T16:00:00+00:00,Lafayette,UConn,2026-09-05T16:00:00Z,,False
+6640533,401858437,completed,unchanged listing,Washington St.,Washington,final,2026-09-06T20:00:00+00:00,Washington St.,Washington,2026-09-06T20:00:00+00:00,Washington State,Washington,2026-09-06T20:00:00Z,,False
+6640534,401856661,completed,unchanged listing,Louisville,Ole Miss,final,2026-09-06T23:30:00+00:00,Louisville,Ole Miss,2026-09-06T23:30:00+00:00,Louisville,Ole Miss,2026-09-06T23:30:00Z,,False
+6640597,401858517,completed,unchanged listing,Rutgers,Wisconsin,final,2026-11-07T21:15:00+00:00,Rutgers,Wisconsin,2026-11-07T21:15:00+00:00,Rutgers,Wisconsin,2026-11-07T21:15:00Z,,False
+6640598,401858214,completed,unchanged listing,Rutgers,Boston College,final,2026-09-11T23:30:00+00:00,Rutgers,Boston College,2026-09-11T23:30:00+00:00,Rutgers,Boston College,2026-09-11T23:30:00Z,,False
+6640599,401858498,completed,unchanged listing,Rutgers,Northwestern,final,2026-10-24T16:00:00+00:00,Rutgers,Northwestern,2026-10-24T16:00:00+00:00,Rutgers,Northwestern,2026-10-24T16:00:00Z,,False
+6640608,401866446,completed,unchanged listing,Akron,Kent St.,final,2026-10-24T17:00:00+00:00,Akron,Kent St.,2026-10-24T17:00:00+00:00,Akron,Kent State,2026-10-24T17:00:00Z,,False
+6640609,401866453,completed,unchanged listing,Ohio,Akron,final,2026-11-04T00:00:00+00:00,Ohio,Akron,2026-11-04T00:00:00+00:00,Ohio,Akron,2026-11-04T00:00:00Z,,False
+6640611,401856689,completed,unchanged listing,Troy,Missouri,final,2026-09-19T23:00:00+00:00,Troy,Missouri,2026-09-19T23:00:00+00:00,Troy,Missouri,2026-09-19T23:00:00Z,,False
+6640612,401869931,completed,unchanged listing,Kennesaw St.,Arkansas St.,final,2026-09-26T23:00:00+00:00,Kennesaw St.,Arkansas St.,2026-09-26T23:00:00+00:00,Kennesaw State,Arkansas State,2026-09-26T23:00:00Z,,False
+6640613,401871058,completed,unchanged listing,Kennesaw St.,Middle Tenn.,final,2026-10-28T23:00:00+00:00,Kennesaw St.,Middle Tenn.,2026-10-28T23:00:00+00:00,Kennesaw State,Middle Tennessee,2026-10-28T23:00:00Z,,False
+6640614,401856743,completed,unchanged listing,Texas,Missouri,final,2026-11-07T17:00:00+00:00,Texas,Missouri,2026-11-07T17:00:00+00:00,Texas,Missouri,2026-11-07T17:00:00Z,,False
+6640615,401856721,completed,unchanged listing,Missouri,Ole Miss,final,2026-10-17T19:30:00+00:00,Missouri,Ole Miss,2026-10-17T19:30:00+00:00,Missouri,Ole Miss,2026-10-17T19:30:00Z,,False
+6640616,401856883,completed,unchanged listing,Missouri,Georgia,final,2026-11-14T20:30:00+00:00,Missouri,Georgia,2026-11-14T20:30:00+00:00,Missouri,Georgia,2026-11-14T20:30:00Z,,False
+6640617,401856821,completed,unchanged listing,Texas Tech,Colorado,final,2026-10-03T23:30:00+00:00,Texas Tech,Colorado,2026-10-03T23:30:00+00:00,Texas Tech,Colorado,2026-10-03T23:30:00Z,,False
+6640618,401856852,completed,unchanged listing,Colorado,Arizona St.,final,2026-11-08T00:30:00+00:00,Colorado,Arizona St.,2026-11-08T00:30:00+00:00,Colorado,Arizona State,2026-11-08T00:30:00Z,,False
+6640619,401858281,completed,unchanged listing,Georgia Tech,Pittsburgh,final,2026-10-31T23:30:00+00:00,Georgia Tech,Pittsburgh,2026-10-31T23:30:00+00:00,Georgia Tech,Pittsburgh,2026-10-31T23:30:00Z,,False
+6640620,401858273,completed,unchanged listing,Boston College,Georgia Tech,final,2026-10-24T19:30:00+00:00,Boston College,Georgia Tech,2026-10-24T19:30:00+00:00,Boston College,Georgia Tech,2026-10-24T19:30:00Z,,False
+6640621,401858287,completed,unchanged listing,Louisville,Georgia Tech,final,2026-11-08T00:30:00+00:00,Louisville,Georgia Tech,2026-11-08T00:30:00+00:00,Louisville,Georgia Tech,2026-11-08T00:30:00Z,,False
+6640622,401856760,completed,unchanged listing,Georgia Tech,Georgia,final,2026-11-28T20:30:00+00:00,Georgia Tech,Georgia,2026-11-28T20:30:00+00:00,Georgia Tech,Georgia,2026-11-28T20:30:00Z,,False
+6640638,401858493,completed,unchanged listing,Washington,Purdue,final,2026-10-17T00:00:00+00:00,Washington,Purdue,2026-10-17T00:00:00+00:00,Washington,Purdue,2026-10-17T00:00:00Z,,False
+6640639,401858533,completed,unchanged listing,Wisconsin,Purdue,final,2026-11-21T17:00:00+00:00,Wisconsin,Purdue,2026-11-21T17:00:00+00:00,Wisconsin,Purdue,2026-11-21T17:00:00Z,,False
+6640650,401858529,completed,unchanged listing,Oregon,Michigan St.,final,2026-11-21T01:00:00+00:00,Oregon,Michigan St.,2026-11-21T01:00:00+00:00,Oregon,Michigan State,2026-11-21T01:00:00Z,,False
+6640651,401858521,completed,unchanged listing,Washington,Michigan St.,final,2026-11-14T22:30:00+00:00,Washington,Michigan St.,2026-11-14T22:30:00+00:00,Washington,Michigan State,2026-11-14T22:30:00Z,,False
+6640652,401858479,completed,unchanged listing,Michigan St.,Wisconsin,final,2026-10-03T16:30:00+00:00,Michigan St.,Wisconsin,2026-10-03T16:30:00+00:00,Michigan State,Wisconsin,2026-10-03T16:30:00Z,,False
+6640653,401858491,completed,unchanged listing,Northwestern,Michigan St.,final,2026-10-17T16:00:00+00:00,Northwestern,Michigan St.,2026-10-17T16:00:00+00:00,Northwestern,Michigan State,2026-10-17T16:00:00Z,,False
+6640654,401860891,completed,unchanged listing,Rice,Fresno St.,final,2026-09-27T02:00:00+00:00,Rice,Fresno St.,2026-09-27T02:00:00+00:00,Rice,Fresno State,2026-09-27T02:00:00Z,,False
+6640655,401860904,completed,unchanged listing,Fresno St.,San Diego St.,final,2026-10-18T02:30:00+00:00,Fresno St.,San Diego St.,2026-10-18T02:30:00+00:00,Fresno State,San Diego State,2026-10-18T02:30:00Z,,False
+6640656,401860913,completed,unchanged listing,Fresno St.,Utah St.,final,2026-11-08T02:30:00+00:00,Fresno St.,Utah St.,2026-11-08T02:30:00+00:00,Fresno State,Utah State,2026-11-08T02:30:00Z,,False
+6640657,401860921,completed,unchanged listing,Fresno St.,Washington St.,final,2026-10-04T01:30:00+00:00,Fresno St.,Washington St.,2026-10-04T01:30:00+00:00,Fresno State,Washington State,2026-10-04T01:30:00Z,,False
+6640713,401858514,completed,unchanged listing,Oregon,Ohio St.,final,2026-11-07T20:30:00+00:00,Oregon,Ohio St.,2026-11-07T20:30:00+00:00,Oregon,Ohio State,2026-11-07T20:30:00Z,,False
+6640714,401866422,completed,unchanged listing,Ball St.,Liberty,final,2026-09-19T20:00:00+00:00,Ball St.,Liberty,2026-09-19T20:00:00+00:00,Ball State,Liberty,2026-09-19T20:00:00Z,,False
+6640715,401866425,completed,unchanged listing,Ball St.,Kent St.,final,2026-09-26T16:00:00+00:00,Ball St.,Kent St.,2026-09-26T16:00:00+00:00,Ball State,Kent State,2026-09-26T16:00:00Z,,False
+6640716,401866464,completed,unchanged listing,Ball St.,Ohio,final,2026-11-18T00:00:00+00:00,Ball St.,Ohio,2026-11-18T00:00:00+00:00,Ball State,Ohio,2026-11-18T00:00:00Z,,False
+6640717,401856823,completed,unchanged listing,Arizona,West Virginia,final,2026-10-10T16:00:00+00:00,Arizona,West Virginia,2026-10-10T16:00:00+00:00,Arizona,West Virginia,2026-10-10T16:00:00Z,,False
+6640718,401871061,completed,unchanged listing,Middle Tenn.,Liberty,final,2026-11-14T20:30:00+00:00,Middle Tenn.,Liberty,2026-11-14T20:30:00+00:00,Middle Tennessee,Liberty,2026-11-14T20:30:00Z,,False
+6640719,401866466,completed,unchanged listing,Miami (OH),Kent St.,final,2026-11-18T00:00:00+00:00,Miami (OH),Kent St.,2026-11-18T00:00:00+00:00,Miami (OH),Kent State,2026-11-18T00:00:00Z,,False
+6640720,401864574,completed,unchanged listing,Charlotte,App State,final,2026-09-19T22:00:00+00:00,Charlotte,App State,2026-09-19T22:00:00+00:00,Charlotte,App State,2026-09-19T22:00:00Z,,False
+6640721,401856856,completed,unchanged listing,West Virginia,Texas Tech,final,2026-11-08T02:30:00+00:00,West Virginia,Texas Tech,2026-11-08T02:30:00+00:00,West Virginia,Texas Tech,2026-11-08T02:30:00Z,,False
+6640722,401858522,completed,unchanged listing,Northwestern,Ohio St.,final,2026-11-14T17:00:00+00:00,Northwestern,Ohio St.,2026-11-14T17:00:00+00:00,Northwestern,Ohio State,2026-11-14T17:00:00Z,,False
+6640723,401856682,completed,unchanged listing,Ohio St.,Texas,final,2026-09-12T23:30:00+00:00,Ohio St.,Texas,2026-09-12T23:30:00+00:00,Ohio State,Texas,2026-09-12T23:30:00Z,,False
+6640724,401858454,completed,unchanged listing,Kent St.,Ohio St.,final,2026-09-19T16:00:00+00:00,Kent St.,Ohio St.,2026-09-19T16:00:00+00:00,Kent State,Ohio State,2026-09-19T16:00:00Z,,False
+6640725,401869928,completed,unchanged listing,App State,Marshall,final,2026-11-14T23:00:00+00:00,App State,Marshall,2026-11-14T23:00:00+00:00,App State,Marshall,2026-11-14T23:00:00Z,,False
+6640726,401856732,completed,unchanged listing,Ole Miss,Texas,final,2026-10-24T23:30:00+00:00,Ole Miss,Texas,2026-10-24T23:30:00+00:00,Ole Miss,Texas,2026-10-24T23:30:00Z,,False
+6640727,401871045,completed,unchanged listing,Middle Tenn.,Marshall,final,2026-09-12T23:00:00+00:00,Middle Tenn.,Marshall,2026-09-12T23:00:00+00:00,Middle Tennessee,Marshall,2026-09-12T23:00:00Z,,False
+6640728,401866434,completed,unchanged listing,Ohio,Kent St.,final,2026-10-03T19:30:00+00:00,Ohio,Kent St.,2026-10-03T19:30:00+00:00,Ohio,Kent State,2026-10-03T19:30:00Z,,False
+6640729,401856735,completed,unchanged listing,Auburn,Ole Miss,final,2026-10-31T16:45:00+00:00,Auburn,Ole Miss,2026-10-31T16:45:00+00:00,Auburn,Ole Miss,2026-10-31T16:45:00Z,,False
+6640730,401856741,completed,unchanged listing,Georgia,Ole Miss,final,2026-11-08T00:30:00+00:00,Georgia,Ole Miss,2026-11-08T00:30:00+00:00,Georgia,Ole Miss,2026-11-08T00:30:00Z,,False
+6640731,401858252,completed,unchanged listing,Syracuse,UConn,final,2026-10-03T16:00:00+00:00,Syracuse,UConn,2026-10-03T16:00:00+00:00,Syracuse,UConn,2026-10-03T16:00:00Z,,False
+6640732,401861969,completed,unchanged listing,UConn,Wyoming,final,2026-11-28T17:00:00+00:00,UConn,Wyoming,2026-11-28T17:00:00+00:00,UConn,Wyoming,2026-11-28T17:00:00Z,,False
+6640733,401858225,completed,unchanged listing,Syracuse,Pittsburgh,final,2026-09-17T23:30:00+00:00,Syracuse,Pittsburgh,2026-09-17T23:30:00+00:00,Syracuse,Pittsburgh,2026-09-17T23:30:00Z,,False
+6640734,401858267,completed,unchanged listing,Pittsburgh,Boston College,final,2026-10-17T16:00:00+00:00,Pittsburgh,Boston College,2026-10-17T16:00:00+00:00,Pittsburgh,Boston College,2026-10-17T16:00:00Z,,False
+6640735,401858306,completed,unchanged listing,Pittsburgh,Louisville,final,2026-11-22T00:30:00+00:00,Pittsburgh,Louisville,2026-11-22T00:30:00+00:00,Pittsburgh,Louisville,2026-11-22T00:30:00Z,,False
+6640736,401858315,completed,unchanged listing,Pittsburgh,California,final,2026-11-29T00:30:00+00:00,Pittsburgh,California,2026-11-29T00:30:00+00:00,Pittsburgh,California,2026-11-29T00:30:00Z,,False
+6640737,401858309,completed,unchanged listing,Syracuse,Boston College,final,2026-11-21T17:00:00+00:00,Syracuse,Boston College,2026-11-21T17:00:00+00:00,Syracuse,Boston College,2026-11-21T17:00:00Z,,False
+6640738,401858216,completed,unchanged listing,California,Syracuse,final,2026-09-12T19:30:00+00:00,California,Syracuse,2026-09-12T19:30:00+00:00,California,Syracuse,2026-09-12T19:30:00Z,,False
+6640739,401858265,completed,unchanged listing,Louisville,Syracuse,final,2026-10-17T23:30:00+00:00,Louisville,Syracuse,2026-10-17T23:30:00+00:00,Louisville,Syracuse,2026-10-17T23:30:00Z,,False
+6640740,401856698,completed,unchanged listing,Vanderbilt,Auburn,final,2026-09-26T20:15:00+00:00,Vanderbilt,Auburn,2026-09-26T20:15:00+00:00,Vanderbilt,Auburn,2026-09-26T20:15:00Z,,False
+6640741,401856705,completed,unchanged listing,Vanderbilt,Georgia,final,2026-10-03T16:45:00+00:00,Vanderbilt,Georgia,2026-10-03T16:45:00+00:00,Vanderbilt,Georgia,2026-10-03T16:45:00Z,,False
+6640742,401856889,completed,unchanged listing,Alabama,Vanderbilt,final,2026-11-14T17:45:00+00:00,Alabama,Vanderbilt,2026-11-14T17:45:00+00:00,Alabama,Vanderbilt,2026-11-14T17:45:00Z,,False
+6640743,401856712,completed,unchanged listing,Georgia,Alabama,final,2026-10-10T23:30:00+00:00,Georgia,Alabama,2026-10-10T23:30:00+00:00,Georgia,Alabama,2026-10-10T23:30:00Z,,False
+6640744,401856757,completed,unchanged listing,Auburn,Alabama,final,2026-11-29T00:30:00+00:00,Auburn,Alabama,2026-11-29T00:30:00+00:00,Auburn,Alabama,2026-11-29T00:30:00Z,,False
+6640745,401856719,completed,unchanged listing,Auburn,Georgia,final,2026-10-17T19:30:00+00:00,Auburn,Georgia,2026-10-17T19:30:00+00:00,Auburn,Georgia,2026-10-17T19:30:00Z,,False
+6640754,401858505,completed,unchanged listing,Northwestern,Oregon,final,2026-10-31T19:30:00+00:00,Northwestern,Oregon,2026-10-31T19:30:00+00:00,Northwestern,Oregon,2026-10-31T19:30:00Z,,False
+6640755,401858541,completed,unchanged listing,Washington,Oregon,final,2026-11-29T00:30:00+00:00,Washington,Oregon,2026-11-29T00:30:00+00:00,Washington,Oregon,2026-11-29T00:30:00Z,,False
+6640756,401858446,completed,unchanged listing,Utah St.,Washington,final,2026-09-12T19:30:00+00:00,Utah St.,Washington,2026-09-12T19:30:00+00:00,Utah State,Washington,2026-09-12T19:30:00Z,,False
+6640757,401860894,completed,unchanged listing,Troy,Utah St.,final,2026-09-26T23:30:00+00:00,Troy,Utah St.,2026-09-26T23:30:00+00:00,Troy,Utah State,2026-09-26T23:30:00Z,,False
+6640758,401871098,completed,unchanged listing,Louisiana Tech,Troy,final,2026-11-07T21:00:00+00:00,Louisiana Tech,Troy,2026-11-07T21:00:00+00:00,Louisiana Tech,Troy,2026-11-07T21:00:00Z,,False
+6640759,401869939,completed,unchanged listing,Troy,Arkansas St.,final,2026-11-28T20:00:00+00:00,Troy,Arkansas St.,2026-11-28T20:00:00+00:00,Troy,Arkansas State,2026-11-28T20:00:00Z,,False
+6640760,401856810,completed,unchanged listing,Arizona,BYU,final,2026-09-12T19:30:00+00:00,Arizona,BYU,2026-09-12T19:30:00+00:00,Arizona,BYU,2026-09-12T19:30:00Z,,False
+6640761,401856804,completed,unchanged listing,Arizona,Washington St.,final,2026-09-26T23:30:00+00:00,Arizona,Washington St.,2026-09-26T23:30:00+00:00,Arizona,Washington State,2026-09-26T23:30:00Z,,False
+6640762,401856842,completed,unchanged listing,Arizona,Texas Tech,final,2026-10-31T16:00:00+00:00,Arizona,Texas Tech,2026-10-31T16:00:00+00:00,Arizona,Texas Tech,2026-10-31T16:00:00Z,,False
+6640763,401856873,completed,unchanged listing,Arizona St.,Arizona,final,2026-11-29T02:00:00+00:00,Arizona St.,Arizona,2026-11-29T02:00:00+00:00,Arizona State,Arizona,2026-11-29T02:00:00Z,,False
+6640764,401856843,completed,unchanged listing,Arizona St.,BYU,final,2026-10-31T19:30:00+00:00,Arizona St.,BYU,2026-10-31T19:30:00+00:00,Arizona State,BYU,2026-10-31T19:30:00Z,,False
+6640765,401869938,completed,unchanged listing,Arkansas St.,Louisiana Tech,final,2026-11-22T00:00:00+00:00,Arkansas St.,Louisiana Tech,2026-11-22T00:00:00+00:00,Arkansas State,Louisiana Tech,2026-11-22T00:00:00Z,,False
+6640766,401856676,completed,unchanged listing,Charlotte,Ole Miss,final,2026-09-12T23:45:00+00:00,Charlotte,Ole Miss,2026-09-12T23:45:00+00:00,Charlotte,Ole Miss,2026-09-12T23:45:00Z,,False
+6640767,401862809,completed,unchanged listing,Rice,Fla. Atlantic,final,2026-10-24T16:00:00+00:00,Rice,Fla. Atlantic,2026-10-24T16:00:00+00:00,Rice,Florida Atlantic,2026-10-24T16:00:00Z,,False
+6640768,401856828,completed,unchanged listing,Arizona St.,Texas Tech,final,2026-10-17T19:30:00+00:00,Arizona St.,Texas Tech,2026-10-17T19:30:00+00:00,Arizona State,Texas Tech,2026-10-17T19:30:00Z,,False
+6640769,401856718,completed,unchanged listing,Ole Miss,Vanderbilt,final,2026-10-10T19:30:00+00:00,Ole Miss,Vanderbilt,2026-10-10T19:30:00+00:00,Ole Miss,Vanderbilt,2026-10-10T19:30:00Z,,False
+6640770,401864443,completed,unchanged listing,Nevada,Middle Tenn.,final,2026-09-19T23:00:00+00:00,Nevada,Middle Tenn.,2026-09-19T23:00:00+00:00,Nevada,Middle Tennessee,2026-09-19T23:00:00Z,,False
+6640771,401860909,completed,unchanged listing,Washington St.,San Diego St.,final,2026-10-31T23:00:00+00:00,Washington St.,San Diego St.,2026-10-31T23:00:00+00:00,Washington State,San Diego State,2026-10-31T23:00:00Z,,False
+6640772,401860915,completed,unchanged listing,Utah St.,San Diego St.,final,2026-11-15T02:30:00+00:00,Utah St.,San Diego St.,2026-11-15T02:30:00+00:00,Utah State,San Diego State,2026-11-15T02:30:00Z,,False
+6640773,401860922,completed,unchanged listing,Washington St.,Utah St.,final,2026-10-10T01:00:00+00:00,Washington St.,Utah St.,2026-10-10T01:00:00+00:00,Washington State,Utah State,2026-10-10T01:00:00Z,,False
+6640774,401864533,completed,unchanged listing,New Mexico,Nevada,final,2026-11-07T02:00:00+00:00,New Mexico,Nevada,2026-11-07T02:00:00+00:00,New Mexico,Nevada,2026-11-07T02:00:00Z,,False
+6640775,401864542,completed,unchanged listing,New Mexico,Wyoming,final,2026-11-21T02:00:00+00:00,New Mexico,Wyoming,2026-11-21T02:00:00+00:00,New Mexico,Wyoming,2026-11-21T02:00:00Z,,False
+6677588,401874297,upcoming,listing revised,Boise St.,Texas,pre,2026-12-19T20:30:00+00:00,Texas,Boise St.,2026-12-19T20:30:00+00:00,Boise State,Texas,2026-12-19T20:30:00+00:00,College Football Playoff First Round Game,False
+6677591,401874295,upcoming,unchanged listing,Indiana,BYU,pre,2026-12-19T01:00:00+00:00,Indiana,BYU,2026-12-19T01:00:00+00:00,Indiana,BYU,2026-12-19T01:00:00+00:00,College Football Playoff First Round Game,False
+6677592,401874296,upcoming,unchanged listing,Iowa,Tennessee,pre,2026-12-19T17:00:00+00:00,Iowa,Tennessee,2026-12-19T17:00:00+00:00,Iowa,Tennessee,2026-12-19T17:00:00+00:00,College Football Playoff First Round Game,False
+6677595,401874298,upcoming,unchanged listing,Texas Tech,Miami (FL),pre,2026-12-20T00:30:00+00:00,Texas Tech,Miami (FL),2026-12-20T00:30:00+00:00,Texas Tech,Miami,2026-12-20T00:30:00+00:00,College Football Playoff First Round Game,False
+6677596,401874321,pending_participants,unchanged listing,,Wake Forest,pre,2027-01-02T01:00:00+00:00,,Wake Forest,2027-01-02T01:00:00+00:00,TBD,Wake Forest,2027-01-02T01:00:00+00:00,College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential,True
+6677597,401874342,pending_participants,listing revised,,Georgia,pre,2027-01-01T21:00:00+00:00,Georgia,,2027-01-01T21:00:00+00:00,TBD,Georgia,2027-01-01T21:00:00+00:00,College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl,True
+6677598,401874320,pending_participants,unchanged listing,,Notre Dame,pre,2027-01-01T17:00:00+00:00,,Notre Dame,2027-01-01T17:00:00+00:00,TBD,Notre Dame,2027-01-01T17:00:00+00:00,College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic,True
+6677599,401874299,pending_participants,listing revised,,Utah,pre,2026-12-31T00:30:00+00:00,Utah,,2026-12-31T00:30:00+00:00,TBD,Utah,2026-12-31T00:30:00+00:00,College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl,True
+6679542,401860926,completed,unchanged listing,Boise St.,Colorado St.,final,2026-11-28T23:00:00+00:00,Boise St.,Colorado St.,2026-11-28T23:00:00+00:00,Boise State,Colorado State,2026-11-28T23:00:00Z,,False
+6679543,401860927,completed,unchanged listing,Oregon St.,Fresno St.,final,2026-11-29T03:00:00+00:00,Oregon St.,Fresno St.,2026-11-29T03:00:00+00:00,Oregon State,Fresno State,2026-11-29T03:00:00Z,,False
+6679544,401860929,completed,unchanged listing,San Diego St.,Washington St.,final,2026-11-28T23:30:00+00:00,San Diego St.,Washington St.,2026-11-28T23:30:00+00:00,San Diego State,Washington State,2026-11-28T23:30:00Z,,False
+6679552,401860928,completed,unchanged listing,Texas St.,Utah St.,final,2026-11-29T02:30:00+00:00,Texas St.,Utah St.,2026-11-29T02:30:00+00:00,Texas State,Utah State,2026-11-29T02:30:00Z,,False
+6679553,401869542,completed,unchanged listing,San Diego St.,Boise St.,final,2026-12-05T01:00:00+00:00,San Diego St.,Boise St.,2026-12-05T01:00:00+00:00,San Diego State,Boise State,2026-12-05T01:00:00Z,Pac-12 Championship,False
+6679554,401869535,completed,unchanged listing,Jacksonville St.,Liberty,final,2026-12-04T23:00:00+00:00,Jacksonville St.,Liberty,2026-12-04T23:00:00+00:00,Jacksonville State,Liberty,2026-12-04T23:00:00Z,Conference USA Championship,False
+6679555,401858318,completed,unchanged listing,Wake Forest,Miami (FL),final,2026-12-05T17:00:00+00:00,Wake Forest,Miami (FL),2026-12-05T17:00:00+00:00,Wake Forest,Miami,2026-12-05T17:00:00Z,ACC Championship,False
+6679610,401869546,completed,unchanged listing,Louisiana Tech,Ga. Southern,final,2026-12-05T00:00:00+00:00,Louisiana Tech,Ga. Southern,2026-12-05T00:00:00+00:00,Louisiana Tech,Georgia Southern,2026-12-05T00:06:00Z,Sun Belt Championship,False
+6679615,401869533,completed,unchanged listing,Texas Tech,Utah,final,2026-12-05T01:00:00+00:00,Texas Tech,Utah,2026-12-05T01:00:00+00:00,Texas Tech,Utah,2026-12-05T01:00:00Z,Edward Jones Big 12 Championship,False
+6679616,401874049,completed,unchanged listing,North Dakota St.,New Mexico,final,2026-12-05T02:00:00+00:00,North Dakota St.,New Mexico,2026-12-05T02:00:00+00:00,North Dakota State,New Mexico,2026-12-05T02:10:00Z,Mountain West Championship,False
+6679617,401869536,completed,unchanged listing,Toledo,Buffalo,final,2026-12-05T17:00:00+00:00,Toledo,Buffalo,2026-12-05T17:00:00+00:00,Toledo,Buffalo,2026-12-05T17:00:00Z,MAC Championship,False
+6679618,401869545,completed,unchanged listing,Texas,Georgia,final,2026-12-05T21:00:00+00:00,Texas,Georgia,2026-12-05T21:00:00+00:00,Texas,Georgia,2026-12-05T21:00:00Z,SEC Championship,False
+6679619,401869534,completed,unchanged listing,UCLA,Indiana,final,2026-12-06T01:00:00+00:00,UCLA,Indiana,2026-12-06T01:00:00+00:00,UCLA,Indiana,2026-12-06T01:00:00Z,Big Ten Championship,False
+6679620,401869532,completed,unchanged listing,North Texas,UTSA,final,2026-12-06T01:00:00+00:00,North Texas,UTSA,2026-12-06T01:00:00+00:00,North Texas,UTSA,2026-12-06T01:00:00Z,American Championship,False
+6679690,401874429,upcoming,unchanged listing,Florida,Nebraska,pre,2026-12-31T17:00:00+00:00,Florida,Nebraska,2026-12-31T17:00:00+00:00,Florida,Nebraska,2026-12-31T17:00:00+00:00,ReliaQuest Bowl,False
+6679691,401874425,upcoming,listing revised,Oklahoma St.,Clemson,pre,2026-12-29T22:30:00+00:00,Clemson,Oklahoma St.,2026-12-29T22:30:00+00:00,Oklahoma State,Clemson,2026-12-29T22:30:00+00:00,Pop-Tarts Bowl,False
+6679692,401874430,upcoming,listing revised,Southern California,Ole Miss,pre,2026-12-31T20:45:00+00:00,Ole Miss,Southern California,2026-12-31T18:45:00+00:00,USC,Ole Miss,2026-12-31T20:45:00+00:00,Las Vegas Bowl,False
+6679693,401915245,upcoming,listing revised,Stanford,Oregon St.,pre,2026-12-24T00:30:00+00:00,Oregon St.,Stanford,2026-12-24T00:30:00+00:00,Stanford,Oregon State,2026-12-24T00:30:00+00:00,San Diego County Credit Union Poinsettia Bowl,False
+6679695,401874428,upcoming,added listing for existing fixture,Penn St.,Kentucky,pre,2026-12-30T20:00:00+00:00,,,,Penn State,Kentucky,2026-12-30T20:00:00+00:00,Liberty Mutual Music City Bowl,False
+6679696,401923399,upcoming,added listing for existing fixture,Ohio,North Dakota St.,pre,2027-01-02T21:30:00+00:00,,,,Ohio,North Dakota State,2027-01-02T21:30:00+00:00,Snoop Dogg Arizona Bowl,False
+6679700,401874410,upcoming,added listing for existing fixture,Toledo,Ga. Southern,pre,2026-12-22T22:00:00+00:00,,,,Toledo,Georgia Southern,2026-12-22T22:00:00+00:00,StaffDNA Cure Bowl,False
+6679701,401874404,upcoming,added listing for existing fixture,North Texas,Buffalo,pre,2026-12-16T02:00:00+00:00,,,,Buffalo,North Texas,2026-12-16T02:00:00+00:00,Frisco Football Classic,False
+6679710,401874321,pending_participants,added listing for existing fixture,TBA,Wake Forest,pre,2027-01-02T01:00:00+00:00,,,,TBD,Wake Forest,2027-01-02T01:00:00+00:00,College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential,True
+6679711,401874342,pending_participants,added listing for existing fixture,TBA,Georgia,pre,2027-01-01T21:00:00+00:00,,,,TBD,Georgia,2027-01-01T21:00:00+00:00,College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl,True
+6679712,401874320,pending_participants,added listing for existing fixture,TBA,Notre Dame,pre,2027-01-01T17:00:00+00:00,,,,TBD,Notre Dame,2027-01-01T17:00:00+00:00,College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic,True
+6679713,401874418,upcoming,added listing for existing fixture,James Madison,Pittsburgh,pre,2026-12-26T19:00:00+00:00,,,,James Madison,Pittsburgh,2026-12-26T19:00:00+00:00,Wasabi Fenway Bowl,False
+6679714,401874299,pending_participants,added listing for existing fixture,TBA,Utah,pre,2026-12-31T00:30:00+00:00,,,,TBD,Utah,2026-12-31T00:30:00+00:00,College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl,True
+6679716,401874403,upcoming,added listing for existing fixture,Kennesaw St.,Tulsa,pre,2026-12-15T22:30:00+00:00,,,,Kennesaw State,Tulsa,2026-12-15T22:30:00+00:00,IS4S Salute to Veterans Bowl,False
+6679717,401932016,upcoming,added listing for existing fixture,South Alabama,Fresno St.,pre,2026-12-17T00:30:00+00:00,,,,South Alabama,Fresno State,2026-12-17T00:30:00+00:00,TransPerfect San Juan Bowl,False
+6679718,401874405,upcoming,added listing for existing fixture,UConn,Fla. Atlantic,pre,2026-12-18T16:00:00+00:00,,,,UConn,Florida Atlantic,2026-12-18T16:00:00+00:00,CURE Auto Insurance Boca Raton Bowl,False
+6679719,401874406,upcoming,added listing for existing fixture,Cincinnati,Alabama,pre,2026-12-18T19:30:00+00:00,,,,Cincinnati,Alabama,2026-12-18T19:30:00+00:00,Union Home Mortgage Gasparilla Bowl,False
+6679720,401874407,upcoming,added listing for existing fixture,App State,Middle Tenn.,pre,2026-12-21T16:00:00+00:00,,,,App State,Middle Tennessee,2026-12-21T16:00:00+00:00,Myrtle Beach Bowl,False
+6679721,401874408,upcoming,added listing for existing fixture,Western Mich.,Texas St.,pre,2026-12-21T19:30:00+00:00,,,,Western Michigan,Texas State,2026-12-21T19:30:00+00:00,Famous Idaho Potato Bowl,False
+6679722,401874409,upcoming,added listing for existing fixture,Delaware,Miami (OH),pre,2026-12-22T18:30:00+00:00,,,,Delaware,Miami (OH),2026-12-22T18:30:00+00:00,Sanders Grossman Law Puerto Rico Bowl,False
+6679723,401874411,upcoming,added listing for existing fixture,Arizona St.,Washington,pre,2026-12-23T01:30:00+00:00,,,,Arizona State,Washington,2026-12-23T01:30:00+00:00,Radiance Technologies Independence Bowl,False
+6679724,401874412,upcoming,added listing for existing fixture,Louisiana,Jacksonville St.,pre,2026-12-23T19:00:00+00:00,,,,Louisiana,Jacksonville State,2026-12-23T19:00:00+00:00,AWM New Orleans Bowl,False
+6679725,401874413,upcoming,added listing for existing fixture,UTSA,Air Force,pre,2026-12-23T22:30:00+00:00,,,,UTSA,Air Force,2026-12-23T22:30:00+00:00,Lockheed Martin Armed Forces Bowl,False
+6679726,401874414,upcoming,added listing for existing fixture,Liberty,New Mexico,pre,2026-12-24T02:00:00+00:00,,,,Liberty,New Mexico,2026-12-24T02:00:00+00:00,Frisco Bowl,False
+6679727,401874415,upcoming,added listing for existing fixture,Wyoming,Tulane,pre,2026-12-24T19:30:00+00:00,,,,Wyoming,Tulane,2026-12-24T19:30:00+00:00,Isleta New Mexico Bowl,False
+6679728,401874416,upcoming,added listing for existing fixture,San Diego St.,UNLV,pre,2026-12-25T00:00:00+00:00,,,,San Diego State,UNLV,2026-12-25T00:00:00+00:00,Sheraton Hawaiʻi Bowl,False
+6679729,401874417,upcoming,added listing for existing fixture,Virginia,Northwestern,pre,2026-12-26T17:00:00+00:00,,,,Virginia,Northwestern,2026-12-26T17:00:00+00:00,Bad Boy Mowers Pinstripe Bowl,False
+6679730,401874419,upcoming,added listing for existing fixture,Illinois,North Carolina,pre,2026-12-26T20:30:00+00:00,,,,Illinois,North Carolina,2026-12-26T20:30:00+00:00,Duke's Mayo Bowl,False
+6679731,401874420,upcoming,added listing for existing fixture,Marshall,Central Mich.,pre,2026-12-26T22:30:00+00:00,,,,Marshall,Central Michigan,2026-12-26T22:30:00+00:00,68 Ventures Bowl,False
+6679732,401874422,upcoming,added listing for existing fixture,Minnesota,UCF,pre,2026-12-27T00:30:00+00:00,,,,Minnesota,UCF,2026-12-27T00:30:00+00:00,Cactus Bowl,False
+6679733,401874423,upcoming,added listing for existing fixture,Army West Point,Virginia Tech,pre,2026-12-28T19:00:00+00:00,,,,Army,Virginia Tech,2026-12-28T19:00:00+00:00,Freedom Mortgage Military Bowl,False
+6679734,401915453,upcoming,added listing for existing fixture,Duke,Arizona,pre,2026-12-28T22:00:00+00:00,,,,Duke,Arizona,2026-12-28T22:00:00+00:00,The Onion Holiday Bowl,False
+6679735,401874424,upcoming,added listing for existing fixture,East Carolina,South Carolina,pre,2026-12-29T19:00:00+00:00,,,,East Carolina,South Carolina,2026-12-29T19:00:00+00:00,JLab Birmingham Bowl,False
+6679736,401874426,upcoming,added listing for existing fixture,Houston,Oregon,pre,2026-12-30T02:00:00+00:00,,,,Houston,Oregon,2026-12-30T02:00:00+00:00,Valero Alamo Bowl,False
+6679737,401874427,upcoming,added listing for existing fixture,Louisville,Auburn,pre,2026-12-30T16:30:00+00:00,,,,Louisville,Auburn,2026-12-30T16:30:00+00:00,TaxSlayer Gator Bowl,False
+6679738,401874396,upcoming,added listing for existing fixture,SMU,UCLA,pre,2026-12-31T19:00:00+00:00,,,,SMU,UCLA,2026-12-31T19:00:00+00:00,Old El Paso Sun Bowl,False
+6679739,401874431,upcoming,added listing for existing fixture,Baylor,Missouri,pre,2027-01-01T00:30:00+00:00,,,,Baylor,Missouri,2027-01-01T00:30:00+00:00,Kinder's Texas Bowl,False
+6679740,401874432,upcoming,added listing for existing fixture,Oklahoma,Wisconsin,pre,2027-01-02T17:00:00+00:00,,,,Oklahoma,Wisconsin,2027-01-02T17:00:00+00:00,Ethos Citrus Bowl,False
+6679741,401874433,upcoming,added listing for existing fixture,Memphis,Louisiana Tech,pre,2027-01-02T20:30:00+00:00,,,,Memphis,Louisiana Tech,2027-01-02T20:30:00+00:00,SERVPRO First Responder Bowl,False
+6679742,401874395,upcoming,added listing for existing fixture,Iowa St.,LSU,pre,2027-01-03T00:30:00+00:00,,,,Iowa State,LSU,2027-01-03T00:30:00+00:00,AutoZone Liberty Bowl,False
