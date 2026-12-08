@@ -1,0 +1,11 @@
+{
+  "card_recounts": 786,
+  "vote_arrays": 262,
+  "ballot_decisions": 135978,
+  "unique_contracts": 519,
+  "last_week_settlements_flipped": 6,
+  "held_outcome_vote_changes": 0,
+  "consistent_market_fallbacks": true,
+  "earlier_only_residual_training": true,
+  "model_refits": 0
+}
