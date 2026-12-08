@@ -1,0 +1,616 @@
+contract_design,horizon,population,market,registered_family,named_settings,distinct_vote_vectors,family_best_correct,graded,matched_control_correct,best_primary_supported,best_primary_fallback,best_observed_example
+native,T-5d,observed,spread,Repriced multi-source sport consensus,40,28,98,181,81,181,0,Frontier / available sport median / sport 0.25 / YES 0.5
+native,T-5d,observed,spread,Earlier settled team residual,28,27,97,181,81,151,30,Team residual / 28d / 2 / 2
+native,T-5d,observed,spread,Opponent-adjusted eight-game scoring,20,20,96,181,81,181,0,O / original / sport 0.5 / YES 0.4
+native,T-5d,observed,spread,Prior-season fitted score and rest,20,19,94,181,81,181,0,F / original / sport 0.25 / YES 0.5
+native,T-5d,observed,spread,Earlier eight-game team scoring,20,20,94,181,81,181,0,R / original / sport 0.25 / YES 0.5
+native,T-5d,observed,spread,Chronological penalized logistic model,108,85,94,181,81,135,46,Frontier / own horizon / prices / ridge 16 / shrink 1 / YES 0.5
+native,T-5d,observed,spread,Weekly model selection,2,2,92,181,81,135,46,Frontier + retained / previously settled weekly nomination
+native,T-5d,observed,spread,Alternate-price curve,2,2,89,181,81,181,0,Simultaneous alternate-price curve
+native,T-5d,observed,spread,Sport with price-confidence gate,2700,89,87,181,81,13,168,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.525 / alternate half
+native,T-5d,observed,spread,Strict numerical source ensemble,5,4,86,181,81,181,0,Complete median / F + R
+native,T-5d,observed,spread,N202 prior-trained sport model,20,8,85,181,81,14,167,N202 / original / sport 0.25 / YES 0.4
+native,T-5d,observed,spread,N202 already-selected sport model,20,8,85,181,81,14,167,N202selected / original / sport 0.25 / YES 0.4
+native,T-5d,observed,spread,N205 original XGBoost beta-CDF margin,20,11,85,181,81,14,167,Xbeta / original / sport 0.25 / YES 0.4
+native,T-5d,observed,spread,N205 original XGBoost raw empirical margin,20,11,85,181,81,14,167,Xraw / original / sport 0.25 / YES 0.4
+native,T-5d,observed,spread,Past-week probability calibration,10,4,84,181,81,135,46,O / earlier-settled market-offset ridge16
+native,T-5d,observed,spread,N231 genuinely issued score law,20,1,81,181,81,0,181,N231issued / original / sport 0.25 / YES 0.4
+native,T-5d,observed,spread,N231 archived PMF with independent artifact timestamp,20,1,81,181,81,0,181,N231sealed / original / sport 0.25 / YES 0.4
+native,T-5d,observed,spread,Control,1,1,81,181,81,0,181,Fixed shorter-payout Kalshi
+native,T-5d,observed,spread,Cross-horizon price projection,20,1,81,181,81,0,181,Frontier / prior price earliest / weight 0
+native,T-5d,observed,total,Prior-season fitted score and rest,40,38,102,181,95,181,0,F / inverted / sport 0.5 / YES 0.5
+native,T-5d,observed,total,Sport with price-confidence gate,3240,99,100,181,95,14,167,N202 / original / sport 0.5 / YES 0.45 / max price confidence 0.525 / alternate half
+native,T-5d,observed,total,Chronological penalized logistic model,108,89,100,181,95,135,46,Frontier / grouped horizons / consensus / ridge 16 / shrink 1 / YES 0.45
+native,T-5d,observed,total,N202 prior-trained sport model,40,20,99,181,95,14,167,N202 / original / sport 0.5 / YES 0.45
+native,T-5d,observed,total,N202 already-selected sport model,40,20,99,181,95,14,167,N202selected / original / sport 0.5 / YES 0.45
+native,T-5d,observed,total,Opponent-adjusted eight-game scoring,40,37,99,181,95,181,0,O / inverted / sport 0.25 / YES 0.5
+native,T-5d,observed,total,Earlier eight-game team scoring,40,39,99,181,95,181,0,R / inverted / sport 0.75 / YES 0.45
+native,T-5d,observed,total,Repriced multi-source sport consensus,60,38,99,181,95,14,167,Frontier / inverse-tree consensus / sport 0.75 / YES 0.55
+native,T-5d,observed,total,Strict numerical source ensemble,5,4,97,181,95,14,167,Complete median / F + N202
+native,T-5d,observed,total,Alternate-price curve,2,2,97,181,95,181,0,Simultaneous alternate-price curve
+native,T-5d,observed,total,Cross-sport prior-week Extra Trees direction,3,2,97,181,95,14,167,Frontier / donor 233 / Extra Trees earlier settled selection
+native,T-5d,observed,total,Past-week probability calibration,8,4,96,181,95,135,46,F / earlier-settled market-offset ridge16
+native,T-5d,observed,total,N231 genuinely issued score law,40,1,95,181,95,0,181,N231issued / inverted / sport 0.25 / YES 0.4
+native,T-5d,observed,total,N231 archived PMF with independent artifact timestamp,40,1,95,181,95,0,181,N231sealed / inverted / sport 0.25 / YES 0.4
+native,T-5d,observed,total,Control,1,1,95,181,95,0,181,Fixed shorter-payout Kalshi
+native,T-5d,observed,total,Cross-horizon price projection,20,1,95,181,95,0,181,Frontier / prior price earliest / weight 0
+native,T-5d,observed,total,Earlier settled team residual,28,24,94,181,95,148,33,Team residual / 28d / 24 / 0.5
+native,T-5d,observed,total,Weekly model selection,2,2,94,181,95,135,46,Retained / Earlier-settled complete-roster weekly nomination
+native,T-1d,observed,spread,Sport with price-confidence gate,2700,477,104,183,97,55,128,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / fixed
+native,T-1d,observed,spread,N202 prior-trained sport model,20,15,100,183,97,169,14,N202 / original / sport 0.5 / YES 0.45
+native,T-1d,observed,spread,Chronological penalized logistic model,108,105,98,183,97,136,47,Frontier / grouped horizons / prices / ridge 64 / shrink 0.5 / YES 0.5
+native,T-1d,observed,spread,N231 genuinely issued score law,20,9,97,183,97,12,171,N231issued / original / sport 1 / YES 0.4
+native,T-1d,observed,spread,N231 archived PMF with independent artifact timestamp,20,1,97,183,97,0,183,N231sealed / original / sport 0.25 / YES 0.4
+native,T-1d,observed,spread,N205 original XGBoost beta-CDF margin,20,20,97,183,97,169,14,Xbeta / original / sport 0.5 / YES 0.4
+native,T-1d,observed,spread,N205 original XGBoost raw empirical margin,20,20,97,183,97,169,14,Xraw / original / sport 0.5 / YES 0.4
+native,T-1d,observed,spread,Control,1,1,97,183,97,0,183,Fixed shorter-payout Kalshi
+native,T-1d,observed,spread,Cross-horizon price projection,20,9,97,183,97,181,2,Frontier / prior price earliest / weight 0
+native,T-1d,observed,spread,Opponent-adjusted eight-game scoring,20,20,96,183,97,183,0,O / original / sport 0.25 / YES 0.45
+native,T-1d,observed,spread,Earlier settled team residual,28,24,96,183,97,166,17,Team residual / 84d / 24 / 1
+native,T-1d,observed,spread,Strict numerical source ensemble,5,4,94,183,97,12,171,Complete median / F + N202 + N231issued
+native,T-1d,observed,spread,Past-week probability calibration,10,8,94,183,97,25,158,N202selected / earlier-settled market-offset ridge16
+native,T-1d,observed,spread,Prior-season fitted score and rest,20,17,93,183,97,183,0,F / original / sport 0.25 / YES 0.4
+native,T-1d,observed,spread,Earlier eight-game team scoring,20,19,93,183,97,183,0,R / original / sport 0.25 / YES 0.4
+native,T-1d,observed,spread,Alternate-price curve,2,2,93,183,97,183,0,Half-market alternate-price curve
+native,T-1d,observed,spread,Repriced multi-source sport consensus,40,35,93,183,97,183,0,Frontier / available sport median / sport 0.25 / YES 0.4
+native,T-1d,observed,spread,N202 already-selected sport model,20,10,92,183,97,25,158,N202selected / original / sport 0.25 / YES 0.4
+native,T-1d,observed,spread,Weekly model selection,2,1,85,183,97,118,65,Frontier + retained / previously settled weekly nomination
+native,T-1d,observed,total,N202 prior-trained sport model,40,39,117,183,89,169,14,N202 / inverted / sport 0.75 / YES 0.45
+native,T-1d,observed,total,Sport with price-confidence gate,3240,483,117,183,89,167,16,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half
+native,T-1d,observed,total,Prior-season fitted score and rest,40,38,113,183,89,183,0,F / inverted / sport 0.5 / YES 0.5
+native,T-1d,observed,total,Weekly model selection,2,1,108,183,89,129,54,Frontier + retained / previously settled weekly nomination
+native,T-1d,observed,total,Earlier eight-game team scoring,40,39,106,183,89,183,0,R / inverted / sport 0.75 / YES 0.4
+native,T-1d,observed,total,Opponent-adjusted eight-game scoring,40,40,105,183,89,183,0,O / inverted / sport 0.75 / YES 0.4
+native,T-1d,observed,total,Cross-sport prior-week Extra Trees direction,3,3,105,183,89,169,14,Frontier / donor 233 / Extra Trees inverse
+native,T-1d,observed,total,Chronological penalized logistic model,108,99,105,183,89,136,47,Frontier / grouped horizons / individual / ridge 16 / shrink 1 / YES 0.45
+native,T-1d,observed,total,Past-week probability calibration,8,6,104,183,89,136,47,F / earlier-settled market-offset ridge16
+native,T-1d,observed,total,Repriced multi-source sport consensus,60,58,99,183,89,169,14,Frontier / inverse-tree consensus / sport 1 / YES 0.4
+native,T-1d,observed,total,N202 already-selected sport model,40,27,94,183,89,25,158,N202selected / inverted / sport 0.5 / YES 0.45
+native,T-1d,observed,total,Cross-horizon price projection,20,9,92,183,89,87,96,Frontier / prior price same ticker / weight 0.75
+native,T-1d,observed,total,N231 genuinely issued score law,40,20,91,183,89,12,171,N231issued / original / sport 0.25 / YES 0.45
+native,T-1d,observed,total,Earlier settled team residual,28,27,91,183,89,165,18,Team residual / 28d / 8 / 0.5
+native,T-1d,observed,total,Alternate-price curve,2,2,91,183,89,183,0,Simultaneous alternate-price curve
+native,T-1d,observed,total,N231 archived PMF with independent artifact timestamp,40,1,89,183,89,0,183,N231sealed / inverted / sport 0.25 / YES 0.4
+native,T-1d,observed,total,Strict numerical source ensemble,5,4,89,183,89,12,171,Complete median / F + N202 + N231issued
+native,T-1d,observed,total,Control,1,1,89,183,89,0,183,Fixed shorter-payout Kalshi
+native,T-1h,observed,spread,Sport with price-confidence gate,2700,638,120,191,110,2,189,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half
+native,T-1h,observed,spread,Alternate-price curve,2,2,119,191,110,189,2,Half-market alternate-price curve
+native,T-1h,observed,spread,Chronological penalized logistic model,108,95,118,191,110,144,47,Frontier / own horizon / prices / ridge 4 / shrink 1 / YES 0.45
+native,T-1h,observed,spread,Earlier settled team residual,28,28,114,191,110,175,16,Team residual / 0d / 24 / 0.5
+native,T-1h,observed,spread,N202 prior-trained sport model,20,20,112,191,110,181,10,N202 / original / sport 0.5 / YES 0.5
+native,T-1h,observed,spread,N231 genuinely issued score law,20,11,112,191,110,12,179,N231issued / original / sport 0.25 / YES 0.45
+native,T-1h,observed,spread,Past-week probability calibration,10,7,112,191,110,144,47,O / earlier-settled market-offset ridge16
+native,T-1h,observed,spread,Cross-horizon price projection,20,14,112,191,110,111,80,Frontier / prior price same ticker / weight 1
+native,T-1h,observed,spread,N205 original XGBoost beta-CDF margin,20,20,111,191,110,178,13,Xbeta / original / sport 0.5 / YES 0.55
+native,T-1h,observed,spread,N205 original XGBoost raw empirical margin,20,20,111,191,110,178,13,Xraw / original / sport 0.5 / YES 0.55
+native,T-1h,observed,spread,N202 already-selected sport model,20,11,110,191,110,28,163,N202selected / original / sport 0.25 / YES 0.4
+native,T-1h,observed,spread,N231 archived PMF with independent artifact timestamp,20,1,110,191,110,0,191,N231sealed / original / sport 0.25 / YES 0.4
+native,T-1h,observed,spread,Control,1,1,110,191,110,0,191,Fixed shorter-payout Kalshi
+native,T-1h,observed,spread,Weekly model selection,2,2,110,191,110,56,135,Retained / Earlier-settled complete-roster weekly nomination
+native,T-1h,observed,spread,Repriced multi-source sport consensus,40,40,110,191,110,191,0,Frontier / available sport median / sport 0.25 / YES 0.45
+native,T-1h,observed,spread,Earlier eight-game team scoring,20,20,109,191,110,191,0,R / original / sport 0.25 / YES 0.55
+native,T-1h,observed,spread,Strict numerical source ensemble,5,5,109,191,110,12,179,Complete median / F + N231issued
+native,T-1h,observed,spread,Prior-season fitted score and rest,20,20,108,191,110,191,0,F / original / sport 0.75 / YES 0.5
+native,T-1h,observed,spread,Opponent-adjusted eight-game scoring,20,20,106,191,110,191,0,O / original / sport 0.25 / YES 0.4
+native,T-1h,exact,spread,Prior-season fitted score and rest,20,12,40,59,39,59,0,F / original / sport 0.75 / YES 0.5
+native,T-1h,exact,spread,N202 prior-trained sport model,20,15,40,59,39,59,0,N202 / original / sport 0.25 / YES 0.45
+native,T-1h,exact,spread,Opponent-adjusted eight-game scoring,20,14,40,59,39,59,0,O / original / sport 0.25 / YES 0.45
+native,T-1h,exact,spread,Earlier eight-game team scoring,20,13,40,59,39,59,0,R / original / sport 0.25 / YES 0.45
+native,T-1h,exact,spread,Earlier settled team residual,28,9,40,59,39,59,0,Team residual / 0d / 2 / 1
+native,T-1h,exact,spread,Sport with price-confidence gate,2700,41,40,59,39,1,58,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half
+native,T-1h,exact,spread,Alternate-price curve,2,2,40,59,39,57,2,Simultaneous alternate-price curve
+native,T-1h,exact,spread,Repriced multi-source sport consensus,40,23,40,59,39,59,0,Frontier / available sport median / sport 0.25 / YES 0.45
+native,T-1h,exact,spread,Chronological penalized logistic model,108,26,40,59,39,59,0,Frontier / grouped horizons / consensus / ridge 16 / shrink 1 / YES 0.55
+native,T-1h,exact,spread,N202 already-selected sport model,20,3,39,59,39,8,51,N202selected / original / sport 0.25 / YES 0.4
+native,T-1h,exact,spread,N231 genuinely issued score law,20,1,39,59,39,0,59,N231issued / original / sport 0.25 / YES 0.4
+native,T-1h,exact,spread,N231 archived PMF with independent artifact timestamp,20,1,39,59,39,0,59,N231sealed / original / sport 0.25 / YES 0.4
+native,T-1h,exact,spread,N205 original XGBoost beta-CDF margin,20,10,39,59,39,59,0,Xbeta / original / sport 0.25 / YES 0.5
+native,T-1h,exact,spread,N205 original XGBoost raw empirical margin,20,12,39,59,39,59,0,Xraw / original / sport 0.25 / YES 0.5
+native,T-1h,exact,spread,Strict numerical source ensemble,5,4,39,59,39,59,0,Complete median / F + N202
+native,T-1h,exact,spread,Past-week probability calibration,10,1,39,59,39,59,0,F / earlier-settled market-offset ridge16
+native,T-1h,exact,spread,Control,1,1,39,59,39,0,59,Fixed shorter-payout Kalshi
+native,T-1h,exact,spread,Weekly model selection,2,2,39,59,39,0,59,Retained / Earlier-settled complete-roster weekly nomination
+native,T-1h,exact,spread,Cross-horizon price projection,20,2,39,59,39,59,0,Frontier / prior price earliest / weight 0
+native,T-1h,observed,total,Sport with price-confidence gate,3240,855,123,191,110,113,78,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / prior logistic
+native,T-1h,observed,total,Chronological penalized logistic model,108,104,117,191,110,144,47,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.5
+native,T-1h,observed,total,Prior-season fitted score and rest,40,40,116,191,110,191,0,F / inverted / sport 0.25 / YES 0.5
+native,T-1h,observed,total,N202 prior-trained sport model,40,40,114,191,110,181,10,N202 / inverted / sport 0.25 / YES 0.5
+native,T-1h,observed,total,N202 already-selected sport model,40,38,113,191,110,29,162,N202selected / inverted / sport 0.25 / YES 0.45
+native,T-1h,observed,total,Past-week probability calibration,8,6,113,191,110,29,162,N202selected / earlier-settled market-offset ridge16
+native,T-1h,observed,total,Repriced multi-source sport consensus,60,60,113,191,110,181,10,Frontier / inverse-tree consensus / sport 0.25 / YES 0.45
+native,T-1h,observed,total,N231 genuinely issued score law,40,26,112,191,110,13,178,N231issued / inverted / sport 0.25 / YES 0.4
+native,T-1h,observed,total,Earlier eight-game team scoring,40,40,112,191,110,191,0,R / original / sport 0.25 / YES 0.45
+native,T-1h,observed,total,Strict numerical source ensemble,5,4,112,191,110,13,178,Complete median / F + N202 + N231issued
+native,T-1h,observed,total,Opponent-adjusted eight-game scoring,40,40,111,191,110,191,0,O / inverted / sport 0.25 / YES 0.45
+native,T-1h,observed,total,Weekly model selection,2,1,111,191,110,71,120,Frontier + retained / previously settled weekly nomination
+native,T-1h,observed,total,N231 archived PMF with independent artifact timestamp,40,1,110,191,110,0,191,N231sealed / inverted / sport 0.25 / YES 0.4
+native,T-1h,observed,total,Control,1,1,110,191,110,0,191,Fixed shorter-payout Kalshi
+native,T-1h,observed,total,Cross-horizon price projection,20,17,110,191,110,183,8,Frontier / prior price earliest / weight 0
+native,T-1h,observed,total,Earlier settled team residual,28,25,108,191,110,175,16,Team residual / 28d / 24 / 0.5
+native,T-1h,observed,total,Alternate-price curve,2,2,107,191,110,184,7,Half-market alternate-price curve
+native,T-1h,observed,total,Cross-sport prior-week Extra Trees direction,3,3,97,191,110,181,10,Frontier / donor 233 / Extra Trees inverse
+native,T-1h,exact,total,Sport with price-confidence gate,3240,175,51,74,44,11,63,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half
+native,T-1h,exact,total,N202 prior-trained sport model,40,40,50,74,44,74,0,N202 / inverted / sport 0.25 / YES 0.45
+native,T-1h,exact,total,Repriced multi-source sport consensus,60,50,49,74,44,74,0,Frontier / inverse-tree consensus / sport 0.25 / YES 0.45
+native,T-1h,exact,total,Prior-season fitted score and rest,40,39,48,74,44,74,0,F / original / sport 0.25 / YES 0.45
+native,T-1h,exact,total,N202 already-selected sport model,40,25,48,74,44,15,59,N202selected / inverted / sport 0.25 / YES 0.45
+native,T-1h,exact,total,Earlier eight-game team scoring,40,39,48,74,44,74,0,R / original / sport 0.25 / YES 0.45
+native,T-1h,exact,total,Chronological penalized logistic model,108,91,48,74,44,74,0,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.5
+native,T-1h,exact,total,Weekly model selection,2,1,47,74,44,16,58,Frontier + retained / previously settled weekly nomination
+native,T-1h,exact,total,N231 genuinely issued score law,40,18,46,74,44,7,67,N231issued / original / sport 0.25 / YES 0.6
+native,T-1h,exact,total,Opponent-adjusted eight-game scoring,40,40,46,74,44,74,0,O / inverted / sport 0.25 / YES 0.55
+native,T-1h,exact,total,Earlier settled team residual,28,17,45,74,44,74,0,Team residual / 28d / 2 / 2
+native,T-1h,exact,total,Strict numerical source ensemble,5,4,45,74,44,7,67,Complete median / F + N202 + N231issued
+native,T-1h,exact,total,Past-week probability calibration,8,5,45,74,44,74,0,F / earlier-settled market-offset ridge16
+native,T-1h,exact,total,Cross-horizon price projection,20,4,45,74,44,73,1,Frontier / prior price earliest / weight 0.25
+native,T-1h,exact,total,N231 archived PMF with independent artifact timestamp,40,1,44,74,44,0,74,N231sealed / inverted / sport 0.25 / YES 0.4
+native,T-1h,exact,total,Control,1,1,44,74,44,0,74,Fixed shorter-payout Kalshi
+native,T-1h,exact,total,Alternate-price curve,2,1,44,74,44,67,7,Half-market alternate-price curve
+native,T-1h,exact,total,Cross-sport prior-week Extra Trees direction,3,2,44,74,44,74,0,Frontier / donor 233 / Extra Trees original
+native,T-1h,observed,winner,Prior-season fitted score and rest,20,2,1,1,1,1,0,F / original / sport 0.25 / YES 0.4
+native,T-1h,observed,winner,N231 genuinely issued score law,20,1,1,1,1,1,0,N231issued / original / sport 0.25 / YES 0.4
+native,T-1h,observed,winner,N231 archived PMF with independent artifact timestamp,20,1,1,1,1,0,1,N231sealed / original / sport 0.25 / YES 0.4
+native,T-1h,observed,winner,Opponent-adjusted eight-game scoring,20,2,1,1,1,1,0,O / original / sport 0.25 / YES 0.4
+native,T-1h,observed,winner,Earlier eight-game team scoring,20,2,1,1,1,1,0,R / original / sport 0.25 / YES 0.4
+native,T-1h,observed,winner,Earlier settled team residual,28,1,1,1,1,0,1,Team residual / 0d / 2 / 0.5
+native,T-1h,observed,winner,N205 original XGBoost beta-CDF margin,20,1,1,1,1,1,0,Xbeta / original / sport 0.25 / YES 0.4
+native,T-1h,observed,winner,N205 original XGBoost raw empirical margin,20,1,1,1,1,1,0,Xraw / original / sport 0.25 / YES 0.4
+native,T-1h,observed,winner,Strict numerical source ensemble,3,2,1,1,1,1,0,Complete median / F + N231issued
+native,T-1h,observed,winner,Past-week probability calibration,8,1,1,1,1,0,1,F / earlier-settled market-offset ridge16
+native,T-1h,observed,winner,Control,1,1,1,1,1,0,1,Fixed shorter-payout Kalshi
+native,T-1h,observed,winner,Weekly model selection,2,1,1,1,1,0,1,Frontier + retained / previously settled weekly nomination
+native,T-1h,observed,winner,Alternate-price curve,2,1,1,1,1,0,1,Half-market alternate-price curve
+native,T-1h,observed,winner,Sport with price-confidence gate,2160,1,1,1,1,0,1,N231issued / original / sport 0.25 / YES 0.4 / max price confidence 0.505 / alternate half
+native,T-1h,observed,winner,Repriced multi-source sport consensus,40,2,1,1,1,1,0,Frontier / available sport median / sport 0.25 / YES 0.4
+native,T-1h,observed,winner,Chronological penalized logistic model,108,1,1,1,1,1,0,Frontier / grouped horizons / consensus / ridge 16 / shrink 0.5 / YES 0.45
+native,T-1h,observed,winner,Cross-horizon price projection,20,1,1,1,1,0,1,Frontier / prior price earliest / weight 0
+native,T-15m,observed,spread,Archived confidence grid,10800,3343,116,193,100,144,49,Confidence / Alternate-curve half-market / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL
+native,T-15m,observed,spread,Archive alternate-menu,1200,925,114,193,100,129,64,Archive menu / Half-market curve fallback / spread|N205/xgboost/cdf_beta|1/4|9/20|ORIGINAL
+native,T-15m,observed,spread,Chronological penalized logistic model,108,105,114,193,100,145,48,Frontier / own horizon / consensus / ridge 16 / shrink 1 / YES 0.45
+native,T-15m,observed,spread,Repriced N202,1120,239,113,193,100,116,77,Repriced N202 / verified inputs by quote / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / Fixed Kalshi / 0.515
+native,T-15m,observed,spread,Repriced multi-source sport consensus,40,36,112,193,100,193,0,Frontier / available sport median / sport 0.25 / YES 0.45
+native,T-15m,observed,spread,2025 bank and portfolio,35,31,110,193,100,193,0,2025 bank and portfolio / team residual 28d/24/1
+native,T-15m,observed,spread,team-residual,28,27,108,193,100,193,0,team-residual / Sensitivity / 84 / 2 / 0.5
+native,T-15m,observed,spread,Fixed archived grid,400,325,107,193,100,180,13,spread|football_control/huber_ridge/calibrated|1/2|1/2|ORIGINAL
+native,T-15m,observed,spread,team-held-picks,2,2,107,193,100,128,65,team-held-picks / 36 / fixed Kalshi on unmatched contracts
+native,T-15m,observed,spread,Sports fallback,21,21,106,193,100,180,13,Sports fallback / spread|football_control/ridge/calibrated|1|1/2|ORIGINAL
+native,T-15m,observed,spread,menu-consensus,9,9,106,193,100,193,0,menu-consensus / Half-market curve fallback / Weekly selector
+native,T-15m,observed,spread,Cross-horizon price projection,20,17,105,193,100,162,31,Frontier / prior price same ticker / weight 1
+native,T-15m,observed,spread,Weekly model selection,2,1,104,193,100,92,101,All eligible recipes / earlier-settled weekly nomination
+native,T-15m,observed,spread,compact-held-picks,6,6,104,193,100,128,65,compact-held-picks / sport-plus-market / fixed Kalshi on unmatched contracts
+native,T-15m,observed,spread,paired-review,1,1,104,193,100,111,82,paired-review / Official previously deployed weekly policy
+native,T-15m,observed,spread,probability-stack,4,4,104,193,100,193,0,probability-stack / 1
+native,T-15m,observed,spread,source-confidence,1,1,104,193,100,193,0,source-confidence / Earlier-settled weekly selector
+native,T-15m,observed,spread,Monday committees,8,7,103,193,100,193,0,Monday committees / Monday expanded residual election
+native,T-15m,observed,spread,point-residual,37,19,103,193,100,193,0,point-residual / 11
+native,T-15m,observed,spread,Donors through 222,9,7,102,193,100,9,184,Donors through 222 / Retrospective timeline / strict complete median N231 with score/rest
+native,T-15m,observed,spread,Numerical donor receivers,37,18,102,193,100,9,184,Numerical donor receivers / recorded T120 | Signed N231 then eight-game sport fallback
+native,T-15m,observed,spread,Prior-law and weekly archive,13,10,102,193,100,9,184,"Prior-law and weekly archive / As-of incumbent, recorded forecast by T120"
+native,T-15m,observed,spread,quote-timing,6,6,102,193,100,17,176,quote-timing / Earlier paired quote
+native,T-15m,observed,spread,Price only,1,1,100,193,100,0,193,Fixed shorter-payout Kalshi
+native,T-15m,observed,spread,Previously registered incumbent,1,1,100,193,100,13,180,Previously registered incumbent
+native,T-15m,observed,spread,Weekly policy by settled outcomes,1,1,100,193,100,193,0,Weekly policy by settled outcomes
+native,T-15m,observed,spread,frontier-held-picks,6,5,100,193,100,192,1,frontier-held-picks / fixed market / fixed Kalshi on unmatched contracts
+native,T-15m,observed,spread,late-receivers,13,7,100,193,100,0,193,late-receivers / control
+native,T-15m,observed,spread,Native archive representative pool,4,3,98,193,100,148,45,Native archive representative pool / 42-day Brier pool
+native,T-15m,observed,spread,close-gate-held,1,1,98,193,100,192,1,close-gate-held /  / fixed Kalshi on unmatched contracts
+native,T-15m,observed,spread,drive-profile,46,39,97,193,100,193,0,drive-profile / 12 / Sensitivity
+native,T-15m,observed,spread,native-curve-held,2,2,97,193,100,192,1,native-curve-held / half_native / fixed Kalshi on unmatched contracts
+native,T-15m,observed,spread,weekly-experts,9,8,97,193,100,193,0,weekly-experts / four-week half-life / 0.25
+native,T-15m,observed,spread,joint-score,19,16,96,193,100,192,1,joint-score / league / joint / 0.01 / half
+native,T-15m,observed,spread,private/public/qb-error-decisions.csv,1,1,96,193,100,192,1,private/public/qb-error-decisions.csv / listed quarterbacks / fixed Kalshi on unmatched contracts
+native,T-15m,observed,spread,Native archive ensemble transfers,10,10,95,193,100,148,45,Native archive ensemble transfers / weekly market offset
+native,T-15m,observed,spread,Original N231,3,1,95,193,100,193,0,Original N231 PMF
+native,T-15m,observed,spread,Weekly incumbent by registered source,1,1,95,193,100,191,2,Weekly incumbent by registered source
+native,T-15m,observed,spread,transfer-held-picks,2,2,94,193,100,192,1,transfer-held-picks / NFL_TEAM_EMPIRICAL_TAIL_8_S5_HALF_MARKET / fixed Kalshi on unmatched contracts
+native,T-15m,observed,spread,private/public/qb-score-decisions.csv,4,4,92,193,100,192,1,private/public/qb-score-decisions.csv / Team only with native half blend / fixed Kalshi on unmatched contracts
+native,T-15m,observed,spread,schedule-heads,22,22,92,193,100,193,0,schedule-heads / Full schedule and form / tree20_local160
+native,T-15m,observed,spread,transfer-pool-held,2,1,92,193,100,192,1,transfer-pool-held / expanding / fixed Kalshi on unmatched contracts
+native,T-15m,observed,spread,opponent-scores,15,12,88,193,100,193,0,opponent-scores / Long robust / One-third score
+native,T-15m,observed,spread,season-score-decisions,1,1,88,193,100,192,1,season-score-decisions / Frozen Gaussian score law / fixed Kalshi on unmatched contracts
+native,T-15m,observed,spread,airport-taf,6,4,87,193,100,105,88,airport-taf / omit precipitation
+native,T-15m,exact,spread,Archived confidence grid,10800,3343,115,192,99,144,48,Confidence / Alternate-curve half-market / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL
+native,T-15m,exact,spread,Archive alternate-menu,1200,925,113,192,99,129,63,Archive menu / Half-market curve fallback / spread|N205/xgboost/cdf_beta|1/4|9/20|ORIGINAL
+native,T-15m,exact,spread,Chronological penalized logistic model,108,105,113,192,99,144,48,Frontier / own horizon / consensus / ridge 16 / shrink 1 / YES 0.45
+native,T-15m,exact,spread,Repriced N202,1120,236,112,192,99,116,76,Repriced N202 / verified inputs by quote / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / Fixed Kalshi / 0.515
+native,T-15m,exact,spread,Repriced multi-source sport consensus,40,36,111,192,99,192,0,Frontier / available sport median / sport 0.25 / YES 0.45
+native,T-15m,exact,spread,2025 bank and portfolio,35,31,109,192,99,192,0,2025 bank and portfolio / team residual 28d/24/1
+native,T-15m,exact,spread,team-residual,28,27,107,192,99,192,0,team-residual / Sensitivity / 84 / 2 / 0.5
+native,T-15m,exact,spread,Fixed archived grid,400,325,106,192,99,180,12,spread|football_control/huber_ridge/calibrated|1/2|1/2|ORIGINAL
+native,T-15m,exact,spread,Sports fallback,21,21,106,192,99,180,12,Sports fallback / spread|football_control/ridge/calibrated|1|1/2|ORIGINAL
+native,T-15m,exact,spread,team-held-picks,2,2,106,192,99,128,64,team-held-picks / 36 / fixed Kalshi on unmatched contracts
+native,T-15m,exact,spread,menu-consensus,9,9,105,192,99,192,0,menu-consensus / Half-market curve fallback / Weekly selector
+native,T-15m,exact,spread,Cross-horizon price projection,20,17,104,192,99,162,30,Frontier / prior price same ticker / weight 1
+native,T-15m,exact,spread,Weekly model selection,2,1,103,192,99,92,100,All eligible recipes / earlier-settled weekly nomination
+native,T-15m,exact,spread,compact-held-picks,6,6,103,192,99,128,64,compact-held-picks / sport-plus-market / fixed Kalshi on unmatched contracts
+native,T-15m,exact,spread,paired-review,1,1,103,192,99,111,81,paired-review / Official previously deployed weekly policy
+native,T-15m,exact,spread,probability-stack,4,4,103,192,99,192,0,probability-stack / 1
+native,T-15m,exact,spread,source-confidence,1,1,103,192,99,192,0,source-confidence / Earlier-settled weekly selector
+native,T-15m,exact,spread,Donors through 222,9,7,102,192,99,8,184,Donors through 222 / Retrospective timeline / strict complete median N231 with score/rest
+native,T-15m,exact,spread,Monday committees,8,7,102,192,99,192,0,Monday committees / Monday expanded residual election
+native,T-15m,exact,spread,point-residual,37,19,102,192,99,192,0,point-residual / 11
+native,T-15m,exact,spread,Numerical donor receivers,37,18,101,192,99,8,184,Numerical donor receivers / recorded T120 | Signed N231 then eight-game sport fallback
+native,T-15m,exact,spread,Prior-law and weekly archive,13,10,101,192,99,8,184,"Prior-law and weekly archive / As-of incumbent, recorded forecast by T120"
+native,T-15m,exact,spread,quote-timing,6,6,101,192,99,17,175,quote-timing / Earlier paired quote
+native,T-15m,exact,spread,Price only,1,1,99,192,99,0,192,Fixed shorter-payout Kalshi
+native,T-15m,exact,spread,Previously registered incumbent,1,1,99,192,99,12,180,Previously registered incumbent
+native,T-15m,exact,spread,Weekly policy by settled outcomes,1,1,99,192,99,192,0,Weekly policy by settled outcomes
+native,T-15m,exact,spread,frontier-held-picks,6,5,99,192,99,192,0,frontier-held-picks / fixed market / fixed Kalshi on unmatched contracts
+native,T-15m,exact,spread,late-receivers,13,7,99,192,99,0,192,late-receivers / control
+native,T-15m,exact,spread,Native archive representative pool,4,3,97,192,99,148,44,Native archive representative pool / 42-day Brier pool
+native,T-15m,exact,spread,close-gate-held,1,1,97,192,99,192,0,close-gate-held /  / fixed Kalshi on unmatched contracts
+native,T-15m,exact,spread,drive-profile,46,39,97,192,99,192,0,drive-profile / 12 / Sensitivity
+native,T-15m,exact,spread,native-curve-held,2,2,96,192,99,192,0,native-curve-held / half_native / fixed Kalshi on unmatched contracts
+native,T-15m,exact,spread,weekly-experts,9,8,96,192,99,192,0,weekly-experts / four-week half-life / 0.25
+native,T-15m,exact,spread,joint-score,19,16,95,192,99,192,0,joint-score / league / joint / 0.01 / half
+native,T-15m,exact,spread,private/public/qb-error-decisions.csv,1,1,95,192,99,192,0,private/public/qb-error-decisions.csv / listed quarterbacks / fixed Kalshi on unmatched contracts
+native,T-15m,exact,spread,Native archive ensemble transfers,10,10,94,192,99,148,44,Native archive ensemble transfers / weekly market offset
+native,T-15m,exact,spread,Original N231,3,1,94,192,99,192,0,Original N231 PMF
+native,T-15m,exact,spread,Weekly incumbent by registered source,1,1,94,192,99,191,1,Weekly incumbent by registered source
+native,T-15m,exact,spread,transfer-held-picks,2,2,93,192,99,192,0,transfer-held-picks / NFL_TEAM_EMPIRICAL_TAIL_8_S5_HALF_MARKET / fixed Kalshi on unmatched contracts
+native,T-15m,exact,spread,schedule-heads,22,22,92,192,99,192,0,schedule-heads / Full schedule and form / tree20_local160
+native,T-15m,exact,spread,private/public/qb-score-decisions.csv,4,4,91,192,99,192,0,private/public/qb-score-decisions.csv / Team only with native half blend / fixed Kalshi on unmatched contracts
+native,T-15m,exact,spread,transfer-pool-held,2,1,91,192,99,192,0,transfer-pool-held / expanding / fixed Kalshi on unmatched contracts
+native,T-15m,exact,spread,opponent-scores,15,12,88,192,99,192,0,opponent-scores / Long robust / Score only
+native,T-15m,exact,spread,airport-taf,6,4,87,192,99,104,88,airport-taf / omit precipitation
+native,T-15m,exact,spread,season-score-decisions,1,1,87,192,99,192,0,season-score-decisions / Frozen Gaussian score law / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,Archived confidence grid,10800,2978,108,178,91,135,43,Confidence / Alternate-curve half-market / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL
+native,T-15m,certified,spread,Repriced N202,1120,218,105,178,91,145,33,Repriced N202 / verified inputs by quote / spread|football_control/huber_ridge/calibrated|1|1/2|ORIGINAL / Alternate-curve half-market / 0.525
+native,T-15m,certified,spread,Sports fallback,21,21,104,178,91,167,11,Sports fallback / spread|football_control/ridge/calibrated|1|1/2|ORIGINAL
+native,T-15m,certified,spread,2025 bank and portfolio,35,31,103,178,91,178,0,2025 bank and portfolio / team residual 84d/2/0.5
+native,T-15m,certified,spread,Archive alternate-menu,1200,913,103,178,91,167,11,Archive menu / Pure curve fallback / spread|football_control/huber_ridge/calibrated|1/2|1/2|ORIGINAL
+native,T-15m,certified,spread,Chronological penalized logistic model,108,105,103,178,91,135,43,Frontier / own horizon / consensus / ridge 16 / shrink 1 / YES 0.45
+native,T-15m,certified,spread,team-residual,28,27,102,178,91,178,0,team-residual / Sensitivity / 84 / 2 / 0.5
+native,T-15m,certified,spread,Repriced multi-source sport consensus,40,35,102,178,91,178,0,Frontier / available sport median / sport 0.25 / YES 0.45
+native,T-15m,certified,spread,Fixed archived grid,400,321,100,178,91,167,11,spread|football_control/huber_ridge/calibrated|1/2|1/2|ORIGINAL
+native,T-15m,certified,spread,Monday committees,8,7,97,178,91,178,0,Monday committees / Monday expanded residual election
+native,T-15m,certified,spread,team-held-picks,2,2,97,178,91,121,57,team-held-picks / 36 / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,paired-review,1,1,96,178,91,107,71,paired-review / Official previously deployed weekly policy
+native,T-15m,certified,spread,source-confidence,1,1,96,178,91,178,0,source-confidence / Earlier-settled weekly selector
+native,T-15m,certified,spread,Cross-horizon price projection,20,17,96,178,91,149,29,Frontier / prior price same ticker / weight 1
+native,T-15m,certified,spread,Weekly model selection,2,1,95,178,91,89,89,All eligible recipes / earlier-settled weekly nomination
+native,T-15m,certified,spread,probability-stack,4,4,95,178,91,178,0,probability-stack / 1
+native,T-15m,certified,spread,Donors through 222,9,7,94,178,91,8,170,Donors through 222 / Retrospective timeline / strict complete median N231 with score/rest
+native,T-15m,certified,spread,menu-consensus,9,9,94,178,91,178,0,menu-consensus / Pure curve fallback / Weekly selector
+native,T-15m,certified,spread,quote-timing,6,5,94,178,91,14,164,quote-timing / Reversal
+native,T-15m,certified,spread,Numerical donor receivers,37,17,93,178,91,8,170,Numerical donor receivers / recorded T120 | Signed N231 then eight-game sport fallback
+native,T-15m,certified,spread,Prior-law and weekly archive,13,10,93,178,91,8,170,"Prior-law and weekly archive / As-of incumbent, recorded forecast by T120"
+native,T-15m,certified,spread,compact-held-picks,6,6,93,178,91,121,57,compact-held-picks / sport-plus-market / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,point-residual,37,19,93,178,91,178,0,point-residual / 11
+native,T-15m,certified,spread,Native archive representative pool,4,3,92,178,91,139,39,Native archive representative pool / 42-day Brier pool
+native,T-15m,certified,spread,Previously registered incumbent,1,1,92,178,91,11,167,Previously registered incumbent
+native,T-15m,certified,spread,Weekly policy by settled outcomes,1,1,92,178,91,178,0,Weekly policy by settled outcomes
+native,T-15m,certified,spread,late-receivers,13,7,92,178,91,178,0,late-receivers / intercept R16
+native,T-15m,certified,spread,Price only,1,1,91,178,91,0,178,Fixed shorter-payout Kalshi
+native,T-15m,certified,spread,drive-profile,46,39,91,178,91,178,0,drive-profile / 12 / Sensitivity
+native,T-15m,certified,spread,frontier-held-picks,6,5,91,178,91,178,0,frontier-held-picks / fixed market / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,close-gate-held,1,1,90,178,91,178,0,close-gate-held /  / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,Native archive ensemble transfers,10,10,88,178,91,147,31,Native archive ensemble transfers / calibrated / family majority
+native,T-15m,certified,spread,Original N231,3,1,88,178,91,178,0,Original N231 PMF
+native,T-15m,certified,spread,joint-score,19,16,88,178,91,178,0,joint-score / team / own / 0.10 / pure
+native,T-15m,certified,spread,native-curve-held,2,2,88,178,91,178,0,native-curve-held / half_native / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,private/public/qb-error-decisions.csv,1,1,88,178,91,178,0,private/public/qb-error-decisions.csv / listed quarterbacks / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,transfer-held-picks,2,2,88,178,91,178,0,transfer-held-picks / NFL_TEAM_EMPIRICAL_TAIL_8_S5 / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,weekly-experts,9,8,88,178,91,178,0,weekly-experts / four-week half-life / 0.25
+native,T-15m,certified,spread,schedule-heads,22,22,87,178,91,178,0,schedule-heads / Full schedule and form / tree20_local160
+native,T-15m,certified,spread,transfer-pool-held,2,1,87,178,91,178,0,transfer-pool-held / expanding / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,Weekly incumbent by registered source,1,1,86,178,91,177,1,Weekly incumbent by registered source
+native,T-15m,certified,spread,opponent-scores,15,12,82,178,91,178,0,opponent-scores / Conventional / One-third score
+native,T-15m,certified,spread,private/public/qb-score-decisions.csv,4,4,82,178,91,178,0,private/public/qb-score-decisions.csv / Team only with native half blend / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,season-score-decisions,1,1,82,178,91,178,0,season-score-decisions / Frozen Gaussian score law / fixed Kalshi on unmatched contracts
+native,T-15m,certified,spread,airport-taf,6,4,81,178,91,98,80,airport-taf / omit precipitation
+native,T-15m,observed,total,Fixed archived grid,320,246,122,193,101,180,13,total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL
+native,T-15m,observed,total,New inverse confidence grid,4320,1317,122,193,101,163,30,Confidence / Fixed Kalshi / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL
+native,T-15m,observed,total,Repriced N202,2240,507,121,193,101,170,23,Repriced N202 / verified inputs by quote / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / Weekly probability calibration / 0.515
+native,T-15m,observed,total,Prior-law and weekly archive,13,10,118,193,101,193,0,"Prior-law and weekly archive / Prior fit, T120 score law"
+native,T-15m,observed,total,Numerical donor receivers,37,19,113,193,101,193,0,Numerical donor receivers / chronological T120 | 2025 calibration: forecast and team scoring
+native,T-15m,observed,total,Chronological penalized logistic model,108,97,113,193,101,145,48,Frontier / own horizon / individual / ridge 16 / shrink 1 / YES 0.45
+native,T-15m,observed,total,paired-review,1,1,112,193,101,161,32,paired-review / Official previously deployed weekly policy
+native,T-15m,observed,total,probability-stack,4,4,112,193,101,193,0,probability-stack / 16
+native,T-15m,observed,total,Monday committees,8,7,111,193,101,193,0,Monday committees / Monday three_leading_families
+native,T-15m,observed,total,Native archive ensemble transfers,10,10,109,193,101,148,45,Native archive ensemble transfers / weekly market offset
+native,T-15m,observed,total,Cross-sport prior-week Extra Trees direction,3,3,109,193,101,193,0,Frontier / donor 233 / Extra Trees inverse
+native,T-15m,observed,total,late-receivers,13,7,108,193,101,193,0,late-receivers / offset R4
+native,T-15m,observed,total,team-residual,28,26,107,193,101,193,0,team-residual / Sensitivity / 0 / 24 / 0.5
+native,T-15m,observed,total,2025 bank and portfolio,35,30,107,193,101,193,0,2025 bank and portfolio / full preseason stack
+native,T-15m,observed,total,Weekly model selection,2,1,107,193,101,121,72,All eligible recipes / earlier-settled weekly nomination
+native,T-15m,observed,total,Archived confidence grid,4320,1359,107,193,101,180,13,Confidence / Fixed Kalshi / 0.550 / total|football_control/hist_gradient/calibrated|1/2|9/20|ORIGINAL
+native,T-15m,observed,total,Donors through 222,9,7,107,193,101,132,61,Donors through 222 / Prior-settled weekly market-offset ridge16 / archive mean
+native,T-15m,observed,total,compact-held-picks,6,5,107,193,101,128,65,compact-held-picks / sport-plus-market / fixed Kalshi on unmatched contracts
+native,T-15m,observed,total,point-residual,37,36,107,193,101,193,0,point-residual / 3
+native,T-15m,observed,total,Archive alternate-menu,480,316,106,193,101,180,13,Archive menu / Half-market curve fallback / total|football_control/hist_gradient/calibrated|1/2|9/20|ORIGINAL
+native,T-15m,observed,total,frontier-held-picks,6,5,106,193,101,128,65,frontier-held-picks / sport-plus-market / fixed Kalshi on unmatched contracts
+native,T-15m,observed,total,joint-score,19,19,106,193,101,192,1,joint-score / league / joint / 0.01 / pure
+native,T-15m,observed,total,Weekly incumbent by registered source,1,1,105,193,101,191,2,Weekly incumbent by registered source
+native,T-15m,observed,total,native-curve-held,2,2,105,193,101,189,4,native-curve-held / neighbors_only / fixed Kalshi on unmatched contracts
+native,T-15m,observed,total,Cross-horizon price projection,20,16,105,193,101,191,2,Frontier / prior price latest / weight 1
+native,T-15m,observed,total,menu-consensus,9,9,103,193,101,193,0,menu-consensus / Half-market curve fallback / Weekly selector
+native,T-15m,observed,total,Repriced multi-source sport consensus,60,54,103,193,101,193,0,Frontier / available sport median / sport 0.25 / YES 0.45
+native,T-15m,observed,total,Native archive representative pool,4,3,102,193,101,148,45,Native archive representative pool / earlier accuracy vote
+native,T-15m,observed,total,Price only,1,1,101,193,101,0,193,Fixed shorter-payout Kalshi
+native,T-15m,observed,total,Previously registered incumbent,1,1,101,193,101,13,180,Previously registered incumbent
+native,T-15m,observed,total,Weekly policy by settled outcomes,1,1,101,193,101,193,0,Weekly policy by settled outcomes
+native,T-15m,observed,total,opponent-scores,15,12,101,193,101,193,0,opponent-scores / Short robust / Score only
+native,T-15m,observed,total,quote-timing,6,4,101,193,101,16,177,quote-timing / Continuation
+native,T-15m,observed,total,weekly-experts,9,7,100,193,101,193,0,weekly-experts / Earlier-settled weekly selector
+native,T-15m,observed,total,private/public/qb-score-decisions.csv,4,4,99,193,101,192,1,private/public/qb-score-decisions.csv / Team only with native half blend / fixed Kalshi on unmatched contracts
+native,T-15m,observed,total,Original N231,3,2,98,193,101,193,0,Original N231 PMF
+native,T-15m,observed,total,close-gate-held,1,1,97,193,101,192,1,close-gate-held /  / fixed Kalshi on unmatched contracts
+native,T-15m,observed,total,drive-profile,46,36,96,193,101,193,0,drive-profile / 1 / Sensitivity
+native,T-15m,observed,total,source-confidence,1,1,96,193,101,193,0,source-confidence / Earlier-settled weekly selector
+native,T-15m,observed,total,team-held-picks,2,2,95,193,101,128,65,team-held-picks / 36 / fixed Kalshi on unmatched contracts
+native,T-15m,observed,total,transfer-held-picks,2,2,93,193,101,192,1,transfer-held-picks / NFL_TEAM_EMPIRICAL_TAIL_8_S5 / fixed Kalshi on unmatched contracts
+native,T-15m,observed,total,schedule-heads,22,20,92,193,101,168,25,schedule-heads / Schedule removed / stack_local160_disagreement_gate
+native,T-15m,observed,total,airport-taf,6,6,91,193,101,105,88,airport-taf / omit precipitation
+native,T-15m,observed,total,private/public/qb-error-decisions.csv,1,1,90,193,101,192,1,private/public/qb-error-decisions.csv / listed quarterbacks / fixed Kalshi on unmatched contracts
+native,T-15m,observed,total,Sports fallback,9,9,85,193,101,180,13,Sports fallback / total|football_control/extra_trees/raw|1|1/2|ORIGINAL
+native,T-15m,observed,total,transfer-pool-held,2,1,85,193,101,192,1,transfer-pool-held / expanding / fixed Kalshi on unmatched contracts
+native,T-15m,observed,total,season-score-decisions,1,1,80,193,101,192,1,season-score-decisions / Frozen Gaussian score law / fixed Kalshi on unmatched contracts
+native,T-15m,exact,total,Fixed archived grid,320,246,122,192,101,180,12,total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL
+native,T-15m,exact,total,New inverse confidence grid,4320,1317,122,192,101,163,29,Confidence / Fixed Kalshi / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL
+native,T-15m,exact,total,Repriced N202,2240,492,121,192,101,182,10,Repriced N202 / verified inputs by quote / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / Weekly probability calibration / 0.525
+native,T-15m,exact,total,Prior-law and weekly archive,13,10,118,192,101,192,0,"Prior-law and weekly archive / Prior fit, T120 score law"
+native,T-15m,exact,total,Chronological penalized logistic model,108,97,113,192,101,144,48,Frontier / own horizon / individual / ridge 16 / shrink 1 / YES 0.45
+native,T-15m,exact,total,Numerical donor receivers,37,19,112,192,101,192,0,Numerical donor receivers / chronological T120 | 2025 calibration: forecast and team scoring
+native,T-15m,exact,total,paired-review,1,1,111,192,101,160,32,paired-review / Official previously deployed weekly policy
+native,T-15m,exact,total,probability-stack,4,4,111,192,101,192,0,probability-stack / 16
+native,T-15m,exact,total,Monday committees,8,7,110,192,101,192,0,Monday committees / Monday three_leading_families
+native,T-15m,exact,total,Native archive ensemble transfers,10,10,109,192,101,148,44,Native archive ensemble transfers / weekly market offset
+native,T-15m,exact,total,Cross-sport prior-week Extra Trees direction,3,3,109,192,101,192,0,Frontier / donor 233 / Extra Trees inverse
+native,T-15m,exact,total,late-receivers,13,7,108,192,101,192,0,late-receivers / offset R4
+native,T-15m,exact,total,team-residual,28,26,107,192,101,192,0,team-residual / Sensitivity / 0 / 24 / 0.5
+native,T-15m,exact,total,2025 bank and portfolio,35,30,107,192,101,192,0,2025 bank and portfolio / full preseason stack
+native,T-15m,exact,total,Weekly model selection,2,1,107,192,101,121,71,All eligible recipes / earlier-settled weekly nomination
+native,T-15m,exact,total,Archived confidence grid,4320,1359,107,192,101,180,12,Confidence / Fixed Kalshi / 0.550 / total|football_control/hist_gradient/calibrated|1/2|9/20|ORIGINAL
+native,T-15m,exact,total,Donors through 222,9,7,107,192,101,132,60,Donors through 222 / Prior-settled weekly market-offset ridge16 / archive mean
+native,T-15m,exact,total,compact-held-picks,6,5,107,192,101,128,64,compact-held-picks / sport-plus-market / fixed Kalshi on unmatched contracts
+native,T-15m,exact,total,point-residual,37,36,107,192,101,192,0,point-residual / 3
+native,T-15m,exact,total,Archive alternate-menu,480,316,106,192,101,180,12,Archive menu / Half-market curve fallback / total|football_control/hist_gradient/calibrated|1/2|9/20|ORIGINAL
+native,T-15m,exact,total,frontier-held-picks,6,5,106,192,101,128,64,frontier-held-picks / sport-plus-market / fixed Kalshi on unmatched contracts
+native,T-15m,exact,total,joint-score,19,19,106,192,101,192,0,joint-score / league / joint / 0.01 / pure
+native,T-15m,exact,total,Weekly incumbent by registered source,1,1,105,192,101,191,1,Weekly incumbent by registered source
+native,T-15m,exact,total,native-curve-held,2,2,105,192,101,189,3,native-curve-held / neighbors_only / fixed Kalshi on unmatched contracts
+native,T-15m,exact,total,Cross-horizon price projection,20,16,105,192,101,190,2,Frontier / prior price latest / weight 1
+native,T-15m,exact,total,menu-consensus,9,9,103,192,101,192,0,menu-consensus / Half-market curve fallback / Weekly selector
+native,T-15m,exact,total,Repriced multi-source sport consensus,60,54,103,192,101,192,0,Frontier / available sport median / sport 0.25 / YES 0.45
+native,T-15m,exact,total,Native archive representative pool,4,3,102,192,101,148,44,Native archive representative pool / earlier accuracy vote
+native,T-15m,exact,total,Price only,1,1,101,192,101,0,192,Fixed shorter-payout Kalshi
+native,T-15m,exact,total,opponent-scores,15,12,101,192,101,192,0,opponent-scores / Short robust / Score only
+native,T-15m,exact,total,quote-timing,6,4,101,192,101,16,176,quote-timing / Continuation
+native,T-15m,exact,total,Previously registered incumbent,1,1,100,192,101,12,180,Previously registered incumbent
+native,T-15m,exact,total,Weekly policy by settled outcomes,1,1,100,192,101,192,0,Weekly policy by settled outcomes
+native,T-15m,exact,total,weekly-experts,9,7,100,192,101,192,0,weekly-experts / Earlier-settled weekly selector
+native,T-15m,exact,total,private/public/qb-score-decisions.csv,4,4,99,192,101,192,0,private/public/qb-score-decisions.csv / Team only with native half blend / fixed Kalshi on unmatched contracts
+native,T-15m,exact,total,Original N231,3,2,97,192,101,192,0,Original N231 PMF
+native,T-15m,exact,total,close-gate-held,1,1,97,192,101,192,0,close-gate-held /  / fixed Kalshi on unmatched contracts
+native,T-15m,exact,total,source-confidence,1,1,96,192,101,192,0,source-confidence / Earlier-settled weekly selector
+native,T-15m,exact,total,drive-profile,46,36,95,192,101,192,0,drive-profile / 1 / Sensitivity
+native,T-15m,exact,total,team-held-picks,2,2,95,192,101,128,64,team-held-picks / 36 / fixed Kalshi on unmatched contracts
+native,T-15m,exact,total,transfer-held-picks,2,2,93,192,101,192,0,transfer-held-picks / NFL_TEAM_EMPIRICAL_TAIL_8_S5 / fixed Kalshi on unmatched contracts
+native,T-15m,exact,total,schedule-heads,22,20,92,192,101,168,24,schedule-heads / Schedule removed / stack_local160_disagreement_gate
+native,T-15m,exact,total,airport-taf,6,6,90,192,101,104,88,airport-taf / omit precipitation
+native,T-15m,exact,total,private/public/qb-error-decisions.csv,1,1,90,192,101,192,0,private/public/qb-error-decisions.csv / listed quarterbacks / fixed Kalshi on unmatched contracts
+native,T-15m,exact,total,Sports fallback,9,9,85,192,101,180,12,Sports fallback / total|football_control/extra_trees/raw|1|1/2|ORIGINAL
+native,T-15m,exact,total,transfer-pool-held,2,1,85,192,101,192,0,transfer-pool-held / expanding / fixed Kalshi on unmatched contracts
+native,T-15m,exact,total,season-score-decisions,1,1,80,192,101,192,0,season-score-decisions / Frozen Gaussian score law / fixed Kalshi on unmatched contracts
+native,T-15m,certified,total,New inverse confidence grid,4320,1285,111,175,89,149,26,Confidence / Fixed Kalshi / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL
+native,T-15m,certified,total,Repriced N202,2240,476,111,175,89,166,9,Repriced N202 / verified inputs by quote / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / Weekly probability calibration / 0.525
+native,T-15m,certified,total,Fixed archived grid,320,243,110,175,89,164,11,total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL
+native,T-15m,certified,total,Prior-law and weekly archive,13,10,105,175,89,175,0,"Prior-law and weekly archive / Prior fit, T120 score law"
+native,T-15m,certified,total,Numerical donor receivers,37,19,103,175,89,175,0,Numerical donor receivers / chronological T120 | 2025 calibration: forecast and team scoring
+native,T-15m,certified,total,paired-review,1,1,101,175,89,148,27,paired-review / Official previously deployed weekly policy
+native,T-15m,certified,total,probability-stack,4,4,101,175,89,175,0,probability-stack / 16
+native,T-15m,certified,total,Monday committees,8,7,100,175,89,175,0,Monday committees / Monday three_leading_families
+native,T-15m,certified,total,Chronological penalized logistic model,108,97,100,175,89,132,43,Frontier / grouped horizons / individual / ridge 4 / shrink 1 / YES 0.45
+native,T-15m,certified,total,Cross-sport prior-week Extra Trees direction,3,3,99,175,89,175,0,Frontier / donor 233 / Extra Trees inverse
+native,T-15m,certified,total,team-residual,28,26,98,175,89,175,0,team-residual / Sensitivity / 0 / 24 / 0.5
+native,T-15m,certified,total,2025 bank and portfolio,35,30,98,175,89,175,0,2025 bank and portfolio / team residual 0d/24/0.5
+native,T-15m,certified,total,Native archive ensemble transfers,10,10,98,175,89,137,38,Native archive ensemble transfers / weekly market offset
+native,T-15m,certified,total,point-residual,37,36,98,175,89,175,0,point-residual / 16
+native,T-15m,certified,total,Archived confidence grid,4320,1347,97,175,89,149,26,Confidence / Fixed Kalshi / 0.515 / total|football_control/extra_trees/raw|3/4|2/5|ORIGINAL
+native,T-15m,certified,total,late-receivers,13,7,97,175,89,175,0,late-receivers / offset R4
+native,T-15m,certified,total,Donors through 222,9,7,96,175,89,121,54,Donors through 222 / Prior-settled weekly market-offset ridge16 / archive mean
+native,T-15m,certified,total,compact-held-picks,6,5,96,175,89,118,57,compact-held-picks / sport-plus-market / fixed Kalshi on unmatched contracts
+native,T-15m,certified,total,Weekly model selection,2,1,95,175,89,112,63,All eligible recipes / earlier-settled weekly nomination
+native,T-15m,certified,total,frontier-held-picks,6,5,95,175,89,118,57,frontier-held-picks / sport-plus-market / fixed Kalshi on unmatched contracts
+native,T-15m,certified,total,Repriced multi-source sport consensus,60,54,95,175,89,175,0,Frontier / inverse-tree consensus / sport 0.75 / YES 0.45
+native,T-15m,certified,total,Archive alternate-menu,480,306,94,175,89,164,11,Archive menu / Half-market curve fallback / total|football_control/hist_gradient/calibrated|1/2|9/20|ORIGINAL
+native,T-15m,certified,total,joint-score,19,19,94,175,89,175,0,joint-score / league / joint / 0.01 / pure
+native,T-15m,certified,total,native-curve-held,2,2,93,175,89,172,3,native-curve-held / neighbors_only / fixed Kalshi on unmatched contracts
+native,T-15m,certified,total,opponent-scores,15,12,93,175,89,175,0,opponent-scores / Short robust / Score only
+native,T-15m,certified,total,Cross-horizon price projection,20,16,93,175,89,173,2,Frontier / prior price latest / weight 1
+native,T-15m,certified,total,Weekly incumbent by registered source,1,1,92,175,89,174,1,Weekly incumbent by registered source
+native,T-15m,certified,total,Native archive representative pool,4,3,91,175,89,137,38,Native archive representative pool / earlier accuracy vote
+native,T-15m,certified,total,menu-consensus,9,9,91,175,89,175,0,menu-consensus / Half-market curve fallback / Weekly selector
+native,T-15m,certified,total,private/public/qb-score-decisions.csv,4,4,91,175,89,175,0,private/public/qb-score-decisions.csv / Team only with native half blend / fixed Kalshi on unmatched contracts
+native,T-15m,certified,total,close-gate-held,1,1,90,175,89,175,0,close-gate-held /  / fixed Kalshi on unmatched contracts
+native,T-15m,certified,total,weekly-experts,9,7,90,175,89,175,0,weekly-experts / Earlier-settled weekly selector
+native,T-15m,certified,total,Price only,1,1,89,175,89,0,175,Fixed shorter-payout Kalshi
+native,T-15m,certified,total,quote-timing,6,4,89,175,89,14,161,quote-timing / Continuation
+native,T-15m,certified,total,Previously registered incumbent,1,1,88,175,89,11,164,Previously registered incumbent
+native,T-15m,certified,total,Weekly policy by settled outcomes,1,1,88,175,89,175,0,Weekly policy by settled outcomes
+native,T-15m,certified,total,Original N231,3,2,87,175,89,175,0,Original N231 PMF
+native,T-15m,certified,total,drive-profile,46,35,87,175,89,175,0,drive-profile / 1 / Sensitivity
+native,T-15m,certified,total,team-held-picks,2,2,86,175,89,118,57,team-held-picks / 36 / fixed Kalshi on unmatched contracts
+native,T-15m,certified,total,transfer-held-picks,2,2,86,175,89,175,0,transfer-held-picks / NFL_TEAM_EMPIRICAL_TAIL_8_S5 / fixed Kalshi on unmatched contracts
+native,T-15m,certified,total,schedule-heads,22,20,85,175,89,175,0,schedule-heads / Schedule removed / stack_local160_market_half
+native,T-15m,certified,total,private/public/qb-error-decisions.csv,1,1,84,175,89,175,0,private/public/qb-error-decisions.csv / listed quarterbacks / fixed Kalshi on unmatched contracts
+native,T-15m,certified,total,source-confidence,1,1,84,175,89,175,0,source-confidence / Earlier-settled weekly selector
+native,T-15m,certified,total,airport-taf,6,6,81,175,89,97,78,airport-taf / full weather
+native,T-15m,certified,total,transfer-pool-held,2,1,79,175,89,175,0,transfer-pool-held / expanding / fixed Kalshi on unmatched contracts
+native,T-15m,certified,total,Sports fallback,9,9,78,175,89,164,11,Sports fallback / total|football_control/extra_trees/raw|1|1/2|ORIGINAL
+native,T-15m,certified,total,season-score-decisions,1,1,74,175,89,175,0,season-score-decisions / Frozen Gaussian score law / fixed Kalshi on unmatched contracts
+native,T-15m,observed,winner,team-residual,28,18,139,192,130,192,0,team-residual / Sensitivity / 0 / 2 / 1.0
+native,T-15m,observed,winner,2025 bank and portfolio,35,24,139,192,130,192,0,2025 bank and portfolio / team residual 0d/2/1
+native,T-15m,observed,winner,paired-review,1,1,138,192,130,192,0,paired-review / Official previously deployed weekly policy
+native,T-15m,observed,winner,Weekly model selection,2,1,137,192,130,144,48,All eligible recipes / earlier-settled weekly nomination
+native,T-15m,observed,winner,Monday committees,8,7,137,192,130,192,0,Monday committees / Monday expanded residual election
+native,T-15m,observed,winner,Fixed archived grid,320,281,134,192,130,128,64,winner|T15_WINNER/N205/margin/all_no_market/xgboost/compact/empirical/cdf_beta|1/2|2/5|ORIGINAL
+native,T-15m,observed,winner,Archive alternate-menu,960,432,134,192,130,128,64,Archive menu / Half-market curve fallback / winner|T15_WINNER/N205/margin/all_no_market/xgboost/compact/empirical/cdf_beta|1/2|2/5|ORIGINAL
+native,T-15m,observed,winner,Archived confidence grid,8640,1093,134,192,130,13,179,Confidence / Alternate-curve half-market / 0.515 / winner|T15_WINNER/N202/margin/football_drives/extra_trees/raw|3/4|2/5|ORIGINAL
+native,T-15m,observed,winner,team-held-picks,2,2,133,192,130,127,65,team-held-picks / 36 / fixed Kalshi on unmatched contracts
+native,T-15m,observed,winner,transfer-held-picks,2,2,133,192,130,191,1,transfer-held-picks / NFL_TEAM_EMPIRICAL_TAIL_8_S5_HALF_MARKET / fixed Kalshi on unmatched contracts
+native,T-15m,observed,winner,Native archive ensemble transfers,10,8,132,192,130,90,102,Native archive ensemble transfers / calibrated / family unanimity
+native,T-15m,observed,winner,Native archive representative pool,4,4,132,192,130,95,97,Native archive representative pool / 42-day Brier pool
+native,T-15m,observed,winner,Chronological penalized logistic model,108,34,132,192,130,144,48,Frontier / grouped horizons / individual / ridge 16 / shrink 1 / YES 0.5
+native,T-15m,observed,winner,Donors through 222,9,6,131,192,130,131,61,Donors through 222 / Prior-settled weekly market-offset ridge16 / archive mean
+native,T-15m,observed,winner,Numerical donor receivers,37,17,131,192,130,192,0,Numerical donor receivers / chronological T120 | 2025 calibration: opponent correction only
+native,T-15m,observed,winner,Prior-law and weekly archive,13,9,131,192,130,131,61,Prior-law and weekly archive / Weekly archive probability only
+native,T-15m,observed,winner,joint-score,19,5,131,192,130,191,1,joint-score / league / joint / 0.01 / pure
+native,T-15m,observed,winner,late-receivers,13,7,131,192,130,13,179,late-receivers / two paired
+native,T-15m,observed,winner,probability-stack,4,4,131,192,130,192,0,probability-stack / 16
+native,T-15m,observed,winner,Price only,1,1,130,192,130,0,192,Fixed shorter-payout Kalshi
+native,T-15m,observed,winner,Previously registered incumbent,1,1,130,192,130,13,179,Previously registered incumbent
+native,T-15m,observed,winner,Weekly policy by settled outcomes,1,1,130,192,130,192,0,Weekly policy by settled outcomes
+native,T-15m,observed,winner,compact-held-picks,6,6,130,192,130,191,1,compact-held-picks / fixed market / fixed Kalshi on unmatched contracts
+native,T-15m,observed,winner,frontier-held-picks,6,5,130,192,130,191,1,frontier-held-picks / fixed market / fixed Kalshi on unmatched contracts
+native,T-15m,observed,winner,opponent-scores,15,12,130,192,130,192,0,opponent-scores / Preseason choice / One-third score
+native,T-15m,observed,winner,quote-timing,6,1,130,192,130,0,192,quote-timing / Continuation
+native,T-15m,observed,winner,weekly-experts,9,8,130,192,130,192,0,weekly-experts / expanding / 0.125
+native,T-15m,observed,winner,Repriced multi-source sport consensus,40,40,130,192,130,192,0,Frontier / available sport median / sport 0.25 / YES 0.4
+native,T-15m,observed,winner,Cross-horizon price projection,20,1,130,192,130,1,191,Frontier / prior price earliest / weight 0
+native,T-15m,observed,winner,menu-consensus,9,7,129,192,130,191,1,menu-consensus / Event scale / Half market
+native,T-15m,observed,winner,schedule-heads,22,22,129,192,130,192,0,schedule-heads / Full schedule and form / stack_local160_market_half
+native,T-15m,observed,winner,drive-profile,46,28,128,192,130,192,0,drive-profile / 0 / Sensitivity
+native,T-15m,observed,winner,private/public/qb-error-decisions.csv,1,1,128,192,130,191,1,private/public/qb-error-decisions.csv / listed quarterbacks / fixed Kalshi on unmatched contracts
+native,T-15m,observed,winner,transfer-pool-held,2,1,128,192,130,191,1,transfer-pool-held / expanding / fixed Kalshi on unmatched contracts
+native,T-15m,observed,winner,private/public/qb-score-decisions.csv,4,4,127,192,130,191,1,private/public/qb-score-decisions.csv / QB sport only / fixed Kalshi on unmatched contracts
+native,T-15m,observed,winner,source-confidence,1,1,127,192,130,192,0,source-confidence / Earlier-settled weekly selector
+native,T-15m,observed,winner,Original N231,3,2,126,192,130,192,0,Original N231 PMF
+native,T-15m,observed,winner,Weekly incumbent by registered source,1,1,126,192,130,182,10,Weekly incumbent by registered source
+native,T-15m,observed,winner,airport-taf,6,4,122,192,130,104,88,airport-taf / full weather
+native,T-15m,observed,winner,Sports fallback,17,17,120,192,130,179,13,Sports fallback / winner|T15_WINNER/N202/margin/football_control/hist_gradient/raw|1|1/2|ORIGINAL
+native,T-15m,observed,winner,season-score-decisions,1,1,120,192,130,191,1,season-score-decisions / Frozen Gaussian score law / fixed Kalshi on unmatched contracts
+native,T-15m,exact,winner,team-residual,28,18,138,191,129,191,0,team-residual / Sensitivity / 0 / 2 / 1.0
+native,T-15m,exact,winner,2025 bank and portfolio,35,24,138,191,129,191,0,2025 bank and portfolio / team residual 0d/2/1
+native,T-15m,exact,winner,paired-review,1,1,137,191,129,191,0,paired-review / Official previously deployed weekly policy
+native,T-15m,exact,winner,Weekly model selection,2,1,136,191,129,143,48,All eligible recipes / earlier-settled weekly nomination
+native,T-15m,exact,winner,Monday committees,8,7,136,191,129,191,0,Monday committees / Monday expanded residual election
+native,T-15m,exact,winner,Fixed archived grid,320,281,133,191,129,128,63,winner|T15_WINNER/N205/margin/all_no_market/xgboost/compact/empirical/cdf_beta|1/2|2/5|ORIGINAL
+native,T-15m,exact,winner,Archive alternate-menu,960,432,133,191,129,128,63,Archive menu / Half-market curve fallback / winner|T15_WINNER/N205/margin/all_no_market/xgboost/compact/empirical/cdf_beta|1/2|2/5|ORIGINAL
+native,T-15m,exact,winner,Archived confidence grid,8640,1093,133,191,129,13,178,Confidence / Alternate-curve half-market / 0.515 / winner|T15_WINNER/N202/margin/football_drives/extra_trees/raw|3/4|2/5|ORIGINAL
+native,T-15m,exact,winner,team-held-picks,2,2,132,191,129,127,64,team-held-picks / 36 / fixed Kalshi on unmatched contracts
+native,T-15m,exact,winner,transfer-held-picks,2,2,132,191,129,191,0,transfer-held-picks / NFL_TEAM_EMPIRICAL_TAIL_8_S5_HALF_MARKET / fixed Kalshi on unmatched contracts
+native,T-15m,exact,winner,Native archive ensemble transfers,10,8,131,191,129,90,101,Native archive ensemble transfers / calibrated / family unanimity
+native,T-15m,exact,winner,Native archive representative pool,4,4,131,191,129,95,96,Native archive representative pool / 42-day Brier pool
+native,T-15m,exact,winner,Chronological penalized logistic model,108,34,131,191,129,143,48,Frontier / grouped horizons / individual / ridge 16 / shrink 1 / YES 0.5
+native,T-15m,exact,winner,Donors through 222,9,6,130,191,129,131,60,Donors through 222 / Prior-settled weekly market-offset ridge16 / archive mean
+native,T-15m,exact,winner,Numerical donor receivers,37,17,130,191,129,191,0,Numerical donor receivers / chronological T120 | 2025 calibration: opponent correction only
+native,T-15m,exact,winner,Prior-law and weekly archive,13,9,130,191,129,131,60,Prior-law and weekly archive / Weekly archive probability only
+native,T-15m,exact,winner,joint-score,19,5,130,191,129,191,0,joint-score / league / joint / 0.01 / pure
+native,T-15m,exact,winner,late-receivers,13,7,130,191,129,13,178,late-receivers / two paired
+native,T-15m,exact,winner,probability-stack,4,4,130,191,129,191,0,probability-stack / 16
+native,T-15m,exact,winner,Price only,1,1,129,191,129,0,191,Fixed shorter-payout Kalshi
+native,T-15m,exact,winner,Previously registered incumbent,1,1,129,191,129,12,179,Previously registered incumbent
+native,T-15m,exact,winner,Weekly policy by settled outcomes,1,1,129,191,129,191,0,Weekly policy by settled outcomes
+native,T-15m,exact,winner,compact-held-picks,6,6,129,191,129,191,0,compact-held-picks / fixed market / fixed Kalshi on unmatched contracts
+native,T-15m,exact,winner,frontier-held-picks,6,5,129,191,129,191,0,frontier-held-picks / fixed market / fixed Kalshi on unmatched contracts
+native,T-15m,exact,winner,opponent-scores,15,12,129,191,129,191,0,opponent-scores / Preseason choice / One-third score
+native,T-15m,exact,winner,quote-timing,6,1,129,191,129,0,191,quote-timing / Continuation
+native,T-15m,exact,winner,weekly-experts,9,8,129,191,129,191,0,weekly-experts / expanding / 0.125
+native,T-15m,exact,winner,Repriced multi-source sport consensus,40,40,129,191,129,191,0,Frontier / available sport median / sport 0.25 / YES 0.4
+native,T-15m,exact,winner,Cross-horizon price projection,20,1,129,191,129,0,191,Frontier / prior price earliest / weight 0
+native,T-15m,exact,winner,menu-consensus,9,7,128,191,129,191,0,menu-consensus / Event scale / Half market
+native,T-15m,exact,winner,schedule-heads,22,22,128,191,129,191,0,schedule-heads / Full schedule and form / stack_local160_market_half
+native,T-15m,exact,winner,drive-profile,46,28,127,191,129,191,0,drive-profile / 0 / Sensitivity
+native,T-15m,exact,winner,private/public/qb-error-decisions.csv,1,1,127,191,129,191,0,private/public/qb-error-decisions.csv / listed quarterbacks / fixed Kalshi on unmatched contracts
+native,T-15m,exact,winner,transfer-pool-held,2,1,127,191,129,191,0,transfer-pool-held / expanding / fixed Kalshi on unmatched contracts
+native,T-15m,exact,winner,private/public/qb-score-decisions.csv,4,4,126,191,129,191,0,private/public/qb-score-decisions.csv / QB sport only / fixed Kalshi on unmatched contracts
+native,T-15m,exact,winner,source-confidence,1,1,126,191,129,191,0,source-confidence / Earlier-settled weekly selector
+native,T-15m,exact,winner,Original N231,3,2,125,191,129,191,0,Original N231 PMF
+native,T-15m,exact,winner,Weekly incumbent by registered source,1,1,125,191,129,182,9,Weekly incumbent by registered source
+native,T-15m,exact,winner,airport-taf,6,4,121,191,129,103,88,airport-taf / full weather
+native,T-15m,exact,winner,Sports fallback,17,17,120,191,129,179,12,Sports fallback / winner|T15_WINNER/N202/margin/football_control/hist_gradient/raw|1|1/2|ORIGINAL
+native,T-15m,exact,winner,season-score-decisions,1,1,119,191,129,191,0,season-score-decisions / Frozen Gaussian score law / fixed Kalshi on unmatched contracts
+native,T-15m,certified,winner,team-residual,28,18,138,191,129,191,0,team-residual / Sensitivity / 0 / 2 / 1.0
+native,T-15m,certified,winner,2025 bank and portfolio,35,24,138,191,129,191,0,2025 bank and portfolio / team residual 0d/2/1
+native,T-15m,certified,winner,paired-review,1,1,137,191,129,191,0,paired-review / Official previously deployed weekly policy
+native,T-15m,certified,winner,Weekly model selection,2,1,136,191,129,143,48,All eligible recipes / earlier-settled weekly nomination
+native,T-15m,certified,winner,Monday committees,8,7,136,191,129,191,0,Monday committees / Monday expanded residual election
+native,T-15m,certified,winner,Fixed archived grid,320,281,133,191,129,128,63,winner|T15_WINNER/N205/margin/all_no_market/xgboost/compact/empirical/cdf_beta|1/2|2/5|ORIGINAL
+native,T-15m,certified,winner,Archive alternate-menu,960,432,133,191,129,128,63,Archive menu / Half-market curve fallback / winner|T15_WINNER/N205/margin/all_no_market/xgboost/compact/empirical/cdf_beta|1/2|2/5|ORIGINAL
+native,T-15m,certified,winner,Archived confidence grid,8640,1093,133,191,129,13,178,Confidence / Alternate-curve half-market / 0.515 / winner|T15_WINNER/N202/margin/football_drives/extra_trees/raw|3/4|2/5|ORIGINAL
+native,T-15m,certified,winner,team-held-picks,2,2,132,191,129,127,64,team-held-picks / 36 / fixed Kalshi on unmatched contracts
+native,T-15m,certified,winner,transfer-held-picks,2,2,132,191,129,191,0,transfer-held-picks / NFL_TEAM_EMPIRICAL_TAIL_8_S5_HALF_MARKET / fixed Kalshi on unmatched contracts
+native,T-15m,certified,winner,Native archive ensemble transfers,10,8,131,191,129,90,101,Native archive ensemble transfers / calibrated / family unanimity
+native,T-15m,certified,winner,Native archive representative pool,4,4,131,191,129,95,96,Native archive representative pool / 42-day Brier pool
+native,T-15m,certified,winner,Chronological penalized logistic model,108,34,131,191,129,143,48,Frontier / grouped horizons / individual / ridge 16 / shrink 1 / YES 0.5
+native,T-15m,certified,winner,Donors through 222,9,6,130,191,129,131,60,Donors through 222 / Prior-settled weekly market-offset ridge16 / archive mean
+native,T-15m,certified,winner,Numerical donor receivers,37,17,130,191,129,191,0,Numerical donor receivers / chronological T120 | 2025 calibration: opponent correction only
+native,T-15m,certified,winner,Prior-law and weekly archive,13,9,130,191,129,131,60,Prior-law and weekly archive / Weekly archive probability only
+native,T-15m,certified,winner,joint-score,19,5,130,191,129,191,0,joint-score / league / joint / 0.01 / pure
+native,T-15m,certified,winner,late-receivers,13,7,130,191,129,13,178,late-receivers / two paired
+native,T-15m,certified,winner,probability-stack,4,4,130,191,129,191,0,probability-stack / 16
+native,T-15m,certified,winner,Price only,1,1,129,191,129,0,191,Fixed shorter-payout Kalshi
+native,T-15m,certified,winner,Previously registered incumbent,1,1,129,191,129,12,179,Previously registered incumbent
+native,T-15m,certified,winner,Weekly policy by settled outcomes,1,1,129,191,129,191,0,Weekly policy by settled outcomes
+native,T-15m,certified,winner,compact-held-picks,6,6,129,191,129,191,0,compact-held-picks / fixed market / fixed Kalshi on unmatched contracts
+native,T-15m,certified,winner,frontier-held-picks,6,5,129,191,129,191,0,frontier-held-picks / fixed market / fixed Kalshi on unmatched contracts
+native,T-15m,certified,winner,opponent-scores,15,12,129,191,129,191,0,opponent-scores / Preseason choice / One-third score
+native,T-15m,certified,winner,quote-timing,6,1,129,191,129,0,191,quote-timing / Continuation
+native,T-15m,certified,winner,weekly-experts,9,8,129,191,129,191,0,weekly-experts / expanding / 0.125
+native,T-15m,certified,winner,Repriced multi-source sport consensus,40,40,129,191,129,191,0,Frontier / available sport median / sport 0.25 / YES 0.4
+native,T-15m,certified,winner,Cross-horizon price projection,20,1,129,191,129,0,191,Frontier / prior price earliest / weight 0
+native,T-15m,certified,winner,menu-consensus,9,7,128,191,129,191,0,menu-consensus / Event scale / Half market
+native,T-15m,certified,winner,schedule-heads,22,22,128,191,129,191,0,schedule-heads / Full schedule and form / stack_local160_market_half
+native,T-15m,certified,winner,drive-profile,46,28,127,191,129,191,0,drive-profile / 0 / Sensitivity
+native,T-15m,certified,winner,private/public/qb-error-decisions.csv,1,1,127,191,129,191,0,private/public/qb-error-decisions.csv / listed quarterbacks / fixed Kalshi on unmatched contracts
+native,T-15m,certified,winner,transfer-pool-held,2,1,127,191,129,191,0,transfer-pool-held / expanding / fixed Kalshi on unmatched contracts
+native,T-15m,certified,winner,private/public/qb-score-decisions.csv,4,4,126,191,129,191,0,private/public/qb-score-decisions.csv / QB sport only / fixed Kalshi on unmatched contracts
+native,T-15m,certified,winner,source-confidence,1,1,126,191,129,191,0,source-confidence / Earlier-settled weekly selector
+native,T-15m,certified,winner,Original N231,3,2,125,191,129,191,0,Original N231 PMF
+native,T-15m,certified,winner,Weekly incumbent by registered source,1,1,125,191,129,182,9,Weekly incumbent by registered source
+native,T-15m,certified,winner,airport-taf,6,4,121,191,129,103,88,airport-taf / full weather
+native,T-15m,certified,winner,Sports fallback,17,17,120,191,129,179,12,Sports fallback / winner|T15_WINNER/N202/margin/football_control/hist_gradient/raw|1|1/2|ORIGINAL
+native,T-15m,certified,winner,season-score-decisions,1,1,119,191,129,191,0,season-score-decisions / Frozen Gaussian score law / fixed Kalshi on unmatched contracts
+two-team YES,T-5d,observed,winner,Past-week probability calibration,8,4,124,183,121,0,183,N231issued / earlier-settled market-offset ridge16
+two-team YES,T-5d,observed,winner,Sport with price-confidence gate,2160,16,124,183,121,0,183,N231issued / original / sport 0.25 / YES 0.4 / max price confidence 0.505 / prior logistic
+two-team YES,T-5d,observed,winner,Chronological penalized logistic model,108,59,124,183,121,135,48,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45
+two-team YES,T-5d,observed,winner,Opponent-adjusted eight-game scoring,20,20,122,183,121,183,0,O / original / sport 0.25 / YES 0.5
+two-team YES,T-5d,observed,winner,Earlier eight-game team scoring,20,20,122,183,121,183,0,R / original / sport 0.25 / YES 0.5
+two-team YES,T-5d,observed,winner,Earlier settled team residual,28,20,122,183,121,150,33,Team residual / 0d / 2 / 1
+two-team YES,T-5d,observed,winner,Repriced multi-source sport consensus,40,26,122,183,121,183,0,Frontier / available sport median / sport 0.25 / YES 0.5
+two-team YES,T-5d,observed,winner,Prior-season fitted score and rest,20,20,121,183,121,183,0,F / original / sport 0.25 / YES 0.5
+two-team YES,T-5d,observed,winner,N231 genuinely issued score law,20,1,121,183,121,0,183,N231issued / original / sport 0.25 / YES 0.4
+two-team YES,T-5d,observed,winner,N231 archived PMF with independent artifact timestamp,20,1,121,183,121,0,183,N231sealed / original / sport 0.25 / YES 0.4
+two-team YES,T-5d,observed,winner,N205 original XGBoost beta-CDF margin,20,7,121,183,121,14,169,Xbeta / original / sport 0.25 / YES 0.4
+two-team YES,T-5d,observed,winner,N205 original XGBoost raw empirical margin,20,7,121,183,121,14,169,Xraw / original / sport 0.25 / YES 0.4
+two-team YES,T-5d,observed,winner,Strict numerical source ensemble,3,3,121,183,121,0,183,Complete median / F + N231issued
+two-team YES,T-5d,observed,winner,Control,1,1,121,183,121,0,183,Fixed shorter-payout Kalshi
+two-team YES,T-5d,observed,winner,Weekly model selection,2,2,121,183,121,91,92,Frontier + retained / previously settled weekly nomination
+two-team YES,T-5d,observed,winner,Alternate-price curve,2,1,121,183,121,179,4,Half-market alternate-price curve
+two-team YES,T-5d,observed,winner,Cross-horizon price projection,20,1,121,183,121,0,183,Frontier / prior price earliest / weight 0
+two-team YES,T-1d,observed,winner,Earlier settled team residual,28,19,126,183,122,167,16,Team residual / 0d / 2 / 2
+two-team YES,T-1d,observed,winner,Sport with price-confidence gate,2160,139,126,183,122,20,163,Xbeta / original / sport 0.5 / YES 0.4 / max price confidence 0.55 / alternate half
+two-team YES,T-1d,observed,winner,Prior-season fitted score and rest,20,20,124,183,122,183,0,F / original / sport 0.25 / YES 0.45
+two-team YES,T-1d,observed,winner,N231 genuinely issued score law,20,5,124,183,122,12,171,N231issued / original / sport 0.5 / YES 0.6
+two-team YES,T-1d,observed,winner,Chronological penalized logistic model,108,57,124,183,122,135,48,Frontier / grouped horizons / consensus / ridge 64 / shrink 0.5 / YES 0.45
+two-team YES,T-1d,observed,winner,N205 original XGBoost beta-CDF margin,20,20,123,183,122,169,14,Xbeta / original / sport 0.25 / YES 0.5
+two-team YES,T-1d,observed,winner,N205 original XGBoost raw empirical margin,20,20,123,183,122,169,14,Xraw / original / sport 0.25 / YES 0.5
+two-team YES,T-1d,observed,winner,Past-week probability calibration,8,3,123,183,122,12,171,N231issued / earlier-settled market-offset ridge16
+two-team YES,T-1d,observed,winner,Alternate-price curve,2,2,123,183,122,181,2,Simultaneous alternate-price curve
+two-team YES,T-1d,observed,winner,Repriced multi-source sport consensus,40,40,123,183,122,183,0,Frontier / available sport median / sport 0.25 / YES 0.5
+two-team YES,T-1d,observed,winner,Cross-horizon price projection,20,4,123,183,122,183,0,Frontier / prior price earliest / weight 0.5
+two-team YES,T-1d,observed,winner,N231 archived PMF with independent artifact timestamp,20,1,122,183,122,0,183,N231sealed / original / sport 0.25 / YES 0.4
+two-team YES,T-1d,observed,winner,Opponent-adjusted eight-game scoring,20,20,122,183,122,183,0,O / original / sport 0.25 / YES 0.5
+two-team YES,T-1d,observed,winner,Strict numerical source ensemble,3,3,122,183,122,12,171,Complete median / F + N231issued
+two-team YES,T-1d,observed,winner,Control,1,1,122,183,122,0,183,Fixed shorter-payout Kalshi
+two-team YES,T-1d,observed,winner,Earlier eight-game team scoring,20,20,121,183,122,183,0,R / original / sport 0.25 / YES 0.5
+two-team YES,T-1d,observed,winner,Weekly model selection,2,2,120,183,122,73,110,Retained / Earlier-settled complete-roster weekly nomination
+two-team YES,T-1h,observed,winner,Earlier settled team residual,28,23,127,183,121,167,16,Team residual / 28d / 2 / 1
+two-team YES,T-1h,observed,winner,Sport with price-confidence gate,2160,276,126,183,121,4,179,N231issued / original / sport 0.5 / YES 0.6 / max price confidence 0.7 / prior logistic
+two-team YES,T-1h,observed,winner,Past-week probability calibration,8,5,126,183,121,135,48,O / earlier-settled market-offset ridge16
+two-team YES,T-1h,observed,winner,Chronological penalized logistic model,108,67,125,183,121,135,48,Frontier / grouped horizons / consensus / ridge 4 / shrink 0.5 / YES 0.45
+two-team YES,T-1h,observed,winner,Cross-horizon price projection,20,9,124,183,121,183,0,Frontier / prior price earliest / weight 0.5
+two-team YES,T-1h,observed,winner,Prior-season fitted score and rest,20,20,123,183,121,183,0,F / original / sport 0.25 / YES 0.45
+two-team YES,T-1h,observed,winner,N231 genuinely issued score law,20,6,123,183,121,12,171,N231issued / original / sport 0.5 / YES 0.6
+two-team YES,T-1h,observed,winner,N205 original XGBoost beta-CDF margin,20,20,123,183,121,170,13,Xbeta / original / sport 0.5 / YES 0.4
+two-team YES,T-1h,observed,winner,N205 original XGBoost raw empirical margin,20,20,123,183,121,170,13,Xraw / original / sport 0.5 / YES 0.5
+two-team YES,T-1h,observed,winner,Repriced multi-source sport consensus,40,40,123,183,121,183,0,Frontier / available sport median / sport 0.25 / YES 0.45
+two-team YES,T-1h,observed,winner,Opponent-adjusted eight-game scoring,20,20,122,183,121,183,0,O / original / sport 0.25 / YES 0.5
+two-team YES,T-1h,observed,winner,Alternate-price curve,2,1,122,183,121,123,60,Half-market alternate-price curve
+two-team YES,T-1h,observed,winner,Weekly model selection,2,2,122,183,121,135,48,Retained / Earlier-settled complete-roster weekly nomination
+two-team YES,T-1h,observed,winner,N231 archived PMF with independent artifact timestamp,20,1,121,183,121,0,183,N231sealed / original / sport 0.25 / YES 0.4
+two-team YES,T-1h,observed,winner,Earlier eight-game team scoring,20,20,121,183,121,183,0,R / original / sport 0.25 / YES 0.5
+two-team YES,T-1h,observed,winner,Strict numerical source ensemble,3,3,121,183,121,12,171,Complete median / F + N231issued
+two-team YES,T-1h,observed,winner,Control,1,1,121,183,121,0,183,Fixed shorter-payout Kalshi

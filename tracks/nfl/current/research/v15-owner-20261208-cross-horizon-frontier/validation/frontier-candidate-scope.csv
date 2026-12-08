@@ -1,0 +1,15 @@
+design,horizon,market,verified_price_rows,graded,legacy_recipes,legacy_source_rows,new_fixed_recipes,additional_chronological_nominee,unique_train_games_available
+native,T-5d,spread,194,181,2927,194,168,1,193
+native,T-5d,total,194,181,3565,194,191,1,193
+native,T-5d,winner,12,0,2343,12,168,1,192
+native,T-1d,spread,183,183,2927,183,168,1,193
+native,T-1d,total,183,183,3565,183,191,1,193
+native,T-1h,spread,191,191,2927,191,168,1,193
+native,T-1h,total,191,191,3565,191,191,1,193
+native,T-1h,winner,1,1,2343,1,168,1,192
+two-team YES,T-5d,winner,196,183,2343,196,168,1,183
+two-team YES,T-1d,winner,184,183,2343,184,168,1,183
+two-team YES,T-1h,winner,184,183,2343,184,168,1,183
+native,T-15m,spread,208,193,13908,193,168,1,193
+native,T-15m,total,208,193,12056,193,191,1,193
+native,T-15m,winner,208,192,10264,192,168,1,192
