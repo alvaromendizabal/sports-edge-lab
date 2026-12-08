@@ -1,0 +1,19 @@
+{
+  "board_sha256": "4cddda35ad7d1c408e1cb0e8112d5f1176385586e6a31327259b5d9b50403b3a",
+  "source_paid_capture_sha256": "01d0df13f0f6f8c001c8c12690e6ff59be5f64bdb1326bd0262933d4329ab76a",
+  "historical_winner_probabilities_reproduced": 192,
+  "checked_at_utc": "2026-12-08T20:30:15.817957+00:00",
+  "rows": 30,
+  "issued_or_retained": 29,
+  "reviewed_winner_retained": 15,
+  "spread_fallbacks": 14,
+  "direct_huber_votes": 0,
+  "reviewed_spread_registration": "spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL",
+  "unissued": [
+    [
+      "2026_14_LAC_LV",
+      "spread",
+      "Earlier pair retained; no verified contemporaneous alternate menu for reviewed issue"
+    ]
+  ]
+}
