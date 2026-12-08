@@ -10,7 +10,7 @@ The cohort contains 193 completed games and 579 signed fixture-market rows. A Gi
 
 These are highest observed validation scores within a previously examined season. The enrolled ranking includes 10,264 winner, 13,908 spread and 12,056 total configurations. Those configurations produced 1,437, 4,458 and 3,600 distinct exact-contract ballots. The five displayed choices per market preserve equal-scoring alternatives with different ballots. All tied named models and identical decisions remain in the full table. Winner cleared 70% on this retrospective release. The lower 95% Wilson bound for the winning winner setting is 65.51%, before accounting for model search. Market-wide certification describes contract selection. Independent comparative model superiority remains unproven.
 
-[Five per market](top-five.csv) · [All configurations and matched controls](all-candidates.csv.gz) · [Every top-five decision](ranked-game-picks.csv) · [Weekly accuracy](ranked-weekly.csv) · [Population exceptions by fixture](population-exceptions.csv)
+[Five per market](top-five.csv) · [XGBoost and weekly winner selection details](top-five-feature-notes.md) · [All configurations and matched controls](all-candidates.csv.gz) · [Every top-five decision](ranked-game-picks.csv) · [Weekly accuracy](ranked-weekly.csv) · [Population exceptions by fixture](population-exceptions.csv)
 
 ## What changes when the original fitted law is available
 
@@ -36,7 +36,7 @@ The held roster covers archived team and drive feature panels, raw and calibrate
 
 Transfer intake closes at source register 222. New NFL tests use the saved N231 probabilities, independent sport score/rest law, original archived families and earlier-settled market-offset ridge calibration. All 165 common certified fixtures appear once per market. For the strict T−120 three-source receiver, the full archived contributing roster has zero qualifying original issue timestamps. All decisions in that lane follow its market fallback. Nine N231 original forecast clocks qualify per market. Weekly validation checks source availability at each quote and labels reconstructed or recorded inputs. The underlying source receipts preserve the distinction.
 
-[Transfer-by-transfer disposition](donor-intake.json) · [Earlier 195–213 scientific comparison](../../v15-owner-20261208-projection-audit/validation/) · [Preseason EPA decisions](epa-reprice-game-picks.csv) · [Preseason EPA summary](epa-reprice-scorecards.csv)
+[Transfer-by-transfer disposition](donor-intake.json) · [Later register entries and actual weekly nominations](transfer-closure.md) · [Earlier 195–213 scientific comparison](../../v15-owner-20261208-projection-audit/validation/) · [Preseason EPA decisions](epa-reprice-game-picks.csv) · [Preseason EPA summary](epa-reprice-scorecards.csv)
 
 ## Reproduction and audit
 
