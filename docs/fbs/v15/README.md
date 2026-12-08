@@ -1,5 +1,7 @@
 ## December 7 FBS validation and pregame picks
 
+[V170 validation on the combined and certified exact-price populations](research/v170-validation/README.md) · [Current eight-day picks and verified quote times](forward/week.md)
+
 The season board covers all 949 fixtures and postseason slots. On the best observed contract, the highest held-game model results are 704/901 winners, 483/899 spreads and 478/900 totals. On identical matched games those models called 678/874 winners, 483/899 spreads and 478/900 totals. Kalshi called 677/874, 460/899 and 446/900 respectively. The qualified exact-time subsets comprise 658 spreads and 606 totals.
 
 The V169 study added 252 scorecards from dated football plays and rosters and earlier-settled cross-sport comparisons. The feature rule selected on 2025 results raised the fixed model’s total from 426/900 to 440/900. The new proof narrows the fixed model's highest possible exact-target season score to 495/901 spreads and 487/901 totals.
