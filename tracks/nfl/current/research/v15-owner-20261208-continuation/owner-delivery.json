@@ -1,0 +1,17 @@
+{
+  "release_sha256": "37e3655a799d1702c195d86378619b42f3a93b087c2a61fcb545d29d0616a1e8",
+  "private_package_sha256": "6de5ff48ad87474bc84f0f96273c412f356b431c6d2b7923e8dbf2f86fb7661f",
+  "filename": "NFL_2026_All_Games_Models_and_Execution.zip",
+  "bytes": 44559085,
+  "verified_files": 152,
+  "extracted_kit_replay_exit": 0,
+  "offline_command": "python3 replay_validation.py --output ./replayed",
+  "reproduced_fixture_market_rows": 579,
+  "graded_binary": 578,
+  "reproduced_late_scorecards": 141,
+  "prospective_total_issue_count": 14,
+  "prospective_total_graded": 0,
+  "signed_production_return": "20261208T191519Z-b149adc5df",
+  "published_site_commit": "53f44e630dd6691374020c11feba3a557ef32936",
+  "live_scorecards_and_45_picks_verified": true
+}
