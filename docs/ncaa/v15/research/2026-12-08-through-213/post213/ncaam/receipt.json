@@ -1,0 +1,36 @@
+{
+  "league": "ncaam",
+  "inputs": {
+    "validation_assets.json": "1fc75f4a90daa26ebfdf9f733c1d7cd72b9025ee5ae87e5758ebaf9d17408e92",
+    "unified-season-games.csv.gz": "0c51f5cc65f679664d60eb4f0ec7a21e795a0b199f8464b689c91fa64c5c3de9"
+  },
+  "distribution_sha256": "05330a0c24087fe4b54ecbaf07972288a572c6679324b672a376513c418c477c",
+  "frozen_components_sha256": {
+    "margin": [
+      "2e2cc1a57835323b5ef8368992656f76a549ea277fd11cbd0a0a949a5229d437",
+      "e2ee536a0f0274094b8df7924e7c5f5951d9fe4a5e3758fb1225ddebc03ff010"
+    ],
+    "total": [
+      "279c826ed452a84845068f5c00a4a77bd59cdcfa07eda33a226bfabe64e5ad8c",
+      "f5a7e6004f8bbd676960196048a63f6a992acb822590dd3ff914978988a681c0"
+    ]
+  },
+  "policies": [
+    "same-law mean",
+    "same-law median",
+    "same-law probability",
+    "recorded two-recipe median T-120",
+    "recorded three-recipe median T-120"
+  ],
+  "all_finals": 2014,
+  "matched": 4600,
+  "decisions": 23000,
+  "all_three": {
+    "paired": 1426,
+    "exact": 780,
+    "strict": 47
+  },
+  "fits": 0,
+  "new_independent_issues": 0,
+  "paid_price_requests": 0
+}

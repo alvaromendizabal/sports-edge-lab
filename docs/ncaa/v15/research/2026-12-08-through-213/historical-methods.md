@@ -13,6 +13,8 @@ Saved forecasts were repriced first. The December 8 signed returns contain 2,497
 
 ## Two donor records after the frozen intake
 
+The independently registered supplement subsequently ran the common-fixture, same-distribution and strict receiving-roster tests. [Results and per-fixture evidence](post213/README.md)
+
 | Donor record | What it adds | NCAA coverage in this release |
 | --- | --- | --- |
 | NFL #214 | On 193 NFL games, the donor tested retained N231 conditional score distributions and the difference between the fitted mean and median, 13 genuinely issued score laws per market, and a prior-nominated three-expert election. It reports 351 scorecards and 78 weekly market locks. | NCAA already tested the sport fallback and earlier-settled family elections. The N231 football law, complete conditional distribution and original NFL issue receipts have no NCAA counterpart validated in this frozen payload. Its football accuracy has no NCAA denominator. [NFL donor study](../../../../../tracks/nfl/current/research/v15-owner-20261208-projection-audit/validation/README.md) |

@@ -1,0 +1,19 @@
+league,market,subset,representative,model_correct,kalshi_correct,graded,model_only,kalshi_only
+ncaaw,winner,paired,frontier_1d0358f3cb2afb4875e0affd | 0.6 | market,263,259,322,5,1
+ncaaw,winner,exact,frontier_1d0358f3cb2afb4875e0affd | 0.6 | market,160,156,196,5,1
+ncaaw,winner,strict,frontier_1d0358f3cb2afb4875e0affd | 0.6 | market,160,156,196,5,1
+ncaaw,winner,all_three_paired,frontier_1d0358f3cb2afb4875e0affd | 0.6 | market,220,217,272,3,0
+ncaaw,winner,all_three_exact,frontier_1d0358f3cb2afb4875e0affd | 0.6 | market,134,131,164,3,0
+ncaaw,winner,all_three_strict,frontier_1d0358f3cb2afb4875e0affd | 0.6 | market,12,11,13,1,0
+ncaaw,spread,paired,frontier_1d0358f3cb2afb4875e0affd | 0.55 | market,285,282,438,8,5
+ncaaw,spread,exact,frontier_1d0358f3cb2afb4875e0affd | 0.55 | market,251,248,374,8,5
+ncaaw,spread,strict,frontier_1d0358f3cb2afb4875e0affd | 0.55 | market,58,55,102,6,3
+ncaaw,spread,all_three_paired,frontier_1d0358f3cb2afb4875e0affd | 0.55 | market,170,170,272,4,4
+ncaaw,spread,all_three_exact,frontier_1d0358f3cb2afb4875e0affd | 0.55 | market,107,108,164,3,4
+ncaaw,spread,all_three_strict,frontier_1d0358f3cb2afb4875e0affd | 0.55 | market,9,8,13,1,0
+ncaaw,total,paired,prior_residual_election,332,326,519,13,7
+ncaaw,total,exact,prior_residual_election,259,254,377,12,7
+ncaaw,total,strict,prior_residual_election,43,40,71,5,2
+ncaaw,total,all_three_paired,prior_residual_election,170,167,272,7,4
+ncaaw,total,all_three_exact,prior_residual_election,107,105,164,6,4
+ncaaw,total,all_three_strict,prior_residual_election,11,10,13,1,0
