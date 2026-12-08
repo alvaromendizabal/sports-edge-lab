@@ -11,7 +11,7 @@ The shared owner covers 6,087 men’s fixtures with 2,003 finals and 5,786 women
 
 [Latest verified owner export](docs/fbs/v15/owner-runs/README.md) · [Rolling pregame board](docs/fbs/v15/forward/week.md)
 
-As of December 07, 05:44 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 06:46 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
 |---|---:|---:|---:|---:|

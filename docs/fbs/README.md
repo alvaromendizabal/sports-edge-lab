@@ -3,7 +3,7 @@
 
 [Latest verified owner export](v15/owner-runs/README.md) · [Rolling pregame board](v15/forward/week.md)
 
-As of December 07, 05:44 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+As of December 07, 06:46 PM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
 | Market | Fixed model | Model on matched games | Kalshi on matched games | Unresolved targets |
 |---|---:|---:|---:|---:|
