@@ -1,0 +1,93 @@
+{
+  "directory_receipts": {
+    "provider": {
+      "bytes": 28270,
+      "endpoint": "https://api.the-odds-api.com/v4/sports/?all=true",
+      "http": 200,
+      "observed_utc": "2026-12-08T18:48:11.470355+00:00",
+      "sha256": "05bf9c1e03c1d0ce2c959432466ddad754533969859dc3be0b9cc43fa7180252"
+    },
+    "venue": {
+      "bytes": 7509781,
+      "endpoint": "https://api.elections.kalshi.com/trade-api/v2/series?category=Sports&include_product_metadata=true",
+      "http": 200,
+      "observed_utc": "2026-12-08T18:48:11.696491+00:00",
+      "sha256": "ac556f9df5f6ab2d22960dce30a1fc6d02dc985f7a99fe89dda25909ecf79ad0"
+    }
+  },
+  "nba_text_candidates_including_wnba": 409,
+  "provider_basketball_keys_containing_nba": [
+    {
+      "active": true,
+      "has_outrights": false,
+      "key": "basketball_nba",
+      "title": "NBA"
+    },
+    {
+      "active": false,
+      "has_outrights": false,
+      "key": "basketball_nba_all_stars",
+      "title": "NBA All Star"
+    },
+    {
+      "active": true,
+      "has_outrights": true,
+      "key": "basketball_nba_championship_winner",
+      "title": "NBA Championship Winner"
+    },
+    {
+      "active": false,
+      "has_outrights": false,
+      "key": "basketball_nba_preseason",
+      "title": "NBA Preseason"
+    },
+    {
+      "active": false,
+      "has_outrights": false,
+      "key": "basketball_nba_summer_league",
+      "title": "NBA Summer League"
+    },
+    {
+      "active": false,
+      "has_outrights": false,
+      "key": "basketball_wnba",
+      "title": "WNBA"
+    }
+  ],
+  "provider_sports_including_inactive": 188,
+  "supplemental_venue_series": {
+    "KXNBAALLSTAR": {
+      "event_count": 0,
+      "event_scopes": [],
+      "event_tickers": [],
+      "observed_utc": "2026-12-08T18:49:34.855371+00:00",
+      "sha256": "911bfc23385421a80349ad4759bd64904153e23f752cc59140f20eb07c201e90"
+    },
+    "KXNBAALLSTARGAME": {
+      "event_count": 0,
+      "event_scopes": [],
+      "event_tickers": [],
+      "observed_utc": "2026-12-08T18:49:34.856500+00:00",
+      "sha256": "911bfc23385421a80349ad4759bd64904153e23f752cc59140f20eb07c201e90"
+    },
+    "KXNBAGAMES": {
+      "event_count": 0,
+      "event_scopes": [],
+      "event_tickers": [],
+      "observed_utc": "2026-12-08T18:49:34.853262+00:00",
+      "sha256": "911bfc23385421a80349ad4759bd64904153e23f752cc59140f20eb07c201e90"
+    },
+    "KXNBAGAMESPECIALS": {
+      "event_count": 1,
+      "event_scopes": [
+        "Season Specials"
+      ],
+      "event_tickers": [
+        "KXNBAGAMESPECIALS-27"
+      ],
+      "observed_utc": "2026-12-08T18:49:34.858487+00:00",
+      "sha256": "20763042ce30e6007e8582f51afb733bf2ae4e404b69f7f3d394c8cbdb092073"
+    }
+  },
+  "venue_sports_series": 4389
+}
