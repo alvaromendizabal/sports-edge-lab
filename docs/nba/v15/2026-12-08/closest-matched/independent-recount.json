@@ -1,0 +1,103 @@
+{
+  "latest_signed_run": "20261208T174911.758824Z-f947a2",
+  "verified_count": 1020,
+  "recovered_fallback_rows": 6,
+  "direct_original_rows_repriced": 49082,
+  "native_and_provider_source_tables_recounted": true,
+  "tied_models_and_matched_market": {
+    "winner|best observed": {
+      "correct": 234,
+      "graded": 340,
+      "kalshi": 226
+    },
+    "winner|one earlier season": {
+      "correct": 226,
+      "graded": 340,
+      "kalshi": 226
+    },
+    "winner|two earlier seasons, equally weighted": {
+      "correct": 227,
+      "graded": 340,
+      "kalshi": 226
+    },
+    "spread|best observed": {
+      "correct": 196,
+      "graded": 340,
+      "kalshi": 185
+    },
+    "spread|one earlier season": {
+      "correct": 162,
+      "graded": 340,
+      "kalshi": 185
+    },
+    "total|best observed": {
+      "correct": 204,
+      "graded": 340,
+      "kalshi": 195
+    },
+    "total|one earlier season": {
+      "correct": 195,
+      "graded": 340,
+      "kalshi": 195
+    }
+  },
+  "source_tier_correct": {
+    "winner|native_exact_observed": {
+      "kalshi": 225,
+      "model": 233
+    },
+    "winner|provider_snapshot_at_or_before_cutoff": {
+      "kalshi": 1,
+      "model": 1
+    },
+    "spread|native_exact_observed": {
+      "kalshi": 184,
+      "model": 195
+    },
+    "spread|provider_snapshot_at_or_before_cutoff": {
+      "kalshi": 1,
+      "model": 1
+    },
+    "total|native_exact_observed": {
+      "kalshi": 193,
+      "model": 202
+    },
+    "total|provider_snapshot_at_or_before_cutoff": {
+      "kalshi": 2,
+      "model": 2
+    }
+  },
+  "paired_uncertainty": {
+    "winner": {
+      "model_only": 18,
+      "kalshi_only": 10,
+      "paired_exact_mcnemar_two_sided": 0.1849333420395851,
+      "date_block_bootstrap_95": [
+        -0.009495177817962629,
+        0.05607630856543596
+      ],
+      "resampled_dates": 47
+    },
+    "spread": {
+      "model_only": 83,
+      "kalshi_only": 72,
+      "paired_exact_mcnemar_two_sided": 0.4219388330129731,
+      "date_block_bootstrap_95": [
+        -0.034380387931034484,
+        0.09831460674157304
+      ],
+      "resampled_dates": 47
+    },
+    "total": {
+      "model_only": 34,
+      "kalshi_only": 25,
+      "paired_exact_mcnemar_two_sided": 0.2975952082844287,
+      "date_block_bootstrap_95": [
+        -0.022092567662601214,
+        0.08133206985244339
+      ],
+      "resampled_dates": 47
+    }
+  },
+  "method": "Independent reconstruction from pre-existing current native archive bitmaps, market and NFL tail calls, and separate provider-only forecast and settlement tables. Source model and curve missing inputs follow their native contract rules. Percentile paired bootstrap by Pacific game date, 9,999 draws, seed 20261208. Intervals are nominal after selection."
+}
