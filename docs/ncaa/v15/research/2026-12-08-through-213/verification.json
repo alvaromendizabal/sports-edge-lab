@@ -1,0 +1,20 @@
+[
+  {
+    "division": "ncaam",
+    "source_bound_contracts": 4600,
+    "independently_recounted_cards": 81,
+    "validated_weekly_fits": 63,
+    "all_graded_and_missing": 6042,
+    "positive_side_decisions": 41400,
+    "independent_issue_clocks": 0
+  },
+  {
+    "division": "ncaaw",
+    "source_bound_contracts": 1279,
+    "independently_recounted_cards": 81,
+    "validated_weekly_fits": 63,
+    "all_graded_and_missing": 5901,
+    "positive_side_decisions": 11511,
+    "independent_issue_clocks": 0
+  }
+]
