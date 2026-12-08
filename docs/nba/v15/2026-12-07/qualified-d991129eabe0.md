@@ -1,12 +1,15 @@
 # Qualified NBA V15 owner release
 
-SageMaker qualification passed at 05:03 UTC on December 8. Run this block in the NBA SageMaker terminal. It verifies the installer, restores missing or damaged files from the private release, verifies the launcher and starts the owner. A verified local executable can be reused directly.
+SageMaker qualification passed at 05:03 UTC on December 8. Run this block in the NBA SageMaker terminal. It starts at the private S3 release with a pinned GitHub mirror, verifies the installer, restores missing or damaged files from the private release, verifies the launcher and starts the owner. A verified local executable can be reused directly.
 
 ```bash
 (
   set -euo pipefail
   tmp="$(mktemp)"
   trap 'rm -f "$tmp"' EXIT
+  /opt/conda/bin/python -c 'import boto3,sys; boto3.client("s3",region_name="us-west-2").download_file(*sys.argv[1:])' \
+    'sagemaker-sports-edge-lab-560403859723-us-west-2' \
+    'tracks/nba/v15/owner-r1/releases/sha256/d991129eabe0773913664da1fc5ed749c3ff8344fdbbe74a5d490f94d81ef032/recovery/sha256/53aa4673fdbfcbaf1c9d62bc074339608306be89299fd4c880ef94a908c6df08/restore-d991129eabe0.py' "$tmp" || \
   curl --fail --silent --show-error --location 'https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/64aa7c3e71363d246532e851a964273daf18e9db/docs/nba/v15/2026-12-07/restore-d991129eabe0.py' -o "$tmp"
   printf '%s  %s\n' '53aa4673fdbfcbaf1c9d62bc074339608306be89299fd4c880ef94a908c6df08' "$tmp" | sha256sum --check --strict -
   /opt/conda/bin/python "$tmp"
