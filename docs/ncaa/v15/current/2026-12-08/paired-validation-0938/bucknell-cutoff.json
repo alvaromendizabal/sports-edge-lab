@@ -1,0 +1,56 @@
+{
+  "league": "ncaaw",
+  "game_id": "ncaaw:ncaa:contest:6646742",
+  "home": "Bucknell",
+  "away": "Susquehanna",
+  "official_tip": "2026-12-08T16:00:00Z",
+  "cutoff": "2026-12-08T15:45:00Z",
+  "existing_cutoff_receipts": 0,
+  "new_credit_cost": 31,
+  "rows": [
+    {
+      "market": "winner",
+      "status": "unavailable",
+      "reason": "No Susquehanna\u2013Bucknell women\u2019s event with matching teams/tip in the cutoff Kalshi batch or the provider historical event directory.",
+      "quote": null,
+      "exact_t15": false
+    },
+    {
+      "market": "spread",
+      "status": "unavailable",
+      "reason": "No Susquehanna\u2013Bucknell women\u2019s event with matching teams/tip in the cutoff Kalshi batch or the provider historical event directory.",
+      "quote": null,
+      "exact_t15": false
+    },
+    {
+      "market": "total",
+      "status": "unavailable",
+      "reason": "No Susquehanna\u2013Bucknell women\u2019s event with matching teams/tip in the cutoff Kalshi batch or the provider historical event directory.",
+      "quote": null,
+      "exact_t15": false
+    }
+  ],
+  "scope": "Latest provider snapshot at or before official cutoff; no native prices/qualification/owner launch.",
+  "source_calls": [
+    {
+      "kind": "whole-sport Kalshi featured markets",
+      "route": "historical/sports/basketball_wncaab/odds",
+      "requested_UTC": "2026-12-08T17:40:55.495671Z",
+      "returned_UTC": "2026-12-08T17:40:55.808623Z",
+      "sha256": "72e96d2ece6b3454dc6ec9501e24c71923f1049c07a6293dd5fe0ad8a0bb159b",
+      "provider_snapshot": "2026-12-08T15:40:36Z",
+      "event_count": 1,
+      "credited_cost": "30"
+    },
+    {
+      "kind": "historical event identity directory",
+      "route": "historical/sports/basketball_wncaab/events",
+      "requested_UTC": "2026-12-08T17:40:55.816899Z",
+      "returned_UTC": "2026-12-08T17:40:56.114208Z",
+      "sha256": "c9ab96a20a7c608b914aa3beb46796185b8f83f5b688b1fc483d81b45754797a",
+      "provider_snapshot": "2026-12-08T15:40:36Z",
+      "event_count": 0,
+      "credited_cost": "1"
+    }
+  ]
+}
