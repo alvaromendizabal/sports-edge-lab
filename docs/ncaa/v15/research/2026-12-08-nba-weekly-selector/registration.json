@@ -1,0 +1,14 @@
+{
+  "id": "NCAA_V15_NBA168_MANDATORY_WEEKLY_RECEIVER_R1",
+  "donor_record": 168,
+  "leagues": [
+    "NCAAM",
+    "NCAAW"
+  ],
+  "registered_before_new_result": true,
+  "intake_cutoff": 168,
+  "cohorts": "Use all 16 previously matched provider and native winner/spread/total panels; reuse original NCAA candidate votes and per-contract settlement epochs. Compare every policy with same contract shorter-payout control and separately with prior NCAA portfolio_weekly.",
+  "differences": "Freeze midnight America/Los_Angeles on Monday of the held cutoff week. Before 32 strictly earlier-week and strictly pre-freeze settled matched rows use Kalshi. After warmup choose the highest correctly graded fixed component including when none outperforms Kalshi. Do not explicitly enter Kalshi in this comparison after warmup; a registered component may itself use the market. Votes or histories already selection-exposed. Preserve the archived per-game side, issue-clock status and original component input cutoffs; this is a team-specific receiving adaptation using available NCAA ballots.",
+  "portable_order": "Ordered tie precedence by donor family 143 team market residual, 144 archive confidence, 145 paired score error. Within family use the original NCAA signed port index (team grid, confidence fallback then gate then sorted object, score-error grid). Earliest matching vector wins ties. Grade complete cohorts; audit 9,054 game–markets, weekly locks and latest prior settlement, all direct/fallback flags, complete paired differences. If saved ballots use held-week features that appeared after Monday but before the game, classify as held-game retrospective and separate weekly choice time from input and side issue. A provider quote predating the freeze uses the market; that market observation cannot issue the later selection at its original time.",
+  "reuse": "Prior NCAA historical curve selectors and three corroborated-tail results are reused on the same rows. No additional fits or independently issued grades."
+}
