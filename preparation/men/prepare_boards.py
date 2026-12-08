@@ -168,7 +168,13 @@ def prep(l,adapter,model_zip,anchor):
     if arc.get('side_issued_at') and tip and tick(arc['side_issued_at'])<tip and arc.get('model_pick'):
      setm(pick=arc['model_pick'],probability=arc.get('side_probability'),issue_utc=arc['side_issued_at'],quote_utc=arc.get('quote_observed_at'),ticker=(arc.get('selection') or {}).get('ticker'),basis='original pregame issue',gap='')
     elif tip and r.get(m+'_side_issue_clock') and tick(r[m+'_side_issue_clock'])<tip and r.get(m+'_pick'):
-     setm(pick=r[m+'_pick'],issue_utc=r[m+'_side_issue_clock'],quote_utc=r.get(m+'_quote_as_of'),basis=r[m+'_issue_status'],gap='')
+     issue=r[m+'_side_issue_clock'];validation_quote=r.get(m+'_quote_as_of')
+     # The native validation quote and the price attached to the original issue have separate provenance.
+     if m=='winner':
+      setm(pick=r[m+'_pick'],issue_utc=issue,quote_utc=None,validation_quote_utc=validation_quote,basis=r[m+'_issue_status'],gap='No price or quote time was recorded with this original winner forecast.')
+     else:
+      supported=validation_quote and tick(validation_quote)<=tick(issue)
+      setm(pick=r[m+'_pick'],issue_utc=issue,quote_utc=validation_quote if supported else None,validation_quote_utc=validation_quote,basis=r[m+'_issue_status'],gap='' if supported else 'No quote linked to the original side issue.')
     else:setm(gap='No recovered pregame side issue for this fixture and market')
     continue
    results=[(adapter.select(f,rr,m),rr) for _,rr in candidates]
