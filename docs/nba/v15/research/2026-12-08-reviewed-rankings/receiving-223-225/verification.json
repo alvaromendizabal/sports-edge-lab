@@ -1,0 +1,33 @@
+{
+  "distinct_bounded_setting_markets": 39095,
+  "grade_rows": 13586,
+  "hashes": {
+    "matched-decisions.csv.gz": "2a0430810db0989164137b44849c7fc0bc17d075d868cbd3eb11e8d1a834ae3c",
+    "register-through-225.csv": "04fc56f2c43fc599090ea3c0a76a12ee4961ef23908ba7b71d04ff6b05d3de47",
+    "scorecards.csv": "70b5d4af5c7acbcb078df297cbe0bbe385d3cfca596290d1ad12d57e5a50d3fb",
+    "spread-source-team-points.csv": "5052b17eda1efd6ff5482161c166225f236760e7ce3bcd1c9c7aba37a74382de",
+    "weekly-nominations.csv": "daff8df10675acb01714b1764d5676c0edddd4f4e107ce3a20d50fc21a49fef1"
+  },
+  "held_and_future_outcome_reversal_tests": 48,
+  "ledger_end": 225,
+  "market_setting_counts": {
+    "spread": 9738,
+    "total": 9704,
+    "winner": 19653
+  },
+  "mean_absolute_errors": {
+    "away_absolute_error": 9.725117914812984,
+    "home_absolute_error": 9.87953585846103,
+    "margin_absolute_error": 11.333400271873456,
+    "total_absolute_error": 15.289263058164442
+  },
+  "prior_official_time_violations": 0,
+  "public_register_rows": 225,
+  "registration_commit": "5f9e85f0df55d5459589ec2562349c83b4e9be92",
+  "run_id": "20261208T213124.813624Z-7bc739",
+  "scorecards": 44,
+  "scoreheads": 340,
+  "source_register_git_blob": "a74fce86055ddc646855570f56864903566c0d6b",
+  "validated_full_distribution_spreads": 340,
+  "weekly_locks": 48
+}
