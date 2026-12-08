@@ -1,15 +1,15 @@
 # NCAA Division I basketball · December 8, 2026
 
-**[Open the weekly dashboard](../dashboard/README.md)** · [This week’s men’s games and projected scores](../dashboard/weeks/2026-12-07-ncaam.md) · [This week’s women’s games and projected scores](../dashboard/weeks/2026-12-07-ncaaw.md) · [Download the interactive dashboard](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/dashboard/dashboard.html)
+**[Open the public college basketball dashboard](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/)** · [Men’s top five models](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/#d=ncaam&v=models&m=winner) · [Women’s top five models](https://ncaa-basketball-weekly-desk.alv-mendizabal.chatgpt.site/#d=ncaaw&v=models&m=winner) · [All 42 weekly division pages](../dashboard/README.md)
 
-The dashboard has weekly projections and results for all **11,877 currently announced fixtures**, one archived withdrawal and all **3,624 Kalshi games** from 10,047 listings. The 39 listings across 24 of those games await a verified NCAA fixture match. The eight-day board covers **638 games**, with 272 priced picks and a specific reason for each of the other 1,642 slots. The latest fresh issues are from 12:44:38 p.m. Pacific.
+The reviewed winner, spread and total policies issued **261 pregame picks** at 1:37:34 p.m. Pacific, including 44 changes to previous directions. The board preserves nine original picks on games already underway and lists a specific gap for every one of the other 1,644 slots. [All 638 games, prices and issue clocks](2026-12-08/reviewed-1337/README.md)
 
-| Division | Current fixtures | Finals | Kalshi game entries | December 8–15 board | Priced winners / spreads / totals |
-| --- | ---: | ---: | ---: | --- | ---: |
-| Men | 6,089 | 2,014 | 1,843 | [344 games and clocks](2026-12-08/quotes-1244/ncaam.md) | 87 / 46 / 60 |
-| Women | 5,788 | 1,967 | 1,781 | [294 games and clocks](2026-12-08/quotes-1244/ncaaw.md) | 68 / 4 / 7 |
+| Division | Official fixtures | Finals | Listed games / listings | This eight-day board | Newly reviewed winner / spread / total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Men | 6,089 | 2,014 | 1,852 / 5,241 | 344 | 83 / 47 / 61 |
+| Women | 5,788 | 1,967 | 1,784 / 4,822 | 294 | 65 / 1 / 4 |
 
-[Full fixture ledgers and all six Kalshi series](2026-12-08/season-1236/README.md) · [Subscribed odds and alternate lines, issues and changes](2026-12-08/quotes-1244/README.md)
+[Full-season NCAA and Kalshi ledgers](2026-12-08/season-1331/README.md) · [Rankings, features, fit rules and all ballots](../research/2026-12-08-reviewed-five/README.md) · [NFL inverse Extra Trees tested on college data](../research/2026-12-08-reviewed-225-transfer/README.md)
 
 ## Closest available cutoff validation
 
@@ -26,7 +26,7 @@ These six retrospective comparisons use the same games and contracts as the Kals
 
 [Exact and certified comparisons and every game-level row](../research/2026-12-08-through-213/README.md) · [Which historical feature and model comparisons had direct evidence?](../research/2026-12-08-through-213/historical-methods.md) · [Follow-up on NFL #214 and NBA #215](../research/2026-12-08-through-213/post213/README.md) · [All 157 original decisions and clocks](../research/2026-12-08-original-cutoff-issues/README.md)
 
-## Current shared owner release
+## Previous qualified shared owner release
 
 The executable qualified in 7/7 real scenarios with 26/26 replay table comparisons and 47/47 package tests. The digest-guarded launcher and executable are installed in the shared Space, with readback at 1:01:52 PM Pacific. [Verified handoff, all stages and digests](2026-12-08/weekly-dashboard-owner.md) · [Verification receipt](2026-12-08/weekly-dashboard-owner-verification.json)
 
