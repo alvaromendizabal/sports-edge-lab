@@ -12,6 +12,10 @@ The December 8, 11:34 a.m. Pacific edition contains 340 finals and 891 scheduled
 
 **Proven predictive champion: none.** Earlier-season nominees scored 226, 162 and 195 across these same 340 games. The published pregame board has four settled, matched issues per market. Those picks scored 2/4, 2/4 and 1/4 against Kalshi’s 3/4, 4/4 and 3/4. [Full model definitions, ties and paired uncertainty](closest-matched/README.md)
 
+## Decisions that differed from Kalshi
+
+The season leader changed Kalshi’s winner pick on 28 of 340 games and was right on 18 of those 28. On spreads it was right on 83 of 155 disagreements. On totals the representative tied leader was right on 34 of 59 disagreements. The baseline and model share the same outcome on all other picks. [All 242 disagreements with prices, dates and results](model-kalshi-disagreements.csv)
+
 ## New validation
 
 All 49,082 archived policy decisions were repriced first. Every compared probability, vote, grade and lineage field matched the recovered production checkpoint. Two new studies then evaluated 22,440 game-level decisions, including both clock policies and ablations. Both were designed after the season aggregates were visible.
@@ -40,3 +44,7 @@ Across all 340 graded games, two winner rows lack a numerical exact-cutoff pair,
 ## Reading the CSV
 
 The game ID preserves leading zeros. Each market has its own issue state and timestamp. For finals, the model column gives the retrospective season leader. The prior nominee, weekly elected member and fixed family vote have separate columns. For upcoming games the model column contains a genuinely issued contract pick when a price was available. A standalone winner has its own forecast and issue fields. Blank grades belong to unplayed games. Contract asks are in units of a one-dollar payoff. The event columns indicate the venue series in which each fixture was listed.
+
+## Latest production execution
+
+The December 8 production journal recorded all 30 substages complete, zero remaining, and verified GitHub publication. It contains 718 events over 245.413 seconds. The slowest substage, cross-sport validation, took 62.253 seconds. [Actual terminal progress by stage and substage](actual-run-1118/README.md)
