@@ -1,0 +1,28 @@
+{
+  "study": "NFL_V15_FBS_NBA_ARCHIVE_REPRESENTATIVES_R1",
+  "registered_utc": "2026-12-08T01:46:26Z",
+  "parents": [
+    {
+      "project": "NBA",
+      "id": "NBA_V15_FBS_V164_ARCHIVE_POOL_R1",
+      "blob": "2532c4be43b72af82b4d7fe3fa53d3703133cd83"
+    },
+    {
+      "project": "FBS",
+      "id": "FBS_V164_HISTORICAL_POLICY_REPRICE_AND_ENSEMBLE_R1",
+      "blob": "f78b4d0271e78795bf81f55b4cdb7302e14e5556"
+    }
+  ],
+  "input": "Original-direction NFL saved candidates on the same native contract, signed terms, cutoff and both asks. Include 880 original settings for accuracy. For Brier use calibrated original unit-sport-weight policies whose archive class is sport_only or whose representation explicitly says all_no_market on the registered default 0.5 threshold, one probability per source representation. Inversions excluded. Prior NFL models and calibrators remain frozen.",
+  "freeze": "2026 owner-week windows. Freeze no later than earliest official held cutoff or eligible held quote. Only prior weeks already settled strictly before the freeze; separate populations for verified winners, observed and native-certified spread/total. Test four new procedures separately. Missing usable expert support falls back to the fixed shorter-payout control on the same contract. Direct threshold is strict >0.5. Vote ties select NO. No lineup or status source needed.",
+  "procedures": [
+    "Expanding earlier Brier rank within each estimator family, then inverse-smoothed-Brier weight across eligible current direct representatives",
+    "Same Brier rank and pool with a trailing 42-day settlement window",
+    "Expanding earlier direct accuracy rank within family, one vote per available selected family",
+    "Override market only when expanding Brier pool and accuracy vote both give a direct, agreeing side. Otherwise use matched shorter payout."
+  ],
+  "ranking": "Inherited minimum 25 earlier direct observations per expert. Eight pseudo-observations with Brier 0.25 or accuracy 0.5 respectively. Use stable ascending archived ID after equal scores. No held data in representative or weight choice.",
+  "reporting": "Full coverage and paired discordances; confidence intervals and per-week freeze clocks. Report best observed separately from independent proof. This is retrospective design after earlier 2026 results were known; no candidate promotion or independent grade.",
+  "new_procedures": 4,
+  "intake_note": "The winner archive labels its unit-weight all_no_market calibrated CDFs hybrid. These four explicitly market-free source representations are eligible. This input reconciliation was recorded before grading."
+}

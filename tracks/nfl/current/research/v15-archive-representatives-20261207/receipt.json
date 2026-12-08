@@ -1,0 +1,32 @@
+{
+  "id": "NFL_V15_FBS_NBA_ARCHIVE_REPRESENTATIVES_R1",
+  "freeze_registration_commit": "ff644e1b0c46d1127b8d94a280d146b07c7c2216",
+  "registration_sha256": "3660e1e2798d8d337118b0a1e98b64463412fd6f3e5f037f4972ee494f53e81f",
+  "runtime_sha256": "0b2429c54616e4c1b12f31342c70ed548498af68d6ce72111dab952feb661edd",
+  "source_ledger_git_blob": "2dc7cf46a87da20fb46f75f9b1e9feb77a2e0dd3",
+  "source_ledger_rows": 85,
+  "source_owner_manifest_sha256": "2dfdfeac095b2b5c33507c2fd765dcb5b1a338ca1720470f8e750def9a8613c8",
+  "source_qualified_release_sha256": "f532f1e3410b2ceac2b14f673aa9e58a6fbc3ff9aff7071cb53be8b61e45ad7c",
+  "scientific_fingerprint": "f2c8674268cb32286824e7617884f9677e6b26d750d9ae82d1e921a3780ac7f8",
+  "completed_2026_games": 192,
+  "market_graded": {
+    "winner": 191,
+    "spread": 192,
+    "total": 192
+  },
+  "new_policies": 4,
+  "score_rows": 20,
+  "weekly_freeze_records": 260,
+  "selection_exposure": "retrospective; earlier 2026 summaries had already been examined",
+  "component_model_refits": 0,
+  "independent_issued_grades": 0,
+  "raw_scientific_score_file_sha256": "ab079af265b14b0d306d3843fd844d6553db8591a6b2936049727ee17c61a666",
+  "raw_scientific_weekly_freezes_sha256": "464b2b696f5edeecc49122e7a85c45995db2efa0cb1eb81183bf0a9a156f22f5",
+  "cold_warm_output_hashes_identical": true,
+  "tests": [
+    "minimum support and equal-loss tie break",
+    "vote tie and missing reps",
+    "held-outcome independence and contract mismatch",
+    "corrupt/matching cache readback"
+  ]
+}
