@@ -1,1 +1,231 @@
-{"actual_space_entrypoint":"qualified","as_of":"2026-12-07T20:29:58.642272+00:00","executable_sha256":"cba6c189168d68c55f74ea7d07184524f9857db950d6e4b987ffe6fe3ebd2b41","historical_target_seconds":900,"local_qualification":{"archived_quote_replay":{"ncaam":{"timestamp":"2026-12-07T20:21:07.770000+00:00","verified_pregame_picks":{"spread":21,"total":21,"winner":103},"winner_offers_without_an_opposing_offer":[{"game_id":"ncaam:ncaa:contest:6654925","side":"NO","source_sha256":"588b21654d083cd514dc8467f7d0f70102c264cb4885f14efc95a411e8ae14ab","ticker":"KXNCAAMBGAME-26DEC10UHHHAW-HAW"}]},"ncaaw":{"timestamp":"2026-12-07T20:14:44.950000+00:00","verified_pregame_picks":{"spread":15,"total":16,"winner":78},"winner_offers_without_an_opposing_offer":[]}},"archived_source_test_sha256":"29fba417ee95589f8adb2fa71799607b3111bcd2f00bced0733e4244f9996294","eight_day_and_following_week_boards":true,"frozen_clock_within_final_fifteen":true,"harness_sha256":"33852f56243a4b694300daee3464be7f3f1beba0e9f3efaa4bd4dbc476928b1a","historical_regression_tests_passed":7,"isolated_six_invocations":true,"known_date_unknown_tip_cutoff_reported":false,"normal_cli_isolated_results":[{"archive":"ad16c8250ec85255f64dc617b422302a198321b21a0fc640fc3491816b5ddf29","historical":2,"inside":360.0,"league":"ncaam","mode":"men","quote":"2026-12-07T20:00:00+00:00","upcoming":4},{"archive":"fb75256a935c496babef8a8313cb89b0deb912182e27fda6c67c854121b7f377","historical":2,"inside":300.0,"league":"ncaam","mode":"men","quote":"2026-12-07T20:01:00+00:00","upcoming":4},{"archive":"aa6bfe4f61f41bfde23871e7a1e6b560216fcea990e0172b7fb88b7b9f62b2bf","historical":2,"inside":360.0,"league":"ncaaw","mode":"women","quote":"2026-12-07T20:00:00+00:00","upcoming":4},{"archive":"cc314f0319bf5c993d3686e3cfc68705918a0409bfc97718209cfef9f0b0905e","historical":2,"inside":300.0,"league":"ncaaw","mode":"women","quote":"2026-12-07T20:01:00+00:00","upcoming":4},{"archive":"927ab7c514251bf5cbca8384af468fa2c8f6ca0cdc91747a2a88fb4f82afd211","historical":2,"inside":360.0,"league":"ncaam","mode":"both","quote":"2026-12-07T20:00:00+00:00","upcoming":4},{"archive":"e36a6472a7a413612d64757e26c46cbf1ffa8b0f911da7a709ba2a741f38e6ed","historical":2,"inside":360.0,"league":"ncaaw","mode":"both","quote":"2026-12-07T20:00:00+00:00","upcoming":4},{"archive":"6e2ef26f23d81043fb6009f07a898d51acc94598bfbbc4a9e79658fe3fa47933","historical":2,"inside":300.0,"league":"ncaam","mode":"both","quote":"2026-12-07T20:01:00+00:00","upcoming":4},{"archive":"7b97ea54bf66d4582cdaada44628c684b2379c11dd11c35bb59d086dcdf50e39","historical":2,"inside":300.0,"league":"ncaaw","mode":"both","quote":"2026-12-07T20:01:00+00:00","upcoming":4}],"normal_cli_log_sha256":"f134efd5165e82c836750770cc249efa1b35056f1f8070eb8c6830d85d20bcdc","sha256":"cba6c189168d68c55f74ea7d07184524f9857db950d6e4b987ffe6fe3ebd2b41","synthetic_withdrawal":true,"used_production_main":false,"verified_files":115},"max_compute_cost_usd":200,"max_workers":42,"owner":"shared NCAA Division I basketball","parent_sha256":"c761708c990bfb5d00c8c50f7d59874c3349888e04c79aeef407162cff1cffde","production_main_launched":false,"real_owners":{"cold":{"log_sha256":"d361f589ca7fdc9089c820d78ca171505c2938f268a7bdffdca1903750ebf5dd","owners":[{"archive_sha256":"5213e9e9402ec5fa0dd5be8409661638f9e8365f73df5068b504d0cf4f60a361","independently_reconstructed_members":28,"league":"ncaam","native_queries":2,"reference":"20261207T202735682788Z","status":"VERIFIED_SCIENTIFIC_PARTIAL","weekly_sha256":"2f146e10b7d446fa17da513e250259c31d0514876f2db9a06dc4ae5a689e0e55"},{"archive_sha256":"2007b124b1aba94dd72c48971233e0be97c246b77b482288b16b820f6996240e","independently_reconstructed_members":26,"league":"ncaaw","native_queries":2,"reference":"20261207T202739922222Z","status":"VERIFIED_SCIENTIFIC_PARTIAL","weekly_sha256":"7557b2965077c20d4d2023b20e787122c724db890007975f29e4c7659daeae54"}]},"interrupt":{"log_sha256":"226f5ec16784713453448c204593b3176a6ef62fff43592c9efdd6b7ef48655b","owners":[{"archive_sha256":"9e9128e0c24879493604a1ffa7254565a96a253f46f60bd0e94b68478a83d7b0","independently_reconstructed_members":26,"league":"ncaam","native_queries":1,"reference":"20261207T202754527077Z","status":"INTERRUPTED_RESUMABLE","weekly_sha256":"2f146e10b7d446fa17da513e250259c31d0514876f2db9a06dc4ae5a689e0e55"},{"archive_sha256":"c93a307d3fc78ea1bb476066b467a1d15b5d0a56468f27fb474af209cbf83d26","independently_reconstructed_members":23,"league":"ncaaw","native_queries":0,"reference":"20261207T202758110492Z","status":"INTERRUPTED_RESUMABLE","weekly_sha256":"7562af07792bb4c6cd0ad312bd5a817ffb08aeaf470ecee577bbf590213d45b0"}]},"resume":{"log_sha256":"028dfcc0181aeafb858294daf4af542d84700de7d5f7048c75e4302f681ddae2","owners":[{"archive_sha256":"55c77716f2e31982a04fb4dd8732073a0f694b6439416e3a8a77591fe102d7a0","independently_reconstructed_members":28,"league":"ncaam","native_queries":1,"reference":"20261207T202819371286Z","status":"VERIFIED_SCIENTIFIC_PARTIAL","weekly_sha256":"2f146e10b7d446fa17da513e250259c31d0514876f2db9a06dc4ae5a689e0e55"},{"archive_sha256":"1f3b54f12d5a3e5c94b209793910eaae8a9f8d0deca4896caa38274bfd52969a","independently_reconstructed_members":26,"league":"ncaaw","native_queries":2,"reference":"20261207T202823374196Z","status":"VERIFIED_SCIENTIFIC_PARTIAL","weekly_sha256":"ca0abd6eb2d6e41534db4125a72a727da828f89bed9557833d2de6751ac0f0e9"}]},"warm":{"log_sha256":"3309a459c4f693e8551e3706ed5f5a730d6cbf6da349725ba309f52ea2149def","owners":[{"archive_sha256":"5213e9e9402ec5fa0dd5be8409661638f9e8365f73df5068b504d0cf4f60a361","independently_reconstructed_members":28,"league":"ncaam","native_queries":0,"reference":"20261207T202735682788Z","status":"VERIFIED_SCIENTIFIC_PARTIAL","weekly_sha256":"2f146e10b7d446fa17da513e250259c31d0514876f2db9a06dc4ae5a689e0e55"},{"archive_sha256":"2007b124b1aba94dd72c48971233e0be97c246b77b482288b16b820f6996240e","independently_reconstructed_members":26,"league":"ncaaw","native_queries":0,"reference":"20261207T202739922222Z","status":"VERIFIED_SCIENTIFIC_PARTIAL","weekly_sha256":"7557b2965077c20d4d2023b20e787122c724db890007975f29e4c7659daeae54"}]}},"release_bytes":1987683,"space_s3_match":true,"window":"eight Pacific dates, plus following Monday\u2013Sunday","winner_pricing":"One active, executable offer on the modeled winner side. Paired asks required on spread and total. Current observations are stored independently of exact historical selection."}
+{
+  "bytes": 2107490,
+  "controlled_tests": [
+    "before cutoff",
+    "inside fifteen minutes",
+    "in-progress and completed excluded",
+    "late snapshot rejected",
+    "withdrawn winner",
+    "unchanged source and original issue retained",
+    "new quote generates new issue",
+    "retrospective winner control quote separated",
+    "budget and locking",
+    "no floor or cap, deterministic ranking"
+  ],
+  "historical": "Existing native exact-cutoff evidence and provider as-of observations are graded separately.",
+  "main_launched": false,
+  "private_qualification_sha256": "e284e97d078cce3be741155478f0edaa1a364428beebe7781d47c6418ad45753",
+  "qualified_at": "2026-12-08T02:27:48.853912+00:00",
+  "real_entrypoints": [
+    "cold combined",
+    "warm combined",
+    "SIGTERM combined",
+    "resumed combined",
+    "men only",
+    "women only"
+  ],
+  "receiver_companion_study": {
+    "additional_cells": 56,
+    "commit": "64c07411d9f60240cb27e4487a9876231488810a",
+    "executable_members": "studies/receiver_transfer",
+    "recomputed_in_normal_run": false
+  },
+  "release_sha256": "8bca56ba1b7d1c3257c2f41e0221247460a4c7301bbf3dc8048195f4f69dae56",
+  "reproducible_build_input_sha256": "b25ce963ce01a47ccb4d06bcba5240159a04d278fc5f3614c8cfd82a414c5903",
+  "scenarios": {
+    "cold": {
+      "ncaam": {
+        "archive_sha256": "31ab820e133edab4875a7de121b3569c7662de5a156a5e89e0f6ac752187e2ff",
+        "fresh_native_requests": 0,
+        "model_history_scorecards": 45,
+        "paid_source_replay": {
+          "spread": 983,
+          "total": 1196,
+          "winner": 1111
+        },
+        "provider_requests": 1,
+        "provider_reuses": 5,
+        "reconciled_prior_native_markets": 0,
+        "reconstructed_members": 137,
+        "registered_archive_scorecards": 9286,
+        "registered_forecast_objects": 2497,
+        "signed_identity_fixtures": 63,
+        "signed_identity_legs": 64,
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+      },
+      "ncaaw": {
+        "archive_sha256": "b7959452a2c108100b42b7ea34dc3032f818539db9b753bc2a4379778d2a7304",
+        "fresh_native_requests": 0,
+        "model_history_scorecards": 35,
+        "paid_source_replay": {
+          "spread": 130,
+          "total": 213,
+          "winner": 149
+        },
+        "provider_requests": 1,
+        "provider_reuses": 3,
+        "reconciled_prior_native_markets": 9,
+        "reconstructed_members": 43,
+        "registered_archive_scorecards": 3836,
+        "registered_forecast_objects": 990,
+        "signed_identity_fixtures": 26,
+        "signed_identity_legs": 26,
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+      }
+    },
+    "interrupt": {
+      "ncaam": {
+        "archive_sha256": "858de6b62ed1d831740dd1a78bd6969886ddb6e7cbbc0b0d0abc6e2fd5a7b585",
+        "fresh_native_requests": 0,
+        "model_history_scorecards": 45,
+        "provider_requests": 0,
+        "provider_reuses": 0,
+        "reconciled_prior_native_markets": 0,
+        "reconstructed_members": 43,
+        "registered_archive_scorecards": 5716,
+        "registered_forecast_objects": 2497,
+        "signed_identity_fixtures": 63,
+        "signed_identity_legs": 64,
+        "state": "INTERRUPTED_RESUMABLE"
+      },
+      "ncaaw": {
+        "archive_sha256": "75c8ae1d773dfb80143998a9fb1a42f6c0fe5ea2fc506fb092c0ced64cbb0872",
+        "fresh_native_requests": 0,
+        "model_history_scorecards": 35,
+        "provider_requests": 0,
+        "provider_reuses": 1,
+        "reconciled_prior_native_markets": 9,
+        "reconstructed_members": 42,
+        "registered_archive_scorecards": 2389,
+        "registered_forecast_objects": 990,
+        "signed_identity_fixtures": 26,
+        "signed_identity_legs": 26,
+        "state": "INTERRUPTED_RESUMABLE"
+      }
+    },
+    "men": {
+      "ncaam": {
+        "archive_sha256": "361400fe1ea33e96d19ecacc617b74eedae6e65b1fcfa0d5a04cda8c10dd7f61",
+        "fresh_native_requests": 0,
+        "model_history_scorecards": 45,
+        "paid_source_replay": {
+          "spread": 983,
+          "total": 1196,
+          "winner": 1111
+        },
+        "provider_requests": 0,
+        "provider_reuses": 6,
+        "reconciled_prior_native_markets": 0,
+        "reconstructed_members": 137,
+        "registered_archive_scorecards": 9286,
+        "registered_forecast_objects": 2497,
+        "signed_identity_fixtures": 63,
+        "signed_identity_legs": 64,
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+      }
+    },
+    "resume": {
+      "ncaam": {
+        "archive_sha256": "b53b7c960a65de7feff061776caccd82e0ea1023e18854f7f5ef4fcec1cbe3b0",
+        "fresh_native_requests": 0,
+        "model_history_scorecards": 45,
+        "paid_source_replay": {
+          "spread": 983,
+          "total": 1196,
+          "winner": 1111
+        },
+        "provider_requests": 1,
+        "provider_reuses": 5,
+        "reconciled_prior_native_markets": 0,
+        "reconstructed_members": 137,
+        "registered_archive_scorecards": 9286,
+        "registered_forecast_objects": 2497,
+        "signed_identity_fixtures": 63,
+        "signed_identity_legs": 64,
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+      },
+      "ncaaw": {
+        "archive_sha256": "bfb9cd8494c7e0c90a4f51769d7fae6201553a89adf4c88b928c1dfcf300ab95",
+        "fresh_native_requests": 0,
+        "model_history_scorecards": 35,
+        "paid_source_replay": {
+          "spread": 130,
+          "total": 213,
+          "winner": 149
+        },
+        "provider_requests": 1,
+        "provider_reuses": 3,
+        "reconciled_prior_native_markets": 9,
+        "reconstructed_members": 43,
+        "registered_archive_scorecards": 3836,
+        "registered_forecast_objects": 990,
+        "signed_identity_fixtures": 26,
+        "signed_identity_legs": 26,
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+      }
+    },
+    "warm": {
+      "ncaam": {
+        "archive_sha256": "20fed6fe8c362aa12c0ff0ceacda5871d0e40976232cf57e2f5839d4433bec11",
+        "fresh_native_requests": 0,
+        "model_history_scorecards": 45,
+        "paid_source_replay": {
+          "spread": 983,
+          "total": 1196,
+          "winner": 1111
+        },
+        "provider_requests": 0,
+        "provider_reuses": 6,
+        "reconciled_prior_native_markets": 0,
+        "reconstructed_members": 137,
+        "registered_archive_scorecards": 9286,
+        "registered_forecast_objects": 2497,
+        "signed_identity_fixtures": 63,
+        "signed_identity_legs": 64,
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+      },
+      "ncaaw": {
+        "archive_sha256": "890507daa457d6ce7081829f68a905d02734e98e38f1808e6c9f2c4203a3aee1",
+        "fresh_native_requests": 0,
+        "model_history_scorecards": 35,
+        "paid_source_replay": {
+          "spread": 130,
+          "total": 213,
+          "winner": 149
+        },
+        "provider_requests": 0,
+        "provider_reuses": 4,
+        "reconciled_prior_native_markets": 9,
+        "reconstructed_members": 43,
+        "registered_archive_scorecards": 3836,
+        "registered_forecast_objects": 990,
+        "signed_identity_fixtures": 26,
+        "signed_identity_legs": 26,
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+      }
+    },
+    "women": {
+      "ncaaw": {
+        "archive_sha256": "be77445ced745cd760ddcbc56d54b7514287a68f63cae105b6ee4bfe6b694f8b",
+        "fresh_native_requests": 0,
+        "model_history_scorecards": 35,
+        "paid_source_replay": {
+          "spread": 130,
+          "total": 213,
+          "winner": 149
+        },
+        "provider_requests": 0,
+        "provider_reuses": 4,
+        "reconciled_prior_native_markets": 9,
+        "reconstructed_members": 43,
+        "registered_archive_scorecards": 3836,
+        "registered_forecast_objects": 990,
+        "signed_identity_fixtures": 26,
+        "signed_identity_legs": 26,
+        "state": "VERIFIED_SCIENTIFIC_PARTIAL"
+      }
+    }
+  },
+  "season": "2026\u201327",
+  "source": "The Odds API with bookmaker kalshi for all new winner, spread and total quotes, including event alternatives."
+}
