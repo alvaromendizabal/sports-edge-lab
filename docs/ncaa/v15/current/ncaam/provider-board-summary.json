@@ -37,13 +37,14 @@
       "winner": 50
     },
     "provider_graded_counts": {
-      "spread": 1133,
-      "total": 1380,
-      "winner": 1250
+      "spread": 1137,
+      "total": 1385,
+      "winner": 1255
     },
-    "provider_selected": 3763,
-    "provider_specific_gaps": 2279,
+    "provider_selected": 3777,
+    "provider_specific_gaps": 2265,
     "quote_credits": 190,
+    "recovered_provider_contracts": 14,
     "requests": {
       "bulk": 1,
       "catalog": 1,
@@ -51,7 +52,7 @@
     },
     "restored_owner_issues": 109,
     "sha256": {
-      "fixtures.csv.gz": "e305be9fd7c18ed105d1fc85774feba6705be9a65d872773baef903702e43f76",
+      "fixtures.csv.gz": "316778216eef6b6cc36d07d49eabff0e5a4886a4e5e6ea6ecf35eacf8097c53a",
       "following-week.csv": "6f16168cb385180f6cc6e5a716017d9c7cbda42fed8bca693782546173df5c5b",
       "week.csv": "5149790be7ed2e5b2bbc01cebc579e64007da62c188f74d439a128167bd3c98c"
     },

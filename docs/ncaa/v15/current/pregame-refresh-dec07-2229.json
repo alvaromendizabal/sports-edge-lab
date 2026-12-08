@@ -33,13 +33,14 @@
         "winner": 50
       },
       "provider_graded_counts": {
-        "spread": 1133,
-        "total": 1380,
-        "winner": 1250
+        "spread": 1137,
+        "total": 1385,
+        "winner": 1255
       },
-      "provider_selected": 3763,
-      "provider_specific_gaps": 2279,
+      "provider_selected": 3777,
+      "provider_specific_gaps": 2265,
       "quote_credits": 190,
+      "recovered_provider_contracts": 14,
       "requests": {
         "bulk": 1,
         "catalog": 1,
@@ -47,7 +48,7 @@
       },
       "restored_owner_issues": 109,
       "sha256": {
-        "fixtures.csv.gz": "e305be9fd7c18ed105d1fc85774feba6705be9a65d872773baef903702e43f76",
+        "fixtures.csv.gz": "316778216eef6b6cc36d07d49eabff0e5a4886a4e5e6ea6ecf35eacf8097c53a",
         "following-week.csv": "6f16168cb385180f6cc6e5a716017d9c7cbda42fed8bca693782546173df5c5b",
         "week.csv": "5149790be7ed2e5b2bbc01cebc579e64007da62c188f74d439a128167bd3c98c"
       },
@@ -113,20 +114,21 @@
         "winner": 68
       },
       "provider_graded_counts": {
-        "spread": 157,
-        "total": 289,
-        "winner": 179
+        "spread": 158,
+        "total": 292,
+        "winner": 180
       },
-      "provider_selected": 625,
-      "provider_specific_gaps": 5264,
+      "provider_selected": 630,
+      "provider_specific_gaps": 5259,
       "quote_credits": 0,
+      "recovered_provider_contracts": 5,
       "requests": {
         "bulk": 1,
         "catalog": 1
       },
       "restored_owner_issues": 0,
       "sha256": {
-        "fixtures.csv.gz": "f21ea4e83f0d66303d1e9762c81f1732692945a682172dd675d66b4e12b8d8de",
+        "fixtures.csv.gz": "dc7de439c12ae8e9f13fb22f05162d315b4b1ab202f3948583c5853b8cad2ada",
         "following-week.csv": "2f2e22bcbc364cc6df927d7fb8faf2022fcead5154a4f6e2df8c4b77dca173cb",
         "week.csv": "293e5bc59c5d056826aaba864e43e05af9f748d6396d547ffccf20c2905d14d6"
       },
