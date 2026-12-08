@@ -8,13 +8,15 @@
 bash /home/sagemaker-user/launch-nfl-owner-37e3655a799d.sh
 ```
 
-The installer is already on the owner Space. The [launcher](launch-nfl-owner-37e3655a799d.sh) verifies all 64 hex digits of the private executable SHA-256 before running it. The default limits are 42 workers, $200 compute and 1,380 minutes. Production remains owner-launched.
+The launcher is already installed on the owner Space. The [launcher](launch-nfl-owner-37e3655a799d.sh) verifies all 64 hex digits of the private executable SHA-256 before running it. The default limits are 42 workers, $200 compute and 1,380 minutes. Production remains owner-launched.
 
 ```text
 37e3655a799d1702c195d86378619b42f3a93b087c2a61fcb545d29d0616a1e8
 ```
 
 The cold and warm qualifications passed on the actual Space in 113.51 and 57.33 seconds. Both completed 7/7 stages and 48/48 substages, repriced 579 selections, handled 27,764/27,764 scientific jobs, and verified 3,693 returned files. The warm qualification reused all eight registered programs. The original production pointer stayed on the December 8, 11:15 a.m. Pacific run. [Native qualification](qualification.json)
+
+The standalone replay in the private delivery runs with Python and NumPy. From the extracted kit, run `python3 replay_validation.py --output ./replayed` to reproduce all 579 paired rows and the late cross-sport tests without a provider request. Both the new executable and data archive have SHA-256 receipts. [Private file identities and replay checks](owner-delivery.json) · [One-byte tamper and ledger-change tests](negative-tests.json) · [Live dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/)
 
 ## Scored 2026 contracts
 
