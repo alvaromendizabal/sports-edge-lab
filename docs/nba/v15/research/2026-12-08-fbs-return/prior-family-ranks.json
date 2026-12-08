@@ -1,0 +1,128 @@
+{
+  "winner": [
+    {
+      "family": "catboost",
+      "prior_correct": 719,
+      "prior_graded": 1060
+    },
+    {
+      "family": "sklearn_extra_trees",
+      "prior_correct": 713,
+      "prior_graded": 1060
+    },
+    {
+      "family": "sklearn_linear",
+      "prior_correct": 712,
+      "prior_graded": 1060
+    },
+    {
+      "family": "lightgbm",
+      "prior_correct": 699,
+      "prior_graded": 1060
+    },
+    {
+      "family": "xgboost",
+      "prior_correct": 699,
+      "prior_graded": 1060
+    },
+    {
+      "family": "sklearn_hist_gb",
+      "prior_correct": 698,
+      "prior_graded": 1060
+    },
+    {
+      "family": "tensorflow_mlp",
+      "prior_correct": 641,
+      "prior_graded": 1060
+    },
+    {
+      "family": "pytorch_mlp",
+      "prior_correct": 630,
+      "prior_graded": 1060
+    }
+  ],
+  "spread": [
+    {
+      "family": "sklearn_hist_gb",
+      "prior_correct": 561,
+      "prior_graded": 1071
+    },
+    {
+      "family": "tensorflow_mlp",
+      "prior_correct": 561,
+      "prior_graded": 1071
+    },
+    {
+      "family": "pytorch_mlp",
+      "prior_correct": 558,
+      "prior_graded": 1071
+    },
+    {
+      "family": "lightgbm",
+      "prior_correct": 553,
+      "prior_graded": 1071
+    },
+    {
+      "family": "xgboost",
+      "prior_correct": 552,
+      "prior_graded": 1071
+    },
+    {
+      "family": "sklearn_extra_trees",
+      "prior_correct": 547,
+      "prior_graded": 1071
+    },
+    {
+      "family": "sklearn_linear",
+      "prior_correct": 536,
+      "prior_graded": 1071
+    },
+    {
+      "family": "catboost",
+      "prior_correct": 532,
+      "prior_graded": 1071
+    }
+  ],
+  "total": [
+    {
+      "family": "pytorch_mlp",
+      "prior_correct": 544,
+      "prior_graded": 1066
+    },
+    {
+      "family": "tensorflow_mlp",
+      "prior_correct": 537,
+      "prior_graded": 1066
+    },
+    {
+      "family": "catboost",
+      "prior_correct": 526,
+      "prior_graded": 1066
+    },
+    {
+      "family": "sklearn_extra_trees",
+      "prior_correct": 526,
+      "prior_graded": 1066
+    },
+    {
+      "family": "sklearn_linear",
+      "prior_correct": 525,
+      "prior_graded": 1066
+    },
+    {
+      "family": "lightgbm",
+      "prior_correct": 518,
+      "prior_graded": 1066
+    },
+    {
+      "family": "xgboost",
+      "prior_correct": 516,
+      "prior_graded": 1066
+    },
+    {
+      "family": "sklearn_hist_gb",
+      "prior_correct": 504,
+      "prior_graded": 1066
+    }
+  ]
+}

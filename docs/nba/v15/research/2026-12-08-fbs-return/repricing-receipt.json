@@ -1,0 +1,24 @@
+{
+  "run": "20261208T202238.547884Z-3163cf",
+  "manifest": "223284f8e0de3139d0e85429c3e390b0b4ddb3008b5d4a297964c5ff7f7468b6",
+  "package": "ee09e90cf96532a43f83ba225abf37a76886e28bda8a8297e5b3f84604fdd3bd",
+  "fixture_rows": 1231,
+  "sealed_targets": 1700,
+  "original_conditions": 968,
+  "repriced_rows": 49082,
+  "changed_rows": 0,
+  "fields": [
+    "game_id",
+    "target_id",
+    "ticker",
+    "policy_id",
+    "mode",
+    "vote",
+    "p_yes",
+    "settled_side",
+    "correct",
+    "issue_type",
+    "lineage_sha256"
+  ],
+  "production_scorecard_sha256": "0a9bf353c20a5c1ae369586e018e7b2dfb109ff4849a98761656e48ee0d07d41"
+}
