@@ -18,4 +18,6 @@ The five calendars returned 1,759 event IDs across 12 pages through the final cu
 
 **Directory cross-check.** At 10:48:11 Pacific, The Odds API returned 188 sports, including inactive entries. Its active NBA keys were regular games (`basketball_nba`) and the championship outright. The inactive keys covered preseason, Summer League and All-Star games. Kalshi’s sports directory returned 4,389 series. Four additional similarly named calendars were checked at 10:49:34 Pacific. The legacy NBA Games and two All-Star calendars returned zero events in the query window. NBA Game Specials returned one season-wide event. All four checks reached an empty final cursor. [Provider keys, venue series and original source checksums](catalogue-scope.json)
 
+The winner column uses the weekly family-only model from registered study 208. It tied the full weekly model at 235/340 against 226/340 for Kalshi. On the family-only decisions, 13 calls were right only for the model and four only for Kalshi. The full weekly model had 20 and 11, respectively. Each method used 297 fitted decisions and 43 market fallbacks. Both are retrospective validation results. [Every game and selected contract](season-game-markets.csv.gz)
+
 [Machine-readable census](counts.json)
