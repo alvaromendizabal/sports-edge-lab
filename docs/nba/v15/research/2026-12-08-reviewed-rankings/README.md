@@ -53,3 +53,5 @@ The directional choices of three independent winning models need not imply a uni
 ## Latest cross-project comparison
 
 The fixed NBA intake through entry 225 added 44 scorecards and 13,586 matched decisions. The source of the selected spread rule reproduced all 340 original directions. An earlier-settled weekly model election scored 215/340 winners, 173/340 spreads and 180/340 totals. [All 225 dispositions, source point projections and matched decisions](receiving-223-225/README.md)
+
+[Independent reconstruction of all 1,020 reviewed decisions, entered source clocks and the exact 50% winner rule](serving-parity.md)
