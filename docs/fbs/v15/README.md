@@ -38,15 +38,11 @@ Across all graded outright outcomes the highest record was 704/901.
 
 The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
-**Picks · 2026-12-08 through 2026-12-15, Pacific**
+**Pregame picks · Pacific dates**
 
-No FBS-involved game is scheduled for 2026-12-08.
+[Open the rolling board for today and the next seven days](forward/week.md). It shows each available winner, spread and total with its model probability, gross payout, quote time and issue time. Missing markets remain visible beside each game. [Download the current picks](forward/week.csv) · [December 8 edition issued at 11:34 a.m. Pacific](forward/v178/editions/18f90c968509fc6bcbed1e9639577052e384b79d9d82d3fa0a252011d9e62f46/README.md)
 
-| Game | T−15 Pacific | Winner | Spread | Total | Issue |
-|---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | Army +1.5 51.2% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | Over 37.5 81.9% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | live pair |
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | live pair |
+[How close were the historical quotes to T−15?](research/2026-12-08-price-clock-audit/README.md) Every one of the 901 completed fixtures has a spread and total priced within five minutes at or before T−15. The most recent known winner quotes span a wider range, and 11 games lack a two-sided winner price.
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
