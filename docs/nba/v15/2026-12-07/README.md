@@ -16,6 +16,8 @@ All 340 finals had observed subscription spread and total prices. The latest sub
 
 The weekly archived-model and calibration study assessed 117 scorecards using 35,828 held decisions and no new base-model fits. Its prespecified market-offset winner scored 228/338 against 225/338 for Kalshi. Its observed spread scored 182/338 against 184/338, and its observed total scored 189/338 against 193/338. [Registered procedures, controls and weekly verification](weekly-experts-0530/README.md)
 
+The FBS prior-season calibration added 907 scorecards across its historical validation and 2026–27 evaluation. On market-wide proven spreads, its highest 2026–27 setting scored **155/259** against Kalshi’s 148/259. Its highest earlier-snapshot spread setting scored **196/340** against 183/340. The setting selected from 1,071 observed spreads in 2025–26 scored 130/259 and 165/340 on those same two current populations. [All nine comparisons and the earlier-season selections](weekly-experts-0530/fbs-132-results.md)
+
 ## Archived 04:26 UTC pregame issue
 
 The [04:26 UTC edition](pregame-history/0426z-odds-api/README.md) covers 45 games and 135 market slots. Its six new selections were quoted at 04:25:58 UTC, issued at 04:26:07 UTC and published on GitHub at 04:28:28 UTC. [Publication receipt](pregame-history/0426z-odds-api/public-main.json)
