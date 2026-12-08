@@ -1,0 +1,20 @@
+{
+  "ncaam": {
+    "prior_ledger_sha256": "895063113bde71b6d847e34bef64350d8423c535a4701092928f031321c30ac7",
+    "archived_responses": 2134,
+    "archive_sha256": "becd185f8aba14f5fea21a126156e5e8415044132dfdbca4bac8bf46d6b152af",
+    "identified": 140,
+    "reported_missing": 690,
+    "individual_source_hashes": 124,
+    "price_grades_added": 0
+  },
+  "ncaaw": {
+    "prior_ledger_sha256": "5cc35e36510fabae902b300a0ed435a5a863abf76f4ec2ea896a267f981b3d8f",
+    "archived_responses": 853,
+    "archive_sha256": "f8039264bb39ff78e6f967ff160a36f1dba916c680a178085d28c4cbec53efc5",
+    "identified": 56,
+    "reported_missing": 1501,
+    "individual_source_hashes": 53,
+    "price_grades_added": 0
+  }
+}

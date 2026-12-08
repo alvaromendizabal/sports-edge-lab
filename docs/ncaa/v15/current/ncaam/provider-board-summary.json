@@ -1,20 +1,20 @@
 {
   "league": "ncaam",
-  "as_of": "2026-12-08T03:07:11.773405Z",
+  "as_of": "2026-12-08T03:58:34.809749Z",
   "owner_run_id": "20261208T024754325688Z",
   "source_owner_finals": 2011,
   "announced": 6087,
   "census": {
     "upcoming": 4073,
-    "completed": 2011,
-    "in progress": 3
+    "completed": 2013,
+    "in progress": 1
   },
   "week": 319,
   "following": 298,
   "new_official_finals": [],
   "status": {
-    "completed": 17,
-    "in progress": 3,
+    "completed": 19,
+    "in progress": 1,
     "upcoming": 299
   },
   "provider_requests": {
@@ -84,5 +84,49 @@
       "quote": "2026-12-08T03:06:55Z",
       "issue": "2026-12-08T03:14:28.825730Z"
     }
-  ]
+  ],
+  "latest_official_finals": 2013,
+  "latest_refresh": {
+    "announced": 6087,
+    "finals": 2013,
+    "board": 319,
+    "upcoming": 299,
+    "requests": {
+      "catalog": 1,
+      "bulk": 1,
+      "event": 43
+    },
+    "quote_credits": 190,
+    "fresh": {
+      "winner": 37,
+      "spread": 29,
+      "total": 43
+    },
+    "side_or_line_changed": {
+      "winner": 0,
+      "spread": 2,
+      "total": 1
+    },
+    "prior_prices_kept": {
+      "winner": 50,
+      "spread": 1
+    },
+    "missing_current_or_prior_price": {
+      "winner": 212,
+      "spread": 269,
+      "total": 256
+    },
+    "matched_current_games": 43,
+    "unbound_events": [],
+    "restored_owner_issues": 109,
+    "new_finals": [
+      "ncaam:ncaa:contest:6653397",
+      "ncaam:ncaa:contest:6655817"
+    ],
+    "sha256": {
+      "week.csv": "1d1c15c91bcf97571fdd41cedf37cd8402248a83f67d5dc0041d2f3128db66e6",
+      "fixtures.csv.gz": "005d7968c919f62ad84ff505222ede81682104c0e5608317f47bdd8c27adb824",
+      "following-week.csv": "773d4a58cb847ebb1e275d202fca60e5d066a5d0120cc59d117b0ad090bbedfa"
+    }
+  }
 }

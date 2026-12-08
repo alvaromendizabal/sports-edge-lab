@@ -1,0 +1,84 @@
+{
+  "issue_utc": "2026-12-08T03:58:34.809749Z",
+  "capture_archive_sha256": "6d8bca6be021cf59927d2fe69b0167bf0c102e9d856b15c225567ad6b3a078a1",
+  "historical_archive_sha256": "4506ddf87e45c802e01347868dc3aa597d09c42fdc54fa9997b81bd15d0f4ce1",
+  "divisions": {
+    "ncaam": {
+      "announced": 6087,
+      "finals": 2013,
+      "board": 319,
+      "upcoming": 299,
+      "requests": {
+        "catalog": 1,
+        "bulk": 1,
+        "event": 43
+      },
+      "quote_credits": 190,
+      "fresh": {
+        "winner": 37,
+        "spread": 29,
+        "total": 43
+      },
+      "side_or_line_changed": {
+        "winner": 0,
+        "spread": 2,
+        "total": 1
+      },
+      "prior_prices_kept": {
+        "winner": 50,
+        "spread": 1
+      },
+      "missing_current_or_prior_price": {
+        "winner": 212,
+        "spread": 269,
+        "total": 256
+      },
+      "matched_current_games": 43,
+      "unbound_events": [],
+      "restored_owner_issues": 109,
+      "new_finals": [
+        "ncaam:ncaa:contest:6653397",
+        "ncaam:ncaa:contest:6655817"
+      ],
+      "sha256": {
+        "week.csv": "1d1c15c91bcf97571fdd41cedf37cd8402248a83f67d5dc0041d2f3128db66e6",
+        "fixtures.csv.gz": "005d7968c919f62ad84ff505222ede81682104c0e5608317f47bdd8c27adb824",
+        "following-week.csv": "773d4a58cb847ebb1e275d202fca60e5d066a5d0120cc59d117b0ad090bbedfa"
+      }
+    },
+    "ncaaw": {
+      "announced": 5786,
+      "finals": 1962,
+      "board": 279,
+      "upcoming": 261,
+      "requests": {
+        "catalog": 1,
+        "bulk": 1
+      },
+      "quote_credits": 0,
+      "fresh": {},
+      "side_or_line_changed": {},
+      "prior_prices_kept": {
+        "winner": 68,
+        "spread": 2,
+        "total": 3
+      },
+      "missing_current_or_prior_price": {
+        "winner": 193,
+        "spread": 259,
+        "total": 258
+      },
+      "matched_current_games": 0,
+      "unbound_events": [],
+      "restored_owner_issues": 0,
+      "new_finals": [
+        "ncaaw:ncaa:contest:6647040"
+      ],
+      "sha256": {
+        "week.csv": "23d9a13e4df65bd4ee46a08825f49dacbdc5a710c37e23216ab6204125d6d5f7",
+        "fixtures.csv.gz": "75f9d67f124661a3430d0dbc62326005dac6a2c0d9645c000ca321432c4b6af0",
+        "following-week.csv": "cac255af80b366923f43a687dc4f57a8b31c8aa0bb4ede9bf8e2a3089c012aab"
+      }
+    }
+  }
+}
