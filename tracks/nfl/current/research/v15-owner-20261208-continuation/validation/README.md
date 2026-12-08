@@ -27,3 +27,7 @@ All 578 reconstructed 2026 score-law inputs passed the T−120 feature-availabil
 The new totals policy issued 14 pregame picks on December 8 at 11:37:22 a.m. Pacific using the fresh 11:32:58 a.m. paired prices. Its first forward issues all await settlement. Chargers–Raiders had no current paired total. [All 15 upcoming statuses and the 14 prospective picks](week14-totals-issues.csv)
 
 The December 8 production return at 11:15 a.m. Pacific supplied 993 distinct settled game-markets across 2025 and 2026. Thirteen registered rules supplied 117 scorecards and 7,514 held decisions. Reversing the final held week’s outcomes preserved all predictions. The 2024 archive still has no verified pricing for canonical two-season selection. NCAA transfer records 196–197 and FBS record 200 supplied the two-hour gate and earlier-only calibration comparison. FBS 198 and NFL 199 supplied the reference for prior-only elections and matched feature comparisons. [Trial registration published before scoring](registration.json)
+
+## Download the verified tables
+
+[All 117 scorecards](scorecards.csv.gz) · [7,514 held calls](game-votes.csv.gz) and [their column order](policy-order.json) · [39 NFL market-week freezes for three variants](weekly-freezes.csv.gz) · [Forecast input support by season](support-summary.csv) · [Live ledger verification for all 993 graded rows](custody.json) · [Full original issue and settlement ledger, including prices, source hashes and clocks](original-total-issues.csv)
