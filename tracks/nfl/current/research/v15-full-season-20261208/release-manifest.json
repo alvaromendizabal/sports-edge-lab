@@ -1,0 +1,32 @@
+{
+  "bytes": 22280074,
+  "changed_python_sources": {
+    "asof_t15.py": "8a88912a8a2696d06069d21880bb6b07654f613a8761e0536053f79a7a0909da",
+    "campaign.py": "674dc33e3d0f2be68c00cf59f912e348c81c05a4b0d9c2ade2f33cc76f8545eb",
+    "checkpoint_lineage.py": "5ecde004713221548455fa3e9d80b8b6c5a7874271b97a72ab5d265e8b181526",
+    "forecast_remaining.py": "dfa3cab092064b2721810313bef18cc11fefd9190d86f2a5f3c064e526994a87",
+    "nfl_odds_source.py": "f55d90d28e0d23f844bd77c0d3872cfaec8dfcb7e872a3e349b85beb3e3e1c17",
+    "odds_board_carry.py": "b94e9c747919feb926ab3d91b6eb2722a3b7f8df6320eda651dae2af1868b1f1",
+    "odds_current.py": "cde54e5252b5247855e5687e872177e8fbb2f957d0db0b3c544b2839696ff175",
+    "odds_owner.py": "31a4b0c1a51483898f26d6c2734a8e4e27c4404930c2fd09a44f9aab9eabd02c",
+    "owner.py": "97e96358581b182aa70baf8138340c5402d0a496a21a2401990d5c3f799a8af2",
+    "owner_catalog.py": "18532fb9ae598541dcd836baead2c986fbafee4261f86cfd41385be3870cbeac",
+    "owner_extension.py": "5c42bd3917286f7fc954c70535461494cee171d1d58b7be79497fed813085d36",
+    "owner_progress.py": "6a5526be11cb88271b65b48ec42db2f023e1b560ad514a99de09bcb57c8c6ee9",
+    "owner_projection.py": "049c8940100a78b4fbeb0e2d01e3e56953e319a5804ac5aeea19a4fddc036b08",
+    "previous_event_ids.py": "5d3b20c8ffe29d809c836c9c10b2cf7a62f0472220bd183fe653e12cbcb296c2",
+    "resume_v15.py": "9ab7389314afc7f32a4e31405707f843f68c4e151cccca1b4b211ebd63f001e3",
+    "score_continuation.py": "903117519bb35265dc81bbcf9bc534b0bd2d8a80697d971b1bbcbefc04ee1996",
+    "season_census.py": "6da9b18e7824b9ba4c91999fecb04a1d38363528faa7dc7fc75cb61c378f7876",
+    "season_paid_pairs.py": "619f874d5602cc004d3e5a4ae222fefadfa2f3856985f17b483d70259a800e97"
+  },
+  "command": "bash /home/sagemaker-user/launch-nfl-owner-fd00fa44de57.sh",
+  "git_projection": "tracks/nfl/current/research/v15-full-season-20261208",
+  "launcher_home": "/home/sagemaker-user/launch-nfl-owner-fd00fa44de57.sh",
+  "launcher_sha256": "caab5ecd51a4d10b92d93078731b2da386481b7d86779723008c30833d56c72a",
+  "members": 285,
+  "name": "NFL_V15_FULL_OWNER_fd00fa44de57.pyz",
+  "parent_sha256": "7178b26c80e7513a392934e4bc98b0b1730d8681b2f70a1a4a73dd0655c55699",
+  "s3_key": "projects/nfl/v15/three-market/executables/fd00fa44de5794bbad74e614a87aed5b3ca093c9b3a3dfbcefbaec1a726afc85/NFL_V15_FULL_OWNER_fd00fa44de57.pyz",
+  "sha256": "fd00fa44de5794bbad74e614a87aed5b3ca093c9b3a3dfbcefbaec1a726afc85"
+}
