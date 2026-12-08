@@ -1,0 +1,31 @@
+{
+  "id": "FBS_V171_NFL_MENU_RATINGS_TIME_R1",
+  "registry_entries": 117,
+  "registry_blob": "d97fc23c247e31d75670abc05e38f9c880b644db",
+  "production_source": "c85841f658545c9165292b3376e7ade6b445a94e9bdbfd3772b2066b9e7a6e6c",
+  "intake": [
+    "NCAA_V15_NFL_PRIOR_TOURNAMENT_AND_PAIRED_ERRORS_R1_NCAAM",
+    "NCAA_V15_NFL_PRIOR_TOURNAMENT_AND_PAIRED_ERRORS_R1_NCAAW",
+    "NCAA_V15_PRIOR_TOURNAMENT_FOUR_TO_REGULAR_SEASON_20261207_NCAAM",
+    "NCAA_V15_PRIOR_TOURNAMENT_FOUR_TO_REGULAR_SEASON_20261207_NCAAW",
+    "NBA_V15_REGISTERED_RECEIVER_STUDIES_337_R1",
+    "NFL_V15_OPPONENT_ADJUSTED_SCORE_DISTRIBUTION_R1",
+    "NFL_V15_CONSECUTIVE_PAIRED_OBSERVATIONS_R1",
+    "NFL_V15_FBS_CONDITIONAL_PRICE_GRID_R1",
+    "NFL_V15_ROBUST_ALTERNATE_MENU_R1",
+    "NFL_V15_ARCHIVED_VOTES_WITH_NATIVE_ALTERNATES_R1",
+    "NCAA_V15_FBS_PRIOR_FOUR_EQUAL_MARKET_LOCAL_R1_NCAAM",
+    "NCAA_V15_FBS_PRIOR_FOUR_EQUAL_MARKET_LOCAL_R1_NCAAW",
+    "NCAA_V15_NCAAM_EARLIER_QUOTE_SAME_CONTRACT_RECEIVER_R1",
+    "NCAA_V15_NCAAW_EARLIER_QUOTE_SAME_CONTRACT_RECEIVER_R1"
+  ],
+  "window": "All available 2025 and 2026 V170 matched game/market/panels. Reuse saved score-law probabilities first. Every missing direct forecast uses the same shorter-payout control on the same signed and sealed contract. The 2024 primary market cohorts have zero earlier paired native spread/total lines. No future kickoff or outcome enters issue features.",
+  "models": {
+    "curve": "On exact native books, or provider books on the exact same observed snapshot as its destination, take the other two-sided half-point strikes for the same market. Winner uses the spread at zero. Orient signed margin to home; combine duplicate logits by median. Use at least two strikes; logistic scale = earlier-season signed margin or total SD × sqrt(3)/pi. Use fixed prior scale and pairwise positive median scale (at least three distinct strikes/two positive slopes, halve shrinkage to prior, bound .5 to 2 times prior). Each scale tests pure, half current market, and third each with current market and saved ridge2020 law. Equality chooses NO. Missing curve uses control.",
+    "archive": "Enumerate every original-direction saved policy present in VALIDATION_PICKS and V160_VALIDATION_PICKS. At identical ticker, signed terms, cutoff, direct original method and eligible input clock, preserve original vote with curve as fallback, preserve vote with half market/curve fallback, and require curve confirmation to overturn shorter payout. Missing vote uses specified fallback. Hold a weekly leader for each rule using only earlier settled eligible 2026 weekly panels with >=25 games, tie stable policy ID, separate per market and panel. Explore all individual cards; no publication of a frozen 2026 winner as prospectively best.",
+    "quote": "On the exact selected line or winner identity, a prior subscribed pair must close before the final quote in the same fixture and ticker, with prior snapshot and both earlier prices at or before the final observation. Limit pair age to 300 seconds measured in quote time. Complementary winner YES tickers require both IDs and orientations. Test earlier market side, equal average, continuation and reversal (two percentage-point move in normalized YES probability), fixed control, and earlier-week selector with >=25 settled comparisons. Side ties NO; missing earlier prices fallback.",
+    "ratings": "Four joint home-offense, away-defense and venue ridge models fit two score observations per graded fixture only on score editions published before each Monday Pacific, 48 h maturity and verified native settlement. Earlier seasons may use the historical scores as published before study season. Frozen designs: 365-day half-life ridge strength 12; 180-day half-life strength 12; 90-day half-life strength 6; 180-day half-life strength 12 with Huber 14 downweighting in one deterministic re-fit. Score law = paired chronological home/away residuals from predictions recorded in prior weeks (minimum 40); half ties for winner conditional on no tied simulated score and strict threshold for spreads/totals. Compare pure, half model/market, 25% model/75% market. Fifth rule selects fixed variant on 2025 native held rows, accuracy then Brier then fixed order, with 2025 marked developmental. Dated preseason history and/or published equivalent inputs must precede scored forecast. No refit of saved forecasters. Ratings fits recorded separately.",
+    "source_check": "The earlier FBS paired-error, paired postseason, prior-four equal market, and conditional tick-grid studies are retained under original registrations. Basketball signed roster identities and weights cannot be transferred directly. Review per-family discrepancies. Grade physical football score/position equivalents locally.",
+    "proof": "Publish scorecards, model-only/control-only counts, Wilson intervals, direct/fallback counts, weekly freezes, per-policy decision tapes or bit matrices, reproducible sealed input references, source class. Zero independently issued decisions for these newly registered retrospective designs."
+  }
+}
