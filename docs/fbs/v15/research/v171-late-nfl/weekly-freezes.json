@@ -1,0 +1,68 @@
+[
+  {
+    "panel": "latest available including cached native",
+    "market": "spread",
+    "freeze_count": 15,
+    "file": "weekly/panel-05.json"
+  },
+  {
+    "panel": "latest available including cached native",
+    "market": "total",
+    "freeze_count": 15,
+    "file": "weekly/panel-06.json"
+  },
+  {
+    "panel": "latest available including cached native",
+    "market": "winner",
+    "freeze_count": 15,
+    "file": "weekly/panel-07.json"
+  },
+  {
+    "panel": "native certified or established",
+    "market": "spread",
+    "freeze_count": 15,
+    "file": "weekly/panel-08.json"
+  },
+  {
+    "panel": "native certified or established",
+    "market": "total",
+    "freeze_count": 15,
+    "file": "weekly/panel-09.json"
+  },
+  {
+    "panel": "native certified or established",
+    "market": "winner",
+    "freeze_count": 15,
+    "file": "weekly/panel-10.json"
+  },
+  {
+    "panel": "native observed",
+    "market": "spread",
+    "freeze_count": 15,
+    "file": "weekly/panel-11.json"
+  },
+  {
+    "panel": "native observed",
+    "market": "total",
+    "freeze_count": 15,
+    "file": "weekly/panel-12.json"
+  },
+  {
+    "panel": "provider observed",
+    "market": "spread",
+    "freeze_count": 15,
+    "file": "weekly/panel-13.json"
+  },
+  {
+    "panel": "provider observed",
+    "market": "total",
+    "freeze_count": 15,
+    "file": "weekly/panel-14.json"
+  },
+  {
+    "panel": "provider observed",
+    "market": "winner",
+    "freeze_count": 15,
+    "file": "weekly/panel-15.json"
+  }
+]

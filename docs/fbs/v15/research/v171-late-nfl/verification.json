@@ -1,0 +1,94 @@
+{
+  "frozen_ledger_head": "b5b32bcf278b31c649b0593c037859169f014006",
+  "preregistration": "b4264d3fd7edb9d33a269d15bc9b4ccd732189f3",
+  "source_study_commit": "642de17ef6f47cdb2a601633621b567117d0afdf",
+  "scorecards_independently_recounted": 143,
+  "populations": 11,
+  "perturbed_held_weeks": 165,
+  "policy_calls": 112658,
+  "contract_panel_rows": 8666,
+  "signed_original_settings": 57,
+  "distinct_source_families": 17,
+  "base_refits": 0,
+  "prospective_grades": 0,
+  "trained_only_on_prior_verified_settlements": true,
+  "comparisons": [
+    {
+      "panel": "latest available including cached native",
+      "market": "spread",
+      "held_rows": 899,
+      "missing_individual_contract_settlement_clock_in_prior_training": 2,
+      "missing_signed_price_inputs_held": 0
+    },
+    {
+      "panel": "latest available including cached native",
+      "market": "total",
+      "held_rows": 900,
+      "missing_individual_contract_settlement_clock_in_prior_training": 8,
+      "missing_signed_price_inputs_held": 0
+    },
+    {
+      "panel": "latest available including cached native",
+      "market": "winner",
+      "held_rows": 874,
+      "missing_individual_contract_settlement_clock_in_prior_training": 36,
+      "missing_signed_price_inputs_held": 0
+    },
+    {
+      "panel": "native certified or established",
+      "market": "spread",
+      "held_rows": 658,
+      "missing_individual_contract_settlement_clock_in_prior_training": 0,
+      "missing_signed_price_inputs_held": 0
+    },
+    {
+      "panel": "native certified or established",
+      "market": "total",
+      "held_rows": 606,
+      "missing_individual_contract_settlement_clock_in_prior_training": 0,
+      "missing_signed_price_inputs_held": 0
+    },
+    {
+      "panel": "native certified or established",
+      "market": "winner",
+      "held_rows": 780,
+      "missing_individual_contract_settlement_clock_in_prior_training": 0,
+      "missing_signed_price_inputs_held": 0
+    },
+    {
+      "panel": "native observed",
+      "market": "spread",
+      "held_rows": 897,
+      "missing_individual_contract_settlement_clock_in_prior_training": 0,
+      "missing_signed_price_inputs_held": 0
+    },
+    {
+      "panel": "native observed",
+      "market": "total",
+      "held_rows": 892,
+      "missing_individual_contract_settlement_clock_in_prior_training": 0,
+      "missing_signed_price_inputs_held": 0
+    },
+    {
+      "panel": "provider observed",
+      "market": "spread",
+      "held_rows": 630,
+      "missing_individual_contract_settlement_clock_in_prior_training": 56,
+      "missing_signed_price_inputs_held": 0
+    },
+    {
+      "panel": "provider observed",
+      "market": "total",
+      "held_rows": 765,
+      "missing_individual_contract_settlement_clock_in_prior_training": 129,
+      "missing_signed_price_inputs_held": 0
+    },
+    {
+      "panel": "provider observed",
+      "market": "winner",
+      "held_rows": 765,
+      "missing_individual_contract_settlement_clock_in_prior_training": 0,
+      "missing_signed_price_inputs_held": 0
+    }
+  ]
+}
