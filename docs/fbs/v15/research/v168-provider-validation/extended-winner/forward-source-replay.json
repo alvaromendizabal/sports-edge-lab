@@ -1,0 +1,50 @@
+{
+  "fixture_market_rows": 144,
+  "named_games": 41,
+  "real_recorded_query_replays": 43,
+  "fresh_source_contacts": 0,
+  "progress_terminal": [
+    43,
+    43
+  ],
+  "retained_compatible_original_decision_clocks": 47,
+  "provider_selected_markets": {
+    "winner": 41,
+    "spread": 5,
+    "total": 1
+  },
+  "unequal_market_clocks_within_one_snapshot": "passed",
+  "no_floor_cap_and_secondary_payout_tiebreak": "passed",
+  "full_market_scope_in_every_event_query": true,
+  "same_frozen_issue_and_original_clocks": true,
+  "positive_size_at_one_dollar_or_decimal_one_changes": [
+    {
+      "game_id": "401874296",
+      "market": "spread",
+      "old_two_sided_count": 24,
+      "revised_two_sided_count": 26,
+      "selected_ticker": "KXNCAAFSPREAD-26DEC19IOWATENN-TENN5",
+      "remains_selected": true,
+      "same_payouts": true
+    },
+    {
+      "game_id": "401874297",
+      "market": "spread",
+      "old_two_sided_count": 20,
+      "revised_two_sided_count": 21,
+      "selected_ticker": "KXNCAAFSPREAD-26DEC19BSUTEX-TEX21",
+      "remains_selected": true,
+      "same_payouts": true
+    },
+    {
+      "game_id": "401874298",
+      "market": "spread",
+      "old_two_sided_count": 28,
+      "revised_two_sided_count": 29,
+      "selected_ticker": "KXNCAAFSPREAD-26DEC19TTUMIA-MIA7",
+      "remains_selected": true,
+      "same_payouts": true
+    }
+  ],
+  "source_digest": "ef5d731e1d348a9d58fa0ed583dde50af14222c2df568cf893bfe7e7a7c4ea16"
+}
