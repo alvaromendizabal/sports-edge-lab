@@ -1,0 +1,47 @@
+{
+  "baseline": "shorter payout on same game and contract",
+  "canonical_promotions": 0,
+  "divisions": {
+    "ncaam": {
+      "held": 7338,
+      "last_held_week_perturbed": "2026-12-07T08:00:00+00:00",
+      "prior_settlements": {
+        "spread": 1158,
+        "total": 1158,
+        "winner": 97
+      },
+      "unchanged_held_week_decisions": 40
+    },
+    "ncaaw": {
+      "held": 1716,
+      "last_held_week_perturbed": "2026-12-07T08:00:00+00:00",
+      "prior_settlements": {
+        "spread": 341,
+        "total": 341,
+        "winner": 28
+      },
+      "unchanged_held_week_decisions": 14
+    }
+  },
+  "full_cohort_policy_records": 75069,
+  "independent_original_issues": 0,
+  "input_sha256": {
+    "cohorts.csv.gz": "d8dac5c0691e56b162aaa4558d39710c87502ef73edcf68d127cad0a83475cf6",
+    "held-contracts.csv.gz": "958e5b3a9fc81e47103af34d49678d815fdef458dd23b6a9c22e00d8180db0d9",
+    "nba149-native-settlement-witnesses.csv": "a86fede8ca163bfe77599b74d3e06290400b2c80a8f3471eb34cd5323affd303",
+    "ncaam-candidate-witnesses.csv.gz": "32ad4fda30e9f2b001f5c4f473f215a5bd19e30a5ec480dcb39567c50492f6de",
+    "ncaam-neighbors.csv.gz": "1aa902c850edbe863003c9ec844bc9d72898479b91f08120338115cd31f49021",
+    "ncaaw-candidate-witnesses.csv.gz": "682a60352ca4066dbcd3c56c5617d8f49471c4747ebcd99d6e32330101664d3f",
+    "ncaaw-neighbors.csv.gz": "476ca5ad01e6d5d965ed5e97909e871ea87564f877742958546798f2da8ed727",
+    "semifinals.json": "1d274a99f5edf6c501e86fd10d02abf21b131a58e01b88ad57f5facee46b1ceb"
+  },
+  "matched_contract_rows": 9054,
+  "output_sha256": {
+    "held-replay.csv.gz": "b34d365b6f59e4e0a81332bd7c831b7a3f48d2054e0dd971dd5126429f280d1d",
+    "scorecards.csv": "06a41b5ea4735b1b04874be93cf54e0ed387903cddc07dabf06ee04a8b77cc09",
+    "source-gaps.csv.gz": "eaeeac0e9cd8eb922b9d564ebc7ae3f92168c1a942fff3359a6aa38f3bfefd85",
+    "weekly-freezes.csv": "54ca141745ad7265d56b9734a7ba17fec7cc13409827ac95fdd5f84e903bf6d3"
+  },
+  "registration_commit": "4dfb7e43636b9b6eec5fe7114efcbb3957213a88",
+  "scorecards": 124
+}
