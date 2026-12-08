@@ -1,0 +1,33 @@
+{
+  "id": "NBA_V15_EXTRA_TREES_DIRECTION_226_231_R1",
+  "registered_at_utc": "2026-12-08 22:32:15 UTC",
+  "source_ledger_blob": "0cb974cd21d9298382f04b6cf88d81464fc93f6e",
+  "ledger_rows": [
+    226,
+    227,
+    228,
+    229,
+    230,
+    231
+  ],
+  "season": "2026-27",
+  "exposure": "Retrospective experiment with held-game feature clocks. Earlier NBA season results already inspected.",
+  "archive": "B101 frozen, T−120, BASKETBALL_ONLY raw sklearn_extra_trees, one model per native winner, signed home margin and total.",
+  "eligibility": "Match official game and tip, require nominal feature clock and a recorded prediction by T−120. Preserve full verified market denominator using same paired Kalshi favorite for missing inputs or an exact prediction tie. Report chronological archive replay separately.",
+  "policies": [
+    "ordinary score direction",
+    "fixed inverse on direct calls",
+    "choose ordinary or inverse using only earlier Pacific weeks with settlement strictly before Monday Pacific, original on tie or no eligible history"
+  ],
+  "cohorts": [
+    "closest at or before T−15",
+    "exact T−15",
+    "certified at exact T−15 per market"
+  ],
+  "sanity": "Perturb all held and future outcomes at each week. Keep each chosen orientation unchanged. Cross-check frozen contract IDs against reviewed grades.",
+  "comparators": [
+    "matched shorter-payout Kalshi on the selected contract",
+    "reviewed season leader within the same cohort"
+  ],
+  "other_receivers": "Rows 228–229 will be checked against separately dated NBA score-source/serving receipts. Row 230 is this owner's existing result. No refits."
+}
