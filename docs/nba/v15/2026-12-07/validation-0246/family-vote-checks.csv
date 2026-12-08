@@ -1,0 +1,10 @@
+source,population,correct,graded,direct,fallback,matched_control_correct,model_only_correct,control_only_correct
+direct_family_vote_validation.csv,V15_T15_SPREAD_MAXIMIN_CERTIFIED_R1,140,258,86,172,147,16,23
+direct_family_vote_validation.csv,V15_T15_SPREAD_MAXIMIN_OBSERVED_R1,176,336,110,226,182,24,30
+direct_family_vote_validation.csv,V15_T15_TOTAL_MAXIMIN_CERTIFIED_R1,72,126,0,126,72,0,0
+direct_family_vote_validation.csv,V15_T15_TOTAL_MAXIMIN_OBSERVED_R1,197,336,108,228,192,27,22
+direct_family_vote_validation.csv,winner,217,336,110,226,223,19,25
+odds_snapshot_validation.csv.gz,PROVIDER_PRE_T15_SPREAD,173,337,110,227,181,23,31
+odds_snapshot_validation.csv.gz,PROVIDER_PRE_T15_TOTAL,197,337,108,229,192,31,26
+odds_snapshot_validation.csv.gz,PROVIDER_PRE_T15_WINNER,218,334,107,227,223,19,24
+odds_snapshot_displayed_winner_validation.csv.gz,PROVIDER_PRE_T15_WINNER_DISPLAYED,218,337,110,227,224,19,25
