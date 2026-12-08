@@ -52,6 +52,8 @@ No FBS-involved game is scheduled for 2026-12-07.
 [Held-week tests, uncertainty and transfer results](docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](docs/fbs/v15/owner-runs/README.md) · [Season scorecards](docs/fbs/v15/current/README.md) · [Every fixture](docs/fbs/v15/current/season.csv) · [Forward issues](docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](docs/fbs/v15/current/coverage-gaps.csv.gz)
 <!-- /FBS_V15_VALIDATION -->
 
+[FBS full-season fixture ledger](docs/fbs/v15/current/season.csv) · [FBS historical model and source audit](docs/fbs/v15/research/v167-validation/final-audit/README.md)
+
 <!-- SHARED_V15_OWNER_PROTOCOL -->
 ## V15 · Full-season Kalshi spreads and totals
 
@@ -107,7 +109,7 @@ On the matched paired-price games, the football winner model had 562/776 (72.42%
 
 The board lists 0 FBS games on December 06.
 
-Navy vs Army is the only game on the published upcoming board. Kickoff is December 12, 2026 at 12:00 PM PST. The T−15 deadline is December 12, 2026 at 11:45 AM PST. The published picks are **Navy, Navy +1.5, Over 38.5**.
+The archived V14 board issued December 6 shows one upcoming game, Navy at Army. Kickoff is December 12, 2026 at noon PST, with T−15 at 11:45 a.m. PST. That edition issued **Navy, Navy +1.5, Over 38.5**. [Current V15 picks and issue times](docs/fbs/v15/forward/week.md)
 
 [All three season results](docs/fbs/v14/current/README.md) · [Upcoming picks and deadlines](docs/fbs/v14/current/upcoming.md) · [Forward records](docs/fbs/v14/forward/) · [Latest owner execution](docs/fbs/v14/execution-latest.md) · [Matched effects and policy comparisons](docs/fbs/v14/research/settlement-weekly-2026-12-06/README.md)
 
