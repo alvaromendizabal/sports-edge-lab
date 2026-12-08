@@ -1,0 +1,128 @@
+{
+  "events": 1759,
+  "first_receipt_utc": "2026-12-08T22:50:02.811539+00:00",
+  "fresh_picks": 6,
+  "last_receipt_utc": "2026-12-08T22:50:10.362358+00:00",
+  "matched_events": 1558,
+  "official_finals_with_events": 340,
+  "official_games": 1231,
+  "official_games_with_events": 360,
+  "open_cursors": 0,
+  "pages": 12,
+  "provider_issue": "2026-12-08T22:27:47.110519+00:00",
+  "provider_pairs": 111,
+  "scope": "Five full-game series; all event lifecycles, dated from September 1, 2026; venue listings only",
+  "scope_counts": {
+    "before season opener": 201,
+    "official final": 1530,
+    "official scheduled": 28
+  },
+  "season": "2026\u201327",
+  "series": {
+    "KXNBAGAME": 427,
+    "KXNBASPREAD": 409,
+    "KXNBATOTAL": 409,
+    "KXNBATOTALPRECISE": 172,
+    "KXNBAWINMARGIN": 342
+  },
+  "series_page_receipts": [
+    {
+      "events": 200,
+      "observed_utc": "2026-12-08T22:50:02.811539+00:00",
+      "page": "KXNBAGAME/page-001.json",
+      "series": "KXNBAGAME",
+      "sha256": "2ee2957fd889d81abad84e0ebcc2584b800ba24865902b7ff52e8da87ab6a042",
+      "terminal": false
+    },
+    {
+      "events": 200,
+      "observed_utc": "2026-12-08T22:50:06.276094+00:00",
+      "page": "KXNBAGAME/page-002.json",
+      "series": "KXNBAGAME",
+      "sha256": "ce4f21882dbde979c52519677e653ef00bc93a676a1305ff4f8e5603cee8b4ec",
+      "terminal": false
+    },
+    {
+      "events": 27,
+      "observed_utc": "2026-12-08T22:50:10.342247+00:00",
+      "page": "KXNBAGAME/page-003.json",
+      "series": "KXNBAGAME",
+      "sha256": "b166429ffea199ade55423b4c79fdc6bc81dcfad91302e7b915912f32feb1d77",
+      "terminal": true
+    },
+    {
+      "events": 200,
+      "observed_utc": "2026-12-08T22:50:02.835181+00:00",
+      "page": "KXNBASPREAD/page-001.json",
+      "series": "KXNBASPREAD",
+      "sha256": "72794846e4b0e3dcb457f4f3a7dcd75b9af4c076893caff42ea2bd6ccbf7e912",
+      "terminal": false
+    },
+    {
+      "events": 200,
+      "observed_utc": "2026-12-08T22:50:06.273828+00:00",
+      "page": "KXNBASPREAD/page-002.json",
+      "series": "KXNBASPREAD",
+      "sha256": "99dc06538368412d71b3a1c107da3282078365cc0ae5a6578adfa112efda94bc",
+      "terminal": false
+    },
+    {
+      "events": 9,
+      "observed_utc": "2026-12-08T22:50:10.362358+00:00",
+      "page": "KXNBASPREAD/page-003.json",
+      "series": "KXNBASPREAD",
+      "sha256": "68cbc29171f02e10a0f7fa93c6bba0f8ad5abb63f992288b518378904a5dcfbd",
+      "terminal": true
+    },
+    {
+      "events": 200,
+      "observed_utc": "2026-12-08T22:50:02.830862+00:00",
+      "page": "KXNBATOTAL/page-001.json",
+      "series": "KXNBATOTAL",
+      "sha256": "bfa4379b67b8ebb701337a7aff56577f95c9de74f0a478f6b3842cd3f3d49ca4",
+      "terminal": false
+    },
+    {
+      "events": 200,
+      "observed_utc": "2026-12-08T22:50:06.330286+00:00",
+      "page": "KXNBATOTAL/page-002.json",
+      "series": "KXNBATOTAL",
+      "sha256": "a2948ae2aba977728fcbbe235260df05d3487a90d12f3be0a2c0810fb90189a9",
+      "terminal": false
+    },
+    {
+      "events": 9,
+      "observed_utc": "2026-12-08T22:50:10.296103+00:00",
+      "page": "KXNBATOTAL/page-003.json",
+      "series": "KXNBATOTAL",
+      "sha256": "056d6693bd5a0729b40086d6eca1b61ec3655ab3c3a76fd4571db3a3628b8b5d",
+      "terminal": true
+    },
+    {
+      "events": 172,
+      "observed_utc": "2026-12-08T22:50:02.850089+00:00",
+      "page": "KXNBATOTALPRECISE/page-001.json",
+      "series": "KXNBATOTALPRECISE",
+      "sha256": "fbc4c499939694bf45aab223f964b3caf8738baf99dff66dbda33d719a7145d2",
+      "terminal": true
+    },
+    {
+      "events": 200,
+      "observed_utc": "2026-12-08T22:50:02.840764+00:00",
+      "page": "KXNBAWINMARGIN/page-001.json",
+      "series": "KXNBAWINMARGIN",
+      "sha256": "04c7bb21dce1cee1de648bb8e0e7f2db6b66ce32ee9e7a70c83dcae00ba5e9e7",
+      "terminal": false
+    },
+    {
+      "events": 142,
+      "observed_utc": "2026-12-08T22:50:06.282212+00:00",
+      "page": "KXNBAWINMARGIN/page-002.json",
+      "series": "KXNBAWINMARGIN",
+      "sha256": "a29bb35c34fbb2e3ed3201be0f3a1e007c46edc630b02b86b8da1e2cef98111a",
+      "terminal": true
+    }
+  ],
+  "source_sha256": "c190a23be2f328d03820e900feaa926c2f5bd0ce8bea3f4482698f47819e01ab",
+  "verified_unchanged_other_fixture_rows": 1229
+}

@@ -22,7 +22,7 @@ Each clock uses the latest eligible quote, the information available for the for
 
 The latest eligible observation was at exact T−15 for 338 games. Brooklyn–Chicago and Golden State–New Orleans on December 7 used the snapshot 4 minutes 24 seconds earlier. One spread and one total maximize the lower gross payout across their two sides, with no floor or cap. Evidence establishes the market-wide best line on 259 spreads and 126 totals. Within those subsets, the best observed models scored 155/259 versus 148/259 and 74/126 versus 72/126. No model has established a predictive advantage on a prospectively independent season. [Every missing price or market-wide proof](cutoff-evidence-gaps.csv) · [View the coverage ledger](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#coverage)
 
-At 1:34 p.m. Pacific, five venue calendars covering 12 pages returned 1,558 in-season events across 360 games. All 340 finals and 20 scheduled fixtures have venue listings. The other 871 scheduled slots have no listing in that census. [Season listing census](season-event-census/README.md)
+At 2:50 p.m. Pacific, five venue calendars covering 12 pages returned 1,558 in-season events across 360 games. All 340 finals and 20 scheduled fixtures have venue listings. The other 871 scheduled slots have no listing in that census. [Season listing census](season-event-census/README.md)
 
 ## December 8–15 projections
 

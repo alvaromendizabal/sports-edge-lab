@@ -1,6 +1,6 @@
 # NBA all-season scorecard supplement · December 8, 2026
 
-**Updated overall result.** A later weekly probability study scored 235/340 winners against 226/340 for Kalshi. This report preserves the results of its original comparisons. [Current season leaders and all games](season-results.md)
+The reviewed season leaders scored 237/340 winners, 196/340 spreads and 204/340 totals against Kalshi’s 226/340, 185/340 and 195/340. This page preserves the earlier comparisons. [Updated season results](season-results.md) · [Five-day through exact T−15 rankings on identical contracts](../research/2026-12-08-forecast-cutoffs/README.md)
 
 ## All 340 completed games, validation only
 
