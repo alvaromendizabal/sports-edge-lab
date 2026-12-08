@@ -18,6 +18,8 @@ At 10:40 a.m. Pacific on December 8, the NCAA schedule contained **11,877 curren
 | Women · spread | 1,373 | 1,372 | 1 | 22 |
 | Women · total | 1,661 | 1,657 | 4 | 22 |
 
+The completed-game study lists one contract or a named gap for every official final and each market. It includes both source and original issue clocks, the selected model, weekly choice, matched Kalshi control and outcome. [Every completed men’s game and all three markets](../../../research/2026-12-08-all-final-games/ncaam/season-game-comparisons.csv.gz) · [Every completed women’s game and all three markets](../../../research/2026-12-08-all-final-games/ncaaw/season-game-comparisons.csv.gz) · [Six market scorecards and exact-cutoff proof tiers](../../../research/2026-12-08-all-final-games/README.md)
+
 ## All Kalshi games, including unmatched games
 
 The game-level index contains **3,569 distinct games** and all 9,956 original listings. The men’s index contains 1,812 games (1,798 linked to NCAA fixtures and 14 unassigned). The women’s index contains 1,757 (1,747 linked and 10 unassigned). Each original event ID occurs exactly once across both files. [Every Kalshi game](all-kalshi-games.csv.gz) · [Men’s game index](ncaam-season-all-kalshi-games.csv.gz) · [Women’s game index](ncaaw-season-all-kalshi-games.csv.gz) · [All 39 unassigned listing records](unmatched-events.csv)

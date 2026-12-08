@@ -1,0 +1,22 @@
+league,market,weekly_lock,previous_graded,latest_training_result,training_correct,family,policy,object_id,correct,graded,kalshi_correct,direct
+ncaaw,winner,2026-10-26T00:00:00-07:00,0,,0,Kalshi control,Shorter executable payout,,1,1,1,0
+ncaaw,winner,2026-11-02T00:00:00-08:00,1,2026-11-01T11:37:03.497651-08:00,1,Kalshi control,Shorter executable payout,,16,18,16,0
+ncaaw,winner,2026-11-09T00:00:00-08:00,15,2026-11-08T16:25:47.500818-08:00,13,Kalshi control,Shorter executable payout,,46,55,46,0
+ncaaw,winner,2026-11-16T00:00:00-08:00,54,2026-11-15T18:32:34.559434-08:00,47,NBA registered residual receiver 191,Entry 191 residual_0d_2_2,,39,44,40,35
+ncaaw,winner,2026-11-23T00:00:00-08:00,93,2026-11-22T18:45:54.243543-08:00,84,NCAA components and NFL alternate curves,fixed_curve,,49,59,48,26
+ncaaw,winner,2026-11-30T00:00:00-08:00,148,2026-11-29T18:02:20.951465-08:00,132,NBA archived forecast calibration transfer 195,195_earlier_feature_120m_stack_residual,,107,141,105,141
+ncaaw,winner,2026-12-07T00:00:00-08:00,317,2026-12-06T17:56:26.797085-08:00,259,NBA archived forecast calibration transfer 195,195_earlier_feature_120m_stack_residual,,3,3,3,3
+ncaaw,spread,2026-10-26T00:00:00-07:00,0,,0,Kalshi control,Shorter executable payout,,1,1,1,0
+ncaaw,spread,2026-11-02T00:00:00-08:00,1,2026-11-01T11:37:03.497651-08:00,1,Kalshi control,Shorter executable payout,,22,30,22,0
+ncaaw,spread,2026-11-09T00:00:00-08:00,28,2026-11-08T16:25:12.052628-08:00,22,FBS bracket and tail,pure_native_bracket,,38,62,37,1
+ncaaw,spread,2026-11-16T00:00:00-08:00,85,2026-11-15T18:31:54.616555-08:00,55,FBS bracket and tail,pure_native_bracket,,44,67,42,8
+ncaaw,spread,2026-11-23T00:00:00-08:00,147,2026-11-22T18:57:19.248949-08:00,96,FBS bracket and tail,pure_native_bracket,,36,67,39,3
+ncaaw,spread,2026-11-30T00:00:00-08:00,211,2026-11-29T18:02:20.951465-08:00,131,FBS bracket and tail,pure_native_bracket,,138,206,138,0
+ncaaw,spread,2026-12-07T00:00:00-08:00,433,2026-12-06T18:47:24.063714-08:00,282,NFL confidence gate on signed forecast,frontier_1d0358f3cb2afb4875e0affd | 0.55 | market,50493d3d45e76b5d974b529815f627e63fce294f5ddddb6e054adb9a2e6551b4,3,4,3,0
+ncaaw,total,2026-10-26T00:00:00-07:00,0,,0,Kalshi control,Shorter executable payout,,0,1,0,0
+ncaaw,total,2026-11-02T00:00:00-08:00,1,2026-11-01T11:37:03.497651-08:00,0,Kalshi control,Shorter executable payout,,31,48,31,0
+ncaaw,total,2026-11-09T00:00:00-08:00,42,2026-11-08T18:53:52.105125-08:00,30,NBA registered residual receiver 191,Entry 191 residual_0d_8_1,,45,84,49,55
+ncaaw,total,2026-11-16T00:00:00-08:00,108,2026-11-15T18:32:34.559434-08:00,69,NFL frozen selector or primary,team__primary,,50,82,54,51
+ncaaw,total,2026-11-23T00:00:00-08:00,182,2026-11-22T18:58:04.246309-08:00,118,Current saved NCAA owner rows by source,saved_points_else_earlier_scores,,40,79,41,43
+ncaaw,total,2026-11-30T00:00:00-08:00,254,2026-11-29T18:02:20.951465-08:00,156,NBA registered residual receiver 191,Entry 191 residual_84d_24_0.5,,146,217,148,174
+ncaaw,total,2026-12-07T00:00:00-08:00,511,2026-12-06T18:48:09.215814-08:00,328,Current saved NCAA owner rows by source,issued_else_market,,3,6,3,3
