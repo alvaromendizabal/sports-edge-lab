@@ -1,0 +1,28 @@
+{
+  "id": "NFL_V15_PROJECTED_SCORE_IDENTITY_AND_PRIOR_NOMINATED_213_R1",
+  "register_blob": "974392ebf28d2198763600310008320a1d995838",
+  "register_through": 213,
+  "source_ids": [
+    "NBA_V15_CONTINUOUS_120_PRIOR_RECEIVER_V1",
+    "NBA_V15_WEEKLY_ARCHIVED_FAMILY_ELECTION_R1",
+    "NFL_V15_201_202_ARCHIVE_OBJECT_SPORT_FALLBACK_R1",
+    "NCAA_V15_POST200_NBA204_PRIOR_NOMINATED_THREE_FAMILIES_R1_NCAAM",
+    "NCAA_V15_POST200_NBA204_PRIOR_NOMINATED_THREE_FAMILIES_R1_NCAAW",
+    "NFL_V15_200_T120_FROZEN_LAW_AND_WEEKLY_PROBABILITY_POOL_R1",
+    "FBS_V179_NCAA201_202_FALLBACK_ON_UNPRICED_WINNERS_R1",
+    "FBS_V179_NFL203_PRIOR_ONLY_CONTINUOUS_SCORE_CORRECTION",
+    "FBS_V179_NBA204_PRIOR_NOMINATED_WEEKLY_FAMILIES_R1",
+    "FBS_V179_NBA203_COMPLETE_CONTINUOUS_MEDIAN_COVERAGE_R1",
+    "NBA_V15_FROZEN_208_SPORT_ONLY_AND_WEEKLY_PROBABILITY_RECEIVER_R1"
+  ],
+  "exposure": "Retrospective, after previous 2026 results were visible. Data dependencies and scope fixed before new grading. Original issued-law assessment and replay are disjoint.",
+  "score_audit": "Decode original issued N231 integer margin and total distributions, guard both selected candidate identities, signed game, kickoff, issue, feature/snapshot times and fit selection, choose latest before the quoted contract, price via the original issue pricing function. Report actual N231 calls and matched-market fallback separately on all 193 games, including a no-win tie. Keep probabilities from the different score/rest reconstruction and its prior-year calibration separately named. Verify both mean score algebra and original law repricing for all 14 upcoming N231 games; report the separately sourced PIT-JAX.",
+  "study": "Use all prior registered, signed 2025 pricing rows and all matched 2026 observations, with the exact and market-wide-certified subsets and the same shorter-payout control. Two source lanes: chronological T120 and original forecast recorded by T120. Market quote remains at/before T15. Preserve probability and fallback support. Forms are local NFL adaptations; other sports' fitted weights and numeric grades are never copied.",
+  "experts": [
+    "F: the already signed season-frozen NFL score/rest score law. R: each team's last eight eligible games (at least four per team), blending that team's average points scored with opponent's average conceded; smoothing and residual distribution from the previously frozen season fit. Source games must be admitted by the same earlier season historical-data witnesses and original 72h score embargo; enforce T120 cutoff and no self/same game. O: opponent-adjusted eight-game points, a team’s recent scoring relative to each opposing team's own pregame last-eight allowed average, plus the current opponent allowed average; equal average of the FBS-style adjustment and unadjusted R for stabilization. Recorded F/R/O require original matching issue, never a reconstructed input clock. The N231 probability is an additional family only when exact signed distributions or historical same-fit, admissible input rows can be reconciled. No aliasing archived directions as continuous source probabilities."
+  ],
+  "prior_fits": "Per market, 2025 only. Reuse pre-existing season-before-2025 score/rest fit and season-before-2026 fit. Market-offset ridge-logistic calibration, penalty 4 including intercept on prior-standardized sport deviation from normalized YES price. Three primary expert designs: F-only, R-only and F+R; report fixed prior-champion, equal majority and weekly election. Also report raw R, O, prior O-only and complete two-/three-family medians of F,R,O and strict all-family median with signed N231. Missing inputs always fall back by registered scope. Assess signed N231->R fallback as separate research policy. No fabricated original issue clocks.",
+  "weekly": "Use earlier season accuracy for ranking/first nominee. Every Monday Pacific freeze uses exclusively previous league weeks settled before the lock. At least 32 qualifying earlier current-season markets before re-electing a member; ties follow 2025 order. Also test a weekly prior-settled market-offset logistic stack (penalty 16) of F/R/O; ablate F and R/O separately, with market warmup and the same registered folds. Reversing all final-week settlements must leave every call unchanged.",
+  "season_coverage": "FBS outright unpriced fallback cannot numerically add a two-sided-market win on an official tied, void fixture; retain its score and explicit disposition. Duplicate NBA/NCAA/FBS donor procedures share the same rerun where components are numerically identical. New rows after this registration belong to subsequent intake.",
+  "proven_status": "No newly fitted receiver in this test has a historical original issue; independent and proven-best grades are separate from all retrospective ranks."
+}
