@@ -1,0 +1,14 @@
+{
+  "league": "ncaaw",
+  "owner_run": "20261208T041956517826Z",
+  "archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
+  "verified_members": 3016,
+  "research_files": {
+    "frozen-policy-scorecards.json": "db586821a2edb3c851079b07692d4a9bb23f4d16440b373992a0ed5c65b6f44e",
+    "model_history_rows.csv.gz": "ca5dbbe0801e17b0219c53f7c7196a50a606956d320ef8e8cc6a791678110f97",
+    "archive_target_gaps.csv.gz": "643a471b5aa322c7e5e6f337f3395ed4a933631193266ab4c9f23bc7b50ccb77",
+    "archive_target_coverage.csv.gz": "21f880074a4f6132e940ffe72e892a76dbf152844b0582167b23f9cf0a8b7e98",
+    "archive_model_scorecards.csv.gz": "072cf7dd8c7254b502ef155d8548ec5191a91ec13a393babdc76b38870005451",
+    "archive_candidate_inventory.csv.gz": "2e586d44a0a004985847b6330d9029f98e6bf3edc70fbfcb2c756fca553573d9"
+  }
+}

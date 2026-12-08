@@ -1,121 +1,206 @@
 {
-  "issue_utc": "2026-12-08T04:29:31.764569Z",
   "capture_archive_sha256": "ee609182d50902c3f922f0bb89b94cc58f13d1e27c9a10dc1bcaee88f8faa788",
-  "historical_archive_sha256": "c0ac6a942379074edfd27cd86f65231f24a691780c3ebbfce67ccdc67e58ec88",
   "divisions": {
     "ncaam": {
       "announced": 6087,
-      "finals": 2014,
       "board": 319,
-      "upcoming": 299,
-      "requests": {
-        "catalog": 1,
-        "bulk": 1,
-        "event": 43
+      "certified_and_best_observed_native": {
+        "spread_certified": 198,
+        "spread_observed": 1189,
+        "total_certified": 189,
+        "total_observed": 1206,
+        "winner_verified": 1548
       },
-      "quote_credits": 190,
+      "finals": 2014,
       "fresh": {
-        "winner": 37,
         "spread": 29,
-        "total": 43
+        "total": 43,
+        "winner": 37
       },
-      "side_or_line_changed": {
-        "winner": 0,
-        "spread": 2,
-        "total": 0
-      },
-      "prior_prices_kept": {
-        "winner": 50,
-        "spread": 1
-      },
-      "missing_current_or_prior_price": {
-        "winner": 212,
-        "spread": 269,
-        "total": 256
-      },
+      "fresh_quote_range_utc": [
+        "2026-12-08T04:27:05Z"
+      ],
       "matched_current_games": 43,
-      "unbound_events": [],
-      "restored_owner_issues": 109,
+      "missing_current_or_prior_price": {
+        "spread": 269,
+        "total": 256,
+        "winner": 212
+      },
       "new_finals": [
         "ncaam:ncaa:contest:6653043"
       ],
+      "prior_prices_kept": {
+        "spread": 1,
+        "winner": 50
+      },
+      "provider_graded_counts": {
+        "spread": 1133,
+        "total": 1380,
+        "winner": 1250
+      },
+      "provider_selected": 3763,
+      "provider_specific_gaps": 2279,
+      "quote_credits": 190,
+      "requests": {
+        "bulk": 1,
+        "catalog": 1,
+        "event": 43
+      },
+      "restored_owner_issues": 109,
       "sha256": {
-        "week.csv": "9e9bcaec6941fb74c78993e075c26bd62a551e79a8a01886d16f6ab80d8bad7d",
-        "fixtures.csv.gz": "330cae3af686429ff1a0ff50353d3299adee2c8100681e45e965770160ac42e1",
-        "following-week.csv": "6676a61d8e76540b07a4f48eb30ece3a27949047351b0c785a0f8a636f0ee852"
+        "fixtures.csv.gz": "f275caf7f9c3dd37a7d07797f2c30ac21a65cefdb7e28228442cab9c06c30416",
+        "following-week.csv": "6676a61d8e76540b07a4f48eb30ece3a27949047351b0c785a0f8a636f0ee852",
+        "week.csv": "9e9bcaec6941fb74c78993e075c26bd62a551e79a8a01886d16f6ab80d8bad7d"
       },
-      "upcoming_counts": {
-        "winner": {
-          "priced": 87,
-          "only_unpriced": 212,
-          "missing_pick": 0
-        },
-        "spread": {
-          "priced": 30,
-          "only_unpriced": 0,
-          "missing_pick": 269
-        },
-        "total": {
-          "priced": 43,
-          "only_unpriced": 0,
-          "missing_pick": 256
-        }
+      "side_or_line_changed": {
+        "spread": 2,
+        "total": 0,
+        "winner": 0
       },
+      "signed_members": 4439,
       "source_owner": "20261208T042025621143Z",
       "source_owner_archive_sha256": "cdfc0f4bc4854064d41c0fb6b1bd371276080d0dc2ddea8fb76e4f47e4837dd6",
-      "signed_members": 4439
+      "unbound_events": [],
+      "upcoming": 299,
+      "upcoming_counts": {
+        "spread": {
+          "missing_pick": 269,
+          "only_unpriced": 0,
+          "priced": 30
+        },
+        "total": {
+          "missing_pick": 256,
+          "only_unpriced": 0,
+          "priced": 43
+        },
+        "winner": {
+          "missing_pick": 0,
+          "only_unpriced": 212,
+          "priced": 87
+        }
+      },
+      "verified_schedule_witnesses": {
+        "distinct_source_bodies": 124,
+        "native_grades_added": 0,
+        "unique_fixtures": 140
+      },
+      "verified_weekly_slots": {
+        "fresh_price_issue_clocks": 109,
+        "issued_sides": 426,
+        "specific_missing_inputs": 531
+      }
     },
     "ncaaw": {
       "announced": 5786,
-      "finals": 1962,
       "board": 279,
-      "upcoming": 261,
-      "requests": {
-        "catalog": 1,
-        "bulk": 1
+      "certified_and_best_observed_native": {
+        "spread_certified": 102,
+        "spread_observed": 374,
+        "total_certified": 71,
+        "total_observed": 377,
+        "winner_verified": 1559
       },
-      "quote_credits": 0,
+      "finals": 1962,
       "fresh": {},
-      "side_or_line_changed": {},
-      "prior_prices_kept": {
-        "winner": 68,
-        "spread": 2,
-        "total": 3
-      },
-      "missing_current_or_prior_price": {
-        "winner": 193,
-        "spread": 259,
-        "total": 258
-      },
+      "fresh_quote_range_utc": [],
       "matched_current_games": 0,
-      "unbound_events": [],
-      "restored_owner_issues": 0,
+      "missing_current_or_prior_price": {
+        "spread": 259,
+        "total": 258,
+        "winner": 193
+      },
       "new_finals": [],
+      "prior_prices_kept": {
+        "spread": 2,
+        "total": 3,
+        "winner": 68
+      },
+      "provider_graded_counts": {
+        "spread": 157,
+        "total": 289,
+        "winner": 179
+      },
+      "provider_selected": 625,
+      "provider_specific_gaps": 5261,
+      "quote_credits": 0,
+      "requests": {
+        "bulk": 1,
+        "catalog": 1
+      },
+      "restored_owner_issues": 0,
       "sha256": {
-        "week.csv": "82922554d5237147b55a17056490974a43f7933b6ce15432e885774b2b91d39c",
-        "fixtures.csv.gz": "df4616f2325a11285edd6074eaa57abdd38bcbcbdd687bfe98d54e52b78a8604",
-        "following-week.csv": "000a4d535aa9e1465ca0c4392f5fb130a257c34bc1e2e779f4e0d8662eb6b91c"
+        "fixtures.csv.gz": "19d4ec8f99ce1bb334b097c96965e4fc7122b99a08584ce4e574086c3a7f37b3",
+        "following-week.csv": "000a4d535aa9e1465ca0c4392f5fb130a257c34bc1e2e779f4e0d8662eb6b91c",
+        "week.csv": "82922554d5237147b55a17056490974a43f7933b6ce15432e885774b2b91d39c"
       },
-      "upcoming_counts": {
-        "winner": {
-          "priced": 68,
-          "only_unpriced": 193,
-          "missing_pick": 0
-        },
-        "spread": {
-          "priced": 2,
-          "only_unpriced": 0,
-          "missing_pick": 259
-        },
-        "total": {
-          "priced": 3,
-          "only_unpriced": 0,
-          "missing_pick": 258
-        }
-      },
+      "side_or_line_changed": {},
+      "signed_members": 3016,
       "source_owner": "20261208T041956517826Z",
       "source_owner_archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
-      "signed_members": 3016
+      "unbound_events": [],
+      "upcoming": 261,
+      "upcoming_counts": {
+        "spread": {
+          "missing_pick": 259,
+          "only_unpriced": 0,
+          "priced": 2
+        },
+        "total": {
+          "missing_pick": 258,
+          "only_unpriced": 0,
+          "priced": 3
+        },
+        "winner": {
+          "missing_pick": 0,
+          "only_unpriced": 193,
+          "priced": 68
+        }
+      },
+      "verified_schedule_witnesses": {
+        "distinct_source_bodies": 53,
+        "native_grades_added": 0,
+        "unique_fixtures": 56
+      },
+      "verified_weekly_slots": {
+        "fresh_price_issue_clocks": 0,
+        "issued_sides": 316,
+        "specific_missing_inputs": 521
+      }
     }
+  },
+  "evidence_archives": {
+    "capture.zip": {
+      "bytes": 278417,
+      "sha256": "ee609182d50902c3f922f0bb89b94cc58f13d1e27c9a10dc1bcaee88f8faa788"
+    },
+    "historical.zip": {
+      "bytes": 3786,
+      "sha256": "c0ac6a942379074edfd27cd86f65231f24a691780c3ebbfce67ccdc67e58ec88"
+    },
+    "routing.zip": {
+      "bytes": 8137,
+      "sha256": "c565658fc3fb72768396a63aba8d37fcd52e33b12284d7d57f23936b9174c997"
+    }
+  },
+  "historical_archive_sha256": "c0ac6a942379074edfd27cd86f65231f24a691780c3ebbfce67ccdc67e58ec88",
+  "independent_raw_current_price_checks": {
+    "checked_current_events": 43,
+    "older_bulk_market_observations": 115,
+    "report": "pregame-offer-audit-dec07-2026.csv",
+    "spread_paired_instruments": 319,
+    "spread_selections_reconstructed": 29,
+    "total_paired_instruments": 654,
+    "total_selections_reconstructed": 43,
+    "winner_prices_reconstructed": 37
+  },
+  "issue_utc": "2026-12-08T04:29:31.764569Z",
+  "provider_routing": {
+    "additional_current_event_ids": 0,
+    "marked_active": false,
+    "provider_http": 200,
+    "received_at": "2026-12-08T04:27:26.509662+00:00",
+    "registered_womens_event_key": "basketball_wncaab",
+    "source_sha256": "811bd0da8871e5e608c5605f50bb4c4a1c60e52f929280fd184cf8d00f52b16e",
+    "unique_historical_live_responses_checked": 2
   }
 }

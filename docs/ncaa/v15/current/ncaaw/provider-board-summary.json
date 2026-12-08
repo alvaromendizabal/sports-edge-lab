@@ -1,89 +1,115 @@
 {
-  "league": "ncaaw",
-  "as_of": "2026-12-08T04:29:31.764569Z",
   "announced": 5786,
+  "as_of": "2026-12-08T04:29:31.764569Z",
   "census": {
     "completed": 1962,
+    "in progress": 1,
     "postponed": 3,
     "removed_from_current_schedule": 1,
-    "in progress": 1,
     "upcoming": 3819
   },
+  "latest_refresh": {
+    "announced": 5786,
+    "board": 279,
+    "certified_and_best_observed_native": {
+      "spread_certified": 102,
+      "spread_observed": 374,
+      "total_certified": 71,
+      "total_observed": 377,
+      "winner_verified": 1559
+    },
+    "finals": 1962,
+    "fresh": {},
+    "fresh_quote_range_utc": [],
+    "matched_current_games": 0,
+    "missing_current_or_prior_price": {
+      "spread": 259,
+      "total": 258,
+      "winner": 193
+    },
+    "new_finals": [],
+    "prior_prices_kept": {
+      "spread": 2,
+      "total": 3,
+      "winner": 68
+    },
+    "provider_graded_counts": {
+      "spread": 157,
+      "total": 289,
+      "winner": 179
+    },
+    "provider_selected": 625,
+    "provider_specific_gaps": 5261,
+    "quote_credits": 0,
+    "requests": {
+      "bulk": 1,
+      "catalog": 1
+    },
+    "restored_owner_issues": 0,
+    "sha256": {
+      "fixtures.csv.gz": "19d4ec8f99ce1bb334b097c96965e4fc7122b99a08584ce4e574086c3a7f37b3",
+      "following-week.csv": "000a4d535aa9e1465ca0c4392f5fb130a257c34bc1e2e779f4e0d8662eb6b91c",
+      "week.csv": "82922554d5237147b55a17056490974a43f7933b6ce15432e885774b2b91d39c"
+    },
+    "side_or_line_changed": {},
+    "signed_members": 3016,
+    "source_owner": "20261208T041956517826Z",
+    "source_owner_archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
+    "unbound_events": [],
+    "upcoming": 261,
+    "upcoming_counts": {
+      "spread": {
+        "missing_pick": 259,
+        "only_unpriced": 0,
+        "priced": 2
+      },
+      "total": {
+        "missing_pick": 258,
+        "only_unpriced": 0,
+        "priced": 3
+      },
+      "winner": {
+        "missing_pick": 0,
+        "only_unpriced": 193,
+        "priced": 68
+      }
+    },
+    "verified_schedule_witnesses": {
+      "distinct_source_bodies": 53,
+      "native_grades_added": 0,
+      "unique_fixtures": 56
+    },
+    "verified_weekly_slots": {
+      "fresh_price_issue_clocks": 0,
+      "issued_sides": 316,
+      "specific_missing_inputs": 521
+    }
+  },
+  "league": "ncaaw",
+  "owner_run_id": "20261208T041956517826Z",
+  "source_owner_archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
+  "source_receipts_sha256": "ee609182d50902c3f922f0bb89b94cc58f13d1e27c9a10dc1bcaee88f8faa788",
   "status": {
     "completed": 17,
     "in progress": 1,
     "upcoming": 261
   },
-  "owner_run_id": "20261208T041956517826Z",
-  "source_owner_archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
-  "latest_refresh": {
-    "announced": 5786,
-    "finals": 1962,
-    "board": 279,
-    "upcoming": 261,
-    "requests": {
-      "catalog": 1,
-      "bulk": 1
-    },
-    "quote_credits": 0,
-    "fresh": {},
-    "side_or_line_changed": {},
-    "prior_prices_kept": {
-      "winner": 68,
-      "spread": 2,
-      "total": 3
-    },
-    "missing_current_or_prior_price": {
-      "winner": 193,
-      "spread": 259,
-      "total": 258
-    },
-    "matched_current_games": 0,
-    "unbound_events": [],
-    "restored_owner_issues": 0,
-    "new_finals": [],
-    "sha256": {
-      "week.csv": "82922554d5237147b55a17056490974a43f7933b6ce15432e885774b2b91d39c",
-      "fixtures.csv.gz": "df4616f2325a11285edd6074eaa57abdd38bcbcbdd687bfe98d54e52b78a8604",
-      "following-week.csv": "000a4d535aa9e1465ca0c4392f5fb130a257c34bc1e2e779f4e0d8662eb6b91c"
-    },
-    "upcoming_counts": {
-      "winner": {
-        "priced": 68,
-        "only_unpriced": 193,
-        "missing_pick": 0
-      },
-      "spread": {
-        "priced": 2,
-        "only_unpriced": 0,
-        "missing_pick": 259
-      },
-      "total": {
-        "priced": 3,
-        "only_unpriced": 0,
-        "missing_pick": 258
-      }
-    },
-    "source_owner": "20261208T041956517826Z",
-    "source_owner_archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
-    "signed_members": 3016
-  },
   "timing": "Pacific dates, original quote and issue clocks in UTC in week.csv; reported prices are observed.",
   "upcoming_counts": {
-    "winner": {
-      "priced": 68,
-      "only_unpriced": 193,
-      "missing_pick": 0
-    },
     "spread": {
-      "priced": 2,
+      "missing_pick": 259,
       "only_unpriced": 0,
-      "missing_pick": 259
+      "priced": 2
     },
     "total": {
-      "priced": 3,
+      "missing_pick": 258,
       "only_unpriced": 0,
-      "missing_pick": 258
+      "priced": 3
+    },
+    "winner": {
+      "missing_pick": 0,
+      "only_unpriced": 193,
+      "priced": 68
     }
   }
 }

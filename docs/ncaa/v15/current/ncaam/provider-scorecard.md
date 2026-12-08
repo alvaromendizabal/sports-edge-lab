@@ -1,13 +1,13 @@
-# Provider-observed validation · Division I men
+# Provider-observed validation · Men
 
-The verified production return graded 2013 official finals at 2026-12-08T03:49:48.147058Z. Every market uses the latest available The Odds API Kalshi snapshot at or before its scheduled T−15. Primary and alternate menus are included. The two-sided provider quote precedes the cutoff on every selected line. The control chose the shorter binary payout on exactly the same games and contracts.
+The verified owner reconciled 2,014 official finals. The most recent eligible Kalshi provider snapshot preceded T−15 on every selected contract. The control uses the shorter payout on the identical game, selection and side rule.
 
-| Market | Provider targets | Saved forecasts correct / graded | Saved vs. Kalshi correct / matched | Kalshi correct / full matched |
+| Market | Observed targets | Saved model correct / graded | Saved model vs. Kalshi correct / matched | Kalshi correct / graded |
 |---|---:|---:|---:|---:|
-| Winner | 1249 | 112/162 | 112 vs. 116 / 160 | 919/1245 |
-| Spread | 1133 | 90/153 | 90 vs. 78 / 151 | 618/1124 |
-| Total | 1379 | 74/166 | 72 vs. 92 / 164 | 707/1353 |
+| Winner | 1,250 | 113/163 | 113 vs. 117 / 161 | 920/1,246 |
+| Spread | 1,133 | 90/153 | 90 vs. 78 / 151 | 618/1,124 |
+| Total | 1,380 | 74/167 | 72 vs. 92 / 165 | 707/1,354 |
 
-3,761 selected contracts and 2,278 specific missing inputs account for all 6,039 completed game–market combinations.
+Every one of the 6,042 fixture–market combinations appears among 3,763 selected contracts or 2,279 specific missing inputs.
 
-[Every selected contract and its clocks](provider-targets.csv) · [Every missing input](provider-gaps.csv.gz) · [All registered policy results](provider-validation.csv) · [Game-level decisions](provider-validation-rows.csv.gz)
+[All policies](provider-validation.csv) · [Per-contract model and control decisions](provider-validation-rows.csv.gz) · [All selected contracts and clocks](provider-targets.csv) · [Every missing market](provider-gaps.csv.gz) · [Native certified and best-observed scorecards](exact-regrade/README.md)
