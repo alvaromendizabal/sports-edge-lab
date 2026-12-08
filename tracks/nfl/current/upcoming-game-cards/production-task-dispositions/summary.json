@@ -1,20 +1,20 @@
 {
-  "invocation": "20261208T024007Z-49f5001f67",
+  "invocation": "20261208T025813Z-ea065a8da7",
   "mode": "owner production",
   "exit_status": "verified partial; resumable",
-  "closed_at_utc": "2026-12-08T02:44:44.064857+00:00",
+  "closed_at_utc": "2026-12-08T03:01:49.166800+00:00",
   "stages_finished": 7,
   "stages_total": 7,
   "substages_finished": 32,
   "substages_total": 32,
-  "seconds_elapsed": 277,
+  "seconds_elapsed": 216,
   "task_counts": {
     "blocked": 49,
     "deferred": 626,
     "done": 2647,
     "failed": 0,
-    "new": 65,
-    "reused": 2582,
+    "new": 7,
+    "reused": 2640,
     "tasks": 3322
   },
   "scientific_counts": {
@@ -22,8 +22,8 @@
     "deferred": 0,
     "done": 2046,
     "failed": 0,
-    "new": 61,
-    "reused": 1985,
+    "new": 3,
+    "reused": 2043,
     "tasks": 2046
   },
   "historical_counts": {
@@ -35,7 +35,7 @@
     "reused": 214,
     "tasks": 855
   },
-  "completed_estimator_fits": 53,
+  "completed_estimator_fits": 0,
   "stage_task_counts": {
     "archived_selection": {
       "blocked": 0,
@@ -60,8 +60,8 @@
       "deferred": 626,
       "done": 2260,
       "failed": 0,
-      "new": 61,
-      "reused": 2199,
+      "new": 3,
+      "reused": 2257,
       "tasks": 2901
     },
     "native_source": {
@@ -248,7 +248,7 @@
     }
   ],
   "source_sha256": {
-    "execution-evidence.json": "db77547d9b863e544d066cfbaf0248a8b65e46f4aa282c8985b97cb668739011",
+    "execution-evidence.json": "d1334ec725e94747928e5020278b7db2ae917eca1fa42b931abee50d1270c93b",
     "remaining-work.json": "ad577a1c319dd195af2457d7027e7122ae98364ed3a8f11a5883d8a392652bed",
     "historical-2025-full-census.csv": "9bc3ca2a00318f993ac9c64f07f5e121b2442c6e7c8757efaf417e6a6a90dab9",
     "coverage-2025.csv": "ca64bf5fcbec596b281870b5d11682e6477dc84433cf9197bca470301ba4719a",
@@ -261,8 +261,8 @@
       "step": "Locate owner and verify launch scope",
       "step_number": 1,
       "steps_in_stage": 3,
-      "start_utc": "2026-12-08T02:40:07+00:00",
-      "end_utc": "2026-12-08T02:40:08+00:00",
+      "start_utc": "2026-12-08T02:58:13+00:00",
+      "end_utc": "2026-12-08T02:58:14+00:00",
       "elapsed_seconds": 1
     },
     {
@@ -271,9 +271,9 @@
       "step": "Restore verified return and checkpoints",
       "step_number": 2,
       "steps_in_stage": 3,
-      "start_utc": "2026-12-08T02:40:08+00:00",
-      "end_utc": "2026-12-08T02:40:16+00:00",
-      "elapsed_seconds": 8
+      "start_utc": "2026-12-08T02:58:14+00:00",
+      "end_utc": "2026-12-08T02:58:31+00:00",
+      "elapsed_seconds": 17
     },
     {
       "stage": "Recover",
@@ -281,8 +281,8 @@
       "step": "Verify pinned rulebooks",
       "step_number": 3,
       "steps_in_stage": 3,
-      "start_utc": "2026-12-08T02:40:16+00:00",
-      "end_utc": "2026-12-08T02:40:16+00:00",
+      "start_utc": "2026-12-08T02:58:31+00:00",
+      "end_utc": "2026-12-08T02:58:31+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -291,8 +291,8 @@
       "step": "Replay archived native selections",
       "step_number": 1,
       "steps_in_stage": 3,
-      "start_utc": "2026-12-08T02:40:16+00:00",
-      "end_utc": "2026-12-08T02:40:16+00:00",
+      "start_utc": "2026-12-08T02:58:31+00:00",
+      "end_utc": "2026-12-08T02:58:31+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -301,8 +301,8 @@
       "step": "Verify schedule seed, source and validation inputs",
       "step_number": 2,
       "steps_in_stage": 3,
-      "start_utc": "2026-12-08T02:40:16+00:00",
-      "end_utc": "2026-12-08T02:40:17+00:00",
+      "start_utc": "2026-12-08T02:58:31+00:00",
+      "end_utc": "2026-12-08T02:58:32+00:00",
       "elapsed_seconds": 2
     },
     {
@@ -311,8 +311,8 @@
       "step": "Refresh official fixture census",
       "step_number": 3,
       "steps_in_stage": 3,
-      "start_utc": "2026-12-08T02:40:17+00:00",
-      "end_utc": "2026-12-08T02:40:18+00:00",
+      "start_utc": "2026-12-08T02:58:32+00:00",
+      "end_utc": "2026-12-08T02:58:33+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -321,8 +321,8 @@
       "step": "Reprice original forecasts on matching contracts",
       "step_number": 1,
       "steps_in_stage": 2,
-      "start_utc": "2026-12-08T02:40:18+00:00",
-      "end_utc": "2026-12-08T02:40:19+00:00",
+      "start_utc": "2026-12-08T02:58:33+00:00",
+      "end_utc": "2026-12-08T02:58:33+00:00",
       "elapsed_seconds": 1
     },
     {
@@ -331,9 +331,9 @@
       "step": "Capture current Kalshi quotes from The Odds API and issue picks",
       "step_number": 2,
       "steps_in_stage": 2,
-      "start_utc": "2026-12-08T02:40:19+00:00",
-      "end_utc": "2026-12-08T02:40:20+00:00",
-      "elapsed_seconds": 2
+      "start_utc": "2026-12-08T02:58:33+00:00",
+      "end_utc": "2026-12-08T02:58:35+00:00",
+      "elapsed_seconds": 1
     },
     {
       "stage": "Recover evidence",
@@ -341,9 +341,9 @@
       "step": "Recover pregame snapshots and paired contracts",
       "step_number": 1,
       "steps_in_stage": 3,
-      "start_utc": "2026-12-08T02:40:20+00:00",
-      "end_utc": "2026-12-08T02:40:21+00:00",
-      "elapsed_seconds": 0
+      "start_utc": "2026-12-08T02:58:35+00:00",
+      "end_utc": "2026-12-08T02:58:36+00:00",
+      "elapsed_seconds": 1
     },
     {
       "stage": "Recover evidence",
@@ -351,9 +351,9 @@
       "step": "Finish prior-season quote and grading queues",
       "step_number": 2,
       "steps_in_stage": 3,
-      "start_utc": "2026-12-08T02:40:21+00:00",
-      "end_utc": "2026-12-08T02:44:34+00:00",
-      "elapsed_seconds": 254
+      "start_utc": "2026-12-08T02:58:36+00:00",
+      "end_utc": "2026-12-08T03:01:40+00:00",
+      "elapsed_seconds": 184
     },
     {
       "stage": "Recover evidence",
@@ -361,8 +361,8 @@
       "step": "Refresh fixture status and seal target manifest",
       "step_number": 3,
       "steps_in_stage": 3,
-      "start_utc": "2026-12-08T02:44:34+00:00",
-      "end_utc": "2026-12-08T02:44:34+00:00",
+      "start_utc": "2026-12-08T03:01:40+00:00",
+      "end_utc": "2026-12-08T03:01:40+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -371,9 +371,9 @@
       "step": "Grade observed and certified contracts",
       "step_number": 1,
       "steps_in_stage": 7,
-      "start_utc": "2026-12-08T02:44:34+00:00",
-      "end_utc": "2026-12-08T02:44:35+00:00",
-      "elapsed_seconds": 0
+      "start_utc": "2026-12-08T03:01:40+00:00",
+      "end_utc": "2026-12-08T03:01:40+00:00",
+      "elapsed_seconds": 1
     },
     {
       "stage": "Grade",
@@ -381,8 +381,8 @@
       "step": "Evaluate preseason EPA",
       "step_number": 2,
       "steps_in_stage": 7,
-      "start_utc": "2026-12-08T02:44:35+00:00",
-      "end_utc": "2026-12-08T02:44:35+00:00",
+      "start_utc": "2026-12-08T03:01:40+00:00",
+      "end_utc": "2026-12-08T03:01:40+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -391,8 +391,8 @@
       "step": "Reconcile fixture and forward boards",
       "step_number": 3,
       "steps_in_stage": 7,
-      "start_utc": "2026-12-08T02:44:35+00:00",
-      "end_utc": "2026-12-08T02:44:35+00:00",
+      "start_utc": "2026-12-08T03:01:40+00:00",
+      "end_utc": "2026-12-08T03:01:40+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -401,8 +401,8 @@
       "step": "Verify chronological model and team fits",
       "step_number": 4,
       "steps_in_stage": 7,
-      "start_utc": "2026-12-08T02:44:35+00:00",
-      "end_utc": "2026-12-08T02:44:37+00:00",
+      "start_utc": "2026-12-08T03:01:40+00:00",
+      "end_utc": "2026-12-08T03:01:43+00:00",
       "elapsed_seconds": 2
     },
     {
@@ -411,8 +411,8 @@
       "step": "Replay compact challenger",
       "step_number": 5,
       "steps_in_stage": 7,
-      "start_utc": "2026-12-08T02:44:37+00:00",
-      "end_utc": "2026-12-08T02:44:37+00:00",
+      "start_utc": "2026-12-08T03:01:43+00:00",
+      "end_utc": "2026-12-08T03:01:43+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -421,9 +421,9 @@
       "step": "Grade registered transfer",
       "step_number": 6,
       "steps_in_stage": 7,
-      "start_utc": "2026-12-08T02:44:37+00:00",
-      "end_utc": "2026-12-08T02:44:37+00:00",
-      "elapsed_seconds": 1
+      "start_utc": "2026-12-08T03:01:43+00:00",
+      "end_utc": "2026-12-08T03:01:43+00:00",
+      "elapsed_seconds": 0
     },
     {
       "stage": "Grade",
@@ -431,9 +431,9 @@
       "step": "Grade multiyear forecast",
       "step_number": 7,
       "steps_in_stage": 7,
-      "start_utc": "2026-12-08T02:44:37+00:00",
-      "end_utc": "2026-12-08T02:44:38+00:00",
-      "elapsed_seconds": 0
+      "start_utc": "2026-12-08T03:01:43+00:00",
+      "end_utc": "2026-12-08T03:01:44+00:00",
+      "elapsed_seconds": 1
     },
     {
       "stage": "Check policies",
@@ -441,8 +441,8 @@
       "step": "Grade frozen independent forward picks",
       "step_number": 1,
       "steps_in_stage": 8,
-      "start_utc": "2026-12-08T02:44:38+00:00",
-      "end_utc": "2026-12-08T02:44:38+00:00",
+      "start_utc": "2026-12-08T03:01:44+00:00",
+      "end_utc": "2026-12-08T03:01:44+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -451,8 +451,8 @@
       "step": "Evaluate saved weekly rules",
       "step_number": 2,
       "steps_in_stage": 8,
-      "start_utc": "2026-12-08T02:44:38+00:00",
-      "end_utc": "2026-12-08T02:44:38+00:00",
+      "start_utc": "2026-12-08T03:01:44+00:00",
+      "end_utc": "2026-12-08T03:01:44+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -461,8 +461,8 @@
       "step": "Compare saved settings, ablations and cross-sport votes",
       "step_number": 3,
       "steps_in_stage": 8,
-      "start_utc": "2026-12-08T02:44:38+00:00",
-      "end_utc": "2026-12-08T02:44:38+00:00",
+      "start_utc": "2026-12-08T03:01:44+00:00",
+      "end_utc": "2026-12-08T03:01:44+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -471,9 +471,9 @@
       "step": "Evaluate quarterback error correction",
       "step_number": 4,
       "steps_in_stage": 8,
-      "start_utc": "2026-12-08T02:44:38+00:00",
-      "end_utc": "2026-12-08T02:44:38+00:00",
-      "elapsed_seconds": 1
+      "start_utc": "2026-12-08T03:01:44+00:00",
+      "end_utc": "2026-12-08T03:01:44+00:00",
+      "elapsed_seconds": 0
     },
     {
       "stage": "Check policies",
@@ -481,8 +481,8 @@
       "step": "Evaluate quarterback model",
       "step_number": 5,
       "steps_in_stage": 8,
-      "start_utc": "2026-12-08T02:44:38+00:00",
-      "end_utc": "2026-12-08T02:44:39+00:00",
+      "start_utc": "2026-12-08T03:01:44+00:00",
+      "end_utc": "2026-12-08T03:01:44+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -491,9 +491,9 @@
       "step": "Evaluate native price curve",
       "step_number": 6,
       "steps_in_stage": 8,
-      "start_utc": "2026-12-08T02:44:39+00:00",
-      "end_utc": "2026-12-08T02:44:39+00:00",
-      "elapsed_seconds": 0
+      "start_utc": "2026-12-08T03:01:44+00:00",
+      "end_utc": "2026-12-08T03:01:44+00:00",
+      "elapsed_seconds": 1
     },
     {
       "stage": "Check policies",
@@ -501,8 +501,8 @@
       "step": "Evaluate registered FBS pool",
       "step_number": 7,
       "steps_in_stage": 8,
-      "start_utc": "2026-12-08T02:44:39+00:00",
-      "end_utc": "2026-12-08T02:44:39+00:00",
+      "start_utc": "2026-12-08T03:01:44+00:00",
+      "end_utc": "2026-12-08T03:01:45+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -511,9 +511,9 @@
       "step": "Evaluate registered close-game rule",
       "step_number": 8,
       "steps_in_stage": 8,
-      "start_utc": "2026-12-08T02:44:39+00:00",
-      "end_utc": "2026-12-08T02:44:40+00:00",
-      "elapsed_seconds": 1
+      "start_utc": "2026-12-08T03:01:45+00:00",
+      "end_utc": "2026-12-08T03:01:45+00:00",
+      "elapsed_seconds": 0
     },
     {
       "stage": "Publish",
@@ -521,8 +521,8 @@
       "step": "Preserve science and native evidence",
       "step_number": 1,
       "steps_in_stage": 6,
-      "start_utc": "2026-12-08T02:44:40+00:00",
-      "end_utc": "2026-12-08T02:44:40+00:00",
+      "start_utc": "2026-12-08T03:01:45+00:00",
+      "end_utc": "2026-12-08T03:01:46+00:00",
       "elapsed_seconds": 1
     },
     {
@@ -531,9 +531,9 @@
       "step": "Reconcile three-market results and task counts",
       "step_number": 2,
       "steps_in_stage": 6,
-      "start_utc": "2026-12-08T02:44:40+00:00",
-      "end_utc": "2026-12-08T02:44:41+00:00",
-      "elapsed_seconds": 0
+      "start_utc": "2026-12-08T03:01:46+00:00",
+      "end_utc": "2026-12-08T03:01:47+00:00",
+      "elapsed_seconds": 1
     },
     {
       "stage": "Publish",
@@ -541,8 +541,8 @@
       "step": "Validate direct family votes and weekly market offsets",
       "step_number": 3,
       "steps_in_stage": 6,
-      "start_utc": "2026-12-08T02:44:41+00:00",
-      "end_utc": "2026-12-08T02:44:41+00:00",
+      "start_utc": "2026-12-08T03:01:47+00:00",
+      "end_utc": "2026-12-08T03:01:47+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -551,9 +551,9 @@
       "step": "Validate four registered archived-family policies",
       "step_number": 4,
       "steps_in_stage": 6,
-      "start_utc": "2026-12-08T02:44:41+00:00",
-      "end_utc": "2026-12-08T02:44:41+00:00",
-      "elapsed_seconds": 1
+      "start_utc": "2026-12-08T03:01:47+00:00",
+      "end_utc": "2026-12-08T03:01:47+00:00",
+      "elapsed_seconds": 0
     },
     {
       "stage": "Publish",
@@ -561,8 +561,8 @@
       "step": "Verify strict validation, fixture census and weekly publication",
       "step_number": 5,
       "steps_in_stage": 6,
-      "start_utc": "2026-12-08T02:44:41+00:00",
-      "end_utc": "2026-12-08T02:44:42+00:00",
+      "start_utc": "2026-12-08T03:01:47+00:00",
+      "end_utc": "2026-12-08T03:01:47+00:00",
       "elapsed_seconds": 0
     },
     {
@@ -571,8 +571,8 @@
       "step": "Write and verify return",
       "step_number": 6,
       "steps_in_stage": 6,
-      "start_utc": "2026-12-08T02:44:42+00:00",
-      "end_utc": "2026-12-08T02:44:44.064857+00:00",
+      "start_utc": "2026-12-08T03:01:47+00:00",
+      "end_utc": "2026-12-08T03:01:49.166800+00:00",
       "elapsed_seconds": 2
     }
   ]
