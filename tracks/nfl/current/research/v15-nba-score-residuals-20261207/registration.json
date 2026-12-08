@@ -1,0 +1,28 @@
+{
+  "id": "NFL_V15_NBA_PAIRED_SCORE_RESIDUALS_R1",
+  "registered_utc": "2026-12-08T02:34:57Z",
+  "donor": "NBA_V15_FBS_HELD_WEEK_SCORE_TRANSPORT_R1_VALIDATION_336",
+  "donor_registration": "docs/nba/v15/2026-12-07/residual-transport-registration.json",
+  "receiver": "NFL",
+  "markets": [
+    "winner",
+    "spread",
+    "total"
+  ],
+  "seasons": [
+    2024,
+    2025,
+    2026
+  ],
+  "policies": [
+    "all paired score errors",
+    "160 comparable score errors",
+    "comparable errors with half Kalshi"
+  ],
+  "scope": "Three fixed prespecified scoring policies, every eligible V15 observed game/market and certified spread/total subset. Owner-selected pair, no payout floor or cap. 2025 and 2026 separate; 2024 carries zero eligible primary markets. Exact-NFL winner extension uses probability conditional on a non-tied paired score, or control if none. No independently issued picks.",
+  "forecast": "At each official NFL week freeze use only source-witnessed official same-season scores that agree with an authenticated native result and have reached kickoff plus 48 hours and settlement. Select earlier NFL weeks. For each team shrink its last ten available scoring and conceding averages toward the same-season league points per team-game with four pseudo-games. Average home attack with away defense for projected home points; average away attack with home defense for projected away points. If either team has no eligible games use control. No refits or tuned NFL constants.",
+  "calibration": "At the weekly freeze use only residuals from earlier held forecasts created by this same causal rule with mature score/settlement witnesses already available. Reconstruct earlier-season residuals only where originals support the same score/settlement restrictions; retain every missing-input fallback. Require 40 earlier eligible residual games. Rank comparable games by squared Euclidean distance in predicted home margin and total using population SD from the earlier eligible pool; zero SD becomes one; ascending game ID breaks ties. Use all residuals or first 160. Recenter each genuine paired (home margin, combined total) residual on the held mean and price the signed YES event by (successes+1/2)/(eligible +1); exact-tie probability picks NO. Third policy averages comparable probability with normalized native YES ask.",
+  "clocks": "Freeze each NFL week at or before its earliest selected historical observation or official T−15, also honoring earlier registered weekly freezes. Features use the newest archived official published scoreboard available strictly before freeze; same-season teams reset each season. The eligible training universe is official scores independently reconciled to native outcomes. Require effective maturity of kickoff+48h, original native settlement and published source witness before the freeze. Archived 2025 season-publication timestamps and all 2026 weekly witnesses retain actual clocks. Selection, labels and grades separate. Use same contract shorter payout on missing features, forecasts or residuals, tie NO.",
+  "metrics": "correct/graded, control, both/only/neither, direct/fallback, Wilson 95%, paired week block intervals, Brier, distance to 70%, independent forward grades and proof status. Public exports include eligibility clocks, winning and losing decisions, no raw licensed prices or forecast arrays.",
+  "exposure": "New receiving replay of an archived donor. Previously reported NFL incumbent and donor results known. Never use held performance to choose a canonical recipe or promote a winner."
+}
