@@ -1,19 +1,19 @@
 {
-  "board_generated_utc": "2026-12-08T06:23:00.402432+00:00",
-  "day": "2026-12-07",
+  "board_generated_utc": "2026-12-08T15:41:27.922650+00:00",
+  "day": "2026-12-08",
   "public_offer_scope": "Issued selections only; coverage counts include all inspected pairs.",
   "sha256": {
-    "following-week-markets.csv": "a1be16d1228894323bc6cf055632d89d37199be4e970f097d198242b8d118206",
-    "following-week.csv": "7ce72cc9f1c73d066cbf6f5b0688d05ff2190357f0a3e0ba788d96ed33105672",
-    "following-week.md": "f74811ef967dee155fcd8e43bddf1c999e41ca94ee9df0b23013157778f5f9bc",
-    "full-eight-day-slate.csv": "4a5383a6862ea21e48f7b3533edf45ba2d161c5e69198258224c6d9c1361bbe0",
-    "pregame-discovery-summary.json": "d5489cf8a5aa101e39d61a4564355282e10a85244410064a9ce59b22e479689a",
-    "pregame-market-discovery.csv": "6a87577608d9ad7206096dc8b11d7a5983cc77d29712e7576952e5d13639cffa",
-    "upcoming-markets.csv": "39d18ca568f71e93788264cda89d275e0701c151d07ea5bbb7aa66b7d9982573",
-    "upcoming.csv": "4150f72b2e0ca466f126109e12a33a59961f4a92cf8360550f1ee5a656cd950a",
-    "upcoming.md": "6609d4baa4528a66106971ec6ec2b1eadb7ed829b04e037c854591e2ccd6614b"
+    "following-week-markets.csv": "5418797c92a2cfa5f742e989e2d3ff79ed495992be19d15c8d0307272dc3cad1",
+    "following-week.csv": "2b615008084a921d2e029d15f5bb95c0e9a5b218e0518a2d576349e3b7d54b45",
+    "following-week.md": "c24d7269704d1330911cc2eb30a6e21ccc19ba81d5c7b232f111377a9175f2f6",
+    "full-eight-day-slate.csv": "293401da3fc8adc8f70553478d41a2f53246fa14d165518d1bb164292899083a",
+    "pregame-discovery-summary.json": "ec49a8123b5d65fbbcea5b1a115b5a8dd0eeb796c1d51eb0432db5c9071647f5",
+    "pregame-market-discovery.csv": "861c931327e57363339506b11f18dc3e9066dbdfe3807ae312b366be03678ee2",
+    "upcoming-markets.csv": "547ff2b0620745048143c0798291e11feb2e02245463b5604047348d91c50135",
+    "upcoming.csv": "8488437749b6379a9c0234178aa5942f1ffa68f1171965083570f3b2f6902235",
+    "upcoming.md": "4837168d40a3b7eb61d3539b07dc1495be0aa3955ad93377ea2fcb3f9ebb55e1"
   },
-  "source": "20261208T062252.803721Z-ad20bc",
+  "source": "20261208T154120.062439Z-f1b4b6",
   "summaries": {
     "following-week": {
       "current": 0,
@@ -24,10 +24,10 @@
     },
     "upcoming": {
       "current": 6,
-      "fixtures": 41,
+      "fixtures": 43,
       "last_known": 18,
-      "missing": 99,
-      "slots": 123
+      "missing": 105,
+      "slots": 129
     }
   }
 }
