@@ -1,33 +1,31 @@
-# NBA weekly games and projections
+# NBA games by week
 
-[Open the interactive dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#games) · [Season results](../season-results.md) · [Download every fixture](../all-games-and-results.csv)
+[Open the interactive weekly board](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#games) · [All 1,231 games in one CSV](../all-games-and-results.csv) · [Reviewed model rankings](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#models)
 
-All 1,231 official fixtures, grouped Monday–Sunday in Pacific time. 890 scheduled games have a score projection. The remaining Cup slot awaits both teams.
-
-| Week beginning (PT) | Games | Finals | Games with a listed event |
-|---|---:|---:|---:|
-| [Oct 19](2026-10-19.md) | 43 | 43 | 43 |
-| [Oct 26](2026-10-26.md) | 49 | 49 | 49 |
-| [Nov 02](2026-11-02.md) | 54 | 54 | 54 |
-| [Nov 09](2026-11-09.md) | 51 | 51 | 51 |
-| [Nov 16](2026-11-16.md) | 51 | 51 | 51 |
-| [Nov 23](2026-11-23.md) | 48 | 48 | 48 |
-| [Nov 30](2026-11-30.md) | 40 | 40 | 40 |
-| [Dec 07](2026-12-07.md) | 34 | 4 | 24 |
-| [Dec 14](2026-12-14.md) | 55 | 0 | 0 |
-| [Dec 21](2026-12-21.md) | 53 | 0 | 0 |
-| [Dec 28](2026-12-28.md) | 52 | 0 | 0 |
-| [Jan 04](2027-01-04.md) | 54 | 0 | 0 |
-| [Jan 11](2027-01-11.md) | 52 | 0 | 0 |
-| [Jan 18](2027-01-18.md) | 52 | 0 | 0 |
-| [Jan 25](2027-01-25.md) | 54 | 0 | 0 |
-| [Feb 01](2027-02-01.md) | 54 | 0 | 0 |
-| [Feb 08](2027-02-08.md) | 53 | 0 | 0 |
-| [Feb 15](2027-02-15.md) | 30 | 0 | 0 |
-| [Feb 22](2027-02-22.md) | 32 | 0 | 0 |
-| [Mar 01](2027-03-01.md) | 49 | 0 | 0 |
-| [Mar 08](2027-03-08.md) | 53 | 0 | 0 |
-| [Mar 15](2027-03-15.md) | 52 | 0 | 0 |
-| [Mar 22](2027-03-22.md) | 54 | 0 | 0 |
-| [Mar 29](2027-03-29.md) | 55 | 0 | 0 |
-| [Apr 05](2027-04-05.md) | 57 | 0 | 0 |
+| Pacific week | Fixtures | Final | Scheduled | Kalshi listed |
+|---|---:|---:|---:|---:|
+| [Week 1 · 2026-10-19](2026-10-19.md) | 43 | 43 | 0 | 43 |
+| [Week 2 · 2026-10-26](2026-10-26.md) | 49 | 49 | 0 | 49 |
+| [Week 3 · 2026-11-02](2026-11-02.md) | 54 | 54 | 0 | 54 |
+| [Week 4 · 2026-11-09](2026-11-09.md) | 51 | 51 | 0 | 51 |
+| [Week 5 · 2026-11-16](2026-11-16.md) | 51 | 51 | 0 | 51 |
+| [Week 6 · 2026-11-23](2026-11-23.md) | 48 | 48 | 0 | 48 |
+| [Week 7 · 2026-11-30](2026-11-30.md) | 40 | 40 | 0 | 40 |
+| [Week 8 · 2026-12-07](2026-12-07.md) | 34 | 4 | 30 | 24 |
+| [Week 9 · 2026-12-14](2026-12-14.md) | 55 | 0 | 55 | 0 |
+| [Week 10 · 2026-12-21](2026-12-21.md) | 53 | 0 | 53 | 0 |
+| [Week 11 · 2026-12-28](2026-12-28.md) | 52 | 0 | 52 | 0 |
+| [Week 12 · 2027-01-04](2027-01-04.md) | 54 | 0 | 54 | 0 |
+| [Week 13 · 2027-01-11](2027-01-11.md) | 52 | 0 | 52 | 0 |
+| [Week 14 · 2027-01-18](2027-01-18.md) | 52 | 0 | 52 | 0 |
+| [Week 15 · 2027-01-25](2027-01-25.md) | 54 | 0 | 54 | 0 |
+| [Week 16 · 2027-02-01](2027-02-01.md) | 54 | 0 | 54 | 0 |
+| [Week 17 · 2027-02-08](2027-02-08.md) | 53 | 0 | 53 | 0 |
+| [Week 18 · 2027-02-15](2027-02-15.md) | 30 | 0 | 30 | 0 |
+| [Week 19 · 2027-02-22](2027-02-22.md) | 32 | 0 | 32 | 0 |
+| [Week 20 · 2027-03-01](2027-03-01.md) | 49 | 0 | 49 | 0 |
+| [Week 21 · 2027-03-08](2027-03-08.md) | 53 | 0 | 53 | 0 |
+| [Week 22 · 2027-03-15](2027-03-15.md) | 52 | 0 | 52 | 0 |
+| [Week 23 · 2027-03-22](2027-03-22.md) | 54 | 0 | 54 | 0 |
+| [Week 24 · 2027-03-29](2027-03-29.md) | 55 | 0 | 55 | 0 |
+| [Week 25 · 2027-04-05](2027-04-05.md) | 57 | 0 | 57 | 0 |

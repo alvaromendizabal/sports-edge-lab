@@ -1,39 +1,39 @@
 # NBA V15 · December 8, 2026
 
-**[Open the NBA season dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/)** · [Browse by week](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#games) · [Compare performance](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#performance) · [Run progress](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#progress)
+**[Open NBA Game Center](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/)** · [Weekly games](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#games) · [Top-five model comparison](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#models) · [All 1,231 games](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/nba/v15/2026-12-08/all-games-and-results.csv) · [Download the standalone dashboard](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/nba-game-center.html)
 
-The December 8 dashboard covers **1,231 fixtures across 25 weeks**. All 340 finals show the model pick, Kalshi pick and settlement for winner, spread and total. The score archive includes 16 original pregame projections and 324 reconstructions from dated inputs. A separate forward pass produced scores for 890 scheduled matchups. The remaining Cup slot awaits its participants. The 12:36:52 p.m. Pacific issue covers all 43 fixtures from December 8–15. [Every week on GitHub](weeks/README.md) · [Updated fixture CSV](all-games-and-results.csv) · [Cross-sport validation](../research/2026-12-08-fbs-return/README.md)
+All 340 completed 2026–27 NBA games have matched winner, spread and total grades. The official schedule contains 891 additional slots across a 25-week season. The Game Center displays the reviewed policy, selected side, price time, issue time and any fallback. Historical grades use pregame inputs. The December 8 selection used current-season outcomes and has no settled prospective issues for the newly selected policies at publication.
 
-## Current season results · December 8
+| Market | Selected for upcoming projections | Correct / graded | Matched Kalshi | Additional correct for 70% |
+|---|---|---:|---:|---:|
+| Winner | Paired team scores from Kalshi-settled games | **237/340 (69.71%)** | 226/340 (66.47%) | 1 |
+| Spread | NFL team-margin tail with a half-market blend | **196/340 (57.65%)** | 185/340 (54.41%) | 42 |
+| Total | XGBoost, rest only, half-menu fallback | **204/340 (60.00%)** | 195/340 (57.35%) | 34 |
 
-**Winner leader improved to 235/340 (69.12%)**. Two weekly probability corrections tied, compared with 226/340 for Kalshi. The best spread model scored 196/340 (57.65%) against 185/340. Three total models tied at 204/340 (60.00%) against 195/340. All comparisons are retrospective on the same games and contracts. No model has established predictive superiority.
+The winner used its paired score distribution on 152 games, going 99/152 versus Kalshi's 88/152, and followed Kalshi on 188. It scored 237/338 on the exact-price subset. The same rule scored 224/340 when prior scores used official NBA clocks. The spread policy used its own score signal on all 340. The total policy used 110 original rest-only XGBoost forecasts, 227 alternate-menu estimates and three paired-market fallbacks. Two linear policies tied on totals. [Top five, ties, features and controls](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/nba/v15/research/2026-12-08-reviewed-rankings/README.md) · [Every decision](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/nba/v15/research/2026-12-08-reviewed-rankings/reviewed-game-decisions.csv.gz) · [Five distinct sets of picks](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/nba/v15/research/2026-12-08-reviewed-rankings/five-distinct-ballots-and-ties.csv)
 
-**[All 1,231 games, three matched grades per final and the latest available picks](all-games-and-results.csv)** · [Model names, proof and evidence gaps](season-results.md) · [Latest eight-day board, issued at 11:58 a.m. Pacific](upcoming.md)
+## Completed-game pricing and coverage
 
-**[Browse all 1,231 games and the three picks for each final](games/README.md)** · [Download one row per game](games/all-fixtures.csv) · [Latest pregame picks and missing inputs](upcoming.md)
+The latest eligible observation was at exact T−15 for 338 games. Brooklyn–Chicago and Golden State–New Orleans on December 7 used the snapshot 4 minutes 24 seconds earlier. One spread and one total maximize the lower gross payout across their two sides, with no floor or cap. Evidence establishes the market-wide best line on 259 spreads and 126 totals. Within those subsets, the best observed models scored 155/259 versus 148/259 and 74/126 versus 72/126. No model has established a predictive advantage on a prospectively independent season. [Every missing price or market-wide proof](cutoff-evidence-gaps.csv) · [View the coverage ledger](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#coverage)
 
-All 340 completed games have an eligible historical pair and a grade for each market. Within each comparison below the model and Kalshi face the same games, contracts, sides and outcomes. At least 238 correct calls are needed for 70% in each market.
+At 1:34 p.m. Pacific, five venue calendars covering 12 pages returned 1,558 in-season events across 360 games. All 340 finals and 20 scheduled fixtures have venue listings. The other 871 scheduled slots have no listing in that census. [Season listing census](season-event-census/README.md)
 
-| Market | Best observed model | Correct / wrong | Matched Kalshi | Chosen on the preceding NBA season | Additional correct for 70% |
-|---|---|---:|---:|---:|---:|
-| Winner | Weekly archive-family probability correction, tied with the full version | 235 / 105 (69.12%) | 226/340 (66.47%) | 226/340 | 3 |
-| Spread | NFL team-score tail blended with the NBA market | 196 / 144 (57.65%) | 185/340 (54.41%) | 162/340 | 42 |
-| Total | Rest-only XGBoost and two linear market/basketball models tied | 204 / 136 (60.00%) | 195/340 (57.35%) | 195/340 | 34 |
+## December 8–15 projections
 
-These leaders were selected with 2026–27 results visible. The model chosen using two earlier seasons for winners scored 227/340. Among genuine, published pregame picks with matched settlements, winners scored 2/4 against 3/4, spreads 2/4 against 4/4 and totals 1/4 against 3/4. Predictive superiority remains unproven. [Current model identities and paired uncertainty](season-results.md) · [Subscription-only models and identical-contract controls](subscription-positive/README.md)
+The Odds API subscription supplied 104 opposing pairs including alternates on two games. The latest provider quote was 1:41:30 p.m. Pacific. The owner issued reviewed picks at 1:53:46 p.m. Pacific. Of 129 market slots across 43 fixtures, six have new prices, 18 retain earlier issued picks and 105 name the missing input. The earlier-quote rows also carry separately dated conditional reviewed picks. [Published board with prices and clocks](upcoming.md) · [Download reviewed issue records](../reviewed/2026-12-08/reviewed-issue.csv)
 
-## Historical prices and listings
+| Game | Winner | Spread | Total |
+|---|---|---|---|
+| Boston at Atlanta | Atlanta, 57.2% | Atlanta +5.5, 62.0% | Over 216.5, 52.4% |
+| San Antonio at Memphis | San Antonio, 56.3% | Memphis +9.5, 63.0% | Under 218.5, 53.5% |
 
-Each market has 338 observed native selections at exact T−15. Brooklyn at Chicago and Golden State at New Orleans each used an earlier positive-size Kalshi subscription snapshot, 4 minutes 24 seconds before T−15. The exact-only model scores were 234/338, 195/338 and 202/338, against 225, 184 and 193. Market-wide best payout was proven for 259 spreads and 126 totals. On those cohorts the retrospective leaders scored 155/259 and 74/126, against 148/259 and 72/126. [Dated scorecard and named price gaps](all-season-scorecard.md)
+The two total picks used the reviewed paired-market fallback. There was no dated XGBoost total for either Cup matchup. Across all scheduled games the reviewed spread model supplied 890 numerical margin estimates. Signed XGBoost totals supplied 875 combined-point estimates. Those 875 produce both teams' points together. The other 15 assigned matchups display the reviewed winner model's team scores, with the source labeled. One Cup slot awaits its teams. Of 890 named fixtures the winner model produced 867 conditional sides and 23 exact 50% ties. [All scheduled score components, issue clocks and missing inputs](../reviewed/2026-12-08/season-projections.csv.gz) · [Every week](weeks/README.md)
 
-The all-status venue census matched 1,558 in-season series events to 360 official games. All 340 finals had a winner, spread and total event. Of the 891 scheduled games, 20 had a winner listing, two had a spread and total listing, and 871 had no listed event in the five series at 11:34 a.m. Pacific. The five historical series supplied 70,500 distinct archived tickers. [Every event and fixture](season-event-census/README.md) · [All 3,693 fixture–market rows](season-event-census/season-game-markets.csv.gz)
+## Research and execution
 
-## Earlier model validation through register 194
+The 38,852 historical settings were replayed on matched decisions. The model comparison has 19 listed policies including cutoff ties, covering 6,460 game-level grades. The receiving tests for register entries 223–225 added 44 scorecards and 13,586 grades. The three reviewed leaders retained their ranks. Four earlier donor mechanisms still need dated inputs or an NBA equivalent. [Receiving tests and all 225 dispositions](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/nba/v15/research/2026-12-08-reviewed-rankings/receiving-223-225/README.md) · [Earlier through-222 review](../research/2026-12-08-fbs-return/ncaa-221-222/README.md) · [640 feature ablations](registered-194/README.md)
 
-The owner repriced 49,082 saved forecasts and verified 11 fields per row. That receiving study reviewed the transfer register through entry 194. It added 18 NBA scorecards, 6,120 held decisions, 640 same-game feature ablations and 284 family, feature and calibration summaries. The full FBS adaptation trained on the preceding NBA season scored **229/340 winners, 192/340 spreads and 161/340 totals**. The NCAA weekly election scored 223, 187 and 194. Four source methods still lack their dated NBA inputs. [Results, ablations and transfer dispositions](registered-194/README.md)
+The verified R11 production returned at 1:35:44 p.m. Pacific after 262.784 seconds. It finished five stages and 30 substages, with 767 timestamped journal entries and zero logged failures. Its original board used the older preview recipe. Its immutable issues remain accessible. [Explore the actual journal](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/#progress) · [User-launched run](../owner-runs/20261208T213124.813624Z-7bc739/README.md) · [Qualified launcher](../launch.md)
 
-## December 8–15 pregame board
 
-The 11:58:54 a.m. Pacific issue used 103 two-sided Kalshi subscription quote pairs updated at 11:58:50. Across the 43 games, six fresh picks, 18 earlier issues and 105 explicit missing inputs account for every market. [All picks and probabilities](upcoming.md) · [Every quote and issue time](upcoming-markets.csv) · [Following week](following-week.md)
-
-[Launch R10.1](../launch.md) · [Release verification](release-ee09e90cf965.md) · [All 30 steps and 16 nested studies](progress-ee09e90cf965.md)
+[Earlier December 8 analysis, model families and comparisons](https://github.com/alvaromendizabal/sports-edge-lab/blob/cd58590ae93c6ef9488300d151a5f8ba260cd2bb/docs/nba/v15/2026-12-08/README.md)
