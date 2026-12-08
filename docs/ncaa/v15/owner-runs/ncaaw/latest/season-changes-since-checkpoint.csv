@@ -1,5 +1,0 @@
-league,game_id,market,change,previous_status,current_status,previous_contract,current_contract,previous_snapshot,current_snapshot,previous_pick,current_pick,previous_control,current_control
-ncaaw,ncaaw:ncaa:contest:6647740,spread,newly graded,missing,graded,,07db67176c99202ff39171ea33b92a8a|spread|9/2,,2026-11-02T18:10:36Z,,YES,,YES
-ncaaw,ncaaw:ncaa:contest:6647740,total,newly graded,missing,graded,,07db67176c99202ff39171ea33b92a8a|total|269/2,,2026-11-02T18:10:36Z,,NO,,NO
-ncaaw,ncaaw:ncaa:contest:6647740,winner,newly graded,missing,graded,,07db67176c99202ff39171ea33b92a8a|winner,,2026-11-02T18:10:36Z,,Stanford,,Stanford
-ncaaw,ncaaw:ncaa:contest:6650972,total,newly graded,missing,graded,,50ff0e5a7fb0ed3130127ff75ae1f9a3|total|289/2,,2026-11-27T16:40:36Z,,YES,,YES
