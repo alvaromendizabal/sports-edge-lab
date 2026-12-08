@@ -33,3 +33,8 @@ The earlier six posted NCAA source panels supplied identical contract IDs, nativ
 
 
 [Later NBA 203/204 review, 108 exploratory NCAA subset scorecards and all 35,178 votes](post200/README.md)
+
+
+## FBS 198 positive-volume winner comparison
+
+The archived native search verified 6,905 men's and 6,315 women's candle objects, linked to 1,363 and 1,384 identified home-team winner instruments. A positive-volume closing trade at or before the verified cutoff yielded a direction for 20 men’s and 11 women’s games. The NCAA saved sport-score incumbent and the trade direction each went **12/20** for men. For women the sport-score incumbent went **7/11** and the trade direction **10/11**. All 20 men's games and seven women’s games already had a two-sided quote. Four more women’s games had an earlier trade direction but lacked the eligible two-sided winner control. All 31 had independently witnessed schedules. Five women's candle bars ended at T−15. Zero men's bars ended at T−15. A bar's close time bounds its trade time. Each source is a positive-volume trade on a single named home-team instrument, so this sensitivity adds zero primary two-sided grades. The scan covered the stored multi-ticker responses with native home-winner identifiers. [Every trade direction, payout-side control where available, source clock and digest](fbs198-positive-volume-winners.csv)
