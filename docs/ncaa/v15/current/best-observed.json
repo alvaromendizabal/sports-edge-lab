@@ -5,7 +5,7 @@
     "evidence": "verified",
     "full_control_population": 818,
     "control_correct": 586,
-    "eligible_comparison_records": 727,
+    "eligible_comparison_records": 735,
     "models_tied": 1,
     "top": [
       {
@@ -22,18 +22,18 @@
     "league": "ncaam",
     "market": "winner",
     "evidence": "provider_observed",
-    "full_control_population": 1111,
-    "control_correct": 813,
-    "eligible_comparison_records": 717,
+    "full_control_population": 1244,
+    "control_correct": 918,
+    "eligible_comparison_records": 725,
     "models_tied": 1,
     "top": [
       {
         "source": "Signed forecast archive",
         "policy": "frontier_7e966dcc62899e3eb61e33ad",
-        "n": 1111,
-        "c": 821,
-        "control": 813,
-        "direct": 74
+        "n": 1244,
+        "c": 926,
+        "control": 918,
+        "direct": 77
       }
     ]
   },
@@ -43,7 +43,7 @@
     "evidence": "certified",
     "full_control_population": 198,
     "control_correct": 100,
-    "eligible_comparison_records": 386,
+    "eligible_comparison_records": 394,
     "models_tied": 1,
     "top": [
       {
@@ -62,7 +62,7 @@
     "evidence": "observed",
     "full_control_population": 1189,
     "control_correct": 671,
-    "eligible_comparison_records": 386,
+    "eligible_comparison_records": 394,
     "models_tied": 1,
     "top": [
       {
@@ -79,26 +79,26 @@
     "league": "ncaam",
     "market": "spread",
     "evidence": "provider_observed",
-    "full_control_population": 980,
-    "control_correct": 540,
-    "eligible_comparison_records": 369,
+    "full_control_population": 1123,
+    "control_correct": 618,
+    "eligible_comparison_records": 377,
     "models_tied": 2,
     "top": [
       {
         "source": "Provider policies",
-        "policy": "issued_else_market",
-        "n": 980,
-        "c": 550,
-        "control": 540,
-        "direct": 146
+        "policy": "frozen_residual_else_market",
+        "n": 1123,
+        "c": 629,
+        "control": 618,
+        "direct": 149
       },
       {
         "source": "Provider policies",
-        "policy": "frozen_residual_else_market",
-        "n": 980,
-        "c": 550,
-        "control": 540,
-        "direct": 143
+        "policy": "issued_else_market",
+        "n": 1123,
+        "c": 629,
+        "control": 618,
+        "direct": 152
       }
     ]
   },
@@ -108,7 +108,7 @@
     "evidence": "certified",
     "full_control_population": 189,
     "control_correct": 99,
-    "eligible_comparison_records": 383,
+    "eligible_comparison_records": 391,
     "models_tied": 3,
     "top": [
       {
@@ -143,32 +143,16 @@
     "evidence": "observed",
     "full_control_population": 1206,
     "control_correct": 680,
-    "eligible_comparison_records": 383,
-    "models_tied": 3,
+    "eligible_comparison_records": 391,
+    "models_tied": 1,
     "top": [
       {
-        "source": "Signed forecast archive",
-        "policy": "frontier_49982d7ab21da54b75634b16",
+        "source": "Postseason score & paired-score error transfers",
+        "policy": "score_residuals_nearest160",
         "n": 1206,
-        "c": 683,
+        "c": 687,
         "control": 680,
-        "direct": 67
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_0d3618cedf3febb291845bf3",
-        "n": 1206,
-        "c": 683,
-        "control": 680,
-        "direct": 65
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_49982d7ab21da54b75634b16__integer_residual",
-        "n": 1206,
-        "c": 683,
-        "control": 680,
-        "direct": 65
+        "direct": 620
       }
     ]
   },
@@ -176,18 +160,18 @@
     "league": "ncaam",
     "market": "total",
     "evidence": "provider_observed",
-    "full_control_population": 1179,
-    "control_correct": 611,
-    "eligible_comparison_records": 364,
+    "full_control_population": 1352,
+    "control_correct": 707,
+    "eligible_comparison_records": 372,
     "models_tied": 1,
     "top": [
       {
-        "source": "Provider policies",
-        "policy": "T15_shorter_native",
-        "n": 1179,
-        "c": 611,
-        "control": 611,
-        "direct": 1179
+        "source": "Postseason score & paired-score error transfers",
+        "policy": "prior_two_paired",
+        "n": 1352,
+        "c": 713,
+        "control": 707,
+        "direct": 26
       }
     ]
   },
@@ -197,7 +181,7 @@
     "evidence": "verified",
     "full_control_population": 196,
     "control_correct": 156,
-    "eligible_comparison_records": 69,
+    "eligible_comparison_records": 77,
     "models_tied": 1,
     "top": [
       {
@@ -214,250 +198,18 @@
     "league": "ncaaw",
     "market": "winner",
     "evidence": "provider_observed",
-    "full_control_population": 149,
-    "control_correct": 128,
-    "eligible_comparison_records": 61,
-    "models_tied": 30,
+    "full_control_population": 179,
+    "control_correct": 153,
+    "eligible_comparison_records": 69,
+    "models_tied": 1,
     "top": [
       {
-        "source": "Provider policies",
-        "policy": "T15_shorter_native",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 149
-      },
-      {
-        "source": "Provider policies",
-        "policy": "issued_else_market",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 26
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_717278b5d5fd2a74dde4451e__platt",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_1d0358f3cb2afb4875e0affd__isotonic",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 26
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_31c56d6d5805994530380c67__platt",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_24f26c811a02fdc1a8e41247__platt",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19__platt",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_f31f4ec0eeb6d7d9e9d040a1",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_f31f4ec0eeb6d7d9e9d040a1",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19__isotonic",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_24f26c811a02fdc1a8e41247__isotonic",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_354f0e454ecc265a9cdefa23__platt",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_f31f4ec0eeb6d7d9e9d040a1",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 26
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_caebdba39466941c746b5c71__integer_residual",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 26
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_4f5f7869229cc68a0a3fecc5__integer_residual",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_f31f4ec0eeb6d7d9e9d040a1",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_f31f4ec0eeb6d7d9e9d040a1__integer_residual",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_be02abd0dc0a0d2da88a0f19__integer_residual",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_f563fcc17d638c73df6c5457__integer_residual",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_f31f4ec0eeb6d7d9e9d040a1",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 26
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_4f5f7869229cc68a0a3fecc5",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_f31f4ec0eeb6d7d9e9d040a1",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "frontier_blend_bb2c9646e1062082638c82a4__integer_residual",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 16
-      },
-      {
-        "source": "Signed forecast archive",
-        "policy": "FBS equal family vote",
-        "n": 149,
-        "c": 128,
-        "control": 128,
-        "direct": 26
+        "source": "Postseason score & paired-score error transfers",
+        "policy": "prior_four_attack",
+        "n": 179,
+        "c": 156,
+        "control": 153,
+        "direct": 9
       }
     ]
   },
@@ -467,7 +219,7 @@
     "evidence": "certified",
     "full_control_population": 102,
     "control_correct": 55,
-    "eligible_comparison_records": 46,
+    "eligible_comparison_records": 54,
     "models_tied": 8,
     "top": [
       {
@@ -542,8 +294,8 @@
     "evidence": "observed",
     "full_control_population": 374,
     "control_correct": 248,
-    "eligible_comparison_records": 46,
-    "models_tied": 8,
+    "eligible_comparison_records": 54,
+    "models_tied": 9,
     "top": [
       {
         "source": "Native policies",
@@ -608,6 +360,14 @@
         "c": 248,
         "control": 248,
         "direct": 3
+      },
+      {
+        "source": "Postseason score & paired-score error transfers",
+        "policy": "score_residuals_half_market",
+        "n": 374,
+        "c": 248,
+        "control": 248,
+        "direct": 2
       }
     ]
   },
@@ -615,34 +375,34 @@
     "league": "ncaaw",
     "market": "spread",
     "evidence": "provider_observed",
-    "full_control_population": 126,
-    "control_correct": 73,
-    "eligible_comparison_records": 31,
+    "full_control_population": 152,
+    "control_correct": 89,
+    "eligible_comparison_records": 39,
     "models_tied": 3,
     "top": [
       {
         "source": "Signed forecast archive",
         "policy": "frontier_be02abd0dc0a0d2da88a0f19",
-        "n": 126,
-        "c": 76,
-        "control": 73,
-        "direct": 15
+        "n": 152,
+        "c": 92,
+        "control": 89,
+        "direct": 16
       },
       {
         "source": "Signed forecast archive",
         "policy": "frontier_4f5f7869229cc68a0a3fecc5__integer_residual",
-        "n": 126,
-        "c": 76,
-        "control": 73,
-        "direct": 15
+        "n": 152,
+        "c": 92,
+        "control": 89,
+        "direct": 16
       },
       {
         "source": "Signed forecast archive",
         "policy": "frontier_4f5f7869229cc68a0a3fecc5",
-        "n": 126,
-        "c": 76,
-        "control": 73,
-        "direct": 15
+        "n": 152,
+        "c": 92,
+        "control": 89,
+        "direct": 16
       }
     ]
   },
@@ -652,7 +412,7 @@
     "evidence": "certified",
     "full_control_population": 71,
     "control_correct": 40,
-    "eligible_comparison_records": 49,
+    "eligible_comparison_records": 57,
     "models_tied": 7,
     "top": [
       {
@@ -719,7 +479,7 @@
     "evidence": "observed",
     "full_control_population": 377,
     "control_correct": 254,
-    "eligible_comparison_records": 49,
+    "eligible_comparison_records": 57,
     "models_tied": 5,
     "top": [
       {
@@ -768,34 +528,34 @@
     "league": "ncaaw",
     "market": "total",
     "evidence": "provider_observed",
-    "full_control_population": 193,
-    "control_correct": 105,
-    "eligible_comparison_records": 32,
+    "full_control_population": 260,
+    "control_correct": 144,
+    "eligible_comparison_records": 40,
     "models_tied": 3,
     "top": [
       {
-        "source": "Provider policies",
-        "policy": "earlier_date_score_shrink5",
-        "n": 193,
-        "c": 114,
-        "control": 105,
-        "direct": 213
+        "source": "Signed forecast archive",
+        "policy": "frontier_4f5f7869229cc68a0a3fecc5__integer_residual",
+        "n": 260,
+        "c": 149,
+        "control": 144,
+        "direct": 21
       },
       {
-        "source": "Provider policies",
-        "policy": "earlier_date_score_shrink10",
-        "n": 193,
-        "c": 114,
-        "control": 105,
-        "direct": 213
+        "source": "Signed forecast archive",
+        "policy": "frontier_4f5f7869229cc68a0a3fecc5",
+        "n": 260,
+        "c": 149,
+        "control": 144,
+        "direct": 21
       },
       {
-        "source": "Provider policies",
-        "policy": "score5_else_market",
-        "n": 193,
-        "c": 114,
-        "control": 105,
-        "direct": 213
+        "source": "Signed forecast archive",
+        "policy": "FBS equal family vote",
+        "n": 260,
+        "c": 149,
+        "control": 144,
+        "direct": 30
       }
     ]
   }

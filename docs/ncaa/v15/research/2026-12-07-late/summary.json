@@ -1,0 +1,45 @@
+{
+  "registration_commit": "76c072b68cc48b980fa71500888314cab790ae0f",
+  "run_type": "new current-season evidence only, retrospective",
+  "new_fits": 0,
+  "divisions": {
+    "ncaam": {
+      "verified_owner_run": "20261208T024754325688Z",
+      "archive_sha256": "dd402264f7272f9510c8d34c612a3420c6c104fd264750b7310d6c559db3ced1",
+      "league": "ncaam",
+      "official_finals": 2011,
+      "scorecards": 64,
+      "decisions": 58552,
+      "direct": 11534,
+      "fallback": 47018,
+      "distinct_games": 1420,
+      "scored_game_contract_evidence_rows": 7319,
+      "registered_methods": 8,
+      "provider_paired_targets": {
+        "spread": 1132,
+        "total": 1378,
+        "winner": 1248
+      },
+      "canonical_promotion": false
+    },
+    "ncaaw": {
+      "verified_owner_run": "20261208T024711989863Z",
+      "archive_sha256": "e9d80b605c28d5626cf0ce9862a04d256ab90b7bc3cc4de02af59a8f39c69771",
+      "league": "ncaaw",
+      "official_finals": 1960,
+      "scorecards": 64,
+      "decisions": 13688,
+      "direct": 396,
+      "fallback": 13292,
+      "distinct_games": 471,
+      "scored_game_contract_evidence_rows": 1711,
+      "registered_methods": 8,
+      "provider_paired_targets": {
+        "spread": 157,
+        "total": 289,
+        "winner": 179
+      },
+      "canonical_promotion": false
+    }
+  }
+}

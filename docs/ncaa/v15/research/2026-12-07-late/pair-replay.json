@@ -1,0 +1,51 @@
+{
+  "selection": "Maximize smaller gross, then larger gross, then ascending native ticker, across primary and alternate pairs at latest eligible observation. Fresh replay from SHA verified historical response bodies and subscription receipt metadata.",
+  "source_packs": {
+    "ncaam": "44feafd5740c778bfab5d7b01e07d988a254e5002591f894c7d95492d4003b18",
+    "ncaaw": "1a1709657633c2c75e5b2f74da3439dbf905e15abed566113001b26f09982011"
+  },
+  "winner_two_side_checks": {
+    "ncaam": 1248,
+    "ncaaw": 179
+  },
+  "divisions": [
+    {
+      "league": "ncaam",
+      "checked": {
+        "completed spread": 1132,
+        "completed total": 1378
+      },
+      "disagreements": 0,
+      "cases": [],
+      "source_markets": {
+        "spread spreads": 1071,
+        "total alternate_totals": 125,
+        "total totals": 1253,
+        "spread alternate_spreads": 61
+      },
+      "snapshot_equals_cutoff": 0,
+      "quote_equals_cutoff": 0,
+      "median_quote_age_seconds": 277.0,
+      "max_quote_age_seconds": 308.0
+    },
+    {
+      "league": "ncaaw",
+      "checked": {
+        "completed total": 289,
+        "completed spread": 157
+      },
+      "disagreements": 0,
+      "cases": [],
+      "source_markets": {
+        "total alternate_totals": 83,
+        "spread alternate_spreads": 37,
+        "total totals": 206,
+        "spread spreads": 120
+      },
+      "snapshot_equals_cutoff": 0,
+      "quote_equals_cutoff": 0,
+      "median_quote_age_seconds": 275.0,
+      "max_quote_age_seconds": 317.0
+    }
+  ]
+}
