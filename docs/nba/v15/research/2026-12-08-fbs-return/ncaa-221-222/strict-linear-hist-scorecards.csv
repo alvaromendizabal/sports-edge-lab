@@ -1,0 +1,4 @@
+market,method,correct,graded,kalshi_correct,direct_correct,direct_graded,direct_kalshi,eligible_pairs,ties,matched_fallback,model_only,kalshi_only
+winner,221_222/recorded_by_t120/linear_histogram_median,224,340,226,63,110,65,110,0,230,7,9
+spread,221_222/recorded_by_t120/linear_histogram_median,175,340,185,57,110,67,110,0,230,18,28
+total,221_222/recorded_by_t120/linear_histogram_median,188,340,195,53,110,60,110,0,230,26,33

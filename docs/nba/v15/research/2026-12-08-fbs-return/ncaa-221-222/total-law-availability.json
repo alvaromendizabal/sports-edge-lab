@@ -1,0 +1,145 @@
+{
+  "results": [
+    {
+      "owner": "8a8f5271b43499effaeda5418d50487803142e061e5d0c1905ba54486f2aa77a",
+      "object_bytes": 30671806,
+      "recorded_utc": "2026-12-07T02:09:59+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "a00a2dc47e38d877b36c6db91190c5cebf58f2e1c16d1cfe3776adeb6588e819",
+      "object_bytes": 30673520,
+      "recorded_utc": "2026-12-07T02:12:28+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "a7653ee3b502fed14aea3d3586838703fe4eabe20b2d0a936c66dd4ee711c793",
+      "object_bytes": 31087580,
+      "recorded_utc": "2026-12-07T02:15:40+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "9736e49ad5c2d1ee591e4bd08098ec0389ae44095c28b6ea4c547908ff102bd3",
+      "object_bytes": 31087775,
+      "recorded_utc": "2026-12-07T02:16:34+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "a755f0e532f9fda3215eedc8eca3b239e538e2c8fd8d8fc07015bee1adf9966f",
+      "object_bytes": 31090505,
+      "recorded_utc": "2026-12-07T02:18:23+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "38db63d9c645dc0e59c83a0ad069a3341e0f0d24c31a257a6138b3198ceb8c3c",
+      "object_bytes": 30884184,
+      "recorded_utc": "2026-12-07T19:17:24+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "9089e2d23e26451863ce7d84025aa0ace3b48b3607d19555c75793f2fceede78",
+      "object_bytes": 30885432,
+      "recorded_utc": "2026-12-07T20:16:02+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "c3f539c29535c1b3da5b75bcd8d633a64d5530ffca1f83ce21646d69e2a640d2",
+      "object_bytes": 30924957,
+      "recorded_utc": "2026-12-07T20:49:02+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "655f63df9cbc1cb32442a9537af2bf20d7ddd5012fd58ba64d4670214535dd84",
+      "object_bytes": 30925324,
+      "recorded_utc": "2026-12-07T20:49:54+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "78a294cc8644d6badf362aa92b61c162a8d2da66e7a4ee42009289d5ab599e8d",
+      "object_bytes": 30937522,
+      "recorded_utc": "2026-12-07T21:07:19+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "e1ba5e835b77e998e6c075f8e8cb6672792cbb1dd9cc178883b5e1b43e83a97f",
+      "object_bytes": 30948756,
+      "recorded_utc": "2026-12-07T21:26:09+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "f6636c13028e3d2e5a5474f2f196fc22bf54d06e960a8d1c5bc1b6606656455d",
+      "object_bytes": 30948805,
+      "recorded_utc": "2026-12-07T21:28:09+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "66ae1652f4b36162bf2e1fb5fe9657903d7c278cdcee932458f1fe2df33b1585",
+      "object_bytes": 31034317,
+      "recorded_utc": "2026-12-07T21:51:05+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    },
+    {
+      "owner": "ee99f82a1174795005a313e6a1696e08cc3665d83a513f17110863c78e3154b3",
+      "object_bytes": 252364777,
+      "recorded_utc": "2026-12-07T22:32:03+00:00",
+      "file_names": [
+        "assets/v15_total_laws.npz.zip"
+      ],
+      "total_sha256": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834",
+      "verified_exact": true
+    }
+  ],
+  "wanted": "08a2258572cb9ea7402f8452cb83a4037d37d567e6a3a2d6cfa7c8626b9d3834"
+}

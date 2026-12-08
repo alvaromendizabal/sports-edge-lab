@@ -1,0 +1,43 @@
+{
+  "frozen_parent_register": 220,
+  "supplemental_intake": [
+    221,
+    222
+  ],
+  "supplemental_immutable_donor_result": "01800d69c5751d2cf8fb488e315bb1f3e6c3b863",
+  "nba_frozen_before_scoring": "385c42d2b57973d067ac9d10b15acbbd62b7253a",
+  "primary_owner_manifest_sha256": "223284f8e0de3139d0e85429c3e390b0b4ddb3008b5d4a297964c5ff7f7468b6",
+  "complete_fixture_evidence": 340,
+  "subset_sizes": [
+    340,
+    338,
+    114
+  ],
+  "same_law_held_decisions": 12240,
+  "same_law_subset_cards_verified": 108,
+  "matched_existing_archive_probabilities": 2040,
+  "strict_constituent_rows": 2040,
+  "strict_ensemble_decisions": 1020,
+  "strict_eligible_per_market": [
+    110,
+    110,
+    110
+  ],
+  "new_market_requests": 0,
+  "new_base_model_fits": 0,
+  "original_issues_of_new_receiver": 0,
+  "comparative_proven_best": null,
+  "receipt_class": "Retrospective receiving validation on sealed NBA instruments",
+  "global_intake_220_sha": "17fd1dbc7be1ca0aecfab49f6e79d93bb7cc72c0",
+  "files_sha256": {
+    "common-fixtures.csv": "06fedcfce408095c69cbe4b949e69cab1f1e3bbc3ee657be1cfe5309e29a05fc",
+    "fixed-representatives.csv": "09f8d7adfce405b7dbf76cc493d87d5b42c50531b259c35638756db647bde153",
+    "same-law-decisions.csv.gz": "f59c9cec40c0dc6e7fbeb54b2df870c49b12629c472a819442eef882490fbe6f",
+    "same-law-scorecards.csv": "b7263715385c3f958b12d112e96617962ba8118d578d848ee892ae2c3cba49c5",
+    "strict-linear-hist-decisions.csv.gz": "ac92fe606ac9ceb939134666437ec9426fdf1bc5943f5f6e9428ca790c5d2ccf",
+    "strict-linear-hist-scorecards.csv": "be4e328d4d852b7549a59b2911bf81e905fec7da23c9df7522a119a569a0fa2f",
+    "strict-roster-comparison.csv": "672f6f2c6608c3b7d638ebf9af23618f53cd34617f624e8bc10a4c926e3d3320",
+    "strict-roster-cohorts.csv": "317101d6ad8cc0e028707ce65d69f3ce478937cf46248b02be53fd10bf2a3fa2",
+    "total-law-availability.json": "ab7ee840965e03066e38c0b6e2ddbacd896a15bbbc1f3478f0bbbe0edd21555e"
+  }
+}

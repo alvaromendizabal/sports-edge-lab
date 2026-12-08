@@ -1,0 +1,10 @@
+market,old_method,matched,different_directions,new_correct,prior_correct,support_difference
+spread,216_217/recorded_by_t120/fixed_roster_2,340,7,175,174,0
+spread,216_217/recorded_by_t120/fixed_roster_3,340,10,175,171,0
+spread,216_217/recorded_by_t120/fixed_roster_4,340,8,175,173,0
+total,216_217/recorded_by_t120/fixed_roster_2,340,12,188,182,0
+total,216_217/recorded_by_t120/fixed_roster_3,340,15,188,189,0
+total,216_217/recorded_by_t120/fixed_roster_4,340,6,188,188,0
+winner,216_217/recorded_by_t120/fixed_roster_2,340,1,224,223,0
+winner,216_217/recorded_by_t120/fixed_roster_3,340,5,224,225,0
+winner,216_217/recorded_by_t120/fixed_roster_4,340,2,224,224,0
