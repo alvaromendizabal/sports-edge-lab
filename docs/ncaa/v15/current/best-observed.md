@@ -1,33 +1,24 @@
-# Highest observed accuracy on an identical comparison population
+# Highest observed accuracy on the full matched Kalshi cohorts
 
-The comparison includes registered native policies, frozen distributions, archive models, receiver transfer policies and the fixed shorter-payout control itself. Each row requires all priced control games for the named market and evidence class, with the same control outcomes. Providers with unresolved equal-payout sides have smaller matched counts than the number of selected contracts. These are 2026–27 empirical leaders, with multiple models and rules selected on the same season. Some leaders depend heavily on fallback decisions. The JSON lists all ties, their support and their originating study. Original issued picks are reported separately in the main scorecard.
+Each result uses the same games and contracts for the policy and the Kalshi shorter-payout control. Certified and best-observed native rows use exact T−15 prices. The provider rows use the latest eligible snapshot, which can be earlier. Current-season leaders were identified retrospectively. The historical two-season champion remains unproven.
 
-## Men
+| Division | Market | Evidence | Model / matched | Kalshi / matched | Accuracy | Only model / only Kalshi | More for 70% |
+|---|---|---|---:|---:|---:|---:|---:|
+| Men | Winner | Verified | 591/818 | 586/818 | 72.2% | 8 / 3 | 0 |
+| Men | Spread | Certified | 112/198 | 100/198 | 56.6% | 33 / 21 | 27 |
+| Men | Spread | Best observed | 693/1189 | 671/1189 | 58.3% | 68 / 46 | 140 |
+| Men | Total | Certified | 108/189 | 99/189 | 57.1% | 49 / 40 | 25 |
+| Men | Total | Best observed | 687/1206 | 680/1206 | 57.0% | 133 / 126 | 158 |
+| Women | Winner | Verified | 160/196 | 156/196 | 81.6% | 4 / 0 | 0 |
+| Women | Spread | Certified | 60/102 | 55/102 | 58.8% | 10 / 5 | 12 |
+| Women | Spread | Best observed | 248/374 | 248/374 | 66.3% | 0 / 0 | 14 |
+| Women | Total | Certified | 43/71 | 40/71 | 60.6% | 5 / 2 | 7 |
+| Women | Total | Best observed | 259/377 | 254/377 | 68.7% | 12 / 7 | 5 |
+| Men | Winner | Provider | 928/1246 | 920/1246 | 74.5% | 10 / 2 | 0 |
+| Men | Spread | Provider | 630/1124 | 618/1124 | 56.0% | 36 / 24 | 157 |
+| Men | Total | Provider | 715/1354 | 707/1354 | 52.8% | 26 / 18 | 233 |
+| Women | Winner | Provider | 156/179 | 153/179 | 87.2% | 3 / 0 | 0 |
+| Women | Spread | Provider | 92/152 | 89/152 | 60.5% | 5 / 2 | 15 |
+| Women | Total | Provider | 149/260 | 144/260 | 57.3% | 7 / 2 | 33 |
 
-| Market | Evidence | Best correct / matched | Kalshi correct / matched | Extra correct for 70% | Example leading policy | Direct / fallback on matched |
-|---|---|---:|---:|---:|---|---:|
-| Winner | Verified native winner | 591/818 (72.2%) | 586/818 | 0 | frontier 7e966dcc62899e3eb61e33ad | 64 / 754 |
-| Winner | Last provider snapshot by T−15 | 927/1,245 (74.5%) | 919/1,245 | 0 | frontier 7e966dcc62899e3eb61e33ad | 76 / 1,169 |
-| Spread | Certified native maximin | 108/198 (54.5%) | 100/198 | 31 | agree with score5 else market | 52 / 146 |
-| Spread | Best observed native at T−15 | 683/1,189 (57.4%) | 671/1,189 | 150 | agree with score5 else market | 90 / 1,099 |
-| Spread | Last provider snapshot by T−15 | 630/1,124 (56.0%) | 618/1,124 | 157 | frozen residual else market | 148 / 976 |
-| Total | Certified native maximin | 108/189 (57.1%) | 99/189 | 25 | earlier date score shrink10 | 189 / 0 |
-| Total | Best observed native at T−15 | 687/1,206 (57.0%) | 680/1,206 | 158 | score residuals nearest160 | 620 / 586 |
-| Total | Last provider snapshot by T−15 | 713/1,353 (52.7%) | 707/1,353 | 235 | prior two paired | 26 / 1,327 |
-
-## Women
-
-| Market | Evidence | Best correct / matched | Kalshi correct / matched | Extra correct for 70% | Example leading policy | Direct / fallback on matched |
-|---|---|---:|---:|---:|---|---:|
-| Winner | Verified native winner | 160/196 (81.6%) | 156/196 | 0 | frontier be02abd0dc0a0d2da88a0f19 | 43 / 153 |
-| Winner | Last provider snapshot by T−15 | 156/179 (87.2%) | 153/179 | 0 | prior four attack | 9 / 170 |
-| Spread | Certified native maximin | 60/102 (58.8%) | 55/102 | 12 | issued else market | 36 / 66 |
-| Spread | Best observed native at T−15 | 248/374 (66.3%) | 248/374 | 14 | T15 shorter native | 374 / 0 |
-| Spread | Last provider snapshot by T−15 | 92/152 (60.5%) | 89/152 | 15 | frontier be02abd0dc0a0d2da88a0f19 | 16 / 136 |
-| Total | Certified native maximin | 43/71 (60.6%) | 40/71 | 7 | issued else market | 23 / 48 |
-| Total | Best observed native at T−15 | 259/377 (68.7%) | 254/377 | 5 | issued else market | 134 / 243 |
-| Total | Last provider snapshot by T−15 | 149/260 (57.3%) | 144/260 | 33 | frontier 4f5f7869229cc68a0a3fecc5  integer residual | 21 / 239 |
-
-[All tied leaders and direct supports](best-observed.json) · [Game-level coverage and original forecasts](README.md)
-
-For the policy displayed in each row, the direct and fallback counts partition exactly the graded matched cohort. A direct call by the shorter-price policy itself uses the Kalshi control. The 2026–27 comparisons are selection-exposed. Certified describes the contract and price evidence. A two-season canonical champion remains unproven.
+[Direct and fallback calls, eligible populations, and target gaps](paired-validation-dec07/leaders.csv) · [Every matching contract](paired-validation-dec07/cohorts.csv.gz) · [Every missing game and input](paired-validation-dec07/missing-games.csv.gz) · [Full current-season scorecards](paired-validation-dec07/README.md)

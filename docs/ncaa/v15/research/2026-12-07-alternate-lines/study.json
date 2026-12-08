@@ -1,0 +1,60 @@
+{
+  "candidate_order": [
+    "fixed_curve",
+    "adaptive_curve",
+    "half_fixed_market",
+    "half_adaptive_market",
+    "deployed_mix_calibrated__else_curve",
+    "deployed_mix_calibrated__else_half_curve",
+    "deployed_mix_calibrated__curve_confirms",
+    "deployed_mix_point__else_curve",
+    "deployed_mix_point__else_half_curve",
+    "deployed_mix_point__curve_confirms",
+    "equal_mix_calibrated__else_curve",
+    "equal_mix_calibrated__else_half_curve",
+    "equal_mix_calibrated__curve_confirms",
+    "component_1_calibrated__else_curve",
+    "component_1_calibrated__else_half_curve",
+    "component_1_calibrated__curve_confirms",
+    "component_1_point__else_curve",
+    "component_1_point__else_half_curve",
+    "component_1_point__curve_confirms",
+    "component_2_calibrated__else_curve",
+    "component_2_calibrated__else_half_curve",
+    "component_2_calibrated__curve_confirms",
+    "component_2_point__else_curve",
+    "component_2_point__else_half_curve",
+    "component_2_point__curve_confirms",
+    "agree_with_score5_else_market__else_curve",
+    "agree_with_score5_else_market__else_half_curve",
+    "agree_with_score5_else_market__curve_confirms",
+    "two_point_gate_else_market__else_curve",
+    "two_point_gate_else_market__else_half_curve",
+    "two_point_gate_else_market__curve_confirms",
+    "prior_four_paired__else_curve",
+    "prior_four_paired__else_half_curve",
+    "prior_four_paired__curve_confirms"
+  ],
+  "leagues": {
+    "ncaam": {
+      "prior_recaps": 125,
+      "margin_scale": 10.01263149289521,
+      "total_scale": 10.922870719522049,
+      "targets": 7324,
+      "ungraded": 8788,
+      "cards": 272,
+      "decisions": 249016,
+      "verified_receipts": 1998
+    },
+    "ncaaw": {
+      "prior_recaps": 114,
+      "margin_scale": 15.474066852656234,
+      "total_scale": 11.833109946148886,
+      "targets": 1711,
+      "ungraded": 13985,
+      "cards": 272,
+      "decisions": 58174,
+      "verified_receipts": 502
+    }
+  }
+}

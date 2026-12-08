@@ -1,0 +1,21 @@
+{
+  "cells": 2624,
+  "commit_mismatch_pairs": 656,
+  "direct_game_appearances": 0,
+  "distinct_game_market_evidence_rows": 0,
+  "feature_arms": 20,
+  "feature_higher": 0,
+  "feature_lower": 0,
+  "league": "ncaaw",
+  "owner_archive_sha256": "8428af693b82452862f5d099ea7bb08d6f5e881a265a9e4deef42e95eb2970e0",
+  "owner_run": "20261208T041956517826Z",
+  "pairs": 656,
+  "prediction_pack_sha256": "87c13632fb9ac65bca8ab36759dca430b09e0fdcccdb4ab9068467643c4af2c0",
+  "receipt_sha256": "9b53cb4bd6a9eee73ad2de5931adc0e277eb2df7297e25d56ba838a91c37eba9",
+  "reconciled_individual_scorecards": 2781,
+  "registered_commit": "9088337de87a56ee067f0cae410398a3711573ae",
+  "supported_cells": 0,
+  "tied": 0,
+  "unique_games": 0,
+  "zero_support_cells": 2624
+}

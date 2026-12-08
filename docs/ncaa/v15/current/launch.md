@@ -1,24 +1,26 @@
-# Shared NCAA V15 owner release
+# Launch the shared NCAA V15 owner
 
-The installed release passed all seven SageMaker qualification scenarios and 18 function tests. Its executable is 2,133,876 bytes. SHA-256 is `3510439435faaca20ecf91bb4161b1b59d36f9ae723a72f4878046ca9d9c38a1`.
-
-The owner can start this exact release from any directory in the project Space. The shell verifies the Python launcher, which checks the executable bytes before use and can restore a missing or damaged local executable from its verified durable copy.
+Run this command from any directory in the NCAA SageMaker Space. The installed launcher verifies the executable, starts both divisions and exits after processing available work.
 
 ```bash
-bash "$HOME/sports-edge-lab/projects/ncaa_basketball/releases/v15_t15_maximin/3510439435faaca20ecf91bb4161b1b59d36f9ae723a72f4878046ca9d9c38a1/RUN_VERIFIED.sh"
+bash ~/sports-edge-lab/projects/ncaa_basketball/releases/v15_t15_maximin/RUN_CURRENT_V15.sh
 ```
 
-The combined owner enforces a shared ceiling of 42 workers, 24 hours and $200. It preserves an existing league’s owner lock and continues with the available division. A cold combined launch, warm combined launch, interrupted and resumed launches, both single-division launches and an isolated production-sized replay all passed. The full-size rehearsal restored 89,801 men’s and 66,128 women’s source members and reused all 2,739 priced acquisition tasks. The genuine owner-run exports were separately published using the repaired repository identity. [Release evidence](release.json) · [Latest production returns](recovery.md).
+The qualified executable is 2,136,481 bytes. Its SHA-256 is `dcab038cfa16486a705c1395c9da27ddd9903a7b2a59145d0bc8107d6542b03f`. To check the installed release without starting a main run, add `--verify-only`. The separate pinned download launcher can restore the executable on a fresh project Space using the project’s private release store.
 
-| Stage | Work shown in the terminal |
-|---:|---|
-| 1/8 | Check release integrity, locks, shared worker limit and cost budget |
-| 2/8 | Restore signed returns and check source-cache members |
-| 3/8 | Recover original forecasts and model receipts |
-| 4/8 | Reconcile official fixtures, scores and original issues |
-| 5/8 | Reprice saved forecasts, publish available pregame prices and recover historical alternate menus |
-| 6/8 | Compare matched native and provider grades, saved components, calibrations and challengers |
-| 7/8 | Save the independent men’s and women’s boards and coverage |
-| 8/8 | Verify immutable returns and delivery |
+All seven SageMaker scenarios passed, including cold and warm combined starts, interruption, resume, men only, women only and a production-sized combined replay. A separate read-only restore used the latest signed production checkpoints and verified 89,914 source files for men and 66,147 for women. Counts were 6,087 men’s and 5,786 women’s fixtures, including 2,014 and 1,962 completed games. The owner controls the next main launch. [Release and qualification evidence](release.json)
 
-Each division reports its stage and substage, processed/total, remaining, new, reused, failed, deferred, active workers, queue and ETA on transitions and on a 12-second heartbeat. Deferred work stays in the remaining count. The owner exits when available work finishes without scheduling a future market check.
+| Stage | Work reported by each division |
+|---|---|
+| 1/8 | Check release identity, locks, worker limits and compute budget |
+| 2/8 | Restore signed return members, source files and completed tasks |
+| 3/8 | Recover saved forecasts, fitted models and original issue times |
+| 4/8 | Reconcile official fixtures, score clocks and authenticated schedule witnesses |
+| 5/8 | Replay cached menus, refresh current picks and recover eligible historical alternate lines |
+| 6/8 | Validate forecasts and challengers against Kalshi on matched games and contracts |
+| 7/8 | Finalize scores, back up sources, verify the immutable return and deliver public files to GitHub |
+| 8/8 | Verify the owner pointer and reconstruct return contents in qualification |
+
+Each heartbeat shows the stage and substage, processed/total, remaining, new and reused items, failures, deferrals, active workers and ETA. The combined job shares 42 workers and a ceiling of 24 hours and $200. Successful delivery links each signed edition to its daily boards, season ledger and scorecard. [Men’s latest completed owner return](ncaam/latest-owner.md) · [Women’s latest completed owner return](ncaaw/latest-owner.md)
+
+The accompanying 34-recipe comparison combines alternate-line probabilities, archived model votes and Kalshi fallback policies. Its 544 scorecards and per-game decisions are retrospective validation. The live forecast still uses its previously issued policy and clocks. The research supplement preserves the frozen registration, code, matched controls, missing inputs and outcomes for independent replay. [Alternate-line and model-vote study](../research/2026-12-07-alternate-lines/) · [Paired validation and matched controls](paired-validation-dec07/README.md) · [Best-observed comparisons](best-observed.md)
