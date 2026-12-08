@@ -27,9 +27,11 @@ No FBS-involved game is scheduled for 2026-12-08.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 08:56:39 PST, issued Dec 08 08:57:20 PST | Army +1.5 51.2% · quoted Dec 08 08:56:39 PST, issued Dec 08 08:57:20 PST | Over 37.5 81.9% · quoted Dec 08 08:56:39 PST, issued Dec 08 08:57:20 PST | The Odds API / Kalshi |
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 08:56:39 PST, issued Dec 08 08:57:20 PST | No verified issue | No verified issue | The Odds API / Kalshi |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 08:56:39 PST, issued Dec 08 08:57:20 PST | No verified issue | No verified issue | The Odds API / Kalshi |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 09:09:49 PST, issued Dec 08 09:12:07 PST | Army +1.5 51.2% · quoted Dec 08 09:09:49 PST, issued Dec 08 09:12:07 PST | Over 37.5 81.9% · quoted Dec 08 09:09:49 PST, issued Dec 08 09:12:07 PST | The Odds API / Kalshi |
+| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 09:09:49 PST, issued Dec 08 09:12:07 PST | No verified issue | No verified issue | The Odds API / Kalshi |
+| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 09:09:49 PST, issued Dec 08 09:12:07 PST | No verified issue | No verified issue | The Odds API / Kalshi |
+
+[Current subscription picks and all remaining fixtures](forward/20261208T171207Z/README.md)
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
