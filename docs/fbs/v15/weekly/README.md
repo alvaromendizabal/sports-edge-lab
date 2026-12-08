@@ -1,6 +1,6 @@
 # 2026 FBS weekly board
 
-**949 FBS-involved fixtures · 901 completed.** The Odds API’s latest Kalshi menu check was Dec 8, 13:19:28 PT. All dates and kickoffs in these pages are Pacific.
+**949 FBS-involved fixtures · 901 completed.** The Odds API’s latest Kalshi menu check was Dec 8, 14:09:02 PT. All dates and kickoffs in these pages are Pacific.
 
 | Market | Named model | Correct / graded | Accuracy | Fixed incumbent | Kalshi |
 |---|---|---:|---:|---:|---:|

@@ -13,14 +13,14 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 
 | Game and kickoff | Final score or status | Reviewed spread-model points and earlier forecast | Winner pick | Signed spread pick | Total pick |
 |---|---|---|---|---|---|
-| East Carolina vs. South Carolina · JLab Birmingham Bowl · Dec 29, 11:00:00 PT | Scheduled | East Carolina 24.1 · South Carolina 29.9 · <details><summary>Earlier score forecast</summary>East Carolina 23.0 · South Carolina 23.7 · East Carolina 53.7% · Earlier score model · V160 eight-game team-score distribution</details> | South Carolina Gamecocks · 80.3% · 1.23× | Pair unavailable | Pair unavailable |
+| East Carolina vs. South Carolina · JLab Birmingham Bowl · Dec 29, 11:00:00 PT | Scheduled | East Carolina 24.1 · South Carolina 29.9 · <details><summary>Earlier score forecast</summary>East Carolina 23.0 · South Carolina 23.7 · East Carolina 53.7% · Earlier score model · V160 eight-game team-score distribution</details> | South Carolina Gamecocks · 79.6% · 1.22× | Pair unavailable | Pair unavailable |
 | Oklahoma State vs. Clemson · Pop-Tarts Bowl · Dec 29, 14:30:00 PT | Scheduled | Oklahoma State 28.5 · Clemson 26.8 · <details><summary>Earlier score forecast</summary>Oklahoma State 29.5 · Clemson 28.4 · Clemson 51.1% · Earlier score model · V160 eight-game team-score distribution</details> | Oklahoma State Cowboys · 54.8% · 1.79× | Pair unavailable | Pair unavailable |
 | Houston vs. Oregon · Valero Alamo Bowl · Dec 29, 18:00:00 PT | Scheduled | Houston 23.9 · Oregon 30.6 · <details><summary>Earlier score forecast</summary>Houston 24.4 · Oregon 27.0 · Houston 53.7% · Earlier score model · V160 eight-game team-score distribution</details> | Oregon Ducks · 61.7% · 1.59× | Pair unavailable | Pair unavailable |
 | Louisville vs. Auburn · TaxSlayer Gator Bowl · Dec 30, 08:30:00 PT | Scheduled | Louisville 27.4 · Auburn 27.5 · <details><summary>Earlier score forecast</summary>Louisville 28.9 · Auburn 25.3 · Louisville 53.7% · Earlier score model · V160 eight-game team-score distribution</details> | Auburn Tigers · 72.6% · 1.35× | Pair unavailable | Pair unavailable |
-| Penn State vs. Kentucky · Liberty Mutual Music City Bowl · Dec 30, 12:00:00 PT | Scheduled | Penn State 26.9 · Kentucky 27.2 · <details><summary>Earlier score forecast</summary>Penn State 25.3 · Kentucky 24.4 · Kentucky 55.8% · Earlier score model · V160 eight-game team-score distribution</details> | Kentucky Wildcats · 58.0% · 1.69× | Pair unavailable | Pair unavailable |
+| Penn State vs. Kentucky · Liberty Mutual Music City Bowl · Dec 30, 12:00:00 PT | Scheduled | Penn State 26.9 · Kentucky 27.2 · <details><summary>Earlier score forecast</summary>Penn State 25.3 · Kentucky 24.4 · Kentucky 55.8% · Earlier score model · V160 eight-game team-score distribution</details> | Kentucky Wildcats · 58.8% · 1.67× | Pair unavailable | Pair unavailable |
 | TBD vs. Utah · College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl · Dec 30, 16:30:00 PT | Open CFP slot | Awaiting named teams | Awaiting teams | Awaiting teams | Awaiting teams |
 | Florida vs. Nebraska · ReliaQuest Bowl · Dec 31, 09:00:00 PT | Scheduled | Florida 26.8 · Nebraska 27.3 · <details><summary>Earlier score forecast</summary>Florida 21.0 · Nebraska 24.6 · Florida 53.7% · Earlier score model · V160 eight-game team-score distribution</details> | Florida Gators · 58.5% · 1.69× | Pair unavailable | Pair unavailable |
-| SMU vs. UCLA · Old El Paso Sun Bowl · Dec 31, 11:00:00 PT | Scheduled | SMU 27.6 · UCLA 26.9 · <details><summary>Earlier score forecast</summary>SMU 22.9 · UCLA 24.9 · UCLA 60.6% · Earlier score model · V160 eight-game team-score distribution</details> | UCLA Bruins · 63.7% · 1.54× | Pair unavailable | Pair unavailable |
+| SMU vs. UCLA · Old El Paso Sun Bowl · Dec 31, 11:00:00 PT | Scheduled | SMU 27.6 · UCLA 26.9 · <details><summary>Earlier score forecast</summary>SMU 22.9 · UCLA 24.9 · UCLA 60.6% · Earlier score model · V160 eight-game team-score distribution</details> | UCLA Bruins · 64.0% · 1.52× | Pair unavailable | Pair unavailable |
 | USC vs. Ole Miss · Las Vegas Bowl · Dec 31, 12:45:00 PT | Scheduled | USC 24.7 · Ole Miss 30.1 · <details><summary>Earlier score forecast</summary>USC 24.0 · Ole Miss 28.6 · Ole Miss 51.1% · Earlier score model · V160 eight-game team-score distribution</details> | USC Trojans · 50.5% · 1.92× | Pair unavailable | Pair unavailable |
 | Baylor vs. Missouri · Kinder&#x27;s Texas Bowl · Dec 31, 16:30:00 PT | Scheduled | Baylor 26.3 · Missouri 27.9 · <details><summary>Earlier score forecast</summary>Baylor 25.2 · Missouri 25.0 · Missouri 55.8% · Earlier score model · V160 eight-game team-score distribution</details> | Missouri Tigers · 55.4% · 1.75× | Pair unavailable | Pair unavailable |
 | TBD vs. Notre Dame · College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic · Jan 1, 09:00:00 PT | Open CFP slot | Awaiting named teams | Awaiting teams | Awaiting teams | Awaiting teams |
@@ -36,42 +36,42 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 | Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
 |---|---|---|---|---|---|
 | East Carolina vs. South Carolina | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| East Carolina vs. South Carolina | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| East Carolina vs. South Carolina | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | East Carolina vs. South Carolina | Spread | — | — | — | no reported pair |
 | East Carolina vs. South Carolina | Total | — | — | — | no reported pair |
 | Oklahoma State vs. Clemson | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Oklahoma State vs. Clemson | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Oklahoma State vs. Clemson | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Oklahoma State vs. Clemson | Spread | — | — | — | no reported pair |
 | Oklahoma State vs. Clemson | Total | — | — | — | no reported pair |
 | Houston vs. Oregon | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Houston vs. Oregon | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Houston vs. Oregon | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Houston vs. Oregon | Spread | — | — | — | no reported pair |
 | Houston vs. Oregon | Total | — | — | — | no reported pair |
 | Louisville vs. Auburn | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Louisville vs. Auburn | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Louisville vs. Auburn | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Louisville vs. Auburn | Spread | — | — | — | no reported pair |
 | Louisville vs. Auburn | Total | — | — | — | no reported pair |
 | Penn State vs. Kentucky | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Penn State vs. Kentucky | Winner | forecast-only preseason stack | Dec 8, 12:36:32 PT | Dec 8, 13:40:03 PT | last known pair |
+| Penn State vs. Kentucky | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Penn State vs. Kentucky | Spread | — | — | — | no reported pair |
 | Penn State vs. Kentucky | Total | — | — | — | no reported pair |
 | TBD vs. Utah | Winner | — | — | — | awaiting participants |
 | TBD vs. Utah | Spread | — | — | — | awaiting participants |
 | TBD vs. Utah | Total | — | — | — | awaiting participants |
 | Florida vs. Nebraska | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Florida vs. Nebraska | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Florida vs. Nebraska | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Florida vs. Nebraska | Spread | — | — | — | no reported pair |
 | Florida vs. Nebraska | Total | — | — | — | no reported pair |
 | SMU vs. UCLA | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| SMU vs. UCLA | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| SMU vs. UCLA | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | SMU vs. UCLA | Spread | — | — | — | no reported pair |
 | SMU vs. UCLA | Total | — | — | — | no reported pair |
 | USC vs. Ole Miss | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| USC vs. Ole Miss | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| USC vs. Ole Miss | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | USC vs. Ole Miss | Spread | — | — | — | no reported pair |
 | USC vs. Ole Miss | Total | — | — | — | no reported pair |
 | Baylor vs. Missouri | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Baylor vs. Missouri | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Baylor vs. Missouri | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Baylor vs. Missouri | Spread | — | — | — | no reported pair |
 | Baylor vs. Missouri | Total | — | — | — | no reported pair |
 | TBD vs. Notre Dame | Winner | — | — | — | awaiting participants |
@@ -84,19 +84,19 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 | TBD vs. Wake Forest | Spread | — | — | — | awaiting participants |
 | TBD vs. Wake Forest | Total | — | — | — | awaiting participants |
 | Oklahoma vs. Wisconsin | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Oklahoma vs. Wisconsin | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Oklahoma vs. Wisconsin | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Oklahoma vs. Wisconsin | Spread | — | — | — | no reported pair |
 | Oklahoma vs. Wisconsin | Total | — | — | — | no reported pair |
 | Memphis vs. Louisiana Tech | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Memphis vs. Louisiana Tech | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Memphis vs. Louisiana Tech | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Memphis vs. Louisiana Tech | Spread | — | — | — | no reported pair |
 | Memphis vs. Louisiana Tech | Total | — | — | — | no reported pair |
 | Ohio vs. North Dakota State | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Ohio vs. North Dakota State | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Ohio vs. North Dakota State | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Ohio vs. North Dakota State | Spread | — | — | — | no reported pair |
 | Ohio vs. North Dakota State | Total | — | — | — | no reported pair |
 | Iowa State vs. LSU | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Iowa State vs. LSU | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Iowa State vs. LSU | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Iowa State vs. LSU | Spread | — | — | — | no reported pair |
 | Iowa State vs. LSU | Total | — | — | — | no reported pair |
 

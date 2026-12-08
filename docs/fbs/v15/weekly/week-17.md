@@ -35,67 +35,67 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 | Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
 |---|---|---|---|---|---|
 | Delaware vs. Miami (OH) | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Delaware vs. Miami (OH) | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Delaware vs. Miami (OH) | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | Delaware vs. Miami (OH) | Spread | — | — | — | no reported pair |
 | Delaware vs. Miami (OH) | Total | — | — | — | no reported pair |
 | Toledo vs. Georgia Southern | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Toledo vs. Georgia Southern | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Toledo vs. Georgia Southern | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | Toledo vs. Georgia Southern | Spread | — | — | — | no reported pair |
 | Toledo vs. Georgia Southern | Total | — | — | — | no reported pair |
 | Arizona State vs. Washington | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Arizona State vs. Washington | Winner | forecast-only preseason stack | Dec 8, 11:44:26 PT | Dec 8, 13:40:03 PT | last known pair |
+| Arizona State vs. Washington | Winner | forecast-only preseason stack | Dec 8, 11:44:26 PT | Dec 8, 14:09:19 PT | last known pair |
 | Arizona State vs. Washington | Spread | — | — | — | no reported pair |
 | Arizona State vs. Washington | Total | — | — | — | no reported pair |
 | Louisiana vs. Jacksonville State | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Louisiana vs. Jacksonville State | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Louisiana vs. Jacksonville State | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | Louisiana vs. Jacksonville State | Spread | — | — | — | no reported pair |
 | Louisiana vs. Jacksonville State | Total | — | — | — | no reported pair |
 | UTSA vs. Air Force | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| UTSA vs. Air Force | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| UTSA vs. Air Force | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | UTSA vs. Air Force | Spread | — | — | — | no reported pair |
 | UTSA vs. Air Force | Total | — | — | — | no reported pair |
 | Stanford vs. Oregon State | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Stanford vs. Oregon State | Winner | forecast-only preseason stack | Dec 8, 09:05:32 PT | Dec 8, 13:40:03 PT | last known pair |
+| Stanford vs. Oregon State | Winner | forecast-only preseason stack | Dec 8, 09:05:32 PT | Dec 8, 14:09:19 PT | last known pair |
 | Stanford vs. Oregon State | Spread | — | — | — | no reported pair |
 | Stanford vs. Oregon State | Total | — | — | — | no reported pair |
 | Liberty vs. New Mexico | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Liberty vs. New Mexico | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Liberty vs. New Mexico | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | Liberty vs. New Mexico | Spread | — | — | — | no reported pair |
 | Liberty vs. New Mexico | Total | — | — | — | no reported pair |
 | Wyoming vs. Tulane | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Wyoming vs. Tulane | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Wyoming vs. Tulane | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | Wyoming vs. Tulane | Spread | — | — | — | no reported pair |
 | Wyoming vs. Tulane | Total | — | — | — | no reported pair |
 | San Diego State vs. UNLV | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| San Diego State vs. UNLV | Winner | forecast-only preseason stack | Dec 8, 05:45:16 PT | Dec 8, 13:40:03 PT | last known pair |
+| San Diego State vs. UNLV | Winner | forecast-only preseason stack | Dec 8, 05:45:16 PT | Dec 8, 14:09:19 PT | last known pair |
 | San Diego State vs. UNLV | Spread | — | — | — | no reported pair |
 | San Diego State vs. UNLV | Total | — | — | — | no reported pair |
 | Virginia vs. Northwestern | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Virginia vs. Northwestern | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Virginia vs. Northwestern | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | Virginia vs. Northwestern | Spread | — | — | — | no reported pair |
 | Virginia vs. Northwestern | Total | — | — | — | no reported pair |
 | James Madison vs. Pittsburgh | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| James Madison vs. Pittsburgh | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| James Madison vs. Pittsburgh | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | James Madison vs. Pittsburgh | Spread | — | — | — | no reported pair |
 | James Madison vs. Pittsburgh | Total | — | — | — | no reported pair |
 | Illinois vs. North Carolina | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Illinois vs. North Carolina | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Illinois vs. North Carolina | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | Illinois vs. North Carolina | Spread | — | — | — | no reported pair |
 | Illinois vs. North Carolina | Total | — | — | — | no reported pair |
 | Marshall vs. Central Michigan | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Marshall vs. Central Michigan | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Marshall vs. Central Michigan | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | Marshall vs. Central Michigan | Spread | — | — | — | no reported pair |
 | Marshall vs. Central Michigan | Total | — | — | — | no reported pair |
 | Minnesota vs. UCF | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Minnesota vs. UCF | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Minnesota vs. UCF | Winner | forecast-only preseason stack | Dec 8, 14:08:34 PT | Dec 8, 14:09:19 PT | live pair |
 | Minnesota vs. UCF | Spread | — | — | — | no reported pair |
 | Minnesota vs. UCF | Total | — | — | — | no reported pair |
 | Army vs. Virginia Tech | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Army vs. Virginia Tech | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Army vs. Virginia Tech | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Army vs. Virginia Tech | Spread | — | — | — | no reported pair |
 | Army vs. Virginia Tech | Total | — | — | — | no reported pair |
 | Duke vs. Arizona | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Duke vs. Arizona | Winner | forecast-only preseason stack | Dec 8, 13:19:26 PT | Dec 8, 13:40:03 PT | live pair |
+| Duke vs. Arizona | Winner | forecast-only preseason stack | Dec 8, 14:08:35 PT | Dec 8, 14:09:19 PT | live pair |
 | Duke vs. Arizona | Spread | — | — | — | no reported pair |
 | Duke vs. Arizona | Total | — | — | — | no reported pair |
 
