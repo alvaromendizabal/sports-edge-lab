@@ -1,0 +1,3 @@
+# Secondary game-end evidence
+
+Use ESPN's timestamped End of Game play only where the final action, both teams and both final point totals match the NBA census. Use a dated official final-score capture where it gives earlier evidence. This supplementary comparison keeps its source identity apart from the official NBA and the archived venue-settlement policies. Apply the same fixed score projection, paired-score probability, median, score direction and matched fallback as registered in the primary audit. The exchange-source winner maximum was already known when this separate sensitivity was registered. No ESPN price is used.
