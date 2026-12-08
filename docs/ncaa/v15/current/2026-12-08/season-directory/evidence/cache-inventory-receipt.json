@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-12-08T16:59:50.085335+00:00",
+  "earlier_targeted_rows": 9,
+  "incremental_cache_candidate_rows": 1007,
+  "historical_receipts": {
+    "ncaam": 2136,
+    "ncaaw": 854
+  },
+  "unique_responses": {
+    "ncaam": 2136,
+    "ncaaw": 853
+  },
+  "cache_validation_receipt_sha256": "5f38f528f90536fcebdc1bdf9f2e5cee6d01dcb574218d9488d480e254cea98a",
+  "search_receipt_sha256": "60b323e417a1b1dc716ee9399746b98a5e2d8520b7b6d7c6041f2a22290f0396",
+  "additional_requests": 0,
+  "reconciled_counts": {
+    "ncaam": {
+      "winner": {
+        "unavailable": 164,
+        "provider_observed": 175
+      },
+      "spread": {
+        "provider_observed": 165,
+        "unavailable": 17
+      },
+      "total": {
+        "provider_observed": 191,
+        "unavailable": 18
+      }
+    },
+    "ncaaw": {
+      "winner": {
+        "unavailable": 131,
+        "provider_observed": 42
+      },
+      "spread": {
+        "provider_observed": 40,
+        "unavailable": 3
+      },
+      "total": {
+        "provider_observed": 54,
+        "unavailable": 7
+      }
+    }
+  }
+}
