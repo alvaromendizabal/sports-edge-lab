@@ -1,11 +1,19 @@
 # NCAA Division I women · 2026–27
 
-The December 7–14 board covers 279 fixtures, including 261 upcoming at the December 7 issue at 8:29:31 p.m. Pacific. The season ledger covers 5,786 announced fixtures and 1,962 finals.
+The 10:30 p.m. Pacific issue on December 7 covers every fixture from December 7 through December 14. The [eight-day board](picks-with-times.md) gives the winner, spread and total for each fixture with the quote and original issue times, gross payout where priced, and the specific missing input for each unavailable market.
 
-The Odds API marked its women’s NCAA feed inactive. Its event and Kalshi bulk searches each returned an empty list. Of 261 upcoming games, 68 winners, two spreads and three totals retain a prior priced issue. The other 193 winners have an unpriced forecast.
+The women’s season ledger contains **5,786 announced fixtures and 1,963 finals**. The eight-day board contains 279 games, including 261 upcoming. [Full-season fixture ledger](fixtures.csv.gz) · [Eight-day prices and clocks](week.csv) · [Next calendar week](following-week.csv)
 
-[All picks with quote and issue times](picks-with-times.md) · [Weekly CSV](week.csv) · [Full season](fixtures.csv.gz) · [Following week](following-week.csv)
+| Upcoming market | With a price | With an unpriced forecast | Missing pick |
+|---|---:|---:|---:|
+| Winner | 68 | 193 | 0 |
+| Spread | 2 | 0 | 259 |
+| Total | 3 | 0 | 258 |
 
-[Matched native scorecards](exact-regrade/README.md) · [Earlier provider scorecards](provider-scorecard.md) · [Observed model and Kalshi decisions](provider-validation-rows.csv.gz) · [Every missing provider market](provider-gaps.csv.gz) · [Latest source receipts](../pregame-refresh-dec07-2026.json)
+The women’s Kalshi event catalog and bookmaker-filtered bulk request both returned zero listings. The board retained every verified earlier price and its original clock.
 
-The season and native fixture ledgers include 56 independently verified pregame schedule clocks and raw response hashes. Each affected row specifies the native quote and settlement evidence still needed for a grade.
+All 115 quote and issue clock pairs have numeric gross payouts. This edition recovered 39 older women’s original payouts from signed source records. [Clock and payout audit](../pregame-quote-issue-verification-dec07-2229.csv)
+
+Completed-game validation covers 1,559 verified winner outcomes, 102 certified spreads and 71 certified totals. The wider exact-T−15 observations cover 374 spreads and 377 totals. The separate earlier-provider tier has 630 selected contracts and 5,259 missing game-markets. [Paired controls and policy leaders](../paired-validation-dec07/README.md) · [Exact native scorecards](exact-regrade/README.md) · [Earlier provider scorecards](provider-scorecard.md) · [Every missing provider market](provider-gaps.csv.gz)
+
+[Latest signed owner return](latest-owner.md) · [Launch command and progress stages](../launch.md)

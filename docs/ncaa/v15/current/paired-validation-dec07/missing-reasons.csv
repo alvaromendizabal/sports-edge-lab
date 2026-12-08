@@ -1,0 +1,90 @@
+division,market,evidence,specific_missing_input,finals
+ncaam,spread,certified,Verified pregame schedule. A complete native strike menu and executable opposing quotes at T−15 and settlement of the identified contract remain to be verified.,140
+ncaam,spread,certified,Winner outcome verified. Same-contract two-sided Kalshi control at the scheduled cutoff is missing.,1
+ncaam,spread,certified,as-of schedule witness missing,559
+ncaam,spread,certified,known native event and schedule; paired ask recovery deferred,44
+ncaam,spread,certified,market-wide choice unresolved,991
+ncaam,spread,certified,native event/menu mapping unavailable,68
+ncaam,spread,certified,no verified two-sided cutoff quote,12
+ncaam,spread,certified,unknown tip time,1
+ncaam,spread,observed,Verified pregame schedule. executable opposing quotes at T−15 and settlement of the identified contract remain to be verified.,140
+ncaam,spread,observed,Winner outcome verified. Same-contract two-sided Kalshi control at the scheduled cutoff is missing.,1
+ncaam,spread,observed,as-of schedule witness missing,559
+ncaam,spread,observed,known native event and schedule; paired ask recovery deferred,44
+ncaam,spread,observed,native event/menu mapping unavailable,68
+ncaam,spread,observed,no verified two-sided cutoff quote,12
+ncaam,spread,observed,unknown tip time,1
+ncaam,spread,provider_observed,"The matched event and bulk responses contained no opposing spread pair, including alternate spreads, in the latest eligible snapshot.",1
+ncaam,spread,provider_observed,as-of schedule witness missing,6
+ncaam,spread,provider_observed,equal payout with unresolved native NO orientation,9
+ncaam,spread,provider_observed,no verified opposing pair in the latest provider snapshot,255
+ncaam,spread,provider_observed,provider event or exact two-team identity unverified,614
+ncaam,spread,provider_observed,scheduled tip or pregame schedule witness missing,1
+ncaam,total,certified,Verified pregame schedule. A complete native strike menu and executable opposing quotes at T−15 and settlement of the identified contract remain to be verified.,140
+ncaam,total,certified,Winner outcome verified. Same-contract two-sided Kalshi control at the scheduled cutoff is missing.,1
+ncaam,total,certified,as-of schedule witness missing,559
+ncaam,total,certified,market-wide choice unresolved,1017
+ncaam,total,certified,native event/menu mapping unavailable,57
+ncaam,total,certified,no verified two-sided cutoff quote,50
+ncaam,total,certified,unknown tip time,1
+ncaam,total,observed,Verified pregame schedule. executable opposing quotes at T−15 and settlement of the identified contract remain to be verified.,140
+ncaam,total,observed,Winner outcome verified. Same-contract two-sided Kalshi control at the scheduled cutoff is missing.,1
+ncaam,total,observed,as-of schedule witness missing,559
+ncaam,total,observed,native event/menu mapping unavailable,57
+ncaam,total,observed,no verified two-sided cutoff quote,50
+ncaam,total,observed,unknown tip time,1
+ncaam,total,provider_observed,as-of schedule witness missing,5
+ncaam,total,provider_observed,equal payout with unresolved native NO orientation,26
+ncaam,total,provider_observed,no verified opposing pair in the latest provider snapshot,9
+ncaam,total,provider_observed,provider event or exact two-team identity unverified,614
+ncaam,total,provider_observed,scheduled tip or pregame schedule witness missing,1
+ncaam,winner,provider_observed,Schedule and provider event verified. No eligible two-sided winner price on the latest provider snapshot at or before cutoff.,14
+ncaam,winner,provider_observed,as-of schedule witness missing,5
+ncaam,winner,provider_observed,equal payout with unresolved native NO orientation,4
+ncaam,winner,provider_observed,no consistent named winner price at the latest market clock,9
+ncaam,winner,provider_observed,no verified provider historical selection in the signed return,116
+ncaam,winner,provider_observed,provider event or exact two-team identity unverified,614
+ncaam,winner,provider_observed,scheduled tip or pregame schedule witness missing,1
+ncaam,winner,verified,Winner outcome verified. Same-contract two-sided Kalshi control at the scheduled cutoff is missing.,731
+ncaam,winner,verified,native and official settlement not jointly verified,12
+ncaam,winner,verified,native winner identity missing,452
+ncaam,winner,verified,unknown tip time,1
+ncaaw,spread,certified,Verified pregame schedule. A complete native strike menu and executable opposing quotes at T−15 and settlement of the identified contract remain to be verified.,56
+ncaaw,spread,certified,as-of schedule witness missing,1448
+ncaaw,spread,certified,known native event and schedule; paired ask recovery deferred,5
+ncaaw,spread,certified,market-wide choice unresolved,272
+ncaaw,spread,certified,native event/menu mapping unavailable,46
+ncaaw,spread,certified,no verified two-sided cutoff quote,34
+ncaaw,spread,observed,Verified pregame schedule. executable opposing quotes at T−15 and settlement of the identified contract remain to be verified.,56
+ncaaw,spread,observed,as-of schedule witness missing,1448
+ncaaw,spread,observed,known native event and schedule; paired ask recovery deferred,5
+ncaaw,spread,observed,native event/menu mapping unavailable,46
+ncaaw,spread,observed,no verified two-sided cutoff quote,34
+ncaaw,spread,provider_observed,as-of schedule witness missing,4
+ncaaw,spread,provider_observed,equal payout with unresolved native NO orientation,5
+ncaaw,spread,provider_observed,no verified opposing pair in the latest provider snapshot,134
+ncaaw,spread,provider_observed,provider event or exact two-team identity unverified,1666
+ncaaw,spread,provider_observed,provider event or exact two-team identity unverified. Both eligible historical catalogs were empty at 2026-12-08T02:00:36Z.,1
+ncaaw,total,certified,Verified pregame schedule. A complete native strike menu and executable opposing quotes at T−15 and settlement of the identified contract remain to be verified.,56
+ncaaw,total,certified,as-of schedule witness missing,1448
+ncaaw,total,certified,market-wide choice unresolved,306
+ncaaw,total,certified,native event/menu mapping unavailable,28
+ncaaw,total,certified,no verified two-sided cutoff quote,54
+ncaaw,total,observed,Verified pregame schedule. executable opposing quotes at T−15 and settlement of the identified contract remain to be verified.,56
+ncaaw,total,observed,as-of schedule witness missing,1448
+ncaaw,total,observed,native event/menu mapping unavailable,28
+ncaaw,total,observed,no verified two-sided cutoff quote,54
+ncaaw,total,provider_observed,as-of schedule witness missing,2
+ncaaw,total,provider_observed,equal payout with unresolved native NO orientation,29
+ncaaw,total,provider_observed,no verified opposing pair in the latest provider snapshot,2
+ncaaw,total,provider_observed,provider event or exact two-team identity unverified,1666
+ncaaw,total,provider_observed,provider event or exact two-team identity unverified. Both eligible historical catalogs were empty at 2026-12-08T02:00:36Z.,1
+ncaaw,winner,provider_observed,Schedule and provider event verified. No eligible two-sided winner price on the latest provider snapshot at or before cutoff.,24
+ncaaw,winner,provider_observed,as-of schedule witness missing,4
+ncaaw,winner,provider_observed,no consistent named winner price at the latest market clock,2
+ncaaw,winner,provider_observed,no verified provider historical selection in the signed return,86
+ncaaw,winner,provider_observed,provider event or exact two-team identity unverified,1666
+ncaaw,winner,provider_observed,provider event or exact two-team identity unverified. Both eligible historical catalogs were empty at 2026-12-08T02:00:36Z.,1
+ncaaw,winner,verified,Winner outcome verified. Same-contract two-sided Kalshi control at the scheduled cutoff is missing.,1363
+ncaaw,winner,verified,native and official settlement not jointly verified,11
+ncaaw,winner,verified,native winner identity missing,393

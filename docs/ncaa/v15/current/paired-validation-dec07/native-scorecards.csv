@@ -1,11 +1,11 @@
-division,market,evidence,finals,graded_targets,best_correct,matched,kalshi_correct,model_only_correct,kalshi_only_correct,direct_matched,fallback_matched,additional_correct_for_70,accuracy_pct,wilson_95_lower_pct,wilson_95_upper_pct
-Men,Winner,Verified,2014,1548,591,818,586,8,3,64,754,0,72.25,69.08,75.21
-Men,Spread,Certified,2014,198,112,198,100,33,21,167,31,27,56.57,49.6,63.28
-Men,Spread,Best observed,2014,1189,693,1189,671,68,46,959,230,140,58.28,55.46,61.06
-Men,Total,Certified,2014,189,108,189,99,49,40,189,0,25,57.14,50.01,63.99
-Men,Total,Best observed,2014,1206,687,1206,680,133,126,620,586,158,56.97,54.15,59.73
-Women,Winner,Verified,1963,1559,160,196,156,4,0,43,153,0,81.63,75.62,86.43
-Women,Spread,Certified,1963,102,61,102,55,12,6,61,41,11,59.8,50.1,68.8
-Women,Spread,Best observed,1963,374,249,374,248,14,13,200,174,13,66.58,61.65,71.17
-Women,Total,Certified,1963,71,43,71,40,5,2,23,48,7,60.56,48.94,71.11
-Women,Total,Best observed,1963,377,259,377,254,12,7,134,243,5,68.7,63.85,73.17
+division,market,evidence,finals,graded_targets,matched,kalshi_correct,model_only_correct,kalshi_only_correct,direct_matched,fallback_matched,accuracy_pct,wilson_95_lower_pct,wilson_95_upper_pct,missing_matched,leader_source,leader_policy,tied_leader_records,best_correct,additional_correct_for_70
+Men,Winner,Verified,2014,1548,818,586,8,3,64,754,72.25,69.08,75.21,1196,Signed forecast archive,frontier_7e966dcc62899e3eb61e33ad,2,591,0
+Men,Spread,Certified,2014,198,198,100,23,10,165,33,57.07,50.11,63.77,1816,NFL and FBS receiving policies,confidence / best_reviewed__curve/0.55/7c56f436d539a4793e4719f7aba7a7c31a666718d2fcd89d64b9a3f2736b085b,1,113,26
+Men,Spread,Best observed,2014,1189,1189,671,68,46,959,230,58.28,55.46,61.06,825,NCAA archived opinions and NFL alternate-line transfer,agree_with_score5_else_market__else_half_curve,1,693,140
+Men,Total,Certified,2014,189,189,99,50,41,189,0,57.14,50.01,63.99,1825,Native policies,earlier_date_score_shrink10,3,108,25
+Men,Total,Best observed,2014,1206,1206,680,8,0,16,1190,57.05,54.24,59.82,808,NFL and FBS receiving policies,confidence / best_reviewed__market/0.505/6c8a36e68df2abbef9ac296bede158f6ef8ede54eb45aa17e63b25218cbccd63,1,688,157
+Women,Winner,Verified,1963,1559,196,156,4,0,43,153,81.63,75.62,86.43,1767,Signed forecast archive,frontier_be02abd0dc0a0d2da88a0f19,2,160,0
+Women,Spread,Certified,1963,102,102,55,12,6,61,41,59.8,50.1,68.8,1861,Nearest-strike and score-tail validation,archived_vote_else_half_neighbors,2,61,11
+Women,Spread,Best observed,1963,374,374,248,8,5,24,350,67.11,62.2,71.68,1589,NFL and FBS receiving policies,confidence / best_reviewed__market/0.55/50493d3d45e76b5d974b529815f627e63fce294f5ddddb6e054adb9a2e6551b4,1,251,11
+Women,Total,Certified,1963,71,71,40,4,0,39,32,61.97,50.34,72.37,1892,NFL and FBS receiving policies,confidence / best_reviewed__stack16/0.6/35cfc8e936681d97fba3341a6455cb0ba0cd9a3a1212cc58bd936126712740c8,4,44,6
+Women,Total,Best observed,1963,377,377,254,12,7,134,243,68.7,63.85,73.17,1586,Native policies,issued_else_market,6,259,5

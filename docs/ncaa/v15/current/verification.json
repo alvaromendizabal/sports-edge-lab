@@ -1,41 +1,58 @@
 {
-  "provider_board_issued_utc": "2026-12-08T05:41:12.253505Z",
-  "verified_edition_commit": "84cbb0a9242a885cbacd5f28fec8f244f4b5bac4",
-  "expected_dated_boards_per_league": 8,
+  "issue_utc": "2026-12-08T06:30:09.709941Z",
+  "board_github_commit": "12e7d6734a8bdf7aa3cd880676fc1e2143a79931",
   "leagues": {
     "ncaam": {
-      "rows": 6087,
+      "fixtures": 6087,
       "finals": 2014,
-      "window": 319,
-      "all_game_markets": {
-        "issue": 426,
-        "paired_quote_issue": 208,
-        "numeric_payout": 160,
-        "gap": 531
-      },
+      "eight_day_games": 319,
+      "issued": 426,
+      "priced": 208,
+      "specific_gaps": 531,
+      "priced_upcoming": 160,
       "sha256": {
-        "fixtures.csv.gz": "a1678ad6bed83e34b629e044bdaceaeca166a6091677b20c0ffde72835a811ed",
-        "following-week.csv": "c3fcbb5c1f8486fa0524a109350154ab736aba9606f74338d3080594fb885495",
-        "week.csv": "da0aa335daf1b8f5671e01076a1ddd4c6a4f9182386e64dba353bec159f7b84b"
+        "fixtures.csv.gz": "d1776161c84ea6520da34f4863c2a37c78699f06fe1ce7ec25952030057a50ca",
+        "week.csv": "a12142eccbe061fd7d68ca5b101618064eb03ee643acc65b315c4f46d1f4df94",
+        "following-week.csv": "6f16168cb385180f6cc6e5a716017d9c7cbda42fed8bca693782546173df5c5b"
       }
     },
     "ncaaw": {
-      "rows": 5786,
+      "fixtures": 5786,
       "finals": 1963,
-      "window": 279,
-      "all_game_markets": {
-        "issue": 316,
-        "paired_quote_issue": 115,
-        "numeric_payout": 76,
-        "gap": 521
-      },
+      "eight_day_games": 279,
+      "issued": 316,
+      "priced": 115,
+      "specific_gaps": 521,
+      "priced_upcoming": 73,
       "sha256": {
-        "fixtures.csv.gz": "98121c43724fd86d02eb75763b796d4ca9b93a4c88abef902532a03ecafd9b55",
-        "following-week.csv": "f23f4a4c0549002c1525e60fb648068ee73b159af6fa968c24e0ef81ca9abbc5",
-        "week.csv": "8a0bf7cdc52e9c33a251a31ca893191509c1eb61a8709e2d1b04d9633dcbc274"
+        "fixtures.csv.gz": "b5f4bf8d9ee923c138d61685e5c9038e4a11b45b7992d4ba820e42fcc7c6b9bb",
+        "week.csv": "82d9c9bc833bfc35370274d26c0513c278e9421d4388fc73856e6b7b02a6cc0a",
+        "following-week.csv": "2f2e22bcbc364cc6df927d7fb8faf2022fcead5154a4f6e2df8c4b77dca173cb"
       }
     }
   },
-  "paired_rows": 9035,
-  "named_paired_gaps": 22781
+  "paired": 9054,
+  "named_missing": 22762,
+  "original_issued_picks_on_completed_games": 104,
+  "as_issued_priced_grades": 90,
+  "live_owner_reader": [
+    {
+      "league": "ncaam",
+      "commit": "2dbf92587755d02675c907ae8a302cbc34f35678",
+      "board_sha256": "a12142eccbe061fd7d68ca5b101618064eb03ee643acc65b315c4f46d1f4df94",
+      "completed_original_decisions": 54,
+      "completed_quote_and_issue_clocks": 48,
+      "completed_numeric_payouts": 48,
+      "upcoming_numeric_payouts": 160
+    },
+    {
+      "league": "ncaaw",
+      "commit": "2dbf92587755d02675c907ae8a302cbc34f35678",
+      "board_sha256": "82d9c9bc833bfc35370274d26c0513c278e9421d4388fc73856e6b7b02a6cc0a",
+      "completed_original_decisions": 50,
+      "completed_quote_and_issue_clocks": 42,
+      "completed_numeric_payouts": 42,
+      "upcoming_numeric_payouts": 73
+    }
+  ]
 }

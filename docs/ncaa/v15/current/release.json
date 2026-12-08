@@ -1,68 +1,13 @@
 {
-  "aws_cli_bootstrap_verified": true,
-  "build_inputs_sha256": "4972674866582a61dba31ec6dba534f30677a945ffd56b1a4157012323a470f9",
-  "bytes": 2194540,
-  "cold_bootstrap_sha256": "624b58ced293b0becef061a9c8de8226346d2d82b7f9fb4a1c33e8ecc9cf3f70",
-  "executable_sha256": "7be0eb8f0ca8ee2aa9ececd3a371e9ec8ea467f0273e4f21dae673b64b9e2af0",
-  "guarded_shell_sha256": "ba6560cf8a694f399a7da992b6ee9c30aa69cadb1aa576e5d3d0cf6ed0763c4f",
-  "latest_public_board_readback": [
-    {
-      "board_sha256": "da0aa335daf1b8f5671e01076a1ddd4c6a4f9182386e64dba353bec159f7b84b",
-      "league": "ncaam",
-      "observed_commit": "b91b76727dc5fed1b1bf371dcec02ec2ad6bbec9",
-      "owner_run": "20261208T053311708984Z",
-      "priced_pregame_issues": {
-        "spread": 30,
-        "total": 43,
-        "winner": 87
-      },
-      "verified_with_previous_owner": 160
-    },
-    {
-      "board_sha256": "8a0bf7cdc52e9c33a251a31ca893191509c1eb61a8709e2d1b04d9633dcbc274",
-      "league": "ncaaw",
-      "observed_commit": "6bd1a8db9afd597c7e5ca85c627406f416e7fdb4",
-      "owner_run": "20261208T053240707589Z",
-      "priced_pregame_issues": {
-        "spread": 2,
-        "total": 3,
-        "winner": 68
-      },
-      "verified_with_previous_owner": 73
-    }
-  ],
-  "launch_proof_sha256": "5cc882c4896277a9eb29ef3c921c5aac3d8080790be12483d869e1bcc0fdb60a",
-  "launcher_sha256": "df5c2d4872c84573eaa3958c2a3cba1c7bea9d1f114c0c8c2d90abbc0579e544",
+  "bytes": 2195637,
+  "executable_sha256": "16016bb0fddb8ca724613387ecb419f192301fcda46ff8619840f20ba1e3943c",
+  "parent_sha256": "7be0eb8f0ca8ee2aa9ececd3a371e9ec8ea467f0273e4f21dae673b64b9e2af0",
+  "launcher_sha256": "44d48409e77678a16fd38076e9189f7f84dceb3c0c9d8141f9f7f90a98d868b0",
+  "cold_bootstrap_sha256": "02629239bc84efe2a9c8403cf9e40cd87b1cef24c2af3eb2ce72903bfcb01ee9",
+  "qualification_sha256": "04218d93334f6435f23ebe530c26db7099f0cf49e28113b7e9cba12445f4ce78",
+  "guarded_shell_sha256": "0c17810eabe95ca80b717ecb990c643439b1450b189490eb3a8a62ad13ad72bf",
+  "build_inputs_sha256": "da8f9ce9ca1fe0eee8f82d14be077780538a4b6216a916867a88349371e9527d",
   "main_launched": false,
-  "parent_sha256": "dcab038cfa16486a705c1395c9da27ddd9903a7b2a59145d0bc8107d6542b03f",
-  "published_issue_recovery": [
-    {
-      "board_sha256": "da0aa335daf1b8f5671e01076a1ddd4c6a4f9182386e64dba353bec159f7b84b",
-      "league": "ncaam",
-      "observed_commit": "84cbb0a9242a885cbacd5f28fec8f244f4b5bac4",
-      "owner_run": "20261208T053311708984Z",
-      "priced_pregame_issues": {
-        "spread": 30,
-        "total": 43,
-        "winner": 87
-      },
-      "verified_with_previous_owner": 160
-    },
-    {
-      "board_sha256": "8a0bf7cdc52e9c33a251a31ca893191509c1eb61a8709e2d1b04d9633dcbc274",
-      "league": "ncaaw",
-      "observed_commit": "84cbb0a9242a885cbacd5f28fec8f244f4b5bac4",
-      "owner_run": "20261208T053240707589Z",
-      "priced_pregame_issues": {
-        "spread": 2,
-        "total": 3,
-        "winner": 68
-      },
-      "verified_with_previous_owner": 73
-    }
-  ],
-  "qualification_sha256": "93446b7f8304206214b6321eb94ea89c27c1e42f951b838fd2ca2d97ea367014",
-  "qualified_at_utc": "2026-12-08T05:47:49.672520+00:00",
   "real_scenarios": [
     "full production-shaped combined with isolated writes",
     "cold combined",
@@ -72,156 +17,191 @@
     "men only",
     "women only"
   ],
+  "verified_missing_and_unexpected_file_restores": true,
+  "stable_launcher_missing_and_tampered_recovery_verified": true,
+  "verified_from_unrelated_working_directory": true,
+  "standalone_entry_sha256": "680bf5311a04d5e0dda104b61c1625af24e2f2c0bbeac96158992264d8713330",
+  "launch_proof_sha256": "b773edac46f4cfe4250b1a3ad7f25fa70ae5d6936bd439f07645df79be53ff73",
+  "qualified_at_utc": "2026-12-08T06:38:27.656107+00:00",
   "regressions": {
-    "github-projection-test.json": {
+    "closed-issue-regression.json": {
+      "sha256": "03a50a9c55a1bfd09b32c392804e79c20e84cda9560d5afd3dccb17bcf0cefa6",
       "results": [
         {
-          "all_eight_days_and_original_clocks_verified": true,
-          "dated_board_links": 8,
-          "duplicate_commit_reused": true,
-          "files": 23,
-          "latest_owner_monotonic": true,
+          "final_fixtures": 20,
           "league": "ncaam",
-          "older_edition_retained": true
+          "numeric_gross": 0,
+          "original_sides": {
+            "spread": 17,
+            "total": 17,
+            "winner": 20
+          },
+          "quote_clocks": 48,
+          "source_sha256": "da0aa335daf1b8f5671e01076a1ddd4c6a4f9182386e64dba353bec159f7b84b",
+          "wrong_team_and_post_tip_rejected": true
         },
         {
-          "all_eight_days_and_original_clocks_verified": true,
-          "dated_board_links": 8,
-          "duplicate_commit_reused": true,
-          "files": 23,
-          "latest_owner_monotonic": true,
+          "final_fixtures": 18,
           "league": "ncaaw",
-          "older_edition_retained": true
+          "numeric_gross": 3,
+          "original_sides": {
+            "spread": 16,
+            "total": 16,
+            "winner": 18
+          },
+          "quote_clocks": 42,
+          "source_sha256": "8a0bf7cdc52e9c33a251a31ca893191509c1eb61a8709e2d1b04d9633dcbc274",
+          "wrong_team_and_post_tip_rejected": true
         }
-      ],
+      ]
+    },
+    "github-projection-test.json": {
       "sha256": "f682370984d100b7677f50d71512d72f5ffdbef23a5df36c89bec8f45de6ed2f"
     },
     "latest-production-restore.json": {
-      "results": [
-        {
-          "archive_sha256": "18055a9209c58be02ec849716aa8e837a8d07e7b0067d9812c6b0c76f20e959d",
-          "completed": 2014,
-          "fixture_rows": 6087,
-          "league": "ncaam",
-          "main_launched": false,
-          "restored_issue_keys": 79,
-          "run_id": "20261208T053311708984Z",
-          "s3_writes": 0,
-          "source_files_read_back": 90019,
-          "stored_tasks": 3909
-        },
-        {
-          "archive_sha256": "091c4e379c04d2cd717fff7182e46365a74938fec523a3059ba59cdc2cfad064",
-          "completed": 1963,
-          "fixture_rows": 5786,
-          "league": "ncaaw",
-          "main_launched": false,
-          "restored_issue_keys": 46,
-          "run_id": "20261208T053240707589Z",
-          "s3_writes": 0,
-          "source_files_read_back": 66168,
-          "stored_tasks": 2833
-        }
-      ],
-      "sha256": "85278ea1f25f5ce8da68c0bd62c0c66010e92c369af248ab34d4ebad7a906747"
+      "sha256": "3d9c1dcb003354713e3befedd22fe9316559430d552a23fbf6b9c59f37bec1c5"
+    },
+    "new-intake.json": {
+      "sha256": "18b323f2bdcdfc7c85e671adef16db0706dd96066089b5b503c04ebf2fe03b1b"
     },
     "prior-issue-regression.json": {
+      "sha256": "6097a4397395583d21c75d22ca807f0d0f9705990a17c57a49010844ea4abf45"
+    },
+    "published-intake.json": {
+      "sha256": "35c2af42c56c94d552c726ef6ce87db40059cf3251fc1ea7e7631492f971f09e",
       "results": [
         {
-          "embedded_priced_issues": {
+          "board_sha256": "da0aa335daf1b8f5671e01076a1ddd4c6a4f9182386e64dba353bec159f7b84b",
+          "league": "ncaam",
+          "observed_commit": "84cbb0a9242a885cbacd5f28fec8f244f4b5bac4",
+          "owner_run": "20261208T062524495438Z",
+          "priced_pregame_issues": {
             "spread": 30,
             "total": 43,
             "winner": 87
           },
-          "league": "ncaam",
-          "live_board_sha256": "9e9bcaec6941fb74c78993e075c26bd62a551e79a8a01886d16f6ab80d8bad7d",
-          "live_fixture_issues": 92,
-          "live_public_commit": "24c830e4bc44de6a28a9ab9d77954a05ac303671",
-          "market_withdrawal_labeled_last_known": true,
-          "newer_prices_preferred": true,
-          "original_issue_times_checked": true,
-          "wrong_tip_or_team_rejected": true
+          "verified_with_previous_owner": 160
         },
         {
-          "embedded_priced_issues": {
+          "board_sha256": "8a0bf7cdc52e9c33a251a31ca893191509c1eb61a8709e2d1b04d9633dcbc274",
+          "league": "ncaaw",
+          "observed_commit": "84cbb0a9242a885cbacd5f28fec8f244f4b5bac4",
+          "owner_run": "20261208T062455897707Z",
+          "priced_pregame_issues": {
             "spread": 2,
             "total": 3,
             "winner": 68
           },
-          "league": "ncaaw",
-          "live_board_sha256": "82922554d5237147b55a17056490974a43f7933b6ce15432e885774b2b91d39c",
-          "live_fixture_issues": 68,
-          "live_public_commit": "24c830e4bc44de6a28a9ab9d77954a05ac303671",
-          "market_withdrawal_labeled_last_known": true,
-          "newer_prices_preferred": true,
-          "original_issue_times_checked": true,
-          "wrong_tip_or_team_rejected": true
+          "verified_with_previous_owner": 73
         }
-      ],
-      "sha256": "7047ec26f2439768402cb11dd2015ad018e4f47ad29b2749148aa2f000e0abba"
+      ]
     },
     "schedule-proof.json": {
-      "results": [
-        {
-          "known_reference_fixtures": 140,
-          "league": "ncaam",
-          "new_requests": 0,
-          "original_receipt_hashes_reproduced": 140,
-          "recovered_bindings": 140,
-          "verified_receipts": 2136
-        },
-        {
-          "known_reference_fixtures": 56,
-          "league": "ncaaw",
-          "new_requests": 0,
-          "original_receipt_hashes_reproduced": 56,
-          "recovered_bindings": 56,
-          "verified_receipts": 854
-        }
-      ],
       "sha256": "5b991c87df7ce216f0410d4da2f75a1ade4041d95b111c1d7fd45aae7615d485"
+    },
+    "verified-full-winners.json": {
+      "sha256": "f737f7ba81f9432069ba473b9814d11d7da17bd4813ff7c6f63b455cc456df32"
     }
   },
-  "stable_launcher_missing_and_tampered_recovery_verified": true,
-  "standalone_entry_sha256": "33ce8348c5e7ec46f835174386b8c4bc4851851f703c558ed3a89461bace9ce0",
-  "verified_from_unrelated_working_directory": true,
-  "verified_missing_and_unexpected_file_restores": true,
+  "latest_public_board_readback": [
+    {
+      "league": "ncaam",
+      "verified_with_previous_owner": 160,
+      "owner_run": "20261208T062524495438Z",
+      "observed_commit": "d8918410bd5811847c0e1b3102a3305ecdf5a154",
+      "board_sha256": "5149790be7ed2e5b2bbc01cebc579e64007da62c188f74d439a128167bd3c98c",
+      "priced_pregame_issues": {
+        "winner": 87,
+        "spread": 30,
+        "total": 43
+      }
+    },
+    {
+      "league": "ncaaw",
+      "verified_with_previous_owner": 73,
+      "owner_run": "20261208T062455897707Z",
+      "observed_commit": "d8918410bd5811847c0e1b3102a3305ecdf5a154",
+      "board_sha256": "293e5bc59c5d056826aaba864e43e05af9f748d6396d547ffccf20c2905d14d6",
+      "priced_pregame_issues": {
+        "winner": 68,
+        "spread": 2,
+        "total": 3
+      }
+    }
+  ],
   "verified_production_checkpoints": {
     "ncaam": {
+      "archive_sha256": "10ae66bb2d15190c759dc4dec68599aaa635871ed85b49ac716274fd25c5d364",
+      "run_id": "20261208T062524495438Z",
+      "finals": 2014,
       "announced": 6087,
-      "archive_sha256": "18055a9209c58be02ec849716aa8e837a8d07e7b0067d9812c6b0c76f20e959d",
-      "completed": 2014,
-      "priced_pregame_issues": {
-        "spread": 30,
-        "total": 43,
-        "winner": 87
-      },
-      "provider_tasks": {
+      "tasks": {
         "completed": 1945,
         "failed": 0,
         "remaining": 0,
         "reused": 1945,
         "total": 1945
       },
-      "run_id": "20261208T053311708984Z"
+      "original_sides_on_completed_games": {
+        "spread": 17,
+        "total": 17,
+        "winner": 20
+      },
+      "priced_upcoming": {
+        "spread": 30,
+        "total": 43,
+        "winner": 87
+      }
     },
     "ncaaw": {
+      "archive_sha256": "eec2e53ca7e0bcc008130479661ba97d1d256168074fb8b53a26ffb5117f4b99",
+      "run_id": "20261208T062455897707Z",
+      "finals": 1963,
       "announced": 5786,
-      "archive_sha256": "091c4e379c04d2cd717fff7182e46365a74938fec523a3059ba59cdc2cfad064",
-      "completed": 1963,
-      "priced_pregame_issues": {
-        "spread": 2,
-        "total": 3,
-        "winner": 68
-      },
-      "provider_tasks": {
+      "tasks": {
         "completed": 799,
         "failed": 0,
         "remaining": 0,
         "reused": 799,
         "total": 799
       },
-      "run_id": "20261208T053240707589Z"
+      "original_sides_on_completed_games": {
+        "spread": 16,
+        "total": 16,
+        "winner": 18
+      },
+      "priced_upcoming": {
+        "spread": 2,
+        "total": 3,
+        "winner": 68
+      }
     }
+  },
+  "settlement_recovery": [
+    {
+      "league": "ncaam",
+      "recovered_winner_settlements": 25,
+      "additional_cutoff_controls": 0,
+      "winner_graded": 1548,
+      "verified_original_source_rows_sha256": "55f7513e3a02897dca4dacff56dccb4e4be17c982b3d6b23b83edc6a0ad71fd0"
+    },
+    {
+      "league": "ncaaw",
+      "recovered_winner_settlements": 6,
+      "additional_cutoff_controls": 0,
+      "winner_graded": 1559,
+      "verified_original_source_rows_sha256": "55f7513e3a02897dca4dacff56dccb4e4be17c982b3d6b23b83edc6a0ad71fd0"
+    }
+  ],
+  "terminal_sample": [
+    "Shared NCAA  ·  11/16 division stages complete  ·  5 left  ·  0/2 returns",
+    "  NCAAM  5/8  ›  4/4 recover missing dated cutoff batches and event alternatives  ·  64/565 items  ·  501 left  ·  4 active  ·  running",
+    "  NCAAW  8/8  ›  2/2 reconstruct return members and source objects, verify all grades  ·  0/3,020 items  ·  3,020 left  ·  0 active  ·  running"
+  ],
+  "shared_progress": {
+    "heartbeat_seconds": 12,
+    "completed_stage_denominator_both": 16,
+    "per_division_stage_denominator": 8,
+    "real_full_panel_verified": true
   }
 }
