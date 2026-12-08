@@ -9,8 +9,8 @@ The registered 2026 policy scored **125/191 winners (65.4%)**, **94/192 spreads 
 | Season | Market | Model, correct/graded | Control, correct/graded | Native exact, model / control | Certified, model / control | More correct for 70% |
 |---|---|---:|---:|---|---|---:|
 | 2025 | Winner | 84/138 (60.9%) | 94/138 (68.1%) | 84/138 · 94/138 | 84/138 · 94/138 | 13 |
-| 2025 | Spread | 73/145 (50.3%) | 76/145 (52.4%) | 23/47 · 24/47 | 21/41 · 22/41 | 29 |
-| 2025 | Total | 68/130 (52.3%) | 67/130 (51.5%) | 17/32 · 19/32 | 17/31 · 18/31 | 23 |
+| 2025 | Spread | 74/146 (50.7%) | 77/146 (52.7%) | 23/47 · 24/47 | 21/41 · 22/41 | 29 |
+| 2025 | Total | 69/131 (52.7%) | 67/131 (51.1%) | 17/32 · 19/32 | 17/31 · 18/31 | 23 |
 | 2026 | Winner | 125/191 (65.4%) | 129/191 (67.5%) | 125/191 · 129/191 | 125/191 · 129/191 | 9 |
 | 2026 | Spread | 94/192 (49.0%) | 99/192 (51.6%) | 94/192 · 99/192 | 86/178 · 91/178 | 41 |
 | 2026 | Total | 105/192 (54.7%) | 101/192 (52.6%) | 105/192 · 101/192 | 92/175 · 89/175 | 30 |
@@ -26,21 +26,23 @@ The 2025 replay uses the model trained on 2024 games. The 2026 weekly policy loc
 | Season | Completed fixtures | Fixtures with a grade | Graded decisions | Missing winner | Missing spread | Missing total |
 |---|---:|---:|---:|---:|---:|---:|
 | 2024 | 285 | 0 | 0/855 | 285 | 285 | 285 |
-| 2025 | 285 | 231 | 413/855 | 147 | 140 | 155 |
+| 2025 | 285 | 231 | 415/855 | 147 | 139 | 154 |
 | 2026 | 192 | 192 | 575/576 | 1 | 0 | 0 |
-| All | 762 | 423 | 988/2,286 | 433 | 425 | 440 |
+| All | 762 | 423 | 990/2,286 | 433 | 424 | 439 |
+
+The December 7 production return at 6:40 p.m. Pacific also recovered the Giants–Patriots spread and total for December 1, 2025. Both sides used the same verified Kalshi contract for each market. The model got both picks right and the fixed control got the spread right. The complete-source union preserves the later exact native observations for three other historical contracts. It contains 792 exact native and 198 earlier paid grades, with 754 market-wide certified grades. [Checkpoint reconciliation](checkpoint.json)
 
 The 2025 settlement review covered 104 previously unavailable fixture-markets. Retained settlement terms supported 50 additional spread grades and 50 additional total grades across 75 games. These include 22 games that previously had no grade in any market. The other four are both spread and total in the Rams–Seahawks and Patriots–Broncos conference championships. The native primary terms specify a divisional-round fixture in each case. Those rows stay ungraded.
 
-[All 2,286 fixture-markets and original issue clocks](fixture-census.csv) · [All 1,298 missing fixture-markets and reasons](missing-fixture-markets.csv) · [2025 recovered fixture-markets](recovered-2025.csv) · [Upcoming cards](../../upcoming-game-cards/README.md)
+[All 2,286 fixture-markets and original issue clocks](fixture-census.csv) · [All 1,296 missing fixture-markets and reasons](missing-fixture-markets.csv) · [2025 recovered fixture-markets](recovered-2025.csv) · [Upcoming cards](../../upcoming-game-cards/README.md)
 
 The underlying forecast issue and original contract issue columns preserve a recorded pregame time where one exists. A blank clock on a retrospective grade means the archive carries no original issue at that level. The 100 recovered rows refer to the existing at-or-before snapshots. Their new evidence resolves settlement terms. Each selected contract, both graded sides, and the observation, forecast and settlement clocks are listed in the season files. [2024 contracts and clocks](coverage-2024.csv) · [2025 contracts and clocks](coverage-2025.csv) · [2026 contracts and clocks](coverage-2026.csv)
 
-For the enlarged 2025 populations, the model alone was right on 39 spreads and the control alone was right on 42. For totals the counts were 33 and 32. All 27 observed, exact and certified score rows reconcile to the game-level sides and native settlements.
+For the enlarged 2025 populations, the model alone was right on 39 spreads and the control alone was right on 42. For totals the counts were 34 and 32. All 27 observed, exact and certified score rows reconcile to the game-level sides and native settlements.
 
 ## All 272 regular-season fixtures
 
-At the verified 6:18 p.m. Pacific return, 192 games were complete, Dallas–Seattle was in progress and 79 were scheduled. The December 7–14 cards cover Dallas and 15 future fixtures. The other 64 future fixtures appear in the season file as schedule only. The league had published kickoff times for 55 of the 79 scheduled games. The 24 open kickoff times stay blank.
+At the verified 6:40 p.m. Pacific return, 192 games were complete, Dallas–Seattle was in progress and 79 were scheduled. The December 7–14 cards cover Dallas and 15 future fixtures. The other 64 future fixtures appear in the season file as schedule only. The league had published kickoff times for 55 of the 79 scheduled games. The 24 open kickoff times stay blank.
 
 The schedule lists the native exact-cutoff target independently of the latest pregame picks or paid pre-cutoff quote. Dallas’s 5:12:01 p.m. spread and total remain visible with their original clocks. [All 816 season fixture-markets](season-fixtures-2026.csv) · [Eight-day game cards](../../upcoming-game-cards/README.md) · [Market-by-market challenger leaders](strict-family-leaders.md) · [Challenger comparison CSV](strict-family-leaders.csv)
 
@@ -53,3 +55,5 @@ python3 verify_validation.py
 ```
 
 [Download the verifier](verify_validation.py) · [Full three-market comparison](strict-family-leaders.md) · [Winner and spread signed-margin study](../v15-cross-market-margin-20261207/README.md) · [NBA joint score-error study](../v15-nba-score-residuals-20261207/README.md)
+
+The single-file comparison prints frozen-policy, same-contract Kalshi and retrospective leader counts. It reads the verified files in this directory or retrieves the pinned public Git objects when run on its own. The private owner download contains an offline copy with the census embedded. [Download the single-file comparison](accuracy.py)

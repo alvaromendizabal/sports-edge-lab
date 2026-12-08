@@ -1,0 +1,39 @@
+{
+  "production": "20261208T024007Z-49f5001f67",
+  "production_ledger_sha256": "4eedaa91fc3d2fe2e40c504a2d5c9c25f7f8b4f82b01270a3eb74a5c86b3f219",
+  "earlier_complete_ledger_sha256": "b5a562d5d871bcd28472efb4635cab63d9658f63fd7e9ae2f3949b40e71bdb02",
+  "latest_reconciled_ledger_sha256": "ae2933c53333d9bb6697249a677aecd7941745cb3873f2572ea673ddae286218",
+  "retained_prior_exact_native": [
+    [
+      "2025_20_BUF_DEN",
+      "spread"
+    ],
+    [
+      "2025_20_BUF_DEN",
+      "total"
+    ],
+    [
+      "2025_22_SEA_NE",
+      "spread"
+    ]
+  ],
+  "new_paid_grades": [
+    [
+      "2025_13_NYG_NE",
+      "spread"
+    ],
+    [
+      "2025_13_NYG_NE",
+      "total"
+    ]
+  ],
+  "completed_games": 762,
+  "fixture_markets": 2286,
+  "observed_graded": 990,
+  "exact_native_observed": 792,
+  "earlier_paid_observed": 198,
+  "certified": 754,
+  "missing_fixture_markets": 1296,
+  "completed_2026": 192,
+  "newly_graded_2026": 0
+}
