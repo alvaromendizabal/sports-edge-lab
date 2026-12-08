@@ -1,0 +1,20 @@
+{
+  "board_generated_utc": "2026-12-08T01:03:03.759614Z",
+  "github_main_publication_utc": "2026-12-08T01:07:13Z",
+  "github_commit": "46f373c3d686974ed196abc7f61820c3cc64db4d",
+  "pull_request": 626,
+  "immutable_receipt_sha256": "98c97887f11fc81f1b88a78acb5ec7b440c96f251ca5e9a37df05d0d4d54251f",
+  "actual_public_readback_files": 30,
+  "actual_public_readback_bytes": 1332094,
+  "slots": 135,
+  "latest_provider_selections": 6,
+  "last_known_previous_winners": 18,
+  "specific_missing_inputs": 99,
+  "frozen_public_selections": 12,
+  "first_main_publication_utc_by_edition": {
+    "latest_prices": "2026-12-08T01:07:13Z",
+    "last_known_winners": "2026-12-08T00:51:59Z",
+    "chicago_and_new_orleans": "2026-12-08T00:59:20Z",
+    "miami_and_toronto": "2026-12-07T23:54:26Z"
+  }
+}
