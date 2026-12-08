@@ -1,6 +1,6 @@
 # Validation at T−15 · NCAA Division I men
 
-The signed owner at 2026-12-08T05:33:02.564839Z reconciled 2,014 finals. Recovered score clocks expanded six earlier-date winner policy results. All 45 comparisons retained their paired model and Kalshi counts. The separately issued saved forecasts below were repriced using their original forecast times.
+The signed owner snapshot at 2026-12-08T06:25:14.760625Z reconciled 2,014 finals. Replaying the archived native winner settlements with the newly verified schedule timestamps restored every previously verified winner. The six earlier-date winner policies also acquired new direct grades. All 45 comparisons retained their paired model and Kalshi counts. The saved forecasts below were repriced using their original forecast times. [Restored native winner evidence](../../recovered-native-winners-dec07-2229.csv)
 
 | Contract coverage | Selected and graded | Finals missing a grade | Saved forecast correct / graded | Saved vs. Kalshi correct / matched |
 |---|---:|---:|---:|---:|
