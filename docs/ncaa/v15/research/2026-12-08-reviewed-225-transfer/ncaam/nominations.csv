@@ -1,0 +1,15 @@
+division,track,week,candidate_settings,earlier,correct_on_earlier,archive_object,policy,held
+ncaam,canonical,2026-10-26,0,0,,,paired Kalshi,1
+ncaam,canonical,2026-11-02,0,1,,,paired Kalshi,325
+ncaam,canonical,2026-11-09,0,277,,,paired Kalshi,304
+ncaam,canonical,2026-11-16,0,534,,,paired Kalshi,304
+ncaam,canonical,2026-11-23,0,789,,,paired Kalshi,341
+ncaam,canonical,2026-11-30,0,1067,,,paired Kalshi,315
+ncaam,canonical,2026-12-07,48,1583,873,45b43ed9472c9c2f02676e8375db60789011cb806d21080633fa9b484fae37fc,ordinary_point,15
+ncaam,exploratory,2026-10-26,0,0,,,paired Kalshi,1
+ncaam,exploratory,2026-11-02,0,1,,,paired Kalshi,325
+ncaam,exploratory,2026-11-09,0,277,,,paired Kalshi,304
+ncaam,exploratory,2026-11-16,0,534,,,paired Kalshi,304
+ncaam,exploratory,2026-11-23,0,789,,,paired Kalshi,341
+ncaam,exploratory,2026-11-30,0,1067,,,paired Kalshi,315
+ncaam,exploratory,2026-12-07,0,1583,,,paired Kalshi,15

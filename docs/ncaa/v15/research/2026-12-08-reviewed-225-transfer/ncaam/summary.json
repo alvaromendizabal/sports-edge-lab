@@ -1,0 +1,238 @@
+{
+  "division": "ncaam",
+  "objects": 75,
+  "object_track_counts": {
+    "exploratory": 51,
+    "canonical": 24
+  },
+  "settings": 377,
+  "scorecards": 1131,
+  "source_dates": 1605,
+  "cohorts": {
+    "observed": {
+      "ordinary_point": {
+        "correct": 885,
+        "graded": 1605,
+        "kalshi_correct": 881,
+        "direct": 72,
+        "direct_correct": 42,
+        "direct_kalshi": 38,
+        "archive_object": "45b43ed9472c9c2f02676e8375db60789011cb806d21080633fa9b484fae37fc",
+        "track": "canonical",
+        "recipe": "frontier_0d3618cedf3febb291845bf3"
+      },
+      "inverse_point": {
+        "correct": 883,
+        "graded": 1605,
+        "kalshi_correct": 881,
+        "direct": 72,
+        "direct_correct": 40,
+        "direct_kalshi": 38,
+        "archive_object": "8b6a18a93fe137d61ce88224b0d6195695ef8936a555f4cb37e5621f1db7b9f3",
+        "track": "canonical",
+        "recipe": "frontier_df1b875c32635a72dd91a18b"
+      },
+      "inverse_probability_045": {
+        "correct": 882,
+        "graded": 1605,
+        "kalshi_correct": 881,
+        "direct": 5,
+        "direct_correct": 4,
+        "direct_kalshi": 3,
+        "archive_object": "1243335ac6ad076ae777fb805fb67986b604532f36506c8d33c6c62071d17867",
+        "track": "canonical",
+        "recipe": "frontier_b1ea12b4926a42314b2191cd"
+      },
+      "inverse_probability_050": {
+        "correct": 882,
+        "graded": 1605,
+        "kalshi_correct": 881,
+        "direct": 5,
+        "direct_correct": 4,
+        "direct_kalshi": 3,
+        "archive_object": "3a74aa46ca29076aa052c8e348f7a908f586f7e04c68a76f0cdb1557d3e1bd26",
+        "track": "canonical",
+        "recipe": "frontier_313723d54cc848d5db91b815"
+      },
+      "ordinary_probability_050": {
+        "correct": 881,
+        "graded": 1605,
+        "kalshi_correct": 881,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "024aed3e14a9542424bd27995bea1cc2dd0ed3766e4e83c1c1efbb36a87ce765",
+        "track": "exploratory",
+        "recipe": "frontier_d1340c5ee626ee5cb1906dc9"
+      },
+      "weekly earlier-only election": {
+        "correct": 881,
+        "graded": 1605,
+        "kalshi_correct": 881,
+        "direct": 5,
+        "direct_correct": 3,
+        "direct_kalshi": 3,
+        "archive_object": "",
+        "track": "canonical",
+        "recipe": "weekly nomination"
+      }
+    },
+    "exact": {
+      "ordinary_point": {
+        "correct": 683,
+        "graded": 1206,
+        "kalshi_correct": 680,
+        "direct": 67,
+        "direct_correct": 38,
+        "direct_kalshi": 35,
+        "archive_object": "1573d4bff1b043bd80c45fd2e97b2e8446f906c19c05736f55d758713ffcb535",
+        "track": "canonical",
+        "recipe": "frontier_49982d7ab21da54b75634b16"
+      },
+      "inverse_point": {
+        "correct": 681,
+        "graded": 1206,
+        "kalshi_correct": 680,
+        "direct": 65,
+        "direct_correct": 36,
+        "direct_kalshi": 35,
+        "archive_object": "1243335ac6ad076ae777fb805fb67986b604532f36506c8d33c6c62071d17867",
+        "track": "canonical",
+        "recipe": "frontier_b1ea12b4926a42314b2191cd"
+      },
+      "inverse_probability_045": {
+        "correct": 680,
+        "graded": 1206,
+        "kalshi_correct": 680,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "024aed3e14a9542424bd27995bea1cc2dd0ed3766e4e83c1c1efbb36a87ce765",
+        "track": "exploratory",
+        "recipe": "frontier_d1340c5ee626ee5cb1906dc9"
+      },
+      "inverse_probability_050": {
+        "correct": 680,
+        "graded": 1206,
+        "kalshi_correct": 680,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "024aed3e14a9542424bd27995bea1cc2dd0ed3766e4e83c1c1efbb36a87ce765",
+        "track": "exploratory",
+        "recipe": "frontier_d1340c5ee626ee5cb1906dc9"
+      },
+      "ordinary_probability_050": {
+        "correct": 680,
+        "graded": 1206,
+        "kalshi_correct": 680,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "024aed3e14a9542424bd27995bea1cc2dd0ed3766e4e83c1c1efbb36a87ce765",
+        "track": "exploratory",
+        "recipe": "frontier_d1340c5ee626ee5cb1906dc9"
+      },
+      "weekly earlier-only election": {
+        "correct": 680,
+        "graded": 1206,
+        "kalshi_correct": 680,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "",
+        "track": "canonical",
+        "recipe": "weekly nomination"
+      }
+    },
+    "certified": {
+      "ordinary_point": {
+        "correct": 99,
+        "graded": 189,
+        "kalshi_correct": 99,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "024aed3e14a9542424bd27995bea1cc2dd0ed3766e4e83c1c1efbb36a87ce765",
+        "track": "exploratory",
+        "recipe": "frontier_d1340c5ee626ee5cb1906dc9"
+      },
+      "inverse_point": {
+        "correct": 99,
+        "graded": 189,
+        "kalshi_correct": 99,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "024aed3e14a9542424bd27995bea1cc2dd0ed3766e4e83c1c1efbb36a87ce765",
+        "track": "exploratory",
+        "recipe": "frontier_d1340c5ee626ee5cb1906dc9"
+      },
+      "inverse_probability_045": {
+        "correct": 99,
+        "graded": 189,
+        "kalshi_correct": 99,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "024aed3e14a9542424bd27995bea1cc2dd0ed3766e4e83c1c1efbb36a87ce765",
+        "track": "exploratory",
+        "recipe": "frontier_d1340c5ee626ee5cb1906dc9"
+      },
+      "inverse_probability_050": {
+        "correct": 99,
+        "graded": 189,
+        "kalshi_correct": 99,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "024aed3e14a9542424bd27995bea1cc2dd0ed3766e4e83c1c1efbb36a87ce765",
+        "track": "exploratory",
+        "recipe": "frontier_d1340c5ee626ee5cb1906dc9"
+      },
+      "ordinary_probability_050": {
+        "correct": 99,
+        "graded": 189,
+        "kalshi_correct": 99,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "024aed3e14a9542424bd27995bea1cc2dd0ed3766e4e83c1c1efbb36a87ce765",
+        "track": "exploratory",
+        "recipe": "frontier_d1340c5ee626ee5cb1906dc9"
+      },
+      "weekly earlier-only election": {
+        "correct": 99,
+        "graded": 189,
+        "kalshi_correct": 99,
+        "direct": 0,
+        "direct_correct": 0,
+        "direct_kalshi": 0,
+        "archive_object": "",
+        "track": "canonical",
+        "recipe": "weekly nomination"
+      }
+    }
+  },
+  "common_within_five": {
+    "winner": [
+      1034,
+      1027,
+      1426
+    ],
+    "spread": [
+      814,
+      795,
+      1426
+    ],
+    "total": [
+      790,
+      775,
+      1426
+    ]
+  },
+  "registry_through": 225,
+  "fit_rows": 24,
+  "weekly_locks": 14,
+  "eligible_masks_hash": "8144ad850c747418b6e29c349f39a8f70aecdcd87128bef9673100bceb00f3a8"
+}
