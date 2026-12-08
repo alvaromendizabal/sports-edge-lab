@@ -1,0 +1,577 @@
+{
+  "archive_decisions": 42794639,
+  "archive_reused": true,
+  "archive_scorecards": 53016,
+  "board": {
+    "bytes": 12053506,
+    "key": "tracks/ncaaf/derived/fbs_v169/qualification/19b322529817a361dc14a75ce6a9c4c9cb4a8692c10dca6c1c87d2e371bc7ae6/public/v1/sha256/8e29b8554142b095b6779b5a72d822649c7bd68285ee400464cf9434bb657d94/board.zip",
+    "sha256": "8e29b8554142b095b6779b5a72d822649c7bd68285ee400464cf9434bb657d94"
+  },
+  "cold": 75,
+  "cold_manifest": {
+    "bytes": 45747,
+    "key": "tracks/ncaaf/derived/fbs_v169/qualification/19b322529817a361dc14a75ce6a9c4c9cb4a8692c10dca6c1c87d2e371bc7ae6/returns/sha256/a87ee1e55975e78d8a1f68bfdbe3af0a6d1363b3c8fd1ef7762cb0432e625056/MANIFEST.json",
+    "sha256": "a87ee1e55975e78d8a1f68bfdbe3af0a6d1363b3c8fd1ef7762cb0432e625056"
+  },
+  "coverage": {
+    "exact_spread": 658,
+    "exact_total": 606,
+    "finals": 901,
+    "matched_spread": 899,
+    "matched_total": 900,
+    "matched_winner": 874,
+    "observed_spread": 899,
+    "observed_total": 900,
+    "observed_winner": 901,
+    "original_native_winner_matched": 780,
+    "subscribed_spread": 630,
+    "subscribed_total": 765,
+    "subscribed_winner": 765
+  },
+  "export": {
+    "football-context-ablations.csv": {
+      "bytes": 3940,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/football-context-ablations.csv",
+      "sha256": "d9796e57a9b1b9f3116324ffe319691380d54c25e3aa777023d1bf296f0716ae"
+    },
+    "football-context-brier.csv": {
+      "bytes": 10658,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/football-context-brier.csv",
+      "sha256": "c6d387e5fb898357e90dbfe33ffeacf78e9d1dd1a52ce222b88c4497bce2d38d"
+    },
+    "football-context-decisions.csv.gz": {
+      "bytes": 2399460,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/football-context-decisions.csv.gz",
+      "sha256": "2c916554f906c41848987c5eba8ac2ae775ddc806f023e362be52e6f43768279"
+    },
+    "football-context-scorecards.csv": {
+      "bytes": 42498,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/football-context-scorecards.csv",
+      "sha256": "8d0effebcd70500450a44dcf54aa79bb7cc964f0aa22bfda01a68a31953d9fd6"
+    },
+    "football-context-summary.json": {
+      "bytes": 9538,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/football-context-summary.json",
+      "sha256": "193e877431c29c1f369bcef81ef1da9dc4b4dfc5810dacec9d393e5ef0ef0755"
+    },
+    "football-feature-registration.json": {
+      "bytes": 3006,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/football-feature-registration.json",
+      "sha256": "5d392b3bc07628f992f268a17bc2207d6c2b1f0541c132ad5e6502bc8dd95da5"
+    },
+    "football-prior-selection.json": {
+      "bytes": 5868,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/football-prior-selection.json",
+      "sha256": "ca45640edbaf5d1aeb24371bbe92bf214ad7ce5b92dd851ced1b0c1ae78b5b01"
+    },
+    "held-validation-coverage.json": {
+      "bytes": 286,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/held-validation-coverage.json",
+      "sha256": "07781b4656aa54e5f084df560b119e22a7d2b2e73b12565e1d9c70fea0ca1f23"
+    },
+    "subscribed-week.csv": {
+      "bytes": 2428,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/subscribed-week.csv",
+      "sha256": "47d3896323de1b9c7cbaf102ef0ea6d2ca60ed3775677afdd5eafc1b8b16655c"
+    },
+    "v169-history-registration.json": {
+      "bytes": 442,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/v169-history-registration.json",
+      "sha256": "3fef10da3c2b9d88cc9e984c4955658d1e42579577e79e581d0458a2025b220c"
+    },
+    "v169-provider-earlier-coverage.csv.gz": {
+      "bytes": 6639,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/v169-provider-earlier-coverage.csv.gz",
+      "sha256": "480b0a7462916c98ea1fb296af8002a7f2461557277dcc18eb2f903af92e2629"
+    },
+    "v169-provider-earlier-decisions.csv.gz": {
+      "bytes": 20,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/v169-provider-earlier-decisions.csv.gz",
+      "sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    "v169-provider-earlier.csv.gz": {
+      "bytes": 20,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/v169-provider-earlier.csv.gz",
+      "sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+    },
+    "v169-provider-rank-audit.json": {
+      "bytes": 1273,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/v169-provider-rank-audit.json",
+      "sha256": "8e0c9d458db421511e94cc4aee95288e84042bf031edec0ebac0cd3f9e37a839"
+    },
+    "v169-t15-gap-audit.json": {
+      "bytes": 5118,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/v169-t15-gap-audit.json",
+      "sha256": "16596aa13af1e7839f7776e5b814b8cf8122357a2c9e058b27b7ae8b499b88e9"
+    },
+    "v169-t15-gaps.csv.gz": {
+      "bytes": 65545,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/v169-t15-gaps.csv.gz",
+      "sha256": "7e5be119ad66330679afa4448066b161cffd543f59eb55bbcc69776cc32e5fc5"
+    },
+    "v169-t15-possible-competitors.csv.gz": {
+      "bytes": 50263,
+      "key": "tracks/ncaaf/derived/fbs_v169/preparation/release/evidence/v169-t15-possible-competitors.csv.gz",
+      "sha256": "658f4500c44c9b05e010e4fabb94c307d89d402faeb2deb3d569de0c0fc5ccf5"
+    }
+  },
+  "github": {
+    "approved_tables": 41,
+    "github_writes": 0,
+    "manifest_sha256": "029351961a392dd2a896be6d3ec780443cf3f5c29c387624f8b041a73d9ecb8b",
+    "public_files": 46,
+    "repository": "alvaromendizabal/sports-edge-lab",
+    "rolling_files": 129,
+    "rolling_members_reread": 129,
+    "status": "verified_public_export_qualification",
+    "subscribed_weekly_issues": 3,
+    "verified_board_members": 120,
+    "weekly_rows": 3
+  },
+  "independently_reproduced_science_outputs": {
+    "football-context-ablations.csv": "d9796e57a9b1b9f3116324ffe319691380d54c25e3aa777023d1bf296f0716ae",
+    "football-context-brier.csv": "c6d387e5fb898357e90dbfe33ffeacf78e9d1dd1a52ce222b88c4497bce2d38d",
+    "football-context-decisions.csv.gz": "de68c44b6a2b643c3b89aa94ee4fb8f28acd3067ff5c9950a2c24dbddfb0be77",
+    "football-context-scorecards.csv": "8d0effebcd70500450a44dcf54aa79bb7cc964f0aa22bfda01a68a31953d9fd6",
+    "football-context-summary.json": "193e877431c29c1f369bcef81ef1da9dc4b4dfc5810dacec9d393e5ef0ef0755",
+    "football-prior-selection.json": "ca45640edbaf5d1aeb24371bbe92bf214ad7ce5b92dd851ced1b0c1ae78b5b01",
+    "v169-provider-earlier-coverage.csv.gz": "a239b78837a4d942e9e49518c5a17a16329eb72d7f543326c02c71dfe6f5de3d",
+    "v169-provider-earlier-decisions.csv.gz": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "v169-provider-earlier.csv.gz": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "v169-provider-rank-audit.json": "8e0c9d458db421511e94cc4aee95288e84042bf031edec0ebac0cd3f9e37a839",
+    "v169-t15-gap-audit.json": "16596aa13af1e7839f7776e5b814b8cf8122357a2c9e058b27b7ae8b499b88e9",
+    "v169-t15-gaps.csv.gz": "3827474d6144bc757b0260b5bf6273d1c848a9b7e61f30aedf96b0852499493a",
+    "v169-t15-possible-competitors.csv.gz": "b4cff157913cc320aa3489a3af31fd45635f7474077257b7c33449eee17413ae"
+  },
+  "local_git_race": {
+    "equal_run": "47fd1578e37f7a28e171cc28d79bd28f7b185c20",
+    "executable_sha256": "19b322529817a361dc14a75ce6a9c4c9cb4a8692c10dca6c1c87d2e371bc7ae6",
+    "first": "47fd1578e37f7a28e171cc28d79bd28f7b185c20",
+    "later": "2c10da2652020cce06f8b5bed453f5ac84a29e46",
+    "preserved_concurrent_commit": "6fe367b894679cadcd7ee306037b699e1711f06d",
+    "remote": "isolated local Git repository",
+    "retained_latest": "2026-12-08T01:51:00+00:00",
+    "stale": "bd8f80d3ffb57e7ca086a1d03a6d6aab119756b4",
+    "two_source_markets": 3,
+    "writes_to_public_github": 0
+  },
+  "lock_exit": 73,
+  "main_started_by_preparation": false,
+  "native_regression_decisions": 2160675,
+  "new_research_reused": true,
+  "previous_verified_github_commit": "4f41f829b999b3d022f12e92dc54e5864e95e2a4",
+  "private_members": 158,
+  "production_source": {
+    "bytes": 40921,
+    "key": "tracks/ncaaf/derived/fbs_v168/returns/sha256/7f5e3477b4fdb7fe43d65c618945b7c5bba2ad238f0f4e16eeec3ef48a548433/MANIFEST.json",
+    "sha256": "7f5e3477b4fdb7fe43d65c618945b7c5bba2ad238f0f4e16eeec3ef48a548433"
+  },
+  "public_members": 120,
+  "rejected_guards": {
+    "cost": 2,
+    "wall": 2,
+    "workers": 2
+  },
+  "release": {
+    "app": "sports_edge_lab_fbs_v169_19b322529817.pyz",
+    "app_sha256": "19b322529817a361dc14a75ce6a9c4c9cb4a8692c10dca6c1c87d2e371bc7ae6",
+    "guard": "FBS_V169_LAUNCH_19b322529817.sh",
+    "guard_sha256": "b0badb8cdbf91fb4305170f5c4cd24370efea828a75893ac0e48f3e01113af74",
+    "science": {
+      "files": {
+        "disagreement-registration.json": {
+          "bytes": 2354,
+          "key": "tracks/ncaaf/derived/fbs_v169/preparation/science/sha256/55573287331debb1a6c14b7889806513cf3ca21bf6c008e4baf34cc92e1f3c59/disagreement-registration.json",
+          "sha256": "55573287331debb1a6c14b7889806513cf3ca21bf6c008e4baf34cc92e1f3c59"
+        },
+        "feature-context169.json": {
+          "bytes": 110577,
+          "key": "tracks/ncaaf/derived/fbs_v169/preparation/science/sha256/29ddbb8225767a9c72af0ba02a73adf7f8dd3895e72995effc4d1d4c91d3da2a/feature-context169.json",
+          "sha256": "29ddbb8225767a9c72af0ba02a73adf7f8dd3895e72995effc4d1d4c91d3da2a"
+        },
+        "football-feature-registration.json": {
+          "bytes": 3006,
+          "key": "tracks/ncaaf/derived/fbs_v169/preparation/science/sha256/5d392b3bc07628f992f268a17bc2207d6c2b1f0541c132ad5e6502bc8dd95da5/football-feature-registration.json",
+          "sha256": "5d392b3bc07628f992f268a17bc2207d6c2b1f0541c132ad5e6502bc8dd95da5"
+        },
+        "history169.py": {
+          "bytes": 20172,
+          "key": "tracks/ncaaf/derived/fbs_v169/preparation/science/sha256/2c3e6cc46765d9547cd76d1d9395206e7511ae89ca86b214ced3fb2467413762/history169.py",
+          "sha256": "2c3e6cc46765d9547cd76d1d9395206e7511ae89ca86b214ced3fb2467413762"
+        },
+        "new_science169.py": {
+          "bytes": 2821,
+          "key": "tracks/ncaaf/derived/fbs_v169/preparation/science/sha256/c9847a3ebef7ebbd48cf3428bae40375d81284cb0ea3099b6e8c0eb02f8241f5/new_science169.py",
+          "sha256": "c9847a3ebef7ebbd48cf3428bae40375d81284cb0ea3099b6e8c0eb02f8241f5"
+        },
+        "play_features169.py": {
+          "bytes": 18521,
+          "key": "tracks/ncaaf/derived/fbs_v169/preparation/science/sha256/7d911de398a0277dbbef698f7575b6998ecdd656947ed3350262a5d2d148fae9/play_features169.py",
+          "sha256": "7d911de398a0277dbbef698f7575b6998ecdd656947ed3350262a5d2d148fae9"
+        },
+        "v169-history-registration.json": {
+          "bytes": 442,
+          "key": "tracks/ncaaf/derived/fbs_v169/preparation/science/sha256/3fef10da3c2b9d88cc9e984c4955658d1e42579577e79e581d0458a2025b220c/v169-history-registration.json",
+          "sha256": "3fef10da3c2b9d88cc9e984c4955658d1e42579577e79e581d0458a2025b220c"
+        },
+        "v169-history-witness.json.gz": {
+          "bytes": 89407,
+          "key": "tracks/ncaaf/derived/fbs_v169/preparation/science/sha256/757fb9a6fdeae0cd2e4da418d67f2c5a446f158d15927299ac8d8aa4f8001c5c/v169-history-witness.json.gz",
+          "sha256": "757fb9a6fdeae0cd2e4da418d67f2c5a446f158d15927299ac8d8aa4f8001c5c"
+        }
+      }
+    }
+  },
+  "resume": 0,
+  "resume_manifest": {
+    "bytes": 45827,
+    "key": "tracks/ncaaf/derived/fbs_v169/qualification/19b322529817a361dc14a75ce6a9c4c9cb4a8692c10dca6c1c87d2e371bc7ae6/returns/sha256/029351961a392dd2a896be6d3ec780443cf3f5c29c387624f8b041a73d9ecb8b/MANIFEST.json",
+    "sha256": "029351961a392dd2a896be6d3ec780443cf3f5c29c387624f8b041a73d9ecb8b"
+  },
+  "resume_used_empty_cache": true,
+  "schema": "fbs.qualification.v169.1",
+  "source_reused": true,
+  "space_s3_matching": true,
+  "stages": [
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 1,
+      "partial_source_rows": 0,
+      "reused": 0,
+      "stage": 1,
+      "substage": "Startup",
+      "substage_number": 1,
+      "total": 1,
+      "unit": "startup"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 3,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 3,
+      "stage": 1,
+      "substage": "Verify the active owner paths, completed V168 return and execution receipts",
+      "substage_number": 2,
+      "total": 3,
+      "unit": "owner checks"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 158,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 158,
+      "stage": 1,
+      "substage": "Authenticate logical file hashes for all recovered rows, models and V156–V158 science",
+      "substage_number": 3,
+      "total": 158,
+      "unit": "return files"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 2,
+      "failed": 0,
+      "new": 1,
+      "partial_source_rows": 0,
+      "reused": 1,
+      "stage": 2,
+      "substage": "Refresh official FBS/FCS and postseason schedules and reconcile completed games",
+      "substage_number": 1,
+      "total": 2,
+      "unit": "calendar checks"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 1,
+      "stage": 2,
+      "substage": "Recover previously issued score distributions and freeze newly named games",
+      "substage_number": 2,
+      "total": 1,
+      "unit": "frozen score laws"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 43,
+      "failed": 0,
+      "new": 43,
+      "partial_source_rows": 0,
+      "reused": 0,
+      "stage": 2,
+      "substage": "Refresh featured and alternate Kalshi lines from the subscribed feed",
+      "substage_number": 3,
+      "total": 43,
+      "unit": "provider requests"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 144,
+      "failed": 0,
+      "new": 144,
+      "partial_source_rows": 0,
+      "reused": 0,
+      "stage": 2,
+      "substage": "Verify every fixture-market record and retain original quote and issue clocks",
+      "substage_number": 4,
+      "total": 144,
+      "unit": "current fixture markets"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 1,
+      "partial_source_rows": 0,
+      "reused": 0,
+      "stage": 2,
+      "substage": "Commit the complete current board to immutable owner storage",
+      "substage_number": 5,
+      "total": 1,
+      "unit": "dated boards"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 355,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 355,
+      "stage": 3,
+      "substage": "Resolve the subscribed Kalshi featured prices for each completed cutoff",
+      "substage_number": 1,
+      "total": 355,
+      "unit": "historical snapshots"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 901,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 901,
+      "stage": 3,
+      "substage": "Complete the subscribed alternate-line menu for every finished fixture",
+      "substage_number": 2,
+      "total": 901,
+      "unit": "fixture alternate menus"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 901,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 901,
+      "stage": 4,
+      "substage": "Read back saved repricing for every completed football fixture",
+      "substage_number": 1,
+      "total": 901,
+      "unit": "observed-price comparisons"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 4,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 4,
+      "stage": 4,
+      "substage": "Validate registered football panels, spreads, ensembles and cross-sport transfers",
+      "substage_number": 2,
+      "total": 4,
+      "unit": "cross-sport validation"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 1,
+      "stage": 4,
+      "substage": "Reconcile the preserved exact proof and the expanded provider population",
+      "substage_number": 3,
+      "total": 1,
+      "unit": "exact target audits"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1802,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 1802,
+      "stage": 4,
+      "substage": "Verify exact native rivals and earlier subscribed rows",
+      "substage_number": 4,
+      "total": 1802,
+      "unit": "historical evidence audits"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 294,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 294,
+      "stage": 4,
+      "substage": "Validate prior-season football features and registered cross-sport choices",
+      "substage_number": 5,
+      "total": 294,
+      "unit": "registered FBS challengers"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 1,
+      "partial_source_rows": 0,
+      "reused": 0,
+      "stage": 5,
+      "substage": "Build fixture, gap, source, model and Kalshi tables and both forward views",
+      "substage_number": 1,
+      "total": 1,
+      "unit": "reports"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 1,
+      "partial_source_rows": 0,
+      "reused": 0,
+      "stage": 5,
+      "substage": "Archive content-addressed private return parts",
+      "substage_number": 2,
+      "total": 1,
+      "unit": "return parts"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 158,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 158,
+      "stage": 5,
+      "substage": "Reconstruct and verify private files from durable parts",
+      "substage_number": 3,
+      "total": 158,
+      "unit": "private files"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 120,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 120,
+      "stage": 5,
+      "substage": "Verify every published board file against the durable bundle",
+      "substage_number": 4,
+      "total": 120,
+      "unit": "public files"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 2,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 2,
+      "stage": 6,
+      "substage": "Read back content-addressed owner and public pointers",
+      "substage_number": 1,
+      "total": 2,
+      "unit": "durable pointers"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 120,
+      "failed": 0,
+      "new": 0,
+      "partial_source_rows": 0,
+      "reused": 120,
+      "stage": 6,
+      "substage": "Authenticate each public board file for the GitHub edition",
+      "substage_number": 2,
+      "total": 120,
+      "unit": "GitHub members"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 1,
+      "failed": 0,
+      "new": 1,
+      "partial_source_rows": 0,
+      "reused": 0,
+      "stage": 6,
+      "substage": "Build, publish and verify the GitHub edition and rolling views",
+      "substage_number": 3,
+      "total": 1,
+      "unit": "GitHub publication"
+    },
+    {
+      "blocked": 0,
+      "deferred": 0,
+      "done": 2,
+      "failed": 0,
+      "new": 2,
+      "partial_source_rows": 0,
+      "reused": 0,
+      "stage": 6,
+      "substage": "Read back the publication disposition and completion receipt",
+      "substage_number": 4,
+      "total": 2,
+      "unit": "execution receipts"
+    }
+  ],
+  "v169_production_pointer_absent": true,
+  "verified_utc": "2026-12-08T02:20:32.247005+00:00",
+  "package": {
+    "bytes": 12373279,
+    "key": "tracks/ncaaf/derived/fbs_v169/qualification/19b322529817a361dc14a75ce6a9c4c9cb4a8692c10dca6c1c87d2e371bc7ae6/verification/sha256/d6c3e9c3d17b91514fb34b6d8b04cf6f2f63328f565eb9640e49c0bca06ba7aa/FBS_V169_Qualified_Owner_19b322529817.zip",
+    "sha256": "d6c3e9c3d17b91514fb34b6d8b04cf6f2f63328f565eb9640e49c0bca06ba7aa"
+  },
+  "independent_verification": {
+    "bytes": 24351,
+    "key": "tracks/ncaaf/derived/fbs_v169/qualification/19b322529817a361dc14a75ce6a9c4c9cb4a8692c10dca6c1c87d2e371bc7ae6/verification/sha256/9b6410be2b5d7495c7ca38031bd35cbb8ded206a914442f113d76917b167a42d/qualification.json",
+    "sha256": "9b6410be2b5d7495c7ca38031bd35cbb8ded206a914442f113d76917b167a42d"
+  },
+  "qualification_helper": {
+    "status": "Completed",
+    "start_utc": "2026-12-08T02:08:10.700000Z",
+    "end_utc": "2026-12-08T02:15:00.294000Z",
+    "max_seconds": 1200
+  }
+}
