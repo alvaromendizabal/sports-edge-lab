@@ -18,7 +18,7 @@ The **11:32:57 a.m. Pacific** issue covers **344 men’s and 294 women’s games
 
 The eight-day board contains 241 prices and 1,673 named missing inputs. The original-issue audit contains 157 matched grades and 11,786 exclusions, each visible in the corresponding game row.
 
-The full-season archived-score study reached 1,451/2,014 men’s winners and 1,421/1,967 women’s winners. The selections were evaluated retrospectively. The study also reports prospective issue eligibility and same-contract Kalshi controls for its priced samples. [Archived component tests, all 72 challenger scorecards and missing inputs](../research/2026-12-08-archive-committees-200/README.md)
+The full-season archive study scored **1,451/2,014 men’s winners (72.05%)** and **1,421/1,967 women’s winners (72.24%)** across all 3,981 finals. These are retrospective outright results. On six school-verified November fixtures, the historical subscriber audit recovered 12 men’s and four women’s priced contracts. Each snapshot was 4 minutes 24 seconds before T−15. The 16 prices added no original pre-cutoff tickets or exact-T−15 certifications. [Full-season outright study and all decisions](../research/2026-12-08-archive-committees-200/README.md) · [16 recovered historical contracts and matched controls](../research/2026-12-08-original-cutoff-issues/school-schedule-reconciliation/README.md) · [157 original sides on selected markets](../research/2026-12-08-original-cutoff-issues/README.md)
 
 | Division | December 8–15 picks | Priced winner / spread / total | Fresh winner / spread / total | Full-season fixture ledger | Latest owner run |
 | --- | --- | ---: | ---: | --- | --- |
