@@ -1,0 +1,88 @@
+{
+  "registered_policies": 6,
+  "distinct_2026_games": 193,
+  "historical_weather_fit_games": 158,
+  "2025_regular_games": 272,
+  "independent_forward_issues": 0,
+  "direct_weather_2026_games": 105,
+  "graded_decisions": 3468,
+  "scorecards": 72,
+  "coverage_rows": 579,
+  "weekly_freezes": 39,
+  "weather_archives": 40,
+  "coefficients_margin_total": {
+    "saved receiver": [
+      [],
+      []
+    ],
+    "outdoor intercept": [
+      [
+        0.39948779150548513
+      ],
+      [
+        -0.34780189826666685
+      ]
+    ],
+    "full weather": [
+      [
+        -0.40986060766676097,
+        0.9253827691336032,
+        0.02666355740247019,
+        0.14097877580376922
+      ],
+      [
+        2.022191962313527,
+        -2.3835930904722393,
+        -1.9053197522791518,
+        1.677928571387747
+      ]
+    ],
+    "omit wind": [
+      [
+        0.2939947265346589,
+        0.3545524105913765,
+        0.17502518576259568
+      ],
+      [
+        0.20920736042246568,
+        -2.7498930801742447,
+        1.590232117293163
+      ]
+    ],
+    "omit gust": [
+      [
+        -0.4118007411687809,
+        0.9355747147938962,
+        0.14103993834553175
+      ],
+      [
+        2.16082967774135,
+        -3.1118873344695923,
+        1.6735580293343868
+      ]
+    ],
+    "omit precipitation": [
+      [
+        -0.40126518639022735,
+        0.9298692675673578,
+        0.026922850690424126
+      ],
+      [
+        2.124494616459743,
+        -2.330194812152943,
+        -1.9022336450708401
+      ]
+    ]
+  },
+  "input_digests": {
+    "airport-taf.csv.gz": "1b1a05d24d6a682c2fd49f51272c9b49d807d6f55541b9abacecea694638d43b",
+    "airport-scores-2025.csv.gz": "852abbb3d05a33fca59fe60b623117c5e6e0fdb42b485fb1ee7415b9a4a5f85f",
+    "source-index.json": "bf967545d772e9b4e707534ea30be0863161dd83c9a8e8e7b9a6999b782e0e63"
+  },
+  "outputs": {
+    "scorecards.csv": "f13d20a8c827aa6fec60bab58e729af21aeb9a1f62e781c7a5c091f5752f3b93",
+    "decisions.csv": "e43256a139ecbf1aa2d4a8123f96cb2f62faedc0d2b80cf9ab172edea27ddcd1",
+    "coverage.csv": "c89124b29759ad3a71a18e31b60592b4a0cca2cc67d8f12382e65e335b3e0738",
+    "weekly-freezes.csv": "fa5febd7a177c969f053a769f83578819129e3eff18e88435e980d3dda72194d"
+  }
+}
