@@ -1,0 +1,16 @@
+game_id,pick,model_probability,gross_payout,quote_utc,issue_utc,status
+2026_14_MIN_NE,Over 39.5,0.504020927,49/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_ATL_CLE,Under 36.5,0.587483813,189/100,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_CHI_MIA,Over 42.5,0.54428738,48/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_DEN_NYJ,Over 42.5,0.559235799,48/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_HOU_WAS,Over 44.5,0.533368087,48/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_IND_PHI,Under 41.5,0.514904531,49/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_KC_CIN,Over 47.5,0.625123541,49/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_NO_CAR,Over 45.5,0.575582718,49/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_TB_BAL,Under 43.5,0.519434965,48/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_TEN_DET,Over 54.5,0.636475606,49/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_LAC_LV,,,,,,No current two-sided total
+2026_14_LA_SF,Over 46.5,0.533220155,49/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_NYG_SEA,Under 40.5,0.502654939,2,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_BUF_GB,Over 49.5,0.617934152,51/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
+2026_14_PIT_JAX,Under 39.5,0.562556253,52/25,2026-12-08T19:32:58Z,2026-12-08T19:37:22.049295Z,Independent pregame issue; settlement pending
