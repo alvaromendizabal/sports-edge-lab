@@ -1,35 +1,37 @@
 {
-  "as_of": "2026-12-08T22:51:47.803008+00:00",
-  "capture_sha256": "f6d1f291ba38656b3d07173cc586826a672928de0a6aaf2c1d344420818510e1",
-  "received_through": "2026-12-08T22:35:09.837362+00:00",
-  "requests": 80,
-  "events": 76,
-  "credits": 306,
+  "as_of": "2026-12-08T23:16:44.661900+00:00",
+  "capture_sha256": "269dad40aa913843e95f09ae32a1600338be18146cb959fea849f0f6d4886f39",
+  "received_through": "2026-12-08T23:11:49.734592+00:00",
+  "requests": 78,
+  "events": 74,
+  "credits": 298,
   "divisions": {
     "ncaam": {
       "fixtures": 344,
       "slots": 1032,
       "counts": {
         "winner": {
-          "issued": 84,
+          "earlier reviewed issue": 1,
+          "issued": 83,
           "missing": 260
         },
         "spread": {
-          "missing": 298,
-          "issued": 46
+          "missing": 300,
+          "issued": 44
         },
         "total": {
-          "issued": 61,
-          "missing": 283
+          "earlier reviewed issue": 1,
+          "issued": 45,
+          "missing": 298
         }
       },
-      "new_issues": 188,
-      "unchanged_current_issue_clocks": 3,
-      "prior_issue_carried_for_missing_rank_one": 1,
+      "new_issues": 171,
+      "unchanged_current_issue_clocks": 1,
+      "prior_issue_carried_for_missing_rank_one": 19,
       "price_origins": {
-        "Current subscriber capture": 170,
+        "Current subscriber capture": 151,
         "Retained earlier quote": 21,
-        "Preserved pregame issue": 0
+        "Preserved pregame issue": 2
       }
     },
     "ncaaw": {
@@ -39,27 +41,28 @@
         "winner": {
           "missing": 226,
           "earlier issue": 3,
-          "earlier reviewed issue": 1,
-          "issued": 64
+          "earlier reviewed issue": 4,
+          "issued": 61
         },
         "spread": {
           "missing": 290,
           "earlier issue": 3,
-          "issued": 1
+          "earlier reviewed issue": 1
         },
         "total": {
           "missing": 287,
           "earlier issue": 3,
-          "issued": 4
+          "earlier reviewed issue": 1,
+          "issued": 3
         }
       },
-      "new_issues": 68,
-      "unchanged_current_issue_clocks": 1,
+      "new_issues": 14,
+      "unchanged_current_issue_clocks": 50,
       "prior_issue_carried_for_missing_rank_one": 0,
       "price_origins": {
-        "Current subscriber capture": 6,
-        "Retained earlier quote": 63,
-        "Preserved pregame issue": 10
+        "Current subscriber capture": 3,
+        "Retained earlier quote": 61,
+        "Preserved pregame issue": 15
       }
     }
   }
