@@ -1,0 +1,106 @@
+{
+  "all_game_winner_correct": 704,
+  "all_game_winner_models": [
+    "ridge2020/half_book_margin/192",
+    "native_calibration"
+  ],
+  "archive_cards_including_overlapping_populations": 53016,
+  "archive_held_votes_including_overlapping_populations": 47677095,
+  "calibration_warning": "Selection-exposed historical comparisons. Newly evaluated combinations have zero independently issued and graded games.",
+  "completed": 901,
+  "counts": {
+    "spread": {
+      "best": 488,
+      "control": 460,
+      "missing": 0,
+      "paired": 901
+    },
+    "total": {
+      "best": 480,
+      "control": 447,
+      "missing": 0,
+      "paired": 901
+    },
+    "winner": {
+      "best": 695,
+      "control": 692,
+      "missing": 11,
+      "paired": 890
+    }
+  },
+  "cross_187": {
+    "component_refits": 0,
+    "details": {
+      "spread": {
+        "2025 underround": 0,
+        "2026 underround": 0,
+        "earlier_games": 391,
+        "last_week_inversion_votes": 350,
+        "unavailable authentic settlement timestamp": 0
+      },
+      "total": {
+        "2025 underround": 0,
+        "2026 underround": 0,
+        "earlier_games": 356,
+        "last_week_inversion_votes": 350,
+        "unavailable authentic settlement timestamp": 0
+      },
+      "winner": {
+        "2025 underround": 0,
+        "2026 underround": 0,
+        "earlier_games": 505,
+        "last_week_inversion_votes": 350,
+        "unavailable authentic settlement timestamp": 0
+      }
+    },
+    "held_calls": 94220,
+    "prior_only_fits": 9,
+    "registered": 35,
+    "scored": 315
+  },
+  "cross_188": {
+    "held_decisions": 37928,
+    "panels": 12,
+    "scorecards": 60,
+    "weekly_folds": 180
+  },
+  "fixed_source": "use original signed economic payoff, including orientation and fallback; reprice V158 distributions on new lines",
+  "native_line_menus_recomputed": 1789,
+  "original_signed_margin_checks": 2664090,
+  "original_team_votes_reproduced": {
+    "spread": 24273,
+    "total": 24138,
+    "winner": 23355
+  },
+  "prices": {
+    "spread": {
+      "newly priced": 2,
+      "same contract and quote": 899
+    },
+    "total": {
+      "later quote on original ticker": 6,
+      "newly priced": 1,
+      "same contract and quote": 894
+    },
+    "winner": {
+      "different contract or opposing winner book": 1,
+      "later quote on original ticker": 8,
+      "newly priced": 16,
+      "same contract and quote": 865,
+      "unpriced": 11
+    }
+  },
+  "primary_candidates": 28269,
+  "proven_best": null,
+  "provider_discarded_records": {
+    "all offers have zero available size": 11,
+    "unpaired or conflicting sides": 617
+  },
+  "provider_fixture_market_decisions": 2703,
+  "provider_raw_offer_rows": 70774,
+  "provider_rows_with_equal_clock_duplicate_records": 0,
+  "provider_rows_with_equal_clock_rivals": 0,
+  "registration": "FBS_V177_CLOSEST_NAMED_LEADERS_AND_DONOR_187_188_R1",
+  "score_distribution_sha256": "e7b4906873df58feceee4150cc9741b92ed56554b1873e237f7893953962ca4f",
+  "simultaneous_quote_failures": 0
+}

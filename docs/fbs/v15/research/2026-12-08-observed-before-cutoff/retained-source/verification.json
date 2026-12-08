@@ -1,0 +1,76 @@
+{
+  "verified_saved_raw_hashes": 22612,
+  "fixture_market_rows_reopened": 98,
+  "tickers": 436,
+  "quote_objects": 45,
+  "stats": {
+    "eligible_bar": 3018
+  },
+  "orderbook_close_candidates": 34,
+  "new_gap_candidates": 19,
+  "kinds": {
+    "total": 7,
+    "spread": 2,
+    "winner": 25
+  },
+  "distinct_archives_checked": 14,
+  "selection_sha256": "1efce41e0d8393b11f4a2dab45eae0c57ffff7d6fae457de3bc69ccc9cd58647",
+  "all_901_winner_sensitivity": {
+    "all": {
+      "n": 901,
+      "kalshi": 703,
+      "calibrated": 704,
+      "ridge": 704,
+      "calibrated_only": 12,
+      "kalshi_only_vs_calibrated": 11,
+      "ridge_only": 15,
+      "kalshi_only_vs_ridge": 14
+    },
+    "paired": {
+      "n": 890,
+      "kalshi": 692,
+      "calibrated": 693,
+      "ridge": 693,
+      "calibrated_only": 12,
+      "kalshi_only_vs_calibrated": 11,
+      "ridge_only": 15,
+      "kalshi_only_vs_ridge": 14
+    },
+    "trade-only": {
+      "n": 11,
+      "kalshi": 11,
+      "calibrated": 11,
+      "ridge": 11,
+      "calibrated_only": 0,
+      "kalshi_only_vs_calibrated": 0,
+      "ridge_only": 0,
+      "kalshi_only_vs_ridge": 0
+    }
+  },
+  "missing_two_sided_winner": 11,
+  "new_winners": 16,
+  "new_spreads": 2,
+  "new_totals": 1,
+  "nearer_quote_for_previously_priced_game_markets": 15,
+  "positive_volume_trades_used_only_in_secondary_panel": 11,
+  "direct_exchange_requests_for_new_odds": 0,
+  "fresh_official_settlement_checks": 2,
+  "independent_remaining_11_check": {
+    "source_batches": 189,
+    "games_with_winner_source_tasks": 11,
+    "all_trade_only_games": 11,
+    "native_requests_by_offset_and_interval": {
+      "(-60, 0, 1)": 33
+    },
+    "requests_extending_before_cutoff": 31,
+    "requests": 31,
+    "eligible_full_pairs": [],
+    "partial_book_rows": 36
+  },
+  "retained_quotes_trades_and_terms": {
+    "raw_observations": 45,
+    "terms_reconstructed_to_original_sha256": 45,
+    "two_sided_rows": 34,
+    "separate_trade_only_rows": 11
+  }
+}

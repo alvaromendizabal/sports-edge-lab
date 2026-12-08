@@ -1,0 +1,175 @@
+market,prior_scope,policy,correct,graded,kalshi_correct,selected,last_settlement
+winner,all 2025,control,371,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,original forecast,368,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 0d/2/0.5,376,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 0d/2/1,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 0d/2/2,371,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 0d/8/0.5,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 0d/8/1,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 0d/8/2,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 0d/24/0.5,374,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 0d/24/1,374,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 0d/24/2,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 28d/2/0.5,378,505,371,True,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 28d/2/1,375,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 28d/2/2,375,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 28d/8/0.5,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 28d/8/1,374,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 28d/8/2,378,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 28d/24/0.5,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 28d/24/1,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 28d/24/2,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 84d/2/0.5,375,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 84d/2/1,374,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 84d/2/2,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 84d/8/0.5,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 84d/8/1,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 84d/8/2,376,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 84d/24/0.5,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 84d/24/1,371,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,all 2025,team residual 84d/24/2,376,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,control,371,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,original forecast,368,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 0d/2/0.5,376,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 0d/2/1,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 0d/2/2,371,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 0d/8/0.5,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 0d/8/1,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 0d/8/2,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 0d/24/0.5,374,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 0d/24/1,374,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 0d/24/2,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 28d/2/0.5,378,505,371,True,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 28d/2/1,375,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 28d/2/2,375,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 28d/8/0.5,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 28d/8/1,374,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 28d/8/2,378,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 28d/24/0.5,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 28d/24/1,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 28d/24/2,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 84d/2/0.5,375,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 84d/2/1,374,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 84d/2/2,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 84d/8/0.5,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 84d/8/1,372,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 84d/8/2,376,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 84d/24/0.5,373,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 84d/24/1,371,505,371,False,2026-01-10T04:15:52.443206+00:00
+winner,native exact 2025,team residual 84d/24/2,376,505,371,False,2026-01-10T04:15:52.443206+00:00
+spread,all 2025,control,198,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,original forecast,206,391,198,True,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 0d/2/0.5,197,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 0d/2/1,200,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 0d/2/2,197,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 0d/8/0.5,189,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 0d/8/1,201,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 0d/8/2,199,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 0d/24/0.5,202,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 0d/24/1,192,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 0d/24/2,200,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 28d/2/0.5,187,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 28d/2/1,194,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 28d/2/2,201,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 28d/8/0.5,193,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 28d/8/1,188,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 28d/8/2,193,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 28d/24/0.5,203,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 28d/24/1,199,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 28d/24/2,192,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 84d/2/0.5,195,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 84d/2/1,199,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 84d/2/2,204,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 84d/8/0.5,191,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 84d/8/1,198,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 84d/8/2,198,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 84d/24/0.5,203,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 84d/24/1,193,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,all 2025,team residual 84d/24/2,193,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,control,198,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,original forecast,206,391,198,True,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 0d/2/0.5,197,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 0d/2/1,200,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 0d/2/2,197,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 0d/8/0.5,189,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 0d/8/1,201,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 0d/8/2,199,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 0d/24/0.5,202,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 0d/24/1,192,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 0d/24/2,200,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 28d/2/0.5,187,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 28d/2/1,194,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 28d/2/2,201,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 28d/8/0.5,193,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 28d/8/1,188,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 28d/8/2,193,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 28d/24/0.5,203,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 28d/24/1,199,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 28d/24/2,192,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 84d/2/0.5,195,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 84d/2/1,199,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 84d/2/2,204,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 84d/8/0.5,191,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 84d/8/1,198,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 84d/8/2,198,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 84d/24/0.5,203,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 84d/24/1,193,391,198,False,2026-01-20T05:07:01.626517+00:00
+spread,native exact 2025,team residual 84d/24/2,193,391,198,False,2026-01-20T05:07:01.626517+00:00
+total,all 2025,control,199,356,199,True,2026-01-20T05:10:31.104042+00:00
+total,all 2025,original forecast,186,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 0d/2/0.5,187,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 0d/2/1,187,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 0d/2/2,187,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 0d/8/0.5,188,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 0d/8/1,189,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 0d/8/2,190,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 0d/24/0.5,195,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 0d/24/1,192,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 0d/24/2,191,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 28d/2/0.5,191,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 28d/2/1,185,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 28d/2/2,185,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 28d/8/0.5,193,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 28d/8/1,193,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 28d/8/2,187,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 28d/24/0.5,193,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 28d/24/1,195,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 28d/24/2,187,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 84d/2/0.5,190,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 84d/2/1,190,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 84d/2/2,191,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 84d/8/0.5,191,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 84d/8/1,190,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 84d/8/2,191,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 84d/24/0.5,196,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 84d/24/1,192,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,all 2025,team residual 84d/24/2,190,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,control,199,356,199,True,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,original forecast,186,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 0d/2/0.5,187,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 0d/2/1,187,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 0d/2/2,187,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 0d/8/0.5,188,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 0d/8/1,189,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 0d/8/2,190,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 0d/24/0.5,195,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 0d/24/1,192,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 0d/24/2,191,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 28d/2/0.5,191,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 28d/2/1,185,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 28d/2/2,185,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 28d/8/0.5,193,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 28d/8/1,193,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 28d/8/2,187,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 28d/24/0.5,193,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 28d/24/1,195,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 28d/24/2,187,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 84d/2/0.5,190,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 84d/2/1,190,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 84d/2/2,191,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 84d/8/0.5,191,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 84d/8/1,190,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 84d/8/2,191,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 84d/24/0.5,196,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 84d/24/1,192,356,199,False,2026-01-20T05:10:31.104042+00:00
+total,native exact 2025,team residual 84d/24/2,190,356,199,False,2026-01-20T05:10:31.104042+00:00

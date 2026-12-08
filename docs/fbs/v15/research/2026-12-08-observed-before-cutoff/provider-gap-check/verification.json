@@ -1,0 +1,75 @@
+{
+  "source": "The Odds API",
+  "bookmakers": "kalshi",
+  "market_scope": "27 missing winner, two missing spread and one missing total comparisons from the prior 901-final native-plus-subscription panel",
+  "first_pass_offsets_minutes": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    45,
+    60,
+    90,
+    120,
+    180,
+    360,
+    720,
+    1440,
+    2880,
+    4320,
+    10080
+  ],
+  "explicit_event_offsets_minutes": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    90,
+    120,
+    180,
+    360,
+    720,
+    1440,
+    2880,
+    4320,
+    10080
+  ],
+  "first_pass_http200": 421,
+  "first_pass_fixture_comparisons": 529,
+  "first_pass_http404": 11,
+  "event_recheck_games": 11,
+  "event_recheck_http200": 233,
+  "event_recheck_http404": 9,
+  "provider_sweep_credits": 860,
+  "event_recheck_credits": 0,
+  "raw_comparison_dispositions": {
+    "spread": {
+      "event present without Kalshi bookmaker": 34
+    },
+    "total": {
+      "event present without Kalshi bookmaker": 17
+    },
+    "winner": {
+      "event absent from sport response": 9,
+      "event present without Kalshi bookmaker": 469
+    }
+  },
+  "first_pass_source_sha256": "5a49d801c0fc5d0b5b7421f0cce5383c0c185cb249a1fb504f49648b8b5eb0b7",
+  "forensic_recount_sha256": "17e9fc07f101189d6d265e58f0fd4b43cd31c086822b15f6941757944c170c48",
+  "explicit_event_report_sha256": "0436721aa40f783fd79112d65be3a62ac298c9fb6c7448c139696ff0190351b5",
+  "new_subscription_pairs": 0,
+  "raw_outcomes_remaining_after_sid_filter": 0,
+  "raw_eligible_outcomes_before_sid_filter": 0
+}

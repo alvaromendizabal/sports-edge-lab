@@ -1,0 +1,7 @@
+market,panel,correct,graded,kalshi_correct,registered_model
+winner,native expanded exact winner,623,816,620,"NFL team effects, paired score errors and confidence policies / conf_0525_curve__trees2020_local160"
+winner,native expanded exact winner,623,816,620,"NFL team effects, paired score errors and confidence policies / conf_0525_curve__v153_qual_mask_joint148_football_ridge_since_2020_mask_form"
+winner,native expanded exact winner,623,816,620,"NFL team effects, paired score errors and confidence policies / conf_0525_kalshi__trees2020_local160"
+winner,native expanded exact winner,623,816,620,"NFL team effects, paired score errors and confidence policies / conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form"
+spread,native certified or established,359,658,331,"NFL team effects, paired score errors and confidence policies / conf_0525_kalshi__joint_margin_a57b871ec2a9"
+total,native certified or established,336,606,300,family disagreement / earlier_season / pooled_opponents / ridge_2016

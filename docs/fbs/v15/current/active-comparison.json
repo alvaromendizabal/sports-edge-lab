@@ -1,0 +1,65 @@
+{
+  "all_winner_trade_sensitivity": {
+    "both_model_leaders_correct": 704,
+    "graded": 901,
+    "kalshi_correct": 703,
+    "supplemental_control_correct": 11,
+    "supplemental_last_trade_games": 11,
+    "two_sided_control_correct": 692,
+    "two_sided_games": 890
+  },
+  "fixture_count": 949,
+  "fixture_ledger_sha256": "164cbba71fea73d711649e108500bb2a97a70f019d9096bbe9dea3ef0e2ba341",
+  "matched_winner_leaders": [
+    {
+      "family": "Registered V173 confidence rule",
+      "fit": "Archived tree forecast and registered confidence rule",
+      "model": "conf_0525_kalshi__trees2020_local160"
+    },
+    {
+      "family": "Registered V173 confidence rule",
+      "fit": "Archived football ridge forecast and registered confidence rule",
+      "model": "conf_0525_kalshi__v153_qual_mask_joint148_football_ridge_since_2020_mask_form"
+    },
+    {
+      "family": "NFL 187 transfer to FBS",
+      "fit": "Calibration fitted only on 2025 FBS outcomes and held fixed during 2026 validation",
+      "model": "forecast-only preseason stack"
+    }
+  ],
+  "matched_winner_leaders_explanation": "Three winner methods tied at 695/890. Two use registered confidence rules on the archived tree and football ridge forecasts. The third is the forecast-only preseason stack transferred from NFL register entry 187. Its calibration used only 2025 FBS outcomes. The tie was observed in 2026 validation.",
+  "proven_best_model": null,
+  "scorecards": [
+    {
+      "additional_for_70": 0,
+      "completed": 901,
+      "fixed": 659,
+      "graded": 890,
+      "highest_retrospective": 695,
+      "kalshi": 692,
+      "market": "winner",
+      "missing": 11
+    },
+    {
+      "additional_for_70": 143,
+      "completed": 901,
+      "fixed": 448,
+      "graded": 901,
+      "highest_retrospective": 488,
+      "kalshi": 460,
+      "market": "spread",
+      "missing": 0
+    },
+    {
+      "additional_for_70": 151,
+      "completed": 901,
+      "fixed": 427,
+      "graded": 901,
+      "highest_retrospective": 480,
+      "kalshi": 447,
+      "market": "total",
+      "missing": 0
+    }
+  ],
+  "verified_owner_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01"
+}

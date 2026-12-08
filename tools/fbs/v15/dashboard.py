@@ -162,6 +162,54 @@ def exact_fixture_target(row, companion):
     return ["selected", row["winner_fixed_pick"], row["winner_fixed_correct"], str(companion["control_correct"] == "1")]
 
 
+def attach_active(data, fixtures):
+    summary = CURRENT / "active-comparison.json"
+    if not summary.is_file():
+        return
+    active = json.loads(summary.read_bytes())
+    if active["verified_owner_manifest"] != data["manifest"]:
+        return
+    ledger = CURRENT / "season-active.csv"
+    if hashlib.sha256(ledger.read_bytes()).hexdigest() != active["fixture_ledger_sha256"]:
+        raise ValueError("Active fixture ledger checksum differs")
+    selected = {r["game_id"]: r for r in rows(ledger)}
+    if len(selected) != len(fixtures) or len(selected) != active["fixture_count"]:
+        raise ValueError("Active season census differs")
+    for fixture, display in zip(fixtures, data["games"], strict=True):
+        r = selected[fixture["game_id"]]
+        if any(r[name] != fixture[name] for name in ("away", "home", "status", "cutoff_utc", "away_score", "home_score")):
+            raise ValueError("Active fixture identity differs")
+        details = []
+        for market in MARKETS:
+            def field(name):
+                return r[market + "_active_" + name]
+            def grade(name):
+                return {"1": "True", "0": "False", "": ""}[field(name)]
+            details.append([field("status"), field("fixed_pick"), grade("fixed_correct"), grade("kalshi_correct")])
+        display[8:] = [details]
+    for i, card in enumerate(active["scorecards"]):
+        available = [g[8][i] for g in data["games"] if g[8][i][0] == "selected"]
+        observed = (len(available), sum(r[2] == "True" for r in available), sum(r[3] == "True" for r in available))
+        if observed != (card["graded"], card["fixed"], card["kalshi"]):
+            raise ValueError("Active fixture grades differ from the matched scorecard")
+    data["active"] = active
+
+
+def active_markdown(active, prefix):
+    lines = ["| Market | Fixed on matched | Highest observed on matched | Kalshi on matched | Missing finals | Extra correct for 70% (highest) |",
+             "|---|---:|---:|---:|---:|---:|"]
+    for row in active["scorecards"]:
+        n = row["graded"]
+        lines.append(f'| {row["market"].title()} | {row["fixed"]}/{n} | {row["highest_retrospective"]}/{n} | {row["kalshi"]}/{n} | {row["missing"]} | {row["additional_for_70"]} |')
+    if active.get("matched_winner_leaders_explanation"):
+        lines += ["", active["matched_winner_leaders_explanation"]]
+    trade = active["all_winner_trade_sensitivity"]
+    lines += ["", "The highest observed policies were ranked on 2026 outcomes. Independent validation has yet to establish a best model.",
+              "", f'In a separate all-{trade["graded"]} outright comparison, the two original model leaders each scored {trade["both_model_leaders_correct"]}/{trade["graded"]}. Kalshi scored {trade["kalshi_correct"]}/{trade["graded"]} when {trade["supplemental_last_trade_games"]} positive-volume last trades supplemented the {trade["two_sided_games"]} two-sided controls.',
+              "", f"[All signed leader picks and grades]({prefix}research/2026-12-08-observed-before-cutoff/named-game-results.csv) · [Every official fixture and active market status]({prefix}current/season-active.csv) · [Validation and missing games]({prefix}research/2026-12-08-observed-before-cutoff/README.md)"]
+    return lines
+
+
 def load_board():
     source_dir, receipt = production_source(BOARD, CURRENT)
     season = rows(source_dir / "season.csv")
@@ -332,13 +380,18 @@ def load_board():
                              "report":path.parent.relative_to(BOARD).as_posix()+"/README.md"}
             break
 
-    return {**scorecards, "production_path":source_dir.relative_to(BOARD).as_posix(),"qualification":qualification,"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
+    data = {**scorecards, "production_path":source_dir.relative_to(BOARD).as_posix(),"qualification":qualification,"tests":tests,"analysis_label":analysis_label,"version":1,"verified":verified,"manifest":receipt["manifest_sha256"],"year":year,"start":str(anchor),"end":str(end),"metrics":metrics,"games":games,"week":week,"complete":sum(g[3]=="completed" for g in games),"future":sum(g[3]=="upcoming" for g in games),"open":sum(g[3]=="pending_participants" for g in games)}
+    attach_active(data, season)
+    return data
 
 
 def block(data,prefix):
     lines=["<!-- FBS_V15_VALIDATION -->", f'## FBS football · {data["year"]} season validation', "",
            f'[Latest verified owner export]({prefix}owner-runs/README.md) · [Rolling pregame board]({prefix}forward/week.md)', "",
            f'As of {instant(data["verified"]):%B %d, %I:%M %p %Z}, the owner has {data["complete"]} completed games, {data["future"]} scheduled games with named teams and {data["open"]} open postseason slots.',""]
+    if data.get("active"):
+        lines.extend(["**Latest two-sided prices at or before T−15**", "", *active_markdown(data["active"], prefix),
+                      "", "**V173 locked decisions and exact-price proof**", ""])
     if data.get("scorecards"):
         lines.extend(scorecard_table(data))
         lines.extend(["", "Each comparison grades the same games and contracts. Highest scores use retrospective 2026 selection. Independent evidence has yet to establish a best model."])
