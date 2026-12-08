@@ -39,3 +39,5 @@ The 100 intake records are individually classified against the pinned source reg
 The intake study reports 174 procedure-level results and 50,677 held decisions on saved NBA inputs. The shared football and college methods use NBA forecasts, scores and original native contracts as their inputs. Dated native settlements corroborate team scores. Independent first publication of every score before each earlier weekly cutoff remains unverified. The results are retrospective and carry the timing and fallback qualifications in the study. [Receiving methods, populations and matched controls](receiving-study.md) · [174 aggregate procedure scorecards](receiving-method-scorecards.csv)
 
 [Qualified guarded release](../qualified-ab55b1d0977d.md) · [Aggregate receiving result recorded in shared register](https://github.com/alvaromendizabal/sports-edge-lab/pull/661)
+
+[Seven transfer entries reviewed after the 100-entry release freeze](post-freeze-register-101-107.md) · [74 supplemental aggregate scorecards](post-freeze-register-101-107-aggregate.csv)
