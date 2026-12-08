@@ -73,20 +73,23 @@ def draw_picks(champs,score,raw,receipt,ranks):
     num=sum(bool(r['pick']) for r in champs);pairs=sum(bool(r['current_offered_ticker']) for r in raw.values())
     issue_clocks=[r['issue_utc'] for r in champs if r['issue_utc']]
     latest=max(issue_clocks,key=pt) if issue_clocks else ''
-    summary=f'<div class="statrow"><div class="stat"><strong>{num}/45</strong><small>Primary winner, spread and total picks</small></div><div class="stat"><strong>{pairs}/45</strong><small>Current two-sided paid offers</small></div><div class="stat"><strong>15 games</strong><small>December 8–15 · first kickoff Thursday</small></div></div>'
-    win=sec('This week’s primary picks',f'<div class="span"><p class="lede">Selections use the highest-ranked reviewed setting for each market. Each game shows the actual contract, source and original issue time. Score projections appear separately.</p><div class="actions">{dl("rankings.html","View the top five")}{dl("champion-picks.csv","Download picks")}</div></div>'+search_control(total=15))
+    summary=f'<div class="coverage-line"><span><b>{num}/45</b> selections</span><span><b>{pairs}/45</b> current pairs</span><span><b>15</b> games</span></div>'
+    win='<div class="pickbar">'+search_control(total=15)+'<div class="actions">'+dl('rankings.html','Model records')+dl('champion-picks.csv','Picks CSV')+'</div></div>'
     grouped=defaultdict(list)
     for g in homes:
         s=score[g];stamp=pt(s['start']);a,h=s['away'],s['home'];values=[];expanded=[];low=''
         for m in MK:
-            r=full[g,m];old=raw[g,m];name=r['model_name'];pick=r['pick'];off=bool(old['current_offered_ticker']) and old['current_offered_ticker']==r['ticker']
+            r=full[g,m];old=raw[g,m];name=r['model_name'];pick=r['pick'];rank1=next(v for v in ranks if v['market']==m and str(v['rank'])=='1')
+            record_line='Policy '+str(rank1['exact_correct'])+'/'+str(rank1['exact_graded'])
+            if rank1.get('restored_head_exact_correct'):record_line+=' · restored '+rank1['restored_head_exact_correct']+'/'+rank1['restored_head_exact_graded']
+            off=bool(old['current_offered_ticker']) and old['current_offered_ticker']==r['ticker']
             if pick:assert r['ticker'] and timeok(r['quote_utc'],r['issue_utc']) and timeok(r['issue_utc'],r['kickoff_utc'])
             mode=classify_source(r);bad=(not pick or not off)
             flags=(' <span class="flag">Earlier pair</span>' if pick and not off else '')
             bench=r.get('fixed_control') or old['last_paired_control']
             val=(enc(pct_label(r)) if pick else 'Awaiting a signed issue')+((' · '+money(r['pick_gross'])+' gross') if pick and r.get('pick_gross') else '')
             clocks=(f'Quote {clock(r["quote_utc"])}<br>Issue {clock(r["issue_utc"])}' if pick else enc(r['status']))
-            values.append(f'<section class="selection{" pending" if not pick else ""}"><span class="market">{label[m]}{flags}</span><b class="pick">{enc(pick or "No current pick")}</b><strong class="confidence">{val}</strong><span class="model">{enc(name)}</span><span class="quote">{clocks}</span><span class="mode">{enc(mode)}</span></section>')
+            values.append(f'<section class="selection{" pending" if not pick else ""}"><span class="market">{label[m]}{flags}</span><b class="pick">{enc(pick or "No current pick")}</b><strong class="confidence">{val}</strong><span class="model">{enc(name)}<small class="hist-record">{enc(record_line)} exact</small></span><span class="quote">{clocks}</span><span class="mode">{enc(mode)}</span></section>')
             yes=r.get('model_p_yes');basis=r.get('probability_basis') or '';thresh=r.get('decision_threshold')
             evid=f'YES output {pc(yes)}.' if yes else ''; evid+=' YES/NO decision threshold '+str(thresh)+'.' if thresh else ''
             prior=f' Previous primary {r["previous_pick"]}, issued {clock(r["previous_issue_utc"])}.' if r.get('previous_pick') and r.get('previous_issue_utc') else ''
@@ -101,7 +104,7 @@ def draw_picks(champs,score,raw,receipt,ranks):
     for day,fixtures in grouped.items():
         win+=f'<section data-day="{day}"><div class="datehead"><h2>{day.strftime("%A, %B %-d")}</h2><small>{len(fixtures)} '+('games' if len(fixtures)!=1 else 'game')+'</small></div>'+''.join(fixtures)+'</section>'
     support=sec('Quote coverage',f'<div class="block"><p>The subscription sweep completed {clock(receipt["latest_provider_completed_utc"])}. Fourteen games supplied a two-sided spread and total. The winner menus displayed separate team-YES offers, and Chargers–Raiders had an empty bookmaker menu. Selections carried from an earlier pair identify their original quote and issue clocks.</p><p>Twenty archived provider queries tested all 17 carried contract slots during the preceding review. The five Chargers–Raiders snapshots supplied zero Kalshi menus.</p><div class="actions">{dl("offer-status.csv","Quote evidence")}{dl("held-pair-historical-lookback.csv","Historical checks")}{dl("progress.html","Run log")}</div></div>')
-    return doc('picks','NFL picks',f'Week 14 · December 8–15, 2026 · Paid Kalshi sweep {clock(receipt["latest_provider_completed_utc"])}',summary+win+support,search_js())
+    return doc('picks','Week 14 primary picks',f'December 8–15 · Kalshi quotes checked {clock(receipt["latest_provider_completed_utc"])}',summary+win+support,search_js())
 def draw_rankings(ranks):
     rank1={x['market']:x for x in ranks if int(x['rank'])==1};cards=[]
     for m in MK:
@@ -115,7 +118,8 @@ def draw_rankings(ranks):
         for r in sorted((v for v in ranks if v['market']==m),key=lambda t:int(t['rank'])):
             exposure=f'{r["exact_direct"]} direct · {r["exact_fallback"]} fallback' if r['exact_direct']!='' else 'See source decision ledger'
             lines.append([r['rank'],f'<b>{enc(r["display_name"])}</b><small>{enc(r["origin"])}</small>',enc(ratio(r['exact_correct'],r['exact_graded'])),enc(ratio(r['exact_kalshi_correct'],r['exact_graded'])),enc(ratio(r['observed_correct'],r['observed_graded'])),enc(ratio(r['certified_correct'],r['certified_graded'])),enc(exposure)+'<small>Original policy issues graded '+enc(r.get("original_policy_issue_graded","0"))+'</small>'])
-        inner+=sec(label[m]+' rankings',table(['Rank','Reviewed model or policy','Exact T−15','Kalshi, same rows','Observed','Certified','Exact source'],lines,'ranktable'))
+        c=rank1[m]; record_caption=f'<p class="legend">{int(c["named_settings"]):,} eligible settings · {int(c["distinct_exact_votes"]):,} distinct exact-period decision patterns. {c["tied_best_settings"]} settings shared the best count across {c["best_distinct_exact_votes"]} distinct pattern'+('s' if int(c['best_distinct_exact_votes'])!=1 else '')+'.</p>'
+        inner+=sec(label[m]+' rankings',record_caption+table(['Rank','Reviewed model or policy','Exact T−15','Kalshi, same rows','Observed','Certified','Exact source'],lines,'ranktable'))
     inner+=sec('Validation and timing','<div class="block"><p>Observed uses the latest subscription quote at or before the 15-minute cutoff. Exact confirms the native quote at that instant. Certified also establishes coverage of the full menu used to select the contract. Spreads and totals use the line whose lower payout across the two sides is highest, without a floor or cap.</p><p>These are reviewed settings ranked on the 2026 outcomes shown. The separate weekly selector uses only earlier settlements and locks before its week. Each prospective call has a dated quote and issue. Proven predictive superiority requires independent forward evidence.</p><div class="actions">'+dl('rankings.csv','Top five per market')+dl('ranked-game-picks.csv','Every ranked historical decision')+dl('weekly-freezes.csv','Weekly selection locks')+'</div></div>')
     return doc('rankings','Model rankings','Top five reviewed settings for each market on matched 2026 Kalshi contracts. The first-ranked setting supplies the primary pick on each upcoming card. Models with identical exact-period votes share a decision pattern; each table shows five distinct patterns.',inner)
 def source_stats(r,now=None):
