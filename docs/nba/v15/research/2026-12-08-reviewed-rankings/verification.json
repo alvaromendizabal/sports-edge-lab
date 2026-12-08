@@ -1,0 +1,39 @@
+{
+  "earlier_per_market": 2,
+  "exact_per_market": 338,
+  "final_fixtures": 340,
+  "finalist_setting_markets_with_ties": 19,
+  "frozen_eligible_models_repriced": 5808,
+  "full_contracts": 1020,
+  "individual_decisions_rechecked": 6460,
+  "initial_full_comparisons_by_market": {
+    "spread": 9657,
+    "total": 9623,
+    "winner": 19572
+  },
+  "initial_full_comparisons_reproduced": 38852,
+  "newest_run_id": "20261208T213124.813624Z-7bc739",
+  "output_sha256": {
+    "five-distinct-ballots-and-ties.csv": "b41f7d82e5e63be4c4cbc4c072aa4b82ea460d2cf250c807adb17bf874a43dfa",
+    "reviewed-game-decisions.csv.gz": "ae0cbc99b221f1492dac1f197543ed35db4248e480e458f2259f542245c52558",
+    "reviewed-models.csv": "2cce3ab2fc6892c720b222ec882f422b5e880125d37f3b4700581bb3a8d8b9f5",
+    "reviewed-top-five.json": "85c8df485f4e6d8d4eafa905dd28bb3b9b661959ed6ce62159c903309e44d883"
+  },
+  "pins": {
+    "fixture_census.jsonl.gz": "3a707e2fa2bb5bac380be07e845ea23be736c40ef59c008e57d048f6d70f4cab",
+    "market_receiver_calls.jsonl.gz": "2b12b7d0ff9e2f5bb0727c36c38f6ca7ca23d23610011278d4dbd953a57d52e6",
+    "settlement_ledger.jsonl.gz": "c8f33128de176d3dc2ad112f3d002cd964a5593f4e28f8609287d734bf592fdc",
+    "shareable/closest-all-games.csv": "2b5ca35424557cf49fb7e9e47a628332f0d152c5a773486230c66d857360a6fa",
+    "shareable/closest-scorecards.csv.gz": "126391a419b1652feca1e0b715f8fb813195973a7ad38abf17769fa2e53fdb80",
+    "shareable/register194-decisions.csv.gz": "3e21d45aac14d82f76cd322aa334ebd78a34c36341defb92fbd615adc3be4124",
+    "shareable/season-model-graded-games.csv.gz": "39d586080fc0156bb091808799b41a27364f639c03d32e1df3186c7127d20c0c",
+    "target_manifest.jsonl.gz": "3dc5494b91ae0cbd166e5bd43f5e87f307f58c4557fb5451f5f3ce2cc907c453",
+    "through-208/decisions.csv.gz": "070a11b2f677ae663a9e9793380eb7e450521e638d685c6ee9d88d641fe2a24c",
+    "through-208/scorecards.csv": "ce0880bdf1dcf79977b80e2351201ba405b7ac2ebe5ab3224134efee09845335",
+    "through-213/scorecards.csv": "23a872706d7d78f61d1f57e132719c30cfbc934e921a9d771a14bf22aa384f9c"
+  },
+  "production_manifest_sha256": "1a6fc6e7682cad01c620f2cc4b9e263112d79f196dc76e0d30c6e468b069d260",
+  "through_213_new_full_comparisons_checked": 30,
+  "through_220_new_full_comparisons_checked": 39,
+  "through_222": true
+}
