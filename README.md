@@ -88,6 +88,8 @@ The V14 spread target was the full-game Kalshi line selected at T−15, with bot
 <!-- NFL_V14_CURRENT -->
 ## NFL · December 7 validation and pregame picks
 
+[Qualified NFL owner package, command and progress](tracks/nfl/current/research/v15-release-ef4acc6b1310/README.md) · [Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+
 [2026 historical validation using the nearest pregame market state](tracks/nfl/current/research/v15-nearest-pregame-20261207/README.md). All 192 finals have an observation at the 15-minute reference, yielding 575 binary grades and one winner tie.
 
 [Open all 16 upcoming NFL game cards, including Dallas at Seattle](tracks/nfl/current/upcoming-game-cards/README.md)

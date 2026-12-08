@@ -40,21 +40,26 @@ The search examined 1,040 saved settings, including 880 original settings and 16
 
 The FBS-inspired opponent comparison produced 128/191 winners, 94/192 observed spreads for its best-opponent routing and 97/192 for pooled opponents. Both methods scored 101/192 observed totals. Its matched controls scored 129, 99 and 101 respectively. The 70% goal remains open in all three markets. [Matched controls, held-week and fixed original settings, and opponent routing](matched-archive-review.csv)
 
-## New source comparison and 2025 return
+## Combined historical sources and the 2025 return
 
-The later owner return recovered **192 of 855 game-markets across 128 of 285 completed 2025 fixtures**. The 2024-only held-out model scored 74/119 winners against 83/119 for the matched control, 20/42 observed spreads against 20/42 and 16/31 observed totals against 18/31. Among market-wide certified lines, it scored 18/36 spreads against 18/36 and 16/30 totals against 17/30. The remaining 663 rows lack a verified pair in the acquired evidence. The earlier 123-grade edition retains its original scorecard and clocks. [All 1,431 game-market observations for both seasons](all-seasons-nearest-census.csv) · [Matched model and control by season and coverage](nearest-comparison-scores.csv) · [Earlier 2025 edition](../v15-20261207-1322/README.md#post-production-recovery-of-six-2025-playoff-grades)
+The two sources support **289 of 855 possible 2025 game-markets across 188 of 285 completed fixtures**. Previously verified native selections supply 192 grades and the additional provider observations supply 97. The frozen 2024-only model scored 74/119 winners against 83/119 for the matched control, 44/90 observed spreads against 45/90, and 44/80 observed totals against 38/80. Native-certified coverage remains 119 winners, 36 spreads and 30 totals. The model and control each scored 18/36 certified spreads, and the model scored 16/30 certified totals against 17/30. The combined odds sources leave 566 of the 855 2025 game-markets unresolved. The 2024 inventory accounts for all 855 game-markets and has zero verified pairs.
 
-The independent Odds API source yielded two-sided spread and total grades for **182 of 192 completed 2026 fixtures**, 364 binary grades in total. Its winner entries offered separate team YES tickers without a same-contract NO price. Ten games had no verified paired provider menu on the acquired pregame snapshots. The saved issue was usable directly on 11 games per market and the registered shorter-payout fallback supplied 171.
-
-| Independent provider comparison | Model | Same-contract control | Model only / control only correct | Additional correct for 70% |
+| Independent Odds API comparison | Model | Fixed same-contract control | Model only / control only correct | Additional correct for 70% |
 |---|---:|---:|---:|---:|
-| Winner | 0 graded | 0 graded | — | — |
-| Spread | 95/182 (52.2%) | 95/182 | 2 / 2 | 33 |
-| Total | 97/182 (53.3%) | 98/182 | 3 / 4 | 31 |
+| 2025 winner | 0 graded | 0 graded | — | — |
+| 2025 spread | 31/60 (51.7%) | 31/60 | 17 / 17 | 11 |
+| 2025 total | 35/62 (56.5%) | 29/62 | 18 / 12 | 9 |
+| 2026 winner | 0 graded | 0 graded | — | — |
+| 2026 spread | 95/181 (52.5%) | 95/181 | 2 / 2 | 32 |
+| 2026 total | 97/181 (53.6%) | 98/181 | 3 / 4 | 30 |
 
-Across these 364 paired provider market decisions, 358 chosen observations followed the reference by up to 36 seconds, and six preceded it. The oldest available snapshot preceded the reference by 605,062 seconds (seven days and 262 seconds). Every accepted snapshot preceded the official kickoff. The provider snapshot, bookmaker update and original kickoff are listed separately for each selected observation. The native observation at zero distance remains the primary source for all 192 2026 fixtures. [Provider census and actual clocks](provider-only-census.csv) · [Provider uncertainty and matched counts](provider-only-scores.csv) · [Registered primary rule](registered-nearest-scores.csv) · [All 39 market-week freezes](registered-nearest-weekly-freezes.csv)
+The provider returned paired market menus for 182 completed 2026 games. One Arizona–Los Angeles Chargers snapshot preceded the archived witness for the official kickoff. Its two candidate markets retain their evidence but are ineligible for this comparison. Ten other fixtures yielded no verified pair from the acquired provider snapshots. The resulting **181 games supplied 362 independently sourced market grades**. Eleven per market used a direct forecast and 170 used the fixed shorter-payout fallback. The team YES outcomes supplied by the provider use distinct native tickers, leaving no same-contract matched winner pair. All 192 fixtures remain in the primary combined-source ledger. Together the 2025 and 2026 provider-only comparisons supply 484 grades.
 
-[December 7–14 interactive game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [GitHub game-card deck](../../upcoming-game-cards/README.md)
+Of the 362 selected 2026 provider observations, 358 followed the 15-minute reference by up to 36 seconds and four preceded it. The earliest preceded that reference by 259,464 seconds (three days, 4 minutes and 24 seconds). Every selected observation preceded the official kickoff. Each clocked census retains the provider observation, bookmaker update, original kickoff witness and settlement. The exact native state remains closest for each 2026 primary market.
+
+[Full provider supplement with the all-season census, source clocks and scores](../v15-odds-api-nearest-pregame-20261207/README.md) · [Primary registered selector](registered-nearest-scores.csv) · [All 39 held-week freezes](registered-nearest-weekly-freezes.csv) · [Earlier 182-menu candidate review](https://github.com/alvaromendizabal/sports-edge-lab/blob/1baa3e6a9fa54523b60d38a3bbef600ff298af28/tracks/nfl/current/research/v15-nearest-pregame-20261207/README.md#new-source-comparison-and-2025-return)
+
+[Interactive game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [GitHub game-card deck](../../upcoming-game-cards/README.md) · [Qualified owner release](../v15-release-ef4acc6b1310/README.md)
 
 ## Full policy audit and verified 2025 checkpoint
 

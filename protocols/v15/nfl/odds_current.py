@@ -93,7 +93,7 @@ def _side(o,f,m,t,c,ev,market_sid):
 def normalized_pairs(fixture,market,observation):
     """Never combine opposing team YES, different market clocks, or partial offers from different blocks."""
     result=dict(pairs={},origin=ORIGIN,reason='No same-ticker provider YES/NO offer',price_precision=PRECISION,
-        native_price_exact=False,complete_native_menu=False,listed_tickers=0,one_sided=0,rejected_outcomes=0,provider_keys=[],indicative_sides={})
+        native_price_exact=False,complete_native_menu=False,listed_tickers=0,one_sided=0,rejected_outcomes=0,crossed_tickers=0,provider_keys=[],indicative_sides={})
     try:
         if observation.get('error'):
             raise ValueError(str(observation['error']))
@@ -146,6 +146,9 @@ def normalized_pairs(fixture,market,observation):
             latest=max(v[0] for v in choices);both=[v for v in choices if v[0]==latest]
             if len({(v[1],v[2]) for v in both})!=1:continue
             _,y,n,clock=both[0]
+            if 1/y+1/n<1:
+                result['crossed_tickers']+=1
+                continue
             result['pairs'][t]=dict(yes=str(1/y),no=str(1/n),yes_gross=str(y),no_gross=str(n),quote_utc=clock,
                 received_utc=r['received_utc'],source=h,terms=verified[t][0],exact_native_asks=False)
         result['listed_tickers']=len(listed);result['one_sided']=len(listed-set(result['pairs']))
