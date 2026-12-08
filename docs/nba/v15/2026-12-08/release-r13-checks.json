@@ -1,0 +1,95 @@
+{
+  "release": "NBA V15 R13",
+  "qualified": "qualified_for_user_launch",
+  "qualification_sha256": "3c616a2fb6a198e502080ab8018f3530483c5f33a7b1f61e2cb10bd809f613d5",
+  "executable_sha256": "a38f590883601fa342299677f4db37317b18bd174a9934c43d71e8aa610271ae",
+  "launcher_sha256": "7350dbda04515e4d607d9fa84965ca9d6df0699840552c3b40caf6cffca08d95",
+  "guarded_command_sha256": "144b07ed8b10bd0484a762ad589be7d8219b221baab85c550bacabd7bbd3d26b",
+  "production_main_launched": false,
+  "newest_production_checkpoint": "eb61befc840b5f5fe15be5075ac8190ececbd8fea3696b5a8fa0fa058afd7b7f",
+  "prepared_pointer_sha256": "9f67c7e9be29b3c0fd545b02a35069ef5733587b3d8fabdb0918a5ff860b3ea7",
+  "prepared_utc": "2026-12-08T22:52:25Z",
+  "normal_entrypoint": "bash \"$HOME/RUN_NBA_V15.sh\"",
+  "normal_entrypoint_sha256": "575f990e8e49d36d8eaf98bbadcdc0b0994781a66ce3c1f26750b55a7c5e6831",
+  "cases": {
+    "cold": {
+      "events": 801,
+      "exit": 0,
+      "last": {
+        "elapsed_seconds": 299.435,
+        "exit_status": "completed",
+        "remaining": 0,
+        "stages_complete": 5,
+        "steps_complete": 32,
+        "steps_total": 32
+      },
+      "manifest_sha256": "b419032395dd32c29c60935a77e4590b2580fef04ea4694b4451c6a3b2c9c8c3",
+      "name": "cold",
+      "returned_files": 394,
+      "run": "20261208T224347.986729Z-2ad502"
+    },
+    "interrupted": {
+      "events": 86,
+      "exit": 1,
+      "last": {
+        "elapsed_seconds": 37.477,
+        "exit_status": "partial_resumable",
+        "remaining": 296,
+        "stages_complete": 1,
+        "steps_complete": 6,
+        "steps_total": 32
+      },
+      "name": "interrupt"
+    },
+    "resumed": {
+      "events": 768,
+      "exit": 0,
+      "last": {
+        "elapsed_seconds": 271.654,
+        "exit_status": "completed",
+        "remaining": 0,
+        "stages_complete": 5,
+        "steps_complete": 32,
+        "steps_total": 32
+      },
+      "manifest_sha256": "8e73c57527785e6b8fd3891cf33b68605d2fcf8e71883699a60eaf9379f4287a",
+      "name": "resume",
+      "returned_files": 394,
+      "run": "20261208T224407.827405Z-b43738"
+    },
+    "seven": {
+      "events": 750,
+      "exit": 0,
+      "last": {
+        "elapsed_seconds": 188.543,
+        "exit_status": "completed",
+        "remaining": 0,
+        "stages_complete": 5,
+        "steps_complete": 32,
+        "steps_total": 32
+      },
+      "manifest_sha256": "d9e7898f32f7bf3ce3921fa701a085c56497653299b27319976906daae9524d5",
+      "name": "seven",
+      "returned_files": 394,
+      "run": "20261208T224857.334218Z-0080ef"
+    },
+    "warm": {
+      "events": 663,
+      "exit": 0,
+      "last": {
+        "elapsed_seconds": 206.014,
+        "exit_status": "completed",
+        "remaining": 0,
+        "stages_complete": 5,
+        "steps_complete": 32,
+        "steps_total": 32
+      },
+      "manifest_sha256": "8d69f1e721a084e7ad9781c59afbd1d31378bc6f764c577d5c5cbacc5ffd68be",
+      "name": "warm",
+      "returned_files": 394,
+      "run": "20261208T224845.214478Z-ed0bfb"
+    }
+  },
+  "forecast_cutoff_scorecards_sha256": "648cc3000ea2c8592f863e4824af4d8adf405f1823f815d32def3c9163c22f5a",
+  "proof_of_predictive_champion": false
+}

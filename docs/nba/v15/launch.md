@@ -1,4 +1,17 @@
-# Launch the verified NBA V15 owner
+# Launch the qualified NBA V15 owner
+
+From any directory in the existing NBA SageMaker Space, run the prepared R13 release with this command.
+
+```bash
+bash "$HOME/RUN_NBA_V15.sh"
+```
+
+The shortcut verifies the installer and executable SHA-256 before execution. The release uses automatic core selection, up to 42 workers and a $200 compute ceiling. It publishes the available forward picks, resumes the newest verified return, reprices saved forecasts and finishes its available work. The terminal shows five stages, 32 substages and completed / total work within each stage. Qualification finished December 8 at 2:52 p.m. Pacific. The next main run is yours to launch.
+
+[Qualification, file hashes and measured run times](2026-12-08/release-r13-a38f5908.md) · [Launch code pinned to this exact R13 binary](2026-12-08/run-r13-in-sagemaker.sh) · [NBA Game Center](https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/) · [Eight-day picks](2026-12-08/upcoming.md)
+
+<details>
+<summary>Archived launch instructions for earlier releases</summary>
 
 ## R11 for the NBA SageMaker Space
 
@@ -20,9 +33,6 @@ printf '%s  %s\n' "$expected" "$owner_file" | sha256sum --check --strict - &&
 The owner publishes current pregame picks, then reprices saved score laws and evaluates registered challengers on the season's matched contracts. Its final GitHub update includes all scheduled fixtures, leaderboard and game files, and a measured stage-by-stage progress summary for the dashboard. It saves and exits when the available work is complete.
 
 [Release checks and qualification outcomes](2026-12-08/release-88cf52fdeb19.md) · [Dashboard data and run progress](owner-runs/current-season.json) · [Latest pregame board](owner-runs/current-board.md)
-
-<details>
-<summary>Previous releases</summary>
 
 ## R10.1 for SageMaker
 
