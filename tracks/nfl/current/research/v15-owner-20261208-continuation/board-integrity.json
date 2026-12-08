@@ -1,0 +1,13 @@
+{
+  "archive": "NFL-2026-board.zip",
+  "sha256": "ad87bb2d0c0dd8a32e2814ce4870476cd005b6b28b266c3a1b42d00b35573971",
+  "bytes": 6585256,
+  "members": 100,
+  "crc_checked_members": 100,
+  "git_blob": "c282e0721d26f41d14bf96715b03df8ce676610d",
+  "home": "START.html",
+  "included_late_registered_comparisons": [
+    "NCAA 201",
+    "NCAA 202"
+  ]
+}

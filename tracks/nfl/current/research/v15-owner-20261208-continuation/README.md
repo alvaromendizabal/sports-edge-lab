@@ -38,10 +38,14 @@ The regular-season ledger has 272 fixtures across 18 weeks. The full census adds
 
 The paid sweep ended at 11:33:37 a.m. Pacific. All 45 primary selections across 15 December 8–15 fixtures are published with original clocks. Twenty-eight use fresh paired spreads and totals. Seventeen preserve earlier paired prices. The new totals challenger issued 14 prospective calls at 11:37:22 a.m. The Chargers–Raiders total lacked a current pair. These calls have zero settlements. [All primary and earlier paired issues](../../upcoming-game-cards/week-picks.csv) · [14 challenger picks and the missing pair](../../upcoming-game-cards/week14-frozen-totals.csv)
 
+The last two registered cross-sport comparisons used 44 archived NFL settings with a sport-only fallback. Their best observed settings scored 120/192 winners, 106/193 spreads and 85/193 totals. The 39 earlier-week nominations scored 113/192, 100/193 and 81/193. [All 141 scorecards](validation/sport-fallback-cards.csv) · [All 578 rows and direct forecast flags](validation/sport-fallback-votes.csv.gz)
+
 ## Source work and progress
 
 The last main completed 47/47 substages and 29,401/29,401 scientific jobs in 466 seconds. Forty-nine source tasks lacked sufficient signed evidence and 626 older source requests were deferred. For 15 unresolved 2025 fixtures, 30 additional earlier provider menus yielded 50 targeted fixture-market observations and zero attributable opposing pairs. The replacement retries rate-limited requests using shared pacing and the provider retry time. It also repairs divisional-market recognition. The source queue continues to identify individual missing evidence.
 
 The terminal lists every stage and substage at startup. Each registered replay now reports phases and measured work counts with completed, total and remaining values. The new per-game review substage links the weekly policy, reviewed forecast or fallback, native contract, shorter-payout control and settlement. Open `progress.html` in the invocation directory for the detailed run display. [Production task dispositions](../../upcoming-game-cards/production-task-dispositions/README.md) · [Qualification counters](qualification.json)
+
+The offline archive contains all 100 files, including the two additional transfer comparisons. [Archive SHA-256 and file count](board-integrity.json)
 
 Extract [the offline board](NFL-2026-board.zip?raw=true) and open `START.html` for the season, upcoming and settled-game views. The refreshed edition is also pinned [under the project’s dated dashboard](../../../../../docs/nfl/v15/2026-12-08-1133/index.md).
