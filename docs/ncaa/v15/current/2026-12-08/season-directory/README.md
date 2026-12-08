@@ -39,16 +39,16 @@ The 9:08:06 a.m. Pacific issuance uses The Odds API Kalshi quotes at 9:07:01–9
 
 ## Historical quote recovery
 
-Archived The Odds API responses supplied 674 additional market observations for 248 games across both divisions. The first pass recovered seven prices from nine targeted game/market checks. The second pass checked another 1,007 candidate rows and recovered 667 two-sided prices. All 1,016 checks are unique by official fixture and market. Each of the 342 unresolved rows lists the missing input. The paid account supplied the original snapshots. The second pass reused 2,990 receipts without another API request.
+The archived and expanded The Odds API menus supplied 684 additional market observations for 252 games across both divisions. The first pass recovered seven prices from nine targeted game/market checks. The second pass checked another 1,007 candidate rows and recovered 667 two-sided prices. Those first 1,016 checks are unique by fixture and market. A third pass obtained four expanded event menus and filled ten previously unavailable prices. It added one previously unexamined spread that remained unavailable. The combined 1,017-row file records each of the 333 remaining gaps. The paid account supplied the original snapshots. The second pass reused 2,990 receipts without another API request.
 
 | Division | Recovered winner prices | Recovered spreads | Recovered totals | Games with an additional price |
 | --- | ---: | ---: | ---: | ---: |
-| Men | 178 | 167 | 193 | 194 |
+| Men | 181 | 170 | 197 | 198 |
 | Women | 42 | 40 | 54 | 54 |
 
-The 454 recovered spreads and totals identify a common native instrument on both provider legs. The 220 winners retain two team-specific native instruments. Every recovered source has an observation time at or before the scheduled cutoff. These earlier observations add zero certified exact-T−15 contracts. Thirteen men’s decisions could be reconstructed by applying previously issued, clock-verified score forecasts to the same recovered native lines. The spreads scored **5/6 against Kalshi’s 3/6**, and totals scored **2/7 against 4/7**. Women had zero eligible reconstructed decisions. Six men’s signed winner forecasts had separate team-win tickers and lacked a verified opposing-side price on a single native contract. The original market-ticket scorecard and the frozen 16-panel comparisons retain their own grading populations.
+The 461 recovered spreads and totals identify a common native instrument on both provider legs. The 223 winners retain two team-specific native instruments. Every recovered source has an observation time at or before the scheduled cutoff. These earlier observations add zero certified exact-T−15 contracts. Thirteen men’s decisions could be reconstructed by applying previously issued, clock-verified score forecasts to the same recovered native lines. The spreads scored **5/6 against Kalshi’s 3/6**, and totals scored **2/7 against 4/7**. Women had zero eligible reconstructed decisions. Six men’s signed winner forecasts had separate team-win tickers and lacked a verified opposing-side price on a single native contract. The original market-ticket scorecard and the frozen 16-panel comparisons retain their own grading populations.
 
-[All 1,016 checked fixture/market rows with source times, native IDs, payouts and individual gaps](evidence/all-recovered-provider-cutoffs.csv.gz) · [Thirteen clocked forecast reconstructions and paired controls](evidence/cache-reconstructed-grades.csv) · [Search and validation receipt](evidence/cache-inventory-receipt.json)
+[All 1,017 unique checks, source times, native IDs, payouts and individual gaps](evidence/recovered-provider-cutoffs-0916.csv.gz) · [Four expanded historical menus, pregame schedule witnesses and controls](expanded-menus/README.md) · [Earlier 1,016-row cache-only and targeted checks](evidence/all-recovered-provider-cutoffs.csv.gz) · [Thirteen clocked forecast reconstructions and paired controls](evidence/cache-reconstructed-grades.csv) · [Search and validation receipt](evidence/cache-inventory-receipt.json)
 
 ## Reading the CSV files
 
@@ -75,7 +75,7 @@ The Python scripts use the standard library. The first command rebuilds the all-
 
 ```sh
 python scripts/fetch_catalog.py --output fresh-catalog
-python scripts/build_directory.py --men-fixtures ncaam-fixtures.csv.gz --women-fixtures ncaaw-fixtures.csv.gz --catalog evidence/catalog-events-0905.csv.gz --official evidence/official-refresh-0906.csv.gz --evidence evidence --men-week ../quotes-0908/ncaam-week.csv --women-week ../quotes-0908/ncaaw-week.csv --milestones evidence/milestone-identities.csv --recovered-provider evidence/all-recovered-provider-cutoffs.csv.gz --out reproduced
+python scripts/build_directory.py --men-fixtures ncaam-fixtures.csv.gz --women-fixtures ncaaw-fixtures.csv.gz --catalog evidence/catalog-events-0905.csv.gz --official evidence/official-refresh-0906.csv.gz --evidence evidence --men-week ../quotes-0908/ncaam-week.csv --women-week ../quotes-0908/ncaaw-week.csv --milestones evidence/milestone-identities.csv --recovered-provider evidence/recovered-provider-cutoffs-0916.csv.gz --out reproduced
 python scripts/reconcile_milestones.py --fixtures fixtures.csv --events kalshi-events.csv --evidence evidence --unmatched evidence/pre-milestone-unmatched.csv --cache milestone-cache --out milestone-identities-new.csv
 ```
 
