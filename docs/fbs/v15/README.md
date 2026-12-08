@@ -3,11 +3,11 @@
 
 [Launch V178](owner-runs/v178-qualified/README.md) · [All-season winner comparison and model audit](research/2026-12-08-complete-season-v178/README.md) · [Every signed model leader](research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Latest pregame picks](forward/week.md)
 
-[Launch the qualified V177 executable](owner-runs/v177-qualified/README.md) · [2026 model leaders and signed game grades](research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Current pregame picks](forward/week.md) · [Historical feature, calibration and cross-sport model audit](research/2026-12-08-observed-before-cutoff/historical-settings/README.md)
+[Previous V177 qualification](owner-runs/v177-qualified/README.md) · [2026 model leaders and signed game grades](research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [Current pregame picks](forward/week.md) · [Historical feature, calibration and cross-sport model audit](research/2026-12-08-observed-before-cutoff/historical-settings/README.md)
 
 [Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
 
-As of December 08, 09:33 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+The December 8 schedule reconciliation found 901 completed games, 41 scheduled games with named teams and seven open playoff slots. [Official fixture reconciliation](forward/v177/editions/6ccc31e71d85c29fa934935df080913171e49a47345c64242ceeb5184a7fa7eb/calendar.md)
 
 <!-- FBS_ACTIVE_COMPARISON -->
 **Latest two-sided prices at or before T−15**
@@ -22,7 +22,7 @@ Twelve registered winner settings tied at 695/890. Seven archive-confirmation se
 
 The highest observed policies were ranked on 2026 outcomes. Independent validation has yet to establish a best model.
 
-In a separate all-901 outright comparison, the two original model leaders each scored 704/901. Kalshi scored 703/901 when 11 positive-volume last trades supplemented the 890 two-sided controls.
+On all 901 finals, native calibration and `ridge2020/half_book_margin/192` each scored **704/901** on their archived team picks. Kalshi scored **703/901** using the same last-positive-volume-trade rule in every game. The 11 games without opposing winner asks are included in this directional comparison. [All-season validation, source rule and matched disagreements](research/2026-12-08-complete-season-v178/README.md)
 
 [All 14 leading settings and the completed comparison](research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [All 12,482 signed leader picks and grades](research/2026-12-08-observed-before-cutoff/registered-bounds/all-leading-game-decisions.csv.gz) · [Every official fixture and active market status](current/season-active.csv) · [Validation and missing games](research/2026-12-08-observed-before-cutoff/README.md)
 
