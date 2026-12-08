@@ -1,6 +1,6 @@
 # NBA validation and picks · December 7, 2026
 
-[Launch the qualified NBA owner in SageMaker](qualified-d991129eabe0.md) · 4/4 qualification runs passed
+[Launch the newest verified NBA owner in SageMaker](../launch.md) · [Qualification results](qualified-1f6d34aa7f61.md)
 
 **340 completed games · December 7–14 Pacific**
 
