@@ -45,3 +45,5 @@ The 196 recovered pregame schedule witnesses are visible in both season ledgers.
 [Season, quote and board checksum readback](verification.json) · [Two-season historical eligibility](historical.md)
 
 [Proven contract selections and the two-season model champion status](proven-best.md)
+
+Seven additional donor records were reviewed independently for men and women after the original 117-entry freeze. Two weekly NFL policies added 208 scorecards and 117,455 decisions. Neither changed a full-population leader. The subsequent FBS receipt covered the same two donor procedures. [Weekly expert and market-offset validation](../research/2026-12-07-alternate-lines/intake/weekly-replay/README.md) · [Later FBS receipt](../research/2026-12-07-alternate-lines/intake/later-fbs-result.md)

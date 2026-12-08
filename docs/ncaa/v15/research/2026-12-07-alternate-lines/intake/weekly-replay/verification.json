@@ -1,0 +1,16 @@
+[
+  {
+    "division": "ncaam",
+    "scorecards": 72,
+    "decisions": 65916,
+    "weight_receipts": 360,
+    "rows_sha256": "4cb529b54c2b51f340a079dd10097de62d8f2ad1d3309687498205f9e2214852"
+  },
+  {
+    "division": "ncaaw",
+    "scorecards": 72,
+    "decisions": 15399,
+    "weight_receipts": 368,
+    "rows_sha256": "c2ade743a57d0d5524e92ba10f159fa365017f9e1c51f2d2fa8403cd7f4d0c82"
+  }
+]
