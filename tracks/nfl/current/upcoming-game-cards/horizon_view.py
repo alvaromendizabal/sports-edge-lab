@@ -155,7 +155,7 @@ def draw(data,web,fixtures,champs,asof):
   dates.extend(r['issue_utc'] for r in read_optional(data,filename) if r.get('issue_utc'))
  asof=max(dates,key=utc)
  cal=milestone_calendar(data,fixtures,asof);old=compact_rank(data)
- ranks=read_optional(data,'cutoffs-top-five.csv')
+ ranks=read_optional(data,'cutoffs-top-five.csv')+read_optional(data,'t15-certified-top-five.csv')
  by_h=defaultdict(list)
  for r in ranks:
   h=hz(r['horizon']);by_h[h].append(r)
@@ -164,7 +164,7 @@ def draw(data,web,fixtures,champs,asof):
  future=read_optional(data,'cutoffs-future.csv')
  delayed=defaultdict(list)
  for r in future:delayed[hz(r['horizon']),r['game_id']].append(r)
- files=['cutoffs-source-per-pick.csv.gz','team-yes-source-per-pick.csv.gz','cutoffs-scores.csv.gz','team-yes-scores.csv.gz','team-yes-weekly-selector.csv','team-yes-weekly-freezes.csv','cutoffs-weekly-selector.csv','cutoffs-feature-coverage.csv','cutoffs-grade-census.csv','team-yes.csv','team-yes-top-five.csv','team-yes-game-picks.csv','team-yes-future.csv','cutoffs-fit-folds.csv','cutoffs-weekly-freezes.csv','cutoffs-raw-coverage.csv','cutoffs-quote-distances.csv','cutoffs-ranking-census.csv','cutoffs-matched-horizons.csv','cutoff-calendar.csv','cutoffs-top-five.csv','cutoffs-game-picks.csv','cutoffs-coverage.csv','cutoffs-future.csv','cutoffs-weekly.csv']
+ files=['t15-certified-top-five.csv','t15-certified-ranking-census.csv','t15-certified-game-picks.csv.gz','cutoffs-source-per-pick.csv.gz','team-yes-source-per-pick.csv.gz','cutoffs-scores.csv.gz','team-yes-scores.csv.gz','team-yes-weekly-selector.csv','team-yes-weekly-freezes.csv','cutoffs-weekly-selector.csv','cutoffs-feature-coverage.csv','cutoffs-grade-census.csv','team-yes.csv','team-yes-top-five.csv','team-yes-game-picks.csv','team-yes-future.csv','cutoffs-fit-folds.csv','cutoffs-weekly-freezes.csv','cutoffs-raw-coverage.csv','cutoffs-quote-distances.csv','cutoffs-ranking-census.csv','cutoffs-matched-horizons.csv','cutoff-calendar.csv','cutoffs-top-five.csv','cutoffs-game-picks.csv','cutoffs-coverage.csv','cutoffs-future.csv','cutoffs-weekly.csv']
  distances=read_optional(data,'cutoffs-quote-distances.csv')
  weekly=read_optional(data,'cutoffs-weekly.csv')
  locks=read_optional(data,'cutoffs-weekly-freezes.csv');locked_scores=read_optional(data,'cutoffs-weekly-selector.csv')
@@ -188,6 +188,8 @@ def draw(data,web,fixtures,champs,asof):
    candidate=[r for r in records if r['market']==m and str(r['rank'])=='1']
    counts[m]=max((n(r['graded']) for r in candidate),default=0)
   out+='<div class="statrow"><div class="stat"><strong>'+str(due)+'/79</strong><small>Scheduled fixtures past this cutoff</small></div><div class="stat"><strong>'+str(len({(r['game_id'],r['market']) for r in issued}))+'</strong><small>Upcoming game-markets with a dated issue</small></div><div class="stat"><strong>'+' / '.join(str(counts[m]) for m in MARKETS)+'</strong><small>Largest verified graded population · winner / spread / total</small></div></div>'
+  if h=='15m' and (data/'t15-certified-top-five.csv').is_file():
+   out+='<div class="block" data-pop="certified"><p><b>Certified totals leader · 111/175 (63.4%).</b> A separate search ranked all 36,228 reviewed settings within their certified market populations. The inverted N202 total with a 51.5% price gate and fixed-price fallback scored 111/175 against the same-contract Kalshi control at 89/175. The promoted exact-season totals leader scored 110/175 on the identical certified cohort. Current picks keep the promoted exact-season policy.</p><div class="actions">'+web.dl('t15-certified-top-five.csv','Certified-only top five')+web.dl('t15-certified-game-picks.csv.gz','Certified per-game decisions')+'</div></div>'
   if h!='15m' and 0<counts['winner']<=5:
    wins=[r for r in hist if hz(r['horizon'])==h and r['lane']=='observed' and r['market']=='winner' and str(r['rank'])=='1']
    small=[]
@@ -198,7 +200,7 @@ def draw(data,web,fixtures,champs,asof):
   if cohort:
    for (lane,m),rr in sorted(cohort.items(),key=lambda x:(x[0][0],MARKETS.index(x[0][1]))):
     rr.sort(key=lambda r:int(r['rank']))
-    mode=('Latest signed source at/before cutoff' if lane=='observed' else 'Exact native cutoff' if lane=='exact' else 'Full menu certified' if lane=='certified' else lane.replace('_',' '))
+    mode=('Latest signed source at/before cutoff' if lane=='observed' else 'Exact native cutoff' if lane=='exact' else 'Marketwide-certified · separate ranking' if lane=='certified' else lane.replace('_',' '))
     rows=[]
     for r in rr:
      good=n(r['correct']);graded=n(r['graded']);control=n(r['control_correct']);cand=get(r,'candidate','model_name')

@@ -8,6 +8,13 @@
     "policy_game_rows": 11237
   },
   "registration": "22b62584bf13943fc6c57fedb25536ed13c00ca8",
+  "separately_reranked_certified": {
+    "available_source_clocks_checked": 0,
+    "cutoff_quote_checks": 2720,
+    "leader_rows": 15,
+    "official_score_and_side_checks": 2720,
+    "policy_game_rows": 2720
+  },
   "team_yes": {
     "checked_per_game_votes": 2715,
     "checked_top_five": 15,
