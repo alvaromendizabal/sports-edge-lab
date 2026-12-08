@@ -2,14 +2,29 @@
 
 **Full season and Kalshi listings.** The season directory contains all 11,874 announced Division I fixtures and all 9,930 event listings returned by the six full-game series for 2026–27. The 8:26–8:28 a.m. Pacific scan matched 3,521 official games and retained 48 unassigned listing records. All 338 open listings map to 206 official games. Four women’s games on the morning forecast board were in progress at the 8:28 official schedule check. [Download every official fixture as a plain CSV](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Browse by month, market, open event or unmatched listing](2026-12-08/season-directory/README.md)
 
-The December 8 morning owner returns cover **344 men’s fixtures and 294 women’s fixtures** through December 15, Pacific time. The Odds API’s Kalshi observations were stamped 7:41:54 a.m. for men and 7:41:39 a.m. for women. Every quoted decision lists the picked side’s gross payout, the quote time and the original issue time. When a refresh lacked the offer, the board identifies the earlier issue and gives the reason. A winner score preview is available for all 638 fixtures, including 12 with an unverified tip time.
+The 8:44:09 a.m. Pacific edition covers **344 men’s games and 294 women’s games** through December 15. The Odds API’s Kalshi observations supplied 114 fresh pregame decisions. The ledger retains another 119 earlier pregame prices and six original prices on games already underway. All 638 fixtures have a winner score projection. Twelve have an unverified tip time. [Quote receipt, issue history and missing inputs](2026-12-08/quotes-0844/README.md)
 
-| Division | December 8–15 priced boards | Winner / spread / total with a price | From morning observations | Full-season fixture ledger | Latest owner output |
+| Division | December 8–15 picks | Priced winner / spread / total | Fresh winner / spread / total | Full-season fixture ledger | Latest owner run |
 | --- | --- | ---: | ---: | --- | --- |
-| Men | [344 fixtures](2026-12-08/ncaam.md) | 87 / 30 / 43 | 36 / 29 / 43 | [6,087 fixtures, 2,014 finals](../owner-runs/ncaam/20261208T154356296288Z/fixtures.csv.gz) | [Live scorecard and daily boards](../owner-runs/ncaam/latest/README.md) |
-| Women | [294 fixtures](2026-12-08/ncaaw.md) | 68 / 4 / 6 | 2 / 2 / 4 | [5,787 fixtures, 1,963 finals](../owner-runs/ncaaw/20261208T154313870858Z/fixtures.csv.gz) | [Live scorecard and daily boards](../owner-runs/ncaaw/latest/README.md) |
+| Men | [344 fixtures](2026-12-08/quotes-0844/ncaam.md) | 87 / 30 / 43 | 36 / 29 / 43 | [6,087 fixtures, 2,014 finals](../owner-runs/ncaam/20261208T154356296288Z/fixtures.csv.gz) | [Owner scorecard](../owner-runs/ncaam/latest/README.md) |
+| Women | [294 fixtures](2026-12-08/quotes-0844/ncaaw.md) | 68 / 4 / 7 | 1 / 1 / 4 | [5,787 fixtures, 1,963 finals](../owner-runs/ncaaw/20261208T154313870858Z/fixtures.csv.gz) | [Owner scorecard](../owner-runs/ncaaw/latest/README.md) |
 
 The independent owner returns report 1,945/1,945 provider tasks completed for men and 803/803 for women. The two queues closed with zero failed or remaining tasks. Unpriced slots on the boards identify the missing input, including an unmatched event, an absent opposing quote, an unavailable price for the projected winner or an unverified tip. [Men’s return](../owner-runs/ncaam/20261208T154356296288Z/run-summary.json) · [Women’s return](../owner-runs/ncaaw/20261208T154313870858Z/run-summary.json)
+
+## December 7 as-issued results
+
+Only decisions with both an original pregame model issue and a Kalshi control on the same game and contract enter this table. The control uses the quote at the original issue. The retrospective exact-T−15 comparisons appear in the season table below.
+
+| Division | Market | Model correct / graded | Kalshi correct / graded |
+| --- | --- | ---: | ---: |
+| Men | Winner | 12/14 | 12/14 |
+| Men | Spread | 11/17 | 10/17 |
+| Men | Total | 10/17 | 12/17 |
+| Women | Winner | 9/10 | 8/10 |
+| Women | Spread | 6/16 | 10/16 |
+| Women | Total | 12/16 | 10/16 |
+
+[Download the as-issued scorecards, paired counts and missing issues](as-issued-scorecards-dec07-2230.csv) · [Original issue clocks and prices](pregame-quote-issue-verification-dec07-2229.csv)
 
 ## 2026–27 validation on identical contracts
 
