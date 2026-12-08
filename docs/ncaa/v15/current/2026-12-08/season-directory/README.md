@@ -1,17 +1,17 @@
 # Division I basketball · 2026–27 fixture and Kalshi directory
 
-The calendar currently covers **11,877 NCAA fixtures** and preserves **11,878 announced fixtures** including the withdrawn Binghamton–Buffalo game. The 11:11 a.m. Pacific six-series exchange audit counted **9,988 season listings**. Of these, 9,949 map to 3,573 official fixtures. All 390 open listings map to 254 fixtures. The remaining 39 unassigned listings retain native IDs and individual identity evidence. The 16 current week date pages were refreshed at 11:09 a.m.; 376 verified calendar pages outside the board window retain their earlier source clocks.
+The full 11:31–11:34 a.m. Pacific NCAA sweep returned **11,877 current fixtures** across 392 date pages. One withdrawn Binghamton–Buffalo game remains in the 11,878-fixture archive. At 11:37 a.m. the six exchange series contained **9,992 season listings**, including **394 open listings on 258 official fixtures**. In total, 9,953 listings map to 3,577 official fixtures. Each of the remaining 39 listings retains its native ID and identity evidence.
 
-[Download all 6,089 men’s fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/ncaam-fixtures.csv) · [Download all 5,789 women’s archived fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/ncaaw-fixtures.csv) · [The 11,877 currently listed NCAA fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/current-fixtures.csv) · [Download every announced fixture as CSV](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Every fixture with Kalshi evidence](kalshi-games.csv) · [All 9,988 Kalshi events](kalshi-events.csv) · [All open listings](open-events.csv) · [All 39 unassigned listings](unmatched-events.csv) · [Market evidence and gaps for all 35,634 fixture/market slots](market-evidence.csv.gz)
+[Download all 6,089 men’s fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/ncaam-fixtures.csv) · [Download all 5,789 women’s archived fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/ncaaw-fixtures.csv) · [The 11,877 currently listed NCAA fixtures (CSV)](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/current-fixtures.csv) · [Download every announced fixture as CSV](https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/ncaa/v15/current/2026-12-08/season-directory/fixtures.csv) · [Every fixture with Kalshi evidence](kalshi-games.csv) · [All 9,992 Kalshi events](kalshi-events.csv) · [All open listings](open-events.csv) · [All 39 unassigned listings](unmatched-events.csv) · [Market evidence and gaps for all 35,634 fixture/market slots](market-evidence.csv.gz)
 
 | Division | Archive | Currently on NCAA schedule | Finals | With matched listing | With open listing |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Men | 6,089 | 6,089 | 2,014 | 1,811 | 141 |
+| Men | 6,089 | 6,089 | 2,014 | 1,815 | 145 |
 | Women | 5,789 | 5,788 | 1,967 | 1,762 | 113 |
 
 | Division and market | Exchange events | Matched to official fixture | Unresolved identity | Open |
 | --- | ---: | ---: | ---: | ---: |
-| Men · winner | 1,824 | 1,810 | 14 | 141 |
+| Men · winner | 1,828 | 1,814 | 14 | 145 |
 | Men · spread | 1,678 | 1,673 | 5 | 45 |
 | Men · total | 1,678 | 1,673 | 5 | 45 |
 | Women · winner | 1,772 | 1,762 | 10 | 113 |
@@ -22,7 +22,7 @@ The completed-game study lists one contract or a named gap for every official fi
 
 ## All Kalshi games, including unmatched games
 
-The game-level index contains **3,597 distinct games** and all 9,988 original listings. The men’s index contains 1,825 games (1,811 linked to NCAA fixtures and 14 unassigned). The women’s index contains 1,772 (1,762 linked and 10 unassigned). Each original event ID occurs exactly once across both files. [Every Kalshi game](all-kalshi-games.csv.gz) · [Men’s game index](ncaam-season-all-kalshi-games.csv.gz) · [Women’s game index](ncaaw-season-all-kalshi-games.csv.gz) · [All 39 unassigned listing records](unmatched-events.csv)
+The game-level index contains **3,601 distinct games** and all 9,992 original listings. The men’s index contains 1,829 games (1,815 linked to NCAA fixtures and 14 unassigned). The women’s index contains 1,772 (1,762 linked and 10 unassigned). Each original event ID occurs exactly once across both files. [Every Kalshi game](all-kalshi-games.csv.gz) · [Men’s game index](ncaam-season-all-kalshi-games.csv.gz) · [Women’s game index](ncaaw-season-all-kalshi-games.csv.gz) · [All 39 unassigned listing records](unmatched-events.csv)
 
 ## Outright winners on the sport schedule
 
@@ -37,7 +37,9 @@ This independent diagnostic grades original pregame winner projections or chrono
 
 ## Official schedule reconciliation
 
-The latest update found no further completed games. Omaha at CSU Bakersfield moved to in-progress. All 392 calendar dates have their own checked response clock and hash. The full six-series update identified 32 new season listings, including the Washington State–Weber State spread and total newly priced on the 11:10 board. [All 392 dated source records](evidence/full-season-pages-1111.csv) · [Complete fixture source](evidence/full-season-official-1111.csv.gz) · [Differences from the signed owner](evidence/full-season-reconciliation-1111.csv) · [Calendar summary](evidence/full-season-summary-1111.json) · [Six updated native listing series](evidence/catalog-update-1110.json) · [All-year catalog](evidence/catalog-events-1110.csv.gz) · [32 new event IDs](../quotes-1110/changed-native-events.csv) · [Latest pregame boards](../quotes-1110/README.md)
+All 3,981 final scores agree with the latest signed returns. The four additional December 12 men’s winner markets cover Longwood–Delaware State, Merrimack–Michigan State, Penn State–Illinois and North Florida–South Dakota. The 11:20/11:21 signed source files and the independent 11:37 count agree for all six series. The fixture files include every 11:32 weekly pick at its own quote and issue clocks. The public source bundle retains the archived HTTP receipt and hash for each calendar date. [Four added listings and official fixture IDs](evidence/four-new-mens-listings-1121.csv) · [Complete six-series catalog](evidence/catalog-events-1121.csv.gz) · [Original listing source clocks](evidence/catalog-update-1121.json) · [All 392 archived date receipts](evidence/official-date-receipts-1132.csv) · [Official fixture observations](evidence/official-census-1132.csv.gz) · [Independent census and verified input digests](evidence/census-and-checkpoint-1137.json) · [December 8–15 picks](../quotes-1132/README.md)
+
+The 11:11 update found no further completed games. Omaha at CSU Bakersfield moved to in-progress. All 392 calendar dates have their own checked response clock and hash. The full six-series update identified 32 new season listings, including the Washington State–Weber State spread and total newly priced on the 11:10 board. [All 392 dated source records](evidence/full-season-pages-1111.csv) · [Complete fixture source](evidence/full-season-official-1111.csv.gz) · [Differences from the signed owner](evidence/full-season-reconciliation-1111.csv) · [Calendar summary](evidence/full-season-summary-1111.json) · [Six updated native listing series](evidence/catalog-update-1110.json) · [All-year catalog](evidence/catalog-events-1110.csv.gz) · [32 new event IDs](../quotes-1110/changed-native-events.csv) · [Latest pregame boards](../quotes-1110/README.md)
 
 
 The 10:38:41–10:40:51 a.m. Pacific sweep returned 392/392 NCAA date pages. The latest 10:33–10:34 signed production returns and the full sweep agree on 2,014 completed men’s games and 1,967 women’s. Stony Brook beat Florida Atlantic 63–60 and St. Bonaventure beat Cornell 60–57. Eight previously verified school clocks are retained where the NCAA date feed omitted tipoff. One earlier fixture remains documented as withdrawn. [All 392 source receipts](evidence/full-season-pages-1040.csv) · [Official fixture observations](evidence/full-season-official-1040.csv.gz) · [Per-fixture reconciliation](evidence/full-season-reconciliation-1040.csv) · [Season counts](evidence/full-season-summary-1040.json) · [Original score source for the four December 8 finals](../quotes-1039/women-completed.json)
@@ -95,13 +97,13 @@ All 48 records that lacked an official binding in the initial scan were queried 
 
 ## Reproduce the calendar and market directory
 
-Supply the 10:34 men’s and 10:33 women’s signed owner fixture archives. The published calendar and six-series event snapshot reproduce the December 8 edition. A new official scan writes a new dated directory. Reusing a capture directory with `--resume` checks the prior response digest for each completed page.
+Supply the 11:21 men’s and 11:20 women’s signed owner fixture archives. The published calendar and six-series event snapshot reproduce the December 8 edition. A new official scan writes a new dated directory. Reusing a capture directory with `--resume` checks the prior response digest for each completed page.
 
 ```sh
 python scripts/scan_ncaa_season.py --out fresh-ncaa-pages --start 2026-10-07 --end 2027-04-20
 python scripts/reconcile_official_calendar.py --pages fresh-ncaa-pages --men-fixtures ncaam-fixtures.csv.gz --women-fixtures ncaaw-fixtures.csv.gz --out fresh-calendar
-python scripts/build_directory.py --men-fixtures ncaam-fixtures.csv.gz --women-fixtures ncaaw-fixtures.csv.gz --catalog evidence/catalog-events-1110.csv.gz --official evidence/full-season-official-1111.csv.gz --evidence evidence --men-week ../quotes-1110/ncaam-week.csv --women-week ../quotes-1110/ncaaw-week.csv --milestones evidence/milestone-identities.csv --school-clocks evidence/school-clock-witnesses.csv --recovered-provider evidence/recovered-provider-cutoffs-0916.csv.gz --out reproduced
+python scripts/build_directory.py --men-fixtures ncaam-fixtures.csv.gz --women-fixtures ncaaw-fixtures.csv.gz --catalog evidence/catalog-events-1121.csv.gz --official evidence/official-census-1132.csv.gz --evidence evidence --men-week ../quotes-1132/ncaam-week.csv --women-week ../quotes-1132/ncaaw-week.csv --milestones evidence/milestone-identities.csv --school-clocks evidence/school-clock-witnesses.csv --recovered-provider evidence/recovered-provider-cutoffs-0916.csv.gz --out reproduced
 python scripts/apply_checked_provider.py --source reproduced/market-evidence.csv --observations evidence/additional-subscriber-cutoff-prices-1057.csv.gz --output reproduced/market-evidence.csv.gz
 ```
 
-[Men’s signed 10:34 source](../../../owner-runs/ncaam/20261208T183408532255Z/publication.json) · [Women’s signed 10:33 source](../../../owner-runs/ncaaw/20261208T183333196743Z/publication.json) · [All published sizes and file hashes](manifest.json)
+[Men’s signed 11:21 source](../../../owner-runs/ncaam/20261208T192114433274Z/publication.json) · [Women’s signed 11:20 source](../../../owner-runs/ncaaw/20261208T192036420807Z/publication.json) · [All published sizes and file hashes](manifest.json)
