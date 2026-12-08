@@ -1,0 +1,37 @@
+panel,market,policy,correct,graded,kalshi_correct,wrong,missing_from_901,model_only,kalshi_only,direct,fallback,more_for_70
+latest available including cached native,spread,mandatory weekly,447,899,460,452,2,140,153,775,124,183
+latest available including cached native,spread,control unless earlier leader exceeds control,447,899,460,452,2,140,153,775,124,183
+latest available including cached native,spread,full-panel selection-exposed best component,488,899,460,411,2,166,138,747,152,142
+latest available including cached native,total,mandatory weekly,447,900,446,453,1,158,157,790,110,183
+latest available including cached native,total,control unless earlier leader exceeds control,447,900,446,453,1,158,157,790,110,183
+latest available including cached native,total,full-panel selection-exposed best component,479,900,446,421,1,187,154,887,13,151
+latest available including cached native,winner,mandatory weekly,675,874,677,199,27,6,8,462,412,0
+latest available including cached native,winner,control unless earlier leader exceeds control,676,874,677,198,27,5,6,315,559,0
+latest available including cached native,winner,full-panel selection-exposed best component,680,874,677,194,27,9,6,41,833,0
+native certified or established,spread,mandatory weekly,339,658,331,319,243,115,107,566,92,122
+native certified or established,spread,control unless earlier leader exceeds control,339,658,331,319,243,115,107,566,92,122
+native certified or established,spread,full-panel selection-exposed best component,359,658,331,299,243,128,100,575,83,102
+native certified or established,total,mandatory weekly,294,606,300,312,295,75,81,535,71,131
+native certified or established,total,control unless earlier leader exceeds control,294,606,300,312,295,75,81,535,71,131
+native certified or established,total,full-panel selection-exposed best component,320,606,300,286,295,110,90,603,3,105
+native certified or established,winner,mandatory weekly,589,780,591,191,121,6,8,411,369,0
+native certified or established,winner,control unless earlier leader exceeds control,590,780,591,190,121,5,6,297,483,0
+native certified or established,winner,full-panel selection-exposed best component,594,780,591,186,121,9,6,41,739,0
+native observed,spread,mandatory weekly,445,897,458,452,4,140,153,774,123,183
+native observed,spread,control unless earlier leader exceeds control,445,897,458,452,4,140,153,774,123,183
+native observed,spread,full-panel selection-exposed best component,486,897,458,411,4,166,138,747,150,142
+native observed,total,mandatory weekly,444,892,444,448,9,157,157,782,110,181
+native observed,total,control unless earlier leader exceeds control,444,892,444,448,9,157,157,782,110,181
+native observed,total,full-panel selection-exposed best component,475,892,444,417,9,185,154,879,13,150
+provider observed,spread,mandatory weekly,318,630,330,312,271,54,66,525,105,123
+provider observed,spread,control unless earlier leader exceeds control,318,630,330,312,271,54,66,525,105,123
+provider observed,spread,full-panel selection-exposed best component,340,630,330,290,271,123,113,611,19,101
+provider observed,total,mandatory weekly,397,765,383,368,136,160,146,686,79,139
+provider observed,total,control unless earlier leader exceeds control,397,765,383,368,136,160,146,686,79,139
+provider observed,total,full-panel selection-exposed best component,415,765,383,350,136,177,145,752,13,121
+provider observed,winner,mandatory weekly,579,765,578,186,136,11,10,705,60,0
+provider observed,winner,control unless earlier leader exceeds control,579,765,578,186,136,10,9,607,158,0
+provider observed,winner,full-panel selection-exposed best component,583,765,578,182,136,14,9,765,0,0
+native expanded exact winner,winner,mandatory weekly,618,816,620,198,85,6,8,428,388,0
+native expanded exact winner,winner,control unless earlier leader exceeds control,619,816,620,197,85,5,6,305,511,0
+native expanded exact winner,winner,full-panel selection-exposed best component,623,816,620,193,85,9,6,41,775,0

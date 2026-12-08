@@ -1,0 +1,45 @@
+{
+  "base_refits": 0,
+  "comparison_pairs": [
+    {
+      "decisions_changed": 2,
+      "panel": "expanded exact",
+      "rule": "earlier-week selection"
+    },
+    {
+      "decisions_changed": 1,
+      "panel": "expanded exact",
+      "rule": "fixed original setting"
+    },
+    {
+      "decisions_changed": 2,
+      "panel": "combined",
+      "rule": "earlier-week selection"
+    },
+    {
+      "decisions_changed": 1,
+      "panel": "combined",
+      "rule": "fixed original setting"
+    },
+    {
+      "decisions_changed": 1,
+      "panel": "subscription",
+      "rule": "earlier-week selection"
+    },
+    {
+      "decisions_changed": 0,
+      "panel": "subscription",
+      "rule": "fixed original setting"
+    }
+  ],
+  "expanded_2025": 538,
+  "expanded_2026": 816,
+  "extra_unique_games_by_season": {
+    "2025": 33,
+    "2026": 36
+  },
+  "held_decisions": 9820,
+  "independent_issues": 0,
+  "scorecards": 12,
+  "weekly_freezes": 90
+}

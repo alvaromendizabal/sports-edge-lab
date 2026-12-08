@@ -1,0 +1,32 @@
+{
+  "completed_conference_finals": 10,
+  "earlier_witness_counts": {
+    "spread": 391,
+    "total": 356,
+    "winner": 505
+  },
+  "exact_line_proof_gaps": {
+    "spread": 243,
+    "total": 295
+  },
+  "exact_winner_control_gaps": 85,
+  "fixtures_keys": 949,
+  "held_votes_recounted": 28446,
+  "independent_scorecards_recounted": 36,
+  "matched_game_and_gap_ledgers_partition_each_market": true,
+  "official_source_rows": {
+    "final": 901,
+    "pre": 13
+  },
+  "production_public_files": 211,
+  "publication_ledger_counts": {
+    "completed": 901,
+    "pending_participants": 7,
+    "upcoming": 41
+  },
+  "subscription_only_gaps": {
+    "spread": 271,
+    "total": 136,
+    "winner": 136
+  }
+}

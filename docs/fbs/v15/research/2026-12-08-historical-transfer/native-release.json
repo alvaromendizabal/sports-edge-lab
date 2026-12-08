@@ -1,0 +1,9 @@
+{
+  "release": "FBS V174R1",
+  "executable_sha256": "286a6c6c4dbd5a5ff8935772ff4d2899f2fe50a42c06f6e758051ed97e2911c7",
+  "native_qualification_utc": "2026-12-08T16:28:26Z",
+  "cold_checkpoint_exit": 75,
+  "empty_directory_resume_exit": 0,
+  "verified_storage_readback": true,
+  "main_launched_during_qualification": false
+}

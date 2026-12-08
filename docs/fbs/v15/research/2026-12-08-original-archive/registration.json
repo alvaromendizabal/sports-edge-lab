@@ -1,0 +1,8 @@
+{
+  "id": "FBS_V175_NBA168_ORIGINAL_V173_PORTFOLIO_R1",
+  "donor_ledger_rows": [168,175,176],
+  "scope": "Replay the NBA mandatory three-family weekly policy on the actual archived FBS V173 decision bits. NCAA receiver rows 175 and 176 reuse the same donor.",
+  "inputs": {"v173-nfl-all-decisions.zip":"ccb99b895553c339d54c6e633b1fc28a7686c5f042b5b15bb48b7ef70e0af280","v173-winner-extension-decisions.zip":"612d8b064eef56d298787309d8a1ef5485e9590da0d80313725d4c02429de66d"},
+  "selection": "Each market and panel uses its own original FBS member calls. Eligibility requires settlement strictly before Monday 00:00 Pacific and a contract from an earlier Pacific week. Use the original shorter-payout side until 32 eligible 2026 same-panel settlements. Then elect highest earlier-correct component, irrespective of whether it beats the market; resolve ties in donor family order team price, confidence, paired score, then the original FBS V173 order within family. Compare with a control-admissible sensitivity; report the winner selected on the entire 2026 panel as selection-exposed only. Grade all matched calls including market fallbacks. Exclude aggregating selector policies from component candidates. Validate every original and extended scorecard from the bit grids, independently reproduce every weekly lock, and require a per-ticker dated receipt/result hash for every eligible settlement. A held vote can be used at max(quote time, Monday lock), by the quoted fixture cutoff.",
+  "exposure": "Design and population previously examined; zero prospective issues or promotion. No base fits. Original archive and expansion hashed before this new receiver was computed."
+}

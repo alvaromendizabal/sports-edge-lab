@@ -1,0 +1,13 @@
+panel,market,signed_rows,eligible_source_settlements,settings,unique_vote_patterns
+combined,spread,899,899,1569,698
+combined,total,900,900,1569,382
+combined,winner,874,874,1569,469
+certified,spread,658,658,1569,523
+certified,total,606,606,1569,197
+established,winner,780,780,1569,469
+observed,spread,897,897,1569,698
+observed,total,892,892,1569,281
+subscription,spread,630,630,1569,38
+subscription,total,765,765,1569,37
+subscription,winner,765,765,1569,31
+expanded exact,winner,816,816,1569,469
