@@ -1,0 +1,28 @@
+{
+  "study": "NFL_V15_195_PRIOR_PRICE_BALLOT_MONDAY_COMMITTEE_R1",
+  "inputs": {
+    "evidence.json.gz": "00deaa934aca3a49b787a49b4e1975ecddd6e22aca77fbec48a845b6cfc1a863",
+    "family-tape.json.gz": "4032649a66afcbb90a24841218dec8ef80aa26be9eaeae38be083ccb25d7b078"
+  },
+  "registration_sha256": "64a1789c8ce4c3fb336535bbc8bbbc159b760736974927972cb4dda53fd04ecb",
+  "source_checkpoint": "6c530c9bdcbf5123d87f53ee302466c5914e7816c92a384941994cbbf41324e3",
+  "local_games": 193,
+  "prior_2025_graded": 415,
+  "source_2026_contracts": 578,
+  "policies": 8,
+  "held_decisions": 4624,
+  "scorecards": 72,
+  "market_week_locks": 39,
+  "held_week_election_reversal_checks": 39,
+  "prior_only_intercept_fits": 3,
+  "base_model_refits": 0,
+  "new_forward_issues": 0,
+  "proven_best": null,
+  "school_or_nba_grades_imported": 0,
+  "output_sha256": {
+    "held-decisions.csv": "f9450fe51705d60278cd1c964bfb23bb2ca3f37dbf9fff784da9306a22fc7a2e",
+    "intercept-fits.csv": "26096d03c0011d2d0037cfac47c33f8d24c8b23ebc6475d9e3cb6f143a693b5e",
+    "scorecards.csv": "6cef6e5edf0b1271e6008aac1bb7194a9bf42495e0c0186e06e3b79277ad786c",
+    "weekly-locks.csv": "f60d228bbddf1004133764714040d980f39add1aa6d89fecc128007aafb8a8ea"
+  }
+}

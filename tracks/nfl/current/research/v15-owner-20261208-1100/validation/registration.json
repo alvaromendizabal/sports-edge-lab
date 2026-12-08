@@ -1,0 +1,14 @@
+{
+  "id": "NFL_V15_195_PRIOR_PRICE_BALLOT_MONDAY_COMMITTEE_R1",
+  "donor_entries": [186,187,188,189,190,191,192,193,194,195],
+  "exposure": "Retrospective NFL 2026, after previous studies examined this season. No independent forecasts issued by this study.",
+  "rules": [
+    "Fit one intercept per market to 2025 binary outcomes using the logit of the admissible native midpoint as offset. Use L2 penalty 8 on the intercept, as for the NFL's source stack. Price equality uses the fixed shorter-payout control, native NO on a tie.",
+    "First elect among 27 residual settings on the earlier 2025 matched scorecards, using the saved registration order to break ties. Carry this nomination into 2026.",
+    "Each Monday at midnight Pacific with at least 32 strictly earlier settled games from earlier 2026 NFL weeks, elect either from the fixed control and 27 NFL-local residual settings (restricted) or add the older residual-only stack and the new fitted offset-only intercept (expanded). Ties prefer the opening prior nominee, then control, then registration order. Retain prior nominee when below 32. If quote precedes the lock, retain control.",
+    "Also re-evaluate the existing registered NBA-style four family committees using the NFL's nine signed local families and common Monday lock. Require 32 prior-week settlements and use the archived weekly incumbent in warmup. Election admits only results strictly earlier than freeze. A quote preceding the freeze falls back to the control.",
+    "Score independently on all observed, native exact and native exact market-wide certified. Do not re-elect inside subsets. The fixed shorter-payout control is identical by ticker, side and population. Count paired disagreements, Wilson intervals and week-block 95% bootstrap of accuracy differences, deterministic seed 7731 and 4000 draws. For each held week negate every held result and independently verify its election and picks."
+  ],
+  "inputs": {"evidence.json.gz":"00deaa934aca3a49b787a49b4e1975ecddd6e22aca77fbec48a845b6cfc1a863", "family-tape.json.gz":"4032649a66afcbb90a24841218dec8ef80aa26be9eaeae38be083ccb25d7b078"},
+  "known_coverage": "No priced 2024 paired grades. Available 2025 observations are 138 winners, 146 spreads, 131 totals. Previously registered residual methods use NFL-local history and imputations. The 2025 offset intercept uses only these earlier observations. Current-season choices are held-week replays."
+}

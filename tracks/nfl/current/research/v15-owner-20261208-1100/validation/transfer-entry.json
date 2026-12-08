@@ -1,0 +1,55 @@
+{
+  "id": "NFL_V15_195_PRIOR_PRICE_BALLOT_MONDAY_COMMITTEE_R1",
+  "kind": "NFL retrospective matched validation and archive comparison",
+  "receiver": "NFL",
+  "source_rows": [
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195
+  ],
+  "source_register_through": 195,
+  "report": "tracks/nfl/current/research/v15-owner-20261208-1100/validation/README.md",
+  "new_receiving_scorecards": 72,
+  "new_held_calls": 4624,
+  "new_prior_only_intercepts": 3,
+  "matrix_settings": 1040,
+  "matrix_ordinary": 880,
+  "matched_archive_scorecards": 3120,
+  "ordinary_and_diagnostic_matched_contrasts": 560,
+  "matrix_held_calls": 200400,
+  "prior_season_fit_graded": 415,
+  "source_exact_counts": {
+    "winner": [
+      136,
+      129,
+      191
+    ],
+    "spread": [
+      102,
+      99,
+      192
+    ],
+    "total": [
+      100,
+      101,
+      192
+    ]
+  },
+  "monday_three_leading_families_total": [
+    110,
+    101,
+    192
+  ],
+  "matrix_scorecards_sha256": "e03a6280d154f2e53e82e00a9406f70dd141f291e6115515cdcdb28f0d21396b",
+  "receiving_scorecards_sha256": "6cef6e5edf0b1271e6008aac1bb7194a9bf42495e0c0186e06e3b79277ad786c",
+  "base_refits": 0,
+  "prospective_issues": 0,
+  "proven_best": null
+}
