@@ -1,8 +1,54 @@
 {
-  "sha256": "bc314a2b3859260f62c232864aecd103491a772cc26a9ca34c20885d25e8e3e6",
-  "rows": 579,
+  "original_return": "20261208T191519Z-b149adc5df",
+  "examined_rows": 579,
   "fixtures": 193,
-  "native_contract_selection_and_weekly_ledger_matches": 579,
-  "weekly_checked": true,
-  "observed_binary": 578
+  "public_paired_file_git_blob": "25ff13fd079462977051e856afe2e7ad54b6741d",
+  "contract_grade_counts": {
+    "observed,spread": [
+      193,
+      116,
+      100
+    ],
+    "exact,spread": [
+      192,
+      115,
+      99
+    ],
+    "certified,spread": [
+      178,
+      108,
+      91
+    ],
+    "observed,total": [
+      193,
+      118,
+      101
+    ],
+    "exact,total": [
+      192,
+      118,
+      101
+    ],
+    "observed,winner": [
+      192,
+      139,
+      130
+    ],
+    "exact,winner": [
+      191,
+      138,
+      129
+    ],
+    "certified,winner": [
+      191,
+      138,
+      129
+    ],
+    "certified,total": [
+      175,
+      105,
+      89
+    ]
+  },
+  "canonical_role": "best_reviewed is the most accurate ordinary season-reviewed setting in this edition. reviewed retains the previous fixed reference; weekly is the earlier-settled incumbent."
 }
