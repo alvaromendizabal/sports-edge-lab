@@ -89,6 +89,8 @@ def build(args):
                 if key_.startswith('pregame_'):
                     fixture[key_]=value
             if row.get('as_of_utc'):fixture['market_board_as_of_utc']=row['as_of_utc']
+    witness_path=getattr(args,'school_clocks',None)
+    witnesses={r['game_id']:r for r in rows(witness_path) if not r.get('conflict') and r.get('status')=='authenticated pregame school publication'} if witness_path else {}
     refresh=rows(args.official) if args.official else []
     for r in refresh:
         gid=r['game_id']
@@ -98,8 +100,19 @@ def build(args):
         if f.get('as_of_utc') and stamp(r['official_observed_utc']) < stamp(f['as_of_utc']):continue
         f.update({k:r[k] for k in ('away','home','status','scheduled_start','official_observed_utc')})
         f['official_source_sha256']=r['source_sha256']
+        f['official_presence']=r.get('official_presence','returned on dated NCAA scoreboard')
+        f['ncaa_reported_tip_utc']=r['scheduled_start']
+        f['school_witness_url']=''
+        if r['status']=='completed' and r.get('home_final','')!='' and r.get('away_final','')!='':
+            f['home_final'],f['away_final']=r['home_final'],r['away_final']
+        witness=witnesses.get(gid)
+        if witness:
+            if witness['school_tip_utc']!=f['owner_scheduled_start'] or r['scheduled_start'] or not witness['school_url']:
+                raise ValueError('Independent school time disagrees with signed fixture or official current source')
+            f['scheduled_start']=witness['school_tip_utc']
+            f['school_witness_url']=witness['school_url']
         f['official_eastern_date']=r['date_eastern']
-        if r['scheduled_start']:f['date_pacific']=stamp(r['scheduled_start']).astimezone(PACIFIC).date().isoformat()
+        if f['scheduled_start']:f['date_pacific']=stamp(f['scheduled_start']).astimezone(PACIFIC).date().isoformat()
         elif not f.get('date_pacific'):f['date_pacific']=r['date_eastern']
     normalize=json.loads((evidence/'normalized-name-aliases.json').read_text())
     def norm(s):
@@ -245,7 +258,7 @@ def build(args):
     uncertain_dates={(e['league'],e['event_date'],e['market']) for e in events if not e['game_id']}
     official=[]; market_rows=[]
     for gid,f in sorted(fixtures.items(), key=lambda item:(item[1]['league'],item[1].get('date_pacific',''),item[1].get('scheduled_start',''),item[0])):
-        out={k:f.get(k,'') for k in ('league','season','game_id','date_pacific','scheduled_start','official_eastern_date','status','away','home','away_final','home_final','predicted_away_score','predicted_home_score','as_of_utc','official_observed_utc')}
+        out={k:f.get(k,'') for k in ('league','season','game_id','date_pacific','scheduled_start','official_eastern_date','status','away','home','away_final','home_final','predicted_away_score','predicted_home_score','as_of_utc','official_observed_utc','official_presence','ncaa_reported_tip_utc','school_witness_url','official_source_sha256')}
         out['official_contest_id']=gid.rsplit(':',1)[-1]
         known_markets=0
         for m in MARKETS:
@@ -322,7 +335,7 @@ def build(args):
     reduced=[]
     for raw in official:
         record={k:raw[k] for k in first}
-        record.update({k:raw[k] for k in ('away_final','home_final','predicted_away_score','predicted_home_score')})
+        record.update({k:raw[k] for k in ('away_final','home_final','predicted_away_score','predicted_home_score','official_presence','official_observed_utc','official_source_sha256','ncaa_reported_tip_utc','school_witness_url')})
         for m in MARKETS:
             record[m+'_listing']=listing_labels[raw[m+'_listing']]
             record[m+'_events']=raw[m+'_events']
@@ -378,6 +391,7 @@ if __name__=='__main__':
     p.add_argument('--men-week',type=Path,help='Optional newer issued men’s Kalshi week CSV')
     p.add_argument('--women-week',type=Path,help='Optional newer issued women’s Kalshi week CSV')
     p.add_argument('--recovered-provider',type=Path,help='Additional historical provider observations or documented menu gaps')
+    p.add_argument('--school-clocks',type=Path,help='Independently witnessed pregame school tip times with public source URLs')
     p.add_argument('--milestones',type=Path,help='Dated output of reconcile_milestones.py')
     p.add_argument('--official',type=Path,help='Optional dated official eight-day refresh CSV')
     p.add_argument('--season',default='2026-27')

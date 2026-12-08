@@ -1,11 +1,15 @@
 {
   "README.md": {
-    "bytes": 13018,
-    "sha256": "405acad71e42d403e21cbbf1e1fc55a9e92ead0c48722fc8854ae87a4929d5da"
+    "bytes": 13523,
+    "sha256": "58c71320abd84e9157150af9ea757e31241c619ef92ffaad4cf2c94c3ab9dd4b"
   },
   "counts.json": {
     "bytes": 1458,
-    "sha256": "bfd03b70d5020d79e31d09cb144c0ff1ab539500d5c8761ede55958f48c93ba8"
+    "sha256": "b5d60272823c046a467d0f6654e6c8a68b4713e432e4b41083fd46e7e4738d52"
+  },
+  "current-fixtures.csv": {
+    "bytes": 4842138,
+    "sha256": "6a049b835e85c1f0f2053dcfda368eb3bd5e574b8050791dee105ecb3b2dc474"
   },
   "evidence/all-recovered-provider-cutoffs.csv.gz": {
     "bytes": 125042,
@@ -23,6 +27,10 @@
     "bytes": 777153,
     "sha256": "e4afc12e29211f810084cc94d32019af0f93adf9e3670f1ea7ec68a4ac34c967"
   },
+  "evidence/catalog-events-0936.csv.gz": {
+    "bytes": 777496,
+    "sha256": "0282903bc7d32c80b8eaed90f94f5e97d4f5d9b065012279de3ce15f4fe91649"
+  },
   "evidence/catalog-events.csv.gz": {
     "bytes": 728591,
     "sha256": "80ed7a196acc7d2c613a7479ef6a91901623cc42dde91aebf99b75beef9e7578"
@@ -34,6 +42,26 @@
   "evidence/catalog-update-0905.json": {
     "bytes": 5739,
     "sha256": "eb529aaca0774c61b7492dd54312b6978caab9d1005ce4895ed050bf9cc60600"
+  },
+  "evidence/catalog-update-0936.json": {
+    "bytes": 5739,
+    "sha256": "7731068006497490cf8cf0dbf735ee321868c17186d41df3a81d3ffae1b7c25c"
+  },
+  "evidence/full-season-official.csv.gz": {
+    "bytes": 365277,
+    "sha256": "5fb5d4a34733b2d76f0ba5f5bd56d8277ebb5107b35661425f8b170880825c3f"
+  },
+  "evidence/full-season-pages.csv": {
+    "bytes": 183375,
+    "sha256": "f3cc472d19c0e956bb96e13ccda03cd5eb6448e0fb48d6972a6be03f4bb87e77"
+  },
+  "evidence/full-season-reconciliation.csv": {
+    "bytes": 7738,
+    "sha256": "c81748681040c0d0f9b37e12d4f2e2fdd32a2dafd1862f073cee1f6b5c90f5e8"
+  },
+  "evidence/full-season-summary.json": {
+    "bytes": 1120,
+    "sha256": "3a6e2ca2787005fab122436bae323a6e24ed9422bde2e3668d1bd0d58263fa75"
   },
   "evidence/milestone-identities.csv": {
     "bytes": 22417,
@@ -79,6 +107,14 @@
     "bytes": 5982,
     "sha256": "9c934d01269b690d620ae2d3e7bb04b456feb9646922f2914d2b8707c5a2bbe8"
   },
+  "evidence/school-clock-witnesses.csv": {
+    "bytes": 4581,
+    "sha256": "a39da81db39232ba371afd37c81a5a1251c8cf5e77a6af18a7d91e31e30bb977"
+  },
+  "evidence/school-earlier-prices.csv": {
+    "bytes": 11924,
+    "sha256": "c68420509cfa7c17d0954a9b05b9d3da145c8e8d2cddd4865b533cfd3931a605"
+  },
   "evidence/team-aliases.csv.gz": {
     "bytes": 33174,
     "sha256": "009f02a382a90d8a0ff6449569d7d5c16d1143742b7e33bf7c39b76bc781e326"
@@ -104,20 +140,20 @@
     "sha256": "3e639dc207c984d0630458a6e14e7d796a0be946d2a325f640f74ca02584faba"
   },
   "fixtures.csv": {
-    "bytes": 3043561,
-    "sha256": "e1ac5ab5ab1654965ae4cea8160d2a826c7153b201dbe5d31aade1e99679d366"
+    "bytes": 4842543,
+    "sha256": "899183bd23e0e6e774410e2968f63cce62a1e9195839d39d2b794a42f47477a5"
   },
   "kalshi-events.csv": {
-    "bytes": 2969400,
-    "sha256": "6f0193aa5bfb10a5eba7a34f95bae9a2186c6ed118868e03d5564fce82a54000"
+    "bytes": 2972322,
+    "sha256": "73a7245cee4b2aea08c1a91d6808c0523bee9d86ab35aee18c2e5a43424b1d6b"
   },
   "kalshi-games.csv": {
-    "bytes": 1081990,
-    "sha256": "46351d7dd05cac2a036fdef6c0f09978714ac6774d4a84d874d989b90ebe2965"
+    "bytes": 1629146,
+    "sha256": "a9df19b13fdf406d18dc891cbcec9bec01599695f337f2c9e9c0ae9b3406e5a8"
   },
   "market-evidence.csv.gz": {
-    "bytes": 552609,
-    "sha256": "42d55bc8e5c1819cf5fd9c59cb88719e3ef22854008cf00ef2835f3a51541329"
+    "bytes": 553145,
+    "sha256": "e67a60f6cf4d9f2d6be9f9012ff36f9d17c04490b6cb1c671f8bc3411a00ea9e"
   },
   "milestone-market-evidence.csv": {
     "bytes": 8151,
@@ -132,16 +168,16 @@
     "sha256": "c3f0358d81004e71256ea2e097a507af93ad8238ad4d358de53d583a44b26e98"
   },
   "months/ncaam-2026-12.csv": {
-    "bytes": 427778,
-    "sha256": "37662bc35e2b3d3865a1d8755943498e0b44c72dc9780213f0dd52767f928d4c"
+    "bytes": 428346,
+    "sha256": "a57f00ba27677a2a1789c7a60f0f997a76ae68743268154529c20174960c13cc"
   },
   "months/ncaam-2027-01.csv": {
-    "bytes": 496331,
-    "sha256": "9b2820089fdb3192b335897346521e24c5f766859fd229123383b8bb47f5ad18"
+    "bytes": 496391,
+    "sha256": "4c55dbcdefdb6137e8d6130b8ef5b1673ad53c195ffbf97c1a39937ddc054b44"
   },
   "months/ncaam-2027-02.csv": {
-    "bytes": 425855,
-    "sha256": "a9cdd9d113dfa533d985ee373cd43a5fe3757b57e269bcb0140f9fe74bb5ad42"
+    "bytes": 425915,
+    "sha256": "f0d8c1a91fe75b18e2f6e76365a0a5b32d9b64ca6db7ce3121e8a4d382a6147b"
   },
   "months/ncaam-2027-03.csv": {
     "bytes": 64565,
@@ -152,28 +188,36 @@
     "sha256": "7ae2a49b6aa77c5d1581d797cafb0b86ba7996a810b8d0df017912a60757379c"
   },
   "months/ncaaw-2026-12.csv": {
-    "bytes": 389068,
-    "sha256": "d564c9cbb8e48c4c3df2339da5a163e8552d127e53f194d82f7c2fdcd5a6f738"
+    "bytes": 388976,
+    "sha256": "f662a77b4c63afc94f300386085456d60e5cf7af0426c59fbb39ff0009c52055"
   },
   "months/ncaaw-2027-01.csv": {
-    "bytes": 488022,
-    "sha256": "1d2e5c4b469cf191172c1b6124f6d7310a1e41c802f015b56470af684d444568"
+    "bytes": 488386,
+    "sha256": "6d1cf13e14406da260fab2b77da8cf4cf12d087a1dd293ada1da8afa5ad40422"
   },
   "months/ncaaw-2027-02.csv": {
-    "bytes": 418593,
-    "sha256": "14c2980ce73a1ebaa86f09fd812fdeb95d2eb9a98a30c00c4647c4414d97c06a"
+    "bytes": 418973,
+    "sha256": "dace99d5f3f622338ab464e2ce93c758190974da8d0f941ecd25e596b2933480"
   },
   "months/ncaaw-2027-03.csv": {
     "bytes": 34139,
     "sha256": "cf1a299cee0f0fb0f564e6452e574fda907771da9aa487c6a56d0e672fc374bd"
   },
+  "ncaam-fixtures.csv": {
+    "bytes": 2489117,
+    "sha256": "2d9d69f4e2a4ca78b92b2412ebe5ce6f7de5c6b955b7430dd418eb978f5a970f"
+  },
+  "ncaaw-fixtures.csv": {
+    "bytes": 2354060,
+    "sha256": "84d61e17210a41de52ad7e8471d75ed4bb81d2d7ac7e1079e28a6248dc41a572"
+  },
   "open-events.csv": {
-    "bytes": 109108,
-    "sha256": "7a6923774b0681208731d572ecbfdb74bc96884f9f69d729ffbf74291aba6599"
+    "bytes": 112338,
+    "sha256": "f9f9c843ac9566d20683ef3711c7de339d79ce127decb075248f1ef34cc4c211"
   },
   "scripts/build_directory.py": {
-    "bytes": 24078,
-    "sha256": "a0cfbfcc80182dd8c464ea84ab3bce468d441f08eac5581ed5bf69c53e759136"
+    "bytes": 25406,
+    "sha256": "3b26824a561b324384aea138445d2fa6d9026bae6780f4861cb3301677f0f3e3"
   },
   "scripts/fetch_catalog.py": {
     "bytes": 4196,
@@ -182,6 +226,14 @@
   "scripts/reconcile_milestones.py": {
     "bytes": 5505,
     "sha256": "7aac2bc2d81222594c9ad7f0e779104073eef13c1a71237612da821cf8e18746"
+  },
+  "scripts/reconcile_official_calendar.py": {
+    "bytes": 5293,
+    "sha256": "62bd06512882e896efaba09a4fd9b5621130c7ab7ee18accd865c29a8e804596"
+  },
+  "scripts/scan_ncaa_season.py": {
+    "bytes": 5669,
+    "sha256": "df28bf0e3a9ba9b4ac36ce08f2d52eabd44d411a93db675d722938608003099e"
   },
   "unmatched-events.csv": {
     "bytes": 9341,
