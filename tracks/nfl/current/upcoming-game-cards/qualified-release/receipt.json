@@ -1,0 +1,298 @@
+{
+  "target_input_comparison": {
+    "compared_rows": 1360,
+    "different_columns": {
+      "issued_utc": 929
+    },
+    "changed_emission_clock_by_class": {
+      "registered market fallback replay": 871,
+      "previously issued score law repriced": 58
+    },
+    "original_forecast_issue_changes": 0
+  },
+  "cache_regressions": {
+    "owner_sha256": "d1b2d62f902f3160792f1b634c63067511ef3695ba2fcb0e244e9f01296e024f",
+    "tamper_and_staleness_checks": {
+      "rerun_emission_clock_ignored__registered market fallback replay": true,
+      "rerun_emission_clock_ignored__previously issued score law repriced": true,
+      "invalidates_for_forecast_issued_utc": true,
+      "invalidates_for_ticker": true,
+      "invalidates_for_yes_ask": true,
+      "invalidates_for_no_ask": true,
+      "invalidates_for_chosen_side": true,
+      "invalidates_for_yes_label": true,
+      "invalidates_for_scheduled_start_utc": true,
+      "unknown_issue_class_preserves_issued_clock": true,
+      "original_evidence_change_settlement_utc": true,
+      "original_evidence_change_settlement_sha256": true,
+      "original_evidence_change_provider_snapshot_utc": true,
+      "original_evidence_change_earliest_held_cutoff": true,
+      "payload_tampered_cache_rejected": true,
+      "dependency_tampered_cache_rejected": true,
+      "member_tampered_cache_rejected": true
+    },
+    "passed": 17,
+    "total": 17
+  },
+  "verified_study_reuse": {
+    "identical_output_files": 15,
+    "studies_restored_from_cache": 3
+  },
+  "release": "d1b2d62f902f3160792f1b634c63067511ef3695ba2fcb0e244e9f01296e024f",
+  "bytes": 14208780,
+  "public_scope": "Bounded owner acceptance and sanitized return integrity",
+  "production_launch_by_assistant": false,
+  "production_pointer_before": "20261208T025813Z-ea065a8da7",
+  "production_pointer_after": "20261208T025813Z-ea065a8da7",
+  "qualified_utc": "2026-12-08T04:09:04.008188+00:00",
+  "owner_qualification_sha256": "788a4bfeef3f6c7b94eacefcde902c7beeb656b57a77ef27297fdc5be7cac338",
+  "comparison_of_cold_and_warm_output_bytes": {
+    "menu-consensus": {
+      "alternate-menu-freezes.csv": true,
+      "alternate-menu-held.csv": true,
+      "alternate-menu-receipt.json": true,
+      "alternate-menu-scores.csv": true,
+      "archive-menu-freezes.csv": true,
+      "archive-menu-held.csv": true,
+      "archive-menu-receipt.json": true,
+      "archive-menu-scores.csv": true,
+      "archive-menu-settings.csv": true
+    },
+    "opponent-scores": {
+      "held-decisions.csv": true,
+      "scorecards.csv": true,
+      "weekly-freezes.csv": true
+    },
+    "quote-timing": {
+      "held-decisions.csv": true,
+      "scorecards.csv": true,
+      "weekly-freezes.csv": true
+    }
+  },
+  "runs": {
+    "cold": {
+      "run": "20261208T040638Z-cae687f98e",
+      "exit": 0,
+      "started_utc": "2026-12-08T04:06:37.742960+00:00",
+      "finished_utc": "2026-12-08T04:08:09.790404+00:00",
+      "verified_stages": 7,
+      "verified_substages": 35,
+      "verified_member_count": 3515,
+      "manifest_sha256": "ef66e0f1b45ef0fcaf4f49374b79af16e1849064c793ad097550cd5a59d56e27",
+      "returned_parts_sha256": [
+        "9c54ec978f4d9abf884970dd01d862fd8ca408c11b339d8e15a4ba7a979d229b"
+      ],
+      "returned_tree_sha256": "66f1c1bfc2d6d94ec49cd108362eda409f5f1e6ddece2c211d7e2df63d663285",
+      "full_task_counts": {
+        "blocked": 39,
+        "deferred": 636,
+        "done": 3992,
+        "failed": 0,
+        "new": 3373,
+        "reused": 619,
+        "tasks": 4667
+      },
+      "scientific_task_counts": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 3391,
+        "failed": 0,
+        "new": 2987,
+        "reused": 404,
+        "tasks": 3391
+      },
+      "observed_grades": 990,
+      "registered_comparison_rows": 4563,
+      "best_observed_archive_spread_correct": 113,
+      "additional_paid_requests": 0,
+      "study_details": {
+        "menu-consensus": {
+          "fingerprint": "c90bde8b4897980b137e5ad399d29288d68f23c2689d8d3413fd4dcd86fa4814",
+          "hashes": {
+            "alternate-menu-freezes.csv": "70cbcd853a416ac1d2cbe11378ff9d800e6f0f76d00bf56e54b227d3de78b665",
+            "alternate-menu-held.csv": "eefe2e1b76dfe279dc99590c277152707aa9d827078ac355147b6fa6e77dd9fd",
+            "alternate-menu-receipt.json": "532a3f54a8f4dd5e203a934331aec2fb4ed8122d59efa07f6ae853925d24034a",
+            "alternate-menu-scores.csv": "f03ea90d3d8fd1361ec05e2b99f9638a594e6425411cfe75fc68f90180a25574",
+            "archive-menu-freezes.csv": "1474fbec154286496a69fb7c0a2e90e0d060cb66f18225ee8ae34402ab73aeb5",
+            "archive-menu-held.csv": "245b19d841a44beee874ccf36718a4257349f3f708acd2be04f07560753dab0d",
+            "archive-menu-receipt.json": "6240ba59fe9cbdcb0994cc226d19ca9b9d64c48a98ad558d8259d85877756475",
+            "archive-menu-scores.csv": "ed222118a74760b6747cd33b66d24222a29fe995c4da15ceb379f99037c46ee8",
+            "archive-menu-settings.csv": "169f0838fc904bb0c28cdfd1f29bc02a42e900f56e6cbe374b5075355b2b9abe"
+          },
+          "inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "season-score-decisions.csv": "b2cb00abe355425e51393a847872d58f62e0e4697377b283a3a053039287c287",
+            "season-targets.csv": "1dde56e1f2522971bcc09a49d41e142e03b3d144748e6d2a9b2e49b72ad297cc"
+          },
+          "policies": 2646,
+          "reused": false,
+          "scientific_inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "season-score-decisions.csv": "b2cb00abe355425e51393a847872d58f62e0e4697377b283a3a053039287c287",
+            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+          },
+          "scorecards": 4458
+        },
+        "opponent-scores": {
+          "fingerprint": "256db829ba892cf944ef89e7fe8ebb75194dbf50c320efb6f8bd6d32e477821e",
+          "hashes": {
+            "held-decisions.csv": "6a6f4081335a2928db50a2ee2f94e32b3ccc770be5cc894dda1d37db14b9a4ea",
+            "scorecards.csv": "2fba5c51f368683464a6413aa58c2e3a462718110164bcc5ac8c7a017e4e3607",
+            "weekly-freezes.csv": "b02f405b20d71293d31204ab73cb8ccde7fb43167cc77f8f7f7ac1151db79d41"
+          },
+          "inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
+            "extension-fixtures.csv": "80042455a5e62891658ffdb4e447caef0070796edc5fd644e1e0447f85189eae",
+            "season-targets.csv": "1dde56e1f2522971bcc09a49d41e142e03b3d144748e6d2a9b2e49b72ad297cc"
+          },
+          "policies": 15,
+          "reused": false,
+          "scientific_inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
+            "extension-fixtures.csv": "80042455a5e62891658ffdb4e447caef0070796edc5fd644e1e0447f85189eae",
+            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+          },
+          "scorecards": 75
+        },
+        "quote-timing": {
+          "fingerprint": "b951ae75cc81792a79f72e8d34620b5b5fdb6b9ae1befc0e8a817c34121ac98d",
+          "hashes": {
+            "held-decisions.csv": "c93a0d59e1a8671db5f41c01b3b0dfbca9ceb991d8a46f6849170e3c28c532db",
+            "scorecards.csv": "ea3ca896d2f5a6f2b832d68bb9c3dcb17e6db806091dbd4f95a670e6bbab7279",
+            "weekly-freezes.csv": "6d5035fffbc4cbc51d6bd19b99b9cd8dfcfeb7264b80f5c00a3c9c8ccea181d7"
+          },
+          "inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
+            "season-targets.csv": "1dde56e1f2522971bcc09a49d41e142e03b3d144748e6d2a9b2e49b72ad297cc"
+          },
+          "policies": 6,
+          "reused": false,
+          "scientific_inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
+            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+          },
+          "scorecards": 30
+        }
+      },
+      "progress_html_sha256": "89571394e0e3135b42abfc3b5b554fde044a848e66d4ccff72d8d1764231e486",
+      "event_journal_sha256": "f06c00694e30f4595ca0b2c2c19a10b6856cbd53a73053e8b47896f6a49fcd7a",
+      "last_transition_utc": "2026-12-08T04:08:09+00:00"
+    },
+    "warm": {
+      "run": "20261208T040810Z-33a958c770",
+      "exit": 0,
+      "started_utc": "2026-12-08T04:08:10.208724+00:00",
+      "finished_utc": "2026-12-08T04:09:03.585296+00:00",
+      "verified_stages": 7,
+      "verified_substages": 35,
+      "verified_member_count": 3515,
+      "manifest_sha256": "3b0aadf23248b677f74f67f448f578c827eb4f38c19ad7c72e6713486975e5c6",
+      "returned_parts_sha256": [
+        "1bf85367d1e6c83d8990ce5a065271c45f746dbf9ac096f738a49a775a231200"
+      ],
+      "returned_tree_sha256": "4da4f0acdb92f71c3ea374cfd0b116de1f21752090655dee5fad8443ca52c3f0",
+      "full_task_counts": {
+        "blocked": 39,
+        "deferred": 636,
+        "done": 3992,
+        "failed": 0,
+        "new": 6,
+        "reused": 3986,
+        "tasks": 4667
+      },
+      "scientific_task_counts": {
+        "blocked": 0,
+        "deferred": 0,
+        "done": 3391,
+        "failed": 0,
+        "new": 3,
+        "reused": 3388,
+        "tasks": 3391
+      },
+      "observed_grades": 990,
+      "registered_comparison_rows": 4563,
+      "best_observed_archive_spread_correct": 113,
+      "additional_paid_requests": 0,
+      "study_details": {
+        "menu-consensus": {
+          "fingerprint": "c90bde8b4897980b137e5ad399d29288d68f23c2689d8d3413fd4dcd86fa4814",
+          "hashes": {
+            "alternate-menu-freezes.csv": "70cbcd853a416ac1d2cbe11378ff9d800e6f0f76d00bf56e54b227d3de78b665",
+            "alternate-menu-held.csv": "eefe2e1b76dfe279dc99590c277152707aa9d827078ac355147b6fa6e77dd9fd",
+            "alternate-menu-receipt.json": "532a3f54a8f4dd5e203a934331aec2fb4ed8122d59efa07f6ae853925d24034a",
+            "alternate-menu-scores.csv": "f03ea90d3d8fd1361ec05e2b99f9638a594e6425411cfe75fc68f90180a25574",
+            "archive-menu-freezes.csv": "1474fbec154286496a69fb7c0a2e90e0d060cb66f18225ee8ae34402ab73aeb5",
+            "archive-menu-held.csv": "245b19d841a44beee874ccf36718a4257349f3f708acd2be04f07560753dab0d",
+            "archive-menu-receipt.json": "6240ba59fe9cbdcb0994cc226d19ca9b9d64c48a98ad558d8259d85877756475",
+            "archive-menu-scores.csv": "ed222118a74760b6747cd33b66d24222a29fe995c4da15ceb379f99037c46ee8",
+            "archive-menu-settings.csv": "169f0838fc904bb0c28cdfd1f29bc02a42e900f56e6cbe374b5075355b2b9abe"
+          },
+          "inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "season-score-decisions.csv": "b2cb00abe355425e51393a847872d58f62e0e4697377b283a3a053039287c287",
+            "season-targets.csv": "c37a73689f3499b479ab5fc437471332235f7dfd9b0415a51d4001f5eb2f6009"
+          },
+          "policies": 2646,
+          "reused": true,
+          "scientific_inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "season-score-decisions.csv": "b2cb00abe355425e51393a847872d58f62e0e4697377b283a3a053039287c287",
+            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+          },
+          "scorecards": 4458
+        },
+        "opponent-scores": {
+          "fingerprint": "256db829ba892cf944ef89e7fe8ebb75194dbf50c320efb6f8bd6d32e477821e",
+          "hashes": {
+            "held-decisions.csv": "6a6f4081335a2928db50a2ee2f94e32b3ccc770be5cc894dda1d37db14b9a4ea",
+            "scorecards.csv": "2fba5c51f368683464a6413aa58c2e3a462718110164bcc5ac8c7a017e4e3607",
+            "weekly-freezes.csv": "b02f405b20d71293d31204ab73cb8ccde7fb43167cc77f8f7f7ac1151db79d41"
+          },
+          "inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
+            "extension-fixtures.csv": "80042455a5e62891658ffdb4e447caef0070796edc5fd644e1e0447f85189eae",
+            "season-targets.csv": "c37a73689f3499b479ab5fc437471332235f7dfd9b0415a51d4001f5eb2f6009"
+          },
+          "policies": 15,
+          "reused": true,
+          "scientific_inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
+            "extension-fixtures.csv": "80042455a5e62891658ffdb4e447caef0070796edc5fd644e1e0447f85189eae",
+            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+          },
+          "scorecards": 75
+        },
+        "quote-timing": {
+          "fingerprint": "b951ae75cc81792a79f72e8d34620b5b5fdb6b9ae1befc0e8a817c34121ac98d",
+          "hashes": {
+            "held-decisions.csv": "c93a0d59e1a8671db5f41c01b3b0dfbca9ceb991d8a46f6849170e3c28c532db",
+            "scorecards.csv": "ea3ca896d2f5a6f2b832d68bb9c3dcb17e6db806091dbd4f95a670e6bbab7279",
+            "weekly-freezes.csv": "6d5035fffbc4cbc51d6bd19b99b9cd8dfcfeb7264b80f5c00a3c9c8ccea181d7"
+          },
+          "inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
+            "season-targets.csv": "c37a73689f3499b479ab5fc437471332235f7dfd9b0415a51d4001f5eb2f6009"
+          },
+          "policies": 6,
+          "reused": true,
+          "scientific_inputs": {
+            "asof-t15-ledger.csv": "a09c0fe7159b11088348ad8229c4b56761958aa63b2c60812e3798b84cf939af",
+            "asof-t15-primary-folds.csv": "61c2e2b78c5d75f8f480a5815baffba1a25bd7be605de98776657e1cd3af8891",
+            "season-targets.csv": "bd63813b99ad20a02da09504b861e1f3f4ee1db946238637e3bb645de0dee9cb"
+          },
+          "scorecards": 30
+        }
+      },
+      "progress_html_sha256": "78b62aaeb1e19950aaf55e7be48e20c6ece06f40b1a3a40adba688164a1b83cb",
+      "event_journal_sha256": "6bb29ec74027029dc069d12cc8402e759a588b44290ab09b94537ad735e0e2b2",
+      "last_transition_utc": "2026-12-08T04:09:03+00:00"
+    }
+  }
+}
