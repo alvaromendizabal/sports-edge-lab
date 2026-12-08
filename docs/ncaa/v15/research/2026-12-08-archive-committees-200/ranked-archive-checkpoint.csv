@@ -1,0 +1,9 @@
+division,panel,setting,family,correct,graded,archive_direct_correct,archive_direct_graded,matched_model,matched_kalshi,matched_graded,cold_start
+ncaam,outright,frontier_91e0a8da0cef3aa6a0d97172,pytorch,1451,2014,83,97,1017,1051,1450,3
+ncaam,winner,frontier_91e0a8da0cef3aa6a0d97172,pytorch,1017,1450,70,83,1017,1051,1450,2
+ncaam,spread,frontier_6cac5964cb7b4b5530681b68,pytorch,820,1537,56,85,820,850,1537,2
+ncaam,total,frontier_2b0b44aa4908660a2191d935,paired tensorflow,867,1601,48,86,867,879,1601,2
+ncaaw,outright,frontier_be02abd0dc0a0d2da88a0f19,extra_trees,1421,1967,70,84,228,259,321,2
+ncaaw,winner,frontier_be02abd0dc0a0d2da88a0f19,extra_trees,228,321,34,46,228,259,321,1
+ncaaw,spread,frontier_blend_9b08b8cb963d21f05d9cdc6d__integer_residual,calibration,238,437,41,65,238,282,437,1
+ncaaw,total,frontier_be02abd0dc0a0d2da88a0f19,extra_trees,314,517,52,69,314,326,517,1
