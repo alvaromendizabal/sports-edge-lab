@@ -8,12 +8,23 @@
  const fmt=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",second:"2-digit",timeZoneName:"short"});
  const time=x=>x?fmt.format(new Date(x)):"No recorded clock";
  const params=new URLSearchParams(location.search);
+ function previewPanel(r){
+  const box=make("section",undefined,"preview-ticket"),heading=make("div",undefined,"preview-heading");
+  heading.append(make("b","One-day spread preview"),make("span","Early issue","pill green"));
+  const choice=make("div",undefined,"preview-choice");choice.append(make("strong",r.pick),make("span",r.gross+"×"));
+  box.append(heading,choice,make("p","New one-day policy · "+r.validation_correct+"/"+r.validation_graded+" historical; matched control "+r.control_correct+"/"+r.validation_graded+".","small"),make("p","Issued "+time(r.issue),"preview-clock"));
+  const detail=make("details");detail.append(make("summary","Preview model, source and target clocks"));const source=make("div",undefined,"sourceentry");
+  for(const [label,value] of [["Model",r.model],["Quote",time(r.quote)],["Received",time(r.received)],["Quote disposition",r.quote_status],["One-day target",time(r.target)],["Shorter-payout control",r.control],["Estimate",(100*Number(r.probability)).toFixed(1)+"% · earlier-week conditional estimate"]])source.append(make("span",label+" · "+value));
+  source.append(make("span","Issued before the nominal target; not an exact one-day quote. Independent settled grades: 0."));detail.append(source);box.append(detail);
+  if(/retained|older|prior/i.test(r.quote_status))box.append(make("p","New policy issue uses an earlier authenticated quote. "+r.quote_status,"retained-note"));return box;
+ }
  function available(previous){const sel=by("horizon"),v=by("basis").value;sel.replaceChildren();Object.entries(names).filter(([k])=>v==="strict"?k!=="T-15m":!k.includes(" ")).forEach(([k,n])=>sel.add(new Option(n,k)));sel.value=Array.from(sel.options).some(o=>o.value===previous)?previous:v==="strict"?"T-15m exact":"T-15m";}
  function draw(){
   const week=Number(by("weekno").value),view=by("basis").value,h=by("horizon").value,future=by("future").value,rm=by("rank-market").value;
   const fixtures=book.schedule.filter(x=>x.week===week).sort((a,b)=>a.kickoff.localeCompare(b.kickoff));
   const history=rows.filter(r=>r.week===week&&r.view===view&&r.deadline===h),lookup=new Map(history.map(r=>[r.game+"|"+r.market,r]));
   const futureMap=new Map(book.issues.filter(r=>r.view===future).map(r=>[r.game+"|"+r.market,r]));
+  const previews=new Map(book.issues.filter(r=>r.view==="one-day-preview").map(r=>[r.game,r]));
   const finalCount=fixtures.filter(r=>book.finals[r.game]).length;
   by("title").textContent="Week "+week;by("caption").textContent=fixtures.length+" fixtures · "+finalCount+" final · "+(fixtures.length-finalCount)+" upcoming · Pacific time";
   by("metrics").hidden=!finalCount;
@@ -24,14 +35,16 @@
    if(done)card.append(make("div","Final score · "+f.away+" "+done[0]+" – "+f.home+" "+done[1]));
    else if(score)card.append(make("div","Projected points · "+f.away+" "+Number(score[0]).toFixed(1)+" – "+f.home+" "+Number(score[1]).toFixed(1),"small"));
    const tt=make("div",undefined,"tickets"),det=make("details");det.append(make("summary","Models, contracts and clocks"));
-   for(const m of markets){const r=(done?lookup:futureMap).get(f.game+"|"+m),tr=make("div",undefined,"ticketrow");const grade=done&&r&&r.correct!==null;
+   for(const m of !done&&future==="one-day-preview"?[]:markets){const r=(done?lookup:futureMap).get(f.game+"|"+m),tr=make("div",undefined,"ticketrow");const grade=done&&r&&r.correct!==null;
     let result=done?(grade?(r.correct?"Correct":"Miss"):"Ungraded"):(r?"Issued":"");const miss=done?r?.status:"No issued "+money[m].toLowerCase()+" for this view";
     tr.append(make("span",money[m],"small"),make("b",r?.pick||miss||"No verified quote"),make("span",result,grade?(r.correct?"resultgood":"resultmiss"):"small"));tt.append(tr);
     if(r){const part=make("div",undefined,"sourceentry");part.append(make("b",money[m]+" · "+(r.model||db.ranks[[view,h,m].join("|")][0][1])));
     const lines=done?[["Control",r.control||r.status],["Payouts",[r.offer_a,r.offer_b].filter(Boolean).join(" / ")],["Decision target",time(r.target)],["Quote",time(r.quote)],["Original model issue",time(r.model_issue)],["Original side issue",time(r.side_issue)]]:[["Quote",time(r.quote)],["Issued",time(r.issue)],["Nominal deadline",r.target?time(r.target):"Latest-price board"]];
     for(const [label,val] of lines)if(val)part.append(make("span",label+" · "+val));if(r.ticker)part.append(make("span",r.ticker));det.append(part);}
    }
-   card.append(tt);if(det.childElementCount>1)card.append(det);return card;
+   if(tt.childElementCount)card.append(tt);if(det.childElementCount>1)card.append(det);
+   if(!done&&["latest","one-day-preview"].includes(future)){const preview=previews.get(f.game);if(preview)card.append(previewPanel(preview));else if(future==="one-day-preview")card.append(make("p","No issued one-day preview for this fixture.","small"));}
+   return card;
   }));
   const weekly=book.weeklyRanks||[],options=weekly.filter(r=>r.population===view&&r.deadline===h&&r.market===rm&&Number(r.week)===week);
   by("ranks").hidden=!finalCount||!options.length;
