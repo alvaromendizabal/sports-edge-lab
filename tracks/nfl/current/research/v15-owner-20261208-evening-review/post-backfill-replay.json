@@ -1,0 +1,20 @@
+{
+  "completed_fixture_count": 193,
+  "completed_grades_changed": 0,
+  "independent_new_grades": 0,
+  "inputs": {
+    "future-five-day-contracts.json": "1d692a3824facf54e668f138b6a1c7cfca699085461272958b128ddf15f10aec",
+    "historical-scores.json": "7826abce6b175067df94a0eec5a279d2d64dda25157f8aa954b035287dce6452",
+    "input-provenance.json": "e08a6fdcab018cd174773cf014705942006127499cfa28b0fc84a326570489b6",
+    "matched-contracts.json": "93a2246cb98f5ae05d3f15dc24d4b1e5a777cf45926662dda7c0b05e6ca3e14a"
+  },
+  "newest_signed_aws_return": "20261209T003749Z-dacbcd3790",
+  "original_future_rows": 13,
+  "source_part_sha256": "dcbe5bcade2fb0c3fb9c45a5158ca61a9d81d76184173efbb7b0ea896d3249cf",
+  "strict_replay_identical_after_acquisition": {
+    "held-decisions.csv.gz": "b9d04c18cabad33250d221debcd2b8ac8282532e16a5e064bb400578629e3f76",
+    "scorecards.csv": "035fa1c500c1721dabc38b345cb12942115da59503a6b83d67f0e8cbab035c8b",
+    "weekly-freezes.csv": "64c08bdcea927e78b2fab4c9a7791b195b17cb4cc35a28f8fbddc0ca892ab069"
+  },
+  "updated_future_rows": 14
+}

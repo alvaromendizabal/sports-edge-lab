@@ -1,38 +1,58 @@
 {
-  "asof_utc": "2026-12-08T21:22:09.693400+00:00",
-  "inventory_scope": "Complete current NFL provider event index, without time or club filters",
+  "additional_direct_events": 0,
+  "archived_direct_checks": 79,
+  "archived_http_status_counts": {
+    "200": 31,
+    "404": 48
+  },
+  "asof_utc": "2026-12-09T02:18:52.653094+00:00",
+  "capture_sha256": "634d48b6de20397d1a1162057bdea75008cdba4d94d53a043f30978a16d12ff6",
+  "catalog_events": 31,
+  "current_canonical_and_further_issues": 60,
+  "currently_executable_markets": {
+    "spread": 14,
+    "total": 14,
+    "winner": 29
+  },
+  "directly_repriced_issues": 57,
+  "ever_observed_official_games": 273,
+  "files": {
+    "latest-provider-checks.csv": "061c0ca17b190486094d70acf9eca638da060bb4295154bf3ff1e855e8147ea4",
+    "provider-events.csv": "a4c61bc8aa58676b7606af3682b86a0f70d309206deb24245780dfddee0da813",
+    "season-fixture-census.csv": "1e8d42ecb4cde10a07da3827c117471eb871a85b5945391065722306e7d2c48e",
+    "season-market-census.csv": "e917ccf9f8dee34ea26a4be43b1e2defa96557573187b757ddea050c58604150",
+    "unmatched-provider-events.csv": "2b9aeb345d9e5e020ceaba209aa5076d624c77c35dfaab74e9ef6483430ce520"
+  },
   "inventory_proven": true,
-  "inventory_receipt_utc": "2026-12-08T21:21:30.639459+00:00",
+  "inventory_receipt_utc": "2026-12-09T02:11:21.273655+00:00",
+  "inventory_scope": "Complete current NFL provider event index, without time or club filters",
   "inventory_sha256": "54463878de8069a26ae6b94d134cb84d5aa8438965762ef46826cdf31e5817cd",
-  "official_fixtures": 321,
+  "kalshi_books_now": 29,
+  "market_rows": 963,
+  "matched_catalog_events": 31,
+  "offered_markets": {
+    "spread": 14,
+    "total": 14,
+    "winner": 29
+  },
   "official_by_phase": {
     "PRE": 49,
     "REG": 272
   },
-  "catalog_events": 31,
-  "additional_direct_events": 0,
-  "archived_direct_checks": 79,
-  "matched_catalog_events": 31,
-  "unmatched_catalog_events": 0,
-  "kalshi_books_now": 29,
-  "paid_event_responses": 31,
+  "official_fixtures": 321,
   "official_plus_unmatched_rows": 321,
-  "market_rows": 963,
-  "offered_markets": {
-    "winner": 29,
-    "spread": 14,
-    "total": 14
-  },
+  "paid_event_responses": 31,
+  "retained_previously_issued": 3,
+  "source_errors": [],
   "two_sided_markets": {
     "spread": 14,
     "total": 14
   },
-  "ever_observed_official_games": 273,
-  "source_errors": [],
-  "files": {
-    "season-fixture-census.csv": "8c75dab88096c8796e6925f97f145f59ccdcba3af1ae70087c5360595c554416",
-    "season-market-census.csv": "59e4c0ab327f9ce7a18087618af69dcd339f8453610bdddd9863bf066c36f6bc",
-    "provider-events.csv": "e2c6088ed0435a1f8de93aee41e05fae5c6bc40342fcec3121b88a5941817609",
-    "unmatched-provider-events.csv": "2b9aeb345d9e5e020ceaba209aa5076d624c77c35dfaab74e9ef6483430ce520"
-  }
+  "two_team_yes_winner_pairs": 29,
+  "unmatched_catalog_events": 0,
+  "week14_issued": 45,
+  "week15_available_spreads": 0,
+  "week15_available_totals": 0,
+  "week15_issued_winners": 15,
+  "week15_unavailable_winners": 1
 }
