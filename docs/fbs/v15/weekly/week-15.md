@@ -37,18 +37,18 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 
 | Game and kickoff | Final score or status | Reviewed spread-model points and earlier forecast | Winner pick | Signed spread pick | Total pick |
 |---|---|---|---|---|---|
-| Navy vs. Army · Dec 12, 12:00:00 PT | Scheduled | Navy 25.2 · Army 29.1 · <details><summary>Earlier score forecast</summary>Navy 24.8 · Army 25.8 · Navy 50.9% · Earlier score model · V148 football ridge, local score distribution</details> | Navy Midshipmen · 55.0% · 1.79× | Army Black Knights +2.5 · 65.5% · 2.00× | Over 37.5 · 2.04× |
+| Navy vs. Army · Dec 12, 12:00:00 PT | Scheduled | Navy 25.2 · Army 29.1 · <details><summary>Earlier score forecast</summary>Navy 24.8 · Army 25.8 · Navy 50.9% · Earlier score model · V148 football ridge, local score distribution</details> | Navy Midshipmen · 55.4% · 1.75× | Army Black Knights +2.5 · 65.5% · 2.00× | Over 37.5 · 2.04× |
 
 <details><summary>Forecast clocks, market quote and issue times, model IDs and exact-pair proof for each game</summary>
 
 | Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
 |---|---|---|---|---|---|
 | Navy vs. Army | Score forecast | V148 football ridge, local score distribution | Input Dec 5, 16:56:20 PT | — | earlier frozen forecast · committed Dec 5, 16:56:20 PT |
-| Navy vs. Army | Winner | j148_886b71389d4e/blend25 | Dec 8, 19:59:14 PT | Dec 8, 19:59:31 PT | live pair |
-| Navy vs. Army | Spread | j148_99c2a395ee6c/gate515 | Dec 8, 19:59:14 PT | Dec 8, 19:59:31 PT | live pair |
-| Navy vs. Army | Total | j148_99c2a395ee6c/point | Dec 8, 19:59:14 PT | Dec 8, 19:59:31 PT | live pair |
+| Navy vs. Army | Winner | j148_886b71389d4e/blend25 | Dec 9, 14:16:30 PT | Dec 9, 14:16:54 PT | live pair |
+| Navy vs. Army | Spread | j148_99c2a395ee6c/gate515 | Dec 9, 14:16:30 PT | Dec 9, 14:16:54 PT | live pair |
+| Navy vs. Army | Total | j148_99c2a395ee6c/point | Dec 9, 14:16:30 PT | Dec 9, 14:16:54 PT | live pair |
 
-| Navy vs. Army | Reviewed spread component | Joint148 book_form ridge since 2020 | Dec 7, 12:00:00 PT | Dec 8, 19:59:31 PT | Score component of the t5d reviewed spread rule · source held by — |
+| Navy vs. Army | Reviewed spread component | Joint148 book_form ridge since 2020 | Dec 7, 12:00:00 PT | Dec 9, 14:16:54 PT | Score component of the t5d reviewed spread rule · source held by — |
 
 </details>
 
