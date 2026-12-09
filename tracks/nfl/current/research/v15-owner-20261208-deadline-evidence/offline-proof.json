@@ -1,0 +1,20 @@
+{
+  "schema": "NFL_V15_GUARDED_FROZEN_CUTOFF_REPLAY_R2",
+  "status": "PASS",
+  "command": "sh launch-nfl-owner-d5933a996416.sh --cutoff-replay --output results",
+  "owner": "NFL_V15_FULL_OWNER_d5933a996416.pyz",
+  "sha256": "d5933a996416f1e0c43fc27ff1b83ce3092337d1e5a458d7d996f1a598c8dbbd",
+  "bytes": 66376751,
+  "launcher": "launch-nfl-owner-d5933a996416.sh",
+  "launcher_sha256": "68713e213d13932e5fbca1e9004a4e8dcaf40b3bdd4d094008cef7fb608b4126",
+  "started_utc": "2026-12-09T00:23:29.857428+00:00",
+  "finished_utc": "2026-12-09T00:26:16.313769+00:00",
+  "process_exit_code": 0,
+  "package_manifest_members_verified": 330,
+  "archive_members": 331,
+  "semantic_outputs_verified": 135,
+  "missing_outputs": [],
+  "mismatched_outputs": [],
+  "semantic_hashes_sha256": "7f5f9576b0b86c66e2afb603ee731084d0956972a2ae450a6d3e95d8c12079ac",
+  "decompressed_sha256_for_gzip": true
+}
