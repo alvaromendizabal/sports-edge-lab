@@ -1,5 +1,11 @@
 # NFL picks · December 8–15, 2026
 
+## Current verified release and 11:51 p.m. Pacific issues
+
+The forecast desk now includes all 193 completed fixtures, 42 deadline/price populations, 210 top-five comparisons and all 18 weeks. The latest paid capture issued 42 new selections and retained three Chargers–Raiders selections with their original clocks. The owner executable `4838e957030c` is installed in the owner Space and passed native cold/warm qualification at 7/7 stages and 63/63 substages with zero failures. The owner launches the main run.
+
+[Current release, results and verification](../research/v15-owner-20261209-direct-delivery/README.md) · [45 current issues and clocks](current-issued-picks.csv) · [Forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All deadlines](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/all-deadlines.html) · [All weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html)
+
 [All deadlines, controls and top-five model inputs](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/all-deadlines.html) · [Full archive replay and weekly ensembles](../research/v15-owner-20261208-weekly-ensembles/README.md) · [All 79 remaining fixtures and source status](../research/v15-owner-20261208-weekly-ensembles/remaining-season.csv) · [15 separately issued five-day challenger spreads](../research/v15-owner-20261208-weekly-ensembles/five-day-challenger.csv)
 
 [Forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html) · [Season scorecard and top five by deadline](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/season-review.html) · [45 issued picks with quote and issue times](current-issued-picks.csv) · [Following week and missing markets](following-week-availability.csv)

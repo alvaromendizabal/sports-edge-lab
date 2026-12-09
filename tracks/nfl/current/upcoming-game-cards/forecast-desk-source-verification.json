@@ -1,0 +1,15 @@
+{
+  "checked_leader_ballots": 7989,
+  "checked_ranked_ballots": 39945,
+  "current_issued_rows": 45,
+  "original_contract_and_quote_clocks_preserved": true,
+  "original_issues_preserved": true,
+  "panels": 42,
+  "source_run": "20261209T071753Z-0e7dba5c88",
+  "source_sha256": {
+    "ballots": "57441fe4f762e75bc7d4d2fb25ab242d51a948c10f686bfcfa7c764548a3cb71",
+    "champion": "8ad998328d73dbb5b9401bc92d1abeee243df7b83823673c9e27802b9b598475",
+    "ranks": "ec4c9833e0ca1d4c65ee9cdca97fc248bcd4f5b6f3a303cc4f30f38c08ae7545",
+    "winner": "f10a8820a2c5abc17c375d048435387db1e1b5ad8e99d0607ecb795edf3c1601"
+  }
+}

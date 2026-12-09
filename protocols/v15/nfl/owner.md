@@ -1,5 +1,13 @@
 # NFL owner master prompt · V15
 
+## Current release · direct Space delivery and complete deadline review
+
+Resume verified production `20261209T071753Z-0e7dba5c88`, manifest `262bbf0a066d641eb252fe89f63dbd6a8fed94c86c40b4fe38d671bf34a49684`. The standalone owner executable `4838e957030c` is installed and SHA-verified in the owner Space. Native cold and warm qualification each passed **7/7 stages and 63/63 substages with zero failures**. Each pass repriced 579 saved forecasts and replayed 36,228 archived settings. The uploaded executable passed full independent SHA-256 readback. The guarded launcher and complete execution source are delivered privately; **the owner launches the next main run**.
+
+[Release, validation and native proof](../../../tracks/nfl/current/research/v15-owner-20261209-direct-delivery/README.md) · [Exact qualification receipt](../../../tracks/nfl/current/research/v15-owner-20261209-direct-delivery/qualification.json) · [Latest 45 picks](../../../tracks/nfl/current/upcoming-game-cards/current-issued-picks.csv) · [Forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All deadlines and top five](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/all-deadlines.html) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html)
+
+The December 8, 11:51 p.m. Pacific quote refresh issued 42 selections on fresh Kalshi prices and retained three original Chargers–Raiders issues with their true earlier clocks. The redesigned dashboard binds all 193 completed fixtures, 42 populations and 210 top-five rows to the verified ballots. At or before T−15, the reviewed leaders score 139/192 winner, 116/193 spread and 122/193 total; exact T−15 scores are 138/191, 115/192 and 122/192. These are season-selected validation results with zero independently settled exact forward grades. All missing source evidence remains explicit. No future waiting or main owner run was started during delivery.
+
 ## December 8 · full archive replay and weekly family ensembles
 
 The replay checked 36,228 historical settings on their archived native contracts. A weekly ensemble ranked fifth on strict five-day spreads at 99/181. The 42 season leaders remain in service. The report includes 15 separately issued challenger picks and 237 remaining fixture-market records. Local cold and warm runs of the repaired owner executable each completed 7/7 stages and 63/63 substages with zero execution failures. Native owner qualification for this digest is pending.

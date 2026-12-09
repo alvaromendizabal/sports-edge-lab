@@ -1,0 +1,45 @@
+{
+  "base_sha": "a8cdc4053a2f5d53381d6b8d85d297e0a3ecf70b",
+  "checks": [
+    {
+      "categories": {
+        "Tracked cache or temporary preparation": 2,
+        "Tracked temporary/sensitive runtime artifact": 4,
+        "unresolved_local_navigation": 664
+      },
+      "current_output_sha256": "3d9651620b82c303f61cd13c2ed2fe66e3db9a1439f18610acb55d59008ac96b",
+      "distinct_error_source_count": 92,
+      "error_count": 670,
+      "error_sources_changed_by_release": 0,
+      "errors_with_identical_base_source_blob": 670,
+      "step": 1
+    },
+    {
+      "categories": {
+        "unresolved_local_navigation": 153
+      },
+      "current_output_sha256": "e98406f58637cf9df0bfa4e50761ca13ed0582fbb31ca51852435fff0ee33cbb",
+      "distinct_error_source_count": 12,
+      "error_count": 153,
+      "error_sources_changed_by_release": 0,
+      "errors_with_identical_base_source_blob": 153,
+      "step": 2
+    }
+  ],
+  "comparison_method": "Executed both current workflow Python checks without modifications. Every reported error source has an identical Git blob at the base and reviewed head. No tracked base path was deleted; added paths cannot make an existing local target unavailable. Error filenames remain in the private audit capture.",
+  "distinct_error_source_count": 104,
+  "error_count": 823,
+  "legacy_assets_changed_for_this_audit": false,
+  "new_error_count": 0,
+  "no_new_errors": true,
+  "reviewed_head_sha": "f8327cef2e7af48763b16d9fcccfd7da5d3418e6",
+  "schema": "NFL_V15_HYGIENE_BASELINE_COMPARISON_V1",
+  "status": "ALL_REPORTED_ERRORS_PREEXIST_IN_UNCHANGED_BASE_SOURCES",
+  "tracked_paths_added": 20,
+  "tracked_paths_modified": 11,
+  "tracked_paths_removed": 0,
+  "unchanged_error_source_count": 104,
+  "workflow": ".github/workflows/repository-hygiene.yml",
+  "workflow_gates_weakened_or_disabled": false,
+  "workflow_unchanged_from_base": true
+}

@@ -1,0 +1,77 @@
+{
+  "archive_sha256": "76b4eabf0e3f765f9f7a72fb63c77abaeae18936d96614e4171f6726cb27ff1d",
+  "bookmaker": "kalshi",
+  "clock_semantics": "Latest available pregame picks. No claim of exact T-15 issuance. Original immutable issues are preserved.",
+  "completed_utc": "2026-12-09T07:51:11.591958+00:00",
+  "contract_design_counts": {
+    "One native YES/NO contract": 31,
+    "Two independently purchasable team YES offers": 14
+  },
+  "fresh_usable_kalshi_fixtures": 14,
+  "future_waiting": false,
+  "latest_issue_utc": "2026-12-09T07:51:11.494276+00:00",
+  "latest_quote_utc": "2026-12-09T07:51:05Z",
+  "market_selection": "Spread and total maximize the smaller of both native gross payouts, no floor or cap.",
+  "new_current_rows": 42,
+  "official_season_fixtures": 272,
+  "owner_main_launched": false,
+  "package_sha256": "5972efb42026eafe4ad7933e90ad64e496744d7c7cb0acd0952d002e84afbfa0",
+  "parent_manifest_sha256": "262bbf0a066d641eb252fe89f63dbd6a8fed94c86c40b4fe38d671bf34a49684",
+  "parent_production_run": "20261209T071753Z-0e7dba5c88",
+  "picks_by_market": {
+    "spread": 15,
+    "total": 15,
+    "winner": 15
+  },
+  "production_completion_pointer_changed": false,
+  "provider": "The Odds API",
+  "provider_event_responses": 15,
+  "provider_reported_credits": 70,
+  "public_picks_sha256": "335b8f0739ce9846b6ab8b19dae74b88f748ae8926e37efa4b79bbccb781e41e",
+  "requested_markets": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "retained": [
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "winner",
+      "pick": "LV",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "status": "Retained existing promoted issue"
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "spread",
+      "pick": "LAC +3.5",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "status": "Retained existing promoted issue"
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "total",
+      "pick": "Over 43.5",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "status": "Retained existing promoted issue"
+    }
+  ],
+  "retained_prior_rows": 3,
+  "retained_reason": "The current LAC at LV provider event response had no usable Kalshi offers; authenticated prior picks retained at original quote and issue clocks.",
+  "return_receipt_sha256": "db55b4078c71fef2df9545aaba82033055de761bd5e855394934aadecc174031",
+  "rows": 45,
+  "run_id": "20261209T075107Z-827fa3d807",
+  "schema": "NFL_V15_CURRENT_PUBLICATION_RECEIPT_V1",
+  "script_sha256": "40c8dd05aabcc699ec475e8d7e825ab1223b3ce4056a6eb8b0e03037bbe96886",
+  "status": "VERIFIED_CURRENT_QUOTES_AND_PRESERVED_PRIOR_ISSUES",
+  "throttle_events": 0,
+  "transport_failures": 0,
+  "upcoming_fixtures_today_plus_seven_pacific_dates": 15,
+  "verified_archive_members": 28,
+  "wire_requests": 16
+}

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "browser": "Chrome in managed Sites preview",
+  "desktop_pages": [
+    "index.html",
+    "all-deadlines.html",
+    "weekly-matchups.html",
+    "season-review.html"
+  ],
+  "responsive_frame_width_px": 390,
+  "responsive_content_viewport_px": 375,
+  "horizontal_document_overflow_px": 0,
+  "responsive_pages_checked": 4,
+  "checks": [
+    "Live 45-row issued board and quote/issue clocks rendered",
+    "LAC filter isolates 3 retained selections and preserves earlier clocks",
+    "Strict one-day spread top five shows 106/185 vs 97/185 control",
+    "Linked 193-game ledger has same scores",
+    "Ungraded filter returns exactly 8 missing one-day spread fixtures",
+    "All 18 weeks available",
+    "Release SHA panel wraps within 343-pixel content area"
+  ],
+  "qualification_badge": "Final candidate receipt added only after native qualification",
+  "new_provider_requests": 0
+}
