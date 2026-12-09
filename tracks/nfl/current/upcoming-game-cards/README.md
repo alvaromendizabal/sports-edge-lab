@@ -1,137 +1,42 @@
 # NFL picks · December 8–15, 2026
 
-[Open the NFL dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weeks.html) · [Selected tickets and issue clocks](latest-available-picks.csv) · [Five models by cutoff](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/cutoffs.html)
+[Forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html) · [Season scorecard and top five by deadline](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/season-review.html) · [45 issued picks with quote and issue times](current-issued-picks.csv) · [Following week and missing markets](following-week-availability.csv)
 
-The December 8, 6:11 p.m. Pacific paid refresh checked 79 event IDs. The three promoted exact-T−15 policies produced 45 picks for 15 fixtures in the eight-date window. Forty-two picks use updated quotes. The Chargers–Raiders picks retain their original prices and issue times because this refresh had no Kalshi book for that game. All times below are Pacific. The gross payout includes returned stake. For spreads and totals the selected native YES/NO pair maximizes the lower payout, with no floor or cap.
+The December 8, 8:45 p.m. Pacific refresh used The Odds API with Kalshi as the bookmaker. The lookup included alternate spreads and totals. All 15 fixtures in the eight-date window have three issued picks. Forty-two decisions use the latest returned offers. The three Chargers–Raiders decisions retain their last verified prices and original issue clocks. The refresh changed zero sides. On spreads and totals each policy picks a side of the observed native contract that maximizes the lower of its two payouts.
 
-| Market | Model used for these picks | Exact T−15, correct / graded | Same-contract shorter-payout control |
-|---|---|---:|---:|
-| Winner | Prior team results relative to paired winner prices | 138/191 | 129/191 |
-| Spread | Calibrated Huber/Ridge, 75% model blend, price-confidence gate | 115/192 | 99/192 |
-| Total | Reversed Extra Trees score distribution at the signed line | 122/192 | 101/192 |
+| Kickoff (Pacific) | Game | Winner | Spread | Total | Quote / issue (Pacific) |
+|---|---|---|---|---|---|
+| Dec 10, 5:15:00 PM | MIN at NE | MIN | NE +4.5 | Under 39.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 10:00:00 AM | ATL at CLE | CLE | ATL +3.5 | Under 36.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 10:00:00 AM | CHI at MIA | CHI | MIA +16.5 | Over 42.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 10:00:00 AM | DEN at NYJ | DEN | DEN -2.5 | Over 42.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 10:00:00 AM | HOU at WAS | HOU | HOU -2.5 | Over 44.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 10:00:00 AM | IND at PHI | PHI | IND +2.5 | Over 41.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 10:00:00 AM | KC at CIN | KC | CIN +2.5 | Over 47.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 10:00:00 AM | NO at CAR | CAR | NO +5.5 | Over 45.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 10:00:00 AM | TB at BAL | TB | TB +2.5 | Over 43.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 10:00:00 AM | TEN at DET | DET | TEN +9.5 | Over 54.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 1:05:00 PM | LAC at LV | LV | LAC +3.5 | Over 43.5 | Dec 7, 1:40:56 PM / Dec 8, 1:32:58 PM |
+| Dec 13, 1:25:00 PM | LA at SF | SF | LA +6.5 | Over 46.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 1:25:00 PM | NYG at SEA | SEA | SEA -6.5 | Under 40.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 13, 5:20:00 PM | BUF at GB | BUF | BUF -2.5 | Over 49.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
+| Dec 14, 5:15:00 PM | PIT at JAX | JAX | JAX -6.5 | Under 39.5 | Dec 8, 8:45:08 PM / Dec 8, 8:45:43 PM |
 
-The market leaders were reviewed on 2026. Independent settled grades for these promoted models are still zero. Their retrospective picks and week-frozen selections are identified separately on the dashboard.
+## Season validation
 
-## MIN at NE · Dec 10, 5:15:00 PM PT
+All 193 completed fixtures remain in the denominator audit. Each control takes the shorter-payout side on the identical contract. The table gives the season-selected record, followed by the number correct for the control on the same graded rows.
 
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **MIN** | 1.45× | MIN | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **NE +4.5** | 2.00× | MIN -4.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Under 39.5** | 2.00× | Over 39.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
+| Cutoff and evidence | Winner | Spread | Total |
+|---|---:|---:|---:|
+| T-5d | 127/184 · 122 | 100/181 · 81 | 112/181 · 95 |
+| T-1d | 128/185 · 123 | 105/185 · 97 | 120/185 · 91 |
+| T-1h | 130/185 · 122 | 121/191 · 109 | 122/191 · 109 |
+| T-15m at/before | 139/192 · 130 | 116/193 · 100 | 122/193 · 101 |
+| T-15m exact | 138/191 · 129 | 115/192 · 99 | 122/192 · 101 |
+| T-15m certified | 138/191 · 129 | 108/178 · 91 | 111/175 · 89 |
 
-## ATL at CLE · Dec 13, 10:00:00 AM PT
+On the 191 games with an exact grade in all three markets, the season-selected policies scored **138 winners, 114 spreads and 121 totals**. The matched control scored 129, 98 and 101. The Giants–Washington tie has no binary team-winner grade. Dallas–Seattle has a usable earlier snapshot, 4 minutes 24 seconds before T−15. The historical provider's following snapshot falls 36 seconds after T−15.
 
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **CLE** | 1.47× | CLE | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **ATL +3.5** | 2.04× | CLE -3.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Under 36.5** | 1.89× | Under 36.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
+The current picks use the team-residual winner model, confidence-gated Huber/Ridge spread model and reversed Extra Trees totals policy. Season selection used 2026 results. The earlier-week selectors scored 136/191, 103/192 and 107/192 on exact contracts. The promoted policies have zero settled, independent exact-cutoff issues. The ordinary calibrated totals forecast scored 118/192 across the season and 11/16 in Week 1. The weekly-frozen policy and matched control both scored 6/16 that week.
 
-## CHI at MIA · Dec 13, 10:00:00 AM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **CHI** | 1.08× | CHI | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **MIA +16.5** | 2.08× | CHI -16.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Over 42.5** | 1.92× | Over 42.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## DEN at NYJ · Dec 13, 10:00:00 AM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **DEN** | 1.72× | DEN | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **DEN -2.5** | 1.92× | DEN -2.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Over 42.5** | 1.92× | Over 42.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## HOU at WAS · Dec 13, 10:00:00 AM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **HOU** | 1.72× | HOU | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **HOU -2.5** | 1.89× | HOU -2.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Over 44.5** | 1.92× | Over 44.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## IND at PHI · Dec 13, 10:00:00 AM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **PHI** | 1.72× | PHI | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **IND +2.5** | 2.00× | PHI -2.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Over 41.5** | 2.00× | Under 41.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## KC at CIN · Dec 13, 10:00:00 AM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **KC** | 1.69× | KC | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **CIN +2.5** | 2.08× | KC -2.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Over 47.5** | 2.00× | Under 47.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## NO at CAR · Dec 13, 10:00:00 AM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **CAR** | 1.41× | CAR | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **NO +5.5** | 1.96× | NO +5.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Over 45.5** | 1.96× | Over 45.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## TB at BAL · Dec 13, 10:00:00 AM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **TB** | 2.17× | BAL | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **TB +2.5** | 1.96× | TB +2.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Over 43.5** | 2.00× | Under 43.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## TEN at DET · Dec 13, 10:00:00 AM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **DET** | 1.23× | DET | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **TEN +9.5** | 1.92× | TEN +9.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Over 54.5** | 2.00× | Under 54.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## LAC at LV · Dec 13, 1:05:00 PM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **LV** | 1.56× | LV | Dec 7, 1:40:56 PM | Dec 8, 1:32:58 PM |
-| Spread | **LAC +3.5** | 1.89× | LAC +3.5 | Dec 7, 1:40:56 PM | Dec 8, 1:32:58 PM |
-| Total | **Over 43.5** | 1.89× | Over 43.5 | Dec 7, 1:40:56 PM | Dec 8, 1:32:58 PM |
-
-## LA at SF · Dec 13, 1:25:00 PM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **SF** | 1.41× | SF | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **LA +6.5** | 1.92× | LA +6.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Over 46.5** | 1.92× | Over 46.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## NYG at SEA · Dec 13, 1:25:00 PM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **SEA** | 1.32× | SEA | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **SEA -6.5** | 1.85× | SEA -6.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Under 40.5** | 2.00× | Over 40.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## BUF at GB · Dec 13, 5:20:00 PM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **BUF** | 1.72× | BUF | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **BUF -2.5** | 1.96× | BUF -2.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Over 49.5** | 2.00× | Under 49.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## PIT at JAX · Dec 14, 5:15:00 PM PT
-
-| Market | Pick | Gross | Fixed control | Quote (PT) | Issued (PT) |
-|---|---|---:|---|---|---|
-| Winner | **JAX** | 1.37× | JAX | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Spread | **JAX -6.5** | 1.96× | JAX -6.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-| Total | **Under 39.5** | 1.92× | Under 39.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
-
-## Further-out listed games
-
-The same paid capture returned 15 paired team-winner markets for Week 15. The promoted winner model issued all 15 at its actual December 8 pregame issue time. The 16th fixture, San Francisco at the Chargers, had no Kalshi book. No Week 15 spread or total had a pair. [Week 15 tickets and clocks](further-out-winners.csv).
+[Historical fixture and contract ledger](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/season-review.html) · [Five models and their inputs at each deadline](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/residual-combined-top-five.csv) · [Earlier dated publication](https://github.com/alvaromendizabal/sports-edge-lab/tree/e79b5320c639f04f437f882c4de6b6302d7701ef/tracks/nfl/current/upcoming-game-cards)
