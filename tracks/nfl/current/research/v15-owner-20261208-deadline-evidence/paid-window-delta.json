@@ -1,12 +1,15 @@
 {
   "source_counts": {
+    "prior_same_clock_frames_pooled": 13,
     "returned_entries": 388,
     "returned_added": 387,
     "window_entries": 1512,
     "window_added": 1195,
     "archived_entries": 83,
     "archived_added": 83,
-    "merged_frame_count": 28770
+    "hourly_entries": 6345,
+    "hourly_added": 6345,
+    "merged_frame_count": 35102
   },
   "source_run": "20261208T233637Z-f6cd8de98b",
   "manifest_sha256": "4288addb98dfba5bbdd876d8a502763f5092e0ca8e33817427bc9c143f7a4d2f",
@@ -55,14 +58,14 @@
           "score": 30
         },
         "spread": {
-          "selected": 184,
-          "native": 184,
-          "score": 184
+          "selected": 185,
+          "native": 185,
+          "score": 185
         },
         "total": {
-          "selected": 184,
-          "native": 184,
-          "score": 184
+          "selected": 185,
+          "native": 185,
+          "score": 185
         }
       },
       "PRE": {
@@ -363,13 +366,513 @@
     },
     {
       "horizon": "T-1d",
+      "game_id": "2026_01_ATL_PIT",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13ATLPIT-PIT6",
+      "after_ticker": "KXNFLSPREAD-26SEP13ATLPIT-PIT7",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_ATL_PIT",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13ATLPIT-41",
+      "after_ticker": "KXNFLTOTAL-26SEP13ATLPIT-42",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_BAL_IND",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13BALIND-BAL4",
+      "after_ticker": "KXNFLSPREAD-26SEP13BALIND-BAL3",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_BAL_IND",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13BALIND-48",
+      "after_ticker": "KXNFLTOTAL-26SEP13BALIND-48",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_BUF_HOU",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13BUFHOU-BUF2",
+      "after_ticker": "KXNFLSPREAD-26SEP13BUFHOU-BUF3",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_BUF_HOU",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13BUFHOU-45",
+      "after_ticker": "KXNFLTOTAL-26SEP13BUFHOU-48",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_CHI_CAR",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13CHICAR-CHI3",
+      "after_ticker": "KXNFLSPREAD-26SEP13CHICAR-CHI3",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_CHI_CAR",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13CHICAR-47",
+      "after_ticker": "KXNFLTOTAL-26SEP13CHICAR-48",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_CLE_JAX",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13CLEJAC-JAC10",
+      "after_ticker": "KXNFLSPREAD-26SEP13CLEJAC-JAC7",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_CLE_JAX",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13CLEJAC-41",
+      "after_ticker": "KXNFLTOTAL-26SEP13CLEJAC-42",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_NO_DET",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13NODET-DET7",
+      "after_ticker": "KXNFLSPREAD-26SEP13NODET-DET7",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_NO_DET",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13NODET-50",
+      "after_ticker": "KXNFLTOTAL-26SEP13NODET-48",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_NYJ_TEN",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13NYJTEN-TEN2",
+      "after_ticker": "KXNFLSPREAD-26SEP13NYJTEN-TEN3",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_NYJ_TEN",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13NYJTEN-39",
+      "after_ticker": "KXNFLTOTAL-26SEP13NYJTEN-42",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_TB_CIN",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13TBCIN-CIN4",
+      "after_ticker": "KXNFLSPREAD-26SEP13TBCIN-CIN7",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_TB_CIN",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13TBCIN-51",
+      "after_ticker": "KXNFLTOTAL-26SEP13TBCIN-49",
+      "before_utc": "2026-09-12T16:55:22Z",
+      "after_utc": "2026-09-12T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_ARI_LAC",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13ARILAC-LAC10",
+      "after_ticker": "KXNFLSPREAD-26SEP13ARILAC-LAC7",
+      "before_utc": "2026-09-08T20:25:20Z",
+      "after_utc": "2026-09-12T20:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_01_ARI_LAC",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13ARILAC-48",
+      "after_ticker": "KXNFLTOTAL-26SEP13ARILAC-48",
+      "before_utc": "2026-09-08T20:25:20Z",
+      "after_utc": "2026-09-12T20:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_CAR_ATL",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20CARATL-CAR3",
+      "after_ticker": "KXNFLSPREAD-26SEP20CARATL-CAR3",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_CAR_ATL",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20CARATL-44",
+      "after_ticker": "KXNFLTOTAL-26SEP20CARATL-42",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_CIN_HOU",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20CINHOU-HOU3",
+      "after_ticker": "KXNFLSPREAD-26SEP20CINHOU-HOU3",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_CIN_HOU",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20CINHOU-46",
+      "after_ticker": "KXNFLTOTAL-26SEP20CINHOU-48",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_CLE_TB",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20CLETB-TB9",
+      "after_ticker": "KXNFLSPREAD-26SEP20CLETB-TB7",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_CLE_TB",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20CLETB-42",
+      "after_ticker": "KXNFLTOTAL-26SEP20CLETB-42",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_GB_NYJ",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20GBNYJ-GB4",
+      "after_ticker": "KXNFLSPREAD-26SEP20GBNYJ-GB3",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_GB_NYJ",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20GBNYJ-45",
+      "after_ticker": "KXNFLTOTAL-26SEP20GBNYJ-48",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_MIN_CHI",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20MINCHI-CHI5",
+      "after_ticker": "KXNFLSPREAD-26SEP20MINCHI-CHI7",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_MIN_CHI",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20MINCHI-48",
+      "after_ticker": "KXNFLTOTAL-26SEP20MINCHI-48",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_NO_BAL",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20NOBAL-BAL8",
+      "after_ticker": "KXNFLSPREAD-26SEP20NOBAL-BAL7",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_NO_BAL",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20NOBAL-46",
+      "after_ticker": "KXNFLTOTAL-26SEP20NOBAL-48",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_PHI_TEN",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20PHITEN-PHI8",
+      "after_ticker": "KXNFLSPREAD-26SEP20PHITEN-PHI7",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_PHI_TEN",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20PHITEN-40",
+      "after_ticker": "KXNFLTOTAL-26SEP20PHITEN-42",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_PIT_NE",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20PITNE-NE5",
+      "after_ticker": "KXNFLSPREAD-26SEP20PITNE-NE7",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_PIT_NE",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20PITNE-42",
+      "after_ticker": "KXNFLTOTAL-26SEP20PITNE-42",
+      "before_utc": "2026-09-19T16:55:29Z",
+      "after_utc": "2026-09-19T17:00:00+00:00",
+      "fields": [
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
       "game_id": "2026_02_LV_LAC",
       "market": "spread",
       "before_ticker": "KXNFLSPREAD-26SEP20LVLAC-LAC7",
       "after_ticker": "KXNFLSPREAD-26SEP20LVLAC-LAC7",
       "before_utc": "2026-09-17T23:15:17Z",
-      "after_utc": "2026-09-18T10:29:06Z",
+      "after_utc": "2026-09-19T20:00:00+00:00",
       "fields": [
+        "yes_gross",
         "bookmaker_update_utc"
       ]
     },
@@ -378,10 +881,192 @@
       "game_id": "2026_02_LV_LAC",
       "market": "total",
       "before_ticker": "KXNFLTOTAL-26SEP20LVLAC-44",
-      "after_ticker": "KXNFLTOTAL-26SEP20LVLAC-44",
+      "after_ticker": "KXNFLTOTAL-26SEP20LVLAC-42",
       "before_utc": "2026-09-17T23:15:17Z",
-      "after_utc": "2026-09-18T10:29:06Z",
+      "after_utc": "2026-09-19T20:00:00+00:00",
       "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_03_KC_MIA",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP27KCMIA-KC11",
+      "after_ticker": "KXNFLSPREAD-26SEP27KCMIA-KC7",
+      "before_utc": "2026-09-26T16:55:35Z",
+      "after_utc": "2026-09-26T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_03_KC_MIA",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP27KCMIA-46",
+      "after_ticker": "KXNFLTOTAL-26SEP27KCMIA-48",
+      "before_utc": "2026-09-26T16:55:35Z",
+      "after_utc": "2026-09-26T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_04_LA_PHI",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26OCT04LARPHI-LAR4",
+      "after_ticker": "KXNFLSPREAD-26OCT04LARPHI-LAR7",
+      "before_utc": "2026-10-03T16:55:32Z",
+      "after_utc": "2026-10-03T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_04_LA_PHI",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26OCT04LARPHI-43",
+      "after_ticker": "KXNFLTOTAL-26OCT04LARPHI-43",
+      "before_utc": "2026-10-03T16:55:32Z",
+      "after_utc": "2026-10-03T17:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_04_TEN_BAL",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26OCT04TENBAL-BAL12",
+      "after_ticker": "KXNFLSPREAD-26OCT04TENBAL-BAL7",
+      "before_utc": "2026-10-03T16:55:32Z",
+      "after_utc": "2026-10-03T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_04_TEN_BAL",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26OCT04TENBAL-43",
+      "after_ticker": "KXNFLTOTAL-26OCT04TENBAL-42",
+      "before_utc": "2026-10-03T16:55:32Z",
+      "after_utc": "2026-10-03T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_06_CHI_ATL",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26OCT18CHIATL-CHI2",
+      "after_ticker": "KXNFLSPREAD-26OCT18CHIATL-CHI3",
+      "before_utc": "2026-10-17T16:55:02Z",
+      "after_utc": "2026-10-17T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_06_CHI_ATL",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26OCT18CHIATL-54",
+      "after_ticker": "KXNFLTOTAL-26OCT18CHIATL-48",
+      "before_utc": "2026-10-17T16:55:02Z",
+      "after_utc": "2026-10-17T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_10_LAC_BAL",
+      "market": "spread",
+      "before_ticker": "",
+      "after_ticker": "KXNFLSPREAD-26NOV16LACBAL-BAL7",
+      "before_utc": "",
+      "after_utc": "2026-11-16T01:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_10_LAC_BAL",
+      "market": "total",
+      "before_ticker": "",
+      "after_ticker": "KXNFLTOTAL-26NOV16LACBAL-42",
+      "before_utc": "",
+      "after_utc": "2026-11-16T01:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_11_PIT_PHI",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26NOV22PITPHI-PIT4",
+      "after_ticker": "KXNFLSPREAD-26NOV22PITPHI-PIT7",
+      "before_utc": "2026-11-21T17:55:15Z",
+      "after_utc": "2026-11-21T18:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_11_PIT_PHI",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26NOV22PITPHI-38",
+      "after_ticker": "KXNFLTOTAL-26NOV22PITPHI-42",
+      "before_utc": "2026-11-21T17:55:15Z",
+      "after_utc": "2026-11-21T18:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
         "bookmaker_update_utc"
       ]
     },
@@ -867,13 +1552,512 @@
     },
     {
       "horizon": "T-1h",
+      "game_id": "2026_01_ATL_PIT",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13ATLPIT-PIT7",
+      "after_ticker": "KXNFLSPREAD-26SEP13ATLPIT-PIT7",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_ATL_PIT",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13ATLPIT-41",
+      "after_ticker": "KXNFLTOTAL-26SEP13ATLPIT-42",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_BAL_IND",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13BALIND-BAL3",
+      "after_ticker": "KXNFLSPREAD-26SEP13BALIND-BAL3",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_BAL_IND",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13BALIND-48",
+      "after_ticker": "KXNFLTOTAL-26SEP13BALIND-48",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_BUF_HOU",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13BUFHOU-BUF2",
+      "after_ticker": "KXNFLSPREAD-26SEP13BUFHOU-BUF3",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_BUF_HOU",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13BUFHOU-45",
+      "after_ticker": "KXNFLTOTAL-26SEP13BUFHOU-42",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_CHI_CAR",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13CHICAR-CHI3",
+      "after_ticker": "KXNFLSPREAD-26SEP13CHICAR-CHI3",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_CHI_CAR",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13CHICAR-47",
+      "after_ticker": "KXNFLTOTAL-26SEP13CHICAR-48",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_CLE_JAX",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13CLEJAC-JAC10",
+      "after_ticker": "KXNFLSPREAD-26SEP13CLEJAC-JAC7",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_CLE_JAX",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13CLEJAC-41",
+      "after_ticker": "KXNFLTOTAL-26SEP13CLEJAC-42",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_NO_DET",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13NODET-DET7",
+      "after_ticker": "KXNFLSPREAD-26SEP13NODET-DET7",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_NO_DET",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13NODET-50",
+      "after_ticker": "KXNFLTOTAL-26SEP13NODET-48",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_NYJ_TEN",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13NYJTEN-TEN2",
+      "after_ticker": "KXNFLSPREAD-26SEP13NYJTEN-TEN3",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_NYJ_TEN",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13NYJTEN-39",
+      "after_ticker": "KXNFLTOTAL-26SEP13NYJTEN-42",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_TB_CIN",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13TBCIN-CIN4",
+      "after_ticker": "KXNFLSPREAD-26SEP13TBCIN-CIN7",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_TB_CIN",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13TBCIN-51",
+      "after_ticker": "KXNFLTOTAL-26SEP13TBCIN-49",
+      "before_utc": "2026-09-13T15:55:24Z",
+      "after_utc": "2026-09-13T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_ARI_LAC",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP13ARILAC-LAC10",
+      "after_ticker": "KXNFLSPREAD-26SEP13ARILAC-LAC7",
+      "before_utc": "2026-09-08T20:25:20Z",
+      "after_utc": "2026-09-13T19:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_01_ARI_LAC",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP13ARILAC-48",
+      "after_ticker": "KXNFLTOTAL-26SEP13ARILAC-48",
+      "before_utc": "2026-09-08T20:25:20Z",
+      "after_utc": "2026-09-13T19:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_CAR_ATL",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20CARATL-CAR3",
+      "after_ticker": "KXNFLSPREAD-26SEP20CARATL-CAR3",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_CAR_ATL",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20CARATL-44",
+      "after_ticker": "KXNFLTOTAL-26SEP20CARATL-42",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_CIN_HOU",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20CINHOU-HOU3",
+      "after_ticker": "KXNFLSPREAD-26SEP20CINHOU-HOU3",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_CIN_HOU",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20CINHOU-46",
+      "after_ticker": "KXNFLTOTAL-26SEP20CINHOU-48",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_CLE_TB",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20CLETB-TB8",
+      "after_ticker": "KXNFLSPREAD-26SEP20CLETB-TB7",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_CLE_TB",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20CLETB-42",
+      "after_ticker": "KXNFLTOTAL-26SEP20CLETB-42",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_GB_NYJ",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20GBNYJ-GB4",
+      "after_ticker": "KXNFLSPREAD-26SEP20GBNYJ-GB3",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_GB_NYJ",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20GBNYJ-45",
+      "after_ticker": "KXNFLTOTAL-26SEP20GBNYJ-42",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_MIN_CHI",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20MINCHI-CHI5",
+      "after_ticker": "KXNFLSPREAD-26SEP20MINCHI-CHI7",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_MIN_CHI",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20MINCHI-47",
+      "after_ticker": "KXNFLTOTAL-26SEP20MINCHI-48",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_NO_BAL",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20NOBAL-BAL8",
+      "after_ticker": "KXNFLSPREAD-26SEP20NOBAL-BAL7",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_NO_BAL",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20NOBAL-46",
+      "after_ticker": "KXNFLTOTAL-26SEP20NOBAL-48",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_PHI_TEN",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20PHITEN-PHI7",
+      "after_ticker": "KXNFLSPREAD-26SEP20PHITEN-PHI7",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_PHI_TEN",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20PHITEN-40",
+      "after_ticker": "KXNFLTOTAL-26SEP20PHITEN-42",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_PIT_NE",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20PITNE-NE5",
+      "after_ticker": "KXNFLSPREAD-26SEP20PITNE-NE7",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_PIT_NE",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20PITNE-42",
+      "after_ticker": "KXNFLTOTAL-26SEP20PITNE-42",
+      "before_utc": "2026-09-20T15:55:21Z",
+      "after_utc": "2026-09-20T16:00:00+00:00",
+      "fields": [
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
       "game_id": "2026_02_LV_LAC",
       "market": "spread",
       "before_ticker": "KXNFLSPREAD-26SEP20LVLAC-LAC7",
       "after_ticker": "KXNFLSPREAD-26SEP20LVLAC-LAC7",
       "before_utc": "2026-09-17T23:15:17Z",
-      "after_utc": "2026-09-18T10:29:06Z",
+      "after_utc": "2026-09-20T19:00:00+00:00",
       "fields": [
+        "yes_gross",
+        "no_gross",
         "bookmaker_update_utc"
       ]
     },
@@ -882,11 +2066,172 @@
       "game_id": "2026_02_LV_LAC",
       "market": "total",
       "before_ticker": "KXNFLTOTAL-26SEP20LVLAC-44",
-      "after_ticker": "KXNFLTOTAL-26SEP20LVLAC-44",
+      "after_ticker": "KXNFLTOTAL-26SEP20LVLAC-42",
       "before_utc": "2026-09-17T23:15:17Z",
-      "after_utc": "2026-09-18T10:29:06Z",
+      "after_utc": "2026-09-20T19:00:00+00:00",
       "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
         "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_03_KC_MIA",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP27KCMIA-KC10",
+      "after_ticker": "KXNFLSPREAD-26SEP27KCMIA-KC7",
+      "before_utc": "2026-09-27T15:55:24Z",
+      "after_utc": "2026-09-27T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_03_KC_MIA",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP27KCMIA-46",
+      "after_ticker": "KXNFLTOTAL-26SEP27KCMIA-48",
+      "before_utc": "2026-09-27T15:55:24Z",
+      "after_utc": "2026-09-27T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_04_LA_PHI",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26OCT04LARPHI-LAR4",
+      "after_ticker": "KXNFLSPREAD-26OCT04LARPHI-LAR3",
+      "before_utc": "2026-10-04T15:55:34Z",
+      "after_utc": "2026-10-04T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_04_LA_PHI",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26OCT04LARPHI-47",
+      "after_ticker": "KXNFLTOTAL-26OCT04LARPHI-43",
+      "before_utc": "2026-10-04T16:00:00+00:00",
+      "after_utc": "2026-10-04T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_04_TEN_BAL",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26OCT04TENBAL-BAL12",
+      "after_ticker": "KXNFLSPREAD-26OCT04TENBAL-BAL7",
+      "before_utc": "2026-10-04T15:55:33Z",
+      "after_utc": "2026-10-04T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_04_TEN_BAL",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26OCT04TENBAL-47",
+      "after_ticker": "KXNFLTOTAL-26OCT04TENBAL-42",
+      "before_utc": "2026-10-04T16:00:00+00:00",
+      "after_utc": "2026-10-04T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_06_CHI_ATL",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26OCT18CHIATL-ATL5",
+      "after_ticker": "KXNFLSPREAD-26OCT18CHIATL-CHI3",
+      "before_utc": "2026-10-18T16:00:00+00:00",
+      "after_utc": "2026-10-18T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_06_CHI_ATL",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26OCT18CHIATL-66",
+      "after_ticker": "KXNFLTOTAL-26OCT18CHIATL-48",
+      "before_utc": "2026-10-18T16:00:00+00:00",
+      "after_utc": "2026-10-18T16:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_10_LAC_BAL",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26NOV16LACBAL-BAL11",
+      "after_ticker": "KXNFLSPREAD-26NOV16LACBAL-BAL7",
+      "before_utc": "2026-11-17T00:00:00+00:00",
+      "after_utc": "2026-11-17T00:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_10_LAC_BAL",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26NOV16LACBAL-36",
+      "after_ticker": "KXNFLTOTAL-26NOV16LACBAL-42",
+      "before_utc": "2026-11-17T00:00:00+00:00",
+      "after_utc": "2026-11-17T00:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_11_PIT_PHI",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26NOV22PITPHI-PIT2",
+      "after_ticker": "KXNFLSPREAD-26NOV22PITPHI-PIT7",
+      "before_utc": "2026-11-22T17:00:00+00:00",
+      "after_utc": "2026-11-22T17:00:00+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross"
       ]
     },
     {
