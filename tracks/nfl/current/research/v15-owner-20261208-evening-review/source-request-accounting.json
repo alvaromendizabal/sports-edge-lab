@@ -1,0 +1,16 @@
+{
+  "live_inventory_and_known_event_requests": 80,
+  "live_credits": 85,
+  "historical_gap_requests": 2056,
+  "historic_gap_valid": 2045,
+  "historic_gap_404": 11,
+  "historic_gap_credits": 740,
+  "chargers_raiders_first_pass": 342,
+  "first_pass_disposition": "No usable history returned. Replayed the same intervals with canonical UTC Z timestamps.",
+  "chargers_raiders_replay": 342,
+  "verified_replay_200": 342,
+  "replay_books": 0,
+  "chargers_raiders_combined_credits": 0,
+  "requests_across_these_operations": 2820,
+  "credits_across_these_operations": 825
+}

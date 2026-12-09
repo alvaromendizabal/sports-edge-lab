@@ -1,5 +1,13 @@
 # NFL owner master prompt · V15
 
+## December 8 evening · all weeks, signed prices and new five-day totals
+
+The verified production return is `20261209T003749Z-dacbcd3790`. The new qualified owner is `18839a1d0eb0`. Cold and warm SageMaker qualification each completed 7/7 stages and 58/58 substages with zero failed tasks. The independent replay verified 135 original outputs, matched the published scientific values across 21 new files and reproduced all 42 five-day picks with their original issue times. The owner launches the next main run.
+
+The 193-final NFL ledger now includes the full three-market source audit, a top five for each of six deadline/evidence views, same-ticket controls and all missing rows. The new five-day totals model scored **112/181** on timely prices (prior leader 105/181, shorter-payout control 95/181). On all 193 finals, using the first later pregame quote when needed, a different five-day totals setting scored **113/193** against 99/193. Exact T−15 season-selected records remain 138/191 winners, 115/192 spreads and 122/192 totals. Dec. 8 pregame publication includes 45 picks for the next eight calendar dates, 15 more Week 15 winner issues and 42 decisions on earlier five-day prices. The five-day calls retain their actual after-deadline issue times.
+
+[Release, source and guarded launch](../../../tracks/nfl/current/research/v15-owner-20261208-evening-review/README.md) · [Qualification](../../../tracks/nfl/current/research/v15-owner-20261208-evening-review/qualification.json) · [Current dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#weeks) · [Models, features and timing](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#validation)
+
 ## December 8 deadline validation and resumption
 
 The qualified NFL executable `d5933a996416` resumes production return `20261208T233637Z-f6cd8de98b`. The paid historical sweep and earlier original native records are incorporated in the 193-game evaluation. Comparisons cover five days, one day, one hour, at or before 15 minutes, exact 15 minutes, and certified exact menus. The graded counts, signed timing exceptions, best observed settings, earlier-week policies and independently issued forecasts are available by game and market.

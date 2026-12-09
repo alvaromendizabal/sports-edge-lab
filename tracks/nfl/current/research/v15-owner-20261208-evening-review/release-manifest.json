@@ -1,0 +1,28 @@
+{
+  "bytes": 68024759,
+  "checkpoint": "20261209T003749Z-dacbcd3790",
+  "launcher": "launch-nfl-owner-18839a1d0eb0.sh",
+  "launcher_s3_key": "projects/nfl/v15/three-market/executables/18839a1d0eb0b93308f8a6c5b0bc34f931f1d8e3d29beea51e552680e295d8fb/launch-nfl-owner-18839a1d0eb0.sh",
+  "launcher_sha256": "863f17abd9d887198b0b70d1e6dd75a8c3b32f7e342a751f45dc6f40695d79aa",
+  "manifest_sha256": "dd5eeb80d4f4538f4d7c7be49101dfbc4237cdef178a67831d0f1733f25c4539",
+  "name": "NFL_V15_FULL_OWNER_18839a1d0eb0.pyz",
+  "package_members": 348,
+  "paid_capture_sha256": "634d48b6de20397d1a1162057bdea75008cdba4d94d53a043f30978a16d12ff6",
+  "parent_sha256": "d5933a996416f1e0c43fc27ff1b83ce3092337d1e5a458d7d996f1a598c8dbbd",
+  "qualification_issue_clock": "2026-12-09T02:11:56.358315+00:00",
+  "return_members": 42316,
+  "s3_key": "projects/nfl/v15/three-market/executables/18839a1d0eb0b93308f8a6c5b0bc34f931f1d8e3d29beea51e552680e295d8fb/NFL_V15_FULL_OWNER_18839a1d0eb0.pyz",
+  "sha256": "18839a1d0eb0b93308f8a6c5b0bc34f931f1d8e3d29beea51e552680e295d8fb",
+  "source_sha256": {
+    "campaign.py": "0b46136e1eea37262c7296323814cdaf2e2e99b3d4977c06917b821bc0a7841a",
+    "champion_picks.py": "ce4e715ce5114f21c3bc81aa2f7fdb29e81faa99c5a0f8c8327696155eb15bba",
+    "owner_cutoff_capture.py": "c24de1ff487abcbac0aa44f816fa6bfaee43736ca1351c591b792b434f9996dc",
+    "owner_progress.py": "0b0bf40d308a54ba5fa743107531de63cb133303add65f610c66ec789536e1da",
+    "owner_projection.py": "6cac774b0289ce5bedad3de0584530307d3b188f32b55dbb7a1c6e44c9b88cd6",
+    "prepare_score_analogues.py": "d39af7ecba70e8dbda47e67b6e65a04d7403d578bca504fabfb2e05950028b20",
+    "promoted_forward.py": "063bcc20b99646bfbd7237ee20bd0db1d472ce917f378c8294c596e6173ca13c",
+    "resume_v15.py": "001efef586306b474c4c4e421f2c55db62a8d973fdb920efd2519bda73020c0b",
+    "score_analogue_owner.py": "2af5909a504f80cedfb571fa241f141dbc3765c0453be6ba8a83750637c5fbaf",
+    "score_analogues.py": "a83db64d8dc3ad2759255c83e8f23cc65b6be28065329a8fc428c16f8d7f0736"
+  }
+}

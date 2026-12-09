@@ -1,0 +1,8 @@
+{
+  "sha256": "18839a1d0eb0b93308f8a6c5b0bc34f931f1d8e3d29beea51e552680e295d8fb",
+  "summary": "Cold and warm SageMaker qualification each completed 7/7 stages and 58/58 substages with zero failed tasks. The independent replay verified 135 original outputs, matched the published scientific values across 21 new files and reproduced all 42 five-day picks with their original issue times.",
+  "verified_utc": "2026-12-09T02:32:03.823699+00:00",
+  "cold_run": "20261209T022603Z-3560e71005",
+  "warm_run": "20261209T023008Z-eaa9e880f3",
+  "log_interval_seconds": 12
+}

@@ -42,3 +42,15 @@ The 6:11 p.m. Pacific paid sweep checked the event inventory plus 79 known futur
 Of 2,056 additional historical requests, 2,045 returned verified snapshots. Seventy contained a Kalshi book. The remaining 11 had no archived event at the requested time. The sweep used 740 credits and left every completed-game selection and clock unchanged. It recovered Buffalo–Green Bay at five days in all three markets. Fourteen Week 14 fixtures now have five-day winner, spread and total issues. All 42 were originally issued after the five-day deadline and before kickoff. Pittsburgh–Jacksonville's deadline is still ahead. Only the actual original issue clock counts toward independent by-deadline coverage.
 
 [15 games and 45 current purchases](../../upcoming-game-cards/latest-available-picks.csv) · [Further-out Week 15 winners](../../upcoming-game-cards/further-out-winners.csv) · [Five-day winners and spreads](../../upcoming-game-cards/upcoming-five-day-winner-spread.csv) · [Five-day totals](../../upcoming-game-cards/upcoming-five-day-totals.csv) · [Source recovery](../../upcoming-game-cards/historical-quote-audit.json) · [Public validation scope](review-scope.json)
+
+## Guarded owner execution
+
+Cold and warm SageMaker qualification each completed 7/7 stages and 58/58 substages with zero failed tasks. The independent replay verified 135 original outputs, matched the published scientific values across 21 new files and reproduced all 42 five-day picks with their original issue times. The owner launches production. The launcher verifies the executable's full SHA-256 before handing control to unbuffered Python. It enforces a 42-worker ceiling, a $200 compute limit and a 1,380-minute wall limit. The terminal reports each stage, substage, completed/total counts, remaining work and resource use. The heartbeat interval is 12 seconds.
+
+```bash
+bash ~/launch-nfl-owner-18839a1d0eb0.sh
+```
+
+Executable SHA-256: `18839a1d0eb0b93308f8a6c5b0bc34f931f1d8e3d29beea51e552680e295d8fb`
+
+The qualified binary resumes production checkpoint `20261209T003749Z-dacbcd3790`. [Qualification and verification](qualification.json) · [Release manifest](release-manifest.json) · [Guarded launcher](launch-nfl-owner-18839a1d0eb0.sh) · [Production progress](../../upcoming-game-cards/verified-production-progress.json)

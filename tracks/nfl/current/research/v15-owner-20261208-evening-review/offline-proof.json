@@ -1,0 +1,50 @@
+{
+  "executable_sha256": "18839a1d0eb0b93308f8a6c5b0bc34f931f1d8e3d29beea51e552680e295d8fb",
+  "verified_immutable_owner_members": 348,
+  "verified_original_science_outputs": 135,
+  "new_science_digests": {
+    "all-193-practical-leaders.csv": "5722e7f66303a39fad1ea8e5e6476e8dccec5bc2a5b4f07bb4070b13e399261a",
+    "combined-leader-picks.csv": "313025493ee5547ea46c82753c3bba4418f9939fada40e3dacdb5f7ffc8d07d0",
+    "combined-leaders.csv": "f673a9eef6157a8a3c68e2c2be551d0ad25b0adc8a80a3597d62ad42a1823686",
+    "combined-top-five.csv": "88bfbcfb33fdfedb8b1a5960471106525b3f2633040cf01e2ecdccb71a43fafd",
+    "combined-weekly-reviewed.csv": "5f80f7bd5d9d6ded9ed74345479d2fc266862d5f6a0239d733300e0c83e50aef",
+    "five-day-winner-spread-issue-audit.csv": "108876fcbe7c2ba2e2454bf7da7dce0f23d90effee997bd69423d5e7abef574b",
+    "held-decisions.csv.gz": "0b4c9dda70ab66bf98279a61afa7862ca42a1ab3944803c7195a696ea313268b",
+    "paired-against-prior-leaders.csv": "869e790dff55053c17a028bf813f8b8375615f985d52e9d4b100dbcc23db89d2",
+    "practical-changes.csv": "6f94561fae4a89d64f21bb318688e6360eacdfbc20671300311e4565b38220e3",
+    "practical-clock-exceptions.csv": "d21bb051c30cc728ff86b3ba24d2cca77cd00a74e0598ec9150c6284ac3b979d",
+    "practical-earlier-week-freezes.csv": "44e7dce417a0e156d29a8d5a12dbcc05e71eed0daa5e6064f859dc5fd47ff8f6",
+    "practical-held-leader-picks.csv.gz": "9c76d143cb6d3b993f9ac1a2f4de343caaa4a0a97b4e5cf632df4942d9c81875",
+    "practical-receipt.json": "e5bb3bc73770a67096684b13450fd5bc111c07a798b9b383e44d8a153ab24aad",
+    "practical-scorecards.csv": "6d742a33d8952a1fb7ebe62c6ef74984611133434c9c3f8a8127a69402d6576d",
+    "practical-top-five.csv": "47eff1694725e6d3a1d2f531bd979a6efe5de46e053ce8cc12d22446a4284f7a",
+    "receipt.json": "1d4b891f8b15e00fcfbf42a35a95703153a395085bccff95cd5760367284136a",
+    "registration.json": "76e8bc5beedd96f648c28bd57d8b986d783fca9a3b0ceae05de7ab13e6ca17b6",
+    "scorecards.csv": "035fa1c500c1721dabc38b345cb12942115da59503a6b83d67f0e8cbab035c8b",
+    "upcoming-five-day-totals.csv": "c16fff914efb31add6cfac6ab5c1c2403b91c5dda679a887f0d9e4e5d1ed075a",
+    "upcoming-five-day-winner-spread.csv": "884846d14670000ea5d087b0086f62cdb95daf952a1615e4519f65c1b01b2e17",
+    "weekly-freezes.csv": "64c08bdcea927e78b2fab4c9a7791b195b17cb4cc35a28f8fbddc0ca892ab069"
+  },
+  "matching_forecast_identities_and_earliest_issue_clocks": {
+    "upcoming-five-day-winner-spread.csv": 28,
+    "upcoming-five-day-totals.csv": 14
+  },
+  "direct_historical_winner_spread_recounts": {
+    "spread": 181,
+    "winner": 184
+  },
+  "strict_scorecards": 1170,
+  "held_future_counterfactual_checks": 22704,
+  "cutoff_counts": {
+    "distinct_games": 193,
+    "graded_rows": 3365,
+    "market_horizon_cells": 18
+  },
+  "practical": {
+    "distinct_policy_scorecards": 1560,
+    "held_rows": 4624,
+    "later_pregame_rows": 1560,
+    "ranked_cells": 24,
+    "weekly_freezes": 312
+  }
+}
