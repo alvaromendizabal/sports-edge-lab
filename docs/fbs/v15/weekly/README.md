@@ -6,13 +6,13 @@
 
 | Forecast cutoff | Market | Season-selected policy | Correct / graded | Accuracy | Matched Kalshi | Missing finals | More correct for 70% |
 |---|---|---|---:|---:|---:|---:|---:|
-| T−5 days | Winner | interactions ExtraTrees from 2020 · 25% football blend with corrected-book fallback | 510/672 | 75.89% | 508/672 | 229 | 0 |
-| T−5 days | Spread | book, opponent graph and form ridge from 2020 · score means with corrected-book fallback | 297/549 | 54.10% | 284/549 | 352 | 88 |
-| T−5 days | Total | book and form ridge from 2020 · score means with corrected-book fallback | 339/647 | 52.40% | 314/647 | 254 | 114 |
-| T−1 day | Winner | book and form ridge from 2020 · 55% confidence gate with corrected-book fallback | 571/749 | 76.23% | 561/749 | 152 | 0 |
-| T−1 day | Spread | Joint148 book_form ridge since 2020 · Football score advantage of 3 points | 323/616 | 52.44% | 298/616 | 285 | 109 |
-| T−1 day | Total | book and form ExtraTrees from 2020 · reverse local curve with corrected-book fallback | 396/749 | 52.87% | 378/749 | 152 | 129 |
-| T−1 hour | Winner | football ExtraTrees from 2020 · 55% confidence gate with corrected-book fallback | 579/759 | 76.28% | 571/759 | 142 | 0 |
+| T−5 days | Winner | interactions ExtraTrees from 2020 · 25% football blend | 510/672 | 75.89% | 508/672 | 229 | 0 |
+| T−5 days | Spread | book and form ridge from 2020 · 51.5% confidence gate | 298/549 | 54.28% | 284/549 | 352 | 87 |
+| T−5 days | Total | book and form ridge from 2020 · score means | 343/647 | 53.01% | 314/647 | 254 | 110 |
+| T−1 day | Winner | interactions ridge from 2020 · 55% confidence gate | 571/749 | 76.23% | 561/749 | 152 | 0 |
+| T−1 day | Spread | Book and form ridge · Football score advantage of 3 points | 323/616 | 52.44% | 298/616 | 285 | 109 |
+| T−1 day | Total | book and form ExtraTrees from 2020 · reverse local curve | 398/749 | 53.14% | 378/749 | 152 | 127 |
+| T−1 hour | Winner | football ExtraTrees from 2020 · 55% confidence gate | 579/759 | 76.28% | 571/759 | 142 | 0 |
 | T−1 hour | Spread | interactions ExtraTrees from 2020 · global settlement probability | 339/625 | 54.24% | 319/625 | 276 | 99 |
 | T−1 hour | Total | book and form ridge from 2020 · 51.5% confidence gate | 411/759 | 54.15% | 392/759 | 142 | 121 |
 | Just before T−15 | Winner | forecast-only preseason stack | 683/878 | 77.79% | 680/878 | 23 | 0 |

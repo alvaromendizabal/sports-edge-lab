@@ -1,0 +1,10 @@
+panel,market,model,graded,correct,kalshi,settings,no_prior_settlement_clock,direct,fallback
+t5d,winner,j148_886b71389d4e/blend25,672,510,508,198,0,672,0
+t5d,spread,j148_99c2a395ee6c/gate515,549,298,284,198,0,272,277
+t5d,total,j148_99c2a395ee6c/point,647,343,314,198,0,647,0
+t1d,winner,j148_14f9034d5b83/gate550,749,571,561,198,0,57,692
+t1d,spread,j148points/edge3,616,323,298,198,0,467,149
+t1d,total,j148_a57b871ec2a9/inverse_local,749,398,378,198,0,749,0
+t1h,winner,j148_b3b59c676851/gate550,759,579,571,198,0,66,693
+t1h,spread,j148_886b71389d4e/global,625,339,319,198,0,625,0
+t1h,total,j148_99c2a395ee6c/gate515,759,411,392,198,0,403,356

@@ -1,0 +1,16 @@
+competition,cutoff,market,completed,same_games_across_all_15,correct,kalshi_correct
+FBS,t5d,winner,901,310,224,221
+FBS,t5d,spread,901,310,164,154
+FBS,t5d,total,901,310,158,147
+FBS,t1d,winner,901,310,224,217
+FBS,t1d,spread,901,310,162,147
+FBS,t1d,total,901,310,170,154
+FBS,t1h,winner,901,310,222,220
+FBS,t1h,spread,901,310,167,150
+FBS,t1h,total,901,310,168,152
+FBS,near15,winner,901,310,223,219
+FBS,near15,spread,901,310,169,158
+FBS,near15,total,901,310,164,161
+FBS,exact,winner,901,310,223,219
+FBS,exact,spread,901,310,169,158
+FBS,exact,total,901,310,174,161

@@ -4,13 +4,13 @@
 
 | Forecast cutoff | Market | Season-selected policy | Correct / graded | Accuracy | Matched Kalshi | Missing finals | More correct for 70% |
 |---|---|---|---:|---:|---:|---:|---:|
-| T−5 days | Winner | interactions ExtraTrees from 2020 · 25% football blend with corrected-book fallback | 40/55 | 72.73% | 40/55 | 7 | 0 |
-| T−5 days | Spread | book, opponent graph and form ridge from 2020 · score means with corrected-book fallback | 24/45 | 53.33% | 24/45 | 17 | 8 |
-| T−5 days | Total | book and form ridge from 2020 · score means with corrected-book fallback | 30/47 | 63.83% | 20/47 | 15 | 3 |
-| T−1 day | Winner | book and form ridge from 2020 · 55% confidence gate with corrected-book fallback | 43/62 | 69.35% | 43/62 | 0 | 1 |
-| T−1 day | Spread | Joint148 book_form ridge since 2020 · Football score advantage of 3 points | 30/57 | 52.63% | 28/57 | 5 | 10 |
-| T−1 day | Total | book and form ExtraTrees from 2020 · reverse local curve with corrected-book fallback | 33/62 | 53.23% | 29/62 | 0 | 11 |
-| T−1 hour | Winner | football ExtraTrees from 2020 · 55% confidence gate with corrected-book fallback | 43/62 | 69.35% | 43/62 | 0 | 1 |
+| T−5 days | Winner | interactions ExtraTrees from 2020 · 25% football blend | 40/55 | 72.73% | 40/55 | 7 | 0 |
+| T−5 days | Spread | book and form ridge from 2020 · 51.5% confidence gate | 27/45 | 60.00% | 24/45 | 17 | 5 |
+| T−5 days | Total | book and form ridge from 2020 · score means | 29/47 | 61.70% | 20/47 | 15 | 4 |
+| T−1 day | Winner | interactions ridge from 2020 · 55% confidence gate | 43/62 | 69.35% | 43/62 | 0 | 1 |
+| T−1 day | Spread | Book and form ridge · Football score advantage of 3 points | 30/57 | 52.63% | 28/57 | 5 | 10 |
+| T−1 day | Total | book and form ExtraTrees from 2020 · reverse local curve | 33/62 | 53.23% | 29/62 | 0 | 11 |
+| T−1 hour | Winner | football ExtraTrees from 2020 · 55% confidence gate | 43/62 | 69.35% | 43/62 | 0 | 1 |
 | T−1 hour | Spread | interactions ExtraTrees from 2020 · global settlement probability | 31/57 | 54.39% | 25/57 | 5 | 9 |
 | T−1 hour | Total | book and form ridge from 2020 · 51.5% confidence gate | 30/62 | 48.39% | 26/62 | 0 | 14 |
 | Just before T−15 | Winner | forecast-only preseason stack | 43/62 | 69.35% | 43/62 | 0 | 1 |
