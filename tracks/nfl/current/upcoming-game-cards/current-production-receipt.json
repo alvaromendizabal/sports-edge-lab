@@ -77,21 +77,9 @@
   "board_rows": 45,
   "completed_fixtures": 193,
   "completed_stages": 7,
-  "completed_substages": 63,
-  "completed_utc": "2026-12-09T08:43:16+00:00",
-  "compute_list_rate_estimate": {
-    "actual_bill_claimed": false,
-    "elapsed_seconds": 978,
-    "excluded": [
-      "Storage",
-      "S3 requests",
-      "Provider costs",
-      "Time outside invocation"
-    ],
-    "hourly_usd": 0.857,
-    "invocation_estimate_usd": 0.232818
-  },
-  "elapsed_seconds": 978,
+  "completed_substages": 64,
+  "completed_utc": "2026-12-09T17:46:03+00:00",
+  "elapsed_seconds": 1044,
   "execution_failures": 0,
   "execution_kind": "Completed owner production run",
   "historical_coverage": [
@@ -198,9 +186,9 @@
       "source_population": "proven market-wide best"
     }
   ],
-  "manifest_sha256": "c400a83b388bbd9180d51e2aae5929369d20f03d8b737641b2336fa5446a1e46",
-  "new_estimator_fits": 488,
-  "package_sha256": "4838e957030cd4198624281f8fb0d0d2cd981c134b7273aafc0ffb5621287f6d",
+  "manifest_sha256": "0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006",
+  "new_estimator_fits": 346,
+  "package_sha256": "ae9796249c1c6fa3dd5900be09063551f74ec98b91012acdfffae740f43502ff",
   "provider_acquisition": {
     "bookmaker": "kalshi",
     "cache_hits": 1279,
@@ -211,18 +199,20 @@
     "provider": "The Odds API",
     "provider_dollar_charge": null,
     "provider_dollar_charge_note": "Subscription credits are measured; an invoice dollar charge is not established by the response headers.",
-    "provider_reported_credits": 4815,
+    "provider_reported_credits": 4855,
     "recovered_throttled_requests": 0,
     "throttle_events": 0,
     "wire_requests": 3080
   },
   "qualification_only": false,
-  "run_id": "20261209T082658Z-44f441377d",
+  "run_id": "20261209T172840Z-cfe73e3751",
   "schema": "nfl.public.execution-receipt/2",
-  "scientific_done": 29418,
-  "scientific_tasks_completed": 29418,
-  "scientific_tasks_total": 29418,
-  "scientific_total": 29418,
+  "scientific_done": 29419,
+  "scientific_new": 706,
+  "scientific_reused": 28713,
+  "scientific_tasks_completed": 29419,
+  "scientific_tasks_total": 29419,
+  "scientific_total": 29419,
   "scorecard_note": "Runtime weekly policy is separate from the season-selected leaders. Retrospective rankings do not establish independent forward proof.",
   "season_fixtures": 272,
   "source_change_since_previous_production": {
@@ -268,6 +258,13 @@
     },
     "waiting_for_future_game_or_settlement": false
   },
+  "source_sha256": {
+    "final_progress": "2212d6f4bbc8bafc1e5565b14a6c24b2e71f08a8fad90b7c402ba2487edc9ed4",
+    "independent_verification": "6b8d15399928481027838b633fe500041c26ea097c166d4c40f01736f09952c1",
+    "request_index": "3e8508bb0282ae52ce2366461cc259a2053e07313ed0d07db596a76fbea3da81",
+    "terminal_status": "0391d032b12e84f5e5bd54936997827886ebc501dd1962c3797f3fbeee32c3b0"
+  },
+  "source_verification_utc": "2026-12-09T17:53:50.177967+00:00",
   "stages": [
     {
       "done": 3,
@@ -300,19 +297,20 @@
       "total_substages": 8
     },
     {
-      "done": 34,
-      "stage": "Publish",
-      "total_substages": 34
+      "done": 35,
+      "stage": "Finish research and publish",
+      "total_substages": 35
     }
   ],
   "stages_done": 7,
   "stages_total": 7,
-  "started_utc": "2026-12-09T08:26:58Z",
+  "started_utc": "2026-12-09T17:28:40Z",
   "status": "VERIFIED_PARTIAL_RESUMABLE",
-  "substages_done": 63,
-  "substages_total": 63,
-  "summary": "Completed all available work: 7/7 stages, 63/63 substages, 29,418/29,418 scientific tasks, zero execution failures. Remaining historical acquisition and menu evidence gaps are separately counted.",
+  "substages_done": 64,
+  "substages_total": 64,
+  "summary": "Completed all available work: 7/7 stages, 64/64 substages, 29,419/29,419 scientific tasks, zero execution failures. Historical source and menu-evidence gaps remain separately recorded.",
   "total_stages": 7,
   "total_substages": 63,
+  "verified_members": 44627,
   "verified_return_members": 44597
 }

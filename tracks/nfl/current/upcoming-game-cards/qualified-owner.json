@@ -109,7 +109,7 @@
   "space_installation_evidence": "Owner Space session recorded all six delivered file hashes at 2026-12-09T09:43:13Z before invoking the exact guarded launcher.",
   "space_installed_sha256_verified": true,
   "status": "VERIFIED_COLD_AND_WARM_NATIVE_QUALIFICATION",
-  "summary": "Cold and warm owner-Space qualification each passed 7/7 stages and 64/64 substages with zero execution failures. Study outputs and original issue bytes matched across both passes. The full uploaded executable passed independent SHA-256 readback. The 63-substage completed production history remains separate. The owner launches the next main run.",
+  "summary": "Cold and warm owner-Space qualification each passed 7/7 stages and 64/64 substages with zero execution failures. Study outputs and original issue bytes matched across both passes. The full uploaded executable passed independent SHA-256 readback. Qualification remains separate from completed production history. The owner launches the next main run.",
   "validation_results_members": 579,
   "verified_utc": "2026-12-09T09:52:02.212501+00:00"
 }

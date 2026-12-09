@@ -1,10 +1,10 @@
 {
-  "qualified_release_note": "ae9796249c1c is the current native-qualified owner executable: cold and warm each passed 7/7 stages and 64/64 substages. Production run 082658 retains its original 63-substage progress record.",
+  "qualified_release_note": "The exact ae979 owner executable completed the newer owner production at 9:46 a.m. Pacific: 7/7 stages and 64/64 substages. Its historical cold and warm qualification remains attached.",
   "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-weekly-disagreement/README.md",
   "research": {
     "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-weekly-disagreement/README.md",
-    "summary": "114/185 correct (61.62%), up from 106/185; matched Kalshi control 97/185. The earlier-week election scored 112/185. Fifteen new one-day spread previews were issued at 1:27:27 a.m. Pacific, using 14 current quotes and one older authenticated quote. They appear separately from the current T\u221215-policy picks.",
-    "title": "One-day spread validation improved"
+    "summary": "The 24-variant comparison reproduced 114/185 one-day spreads versus 97/185 for the matched control; the earlier-week election remains 112/185. Fourteen one-day previews were refreshed at 9:45:42 a.m. Pacific and one prior issue was retained. This replay is not a new accuracy gain.",
+    "title": "Registered study reproduced on the latest owner run"
   },
   "research_id": "v15-owner-20261209-weekly-disagreement",
   "schema": "NFL_V15_PUBLIC_CYCLE_SUMMARY_V1"

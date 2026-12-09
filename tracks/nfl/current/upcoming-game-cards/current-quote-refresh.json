@@ -1,35 +1,23 @@
 {
-  "all_45_quote_issue_feature_selection_clocks_verified": true,
-  "archive_sha256": "579fbd74757e1b449bcb60d53cd7d34e87a5d9623291956ef3474865dba5d302",
+  "all_45_quote_issue_clocks_verified": true,
   "bookmaker": "kalshi",
-  "capture_checked_utc": "2026-12-09T09:11:36.113438+00:00",
-  "clock_semantics": "Latest available pregame picks. No claim of exact T-15 issuance. Original immutable issues are preserved.",
-  "completed_utc": "2026-12-09T09:11:36.212876+00:00",
-  "contract_design_counts": {
-    "One native YES/NO contract": 31,
-    "Two independently purchasable team YES offers": 14
-  },
+  "completed_utc": "2026-12-09T18:03:55.386917+00:00",
   "fresh_usable_kalshi_fixtures": 14,
   "future_waiting": false,
-  "latest_issue_utc": "2026-12-09T09:11:36.113438+00:00",
-  "latest_quote_utc": "2026-12-09T09:11:11Z",
-  "market_selection": "Spread and total maximize the smaller of both native gross payouts, no floor or cap.",
+  "historical_requests": 0,
+  "independent_refresh_archive_sha256": "80ff6eaade689cb35667fe57e2fafc9f38314d30aa262bb3ec1c072c6772f71e",
+  "latest_issue_utc": "2026-12-09T18:03:55.282489+00:00",
+  "latest_quote_utc": "2026-12-09T18:03:32Z",
+  "market_selection": "Spread and total maximize the lower native payout across both sides, with no floor or cap.",
   "new_current_rows": 42,
-  "official_season_fixtures": 272,
   "owner_main_launched": false,
-  "package_sha256": "4838e957030cd4198624281f8fb0d0d2cd981c134b7273aafc0ffb5621287f6d",
-  "parent_manifest_sha256": "c400a83b388bbd9180d51e2aae5929369d20f03d8b737641b2336fa5446a1e46",
-  "parent_production_run": "20261209T082658Z-44f441377d",
-  "picks_by_market": {
-    "spread": 15,
-    "total": 15,
-    "winner": 15
-  },
+  "package_sha256": "ae9796249c1c6fa3dd5900be09063551f74ec98b91012acdfffae740f43502ff",
+  "parent_manifest_sha256": "0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006",
+  "parent_run_id": "20261209T172840Z-cfe73e3751",
   "production_completion_pointer_changed": false,
   "provider": "The Odds API",
-  "provider_event_responses": 15,
   "provider_reported_credits": 70,
-  "public_picks_sha256": "3d39f789a1254b37d58b1d7c32a5168bc9957facc9c730be03751278c2575c59",
+  "public_picks_sha256": "de9b32670e1d6572f27556153e05c48c82cef83f5a8738a25548f934ed1f7e73",
   "requested_markets": [
     "h2h",
     "spreads",
@@ -41,42 +29,36 @@
     {
       "game_id": "2026_14_LAC_LV",
       "issue_utc": "2026-12-08T21:32:58.132836+00:00",
-      "last_checked_utc": "2026-12-09T09:11:36.113438+00:00",
       "market": "winner",
       "pick": "LV",
       "quote_utc": "2026-12-07T21:40:56+00:00",
-      "status": "Retained existing promoted issue"
+      "source_status": "Retained existing promoted issue"
     },
     {
       "game_id": "2026_14_LAC_LV",
       "issue_utc": "2026-12-08T21:32:58.132836+00:00",
-      "last_checked_utc": "2026-12-09T09:11:36.113438+00:00",
       "market": "spread",
       "pick": "LAC +3.5",
       "quote_utc": "2026-12-07T21:40:56+00:00",
-      "status": "Retained existing promoted issue"
+      "source_status": "Retained existing promoted issue"
     },
     {
       "game_id": "2026_14_LAC_LV",
       "issue_utc": "2026-12-08T21:32:58.132836+00:00",
-      "last_checked_utc": "2026-12-09T09:11:36.113438+00:00",
       "market": "total",
       "pick": "Over 43.5",
       "quote_utc": "2026-12-07T21:40:56+00:00",
-      "status": "Retained existing promoted issue"
+      "source_status": "Retained existing promoted issue"
     }
   ],
   "retained_prior_rows": 3,
-  "retained_reason": "The current LAC at LV provider event response had no usable Kalshi offers; authenticated prior picks retained at original quote and issue clocks.",
-  "return_receipt_sha256": "e6e92ab5980b4b34cebbf144d60a09afa640303632764ddd95c61b1083bf6f3a",
+  "retained_reason": "The current Chargers\u2013Raiders event response supplied no usable Kalshi offers. Earlier authenticated selections retain their original quote and issue clocks.",
   "rows": 45,
-  "run_id": "20261209T091132Z-fda00da0c9",
-  "schema": "NFL_V15_CURRENT_PUBLICATION_RECEIPT_V1",
-  "script_sha256": "40c8dd05aabcc699ec475e8d7e825ab1223b3ce4056a6eb8b0e03037bbe96886",
-  "status": "VERIFIED_CURRENT_QUOTES_AND_PRESERVED_PRIOR_ISSUES",
+  "run_id": "20261209T180351Z-8d3d50a64b",
+  "schema": "NFL_V15_CURRENT_PUBLICATION_RECEIPT_V2",
+  "source_kind": "Bounded current-only subscription refresh",
+  "source_manifest_sha256": "2b4b7f2eb9c32144d0c059849ddca6553a5757148847884aefddc535194a3701",
   "throttle_events": 0,
-  "transport_failures": 0,
   "upcoming_fixtures_today_plus_seven_pacific_dates": 15,
-  "verified_archive_members": 28,
   "wire_requests": 16
 }

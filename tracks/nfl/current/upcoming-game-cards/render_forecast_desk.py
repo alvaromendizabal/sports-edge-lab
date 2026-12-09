@@ -174,19 +174,39 @@ def owner_issues(public):
 
 def update_preview_sources(data, source):
     """Publish already issued one-day previews as a separate, rounded record."""
-    original = source / "first-issues-public.csv"
-    receipt_source = source / "first-issues-public-receipt.json"
-    receipt = read_json(receipt_source)
-    assert digest(original) == receipt["first_issues_public_sha256"]
+    original = source / "upcoming-one-day-public.csv"
+    owner_refresh = original.exists()
+    if owner_refresh:
+        receipt_source = source / "owner-receipt.json"
+        owner_receipt = read_json(receipt_source)
+        assert digest(original) == owner_receipt["files"][original.name]
+        receipt = dict(read_json(data / "one-day-preview-receipt.json"))
+        receipt.update(source_production_run=read_json(data / "current-production-receipt.json")["run_id"],
+                       source_manifest_sha256=read_json(data / "current-production-receipt.json")["manifest_sha256"],
+                       source_issued_rows_sha256=digest(original),
+                       refresh_preserves_original_selection_and_training=True)
+    else:
+        original = source / "first-issues-public.csv"
+        receipt_source = source / "first-issues-public-receipt.json"
+        receipt = read_json(receipt_source)
+        assert digest(original) == receipt["first_issues_public_sha256"]
     assert receipt["source_production_run"] == read_json(data / "current-production-receipt.json")["run_id"]
     rows = read_csv(original)
     assert len(rows) == receipt["issues"] == len({(r["game_id"], r["market"]) for r in rows})
+    previous = {r["game_id"]: r for r in read_csv(data / "one-day-preview-picks.csv")} if (data / "one-day-preview-picks.csv").exists() else {}
     for row in rows:
         assert row["market"] == "spread" and row["validation_horizon"] == "T-1d"
-        assert instant(row["quote_utc"]) <= instant(row["quote_available_utc"]) <= instant(row["selection_utc"]) <= instant(row["issue_utc"]) < instant(row["target_utc"]) < instant(row["kickoff_utc"])
+        assert instant(row["quote_utc"]) <= instant(row["quote_available_utc"]) <= instant(row["issue_utc"]) < instant(row["target_utc"]) < instant(row["kickoff_utc"])
+        assert instant(row["selection_utc"]) <= instant(row["issue_utc"])
         assert instant(row["kickoff_utc"]) - instant(row["target_utc"]) == dt.timedelta(days=1)
         assert instant(row["feature_freeze_utc"]) <= instant(row["issue_utc"])
         assert row["status"] == "Early preview; one-day target still ahead"
+        prior = previous.get(row["game_id"])
+        if owner_refresh and prior:
+            for field in ("selection_utc", "feature_freeze_utc", "nominal_week_lock_utc", "prior_settled", "model_id"):
+                assert row[field] == prior[field], (row["game_id"], field)
+            assert instant(row["issue_utc"]) >= instant(prior["issue_utc"])
+        row.setdefault("quote_status", "Retained earlier authenticated quote" if prior and row["identity"] == prior["identity"] else "Authenticated current provider capture")
         row["model_name"] = "One-day disagreement-calibrated policy"
         row["model_probability"] = f'{float(row["model_probability"]):.3f}'
         row["pick_gross"] = f'{float(Fraction(row["pick_gross"])):.2f}'
@@ -203,7 +223,14 @@ def update_preview_sources(data, source):
         else:
             archive.write_bytes(output.read_bytes())
     output.write_text(encoded)
-    receipt.update(model="One-day disagreement-calibrated policy", source_first_issues_public_sha256=receipt.pop("first_issues_public_sha256"), source_receipt_sha256=digest(receipt_source), published_issues_sha256=digest(output), display_rounding="Probability to three decimals; payout multiple to two decimals. Original issue and quote clocks remain exact.", all_issue_clocks_verified=True, exact_one_day_issues=0, primary_issues_unchanged=True)
+    if "first_issues_public_sha256" in receipt:
+        receipt["source_first_issues_public_sha256"] = receipt.pop("first_issues_public_sha256")
+    retained = [r for r in rows if "Retained" in r["quote_status"]]
+    receipt.update(model="One-day disagreement-calibrated policy", source_receipt_sha256=digest(receipt_source), published_issues_sha256=digest(output), display_rounding="Probability to three decimals; payout multiple to two decimals. Original issue and quote clocks remain exact.", all_issue_clocks_verified=True, exact_one_day_issues=0, primary_issues_unchanged=True,
+                   issue_utc=max((r["issue_utc"] for r in rows), key=instant), fresh_current_quotes=len(rows)-len(retained),
+                   retained_quotes=[{k:r[k] for k in ("game_id","quote_utc","quote_available_utc","issue_utc")} for r in retained],
+                   new_issue_rows=sum(not previous.get(r["game_id"]) or previous[r["game_id"]]["identity"] != r["identity"] for r in rows),
+                   original_issues_archived=True)
     (data / "one-day-preview-receipt.json").write_text(json.dumps(receipt, indent=2, sort_keys=True) + "\n")
 
 
@@ -373,8 +400,8 @@ def desk(coverage, payload):
     snapshot = payload["snapshot"]
     previews = payload.get("previews", [])
     preview_receipt = payload.get("preview_receipt", {})
-    preview_hero = f'<p>{len(previews)} separate one-day spread previews · issued {escape(clock(preview_receipt.get("issue_utc")))}</p>' if previews else ""
-    preview_note = f'<div class="annotation"><b>New one-day policy: {len(previews)} early spread previews.</b> Issued {escape(clock(preview_receipt.get("issue_utc")))} using {preview_receipt.get("fresh_current_quotes", 0)} current quotes and {len(preview_receipt.get("retained_quotes", []))} earlier authenticated quote. The current three-market picks remain visible. Each preview retains its own target, quote and issue clock. <a href="one-day-preview-picks.csv">Download the previews</a> · <a href="one-day-preview-receipt.json">Source receipt</a>.</div>' if previews else ""
+    preview_hero = f'<p>{len(previews)} separate one-day spread previews · latest issue {escape(clock(preview_receipt.get("issue_utc")))}</p>' if previews else ""
+    preview_note = f'<div class="annotation"><b>One-day policy: {len(previews)} early spread previews.</b> Latest issue {escape(clock(preview_receipt.get("issue_utc")))}; {preview_receipt.get("fresh_current_quotes", 0)} current quotes and {len(preview_receipt.get("retained_quotes", []))} earlier authenticated quote. Each preview retains its own selection, training freeze, target, quote and issue clock. <a href="one-day-preview-picks.csv">Download the previews</a> · <a href="one-day-preview-receipt.json">Source receipt</a>.</div>' if previews else ""
     return f'''<section class="hero"><div class="frame hero-grid"><div><span class="eyebrow">THE NFL FORECAST DESK</span><h1>Every game.<br>Every decision.<br><em>Evidence attached.</em></h1><p>Winner, spread and total picks with the original quote and issue clocks. Compare the season leaders at five days, one day, one hour and fifteen minutes.</p><div class="hero-actions"><a class="button mint" href="#picks">Open the latest picks</a><a class="button outline" href="all-deadlines.html">Compare all deadlines</a><a class="button outline" href="#execution">Owner delivery</a></div></div><aside class="hero-aside"><span class="eyebrow">CURRENT PUBLISHED SNAPSHOT</span><strong>{snapshot['fixtures']} games<span> / {snapshot['picks']} current picks</span></strong><p>{escape(snapshot['window_label'])} · Pacific time</p><dl><div><dt>Newest quote</dt><dd>{escape(clock(snapshot['latest_quote']))}</dd></div><div><dt>Current primary issue</dt><dd>{escape(clock(snapshot['latest_issue']))}</dd></div><div><dt>Earlier valid prices retained</dt><dd>{snapshot['retained']} market decisions</dd></div></dl><a href="current-issued-picks.csv">Download current picks and clocks</a>{preview_hero}</aside></div></section>
 <div class="frame page-body">{latest_changes(payload)}<section id="validation"><div class="section-heading"><div><span class="eyebrow">2026 SEASON REVIEW</span><h2>Best observed at exact T−15</h2></div><a class="text-link" href="all-deadlines.html">All populations and top five</a></div><p class="section-intro">All 193 completed fixtures stay in the audit. Each model faces the shorter-payout control on the same games and contracts. These policies were selected after reviewing 2026 results; their independent forward record remains unavailable. Wilson intervals describe these fixed panels and do not adjust for the model search.</p>{scorecards(coverage)}<div class="annotation"><b>193 fixtures, explained.</b> Exact quotes cover 192 games. Dallas–Seattle has an eligible quote 4m 24s before T−15. The Giants–Washington tie removes one binary winner grade. At or before T−15, coverage reaches all 193 prices: winners 139/192, spreads 116/193 and totals 122/193.</div></section>
 <section id="picks"><div class="section-heading"><div><span class="eyebrow">LATEST AVAILABLE PREGAME</span><h2>Today and the next seven days</h2></div><a class="text-link" href="weekly-matchups.html">Browse every week</a></div><div class="filterbar"><label>Game day<select id="desk-day"><option value="all">All dates</option></select></label><label class="grow">Find a team<input id="desk-search" type="search" placeholder="Team or matchup" autocomplete="off"></label><span id="pick-count" role="status"></span></div><p id="today-status" class="section-intro"></p>{preview_note}<div id="desk-picks" class="game-grid"></div><noscript><p>Open <a href="current-issued-picks.csv">the issued picks CSV</a> for every selection and clock.</p></noscript><p class="small">Spreads and totals use the native pair with the highest lower payout across both sides, with no floor or cap. A price check does not rewrite an earlier issue time. Point estimates come from their dated archived score model.</p></section>

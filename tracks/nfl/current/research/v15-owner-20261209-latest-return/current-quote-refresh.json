@@ -1,0 +1,64 @@
+{
+  "all_45_quote_issue_clocks_verified": true,
+  "bookmaker": "kalshi",
+  "completed_utc": "2026-12-09T18:03:55.386917+00:00",
+  "fresh_usable_kalshi_fixtures": 14,
+  "future_waiting": false,
+  "historical_requests": 0,
+  "independent_refresh_archive_sha256": "80ff6eaade689cb35667fe57e2fafc9f38314d30aa262bb3ec1c072c6772f71e",
+  "latest_issue_utc": "2026-12-09T18:03:55.282489+00:00",
+  "latest_quote_utc": "2026-12-09T18:03:32Z",
+  "market_selection": "Spread and total maximize the lower native payout across both sides, with no floor or cap.",
+  "new_current_rows": 42,
+  "owner_main_launched": false,
+  "package_sha256": "ae9796249c1c6fa3dd5900be09063551f74ec98b91012acdfffae740f43502ff",
+  "parent_manifest_sha256": "0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006",
+  "parent_run_id": "20261209T172840Z-cfe73e3751",
+  "production_completion_pointer_changed": false,
+  "provider": "The Odds API",
+  "provider_reported_credits": 70,
+  "public_picks_sha256": "de9b32670e1d6572f27556153e05c48c82cef83f5a8738a25548f934ed1f7e73",
+  "requested_markets": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "retained": [
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "winner",
+      "pick": "LV",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "source_status": "Retained existing promoted issue"
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "spread",
+      "pick": "LAC +3.5",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "source_status": "Retained existing promoted issue"
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "total",
+      "pick": "Over 43.5",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "source_status": "Retained existing promoted issue"
+    }
+  ],
+  "retained_prior_rows": 3,
+  "retained_reason": "The current Chargers\u2013Raiders event response supplied no usable Kalshi offers. Earlier authenticated selections retain their original quote and issue clocks.",
+  "rows": 45,
+  "run_id": "20261209T180351Z-8d3d50a64b",
+  "schema": "NFL_V15_CURRENT_PUBLICATION_RECEIPT_V2",
+  "source_kind": "Bounded current-only subscription refresh",
+  "source_manifest_sha256": "2b4b7f2eb9c32144d0c059849ddca6553a5757148847884aefddc535194a3701",
+  "throttle_events": 0,
+  "upcoming_fixtures_today_plus_seven_pacific_dates": 15,
+  "wire_requests": 16
+}

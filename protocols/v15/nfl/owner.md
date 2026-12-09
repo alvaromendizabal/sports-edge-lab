@@ -1,5 +1,13 @@
 # NFL owner master prompt · V15
 
+## December 9, 10:03 a.m. Pacific · recovered latest owner return and current picks
+
+Resume verified owner production **`20261209T172840Z-cfe73e3751`**, manifest **`0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006`**. It completed at **9:46:03 a.m. Pacific**, with **7/7 stages, 64/64 substages, 29,419/29,419 scientific tasks and zero failures**. Independent recovery verified every size and SHA-256 across **44,627 returned members**. It used the already qualified ae979 executable; historical results reproduced, without a new accuracy gain.
+
+The **10:03:55 a.m. Pacific** bounded subscription refresh publishes 45 current picks for all 15 games through December 16: 42 new decisions from 10:03:32 quotes, three retained Chargers–Raiders decisions with their original clocks. It used 16 requests and 70 reported credits, no historical calls, no future waiting and no main owner launch. The owner launches the next main. All 64 completed substages and every source disposition remain visible.
+
+[Latest return and current capture](../../../tracks/nfl/current/research/v15-owner-20261209-latest-return/README.md) · [Current 45 picks](../../../tracks/nfl/current/upcoming-game-cards/current-issued-picks.csv) · [64-substage progress](../../../tracks/nfl/current/upcoming-game-cards/current-stage-progress.json)
+
 ## December 9 · verified production, current board and one-day spread improvement
 
 Resume the newer verified production return `20261209T082658Z-44f441377d`, manifest `c400a83b388bbd9180d51e2aae5929369d20f03d8b737641b2336fa5446a1e46`. It completed at 12:43:16 a.m. Pacific with **7/7 stages, 63/63 substages, 29,418/29,418 scientific task records and zero execution failures**. All 44,597 returned members were verified. The owner launches the next main run. The current owner executable is **`ae9796249c1c`**, independently verified through native cold and warm qualification: each passed **7/7 stages and 64/64 substages with zero failures**. Its full SHA-256 is `ae9796249c1c6fa3dd5900be09063551f74ec98b91012acdfffae740f43502ff`. The qualification leaves the original 63-substage production history unchanged. The owner launches the next main run.
