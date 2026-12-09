@@ -1,0 +1,121 @@
+scope,market,panel,portfolio,policy,correct,graded,kalshi_correct,missing,direct,fallback,model_only,kalshi_only
+committee-scorecards,spread,latest available including cached native,,one representative per family,454,899,460,2,,,58,64
+committee-scorecards,spread,latest available including cached native,,three distinct settings per family,461,899,460,2,,,62,61
+committee-scorecards,spread,latest available including cached native,,three earlier-leading families,434,899,460,2,,,38,64
+committee-scorecards,spread,latest available including cached native,,two-thirds override of incumbent,446,899,460,2,,,56,70
+committee-scorecards,spread,latest available including cached native,,original weekly incumbent,440,899,460,2,,,147,167
+committee-scorecards,spread,native certified or established,,one representative per family,0,0,0,901,,,0,0
+committee-scorecards,spread,native certified or established,,three distinct settings per family,0,0,0,901,,,0,0
+committee-scorecards,spread,native certified or established,,three earlier-leading families,0,0,0,901,,,0,0
+committee-scorecards,spread,native certified or established,,two-thirds override of incumbent,0,0,0,901,,,0,0
+committee-scorecards,spread,native certified or established,,original weekly incumbent,0,0,0,901,,,0,0
+committee-scorecards,spread,native observed,,one representative per family,452,897,458,4,,,58,64
+committee-scorecards,spread,native observed,,three distinct settings per family,459,897,458,4,,,62,61
+committee-scorecards,spread,native observed,,three earlier-leading families,432,897,458,4,,,38,64
+committee-scorecards,spread,native observed,,two-thirds override of incumbent,444,897,458,4,,,56,70
+committee-scorecards,spread,native observed,,original weekly incumbent,438,897,458,4,,,147,167
+committee-scorecards,spread,provider observed,,one representative per family,2,2,2,899,,,0,0
+committee-scorecards,spread,provider observed,,three distinct settings per family,2,2,2,899,,,0,0
+committee-scorecards,spread,provider observed,,three earlier-leading families,2,2,2,899,,,0,0
+committee-scorecards,spread,provider observed,,two-thirds override of incumbent,2,2,2,899,,,0,0
+committee-scorecards,spread,provider observed,,original weekly incumbent,2,2,2,899,,,0,0
+committee-scorecards,total,latest available including cached native,,one representative per family,427,900,446,1,,,35,54
+committee-scorecards,total,latest available including cached native,,three distinct settings per family,427,900,446,1,,,33,52
+committee-scorecards,total,latest available including cached native,,three earlier-leading families,432,900,446,1,,,49,63
+committee-scorecards,total,latest available including cached native,,two-thirds override of incumbent,428,900,446,1,,,38,56
+committee-scorecards,total,latest available including cached native,,original weekly incumbent,436,900,446,1,,,175,185
+committee-scorecards,total,native certified or established,,one representative per family,0,0,0,901,,,0,0
+committee-scorecards,total,native certified or established,,three distinct settings per family,0,0,0,901,,,0,0
+committee-scorecards,total,native certified or established,,three earlier-leading families,0,0,0,901,,,0,0
+committee-scorecards,total,native certified or established,,two-thirds override of incumbent,0,0,0,901,,,0,0
+committee-scorecards,total,native certified or established,,original weekly incumbent,0,0,0,901,,,0,0
+committee-scorecards,total,native observed,,one representative per family,425,892,444,9,,,35,54
+committee-scorecards,total,native observed,,three distinct settings per family,425,892,444,9,,,33,52
+committee-scorecards,total,native observed,,three earlier-leading families,430,892,444,9,,,49,63
+committee-scorecards,total,native observed,,two-thirds override of incumbent,426,892,444,9,,,38,56
+committee-scorecards,total,native observed,,original weekly incumbent,433,892,444,9,,,174,185
+committee-scorecards,total,provider observed,,one representative per family,2,8,2,893,,,0,0
+committee-scorecards,total,provider observed,,three distinct settings per family,2,8,2,893,,,0,0
+committee-scorecards,total,provider observed,,three earlier-leading families,2,8,2,893,,,0,0
+committee-scorecards,total,provider observed,,two-thirds override of incumbent,2,8,2,893,,,0,0
+committee-scorecards,total,provider observed,,original weekly incumbent,3,8,2,893,,,1,0
+committee-scorecards,winner,latest available including cached native,,one representative per family,676,874,677,27,,,2,3
+committee-scorecards,winner,latest available including cached native,,three distinct settings per family,678,874,677,27,,,2,1
+committee-scorecards,winner,latest available including cached native,,three earlier-leading families,676,874,677,27,,,4,5
+committee-scorecards,winner,latest available including cached native,,two-thirds override of incumbent,677,874,677,27,,,0,0
+committee-scorecards,winner,latest available including cached native,,original weekly incumbent,675,874,677,27,,,6,8
+committee-scorecards,winner,native certified or established,,one representative per family,590,780,591,121,,,2,3
+committee-scorecards,winner,native certified or established,,three distinct settings per family,592,780,591,121,,,2,1
+committee-scorecards,winner,native certified or established,,three earlier-leading families,590,780,591,121,,,4,5
+committee-scorecards,winner,native certified or established,,two-thirds override of incumbent,591,780,591,121,,,0,0
+committee-scorecards,winner,native certified or established,,original weekly incumbent,589,780,591,121,,,6,8
+committee-scorecards,winner,provider observed,,one representative per family,57,58,57,843,,,0,0
+committee-scorecards,winner,provider observed,,three distinct settings per family,57,58,57,843,,,0,0
+committee-scorecards,winner,provider observed,,three earlier-leading families,57,58,57,843,,,0,0
+committee-scorecards,winner,provider observed,,two-thirds override of incumbent,57,58,57,843,,,0,0
+committee-scorecards,winner,provider observed,,original weekly incumbent,57,58,57,843,,,0,0
+committee-scorecards,winner,native expanded exact winner,,one representative per family,619,816,620,85,,,2,3
+committee-scorecards,winner,native expanded exact winner,,three distinct settings per family,621,816,620,85,,,2,1
+committee-scorecards,winner,native expanded exact winner,,three earlier-leading families,619,816,620,85,,,4,5
+committee-scorecards,winner,native expanded exact winner,,two-thirds override of incumbent,620,816,620,85,,,0,0
+committee-scorecards,winner,native expanded exact winner,,original weekly incumbent,618,816,620,85,,,6,8
+committee-receiving-scorecards,spread,latest available including cached native,,one representative per family,454,899,460,2,,,58,64
+committee-receiving-scorecards,spread,latest available including cached native,,three distinct settings per family,461,899,460,2,,,62,61
+committee-receiving-scorecards,spread,latest available including cached native,,three earlier-leading families,434,899,460,2,,,38,64
+committee-receiving-scorecards,spread,latest available including cached native,,two-thirds override of incumbent,446,899,460,2,,,56,70
+committee-receiving-scorecards,spread,latest available including cached native,,original weekly incumbent,440,899,460,2,,,147,167
+committee-receiving-scorecards,spread,native certified or established,,one representative per family,320,658,331,243,,,49,60
+committee-receiving-scorecards,spread,native certified or established,,three distinct settings per family,323,658,331,243,,,50,58
+committee-receiving-scorecards,spread,native certified or established,,three earlier-leading families,310,658,331,243,,,33,54
+committee-receiving-scorecards,spread,native certified or established,,two-thirds override of incumbent,313,658,331,243,,,46,64
+committee-receiving-scorecards,spread,native certified or established,,original weekly incumbent,332,658,331,243,,,125,124
+committee-receiving-scorecards,spread,native observed,,one representative per family,452,897,458,4,,,58,64
+committee-receiving-scorecards,spread,native observed,,three distinct settings per family,459,897,458,4,,,62,61
+committee-receiving-scorecards,spread,native observed,,three earlier-leading families,432,897,458,4,,,38,64
+committee-receiving-scorecards,spread,native observed,,two-thirds override of incumbent,444,897,458,4,,,56,70
+committee-receiving-scorecards,spread,native observed,,original weekly incumbent,438,897,458,4,,,147,167
+committee-receiving-scorecards,spread,provider observed,,one representative per family,328,630,330,271,,,5,7
+committee-receiving-scorecards,spread,provider observed,,three distinct settings per family,328,630,330,271,,,5,7
+committee-receiving-scorecards,spread,provider observed,,three earlier-leading families,328,630,330,271,,,5,7
+committee-receiving-scorecards,spread,provider observed,,two-thirds override of incumbent,328,630,330,271,,,5,7
+committee-receiving-scorecards,spread,provider observed,,original weekly incumbent,320,630,330,271,,,77,87
+committee-receiving-scorecards,total,latest available including cached native,,one representative per family,427,900,446,1,,,35,54
+committee-receiving-scorecards,total,latest available including cached native,,three distinct settings per family,427,900,446,1,,,33,52
+committee-receiving-scorecards,total,latest available including cached native,,three earlier-leading families,432,900,446,1,,,49,63
+committee-receiving-scorecards,total,latest available including cached native,,two-thirds override of incumbent,428,900,446,1,,,38,56
+committee-receiving-scorecards,total,latest available including cached native,,original weekly incumbent,436,900,446,1,,,175,185
+committee-receiving-scorecards,total,native certified or established,,one representative per family,292,606,300,295,,,23,31
+committee-receiving-scorecards,total,native certified or established,,three distinct settings per family,297,606,300,295,,,24,27
+committee-receiving-scorecards,total,native certified or established,,three earlier-leading families,293,606,300,295,,,28,35
+committee-receiving-scorecards,total,native certified or established,,two-thirds override of incumbent,293,606,300,295,,,26,33
+committee-receiving-scorecards,total,native certified or established,,original weekly incumbent,292,606,300,295,,,80,88
+committee-receiving-scorecards,total,native observed,,one representative per family,425,892,444,9,,,35,54
+committee-receiving-scorecards,total,native observed,,three distinct settings per family,425,892,444,9,,,33,52
+committee-receiving-scorecards,total,native observed,,three earlier-leading families,430,892,444,9,,,49,63
+committee-receiving-scorecards,total,native observed,,two-thirds override of incumbent,426,892,444,9,,,38,56
+committee-receiving-scorecards,total,native observed,,original weekly incumbent,433,892,444,9,,,174,185
+committee-receiving-scorecards,total,provider observed,,one representative per family,383,765,383,136,,,0,0
+committee-receiving-scorecards,total,provider observed,,three distinct settings per family,383,765,383,136,,,0,0
+committee-receiving-scorecards,total,provider observed,,three earlier-leading families,383,765,383,136,,,0,0
+committee-receiving-scorecards,total,provider observed,,two-thirds override of incumbent,383,765,383,136,,,0,0
+committee-receiving-scorecards,total,provider observed,,original weekly incumbent,379,765,383,136,,,111,115
+committee-receiving-scorecards,winner,latest available including cached native,,one representative per family,676,874,677,27,,,2,3
+committee-receiving-scorecards,winner,latest available including cached native,,three distinct settings per family,678,874,677,27,,,2,1
+committee-receiving-scorecards,winner,latest available including cached native,,three earlier-leading families,676,874,677,27,,,4,5
+committee-receiving-scorecards,winner,latest available including cached native,,two-thirds override of incumbent,677,874,677,27,,,0,0
+committee-receiving-scorecards,winner,latest available including cached native,,original weekly incumbent,675,874,677,27,,,6,8
+committee-receiving-scorecards,winner,native certified or established,,one representative per family,590,780,591,121,,,2,3
+committee-receiving-scorecards,winner,native certified or established,,three distinct settings per family,592,780,591,121,,,2,1
+committee-receiving-scorecards,winner,native certified or established,,three earlier-leading families,590,780,591,121,,,4,5
+committee-receiving-scorecards,winner,native certified or established,,two-thirds override of incumbent,591,780,591,121,,,0,0
+committee-receiving-scorecards,winner,native certified or established,,original weekly incumbent,589,780,591,121,,,6,8
+committee-receiving-scorecards,winner,provider observed,,one representative per family,578,765,578,136,,,0,0
+committee-receiving-scorecards,winner,provider observed,,three distinct settings per family,578,765,578,136,,,0,0
+committee-receiving-scorecards,winner,provider observed,,three earlier-leading families,578,765,578,136,,,0,0
+committee-receiving-scorecards,winner,provider observed,,two-thirds override of incumbent,578,765,578,136,,,0,0
+committee-receiving-scorecards,winner,provider observed,,original weekly incumbent,579,765,578,136,,,11,10
+committee-receiving-scorecards,winner,native expanded exact winner,,one representative per family,619,816,620,85,,,2,3
+committee-receiving-scorecards,winner,native expanded exact winner,,three distinct settings per family,621,816,620,85,,,2,1
+committee-receiving-scorecards,winner,native expanded exact winner,,three earlier-leading families,619,816,620,85,,,4,5
+committee-receiving-scorecards,winner,native expanded exact winner,,two-thirds override of incumbent,620,816,620,85,,,0,0
+committee-receiving-scorecards,winner,native expanded exact winner,,original weekly incumbent,618,816,620,85,,,6,8
