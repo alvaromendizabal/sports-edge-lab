@@ -1,0 +1,83 @@
+{
+  "registered_ballots": {
+    "t5d_spread": {
+      "candidate_rows": 270,
+      "graded": 549,
+      "distinct_ballots": 209,
+      "tied_best": 1
+    },
+    "t5d_total": {
+      "candidate_rows": 270,
+      "graded": 647,
+      "distinct_ballots": 233,
+      "tied_best": 1
+    },
+    "t5d_winner": {
+      "candidate_rows": 270,
+      "graded": 672,
+      "distinct_ballots": 209,
+      "tied_best": 1
+    },
+    "t1d_spread": {
+      "candidate_rows": 270,
+      "graded": 616,
+      "distinct_ballots": 213,
+      "tied_best": 1
+    },
+    "t1d_total": {
+      "candidate_rows": 270,
+      "graded": 749,
+      "distinct_ballots": 229,
+      "tied_best": 2
+    },
+    "t1d_winner": {
+      "candidate_rows": 270,
+      "graded": 749,
+      "distinct_ballots": 218,
+      "tied_best": 1
+    },
+    "t1h_spread": {
+      "candidate_rows": 270,
+      "graded": 625,
+      "distinct_ballots": 230,
+      "tied_best": 1
+    },
+    "t1h_total": {
+      "candidate_rows": 270,
+      "graded": 759,
+      "distinct_ballots": 231,
+      "tied_best": 1
+    },
+    "t1h_winner": {
+      "candidate_rows": 270,
+      "graded": 759,
+      "distinct_ballots": 216,
+      "tied_best": 1
+    }
+  },
+  "new_binding": {
+    "new_candidate_ballots": 522,
+    "early_panels": 9,
+    "registered_per_panel": 270,
+    "serving_leaders_changed": 0
+  },
+  "prior_joint_anchor": {
+    "graded": 749,
+    "correct": 573,
+    "kalshi_correct": 561,
+    "prior_incumbent_correct": 571,
+    "signed_ballot_sha256": "c2d4296158d147f0cb755728c67c9b2624caa47d45be688a35480fab3a91d852",
+    "quote_anchors_verified": 749,
+    "max_probability_rounding_error": 4.991674851240191e-10,
+    "fixture_order": "ascending game_id",
+    "receiving_scorecards": 126
+  },
+  "status": "PASS",
+  "files": {
+    "horizon-ballot-index.json.gz": "65c5a160d5e978c584bca2c779acb4239bc51ac5c35109074799845f46f5c940",
+    "horizon-ballots.npz": "b51e16517f24d4b39444feee70dac68daa070edec9edbea3fe41f646ecdbf597",
+    "horizons.json": "984d57423929e96d06d38635b1c08bd7c262eb3dcc54bacc67c92bbd63427b42",
+    "horizons.json.gz": "24bd4442da72c76f7674859782fcef98898a78b5ff177dab9f9c5d0ef9fef240",
+    "top-five.csv": "72674f352e4746d9ca72bc773e8deba3356ed5c649b03d30ec5c928e8623c778"
+  }
+}

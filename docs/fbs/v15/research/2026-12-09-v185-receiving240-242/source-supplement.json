@@ -1,0 +1,33 @@
+{
+  "added_lanes": [
+    "t5d",
+    "t1d",
+    "t1h"
+  ],
+  "early_family_inputs": [
+    "unweighted mean original local probability of every saved ridge score law",
+    "unweighted mean original local probability of every saved ExtraTrees score law",
+    "unweighted mean original local probability of all football-only score laws"
+  ],
+  "early_group_ablation": "omit_points in the generic grid means omit third family (football-only pooled scores) on early lanes; on late lanes it remains the original point-score pair. The full literal roster is sealed in prepared input evidence.",
+  "early_history": "Only selected-ticker native settlement clocks present in signed inherited probabilities, late weekly inputs or cached-close receipts can admit a prior training/election example. Unknown selected-ticker settlement excludes the example from learned weights but not the full held cohort.",
+  "early_movement": "Use preceding saved selected quote at an earlier horizon only when same ticker, same opposing ticker, identical labels/orientation and kickoff. Preserve an established two-team-YES outright pair as its original ordered pair; never recast it as a missing NO purchase. No cross-strike history, no current outcome fields used.",
+  "late_previous_price": "Use same-ticker current and earlier selected early native binary pairs, supplemented by same-ticker provider archives when native terms, kickoff, sign and positive offered size verify. Do not infer winner NO from a different team YES.",
+  "late_training": "Late exact observed native paired rows only; certified subset inherits identical probability and side without refit.",
+  "new_scores_computed_at_registration": false,
+  "no_grid_change": "Same6 movement,24family,24covariance settings and4earlier elections. No new threshold chosen after outcomes.",
+  "parent_registration_sha256": "79d6e81125d3d8edc110e2e23c9d08f7714ae061dd45a4d5e5f763e60ab10f7b",
+  "pricing": "All early target rows come from corrected positive-size V184 horizon-contracts.csv.gz. Every model uses the same row; as-of clock and kickoff must match.",
+  "reason": "Newest native source now recovered before new receiving scores were computed. Expand the same fixed grid to early deadlines with predated original score laws, keep late exact input families as registered.",
+  "registered_utc": "2026-12-09T22:13:14.619718+00:00",
+  "source_package": "FBS_V184.pyz SHA25694c0ea0d2b0694d8d49db90c77851498441bff574e22fcdf9fef5c08197e2e2e",
+  "sources": {
+    "recovered/v184_source/horizon182.py": "bb03415d815ba296b138a573c02d9df840e3050f2217a4161a13b175b5d477f1",
+    "recovered/v184_source/registered/nfl203/bdc094fd99abf97109c12318d4548986ef578d32": "d215fb1600bf55ed92e6bcb3fb23e39b41d131401f4026255d780a029987dcd7",
+    "recovered/v184_source/registered/weekly-study.zip": "23f6a1f3534c9e4b99cad181e45da3cf36250243127780949dc9053440a42715",
+    "recovered/v184_source/reviewed/contracts.csv.gz": "8c8dc7a327638f7b8c1317d91c376c2829d06561b8c697c40f3416f90cbc13dd",
+    "recovered/v184_source/reviewed/horizon-inputs.json.gz": "71fcc5d216d567ceb6b2579aeb9d94c7f2d22568ca5d4822b73ced7db00b3e60",
+    "recovered/v184_source/reviewed/horizons.json.gz": "cbe0204e5cb8010fb66cc6912ecdf99ee22d861de92a2aa3e6efbc4062065999",
+    "recovered/v184_source/study183/horizon-contracts.csv.gz": "6e72799260c425a9a659603962a9cac6c62bc5e1ccff064f1ee5f16b3c8b0542"
+  }
+}

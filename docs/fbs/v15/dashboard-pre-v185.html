@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#152d27"><title>FBS football | Sports Edge Lab</title>
+<style>
+:root{color-scheme:light;--ink:#182d28;--green:#165846;--muted:#51665e;--line:#d0d9ce;--paper:#f5f6ee;--white:#fffef8}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 Inter,"Segoe UI",Arial,sans-serif}nav{border-bottom:1px solid #426052;background:#152e27;color:white}nav>div,main,footer{width:min(1160px,calc(100% - 48px));margin:auto}nav>div{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0}nav strong{letter-spacing:.025em}a{color:var(--green);text-underline-offset:3px}nav a{color:#eef6e7;font-size:.9rem}main{padding:32px 0 0}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,Baskervville,serif;font-weight:500;line-height:1.08;letter-spacing:-.035em}h1{font-size:clamp(2.6rem,5vw,4.3rem)}h2{font-size:clamp(1.75rem,3vw,2.3rem);margin-bottom:12px}h3{font-size:1.15rem}section{margin-top:40px}.sub,.stamp,.help{color:var(--muted)}.sub{margin-top:10px}.stamp,.help{font-size:.87rem}.stamp{margin:9px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end}label{font-size:.85rem;display:grid;gap:4px;color:var(--muted)}button,select,input{font:inherit;font-size:1rem;padding:7px 12px;border:1px solid #8b9d91;border-radius:4px;color:var(--ink);background:var(--white);min-height:36px}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button:hover:not(:disabled){background:#e1eadb}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d0932b;outline-offset:2px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}.card,.game{border:1px solid var(--line);background:var(--white);border-radius:8px;padding:20px}.card .metric{font:500 clamp(2.2rem,4vw,3.2rem)/1.1 Georgia,serif;margin:10px 0 1px}.card .rule{border-top:1px solid var(--line);margin:13px 0 9px}.record{font-variant-numeric:tabular-nums}.fixture-head,.picks{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}.picks{margin:14px 0;display:grid;grid-template-columns:repeat(3,1fr);padding:12px 0;border-block:1px solid var(--line)}.picks small{display:block;overflow-wrap:anywhere}.picks strong{display:block;font-size:1.12rem}#week .game{margin:12px 0}.scroll{overflow:auto}.scroll table{width:100%;border-collapse:collapse;background:var(--white);margin-top:14px;font-size:.91rem}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600;background:#e8eee3}td span{display:block;color:var(--muted);font-size:.8rem}.pager{display:flex;gap:16px;align-items:center;margin-top:12px;flex-wrap:wrap}.links{display:flex;flex-wrap:wrap;gap:8px 16px}footer{padding:28px 0 40px;border-top:1px solid var(--line);margin-top:34px}details{margin:8px 0}summary{cursor:pointer}#status{min-height:1em}.num{font-variant-numeric:tabular-nums}@media(max-width:730px){nav>div,main,footer{width:calc(100% - 28px)}.cards{grid-template-columns:1fr;gap:8px}.card{padding:12px 16px;display:grid;grid-template-columns:1fr auto;align-items:start;gap:2px 12px}.card .metric{font-size:2rem;grid-row:1/3;grid-column:2;margin:0}.card .rule{grid-column:1/-1;margin:5px 0}.card .help{grid-column:1/-1}.picks{grid-template-columns:1fr}.picks>div{display:flex;justify-content:space-between}.head{align-items:start}.game{padding:14px}main{padding-top:22px}section{margin-top:27px}nav .links{gap:10px}}
+</style></head><body><nav><div><strong>Sports Edge Lab</strong><span class="links"><a href="weekly/dashboard.html">Weekly scoreboard</a><a href="#upcoming">Picks</a><a href="#fixtures">Fixtures</a><a href="#evidence">Evidence</a></span></div></nav>
+<main><header><h1>FBS football</h1><p class="sub" id="census">2026 season · validation and picks</p><p class="stamp" id="status" role="status">Loading the verified board…</p></header>
+<section id="scorecard"><div class="head"><h2>Season validation</h2><label>Historical price evidence<select id="proof"><option value="active">Latest two-sided price at or before T−15</option><option value="certified">Verified exact T−15</option><option value="observed">V173 locked observed contracts</option></select></label></div><div class="cards" id="cards"></div><p class="help" id="proofnote"></p><div class="scroll" id="matched-table"></div><details><summary id="methods-heading">Weekly choices and highest observed validation scores</summary><div class="scroll" id="methods"></div><p class="help" id="weekly-policy-note">The weekly policy used earlier settlements only. The highest observed policy was selected using this season’s validation outcomes. Historical policy selection remains provisional where authentic markets are missing.</p></details></section>
+<section id="trade-reference" hidden><h2>All-season outright comparison</h2><p id="trade-note" class="sub"></p><p class="sub"><strong>December 8 retrospective · 706/901 winners (78.36%).</strong> The preseason stack supplied 890 team picks. The archived FBS forecast supplied the other 11 and picked the designated home team every time. Using the home team directly gave the same result. The two-sided comparison was 695/890 for the stack and 692/890 for Kalshi. <a href="https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/fbs/v15/research/2026-12-08-three-market-matched">All 901 decisions and matched scorecards</a></p></section>
+<section id="qualification-results" hidden><h2 id="qualification-heading">Qualification validation</h2><p class="help">These fixed-model scores use the newly verified native evidence. The season cards above show the last completed production run.</p><div class="scroll" id="qualification-table"></div></section>
+<section id="upcoming"><h2>Today and the next seven days</h2><p class="sub" id="dates"></p><div id="week"></div></section>
+<section id="transfer"><h2>Transfer validation</h2><p class="help" id="transfer-label"></p><div class="scroll" id="validation-table"></div></section>
+<section id="fixtures"><h2>Every fixture</h2><div class="controls"><label>Team or game<input id="search" type="search" placeholder="e.g. Utah or Rose Bowl"></label><label>Fixture status<select id="fixtureStatus"><option value="">All fixtures</option><option value="completed">Completed</option><option value="upcoming">Upcoming</option><option value="pending_participants">Participants pending</option></select></label><label>Market<select id="market"><option value="0">Winner</option><option value="1">Spread</option><option value="2">Total</option></select></label><label>Target status<select id="target"><option value="">All targets</option><option>selected</option><option>unresolved</option><option>pending</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>Date (PT)</th><th>Fixture</th><th>Score</th><th>Target</th><th>Fixed model</th><th>Kalshi control</th></tr></thead><tbody id="fixtures-body"></tbody></table></div><div class="pager"><button id="prev">Previous</button><span class="help" id="count" aria-live="polite"></span><button id="next">Next</button></div></section>
+<section id="evidence"><h2>Source records</h2><div class="links" id="links"></div></section></main><footer><div class="links"><a href="https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v15/fbs/owner.md">V15 owner protocol</a><a href="https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/fbs/v14">V14 archive</a><a href="https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/championship/">Historical championship dashboard</a></div></footer>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const repo="https://github.com/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/v15/";
+const raw="https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/main/docs/fbs/v15/dashboard-data.json";
+const pct=n=>n!==""&&n!=null?(100*Number(n)).toFixed(1)+"%":"—";
+const pt=s=>s?new Date(s).toLocaleString("en-US",{timeZone:"America/Los_Angeles",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"}):"Pending";
+const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
+const names=["Winner","Spread","Total"];let board=null,page=0;
+function table(headers,rows){const t=node("table");const h=t.createTHead().insertRow();headers.forEach(s=>h.append(node("th",s)));const b=t.createTBody();for(const row of rows){const tr=b.insertRow();row.forEach(s=>tr.insertCell().textContent=s)}return t}
+function interval(correct,graded){
+  if(!graded)return "—";
+  const p=correct/graded,z=1.95996398454,v=z*z/graded;
+  const center=(p+v/2)/(1+v),radius=z*Math.sqrt(p*(1-p)/graded+v/(4*graded))/(1+v);
+  return pct(Math.max(0,center-radius))+"–"+pct(Math.min(1,center+radius));
+}
+function activeSeason(active) {
+  const cards = el("cards");
+  cards.replaceChildren();
+  const records = [], methods = [];
+  for (const row of active.scorecards) {
+    const market = row.market[0].toUpperCase() + row.market.slice(1), n = row.graded;
+    const card = node("article", null, "card");
+    card.append(node("h3", market), node("p", pct(row.fixed / n), "metric"),
+      node("p", row.fixed + " correct · " + (n - row.fixed) + " wrong", "record"),
+      node("div", null, "rule"), node("p", "Fixed model and Kalshi graded on " + n + " identical contracts", "help"),
+      node("p", "95% interval " + interval(row.fixed, n) + " · " + row.missing + " missing finals", "help"));
+    cards.append(card);
+    records.push([market, row.fixed + "/" + n, row.highest_retrospective + "/" + n,
+      row.kalshi + "/" + n, row.missing]);
+    methods.push([market, pct(row.highest_retrospective / n), row.additional_for_70]);
+  }
+  el("proofnote").textContent = "Each spread and total uses the latest eligible snapshot and maximizes the smaller gross payout across the two sides. A market-wide exact T−15 result requires separate evidence about rival prices. " + (active.matched_winner_leaders_explanation || "");
+  el("matched-table").replaceChildren(table(["Market", "Fixed on matched", "Highest retrospective on matched", "Kalshi", "Missing finals"], records));
+  el("methods").replaceChildren(table(["Market", "Highest observed accuracy", "Additional correct for 70%"], methods));
+}
+function season(){
+  const proof=el("proof").value;
+  el("methods-heading").textContent = proof === "active" ? "Progress toward 70% by market" : "Weekly choices and highest observed validation scores";
+  el("weekly-policy-note").hidden = proof === "active";
+  const trade = board.active?.all_winner_trade_sensitivity;
+  const uniform = board.active?.all_winner_uniform_last_trade;
+  el("trade-reference").hidden = !(uniform || trade) || proof !== "active";
+  if (board.active && proof === "active") {
+    if (uniform) {
+      const models = Object.entries(uniform.compared_models).map(([name, correct]) => name + " " + correct + "/" + uniform.graded);
+      el("trade-note").textContent = models.join(" · ") + ". Kalshi scored " + uniform.kalshi_correct + "/" + uniform.graded + " using the last positive-volume trade available before the cutoff in every game. These are team directions. The table above grades two-sided contracts.";
+    } else if (trade) {
+      el("trade-note").textContent = "The two originally locked winner leaders each scored " + trade.both_model_leaders_correct + "/" + trade.graded + ". A separate Kalshi comparison scored " + trade.kalshi_correct + "/" + trade.graded + " using " + trade.two_sided_control_correct + "/" + trade.two_sided_games + " two-sided price favorites plus " + trade.supplemental_control_correct + "/" + trade.supplemental_last_trade_games + " positive-volume last-trade favorites.";
+    }
+    activeSeason(board.active);
+    return;
+  }
+  const exact = board.exact_winner_control;
+  const currentExact = proof === "certified" && exact?.saved_card_population_current && exact.completed === board.complete;
+  const rows = board.metrics.filter(m => m.kind==="winner" || m.evidence_level===proof || (proof==="observed" && m.evidence_level==="combined_observed"));
+  el("cards").replaceChildren();
+  for(const m of rows){
+    const c=node("article",null,"card");
+    const winnerExact = m.kind === "winner" && currentExact;
+    const correct = winnerExact ? exact.fixed_correct : Number(m.correct);
+    const graded = winnerExact ? exact.graded : Number(m.graded);
+    const matchedN = winnerExact ? exact.graded : m.matched_n;
+    c.append(node("h3",m.kind[0].toUpperCase()+m.kind.slice(1)),node("p",pct(graded ? correct/graded : null),"metric"),
+             node("p",correct+" correct · "+(graded-correct)+" wrong","record"),node("div",null,"rule"),
+             node("p","Matched games: model "+(winnerExact?correct:m.matched_model_correct)+"/"+matchedN+" · Kalshi "+
+               (winnerExact?exact.kalshi_correct:m.matched_market_correct)+"/"+matchedN,"help"),
+             node("p",winnerExact ? "95% interval "+interval(correct,graded)+" · "+exact.missing+" finals lack a two-sided exact price" :
+                  "95% interval "+pct(m.wilson_low)+"–"+pct(m.wilson_high)+" · "+m.unresolved+" unresolved","help"));
+    el("cards").append(c);
+  }
+el("proofnote").textContent="Fixed football model, retrospective cutoff-valid predictions. "+(proof==="certified"?"Each certified selection rules out every better-priced rival.":"Observed selections can include a game with a better unseen rival. Certified and observed groups overlap.")+" The Kalshi control picks the shorter gross payout.";
+const matched = (board.scorecards || []).filter(card =>
+  proof === "certified" ? card.evidence_level === "certified" : ["observed", "combined_observed"].includes(card.evidence_level)
+).map(card => [card.market, card.proof, card.fixed_matched+"/"+card.matched,
+               card.best_complete_matched_correct+"/"+card.matched, card.kalshi+"/"+card.matched,
+               card.completed-card.matched]);
+if (currentExact) {
+  const panels = (board.registered_extensions?.winner?.panels || []).filter(
+    p => p.graded === exact.graded && p.matched === exact.graded && p.kalshi_correct === exact.kalshi_correct
+  );
+  const best = Math.max(exact.best_observed_correct, ...panels.map(p => p.best_correct));
+  matched.unshift(["winner", "Verified exact T−15", exact.fixed_correct+"/"+exact.graded,
+                   best+"/"+exact.graded, exact.kalshi_correct+"/"+exact.graded, exact.missing]);
+}
+el("matched-table").replaceChildren();
+if (matched.length) el("matched-table").append(table(["Market","Price evidence","Fixed on matched",
+  "Highest retrospective on matched","Kalshi","Missing finals"], matched));
+const methodRows = rows.filter(m=>m.kind!=="winner"||!currentExact).map(m=>[m.kind,m.weekly+"/"+m.weekly_n,m.best+"/"+m.best_n,m.trials,m.additional_correct_for_70]);
+if(currentExact){
+  const panel=(board.registered_extensions?.winner?.panels||[]).find(p=>p.graded===exact.graded && p.matched===exact.graded && p.kalshi_correct===exact.kalshi_correct);
+  methodRows.unshift(["winner",panel ? panel.weekly+"/"+exact.graded : "—",matched[0][3],
+    exact.registered_complete_cards+" archived cards"+(panel?" plus registered transfers":""),
+    Math.max(0,Math.ceil(0.7*exact.graded)-exact.fixed_correct)]);
+}
+el("methods").replaceChildren(table(["Market","Earlier-settled weekly","Highest retrospective","Comparable scorecards","Fixed model: extra correct for 70%"],methodRows));}
+function qualification(){
+  const data=board.qualification;
+  el("qualification-results").hidden=!data;
+  if(!data)return;
+  if(el("proof").value==="active"){el("qualification-results").hidden=true;return;}
+  el("qualification-heading").textContent=data.owner_version+" "+(data.display_label||"qualification validation");
+  const proof=el("proof").value;
+  const rows=data.metrics.filter(r=>r.kind==="winner"||r.evidence_level===proof);
+  el("qualification-table").replaceChildren(table(
+    ["Market","Correct / graded","Matched model","Matched Kalshi","Unresolved finals"],
+    rows.map(r=>[r.kind,r.correct+"/"+r.graded,r.matched_model_correct+"/"+r.matched_n,r.matched_market_correct+"/"+r.matched_n,r.unresolved])
+  ));
+}
+function study(){const proof=el("proof").value;const rows=(proof==="active"?[]:board.tests||[]).filter(r=>r.evidence_level===proof||r.kind==="winner");el("transfer").hidden=!rows.length;el("transfer-label").textContent=board.analysis_label+". Best of six registered methods on held-out weeks. The choice among methods uses 2026 outcomes.";el("validation-table").replaceChildren(table(["Market","Method","Correct / graded","Matched model / Kalshi","Matched games","Extra correct for 70%"],rows.map(r=>[r.kind,r.policy_id.replace("v160_","").replaceAll("_"," "),r.correct+" / "+r.graded,r.matched_model_correct+" / "+r.matched_market_correct,r.matched_n,r.additional_correct_for_70])));}
+function weekly(){el("week").replaceChildren();const today=board.week.some(g=>g.date===board.start);el("dates").textContent=board.start+" through "+board.end+", Pacific. "+(today?"":"No FBS game scheduled on "+board.start+".");for(const g of board.week){const c=node("article",null,"game");const hd=node("div",null,"fixture-head");hd.append(node("h3",g.away+" vs "+g.home),node("span","Kickoff "+pt(g.kickoff)+" · T−15 "+pt(g.cutoff),"help"));c.append(hd);const pp=node("div",null,"picks");g.picks.forEach((p,i)=>{const line=node("div");line.append(node("span",names[i],"help"),node("strong",(p.pick||p.reason||"No verified issue")+(p.pick?" · "+pct(p.model_probability):"")));if(p.quote_utc)line.append(node("small","Quoted "+p.quote_utc.replace("+00:00","Z"),"help"));if(p.issued_utc)line.append(node("small","Issued "+p.issued_utc.replace("+00:00","Z"),"help"));pp.append(line)});c.append(pp);const statuses=[...new Set(g.picks.filter(p=>p.issued_utc).map(p=>p.issue_category.replaceAll("_"," ")+" · "+pt(p.issued_utc)))];c.append(node("p",statuses.join(" / ")||"Awaiting a time-stamped forecast.","help"));for(const p of g.picks){if(p.challenger_pick)c.append(node("p","Frozen challenger: "+p.challenger_pick+" · "+pct(p.challenger_probability),"help"))}if(g.transfer_issued){const tx=names.map(k=>g.transfer?.[k.toLowerCase()]).filter(p=>p?.pick).map(p=>p.pick+" "+pct(p.pick_probability));if(tx.length)c.append(node("p","Team scoring challenger, "+pt(g.transfer_issued)+": "+tx.join(" · "),"help"))}el("week").append(c)}}
+function fixtures(){const search=el("search").value.trim().toLowerCase(), status=el("fixtureStatus").value, t=el("target").value,i=Number(el("market").value),idx=i===0&&el("proof").value==="certified"&&board.exact_winner_control?.saved_card_population_current?5:i&&el("proof").value==="observed"?i+2:i;const detail=g=>(el("proof").value==="active"?g[8]?.[i]:g[7][idx])||["Row detail unavailable","","",""];const rows=board.games.filter(g=>(!status||g[3]===status)&&(!t||detail(g)[0]===t)&&(!search||[g[1],g[2],g[4]].join(" ").toLowerCase().includes(search)));const size=15;const last=Math.max(0,Math.ceil(rows.length/size)-1);page=Math.min(last,Math.max(0,page));const body=el("fixtures-body");body.replaceChildren();const result=v=>v==="True"?"Correct":v==="False"?"Wrong":"—";for(const g of rows.slice(page*size,(page+1)*size)){const r=body.insertRow(), s=detail(g);r.insertCell().textContent=g[0]||"TBD";const name=r.insertCell();name.textContent=(g[1]||"TBD")+" vs "+(g[2]||"TBD");if(g[4])name.append(node("span",g[4]));r.insertCell().textContent=g[5]!==""&&g[6]!==""?g[5]+"–"+g[6]:"—";r.insertCell().textContent=s[0];const p=r.insertCell();p.textContent=s[1]||"—";if(s[2])p.append(node("span",result(s[2])));r.insertCell().textContent=result(s[3])}el("count").textContent=rows.length?String(page*size+1)+"–"+Math.min((page+1)*size,rows.length)+" of "+rows.length+" fixtures":"0 fixtures";el("prev").disabled=page===0;el("next").disabled=page>=last;}
+function show(value,origin){if(value.version!==1||!Array.isArray(value.games)||!value.metrics?.length)throw Error("Invalid board");board=value;const activeOption=el("proof").querySelector('option[value="active"]');activeOption.disabled=!board.active;if(!board.active&&el("proof").value==="active")el("proof").value="certified";el("census").textContent=board.year+" season · "+board.complete+" completed · "+board.future+" upcoming · "+board.open+" open postseason slots";el("status").textContent=origin+" · Verified owner data as of "+pt(board.verified)+(board.forward_verified?" · Pregame markets checked "+pt(board.forward_verified):"");season();qualification();weekly();study();fixtures();}
+async function get(url){const r=await fetch(url,{cache:"no-cache",signal:AbortSignal.timeout(9000)});if(!r.ok)throw Error(r.status);return r.json()}
+function csvRecords(text){
+  const rows=[];let row=[],field="",quoted=false;
+  for(let i=0;i<text.length;i++){
+    const ch=text[i];
+    if(ch==='"'){
+      if(quoted&&text[i+1]==='"'){field+='"';i++;}else quoted=!quoted;
+    }else if(ch===','&&!quoted){row.push(field);field="";}
+    else if(ch==='\n'&&!quoted){row.push(field.replace(/\r$/,''));rows.push(row);row=[];field="";}
+    else field+=ch;
+  }
+  if(quoted)throw Error("Incomplete CSV");
+  if(field||row.length){row.push(field.replace(/\r$/,''));rows.push(row);}
+  const header=rows.shift();
+  return rows.map(values=>{if(values.length!==header.length)throw Error("Invalid CSV fields");return Object.fromEntries(header.map((k,i)=>[k,values[i]]));});
+}
+async function ownerMember(base,name,files,compressed=false){
+  const response=await fetch(base+name,{cache:"no-cache",signal:AbortSignal.timeout(12000)});
+  if(!response.ok)throw Error("Owner export unavailable");
+  const data=await response.arrayBuffer(), ref=files[name];
+  const digest=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",data)),v=>v.toString(16).padStart(2,"0")).join("");
+  if(!ref||data.byteLength!==ref.bytes||digest!==ref.sha256)throw Error("Owner export digest differs");
+  if(compressed)return new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(data);
+}
+function fixtureTarget(s, prefix){
+  const legacy=["_status","_fixed_pick","_fixed_correct","_control_correct"].map(k=>s[prefix+k]);
+  const key=prefix.split("_")[0]+"_combined_";
+  if(s.status!=="completed" || (prefix!=="winner"&&!prefix.endsWith("_observed")) || !(key+"ticker" in s))return legacy;
+  const [ticker,side,result,control]=["ticker","fixed_side","result","control_side"].map(k=>s[key+k]);
+  if(!ticker)return ["unresolved","","",""];
+  const grade=call=>["YES","NO"].includes(call)&&["YES","NO"].includes(result)?(call===result?"True":"False"):"";
+  const label=ticker===s[prefix+"_ticker"]&&grade(side)&&legacy[2]===grade(side)&&legacy[1]?legacy[1]:side?side+" · "+ticker:"";
+  return ["selected",label,grade(side),grade(control)];
+}
+function exactFixtureTarget(s,c){
+  if(s.status!=="completed")return [s.winner_status,"","",""];
+  if(!c||!["original","opposing"].includes(c.source)) return ["unresolved","","",""];
+  if(c.original_ticker!==s.winner_ticker || Date.parse(c.cutoff_utc)!==Date.parse(s.cutoff_utc) ||
+     Date.parse(c.quote_utc)!==Date.parse(s.cutoff_utc) || !["0","1"].includes(c.control_correct))
+    throw Error("Exact winner contract or quote clock differs from fixture");
+  return ["selected",s.winner_fixed_pick,s.winner_fixed_correct,c.control_correct==="1"?"True":"False"];
+}
+async function loadOwner(root){
+  const pointer=await get(root+"owner-runs/latest.json");
+  if(!board||pointer.owner!=="FBS"||!/^[0-9a-f]{64}$/.test(pointer.manifest_sha256)||pointer.manifest_sha256===board.manifest||Date.parse(pointer.as_of_utc)<Date.parse(board.verified))return;
+  const base=root+"owner-runs/"+pointer.manifest_sha256+"/";
+  const required=["coverage.csv","season.csv","validation-headlines.csv","season-leaders.json","all-upcoming.csv"];
+  const [coverage,season,headlines,leaders,upcoming]=await Promise.all(required.map(async name=>{
+    const source=await ownerMember(base,name,pointer.files);
+    return name.endsWith(".json")?JSON.parse(source):csvRecords(source);
+  }));
+  const year=season[0]?.season;
+  if(!year||coverage.length!==5||season.some(s=>s.competition!=="FBS"||s.season!==year))throw Error("Invalid owner census");
+  const metrics=coverage.map(row=>{
+    const match=headlines.filter(h=>h.season===year&&h.kind===row.kind&&h.evidence_level===row.evidence_level);
+    const fixed=match.find(h=>h.track==="fixed_incumbent"), weekly=match.find(h=>h.track==="earlier_settled_weekly");
+    const best=leaders.find(h=>h.kind===row.kind&&h.proof===row.evidence_level);
+    if(!fixed||!best||Number(row.graded)!==Number(best.graded)||Number(row.completed)+Number(row.pending)!==season.length)throw Error("Owner populations differ");
+    return {...fixed,...row,best:best.correct,best_n:best.graded,trials:best.comparable_scorecards,weekly:weekly?.correct??"—",weekly_n:weekly?.graded??"—"};
+  });
+  async function optional(name) {
+    if(pointer.files[name])return JSON.parse(await ownerMember(base,name,pointer.files));
+    if(pointer.board_members?.[name]){
+      try { return JSON.parse(await ownerMember(root+"current/",name,pointer.board_members)); }
+      catch { return null; }
+    }
+    return null;
+  }
+  const [cards, exact, scope] = await Promise.all([
+    optional("held-season-scorecard.json"), optional("v173-exact-winner-scorecard.json"), optional("v173-scope.json")
+  ]);
+  const extension = scope?.applies_to_current_inputs ? await optional("v173-winner-extension-readback.json") : null;
+  let companions=null;
+  const member="winner-companion-rows.csv.gz";
+  const refs=pointer.files[member]?pointer.files:pointer.board_members;
+  if(exact?.saved_card_population_current && refs?.[member]?.sha256===exact.source_rows_sha256 && typeof DecompressionStream!=="undefined"){
+    try {
+      const csv=await ownerMember(pointer.files[member]?base:root+"current/",member,refs,true);
+      const rows=csvRecords(csv).filter(r=>r.competition==="FBS" && r.season===year);
+      const indexed=new Map(rows.map(r=>[r.game_id,r]));
+      if(indexed.size!==rows.length)throw Error("Duplicate exact winner fixture");
+      companions=indexed;
+    } catch { /* The exact table remains available; fixture detail stays explicitly unavailable. */ }
+  }
+  const datePt=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"});
+  const ids=new Set(), games=season.map(s=>{
+    if(ids.has(s.game_id))throw Error("Duplicate fixture");ids.add(s.game_id);
+    const selections=["winner","spread_certified","total_certified","spread_observed","total_observed"].map(k=>fixtureTarget(s,k));
+    if(companions)selections.push(exactFixtureTarget(s,companions.get(s.game_id)));
+    return [s.date_pt || s.scheduled_start_utc && datePt.format(new Date(s.scheduled_start_utc)),s.away,s.home,s.status,s.round,s.away_score,s.home_score,selections];
+  });
+  if(companions){
+    const selected=games.filter(g=>g[3]==="completed"&&g[7][5][0]==="selected").map(g=>g[7][5]);
+    if(selected.length!==exact.graded || selected.filter(t=>t[2]==="True").length!==exact.fixed_correct ||
+       selected.filter(t=>t[3]==="True").length!==exact.kalshi_correct)throw Error("Exact winner fixture grades differ");
+  }
+  const start=datePt.format(new Date()), endDate=new Date(start+"T12:00:00Z");endDate.setUTCDate(endDate.getUTCDate()+7);const end=endDate.toISOString().slice(0,10);
+  const issues=new Map(upcoming.map(r=>[r.game_id+"/"+r.kind,r]));
+  const week=season.filter(s=>s.date_pt>=start&&s.date_pt<=end).map(s=>{
+    const older=board.week.find(g=>g.id===s.game_id&&Date.parse(g.kickoff)===Date.parse(s.scheduled_start_utc));
+    let picks=names.map((name,i)=>{
+      const r=issues.get(s.game_id+"/"+name.toLowerCase()),prior=older?.picks[i];
+      if(!r)return s.status==="upcoming"&&prior?prior:{};
+      if(prior?.pick&&s.status==="upcoming"&&Date.parse(prior.quote_utc)>Date.parse(r.checked_utc||r.quote_utc))return prior;
+      return {pick:r.pick,reason:r.reason,model_probability:r.probability,issue_category:r.status,quote_utc:r.quote_utc,issued_utc:r.issued_utc,ticker:r.ticker};
+    });
+    return {id:s.game_id,date:s.date_pt,away:s.away,home:s.home,status:s.status,cutoff:s.cutoff_utc,kickoff:s.scheduled_start_utc,picks};
+  });
+  const counts=status=>season.filter(s=>s.status===status).length;
+  show(combineFbsEditions(board,{version:1,year,verified:pointer.as_of_utc,forward_verified:upcoming.reduce((latest,row)=>Date.parse(row.checked_utc)>Date.parse(latest)?row.checked_utc:latest,pointer.as_of_utc),manifest:pointer.manifest_sha256,production_path:"owner-runs/"+pointer.manifest_sha256,scorecards:cards||[],exact_winner_control:exact,registered_extensions:{winner:extension?.status==="current"?extension:null},metrics,games,week,start,end,complete:counts("completed"),future:counts("upcoming"),open:counts("pending_participants"),tests:[]}),"Verified live production owner");
+}
+
+function combineFbsEditions(current, incoming) {
+  if (!current) return incoming;
+  const time = value => Number.isFinite(Date.parse(value)) ? Date.parse(value) : -Infinity;
+  const source = edition => time(edition.verified);
+  const forward = edition => time(edition.forward_verified || edition.verified);
+  const study = edition => time(edition.validation_verified_utc || edition.verified);
+  let history = incoming;
+  if (source(incoming) < source(current) ||
+      (source(incoming) === source(current) && study(incoming) < study(current)) ||
+      (incoming.manifest === current.manifest && !incoming.active && current.active)) {
+    history = current;
+  }
+  const quoted = forward(incoming) >= forward(current) ? incoming : current;
+  const merged = {...history};
+  for (const key of ["week", "start", "end", "forward_verified", "pregame_issued_utc"]) {
+    if (key in quoted) merged[key] = quoted[key];
+    else delete merged[key];
+  }
+  return merged;
+}
+
+async function start(){try{show(await get("dashboard-data.json"),"Published snapshot")}catch{}try{const live=await get(raw);show(combineFbsEditions(board,live),"GitHub board")}catch{if(!board)el("status").textContent="The scoreboard is unavailable. Open the GitHub records below."}try{await loadOwner(raw.slice(0,raw.lastIndexOf("/")+1))}catch{}}
+for(const [name,path] of [["All 901 winner calls and three-market matched cohorts","research/2026-12-08-three-market-matched/README.md"],["Quote ages for every completed game","research/2026-12-08-price-clock-audit/README.md"],["901-game trade comparison and cross-sport validation","research/2026-12-08-complete-season-v178/README.md"],["Every registered leader and its proof","research/2026-12-08-observed-before-cutoff/registered-bounds/README.md"],["All 12,482 matched leader picks and grades","research/2026-12-08-observed-before-cutoff/registered-bounds/all-leading-game-decisions.csv.gz"],["Latest matched validation and each gap","research/2026-12-08-observed-before-cutoff/README.md"],["All fixtures and current selected market status","current/season-active.csv"],["2026 FBS transfer validation for register entries 183–185","research/2026-12-08-prior-portfolio-and-native-agreement/README.md"],["Exact T−15 recount of 1,802 completed market menus","research/2026-12-08-native-menu-recount/README.md"],["December 8 historical transfer and release qualification","research/2026-12-08-historical-transfer/README.md"],["December 8 game and quote coverage","research/2026-12-08-historical-transfer/fixture-market-coverage.csv"],["Dated pregame issues","forward/20261208T174425Z/README.md"],["Season validation","current/README.md"],["Model and market scorecards","current/validation-scorecards.csv"],["V173 locked fixture register","current/season.csv"],["Missing rival quotes","current/rival-quote-gaps.csv.gz"],["Texas Tech–Utah proof","current/texas-tech-utah.json"],["Forward issues","forward/week.csv"],["Held-week tests and forward challenger","research/v160/README.md"],["December 7 held-week classifier study","research/held-week-panel-20261207/README.md"],["December 7 native batch proof","research/native-batch-20261207/README.md"],["Latest production run","execution-latest.md"],["Verified owner export","owner-runs/README.md"],["All postseason fixtures and picks","forward/postseason-20261207/README.md"],["V165 guarded package and qualification","research/v165-qualification/README.md"],["V165 registered source and transfer validation","research/v165-validation/README.md"],["V163 qualification and validation","research/v163-qualification/README.md"],["V162 feature-removal validation","research/v162-production/README.md"],["Earlier transfer tests","current/transfer-results.json"]]){const a=node("a",name);a.href=repo+path;el("links").append(a)}
+el("proof").onchange=()=>{page=0;season();qualification();study();fixtures()};["fixtureStatus","market","target","search"].forEach(k=>el(k).oninput=()=>{page=0;fixtures()});el("prev").onclick=()=>{page--;fixtures()};el("next").onclick=()=>{page++;fixtures()};start();
+</script></body></html>
+

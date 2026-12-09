@@ -1,0 +1,13 @@
+{
+  "fixed_grid_unchanged": true,
+  "id": "FBS_V185_RECEIVING_240_242_NEAR_PANEL_ADDENDUM_R1",
+  "incumbent": "Original V184 near15 reviewed policy on near15 and exact observed rows; original V184 exact reviewed policy on exact certified rows.",
+  "inheritance": "Exact observed and exact certified inherit the same per-row late predictions; do not refit a smaller panel.",
+  "near15_admission": "Only rows present in V184 near15 signed fixture ledger, matched by identical native ticker, source response, quote and snapshot. No relabeling of older or later observations.",
+  "no_result_directed_changes": true,
+  "parent_registration_sha256": "79d6e81125d3d8edc110e2e23c9d08f7714ae061dd45a4d5e5f763e60ab10f7b",
+  "reason": "Complete the requested five-cutoff presentation using the already sealed corrected V184 near15 membership. No new result file has been read; initial replay stopped at CSV serialization before writing results.",
+  "registered_utc": "2026-12-09T22:17:40.265718+00:00",
+  "source_supplement_sha256": "492c8cceffe8f4bad086b858ebe533c9c9b615d5ca176c2688f07c28d7b8a10c",
+  "training_unchanged": "Late learned methods and elections continue to use only earlier settled exact-observed rows, as registered. Newly added near15-only rows are held predictions only and never enter weights or selections."
+}

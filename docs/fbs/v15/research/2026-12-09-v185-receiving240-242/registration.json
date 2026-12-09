@@ -1,0 +1,122 @@
+{
+  "base_fits": 0,
+  "covariance_brier": {
+    "family_sets": [
+      "all3",
+      "omit_points"
+    ],
+    "fit": "Train-only mean/std for p_family-q; constant plus scaled family residuals. Minimize sum squared(y-q-X*b) + lambda*sum(b^2), including penalized constant. Clip probability to .001/.999. Gate returns q when abs(p-.5)<threshold.",
+    "gates": [
+      0,
+      0.025
+    ],
+    "history_days": [
+      28,
+      null
+    ],
+    "min_training": 32,
+    "ridge_penalties": [
+      1,
+      4,
+      16
+    ],
+    "settings": 24
+  },
+  "election_rule": "Earlier settled candidate accuracy, then lower Brier, then stable policy id. Minimum32 prior outcomes otherwise shorter-payout control.",
+  "exposure": "All published 2026 FBS summaries and prior research were available during design. This is retrospective receiving validation. Fitting and weekly elections use only earlier settled games; independent future grades zero.",
+  "family_ensemble": {
+    "family_sets": [
+      "all3",
+      "omit_points"
+    ],
+    "history_days": [
+      28,
+      null
+    ],
+    "inverse_brier": "Weights proportional to 1/(.01+mean earlier squared probability loss), each family one expert. No family-count weighting.",
+    "market_weights": [
+      0,
+      0.5
+    ],
+    "methods": [
+      "equal",
+      "inverse_brier",
+      "earlier_accuracy_winner"
+    ],
+    "min_training": 32,
+    "settings": 24
+  },
+  "id": "FBS_V185_RECEIVING_240_242_FIXED_GRID_R1",
+  "input_families": [
+    "original FBS ridge2020_local160 probability",
+    "original FBS v160_team8 probability",
+    "mean of original v160_points8 and v160_points8_opponent probabilities"
+  ],
+  "markets": [
+    "winner",
+    "spread",
+    "total"
+  ],
+  "missing_input": "Use the authenticated same-contract shorter-payout normalized YES probability. All policies retain the full selected denominator; tie chooses native NO.",
+  "movement": {
+    "fallback": "Current native shorter-payout probability when previous pair unavailable or conflicting.",
+    "pair_identity": "Same native ticker, same snapshot, explicit YES and NO purchase side, positive-size when reported, preceding quote at least60 seconds older than current, at most7 days; use newest admissible earlier pair. No two-team YES synthesis.",
+    "rule": "clip(q + weight*(q-q_previous),.001,.999)",
+    "weights": [
+      -2,
+      -1,
+      -0.5,
+      0.5,
+      1,
+      2
+    ]
+  },
+  "official_completed_games": 901,
+  "origin": [
+    "NFL",
+    "NBA",
+    "FBS"
+  ],
+  "paid_requests": 0,
+  "receiver": "FBS",
+  "registered_utc": "2026-12-09T22:10:15.308178+00:00",
+  "report": [
+    "full cohort census with all901 games",
+    "correct/graded, missing, Wilson95",
+    "same-contract Kalshi control and reviewed incumbent",
+    "paired gains and losses",
+    "direct and fallback counts",
+    "fixed-grid and earlier-week election kept separate",
+    "every negative/null result",
+    "source hashes and exact clocks"
+  ],
+  "scope": "Latest available signed exact-clock observed FBS contracts, with certified exact subset inherited. Early cutoffs may be added only in a separately frozen source supplement before any score is calculated.",
+  "season": 2026,
+  "source_register_blob": "b78cd2dd491a11800c5892232d40b403918589ff",
+  "source_register_rows": [
+    240,
+    241,
+    242
+  ],
+  "sources": {
+    "recovered/v181_data/season-fixtures.csv": "7d48c692edffe82ff3feaeba48d349a12ecefadad57f52550fcb1b85f29a4894",
+    "recovered/v181_data/validation/V181-reviewed-ranks/contracts.csv": "c35fa9f2ccfe4877d00af899ba77f3b86b14cad842f3225bba259f4244479e08",
+    "science_audit/receiving240_242/source/weekly-inputs.json.gz": "78fe345d6d1425c9626a6fa44f10e78b791d2d1c412f38fb30bbc0fe1c66109f"
+  },
+  "stop": "One registered grid. No tuning after viewing scores; retain all losses.",
+  "tests": [
+    "contract, quote, probability, result binding against original native ledger",
+    "future/held outcome mutations do not change current/past candidate decisions or election",
+    "independent dense linear solver matches covariance predictions",
+    "cold and resumed outputs byte match",
+    "no season-selected best policy used as feature",
+    "exact subset inherits same predictions without refit"
+  ],
+  "weekly_elections": [
+    "movement",
+    "family_ensemble",
+    "covariance_brier",
+    "all_new"
+  ],
+  "weekly_freeze": "Monday00:00 America/Los_Angeles of game cutoff week, or earliest forecast deadline in held group if earlier. Include only games in earlier week with native settlement strictly before freeze and source cutoff before freeze. One training observation per game per market."
+}

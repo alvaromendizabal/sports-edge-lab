@@ -1,0 +1,31 @@
+{
+  "bookmakers": "kalshi",
+  "catalog_sha256": "615d8b769343d29ef7bf0e1b6206838b7433230e76bdfb7a64434209e2e83dad",
+  "checked_utc": "2026-12-09T22:16:36.329610+00:00",
+  "credits": 61,
+  "event_menus": 49,
+  "event_menus_reused": 0,
+  "horizon_registry_sha256": "9c960003440ad4d430db5e3802c0894f3b2aae090e2f552285129aa007ddfa20",
+  "incomplete_retained_references": [],
+  "markets": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "provider": "The Odds API",
+  "ranked_panel": "2026 reviewed market policy at the latest applicable pregame horizon",
+  "ranking_sha256": "9c960003440ad4d430db5e3802c0894f3b2aae090e2f552285129aa007ddfa20",
+  "raw_receipt_sha256": "3aa1c0f073b2eb1e2b32955aa37ecbfe555453e313c54abd8c1bf57e48fe597b",
+  "reported_errors": 0,
+  "retained_references_restored": 0,
+  "reviewed_issue_time": "2026-12-09T22:16:54.675759+00:00",
+  "source_capture_utc": "2026-12-09T22:16:32.305532+00:00",
+  "source_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
+  "fixtures_in_window": 4,
+  "issued_in_window": 10,
+  "missing_live_in_window": 2,
+  "start_date_pt": "2026-12-09",
+  "end_date_pt": "2026-12-16"
+}

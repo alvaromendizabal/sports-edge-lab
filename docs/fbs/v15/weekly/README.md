@@ -1,5 +1,7 @@
 # 2026 FBS weekly board
 
+[New receiving study](../research/2026-12-09-v185-receiving240-242/README.md): 54 fixed settings and four earlier-week elections; four season and 24 weekly top-five lists updated. There are 270 registrations in each early panel. No serving leader changed. [Complete updated rankings](horizon-top-five.csv).
+
 [Open the live cutoff dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Top five with features and decision rules](horizon-top-five.csv) · [Every contract, issue and coverage gap](horizon-fixtures.csv)
 
 | Forecast cutoff | Market | Season-selected policy | Correct / graded | Accuracy | Matched Kalshi | Missing finals | More correct for 70% |
