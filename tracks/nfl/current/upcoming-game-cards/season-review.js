@@ -1,58 +1,24 @@
-(function () {
-  'use strict';
-  const review = window.SEASON_REVIEW;
-
-  const byId = id => document.getElementById(id);
-  const esc = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const label = market => ({winner:'Winner',spread:'Spread',total:'Total'})[market];
-  const rate = (n,d) => d ? (100*Number(n)/Number(d)).toFixed(2)+'%' : '—';
-  const fraction = (n,d) => esc(n)+'/'+esc(d);
-  const rankTable = rs => '<div class="scroll"><table class="study-table"><thead><tr><th>Rank and model</th><th>Correct / graded</th><th>Fixed Kalshi</th><th>Direct / fallback</th><th>Independent grades</th></tr></thead><tbody>'+rs.map(r=>'<tr><th scope="row"><span class="study-rank">'+r.rank+'</span>'+esc(r.candidate)+'<details><summary>Features and model information</summary><p>'+esc(r.family)+'. '+esc(r.feature_set)+'</p></details></th><td><b>'+fraction(r.correct,r.graded)+'</b><small>'+rate(r.correct,r.graded)+'</small></td><td>'+fraction(r.control_correct,r.graded)+'</td><td>'+esc(r.direct)+' / '+esc(r.fallback)+'</td><td>'+esc(r.independent_graded)+'</td></tr>').join('')+'</tbody></table></div>';
-  function render() {
-    const horizon=byId('study-horizon').value, mode=byId('study-mode').value;
-    byId('population-wrap').hidden=horizon!=='T-15m'||mode!=='strict';
-    const lane=mode==='strict'?(horizon==='T-15m'?byId('study-lane').value:'observed'):'actual';
-    const match=r=>r.horizon===horizon&&r.lane===lane;
-    const records=review.rows.filter(match);
-    const timed=mode==='strict';
-    byId('study-timing').textContent=timed? (lane==='certified'?'Exact target with evidence sufficient to verify the selected pair against the market menu.':lane==='exact'?'The snapshot matches kickoff minus 15 minutes exactly.':'Only quotes captured at or before the selected cutoff count. A later quote cannot fill a strict historical grade.') : (mode==='nearest'?'Quotes on either side of the target can qualify. All were available before kickoff.':'An on-time quote has priority. If one is unavailable, the earliest documented later pregame quote can qualify.');
-    const unpack = (market) => records.filter(r=>r.design===mode&&r.market===market).sort((a,b)=>Number(a.rank)-Number(b.rank));
-    const native = unpack('winner');
-    const two=records.filter(r=>r.design===mode+' team YES'&&r.market==='winner').sort((a,b)=>Number(a.rank)-Number(b.rank));
-    const alternate = horizon!=='T-15m' && two.length && Number(two[0].graded)>Number(native[0]?.graded||0);
-    const ticketRows=review.rows.filter(r=>r.design==='winner ticket '+mode && r.horizon===horizon && r.lane==='actual').sort((a,b)=>Number(a.rank)-Number(b.rank));
-    const showTickets=ticketRows.length && !['exact','certified'].includes(lane);
-    const primary = Object.fromEntries(['winner','spread','total'].map(m=>[m,m==='winner'&&showTickets?ticketRows:m==='winner'&&alternate?two:unpack(m)]));
-    const title = r => r?.design.startsWith('winner ticket ')?'Matched winner tickets':r?.design.endsWith('team YES')?'Two team YES tickets':'Same native ticker';
-    byId('study-summary').innerHTML=Object.entries(primary).map(([m,rs])=>{
-      const r=rs[0];if(!r)return '<article><span>'+label(m)+'</span><strong>0 graded</strong></article>';
-      const origin=review.origins[[r.design,r.horizon,r.lane,m].join('|')]||{};
-      const accessible=Number(r.direct)===0 && origin ? '<small>'+Object.entries(origin).map(([k,v])=>esc(v)+' '+esc(k.toLowerCase())).join(' · ')+'</small>' : '';
-      const evidence='<small><b>'+esc(r.direct)+' direct · '+esc(r.fallback)+' fallback</b></small>'+accessible;
-      const gap=Math.max(0,Math.ceil(Number(r.graded)*.7-1e-10)-Number(r.correct));
-      return '<article><span>'+label(m)+'</span><strong>'+rate(r.correct,r.graded)+'</strong><p>'+fraction(r.correct,r.graded)+' picks correct · Kalshi '+fraction(r.control_correct,r.graded)+'</p><div class="cv-leading"><small>'+esc(title(r))+'</small><b>'+esc(r.candidate)+'</b>'+evidence+'<small>'+(gap?gap+' more correct needed for 70%':'Reached the 70% accuracy target')+'</small></div></article>';
-    }).join('');
-    const other=showTickets?native:alternate?native:two;
-    const tickets=(review.ticket_census||[]).find(r=>r.rule===mode && r.horizon===horizon);
-    byId('study-native').innerHTML=(showTickets&&tickets?'<div class="cv-team-highlight"><b>Winner source · '+fraction(tickets.priced,tickets.fixtures)+' fixtures</b><p>'+esc(tickets.two_team)+' two-team YES books · '+esc(tickets.native)+' same-ticker YES/NO books · '+esc(tickets.on_time)+' on time · '+esc(tickets.later_pregame)+' later pregame · '+esc(tickets.unpriced)+' unavailable · '+esc(tickets.ties)+' tie</p><a href="coverage.html">Open the individual purchased tickets and timing</a></div>':'')+(other.length?'<details class="study-alt"><summary>Winner comparison on '+esc(title(other[0]).toLowerCase())+' · '+fraction(other[0].correct,other[0].graded)+'</summary><p>The paired scope and fixed control follow these particular purchased contracts.</p>'+rankTable(other)+'</details>':'');
-    byId('study-ranked').innerHTML=Object.entries(primary).map(([m,rs])=>{
-      const first=rs[0];if(!first)return '';
-      const matchLeader=r=>r.horizon===first.horizon&&r.lane===first.lane;
-      const gain=review.improvements.find(r=>matchLeader(r)&&r.design===first.design&&r.market===m);
-      const scope=review.scope.find(r=>matchLeader(r)&&r.design===first.design&&r.market===m);
-      const context=scope?esc(first.graded)+' binary grades across 193 completed games · '+esc(scope.settings)+' new challenger settings':'';
-      const weekly=gain&&gain.frozen_weekly_correct!==''?'Earlier-settled weekly challenger selection '+fraction(gain.frozen_weekly_correct,gain.graded)+'. ':'';
-      const previous=gain?'New study leader '+fraction(gain.new_best,gain.graded)+' and prior leader '+fraction(gain.previous_best,gain.graded)+'.':'';
-      return '<section class="study-market"><header><h2>'+label(m)+'</h2><p>'+context+'</p></header>'+rankTable(rs)+'<p>'+weekly+previous+'</p></section>';
-    }).join('');
-    const future=review.future.filter(r=>match(r)&&r.design===mode);
-    const unique=new Map(future.map(r=>[[r.game_id,r.market].join('|'),r]));
-    const forwardRows=Array.from(unique.values());
-    const atDeadline=forwardRows.filter(r=>Date.parse(r.issue_utc)<=Date.parse(r.target_utc)).length;
-    byId('study-future').innerHTML=unique.size?'<section class="study-market"><h2>Upcoming picks from a new leading policy</h2><p>'+atDeadline+'/'+unique.size+' were issued by the selected target. '+(unique.size-atDeadline)+' used historical cutoff quotes and were issued later, while the games were still upcoming.</p><div class="scroll"><table><thead><tr><th>Game</th><th>Market and pick</th><th>Target UTC</th><th>Quoted UTC</th><th>Issued UTC</th></tr></thead><tbody>'+Array.from(unique.values(),r=>'<tr><th>'+esc(r.game_id.split('_').slice(-2).join(' at '))+'</th><td>'+label(r.market)+' · '+esc(r.pick)+'</td><td>'+esc(r.target_utc)+'</td><td>'+esc(r.quote_utc)+'</td><td>'+esc(r.issue_utc)+'</td></tr>').join('')+'</tbody></table></div></section>':'';
-  }
-  ['study-mode','study-horizon','study-lane'].forEach(id=>byId(id).addEventListener('change',render));
-  const requested=new URLSearchParams(location.search).get('horizon');
-  if(requested && [...byId('study-horizon').options].some(o=>o.value===requested))byId('study-horizon').value=requested;
-  render();
-}());
+"use strict";
+(()=>{
+const d=window.NFL_SEASON, str=new Set(d.stringFields);
+const rows=d.rows.map(a=>Object.fromEntries(d.fields.map((f,i)=>[f,str.has(i)?d.strings[a[i]]:a[i]])));
+const by=id=>document.getElementById(id);
+const teamNames={ARI:"Arizona Cardinals",ATL:"Atlanta Falcons",BAL:"Baltimore Ravens",BUF:"Buffalo Bills",CAR:"Carolina Panthers",CHI:"Chicago Bears",CIN:"Cincinnati Bengals",CLE:"Cleveland Browns",DAL:"Dallas Cowboys",DEN:"Denver Broncos",DET:"Detroit Lions",GB:"Green Bay Packers",HOU:"Houston Texans",IND:"Indianapolis Colts",JAX:"Jacksonville Jaguars",KC:"Kansas City Chiefs",LA:"Los Angeles Rams",LAC:"Los Angeles Chargers",LV:"Las Vegas Raiders",MIA:"Miami Dolphins",MIN:"Minnesota Vikings",NE:"New England Patriots",NO:"New Orleans Saints",NYG:"New York Giants",NYJ:"New York Jets",PHI:"Philadelphia Eagles",PIT:"Pittsburgh Steelers",SEA:"Seattle Seahawks",SF:"San Francisco 49ers",TB:"Tampa Bay Buccaneers",TEN:"Tennessee Titans",WAS:"Washington Commanders"};
+const labels={"T-5d":"5 days","T-1d":"1 day","T-1h":"1 hour","T-15m":"15 minutes","T-15m at/before":"At or just before 15 minutes","T-15m exact":"Exact 15 minutes","T-15m certified":"Exact 15 minutes · certified menu"};
+const notes={"strict":"Only prices meeting the deadline are eligible. Exact rows require a verified quote at that instant. Certified rows also require evidence supporting the selected contract across the menu.","ontime-first":"Use the latest verified price at or before the deadline. If none exists, use the first later price before kickoff. Every late price is marked below.","nearest":"Use the verified pregame price closest to the deadline, on either side. Each row gives the distance and direction."};
+const format=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",second:"2-digit",timeZoneName:"short"});
+const time=s=>s?format.format(new Date(s)):"No clock recorded";
+const pct=(v,n)=>n?(100*v/n).toFixed(2)+"%":"—";
+const make=(tag,text,cls)=>{const a=document.createElement(tag);if(text!==undefined)a.textContent=text;if(cls)a.className=cls;return a;};
+function distance(s){if(s===null)return "No eligible quote";if(!s)return "Exact";const a=Math.abs(s),pieces=[[Math.floor(a/86400),"d"],[Math.floor(a%86400/3600),"h"],[Math.floor(a%3600/60),"m"],[a%60,"s"]];return pieces.filter(x=>x[0]).slice(0,2).map(x=>x.join("")).join(" ")+(s>0?" late":" early");}
+function deadlines(old){const mode=by("basis").value,sel=by("deadline");sel.replaceChildren();const ks=Object.keys(labels).filter(k=>mode==="strict"?k!=="T-15m":!k.includes(" "));ks.forEach(k=>sel.add(new Option(labels[k],k)));sel.value=ks.includes(old)?old:mode==="strict"?"T-15m exact":"T-15m";}
+function codes(r){return r.game.split("_").slice(-2);}
+function filter(r){const q=by("team").value.trim().toLowerCase(),w=by("week").value,k=by("kind").value,teams=codes(r);return (!w||+w===r.week)&&(!q||[r.game,...teams.map(v=>teamNames[v]||v)].join(" ").toLowerCase().includes(q))&&(!k||(k==="absent"&&r.correct===null)||(k==="late"&&r.offset>0)||(k==="won"&&r.correct===1&&r.control_correct===0)||(k==="lost"&&r.correct===0&&r.control_correct===1));}
+function fixture(r){const tr=make("tr"),td=make("td"),det=make("details");det.append(make("summary","W"+r.week+" · "+codes(r).join(" at "),"game-audit"));for(const [name,val] of [["Kickoff",time(r.kickoff)],["Deadline",time(r.target)],["Quote",time(r.quote)],["Source model issue",time(r.model_issue)],["Source side issue",time(r.side_issue)],["Contract",r.ticker||"No eligible contract"],["Purchase offers",r.offer_a?r.offer_a+" / "+r.offer_b:"See source receipt for available terms"],["Quote SHA-256",r.source_sha256||"Unavailable"]])det.append(make("span",name+" · "+val,"proof"));td.append(det);
+const pick=(name,grade)=>{const cell=make("td");cell.append(make("b",name||"—"),make("span",grade===null?r.status:grade?"Correct":"Miss","label "+(grade?"okay":"")));return cell;};const clock=make("td",distance(r.offset),r.offset>0?"late":"");if(r.quote)clock.append(make("span",time(r.quote),"label"));tr.append(td,pick(r.pick,r.correct),pick(r.control,r.control_correct),clock);return tr;}
+function render(){const mode=by("basis").value,deadline=by("deadline").value,market=by("market").value,rank=d.ranks[[mode,deadline,market].join("|")];const [,,n,g,k]=rank[0];by("explain").textContent=notes[mode];by("record").textContent=pct(n,g);by("count").textContent=n+"/"+g+" correct";by("market-rate").textContent=pct(k,g);by("market-count").textContent=k+"/"+g+" correct";const delta=Math.max(0,Math.ceil(g*7/10)-n);by("target").textContent=delta?delta+" more":"Reached";by("target-detail").textContent=delta?"correct picks needed":"on this season panel";
+by("ranks").replaceChildren(...rank.map(v=>{const tr=make("tr"),m=make("td");m.append(make("b",v[1],"rank-name"),make("span",v[5],"feature"));tr.append(make("td",v[0]),m,make("td",v[2]+"/"+v[3]),make("td",pct(v[2],v[3])),make("td",v[4]+"/"+v[3]));return tr;}));
+const shown=rows.filter(r=>r.view===mode&&r.deadline===deadline&&r.market===market&&filter(r)),eligible=shown.filter(r=>r.correct!==null),sum=key=>eligible.reduce((s,r)=>s+r[key],0);by("shown").textContent=shown.length+"/193 games shown · "+eligible.length+" graded · model "+sum("correct")+"/"+eligible.length+" · Kalshi "+sum("control_correct")+"/"+eligible.length+" · "+shown.filter(r=>r.offset>0).length+" later pregame prices.";
+if(shown.length)by("games").replaceChildren(...shown.map(fixture));else{const tr=make("tr"),td=make("td","No fixtures match these filters.");td.colSpan=4;tr.append(td);by("games").replaceChildren(tr);}}
+for(const w of [...new Set(rows.map(r=>r.week))].sort((a,b)=>a-b))by("week").add(new Option("Week "+w,w));const params=new URLSearchParams(location.search);if(Object.hasOwn(notes,params.get("basis")))by("basis").value=params.get("basis");if(["winner","spread","total"].includes(params.get("market")))by("market").value=params.get("market");deadlines(params.get("deadline")||"T-15m");by("basis").addEventListener("change",()=>{deadlines(by("deadline").value);render();});["deadline","market","kind","week"].forEach(id=>by(id).addEventListener("change",render));by("team").addEventListener("input",render);render();
+})();
