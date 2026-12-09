@@ -1,0 +1,1354 @@
+{
+  "source_counts": {
+    "returned_entries": 388,
+    "returned_added": 387,
+    "window_entries": 1512,
+    "window_added": 1195,
+    "archived_entries": 83,
+    "archived_added": 83,
+    "merged_frame_count": 28770
+  },
+  "source_run": "20261208T233637Z-f6cd8de98b",
+  "manifest_sha256": "4288addb98dfba5bbdd876d8a502763f5092e0ca8e33817427bc9c143f7a4d2f",
+  "by_horizon": {
+    "T-5d": {
+      "REG": {
+        "winner": {
+          "selected": 16,
+          "native": 16,
+          "score": 16
+        },
+        "spread": {
+          "selected": 181,
+          "native": 181,
+          "score": 181
+        },
+        "total": {
+          "selected": 181,
+          "native": 181,
+          "score": 181
+        }
+      },
+      "PRE": {
+        "winner": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "spread": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "total": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        }
+      }
+    },
+    "T-1d": {
+      "REG": {
+        "winner": {
+          "selected": 30,
+          "native": 30,
+          "score": 30
+        },
+        "spread": {
+          "selected": 184,
+          "native": 184,
+          "score": 184
+        },
+        "total": {
+          "selected": 184,
+          "native": 184,
+          "score": 184
+        }
+      },
+      "PRE": {
+        "winner": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "spread": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "total": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        }
+      }
+    },
+    "T-1h": {
+      "REG": {
+        "winner": {
+          "selected": 30,
+          "native": 30,
+          "score": 30
+        },
+        "spread": {
+          "selected": 191,
+          "native": 191,
+          "score": 191
+        },
+        "total": {
+          "selected": 191,
+          "native": 191,
+          "score": 191
+        }
+      },
+      "PRE": {
+        "winner": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "spread": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "total": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        }
+      }
+    }
+  },
+  "changes": [
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_12_LV_CLE",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_12_CAR_TB",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV30CARTB-CAR",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_KC_LA",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC03KCLAR-KC",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_CIN_CLE",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_DET_ATL",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06DETATL-ATL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_GB_NO",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06GBNO-GB",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_JAX_CHI",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_LAC_TB",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06LACTB-LAC",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_SF_NYG",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06SFNYG-NYG",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_WAS_TEN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_MIA_DEN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06MIADEN-DEN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_PHI_ARI",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06PHIARI-ARI",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_BUF_NE",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_CAR_MIN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06CARMIN-CAR",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_HOU_PIT",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06HOUPIT-HOU",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_13_DAL_SEA",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC07DALSEA-DAL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_LV_LAC",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20LVLAC-LAC7",
+      "after_ticker": "KXNFLSPREAD-26SEP20LVLAC-LAC7",
+      "before_utc": "2026-09-17T23:15:17Z",
+      "after_utc": "2026-09-18T10:29:06Z",
+      "fields": [
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_LV_LAC",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20LVLAC-44",
+      "after_ticker": "KXNFLTOTAL-26SEP20LVLAC-44",
+      "before_utc": "2026-09-17T23:15:17Z",
+      "after_utc": "2026-09-18T10:29:06Z",
+      "fields": [
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_GB_LA",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV25GBLAR-GB",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_CHI_DET",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV26CHIDET-CHI",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_PHI_DAL",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV26PHIDAL-DAL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_KC_BUF",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV26KCBUF-BUF",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_DEN_PIT",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV27DENPIT-DEN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_ATL_MIN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29ATLMIN-ATL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_BAL_HOU",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29BALHOU-BAL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_NO_CIN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29NOCIN-CIN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_NYG_IND",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29NYGIND-IND",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_NYJ_MIA",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29NYJMIA-MIA",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_TEN_JAX",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29TENJAC-JAC",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_NE_LAC",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29NELAC-LAC",
+      "before_utc": "",
+      "after_utc": "2026-11-25T05:16:40+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_NE_LAC",
+      "market": "spread",
+      "before_ticker": "",
+      "after_ticker": "KXNFLSPREAD-26NOV29NELAC-LAC2",
+      "before_utc": "",
+      "after_utc": "2026-11-25T05:16:40+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_NE_LAC",
+      "market": "total",
+      "before_ticker": "",
+      "after_ticker": "KXNFLTOTAL-26NOV29NELAC-37",
+      "before_utc": "",
+      "after_utc": "2026-11-25T05:16:40+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_SEA_SF",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29SEASF-SEA",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_WAS_ARI",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29WASARI-ARI",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_LV_CLE",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_12_CAR_TB",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV30CARTB-CAR",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_KC_LA",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC03KCLAR-KC",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_CIN_CLE",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_DET_ATL",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06DETATL-ATL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_GB_NO",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06GBNO-GB",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_JAX_CHI",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_LAC_TB",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06LACTB-LAC",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_SF_NYG",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06SFNYG-NYG",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_WAS_TEN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_MIA_DEN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06MIADEN-DEN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_PHI_ARI",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06PHIARI-ARI",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_BUF_NE",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_CAR_MIN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06CARMIN-CAR",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_HOU_PIT",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06HOUPIT-HOU",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_13_DAL_SEA",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC07DALSEA-DAL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_LV_LAC",
+      "market": "spread",
+      "before_ticker": "KXNFLSPREAD-26SEP20LVLAC-LAC7",
+      "after_ticker": "KXNFLSPREAD-26SEP20LVLAC-LAC7",
+      "before_utc": "2026-09-17T23:15:17Z",
+      "after_utc": "2026-09-18T10:29:06Z",
+      "fields": [
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_LV_LAC",
+      "market": "total",
+      "before_ticker": "KXNFLTOTAL-26SEP20LVLAC-44",
+      "after_ticker": "KXNFLTOTAL-26SEP20LVLAC-44",
+      "before_utc": "2026-09-17T23:15:17Z",
+      "after_utc": "2026-09-18T10:29:06Z",
+      "fields": [
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_GB_LA",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV25GBLAR-GB",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_CHI_DET",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV26CHIDET-CHI",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_PHI_DAL",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV26PHIDAL-DAL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_KC_BUF",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV26KCBUF-BUF",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_DEN_PIT",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV27DENPIT-DEN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_ATL_MIN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29ATLMIN-ATL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_BAL_HOU",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29BALHOU-BAL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_NO_CIN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29NOCIN-CIN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_NYG_IND",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29NYGIND-IND",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_NYJ_MIA",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29NYJMIA-MIA",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_TEN_JAX",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29TENJAC-JAC",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_NE_LAC",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29NELAC-LAC",
+      "before_utc": "",
+      "after_utc": "2026-11-25T05:16:40+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_SEA_SF",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29SEASF-SEA",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_WAS_ARI",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29WASARI-ARI",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_LV_CLE",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_12_CAR_TB",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26NOV30CARTB-CAR",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_KC_LA",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC03KCLAR-KC",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_CIN_CLE",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_DET_ATL",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06DETATL-ATL",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_GB_NO",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06GBNO-GB",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_JAX_CHI",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_LAC_TB",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06LACTB-LAC",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_SF_NYG",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06SFNYG-NYG",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_WAS_TEN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_MIA_DEN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06MIADEN-DEN",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_PHI_ARI",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06PHIARI-ARI",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_BUF_NE",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_CAR_MIN",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06CARMIN-CAR",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_13_HOU_PIT",
+      "market": "winner",
+      "before_ticker": "",
+      "after_ticker": "KXNFLGAME-26DEC06HOUPIT-HOU",
+      "before_utc": "",
+      "after_utc": "2026-11-25T00:26:48+00:00",
+      "fields": [
+        "ticker",
+        "yes_gross",
+        "no_gross",
+        "bookmaker_update_utc"
+      ]
+    },
+    {
+      "horizon": "T-5d",
+      "game_id": "2026_02_LV_LAC",
+      "market": "paired team winner",
+      "before_utc": "2026-09-10T00:35:36Z",
+      "after_utc": "2026-09-10T10:30:36Z"
+    },
+    {
+      "horizon": "T-1d",
+      "game_id": "2026_02_LV_LAC",
+      "market": "paired team winner",
+      "before_utc": "2026-09-17T23:15:36Z",
+      "after_utc": "2026-09-18T10:30:36Z"
+    },
+    {
+      "horizon": "T-1h",
+      "game_id": "2026_02_LV_LAC",
+      "market": "paired team winner",
+      "before_utc": "2026-09-17T23:15:36Z",
+      "after_utc": "2026-09-18T10:30:36Z"
+    }
+  ],
+  "verified_paired_team": {
+    "T-5d": 184,
+    "T-1d": 184,
+    "T-1h": 184
+  }
+}

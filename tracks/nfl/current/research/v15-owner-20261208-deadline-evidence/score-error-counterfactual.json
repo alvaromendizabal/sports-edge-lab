@@ -1,0 +1,132 @@
+{
+  "test": "Final scores of all fixtures from the chosen test week onward replaced by divergent synthetic scores; empirical, robust and unadjusted probabilities remained identical for every tested specification.",
+  "cases": [
+    {
+      "week": 4,
+      "horizon": "T-5d",
+      "market": "winner",
+      "held_games": 16,
+      "unchanged_candidate_probabilities": 6240
+    },
+    {
+      "week": 4,
+      "horizon": "T-5d",
+      "market": "spread",
+      "held_games": 16,
+      "unchanged_candidate_probabilities": 6240
+    },
+    {
+      "week": 4,
+      "horizon": "T-5d",
+      "market": "total",
+      "held_games": 16,
+      "unchanged_candidate_probabilities": 12480
+    },
+    {
+      "week": 4,
+      "horizon": "T-15m",
+      "market": "winner",
+      "held_games": 16,
+      "unchanged_candidate_probabilities": 6240
+    },
+    {
+      "week": 4,
+      "horizon": "T-15m",
+      "market": "spread",
+      "held_games": 16,
+      "unchanged_candidate_probabilities": 6240
+    },
+    {
+      "week": 4,
+      "horizon": "T-15m",
+      "market": "total",
+      "held_games": 16,
+      "unchanged_candidate_probabilities": 12480
+    },
+    {
+      "week": 8,
+      "horizon": "T-5d",
+      "market": "winner",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 5460
+    },
+    {
+      "week": 8,
+      "horizon": "T-5d",
+      "market": "spread",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 5460
+    },
+    {
+      "week": 8,
+      "horizon": "T-5d",
+      "market": "total",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 10920
+    },
+    {
+      "week": 8,
+      "horizon": "T-15m",
+      "market": "winner",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 5460
+    },
+    {
+      "week": 8,
+      "horizon": "T-15m",
+      "market": "spread",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 5460
+    },
+    {
+      "week": 8,
+      "horizon": "T-15m",
+      "market": "total",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 10920
+    },
+    {
+      "week": 13,
+      "horizon": "T-5d",
+      "market": "winner",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 5460
+    },
+    {
+      "week": 13,
+      "horizon": "T-5d",
+      "market": "spread",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 5460
+    },
+    {
+      "week": 13,
+      "horizon": "T-5d",
+      "market": "total",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 10920
+    },
+    {
+      "week": 13,
+      "horizon": "T-15m",
+      "market": "winner",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 5460
+    },
+    {
+      "week": 13,
+      "horizon": "T-15m",
+      "market": "spread",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 5460
+    },
+    {
+      "week": 13,
+      "horizon": "T-15m",
+      "market": "total",
+      "held_games": 14,
+      "unchanged_candidate_probabilities": 10920
+    }
+  ],
+  "total": 137280
+}
