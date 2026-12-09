@@ -1,0 +1,44 @@
+{
+  "cutoffs-future.csv": {
+    "unchanged_predictions": 190,
+    "new_or_changed_predictions": 0,
+    "mismatches": [],
+    "mismatch_count": 0
+  },
+  "team-yes-future.csv": {
+    "unchanged_predictions": 60,
+    "new_or_changed_predictions": 0,
+    "mismatches": [],
+    "mismatch_count": 0
+  },
+  "frontier-future.csv": {
+    "unchanged_predictions": 177,
+    "new_or_changed_predictions": 13,
+    "mismatches": [],
+    "mismatch_count": 0
+  },
+  "frontier-team-yes-future.csv": {
+    "unchanged_predictions": 60,
+    "new_or_changed_predictions": 0,
+    "mismatches": [],
+    "mismatch_count": 0
+  },
+  "error-future.csv": {
+    "unchanged_predictions": 700,
+    "new_or_changed_predictions": 0,
+    "mismatches": [],
+    "mismatch_count": 0
+  },
+  "frontier-live-inference.csv.gz": {
+    "unchanged_predictions": 4710,
+    "new_or_changed_predictions": 3240,
+    "mismatches": [],
+    "mismatch_count": 0
+  },
+  "sports-all-games.csv": {
+    "unchanged_predictions": 2200,
+    "new_or_changed_predictions": 0,
+    "mismatches": [],
+    "mismatch_count": 0
+  }
+}
