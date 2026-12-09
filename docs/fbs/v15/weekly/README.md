@@ -1,7 +1,5 @@
 # 2026 FBS weekly board
 
-[New receiving study](../research/2026-12-09-v185-receiving240-242/README.md): 54 fixed settings and four earlier-week elections; four season and 24 weekly top-five lists updated. There are 270 registrations in each early panel. No serving leader changed. [Complete updated rankings](horizon-top-five.csv).
-
 [Open the live cutoff dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Top five with features and decision rules](horizon-top-five.csv) · [Every contract, issue and coverage gap](horizon-fixtures.csv)
 
 | Forecast cutoff | Market | Season-selected policy | Correct / graded | Accuracy | Matched Kalshi | Missing finals | More correct for 70% |
@@ -29,7 +27,7 @@ Season-selected rules stay fixed across weeks. The top-five file also ranks the 
 
 <details><summary>Earlier T−15 release and fixture evidence</summary>
 
-**949 FBS-involved fixtures · 901 completed.** The Odds API’s latest Kalshi menu check was Dec 9, 14:16:36 PT. All dates and kickoffs in these pages are Pacific.
+**949 FBS-involved fixtures · 901 completed.** The Odds API’s latest Kalshi menu check was Dec 9, 15:08:02 PT. All dates and kickoffs in these pages are Pacific.
 
 | Market | Named model | Correct / graded | Accuracy | Fixed incumbent | Kalshi |
 |---|---|---:|---:|---:|---:|
