@@ -48,3 +48,11 @@ input,select,.filterbar>span{font-size:.875rem}
 .step-clock{white-space:nowrap}
 @media(max-width:720px){.completed-step{grid-template-columns:58px minmax(0,1fr);gap:5px 10px}.step-clock{grid-column:2;white-space:normal}}
 @media(max-width:720px){.masthead nav{gap:20px}.brand{font-size:.875rem}.brand small{font-size:.75rem}.game-top{align-items:flex-start}.pill{white-space:normal}.hero-aside dl{display:block}.hero-aside dt{font-size:.875rem}.hero-aside dd{font-size:.875rem}.game-card,.wcard{padding:22px}.footer-links{grid-template-columns:1fr 1fr}.table-wrap table{min-width:720px}}
+
+/* December 9 evidence density and readable clocks */
+.hero-grid{padding-block:46px;gap:64px}.hero h1{font-size:clamp(2.4rem,4.6vw,4rem)}
+.hero-aside{padding:27px}.hero-aside dl{margin:17px 0}.hero-aside dl div{padding:10px 0}
+.metric-main,.progress-metrics strong,.step-number,.table-wrap td{font-variant-numeric:tabular-nums}
+.card-number{display:none}.table-wrap tbody tr:hover{background:#f0f7f5}
+@media(min-width:1000px){.page-body>section+section{margin-top:52px}.hero p{max-width:590px}}
+@media(max-width:720px){.hero-grid{padding-block:32px;gap:24px}.hero h1{font-size:2.6rem}.hero-aside{padding:22px}.completed-step{grid-template-columns:52px minmax(0,1fr)}.step-clock{grid-column:2}}

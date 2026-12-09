@@ -1,4 +1,85 @@
 {
+  "continuation": {
+    "model_details": {
+      "4367a2e404c8": {
+        "calibration": "Native price-strength contexts shrink toward the same disagreement pattern pooled across price regimes.",
+        "earlier_week_weighting": "all eligible earlier weeks weighted equally",
+        "families": [
+          "Joint score",
+          "Native market residual"
+        ],
+        "independent_graded": 0,
+        "inputs": "Joint score + Native market residual; moderate smoothing; all eligible earlier weeks weighted equally. Native price-strength contexts shrink toward the same disagreement pattern pooled across price regimes.",
+        "model": "Price-conditioned disagreement calibration",
+        "native_price_feature": true,
+        "smoothing": "Moderate smoothing",
+        "vote_record": "4367a2e404c8",
+        "weekly_training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+      },
+      "bf5664d013ea": {
+        "calibration": "Hierarchy, price conditioning, smoothing and recency follow the previously elected setting.",
+        "families": [
+          "Joint score",
+          "Native market residual",
+          "Optional line movement"
+        ],
+        "independent_graded": 0,
+        "inputs": "Choice among the 24 fixed reliability settings using earlier-settled prequential accuracy; frozen for the held week.",
+        "model": "Earlier-week election of reliability policies",
+        "vote_record": "bf5664d013ea",
+        "weekly_training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+      },
+      "c86085ee5e89": {
+        "calibration": "Joint disagreement contexts shrink toward earlier overall control reliability.",
+        "earlier_week_weighting": "recent earlier weeks emphasized",
+        "families": [
+          "Joint score",
+          "Native market residual"
+        ],
+        "independent_graded": 0,
+        "inputs": "Joint score + Native market residual; moderate smoothing; recent earlier weeks emphasized. Joint disagreement contexts shrink toward earlier overall control reliability.",
+        "model": "Disagreement reliability calibration",
+        "native_price_feature": false,
+        "smoothing": "Moderate smoothing",
+        "vote_record": "c86085ee5e89",
+        "weekly_training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+      },
+      "fbc8c75271ba": {
+        "calibration": "Joint disagreement contexts shrink toward earlier overall control reliability.",
+        "earlier_week_weighting": "recent earlier weeks emphasized",
+        "families": [
+          "Joint score",
+          "Native market residual"
+        ],
+        "independent_graded": 0,
+        "inputs": "Joint score + Native market residual; stronger smoothing; recent earlier weeks emphasized. Joint disagreement contexts shrink toward earlier overall control reliability.",
+        "model": "Disagreement reliability calibration",
+        "native_price_feature": false,
+        "smoothing": "Stronger smoothing",
+        "vote_record": "fbc8c75271ba",
+        "weekly_training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+      },
+      "ff92247f58ba": {
+        "calibration": "Native price-strength contexts shrink toward the same disagreement pattern pooled across price regimes.",
+        "earlier_week_weighting": "all eligible earlier weeks weighted equally",
+        "families": [
+          "Joint score",
+          "Native market residual"
+        ],
+        "independent_graded": 0,
+        "inputs": "Joint score + Native market residual; moderate smoothing; all eligible earlier weeks weighted equally. Native price-strength contexts shrink toward the same disagreement pattern pooled across price regimes.",
+        "model": "Price-conditioned disagreement calibration",
+        "native_price_feature": true,
+        "smoothing": "Moderate smoothing",
+        "vote_record": "ff92247f58ba",
+        "weekly_training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+      }
+    },
+    "ranked_new_ballots": 5,
+    "registration_sha256": "1fe0ec87c73596f46b689818c146ae139f05509cc6293e9981f611ce54a6bc63",
+    "source_manifest_sha256": "0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006",
+    "study": "24 fixed price/disagreement reliability variants and earlier-week election"
+  },
   "feature_family_summary": "Earlier-week family decisions relative to the same-contract fixed shorter-payout control, plus earlier-settled reliability of those contexts.",
   "history_summary": "All-history weighting treats eligible earlier weeks equally. Recent weighting gives greater influence to nearer earlier weeks. Neither admits held or later settlements.",
   "public_scope": "Coarse model descriptions; active numerical settings, transforms and fitted bodies remain private.",
@@ -39,6 +120,17 @@
       "smoothing": "Determined by the earlier-week elected variant",
       "training": "Weekly conditional-probability fit uses only earlier settled games available before the held-week information boundary. Sparse histories fall back to the fixed shorter-payout control."
     },
+    "4367a2e404c8": {
+      "calibration": "Native price-strength contexts shrink toward the same disagreement pattern pooled across price regimes.",
+      "history": "all eligible earlier weeks weighted equally",
+      "inputs": "Joint score + Native market residual",
+      "label": "R01",
+      "model": "Price-conditioned disagreement calibration",
+      "selection": "Fixed registered method; current-season ranking is retrospective and selection-exposed.",
+      "smoothing": "Moderate smoothing",
+      "study": "Price and disagreement reliability continuation",
+      "training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+    },
     "8347474fce0c": {
       "history": "Recent earlier weeks emphasized",
       "inputs": "Joint score + Native market residual + Line movement",
@@ -66,6 +158,28 @@
       "smoothing": "Light probability smoothing",
       "training": "Weekly conditional-probability fit uses only earlier settled games available before the held-week information boundary. Sparse histories fall back to the fixed shorter-payout control."
     },
+    "bf5664d013ea": {
+      "calibration": "Hierarchy, price conditioning, smoothing and recency follow the previously elected setting.",
+      "history": "Earlier-settled election",
+      "inputs": "Joint score + Native market residual + Optional line movement",
+      "label": "R02",
+      "model": "Earlier-week election of reliability policies",
+      "selection": "Fixed registered method; current-season ranking is retrospective and selection-exposed.",
+      "smoothing": "Hierarchy, price conditioning, smoothing and recency follow the previously elected setting.",
+      "study": "Price and disagreement reliability continuation",
+      "training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+    },
+    "c86085ee5e89": {
+      "calibration": "Joint disagreement contexts shrink toward earlier overall control reliability.",
+      "history": "recent earlier weeks emphasized",
+      "inputs": "Joint score + Native market residual",
+      "label": "R03",
+      "model": "Disagreement reliability calibration",
+      "selection": "Fixed registered method; current-season ranking is retrospective and selection-exposed.",
+      "smoothing": "Moderate smoothing",
+      "study": "Price and disagreement reliability continuation",
+      "training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+    },
     "d9043893bfb6": {
       "history": "All eligible earlier weeks weighted equally",
       "inputs": "Native market residual + Line movement",
@@ -74,13 +188,35 @@
       "selection": "A fixed registered variant; its season ranking is retrospective and selection-exposed.",
       "smoothing": "Strong probability smoothing",
       "training": "Weekly conditional-probability fit uses only earlier settled games available before the held-week information boundary. Sparse histories fall back to the fixed shorter-payout control."
+    },
+    "fbc8c75271ba": {
+      "calibration": "Joint disagreement contexts shrink toward earlier overall control reliability.",
+      "history": "recent earlier weeks emphasized",
+      "inputs": "Joint score + Native market residual",
+      "label": "R04",
+      "model": "Disagreement reliability calibration",
+      "selection": "Fixed registered method; current-season ranking is retrospective and selection-exposed.",
+      "smoothing": "Stronger smoothing",
+      "study": "Price and disagreement reliability continuation",
+      "training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+    },
+    "ff92247f58ba": {
+      "calibration": "Native price-strength contexts shrink toward the same disagreement pattern pooled across price regimes.",
+      "history": "all eligible earlier weeks weighted equally",
+      "inputs": "Joint score + Native market residual",
+      "label": "R05",
+      "model": "Price-conditioned disagreement calibration",
+      "selection": "Fixed registered method; current-season ranking is retrospective and selection-exposed.",
+      "smoothing": "Moderate smoothing",
+      "study": "Price and disagreement reliability continuation",
+      "training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
     }
   },
   "registration_sha256": "efda4cb4cfae885b72366ca43c93e5815c95faccba94f74bacb6f1c2bba4de68",
   "schema": "NFL_PUBLIC_REVIEWED_MODEL_DETAILS_V1",
   "smoothing_summary": "Light smoothing responds more to the available context outcomes. Strong smoothing stays closer to earlier control reliability when evidence is sparse; the moderate tier lies between them.",
   "source_scorecards_sha256": "ba4974c8b94bb395261e227f59ebe30df1e8623687092977f6ed0d6231e4e06d",
-  "source_top_five_sha256": "7d0291d270217b048c59e4e997ee284d93d6ce488d017ab92d31f843d1833d24",
+  "source_top_five_sha256": "4d1aa2844160bd825c574ccadbebfe7e25714a9582b388fcccd96b36eb8f3380",
   "study": "Disagreement-calibrated weekly policy",
   "variants": [
     {
@@ -307,6 +443,61 @@
       "selection": "The variant with the most earlier-settled prequential correct decisions is selected and frozen for the held week. The study design remains retrospective.",
       "smoothing": "Determined by the earlier-week elected variant",
       "training": "Weekly conditional-probability fit uses only earlier settled games available before the held-week information boundary. Sparse histories fall back to the fixed shorter-payout control."
+    },
+    {
+      "calibration": "Native price-strength contexts shrink toward the same disagreement pattern pooled across price regimes.",
+      "history": "all eligible earlier weeks weighted equally",
+      "inputs": "Joint score + Native market residual",
+      "label": "R01",
+      "model": "Price-conditioned disagreement calibration",
+      "selection": "Fixed registered method; current-season ranking is retrospective and selection-exposed.",
+      "smoothing": "Moderate smoothing",
+      "study": "Price and disagreement reliability continuation",
+      "training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+    },
+    {
+      "calibration": "Hierarchy, price conditioning, smoothing and recency follow the previously elected setting.",
+      "history": "Earlier-settled election",
+      "inputs": "Joint score + Native market residual + Optional line movement",
+      "label": "R02",
+      "model": "Earlier-week election of reliability policies",
+      "selection": "Fixed registered method; current-season ranking is retrospective and selection-exposed.",
+      "smoothing": "Hierarchy, price conditioning, smoothing and recency follow the previously elected setting.",
+      "study": "Price and disagreement reliability continuation",
+      "training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+    },
+    {
+      "calibration": "Joint disagreement contexts shrink toward earlier overall control reliability.",
+      "history": "recent earlier weeks emphasized",
+      "inputs": "Joint score + Native market residual",
+      "label": "R03",
+      "model": "Disagreement reliability calibration",
+      "selection": "Fixed registered method; current-season ranking is retrospective and selection-exposed.",
+      "smoothing": "Moderate smoothing",
+      "study": "Price and disagreement reliability continuation",
+      "training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+    },
+    {
+      "calibration": "Joint disagreement contexts shrink toward earlier overall control reliability.",
+      "history": "recent earlier weeks emphasized",
+      "inputs": "Joint score + Native market residual",
+      "label": "R04",
+      "model": "Disagreement reliability calibration",
+      "selection": "Fixed registered method; current-season ranking is retrospective and selection-exposed.",
+      "smoothing": "Stronger smoothing",
+      "study": "Price and disagreement reliability continuation",
+      "training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
+    },
+    {
+      "calibration": "Native price-strength contexts shrink toward the same disagreement pattern pooled across price regimes.",
+      "history": "all eligible earlier weeks weighted equally",
+      "inputs": "Joint score + Native market residual",
+      "label": "R05",
+      "model": "Price-conditioned disagreement calibration",
+      "selection": "Fixed registered method; current-season ranking is retrospective and selection-exposed.",
+      "smoothing": "Moderate smoothing",
+      "study": "Price and disagreement reliability continuation",
+      "training": "Only earlier weeks settled before the fixed decision clock; control fallback with insufficient history."
     }
   ]
 }

@@ -2144,71 +2144,71 @@ strict,T-15m exact,winner,6,5,Team-residual winner model,9,14,7
 strict,T-15m exact,winner,7,5,Team-residual winner model,10,14,10
 strict,T-15m exact,winner,8,5,Team-residual winner model,10,14,11
 strict,T-15m exact,winner,9,5,Team-residual winner model,14,15,14
-strict,T-1d,spread,1,1,Disagreement-calibrated weekly policy,8,16,8
-strict,T-1d,spread,10,1,Disagreement-calibrated weekly policy,10,14,7
-strict,T-1d,spread,11,1,Disagreement-calibrated weekly policy,6,12,5
-strict,T-1d,spread,12,1,Disagreement-calibrated weekly policy,11,16,12
-strict,T-1d,spread,13,1,Disagreement-calibrated weekly policy,8,13,9
-strict,T-1d,spread,2,1,Disagreement-calibrated weekly policy,8,16,8
-strict,T-1d,spread,3,1,Disagreement-calibrated weekly policy,7,15,7
-strict,T-1d,spread,4,1,Disagreement-calibrated weekly policy,11,15,4
-strict,T-1d,spread,5,1,Disagreement-calibrated weekly policy,8,14,8
-strict,T-1d,spread,6,1,Disagreement-calibrated weekly policy,9,13,6
-strict,T-1d,spread,7,1,Disagreement-calibrated weekly policy,9,14,9
-strict,T-1d,spread,8,1,Disagreement-calibrated weekly policy,9,13,7
-strict,T-1d,spread,9,1,Disagreement-calibrated weekly policy,10,14,7
-strict,T-1d,spread,1,2,Earlier-week election of disagreement policies,8,16,8
-strict,T-1d,spread,10,2,Earlier-week election of disagreement policies,10,14,7
-strict,T-1d,spread,11,2,Earlier-week election of disagreement policies,6,12,5
-strict,T-1d,spread,12,2,Earlier-week election of disagreement policies,11,16,12
-strict,T-1d,spread,13,2,Earlier-week election of disagreement policies,8,13,9
-strict,T-1d,spread,2,2,Earlier-week election of disagreement policies,8,16,8
-strict,T-1d,spread,3,2,Earlier-week election of disagreement policies,7,15,7
-strict,T-1d,spread,4,2,Earlier-week election of disagreement policies,11,15,4
-strict,T-1d,spread,5,2,Earlier-week election of disagreement policies,8,14,8
-strict,T-1d,spread,6,2,Earlier-week election of disagreement policies,9,13,6
-strict,T-1d,spread,7,2,Earlier-week election of disagreement policies,9,14,9
-strict,T-1d,spread,8,2,Earlier-week election of disagreement policies,7,13,7
-strict,T-1d,spread,9,2,Earlier-week election of disagreement policies,10,14,7
-strict,T-1d,spread,1,3,Disagreement-calibrated weekly policy,8,16,8
-strict,T-1d,spread,10,3,Disagreement-calibrated weekly policy,10,14,7
-strict,T-1d,spread,11,3,Disagreement-calibrated weekly policy,6,12,5
-strict,T-1d,spread,12,3,Disagreement-calibrated weekly policy,11,16,12
-strict,T-1d,spread,13,3,Disagreement-calibrated weekly policy,8,13,9
-strict,T-1d,spread,2,3,Disagreement-calibrated weekly policy,8,16,8
-strict,T-1d,spread,3,3,Disagreement-calibrated weekly policy,7,15,7
-strict,T-1d,spread,4,3,Disagreement-calibrated weekly policy,11,15,4
-strict,T-1d,spread,5,3,Disagreement-calibrated weekly policy,6,14,8
-strict,T-1d,spread,6,3,Disagreement-calibrated weekly policy,7,13,6
-strict,T-1d,spread,7,3,Disagreement-calibrated weekly policy,9,14,9
-strict,T-1d,spread,8,3,Disagreement-calibrated weekly policy,9,13,7
-strict,T-1d,spread,9,3,Disagreement-calibrated weekly policy,10,14,7
-strict,T-1d,spread,1,4,Disagreement-calibrated weekly policy,8,16,8
-strict,T-1d,spread,10,4,Disagreement-calibrated weekly policy,10,14,7
-strict,T-1d,spread,11,4,Disagreement-calibrated weekly policy,6,12,5
-strict,T-1d,spread,12,4,Disagreement-calibrated weekly policy,8,16,12
-strict,T-1d,spread,13,4,Disagreement-calibrated weekly policy,8,13,9
-strict,T-1d,spread,2,4,Disagreement-calibrated weekly policy,8,16,8
-strict,T-1d,spread,3,4,Disagreement-calibrated weekly policy,7,15,7
-strict,T-1d,spread,4,4,Disagreement-calibrated weekly policy,11,15,4
-strict,T-1d,spread,5,4,Disagreement-calibrated weekly policy,8,14,8
-strict,T-1d,spread,6,4,Disagreement-calibrated weekly policy,9,13,6
-strict,T-1d,spread,7,4,Disagreement-calibrated weekly policy,9,14,9
-strict,T-1d,spread,8,4,Disagreement-calibrated weekly policy,8,13,7
-strict,T-1d,spread,9,4,Disagreement-calibrated weekly policy,10,14,7
-strict,T-1d,spread,1,5,Disagreement-calibrated weekly policy,8,16,8
-strict,T-1d,spread,10,5,Disagreement-calibrated weekly policy,9,14,7
-strict,T-1d,spread,11,5,Disagreement-calibrated weekly policy,6,12,5
-strict,T-1d,spread,12,5,Disagreement-calibrated weekly policy,9,16,12
-strict,T-1d,spread,13,5,Disagreement-calibrated weekly policy,8,13,9
-strict,T-1d,spread,2,5,Disagreement-calibrated weekly policy,8,16,8
-strict,T-1d,spread,3,5,Disagreement-calibrated weekly policy,7,15,7
-strict,T-1d,spread,4,5,Disagreement-calibrated weekly policy,11,15,4
-strict,T-1d,spread,5,5,Disagreement-calibrated weekly policy,8,14,8
-strict,T-1d,spread,6,5,Disagreement-calibrated weekly policy,9,13,6
-strict,T-1d,spread,7,5,Disagreement-calibrated weekly policy,9,14,9
-strict,T-1d,spread,8,5,Disagreement-calibrated weekly policy,7,13,7
-strict,T-1d,spread,9,5,Disagreement-calibrated weekly policy,10,14,7
+strict,T-1d,spread,1,1,Weekly disagreement calibration · b30b7ca2,8,16,8
+strict,T-1d,spread,10,1,Weekly disagreement calibration · b30b7ca2,10,14,7
+strict,T-1d,spread,11,1,Weekly disagreement calibration · b30b7ca2,6,12,5
+strict,T-1d,spread,12,1,Weekly disagreement calibration · b30b7ca2,11,16,12
+strict,T-1d,spread,13,1,Weekly disagreement calibration · b30b7ca2,8,13,9
+strict,T-1d,spread,2,1,Weekly disagreement calibration · b30b7ca2,8,16,8
+strict,T-1d,spread,3,1,Weekly disagreement calibration · b30b7ca2,7,15,7
+strict,T-1d,spread,4,1,Weekly disagreement calibration · b30b7ca2,11,15,4
+strict,T-1d,spread,5,1,Weekly disagreement calibration · b30b7ca2,8,14,8
+strict,T-1d,spread,6,1,Weekly disagreement calibration · b30b7ca2,9,13,6
+strict,T-1d,spread,7,1,Weekly disagreement calibration · b30b7ca2,9,14,9
+strict,T-1d,spread,8,1,Weekly disagreement calibration · b30b7ca2,9,13,7
+strict,T-1d,spread,9,1,Weekly disagreement calibration · b30b7ca2,10,14,7
+strict,T-1d,spread,1,2,Price-conditioned disagreement calibration,8,16,8
+strict,T-1d,spread,10,2,Price-conditioned disagreement calibration,10,14,7
+strict,T-1d,spread,11,2,Price-conditioned disagreement calibration,6,12,5
+strict,T-1d,spread,12,2,Price-conditioned disagreement calibration,11,16,12
+strict,T-1d,spread,13,2,Price-conditioned disagreement calibration,8,13,9
+strict,T-1d,spread,2,2,Price-conditioned disagreement calibration,8,16,8
+strict,T-1d,spread,3,2,Price-conditioned disagreement calibration,7,15,7
+strict,T-1d,spread,4,2,Price-conditioned disagreement calibration,11,15,4
+strict,T-1d,spread,5,2,Price-conditioned disagreement calibration,8,14,8
+strict,T-1d,spread,6,2,Price-conditioned disagreement calibration,8,13,6
+strict,T-1d,spread,7,2,Price-conditioned disagreement calibration,9,14,9
+strict,T-1d,spread,8,2,Price-conditioned disagreement calibration,9,13,7
+strict,T-1d,spread,9,2,Price-conditioned disagreement calibration,10,14,7
+strict,T-1d,spread,1,3,Weekly disagreement calibration · 2b1faa8a,8,16,8
+strict,T-1d,spread,10,3,Weekly disagreement calibration · 2b1faa8a,10,14,7
+strict,T-1d,spread,11,3,Weekly disagreement calibration · 2b1faa8a,6,12,5
+strict,T-1d,spread,12,3,Weekly disagreement calibration · 2b1faa8a,11,16,12
+strict,T-1d,spread,13,3,Weekly disagreement calibration · 2b1faa8a,8,13,9
+strict,T-1d,spread,2,3,Weekly disagreement calibration · 2b1faa8a,8,16,8
+strict,T-1d,spread,3,3,Weekly disagreement calibration · 2b1faa8a,7,15,7
+strict,T-1d,spread,4,3,Weekly disagreement calibration · 2b1faa8a,11,15,4
+strict,T-1d,spread,5,3,Weekly disagreement calibration · 2b1faa8a,8,14,8
+strict,T-1d,spread,6,3,Weekly disagreement calibration · 2b1faa8a,9,13,6
+strict,T-1d,spread,7,3,Weekly disagreement calibration · 2b1faa8a,9,14,9
+strict,T-1d,spread,8,3,Weekly disagreement calibration · 2b1faa8a,7,13,7
+strict,T-1d,spread,9,3,Weekly disagreement calibration · 2b1faa8a,10,14,7
+strict,T-1d,spread,1,4,Disagreement reliability calibration,8,16,8
+strict,T-1d,spread,10,4,Disagreement reliability calibration,10,14,7
+strict,T-1d,spread,11,4,Disagreement reliability calibration,6,12,5
+strict,T-1d,spread,12,4,Disagreement reliability calibration,11,16,12
+strict,T-1d,spread,13,4,Disagreement reliability calibration,8,13,9
+strict,T-1d,spread,2,4,Disagreement reliability calibration,8,16,8
+strict,T-1d,spread,3,4,Disagreement reliability calibration,7,15,7
+strict,T-1d,spread,4,4,Disagreement reliability calibration,11,15,4
+strict,T-1d,spread,5,4,Disagreement reliability calibration,6,14,8
+strict,T-1d,spread,6,4,Disagreement reliability calibration,9,13,6
+strict,T-1d,spread,7,4,Disagreement reliability calibration,9,14,9
+strict,T-1d,spread,8,4,Disagreement reliability calibration,9,13,7
+strict,T-1d,spread,9,4,Disagreement reliability calibration,10,14,7
+strict,T-1d,spread,1,5,Earlier-week election of reliability policies,8,16,8
+strict,T-1d,spread,10,5,Earlier-week election of reliability policies,10,14,7
+strict,T-1d,spread,11,5,Earlier-week election of reliability policies,6,12,5
+strict,T-1d,spread,12,5,Earlier-week election of reliability policies,11,16,12
+strict,T-1d,spread,13,5,Earlier-week election of reliability policies,8,13,9
+strict,T-1d,spread,2,5,Earlier-week election of reliability policies,8,16,8
+strict,T-1d,spread,3,5,Earlier-week election of reliability policies,7,15,7
+strict,T-1d,spread,4,5,Earlier-week election of reliability policies,11,15,4
+strict,T-1d,spread,5,5,Earlier-week election of reliability policies,6,14,8
+strict,T-1d,spread,6,5,Earlier-week election of reliability policies,8,13,6
+strict,T-1d,spread,7,5,Earlier-week election of reliability policies,9,14,9
+strict,T-1d,spread,8,5,Earlier-week election of reliability policies,9,13,7
+strict,T-1d,spread,9,5,Earlier-week election of reliability policies,10,14,7
 strict,T-1d,total,1,1,N202 · archived forecast · alternate-line fallback,11,16,11
 strict,T-1d,total,10,1,N202 · archived forecast · alternate-line fallback,8,14,4
 strict,T-1d,total,11,1,N202 · archived forecast · alternate-line fallback,5,12,7
@@ -2534,71 +2534,71 @@ strict,T-1h,winner,6,5,Team-residual winner model,8,13,6
 strict,T-1h,winner,7,5,Team-residual winner model,7,14,10
 strict,T-1h,winner,8,5,Team-residual winner model,10,13,9
 strict,T-1h,winner,9,5,Team-residual winner model,12,14,13
-strict,T-5d,spread,1,1,Market residuals · team,7,16,7
-strict,T-5d,spread,10,1,Market residuals · team,8,13,5
-strict,T-5d,spread,11,1,Market residuals · team,5,12,4
-strict,T-5d,spread,12,1,Market residuals · team,8,15,7
-strict,T-5d,spread,13,1,Market residuals · team,10,13,4
-strict,T-5d,spread,2,1,Market residuals · team,8,15,8
-strict,T-5d,spread,3,1,Market residuals · team,9,15,7
-strict,T-5d,spread,4,1,Market residuals · team,10,15,5
-strict,T-5d,spread,5,1,Market residuals · team,4,13,9
-strict,T-5d,spread,6,1,Market residuals · team,6,13,4
-strict,T-5d,spread,7,1,Market residuals · team,7,14,8
-strict,T-5d,spread,8,1,Market residuals · team,10,13,6
-strict,T-5d,spread,9,1,Market residuals · team,8,14,7
-strict,T-5d,spread,1,2,Disagreement-calibrated weekly policy,7,16,7
-strict,T-5d,spread,10,2,Disagreement-calibrated weekly policy,8,13,5
-strict,T-5d,spread,11,2,Disagreement-calibrated weekly policy,8,12,4
-strict,T-5d,spread,12,2,Disagreement-calibrated weekly policy,9,15,7
-strict,T-5d,spread,13,2,Disagreement-calibrated weekly policy,8,13,4
-strict,T-5d,spread,2,2,Disagreement-calibrated weekly policy,8,15,8
-strict,T-5d,spread,3,2,Disagreement-calibrated weekly policy,7,15,7
-strict,T-5d,spread,4,2,Disagreement-calibrated weekly policy,10,15,5
-strict,T-5d,spread,5,2,Disagreement-calibrated weekly policy,4,13,9
-strict,T-5d,spread,6,2,Disagreement-calibrated weekly policy,9,13,4
-strict,T-5d,spread,7,2,Disagreement-calibrated weekly policy,7,14,8
-strict,T-5d,spread,8,2,Disagreement-calibrated weekly policy,6,13,6
-strict,T-5d,spread,9,2,Disagreement-calibrated weekly policy,9,14,7
-strict,T-5d,spread,1,3,Disagreement-calibrated weekly policy,7,16,7
-strict,T-5d,spread,10,3,Disagreement-calibrated weekly policy,10,13,5
-strict,T-5d,spread,11,3,Disagreement-calibrated weekly policy,9,12,4
-strict,T-5d,spread,12,3,Disagreement-calibrated weekly policy,9,15,7
-strict,T-5d,spread,13,3,Disagreement-calibrated weekly policy,8,13,4
-strict,T-5d,spread,2,3,Disagreement-calibrated weekly policy,8,15,8
-strict,T-5d,spread,3,3,Disagreement-calibrated weekly policy,7,15,7
-strict,T-5d,spread,4,3,Disagreement-calibrated weekly policy,10,15,5
-strict,T-5d,spread,5,3,Disagreement-calibrated weekly policy,4,13,9
-strict,T-5d,spread,6,3,Disagreement-calibrated weekly policy,6,13,4
-strict,T-5d,spread,7,3,Disagreement-calibrated weekly policy,7,14,8
-strict,T-5d,spread,8,3,Disagreement-calibrated weekly policy,6,13,6
-strict,T-5d,spread,9,3,Disagreement-calibrated weekly policy,9,14,7
-strict,T-5d,spread,1,4,Disagreement-calibrated weekly policy,7,16,7
-strict,T-5d,spread,10,4,Disagreement-calibrated weekly policy,8,13,5
-strict,T-5d,spread,11,4,Disagreement-calibrated weekly policy,9,12,4
-strict,T-5d,spread,12,4,Disagreement-calibrated weekly policy,9,15,7
-strict,T-5d,spread,13,4,Disagreement-calibrated weekly policy,8,13,4
-strict,T-5d,spread,2,4,Disagreement-calibrated weekly policy,8,15,8
-strict,T-5d,spread,3,4,Disagreement-calibrated weekly policy,7,15,7
-strict,T-5d,spread,4,4,Disagreement-calibrated weekly policy,10,15,5
-strict,T-5d,spread,5,4,Disagreement-calibrated weekly policy,4,13,9
-strict,T-5d,spread,6,4,Disagreement-calibrated weekly policy,9,13,4
-strict,T-5d,spread,7,4,Disagreement-calibrated weekly policy,7,14,8
-strict,T-5d,spread,8,4,Disagreement-calibrated weekly policy,7,13,6
-strict,T-5d,spread,9,4,Disagreement-calibrated weekly policy,7,14,7
-strict,T-5d,spread,1,5,Market residuals · league,7,16,7
-strict,T-5d,spread,10,5,Market residuals · league,6,13,5
-strict,T-5d,spread,11,5,Market residuals · league,8,12,4
-strict,T-5d,spread,12,5,Market residuals · league,8,15,7
-strict,T-5d,spread,13,5,Market residuals · league,5,13,4
-strict,T-5d,spread,2,5,Market residuals · league,8,15,8
-strict,T-5d,spread,3,5,Market residuals · league,10,15,7
-strict,T-5d,spread,4,5,Market residuals · league,11,15,5
-strict,T-5d,spread,5,5,Market residuals · league,9,13,9
-strict,T-5d,spread,6,5,Market residuals · league,7,13,4
-strict,T-5d,spread,7,5,Market residuals · league,7,14,8
-strict,T-5d,spread,8,5,Market residuals · league,7,13,6
-strict,T-5d,spread,9,5,Market residuals · league,6,14,7
+strict,T-5d,spread,1,1,Disagreement reliability calibration,7,16,7
+strict,T-5d,spread,10,1,Disagreement reliability calibration,8,13,5
+strict,T-5d,spread,11,1,Disagreement reliability calibration,8,12,4
+strict,T-5d,spread,12,1,Disagreement reliability calibration,8,15,7
+strict,T-5d,spread,13,1,Disagreement reliability calibration,9,13,4
+strict,T-5d,spread,2,1,Disagreement reliability calibration,8,15,8
+strict,T-5d,spread,3,1,Disagreement reliability calibration,7,15,7
+strict,T-5d,spread,4,1,Disagreement reliability calibration,10,15,5
+strict,T-5d,spread,5,1,Disagreement reliability calibration,4,13,9
+strict,T-5d,spread,6,1,Disagreement reliability calibration,9,13,4
+strict,T-5d,spread,7,1,Disagreement reliability calibration,7,14,8
+strict,T-5d,spread,8,1,Disagreement reliability calibration,7,13,6
+strict,T-5d,spread,9,1,Disagreement reliability calibration,9,14,7
+strict,T-5d,spread,1,2,Price-conditioned disagreement calibration,7,16,7
+strict,T-5d,spread,10,2,Price-conditioned disagreement calibration,8,13,5
+strict,T-5d,spread,11,2,Price-conditioned disagreement calibration,8,12,4
+strict,T-5d,spread,12,2,Price-conditioned disagreement calibration,10,15,7
+strict,T-5d,spread,13,2,Price-conditioned disagreement calibration,8,13,4
+strict,T-5d,spread,2,2,Price-conditioned disagreement calibration,8,15,8
+strict,T-5d,spread,3,2,Price-conditioned disagreement calibration,7,15,7
+strict,T-5d,spread,4,2,Price-conditioned disagreement calibration,10,15,5
+strict,T-5d,spread,5,2,Price-conditioned disagreement calibration,4,13,9
+strict,T-5d,spread,6,2,Price-conditioned disagreement calibration,9,13,4
+strict,T-5d,spread,7,2,Price-conditioned disagreement calibration,7,14,8
+strict,T-5d,spread,8,2,Price-conditioned disagreement calibration,6,13,6
+strict,T-5d,spread,9,2,Price-conditioned disagreement calibration,9,14,7
+strict,T-5d,spread,1,3,Market residuals · team,7,16,7
+strict,T-5d,spread,10,3,Market residuals · team,8,13,5
+strict,T-5d,spread,11,3,Market residuals · team,5,12,4
+strict,T-5d,spread,12,3,Market residuals · team,8,15,7
+strict,T-5d,spread,13,3,Market residuals · team,10,13,4
+strict,T-5d,spread,2,3,Market residuals · team,8,15,8
+strict,T-5d,spread,3,3,Market residuals · team,9,15,7
+strict,T-5d,spread,4,3,Market residuals · team,10,15,5
+strict,T-5d,spread,5,3,Market residuals · team,4,13,9
+strict,T-5d,spread,6,3,Market residuals · team,6,13,4
+strict,T-5d,spread,7,3,Market residuals · team,7,14,8
+strict,T-5d,spread,8,3,Market residuals · team,10,13,6
+strict,T-5d,spread,9,3,Market residuals · team,8,14,7
+strict,T-5d,spread,1,4,Weekly disagreement calibration · 106e2328,7,16,7
+strict,T-5d,spread,10,4,Weekly disagreement calibration · 106e2328,8,13,5
+strict,T-5d,spread,11,4,Weekly disagreement calibration · 106e2328,8,12,4
+strict,T-5d,spread,12,4,Weekly disagreement calibration · 106e2328,9,15,7
+strict,T-5d,spread,13,4,Weekly disagreement calibration · 106e2328,8,13,4
+strict,T-5d,spread,2,4,Weekly disagreement calibration · 106e2328,8,15,8
+strict,T-5d,spread,3,4,Weekly disagreement calibration · 106e2328,7,15,7
+strict,T-5d,spread,4,4,Weekly disagreement calibration · 106e2328,10,15,5
+strict,T-5d,spread,5,4,Weekly disagreement calibration · 106e2328,4,13,9
+strict,T-5d,spread,6,4,Weekly disagreement calibration · 106e2328,9,13,4
+strict,T-5d,spread,7,4,Weekly disagreement calibration · 106e2328,7,14,8
+strict,T-5d,spread,8,4,Weekly disagreement calibration · 106e2328,6,13,6
+strict,T-5d,spread,9,4,Weekly disagreement calibration · 106e2328,9,14,7
+strict,T-5d,spread,1,5,Weekly disagreement calibration · 101232ec,7,16,7
+strict,T-5d,spread,10,5,Weekly disagreement calibration · 101232ec,10,13,5
+strict,T-5d,spread,11,5,Weekly disagreement calibration · 101232ec,9,12,4
+strict,T-5d,spread,12,5,Weekly disagreement calibration · 101232ec,9,15,7
+strict,T-5d,spread,13,5,Weekly disagreement calibration · 101232ec,8,13,4
+strict,T-5d,spread,2,5,Weekly disagreement calibration · 101232ec,8,15,8
+strict,T-5d,spread,3,5,Weekly disagreement calibration · 101232ec,7,15,7
+strict,T-5d,spread,4,5,Weekly disagreement calibration · 101232ec,10,15,5
+strict,T-5d,spread,5,5,Weekly disagreement calibration · 101232ec,4,13,9
+strict,T-5d,spread,6,5,Weekly disagreement calibration · 101232ec,6,13,4
+strict,T-5d,spread,7,5,Weekly disagreement calibration · 101232ec,7,14,8
+strict,T-5d,spread,8,5,Weekly disagreement calibration · 101232ec,6,13,6
+strict,T-5d,spread,9,5,Weekly disagreement calibration · 101232ec,9,14,7
 strict,T-5d,total,1,1,Historical score analogues,12,16,10
 strict,T-5d,total,10,1,Historical score analogues,9,13,11
 strict,T-5d,total,11,1,Historical score analogues,6,12,8

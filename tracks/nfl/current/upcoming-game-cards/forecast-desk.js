@@ -28,15 +28,16 @@
   };
 
   function previewTicket(row) {
+    const five=row.validation_horizon==="T-5d", horizon=five?"Five-day":"One-day", early=new Date(row.issue_utc)<=new Date(row.target_utc);
     const box=make("section",null,"preview-ticket"), header=make("div",null,"preview-heading");
-    header.append(make("b","One-day spread preview"),make("span","Early issue","pill green"));
+    header.append(make("b",horizon+" spread preview"),make("span",early?"Before target":"After target","pill "+(early?"green":"amber")));
     const choice=make("div",null,"preview-choice");choice.append(make("strong",row.pick),make("span",row.pick_gross+"×"));
-    box.append(header,choice,make("p","New one-day policy · "+row.validation_correct+"/"+row.validation_graded+" historical; matched control "+row.matched_control_correct+"/"+row.validation_graded+".","small"));
+    box.append(header,choice,make("p",horizon+" reviewed policy · "+row.validation_correct+"/"+row.validation_graded+" historical; matched control "+row.matched_control_correct+"/"+row.validation_graded+".","small"));
     box.append(make("p","Issued "+time(row.issue_utc),"preview-clock"));
     const details=make("details");details.append(make("summary","Preview model, source and target clocks"));
     const info=make("div",null,"ticket-detail");
-    for(const [label,value] of [["Model",row.model_name],["Inputs","Joint-score and native-residual weekly choices; earlier-settled disagreement reliability"],["Estimate",(100*Number(row.model_probability)).toFixed(1)+"% · "+row.probability_basis],["Shorter-payout control",row.fixed_control],["Quote",time(row.quote_utc)],["Received",time(row.quote_available_utc)],["Quote disposition",row.quote_status],["Selected",time(row.selection_utc)],["One-day target",time(row.target_utc)],["Feature freeze",time(row.feature_freeze_utc)],["Earlier eligible settlements",row.prior_settled]]) info.append(make("span",label+" · "+value));
-    info.append(make("span","Early preview: issued before the one-day target. This is not an exact one-day quote or an independent settled grade."));
+    for(const [label,value] of [["Model",row.model_name],["Inputs","Joint-score and native-residual weekly choices; earlier-settled disagreement reliability"],["Estimate",(100*Number(row.model_probability)).toFixed(1)+"% · "+row.probability_basis],["Shorter-payout control",row.fixed_control],["Quote",time(row.quote_utc)],["Received",time(row.quote_available_utc)],["Quote disposition",row.quote_status],["Selected",time(row.selection_utc)],[horizon+" target",time(row.target_utc)],["Feature freeze",time(row.feature_freeze_utc)],["Earlier eligible settlements",row.prior_settled]]) info.append(make("span",label+" · "+value));
+    info.append(make("span",early?"Issued before the nominal target. This is not an exact-cutoff quote or an independently settled grade.":"Issued after the five-day target and before kickoff. This is a current application of the five-day model, not an on-time five-day observation. Independent settled grades: 0."));
     details.append(info);box.append(details);
     if(/retained|older|prior/i.test(row.quote_status)) box.append(make("p","New policy issue uses an earlier authenticated quote. "+row.quote_status,"retained-note"));
     return box;
@@ -53,13 +54,15 @@
     title.append(make("b",first.away),make("span","at"),make("b",first.home));
     card.append(top,title);
     const score = data.projections[first.game_id];
+    let archivedPoint = null;
     if (score) {
       const point = make("p", null, "point-score");
-      point.append(make("span","Archived point estimate · "),make("b",first.away+" "+Number(score.projected_away_points).toFixed(1)+" / "+first.home+" "+Number(score.projected_home_points).toFixed(1)));
-      card.append(point);
+      point.append(make("span","Archived score reference · "),make("b",first.away+" "+Number(score.projected_away_points).toFixed(1)+" / "+first.home+" "+Number(score.projected_home_points).toFixed(1)));
+      archivedPoint = point;
     }
     const tickets = make("div", null, "ticket-list"), details = make("details");
     details.append(make("summary","Models, estimates and original clocks"));
+    if (archivedPoint) details.append(archivedPoint);
     for (const market of markets) {
       const row = group.find(r=>r.market===market), line = make("div", null, "ticket-row");
       line.append(make("span",marketNames[market],"label"),make("strong",row?.pick||"No verified issue"),make("span",row?.gross ? row.gross+"×" : "—","price"));
@@ -83,6 +86,8 @@
     card.append(tickets,clocks,details);
     const preview=(data.previews||[]).find(r=>r.game_id===first.game_id);
     if(preview) card.append(previewTicket(preview));
+    const fivePreview=(data.five_day_previews||[]).find(r=>r.game_id===first.game_id);
+    if(fivePreview) card.append(previewTicket(fivePreview));
     if (score) {
       const note = make("p","Point-model issue · "+time(score.forecast_issued_utc),"card-clock");
       details.append(note);
@@ -109,7 +114,7 @@
       if (!matches.length) by("desk-picks").append(make("p","No matchups match these filters.","empty"));
       const picks = matches.reduce((s,g)=>s+g.issues.length,0);
       const previews=(data.previews||[]).filter(r=>matches.some(g=>g.fixture.game_id===r.game_id)).length;
-      by("pick-count").textContent=matches.length+(matches.length===1?" game · ":" games · ")+picks+(picks===1?" current pick":" current picks")+(previews?" + "+previews+" one-day preview"+(previews===1?"":"s"):"");
+      by("pick-count").textContent=matches.length+(matches.length===1?" game · ":" games · ")+picks+(picks===1?" current pick":" current picks")+(previews?" + "+previews+" one-day preview"+(previews===1?"":"s"):"")+((data.five_day_previews||[]).length?" + "+(data.five_day_previews||[]).filter(r=>matches.some(g=>g.fixture.game_id===r.game_id)).length+" five-day model previews":"");
     }
     by("desk-day").addEventListener("change",render);
     by("desk-search").addEventListener("input",render);

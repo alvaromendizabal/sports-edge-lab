@@ -1,0 +1,1051 @@
+population,deadline,market,candidate,correct,graded,accuracy,control_correct,gains_vs_incumbent,losses_vs_incumbent,model_only,control_only,independent_graded
+nearest,T-15m,spread,Disagreement reliability calibration · 57e3e392,93,193,0.48186528,100,31,54,15,22,0
+nearest,T-15m,spread,Hierarchical disagreement calibration · f956a1fb,94,193,0.48704663,100,31,53,17,23,0
+nearest,T-15m,spread,Price-conditioned disagreement calibration · 6d62b070,94,193,0.48704663,100,31,53,17,23,0
+nearest,T-15m,spread,Disagreement reliability calibration · c67143c5,100,193,0.51813472,100,35,51,23,23,0
+nearest,T-15m,spread,Hierarchical disagreement calibration · 6ce3a856,98,193,0.50777202,100,35,53,26,28,0
+nearest,T-15m,spread,Price-conditioned disagreement calibration · 56d1fe36,99,193,0.51295337,100,35,52,28,29,0
+nearest,T-15m,spread,Disagreement reliability calibration · 0dd427f3,91,193,0.47150259,100,28,53,10,19,0
+nearest,T-15m,spread,Hierarchical disagreement calibration · e9740f87,94,193,0.48704663,100,30,52,14,20,0
+nearest,T-15m,spread,Price-conditioned disagreement calibration · eed51f39,93,193,0.48186528,100,31,54,15,22,0
+nearest,T-15m,spread,Disagreement reliability calibration · daf7287d,91,193,0.47150259,100,28,53,13,22,0
+nearest,T-15m,spread,Hierarchical disagreement calibration · 9851e409,97,193,0.50259067,100,32,51,20,23,0
+nearest,T-15m,spread,Price-conditioned disagreement calibration · 4f1d1012,98,193,0.50777202,100,33,51,22,24,0
+nearest,T-15m,spread,Disagreement reliability calibration · 857580fa,100,193,0.51813472,100,33,49,16,16,0
+nearest,T-15m,spread,Hierarchical disagreement calibration · 58c10cc0,100,193,0.51813472,100,33,49,16,16,0
+nearest,T-15m,spread,Price-conditioned disagreement calibration · cea79a02,98,193,0.50777202,100,34,52,17,19,0
+nearest,T-15m,spread,Disagreement reliability calibration · d65c33ed,107,193,0.55440415,100,36,45,29,22,0
+nearest,T-15m,spread,Hierarchical disagreement calibration · 74cae969,105,193,0.54404145,100,36,47,31,26,0
+nearest,T-15m,spread,Price-conditioned disagreement calibration · 9cf454d6,106,193,0.5492228,100,37,47,31,25,0
+nearest,T-15m,spread,Disagreement reliability calibration · 7eb7194a,100,193,0.51813472,100,32,48,12,12,0
+nearest,T-15m,spread,Hierarchical disagreement calibration · f7c50349,101,193,0.52331606,100,33,48,14,13,0
+nearest,T-15m,spread,Price-conditioned disagreement calibration · 07c6d81c,97,193,0.50259067,100,34,53,15,18,0
+nearest,T-15m,spread,Disagreement reliability calibration · 5036bd91,103,193,0.53367876,100,35,48,21,18,0
+nearest,T-15m,spread,Hierarchical disagreement calibration · 4765b23d,101,193,0.52331606,100,36,51,24,23,0
+nearest,T-15m,spread,Price-conditioned disagreement calibration · e1df3f6b,102,193,0.52849741,100,36,50,26,24,0
+nearest,T-15m,spread,Earlier-week election of reliability policies · 10fb97b4,102,193,0.52849741,100,36,50,25,23,0
+nearest,T-15m,total,Disagreement reliability calibration · 57e3e392,91,193,0.47150259,101,27,58,29,39,0
+nearest,T-15m,total,Hierarchical disagreement calibration · f956a1fb,97,193,0.50259067,101,27,52,30,34,0
+nearest,T-15m,total,Price-conditioned disagreement calibration · 6d62b070,100,193,0.51813472,101,30,52,33,34,0
+nearest,T-15m,total,Disagreement reliability calibration · c67143c5,104,193,0.5388601,101,31,49,37,34,0
+nearest,T-15m,total,Hierarchical disagreement calibration · 6ce3a856,102,193,0.52849741,101,29,49,37,36,0
+nearest,T-15m,total,Price-conditioned disagreement calibration · 56d1fe36,102,193,0.52849741,101,29,49,37,36,0
+nearest,T-15m,total,Disagreement reliability calibration · 0dd427f3,86,193,0.44559585,101,28,64,23,38,0
+nearest,T-15m,total,Hierarchical disagreement calibration · e9740f87,85,193,0.44041451,101,28,65,19,35,0
+nearest,T-15m,total,Price-conditioned disagreement calibration · eed51f39,90,193,0.46632124,101,27,59,23,34,0
+nearest,T-15m,total,Disagreement reliability calibration · daf7287d,93,193,0.48186528,101,28,57,20,28,0
+nearest,T-15m,total,Hierarchical disagreement calibration · 9851e409,96,193,0.49740933,101,27,53,28,33,0
+nearest,T-15m,total,Price-conditioned disagreement calibration · 4f1d1012,102,193,0.52849741,101,29,49,35,34,0
+nearest,T-15m,total,Disagreement reliability calibration · 857580fa,90,193,0.46632124,101,27,59,24,35,0
+nearest,T-15m,total,Hierarchical disagreement calibration · 58c10cc0,98,193,0.50777202,101,27,51,33,36,0
+nearest,T-15m,total,Price-conditioned disagreement calibration · cea79a02,98,193,0.50777202,101,27,51,33,36,0
+nearest,T-15m,total,Disagreement reliability calibration · d65c33ed,100,193,0.51813472,101,28,50,36,37,0
+nearest,T-15m,total,Hierarchical disagreement calibration · 74cae969,98,193,0.50777202,101,25,49,37,40,0
+nearest,T-15m,total,Price-conditioned disagreement calibration · 9cf454d6,98,193,0.50777202,101,25,49,37,40,0
+nearest,T-15m,total,Disagreement reliability calibration · 7eb7194a,90,193,0.46632124,101,27,59,24,35,0
+nearest,T-15m,total,Hierarchical disagreement calibration · f7c50349,95,193,0.49222798,101,26,53,25,31,0
+nearest,T-15m,total,Price-conditioned disagreement calibration · 07c6d81c,95,193,0.49222798,101,26,53,25,31,0
+nearest,T-15m,total,Disagreement reliability calibration · 5036bd91,98,193,0.50777202,101,29,53,28,31,0
+nearest,T-15m,total,Hierarchical disagreement calibration · 4765b23d,99,193,0.51295337,101,24,47,35,37,0
+nearest,T-15m,total,Price-conditioned disagreement calibration · e1df3f6b,98,193,0.50777202,101,25,49,37,40,0
+nearest,T-15m,total,Earlier-week election of reliability policies · 10fb97b4,98,193,0.50777202,101,29,53,39,42,0
+nearest,T-15m,winner,Disagreement reliability calibration · 57e3e392,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Hierarchical disagreement calibration · f956a1fb,129,192,0.671875,130,3,13,1,2,0
+nearest,T-15m,winner,Price-conditioned disagreement calibration · 6d62b070,130,192,0.67708333,130,4,13,2,2,0
+nearest,T-15m,winner,Disagreement reliability calibration · c67143c5,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Hierarchical disagreement calibration · 6ce3a856,129,192,0.671875,130,3,13,1,2,0
+nearest,T-15m,winner,Price-conditioned disagreement calibration · 56d1fe36,128,192,0.66666667,130,3,14,1,3,0
+nearest,T-15m,winner,Disagreement reliability calibration · 0dd427f3,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Hierarchical disagreement calibration · e9740f87,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Price-conditioned disagreement calibration · eed51f39,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Disagreement reliability calibration · daf7287d,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Hierarchical disagreement calibration · 9851e409,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Price-conditioned disagreement calibration · 4f1d1012,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Disagreement reliability calibration · 857580fa,129,192,0.671875,130,2,12,0,1,0
+nearest,T-15m,winner,Hierarchical disagreement calibration · 58c10cc0,126,192,0.65625,130,4,17,2,6,0
+nearest,T-15m,winner,Price-conditioned disagreement calibration · cea79a02,129,192,0.671875,130,7,17,5,6,0
+nearest,T-15m,winner,Disagreement reliability calibration · d65c33ed,129,192,0.671875,130,2,12,0,1,0
+nearest,T-15m,winner,Hierarchical disagreement calibration · 74cae969,126,192,0.65625,130,5,18,3,7,0
+nearest,T-15m,winner,Price-conditioned disagreement calibration · 9cf454d6,126,192,0.65625,130,5,18,3,7,0
+nearest,T-15m,winner,Disagreement reliability calibration · 7eb7194a,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Hierarchical disagreement calibration · f7c50349,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Price-conditioned disagreement calibration · 07c6d81c,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Disagreement reliability calibration · 5036bd91,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Hierarchical disagreement calibration · 4765b23d,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Price-conditioned disagreement calibration · e1df3f6b,130,192,0.67708333,130,2,11,0,0,0
+nearest,T-15m,winner,Earlier-week election of reliability policies · 10fb97b4,127,192,0.66145833,130,4,16,2,5,0
+nearest,T-1d,spread,Disagreement reliability calibration · 57e3e392,95,193,0.49222798,99,45,60,44,48,0
+nearest,T-1d,spread,Hierarchical disagreement calibration · f956a1fb,92,193,0.47668394,99,43,61,38,45,0
+nearest,T-1d,spread,Price-conditioned disagreement calibration · 6d62b070,95,193,0.49222798,99,45,60,43,47,0
+nearest,T-1d,spread,Disagreement reliability calibration · c67143c5,94,193,0.48704663,99,41,57,47,52,0
+nearest,T-1d,spread,Hierarchical disagreement calibration · 6ce3a856,95,193,0.49222798,99,41,56,48,52,0
+nearest,T-1d,spread,Price-conditioned disagreement calibration · 56d1fe36,93,193,0.48186528,99,42,59,46,52,0
+nearest,T-1d,spread,Disagreement reliability calibration · 0dd427f3,92,193,0.47668394,99,41,59,48,55,0
+nearest,T-1d,spread,Hierarchical disagreement calibration · e9740f87,96,193,0.49740933,99,42,56,47,50,0
+nearest,T-1d,spread,Price-conditioned disagreement calibration · eed51f39,95,193,0.49222798,99,46,61,43,47,0
+nearest,T-1d,spread,Disagreement reliability calibration · daf7287d,95,193,0.49222798,99,42,57,46,50,0
+nearest,T-1d,spread,Hierarchical disagreement calibration · 9851e409,94,193,0.48704663,99,40,56,46,51,0
+nearest,T-1d,spread,Price-conditioned disagreement calibration · 4f1d1012,94,193,0.48704663,99,41,57,47,52,0
+nearest,T-1d,spread,Disagreement reliability calibration · 857580fa,100,193,0.51813472,99,47,57,50,49,0
+nearest,T-1d,spread,Hierarchical disagreement calibration · 58c10cc0,95,193,0.49222798,99,46,61,43,47,0
+nearest,T-1d,spread,Price-conditioned disagreement calibration · cea79a02,100,193,0.51813472,99,48,58,49,48,0
+nearest,T-1d,spread,Disagreement reliability calibration · d65c33ed,95,193,0.49222798,99,42,57,53,57,0
+nearest,T-1d,spread,Hierarchical disagreement calibration · 74cae969,90,193,0.46632124,99,42,62,48,57,0
+nearest,T-1d,spread,Price-conditioned disagreement calibration · 9cf454d6,98,193,0.50777202,99,46,58,51,52,0
+nearest,T-1d,spread,Disagreement reliability calibration · 7eb7194a,99,193,0.51295337,99,45,56,53,53,0
+nearest,T-1d,spread,Hierarchical disagreement calibration · f7c50349,92,193,0.47668394,99,45,63,47,54,0
+nearest,T-1d,spread,Price-conditioned disagreement calibration · 07c6d81c,100,193,0.51813472,99,48,58,49,48,0
+nearest,T-1d,spread,Disagreement reliability calibration · 5036bd91,96,193,0.49740933,99,43,57,54,57,0
+nearest,T-1d,spread,Hierarchical disagreement calibration · 4765b23d,88,193,0.45595855,99,43,65,49,60,0
+nearest,T-1d,spread,Price-conditioned disagreement calibration · e1df3f6b,94,193,0.48704663,99,42,58,52,57,0
+nearest,T-1d,spread,Earlier-week election of reliability policies · 10fb97b4,92,193,0.47668394,99,44,62,47,54,0
+nearest,T-1d,total,Disagreement reliability calibration · 57e3e392,100,193,0.51813472,94,25,47,47,41,0
+nearest,T-1d,total,Hierarchical disagreement calibration · f956a1fb,100,193,0.51813472,94,24,46,46,40,0
+nearest,T-1d,total,Price-conditioned disagreement calibration · 6d62b070,99,193,0.51295337,94,24,47,45,40,0
+nearest,T-1d,total,Disagreement reliability calibration · c67143c5,98,193,0.50777202,94,27,51,42,38,0
+nearest,T-1d,total,Hierarchical disagreement calibration · 6ce3a856,97,193,0.50259067,94,23,48,43,40,0
+nearest,T-1d,total,Price-conditioned disagreement calibration · 56d1fe36,93,193,0.48186528,94,21,50,39,40,0
+nearest,T-1d,total,Disagreement reliability calibration · 0dd427f3,103,193,0.53367876,94,32,51,41,32,0
+nearest,T-1d,total,Hierarchical disagreement calibration · e9740f87,102,193,0.52849741,94,29,49,43,35,0
+nearest,T-1d,total,Price-conditioned disagreement calibration · eed51f39,104,193,0.5388601,94,25,43,52,42,0
+nearest,T-1d,total,Disagreement reliability calibration · daf7287d,105,193,0.54404145,94,34,51,43,32,0
+nearest,T-1d,total,Hierarchical disagreement calibration · 9851e409,102,193,0.52849741,94,27,47,47,39,0
+nearest,T-1d,total,Price-conditioned disagreement calibration · 4f1d1012,103,193,0.53367876,94,27,46,48,39,0
+nearest,T-1d,total,Disagreement reliability calibration · 857580fa,102,193,0.52849741,94,20,40,43,35,0
+nearest,T-1d,total,Hierarchical disagreement calibration · 58c10cc0,102,193,0.52849741,94,20,40,43,35,0
+nearest,T-1d,total,Price-conditioned disagreement calibration · cea79a02,99,193,0.51295337,94,20,43,41,36,0
+nearest,T-1d,total,Disagreement reliability calibration · d65c33ed,98,193,0.50777202,94,22,46,36,32,0
+nearest,T-1d,total,Hierarchical disagreement calibration · 74cae969,97,193,0.50259067,94,19,44,38,35,0
+nearest,T-1d,total,Price-conditioned disagreement calibration · 9cf454d6,93,193,0.48186528,94,19,48,35,36,0
+nearest,T-1d,total,Disagreement reliability calibration · 7eb7194a,100,193,0.51813472,94,25,47,30,24,0
+nearest,T-1d,total,Hierarchical disagreement calibration · f7c50349,101,193,0.52331606,94,22,43,38,31,0
+nearest,T-1d,total,Price-conditioned disagreement calibration · 07c6d81c,102,193,0.52849741,94,20,40,43,35,0
+nearest,T-1d,total,Disagreement reliability calibration · 5036bd91,96,193,0.49740933,94,27,53,23,21,0
+nearest,T-1d,total,Hierarchical disagreement calibration · 4765b23d,102,193,0.52849741,94,23,43,41,33,0
+nearest,T-1d,total,Price-conditioned disagreement calibration · e1df3f6b,99,193,0.51295337,94,22,45,37,32,0
+nearest,T-1d,total,Earlier-week election of reliability policies · 10fb97b4,101,193,0.52331606,94,24,45,49,42,0
+nearest,T-1d,winner,Disagreement reliability calibration · 57e3e392,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Hierarchical disagreement calibration · f956a1fb,127,192,0.66145833,129,14,22,1,3,0
+nearest,T-1d,winner,Price-conditioned disagreement calibration · 6d62b070,127,192,0.66145833,129,14,22,1,3,0
+nearest,T-1d,winner,Disagreement reliability calibration · c67143c5,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Hierarchical disagreement calibration · 6ce3a856,127,192,0.66145833,129,14,22,1,3,0
+nearest,T-1d,winner,Price-conditioned disagreement calibration · 56d1fe36,127,192,0.66145833,129,14,22,1,3,0
+nearest,T-1d,winner,Disagreement reliability calibration · 0dd427f3,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Hierarchical disagreement calibration · e9740f87,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Price-conditioned disagreement calibration · eed51f39,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Disagreement reliability calibration · daf7287d,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Hierarchical disagreement calibration · 9851e409,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Price-conditioned disagreement calibration · 4f1d1012,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Disagreement reliability calibration · 857580fa,127,192,0.66145833,129,14,22,1,3,0
+nearest,T-1d,winner,Hierarchical disagreement calibration · 58c10cc0,127,192,0.66145833,129,14,22,1,3,0
+nearest,T-1d,winner,Price-conditioned disagreement calibration · cea79a02,127,192,0.66145833,129,14,22,1,3,0
+nearest,T-1d,winner,Disagreement reliability calibration · d65c33ed,127,192,0.66145833,129,14,22,1,3,0
+nearest,T-1d,winner,Hierarchical disagreement calibration · 74cae969,127,192,0.66145833,129,14,22,1,3,0
+nearest,T-1d,winner,Price-conditioned disagreement calibration · 9cf454d6,127,192,0.66145833,129,14,22,1,3,0
+nearest,T-1d,winner,Disagreement reliability calibration · 7eb7194a,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Hierarchical disagreement calibration · f7c50349,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Price-conditioned disagreement calibration · 07c6d81c,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Disagreement reliability calibration · 5036bd91,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Hierarchical disagreement calibration · 4765b23d,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Price-conditioned disagreement calibration · e1df3f6b,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1d,winner,Earlier-week election of reliability policies · 10fb97b4,129,192,0.671875,129,13,19,0,0,0
+nearest,T-1h,spread,Disagreement reliability calibration · 57e3e392,105,193,0.54404145,109,17,34,14,18,0
+nearest,T-1h,spread,Hierarchical disagreement calibration · f956a1fb,102,193,0.52849741,109,17,37,14,21,0
+nearest,T-1h,spread,Price-conditioned disagreement calibration · 6d62b070,100,193,0.51813472,109,20,42,18,27,0
+nearest,T-1h,spread,Disagreement reliability calibration · c67143c5,102,193,0.52849741,109,14,34,11,18,0
+nearest,T-1h,spread,Hierarchical disagreement calibration · 6ce3a856,104,193,0.5388601,109,16,34,14,19,0
+nearest,T-1h,spread,Price-conditioned disagreement calibration · 56d1fe36,99,193,0.51295337,109,22,45,22,32,0
+nearest,T-1h,spread,Disagreement reliability calibration · 0dd427f3,103,193,0.53367876,109,12,31,8,14,0
+nearest,T-1h,spread,Hierarchical disagreement calibration · e9740f87,106,193,0.5492228,109,15,31,12,15,0
+nearest,T-1h,spread,Price-conditioned disagreement calibration · eed51f39,103,193,0.53367876,109,16,35,14,20,0
+nearest,T-1h,spread,Disagreement reliability calibration · daf7287d,102,193,0.52849741,109,11,31,8,15,0
+nearest,T-1h,spread,Hierarchical disagreement calibration · 9851e409,104,193,0.5388601,109,14,32,11,16,0
+nearest,T-1h,spread,Price-conditioned disagreement calibration · 4f1d1012,106,193,0.5492228,109,15,31,13,16,0
+nearest,T-1h,spread,Disagreement reliability calibration · 857580fa,110,193,0.56994819,109,12,24,9,8,0
+nearest,T-1h,spread,Hierarchical disagreement calibration · 58c10cc0,107,193,0.55440415,109,12,27,9,11,0
+nearest,T-1h,spread,Price-conditioned disagreement calibration · cea79a02,103,193,0.53367876,109,15,34,13,19,0
+nearest,T-1h,spread,Disagreement reliability calibration · d65c33ed,108,193,0.55958549,109,10,24,8,9,0
+nearest,T-1h,spread,Hierarchical disagreement calibration · 74cae969,109,193,0.56476684,109,11,24,10,10,0
+nearest,T-1h,spread,Price-conditioned disagreement calibration · 9cf454d6,107,193,0.55440415,109,16,31,15,17,0
+nearest,T-1h,spread,Disagreement reliability calibration · 7eb7194a,109,193,0.56476684,109,8,21,4,4,0
+nearest,T-1h,spread,Hierarchical disagreement calibration · f7c50349,112,193,0.58031088,109,12,22,9,6,0
+nearest,T-1h,spread,Price-conditioned disagreement calibration · 07c6d81c,107,193,0.55440415,109,11,26,9,11,0
+nearest,T-1h,spread,Disagreement reliability calibration · 5036bd91,105,193,0.54404145,109,5,22,2,6,0
+nearest,T-1h,spread,Hierarchical disagreement calibration · 4765b23d,107,193,0.55440415,109,8,23,5,7,0
+nearest,T-1h,spread,Price-conditioned disagreement calibration · e1df3f6b,109,193,0.56476684,109,10,23,8,8,0
+nearest,T-1h,spread,Earlier-week election of reliability policies · 10fb97b4,106,193,0.5492228,109,18,34,15,18,0
+nearest,T-1h,total,Disagreement reliability calibration · 57e3e392,97,193,0.50259067,109,23,48,20,32,0
+nearest,T-1h,total,Hierarchical disagreement calibration · f956a1fb,99,193,0.51295337,109,33,56,27,37,0
+nearest,T-1h,total,Price-conditioned disagreement calibration · 6d62b070,97,193,0.50259067,109,24,49,21,33,0
+nearest,T-1h,total,Disagreement reliability calibration · c67143c5,97,193,0.50259067,109,20,45,15,27,0
+nearest,T-1h,total,Hierarchical disagreement calibration · 6ce3a856,97,193,0.50259067,109,21,46,17,29,0
+nearest,T-1h,total,Price-conditioned disagreement calibration · 56d1fe36,98,193,0.50777202,109,26,50,25,36,0
+nearest,T-1h,total,Disagreement reliability calibration · 0dd427f3,98,193,0.50777202,109,20,44,9,20,0
+nearest,T-1h,total,Hierarchical disagreement calibration · e9740f87,99,193,0.51295337,109,18,41,7,17,0
+nearest,T-1h,total,Price-conditioned disagreement calibration · eed51f39,98,193,0.50777202,109,24,48,15,26,0
+nearest,T-1h,total,Disagreement reliability calibration · daf7287d,97,193,0.50259067,109,18,43,9,21,0
+nearest,T-1h,total,Hierarchical disagreement calibration · 9851e409,99,193,0.51295337,109,21,44,12,22,0
+nearest,T-1h,total,Price-conditioned disagreement calibration · 4f1d1012,98,193,0.50777202,109,24,48,19,30,0
+nearest,T-1h,total,Disagreement reliability calibration · 857580fa,99,193,0.51295337,109,20,43,13,23,0
+nearest,T-1h,total,Hierarchical disagreement calibration · 58c10cc0,99,193,0.51295337,109,20,43,13,23,0
+nearest,T-1h,total,Price-conditioned disagreement calibration · cea79a02,96,193,0.49740933,109,26,52,17,30,0
+nearest,T-1h,total,Disagreement reliability calibration · d65c33ed,100,193,0.51813472,109,20,42,16,25,0
+nearest,T-1h,total,Hierarchical disagreement calibration · 74cae969,100,193,0.51813472,109,21,43,17,26,0
+nearest,T-1h,total,Price-conditioned disagreement calibration · 9cf454d6,100,193,0.51813472,109,27,49,22,31,0
+nearest,T-1h,total,Disagreement reliability calibration · 7eb7194a,100,193,0.51813472,109,19,41,7,16,0
+nearest,T-1h,total,Hierarchical disagreement calibration · f7c50349,99,193,0.51295337,109,18,41,7,17,0
+nearest,T-1h,total,Price-conditioned disagreement calibration · 07c6d81c,95,193,0.49222798,109,19,46,9,23,0
+nearest,T-1h,total,Disagreement reliability calibration · 5036bd91,104,193,0.5388601,109,19,37,4,9,0
+nearest,T-1h,total,Hierarchical disagreement calibration · 4765b23d,98,193,0.50777202,109,20,44,11,22,0
+nearest,T-1h,total,Price-conditioned disagreement calibration · e1df3f6b,97,193,0.50259067,109,20,45,12,24,0
+nearest,T-1h,total,Earlier-week election of reliability policies · 10fb97b4,95,193,0.49222798,109,21,48,13,27,0
+nearest,T-1h,winner,Disagreement reliability calibration · 57e3e392,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Hierarchical disagreement calibration · f956a1fb,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Price-conditioned disagreement calibration · 6d62b070,126,192,0.65625,128,14,24,0,2,0
+nearest,T-1h,winner,Disagreement reliability calibration · c67143c5,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Hierarchical disagreement calibration · 6ce3a856,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Price-conditioned disagreement calibration · 56d1fe36,126,192,0.65625,128,14,24,0,2,0
+nearest,T-1h,winner,Disagreement reliability calibration · 0dd427f3,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Hierarchical disagreement calibration · e9740f87,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Price-conditioned disagreement calibration · eed51f39,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Disagreement reliability calibration · daf7287d,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Hierarchical disagreement calibration · 9851e409,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Price-conditioned disagreement calibration · 4f1d1012,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Disagreement reliability calibration · 857580fa,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Hierarchical disagreement calibration · 58c10cc0,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Price-conditioned disagreement calibration · cea79a02,127,192,0.66145833,128,14,23,1,2,0
+nearest,T-1h,winner,Disagreement reliability calibration · d65c33ed,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Hierarchical disagreement calibration · 74cae969,125,192,0.65104167,128,14,25,1,4,0
+nearest,T-1h,winner,Price-conditioned disagreement calibration · 9cf454d6,125,192,0.65104167,128,14,25,1,4,0
+nearest,T-1h,winner,Disagreement reliability calibration · 7eb7194a,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Hierarchical disagreement calibration · f7c50349,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Price-conditioned disagreement calibration · 07c6d81c,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Disagreement reliability calibration · 5036bd91,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Hierarchical disagreement calibration · 4765b23d,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Price-conditioned disagreement calibration · e1df3f6b,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-1h,winner,Earlier-week election of reliability policies · 10fb97b4,128,192,0.66666667,128,14,22,0,0,0
+nearest,T-5d,spread,Disagreement reliability calibration · 57e3e392,99,193,0.51295337,90,38,50,73,64,0
+nearest,T-5d,spread,Hierarchical disagreement calibration · f956a1fb,101,193,0.52331606,90,38,48,73,62,0
+nearest,T-5d,spread,Price-conditioned disagreement calibration · 6d62b070,105,193,0.54404145,90,38,44,73,58,0
+nearest,T-5d,spread,Disagreement reliability calibration · c67143c5,99,193,0.51295337,90,38,50,73,64,0
+nearest,T-5d,spread,Hierarchical disagreement calibration · 6ce3a856,101,193,0.52331606,90,38,48,73,62,0
+nearest,T-5d,spread,Price-conditioned disagreement calibration · 56d1fe36,105,193,0.54404145,90,38,44,73,58,0
+nearest,T-5d,spread,Disagreement reliability calibration · 0dd427f3,98,193,0.50777202,90,36,49,74,66,0
+nearest,T-5d,spread,Hierarchical disagreement calibration · e9740f87,98,193,0.50777202,90,36,49,74,66,0
+nearest,T-5d,spread,Price-conditioned disagreement calibration · eed51f39,98,193,0.50777202,90,37,50,73,65,0
+nearest,T-5d,spread,Disagreement reliability calibration · daf7287d,98,193,0.50777202,90,36,49,74,66,0
+nearest,T-5d,spread,Hierarchical disagreement calibration · 9851e409,98,193,0.50777202,90,36,49,74,66,0
+nearest,T-5d,spread,Price-conditioned disagreement calibration · 4f1d1012,99,193,0.51295337,90,38,50,73,64,0
+nearest,T-5d,spread,Disagreement reliability calibration · 857580fa,101,193,0.52331606,90,37,47,74,63,0
+nearest,T-5d,spread,Hierarchical disagreement calibration · 58c10cc0,101,193,0.52331606,90,37,47,74,63,0
+nearest,T-5d,spread,Price-conditioned disagreement calibration · cea79a02,105,193,0.54404145,90,36,42,73,58,0
+nearest,T-5d,spread,Disagreement reliability calibration · d65c33ed,101,193,0.52331606,90,37,47,74,63,0
+nearest,T-5d,spread,Hierarchical disagreement calibration · 74cae969,101,193,0.52331606,90,37,47,74,63,0
+nearest,T-5d,spread,Price-conditioned disagreement calibration · 9cf454d6,105,193,0.54404145,90,36,42,73,58,0
+nearest,T-5d,spread,Disagreement reliability calibration · 7eb7194a,98,193,0.50777202,90,36,49,74,66,0
+nearest,T-5d,spread,Hierarchical disagreement calibration · f7c50349,98,193,0.50777202,90,36,49,74,66,0
+nearest,T-5d,spread,Price-conditioned disagreement calibration · 07c6d81c,102,193,0.52849741,90,37,46,74,62,0
+nearest,T-5d,spread,Disagreement reliability calibration · 5036bd91,98,193,0.50777202,90,36,49,74,66,0
+nearest,T-5d,spread,Hierarchical disagreement calibration · 4765b23d,98,193,0.50777202,90,36,49,74,66,0
+nearest,T-5d,spread,Price-conditioned disagreement calibration · e1df3f6b,102,193,0.52849741,90,37,46,74,62,0
+nearest,T-5d,spread,Earlier-week election of reliability policies · 10fb97b4,104,193,0.5388601,90,38,45,73,59,0
+nearest,T-5d,total,Disagreement reliability calibration · 57e3e392,86,193,0.44559585,98,22,52,33,45,0
+nearest,T-5d,total,Hierarchical disagreement calibration · f956a1fb,86,193,0.44559585,98,23,53,32,44,0
+nearest,T-5d,total,Price-conditioned disagreement calibration · 6d62b070,86,193,0.44559585,98,21,51,25,37,0
+nearest,T-5d,total,Disagreement reliability calibration · c67143c5,86,193,0.44559585,98,22,52,33,45,0
+nearest,T-5d,total,Hierarchical disagreement calibration · 6ce3a856,87,193,0.4507772,98,25,54,35,46,0
+nearest,T-5d,total,Price-conditioned disagreement calibration · 56d1fe36,87,193,0.4507772,98,23,52,28,39,0
+nearest,T-5d,total,Disagreement reliability calibration · 0dd427f3,87,193,0.4507772,98,24,53,27,38,0
+nearest,T-5d,total,Hierarchical disagreement calibration · e9740f87,86,193,0.44559585,98,23,53,28,40,0
+nearest,T-5d,total,Price-conditioned disagreement calibration · eed51f39,82,193,0.42487047,98,19,53,25,41,0
+nearest,T-5d,total,Disagreement reliability calibration · daf7287d,87,193,0.4507772,98,24,53,27,38,0
+nearest,T-5d,total,Hierarchical disagreement calibration · 9851e409,86,193,0.44559585,98,23,53,28,40,0
+nearest,T-5d,total,Price-conditioned disagreement calibration · 4f1d1012,82,193,0.42487047,98,19,53,25,41,0
+nearest,T-5d,total,Disagreement reliability calibration · 857580fa,86,193,0.44559585,98,23,53,23,35,0
+nearest,T-5d,total,Hierarchical disagreement calibration · 58c10cc0,88,193,0.45595855,98,27,55,31,41,0
+nearest,T-5d,total,Price-conditioned disagreement calibration · cea79a02,88,193,0.45595855,98,26,54,31,41,0
+nearest,T-5d,total,Disagreement reliability calibration · d65c33ed,86,193,0.44559585,98,23,53,23,35,0
+nearest,T-5d,total,Hierarchical disagreement calibration · 74cae969,88,193,0.45595855,98,27,55,31,41,0
+nearest,T-5d,total,Price-conditioned disagreement calibration · 9cf454d6,88,193,0.45595855,98,26,54,31,41,0
+nearest,T-5d,total,Disagreement reliability calibration · 7eb7194a,88,193,0.45595855,98,22,50,23,33,0
+nearest,T-5d,total,Hierarchical disagreement calibration · f7c50349,87,193,0.4507772,98,23,52,26,37,0
+nearest,T-5d,total,Price-conditioned disagreement calibration · 07c6d81c,85,193,0.44041451,98,23,54,25,38,0
+nearest,T-5d,total,Disagreement reliability calibration · 5036bd91,88,193,0.45595855,98,22,50,23,33,0
+nearest,T-5d,total,Hierarchical disagreement calibration · 4765b23d,86,193,0.44559585,98,23,53,27,39,0
+nearest,T-5d,total,Price-conditioned disagreement calibration · e1df3f6b,85,193,0.44041451,98,23,54,25,38,0
+nearest,T-5d,total,Earlier-week election of reliability policies · 10fb97b4,84,193,0.43523316,98,24,56,31,45,0
+nearest,T-5d,winner,Disagreement reliability calibration · 57e3e392,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Hierarchical disagreement calibration · f956a1fb,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Price-conditioned disagreement calibration · 6d62b070,128,192,0.66666667,127,5,11,1,0,0
+nearest,T-5d,winner,Disagreement reliability calibration · c67143c5,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Hierarchical disagreement calibration · 6ce3a856,128,192,0.66666667,127,5,11,1,0,0
+nearest,T-5d,winner,Price-conditioned disagreement calibration · 56d1fe36,128,192,0.66666667,127,5,11,1,0,0
+nearest,T-5d,winner,Disagreement reliability calibration · 0dd427f3,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Hierarchical disagreement calibration · e9740f87,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Price-conditioned disagreement calibration · eed51f39,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Disagreement reliability calibration · daf7287d,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Hierarchical disagreement calibration · 9851e409,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Price-conditioned disagreement calibration · 4f1d1012,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Disagreement reliability calibration · 857580fa,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Hierarchical disagreement calibration · 58c10cc0,128,192,0.66666667,127,4,10,1,0,0
+nearest,T-5d,winner,Price-conditioned disagreement calibration · cea79a02,129,192,0.671875,127,5,10,2,0,0
+nearest,T-5d,winner,Disagreement reliability calibration · d65c33ed,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Hierarchical disagreement calibration · 74cae969,129,192,0.671875,127,5,10,2,0,0
+nearest,T-5d,winner,Price-conditioned disagreement calibration · 9cf454d6,129,192,0.671875,127,5,10,2,0,0
+nearest,T-5d,winner,Disagreement reliability calibration · 7eb7194a,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Hierarchical disagreement calibration · f7c50349,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Price-conditioned disagreement calibration · 07c6d81c,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Disagreement reliability calibration · 5036bd91,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Hierarchical disagreement calibration · 4765b23d,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Price-conditioned disagreement calibration · e1df3f6b,127,192,0.66145833,127,4,11,0,0,0
+nearest,T-5d,winner,Earlier-week election of reliability policies · 10fb97b4,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-15m,spread,Disagreement reliability calibration · 57e3e392,93,193,0.48186528,100,31,54,15,22,0
+ontime-first,T-15m,spread,Hierarchical disagreement calibration · f956a1fb,94,193,0.48704663,100,31,53,17,23,0
+ontime-first,T-15m,spread,Price-conditioned disagreement calibration · 6d62b070,94,193,0.48704663,100,31,53,17,23,0
+ontime-first,T-15m,spread,Disagreement reliability calibration · c67143c5,100,193,0.51813472,100,35,51,23,23,0
+ontime-first,T-15m,spread,Hierarchical disagreement calibration · 6ce3a856,98,193,0.50777202,100,35,53,26,28,0
+ontime-first,T-15m,spread,Price-conditioned disagreement calibration · 56d1fe36,99,193,0.51295337,100,35,52,28,29,0
+ontime-first,T-15m,spread,Disagreement reliability calibration · 0dd427f3,91,193,0.47150259,100,28,53,10,19,0
+ontime-first,T-15m,spread,Hierarchical disagreement calibration · e9740f87,94,193,0.48704663,100,30,52,14,20,0
+ontime-first,T-15m,spread,Price-conditioned disagreement calibration · eed51f39,93,193,0.48186528,100,31,54,15,22,0
+ontime-first,T-15m,spread,Disagreement reliability calibration · daf7287d,91,193,0.47150259,100,28,53,13,22,0
+ontime-first,T-15m,spread,Hierarchical disagreement calibration · 9851e409,97,193,0.50259067,100,32,51,20,23,0
+ontime-first,T-15m,spread,Price-conditioned disagreement calibration · 4f1d1012,98,193,0.50777202,100,33,51,22,24,0
+ontime-first,T-15m,spread,Disagreement reliability calibration · 857580fa,100,193,0.51813472,100,33,49,16,16,0
+ontime-first,T-15m,spread,Hierarchical disagreement calibration · 58c10cc0,100,193,0.51813472,100,33,49,16,16,0
+ontime-first,T-15m,spread,Price-conditioned disagreement calibration · cea79a02,98,193,0.50777202,100,34,52,17,19,0
+ontime-first,T-15m,spread,Disagreement reliability calibration · d65c33ed,107,193,0.55440415,100,36,45,29,22,0
+ontime-first,T-15m,spread,Hierarchical disagreement calibration · 74cae969,105,193,0.54404145,100,36,47,31,26,0
+ontime-first,T-15m,spread,Price-conditioned disagreement calibration · 9cf454d6,106,193,0.5492228,100,37,47,31,25,0
+ontime-first,T-15m,spread,Disagreement reliability calibration · 7eb7194a,100,193,0.51813472,100,32,48,12,12,0
+ontime-first,T-15m,spread,Hierarchical disagreement calibration · f7c50349,101,193,0.52331606,100,33,48,14,13,0
+ontime-first,T-15m,spread,Price-conditioned disagreement calibration · 07c6d81c,97,193,0.50259067,100,34,53,15,18,0
+ontime-first,T-15m,spread,Disagreement reliability calibration · 5036bd91,103,193,0.53367876,100,35,48,21,18,0
+ontime-first,T-15m,spread,Hierarchical disagreement calibration · 4765b23d,101,193,0.52331606,100,36,51,24,23,0
+ontime-first,T-15m,spread,Price-conditioned disagreement calibration · e1df3f6b,102,193,0.52849741,100,36,50,26,24,0
+ontime-first,T-15m,spread,Earlier-week election of reliability policies · 10fb97b4,102,193,0.52849741,100,36,50,25,23,0
+ontime-first,T-15m,total,Disagreement reliability calibration · 57e3e392,91,193,0.47150259,101,27,58,29,39,0
+ontime-first,T-15m,total,Hierarchical disagreement calibration · f956a1fb,97,193,0.50259067,101,27,52,30,34,0
+ontime-first,T-15m,total,Price-conditioned disagreement calibration · 6d62b070,100,193,0.51813472,101,30,52,33,34,0
+ontime-first,T-15m,total,Disagreement reliability calibration · c67143c5,104,193,0.5388601,101,31,49,37,34,0
+ontime-first,T-15m,total,Hierarchical disagreement calibration · 6ce3a856,102,193,0.52849741,101,29,49,37,36,0
+ontime-first,T-15m,total,Price-conditioned disagreement calibration · 56d1fe36,102,193,0.52849741,101,29,49,37,36,0
+ontime-first,T-15m,total,Disagreement reliability calibration · 0dd427f3,86,193,0.44559585,101,28,64,23,38,0
+ontime-first,T-15m,total,Hierarchical disagreement calibration · e9740f87,85,193,0.44041451,101,28,65,19,35,0
+ontime-first,T-15m,total,Price-conditioned disagreement calibration · eed51f39,90,193,0.46632124,101,27,59,23,34,0
+ontime-first,T-15m,total,Disagreement reliability calibration · daf7287d,93,193,0.48186528,101,28,57,20,28,0
+ontime-first,T-15m,total,Hierarchical disagreement calibration · 9851e409,96,193,0.49740933,101,27,53,28,33,0
+ontime-first,T-15m,total,Price-conditioned disagreement calibration · 4f1d1012,102,193,0.52849741,101,29,49,35,34,0
+ontime-first,T-15m,total,Disagreement reliability calibration · 857580fa,90,193,0.46632124,101,27,59,24,35,0
+ontime-first,T-15m,total,Hierarchical disagreement calibration · 58c10cc0,98,193,0.50777202,101,27,51,33,36,0
+ontime-first,T-15m,total,Price-conditioned disagreement calibration · cea79a02,98,193,0.50777202,101,27,51,33,36,0
+ontime-first,T-15m,total,Disagreement reliability calibration · d65c33ed,100,193,0.51813472,101,28,50,36,37,0
+ontime-first,T-15m,total,Hierarchical disagreement calibration · 74cae969,98,193,0.50777202,101,25,49,37,40,0
+ontime-first,T-15m,total,Price-conditioned disagreement calibration · 9cf454d6,98,193,0.50777202,101,25,49,37,40,0
+ontime-first,T-15m,total,Disagreement reliability calibration · 7eb7194a,90,193,0.46632124,101,27,59,24,35,0
+ontime-first,T-15m,total,Hierarchical disagreement calibration · f7c50349,95,193,0.49222798,101,26,53,25,31,0
+ontime-first,T-15m,total,Price-conditioned disagreement calibration · 07c6d81c,95,193,0.49222798,101,26,53,25,31,0
+ontime-first,T-15m,total,Disagreement reliability calibration · 5036bd91,98,193,0.50777202,101,29,53,28,31,0
+ontime-first,T-15m,total,Hierarchical disagreement calibration · 4765b23d,99,193,0.51295337,101,24,47,35,37,0
+ontime-first,T-15m,total,Price-conditioned disagreement calibration · e1df3f6b,98,193,0.50777202,101,25,49,37,40,0
+ontime-first,T-15m,total,Earlier-week election of reliability policies · 10fb97b4,98,193,0.50777202,101,29,53,39,42,0
+ontime-first,T-15m,winner,Disagreement reliability calibration · 57e3e392,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Hierarchical disagreement calibration · f956a1fb,129,192,0.671875,130,3,13,1,2,0
+ontime-first,T-15m,winner,Price-conditioned disagreement calibration · 6d62b070,130,192,0.67708333,130,4,13,2,2,0
+ontime-first,T-15m,winner,Disagreement reliability calibration · c67143c5,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Hierarchical disagreement calibration · 6ce3a856,129,192,0.671875,130,3,13,1,2,0
+ontime-first,T-15m,winner,Price-conditioned disagreement calibration · 56d1fe36,128,192,0.66666667,130,3,14,1,3,0
+ontime-first,T-15m,winner,Disagreement reliability calibration · 0dd427f3,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Hierarchical disagreement calibration · e9740f87,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Price-conditioned disagreement calibration · eed51f39,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Disagreement reliability calibration · daf7287d,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Hierarchical disagreement calibration · 9851e409,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Price-conditioned disagreement calibration · 4f1d1012,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Disagreement reliability calibration · 857580fa,129,192,0.671875,130,2,12,0,1,0
+ontime-first,T-15m,winner,Hierarchical disagreement calibration · 58c10cc0,126,192,0.65625,130,4,17,2,6,0
+ontime-first,T-15m,winner,Price-conditioned disagreement calibration · cea79a02,129,192,0.671875,130,7,17,5,6,0
+ontime-first,T-15m,winner,Disagreement reliability calibration · d65c33ed,129,192,0.671875,130,2,12,0,1,0
+ontime-first,T-15m,winner,Hierarchical disagreement calibration · 74cae969,126,192,0.65625,130,5,18,3,7,0
+ontime-first,T-15m,winner,Price-conditioned disagreement calibration · 9cf454d6,126,192,0.65625,130,5,18,3,7,0
+ontime-first,T-15m,winner,Disagreement reliability calibration · 7eb7194a,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Hierarchical disagreement calibration · f7c50349,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Price-conditioned disagreement calibration · 07c6d81c,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Disagreement reliability calibration · 5036bd91,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Hierarchical disagreement calibration · 4765b23d,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Price-conditioned disagreement calibration · e1df3f6b,130,192,0.67708333,130,2,11,0,0,0
+ontime-first,T-15m,winner,Earlier-week election of reliability policies · 10fb97b4,127,192,0.66145833,130,4,16,2,5,0
+ontime-first,T-1d,spread,Disagreement reliability calibration · 57e3e392,95,193,0.49222798,101,37,53,44,50,0
+ontime-first,T-1d,spread,Hierarchical disagreement calibration · f956a1fb,96,193,0.49740933,101,36,51,43,48,0
+ontime-first,T-1d,spread,Price-conditioned disagreement calibration · 6d62b070,94,193,0.48704663,101,36,53,43,50,0
+ontime-first,T-1d,spread,Disagreement reliability calibration · c67143c5,104,193,0.5388601,101,37,44,44,41,0
+ontime-first,T-1d,spread,Hierarchical disagreement calibration · 6ce3a856,105,193,0.54404145,101,36,42,43,39,0
+ontime-first,T-1d,spread,Price-conditioned disagreement calibration · 56d1fe36,99,193,0.51295337,101,36,48,43,45,0
+ontime-first,T-1d,spread,Disagreement reliability calibration · 0dd427f3,93,193,0.48186528,101,39,57,46,54,0
+ontime-first,T-1d,spread,Hierarchical disagreement calibration · e9740f87,93,193,0.48186528,101,38,56,45,53,0
+ontime-first,T-1d,spread,Price-conditioned disagreement calibration · eed51f39,92,193,0.47668394,101,37,56,44,53,0
+ontime-first,T-1d,spread,Disagreement reliability calibration · daf7287d,99,193,0.51295337,101,38,50,48,50,0
+ontime-first,T-1d,spread,Hierarchical disagreement calibration · 9851e409,94,193,0.48704663,101,34,51,44,51,0
+ontime-first,T-1d,spread,Price-conditioned disagreement calibration · 4f1d1012,98,193,0.50777202,101,35,48,45,48,0
+ontime-first,T-1d,spread,Disagreement reliability calibration · 857580fa,94,193,0.48704663,101,41,58,50,57,0
+ontime-first,T-1d,spread,Hierarchical disagreement calibration · 58c10cc0,94,193,0.48704663,101,41,58,50,57,0
+ontime-first,T-1d,spread,Price-conditioned disagreement calibration · cea79a02,99,193,0.51295337,101,43,55,55,57,0
+ontime-first,T-1d,spread,Disagreement reliability calibration · d65c33ed,104,193,0.5388601,101,40,47,47,44,0
+ontime-first,T-1d,spread,Hierarchical disagreement calibration · 74cae969,105,193,0.54404145,101,38,44,45,41,0
+ontime-first,T-1d,spread,Price-conditioned disagreement calibration · 9cf454d6,109,193,0.56476684,101,43,45,52,44,0
+ontime-first,T-1d,spread,Disagreement reliability calibration · 7eb7194a,92,193,0.47668394,101,42,61,51,60,0
+ontime-first,T-1d,spread,Hierarchical disagreement calibration · f7c50349,91,193,0.47150259,101,43,63,53,63,0
+ontime-first,T-1d,spread,Price-conditioned disagreement calibration · 07c6d81c,95,193,0.49222798,101,43,59,55,61,0
+ontime-first,T-1d,spread,Disagreement reliability calibration · 5036bd91,99,193,0.51295337,101,40,52,50,52,0
+ontime-first,T-1d,spread,Hierarchical disagreement calibration · 4765b23d,100,193,0.51813472,101,38,49,48,49,0
+ontime-first,T-1d,spread,Price-conditioned disagreement calibration · e1df3f6b,102,193,0.52849741,101,39,48,49,48,0
+ontime-first,T-1d,spread,Earlier-week election of reliability policies · 10fb97b4,104,193,0.5388601,101,38,45,48,45,0
+ontime-first,T-1d,total,Disagreement reliability calibration · 57e3e392,102,193,0.52849741,94,36,56,34,26,0
+ontime-first,T-1d,total,Hierarchical disagreement calibration · f956a1fb,102,193,0.52849741,94,36,56,34,26,0
+ontime-first,T-1d,total,Price-conditioned disagreement calibration · 6d62b070,98,193,0.50777202,94,34,58,29,25,0
+ontime-first,T-1d,total,Disagreement reliability calibration · c67143c5,95,193,0.49222798,94,34,61,27,26,0
+ontime-first,T-1d,total,Hierarchical disagreement calibration · 6ce3a856,95,193,0.49222798,94,32,59,25,24,0
+ontime-first,T-1d,total,Price-conditioned disagreement calibration · 56d1fe36,94,193,0.48704663,94,32,60,24,24,0
+ontime-first,T-1d,total,Disagreement reliability calibration · 0dd427f3,103,193,0.53367876,94,37,56,35,26,0
+ontime-first,T-1d,total,Hierarchical disagreement calibration · e9740f87,105,193,0.54404145,94,36,53,38,27,0
+ontime-first,T-1d,total,Price-conditioned disagreement calibration · eed51f39,98,193,0.50777202,94,34,58,29,25,0
+ontime-first,T-1d,total,Disagreement reliability calibration · daf7287d,103,193,0.53367876,94,37,56,34,25,0
+ontime-first,T-1d,total,Hierarchical disagreement calibration · 9851e409,101,193,0.52331606,94,36,57,31,24,0
+ontime-first,T-1d,total,Price-conditioned disagreement calibration · 4f1d1012,93,193,0.48186528,94,32,61,24,25,0
+ontime-first,T-1d,total,Disagreement reliability calibration · 857580fa,103,193,0.53367876,94,37,56,26,17,0
+ontime-first,T-1d,total,Hierarchical disagreement calibration · 58c10cc0,103,193,0.53367876,94,37,56,26,17,0
+ontime-first,T-1d,total,Price-conditioned disagreement calibration · cea79a02,101,193,0.52331606,94,37,58,24,17,0
+ontime-first,T-1d,total,Disagreement reliability calibration · d65c33ed,101,193,0.52331606,94,34,55,28,21,0
+ontime-first,T-1d,total,Hierarchical disagreement calibration · 74cae969,101,193,0.52331606,94,34,55,28,21,0
+ontime-first,T-1d,total,Price-conditioned disagreement calibration · 9cf454d6,99,193,0.51295337,94,34,57,26,21,0
+ontime-first,T-1d,total,Disagreement reliability calibration · 7eb7194a,101,193,0.52331606,94,38,59,23,16,0
+ontime-first,T-1d,total,Hierarchical disagreement calibration · f7c50349,101,193,0.52331606,94,31,52,28,21,0
+ontime-first,T-1d,total,Price-conditioned disagreement calibration · 07c6d81c,101,193,0.52331606,94,35,56,24,17,0
+ontime-first,T-1d,total,Disagreement reliability calibration · 5036bd91,97,193,0.50259067,94,34,59,21,18,0
+ontime-first,T-1d,total,Hierarchical disagreement calibration · 4765b23d,98,193,0.50777202,94,31,55,26,22,0
+ontime-first,T-1d,total,Price-conditioned disagreement calibration · e1df3f6b,97,193,0.50259067,94,32,57,24,21,0
+ontime-first,T-1d,total,Earlier-week election of reliability policies · 10fb97b4,102,193,0.52849741,94,36,56,34,26,0
+ontime-first,T-1d,winner,Disagreement reliability calibration · 57e3e392,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Hierarchical disagreement calibration · f956a1fb,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Price-conditioned disagreement calibration · 6d62b070,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Disagreement reliability calibration · c67143c5,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Hierarchical disagreement calibration · 6ce3a856,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Price-conditioned disagreement calibration · 56d1fe36,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Disagreement reliability calibration · 0dd427f3,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Hierarchical disagreement calibration · e9740f87,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Price-conditioned disagreement calibration · eed51f39,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Disagreement reliability calibration · daf7287d,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Hierarchical disagreement calibration · 9851e409,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Price-conditioned disagreement calibration · 4f1d1012,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Disagreement reliability calibration · 857580fa,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Hierarchical disagreement calibration · 58c10cc0,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Price-conditioned disagreement calibration · cea79a02,129,192,0.671875,128,13,18,3,2,0
+ontime-first,T-1d,winner,Disagreement reliability calibration · d65c33ed,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Hierarchical disagreement calibration · 74cae969,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Price-conditioned disagreement calibration · 9cf454d6,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Disagreement reliability calibration · 7eb7194a,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Hierarchical disagreement calibration · f7c50349,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Price-conditioned disagreement calibration · 07c6d81c,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Disagreement reliability calibration · 5036bd91,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Hierarchical disagreement calibration · 4765b23d,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Price-conditioned disagreement calibration · e1df3f6b,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1d,winner,Earlier-week election of reliability policies · 10fb97b4,128,192,0.66666667,128,13,19,0,0,0
+ontime-first,T-1h,spread,Disagreement reliability calibration · 57e3e392,103,193,0.53367876,109,8,27,4,10,0
+ontime-first,T-1h,spread,Hierarchical disagreement calibration · f956a1fb,106,193,0.5492228,109,11,27,8,11,0
+ontime-first,T-1h,spread,Price-conditioned disagreement calibration · 6d62b070,105,193,0.54404145,109,18,35,17,21,0
+ontime-first,T-1h,spread,Disagreement reliability calibration · c67143c5,100,193,0.51813472,109,5,27,2,11,0
+ontime-first,T-1h,spread,Hierarchical disagreement calibration · 6ce3a856,103,193,0.53367876,109,9,28,7,13,0
+ontime-first,T-1h,spread,Price-conditioned disagreement calibration · 56d1fe36,101,193,0.52331606,109,12,33,10,18,0
+ontime-first,T-1h,spread,Disagreement reliability calibration · 0dd427f3,101,193,0.52331606,109,5,26,1,9,0
+ontime-first,T-1h,spread,Hierarchical disagreement calibration · e9740f87,103,193,0.53367876,109,8,27,4,10,0
+ontime-first,T-1h,spread,Price-conditioned disagreement calibration · eed51f39,101,193,0.52331606,109,8,29,4,12,0
+ontime-first,T-1h,spread,Disagreement reliability calibration · daf7287d,103,193,0.53367876,109,4,23,1,7,0
+ontime-first,T-1h,spread,Hierarchical disagreement calibration · 9851e409,102,193,0.52849741,109,7,27,4,11,0
+ontime-first,T-1h,spread,Price-conditioned disagreement calibration · 4f1d1012,102,193,0.52849741,109,6,26,3,10,0
+ontime-first,T-1h,spread,Disagreement reliability calibration · 857580fa,109,193,0.56476684,109,12,25,10,10,0
+ontime-first,T-1h,spread,Hierarchical disagreement calibration · 58c10cc0,107,193,0.55440415,109,12,27,10,12,0
+ontime-first,T-1h,spread,Price-conditioned disagreement calibration · cea79a02,102,193,0.52849741,109,16,36,14,21,0
+ontime-first,T-1h,spread,Disagreement reliability calibration · d65c33ed,100,193,0.51813472,109,6,28,4,13,0
+ontime-first,T-1h,spread,Hierarchical disagreement calibration · 74cae969,104,193,0.5388601,109,9,27,8,13,0
+ontime-first,T-1h,spread,Price-conditioned disagreement calibration · 9cf454d6,101,193,0.52331606,109,12,33,11,19,0
+ontime-first,T-1h,spread,Disagreement reliability calibration · 7eb7194a,102,193,0.52849741,109,5,25,1,8,0
+ontime-first,T-1h,spread,Hierarchical disagreement calibration · f7c50349,103,193,0.53367876,109,8,27,4,10,0
+ontime-first,T-1h,spread,Price-conditioned disagreement calibration · 07c6d81c,104,193,0.5388601,109,9,27,6,11,0
+ontime-first,T-1h,spread,Disagreement reliability calibration · 5036bd91,102,193,0.52849741,109,4,24,1,8,0
+ontime-first,T-1h,spread,Hierarchical disagreement calibration · 4765b23d,100,193,0.51813472,109,7,29,4,13,0
+ontime-first,T-1h,spread,Price-conditioned disagreement calibration · e1df3f6b,99,193,0.51295337,109,6,29,3,13,0
+ontime-first,T-1h,spread,Earlier-week election of reliability policies · 10fb97b4,105,193,0.54404145,109,10,27,9,13,0
+ontime-first,T-1h,total,Disagreement reliability calibration · 57e3e392,103,193,0.53367876,110,17,36,6,13,0
+ontime-first,T-1h,total,Hierarchical disagreement calibration · f956a1fb,101,193,0.52331606,110,16,37,6,15,0
+ontime-first,T-1h,total,Price-conditioned disagreement calibration · 6d62b070,94,193,0.48704663,110,18,46,9,25,0
+ontime-first,T-1h,total,Disagreement reliability calibration · c67143c5,106,193,0.5492228,110,19,35,5,9,0
+ontime-first,T-1h,total,Hierarchical disagreement calibration · 6ce3a856,103,193,0.53367876,110,18,37,5,12,0
+ontime-first,T-1h,total,Price-conditioned disagreement calibration · 56d1fe36,95,193,0.49222798,110,20,47,6,21,0
+ontime-first,T-1h,total,Disagreement reliability calibration · 0dd427f3,103,193,0.53367876,110,14,33,3,10,0
+ontime-first,T-1h,total,Hierarchical disagreement calibration · e9740f87,103,193,0.53367876,110,17,36,2,9,0
+ontime-first,T-1h,total,Price-conditioned disagreement calibration · eed51f39,100,193,0.51813472,110,17,39,5,15,0
+ontime-first,T-1h,total,Disagreement reliability calibration · daf7287d,105,193,0.54404145,110,16,33,1,6,0
+ontime-first,T-1h,total,Hierarchical disagreement calibration · 9851e409,104,193,0.5388601,110,18,36,3,9,0
+ontime-first,T-1h,total,Price-conditioned disagreement calibration · 4f1d1012,100,193,0.51813472,110,17,39,3,13,0
+ontime-first,T-1h,total,Disagreement reliability calibration · 857580fa,110,193,0.56994819,110,19,31,3,3,0
+ontime-first,T-1h,total,Hierarchical disagreement calibration · 58c10cc0,110,193,0.56994819,110,19,31,3,3,0
+ontime-first,T-1h,total,Price-conditioned disagreement calibration · cea79a02,99,193,0.51295337,110,20,43,4,15,0
+ontime-first,T-1h,total,Disagreement reliability calibration · d65c33ed,110,193,0.56994819,110,19,31,4,4,0
+ontime-first,T-1h,total,Hierarchical disagreement calibration · 74cae969,109,193,0.56476684,110,19,32,5,6,0
+ontime-first,T-1h,total,Price-conditioned disagreement calibration · 9cf454d6,98,193,0.50777202,110,20,44,6,18,0
+ontime-first,T-1h,total,Disagreement reliability calibration · 7eb7194a,110,193,0.56994819,110,16,28,0,0,0
+ontime-first,T-1h,total,Hierarchical disagreement calibration · f7c50349,108,193,0.55958549,110,17,31,1,3,0
+ontime-first,T-1h,total,Price-conditioned disagreement calibration · 07c6d81c,104,193,0.5388601,110,19,37,3,9,0
+ontime-first,T-1h,total,Disagreement reliability calibration · 5036bd91,110,193,0.56994819,110,16,28,0,0,0
+ontime-first,T-1h,total,Hierarchical disagreement calibration · 4765b23d,108,193,0.55958549,110,17,31,1,3,0
+ontime-first,T-1h,total,Price-conditioned disagreement calibration · e1df3f6b,102,193,0.52849741,110,17,37,2,10,0
+ontime-first,T-1h,total,Earlier-week election of reliability policies · 10fb97b4,105,193,0.54404145,110,18,35,4,9,0
+ontime-first,T-1h,winner,Disagreement reliability calibration · 57e3e392,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Hierarchical disagreement calibration · f956a1fb,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Price-conditioned disagreement calibration · 6d62b070,125,192,0.65104167,127,14,24,1,3,0
+ontime-first,T-1h,winner,Disagreement reliability calibration · c67143c5,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Hierarchical disagreement calibration · 6ce3a856,126,192,0.65625,127,14,23,0,1,0
+ontime-first,T-1h,winner,Price-conditioned disagreement calibration · 56d1fe36,125,192,0.65104167,127,14,24,0,2,0
+ontime-first,T-1h,winner,Disagreement reliability calibration · 0dd427f3,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Hierarchical disagreement calibration · e9740f87,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Price-conditioned disagreement calibration · eed51f39,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Disagreement reliability calibration · daf7287d,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Hierarchical disagreement calibration · 9851e409,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Price-conditioned disagreement calibration · 4f1d1012,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Disagreement reliability calibration · 857580fa,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Hierarchical disagreement calibration · 58c10cc0,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Price-conditioned disagreement calibration · cea79a02,126,192,0.65625,127,14,23,2,3,0
+ontime-first,T-1h,winner,Disagreement reliability calibration · d65c33ed,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Hierarchical disagreement calibration · 74cae969,125,192,0.65104167,127,14,24,1,3,0
+ontime-first,T-1h,winner,Price-conditioned disagreement calibration · 9cf454d6,125,192,0.65104167,127,14,24,1,3,0
+ontime-first,T-1h,winner,Disagreement reliability calibration · 7eb7194a,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Hierarchical disagreement calibration · f7c50349,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Price-conditioned disagreement calibration · 07c6d81c,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Disagreement reliability calibration · 5036bd91,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Hierarchical disagreement calibration · 4765b23d,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Price-conditioned disagreement calibration · e1df3f6b,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-1h,winner,Earlier-week election of reliability policies · 10fb97b4,127,192,0.66145833,127,14,22,0,0,0
+ontime-first,T-5d,spread,Disagreement reliability calibration · 57e3e392,100,193,0.51813472,88,37,46,68,56,0
+ontime-first,T-5d,spread,Hierarchical disagreement calibration · f956a1fb,99,193,0.51295337,88,35,45,65,54,0
+ontime-first,T-5d,spread,Price-conditioned disagreement calibration · 6d62b070,99,193,0.51295337,88,35,45,65,54,0
+ontime-first,T-5d,spread,Disagreement reliability calibration · c67143c5,99,193,0.51295337,88,36,46,68,57,0
+ontime-first,T-5d,spread,Hierarchical disagreement calibration · 6ce3a856,98,193,0.50777202,88,34,45,65,55,0
+ontime-first,T-5d,spread,Price-conditioned disagreement calibration · 56d1fe36,98,193,0.50777202,88,34,45,65,55,0
+ontime-first,T-5d,spread,Disagreement reliability calibration · 0dd427f3,104,193,0.5388601,88,41,46,76,60,0
+ontime-first,T-5d,spread,Hierarchical disagreement calibration · e9740f87,101,193,0.52331606,88,38,46,73,60,0
+ontime-first,T-5d,spread,Price-conditioned disagreement calibration · eed51f39,100,193,0.51813472,88,35,44,70,58,0
+ontime-first,T-5d,spread,Disagreement reliability calibration · daf7287d,104,193,0.5388601,88,41,46,76,60,0
+ontime-first,T-5d,spread,Hierarchical disagreement calibration · 9851e409,100,193,0.51813472,88,35,44,70,58,0
+ontime-first,T-5d,spread,Price-conditioned disagreement calibration · 4f1d1012,100,193,0.51813472,88,35,44,70,58,0
+ontime-first,T-5d,spread,Disagreement reliability calibration · 857580fa,99,193,0.51295337,88,35,45,65,54,0
+ontime-first,T-5d,spread,Hierarchical disagreement calibration · 58c10cc0,99,193,0.51295337,88,35,45,65,54,0
+ontime-first,T-5d,spread,Price-conditioned disagreement calibration · cea79a02,101,193,0.52331606,88,34,42,64,51,0
+ontime-first,T-5d,spread,Disagreement reliability calibration · d65c33ed,98,193,0.50777202,88,34,45,65,55,0
+ontime-first,T-5d,spread,Hierarchical disagreement calibration · 74cae969,99,193,0.51295337,88,35,45,65,54,0
+ontime-first,T-5d,spread,Price-conditioned disagreement calibration · 9cf454d6,101,193,0.52331606,88,34,42,64,51,0
+ontime-first,T-5d,spread,Disagreement reliability calibration · 7eb7194a,101,193,0.52331606,88,40,48,71,58,0
+ontime-first,T-5d,spread,Hierarchical disagreement calibration · f7c50349,102,193,0.52849741,88,37,44,68,54,0
+ontime-first,T-5d,spread,Price-conditioned disagreement calibration · 07c6d81c,102,193,0.52849741,88,37,44,68,54,0
+ontime-first,T-5d,spread,Disagreement reliability calibration · 5036bd91,100,193,0.51813472,88,39,48,71,59,0
+ontime-first,T-5d,spread,Hierarchical disagreement calibration · 4765b23d,101,193,0.52331606,88,36,44,68,55,0
+ontime-first,T-5d,spread,Price-conditioned disagreement calibration · e1df3f6b,98,193,0.50777202,88,34,45,65,55,0
+ontime-first,T-5d,spread,Earlier-week election of reliability policies · 10fb97b4,103,193,0.53367876,88,39,45,74,59,0
+ontime-first,T-5d,total,Disagreement reliability calibration · 57e3e392,87,193,0.4507772,99,24,54,27,39,0
+ontime-first,T-5d,total,Hierarchical disagreement calibration · f956a1fb,90,193,0.46632124,99,24,51,28,37,0
+ontime-first,T-5d,total,Price-conditioned disagreement calibration · 6d62b070,90,193,0.46632124,99,24,51,27,36,0
+ontime-first,T-5d,total,Disagreement reliability calibration · c67143c5,87,193,0.4507772,99,24,54,27,39,0
+ontime-first,T-5d,total,Hierarchical disagreement calibration · 6ce3a856,90,193,0.46632124,99,25,52,30,39,0
+ontime-first,T-5d,total,Price-conditioned disagreement calibration · 56d1fe36,91,193,0.47150259,99,25,51,28,36,0
+ontime-first,T-5d,total,Disagreement reliability calibration · 0dd427f3,88,193,0.45595855,99,20,49,21,32,0
+ontime-first,T-5d,total,Hierarchical disagreement calibration · e9740f87,89,193,0.4611399,99,21,49,23,33,0
+ontime-first,T-5d,total,Price-conditioned disagreement calibration · eed51f39,90,193,0.46632124,99,21,48,26,35,0
+ontime-first,T-5d,total,Disagreement reliability calibration · daf7287d,88,193,0.45595855,99,20,49,21,32,0
+ontime-first,T-5d,total,Hierarchical disagreement calibration · 9851e409,91,193,0.47150259,99,21,47,25,33,0
+ontime-first,T-5d,total,Price-conditioned disagreement calibration · 4f1d1012,91,193,0.47150259,99,22,48,28,36,0
+ontime-first,T-5d,total,Disagreement reliability calibration · 857580fa,88,193,0.45595855,99,21,50,16,27,0
+ontime-first,T-5d,total,Hierarchical disagreement calibration · 58c10cc0,92,193,0.47668394,99,23,48,21,28,0
+ontime-first,T-5d,total,Price-conditioned disagreement calibration · cea79a02,96,193,0.49740933,99,24,45,21,24,0
+ontime-first,T-5d,total,Disagreement reliability calibration · d65c33ed,88,193,0.45595855,99,21,50,16,27,0
+ontime-first,T-5d,total,Hierarchical disagreement calibration · 74cae969,92,193,0.47668394,99,23,48,21,28,0
+ontime-first,T-5d,total,Price-conditioned disagreement calibration · 9cf454d6,96,193,0.49740933,99,24,45,21,24,0
+ontime-first,T-5d,total,Disagreement reliability calibration · 7eb7194a,89,193,0.4611399,99,21,49,17,27,0
+ontime-first,T-5d,total,Hierarchical disagreement calibration · f7c50349,89,193,0.4611399,99,21,49,16,26,0
+ontime-first,T-5d,total,Price-conditioned disagreement calibration · 07c6d81c,93,193,0.48186528,99,22,46,16,22,0
+ontime-first,T-5d,total,Disagreement reliability calibration · 5036bd91,89,193,0.4611399,99,21,49,17,27,0
+ontime-first,T-5d,total,Hierarchical disagreement calibration · 4765b23d,89,193,0.4611399,99,21,49,16,26,0
+ontime-first,T-5d,total,Price-conditioned disagreement calibration · e1df3f6b,93,193,0.48186528,99,22,46,16,22,0
+ontime-first,T-5d,total,Earlier-week election of reliability policies · 10fb97b4,88,193,0.45595855,99,23,52,23,34,0
+ontime-first,T-5d,winner,Disagreement reliability calibration · 57e3e392,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Hierarchical disagreement calibration · f956a1fb,128,192,0.66666667,127,5,11,1,0,0
+ontime-first,T-5d,winner,Price-conditioned disagreement calibration · 6d62b070,129,192,0.671875,127,6,11,2,0,0
+ontime-first,T-5d,winner,Disagreement reliability calibration · c67143c5,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Hierarchical disagreement calibration · 6ce3a856,129,192,0.671875,127,6,11,2,0,0
+ontime-first,T-5d,winner,Price-conditioned disagreement calibration · 56d1fe36,130,192,0.67708333,127,6,10,3,0,0
+ontime-first,T-5d,winner,Disagreement reliability calibration · 0dd427f3,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Hierarchical disagreement calibration · e9740f87,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Price-conditioned disagreement calibration · eed51f39,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Disagreement reliability calibration · daf7287d,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Hierarchical disagreement calibration · 9851e409,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Price-conditioned disagreement calibration · 4f1d1012,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Disagreement reliability calibration · 857580fa,128,192,0.66666667,127,5,11,2,1,0
+ontime-first,T-5d,winner,Hierarchical disagreement calibration · 58c10cc0,128,192,0.66666667,127,5,11,2,1,0
+ontime-first,T-5d,winner,Price-conditioned disagreement calibration · cea79a02,129,192,0.671875,127,6,11,3,1,0
+ontime-first,T-5d,winner,Disagreement reliability calibration · d65c33ed,128,192,0.66666667,127,5,11,2,1,0
+ontime-first,T-5d,winner,Hierarchical disagreement calibration · 74cae969,129,192,0.671875,127,6,11,3,1,0
+ontime-first,T-5d,winner,Price-conditioned disagreement calibration · 9cf454d6,129,192,0.671875,127,6,11,3,1,0
+ontime-first,T-5d,winner,Disagreement reliability calibration · 7eb7194a,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Hierarchical disagreement calibration · f7c50349,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Price-conditioned disagreement calibration · 07c6d81c,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Disagreement reliability calibration · 5036bd91,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Hierarchical disagreement calibration · 4765b23d,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Price-conditioned disagreement calibration · e1df3f6b,127,192,0.66145833,127,4,11,0,0,0
+ontime-first,T-5d,winner,Earlier-week election of reliability policies · 10fb97b4,128,192,0.66666667,127,5,11,1,0,0
+strict,T-15m at/before,spread,Disagreement reliability calibration · 57e3e392,93,193,0.48186528,100,31,54,15,22,0
+strict,T-15m at/before,spread,Hierarchical disagreement calibration · f956a1fb,94,193,0.48704663,100,31,53,17,23,0
+strict,T-15m at/before,spread,Price-conditioned disagreement calibration · 6d62b070,94,193,0.48704663,100,31,53,17,23,0
+strict,T-15m at/before,spread,Disagreement reliability calibration · c67143c5,100,193,0.51813472,100,35,51,23,23,0
+strict,T-15m at/before,spread,Hierarchical disagreement calibration · 6ce3a856,98,193,0.50777202,100,35,53,26,28,0
+strict,T-15m at/before,spread,Price-conditioned disagreement calibration · 56d1fe36,99,193,0.51295337,100,35,52,28,29,0
+strict,T-15m at/before,spread,Disagreement reliability calibration · 0dd427f3,91,193,0.47150259,100,28,53,10,19,0
+strict,T-15m at/before,spread,Hierarchical disagreement calibration · e9740f87,94,193,0.48704663,100,30,52,14,20,0
+strict,T-15m at/before,spread,Price-conditioned disagreement calibration · eed51f39,93,193,0.48186528,100,31,54,15,22,0
+strict,T-15m at/before,spread,Disagreement reliability calibration · daf7287d,91,193,0.47150259,100,28,53,13,22,0
+strict,T-15m at/before,spread,Hierarchical disagreement calibration · 9851e409,97,193,0.50259067,100,32,51,20,23,0
+strict,T-15m at/before,spread,Price-conditioned disagreement calibration · 4f1d1012,98,193,0.50777202,100,33,51,22,24,0
+strict,T-15m at/before,spread,Disagreement reliability calibration · 857580fa,100,193,0.51813472,100,33,49,16,16,0
+strict,T-15m at/before,spread,Hierarchical disagreement calibration · 58c10cc0,100,193,0.51813472,100,33,49,16,16,0
+strict,T-15m at/before,spread,Price-conditioned disagreement calibration · cea79a02,98,193,0.50777202,100,34,52,17,19,0
+strict,T-15m at/before,spread,Disagreement reliability calibration · d65c33ed,107,193,0.55440415,100,36,45,29,22,0
+strict,T-15m at/before,spread,Hierarchical disagreement calibration · 74cae969,105,193,0.54404145,100,36,47,31,26,0
+strict,T-15m at/before,spread,Price-conditioned disagreement calibration · 9cf454d6,106,193,0.5492228,100,37,47,31,25,0
+strict,T-15m at/before,spread,Disagreement reliability calibration · 7eb7194a,100,193,0.51813472,100,32,48,12,12,0
+strict,T-15m at/before,spread,Hierarchical disagreement calibration · f7c50349,101,193,0.52331606,100,33,48,14,13,0
+strict,T-15m at/before,spread,Price-conditioned disagreement calibration · 07c6d81c,97,193,0.50259067,100,34,53,15,18,0
+strict,T-15m at/before,spread,Disagreement reliability calibration · 5036bd91,103,193,0.53367876,100,35,48,21,18,0
+strict,T-15m at/before,spread,Hierarchical disagreement calibration · 4765b23d,101,193,0.52331606,100,36,51,24,23,0
+strict,T-15m at/before,spread,Price-conditioned disagreement calibration · e1df3f6b,102,193,0.52849741,100,36,50,26,24,0
+strict,T-15m at/before,spread,Earlier-week election of reliability policies · 10fb97b4,102,193,0.52849741,100,36,50,25,23,0
+strict,T-15m at/before,total,Disagreement reliability calibration · 57e3e392,91,193,0.47150259,101,28,59,29,39,0
+strict,T-15m at/before,total,Hierarchical disagreement calibration · f956a1fb,97,193,0.50259067,101,30,55,30,34,0
+strict,T-15m at/before,total,Price-conditioned disagreement calibration · 6d62b070,100,193,0.51813472,101,33,55,33,34,0
+strict,T-15m at/before,total,Disagreement reliability calibration · c67143c5,104,193,0.5388601,101,30,48,37,34,0
+strict,T-15m at/before,total,Hierarchical disagreement calibration · 6ce3a856,102,193,0.52849741,101,28,48,37,36,0
+strict,T-15m at/before,total,Price-conditioned disagreement calibration · 56d1fe36,102,193,0.52849741,101,28,48,37,36,0
+strict,T-15m at/before,total,Disagreement reliability calibration · 0dd427f3,86,193,0.44559585,101,29,65,23,38,0
+strict,T-15m at/before,total,Hierarchical disagreement calibration · e9740f87,85,193,0.44041451,101,29,66,19,35,0
+strict,T-15m at/before,total,Price-conditioned disagreement calibration · eed51f39,90,193,0.46632124,101,28,60,23,34,0
+strict,T-15m at/before,total,Disagreement reliability calibration · daf7287d,93,193,0.48186528,101,30,59,20,28,0
+strict,T-15m at/before,total,Hierarchical disagreement calibration · 9851e409,96,193,0.49740933,101,27,53,28,33,0
+strict,T-15m at/before,total,Price-conditioned disagreement calibration · 4f1d1012,102,193,0.52849741,101,28,48,35,34,0
+strict,T-15m at/before,total,Disagreement reliability calibration · 857580fa,90,193,0.46632124,101,28,60,24,35,0
+strict,T-15m at/before,total,Hierarchical disagreement calibration · 58c10cc0,98,193,0.50777202,101,28,52,33,36,0
+strict,T-15m at/before,total,Price-conditioned disagreement calibration · cea79a02,98,193,0.50777202,101,28,52,33,36,0
+strict,T-15m at/before,total,Disagreement reliability calibration · d65c33ed,100,193,0.51813472,101,27,49,36,37,0
+strict,T-15m at/before,total,Hierarchical disagreement calibration · 74cae969,98,193,0.50777202,101,24,48,37,40,0
+strict,T-15m at/before,total,Price-conditioned disagreement calibration · 9cf454d6,98,193,0.50777202,101,24,48,37,40,0
+strict,T-15m at/before,total,Disagreement reliability calibration · 7eb7194a,90,193,0.46632124,101,28,60,24,35,0
+strict,T-15m at/before,total,Hierarchical disagreement calibration · f7c50349,95,193,0.49222798,101,29,56,25,31,0
+strict,T-15m at/before,total,Price-conditioned disagreement calibration · 07c6d81c,95,193,0.49222798,101,29,56,25,31,0
+strict,T-15m at/before,total,Disagreement reliability calibration · 5036bd91,98,193,0.50777202,101,29,53,28,31,0
+strict,T-15m at/before,total,Hierarchical disagreement calibration · 4765b23d,99,193,0.51295337,101,23,46,35,37,0
+strict,T-15m at/before,total,Price-conditioned disagreement calibration · e1df3f6b,98,193,0.50777202,101,24,48,37,40,0
+strict,T-15m at/before,total,Earlier-week election of reliability policies · 10fb97b4,98,193,0.50777202,101,28,52,39,42,0
+strict,T-15m at/before,winner,Disagreement reliability calibration · 57e3e392,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Hierarchical disagreement calibration · f956a1fb,129,192,0.671875,130,3,13,1,2,0
+strict,T-15m at/before,winner,Price-conditioned disagreement calibration · 6d62b070,130,192,0.67708333,130,4,13,2,2,0
+strict,T-15m at/before,winner,Disagreement reliability calibration · c67143c5,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Hierarchical disagreement calibration · 6ce3a856,129,192,0.671875,130,3,13,1,2,0
+strict,T-15m at/before,winner,Price-conditioned disagreement calibration · 56d1fe36,128,192,0.66666667,130,3,14,1,3,0
+strict,T-15m at/before,winner,Disagreement reliability calibration · 0dd427f3,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Hierarchical disagreement calibration · e9740f87,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Price-conditioned disagreement calibration · eed51f39,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Disagreement reliability calibration · daf7287d,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Hierarchical disagreement calibration · 9851e409,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Price-conditioned disagreement calibration · 4f1d1012,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Disagreement reliability calibration · 857580fa,129,192,0.671875,130,2,12,0,1,0
+strict,T-15m at/before,winner,Hierarchical disagreement calibration · 58c10cc0,126,192,0.65625,130,4,17,2,6,0
+strict,T-15m at/before,winner,Price-conditioned disagreement calibration · cea79a02,129,192,0.671875,130,7,17,5,6,0
+strict,T-15m at/before,winner,Disagreement reliability calibration · d65c33ed,129,192,0.671875,130,2,12,0,1,0
+strict,T-15m at/before,winner,Hierarchical disagreement calibration · 74cae969,126,192,0.65625,130,5,18,3,7,0
+strict,T-15m at/before,winner,Price-conditioned disagreement calibration · 9cf454d6,126,192,0.65625,130,5,18,3,7,0
+strict,T-15m at/before,winner,Disagreement reliability calibration · 7eb7194a,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Hierarchical disagreement calibration · f7c50349,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Price-conditioned disagreement calibration · 07c6d81c,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Disagreement reliability calibration · 5036bd91,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Hierarchical disagreement calibration · 4765b23d,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Price-conditioned disagreement calibration · e1df3f6b,130,192,0.67708333,130,2,11,0,0,0
+strict,T-15m at/before,winner,Earlier-week election of reliability policies · 10fb97b4,127,192,0.66145833,130,4,16,2,5,0
+strict,T-1d,spread,Disagreement reliability calibration · 57e3e392,112,185,0.60540541,97,0,2,45,30,0
+strict,T-1d,spread,Hierarchical disagreement calibration · f956a1fb,102,185,0.55135135,97,3,15,48,43,0
+strict,T-1d,spread,Price-conditioned disagreement calibration · 6d62b070,105,185,0.56756757,97,2,11,44,36,0
+strict,T-1d,spread,Disagreement reliability calibration · c67143c5,107,185,0.57837838,97,7,14,47,37,0
+strict,T-1d,spread,Hierarchical disagreement calibration · 6ce3a856,105,185,0.56756757,97,7,16,47,39,0
+strict,T-1d,spread,Price-conditioned disagreement calibration · 56d1fe36,106,185,0.57297297,97,8,16,45,36,0
+strict,T-1d,spread,Disagreement reliability calibration · 0dd427f3,98,185,0.52972973,97,6,22,51,50,0
+strict,T-1d,spread,Hierarchical disagreement calibration · e9740f87,98,185,0.52972973,97,6,22,49,48,0
+strict,T-1d,spread,Price-conditioned disagreement calibration · eed51f39,102,185,0.55135135,97,4,16,47,42,0
+strict,T-1d,spread,Disagreement reliability calibration · daf7287d,97,185,0.52432432,97,9,26,45,45,0
+strict,T-1d,spread,Hierarchical disagreement calibration · 9851e409,95,185,0.51351351,97,9,28,42,44,0
+strict,T-1d,spread,Price-conditioned disagreement calibration · 4f1d1012,100,185,0.54054054,97,10,24,46,43,0
+strict,T-1d,spread,Disagreement reliability calibration · 857580fa,114,185,0.61621622,97,0,0,45,28,0
+strict,T-1d,spread,Hierarchical disagreement calibration · 58c10cc0,110,185,0.59459459,97,2,6,47,34,0
+strict,T-1d,spread,Price-conditioned disagreement calibration · cea79a02,113,185,0.61081081,97,1,2,43,27,0
+strict,T-1d,spread,Disagreement reliability calibration · d65c33ed,110,185,0.59459459,97,5,9,50,37,0
+strict,T-1d,spread,Hierarchical disagreement calibration · 74cae969,107,185,0.57837838,97,5,12,49,39,0
+strict,T-1d,spread,Price-conditioned disagreement calibration · 9cf454d6,109,185,0.58918919,97,6,11,48,36,0
+strict,T-1d,spread,Disagreement reliability calibration · 7eb7194a,110,185,0.59459459,97,2,6,47,34,0
+strict,T-1d,spread,Hierarchical disagreement calibration · f7c50349,106,185,0.57297297,97,4,12,49,40,0
+strict,T-1d,spread,Price-conditioned disagreement calibration · 07c6d81c,109,185,0.58918919,97,3,8,45,33,0
+strict,T-1d,spread,Disagreement reliability calibration · 5036bd91,106,185,0.57297297,97,6,14,51,42,0
+strict,T-1d,spread,Hierarchical disagreement calibration · 4765b23d,105,185,0.56756757,97,6,15,50,42,0
+strict,T-1d,spread,Price-conditioned disagreement calibration · e1df3f6b,105,185,0.56756757,97,7,16,49,41,0
+strict,T-1d,spread,Earlier-week election of reliability policies · 10fb97b4,111,185,0.6,97,0,3,44,30,0
+strict,T-1d,total,Disagreement reliability calibration · 57e3e392,96,185,0.51891892,91,27,51,31,26,0
+strict,T-1d,total,Hierarchical disagreement calibration · f956a1fb,95,185,0.51351351,91,27,52,31,27,0
+strict,T-1d,total,Price-conditioned disagreement calibration · 6d62b070,92,185,0.4972973,91,26,54,31,30,0
+strict,T-1d,total,Disagreement reliability calibration · c67143c5,94,185,0.50810811,91,28,54,27,24,0
+strict,T-1d,total,Hierarchical disagreement calibration · 6ce3a856,92,185,0.4972973,91,23,51,29,28,0
+strict,T-1d,total,Price-conditioned disagreement calibration · 56d1fe36,91,185,0.49189189,91,23,52,29,29,0
+strict,T-1d,total,Disagreement reliability calibration · 0dd427f3,96,185,0.51891892,91,28,52,34,29,0
+strict,T-1d,total,Hierarchical disagreement calibration · e9740f87,99,185,0.53513514,91,29,50,37,29,0
+strict,T-1d,total,Price-conditioned disagreement calibration · eed51f39,94,185,0.50810811,91,27,53,31,28,0
+strict,T-1d,total,Disagreement reliability calibration · daf7287d,95,185,0.51351351,91,30,55,29,25,0
+strict,T-1d,total,Hierarchical disagreement calibration · 9851e409,98,185,0.52972973,91,27,49,33,26,0
+strict,T-1d,total,Price-conditioned disagreement calibration · 4f1d1012,96,185,0.51891892,91,27,51,32,27,0
+strict,T-1d,total,Disagreement reliability calibration · 857580fa,94,185,0.50810811,91,26,52,21,18,0
+strict,T-1d,total,Hierarchical disagreement calibration · 58c10cc0,95,185,0.51351351,91,25,50,28,24,0
+strict,T-1d,total,Price-conditioned disagreement calibration · cea79a02,94,185,0.50810811,91,24,50,27,24,0
+strict,T-1d,total,Disagreement reliability calibration · d65c33ed,93,185,0.5027027,91,22,49,20,18,0
+strict,T-1d,total,Hierarchical disagreement calibration · 74cae969,95,185,0.51351351,91,23,48,27,23,0
+strict,T-1d,total,Price-conditioned disagreement calibration · 9cf454d6,95,185,0.51351351,91,23,48,27,23,0
+strict,T-1d,total,Disagreement reliability calibration · 7eb7194a,91,185,0.49189189,91,25,54,18,18,0
+strict,T-1d,total,Hierarchical disagreement calibration · f7c50349,94,185,0.50810811,91,26,52,21,18,0
+strict,T-1d,total,Price-conditioned disagreement calibration · 07c6d81c,95,185,0.51351351,91,24,49,27,23,0
+strict,T-1d,total,Disagreement reliability calibration · 5036bd91,92,185,0.4972973,91,23,51,16,15,0
+strict,T-1d,total,Hierarchical disagreement calibration · 4765b23d,97,185,0.52432432,91,23,46,27,21,0
+strict,T-1d,total,Price-conditioned disagreement calibration · e1df3f6b,96,185,0.51891892,91,23,47,27,22,0
+strict,T-1d,total,Earlier-week election of reliability policies · 10fb97b4,96,185,0.51891892,91,29,53,33,28,0
+strict,T-1d,winner,Disagreement reliability calibration · 57e3e392,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Hierarchical disagreement calibration · f956a1fb,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Price-conditioned disagreement calibration · 6d62b070,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Disagreement reliability calibration · c67143c5,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Hierarchical disagreement calibration · 6ce3a856,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Price-conditioned disagreement calibration · 56d1fe36,122,185,0.65945946,123,12,18,0,1,0
+strict,T-1d,winner,Disagreement reliability calibration · 0dd427f3,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Hierarchical disagreement calibration · e9740f87,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Price-conditioned disagreement calibration · eed51f39,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Disagreement reliability calibration · daf7287d,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Hierarchical disagreement calibration · 9851e409,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Price-conditioned disagreement calibration · 4f1d1012,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Disagreement reliability calibration · 857580fa,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Hierarchical disagreement calibration · 58c10cc0,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Price-conditioned disagreement calibration · cea79a02,123,185,0.66486486,123,13,18,2,2,0
+strict,T-1d,winner,Disagreement reliability calibration · d65c33ed,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Hierarchical disagreement calibration · 74cae969,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Price-conditioned disagreement calibration · 9cf454d6,122,185,0.65945946,123,12,18,0,1,0
+strict,T-1d,winner,Disagreement reliability calibration · 7eb7194a,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Hierarchical disagreement calibration · f7c50349,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Price-conditioned disagreement calibration · 07c6d81c,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Disagreement reliability calibration · 5036bd91,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Hierarchical disagreement calibration · 4765b23d,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Price-conditioned disagreement calibration · e1df3f6b,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1d,winner,Earlier-week election of reliability policies · 10fb97b4,123,185,0.66486486,123,13,18,0,0,0
+strict,T-1h,spread,Disagreement reliability calibration · 57e3e392,102,191,0.53403141,109,8,27,5,12,0
+strict,T-1h,spread,Hierarchical disagreement calibration · f956a1fb,105,191,0.54973822,109,10,26,8,12,0
+strict,T-1h,spread,Price-conditioned disagreement calibration · 6d62b070,102,191,0.53403141,109,11,30,10,17,0
+strict,T-1h,spread,Disagreement reliability calibration · c67143c5,102,191,0.53403141,109,7,26,4,11,0
+strict,T-1h,spread,Hierarchical disagreement calibration · 6ce3a856,106,191,0.55497382,109,10,25,9,12,0
+strict,T-1h,spread,Price-conditioned disagreement calibration · 56d1fe36,104,191,0.54450262,109,11,28,10,15,0
+strict,T-1h,spread,Disagreement reliability calibration · 0dd427f3,100,191,0.52356021,109,4,25,1,10,0
+strict,T-1h,spread,Hierarchical disagreement calibration · e9740f87,102,191,0.53403141,109,7,26,4,11,0
+strict,T-1h,spread,Price-conditioned disagreement calibration · eed51f39,102,191,0.53403141,109,7,26,4,11,0
+strict,T-1h,spread,Disagreement reliability calibration · daf7287d,103,191,0.53926702,109,4,22,1,7,0
+strict,T-1h,spread,Hierarchical disagreement calibration · 9851e409,102,191,0.53403141,109,7,26,4,11,0
+strict,T-1h,spread,Price-conditioned disagreement calibration · 4f1d1012,101,191,0.52879581,109,6,26,3,11,0
+strict,T-1h,spread,Disagreement reliability calibration · 857580fa,103,191,0.53926702,109,8,26,6,12,0
+strict,T-1h,spread,Hierarchical disagreement calibration · 58c10cc0,106,191,0.55497382,109,10,25,9,12,0
+strict,T-1h,spread,Price-conditioned disagreement calibration · cea79a02,102,191,0.53403141,109,16,35,17,24,0
+strict,T-1h,spread,Disagreement reliability calibration · d65c33ed,104,191,0.54450262,109,8,25,6,11,0
+strict,T-1h,spread,Hierarchical disagreement calibration · 74cae969,104,191,0.54450262,109,10,27,9,14,0
+strict,T-1h,spread,Price-conditioned disagreement calibration · 9cf454d6,100,191,0.52356021,109,15,36,14,23,0
+strict,T-1h,spread,Disagreement reliability calibration · 7eb7194a,102,191,0.53403141,109,7,26,4,11,0
+strict,T-1h,spread,Hierarchical disagreement calibration · f7c50349,102,191,0.53403141,109,7,26,4,11,0
+strict,T-1h,spread,Price-conditioned disagreement calibration · 07c6d81c,102,191,0.53403141,109,9,28,6,13,0
+strict,T-1h,spread,Disagreement reliability calibration · 5036bd91,100,191,0.52356021,109,4,25,1,10,0
+strict,T-1h,spread,Hierarchical disagreement calibration · 4765b23d,101,191,0.52879581,109,7,27,4,12,0
+strict,T-1h,spread,Price-conditioned disagreement calibration · e1df3f6b,101,191,0.52879581,109,7,27,5,13,0
+strict,T-1h,spread,Earlier-week election of reliability policies · 10fb97b4,101,191,0.52879581,109,9,29,6,14,0
+strict,T-1h,total,Disagreement reliability calibration · 57e3e392,105,191,0.54973822,109,23,40,12,16,0
+strict,T-1h,total,Hierarchical disagreement calibration · f956a1fb,105,191,0.54973822,109,23,40,12,16,0
+strict,T-1h,total,Price-conditioned disagreement calibration · 6d62b070,96,191,0.5026178,109,18,44,11,24,0
+strict,T-1h,total,Disagreement reliability calibration · c67143c5,103,191,0.53926702,109,18,37,7,13,0
+strict,T-1h,total,Hierarchical disagreement calibration · 6ce3a856,103,191,0.53926702,109,21,40,10,16,0
+strict,T-1h,total,Price-conditioned disagreement calibration · 56d1fe36,93,191,0.48691099,109,19,48,11,27,0
+strict,T-1h,total,Disagreement reliability calibration · 0dd427f3,102,191,0.53403141,109,14,34,1,8,0
+strict,T-1h,total,Hierarchical disagreement calibration · e9740f87,101,191,0.52879581,109,13,34,2,10,0
+strict,T-1h,total,Price-conditioned disagreement calibration · eed51f39,102,191,0.53403141,109,18,38,7,14,0
+strict,T-1h,total,Disagreement reliability calibration · daf7287d,103,191,0.53926702,109,15,34,0,6,0
+strict,T-1h,total,Hierarchical disagreement calibration · 9851e409,103,191,0.53926702,109,18,37,7,13,0
+strict,T-1h,total,Price-conditioned disagreement calibration · 4f1d1012,103,191,0.53926702,109,19,38,8,14,0
+strict,T-1h,total,Disagreement reliability calibration · 857580fa,102,191,0.53403141,109,14,34,1,8,0
+strict,T-1h,total,Hierarchical disagreement calibration · 58c10cc0,102,191,0.53403141,109,14,34,1,8,0
+strict,T-1h,total,Price-conditioned disagreement calibration · cea79a02,101,191,0.52879581,109,16,37,1,9,0
+strict,T-1h,total,Disagreement reliability calibration · d65c33ed,100,191,0.52356021,109,13,35,2,11,0
+strict,T-1h,total,Hierarchical disagreement calibration · 74cae969,99,191,0.51832461,109,13,36,2,12,0
+strict,T-1h,total,Price-conditioned disagreement calibration · 9cf454d6,97,191,0.5078534,109,14,39,3,15,0
+strict,T-1h,total,Disagreement reliability calibration · 7eb7194a,102,191,0.53403141,109,14,34,1,8,0
+strict,T-1h,total,Hierarchical disagreement calibration · f7c50349,102,191,0.53403141,109,14,34,1,8,0
+strict,T-1h,total,Price-conditioned disagreement calibration · 07c6d81c,103,191,0.53926702,109,15,34,0,6,0
+strict,T-1h,total,Disagreement reliability calibration · 5036bd91,109,191,0.57068063,109,15,28,0,0,0
+strict,T-1h,total,Hierarchical disagreement calibration · 4765b23d,102,191,0.53403141,109,14,34,1,8,0
+strict,T-1h,total,Price-conditioned disagreement calibration · e1df3f6b,100,191,0.52356021,109,13,35,2,11,0
+strict,T-1h,total,Earlier-week election of reliability policies · 10fb97b4,100,191,0.52356021,109,15,37,4,13,0
+strict,T-1h,winner,Disagreement reliability calibration · 57e3e392,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Hierarchical disagreement calibration · f956a1fb,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Price-conditioned disagreement calibration · 6d62b070,120,185,0.64864865,122,5,15,1,3,0
+strict,T-1h,winner,Disagreement reliability calibration · c67143c5,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Hierarchical disagreement calibration · 6ce3a856,120,185,0.64864865,122,5,15,0,2,0
+strict,T-1h,winner,Price-conditioned disagreement calibration · 56d1fe36,120,185,0.64864865,122,5,15,0,2,0
+strict,T-1h,winner,Disagreement reliability calibration · 0dd427f3,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Hierarchical disagreement calibration · e9740f87,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Price-conditioned disagreement calibration · eed51f39,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Disagreement reliability calibration · daf7287d,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Hierarchical disagreement calibration · 9851e409,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Price-conditioned disagreement calibration · 4f1d1012,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Disagreement reliability calibration · 857580fa,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Hierarchical disagreement calibration · 58c10cc0,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Price-conditioned disagreement calibration · cea79a02,120,185,0.64864865,122,5,15,1,3,0
+strict,T-1h,winner,Disagreement reliability calibration · d65c33ed,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Hierarchical disagreement calibration · 74cae969,120,185,0.64864865,122,6,16,1,3,0
+strict,T-1h,winner,Price-conditioned disagreement calibration · 9cf454d6,120,185,0.64864865,122,6,16,1,3,0
+strict,T-1h,winner,Disagreement reliability calibration · 7eb7194a,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Hierarchical disagreement calibration · f7c50349,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Price-conditioned disagreement calibration · 07c6d81c,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Disagreement reliability calibration · 5036bd91,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Hierarchical disagreement calibration · 4765b23d,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Price-conditioned disagreement calibration · e1df3f6b,122,185,0.65945946,122,5,13,0,0,0
+strict,T-1h,winner,Earlier-week election of reliability policies · 10fb97b4,122,185,0.65945946,122,5,13,0,0,0
+strict,T-5d,spread,Disagreement reliability calibration · 57e3e392,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Hierarchical disagreement calibration · f956a1fb,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Price-conditioned disagreement calibration · 6d62b070,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Disagreement reliability calibration · c67143c5,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Hierarchical disagreement calibration · 6ce3a856,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Price-conditioned disagreement calibration · 56d1fe36,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Disagreement reliability calibration · 0dd427f3,101,181,0.55801105,81,40,39,73,53,0
+strict,T-5d,spread,Hierarchical disagreement calibration · e9740f87,98,181,0.54143646,81,38,40,68,51,0
+strict,T-5d,spread,Price-conditioned disagreement calibration · eed51f39,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Disagreement reliability calibration · daf7287d,101,181,0.55801105,81,40,39,73,53,0
+strict,T-5d,spread,Hierarchical disagreement calibration · 9851e409,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Price-conditioned disagreement calibration · 4f1d1012,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Disagreement reliability calibration · 857580fa,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Hierarchical disagreement calibration · 58c10cc0,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Price-conditioned disagreement calibration · cea79a02,101,181,0.55801105,81,38,37,67,47,0
+strict,T-5d,spread,Disagreement reliability calibration · d65c33ed,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Hierarchical disagreement calibration · 74cae969,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Price-conditioned disagreement calibration · 9cf454d6,101,181,0.55801105,81,38,37,67,47,0
+strict,T-5d,spread,Disagreement reliability calibration · 7eb7194a,99,181,0.54696133,81,40,41,70,52,0
+strict,T-5d,spread,Hierarchical disagreement calibration · f7c50349,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Price-conditioned disagreement calibration · 07c6d81c,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Disagreement reliability calibration · 5036bd91,99,181,0.54696133,81,40,41,70,52,0
+strict,T-5d,spread,Hierarchical disagreement calibration · 4765b23d,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Price-conditioned disagreement calibration · e1df3f6b,100,181,0.55248619,81,38,38,67,48,0
+strict,T-5d,spread,Earlier-week election of reliability policies · 10fb97b4,100,181,0.55248619,81,38,38,71,52,0
+strict,T-5d,total,Disagreement reliability calibration · 57e3e392,79,181,0.43646409,95,25,58,22,38,0
+strict,T-5d,total,Hierarchical disagreement calibration · f956a1fb,80,181,0.44198895,95,25,57,23,38,0
+strict,T-5d,total,Price-conditioned disagreement calibration · 6d62b070,79,181,0.43646409,95,23,56,25,41,0
+strict,T-5d,total,Disagreement reliability calibration · c67143c5,79,181,0.43646409,95,25,58,22,38,0
+strict,T-5d,total,Hierarchical disagreement calibration · 6ce3a856,80,181,0.44198895,95,25,57,23,38,0
+strict,T-5d,total,Price-conditioned disagreement calibration · 56d1fe36,79,181,0.43646409,95,23,56,26,42,0
+strict,T-5d,total,Disagreement reliability calibration · 0dd427f3,79,181,0.43646409,95,25,58,22,38,0
+strict,T-5d,total,Hierarchical disagreement calibration · e9740f87,79,181,0.43646409,95,25,58,22,38,0
+strict,T-5d,total,Price-conditioned disagreement calibration · eed51f39,80,181,0.44198895,95,25,57,23,38,0
+strict,T-5d,total,Disagreement reliability calibration · daf7287d,79,181,0.43646409,95,25,58,22,38,0
+strict,T-5d,total,Hierarchical disagreement calibration · 9851e409,80,181,0.44198895,95,25,57,23,38,0
+strict,T-5d,total,Price-conditioned disagreement calibration · 4f1d1012,80,181,0.44198895,95,25,57,23,38,0
+strict,T-5d,total,Disagreement reliability calibration · 857580fa,80,181,0.44198895,95,21,53,14,29,0
+strict,T-5d,total,Hierarchical disagreement calibration · 58c10cc0,81,181,0.44751381,95,21,52,15,29,0
+strict,T-5d,total,Price-conditioned disagreement calibration · cea79a02,81,181,0.44751381,95,21,52,15,29,0
+strict,T-5d,total,Disagreement reliability calibration · d65c33ed,80,181,0.44198895,95,21,53,14,29,0
+strict,T-5d,total,Hierarchical disagreement calibration · 74cae969,81,181,0.44751381,95,21,52,15,29,0
+strict,T-5d,total,Price-conditioned disagreement calibration · 9cf454d6,81,181,0.44751381,95,21,52,15,29,0
+strict,T-5d,total,Disagreement reliability calibration · 7eb7194a,82,181,0.45303867,95,23,53,8,21,0
+strict,T-5d,total,Hierarchical disagreement calibration · f7c50349,80,181,0.44198895,95,22,54,9,24,0
+strict,T-5d,total,Price-conditioned disagreement calibration · 07c6d81c,81,181,0.44751381,95,23,54,12,26,0
+strict,T-5d,total,Disagreement reliability calibration · 5036bd91,82,181,0.45303867,95,23,53,8,21,0
+strict,T-5d,total,Hierarchical disagreement calibration · 4765b23d,80,181,0.44198895,95,22,54,9,24,0
+strict,T-5d,total,Price-conditioned disagreement calibration · e1df3f6b,81,181,0.44751381,95,23,54,12,26,0
+strict,T-5d,total,Earlier-week election of reliability policies · 10fb97b4,77,181,0.42541436,95,21,56,20,38,0
+strict,T-5d,winner,Disagreement reliability calibration · 57e3e392,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Hierarchical disagreement calibration · f956a1fb,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Price-conditioned disagreement calibration · 6d62b070,123,184,0.66847826,122,2,6,1,0,0
+strict,T-5d,winner,Disagreement reliability calibration · c67143c5,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Hierarchical disagreement calibration · 6ce3a856,123,184,0.66847826,122,2,6,1,0,0
+strict,T-5d,winner,Price-conditioned disagreement calibration · 56d1fe36,123,184,0.66847826,122,2,6,1,0,0
+strict,T-5d,winner,Disagreement reliability calibration · 0dd427f3,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Hierarchical disagreement calibration · e9740f87,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Price-conditioned disagreement calibration · eed51f39,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Disagreement reliability calibration · daf7287d,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Hierarchical disagreement calibration · 9851e409,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Price-conditioned disagreement calibration · 4f1d1012,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Disagreement reliability calibration · 857580fa,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Hierarchical disagreement calibration · 58c10cc0,122,184,0.66304348,122,2,7,1,1,0
+strict,T-5d,winner,Price-conditioned disagreement calibration · cea79a02,123,184,0.66847826,122,3,7,2,1,0
+strict,T-5d,winner,Disagreement reliability calibration · d65c33ed,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Hierarchical disagreement calibration · 74cae969,123,184,0.66847826,122,3,7,2,1,0
+strict,T-5d,winner,Price-conditioned disagreement calibration · 9cf454d6,123,184,0.66847826,122,3,7,2,1,0
+strict,T-5d,winner,Disagreement reliability calibration · 7eb7194a,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Hierarchical disagreement calibration · f7c50349,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Price-conditioned disagreement calibration · 07c6d81c,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Disagreement reliability calibration · 5036bd91,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Hierarchical disagreement calibration · 4765b23d,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Price-conditioned disagreement calibration · e1df3f6b,122,184,0.66304348,122,1,6,0,0,0
+strict,T-5d,winner,Earlier-week election of reliability policies · 10fb97b4,122,184,0.66304348,122,1,6,0,0,0
+strict,T-15m certified,spread,Disagreement reliability calibration · 57e3e392,84,178,0.47191011,91,29,53,15,22,0
+strict,T-15m certified,spread,Hierarchical disagreement calibration · f956a1fb,85,178,0.47752809,91,29,52,17,23,0
+strict,T-15m certified,spread,Price-conditioned disagreement calibration · 6d62b070,85,178,0.47752809,91,29,52,17,23,0
+strict,T-15m certified,spread,Disagreement reliability calibration · c67143c5,89,178,0.5,91,32,51,21,23,0
+strict,T-15m certified,spread,Hierarchical disagreement calibration · 6ce3a856,87,178,0.48876404,91,32,53,24,28,0
+strict,T-15m certified,spread,Price-conditioned disagreement calibration · 56d1fe36,88,178,0.49438202,91,32,52,26,29,0
+strict,T-15m certified,spread,Disagreement reliability calibration · 0dd427f3,82,178,0.46067416,91,26,52,10,19,0
+strict,T-15m certified,spread,Hierarchical disagreement calibration · e9740f87,85,178,0.47752809,91,28,51,14,20,0
+strict,T-15m certified,spread,Price-conditioned disagreement calibration · eed51f39,84,178,0.47191011,91,29,53,15,22,0
+strict,T-15m certified,spread,Disagreement reliability calibration · daf7287d,81,178,0.45505618,91,25,52,12,22,0
+strict,T-15m certified,spread,Hierarchical disagreement calibration · 9851e409,86,178,0.48314607,91,29,51,18,23,0
+strict,T-15m certified,spread,Price-conditioned disagreement calibration · 4f1d1012,87,178,0.48876404,91,30,51,20,24,0
+strict,T-15m certified,spread,Disagreement reliability calibration · 857580fa,91,178,0.51123596,91,31,48,16,16,0
+strict,T-15m certified,spread,Hierarchical disagreement calibration · 58c10cc0,91,178,0.51123596,91,31,48,16,16,0
+strict,T-15m certified,spread,Price-conditioned disagreement calibration · cea79a02,89,178,0.5,91,32,51,17,19,0
+strict,T-15m certified,spread,Disagreement reliability calibration · d65c33ed,96,178,0.53932584,91,33,45,27,22,0
+strict,T-15m certified,spread,Hierarchical disagreement calibration · 74cae969,94,178,0.52808989,91,33,47,29,26,0
+strict,T-15m certified,spread,Price-conditioned disagreement calibration · 9cf454d6,95,178,0.53370787,91,34,47,29,25,0
+strict,T-15m certified,spread,Disagreement reliability calibration · 7eb7194a,91,178,0.51123596,91,30,47,12,12,0
+strict,T-15m certified,spread,Hierarchical disagreement calibration · f7c50349,92,178,0.51685393,91,31,47,14,13,0
+strict,T-15m certified,spread,Price-conditioned disagreement calibration · 07c6d81c,88,178,0.49438202,91,32,52,15,18,0
+strict,T-15m certified,spread,Disagreement reliability calibration · 5036bd91,93,178,0.52247191,91,32,47,20,18,0
+strict,T-15m certified,spread,Hierarchical disagreement calibration · 4765b23d,90,178,0.50561798,91,33,51,22,23,0
+strict,T-15m certified,spread,Price-conditioned disagreement calibration · e1df3f6b,91,178,0.51123596,91,33,50,24,24,0
+strict,T-15m certified,spread,Earlier-week election of reliability policies · 10fb97b4,91,178,0.51123596,91,33,50,23,23,0
+strict,T-15m certified,total,Disagreement reliability calibration · 57e3e392,80,175,0.45714286,89,25,56,27,36,0
+strict,T-15m certified,total,Hierarchical disagreement calibration · f956a1fb,85,175,0.48571429,89,25,51,28,32,0
+strict,T-15m certified,total,Price-conditioned disagreement calibration · 6d62b070,88,175,0.50285714,89,28,51,31,32,0
+strict,T-15m certified,total,Disagreement reliability calibration · c67143c5,92,175,0.52571429,89,27,46,34,31,0
+strict,T-15m certified,total,Hierarchical disagreement calibration · 6ce3a856,90,175,0.51428571,89,25,46,34,33,0
+strict,T-15m certified,total,Price-conditioned disagreement calibration · 56d1fe36,90,175,0.51428571,89,25,46,34,33,0
+strict,T-15m certified,total,Disagreement reliability calibration · 0dd427f3,75,175,0.42857143,89,26,62,21,35,0
+strict,T-15m certified,total,Hierarchical disagreement calibration · e9740f87,75,175,0.42857143,89,26,62,18,32,0
+strict,T-15m certified,total,Price-conditioned disagreement calibration · eed51f39,80,175,0.45714286,89,25,56,22,31,0
+strict,T-15m certified,total,Disagreement reliability calibration · daf7287d,81,175,0.46285714,89,24,54,18,26,0
+strict,T-15m certified,total,Hierarchical disagreement calibration · 9851e409,85,175,0.48571429,89,24,50,26,30,0
+strict,T-15m certified,total,Price-conditioned disagreement calibration · 4f1d1012,90,175,0.51428571,89,25,46,32,31,0
+strict,T-15m certified,total,Disagreement reliability calibration · 857580fa,80,175,0.45714286,89,25,56,23,32,0
+strict,T-15m certified,total,Hierarchical disagreement calibration · 58c10cc0,86,175,0.49142857,89,25,50,31,34,0
+strict,T-15m certified,total,Price-conditioned disagreement calibration · cea79a02,86,175,0.49142857,89,25,50,31,34,0
+strict,T-15m certified,total,Disagreement reliability calibration · d65c33ed,88,175,0.50285714,89,24,47,33,34,0
+strict,T-15m certified,total,Hierarchical disagreement calibration · 74cae969,87,175,0.49714286,89,22,46,34,36,0
+strict,T-15m certified,total,Price-conditioned disagreement calibration · 9cf454d6,87,175,0.49714286,89,22,46,34,36,0
+strict,T-15m certified,total,Disagreement reliability calibration · 7eb7194a,80,175,0.45714286,89,25,56,23,32,0
+strict,T-15m certified,total,Hierarchical disagreement calibration · f7c50349,84,175,0.48,89,24,51,24,29,0
+strict,T-15m certified,total,Price-conditioned disagreement calibration · 07c6d81c,84,175,0.48,89,24,51,24,29,0
+strict,T-15m certified,total,Disagreement reliability calibration · 5036bd91,85,175,0.48571429,89,24,50,25,29,0
+strict,T-15m certified,total,Hierarchical disagreement calibration · 4765b23d,88,175,0.50285714,89,21,44,32,33,0
+strict,T-15m certified,total,Price-conditioned disagreement calibration · e1df3f6b,87,175,0.49714286,89,22,46,34,36,0
+strict,T-15m certified,total,Earlier-week election of reliability policies · 10fb97b4,86,175,0.49142857,89,25,50,36,39,0
+strict,T-15m certified,winner,Disagreement reliability calibration · 57e3e392,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Hierarchical disagreement calibration · f956a1fb,128,191,0.67015707,129,3,13,1,2,0
+strict,T-15m certified,winner,Price-conditioned disagreement calibration · 6d62b070,129,191,0.67539267,129,4,13,2,2,0
+strict,T-15m certified,winner,Disagreement reliability calibration · c67143c5,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Hierarchical disagreement calibration · 6ce3a856,128,191,0.67015707,129,3,13,1,2,0
+strict,T-15m certified,winner,Price-conditioned disagreement calibration · 56d1fe36,127,191,0.66492147,129,3,14,1,3,0
+strict,T-15m certified,winner,Disagreement reliability calibration · 0dd427f3,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Hierarchical disagreement calibration · e9740f87,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Price-conditioned disagreement calibration · eed51f39,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Disagreement reliability calibration · daf7287d,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Hierarchical disagreement calibration · 9851e409,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Price-conditioned disagreement calibration · 4f1d1012,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Disagreement reliability calibration · 857580fa,128,191,0.67015707,129,2,12,0,1,0
+strict,T-15m certified,winner,Hierarchical disagreement calibration · 58c10cc0,125,191,0.65445026,129,4,17,2,6,0
+strict,T-15m certified,winner,Price-conditioned disagreement calibration · cea79a02,128,191,0.67015707,129,7,17,5,6,0
+strict,T-15m certified,winner,Disagreement reliability calibration · d65c33ed,128,191,0.67015707,129,2,12,0,1,0
+strict,T-15m certified,winner,Hierarchical disagreement calibration · 74cae969,125,191,0.65445026,129,5,18,3,7,0
+strict,T-15m certified,winner,Price-conditioned disagreement calibration · 9cf454d6,125,191,0.65445026,129,5,18,3,7,0
+strict,T-15m certified,winner,Disagreement reliability calibration · 7eb7194a,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Hierarchical disagreement calibration · f7c50349,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Price-conditioned disagreement calibration · 07c6d81c,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Disagreement reliability calibration · 5036bd91,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Hierarchical disagreement calibration · 4765b23d,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Price-conditioned disagreement calibration · e1df3f6b,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m certified,winner,Earlier-week election of reliability policies · 10fb97b4,126,191,0.65968586,129,4,16,2,5,0
+strict,T-15m exact,spread,Disagreement reliability calibration · 57e3e392,92,192,0.47916667,99,31,54,15,22,0
+strict,T-15m exact,spread,Hierarchical disagreement calibration · f956a1fb,93,192,0.484375,99,31,53,17,23,0
+strict,T-15m exact,spread,Price-conditioned disagreement calibration · 6d62b070,93,192,0.484375,99,31,53,17,23,0
+strict,T-15m exact,spread,Disagreement reliability calibration · c67143c5,99,192,0.515625,99,35,51,23,23,0
+strict,T-15m exact,spread,Hierarchical disagreement calibration · 6ce3a856,97,192,0.50520833,99,35,53,26,28,0
+strict,T-15m exact,spread,Price-conditioned disagreement calibration · 56d1fe36,98,192,0.51041667,99,35,52,28,29,0
+strict,T-15m exact,spread,Disagreement reliability calibration · 0dd427f3,90,192,0.46875,99,28,53,10,19,0
+strict,T-15m exact,spread,Hierarchical disagreement calibration · e9740f87,93,192,0.484375,99,30,52,14,20,0
+strict,T-15m exact,spread,Price-conditioned disagreement calibration · eed51f39,92,192,0.47916667,99,31,54,15,22,0
+strict,T-15m exact,spread,Disagreement reliability calibration · daf7287d,90,192,0.46875,99,28,53,13,22,0
+strict,T-15m exact,spread,Hierarchical disagreement calibration · 9851e409,96,192,0.5,99,32,51,20,23,0
+strict,T-15m exact,spread,Price-conditioned disagreement calibration · 4f1d1012,97,192,0.50520833,99,33,51,22,24,0
+strict,T-15m exact,spread,Disagreement reliability calibration · 857580fa,99,192,0.515625,99,33,49,16,16,0
+strict,T-15m exact,spread,Hierarchical disagreement calibration · 58c10cc0,99,192,0.515625,99,33,49,16,16,0
+strict,T-15m exact,spread,Price-conditioned disagreement calibration · cea79a02,97,192,0.50520833,99,34,52,17,19,0
+strict,T-15m exact,spread,Disagreement reliability calibration · d65c33ed,106,192,0.55208333,99,36,45,29,22,0
+strict,T-15m exact,spread,Hierarchical disagreement calibration · 74cae969,104,192,0.54166667,99,36,47,31,26,0
+strict,T-15m exact,spread,Price-conditioned disagreement calibration · 9cf454d6,105,192,0.546875,99,37,47,31,25,0
+strict,T-15m exact,spread,Disagreement reliability calibration · 7eb7194a,99,192,0.515625,99,32,48,12,12,0
+strict,T-15m exact,spread,Hierarchical disagreement calibration · f7c50349,100,192,0.52083333,99,33,48,14,13,0
+strict,T-15m exact,spread,Price-conditioned disagreement calibration · 07c6d81c,96,192,0.5,99,34,53,15,18,0
+strict,T-15m exact,spread,Disagreement reliability calibration · 5036bd91,102,192,0.53125,99,35,48,21,18,0
+strict,T-15m exact,spread,Hierarchical disagreement calibration · 4765b23d,100,192,0.52083333,99,36,51,24,23,0
+strict,T-15m exact,spread,Price-conditioned disagreement calibration · e1df3f6b,101,192,0.52604167,99,36,50,26,24,0
+strict,T-15m exact,spread,Earlier-week election of reliability policies · 10fb97b4,101,192,0.52604167,99,36,50,25,23,0
+strict,T-15m exact,total,Disagreement reliability calibration · 57e3e392,91,192,0.47395833,101,28,59,29,39,0
+strict,T-15m exact,total,Hierarchical disagreement calibration · f956a1fb,97,192,0.50520833,101,30,55,30,34,0
+strict,T-15m exact,total,Price-conditioned disagreement calibration · 6d62b070,100,192,0.52083333,101,33,55,33,34,0
+strict,T-15m exact,total,Disagreement reliability calibration · c67143c5,103,192,0.53645833,101,29,48,36,34,0
+strict,T-15m exact,total,Hierarchical disagreement calibration · 6ce3a856,101,192,0.52604167,101,27,48,36,36,0
+strict,T-15m exact,total,Price-conditioned disagreement calibration · 56d1fe36,101,192,0.52604167,101,27,48,36,36,0
+strict,T-15m exact,total,Disagreement reliability calibration · 0dd427f3,86,192,0.44791667,101,29,65,23,38,0
+strict,T-15m exact,total,Hierarchical disagreement calibration · e9740f87,85,192,0.44270833,101,29,66,19,35,0
+strict,T-15m exact,total,Price-conditioned disagreement calibration · eed51f39,90,192,0.46875,101,28,60,23,34,0
+strict,T-15m exact,total,Disagreement reliability calibration · daf7287d,93,192,0.484375,101,30,59,20,28,0
+strict,T-15m exact,total,Hierarchical disagreement calibration · 9851e409,96,192,0.5,101,27,53,28,33,0
+strict,T-15m exact,total,Price-conditioned disagreement calibration · 4f1d1012,101,192,0.52604167,101,27,48,34,34,0
+strict,T-15m exact,total,Disagreement reliability calibration · 857580fa,90,192,0.46875,101,28,60,24,35,0
+strict,T-15m exact,total,Hierarchical disagreement calibration · 58c10cc0,98,192,0.51041667,101,28,52,33,36,0
+strict,T-15m exact,total,Price-conditioned disagreement calibration · cea79a02,98,192,0.51041667,101,28,52,33,36,0
+strict,T-15m exact,total,Disagreement reliability calibration · d65c33ed,99,192,0.515625,101,26,49,35,37,0
+strict,T-15m exact,total,Hierarchical disagreement calibration · 74cae969,97,192,0.50520833,101,23,48,36,40,0
+strict,T-15m exact,total,Price-conditioned disagreement calibration · 9cf454d6,97,192,0.50520833,101,23,48,36,40,0
+strict,T-15m exact,total,Disagreement reliability calibration · 7eb7194a,90,192,0.46875,101,28,60,24,35,0
+strict,T-15m exact,total,Hierarchical disagreement calibration · f7c50349,95,192,0.49479167,101,29,56,25,31,0
+strict,T-15m exact,total,Price-conditioned disagreement calibration · 07c6d81c,95,192,0.49479167,101,29,56,25,31,0
+strict,T-15m exact,total,Disagreement reliability calibration · 5036bd91,97,192,0.50520833,101,28,53,27,31,0
+strict,T-15m exact,total,Hierarchical disagreement calibration · 4765b23d,98,192,0.51041667,101,22,46,34,37,0
+strict,T-15m exact,total,Price-conditioned disagreement calibration · e1df3f6b,97,192,0.50520833,101,23,48,36,40,0
+strict,T-15m exact,total,Earlier-week election of reliability policies · 10fb97b4,97,192,0.50520833,101,27,52,38,42,0
+strict,T-15m exact,winner,Disagreement reliability calibration · 57e3e392,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Hierarchical disagreement calibration · f956a1fb,128,191,0.67015707,129,3,13,1,2,0
+strict,T-15m exact,winner,Price-conditioned disagreement calibration · 6d62b070,129,191,0.67539267,129,4,13,2,2,0
+strict,T-15m exact,winner,Disagreement reliability calibration · c67143c5,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Hierarchical disagreement calibration · 6ce3a856,128,191,0.67015707,129,3,13,1,2,0
+strict,T-15m exact,winner,Price-conditioned disagreement calibration · 56d1fe36,127,191,0.66492147,129,3,14,1,3,0
+strict,T-15m exact,winner,Disagreement reliability calibration · 0dd427f3,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Hierarchical disagreement calibration · e9740f87,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Price-conditioned disagreement calibration · eed51f39,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Disagreement reliability calibration · daf7287d,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Hierarchical disagreement calibration · 9851e409,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Price-conditioned disagreement calibration · 4f1d1012,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Disagreement reliability calibration · 857580fa,128,191,0.67015707,129,2,12,0,1,0
+strict,T-15m exact,winner,Hierarchical disagreement calibration · 58c10cc0,125,191,0.65445026,129,4,17,2,6,0
+strict,T-15m exact,winner,Price-conditioned disagreement calibration · cea79a02,128,191,0.67015707,129,7,17,5,6,0
+strict,T-15m exact,winner,Disagreement reliability calibration · d65c33ed,128,191,0.67015707,129,2,12,0,1,0
+strict,T-15m exact,winner,Hierarchical disagreement calibration · 74cae969,125,191,0.65445026,129,5,18,3,7,0
+strict,T-15m exact,winner,Price-conditioned disagreement calibration · 9cf454d6,125,191,0.65445026,129,5,18,3,7,0
+strict,T-15m exact,winner,Disagreement reliability calibration · 7eb7194a,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Hierarchical disagreement calibration · f7c50349,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Price-conditioned disagreement calibration · 07c6d81c,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Disagreement reliability calibration · 5036bd91,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Hierarchical disagreement calibration · 4765b23d,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Price-conditioned disagreement calibration · e1df3f6b,129,191,0.67539267,129,2,11,0,0,0
+strict,T-15m exact,winner,Earlier-week election of reliability policies · 10fb97b4,126,191,0.65968586,129,4,16,2,5,0

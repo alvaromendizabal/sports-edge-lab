@@ -10,16 +10,16 @@
   "original_contract_and_quote_clocks_preserved": true,
   "original_issues_preserved": true,
   "panels": 42,
-  "quote_capture_completed_utc": null,
-  "quote_capture_run_id": null,
+  "quote_capture_completed_utc": "2026-12-09T18:03:55.386917+00:00",
+  "quote_capture_run_id": "20261209T180351Z-8d3d50a64b",
   "ranking_class": "Separate registered comparison on the verified production targets",
-  "ranking_registration_sha256": "1bec0f5add4b5c09633c4c57c42bc78ea6dc13a70705ad4e991873c77f81ab3b",
-  "ranking_source_manifest_sha256": "c400a83b388bbd9180d51e2aae5929369d20f03d8b737641b2336fa5446a1e46",
+  "ranking_registration_sha256": "1fe0ec87c73596f46b689818c146ae139f05509cc6293e9981f611ce54a6bc63",
+  "ranking_source_manifest_sha256": "0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006",
   "source_run": "20261209T172840Z-cfe73e3751",
   "source_sha256": {
-    "ballots": "3f3e48978b481691cbfe086eaf4edf4f8587d8d71c604117ba3f08c2fd14fd90",
+    "ballots": "aaaf79cd66ff0a0ed04aa7a15b80a70f8384fbd82c8a1402301a8ec601d1adc0",
     "champion": "7fe320167c8cd95c67512e3f5e45340be42812db97df39bd83d5456f54eb1c92",
-    "ranks": "7d0291d270217b048c59e4e997ee284d93d6ce488d017ab92d31f843d1833d24",
+    "ranks": "4d1aa2844160bd825c574ccadbebfe7e25714a9582b388fcccd96b36eb8f3380",
     "winner": "312cb043dcba86311de70974a9442a720ee3358f2997e392a625e58ecc0adccf"
   }
 }
