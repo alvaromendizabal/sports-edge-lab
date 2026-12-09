@@ -1,0 +1,67 @@
+{
+  "baseline_manifest_sha256": "262bbf0a066d641eb252fe89f63dbd6a8fed94c86c40b4fe38d671bf34a49684",
+  "baseline_run_id": "20261209T071753Z-0e7dba5c88",
+  "checkpoint": "20261209T071753Z-0e7dba5c88",
+  "cold_warm_study_and_issue_bytes_identical": true,
+  "executable_bytes": 70312959,
+  "native_receipt_sha256": "f0f830b02d6b1484878d31358bca9b2583910326bcd0d40899cc189123e1345a",
+  "owner_main_launched": false,
+  "production_pointer_unchanged": true,
+  "qualification_series": "d93460aeb7a94fdebd4a9889ea49d97e",
+  "runs": [
+    {
+      "archive_settings": 36228,
+      "failed": 0,
+      "manifest_sha256": "8095837b45f15b1539d282cb73a25708de95dd578fd3bdef338341e1c91fa763",
+      "phase": "cold",
+      "primary_issues_sha256": "a391396fa99f269787df62e0e1c14d2dc4e71ef70a4a8eb53f27bf5e93e8dd16",
+      "repriced": 579,
+      "run_id": "20261209T075945Z-3ba3a9ac87",
+      "stages": 7,
+      "study_outputs": {
+        "candidate-fixture-votes.csv.gz": "2c92ace56bad239952c3acd4761420167e4652d6c25c84265a38667f3db08745",
+        "family-ablations.csv": "6456fe0a289a919781acee73501f7cb73e421666b35e3eaeb28171826bfef4c5",
+        "market-leaders.csv": "a6172e8d9bae95a496d2686bd65700d3de97d2eb23d9675702adde09900f449d",
+        "registration.json": "52d3ab600ff2d542b3edd984eea2905bee09768063bd283c25e7016be1e24c8c",
+        "scorecards.csv": "45558e648d8b7397b17b3a24b7dce67e60410da451827b273d09eeb43240582b",
+        "top-five-game-ballots.csv.gz": "602c75836b7ac86cf760ab970114313244c8823227c0b930b2769394cced21ac",
+        "top-five.csv": "ec4c9833e0ca1d4c65ee9cdca97fc248bcd4f5b6f3a303cc4f30f38c08ae7545",
+        "weekly-freezes.csv": "4ca57ddcd080b909f19884da1764dd7fa316de928fcf09214944a8e175e3ce60"
+      },
+      "substages": 63,
+      "verified_members": 4218,
+      "winner_issues_sha256": "5e3ee45a7fc8b5f4b8886a139fcf11f05fb7c99b260d196dfe5dc5dc4d36b514"
+    },
+    {
+      "archive_settings": 36228,
+      "failed": 0,
+      "manifest_sha256": "e06a11d765c96c47110547280cec58314643c42d9b11c5b76ccdcec3c568db2f",
+      "phase": "warm",
+      "primary_issues_sha256": "a391396fa99f269787df62e0e1c14d2dc4e71ef70a4a8eb53f27bf5e93e8dd16",
+      "repriced": 579,
+      "run_id": "20261209T080418Z-307afc1084",
+      "stages": 7,
+      "study_outputs": {
+        "candidate-fixture-votes.csv.gz": "2c92ace56bad239952c3acd4761420167e4652d6c25c84265a38667f3db08745",
+        "family-ablations.csv": "6456fe0a289a919781acee73501f7cb73e421666b35e3eaeb28171826bfef4c5",
+        "market-leaders.csv": "a6172e8d9bae95a496d2686bd65700d3de97d2eb23d9675702adde09900f449d",
+        "registration.json": "52d3ab600ff2d542b3edd984eea2905bee09768063bd283c25e7016be1e24c8c",
+        "scorecards.csv": "45558e648d8b7397b17b3a24b7dce67e60410da451827b273d09eeb43240582b",
+        "top-five-game-ballots.csv.gz": "602c75836b7ac86cf760ab970114313244c8823227c0b930b2769394cced21ac",
+        "top-five.csv": "ec4c9833e0ca1d4c65ee9cdca97fc248bcd4f5b6f3a303cc4f30f38c08ae7545",
+        "weekly-freezes.csv": "4ca57ddcd080b909f19884da1764dd7fa316de928fcf09214944a8e175e3ce60"
+      },
+      "substages": 63,
+      "verified_members": 4218,
+      "winner_issues_sha256": "5e3ee45a7fc8b5f4b8886a139fcf11f05fb7c99b260d196dfe5dc5dc4d36b514"
+    }
+  ],
+  "s3_executable_download_sha256_verified": true,
+  "schema": "NFL_V15_NATIVE_QUALIFICATION_PUBLIC_V1",
+  "sha256": "4838e957030cd4198624281f8fb0d0d2cd981c134b7273aafc0ffb5621287f6d",
+  "space_installation_evidence": "Exact executable SHA verified by owner session before invoking the guarded launcher",
+  "space_installed_sha256_verified": true,
+  "status": "VERIFIED_COLD_AND_WARM_NATIVE_QUALIFICATION",
+  "summary": "Cold and warm owner-Space qualification each passed 7/7 stages and 63/63 substages with zero execution failures. Each pass repriced 579 saved forecasts and replayed 36,228 archived settings. Study outputs and original issue hashes matched; the full uploaded executable passed independent SHA-256 readback. The main run is owner-launched.",
+  "verified_utc": "2026-12-09T08:05:39Z"
+}

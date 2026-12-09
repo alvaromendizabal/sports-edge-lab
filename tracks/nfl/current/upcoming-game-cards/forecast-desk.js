@@ -1,0 +1,178 @@
+"use strict";
+(() => {
+  const data = window.NFL_DESK;
+  if (!data) return;
+  const by = id => document.getElementById(id);
+  const make = (tag, text, cls) => {
+    const node = document.createElement(tag);
+    if (text !== undefined && text !== null) node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  };
+  const formatter = new Intl.DateTimeFormat("en-US", {timeZone:"America/Los_Angeles",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",second:"2-digit",timeZoneName:"short"});
+  const dateFormatter = new Intl.DateTimeFormat("en-US", {timeZone:"America/Los_Angeles",weekday:"long",month:"short",day:"numeric"});
+  const shortFormatter = new Intl.DateTimeFormat("en-US", {timeZone:"America/Los_Angeles",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"});
+  const time = value => value ? formatter.format(new Date(value)) : "Unavailable";
+  const shortTime = value => value ? shortFormatter.format(new Date(value)) : "Unavailable";
+  const pct = (correct, graded) => +graded ? (100 * +correct / +graded).toFixed(2) + "%" : "Unavailable";
+  const markets = ["winner", "spread", "total"];
+  const marketNames = {winner:"Winner", spread:"Spread", total:"Total"};
+  const names = {"T-5d":"T−5 days", "T-1d":"T−1 day", "T-1h":"At or before T−1 hour", "T-15m":"T−15 minutes", "T-15m at/before":"At or just before T−15", "T-15m exact":"Exact T−15", "T-15m certified":"Certified exact T−15"};
+  const percentScore = row => row.decision_score !== "" && row.decision_score !== undefined ? (100 * Number(row.decision_score)).toFixed(1) + "%" : null;
+  const wilson = (c, n) => {
+    c = +c; n = +n;
+    if (!n) return "Unavailable";
+    const z = 1.95996398454, p = c/n, d = 1+z*z/n, center = (p+z*z/2/n)/d, radius = z*Math.sqrt(p*(1-p)/n+z*z/4/n/n)/d;
+    return (100*(center-radius)).toFixed(1)+"–"+(100*(center+radius)).toFixed(1)+"%";
+  };
+
+  function gameCard(group) {
+    const first = group[0], card = make("article", null, "game-card");
+    card.dataset.game = first.game_id;
+    const top = make("div", null, "game-top");
+    top.append(make("span", shortTime(first.kickoff_utc), "game-time"));
+    const older = group.some(r => new Date(r.quote_utc) < new Date(data.snapshot.latest_quote));
+    top.append(make("span", older ? "Earlier verified quote" : "Issued pregame", "pill " + (older ? "amber" : "green")));
+    const title = make("h3");
+    title.append(make("b",first.away),make("span","at"),make("b",first.home));
+    card.append(top,title);
+    const score = data.projections[first.game_id];
+    if (score) {
+      const point = make("p", null, "point-score");
+      point.append(make("span","Archived point estimate · "),make("b",first.away+" "+Number(score.projected_away_points).toFixed(1)+" / "+first.home+" "+Number(score.projected_home_points).toFixed(1)));
+      card.append(point);
+    }
+    const tickets = make("div", null, "ticket-list"), details = make("details");
+    details.append(make("summary","Models, estimates and original clocks"));
+    for (const market of markets) {
+      const row = group.find(r=>r.market===market), line = make("div", null, "ticket-row");
+      line.append(make("span",marketNames[market],"label"),make("strong",row?.pick||"No verified issue"),make("span",row?.gross ? row.gross+"×" : "—","price"));
+      tickets.append(line);
+      if (!row) continue;
+      const detail = make("div", null, "ticket-detail");
+      detail.append(make("b",marketNames[market]+" · "+row.model_name));
+      const probability = percentScore(row);
+      if (probability) detail.append(make("span",(row.probability_basis || "Model decision estimate")+" · "+probability));
+      detail.append(make("span","Shorter-payout control · "+row.fixed_control));
+      if (row.contract_design) detail.append(make("span",row.contract_design));
+      detail.append(make("span","Quote · "+time(row.quote_utc)),make("span","Received · "+time(row.receipt_utc)),make("span","Issued · "+time(row.issue_utc)));
+      const cutoff = new Date(new Date(row.kickoff_utc).getTime()-900000).toISOString();
+      detail.append(make("span","Historical T−15 reference · "+time(cutoff)),make("span","Reference UTC · "+cutoff));
+      details.append(detail);
+    }
+    const quotes = new Set(group.map(r=>r.quote_utc)), issues = new Set(group.map(r=>r.issue_utc));
+    const clocks = make("p", null, "card-clock");
+    clocks.append(make("span",quotes.size===1 ? "Quote "+shortTime(first.quote_utc) : "Separate quote clocks shown below"),make("br"),make("span",issues.size===1 ? "Issued "+shortTime(first.issue_utc) : "Separate original issue clocks shown below"));
+    card.append(tickets,clocks,details);
+    if (score) {
+      const note = make("p","Point-model issue · "+time(score.forecast_issued_utc),"card-clock");
+      details.append(note);
+    }
+    if (older) card.append(make("p","Last verified prices retained. The latest refresh found no usable Kalshi book; checked "+shortTime(data.snapshot.latest_issue)+".","retained-note"));
+    return card;
+  }
+
+  function drawDesk() {
+    const groups = new Map();
+    for (const issue of data.issues) {
+      if (!groups.has(issue.game_id)) groups.set(issue.game_id,[]);
+      groups.get(issue.game_id).push(issue);
+    }
+    const values = [...groups.values()].sort((a,b)=>new Date(a[0].kickoff_utc)-new Date(b[0].kickoff_utc));
+    const dates = [...new Set(values.map(g=>dateFormatter.format(new Date(g[0].kickoff_utc))))];
+    for (const date of dates) by("desk-day").add(new Option(date,date));
+    function render() {
+      const day = by("desk-day").value, q = by("desk-search").value.trim().toLowerCase();
+      const matches = values.filter(g=>(day==="all"||dateFormatter.format(new Date(g[0].kickoff_utc))===day)&&(!q||[g[0].away,g[0].home,g[0].game_id,...g.map(r=>r.pick)].join(" ").toLowerCase().includes(q)));
+      by("desk-picks").replaceChildren(...matches.map(gameCard));
+      if (!matches.length) by("desk-picks").append(make("p","No matchups match these filters.","empty"));
+      const picks = matches.reduce((s,g)=>s+g.length,0);
+      by("pick-count").textContent=matches.length+(matches.length===1?" game · ":" games · ")+picks+(picks===1?" issued pick":" issued picks");
+    }
+    by("desk-day").addEventListener("change",render);
+    by("desk-search").addEventListener("input",render);
+    render();
+    const runtime = data.runtime.filter(r=>r.season==="2026"&&r.population==="observed");
+    by("runtime-policy").replaceChildren(...markets.map(m=>{
+      const r=runtime.find(v=>v.market===m), tr=make("tr");
+      if (!r) {tr.append(make("td",marketNames[m]),make("td","Not available in this receipt"));return tr;}
+      for (const v of [marketNames[m],r.correct+"/"+r.graded,pct(r.correct,r.graded),r.matched_control_correct+"/"+r.graded,wilson(r.correct,r.graded)]) tr.append(make("td",v));
+      return tr;
+    }));
+    const execution = by("execution-summary"), p=data.production;
+    execution.append(make("span","LATEST VERIFIED PRODUCTION RETURN","eyebrow"),make("h3",p.run_id||data.snapshot.source_run||"See verified owner receipt"));
+    if (Object.keys(p).length) {
+      const values = [
+        [p.stages_done ?? p.stages_completed ?? p.stages, p.stages_total ?? p.total_stages,"Stages"],
+        [p.substages_done ?? p.substages_completed ?? p.substages, p.substages_total ?? p.total_substages,"Substages"],
+        [p.scientific_done ?? p.scientific_tasks_completed, p.scientific_total ?? p.scientific_tasks_total,"Scientific tasks"]
+      ];
+      const metrics = make("div",null,"progress-metrics");
+      for (const [done,total,label] of values) if (done !== undefined) { const node=make("div");node.append(make("strong",total!==undefined?Number(done).toLocaleString("en-US")+" / "+Number(total).toLocaleString("en-US"):Number(done).toLocaleString("en-US")),make("span",label));metrics.append(node); }
+      if (metrics.childElementCount) execution.append(metrics);
+      const track=make("div",null,"progress-track");track.append(make("i"));execution.append(track);
+      execution.append(make("p",p.summary||"Available scientific work completed. Outstanding source evidence is preserved for a later invocation."));
+      if (Array.isArray(p.stages)) {
+        const stages=make("div",null,"deadline-counts");
+        p.stages.forEach((stage,i)=>stages.append(make("span",(i+1)+". "+stage.stage+" · "+stage.done+"/"+stage.total_substages)));
+        execution.append(stages);
+      }
+      if (p.source_evidence_gaps!==undefined) execution.append(make("p","Source recovery queue · "+p.source_evidence_gaps+" evidence gaps and "+p.source_deferred+" deferred jobs. These are archived source tasks, not a count of missing current-season fixtures.","small"));
+      if (Array.isArray(p.historical_coverage)) {
+        const details=make("details");details.append(make("summary","Earlier-season target coverage and the proven-best limit"));
+        details.append(make("p","2024 has no verified Kalshi targets in the recovered panel. 2025 remains partial. The independent two-season model ranking therefore remains provisional.","small"));
+        for(const year of ["2024","2025"]) {
+          const line=markets.map(m=>{const r=p.historical_coverage.find(v=>String(v.season)===year&&v.market===m);return marketNames[m]+" "+(r?r.graded+"/"+r.rows:"unavailable");}).join(" · ");
+          details.append(make("p",year+" · "+line,"small"));
+        }
+        execution.append(details);
+      }
+      if (p.completed_utc||p.verified_utc) execution.append(make("p","Completed / verified · "+time(p.completed_utc||p.verified_utc),"small"));
+    } else execution.append(make("p","The recovered production return is byte-verified. Its published historical ballots and already-issued picks are bound to this dashboard’s evidence receipt."));
+    const q=data.qualification, release=by("release-summary");
+    release.append(make("b","Qualified executable receipt"));
+    if (q.summary) release.append(make("p",q.summary));
+    if (q.sha256) release.append(make("p", "SHA-256 · "+q.sha256));
+    if (q.verified_utc) release.append(make("p","Verified · "+time(q.verified_utc)));
+    const link=make("a","Open the qualification receipt");link.href="qualified-owner.json";release.append(link);
+  }
+
+  function drawDeadlines() {
+    const selected = new URLSearchParams(location.search);
+    if (["strict","ontime-first","nearest"].includes(selected.get("basis"))) by("deadline-rule").value=selected.get("basis");
+    if (markets.includes(selected.get("market"))) by("deadline-market").value=selected.get("market");
+    function horizons(previous) {
+      const rule=by("deadline-rule").value, options=[...new Set(data.coverage.filter(r=>r.price_rule===rule).map(r=>r.deadline))];
+      const order=["T-5d","T-1d","T-1h","T-15m at/before","T-15m exact","T-15m certified","T-15m"];
+      options.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
+      by("deadline-time").replaceChildren(...options.map(v=>new Option(names[v],v)));
+      by("deadline-time").value=options.includes(previous)?previous:rule==="strict"?"T-15m exact":"T-15m";
+    }
+    horizons(selected.get("deadline"));
+    function draw() {
+      const rule=by("deadline-rule").value,horizon=by("deadline-time").value,market=by("deadline-market").value;
+      const row=data.coverage.find(r=>r.price_rule===rule&&r.deadline===horizon&&r.market===market);
+      const ranks=data.ranks.filter(r=>r.population===rule&&r.deadline===horizon&&r.market===market).sort((a,b)=>+a.rank-+b.rank);
+      const note=rule==="strict"?"Only observations meeting the deadline are admitted. Exact T−15 requires that instant; certified exact also proves the menu-wide choice. Every model uses the same target contracts as its matched control.":rule==="ontime-first"?"The latest qualifying price at or before the target is preferred. The first later pregame observation is used only when no timely pair exists. Later quotes retain their signed distance and do not become exact-cutoff evidence.":"The closest recorded pregame observation may fall before or after the target. A later price can change the comparison; its distance remains visible in the per-game ledger.";
+      by("deadline-note").textContent=note;
+      const c=+row.correct,n=+row.graded,k=+row.matched_control_correct,gap=Math.max(0,Math.ceil(.7*n)-c);
+      const cards=[
+        ["Best observed policy",pct(c,n),c+"/"+n+" correct",gap?gap+" more correct for 70%":"70% reached on this panel",row.leader],
+        ["Matched shorter-payout control",pct(k,n),k+"/"+n+" correct","95% Wilson interval "+wilson(c,n)+" for the model","Each policy buys a side of the same selected contract."],
+        ["Verified price coverage",row.priced+"/"+row.fixtures,row.graded+" graded · "+row.ungraded+" ungraded",row.later+" later pregame prices",row.missing_price+" fixtures without a qualifying price"]
+      ];
+      by("deadline-metrics").replaceChildren(...cards.map(([title,value,count,note,detail])=>{const card=make("article",null,"scorecard");card.append(make("span",title),make("div",value,"metric-main smaller"),make("p",count),make("p",note,"small"),make("p",detail,"model-name"));return card;}));
+      by("deadline-ranks").replaceChildren(...ranks.map(r=>{const tr=make("tr"),rank=make("td"),model=make("td");rank.append(make("span",r.rank,"rank-badge"));model.append(make("strong",r.model),make("small",r.inputs),make("small","Distinct vote record · "+r.vote_record));tr.append(rank,model,make("td",r.correct+"/"+r.graded),make("td",pct(r.correct,r.graded)),make("td",r.control_correct+"/"+r.graded),make("td",r.independent_graded));return tr;}));
+      by("deadline-ledger").href="season-review.html?"+new URLSearchParams({basis:rule,deadline:horizon,market:market}).toString();
+      const params=new URLSearchParams({basis:rule,deadline:horizon,market:market});
+      if (location.protocol!=="file:") history.replaceState(null,"","?"+params.toString()+location.hash);
+    }
+    by("deadline-rule").addEventListener("change",()=>{horizons(by("deadline-time").value);draw();});
+    by("deadline-time").addEventListener("change",draw);by("deadline-market").addEventListener("change",draw);draw();
+    const hs=["T-5d","T-1d","T-1h","T-15m at/before","T-15m exact","T-15m certified"];
+    by("coverage-summary").replaceChildren(...hs.map(h=>{const tr=make("tr");tr.append(make("td",names[h]));for(const m of markets){const r=data.coverage.find(x=>x.price_rule==="strict"&&x.deadline===h&&x.market===m),td=make("td",null,"coverage-cell");td.append(make("b",r.correct+"/"+r.graded+" · "+pct(r.correct,r.graded)),make("small","Kalshi "+r.matched_control_correct+"/"+r.graded),make("small",r.priced+"/193 priced · "+r.ungraded+" ungraded"));tr.append(td);}return tr;}));
+    by("early-gaps").replaceChildren(...data.gaps.map(r=>{const tr=make("tr");for(const v of [r.game_id.split("_").slice(-2).join(" at "),marketNames[r.market],names[r.deadline],r.finding])tr.append(make("td",v));return tr;}));
+  }
+  if (document.body.dataset.page==="desk") drawDesk();
+  if (document.body.dataset.page==="deadlines") drawDeadlines();
+})();

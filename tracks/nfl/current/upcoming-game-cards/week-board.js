@@ -42,7 +42,7 @@
  }
  for(let i=1;i<=18;i++)by("weekno").add(new Option("Week "+i,String(i)));
  function set(id,param,def){const n=by(id),v=params.get(param);n.value=Array.from(n.options).some(o=>o.value===v)?v:def;}
- set("weekno","week","14");set("basis","basis","ontime-first");set("future","future","latest");available(params.get("horizon")||"T-15m");
+ set("weekno","week","14");set("basis","basis","strict");set("future","future","latest");available(params.get("horizon")||"T-15m exact");
  by("basis").addEventListener("change",()=>{available(by("horizon").value);draw();});
  for(const id of ["weekno","horizon","future","rank-market","pair","contracts"])by(id).addEventListener("change",draw);draw();
 })();
